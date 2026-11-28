@@ -57,8 +57,8 @@ body.home-active {
   border-radius: 24%;
 }
 .home-wordmark b {
-  font: 740 clamp(.875rem, 4.35vw, 1.6rem)/1.1 system-ui, sans-serif;
-  letter-spacing: -.045em;
+  font: 700 clamp(.875rem, 4.35vw, 1.6rem)/1.1 Arial, "Liberation Sans", Roboto, sans-serif;
+  letter-spacing: -.035em;
   color: var(--text-primary);
 }
 .home-active #browseBtn {
@@ -253,6 +253,7 @@ html[lang=ta] .home-active .home-grade-label { font-size: clamp(1.25rem, 2.4vw, 
 @media (max-width: 355px) {
   .home-active .appbar { padding-inline: .375rem; }
   .home-active .appbar .lang-switch { padding: 2px; gap: 1px; }
+  body.home-active .appbar #langTa { font-family: "Triggle Noto Sans Tamil", sans-serif; }
   .home-wordmark img { width: 1.75rem; }
 }
 @media (prefers-reduced-motion: reduce) {
