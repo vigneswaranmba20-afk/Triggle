@@ -352,6 +352,20 @@
       "ta": "சைன் எதிர்ப்பக்கம்/கர்ணம்; கோசைன் அடுத்த பக்கம்/கர்ணம்; டேன்ஜென்ட் எதிர்ப்பக்கம்/அடுத்த பக்கம். குறிக்கப்பட்ட கோணமே பக்கப் பெயரை நிர்ணயிக்கிறது.",
       "concept": "trigRatio"
     },
+    "c9-exercise-6-5-q5": {
+      "step": 0,
+      "expected": "Divide both sides of the equation by 2 to isolate sin 2θ.",
+      "en": "Isolating the trigonometric ratio first lets you match it to a standard angle value such as sin 60° = √3/2.",
+      "ta": "முதலில் முக்கோணவியல் விகிதத்தைத் தனியாகப் பிரித்தெடுத்தால், sin 60° = √3/2 போன்ற அடிப்படைக் கோண மதிப்புடன் ஒப்பிடலாம்.",
+      "concept": "trigRatio"
+    },
+    "c9-exercise-6-5-q6": {
+      "step": 0,
+      "expected": "Use the complementary-angle identity on the first term: sec 20° = cosec(90° − 20°) = cosec 70°, so 3 sin 70° sec 20° = 3(sin 70° cosec 70°) = 3.",
+      "en": "Since 70° + 20° = 90°, sec 20° = cosec 70° pairs directly with sin 70° to give 3; checking the second term (90° − 51° = 39° ≠ 49°) also reveals the textbook's complementary-pair typo.",
+      "ta": "70° + 20° = 90° என்பதால் sec 20° = cosec 70° என்பது sin 70° உடன் இணைந்து 3 தருகிறது; இரண்டாம் உறுப்பைச் சரிபார்க்கும்போது (90° − 51° = 39° ≠ 49°) பாடநூலின் அச்சுப்பிழையும் தெளிவாகிறது.",
+      "concept": "trigComplementary"
+    },
     "c9-exercise-6-5-q7": {
       "step": 0,
       "expected": "At 45°, tangent equals one.",
