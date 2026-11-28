@@ -149,15 +149,19 @@ async function browserChecks(root, release) {
     }
     await page.locator('#langTa').click();
     await opener.click();
-    assert.equal(await page.locator('#triggleInstallTitle').innerText(),'Triggle செயலியை நிறுவுக');
+    assert.equal(await page.locator('#triggleInstallTitle').innerText(),'சமச்சீர் கணிதம் பற்றி');
     await photo('install-tamil-fallback.png');
     await page.keyboard.press('Escape');
     await page.evaluate(()=>window.dispatchEvent(new Event('appinstalled')));
-    assert.equal(await opener.innerText(),'Triggle பற்றி');
+    await opener.click();
+    assert.equal(await page.locator('#triggleInstallStatus').innerText(),'சமச்சீர் கணிதம் செயலி நிறுவப்பட்டதாக இந்த உலாவி தெரிவித்துள்ளது.');
+    assert(await page.locator('#triggleNativeInstall').isHidden());
+    await page.keyboard.press('Escape');
 
     await context.setOffline(true);
     await page.goto(base+unseen);
     assert(await page.locator('#triggleUnavailable').isVisible());
+    assert.equal(await page.locator('#triggleUnavailable [lang=ta] h1').innerText(),'சமச்சீர் கணிதம்');
     assert.match(await page.locator('#triggleUnavailable [lang=ta] [role=status]').innerText(),/இணைய இணைப்பு தேவை/);
     await photo('offline-unvisited-ta.png');
     await page.locator('#triggleUnavailable [lang=ta] a').click();

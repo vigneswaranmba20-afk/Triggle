@@ -17,7 +17,7 @@ const {chromium}=require('playwright'),{server,launchOptions}=require('./dashboa
       await page.goto(app.base+'/dashboard/?class=9#legacy-dashboard');
       await page.waitForURL(/\/index\.html(?:[?#]|$)/);
       await page.locator('#browseBtn').waitFor({state:'attached'});
-      assert.match(await page.title(),/Triggle.*Mathematics/);
+      assert.match(await page.title(),/Samacheer Maths/);
       assert(!new URL(page.url()).pathname.includes('dashboard'),'Old dashboard must not display');
       assert.equal(await page.locator('h1:has-text("Triggle Mission Control")').count(),0);
       assert(!requests.some(u=>/firestore|firebase|identitytoolkit/i.test(u)),'Redirect must never access private teacher services');
