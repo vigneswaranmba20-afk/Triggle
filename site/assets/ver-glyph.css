@@ -871,7 +871,10 @@ body.ver-glyph.textbook-reader #questionNavDock #questionJump {
       max(var(--ver-space-2), env(safe-area-inset-left)) !important;
     gap: var(--ver-space-1) !important;
   }
-  body.ver-glyph:not(.home-active) .appbar .brand-mobile { container-type: inline-size; }
+  body.ver-glyph:not(.home-active) .appbar .brand-mobile {
+    container-type: inline-size;
+    overflow: hidden;
+  }
   body.ver-glyph:not(.home-active) .appbar .brand-mobile .logo { flex: 0 0 auto; }
   body.ver-glyph:not(.home-active) .appbar .brand-mobile b {
     display: block;
