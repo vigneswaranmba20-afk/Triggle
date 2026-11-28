@@ -10,6 +10,9 @@ const {launchOptions} = require('./dashboard_test_support.cjs');
 const expected = new URL('https://samacheermaths.in/site/');
 const timeout = 30000;
 const mobile = {...devices['Pixel 7'], reducedMotion:'reduce'};
+const brand = 'Samacheer Maths';
+const shareTitle = brand + ' — Classes 9 &amp; 10';
+const shareUrl = 'https://samacheermaths.in/';
 const ready = page => page.locator('body:not(.ver-starting)').waitFor();
 const offlineReady = page => page.locator('html[data-offline-ready="true"]').waitFor({timeout:60000});
 const controlled = page => page.waitForFunction(() => !!navigator.serviceWorker.controller);
@@ -41,7 +44,7 @@ async function servePages(root) {
   let currentWorker = previousWorker(config);
   const types = {
     '.html':'text/html', '.js':'application/javascript', '.json':'application/json',
-    '.css':'text/css', '.png':'image/png', '.webp':'image/webp', '.svg':'image/svg+xml',
+    '.css':'text/css', '.png':'image/png', '.jpg':'image/jpeg', '.webp':'image/webp', '.svg':'image/svg+xml',
     '.woff2':'font/woff2', '.webmanifest':'application/manifest+json', '.xml':'application/xml',
   };
   const server = http.createServer(async (req, res) => {
@@ -141,13 +144,16 @@ async function checkMigration(browser, local) {
 async function checkManifest(context, page, base) {
   const manifestUrl = new URL(await page.locator('link[rel=manifest]').getAttribute('href'), page.url());
   const manifest = await (await context.request.get(manifestUrl.href)).json();
+  assert.equal(manifest.name, brand);
+  assert.equal(manifest.short_name, brand);
+  assert.equal(manifest.description, 'Free Samacheer Kalvi Mathematics for Classes 9 and 10 in English and Tamil.');
   assert.equal(manifest.id, '/site/');
   assert.equal(new URL(manifest.start_url, manifestUrl).href, base.href);
   assert.equal(new URL(manifest.scope, manifestUrl).href, base.href);
   assert.equal(manifest.display, 'standalone');
-  for (const size of ['192x192', '512x512']) {
-    const icon = manifest.icons.find(entry => entry.sizes === size && entry.purpose === 'any');
-    assert(icon, 'Missing install icon ' + size);
+  for (const size of ['192x192', '512x512']) for (const purpose of ['any', 'maskable']) {
+    const icon = manifest.icons.find(entry => entry.sizes === size && entry.purpose === purpose);
+    assert(icon, 'Missing ' + purpose + ' install icon ' + size);
     const downloaded = await context.request.get(new URL(icon.src, manifestUrl).href);
     assert(downloaded.ok());
     assert.match(downloaded.headers()['content-type'], /^image\/png/);
@@ -165,6 +171,61 @@ async function checkManifest(context, page, base) {
   await cdp.send('PWA.install', {manifestId, installUrlOrBundleUrl:base.href});
   await cdp.send('PWA.changeAppUserSettings', {manifestId, displayMode:'standalone'});
   return {cdp, manifestId};
+}
+
+async function checkBrand(context, page, base) {
+  const shareImage = shareUrl + 'site/assets/social-share-card.jpg?v=samacheer-maths';
+  const headers = {'User-Agent':'WhatsApp/2.24.1'};
+  for (const url of [new URL('/', base), base]) {
+    const response = await context.request.get(url.href, {headers});
+    assert(response.ok(), url.href);
+    const head = (await response.text()).split('</head>')[0];
+    for (const [property, value] of Object.entries({
+      'og:site_name':brand, 'og:title':shareTitle, 'og:url':shareUrl, 'og:image':shareImage,
+      'og:description':'Free Samacheer Kalvi mathematics learning in English and Tamil. Explore step-by-step solutions, interactive concepts and textbook exercises.',
+    })) assert(head.includes(`<meta property="${property}" content="${value}">`), url.href + ' ' + property);
+    assert(head.includes(`<meta name="twitter:title" content="${shareTitle}">`));
+    assert(head.includes(`<meta name="twitter:image" content="${shareImage}">`));
+  }
+  const image = new URL(shareImage);
+  const card = await context.request.get(new URL(image.pathname + image.search, base).href, {headers});
+  assert(card.ok());
+  assert.match(card.headers()['content-type'], /^image\/jpeg/);
+
+  const originalViewport = page.viewportSize();
+  const phones = [[320,760], [360,800], [390,844], [412,915], [768,1024], [1000,1440]];
+  const layouts = [...phones, ...phones.map(([w,h]) => [h,w])];
+  for (const lang of ['en', 'ta']) {
+    await page.goto(route(base, {lang}).href);
+    await ready(page);
+    const about = lang === 'ta' ? 'சமச்சீர் கணிதம் பற்றி' : 'About ' + brand;
+    const title = lang === 'ta' ? 'சமச்சீர் கணிதம் — 9 மற்றும் 10 ஆம் வகுப்புகள்' : brand + ' — Classes 9 & 10';
+    assert.equal(await page.title(), title);
+    assert.equal(await page.locator('.home-wordmark b').innerText(), 'Samacheermaths');
+    assert.equal(await page.locator('.home-copyright').innerText(), '© 2026 VER labs');
+    for (const [width,height] of layouts) {
+      await page.setViewportSize({width,height});
+      const layout = await page.evaluate(async () => {
+        await document.fonts.ready;
+        const nodes = ['.home-wordmark', '#browseBtn', '#langEn', '#langTa'].map(s => document.querySelector(s));
+        const boxes = nodes.map(node => node.getBoundingClientRect());
+        return {
+          width: document.documentElement.scrollWidth,
+          gap: boxes[1].left - boxes[0].right,
+          controlsFit: boxes.slice(1).every(box => box.width >= 44 && box.height >= 44) &&
+            boxes[1].right <= boxes[2].left && boxes[2].right <= boxes[3].left && boxes[3].right <= innerWidth,
+        };
+      });
+      assert(layout.width <= width && layout.gap >= 4 && layout.controlsFit,
+        `${lang} ${width}x${height}: ${JSON.stringify(layout)}`);
+    }
+    await page.setViewportSize(originalViewport);
+    const button = page.getByRole('button', {name:about, exact:true});
+    await button.tap();
+    await page.getByRole('dialog', {name:about}).waitFor();
+    await page.locator('#triggleInstallClose').tap();
+  }
+  console.log('PASS initial social metadata and JPEG, localized titles and About dialog, and 24 bilingual header layouts');
 }
 
 async function checkMatrix(base) {
@@ -191,6 +252,7 @@ async function checkMatrix(base) {
     await page.waitForURL(url => url.pathname === base.pathname);
     await checkShell(page, base, null, 'ta');
     assert.equal(new URL(page.url()).hash, '#root-link');
+    await checkBrand(context, page, base);
     await page.goto(base.href);
     await checkShell(page, base, null, 'en');
     ({cdp:launch, manifestId} = await checkManifest(context, page, base));
@@ -240,6 +302,9 @@ async function checkMatrix(base) {
     await question(page, base, 'g9-ch3', 'ta', math.question);
     await offlineReady(page);
     await checkMath(page);
+    const progressKey = 'triggle.learned.v119';
+    // Simulate an existing student's saved completion before restarting the installed app.
+    await page.evaluate(([key,id]) => localStorage.setItem(key, JSON.stringify([id])), [progressKey, math.question]);
 
     const chapterLink = route(base, {class:10, chapter:'g10-ch6', section:'concepts', concept:0, lang:'ta'}, 'index.html');
     chapterLink.hash = 'concept-link';
@@ -268,6 +333,7 @@ async function checkMatrix(base) {
     await reopened.locator('#chapterSectionContent [data-detail-view]:not([hidden])').waitFor();
     await reopened.goto(route(base, math, 'index.html').href);
     await checkMath(reopened);
+    assert.equal(await reopened.locator('#markDone').getAttribute('aria-pressed'), 'true');
     assert.deepEqual(errors, []);
     console.log('PASS 34 offline exercise links, concept bookmark, KaTeX and installed Chromium app relaunch offline');
   } finally {

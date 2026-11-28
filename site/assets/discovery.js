@@ -5,7 +5,7 @@
   const escapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const words={
     en:{
-      eyebrow:'WELCOME TO TRIGGLE',heading:'Maths should make sense.',
+      eyebrow:'WELCOME TO SAMACHEER MATHS',heading:'Maths should make sense.',
       desc:'Explore one idea, see why it works, and solve the next problem yourself. Mathematics for Classes 9–10, in English and Tamil.',
       start:'Start learning',discover:'Find a chapter',
       find:'Search by chapter or topic',findPlaceholder:'Try algebra, sets, கண மொழி...',
@@ -21,7 +21,7 @@
       featured:'Try the interactive Set Language lesson',
       featuredDesc:'Seven short ideas, a Venn-diagram lab, and step-by-step reasoning.',
       view:'Open chapter',empty:'No matching chapters. Try another word.',
-      board:'Tamil Nadu State Board curriculum',subtitle:'Samacheer Kalvi Mathematics — Grades 9 & 10',install:'Install Triggle',homeChapterCount:'chapters',mathematics:'Mathematics',chapterCount:'chapters',
+      board:'Tamil Nadu State Board curriculum',subtitle:'Samacheer Kalvi Mathematics — Grades 9 & 10',about:'About Samacheer Maths',homeChapterCount:'chapters',mathematics:'Mathematics',chapterCount:'chapters',
       yourClass:'Your class',pick:'Pick a chapter and start with what is available today.',
       back:'All classes',chooseClass:'Change class',allChapters:'All chapters in this class',
       tip:'You can always use the Chapters menu or the class numbers below.',
@@ -29,7 +29,7 @@
       startHere:'A good place to start'
     },
     ta:{
-      eyebrow:'டிரிகிளுக்கு நல்வரவு',heading:'கணிதம் எளிதாகப் புரியட்டும்.',
+      eyebrow:'சமச்சீர் கணிதத்திற்கு நல்வரவு',heading:'கணிதம் எளிதாகப் புரியட்டும்.',
       desc:'ஒரு கருத்தை ஆராய்ந்து, அது ஏன் சரி என்பதைப் புரிந்து, அடுத்த கணக்கை நீங்களே செய்யுங்கள். 9–10 வகுப்புகளுக்கான ஆங்கில, தமிழ்வழிக் கணிதம்.',
       start:'கற்கத் தொடங்கு',discover:'அத்தியாயத்தைத் தேடுக',
       find:'அத்தியாயம் அல்லது தலைப்பைத் தேடுக',findPlaceholder:'இயற்கணிதம், கண மொழி, trigonometry...',
@@ -45,7 +45,7 @@
       featured:'செயல்வழிக் கண மொழிப் பாடத்தை முயலுங்கள்',
       featuredDesc:'ஏழு சிறு கருத்துகள், வென் பட ஆய்வகம், படிப்படியான காரண விளக்கம்.',
       view:'அத்தியாயத்தைத் திறக்கவும்',empty:'பொருந்தும் அத்தியாயம் இல்லை. வேறு சொல்லை முயலுங்கள்.',
-      board:'தமிழ்நாடு மாநிலப் பாடத்திட்டம்',subtitle:'சமச்சீர் கல்வி கணிதம் — 9 மற்றும் 10 ஆம் வகுப்புகள்',install:'Triggle செயலியை நிறுவுக',homeChapterCount:'இயல்கள்',mathematics:'கணிதம்',chapterCount:'அத்தியாயங்கள்',
+      board:'தமிழ்நாடு மாநிலப் பாடத்திட்டம்',subtitle:'சமச்சீர் கல்வி கணிதம் — 9 மற்றும் 10 ஆம் வகுப்புகள்',about:'சமச்சீர் கணிதம் பற்றி',homeChapterCount:'இயல்கள்',mathematics:'கணிதம்',chapterCount:'அத்தியாயங்கள்',
       yourClass:'உங்கள் வகுப்பு',pick:'இப்போது கிடைக்கும் பாடங்களிலிருந்து கற்க ஒரு அத்தியாயத்தைத் தேர்ந்தெடுக்கவும்.',
       back:'அனைத்து வகுப்புகள்',chooseClass:'வகுப்பை மாற்றுக',allChapters:'இந்த வகுப்பின் எல்லா அத்தியாயங்களும்',
       tip:'மேலுள்ள அத்தியாயப் பட்டியலையோ கீழுள்ள வகுப்பு எண்களையோ எப்போதும் பயன்படுத்தலாம்.',
@@ -116,7 +116,7 @@
           <h2 id="discover-classes-title">${escapeHtml(t.classes)}</h2>
           <div class="discover-grade-grid">${visibleGrades.map(gradeCard).join('')}</div>
         </section>
-        <div class="home-app-info"><button type="button" class="triggle-app-info" data-triggle-install>${escapeHtml(t.install)}</button></div>
+        <div class="home-app-info"><button type="button" class="triggle-app-info" data-triggle-install data-triggle-about>${escapeHtml(t.about)}</button></div>
         <footer class="home-copyright"><small>© 2026 VER labs</small></footer>
       </div>`;
     }else{

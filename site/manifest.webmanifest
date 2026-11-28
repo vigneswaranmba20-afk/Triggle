@@ -1,7 +1,7 @@
 {
-  "name": "Triggle — Samacheer Kalvi Mathematics (Grades 9 & 10)",
-  "short_name": "Triggle",
-  "description": "Free Samacheer Kalvi Mathematics for Grades 9 and 10 in English and Tamil. Open previously cached lessons offline.",
+  "name": "Samacheer Maths",
+  "short_name": "Samacheer Maths",
+  "description": "Free Samacheer Kalvi Mathematics for Classes 9 and 10 in English and Tamil.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

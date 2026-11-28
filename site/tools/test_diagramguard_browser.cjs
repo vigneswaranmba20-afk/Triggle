@@ -63,7 +63,17 @@ async function read(page, selector, percent) {
   assert(result.description?.length>12,selector+' accessible description');
   assert.deepEqual(result.issues,[],selector+' collisions');
   assert.deepEqual(result.unmeasured,[],selector+' obstacles');
-  assert(result.overflow<=1,selector+' viewport overflow '+result.overflow);
+  if (result.overflow > 1) {
+    const overflowing = await page.evaluate(() => {
+      const viewport = document.documentElement.clientWidth;
+      return [...document.body.querySelectorAll('*')].flatMap(node => {
+        const rect = node.getBoundingClientRect();
+        if (!rect.width || rect.right <= viewport + 1 || getComputedStyle(node).visibility === 'hidden') return [];
+        return [`${node.tagName}${node.id ? '#' + node.id : ''} (+${Math.round(rect.right - viewport)}px)`];
+      }).slice(0, 12);
+    });
+    assert.fail(`${selector} viewport overflow ${result.overflow} at ${page.url()}, ${percent}%: ${overflowing.join(', ')}`);
+  }
   assert.notEqual(result.captionBelow,false,selector+' caption beside drawing');
   assert(result.captionOverflow<=1,selector+' caption overflow');
   assert.notEqual(result.headerAbove,false,selector+' title overlaps drawing');
