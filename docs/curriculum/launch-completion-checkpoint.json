@@ -2,7 +2,17 @@
   "schemaVersion": 1,
   "branch": "antigravity/launch-curriculum-completion",
   "startingMainCommit": "810a437623561c8765f109c0a6b608ee4826300d",
-  "updatedAt": "2026-11-28T14:14:00Z",
+  "updatedAt": "2026-11-28T16:38:00Z",
+  "integration": {
+    "mergedMainCommit": "5dc38ee",
+    "mergeCommit": "ec6df5b",
+    "preserved": [
+      "Samacheer Maths homepage branding & Android app identity (PR #498)",
+      "WhatsApp social preview, Cloudflare navigation, service worker recovery",
+      "Project Lightspeed & DiagramGuard improvements",
+      "All Grade 9 & Grade 10 curriculum additions"
+    ]
+  },
   "mathguard": {
     "sourceBranch": "trace/mathguard-v1-5a",
     "sourceCommit": "985a9bbf6c34a9cd069a3cba3c04c078a0f3c0a1",
@@ -21,9 +31,25 @@
         "total": 712,
         "workingStatusCounts": { "PASS": 379, "PARTIAL": 231, "UNVERIFIABLE": 102, "FAIL": 0 },
         "answerStatusCounts": { "PASS": 460, "UNVERIFIABLE": 250, "FAIL": 2, "failNote": "c10-5-ex5-1-q3-i/ii are valid multi-root sets p in {44,4} and {13,-3}; not math errors" },
-        "tamilStatusCounts": { "PASS": 653, "PARTIAL": 22, "FAIL": 37, "missingTamilScript": 0 }
+        "tamilStatusCounts": {
+          "PASS": 654,
+          "PARTIAL": 22,
+          "FAIL": 36,
+          "missingTamilScript": 0,
+          "classificationNote": "All 8 missing_tamil_script placeholders fixed; c10-3-ex3-1-q2-iii fixed; remaining 36 FAILs and 22 PARTIALs are heuristic word-vs-digit, comma-less list, glossary-variant, or equivalent-intermediate-step false positives."
+        }
       },
-      "sympyCh6Expansion": { "verified": 22, "total": 22, "failed": 0 }
+      "soundSympyBoundAudit": {
+        "totalBoundRecords": 27,
+        "statusCounts": {
+          "SYMBOLICALLY_PROVEN": 10,
+          "EXACTLY_EVALUATED": 14,
+          "NUMERICALLY_SUPPORTED_UNPROVEN": 2,
+          "PARTIAL": 1,
+          "CONFIRMED_INCORRECT": 0
+        },
+        "adversarialSoundnessTests": "5/5 PASS (single-point and multi-point traps rejected)"
+      }
     }
   },
   "completedBatches": [
