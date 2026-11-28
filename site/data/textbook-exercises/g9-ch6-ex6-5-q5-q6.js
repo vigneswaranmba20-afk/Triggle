@@ -58,11 +58,11 @@
           math: { latex: String.raw`0^{\circ} < 2\theta < 90^{\circ} \implies 2\theta = 60^{\circ} \implies \theta = \dfrac{60^{\circ}}{2} = 30^{\circ}`, fallback: '0° < 2θ < 90° ⇒ 2θ = 60° ⇒ θ = 30° (if 2θ ≤ 180°, θ = 60° also satisfies sin 120° = √3/2)', display: true }
         }
       ],
-      answer: '(2) 30° (under Grade 9 acute-angle scope 0° < 2θ < 90°; without it, θ = 60° also satisfies 2 sin 2θ = √3)',
-      answerTa: '(2) 30° (குறுங்கோண வரம்பில் 0° < 2θ < 90°; வரம்பின்றி θ = 60° என்பதும் சமன்பாட்டை நிறைவு செய்யும்)',
+      answer: '(2) 30° (conditional: 0° < 2θ < 90°); unrestricted: 30° or 60°',
+      answerTa: '(2) 30° (குறுங்கோண வரம்பு: 0° < 2θ < 90°); வரம்பின்றி: 30° அல்லது 60°',
       answerMath: {
-        en: [{ latex: '\\text{(2) } 30^{\\circ}', fallback: '(2) 30° (under Grade 9 acute-angle scope 0° < 2θ < 90°; without it, θ = 60° also satisfies 2 sin 2θ = √3)', display: false }],
-        ta: [{ latex: '\\text{(2) } 30^{\\circ}', fallback: '(2) 30° (குறுங்கோண வரம்பில் 0° < 2θ < 90°; வரம்பின்றி θ = 60° என்பதும் சமன்பாட்டை நிறைவு செய்யும்)', display: false }]
+        en: [{ latex: String.raw`\text{(2) } 30^{\circ}\;(0^{\circ} < 2\theta < 90^{\circ});\quad \text{unrestricted: } 30^{\circ},\, 60^{\circ}`, fallback: '(2) 30° (conditional: 0° < 2θ < 90°); unrestricted: 30° or 60°', display: false }],
+        ta: [{ latex: String.raw`\text{(2) } 30^{\circ}\;(0^{\circ} < 2\theta < 90^{\circ});\quad \text{வரம்பின்றி: } 30^{\circ},\, 60^{\circ}`, fallback: '(2) 30° (குறுங்கோண வரம்பு: 0° < 2θ < 90°); வரம்பின்றி: 30° அல்லது 60°', display: false }]
       },
       kind: 'reference',
       reference: 'TN SCERT Grade 9 Mathematics, revised 2025. Exercise 6.5 Q5. English PDF p.246 (printed p.240), Tamil PDF p.260 (printed p.254).',
@@ -124,11 +124,11 @@
           math: { latex: String.raw`\text{Intended complementary pair: } 3 + 2 = 5`, fallback: 'If 2 sin 49° sec 41°: 3 + 2 = 5', display: true }
         }
       ],
-      answer: '(3) 5 (textbook key assumes complementary 49° and 41°; literal 3 sin 70° sec 20° + 2 sin 49° sec 51° ≈ 5.3985)',
-      answerTa: '(3) 5 (49° மற்றும் 41° நிரப்புக்கோண இணை அடிப்படையில்; நேரடி மதிப்பு ≈ 5.3985)',
+      answer: '(3) 5 (textbook key error/typo: assumes sec 41°; literal value ≈ 5.3985)',
+      answerTa: '(3) 5 (பாடநூல் அச்சுப்பிழை: sec 41° எனக் கருதியது; நேரடி மதிப்பு ≈ 5.3985)',
       answerMath: {
-        en: [{ latex: '\\text{(3) } 5', fallback: '(3) 5 (textbook key assumes complementary 49° and 41°; literal 3 sin 70° sec 20° + 2 sin 49° sec 51° ≈ 5.3985)', display: false }],
-        ta: [{ latex: '\\text{(3) } 5', fallback: '(3) 5 (49° மற்றும் 41° நிரப்புக்கோண இணை அடிப்படையில்; நேரடி மதிப்பு ≈ 5.3985)', display: false }]
+        en: [{ latex: String.raw`\text{Literal: } \approx 5.3985;\quad \text{Textbook key: (3) } 5\;\text{(assumes }\sec 41^{\circ}\text{)}`, fallback: '(3) 5 (textbook key error/typo: assumes sec 41°; literal value ≈ 5.3985)', display: false }],
+        ta: [{ latex: String.raw`\text{நேரடி மதிப்பு: } \approx 5.3985;\quad \text{பாடநூல் விடை: (3) } 5`, fallback: '(3) 5 (பாடநூல் அச்சுப்பிழை: sec 41° எனக் கருதியது; நேரடி மதிப்பு ≈ 5.3985)', display: false }]
       },
       kind: 'reference',
       reference: 'TN SCERT Grade 9 Mathematics, revised 2025. Exercise 6.5 Q6. English PDF p.246 (printed p.240), Tamil PDF p.260 (printed p.254).',

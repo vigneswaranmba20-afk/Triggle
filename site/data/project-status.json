@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "vigneswaranmba20-afk/Triggle",
-  "sourceCommit": "d24382b6e0252c8db3494d3a646d4d57972fe5e6",
-  "updatedAt": "2026-11-28T02:06:23Z",
+  "sourceCommit": "6aeab24d505d9746063b146e0bef19d642bc0d71",
+  "updatedAt": "2026-11-28T14:14:19Z",
   "inputHashes": {
     "docs/curriculum/audit-2026-11-10.json": "5103e989721ce2b66e5fff4360cb3ca953acee0ca9f7b0aaef52cad5e27b1fa5",
     "docs/curriculum/grade-10/batches/g10-ch2-ex2-1.json": "55947bf1dcdeaf03a41405c57556b1fb3bed5f022c0626aeeceb23b2c324839d",
@@ -49,7 +49,7 @@
     "site/data/g10-relations-concepts.js": "ebf12612d7aaabff56a529b4866b707f69043abd8009c22350799162e74d04fa",
     "site/data/g9-algebra-chapter.js": "13b62ccfd65b6d0e48d1b2cb0e50dfd0220e5c0572e9a7a81a5cafd6749bbbb9",
     "site/data/g9-ch5-distance-concept.js": "a275ff38a7230ce3e3010cc2d2f66a0fe835435706e34a03094a6ce0e4b4ee12",
-    "site/data/g9-clear-math.js": "60145639a2815f3471811cd5d561d7cf304df03dc9fe6e2347f6fc3819d25e69",
+    "site/data/g9-clear-math.js": "9454dc466fb73d0deb5de921c9f1971531427b5113f4041c369450720b4c5811",
     "site/data/g9-coordinates-concepts.js": "6a721a521b40c23b866987160b13dcb16fe42da87444f415110daf3a198abcfc",
     "site/data/g9-geometry-concepts.js": "d830ca80742ce4f9e78ced05e6db197b0169d5c33ec4c60c47d3b6b4f56a1e1f",
     "site/data/g9-mensuration-chapter.js": "6fd6136c6a2de67eacfc51c320ea1df0364612839a173707e6319128bc51cef9",
@@ -61,7 +61,7 @@
     "site/data/math-layout/g10-ch1-chatgpt-20261113.js": "2b1cab39a57cd15106a686951c8eb0df249d438455b78fd7df83fd243c93f29f",
     "site/data/math-layout/g10-ch2-ch8-chatgpt-20261113.js": "7c9e63f5a069dc5658601181f5d6b1df16ec9d0d457e21964fb2b24ec291d134",
     "site/data/math-layout/g10-ch2-fractions-20261120.js": "cc57f9e5b1784ef2c72961d1200e774234982a0d9abbf3711a902bb4ace92358",
-    "site/data/problem-difficulty.js": "27eee520e779bd0ac68114d7bd9e8b0c7b7c9ad7334a0ab2477e82cb8adb87e8",
+    "site/data/problem-difficulty.js": "a895a9bf34be8f2264cae98d073f04baf3a2428b8c042da29b56a39438c7ddd4",
     "site/data/real-numbers/g9-ch2-concepts.js": "a9e4f288e84d475972811ff638b06a81f8b9ff3c3b55da0b17f18a1f36f311f0",
     "site/data/real-numbers/g9-ch2-core.js": "aa11da8281a83d1eec91f1f42205f35a3e023f95bea0ebf72168acb33f903279",
     "site/data/real-numbers/g9-ch2-examples-a.js": "b6f78eb165adfe7f63daa65a138d58d9ca44f2ea1a219513805355b6ea93e8d7",
@@ -90,7 +90,7 @@
     "site/data/textbook-exercises/g10-ch2-trace-2-3-to-2-6-en.js": "96cb87f5ba2e964668783cf3fab8456a88ea63a7b9dad28ab688854f230ef396",
     "site/data/textbook-exercises/g10-ch2-trace-2-7-to-2-10-en.js": "d4f26052386dbac4f9ca46bc9b80ed899085677590f2e7e4a126442b42b77fd0",
     "site/data/textbook-exercises/g10-ch2-trace-en.js": "156445fb3ff2d26f47e62df6e7a436bd8949e691b3070cc7ad8f4428560d8e25",
-    "site/data/textbook-exercises/g10-ch3-algebra-tamil.js": "8ca8406c0952122378419f2bd9113418d26bcc55b5e67f462d20fa2e7ce5eea8",
+    "site/data/textbook-exercises/g10-ch3-algebra-tamil.js": "c7484532d65859149f2d0af518ff7e00f7096404267f1dd523a20b5d09a81ab8",
     "site/data/textbook-exercises/g10-ch3-ex3-1-complete-en.js": "787f877dae3ca2d77faa1b485a2579d3bb3b0d863ae1a60ef2e7ea01bbba99f8",
     "site/data/textbook-exercises/g10-ch3-ex3-10-complete-en.js": "11bbded807cd46741f64c1f0aac7de6b3860145a52180b2b2a26925770dfa724",
     "site/data/textbook-exercises/g10-ch3-ex3-11-complete-en.js": "a83bc6f9965bf8b6266e836b6e8f90cfeb48e60fe898e75b8356db63107cdbc5",
@@ -131,6 +131,7 @@
     "site/data/textbook-exercises/g10-ch6-ex6-unit-en.js": "9b2a63ea90365c079144c6610e2959512b8e72bfc055c3fcc5ab35546663b2e7",
     "site/data/textbook-exercises/g10-ch7-ex7-1-q1-q5-en.js": "ac5efb6f901835d441003acc5dc93e6b243cb23ae52474ecdc9a8782e97ac5c6",
     "site/data/textbook-exercises/g10-ch7-ex7-1-q6-q10-en.js": "69743c17fdc90516777f7da0395b116c452ce81f7920617afe15b4af49704d2e",
+    "site/data/textbook-exercises/g10-ch7-ex7-1-ta.js": "29bdf1b09f37e643dc254388da0122b86ea3fe20d28e53864c6d790badc86968",
     "site/data/textbook-exercises/g10-ch7-ex7-2.js": "2882fa670ac7bcfd5f861ae9c63d006caab2e45a563cc24a8bab851ce1a0a5a3",
     "site/data/textbook-exercises/g10-ch7-ex7-3.js": "d5fd89e5cc73196bfe0af3f63aa2336f65b00a6c3375cd2de4868503a0cbfb9d",
     "site/data/textbook-exercises/g10-ch7-ex7-4.js": "b72fdd603b8ad2684bbb765b9fd04bbd5e907c7a34950178291091442466ad08",
@@ -186,12 +187,14 @@
     "site/data/textbook-exercises/g9-ch4-geometry.js": "c8862b225cfc0417cbe6112689af97f9aa8206c71272b59b63ed74b84b08a22a",
     "site/data/textbook-exercises/g9-ch5-ex5-1.js": "d6af95ca52651a27afc801468588c6fa570c66864e573be5cc9894039c5a355a",
     "site/data/textbook-exercises/g9-ch5-ex5-2-en.js": "09433295d5890d199a8c9be6128fce5905f042ff695d46d4f0f3f507e2951df2",
+    "site/data/textbook-exercises/g9-ch5-ex5-2-ta.js": "85d0ad5c5197ee458323a8a1493492454e3ce19198541c9e3831d5a234226837",
     "site/data/textbook-exercises/g9-ch5-ex5-2.js": "1405075f0d6dbe46e480cb015a373b18efa8787bdb728f4b912d8de4c7dfd3a7",
     "site/data/textbook-exercises/g9-ch5-ex5-3.js": "eaa558acd27e055c7bf2602a4d918fde255ac11453735afdfedf3c2202df763a",
     "site/data/textbook-exercises/g9-ch5-ex5-4.js": "fae7bfa92b23a42b3e5540844f999f9c7c7ff4361b880f268ca642d069eec0cf",
     "site/data/textbook-exercises/g9-ch5-ex5-5.js": "7f3f4ac8eee50869293afdaa956d99d261e60cb7bd11ca64b539dd7fe8d2b071",
     "site/data/textbook-exercises/g9-ch5-ex5-6.js": "d39a3a49de36cc01a9221ae6b356a16bc6f6ace9d4589e8678781b269dbbc83a",
     "site/data/textbook-exercises/g9-ch6-ex6-4-q2-q3-en.js": "a81b04243accc8755a5839a8e0adbf5e909cce35879652420eccf3387922d668",
+    "site/data/textbook-exercises/g9-ch6-ex6-5-q5-q6.js": "328e611fbc89b64b964520618dcb7c93f965f9527d3f17f774d1555247dd1816",
     "site/data/textbook-exercises/g9-ch6-frontier-2025.js": "2209d6246a7521fd2d5ee811339acd4db7978cc31d2bc25e48d6b86dab0dc1b3",
     "site/data/textbook-exercises/g9-ch7-ex7-1-en.js": "1cf2a1ec1d40f676f136b5fcbb3453106ab56eae8521cbe9221cda8f38345647",
     "site/data/textbook-exercises/g9-ch7-ex7-2-en.js": "98257ddd4c6e8e373403d6fcf95bfbfbec10105978b61119efce05e7b02b56f1",
@@ -223,8 +226,8 @@
     "site/data/why-step-g9-ex3-1-q3-q9.js": "f86e7bb56a93e6e6f2b32afe725894fb6713acfcc37b120e481ee3fdf2607059",
     "site/data/why-step-g9-ex3-2.js": "39cfd6e5f1706c837dcbf3db2b29ae591f4d1af74478ec4e67c1d8cc411d4060",
     "site/data/why-step-g9-frontier.js": "d598f9622e04022df11638a56ece19ad5136657d26f6f341356ddd7092ce6ce8",
-    "site/data/why-step-g9.js": "2f50c267f609b46b57ce74320e92f440713b14a04e63bef1f63c2838076df127",
-    "site/index.html": "a100469f84b959ad2812f232acac837180b29b969406a6a77daf80eb5bd0bfc3",
+    "site/data/why-step-g9.js": "bfc5e5d5d9ae8b5dbb7d5d72442117652a729001a722156c5cdcd74e9238b9ca",
+    "site/index.html": "c372aeea84bf59afc52927914ddd26c2d3e615dec93e03c44ac85d6b6b4f9545",
     "site/tools/test_g9_geometry_completion.cjs": "f943394ba001f2aea4d80444997d4cbb7e96e457c3679d1838d9446a5ed3af6b",
     "site/tools/test_grade10_ch1_complete.cjs": "9026856132e6ec58a013b4ced02d0c4b1106375ec8f1484f3a9775b697a70028"
   },
@@ -269,7 +272,7 @@
       "completedEnglishChapters": 1,
       "partialChapters": 8,
       "pendingChapters": 0,
-      "exerciseRecords": 746,
+      "exerciseRecords": 748,
       "verifiedNumberedQuestions": 69,
       "verifiedTasks": 86,
       "wholeGradeQuestionDenominator": null,
@@ -8173,7 +8176,7 @@
                   "url": "../index.html?class=9&question=g9-ch5-ex5.2-q2",
                   "englishAvailable": true,
                   "tamilAvailable": true,
-                  "recordSha256": "fb3d2b4f6f9e32db685d09520ddeca61613ba9369c680de7c542650dc758a418",
+                  "recordSha256": "8e201513b0f34e3426ffcda4194c9cdee97651334d01157bd58db3c3143245dc",
                   "verified": false
                 },
                 {
@@ -8182,7 +8185,7 @@
                   "url": "../index.html?class=9&question=g9-ch5-ex5.2-q3",
                   "englishAvailable": true,
                   "tamilAvailable": true,
-                  "recordSha256": "9a4cf20c6ab2ede4a11e118259d0210c15a3715bb39d6784e89f5f5fc6f7f9b6",
+                  "recordSha256": "1bbbbfd6f77c18a83d0736a25598542659c361e079afe8792a41fa8786d6d4ab",
                   "verified": false
                 },
                 {
@@ -8191,7 +8194,7 @@
                   "url": "../index.html?class=9&question=g9-ch5-ex5.2-q5",
                   "englishAvailable": true,
                   "tamilAvailable": true,
-                  "recordSha256": "b306ee55cde91e8d45f6354eb6490669216085aaa0690632372e3954b278cdcd",
+                  "recordSha256": "b2c11d4c18999778cd779ba4f520d7744c83fe06049b76f03067db94ca692560",
                   "verified": false
                 },
                 {
@@ -8200,7 +8203,7 @@
                   "url": "../index.html?class=9&question=g9-ch5-ex5.2-q6",
                   "englishAvailable": true,
                   "tamilAvailable": true,
-                  "recordSha256": "8cdeafe758756e131ba62e0dd0cc6f168cf2142337ed196f73201aca3b0d6f5e",
+                  "recordSha256": "a5b7cb5fccbde905bb3f4f09c39fe781f249c740dafbd6c33e60d8f6e8633b9d",
                   "verified": false
                 },
                 {
@@ -8209,7 +8212,7 @@
                   "url": "../index.html?class=9&question=g9-ch5-ex5.2-q7",
                   "englishAvailable": true,
                   "tamilAvailable": true,
-                  "recordSha256": "b3ad67c181545a505a6949d05aa16c8558f28562bc94778cb9ff81c3c70cb2f9",
+                  "recordSha256": "8f5b1e4600e048107fe1c71a4152674d6d9ca31b3c35395238a108ceafdce1af",
                   "verified": false
                 },
                 {
@@ -8218,7 +8221,7 @@
                   "url": "../index.html?class=9&question=g9-ch5-ex5.2-q8",
                   "englishAvailable": true,
                   "tamilAvailable": true,
-                  "recordSha256": "2488944c33558fe6ebf21596918b11b7211044705a0064688dbbfed3d4e22e2c",
+                  "recordSha256": "3d0f767aface7acfbc3327b60d283cee302df25b5843a3d4cff342e679a15331",
                   "verified": false
                 },
                 {
@@ -8227,7 +8230,7 @@
                   "url": "../index.html?class=9&question=g9-ch5-ex5.2-q9",
                   "englishAvailable": true,
                   "tamilAvailable": true,
-                  "recordSha256": "b5a91bdd6150f09287fd3d7b17ab0c007836498085429718f0701a6263b27f2b",
+                  "recordSha256": "3d656ab1f792c2676a5c2f5dc52ab40f63c42a562014f8f8bfd0a9ad3b2d7aed",
                   "verified": false
                 },
                 {
@@ -8236,7 +8239,7 @@
                   "url": "../index.html?class=9&question=g9-ch5-ex5.2-q11",
                   "englishAvailable": true,
                   "tamilAvailable": true,
-                  "recordSha256": "31944e92a934000694ed527180935e82bb07215872b4ef7aae1c238e7f52767d",
+                  "recordSha256": "7b47c93f375968bf7fca706dfb5dff313fbe14965b5fb2c55cb49f65f5c2cf9a",
                   "verified": false
                 },
                 {
@@ -8788,7 +8791,7 @@
         {
           "number": "6",
           "title": "Trigonometry",
-          "exerciseRecords": 47,
+          "exerciseRecords": 49,
           "completeEnglish": false,
           "completionBasis": "Incomplete or denominator unknown",
           "verifiedNumberedQuestions": 0,
@@ -9329,6 +9332,24 @@
                   "englishAvailable": true,
                   "tamilAvailable": true,
                   "recordSha256": "1c748e265bd2f6d37fcbd2c72c350adc58df321b109752f7adfd8f3677f89447",
+                  "verified": false
+                },
+                {
+                  "id": "c9-exercise-6-5-q5",
+                  "label": "Exercise 6.5 · Q5",
+                  "url": "../index.html?class=9&question=c9-exercise-6-5-q5",
+                  "englishAvailable": true,
+                  "tamilAvailable": true,
+                  "recordSha256": "eccb6a5c396fe5bcaa195198c5bede51a8946b2270e2cd452e55a92544efa3ea",
+                  "verified": false
+                },
+                {
+                  "id": "c9-exercise-6-5-q6",
+                  "label": "Exercise 6.5 · Q6",
+                  "url": "../index.html?class=9&question=c9-exercise-6-5-q6",
+                  "englishAvailable": true,
+                  "tamilAvailable": true,
+                  "recordSha256": "9901e907beda60530a5ece1ab1c1f162253fa18059e72566100c72b9be388c08",
                   "verified": false
                 }
               ],
@@ -20353,8 +20374,8 @@
                   "label": "Exercise 7.1 · Q1",
                   "url": "../index.html?class=10&question=c10-7-ex7-1-q1",
                   "englishAvailable": true,
-                  "tamilAvailable": false,
-                  "recordSha256": "a3e2e0a063ea599f85e9c95a3a7e536ddba9774349d1e6dd7e93b3b584fa0c02",
+                  "tamilAvailable": true,
+                  "recordSha256": "16b70a54c0d358263040b0bfa4a6f1ac84cd91b8841fc777b6fc86b06b5c9d37",
                   "verified": false
                 },
                 {
@@ -20362,8 +20383,8 @@
                   "label": "Exercise 7.1 · Q2",
                   "url": "../index.html?class=10&question=c10-7-ex7-1-q2",
                   "englishAvailable": true,
-                  "tamilAvailable": false,
-                  "recordSha256": "bd745bccf1eccf76e226e5b43e1d3a78c02ed1ded756076f10e68b37e8c50baa",
+                  "tamilAvailable": true,
+                  "recordSha256": "a74a28d44c3df302fd86a89f9a9460c94c360f92d5b1751a1a41ac36644fc9a2",
                   "verified": false
                 },
                 {
@@ -20371,8 +20392,8 @@
                   "label": "Exercise 7.1 · Q3",
                   "url": "../index.html?class=10&question=c10-7-ex7-1-q3",
                   "englishAvailable": true,
-                  "tamilAvailable": false,
-                  "recordSha256": "f51fd18d40e792e927913d368dbafb8ddfe239a8f96f1bcb3263e3edcfd068b1",
+                  "tamilAvailable": true,
+                  "recordSha256": "092524f85074f38ac4d03511588526410296141655529a316760413bac051843",
                   "verified": false
                 },
                 {
@@ -20380,8 +20401,8 @@
                   "label": "Exercise 7.1 · Q4",
                   "url": "../index.html?class=10&question=c10-7-ex7-1-q4",
                   "englishAvailable": true,
-                  "tamilAvailable": false,
-                  "recordSha256": "14826032c8800cc46c48b30339f3a5e246b8fb222c411e39ce0fded9d14c9d05",
+                  "tamilAvailable": true,
+                  "recordSha256": "7b42a5cf53d002d318faa3ba851d775e215bc564f37303468cde7381c81f64d4",
                   "verified": false
                 },
                 {
@@ -20389,8 +20410,8 @@
                   "label": "Exercise 7.1 · Q5",
                   "url": "../index.html?class=10&question=c10-7-ex7-1-q5",
                   "englishAvailable": true,
-                  "tamilAvailable": false,
-                  "recordSha256": "c011a6a2fdfcb261e0d49ee2ce8d865b65e6c4acae3fe4967b4796cdfde94567",
+                  "tamilAvailable": true,
+                  "recordSha256": "b0789d459ebcbdc9130a32b23243c8b8876656c4b2d1ae2e8a686d5a7d98861d",
                   "verified": false
                 },
                 {
@@ -20398,8 +20419,8 @@
                   "label": "Exercise 7.1 · Q6",
                   "url": "../index.html?class=10&question=c10-7-ex7-1-q6",
                   "englishAvailable": true,
-                  "tamilAvailable": false,
-                  "recordSha256": "2eaae300a1815af6fbc293d83ceae0e81effc6a3ab05465ace8adaac56f9a912",
+                  "tamilAvailable": true,
+                  "recordSha256": "707f45ac7dd710e6a9a3deb21fd0ba328b131dac783b9f3aba8f4f94f11518cd",
                   "verified": false
                 },
                 {
@@ -20407,8 +20428,8 @@
                   "label": "Exercise 7.1 · Q7",
                   "url": "../index.html?class=10&question=c10-7-ex7-1-q7",
                   "englishAvailable": true,
-                  "tamilAvailable": false,
-                  "recordSha256": "e7fb3016feffd718c2956bfd60c94217d98d13153ea457714e45b26fa4470ebb",
+                  "tamilAvailable": true,
+                  "recordSha256": "bbcb2d8bbcc6b96d76ac19ea8b05833972f834194d928e23a15ad0cb32307f4f",
                   "verified": false
                 },
                 {
@@ -20416,8 +20437,8 @@
                   "label": "Exercise 7.1 · Q8",
                   "url": "../index.html?class=10&question=c10-7-ex7-1-q8",
                   "englishAvailable": true,
-                  "tamilAvailable": false,
-                  "recordSha256": "41380976f283e413e0f6becccb00dcdbff85ba9d6c45ccbf0f15b7f2f818acfd",
+                  "tamilAvailable": true,
+                  "recordSha256": "b2975a4de2ea5dd0949c95959427d2802e75f8109d231e5b2949ce7c6519910d",
                   "verified": false
                 },
                 {
@@ -20425,8 +20446,8 @@
                   "label": "Exercise 7.1 · Q9",
                   "url": "../index.html?class=10&question=c10-7-ex7-1-q9",
                   "englishAvailable": true,
-                  "tamilAvailable": false,
-                  "recordSha256": "bd42987be7f1498feca42019c18344701219f4b2ddfc21f55e99b8455ca8ae00",
+                  "tamilAvailable": true,
+                  "recordSha256": "4500793d9dfa38822294e9a63fdc3b27261bc63cdcde7985a6d5c39b2db1db50",
                   "verified": false
                 },
                 {
@@ -20434,8 +20455,8 @@
                   "label": "Exercise 7.1 · Q10",
                   "url": "../index.html?class=10&question=c10-7-ex7-1-q10",
                   "englishAvailable": true,
-                  "tamilAvailable": false,
-                  "recordSha256": "6d53cf5ac5dbf83f1e011ece1fa8c709615f4306cfff249575459b24f2fe49b6",
+                  "tamilAvailable": true,
+                  "recordSha256": "fc39e3cfc4255afd2ab2e2ecbeccaba56c9e8a0894995980465b85b734959ecb",
                   "verified": false
                 }
               ],
@@ -28783,7 +28804,9 @@
         "c9-exercise-6-5-q7",
         "c9-exercise-6-5-q8",
         "c9-exercise-6-5-q9",
-        "c9-exercise-6-5-q10"
+        "c9-exercise-6-5-q10",
+        "c9-exercise-6-5-q5",
+        "c9-exercise-6-5-q6"
       ],
       "scope": [],
       "status": "Awaiting verification",
