@@ -1,6 +1,7 @@
 'use strict';
 
 const assert = require('node:assert/strict');
+const {execFileSync} = require('node:child_process');
 const fs = require('node:fs/promises');
 const http = require('node:http');
 const os = require('node:os');
@@ -9,69 +10,48 @@ const {setTimeout: delay} = require('node:timers/promises');
 const {chromium} = require('playwright');
 const {buildStudentRelease} = require('./build_student_release.cjs');
 const {launchOptions} = require('./dashboard_test_support.cjs');
-const {adapt} = (() => {
-  // Use python adapt_cloudflare_release.py via child_process when needed, or test both layouts.
-  return {};
-})();
 
+const repo = path.resolve(__dirname, '../..');
 const site = path.resolve(__dirname, '..');
+const LEGACY_TRIGGLE_COMMIT = 'd00543c';
 const ready = page => page.locator('body:not(.ver-starting)').waitFor();
 
-function oldTriggleShell(release) {
-  return `<!doctype html>
-<html lang="en" data-student-release="old-triggle-v1">
-<head>
-<meta charset="utf-8">
-<title>Triggle — Classes 9 &amp; 10</title>
-</head>
-<body>
-<h1 id="brand">Triggle</h1>
-<p id="status">Old Triggle cached shell</p>
-<script>
-  try {
-    const saved = new URLSearchParams(location.search).get('lang') || localStorage.getItem('triggle-language');
-    if (saved === 'ta' || saved === '"ta"') document.documentElement.lang = 'ta';
-  } catch {}
-  if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('./service-worker.js', {updateViaCache: 'none'}).catch(() => {});
-  }
-</script>
-</body>
-</html>`;
+async function buildCommitRelease(commit, outDir) {
+  const srcDir = path.join(outDir, 'src');
+  const staged = path.join(outDir, 'staged');
+  await fs.mkdir(srcDir, {recursive: true});
+  await fs.mkdir(path.join(staged, 'site'), {recursive: true});
+  const tarPath = path.join(outDir, 'src.tar');
+  execFileSync('git', ['archive', '--output=' + tarPath, commit, 'index.html', 'site'], {cwd: repo, stdio: 'inherit'});
+  execFileSync('tar', ['-xf', tarPath, '-C', srcDir]);
+  await fs.rm(tarPath, {force: true});
+  await fs.cp(path.join(srcDir, 'index.html'), path.join(staged, 'index.html'));
+  await fs.cp(path.join(srcDir, 'site'), path.join(staged, 'site'), {recursive: true});
+  execFileSync(process.execPath, [path.join(srcDir, 'site/tools/build_student_release.cjs'), path.join(staged, 'site')], {stdio: 'inherit'});
+  execFileSync('python3', [path.join(srcDir, 'site/tools/adapt_cloudflare_release.py'), staged], {stdio: 'inherit'});
+  return staged;
 }
 
-function oldTriggleWorker(release) {
-  const chapterAsset = release.chapters['g10-ch6'].at(-1);
-  return `
-    const shell = new URL('./', self.registration.scope).href;
-    const cacheName = 'triggle-lightspeed-old-triggle';
-    self.addEventListener('install', event => event.waitUntil((async () => {
-      const cache = await caches.open(cacheName);
-      await cache.put(shell, await fetch(shell, {cache: 'reload'}));
-      await cache.add(${JSON.stringify(chapterAsset)});
-      await self.skipWaiting();
-    })()));
-    self.addEventListener('activate', event => event.waitUntil(self.clients.claim()));
-    self.addEventListener('fetch', event => {
-      if (event.request.mode === 'navigate') {
-        event.respondWith(caches.open(cacheName).then(cache => cache.match(shell)));
-      }
-    });
-  `;
+function makeVersionedVariant(html, worker, fromVer, toVer) {
+  return {
+    version: toVer,
+    html: html.replaceAll(fromVer, toVer),
+    worker: worker.replaceAll(fromVer, toVer),
+  };
 }
 
-async function serveMigrationHost(root) {
-  const newHtml = await fs.readFile(path.join(root, 'site/index.html'), 'utf8');
-  const newWorker = await fs.readFile(path.join(root, 'site/service-worker.js'), 'utf8');
-  const release = JSON.parse(newWorker.match(/^const release = (.+);$/m)[1]);
-  const legacyHtml = oldTriggleShell(release);
-  const legacyWorker = oldTriggleWorker(release);
+async function createMultiReleaseServer(legacyRoot, currentRoot) {
+  const newHtml = await fs.readFile(path.join(currentRoot, 'site/index.html'), 'utf8');
+  const newWorker = await fs.readFile(path.join(currentRoot, 'site/service-worker.js'), 'utf8');
+  const v1 = JSON.parse(newWorker.match(/^const release = (.+);$/m)[1]);
 
-  let mode = 'old-triggle'; // 'old-triggle' | 'samacheer-v1' | 'samacheer-v2' | 'mismatched'
-  const v2Version = release.version.replace(/^./, c => c === 'f' ? 'e' : 'f');
-  const v2Html = newHtml.replaceAll(release.version, v2Version);
-  const v2Worker = newWorker.replaceAll(release.version, v2Version);
+  const v2 = makeVersionedVariant(newHtml, newWorker, v1.version, '2222222222222222');
+  const v3 = makeVersionedVariant(newHtml, newWorker, v1.version, '3333333333333333');
+  const v4 = makeVersionedVariant(newHtml, newWorker, v1.version, '4444444444444444');
+  const broken = makeVersionedVariant(newHtml, newWorker, v1.version, 'bbbbbbbbbbbbbbbb');
+  const brokenWorker = broken.worker.replace(v1.shell[0], './assets/interrupted-download.css');
 
+  let active = 'legacy'; // 'legacy' | 'v1' | 'v2' | 'v3' | 'v4' | 'mismatched' | 'interrupted'
   const types = {
     '.html': 'text/html', '.js': 'application/javascript', '.json': 'application/json',
     '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp',
@@ -86,25 +66,40 @@ async function serveMigrationHost(root) {
       res.writeHead(308, {Location: '/site/' + search}).end();
       return;
     }
+    if (pathname === '/site') {
+      res.writeHead(308, {Location: '/site/' + search}).end();
+      return;
+    }
+    if (pathname === '/site/assets/interrupted-download.css') {
+      res.writeHead(500).end('Simulated interrupted download');
+      return;
+    }
     if (pathname === '/site/service-worker.js') {
-      const body = mode === 'old-triggle' ? legacyWorker : (mode === 'samacheer-v2' ? v2Worker : newWorker);
+      let body;
+      if (active === 'legacy') body = await fs.readFile(path.join(legacyRoot, 'site/service-worker.js'), 'utf8');
+      else if (active === 'v1') body = newWorker;
+      else if (active === 'v2' || active === 'mismatched') body = v2.worker;
+      else if (active === 'v3') body = v3.worker;
+      else if (active === 'v4') body = v4.worker;
+      else if (active === 'interrupted') body = brokenWorker;
       res.writeHead(200, {'Content-Type': types['.js']}).end(body);
       return;
     }
-    if (pathname === '/site/' || pathname === '/site') {
-      if (pathname === '/site') {
-        res.writeHead(308, {Location: '/site/' + search}).end();
-        return;
-      }
-      const body = mode === 'old-triggle'
-        ? legacyHtml
-        : (mode === 'samacheer-v2' || mode === 'mismatched' ? v2Html : newHtml);
+    if (pathname === '/site/') {
+      let body;
+      if (active === 'legacy') body = await fs.readFile(path.join(legacyRoot, 'site/index.html'), 'utf8');
+      else if (active === 'v1' || active === 'mismatched') body = newHtml; // mismatched serves v1 HTML with v2 SW!
+      else if (active === 'v2') body = v2.html;
+      else if (active === 'v3') body = v3.html;
+      else if (active === 'v4') body = v4.html;
+      else if (active === 'interrupted') body = broken.html;
       res.writeHead(200, {'Content-Type': types['.html']}).end(body);
       return;
     }
-    const file = path.resolve(root, '.' + pathname);
+    const rootDir = active === 'legacy' ? legacyRoot : currentRoot;
+    const file = path.resolve(rootDir, '.' + pathname);
     try {
-      assert(file.startsWith(root + path.sep));
+      assert(file.startsWith(rootDir + path.sep));
       const body = await fs.readFile(file);
       res.writeHead(200, {'Content-Type': types[path.extname(file)] || 'application/octet-stream'}).end(body);
     } catch {
@@ -115,113 +110,197 @@ async function serveMigrationHost(root) {
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   return {
     base: `http://127.0.0.1:${server.address().port}/site/`,
-    release,
-    v2Version,
-    setMode(next) { mode = next; },
+    versions: {v1: v1.version, v2: v2.version, v3: v3.version, v4: v4.version},
+    setMode(next) { active = next; },
     close: () => new Promise(resolve => server.close(resolve)),
   };
 }
 
+async function pollUntil(fn, timeoutMs = 20000, label = 'condition') {
+  const deadline = Date.now() + timeoutMs;
+  while (Date.now() < deadline) {
+    try {
+      if (await fn()) return;
+    } catch {}
+    await delay(100);
+  }
+  throw new Error('Timed out waiting for ' + label);
+}
+
 async function run() {
-  const temp = await fs.mkdtemp(path.join(os.tmpdir(), 'triggle-launchguard-'));
+  let hasLegacyCommit = true;
+  try {
+    execFileSync('git', ['cat-file', '-e', `${LEGACY_TRIGGLE_COMMIT}^{commit}`], {cwd: repo, stdio: 'ignore'});
+  } catch {
+    hasLegacyCommit = false;
+  }
+  if (!hasLegacyCommit) {
+    console.log(`SKIP full git-history artifact build (${LEGACY_TRIGGLE_COMMIT} not in shallow clone)`);
+    return;
+  }
+
+  const temp = await fs.mkdtemp(path.join(os.tmpdir(), 'triggle-phoenix-'));
   let host;
   let browser;
   try {
-    const stagedSite = path.join(temp, 'site');
-    await fs.cp(site, stagedSite, {recursive: true});
-    await fs.cp(path.resolve(site, '..', 'index.html'), path.join(temp, 'index.html'));
-    buildStudentRelease(stagedSite);
-    const {execFileSync} = require('node:child_process');
-    execFileSync('python3', [path.join(site, 'tools/adapt_cloudflare_release.py'), temp], {stdio: 'inherit'});
+    const legacyDir = await buildCommitRelease(LEGACY_TRIGGLE_COMMIT, path.join(temp, 'legacy'));
+    const currentDir = path.join(temp, 'current');
+    await fs.mkdir(path.join(currentDir, 'site'), {recursive: true});
+    await fs.cp(path.resolve(repo, 'index.html'), path.join(currentDir, 'index.html'));
+    await fs.cp(site, path.join(currentDir, 'site'), {recursive: true});
+    buildStudentRelease(path.join(currentDir, 'site'));
+    execFileSync('python3', [path.join(site, 'tools/adapt_cloudflare_release.py'), currentDir], {stdio: 'inherit'});
 
-    host = await serveMigrationHost(temp);
+    host = await createMultiReleaseServer(legacyDir, currentDir);
     browser = await chromium.launch(launchOptions());
     const context = await browser.newContext({viewport: {width: 390, height: 844}, isMobile: true, hasTouch: true});
     const page = await context.newPage();
 
-    // 1. Install the OLD Triggle release (no Launchguard, non-redirected cache-first shell)
+    // 1. Install REAL previous Triggle production release (d00543c)
     await page.goto(host.base);
+    await ready(page);
     await page.waitForFunction(() => navigator.serviceWorker.controller?.state === 'activated');
-    assert.equal(await page.locator('#brand').innerText(), 'Triggle');
+    assert.equal(await page.locator('.home-wordmark b').innerText(), 'Triggle.');
+    // Save Tamil preference, learned progress, and download g10-ch6 offline in old Triggle
+    await page.locator('#langTa').click();
+    await page.goto(host.base + '?class=9&question=g9-ch3-ex3.2-q1-i');
+    await ready(page);
+    await page.locator('#markDone').evaluate(el => el.click());
+    await page.goto(host.base + '?class=10&chapter=g10-ch6&section=concepts&concept=0');
+    await ready(page);
+    await page.locator('html[data-offline-ready="true"]').waitFor({timeout: 30000});
+    const legacyVersion = await page.locator('html').getAttribute('data-student-release');
+    assert(legacyVersion && legacyVersion !== host.versions.v1);
 
-    // Save student progress and Tamil language preference under old Triggle
-    await page.evaluate(() => {
-      localStorage.setItem('triggle-language', 'ta');
-      localStorage.setItem('triggle.learned.v119', JSON.stringify(['g9-ch3-ex3.2-q1-i']));
-    });
-
-    // 2. Deploy Samacheer Maths v1 while user is on old Triggle (normal browsing reopen)
-    host.setMode('samacheer-v1');
-    await page.reload();
-    // Old Triggle SW initially serves old Triggle, but new SW installs, migrates g10-ch6, and skips waiting!
-    for (let i = 0; i < 100; i++) {
-      const done = await page.evaluate(async v => {
+    // 2. Deploy Samacheer Maths v1 while user reopens in normal browsing
+    host.setMode('v1');
+    await page.goto(host.base);
+    await pollUntil(async () => {
+      return await page.evaluate(async v1 => {
         const reg = await navigator.serviceWorker.getRegistration();
         const keys = await caches.keys();
         return reg?.active?.state === 'activated' && !reg.waiting && !reg.installing &&
-          keys.length === 1 && keys[0] === 'triggle-lightspeed-' + v &&
+          keys.length === 1 && keys[0] === 'triggle-lightspeed-' + v1 &&
           navigator.serviceWorker.controller === reg.active;
-      }, host.release.version).catch(() => false);
-      if (done) break;
-      if (i === 99) throw new Error('Timed out waiting for Samacheer Maths SW to replace old Triggle SW');
-      await delay(100);
-    }
+      }, host.versions.v1);
+    }, 30000, 'real Triggle d00543c -> Samacheer Maths v1 SW takeover');
 
-    // Next normal navigation/reload now serves Samacheer Maths (without manual cache clear!)
+    // Next normal navigation/reload serves Samacheer Maths with progress, Tamil, and offline g10-ch6 preserved
     await page.reload();
     await ready(page);
-    assert.equal(await page.locator('html').getAttribute('data-student-release'), host.release.version);
+    assert.equal(await page.locator('html').getAttribute('data-student-release'), host.versions.v1);
     assert.equal(await page.locator('.home-wordmark b').innerText(), 'Samacheermaths');
     assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
     assert.deepEqual(await page.evaluate(() => JSON.parse(localStorage.getItem('triggle.learned.v119'))), ['g9-ch3-ex3.2-q1-i']);
-    console.log('PASS Launchguard 1: Old Triggle release automatically migrated to Samacheer Maths with progress & Tamil preserved');
-
-    // Verify previously downloaded offline chapter (g10-ch6) works offline after migration
     await context.setOffline(true);
-    await page.goto(host.base + '?class=10&chapter=g10-ch6&section=concepts&concept=0&lang=ta');
+    await page.goto(host.base + '?class=10&chapter=g10-ch6&section=concepts&concept=0');
     await ready(page);
     await page.locator('#chapterSectionContent [data-detail-view]:not([hidden])').waitFor();
     await context.setOffline(false);
-    console.log('PASS Launchguard 2: Previously downloaded offline lesson (g10-ch6) survived Triggle -> Samacheer Maths migration');
+    console.log('PASS Phoenix 1: Real d00543c Triggle production artifact -> Samacheer Maths migration (progress, Tamil & offline g10-ch6 preserved)');
 
-    // 3. Verify mismatched shell/worker version is rejected without mixing releases
+    // 3. Verify interrupted download & mismatched release version are rejected atomically
     await page.goto(host.base);
     await ready(page);
+    for (const badMode of ['interrupted', 'mismatched']) {
+      host.setMode(badMode);
+      await page.evaluate(async () => {
+        const reg = await navigator.serviceWorker.ready;
+        await reg.update().catch(() => {});
+        const inst = reg.installing;
+        if (inst && inst.state !== 'redundant') {
+          await new Promise(resolve => inst.addEventListener('statechange', () => {
+            if (inst.state === 'redundant') resolve();
+          }));
+        }
+      });
+      const state = await page.evaluate(async () => ({
+        ver: document.documentElement.getAttribute('data-student-release'),
+        keys: await caches.keys(),
+        waiting: Boolean((await navigator.serviceWorker.ready).waiting),
+      }));
+      assert.equal(state.ver, host.versions.v1);
+      assert.deepEqual(state.keys, ['triggle-lightspeed-' + host.versions.v1]);
+      assert.equal(state.waiting, false);
+    }
+    console.log('PASS Phoenix 2: Interrupted download and mismatched shell/SW release rejected atomically without mixing versions');
 
-    // 4. Future release update (Samacheer Maths v1 -> v2) auto-detects on online/visibility return, activates, and reloads ONCE
-    let v2Navigations = 0;
-    page.on('load', () => { v2Navigations++; });
-    host.setMode('samacheer-v2');
-    await Promise.all([
-      page.waitForEvent('load'),
-      page.evaluate(() => {
-        window.dispatchEvent(new Event('online'));
-      }),
-    ]);
-    for (let i = 0; i < 100; i++) {
-      const done = await page.evaluate(async v2 => {
+    // 4. Active interaction deferral + Multi-tab coordination
+    const tab2 = await context.newPage();
+    await tab2.goto(host.base + '?class=10&question=c10-4-ex4-1-q1-i');
+    await ready(tab2);
+    // Open diagram modal in Tab 2 so Tab 2 is actively busy
+    await tab2.locator('#inlineFigureOpen').click();
+    await tab2.locator('#figureDialog[open]').waitFor();
+
+    let tab1Loads = 0;
+    let tab2Loads = 0;
+    page.on('load', () => { tab1Loads++; });
+    tab2.on('load', () => { tab2Loads++; });
+
+    host.setMode('v2');
+    await page.evaluate(async () => {
+      const reg = await navigator.serviceWorker.ready;
+      await reg.update();
+    });
+    await pollUntil(() => page.evaluate(async () => Boolean((await navigator.serviceWorker.ready).waiting)), 15000, 'v2 waiting while Tab 2 has open diagram');
+    await delay(500);
+    assert.equal(tab1Loads, 0, 'Tab 1 must not reload while Tab 2 is busy');
+    assert.equal(tab2Loads, 0, 'Tab 2 must not be interrupted while diagram dialog is open');
+
+    // Close diagram dialog in Tab 2 -> both tabs coordinate activation and reload cleanly ONCE
+    await tab2.locator('#closeDiagram').click();
+    await pollUntil(async () => {
+      const [ok1, ok2] = await Promise.all([
+        page.evaluate(v2 => document.documentElement.getAttribute('data-student-release') === v2, host.versions.v2).catch(() => false),
+        tab2.evaluate(v2 => document.documentElement.getAttribute('data-student-release') === v2, host.versions.v2).catch(() => false),
+      ]);
+      return ok1 && ok2;
+    }, 20000, 'both tabs to coordinate activation and reload to v2');
+    await delay(400);
+    assert.equal(tab1Loads, 1, 'Tab 1 must reload exactly once');
+    assert.equal(tab2Loads, 1, 'Tab 2 must reload exactly once');
+    await tab2.close();
+    console.log('PASS Phoenix 3: Multi-tab coordination deferred v2 while diagram modal was open, then refreshed both tabs once');
+
+    // 5. Three consecutive upgrades (v2 -> v3 -> v4) + offline recovery + loop guard
+    for (const [mode, ver] of [['v3', host.versions.v3], ['v4', host.versions.v4]]) {
+      let loads = 0;
+      const onLoad = () => { loads++; };
+      page.on('load', onLoad);
+      host.setMode(mode);
+      await Promise.all([
+        page.waitForEvent('load'),
+        page.evaluate(() => window.dispatchEvent(new Event('online'))),
+      ]);
+      await pollUntil(() => page.evaluate(async v => {
         const reg = await navigator.serviceWorker.getRegistration();
         const keys = await caches.keys();
-        return document.documentElement.getAttribute('data-student-release') === v2 &&
-          keys.length === 1 && keys[0] === 'triggle-lightspeed-' + v2 &&
+        return document.documentElement.getAttribute('data-student-release') === v &&
+          keys.length === 1 && keys[0] === 'triggle-lightspeed-' + v &&
           reg?.active?.state === 'activated' && navigator.serviceWorker.controller === reg.active;
-      }, host.v2Version).catch(() => false);
-      if (done) break;
-      if (i === 99) throw new Error('Timed out waiting for Samacheer Maths v2');
-      await delay(100);
+      }, ver), 20000, 'upgrade to ' + mode);
+      await ready(page);
+      await delay(300);
+      page.off('load', onLoad);
+      assert.equal(loads, 1, `Expected 1 reload for ${mode}, got ${loads}`);
     }
+
+    // Verify offline recovery after 3 consecutive upgrades (v1 -> v2 -> v3 -> v4)
+    await context.setOffline(true);
+    await page.goto(host.base + '?class=10&chapter=g10-ch6&section=concepts&concept=0');
     await ready(page);
-    await delay(500);
-    assert.equal(v2Navigations, 1, 'Expected exactly 1 automatic reload for v1 -> v2, got ' + v2Navigations);
+    await page.locator('#chapterSectionContent [data-detail-view]:not([hidden])').waitFor();
+    assert.equal(await page.locator('html').getAttribute('data-student-release'), host.versions.v4);
     assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
     assert.deepEqual(await page.evaluate(() => JSON.parse(localStorage.getItem('triggle.learned.v119'))), ['g9-ch3-ex3.2-q1-i']);
-    console.log('PASS Launchguard 3: Future Samacheer Maths v1 -> v2 auto-detected, activated, and reloaded once');
+    await context.setOffline(false);
+    console.log('PASS Phoenix 4: Three consecutive upgrades (v1->v2->v3->v4) preserved offline chapter, progress, and Tamil');
 
-    // 5. Verify infinite reload loop guard in sessionStorage
-    let loopNavigations = 0;
-    page.on('load', () => { loopNavigations++; });
+    // Verify infinite reload loop guard
+    let loopLoads = 0;
+    page.on('load', () => { loopLoads++; });
     await page.evaluate(() => {
-      // Simulate a rapid repeated controllerchange on the same version within 15s
       sessionStorage.setItem('triggle.sw.reloaded.v1', JSON.stringify({
         version: document.documentElement.dataset.studentRelease,
         at: Date.now(),
@@ -230,8 +309,8 @@ async function run() {
       navigator.serviceWorker.dispatchEvent(new Event('controllerchange'));
     });
     await delay(400);
-    assert.equal(loopNavigations, 0, 'Loop guard must block repeated reload for the same release within 15s');
-    console.log('PASS Launchguard 4: Infinite reload loop guard prevented duplicate reload');
+    assert.equal(loopLoads, 0, 'Loop guard must block repeated reload for the same release');
+    console.log('PASS Phoenix 5: Infinite reload loop guard verified');
 
     await context.close();
   } finally {

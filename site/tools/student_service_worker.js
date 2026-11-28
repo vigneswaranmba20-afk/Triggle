@@ -118,6 +118,30 @@ async function matchesRelease(response) {
     (await response.clone().text()).includes('data-student-release="' + release.version + '"');
 }
 
+async function canActivateNow() {
+  const windows = await self.clients.matchAll({type: 'window', includeUncontrolled: true});
+  if (!windows.length) return true;
+  const responses = await Promise.all(windows.map(client => new Promise(resolve => {
+    const channel = new MessageChannel();
+    const timer = setTimeout(() => {
+      channel.port1.close();
+      resolve({legacy: true});
+    }, 250);
+    channel.port1.onmessage = event => {
+      clearTimeout(timer);
+      channel.port1.close();
+      resolve(event.data || {busy: false});
+    };
+    try {
+      client.postMessage({type: 'triggle-update-ready', version: release.version}, [channel.port2]);
+    } catch {
+      clearTimeout(timer);
+      resolve({legacy: true});
+    }
+  })));
+  return responses.every(res => res.legacy || !res.busy);
+}
+
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const current = await cache();
@@ -130,9 +154,9 @@ self.addEventListener('install', event => {
       await current.addAll(shellAssets);
       await current.put(shell, response);
       // Migrate previously opened chapters before taking over so offline lessons
-      // remain available, then activate immediately without waiting for tab close.
+      // remain available, then activate immediately unless a Launchguard client is busy.
       await carryForward(current);
-      await self.skipWaiting();
+      if (await canActivateNow()) await self.skipWaiting();
     } catch (error) {
       await caches.delete(cacheName);
       throw error;
