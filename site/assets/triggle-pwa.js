@@ -164,7 +164,9 @@
   let lastInteractionAt = 0;
   let idleTimer;
   let registrationPromise;
-  const tabId = Math.random().toString(36).slice(2);
+  const tabId = (typeof crypto === 'object' && typeof crypto.randomUUID === 'function')
+    ? crypto.randomUUID()
+    : 'tab-' + Date.now() + '-' + String(performance.now()).replace('.', '');
   const channel = typeof BroadcastChannel === 'function' ? new BroadcastChannel('triggle-launchguard') : null;
   const peerBusy = new Map();
 
