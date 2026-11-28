@@ -871,22 +871,13 @@ body.ver-glyph.textbook-reader #questionNavDock #questionJump {
       max(var(--ver-space-2), env(safe-area-inset-left)) !important;
     gap: var(--ver-space-1) !important;
   }
-  body.ver-glyph:not(.home-active) .appbar .brand-mobile {
-    container-type: inline-size;
-    overflow: hidden;
-  }
+  body.ver-glyph:not(.home-active) .appbar .brand-mobile { overflow: hidden; }
   body.ver-glyph:not(.home-active) .appbar .brand-mobile .logo { flex: 0 0 auto; }
   body.ver-glyph:not(.home-active) .appbar .brand-mobile b {
     display: block;
     font-size: clamp(.9375rem, .75rem + 1vw, 1.125rem);
     letter-spacing: -.045em;
     white-space: nowrap;
-  }
-  @container (max-width: 12.5rem) {
-    body.ver-glyph:not(.home-active) .appbar .brand-mobile b { font-size: .875rem !important; }
-  }
-  @container (max-width: 10rem) {
-    body.ver-glyph:not(.home-active) .appbar .brand-mobile b { display: none; }
   }
   body.ver-glyph:not(.home-active) .appbar :is(.browse-button, .home-link) {
     display: inline-grid;
@@ -926,6 +917,7 @@ body.ver-glyph.textbook-reader #questionNavDock #questionJump {
 }
 
 @media (max-width: 430px) {
+  body.ver-glyph:not(.home-active) .appbar .brand-mobile b { display: none; }
   .ver-glyph .ver-question-identity .ver-emblem { inline-size: 2rem; block-size: 2rem; }
   .ver-glyph .ver-question-identity .ver-icon { --ver-icon: 1.375rem; }
   .ver-glyph.textbook-reader #lessonCard > .question-top { gap: 0 var(--ver-space-1); }
