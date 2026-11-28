@@ -361,9 +361,9 @@
     },
     "c9-exercise-6-5-q6": {
       "step": 0,
-      "expected": "Use complementary-angle identities: sec 20° = cosec(90° − 20°) = cosec 70°, and sec 51° = cosec(90° − 51°) = cosec 49°.",
-      "en": "When two angles add to 90°, secant of one equals cosecant of the other, pairing each factor with its reciprocal sine.",
-      "ta": "இரு கோணங்களின் கூடுதல் 90° எனில், ஒன்றின் sec மதிப்பு மற்றொன்றின் cosec மதிப்புக்குச் சமமாகும்; இதனால் sin உடன் தலைகீழியாக எளிமைப்படுத்தலாம்.",
+      "expected": "Use the complementary-angle identity on the first term: sec 20° = cosec(90° − 20°) = cosec 70°, so 3 sin 70° sec 20° = 3(sin 70° cosec 70°) = 3.",
+      "en": "Since 70° + 20° = 90°, sec 20° = cosec 70° pairs directly with sin 70° to give 3; checking the second term (90° − 51° = 39° ≠ 49°) also reveals the textbook's complementary-pair typo.",
+      "ta": "70° + 20° = 90° என்பதால் sec 20° = cosec 70° என்பது sin 70° உடன் இணைந்து 3 தருகிறது; இரண்டாம் உறுப்பைச் சரிபார்க்கும்போது (90° − 51° = 39° ≠ 49°) பாடநூலின் அச்சுப்பிழையும் தெளிவாகிறது.",
       "concept": "trigComplementary"
     },
     "c9-exercise-6-5-q7": {

@@ -75865,34 +75865,74 @@ const texts={
     },
     " போன்ற அடிப்படைக் கோண மதிப்புடன் ஒப்பிடலாம்."
   ],
-  "Use complementary-angle identities: sec 20° = cosec(90° − 20°) = cosec 70°, and sec 51° = cosec(90° − 51°) = cosec 49°.": [
-    "Use complementary-angle identities: ",
+  "Use the complementary-angle identity on the first term: sec 20° = cosec(90° − 20°) = cosec 70°, so 3 sin 70° sec 20° = 3(sin 70° cosec 70°) = 3.": [
+    "Use the complementary-angle identity on the first term: ",
     {
       "latex": "\\sec 20^{\\circ} = \\operatorname{cosec} \\left(90^{\\circ} - 20^{\\circ}\\right) = \\operatorname{cosec} 70^{\\circ}",
       "fallback": "sec 20° = cosec(90° − 20°) = cosec 70°"
     },
-    ", and ",
+    ", so ",
     {
-      "latex": "\\sec 51^{\\circ} = \\operatorname{cosec} \\left(90^{\\circ} - 51^{\\circ}\\right) = \\operatorname{cosec} 49^{\\circ}",
-      "fallback": "sec 51° = cosec(90° − 51°) = cosec 49°"
+      "latex": "3 \\sin 70^{\\circ} \\sec 20^{\\circ} = 3 \\left(\\sin 70^{\\circ} \\operatorname{cosec} 70^{\\circ}\\right) = 3",
+      "fallback": "3 sin 70° sec 20° = 3(sin 70° cosec 70°) = 3"
     },
     "."
   ],
-  "When two angles add to 90°, secant of one equals cosecant of the other, pairing each factor with its reciprocal sine.": [
-    "When two angles add to ",
+  "Since 70° + 20° = 90°, sec 20° = cosec 70° pairs directly with sin 70° to give 3; checking the second term (90° − 51° = 39° ≠ 49°) also reveals the textbook's complementary-pair typo.": [
+    "Since ",
     {
-      "latex": "90^{\\circ}",
-      "fallback": "90°"
+      "latex": "70^{\\circ} + 20^{\\circ} = 90^{\\circ}",
+      "fallback": "70° + 20° = 90°"
     },
-    ", secant of one equals cosecant of the other, pairing each factor with its reciprocal sine."
+    ",",
+    " ",
+    {
+      "latex": "\\sec 20^{\\circ} = \\operatorname{cosec} 70^{\\circ}",
+      "fallback": "sec 20° = cosec 70°"
+    },
+    " pairs directly with ",
+    {
+      "latex": "\\sin 70^{\\circ}",
+      "fallback": "sin 70°"
+    },
+    " to give ",
+    {
+      "latex": "3",
+      "fallback": "3"
+    },
+    "; checking the second term ",
+    {
+      "latex": "\\left(90^{\\circ} - 51^{\\circ} = 39^{\\circ} \\ne 49^{\\circ}\\right)",
+      "fallback": "(90° − 51° = 39° ≠ 49°)"
+    },
+    " also reveals the textbook's complementary-pair typo."
   ],
-  "இரு கோணங்களின் கூடுதல் 90° எனில், ஒன்றின் sec மதிப்பு மற்றொன்றின் cosec மதிப்புக்குச் சமமாகும்; இதனால் sin உடன் தலைகீழியாக எளிமைப்படுத்தலாம்.": [
-    "இரு கோணங்களின் கூடுதல் ",
+  "70° + 20° = 90° என்பதால் sec 20° = cosec 70° என்பது sin 70° உடன் இணைந்து 3 தருகிறது; இரண்டாம் உறுப்பைச் சரிபார்க்கும்போது (90° − 51° = 39° ≠ 49°) பாடநூலின் அச்சுப்பிழையும் தெளிவாகிறது.": [
     {
-      "latex": "90^{\\circ}",
-      "fallback": "90°"
+      "latex": "70^{\\circ} + 20^{\\circ} = 90^{\\circ}",
+      "fallback": "70° + 20° = 90°"
     },
-    " எனில், ஒன்றின் sec மதிப்பு மற்றொன்றின் cosec மதிப்புக்குச் சமமாகும்; இதனால் sin உடன் தலைகீழியாக எளிமைப்படுத்தலாம்."
+    " என்பதால் ",
+    {
+      "latex": "\\sec 20^{\\circ} = \\operatorname{cosec} 70^{\\circ}",
+      "fallback": "sec 20° = cosec 70°"
+    },
+    " என்பது ",
+    {
+      "latex": "\\sin 70^{\\circ}",
+      "fallback": "sin 70°"
+    },
+    " உடன் இணைந்து ",
+    {
+      "latex": "3",
+      "fallback": "3"
+    },
+    " தருகிறது; இரண்டாம் உறுப்பைச் சரிபார்க்கும்போது ",
+    {
+      "latex": "\\left(90^{\\circ} - 51^{\\circ} = 39^{\\circ} \\ne 49^{\\circ}\\right)",
+      "fallback": "(90° − 51° = 39° ≠ 49°)"
+    },
+    " பாடநூலின் அச்சுப்பிழையும் தெளிவாகிறது."
   ],
   "At 45°, tangent equals one.": [
     "At ",
