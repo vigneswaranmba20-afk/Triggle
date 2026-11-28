@@ -876,6 +876,7 @@ body.ver-glyph.textbook-reader #questionNavDock #questionJump {
   body.ver-glyph:not(.home-active) .appbar .brand-mobile b {
     display: block;
     font-size: clamp(.9375rem, .75rem + 1vw, 1.125rem);
+    letter-spacing: -.045em;
     white-space: nowrap;
   }
   body.ver-glyph:not(.home-active) .appbar :is(.browse-button, .home-link) {
@@ -916,6 +917,7 @@ body.ver-glyph.textbook-reader #questionNavDock #questionJump {
 }
 
 @media (max-width: 430px) {
+  body.ver-glyph:not(.home-active) .appbar .brand-mobile b { display: none; }
   .ver-glyph .ver-question-identity .ver-emblem { inline-size: 2rem; block-size: 2rem; }
   .ver-glyph .ver-question-identity .ver-icon { --ver-icon: 1.375rem; }
   .ver-glyph.textbook-reader #lessonCard > .question-top { gap: 0 var(--ver-space-1); }

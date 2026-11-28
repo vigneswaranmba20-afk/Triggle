@@ -134,7 +134,7 @@ function checkStaticControls() {
   const playgroundHtml = readSite('playground.html');
   const sw = readSite('service-worker.js');
 
-  const goldHiddenMatches = html.match(/<span class="gold" aria-hidden="true">\.<\/span>/g) || [];
+  const decorativeGlyphs = html.match(/<span class="logo" aria-hidden="true">✳<\/span>/g) || [];
   const checks = {
     af01OverlayLoadedBeforeApp: html.includes('data/math-layout/g10-ch2-fractions-20261120.js') &&
       html.indexOf('data/math-layout/g10-ch2-fractions-20261120.js') < html.indexOf('assets/app.js'),
@@ -147,7 +147,9 @@ function checkStaticControls() {
     af07AppGeometryGuardsAllHooks: /if\(!s\.math&&!isGeometryExercise\(current\)\)[\s\S]{0,120}TriggleG10RemainingMath\?\.getStep/.test(appJs) &&
       appJs.includes('!isGeometryExercise(current)&&window.TriggleG10RemainingMath?.getAnswer') &&
       appJs.includes('!isGeometryExercise(current)&&window.TriggleG10RemainingMath?.getQuestion'),
-    af09BrandGoldDotsHidden: goldHiddenMatches.length >= 2 && !/<span class="gold">\.<\/span>/.test(html)
+    af09BrandDecorationsHidden: decorativeGlyphs.length === 2 &&
+      /class="home-wordmark" aria-hidden="true"><img [^>]+alt="">/.test(html) &&
+      !/<span class="gold">\.<\/span>/.test(html)
   };
   void class9Html;
   void playgroundHtml;
@@ -312,7 +314,7 @@ function buildChapterScorecards(win, staticChecks) {
       const slashPenalty = slashUnconverted === 0 ? 0 : Math.min(3.5, slashUnconverted * 0.12);
       const mathNotation = Math.max(0, 9.8 - slashPenalty - katexErr * 1.5);
       const cognitiveDesign = 9.3;
-      const accessibility = (staticChecks.af04BondMutedContrastSelectors && staticChecks.af09BrandGoldDotsHidden) ? 9.5 : 7.0;
+      const accessibility = (staticChecks.af04BondMutedContrastSelectors && staticChecks.af09BrandDecorationsHidden) ? 9.5 : 7.0;
       const technicalStability = (staticChecks.af07AppGeometryGuardsAllHooks && staticChecks.af01OverlayOfflineCached && katexErr === 0) ? 9.8 : 7.0;
       const taRatio = list.length ? hasTaQ / list.length : 1;
       const conceptTaRatio = conceptTotal ? conceptTaOk / conceptTotal : 1;
