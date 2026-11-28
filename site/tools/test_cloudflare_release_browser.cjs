@@ -113,13 +113,22 @@ async function checkMigration(browser, local) {
     await assert.rejects(failed.goto(route(base, {class:10, chapter:'g10-ch6'}).href), /net::ERR_FAILED/);
     await failed.close();
     // Keep the old worker's client open while the recovery worker takes over.
+    let reloads = 0;
+    page.on('load', () => { reloads++; });
     local.upgrade();
-    await page.evaluate(async () => {
-      window.workerReplaced = false;
-      navigator.serviceWorker.addEventListener('controllerchange', () => { window.workerReplaced = true; }, {once:true});
-      await (await navigator.serviceWorker.ready).update();
+    await Promise.all([
+      page.waitForEvent('load'),
+      page.evaluate(async () => {
+        await (await navigator.serviceWorker.ready).update();
+      }),
+    ]);
+    await page.waitForFunction(async () => {
+      const keys = await caches.keys();
+      return keys.length === 1 && keys[0] !== 'triggle-lightspeed-previous' &&
+        navigator.serviceWorker.controller?.state === 'activated';
     });
-    await page.waitForFunction(() => window.workerReplaced && navigator.serviceWorker.controller?.state === 'activated');
+    await ready(page);
+    assert.equal(reloads, 1, 'Expected exactly one reload during worker migration, got ' + reloads);
     const keys = await page.evaluate(() => caches.keys());
     assert.equal(keys.length, 1, JSON.stringify(keys));
     assert.notEqual(keys[0], 'triggle-lightspeed-previous');
