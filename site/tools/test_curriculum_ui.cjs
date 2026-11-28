@@ -491,7 +491,7 @@ async function main() {
         'Choosing Exercise 1.1 opens its first textbook question');
       assert.equal(await page.locator('#lessonCard').isVisible(),true);
       assert.equal(await page.locator('.hub-question').count(),0,
-        'No All questions filter or Original Triggle practice cards before Q1');
+        'No All questions filter or Original Samacheer Maths practice cards before Q1');
       assert.equal(await page.evaluate(()=>window.TRIGGLE_CLASSES[9].items.some(q=>q.id==='c9-1-1-practice-1')),true,
         'Previously stored practice must not be deleted from the data');
       assert.equal(await page.locator('#questionReturn').isVisible(),false,'No redundant question return row');
@@ -699,8 +699,8 @@ async function main() {
       assert.ok(await page.locator('.hub-exercise-link').count()>0,'Numbered exercises are listed');
       const sourceCount=await page.evaluate(()=>{const ch=window.TRIGGLE_CURRICULUM.grades.find(g=>g.grade===9).chapters.find(c=>c.id==='g9-ch2');const ids=new Set([...(ch.legacyQuestionIds||[]),...(ch.textbookQuestionIds||[])]);return window.TriggleChapterHub.textbookExercises(window.TRIGGLE_CLASSES[9].items.filter(q=>ids.has(q.id))).length});
       assert.equal(sourceCount,120,'Original 120 available textbook parts retained in source');
-      assert.equal(await page.locator('.hub-question-group h4').filter({hasText:'Original Triggle practice'}).count(),0,
-        'Original Triggle practice is never mixed into textbook Exercises');
+      assert.equal(await page.locator('.hub-question-group h4').filter({hasText:'Original Samacheer Maths practice'}).count(),0,
+        'Original Samacheer Maths practice is never mixed into textbook Exercises');
       await page.locator('.hub-back-menu').click();
       await page.locator('.hub-section-card[data-hub-section="concepts"]').click();
       assert.equal(await page.locator('.rnlab [data-nav] button').count(),8,'eight interactive Real Numbers concepts');

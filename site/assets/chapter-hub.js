@@ -23,7 +23,7 @@
       whyWorked:'Textbook exercises with worked solutions remain under Exercises so they are easy to find without misleading labels.',
       seeExercises:'See available exercises',noneExercises:'Exercise questions are not available here yet. We are adding them chapter by chapter.',
       practiceNote:'Every existing question here opens its complete worked solution.',
-      official:'Book-referenced exercises',original:'Original Triggle practice',all:'All questions',
+      official:'Book-referenced exercises',original:'Original Samacheer Maths practice',all:'All questions',
       sourceCaution:'These references include archived editions. Confirm question numbering against your prescribed textbook.',
       quizIntro:'Short concept checks for practice, not an official textbook chapter exam. Try answering before asking for a hint.',
       noQuiz:'Quizzes for this chapter are coming soon. There are no quiz questions here yet.',
@@ -56,7 +56,7 @@
       whyWorked:'தீர்வுள்ள பாடநூல் பயிற்சிகள் «பயிற்சிகள்» பகுதியில் சரியான பெயருடன் இடம்பெறுகின்றன.',
       seeExercises:'பயிற்சிகளுக்குச் செல்லுங்கள்',noneExercises:'இந்த அத்தியாயத்தின் பயிற்சி வினாக்கள் இன்னும் சேர்க்கப்படுகின்றன.',
       practiceNote:'வினாக்களையும் தீர்வுகளையும் நேராக அணுகுங்கள்',
-      official:'பாடநூல் சார்ந்த பயிற்சிகள்',original:'டிரிகிள் உருவாக்கிய பயிற்சிகள்',all:'எல்லா வினாக்களும்',
+      official:'பாடநூல் சார்ந்த பயிற்சிகள்',original:'சமச்சீர் கணிதம் உருவாக்கிய பயிற்சிகள்',all:'எல்லா வினாக்களும்',
       sourceCaution:'சில குறிப்புகள் பழைய பதிப்புகளைச் சேர்ந்தவை. உங்கள் பாடநூலுடன் வினா எண்களை ஒப்பிடுங்கள்.',
       quizIntro:'பயிற்சிக்கான சிறு வினாக்கள்; அதிகாரப்பூர்வ அத்தியாயத் தேர்வு அல்ல. குறிப்பைப் பார்ப்பதற்கு முன் முயலுங்கள்.',
       noQuiz:'இந்த அத்தியாயத்திற்கான சிறு தேர்வுகள் இன்னும் உருவாக்கப்படுகின்றன. இங்கு வினாக்கள் இன்னும் இல்லை.',
@@ -666,7 +666,7 @@
           const row=document.createElement('div');row.className='g10ch3-exercise-row';
           [related,secondary,tertiary].filter(Boolean).forEach(qItem=>{
             const button=document.createElement('button');button.type='button';button.className='g10ch2-practice-link';
-            button.textContent=ta?'பாடநூல் பயிற்சி '+qItem.exercise+'-ஐத் தீர்ப்போம் →':'Try Exercise '+qItem.exercise+' in Triggle →';
+            button.textContent=ta?'பாடநூல் பயிற்சி '+qItem.exercise+'-ஐத் தீர்ப்போம் →':'Try Exercise '+qItem.exercise+' →';
             button.onclick=()=>onQuestion(qItem);row.append(button);
           });
           panel.append(row);
@@ -675,7 +675,7 @@
             const button=document.createElement('button');button.type='button';
             button.className='g10ch2-practice-link';
             button.textContent=secondary
-              ?(ta?'பாடநூல் பயிற்சி '+qItem.exercise+'-ஐத் தீர்ப்போம் →':'Try Exercise '+qItem.exercise+' in Triggle →')
+              ?(ta?'பாடநூல் பயிற்சி '+qItem.exercise+'-ஐத் தீர்ப்போம் →':'Try Exercise '+qItem.exercise+' →')
               :(ta?'பாடநூல் பயிற்சியைத் தீர்ப்போம் →':'Try the related textbook exercise →');
             button.onclick=()=>onQuestion(qItem);panel.append(button);
           });

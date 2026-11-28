@@ -9,7 +9,7 @@ const {buildStudentRelease} = require('./build_student_release.cjs');
 const {server,launchOptions} = require('./dashboard_test_support.cjs');
 
 const site = path.resolve(__dirname,'..');
-const name = 'Triggle — Samacheer Kalvi Mathematics (Grades 9 & 10)';
+const name = 'Samacheer Maths';
 const budgets = {
   homeWire: 310_000, homeJsWire: 150_000, homeCssWire: 90_000, homeRequests: 16,
   homeCache: 1_750_000, visitedCache: 5_500_000, questionWorkP95: 400, cls: .05,
@@ -25,7 +25,7 @@ async function checkBuild(root) {
   ]);
   const release = config(worker);
   assert.equal(manifest.name,name);
-  assert.equal(manifest.short_name,'Triggle');
+  assert.equal(manifest.short_name,name);
   assert.equal(manifest.display,'standalone');
   const scope = new URL('https://example.com/Triggle/site/');
   assert.equal(new URL(manifest.start_url,scope).href,new URL('index.html',scope).href);

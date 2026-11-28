@@ -9,7 +9,7 @@ body.home-active {
 .home-active .workspace { width: 100%; }
 .home-active .appbar {
   display: grid;
-  grid-template: "brand menu language" auto / 1fr auto auto;
+  grid-template: "brand menu language" auto / minmax(0, 1fr) auto auto;
   align-items: center;
   height: auto;
   min-height: 4.25rem;
@@ -44,12 +44,21 @@ body.home-active {
   clip-path: inset(50%);
   white-space: nowrap;
 }
-.home-active #homeBtn .home-wordmark { display: inline-flex; align-items: center; gap: .48rem; }
-.home-wordmark img { display: block; border-radius: 24%; }
-.home-wordmark-dot { font-style: normal; color: var(--brand-gold); }
+.home-active #homeBtn .home-wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: clamp(.3rem, 1.4vw, .55rem);
+  white-space: nowrap;
+}
+.home-wordmark img {
+  display: block;
+  width: clamp(1.875rem, 8.5vw, 2.5rem);
+  height: auto;
+  border-radius: 24%;
+}
 .home-wordmark b {
-  font: 760 clamp(1.4rem, 2vw, 1.65rem)/1 system-ui, sans-serif;
-  letter-spacing: -.075em;
+  font: 740 clamp(.875rem, 4.35vw, 1.6rem)/1.1 system-ui, sans-serif;
+  letter-spacing: -.045em;
   color: var(--text-primary);
 }
 .home-active #browseBtn {
@@ -214,8 +223,12 @@ html[lang=ta] .home-active .home-grade-label { font-size: clamp(1.25rem, 2.4vw, 
   .home-active .discover-grade-grid .discover-grade:hover { transform: translateY(-2px); box-shadow: 0 5px 15px #1c42301a; }
 }
 @media (max-width: 680px) {
-  .home-active .appbar { padding: .28rem 4vw; gap: .3rem; min-height: 3.7rem; }
+  .home-active .appbar { padding: .28rem clamp(.5rem, 2.5vw, 1.25rem); gap: .25rem; min-height: 3.7rem; }
   .home-active #browseBtn { width: 44px; padding: 0; }
+  body.home-active .appbar .lang-switch button {
+    min-inline-size: 44px;
+    padding-inline: .25rem;
+  }
   .home-active #browseBtn [data-i18n=browse] {
     position: absolute;
     clip-path: inset(50%);
@@ -236,6 +249,11 @@ html[lang=ta] .home-active .home-grade-label { font-size: clamp(1.25rem, 2.4vw, 
   .home-active .home-cover-type h1 { font-size: clamp(2.65rem, 9vw, 3.65rem) !important; }
   .home-active .discover-grade-grid .discover-grade { padding-inline: clamp(.7rem, 4vw, 1.5rem); }
   .home-active .discover-grade::after { width: 8rem; height: 8rem; bottom: -4.9rem; right: -3.5rem; opacity: .24; }
+}
+@media (max-width: 355px) {
+  .home-active .appbar { padding-inline: .375rem; }
+  .home-active .appbar .lang-switch { padding: 2px; gap: 1px; }
+  .home-wordmark img { width: 1.75rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   .home-active .discover-grade-grid .discover-grade { transition: none; transform: none; }
