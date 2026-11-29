@@ -88,6 +88,7 @@ function fromBase64Url(str) {
     const binary = atob(padded);
     const out = new Uint8Array(binary.length);
     for (let i = 0; i < binary.length; i++) out[i] = binary.charCodeAt(i);
+    if (toBase64Url(out) !== str) return null;
     return out;
   } catch {
     return null;
