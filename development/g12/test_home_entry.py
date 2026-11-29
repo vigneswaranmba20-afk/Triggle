@@ -31,13 +31,26 @@ try:
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
             entry.click()
             page.locator('a[href="#ex-1.1"]').wait_for()
+            assert page.locator('.matrix-mark').is_visible()
+            assert page.locator('a[href="#workshop"]').is_visible()
+            assert page.locator('html').evaluate("e=>getComputedStyle(e).getPropertyValue('--surface-page').trim()")=='#F7F6F2'
+            assert page.locator('#site-home').is_visible()
+            page.screenshot(path='/tmp/g12-screenshots/chapter1-'+lang+'-360.png',full_page=True)
             assert page.locator('html').get_attribute('lang')==lang
             page.locator('a[href="#ex-1.1"]').click()
             expect(page.locator('main[data-route="ex-1.1"] nav a')).to_have_count(19)
+            assert page.locator('.exercise-grid').evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")>=2
+            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+            page.screenshot(path='/tmp/g12-screenshots/exercise1-1-'+lang+'-360.png',full_page=True)
             page.locator('main[data-route="ex-1.1"] nav a').first.click()
             page.locator('.answer').wait_for()
             assert page.locator('.katex-error').count()==0
             assert page.locator('#preview-note').is_visible()
+            assert page.locator('.nav-top').is_visible()
+            assert page.locator('.question-position').inner_text()=='1 / 19'
+            assert page.locator('.prompt').is_visible()
+            assert page.locator('.quick').is_visible()
+            page.screenshot(path='/tmp/g12-screenshots/exercise1-1-q1-'+lang+'-360.png',full_page=True)
             context.close()
         browser.close()
 finally:
