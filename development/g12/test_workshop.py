@@ -1,0 +1,56 @@
+"""Drive the original nine workshop scenes in both languages on the preview origin."""
+import argparse
+import functools
+from http.server import ThreadingHTTPServer
+from pathlib import Path
+import os
+import re
+import threading
+from playwright.sync_api import sync_playwright
+from test_browser import Silent,check
+
+def run(bundle,shots):
+    server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Silent,directory=str(bundle)))
+    threading.Thread(target=server.serve_forever,daemon=True).start()
+    url=f'http://127.0.0.1:{server.server_port}/'
+    try:
+        with sync_playwright() as pw:
+            browser=pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or None,args=['--no-sandbox'])
+            for lang in ['en','ta']:
+                ctx=browser.new_context(viewport={'width':390,'height':844},has_touch=True,reduced_motion='reduce')
+                p=ctx.new_page();errors=[];p.on('pageerror',lambda e:errors.append(str(e)));p.goto(url+'#workshop');p.locator('[data-scene="0"]').wait_for()
+                if lang=='ta':p.locator('#language').click()
+                for i in range(9):
+                    p.locator(f'[data-scene="{i}"]').click()
+                    for select in p.locator('[data-controls] select').all():
+                        if select.is_visible() and select.locator('option').count()>1:
+                            select.select_option(index=1)
+                    for button in p.locator('[data-controls] [data-action]').all():
+                        if button.is_enabled():button.click()
+                    p.locator('[data-check-toggle]').click()
+                    correct=p.evaluate('(i)=>TriggleMatrixConcepts.scenes[i].answer',i)
+                    for j in range(p.locator('[data-answer]').count()):
+                        p.locator(f'[data-answer="{j}"]').click()
+                        assert p.locator('[data-feedback]').get_attribute('class').startswith('good' if j==correct else 'bad')
+                        if lang=='ta':assert re.search('[\u0b80-\u0bff]',p.locator('[data-feedback]').inner_text()),(i,j)
+                    p.locator('[data-proof]').click();dialog=p.locator('dialog')
+                    assert dialog.is_visible()
+                    if lang=='ta':
+                        assert re.search('[\u0b80-\u0bff]',dialog.locator('p').first.inner_text())
+                        for selector in ['[data-controls]','[data-result]','[data-takeaway]','[data-visual]']:
+                            prose=p.locator(selector).inner_text()
+                            words=set(re.findall(r'\b[a-zA-Z]{4,}\b',prose))
+                            assert not words-{'MATH'},(i,selector,prose)  # MATH is a cipher payload.
+                    p.keyboard.press('Escape')
+                    if i==0:
+                        p.locator('[data-check-toggle]').click();p.locator('[data-visual]').scroll_into_view_if_needed()
+                        p.screenshot(path=shots/f'{lang}-390-cofactor-workshop.png')
+                    check(p);p.locator('[data-index-toggle]').click()
+                assert not errors,errors
+                print('PASS nine workshop scenes, controls, prediction feedback, proof dialogs and focus/width in',lang,flush=True)
+                ctx.close()
+            browser.close()
+    finally:server.shutdown();server.server_close()
+if __name__=='__main__':
+    parser=argparse.ArgumentParser();parser.add_argument('bundle',type=Path);parser.add_argument('screenshots',type=Path)
+    args=parser.parse_args();run(args.bundle.resolve(),args.screenshots)

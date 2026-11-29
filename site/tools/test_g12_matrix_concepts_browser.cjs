@@ -1,24 +1,32 @@
 'use strict';
 const assert=require('node:assert/strict'),fs=require('node:fs/promises'),path=require('node:path');
 const {chromium}=require('playwright'),{server,launchOptions}=require('./dashboard_test_support.cjs');
-const route='/index.html?class=12&chapter=g12-ch1',shots=path.resolve(__dirname,'../../screenshots');
+const {execFileSync}=require('node:child_process'),os=require('node:os');
+const route='/#workshop',shots=path.resolve(__dirname,'../../screenshots');
 const noOverflow=async p=>assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Page must not scroll horizontally');
 async function main(){
- const app=await server(),browser=await chromium.launch(launchOptions());await fs.mkdir(shots,{recursive:true});
+ const build=await fs.mkdtemp(path.join(os.tmpdir(),'triggle-g12-reader-'));
+ execFileSync('python3',[path.resolve(__dirname,'../../development/g12/build.py'),build]);
+ const app=await server(build),publicSite=await server(),browser=await chromium.launch(launchOptions());await fs.mkdir(shots,{recursive:true});
  try{
-  for(const width of [320,360,390,412,430,1280]){
+  for(const width of [320,360,390,412,430,768,1280]){
    const ctx=await browser.newContext({viewport:{width,height:width===360?640:844},serviceWorkers:'block',reducedMotion:'reduce'}),p=await ctx.newPage(),errors=[],missing=[];
    p.on('pageerror',e=>errors.push(e.message));p.on('response',r=>{if(r.status()===404)missing.push(r.url());});
-   await p.goto(app.base+route);
-   assert.equal(await p.locator('.hub-section-card').count(),3,'Preserve Concepts/Exercises/Quizzes cards');
-   assert.match(await p.locator('[data-hub-section=concepts]').innerText(),/9 available/);
-   assert.match(await p.locator('[data-hub-section=quizzes]').innerText(),/More coming/,'No invented quiz coverage');
-   await p.locator('[data-hub-section=concepts]').click();
+   // Public routing stays frozen. The curriculum is exercised on another loopback origin.
+   for(const grade of [11,12]){
+    await p.goto(publicSite.base+'/index.html?class='+grade+'&chapter=g'+grade+'-ch1');
+    await p.waitForFunction(()=>!/[?&]class=1[12](?:&|$)/.test(location.search));
+    assert.equal(await p.locator('.matrix-concepts').count(),0);
+   }
+   await p.goto(app.base+'/#home');
+   await p.locator('a[href="#labs"]').click();
+   await p.locator('a[href="#lab-9"]').waitFor();assert.equal(await p.locator('a[href^="#lab-"]').count(),10,'Ten bilingual experiments');
+   await p.locator('a[href="#workshop"]').click();await p.locator('[data-index-view]').waitFor();
    const lab=p.locator('.matrix-concepts'),control=key=>lab.locator('[data-control="'+key+'"]'),action=key=>lab.locator('[data-action="'+key+'"]'),result=()=>lab.locator('[data-result]').innerText();
-   const go=async i=>{await lab.locator('[data-index-toggle]').click();await lab.locator('[data-scene="'+i+'"]').click();assert.equal(new URL(p.url()).searchParams.get('concept'),String(i));};
+   const go=async i=>{await lab.locator('[data-index-toggle]').click();await lab.locator('[data-scene="'+i+'"]').click();assert.equal(new URL(p.url()).hash,'#workshop/'+i);};
    assert.equal(await lab.locator('[data-index-view]').isVisible(),true,'Matrix Concepts opens the same quiet index as every chapter');
    assert.equal(await lab.locator('[data-detail-view]').isVisible(),false,'No matrix animation before an idea is chosen');
-   assert.equal(await p.locator('.hub-header').evaluate(el=>el.classList.contains('hub-heading-a11y')),true,'No repeated visible chapter heading');
+   assert.equal((await p.locator('h1:visible').count())<=1,true,'No repeated visible chapter heading');
    await lab.locator('[data-scene="0"]').click();
    await noOverflow(p);
    await lab.locator('[data-cell="1,0"]').click();await action('cofactor-step').click();assert.match(await result(),/M21 = 1 × 1 − 0 × 1 = 1/);
@@ -43,30 +51,37 @@ async function main(){
    await control('slope').selectOption('1');assert.match(await result(),/infinitely many/);await control('rhs').selectOption('3');assert.match(await result(),/no solution/);await control('method').selectOption('inverse');assert.match(await result(),/does not exist/);await noOverflow(p);
    await go(8);assert.match(await result(),/1 free variable/);await control('case').selectOption('conflict');assert.match(await result(),/Inconsistent/);await control('homogeneous').selectOption('yes');assert.match(await result(),/nonzero solutions also exist/);await control('case').selectOption('unique');assert.match(await result(),/Only the trivial solution/);await control('case').selectOption('three');assert.match(await result(),/1 free variable/);await noOverflow(p);
    if(width===390){
-    await go(6);await lab.locator('[data-exercises]').click();assert.equal(new URL(p.url()).searchParams.get('question'),'g12-ch1-ex1.2-q1-i');await p.goBack();
-    await go(7);await control('method').selectOption('inverse');await lab.locator('[data-exercises]').click();assert.equal(new URL(p.url()).searchParams.get('question'),'g12-ch1-ex1.3-q1-i');await p.goBack();await go(8);
+    await go(6);await lab.locator('[data-exercises]').click();assert.equal(new URL(p.url()).hash,'#g12-ch1-ex1.2-q1-i');await p.goBack();
+    await go(7);await control('method').selectOption('inverse');await lab.locator('[data-exercises]').click();assert.equal(new URL(p.url()).hash,'#g12-ch1-ex1.3-q1-i');await p.goBack();await go(8);
    }
    if([360,390,430,1280].includes(width)){
     await go(0);await p.screenshot({path:path.join(shots,'g12-cofactor-'+width+'.png'),fullPage:true});
     await go(8);await p.screenshot({path:path.join(shots,'g12-consistency-'+width+'.png'),fullPage:true});
    }
-   await p.reload();assert.match(await lab.locator('.mc-scene-heading').innerText(),/Does the right-hand side add a contradiction\?/,'Reload preserves the actual mathematical question');assert.equal(await control('case').inputValue(),'three','Refresh keeps visual state');
+   await go(8);await control('case').selectOption('three');await p.reload();assert.match(await lab.locator('.mc-scene-heading').innerText(),/Does the right-hand side add a contradiction\?/,'Reload preserves the actual mathematical question');assert.equal(await control('case').inputValue(),'three','Refresh keeps visual state');
    await go(2);await go(3);await p.goBack();assert.equal(await lab.locator('[data-index-view]').isVisible(),true,'Browser Back returns to the simple concept index');await lab.locator('[data-scene="2"]').click();assert.match(await lab.locator('.mc-scene-heading').innerText(),/Which action must Undo reverse first\?/,'Index reopens the correct mathematical question');
-   await lab.locator('[data-index-toggle]').click();assert.equal(await lab.locator('[data-index-view]').isVisible(),true,'Return to the matrix concept index first');await p.locator('.hub-back-menu').click();assert.equal(await p.locator('.hub-section-card').count(),3);await p.locator('[data-hub-section=exercises]').click();assert.equal(new URL(p.url()).searchParams.get('section'),'exercises');await p.locator('.hub-exercise-link[data-exercise="1.1"]').click();assert.equal(new URL(p.url()).searchParams.get('question'),'g12-ch1-ex1.1-q1-i');assert(await p.locator('#stepsList .final-answer-step').isVisible());
-   await p.locator('#langTa').click();assert.equal(await p.locator('.matrix-concepts').count(),0);assert(await p.locator('#questionText').innerText());await p.goto(app.base+route+'&section=concepts');assert.equal(await p.locator('.matrix-concepts').count(),0,'Tamil does not falsely expose English concepts');
-   await p.locator('#langEn').click();assert.equal(await p.locator('.matrix-concepts').count(),1);await p.locator('#homeBtn').click();assert(await p.locator('#discoveryView').isVisible());
+   await lab.locator('[data-index-toggle]').click();
+   assert(await lab.locator('[data-index-view]').isVisible());
+   await p.locator('a[href="#labs"]').click();await p.locator('a[href="#home"].back').click();
+   await p.locator('a[href="#ex-1.8"]').waitFor();assert.equal(await p.locator('a[href^="#ex-"]').count(),8);
+   await p.locator('a[href="#ex-1.1"]').click();await p.locator('a[href="#g12-ch1-ex1.1-q1-i"]').click();
+   await p.locator('.answer').waitFor();assert(await p.locator('.answer').isVisible());await p.locator('#language').click();
+   assert.match(await p.locator('article').innerText(),/[஀-௿]/);
+   await p.goto(app.base+route+'/1');await p.locator('[data-control=height]').waitFor();assert.match(await lab.locator('.mc-scene-heading').innerText(),/[஀-௿]/);
+   await p.locator('#language').click();assert.match(await lab.locator('.mc-scene-heading').innerText(),/transformation/);
+   await p.locator('.brand').click();await p.locator('a[href="#ex-1.8"]').waitFor();assert.equal(await p.locator('a[href^="#ex-"]').count(),8);
    assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);await ctx.close();console.log('PASS all matrix interactions, predictions, proof, Back, refresh, exercises and EN/TA at '+width+'px');
   }
   const large=await browser.newContext({viewport:{width:360,height:640},serviceWorkers:'block'}),largePage=await large.newPage();
-  await largePage.goto(app.base+route+'&section=concepts');await largePage.addStyleTag({content:'html{font-size:200%!important}'});
+  await largePage.goto(app.base+route);await largePage.addStyleTag({content:'html{font-size:200%!important}'});
   for(let i=0;i<9;i++){if(i)await largePage.locator('[data-index-toggle]').click();await largePage.locator('[data-scene="'+i+'"]').click();await noOverflow(largePage);assert(await largePage.locator('.mc-stage').evaluate(el=>el.scrollWidth<=el.clientWidth+1));}
   await large.close();console.log('PASS 200% text scaling at 360 × 640 with no clipped lesson stage');
   // The lesson is static and cached with the rest of the existing offline shell.
-  const ctx=await browser.newContext({viewport:{width:390,height:844}}),p=await ctx.newPage();await p.goto(app.base+route+'&section=concepts&concept=1');
+  const ctx=await browser.newContext({viewport:{width:390,height:844}}),p=await ctx.newPage();await p.goto(app.base+route+'/1');
   await p.evaluate(async()=>{await navigator.serviceWorker.ready;await new Promise(resolve=>{if(navigator.serviceWorker.controller)resolve();else navigator.serviceWorker.addEventListener('controllerchange',resolve,{once:true});});});
-  await p.waitForFunction(async()=>{const c=await caches.keys();return (await Promise.all(c.map(async k=>{const cache=await caches.open(k);return !!(await cache.match('./assets/matrix-concepts.js',{ignoreSearch:true}));}))).some(Boolean);});
+  await p.waitForFunction(async()=>{const c=await caches.keys();return (await Promise.all(c.map(async k=>{const cache=await caches.open(k);return !!(await cache.match('./matrix-concepts.js',{ignoreSearch:true}));}))).some(Boolean);});
   await ctx.setOffline(true);await p.reload();await p.locator('[data-action=apply]').click();assert.match(await p.locator('[data-result]').innerText(),/AP = \(3, 1\)/);await noOverflow(p);await ctx.close();
   console.log('PASS matrix lesson offline reload with exact current math and cached assets');
- }finally{await browser.close();await app.close();}
+ }finally{await browser.close();await app.close();await publicSite.close();await fs.rm(build,{recursive:true,force:true});}
 }
 main().catch(e=>{console.error(e);process.exitCode=1;});

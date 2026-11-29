@@ -49,6 +49,8 @@ def records(repo):
             if ex==3 and q==1 and not tex:
                 tex=[r['q']['en'].split(') ',1)[1].replace('−','-').replace(', ',r',\quad ')]
             en=''.join('«'+x['latex']+'»' if isinstance(x,dict) else x for x in chunks)
+            if ex==3 and q==1:
+                en='Solve the following system using the matrix inversion method. «'+tex[0]+'»'
             ta=TA_PROMPTS[(ex,q)]
             # Some baseline questions split a product or system into several TeX runs.
             if ta.count('@')==1 and len(tex)>1:
@@ -59,6 +61,10 @@ def records(repo):
             for step in r['steps']:
                 english=step['en']
                 translation=TRANSLATIONS[re.sub(r'\d+','#',english)].format(*re.findall(r'\d+',english))
+                if ex==4 and key not in ('1-ii','1-iv','4') and 'Reciprocal variables stand' in english:
+                    equation=re.search(r'equation (\d+)',english)[1]
+                    english=f'Substitute the values into equation {equation}. The two sides agree.'
+                    translation=f'மதிப்புகளை {equation} ஆம் சமன்பாட்டில் பிரதியிடுக. இரு பக்கங்களும் சமமாக உள்ளன.'
                 deep.append(block(english,translation,*formulas(step.get('math'))))
             ansmath=formulas(r.get('answerMath'))
             ans=block('' if ansmath else r['answer'],'' if ansmath else TA_ANSWERS[(ex,q)],*ansmath)

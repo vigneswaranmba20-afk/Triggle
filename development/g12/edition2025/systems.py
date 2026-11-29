@@ -78,7 +78,20 @@ def parametric():
     for ex,key,eq,details,ans,ranks in cases:
         prompts=[("no solution","எந்தத் தீர்வும் இல்லாமல்"),("a unique solution","ஒரே ஒரு தீர்வுடன்"),("infinitely many solutions","எண்ணற்ற தீர்வுகளுடன்")] if ex==6 else [("a unique solution","ஒரே ஒரு தீர்வுடன்"),("a non-trivial solution","பூச்சியமற்ற ஒரு தீர்வுடன்")]
         for i,((en,ta),f,(ra,rb)) in enumerate(zip(prompts,ans,ranks)):
-            yield item(ex,key+'-'+['i','ii','iii'][i],*PAGES[ex],[block("For which parameter values does this system have "+en+"?","எந்த அளபுரு மதிப்புகளில் இத்தொகுப்பு "+ta+" அமையும்?",*eq)],details,[block("Rank counts independent equations. Compare coefficient and augmented ranks before dividing by a parameter expression.","தரம் என்பது சார்பற்ற நிரைகளின் எண்ணிக்கை. அளபுருவைக் கொண்ட கோவையால் வகுக்குமுன் அது பூச்சியமாகும் மதிப்புகளைத் தனியே ஆராய்க.",rf'\rho(A)={ra},\quad\rho([A\mid B])={rb}')],block("","",f))
+            deep=[block("Rank counts independent equations. Compare coefficient and augmented ranks before dividing by a parameter expression.","தரம் என்பது சார்பற்ற நிரைகளின் எண்ணிக்கை. அளபுருவைக் கொண்ட கோவையால் வகுக்குமுன் அது பூச்சியமாகும் மதிப்புகளைத் தனியே ஆராய்க.",rf'\rho(A)={ra},\quad\rho([A\mid B])={rb}')]
+            branch={(6,'2'):[
+                ("At k=1 the first two equations require the same left side to equal 1 and −2. Subtracting gives 0=−3.","k=1 எனில் முதல் இரு சமன்பாடுகளின் இடப்பக்கங்கள் சமம். அவற்றைக் கழித்தால் 0=−3 என்ற முரண்பாடு."),
+                ("Every nonexceptional k gives three pivots for three unknowns. The determinant test proves uniqueness for the entire remaining set.","விலக்கப்பட்ட இரு மதிப்புகளைத் தவிர மற்ற எல்லா k க்கும் மூன்று மாறிகளுக்கு மூன்று முதன்மை உறுப்புகள் உண்டு. ஆகவே தீர்வு தனித்தது."),
+                ("At k=−2 set z=t. The first two equations give x=t and y=−(1+t)/2. Every t satisfies the third equation as well.","k=−2 எனில் z=t என்க. முதல் இரு சமன்பாடுகளிலிருந்து x=t, y=−(1+t)/2. எந்த t க்கும் மூன்றாம் சமன்பாடும் நிறைவு பெறும்.")],
+              (6,'3'):[
+                ("For λ=5 the first and third left sides are identical. Choosing μ different from 9 makes them demand different values.","λ=5 எனில் முதல், மூன்றாம் இடப்பக்கங்கள் ஒன்றே. μ ஆனது 9 இலிருந்து வேறுபட்டால் ஒரே கோவை வெவ்வேறு மதிப்புகளைக் கொள்ள வேண்டிய முரண்பாடு ஏற்படும்."),
+                ("A nonzero λ−5 fixes z=(μ−9)/(λ−5) for any real μ. The nonzero minor −15 fixes the remaining unknowns.","λ−5 பூச்சியமற்றது எனில் எந்த மெய்யெண் μ க்கும் z=(μ−9)/(λ−5). சிற்றணிக்கோவை −15 என்பதால் மற்ற இரு மாறிகளும் நிர்ணயமாகின்றன."),
+                ("When λ=5 and μ=9 the third equation repeats the first. The first two are independent and have three unknowns, leaving z free.","λ=5, μ=9 எனில் மூன்றாம் சமன்பாடு முதலாம் சமன்பாடே. சார்பற்ற முதல் இரு சமன்பாடுகளுக்கு மூன்று மாறிகள் உள்ளதால் z கட்டற்றது.")],
+              (7,'2'):[
+                ("The zero vector solves every homogeneous system. Here the English question asks when it is the only solution. The Tamil wording says trivial solution; the printed key likewise requires uniqueness.","பூச்சிய வெக்டர் எல்லாச் சமப்படித்தான தொகுப்புகளுக்கும் தீர்வே. தமிழ் நூலில் ‘வெளிப்படைத் தீர்வு’ என உள்ளது. ஆங்கில வினாவும் விடைக்குறிப்பும் பூச்சியத் தீர்வு மட்டுமே அமையும் நிலையைக் குறிக்கின்றன."),
+                ("For λ=8, substituting (1,−4,1) gives zero in each equation. Scaling this vector gives further nonzero solutions.","λ=8 எனில் (1,−4,1) எனப் பிரதியிட்டால் மூன்று சமன்பாடுகளிலும் பூச்சியம் கிடைக்கிறது. இந்த வெக்டரைப் பூச்சியமற்ற எண்ணால் பெருக்கியும் தீர்வுகள் பெறலாம்.")]}
+            deep.append(block(*branch[ex,key][i]))
+            yield item(ex,key+'-'+['i','ii','iii'][i],*PAGES[ex],[block("For which parameter values does this system have "+en+"?","எந்த அளபுரு மதிப்புகளில் இத்தொகுப்பு "+ta+" அமையும்?",*eq)],details,deep,block("","",f))
 
 def records():
     return sorted([fixed(*s) for s in SYSTEMS]+list(parametric()), key=lambda r:(r['exercise'],int(r['key'].split('-')[0]),r['key']))

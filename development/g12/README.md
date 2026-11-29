@@ -36,3 +36,14 @@ The clearest counting unit is one printed, separately labelled exercise item. A 
 The 2025 English and Tamil answer keys list only option 4 for Exercise 1.8 Q22. The determinant is −cos(2θ), so both options 2 and 4 solve the given system. The reader accepts both. Exercise 1.8 Q1 uses the textbook's intended identity-in-A interpretation; for one fixed matrix of determinant 1 the order is undetermined.
 
 The named V1.0 branch was unavailable at the start of this work. The base was main at `6ed2b3a84b4170d4bbb80b7cb3fac565f4202b01`. The original nine-scene English workshop remains intact. The preview adds ten bilingual experiments, including a symbol guide. Tamil wording is an editorial draft and the preview must remain isolated pending a release decision.
+
+The 2025 inventory records 92 bilingual exercise locations across both volumes and 784 numbered main questions, including 250 MCQs. Table and answer-key numbering use different units. The 1,091 whole-grade terminal-item headline from V1.0 has no independently confirmed replacement. For source verification place the four unmodified edition PDFs in a private directory as en1.pdf, ta1.pdf, en2.pdf and ta2.pdf.
+
+```sh
+python3 development/g12/audit_sources.py /path/to/four/pdfs
+python3 development/g12/test_workshop.py /tmp/samacheer-g12-preview /tmp/samacheer-g12-shots
+python3 development/g12/test_accessibility.py /tmp/samacheer-g12-preview /path/to/axe.min.js
+node site/tools/test_g12_matrix_concepts_browser.cjs
+```
+
+The second interactive track reuses all nine original workshop scenes, adds Tamil prose and prediction feedback, and restores workshop links after reload. The ten foundational experiments are counted separately. Automated checks cover both languages and shared equations. A Tamil-medium teacher can use the parameter cases and the annotated double-answer MCQ for editorial review.

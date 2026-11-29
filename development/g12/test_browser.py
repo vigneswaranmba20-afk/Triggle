@@ -43,7 +43,8 @@ def run(build,shots):
                 if p.locator('html').get_attribute('lang')!=lang:p.locator('#language').tap()
                 for r in rows:
                     p.evaluate('(id)=>location.hash=id',r['id'])
-                    p.wait_for_function("document.querySelector('h1')?.textContent.endsWith("+json.dumps(r['key'])+") && !!document.querySelector('#deep')")
+                    p.wait_for_function("document.querySelector('h1')?.textContent.endsWith("+json.dumps(r['key'].replace('-', '(')+(')' if '-' in r['key'] else ''))+") && !!document.querySelector('#deep')")
+                    p.wait_for_function('(id)=>document.querySelector("main").dataset.route===id',arg=r['id'])
                     p.locator('details').evaluate('d=>d.open=true')
                     assert p.locator('.answer').inner_text().strip()
                     assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),r['id']
@@ -59,12 +60,12 @@ def run(build,shots):
                 for lang in ['en','ta']:
                     if p.locator('html').get_attribute('lang')!=lang:p.locator('#language').tap()
                     for id in ['g12-ch1-ex1.2-q3-iii','g12-ch1-ex1.6-q3-iii','g12-ch1-ex1.8-q22','lab-8']:
-                        p.goto(url+'#'+id);p.locator('#main h1').wait_for();check(p)
+                        p.goto(url+'#'+id);p.wait_for_function('(id)=>document.querySelector("main").dataset.route===id',arg=id);p.locator('#main h1').wait_for();check(p)
                         if id.startswith('g12'):
-                            p.locator('summary').click();check(p)
+                            p.locator('details').evaluate('d=>d.open=true');check(p)
                         if (w,lang,id) in [(390,'en','g12-ch1-ex1.6-q3-iii'),(390,'ta','lab-8'),(1280,'en','g12-ch1-ex1.8-q22'),(390,'ta','g12-ch1-ex1.6-q3-iii')]:
                             if lang=='ta' and id.startswith('g12'):
-                                p.locator('#deep').scroll_into_view_if_needed()
+                                p.locator('#deep').evaluate('d=>d.scrollIntoView({block:"start"})')
                             else:p.evaluate('window.scrollTo(0,0)')
                             p.screenshot(path=shots/f'{lang}-{w}-{id}.png')
                 print('PASS viewport',w,h,flush=True)
@@ -73,7 +74,7 @@ def run(build,shots):
                 p.locator('.options button').nth(idx).tap()
                 assert p.locator('.options button').nth(idx).get_attribute('class')==('bad' if idx==0 else 'good')
             assert p.locator('.burst').evaluate("e=>getComputedStyle(e,'::after').animationName==='none'")
-            p.set_viewport_size({'width':390,'height':844});p.goto(url+'#g12-ch1-ex1.6-q2-ii');p.locator('summary').focus();p.keyboard.press('Enter');assert p.locator('details').get_attribute('open') is not None
+            p.set_viewport_size({'width':390,'height':844});p.goto(url+'#g12-ch1-ex1.6-q2-ii');p.locator('details').evaluate('d=>d.open=false');p.locator('summary').focus();p.keyboard.press('Enter');assert p.locator('details').get_attribute('open') is not None
             p.locator('.nav a').last.click();p.go_back();assert p.url.endswith('q2-ii')
             p.add_style_tag(content='html{font-size:200%}');check(p)
             cdp=ctx.new_cdp_session(p);cdp.send('Emulation.setPageScaleFactor',{'pageScaleFactor':2})

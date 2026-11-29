@@ -101,20 +101,54 @@ def check_legacy():
         passed_item(4,key)
     print('PASS 46 legacy/TRACE items: inverses, adjoints, ranks, systems, reciprocals and application units.')
 
-def replay(rows):
+def replay(rows, certificate=None):
     current=M(rows)
-    final,ops=reduced_rows(rows)
+    final,ops=reduced_rows(rows) if certificate is None else certificate
     for kind,d,src,k,state in ops:
         e=s.eye(current.rows)
         if kind=='swap':e.row_swap(d,src)
         elif kind=='scale':
             assert k!=0;e[d,d]=s.Rational(k)
-        else:e[d,src]=s.Rational(k)
+        else:
+            assert kind=='add' and src!=d
+            e[d,src]=s.Rational(k)
         assert e.det()!=0
         current=e*current
         assert current==M(state)
     assert current==M(final)==M(rows).rref()[0]
     return len(ops)
+
+def check_displayed_steps(rows, detail):
+    """Decode the actual printed operation and matrix independently of the renderer."""
+    pat=r'\\left\[\\begin\{array\}\{[r|]+\}(.*?)\\end\{array\}\\right\]'
+    def scalar(tex):
+        tex=re.sub(r'\\frac\{(\d+)\}\{(\d+)\}',r'(\1/\2)',tex)
+        return s.sympify(tex,rational=True)
+    def parse(tex):
+        body=re.fullmatch(pat,tex).group(1)
+        return M([[scalar(x) for x in line.split('&')] for line in body.split(r'\\')])
+    current=M(rows)
+    assert parse(detail[0]['math'][0])==current
+    performed=0
+    for b in detail[1:]:
+        if len(b['math'])!=2 or not re.fullmatch(pat,b['math'][1]):continue
+        op,state=b['math']
+        indices=[int(i)-1 for i in re.findall(r'R_\{(\d+)\}',op)]
+        e=s.eye(current.rows)
+        if r'\leftrightarrow' in op:e.row_swap(*indices)
+        elif len(indices)==2:
+            d,source=indices;assert d==source
+            coeff=op.split(r'\leftarrow ')[1].split('R_')[0]
+            e[d,d]=scalar(coeff)
+        else:
+            d,repeat,source=indices;assert d==repeat and source!=d
+            coeff=re.search(r'\}([+-].*)R_\{\d+\}$',op.split(r'\leftarrow ')[1])[1]
+            e[d,source]=scalar(coeff+'1' if coeff in ('+','-') else coeff)
+        assert e.det()!=0
+        current=e*current;assert parse(state)==current
+        performed+=1
+    assert current==M(rows).rref()[0]
+    return performed
 
 def check_rows():
     t,u=s.symbols('t u',real=True)
@@ -126,7 +160,9 @@ def check_rows():
                r'(x,y,z)=(1,1,1)',r'(x,y,z)=\left(\frac{7-5t}{10},\frac{5t-1}{10},t\right),\ t\in\mathbb R',r'0=1',r'(x,y,z)=\left(\frac{2+s-t}{2},s,t\right),\ s,t\in\mathbb R',
                r'(x,y,z)=(-t,-2t,t),\ t\in\mathbb R',r'(x,y,z)=(0,0,0)',r'2\mathrm{C_2H_6}+7\mathrm{O_2}\longrightarrow6\mathrm{H_2O}+4\mathrm{CO_2}']
     count=0
+    printed=0
     for (ex,key,rows,_),shown in zip(SYSTEMS,displayed,strict=True):
+        printed+=check_displayed_steps(rows,row(ex,key)['deep'])
         assert output(ex,key)==shown
         count+=replay(rows);aug=M(rows);a=aug[:,:-1];b=aug[:,-1]
         v=expected[ex,key]
@@ -141,11 +177,27 @@ def check_rows():
     for _ in range(160):
         nr,nc=rng.randint(1,4),rng.randint(1,5)
         extra.append([[rng.randint(-4,4) for _ in range(nc)] for _ in range(nr)])
-    mutations=0
     for augmented in extra:count+=replay(augmented)
     try:reduced_rows([[],[1]])
-    except ValueError:mutations+=1
+    except ValueError:pass
     else:raise AssertionError('Ragged matrix accepted')
+    witness=[[0,2,4],[1,-1,0]]
+    final,ops=reduced_rows(witness)
+    for defect in ('zero scale','wrong sign','incorrect row state','wrong pivot'):
+        damaged=list(ops)
+        pos=next(i for i,step in enumerate(damaged) if step[0]=='scale')
+        kind,d,src,k,state=damaged[pos]
+        state=[r[:] for r in state]
+        if defect=='zero scale':k=0
+        if defect=='wrong sign':k=-k
+        if defect=='incorrect row state':state[d][0]+=1
+        if defect=='wrong pivot':d=1-d
+        damaged[pos]=(kind,d,src,k,state)
+        try:replay(witness,(final,damaged))
+        except AssertionError:pass
+        else:raise AssertionError(f'Accepted {defect}')
+    print(f'PASS {printed} rendered operations and their printed matrices decoded independently.')
+    print('PASS four corrupted certificates rejected: zero scaling, wrong sign, incorrect intermediate state and wrong pivot.')
     print(f'PASS 12 textbook systems and {len(extra)} adversarial/seeded matrices; {count} intermediate transformations replayed independently.')
 
 def check_parameters():

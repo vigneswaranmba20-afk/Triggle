@@ -35,8 +35,9 @@ def build(out):
     for name in ['matrix-core.js','matrix-concepts.js','matrix-concepts.css']:
         shutil.copyfile(assets/name,out/name)
     for size in [192,512]:
-        shutil.copyfile(site/f'icons/icon-{size}.png',out/f'icon-{size}.png')
+        shutil.copyfile(site/f'icons/icon-{size}-v2.png',out/f'icon-{size}.png')
     shutil.copyfile(assets/'vendor/noto-sans-tamil/tamil.woff2',out/'tamil.woff2')
+    shutil.copyfile(assets/'vendor/noto-sans-tamil/OFL.txt',out/'Tamil-font-license.txt')
     shutil.copyfile(HERE/'edition2025/glossary.json',out/'glossary.json')
     rows=content()
     (out/'questions.json').write_text(json.dumps(rows,ensure_ascii=False,separators=(',',':')))

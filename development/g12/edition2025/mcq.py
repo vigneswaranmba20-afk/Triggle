@@ -1,4 +1,5 @@
 """Exercise 1.8. Option order is fixed to the 2025 English and Tamil editions."""
+from .mcq_checks import CHECKS
 from content import block, item, matrix as M
 
 def records():
@@ -10,7 +11,7 @@ def records():
         opts=[block(*v) if isinstance(v,tuple) else block("","",v) for v in choices]
         winners=correct if isinstance(correct,list) else [correct]
         selected=" / ".join(str(i) for i in winners)
-        bank.append(item(8,str(q),ep,tp,[block(en,ta,*given)], [block(*quick,*math)], [block(*deep)],block("Option "+selected,"விடை "+selected),options=opts,correct=winners,editionNote=note))
+        bank.append(item(8,str(q),ep,tp,[block(en,ta,*given)], [block(*quick,*math)], [block(*deep),block(*CHECKS[q-1])],block("Option "+selected,"விடை "+selected),options=opts,correct=winners,editionNote=note))
     adj=r'\operatorname{adj}'
     inv=r'A^{-1}'
     A=M([[1,-2],[1,4]])

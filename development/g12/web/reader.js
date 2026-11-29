@@ -32,6 +32,7 @@ function section(title,blocks,style='card'){
 }
 function grid(){return el('nav','','grid');}
 const special=()=>location.hash.slice(1)||'home';
+const partLabel=key=>key.replace(/-(.+)$/, '($1)');
 const countLabel=(n)=>T(n+' items',n+' வினாக்கள்');
 function home(){
   root.append(el('p',T('Grade 12 · Chapter 1','வகுப்பு 12 · அத்தியாயம் 1'),'eyebrow'),
@@ -45,7 +46,7 @@ function home(){
 function exercise(ex){
   root.append(link(T('← Chapter 1','← அத்தியாயம் 1'),'home','back'),el('h1',T('Exercise ','பயிற்சி ')+ex));
   const g=grid();root.append(g);
-  for(const q of questions.filter(x=>x.exercise===ex))g.append(link(T('Question ','வினா ')+q.key,q.id));
+  for(const q of questions.filter(x=>x.exercise===ex))g.append(link(T('Question ','வினா ')+partLabel(q.key),q.id));
 }
 function answerOptions(q){
   const group=el('div','','options'),status=el('p');
@@ -66,12 +67,14 @@ function answerOptions(q){
 }
 function question(q,keepOpen=false){
   root.append(link(T('← Exercise ','← பயிற்சி ')+q.exercise,'ex-'+q.exercise,'back'),
-    el('p',T('Grade 12  /  Exercise ','வகுப்பு 12  /  பயிற்சி ')+q.exercise,'eyebrow'),el('h1',T('Question ','வினா ')+q.key));
+    el('p',T('Grade 12  /  Exercise ','வகுப்பு 12  /  பயிற்சி ')+q.exercise,'eyebrow'),el('h1',T('Question ','வினா ')+partLabel(q.key)));
   const prompt=el('article','','card');prompt.append(...q.prompt.map(paragraph));root.append(prompt);
   if(q.options)root.append(...answerOptions(q));
   root.append(section(T('Quick Solution','சுருக்கமான தீர்வு'),q.quick),section(T('Answer','விடை'),[q.answer],'card answer'));
-  const d=el('details');d.open=keepOpen;d.id='deep';const summary=el('summary',T('Understand Deeply','விரிவாகப் புரிந்துகொள்க'));
-  d.append(summary,...q.deep.map(paragraph));root.append(d);
+  const d=el('details');let remembered=false;try{remembered=sessionStorage.getItem('g12-open-'+q.id)==='true';}catch{}
+  d.open=keepOpen||remembered;d.id='deep';
+  d.ontoggle=()=>{try{sessionStorage.setItem('g12-open-'+q.id,String(d.open));}catch{}};const summary=el('summary',T('Understand Deeply','விரிவாகப் புரிந்துகொள்க'));
+  d.append(summary,...q.deep.map(paragraph),link(T('Look up a matrix symbol','அணிக் குறியீட்டின் பொருளைக் காண்க'),'lab-9'));root.append(d);
   const idx=questions.indexOf(q),nav=el('nav','','nav');
   if(idx)nav.append(link(T('← Previous','← முந்தைய வினா'),questions[idx-1].id));
   if(idx+1<questions.length)nav.append(link(T('Next →','அடுத்த வினா →'),questions[idx+1].id));
@@ -83,7 +86,7 @@ function labs(index){
     root.append(el('h1',T('Matrix concepts','அணி கருத்துகள்')));
     const g=grid();root.append(g);
     Labs.forEach((s,i)=>g.append(link(s[0][lang],'lab-'+i)));
-    if(lang==='en')root.append(link('Open the original matrix workshop','workshop','back'));
+    root.append(link(T('Open the matrix workshop','ஊடாடும் அணிப் பயிற்சிக்கூடம்'),'workshop','back'));
     return;
   }
   const [title,explain,choices,calc]=Labs[index];
@@ -98,15 +101,30 @@ function labs(index){
   if(index===9){const terms=el('dl');glossary.forEach(([symbol,en,ta])=>{terms.append(el('dt',symbol),el('dd',T(en,ta)));});root.append(terms);}
 }
 function render(keepOpen=false){
-  const id=special();root.replaceChildren();document.documentElement.lang=lang;document.body.lang=lang;
-  language.textContent=T('தமிழ்','English');language.lang=T('ta','en');
+  const id=special();root.dataset.route=id;root.replaceChildren();document.documentElement.lang=lang;document.body.lang=lang;
+  document.querySelector('.skip').textContent=T('Skip to lesson','பாடத்திற்குச் செல்க');language.textContent=T('தமிழ்','English');language.lang=T('ta','en');
   language.setAttribute('aria-label',T('தமிழுக்கு மாற்று','Switch to English'));
   if(id.startsWith('ex-')&&questions.some(q=>q.exercise===id.slice(3)))exercise(id.slice(3));
   else if(id==='labs')labs(null);
   else if(/^lab-[0-9]$/.test(id))labs(Number(id.slice(4)));
-  else if(id==='workshop'&&lang==='en'){root.append(link('← All concepts','labs','back'));TriggleMatrixConcepts.mount(root,{availableExercises:questions.map(q=>q.exercise),onExercises:()=>location.hash='home',onExercise:ex=>location.hash='ex-'+ex});}
+  else if(/^workshop(?:\/[0-8])?$/.test(id)){
+    root.append(link(T('← All concepts','← அனைத்துக் கருத்துகள்'),'labs','back'));
+    root.append(el('h1',T('Matrix workshop','அணிப் பயிற்சிக்கூடம்')));
+    Workshop.mount(root,{
+      initialConcept:id.includes('/')?Number(id.split('/')[1]):null,
+      availableExercises:[...new Set(questions.map(q=>q.exercise))],
+      onExercises:()=>location.hash='home',
+      onExercise:ex=>{location.hash=questions.find(q=>q.exercise===ex).id;},
+      onConcept:(i,replace)=>{
+        const fragment='workshop'+(i===null?'':'/'+i);
+        if(fragment!==special())history[replace?'replaceState':'pushState'](null,'','#'+fragment);
+        root.dataset.route=fragment;
+      }
+    },lang);
+  }
   else {const q=questions.find(q=>q.id===id);if(q)question(q,keepOpen);else home();}
 }
-language.onclick=()=>{const open=!!document.querySelector('#deep')?.open;lang=T('ta','en');save('g12-preview-language',lang);if(special()==='workshop'&&lang==='ta')location.hash='labs';else render(open);};
+document.querySelector('.skip').onclick=event=>{event.preventDefault();root.focus();};
+language.onclick=()=>{const open=!!document.querySelector('#deep')?.open;lang=T('ta','en');save('g12-preview-language',lang);render(open);};
 window.addEventListener('hashchange',()=>{render();root.focus({preventScroll:true});window.scrollTo(0,0);});
 Promise.all(['questions.json','glossary.json'].map(p=>fetch(p).then(r=>{if(!r.ok)throw Error(p);return r.json();}))).then(([q,g])=>{questions=q;glossary=g;render();if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js');}).catch(()=>{root.textContent=T('Could not load chapter data. Reload to retry.','அத்தியாயத் தரவைத் திறக்க இயலவில்லை. மீண்டும் ஏற்றுக.');});
