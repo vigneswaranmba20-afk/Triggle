@@ -13,6 +13,10 @@ on:
       - 'site/tools/test_cloudflare_release_browser.cjs'
       - 'site/tools/student_service_worker.js'
       - 'site/tools/build_student_release.cjs'
+      - 'development/g12/**'
+      - 'site/assets/discovery.js'
+      - 'site/assets/home-studio.css'
+      - '.github/workflows/deploy.yml'
   workflow_run:
     workflows: ["Triggle risk-based quality"]
     branches: [main]
@@ -48,7 +52,7 @@ jobs:
           mkdir -p cf-release/site
           cp index.html robots.txt cf-release/
           cp -a site/. cf-release/site/
-          node site/tools/build_student_release.cjs cf-release/site
+          TRIGGLE_G12_PREVIEW=1 node site/tools/build_student_release.cjs cf-release/site
           python3 site/tools/adapt_cloudflare_release.py cf-release
       - name: Exercise adapted release in a mobile browser
         run: node site/tools/test_cloudflare_release_browser.cjs --local cf-release
@@ -115,7 +119,9 @@ jobs:
               archive.extractall(out, filter="data")
           for name in ("index.html", "site/index.html", "site/manifest.webmanifest",
                        "site/service-worker.js", "site/dashboard/index.html",
-                       "site/teacher-review.html", "site/data/class-9.js", "site/assets/app.js"):
+                       "site/teacher-review.html", "site/data/class-9.js", "site/assets/app.js",
+                       "site/g12-preview/index.html", "site/g12-preview/questions.json",
+                       "site/g12-preview/reader.css", "site/g12-preview/reader.js", "site/g12-preview/sw.js"):
               file = out / name
               assert file.is_file() and file.stat().st_size > 0, name
           assert list((out / "site/assets").glob("student-*.*.*")), "Optimized student packs absent"
@@ -184,7 +190,10 @@ jobs:
         run: |
           set -euo pipefail
           files=(index.html robots.txt sitemap.xml site/index.html site/manifest.webmanifest site/service-worker.js site/sitemap.xml
-                 site/data/class-9.js site/assets/app.js)
+                 site/data/class-9.js site/assets/app.js
+                 site/g12-preview/index.html site/g12-preview/questions.json
+                 site/g12-preview/reader.css site/g12-preview/reader.js site/g12-preview/sw.js
+                 site/g12-preview/manifest.webmanifest)
           for file in cf-release/site/assets/student-*.*.*; do
             files+=("${file#cf-release/}")
           done
@@ -203,7 +212,15 @@ jobs:
                 echo "::error::Expected X-Robots-Tag: noindex on $CF_BASE/site/"
                 exit 1
               fi
-              echo "PASS: Cloudflare serves the verified optimized release with host metadata, robots.txt, root sitemap, and pages.dev noindex $RELEASE_SHA"
+              for file in site/index.html site/g12-preview/index.html site/g12-preview/questions.json site/g12-preview/reader.css site/g12-preview/reader.js site/g12-preview/sw.js; do
+                if ! curl -fsSL --max-time 20 -H 'Cache-Control: no-cache' "https://samacheermaths.in/$file?sha=$RELEASE_SHA" -o "$RUNNER_TEMP/cf-domain-check" || ! cmp -s "cf-release/$file" "$RUNNER_TEMP/cf-domain-check"; then
+                  matching=0
+                  echo "::notice::Custom domain mismatch: $file (attempt $attempt)"
+                  break
+                fi
+              done
+              if (( ! matching )); then sleep 10; continue; fi
+              echo "PASS: Cloudflare and samacheermaths.in serve the verified release including Grade 12 $RELEASE_SHA"
               echo "Cloudflare mirror: $CF_BASE/site/ — verified release $RELEASE_SHA" >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
