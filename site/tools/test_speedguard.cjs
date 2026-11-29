@@ -262,30 +262,30 @@ async function verifyUpdate(root, base, browser, release) {
       await boot(page);
       assert.equal(await page.locator('html').getAttribute('data-student-release'),priorStamp);
     }
+    let navigations = 0;
+    page.on('load', () => { navigations++; });
     await fs.writeFile(path.join(root,'service-worker.js'),validWorker);
-    await page.evaluate(async()=>{await (await navigator.serviceWorker.ready).update();});
-    await waitForState(()=>page.evaluate(async()=>!!(await navigator.serviceWorker.getRegistration()).waiting),
-      'The verified update reaches the waiting state');
-    const probe = await context.newPage();
-    const probeFile = 'triggle-worker-probe.html';
-    await fs.writeFile(path.join(path.dirname(path.dirname(root)),probeFile),'<!doctype html><title>Worker test</title>');
-    await probe.goto(new URL('/'+probeFile,base).href);
-    await page.close();
-    await waitForState(()=>probe.evaluate(async ({base,stamp})=>{
-      const registration = await navigator.serviceWorker.getRegistration(base);
+    await Promise.all([
+      page.waitForEvent('load'),
+      page.evaluate(async()=>{await (await navigator.serviceWorker.ready).update();}),
+    ]);
+    await page.waitForFunction(async stamp => {
       const keys = await caches.keys();
-      return registration?.active?.state==='activated' && !registration.waiting &&
-        keys.length===1 && keys[0]==='triggle-lightspeed-'+stamp;
-    },{base,stamp}),'The new release activates after the last app tab closes');
+      return document.documentElement.getAttribute('data-student-release') === stamp &&
+        navigator.serviceWorker.controller?.state === 'activated' &&
+        keys.length === 1 && keys[0] === 'triggle-lightspeed-' + stamp;
+    }, stamp, {timeout: 30_000});
+    await delay(500);
+    assert.equal(navigations, 1, 'Expected exactly one automatic reload on update, got '+navigations);
     await context.setOffline(true);
-    await probe.goto(base+question);
-    await boot(probe);
-    assert.equal(await probe.locator('html').getAttribute('data-student-release'),stamp);
-    assert.equal(await probe.locator('html').getAttribute('lang'),'ta');
-    assert.equal(await probe.locator('#markDone').getAttribute('aria-pressed'),'true');
-    assert(await probe.locator('#stepsList .katex').count());
-    await probe.locator('#inlineFigureVisual img').evaluate(img=>img.decode());
-    assert.deepEqual(await probe.evaluate(()=>caches.keys()),['triggle-lightspeed-'+stamp]);
+    await page.goto(base+question);
+    await boot(page);
+    assert.equal(await page.locator('html').getAttribute('data-student-release'),stamp);
+    assert.equal(await page.locator('html').getAttribute('lang'),'ta');
+    assert.equal(await page.locator('#markDone').getAttribute('aria-pressed'),'true');
+    assert(await page.locator('#stepsList .katex').count());
+    await page.locator('#inlineFigureVisual img').evaluate(img=>img.decode());
+    assert.deepEqual(await page.evaluate(()=>caches.keys()),['triggle-lightspeed-'+stamp]);
     console.log('PASS VER SpeedGuard worker upgrade, offline recovery, language and learned progress');
   } finally {
     await context.close();

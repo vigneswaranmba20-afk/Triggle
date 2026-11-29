@@ -155,21 +155,203 @@
   const worker = navigator.serviceWorker;
   if (!worker) return;
   const release = window.TriggleStudentRelease;
-  function register() {
-    if (!navigator.onLine) {
-      window.addEventListener('online',register,{once:true});
+  const currentVersion = document.documentElement.dataset.studentRelease || '';
+  const reloadKey = 'triggle.sw.reloaded.v1';
+  const INTERACTION_COOLDOWN_MS = 2500;
+  let hasController = Boolean(worker.controller);
+  let reloading = false;
+  let lastUpdateCheck = 0;
+  let lastInteractionAt = 0;
+  let idleTimer;
+  let registrationPromise;
+  const tabId = (typeof crypto === 'object' && typeof crypto.randomUUID === 'function')
+    ? crypto.randomUUID()
+    : 'tab-' + Date.now() + '-' + String(performance.now()).replace('.', '');
+  const channel = typeof BroadcastChannel === 'function' ? new BroadcastChannel('triggle-launchguard') : null;
+  const peerBusy = new Map();
+
+  function isBusy() {
+    if (document.querySelector('dialog[open]')) return true;
+    const active = document.activeElement;
+    if (active && active.matches('input, textarea, select, [contenteditable="true"]')) return true;
+    for (const input of document.querySelectorAll('#chapterOverview input, #lessonCard input, #chapterOverview textarea, #lessonCard textarea')) {
+      if ((input.type === 'checkbox' || input.type === 'radio') ? input.checked : input.value.trim() !== '') return true;
+    }
+    if (document.querySelector('#chapterOverview:not([hidden])[data-hub-section="quizzes"]')) return true;
+    const inLesson = !document.body.classList.contains('home-active') && !document.body.classList.contains('discovery-active');
+    if (inLesson && Date.now() - lastInteractionAt < INTERACTION_COOLDOWN_MS) return true;
+    return false;
+  }
+
+  function notifyPeerState() {
+    if (!channel) return;
+    try {
+      channel.postMessage({type: 'state', tabId, busy: isBusy()});
+    } catch {}
+  }
+
+  async function tryCoordinateActivation() {
+    if (isBusy()) {
+      notifyPeerState();
       return;
     }
-    worker.register('./service-worker.js', {updateViaCache:'none'}).then(() => {
-      if (release) return worker.ready.then(() => release.saveOffline());
-    }).catch(() => {});
+    let reg;
+    try {
+      reg = await worker.getRegistration('./service-worker.js');
+    } catch {
+      return;
+    }
+    if (!reg?.waiting) return;
+    if (channel) {
+      peerBusy.clear();
+      try {
+        channel.postMessage({type: 'ping', tabId});
+      } catch {}
+      await new Promise(resolve => setTimeout(resolve, 120));
+      if (isBusy()) return;
+      for (const busy of peerBusy.values()) {
+        if (busy) return;
+      }
+    }
+    reg.waiting?.postMessage({type: 'triggle-skip-waiting'});
   }
+
+  function markInteraction() {
+    lastInteractionAt = Date.now();
+    clearTimeout(idleTimer);
+    idleTimer = setTimeout(tryCoordinateActivation, INTERACTION_COOLDOWN_MS + 100);
+  }
+  for (const ev of ['pointerdown', 'keydown', 'input', 'change']) {
+    document.addEventListener(ev, markInteraction, {capture: true, passive: true});
+  }
+  document.addEventListener('close', () => {
+    setTimeout(tryCoordinateActivation, 50);
+  }, {capture: true});
+  window.addEventListener('triggle:lessonchange', () => {
+    setTimeout(tryCoordinateActivation, 50);
+  });
+
+  if (channel) {
+    channel.addEventListener('message', event => {
+      const msg = event.data;
+      if (!msg || msg.tabId === tabId) return;
+      if (msg.type === 'ping') {
+        notifyPeerState();
+      } else if (msg.type === 'state') {
+        peerBusy.set(msg.tabId, Boolean(msg.busy));
+      } else if (msg.type === 'bye') {
+        peerBusy.delete(msg.tabId);
+        tryCoordinateActivation();
+      }
+    });
+    window.addEventListener('pagehide', () => {
+      try { channel.postMessage({type: 'bye', tabId}); } catch {}
+    });
+  }
+
+  worker.addEventListener('message', event => {
+    if (event.data?.type === 'triggle-update-ready' && event.ports?.[0]) {
+      event.ports[0].postMessage({busy: isBusy(), version: currentVersion});
+    }
+  });
+
+  function canReloadForUpdate() {
+    if (!hasController || reloading || !navigator.onLine) return false;
+    try {
+      const now = Date.now();
+      const raw = sessionStorage.getItem(reloadKey);
+      if (raw) {
+        const prev = JSON.parse(raw);
+        if (prev && ((prev.version === currentVersion && now - prev.at < 15000) ||
+            (prev.count >= 5 && now - prev.at < 30000))) {
+          return false;
+        }
+        const count = prev && now - prev.at < 30000 ? (prev.count || 1) + 1 : 1;
+        sessionStorage.setItem(reloadKey, JSON.stringify({version: currentVersion, at: now, count}));
+      } else {
+        sessionStorage.setItem(reloadKey, JSON.stringify({version: currentVersion, at: now, count: 1}));
+      }
+    } catch {}
+    return true;
+  }
+
+  function reloadForUpdate() {
+    if (!canReloadForUpdate()) return;
+    reloading = true;
+    location.reload();
+  }
+
+  function activateWaiting(registration) {
+    const waiting = registration?.waiting;
+    if (waiting && !isBusy()) {
+      tryCoordinateActivation();
+    }
+  }
+
+  function watchRegistration(registration) {
+    if (!registration) return;
+    activateWaiting(registration);
+    registration.addEventListener('updatefound', () => {
+      const installing = registration.installing;
+      if (!installing) return;
+      installing.addEventListener('statechange', () => {
+        if (installing.state === 'installed' && worker.controller) {
+          activateWaiting(registration);
+        }
+      });
+    });
+  }
+
+  function checkForUpdates(registration, force = false) {
+    if (!registration || !navigator.onLine) return;
+    const now = Date.now();
+    if (!force && now - lastUpdateCheck < 30000) return;
+    lastUpdateCheck = now;
+    registration.update().catch(() => {});
+  }
+
+  function register() {
+    if (!navigator.onLine) {
+      window.addEventListener('online', register, {once: true});
+      return;
+    }
+    if (!registrationPromise) {
+      lastUpdateCheck = Date.now();
+      registrationPromise = worker.register('./service-worker.js', {updateViaCache: 'none'}).then(registration => {
+        watchRegistration(registration);
+        if (release) return worker.ready.then(() => release.saveOffline());
+      }).catch(() => {
+        registrationPromise = undefined;
+      });
+    }
+  }
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') {
+      worker.getRegistration('./service-worker.js').then(reg => {
+        checkForUpdates(reg);
+        activateWaiting(reg);
+      }).catch(() => {});
+    }
+  });
+  window.addEventListener('online', () => {
+    worker.getRegistration('./service-worker.js').then(reg => checkForUpdates(reg, true)).catch(() => {});
+  });
+
+  worker.addEventListener('controllerchange', () => {
+    if (hasController) {
+      reloadForUpdate();
+      return;
+    }
+    hasController = true;
+    if (release) release.saveOffline();
+  });
+
   if (release) {
     // Retain the first uncontrolled page's resources after the worker claims it.
     if (document.body.classList.contains('ver-starting')) {
-      window.addEventListener('triggle:ready', register, {once:true});
+      window.addEventListener('triggle:ready', register, {once: true});
     } else register();
-    worker.addEventListener('controllerchange', () => release.saveOffline());
   } else if (document.readyState === 'complete') register();
-  else window.addEventListener('load', register, {once:true});
+  else window.addEventListener('load', register, {once: true});
 })();

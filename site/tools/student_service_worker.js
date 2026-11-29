@@ -118,6 +118,30 @@ async function matchesRelease(response) {
     (await response.clone().text()).includes('data-student-release="' + release.version + '"');
 }
 
+async function canActivateNow() {
+  const windows = await self.clients.matchAll({type: 'window', includeUncontrolled: true});
+  if (!windows.length) return true;
+  const responses = await Promise.all(windows.map(client => new Promise(resolve => {
+    const channel = new MessageChannel();
+    const timer = setTimeout(() => {
+      channel.port1.close();
+      resolve({legacy: true});
+    }, 250);
+    channel.port1.onmessage = event => {
+      clearTimeout(timer);
+      channel.port1.close();
+      resolve(event.data || {busy: false});
+    };
+    try {
+      client.postMessage({type: 'triggle-update-ready', version: release.version}, [channel.port2]);
+    } catch {
+      clearTimeout(timer);
+      resolve({legacy: true});
+    }
+  })));
+  return responses.every(res => res.legacy || !res.busy);
+}
+
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const current = await cache();
@@ -129,14 +153,14 @@ self.addEventListener('install', event => {
       // Cache.addAll is atomic. A partial shell never becomes an active worker.
       await current.addAll(shellAssets);
       await current.put(shell, response);
-      // A worker with a poisoned shell cannot navigate its open clients away.
-      // Once their saved chapters are ready, replace that worker immediately.
-      if (await carryForward(current)) await self.skipWaiting();
+      // Migrate previously opened chapters before taking over so offline lessons
+      // remain available, then activate immediately unless a Launchguard client is busy.
+      await carryForward(current);
+      if (await canActivateNow()) await self.skipWaiting();
     } catch (error) {
       await caches.delete(cacheName);
       throw error;
     }
-    // Healthy releases keep control until their clients close.
   })());
 });
 
@@ -182,6 +206,10 @@ self.addEventListener('fetch', event => {
 
 self.addEventListener('message', event => {
   const data = event.data;
+  if (data?.type === 'triggle-skip-waiting' && event.source?.url.startsWith(scope)) {
+    event.waitUntil(self.skipWaiting());
+    return;
+  }
   if (data?.type !== 'triggle-save-offline' || data.version !== release.version ||
       !event.source?.url.startsWith(scope)) return;
   event.waitUntil((async () => {

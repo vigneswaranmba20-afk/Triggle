@@ -37,7 +37,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    page.on('response',r=>{if(r.status()>=400)missing.push(r.url());});
    const sample=width===393||width===320?items:items.filter((_,idx)=>idx%2===0||idx===items.length-1);
    for(const [id,qToken,ansToken] of sample){
-    await page.goto(app.base+'/index.html?class=10&question='+id,{waitUntil:'domcontentloaded'});
+    await page.goto(app.base+'/index.html?class=10&question='+id,{waitUntil:'load'});
     await page.locator('#stepsList .structured-equation .triggle-tex').first().waitFor({state:'visible'});
     await page.evaluate(()=>document.fonts.ready);
     // The app updates scrollable math when layout and font observers settle.
