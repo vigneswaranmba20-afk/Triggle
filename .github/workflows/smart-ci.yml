@@ -260,9 +260,49 @@ jobs:
           java-version: '21'
       - run: npm run test:security
 
+  g12-preview:
+    name: Grade 12 published preview integrity
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned verification tools
+        run: |
+          python -m pip install sympy==1.14.0 playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Verify mathematics, bilingual reader and production integration
+        run: |
+          set -euo pipefail
+          python development/g12/test_math.py
+          mkdir -p /tmp/samacheer-release/site /tmp/samacheer-release/dashboard /tmp/g12-screenshots
+          cp -a site/. /tmp/samacheer-release/site/
+          TRIGGLE_G12_PREVIEW=1 node site/tools/build_student_release.cjs /tmp/samacheer-release/site
+          cp index.html teacher-review.html robots.txt /tmp/samacheer-release/
+          cp /tmp/samacheer-release/site/sitemap.xml /tmp/samacheer-release/sitemap.xml
+          cp dashboard/index.html /tmp/samacheer-release/dashboard/
+          python3 site/tools/adapt_cloudflare_release.py /tmp/samacheer-release
+          python development/g12/test_browser.py /tmp/samacheer-release/site/g12-preview /tmp/g12-screenshots
+          python development/g12/test_cache.py /tmp/samacheer-release/site/g12-preview
+          python development/g12/test_workshop.py /tmp/samacheer-release/site/g12-preview /tmp/g12-screenshots
+          python development/g12/test_home_entry.py /tmp/samacheer-release
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: g12-preview-failure
+          path: /tmp/g12-screenshots
+          if-no-files-found: ignore
+
   quality:
     name: Triggle quality gate
-    needs: [plan, core, focused-browser, full-browser, security]
+    needs: [plan, core, focused-browser, full-browser, security, g12-preview]
     if: always()
     runs-on: ubuntu-24.04
     steps:
@@ -271,13 +311,14 @@ jobs:
         env:
           PLAN: ${{ needs.plan.result }}
           CORE: ${{ needs.core.result }}
+          G12_PREVIEW: ${{ needs.g12-preview.result }}
           FOCUSED: ${{ needs.focused-browser.result }}
           FULL: ${{ needs.full-browser.result }}
           SECURITY: ${{ needs.security.result }}
           TIER: ${{ needs.plan.outputs.tier }}
         run: |
           set -euo pipefail
-          test "$PLAN" = success && test "$CORE" = success || exit 1
+          test "$PLAN" = success && test "$CORE" = success && test "$G12_PREVIEW" = success || exit 1
           if [ "$TIER" = major ]; then
             if [[ "$FULL" != success || "$SECURITY" != success || "$FOCUSED" != skipped ]]; then
               echo "FAIL: major quality gate (full=$FULL security=$SECURITY focused=$FOCUSED)" >&2
