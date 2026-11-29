@@ -11,4 +11,5 @@ _pages/
 
 # Generated narration and unapproved video media must never enter Git history.
 build/trace-video/
+build/lighthouse-v2/
 site/video-factory/.cache/
