@@ -1,9 +1,35 @@
 const PREFIX='samacheer-g12-preview-'+self.registration.scope+'-';
 const CACHE=PREFIX+'__REV__';
 const FILES=__FILES__;
-self.addEventListener('install',e=>e.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(FILES);await self.skipWaiting();})()));
-self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith(PREFIX)&&key!==CACHE)await caches.delete(key);await self.clients.claim();})()));
+const REV=CACHE.slice(PREFIX.length);
+self.addEventListener('install',e=>e.waitUntil((async()=>{
+  const cache=await caches.open(CACHE);
+  // Ignore stale HTTP-cache entries while installing the complete revision.
+  await cache.addAll(FILES.map(path=>new Request(new URL(path,self.registration.scope),{cache:'reload'})));
+  await self.skipWaiting();
+})()));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{
+  for(const key of await caches.keys())if(key.startsWith(PREFIX)&&key!==CACHE)await caches.delete(key);
+  await self.clients.claim();
+})()));
 self.addEventListener('fetch',e=>{
   if(e.request.method!=='GET'||!e.request.url.startsWith(self.registration.scope))return;
-  e.respondWith((async()=>{const cache=await caches.open(CACHE);const hit=await cache.match(e.request);return hit||fetch(e.request);})());
+  const url=new URL(e.request.url),scope=new URL(self.registration.scope);
+  e.respondWith((async()=>{
+    const cache=await caches.open(CACHE);
+    // Online visits get the current entry; offline visits retain the installed shell.
+    if(e.request.mode==='navigate'&&(url.pathname===scope.pathname||url.pathname===scope.pathname+'index.html')){
+      try{const fresh=await fetch(e.request,{cache:'no-cache'});if(fresh.ok||fresh.status<500)return fresh;}catch{}
+      return await cache.match('./')||Response.error();
+    }
+    // Serve a versioned URL from this cache ONLY when it belongs to this revision.
+    // Unknown/new revisions must reach the network, not a previous release's asset.
+    if(url.search==='?v='+REV){
+      url.search='';
+      const cached=await cache.match(url.href);
+      if(cached)return cached;
+    }
+    const hit=await cache.match(e.request);
+    return hit||fetch(e.request);
+  })());
 });

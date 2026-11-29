@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 import shutil
 import sys
@@ -45,7 +46,15 @@ def build(out):
     digest=hashlib.sha256()
     for p in files:
         digest.update(str(p.relative_to(out)).encode()+b'\0'+p.read_bytes())
-    sw=(HERE/'service-worker.template').read_text().replace('__REV__',digest.hexdigest()[:16]).replace('__FILES__',json.dumps(['./']+['./'+p.relative_to(out).as_posix() for p in files]))
+    template=(HERE/'service-worker.template').read_text()
+    digest.update(template.encode())
+    revision=digest.hexdigest()[:16]
+    # A refreshed document must never load the previous worker's unversioned assets.
+    entry=out/'index.html'
+    html=entry.read_text(encoding='utf-8').replace('<html lang="en">',f'<html lang="en" data-release="{revision}">',1)
+    html=re.sub(r'((?:src|href)=")([^"#?]+\.(?:css|js|png|webmanifest))"',lambda m: f'{m[1]}{m[2]}?v={revision}"',html)
+    entry.write_text(html,encoding='utf-8')
+    sw=template.replace('__REV__',revision).replace('__FILES__',json.dumps(['./']+['./'+p.relative_to(out).as_posix() for p in files]))
     (out/'sw.js').write_text(sw)
     return sum(p.stat().st_size for p in files)
 if __name__=='__main__':
