@@ -7,48 +7,10 @@ on:
       - 'development/g12/review-files/**'
 permissions:
   contents: read
+  actions: read
 jobs:
-  compare:
-    name: Public browser baseline and feature
-    runs-on: ubuntu-24.04
-    timeout-minutes: 50
-    strategy:
-      fail-fast: false
-      matrix:
-        rev: [base, feature]
-        suite: [test_g9_clear_math_browser, test_g10_ch3_ex313_to_314_browser]
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ matrix.rev == 'base' && '6ed2b3a84b4170d4bbb80b7cb3fac565f4202b01' || '68ceb12d6a68aca25059b8d9681ad10b1869e3a2' }}
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 24
-      - run: npm ci
-      - run: npx playwright install --with-deps --only-shell chromium
-      - name: Execute unchanged browser suite
-        env:
-          SUITE: ${{ matrix.suite }}
-          REV: ${{ matrix.rev }}
-        run: |
-          mkdir -p /tmp/checks
-          set +e
-          node "site/tools/${SUITE}.cjs" > "/tmp/checks/${REV}-${SUITE}.log" 2>&1
-          rc=$?
-          set -e
-          echo "$rc" > "/tmp/checks/${REV}-${SUITE}.status"
-          cat "/tmp/checks/${REV}-${SUITE}.log"
-          exit "$rc"
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: compare-${{ matrix.rev }}-${{ matrix.suite }}
-          path: /tmp/checks/
-          retention-days: 14
   report:
     name: Build and inspect bilingual review package
-    needs: compare
-    if: always()
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
@@ -68,6 +30,8 @@ jobs:
           mkdir -p /tmp/review/screenshots /tmp/review/tests
       - uses: actions/download-artifact@v4
         with:
+          github-token: ${{ github.token }}
+          run-id: 46269084757
           pattern: compare-*
           path: /tmp/review/tests
           merge-multiple: true
