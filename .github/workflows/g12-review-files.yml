@@ -1,0 +1,56 @@
+name: Grade 12 private review files
+on:
+  pull_request:
+    branches: [feat/g12-foundation-v1-1]
+    paths:
+      - '.github/workflows/g12-review-files.yml'
+      - 'development/g12/review-files/**'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  report:
+    name: Build and inspect bilingual review package
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: |
+          npm ci
+          python -m pip install sympy==1.14.0 playwright==1.56.0 pypdf
+          python -m playwright install --with-deps chromium
+          mkdir -p /tmp/review/screenshots /tmp/review/tests
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46269084757
+          pattern: compare-*
+          path: /tmp/review/tests
+          merge-multiple: true
+      - name: Verify, capture actual screens and build the report
+        run: |
+          export CHROMIUM_PATH="$(python -c "from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()")"
+          python development/g12/build.py /tmp/review/reader
+          python development/g12/review-files/run.py
+          python development/g12/review-files/assemble.py
+          unzip -tq /tmp/review/TRIGGLE_G12_V1_1_PREVIEW.zip
+      - uses: actions/upload-artifact@v7
+        with:
+          archive: false
+          path: /tmp/review/TRIGGLE_G12_FOUNDATION_V1_1_REPORT.pdf
+          retention-days: 90
+      - uses: actions/upload-artifact@v7
+        with:
+          archive: false
+          path: /tmp/review/TRIGGLE_G12_V1_1_PREVIEW.zip
+          retention-days: 90
+      - name: Report failing preview checks after preserving the evidence
+        run: python -c "import json; from pathlib import Path; assert all(x['exit']==0 for x in json.loads(Path('/tmp/review/tests/preview-results.json').read_text()))"
