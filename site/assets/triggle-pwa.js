@@ -47,20 +47,64 @@
   let confirmed = false;
   let display;
   const canonical = document.querySelector('link[rel=canonical]');
+  const metaDescription = document.querySelector('meta[name=description]');
   const publicEntry = canonical.href;
+
+  function routeCopy(lang, grade, chapterObj) {
+    const ta = lang === 'ta';
+    const homeTitle = strings[lang].title;
+    if (chapterObj && (grade === 9 || grade === 10)) {
+      const chTitle = chapterObj.title[lang] || chapterObj.title.en;
+      const chAlt = chapterObj.title[ta ? 'en' : 'ta'] || '';
+      const gradeLabelTa = grade === 9 ? 'ஒன்பதாம் வகுப்பு கணிதம்' : 'பத்தாம் வகுப்பு கணிதம்';
+      const title = ta
+        ? `${chTitle} — ${gradeLabelTa} | சமச்சீர் கல்வி`
+        : `${chTitle} — Class ${grade} Maths Solutions | Samacheer Kalvi`;
+      const description = ta
+        ? `அத்தியாயம் ${chapterObj.number}: ${chTitle}${chAlt ? ' (' + chAlt + ')' : ''} — சமச்சீர் கல்வி ${gradeLabelTa} படிப்படியான பயிற்சி விடைகள், கருத்து விளக்கங்கள் மற்றும் படங்கள்.`
+        : `Chapter ${chapterObj.number}: ${chTitle}${chAlt ? ' (' + chAlt + ')' : ''} — Free Samacheer Kalvi Class ${grade} Maths solutions with step-by-step exercises, diagrams and visual concepts.`;
+      return {title, description};
+    }
+    if (grade === 9) {
+      return ta ? {
+        title: 'ஒன்பதாம் வகுப்பு கணிதம் (Class 9) — சமச்சீர் கல்வி கணிதம்',
+        description: 'சமச்சீர் கல்வி ஒன்பதாம் வகுப்பு கணிதம் (9th Maths Tamil medium): 9 அத்தியாயங்களுக்கான இலவச படிப்படியான பயிற்சி விடைகள், காட்சி விளக்கங்கள் மற்றும் படங்கள்.',
+      } : {
+        title: 'Class 9 Maths Solutions — Samacheer Kalvi | Samacheer Maths',
+        description: 'Free Samacheer Kalvi Class 9 Maths solutions for all 9 chapters (English & Tamil medium) with step-by-step exercises, diagrams and visual concepts.',
+      };
+    }
+    if (grade === 10) {
+      return ta ? {
+        title: 'பத்தாம் வகுப்பு கணிதம் (10th Maths Tamil Medium) — சமச்சீர் கல்வி',
+        description: 'சமச்சீர் கல்வி பத்தாம் வகுப்பு கணிதம் (10th Maths Tamil medium): 8 அத்தியாயங்களுக்கான இலவச படிப்படியான பயிற்சி விடைகள், காட்சி விளக்கங்கள் மற்றும் படங்கள்.',
+      } : {
+        title: 'Class 10 Maths Solutions — Samacheer Kalvi | Samacheer Maths',
+        description: 'Free Samacheer Kalvi Class 10 Maths solutions for all 8 chapters (English & 10th Maths Tamil medium) with step-by-step exercises, diagrams and concepts.',
+      };
+    }
+    return {
+      title: homeTitle,
+      description: ta
+        ? 'தமிழ்நாடு சமச்சீர் கல்வி கணிதம் — ஒன்பதாம் வகுப்பு கணிதம் மற்றும் பத்தாம் வகுப்பு கணிதம்: இலவச படிப்படியான பயிற்சி விடைகள், கருத்து விளக்கங்கள் மற்றும் படங்கள்.'
+        : 'Free Samacheer Kalvi Maths for Classes 9 & 10 in English and Tamil medium. Step-by-step Class 9 and Class 10 Maths solutions, visual concepts and diagrams.',
+    };
+  }
 
   function updateIdentity() {
     const route = new URLSearchParams(location.search);
     const lang = language();
-    const title = strings[lang].title;
     const target = new URL(publicEntry);
     for (const key of ['class','chapter','question','section','concept']) {
       if (route.has(key)) target.searchParams.set(key,route.get(key));
     }
     const grade = Number(route.get('class'));
     const row = window.TRIGGLE_CURRICULUM?.grades.find(entry => entry.grade === grade);
-    const chapter = row?.chapters.find(entry => entry.id === route.get('chapter'))?.title[lang];
-    document.title = chapter ? chapter+' | '+title : grade ? (lang === 'ta' ? grade+' ஆம் வகுப்பு' : 'Grade '+grade)+' | '+title : title;
+    const chapterId = route.get('chapter') || (route.has('question') ? window.TriggleStudentRelease?.chapter : null);
+    const chapterObj = row?.chapters.find(entry => entry.id === chapterId) || null;
+    const copy = routeCopy(lang, grade, chapterObj);
+    document.title = copy.title;
+    if (metaDescription) metaDescription.setAttribute('content', copy.description);
     for (const link of document.querySelectorAll('link[hreflang]')) {
       const alternate = new URL(target);
       if (link.hreflang === 'ta') alternate.searchParams.set('lang','ta');

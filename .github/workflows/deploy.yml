@@ -78,10 +78,21 @@ jobs:
           mkdir -p _pages/site _pages/dashboard
           cp -a site/. _pages/site/
           node site/tools/build_student_release.cjs _pages/site
-          cp index.html teacher-review.html _pages/
+          cp index.html teacher-review.html robots.txt _pages/
+          cp _pages/site/sitemap.xml _pages/sitemap.xml
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("_pages/index.html")
+          t = p.read_text(encoding="utf-8")
+          marker = '  <meta name="robots" content="noindex,follow" data-github-pages-mirror>\n'
+          assert "</head>" in t and marker not in t
+          p.write_text(t.replace("</head>", marker + "</head>", 1), encoding="utf-8")
+          PY
           cp dashboard/index.html _pages/dashboard/
           test -s _pages/site/dashboard/index.html
           test -s _pages/site/teacher-review.html
+          test -s _pages/robots.txt
+          test -s _pages/sitemap.xml
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v4

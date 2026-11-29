@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard/
+Disallow: /site/dashboard/
+Disallow: /teacher-review
+Disallow: /site/teacher-review
+Disallow: /site/grades
+Disallow: /site/grades-legacy
+Disallow: /site/class9-classic
+Disallow: /site/matrix-pilot
+Disallow: /site/playground
+Disallow: /site/site/
+Disallow: /*class=11
+Disallow: /*class=12
+Disallow: /*chapter=g11-
+Disallow: /*chapter=g12-
+Disallow: /*question=c11-
+Disallow: /*question=c12-
+Disallow: /*question=g11-
+Disallow: /*question=g12-
+
+Sitemap: https://samacheermaths.in/sitemap.xml
+Sitemap: https://samacheermaths.in/site/sitemap.xml
