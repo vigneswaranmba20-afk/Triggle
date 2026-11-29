@@ -50,16 +50,25 @@ def run(build,shots):
                     assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),r['id']
                 print('PASS 91 question/deep/answer routes',lang,flush=True)
                 for i in range(10):
-                    p.evaluate('(i)=>location.hash="lab-"+i',i); sel=p.locator('#lab-case');sel.wait_for()
-                    for k in range(sel.locator('option').count()):
-                        sel.select_option(index=k);assert p.locator('.lab-output .katex').count()>=2
+                    p.evaluate('(i)=>location.hash="lab-"+i',i); picker=p.locator('[data-lab-picker]');picker.wait_for()
+                    assert p.locator('#main select').count()==0,f'Native select found in lab-{i}'
+                    assert p.locator('.concept-brief').is_visible() and p.locator('.concept-remember').is_visible()
+                    chips=picker.locator('.lab-chip')
+                    assert chips.count()>=2
+                    for k in range(chips.count()):
+                        chips.nth(k).tap()
+                        assert chips.nth(k).get_attribute('aria-pressed')=='true'
+                        assert p.locator('.lab-output .katex').count()>=1
+                        assert p.locator('.lab-effect p').inner_text().strip()
+                    if i==4:
+                        assert p.locator('.lab-cipher-card').count()==3
                     check(p)
-                print('PASS all choices in ten labs',lang,flush=True)
-            for w,h in [(320,740),(360,800),(390,844),(412,915),(768,1024),(1280,900),(844,390)]:
+                print('PASS all inline choices in ten modernized 6-part concepts (0 dropdowns)',lang,flush=True)
+            for w,h in [(320,568),(360,800),(390,844),(412,915),(768,1024),(1280,900),(844,390)]:
                 p.set_viewport_size({'width':w,'height':h})
                 for lang in ['en','ta']:
                     if p.locator('html').get_attribute('lang')!=lang:p.locator('#language').tap()
-                    for id in ['g12-ch1-ex1.2-q3-iii','g12-ch1-ex1.6-q3-iii','g12-ch1-ex1.8-q22','lab-8']:
+                    for id in ['home','g12-ch1-ex1.2-q3-iii','g12-ch1-ex1.6-q3-iii','g12-ch1-ex1.8-q22','lab-4','lab-5','lab-8']:
                         p.goto(url+'#'+id);p.wait_for_function('(id)=>document.querySelector("main").dataset.route===id',arg=id);p.locator('#main h1').wait_for();check(p)
                         if id.startswith('g12'):
                             p.locator('details').evaluate('d=>d.open=true');check(p)
@@ -79,11 +88,12 @@ def run(build,shots):
             p.add_style_tag(content='html{font-size:200%}');check(p)
             cdp=ctx.new_cdp_session(p);cdp.send('Emulation.setPageScaleFactor',{'pageScaleFactor':2})
             assert p.evaluate('visualViewport.scale')==2
+            cdp.send('Emulation.setPageScaleFactor',{'pageScaleFactor':1})
             print('PASS answer feedback, keyboard, Back, reduced motion, 200% text and visual zoom',flush=True)
             p.evaluate('navigator.serviceWorker.ready');p.wait_for_function('!!navigator.serviceWorker.controller')
             await_input='''async()=>{const c=await caches.open((await caches.keys()).find(x=>x.startsWith("samacheer-g12-preview")));return !!(await c.match("./questions.json"))}'''
             p.wait_for_function(await_input)
-            ctx.set_offline(True);p.reload();p.locator('.answer').wait_for();p.goto(url+'#lab-2');p.locator('#lab-case').select_option(index=1)
+            ctx.set_offline(True);p.reload();p.locator('.answer').wait_for();p.goto(url+'#lab-2');p.locator('[data-lab-picker] .lab-chip').nth(1).click()
             assert p.locator('.lab-output .katex').count()>0
             ctx.set_offline(False);assert not errors,errors;assert not external,external
             print('PASS offline reload, cached math lab, no external requests or runtime errors',flush=True)

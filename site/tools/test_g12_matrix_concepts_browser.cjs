@@ -22,12 +22,14 @@ async function main(){
    await p.locator('a[href="#labs"]').click();
    await p.locator('a[href="#lab-9"]').waitFor();assert.equal(await p.locator('a[href^="#lab-"]').count(),10,'Ten bilingual experiments');
    await p.locator('a[href="#workshop"]').click();await p.locator('[data-index-view]').waitFor();
-   const lab=p.locator('.matrix-concepts'),control=key=>lab.locator('[data-control="'+key+'"]'),action=key=>lab.locator('[data-action="'+key+'"]'),result=()=>lab.locator('[data-result]').innerText();
-   const go=async i=>{await lab.locator('[data-index-toggle]').click();await lab.locator('[data-scene="'+i+'"]').click();assert.equal(new URL(p.url()).hash,'#workshop/'+i);};
+   const lab=p.locator('.matrix-concepts'),control=key=>lab.locator('[data-control="'+key+'"]'),pick=(key,val)=>control(key).locator('[data-option="'+val+'"]').click(),action=key=>lab.locator('[data-action="'+key+'"]'),result=()=>lab.locator('[data-result]').innerText();
+   const go=async i=>{await lab.locator('[data-index-toggle]').click();await lab.locator('[data-scene="'+i+'"]').click();assert.equal(new URL(p.url()).hash,'#workshop/'+i);assert.equal(await lab.locator('select').count(),0,'Zero native select dropdowns allowed in workshop');};
    assert.equal(await lab.locator('[data-index-view]').isVisible(),true,'Matrix Concepts opens the same quiet index as every chapter');
    assert.equal(await lab.locator('[data-detail-view]').isVisible(),false,'No matrix animation before an idea is chosen');
    assert.equal((await p.locator('h1:visible').count())<=1,true,'No repeated visible chapter heading');
    await lab.locator('[data-scene="0"]').click();
+   assert.equal(await lab.locator('select').count(),0,'Zero native dropdowns in Cofactor X-Ray');
+   assert.equal(await lab.locator('[data-adaptive-dock]').evaluate(el=>getComputedStyle(el).position),'static','Previous/Next dock stays static below stage');
    await noOverflow(p);
    await lab.locator('[data-cell="1,0"]').click();await action('cofactor-step').click();assert.match(await result(),/M21 = 1 × 1 − 0 × 1 = 1/);
    await action('cofactor-step').click();assert.match(await result(),/C21 = −1 × \(1\) = -1/);
@@ -36,29 +38,30 @@ async function main(){
    await lab.locator('[data-proof]').click();assert(await p.locator('dialog.mc-dialog').isVisible());await p.keyboard.press('Escape');await p.locator('dialog.mc-dialog').waitFor({state:'detached'});
    assert.equal(await lab.locator('[data-cell="1,0"]').getAttribute('aria-pressed'),'true','Proof returns to same visual state');
    await lab.locator('[data-check-toggle]').click();await lab.locator('[data-answer="0"]').click();assert.match(await lab.locator('[data-feedback]').innerText(),/odd.*negative/);
-   await control('size').selectOption('2');await action('cofactor-step').click();assert.match(await result(),/M12 = 1/);await noOverflow(p);
+   await pick('size','2');await action('cofactor-step').click();assert.match(await result(),/M12 = 1/);await noOverflow(p);
    await go(1);await action('apply').click();assert.match(await result(),/AP = \(3, 1\)/);await action('undo').click();assert.match(await result(),/AA⁻¹ = I; A⁻¹A = I/);
-   await control('height').selectOption('0');await action('apply').click();assert(await action('undo').isDisabled());assert.match(await result(),/both map to \(3, 0\)/);await noOverflow(p);
+   await pick('height','0');await action('apply').click();assert(await action('undo').isDisabled());assert.match(await result(),/both map to \(3, 0\)/);await noOverflow(p);
    await go(2);for(const expected of ['Bv = (2, 1)','A(Bv) = (3, 1)','A⁻¹(ABv) = Bv = (2, 1)','B⁻¹A⁻¹(ABv) = v = (1, 1)']){await action('order-step').click();assert((await result()).includes(expected));}
-   await go(3);assert.match(await result(),/\(0, -2\)/);await control('mode').selectOption('point');assert.match(await result(),/\(0, 2\)/);
-   await go(4);await action('cipher-step').click();assert.match(await result(),/First pair/);await action('cipher-step').click();assert.match(await result(),/Recovered message: HI/);await control('message').selectOption('MATH');await control('key').selectOption('two');await action('cipher-step').click();await action('cipher-step').click();assert.match(await result(),/Recovered message: MATH/);await noOverflow(p);
+   await action('reset').click();await action('order-step').click();await action('order-step').click();await action('order-undo').click();assert((await result()).includes('A⁻¹(ABv) = Bv = (2, 1)'));
+   await go(3);assert.match(await result(),/\(0, -2\)/);await pick('mode','point');assert.match(await result(),/\(0, 2\)/);
+   await go(4);assert.equal(await lab.locator('.mc-cipher-card').count(),3,'Original, coded, and decoded matrices remain visible together');await action('cipher-step').click();assert.match(await result(),/First pair/);await action('cipher-step').click();assert.match(await result(),/Recovered message: HI/);await pick('message','MATH');await pick('key','two');await action('cipher-step').click();await action('cipher-step').click();assert.match(await result(),/Recovered message: MATH/);await noOverflow(p);
    await go(5);await action('row-apply').click();assert.match(await lab.locator('[data-visual] table').getAttribute('aria-label'),/1, 1, 3; 0, 1, 2; 1, 2, 5/);
-   await control('target').selectOption('3');await control('scalar').selectOption('-1');await action('row-apply').click();await control('source').selectOption('2');await action('row-apply').click();assert.match(await result(),/Echelon form/);
-   await control('kind').selectOption('scale');await control('scalar').selectOption('0');assert(await action('row-apply').isDisabled());assert.match(await result(),/erase an equation/);
-   await action('row-undo').click();await control('kind').selectOption('swap');await control('target').selectOption('1');await control('source').selectOption('2');await action('row-apply').click();await noOverflow(p);
-   await go(6);assert.match(await result(),/ρ\(A\) = 2/);await control('case').selectOption('independent');assert.match(await result(),/ρ\(A\) = 3/);await control('mode').selectOption('inverse');await action('identity-step').click();await action('identity-step').click();assert.match(await result(),/Right block = A⁻¹/);await control('case').selectOption('singular');await action('identity-step').click();assert.match(await result(),/No inverse exists/);
-   await go(7);assert.match(await result(),/One intersection \(0, 1\)/);for(const method of ['inverse','cramer','gaussian']){await control('method').selectOption(method);assert.match(await result(),/One intersection \(0, 1\)/);}
-   await control('slope').selectOption('1');assert.match(await result(),/infinitely many/);await control('rhs').selectOption('3');assert.match(await result(),/no solution/);await control('method').selectOption('inverse');assert.match(await result(),/does not exist/);await noOverflow(p);
-   await go(8);assert.match(await result(),/1 free variable/);await control('case').selectOption('conflict');assert.match(await result(),/Inconsistent/);await control('homogeneous').selectOption('yes');assert.match(await result(),/nonzero solutions also exist/);await control('case').selectOption('unique');assert.match(await result(),/Only the trivial solution/);await control('case').selectOption('three');assert.match(await result(),/1 free variable/);await noOverflow(p);
+   await pick('target','3');await pick('scalar','-1');await action('row-apply').click();await pick('source','2');await action('row-apply').click();assert.match(await result(),/Echelon form/);
+   await pick('kind','scale');await pick('scalar','0');assert(await action('row-apply').isDisabled());assert.match(await result(),/erase an equation/);
+   await action('row-undo').click();await pick('kind','swap');await pick('target','1');await pick('source','2');await action('row-apply').click();await noOverflow(p);
+   await go(6);assert.match(await result(),/ρ\(A\) = 2/);await pick('case','independent');assert.match(await result(),/ρ\(A\) = 3/);await pick('mode','inverse');await action('identity-step').click();await action('identity-step').click();assert.match(await result(),/Right block = A⁻¹/);await pick('case','singular');await action('identity-step').click();assert.match(await result(),/No inverse exists/);
+   await go(7);assert.match(await result(),/One intersection \(0, 1\)/);for(const method of ['inverse','cramer','gaussian']){await pick('method',method);assert.match(await result(),/One intersection \(0, 1\)/);}
+   await pick('slope','1');assert.match(await result(),/infinitely many/);await pick('rhs','3');assert.match(await result(),/no solution/);await pick('method','inverse');assert.match(await result(),/does not exist/);await noOverflow(p);
+   await go(8);assert.match(await result(),/1 free variable/);await pick('case','conflict');assert.match(await result(),/Inconsistent/);await pick('homogeneous','yes');assert.match(await result(),/nonzero solutions also exist/);await pick('case','unique');assert.match(await result(),/Only the trivial solution/);await pick('case','three');assert.match(await result(),/1 free variable/);await noOverflow(p);
    if(width===390){
     await go(6);await lab.locator('[data-exercises]').click();assert.equal(new URL(p.url()).hash,'#g12-ch1-ex1.2-q1-i');await p.goBack();
-    await go(7);await control('method').selectOption('inverse');await lab.locator('[data-exercises]').click();assert.equal(new URL(p.url()).hash,'#g12-ch1-ex1.3-q1-i');await p.goBack();await go(8);
+    await go(7);await pick('method','inverse');await lab.locator('[data-exercises]').click();assert.equal(new URL(p.url()).hash,'#g12-ch1-ex1.3-q1-i');await p.goBack();await go(8);
    }
    if([360,390,430,1280].includes(width)){
     await go(0);await p.screenshot({path:path.join(shots,'g12-cofactor-'+width+'.png'),fullPage:true});
     await go(8);await p.screenshot({path:path.join(shots,'g12-consistency-'+width+'.png'),fullPage:true});
    }
-   await go(8);await control('case').selectOption('three');await p.reload();assert.match(await lab.locator('.mc-scene-heading').innerText(),/Does the right-hand side add a contradiction\?/,'Reload preserves the actual mathematical question');assert.equal(await control('case').inputValue(),'three','Refresh keeps visual state');
+   await go(8);await pick('case','three');await p.reload();assert.match(await lab.locator('.mc-scene-heading').innerText(),/Does the right-hand side add a contradiction\?/,'Reload preserves the actual mathematical question');assert.equal(await control('case').getAttribute('data-value'),'three','Refresh keeps visual state');
    await go(2);await go(3);await p.goBack();assert.equal(await lab.locator('[data-index-view]').isVisible(),true,'Browser Back returns to the simple concept index');await lab.locator('[data-scene="2"]').click();assert.match(await lab.locator('.mc-scene-heading').innerText(),/Which action must Undo reverse first\?/,'Index reopens the correct mathematical question');
    await lab.locator('[data-index-toggle]').click();
    assert(await lab.locator('[data-index-view]').isVisible());
