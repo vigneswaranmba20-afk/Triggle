@@ -38,6 +38,7 @@ jobs:
           cp dashboard/index.html /tmp/samacheer-release/dashboard/
           python development/g12/test_browser.py /tmp/samacheer-release/site/g12-preview /tmp/g12-screenshots
           python development/g12/test_cache.py /tmp/samacheer-release/site/g12-preview
+          python development/g12/test_workshop.py /tmp/samacheer-release/site/g12-preview /tmp/g12-screenshots
           python development/g12/test_home_entry.py /tmp/samacheer-release
       - name: Build deployment candidate
         run: |
