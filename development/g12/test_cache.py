@@ -27,6 +27,10 @@ def run(bundle):
         assert manifest['scope']==manifest['start_url']=='./' and manifest['display']=='standalone'
         assert {i['sizes'] for i in manifest['icons']}=={'192x192','512x512'}
         worker=root/'sw.js';current=worker.read_text()
+        html=(root/'index.html').read_text()
+        revision=re.search(r'data-release="([0-9a-f]{16})"',html).group(1)
+        assert f'reader.css?v={revision}' in html and f'reader.js?v={revision}' in html
+        assert f"const CACHE=PREFIX+'{revision}'" in current
         previous=re.sub(r"(const CACHE=PREFIX\+')[0-9a-f]{16}(')",r"\g<1>old-test-revision\2",current)
         assert previous!=current
         worker.write_text(previous)
@@ -45,6 +49,8 @@ def run(bundle):
                 p.wait_for_function("""async()=>{const keys=await caches.keys();return !!navigator.serviceWorker.controller && keys.filter(k=>k.startsWith('samacheer-g12-preview-')).length===1 && !keys.some(k=>k.endsWith('old-test-revision'));}""")
                 assert p.evaluate("async()=>(await (await caches.open('unrelated-student-cache')).match('./sentinel')).text()")=='keep'
                 ctx.set_offline(True);p.reload();p.locator('#deep').wait_for()
+                assert p.locator('html').get_attribute('data-release')==revision
+                assert p.locator('#site-home svg').evaluate('e=>e.getBoundingClientRect().width')<=24
                 assert p.locator('html').get_attribute('lang')=='ta' and p.locator('details').get_attribute('open') is not None
                 assert p.locator('.answer .katex').count()
                 browser.close()
