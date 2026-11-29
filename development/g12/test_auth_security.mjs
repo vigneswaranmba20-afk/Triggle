@@ -366,7 +366,8 @@ async function runBrowserChecks(worker) {
     G12_RATE_LIMIT_MAX: '5',
   }));
   if (shotDir) await fs.mkdir(shotDir, { recursive: true });
-  const browser = await chromium.launch(launchOptions());
+  const opts = launchOptions();
+  const browser = await chromium.launch(opts.executablePath ? opts : { ...opts, channel: 'chromium' });
   try {
     // A. Homepage Grade 12 Development Status card (EN & TA) + Password Gate + Auth Flow + Mobile viewports.
     const viewports = [
