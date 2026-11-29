@@ -260,10 +260,102 @@ html[lang=ta] .home-active .home-grade-label { font-size: clamp(1.25rem, 2.4vw, 
   .home-active .discover-grade-grid .discover-grade { transition: none; transform: none; }
 }
 
-/* Isolated Grade 12 preview entry; keep the primary two-grade grid unchanged. */
-.home-active .g12-preview-entry{display:flex;align-items:center;gap:.85rem;margin-top:.8rem;padding:1rem 1.15rem;border:1px solid var(--bond-border);border-radius:1.05rem;background:var(--surface-content);color:var(--text-primary);text-decoration:none;min-height:64px;box-sizing:border-box;line-height:1.45}
-.home-active .g12-preview-entry svg{flex:0 0 44px;color:var(--text-navigation)}
-.home-active .g12-preview-entry span:nth-child(2){flex:1;min-width:0;display:grid;gap:.2rem}
-.home-active .g12-preview-entry b{font-size:1.1rem;font-weight:650}
-.home-active .g12-preview-entry small{font-size:.82rem;color:var(--text-secondary);overflow-wrap:anywhere}
-.home-active .g12-preview-entry:focus-visible{outline:3px solid var(--text-navigation);outline-offset:3px}
+/* Unified Grade 12 card matching Grade 9/10 Bond-light design tokens and dimensions. */
+.home-active .g12-preview-entry {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: .28rem;
+  margin-top: clamp(.65rem, 1.7vw, 1.35rem);
+  min-height: clamp(6.4rem, 9.2vw, 8.3rem);
+  padding: .85rem clamp(1.1rem, 2.4vw, 2rem);
+  border: 1px solid var(--bond-border);
+  border-radius: 1.05rem;
+  background: var(--surface-content);
+  color: var(--text-primary);
+  text-decoration: none;
+  box-sizing: border-box;
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.home-active .g12-preview-entry::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: -2.8rem;
+  bottom: -5rem;
+  width: 12rem;
+  height: 12rem;
+  background: repeating-radial-gradient(circle, transparent 0 .71rem, var(--bond-border) .75rem .8rem, transparent .84rem 1.48rem);
+  opacity: .55;
+}
+.home-active .g12-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .65rem;
+  width: 100%;
+}
+.home-active .g12-lock-badge {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  border-radius: 8px;
+  background: var(--bond-tint);
+  border: 1px solid #DFD3BC;
+  color: var(--text-primary);
+}
+.home-active .g12-lock-badge svg {
+  width: 15px;
+  height: 15px;
+  display: block;
+  color: var(--brand-gold);
+}
+.home-active .g12-card-status {
+  font: 550 .9rem/1.48 system-ui, "Triggle Noto Sans Tamil", sans-serif;
+  color: var(--text-explanation);
+  overflow-wrap: anywhere;
+}
+.home-active .g12-card-soon {
+  display: inline-flex;
+  align-items: center;
+  gap: .38rem;
+  margin-top: .12rem;
+  padding: .16rem .62rem;
+  border-radius: 999px;
+  background: var(--bond-tint);
+  border: 1px solid #E3D8C3;
+  font: 650 .76rem/1.4 system-ui, "Triggle Noto Sans Tamil", sans-serif;
+  color: var(--text-primary);
+}
+.home-active .g12-card-soon::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--brand-gold);
+  flex: none;
+}
+.home-active .g12-preview-entry:focus-visible {
+  outline: 3px solid var(--text-navigation);
+  outline-offset: 3px;
+}
+@media (hover: hover) {
+  .home-active .g12-preview-entry:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px #1c42301a;
+    border-color: #C7C1B5;
+  }
+}
+@media (max-width: 680px) {
+  .home-active .g12-preview-entry { padding-inline: clamp(.7rem, 4vw, 1.5rem); }
+  .home-active .g12-preview-entry::after { width: 8rem; height: 8rem; bottom: -4.9rem; right: -3.5rem; opacity: .24; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-active .g12-preview-entry { transition: none; transform: none; }
+}

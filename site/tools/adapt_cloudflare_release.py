@@ -22,6 +22,8 @@ Disallow: /site/class9-classic
 Disallow: /site/matrix-pilot
 Disallow: /site/playground
 Disallow: /site/site/
+Disallow: /site/g12-preview
+Disallow: /g12-preview
 Disallow: /*class=11
 Disallow: /*class=12
 Disallow: /*chapter=g11-
@@ -72,7 +74,32 @@ https://*.triggle-direct.pages.dev/*
 
 /site/g12-preview/*
   X-Robots-Tag: noindex, nofollow
+  Cache-Control: private, no-store, no-cache, must-revalidate, max-age=0
 """
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+G12_WORKER_SRC = REPO_ROOT / "development/g12/cloudflare_worker.js"
+G12_ROUTES_SRC = REPO_ROOT / "development/g12/cloudflare_routes.json"
+
+def prune_raw_g12_files(site):
+    for rel in (
+        "data/class-12.js",
+        "assets/matrix-core.js",
+        "assets/matrix-concepts.js",
+        "assets/matrix-concepts.css",
+        "videos/triggle-class12-ex4-1-q1-ii.mp4",
+        "videos/triggle-class12-ex4-1-q1-ii.webm",
+        "videos/posters/triggle-class12-sine.svg",
+    ):
+        target = site / rel
+        if target.is_file():
+            target.unlink()
+    for folder in ("data/textbook-exercises", "data/textbook-fidelity"):
+        d = site / folder
+        if d.is_dir():
+            for child in d.iterdir():
+                if child.is_file() and child.name.lower().startswith("g12-"):
+                    child.unlink()
 
 def adapt(root):
     site = root / "site"
@@ -126,6 +153,7 @@ def adapt(root):
     robots_text = robots_path.read_text(encoding="utf-8") if robots_path.is_file() else ROBOTS_TXT
     assert "Sitemap: https://samacheermaths.in/sitemap.xml" in robots_text
     assert "Disallow: /*class=11" in robots_text and "Disallow: /*class=12" in robots_text
+    assert "Disallow: /site/g12-preview" in robots_text
     # Include the host entry in the cache identity and use it to fetch the shell.
     entry = '"entry":"./"'
     new = hashlib.sha256((head + body + manifest_text + sitemap + entry + old).encode()).hexdigest()[:16]
@@ -140,7 +168,14 @@ def adapt(root):
     robots_path.write_text(robots_text, encoding="utf-8")
     headers_path.write_text(CLOUDFLARE_HEADERS, encoding="utf-8")
     worker_path.write_text(worker, encoding="utf-8")
-    print("PASS Cloudflare entry routes, public metadata, robots.txt, root sitemap, _headers, PWA identity and synchronized cache revision")
+    # Install the server-side Grade 12 authentication worker and route scope.
+    assert G12_WORKER_SRC.is_file() and G12_ROUTES_SRC.is_file(), "Missing Grade 12 Cloudflare worker sources"
+    routes_data = json.loads(G12_ROUTES_SRC.read_text(encoding="utf-8"))
+    assert "/site/g12-preview/*" in routes_data.get("include", []), "Worker routes must protect /site/g12-preview/*"
+    (root / "_worker.js").write_text(G12_WORKER_SRC.read_text(encoding="utf-8"), encoding="utf-8")
+    (root / "_routes.json").write_text(json.dumps(routes_data, indent=2) + "\n", encoding="utf-8")
+    prune_raw_g12_files(site)
+    print("PASS Cloudflare entry routes, public metadata, robots.txt, root sitemap, _headers, _worker.js, _routes.json, PWA identity and synchronized cache revision")
 
 if __name__ == "__main__":
     adapt(Path(sys.argv[1]))

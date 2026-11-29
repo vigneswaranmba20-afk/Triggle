@@ -35,4 +35,10 @@ html[lang=ta] .lang-switch #current-language{order:2}
 .chapter-grid .link::after{content:'›';position:absolute;inset-inline-end:.65rem;top:50%;transform:translateY(-50%);color:var(--text-navigation)}
 .nav .next{background:var(--text-primary);border-color:var(--text-primary);color:white}
 .nav .next:hover{background:#404650;color:white}
+.preview-bar{display:flex;align-items:center;justify-content:space-between;gap:.55rem;flex-wrap:wrap;margin-top:.6rem}
+.preview-bar #preview-note{flex:1 1 12rem;margin:0}
+.lock-preview-btn{display:inline-flex;align-items:center;gap:.38rem;min-height:44px;padding:.35rem .72rem;border:1px solid var(--bond-border);border-radius:9px;background:var(--surface-content);color:var(--text-primary);font-size:.77rem;font-weight:700;white-space:nowrap;flex:0 0 auto}
+.lock-preview-btn[hidden]{display:none}
+.lock-preview-btn svg{width:14px;height:14px;color:var(--brand-gold);flex:none}
+.lock-preview-btn:hover{background:var(--bond-tint);color:var(--text-navigation)}
 @media(max-width:360px){.brand{flex-basis:7rem}.bar-actions{gap:.25rem}.lang-switch #current-language,.bar .lang-switch #language{padding-inline:.4rem}}

@@ -10,6 +10,8 @@ Disallow: /site/class9-classic
 Disallow: /site/matrix-pilot
 Disallow: /site/playground
 Disallow: /site/site/
+Disallow: /site/g12-preview
+Disallow: /g12-preview
 Disallow: /*class=11
 Disallow: /*class=12
 Disallow: /*chapter=g11-

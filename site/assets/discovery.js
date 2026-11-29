@@ -108,6 +108,26 @@
         <span class="home-chapter-count">${g.chapters.length} ${escapeHtml(t.homeChapterCount)}</span>
       </a>`;
     }
+    function grade12Card(){
+      const enabled=opts.grade12Preview||window.TriggleStudentRelease?.grade12Preview;
+      if(!enabled)return '';
+      const isPublic=(opts.grade12Mode||window.TriggleStudentRelease?.grade12Mode)==='PUBLIC';
+      const href='./g12-preview/'+(lang==='ta'?'?lang=ta':'?lang=en')+'#home';
+      if(isPublic){
+        return `<a class="g12-preview-entry g12-card-public" href="${href}">
+          <span class="g12-card-top"><span class="home-grade-label">${lang==='ta'?'12 ஆம் வகுப்பு':'Class <b>12</b>'}</span></span>
+          <span class="home-chapter-count">${lang==='ta'?'அத்தியாயம் 1 · அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்':'Chapter 1 · Applications of Matrices and Determinants'}</span>
+        </a>`;
+      }
+      return `<a class="g12-preview-entry g12-card-locked" href="${href}">
+        <span class="g12-card-top">
+          <span class="home-grade-label">${lang==='ta'?'12 ஆம் வகுப்பு':'Class <b>12</b>'}</span>
+          <span class="g12-lock-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+        </span>
+        <span class="g12-card-status">${lang==='ta'?'உருவாக்கப் பணிகள் நடைபெற்று வருகின்றன':'Development in progress'}</span>
+        <span class="g12-card-soon">${lang==='ta'?'விரைவில் அறிமுகமாகும்':'Coming soon'}</span>
+      </a>`;
+    }
     let body='';
     if(mode==='home'){
       body=`<div class="discover-home-minimal">
@@ -121,7 +141,7 @@
         <section class="discover-home-classes" aria-labelledby="discover-classes-title">
           <h2 id="discover-classes-title">${escapeHtml(t.classes)}</h2>
           <div class="discover-grade-grid">${visibleGrades.map(gradeCard).join('')}</div>
-          ${(opts.grade12Preview||window.TriggleStudentRelease?.grade12Preview)?`<a class="g12-preview-entry" href="./g12-preview/${lang==='ta'?'?lang=ta':'?lang=en'}#home"><svg aria-hidden="true" viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 8H7v32h7m20-32h7v32h-7" stroke-linecap="round" stroke-linejoin="round"/><rect x="15" y="15" width="6" height="6" rx="1"/><rect x="27" y="15" width="6" height="6" rx="1"/><rect x="15" y="27" width="6" height="6" rx="1"/><rect x="27" y="27" width="6" height="6" rx="1"/></svg><span><b>${lang==='ta'?'வகுப்பு 12 · அத்தியாயம் 1':'Class 12 · Chapter 1'}</b><small>${lang==='ta'?'அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்':'Applications of Matrices and Determinants'}</small><small>${lang==='ta'?'முன்னோட்டம் · ஆசிரியர் மதிப்பாய்வு நிலுவையில்':'Preview · editorial review pending'}</small></span><span aria-hidden="true">→</span></a>`:''}
+          ${grade12Card()}
         </section>
         <div class="home-app-info"><button type="button" class="triggle-app-info" data-triggle-install data-triggle-about>${escapeHtml(t.about)}</button></div>
         <footer class="home-copyright"><small>© 2026 VER labs</small></footer>

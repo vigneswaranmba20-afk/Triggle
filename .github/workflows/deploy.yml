@@ -73,11 +73,25 @@ jobs:
 
       # Legacy main-root Pages and the Actions artifact must expose identical URLs.
       # Keep the maintained app at /site/ and publish only its public entry redirects.
+      # Never publish unprotected Grade 12 preview math content on static GitHub Pages.
       - name: Stage the canonical Pages layout
+        env:
+          G12_ACCESS_MODE: ${{ vars.G12_ACCESS_MODE || 'LOCKED' }}
         run: |
           mkdir -p _pages/site _pages/dashboard
           cp -a site/. _pages/site/
-          TRIGGLE_G12_PREVIEW=1 node site/tools/build_student_release.cjs _pages/site
+          TRIGGLE_G12_HOME_CARD=1 node site/tools/build_student_release.cjs _pages/site
+          mkdir -p _pages/site/g12-preview
+          cat > _pages/site/g12-preview/index.html <<'HTML'
+          <!doctype html>
+          <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Class 12 · Samacheer Maths</title><meta http-equiv="refresh" content="0;url=https://samacheermaths.in/site/g12-preview/"><script>location.replace('https://samacheermaths.in/site/g12-preview/'+location.search+location.hash);</script></head><body><p>Class 12 is available only through <a href="https://samacheermaths.in/site/g12-preview/">samacheermaths.in</a>.</p></body></html>
+          HTML
+          cat > _pages/site/g12-preview/sw.js <<'JS'
+          'use strict';
+          self.addEventListener('install',e=>e.waitUntil(self.skipWaiting()));
+          self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('samacheer-g12-preview-'))await caches.delete(k);await self.clients.claim();})()));
+          self.addEventListener('fetch',()=>{});
+          JS
           cp index.html teacher-review.html robots.txt _pages/
           cp _pages/site/sitemap.xml _pages/sitemap.xml
           python3 - <<'PY'
@@ -92,8 +106,9 @@ jobs:
           test -s _pages/site/dashboard/index.html
           test -s _pages/site/teacher-review.html
           test -s _pages/site/g12-preview/index.html
-          test -s _pages/site/g12-preview/questions.json
           test -s _pages/site/g12-preview/sw.js
+          test ! -e _pages/site/g12-preview/questions.json
+          test ! -e _pages/site/data/class-12.js
           test -s _pages/robots.txt
           test -s _pages/sitemap.xml
 
@@ -160,11 +175,7 @@ jobs:
             data/textbook-exercises/g10-ch7-unit7.js
             assets/app.js
             g12-preview/index.html
-            g12-preview/reader.css
-            g12-preview/reader.js
-            g12-preview/questions.json
             g12-preview/sw.js
-            g12-preview/manifest.webmanifest
           )
           for asset in _pages/site/assets/student-*.*.*; do
             files+=("${asset#_pages/site/}")
@@ -182,7 +193,12 @@ jobs:
               fi
             done
             if (( matching )); then
-              echo "PASS: Pages shell, chapter packs, service worker and canonical reference assets match staged commit $GITHUB_SHA"
+              g12_status="$(curl -sS -o /dev/null -w '%{http_code}' --max-time 15 "$BASE/g12-preview/questions.json?sha=$GITHUB_SHA")"
+              if [[ "$g12_status" != "404" ]]; then
+                echo "::error::Unprotected Grade 12 questions.json unexpectedly reachable on GitHub Pages (HTTP $g12_status)" >&2
+                exit 1
+              fi
+              echo "PASS: Pages shell, chapter packs, service worker and Grade 12 mirror protection match validated commit $GITHUB_SHA"
               exit 0
             fi
             sleep 10

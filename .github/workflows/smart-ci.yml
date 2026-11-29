@@ -291,6 +291,8 @@ jobs:
           cp /tmp/samacheer-release/site/sitemap.xml /tmp/samacheer-release/sitemap.xml
           cp dashboard/index.html /tmp/samacheer-release/dashboard/
           python3 site/tools/adapt_cloudflare_release.py /tmp/samacheer-release
+          node --input-type=module --check < /tmp/samacheer-release/_worker.js
+          node development/g12/test_auth_security.mjs /tmp/samacheer-release
           python development/g12/test_browser.py /tmp/samacheer-release/site/g12-preview /tmp/g12-screenshots
           python development/g12/test_cache.py /tmp/samacheer-release/site/g12-preview
           python development/g12/test_workshop.py /tmp/samacheer-release/site/g12-preview /tmp/g12-screenshots

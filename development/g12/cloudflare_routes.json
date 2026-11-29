@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "include": [
+    "/site/g12-preview",
+    "/site/g12-preview/*",
+    "/g12-preview",
+    "/g12-preview/*",
+    "/site/data/class-12.js",
+    "/site/data/textbook-exercises/g12-*",
+    "/site/data/textbook-fidelity/g12-*",
+    "/site/assets/matrix-*",
+    "/site/videos/triggle-class12-*",
+    "/site/videos/posters/triggle-class12-*"
+  ],
+  "exclude": []
+}

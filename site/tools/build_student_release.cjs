@@ -203,6 +203,7 @@ function bootSource(index) {
     },
     home,
     grade12Preview:!!index.grade12Preview,
+    grade12Mode:index.grade12Mode||'LOCKED',
     conceptCounts:index.conceptCounts,
     searchReady:g=>searched.has(g),
     loadSearch(g,items){
@@ -255,12 +256,12 @@ function bootSource(index) {
 }
 
 const escape = value => String(value).replace(/[&<>"]/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[char]);
-function staticHome(html,curriculum,discovery,grade12Preview) {
+function staticHome(html,curriculum,discovery,grade12Preview,grade12Mode) {
   const window = {};
   vm.runInNewContext(discovery,{window});
   const templates = ['en','ta'].map(lang=>{
     const root = {querySelector:()=>null,querySelectorAll:()=>[]};
-    window.TriggleDiscovery.mount(root,{mode:'home',lang,curriculum,grade12Preview});
+    window.TriggleDiscovery.mount(root,{mode:'home',lang,curriculum,grade12Preview,grade12Mode});
     const content = root.innerHTML.replace('class="discover-home-minimal"','class="discover-home-minimal" data-static-home');
     return '<template id="startup-'+lang+'">'+content+'</template>';
   }).join('');
@@ -311,10 +312,32 @@ function writeSitemap(out,curriculum) {
   fs.writeFileSync(path.join(out,'sitemap.xml'),xml);
 }
 
+function pruneRawGrade12Files(out) {
+  const fixed = [
+    'data/class-12.js',
+    'assets/matrix-core.js',
+    'assets/matrix-concepts.js',
+    'assets/matrix-concepts.css',
+    'videos/triggle-class12-ex4-1-q1-ii.mp4',
+    'videos/triggle-class12-ex4-1-q1-ii.webm',
+    'videos/posters/triggle-class12-sine.svg',
+  ];
+  for (const rel of fixed) fs.rmSync(path.join(out, rel), {force:true});
+  for (const dir of ['data/textbook-exercises', 'data/textbook-fidelity']) {
+    const full = path.join(out, dir);
+    if (!fs.existsSync(full)) continue;
+    for (const name of fs.readdirSync(full)) {
+      if (/^g12-/i.test(name)) fs.rmSync(path.join(full, name), {force:true});
+    }
+  }
+}
+
 function buildStudentRelease(out) {
   assert(out !== source, 'Build into a staged copy of site, separate from authoring source');
-  const grade12Preview = process.env.TRIGGLE_G12_PREVIEW === '1';
-  if (grade12Preview) {
+  const buildG12Bundle = process.env.TRIGGLE_G12_PREVIEW === '1';
+  const grade12Preview = buildG12Bundle || process.env.TRIGGLE_G12_HOME_CARD === '1';
+  const grade12Mode = String(process.env.G12_ACCESS_MODE || '').trim().toUpperCase() === 'PUBLIC' ? 'PUBLIC' : 'LOCKED';
+  if (buildG12Bundle) {
     const temporary = fs.mkdtempSync(path.join(os.tmpdir(), 'samacheer-g12-'));
     try {
       const built = path.join(temporary, 'reader');
@@ -425,12 +448,12 @@ function buildStudentRelease(out) {
   const pwa = writeAsset('pwa','js',js.get(pwaFile));
   const search = Object.fromEntries(grades.map(grade=>[grade,writeAsset('search-g'+grade,'json',json(
     Object.fromEntries(classes[grade].items.map(item=>[item.id,item.q]))))]));
-  const index = {ids,first,chapters:chapterKeys,conceptCounts:counts(window),packs,search,grade12Preview};
+  const index = {ids,first,chapters:chapterKeys,conceptCounts:counts(window),packs,search,grade12Preview,grade12Mode};
   const boot = bootSource(index);
   new vm.Script(boot,{filename:'student bootstrap'});
   let stylesInserted = false;
   let scriptsInserted = false;
-  const staged = staticHome(html, curriculum, js.get('assets/discovery.js'), grade12Preview)
+  const staged = staticHome(html, curriculum, js.get('assets/discovery.js'), grade12Preview, grade12Mode)
     .replace('</head>','<meta name="robots" content="noindex,follow" data-github-pages-mirror>\n<link rel="sitemap" type="application/xml" href="./sitemap.xml">\n<script>\n'+boot+'\n</script>\n</head>')
     .replace(cssTag,()=>{if(stylesInserted)return '';stylesInserted=true;return '<link rel="stylesheet" href="'+style+'">';})
     .replace(classicTag,(_tag,file)=>{
@@ -465,6 +488,7 @@ function buildStudentRelease(out) {
       fs.writeFileSync(filePath, raw.replace(/<head>/i, '<head><meta name="robots" content="noindex,nofollow">'));
     }
   }
+  if (grade12Mode !== 'PUBLIC') pruneRawGrade12Files(out);
   writeSitemap(out,curriculum);
   return assets;
 }
