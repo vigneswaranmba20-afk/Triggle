@@ -1,0 +1,53 @@
+"""Build the isolated Chapter 1 reader. Usage: python3 development/g12/build.py OUT."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import shutil
+import sys
+
+HERE=Path(__file__).resolve().parent
+REPO=HERE.parents[1]
+sys.path.insert(0,str(REPO/'site/tools/bulk'))
+from edition2025 import legacy, systems, mcq
+
+def content():
+    rows=list(legacy.records(REPO))+systems.records()+mcq.records()
+    assert len({r['id'] for r in rows})==len(rows)==91
+    return rows
+
+def build(out):
+    out=out.resolve()
+    if REPO==out or REPO in out.parents:
+        raise ValueError("Use a separate build directory outside the checkout")
+    out.mkdir(parents=True,exist_ok=True)
+    if any(out.iterdir()) and not (out/'.g12-preview').is_file():
+        raise ValueError("Choose an empty directory for the first build")
+    (out/'.g12-preview').touch()
+    for p in (HERE/'web').iterdir():
+        shutil.copyfile(p,out/p.name)
+    site=REPO/'site'; assets=site/'assets'
+    (out/'vendor/katex/fonts').mkdir(parents=True,exist_ok=True)
+    for name in ['katex.min.css','katex.min.js','LICENSE']:
+        shutil.copyfile(assets/'vendor/katex'/name,out/'vendor/katex'/name)
+    for p in (assets/'vendor/katex/fonts').glob('*.woff2'):
+        shutil.copyfile(p,out/'vendor/katex/fonts'/p.name)
+    for name in ['matrix-core.js','matrix-concepts.js','matrix-concepts.css']:
+        shutil.copyfile(assets/name,out/name)
+    for size in [192,512]:
+        shutil.copyfile(site/f'icons/icon-{size}.png',out/f'icon-{size}.png')
+    shutil.copyfile(assets/'vendor/noto-sans-tamil/tamil.woff2',out/'tamil.woff2')
+    shutil.copyfile(HERE/'edition2025/glossary.json',out/'glossary.json')
+    rows=content()
+    (out/'questions.json').write_text(json.dumps(rows,ensure_ascii=False,separators=(',',':')))
+    files=sorted(p for p in out.rglob('*') if p.is_file() and not p.name.startswith('.') and p.name!='sw.js')
+    digest=hashlib.sha256()
+    for p in files:
+        digest.update(str(p.relative_to(out)).encode()+b'\0'+p.read_bytes())
+    sw=(HERE/'service-worker.template').read_text().replace('__REV__',digest.hexdigest()[:16]).replace('__FILES__',json.dumps(['./']+['./'+p.relative_to(out).as_posix() for p in files]))
+    (out/'sw.js').write_text(sw)
+    return sum(p.stat().st_size for p in files)
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('output',type=Path)
+    print(f"Built 91 lesson records; {build(parser.parse_args().output):,} bytes before service worker.")
