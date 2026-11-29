@@ -89,7 +89,7 @@ for (const lang of ['en', 'ta']) {
       mode: 'directory', grade: 10, lang, curriculum: ctx.window.TRIGGLE_CURRICULUM, classes: {},
       openChapter: (grade, chapter) => { opened = [grade, chapter.id]; }
     });
-    const card = root.innerHTML.match(/<button[^>]*data-chapter="g10-ch8"[\s\S]*?<\/button>/)?.[0];
+    const card = root.innerHTML.match(/<a[^>]*href="[^"]*chapter=g10-ch8[^"]*"[^>]*data-chapter="g10-ch8"[\s\S]*?<\/a>/)?.[0];
     assert.ok(card, 'Statistics chapter card exists');
     const ready = hasData && hasViewer;
     assert.equal(card.includes('is-ready'), ready);
@@ -114,7 +114,7 @@ for (const lang of ['en','ta']) {
     const button={dataset:{chapter:'g10-ch8'},addEventListener(event,handler){if(event==='click')this.click=handler;}};
     const root={innerHTML:'',querySelector:()=>null,querySelectorAll:selector=>selector==='[data-chapter]'?[button]:[]};
     ctx.window.TriggleDiscovery.mount(root,{mode:'directory',grade:10,lang,curriculum:ctx.window.TRIGGLE_CURRICULUM,classes:{},openChapter:(grade,chapter)=>{opened=[grade,chapter.id];}});
-    const card=root.innerHTML.match(/<button[^>]*data-chapter="g10-ch8"[\s\S]*?<\/button>/)?.[0];
+    const card=root.innerHTML.match(/<a[^>]*href="[^"]*chapter=g10-ch8[^"]*"[^>]*data-chapter="g10-ch8"[\s\S]*?<\/a>/)?.[0];
     assert.ok(card);
     assert.equal(card.includes('is-ready'),count>0);
     assert.ok(card.includes(count ? (lang==='ta'?'✦ 15 சிறு செயல்வழிப் பாடங்கள் உள்ளன':'✦ 15 Interactive mini-lessons available') : (lang==='ta'?'அத்தியாயம் பட்டியலில் உள்ளது · பாடங்கள் உருவாகின்றன':'Chapter mapped · More lessons coming')));
