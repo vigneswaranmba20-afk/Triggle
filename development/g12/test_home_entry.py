@@ -1,0 +1,46 @@
+"""Prove the staged homepage opens the isolated Chapter 1 reader in both languages."""
+import functools
+from http.server import ThreadingHTTPServer
+import json
+from pathlib import Path
+import sys
+import threading
+from playwright.sync_api import sync_playwright
+from test_browser import Silent
+
+root=Path(sys.argv[1]).resolve()
+preview=root/'site/g12-preview'
+rows=json.loads((preview/'questions.json').read_text())
+assert len(rows)==91 and len({q['id'] for q in rows})==91
+assert len([q for q in rows if q['exercise']=='1.1'])==19
+assert 'noindex,nofollow' in (preview/'index.html').read_text()
+assert 'g12-preview' not in (root/'site/sitemap.xml').read_text()
+server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Silent,directory=str(root)))
+threading.Thread(target=server.serve_forever,daemon=True).start()
+base=f'http://127.0.0.1:{server.server_port}/site/index.html'
+try:
+    with sync_playwright() as p:
+        browser=p.chromium.launch(args=['--no-sandbox'])
+        for lang in ('en','ta'):
+            context=browser.new_context(viewport={'width':360,'height':800},is_mobile=True,has_touch=True)
+            page=context.new_page()
+            page.goto(base+('?lang=ta' if lang=='ta' else ''))
+            entry=page.locator('.g12-preview-entry')
+            entry.wait_for(state='visible')
+            assert page.locator('.discover-grade-grid [data-grade]').count()==2
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
+            entry.click()
+            page.locator('a[href="#ex-1.1"]').wait_for()
+            assert page.locator('html').get_attribute('lang')==lang
+            page.locator('a[href="#ex-1.1"]').click()
+            assert page.locator('main nav a').count()==19
+            page.locator('main nav a').first.click()
+            page.locator('.answer').wait_for()
+            assert page.locator('.katex-error').count()==0
+            assert page.locator('#preview-note').is_visible()
+            context.close()
+        browser.close()
+finally:
+    server.shutdown()
+    server.server_close()
+print('PASS: Class 9/10 tiles preserved; Class 12 bilingual entry opens exercise 1.1 and verified solution.')
