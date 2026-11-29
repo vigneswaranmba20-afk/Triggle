@@ -1,7 +1,7 @@
 name: Grade 12 opt-in homepage preview
 on:
-  push:
-    branches: [feat/g12-ch1-preview-entry]
+  pull_request:
+    branches: [feat/g12-foundation-v1-1]
   workflow_dispatch:
 permissions:
   contents: read
