@@ -259,3 +259,11 @@ html[lang=ta] .home-active .home-grade-label { font-size: clamp(1.25rem, 2.4vw, 
 @media (prefers-reduced-motion: reduce) {
   .home-active .discover-grade-grid .discover-grade { transition: none; transform: none; }
 }
+
+/* Isolated Grade 12 preview entry; keep the primary two-grade grid unchanged. */
+.home-active .g12-preview-entry{display:flex;align-items:center;gap:.85rem;margin-top:.8rem;padding:1rem 1.15rem;border:1px solid var(--bond-border);border-radius:1.05rem;background:var(--surface-content);color:var(--text-primary);text-decoration:none;min-height:64px;box-sizing:border-box;line-height:1.45}
+.home-active .g12-preview-entry svg{flex:0 0 44px;color:var(--text-navigation)}
+.home-active .g12-preview-entry span:nth-child(2){flex:1;min-width:0;display:grid;gap:.2rem}
+.home-active .g12-preview-entry b{font-size:1.1rem;font-weight:650}
+.home-active .g12-preview-entry small{font-size:.82rem;color:var(--text-secondary);overflow-wrap:anywhere}
+.home-active .g12-preview-entry:focus-visible{outline:3px solid var(--text-navigation);outline-offset:3px}
