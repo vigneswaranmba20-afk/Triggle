@@ -1,0 +1,586 @@
+"""Chapter 2 Complex Numbers: Exercises 2.5 to 2.7 (2025 Tamil Nadu edition)."""
+from content import block as b, ch2_item as q
+
+
+def records():
+    return [
+        # --- Exercise 2.5 (EN p.72, TA p.78) ---
+        q(5, "1-i", 72, 78,
+          [b("Find the modulus of «\\dfrac{2i}{3 + 4i}».", "கலப்பெண்ணின் மட்டு மதிப்பினைக் காண்க: «\\dfrac{2i}{3 + 4i}».")],
+          [
+              b("Use «\\left|\\dfrac{z_1}{z_2}\\right| = \\dfrac{|z_1|}{|z_2|}».", "«\\left|\\dfrac{z_1}{z_2}\\right| = \\dfrac{|z_1|}{|z_2|}» என்ற பண்பைப் பயன்படுத்துக.",
+                r"\left|\frac{2i}{3 + 4i}\right| = \frac{|2i|}{|3 + 4i|} = \frac{2}{\sqrt{3^2 + 4^2}} = \frac{2}{5}")
+          ],
+          [
+              b("Computing the quotient's modulus directly avoids rationalizing the denominator.",
+                "பகுதியை மெய்யாக்காமலேயே தொகுதி மற்றும் பகுதியின் மட்டு மதிப்புகளைப் பிரித்துக் கணக்கிடலாம்."),
+              b("Verification: «\\dfrac{2i(3-4i)}{25} = \\dfrac{8+6i}{25}», whose modulus is «\\dfrac{\\sqrt{64+36}}{25} = \\dfrac{10}{25} = \\dfrac{2}{5}».",
+                "சரிபார்ப்பு: «\\dfrac{8+6i}{25}»-ன் மட்டு «\\dfrac{10}{25} = \\dfrac{2}{5}».")
+          ],
+          b("The modulus is", "மட்டு மதிப்பு", r"\frac{2}{5}")),
+
+        q(5, "1-ii", 72, 78,
+          [b("Find the modulus of «\\dfrac{2 - i}{1 + i} + \\dfrac{1 - 2i}{1 - i}».",
+             "கலப்பெண்ணின் மட்டு மதிப்பினைக் காண்க: «\\dfrac{2 - i}{1 + i} + \\dfrac{1 - 2i}{1 - i}».")],
+          [
+              b("Combine into a single fraction over «(1 + i)(1 - i) = 2».",
+                "«(1 + i)(1 - i) = 2» என்ற பொதுப் பகுதியில் கூட்டவும்.",
+                r"\begin{aligned} \frac{2-i}{1+i} + \frac{1-2i}{1-i} &= \frac{(2-i)(1-i) + (1-2i)(1+i)}{1^2 + 1^2} \\ &= \frac{(1 - 3i) + (3 - i)}{2} = \frac{4 - 4i}{2} = 2 - 2i \end{aligned}"),
+              b("Take the modulus of «2 - 2i».", "«2 - 2i»-ன் மட்டு மதிப்பைக் காண்க.",
+                r"|2 - 2i| = \sqrt{2^2 + (-2)^2} = \sqrt{8} = 2\sqrt{2}")
+          ],
+          [
+              b("Note that «|z_1 + z_2| \\neq |z_1| + |z_2|» in general; you must add the complex numbers before taking the modulus.",
+                "பொதுவாக «|z_1 + z_2| \\neq |z_1| + |z_2|»; முதலில் கலப்பெண்களைக் கூட்டிய பிறகே மட்டு காண வேண்டும்."),
+              b("Common mistake: adding «\\left|\\frac{2-i}{1+i}\\right| + \\left|\\frac{1-2i}{1-i}\\right| = \\sqrt{\\frac{5}{2}} + \\sqrt{\\frac{5}{2}} = \\sqrt{10}».",
+                "பொதுவான தவறு: தனித்தனியே மட்டு கண்டு கூட்டுவது.")
+          ],
+          b("The modulus is", "மட்டு மதிப்பு", r"2\sqrt{2}")),
+
+        q(5, "1-iii", 72, 78,
+          [b("Find the modulus of «(1 - i)^{10}».", "கலப்பெண்ணின் மட்டு மதிப்பினைக் காண்க: «(1 - i)^{10}».")],
+          [
+              b("Use «|z^n| = |z|^n».", "«|z^n| = |z|^n» என்ற பண்பைப் பயன்படுத்துக.",
+                r"|(1 - i)^{10}| = |1 - i|^{10} = \left(\sqrt{1^2 + (-1)^2}\right)^{10} = (\sqrt{2})^{10} = 2^5 = 32")
+          ],
+          [
+              b("Pulling the exponent outside the modulus saves expanding the 10th power.",
+                "அடுக்கை மட்டுக்கு வெளியே எடுப்பதால் 10-ஆம் அடுக்கை விரிக்கத் தேவையில்லை."),
+              b("Verification: «(1-i)^2 = -2i», so «(1-i)^{10} = (-2i)^5 = -32i», whose modulus is «32».",
+                "சரிபார்ப்பு: «(1-i)^{10} = -32i», இதன் மட்டு «32».")
+          ],
+          b("The modulus is", "மட்டு மதிப்பு", r"32")),
+
+        q(5, "1-iv", 72, 78,
+          [b("Find the modulus of «2i(3 - 4i)(4 - 3i)».", "கலப்பெண்ணின் மட்டு மதிப்பினைக் காண்க: «2i(3 - 4i)(4 - 3i)».")],
+          [
+              b("Use «|z_1 z_2 z_3| = |z_1||z_2||z_3|».", "«|z_1 z_2 z_3| = |z_1||z_2||z_3|» என்ற பண்பைப் பயன்படுத்துக.",
+                r"|2i(3 - 4i)(4 - 3i)| = |2i| \cdot |3 - 4i| \cdot |4 - 3i| = 2 \cdot \sqrt{3^2+(-4)^2} \cdot \sqrt{4^2+(-3)^2} = 2 \cdot 5 \cdot 5 = 50")
+          ],
+          [
+              b("Verification: «2i(3-4i)(4-3i) = 2i(12 - 9i - 16i - 12) = 2i(-25i) = 50», whose modulus is «50».",
+                "சரிபார்ப்பு: «2i(3-4i)(4-3i) = 50», இதன் மட்டு «50».")
+          ],
+          b("The modulus is", "மட்டு மதிப்பு", r"50")),
+
+        q(5, "2", 72, 78,
+          [b("For any two complex numbers «z_1» and «z_2», such that «|z_1| = |z_2| = 1» and «z_1 z_2 \\neq -1», then show that «\\dfrac{z_1 + z_2}{1 + z_1 z_2}» is a real number.",
+             "«z_1» மற்றும் «z_2» என்ற ஏதேனும் இரு கலப்பெண்களுக்கு «|z_1| = |z_2| = 1» மற்றும் «z_1 z_2 \\neq -1» எனில் «\\dfrac{z_1 + z_2}{1 + z_1 z_2}» ஓர் மெய் எண் எனக்காட்டுக.")],
+          [
+              b("Since «|z_1| = 1 \\implies z_1 \\bar{z}_1 = 1 \\implies \\bar{z}_1 = \\dfrac{1}{z_1}» and similarly «\\bar{z}_2 = \\dfrac{1}{z_2}».",
+                "«|z_1| = 1 \\implies \\bar{z}_1 = \\dfrac{1}{z_1}» மற்றும் «\\bar{z}_2 = \\dfrac{1}{z_2}».",
+                r"\begin{aligned} \overline{\left(\frac{z_1 + z_2}{1 + z_1 z_2}\right)} &= \frac{\bar{z}_1 + \bar{z}_2}{1 + \bar{z}_1 \bar{z}_2} = \frac{\frac{1}{z_1} + \frac{1}{z_2}}{1 + \frac{1}{z_1 z_2}} \\ &= \frac{\frac{z_1 + z_2}{z_1 z_2}}{\frac{z_1 z_2 + 1}{z_1 z_2}} = \frac{z_1 + z_2}{1 + z_1 z_2} \end{aligned}"),
+              b("Since the expression equals its own conjugate, it is a real number.",
+                "இக்கோவை அதன் இணைக் கலப்பெண்ணிற்குச் சமமாக உள்ளதால் இது ஒரு மெய் எண் ஆகும்.")
+          ],
+          [
+              b("The condition «z_1 z_2 \\neq -1» ensures the denominator «1 + z_1 z_2» is nonzero (no division by zero).",
+                "«z_1 z_2 \\neq -1» என்ற நிபந்தனை பகுதி «1 + z_1 z_2» பூச்சியமாகாமல் இருப்பதை உறுதி செய்கிறது."),
+              b("Verification with «z_1 = i, z_2 = 1»: «\\dfrac{i+1}{1+i} = 1 \\in \\mathbb{R}».",
+                "சரிபார்ப்பு: «z_1 = i, z_2 = 1» எனில் «\\dfrac{i+1}{1+i} = 1 \\in \\mathbb{R}».")
+          ],
+          b("Shown: equals its conjugate, hence real", "நிறுவப்பட்டது: இணைக்குச் சமம், எனவே மெய் எண்", r"\overline{w} = w")),
+
+        q(5, "3", 72, 78,
+          [b("Which one of the points «10 - 8i», «11 + 6i» is closest to «1 + i».",
+             "«10 - 8i», «11 + 6i» ஆகிய புள்ளிகளில் எப்புள்ளி «1 + i»-க்கு மிக அருகாமையில் இருக்கும்?")],
+          [
+              b("Compute the distance «|z - (1 + i)|» for both points.",
+                "இரு புள்ளிகளுக்கும் «1 + i»-க்கும் இடைப்பட்ட தொலைவு «|z - (1 + i)|»-ஐக் காண்க.",
+                r"\begin{aligned} |(10 - 8i) - (1 + i)| &= |9 - 9i| = \sqrt{9^2 + (-9)^2} = \sqrt{162} \\ |(11 + 6i) - (1 + i)| &= |10 + 5i| = \sqrt{10^2 + 5^2} = \sqrt{125} \end{aligned}"),
+              b("Since «\\sqrt{125} < \\sqrt{162}», «11 + 6i» is closest to «1 + i».",
+                "«\\sqrt{125} < \\sqrt{162}» என்பதால் «11 + 6i» மிக அருகாமையில் உள்ளது.")
+          ],
+          [
+              b("The distance between two complex numbers «z_1» and «z_2» on the Argand plane is «|z_1 - z_2|».",
+                "ஆர்கண்ட் தளத்தில் «z_1» மற்றும் «z_2» புள்ளிகளுக்கு இடைப்பட்ட தொலைவு «|z_1 - z_2|» ஆகும்."),
+              b("Common mistake: computing «|z_1 + z_2|» instead of «|z_1 - z_2|».",
+                "பொதுவான தவறு: «|z_1 - z_2|»-க்குப் பதிலாக «|z_1 + z_2|» எனக் கணக்கிடுவது.")
+          ],
+          b("Closest point", "மிக அருகாமையில் உள்ள புள்ளி", r"11 + 6i")),
+
+        q(5, "4", 72, 78,
+          [b("If «|z| = 3», show that «7 \\le |z + 6 - 8i| \\le 13».",
+             "«|z| = 3» எனில் «7 \\le |z + 6 - 8i| \\le 13» எனக்காட்டுக.")],
+          [
+              b("Apply the triangle inequality «\\bigl||z_1| - |z_2|\\bigr| \\le |z_1 + z_2| \\le |z_1| + |z_2|» with «z_1 = z» and «z_2 = 6 - 8i».",
+                "«z_1 = z», «z_2 = 6 - 8i» எனக் கொண்டு முக்கோண சமனிலியைப் பயன்படுத்துக.",
+                r"\begin{aligned} |6 - 8i| &= \sqrt{6^2 + (-8)^2} = 10 \\ \bigl||z| - |6 - 8i|\bigr| &\le |z + 6 - 8i| \le |z| + |6 - 8i| \\ |3 - 10| &\le |z + 6 - 8i| \le 3 + 10 \\ 7 &\le |z + 6 - 8i| \le 13 \end{aligned}")
+          ],
+          [
+              b("Geometrically, «z» lies on the circle of radius 3 centred at the origin, so its distance to «-6 + 8i» (which is 10 units from the origin) ranges from «10 - 3 = 7» to «10 + 3 = 13».",
+                "வடிவியலாக, ஆதியை மையமாகவும் 3 அலகு ஆரமும் கொண்ட வட்டத்தின் மேல் உள்ள «z»-க்கும் «-6 + 8i»-க்கும் இடைப்பட்ட தொலைவு «10 - 3 = 7» முதல் «10 + 3 = 13» வரை அமையும்.")
+          ],
+          b("Shown: «7 \\le |z + 6 - 8i| \\le 13»", "நிறுவப்பட்டது: «7 \\le |z + 6 - 8i| \\le 13»", r"7 \le |z + 6 - 8i| \le 13")),
+
+        q(5, "5", 72, 78,
+          [b("If «|z| = 1», show that «2 \\le |z^2 - 3| \\le 4».",
+             "«|z| = 1» எனில், «2 \\le |z^2 - 3| \\le 4» எனக்காட்டுக.")],
+          [
+              b("Note «|z^2| = |z|^2 = 1» and apply the triangle inequality to «z^2 - 3 = z^2 + (-3)».",
+                "«|z^2| = |z|^2 = 1» எனக் கொண்டு முக்கோண சமனிலியைப் பயன்படுத்துக.",
+                r"\begin{aligned} \bigl||z^2| - |-3|\bigr| &\le |z^2 - 3| \le |z^2| + |-3| \\ |1 - 3| &\le |z^2 - 3| \le 1 + 3 \\ 2 &\le |z^2 - 3| \le 4 \end{aligned}")
+          ],
+          [
+              b("Equality «|z^2 - 3| = 2» occurs when «z = \\pm 1» («z^2 = 1»), and «|z^2 - 3| = 4» occurs when «z = \\pm i» («z^2 = -1»).",
+                "«z = \\pm 1» எனில் «|z^2 - 3| = 2» எனவும், «z = \\pm i» எனில் «|z^2 - 3| = 4» எனவும் சமநிலை அடையும்.")
+          ],
+          b("Shown: «2 \\le |z^2 - 3| \\le 4»", "நிறுவப்பட்டது: «2 \\le |z^2 - 3| \\le 4»", r"2 \le |z^2 - 3| \le 4")),
+
+        q(5, "6", 72, 78,
+          [b("If «|z| = 2», show that «8 \\le |z + 6 + 8i| \\le 12».",
+             "«|z| = 2» எனில், «8 \\le |z + 6 + 8i| \\le 12» எனக்காட்டுக.")],
+          [
+              b("Compute «|6 + 8i| = 10» and apply the triangle inequality.",
+                "«|6 + 8i| = 10» எனக் கண்டு முக்கோண சமனிலியைப் பயன்படுத்துக.",
+                r"\begin{aligned} \bigl||z| - |6 + 8i|\bigr| &\le |z + 6 + 8i| \le |z| + |6 + 8i| \\ |2 - 10| &\le |z + 6 + 8i| \le 2 + 10 \\ 8 &\le |z + 6 + 8i| \le 12 \end{aligned}")
+          ],
+          [
+              b("Verification: the minimum «8» and maximum «12» are achieved along the line joining the origin to «-6 - 8i».",
+                "சரிபார்ப்பு: ஆதியையும் «-6 - 8i»-ஐயும் இணைக்கும் கோட்டில் சிறுமம் «8» மற்றும் பெருமம் «12» கிடைக்கும்.")
+          ],
+          b("Shown: «8 \\le |z + 6 + 8i| \\le 12»", "நிறுவப்பட்டது: «8 \\le |z + 6 + 8i| \\le 12»", r"8 \le |z + 6 + 8i| \le 12")),
+
+        q(5, "7", 72, 78,
+          [b("If «z_1, z_2,» and «z_3» are three complex numbers such that «|z_1| = 1, |z_2| = 2, |z_3| = 3» and «|z_1 + z_2 + z_3| = 1», show that «|9z_1 z_2 + 4z_1 z_3 + z_2 z_3| = 6».",
+             "«z_1, z_2,» மற்றும் «z_3» என்ற மூன்று கலப்பெண்கள் «|z_1| = 1, |z_2| = 2, |z_3| = 3», மற்றும் «|z_1 + z_2 + z_3| = 1» என்றவாறு உள்ளது எனில் «|9z_1 z_2 + 4z_1 z_3 + z_2 z_3| = 6» என நிறுவுக.")],
+          [
+              b("Use «|z_k|^2 = z_k \\bar{z}_k» to rewrite «1, 4, 9».",
+                "«|z_k|^2 = z_k \\bar{z}_k» என்பதைப் பயன்படுத்தி «1, 4, 9»-ஐ மாற்றி எழுதுக.",
+                r"z_1 \bar{z}_1 = 1,\quad z_2 \bar{z}_2 = 4,\quad z_3 \bar{z}_3 = 9"),
+              b("Factor out «z_1 z_2 z_3» inside the modulus.", "மட்டுக்கு உள்ளே «z_1 z_2 z_3»-ஐப் பொதுவாக எடுக்கவும்.",
+                r"\begin{aligned} |9z_1 z_2 + 4z_1 z_3 + z_2 z_3| &= |z_3 \bar{z}_3 z_1 z_2 + z_2 \bar{z}_2 z_1 z_3 + z_1 \bar{z}_1 z_2 z_3| \\ &= |z_1 z_2 z_3| \cdot |\bar{z}_3 + \bar{z}_2 + \bar{z}_1| \\ &= |z_1||z_2||z_3| \cdot |\overline{z_1 + z_2 + z_3}| \\ &= (1)(2)(3) \cdot |z_1 + z_2 + z_3| = 6 \times 1 = 6 \end{aligned}")
+          ],
+          [
+              b("The key trick is recognizing that «9 = |z_3|^2», «4 = |z_2|^2», and «1 = |z_1|^2», and using «|\\bar{w}| = |w|».",
+                "«9 = |z_3|^2», «4 = |z_2|^2», «1 = |z_1|^2» என உணர்ந்து «|\\bar{w}| = |w|»-ஐப் பயன்படுத்துவதே இதன் முக்கிய நுட்பம்.")
+          ],
+          b("Shown: «|9z_1 z_2 + 4z_1 z_3 + z_2 z_3| = 6»", "நிறுவப்பட்டது: «|9z_1 z_2 + 4z_1 z_3 + z_2 z_3| = 6»", r"|9z_1 z_2 + 4z_1 z_3 + z_2 z_3| = 6")),
+
+        q(5, "8", 72, 78,
+          [b("If the area of the triangle formed by the vertices «z, iz,» and «z + iz» is «50» square units, find the value of «|z|».",
+             "«z, iz,» மற்றும் «z + iz» ஆகியவற்றை முனைப்புள்ளிகளாகக் கொண்டு அமைக்கப்படும் முக்கோணத்தின் பரப்பு «50» சதுர அலகுகள் எனில், «|z|»-ன் மதிப்பினைக் காண்க.")],
+          [
+              b("Notice «z» and «iz» are perpendicular vectors of equal length «|z|».",
+                "«z» மற்றும் «iz» என்பன சம நீளம் «|z|» கொண்ட செங்குத்து வெக்டர்கள் ஆகும்.",
+                r"\text{Area} = \frac{1}{2} |z| \cdot |iz| = \frac{1}{2} |z|^2"),
+              b("Set the area equal to 50 and solve for «|z| \\ge 0».",
+                "பரப்பை 50-க்குச் சமப்படுத்தி «|z| \\ge 0» காண்க.",
+                r"\frac{1}{2}|z|^2 = 50 \implies |z|^2 = 100 \implies |z| = 10")
+          ],
+          [
+              b("The side lengths of the triangle with vertices «z, iz, z+iz» are «|(z+iz)-z| = |iz| = |z|», «|(z+iz)-iz| = |z|», and hypotenuse «|z - iz| = \\sqrt{2}|z|», forming an isosceles right triangle.",
+                "«z, iz, z+iz» முனைகள் ஒரு இருசமபக்கச் செங்கோண முக்கோணத்தை அமைக்கின்றன; அதன் செங்குத்துப் பக்கங்கள் ஒவ்வொன்றும் «|z|» ஆகும்.")
+          ],
+          b("The modulus is", "மட்டு மதிப்பு", r"|z| = 10")),
+
+        q(5, "9", 72, 78,
+          [b("Show that the equation «z^3 + 2\\bar{z} = 0» has five solutions.",
+             "«z^3 + 2\\bar{z} = 0» என்ற சமன்பாட்டிற்கு ஐந்து தீர்வுகள் இருக்கும் என நிறுவுக.")],
+          [
+              b("Rewrite as «z^3 = -2\\bar{z}» and take moduli on both sides.",
+                "«z^3 = -2\\bar{z}» என எழுதி இருபுறமும் மட்டு எடுக்கவும்.",
+                r"|z|^3 = 2|\bar{z}| = 2|z| \implies |z|(|z|^2 - 2) = 0 \implies |z| = 0 \text{ or } |z| = \sqrt{2}"),
+              b("Case 1: «|z| = 0 \\implies z = 0» (1 solution). Case 2: «|z| = \\sqrt{2}» gives «z\\bar{z} = 2», so multiply «z^3 = -2\\bar{z}» by «z».",
+                "நிலை 1: «|z| = 0 \\implies z = 0» (1 தீர்வு). நிலை 2: «|z| = \\sqrt{2}» எனில் «z\\bar{z} = 2»; சமன்பாட்டை «z»-ஆல் பெருக்கவும்.",
+                r"z^4 = -2z\bar{z} = -4"),
+              b("Since «z^4 = -4» has 4 distinct fourth roots (all of modulus «\\sqrt{2} \\neq 0»), the total number of distinct solutions is «1 + 4 = 5».",
+                "«z^4 = -4»-க்கு 4 வெவ்வேறு நான்காம் படி மூலங்கள் (மட்டு «\\sqrt{2}») உள்ளதால் மொத்தத் தீர்வுகள் «1 + 4 = 5» ஆகும்.")
+          ],
+          [
+              b("Explicitly, the 5 solutions are «0» and «\\pm 1 \\pm i» (all four sign combinations, since «(1+i)^4 = -4»).",
+                "வெளிப்படையாக 5 தீர்வுகள் «0» மற்றும் «\\pm 1 \\pm i» ஆகும்."),
+              b("Common mistake: dividing by «z» or «|z|» without considering the «z = 0» case.",
+                "பொதுவான தவறு: «z = 0» நிலையைக் கருதாமல் «|z|»-ஆல் வகுப்பது.")
+          ],
+          b("Shown: 1 zero solution + 4 nonzero solutions = 5 solutions", "நிறுவப்பட்டது: 1 பூச்சியத் தீர்வு + 4 பூச்சியமற்ற தீர்வுகள் = 5 தீர்வுகள்", r"1 + 4 = 5")),
+
+        q(5, "10-i", 72, 78,
+          [b("Find the square roots of «4 + 3i».", "«4 + 3i»-ன் வர்க்கமூலம் காண்க.")],
+          [
+              b("Use the formula «\\sqrt{a + ib} = \\pm\\left(\\sqrt{\\dfrac{|z|+a}{2}} + i\\,\\dfrac{b}{|b|}\\sqrt{\\dfrac{|z|-a}{2}}\\right)» for «b \\neq 0».",
+                "சூத்திரத்தைப் பயன்படுத்துக: «\\sqrt{a + ib} = \\pm\\left(\\sqrt{\\dfrac{|z|+a}{2}} + i\\,\\dfrac{b}{|b|}\\sqrt{\\dfrac{|z|-a}{2}}\\right)».",
+                r"\begin{aligned} |4 + 3i| &= \sqrt{4^2 + 3^2} = 5,\qquad a = 4,\; b = 3 > 0 \\ \sqrt{4 + 3i} &= \pm\left(\sqrt{\frac{5+4}{2}} + i\sqrt{\frac{5-4}{2}}\right) = \pm\left(\frac{3}{\sqrt{2}} + i\frac{1}{\sqrt{2}}\right) \end{aligned}")
+          ],
+          [
+              b("Verification: «\\left(\\frac{3+i}{\\sqrt{2}}\\right)^2 = \\frac{9 + 6i - 1}{2} = \\frac{8 + 6i}{2} = 4 + 3i».",
+                "சரிபார்ப்பு: «\\left(\\frac{3+i}{\\sqrt{2}}\\right)^2 = \\frac{8 + 6i}{2} = 4 + 3i»."),
+              b("Common mistake: forgetting the «\\pm» sign—every nonzero complex number has two square roots.",
+                "பொதுவான தவறு: «\\pm» குறியை மறப்பது.")
+          ],
+          b("The square roots are", "வர்க்கமூலங்கள்", r"\pm\left(\frac{3}{\sqrt{2}} + i\frac{1}{\sqrt{2}}\right)")),
+
+        q(5, "10-ii", 72, 78,
+          [b("Find the square roots of «-6 + 8i».", "«-6 + 8i»-ன் வர்க்கமூலம் காண்க.")],
+          [
+              b("Compute «|-6 + 8i| = 10» and apply the square-root formula with «a = -6, b = 8 > 0».",
+                "«|-6 + 8i| = 10», «a = -6, b = 8 > 0» எனப் பிரதியிடவும்.",
+                r"\sqrt{-6 + 8i} = \pm\left(\sqrt{\frac{10 + (-6)}{2}} + i\sqrt{\frac{10 - (-6)}{2}}\right) = \pm\left(\sqrt{2} + i\sqrt{8}\right) = \pm\left(\sqrt{2} + i\,2\sqrt{2}\right)")
+          ],
+          [
+              b("Verification: «(\\sqrt{2} + i2\\sqrt{2})^2 = 2 + 8i - 8 = -6 + 8i».",
+                "சரிபார்ப்பு: «(\\sqrt{2} + i2\\sqrt{2})^2 = 2 + 8i - 8 = -6 + 8i».")
+          ],
+          b("The square roots are", "வர்க்கமூலங்கள்", r"\pm\left(\sqrt{2} + i\,2\sqrt{2}\right)")),
+
+        q(5, "10-iii", 72, 78,
+          [b("Find the square roots of «-5 - 12i».", "«-5 - 12i»-ன் வர்க்கமூலம் காண்க.")],
+          [
+              b("Compute «|-5 - 12i| = 13». Since «b = -12 < 0», use the minus sign between real and imaginary parts.",
+                "«|-5 - 12i| = 13». «b = -12 < 0» என்பதால் நடுவில் கழித்தல் குறி இடவும்.",
+                r"\sqrt{-5 - 12i} = \pm\left(\sqrt{\frac{13 + (-5)}{2}} - i\sqrt{\frac{13 - (-5)}{2}}\right) = \pm(\sqrt{4} - i\sqrt{9}) = \pm(2 - 3i)")
+          ],
+          [
+              b("Verification: «(2 - 3i)^2 = 4 - 12i - 9 = -5 - 12i».",
+                "சரிபார்ப்பு: «(2 - 3i)^2 = 4 - 12i - 9 = -5 - 12i»."),
+              b("Common mistake: writing «\\pm(2 + 3i)» when «b < 0», which squares to «-5 + 12i».",
+                "பொதுவான தவறு: «b < 0» இருக்கும்போது «\\pm(2 + 3i)» என எழுதுவது.")
+          ],
+          b("The square roots are", "வர்க்கமூலங்கள்", r"\pm(2 - 3i)")),
+
+        # --- Exercise 2.6 (EN p.75, TA p.81) ---
+        q(6, "1", 75, 81,
+          [b("If «z = x + iy» is a complex number such that «\\left|\\dfrac{z - 4i}{z + 4i}\\right| = 1», show that the locus of «z» is real axis.",
+             "«z = x + iy» என்ற ஏதேனும் ஒரு கலப்பெண் «\\left|\\dfrac{z - 4i}{z + 4i}\\right| = 1» எனுமாறு அமைந்தால் «z»-ன் நியமப்பாதை மெய் அச்சு எனக் காட்டுக.")],
+          [
+              b("Cross-multiply «|z - 4i| = |z + 4i|» and substitute «z = x + iy».",
+                "«|z - 4i| = |z + 4i|» என மாற்றி «z = x + iy» எனப் பிரதியிடவும்.",
+                r"\begin{aligned} |x + i(y - 4)| &= |x + i(y + 4)| \\ x^2 + (y - 4)^2 &= x^2 + (y + 4)^2 \\ y^2 - 8y + 16 &= y^2 + 8y + 16 \implies 16y = 0 \implies y = 0 \end{aligned}"),
+              b("The equation «y = 0» represents the real axis.", "«y = 0» என்பது மெய் அச்சின் சமன்பாடு ஆகும்.")
+          ],
+          [
+              b("Geometrically, «|z - 4i| = |z - (-4i)|» is the perpendicular bisector of the segment joining «(0, 4)» and «(0, -4)», which is the real axis «y = 0».",
+                "வடிவியலாக, «(0, 4)» மற்றும் «(0, -4)» புள்ளிகளை இணைக்கும் கோட்டுத்துண்டின் செங்குத்து இருசமவெட்டி மெய் அச்சு «y = 0» ஆகும்.")
+          ],
+          b("Locus is «y = 0» (real axis)", "நியமப்பாதை «y = 0» (மெய் அச்சு)", r"y = 0")),
+
+        q(6, "2", 75, 81,
+          [b("If «z = x + iy» is a complex number such that «\\operatorname{Im}\\left(\\dfrac{2z + 1}{iz + 1}\\right) = 0», show that the locus of «z» is «2x^2 + 2y^2 + x - 2y = 0».",
+             "«z = x + iy» என்ற ஏதேனும் ஒரு கலப்பெண் «\\operatorname{Im}\\left(\\dfrac{2z + 1}{iz + 1}\\right) = 0» எனுமாறு அமைந்தால் «z»-ன் நியமப்பாதை «2x^2 + 2y^2 + x - 2y = 0» எனக்காட்டுக.")],
+          [
+              b("Substitute «z = x + iy» into numerator and denominator.",
+                "தொகுதி மற்றும் பகுதியில் «z = x + iy» எனப் பிரதியிடவும்.",
+                r"\frac{2(x + iy) + 1}{i(x + iy) + 1} = \frac{(2x + 1) + i(2y)}{(1 - y) + ix}"),
+              b("Multiply numerator and denominator by «(1 - y) - ix» and set the imaginary part of the numerator to 0 (with «(1-y)^2+x^2 \\neq 0»).",
+                "பகுதியின் இணை «(1 - y) - ix»-ஆல் பெருக்கி கற்பனைப் பகுதியை 0-க்குச் சமப்படுத்துக.",
+                r"2y(1 - y) - x(2x + 1) = 0 \implies 2y - 2y^2 - 2x^2 - x = 0 \implies 2x^2 + 2y^2 + x - 2y = 0")
+          ],
+          [
+              b("Notice «z \\neq i» (i.e., «(x, y) \\neq (0, 1)») so the denominator «iz + 1» is nonzero.",
+                "பகுதி «iz + 1» பூச்சியமாகாமல் இருக்க «z \\neq i» (அதாவது «(0, 1)» தவிர) இருக்க வேண்டும்.")
+          ],
+          b("Shown: «2x^2 + 2y^2 + x - 2y = 0»", "நிறுவப்பட்டது: «2x^2 + 2y^2 + x - 2y = 0»", r"2x^2 + 2y^2 + x - 2y = 0")),
+
+        q(6, "3-i", 75, 81,
+          [b("Obtain the Cartesian form of the locus of «z = x + iy» for «[\\operatorname{Re}(iz)]^2 = 3».",
+             "«[\\operatorname{Re}(iz)]^2 = 3» சமன்பாட்டில் «z = x + iy»-ன் நியமப்பாதையை கார்ட்டீசியன் வடிவில் காண்க.")],
+          [
+              b("Compute «iz = i(x + iy) = -y + ix», so «\\operatorname{Re}(iz) = -y».",
+                "«iz = -y + ix» என்பதால் «\\operatorname{Re}(iz) = -y».",
+                r"(-y)^2 = 3 \implies y^2 = 3")
+          ],
+          [
+              b("This represents a pair of horizontal lines «y = \\sqrt{3}» and «y = -\\sqrt{3}».",
+                "இது «y = \\sqrt{3}» மற்றும் «y = -\\sqrt{3}» என்ற இரு கிடைமட்டக் கோடுகளைக் குறிக்கும்.")
+          ],
+          b("Cartesian locus", "கார்ட்டீசியன் வடிவம்", r"y^2 = 3")),
+
+        q(6, "3-ii", 75, 81,
+          [b("Obtain the Cartesian form of the locus of «z = x + iy» for «\\operatorname{Im}[(1 - i)z + 1] = 0».",
+             "«\\operatorname{Im}[(1 - i)z + 1] = 0» சமன்பாட்டில் «z = x + iy»-ன் நியமப்பாதையை கார்ட்டீசியன் வடிவில் காண்க.")],
+          [
+              b("Expand «(1 - i)(x + iy) + 1».", "«(1 - i)(x + iy) + 1»-ஐ விரித்து எழுதுக.",
+                r"(1 - i)(x + iy) + 1 = (x + y + 1) + i(y - x)"),
+              b("Set the imaginary part to 0.", "கற்பனைப் பகுதியை 0 ஆக்குக.",
+                r"y - x = 0 \implies x - y = 0")
+          ],
+          [
+              b("The locus is the straight line «y = x» passing through the origin at «45^\\circ».",
+                "இதன் நியமப்பாதை ஆதி வழிச் செல்லும் «y = x» என்ற நேர்க்கோடு ஆகும்.")
+          ],
+          b("Cartesian locus", "கார்ட்டீசியன் வடிவம்", r"x - y = 0")),
+
+        q(6, "3-iii", 75, 81,
+          [b("Obtain the Cartesian form of the locus of «z = x + iy» for «|z + i| = |z - 1|».",
+             "«|z + i| = |z - 1|» சமன்பாட்டில் «z = x + iy»-ன் நியமப்பாதையை கார்ட்டீசியன் வடிவில் காண்க.")],
+          [
+              b("Substitute «z = x + iy» and square both sides.", "«z = x + iy» எனப் பிரதியிட்டு இருபுறமும் வர்க்கப்படுத்துக.",
+                r"x^2 + (y + 1)^2 = (x - 1)^2 + y^2 \implies 2y + 1 = -2x + 1 \implies x + y = 0")
+          ],
+          [
+              b("Geometrically, this is the perpendicular bisector of the segment joining «(0, -1)» and «(1, 0)».",
+                "வடிவியலாக இது «(0, -1)» மற்றும் «(1, 0)» புள்ளிகளை இணைக்கும் கோட்டுத்துண்டின் செங்குத்து இருசமவெட்டி ஆகும்.")
+          ],
+          b("Cartesian locus", "கார்ட்டீசியன் வடிவம்", r"x + y = 0")),
+
+        q(6, "3-iv", 75, 81,
+          [b("Obtain the Cartesian form of the locus of «z = x + iy» for «\\bar{z} = z^{-1}».",
+             "«\\bar{z} = z^{-1}» சமன்பாட்டில் «z = x + iy»-ன் நியமப்பாதையை கார்ட்டீசியன் வடிவில் காண்க.")],
+          [
+              b("Multiply both sides by «z» (with «z \\neq 0»).", "இருபுறமும் «z»-ஆல் பெருக்குக («z \\neq 0»).",
+                r"z\bar{z} = 1 \implies x^2 + y^2 = 1")
+          ],
+          [
+              b("The locus is the unit circle centred at the origin with radius 1.",
+                "இதன் நியமப்பாதை ஆதியை மையமாகவும் அலகு ஆரமும் கொண்ட வட்டம் ஆகும்.")
+          ],
+          b("Cartesian locus", "கார்ட்டீசியன் வடிவம்", r"x^2 + y^2 = 1")),
+
+        q(6, "4-i", 75, 81,
+          [b("Show that «|z - 2 - i| = 3» represents a circle, and find its centre and radius.",
+             "«|z - 2 - i| = 3» என்பது வட்டத்தைக் குறிக்கிறது என காட்டுக. மேலும் இதன் மையம் மற்றும் ஆரத்தைக் காண்க.")],
+          [
+              b("Rewrite in standard circle form «|z - z_0| = r».", "«|z - z_0| = r» என்ற திட்ட வடிவில் எழுதுக.",
+                r"|z - (2 + i)| = 3"),
+              b("In Cartesian form: «(x - 2)^2 + (y - 1)^2 = 3^2», a circle with centre «2 + i» (point «(2, 1)») and radius «3».",
+                "கார்ட்டீசியன் வடிவம் «(x - 2)^2 + (y - 1)^2 = 3^2»; மையம் «2 + i» மற்றும் ஆரம் «3».")
+          ],
+          [
+              b("The equation «|z - z_0| = r» means the distance from «z» to «z_0» is constant «r».",
+                "«|z - z_0| = r» என்பது «z»-க்கும் «z_0»-க்கும் இடைப்பட்ட தொலைவு மாறிலி «r» என்பதைக் குறிக்கிறது.")
+          ],
+          b("Centre «2 + i», radius «3»", "மையம் «2 + i», ஆரம் «3»", r"2 + i,\; 3")),
+
+        q(6, "4-ii", 75, 81,
+          [b("Show that «|2z + 2 - 4i| = 2» represents a circle, and find its centre and radius.",
+             "«|2z + 2 - 4i| = 2» என்பது வட்டத்தைக் குறிக்கிறது என காட்டுக. மேலும் இதன் மையம் மற்றும் ஆரத்தைக் காண்க.")],
+          [
+              b("Divide both sides by the coefficient «2» of «z».", "«z»-ன் கெழு «2»-ஆல் இருபுறமும் வகுக்கவும்.",
+                r"2|z + 1 - 2i| = 2 \implies |z - (-1 + 2i)| = 1"),
+              b("Hence it is a circle with centre «-1 + 2i» and radius «1».",
+                "எனவே மையம் «-1 + 2i» மற்றும் ஆரம் «1» கொண்ட வட்டமாகும்.")
+          ],
+          [
+              b("Common mistake: forgetting to divide the right-hand side by «2» before reading off the radius.",
+                "பொதுவான தவறு: வலப்பக்கத்தை «2»-ஆல் வகுக்காமல் ஆரத்தை «2» என எழுதுவது.")
+          ],
+          b("Centre «-1 + 2i», radius «1»", "மையம் «-1 + 2i», ஆரம் «1»", r"-1 + 2i,\; 1")),
+
+        q(6, "4-iii", 75, 81,
+          [b("Show that «|3z - 6 + 12i| = 8» represents a circle, and find its centre and radius.",
+             "«|3z - 6 + 12i| = 8» என்பது வட்டத்தைக் குறிக்கிறது என காட்டுக. மேலும் இதன் மையம் மற்றும் ஆரத்தைக் காண்க.")],
+          [
+              b("Divide both sides by «3».", "இருபுறமும் «3»-ஆல் வகுக்கவும்.",
+                r"3|z - 2 + 4i| = 8 \implies |z - (2 - 4i)| = \frac{8}{3}"),
+              b("Hence it is a circle with centre «2 - 4i» and radius «\\dfrac{8}{3}».",
+                "எனவே மையம் «2 - 4i» மற்றும் ஆரம் «\\dfrac{8}{3}» கொண்ட வட்டமாகும்.")
+          ],
+          [
+              b("Verification: «(x-2)^2 + (y+4)^2 = \\left(\\frac{8}{3}\\right)^2».",
+                "சரிபார்ப்பு: «(x-2)^2 + (y+4)^2 = \\left(\\frac{8}{3}\\right)^2».")
+          ],
+          b("Centre «2 - 4i», radius «8/3»", "மையம் «2 - 4i», ஆரம் «8/3»", r"2 - 4i,\; \frac{8}{3}")),
+
+        q(6, "5-i", 75, 81,
+          [b("Obtain the Cartesian equation for the locus of «z = x + iy» for «|z - 4| = 16».",
+             "«|z - 4| = 16» சமன்பாட்டில் «z = x + iy»-ன் நியமப்பாதையை கார்ட்டீசியன் வடிவில் காண்க.")],
+          [
+              b("Substitute «z = x + iy» and square both sides.", "«z = x + iy» எனப் பிரதியிட்டு இருபுறமும் வர்க்கப்படுத்துக.",
+                r"(x - 4)^2 + y^2 = 16^2 \implies x^2 - 8x + 16 + y^2 = 256 \implies x^2 + y^2 - 8x - 240 = 0")
+          ],
+          [
+              b("Common mistake: using «16» instead of «16^2 = 256» on the right-hand side.",
+                "பொதுவான தவறு: வலப்பக்கத்தில் «16^2 = 256»-க்குப் பதிலாக «16» என எழுதுவது.")
+          ],
+          b("Cartesian locus", "கார்ட்டீசியன் சமன்பாடு", r"x^2 + y^2 - 8x - 240 = 0")),
+
+        q(6, "5-ii", 75, 81,
+          [b("Obtain the Cartesian equation for the locus of «z = x + iy» for «|z - 4|^2 - |z - 1|^2 = 16».",
+             "«|z - 4|^2 - |z - 1|^2 = 16» சமன்பாட்டில் «z = x + iy»-ன் நியமப்பாதையை கார்ட்டீசியன் வடிவில் காண்க.")],
+          [
+              b("Substitute «z = x + iy» and expand.", "«z = x + iy» எனப் பிரதியிட்டு விரித்தெழுதுக.",
+                r"\begin{aligned} \bigl((x - 4)^2 + y^2\bigr) - \bigl((x - 1)^2 + y^2\bigr) &= 16 \\ (x^2 - 8x + 16) - (x^2 - 2x + 1) &= 16 \\ -6x + 15 = 16 &\implies 6x + 1 = 0 \end{aligned}")
+          ],
+          [
+              b("The quadratic terms «x^2» and «y^2» cancel out, leaving the vertical straight line «x = -\\frac{1}{6}».",
+                "«x^2» மற்றும் «y^2» உறுப்புகள் நீங்கி «x = -\\frac{1}{6}» என்ற செங்குத்துக் கோடு கிடைக்கிறது.")
+          ],
+          b("Cartesian locus", "கார்ட்டீசியன் சமன்பாடு", r"6x + 1 = 0")),
+
+        # --- Exercise 2.7 (EN p.83, TA p.89) ---
+        q(7, "1-i", 83, 89,
+          [b("Write in polar form: «2 + i2\\sqrt{3}».", "துருவ வடிவினைக் காண்க: «2 + i2\\sqrt{3}».")],
+          [
+              b("Find modulus «r» and principal argument «\\theta» (Quadrant I: «x > 0, y > 0»).",
+                "மட்டு «r» மற்றும் முதன்மை வீச்சு «\\theta» காண்க (முதல் கால்பகுதி: «x > 0, y > 0»).",
+                r"\begin{aligned} r &= \sqrt{2^2 + (2\sqrt{3})^2} = \sqrt{4 + 12} = 4 \\ \alpha &= \tan^{-1}\left|\frac{2\sqrt{3}}{2}\right| = \tan^{-1}(\sqrt{3}) = \frac{\pi}{3},\quad \theta = \frac{\pi}{3} \end{aligned}"),
+              b("Write the general polar form with «2k\\pi, k \\in \\mathbb{Z}».",
+                "«2k\\pi, k \\in \\mathbb{Z}» சேர்த்துப் பொது துருவ வடிவில் எழுதுக.",
+                r"2 + i2\sqrt{3} = 4\left(\cos\left(2k\pi + \frac{\pi}{3}\right) + i\sin\left(2k\pi + \frac{\pi}{3}\right)\right),\quad k \in \mathbb{Z}")
+          ],
+          [
+              b("Verification: «4(\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}) = 4(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}) = 2 + i2\\sqrt{3}».",
+                "சரிபார்ப்பு: «4(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}) = 2 + i2\\sqrt{3}».")
+          ],
+          b("Polar form", "துருவ வடிவம்", r"4\left(\cos\left(2k\pi + \frac{\pi}{3}\right) + i\sin\left(2k\pi + \frac{\pi}{3}\right)\right),\; k \in \mathbb{Z}")),
+
+        q(7, "1-ii", 83, 89,
+          [b("Write in polar form: «3 - i\\sqrt{3}».", "துருவ வடிவினைக் காண்க: «3 - i\\sqrt{3}».")],
+          [
+              b("Compute «r» and «\\theta» (Quadrant IV: «x > 0, y < 0», so «\\theta = -\\alpha»).",
+                "«r» மற்றும் «\\theta» காண்க (நான்காம் கால்பகுதி: «x > 0, y < 0», எனவே «\\theta = -\\alpha»).",
+                r"\begin{aligned} r &= \sqrt{3^2 + (-\sqrt{3})^2} = \sqrt{12} = 2\sqrt{3} \\ \alpha &= \tan^{-1}\left|\frac{-\sqrt{3}}{3}\right| = \tan^{-1}\left(\frac{1}{\sqrt{3}}\right) = \frac{\pi}{6} \implies \theta = -\frac{\pi}{6} \end{aligned}"),
+              b("Write in polar form.", "துருவ வடிவில் எழுதுக.",
+                r"3 - i\sqrt{3} = 2\sqrt{3}\left(\cos\left(2k\pi - \frac{\pi}{6}\right) + i\sin\left(2k\pi - \frac{\pi}{6}\right)\right),\quad k \in \mathbb{Z}")
+          ],
+          [
+              b("Verification: «2\\sqrt{3}(\\frac{\\sqrt{3}}{2} - i\\frac{1}{2}) = 3 - i\\sqrt{3}».",
+                "சரிபார்ப்பு: «2\\sqrt{3}(\\frac{\\sqrt{3}}{2} - i\\frac{1}{2}) = 3 - i\\sqrt{3}».")
+          ],
+          b("Polar form", "துருவ வடிவம்", r"2\sqrt{3}\left(\cos\left(2k\pi - \frac{\pi}{6}\right) + i\sin\left(2k\pi - \frac{\pi}{6}\right)\right),\; k \in \mathbb{Z}")),
+
+        q(7, "1-iii", 83, 89,
+          [b("Write in polar form: «-2 - i2».", "துருவ வடிவினைக் காண்க: «-2 - i2».")],
+          [
+              b("Compute «r» and «\\theta» (Quadrant III: «x < 0, y < 0», so «\\theta = -(\\pi - \\alpha)»).",
+                "«r» மற்றும் «\\theta» காண்க (மூன்றாம் கால்பகுதி: «x < 0, y < 0», எனவே «\\theta = -(\\pi - \\alpha)»).",
+                r"\begin{aligned} r &= \sqrt{(-2)^2 + (-2)^2} = 2\sqrt{2} \\ \alpha &= \tan^{-1}\left|\frac{-2}{-2}\right| = \frac{\pi}{4} \implies \theta = -\left(\pi - \frac{\pi}{4}\right) = -\frac{3\pi}{4} \end{aligned}"),
+              b("Write in polar form.", "துருவ வடிவில் எழுதுக.",
+                r"-2 - i2 = 2\sqrt{2}\left(\cos\left(2k\pi - \frac{3\pi}{4}\right) + i\sin\left(2k\pi - \frac{3\pi}{4}\right)\right),\quad k \in \mathbb{Z}")
+          ],
+          [
+              b("Common mistake: using «\\theta = \\frac{\\pi}{4}» because «\\frac{-2}{-2} = 1» without checking that «(-2, -2)» lies in Quadrant III.",
+                "பொதுவான தவறு: «(-2, -2)» மூன்றாம் கால்பகுதியில் உள்ளதைக் கவனிக்காமல் «\\theta = \\frac{\\pi}{4}» என எழுதுவது.")
+          ],
+          b("Polar form", "துருவ வடிவம்", r"2\sqrt{2}\left(\cos\left(2k\pi - \frac{3\pi}{4}\right) + i\sin\left(2k\pi - \frac{3\pi}{4}\right)\right),\; k \in \mathbb{Z}")),
+
+        q(7, "1-iv", 83, 89,
+          [b("Write in polar form: «\\dfrac{i - 1}{\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}}».",
+             "துருவ வடிவினைக் காண்க: «\\dfrac{i - 1}{\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}}».")],
+          [
+              b("Convert the numerator «-1 + i» (Quadrant II) to polar form.",
+                "தொகுதி «-1 + i»-ஐத் துருவ வடிவிற்கு மாற்றுக (இரண்டாம் கால்பகுதி).",
+                r"-1 + i = \sqrt{2}\left(\cos\frac{3\pi}{4} + i\sin\frac{3\pi}{4}\right)"),
+              b("Divide by subtracting arguments.", "வகுத்தலில் கோணங்களைக் கழிக்கவும்.",
+                r"\frac{\sqrt{2}\operatorname{cis}\frac{3\pi}{4}}{\operatorname{cis}\frac{\pi}{3}} = \sqrt{2}\operatorname{cis}\left(\frac{3\pi}{4} - \frac{\pi}{3}\right) = \sqrt{2}\operatorname{cis}\frac{5\pi}{12}"),
+              b("Write the general polar form.", "பொது துருவ வடிவில் எழுதுக.",
+                r"\sqrt{2}\left(\cos\left(2k\pi + \frac{5\pi}{12}\right) + i\sin\left(2k\pi + \frac{5\pi}{12}\right)\right),\quad k \in \mathbb{Z}")
+          ],
+          [
+              b("Dividing in polar form divides the moduli and subtracts the arguments: «\\dfrac{r_1\\operatorname{cis}\\theta_1}{r_2\\operatorname{cis}\\theta_2} = \\dfrac{r_1}{r_2}\\operatorname{cis}(\\theta_1 - \\theta_2)».",
+                "துருவ வடிவில் வகுக்கும்போது மட்டுக்களை வகுத்து வீச்சுகளைக் கழிக்க வேண்டும்.")
+          ],
+          b("Polar form", "துருவ வடிவம்", r"\sqrt{2}\left(\cos\left(2k\pi + \frac{5\pi}{12}\right) + i\sin\left(2k\pi + \frac{5\pi}{12}\right)\right),\; k \in \mathbb{Z}")),
+
+        q(7, "2-i", 83, 89,
+          [b("Find the rectangular form of «\\left(\\cos\\frac{\\pi}{6} + i\\sin\\frac{\\pi}{6}\\right)\\left(\\cos\\frac{\\pi}{12} + i\\sin\\frac{\\pi}{12}\\right)».",
+             "செவ்வக வடிவில் எழுதுக: «\\left(\\cos\\frac{\\pi}{6} + i\\sin\\frac{\\pi}{6}\\right)\\left(\\cos\\frac{\\pi}{12} + i\\sin\\frac{\\pi}{12}\\right)».")],
+          [
+              b("Add the arguments when multiplying polar forms.", "பெருக்கலில் வீச்சுகளைக் கூட்டவும்.",
+                r"\cos\left(\frac{\pi}{6} + \frac{\pi}{12}\right) + i\sin\left(\frac{\pi}{6} + \frac{\pi}{12}\right) = \cos\frac{\pi}{4} + i\sin\frac{\pi}{4} = \frac{1}{\sqrt{2}}(1 + i)")
+          ],
+          [
+              b("Verification: «\\frac{\\pi}{6} + \\frac{\\pi}{12} = \\frac{3\\pi}{12} = \\frac{\\pi}{4}».",
+                "சரிபார்ப்பு: «\\frac{\\pi}{6} + \\frac{\\pi}{12} = \\frac{\\pi}{4}».")
+          ],
+          b("Rectangular form", "செவ்வக வடிவம்", r"\frac{1}{\sqrt{2}}(1 + i)")),
+
+        q(7, "2-ii", 83, 89,
+          [b("Find the rectangular form of «\\dfrac{\\cos\\frac{\\pi}{6} - i\\sin\\frac{\\pi}{6}}{2\\left(\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}\\right)}».",
+             "செவ்வக வடிவில் எழுதுக: «\\dfrac{\\cos\\frac{\\pi}{6} - i\\sin\\frac{\\pi}{6}}{2\\left(\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}\\right)}».")],
+          [
+              b("Rewrite «\\cos\\frac{\\pi}{6} - i\\sin\\frac{\\pi}{6} = \\cos\\left(-\\frac{\\pi}{6}\\right) + i\\sin\\left(-\\frac{\\pi}{6}\\right)» and subtract the denominator's argument.",
+                "தொகுதியை «\\operatorname{cis}\\left(-\\frac{\\pi}{6}\\right)» என எழுதிப் பகுதியின் வீச்சைக் கழிக்கவும்.",
+                r"\frac{1}{2}\operatorname{cis}\left(-\frac{\pi}{6} - \frac{\pi}{3}\right) = \frac{1}{2}\operatorname{cis}\left(-\frac{\pi}{2}\right) = \frac{1}{2}(0 - i) = \frac{-i}{2}")
+          ],
+          [
+              b("Common mistake: subtracting «\\frac{\\pi}{6} - \\frac{\\pi}{3} = -\\frac{\\pi}{6}» instead of «-\\frac{\\pi}{6} - \\frac{\\pi}{3} = -\\frac{\\pi}{2}».",
+                "பொதுவான தவறு: தொகுதியிலுள்ள கழித்தல் குறியைக் கோணத்தின் குறியாக மாற்றாமல் «\\frac{\\pi}{6} - \\frac{\\pi}{3}» எனக் கணக்கிடுவது.")
+          ],
+          b("Rectangular form", "செவ்வக வடிவம்", r"\frac{-i}{2}")),
+
+        q(7, "3-i", 83, 89,
+          [b("If «(x_1 + iy_1)(x_2 + iy_2)\\cdots(x_n + iy_n) = a + ib», show that «(x_1^2 + y_1^2)(x_2^2 + y_2^2)\\cdots(x_n^2 + y_n^2) = a^2 + b^2».",
+             "«(x_1 + iy_1)(x_2 + iy_2)\\cdots(x_n + iy_n) = a + ib» எனில் «(x_1^2 + y_1^2)(x_2^2 + y_2^2)\\cdots(x_n^2 + y_n^2) = a^2 + b^2» எனக்காட்டுக.")],
+          [
+              b("Take modulus on both sides and square.", "இருபுறமும் மட்டு எடுத்து வர்க்கப்படுத்தவும்.",
+                r"\begin{aligned} |x_1+iy_1|\cdot|x_2+iy_2|\cdots|x_n+iy_n| &= |a+ib| \\ \sqrt{x_1^2+y_1^2}\cdots\sqrt{x_n^2+y_n^2} &= \sqrt{a^2+b^2} \\ (x_1^2+y_1^2)(x_2^2+y_2^2)\cdots(x_n^2+y_n^2) &= a^2+b^2 \end{aligned}")
+          ],
+          [
+              b("This is the repeated application of «|z_1 z_2| = |z_1||z_2|».",
+                "இது «|z_1 z_2| = |z_1||z_2|» என்ற பண்பின் தொடர்ச்சியான பயன்பாடாகும்.")
+          ],
+          b("Shown: product of squared moduli equals «a^2 + b^2»", "நிறுவப்பட்டது", r"(x_1^2+y_1^2)\cdots(x_n^2+y_n^2) = a^2+b^2")),
+
+        q(7, "3-ii", 83, 89,
+          [b("If «(x_1 + iy_1)(x_2 + iy_2)\\cdots(x_n + iy_n) = a + ib», show that «\\sum_{r=1}^{n} \\tan^{-1}\\left(\\dfrac{y_r}{x_r}\\right) = \\tan^{-1}\\left(\\dfrac{b}{a}\\right) + 2k\\pi,\\; k \\in \\mathbb{Z}».",
+             "«(x_1 + iy_1)(x_2 + iy_2)\\cdots(x_n + iy_n) = a + ib» எனில் «\\sum_{r=1}^{n} \\tan^{-1}\\left(\\dfrac{y_r}{x_r}\\right) = \\tan^{-1}\\left(\\dfrac{b}{a}\\right) + 2k\\pi,\\; k \\in \\mathbb{Z}» எனக்காட்டுக.")],
+          [
+              b("Write each factor in polar form «x_r + iy_r = r_r \\operatorname{cis}\\theta_r» and «a + ib = R \\operatorname{cis}\\phi».",
+                "ஒவ்வொரு காரணியையும் துருவ வடிவில் «x_r + iy_r = r_r \\operatorname{cis}\\theta_r» என எழுதுக.",
+                r"\arg\bigl((x_1+iy_1)\cdots(x_n+iy_n)\bigr) = \arg(a+ib) + 2k\pi \implies \sum_{r=1}^n \theta_r = \phi + 2k\pi"),
+              b("For positive real parts (or modulo «\\pi»/«2\\pi» branch adjustment), «\\theta_r = \\tan^{-1}(y_r/x_r)» and «\\phi = \\tan^{-1}(b/a)».",
+                "எனவே «\\sum_{r=1}^{n} \\tan^{-1}\\left(\\dfrac{y_r}{x_r}\\right) = \\tan^{-1}\\left(\\dfrac{b}{a}\\right) + 2k\\pi,\\; k \\in \\mathbb{Z}».")
+          ],
+          [
+              b("Multiplying complex numbers adds their arguments up to an integer multiple of «2\\pi».",
+                "கலப்பெண்களைப் பெருக்கும்போது அவற்றின் வீச்சுகள் «2\\pi»-ன் முழு மடங்கிற்குள் கூடும்.")
+          ],
+          b("Shown: argument sum identity", "நிறுவப்பட்டது", r"\sum_{r=1}^n \tan^{-1}\left(\frac{y_r}{x_r}\right) = \tan^{-1}\left(\frac{b}{a}\right) + 2k\pi")),
+
+        q(7, "4", 83, 89,
+          [b("If «\\dfrac{1 + z}{1 - z} = \\cos 2\\theta + i\\sin 2\\theta», show that «z = i\\tan\\theta».",
+             "«\\dfrac{1 + z}{1 - z} = \\cos 2\\theta + i\\sin 2\\theta» எனில், «z = i\\tan\\theta» என நிறுவுக.")],
+          [
+              b("Solve for «z» in terms of «e^{i2\\theta} = \\cos 2\\theta + i\\sin 2\\theta».",
+                "«e^{i2\\theta} = \\cos 2\\theta + i\\sin 2\\theta» எனக் கொண்டு «z»-க்குத் தீர்க்கவும்.",
+                r"\begin{aligned} 1 + z &= (1 - z)e^{i2\theta} \implies z(1 + e^{i2\theta}) = e^{i2\theta} - 1 \\ z &= \frac{e^{i2\theta} - 1}{e^{i2\theta} + 1} = \frac{e^{i\theta}(e^{i\theta} - e^{-i\theta})}{e^{i\theta}(e^{i\theta} + e^{-i\theta})} = \frac{2i\sin\theta}{2\cos\theta} = i\tan\theta \end{aligned}")
+          ],
+          [
+              b("Alternatively, apply componendo and dividendo to «\\dfrac{1+z}{1-z} = \\dfrac{\\cos 2\\theta + i\\sin 2\\theta}{1}».",
+                "மாற்றாக, கூட்டல்-கழித்தல் விகித விதியை (componendo and dividendo) பயன்படுத்தலாம்."),
+              b("Domain note: «\\cos\\theta \\neq 0» (i.e., «e^{i2\\theta} \\neq -1» so «z \\neq \\infty»).",
+                "சார்பகக் குறிப்பு: «\\cos\\theta \\neq 0».")
+          ],
+          b("Shown: «z = i\\tan\\theta»", "நிறுவப்பட்டது: «z = i\\tan\\theta»", r"z = i\tan\theta")),
+
+        q(7, "5-i", 83, 89,
+          [b("If «\\cos\\alpha + \\cos\\beta + \\cos\\gamma = \\sin\\alpha + \\sin\\beta + \\sin\\gamma = 0», show that «\\cos 3\\alpha + \\cos 3\\beta + \\cos 3\\gamma = 3\\cos(\\alpha + \\beta + \\gamma)».",
+             "«\\cos\\alpha + \\cos\\beta + \\cos\\gamma = \\sin\\alpha + \\sin\\beta + \\sin\\gamma = 0» எனில், «\\cos 3\\alpha + \\cos 3\\beta + \\cos 3\\gamma = 3\\cos(\\alpha + \\beta + \\gamma)» என நிறுவுக.")],
+          [
+              b("Let «a = \\operatorname{cis}\\alpha», «b = \\operatorname{cis}\\beta», «c = \\operatorname{cis}\\gamma». Then «a + b + c = 0».",
+                "«a = \\operatorname{cis}\\alpha», «b = \\operatorname{cis}\\beta», «c = \\operatorname{cis}\\gamma» என்க. கொடுக்கப்பட்டதிலிருந்து «a + b + c = 0».",
+                r"a + b + c = 0 \implies a^3 + b^3 + c^3 = 3abc"),
+              b("Apply De Moivre's theorem and equate real parts.",
+                "டி மாய்வரின் தேற்றத்தைப் பயன்படுத்தி மெய்ப்பகுதிகளைச் சமப்படுத்தவும்.",
+                r"\operatorname{cis}3\alpha + \operatorname{cis}3\beta + \operatorname{cis}3\gamma = 3\operatorname{cis}(\alpha+\beta+\gamma) \implies \cos 3\alpha + \cos 3\beta + \cos 3\gamma = 3\cos(\alpha+\beta+\gamma)")
+          ],
+          [
+              b("The algebraic identity «a+b+c=0 \\implies a^3+b^3+c^3=3abc» holds in «\\mathbb{C}» just as in «\\mathbb{R}».",
+                "«a+b+c=0 \\implies a^3+b^3+c^3=3abc» என்ற இயற்கணித முற்றொருமை கலப்பெண்களுக்கும் பொருந்தும்.")
+          ],
+          b("Shown: «\\cos 3\\alpha + \\cos 3\\beta + \\cos 3\\gamma = 3\\cos(\\alpha+\\beta+\\gamma)»",
+            "நிறுவப்பட்டது", r"\cos 3\alpha + \cos 3\beta + \cos 3\gamma = 3\cos(\alpha+\beta+\gamma)")),
+
+        q(7, "5-ii", 83, 89,
+          [b("If «\\cos\\alpha + \\cos\\beta + \\cos\\gamma = \\sin\\alpha + \\sin\\beta + \\sin\\gamma = 0», show that «\\sin 3\\alpha + \\sin 3\\beta + \\sin 3\\gamma = 3\\sin(\\alpha + \\beta + \\gamma)».",
+             "«\\cos\\alpha + \\cos\\beta + \\cos\\gamma = \\sin\\alpha + \\sin\\beta + \\sin\\gamma = 0» எனில், «\\sin 3\\alpha + \\sin 3\\beta + \\sin 3\\gamma = 3\\sin(\\alpha + \\beta + \\gamma)» என நிறுவுக.")],
+          [
+              b("From part (i), «\\operatorname{cis}3\\alpha + \\operatorname{cis}3\\beta + \\operatorname{cis}3\\gamma = 3\\operatorname{cis}(\\alpha + \\beta + \\gamma)».",
+                "பகுதி (i)-லிருந்து «\\operatorname{cis}3\\alpha + \\operatorname{cis}3\\beta + \\operatorname{cis}3\\gamma = 3\\operatorname{cis}(\\alpha + \\beta + \\gamma)».",
+                r"\sin 3\alpha + \sin 3\beta + \sin 3\gamma = 3\sin(\alpha + \beta + \gamma)")
+          ],
+          [
+              b("Equating imaginary parts of the same complex identity proves part (ii) immediately.",
+                "அதே கலப்பெண் முற்றொருமையின் கற்பனைப் பகுதிகளைச் சமப்படுத்தினால் பகுதி (ii) உடனே கிடைக்கும்.")
+          ],
+          b("Shown: «\\sin 3\\alpha + \\sin 3\\beta + \\sin 3\\gamma = 3\\sin(\\alpha+\\beta+\\gamma)»",
+            "நிறுவப்பட்டது", r"\sin 3\alpha + \sin 3\beta + \sin 3\gamma = 3\sin(\alpha+\beta+\gamma)")),
+
+        q(7, "6", 83, 89,
+          [b("If «z = x + iy» and «\\arg\\left(\\dfrac{z - i}{z + 2}\\right) = \\dfrac{\\pi}{4}», show that «x^2 + y^2 + 3x - 3y + 2 = 0».",
+             "«z = x + iy» மற்றும் «\\arg\\left(\\dfrac{z - i}{z + 2}\\right) = \\dfrac{\\pi}{4}» எனில், «x^2 + y^2 + 3x - 3y + 2 = 0» எனக்காட்டுக.")],
+          [
+              b("Substitute «z = x + iy» and rationalize «\\dfrac{x + i(y-1)}{(x+2) + iy}».",
+                "«z = x + iy» எனப் பிரதியிட்டுப் பகுதியை மெய்யாக்கவும்.",
+                r"\frac{x + i(y-1)}{(x+2) + iy} = \frac{\bigl(x(x+2) + y(y-1)\bigr) + i\bigl((x+2)(y-1) - xy\bigr)}{(x+2)^2 + y^2}"),
+              b("Since the argument is «\\dfrac{\\pi}{4}», the real and imaginary parts are equal and positive, so «\\tan\\frac{\\pi}{4} = 1» gives:",
+                "வீச்சு «\\dfrac{\\pi}{4}» என்பதால் மெய் மற்றும் கற்பனைப் பகுதிகள் சமம்; எனவே:",
+                r"\begin{aligned} (x+2)(y-1) - xy &= x(x+2) + y(y-1) \\ 2y - x - 2 &= x^2 + 2x + y^2 - y \\ x^2 + y^2 + 3x - 3y + 2 &= 0 \end{aligned}")
+          ],
+          [
+              b("Geometrically, «\\arg\\left(\\frac{z-i}{z+2}\\right) = \\frac{\\pi}{4}» is a circular arc (major arc) joining «(-2, 0)» and «(0, 1)» lying on the circle «x^2+y^2+3x-3y+2=0».",
+                "வடிவியலாக இது «(-2, 0)» மற்றும் «(0, 1)» புள்ளிகளை இணைக்கும் வட்ட வில்லாகும்.")
+          ],
+          b("Shown: «x^2 + y^2 + 3x - 3y + 2 = 0»", "நிறுவப்பட்டது: «x^2 + y^2 + 3x - 3y + 2 = 0»", r"x^2 + y^2 + 3x - 3y + 2 = 0")),
+    ]

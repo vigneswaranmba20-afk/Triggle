@@ -1,0 +1,132 @@
+{
+  "chapter": 2,
+  "title": {
+    "en": "Complex Numbers",
+    "ta": "கலப்பு எண்கள்"
+  },
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "summary": {
+    "exercises": 9,
+    "numberedQuestions": 74,
+    "terminalItems": 112,
+    "mcqs": 25,
+    "unsplitQuestions": 54,
+    "splitQuestions": 20,
+    "labelledSubparts": 58
+  },
+  "discrepancies": [
+    {
+      "id": "g12-ch2-ex2.9-q8",
+      "exercise": "2.9",
+      "question": "8",
+      "summary": "English textbook asks for the least value of |z| (answer 1, choice 1). Tamil textbook prints 'மீப்பெரு மதிப்பு' (greatest value, which mathematically equals 3, choice 3), while both English and Tamil printed answer keys list choice (1).",
+      "enPrompt": "If |z - 3/z| = 2, then the least value of |z| is",
+      "taPrompt": "|z - 3/z| = 2 எனில், |z|-ன் மீப்பெரு மதிப்பு",
+      "acceptedChoices": [1],
+      "tamilGreatestValueChoice": 3
+    }
+  ],
+  "exercises": [
+    {
+      "exercise": "2.1",
+      "numberedQuestions": 6,
+      "terminalItems": 6,
+      "mcqs": 0,
+      "enPrintedPages": "54",
+      "taPrintedPages": "60",
+      "enPdfPages": [62],
+      "taPdfPages": [68],
+      "keys": ["1", "2", "3", "4", "5", "6"]
+    },
+    {
+      "exercise": "2.2",
+      "numberedQuestions": 3,
+      "terminalItems": 9,
+      "mcqs": 0,
+      "enPrintedPages": "58",
+      "taPrintedPages": "64",
+      "enPdfPages": [66],
+      "taPdfPages": [72],
+      "keys": ["1-i", "1-ii", "1-iii", "1-iv", "1-v", "1-vi", "2-i", "2-ii", "3"]
+    },
+    {
+      "exercise": "2.3",
+      "numberedQuestions": 3,
+      "terminalItems": 5,
+      "mcqs": 0,
+      "enPrintedPages": "60",
+      "taPrintedPages": "66",
+      "enPdfPages": [68],
+      "taPdfPages": [74],
+      "keys": ["1-i", "1-ii", "2-i", "2-ii", "3"]
+    },
+    {
+      "exercise": "2.4",
+      "numberedQuestions": 7,
+      "terminalItems": 14,
+      "mcqs": 0,
+      "enPrintedPages": "65",
+      "taPrintedPages": "71",
+      "enPdfPages": [73],
+      "taPdfPages": [79],
+      "keys": ["1-i", "1-ii", "1-iii", "2-i", "2-ii", "2-iii", "3", "4", "5-i", "5-ii", "6-i", "6-ii", "7-i", "7-ii"]
+    },
+    {
+      "exercise": "2.5",
+      "numberedQuestions": 10,
+      "terminalItems": 15,
+      "mcqs": 0,
+      "enPrintedPages": "72",
+      "taPrintedPages": "78",
+      "enPdfPages": [80],
+      "taPdfPages": [86],
+      "keys": ["1-i", "1-ii", "1-iii", "1-iv", "2", "3", "4", "5", "6", "7", "8", "9", "10-i", "10-ii", "10-iii"]
+    },
+    {
+      "exercise": "2.6",
+      "numberedQuestions": 5,
+      "terminalItems": 11,
+      "mcqs": 0,
+      "enPrintedPages": "75",
+      "taPrintedPages": "81",
+      "enPdfPages": [83],
+      "taPdfPages": [89],
+      "keys": ["1", "2", "3-i", "3-ii", "3-iii", "3-iv", "4-i", "4-ii", "4-iii", "5-i", "5-ii"]
+    },
+    {
+      "exercise": "2.7",
+      "numberedQuestions": 6,
+      "terminalItems": 12,
+      "mcqs": 0,
+      "enPrintedPages": "83",
+      "taPrintedPages": "89",
+      "enPdfPages": [91],
+      "taPdfPages": [97],
+      "keys": ["1-i", "1-ii", "1-iii", "1-iv", "2-i", "2-ii", "3-i", "3-ii", "4", "5-i", "5-ii", "6"]
+    },
+    {
+      "exercise": "2.8",
+      "numberedQuestions": 9,
+      "terminalItems": 15,
+      "mcqs": 0,
+      "enPrintedPages": "92",
+      "taPrintedPages": "98",
+      "enPdfPages": [100],
+      "taPdfPages": [106],
+      "keys": ["1", "2", "3", "4-i", "4-ii", "4-iii", "4-iv", "5", "6", "7", "8-i", "8-ii", "9-i", "9-ii", "9-iii"]
+    },
+    {
+      "exercise": "2.9",
+      "numberedQuestions": 25,
+      "terminalItems": 25,
+      "mcqs": 25,
+      "enPrintedPages": "93–95",
+      "taPrintedPages": "99–101",
+      "enPdfPages": [101, 102, 103],
+      "taPdfPages": [107, 108, 109],
+      "keys": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25"]
+    }
+  ]
+}

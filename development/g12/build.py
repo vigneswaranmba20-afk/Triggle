@@ -9,11 +9,15 @@ import sys
 HERE=Path(__file__).resolve().parent
 REPO=HERE.parents[1]
 sys.path.insert(0,str(REPO/'site/tools/bulk'))
-from edition2025 import legacy, systems, mcq
+from edition2025 import legacy, systems, mcq, ch2_ex2_1_to_2_4, ch2_ex2_5_to_2_7, ch2_ex2_8_to_2_9
 
 def content():
-    rows=list(legacy.records(REPO))+systems.records()+mcq.records()
-    assert len({r['id'] for r in rows})==len(rows)==91
+    ch1 = list(legacy.records(REPO))+systems.records()+mcq.records()
+    for r in ch1:
+        r.setdefault('chapter', 1)
+    ch2 = ch2_ex2_1_to_2_4.records()+ch2_ex2_5_to_2_7.records()+ch2_ex2_8_to_2_9.records()
+    rows = ch1 + ch2
+    assert len({r['id'] for r in rows})==len(rows)==203
     return rows
 
 def build(out):
@@ -39,6 +43,7 @@ def build(out):
     shutil.copyfile(assets/'vendor/noto-sans-tamil/tamil.woff2',out/'tamil.woff2')
     shutil.copyfile(assets/'vendor/noto-sans-tamil/OFL.txt',out/'Tamil-font-license.txt')
     shutil.copyfile(HERE/'edition2025/glossary.json',out/'glossary.json')
+    shutil.copyfile(HERE/'edition2025/ch2_glossary.json',out/'ch2_glossary.json')
     rows=content()
     (out/'questions.json').write_text(json.dumps(rows,ensure_ascii=False,separators=(',',':')))
     files=sorted(p for p in out.rglob('*') if p.is_file() and not p.name.startswith('.') and p.name!='sw.js')
@@ -51,4 +56,4 @@ def build(out):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('output',type=Path)
-    print(f"Built 91 lesson records; {build(parser.parse_args().output):,} bytes before service worker.")
+    print(f"Built 203 lesson records (91 Ch.1 + 112 Ch.2); {build(parser.parse_args().output):,} bytes before service worker.")

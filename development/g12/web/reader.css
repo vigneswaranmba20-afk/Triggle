@@ -4,3 +4,10 @@
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important}.burst:after{content:none}}
 .mc-control span,.mc-controls button{overflow-wrap:anywhere}.mc-matrix-wrap{overflow-x:auto}.mc-drag-rows{flex-wrap:wrap}
 .mc-check .bad{color:#9e2625}.mc-check .good{color:#205f3a}
+.cx-svg{width:min(100%,300px);height:auto;display:block;margin:.75rem auto 0}
+.cx-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(11rem,100%),1fr));gap:.65rem;margin-top:.65rem}
+.cx-ctrl{display:flex;flex-direction:column;gap:.25rem;font-size:.92rem;color:#274463}
+.cx-ctrl input[type=range]{width:100%;min-height:36px;accent-color:#1b416d}
+.cx-presets{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.4rem}
+.cx-presets button{font-size:.88rem;padding:.4rem .65rem}
+

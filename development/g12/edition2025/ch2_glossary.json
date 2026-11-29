@@ -1,0 +1,16 @@
+[
+ ["i","Imaginary unit defined by i² = −1. Multiplying by i rotates a number 90° counterclockwise on the Argand plane.","i² = −1 என வரையறுக்கப்படும் கற்பனை அலகு. i ஆல் பெருக்கினால் ஆர்கண்ட் தளத்தில் எண் 90° கடிகார எதிர்த்திசையில் சுழலும்."],
+ ["z = x + iy","Rectangular (Cartesian) form of a complex number, where x, y ∈ ℝ.","ஒரு கலப்பெண்ணின் செவ்வக (கார்ட்டீசியன்) வடிவம்; இங்கு x, y ∈ ℝ."],
+ ["Re(z)","Real part of z = x + iy, which equals x.","z = x + iy என்பதன் மெய்ப்பகுதி; இதன் மதிப்பு x."],
+ ["Im(z)","Imaginary part of z = x + iy, which equals y (a real number, without i).","z = x + iy என்பதன் கற்பனைப் பகுதி; இதன் மதிப்பு y (i இல்லாத மெய்யெண்)."],
+ ["z̄","Complex conjugate of z = x + iy, equal to x − iy. Reflects z across the real axis.","z = x + iy என்பதன் இணைக் கலப்பெண் x − iy. இது மெய் அச்சைப் பொறுத்த பிரதிபலிப்பு."],
+ ["|z|","Modulus (distance from origin) of z = x + iy, equal to √(x² + y²).","z = x + iy என்பதன் மட்டு மதிப்பு (ஆதியிலிருந்து தொலைவு) √(x² + y²)."],
+ ["|z₁ − z₂|","Distance between the points z₁ and z₂ on the Argand plane.","ஆர்கண்ட் தளத்தில் z₁ மற்றும் z₂ புள்ளிகளுக்கு இடைப்பட்ட தொலைவு."],
+ ["arg(z)","Argument (angle θ) measured counterclockwise from the positive real axis.","மிகை மெய் அச்சிலிருந்து கடிகார எதிர்த்திசையில் அளக்கப்படும் வீச்சு (கோணம் θ)."],
+ ["Arg(z)","Principal argument θ lying in the interval (−π, π].","(−π, π] என்ற இடைவெளியில் அமையும் முதன்மை வீச்சு θ."],
+ ["cis θ","Shorthand for cos θ + i sin θ.","cos θ + i sin θ என்பதன் சுருக்கக் குறியீடு."],
+ ["r(cos θ + i sin θ)","Polar form of a nonzero complex number with modulus r = |z| and argument θ.","மட்டு r = |z| மற்றும் வீச்சு θ கொண்ட பூச்சியமற்ற கலப்பெண்ணின் துருவ வடிவம்."],
+ ["r e^(iθ)","Euler form of a complex number, where e^(iθ) = cos θ + i sin θ.","கலப்பெண்ணின் ஆய்லர் வடிவம்; இங்கு e^(iθ) = cos θ + i sin θ."],
+ ["(cos θ + i sin θ)ⁿ","By De Moivre's theorem, equals cos nθ + i sin nθ for any integer n.","டி மாய்வரின் தேற்றப்படி, எந்த முழு எண் n-க்கும் cos nθ + i sin nθ ஆகும்."],
+ ["ω","Complex cube root of unity, ω = cos(2π/3) + i sin(2π/3) = −1/2 + i√3/2, with ω³ = 1 and 1 + ω + ω² = 0.","ஒன்றின் முப்படி மூலம் ω = cis(2π/3); இங்கு ω³ = 1 மற்றும் 1 + ω + ω² = 0."]
+]
