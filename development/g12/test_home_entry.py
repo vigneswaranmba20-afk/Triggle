@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 import sys
 import threading
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 from test_browser import Silent
 
 root=Path(sys.argv[1]).resolve()
@@ -33,8 +33,8 @@ try:
             page.locator('a[href="#ex-1.1"]').wait_for()
             assert page.locator('html').get_attribute('lang')==lang
             page.locator('a[href="#ex-1.1"]').click()
-            assert page.locator('main nav a').count()==19
-            page.locator('main nav a').first.click()
+            expect(page.locator('main[data-route="ex-1.1"] nav a')).to_have_count(19)
+            page.locator('main[data-route="ex-1.1"] nav a').first.click()
             page.locator('.answer').wait_for()
             assert page.locator('.katex-error').count()==0
             assert page.locator('#preview-note').is_visible()
