@@ -10,7 +10,7 @@ permissions:
 jobs:
   compare:
     name: Public browser baseline and feature
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 50
     strategy:
       fail-fast: false
@@ -23,7 +23,7 @@ jobs:
           ref: ${{ matrix.rev == 'base' && '6ed2b3a84b4170d4bbb80b7cb3fac565f4202b01' || '68ceb12d6a68aca25059b8d9681ad10b1869e3a2' }}
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
       - run: npm ci
       - run: npx playwright install --with-deps --only-shell chromium
       - name: Execute unchanged browser suite
@@ -49,7 +49,7 @@ jobs:
     name: Build and inspect bilingual review package
     needs: compare
     if: always()
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
@@ -60,7 +60,7 @@ jobs:
           python-version: '3.12'
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
       - run: |
           npm ci
           python -m pip install sympy==1.14.0 playwright==1.56.0 pypdf
@@ -78,14 +78,14 @@ jobs:
           python development/g12/review-files/run.py
           python development/g12/review-files/assemble.py
           unzip -tq /tmp/review/TRIGGLE_G12_V1_1_PREVIEW.zip
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
-          name: TRIGGLE_G12_FOUNDATION_V1_1_REPORT
+          archive: false
           path: /tmp/review/TRIGGLE_G12_FOUNDATION_V1_1_REPORT.pdf
           retention-days: 90
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
-          name: TRIGGLE_G12_V1_1_PREVIEW
+          archive: false
           path: /tmp/review/TRIGGLE_G12_V1_1_PREVIEW.zip
           retention-days: 90
       - name: Report failing preview checks after preserving the evidence
