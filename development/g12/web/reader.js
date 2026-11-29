@@ -117,8 +117,8 @@ function labs(index){
 }
 function render(keepOpen=false){
   const id=special();root.dataset.route=id;root.replaceChildren();document.documentElement.lang=lang;document.body.lang=lang;
-  document.querySelector('.skip').textContent=T('Skip to lesson','பாடத்திற்குச் செல்க');const previewNote=document.getElementById('preview-note');if(previewNote)previewNote.textContent=T('Preview · Independent editorial review pending.','முன்னோட்டம் · ஆசிரியர் மதிப்பாய்வு நிலுவையில் உள்ளது.');language.textContent=T('தமிழ்','EN');language.lang=T('ta','en');const currentLanguage=document.getElementById('current-language');currentLanguage.textContent=T('EN','தமிழ்');currentLanguage.lang=lang;
-  language.setAttribute('aria-label',T('தமிழுக்கு மாற்று','Switch to English'));const siteHome=document.getElementById('site-home');if(siteHome){siteHome.setAttribute('aria-label',T('Home','முகப்பு'));siteHome.href=location.pathname.includes('/g12-preview/')?'../index.html?lang='+lang:'#home';}
+  document.querySelector('.skip').textContent=T('Skip to lesson','பாடத்திற்குச் செல்க');const previewNote=document.getElementById('preview-note');if(previewNote)previewNote.textContent=T('Preview · Independent editorial review pending.','முன்னோட்டம் · ஆசிரியர் மதிப்பாய்வு நிலுவையில் உள்ளது.');const lockBtn=document.getElementById('lock-preview');if(lockBtn){const label=lockBtn.querySelector('span');if(label)label.textContent=T('Lock preview','முன்னோட்டத்தைப் பூட்டுக');lockBtn.setAttribute('aria-label',T('Lock preview and sign out','முன்னோட்டத்தைப் பூட்டி வெளியேறுக'));}language.textContent=T('தமிழ்','EN');language.lang=T('ta','en');const currentLanguage=document.getElementById('current-language');currentLanguage.textContent=T('EN','தமிழ்');currentLanguage.lang=lang;
+  language.setAttribute('aria-label',T('தமிழுக்கு மாற்று','Switch to English'));const siteHome=document.getElementById('site-home');if(siteHome){siteHome.setAttribute('aria-label',T('Home','முகப்பு'));siteHome.href=location.pathname.includes('/g12-preview/')?('../'+(lang==='ta'?'?lang=ta':'')):'#home';}
   if(id.startsWith('ex-')&&questions.some(q=>q.exercise===id.slice(3)))exercise(id.slice(3));
   else if(id==='labs')labs(null);
   else if(/^lab-[0-9]$/.test(id))labs(Number(id.slice(4)));
@@ -139,7 +139,37 @@ function render(keepOpen=false){
   }
   else {const q=questions.find(q=>q.id===id);if(q)question(q,keepOpen);else home();}
 }
+async function lockPreview(){
+  const lockBtn=document.getElementById('lock-preview');
+  if(lockBtn)lockBtn.disabled=true;
+  try{
+    await fetch('./__auth/logout',{method:'POST',credentials:'same-origin',cache:'no-store',headers:{'X-Requested-With':'samacheer-g12-gate'}});
+  }catch{}
+  try{
+    if('caches'in window){
+      const keys=await caches.keys();
+      await Promise.all(keys.filter(k=>k.startsWith('samacheer-g12-preview-')).map(k=>caches.delete(k)));
+    }
+  }catch{}
+  try{
+    for(const key of Object.keys(sessionStorage))if(key.startsWith('g12-open-'))sessionStorage.removeItem(key);
+  }catch{}
+  const dest='./?lang='+encodeURIComponent(lang)+'#home';
+  history.replaceState(null,'',dest);
+  location.reload();
+}
+const lockBtnInit=document.getElementById('lock-preview');
+if(lockBtnInit)lockBtnInit.onclick=lockPreview;
 document.querySelector('.skip').onclick=event=>{event.preventDefault();root.focus();};
 language.onclick=()=>{const open=!!document.querySelector('#deep')?.open;lang=T('ta','en');save('g12-preview-language',lang);render(open);};
 window.addEventListener('hashchange',()=>{render();root.focus({preventScroll:true});window.scrollTo(0,0);});
-Promise.all(['questions.json','glossary.json'].map(p=>fetch(releaseAsset(p)).then(r=>{if(!r.ok)throw Error(p);return r.json();}))).then(([q,g])=>{questions=q;glossary=g;render();if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>{/* Online lessons remain usable if offline setup is unavailable. */});}).catch(()=>{root.textContent=T('Could not load chapter data. Reload to retry.','அத்தியாயத் தரவைத் திறக்க இயலவில்லை. மீண்டும் ஏற்றுக.');});
+Promise.all(['questions.json','glossary.json'].map(p=>fetch(releaseAsset(p),{credentials:'same-origin'}).then(r=>{
+  if(r.status===401){location.reload();return new Promise(()=>{});}
+  if(!r.ok)throw Error(p);
+  if(p==='questions.json'){
+    const mode=(r.headers.get('X-G12-Access-Mode')||'').toUpperCase();
+    const lockBtn=document.getElementById('lock-preview');
+    if(lockBtn&&mode==='LOCKED')lockBtn.hidden=false;
+  }
+  return r.json();
+}))).then(([q,g])=>{questions=q;glossary=g;render();if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>{/* Online lessons remain usable if offline setup is unavailable. */});}).catch(()=>{root.textContent=T('Could not load chapter data. Reload to retry.','அத்தியாயத் தரவைத் திறக்க இயலவில்லை. மீண்டும் ஏற்றுக.');});

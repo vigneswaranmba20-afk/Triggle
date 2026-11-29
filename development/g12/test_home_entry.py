@@ -1,7 +1,8 @@
-"""Prove the staged homepage opens the isolated Chapter 1 reader in both languages."""
+"""Prove the staged homepage renders the Grade 12 Development in progress card (EN/TA) and opens the Chapter 1 reader."""
 import functools
 from http.server import ThreadingHTTPServer
 import json
+import os
 from pathlib import Path
 import sys
 import threading
@@ -15,18 +16,25 @@ assert len(rows)==91 and len({q['id'] for q in rows})==91
 assert len([q for q in rows if q['exercise']=='1.1'])==19
 assert 'noindex,nofollow' in (preview/'index.html').read_text()
 assert 'g12-preview' not in (root/'site/sitemap.xml').read_text()
+assert (root/'_worker.js').is_file() and (root/'_routes.json').is_file()
 server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Silent,directory=str(root)))
 threading.Thread(target=server.serve_forever,daemon=True).start()
 base=f'http://127.0.0.1:{server.server_port}/site/index.html'
 try:
     with sync_playwright() as p:
-        browser=p.chromium.launch(args=['--no-sandbox'])
+        browser=p.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or None,args=['--no-sandbox'])
         for lang in ('en','ta'):
             context=browser.new_context(viewport={'width':360,'height':800},is_mobile=True,has_touch=True)
             page=context.new_page()
             page.goto(base+('?lang=ta' if lang=='ta' else ''))
             entry=page.locator('.g12-preview-entry')
             entry.wait_for(state='visible')
+            card_text=entry.inner_text()
+            if lang=='en':
+                assert 'Class 12' in card_text and 'Development in progress' in card_text and 'Coming soon' in card_text, card_text
+            else:
+                assert '12 ஆம் வகுப்பு' in card_text and 'உருவாக்கப் பணிகள் நடைபெற்று வருகின்றன' in card_text and 'விரைவில் அறிமுகமாகும்' in card_text, card_text
+            assert entry.locator('.g12-lock-badge svg').evaluate('e=>e.getBoundingClientRect().width')<=22
             assert page.locator('.discover-grade-grid [data-grade]').count()==2
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
             entry.click()
@@ -61,4 +69,4 @@ try:
 finally:
     server.shutdown()
     server.server_close()
-print('PASS: Class 9/10 tiles preserved; Class 12 bilingual entry opens exercise 1.1 and verified solution.')
+print('PASS: Class 9/10 tiles preserved; Class 12 Development in progress card (EN/TA) opens exercise 1.1 and verified solution.')

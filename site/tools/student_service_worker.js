@@ -192,6 +192,7 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET' || !request.url.startsWith(scope) ||
       request.headers.has('range') || request.destination === 'video') return;
   const address = new URL(request.url);
+  if (address.pathname.includes('/g12-preview') || address.pathname.includes('/__auth')) return;
   if (request.mode === 'navigate' && [scope, shell].includes(address.origin + address.pathname)) {
     event.respondWith(navigation(address));
     return;
