@@ -17,6 +17,7 @@ def verify(source):
     assert len(exercises) == 92
     assert sum(row['main'] for row in exercises) == 784
     assert sum(row['mcq'] for row in exercises) == 250
+    printed_keys = {}
     if source:
         for book in (b for b in manifest['books'] if b['grade'] == 12):
             lang, vol = book['medium'], book['volume']
@@ -28,8 +29,22 @@ def verify(source):
                 page = pages[exercise[lang+'Pdf']-1]
                 heading = 'EXERCISE' if lang=='en' else 'பயிற்சி'
                 assert re.search(heading+r'\s*'+re.escape(exercise['exercise'])+r'(?!\d)',page), exercise
+            if vol==1:
+                key_page=291 if lang=='en' else 319
+                key_heading=r'(?:Exercise|பயிற்சி)\s*1\.8'
+                key_table=re.split(key_heading,pages[key_page-1],flags=re.I)[1]
+                values=[int(k) for k in re.findall(r'\(([1-4])\)',key_table)[:25]]
+                assert len(values)==25
+                printed_keys[lang]=values
             print(f'PASS {path.name}, {book["pdfPages"]} pages, SHA-256 and source exercise headings.')
     rows = content()
+    if printed_keys:
+        assert printed_keys['en']==printed_keys['ta']
+        mcqs=[q for q in rows if q['exercise']=='1.8']
+        for q,key in zip(mcqs,printed_keys['en'],strict=True):
+            if q['key']=='22':assert key==4 and q['correct']==[2,4]
+            else:assert q['correct']==[key],q['id']
+        print('PASS both 25-choice printed keys; 24 agree exactly, Q22 admits an additional proven choice.')
     grouped = Counter(q['exercise'] for q in rows)
     assert grouped == {e['exercise']:e['terminal'] for e in exercises if 'terminal' in e}
     assert len({q['id'] for q in rows})==91
