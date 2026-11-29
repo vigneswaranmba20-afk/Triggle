@@ -1,0 +1,69 @@
+"""Verify bilingual edition anchors, item IDs and wording fields. PDFs stay local."""
+import argparse
+from collections import Counter
+import hashlib
+import json
+from pathlib import Path
+import re
+import subprocess
+
+from build import HERE, REPO, content
+
+
+def verify(source):
+    inventory = json.loads((HERE/'edition2025/inventory.json').read_text())
+    manifest = json.loads((REPO/inventory['manifest']).read_text())
+    exercises = inventory['exercises']
+    assert len(exercises) == 92
+    assert sum(row['main'] for row in exercises) == 784
+    assert sum(row['mcq'] for row in exercises) == 250
+    printed_keys = {}
+    if source:
+        for book in (b for b in manifest['books'] if b['grade'] == 12):
+            lang, vol = book['medium'], book['volume']
+            path = source / f'{lang}{vol}.pdf'
+            assert hashlib.sha256(path.read_bytes()).hexdigest() == book['sha256'], path
+            pages = subprocess.check_output(['pdftotext','-layout',str(path),'-']).decode().split('\f')
+            assert len(pages)-1 == book['pdfPages']
+            for exercise in (e for e in exercises if e['volume']==vol):
+                page = pages[exercise[lang+'Pdf']-1]
+                heading = 'EXERCISE' if lang=='en' else 'பயிற்சி'
+                assert re.search(heading+r'\s*'+re.escape(exercise['exercise'])+r'(?!\d)',page), exercise
+            if vol==1:
+                key_page=291 if lang=='en' else 319
+                key_heading=r'(?:Exercise|பயிற்சி)\s*1\.8'
+                key_table=re.split(key_heading,pages[key_page-1],flags=re.I)[1]
+                values=[int(k) for k in re.findall(r'\(([1-4])\)',key_table)[:25]]
+                assert len(values)==25
+                printed_keys[lang]=values
+            print(f'PASS {path.name}, {book["pdfPages"]} pages, SHA-256 and source exercise headings.')
+    rows = content()
+    if printed_keys:
+        assert printed_keys['en']==printed_keys['ta']
+        mcqs=[q for q in rows if q['exercise']=='1.8']
+        for q,key in zip(mcqs,printed_keys['en'],strict=True):
+            if q['key']=='22':assert key==4 and q['correct']==[2,4]
+            else:assert q['correct']==[key],q['id']
+        print('PASS both 25-choice printed keys; 24 agree exactly, Q22 admits an additional proven choice.')
+    grouped = Counter(q['exercise'] for q in rows)
+    assert grouped == {e['exercise']:e['terminal'] for e in exercises if 'terminal' in e}
+    assert len({q['id'] for q in rows})==91
+    assert len({(q['exercise'],q['key'].split('-')[0]) for q in rows})==63
+    assert sum('-' in q['key'] for q in rows)==41
+    blocks = 0
+    for q in rows:
+        assert q['prompt'] and q['quick'] and q['deep'] and q['answer']
+        if q['exercise']=='1.8':assert len(q['options'])==4 and q['correct']
+        for b in q['prompt']+q['quick']+q['deep']+[q['answer']]+q.get('options',[]):
+            assert bool(b['en'].strip()) == bool(b['ta'].strip()), q['id']
+            assert b['math'] or b['en'].strip(), q['id']
+            if b['ta']:assert re.search('[\u0b80-\u0bff]',b['ta']) or b['ta']==b['en'],q['id']
+            assert re.findall('«([^»]+)»',b['en'])==re.findall('«([^»]+)»',b['ta']),q['id']
+            blocks += 1
+    print(f'PASS 92 exercises, 784 numbered questions, 250 MCQs in inventory. Chapter 1: 63 numbered, 91 terminal, 25 MCQs, {blocks} bilingual blocks including shared formulas.')
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('source',type=Path,nargs='?',help='Directory containing en1.pdf, ta1.pdf, en2.pdf and ta2.pdf')
+    verify(parser.parse_args().source)

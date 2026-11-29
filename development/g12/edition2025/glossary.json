@@ -1,0 +1,21 @@
+[
+ ["aᵢⱼ","Entry at row i and column j. Rows run across, columns run down.","i ஆம் நிரையிலும் j ஆம் நிரலிலும் உள்ள உறுப்பு. நிரை கிடைமட்டமாகவும் நிரல் செங்குத்தாகவும் அமையும்."],
+ ["Aᵀ","Transpose. Exchange the rows and columns.","நிரை நிரல் மாற்று அணி. நிரைகளையும் நிரல்களையும் இடமாற்றுக."],
+ ["|A|","Determinant of a square matrix. Zero means the matrix is singular.","சதுர அணியின் அணிக்கோவை. அது பூச்சியமானால் நேர்மாறு அணி இல்லை."],
+ ["Mᵢⱼ","Minor. Delete row i and column j and take the remaining determinant.","சிற்றணிக்கோவை. i ஆம் நிரை, j ஆம் நிரல் நீங்கிய பின் எஞ்சிய அணியின் அணிக்கோவை."],
+ ["Cᵢⱼ","Cofactor. Multiply the minor by (−1) raised to i+j. The book also uses Aᵢⱼ.","இணைக்காரணி. சிற்றணிக்கோவையை (−1) இன் i+j ஆம் அடுக்கால் பெருக்குக. நூலில் Aᵢⱼ என்ற குறியீடும் உண்டு."],
+ ["adj A","Adjoint. Transpose the matrix of cofactors.","சேர்ப்பு அணி. இணைக்காரணி அணியின் நிரை நிரல் மாற்று."],
+ ["A⁻¹","Inverse. Its product with A in either order is the identity.","நேர்மாறு அணி. A உடன் இரு வரிசைகளிலும் பெருக்கினால் அலகு அணி கிடைக்கும்."],
+ ["Iₙ","Identity of order n. Ones on the main diagonal, zeros elsewhere.","n ஆம் வரிசை அலகு அணி. முதன்மை மூலைவிட்டத்தில் 1, பிற இடங்களில் 0."],
+ ["Rᵢ ↔ Rⱼ","Exchange two rows.","இரண்டு நிரைகளை இடமாற்றுக."],
+ ["Rᵢ ← kRᵢ","Multiply an entire row by a nonzero scalar.","ஒரு நிரையின் அனைத்து உறுப்புகளையும் பூச்சியமற்ற எண்ணால் பெருக்குக."],
+ ["Rᵢ ← Rᵢ + kRⱼ","Add a multiple of a different row to row i.","வேறொரு நிரையின் மடங்கை i ஆம் நிரையுடன் கூட்டுக."],
+ ["~","Row equivalent. Reversible row operations connect the matrices.","நிரைச் சமானம். மீளச் செய்யக்கூடிய நிரைச் செயலிகளால் ஒரு அணியிலிருந்து மற்றொன்றைப் பெறலாம்."],
+ ["ρ(A)","Rank. Number of independent rows, equal to the number of pivots.","அணியின் தரம். சார்பற்ற நிரைகளின் எண்ணிக்கை. இது முதன்மை உறுப்புகளின் எண்ணிக்கைக்குச் சமம்."],
+ ["[A | B]","Augmented matrix. Append the constants B to the coefficient matrix A.","விரிவுபடுத்தப்பட்ட அணி. குணக அணி A உடன் மாறிலி நிரல் B ஐ இணைக்க."],
+ ["Δ","In Cramer's rule, the coefficient determinant. Replacing a column gives a numerator determinant.","கிராமரின் விதியில் குணக அணியின் அணிக்கோவை. ஒரு நிரலை மாறிலி நிரலால் மாற்றினால் தொகுதிக்குரிய அணிக்கோவை கிடைக்கும்."],
+ ["AX = B","A holds coefficients, X the unknowns, and B the right-hand sides.","A குணக அணி. X மாறிகளின் நிரல் அணி. B வலப்பக்க மாறிலிகளின் நிரல் அணி."],
+ ["AX = O","Homogeneous system. The zero vector always solves it.","சமப்படித்தான சமன்பாட்டுத் தொகுப்பு. பூச்சிய வெக்டர் எப்போதும் ஒரு தீர்வு."],
+ ["λ, μ","Parameters. For a fixed system treat these numbers as constants; change them to compare systems.","அளபுருக்கள். ஒரு தொகுப்பில் இவை மாறிலிகள். மதிப்புகளை மாற்றினால் வெவ்வேறு தொகுப்புகளை ஒப்பிடலாம்."],
+ ["t ∈ ℝ","The free variable t can be any real number.","கட்டற்ற மாறி t எந்த மெய்யெண்ணாகவும் இருக்கலாம்."]
+]
