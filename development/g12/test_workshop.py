@@ -22,9 +22,19 @@ def run(bundle,shots):
                 if lang=='ta':p.locator('#language').click()
                 for i in range(9):
                     p.locator(f'[data-scene="{i}"]').click()
-                    for select in p.locator('[data-controls] select').all():
-                        if select.is_visible() and select.locator('option').count()>1:
-                            select.select_option(index=1)
+                    assert p.locator('.matrix-concepts select').count()==0,f'Native select found in workshop scene {i}'
+                    dock_pos=p.locator('[data-adaptive-dock]').evaluate('el=>getComputedStyle(el).position')
+                    assert dock_pos=='static',f'Navigation dock must not float over content (got {dock_pos})'
+                    overlap=p.evaluate('''()=>{
+                        const s=document.querySelector('.mc-stage').getBoundingClientRect();
+                        const d=document.querySelector('[data-adaptive-dock]').getBoundingClientRect();
+                        return d.top < s.bottom - 1;
+                    }''')
+                    assert not overlap,f'Navigation dock overlaps stage in scene {i}'
+                    for group in p.locator('[data-controls] [data-control]').all():
+                        chips=group.locator('.mc-chip')
+                        if group.is_visible() and chips.count()>1:
+                            chips.nth(1).click()
                     for button in p.locator('[data-controls] [data-action]').all():
                         if button.is_enabled():button.click()
                     p.locator('[data-check-toggle]').click()
@@ -37,7 +47,7 @@ def run(bundle,shots):
                     assert dialog.is_visible()
                     if lang=='ta':
                         assert re.search('[\u0b80-\u0bff]',dialog.locator('p').first.inner_text())
-                        for selector in ['[data-controls]','[data-result]','[data-takeaway]','[data-visual]']:
+                        for selector in ['[data-pedagogy]','[data-controls]','[data-result]','[data-takeaway]','[data-visual]']:
                             prose=p.locator(selector).inner_text()
                             words=set(re.findall(r'\b[a-zA-Z]{4,}\b',prose))
                             assert not words-{'MATH'},(i,selector,prose)  # MATH is a cipher payload.
@@ -47,7 +57,7 @@ def run(bundle,shots):
                         p.screenshot(path=shots/f'{lang}-390-cofactor-workshop.png')
                     check(p);p.locator('[data-index-toggle]').click()
                 assert not errors,errors
-                print('PASS nine workshop scenes, controls, prediction feedback, proof dialogs and focus/width in',lang,flush=True)
+                print('PASS nine workshop scenes, inline controls (0 dropdowns), static nav, prediction feedback, proof dialogs and focus/width in',lang,flush=True)
                 ctx.close()
             browser.close()
     finally:server.shutdown();server.server_close()

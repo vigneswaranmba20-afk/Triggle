@@ -267,7 +267,10 @@ jobs:
           bases = ["https://triggle-direct.pages.dev", "https://samacheermaths.in"]
 
           def req(url, method="GET", headers=None, data=None, opener=None):
-              r = urllib.request.Request(url, data=data, method=method, headers=headers or {})
+              hdrs = {"User-Agent": "SamacheerMaths-Release-Verifier/1.0"}
+              if headers:
+                  hdrs.update(headers)
+              r = urllib.request.Request(url, data=data, method=method, headers=hdrs)
               try:
                   resp = (opener.open(r, timeout=20) if opener else urllib.request.urlopen(r, timeout=20))
                   return resp.status, dict(resp.headers.items()), resp.read()
