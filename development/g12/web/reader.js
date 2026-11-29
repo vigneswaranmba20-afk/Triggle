@@ -3,7 +3,9 @@ const root=document.querySelector('#main');
 const language=document.querySelector('#language');
 const read=(k,d)=>{try{return localStorage.getItem(k)||d;}catch{return d;}};
 const save=(k,v)=>{try{localStorage.setItem(k,v);}catch{/* Private browsing. */}};
-let lang=read('g12-preview-language','en')==='ta'?'ta':'en';
+const requestedLanguage=new URLSearchParams(location.search).get('lang');
+let lang=(requestedLanguage==='en'||requestedLanguage==='ta'?requestedLanguage:read('g12-preview-language','en'))==='ta'?'ta':'en';
+if(requestedLanguage==='en'||requestedLanguage==='ta'){save('g12-preview-language',lang);const url=new URL(location.href);url.searchParams.delete('lang');history.replaceState(null,'',url.href);}
 let questions=[],glossary=[];
 const T=(en,ta)=>lang==='ta'?ta:en;
 function el(tag,text='',cls=''){
@@ -102,7 +104,7 @@ function labs(index){
 }
 function render(keepOpen=false){
   const id=special();root.dataset.route=id;root.replaceChildren();document.documentElement.lang=lang;document.body.lang=lang;
-  document.querySelector('.skip').textContent=T('Skip to lesson','பாடத்திற்குச் செல்க');language.textContent=T('தமிழ்','English');language.lang=T('ta','en');
+  document.querySelector('.skip').textContent=T('Skip to lesson','பாடத்திற்குச் செல்க');const previewNote=document.getElementById('preview-note');if(previewNote)previewNote.textContent=T('Development preview · Independent editorial review pending.','முன்னோட்டம் · தனித்த ஆசிரியர் மதிப்பாய்வு நிலுவையில் உள்ளது.');language.textContent=T('தமிழ்','English');language.lang=T('ta','en');
   language.setAttribute('aria-label',T('தமிழுக்கு மாற்று','Switch to English'));
   if(id.startsWith('ex-')&&questions.some(q=>q.exercise===id.slice(3)))exercise(id.slice(3));
   else if(id==='labs')labs(null);
