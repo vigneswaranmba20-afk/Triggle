@@ -1,0 +1,59 @@
+"""Prove the staged homepage opens the isolated Chapter 1 reader in both languages."""
+import functools
+from http.server import ThreadingHTTPServer
+import json
+from pathlib import Path
+import sys
+import threading
+from playwright.sync_api import sync_playwright, expect
+from test_browser import Silent
+
+root=Path(sys.argv[1]).resolve()
+preview=root/'site/g12-preview'
+rows=json.loads((preview/'questions.json').read_text())
+assert len(rows)==91 and len({q['id'] for q in rows})==91
+assert len([q for q in rows if q['exercise']=='1.1'])==19
+assert 'noindex,nofollow' in (preview/'index.html').read_text()
+assert 'g12-preview' not in (root/'site/sitemap.xml').read_text()
+server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Silent,directory=str(root)))
+threading.Thread(target=server.serve_forever,daemon=True).start()
+base=f'http://127.0.0.1:{server.server_port}/site/index.html'
+try:
+    with sync_playwright() as p:
+        browser=p.chromium.launch(args=['--no-sandbox'])
+        for lang in ('en','ta'):
+            context=browser.new_context(viewport={'width':360,'height':800},is_mobile=True,has_touch=True)
+            page=context.new_page()
+            page.goto(base+('?lang=ta' if lang=='ta' else ''))
+            entry=page.locator('.g12-preview-entry')
+            entry.wait_for(state='visible')
+            assert page.locator('.discover-grade-grid [data-grade]').count()==2
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
+            entry.click()
+            page.locator('a[href="#ex-1.1"]').wait_for()
+            assert page.locator('.matrix-mark').is_visible()
+            assert page.locator('a[href="#workshop"]').is_visible()
+            assert page.locator('html').evaluate("e=>getComputedStyle(e).getPropertyValue('--surface-page').trim()")=='#F7F6F2'
+            assert page.locator('#site-home').is_visible()
+            page.screenshot(path='/tmp/g12-screenshots/chapter1-'+lang+'-360.png',full_page=True)
+            assert page.locator('html').get_attribute('lang')==lang
+            page.locator('a[href="#ex-1.1"]').click()
+            expect(page.locator('main[data-route="ex-1.1"] nav a')).to_have_count(19)
+            assert page.locator('.exercise-grid').evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")>=2
+            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+            page.screenshot(path='/tmp/g12-screenshots/exercise1-1-'+lang+'-360.png',full_page=True)
+            page.locator('main[data-route="ex-1.1"] nav a').first.click()
+            page.locator('.answer').wait_for()
+            assert page.locator('.katex-error').count()==0
+            assert page.locator('#preview-note').is_visible()
+            assert page.locator('.nav-top').is_visible()
+            assert page.locator('.question-position').inner_text()=='1 / 19'
+            assert page.locator('.prompt').is_visible()
+            assert page.locator('.quick').is_visible()
+            page.screenshot(path='/tmp/g12-screenshots/exercise1-1-q1-'+lang+'-360.png',full_page=True)
+            context.close()
+        browser.close()
+finally:
+    server.shutdown()
+    server.server_close()
+print('PASS: Class 9/10 tiles preserved; Class 12 bilingual entry opens exercise 1.1 and verified solution.')

@@ -69,6 +69,9 @@ https://*.triggle-direct.pages.dev/*
 
 /site/site/*
   X-Robots-Tag: noindex, nofollow
+
+/site/g12-preview/*
+  X-Robots-Tag: noindex, nofollow
 """
 
 def adapt(root):

@@ -1,0 +1,94 @@
+"""Exercise the built local preview in Chromium. Set CHROMIUM_PATH if needed."""
+import argparse
+import functools
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+import json
+import os
+from pathlib import Path
+import threading
+from playwright.sync_api import sync_playwright
+
+class Silent(SimpleHTTPRequestHandler):
+    def log_message(self,*args):
+        pass
+
+def check(page):
+    assert page.locator('.katex-error').count()==0
+    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
+    for node in page.locator('main .formula:visible').all():
+        assert node.evaluate('e=>e.scrollWidth<=e.clientWidth+1 || (e.scrollWidth>e.clientWidth && getComputedStyle(e).overflowX==="auto")')
+
+def run(build,shots):
+    server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Silent,directory=str(build)))
+    threading.Thread(target=server.serve_forever,daemon=True).start()
+    url=f'http://127.0.0.1:{server.server_port}/'
+    shots.mkdir(parents=True,exist_ok=True)
+    rows=json.loads((build/'questions.json').read_text())
+    try:
+        with sync_playwright() as pw:
+            browser=pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or None,args=['--no-sandbox'])
+            ctx=browser.new_context(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,reduced_motion='reduce')
+            p=ctx.new_page();errors=[];external=[]
+            p.on('pageerror',lambda e:errors.append(str(e)))
+            p.on('request',lambda r:external.append(r.url) if not r.url.startswith(url) else None)
+            p.goto(url);p.locator('a[href="#ex-1.6"]').tap()
+            p.locator('a[href="#g12-ch1-ex1.6-q2-ii"]').tap()
+            p.locator('summary').tap();assert p.locator('#deep').get_attribute('open') is not None
+            p.locator('#language').tap();assert p.locator('#deep').get_attribute('open') is not None
+            assert p.locator('html').get_attribute('lang')=='ta'
+            p.locator('#language').tap()
+            # Render every record and its full workings. Collect errors inside the page to
+            # capture orphaned math blocks and restore direct-link navigation on failure.
+            for lang in ['en','ta']:
+                if p.locator('html').get_attribute('lang')!=lang:p.locator('#language').tap()
+                for r in rows:
+                    p.evaluate('(id)=>location.hash=id',r['id'])
+                    p.wait_for_function("document.querySelector('h1')?.textContent.endsWith("+json.dumps(r['key'].replace('-', '(')+(')' if '-' in r['key'] else ''))+") && !!document.querySelector('#deep')")
+                    p.wait_for_function('(id)=>document.querySelector("main").dataset.route===id',arg=r['id'])
+                    p.locator('details').evaluate('d=>d.open=true')
+                    assert p.locator('.answer').inner_text().strip()
+                    assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),r['id']
+                print('PASS 91 question/deep/answer routes',lang,flush=True)
+                for i in range(10):
+                    p.evaluate('(i)=>location.hash="lab-"+i',i); sel=p.locator('#lab-case');sel.wait_for()
+                    for k in range(sel.locator('option').count()):
+                        sel.select_option(index=k);assert p.locator('.lab-output .katex').count()>=2
+                    check(p)
+                print('PASS all choices in ten labs',lang,flush=True)
+            for w,h in [(320,740),(360,800),(390,844),(412,915),(768,1024),(1280,900),(844,390)]:
+                p.set_viewport_size({'width':w,'height':h})
+                for lang in ['en','ta']:
+                    if p.locator('html').get_attribute('lang')!=lang:p.locator('#language').tap()
+                    for id in ['g12-ch1-ex1.2-q3-iii','g12-ch1-ex1.6-q3-iii','g12-ch1-ex1.8-q22','lab-8']:
+                        p.goto(url+'#'+id);p.wait_for_function('(id)=>document.querySelector("main").dataset.route===id',arg=id);p.locator('#main h1').wait_for();check(p)
+                        if id.startswith('g12'):
+                            p.locator('details').evaluate('d=>d.open=true');check(p)
+                        if (w,lang,id) in [(390,'en','g12-ch1-ex1.6-q3-iii'),(390,'ta','lab-8'),(1280,'en','g12-ch1-ex1.8-q22'),(390,'ta','g12-ch1-ex1.6-q3-iii')]:
+                            if lang=='ta' and id.startswith('g12'):
+                                p.locator('#deep').evaluate('d=>d.scrollIntoView({block:"start"})')
+                            else:p.evaluate('window.scrollTo(0,0)')
+                            p.screenshot(path=shots/f'{lang}-{w}-{id}.png')
+                print('PASS viewport',w,h,flush=True)
+            p.goto(url+'#g12-ch1-ex1.8-q22');p.locator('.options button').first.wait_for()
+            for idx in [0,1,3,3]:
+                p.locator('.options button').nth(idx).tap()
+                assert p.locator('.options button').nth(idx).get_attribute('class')==('bad' if idx==0 else 'good')
+            assert p.locator('.burst').evaluate("e=>getComputedStyle(e,'::after').animationName==='none'")
+            p.set_viewport_size({'width':390,'height':844});p.goto(url+'#g12-ch1-ex1.6-q2-ii');p.locator('details').evaluate('d=>d.open=false');p.locator('summary').focus();p.keyboard.press('Enter');assert p.locator('details').get_attribute('open') is not None
+            p.locator('.nav a').last.click();p.go_back();assert p.url.endswith('q2-ii')
+            p.add_style_tag(content='html{font-size:200%}');check(p)
+            cdp=ctx.new_cdp_session(p);cdp.send('Emulation.setPageScaleFactor',{'pageScaleFactor':2})
+            assert p.evaluate('visualViewport.scale')==2
+            print('PASS answer feedback, keyboard, Back, reduced motion, 200% text and visual zoom',flush=True)
+            p.evaluate('navigator.serviceWorker.ready');p.wait_for_function('!!navigator.serviceWorker.controller')
+            await_input='''async()=>{const c=await caches.open((await caches.keys()).find(x=>x.startsWith("samacheer-g12-preview")));return !!(await c.match("./questions.json"))}'''
+            p.wait_for_function(await_input)
+            ctx.set_offline(True);p.reload();p.locator('.answer').wait_for();p.goto(url+'#lab-2');p.locator('#lab-case').select_option(index=1)
+            assert p.locator('.lab-output .katex').count()>0
+            ctx.set_offline(False);assert not errors,errors;assert not external,external
+            print('PASS offline reload, cached math lab, no external requests or runtime errors',flush=True)
+            ctx.close();browser.close()
+    finally:server.shutdown();server.server_close()
+if __name__=='__main__':
+    parser=argparse.ArgumentParser();parser.add_argument('build',type=Path);parser.add_argument('screenshots',type=Path)
+    a=parser.parse_args();run(a.build.resolve(),a.screenshots)

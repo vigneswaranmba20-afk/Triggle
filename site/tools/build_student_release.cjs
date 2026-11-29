@@ -7,6 +7,8 @@ const crypto = require('node:crypto');
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
+const os = require('node:os');
+const {execFileSync} = require('node:child_process');
 const prepareRecords = require('../assets/student-records.js');
 const source = path.resolve(__dirname, '..');
 const mathFile = 'data/g9-clear-math.js';
@@ -200,6 +202,7 @@ function bootSource(index) {
       offlineTimer=setTimeout(saveOffline,500);
     },
     home,
+    grade12Preview:!!index.grade12Preview,
     conceptCounts:index.conceptCounts,
     searchReady:g=>searched.has(g),
     loadSearch(g,items){
@@ -252,12 +255,12 @@ function bootSource(index) {
 }
 
 const escape = value => String(value).replace(/[&<>"]/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[char]);
-function staticHome(html,curriculum,discovery) {
+function staticHome(html,curriculum,discovery,grade12Preview) {
   const window = {};
   vm.runInNewContext(discovery,{window});
   const templates = ['en','ta'].map(lang=>{
     const root = {querySelector:()=>null,querySelectorAll:()=>[]};
-    window.TriggleDiscovery.mount(root,{mode:'home',lang,curriculum});
+    window.TriggleDiscovery.mount(root,{mode:'home',lang,curriculum,grade12Preview});
     const content = root.innerHTML.replace('class="discover-home-minimal"','class="discover-home-minimal" data-static-home');
     return '<template id="startup-'+lang+'">'+content+'</template>';
   }).join('');
@@ -310,6 +313,19 @@ function writeSitemap(out,curriculum) {
 
 function buildStudentRelease(out) {
   assert(out !== source, 'Build into a staged copy of site, separate from authoring source');
+  const grade12Preview = process.env.TRIGGLE_G12_PREVIEW === '1';
+  if (grade12Preview) {
+    const temporary = fs.mkdtempSync(path.join(os.tmpdir(), 'samacheer-g12-'));
+    try {
+      const built = path.join(temporary, 'reader');
+      execFileSync('python3', [path.resolve(source, '../development/g12/build.py'), built], {stdio:'inherit'});
+      const dest = path.join(out,'g12-preview');
+      assert(!fs.existsSync(dest),'Use a fresh staging copy for Grade 12 preview');
+      fs.cpSync(built,dest,{recursive:true});
+      fs.rmSync(path.join(dest,'.g12-preview'),{force:true});
+      assert(fs.existsSync(path.join(dest,'questions.json')),'Missing Grade 12 data');
+    } finally { fs.rmSync(temporary,{recursive:true,force:true}); }
+  }
   const html = read('index.html');
   const files = [...html.matchAll(classicTag)].map(match => match[1]);
   assert(files.includes(mathFile) && files.includes(appFile) && files.includes('assets/visual-lessons.js'), 'Incomplete student script roster');
@@ -409,12 +425,12 @@ function buildStudentRelease(out) {
   const pwa = writeAsset('pwa','js',js.get(pwaFile));
   const search = Object.fromEntries(grades.map(grade=>[grade,writeAsset('search-g'+grade,'json',json(
     Object.fromEntries(classes[grade].items.map(item=>[item.id,item.q]))))]));
-  const index = {ids,first,chapters:chapterKeys,conceptCounts:counts(window),packs,search};
+  const index = {ids,first,chapters:chapterKeys,conceptCounts:counts(window),packs,search,grade12Preview};
   const boot = bootSource(index);
   new vm.Script(boot,{filename:'student bootstrap'});
   let stylesInserted = false;
   let scriptsInserted = false;
-  const staged = staticHome(html, curriculum, js.get('assets/discovery.js'))
+  const staged = staticHome(html, curriculum, js.get('assets/discovery.js'), grade12Preview)
     .replace('</head>','<meta name="robots" content="noindex,follow" data-github-pages-mirror>\n<link rel="sitemap" type="application/xml" href="./sitemap.xml">\n<script>\n'+boot+'\n</script>\n</head>')
     .replace(cssTag,()=>{if(stylesInserted)return '';stylesInserted=true;return '<link rel="stylesheet" href="'+style+'">';})
     .replace(classicTag,(_tag,file)=>{

@@ -1,0 +1,32 @@
+"""Shared preview representation; each medium uses the same authored formulas."""
+from fractions import Fraction
+import re
+
+
+def pair(en, ta):
+    return {"en": en, "ta": ta}
+
+
+def block(en="", ta="", *math):
+    return {"en": en, "ta": ta, "math": list(math)}
+
+
+def number(x):
+    x = Fraction(x)
+    if x.denominator == 1:
+        return str(x.numerator)
+    sign = "-" if x < 0 else ""
+    return sign + r"\frac{%d}{%d}" % (abs(x.numerator), x.denominator)
+
+
+def matrix(rows, augmented=False):
+    body = r"\\".join("&".join(str(n) if isinstance(n,str) else number(n) for n in row) for row in rows)
+    if augmented:
+        return r"\left[\begin{array}{" + "r"*(len(rows[0])-1) + "|r}" + body + r"\end{array}\right]"
+    return r"\begin{bmatrix}" + body + r"\end{bmatrix}"
+
+
+def item(ex, key, en_page, ta_page, prompt, quick, deep, answer, **extra):
+    return dict(id=f"g12-ch1-ex1.{ex}-q{key}", exercise=f"1.{ex}", key=key,
+                pages=pair(en_page,ta_page), prompt=prompt, quick=quick, deep=deep,
+                answer=answer, **extra)

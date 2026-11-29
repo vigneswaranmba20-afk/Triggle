@@ -77,7 +77,7 @@ jobs:
         run: |
           mkdir -p _pages/site _pages/dashboard
           cp -a site/. _pages/site/
-          node site/tools/build_student_release.cjs _pages/site
+          TRIGGLE_G12_PREVIEW=1 node site/tools/build_student_release.cjs _pages/site
           cp index.html teacher-review.html robots.txt _pages/
           cp _pages/site/sitemap.xml _pages/sitemap.xml
           python3 - <<'PY'
@@ -91,6 +91,9 @@ jobs:
           cp dashboard/index.html _pages/dashboard/
           test -s _pages/site/dashboard/index.html
           test -s _pages/site/teacher-review.html
+          test -s _pages/site/g12-preview/index.html
+          test -s _pages/site/g12-preview/questions.json
+          test -s _pages/site/g12-preview/sw.js
           test -s _pages/robots.txt
           test -s _pages/sitemap.xml
 
@@ -156,6 +159,12 @@ jobs:
             data/textbook-exercises/g10-ch7-ex7-5.js
             data/textbook-exercises/g10-ch7-unit7.js
             assets/app.js
+            g12-preview/index.html
+            g12-preview/reader.css
+            g12-preview/reader.js
+            g12-preview/questions.json
+            g12-preview/sw.js
+            g12-preview/manifest.webmanifest
           )
           for asset in _pages/site/assets/student-*.*.*; do
             files+=("${asset#_pages/site/}")

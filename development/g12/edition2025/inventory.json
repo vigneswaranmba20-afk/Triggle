@@ -1,0 +1,751 @@
+{
+  "edition": 2025,
+  "manifest": "docs/reference-library/2025-user-textbook-manifest.json",
+  "units": "One numbered main question per printed number. Each last exercise in a chapter is multiple choice. PDF page numbers are one-based. Volume 1 has eight preliminary pages and volume 2 has four. Chapter 1 ID counts use terminal printed labels. Whole-grade terminal counts beyond Chapter 1 are not certified.",
+  "exercises": [
+    {
+      "exercise": "1.1",
+      "volume": 1,
+      "main": 15,
+      "mcq": 0,
+      "enPdf": 23,
+      "taPdf": 24,
+      "terminal": 19
+    },
+    {
+      "exercise": "1.2",
+      "volume": 1,
+      "main": 3,
+      "mcq": 0,
+      "enPdf": 35,
+      "taPdf": 37,
+      "terminal": 11
+    },
+    {
+      "exercise": "1.3",
+      "volume": 1,
+      "main": 5,
+      "mcq": 0,
+      "enPdf": 41,
+      "taPdf": 44,
+      "terminal": 8
+    },
+    {
+      "exercise": "1.4",
+      "volume": 1,
+      "main": 5,
+      "mcq": 0,
+      "enPdf": 43,
+      "taPdf": 47,
+      "terminal": 8
+    },
+    {
+      "exercise": "1.5",
+      "volume": 1,
+      "main": 4,
+      "mcq": 0,
+      "enPdf": 45,
+      "taPdf": 49,
+      "terminal": 5
+    },
+    {
+      "exercise": "1.6",
+      "volume": 1,
+      "main": 3,
+      "mcq": 0,
+      "enPdf": 50,
+      "taPdf": 55,
+      "terminal": 10
+    },
+    {
+      "exercise": "1.7",
+      "volume": 1,
+      "main": 3,
+      "mcq": 0,
+      "enPdf": 55,
+      "taPdf": 61,
+      "terminal": 5
+    },
+    {
+      "exercise": "1.8",
+      "volume": 1,
+      "main": 25,
+      "mcq": 25,
+      "enPdf": 56,
+      "taPdf": 61,
+      "terminal": 25
+    },
+    {
+      "exercise": "2.1",
+      "volume": 1,
+      "main": 6,
+      "mcq": 0,
+      "enPdf": 62,
+      "taPdf": 68
+    },
+    {
+      "exercise": "2.2",
+      "volume": 1,
+      "main": 3,
+      "mcq": 0,
+      "enPdf": 66,
+      "taPdf": 72
+    },
+    {
+      "exercise": "2.3",
+      "volume": 1,
+      "main": 3,
+      "mcq": 0,
+      "enPdf": 68,
+      "taPdf": 74
+    },
+    {
+      "exercise": "2.4",
+      "volume": 1,
+      "main": 7,
+      "mcq": 0,
+      "enPdf": 73,
+      "taPdf": 79
+    },
+    {
+      "exercise": "2.5",
+      "volume": 1,
+      "main": 10,
+      "mcq": 0,
+      "enPdf": 80,
+      "taPdf": 86
+    },
+    {
+      "exercise": "2.6",
+      "volume": 1,
+      "main": 5,
+      "mcq": 0,
+      "enPdf": 83,
+      "taPdf": 89
+    },
+    {
+      "exercise": "2.7",
+      "volume": 1,
+      "main": 6,
+      "mcq": 0,
+      "enPdf": 91,
+      "taPdf": 97
+    },
+    {
+      "exercise": "2.8",
+      "volume": 1,
+      "main": 9,
+      "mcq": 0,
+      "enPdf": 100,
+      "taPdf": 106
+    },
+    {
+      "exercise": "2.9",
+      "volume": 1,
+      "main": 25,
+      "mcq": 25,
+      "enPdf": 101,
+      "taPdf": 107
+    },
+    {
+      "exercise": "3.1",
+      "volume": 1,
+      "main": 10,
+      "mcq": 0,
+      "enPdf": 114,
+      "taPdf": 122
+    },
+    {
+      "exercise": "3.2",
+      "volume": 1,
+      "main": 5,
+      "mcq": 0,
+      "enPdf": 120,
+      "taPdf": 130
+    },
+    {
+      "exercise": "3.3",
+      "volume": 1,
+      "main": 7,
+      "mcq": 0,
+      "enPdf": 125,
+      "taPdf": 135
+    },
+    {
+      "exercise": "3.4",
+      "volume": 1,
+      "main": 2,
+      "mcq": 0,
+      "enPdf": 126,
+      "taPdf": 137
+    },
+    {
+      "exercise": "3.5",
+      "volume": 1,
+      "main": 7,
+      "mcq": 0,
+      "enPdf": 132,
+      "taPdf": 143
+    },
+    {
+      "exercise": "3.6",
+      "volume": 1,
+      "main": 5,
+      "mcq": 0,
+      "enPdf": 135,
+      "taPdf": 147
+    },
+    {
+      "exercise": "3.7",
+      "volume": 1,
+      "main": 10,
+      "mcq": 10,
+      "enPdf": 135,
+      "taPdf": 147
+    },
+    {
+      "exercise": "4.1",
+      "volume": 1,
+      "main": 7,
+      "mcq": 0,
+      "enPdf": 145,
+      "taPdf": 159
+    },
+    {
+      "exercise": "4.2",
+      "volume": 1,
+      "main": 8,
+      "mcq": 0,
+      "enPdf": 150,
+      "taPdf": 165
+    },
+    {
+      "exercise": "4.3",
+      "volume": 1,
+      "main": 4,
+      "mcq": 0,
+      "enPdf": 155,
+      "taPdf": 170
+    },
+    {
+      "exercise": "4.4",
+      "volume": 1,
+      "main": 2,
+      "mcq": 0,
+      "enPdf": 162,
+      "taPdf": 178
+    },
+    {
+      "exercise": "4.5",
+      "volume": 1,
+      "main": 10,
+      "mcq": 0,
+      "enPdf": 174,
+      "taPdf": 191
+    },
+    {
+      "exercise": "4.6",
+      "volume": 1,
+      "main": 20,
+      "mcq": 20,
+      "enPdf": 174,
+      "taPdf": 192
+    },
+    {
+      "exercise": "5.1",
+      "volume": 1,
+      "main": 12,
+      "mcq": 0,
+      "enPdf": 190,
+      "taPdf": 207
+    },
+    {
+      "exercise": "5.2",
+      "volume": 1,
+      "main": 8,
+      "mcq": 0,
+      "enPdf": 204,
+      "taPdf": 222
+    },
+    {
+      "exercise": "5.3",
+      "volume": 1,
+      "main": 6,
+      "mcq": 0,
+      "enPdf": 207,
+      "taPdf": 225
+    },
+    {
+      "exercise": "5.4",
+      "volume": 1,
+      "main": 8,
+      "mcq": 0,
+      "enPdf": 214,
+      "taPdf": 233
+    },
+    {
+      "exercise": "5.5",
+      "volume": 1,
+      "main": 10,
+      "mcq": 0,
+      "enPdf": 222,
+      "taPdf": 241
+    },
+    {
+      "exercise": "5.6",
+      "volume": 1,
+      "main": 25,
+      "mcq": 25,
+      "enPdf": 223,
+      "taPdf": 242
+    },
+    {
+      "exercise": "6.1",
+      "volume": 1,
+      "main": 14,
+      "mcq": 0,
+      "enPdf": 239,
+      "taPdf": 259
+    },
+    {
+      "exercise": "6.2",
+      "volume": 1,
+      "main": 10,
+      "mcq": 0,
+      "enPdf": 245,
+      "taPdf": 266
+    },
+    {
+      "exercise": "6.3",
+      "volume": 1,
+      "main": 8,
+      "mcq": 0,
+      "enPdf": 250,
+      "taPdf": 271
+    },
+    {
+      "exercise": "6.4",
+      "volume": 1,
+      "main": 9,
+      "mcq": 0,
+      "enPdf": 257,
+      "taPdf": 280
+    },
+    {
+      "exercise": "6.5",
+      "volume": 1,
+      "main": 7,
+      "mcq": 0,
+      "enPdf": 263,
+      "taPdf": 286
+    },
+    {
+      "exercise": "6.6",
+      "volume": 1,
+      "main": 6,
+      "mcq": 0,
+      "enPdf": 267,
+      "taPdf": 292
+    },
+    {
+      "exercise": "6.7",
+      "volume": 1,
+      "main": 7,
+      "mcq": 0,
+      "enPdf": 271,
+      "taPdf": 296
+    },
+    {
+      "exercise": "6.8",
+      "volume": 1,
+      "main": 4,
+      "mcq": 0,
+      "enPdf": 274,
+      "taPdf": 299
+    },
+    {
+      "exercise": "6.9",
+      "volume": 1,
+      "main": 8,
+      "mcq": 0,
+      "enPdf": 284,
+      "taPdf": 311
+    },
+    {
+      "exercise": "6.10",
+      "volume": 1,
+      "main": 25,
+      "mcq": 25,
+      "enPdf": 284,
+      "taPdf": 311
+    },
+    {
+      "exercise": "7.1",
+      "volume": 2,
+      "main": 10,
+      "mcq": 0,
+      "enPdf": 12,
+      "taPdf": 12
+    },
+    {
+      "exercise": "7.2",
+      "volume": 2,
+      "main": 10,
+      "mcq": 0,
+      "enPdf": 18,
+      "taPdf": 19
+    },
+    {
+      "exercise": "7.3",
+      "volume": 2,
+      "main": 10,
+      "mcq": 0,
+      "enPdf": 25,
+      "taPdf": 26
+    },
+    {
+      "exercise": "7.4",
+      "volume": 2,
+      "main": 4,
+      "mcq": 0,
+      "enPdf": 29,
+      "taPdf": 30
+    },
+    {
+      "exercise": "7.5",
+      "volume": 2,
+      "main": 12,
+      "mcq": 0,
+      "enPdf": 35,
+      "taPdf": 36
+    },
+    {
+      "exercise": "7.6",
+      "volume": 2,
+      "main": 2,
+      "mcq": 0,
+      "enPdf": 44,
+      "taPdf": 45
+    },
+    {
+      "exercise": "7.7",
+      "volume": 2,
+      "main": 3,
+      "mcq": 0,
+      "enPdf": 48,
+      "taPdf": 50
+    },
+    {
+      "exercise": "7.8",
+      "volume": 2,
+      "main": 12,
+      "mcq": 0,
+      "enPdf": 51,
+      "taPdf": 53
+    },
+    {
+      "exercise": "7.9",
+      "volume": 2,
+      "main": 2,
+      "mcq": 0,
+      "enPdf": 57,
+      "taPdf": 60
+    },
+    {
+      "exercise": "7.10",
+      "volume": 2,
+      "main": 20,
+      "mcq": 20,
+      "enPdf": 58,
+      "taPdf": 61
+    },
+    {
+      "exercise": "8.1",
+      "volume": 2,
+      "main": 7,
+      "mcq": 0,
+      "enPdf": 68,
+      "taPdf": 71
+    },
+    {
+      "exercise": "8.2",
+      "volume": 2,
+      "main": 11,
+      "mcq": 0,
+      "enPdf": 71,
+      "taPdf": 74
+    },
+    {
+      "exercise": "8.3",
+      "volume": 2,
+      "main": 7,
+      "mcq": 0,
+      "enPdf": 77,
+      "taPdf": 81
+    },
+    {
+      "exercise": "8.4",
+      "volume": 2,
+      "main": 10,
+      "mcq": 0,
+      "enPdf": 83,
+      "taPdf": 87
+    },
+    {
+      "exercise": "8.5",
+      "volume": 2,
+      "main": 4,
+      "mcq": 0,
+      "enPdf": 85,
+      "taPdf": 89
+    },
+    {
+      "exercise": "8.6",
+      "volume": 2,
+      "main": 9,
+      "mcq": 0,
+      "enPdf": 88,
+      "taPdf": 92
+    },
+    {
+      "exercise": "8.7",
+      "volume": 2,
+      "main": 6,
+      "mcq": 0,
+      "enPdf": 90,
+      "taPdf": 94
+    },
+    {
+      "exercise": "8.8",
+      "volume": 2,
+      "main": 15,
+      "mcq": 15,
+      "enPdf": 91,
+      "taPdf": 95
+    },
+    {
+      "exercise": "9.1",
+      "volume": 2,
+      "main": 3,
+      "mcq": 0,
+      "enPdf": 100,
+      "taPdf": 104
+    },
+    {
+      "exercise": "9.2",
+      "volume": 2,
+      "main": 1,
+      "mcq": 0,
+      "enPdf": 102,
+      "taPdf": 106
+    },
+    {
+      "exercise": "9.3",
+      "volume": 2,
+      "main": 2,
+      "mcq": 0,
+      "enPdf": 116,
+      "taPdf": 121
+    },
+    {
+      "exercise": "9.4",
+      "volume": 2,
+      "main": 4,
+      "mcq": 0,
+      "enPdf": 119,
+      "taPdf": 124
+    },
+    {
+      "exercise": "9.5",
+      "volume": 2,
+      "main": 1,
+      "mcq": 0,
+      "enPdf": 121,
+      "taPdf": 126
+    },
+    {
+      "exercise": "9.6",
+      "volume": 2,
+      "main": 1,
+      "mcq": 0,
+      "enPdf": 124,
+      "taPdf": 129
+    },
+    {
+      "exercise": "9.7",
+      "volume": 2,
+      "main": 2,
+      "mcq": 0,
+      "enPdf": 126,
+      "taPdf": 131
+    },
+    {
+      "exercise": "9.8",
+      "volume": 2,
+      "main": 10,
+      "mcq": 0,
+      "enPdf": 138,
+      "taPdf": 144
+    },
+    {
+      "exercise": "9.9",
+      "volume": 2,
+      "main": 6,
+      "mcq": 0,
+      "enPdf": 143,
+      "taPdf": 150
+    },
+    {
+      "exercise": "9.10",
+      "volume": 2,
+      "main": 20,
+      "mcq": 20,
+      "enPdf": 143,
+      "taPdf": 150
+    },
+    {
+      "exercise": "10.1",
+      "volume": 2,
+      "main": 1,
+      "mcq": 0,
+      "enPdf": 152,
+      "taPdf": 160
+    },
+    {
+      "exercise": "10.2",
+      "volume": 2,
+      "main": 2,
+      "mcq": 0,
+      "enPdf": 155,
+      "taPdf": 163
+    },
+    {
+      "exercise": "10.3",
+      "volume": 2,
+      "main": 8,
+      "mcq": 0,
+      "enPdf": 158,
+      "taPdf": 166
+    },
+    {
+      "exercise": "10.4",
+      "volume": 2,
+      "main": 8,
+      "mcq": 0,
+      "enPdf": 161,
+      "taPdf": 170
+    },
+    {
+      "exercise": "10.5",
+      "volume": 2,
+      "main": 4,
+      "mcq": 0,
+      "enPdf": 165,
+      "taPdf": 174
+    },
+    {
+      "exercise": "10.6",
+      "volume": 2,
+      "main": 8,
+      "mcq": 0,
+      "enPdf": 169,
+      "taPdf": 179
+    },
+    {
+      "exercise": "10.7",
+      "volume": 2,
+      "main": 15,
+      "mcq": 0,
+      "enPdf": 173,
+      "taPdf": 183
+    },
+    {
+      "exercise": "10.8",
+      "volume": 2,
+      "main": 10,
+      "mcq": 0,
+      "enPdf": 178,
+      "taPdf": 188
+    },
+    {
+      "exercise": "10.9",
+      "volume": 2,
+      "main": 25,
+      "mcq": 25,
+      "enPdf": 179,
+      "taPdf": 189
+    },
+    {
+      "exercise": "11.1",
+      "volume": 2,
+      "main": 4,
+      "mcq": 0,
+      "enPdf": 188,
+      "taPdf": 199
+    },
+    {
+      "exercise": "11.2",
+      "volume": 2,
+      "main": 7,
+      "mcq": 0,
+      "enPdf": 198,
+      "taPdf": 209
+    },
+    {
+      "exercise": "11.3",
+      "volume": 2,
+      "main": 6,
+      "mcq": 0,
+      "enPdf": 206,
+      "taPdf": 218
+    },
+    {
+      "exercise": "11.4",
+      "volume": 2,
+      "main": 7,
+      "mcq": 0,
+      "enPdf": 214,
+      "taPdf": 226
+    },
+    {
+      "exercise": "11.5",
+      "volume": 2,
+      "main": 9,
+      "mcq": 0,
+      "enPdf": 222,
+      "taPdf": 234
+    },
+    {
+      "exercise": "11.6",
+      "volume": 2,
+      "main": 20,
+      "mcq": 20,
+      "enPdf": 222,
+      "taPdf": 235
+    },
+    {
+      "exercise": "12.1",
+      "volume": 2,
+      "main": 10,
+      "mcq": 0,
+      "enPdf": 239,
+      "taPdf": 254
+    },
+    {
+      "exercise": "12.2",
+      "volume": 2,
+      "main": 15,
+      "mcq": 0,
+      "enPdf": 252,
+      "taPdf": 268
+    },
+    {
+      "exercise": "12.3",
+      "volume": 2,
+      "main": 20,
+      "mcq": 20,
+      "enPdf": 253,
+      "taPdf": 269
+    }
+  ]
+}

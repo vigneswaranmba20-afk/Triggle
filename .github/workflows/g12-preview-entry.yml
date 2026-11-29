@@ -1,0 +1,65 @@
+name: Grade 12 opt-in homepage preview
+on:
+  pull_request:
+    branches: [feat/g12-foundation-v1-1]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install verification dependencies
+        run: |
+          python -m pip install sympy==1.14.0 playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Verify mathematics and stage the complete site
+        run: |
+          set -euo pipefail
+          node --check site/assets/discovery.js
+          node --check site/tools/build_student_release.cjs
+          node --check development/g12/web/reader.js
+          python development/g12/test_math.py
+          mkdir -p /tmp/samacheer-release/site /tmp/samacheer-release/dashboard
+          cp -a site/. /tmp/samacheer-release/site/
+          TRIGGLE_G12_PREVIEW=1 node site/tools/build_student_release.cjs /tmp/samacheer-release/site
+          cp index.html teacher-review.html robots.txt /tmp/samacheer-release/
+          cp /tmp/samacheer-release/site/sitemap.xml /tmp/samacheer-release/sitemap.xml
+          cp dashboard/index.html /tmp/samacheer-release/dashboard/
+          python development/g12/test_browser.py /tmp/samacheer-release/site/g12-preview /tmp/g12-screenshots
+          python development/g12/test_cache.py /tmp/samacheer-release/site/g12-preview
+          python development/g12/test_workshop.py /tmp/samacheer-release/site/g12-preview /tmp/g12-screenshots
+          python development/g12/test_home_entry.py /tmp/samacheer-release
+      - name: Build deployment candidate
+        run: |
+          cd /tmp/samacheer-release
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('site/index.html')
+          s=p.read_text()
+          marker='<meta name="robots" content="noindex,follow" data-github-pages-mirror>'
+          assert marker in s
+          p.write_text(s.replace(marker,'',1))
+          PY
+          zip -qr /tmp/SAMACHEER_G12_CH1_PREVIEW_RELEASE.zip .
+          unzip -tq /tmp/SAMACHEER_G12_CH1_PREVIEW_RELEASE.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: samacheer-g12-preview-deployment-candidate
+          path: /tmp/SAMACHEER_G12_CH1_PREVIEW_RELEASE.zip
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: g12-preview-entry-screenshots
+          path: /tmp/g12-screenshots
+          retention-days: 7
