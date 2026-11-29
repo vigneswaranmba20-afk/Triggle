@@ -9,6 +9,67 @@ from xml.etree import ElementTree as ET
 
 LEGACY = "https://vigneswaranmba20-afk.github.io/Triggle/site/"
 PRIMARY = "https://samacheermaths.in/site/"
+MIRROR_META = '<meta name="robots" content="noindex,follow" data-github-pages-mirror>'
+ROBOTS_TXT = """User-agent: *
+Allow: /
+Disallow: /dashboard/
+Disallow: /site/dashboard/
+Disallow: /teacher-review
+Disallow: /site/teacher-review
+Disallow: /site/grades
+Disallow: /site/grades-legacy
+Disallow: /site/class9-classic
+Disallow: /site/matrix-pilot
+Disallow: /site/playground
+Disallow: /site/site/
+Disallow: /*class=11
+Disallow: /*class=12
+Disallow: /*chapter=g11-
+Disallow: /*chapter=g12-
+Disallow: /*question=c11-
+Disallow: /*question=c12-
+Disallow: /*question=g11-
+Disallow: /*question=g12-
+
+Sitemap: https://samacheermaths.in/sitemap.xml
+Sitemap: https://samacheermaths.in/site/sitemap.xml
+"""
+CLOUDFLARE_HEADERS = """https://triggle-direct.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
+
+https://*.triggle-direct.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
+
+/dashboard/*
+  X-Robots-Tag: noindex, nofollow
+
+/site/dashboard/*
+  X-Robots-Tag: noindex, nofollow
+
+/teacher-review*
+  X-Robots-Tag: noindex, nofollow
+
+/site/teacher-review*
+  X-Robots-Tag: noindex, nofollow
+
+/site/matrix-pilot*
+  X-Robots-Tag: noindex, nofollow
+
+/site/grades-legacy*
+  X-Robots-Tag: noindex, nofollow
+
+/site/class9-classic*
+  X-Robots-Tag: noindex, nofollow
+
+/site/grades*
+  X-Robots-Tag: noindex, nofollow
+
+/site/playground*
+  X-Robots-Tag: noindex, nofollow
+
+/site/site/*
+  X-Robots-Tag: noindex, nofollow
+"""
 
 def adapt(root):
     site = root / "site"
@@ -16,6 +77,9 @@ def adapt(root):
     html_path = site / "index.html"
     manifest_path = site / "manifest.webmanifest"
     sitemap_path = site / "sitemap.xml"
+    root_sitemap_path = root / "sitemap.xml"
+    robots_path = root / "robots.txt"
+    headers_path = root / "_headers"
     worker_path = site / "service-worker.js"
     html = html_path.read_text(encoding="utf-8")
     root_html = root_path.read_text(encoding="utf-8")
@@ -23,32 +87,42 @@ def adapt(root):
     sitemap = sitemap_path.read_text(encoding="utf-8")
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     head, sep, body = html.partition("</head>")
-    assert sep and f'<link rel="canonical" href="{LEGACY}index.html">' in head
+    assert sep and (f'<link rel="canonical" href="{PRIMARY}">' in head or f'<link rel="canonical" href="{LEGACY}index.html">' in head)
     assert manifest["id"] == "/Triggle/site/index.html"
     assert manifest["scope"] == "./" and manifest["start_url"] == "./index.html"
     stamp = re.search(r'data-student-release="([0-9a-f]{16})"', head)
     assert stamp, "Missing release cache version"
     old = stamp.group(1)
     assert worker.count(f'"version":"{old}"') == 1, "Worker/cache stamp mismatch"
+    head = head.replace(MIRROR_META + "\n", "").replace(MIRROR_META, "")
     head = head.replace(LEGACY + "index.html", PRIMARY).replace(LEGACY, PRIMARY)
     head = head.replace("location.replace('./index.html')", "location.replace('./')")
     body = body.replace('href="./index.html', 'href="./')
     assert "./site/index.html" in root_html
+    root_html = root_html.replace(MIRROR_META + "\n", "").replace(MIRROR_META, "")
     root_html = root_html.replace("./site/index.html", "./site/")
     assert LEGACY not in head
+    assert MIRROR_META not in head and '<meta name="robots"' not in head
+    assert MIRROR_META not in root_html and '<meta name="robots"' not in root_html
     assert f'<link rel="canonical" href="{PRIMARY}">' in head
+    assert f'<link rel="canonical" href="{PRIMARY}">' in root_html
     assert f'hreflang="ta" href="{PRIMARY}?lang=ta"' in head
     manifest.update(id="/site/", start_url="./")
     manifest_text = json.dumps(manifest, ensure_ascii=False, indent=2) + "\n"
     sitemap = sitemap.replace(LEGACY + "index.html", PRIMARY)
     tree = ET.fromstring(sitemap)
     urls = [node.text for node in tree.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
+    alternates = tree.findall(".//{http://www.w3.org/1999/xhtml}link")
     assert len(urls) == 40 and len(set(urls)) == 40, "Unexpected sitemap coverage"
+    assert len(alternates) == 120, f"Expected 120 hreflang links in sitemap, got {len(alternates)}"
     assert all(urlsplit(u).scheme == "https" and urlsplit(u).netloc == "samacheermaths.in"
                and urlsplit(u).path == "/site/" for u in urls)
     assert sum("lang=ta" in u for u in urls) == 20
     assert sum("class=9" in u for u in urls) == 20
     assert sum("class=10" in u for u in urls) == 18
+    robots_text = robots_path.read_text(encoding="utf-8") if robots_path.is_file() else ROBOTS_TXT
+    assert "Sitemap: https://samacheermaths.in/sitemap.xml" in robots_text
+    assert "Disallow: /*class=11" in robots_text and "Disallow: /*class=12" in robots_text
     # Include the host entry in the cache identity and use it to fetch the shell.
     entry = '"entry":"./"'
     new = hashlib.sha256((head + body + manifest_text + sitemap + entry + old).encode()).hexdigest()[:16]
@@ -59,8 +133,11 @@ def adapt(root):
     html_path.write_text(head + sep + body, encoding="utf-8")
     manifest_path.write_text(manifest_text, encoding="utf-8")
     sitemap_path.write_text(sitemap, encoding="utf-8")
+    root_sitemap_path.write_text(sitemap, encoding="utf-8")
+    robots_path.write_text(robots_text, encoding="utf-8")
+    headers_path.write_text(CLOUDFLARE_HEADERS, encoding="utf-8")
     worker_path.write_text(worker, encoding="utf-8")
-    print("PASS Cloudflare entry routes, public metadata, PWA identity and synchronized cache revision")
+    print("PASS Cloudflare entry routes, public metadata, robots.txt, root sitemap, _headers, PWA identity and synchronized cache revision")
 
 if __name__ == "__main__":
     adapt(Path(sys.argv[1]))

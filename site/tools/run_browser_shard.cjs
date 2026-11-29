@@ -82,6 +82,7 @@ const weights=Object.freeze({
   'test_g9_typography_browser.cjs':165.7,
   'test_g9_venn_aud01_browser.cjs':28.6,
   'test_launchguard_migration_browser.cjs':25.0,
+  'test_lighthouse_seo.cjs':15.0,
   'test_matrix_pilot_browser.cjs':1.9,
   'test_paper_indigo_theme_browser.cjs':10.6,
   'test_quiet_reader_browser.cjs':9.4,

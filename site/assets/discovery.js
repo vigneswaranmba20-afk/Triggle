@@ -79,16 +79,22 @@
         id==='g12-ch1'&&lang==='en'?window.TriggleMatrixConcepts?.scenes:null);
       return Array.isArray(stages)?stages.length:0;
     };
+    const routeBase=typeof location==='undefined'||location.pathname.endsWith('/index.html')?'./index.html':'./';
+    const routeHref=params=>{
+      const parts=Object.entries(params).map(([k,v])=>encodeURIComponent(k)+'='+encodeURIComponent(v));
+      if(lang==='ta')parts.push('lang=ta');
+      return routeBase+'?'+parts.join('&');
+    };
     function chapterCard(entry){
       const c=entry.chapter,count=interactiveCount(c.id),available=count>0;
       const emblem=window.TriggleGlyph?.chapter(c.id);
-      return '<button type="button" class="discover-chapter" data-chapter="'+escapeHtml(c.id)+'">'+
+      return '<a href="'+escapeHtml(routeHref({class:entry.grade,chapter:c.id}))+'" class="discover-chapter" data-chapter="'+escapeHtml(c.id)+'">'+
         (emblem?'<span class="ver-emblem" aria-hidden="true">'+emblem+'</span>':'')+
         '<span class="discover-chapter-number">'+escapeHtml(t.chapter)+' '+c.number+'</span>'+
         '<strong>'+escapeHtml(tr(c.title))+'</strong>'+
         '<span class="discover-chapter-meta'+(available?' is-ready':'')+'">'+
         (available?'✦ '+count+' '+escapeHtml(t.readytag):escapeHtml(t.planned))+'</span>'+
-        '<span class="discover-card-arrow" aria-hidden="true">'+(window.TriggleGlyph?.icon('next')||'→')+'</span></button>';
+        '<span class="discover-card-arrow" aria-hidden="true">'+(window.TriggleGlyph?.icon('next')||'→')+'</span></a>';
     }
     function jumpOptions(selectedGrade){
       return '<option value="">'+escapeHtml(t.choose)+'</option>'+visibleGrades.filter(g=>!selectedGrade||selectedGrade===g.grade)
@@ -97,10 +103,10 @@
         ).join('')+'</optgroup>').join('');
     }
     function gradeCard(g){
-      return `<button type="button" data-grade="${g.grade}" class="discover-grade discover-grade-${g.grade}">
+      return `<a href="${escapeHtml(routeHref({class:g.grade}))}" data-grade="${g.grade}" class="discover-grade discover-grade-${g.grade}">
         <span class="home-grade-label">${escapeHtml(t.class)} <b>${g.grade}</b></span>
         <span class="home-chapter-count">${g.chapters.length} ${escapeHtml(t.homeChapterCount)}</span>
-      </button>`;
+      </a>`;
     }
     let body='';
     if(mode==='home'){
@@ -164,9 +170,14 @@
         if(event.key==='Escape'&&!classOptions.hidden){event.preventDefault();closeClassOptions();}
       });
     }
-    root.querySelectorAll('[data-grade]').forEach(btn=>btn.addEventListener('click',()=>openGrade(Number(btn.dataset.grade))));
+    const plainClick=e=>!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey&&e.button===0;
+    root.querySelectorAll('[data-grade]').forEach(btn=>btn.addEventListener('click',e=>{
+      if(btn.tagName==='A'){if(!plainClick(e))return;e.preventDefault();}
+      openGrade(Number(btn.dataset.grade));
+    }));
     root.querySelectorAll('[data-home]').forEach(btn=>btn.addEventListener('click',goHome));
-    root.querySelectorAll('[data-chapter]').forEach(btn=>btn.addEventListener('click',()=>{
+    root.querySelectorAll('[data-chapter]').forEach(btn=>btn.addEventListener('click',e=>{
+      if(btn.tagName==='A'){if(!plainClick(e))return;e.preventDefault();}
       const id=btn.dataset.chapter;
       const entry=chapters.find(x=>x.chapter.id===id);
       if(entry)openChapter(entry.grade,entry.chapter);
@@ -185,7 +196,8 @@
         results.hidden=!query;
         if(!query){results.replaceChildren();return;}
         results.innerHTML=items.slice(0,10).map(x=>chapterCard(x)).join('')||'<p class="discover-empty">'+escapeHtml(t.empty)+'</p>';
-        results.querySelectorAll('[data-chapter]').forEach(b=>b.addEventListener('click',()=>{
+        results.querySelectorAll('[data-chapter]').forEach(b=>b.addEventListener('click',e=>{
+          if(b.tagName==='A'){if(!plainClick(e))return;e.preventDefault();}
           const entry=items.find(x=>x.chapter.id===b.dataset.chapter);
           if(entry)openChapter(entry.grade,entry.chapter);
         }));

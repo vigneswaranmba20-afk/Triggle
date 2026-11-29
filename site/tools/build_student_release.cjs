@@ -13,7 +13,7 @@ const mathFile = 'data/g9-clear-math.js';
 const appFile = 'assets/app.js';
 const pwaFile = 'assets/triggle-pwa.js';
 const workerFile = path.join(__dirname, 'student_service_worker.js');
-const publicUrl = 'https://vigneswaranmba20-afk.github.io/Triggle/site/index.html';
+const publicUrl = 'https://samacheermaths.in/site/';
 const lessonScripts = new Set([
   'diagrams.js', 'probability-spinner.js', 'real-number-line.js', 'concept-figures.js',
   'katex.min.js', 'math-notation.js', 'phase2-lab.js', 'textbook-activities.js',
@@ -258,8 +258,7 @@ function staticHome(html,curriculum,discovery) {
   const templates = ['en','ta'].map(lang=>{
     const root = {querySelector:()=>null,querySelectorAll:()=>[]};
     window.TriggleDiscovery.mount(root,{mode:'home',lang,curriculum});
-    const content = root.innerHTML.replace('class="discover-home-minimal"','class="discover-home-minimal" data-static-home').replace(/<button type="button" data-grade="(9|10)" ([^>]+)>([\s\S]*?)<\/button>/g,
-      (_,grade,attrs,label)=>'<a href="./index.html?class='+grade+'&amp;lang='+lang+'" '+attrs+'>'+label+'</a>');
+    const content = root.innerHTML.replace('class="discover-home-minimal"','class="discover-home-minimal" data-static-home');
     return '<template id="startup-'+lang+'">'+content+'</template>';
   }).join('');
   const chapters = curriculum.grades.map(row=>'<h2>Grade '+row.grade+' · '+row.grade+' ஆம் வகுப்பு</h2><ul>'+
@@ -292,8 +291,20 @@ function writeSitemap(out,curriculum) {
     routes.push('?class='+row.grade);
     for(const chapter of row.chapters)routes.push('?class='+row.grade+'&chapter='+chapter.id);
   }
-  const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
-    routes.flatMap(route=>[route,route+(route?'&':'?')+'lang=ta']).map(route=>'  <url><loc>'+escape(publicUrl+route)+'</loc></url>').join('\n')+'\n</urlset>\n';
+  const entry = (loc, enHref, taHref) =>
+    '  <url>\n'+
+    '    <loc>'+escape(loc)+'</loc>\n'+
+    '    <xhtml:link rel="alternate" hreflang="en" href="'+escape(enHref)+'"/>\n'+
+    '    <xhtml:link rel="alternate" hreflang="ta" href="'+escape(taHref)+'"/>\n'+
+    '    <xhtml:link rel="alternate" hreflang="x-default" href="'+escape(enHref)+'"/>\n'+
+    '  </url>';
+  const xml = '<?xml version="1.0" encoding="UTF-8"?>\n'+
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'+
+    routes.flatMap(route=>{
+      const enUrl = publicUrl+route;
+      const taUrl = publicUrl+route+(route?'&':'?')+'lang=ta';
+      return [entry(enUrl, enUrl, taUrl), entry(taUrl, enUrl, taUrl)];
+    }).join('\n')+'\n</urlset>\n';
   fs.writeFileSync(path.join(out,'sitemap.xml'),xml);
 }
 
@@ -404,7 +415,7 @@ function buildStudentRelease(out) {
   let stylesInserted = false;
   let scriptsInserted = false;
   const staged = staticHome(html, curriculum, js.get('assets/discovery.js'))
-    .replace('</head>','<link rel="sitemap" type="application/xml" href="./sitemap.xml">\n<script>\n'+boot+'\n</script>\n</head>')
+    .replace('</head>','<meta name="robots" content="noindex,follow" data-github-pages-mirror>\n<link rel="sitemap" type="application/xml" href="./sitemap.xml">\n<script>\n'+boot+'\n</script>\n</head>')
     .replace(cssTag,()=>{if(stylesInserted)return '';stylesInserted=true;return '<link rel="stylesheet" href="'+style+'">';})
     .replace(classicTag,(_tag,file)=>{
       if(file===pwaFile)return '<script defer src="'+pwa+'"></script>';
@@ -430,6 +441,14 @@ function buildStudentRelease(out) {
   fs.writeFileSync(path.join(out,'index.html'),staged.replace('<html lang="en">','<html lang="en" data-student-release="'+stamp+'">'));
   const workerConfig = {version:stamp, shell, immutable:[...assets,...stylesAndIcons], media, chapters:chapterAssets, fonts, ids};
   fs.writeFileSync(path.join(out,'service-worker.js'),worker.replace('/* STUDENT_RELEASE */ null',()=>json(workerConfig)));
+  for (const legacy of ['matrix-pilot.html','grades-legacy.html','class9-classic.html','playground.html']) {
+    const filePath = path.join(out, legacy);
+    if (!fs.existsSync(filePath)) continue;
+    const raw = fs.readFileSync(filePath, 'utf8');
+    if (!/<meta name="robots"/i.test(raw)) {
+      fs.writeFileSync(filePath, raw.replace(/<head>/i, '<head><meta name="robots" content="noindex,nofollow">'));
+    }
+  }
   writeSitemap(out,curriculum);
   return assets;
 }

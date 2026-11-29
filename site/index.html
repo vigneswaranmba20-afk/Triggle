@@ -7,6 +7,7 @@
 // Redirect retired higher-grade student routes before the app renders.
 (()=>{const p=new URLSearchParams(location.search),g=p.get('class'),ch=p.get('chapter')||'',q=p.get('question')||'';
  if((g!==null&&g!=='9'&&g!=='10')||/^g1[12]-/.test(ch)||/^(?:c1[12]|g1[12])-/.test(q)){
+   const m=document.createElement('meta');m.name='robots';m.content='noindex,nofollow';document.head.append(m);
    document.documentElement.style.visibility='hidden';location.replace('./index.html');
  }
  try {
@@ -23,16 +24,16 @@
 })();
 </script>
 <meta name="theme-color" content="#FFFFFF">
-<meta name="description" content="Study Tamil Nadu Samacheer Kalvi Mathematics for Grades 9 and 10 in English and Tamil. Explore free concept lessons, diagrams, quizzes and step-by-step exercise solutions.">
+<meta name="description" content="Free Samacheer Kalvi Maths for Classes 9 &amp; 10 (English &amp; Tamil medium): step-by-step Class 9 &amp; 10 Maths solutions, visual concepts and diagrams.">
 <meta name="application-name" content="Samacheer Maths"><meta name="apple-mobile-web-app-title" content="Samacheer Maths">
 <meta name="author" content="VER labs"><meta name="copyright" content="© 2026 VER labs">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" href="./icons/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="apple-touch-icon" href="./icons/icon-192-v2.png">
-<link rel="canonical" href="https://vigneswaranmba20-afk.github.io/Triggle/site/index.html">
-<link rel="alternate" hreflang="en" href="https://vigneswaranmba20-afk.github.io/Triggle/site/index.html">
-<link rel="alternate" hreflang="ta" href="https://vigneswaranmba20-afk.github.io/Triggle/site/index.html?lang=ta">
-<link rel="alternate" hreflang="x-default" href="https://vigneswaranmba20-afk.github.io/Triggle/site/index.html">
+<link rel="canonical" href="https://samacheermaths.in/site/">
+<link rel="alternate" hreflang="en" href="https://samacheermaths.in/site/">
+<link rel="alternate" hreflang="ta" href="https://samacheermaths.in/site/?lang=ta">
+<link rel="alternate" hreflang="x-default" href="https://samacheermaths.in/site/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Samacheer Maths">
 <meta property="og:title" content="Samacheer Maths — Classes 9 &amp; 10">
 <meta property="og:description" content="Free Samacheer Kalvi mathematics learning in English and Tamil. Explore step-by-step solutions, interactive concepts and textbook exercises.">
@@ -50,7 +51,7 @@
 <meta name="twitter:image:alt" content="Samacheer Maths for Classes 9 and 10 in English and Tamil, with the smiling triangular mascot and a right triangle on a grid.">
 <title>Samacheer Maths — Classes 9 &amp; 10</title>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"Samacheer Maths","alternateName":"சமச்சீர் கணிதம்","url":"https://vigneswaranmba20-afk.github.io/Triggle/site/index.html","applicationCategory":"EducationalApplication","browserRequirements":"JavaScript for interactive lessons","inLanguage":["en","ta"],"isAccessibleForFree":true,"publisher":{"@type":"Organization","name":"VER labs"}}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Samacheer Maths","alternateName":["சமச்சீர் கணிதம்","சமச்சீர் கல்வி கணிதம்"],"url":"https://samacheermaths.in/site/","inLanguage":["en","ta"],"publisher":{"@type":"Organization","name":"VER labs","url":"https://samacheermaths.in/"}},{"@type":"WebApplication","name":"Samacheer Maths","alternateName":"சமச்சீர் கணிதம்","url":"https://samacheermaths.in/site/","applicationCategory":"EducationalApplication","operatingSystem":"Any","browserRequirements":"JavaScript for interactive lessons","inLanguage":["en","ta"],"educationalLevel":["Class 9","Class 10"],"isAccessibleForFree":true,"publisher":{"@type":"Organization","name":"VER labs"}}]}
 </script>
 <link rel="stylesheet" href="./assets/vendor/katex/katex.min.css?v=0.16.22"><link rel="stylesheet" href="./assets/app.css?v=exercise-index-20261115-1&geometry=20261119&af01=20261120&ver-glyph=5&path-picker=1&chroma=1"><link rel="stylesheet" href="./assets/discovery.css?v=minimal-home-1&home-grades=20261123&home-studio=20261124&chroma=1&home-resume-removed=1"><link rel="stylesheet" href="./assets/chapter-hub.css?v=g9-surds-switch-top-20261119-1&aud01-font=1&lesson-footer-flow=20261121&chroma=1"><link rel="stylesheet" href="./assets/living-concepts.css?v=g9-living-20261114-1&af01=20261120&chroma=1"><link rel="stylesheet" href="./assets/math-first.css?v=standard-20261111&g10-ex81-mobile=1&activity-studio=1&path-picker=1&chroma=1">
 <link rel="stylesheet" href="./assets/g10-ch8-concepts.css?v=g10-ch8-inline-range-20261126-1&chroma=1&diagramguard=2"><link rel="stylesheet" href="./assets/quiet-reader.css?v=standard-20261111"><link rel="stylesheet" href="./assets/reader-pin.css?v=standard-20261111&exercise-display=2">

@@ -6,6 +6,7 @@ on:
     paths:
       - '.github/workflows/cloudflare-direct.yml'
       - 'index.html'
+      - 'robots.txt'
       - 'site/index.html'
       - 'site/manifest.webmanifest'
       - 'site/tools/adapt_cloudflare_release.py'
@@ -45,7 +46,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p cf-release/site
-          cp index.html cf-release/
+          cp index.html robots.txt cf-release/
           cp -a site/. cf-release/site/
           node site/tools/build_student_release.cjs cf-release/site
           python3 site/tools/adapt_cloudflare_release.py cf-release
@@ -182,7 +183,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          files=(index.html site/index.html site/manifest.webmanifest site/service-worker.js site/sitemap.xml
+          files=(index.html robots.txt sitemap.xml site/index.html site/manifest.webmanifest site/service-worker.js site/sitemap.xml
                  site/data/class-9.js site/assets/app.js)
           for file in cf-release/site/assets/student-*.*.*; do
             files+=("${file#cf-release/}")
@@ -198,7 +199,11 @@ jobs:
               fi
             done
             if (( matching )); then
-              echo "PASS: Cloudflare serves the verified optimized release with host metadata $RELEASE_SHA"
+              if ! curl -fsSI --max-time 20 "$CF_BASE/site/" | grep -qi '^x-robots-tag:.*noindex'; then
+                echo "::error::Expected X-Robots-Tag: noindex on $CF_BASE/site/"
+                exit 1
+              fi
+              echo "PASS: Cloudflare serves the verified optimized release with host metadata, robots.txt, root sitemap, and pages.dev noindex $RELEASE_SHA"
               echo "Cloudflare mirror: $CF_BASE/site/ — verified release $RELEASE_SHA" >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
