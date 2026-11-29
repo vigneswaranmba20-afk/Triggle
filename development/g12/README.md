@@ -42,6 +42,7 @@ The 2025 inventory records 92 bilingual exercise locations across both volumes a
 ```sh
 python3 development/g12/audit_sources.py /path/to/four/pdfs
 python3 development/g12/test_workshop.py /tmp/samacheer-g12-preview /tmp/samacheer-g12-shots
+python3 development/g12/test_cache.py /tmp/samacheer-g12-preview
 python3 development/g12/test_accessibility.py /tmp/samacheer-g12-preview /path/to/axe.min.js
 node site/tools/test_g12_matrix_concepts_browser.cjs
 ```
