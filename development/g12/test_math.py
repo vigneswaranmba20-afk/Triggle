@@ -261,6 +261,7 @@ def check_mcq():
     option(20,r'\mathrm{(i),(ii),(iv)}')
     assert aa.rank()==aa.row_join(M([0,0])).rank()==2 and s.zeros(2).rank()==0
     assert row(8,'21')['options'][1]['en']=='Consistent' and row(8,'21')['correct']==[2];passed_item(8,21)
+    assert en(8,22)=='Options 2 and 4' and row(8,22)['answer']['ta']=='விடைகள் 2 மற்றும் 4'
     ss,cc=s.sin(z),s.cos(z)
     det=M([[1,ss,-cc],[cc,-1,1],[ss,1,-1]]).det()
     assert s.trigsimp(det+s.cos(2*z))==0

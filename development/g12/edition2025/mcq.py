@@ -10,8 +10,11 @@ def records():
         tp=53 if q<=4 else 54 if q<=13 else 55 if q<=20 else 56
         opts=[block(*v) if isinstance(v,tuple) else block("","",v) for v in choices]
         winners=correct if isinstance(correct,list) else [correct]
-        selected=" / ".join(str(i) for i in winners)
-        bank.append(item(8,str(q),ep,tp,[block(en,ta,*given)], [block(*quick,*math)], [block(*deep),block(*CHECKS[q-1])],block("Option "+selected,"விடை "+selected),options=opts,correct=winners,editionNote=note))
+        if len(winners)==1:
+            answer=block(f"Option {winners[0]}",f"விடை {winners[0]}")
+        else:
+            answer=block("Options "+" and ".join(map(str,winners)),"விடைகள் "+" மற்றும் ".join(map(str,winners)))
+        bank.append(item(8,str(q),ep,tp,[block(en,ta,*given)], [block(*quick,*math)], [block(*deep),block(*CHECKS[q-1])],answer,options=opts,correct=winners,editionNote=note))
     adj=r'\operatorname{adj}'
     inv=r'A^{-1}'
     A=M([[1,-2],[1,4]])
