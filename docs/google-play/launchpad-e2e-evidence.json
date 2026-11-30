@@ -1,0 +1,190 @@
+{
+  "executedAt": "2026-11-30T05:37:58.425Z",
+  "environment": "Playwright Chromium headless mobile emulation (390x844, 320x640, 412x915, 844x390 landscape, dark mode) — browser test, NOT physical Android device",
+  "bundlePath": "dist/android-web",
+  "passed": 19,
+  "failed": 0,
+  "total": 19,
+  "tests": [
+    {
+      "name": "Home screen (EN) renders cleanly with Grades 9 & 10 and zero overflow",
+      "passed": true,
+      "details": "overflow=0px"
+    },
+    {
+      "name": "Grade 12 direct route restriction intact",
+      "passed": true,
+      "details": "redirected to http://127.0.0.1:35105/index.html"
+    },
+    {
+      "name": "Tamil interface renders cleanly with zero overflow",
+      "passed": true,
+      "details": "overflow=0px"
+    },
+    {
+      "name": "Grade 9 KaTeX mathematical typesetting renders cleanly on mobile",
+      "passed": true,
+      "details": "katex=21, overflow=0px"
+    },
+    {
+      "name": "Grade 10 Tamil + KaTeX mathematical typesetting renders cleanly",
+      "passed": true,
+      "details": "katex=6, overflow=0px"
+    },
+    {
+      "name": "Responsive viewport check (Small phone 320px)",
+      "passed": true,
+      "details": "overflow=0px"
+    },
+    {
+      "name": "Responsive viewport check (Large phone 412px)",
+      "passed": true,
+      "details": "overflow=0px"
+    },
+    {
+      "name": "Responsive viewport check (Landscape 844x390)",
+      "passed": true,
+      "details": "overflow=0px"
+    },
+    {
+      "name": "System dark-mode compatibility check",
+      "passed": true,
+      "details": "no crash or layout break"
+    },
+    {
+      "name": "Section 20 Steps 4-7: Incremental automatic curriculum sync (1 file) without APK reinstall",
+      "passed": true,
+      "details": "version=2026.11.30-sync-demo-v2"
+    },
+    {
+      "name": "Section 20 Steps 8-10: Updated curriculum remains accessible offline in airplane mode",
+      "passed": true,
+      "details": "version=2026.11.30-sync-demo-v2"
+    },
+    {
+      "name": "Section 20 Steps 11-12: Corrupted hash, unsupported schema & XSS safely rejected; last known good preserved",
+      "passed": true,
+      "details": "preserved=2026.11.30-sync-demo-v2"
+    },
+    {
+      "name": "Controlled rollback restores previous verified curriculum version",
+      "passed": true,
+      "details": "rolledBackTo=2026.11.30-sync-demo-v1"
+    },
+    {
+      "name": "Privacy policy page renders in English and Tamil with safe-area compliance",
+      "passed": true,
+      "details": "top=36px, bottom=48px"
+    },
+    {
+      "name": "V1.1 Fix 1 (EN): Grade 12 card opens offline coming-soon dialog (\"Development in progress.\") and closes on Android Back",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "V1.1 Fix 2 (EN): About Samacheer Maths visible on Android home with version, VER labs, privacy, website, offline & disclaimer",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "V1.1 Fixes 1 & 2 (TA): Bilingual Tamil Grade 12 coming-soon dialog and About Samacheer Maths verified",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "V1.1 Fixes 3 & 4: Global safe-area compliance (home, lesson, error.html), sidebar Back gesture & click audit passed",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "Zero uncaught runtime JavaScript errors across all E2E flows",
+      "passed": true,
+      "details": ""
+    }
+  ],
+  "syncDemonstrationLog": [
+    {
+      "step": "1-3 Initial baseline",
+      "status": {
+        "appVersion": "1.0.0",
+        "schemaVersion": 1,
+        "bundledVersion": "7042b73ada45d336",
+        "activeVersion": "7042b73ada45d336",
+        "previousVersion": null,
+        "channel": "bundled",
+        "fileCount": 0,
+        "lastCheckedAt": null,
+        "lastSyncResult": null,
+        "online": true
+      }
+    },
+    {
+      "step": "Baseline v1 synced",
+      "result": {
+        "status": "updated",
+        "updated": true,
+        "previousVersion": null,
+        "activeVersion": "2026.11.30-sync-demo-v1",
+        "downloadedFiles": 21,
+        "totalFiles": 21
+      }
+    },
+    {
+      "step": "4-7 Incremental v2 synced (1 file)",
+      "result": {
+        "status": "updated",
+        "updated": true,
+        "previousVersion": "2026.11.30-sync-demo-v1",
+        "activeVersion": "2026.11.30-sync-demo-v2",
+        "downloadedFiles": 1,
+        "totalFiles": 21
+      }
+    },
+    {
+      "step": "8-10 Offline airplane-mode verification",
+      "result": {
+        "hasMarker": true,
+        "curriculumVersion": "2026.11.30-sync-demo-v2",
+        "katexCount": 8
+      }
+    },
+    {
+      "step": "11-12 Corrupted updates rejected",
+      "badHashRes": {
+        "status": "rejected",
+        "updated": false,
+        "reason": "SHA-256 mismatch for chapter-g9-ch1",
+        "activeVersion": "2026.11.30-sync-demo-v2"
+      },
+      "badSchemaRes": {
+        "status": "rejected",
+        "updated": false,
+        "reason": "Unsupported schemaVersion: 99",
+        "activeVersion": "2026.11.30-sync-demo-v2"
+      },
+      "xssRes": {
+        "status": "rejected",
+        "updated": false,
+        "reason": "Executable content rejected in chapter-g9-ch1",
+        "activeVersion": "2026.11.30-sync-demo-v2"
+      }
+    },
+    {
+      "step": "Controlled rollback v2 -> v1",
+      "rollbackRes": {
+        "status": "rolled-back",
+        "rolledBack": true,
+        "activeVersion": "2026.11.30-sync-demo-v1"
+      }
+    }
+  ],
+  "screenshots": [
+    "01-home-en.png",
+    "02-home-ta.png",
+    "03-grade9-chapter-en.png",
+    "04-grade9-katex-solution-en.png",
+    "05-grade10-katex-ta.png",
+    "06-sync-updated-v2.png",
+    "07-offline-airplane-mode.png"
+  ]
+}

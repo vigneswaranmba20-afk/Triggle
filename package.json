@@ -22,15 +22,30 @@
     "trace:dual-rehearsal": "node site/tools/bulk/trace_dual_rehearsal.cjs",
     "trace:g9-g10-batch": "node site/tools/bulk/trace_g9_g10_batch.cjs",
     "trace:g10-inventory": "node site/tools/bulk/trace_g10_inventory.cjs",
-    "audit:af01": "node site/tools/audit_af01.cjs"
+    "audit:af01": "node site/tools/audit_af01.cjs",
+    "sync:build": "node site/tools/build_curriculum_sync.cjs",
+    "sync:verify": "node site/tools/build_curriculum_sync.cjs --verify",
+    "android:web": "node tools/build_android_web.cjs",
+    "android:sync": "node tools/build_android_web.cjs && npx cap sync android",
+    "android:test": "node tools/test_launchpad_android.cjs",
+    "android:e2e": "node tools/test_launchpad_e2e_browser.cjs"
   },
   "devDependencies": {
+    "@capacitor/cli": "^8.6.3",
     "@firebase/rules-unit-testing": "6.0.0",
     "firebase": "13.2.0",
     "firebase-tools": "15.35.0",
     "playwright": "1.56.1"
   },
   "dependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/browser": "^8.0.5",
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/keyboard": "^8.0.6",
+    "@capacitor/network": "^8.0.1",
+    "@capacitor/splash-screen": "^8.0.2",
+    "@capacitor/status-bar": "^8.0.4",
     "katex": "0.16.22"
   }
 }
