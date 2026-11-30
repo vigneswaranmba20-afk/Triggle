@@ -134,6 +134,21 @@
       }
       return `<a class="g12-preview-entry g12-card-locked" href="${href}">${lockedInner}</a>`;
     }
+    function examPapersCard(){
+      const href='./exam-papers/'+(lang==='ta'?'?lang=ta':'');
+      const title=lang==='ta'?'பொதுத் தேர்வு வினாத்தாள்கள்':'Public Exam Papers';
+      const sub=lang==='ta'?'10 ஆம் வகுப்பு · 2022–2026 அரசுப் பொதுத் தேர்வு கணிதம்':'Class 10 · 2022–2026 official DGE Mathematics papers';
+      const badge=lang==='ta'?'2022–2026':'2022–2026';
+      return `<a class="home-exam-entry" href="${href}" data-exam-papers-entry>
+        <span class="home-exam-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l5 5v13H6z"/><path d="M15 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span>
+        <span class="home-exam-copy">
+          <span class="home-exam-title">${escapeHtml(title)}</span>
+          <span class="home-exam-sub">${escapeHtml(sub)}</span>
+        </span>
+        <span class="home-exam-badge">${badge}</span>
+        <span class="home-exam-arrow" aria-hidden="true">→</span>
+      </a>`;
+    }
     let body='';
     if(mode==='home'){
       const aboutAttrs = isAndroidApp ? 'data-triggle-about' : 'data-triggle-install data-triggle-about';
@@ -149,6 +164,7 @@
           <h2 id="discover-classes-title">${escapeHtml(t.classes)}</h2>
           <div class="discover-grade-grid">${visibleGrades.map(gradeCard).join('')}</div>
           ${grade12Card()}
+          ${examPapersCard()}
         </section>
         <div class="home-app-info"><button type="button" class="triggle-app-info" ${aboutAttrs}>${escapeHtml(t.about)}</button></div>
         <footer class="home-copyright"><small>© 2026 VER labs</small></footer>

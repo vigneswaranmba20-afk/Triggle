@@ -1,0 +1,417 @@
+{
+  "schemaVersion": "1.0.0",
+  "module": "exam-intelligence-v1",
+  "organization": "VER labs",
+  "product": "Samacheer Maths",
+  "generatedAt": "2026-11-30T13:00:00Z",
+  "primarySource": {
+    "name": {
+      "en": "Directorate of Government Examinations, Tamil Nadu (TNDGE)",
+      "ta": "அரசுத் தேர்வுகள் இயக்ககம், தமிழ்நாடு (TNDGE)"
+    },
+    "portalUrl": "https://apply1.tndge.org/dge-notification/questbank",
+    "secondaryUrls": [
+      "https://www.dge.tn.gov.in/sslc.html",
+      "https://dge.tn.gov.in/hsc.html"
+    ]
+  },
+  "futureSchemaHooks": {
+    "questionLevelIds": true,
+    "chapterAndConceptMapping": true,
+    "textbookExerciseReferences": true,
+    "verifiedWorkedSolutions": true,
+    "publicExamYearTags": true,
+    "marksBasedFiltering": true,
+    "chapterWiseFrequencyAnalysis": true,
+    "v1PublishedIntelligence": false
+  },
+  "scope": "public-grade-10",
+  "gradeAccess": {
+    "10": {
+      "access": "public",
+      "paperCount": 5
+    },
+    "12": {
+      "access": "reviewer_restricted",
+      "previewPath": "../g12-preview/exam-papers/",
+      "paperCount": 5
+    }
+  },
+  "papers": [
+    {
+      "id": "tn-dge-g10-2026-mar-maths",
+      "grade": 10,
+      "year": 2026,
+      "session": {
+        "code": "MAR",
+        "en": "March 2026",
+        "ta": "மார்ச் 2026"
+      },
+      "examination": {
+        "en": "SSLC Public Examination",
+        "ta": "பத்தாம் வகுப்பு பொதுத் தேர்வு"
+      },
+      "subject": {
+        "code": "9212",
+        "part": "Part - III",
+        "en": "Mathematics",
+        "ta": "கணிதம்"
+      },
+      "language": {
+        "code": "ta-en",
+        "en": "Tamil & English Version",
+        "ta": "தமிழ் மற்றும் ஆங்கில வழி"
+      },
+      "marks": 100,
+      "durationMinutes": 180,
+      "durationLabel": {
+        "en": "3 Hours",
+        "ta": "3 மணி நேரம்"
+      },
+      "pageRange": {
+        "start": 77,
+        "end": 87,
+        "count": 11,
+        "officialTotalPages": 173
+      },
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf",
+      "officialSource": {
+        "publisher": {
+          "en": "Directorate of Government Examinations, Tamil Nadu",
+          "ta": "அரசுத் தேர்வுகள் இயக்ககம், தமிழ்நாடு"
+        },
+        "portalUrl": "https://apply1.tndge.org/dge-notification/questbank",
+        "pdfUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf",
+        "pdfUrlWithPage": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf#page=77",
+        "fileSizeBytes": 2748948,
+        "sha256": "2d16464b2bb8b360c704936dfbd46131ba9c7fcbe93f203435c473cfee86b754"
+      },
+      "mathsOnlyPdf": {
+        "path": "./pdfs/tn-g10-2026-mar-maths.pdf",
+        "fileSizeBytes": 146425,
+        "pageCount": 11,
+        "sha256": "f674fe59d9b7589217d1cd4e0715752ebf2d469d44abf0d5890be5d7a4651846",
+        "unmodifiedOriginalPages": true
+      },
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-11-30",
+        "method": "original-tndge-pdf-header-subject-and-page-boundary-audit",
+        "excludesBusinessMaths": true,
+        "excludesModelAndSupplementary": true,
+        "notes": "Verified Part-III Mathematics (Tamil & English Version) from official TNDGE question bank PDF."
+      },
+      "intelligence": {
+        "schemaVersion": "1.0.0",
+        "status": "reserved_for_v1_1",
+        "questions": [],
+        "chapterMappings": [],
+        "textbookExerciseRefs": [],
+        "workedSolutions": [],
+        "examYearTags": [],
+        "marksFilterReady": false,
+        "chapterFrequencyAnalysis": null
+      }
+    },
+    {
+      "id": "tn-dge-g10-2025-mar-maths",
+      "grade": 10,
+      "year": 2025,
+      "session": {
+        "code": "MAR",
+        "en": "March 2025",
+        "ta": "மார்ச் 2025"
+      },
+      "examination": {
+        "en": "SSLC Public Examination",
+        "ta": "பத்தாம் வகுப்பு பொதுத் தேர்வு"
+      },
+      "subject": {
+        "code": "8512",
+        "part": "Part - III",
+        "en": "Mathematics",
+        "ta": "கணிதம்"
+      },
+      "language": {
+        "code": "ta-en",
+        "en": "Tamil & English Version",
+        "ta": "தமிழ் மற்றும் ஆங்கில வழி"
+      },
+      "marks": 100,
+      "durationMinutes": 180,
+      "durationLabel": {
+        "en": "3 Hours",
+        "ta": "3 மணி நேரம்"
+      },
+      "pageRange": {
+        "start": 83,
+        "end": 93,
+        "count": 11,
+        "officialTotalPages": 178
+      },
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+      "officialSource": {
+        "publisher": {
+          "en": "Directorate of Government Examinations, Tamil Nadu",
+          "ta": "அரசுத் தேர்வுகள் இயக்ககம், தமிழ்நாடு"
+        },
+        "portalUrl": "https://apply1.tndge.org/dge-notification/questbank",
+        "pdfUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+        "pdfUrlWithPage": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf#page=83",
+        "fileSizeBytes": 2850910,
+        "sha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384"
+      },
+      "mathsOnlyPdf": {
+        "path": "./pdfs/tn-g10-2025-mar-maths.pdf",
+        "fileSizeBytes": 208476,
+        "pageCount": 11,
+        "sha256": "9117bdda59d740e9bb369be3e3ced82842df0a1a77ce2a20433a98031f256eff",
+        "unmodifiedOriginalPages": true
+      },
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-11-30",
+        "method": "original-tndge-pdf-header-subject-and-page-boundary-audit",
+        "excludesBusinessMaths": true,
+        "excludesModelAndSupplementary": true,
+        "notes": "Verified Part-III Mathematics (Tamil & English Version) from official TNDGE question bank PDF."
+      },
+      "intelligence": {
+        "schemaVersion": "1.0.0",
+        "status": "reserved_for_v1_1",
+        "questions": [],
+        "chapterMappings": [],
+        "textbookExerciseRefs": [],
+        "workedSolutions": [],
+        "examYearTags": [],
+        "marksFilterReady": false,
+        "chapterFrequencyAnalysis": null
+      }
+    },
+    {
+      "id": "tn-dge-g10-2024-mar-maths",
+      "grade": 10,
+      "year": 2024,
+      "session": {
+        "code": "MAR",
+        "en": "March 2024",
+        "ta": "மார்ச் 2024"
+      },
+      "examination": {
+        "en": "SSLC Public Examination",
+        "ta": "பத்தாம் வகுப்பு பொதுத் தேர்வு"
+      },
+      "subject": {
+        "code": "7722",
+        "part": "Part - III",
+        "en": "Mathematics",
+        "ta": "கணிதம்"
+      },
+      "language": {
+        "code": "ta-en",
+        "en": "Tamil & English Version",
+        "ta": "தமிழ் மற்றும் ஆங்கில வழி"
+      },
+      "marks": 100,
+      "durationMinutes": 180,
+      "durationLabel": {
+        "en": "3 Hours",
+        "ta": "3 மணி நேரம்"
+      },
+      "pageRange": {
+        "start": 17,
+        "end": 27,
+        "count": 11,
+        "officialTotalPages": 113
+      },
+      "sourceUrl": "https://tnegadge.s3.amazonaws.com/notification/questbank/1713432060.pdf",
+      "officialSource": {
+        "publisher": {
+          "en": "Directorate of Government Examinations, Tamil Nadu",
+          "ta": "அரசுத் தேர்வுகள் இயக்ககம், தமிழ்நாடு"
+        },
+        "portalUrl": "https://apply1.tndge.org/dge-notification/questbank",
+        "pdfUrl": "https://tnegadge.s3.amazonaws.com/notification/questbank/1713432060.pdf",
+        "pdfUrlWithPage": "https://tnegadge.s3.amazonaws.com/notification/questbank/1713432060.pdf#page=17",
+        "fileSizeBytes": 2046293,
+        "sha256": "c2680b512807e159d8b612fe07e4eb323fe82756531f8598c02512a3e7bf2767"
+      },
+      "mathsOnlyPdf": {
+        "path": "./pdfs/tn-g10-2024-mar-maths.pdf",
+        "fileSizeBytes": 143484,
+        "pageCount": 11,
+        "sha256": "3eca94bb8ae3660a117e5ede8de8656af208f3ae25f0a83025ee08d7dc131317",
+        "unmodifiedOriginalPages": true
+      },
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-11-30",
+        "method": "original-tndge-pdf-header-subject-and-page-boundary-audit",
+        "excludesBusinessMaths": true,
+        "excludesModelAndSupplementary": true,
+        "notes": "Verified Part-III Mathematics (Tamil & English Version) from official TNDGE question bank PDF."
+      },
+      "intelligence": {
+        "schemaVersion": "1.0.0",
+        "status": "reserved_for_v1_1",
+        "questions": [],
+        "chapterMappings": [],
+        "textbookExerciseRefs": [],
+        "workedSolutions": [],
+        "examYearTags": [],
+        "marksFilterReady": false,
+        "chapterFrequencyAnalysis": null
+      }
+    },
+    {
+      "id": "tn-dge-g10-2023-mar-maths",
+      "grade": 10,
+      "year": 2023,
+      "session": {
+        "code": "MAR",
+        "en": "March 2023",
+        "ta": "மார்ச் 2023"
+      },
+      "examination": {
+        "en": "SSLC Public Examination",
+        "ta": "பத்தாம் வகுப்பு பொதுத் தேர்வு"
+      },
+      "subject": {
+        "code": "6822",
+        "part": "Part - III",
+        "en": "Mathematics",
+        "ta": "கணிதம்"
+      },
+      "language": {
+        "code": "ta-en",
+        "en": "Tamil & English Version",
+        "ta": "தமிழ் மற்றும் ஆங்கில வழி"
+      },
+      "marks": 100,
+      "durationMinutes": 180,
+      "durationLabel": {
+        "en": "3 Hours",
+        "ta": "3 மணி நேரம்"
+      },
+      "pageRange": {
+        "start": 17,
+        "end": 28,
+        "count": 12,
+        "officialTotalPages": 52
+      },
+      "sourceUrl": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2023_Mar_SSLC.pdf",
+      "officialSource": {
+        "publisher": {
+          "en": "Directorate of Government Examinations, Tamil Nadu",
+          "ta": "அரசுத் தேர்வுகள் இயக்ககம், தமிழ்நாடு"
+        },
+        "portalUrl": "https://apply1.tndge.org/dge-notification/questbank",
+        "pdfUrl": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2023_Mar_SSLC.pdf",
+        "pdfUrlWithPage": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2023_Mar_SSLC.pdf#page=17",
+        "fileSizeBytes": 2154088,
+        "sha256": "4b024b4335889cbba4f4787230aaae1c76d28ae8948b4770539d515c58e0e65c"
+      },
+      "mathsOnlyPdf": {
+        "path": "./pdfs/tn-g10-2023-mar-maths.pdf",
+        "fileSizeBytes": 228513,
+        "pageCount": 12,
+        "sha256": "293c8be34af172606b9dcf23b439b7afece556becbc39eb7a1fd1e422dc6b153",
+        "unmodifiedOriginalPages": true
+      },
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-11-30",
+        "method": "original-tndge-pdf-header-subject-and-page-boundary-audit",
+        "excludesBusinessMaths": true,
+        "excludesModelAndSupplementary": true,
+        "notes": "Verified Part-III Mathematics (Tamil & English Version) from official TNDGE question bank PDF."
+      },
+      "intelligence": {
+        "schemaVersion": "1.0.0",
+        "status": "reserved_for_v1_1",
+        "questions": [],
+        "chapterMappings": [],
+        "textbookExerciseRefs": [],
+        "workedSolutions": [],
+        "examYearTags": [],
+        "marksFilterReady": false,
+        "chapterFrequencyAnalysis": null
+      }
+    },
+    {
+      "id": "tn-dge-g10-2022-may-maths",
+      "grade": 10,
+      "year": 2022,
+      "session": {
+        "code": "MAY",
+        "en": "May 2022",
+        "ta": "மே 2022"
+      },
+      "examination": {
+        "en": "SSLC Public Examination",
+        "ta": "பத்தாம் வகுப்பு பொதுத் தேர்வு"
+      },
+      "subject": {
+        "code": "6112",
+        "part": "Part - III",
+        "en": "Mathematics",
+        "ta": "கணிதம்"
+      },
+      "language": {
+        "code": "ta-en",
+        "en": "Tamil & English Version",
+        "ta": "தமிழ் மற்றும் ஆங்கில வழி"
+      },
+      "marks": 100,
+      "durationMinutes": 180,
+      "durationLabel": {
+        "en": "3 Hours",
+        "ta": "3 மணி நேரம்"
+      },
+      "pageRange": {
+        "start": 81,
+        "end": 91,
+        "count": 11,
+        "officialTotalPages": 393
+      },
+      "sourceUrl": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2022_May_SSLC.pdf",
+      "officialSource": {
+        "publisher": {
+          "en": "Directorate of Government Examinations, Tamil Nadu",
+          "ta": "அரசுத் தேர்வுகள் இயக்ககம், தமிழ்நாடு"
+        },
+        "portalUrl": "https://apply1.tndge.org/dge-notification/questbank",
+        "pdfUrl": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2022_May_SSLC.pdf",
+        "pdfUrlWithPage": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2022_May_SSLC.pdf#page=81",
+        "fileSizeBytes": 12239834,
+        "sha256": "e4fc3ce6ef6c0dbc05190bf85dab0e287f4a21ccdb5a7729e02328b1f3f73ede"
+      },
+      "mathsOnlyPdf": {
+        "path": "./pdfs/tn-g10-2022-may-maths.pdf",
+        "fileSizeBytes": 182652,
+        "pageCount": 11,
+        "sha256": "e6e585c4c84f617da74652de705519f872ceb56feb95ccc4f7348d4fa8134d08",
+        "unmodifiedOriginalPages": true
+      },
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-11-30",
+        "method": "original-tndge-pdf-header-subject-and-page-boundary-audit",
+        "excludesBusinessMaths": true,
+        "excludesModelAndSupplementary": true,
+        "notes": "Verified Part-III Mathematics (Tamil & English Version) from official TNDGE question bank PDF."
+      },
+      "intelligence": {
+        "schemaVersion": "1.0.0",
+        "status": "reserved_for_v1_1",
+        "questions": [],
+        "chapterMappings": [],
+        "textbookExerciseRefs": [],
+        "workedSolutions": [],
+        "examYearTags": [],
+        "marksFilterReady": false,
+        "chapterFrequencyAnalysis": null
+      }
+    }
+  ]
+}

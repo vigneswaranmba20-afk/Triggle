@@ -333,7 +333,12 @@ async function readCodeFromBody(request) {
 }
 
 function isHtmlEntryRequest(request, pathname) {
-  if (pathname === '/site/g12-preview/' || pathname === '/site/g12-preview/index.html') return true;
+  if (
+    pathname === '/site/g12-preview/' ||
+    pathname === '/site/g12-preview/index.html' ||
+    pathname === '/site/g12-preview/exam-papers/' ||
+    pathname === '/site/g12-preview/exam-papers/index.html'
+  ) return true;
   if (request.headers.get('Sec-Fetch-Mode') === 'navigate') {
     const lastSegment = pathname.split('/').pop() || '';
     if (!lastSegment.includes('.') || lastSegment.endsWith('.html')) return true;
@@ -720,9 +725,10 @@ body:lang(ta) .status-row{border-radius:10px;font-size:.73rem;padding:.24rem .58
 function withProtectedAssetHeaders(assetResponse, url, publicMode) {
   const headers = new Headers(assetResponse.headers);
   const isPagesDev = url.hostname.endsWith('.pages.dev');
+  const isPdf = url.pathname.toLowerCase().endsWith('.pdf');
   headers.set('X-Content-Type-Options', 'nosniff');
   headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
-  headers.set('X-Frame-Options', 'DENY');
+  headers.set('X-Frame-Options', isPdf ? 'SAMEORIGIN' : 'DENY');
   headers.set('X-G12-Access-Mode', publicMode ? 'PUBLIC' : 'LOCKED');
   if (!publicMode) {
     headers.set('Cache-Control', 'private, no-store, no-cache, must-revalidate, max-age=0');
@@ -731,7 +737,7 @@ function withProtectedAssetHeaders(assetResponse, url, publicMode) {
     headers.set('X-Robots-Tag', 'noindex, nofollow');
     headers.set(
       'Content-Security-Policy',
-      "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      `default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors ${isPdf ? "'self'" : "'none'"}; base-uri 'self'; form-action 'self'`
     );
   } else if (isPagesDev) {
     headers.set('X-Robots-Tag', 'noindex, nofollow');
