@@ -1,0 +1,659 @@
+/* Samacheer Maths — Public Exam Papers (Exam Intelligence V1.0)
+ * Bond-Light design system: ivory page, white cards, graphite ink,
+ * burgundy navigation accent, decorative brass, WCAG AA contrast >= 4.5:1.
+ * Mobile-first from 320px to desktop; zero external network assets. */
+
+@font-face {
+  font-family: "Triggle Noto Sans Tamil";
+  src: url("../assets/vendor/noto-sans-tamil/tamil.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --text-primary: #181B20;
+  --text-explanation: #404650;
+  --text-secondary: #525B62;
+  --text-navigation: #6E2933;
+  --text-correct: #166353;
+  --brand-gold: #B79253;
+  --surface-page: #F7F6F2;
+  --surface-content: #FFFFFF;
+  --surface-correct: #EFF8F4;
+  --bond-border: #D7D4CC;
+  --bond-tint: #F3F0E9;
+  --bond-selection: #F6EDE7;
+  --shadow-card: 0 5px 20px rgba(24, 27, 32, 0.045);
+  --max-width: 64rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--surface-page);
+  color: var(--text-primary);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Triggle Noto Sans Tamil", sans-serif;
+  line-height: 1.55;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
+}
+
+::selection {
+  background: #E9D8BD;
+  color: var(--text-primary);
+}
+
+a {
+  color: var(--text-navigation);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+button, a {
+  touch-action: manipulation;
+}
+
+:focus-visible {
+  outline: 3px solid var(--text-navigation);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--text-primary);
+  color: #FFFFFF;
+  padding: 0.65rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  z-index: 100;
+}
+.skip-link:focus {
+  left: 0.75rem;
+  top: 0.75rem;
+}
+
+/* Header */
+.ep-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--surface-content);
+  border-bottom: 1px solid var(--bond-border);
+}
+
+.ep-header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0.45rem clamp(0.75rem, 3vw, 1.5rem);
+  min-height: 3.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+
+.ep-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  text-decoration: none;
+  color: var(--text-primary);
+  min-width: 0;
+}
+
+.ep-brand img {
+  width: 34px;
+  height: 34px;
+  border-radius: 24%;
+  flex: none;
+  display: block;
+}
+
+.ep-brand-text {
+  font: 700 clamp(0.92rem, 3.6vw, 1.25rem)/1.15 Arial, "Liberation Sans", Roboto, sans-serif;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  white-space: nowrap;
+}
+
+.ep-header-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: none;
+}
+
+.ep-home-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 44px;
+  padding: 0 0.75rem;
+  border: 1px solid var(--bond-border);
+  border-radius: 0.75rem;
+  background: var(--surface-content);
+  color: var(--text-primary);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ep-home-link:hover {
+  background: var(--bond-tint);
+}
+
+.ep-home-link svg {
+  width: 17px;
+  height: 17px;
+  flex: none;
+}
+
+.ep-lang-switch {
+  display: inline-flex;
+  align-items: center;
+  background: var(--bond-tint);
+  border-radius: 0.75rem;
+  padding: 3px;
+  gap: 2px;
+}
+
+.ep-lang-switch button {
+  min-width: 44px;
+  min-height: 38px;
+  padding: 0 0.55rem;
+  border: 0;
+  border-radius: 0.58rem;
+  background: transparent;
+  color: var(--text-primary);
+  font: 650 0.86rem/1.3 system-ui, "Triggle Noto Sans Tamil", sans-serif;
+  cursor: pointer;
+}
+
+.ep-lang-switch button.active {
+  background: var(--surface-content);
+  box-shadow: 0 1px 4px rgba(24, 27, 32, 0.12);
+}
+
+/* Main container */
+.ep-main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: clamp(1rem, 2.8vw, 1.85rem) clamp(0.75rem, 3vw, 1.5rem) 2.5rem;
+}
+
+/* Hero / Intro */
+.ep-hero {
+  background: var(--surface-content);
+  border: 1px solid var(--bond-border);
+  border-radius: 1.15rem;
+  padding: clamp(1.1rem, 3vw, 1.75rem);
+  box-shadow: var(--shadow-card);
+  position: relative;
+  overflow: hidden;
+}
+
+.ep-hero::after {
+  content: "";
+  position: absolute;
+  right: -2.2rem;
+  bottom: -3.2rem;
+  width: 10rem;
+  height: 10rem;
+  pointer-events: none;
+  background: repeating-radial-gradient(circle, transparent 0 0.65rem, var(--bond-border) 0.68rem 0.73rem, transparent 0.76rem 1.38rem);
+  opacity: 0.45;
+}
+
+.ep-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0 0 0.45rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.ep-eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--brand-gold);
+  flex: none;
+}
+
+html[lang="ta"] .ep-eyebrow {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.ep-hero h1 {
+  margin: 0 0 0.45rem;
+  font-family: Georgia, "Times New Roman", "Triggle Noto Sans Tamil", serif;
+  font-weight: 400;
+  font-size: clamp(1.65rem, 4.2vw, 2.45rem);
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+}
+
+html[lang="ta"] .ep-hero h1 {
+  font-family: "Triggle Noto Sans Tamil", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.38rem, 3.8vw, 2rem);
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+
+.ep-hero-desc {
+  margin: 0;
+  max-width: 44rem;
+  font-size: 0.96rem;
+  color: var(--text-explanation);
+}
+
+/* Grade selector */
+.ep-grade-bar {
+  margin-top: 1.15rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.ep-grade-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: var(--bond-tint);
+  border: 1px solid var(--bond-border);
+  border-radius: 0.85rem;
+  padding: 4px;
+}
+
+.ep-grade-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  min-height: 44px;
+  padding: 0 0.95rem;
+  border: 1px solid transparent;
+  border-radius: 0.65rem;
+  background: transparent;
+  color: var(--text-primary);
+  font: 650 0.92rem/1.3 system-ui, "Triggle Noto Sans Tamil", sans-serif;
+  cursor: pointer;
+}
+
+.ep-grade-tab[aria-pressed="true"] {
+  background: var(--text-primary);
+  color: #FFFFFF;
+}
+
+.ep-grade-tab:not([aria-pressed="true"]):hover {
+  background: var(--surface-content);
+  border-color: var(--bond-border);
+}
+
+.ep-grade-tab svg {
+  width: 14px;
+  height: 14px;
+  flex: none;
+}
+
+.ep-count-pill {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+/* Year-wise paper cards */
+.ep-grid {
+  margin-top: 1.15rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 28rem), 1fr));
+  gap: 0.9rem;
+}
+
+.ep-card {
+  background: var(--surface-content);
+  border: 1px solid var(--bond-border);
+  border-radius: 1.05rem;
+  padding: 1.05rem 1.15rem;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.ep-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.ep-year-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  background: var(--bond-tint);
+  border: 1px solid #E3D8C3;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.ep-year-badge::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--brand-gold);
+}
+
+.ep-verified-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.18rem 0.58rem;
+  border-radius: 999px;
+  background: var(--surface-correct);
+  color: var(--text-correct);
+  font-size: 0.76rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.ep-card-title {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text-primary);
+}
+
+.ep-card-sub {
+  margin: 0.15rem 0 0;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.ep-meta-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ep-meta-pill {
+  padding: 0.2rem 0.55rem;
+  border-radius: 0.5rem;
+  background: var(--surface-page);
+  border: 1px solid var(--bond-border);
+  font-size: 0.8rem;
+  font-weight: 550;
+  color: var(--text-explanation);
+}
+
+.ep-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+  padding-top: 0.25rem;
+}
+
+.ep-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0.45rem 0.9rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--bond-border);
+  font: 650 0.88rem/1.3 system-ui, "Triggle Noto Sans Tamil", sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.ep-btn-primary {
+  background: var(--text-primary);
+  border-color: var(--text-primary);
+  color: #FFFFFF;
+}
+
+.ep-btn-primary:hover {
+  background: #2C313A;
+}
+
+.ep-btn-secondary {
+  background: var(--surface-content);
+  color: var(--text-primary);
+}
+
+.ep-btn-secondary:hover {
+  background: var(--bond-tint);
+  border-color: #C4BEB2;
+}
+
+.ep-btn-ghost {
+  background: var(--bond-selection);
+  border-color: #E3CFC6;
+  color: var(--text-navigation);
+}
+
+.ep-btn-ghost:hover {
+  background: #EFE1D8;
+}
+
+.ep-btn svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+
+.ep-card-source {
+  margin: 0;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--bond-tint);
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+/* Reviewer-locked panel for Grade 12 */
+.ep-locked-panel {
+  margin-top: 1.15rem;
+  background: var(--surface-content);
+  border: 1px solid var(--bond-border);
+  border-radius: 1.15rem;
+  padding: clamp(1.25rem, 3.5vw, 2rem);
+  box-shadow: var(--shadow-card);
+  max-width: 42rem;
+}
+
+.ep-locked-badge {
+  display: inline-grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 0.75rem;
+  background: var(--bond-tint);
+  border: 1px solid #DFD3BC;
+  color: var(--brand-gold);
+  margin-bottom: 0.75rem;
+}
+
+.ep-locked-panel h2 {
+  margin: 0 0 0.45rem;
+  font-size: 1.25rem;
+  color: var(--text-primary);
+}
+
+.ep-locked-panel p {
+  margin: 0 0 1rem;
+  color: var(--text-explanation);
+  font-size: 0.94rem;
+}
+
+/* Source Attribution Banner */
+.ep-attribution {
+  margin-top: 1.6rem;
+  background: var(--surface-content);
+  border: 1px solid var(--bond-border);
+  border-radius: 1rem;
+  padding: 1rem 1.15rem;
+  font-size: 0.86rem;
+  color: var(--text-explanation);
+}
+
+.ep-attribution h2 {
+  margin: 0 0 0.35rem;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.ep-attribution p {
+  margin: 0.25rem 0;
+}
+
+/* Footer */
+.ep-footer {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0.9rem clamp(0.75rem, 3vw, 1.5rem) 1.75rem;
+  border-top: 1px solid var(--bond-border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.83rem;
+  color: var(--text-secondary);
+}
+
+/* On-demand PDF Viewer Dialog */
+.ep-viewer-dialog {
+  width: min(96vw, 66rem);
+  height: min(92vh, 58rem);
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: 1px solid var(--bond-border);
+  border-radius: 1rem;
+  background: var(--surface-content);
+  color: var(--text-primary);
+  box-shadow: 0 24px 64px rgba(24, 27, 32, 0.28);
+}
+
+.ep-viewer-dialog::backdrop {
+  background: rgba(24, 27, 32, 0.52);
+}
+
+.ep-viewer-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.ep-viewer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.7rem 1rem;
+  border-bottom: 1px solid var(--bond-border);
+  background: var(--surface-content);
+}
+
+.ep-viewer-title {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ep-viewer-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex: none;
+}
+
+.ep-viewer-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface-page);
+}
+
+.ep-viewer-frame {
+  width: 100%;
+  flex: 1 1 auto;
+  border: 0;
+  background: #FFFFFF;
+}
+
+.ep-viewer-note {
+  margin: 0;
+  padding: 0.55rem 1rem;
+  border-top: 1px solid var(--bond-border);
+  background: var(--bond-tint);
+  font-size: 0.82rem;
+  color: var(--text-explanation);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.ep-status {
+  margin-top: 1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 0.85rem;
+  border: 1px solid var(--bond-border);
+  background: var(--surface-content);
+  font-size: 0.92rem;
+  color: var(--text-explanation);
+}
+
+@media (max-width: 520px) {
+  .ep-home-link span { display: none; }
+  .ep-home-link { padding: 0 0.65rem; }
+  .ep-card { padding: 0.9rem 0.95rem; }
+  .ep-card-actions { flex-direction: column; }
+  .ep-card-actions .ep-btn { width: 100%; }
+  .ep-viewer-dialog { width: 98vw; height: 92vh; border-radius: 0.75rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ep-btn { transition: none; }
+}
+
+@media (forced-colors: active) {
+  .ep-card, .ep-hero, .ep-locked-panel, .ep-btn, .ep-grade-tab {
+    border: 1px solid CanvasText;
+  }
+}

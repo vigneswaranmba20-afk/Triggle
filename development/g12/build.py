@@ -45,9 +45,19 @@ def build(out):
     shutil.copyfile(assets/'vendor/noto-sans-tamil/OFL.txt',out/'Tamil-font-license.txt')
     shutil.copyfile(HERE/'edition2025/glossary.json',out/'glossary.json')
     shutil.copyfile(HERE/'edition2025/ch2_glossary.json',out/'ch2_glossary.json')
+    ep_src = HERE/'exam-papers'
+    if ep_src.is_dir():
+        ep_out = out/'exam-papers'
+        shutil.copytree(ep_src, ep_out)
+        ep_css = (site/'exam-papers/exam-papers.css').read_text(encoding='utf-8').replace(
+            '../assets/vendor/noto-sans-tamil/tamil.woff2', '../tamil.woff2'
+        )
+        (ep_out/'exam-papers.css').write_text(ep_css, encoding='utf-8')
+        shutil.copyfile(site/'exam-papers/exam-papers.js', ep_out/'exam-papers.js')
     rows=content()
     (out/'questions.json').write_text(json.dumps(rows,ensure_ascii=False,separators=(',',':')))
     files=sorted(p for p in out.rglob('*') if p.is_file() and not p.name.startswith('.') and p.name!='sw.js')
+    precache_files=[p for p in files if p.suffix.lower()!='.pdf']
     digest=hashlib.sha256()
     for p in files:
         digest.update(str(p.relative_to(out)).encode()+b'\0'+p.read_bytes())
@@ -59,7 +69,7 @@ def build(out):
     html=entry.read_text(encoding='utf-8').replace('<html lang="en">',f'<html lang="en" data-release="{revision}">',1)
     html=re.sub(r'((?:src|href)=")([^"#?]+\.(?:css|js|png|webmanifest))"',lambda m: f'{m[1]}{m[2]}?v={revision}"',html)
     entry.write_text(html,encoding='utf-8')
-    sw=template.replace('__REV__',revision).replace('__FILES__',json.dumps(['./']+['./'+p.relative_to(out).as_posix() for p in files]))
+    sw=template.replace('__REV__',revision).replace('__FILES__',json.dumps(['./']+['./'+p.relative_to(out).as_posix() for p in precache_files]))
     (out/'sw.js').write_text(sw)
     return sum(p.stat().st_size for p in files)
 if __name__=='__main__':

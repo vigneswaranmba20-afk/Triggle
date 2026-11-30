@@ -91,16 +91,35 @@ function buildAndroidWebBundle() {
     fs.rmSync(path.join(OUT_DIR, forbidden), { recursive: true, force: true });
   }
 
+  // Copy lightweight Public Exam Papers UI & manifest (PDFs stay on-demand online, never bundled in APK)
+  const epOut = path.join(OUT_DIR, 'exam-papers');
+  fs.mkdirSync(epOut, { recursive: true });
+  for (const epFile of ['index.html', 'exam-papers.css', 'exam-papers.js', 'manifest.json']) {
+    const src = path.join(SITE_DIR, 'exam-papers', epFile);
+    assert(fs.existsSync(src), `Missing exam-papers source: site/exam-papers/${epFile}`);
+    fs.copyFileSync(src, path.join(epOut, epFile));
+  }
+  const epIndexPath = path.join(epOut, 'index.html');
+  fs.writeFileSync(
+    epIndexPath,
+    fs.readFileSync(epIndexPath, 'utf8').replace(
+      '<html lang="en" data-exam-mode="public">',
+      '<html lang="en" data-exam-mode="public" data-android-bundled="1">'
+    ),
+    'utf8'
+  );
+
   // Verify every local relative href/src target in bundled HTML pages exists in OUT_DIR
   const missingLocalTargets = [];
-  for (const htmlFile of ['index.html', 'privacy.html', 'error.html']) {
-    const htmlContent = fs.readFileSync(path.join(OUT_DIR, htmlFile), 'utf8');
-    const attrRe = /\b(?:href|src)="(\.\/[^"#?]*)/g;
+  for (const htmlFile of ['index.html', 'privacy.html', 'error.html', 'exam-papers/index.html']) {
+    const htmlPath = path.join(OUT_DIR, htmlFile);
+    const htmlContent = fs.readFileSync(htmlPath, 'utf8');
+    const attrRe = /\b(?:href|src)="(\.\.?\/[^"#?]*)/g;
     let m;
     while ((m = attrRe.exec(htmlContent)) !== null) {
-      const targetRel = m[1].replace(/^\.\//, '');
-      if (!targetRel) continue;
-      const resolved = path.join(OUT_DIR, targetRel);
+      const targetRel = m[1];
+      if (!targetRel || targetRel === './' || targetRel === '../') continue;
+      const resolved = path.resolve(path.dirname(htmlPath), targetRel);
       if (!fs.existsSync(resolved)) {
         missingLocalTargets.push(`${htmlFile} -> ${m[1]}`);
       }
