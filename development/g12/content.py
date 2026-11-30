@@ -27,6 +27,13 @@ def matrix(rows, augmented=False):
 
 
 def item(ex, key, en_page, ta_page, prompt, quick, deep, answer, **extra):
-    return dict(id=f"g12-ch1-ex1.{ex}-q{key}", exercise=f"1.{ex}", key=key,
+    return dict(id=f"g12-ch1-ex1.{ex}-q{key}", chapter=1, exercise=f"1.{ex}", key=key,
                 pages=pair(en_page,ta_page), prompt=prompt, quick=quick, deep=deep,
                 answer=answer, **extra)
+
+
+def ch2_item(ex, key, en_page, ta_page, prompt, quick, deep, answer, **extra):
+    return dict(id=f"g12-ch2-ex2.{ex}-q{key}", chapter=2, exercise=f"2.{ex}", key=key,
+                pages=pair(en_page,ta_page), prompt=prompt, quick=quick, deep=deep,
+                answer=answer, **extra)
+

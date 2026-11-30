@@ -78,8 +78,6 @@ https://*.triggle-direct.pages.dev/*
 
 /site/sync/manifest.json
   Cache-Control: public, max-age=60, must-revalidate
-  Access-Control-Allow-Origin: *
-  X-Content-Type-Options: nosniff
 
 /site/sync/*
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400

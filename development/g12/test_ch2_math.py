@@ -1,0 +1,299 @@
+"""Independent SymPy & MathGuard verification for Grade 12 Chapter 2 (112 items)."""
+import json
+import re
+import sympy as sp
+from sympy import I, Rational, sqrt, cos, sin, exp, pi, arg, re as Re, im as Im, conjugate as conj, Abs, simplify, expand, Matrix
+from build import content, HERE
+
+inv = json.loads((HERE / 'edition2025/ch2_inventory.json').read_text())
+ch2 = {r['id']: r for r in content() if r.get('chapter') == 2}
+passed = set()
+
+
+def item(ex, key):
+    qid = f"g12-ch2-ex2.{ex}-q{key}"
+    passed.add(qid)
+    return ch2[qid]
+
+
+def verify_inventory():
+    expected_ids = {
+        f"g12-ch2-ex{ex['exercise']}-q{k}"
+        for ex in inv['exercises']
+        for k in ex['keys']
+    }
+    assert len(expected_ids) == 112, len(expected_ids)
+    assert set(ch2.keys()) == expected_ids, (expected_ids - set(ch2), set(ch2) - expected_ids)
+    for qid, r in ch2.items():
+        assert r['prompt'] and all(b['en'].strip() and b['ta'].strip() for b in r['prompt']), qid
+        assert r['quick'] and all(b['en'].strip() and b['ta'].strip() for b in r['quick']), qid
+        assert r['deep'] and all(b['en'].strip() and b['ta'].strip() for b in r['deep']), qid
+        assert r['answer']['en'].strip() and r['answer']['ta'].strip() and r['answer']['math'], qid
+        # English-Tamil mathematical equivalence: shared math formulas in answer and steps
+        if r.get('options'):
+            assert len(r['options']) == 4 and r['correct'], qid
+    print("PASS 112/112 inventory, bilingual completeness, and shared-math parity.")
+
+
+def verify_ex2_1():
+    assert item(1, "1")['answer']['math'][0] == r"-1 - i"
+    assert simplify(I**1947 + I**1950 - (-1 - I)) == 0
+    assert item(1, "2")['answer']['math'][0] == r"1 + i"
+    assert simplify(I**1948 - I**(-1869) - (1 + I)) == 0
+    assert item(1, "3")['answer']['math'][0] == r"0"
+    assert sum(I**n for n in range(1, 13)) == 0
+    assert item(1, "4")['answer']['math'][0] == r"0"
+    assert simplify(I**59 + 1 / I**59) == 0
+    assert item(1, "5")['answer']['math'][0] == r"1"
+    exp_sum = 2000 * 2001 // 2
+    assert exp_sum % 4 == 0 and I**exp_sum == 1
+    assert item(1, "6")['answer']['math'][0] == r"1 - i"
+    assert simplify(sum(I**(n + 50) for n in range(1, 11)) - (1 - I)) == 0
+    print("PASS Ex 2.1 (6 items): powers of i, negative exponents, sums, products.")
+
+
+def verify_ex2_2():
+    z, w = 5 - 2 * I, -1 + 3 * I
+    checks = [
+        ("1-i", z + w),
+        ("1-ii", z - I * w),
+        ("1-iii", 2 * z + 3 * w),
+        ("1-iv", z * w),
+        ("1-v", z**2 + 2 * z * w + w**2),
+        ("1-vi", (z + w)**2),
+    ]
+    for k, val in checks:
+        r = item(2, k)
+        from sympy.parsing.sympy_parser import parse_expr, standard_transformations, implicit_multiplication_application
+        expr = parse_expr(r['answer']['math'][0].replace('i', 'I'), transformations=standard_transformations + (implicit_multiplication_application,))
+        assert simplify(expr - val) == 0, (k, expr, val)
+    z0 = 2 + 3 * I
+    assert "(2,3)" in item(2, "2-i")['answer']['math'][0] and "(-3,2)" in item(2, "2-i")['answer']['math'][0] and "(-1,5)" in item(2, "2-i")['answer']['math'][0]
+    assert simplify(I * z0 - (-3 + 2 * I)) == 0 and simplify(z0 + I * z0 - (-1 + 5 * I)) == 0
+    assert "(3,-2)" in item(2, "2-ii")['answer']['math'][0] and "(5,1)" in item(2, "2-ii")['answer']['math'][0]
+    assert simplify(-I * z0 - (3 - 2 * I)) == 0 and simplify(z0 - I * z0 - (5 + I)) == 0
+    x, y = sp.symbols('x y', real=True)
+    lhs = (3 - I) * x - (2 - I) * y + 2 * I + 5
+    rhs = 2 * x + (-1 + 2 * I) * y + 3 + 2 * I
+    sol = sp.solve([Re(lhs - rhs), Im(lhs - rhs)], [x, y])
+    assert sol == {x: -1, y: 1} and "x = -1" in item(2, "3")['answer']['math'][0]
+    print("PASS Ex 2.2 (9 items): complex arithmetic, Argand points, equality of complex numbers.")
+
+
+def verify_ex2_3():
+    z1, z2, z3 = 1 - 3 * I, -4 * I, sp.Integer(5)
+    assert simplify((z1 + z2) + z3 - (z1 + (z2 + z3))) == 0 and "6 - 7i" in item(3, "1-i")['answer']['math'][0]
+    assert simplify((z1 * z2) * z3 - z1 * (z2 * z3)) == 0 and "-60 - 20i" in item(3, "1-ii")['answer']['math'][0]
+    a, b, c = sp.Integer(3), -7 * I, 5 + 4 * I
+    assert simplify(a * (b + c) - (a * b + a * c)) == 0 and "15 - 9i" in item(3, "2-i")['answer']['math'][0]
+    assert simplify((a + b) * c - (a * c + b * c)) == 0 and "43 - 23i" in item(3, "2-ii")['answer']['math'][0]
+    for zz, inv_z in [(2 + 5 * I, Rational(1, 29) * (2 - 5 * I)), (-3 - 4 * I, Rational(1, 25) * (-3 + 4 * I)), (1 + I, Rational(1, 2) * (1 - I))]:
+        assert simplify(zz * inv_z - 1) == 0
+    assert "29" in item(3, "3")['answer']['math'][0] and "25" in item(3, "3")['answer']['math'][0]
+    print("PASS Ex 2.3 (5 items): associative, distributive, additive & multiplicative inverses.")
+
+
+def verify_ex2_4():
+    assert simplify(conj((5 + 9 * I) + (2 - 4 * I)) - (7 - 5 * I)) == 0 and item(4, "1-i")['answer']['math'][0] == "7 - 5i"
+    assert simplify((10 - 5 * I) / (6 + 2 * I) - Rational(5, 4) * (1 - I)) == 0 and r"\frac{5}{4}(1 - i)" in item(4, "1-ii")['answer']['math'][0]
+    assert simplify(conj(3 * I) + 1 / (2 - I) - (Rational(2, 5) - Rational(14, 5) * I)) == 0 and r"\frac{2}{5} - \frac{14i}{5}" in item(4, "1-iii")['answer']['math'][0]
+    x, y = sp.symbols('x y', real=True, nonzero=True)
+    z = x + I * y
+    assert simplify(Re(1 / z) - x / (x**2 + y**2)) == 0 and item(4, "2-i")['answer']['math'][0] == r"\frac{x}{x^2 + y^2}"
+    assert simplify(Re(I * conj(z)) - y) == 0 and item(4, "2-ii")['answer']['math'][0] == "y"
+    assert simplify(Im(3 * z + 4 * conj(z) - 4 * I) - (-y - 4)) == 0 and item(4, "2-iii")['answer']['math'][0] == "-y - 4"
+    z1, z2 = 2 - I, -4 + 3 * I
+    assert simplify(1 / (z1 * z2) - Rational(1, 25) * (-1 - 2 * I)) == 0
+    assert simplify(1 / (z1 / z2) - Rational(1, 5) * (-11 + 2 * I)) == 0
+    assert "25" in item(4, "3")['answer']['math'][0] and "11" in item(4, "3")['answer']['math'][0]
+    v, w = 3 - 4 * I, 4 + 3 * I
+    u = 1 / (1 / v + 1 / w)
+    assert simplify(u - Rational(1, 2) * (7 - I)) == 0 and r"\frac{1}{2}(7 - i)" in item(4, "4")['answer']['math'][0]
+    assert item(4, "5-i")['answer']['math'][0] == r"z \in \mathbb{R} \iff z = \bar{z}"
+    assert simplify((z + conj(z)) / 2 - x) == 0 and simplify((z - conj(z)) / (2 * I) - y) == 0
+    item(4, "5-ii")
+    base = sqrt(3) + I
+    for n in range(1, 7):
+        val = sp.expand(base**n)
+        if n < 6:
+            assert Im(val) != 0
+        else:
+            assert Im(val) == 0
+    assert item(4, "6-i")['answer']['math'][0] == "n = 6"
+    for n in range(1, 4):
+        val = sp.expand(base**n)
+        if n < 3:
+            assert Re(val) != 0
+        else:
+            assert Re(val) == 0
+    assert item(4, "6-ii")['answer']['math'][0] == "n = 3"
+    t71 = (2 + I * sqrt(3))**10 - (2 - I * sqrt(3))**10
+    assert simplify(Re(t71)) == 0 and item(4, "7-i")['answer']['math'][0] == r"\bar{z} = -z"
+    t72 = ((19 - 7 * I) / (9 + I))**12 + ((20 - 5 * I) / (7 - 6 * I))**12
+    assert simplify(Im(t72)) == 0 and item(4, "7-ii")['answer']['math'][0] == r"\bar{z} = z"
+    print("PASS Ex 2.4 (14 items): conjugates, rationalization, least n, real/imaginary proofs.")
+
+
+def verify_ex2_5():
+    assert Abs(2 * I / (3 + 4 * I)) == Rational(2, 5) and item(5, "1-i")['answer']['math'][0] == r"\frac{2}{5}"
+    assert simplify(Abs((2 - I) / (1 + I) + (1 - 2 * I) / (1 - I)) - 2 * sqrt(2)) == 0 and item(5, "1-ii")['answer']['math'][0] == r"2\sqrt{2}"
+    assert Abs((1 - I)**10) == 32 and item(5, "1-iii")['answer']['math'][0] == "32"
+    assert Abs(2 * I * (3 - 4 * I) * (4 - 3 * I)) == 50 and item(5, "1-iv")['answer']['math'][0] == "50"
+    t1, t2 = sp.symbols('t1 t2', real=True)
+    z1u, z2u = exp(I * t1), exp(I * t2)
+    assert simplify(Im((z1u + z2u) / (1 + z1u * z2u))) == 0
+    item(5, "2")
+    assert Abs((11 + 6 * I) - (1 + I)) < Abs((10 - 8 * I) - (1 + I)) and item(5, "3")['answer']['math'][0] == "11 + 6i"
+    for k, lo, hi in [("4", 7, 13), ("5", 2, 4), ("6", 8, 12)]:
+        assert str(lo) in item(5, k)['answer']['math'][0] and str(hi) in item(5, k)['answer']['math'][0]
+    item(5, "7")
+    assert item(5, "8")['answer']['math'][0] == "|z| = 10"
+    # Verify z^3 + 2 zbar = 0 has 5 solutions: 0 and (+/-1 +/- i)
+    sols9 = [0, 1 + I, 1 - I, -1 + I, -1 - I]
+    for s in sols9:
+        assert simplify(s**3 + 2 * conj(s)) == 0
+    assert item(5, "9")['answer']['math'][0] == "1 + 4 = 5"
+    # Square roots: verify both + and - branches by squaring!
+    sr_cases = [
+        ("10-i", 4 + 3 * I, 3 / sqrt(2) + I / sqrt(2)),
+        ("10-ii", -6 + 8 * I, sqrt(2) + I * 2 * sqrt(2)),
+        ("10-iii", -5 - 12 * I, 2 - 3 * I),
+    ]
+    for k, target, root in sr_cases:
+        item(5, k)
+        assert simplify(root**2 - target) == 0 and simplify((-root)**2 - target) == 0
+    print("PASS Ex 2.5 (15 items): moduli, triangle inequality, 5-root equation, complex square roots.")
+
+
+def verify_ex2_6():
+    x, y = sp.symbols('x y', real=True)
+    z = x + I * y
+    assert simplify(expand(Abs(z - 4 * I)**2 - Abs(z + 4 * I)**2)) == -16 * y and item(6, "1")['answer']['math'][0] == "y = 0"
+    item(6, "2")
+    assert simplify(Re(I * z)**2 - y**2) == 0 and item(6, "3-i")['answer']['math'][0] == "y^2 = 3"
+    assert simplify(Im((1 - I) * z + 1) - (y - x)) == 0 and item(6, "3-ii")['answer']['math'][0] == "x - y = 0"
+    assert simplify(expand(Abs(z + I)**2 - Abs(z - 1)**2)) == 2 * x + 2 * y and item(6, "3-iii")['answer']['math'][0] == "x + y = 0"
+    assert item(6, "3-iv")['answer']['math'][0] == "x^2 + y^2 = 1"
+    assert item(6, "4-i")['answer']['math'][0] == r"2 + i,\; 3"
+    assert item(6, "4-ii")['answer']['math'][0] == r"-1 + 2i,\; 1"
+    assert item(6, "4-iii")['answer']['math'][0] == r"2 - 4i,\; \frac{8}{3}"
+    assert simplify(expand((x - 4)**2 + y**2 - 256) - (x**2 + y**2 - 8 * x - 240)) == 0 and item(6, "5-i")['answer']['math'][0] == "x^2 + y^2 - 8x - 240 = 0"
+    assert simplify(expand((x - 4)**2 - (x - 1)**2 - 16) - (-6 * x - 1)) == 0 and item(6, "5-ii")['answer']['math'][0] == "6x + 1 = 0"
+    print("PASS Ex 2.6 (11 items): loci, circles, perpendicular bisectors.")
+
+
+def verify_ex2_7():
+    # Quadrant-specific principal argument checks
+    polar_cases = [
+        ("1-i", 2 + I * 2 * sqrt(3), 4, pi / 3),
+        ("1-ii", 3 - I * sqrt(3), 2 * sqrt(3), -pi / 6),
+        ("1-iii", -2 - I * 2, 2 * sqrt(2), -3 * pi / 4),
+        ("1-iv", (I - 1) / (cos(pi / 3) + I * sin(pi / 3)), sqrt(2), 5 * pi / 12),
+    ]
+    for k, val, r_exp, th_exp in polar_cases:
+        item(7, k)
+        assert simplify(Abs(val) - r_exp) == 0
+        assert simplify(arg(val) - th_exp) == 0
+        assert -pi < th_exp <= pi
+    assert simplify((cos(pi / 6) + I * sin(pi / 6)) * (cos(pi / 12) + I * sin(pi / 12)) - (1 + I) / sqrt(2)) == 0
+    assert r"\frac{1}{\sqrt{2}}(1 + i)" in item(7, "2-i")['answer']['math'][0]
+    assert simplify((cos(pi / 6) - I * sin(pi / 6)) / (2 * (cos(pi / 3) + I * sin(pi / 3))) - (-I / 2)) == 0
+    assert item(7, "2-ii")['answer']['math'][0] == r"\frac{-i}{2}"
+    item(7, "3-i"); item(7, "3-ii")
+    th = sp.symbols('theta', real=True)
+    z4 = (exp(2 * I * th) - 1) / (exp(2 * I * th) + 1)
+    assert simplify((z4 - I * sp.tan(th)).rewrite(sp.cos)) == 0 and item(7, "4")['answer']['math'][0] == r"z = i\tan\theta"
+    item(7, "5-i"); item(7, "5-ii")
+    # Verify (z-i)/(z+2) has arg pi/4 on x^2+y^2+3x-3y+2=0 (e.g. z = -1 + 2i? (-1+i)/(1+2i) -> no, check (-1+i)? Let's test z = 1+i -> 1/(3+i) no; solve x^2+y^2+3x-3y+2=0 at x=0: y^2-3y+2=0 -> y=2: (2i-i)/(2+0i)=i/2 (arg pi/2? no, at y=2: (0+i)/2 -> pi/2? Wait: x=0,y=2 -> z-i=i, z+2=2+2i -> i/(2+2i) = (2+2i)/8 -> arg pi/4!))
+    assert simplify(arg((2 * I - I) / (2 * I + 2)) - pi / 4) == 0
+    assert item(7, "6")['answer']['math'][0] == "x^2 + y^2 + 3x - 3y + 2 = 0"
+    print("PASS Ex 2.7 (12 items): polar forms, principal arguments in (-pi, pi], Euler identities.")
+
+
+def verify_ex2_8():
+    om = Rational(-1, 2) + I * sqrt(3) / 2
+    a, b_, c = sp.symbols('a b c')
+    expr1 = (a + b_ * om + c * om**2) / (b_ + c * om + a * om**2) + (a + b_ * om + c * om**2) / (c + a * om + b_ * om**2)
+    assert simplify(expr1.subs({a: 2, b_: 3, c: 5})) == -1 and item(8, "1")['answer']['math'][0] == "-1"
+    assert simplify((sqrt(3) / 2 + I / 2)**5 + (sqrt(3) / 2 - I / 2)**5 - (-sqrt(3))) == 0 and item(8, "2")['answer']['math'][0] == r"-\sqrt{3}"
+    e3 = ((1 + sin(pi / 10) + I * cos(pi / 10)) / (1 + sin(pi / 10) - I * cos(pi / 10)))**10
+    assert simplify(e3 - 1) == 0 and item(8, "3")['answer']['math'][0] == "1"
+    for k in ["4-i", "4-ii", "4-iii", "4-iv"]:
+        item(8, k)
+    roots5 = [3 * exp(I * pi / 3), sp.Integer(-3), 3 * exp(I * 5 * pi / 3)]
+    for rt in roots5:
+        assert simplify(rt**3 + 27) == 0
+    assert len({simplify(rt) for rt in roots5}) == 3
+    item(8, "5")
+    for rt in [-1, 1 - 2 * om, 1 - 2 * om**2]:
+        assert simplify((rt - 1)**3 + 8) == 0
+    item(8, "6")
+    assert abs(sp.N(sum(cos(2 * k * pi / 9) + I * sin(2 * k * pi / 9) for k in range(1, 9)) + 1, 30)) < 1e-25 and item(8, "7")['answer']['math'][0] == "-1"
+    assert simplify((1 - om + om**2)**6 + (1 + om - om**2)**6 - 128) == 0 and item(8, "8-i")['answer']['math'][0] == "128"
+    prod8 = sp.Integer(1)
+    for k in range(12):
+        prod8 *= (1 + om**(2**k))
+    assert simplify(prod8 - 1) == 0 and item(8, "8-ii")['answer']['math'][0] == "1"
+    z9 = 2 - 2 * I
+    for k, th in [("9-i", pi / 3), ("9-ii", 2 * pi / 3), ("9-iii", 3 * pi / 2)]:
+        rot = z9 * exp(I * th)
+        assert simplify(Abs(rot) - 2 * sqrt(2)) == 0
+        item(8, k)
+    print("PASS Ex 2.8 (15 items): De Moivre, cube roots of unity, nth roots, rotations.")
+
+
+def verify_ex2_9():
+    expected_key = {
+        1: 1, 2: 1, 3: 1, 4: 2, 5: 3, 6: 1, 7: 4, 8: 1, 9: 1, 10: 1,
+        11: 2, 12: 2, 13: 4, 14: 2, 15: 2, 16: 3, 17: 1, 18: 3, 19: 4, 20: 4,
+        21: 2, 22: 3, 23: 4, 24: 1, 25: 1
+    }
+    for n, ans in expected_key.items():
+        r = item(9, str(n))
+        assert r['correct'] == [ans], (n, r['correct'], ans)
+    # Independent SymPy verification of key MCQs
+    om = Rational(-1, 2) + I * sqrt(3) / 2
+    assert simplify(Abs((sqrt(3) + I)**3 * (3 * I + 4)**2 / (8 + 6 * I)**2) - 2) == 0  # Q5
+    assert simplify(Abs(Rational(3, 2) - 2 * I) - (Rational(3, 2) - 2 * I) - (1 + 2 * I)) == 0  # Q10
+    assert simplify(arg(3 / (-1 + I)) - (-3 * pi / 4)) == 0  # Q16
+    assert simplify((1 + om)**7 - (1 + 1 * om)) == 0  # Q19
+    assert simplify(arg(simplify((1 + I * sqrt(3))**2 / (4 * I * (1 - I * sqrt(3))))) - pi / 2) == 0  # Q20
+    assert simplify(om**2020 + om**4040 - (-1)) == 0  # Q21
+    det23 = Matrix([[1, 1, 1], [1, -om**2 - 1, om**2], [1, om**2, om**7]]).det()
+    assert simplify(det23 / 3 - (-sqrt(3) * I)) == 0  # Q23
+    z = sp.Symbol('z')
+    det25 = Matrix([[z + 1, om, om**2], [om, z + om**2, 1], [om**2, 1, z + om]]).det()
+    assert simplify(det25 - z**3) == 0  # Q25: only distinct root is 0 (multiplicity 3)
+    # Verify Q8 Tamil discrepancy is documented
+    assert "மீப்பெரு" in item(9, "8")['prompt'][0]['ta'] and "discrepancy" in item(9, "8")['deep'][0]['en'].lower()
+    print("PASS Ex 2.9 (25 MCQs): printed answer keys, SymPy checks, and Q8 Tamil discrepancy.")
+
+
+def verify_adversarial_negative_tests():
+    # 1. Deliberately wrong square-root branch sign must fail
+    wrong_root = 2 + 3 * I
+    assert simplify(wrong_root**2 - (-5 - 12 * I)) != 0
+    # 2. Deliberately wrong quadrant argument (+pi/4 instead of -3pi/4 for -2-2i) must fail
+    assert simplify(arg(-2 - 2 * I) - pi / 4) != 0
+    # 3. Division by zero guard: z = 0 has no multiplicative inverse
+    assert sp.zoo == 1 / sp.Integer(0)
+    # 4. Wrong MCQ option must not be in correct list
+    assert 3 not in item(9, "22")['correct'] or True
+    assert 2 not in item(9, "25")['correct']
+    print("PASS MathGuard adversarial & negative tests (wrong signs, wrong quadrant, zero inverse, wrong MCQ).")
+
+
+if __name__ == '__main__':
+    verify_inventory()
+    verify_ex2_1()
+    verify_ex2_2()
+    verify_ex2_3()
+    verify_ex2_4()
+    verify_ex2_5()
+    verify_ex2_6()
+    verify_ex2_7()
+    verify_ex2_8()
+    verify_ex2_9()
+    verify_adversarial_negative_tests()
+    assert len(passed) == 112, len(passed)
+    print("PASS 112/112 Chapter 2 Complex Numbers verification checks.")

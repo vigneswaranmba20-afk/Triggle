@@ -93,6 +93,7 @@ async function browserChecks(root, release) {
     const context = await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,
       reducedMotion:'reduce',userAgent:'Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/149.0 Mobile Safari/537.36'});
     const page = await context.newPage();
+    await page.route('https://samacheermaths.in/site/sync/**', route => route.fulfill({ status: 304, body: '' }));
     const cdp = await context.newCDPSession(page);
     await cdp.send('Emulation.setCPUThrottlingRate',{rate:4});
     const errors = [];
