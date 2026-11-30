@@ -50,6 +50,46 @@ function math(tex,display=true){
   if(display)requestAnimationFrame(()=>{if(n.scrollWidth>n.clientWidth+1){n.tabIndex=0;n.setAttribute('role','region');n.setAttribute('aria-label',T('Scrollable equation','நகர்த்திப் படிக்கக்கூடிய சமன்பாடு'));}});
   return n;
 }
+
+// Only concept rules use these presentation-only line breaks. Exercise math remains unchanged.
+// Preserve the original mathematical statements and keep independent identities on separate lines.
+function conceptRule(tex){
+  const wrap=el('div','','concept-rule');
+  wrap.append(el('span',T('Mathematical rule','கணித விதி'),'micro-label'));
+  if(tex===String.raw`\rho(A) = \text{number of nonzero rows in row-echelon form}`){
+    const definition=el('div','','rule-definition');
+    definition.append(math(String.raw`\rho(A) =`,false),el('span',T('number of nonzero rows in row-echelon form','படி வடிவ பூச்சியமற்ற நிரைகளின் எண்ணிக்கை')));
+    wrap.append(definition);
+    return wrap;
+  }
+  let lines;
+  if(tex.includes(String.raw`R_i \leftrightarrow R_j`) && tex.includes(String.raw`R_i + kR_j`)){
+    lines=[String.raw`R_i \leftrightarrow R_j`,String.raw`R_i \rightarrow kR_i\;(k\neq 0)`,String.raw`R_i \rightarrow R_i + kR_j`];
+  }else if(tex.includes(String.raw`\rho([A \mid B])`) && tex.includes(String.raw`\text{unique}`)){
+    lines=[String.raw`\begin{aligned}\rho(A)=\rho([A\mid B])&=n\\&\Rightarrow\text{unique}\end{aligned}`,String.raw`\begin{aligned}\rho(A)=\rho([A\mid B])&<n\\&\Rightarrow\text{infinite}\end{aligned}`];
+  }else{
+    lines=tex.startsWith(String.raw`\begin{aligned}`)?[tex]:tex.split(/,\s*\\(?:qquad|quad|;)\s*/);
+    const breaks=[
+      [String.raw`z_1 + z_2 =`,'='],
+      [String.raw`z^{-1} =` ,String.raw` = \dfrac{\bar{z}}`],
+      [String.raw`|z - z_0| = r`,String.raw`\iff`],
+      [String.raw`(r_1\operatorname{cis}`,'='],
+      [String.raw`(\cos\theta + i\sin\theta)^n`,'=']
+    ];
+    lines=lines.flatMap(line=>{
+      for(const [prefix,separator] of breaks){
+        if(line.startsWith(prefix)){
+          const cut=line.indexOf(separator);
+          if(cut>0)return [line.slice(0,cut).trim(),line.slice(cut).trim()];
+        }
+      }
+      return [line];
+    });
+  }
+  for(const line of lines)wrap.append(math(line));
+  return wrap;
+}
+
 function paragraph(b){
   const n=el('div','','step');
   const parts=(b[lang]||'').split(/«([^»]+)»/);
@@ -148,12 +188,14 @@ function renderChapter2Block(headingTag='h2',withDivider=false){
   return wrap;
 }
 
-function chapterHubCard(num,hash,titleText,metaText){
+function chapterHubCard(num,hash,iconSvg,titleText,metaText){
   const a=el('a','','chapter-hub-card');
   a.href='#'+hash;
   const top=el('span','','chapter-hub-top');
-  top.append(el('span',T('Chapter ','அத்தியாயம் ')+num,'chapter-hub-badge'),el('span','→','hub-tile-arrow'));
-  a.append(top,el('strong',titleText),el('small',metaText));
+  const icon=el('span','','hub-tile-icon');icon.setAttribute('aria-hidden','true');icon.innerHTML=iconSvg;
+  const arrow=el('span','→','hub-tile-arrow');arrow.setAttribute('aria-hidden','true');
+  top.append(icon,arrow);
+  a.append(top,el('span',T('Chapter ','அத்தியாயம் ')+num,'chapter-hub-badge'),el('strong',titleText),el('small',metaText));
   return a;
 }
 
@@ -165,10 +207,10 @@ function home(){
   const chHub=el('nav','','chapter-hub-grid');
   chHub.setAttribute('aria-label',T('Chapters','அத்தியாயங்கள்'));
   chHub.append(
-    chapterHubCard('01','chapter-1',T('Applications of Matrices and Determinants','அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்'),T('Ex 1.1–1.8 · 91 items · 10 concepts','பயிற்சி 1.1–1.8 · 91 வினாக்கள் · 10 கருத்துகள்')),
-    chapterHubCard('02','chapter-2',T('Complex Numbers','கலப்பு எண்கள்'),T('Ex 2.1–2.9 · 112 items · 9 concepts','பயிற்சி 2.1–2.9 · 112 வினாக்கள் · 9 கருத்துகள்'))
+    chapterHubCard('01','chapter-1',MATRIX_ICON,T('Applications of Matrices and Determinants','அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்'),T('Ex 1.1–1.8 · 91 items · 10 concepts','பயிற்சி 1.1–1.8 · 91 வினாக்கள் · 10 கருத்துகள்')),
+    chapterHubCard('02','chapter-2',COMPLEX_ICON,T('Complex Numbers','கலப்பு எண்கள்'),T('Ex 2.1–2.9 · 112 items · 9 concepts','பயிற்சி 2.1–2.9 · 112 வினாக்கள் · 9 கருத்துகள்'))
   );
-  root.append(chHub,renderChapter1Block('h2'),renderChapter2Block('h2',true));
+  root.append(chHub);
 }
 
 function chapterView(ch){
@@ -262,7 +304,7 @@ function labs(index){
         {label:T('Chapter 1','அத்தியாயம் 1'),hash:'chapter-1'},
         {label:T('Concepts','கருத்துகள்')}
       ]),
-      link(T('← Chapter 1','← அத்தியாயம் 1'),'home','back'),
+      link(T('← Chapter 1','← அத்தியாயம் 1'),'chapter-1','back'),
       el('p',T('Class 12 · Chapter 1','வகுப்பு 12 · அத்தியாயம் 1'),'eyebrow'),
       el('h1',T('Matrix concepts','அணி கருத்துகள்'))
     );
@@ -301,11 +343,7 @@ function labs(index){
   const col2=el('div','','concept-brief-item');
   col2.append(el('span',T('Why it works','ஏன் செயல்படுகிறது?'),'micro-label'),el('p',s.why[lang]));
   briefGrid.append(col1,col2);
-  brief.append(briefGrid);
-
-  const ruleWrap=el('div','','concept-rule');
-  ruleWrap.append(el('span',T('Mathematical rule','கணித விதி'),'micro-label'),math(s.rule));
-  brief.append(ruleWrap);
+  brief.append(conceptRule(s.rule),briefGrid);
   root.append(brief);
 
   const panel=el('section','','card lab');
@@ -461,10 +499,7 @@ function complexLabs(index){
   const col2=el('div','','concept-brief-item');
   col2.append(el('span',T('Why it works','ஏன் செயல்படுகிறது?'),'micro-label'),el('p',s.why[lang]));
   briefGrid.append(col1,col2);
-  brief.append(briefGrid);
-  const ruleWrap=el('div','','concept-rule');
-  ruleWrap.append(el('span',T('Mathematical rule','கணித விதி'),'micro-label'),math(s.rule));
-  brief.append(ruleWrap);
+  brief.append(conceptRule(s.rule),briefGrid);
   root.append(brief);
 
   /* 4. Interactive SVG + KaTeX exploration (zero dropdowns) */

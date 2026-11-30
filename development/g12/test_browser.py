@@ -32,7 +32,7 @@ def run(build,shots):
             p=ctx.new_page();errors=[];external=[]
             p.on('pageerror',lambda e:errors.append(str(e)))
             p.on('request',lambda r:external.append(r.url) if not r.url.startswith(url) else None)
-            p.goto(url);p.locator('a[href="#ex-1.6"]').tap()
+            p.goto(url);p.locator('a[href="#chapter-1"]').tap();p.locator('a[href="#ex-1.6"]').tap()
             p.locator('a[href="#g12-ch1-ex1.6-q2-ii"]').tap()
             p.locator('summary').tap();assert p.locator('#deep').get_attribute('open') is not None
             p.locator('#language').tap();assert p.locator('#deep').get_attribute('open') is not None
@@ -65,6 +65,18 @@ def run(build,shots):
                         assert p.locator('.lab-cipher-card').count()==3
                     check(p)
                 print('PASS all inline choices in ten modernized 6-part concepts (0 dropdowns)',lang,flush=True)
+            # All 19 primary rules must fit fully in both languages, including narrow phones.
+            for w in [320,360,390,412,768]:
+                p.set_viewport_size({'width':w,'height':844})
+                for lang in ['en','ta']:
+                    if p.locator('html').get_attribute('lang')!=lang:p.locator('#language').tap()
+                    for rid in [*('lab-'+str(i) for i in range(10)),*('complex-lab-'+str(i) for i in range(9))]:
+                        p.goto(url+'#'+rid);p.wait_for_function('(id)=>document.querySelector("main").dataset.route===id',arg=rid)
+                        p.locator('.concept-rule').wait_for();p.evaluate('document.fonts.ready')
+                        assert p.locator('.concept-brief > :first-child').get_attribute('class')=='concept-rule',rid
+                        for formula in p.locator('.concept-rule .formula').all():
+                            assert formula.evaluate('e=>e.scrollWidth<=e.clientWidth+1'),(w,lang,rid,formula.inner_text())
+                        check(p)
             for w,h in [(320,568),(360,800),(390,844),(412,915),(768,1024),(1280,900),(844,390)]:
                 p.set_viewport_size({'width':w,'height':h})
                 for lang in ['en','ta']:
