@@ -4,7 +4,7 @@
   const dialog = get('triggleInstallDialog');
   const install = get('triggleNativeInstall');
   const standalone = matchMedia('(display-mode: standalone)');
-  const isStandalone = () => standalone.matches || navigator.standalone === true;
+  const isStandalone = () => standalone.matches || navigator.standalone === true || Boolean(window.Capacitor && typeof window.Capacitor.isNativePlatform === 'function' && window.Capacitor.isNativePlatform());
   const strings = {
     en: {
       install: 'Install Samacheer Maths', about: 'About Samacheer Maths', close: 'Close',

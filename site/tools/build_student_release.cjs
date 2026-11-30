@@ -10,10 +10,13 @@ const vm = require('node:vm');
 const os = require('node:os');
 const {execFileSync} = require('node:child_process');
 const prepareRecords = require('../assets/student-records.js');
+const {buildCurriculumSync} = require('./build_curriculum_sync.cjs');
 const source = path.resolve(__dirname, '..');
 const mathFile = 'data/g9-clear-math.js';
 const appFile = 'assets/app.js';
 const pwaFile = 'assets/triggle-pwa.js';
+const syncFile = 'assets/curriculum-sync.js';
+const androidBridgeFile = 'assets/android-bridge.js';
 const workerFile = path.join(__dirname, 'student_service_worker.js');
 const publicUrl = 'https://samacheermaths.in/site/';
 const lessonScripts = new Set([
@@ -233,13 +236,16 @@ function bootSource(index) {
         script.onload=resolve;script.onerror=reject;document.head.append(script);
       });
       const available=async()=>{
-        if(navigator.onLine||!window.caches)return true;
+        if(navigator.onLine||!window.caches||window.Capacitor?.isNativePlatform?.()||document.documentElement.dataset.androidBundled==='1')return true;
         const name='triggle-lightspeed-'+document.documentElement.dataset.studentRelease;
         if(!(await caches.has(name)))return false;
         const cache=await caches.open(name);
         return (await Promise.all(inputs.map(input=>cache.match(input)))).every(Boolean);
       };
-      available().then(ok=>ok?Promise.all(inputs.map(read)):Promise.reject()).then(()=>{
+      available().then(ok=>ok?Promise.all(inputs.map(read)):Promise.reject()).then(async()=>{
+        if(window.SamacheerSync&&typeof window.SamacheerSync.hydrateChapter==='function'){
+          await window.SamacheerSync.hydrateChapter(current);
+        }
         const scripts=Object.assign({},...keys.map(key=>window.TriggleStudentInputs[key]));
         for(const script of Object.values(scripts))script.call(window);
         delete window.TriggleStudentInputs;
@@ -383,6 +389,7 @@ function buildStudentRelease(out) {
   const reducedCurriculum = 'window.TRIGGLE_CURRICULUM=JSON.parse('+json(JSON.stringify(curriculum))+');';
   files.forEach((file, slot) => {
     if (file === 'assets/student-records.js' || file === pwaFile ||
+        file === syncFile || file === androidBridgeFile ||
         /^data\/class-1[12]\.js$/.test(file) || /^assets\/matrix-(?:core|concepts)\.js$/.test(file)) return;
     if (file === difficultyFile) {
       for (const chapter of chapterKeys) {
@@ -423,7 +430,8 @@ function buildStudentRelease(out) {
         'const fetch=(url,...options)=>Object.hasOwn(metadata,url)?Promise.resolve({ok:true,json:()=>metadata[url]}):window.fetch(url,...options);\n'+code;
     }
     if (file === appFile) {
-      code = 'window.TRIGGLE_CLASSES=JSON.parse('+json(JSON.stringify(catalog))+');\n'+
+      code = 'if(window.SamacheerSyncedCurriculum){window.TRIGGLE_CURRICULUM=window.SamacheerSyncedCurriculum;}\n'+
+        'window.TRIGGLE_CLASSES=JSON.parse('+json(JSON.stringify(catalog))+');\n'+
         'const fields='+json(catalogFields)+';\n'+
         'for(const grade of [9,10])window.TRIGGLE_CLASSES[grade].items=window.TRIGGLE_CLASSES[grade].items.map(row=>{const item={};row.forEach((value,i)=>{if(value!==null)item[fields[i]]=value;});return item;});\n'+
         'const completeRecords=new Map(window.TriggleChapterPayload.items.map(item=>[item.id,item]));\n'+
@@ -446,6 +454,8 @@ function buildStudentRelease(out) {
     packs[key] = writeAsset(key,'js',payload+code);
   }
   const pwa = writeAsset('pwa','js',js.get(pwaFile));
+  const syncAsset = writeAsset('sync','js',js.get(syncFile));
+  const androidBridgeAsset = writeAsset('android-bridge','js',js.get(androidBridgeFile));
   const search = Object.fromEntries(grades.map(grade=>[grade,writeAsset('search-g'+grade,'json',json(
     Object.fromEntries(classes[grade].items.map(item=>[item.id,item.q]))))]));
   const index = {ids,first,chapters:chapterKeys,conceptCounts:counts(window),packs,search,grade12Preview,grade12Mode};
@@ -454,14 +464,16 @@ function buildStudentRelease(out) {
   let stylesInserted = false;
   let scriptsInserted = false;
   const staged = staticHome(html, curriculum, js.get('assets/discovery.js'), grade12Preview, grade12Mode)
-    .replace('</head>','<meta name="robots" content="noindex,follow" data-github-pages-mirror>\n<link rel="sitemap" type="application/xml" href="./sitemap.xml">\n<script>\n'+boot+'\n</script>\n</head>')
     .replace(cssTag,()=>{if(stylesInserted)return '';stylesInserted=true;return '<link rel="stylesheet" href="'+style+'">';})
     .replace(classicTag,(_tag,file)=>{
       if(file===pwaFile)return '<script defer src="'+pwa+'"></script>';
+      if(file===syncFile)return '';
+      if(file===androidBridgeFile)return '<script defer src="'+androidBridgeAsset+'"></script>';
       if(scriptsInserted)return '';
       scriptsInserted=true;
       return '<script>window.TriggleStudentRelease.start();</script>';
-    });
+    })
+    .replace('</head>',()=>'<meta name="robots" content="noindex,follow" data-github-pages-mirror>\n<link rel="sitemap" type="application/xml" href="./sitemap.xml">\n<script src="'+syncAsset+'"></script>\n<script>\n'+boot+'\n</script>\n</head>');
   const manifest = JSON.parse(read('manifest.webmanifest'));
   const fonts = fs.readdirSync(path.join(source,'assets/vendor/katex/fonts')).map(name=>'./assets/vendor/katex/fonts/'+name);
   const media = fs.readdirSync(path.join(source,'assets'),{recursive:true})
@@ -471,7 +483,7 @@ function buildStudentRelease(out) {
   assert(katexStyle,'Missing KaTeX stylesheet');
   const stylesAndIcons = [katexStyle,'./manifest.webmanifest',
     './icons/favicon.ico','./icons/icon-80.png', ...manifest.icons.map(icon=>icon.src)];
-  const shell = [style,pwa,packs.common,packs.directory,'./assets/home-studio.webp','./assets/home-studio-mobile.webp',
+  const shell = [style,pwa,syncAsset,androidBridgeAsset,packs.common,packs.directory,'./assets/home-studio.webp','./assets/home-studio-mobile.webp',
     './assets/vendor/katex/fonts/KaTeX_Main-Regular.woff2','./assets/vendor/noto-sans-tamil/tamil.woff2',...stylesAndIcons];
   const chapterAssets = Object.fromEntries(chapterKeys.map(key=>[key,[packs.lesson,packs[key.split('-')[0]],packs[key]]]));
   const worker = fs.readFileSync(workerFile,'utf8');
@@ -490,6 +502,7 @@ function buildStudentRelease(out) {
   }
   if (grade12Mode !== 'PUBLIC') pruneRawGrade12Files(out);
   writeSitemap(out,curriculum);
+  buildCurriculumSync(out);
   return assets;
 }
 
