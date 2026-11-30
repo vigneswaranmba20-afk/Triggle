@@ -10,7 +10,7 @@
   const isAndroidBundled = () => isNativeAndroid() || document.documentElement.hasAttribute('data-android-bundled');
   const standalone = matchMedia('(display-mode: standalone)');
   const isStandalone = () => standalone.matches || navigator.standalone === true || isNativeAndroid();
-  const appVersion = () => document.documentElement.dataset.appVersion || '1.0.1';
+  const appVersion = () => document.documentElement.dataset.appVersion || '1.0.2';
   const strings = {
     en: {
       install: 'Install Samacheer Maths', about: 'About Samacheer Maths', close: 'Close',

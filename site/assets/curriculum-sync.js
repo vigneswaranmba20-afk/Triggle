@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const APP_VERSION = '1.0.0';
+  const APP_VERSION = '1.0.2';
   const SUPPORTED_SCHEMA_VERSION = 1;
   const DEFAULT_MANIFEST_URL = 'https://samacheermaths.in/site/sync/manifest.json';
   const DB_NAME = 'samacheer-curriculum-sync-v1';
@@ -150,14 +150,20 @@
     });
   }
 
+  function isLocalTestRuntime() {
+    return location.hostname === '127.0.0.1' || location.hostname === 'localhost';
+  }
+
   function resolveManifestUrl() {
     try {
-      const custom = localStorage.getItem(TEST_CHANNEL_KEY);
-      if (custom) {
-        const parsed = new URL(custom, location.href);
-        const isLocal = parsed.hostname === '127.0.0.1' || parsed.hostname === 'localhost';
-        const isTrustedHttps = parsed.protocol === 'https:' && parsed.hostname === 'samacheermaths.in';
-        if (isLocal || isTrustedHttps) return parsed.href;
+      if (isLocalTestRuntime()) {
+        const custom = localStorage.getItem(TEST_CHANNEL_KEY);
+        if (custom) {
+          const parsed = new URL(custom, location.href);
+          const isLocal = parsed.hostname === '127.0.0.1' || parsed.hostname === 'localhost';
+          const isTrustedHttps = parsed.protocol === 'https:' && parsed.hostname === 'samacheermaths.in';
+          if (isLocal || isTrustedHttps) return parsed.href;
+        }
       }
     } catch {}
     return DEFAULT_MANIFEST_URL;
@@ -167,7 +173,8 @@
     try {
       const parsed = new URL(urlStr);
       if (parsed.protocol === 'https:' && parsed.hostname === 'samacheermaths.in') return true;
-      if ((parsed.protocol === 'http:' || parsed.protocol === 'https:') &&
+      if (isLocalTestRuntime() &&
+          (parsed.protocol === 'http:' || parsed.protocol === 'https:') &&
           (parsed.hostname === '127.0.0.1' || parsed.hostname === 'localhost')) {
         return Boolean(localStorage.getItem(TEST_CHANNEL_KEY));
       }

@@ -35,7 +35,7 @@ test('Application identity & Capacitor configuration (Sections 3, 4)', () => {
   assert.equal(cfg.android.webContentsDebuggingEnabled, false);
 });
 
-test('Android SDK 36 target, version 1.0.1 (code 2), and 16 KB page-size compatibility (Section 15)', () => {
+test('Android SDK 36 target, version 1.0.2 (code 3), and 16 KB page-size compatibility (Section 15)', () => {
   const vars = fs.readFileSync(path.join(REPO, 'android/variables.gradle'), 'utf8');
   assert.match(vars, /compileSdkVersion\s*=\s*36/);
   assert.match(vars, /targetSdkVersion\s*=\s*36/);
@@ -44,9 +44,17 @@ test('Android SDK 36 target, version 1.0.1 (code 2), and 16 KB page-size compati
   const gradle = fs.readFileSync(path.join(REPO, 'android/app/build.gradle'), 'utf8');
   assert.match(gradle, /applicationId\s+"in\.samacheermaths\.app"/);
   assert.match(gradle, /useLegacyPackaging\s*=\s*false/);
-  assert.match(gradle, /"1\.0\.1"/);
-  assert.match(gradle, /:\s*2\)/);
+  assert.match(gradle, /"1\.0\.2"/);
+  assert.match(gradle, /:\s*3\)/);
   assert(!/storePassword\s+"[^"]+"/i.test(gradle), 'Hardcoded keystore password detected in build.gradle');
+
+  const syncJs = fs.readFileSync(path.join(REPO, 'site/assets/curriculum-sync.js'), 'utf8');
+  assert.match(syncJs, /APP_VERSION\s*=\s*'1\.0\.2'/);
+  assert.match(syncJs, /function isLocalTestRuntime\(\)/);
+
+  const cfAdapt = fs.readFileSync(path.join(REPO, 'site/tools/adapt_cloudflare_release.py'), 'utf8');
+  assert.match(cfAdapt, /\/site\/sync\/manifest\.json/);
+  assert.match(cfAdapt, /Cache-Control: public, max-age=60, must-revalidate/);
 });
 
 test('AndroidManifest security, minimal permissions, predictive back, and zero AD_ID (Sections 12, 14)', () => {
