@@ -12,3 +12,20 @@ _pages/
 # Generated narration and unapproved video media must never enter Git history.
 build/trace-video/
 site/video-factory/.cache/
+
+# Android Capacitor build outputs and signing credentials (NEVER commit secrets)
+dist/
+release-artifacts/
+android/build/
+android/app/build/
+android/.gradle/
+android/local.properties
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+*.keystore
+*.jks
+*.p12
+*.pem
+keystore.properties
+google-play-service-account*.json
+

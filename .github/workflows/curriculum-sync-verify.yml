@@ -1,0 +1,42 @@
+name: Curriculum Sync Manifest Validation
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'site/data/**'
+      - 'site/tools/build_curriculum_sync.cjs'
+      - 'site/assets/curriculum-sync.js'
+      - 'tools/test_launchpad_android.cjs'
+  push:
+    branches: [main]
+    paths:
+      - 'site/data/**'
+      - 'site/tools/build_curriculum_sync.cjs'
+      - 'site/assets/curriculum-sync.js'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: curriculum-sync-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-curriculum-sync:
+    name: Validate Declarative Curriculum Sync Package
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - run: npm ci --no-audit --no-fund
+      - name: Validate curriculum and generate declarative sync manifest
+        run: |
+          npm run validate
+          node site/tools/build_curriculum_sync.cjs "$RUNNER_TEMP/sync-check"
+          node site/tools/build_curriculum_sync.cjs --verify "$RUNNER_TEMP/sync-check"
+          node tools/test_launchpad_android.cjs

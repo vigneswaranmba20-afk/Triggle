@@ -1,0 +1,19 @@
+// Redirect Maven Central to Google's official Maven Central mirror across all
+// projects and buildscripts (including Capacitor subprojects) to prevent HTTP 429
+// rate-limiting in cloud/CI build environments.
+def GOOGLE_MAVEN_CENTRAL = "https://maven-central.storage-download.googleapis.com/maven2/"
+
+allprojects {
+    buildscript {
+        repositories.all { repo ->
+            if (repo instanceof MavenArtifactRepository && repo.url.toString().startsWith("https://repo.maven.apache.org/maven2")) {
+                repo.url = uri(GOOGLE_MAVEN_CENTRAL)
+            }
+        }
+    }
+    repositories.all { repo ->
+        if (repo instanceof MavenArtifactRepository && repo.url.toString().startsWith("https://repo.maven.apache.org/maven2")) {
+            repo.url = uri(GOOGLE_MAVEN_CENTRAL)
+        }
+    }
+}

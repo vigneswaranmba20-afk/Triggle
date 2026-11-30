@@ -1,0 +1,113 @@
+'use strict';
+
+// Assemble a compact, verified, offline-first web bundle for the Samacheer Maths
+// Android Capacitor application from the single source of truth (`site/`).
+//
+// Preserves:
+// - All released Grade 9 & Grade 10 exercises, questions, solutions, concepts,
+//   interactive activities, SVG diagrams, KaTeX + Tamil fonts, and UI assets.
+// - Grade 12 "Development in progress" restriction (zero unpublished Grade 11/12 data).
+// Excludes:
+// - Optional large videos (streamed online with graceful offline messaging).
+// - Authoring/admin/teacher-review/dashboard/dev-only files.
+// - Duplicate uncompiled data/*.js already compiled into versioned student packs.
+
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const { buildStudentRelease } = require('../site/tools/build_student_release.cjs');
+const { verifyCurriculumSync } = require('../site/tools/build_curriculum_sync.cjs');
+
+const REPO_ROOT = path.resolve(__dirname, '..');
+const SITE_DIR = path.join(REPO_ROOT, 'site');
+const OUT_DIR = path.join(REPO_ROOT, 'dist', 'android-web');
+
+function walkFiles(dir) {
+  if (!fs.existsSync(dir)) return [];
+  const results = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) results.push(...walkFiles(full));
+    else results.push(full);
+  }
+  return results;
+}
+
+function buildAndroidWebBundle() {
+  fs.rmSync(OUT_DIR, { recursive: true, force: true });
+  fs.mkdirSync(OUT_DIR, { recursive: true });
+
+  // Copy core student-facing directories needed by buildStudentRelease
+  for (const rel of ['index.html', 'privacy.html', 'manifest.webmanifest', 'icons', 'assets', 'data']) {
+    const src = path.join(SITE_DIR, rel);
+    assert(fs.existsSync(src), `Missing required source: site/${rel}`);
+    fs.cpSync(src, path.join(OUT_DIR, rel), { recursive: true });
+  }
+
+  // Ensure Grade 12 remains locked ("Development in progress") and never exposes unpublished data
+  process.env.G12_ACCESS_MODE = 'LOCKED';
+  process.env.TRIGGLE_G12_HOME_CARD = '1';
+  delete process.env.TRIGGLE_G12_PREVIEW;
+
+  const builtAssets = buildStudentRelease(OUT_DIR);
+  const syncManifest = verifyCurriculumSync(OUT_DIR);
+
+  // Mark index.html as bundled inside Android APK for instant offline cold startup
+  const indexPath = path.join(OUT_DIR, 'index.html');
+  let indexHtml = fs.readFileSync(indexPath, 'utf8');
+  assert(indexHtml.includes('data-student-release='), 'Missing data-student-release attribute');
+  indexHtml = indexHtml.replace('<html lang="en" ', '<html lang="en" data-android-bundled="1" ');
+  fs.writeFileSync(indexPath, indexHtml, 'utf8');
+
+  // Remove uncompiled authoring JS/JSON duplicates & teacher/admin files to keep APK lean (<30 MB)
+  // Keep only sync/manifest.json (baseline version metadata); full chapter data is already in assets/student-*.js
+  fs.rmSync(path.join(OUT_DIR, 'data'), { recursive: true, force: true });
+  fs.rmSync(path.join(OUT_DIR, 'sync', 'chapters'), { recursive: true, force: true });
+  for (const redundant of ['sync/curriculum.json', 'sync/search-g9.json', 'sync/search-g10.json', 'sync/video-lessons.json', 'sitemap.xml']) {
+    fs.rmSync(path.join(OUT_DIR, redundant), { force: true });
+  }
+  // Remove raw unbundled JS/CSS in assets/ that were compiled into assets/student-*.{js,css}
+  // while preserving vendor/, diagrams (svg/png/webp/jpg/woff2), and student-* packs
+  const assetsDir = path.join(OUT_DIR, 'assets');
+  for (const entry of fs.readdirSync(assetsDir, { withFileTypes: true })) {
+    if (entry.isDirectory()) continue;
+    const name = entry.name;
+    if (name.startsWith('student-')) continue;
+    if (/\.(?:js|css)$/i.test(name)) {
+      fs.rmSync(path.join(assetsDir, name), { force: true });
+    }
+  }
+  // Remove teacher-only assets if any remain
+  for (const forbidden of ['teacher-review.html', 'dashboard', 'tools', 'videos', 'video-factory', 'g12-preview']) {
+    fs.rmSync(path.join(OUT_DIR, forbidden), { recursive: true, force: true });
+  }
+
+  // Compute bundle metrics
+  const allFiles = walkFiles(OUT_DIR);
+  const totalBytes = allFiles.reduce((sum, f) => sum + fs.statSync(f).size, 0);
+  const report = {
+    builtAt: new Date().toISOString(),
+    curriculumVersion: syncManifest.curriculumVersion,
+    grade9Questions: syncManifest.totals.grade9Questions,
+    grade10Questions: syncManifest.totals.grade10Questions,
+    totalBundledFiles: allFiles.length,
+    totalBundledBytes: totalBytes,
+    totalBundledMB: Number((totalBytes / (1024 * 1024)).toFixed(2)),
+    studentPacks: builtAssets.length,
+    grade12Mode: 'LOCKED (Development in progress)',
+    videosIncluded: false,
+  };
+  fs.writeFileSync(path.join(OUT_DIR, 'android-bundle-report.json'), JSON.stringify(report, null, 2) + '\n', 'utf8');
+
+  console.log(
+    `ANDROID WEB BUNDLE READY: ${report.totalBundledFiles} files, ${report.totalBundledMB} MB ` +
+    `(G9=${report.grade9Questions}, G10=${report.grade10Questions}, curriculum=${report.curriculumVersion})`
+  );
+  return report;
+}
+
+if (require.main === module) {
+  buildAndroidWebBundle();
+}
+
+module.exports = { buildAndroidWebBundle, OUT_DIR };
