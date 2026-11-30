@@ -264,7 +264,17 @@ function bootSource(index) {
 const escape = value => String(value).replace(/[&<>"]/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[char]);
 function staticHome(html,curriculum,discovery,grade12Preview,grade12Mode) {
   const window = {};
-  vm.runInNewContext(discovery,{window});
+  const isAndroidBundle = process.env.TRIGGLE_ANDROID_BUNDLE === '1';
+  const context = { window };
+  if (isAndroidBundle) {
+    context.document = {
+      documentElement: {
+        hasAttribute: attr => attr === 'data-android-bundled',
+        classList: { contains: () => false },
+      },
+    };
+  }
+  vm.runInNewContext(discovery, context);
   const templates = ['en','ta'].map(lang=>{
     const root = {querySelector:()=>null,querySelectorAll:()=>[]};
     window.TriggleDiscovery.mount(root,{mode:'home',lang,curriculum,grade12Preview,grade12Mode});

@@ -16,6 +16,10 @@
     --muted: #4b5563;
     --accent: #2f49d1;
     --border: #e5e7eb;
+    --inset-top: max(var(--safe-area-inset-top, 0px), env(safe-area-inset-top, 0px));
+    --inset-right: max(var(--safe-area-inset-right, 0px), env(safe-area-inset-right, 0px));
+    --inset-bottom: max(var(--safe-area-inset-bottom, 0px), env(safe-area-inset-bottom, 0px));
+    --inset-left: max(var(--safe-area-inset-left, 0px), env(safe-area-inset-left, 0px));
   }
   @media (prefers-color-scheme: dark) {
     :root {
@@ -34,7 +38,7 @@
     background: var(--bg);
     color: var(--ink);
     line-height: 1.65;
-    padding: max(16px, env(safe-area-inset-top)) 16px max(32px, env(safe-area-inset-bottom));
+    padding: max(20px, var(--inset-top)) max(16px, var(--inset-right)) max(36px, var(--inset-bottom)) max(16px, var(--inset-left));
   }
   main {
     max-width: 780px;

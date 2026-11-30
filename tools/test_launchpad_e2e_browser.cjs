@@ -346,11 +346,139 @@ async function run() {
     syncLog.push({ step: 'Controlled rollback v2 -> v1', rollbackRes });
     record('Controlled rollback restores previous verified curriculum version', true, `rolledBackTo=${rollbackRes.activeVersion}`);
 
-    // Privacy policy page renders cleanly
+    // Privacy policy page renders cleanly with safe-area padding
     await page.goto(`${baseUrl}/privacy.html`, { waitUntil: 'networkidle' });
-    const privOk = await page.evaluate(() => document.body.innerText.includes('VER labs') && document.body.innerText.includes('தனியுரிமைக் கொள்கை'));
-    assert(privOk, 'Privacy policy page missing required content');
-    record('Privacy policy page renders in English and Tamil', true);
+    await page.evaluate(() => {
+      document.documentElement.style.setProperty('--safe-area-inset-top', '36px');
+      document.documentElement.style.setProperty('--safe-area-inset-bottom', '48px');
+    });
+    const privOk = await page.evaluate(() => {
+      const cs = getComputedStyle(document.body);
+      return {
+        hasContent: document.body.innerText.includes('VER labs') && document.body.innerText.includes('தனியுரிமைக் கொள்கை'),
+        padTop: parseFloat(cs.paddingTop),
+        padBottom: parseFloat(cs.paddingBottom),
+      };
+    });
+    assert(privOk.hasContent, 'Privacy policy page missing required content');
+    assert(privOk.padTop >= 36 && privOk.padBottom >= 48, `Privacy safe-area padding too small: top=${privOk.padTop}, bottom=${privOk.padBottom}`);
+    record('Privacy policy page renders in English and Tamil with safe-area compliance', true, `top=${privOk.padTop}px, bottom=${privOk.padBottom}px`);
+
+    // =========================================================================
+    // PROJECT LAUNCHPAD V1.1 — PHYSICAL ANDROID HOTFIX REGRESSION SUITE
+    // =========================================================================
+    // Simulate Capacitor native Android environment with real edge-to-edge system bar insets (36px top, 48px bottom)
+    const androidPage = await context.newPage();
+    androidPage.on('pageerror', err => consoleErrors.push(err.message));
+    await androidPage.addInitScript(() => {
+      window.Capacitor = {
+        isNativePlatform: () => true,
+        getPlatform: () => 'android',
+        Plugins: {},
+      };
+    });
+    await androidPage.goto(`${baseUrl}/index.html?lang=en`, { waitUntil: 'networkidle' });
+    await androidPage.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
+    await androidPage.evaluate(() => {
+      document.documentElement.style.setProperty('--safe-area-inset-top', '36px');
+      document.documentElement.style.setProperty('--safe-area-inset-bottom', '48px');
+    });
+    await androidPage.waitForTimeout(100);
+
+    // V1.1 Fix 1: Class 12 card opens offline bilingual coming-soon dialog (never navigates to missing ./g12-preview/)
+    const g12Btn = androidPage.locator('[data-g12-coming-soon]');
+    assert(await g12Btn.isVisible(), 'Grade 12 coming-soon button must be visible on Android home');
+    assert.equal(await androidPage.locator('a[href*="g12-preview"]').count(), 0, 'Android home must not contain any ./g12-preview link');
+    await g12Btn.click();
+    await androidPage.locator('#g12ComingSoonDialog[open]').waitFor({ timeout: 5000 });
+    const g12EnText = await androidPage.locator('#g12ComingSoonDialog').innerText();
+    assert(g12EnText.includes('Development in progress.'), `Expected "Development in progress." in dialog, got: ${g12EnText}`);
+    assert(!androidPage.url().includes('g12-preview'), 'Clicking Grade 12 must not navigate to g12-preview');
+    // Android hardware/gesture back button closes the open dialog
+    await androidPage.evaluate(() => window.SamacheerAndroid.handleBackButton(false));
+    assert(await androidPage.locator('#g12ComingSoonDialog[open]').count() === 0, 'Android back button must close Grade 12 dialog');
+    record('V1.1 Fix 1 (EN): Grade 12 card opens offline coming-soon dialog ("Development in progress.") and closes on Android Back', true);
+
+    // V1.1 Fix 2: About Samacheer Maths button is visible under html.android-native and opens rich offline About dialog
+    const aboutBtn = androidPage.locator('#discoveryView [data-triggle-about]');
+    assert(await aboutBtn.isVisible(), 'About Samacheer Maths button must be visible on Android home');
+    assert.equal(await aboutBtn.getAttribute('data-triggle-install'), null, 'Android About button must be separated from data-triggle-install');
+    await aboutBtn.click();
+    await androidPage.locator('#triggleInstallDialog[open]').waitFor({ timeout: 5000 });
+    const aboutEn = await androidPage.evaluate(() => ({
+      text: document.getElementById('triggleInstallDialog').innerText,
+      installBtnHidden: getComputedStyle(document.getElementById('triggleNativeInstall')).display === 'none',
+      helpHidden: getComputedStyle(document.getElementById('triggleInstallHelp')).display === 'none',
+      privacyHref: document.getElementById('triggleAboutPrivacy').getAttribute('href'),
+      websiteHref: document.getElementById('triggleAboutWebsite').getAttribute('href'),
+    }));
+    assert(aboutEn.text.includes('1.0.1'), 'About dialog missing version 1.0.1');
+    assert(aboutEn.text.includes('VER labs'), 'About dialog missing VER labs attribution');
+    assert(/offline/i.test(aboutEn.text), 'About dialog missing offline functionality description');
+    assert(/not affiliated with/i.test(aboutEn.text), 'About dialog missing independent educational disclaimer');
+    assert.equal(aboutEn.privacyHref, './privacy.html');
+    assert(aboutEn.websiteHref.includes('samacheermaths.in'));
+    assert(aboutEn.installBtnHidden && aboutEn.helpHidden, 'Browser PWA install controls must stay hidden inside Android app');
+    await androidPage.locator('#triggleInstallClose').click();
+    assert(await androidPage.locator('#triggleInstallDialog[open]').count() === 0);
+    record('V1.1 Fix 2 (EN): About Samacheer Maths visible on Android home with version, VER labs, privacy, website, offline & disclaimer', true);
+
+    // Switch to Tamil & verify both Fix 1 and Fix 2 in Tamil
+    await androidPage.locator('#langTa').click();
+    await androidPage.waitForTimeout(200);
+    assert(await androidPage.locator('#discoveryView [data-triggle-about]').isVisible(), 'Tamil About button must be visible on Android home');
+    await androidPage.locator('[data-g12-coming-soon]').click();
+    await androidPage.locator('#g12ComingSoonDialog[open]').waitFor({ timeout: 5000 });
+    const g12TaText = await androidPage.locator('#g12ComingSoonDialog').innerText();
+    assert(g12TaText.includes('உருவாக்கப் பணிகள் நடைபெற்று வருகின்றன.'), `Expected Tamil G12 status, got: ${g12TaText}`);
+    await androidPage.locator('#g12ComingSoonOk').click();
+    await androidPage.locator('#discoveryView [data-triggle-about]').click();
+    await androidPage.locator('#triggleInstallDialog[open]').waitFor({ timeout: 5000 });
+    const aboutTaText = await androidPage.locator('#triggleInstallDialog').innerText();
+    assert(aboutTaText.includes('சமச்சீர் கணிதம் பற்றி') && aboutTaText.includes('1.0.1') && aboutTaText.includes('VER labs'), 'Tamil About dialog missing required content');
+    await androidPage.locator('#triggleInstallClose').click();
+    record('V1.1 Fixes 1 & 2 (TA): Bilingual Tamil Grade 12 coming-soon dialog and About Samacheer Maths verified', true);
+
+    // V1.1 Fix 3: Global safe-area compliance (no status bar / navigation bar overlap on home, lesson, sidebar, error.html)
+    const homeSafe = await androidPage.evaluate(() => {
+      const appbar = document.querySelector('.appbar').getBoundingClientRect();
+      const langEn = document.getElementById('langEn').getBoundingClientRect();
+      return { appbarTop: appbar.top, appbarHeight: appbar.height, langTop: langEn.top };
+    });
+    assert(homeSafe.langTop >= 36, `Home appbar controls overlap 36px status bar: langTop=${homeSafe.langTop}`);
+    // Navigate to Class 9 -> Chapter 1 and verify lesson appbar + sidebar back button
+    await androidPage.locator('[data-grade="9"]').click();
+    await androidPage.waitForTimeout(250);
+    await androidPage.locator('#browseBtn').click();
+    await androidPage.waitForTimeout(150);
+    assert(await androidPage.evaluate(() => document.body.classList.contains('drawer-open')), 'Sidebar should open on browseBtn click');
+    await androidPage.evaluate(() => window.SamacheerAndroid.handleBackButton(false));
+    await androidPage.waitForTimeout(150);
+    assert(await androidPage.evaluate(() => !document.body.classList.contains('drawer-open')), 'Android Back button must close open sidebar');
+    const lessonSafe = await androidPage.evaluate(() => ({
+      browseTop: document.getElementById('browseBtn').getBoundingClientRect().top,
+      langTop: document.getElementById('langEn').getBoundingClientRect().top,
+    }));
+    assert(lessonSafe.browseTop >= 36 && lessonSafe.langTop >= 36, `Lesson appbar overlaps 36px status bar: ${JSON.stringify(lessonSafe)}`);
+
+    // Verify styled offline error.html fallback page with safe-area insets
+    await androidPage.goto(`${baseUrl}/error.html`, { waitUntil: 'networkidle' });
+    await androidPage.evaluate(() => {
+      document.documentElement.style.setProperty('--safe-area-inset-top', '36px');
+      document.documentElement.style.setProperty('--safe-area-inset-bottom', '48px');
+    });
+    const errorPageCheck = await androidPage.evaluate(() => {
+      const cs = getComputedStyle(document.body);
+      return {
+        padTop: parseFloat(cs.paddingTop),
+        padBottom: parseFloat(cs.paddingBottom),
+        hasHomeLink: Boolean(document.querySelector('a[href^="./index.html"]')),
+      };
+    });
+    assert(errorPageCheck.padTop >= 36 && errorPageCheck.padBottom >= 48 && errorPageCheck.hasHomeLink,
+      `error.html failed safe-area or home-link check: ${JSON.stringify(errorPageCheck)}`);
+    await androidPage.close();
+    record('V1.1 Fixes 3 & 4: Global safe-area compliance (home, lesson, error.html), sidebar Back gesture & click audit passed', true);
 
     assert.equal(consoleErrors.length, 0, `Uncaught page errors: ${consoleErrors.join('; ')}`);
     record('Zero uncaught runtime JavaScript errors across all E2E flows', true);

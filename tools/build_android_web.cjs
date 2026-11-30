@@ -38,7 +38,7 @@ function buildAndroidWebBundle() {
   fs.mkdirSync(OUT_DIR, { recursive: true });
 
   // Copy core student-facing directories needed by buildStudentRelease
-  for (const rel of ['index.html', 'privacy.html', 'manifest.webmanifest', 'icons', 'assets', 'data']) {
+  for (const rel of ['index.html', 'privacy.html', 'error.html', 'manifest.webmanifest', 'icons', 'assets', 'data']) {
     const src = path.join(SITE_DIR, rel);
     assert(fs.existsSync(src), `Missing required source: site/${rel}`);
     fs.cpSync(src, path.join(OUT_DIR, rel), { recursive: true });
@@ -47,16 +47,25 @@ function buildAndroidWebBundle() {
   // Ensure Grade 12 remains locked ("Development in progress") and never exposes unpublished data
   process.env.G12_ACCESS_MODE = 'LOCKED';
   process.env.TRIGGLE_G12_HOME_CARD = '1';
+  process.env.TRIGGLE_ANDROID_BUNDLE = '1';
   delete process.env.TRIGGLE_G12_PREVIEW;
 
+  const appVersion = process.env.ANDROID_VERSION_NAME || '1.0.1';
+  const appVersionCode = Number(process.env.ANDROID_VERSION_CODE || 2);
+
   const builtAssets = buildStudentRelease(OUT_DIR);
+  delete process.env.TRIGGLE_ANDROID_BUNDLE;
   const syncManifest = verifyCurriculumSync(OUT_DIR);
 
-  // Mark index.html as bundled inside Android APK for instant offline cold startup
+  // Mark index.html as bundled inside Android APK with version metadata for instant offline cold startup
   const indexPath = path.join(OUT_DIR, 'index.html');
   let indexHtml = fs.readFileSync(indexPath, 'utf8');
   assert(indexHtml.includes('data-student-release='), 'Missing data-student-release attribute');
-  indexHtml = indexHtml.replace('<html lang="en" ', '<html lang="en" data-android-bundled="1" ');
+  assert(!indexHtml.includes('href="./g12-preview'), 'Packaged Android index.html must not link to ./g12-preview');
+  indexHtml = indexHtml.replace(
+    '<html lang="en" ',
+    `<html lang="en" data-android-bundled="1" data-app-version="${appVersion}" data-app-version-code="${appVersionCode}" `
+  ).replace(/<link rel="sitemap"[^>]*>\s*/i, '');
   fs.writeFileSync(indexPath, indexHtml, 'utf8');
 
   // Remove uncompiled authoring JS/JSON duplicates & teacher/admin files to keep APK lean (<30 MB)
@@ -82,11 +91,30 @@ function buildAndroidWebBundle() {
     fs.rmSync(path.join(OUT_DIR, forbidden), { recursive: true, force: true });
   }
 
+  // Verify every local relative href/src target in bundled HTML pages exists in OUT_DIR
+  const missingLocalTargets = [];
+  for (const htmlFile of ['index.html', 'privacy.html', 'error.html']) {
+    const htmlContent = fs.readFileSync(path.join(OUT_DIR, htmlFile), 'utf8');
+    const attrRe = /\b(?:href|src)="(\.\/[^"#?]*)/g;
+    let m;
+    while ((m = attrRe.exec(htmlContent)) !== null) {
+      const targetRel = m[1].replace(/^\.\//, '');
+      if (!targetRel) continue;
+      const resolved = path.join(OUT_DIR, targetRel);
+      if (!fs.existsSync(resolved)) {
+        missingLocalTargets.push(`${htmlFile} -> ${m[1]}`);
+      }
+    }
+  }
+  assert.deepEqual(missingLocalTargets, [], `Broken local targets in Android web bundle: ${missingLocalTargets.join(', ')}`);
+
   // Compute bundle metrics
   const allFiles = walkFiles(OUT_DIR);
   const totalBytes = allFiles.reduce((sum, f) => sum + fs.statSync(f).size, 0);
   const report = {
     builtAt: new Date().toISOString(),
+    appVersion,
+    appVersionCode,
     curriculumVersion: syncManifest.curriculumVersion,
     grade9Questions: syncManifest.totals.grade9Questions,
     grade10Questions: syncManifest.totals.grade10Questions,
@@ -94,13 +122,14 @@ function buildAndroidWebBundle() {
     totalBundledBytes: totalBytes,
     totalBundledMB: Number((totalBytes / (1024 * 1024)).toFixed(2)),
     studentPacks: builtAssets.length,
-    grade12Mode: 'LOCKED (Development in progress)',
+    grade12Mode: 'LOCKED (Development in progress — offline dialog)',
     videosIncluded: false,
+    missingLocalTargets: 0,
   };
   fs.writeFileSync(path.join(OUT_DIR, 'android-bundle-report.json'), JSON.stringify(report, null, 2) + '\n', 'utf8');
 
   console.log(
-    `ANDROID WEB BUNDLE READY: ${report.totalBundledFiles} files, ${report.totalBundledMB} MB ` +
+    `ANDROID WEB BUNDLE READY: v${appVersion} (c${appVersionCode}), ${report.totalBundledFiles} files, ${report.totalBundledMB} MB ` +
     `(G9=${report.grade9Questions}, G10=${report.grade10Questions}, curriculum=${report.curriculumVersion})`
   );
   return report;

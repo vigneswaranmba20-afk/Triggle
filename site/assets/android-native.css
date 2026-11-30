@@ -1,34 +1,93 @@
-/* Native Android (Capacitor) edge-to-edge safe-area & mobile ergonomics */
-html.android-native {
-  --android-inset-top: env(safe-area-inset-top, 0px);
-  --android-inset-bottom: env(safe-area-inset-bottom, 0px);
-  --android-inset-left: env(safe-area-inset-left, 0px);
-  --android-inset-right: env(safe-area-inset-right, 0px);
+/* Native Android (Capacitor 8) edge-to-edge safe-area & mobile ergonomics */
+html.android-native,
+html[data-android-bundled="1"] {
+  --android-inset-top: max(var(--safe-area-inset-top, 0px), env(safe-area-inset-top, 0px));
+  --android-inset-bottom: max(var(--safe-area-inset-bottom, 0px), env(safe-area-inset-bottom, 0px));
+  --android-inset-left: max(var(--safe-area-inset-left, 0px), env(safe-area-inset-left, 0px));
+  --android-inset-right: max(var(--safe-area-inset-right, 0px), env(safe-area-inset-right, 0px));
   overscroll-behavior-y: none;
   -webkit-tap-highlight-color: transparent;
 }
 
-html.android-native body {
-  padding-left: var(--android-inset-left);
-  padding-right: var(--android-inset-right);
-  padding-bottom: var(--android-inset-bottom);
+/* Global edge-to-edge safe-area compliance across startup, fallback, appbar, lessons, docks & dialogs */
+html:is(.android-native, [data-android-bundled="1"]) .ver-loading {
+  padding: max(24px, var(--android-inset-top)) max(18px, var(--android-inset-right)) max(24px, var(--android-inset-bottom)) max(18px, var(--android-inset-left));
+  box-sizing: border-box;
 }
 
-html.android-native .appbar {
-  padding-top: max(10px, var(--android-inset-top));
+html:is(.android-native, [data-android-bundled="1"]) .triggle-unavailable {
+  margin-top: 0;
+  padding: max(24px, var(--android-inset-top)) max(20px, var(--android-inset-right)) max(32px, var(--android-inset-bottom)) max(20px, var(--android-inset-left));
+  box-sizing: border-box;
 }
 
-html.android-native .sidebar {
-  padding-top: max(12px, var(--android-inset-top));
-  padding-bottom: max(16px, var(--android-inset-bottom));
+html:is(.android-native, [data-android-bundled="1"]) .appbar,
+html:is(.android-native, [data-android-bundled="1"]) body.home-active .appbar,
+html:is(.android-native, [data-android-bundled="1"]) body.ver-glyph:not(.home-active) .appbar {
+  height: auto !important;
+  min-height: calc(56px + var(--android-inset-top));
+  padding-top: max(10px, var(--android-inset-top)) !important;
+  padding-bottom: 10px !important;
+  padding-left: max(14px, var(--android-inset-left)) !important;
+  padding-right: max(14px, var(--android-inset-right)) !important;
+  box-sizing: border-box;
 }
 
-html.android-native .lesson-container {
-  padding-bottom: max(28px, calc(20px + var(--android-inset-bottom)));
+html:is(.android-native, [data-android-bundled="1"]) .app-shell {
+  height: calc(100dvh - 76px - var(--android-inset-bottom));
 }
 
-/* Never show browser-PWA install button inside the standalone Android app */
-html.android-native [data-triggle-install] {
+html:is(.android-native, [data-android-bundled="1"]) body:is(.home-active, .discovery-active, .chapter-overview-active, .textbook-reader) .app-shell {
+  height: 100dvh;
+}
+
+html:is(.android-native, [data-android-bundled="1"]) .class-dock {
+  bottom: max(8px, var(--android-inset-bottom)) !important;
+  left: max(8px, var(--android-inset-left)) !important;
+  right: max(8px, var(--android-inset-right)) !important;
+}
+
+html:is(.android-native, [data-android-bundled="1"]) .sidebar {
+  padding-top: max(14px, var(--android-inset-top));
+  padding-bottom: max(18px, var(--android-inset-bottom));
+  padding-left: max(15px, var(--android-inset-left));
+  padding-right: max(15px, var(--android-inset-right));
+}
+
+html:is(.android-native, [data-android-bundled="1"]) .lesson-container {
+  padding-left: max(14px, var(--android-inset-left));
+  padding-right: max(14px, var(--android-inset-right));
+  padding-bottom: max(32px, calc(24px + var(--android-inset-bottom))) !important;
+}
+
+html:is(.android-native, [data-android-bundled="1"]) .page-controls,
+html:is(.android-native, [data-android-bundled="1"]) body.textbook-reader .page-controls {
+  padding-bottom: max(10px, calc(10px + var(--android-inset-bottom))) !important;
+  padding-left: max(12px, var(--android-inset-left)) !important;
+  padding-right: max(12px, var(--android-inset-right)) !important;
+}
+
+html:is(.android-native, [data-android-bundled="1"]) dialog[open] {
+  max-height: calc(100dvh - var(--android-inset-top) - var(--android-inset-bottom) - 24px) !important;
+  margin-top: max(12px, var(--android-inset-top));
+  margin-bottom: max(12px, var(--android-inset-bottom));
+}
+
+html:is(.android-native, [data-android-bundled="1"]) .vl-dialog .vl-header {
+  padding-top: max(10px, calc(10px + var(--android-inset-top))) !important;
+  padding-left: max(12px, var(--android-inset-left)) !important;
+  padding-right: max(12px, var(--android-inset-right)) !important;
+}
+
+html:is(.android-native, [data-android-bundled="1"]) .vl-dialog .vl-body {
+  padding-bottom: max(10px, calc(10px + var(--android-inset-bottom))) !important;
+}
+
+/* Never show browser-PWA install prompts inside the standalone Android app,
+   while preserving the separated About Samacheer Maths trigger */
+html.android-native [data-triggle-install]:not([data-triggle-about]),
+html.android-native #triggleNativeInstall,
+html.android-native #triggleInstallHelp {
   display: none !important;
 }
 

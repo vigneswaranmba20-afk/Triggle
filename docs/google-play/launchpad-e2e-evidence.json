@@ -1,10 +1,10 @@
 {
-  "executedAt": "2026-11-30T04:43:51.051Z",
+  "executedAt": "2026-11-30T05:37:58.425Z",
   "environment": "Playwright Chromium headless mobile emulation (390x844, 320x640, 412x915, 844x390 landscape, dark mode) — browser test, NOT physical Android device",
   "bundlePath": "dist/android-web",
-  "passed": 15,
+  "passed": 19,
   "failed": 0,
-  "total": 15,
+  "total": 19,
   "tests": [
     {
       "name": "Home screen (EN) renders cleanly with Grades 9 & 10 and zero overflow",
@@ -14,7 +14,7 @@
     {
       "name": "Grade 12 direct route restriction intact",
       "passed": true,
-      "details": "redirected to http://127.0.0.1:33197/index.html"
+      "details": "redirected to http://127.0.0.1:35105/index.html"
     },
     {
       "name": "Tamil interface renders cleanly with zero overflow",
@@ -72,7 +72,27 @@
       "details": "rolledBackTo=2026.11.30-sync-demo-v1"
     },
     {
-      "name": "Privacy policy page renders in English and Tamil",
+      "name": "Privacy policy page renders in English and Tamil with safe-area compliance",
+      "passed": true,
+      "details": "top=36px, bottom=48px"
+    },
+    {
+      "name": "V1.1 Fix 1 (EN): Grade 12 card opens offline coming-soon dialog (\"Development in progress.\") and closes on Android Back",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "V1.1 Fix 2 (EN): About Samacheer Maths visible on Android home with version, VER labs, privacy, website, offline & disclaimer",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "V1.1 Fixes 1 & 2 (TA): Bilingual Tamil Grade 12 coming-soon dialog and About Samacheer Maths verified",
+      "passed": true,
+      "details": ""
+    },
+    {
+      "name": "V1.1 Fixes 3 & 4: Global safe-area compliance (home, lesson, error.html), sidebar Back gesture & click audit passed",
       "passed": true,
       "details": ""
     },
@@ -88,8 +108,8 @@
       "status": {
         "appVersion": "1.0.0",
         "schemaVersion": 1,
-        "bundledVersion": "7bfbe8d148b4140d",
-        "activeVersion": "7bfbe8d148b4140d",
+        "bundledVersion": "7042b73ada45d336",
+        "activeVersion": "7042b73ada45d336",
         "previousVersion": null,
         "channel": "bundled",
         "fileCount": 0,

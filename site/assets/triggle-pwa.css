@@ -75,6 +75,113 @@
 .triggle-unavailable a { display: inline-block; min-block-size: 44px; padding-block: .55rem; color: #6e2933; }
 html[lang=en] .triggle-unavailable [lang=ta], html[lang=ta] .triggle-unavailable [lang=en] { display: none; }
 
+.triggle-about-meta {
+  margin-block: .85rem .5rem;
+  padding-block-start: .75rem;
+  border-top: 1px solid #e7dfd1;
+}
+.triggle-about-meta .triggle-about-version {
+  margin-block: 0 .4rem;
+  font-size: .88rem;
+  font-weight: 650;
+  color: #181b20;
+}
+.triggle-about-meta .triggle-about-offline {
+  margin-block: .35rem .65rem;
+  font-size: .9rem;
+  color: #404650;
+}
+.triggle-about-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+  margin-block: .55rem .7rem;
+}
+.triggle-about-links a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 40px;
+  padding: .35rem .75rem;
+  border: 1px solid #d5c9ba;
+  border-radius: .65rem;
+  background: #f7f4ec;
+  color: #6e2933;
+  font-size: .88rem;
+  font-weight: 640;
+  text-decoration: none;
+}
+.triggle-about-links a:focus-visible {
+  outline: 2px solid #6e2933;
+  outline-offset: 2px;
+}
+.triggle-about-meta .triggle-about-disclaimer {
+  margin-block: .5rem 0;
+  padding: .6rem .75rem;
+  border-left: 3px solid #6e2933;
+  border-radius: .45rem;
+  background: #f7f4ec;
+  font-size: .84rem;
+  line-height: 1.5;
+  color: #404650;
+}
+.g12-coming-soon-dialog .g12-dialog-close {
+  float: inline-end;
+  min-inline-size: 44px;
+  min-block-size: 44px;
+  background: transparent;
+  color: #181b20;
+  border: 1px solid #d5c9ba;
+  border-radius: .7rem;
+  font-size: 1.35rem;
+  cursor: pointer;
+}
+.g12-dialog-badge {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #f7f4ec;
+  border: 1px solid #dfd3bc;
+  color: #6e2933;
+}
+.g12-coming-soon-dialog .g12-dialog-status {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  margin-block: .65rem .45rem;
+  padding: .28rem .75rem;
+  border-radius: 999px;
+  background: #f7f4ec;
+  border: 1px solid #dfd3bc;
+  color: #181b20;
+  font-size: .92rem;
+  font-weight: 660;
+}
+.g12-coming-soon-dialog .g12-dialog-status::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #9a6b2f;
+  flex: none;
+}
+.g12-dialog-actions {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: flex-end;
+}
+.g12-dialog-ok {
+  min-block-size: 44px;
+  min-inline-size: 96px;
+  padding: .45rem 1.1rem;
+  border: 1px solid #6e2933;
+  border-radius: .7rem;
+  background: #6e2933;
+  color: #fff;
+  font: 660 .95rem/1.4 var(--ver-font, system-ui, sans-serif);
+  cursor: pointer;
+}
 .triggle-unavailable:not([hidden]) ~ .class-dock { display: none !important; }
 .ver-static-home.ver-starting .app-shell { opacity: 1; }
 .ver-static-home :is(.ver-loading, #lessonCard) { display: none; }

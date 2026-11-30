@@ -35,7 +35,7 @@ test('Application identity & Capacitor configuration (Sections 3, 4)', () => {
   assert.equal(cfg.android.webContentsDebuggingEnabled, false);
 });
 
-test('Android SDK 36 target, version 1.0.0, and 16 KB page-size compatibility (Section 15)', () => {
+test('Android SDK 36 target, version 1.0.1 (code 2), and 16 KB page-size compatibility (Section 15)', () => {
   const vars = fs.readFileSync(path.join(REPO, 'android/variables.gradle'), 'utf8');
   assert.match(vars, /compileSdkVersion\s*=\s*36/);
   assert.match(vars, /targetSdkVersion\s*=\s*36/);
@@ -44,7 +44,8 @@ test('Android SDK 36 target, version 1.0.0, and 16 KB page-size compatibility (S
   const gradle = fs.readFileSync(path.join(REPO, 'android/app/build.gradle'), 'utf8');
   assert.match(gradle, /applicationId\s+"in\.samacheermaths\.app"/);
   assert.match(gradle, /useLegacyPackaging\s*=\s*false/);
-  assert.match(gradle, /"1\.0\.0"/);
+  assert.match(gradle, /"1\.0\.1"/);
+  assert.match(gradle, /:\s*2\)/);
   assert(!/storePassword\s+"[^"]+"/i.test(gradle), 'Hardcoded keystore password detected in build.gradle');
 });
 
@@ -94,6 +95,56 @@ test('Bilingual privacy policy & independent educational disclaimer (Section 14)
   assert.match(html, /not.*official application of the Government of Tamil Nadu/is);
   assert.match(html, /lang="ta"/);
   assert.match(html, /தனியுரிமைக் கொள்கை/);
+  assert.match(html, /--safe-area-inset-top/);
+});
+
+test('V1.1 Fix 1 — Grade 12 offline bilingual coming-soon dialog & website auth preservation', () => {
+  const indexHtml = fs.readFileSync(path.join(REPO, 'site/index.html'), 'utf8');
+  assert.match(indexHtml, /id="g12ComingSoonDialog"/);
+  assert.match(indexHtml, /Development in progress\./);
+
+  const discoveryJs = fs.readFileSync(path.join(REPO, 'site/assets/discovery.js'), 'utf8');
+  assert.match(discoveryJs, /data-g12-coming-soon/);
+  // Website non-Android branch preserves ./g12-preview/ Cloudflare auth entry
+  assert.match(discoveryJs, /href="\$\{href\}"/);
+
+  const pwaJs = fs.readFileSync(path.join(REPO, 'site/assets/triggle-pwa.js'), 'utf8');
+  assert.match(pwaJs, /Development in progress\./);
+  assert.match(pwaJs, /உருவாக்கப் பணிகள் நடைபெற்று வருகின்றன\./);
+});
+
+test('V1.1 Fix 2 — About Samacheer Maths separated from PWA install and visible on Android', () => {
+  const androidCss = fs.readFileSync(path.join(REPO, 'site/assets/android-native.css'), 'utf8');
+  assert(!/html\.android-native\s+\[data-triggle-install\]\s*\{/.test(androidCss),
+    'android-native.css must not unconditionally hide [data-triggle-install] when [data-triggle-about] is present');
+  assert.match(androidCss, /html\.android-native\s+\[data-triggle-install\]:not\(\[data-triggle-about\]\)/);
+
+  const indexHtml = fs.readFileSync(path.join(REPO, 'site/index.html'), 'utf8');
+  assert.match(indexHtml, /id="triggleAboutMeta"/);
+  assert.match(indexHtml, /id="triggleAboutVersion"/);
+  assert.match(indexHtml, /href="\.\/privacy\.html"/);
+  assert.match(indexHtml, /href="https:\/\/samacheermaths\.in\/"/);
+  assert.match(indexHtml, /id="triggleAboutDisclaimer"/);
+});
+
+test('V1.1 Fix 3 — Capacitor 8 SystemBars safe-area compliance & offline error fallback page', () => {
+  const cfg = JSON.parse(fs.readFileSync(path.join(REPO, 'capacitor.config.json'), 'utf8'));
+  assert.equal(cfg.server.errorPath, 'error.html');
+  assert.equal(cfg.plugins.SystemBars.insetsHandling, 'css');
+  assert.equal(cfg.plugins.SystemBars.style, 'LIGHT');
+  assert.equal(cfg.plugins.SystemBars.initialViewportFitValueHint, 'cover');
+  assert.equal(cfg.plugins.Keyboard.resizeOnFullScreen, undefined, 'Keyboard.resizeOnFullScreen conflicts with SystemBars');
+
+  const errorHtml = fs.readFileSync(path.join(REPO, 'site/error.html'), 'utf8');
+  assert.match(errorHtml, /viewport-fit=cover/);
+  assert.match(errorHtml, /--safe-area-inset-top/);
+  assert.match(errorHtml, /Return to Samacheer Maths/);
+  assert.match(errorHtml, /சமச்சீர் கணிதம்/);
+
+  const androidCss = fs.readFileSync(path.join(REPO, 'site/assets/android-native.css'), 'utf8');
+  assert.match(androidCss, /--safe-area-inset-top/);
+  assert.match(androidCss, /--safe-area-inset-bottom/);
+  assert.match(androidCss, /height:\s*auto\s*!important/);
 });
 
 test('Declarative curriculum sync manifest, SHA-256 integrity, Ed25519 signing, and tamper rejection (Sections 7, 8, 10)', () => {

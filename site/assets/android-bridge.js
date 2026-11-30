@@ -17,17 +17,15 @@
   }
 
   function configureStatusBar() {
-    if (!isNative || !plugins.StatusBar) return;
+    if (!isNative) return;
     try {
-      const dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-      if (typeof plugins.StatusBar.setOverlaysWebView === 'function') {
-        plugins.StatusBar.setOverlaysWebView({ overlay: false }).catch(() => {});
+      // Samacheer Maths uses a Bond-light surface (#FFFFFF / #F7F6F2); keep dark icons on light bars
+      // and let Capacitor 8 SystemBars manage edge-to-edge insets cleanly without conflicting overlays.
+      if (plugins.SystemBars && typeof plugins.SystemBars.setStyle === 'function') {
+        plugins.SystemBars.setStyle({ style: 'LIGHT' }).catch(() => {});
       }
-      if (typeof plugins.StatusBar.setStyle === 'function') {
-        plugins.StatusBar.setStyle({ style: dark ? 'DARK' : 'LIGHT' }).catch(() => {});
-      }
-      if (typeof plugins.StatusBar.setBackgroundColor === 'function') {
-        plugins.StatusBar.setBackgroundColor({ color: dark ? '#111622' : '#FFFFFF' }).catch(() => {});
+      if (plugins.StatusBar && typeof plugins.StatusBar.setStyle === 'function') {
+        plugins.StatusBar.setStyle({ style: 'LIGHT' }).catch(() => {});
       }
     } catch {}
   }
@@ -41,7 +39,7 @@
     }
     // 2. Close sidebar if open
     const sidebar = document.getElementById('sidebar');
-    if (sidebar && sidebar.classList.contains('open')) {
+    if (document.body.classList.contains('drawer-open') || (sidebar && sidebar.classList.contains('open'))) {
       const closeBtn = document.getElementById('closeSidebar');
       if (closeBtn) closeBtn.click();
       return;

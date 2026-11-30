@@ -6,6 +6,7 @@
   "server": {
     "androidScheme": "https",
     "hostname": "app.samacheermaths.local",
+    "errorPath": "error.html",
     "allowNavigation": []
   },
   "android": {
@@ -24,14 +25,17 @@
       "androidScaleType": "CENTER_INSIDE",
       "showSpinner": false
     },
+    "SystemBars": {
+      "insetsHandling": "css",
+      "style": "LIGHT",
+      "initialViewportFitValueHint": "cover"
+    },
     "StatusBar": {
       "style": "LIGHT",
-      "backgroundColor": "#FFFFFF",
-      "overlaysWebView": false
+      "backgroundColor": "#FFFFFF"
     },
     "Keyboard": {
-      "resize": "body",
-      "resizeOnFullScreen": true
+      "resize": "body"
     }
   }
 }

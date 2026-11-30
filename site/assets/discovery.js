@@ -108,28 +108,35 @@
         <span class="home-chapter-count">${g.chapters.length} ${escapeHtml(t.homeChapterCount)}</span>
       </a>`;
     }
+    const isAndroidApp = Boolean(
+      (typeof document !== 'undefined' && (document.documentElement.hasAttribute('data-android-bundled') || document.documentElement.classList.contains('android-native'))) ||
+      (typeof window !== 'undefined' && window.Capacitor && typeof window.Capacitor.isNativePlatform === 'function' && window.Capacitor.isNativePlatform())
+    );
     function grade12Card(){
       const enabled=opts.grade12Preview||window.TriggleStudentRelease?.grade12Preview;
       if(!enabled)return '';
       const isPublic=(opts.grade12Mode||window.TriggleStudentRelease?.grade12Mode)==='PUBLIC';
       const href='./g12-preview/'+(lang==='ta'?'?lang=ta':'?lang=en')+'#home';
-      if(isPublic){
+      if(isPublic && !isAndroidApp){
         return `<a class="g12-preview-entry g12-card-public" href="${href}">
           <span class="g12-card-top"><span class="home-grade-label">${lang==='ta'?'12 ஆம் வகுப்பு':'Class <b>12</b>'}</span></span>
           <span class="home-chapter-count">${lang==='ta'?'அத்தியாயம் 1 · அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்':'Chapter 1 · Applications of Matrices and Determinants'}</span>
         </a>`;
       }
-      return `<a class="g12-preview-entry g12-card-locked" href="${href}">
-        <span class="g12-card-top">
+      const lockedInner=`<span class="g12-card-top">
           <span class="home-grade-label">${lang==='ta'?'12 ஆம் வகுப்பு':'Class <b>12</b>'}</span>
           <span class="g12-lock-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
         </span>
         <span class="g12-card-status">${lang==='ta'?'உருவாக்கப் பணிகள் நடைபெற்று வருகின்றன':'Development in progress'}</span>
-        <span class="g12-card-soon">${lang==='ta'?'விரைவில் அறிமுகமாகும்':'Coming soon'}</span>
-      </a>`;
+        <span class="g12-card-soon">${lang==='ta'?'விரைவில் அறிமுகமாகும்':'Coming soon'}</span>`;
+      if(isAndroidApp){
+        return `<button type="button" class="g12-preview-entry g12-card-locked" data-g12-coming-soon aria-haspopup="dialog" aria-controls="g12ComingSoonDialog">${lockedInner}</button>`;
+      }
+      return `<a class="g12-preview-entry g12-card-locked" href="${href}">${lockedInner}</a>`;
     }
     let body='';
     if(mode==='home'){
+      const aboutAttrs = isAndroidApp ? 'data-triggle-about' : 'data-triggle-install data-triggle-about';
       body=`<div class="discover-home-minimal">
         <header class="home-studio-cover">
           <div class="home-cover-type">
@@ -143,7 +150,7 @@
           <div class="discover-grade-grid">${visibleGrades.map(gradeCard).join('')}</div>
           ${grade12Card()}
         </section>
-        <div class="home-app-info"><button type="button" class="triggle-app-info" data-triggle-install data-triggle-about>${escapeHtml(t.about)}</button></div>
+        <div class="home-app-info"><button type="button" class="triggle-app-info" ${aboutAttrs}>${escapeHtml(t.about)}</button></div>
         <footer class="home-copyright"><small>© 2026 VER labs</small></footer>
       </div>`;
     }else{
