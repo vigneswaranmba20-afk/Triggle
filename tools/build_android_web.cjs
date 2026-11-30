@@ -50,8 +50,8 @@ function buildAndroidWebBundle() {
   process.env.TRIGGLE_ANDROID_BUNDLE = '1';
   delete process.env.TRIGGLE_G12_PREVIEW;
 
-  const appVersion = process.env.ANDROID_VERSION_NAME || '1.0.1';
-  const appVersionCode = Number(process.env.ANDROID_VERSION_CODE || 2);
+  const appVersion = process.env.ANDROID_VERSION_NAME || '1.0.2';
+  const appVersionCode = Number(process.env.ANDROID_VERSION_CODE || 3);
 
   const builtAssets = buildStudentRelease(OUT_DIR);
   delete process.env.TRIGGLE_ANDROID_BUNDLE;

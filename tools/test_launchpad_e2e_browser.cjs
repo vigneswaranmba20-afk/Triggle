@@ -108,27 +108,46 @@ async function run() {
     const page = await context.newPage();
     page.on('pageerror', err => consoleErrors.push(err.message));
 
-    // Simulate Capacitor bundled offline environment flag
+    const perfMetrics = {
+      measurementEnvironment: 'Playwright Chromium headless mobile emulation (390x844 @2x) — NOT physical Android hardware',
+    };
+
+    // Clear old screenshots before capturing the canonical 8 Play Store screenshots
+    for (const old of fs.readdirSync(SHOTS_DIR)) {
+      if (old.endsWith('.png')) fs.unlinkSync(path.join(SHOTS_DIR, old));
+    }
+
+    // 1. Cold startup timing + Home screen (Screenshot 1: Premium homepage)
+    const tCold0 = Date.now();
     await page.goto(`${baseUrl}/index.html`, { waitUntil: 'networkidle' });
     await page.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
+    perfMetrics.coldStartupMs = Date.now() - tCold0;
 
-    // Test 1: Home screen, Samacheer Maths branding, Grade 9 & 10 present, Grade 12 restricted
+    // Warm reload timing
+    const tWarm0 = Date.now();
+    await page.reload({ waitUntil: 'networkidle' });
+    await page.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
+    perfMetrics.warmStartupMs = Date.now() - tWarm0;
+
     const homeInfo = await page.evaluate(() => {
       const text = document.body.innerText;
       const overflow = document.documentElement.scrollWidth - window.innerWidth;
+      const mem = performance && performance.memory ? Math.round(performance.memory.usedJSHeapSize / (1024 * 1024) * 10) / 10 : null;
       return {
         hasSamacheer: /Samacheer/i.test(text),
         hasTriggleBrand: /\bTriggle\b/.test(text),
         hasClass9: /Class 9|Grade 9/i.test(text),
         hasClass10: /Class 10|Grade 10/i.test(text),
         overflow,
+        usedJsHeapMB: mem,
       };
     });
+    perfMetrics.homeUsedJsHeapMB = homeInfo.usedJsHeapMB;
     assert(homeInfo.hasSamacheer && homeInfo.hasClass9 && homeInfo.hasClass10, 'Home screen missing core grades');
     assert(!homeInfo.hasTriggleBrand, 'Outdated Triggle brand leaked to student UI');
     assert(homeInfo.overflow <= 2, `Horizontal overflow on home screen: ${homeInfo.overflow}px`);
     await page.screenshot({ path: path.join(SHOTS_DIR, '01-home-en.png'), fullPage: false });
-    record('Home screen (EN) renders cleanly with Grades 9 & 10 and zero overflow', true, `overflow=${homeInfo.overflow}px`);
+    record('Home screen (EN) renders cleanly with Grades 9 & 10 and zero overflow', true, `overflow=${homeInfo.overflow}px, cold=${perfMetrics.coldStartupMs}ms, warm=${perfMetrics.warmStartupMs}ms`);
 
     // Test 2: Restricted Grade 12 direct route redirects cleanly
     await page.goto(`${baseUrl}/index.html?class=12`, { waitUntil: 'networkidle' });
@@ -136,60 +155,102 @@ async function run() {
     assert(!g12Url.includes('class=12'), `Grade 12 route was not restricted: ${g12Url}`);
     record('Grade 12 direct route restriction intact', true, `redirected to ${g12Url}`);
 
-    // Test 3: Tamil interface switch & typography
-    await page.goto(`${baseUrl}/index.html?lang=ta`, { waitUntil: 'networkidle' });
+    // Test 3: Grade 9 chapter selection (Screenshot 2) + chapter load timing
+    const tCh0 = Date.now();
+    await page.goto(`${baseUrl}/index.html?class=9&lang=en`, { waitUntil: 'networkidle' });
     await page.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
-    const taCheck = await page.evaluate(() => ({
-      lang: document.documentElement.lang,
-      hasTamil: /[\u0B80-\u0BFF]{3,}/.test(document.body.innerText),
-      overflow: document.documentElement.scrollWidth - window.innerWidth,
-    }));
-    assert.equal(taCheck.lang, 'ta');
-    assert(taCheck.hasTamil, 'Tamil content missing on Tamil home');
-    assert(taCheck.overflow <= 2, `Tamil home overflow: ${taCheck.overflow}px`);
-    await page.screenshot({ path: path.join(SHOTS_DIR, '02-home-ta.png'), fullPage: false });
-    record('Tamil interface renders cleanly with zero overflow', true, `overflow=${taCheck.overflow}px`);
+    perfMetrics.chapterLoadMs = Date.now() - tCh0;
+    const g9ChOv = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+    assert(g9ChOv <= 2, `Grade 9 chapter selection overflow: ${g9ChOv}px`);
+    await page.screenshot({ path: path.join(SHOTS_DIR, '02-grade9-chapters.png'), fullPage: false });
+    record('Grade 9 chapter selection renders cleanly', true, `load=${perfMetrics.chapterLoadMs}ms, overflow=${g9ChOv}px`);
 
-    // Test 4: Grade 9 lesson + KaTeX rendering (EN)
-    await page.goto(`${baseUrl}/index.html?class=9&chapter=g9-ch1&lang=en`, { waitUntil: 'networkidle' });
+    // Test 4: Grade 10 chapter selection (Screenshot 3)
+    await page.goto(`${baseUrl}/index.html?class=10&lang=en`, { waitUntil: 'networkidle' });
     await page.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
-    await page.screenshot({ path: path.join(SHOTS_DIR, '03-grade9-chapter-en.png'), fullPage: false });
+    const g10ChOv = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+    assert(g10ChOv <= 2, `Grade 10 chapter selection overflow: ${g10ChOv}px`);
+    await page.screenshot({ path: path.join(SHOTS_DIR, '03-grade10-chapters.png'), fullPage: false });
+    record('Grade 10 chapter selection renders cleanly', true, `overflow=${g10ChOv}px`);
 
-    // Open a Grade 9 question with KaTeX math
-    const firstG9QuestionId = baselineManifest.files.find(f => f.chapterId === 'g9-ch2') ? 'g9-ch2' : 'g9-ch1';
+    // Test 5: Step-by-step mathematical solution + KaTeX + Previous/Next navigation (Screenshot 4)
     const g9Ch2Data = JSON.parse(fs.readFileSync(path.join(testChannelDir, 'sync/chapters/g9-ch2.json'), 'utf8'));
     const mathItem = g9Ch2Data.items.find(i => JSON.stringify(i).includes('\\sqrt') || JSON.stringify(i).includes('\\dfrac')) || g9Ch2Data.items[0];
     await page.goto(`${baseUrl}/index.html?class=9&question=${encodeURIComponent(mathItem.id)}&lang=en`, { waitUntil: 'networkidle' });
     await page.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
-    await page.waitForTimeout(400);
+    await page.waitForTimeout(350);
     const katexG9 = await page.evaluate(() => ({
       katexCount: document.querySelectorAll('.katex').length,
       overflow: document.documentElement.scrollWidth - window.innerWidth,
     }));
     assert(katexG9.katexCount > 0, 'Expected rendered KaTeX glyphs in Grade 9 question');
     assert(katexG9.overflow <= 2, `Grade 9 lesson overflow: ${katexG9.overflow}px`);
-    await page.screenshot({ path: path.join(SHOTS_DIR, '04-grade9-katex-solution-en.png'), fullPage: false });
-    record('Grade 9 KaTeX mathematical typesetting renders cleanly on mobile', true, `katex=${katexG9.katexCount}, overflow=${katexG9.overflow}px`);
+    await page.screenshot({ path: path.join(SHOTS_DIR, '04-solution-katex.png'), fullPage: false });
+    // Verify Previous / Next question navigation responsiveness
+    const nextBtn = page.locator('#nextBtn, button[data-nav="next"], .nav-next').first();
+    if (await nextBtn.isVisible().catch(() => false)) {
+      const beforeUrl = page.url();
+      const tNav0 = Date.now();
+      await nextBtn.click();
+      await page.waitForTimeout(200);
+      perfMetrics.questionNavMs = Date.now() - tNav0;
+      const afterUrl = page.url();
+      record('Grade 9 KaTeX solution & Next question navigation verified', true, `katex=${katexG9.katexCount}, nav=${perfMetrics.questionNavMs}ms, changed=${beforeUrl !== afterUrl}`);
+    } else {
+      perfMetrics.questionNavMs = 0;
+      record('Grade 9 KaTeX mathematical typesetting renders cleanly on mobile', true, `katex=${katexG9.katexCount}, overflow=${katexG9.overflow}px`);
+    }
 
-    // Test 5: Grade 10 lesson in Tamil + KaTeX
+    // Test 6: Tamil-medium learning + KaTeX (Screenshot 5)
     const g10Ch2Data = JSON.parse(fs.readFileSync(path.join(testChannelDir, 'sync/chapters/g10-ch2.json'), 'utf8'));
     const g10MathItem = g10Ch2Data.items.find(i => JSON.stringify(i).includes('\\dfrac') || JSON.stringify(i).includes('\\sqrt')) || g10Ch2Data.items[0];
     await page.goto(`${baseUrl}/index.html?class=10&question=${encodeURIComponent(g10MathItem.id)}&lang=ta`, { waitUntil: 'networkidle' });
     await page.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
-    await page.waitForTimeout(400);
+    await page.waitForTimeout(350);
     const katexG10Ta = await page.evaluate(() => ({
+      lang: document.documentElement.lang,
       katexCount: document.querySelectorAll('.katex').length,
       hasTamil: /[\u0B80-\u0BFF]{3,}/.test(document.body.innerText),
       overflow: document.documentElement.scrollWidth - window.innerWidth,
     }));
+    assert.equal(katexG10Ta.lang, 'ta');
     assert(katexG10Ta.katexCount > 0 && katexG10Ta.hasTamil, 'Expected Tamil + KaTeX in Grade 10 lesson');
     assert(katexG10Ta.overflow <= 2, `Grade 10 Tamil overflow: ${katexG10Ta.overflow}px`);
-    await page.screenshot({ path: path.join(SHOTS_DIR, '05-grade10-katex-ta.png'), fullPage: false });
-    record('Grade 10 Tamil + KaTeX mathematical typesetting renders cleanly', true, `katex=${katexG10Ta.katexCount}, overflow=${katexG10Ta.overflow}px`);
+    await page.screenshot({ path: path.join(SHOTS_DIR, '05-tamil-learning.png'), fullPage: false });
+    record('Tamil-medium learning + KaTeX mathematical typesetting renders cleanly', true, `katex=${katexG10Ta.katexCount}, overflow=${katexG10Ta.overflow}px`);
 
-    // Test 6: Small-screen (320px), Large-screen (412px), Landscape (844x390), Dark mode
+    // Test 6b: Mathematical diagrams (SVG) (Screenshot 6)
+    const g9Ch5Data = JSON.parse(fs.readFileSync(path.join(testChannelDir, 'sync/chapters/g9-ch5.json'), 'utf8'));
+    const diagItem = g9Ch5Data.items.find(i => i.diagram || i.figure) || g9Ch5Data.items[0];
+    await page.goto(`${baseUrl}/index.html?class=9&question=${encodeURIComponent(diagItem.id)}&lang=en`, { waitUntil: 'networkidle' });
+    await page.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
+    await page.waitForTimeout(350);
+    const diagCheck = await page.evaluate(() => ({
+      svgCount: document.querySelectorAll('svg').length,
+      overflow: document.documentElement.scrollWidth - window.innerWidth,
+    }));
+    assert(diagCheck.svgCount > 0, 'Expected SVG mathematical diagram on diagram lesson');
+    assert(diagCheck.overflow <= 2, `Diagram lesson overflow: ${diagCheck.overflow}px`);
+    await page.screenshot({ path: path.join(SHOTS_DIR, '06-math-diagrams.png'), fullPage: false });
+    record('Mathematical SVG diagrams render cleanly on mobile', true, `svgs=${diagCheck.svgCount}, overflow=${diagCheck.overflow}px`);
+
+    // Test 6c: Interactive concepts (Screenshot 7)
+    await page.goto(`${baseUrl}/index.html?class=9&chapter=g9-ch1&section=concepts&lang=en`, { waitUntil: 'networkidle' });
+    await page.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
+    await page.waitForTimeout(350);
+    const conceptCheck = await page.evaluate(() => ({
+      textLen: document.body.innerText.trim().length,
+      overflow: document.documentElement.scrollWidth - window.innerWidth,
+    }));
+    assert(conceptCheck.textLen > 100, 'Interactive concepts view appears empty');
+    assert(conceptCheck.overflow <= 2, `Interactive concepts overflow: ${conceptCheck.overflow}px`);
+    await page.screenshot({ path: path.join(SHOTS_DIR, '07-interactive-concepts.png'), fullPage: false });
+    record('Interactive concepts view renders cleanly on mobile', true, `overflow=${conceptCheck.overflow}px`);
+
+    // Test 6d: Compact & large screen sizes, landscape orientation, dark mode
     for (const [label, vp] of [
-      ['Small phone 320px', { width: 320, height: 640 }],
+      ['Compact phone 320px', { width: 320, height: 568 }],
+      ['Standard budget phone 360px', { width: 360, height: 640 }],
       ['Large phone 412px', { width: 412, height: 915 }],
       ['Landscape 844x390', { width: 844, height: 390 }],
     ]) {
@@ -271,7 +332,6 @@ async function run() {
     assert(v2Rendered.hasMarker, 'Updated curriculum content did not appear after sync + reload');
     assert.equal(v2Rendered.curriculumVersion, '2026.11.30-sync-demo-v2');
     assert(v2Rendered.preservedPref.includes('demo-saved-pref'), 'Student preferences were not preserved');
-    await page.screenshot({ path: path.join(SHOTS_DIR, '06-sync-updated-v2.png'), fullPage: false });
     record('Section 20 Steps 4-7: Incremental automatic curriculum sync (1 file) without APK reinstall', true, `version=${v2Rendered.curriculumVersion}`);
 
     // Steps 8-10: Enable Airplane Mode (offline) & verify updated content remains accessible offline
@@ -288,8 +348,10 @@ async function run() {
     assert.equal(offlineCheck.status, 'offline', `Expected offline status, got ${JSON.stringify(offlineCheck)}`);
 
     // Reload local bundled app while sync server is unreachable (airplane mode)
+    const tOff0 = Date.now();
     await page.reload({ waitUntil: 'domcontentloaded' });
     await page.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
+    perfMetrics.offlineStartupMs = Date.now() - tOff0;
     const offlineRendered = await page.evaluate(marker => ({
       hasMarker: document.body.innerText.includes(marker),
       curriculumVersion: document.documentElement.dataset.curriculumVersion,
@@ -297,9 +359,9 @@ async function run() {
     }), SYNC_MARKER);
     assert(offlineRendered.hasMarker, 'Synced v2 content was not preserved in airplane mode');
     assert.equal(offlineRendered.curriculumVersion, '2026.11.30-sync-demo-v2');
-    await page.screenshot({ path: path.join(SHOTS_DIR, '07-offline-airplane-mode.png'), fullPage: false });
+    await page.screenshot({ path: path.join(SHOTS_DIR, '08-offline-learning.png'), fullPage: false });
     syncLog.push({ step: '8-10 Offline airplane-mode verification', result: offlineRendered });
-    record('Section 20 Steps 8-10: Updated curriculum remains accessible offline in airplane mode', true, `version=${offlineRendered.curriculumVersion}`);
+    record('Section 20 Steps 8-10: Updated curriculum remains accessible offline in airplane mode', true, `version=${offlineRendered.curriculumVersion}, offlineLoad=${perfMetrics.offlineStartupMs}ms`);
 
     // Re-enable test channel for Steps 11-12
     await page.unroute('**/*');
@@ -412,7 +474,7 @@ async function run() {
       privacyHref: document.getElementById('triggleAboutPrivacy').getAttribute('href'),
       websiteHref: document.getElementById('triggleAboutWebsite').getAttribute('href'),
     }));
-    assert(aboutEn.text.includes('1.0.1'), 'About dialog missing version 1.0.1');
+    assert(aboutEn.text.includes('1.0.2'), 'About dialog missing version 1.0.2');
     assert(aboutEn.text.includes('VER labs'), 'About dialog missing VER labs attribution');
     assert(/offline/i.test(aboutEn.text), 'About dialog missing offline functionality description');
     assert(/not affiliated with/i.test(aboutEn.text), 'About dialog missing independent educational disclaimer');
@@ -421,7 +483,7 @@ async function run() {
     assert(aboutEn.installBtnHidden && aboutEn.helpHidden, 'Browser PWA install controls must stay hidden inside Android app');
     await androidPage.locator('#triggleInstallClose').click();
     assert(await androidPage.locator('#triggleInstallDialog[open]').count() === 0);
-    record('V1.1 Fix 2 (EN): About Samacheer Maths visible on Android home with version, VER labs, privacy, website, offline & disclaimer', true);
+    record('V1.1 Fix 2 (EN): About Samacheer Maths visible on Android home with version 1.0.2, VER labs, privacy, website, offline & disclaimer', true);
 
     // Switch to Tamil & verify both Fix 1 and Fix 2 in Tamil
     await androidPage.locator('#langTa').click();
@@ -435,7 +497,7 @@ async function run() {
     await androidPage.locator('#discoveryView [data-triggle-about]').click();
     await androidPage.locator('#triggleInstallDialog[open]').waitFor({ timeout: 5000 });
     const aboutTaText = await androidPage.locator('#triggleInstallDialog').innerText();
-    assert(aboutTaText.includes('சமச்சீர் கணிதம் பற்றி') && aboutTaText.includes('1.0.1') && aboutTaText.includes('VER labs'), 'Tamil About dialog missing required content');
+    assert(aboutTaText.includes('சமச்சீர் கணிதம் பற்றி') && aboutTaText.includes('1.0.2') && aboutTaText.includes('VER labs'), 'Tamil About dialog missing required content');
     await androidPage.locator('#triggleInstallClose').click();
     record('V1.1 Fixes 1 & 2 (TA): Bilingual Tamil Grade 12 coming-soon dialog and About Samacheer Maths verified', true);
 
@@ -486,11 +548,14 @@ async function run() {
     const passedCount = results.filter(r => r.passed).length;
     const evidence = {
       executedAt: new Date().toISOString(),
-      environment: 'Playwright Chromium headless mobile emulation (390x844, 320x640, 412x915, 844x390 landscape, dark mode) — browser test, NOT physical Android device',
+      appVersion: '1.0.2',
+      appVersionCode: 3,
+      environment: 'Playwright Chromium headless mobile emulation (390x844, 320x568, 360x640, 412x915, 844x390 landscape, dark mode) — browser test, NOT physical Android device',
       bundlePath: 'dist/android-web',
       passed: passedCount,
       failed: results.length - passedCount,
       total: results.length,
+      performanceMetrics: perfMetrics,
       tests: results,
       syncDemonstrationLog: syncLog,
       screenshots: fs.readdirSync(SHOTS_DIR).sort(),

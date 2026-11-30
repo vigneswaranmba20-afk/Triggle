@@ -7,6 +7,7 @@ __pycache__/
 *-debug.log
 .firebase/
 screenshots/
+!docs/google-play/screenshots/
 _pages/
 
 # Generated narration and unapproved video media must never enter Git history.

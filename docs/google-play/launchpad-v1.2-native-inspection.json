@@ -1,0 +1,67 @@
+{
+  "inspectedAt": "2026-11-30T06:39:10.855Z",
+  "buildToolsVersion": "35.0.0",
+  "packageIdentity": {
+    "packageId": "in.samacheermaths.app",
+    "appLabel": "Samacheer Maths",
+    "versionName": "1.0.2",
+    "versionCode": 3,
+    "minSdkVersion": 24,
+    "targetSdkVersion": 36
+  },
+  "permissions": {
+    "declared": [
+      "android.permission.INTERNET",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "in.samacheermaths.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "dangerousPermissionsCount": 0,
+    "adIdRemoved": true
+  },
+  "pageSize16KB": {
+    "zipalign16KBPassed": true,
+    "apkElfInspection": {
+      "nativeLibraryCount": 0,
+      "libraries": [],
+      "elf16KBCompliant": true,
+      "note": "Zero native .so shared libraries packaged (pure JVM/WebView Capacitor app); inherently 16 KB memory page-size compatible."
+    },
+    "aabElfInspection": {
+      "nativeLibraryCount": 0,
+      "libraries": [],
+      "elf16KBCompliant": true,
+      "note": "Zero native .so shared libraries packaged (pure JVM/WebView Capacitor app); inherently 16 KB memory page-size compatible."
+    },
+    "overall16KBCompliant": true
+  },
+  "artifacts": {
+    "signedTestApk": {
+      "file": "app-debug.apk",
+      "bytes": 8956650,
+      "sizeMB": 8.54,
+      "under10MBTarget": true,
+      "sha256": "a925267bbdcb36a3d48764404e761a46982c507c77bc7b341ab69a41125323e2",
+      "signatureVerified": true,
+      "signingClassification": "Signed Test APK (Android debug key — for device testing only, NOT Play Console)",
+      "certDn": "C=US, O=Android, CN=Android Debug",
+      "certSha256": "ead7d7f65256c689c02a83e85d2aa514ffb941aff304ae498fc3edcd0b1553fe"
+    },
+    "releaseAab": {
+      "file": "app-release.aab",
+      "bytes": 6821526,
+      "sizeMB": 6.51,
+      "sha256": "7eb401b21f784c41921b35f09b106fc27fbcb96fd0a04fa59213171c9d30a33e",
+      "signedWithUploadKey": false,
+      "signingClassification": "Unsigned Release AAB (NOT Play Console submission-ready — awaiting owner upload keystore secrets)"
+    }
+  },
+  "bundledAssets": {
+    "totalApkEntries": 798,
+    "totalAabEntries": 796,
+    "bundledWebAssetsUncompressedMB": 16.04,
+    "katexFontsPresent": true,
+    "studentPacksPresent": true,
+    "svgDiagramsPresent": true,
+    "forbiddenFilesCount": 0
+  }
+}

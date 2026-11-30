@@ -75,6 +75,16 @@ https://*.triggle-direct.pages.dev/*
 /site/g12-preview/*
   X-Robots-Tag: noindex, nofollow
   Cache-Control: private, no-store, no-cache, must-revalidate, max-age=0
+
+/site/sync/manifest.json
+  Cache-Control: public, max-age=60, must-revalidate
+  Access-Control-Allow-Origin: *
+  X-Content-Type-Options: nosniff
+
+/site/sync/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+  Access-Control-Allow-Origin: *
+  X-Content-Type-Options: nosniff
 """
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
