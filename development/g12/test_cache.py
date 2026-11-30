@@ -46,7 +46,7 @@ def run(bundle):
                 p.evaluate("""async()=>{const c=await caches.open('unrelated-student-cache');await c.put('./sentinel',new Response('keep'));}""")
                 worker.write_text(current)
                 p.evaluate('async()=>{const r=await navigator.serviceWorker.ready;await r.update();}')
-                p.wait_for_function("""async()=>{const keys=await caches.keys();return !!navigator.serviceWorker.controller && keys.filter(k=>k.startsWith('samacheer-g12-preview-')).length===1 && !keys.some(k=>k.endsWith('old-test-revision'));}""")
+                p.evaluate("""async()=>{const deadline=Date.now()+15000;while(Date.now()<deadline){const keys=await caches.keys();if(navigator.serviceWorker.controller&&keys.filter(k=>k.startsWith('samacheer-g12-preview-')).length===1&&!keys.some(k=>k.endsWith('old-test-revision')))return;await new Promise(r=>setTimeout(r,50));}throw new Error('Timed out waiting for SW cache migration');}""")
                 assert p.evaluate("async()=>(await (await caches.open('unrelated-student-cache')).match('./sentinel')).text()")=='keep'
                 ctx.set_offline(True);p.reload();p.locator('#deep').wait_for()
                 assert p.locator('html').get_attribute('data-release')==revision

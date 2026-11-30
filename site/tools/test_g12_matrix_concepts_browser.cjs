@@ -66,13 +66,13 @@ async function main(){
    await lab.locator('[data-index-toggle]').click();
    assert(await lab.locator('[data-index-view]').isVisible());
    await p.locator('a[href="#labs"]').click();await p.locator('a[href="#home"].back').click();
-   await p.locator('a[href="#ex-1.8"]').waitFor();assert.equal(await p.locator('a[href^="#ex-"]').count(),8);
+   await p.locator('a[href="#ex-1.8"]').waitFor();assert.equal(await p.locator('a[href^="#ex-1."]').count(),8);assert.equal(await p.locator('a[href^="#ex-2."]').count(),9);
    await p.locator('a[href="#ex-1.1"]').click();await p.locator('a[href="#g12-ch1-ex1.1-q1-i"]').click();
    await p.locator('.answer').waitFor();assert(await p.locator('.answer').isVisible());await p.locator('#language').click();
    assert.match(await p.locator('article').innerText(),/[஀-௿]/);
    await p.goto(app.base+route+'/1');await p.locator('[data-control=height]').waitFor();assert.match(await lab.locator('.mc-scene-heading').innerText(),/[஀-௿]/);
    await p.locator('#language').click();assert.match(await lab.locator('.mc-scene-heading').innerText(),/transformation/);
-   await p.locator('.brand').click();await p.locator('a[href="#ex-1.8"]').waitFor();assert.equal(await p.locator('a[href^="#ex-"]').count(),8);
+   await p.locator('.brand').click();await p.locator('a[href="#ex-1.8"]').waitFor();assert.equal(await p.locator('a[href^="#ex-1."]').count(),8);assert.equal(await p.locator('a[href^="#ex-2."]').count(),9);
    assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);await ctx.close();console.log('PASS all matrix interactions, predictions, proof, Back, refresh, exercises and EN/TA at '+width+'px');
   }
   const large=await browser.newContext({viewport:{width:360,height:640},serviceWorkers:'block'}),largePage=await large.newPage();

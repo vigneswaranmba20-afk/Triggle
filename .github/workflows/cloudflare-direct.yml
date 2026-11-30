@@ -283,11 +283,11 @@ jobs:
                   assert st == 401, f"{base} gate expected 401 got {st}"
                   text = body.decode("utf-8", "replace")
                   assert "Development in progress" in text and "Authorized preview access" in text, f"{base} missing gate UI"
-                  assert "g12-ch1-ex1.1" not in text, f"{base} leaked G12 question ID"
+                  assert "g12-ch1-ex1.1" not in text and "g12-ch2-ex2.1" not in text, f"{base} leaked G12 question ID"
                   lower = {k.lower(): v for k, v in hdrs.items()}
                   assert "noindex" in lower.get("x-robots-tag", "").lower(), f"{base} missing X-Robots-Tag"
                   assert "no-store" in lower.get("cache-control", "").lower(), f"{base} missing no-store"
-                  for protected in ("questions.json", "glossary.json", "reader.js", "workshop.js"):
+                  for protected in ("questions.json", "glossary.json", "ch2_glossary.json", "reader.js", "workshop.js", "complex-labs.js"):
                       pst, _, _ = req(f"{base}/site/g12-preview/{protected}")
                       assert pst == 401, f"{base} {protected} expected 401 got {pst}"
                   lst, _, _ = req(f"{base}/site/data/class-12.js")
@@ -306,7 +306,7 @@ jobs:
                   qst, qhdrs, qbody = req(f"{base}/site/g12-preview/questions.json", opener=opener)
                   assert qst == 200, f"{base} authenticated questions.json expected 200 got {qst}"
                   rows = json.loads(qbody.decode("utf-8"))
-                  assert len(rows) == 91, f"{base} expected 91 questions got {len(rows)}"
+                  assert len(rows) == 203, f"{base} expected 203 questions got {len(rows)}"
                   qlower = {k.lower(): v for k, v in qhdrs.items()}
                   assert "no-store" in qlower.get("cache-control", "").lower()
                   assert "noindex" in qlower.get("x-robots-tag", "").lower()
