@@ -19,7 +19,8 @@ async function main(){
     assert.equal(await p.locator('.matrix-concepts').count(),0);
    }
    await p.goto(app.base+'/#home');
-   await p.locator('a[href="#labs"]').click();
+   await p.locator('a[href="#chapter-1"]').waitFor();assert.equal(await p.locator('.chapter-hub-card').count(),2);assert.equal(await p.locator('.chapter-block').count(),0);
+   await p.locator('a[href="#chapter-1"]').click();await p.locator('a[href="#labs"]').click();
    await p.locator('a[href="#lab-9"]').waitFor();assert.equal(await p.locator('a[href^="#lab-"]').count(),10,'Ten bilingual experiments');
    await p.locator('a[href="#workshop"]').click();await p.locator('[data-index-view]').waitFor();
    const lab=p.locator('.matrix-concepts'),control=key=>lab.locator('[data-control="'+key+'"]'),pick=(key,val)=>control(key).locator('[data-option="'+val+'"]').click(),action=key=>lab.locator('[data-action="'+key+'"]'),result=()=>lab.locator('[data-result]').innerText();
@@ -65,14 +66,14 @@ async function main(){
    await go(2);await go(3);await p.goBack();assert.equal(await lab.locator('[data-index-view]').isVisible(),true,'Browser Back returns to the simple concept index');await lab.locator('[data-scene="2"]').click();assert.match(await lab.locator('.mc-scene-heading').innerText(),/Which action must Undo reverse first\?/,'Index reopens the correct mathematical question');
    await lab.locator('[data-index-toggle]').click();
    assert(await lab.locator('[data-index-view]').isVisible());
-   await p.locator('a[href="#labs"]').click();await p.locator('a[href="#home"].back').click();
-   await p.locator('a[href="#ex-1.8"]').waitFor();assert.equal(await p.locator('a[href^="#ex-1."]').count(),8);assert.equal(await p.locator('a[href^="#ex-2."]').count(),9);
+   await p.locator('a[href="#labs"]').click();await p.locator('a[href="#chapter-1"].back').click();
+   await p.locator('a[href="#ex-1.8"]').waitFor();assert.equal(await p.locator('a[href^="#ex-1."]').count(),8);assert.equal(await p.locator('a[href^="#ex-2."]').count(),0);
    await p.locator('a[href="#ex-1.1"]').click();await p.locator('a[href="#g12-ch1-ex1.1-q1-i"]').click();
    await p.locator('.answer').waitFor();assert(await p.locator('.answer').isVisible());await p.locator('#language').click();
    assert.match(await p.locator('article').innerText(),/[஀-௿]/);
    await p.goto(app.base+route+'/1');await p.locator('[data-control=height]').waitFor();assert.match(await lab.locator('.mc-scene-heading').innerText(),/[஀-௿]/);
    await p.locator('#language').click();assert.match(await lab.locator('.mc-scene-heading').innerText(),/transformation/);
-   await p.locator('.brand').click();await p.locator('a[href="#ex-1.8"]').waitFor();assert.equal(await p.locator('a[href^="#ex-1."]').count(),8);assert.equal(await p.locator('a[href^="#ex-2."]').count(),9);
+   await p.locator('.brand').click();await p.locator('a[href="#chapter-2"]').click();await p.locator('a[href="#ex-2.9"]').waitFor();assert.equal(await p.locator('a[href^="#ex-2."]').count(),9);assert.equal(await p.locator('a[href^="#ex-1."]').count(),0);await p.locator('.brand').click();await p.locator('a[href="#chapter-1"]').click();await p.locator('a[href="#ex-1.8"]').waitFor();assert.equal(await p.locator('a[href^="#ex-1."]').count(),8);assert.equal(await p.locator('a[href^="#ex-2."]').count(),0);
    assert.deepEqual(errors,[]);assert.deepEqual(missing,[]);await ctx.close();console.log('PASS all matrix interactions, predictions, proof, Back, refresh, exercises and EN/TA at '+width+'px');
   }
   const large=await browser.newContext({viewport:{width:360,height:640},serviceWorkers:'block'}),largePage=await large.newPage();

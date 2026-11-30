@@ -39,6 +39,10 @@ try:
             assert page.locator('.discover-grade-grid [data-grade]').count()==2
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
             entry.click()
+            page.locator('a[href="#chapter-1"]').wait_for()
+            assert page.locator('.chapter-hub-card').count()==2
+            assert page.locator('.chapter-block').count()==0
+            page.locator('a[href="#chapter-1"]').click()
             page.locator('a[href="#ex-1.1"]').wait_for()
             assert page.locator('.matrix-mark').is_visible()
             assert page.locator('a[href="#workshop"]').is_visible()
