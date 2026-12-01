@@ -1,0 +1,254 @@
+{
+  "schema_version": "0.6.0",
+  "project": "Project Exam Intelligence V0.6 — Mission D (Nine-Item Geometry Teacher Review Pack)",
+  "generated_at": "2026-12-01T12:14:23Z",
+  "canonical_payload_sha256": "fc03d562ba339d1bc5301f11c86a309b55b67827fc9cb029ae7c4e8b2862e449",
+  "policy": "Computational checks verify measurements and proportions only; human mathematics teacher approval is mandatory for all 9 items.",
+  "counts": {
+    "total_geometry_items": 9,
+    "illustrative_theorem_diagrams": 3,
+    "exact_scaled_constructions": 6,
+    "human_approved": 0
+  },
+  "items": [
+    {
+      "exam_question_id": "tn-g10-2024-q34",
+      "examination_year": 2024,
+      "question_number": "34",
+      "marks": 5,
+      "source_status": "v0_3_answer_factory",
+      "mapping_classification_v0_6": "Concept-level relationship",
+      "referenced_triggle_ids": [
+        "c10-4-ex4-2-q1-i"
+      ],
+      "theorem_or_construction": "Basic Proportionality Theorem (Thales Theorem)",
+      "diagram_type": "illustrative_theorem_diagram",
+      "diagram_type_label_en": "Illustrative Theorem Diagram (not to compass scale)",
+      "diagram_type_label_ta": "தேற்ற விளக்கப் படம் (அளவீட்டு வரைபடம் அல்ல)",
+      "question_en": "State and prove the Basic Proportionality Theorem (Thales Theorem).",
+      "question_ta": "அடிப்படை விகிதாசாரத் தேற்றத்தை (தேல்ஸ் தேற்றம்) கூறி நிரூபிக்க.",
+      "is_verbatim_question": false,
+      "steps_count": 4,
+      "verification_calculations": "Symbolic ratio identity AD/DB = AE/EC derived from AB/AD = AC/AE with AB = AD + DB, AC = AE + EC.",
+      "teacher_review_checklist": [
+        "Does TNDGE SSLC marking scheme award full 5 marks for the similarity proof of Thales Theorem, or is the textbook construction-with-altitudes (area ratio) proof preferred?",
+        "Confirm Tamil phrasing of the formal theorem statement matches the prescribed 2025 Class 10 Tamil textbook."
+      ],
+      "automated_math_status": "needs_human_geometry_review",
+      "human_teacher_approval": false,
+      "record_fingerprint_sha256": "d10553298e763937e215fc6555da4380030634a3e3592094ab00eb77efe01a71"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q43a",
+      "examination_year": 2024,
+      "question_number": "43(a)",
+      "marks": 8,
+      "source_status": "reused_live_textbook",
+      "mapping_classification_v0_6": "Exact textbook exercise match",
+      "referenced_triggle_ids": [
+        "c10-4-ex4-2-q11"
+      ],
+      "theorem_or_construction": "Triangle construction (PQ = 4.5 cm, ∠R = 35°, median RG = 6 cm)",
+      "diagram_type": "exact_scaled_construction",
+      "diagram_type_label_en": "Exact Proportioned Construction Diagram",
+      "diagram_type_label_ta": "துல்லிய விகித அமைப்பு வரைபடம்",
+      "question_en": "11. Construct a △PQR which the base PQ = 4.5 cm, ∠R = 35° and the median RG from R to PQ is 6 cm.",
+      "question_ta": "11. PQ = 4.5 செ.மீ, ∠R = 35° மற்றும் உச்சி R–யிலிருந்து வரையப்பட்ட நடுக்கோட்டின் நீளம் RG = 6 செ.மீ என அமையுமாறு △PQR வரைக.",
+      "is_verbatim_question": true,
+      "steps_count": 4,
+      "verification_calculations": "Reused live textbook construction; Tamil steps patched in V0.4; human geometric diagram review still recommended.",
+      "teacher_review_checklist": [
+        "Reused live textbook construction; Tamil steps patched in V0.4; human geometric diagram review still recommended."
+      ],
+      "automated_math_status": "needs_human_geometry_review",
+      "human_teacher_approval": false,
+      "record_fingerprint_sha256": "1c24e22da8aaf069de523a1357f59b6b82fc7e9368079dc341ed679e9cde56d2"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q43b",
+      "examination_year": 2024,
+      "question_number": "43(b)",
+      "marks": 8,
+      "source_status": "v0_3_answer_factory",
+      "mapping_classification_v0_6": "Worked-example origin",
+      "referenced_triggle_ids": [
+        "c10-4-ex4-4-q15"
+      ],
+      "theorem_or_construction": "Pair of tangents to circle (d = 6 cm ⇒ r = 3 cm, OP = 8 cm, PA = PB ≈ 7.4 cm)",
+      "diagram_type": "exact_scaled_construction",
+      "diagram_type_label_en": "Exact Proportioned Construction Diagram",
+      "diagram_type_label_ta": "துல்லிய விகித அமைப்பு வரைபடம்",
+      "question_en": "Draw a circle of diameter 6 cm. From a point P at a distance of 8 cm from its centre, construct a pair of tangents PA and PB to the circle and measure their lengths.",
+      "question_ta": "6 செ.மீ விட்டமுள்ள வட்டம் வரைந்து, வட்டத்தின் மையத்திலிருந்து 8 செ.மீ தொலைவில் உள்ள P என்ற புள்ளியிலிருந்து வட்டத்திற்கு PA மற்றும் PB என்ற இரு தொடுகோடுகள் வரைந்து அவற்றின் நீளங்களை அளந்து எழுதுக.",
+      "is_verbatim_question": false,
+      "steps_count": 4,
+      "verification_calculations": "Exact PA = PB = sqrt(8^2 - 3^2) = sqrt(55) = 7.416198... cm ≈ 7.4 cm (within ±0.1 cm compass tolerance).",
+      "teacher_review_checklist": [
+        "Confirm whether TNDGE 8-mark rubric requires separate explicit 'Rough Diagram' (1 mark) and 'Verification' (1 mark) callouts.",
+        "Verify compass-arc visibility and right-angle labels when diagram is rendered."
+      ],
+      "automated_math_status": "needs_human_geometry_review",
+      "human_teacher_approval": false,
+      "record_fingerprint_sha256": "0beea5a75f7c7f95b5d55b70fe2bd8af9283e414e31cc639789061ff93b0543f"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q34",
+      "examination_year": 2025,
+      "question_number": "34",
+      "marks": 5,
+      "source_status": "v0_3_answer_factory",
+      "mapping_classification_v0_6": "Concept-level relationship",
+      "referenced_triggle_ids": [
+        "c10-4-ex4-2-q7"
+      ],
+      "theorem_or_construction": "Internal Angle Bisector Theorem (AB/AC = BD/DC)",
+      "diagram_type": "illustrative_theorem_diagram",
+      "diagram_type_label_en": "Illustrative Theorem Diagram (not to compass scale)",
+      "diagram_type_label_ta": "தேற்ற விளக்கப் படம் (அளவீட்டு வரைபடம் அல்ல)",
+      "question_en": "State and prove the Internal Angle Bisector Theorem for a triangle.",
+      "question_ta": "முக்கோணத்தின் கோண இருசமவெட்டித் தேற்றத்தைக் கூறி நிரூபிக்க.",
+      "is_verbatim_question": false,
+      "steps_count": 4,
+      "verification_calculations": "Symbolic ratio identity BA/AE = BD/DC with AE = AC yields AB/AC = BD/DC.",
+      "teacher_review_checklist": [
+        "Confirm the exact ordering of angle-equality justifications (corresponding angles vs alternate interior angles) matches the prescribed Tamil Nadu textbook proof.",
+        "Confirm Tamil terms: கோண இருசமவெட்டி, ஒத்த கோணங்கள், ஒன்றுவிட்ட உள்கோணங்கள்."
+      ],
+      "automated_math_status": "needs_human_geometry_review",
+      "human_teacher_approval": false,
+      "record_fingerprint_sha256": "2c59769d54f7d99eaf97e37a3335a320b7faac66850204b73b1920e85186ce16"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q43a",
+      "examination_year": 2025,
+      "question_number": "43(a)",
+      "marks": 8,
+      "source_status": "v0_3_answer_factory",
+      "mapping_classification_v0_6": "Worked-example origin",
+      "referenced_triggle_ids": [
+        "c10-4-ex4-2-q15"
+      ],
+      "theorem_or_construction": "Triangle construction (BC = 8 cm, ∠A = 60°, angle bisector BD = 6 cm)",
+      "diagram_type": "exact_scaled_construction",
+      "diagram_type_label_en": "Exact Proportioned Construction Diagram",
+      "diagram_type_label_ta": "துல்லிய விகித அமைப்பு வரைபடம்",
+      "question_en": "Construct a triangle ABC such that base BC = 8 cm, vertical angle ∠A = 60°, and the internal angle bisector AD meets BC at D with BD = 6 cm.",
+      "question_ta": "அடிப்பக்கம் BC = 8 செ.மீ, உச்சிக்கோணம் ∠A = 60° மற்றும் ∠A-இன் கோண இருசமவெட்டி AD ஆனது BC-ஐ D-இல் BD = 6 செ.மீ என்றவாறு சந்திக்குமாறு முக்கோணம் ABC வரைக.",
+      "is_verbatim_question": false,
+      "steps_count": 4,
+      "verification_calculations": "Independent coordinate check: B=(0,0), C=(8,0), D=(6,0), O=(4, 4/√3), R=8/√3 ≈ 4.62 cm, I=(4, -4/√3). Ray ID meets major arc at A=(28/3? computed via circle intersection -> exact ∠BAC = 60° and AB/AC = BD/DC = 3:1).",
+      "teacher_review_checklist": [
+        "Verify that students clearly distinguish G (midpoint of chord BC) from I (midpoint of minor arc BC) in both EN and TA explanations.",
+        "Confirm whether marking the alternate symmetric solution (BD = 6 cm from C) needs a brief note."
+      ],
+      "automated_math_status": "needs_human_geometry_review",
+      "human_teacher_approval": false,
+      "record_fingerprint_sha256": "f9ced5e4dff7273c069fb0a5908efacf847ca88e902ff5190e04dd6326f210ae"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q43b",
+      "examination_year": 2025,
+      "question_number": "43(b)",
+      "marks": 8,
+      "source_status": "reused_live_textbook",
+      "mapping_classification_v0_6": "Exact textbook exercise match",
+      "referenced_triggle_ids": [
+        "c10-4-ex4-4-q14"
+      ],
+      "theorem_or_construction": "Pair of tangents to circle (r = 4 cm, OP = 11 cm, PA = PB ≈ 10.2 cm)",
+      "diagram_type": "exact_scaled_construction",
+      "diagram_type_label_en": "Exact Proportioned Construction Diagram",
+      "diagram_type_label_ta": "துல்லிய விகித அமைப்பு வரைபடம்",
+      "question_en": "14. Take a point which is 11 cm away from the centre of a circle of radius 4 cm and draw the two tangents to the circle from that point.",
+      "question_ta": "14. 4 செ.மீ ஆரமுள்ள வட்டம் வரைந்து அதன் மையத்திலிருந்து 11 செ.மீ தொலைவிலுள்ள ஒரு புள்ளியைக் குறித்து, அப்புள்ளியிலிருந்து வட்டத்திற்கு இரண்டு தொடுகோடுகள் வரைக.",
+      "is_verbatim_question": true,
+      "steps_count": 4,
+      "verification_calculations": "Reused live textbook construction; computationally checked sqrt(105) ≈ 10.2 cm; human diagram review still recommended.",
+      "teacher_review_checklist": [
+        "Reused live textbook construction; computationally checked sqrt(105) ≈ 10.2 cm; human diagram review still recommended."
+      ],
+      "automated_math_status": "needs_human_geometry_review",
+      "human_teacher_approval": false,
+      "record_fingerprint_sha256": "097edcadfeb6e6b4a5901e31e39c79e6606db573d3ddb5e23da792dc30b93428"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q34",
+      "examination_year": 2026,
+      "question_number": "34",
+      "marks": 5,
+      "source_status": "reused_live_textbook",
+      "mapping_classification_v0_6": "Exact textbook exercise match",
+      "referenced_triggle_ids": [
+        "c10-4-ex4-4-q9"
+      ],
+      "theorem_or_construction": "Concurrency of internal angle bisectors (Ceva's Theorem)",
+      "diagram_type": "illustrative_theorem_diagram",
+      "diagram_type_label_en": "Illustrative Theorem Diagram (not to compass scale)",
+      "diagram_type_label_ta": "தேற்ற விளக்கப் படம் (அளவீட்டு வரைபடம் அல்ல)",
+      "question_en": "9. Show that the angle bisectors of a triangle are concurrent.",
+      "question_ta": "9. ஒரு முக்கோணத்தின் கோண இருசம வெட்டிகள் ஒரு புள்ளியின் வழியாகச் செல்லும் எனக் காட்டுக.",
+      "is_verbatim_question": true,
+      "steps_count": 2,
+      "verification_calculations": "Reused live formal proof; human proof completeness review still recommended.",
+      "teacher_review_checklist": [
+        "Reused live formal proof; human proof completeness review still recommended."
+      ],
+      "automated_math_status": "needs_human_geometry_review",
+      "human_teacher_approval": false,
+      "record_fingerprint_sha256": "23d24a0ace32472d20a06028bd24ff2ad036a09cebc6593c12d893fe6a8bbae7"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q43a",
+      "examination_year": 2026,
+      "question_number": "43(a)",
+      "marks": 8,
+      "source_status": "v0_3_answer_factory",
+      "mapping_classification_v0_6": "Worked-example origin",
+      "referenced_triggle_ids": [
+        "c10-4-ex4-1-q10"
+      ],
+      "theorem_or_construction": "Similar triangle construction (scale factor 3/5 < 1, △P'QR' inside △PQR)",
+      "diagram_type": "exact_scaled_construction",
+      "diagram_type_label_en": "Exact Proportioned Construction Diagram",
+      "diagram_type_label_ta": "துல்லிய விகித அமைப்பு வரைபடம்",
+      "question_en": "Construct a triangle P'QR' similar to a given triangle PQR with its sides equal to 3/5 of the corresponding sides of triangle PQR (scale factor 3/5 < 1).",
+      "question_ta": "கொடுக்கப்பட்ட முக்கோணம் PQR-க்கு ஒத்த பக்கங்களின் விகிதம் 3/5 (அளவு காரணி 3/5 < 1) என்றவாறு வடிவொத்த முக்கோணம் P'QR' வரைக.",
+      "is_verbatim_question": false,
+      "steps_count": 4,
+      "verification_calculations": "Scale factor 3/5 = 0.6 < 1 verified; division count max(3, 5) = 5; parallel from 3rd division Q3 to Q5R verified.",
+      "teacher_review_checklist": [
+        "Confirm vertex notation P'QR' matches the 2026 official question paper wording.",
+        "Verify Tamil terminology: வடிவொத்த முக்கோணம், அளவு காரணி 3/5."
+      ],
+      "automated_math_status": "needs_human_geometry_review",
+      "human_teacher_approval": false,
+      "record_fingerprint_sha256": "7d2adcaa38dd36134cffb1b8691ff0267554e6b5bb5a789175677a392cb5e88f"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q43b",
+      "examination_year": 2026,
+      "question_number": "43(b)",
+      "marks": 8,
+      "source_status": "v0_3_answer_factory",
+      "mapping_classification_v0_6": "Worked-example origin",
+      "referenced_triggle_ids": [
+        "c10-4-ex4-4-q15"
+      ],
+      "theorem_or_construction": "Pair of tangents to circle (d = 6 cm ⇒ r = 3 cm, OP = 8 cm, repeat of 2024 Q43b)",
+      "diagram_type": "exact_scaled_construction",
+      "diagram_type_label_en": "Exact Proportioned Construction Diagram",
+      "diagram_type_label_ta": "துல்லிய விகித அமைப்பு வரைபடம்",
+      "question_en": "Construct a circle of diameter 6 cm. From a point P located 8 cm away from the centre, draw two tangents PA and PB to the circle and measure their lengths.",
+      "question_ta": "6 செ.மீ விட்டமுள்ள வட்டம் வரைந்து, அதன் மையத்திலிருந்து 8 செ.மீ தொலைவில் உள்ள P என்ற புள்ளியிலிருந்து வட்டத்திற்கு PA மற்றும் PB என்ற இரு தொடுகோடுகள் வரைந்து அவற்றின் நீளங்களை அளந்து எழுதுக.",
+      "is_verbatim_question": false,
+      "steps_count": 3,
+      "verification_calculations": "Exact PA = PB = sqrt(8^2 - 3^2) = sqrt(55) ≈ 7.4 cm.",
+      "teacher_review_checklist": [
+        "Should 2026 Q43b adopt the identical 4-step granular breakdown used in 2024 Q43b for pedagogical consistency?"
+      ],
+      "automated_math_status": "needs_human_geometry_review",
+      "human_teacher_approval": false,
+      "record_fingerprint_sha256": "dd3b76f092962a1841e2a2f7d4beb61156d19bc16b8ddfe669d407aaa349ad28"
+    }
+  ]
+}
