@@ -69,7 +69,8 @@
       "g12-ch7-ex7.8": 12,
       "g12-ch7-ex7.9": 9,
       "g12-ch7-ex7.10": 20,
-      "g12-ch8-ex8.1": 14
+      "g12-ch8-ex8.1": 14,
+      "g12-ch8-ex8.2": 17
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -1360,8 +1361,8 @@
       "title": "Differentials and Partial Derivatives",
       "numberedQuestions": 69,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 7,
-      "knownAuthoredTerminalItems": 14,
+      "newlyAuthoredNumbered": 18,
+      "knownAuthoredTerminalItems": 31,
       "exercises": {
         "8.1": {
           "volume": 2,
@@ -1391,19 +1392,25 @@
           "enPdfStart": 71,
           "taPdfStart": 74,
           "numberedQuestions": 11,
-          "terminalItems": null,
+          "terminalItems": 17,
           "questions": {
-            "g12-ch8-ex8.2-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.2-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.2-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.2-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.2-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.2-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.2-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.2-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.2-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.2-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.2-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch8-ex8.2-q1-i": {"status": "new", "sourcePdf": {"en": 71, "ta": 74}},
+            "g12-ch8-ex8.2-q1-ii": {"status": "new", "sourcePdf": {"en": 71, "ta": 74}},
+            "g12-ch8-ex8.2-q1-iii": {"status": "new", "sourcePdf": {"en": 71, "ta": 74}},
+            "g12-ch8-ex8.2-q2-i": {"status": "new", "sourcePdf": {"en": 71, "ta": 74}},
+            "g12-ch8-ex8.2-q2-ii": {"status": "new", "sourcePdf": {"en": 71, "ta": 74}},
+            "g12-ch8-ex8.2-q3-i": {"status": "new", "sourcePdf": {"en": 71, "ta": 75}},
+            "g12-ch8-ex8.2-q3-ii": {"status": "new", "sourcePdf": {"en": 71, "ta": 75}},
+            "g12-ch8-ex8.2-q4": {"status": "new", "sourcePdf": {"en": 71, "ta": 75}},
+            "g12-ch8-ex8.2-q5-i": {"status": "new", "sourcePdf": {"en": 72, "ta": 75}},
+            "g12-ch8-ex8.2-q5-ii": {"status": "new", "sourcePdf": {"en": 72, "ta": 75}},
+            "g12-ch8-ex8.2-q6": {"status": "new", "sourcePdf": {"en": 72, "ta": 75}},
+            "g12-ch8-ex8.2-q7": {"status": "new", "sourcePdf": {"en": 72, "ta": 75}},
+            "g12-ch8-ex8.2-q8": {"status": "new", "sourcePdf": {"en": 72, "ta": 75}},
+            "g12-ch8-ex8.2-q9-i": {"status": "new", "sourcePdf": {"en": 72, "ta": 75}},
+            "g12-ch8-ex8.2-q9-ii": {"status": "new", "sourcePdf": {"en": 72, "ta": 75}},
+            "g12-ch8-ex8.2-q10": {"status": "new", "sourcePdf": {"en": 72, "ta": 75}},
+            "g12-ch8-ex8.2-q11": {"status": "new", "sourcePdf": {"en": 72, "ta": 75}, "findings": ["The paired answer keys give 60 and 61.2 cubic centimetres, equivalent to a total edge increase of 0.2 cm. The stated thickness on each face gives an edge increase of 0.4 cm."]}
           }
         },
         "8.3": {
@@ -2086,11 +2093,11 @@
     }
   ],
   "resume": {
-    "exercise": "8.2",
-    "questionId": "g12-ch8-ex8.2-q1",
+    "exercise": "8.3",
+    "questionId": "g12-ch8-ex8.3-q1",
     "volume": 2,
-    "enPdfStart": 71,
-    "taPdfStart": 74,
-    "instruction": "Use both Volume II page images. Verify signed changes and linear approximations with exact arithmetic, and distinguish differentials from actual changes."
+    "enPdfStart": 77,
+    "taPdfStart": 81,
+    "instruction": "Use both Volume II page images. Verify the real domains of several-variable functions and justify bounds, exclusions and approach paths exactly."
   }
 }

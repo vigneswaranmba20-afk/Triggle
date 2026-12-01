@@ -9,6 +9,7 @@ import threading
 from playwright.sync_api import expect, sync_playwright
 
 from edition2025.ch8_ex8_1 import SOURCE as EX81
+from edition2025.ch8_ex8_2 import SOURCE as EX82
 from test_ch3_browser import Silent, check_source
 
 
@@ -25,11 +26,14 @@ def run(build):
                 page.on('pageerror',lambda error: errors.append(str(error)))
                 page.goto(f'http://127.0.0.1:{server.server_port}/')
                 page.locator('a[href="#chapter-8"]').tap()
-                page.locator('a[href="#ex-8.1"]').tap()
-                expect(page.locator('.exercise-grid a')).to_have_count(14)
-                check_source(page,EX81,'en',width,overflows)
-                page.locator('#language').tap()
-                check_source(page,EX81,'ta',width,overflows)
+                for source in (EX81, EX82):
+                    page.locator(f'a[href="#ex-{source["exercise"]}"]').tap()
+                    expect(page.locator('.exercise-grid a')).to_have_count(len(source['questions']))
+                    check_source(page,source,'en',width,overflows)
+                    page.locator('#language').tap()
+                    check_source(page,source,'ta',width,overflows)
+                    page.locator('#language').tap()
+                    page.locator('.breadcrumb a[href="#chapter-8"]').tap()
                 context.close()
             browser.close()
     finally:
@@ -37,7 +41,7 @@ def run(build):
         server.server_close()
     assert not overflows,overflows
     assert not errors,errors
-    print('PASS 14 Exercise 8.1 routes in English and Tamil at 320/390/412px.')
+    print('PASS 31 Exercises 8.1–8.2 routes in English and Tamil at 320/390/412px.')
 
 
 if __name__=='__main__':
