@@ -13,7 +13,8 @@
 <link rel="alternate" hreflang="ta" href="https://samacheermaths.in/site/exam-papers/?lang=ta">
 <link rel="alternate" hreflang="x-default" href="https://samacheermaths.in/site/exam-papers/">
 <title>Public Exam Papers — Samacheer Maths</title>
-<link rel="stylesheet" href="./exam-papers.css?v=exam-v1-20261130">
+<link rel="stylesheet" href="./exam-papers.css?v=exam-v1-1">
+<link rel="stylesheet" href="../assets/vendor/katex/katex.min.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to examination papers</a>
@@ -41,6 +42,7 @@
     <p class="ep-eyebrow"><span class="ep-eyebrow-dot" aria-hidden="true"></span><span id="epEyebrowText">OFFICIAL PUBLIC EXAMINATION LIBRARY</span></p>
     <h1 id="epHeading">Public Exam Papers</h1>
     <p id="epDesc" class="ep-hero-desc">Authentic Tamil Nadu State Board (TNDGE) Mathematics public examination question papers, newest first. Free, ad-free, and loaded on demand.</p>
+    <a id="epPreparationLink" class="ep-btn ep-btn-secondary" href="#epIntelligence" hidden>Exam preparation</a>
   </section>
 
   <div class="ep-grade-bar">
@@ -57,6 +59,8 @@
   </div>
 
   <div id="epContent"></div>
+
+  <section id="epIntelligence" tabindex="-1" class="ei-preparation" aria-labelledby="ei-heading" hidden></section>
 
   <aside class="ep-attribution" aria-labelledby="epAttrTitle">
     <h2 id="epAttrTitle">Official Source &amp; Integrity</h2>
@@ -87,6 +91,9 @@
   </div>
 </dialog>
 
-<script src="./exam-papers.js?v=exam-v1-20261130"></script>
+<script src="../assets/vendor/katex/katex.min.js"></script>
+<script src="../assets/math-notation.js"></script>
+<script src="./intelligence.js?v=exam-v1-1"></script>
+<script src="./exam-papers.js?v=exam-v1-1"></script>
 </body>
 </html>

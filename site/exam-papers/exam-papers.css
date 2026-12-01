@@ -657,3 +657,37 @@ html[lang="ta"] .ep-hero h1 {
     border: 1px solid CanvasText;
   }
 }
+
+/* Historical question index and original practice. */
+.ei-preparation { margin: 2rem 0; }
+.ei-preparation :is(h2, h3, p) { margin: 0 0 0.65rem; }
+.ei-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 0.75rem; }
+.ei-filters label { display: grid; gap: 0.2rem; font-weight: 650; min-width: 0; }
+.ei-filters select { width: 100%; min-width: 0; min-height: 44px; padding: 0.35rem; font: inherit; color: inherit; background: white; border: 1px solid var(--text-secondary); border-radius: 0.4rem; }
+.ei-frequency { margin: 0.75rem 0; }
+.ei-frequency table { border-collapse: collapse; width: 100%; margin-bottom: 1rem; }
+.ei-frequency caption { text-align: left; font-weight: 650; }
+.ei-frequency :is(th, td) { border-bottom: 1px solid var(--bond-border); padding: 0.35rem; text-align: start; }
+.ei-frequency th { overflow-wrap: anywhere; }
+.ei-status { color: var(--text-secondary); }
+.ei-preparation button:disabled { opacity: 0.6; cursor: default; }
+.ei-results { max-height: 29rem; overflow-y: auto; margin-top: 0.75rem; border: 1px solid var(--bond-border); border-radius: 0.55rem; }
+.ei-list { list-style: none; padding: 0; margin: 0; }
+.ei-list > li { display: grid; min-width: 0; padding: 0.75rem; gap: 0.15rem; background: var(--surface-content); }
+.ei-list > li + li { border-top: 1px solid var(--bond-border); }
+.ei-links { display: flex; flex-wrap: wrap; gap: 0 1rem; }
+.ei-links a { display: inline-flex; align-items: center; min-height: 44px; }
+.ei-practice { display: grid; gap: 0.75rem; margin-top: 1rem; }
+.ei-card { min-width: 0; padding: clamp(0.75rem, 3vw, 1.25rem); background: var(--surface-content); border: 1px solid var(--bond-border); border-radius: 0.75rem; scroll-margin-top: 5rem; }
+.ei-card h3 { line-height: 1.3; }
+.ei-practice-label { color: var(--text-navigation); font-size: 0.875rem; font-weight: 700; }
+.ei-preparation summary { min-height: 44px; padding: 0.5rem 0; color: var(--text-navigation); font-weight: 700; cursor: pointer; }
+.ei-card ol { padding-inline-start: 1.4rem; }
+.ei-card img { display: block; width: min(100%, 24rem); height: auto; }
+.ei-math { min-width: 0; font-size: 0.98rem; }
+.ei-math .katex-display { margin: 0.65em 0; }
+.ei-answer { padding: 0.65rem; background: var(--surface-correct); border-radius: 0.4rem; }
+#epPreparationLink[hidden] { display: none; }
+.ei-preparation { scroll-margin-top: 5rem; }
+.ei-list > li > details > ol { padding-inline-start: 1.4rem; }
+.ei-list > li > details > ol li { display: list-item; padding: 0.25rem 0; border: 0; }

@@ -94,7 +94,7 @@ function buildAndroidWebBundle() {
   // Copy lightweight Public Exam Papers UI & manifest (PDFs stay on-demand online, never bundled in APK)
   const epOut = path.join(OUT_DIR, 'exam-papers');
   fs.mkdirSync(epOut, { recursive: true });
-  for (const epFile of ['index.html', 'exam-papers.css', 'exam-papers.js', 'manifest.json']) {
+  for (const epFile of ['index.html', 'exam-papers.css', 'exam-papers.js', 'manifest.json', 'intelligence.js', 'intelligence.json', 'tangent-construction.svg']) {
     const src = path.join(SITE_DIR, 'exam-papers', epFile);
     assert(fs.existsSync(src), `Missing exam-papers source: site/exam-papers/${epFile}`);
     fs.copyFileSync(src, path.join(epOut, epFile));

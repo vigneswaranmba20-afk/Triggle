@@ -182,6 +182,23 @@ def adapt(root):
     assert "/site/g12-preview/*" in routes_data.get("include", []), "Worker routes must protect /site/g12-preview/*"
     (root / "_worker.js").write_text(G12_WORKER_SRC.read_text(encoding="utf-8"), encoding="utf-8")
     (root / "_routes.json").write_text(json.dumps(routes_data, indent=2) + "\n", encoding="utf-8")
+    # Older Android builds request the former public PDF paths directly.
+    exam_manifest = json.loads((site / "exam-papers/manifest.json").read_text(encoding="utf-8"))
+    redirects = []
+    for paper in exam_manifest["papers"]:
+        filename = paper["legacyPdfName"]
+        official = paper["officialSource"]["pdfUrlWithPage"]
+        assert re.fullmatch(r"tn-g10-20[0-9]{2}-(?:mar|may)-maths\.pdf", filename)
+        parsed = urlsplit(official)
+        assert parsed.scheme == "https" and parsed.netloc in {
+            "tnegadge.s3.amazonaws.com", "tnegadge.s3.ap-south-1.amazonaws.com",
+            "tnegadge.s3-ap-south-1.amazonaws.com",
+        }
+        assert re.fullmatch(r"/notification/questbank/[\w%.-]+\.pdf", parsed.path)
+        assert not parsed.query and re.fullmatch(r"page=[1-9]\d*", parsed.fragment)
+        assert not (site / "exam-papers/pdfs" / filename).exists()
+        redirects.append(f"/site/exam-papers/pdfs/{filename} {official} 302")
+    (root / "_redirects").write_text("\n".join(redirects) + "\n", encoding="utf-8")
     prune_raw_g12_files(site)
     print("PASS Cloudflare entry routes, public metadata, robots.txt, root sitemap, _headers, _worker.js, _routes.json, PWA identity and synchronized cache revision")
 

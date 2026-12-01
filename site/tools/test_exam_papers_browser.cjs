@@ -149,21 +149,71 @@ async function startServer(root, worker, envConfig) {
         assert.equal(taOverflow, false, `Exam Papers Tamil overflow at ${width}px`);
         await page.click('#epLangEn');
 
-        // On-demand PDF viewer check (only on 390px to save time)
-        if (width === 390) {
-          await page.locator('[data-view-paper="tn-dge-g10-2026-mar-maths"]').click();
-          await page.locator('#epViewerDialog[open]').waitFor();
-          const frameSrc = await page.locator('#epViewerFrame').getAttribute('src');
-          assert(frameSrc && frameSrc.includes('tn-g10-2026-mar-maths.pdf'), 'Viewer iframe did not load PDF on demand');
-          await page.click('#epViewerClose');
-          assert.equal(await page.locator('#epViewerFrame').getAttribute('src'), null, 'Viewer iframe src must clear on close');
+        // Validate public source-only cards and the new preparation tools.
+        assert.equal(await page.locator('.ep-card [data-view-paper], .ep-card a[download]').count(), 0);
+        const paperHref = await page.locator('.ep-card a').first().getAttribute('href');
+        assert.equal(paperHref, 'https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf#page=77');
+        await page.locator('#epPreparationLink').click();
+        await page.locator('.ei-list > li').first().waitFor();
+        assert.equal(await page.locator('.ei-list > li').count(), 138);
+        await page.locator('.ei-frequency summary').click();
+        assert.equal(await page.locator('.ei-frequency tbody tr').count(), 8);
+        assert.equal(await page.locator('.ei-frequency td').evaluateAll(cells => cells.reduce((sum, e) => sum + Number(e.textContent), 0)), 138);
+        for (const locale of ['en', 'ta']) {
+          await page.click(locale === 'ta' ? '#epLangTa' : '#epLangEn');
+          const worked = page.locator('.ei-list > li > details');
+          assert.equal(await worked.count(), 9);
+          for (const solution of await worked.all()) {
+            await solution.locator('summary').evaluate(el => { if (!el.parentElement.open) el.click(); });
+            assert.equal(await solution.locator('.katex').count(), 3);
+            assert.equal(await solution.locator('[data-math-error]').count(), 0);
+            const tooWide = await solution.locator('.ei-math').evaluateAll(forms =>
+              forms.filter(e => e.scrollWidth > e.clientWidth + 1).map(e => e.firstElementChild.dataset.mathFallback));
+            assert.deepEqual(tooWide, [], `Exam solution overflow: ${locale} ${width}px`);
+            if (locale === 'ta') assert.match(await solution.locator('ol').innerText(), /[\u0b80-\u0bff]/u);
+          }
+          for (const id of ['periodic-checks', 'principal-square-root', 'external-tangents', 'die-and-coin']) {
+            const card = page.locator('#' + id);
+            await card.locator('summary').first().evaluate(el => { if (!el.parentElement.open) el.click(); });
+            assert.equal(await card.locator('.katex').count(), 5);
+            assert.equal(await card.locator('[data-math-error]').count(), 0);
+            assert.equal(await card.locator('.ei-math').evaluateAll(forms => forms.some(e => e.scrollWidth > e.clientWidth + 1)), false,
+              `Formula overflow: ${id} ${locale} ${width}px`);
+          }
+        }
+        await page.locator('#external-tangents details details summary').click();
+        const graphic = page.locator('#external-tangents img');
+        assert.match(await graphic.getAttribute('alt'), /வட்டங்கள்/);
+        await graphic.evaluate(img => img.decode());
+        assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1), false);
+        await page.selectOption('select[name="year"]', '2026');
+        await page.selectOption('select[name="relation"]', 'exact');
+        assert.equal(await page.locator('.ei-list > li').count(), 3);
+        await page.click('#epLangEn');
+        assert.equal(await page.locator('select[name="year"]').inputValue(), '2026');
+        assert.equal(await page.locator('.ei-list > li').count(), 3);
+        await page.selectOption('select[name="chapter"]', '8');
+        assert.equal(await page.locator('.ei-list > li').count(), 0);
+        assert.equal(await page.locator('.ei-preparation button').isEnabled(), false);
+        await page.selectOption('select[name="chapter"]', '');
+        const downloaded = page.waitForEvent('download');
+        await page.getByRole('button', {name: 'Download revision list (CSV)'}).click();
+        const csv = fs.readFileSync(await (await downloaded).path(), 'utf8');
+        assert.equal(csv.split('\r\n').length, 4);
+        assert.match(csv, /SSLC_2026_Q\.pdf#page=78/);
+        assert(!csv.includes('2024'));
 
-          // Download PDF response check
-          const dlHref = await page.locator('[data-paper-id="tn-dge-g10-2026-mar-maths"] a[download]').getAttribute('href');
-          const dlRes = await ctx.request.get(new URL(dlHref, page.url()).href);
-          assert.equal(dlRes.status(), 200);
-          assert.equal(dlRes.headers()['content-type'], 'application/pdf');
-          assert((await dlRes.body()).subarray(0, 5).toString('ascii') === '%PDF-');
+        if (width === 390) {
+          const legacy = fs.readFileSync(path.join(stage, '_redirects'), 'utf8');
+          assert(legacy.includes('/site/exam-papers/pdfs/tn-g10-2026-mar-maths.pdf ' + paperHref + ' 302'));
+          const oldAsset = await ctx.request.get(srv.origin + '/site/exam-papers/pdfs/tn-g10-2026-mar-maths.pdf');
+          assert.equal(oldAsset.status(), 404, 'Legacy path must not serve a local PDF');
+          const exercise = page.locator('[data-exam-id="tn-g10-2026-q01"] a').last();
+          await exercise.click();
+          await page.locator('body:not(.ver-starting)').waitFor();
+          assert.equal(new URL(page.url()).searchParams.get('question'), 'c10-1-1-6-q8');
+          await page.goBack();
+          await page.locator('#epPreparationLink').waitFor();
 
           // Grade 12 tab on public page must show reviewer-locked state, NOT Grade 12 papers
           await page.click('#epTabG12');
@@ -201,7 +251,7 @@ async function startServer(root, worker, envConfig) {
         assert.deepEqual(errors, [], `Console/page errors at ${width}px: ${errors.join('; ')}`);
         await ctx.close();
       }
-      console.log('PASS Exam Intelligence V1.0 browser suite: 320/390/430px mobile, EN/TA parity, on-demand PDF viewer & download, Grade 12 reviewer auth security');
+      console.log('PASS Exam Intelligence V1.1 browser suite: mobile bilingual index, filters, formulas, geometry, CSV, official links and Grade 12 reviewer auth security');
     } finally {
       await browser.close();
       await srv.close();
