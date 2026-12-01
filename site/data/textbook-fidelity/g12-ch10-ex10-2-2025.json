@@ -1,0 +1,70 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 10,
+  "exercise": "10.2",
+  "sourceReview": "Compared the paired printed pages. For Question 2, the English statement makes volume loss proportional to surface area and the Tamil statement refers to the rate of change of surface area.",
+  "questions": {
+    "1-i": {
+      "enPage": 151,
+      "taPage": 159,
+      "prompt": [
+        {
+          "en": "Express as a differential equation. Radium decays at a rate proportional to the amount «Q» present.",
+          "ta": "வகைக்கெழுச் சமன்பாடாக எழுதுக. ரேடியம் சிதைவுறும் வீதம் காணப்படும் அளவு «Q»-க்கு நேர்விகிதத்தில் இருக்கும்.",
+          "math": []
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 151,
+      "taPage": 159,
+      "prompt": [
+        {
+          "en": "Express as a differential equation. The population «P» of a city increases at a rate proportional to the product of the population and the difference between 5,00,000 and the population.",
+          "ta": "வகைக்கெழுச் சமன்பாடாக எழுதுக. ஒரு நகரத்தின் மக்கள் தொகை «P», மக்கள் தொகைக்கும் 5,00,000-க்கும் மக்கள் தொகைக்கும் உள்ள வேறுபாட்டிற்கும் உள்ள பெருக்கலுக்கு நேர்விகிதமாக அதிகரிக்கிறது.",
+          "math": []
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 151,
+      "taPage": 159,
+      "prompt": [
+        {
+          "en": "Express as a differential equation. For a substance, the rate of change of vapour pressure «P» with respect to temperature «T» is proportional to the vapour pressure and inversely proportional to the square of the temperature.",
+          "ta": "வகைக்கெழுச் சமன்பாடாக எழுதுக. ஒரு பொருளின் வெப்பநிலை «T»-ஐப் பொறுத்து ஆவி அழுத்தம் «P»-இன் மாறுபாட்டு வீதம் ஆவி அழுத்தத்திற்கு நேர்விகிதத்திலும் வெப்பநிலையின் வர்க்கத்திற்கு எதிர்விகிதத்திலும் உள்ளது.",
+          "math": []
+        }
+      ]
+    },
+    "1-iv": {
+      "enPage": 152,
+      "taPage": 159,
+      "prompt": [
+        {
+          "en": "Express as a differential equation. A savings balance pays 8% interest per year, compounded continuously. Income from another investment is credited continuously at ₹400 per year.",
+          "ta": "வகைக்கெழுச் சமன்பாடாக எழுதுக. ஒரு சேமிப்புத் தொகைக்கு ஆண்டுக்கு வழங்கப்படும் 8% வட்டி தொடர்ச்சியாக அசலுடன் சேர்கிறது. மற்றொரு முதலீட்டிலிருந்து ஆண்டுக்கு ₹400 இத்தொகையுடன் தொடர்ச்சியாகச் சேர்கிறது.",
+          "math": []
+        }
+      ]
+    },
+    "2": {
+      "enPage": 152,
+      "taPage": 159,
+      "prompt": [
+        {
+          "en": "Assume that a spherical raindrop evaporates at a rate proportional to its surface area. Form a differential equation involving the rate of change of its radius.",
+          "ta": "ஒரு கோள வடிவ மழைத்துளி அதன் வளைபரப்பின் மாறுவீதத்திற்கு நேர்விகிதத்தில் ஆவியாகிறது. மழைத்துளியின் ஆரத்தின் மாறுவீதத்தை உள்ளடக்கிய வகைக்கெழுச் சமன்பாட்டை உருவாக்குக.",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "English specifies surface area. Tamil specifies its rate of change. The shared printed key gives the constant negative radius rate obtained from the English wording."
+    }
+  }
+}

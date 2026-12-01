@@ -86,7 +86,9 @@
       "g12-ch9-ex9.7": 3,
       "g12-ch9-ex9.8": 10,
       "g12-ch9-ex9.9": 6,
-      "g12-ch9-ex9.10": 20
+      "g12-ch9-ex9.10": 20,
+      "g12-ch10-ex10.1": 10,
+      "g12-ch10-ex10.2": 5
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -1726,17 +1728,26 @@
       "title": "Ordinary Differential Equations",
       "numberedQuestions": 81,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 0,
-      "knownAuthoredTerminalItems": 0,
+      "newlyAuthoredNumbered": 3,
+      "knownAuthoredTerminalItems": 15,
       "exercises": {
         "10.1": {
           "volume": 2,
           "enPdfStart": 152,
           "taPdfStart": 160,
           "numberedQuestions": 1,
-          "terminalItems": null,
+          "terminalItems": 10,
           "questions": {
-            "g12-ch10-ex10.1-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch10-ex10.1-q1-i": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}},
+            "g12-ch10-ex10.1-q1-ii": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}},
+            "g12-ch10-ex10.1-q1-iii": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}},
+            "g12-ch10-ex10.1-q1-iv": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}},
+            "g12-ch10-ex10.1-q1-v": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}},
+            "g12-ch10-ex10.1-q1-vi": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}},
+            "g12-ch10-ex10.1-q1-vii": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}},
+            "g12-ch10-ex10.1-q1-viii": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}},
+            "g12-ch10-ex10.1-q1-ix": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}},
+            "g12-ch10-ex10.1-q1-x": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}}
           }
         },
         "10.2": {
@@ -1744,10 +1755,13 @@
           "enPdfStart": 155,
           "taPdfStart": 163,
           "numberedQuestions": 2,
-          "terminalItems": null,
+          "terminalItems": 5,
           "questions": {
-            "g12-ch10-ex10.2-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.2-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch10-ex10.2-q1-i": {"status": "new", "sourcePdf": {"en": 155, "ta": 163}},
+            "g12-ch10-ex10.2-q1-ii": {"status": "new", "sourcePdf": {"en": 155, "ta": 163}},
+            "g12-ch10-ex10.2-q1-iii": {"status": "new", "sourcePdf": {"en": 155, "ta": 163}},
+            "g12-ch10-ex10.2-q1-iv": {"status": "new", "sourcePdf": {"en": 156, "ta": 163}},
+            "g12-ch10-ex10.2-q2": {"status": "new", "sourcePdf": {"en": 156, "ta": 163}, "findings": ["English specifies surface area. Tamil specifies its rate of change. The shared printed key gives the constant negative radius rate obtained from the English wording."]}
           }
         },
         "10.3": {
@@ -2155,11 +2169,11 @@
     "expectedProtectedReleaseRecords": 753
   },
   "resume": {
-    "exercise": "10.1",
-    "questionId": "g12-ch10-ex10.1-q1-i",
+    "exercise": "10.3",
+    "questionId": "g12-ch10-ex10.3-q1-i",
     "volume": 2,
-    "enPdfStart": 152,
-    "taPdfStart": 160,
-    "instruction": "Use the paired Volume II page images. Use both Volume II images to check the requested order, degree and admissible algebraic manipulations."
+    "enPdfStart": 158,
+    "taPdfStart": 166,
+    "instruction": "Use the paired Volume II page images to check the geometric families, eliminate their constants, and carry through any branch or orientation restrictions."
   }
 }
