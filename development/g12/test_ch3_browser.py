@@ -1,4 +1,4 @@
-"""Exercises 3.1–3.4 source-to-reader, mobile navigation and offline checks."""
+"""Exercises 3.1–3.5 source-to-reader, mobile navigation and offline checks."""
 import functools
 from http.server import ThreadingHTTPServer
 import os
@@ -13,6 +13,7 @@ from edition2025.ch3_ex3_1 import SOURCE as EX31
 from edition2025.ch3_ex3_2 import SOURCE as EX32
 from edition2025.ch3_ex3_3 import SOURCE as EX33
 from edition2025.ch3_ex3_4 import SOURCE as EX34
+from edition2025.ch3_ex3_5 import SOURCE as EX35
 from test_browser import Silent
 
 
@@ -67,7 +68,7 @@ def run(build):
                     expect(page.locator('.question-figure figcaption')).to_contain_text(
                         'intersections' if lang == 'en' else 'வெட்டுப்புள்ளிகள்',
                     )
-                for source in (EX33, EX34):
+                for source in (EX33, EX34, EX35):
                     page.locator('.breadcrumb a[href="#chapter-3"]').tap()
                     page.locator(f'a[href="#ex-{source["exercise"]}"]').tap()
                     expect(page.locator('.exercise-grid a')).to_have_count(len(source['questions']))
@@ -91,7 +92,7 @@ def run(build):
         server.server_close()
     assert not errors, errors
     assert not overflows, overflows
-    print('PASS all 30 Chapter 3 routes in EN/TA at 320/390/412px, exact source rendering, diagram, navigation and offline reload.')
+    print('PASS all 40 Chapter 3 routes in EN/TA at 320/390/412px, exact source rendering, diagram, navigation and offline reload.')
 
 
 def check_source(page, source, lang, width, overflows):
