@@ -2287,9 +2287,13 @@
     }
   ],
   "candidateRelease": {
-    "chapter": "g12-ch11",
-    "pullRequest": 525,
-    "expectedProtectedReleaseRecords": 1021
+    "chapter": "g12-ch12",
+    "dependsOnPullRequest": 525,
+    "expectedProtectedReleaseRecords": 1096,
+    "bilingualNumberedQuestions": 784,
+    "textbookExercises": 92,
+    "multipleChoiceQuestions": 250,
+    "chapter12MobileRoutesVerified": 75
   },
   "resume": {
     "status": "all_paired_textbook_exercises_authored",
