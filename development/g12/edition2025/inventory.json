@@ -369,7 +369,8 @@
       "main": 7,
       "mcq": 0,
       "enPdf": 263,
-      "taPdf": 286
+      "taPdf": 286,
+      "terminal": 7
     },
     {
       "exercise": "6.6",
@@ -377,7 +378,8 @@
       "main": 6,
       "mcq": 0,
       "enPdf": 267,
-      "taPdf": 292
+      "taPdf": 292,
+      "terminal": 6
     },
     {
       "exercise": "6.7",

@@ -52,7 +52,9 @@
       "g12-ch6-ex6.1": 14,
       "g12-ch6-ex6.2": 10,
       "g12-ch6-ex6.3": 10,
-      "g12-ch6-ex6.4": 11
+      "g12-ch6-ex6.4": 11,
+      "g12-ch6-ex6.5": 7,
+      "g12-ch6-ex6.6": 6
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -918,8 +920,8 @@
       "title": "Applications of Vector Algebra",
       "numberedQuestions": 98,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 41,
-      "knownAuthoredTerminalItems": 45,
+      "newlyAuthoredNumbered": 54,
+      "knownAuthoredTerminalItems": 58,
       "exercises": {
         "6.1": {
           "volume": 1,
@@ -1007,15 +1009,15 @@
           "enPdfStart": 263,
           "taPdfStart": 286,
           "numberedQuestions": 7,
-          "terminalItems": null,
+          "terminalItems": 7,
           "questions": {
-            "g12-ch6-ex6.5-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.5-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.5-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.5-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.5-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.5-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.5-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch6-ex6.5-q1": {"status": "new", "sourcePdf": {"en": 263, "ta": 286}, "findings": ["The solution line has direction orthogonal to those of both printed lines. The stated point does not lie on their common perpendicular, so it cannot meet either printed line at a right angle."]},
+            "g12-ch6-ex6.5-q2": {"status": "new", "sourcePdf": {"en": 263, "ta": 286}},
+            "g12-ch6-ex6.5-q3": {"status": "new", "sourcePdf": {"en": 263, "ta": 287}},
+            "g12-ch6-ex6.5-q4": {"status": "new", "sourcePdf": {"en": 263, "ta": 287}},
+            "g12-ch6-ex6.5-q5": {"status": "new", "sourcePdf": {"en": 263, "ta": 287}},
+            "g12-ch6-ex6.5-q6": {"status": "new", "sourcePdf": {"en": 263, "ta": 287}},
+            "g12-ch6-ex6.5-q7": {"status": "new", "sourcePdf": {"en": 263, "ta": 287}}
           }
         },
         "6.6": {
@@ -1023,14 +1025,14 @@
           "enPdfStart": 267,
           "taPdfStart": 292,
           "numberedQuestions": 6,
-          "terminalItems": null,
+          "terminalItems": 6,
           "questions": {
-            "g12-ch6-ex6.6-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.6-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.6-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.6-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.6-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.6-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch6-ex6.6-q1": {"status": "new", "sourcePdf": {"en": 267, "ta": 292}, "findings": ["Positive distance with an unoriented normal gives two planes. The printed key selects the plane for which the given normal points from the origin towards the plane."]},
+            "g12-ch6-ex6.6-q2": {"status": "new", "sourcePdf": {"en": 267, "ta": 292}},
+            "g12-ch6-ex6.6-q3": {"status": "new", "sourcePdf": {"en": 267, "ta": 292}},
+            "g12-ch6-ex6.6-q4": {"status": "new", "sourcePdf": {"en": 267, "ta": 292}, "findings": ["English specifies acute equal angles; Tamil specifies equal angles. Both define the same plane because changing all normal component signs leaves it unchanged."]},
+            "g12-ch6-ex6.6-q5": {"status": "new", "sourcePdf": {"en": 267, "ta": 292}},
+            "g12-ch6-ex6.6-q6": {"status": "new", "sourcePdf": {"en": 267, "ta": 292}}
           }
         },
         "6.7": {
@@ -1991,11 +1993,11 @@
     }
   ],
   "resume": {
-    "exercise": "6.5",
-    "questionId": "g12-ch6-ex6.5-q1",
+    "exercise": "6.7",
+    "questionId": "g12-ch6-ex6.7-q1",
     "volume": 1,
-    "enPdfStart": 263,
-    "taPdfStart": 286,
-    "instruction": "Verify intersections, exact shortest distances and the distinction between orthogonal directions and lines that actually meet."
+    "enPdfStart": 271,
+    "taPdfStart": 296,
+    "instruction": "Compare both printed editions and applicable answer keys. Verify line and plane equations, distances, angle conventions and exceptional branches exactly."
   }
 }

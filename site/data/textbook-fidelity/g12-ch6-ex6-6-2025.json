@@ -1,0 +1,87 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 6,
+  "exercise": "6.6",
+  "sourceReview": "Compared paired textbook equations, numerical values and printed assumptions.",
+  "questions": {
+    "1": {
+      "enPage": 259,
+      "taPage": 284,
+      "prompt": [
+        {
+          "en": "Find the vector equation of a plane at a distance of 7 units from the origin with 3, −4, 5 as direction ratios of a normal.",
+          "ta": "ஆதிப்புள்ளியிலிருந்து 7 அலகுகள் தொலைவில் உள்ளதும், செங்குத்தின் திசை விகிதங்கள் 3, −4, 5 கொண்டதுமான தளத்தின் வெக்டர் சமன்பாடு காண்க.",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "Positive distance with an unoriented normal gives two planes. The printed key selects the plane for which the given normal points from the origin towards the plane."
+    },
+    "2": {
+      "enPage": 259,
+      "taPage": 284,
+      "prompt": [
+        {
+          "en": "Find the direction cosines of the normal to the plane «12x+3y-4z=65». Also find the non-parametric vector equation of the plane and the length of the perpendicular from the origin.",
+          "ta": "«12x+3y-4z=65» என்ற தளத்தின் செங்குத்தின் திசைக்கொசைன்களைக் காண்க. மேலும் தளத்தின் துணையலகு அல்லாத வெக்டர் சமன்பாடு மற்றும் ஆதியிலிருந்து தளத்திற்கு வரையும் செங்குத்தின் நீளம் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "3": {
+      "enPage": 259,
+      "taPage": 284,
+      "prompt": [
+        {
+          "en": "Find the vector and Cartesian equations of the plane through the point with the first position vector and normal to the second vector.",
+          "ta": "முதல் நிலைவெக்டருக்குரிய புள்ளி வழியாகச் செல்வதும் இரண்டாம் வெக்டருக்குச் செங்குத்தானதுமான தளத்தின் வெக்டர் மற்றும் கார்டீசியன் சமன்பாடுகளைக் காண்க.",
+          "math": [
+            "2\\hat i+6\\hat j+3\\hat k",
+            "\\hat i+3\\hat j+5\\hat k"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "enPage": 259,
+      "taPage": 284,
+      "prompt": [
+        {
+          "en": "A plane passes through «(-1,1,2)» and its normal of magnitude «3\\sqrt3» makes equal acute angles with the coordinate axes. Find the equation of the plane.",
+          "ta": "«(-1,1,2)» என்ற புள்ளி வழியாகச் செல்வதும் ஆய அச்சுகளுடன் சமகோணத்தை ஏற்படுத்தும் «3\\sqrt3» எண்ணளவு கொண்ட செங்கோட்டைக் கொண்டதுமான தளத்தின் வெக்டர் மற்றும் கார்டீசியன் சமன்பாடுகளைக் காண்க.",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "English specifies acute equal angles; Tamil specifies equal angles. Both define the same plane because changing all normal component signs leaves it unchanged."
+    },
+    "5": {
+      "enPage": 259,
+      "taPage": 284,
+      "prompt": [
+        {
+          "en": "Find the intercepts on the coordinate axes cut off by the displayed plane.",
+          "ta": "கொடுத்த தளம் ஆய அச்சுகளுடன் ஏற்படுத்தும் வெட்டுத்துண்டுகளைக் காண்க.",
+          "math": [
+            "\\mathbf r\\cdot(6\\hat i+4\\hat j-3\\hat k)=12"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "enPage": 259,
+      "taPage": 284,
+      "prompt": [
+        {
+          "en": "A plane meets the coordinate axes at «A,B,C». If the centroid of «\\triangle ABC» is «(u,v,w)», find the plane equation.",
+          "ta": "ஒரு தளம் ஆய அச்சுக்களை முறையே «A,B,C» என்ற புள்ளிகளில் வெட்டுகிறது. «\\triangle ABC»-ன் மையக்கோட்டுச் சந்தி «(u,v,w)» எனில், தளத்தின் சமன்பாட்டைக் காண்க.",
+          "math": []
+        }
+      ]
+    }
+  }
+}
