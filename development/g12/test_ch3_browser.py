@@ -1,4 +1,4 @@
-"""Exercise 3.1 source-to-reader, mobile navigation and offline checks."""
+"""Exercises 3.1 and 3.2 source-to-reader, mobile navigation and offline checks."""
 import functools
 from http.server import ThreadingHTTPServer
 import os
@@ -9,7 +9,8 @@ import threading
 
 from playwright.sync_api import expect, sync_playwright
 
-from edition2025.ch3_ex3_1 import SOURCE
+from edition2025.ch3_ex3_1 import SOURCE as EX31
+from edition2025.ch3_ex3_2 import SOURCE as EX32
 from test_browser import Silent
 
 
@@ -39,24 +40,7 @@ def run(build):
                         page.locator('#language').tap()
                         expect(page.locator('#deep')).to_have_attribute('open', '')
                     expect(page.locator('html')).to_have_attribute('lang', lang)
-                    for key, evidence in SOURCE['questions'].items():
-                        qid = f'g12-ch3-ex3.1-q{key}'
-                        page.evaluate('(id) => location.hash = id', qid)
-                        expect(page.locator('main')).to_have_attribute('data-route', qid)
-                        if page.locator('#deep').get_attribute('open') is None:
-                            page.locator('#deep summary').tap()
-                        expect(page.locator('.quick')).to_be_visible()
-                        expect(page.locator('.answer .katex')).not_to_have_count(0)
-                        expect(page.locator('.katex-error')).to_have_count(0)
-                        for step, block in zip(page.locator('.prompt .step').all(), evidence['prompt'], strict=True):
-                            parts = re.split(r'«([^»]+)»', block[lang])
-                            assert step.locator(':scope > p').all_text_contents() == [p for p in parts[::2] if p.strip()]
-                            assert step.locator('annotation[encoding="application/x-tex"]').all_text_contents() == parts[1::2] + block['math']
-                        expect(page.locator('main .meta')).to_contain_text(f"PDF {evidence[lang + 'Page'] + 8}")
-                        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (width, lang, qid)
-                        for formula in page.locator('main .formula:visible').all():
-                            if not formula.evaluate('e => e.scrollWidth <= e.clientWidth + 1'):
-                                overflows.append((width, lang, qid, formula.locator('annotation').text_content()))
+                    check_source(page, EX31, lang, width, overflows)
                     page.locator('.nav-top a').first.tap()
                     expect(page.locator('main')).to_have_attribute('data-route', 'g12-ch3-ex3.1-q9')
                     page.locator('.nav-top a.next').tap()
@@ -66,11 +50,27 @@ def run(build):
                     page.locator('.exercise-grid a').first.tap()
                     if page.locator('#deep').get_attribute('open') is None:
                         page.locator('#deep summary').tap()
+                page.locator('.breadcrumb a[href="#chapter-3"]').tap()
+                page.locator('a[href="#ex-3.2"]').tap()
+                expect(page.locator('.exercise-grid a')).to_have_count(5)
+                for lang in ('ta', 'en'):
+                    if lang == 'en':
+                        page.locator('#language').tap()
+                    check_source(page, EX32, lang, width, overflows)
+                    chart = page.locator('.question-figure img')
+                    expect(chart).to_be_visible()
+                    page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
+                    assert '(2, −2)' in chart.get_attribute('alt')
+                    assert chart.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
+                    expect(page.locator('.question-figure figcaption')).to_contain_text(
+                        'intersections' if lang == 'en' else 'வெட்டுப்புள்ளிகள்',
+                    )
                 page.evaluate('navigator.serviceWorker.ready')
                 page.wait_for_function('!!navigator.serviceWorker.controller')
                 context.set_offline(True)
                 page.reload()
-                expect(page.locator('main')).to_have_attribute('data-route', 'g12-ch3-ex3.1-q1')
+                expect(page.locator('main')).to_have_attribute('data-route', 'g12-ch3-ex3.2-q5')
+                page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
                 expect(page.locator('.answer')).to_be_visible()
                 context.close()
             browser.close()
@@ -79,7 +79,29 @@ def run(build):
         server.server_close()
     assert not errors, errors
     assert not overflows, overflows
-    print('PASS all 14 Exercise 3.1 routes in EN/TA at 320/390/412px, exact source rendering, navigation and offline reload.')
+    print('PASS all 19 Chapter 3 routes in EN/TA at 320/390/412px, exact source rendering, diagram, navigation and offline reload.')
+
+
+def check_source(page, source, lang, width, overflows):
+    for key, evidence in source['questions'].items():
+        qid = f"g12-ch3-ex{source['exercise']}-q{key}"
+        page.evaluate('(id) => location.hash = id', qid)
+        expect(page.locator('main')).to_have_attribute('data-route', qid)
+        if page.locator('#deep').get_attribute('open') is None:
+            page.locator('#deep summary').tap()
+        expect(page.locator('.quick')).to_be_visible()
+        expect(page.locator('.answer')).to_be_visible()
+        expect(page.locator('.quick .katex')).not_to_have_count(0)
+        expect(page.locator('.katex-error')).to_have_count(0)
+        for step, block in zip(page.locator('.prompt .step').all(), evidence['prompt'], strict=True):
+            parts = re.split(r'«([^»]+)»', block[lang])
+            assert step.locator(':scope > p').all_text_contents() == [p for p in parts[::2] if p.strip()]
+            assert step.locator('annotation[encoding="application/x-tex"]').all_text_contents() == parts[1::2] + block['math']
+        expect(page.locator('main .meta')).to_contain_text(f"PDF {evidence[lang + 'Page'] + 8}")
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (width, lang, qid)
+        for formula in page.locator('main .formula:visible').all():
+            if not formula.evaluate('e => e.scrollWidth <= e.clientWidth + 1'):
+                overflows.append((width, lang, qid, formula.locator('annotation').text_content()))
 
 
 if __name__ == '__main__':

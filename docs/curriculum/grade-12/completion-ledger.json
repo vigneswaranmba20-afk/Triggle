@@ -30,7 +30,8 @@
     "grade12Answers": {
       "g12-ch1": 91,
       "g12-ch2": 112,
-      "g12-ch3-ex3.1": 14
+      "g12-ch3-ex3.1": 14,
+      "g12-ch3-ex3.2": 5
     },
     "chapter2InlineReviewCount": 81
   },
@@ -432,7 +433,7 @@
           "questions": {
             "g12-ch2-ex2.9-q1": {"status": "baseline", "sourcePdf": {"en": 101, "ta": 107}},
             "g12-ch2-ex2.9-q2": {"status": "baseline", "sourcePdf": {"en": 101, "ta": 107}, "findings": ["review_inline_math_differences"]},
-            "g12-ch2-ex2.9-q3": {"status": "baseline", "sourcePdf": {"en": 101, "ta": 107}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.9-q3": {"status": "baseline", "sourcePdf": {"en": 101, "ta": 107}, "findings": ["review_inline_math_differences", "tamil_print_omits_vertex_z"], "deployment": "correction_not_deployed", "tamilValidation": "source_discrepancy_confirmed"},
             "g12-ch2-ex2.9-q4": {"status": "baseline", "sourcePdf": {"en": 101, "ta": 107}, "findings": ["review_inline_math_differences"]},
             "g12-ch2-ex2.9-q5": {"status": "baseline", "sourcePdf": {"en": 101, "ta": 107}},
             "g12-ch2-ex2.9-q6": {"status": "baseline", "sourcePdf": {"en": 101, "ta": 107}, "findings": ["review_inline_math_differences"]},
@@ -463,8 +464,8 @@
       "title": "Theory of Equations",
       "numberedQuestions": 46,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 10,
-      "knownAuthoredTerminalItems": 14,
+      "newlyAuthoredNumbered": 15,
+      "knownAuthoredTerminalItems": 19,
       "exercises": {
         "3.1": {
           "volume": 1,
@@ -494,13 +495,13 @@
           "enPdfStart": 120,
           "taPdfStart": 130,
           "numberedQuestions": 5,
-          "terminalItems": null,
+          "terminalItems": 5,
           "questions": {
-            "g12-ch3-ex3.2-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.2-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.2-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.2-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.2-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch3-ex3.2-q1": {"status": "new", "sourcePdf": {"en": 120, "ta": 130}},
+            "g12-ch3-ex3.2-q2": {"status": "new", "sourcePdf": {"en": 120, "ta": 130}},
+            "g12-ch3-ex3.2-q3": {"status": "new", "sourcePdf": {"en": 120, "ta": 130}},
+            "g12-ch3-ex3.2-q4": {"status": "new", "sourcePdf": {"en": 120, "ta": 130}},
+            "g12-ch3-ex3.2-q5": {"status": "new", "sourcePdf": {"en": 120, "ta": 130}, "diagram": "verified_exact_plot_and_bilingual_mobile"}
           }
         },
         "3.3": {
@@ -1877,11 +1878,11 @@
     }
   },
   "resume": {
-    "exercise": "3.2",
-    "questionId": "g12-ch3-ex3.2-q1",
+    "exercise": "3.3",
+    "questionId": "g12-ch3-ex3.3-q1",
     "volume": 1,
-    "enPdfStart": 120,
-    "taPdfStart": 130,
-    "instruction": "Compare both Exercise 3.2 question pages and enumerate labelled subparts before authoring. Continue in the isolated reviewer reader. Resolve the Chapter 2 parity findings before certifying bilingual completion."
+    "enPdfStart": 125,
+    "taPdfStart": 135,
+    "instruction": "Compare both Exercise 3.3 question pages and enumerate labelled subparts before authoring. Continue in the isolated reviewer reader. Resolve Chapter 2 review signals before certifying bilingual completion."
   }
 }

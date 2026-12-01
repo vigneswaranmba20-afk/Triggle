@@ -261,6 +261,13 @@ def verify_ex2_9():
         r = item(9, str(n))
         assert r['correct'] == [ans], (n, r['correct'], ans)
     # Independent SymPy verification of key MCQs
+    q3 = item(9, "3")
+    assert '«z, iz,»' in q3['prompt'][0]['en']
+    assert '«z, iz,»' not in q3['prompt'][0]['ta'] and 'விடுபட்டுள்ளது' in q3['quick'][0]['ta']
+    x, y = sp.symbols('x y', real=True)
+    determinant = Matrix([[x, y], [-y, x]]).det()
+    assert determinant == x**2+y**2
+    assert q3['answer']['math'] == [r'\frac{1}{2}|z|^2']
     om = Rational(-1, 2) + I * sqrt(3) / 2
     assert simplify(Abs((sqrt(3) + I)**3 * (3 * I + 4)**2 / (8 + 6 * I)**2) - 2) == 0  # Q5
     assert simplify(Abs(Rational(3, 2) - 2 * I) - (Rational(3, 2) - 2 * I) - (1 + 2 * I)) == 0  # Q10

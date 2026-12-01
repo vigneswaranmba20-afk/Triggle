@@ -1,5 +1,7 @@
 """Shared preview representation; each medium uses the same authored formulas."""
 from fractions import Fraction
+import json
+from pathlib import Path
 import re
 
 
@@ -37,3 +39,17 @@ def ch2_item(ex, key, en_page, ta_page, prompt, quick, deep, answer, **extra):
                 pages=pair(en_page,ta_page), prompt=prompt, quick=quick, deep=deep,
                 answer=answer, **extra)
 
+
+def textbook_source(filename):
+    path = Path(__file__).parents[2] / 'site/data/textbook-fidelity' / filename
+    return json.loads(path.read_text(encoding='utf-8'))
+
+
+def textbook_item(source, key, quick, deep, answer, **extra):
+    chapter, exercise = source['chapter'], source['exercise']
+    row = source['questions'][key]
+    return dict(
+        id=f'g12-ch{chapter}-ex{exercise}-q{key}', chapter=chapter, exercise=exercise, key=key,
+        pages=pair(row['enPage'], row['taPage']), prompt=row['prompt'],
+        quick=quick, deep=deep, answer=answer, **extra,
+    )

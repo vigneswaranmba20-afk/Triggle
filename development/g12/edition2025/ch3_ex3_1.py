@@ -1,24 +1,13 @@
 """Theory of Equations, Exercise 3.1, from the paired 2025 source record."""
-import json
-from pathlib import Path
+from functools import partial
 
-from content import block as b, pair
+from content import block as b, textbook_item, textbook_source
 
-SOURCE = json.loads((Path(__file__).parents[3] /
-    'site/data/textbook-fidelity/g12-ch3-ex3-1-2025.json').read_text(encoding='utf-8'))
-
-
-def question(key, quick, deep, answer):
-    source = SOURCE['questions'][key]
-    return dict(
-        id=f'g12-ch3-ex3.1-q{key}', chapter=3, exercise='3.1', key=key,
-        pages=pair(source['enPage'], source['taPage']),
-        prompt=source['prompt'], quick=quick, deep=deep, answer=answer,
-    )
+SOURCE = textbook_source('g12-ch3-ex3-1-2025.json')
 
 
 def records():
-    q = question
+    q = partial(textbook_item, SOURCE)
     return [
         q('1', [
             b('Let the original side length be «x>0». Subtract the cube volume from the cuboid volume.',
