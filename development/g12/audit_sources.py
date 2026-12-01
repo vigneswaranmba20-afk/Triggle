@@ -12,6 +12,7 @@ from edition2025.ch3_ex3_7 import SOURCE as EX37
 from edition2025.ch4_ex4_6 import SOURCE as EX46
 from edition2025.ch5_ex5_6 import SOURCE as EX56
 from edition2025.ch6_ex6_10 import SOURCE as EX610
+from edition2025.ch7_ex7_5 import SOURCE as EX75
 
 
 def verify(source):
@@ -80,8 +81,9 @@ def verify(source):
                 if q['chapter'] == 2:
                     inline_drift.add(q['id'])
                 else:
-                    assert q['exercise'] == '3.7', q['id']
-                    evidence = EX37['questions'][q['key']]
+                    source_differences = {'3.7': EX37, '7.5': EX75}
+                    assert q['exercise'] in source_differences, q['id']
+                    evidence = source_differences[q['exercise']]['questions'][q['key']]
                     assert evidence.get('sourceDiscrepancy') and b in evidence['prompt'], q['id']
             blocks += 1
     print(f'REVIEW {len(inline_drift)} Chapter 2 items with different inline expressions.')

@@ -62,7 +62,9 @@
       "g12-ch7-ex7.1": 16,
       "g12-ch7-ex7.2": 14,
       "g12-ch7-ex7.3": 17,
-      "g12-ch7-ex7.4": 9
+      "g12-ch7-ex7.4": 9,
+      "g12-ch7-ex7.5": 12,
+      "g12-ch7-ex7.6": 9
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -1129,8 +1131,8 @@
       "title": "Applications of Differential Calculus",
       "numberedQuestions": 85,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 34,
-      "knownAuthoredTerminalItems": 56,
+      "newlyAuthoredNumbered": 48,
+      "knownAuthoredTerminalItems": 77,
       "exercises": {
         "7.1": {
           "volume": 2,
@@ -1229,20 +1231,20 @@
           "enPdfStart": 35,
           "taPdfStart": 36,
           "numberedQuestions": 12,
-          "terminalItems": null,
+          "terminalItems": 12,
           "questions": {
-            "g12-ch7-ex7.5-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.5-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.5-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.5-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.5-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.5-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.5-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.5-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.5-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.5-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.5-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.5-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch7-ex7.5-q1": {"status": "new", "sourcePdf": {"en": 35, "ta": 36}},
+            "g12-ch7-ex7.5-q2": {"status": "new", "sourcePdf": {"en": 35, "ta": 36}},
+            "g12-ch7-ex7.5-q3": {"status": "new", "sourcePdf": {"en": 35, "ta": 36}},
+            "g12-ch7-ex7.5-q4": {"status": "new", "sourcePdf": {"en": 35, "ta": 36}, "findings": ["English marks the left-hand approach and Tamil prints the two-sided approach. The simplified expression has the same limit from both sides."]},
+            "g12-ch7-ex7.5-q5": {"status": "new", "sourcePdf": {"en": 35, "ta": 36}},
+            "g12-ch7-ex7.5-q6": {"status": "new", "sourcePdf": {"en": 35, "ta": 36}},
+            "g12-ch7-ex7.5-q7": {"status": "new", "sourcePdf": {"en": 35, "ta": 36}},
+            "g12-ch7-ex7.5-q8": {"status": "new", "sourcePdf": {"en": 35, "ta": 36}},
+            "g12-ch7-ex7.5-q9": {"status": "new", "sourcePdf": {"en": 35, "ta": 36}},
+            "g12-ch7-ex7.5-q10": {"status": "new", "sourcePdf": {"en": 36, "ta": 36}},
+            "g12-ch7-ex7.5-q11": {"status": "new", "sourcePdf": {"en": 36, "ta": 36}},
+            "g12-ch7-ex7.5-q12": {"status": "new", "sourcePdf": {"en": 36, "ta": 37}}
           }
         },
         "7.6": {
@@ -1250,10 +1252,17 @@
           "enPdfStart": 44,
           "taPdfStart": 45,
           "numberedQuestions": 2,
-          "terminalItems": null,
+          "terminalItems": 9,
           "questions": {
-            "g12-ch7-ex7.6-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.6-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch7-ex7.6-q1-i": {"status": "new", "sourcePdf": {"en": 44, "ta": 45}},
+            "g12-ch7-ex7.6-q1-ii": {"status": "new", "sourcePdf": {"en": 44, "ta": 45}},
+            "g12-ch7-ex7.6-q1-iii": {"status": "new", "sourcePdf": {"en": 44, "ta": 45}},
+            "g12-ch7-ex7.6-q1-iv": {"status": "new", "sourcePdf": {"en": 44, "ta": 45}},
+            "g12-ch7-ex7.6-q2-i": {"status": "new", "sourcePdf": {"en": 44, "ta": 45}},
+            "g12-ch7-ex7.6-q2-ii": {"status": "new", "sourcePdf": {"en": 44, "ta": 45}},
+            "g12-ch7-ex7.6-q2-iii": {"status": "new", "sourcePdf": {"en": 44, "ta": 45}},
+            "g12-ch7-ex7.6-q2-iv": {"status": "new", "sourcePdf": {"en": 44, "ta": 45}},
+            "g12-ch7-ex7.6-q2-v": {"status": "new", "sourcePdf": {"en": 44, "ta": 45}}
           }
         },
         "7.7": {
@@ -2033,20 +2042,20 @@
       "exercises": ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6"]
     },
     {
-      "commit": "f2c4697ba4d3b49cd5ec124aee6d0dd316e3c465",
+      "commit": "278615ca36bc00cb1fa0bdab66259430311c1e4f",
       "pullRequest": 519,
-      "integration": "pull_request_pending_required_quality_gate",
+      "integration": "merged_main",
       "qualityRun": 46596941678,
-      "deployment": "not_deployed",
+      "deployment": "main_quality_run_pending",
       "exercises": ["6.1", "6.2", "6.3", "6.4", "6.5", "6.6", "6.7", "6.8", "6.9", "6.10"]
     }
   ],
   "resume": {
-    "exercise": "7.5",
-    "questionId": "g12-ch7-ex7.5-q1",
+    "exercise": "7.7",
+    "questionId": "g12-ch7-ex7.7-q1",
     "volume": 2,
-    "enPdfStart": 35,
-    "taPdfStart": 36,
+    "enPdfStart": 48,
+    "taPdfStart": 50,
     "instruction": "Use both Volume II page images. Verify derivatives, domains and the theorem or geometry assumptions exactly."
   }
 }

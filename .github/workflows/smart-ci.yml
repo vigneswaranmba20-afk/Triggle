@@ -315,6 +315,8 @@ jobs:
           python development/g12/test_ch7_ex7_2.py
           python development/g12/test_ch7_ex7_3.py
           python development/g12/test_ch7_ex7_4.py
+          python development/g12/test_ch7_ex7_5.py
+          python development/g12/test_ch7_ex7_6.py
           python development/g12/audit_sources.py
           mkdir -p /tmp/samacheer-release/site /tmp/samacheer-release/dashboard /tmp/g12-screenshots
           cp -a site/. /tmp/samacheer-release/site/

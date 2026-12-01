@@ -12,6 +12,8 @@ from edition2025.ch7_ex7_1 import SOURCE as EX71
 from edition2025.ch7_ex7_2 import SOURCE as EX72
 from edition2025.ch7_ex7_3 import SOURCE as EX73
 from edition2025.ch7_ex7_4 import SOURCE as EX74
+from edition2025.ch7_ex7_5 import SOURCE as EX75
+from edition2025.ch7_ex7_6 import SOURCE as EX76
 from test_ch3_browser import Silent, check_source
 
 
@@ -46,7 +48,7 @@ def run(build):
                     page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
                     assert diagram.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
                     assert ('கி.மீ.' in diagram.get_attribute('alt'))==(lang=='ta')
-                for source,count in ((EX72,14),(EX73,17),(EX74,9)):
+                for source,count in ((EX72,14),(EX73,17),(EX74,9),(EX75,12),(EX76,9)):
                     page.locator('.breadcrumb a[href="#chapter-7"]').tap()
                     page.locator(f'a[href="#ex-{source["exercise"]}"]').tap()
                     expect(page.locator('.exercise-grid a')).to_have_count(count)
@@ -61,7 +63,7 @@ def run(build):
         server.server_close()
     assert not overflows,overflows
     assert not errors,errors
-    print('PASS all 56 Exercises 7.1–7.4 routes and the beacon diagram in EN/TA at 320/390/412px.')
+    print('PASS all 77 Exercises 7.1–7.6 routes and the beacon diagram in EN/TA at 320/390/412px.')
 
 
 if __name__=='__main__':
