@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 215" role="img" aria-labelledby="title">
+  <title id="title">Axial section of a cone and an upright inscribed cylinder</title>
+  <rect width="360" height="215" rx="10" fill="#fff"/>
+  <path d="M60 172L180 22l120 150Z" fill="none" stroke="#156da2" stroke-width="2.5"/>
+  <path d="M180 22v150" stroke="#9baec4" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M100 172v-50h160v50Z" fill="#156da21a" stroke="#1f586e" stroke-width="2"/>
+  <path d="M50 122h10m-5 0v50m-5 0h10M311 22h10m-5 0v150m-5 0h10M180 183v13m120-13v13M180 190h120" fill="none" stroke="#617387" stroke-width="1.4"/>
+  <g fill="#1f3551" font-family="system-ui,sans-serif" font-size="15" text-anchor="middle">
+    <text x="42" y="151">h</text><text x="330" y="99">b</text><text x="240" y="210">a</text><text x="218" y="114">r</text>
+  </g>
+</svg>
