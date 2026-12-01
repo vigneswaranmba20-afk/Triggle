@@ -120,7 +120,7 @@ def check_source(page, source, lang, width, overflows):
             choices = page.locator('.options button')
             if source['exercise'] == '3.7' and (key == '8' or (key == '9' and lang == 'ta')):
                 expect(page.locator('.options button:disabled')).to_have_count(4)
-            if source['exercise'] == '5.6' and key == '6':
+            if (source['exercise'] == '5.6' and key == '6') or (source['exercise'] == '6.10' and key in {'3','4'}):
                 expect(page.locator('.options button:disabled')).to_have_count(4)
             if source['exercise'] == '5.6' and key == '14':
                 choices.nth(2).tap()
