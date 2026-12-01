@@ -1,0 +1,94 @@
+{
+  "schema_version": "0.2.0",
+  "project": "Exam Intelligence V0.2",
+  "organization": "VER labs",
+  "product": "Samacheer Maths",
+  "generated_at": "2026-12-01T01:45:00Z",
+  "v01_audit_validation": {
+    "v01_inventory_records_checked": 15,
+    "v01_official_dge_papers_confirmed": 6,
+    "v01_pilot_note": "V0.1 pilot mapped 19 selected questions from 2026 (14 exact, 3 similar, 2 concept-level). V0.2 expands to all 138 sub-items across 2024-2026 and introduces Category E (Textbook worked-example origin), reclassifying worked-example questions (e.g. 2026 Q37, Q41, Q43(b)) cleanly from similar/concept to Textbook worked-example origin.",
+    "v01_copyright_review": "V0.1 stored short pilot question prompts for 19 items; V0.2 transitions to concise analytical descriptors and normalized signatures only, avoiding unnecessary verbatim reproduction of DGE booklets."
+  },
+  "extraction_reliability_audit": {
+    "total_sub_items_audited": 138,
+    "sub_items_with_legacy_tamil_bamini_font_corruption": 138,
+    "sub_items_with_math_symbol_or_layout_discrepancies": 47,
+    "flag_breakdown": {
+      "abs_bars_garbled_as_question_mark": 1,
+      "degree_garbled_as_8": 4,
+      "degree_garbled_as_E": 1,
+      "degree_symbol_missing": 1,
+      "diagram_dependent": 1,
+      "element_of_garbled_as_e": 2,
+      "fraction_layout_split": 16,
+      "intersection_garbled_as_1": 1,
+      "matrix_layout_split": 5,
+      "overline_complement_layout_split": 1,
+      "parallel_symbol_garbled_as_qq": 2,
+      "radical_dropped_in_pdftotext": 7,
+      "rupee_symbol_garbled_as_backtick": 1,
+      "superscript_flattened": 9,
+      "superscript_subscript_layout_split": 1,
+      "table_layout": 1,
+      "tamil_legacy_font": 138,
+      "visually_verified_p18": 5,
+      "visually_verified_p23": 6,
+      "visually_verified_p83": 7,
+      "visually_verified_p84": 10,
+      "visually_verified_p88": 4,
+      "visually_verified_p89": 5
+    },
+    "visually_rendered_and_verified_pages": [
+      {
+        "year": 2024,
+        "paper_code": "7722",
+        "pdf_page": 18,
+        "verified": "Q1-Q5 Tamil & English text, fraction (31/2)m, superscripts"
+      },
+      {
+        "year": 2024,
+        "paper_code": "7722",
+        "pdf_page": 23,
+        "verified": "Q28 compulsory ('Find the HCF of 23 and 12'), Q29 union operator"
+      },
+      {
+        "year": 2025,
+        "paper_code": "8512",
+        "pdf_page": 84,
+        "verified": "Q2 functions B -> A (m^n vs n^m vs 2^(mn)-1), Q1-Q5"
+      },
+      {
+        "year": 2025,
+        "paper_code": "8512",
+        "pdf_page": 88,
+        "verified": "Q20 triangle ABC diagram with angle bisector AD, Q23 50*sqrt(3) m and 30 deg"
+      },
+      {
+        "year": 2025,
+        "paper_code": "8512",
+        "pdf_page": 89,
+        "verified": "Q26 grouped table, Q28 compulsory radicals sqrt(2), sqrt(8), sqrt(18), sqrt(32), sqrt(50)"
+      },
+      {
+        "year": 2026,
+        "paper_code": "9212",
+        "pdf_page": 83,
+        "verified": "Q22 DE || BC, Q25 radical sqrt((1+cos theta)/(1-cos theta)), Q28 compulsory cube/sphere"
+      },
+      {
+        "year": 2026,
+        "paper_code": "9212",
+        "pdf_page": 84,
+        "verified": "Q29 intersection operator B cap C (pdftotext garbled as '1'), Q33 matrices"
+      }
+    ]
+  },
+  "copyright_and_redistribution_status": {
+    "dge_policy_url": "https://dge.tn.gov.in/privacy_policy.html",
+    "raw_pdfs_committed": false,
+    "commercial_guides_ingested": false,
+    "student_facing_exam_publication_enabled": false,
+    "blocker_before_public_pdf_or_verbatim_republication": "Written permission from Directorate of Government Examinations (DGE), Tamil Nadu is required before reproducing question papers or hyperlinking directly to dge.tn.gov.in."
+  }
+}
