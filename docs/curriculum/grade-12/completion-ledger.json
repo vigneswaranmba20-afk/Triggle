@@ -60,7 +60,9 @@
       "g12-ch6-ex6.9": 8,
       "g12-ch6-ex6.10": 25,
       "g12-ch7-ex7.1": 16,
-      "g12-ch7-ex7.2": 14
+      "g12-ch7-ex7.2": 14,
+      "g12-ch7-ex7.3": 17,
+      "g12-ch7-ex7.4": 9
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -1127,8 +1129,8 @@
       "title": "Applications of Differential Calculus",
       "numberedQuestions": 85,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 20,
-      "knownAuthoredTerminalItems": 30,
+      "newlyAuthoredNumbered": 34,
+      "knownAuthoredTerminalItems": 56,
       "exercises": {
         "7.1": {
           "volume": 2,
@@ -1183,18 +1185,25 @@
           "enPdfStart": 25,
           "taPdfStart": 26,
           "numberedQuestions": 10,
-          "terminalItems": null,
+          "terminalItems": 17,
           "questions": {
-            "g12-ch7-ex7.3-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.3-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.3-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.3-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.3-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.3-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.3-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.3-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.3-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.3-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch7-ex7.3-q1-i": {"status": "new", "sourcePdf": {"en": 25, "ta": 26}},
+            "g12-ch7-ex7.3-q1-ii": {"status": "new", "sourcePdf": {"en": 25, "ta": 26}},
+            "g12-ch7-ex7.3-q1-iii": {"status": "new", "sourcePdf": {"en": 25, "ta": 26}},
+            "g12-ch7-ex7.3-q2-i": {"status": "new", "sourcePdf": {"en": 25, "ta": 26}},
+            "g12-ch7-ex7.3-q2-ii": {"status": "new", "sourcePdf": {"en": 25, "ta": 26}},
+            "g12-ch7-ex7.3-q2-iii": {"status": "new", "sourcePdf": {"en": 25, "ta": 26}},
+            "g12-ch7-ex7.3-q3-i": {"status": "new", "sourcePdf": {"en": 25, "ta": 26}},
+            "g12-ch7-ex7.3-q3-ii": {"status": "new", "sourcePdf": {"en": 25, "ta": 26}},
+            "g12-ch7-ex7.3-q4-i": {"status": "new", "sourcePdf": {"en": 25, "ta": 26}},
+            "g12-ch7-ex7.3-q4-ii": {"status": "new", "sourcePdf": {"en": 25, "ta": 26}},
+            "g12-ch7-ex7.3-q5-i": {"status": "new", "sourcePdf": {"en": 25, "ta": 26}, "findings": ["The English edition allows positive real endpoints. Tamil specifies positive integers. The proof works for positive real endpoints."]},
+            "g12-ch7-ex7.3-q5-ii": {"status": "new", "sourcePdf": {"en": 25, "ta": 26}, "findings": ["The midpoint works for all coefficients. If A is zero the function is affine and the midpoint is not unique."]},
+            "g12-ch7-ex7.3-q6": {"status": "new", "sourcePdf": {"en": 25, "ta": 26}},
+            "g12-ch7-ex7.3-q7": {"status": "new", "sourcePdf": {"en": 25, "ta": 27}},
+            "g12-ch7-ex7.3-q8": {"status": "new", "sourcePdf": {"en": 26, "ta": 27}},
+            "g12-ch7-ex7.3-q9": {"status": "new", "sourcePdf": {"en": 26, "ta": 27}},
+            "g12-ch7-ex7.3-q10": {"status": "new", "sourcePdf": {"en": 26, "ta": 27}, "findings": ["The strict inequality requires distinct positive inputs. Equal inputs give equality."]}
           }
         },
         "7.4": {
@@ -1202,12 +1211,17 @@
           "enPdfStart": 29,
           "taPdfStart": 30,
           "numberedQuestions": 4,
-          "terminalItems": null,
+          "terminalItems": 9,
           "questions": {
-            "g12-ch7-ex7.4-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.4-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.4-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.4-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch7-ex7.4-q1-i": {"status": "new", "sourcePdf": {"en": 29, "ta": 30}},
+            "g12-ch7-ex7.4-q1-ii": {"status": "new", "sourcePdf": {"en": 29, "ta": 30}},
+            "g12-ch7-ex7.4-q1-iii": {"status": "new", "sourcePdf": {"en": 29, "ta": 30}},
+            "g12-ch7-ex7.4-q1-iv": {"status": "new", "sourcePdf": {"en": 29, "ta": 30}},
+            "g12-ch7-ex7.4-q1-v": {"status": "new", "sourcePdf": {"en": 29, "ta": 30}},
+            "g12-ch7-ex7.4-q1-vi": {"status": "new", "sourcePdf": {"en": 29, "ta": 30}},
+            "g12-ch7-ex7.4-q2": {"status": "new", "sourcePdf": {"en": 29, "ta": 30}},
+            "g12-ch7-ex7.4-q3": {"status": "new", "sourcePdf": {"en": 29, "ta": 30}},
+            "g12-ch7-ex7.4-q4": {"status": "new", "sourcePdf": {"en": 29, "ta": 30}}
           }
         },
         "7.5": {
@@ -2012,16 +2026,27 @@
       "pullRequest": 518,
       "integration": "merged_main",
       "qualityRun": 46592557844,
-      "deployment": "main_quality_run_pending",
+      "deployment": "cloudflare_reviewer_release_verified",
+      "deploymentRun": 46598166872,
+      "liveVerification": "authenticated_payload_matches_artifact_and_access_gate_verified",
+      "authenticatedReleaseRecords": 432,
       "exercises": ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6"]
+    },
+    {
+      "commit": "f2c4697ba4d3b49cd5ec124aee6d0dd316e3c465",
+      "pullRequest": 519,
+      "integration": "pull_request_pending_required_quality_gate",
+      "qualityRun": 46596941678,
+      "deployment": "not_deployed",
+      "exercises": ["6.1", "6.2", "6.3", "6.4", "6.5", "6.6", "6.7", "6.8", "6.9", "6.10"]
     }
   ],
   "resume": {
-    "exercise": "7.3",
-    "questionId": "g12-ch7-ex7.3-q1",
+    "exercise": "7.5",
+    "questionId": "g12-ch7-ex7.5-q1",
     "volume": 2,
-    "enPdfStart": 25,
-    "taPdfStart": 26,
+    "enPdfStart": 35,
+    "taPdfStart": 36,
     "instruction": "Use both Volume II page images. Verify derivatives, domains and the theorem or geometry assumptions exactly."
   }
 }

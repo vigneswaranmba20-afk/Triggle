@@ -10,6 +10,8 @@ from playwright.sync_api import expect, sync_playwright
 
 from edition2025.ch7_ex7_1 import SOURCE as EX71
 from edition2025.ch7_ex7_2 import SOURCE as EX72
+from edition2025.ch7_ex7_3 import SOURCE as EX73
+from edition2025.ch7_ex7_4 import SOURCE as EX74
 from test_ch3_browser import Silent, check_source
 
 
@@ -44,12 +46,14 @@ def run(build):
                     page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
                     assert diagram.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
                     assert ('கி.மீ.' in diagram.get_attribute('alt'))==(lang=='ta')
-                page.locator('.breadcrumb a[href="#chapter-7"]').tap()
-                page.locator('a[href="#ex-7.2"]').tap()
-                expect(page.locator('.exercise-grid a')).to_have_count(14)
-                check_source(page,EX72,'ta',width,overflows)
-                page.locator('#language').tap()
-                check_source(page,EX72,'en',width,overflows)
+                for source,count in ((EX72,14),(EX73,17),(EX74,9)):
+                    page.locator('.breadcrumb a[href="#chapter-7"]').tap()
+                    page.locator(f'a[href="#ex-{source["exercise"]}"]').tap()
+                    expect(page.locator('.exercise-grid a')).to_have_count(count)
+                    check_source(page,source,'ta',width,overflows)
+                    page.locator('#language').tap()
+                    check_source(page,source,'en',width,overflows)
+                    page.locator('#language').tap()
                 context.close()
             browser.close()
     finally:
@@ -57,7 +61,7 @@ def run(build):
         server.server_close()
     assert not overflows,overflows
     assert not errors,errors
-    print('PASS all 30 Exercises 7.1–7.2 routes and the beacon diagram in EN/TA at 320/390/412px.')
+    print('PASS all 56 Exercises 7.1–7.4 routes and the beacon diagram in EN/TA at 320/390/412px.')
 
 
 if __name__=='__main__':
