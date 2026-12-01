@@ -41,7 +41,8 @@
       "g12-ch4-ex4.2": 13,
       "g12-ch4-ex4.3": 10,
       "g12-ch4-ex4.4": 6,
-      "g12-ch4-ex4.5": 20
+      "g12-ch4-ex4.5": 20,
+      "g12-ch4-ex4.6": 20
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -607,8 +608,8 @@
       "title": "Inverse Trigonometric Functions",
       "numberedQuestions": 51,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 31,
-      "knownAuthoredTerminalItems": 61,
+      "newlyAuthoredNumbered": 51,
+      "knownAuthoredTerminalItems": 81,
       "exercises": {
         "4.1": {
           "volume": 1,
@@ -721,28 +722,28 @@
           "enPdfStart": 174,
           "taPdfStart": 192,
           "numberedQuestions": 20,
-          "terminalItems": null,
+          "terminalItems": 20,
           "questions": {
-            "g12-ch4-ex4.6-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.6-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.6-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.6-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.6-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.6-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.6-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.6-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.6-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.6-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.6-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.6-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.6-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.6-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.6-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.6-q16": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.6-q17": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.6-q18": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.6-q19": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.6-q20": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch4-ex4.6-q1": {"status": "new", "sourcePdf": {"en": 174, "ta": 192}},
+            "g12-ch4-ex4.6-q2": {"status": "new", "sourcePdf": {"en": 174, "ta": 192}},
+            "g12-ch4-ex4.6-q3": {"status": "new", "sourcePdf": {"en": 175, "ta": 192}},
+            "g12-ch4-ex4.6-q4": {"status": "new", "sourcePdf": {"en": 175, "ta": 192}},
+            "g12-ch4-ex4.6-q5": {"status": "new", "sourcePdf": {"en": 175, "ta": 192}},
+            "g12-ch4-ex4.6-q6": {"status": "new", "sourcePdf": {"en": 175, "ta": 192}},
+            "g12-ch4-ex4.6-q7": {"status": "new", "sourcePdf": {"en": 175, "ta": 192}},
+            "g12-ch4-ex4.6-q8": {"status": "new", "sourcePdf": {"en": 175, "ta": 192}},
+            "g12-ch4-ex4.6-q9": {"status": "new", "sourcePdf": {"en": 175, "ta": 193}},
+            "g12-ch4-ex4.6-q10": {"status": "new", "sourcePdf": {"en": 175, "ta": 193}, "findings": ["The printed key selects 4. Choices 1 and 4 are exactly equivalent."]},
+            "g12-ch4-ex4.6-q11": {"status": "new", "sourcePdf": {"en": 175, "ta": 193}},
+            "g12-ch4-ex4.6-q12": {"status": "new", "sourcePdf": {"en": 175, "ta": 193}},
+            "g12-ch4-ex4.6-q13": {"status": "new", "sourcePdf": {"en": 175, "ta": 193}},
+            "g12-ch4-ex4.6-q14": {"status": "new", "sourcePdf": {"en": 176, "ta": 193}},
+            "g12-ch4-ex4.6-q15": {"status": "new", "sourcePdf": {"en": 176, "ta": 193}},
+            "g12-ch4-ex4.6-q16": {"status": "new", "sourcePdf": {"en": 176, "ta": 193}},
+            "g12-ch4-ex4.6-q17": {"status": "new", "sourcePdf": {"en": 176, "ta": 193}},
+            "g12-ch4-ex4.6-q18": {"status": "new", "sourcePdf": {"en": 176, "ta": 193}},
+            "g12-ch4-ex4.6-q19": {"status": "new", "sourcePdf": {"en": 176, "ta": 194}},
+            "g12-ch4-ex4.6-q20": {"status": "new", "sourcePdf": {"en": 176, "ta": 194}}
           }
         }
       }
@@ -1929,11 +1930,11 @@
     }
   },
   "resume": {
-    "exercise": "4.6",
-    "questionId": "g12-ch4-ex4.6-q1",
+    "exercise": "5.1",
+    "questionId": "g12-ch5-ex5.1-q1",
     "volume": 1,
-    "enPdfStart": 174,
-    "taPdfStart": 192,
-    "instruction": "Inspect both Exercise 4.6 pages and independently check all multiple-choice options against their printed keys and principal value restrictions. Resolve Chapter 2–4 editorial findings before certifying bilingual completion."
+    "enPdfStart": 190,
+    "taPdfStart": 207,
+    "instruction": "Inspect both Exercise 5.1 page images and enumerate labelled subparts, then verify conic geometry and any required figures independently. Resolve Chapter 2–4 editorial findings before certifying bilingual completion."
   }
 }

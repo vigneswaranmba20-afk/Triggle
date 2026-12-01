@@ -1,4 +1,4 @@
-"""Verify Exercises 4.1–4.5 in the bilingual mobile reviewer reader."""
+"""Verify Exercises 4.1–4.6 in the bilingual mobile reviewer reader."""
 import functools
 from http.server import ThreadingHTTPServer
 import os
@@ -13,6 +13,7 @@ from edition2025.ch4_ex4_2 import SOURCE as EX42
 from edition2025.ch4_ex4_3 import SOURCE as EX43
 from edition2025.ch4_ex4_4 import SOURCE as EX44
 from edition2025.ch4_ex4_5 import SOURCE as EX45
+from edition2025.ch4_ex4_6 import SOURCE as EX46
 from test_ch3_browser import Silent, check_source
 
 
@@ -45,7 +46,7 @@ def run(build):
                     page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
                     assert graph.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
                     assert '6π' in graph.get_attribute('alt')
-                for source, count in ((EX42, 13), (EX43, 10), (EX44, 6), (EX45, 20)):
+                for source, count in ((EX42, 13), (EX43, 10), (EX44, 6), (EX45, 20), (EX46, 20)):
                     page.locator('.breadcrumb a[href="#chapter-4"]').tap()
                     page.locator(f'a[href="#ex-{source["exercise"]}"]').tap()
                     expect(page.locator('.exercise-grid a')).to_have_count(count)
@@ -60,7 +61,7 @@ def run(build):
         server.server_close()
     assert not overflows, overflows
     assert not errors, errors
-    print('PASS all 61 Chapter 4 routes and sine graph in EN/TA at 320/390/412px.')
+    print('PASS all 81 Chapter 4 routes and sine graph in EN/TA at 320/390/412px.')
 
 
 if __name__ == '__main__':

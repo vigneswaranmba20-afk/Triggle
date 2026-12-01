@@ -9,6 +9,7 @@ import subprocess
 
 from build import HERE, REPO, content
 from edition2025.ch3_ex3_7 import SOURCE as EX37
+from edition2025.ch4_ex4_6 import SOURCE as EX46
 
 
 def verify(source):
@@ -37,6 +38,9 @@ def verify(source):
                 values=[int(k) for k in re.findall(r'\(([1-4])\)',key_table)[:25]]
                 assert len(values)==25
                 printed_keys[lang]=values
+                ch4_key_page = 295 if lang == 'en' else 323
+                ch4_key = re.split(r'(?:Exercise|பயிற்சி)\s*4\.6', pages[ch4_key_page-1], flags=re.I)[1]
+                assert [int(choice) for choice in re.findall(r'\(([1-4])\)', ch4_key)[:20]] == EX46['printedAnswerKey']
             print(f'PASS {path.name}, {book["pdfPages"]} pages, SHA-256 and source exercise headings.')
     rows = content()
     if printed_keys:
@@ -45,7 +49,7 @@ def verify(source):
         for q,key in zip(mcqs,printed_keys['en'],strict=True):
             if q['key']=='22':assert key==4 and q['correct']==[2,4]
             else:assert q['correct']==[key],q['id']
-        print('PASS both 25-choice printed keys; 24 agree exactly, Q22 admits an additional proven choice.')
+        print('PASS paired printed answer keys for Exercises 1.8 and 4.6.')
     grouped = Counter(q['exercise'] for q in rows)
     assert grouped == {e['exercise']:e['terminal'] for e in exercises if 'terminal' in e}
     assert len({q['id'] for q in rows}) == len(rows)

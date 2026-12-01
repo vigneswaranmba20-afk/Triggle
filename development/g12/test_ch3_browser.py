@@ -118,9 +118,13 @@ def check_source(page, source, lang, width, overflows):
                 assert option.locator(':scope > p').all_text_contents() == [p for p in parts[::2] if p.strip()]
                 assert option.locator('annotation').all_text_contents() == parts[1::2] + source_option['math']
             choices = page.locator('.options button')
-            if key == '8' or (key == '9' and lang == 'ta'):
+            if source['exercise'] == '3.7' and (key == '8' or (key == '9' and lang == 'ta')):
                 expect(page.locator('.options button:disabled')).to_have_count(4)
-            if key == '1':
+            if source['exercise'] == '4.6' and key == '10':
+                for index in (0, 3):
+                    choices.nth(index).tap()
+                    expect(choices.nth(index)).to_have_class('good')
+            if source['exercise'] == '3.7' and key == '1':
                 choices.nth(3).tap()
                 expect(choices.nth(3)).to_have_class('good')
         if qid in ('g12-ch4-ex4.5-q2-i', 'g12-ch4-ex4.5-q2-ii', 'g12-ch4-ex4.5-q2-iii'):
