@@ -1,0 +1,148 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 10,
+  "exercise": "10.4",
+  "sourceReview": "Both printed page pairs checked, including the exponents in Question 7 and the change of English page for Question 8.",
+  "questions": {
+    "1-i": {
+      "enPage": 157,
+      "taPage": 166,
+      "prompt": [
+        {
+          "en": "Show that the stated expression is a solution of the corresponding differential equation.",
+          "ta": "கொடுத்த கோவை அதற்கெதிரே உள்ள வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக் காட்டுக.",
+          "math": [
+            "y=2x^2,\\quad xy^{\\prime}=2y"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 157,
+      "taPage": 166,
+      "prompt": [
+        {
+          "en": "Show that the stated expression is a solution of the corresponding differential equation.",
+          "ta": "கொடுத்த கோவை அதற்கெதிரே உள்ள வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக் காட்டுக.",
+          "math": [
+            "y=ae^x+be^{-x}",
+            "y^{\\prime\\prime}-y=0"
+          ]
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 157,
+      "taPage": 166,
+      "prompt": [
+        {
+          "en": "Find the values of «m» for which «y=e^{mx}» solves the given differential equation.",
+          "ta": "«y=e^{mx}» கொடுத்த வகைக்கெழுச் சமன்பாட்டிற்குத் தீர்வாக அமையுமாறு «m»-இன் மதிப்புகளைக் காண்க.",
+          "math": [
+            "y^{\\prime}+2y=0"
+          ]
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 157,
+      "taPage": 166,
+      "prompt": [
+        {
+          "en": "Find the values of «m» for which «y=e^{mx}» solves the given differential equation.",
+          "ta": "«y=e^{mx}» கொடுத்த வகைக்கெழுச் சமன்பாட்டிற்குத் தீர்வாக அமையுமாறு «m»-இன் மதிப்புகளைக் காண்க.",
+          "math": [
+            "y^{\\prime\\prime}-5y^{\\prime}+6y=0"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 157,
+      "taPage": 166,
+      "prompt": [
+        {
+          "en": "The tangent slope at any point on a curve is the reciprocal of four times the ordinate. The curve passes through «(2,5)». Find its equation.",
+          "ta": "வளைவரையின் எந்தப் புள்ளியிலும் தொடுகோட்டுச் சாய்வு அதன் y-ஆயத்தொலைவின் நான்கு மடங்கின் தலைகீழி. வளைவரை «(2,5)» வழியாகச் செல்கிறது. அதன் சமன்பாட்டைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "4": {
+      "enPage": 157,
+      "taPage": 166,
+      "prompt": [
+        {
+          "en": "Show that the stated expression is a solution of the corresponding differential equation.",
+          "ta": "கொடுத்த கோவை அதற்கெதிரே உள்ள வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக் காட்டுக.",
+          "math": [
+            "y=e^{-x}+mx+n",
+            "e^x\\dfrac{d^2y}{dx^2}-1=0"
+          ]
+        }
+      ]
+    },
+    "5": {
+      "enPage": 157,
+      "taPage": 166,
+      "prompt": [
+        {
+          "en": "Show that the stated expression is a solution of the corresponding differential equation.",
+          "ta": "கொடுத்த கோவை அதற்கெதிரே உள்ள வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக் காட்டுக.",
+          "math": [
+            "y=ax+\\dfrac bx,\\quad x\\ne0",
+            "x^2y^{\\prime\\prime}+xy^{\\prime}-y=0"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "enPage": 157,
+      "taPage": 166,
+      "prompt": [
+        {
+          "en": "Show that the expression solves the differential equation, where «a» and «b» are arbitrary constants.",
+          "ta": "«a», «b» எதேச்சை மாறிலிகள் எனில் கொடுத்த கோவை வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக் காட்டுக.",
+          "math": [
+            "y=ae^{-3x}+b",
+            "\\dfrac{d^2y}{dx^2}+3\\dfrac{dy}{dx}=0"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "enPage": 157,
+      "taPage": 166,
+      "prompt": [
+        {
+          "en": "Show that the displayed differential equation represents the given family of curves, where «a» is positive.",
+          "ta": "«a» மிகை அளபுரு எனில் கொடுத்த வளைவரைக் குடும்பத்தைக் குறிக்கும் வகைக்கெழுச் சமன்பாடு தரப்பட்ட வடிவில் அமையும் எனக் காட்டுக.",
+          "math": [
+            "y^2=2a(x+a^{2/3})",
+            "(y^2-2xyy^{\\prime})^3=8(yy^{\\prime})^5"
+          ]
+        }
+      ]
+    },
+    "8": {
+      "enPage": 158,
+      "taPage": 166,
+      "prompt": [
+        {
+          "en": "Show that the stated expression is a solution of the corresponding differential equation.",
+          "ta": "கொடுத்த கோவை அதற்கெதிரே உள்ள வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக் காட்டுக.",
+          "math": [
+            "y=a\\cos(bx)",
+            "\\dfrac{d^2y}{dx^2}+b^2y=0"
+          ]
+        }
+      ]
+    }
+  }
+}

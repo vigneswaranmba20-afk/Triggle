@@ -86,7 +86,16 @@
       "g12-ch9-ex9.7": 3,
       "g12-ch9-ex9.8": 10,
       "g12-ch9-ex9.9": 6,
-      "g12-ch9-ex9.10": 20
+      "g12-ch9-ex9.10": 20,
+      "g12-ch10-ex10.1": 10,
+      "g12-ch10-ex10.2": 5,
+      "g12-ch10-ex10.3": 9,
+      "g12-ch10-ex10.4": 10,
+      "g12-ch10-ex10.5": 13,
+      "g12-ch10-ex10.6": 8,
+      "g12-ch10-ex10.7": 15,
+      "g12-ch10-ex10.8": 12,
+      "g12-ch10-ex10.9": 25
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -1726,17 +1735,26 @@
       "title": "Ordinary Differential Equations",
       "numberedQuestions": 81,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 0,
-      "knownAuthoredTerminalItems": 0,
+      "newlyAuthoredNumbered": 81,
+      "knownAuthoredTerminalItems": 107,
       "exercises": {
         "10.1": {
           "volume": 2,
           "enPdfStart": 152,
           "taPdfStart": 160,
           "numberedQuestions": 1,
-          "terminalItems": null,
+          "terminalItems": 10,
           "questions": {
-            "g12-ch10-ex10.1-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch10-ex10.1-q1-i": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}},
+            "g12-ch10-ex10.1-q1-ii": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}},
+            "g12-ch10-ex10.1-q1-iii": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}},
+            "g12-ch10-ex10.1-q1-iv": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}},
+            "g12-ch10-ex10.1-q1-v": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}},
+            "g12-ch10-ex10.1-q1-vi": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}},
+            "g12-ch10-ex10.1-q1-vii": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}},
+            "g12-ch10-ex10.1-q1-viii": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}},
+            "g12-ch10-ex10.1-q1-ix": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}},
+            "g12-ch10-ex10.1-q1-x": {"status": "new", "sourcePdf": {"en": 152, "ta": 160}}
           }
         },
         "10.2": {
@@ -1744,10 +1762,13 @@
           "enPdfStart": 155,
           "taPdfStart": 163,
           "numberedQuestions": 2,
-          "terminalItems": null,
+          "terminalItems": 5,
           "questions": {
-            "g12-ch10-ex10.2-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.2-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch10-ex10.2-q1-i": {"status": "new", "sourcePdf": {"en": 155, "ta": 163}},
+            "g12-ch10-ex10.2-q1-ii": {"status": "new", "sourcePdf": {"en": 155, "ta": 163}},
+            "g12-ch10-ex10.2-q1-iii": {"status": "new", "sourcePdf": {"en": 155, "ta": 163}},
+            "g12-ch10-ex10.2-q1-iv": {"status": "new", "sourcePdf": {"en": 156, "ta": 163}},
+            "g12-ch10-ex10.2-q2": {"status": "new", "sourcePdf": {"en": 156, "ta": 163}, "findings": ["English specifies surface area. Tamil specifies its rate of change. The shared printed key gives the constant negative radius rate obtained from the English wording."]}
           }
         },
         "10.3": {
@@ -1755,16 +1776,17 @@
           "enPdfStart": 158,
           "taPdfStart": 166,
           "numberedQuestions": 8,
-          "terminalItems": null,
+          "terminalItems": 9,
           "questions": {
-            "g12-ch10-ex10.3-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.3-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.3-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.3-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.3-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.3-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.3-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.3-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch10-ex10.3-q1-i": {"status": "new", "sourcePdf": {"en": 158, "ta": 166}},
+            "g12-ch10-ex10.3-q1-ii": {"status": "new", "sourcePdf": {"en": 158, "ta": 166}},
+            "g12-ch10-ex10.3-q2": {"status": "new", "sourcePdf": {"en": 158, "ta": 166}},
+            "g12-ch10-ex10.3-q3": {"status": "new", "sourcePdf": {"en": 158, "ta": 166}},
+            "g12-ch10-ex10.3-q4": {"status": "new", "sourcePdf": {"en": 158, "ta": 166}, "findings": ["The printed key assumes right-opening parabolas. A positive latus rectum length alone also permits left-opening parabolas."]},
+            "g12-ch10-ex10.3-q5": {"status": "new", "sourcePdf": {"en": 158, "ta": 166}},
+            "g12-ch10-ex10.3-q6": {"status": "new", "sourcePdf": {"en": 158, "ta": 167}},
+            "g12-ch10-ex10.3-q7": {"status": "new", "sourcePdf": {"en": 158, "ta": 167}},
+            "g12-ch10-ex10.3-q8": {"status": "new", "sourcePdf": {"en": 158, "ta": 167}}
           }
         },
         "10.4": {
@@ -1772,16 +1794,18 @@
           "enPdfStart": 161,
           "taPdfStart": 170,
           "numberedQuestions": 8,
-          "terminalItems": null,
+          "terminalItems": 10,
           "questions": {
-            "g12-ch10-ex10.4-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.4-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.4-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.4-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.4-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.4-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.4-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.4-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch10-ex10.4-q1-i": {"status": "new", "sourcePdf": {"en": 161, "ta": 170}},
+            "g12-ch10-ex10.4-q1-ii": {"status": "new", "sourcePdf": {"en": 161, "ta": 170}},
+            "g12-ch10-ex10.4-q2-i": {"status": "new", "sourcePdf": {"en": 161, "ta": 170}},
+            "g12-ch10-ex10.4-q2-ii": {"status": "new", "sourcePdf": {"en": 161, "ta": 170}},
+            "g12-ch10-ex10.4-q3": {"status": "new", "sourcePdf": {"en": 161, "ta": 170}},
+            "g12-ch10-ex10.4-q4": {"status": "new", "sourcePdf": {"en": 161, "ta": 170}},
+            "g12-ch10-ex10.4-q5": {"status": "new", "sourcePdf": {"en": 161, "ta": 170}},
+            "g12-ch10-ex10.4-q6": {"status": "new", "sourcePdf": {"en": 161, "ta": 170}},
+            "g12-ch10-ex10.4-q7": {"status": "new", "sourcePdf": {"en": 161, "ta": 170}},
+            "g12-ch10-ex10.4-q8": {"status": "new", "sourcePdf": {"en": 162, "ta": 170}}
           }
         },
         "10.5": {
@@ -1789,12 +1813,21 @@
           "enPdfStart": 165,
           "taPdfStart": 174,
           "numberedQuestions": 4,
-          "terminalItems": null,
+          "terminalItems": 13,
           "questions": {
-            "g12-ch10-ex10.5-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.5-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.5-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.5-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch10-ex10.5-q1": {"status": "new", "sourcePdf": {"en": 165, "ta": 174}},
+            "g12-ch10-ex10.5-q2": {"status": "new", "sourcePdf": {"en": 165, "ta": 174}},
+            "g12-ch10-ex10.5-q3": {"status": "new", "sourcePdf": {"en": 165, "ta": 174}},
+            "g12-ch10-ex10.5-q4-i": {"status": "new", "sourcePdf": {"en": 165, "ta": 174}},
+            "g12-ch10-ex10.5-q4-ii": {"status": "new", "sourcePdf": {"en": 165, "ta": 174}},
+            "g12-ch10-ex10.5-q4-iii": {"status": "new", "sourcePdf": {"en": 165, "ta": 174}},
+            "g12-ch10-ex10.5-q4-iv": {"status": "new", "sourcePdf": {"en": 165, "ta": 174}},
+            "g12-ch10-ex10.5-q4-v": {"status": "new", "sourcePdf": {"en": 166, "ta": 175}},
+            "g12-ch10-ex10.5-q4-vi": {"status": "new", "sourcePdf": {"en": 166, "ta": 175}},
+            "g12-ch10-ex10.5-q4-vii": {"status": "new", "sourcePdf": {"en": 166, "ta": 175}},
+            "g12-ch10-ex10.5-q4-viii": {"status": "new", "sourcePdf": {"en": 166, "ta": 175}},
+            "g12-ch10-ex10.5-q4-ix": {"status": "new", "sourcePdf": {"en": 166, "ta": 175}},
+            "g12-ch10-ex10.5-q4-x": {"status": "new", "sourcePdf": {"en": 166, "ta": 175}}
           }
         },
         "10.6": {
@@ -1802,16 +1835,16 @@
           "enPdfStart": 169,
           "taPdfStart": 179,
           "numberedQuestions": 8,
-          "terminalItems": null,
+          "terminalItems": 8,
           "questions": {
-            "g12-ch10-ex10.6-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.6-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.6-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.6-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.6-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.6-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.6-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.6-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch10-ex10.6-q1": {"status": "new", "sourcePdf": {"en": 169, "ta": 179}},
+            "g12-ch10-ex10.6-q2": {"status": "new", "sourcePdf": {"en": 169, "ta": 179}},
+            "g12-ch10-ex10.6-q3": {"status": "new", "sourcePdf": {"en": 170, "ta": 179}},
+            "g12-ch10-ex10.6-q4": {"status": "new", "sourcePdf": {"en": 170, "ta": 179}},
+            "g12-ch10-ex10.6-q5": {"status": "new", "sourcePdf": {"en": 170, "ta": 179}},
+            "g12-ch10-ex10.6-q6": {"status": "new", "sourcePdf": {"en": 170, "ta": 179}},
+            "g12-ch10-ex10.6-q7": {"status": "new", "sourcePdf": {"en": 170, "ta": 179}},
+            "g12-ch10-ex10.6-q8": {"status": "new", "sourcePdf": {"en": 170, "ta": 179}}
           }
         },
         "10.7": {
@@ -1819,23 +1852,23 @@
           "enPdfStart": 173,
           "taPdfStart": 183,
           "numberedQuestions": 15,
-          "terminalItems": null,
+          "terminalItems": 15,
           "questions": {
-            "g12-ch10-ex10.7-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.7-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.7-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.7-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.7-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.7-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.7-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.7-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.7-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.7-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.7-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.7-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.7-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.7-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.7-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch10-ex10.7-q1": {"status": "new", "sourcePdf": {"en": 173, "ta": 183}},
+            "g12-ch10-ex10.7-q2": {"status": "new", "sourcePdf": {"en": 173, "ta": 183}},
+            "g12-ch10-ex10.7-q3": {"status": "new", "sourcePdf": {"en": 173, "ta": 183}},
+            "g12-ch10-ex10.7-q4": {"status": "new", "sourcePdf": {"en": 173, "ta": 183}},
+            "g12-ch10-ex10.7-q5": {"status": "new", "sourcePdf": {"en": 173, "ta": 183}},
+            "g12-ch10-ex10.7-q6": {"status": "new", "sourcePdf": {"en": 173, "ta": 183}},
+            "g12-ch10-ex10.7-q7": {"status": "new", "sourcePdf": {"en": 173, "ta": 183}},
+            "g12-ch10-ex10.7-q8": {"status": "new", "sourcePdf": {"en": 173, "ta": 183}},
+            "g12-ch10-ex10.7-q9": {"status": "new", "sourcePdf": {"en": 173, "ta": 183}},
+            "g12-ch10-ex10.7-q10": {"status": "new", "sourcePdf": {"en": 173, "ta": 183}},
+            "g12-ch10-ex10.7-q11": {"status": "new", "sourcePdf": {"en": 173, "ta": 183}},
+            "g12-ch10-ex10.7-q12": {"status": "new", "sourcePdf": {"en": 173, "ta": 183}},
+            "g12-ch10-ex10.7-q13": {"status": "new", "sourcePdf": {"en": 173, "ta": 183}},
+            "g12-ch10-ex10.7-q14": {"status": "new", "sourcePdf": {"en": 173, "ta": 183}},
+            "g12-ch10-ex10.7-q15": {"status": "new", "sourcePdf": {"en": 173, "ta": 183}}
           }
         },
         "10.8": {
@@ -1843,18 +1876,20 @@
           "enPdfStart": 178,
           "taPdfStart": 188,
           "numberedQuestions": 10,
-          "terminalItems": null,
+          "terminalItems": 12,
           "questions": {
-            "g12-ch10-ex10.8-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.8-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.8-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.8-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.8-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.8-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.8-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.8-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.8-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.8-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch10-ex10.8-q1": {"status": "new", "sourcePdf": {"en": 178, "ta": 188}},
+            "g12-ch10-ex10.8-q2": {"status": "new", "sourcePdf": {"en": 178, "ta": 188}},
+            "g12-ch10-ex10.8-q3": {"status": "new", "sourcePdf": {"en": 178, "ta": 188}},
+            "g12-ch10-ex10.8-q4": {"status": "new", "sourcePdf": {"en": 178, "ta": 188}},
+            "g12-ch10-ex10.8-q5": {"status": "new", "sourcePdf": {"en": 178, "ta": 188}},
+            "g12-ch10-ex10.8-q6": {"status": "new", "sourcePdf": {"en": 178, "ta": 188}},
+            "g12-ch10-ex10.8-q7-i": {"status": "new", "sourcePdf": {"en": 178, "ta": 189}},
+            "g12-ch10-ex10.8-q7-ii": {"status": "new", "sourcePdf": {"en": 178, "ta": 189}},
+            "g12-ch10-ex10.8-q8-i": {"status": "new", "sourcePdf": {"en": 178, "ta": 189}},
+            "g12-ch10-ex10.8-q8-ii": {"status": "new", "sourcePdf": {"en": 178, "ta": 189}},
+            "g12-ch10-ex10.8-q9": {"status": "new", "sourcePdf": {"en": 178, "ta": 189}},
+            "g12-ch10-ex10.8-q10": {"status": "new", "sourcePdf": {"en": 179, "ta": 189}}
           }
         },
         "10.9": {
@@ -1862,33 +1897,33 @@
           "enPdfStart": 179,
           "taPdfStart": 189,
           "numberedQuestions": 25,
-          "terminalItems": null,
+          "terminalItems": 25,
           "questions": {
-            "g12-ch10-ex10.9-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q16": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q17": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q18": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q19": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q20": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q21": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q22": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q23": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q24": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch10-ex10.9-q25": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch10-ex10.9-q1": {"status": "new", "sourcePdf": {"en": 179, "ta": 189}},
+            "g12-ch10-ex10.9-q2": {"status": "new", "sourcePdf": {"en": 179, "ta": 189}},
+            "g12-ch10-ex10.9-q3": {"status": "new", "sourcePdf": {"en": 179, "ta": 189}},
+            "g12-ch10-ex10.9-q4": {"status": "new", "sourcePdf": {"en": 179, "ta": 190}},
+            "g12-ch10-ex10.9-q5": {"status": "new", "sourcePdf": {"en": 179, "ta": 190}},
+            "g12-ch10-ex10.9-q6": {"status": "new", "sourcePdf": {"en": 179, "ta": 190}},
+            "g12-ch10-ex10.9-q7": {"status": "new", "sourcePdf": {"en": 179, "ta": 190}},
+            "g12-ch10-ex10.9-q8": {"status": "new", "sourcePdf": {"en": 179, "ta": 190}},
+            "g12-ch10-ex10.9-q9": {"status": "new", "sourcePdf": {"en": 179, "ta": 190}},
+            "g12-ch10-ex10.9-q10": {"status": "new", "sourcePdf": {"en": 180, "ta": 190}},
+            "g12-ch10-ex10.9-q11": {"status": "new", "sourcePdf": {"en": 180, "ta": 190}},
+            "g12-ch10-ex10.9-q12": {"status": "new", "sourcePdf": {"en": 180, "ta": 190}},
+            "g12-ch10-ex10.9-q13": {"status": "new", "sourcePdf": {"en": 180, "ta": 190}},
+            "g12-ch10-ex10.9-q14": {"status": "new", "sourcePdf": {"en": 180, "ta": 190}},
+            "g12-ch10-ex10.9-q15": {"status": "new", "sourcePdf": {"en": 180, "ta": 191}},
+            "g12-ch10-ex10.9-q16": {"status": "new", "sourcePdf": {"en": 180, "ta": 191}},
+            "g12-ch10-ex10.9-q17": {"status": "new", "sourcePdf": {"en": 180, "ta": 191}},
+            "g12-ch10-ex10.9-q18": {"status": "new", "sourcePdf": {"en": 180, "ta": 191}},
+            "g12-ch10-ex10.9-q19": {"status": "new", "sourcePdf": {"en": 180, "ta": 191}},
+            "g12-ch10-ex10.9-q20": {"status": "new", "sourcePdf": {"en": 180, "ta": 191}},
+            "g12-ch10-ex10.9-q21": {"status": "new", "sourcePdf": {"en": 181, "ta": 191}},
+            "g12-ch10-ex10.9-q22": {"status": "new", "sourcePdf": {"en": 181, "ta": 191}},
+            "g12-ch10-ex10.9-q23": {"status": "new", "sourcePdf": {"en": 181, "ta": 191}},
+            "g12-ch10-ex10.9-q24": {"status": "new", "sourcePdf": {"en": 181, "ta": 191}},
+            "g12-ch10-ex10.9-q25": {"status": "new", "sourcePdf": {"en": 181, "ta": 191}}
           }
         }
       }
@@ -2145,21 +2180,39 @@
       "liveVerification": "authenticated_payload_matches_artifact_and_access_gate_verified",
       "authenticatedReleaseRecords": 659,
       "exercises": ["7.1", "7.2", "7.3", "7.4", "7.5", "7.6", "7.7", "7.8", "7.9", "7.10"]
+    },
+    {
+      "commit": "594490e6c27c822075fa74c207f7e79d724fc5e4",
+      "pullRequest": 521,
+      "integration": "merged_main",
+      "qualityRun": 46649750078,
+      "deployment": "cloudflare_reviewer_release_verified",
+      "deploymentRun": 46653348614,
+      "liveVerification": "authenticated_payload_matches_artifact_access_gate_bilingual_mobile_and_offline_verified",
+      "authenticatedReleaseRecords": 753,
+      "exercises": ["8.1", "8.2", "8.3", "8.4", "8.5", "8.6", "8.7", "8.8"]
+    },
+    {
+      "commit": "1ecf07a80f8387b0a3e3bfcf7e61ff4b1988e190",
+      "pullRequest": 523,
+      "integration": "merged_main",
+      "qualityRun": 46654014117,
+      "deployment": "pending_main_quality_gate",
+      "liveVerification": "pending",
+      "expectedProtectedReleaseRecords": 828,
+      "exercises": ["9.1", "9.2", "9.3", "9.4", "9.5", "9.6", "9.7", "9.8", "9.9", "9.10"]
     }
   ],
   "candidateRelease": {
-    "chapter": "g12-ch8",
-    "pullRequest": 521,
-    "commit": "5ca26951c4f4316672ca0ded294abed1e64d9db5",
-    "qualityRun": 46645282343,
-    "expectedProtectedReleaseRecords": 753
+    "chapter": "g12-ch10",
+    "expectedProtectedReleaseRecords": 935
   },
   "resume": {
-    "exercise": "10.1",
-    "questionId": "g12-ch10-ex10.1-q1-i",
+    "exercise": "11.1",
+    "questionId": "g12-ch11-ex11.1-q1",
     "volume": 2,
-    "enPdfStart": 152,
-    "taPdfStart": 160,
-    "instruction": "Use the paired Volume II page images. Use both Volume II images to check the requested order, degree and admissible algebraic manipulations."
+    "enPdfStart": 188,
+    "taPdfStart": 199,
+    "instruction": "Start Probability Distributions. Compare both Volume II editions and use exact distribution probabilities and normalization checks."
   }
 }

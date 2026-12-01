@@ -1,0 +1,144 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 10,
+  "exercise": "10.1",
+  "sourceReview": "Both printed exercise pages and both order/degree lists were checked. Order and degree use the textbook convention of clearing algebraic radicals with real-domain conditions.",
+  "questions": {
+    "1-i": {
+      "enPage": 148,
+      "taPage": 156,
+      "prompt": [
+        {
+          "en": "Determine the order and degree, if it exists, of the given differential equation.",
+          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "math": [
+            "\\dfrac{dy}{dx}+xy=\\cot x"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 148,
+      "taPage": 156,
+      "prompt": [
+        {
+          "en": "Determine the order and degree, if it exists, of the given differential equation.",
+          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "math": [
+            "\\begin{aligned}\\left(\\dfrac{d^3y}{dx^3}\\right)^{2/3}{}&-3\\dfrac{d^2y}{dx^2}\\\\&+5\\dfrac{dy}{dx}+4=0\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 148,
+      "taPage": 156,
+      "prompt": [
+        {
+          "en": "Determine the order and degree, if it exists, of the given differential equation.",
+          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "math": [
+            "\\begin{aligned}\\left(\\dfrac{d^2y}{dx^2}\\right)^2+\\left(\\dfrac{dy}{dx}\\right)^2\\\\{}=x\\sin\\left(\\dfrac{d^2y}{dx^2}\\right)\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "1-iv": {
+      "enPage": 148,
+      "taPage": 156,
+      "prompt": [
+        {
+          "en": "Determine the order and degree, if it exists, of the given differential equation.",
+          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "math": [
+            "\\sqrt{\\dfrac{dy}{dx}}-4\\dfrac{dy}{dx}-7x=0"
+          ]
+        }
+      ]
+    },
+    "1-v": {
+      "enPage": 148,
+      "taPage": 156,
+      "prompt": [
+        {
+          "en": "Determine the order and degree, if it exists, of the given differential equation.",
+          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "math": [
+            "y\\left(\\dfrac{dy}{dx}\\right)=\\dfrac{x}{\\dfrac{dy}{dx}+\\left(\\dfrac{dy}{dx}\\right)^3}"
+          ]
+        }
+      ]
+    },
+    "1-vi": {
+      "enPage": 148,
+      "taPage": 156,
+      "prompt": [
+        {
+          "en": "Determine the order and degree, if it exists, of the given differential equation.",
+          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "math": [
+            "x^2\\dfrac{d^2y}{dx^2}+\\left[1+\\left(\\dfrac{dy}{dx}\\right)^2\\right]^{1/2}=0"
+          ]
+        }
+      ]
+    },
+    "1-vii": {
+      "enPage": 148,
+      "taPage": 156,
+      "prompt": [
+        {
+          "en": "Determine the order and degree, if it exists, of the given differential equation.",
+          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "math": [
+            "\\left(\\dfrac{d^2y}{dx^2}\\right)^3=\\sqrt{1+\\dfrac{dy}{dx}}"
+          ]
+        }
+      ]
+    },
+    "1-viii": {
+      "enPage": 148,
+      "taPage": 156,
+      "prompt": [
+        {
+          "en": "Determine the order and degree, if it exists, of the given differential equation.",
+          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "math": [
+            "\\dfrac{d^2y}{dx^2}=xy+\\cos\\left(\\dfrac{dy}{dx}\\right)"
+          ]
+        }
+      ]
+    },
+    "1-ix": {
+      "enPage": 148,
+      "taPage": 156,
+      "prompt": [
+        {
+          "en": "Determine the order and degree, if it exists, of the given differential equation.",
+          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "math": [
+            "\\dfrac{d^2y}{dx^2}+5\\dfrac{dy}{dx}+\\int y\\,dx=x^3"
+          ]
+        }
+      ]
+    },
+    "1-x": {
+      "enPage": 148,
+      "taPage": 156,
+      "prompt": [
+        {
+          "en": "Determine the order and degree, if it exists, of the given differential equation.",
+          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "math": [
+            "x=e^{xy(dy/dx)}"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 10,
+  "exercise": "10.3",
+  "sourceReview": "Both printed page sets inspected. Vertical tangents require a separate coordinate representation in Question 2. The printed key for Question 4 uses the right-opening convention.",
+  "questions": {
+    "1-i": {
+      "enPage": 154,
+      "taPage": 162,
+      "prompt": [
+        {
+          "en": "Find the differential equation of the family of all non-vertical lines in a plane.",
+          "ta": "ஒரு தளத்தில் நேர்க்குத்து அல்லாத எல்லா நேர்க்கோடுகளின் தொகுப்பின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 154,
+      "taPage": 162,
+      "prompt": [
+        {
+          "en": "Find the differential equation of the family of all non-horizontal lines in a plane.",
+          "ta": "ஒரு தளத்தில் கிடைமட்டம் அல்லாத எல்லா நேர்க்கோடுகளின் தொகுப்பின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "2": {
+      "enPage": 154,
+      "taPage": 162,
+      "prompt": [
+        {
+          "en": "Form the differential equation of all straight lines touching the given circle.",
+          "ta": "கொடுத்த வட்டத்தைத் தொடும் எல்லா நேர்க்கோடுகளின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
+          "math": [
+            "x^2+y^2=r^2"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 154,
+      "taPage": 162,
+      "prompt": [
+        {
+          "en": "Find the differential equation of the family of circles passing through the origin with their centres on the x-axis.",
+          "ta": "ஆதி வழியாகச் செல்லும், மையம் x-அச்சின் மீது உள்ள எல்லா வட்டங்களின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "4": {
+      "enPage": 154,
+      "taPage": 162,
+      "prompt": [
+        {
+          "en": "Find the differential equation of the family of all parabolas with latus rectum «4a» and axes parallel to the x-axis.",
+          "ta": "செவ்வகலம் «4a», x-அச்சுக்கு இணையான அச்சுகள் கொண்ட பரவளையத் தொகுப்பின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "The printed key assumes right-opening parabolas. A positive latus rectum length alone also permits left-opening parabolas."
+    },
+    "5": {
+      "enPage": 154,
+      "taPage": 162,
+      "prompt": [
+        {
+          "en": "Find the differential equation of the family of parabolas with vertex «(0,-1)» and axis along the y-axis.",
+          "ta": "முனை «(0,-1)» மற்றும் y-அச்சையே அச்சாகக் கொண்ட பரவளையக் குடும்பத்தின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "6": {
+      "enPage": 154,
+      "taPage": 163,
+      "prompt": [
+        {
+          "en": "Find the differential equations of the family of ellipses with foci on the y-axis and centre at the origin.",
+          "ta": "குவியங்கள் y-அச்சின் மீது அமைந்து ஆதிப்புள்ளியை மையமாகக் கொண்ட நீள்வட்டத் தொகுப்பின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "7": {
+      "enPage": 154,
+      "taPage": 163,
+      "prompt": [
+        {
+          "en": "Find the differential equation corresponding to the given family, where «A» and «B» are arbitrary constants.",
+          "ta": "கொடுத்த வளைவரைக் குடும்பத்தின் வகைக்கெழுச் சமன்பாட்டைக் காண்க. இங்கு «A», «B» ஏதேனும் இரு மாறிலிகள்.",
+          "math": [
+            "y=Ae^{8x}+Be^{-8x}"
+          ]
+        }
+      ]
+    },
+    "8": {
+      "enPage": 154,
+      "taPage": 163,
+      "prompt": [
+        {
+          "en": "Find the differential equation for the curve represented by the given equation.",
+          "ta": "கொடுத்த சமன்பாட்டால் குறிப்பிடப்படும் வளைவரையின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
+          "math": [
+            "xy=ae^x+be^{-x}+x^2"
+          ]
+        }
+      ]
+    }
+  }
+}
