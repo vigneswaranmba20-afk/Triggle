@@ -1,0 +1,40 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 9,
+  "exercise": "9.2",
+  "sourceReview": "Visually compared both printed exercise pages and checked both printed answers.",
+  "questions": {
+    "1-i": {
+      "enPage": 98,
+      "taPage": 102,
+      "prompt": [
+        {
+          "en": "Evaluate the following integral as the limit of sums.",
+          "ta": "கீழ்க்காணும் தொகையீட்டைக் கூட்டலின் எல்லையாகக் கணக்கிடுக.",
+          "math": [
+            "\\int_0^1(5x+4)\\,dx"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 98,
+      "taPage": 102,
+      "prompt": [
+        {
+          "en": "Evaluate the following integral as the limit of sums.",
+          "ta": "கீழ்க்காணும் தொகையீட்டைக் கூட்டலின் எல்லையாகக் கணக்கிடுக.",
+          "math": [
+            "\\int_1^2(4x^2-1)\\,dx"
+          ]
+        }
+      ]
+    }
+  }
+}

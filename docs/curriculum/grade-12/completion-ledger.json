@@ -76,7 +76,9 @@
       "g12-ch8-ex8.5": 4,
       "g12-ch8-ex8.6": 9,
       "g12-ch8-ex8.7": 9,
-      "g12-ch8-ex8.8": 15
+      "g12-ch8-ex8.8": 15,
+      "g12-ch9-ex9.1": 3,
+      "g12-ch9-ex9.2": 2
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -1542,19 +1544,19 @@
       "title": "Applications of Integration",
       "numberedQuestions": 50,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 0,
-      "knownAuthoredTerminalItems": 0,
+      "newlyAuthoredNumbered": 4,
+      "knownAuthoredTerminalItems": 5,
       "exercises": {
         "9.1": {
           "volume": 2,
           "enPdfStart": 100,
           "taPdfStart": 104,
           "numberedQuestions": 3,
-          "terminalItems": null,
+          "terminalItems": 3,
           "questions": {
-            "g12-ch9-ex9.1-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch9-ex9.1-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch9-ex9.1-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch9-ex9.1-q1": {"status": "new", "sourcePdf": {"en": 100, "ta": 104}, "findings": ["The printed list begins at 1.1, omitting the lower bound 1 needed for the partition of the integration interval."]},
+            "g12-ch9-ex9.1-q2": {"status": "new", "sourcePdf": {"en": 100, "ta": 104}, "findings": ["The printed list begins at 1.1, omitting the lower bound 1 needed for the partition of the integration interval."]},
+            "g12-ch9-ex9.1-q3": {"status": "new", "sourcePdf": {"en": 100, "ta": 104}, "findings": ["The printed list begins at 1.1, omitting the lower bound 1 needed for the partition of the integration interval."]}
           }
         },
         "9.2": {
@@ -1562,9 +1564,10 @@
           "enPdfStart": 102,
           "taPdfStart": 106,
           "numberedQuestions": 1,
-          "terminalItems": null,
+          "terminalItems": 2,
           "questions": {
-            "g12-ch9-ex9.2-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch9-ex9.2-q1-i": {"status": "new", "sourcePdf": {"en": 102, "ta": 106}},
+            "g12-ch9-ex9.2-q1-ii": {"status": "new", "sourcePdf": {"en": 102, "ta": 106}}
           }
         },
         "9.3": {
@@ -2113,11 +2116,11 @@
     }
   ],
   "resume": {
-    "exercise": "9.1",
-    "questionId": "g12-ch9-ex9.1-q1",
+    "exercise": "9.3",
+    "questionId": "g12-ch9-ex9.3-q1-i",
     "volume": 2,
-    "enPdfStart": 100,
-    "taPdfStart": 104,
-    "instruction": "Check both Volume II images and verify integration bounds, orientation, units and approximation rules."
+    "enPdfStart": 116,
+    "taPdfStart": 121,
+    "instruction": "Inspect paired page images for radicals and endpoints. Verify antiderivatives, branches, symmetry and any improper endpoint limits independently."
   }
 }

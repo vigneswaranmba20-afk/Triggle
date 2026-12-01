@@ -112,6 +112,7 @@ const chapterTitles={
   6:{en:'Applications of Vector Algebra',ta:'வெக்டர் இயற்கணிதத்தின் பயன்பாடுகள்'},
   7:{en:'Applications of Differential Calculus',ta:'வகை நுண்கணிதத்தின் பயன்பாடுகள்'},
   8:{en:'Differentials and Partial Derivatives',ta:'வகையீடுகள் மற்றும் பகுதி வகைக்கெழுக்கள்'},
+  9:{en:'Applications of Integration',ta:'தொகை நுண்கணிதத்தின் பயன்பாடுகள்'},
 };
 
 function breadcrumb(items){
