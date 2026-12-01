@@ -59,7 +59,8 @@
       "g12-ch6-ex6.8": 4,
       "g12-ch6-ex6.9": 8,
       "g12-ch6-ex6.10": 25,
-      "g12-ch7-ex7.1": 16
+      "g12-ch7-ex7.1": 16,
+      "g12-ch7-ex7.2": 14
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -1126,8 +1127,8 @@
       "title": "Applications of Differential Calculus",
       "numberedQuestions": 85,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 10,
-      "knownAuthoredTerminalItems": 16,
+      "newlyAuthoredNumbered": 20,
+      "knownAuthoredTerminalItems": 30,
       "exercises": {
         "7.1": {
           "volume": 2,
@@ -1159,18 +1160,22 @@
           "enPdfStart": 18,
           "taPdfStart": 19,
           "numberedQuestions": 10,
-          "terminalItems": null,
+          "terminalItems": 14,
           "questions": {
-            "g12-ch7-ex7.2-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.2-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.2-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.2-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.2-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.2-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.2-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.2-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.2-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.2-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch7-ex7.2-q1-i": {"status": "new", "sourcePdf": {"en": 18, "ta": 19}},
+            "g12-ch7-ex7.2-q1-ii": {"status": "new", "sourcePdf": {"en": 18, "ta": 19}, "findings": ["The direct derivative quotient at the given parameter is 0/0. The limiting tangent direction must be checked."]},
+            "g12-ch7-ex7.2-q2": {"status": "new", "sourcePdf": {"en": 18, "ta": 19}},
+            "g12-ch7-ex7.2-q3": {"status": "new", "sourcePdf": {"en": 18, "ta": 19}, "findings": ["English asks for a parallel normal. Tamil asks for a perpendicular tangent. These are equivalent at the same points."]},
+            "g12-ch7-ex7.2-q4": {"status": "new", "sourcePdf": {"en": 18, "ta": 19}},
+            "g12-ch7-ex7.2-q5-i": {"status": "new", "sourcePdf": {"en": 19, "ta": 19}},
+            "g12-ch7-ex7.2-q5-ii": {"status": "new", "sourcePdf": {"en": 19, "ta": 19}},
+            "g12-ch7-ex7.2-q5-iii": {"status": "new", "sourcePdf": {"en": 19, "ta": 19}},
+            "g12-ch7-ex7.2-q5-iv": {"status": "new", "sourcePdf": {"en": 19, "ta": 19}},
+            "g12-ch7-ex7.2-q6": {"status": "new", "sourcePdf": {"en": 19, "ta": 20}},
+            "g12-ch7-ex7.2-q7": {"status": "new", "sourcePdf": {"en": 19, "ta": 20}},
+            "g12-ch7-ex7.2-q8": {"status": "new", "sourcePdf": {"en": 19, "ta": 20}},
+            "g12-ch7-ex7.2-q9": {"status": "new", "sourcePdf": {"en": 19, "ta": 20}},
+            "g12-ch7-ex7.2-q10": {"status": "new", "sourcePdf": {"en": 19, "ta": 20}, "findings": ["When both constants are zero the sole common point is singular and has no unique tangent to either curve."]}
           }
         },
         "7.3": {
@@ -2012,11 +2017,11 @@
     }
   ],
   "resume": {
-    "exercise": "7.2",
-    "questionId": "g12-ch7-ex7.2-q1",
+    "exercise": "7.3",
+    "questionId": "g12-ch7-ex7.3-q1",
     "volume": 2,
-    "enPdfStart": 18,
-    "taPdfStart": 19,
+    "enPdfStart": 25,
+    "taPdfStart": 26,
     "instruction": "Use both Volume II page images. Verify derivatives, domains and the theorem or geometry assumptions exactly."
   }
 }

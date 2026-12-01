@@ -8,7 +8,8 @@ import threading
 
 from playwright.sync_api import expect, sync_playwright
 
-from edition2025.ch7_ex7_1 import SOURCE
+from edition2025.ch7_ex7_1 import SOURCE as EX71
+from edition2025.ch7_ex7_2 import SOURCE as EX72
 from test_ch3_browser import Silent, check_source
 
 
@@ -31,7 +32,7 @@ def run(build):
                 for lang in ('en','ta'):
                     if lang=='ta':
                         page.locator('#language').tap()
-                    check_source(page,SOURCE,lang,width,overflows)
+                    check_source(page,EX71,lang,width,overflows)
                     expect(page.locator('main .meta')).to_contain_text('volume 2' if lang=='en' else 'தொகுதி 2')
                     qid='g12-ch7-ex7.1-q7'
                     page.evaluate('(id) => location.hash = id',qid)
@@ -43,6 +44,12 @@ def run(build):
                     page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
                     assert diagram.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
                     assert ('கி.மீ.' in diagram.get_attribute('alt'))==(lang=='ta')
+                page.locator('.breadcrumb a[href="#chapter-7"]').tap()
+                page.locator('a[href="#ex-7.2"]').tap()
+                expect(page.locator('.exercise-grid a')).to_have_count(14)
+                check_source(page,EX72,'ta',width,overflows)
+                page.locator('#language').tap()
+                check_source(page,EX72,'en',width,overflows)
                 context.close()
             browser.close()
     finally:
@@ -50,7 +57,7 @@ def run(build):
         server.server_close()
     assert not overflows,overflows
     assert not errors,errors
-    print('PASS all 16 Exercise 7.1 routes and the beacon diagram in EN/TA at 320/390/412px.')
+    print('PASS all 30 Exercises 7.1–7.2 routes and the beacon diagram in EN/TA at 320/390/412px.')
 
 
 if __name__=='__main__':

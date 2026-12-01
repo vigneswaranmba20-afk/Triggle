@@ -309,7 +309,7 @@ jobs:
                   expected = Path("cf-release/site/g12-preview/questions.json").read_bytes()
                   assert qbody == expected, f"{base} protected release questions differ from the validated artifact"
                   rows = json.loads(qbody.decode("utf-8"))
-                  assert len(rows) == 550, f"{base} expected 550 questions got {len(rows)}"
+                  assert len(rows) == 564, f"{base} expected 564 questions got {len(rows)}"
                   qlower = {k.lower(): v for k, v in qhdrs.items()}
                   assert "no-store" in qlower.get("cache-control", "").lower()
                   assert "noindex" in qlower.get("x-robots-tag", "").lower()

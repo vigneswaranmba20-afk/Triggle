@@ -432,7 +432,8 @@
       "main": 10,
       "mcq": 0,
       "enPdf": 18,
-      "taPdf": 19
+      "taPdf": 19,
+      "terminal": 14
     },
     {
       "exercise": "7.3",
