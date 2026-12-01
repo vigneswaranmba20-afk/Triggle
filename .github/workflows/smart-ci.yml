@@ -181,7 +181,8 @@ jobs:
     needs: [plan]
     if: needs.plan.outputs.tier == 'major'
     runs-on: ubuntu-24.04
-    timeout-minutes: 35
+    # Cold WebKit dependency installation and the browser suites share this budget.
+    timeout-minutes: 55
     strategy:
       fail-fast: false
       matrix:
@@ -203,9 +204,10 @@ jobs:
           # binary is unnecessary. Keep WebKit on shards 0 and 2.
           if [ "${{ matrix.shard }}" = 0 ] || [ "${{ matrix.shard }}" = 2 ]; then
             # Regional mirror downloads exhausted the entire job before WebKit could run.
-            for source in /etc/apt/sources.list /etc/apt/sources.list.d/ubuntu.sources; do
+            # Hosted images can use mirror+file:/etc/apt/apt-mirrors.txt.
+            for source in /etc/apt/sources.list /etc/apt/sources.list.d/ubuntu.sources /etc/apt/apt-mirrors.txt; do
               [ -f "$source" ] || continue
-              sudo sed -E -i 's|https?://[a-z0-9-]+\.ec2\.archive\.ubuntu\.com/ubuntu|https://archive.ubuntu.com/ubuntu|g' "$source"
+              sudo sed -E -i 's|https?://([a-z0-9-]+\.ec2\.|azure\.)archive\.ubuntu\.com/ubuntu|https://archive.ubuntu.com/ubuntu|g' "$source"
             done
             npx playwright install --with-deps --only-shell chromium webkit
           else
