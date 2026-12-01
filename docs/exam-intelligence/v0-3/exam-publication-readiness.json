@@ -1,0 +1,64 @@
+{
+  "schema_version": "0.3.0",
+  "project": "Exam Intelligence V0.3",
+  "organization": "VER labs",
+  "product": "Samacheer Maths",
+  "generated_at": "2026-12-01T03:30:00Z",
+  "official_policy_inspected": {
+    "authority": "Directorate of Government Examinations (DGE), Government of Tamil Nadu",
+    "policy_url": "https://dge.tn.gov.in/privacy_policy.html",
+    "copyright_clause_summary": "Contents of the DGE website may not be reproduced partially or fully without due permission from DGE, Government of Tamil Nadu. Appropriate source acknowledgement is required when referred to in another publication.",
+    "hyperlink_clause_summary": "Prior permission is required before hyperlinks are directed from any website/portal to dge.tn.gov.in, specifying the nature of content and exact hyperlink wording."
+  },
+  "legal_and_compliance_assessment": {
+    "is_reproduction_authorized_without_permission": false,
+    "may_downloadable_exam_pdfs_be_hosted_independently": false,
+    "does_direct_external_linking_to_dge_require_permission": true,
+    "is_attribution_alone_sufficient_for_reproduction": false,
+    "safe_publishable_analytical_metadata": [
+      "Examination year tags (2024, 2025, 2026) and marks weightage",
+      "Chapter-wise historical distribution and non-verbatim concept tags",
+      "Repeated-appearance badges linked to existing Samacheer Maths textbook exercises",
+      "Compulsory-question concept analysis with historical-only disclaimers"
+    ],
+    "can_original_solutions_be_published_separately": "Yes, as original educational works by VER labs ONLY IF verbatim restricted DGE question text/diagrams are not reproduced without permission AND after human Tamil/math editorial review clears them."
+  },
+  "prominent_existing_production_compliance_finding": {
+    "severity": "HIGH — REQUIRES OWNER / LEGAL REVIEW BEFORE EXPANSION",
+    "affected_production_commit": "3c4e645 (PR #515 — Exam Intelligence V1.0)",
+    "affected_assets_not_modified_in_v0_3": [
+      "site/exam-papers/pdfs/tn-g10-2022-may-maths.pdf through tn-g10-2026-mar-maths.pdf (publicly hosted)",
+      "development/g12/exam-papers/pdfs/tn-g12-2022-may-maths.pdf through tn-g12-2026-mar-maths.pdf (reviewer-protected)",
+      "site/exam-papers/manifest.json direct links to dge.tn.gov.in, apply1.tndge.org, and tnegadge S3 PDFs"
+    ],
+    "recommended_corrective_action": "VER labs / site owner should submit a formal written request to DGE Tamil Nadu for permission to (a) host Mathematics-only extracted question paper PDFs for free student access and (b) link directly to DGE question-bank pages; or, until written permission is granted, evaluate gating/replacing hosted PDFs with non-verbatim analytical metadata and official portal citations.",
+    "v0_3_isolation_guarantee": "No existing production files or V1.0 PDFs were modified or removed during this isolated V0.3 assignment. All V0.3 datasets remain outside the production bundle."
+  },
+  "v1_0_integration_compatibility_spec": {
+    "target_manifest": "site/exam-papers/manifest.json",
+    "compatible_v1_paper_ids": [
+      "tn-dge-g10-2024-mar-maths",
+      "tn-dge-g10-2025-mar-maths",
+      "tn-dge-g10-2026-mar-maths"
+    ],
+    "reserved_hook_mapping": {
+      "intelligence.questions": "exam-mapping-independent-audit-g10.json -> records[]",
+      "intelligence.chapterMappings": "chapter + concept fields per exam_question_id",
+      "intelligence.textbookExerciseRefs": "exam-existing-solution-references-g10.json -> references[]",
+      "intelligence.workedSolutions": "exam-solutions-g10-en.json & exam-solutions-g10-ta.json (after editorial + DGE clearance)",
+      "intelligence.examYearTags": "examination_year + v1_paper_id",
+      "intelligence.marksFilterReady": true,
+      "intelligence.chapterFrequencyAnalysis": "docs/exam-intelligence/v0-2/exam-chapter-weightage-g10.json + V0.3 correction delta"
+    },
+    "production_ui_modified": false,
+    "shared_schemas_modified": false
+  },
+  "publication_clearance_summary": {
+    "v0_3_solutions_publication_cleared": 0,
+    "v0_3_solutions_isolated_in_docs": 57,
+    "blockers": [
+      "Written DGE Tamil Nadu reproduction/hyperlinking permission not yet obtained",
+      "Human Tamil & mathematics editorial review pending on all 57 newly authored solutions and 30 live Tamil step gaps"
+    ]
+  }
+}

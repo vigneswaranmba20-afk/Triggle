@@ -3,7 +3,6 @@
 (() => {
   'use strict';
 
-  const HOSTED_G10_BASE = 'https://samacheermaths.in/site/exam-papers/';
   const mode = document.documentElement.dataset.examMode || 'public';
   const isG12Protected = mode === 'g12-protected';
   const isAndroidApp = Boolean(
@@ -17,6 +16,11 @@
       pageTitle: 'Public Exam Papers — Samacheer Maths',
       pageTitleG12: 'Class 12 Public Exam Papers (Reviewer) — Samacheer Maths',
       home: 'Home',
+      skip: 'Skip to examination papers',
+      classChoice: 'Choose class',
+      paperDetails: 'Paper details',
+      preparation: 'Exam preparation',
+      officialOnly: 'Open the Mathematics paper in the official question bank PDF using the page links above.',
       eyebrow: 'OFFICIAL PUBLIC EXAMINATION LIBRARY',
       eyebrowG12: 'REVIEWER ACCESS · CLASS 12 PUBLIC EXAM PAPERS',
       heading: 'Public Exam Papers',
@@ -54,6 +58,11 @@
       pageTitle: 'பொதுத் தேர்வு வினாத்தாள்கள் — சமச்சீர் கணிதம்',
       pageTitleG12: '12 ஆம் வகுப்பு பொதுத் தேர்வு வினாத்தாள்கள் — சமச்சீர் கணிதம்',
       home: 'முகப்பு',
+      skip: 'வினாத்தாள்களுக்குச் செல்க',
+      classChoice: 'வகுப்பைத் தேர்ந்தெடுக்கவும்',
+      paperDetails: 'வினாத்தாள் விவரங்கள்',
+      preparation: 'தேர்வுத் தயாரிப்பு',
+      officialOnly: 'மேலுள்ள பக்க இணைப்புகள் மூலம் அதிகாரப்பூர்வ வினாத்தாள் வங்கியின் PDF-இல் கணித வினாத்தாளைப் பார்க்கலாம்.',
       eyebrow: 'அரசுப் பொதுத் தேர்வு வினாத்தாள் நூலகம்',
       eyebrowG12: 'மதிப்பாய்வாளர் அணுகல் · 12 ஆம் வகுப்பு வினாத்தாள்கள்',
       heading: 'பொதுத் தேர்வு வினாத்தாள்கள்',
@@ -117,11 +126,7 @@
   const $ = id => document.getElementById(id);
 
   function pdfHrefFor(paper) {
-    const rel = paper.mathsOnlyPdf.path;
-    if (isAndroidApp && !isG12Protected) {
-      return new URL(rel.replace(/^\.\//, ''), HOSTED_G10_BASE).href;
-    }
-    return rel;
+    return paper.mathsOnlyPdf.path;
   }
 
   function syncLangUrl() {
@@ -175,10 +180,10 @@
     const subject = paper.subject[lang] || paper.subject.en;
     const language = paper.language[lang] || paper.language.en;
     const duration = paper.durationLabel[lang] || paper.durationLabel.en;
-    const mathSize = formatBytes(paper.mathsOnlyPdf.fileSizeBytes);
+    const mathSize = formatBytes(paper.mathsOnlyPdf?.fileSizeBytes);
     const officialSize = formatBytes(paper.officialSource.fileSizeBytes);
-    const pdfHref = pdfHrefFor(paper);
-    const filename = paper.mathsOnlyPdf.path.split('/').pop();
+    const pdfHref = isG12Protected ? pdfHrefFor(paper) : '';
+    const filename = pdfHref.split('/').pop();
 
     return `<article class="ep-card" data-paper-id="${escapeHtml(paper.id)}" data-year="${paper.year}">
       <div class="ep-card-head">
@@ -189,14 +194,14 @@
         <h2 class="ep-card-title">${escapeHtml(subject)} · ${escapeHtml(t.paperCode(paper.subject.code))}</h2>
         <p class="ep-card-sub">${escapeHtml(exam)}</p>
       </div>
-      <ul class="ep-meta-list" aria-label="Paper details">
+      <ul class="ep-meta-list" aria-label="${escapeHtml(t.paperDetails)}">
         <li class="ep-meta-pill">${escapeHtml(language)}</li>
         <li class="ep-meta-pill">${escapeHtml(t.marks(paper.marks))}</li>
         <li class="ep-meta-pill">${escapeHtml(duration)}</li>
         <li class="ep-meta-pill">${escapeHtml(t.pages(paper.pageRange.count))}</li>
       </ul>
       <div class="ep-card-actions">
-        <button type="button" class="ep-btn ep-btn-primary" data-view-paper="${escapeHtml(paper.id)}">
+        ${isG12Protected ? `<button type="button" class="ep-btn ep-btn-primary" data-view-paper="${escapeHtml(paper.id)}">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
           <span>${escapeHtml(t.viewPaper)}</span>
         </button>
@@ -204,7 +209,8 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16"/></svg>
           <span>${escapeHtml(t.downloadPdf(mathSize))}</span>
         </a>
-        <a class="ep-btn ep-btn-ghost" href="${escapeHtml(paper.officialSource.pdfUrlWithPage)}" target="_blank" rel="noopener noreferrer">
+        ` : ''}
+        <a class="ep-btn ${isG12Protected ? 'ep-btn-ghost' : 'ep-btn-primary'}" href="${escapeHtml(paper.officialSource.pdfUrlWithPage)}" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7m0-7L10 14M5 7v12h12"/></svg>
           <span>${escapeHtml(t.officialPdf(paper.pageRange.start, paper.pageRange.end, officialSize))}</span>
         </a>
@@ -222,6 +228,9 @@
     const baseHome = isG12Protected ? '../' : '../index.html';
     const homeHref = lang === 'ta' ? `${baseHome}?lang=ta` : baseHome;
     homeLink.href = homeHref;
+    homeLink.setAttribute('aria-label', t.home);
+    document.querySelector('.skip-link').textContent = t.skip;
+    document.querySelector('.ep-grade-tabs').setAttribute('aria-label', t.classChoice);
     brandLink.href = homeHref;
 
     $('epLangEn').classList.toggle('active', lang === 'en');
@@ -288,7 +297,13 @@
     }
 
     $('epAttrTitle').textContent = t.attributionTitle;
-    $('epAttrBody').textContent = t.attributionBody;
+    $('epAttrBody').textContent = isG12Protected ? t.attributionBody : t.officialOnly;
+    const jump = $('epPreparationLink');
+    if (jump) {
+      jump.hidden = activeGrade !== 10;
+      jump.textContent = t.preparation;
+    }
+    window.updateExamIntelligence?.({ language: lang, active: !isG12Protected && activeGrade === 10, manifest });
     $('epAttrPortal').textContent = t.attributionPortal;
     $('epAttrPortal').href = manifest.primarySource?.portalUrl || 'https://apply1.tndge.org/dge-notification/questbank';
     $('epAttrFree').textContent = t.attributionFree;

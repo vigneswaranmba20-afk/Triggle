@@ -1,0 +1,148 @@
+{
+  "schema_version": "0.2.0",
+  "project": "Exam Intelligence V0.2",
+  "organization": "VER labs",
+  "product": "Samacheer Maths",
+  "generated_at": "2026-12-01T01:45:00Z",
+  "overall_status": "PASS",
+  "summary": {
+    "quality_gates_passed": 14,
+    "quality_gates_total": 14,
+    "negative_tests_passed": 6,
+    "negative_tests_total": 6
+  },
+  "quality_gates": [
+    {
+      "gate": "inventory_completeness_138_sub_items",
+      "passed": true,
+      "detail": "index=138, mappings=138"
+    },
+    {
+      "gate": "unique_exam_question_identifiers",
+      "passed": true,
+      "detail": "unique=138/138"
+    },
+    {
+      "gate": "no_duplicate_mappings",
+      "passed": true,
+      "detail": "1:1 mapping_id to exam_question_id"
+    },
+    {
+      "gate": "valid_live_curriculum_references",
+      "passed": true,
+      "detail": "invalid_refs=[]"
+    },
+    {
+      "gate": "accurate_examination_years",
+      "passed": true,
+      "detail": "All 3 target years present"
+    },
+    {
+      "gate": "correct_marks_per_year",
+      "passed": true,
+      "detail": "Each paper = 144 available sub-item marks (100 required)"
+    },
+    {
+      "gate": "internal_choice_accounting",
+      "passed": true,
+      "detail": "2 pairs (4 sub-items) per paper = 6 pairs total"
+    },
+    {
+      "gate": "valid_classification_taxonomy",
+      "passed": true,
+      "detail": "All 138 classifications within A-F taxonomy"
+    },
+    {
+      "gate": "worked_example_origin_provenance",
+      "passed": true,
+      "detail": "Every Category E record cites specific textbook Worked Example"
+    },
+    {
+      "gate": "compulsory_questions_complete",
+      "passed": true,
+      "detail": "6 subjective compulsory (Q28 & Q42 x 3 yrs) + 42 Part I MCQs"
+    },
+    {
+      "gate": "frequency_index_no_inflation",
+      "passed": true,
+      "detail": "All frequency counts strictly deduplicated"
+    },
+    {
+      "gate": "chapter_marks_reconciliation",
+      "passed": true,
+      "detail": "Sum across 8 chapters = 432 available sub-item marks (144 x 3)"
+    },
+    {
+      "gate": "v01_mislabeled_key_rejected",
+      "passed": true,
+      "detail": "2024->2023 mislabeled key rejected"
+    },
+    {
+      "gate": "zero_raw_pdfs_in_repo",
+      "passed": true,
+      "detail": "No PDFs under docs/exam-intelligence/"
+    }
+  ],
+  "negative_tests": [
+    {
+      "test": "neg_2025_q02_functions_vs_relations",
+      "exam_question_id": "tn-g10-2025-q02",
+      "compared_triggle_id": "c10-1-1-6-q7",
+      "rationale": "Functions from B to A (m^n) vs non-empty relations from A to B (2^(mn)-1)",
+      "assigned_classification": "Concept-level match",
+      "guardrail_rejected_exact": true,
+      "guardrail_reason": "numerical_parameters_differ",
+      "passed": true
+    },
+    {
+      "test": "neg_2024_q11_cylinder_vs_cone",
+      "exam_question_id": "tn-g10-2024-q11",
+      "compared_triggle_id": "c10-7-ex7-5-q1",
+      "rationale": "Cylinder (h=4, d=10) vs Cone (h=15, d=16)",
+      "assigned_classification": "Concept-level match",
+      "guardrail_rejected_exact": true,
+      "guardrail_reason": "numerical_parameters_differ",
+      "passed": true
+    },
+    {
+      "test": "neg_2025_q43a_bc8_vs_bc5_6",
+      "exam_question_id": "tn-g10-2025-q43a",
+      "compared_triggle_id": "c10-4-ex4-2-q15",
+      "rationale": "Triangle BC=8, A=60, BD=6 vs BC=5.6, A=40",
+      "assigned_classification": "Textbook worked-example origin",
+      "guardrail_rejected_exact": true,
+      "guardrail_reason": "numerical_parameters_differ",
+      "passed": true
+    },
+    {
+      "test": "neg_2026_q42_different_quadratic_roots",
+      "exam_question_id": "tn-g10-2026-q42",
+      "compared_triggle_id": "c10-3-ex3-14-q3-i",
+      "rationale": "2x^2-3x+1=0 with 1/alpha^2,1/beta^2 vs x^2+6x-4=0 with alpha^2,beta^2",
+      "assigned_classification": "Similar question pattern",
+      "guardrail_rejected_exact": true,
+      "guardrail_reason": "numerical_parameters_differ",
+      "passed": true
+    },
+    {
+      "test": "neg_2026_q43b_dist8_vs_dist5",
+      "exam_question_id": "tn-g10-2026-q43b",
+      "compared_triggle_id": "c10-4-ex4-4-q15",
+      "rationale": "External point 8 cm from centre vs 5 cm from centre",
+      "assigned_classification": "Textbook worked-example origin",
+      "guardrail_rejected_exact": true,
+      "guardrail_reason": "numerical_parameters_differ",
+      "passed": true
+    },
+    {
+      "test": "neg_2024_q42_repunit7_vs_repunit3",
+      "exam_question_id": "tn-g10-2024-q42",
+      "compared_triggle_id": "c10-2-ex2-8-q6-ii",
+      "rationale": "Series 7+77+777+... vs 3+33+333+...",
+      "assigned_classification": "Similar question pattern",
+      "guardrail_rejected_exact": true,
+      "guardrail_reason": "numerical_parameters_differ",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "schema_version": "0.4.0",
+  "project": "Exam Intelligence V0.4",
+  "organization": "VER labs",
+  "product": "Samacheer Maths",
+  "generated_at": "2026-12-01T05:00:00Z",
+  "publication_authorization_status": {
+    "dge_written_permission_obtained": false,
+    "permission_request_sent": false,
+    "permission_request_draft_path": "docs/exam-intelligence/v0-4/DGE_PERMISSION_REQUEST_DRAFT.md",
+    "production_assets_modified_in_v0_4": false,
+    "publication_cleared_exam_items": 0,
+    "mathematical_readiness_vs_publication_authorization": "Strictly separated: mathematical/bilingual technical readiness does NOT authorize public release of verbatim DGE papers or hosted PDFs."
+  },
+  "affected_pdf_inventory": [
+    {
+      "path": "site/exam-papers/pdfs/tn-g10-2022-may-maths.pdf",
+      "grade": 10,
+      "exposure": "public_production_site",
+      "size_bytes": 182652,
+      "compliance_risk": "HIGH — Extracted DGE Tamil Nadu question paper reproduced without documented written permission",
+      "modified_in_v0_4": false
+    },
+    {
+      "path": "site/exam-papers/pdfs/tn-g10-2023-mar-maths.pdf",
+      "grade": 10,
+      "exposure": "public_production_site",
+      "size_bytes": 228513,
+      "compliance_risk": "HIGH — Extracted DGE Tamil Nadu question paper reproduced without documented written permission",
+      "modified_in_v0_4": false
+    },
+    {
+      "path": "site/exam-papers/pdfs/tn-g10-2024-mar-maths.pdf",
+      "grade": 10,
+      "exposure": "public_production_site",
+      "size_bytes": 143484,
+      "compliance_risk": "HIGH — Extracted DGE Tamil Nadu question paper reproduced without documented written permission",
+      "modified_in_v0_4": false
+    },
+    {
+      "path": "site/exam-papers/pdfs/tn-g10-2025-mar-maths.pdf",
+      "grade": 10,
+      "exposure": "public_production_site",
+      "size_bytes": 208476,
+      "compliance_risk": "HIGH — Extracted DGE Tamil Nadu question paper reproduced without documented written permission",
+      "modified_in_v0_4": false
+    },
+    {
+      "path": "site/exam-papers/pdfs/tn-g10-2026-mar-maths.pdf",
+      "grade": 10,
+      "exposure": "public_production_site",
+      "size_bytes": 146425,
+      "compliance_risk": "HIGH — Extracted DGE Tamil Nadu question paper reproduced without documented written permission",
+      "modified_in_v0_4": false
+    },
+    {
+      "path": "development/g12/exam-papers/pdfs/tn-g12-2022-may-maths.pdf",
+      "grade": 12,
+      "exposure": "development_reviewer_branch_directory",
+      "size_bytes": 403117,
+      "compliance_risk": "HIGH — Extracted DGE Tamil Nadu question paper; also subject to active Grade 11/12 freeze",
+      "modified_in_v0_4": false
+    },
+    {
+      "path": "development/g12/exam-papers/pdfs/tn-g12-2023-mar-maths.pdf",
+      "grade": 12,
+      "exposure": "development_reviewer_branch_directory",
+      "size_bytes": 307025,
+      "compliance_risk": "HIGH — Extracted DGE Tamil Nadu question paper; also subject to active Grade 11/12 freeze",
+      "modified_in_v0_4": false
+    },
+    {
+      "path": "development/g12/exam-papers/pdfs/tn-g12-2024-mar-maths.pdf",
+      "grade": 12,
+      "exposure": "development_reviewer_branch_directory",
+      "size_bytes": 385958,
+      "compliance_risk": "HIGH — Extracted DGE Tamil Nadu question paper; also subject to active Grade 11/12 freeze",
+      "modified_in_v0_4": false
+    },
+    {
+      "path": "development/g12/exam-papers/pdfs/tn-g12-2025-mar-maths.pdf",
+      "grade": 12,
+      "exposure": "development_reviewer_branch_directory",
+      "size_bytes": 303265,
+      "compliance_risk": "HIGH — Extracted DGE Tamil Nadu question paper; also subject to active Grade 11/12 freeze",
+      "modified_in_v0_4": false
+    },
+    {
+      "path": "development/g12/exam-papers/pdfs/tn-g12-2026-mar-maths.pdf",
+      "grade": 12,
+      "exposure": "development_reviewer_branch_directory",
+      "size_bytes": 399334,
+      "compliance_risk": "HIGH — Extracted DGE Tamil Nadu question paper; also subject to active Grade 11/12 freeze",
+      "modified_in_v0_4": false
+    }
+  ],
+  "affected_hyperlink_inventory": [
+    {
+      "file": "site/exam-papers/index.html",
+      "line": 64,
+      "url": "https://apply1.tndge.org/dge-notification/questbank",
+      "type": "direct_hyperlink_to_dge_portal"
+    },
+    {
+      "file": "site/exam-papers/exam-papers.js",
+      "line": 293,
+      "url": "https://apply1.tndge.org/dge-notification/questbank",
+      "type": "dynamic_hyperlink_binding"
+    },
+    {
+      "file": "site/exam-papers/manifest.json",
+      "lines": [
+        12,
+        14,
+        15,
+        77,
+        83,
+        84,
+        85,
+        152,
+        158,
+        159,
+        160,
+        227,
+        233,
+        234,
+        235,
+        302,
+        308,
+        309,
+        310,
+        377,
+        383,
+        384,
+        385
+      ],
+      "domains": [
+        "apply1.tndge.org",
+        "www.dge.tn.gov.in",
+        "dge.tn.gov.in",
+        "tnegadge.s3.ap-south-1.amazonaws.com",
+        "tnegadge.s3.amazonaws.com"
+      ],
+      "type": "manifest_source_and_pdf_urls"
+    },
+    {
+      "file": "development/g12/exam-papers/index.html",
+      "line": 59,
+      "url": "https://apply1.tndge.org/dge-notification/questbank",
+      "type": "direct_hyperlink_to_dge_portal"
+    },
+    {
+      "file": "development/g12/exam-papers/manifest.json",
+      "lines": [
+        12,
+        14,
+        15,
+        76,
+        82,
+        83,
+        84,
+        151,
+        157,
+        158,
+        159,
+        226,
+        232,
+        233,
+        234,
+        301,
+        307,
+        308,
+        309,
+        376,
+        382,
+        383,
+        384
+      ],
+      "domains": [
+        "apply1.tndge.org",
+        "www.dge.tn.gov.in",
+        "dge.tn.gov.in",
+        "tnegadge.s3.ap-south-1.amazonaws.com",
+        "tnegadge.s3.amazonaws.com"
+      ],
+      "type": "manifest_source_and_pdf_urls"
+    }
+  ],
+  "technical_plan_to_disable_restricted_downloads_if_required": {
+    "trigger": "If VER labs owner elects to restrict hosted PDFs pending written DGE Tamil Nadu permission.",
+    "steps_for_future_codex_pr": [
+      "1. Add top-level feature flag `pdfDownloadsEnabled: false` and `directDgeHyperlinksEnabled: false` in `site/exam-papers/manifest.json`.",
+      "2. In `site/exam-papers/exam-papers.js`, render plain-text official portal citation (`dge.tn.gov.in`) instead of clickable `<a>` links and hide/disable PDF viewer & download buttons when flags are `false`.",
+      "3. Remove or quarantine `site/exam-papers/pdfs/*.pdf` and `development/g12/exam-papers/pdfs/*.pdf` from public GitHub Pages deployment artifact while keeping checksums/metadata in private archive.",
+      "4. Update `site/tools/test_exam_papers.cjs` to validate metadata-only compliance mode when `pdfDownloadsEnabled === false`."
+    ]
+  },
+  "proposed_metadata_only_exam_intelligence_mode": {
+    "description": "Zero-verbatim-reproduction mode that delivers high educational value immediately without hosting DGE PDFs or reproducing copyrighted exam text.",
+    "permitted_student_facing_features": [
+      "Exam-year appearance badges (e.g., 'Asked in 2024, 2026') attached to existing Samacheer Kalvi textbook exercises.",
+      "Chapter-wise historical marks weightage charts (2024–2026) using corrected V0.4 frequency statistics.",
+      "High-frequency concept tags and compulsory-question skill checklists with historical-only disclaimers.",
+      "Original VER labs practice variations (explicitly labeled as original practice, not past DGE questions)."
+    ],
+    "blocked_until_dge_permission": [
+      "Hosting or serving extracted DGE question paper PDFs.",
+      "Reproducing verbatim DGE exam question text or DGE exam diagrams.",
+      "Publishing direct clickable hyperlinks to dge.tn.gov.in / apply1.tndge.org without prior written hyperlink consent."
+    ]
+  }
+}

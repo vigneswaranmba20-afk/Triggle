@@ -1,0 +1,1942 @@
+{
+  "summary": {
+    "metadata-and-original-solution": 10,
+    "metadata-only": 128
+  },
+  "records": [
+    {
+      "id": "tn-g10-2024-q01",
+      "sourcePdfPage": 18,
+      "sourceFingerprint": "8167ea70f108edf8cda1366d310d58a5a484e8ae25856d48127cae1a7ef1d5b3",
+      "independentAnswerOrOutcome": "3",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "ai-verified-original-explanation",
+      "publication": "metadata-and-original-solution",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": []
+    },
+    {
+      "id": "tn-g10-2024-q02",
+      "sourcePdfPage": 18,
+      "sourceFingerprint": "16d8ff12c721e25bf594baaabcf39718e230f31e20a8079f380fa3842916411a",
+      "independentAnswerOrOutcome": "7",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "ai-verified-original-explanation",
+      "publication": "metadata-and-original-solution",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": []
+    },
+    {
+      "id": "tn-g10-2024-q03",
+      "sourcePdfPage": 18,
+      "sourceFingerprint": "915d819810729747eb1789194881e9c6e93459078f90c4deecda5937cf227461",
+      "independentAnswerOrOutcome": "2520",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "ai-verified-original-explanation",
+      "publication": "metadata-and-original-solution",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": []
+    },
+    {
+      "id": "tn-g10-2024-q04",
+      "sourcePdfPage": 18,
+      "sourceFingerprint": "137e4f62f4f1c82eda2e14c1c66cc863d06cde310d5f406108458c8dc1033141",
+      "independentAnswerOrOutcome": "31*m",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "ai-verified-original-explanation",
+      "publication": "metadata-and-original-solution",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": []
+    },
+    {
+      "id": "tn-g10-2024-q05",
+      "sourcePdfPage": 18,
+      "sourceFingerprint": "3eaaec9eb4425791b715b619686f15b776021efc618e4c83074c32468cb90cd2",
+      "independentAnswerOrOutcome": "16*x**2",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q06",
+      "sourcePdfPage": 19,
+      "sourceFingerprint": "ba1f6ec61d840007d63e6601f208bb35e7d8832e4f9ac70700e6eac419332a4a",
+      "independentAnswerOrOutcome": "straight line if linear coefficients are not both zero",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q07",
+      "sourcePdfPage": 19,
+      "sourceFingerprint": "9cb40cb20504b4e3e307b68edf25cb648f1f07cab8eb54830ffd09c5d02775b1",
+      "independentAnswerOrOutcome": "7/5",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q08",
+      "sourcePdfPage": 19,
+      "sourceFingerprint": "c456ae7ce3c780646479e5f820288f128efdd9440965c15544fbd42c066f0914",
+      "independentAnswerOrOutcome": "2",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q09",
+      "sourcePdfPage": 19,
+      "sourceFingerprint": "8b18532c87ada3b81793c51ffd66084e9be7c03184af158229809e496614f1d7",
+      "independentAnswerOrOutcome": "25",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q10",
+      "sourcePdfPage": 20,
+      "sourceFingerprint": "76f19a8d6a83df725264a8e3844ec58dbd5e735714618c191de1475a850a7326",
+      "independentAnswerOrOutcome": "sec²θ − tan²θ = 1, where cosθ≠0 and a,b≠0",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q11",
+      "sourcePdfPage": 20,
+      "sourceFingerprint": "2dd6258190ff799f957fa6fac9db9dc77f055c09be19a95b4d1dd744ba00ed3b",
+      "independentAnswerOrOutcome": "40*pi",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q12",
+      "sourcePdfPage": 20,
+      "sourceFingerprint": "20e6fdee4757eee4f3c086993765f9a1b9e01e952e189454cc1ec1aa8b28c0af",
+      "independentAnswerOrOutcome": "(3, 1, 2)",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q13",
+      "sourcePdfPage": 20,
+      "sourceFingerprint": "5682cd46b035c7530482a2bffc7e012d72aacbe3302e0f8e66f5f2ebdb3ae916",
+      "independentAnswerOrOutcome": "1.05",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q14",
+      "sourcePdfPage": 21,
+      "sourceFingerprint": "55434284ac4b37fb83981706d0a11ceda509ab2dbd4e5b3e4488e8d5ecdd0352",
+      "independentAnswerOrOutcome": "1",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q15",
+      "sourcePdfPage": 21,
+      "sourceFingerprint": "aafb226cef33e73adb362aa1a5302440bde531a3031386956d5efbeb7c395736",
+      "independentAnswerOrOutcome": "({3, 5}, {2, 4})",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q16",
+      "sourcePdfPage": 21,
+      "sourceFingerprint": "3c4aec7261ae9c40f4f4a8594eb664fbadfcc52d53da678a74d4d09170c448ff",
+      "independentAnswerOrOutcome": "-1",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q17",
+      "sourcePdfPage": 21,
+      "sourceFingerprint": "26d5a458ba9b846503787d0064d6b00514d7c0d032dc2094e2df8dbdc4a8d2a6",
+      "independentAnswerOrOutcome": "[(1, 800), (2, 5), (5, 2), (800, 1)]",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "ai-verified-original-explanation",
+      "publication": "metadata-and-original-solution",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": []
+    },
+    {
+      "id": "tn-g10-2024-q18",
+      "sourcePdfPage": 21,
+      "sourceFingerprint": "6769ae9432e4fafa83a738721757cce3e355f2176c764ee45ad6599509abf4f8",
+      "independentAnswerOrOutcome": "3*x**3*z/(5*y**3)",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q19",
+      "sourcePdfPage": 22,
+      "sourceFingerprint": "f9f371be5f0b29a5855b50170b7f0754cba4459b55f40b799e2c33bf942ff5ce",
+      "independentAnswerOrOutcome": "(-8, -65)",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q20",
+      "sourcePdfPage": 22,
+      "sourceFingerprint": "de77b57354e7d912273729c19398597a175260b08d33c8a8b866caccc8d6ec54",
+      "independentAnswerOrOutcome": "30",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q21",
+      "sourcePdfPage": 22,
+      "sourceFingerprint": "263a8e6cf45c392ec71c9fb3d4392403ed32239ed6c2405058e776b6ca46d8c3",
+      "independentAnswerOrOutcome": "{x: 2, y: -1}",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q22",
+      "sourcePdfPage": 22,
+      "sourceFingerprint": "f47ace86507a27481095fb3d0a9042c699a49fc8670c72dda0985c1649d62234",
+      "independentAnswerOrOutcome": "5*x + 4*y - 3",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q23",
+      "sourcePdfPage": 22,
+      "sourceFingerprint": "cb1f94ad9d6470575c0e3a79e11b2f4e46c39a1f3a31752fe293a70be912a951",
+      "independentAnswerOrOutcome": "Equality where sin(theta)>0; both sides are defined when sin(theta)≠0",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Printed equality needs positive sine; general radical requires an absolute value.",
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q24",
+      "sourcePdfPage": 23,
+      "sourceFingerprint": "982180c96080c458c58d8701cf85769b07a60ea9c679780f5d54688feb828ad6",
+      "independentAnswerOrOutcome": "4158",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q25",
+      "sourcePdfPage": 23,
+      "sourceFingerprint": "3ae4761db5bde1f5f5d49b0eb857820a44a1712a8be8a4f6f28e2aca8ae5d603",
+      "independentAnswerOrOutcome": "500",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q26",
+      "sourcePdfPage": 23,
+      "sourceFingerprint": "70a02bd2b111e275b90254e6fe9f63f33f9e29db1a856cdce63d6ab060736794",
+      "independentAnswerOrOutcome": "(49, 49/85)",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q27",
+      "sourcePdfPage": 23,
+      "sourceFingerprint": "f735ad96e731ffb4c2e8d2af8c37bfb9eaed9fce83fba809e99145e7fb5d8a27",
+      "independentAnswerOrOutcome": "2/7",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q28",
+      "sourcePdfPage": 23,
+      "sourceFingerprint": "ff5912f316771ae7bf0274bdde76210568de7614294bae83731d03cd654e34d3",
+      "independentAnswerOrOutcome": "1",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q29",
+      "sourcePdfPage": 23,
+      "sourceFingerprint": "d93740982a2dfe9478835e6b532a1dc5c3141c09578fc0720ea0358e7f1fc034",
+      "independentAnswerOrOutcome": "[(2, 0), (2, 1), (2, 2), (3, 0), (3, 1), (3, 2)]",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q30",
+      "sourcePdfPage": 24,
+      "sourceFingerprint": "f805efed991467f180629fa7de9fd85e25507a10c0207c253cffb5a58f801b87",
+      "independentAnswerOrOutcome": "[(0, 1), (1, 3), (2, 5), (3, 7)]",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q31",
+      "sourcePdfPage": 24,
+      "sourceFingerprint": "433d0ab2d89b00a80d6446d00f8c245cf907bc17c99a8d64ecd43605cb658a7b",
+      "independentAnswerOrOutcome": "52065",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q32",
+      "sourcePdfPage": 24,
+      "sourceFingerprint": "e0db99976108a303b1ae7a31ab25b67b0124cd8a89d2359b60ff9c06992dcabd",
+      "independentAnswerOrOutcome": "8*x**2 - x + 1",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q33",
+      "sourcePdfPage": 24,
+      "sourceFingerprint": "a51798b7fcc47b06a03c78fcafbd9b0e1722e43ee8cc2159606b92d7bd003d8c",
+      "independentAnswerOrOutcome": "Matrix([[0, 0], [0, 0]])",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q34",
+      "sourcePdfPage": 24,
+      "sourceFingerprint": "d10553298e763937e215fc6555da4380030634a3e3592094ab00eb77efe01a71",
+      "independentAnswerOrOutcome": "AA similarity ⇒ AD/AB=AE/AC ⇒ AD/DB=AE/EC",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending.",
+        "Archived proof or construction not released in V1.1."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q35",
+      "sourcePdfPage": 25,
+      "sourceFingerprint": "1c348a1ace8d1e10ecef662e05c68e2908b3b259079de517564c9be9478296b9",
+      "independentAnswerOrOutcome": "35",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q36",
+      "sourcePdfPage": 25,
+      "sourceFingerprint": "80825a42d7d7225ef71111e7073c6c2e52f5d8d1f7ee33bff57503c1610a0b1a",
+      "independentAnswerOrOutcome": "5*x - 3*y - 8",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q37",
+      "sourcePdfPage": 25,
+      "sourceFingerprint": "fb4ff7b41c5f93eb3c103ff08c6ecc36edc2facfe4273c568c8193cf3f1b8170",
+      "independentAnswerOrOutcome": "200 + 200*sqrt(3)",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q38",
+      "sourcePdfPage": 25,
+      "sourceFingerprint": "c45fdfd33b2bb5946ac876ea0abff26031798f4c19c0f5c4a3081fc65faf42db",
+      "independentAnswerOrOutcome": "48510",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q39",
+      "sourcePdfPage": 25,
+      "sourceFingerprint": "ff5716a8c32c9917ca26c06518f49cc221995f67faacd16d0b6e65d6dd844f69",
+      "independentAnswerOrOutcome": "12",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q40",
+      "sourcePdfPage": 26,
+      "sourceFingerprint": "171debda2b9ebd8b1e613fa56a25b6601eb34ab21255574c51c424bb5c6848ad",
+      "independentAnswerOrOutcome": "20*sqrt(42)/9",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q41",
+      "sourcePdfPage": 26,
+      "sourceFingerprint": "a9be11a0d79b2b31e0449132c3332b463a0983d3ec246ecb988868ba02820839",
+      "independentAnswerOrOutcome": "5/9",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q42",
+      "sourcePdfPage": 26,
+      "sourceFingerprint": "0e3e71289dd0c07e4d14af3e9039be77dc96f0fcb8252a9349191692aff80504",
+      "independentAnswerOrOutcome": "70*10**n/81 - 7*n/9 - 70/81",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q43a",
+      "sourcePdfPage": 26,
+      "sourceFingerprint": "1c24e22da8aaf069de523a1357f59b6b82fc7e9368079dc341ed679e9cde56d2",
+      "independentAnswerOrOutcome": "Point2D(sqrt(36 - 3025*tan(7*pi/36)**2/64), 55*tan(7*pi/36)/8)",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Existing drawing has inconsistent scale and vertex placement.",
+        "Full bilingual semantic review pending under the AI gate.",
+        "Archived proof or construction not released in V1.1."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q43b",
+      "sourcePdfPage": 26,
+      "sourceFingerprint": "0beea5a75f7c7f95b5d55b70fe2bd8af9283e414e31cc639789061ff93b0543f",
+      "independentAnswerOrOutcome": "sqrt(55)",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Existing drawing uses incorrect radius-to-distance scale.",
+        "Full bilingual source-wording and original-practice review pending.",
+        "Archived proof or construction not released in V1.1."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q44a",
+      "sourcePdfPage": 27,
+      "sourceFingerprint": "1847016c7f80cdc2667bacbe92b23f3c367e059eeb563b116ea03aba08a69245",
+      "independentAnswerOrOutcome": "[-1, 3]",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2024-q44b",
+      "sourcePdfPage": 27,
+      "sourceFingerprint": "d631961f8db6255042975c86981dca2cdd1f7b73e8e3eb748a4a4b106a68b268",
+      "independentAnswerOrOutcome": "(8, 4)",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q01",
+      "sourcePdfPage": 84,
+      "sourceFingerprint": "400ae842efd1ae5dc0057865fc2ecef3bb0229a0d7b190ae1ad5acea625ee0a4",
+      "independentAnswerOrOutcome": "[4, 9, 25, 49, 121]",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "ai-verified-original-explanation",
+      "publication": "metadata-and-original-solution",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": []
+    },
+    {
+      "id": "tn-g10-2025-q02",
+      "sourcePdfPage": 84,
+      "sourceFingerprint": "fea7f7c50a08975dda2c2afd3e8ad959ed48ccb5f6d7670c444ea9f4f0d4dea1",
+      "independentAnswerOrOutcome": "m^n by m independent choices for each of n inputs",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q03",
+      "sourcePdfPage": 84,
+      "sourceFingerprint": "aa74961547cb80ba569b1c1bd58a0b6511cb4f4d2703c24728b1ab4d9e06079a",
+      "independentAnswerOrOutcome": "0 <= r < b by Euclidean division, b>0",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q04",
+      "sourcePdfPage": 84,
+      "sourceFingerprint": "8d949863fddb0717dd03c26c5c410305e8a7170820fa7c4bba86ec2a06762d3d",
+      "independentAnswerOrOutcome": "0",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q05",
+      "sourcePdfPage": 84,
+      "sourceFingerprint": "33c223566d19b9f73a3c091b61eeb349404f03ebe36016704cc360ba2a4796e9",
+      "independentAnswerOrOutcome": "5",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q06",
+      "sourcePdfPage": 85,
+      "sourceFingerprint": "c8433f911b02fcc14631b88c43347ea3e91a2fa934e4c3305a8d7730f1ec5cab",
+      "independentAnswerOrOutcome": "(1, 2)",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q07",
+      "sourcePdfPage": 85,
+      "sourceFingerprint": "e02dfaf19fa744c3581de3c7ebb295f40269d7f3d33875afff36e4ea6e2ad771",
+      "independentAnswerOrOutcome": "radius to point of contact",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q08",
+      "sourcePdfPage": 85,
+      "sourceFingerprint": "a1dc2196ec8516012390349534a808689828db67ca3ef2f6a47615cf00451867",
+      "independentAnswerOrOutcome": "7*x - 3*y",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q09",
+      "sourcePdfPage": 85,
+      "sourceFingerprint": "3886454ad0f5b9922a5e44848e7fec970050264a5992362d2832d2a66a00753e",
+      "independentAnswerOrOutcome": "1",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q10",
+      "sourcePdfPage": 85,
+      "sourceFingerprint": "3236be9c93c34c25e9276ddbe15abb499693d0cc3e6d52e70d38fa032687be86",
+      "independentAnswerOrOutcome": "60",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q11",
+      "sourcePdfPage": 86,
+      "sourceFingerprint": "4b1183c1961fb62e90f91b5b13efa3d7f7152e6fc15e2d7714ffd7e8b88439a0",
+      "independentAnswerOrOutcome": "136*pi",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q12",
+      "sourcePdfPage": 86,
+      "sourceFingerprint": "6b25de2b9d76058d79fa6d2b6ff5b44c5f23a8b4982809a8b9151fe30a0d7c97",
+      "independentAnswerOrOutcome": "4*pi/3",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q13",
+      "sourcePdfPage": 86,
+      "sourceFingerprint": "46d516420be12bef3480cffe5d3455942006fbcffcb5df50b22577f2497e3f40",
+      "independentAnswerOrOutcome": "P(A)>1 is false",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q14",
+      "sourcePdfPage": 86,
+      "sourceFingerprint": "01f5b5905f64165c48ef0aaa8f378cab987d3c626c5b5d40d21e9295f6b2790c",
+      "independentAnswerOrOutcome": "4/5",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q15",
+      "sourcePdfPage": 87,
+      "sourceFingerprint": "edf9102df635f96fc9bb39b23b2805d3705dfda3105cf38da33f891f8e6bd18c",
+      "independentAnswerOrOutcome": "[(1, 2), (1, 3), (1, 5), (1, 7), (2, 2), (2, 3), (2, 5), (2, 7), (3, 2), (3, 3), (3, 5), (3, 7)]",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q16",
+      "sourcePdfPage": 87,
+      "sourceFingerprint": "3e85c5621416e7a8aa21b2ba6a87183b37700a37a0e94465b51925246648ce15",
+      "independentAnswerOrOutcome": "(2*x**2 - 3, 4*x**2 + 4*x - 1)",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q17",
+      "sourcePdfPage": 87,
+      "sourceFingerprint": "df69163a86c9bdc357cd770c0003c5ca70a0c53865d69d39c653146223a74db7",
+      "independentAnswerOrOutcome": "(25, 7)",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q18",
+      "sourcePdfPage": 87,
+      "sourceFingerprint": "e8a2dbb6363ee1a9800d927ddc97a03eaf3b055220a4e44bab76389c298311d2",
+      "independentAnswerOrOutcome": "x**2 + x*y + y**2",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q19",
+      "sourcePdfPage": 87,
+      "sourceFingerprint": "b6d3c17a25cffa5e3183bd3e4225f5dc343f5c1d0052d07c9faf55c69594fd8d",
+      "independentAnswerOrOutcome": "(Matrix([\n[5, 3],\n[5, 9]]), Matrix([\n[4,  2],\n[5, 10]]))",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q20",
+      "sourcePdfPage": 88,
+      "sourceFingerprint": "c1f7af169d7694fc0e4c4adc19cc7713975e002923c82ce5d76e74ef370c064a",
+      "independentAnswerOrOutcome": "9/2",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q21",
+      "sourcePdfPage": 88,
+      "sourceFingerprint": "f1c871511460c948b06f212728d1054fe78344b7e31f78b0954b896ed6f3b9ac",
+      "independentAnswerOrOutcome": "17/2",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q22",
+      "sourcePdfPage": 88,
+      "sourceFingerprint": "a69f7c2f48b37f36663cf1b5aea71592f0802c750a5b93d6d598a23460213618",
+      "independentAnswerOrOutcome": "-1",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q23",
+      "sourcePdfPage": 88,
+      "sourceFingerprint": "ff0fc4e4f21dc201daa2364b6b4027b40b4db0ff0b6de59d3f513368580b5764",
+      "independentAnswerOrOutcome": "150",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q24",
+      "sourcePdfPage": 89,
+      "sourceFingerprint": "0a6ef7dd30f5901849599c8a320672f13c4a75858fc735ed675f34c97b63e4b8",
+      "independentAnswerOrOutcome": "(64, 343)",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q25",
+      "sourcePdfPage": 89,
+      "sourceFingerprint": "3966bff0f9ec9d1248a06b279c5b81f8ecc8c7a738a561b1768725f1c3f371c6",
+      "independentAnswerOrOutcome": "25*pi",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Distinguish the exact area from the 22/7 approximation.",
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q26",
+      "sourcePdfPage": 89,
+      "sourceFingerprint": "237930011381d79f0e9342b57aab2f8c859e1ec9fedee3c91bee2e504f398b43",
+      "independentAnswerOrOutcome": "10",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q27",
+      "sourcePdfPage": 89,
+      "sourceFingerprint": "d8fb7ab9eaef3b7411b5d05454cecd846c29fb3f0eb002d31d7ab591564ad3f6",
+      "independentAnswerOrOutcome": "2/5",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q28",
+      "sourcePdfPage": 89,
+      "sourceFingerprint": "9dc2768513ffb4abfd314c898f779a13de028f2abbe729922bb0844308009fae",
+      "independentAnswerOrOutcome": "[sqrt(2), sqrt(2), sqrt(2), sqrt(2)]",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q29",
+      "sourcePdfPage": 90,
+      "sourceFingerprint": "6fb78a7ff6c2d21854bdf133e5829194b1988d3aa82bbd2ebf3c5c662228a74e",
+      "independentAnswerOrOutcome": "[(2, 2), (3, 2), (5, 2), (7, 2)]",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q30",
+      "sourcePdfPage": 90,
+      "sourceFingerprint": "b85a065f7cdd9717b442115d7b633a39735e9b0bb712d44f50e3d3e1cad0f672",
+      "independentAnswerOrOutcome": "[(2, 0), (4, 1), (6, 2), (10, 4), (12, 5)]",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q31",
+      "sourcePdfPage": 90,
+      "sourceFingerprint": "2eba609eb84d7175e1819d692e38d166963ad23ee31b0d3a61240c83c9fa65ff",
+      "independentAnswerOrOutcome": "{2: 3, 3: 4, 5: 2, 7: 1}",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q32",
+      "sourcePdfPage": 90,
+      "sourceFingerprint": "7332587508a2f4634c63bb5e273e5c6f3198bb607485835a02d6a0a355dbd1e1",
+      "independentAnswerOrOutcome": "3256",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q33",
+      "sourcePdfPage": 91,
+      "sourceFingerprint": "23b7253f109c8c6e3e1b2ac5e2c97e003b7e7f38822a1b022c84fd5db6af82bc",
+      "independentAnswerOrOutcome": "(Matrix([\n[0,  5],\n[9, -4]]), Matrix([\n[0,  5],\n[9, -4]]))",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q34",
+      "sourcePdfPage": 91,
+      "sourceFingerprint": "2c59769d54f7d99eaf97e37a3335a320b7faac66850204b73b1920e85186ce16",
+      "independentAnswerOrOutcome": "Equal altitudes give BD/DC=[ABD]/[ACD]; equal angles give [ABD]/[ACD]=AB/AC",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Existing diagram has a nonparallel auxiliary line.",
+        "Full bilingual source-wording and original-practice review pending.",
+        "Archived proof or construction not released in V1.1."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q35",
+      "sourcePdfPage": 91,
+      "sourceFingerprint": "bd53dbabe19c15467de1fa864c0647e4890ebbe604eaa197efe9b53017e13613",
+      "independentAnswerOrOutcome": "[-5]",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Show why the second algebraic root gives self-intersection.",
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q36",
+      "sourcePdfPage": 91,
+      "sourceFingerprint": "0c72e9236fe0867d7a7b0dffe7e8ed7f29db7653da1cb5b669dbc78c8ec8d993",
+      "independentAnswerOrOutcome": "[3]",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q37",
+      "sourcePdfPage": 91,
+      "sourceFingerprint": "043d90a637c88243ce6df0131e20b18b6fb174d3c621bab938978cf55051fc73",
+      "independentAnswerOrOutcome": "2*u**2 + 2*v**2",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q38",
+      "sourcePdfPage": 91,
+      "sourceFingerprint": "f315d1a875130950c4cb33a07fbb85e46e136d3401dadb5b5291a365e5db9f34",
+      "independentAnswerOrOutcome": "21*pi",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Distinguish exact 21π from the 22/7 approximation.",
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q39",
+      "sourcePdfPage": 92,
+      "sourceFingerprint": "5ff9efe515831774e49f7d7749ea3cfa2605ff8a8bf4e1d303ffb6f00c2370a2",
+      "independentAnswerOrOutcome": "512",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q40",
+      "sourcePdfPage": 92,
+      "sourceFingerprint": "e05da11a6c44def6f613e7f8edf1a912a9aeb6b5548b9cfcf7c7e6641c346bbc",
+      "independentAnswerOrOutcome": "(5, 5/2)",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q41",
+      "sourcePdfPage": 92,
+      "sourceFingerprint": "4c02893d800e99ebe41cb00298cdcd8dc0f85c5657655866ea69ad6f484cf325",
+      "independentAnswerOrOutcome": "(3/13, 1/2, 10/13, 6/13)",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q42",
+      "sourcePdfPage": 92,
+      "sourceFingerprint": "041f7f6c6a141cd12e68e1b884e637f96c5e46b8aff8cc18e9d0e7881f04bf54",
+      "independentAnswerOrOutcome": "-24",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q43a",
+      "sourcePdfPage": 93,
+      "sourceFingerprint": "f9ced5e4dff7273c069fb0a5908efacf847ca88e902ff5190e04dd6326f210ae",
+      "independentAnswerOrOutcome": "Point2D(60/7, 12*sqrt(3)/7)",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Existing vertex and minor-arc midpoint do not lie on the drawn circle.",
+        "Full bilingual source-wording and original-practice review pending.",
+        "Archived proof or construction not released in V1.1."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q43b",
+      "sourcePdfPage": 93,
+      "sourceFingerprint": "097edcadfeb6e6b4a5901e31e39c79e6606db573d3ddb5e23da792dc30b93428",
+      "independentAnswerOrOutcome": "sqrt(105)",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Existing drawing uses incorrect radius-to-distance scale.",
+        "Full bilingual semantic review pending under the AI gate.",
+        "Archived proof or construction not released in V1.1."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q44a",
+      "sourcePdfPage": 93,
+      "sourceFingerprint": "b20b97910e3ac78d8f18c3bd18d8b9355bc5f9075b1ca0bc47e94a4144761325",
+      "independentAnswerOrOutcome": "[4, 5]",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2025-q44b",
+      "sourcePdfPage": 93,
+      "sourceFingerprint": "9cf0eef466ae4e7d8c24a20f9192524465b1d9131883a51894a06bc7437bdaf2",
+      "independentAnswerOrOutcome": "(50, 75, 6)",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q01",
+      "sourcePdfPage": 78,
+      "sourceFingerprint": "a04c8fee5e61ac2f046a3dbdc2e1492e63dfd1b8ead0ee6411b1c57342abfca8",
+      "independentAnswerOrOutcome": "(8, 6)",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "ai-verified-original-explanation",
+      "publication": "metadata-and-original-solution",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": []
+    },
+    {
+      "id": "tn-g10-2026-q02",
+      "sourcePdfPage": 78,
+      "sourceFingerprint": "ed4590ea4fb5d7f89c12affddcf87596dea03fd4bfb5cfe1089a4c0749097922",
+      "independentAnswerOrOutcome": "6*x**2 + 2",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "ai-verified-original-explanation",
+      "publication": "metadata-and-original-solution",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": []
+    },
+    {
+      "id": "tn-g10-2026-q03",
+      "sourcePdfPage": 78,
+      "sourceFingerprint": "f4eb6b13a024cc6e2984d980659cca8e3faaaf8c794ff7c800829d7d8d17ef91",
+      "independentAnswerOrOutcome": "2",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "ai-verified-original-explanation",
+      "publication": "metadata-and-original-solution",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": []
+    },
+    {
+      "id": "tn-g10-2026-q04",
+      "sourcePdfPage": 78,
+      "sourceFingerprint": "cba7eabd04afa3a2cb9e2c05250102c07a57a850f486946d2001e18b294c413b",
+      "independentAnswerOrOutcome": "14280",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q05",
+      "sourcePdfPage": 79,
+      "sourceFingerprint": "b2ccf2de4ce772a4d01c82248d59d8fa5fac234054b3490542035454e070b047",
+      "independentAnswerOrOutcome": "{x: 1, y: 2, z: 3}",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q06",
+      "sourcePdfPage": 79,
+      "sourceFingerprint": "43ba2f2d1fe5246c707d9b30f4288eeba75e24d8a6eb5d1384cc44f5807be32b",
+      "independentAnswerOrOutcome": "(4, 3)",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q07",
+      "sourcePdfPage": 79,
+      "sourceFingerprint": "5e294bc924136aed230b6e513bd100000356c5261ad64bb331b24871dbc310f1",
+      "independentAnswerOrOutcome": "13",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q08",
+      "sourcePdfPage": 80,
+      "sourceFingerprint": "c79a921efcba96ca7f47150b75ebe2b27803e1f3523fa25a5ae1e4927169ea3c",
+      "independentAnswerOrOutcome": "{x: 3, y: 5}",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q09",
+      "sourcePdfPage": 80,
+      "sourceFingerprint": "8fbbc7a82310e7408ee9f22c8dd5d7459e09b69f9b858d8b1e9789bac875a11c",
+      "independentAnswerOrOutcome": "parallel to y-axis",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q10",
+      "sourcePdfPage": 80,
+      "sourceFingerprint": "5e616d08b69db397013dc1822bcf43c70094cd830e73309a189d7f04fe1c75f2",
+      "independentAnswerOrOutcome": "2",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q11",
+      "sourcePdfPage": 80,
+      "sourceFingerprint": "18de807e400848f4ca227eb1732221f60ab11ca03babede4dedd8195a7b63455",
+      "independentAnswerOrOutcome": "4*x",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q12",
+      "sourcePdfPage": 81,
+      "sourceFingerprint": "d27406ecc094c78b8d71a8b5d775024c16465059a191ce42f6e46b9ebb860525",
+      "independentAnswerOrOutcome": "2",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q13",
+      "sourcePdfPage": 81,
+      "sourceFingerprint": "8c9da1efb94dd0f87ea01219a29a3336a38a416ac8b6ad8456280e1f1fb66e26",
+      "independentAnswerOrOutcome": "2",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q14",
+      "sourcePdfPage": 81,
+      "sourceFingerprint": "e90e5a1f01275657600cc7a316af248d9775f160bb4032f1086cee2f3337edc2",
+      "independentAnswerOrOutcome": "p/(p+q+r), p+q+r>0",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "State that the total marble count must be positive.",
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q15",
+      "sourcePdfPage": 82,
+      "sourceFingerprint": "503a3b24b78f9a5383ff270efa2367113955f678522b1c00bbcd4dcee7bbb4bb",
+      "independentAnswerOrOutcome": "([0, 1, 2, 3, 4, 5], [3, 4, 5, 6, 7, 8])",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q16",
+      "sourcePdfPage": 82,
+      "sourceFingerprint": "b7613a65fa870d0be10af1ff72a93672a814ba7bd628776b5cc99324e15cba53",
+      "independentAnswerOrOutcome": "{4}",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q17",
+      "sourcePdfPage": 82,
+      "sourceFingerprint": "14377b256c05a1cc528347176ac23d897752c788f6f0ade21a510d44ddde90b4",
+      "independentAnswerOrOutcome": "7",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q18",
+      "sourcePdfPage": 82,
+      "sourceFingerprint": "e3a1af80999c05b736bf2d434915a32279e96025476cea4ef01390043e691de3",
+      "independentAnswerOrOutcome": "27/2",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q19",
+      "sourcePdfPage": 82,
+      "sourceFingerprint": "a7c6c7471c9bf6e8844a5de667dbc10dd2c3d03b3cf933afd3e481f99d79c241",
+      "independentAnswerOrOutcome": "(x - 4)/(x + 4)",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q20",
+      "sourcePdfPage": 82,
+      "sourceFingerprint": "2d287007768e6c2c5ffd358f542ead3ad161e27202740a320b93a4ea4a5f03aa",
+      "independentAnswerOrOutcome": "[-1/5, 5]",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q21",
+      "sourcePdfPage": 82,
+      "sourceFingerprint": "61f217afadae223ffc3055941230a7685efac8b48c0a8a32c198c96abe392baa",
+      "independentAnswerOrOutcome": "Matrix([[1, 3, 5], [0, 2, 4], [1, 1, 3]])",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q22",
+      "sourcePdfPage": 83,
+      "sourceFingerprint": "5be4d25d5febc59e7b2bdb1b84d808d842f21a39dadf5d5a6f22bce447436e0f",
+      "independentAnswerOrOutcome": "(1/3, 1/3)",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q23",
+      "sourcePdfPage": 83,
+      "sourceFingerprint": "a76ffbc0a5fc7ce28f014e9e31e567a7e4052fa2eab6031d27120c13e1102c30",
+      "independentAnswerOrOutcome": "undefined (vertical line)",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q24",
+      "sourcePdfPage": 83,
+      "sourceFingerprint": "cbd75ebad1e1457ddb31f1adfad32e49b831442b1e23b076fe9e1219556724cd",
+      "independentAnswerOrOutcome": "3*x - 2*y - 12",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q25",
+      "sourcePdfPage": 83,
+      "sourceFingerprint": "b5a306f0d4f6283fb5732c741132a2b02c47b69affe6404c6d0b4a0b1ef0fb26",
+      "independentAnswerOrOutcome": "Equality where sin(theta)>0; both sides are defined when sin(theta)≠0",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Printed equality needs positive sine; general radical requires an absolute value.",
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q26",
+      "sourcePdfPage": 83,
+      "sourceFingerprint": "d6d2907e5ea15452487fb22795e267be60967bd83f7a2b5b84a85d49c3e0dbf8",
+      "independentAnswerOrOutcome": "sqrt(330)/3",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q27",
+      "sourcePdfPage": 83,
+      "sourceFingerprint": "5b8a335264565dfff4d729b67e1ac776e926a4964ae1ae6fbe080607f63ef16b",
+      "independentAnswerOrOutcome": "1/4",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q28",
+      "sourcePdfPage": 83,
+      "sourceFingerprint": "348f6a01bfbd97bb3f2809c0ae660e50b6b43947167515437c500785547a1883",
+      "independentAnswerOrOutcome": "6/pi",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q29",
+      "sourcePdfPage": 84,
+      "sourceFingerprint": "f699252a832514a163a1478e900b4a2987fb2a59c7d3c53aec21bc7e07cc919d",
+      "independentAnswerOrOutcome": "[(0, 3), (1, 3)]",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q30",
+      "sourcePdfPage": 84,
+      "sourceFingerprint": "cd23deac51f69f557cfbef36e26a3e30a8e344a07c54be43b8a171fcee8a9871",
+      "independentAnswerOrOutcome": "(3*x**2, 3*x**2)",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "ai-verified-original-explanation",
+      "publication": "metadata-and-original-solution",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": []
+    },
+    {
+      "id": "tn-g10-2026-q31",
+      "sourcePdfPage": 84,
+      "sourceFingerprint": "cff544c2f379672778d141908c95c6f7fff07ec0a3a5bde344ed2afe9d68b4a0",
+      "independentAnswerOrOutcome": "19264",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q32",
+      "sourcePdfPage": 84,
+      "sourceFingerprint": "8567b1672646afa83f607ca38d00b622e6148864f7f8ca01500d045410d95fa1",
+      "independentAnswerOrOutcome": "10*10**n/27 - n/3 - 10/27",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q33",
+      "sourcePdfPage": 84,
+      "sourceFingerprint": "3883ad139c151981b0a26b4caec3a01034fef186bdc2b916be25676fc6cab80b",
+      "independentAnswerOrOutcome": "(Matrix([\n[52, 43],\n[30,  3]]), Matrix([\n[52, 43],\n[30,  3]]))",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q34",
+      "sourcePdfPage": 85,
+      "sourceFingerprint": "23d24a0ace32472d20a06028bd24ff2ad036a09cebc6593c12d893fe6a8bbae7",
+      "independentAnswerOrOutcome": "Ceva: (AB/AC)(BC/BA)(CA/CB)=1",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Existing diagram places the marked incentre off the intersection.",
+        "Full bilingual semantic review pending under the AI gate.",
+        "Archived proof or construction not released in V1.1."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q35",
+      "sourcePdfPage": 85,
+      "sourceFingerprint": "b666dc5dfc4bd2f960b87e07fb97cf9c4275d1a0261ecc56516e57d1543ebbf8",
+      "independentAnswerOrOutcome": "79",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q36",
+      "sourcePdfPage": 85,
+      "sourceFingerprint": "355f722f280abf790550bf05c33d794db021f141cba65d741a30efebe8cc1ee0",
+      "independentAnswerOrOutcome": "2*x + 5*y + 6",
+      "v06BilingualAudit": "needs_human_semantic_review",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual semantic review pending under the AI gate."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q37",
+      "sourcePdfPage": 85,
+      "sourceFingerprint": "99c0f64433ed0ee913cd90af8a794925e7e6711d84706cde042d3762b2e05edc",
+      "independentAnswerOrOutcome": "200 + 200*sqrt(3)",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q38",
+      "sourcePdfPage": 85,
+      "sourceFingerprint": "0f2e7034175451b47db71b40248b0f4f6446abd9d9dfdfc123073c0c368ae5f8",
+      "independentAnswerOrOutcome": "1056/5",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q39",
+      "sourcePdfPage": 85,
+      "sourceFingerprint": "ade5939cdbffbc97771fb8cd7a190ad9b2ac651da567434bf6a78e50b4db5629",
+      "independentAnswerOrOutcome": "6",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q40",
+      "sourcePdfPage": 86,
+      "sourceFingerprint": "ffafb6c212a89f3ce772ff9d8b5a0c146db4c521cb4733300c3a4dad56c44899",
+      "independentAnswerOrOutcome": "20*sqrt(42)/9",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q41",
+      "sourcePdfPage": 86,
+      "sourceFingerprint": "2b3417f8ebd2d570ae9c16432994a4662d01b13766c756bc3789a1fef2005d1c",
+      "independentAnswerOrOutcome": "2/9",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q42",
+      "sourcePdfPage": 86,
+      "sourceFingerprint": "2a6b011de3b3df4e3e54b7e856b9fd0853aa0ad1f465470f245721439b4f98aa",
+      "independentAnswerOrOutcome": "x**2 - 5*x + 4",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q43a",
+      "sourcePdfPage": 86,
+      "sourceFingerprint": "7d2adcaa38dd36134cffb1b8691ff0267554e6b5bb5a789175677a392cb5e88f",
+      "independentAnswerOrOutcome": "3/5",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full bilingual source-wording and original-practice review pending.",
+        "Archived proof or construction not released in V1.1."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q43b",
+      "sourcePdfPage": 86,
+      "sourceFingerprint": "dd3b76f092962a1841e2a2f7d4beb61156d19bc16b8ddfe669d407aaa349ad28",
+      "independentAnswerOrOutcome": "sqrt(55)",
+      "v06BilingualAudit": "needs_source_verification",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Existing drawing uses incorrect radius-to-distance scale.",
+        "Full bilingual source-wording and original-practice review pending.",
+        "Archived proof or construction not released in V1.1."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q44a",
+      "sourcePdfPage": 87,
+      "sourceFingerprint": "fed0501c9a62d2c379e2e20898b6c60d5526ec7867c10550748e91f1545d5d00",
+      "independentAnswerOrOutcome": "{3: 2}",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    },
+    {
+      "id": "tn-g10-2026-q44b",
+      "sourcePdfPage": 87,
+      "sourceFingerprint": "70d28422a04b2ebf6af2036fecad8fde1304e6e5255ddfa121ea2e736609dbb9",
+      "independentAnswerOrOutcome": "(1/2, 9/2, 15)",
+      "v06BilingualAudit": "pass",
+      "v11BilingualSolution": "held",
+      "publication": "metadata-only",
+      "verbatimExamPermission": false,
+      "humanTeacherApproval": false,
+      "holdReasons": [
+        "Full step-by-step and source-to-presentation review pending."
+      ]
+    }
+  ]
+}

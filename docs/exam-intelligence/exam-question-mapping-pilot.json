@@ -1,0 +1,774 @@
+{
+  "schema_version": "0.1.0",
+  "project": "Exam Intelligence V0.1",
+  "organization": "VER labs",
+  "product": "Samacheer Maths",
+  "generated_at": "2026-12-01T00:58:00Z",
+  "pilot_paper": {
+    "source_inventory_id": "tn-g10-2026-mar-qp-dge",
+    "grade": 10,
+    "examination_board": "Directorate of Government Examinations (DGE), Tamil Nadu",
+    "examination_year": 2026,
+    "examination_session": "March 2026 (Regular Public Examination; Maths exam held 25 March 2026)",
+    "paper_code": "9212",
+    "subject": "Part-III Mathematics",
+    "language": "Bilingual (Tamil & English)",
+    "total_marks": 100,
+    "duration_hours": 3.0,
+    "source_url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf",
+    "compilation_page_range": "77-87 (11 printed pages)",
+    "sha256_prefix": "2d16464b2bb8b360",
+    "exam_structure": {
+      "part_1": {
+        "questions": "1-14",
+        "count": 14,
+        "marks_each": 1,
+        "required": 14,
+        "max_marks": 14,
+        "type": "MCQ (all compulsory)"
+      },
+      "part_2": {
+        "questions": "15-28",
+        "count": 14,
+        "marks_each": 2,
+        "required": 10,
+        "compulsory_question": "28",
+        "max_marks": 20,
+        "type": "Short Answer"
+      },
+      "part_3": {
+        "questions": "29-42",
+        "count": 14,
+        "marks_each": 5,
+        "required": 10,
+        "compulsory_question": "42",
+        "max_marks": 50,
+        "type": "Long Answer"
+      },
+      "part_4": {
+        "questions": "43-44",
+        "count": 2,
+        "marks_each": 8,
+        "required": 2,
+        "internal_choice": true,
+        "max_marks": 16,
+        "type": "Geometry Construction & Graph (either/or)"
+      }
+    }
+  },
+  "classification_taxonomy": [
+    "Exact textbook question match",
+    "Mathematically equivalent question",
+    "Similar question pattern",
+    "Concept-level match",
+    "No verified match"
+  ],
+  "mapping_summary": {
+    "total_paper_questions_extracted": 44,
+    "total_subitems_extracted_including_part4_choices": 46,
+    "mapped_questions_in_pilot": 19,
+    "counts_by_classification": {
+      "Exact textbook question match": 14,
+      "Mathematically equivalent question": 0,
+      "Similar question pattern": 3,
+      "Concept-level match": 2,
+      "No verified match": 0
+    },
+    "chapters_covered": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+    ],
+    "parts_covered": [
+      "Part I",
+      "Part II",
+      "Part III",
+      "Part IV"
+    ],
+    "note_on_worked_examples": "Per Triggle product policy (2026-11-11), student-facing Triggle exposes Exercises and Unit Exercises only (Worked Examples are archived, not student-facing). Consequently, exam questions lifted verbatim from textbook Worked Examples (e.g., Q37, Q41, Q43b) are classified honestly against the closest live student-facing exercise in site/data/ rather than falsely marked as exact exercise matches."
+  },
+  "extracted_paper_questions": [
+    {
+      "q_no": "1",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter_guess": 1,
+      "summary_en": "Identity function {(a, 8), (6, b)} -> values of a and b"
+    },
+    {
+      "q_no": "2",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter_guess": 1,
+      "summary_en": "Type of function f(x) = (x+1)^3 - (x-1)^3"
+    },
+    {
+      "q_no": "3",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter_guess": 2,
+      "summary_en": "HCF of 65 and 117 expressible as 65m - 117 -> find m"
+    },
+    {
+      "q_no": "4",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter_guess": 2,
+      "summary_en": "Value of (1^3 + 2^3 + ... + 15^3) - (1 + 2 + ... + 15)"
+    },
+    {
+      "q_no": "5",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter_guess": 3,
+      "summary_en": "Solution of x + y - 3z = -6, -7y + 7z = 7, 3z = 9"
+    },
+    {
+      "q_no": "6",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter_guess": 3,
+      "summary_en": "Order of transpose A^T for given 3x4 matrix A"
+    },
+    {
+      "q_no": "7",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter_guess": 4,
+      "summary_en": "Two vertical poles 6 m and 11 m, feet 12 m apart -> distance between tops"
+    },
+    {
+      "q_no": "8",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter_guess": 5,
+      "summary_en": "Point of intersection of 3x - y = 4 and x + y = 8"
+    },
+    {
+      "q_no": "9",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter_guess": 5,
+      "summary_en": "Straight line x = 11 is parallel to Y axis"
+    },
+    {
+      "q_no": "10",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter_guess": 6,
+      "summary_en": "If tan(theta) + cot(theta) = 2, find tan^2(theta) + cot^2(theta)"
+    },
+    {
+      "q_no": "11",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter_guess": 7,
+      "summary_en": "Solid sphere radius x cm melted into cone of same radius -> height of cone"
+    },
+    {
+      "q_no": "12",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter_guess": 7,
+      "summary_en": "Sphere radius r1 melted into 8 identical balls radius r2 -> r1 : r2"
+    },
+    {
+      "q_no": "13",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter_guess": 8,
+      "summary_en": "Standard deviation given sum(x^2)=140, sum(x)=28, n=7"
+    },
+    {
+      "q_no": "14",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter_guess": 8,
+      "summary_en": "Probability of red marble from jar with p red, q blue, r green marbles"
+    },
+    {
+      "q_no": "15",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter_guess": 1,
+      "summary_en": "Domain and range of R = {(x, y) | y = x + 3, x in {0,1,2,3,4,5}}"
+    },
+    {
+      "q_no": "16",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter_guess": 1,
+      "summary_en": "Whether R = {(-5,a),(1,a),(3,b)} from X={-5,1,3,4} to Y={a,b,c} is a function"
+    },
+    {
+      "q_no": "17",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter_guess": 2,
+      "summary_en": "Least positive x such that 71 == x (mod 8)"
+    },
+    {
+      "q_no": "18",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter_guess": 2,
+      "summary_en": "Sum to infinity of 9 + 3 + 1 + ..."
+    },
+    {
+      "q_no": "19",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter_guess": 3,
+      "summary_en": "Reduce (x^2 - 16) / (x^2 + 8x + 16) to lowest form"
+    },
+    {
+      "q_no": "20",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter_guess": 3,
+      "summary_en": "Difference between a number and its reciprocal is 24/5; find the number"
+    },
+    {
+      "q_no": "21",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter_guess": 3,
+      "summary_en": "Construct 3x3 matrix with a_ij = |i - 2j|"
+    },
+    {
+      "q_no": "22",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter_guess": 4,
+      "summary_en": "In triangle ABC, AB=5.6, AD=1.4, AC=7.2, AE=1.8 -> show DE || BC"
+    },
+    {
+      "q_no": "23",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter_guess": 5,
+      "summary_en": "Slope of line joining (14, 10) and (14, -6)"
+    },
+    {
+      "q_no": "24",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter_guess": 5,
+      "summary_en": "Equation of straight line with x-intercept 4 and y-intercept -6"
+    },
+    {
+      "q_no": "25",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter_guess": 6,
+      "summary_en": "Prove sqrt((1 + cos theta)/(1 - cos theta)) = cosec theta + cot theta"
+    },
+    {
+      "q_no": "26",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter_guess": 8,
+      "summary_en": "Standard deviation of first 21 natural numbers"
+    },
+    {
+      "q_no": "27",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter_guess": 8,
+      "summary_en": "Die rolled and coin tossed simultaneously -> P(odd number and head)"
+    },
+    {
+      "q_no": "28",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": true,
+      "chapter_guess": 7,
+      "summary_en": "Ratio of volume of a cube to that of largest sphere fitting inside it"
+    },
+    {
+      "q_no": "29",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter_guess": 1,
+      "summary_en": "Let A={x in W|x<2}, B={x in N|1<x<=4}, C={3,5}. Verify A x (B n C) = (A x B) n (A x C)"
+    },
+    {
+      "q_no": "30",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter_guess": 1,
+      "summary_en": "f(x)=x-1, g(x)=3x+1, h(x)=x^2 -> prove (f o g) o h = f o (g o h)"
+    },
+    {
+      "q_no": "31",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter_guess": 2,
+      "summary_en": "Sum of all natural numbers between 300 and 600 divisible by 7"
+    },
+    {
+      "q_no": "32",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter_guess": 2,
+      "summary_en": "Sum to n terms of 3 + 33 + 333 + ..."
+    },
+    {
+      "q_no": "33",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter_guess": 3,
+      "summary_en": "Given A (2x3) and B (3x2), verify (AB)^T = B^T A^T"
+    },
+    {
+      "q_no": "34",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter_guess": 4,
+      "summary_en": "Show that the angle bisectors of a triangle are concurrent"
+    },
+    {
+      "q_no": "35",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter_guess": 5,
+      "summary_en": "Area of quadrilateral with vertices (8,6), (5,11), (-5,12), (-4,3)"
+    },
+    {
+      "q_no": "36",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter_guess": 5,
+      "summary_en": "Equation of altitude through A for triangle with A(-3,0), B(10,-2), C(12,3)"
+    },
+    {
+      "q_no": "37",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter_guess": 6,
+      "summary_en": "Two ships on either side of 200 m lighthouse, elevations 30 deg and 45 deg -> distance"
+    },
+    {
+      "q_no": "38",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter_guess": 7,
+      "summary_en": "Garden roller length 3 m, diameter 2.8 m -> area levelled in 8 revolutions"
+    },
+    {
+      "q_no": "39",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter_guess": 7,
+      "summary_en": "Cone diameter 14 cm, height 8 cm melted into hollow sphere external diameter 10 cm -> internal diameter"
+    },
+    {
+      "q_no": "40",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter_guess": 8,
+      "summary_en": "Coefficient of variation of 24, 26, 33, 37, 29, 31"
+    },
+    {
+      "q_no": "41",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter_guess": 8,
+      "summary_en": "Two dice rolled together -> P(doublet or sum of faces is 4)"
+    },
+    {
+      "q_no": "42",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": true,
+      "chapter_guess": 3,
+      "summary_en": "If alpha, beta are roots of 2x^2 - 3x + 1 = 0, form quadratic with roots 1/alpha^2 and 1/beta^2"
+    },
+    {
+      "q_no": "43(a)",
+      "part": "Part IV",
+      "marks": 8,
+      "compulsory": false,
+      "chapter_guess": 4,
+      "summary_en": "Construct triangle similar to PQR with scale factor 3/5 < 1"
+    },
+    {
+      "q_no": "43(b)",
+      "part": "Part IV",
+      "marks": 8,
+      "compulsory": false,
+      "chapter_guess": 4,
+      "summary_en": "Circle of diameter 6 cm; draw two tangents PA, PB from P 8 cm from centre and measure lengths"
+    },
+    {
+      "q_no": "44(a)",
+      "part": "Part IV",
+      "marks": 8,
+      "compulsory": false,
+      "chapter_guess": 3,
+      "summary_en": "Graph quadratic equation x^2 - 6x + 9 = 0 and state nature of solutions"
+    },
+    {
+      "q_no": "44(b)",
+      "part": "Part IV",
+      "marks": 8,
+      "compulsory": false,
+      "chapter_guess": 3,
+      "summary_en": "Graph y = (1/2)x, identify constant of variation, find y when x=9 and x when y=7.5"
+    }
+  ],
+  "curriculum_mappings": [
+    {
+      "mapping_id": "map-g10-2026-q01",
+      "exam_q_no": "1",
+      "exam_part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "exam_question_text_en": "If {(a, 8), (6, b)} represents an identity function, then the value of a and b are respectively: (a) (8, 6) (b) (8, 8) (c) (6, 8) (d) (6, 6)",
+      "classification": "Exact textbook question match",
+      "triggle_chapter": 1,
+      "triggle_exercise": "1.6",
+      "triggle_question_ids": [
+        "c10-1-1-6-q8"
+      ],
+      "triggle_data_file": "site/data/class-10-chapter-1.js",
+      "evidence": "Verbatim match to Triggle ID c10-1-1-6-q8 (Exercise 1.6 Q8): identical ordered pairs {(a,8),(6,b)}, identical question stem, and identical four MCQ options in identical order."
+    },
+    {
+      "mapping_id": "map-g10-2026-q04",
+      "exam_q_no": "4",
+      "exam_part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "exam_question_text_en": "The value of (1^3 + 2^3 + 3^3 + ... + 15^3) - (1 + 2 + 3 + ... + 15) is: (a) 14400 (b) 14200 (c) 14280 (d) 14520",
+      "classification": "Exact textbook question match",
+      "triggle_chapter": 2,
+      "triggle_exercise": "2.10",
+      "triggle_question_ids": [
+        "c10-2-ex2-10-q15"
+      ],
+      "triggle_data_file": "site/data/textbook-exercises/g10-ch2-ex2-10-and-unit-en.js",
+      "evidence": "Verbatim match to Triggle ID c10-2-ex2-10-q15 (Exercise 2.10 Q15): identical series expression up to n=15 and identical options (A) 14400, (B) 14200, (C) 14280, (D) 14520."
+    },
+    {
+      "mapping_id": "map-g10-2026-q07",
+      "exam_q_no": "7",
+      "exam_part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "exam_question_text_en": "Two poles of heights 6 m and 11 m stand vertically on a plane ground. If the distance between their feet is 12 m, what is the distance between their tops? (a) 13 m (b) 14 m (c) 15 m (d) 12.8 m",
+      "classification": "Exact textbook question match",
+      "triggle_chapter": 4,
+      "triggle_exercise": "4.5",
+      "triggle_question_ids": [
+        "c10-4-ex4-5-q9"
+      ],
+      "triggle_data_file": "site/data/textbook-exercises/g10-ch4-ex4-5.js",
+      "evidence": "Verbatim match to Triggle ID c10-4-ex4-5-q9 (Exercise 4.5 Q9): identical heights (6 m, 11 m), identical base separation (12 m), and identical MCQ options."
+    },
+    {
+      "mapping_id": "map-g10-2026-q11",
+      "exam_q_no": "11",
+      "exam_part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "exam_question_text_en": "A solid sphere of radius x cm is melted and cast into a shape of a solid cone of same radius. The height of the cone is: (a) 3x cm (b) x cm (c) 4x cm (d) 2x cm",
+      "classification": "Exact textbook question match",
+      "triggle_chapter": 7,
+      "triggle_exercise": "7.5",
+      "triggle_question_ids": [
+        "c10-7-ex7-5-q9"
+      ],
+      "triggle_data_file": "site/data/textbook-exercises/g10-ch7-ex7-5.js",
+      "evidence": "Verbatim match to Triggle ID c10-7-ex7-5-q9 (Exercise 7.5 Q9): identical wording, variable radius x cm, and identical options (3x, x, 4x, 2x)."
+    },
+    {
+      "mapping_id": "map-g10-2026-q12",
+      "exam_q_no": "12",
+      "exam_part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "exam_question_text_en": "A spherical ball of radius r1 units is melted to make 8 new identical balls each of radius r2 units. Then r1 : r2 is: (a) 2:1 (b) 1:2 (c) 4:1 (d) 1:4",
+      "classification": "Exact textbook question match",
+      "triggle_chapter": 7,
+      "triggle_exercise": "7.5",
+      "triggle_question_ids": [
+        "c10-7-ex7-5-q12"
+      ],
+      "triggle_data_file": "site/data/textbook-exercises/g10-ch7-ex7-5.js",
+      "evidence": "Verbatim match to Triggle ID c10-7-ex7-5-q12 (Exercise 7.5 Q12): identical parameters (r1, r2, 8 identical balls) and identical ratio options."
+    },
+    {
+      "mapping_id": "map-g10-2026-q14",
+      "exam_q_no": "14",
+      "exam_part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "exam_question_text_en": "The probability of a red marble selected at random from a jar containing p red, q blue and r green marbles is: (a) q/(p+q+r) (b) p/(p+q+r) (c) (p+q)/(p+q+r) (d) (p+r)/(p+q+r)",
+      "classification": "Exact textbook question match",
+      "triggle_chapter": 8,
+      "triggle_exercise": "8.5",
+      "triggle_question_ids": [
+        "c10-8-ex8-5-q10"
+      ],
+      "triggle_data_file": "site/data/textbook-exercises/g10-ch8-ex8-5.js",
+      "evidence": "Verbatim match to Triggle ID c10-8-ex8-5-q10 (Exercise 8.5 Q10): identical symbols (p red, q blue, r green) and identical four fractional options."
+    },
+    {
+      "mapping_id": "map-g10-2026-q17",
+      "exam_q_no": "17",
+      "exam_part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "exam_question_text_en": "Find the least positive value of x such that 71 == x (mod 8).",
+      "classification": "Exact textbook question match",
+      "triggle_chapter": 2,
+      "triggle_exercise": "2.3",
+      "triggle_question_ids": [
+        "c10-2-ex2-3-q1-i"
+      ],
+      "triggle_data_file": "site/data/textbook-exercises/g10-ch2-ex2-3-modular-en.js",
+      "evidence": "Verbatim match to Triggle ID c10-2-ex2-3-q1-i (Exercise 2.3 Q1(i)): identical modular congruence 71 == x (mod 8)."
+    },
+    {
+      "mapping_id": "map-g10-2026-q20",
+      "exam_q_no": "20",
+      "exam_part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "exam_question_text_en": "If the difference between a number and its reciprocal is 24/5, find the number.",
+      "classification": "Exact textbook question match",
+      "triggle_chapter": 3,
+      "triggle_exercise": "3.12",
+      "triggle_question_ids": [
+        "c10-3-ex3-12-q1"
+      ],
+      "triggle_data_file": "site/data/textbook-exercises/g10-ch3-ex3-12-complete-en.js",
+      "evidence": "Verbatim match to Triggle ID c10-3-ex3-12-q1 (Exercise 3.12 Q1): word-for-word identical English and Tamil problem statement with constant 24/5."
+    },
+    {
+      "mapping_id": "map-g10-2026-q26",
+      "exam_q_no": "26",
+      "exam_part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "exam_question_text_en": "Find the Standard Deviation of first 21 natural numbers.",
+      "classification": "Exact textbook question match",
+      "triggle_chapter": 8,
+      "triggle_exercise": "8.1",
+      "triggle_question_ids": [
+        "c10-8-ex8-1-q7"
+      ],
+      "triggle_data_file": "site/data/textbook-exercises/g10-ch8-ex8-1-q5-q10-en.js",
+      "evidence": "Verbatim match to Triggle ID c10-8-ex8-1-q7 (Exercise 8.1 Q7): identical wording and parameter n = 21."
+    },
+    {
+      "mapping_id": "map-g10-2026-q28",
+      "exam_q_no": "28",
+      "exam_part": "Part II",
+      "marks": 2,
+      "compulsory": true,
+      "exam_question_text_en": "Find the ratio of the volume of a cube to that of a largest sphere which exactly fits into the cube.",
+      "classification": "Concept-level match",
+      "triggle_chapter": 7,
+      "triggle_exercise": "7.3 / 7.5",
+      "triggle_question_ids": [
+        "c10-7-ex7-5-q13",
+        "c10-7-ex7-3-q6"
+      ],
+      "triggle_data_file": "site/data/textbook-exercises/g10-ch7-ex7-5.js",
+      "evidence": "Compulsory creative 2-mark question with no exact exercise match in site/data/. Tests Chapter 7 Mensuration inscribed-sphere geometry (cube side a = sphere diameter 2r, giving V_cube : V_sphere = (2r)^3 : (4/3)pi r^3 = 6 : pi), directly related to inscribed sphere/hemisphere concepts in c10-7-ex7-5-q13 (largest sphere cut from cylinder) and c10-7-ex7-3-q6 (cube surmounted by hemisphere)."
+    },
+    {
+      "mapping_id": "map-g10-2026-q29",
+      "exam_q_no": "29",
+      "exam_part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "exam_question_text_en": "Let A = {x in W / x < 2}, B = {x in N / 1 < x <= 4} and C = {3, 5}. Verify that A x (B intersection C) = (A x B) intersection (A x C).",
+      "classification": "Exact textbook question match",
+      "triggle_chapter": 1,
+      "triggle_exercise": "1.1",
+      "triggle_question_ids": [
+        "c10-1-ex1-1-q6-ii"
+      ],
+      "triggle_data_file": "site/data/class-10-ex1-1-2025.js",
+      "evidence": "Visually verified on rendered PDF page 84 (intersection operator confirmed). Verbatim match to Triggle ID c10-1-ex1-1-q6-ii (Exercise 1.1 Q6(ii)): identical sets A, B, C and identical distributive identity over intersection."
+    },
+    {
+      "mapping_id": "map-g10-2026-q32",
+      "exam_q_no": "32",
+      "exam_part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "exam_question_text_en": "Find the sum to n terms of the series: 3 + 33 + 333 + ...",
+      "classification": "Exact textbook question match",
+      "triggle_chapter": 2,
+      "triggle_exercise": "2.8",
+      "triggle_question_ids": [
+        "c10-2-ex2-8-q6-ii"
+      ],
+      "triggle_data_file": "site/data/textbook-exercises/g10-ch2-ex2-8-gp-sum-missing-en.js",
+      "evidence": "Verbatim match to Triggle ID c10-2-ex2-8-q6-ii (Exercise 2.8 Q6(ii)): identical repunit GP sum series 3 + 33 + 333 + ... to n terms."
+    },
+    {
+      "mapping_id": "map-g10-2026-q34",
+      "exam_q_no": "34",
+      "exam_part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "exam_question_text_en": "Show that the angle bisectors of a triangle are concurrent.",
+      "classification": "Exact textbook question match",
+      "triggle_chapter": 4,
+      "triggle_exercise": "4.4",
+      "triggle_question_ids": [
+        "c10-4-ex4-4-q9"
+      ],
+      "triggle_data_file": "site/data/textbook-exercises/g10-ch4-ex4-4.js",
+      "evidence": "Verbatim match to Triggle ID c10-4-ex4-4-q9 (Exercise 4.4 Q9): word-for-word identical English and Tamil proof prompt."
+    },
+    {
+      "mapping_id": "map-g10-2026-q37",
+      "exam_q_no": "37",
+      "exam_part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "exam_question_text_en": "Two ships are sailing in the sea on either sides of a lighthouse. The angle of elevation of the top of the lighthouse as observed from the ships are 30 deg and 45 deg respectively. If the lighthouse is 200 m high, find the distance between two ships. (sqrt(3) = 1.732)",
+      "classification": "Similar question pattern",
+      "triggle_chapter": 6,
+      "triggle_exercise": "6.3",
+      "triggle_question_ids": [
+        "c10-6-ex6-3-q5"
+      ],
+      "triggle_data_file": "site/data/textbook-exercises/g10-ch6-ex6-3-en.js",
+      "evidence": "Same two-ships-on-opposite-sides-of-lighthouse trigonometry structure as c10-6-ex6-3-q5 (Exercise 6.3 Q5), but NOT an exact exercise match: Q37 uses angles of elevation 30 deg & 45 deg and numeric height 200 m (corresponding to textbook Worked Example 6.20, which is excluded from student-facing exercises), whereas Ex 6.3 Q5 uses angles of depression 30 deg & 60 deg and symbolic height h."
+    },
+    {
+      "mapping_id": "map-g10-2026-q40",
+      "exam_q_no": "40",
+      "exam_part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "exam_question_text_en": "Find the coefficient of variation of 24, 26, 33, 37, 29, 31.",
+      "classification": "Exact textbook question match",
+      "triggle_chapter": 8,
+      "triggle_exercise": "8.2",
+      "triggle_question_ids": [
+        "c10-8-ex8-2-q5"
+      ],
+      "triggle_data_file": "site/data/textbook-exercises/g10-ch8-ex8-2-q4-q8-en.js",
+      "evidence": "Verbatim match to Triggle ID c10-8-ex8-2-q5 (Exercise 8.2 Q5): identical six-value dataset {24, 26, 33, 37, 29, 31} in both English and Tamil."
+    },
+    {
+      "mapping_id": "map-g10-2026-q41",
+      "exam_q_no": "41",
+      "exam_part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "exam_question_text_en": "Two dice are rolled together. Find the Probability of getting a doublet or sum of faces as 4.",
+      "classification": "Concept-level match",
+      "triggle_chapter": 8,
+      "triggle_exercise": "8.3 / 8.4",
+      "triggle_question_ids": [
+        "c10-8-ex8-3-q7-i",
+        "c10-8-ex8-4-q6"
+      ],
+      "triggle_data_file": "site/data/textbook-exercises/g10-ch8-ex8-4.js",
+      "evidence": "Combines the doublet event from c10-8-ex8-3-q7-i (Exercise 8.3 Q7(i)) with the addition theorem on two dice from c10-8-ex8-4-q6 (Exercise 8.4 Q6, which asks even on first die or face sum 8). The exact exam prompt originates from textbook Worked Example 8.27 rather than a student-facing exercise."
+    },
+    {
+      "mapping_id": "map-g10-2026-q42",
+      "exam_q_no": "42",
+      "exam_part": "Part III",
+      "marks": 5,
+      "compulsory": true,
+      "exam_question_text_en": "If alpha and beta are the roots of the equation 2x^2 - 3x + 1 = 0, then form a quadratic equation whose roots are 1/alpha^2 and 1/beta^2.",
+      "classification": "Similar question pattern",
+      "triggle_chapter": 3,
+      "triggle_exercise": "3.14",
+      "triggle_question_ids": [
+        "c10-3-ex3-14-q3-i",
+        "c10-3-ex3-14-q3-ii"
+      ],
+      "triggle_data_file": "site/data/textbook-exercises/g10-ch3-ex3-14-complete-en.js",
+      "evidence": "Compulsory 5-mark question following the exact root-transformation method of Exercise 3.14 Q3 (c10-3-ex3-14-q3-i for alpha^2, beta^2 and c10-3-ex3-14-q3-ii for 2/alpha, 2/beta on x^2 + 6x - 4 = 0), but with a different quadratic equation (2x^2 - 3x + 1 = 0) and combined reciprocal-square roots (1/alpha^2, 1/beta^2)."
+    },
+    {
+      "mapping_id": "map-g10-2026-q43b",
+      "exam_q_no": "43(b)",
+      "exam_part": "Part IV",
+      "marks": 8,
+      "compulsory": false,
+      "exam_question_text_en": "Draw a circle of diameter 6 cm from a point P, which is 8 cm away from its centre. Draw two tangents PA and PB to the circle and measure their lengths.",
+      "classification": "Similar question pattern",
+      "triggle_chapter": 4,
+      "triggle_exercise": "4.4",
+      "triggle_question_ids": [
+        "c10-4-ex4-4-q15"
+      ],
+      "triggle_data_file": "site/data/textbook-exercises/g10-ch4-ex4-4.js",
+      "evidence": "Same circle diameter (6 cm, radius 3 cm) and external-point tangent construction procedure as Triggle ID c10-4-ex4-4-q15 (Exercise 4.4 Q15), but distance from centre is 8 cm in the exam (matching textbook Worked Example 4.31) vs. 5 cm in Ex 4.4 Q15. Classified strictly as Similar question pattern rather than exact repetition."
+    },
+    {
+      "mapping_id": "map-g10-2026-q44b",
+      "exam_q_no": "44(b)",
+      "exam_part": "Part IV",
+      "marks": 8,
+      "compulsory": false,
+      "exam_question_text_en": "Graph the following linear function y = (1/2)x. Identify the constant of variation and verify it with the graph. Also (i) find y when x = 9 (ii) find x when y = 7.5.",
+      "classification": "Exact textbook question match",
+      "triggle_chapter": 3,
+      "triggle_exercise": "3.15",
+      "triggle_question_ids": [
+        "c10-3-ex3-15-q3-i",
+        "c10-3-ex3-15-q3-ii"
+      ],
+      "triggle_data_file": "site/data/textbook-exercises/g10-ch3-ex3-15-complete.js",
+      "evidence": "Verbatim match to Triggle IDs c10-3-ex3-15-q3-i and c10-3-ex3-15-q3-ii (Exercise 3.15 Q3): identical linear function y = (1/2)x and identical sub-questions x = 9 and y = 7.5."
+    }
+  ]
+}

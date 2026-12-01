@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 245" width="320" height="245">
+  <!-- Scale 15 px/cm. OA=(375/13, +/-900/13) px and OA·AP=0. -->
+  <g fill="none" stroke-width="2">
+    <circle cx="182.5" cy="122.5" r="97.5" stroke="#746379" stroke-dasharray="5 5"/>
+    <circle cx="15" cy="122.5" r="75" stroke="#334155" transform="translate(70 0)"/>
+    <g transform="translate(70 0)">
+      <path d="M15 122.5H210 M15 122.5L43.84615 53.26923 M15 122.5L43.84615 191.73077" stroke="#334155"/>
+      <path d="M43.84615 53.26923L210 122.5L43.84615 191.73077" stroke="#6E2933"/>
+    </g>
+  </g>
+  <g font-family="system-ui,sans-serif" font-size="15" fill="#181B20">
+    <text x="67" y="142">O</text>
+    <text x="178" y="144">M</text>
+    <text x="290" y="128">P</text>
+    <text x="105" y="45">A</text>
+    <text x="105" y="212">B</text>
+  </g>
+  <g fill="#181B20">
+    <circle cx="85" cy="122.5" r="3"/>
+    <circle cx="182.5" cy="122.5" r="3"/>
+    <circle cx="280" cy="122.5" r="3"/>
+    <circle cx="113.84615" cy="53.26923" r="3"/>
+    <circle cx="113.84615" cy="191.73077" r="3"/>
+  </g>
+</svg>

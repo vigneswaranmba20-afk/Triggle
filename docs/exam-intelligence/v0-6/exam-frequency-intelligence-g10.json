@@ -1,0 +1,1043 @@
+{
+  "schema_version": "0.6.0",
+  "project": "Project Exam Intelligence V0.6 — Mission G (Examination Frequency Intelligence 2024–2026)",
+  "generated_at": "2026-12-01T12:14:23Z",
+  "canonical_payload_sha256": "fc03d562ba339d1bc5301f11c86a309b55b67827fc9cb029ae7c4e8b2862e449",
+  "disclaimer": "Historical examination frequency analysis (2024–2026) only. Never advertise historical patterns as guaranteed future examination questions.",
+  "worked_example_policy": "Worked-example references are preserved strictly as provenance metadata; no student-facing Worked Examples section is restored.",
+  "tn_g10_2026_q35_purge_verified": true,
+  "relationship_classification_counts": {
+    "Concept-level relationship": 12,
+    "Exact textbook exercise match": 78,
+    "Partial textbook exercise match": 3,
+    "Similar mathematical pattern": 4,
+    "Worked-example origin": 41
+  },
+  "marks_distribution_2024_2026": {
+    "1": 42,
+    "2": 42,
+    "5": 42,
+    "8": 12
+  },
+  "chapter_wise_frequency": [
+    {
+      "chapter": 1,
+      "chapter_name_en": "Relations and Functions",
+      "chapter_name_ta": "உறவுகளும் சார்புகளும்",
+      "total_items": 18,
+      "total_marks": 48,
+      "by_year": {
+        "2024": 6,
+        "2025": 6,
+        "2026": 6
+      },
+      "by_marks": {
+        "1": 6,
+        "2": 6,
+        "5": 6
+      },
+      "classifications": {
+        "Concept-level relationship": 1,
+        "Exact textbook exercise match": 9,
+        "Partial textbook exercise match": 2,
+        "Similar mathematical pattern": 1,
+        "Worked-example origin": 5
+      }
+    },
+    {
+      "chapter": 2,
+      "chapter_name_en": "Numbers and Sequences",
+      "chapter_name_ta": "எண்களும் தொடர்வரிசைகளும்",
+      "total_items": 18,
+      "total_marks": 48,
+      "by_year": {
+        "2024": 6,
+        "2025": 6,
+        "2026": 6
+      },
+      "by_marks": {
+        "1": 6,
+        "2": 6,
+        "5": 6
+      },
+      "classifications": {
+        "Concept-level relationship": 2,
+        "Exact textbook exercise match": 11,
+        "Similar mathematical pattern": 1,
+        "Worked-example origin": 4
+      }
+    },
+    {
+      "chapter": 3,
+      "chapter_name_en": "Algebra",
+      "chapter_name_ta": "இயற்கணிதம்",
+      "total_items": 25,
+      "total_marks": 98,
+      "by_year": {
+        "2024": 8,
+        "2025": 8,
+        "2026": 9
+      },
+      "by_marks": {
+        "1": 6,
+        "2": 7,
+        "5": 6,
+        "8": 6
+      },
+      "classifications": {
+        "Concept-level relationship": 1,
+        "Exact textbook exercise match": 17,
+        "Similar mathematical pattern": 1,
+        "Worked-example origin": 6
+      }
+    },
+    {
+      "chapter": 4,
+      "chapter_name_en": "Geometry",
+      "chapter_name_ta": "வடிவியல்",
+      "total_items": 16,
+      "total_marks": 73,
+      "by_year": {
+        "2024": 6,
+        "2025": 5,
+        "2026": 5
+      },
+      "by_marks": {
+        "1": 4,
+        "2": 3,
+        "5": 3,
+        "8": 6
+      },
+      "classifications": {
+        "Concept-level relationship": 2,
+        "Exact textbook exercise match": 8,
+        "Worked-example origin": 6
+      }
+    },
+    {
+      "chapter": 5,
+      "chapter_name_en": "Coordinate Geometry",
+      "chapter_name_ta": "ஆயத்தொலை வடிவியல்",
+      "total_items": 17,
+      "total_marks": 47,
+      "by_year": {
+        "2024": 5,
+        "2025": 6,
+        "2026": 6
+      },
+      "by_marks": {
+        "1": 5,
+        "2": 6,
+        "5": 6
+      },
+      "classifications": {
+        "Exact textbook exercise match": 11,
+        "Partial textbook exercise match": 1,
+        "Similar mathematical pattern": 1,
+        "Worked-example origin": 4
+      }
+    },
+    {
+      "chapter": 6,
+      "chapter_name_en": "Trigonometry",
+      "chapter_name_ta": "முக்கோணவியல்",
+      "total_items": 9,
+      "total_marks": 24,
+      "by_year": {
+        "2024": 3,
+        "2025": 3,
+        "2026": 3
+      },
+      "by_marks": {
+        "1": 3,
+        "2": 3,
+        "5": 3
+      },
+      "classifications": {
+        "Concept-level relationship": 1,
+        "Exact textbook exercise match": 4,
+        "Worked-example origin": 4
+      }
+    },
+    {
+      "chapter": 7,
+      "chapter_name_en": "Mensuration",
+      "chapter_name_ta": "அளவியல்",
+      "total_items": 17,
+      "total_marks": 46,
+      "by_year": {
+        "2024": 6,
+        "2025": 6,
+        "2026": 5
+      },
+      "by_marks": {
+        "1": 6,
+        "2": 5,
+        "5": 6
+      },
+      "classifications": {
+        "Concept-level relationship": 2,
+        "Exact textbook exercise match": 8,
+        "Worked-example origin": 7
+      }
+    },
+    {
+      "chapter": 8,
+      "chapter_name_en": "Statistics and Probability",
+      "chapter_name_ta": "புள்ளியியலும் நிகழ்தகவும்",
+      "total_items": 18,
+      "total_marks": 48,
+      "by_year": {
+        "2024": 6,
+        "2025": 6,
+        "2026": 6
+      },
+      "by_marks": {
+        "1": 6,
+        "2": 6,
+        "5": 6
+      },
+      "classifications": {
+        "Concept-level relationship": 3,
+        "Exact textbook exercise match": 10,
+        "Worked-example origin": 5
+      }
+    }
+  ],
+  "exact_textbook_exercise_repeats": {
+    "c10-8-ex8-2-q5": [
+      {
+        "exam_question_id": "tn-g10-2024-q40",
+        "year": 2024,
+        "question_number": "40",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      },
+      {
+        "exam_question_id": "tn-g10-2026-q40",
+        "year": 2026,
+        "question_number": "40",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ]
+  },
+  "worked_example_origin_repeats_provenance_only": {
+    "Example 4.31": [
+      "tn-g10-2024-q43b",
+      "tn-g10-2026-q43b"
+    ],
+    "Example 6.20": [
+      "tn-g10-2024-q37",
+      "tn-g10-2026-q37"
+    ],
+    "Example 6.9": [
+      "tn-g10-2024-q23",
+      "tn-g10-2026-q25"
+    ]
+  },
+  "repeated_concepts_across_2024_2026": [
+    {
+      "chapter": 1,
+      "concept": "Four representations of a function",
+      "count": 2,
+      "exam_question_ids": [
+        "tn-g10-2024-q30",
+        "tn-g10-2025-q30"
+      ]
+    },
+    {
+      "chapter": 3,
+      "concept": "Quadratic graph and nature of solutions",
+      "count": 2,
+      "exam_question_ids": [
+        "tn-g10-2025-q44a",
+        "tn-g10-2026-q44a"
+      ]
+    },
+    {
+      "chapter": 8,
+      "concept": "Coefficient of variation",
+      "count": 2,
+      "exam_question_ids": [
+        "tn-g10-2024-q40",
+        "tn-g10-2026-q40"
+      ]
+    }
+  ],
+  "verified_textbook_exercise_references_count": 85,
+  "verified_textbook_exercise_references": {
+    "c10-1-1-2-q3": [
+      {
+        "exam_question_id": "tn-g10-2026-q15",
+        "year": 2026,
+        "question_number": "15",
+        "marks": 2,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-1-1-4-q2": [
+      {
+        "exam_question_id": "tn-g10-2025-q30",
+        "year": 2025,
+        "question_number": "30",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-1-1-5-q8": [
+      {
+        "exam_question_id": "tn-g10-2026-q30",
+        "year": 2026,
+        "question_number": "30",
+        "marks": 5,
+        "relationship": "Partial textbook exercise match"
+      }
+    ],
+    "c10-1-1-6-q1": [
+      {
+        "exam_question_id": "tn-g10-2024-q01",
+        "year": 2024,
+        "question_number": "1",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-1-1-6-q11": [
+      {
+        "exam_question_id": "tn-g10-2024-q02",
+        "year": 2024,
+        "question_number": "2",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-1-1-6-q15": [
+      {
+        "exam_question_id": "tn-g10-2026-q02",
+        "year": 2026,
+        "question_number": "2",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-1-1-6-q5": [
+      {
+        "exam_question_id": "tn-g10-2025-q01",
+        "year": 2025,
+        "question_number": "1",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-1-1-6-q8": [
+      {
+        "exam_question_id": "tn-g10-2026-q01",
+        "year": 2026,
+        "question_number": "1",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-1-ex1-1-q2": [
+      {
+        "exam_question_id": "tn-g10-2025-q15",
+        "year": 2025,
+        "question_number": "15",
+        "marks": 2,
+        "relationship": "Partial textbook exercise match"
+      }
+    ],
+    "c10-1-ex1-1-q6-ii": [
+      {
+        "exam_question_id": "tn-g10-2026-q29",
+        "year": 2026,
+        "question_number": "29",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-1-ex1-1-q7-i": [
+      {
+        "exam_question_id": "tn-g10-2025-q29",
+        "year": 2025,
+        "question_number": "29",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-2-ex2-1-q2": [
+      {
+        "exam_question_id": "tn-g10-2025-q17",
+        "year": 2025,
+        "question_number": "17",
+        "marks": 2,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-2-ex2-10-q1": [
+      {
+        "exam_question_id": "tn-g10-2025-q03",
+        "year": 2025,
+        "question_number": "3",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-2-ex2-10-q10": [
+      {
+        "exam_question_id": "tn-g10-2024-q04",
+        "year": 2024,
+        "question_number": "4",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-2-ex2-10-q15": [
+      {
+        "exam_question_id": "tn-g10-2026-q04",
+        "year": 2026,
+        "question_number": "4",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-2-ex2-10-q3": [
+      {
+        "exam_question_id": "tn-g10-2026-q03",
+        "year": 2026,
+        "question_number": "3",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-2-ex2-10-q5": [
+      {
+        "exam_question_id": "tn-g10-2024-q03",
+        "year": 2024,
+        "question_number": "3",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-2-ex2-10-q9": [
+      {
+        "exam_question_id": "tn-g10-2025-q04",
+        "year": 2025,
+        "question_number": "4",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-2-ex2-2-q5": [
+      {
+        "exam_question_id": "tn-g10-2025-q31",
+        "year": 2025,
+        "question_number": "31",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-2-ex2-3-q1-i": [
+      {
+        "exam_question_id": "tn-g10-2026-q17",
+        "year": 2026,
+        "question_number": "17",
+        "marks": 2,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-2-ex2-8-q6-ii": [
+      {
+        "exam_question_id": "tn-g10-2026-q32",
+        "year": 2026,
+        "question_number": "32",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-2-ex2-9-q1-v": [
+      {
+        "exam_question_id": "tn-g10-2025-q32",
+        "year": 2025,
+        "question_number": "32",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-3-ex3-12-q1": [
+      {
+        "exam_question_id": "tn-g10-2026-q20",
+        "year": 2026,
+        "question_number": "20",
+        "marks": 2,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-3-ex3-15-q2-i": [
+      {
+        "exam_question_id": "tn-g10-2024-q44b",
+        "year": 2024,
+        "question_number": "44(b)",
+        "marks": 8,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-3-ex3-15-q2-ii": [
+      {
+        "exam_question_id": "tn-g10-2024-q44b",
+        "year": 2024,
+        "question_number": "44(b)",
+        "marks": 8,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-3-ex3-15-q3-i": [
+      {
+        "exam_question_id": "tn-g10-2026-q44b",
+        "year": 2026,
+        "question_number": "44(b)",
+        "marks": 8,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-3-ex3-15-q3-ii": [
+      {
+        "exam_question_id": "tn-g10-2026-q44b",
+        "year": 2026,
+        "question_number": "44(b)",
+        "marks": 8,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-3-ex3-16-q1-i": [
+      {
+        "exam_question_id": "tn-g10-2025-q44a",
+        "year": 2025,
+        "question_number": "44(a)",
+        "marks": 8,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-3-ex3-16-q1-v": [
+      {
+        "exam_question_id": "tn-g10-2026-q44a",
+        "year": 2026,
+        "question_number": "44(a)",
+        "marks": 8,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-3-ex3-16-q7": [
+      {
+        "exam_question_id": "tn-g10-2024-q44a",
+        "year": 2024,
+        "question_number": "44(a)",
+        "marks": 8,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-3-ex3-17-q3-i": [
+      {
+        "exam_question_id": "tn-g10-2026-q21",
+        "year": 2026,
+        "question_number": "21",
+        "marks": 2,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-3-ex3-19-q12": [
+      {
+        "exam_question_id": "tn-g10-2026-q33",
+        "year": 2026,
+        "question_number": "33",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-3-ex3-19-q13": [
+      {
+        "exam_question_id": "tn-g10-2024-q33",
+        "year": 2024,
+        "question_number": "33",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-3-ex3-20-q12": [
+      {
+        "exam_question_id": "tn-g10-2024-q06",
+        "year": 2024,
+        "question_number": "6",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-3-ex3-20-q14": [
+      {
+        "exam_question_id": "tn-g10-2026-q06",
+        "year": 2026,
+        "question_number": "6",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-3-ex3-20-q17": [
+      {
+        "exam_question_id": "tn-g10-2025-q06",
+        "year": 2025,
+        "question_number": "6",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-3-ex3-20-q2": [
+      {
+        "exam_question_id": "tn-g10-2026-q05",
+        "year": 2026,
+        "question_number": "5",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-3-ex3-20-q3": [
+      {
+        "exam_question_id": "tn-g10-2025-q05",
+        "year": 2025,
+        "question_number": "5",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-3-ex3-20-q8": [
+      {
+        "exam_question_id": "tn-g10-2024-q05",
+        "year": 2024,
+        "question_number": "5",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-3-ex3-5-q1-i": [
+      {
+        "exam_question_id": "tn-g10-2024-q18",
+        "year": 2024,
+        "question_number": "18",
+        "marks": 2,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-3-ex3-6-q1-iii": [
+      {
+        "exam_question_id": "tn-g10-2025-q18",
+        "year": 2025,
+        "question_number": "18",
+        "marks": 2,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-4-ex4-2-q11": [
+      {
+        "exam_question_id": "tn-g10-2024-q43a",
+        "year": 2024,
+        "question_number": "43(a)",
+        "marks": 8,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-4-ex4-3-q1": [
+      {
+        "exam_question_id": "tn-g10-2024-q20",
+        "year": 2024,
+        "question_number": "20",
+        "marks": 2,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-4-ex4-4-q14": [
+      {
+        "exam_question_id": "tn-g10-2025-q43b",
+        "year": 2025,
+        "question_number": "43(b)",
+        "marks": 8,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-4-ex4-4-q9": [
+      {
+        "exam_question_id": "tn-g10-2026-q34",
+        "year": 2026,
+        "question_number": "34",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-4-ex4-5-q11": [
+      {
+        "exam_question_id": "tn-g10-2025-q07",
+        "year": 2025,
+        "question_number": "7",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-4-ex4-5-q12": [
+      {
+        "exam_question_id": "tn-g10-2024-q08",
+        "year": 2024,
+        "question_number": "8",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-4-ex4-5-q6": [
+      {
+        "exam_question_id": "tn-g10-2024-q07",
+        "year": 2024,
+        "question_number": "7",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-4-ex4-5-q9": [
+      {
+        "exam_question_id": "tn-g10-2026-q07",
+        "year": 2026,
+        "question_number": "7",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-5-ex5-1-q5-i": [
+      {
+        "exam_question_id": "tn-g10-2024-q35",
+        "year": 2024,
+        "question_number": "35",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-5-ex5-1-q6": [
+      {
+        "exam_question_id": "tn-g10-2025-q35",
+        "year": 2025,
+        "question_number": "35",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-5-ex5-1-q7": [
+      {
+        "exam_question_id": "tn-g10-2024-q21",
+        "year": 2024,
+        "question_number": "21",
+        "marks": 2,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-5-ex5-2-q7": [
+      {
+        "exam_question_id": "tn-g10-2025-q21",
+        "year": 2025,
+        "question_number": "21",
+        "marks": 2,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-5-ex5-3-q10": [
+      {
+        "exam_question_id": "tn-g10-2024-q22",
+        "year": 2024,
+        "question_number": "22",
+        "marks": 2,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-5-ex5-3-q12-i": [
+      {
+        "exam_question_id": "tn-g10-2026-q24",
+        "year": 2026,
+        "question_number": "24",
+        "marks": 2,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-5-ex5-4-q7": [
+      {
+        "exam_question_id": "tn-g10-2026-q36",
+        "year": 2026,
+        "question_number": "36",
+        "marks": 5,
+        "relationship": "Partial textbook exercise match"
+      }
+    ],
+    "c10-5-ex5-4-q8": [
+      {
+        "exam_question_id": "tn-g10-2024-q36",
+        "year": 2024,
+        "question_number": "36",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-5-ex5-5-q1": [
+      {
+        "exam_question_id": "tn-g10-2024-q09",
+        "year": 2024,
+        "question_number": "9",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-5-ex5-5-q3": [
+      {
+        "exam_question_id": "tn-g10-2026-q09",
+        "year": 2026,
+        "question_number": "9",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-5-ex5-5-q5": [
+      {
+        "exam_question_id": "tn-g10-2026-q08",
+        "year": 2026,
+        "question_number": "8",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-5-ex5-5-q7": [
+      {
+        "exam_question_id": "tn-g10-2025-q09",
+        "year": 2025,
+        "question_number": "9",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-6-ex6-1-q6-ii": [
+      {
+        "exam_question_id": "tn-g10-2025-q37",
+        "year": 2025,
+        "question_number": "37",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-6-ex6-3-q1": [
+      {
+        "exam_question_id": "tn-g10-2025-q23",
+        "year": 2025,
+        "question_number": "23",
+        "marks": 2,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-6-ex6-5-q10": [
+      {
+        "exam_question_id": "tn-g10-2025-q10",
+        "year": 2025,
+        "question_number": "10",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-6-ex6-5-q7": [
+      {
+        "exam_question_id": "tn-g10-2024-q10",
+        "year": 2024,
+        "question_number": "10",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-7-ex7-2-q7": [
+      {
+        "exam_question_id": "tn-g10-2025-q24",
+        "year": 2025,
+        "question_number": "24",
+        "marks": 2,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-7-ex7-3-q2": [
+      {
+        "exam_question_id": "tn-g10-2025-q38",
+        "year": 2025,
+        "question_number": "38",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-7-ex7-4-q4": [
+      {
+        "exam_question_id": "tn-g10-2026-q39",
+        "year": 2026,
+        "question_number": "39",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-7-ex7-5-q1": [
+      {
+        "exam_question_id": "tn-g10-2025-q11",
+        "year": 2025,
+        "question_number": "11",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-7-ex7-5-q12": [
+      {
+        "exam_question_id": "tn-g10-2026-q12",
+        "year": 2026,
+        "question_number": "12",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-7-ex7-5-q13": [
+      {
+        "exam_question_id": "tn-g10-2025-q12",
+        "year": 2025,
+        "question_number": "12",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-7-ex7-5-q15": [
+      {
+        "exam_question_id": "tn-g10-2024-q12",
+        "year": 2024,
+        "question_number": "12",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-7-ex7-5-q9": [
+      {
+        "exam_question_id": "tn-g10-2026-q11",
+        "year": 2026,
+        "question_number": "11",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-8-ex8-1-q7": [
+      {
+        "exam_question_id": "tn-g10-2026-q26",
+        "year": 2026,
+        "question_number": "26",
+        "marks": 2,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-8-ex8-2-q5": [
+      {
+        "exam_question_id": "tn-g10-2024-q40",
+        "year": 2024,
+        "question_number": "40",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      },
+      {
+        "exam_question_id": "tn-g10-2026-q40",
+        "year": 2026,
+        "question_number": "40",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-8-ex8-2-q7": [
+      {
+        "exam_question_id": "tn-g10-2025-q40",
+        "year": 2025,
+        "question_number": "40",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-8-ex8-3-q9-i": [
+      {
+        "exam_question_id": "tn-g10-2025-q41",
+        "year": 2025,
+        "question_number": "41",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-8-ex8-3-q9-ii": [
+      {
+        "exam_question_id": "tn-g10-2025-q41",
+        "year": 2025,
+        "question_number": "41",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-8-ex8-3-q9-iii": [
+      {
+        "exam_question_id": "tn-g10-2025-q41",
+        "year": 2025,
+        "question_number": "41",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-8-ex8-3-q9-iv": [
+      {
+        "exam_question_id": "tn-g10-2025-q41",
+        "year": 2025,
+        "question_number": "41",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-8-ex8-4-q6": [
+      {
+        "exam_question_id": "tn-g10-2024-q41",
+        "year": 2024,
+        "question_number": "41",
+        "marks": 5,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-8-ex8-5-q10": [
+      {
+        "exam_question_id": "tn-g10-2026-q14",
+        "year": 2026,
+        "question_number": "14",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-8-ex8-5-q12": [
+      {
+        "exam_question_id": "tn-g10-2024-q14",
+        "year": 2024,
+        "question_number": "14",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-8-ex8-5-q15": [
+      {
+        "exam_question_id": "tn-g10-2025-q14",
+        "year": 2025,
+        "question_number": "14",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ],
+    "c10-8-ex8-5-q9": [
+      {
+        "exam_question_id": "tn-g10-2025-q13",
+        "year": 2025,
+        "question_number": "13",
+        "marks": 1,
+        "relationship": "Exact textbook exercise match"
+      }
+    ]
+  }
+}

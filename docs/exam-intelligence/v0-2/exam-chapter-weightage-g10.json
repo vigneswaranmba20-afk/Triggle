@@ -1,0 +1,612 @@
+{
+  "schema_version": "0.2.0",
+  "project": "Exam Intelligence V0.2",
+  "organization": "VER labs",
+  "product": "Samacheer Maths",
+  "generated_at": "2026-12-01T01:45:00Z",
+  "disclaimer": "Historical observations from 2024-2026 regular DGE SSLC Mathematics papers only. Not a prediction or guarantee of future exam distributions.",
+  "paper_marks_accounting": {
+    "required_attempt_marks_per_paper": 100,
+    "total_available_sub_item_marks_per_paper": 144,
+    "breakdown_per_paper": {
+      "Part I": "14 questions x 1 mark = 14 required / 14 available (all compulsory)",
+      "Part II": "10 of 14 questions x 2 marks = 20 required / 28 available (Q28 compulsory)",
+      "Part III": "10 of 14 questions x 5 marks = 50 required / 70 available (Q42 compulsory)",
+      "Part IV": "2 either/or pairs (4 sub-items) x 8 marks = 16 required / 32 available sub-item marks"
+    }
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "chapter_name": "Relations and Functions",
+      "three_year_totals": {
+        "sub_items_appeared": 18,
+        "total_available_sub_item_marks": 48,
+        "max_attemptable_marks_accounting_internal_choice": 48,
+        "compulsory_appearances": 6,
+        "compulsory_subjective_appearances": 0,
+        "optional_or_choice_appearances": 12,
+        "exact_textbook_repetitions": 11,
+        "mathematically_equivalent_questions": 0,
+        "worked_example_origins": 5,
+        "similar_question_patterns": 1,
+        "creative_or_concept_applications": 1
+      },
+      "frequently_appearing_concepts": [
+        {
+          "concept": "Four representations of a function",
+          "count": 2
+        },
+        {
+          "concept": "Cartesian product cardinality",
+          "count": 1
+        },
+        {
+          "concept": "Bijective function cardinality",
+          "count": 1
+        },
+        {
+          "concept": "Recovering sets from Cartesian product",
+          "count": 1
+        },
+        {
+          "concept": "Commutative composition of functions",
+          "count": 1
+        }
+      ],
+      "by_year": {
+        "2024": {
+          "sub_items_appeared": 6,
+          "total_available_sub_item_marks": 16,
+          "max_attemptable_marks_accounting_internal_choice": 16,
+          "compulsory_questions": 2,
+          "compulsory_marks": 2,
+          "optional_or_choice_questions": 4,
+          "exact_textbook_repetitions": 2,
+          "worked_example_origins": 3,
+          "creative_or_similar_applications": 1
+        },
+        "2025": {
+          "sub_items_appeared": 6,
+          "total_available_sub_item_marks": 16,
+          "max_attemptable_marks_accounting_internal_choice": 16,
+          "compulsory_questions": 2,
+          "compulsory_marks": 2,
+          "optional_or_choice_questions": 4,
+          "exact_textbook_repetitions": 4,
+          "worked_example_origins": 1,
+          "creative_or_similar_applications": 1
+        },
+        "2026": {
+          "sub_items_appeared": 6,
+          "total_available_sub_item_marks": 16,
+          "max_attemptable_marks_accounting_internal_choice": 16,
+          "compulsory_questions": 2,
+          "compulsory_marks": 2,
+          "optional_or_choice_questions": 4,
+          "exact_textbook_repetitions": 5,
+          "worked_example_origins": 1,
+          "creative_or_similar_applications": 0
+        }
+      }
+    },
+    {
+      "chapter": 2,
+      "chapter_name": "Numbers and Sequences",
+      "three_year_totals": {
+        "sub_items_appeared": 18,
+        "total_available_sub_item_marks": 48,
+        "max_attemptable_marks_accounting_internal_choice": 48,
+        "compulsory_appearances": 9,
+        "compulsory_subjective_appearances": 3,
+        "optional_or_choice_appearances": 9,
+        "exact_textbook_repetitions": 11,
+        "mathematically_equivalent_questions": 0,
+        "worked_example_origins": 4,
+        "similar_question_patterns": 1,
+        "creative_or_concept_applications": 2
+      },
+      "frequently_appearing_concepts": [
+        {
+          "concept": "Sum of repunit geometric series",
+          "count": 2
+        },
+        {
+          "concept": "LCM of consecutive integers",
+          "count": 1
+        },
+        {
+          "concept": "Sum of an arithmetic progression",
+          "count": 1
+        },
+        {
+          "concept": "Fundamental Theorem of Arithmetic",
+          "count": 1
+        },
+        {
+          "concept": "Euclid's Division Algorithm / HCF",
+          "count": 1
+        }
+      ],
+      "by_year": {
+        "2024": {
+          "sub_items_appeared": 6,
+          "total_available_sub_item_marks": 16,
+          "max_attemptable_marks_accounting_internal_choice": 16,
+          "compulsory_questions": 4,
+          "compulsory_marks": 9,
+          "optional_or_choice_questions": 2,
+          "exact_textbook_repetitions": 2,
+          "worked_example_origins": 2,
+          "creative_or_similar_applications": 2
+        },
+        "2025": {
+          "sub_items_appeared": 6,
+          "total_available_sub_item_marks": 16,
+          "max_attemptable_marks_accounting_internal_choice": 16,
+          "compulsory_questions": 3,
+          "compulsory_marks": 4,
+          "optional_or_choice_questions": 3,
+          "exact_textbook_repetitions": 5,
+          "worked_example_origins": 0,
+          "creative_or_similar_applications": 1
+        },
+        "2026": {
+          "sub_items_appeared": 6,
+          "total_available_sub_item_marks": 16,
+          "max_attemptable_marks_accounting_internal_choice": 16,
+          "compulsory_questions": 2,
+          "compulsory_marks": 2,
+          "optional_or_choice_questions": 4,
+          "exact_textbook_repetitions": 4,
+          "worked_example_origins": 2,
+          "creative_or_similar_applications": 0
+        }
+      }
+    },
+    {
+      "chapter": 3,
+      "chapter_name": "Algebra",
+      "three_year_totals": {
+        "sub_items_appeared": 25,
+        "total_available_sub_item_marks": 98,
+        "max_attemptable_marks_accounting_internal_choice": 74,
+        "compulsory_appearances": 8,
+        "compulsory_subjective_appearances": 2,
+        "optional_or_choice_appearances": 17,
+        "exact_textbook_repetitions": 17,
+        "mathematically_equivalent_questions": 0,
+        "worked_example_origins": 6,
+        "similar_question_patterns": 1,
+        "creative_or_concept_applications": 1
+      },
+      "frequently_appearing_concepts": [
+        {
+          "concept": "Transpose of matrix product",
+          "count": 2
+        },
+        {
+          "concept": "Quadratic graph and nature of solutions",
+          "count": 2
+        },
+        {
+          "concept": "Completing a perfect square polynomial",
+          "count": 1
+        },
+        {
+          "concept": "Graph of a linear equation",
+          "count": 1
+        },
+        {
+          "concept": "Multiplying rational expressions",
+          "count": 1
+        }
+      ],
+      "by_year": {
+        "2024": {
+          "sub_items_appeared": 8,
+          "total_available_sub_item_marks": 32,
+          "max_attemptable_marks_accounting_internal_choice": 24,
+          "compulsory_questions": 2,
+          "compulsory_marks": 2,
+          "optional_or_choice_questions": 6,
+          "exact_textbook_repetitions": 6,
+          "worked_example_origins": 2,
+          "creative_or_similar_applications": 0
+        },
+        "2025": {
+          "sub_items_appeared": 8,
+          "total_available_sub_item_marks": 32,
+          "max_attemptable_marks_accounting_internal_choice": 24,
+          "compulsory_questions": 3,
+          "compulsory_marks": 7,
+          "optional_or_choice_questions": 5,
+          "exact_textbook_repetitions": 4,
+          "worked_example_origins": 3,
+          "creative_or_similar_applications": 1
+        },
+        "2026": {
+          "sub_items_appeared": 9,
+          "total_available_sub_item_marks": 34,
+          "max_attemptable_marks_accounting_internal_choice": 26,
+          "compulsory_questions": 3,
+          "compulsory_marks": 7,
+          "optional_or_choice_questions": 6,
+          "exact_textbook_repetitions": 7,
+          "worked_example_origins": 1,
+          "creative_or_similar_applications": 1
+        }
+      }
+    },
+    {
+      "chapter": 4,
+      "chapter_name": "Geometry",
+      "three_year_totals": {
+        "sub_items_appeared": 16,
+        "total_available_sub_item_marks": 73,
+        "max_attemptable_marks_accounting_internal_choice": 49,
+        "compulsory_appearances": 4,
+        "compulsory_subjective_appearances": 0,
+        "optional_or_choice_appearances": 12,
+        "exact_textbook_repetitions": 8,
+        "mathematically_equivalent_questions": 0,
+        "worked_example_origins": 6,
+        "similar_question_patterns": 0,
+        "creative_or_concept_applications": 2
+      },
+      "frequently_appearing_concepts": [
+        {
+          "concept": "Tangent construction from external point",
+          "count": 3
+        },
+        {
+          "concept": "Basic Proportionality Theorem",
+          "count": 1
+        },
+        {
+          "concept": "Tangents from an external point",
+          "count": 1
+        },
+        {
+          "concept": "Pythagoras theorem application",
+          "count": 1
+        },
+        {
+          "concept": "Thales Theorem (Basic Proportionality Theorem)",
+          "count": 1
+        }
+      ],
+      "by_year": {
+        "2024": {
+          "sub_items_appeared": 6,
+          "total_available_sub_item_marks": 25,
+          "max_attemptable_marks_accounting_internal_choice": 17,
+          "compulsory_questions": 2,
+          "compulsory_marks": 2,
+          "optional_or_choice_questions": 4,
+          "exact_textbook_repetitions": 4,
+          "worked_example_origins": 1,
+          "creative_or_similar_applications": 1
+        },
+        "2025": {
+          "sub_items_appeared": 5,
+          "total_available_sub_item_marks": 24,
+          "max_attemptable_marks_accounting_internal_choice": 16,
+          "compulsory_questions": 1,
+          "compulsory_marks": 1,
+          "optional_or_choice_questions": 4,
+          "exact_textbook_repetitions": 2,
+          "worked_example_origins": 2,
+          "creative_or_similar_applications": 1
+        },
+        "2026": {
+          "sub_items_appeared": 5,
+          "total_available_sub_item_marks": 24,
+          "max_attemptable_marks_accounting_internal_choice": 16,
+          "compulsory_questions": 1,
+          "compulsory_marks": 1,
+          "optional_or_choice_questions": 4,
+          "exact_textbook_repetitions": 2,
+          "worked_example_origins": 3,
+          "creative_or_similar_applications": 0
+        }
+      }
+    },
+    {
+      "chapter": 5,
+      "chapter_name": "Coordinate Geometry",
+      "three_year_totals": {
+        "sub_items_appeared": 17,
+        "total_available_sub_item_marks": 47,
+        "max_attemptable_marks_accounting_internal_choice": 47,
+        "compulsory_appearances": 5,
+        "compulsory_subjective_appearances": 0,
+        "optional_or_choice_appearances": 12,
+        "exact_textbook_repetitions": 13,
+        "mathematically_equivalent_questions": 0,
+        "worked_example_origins": 3,
+        "similar_question_patterns": 1,
+        "creative_or_concept_applications": 0
+      },
+      "frequently_appearing_concepts": [
+        {
+          "concept": "Area of a quadrilateral from coordinates",
+          "count": 2
+        },
+        {
+          "concept": "Area of a triangle from coordinates",
+          "count": 1
+        },
+        {
+          "concept": "Collinearity of three points",
+          "count": 1
+        },
+        {
+          "concept": "Point-slope form of a straight line",
+          "count": 1
+        },
+        {
+          "concept": "Perpendicular bisector equation",
+          "count": 1
+        }
+      ],
+      "by_year": {
+        "2024": {
+          "sub_items_appeared": 5,
+          "total_available_sub_item_marks": 15,
+          "max_attemptable_marks_accounting_internal_choice": 15,
+          "compulsory_questions": 1,
+          "compulsory_marks": 1,
+          "optional_or_choice_questions": 4,
+          "exact_textbook_repetitions": 5,
+          "worked_example_origins": 0,
+          "creative_or_similar_applications": 0
+        },
+        "2025": {
+          "sub_items_appeared": 6,
+          "total_available_sub_item_marks": 16,
+          "max_attemptable_marks_accounting_internal_choice": 16,
+          "compulsory_questions": 2,
+          "compulsory_marks": 2,
+          "optional_or_choice_questions": 4,
+          "exact_textbook_repetitions": 3,
+          "worked_example_origins": 2,
+          "creative_or_similar_applications": 1
+        },
+        "2026": {
+          "sub_items_appeared": 6,
+          "total_available_sub_item_marks": 16,
+          "max_attemptable_marks_accounting_internal_choice": 16,
+          "compulsory_questions": 2,
+          "compulsory_marks": 2,
+          "optional_or_choice_questions": 4,
+          "exact_textbook_repetitions": 5,
+          "worked_example_origins": 1,
+          "creative_or_similar_applications": 0
+        }
+      }
+    },
+    {
+      "chapter": 6,
+      "chapter_name": "Trigonometry",
+      "three_year_totals": {
+        "sub_items_appeared": 9,
+        "total_available_sub_item_marks": 24,
+        "max_attemptable_marks_accounting_internal_choice": 24,
+        "compulsory_appearances": 3,
+        "compulsory_subjective_appearances": 0,
+        "optional_or_choice_appearances": 6,
+        "exact_textbook_repetitions": 4,
+        "mathematically_equivalent_questions": 0,
+        "worked_example_origins": 4,
+        "similar_question_patterns": 0,
+        "creative_or_concept_applications": 1
+      },
+      "frequently_appearing_concepts": [
+        {
+          "concept": "Trigonometric identity proof",
+          "count": 2
+        },
+        {
+          "concept": "Heights and distances — two ships and lighthouse",
+          "count": 2
+        },
+        {
+          "concept": "Trigonometric identity elimination",
+          "count": 1
+        },
+        {
+          "concept": "Angle of elevation from shadow ratio",
+          "count": 1
+        },
+        {
+          "concept": "Angle of depression — rock and car",
+          "count": 1
+        }
+      ],
+      "by_year": {
+        "2024": {
+          "sub_items_appeared": 3,
+          "total_available_sub_item_marks": 8,
+          "max_attemptable_marks_accounting_internal_choice": 8,
+          "compulsory_questions": 1,
+          "compulsory_marks": 1,
+          "optional_or_choice_questions": 2,
+          "exact_textbook_repetitions": 1,
+          "worked_example_origins": 2,
+          "creative_or_similar_applications": 0
+        },
+        "2025": {
+          "sub_items_appeared": 3,
+          "total_available_sub_item_marks": 8,
+          "max_attemptable_marks_accounting_internal_choice": 8,
+          "compulsory_questions": 1,
+          "compulsory_marks": 1,
+          "optional_or_choice_questions": 2,
+          "exact_textbook_repetitions": 3,
+          "worked_example_origins": 0,
+          "creative_or_similar_applications": 0
+        },
+        "2026": {
+          "sub_items_appeared": 3,
+          "total_available_sub_item_marks": 8,
+          "max_attemptable_marks_accounting_internal_choice": 8,
+          "compulsory_questions": 1,
+          "compulsory_marks": 1,
+          "optional_or_choice_questions": 2,
+          "exact_textbook_repetitions": 0,
+          "worked_example_origins": 2,
+          "creative_or_similar_applications": 1
+        }
+      }
+    },
+    {
+      "chapter": 7,
+      "chapter_name": "Mensuration",
+      "three_year_totals": {
+        "sub_items_appeared": 17,
+        "total_available_sub_item_marks": 46,
+        "max_attemptable_marks_accounting_internal_choice": 46,
+        "compulsory_appearances": 7,
+        "compulsory_subjective_appearances": 1,
+        "optional_or_choice_appearances": 10,
+        "exact_textbook_repetitions": 8,
+        "mathematically_equivalent_questions": 0,
+        "worked_example_origins": 7,
+        "similar_question_patterns": 0,
+        "creative_or_concept_applications": 2
+      },
+      "frequently_appearing_concepts": [
+        {
+          "concept": "Curved surface area of a cylinder",
+          "count": 1
+        },
+        {
+          "concept": "Volume ratio of cylinder, cone, sphere",
+          "count": 1
+        },
+        {
+          "concept": "Total surface area of a hemisphere",
+          "count": 1
+        },
+        {
+          "concept": "Volume of a cylinder from base area",
+          "count": 1
+        },
+        {
+          "concept": "Volume of a frustum of a cone",
+          "count": 1
+        }
+      ],
+      "by_year": {
+        "2024": {
+          "sub_items_appeared": 6,
+          "total_available_sub_item_marks": 16,
+          "max_attemptable_marks_accounting_internal_choice": 16,
+          "compulsory_questions": 2,
+          "compulsory_marks": 2,
+          "optional_or_choice_questions": 4,
+          "exact_textbook_repetitions": 1,
+          "worked_example_origins": 4,
+          "creative_or_similar_applications": 1
+        },
+        "2025": {
+          "sub_items_appeared": 6,
+          "total_available_sub_item_marks": 16,
+          "max_attemptable_marks_accounting_internal_choice": 16,
+          "compulsory_questions": 2,
+          "compulsory_marks": 2,
+          "optional_or_choice_questions": 4,
+          "exact_textbook_repetitions": 4,
+          "worked_example_origins": 2,
+          "creative_or_similar_applications": 0
+        },
+        "2026": {
+          "sub_items_appeared": 5,
+          "total_available_sub_item_marks": 14,
+          "max_attemptable_marks_accounting_internal_choice": 14,
+          "compulsory_questions": 3,
+          "compulsory_marks": 4,
+          "optional_or_choice_questions": 2,
+          "exact_textbook_repetitions": 3,
+          "worked_example_origins": 1,
+          "creative_or_similar_applications": 1
+        }
+      }
+    },
+    {
+      "chapter": 8,
+      "chapter_name": "Statistics and Probability",
+      "three_year_totals": {
+        "sub_items_appeared": 18,
+        "total_available_sub_item_marks": 48,
+        "max_attemptable_marks_accounting_internal_choice": 48,
+        "compulsory_appearances": 6,
+        "compulsory_subjective_appearances": 0,
+        "optional_or_choice_appearances": 12,
+        "exact_textbook_repetitions": 10,
+        "mathematically_equivalent_questions": 0,
+        "worked_example_origins": 5,
+        "similar_question_patterns": 0,
+        "creative_or_concept_applications": 3
+      },
+      "frequently_appearing_concepts": [
+        {
+          "concept": "Coefficient of variation",
+          "count": 2
+        },
+        {
+          "concept": "Addition theorem of probability (two dice)",
+          "count": 2
+        },
+        {
+          "concept": "Bounds of probability",
+          "count": 1
+        },
+        {
+          "concept": "Complementary event probability",
+          "count": 1
+        },
+        {
+          "concept": "Range and coefficient of range",
+          "count": 1
+        }
+      ],
+      "by_year": {
+        "2024": {
+          "sub_items_appeared": 6,
+          "total_available_sub_item_marks": 16,
+          "max_attemptable_marks_accounting_internal_choice": 16,
+          "compulsory_questions": 2,
+          "compulsory_marks": 2,
+          "optional_or_choice_questions": 4,
+          "exact_textbook_repetitions": 3,
+          "worked_example_origins": 2,
+          "creative_or_similar_applications": 1
+        },
+        "2025": {
+          "sub_items_appeared": 6,
+          "total_available_sub_item_marks": 16,
+          "max_attemptable_marks_accounting_internal_choice": 16,
+          "compulsory_questions": 2,
+          "compulsory_marks": 2,
+          "optional_or_choice_questions": 4,
+          "exact_textbook_repetitions": 4,
+          "worked_example_origins": 1,
+          "creative_or_similar_applications": 1
+        },
+        "2026": {
+          "sub_items_appeared": 6,
+          "total_available_sub_item_marks": 16,
+          "max_attemptable_marks_accounting_internal_choice": 16,
+          "compulsory_questions": 2,
+          "compulsory_marks": 2,
+          "optional_or_choice_questions": 4,
+          "exact_textbook_repetitions": 3,
+          "worked_example_origins": 2,
+          "creative_or_similar_applications": 1
+        }
+      }
+    }
+  ]
+}

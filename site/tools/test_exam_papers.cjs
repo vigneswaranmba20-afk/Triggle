@@ -17,7 +17,7 @@ function validateManifest(manifestPath, baseDir, expectedGrade, expectedYears) {
   assert.equal(data.schemaVersion, '1.0.0');
   assert.equal(data.module, 'exam-intelligence-v1');
   assert.equal(data.organization, 'VER labs');
-  assert.equal(data.futureSchemaHooks.v1PublishedIntelligence, false);
+  assert.equal(data.futureSchemaHooks.v1PublishedIntelligence, expectedGrade === 10);
   assert(Array.isArray(data.papers) && data.papers.length === expectedYears.length, 'Unexpected paper count');
 
   const years = data.papers.map(p => p.year);
@@ -41,17 +41,23 @@ function validateManifest(manifestPath, baseDir, expectedGrade, expectedYears) {
     assert.equal(p.pageRange.count, p.pageRange.end - p.pageRange.start + 1);
     assert(p.pageRange.count >= 10 && p.pageRange.count <= 20);
 
-    // Verify mathematics-only PDF exists, matches exact size, checksum, and PDF header
-    const pdfPath = path.resolve(baseDir, p.mathsOnlyPdf.path);
-    assert(fs.existsSync(pdfPath), 'Missing PDF: ' + pdfPath);
-    const stat = fs.statSync(pdfPath);
-    assert.equal(stat.size, p.mathsOnlyPdf.fileSizeBytes, 'Byte size mismatch: ' + p.id);
-    assert.equal(sha256(pdfPath), p.mathsOnlyPdf.sha256, 'SHA-256 mismatch: ' + p.id);
-    const header = fs.readFileSync(pdfPath).subarray(0, 5).toString('ascii');
-    assert.equal(header, '%PDF-', 'Invalid PDF magic header: ' + p.id);
+    if (expectedGrade === 10) {
+      assert.equal(p.mathsOnlyPdf, undefined);
+      assert.match(p.legacyPdfName, /^tn-g10-20\d{2}-(mar|may)-maths\.pdf$/);
+      assert(!fs.existsSync(path.join(baseDir, 'pdfs', p.legacyPdfName)));
+    } else {
+      // Protected Grade 12 retains the original download behavior.
+      const pdfPath = path.resolve(baseDir, p.mathsOnlyPdf.path);
+      assert(fs.existsSync(pdfPath), 'Missing PDF: ' + pdfPath);
+      const stat = fs.statSync(pdfPath);
+      assert.equal(stat.size, p.mathsOnlyPdf.fileSizeBytes, 'Byte size mismatch: ' + p.id);
+      assert.equal(sha256(pdfPath), p.mathsOnlyPdf.sha256, 'SHA-256 mismatch: ' + p.id);
+      const header = fs.readFileSync(pdfPath).subarray(0, 5).toString('ascii');
+      assert.equal(header, '%PDF-', 'Invalid PDF magic header: ' + p.id);
+    }
 
-    // Ensure no unverified solutions, inferred tags, or artificial frequency stats in V1.0
-    assert.equal(p.intelligence.status, 'reserved_for_v1_1');
+    assert.equal(p.intelligence.status, expectedGrade === 10 && p.year >= 2024
+      ? 'published_source_index' : 'reserved_for_v1_1');
     assert.deepEqual(p.intelligence.questions, []);
     assert.deepEqual(p.intelligence.chapterMappings, []);
     assert.deepEqual(p.intelligence.textbookExerciseRefs, []);
@@ -66,11 +72,45 @@ const g10 = validateManifest(path.join(G10_DIR, 'manifest.json'), G10_DIR, 10, [
 const g12 = validateManifest(path.join(G12_DIR, 'manifest.json'), G12_DIR, 12, [2026, 2025, 2024, 2023, 2022]);
 
 // Ensure Grade 12 PDFs are NOT placed inside public site/exam-papers/
-const publicPdfs = fs.readdirSync(path.join(G10_DIR, 'pdfs'));
-assert(!publicPdfs.some(name => /g12/i.test(name)), 'Grade 12 PDF leaked into public site/exam-papers/pdfs/');
+assert(!fs.existsSync(path.join(G10_DIR, 'pdfs')), 'Local booklet copies must stay outside the public archive');
+const index = JSON.parse(fs.readFileSync(path.join(G10_DIR, 'intelligence.json'), 'utf8'));
+assert.equal(index.version, '1.1');
+assert.equal(index.questions.length, 138);
+assert.equal(new Set(index.questions.map(q => q.id)).size, 138);
+for (const year of [2024, 2025, 2026]) {
+  const paper = g10.papers.find(p => p.year === year);
+  const questions = index.questions.filter(q => q.year === year);
+  assert.equal(questions.length, 46);
+  for (const q of questions) {
+    assert(q.pdfPage >= paper.pageRange.start && q.pdfPage <= paper.pageRange.end);
+    assert.match(q.id, /^tn-g10-20\d{2}-q\d{2}[ab]?$/);
+    const expectedKeys = ['id', 'year', 'number', 'marks', 'chapter', 'pdfPage'];
+    if (q.relationship) expectedKeys.push('relationship');
+    assert.deepEqual(Object.keys(q), expectedKeys, 'A public exam record must only contain metadata');
+  }
+}
+const solutions = Object.entries(index.solutions);
+assert.equal(solutions.length, 10);
+for (const [examId, solution] of solutions) {
+  const entry = index.questions.find(q => q.id === examId);
+  assert(entry && (examId === 'tn-g10-2024-q17' || ['exact', 'partial'].includes(entry.relationship?.kind)));
+  assert.deepEqual(Object.keys(solution), ['steps', 'answer']);
+  assert(solution.steps.every(step => step.text.en && /[\u0b80-\u0bff]/u.test(step.text.ta)));
+  assert(solution.steps.every(step => step.math.latex && step.math.fallback));
+  assert(solution.answer.latex && solution.answer.fallback);
+}
+for (const item of index.practice) {
+  assert.equal(item.isVerbatim, false);
+  assert.equal(item.aiVerified, true);
+  assert.equal(item.humanApproved, false);
+  assert.equal(item.publication, 'original-practice');
+  assert(item.question.en && /[\u0b80-\u0bff]/u.test(item.question.ta));
+}
+assert(!index.questions.find(q => q.id === 'tn-g10-2026-q35').relationship);
+
 
 // Ensure service worker does NOT precache any PDFs
 const sw = fs.readFileSync(path.join(REPO, 'site/service-worker.js'), 'utf8');
 assert(!/\.pdf['"]/.test(sw), 'site/service-worker.js must not precache PDFs');
 
-console.log(`PASS Exam Intelligence V1.0 static verification: ${g10.papers.length} Grade 10 papers + ${g12.papers.length} Grade 12 papers verified (checksums, sizes, schema, zero G12 leaks, zero PDF precache)`);
+console.log(`PASS Exam Intelligence V1.1 static verification: ${g10.papers.length} Grade 10 papers + ${g12.papers.length} Grade 12 papers verified (checksums, sizes, schema, zero G12 leaks, zero PDF precache)`);

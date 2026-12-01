@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Samacheer Maths — Teacher Review Studio V1.0 (Exam Intelligence V0.6)</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23312e81'/><text x='16' y='22' text-anchor='middle' font-size='18' fill='white' font-family='sans-serif'>Σ</text></svg>" />
+  <link rel="stylesheet" href="/site/assets/vendor/katex/katex.min.css" />
+  <link rel="stylesheet" href="./studio.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <div class="brand-title">Samacheer Maths · Teacher Review Studio V1.0</div>
+        <div class="brand-sub" id="brandSub">Grade 10 Exam Intelligence V0.6 (2024–2026 · 138 items · Internal)</div>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language switch">
+        <button type="button" id="btnLangEn" class="lang-btn active" aria-pressed="true">EN</button>
+        <button type="button" id="btnLangTa" class="lang-btn" aria-pressed="false">தமிழ்</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <div class="security-banner" id="securityBanner">
+      <strong>INTERNAL LOCAL REVIEW STUDIO (NOT PUBLICLY DEPLOYED):</strong> Zero questions are approved by default. Teacher editorial approval is strictly separate from DGE copyright &amp; publication clearance (0 / 138 cleared).
+    </div>
+
+    <!-- Review Dashboard -->
+    <section class="dashboard-card" id="dashboardCard" aria-label="Review dashboard">
+      <div class="dash-header">
+        <div class="dash-title">Review Dashboard</div>
+        <div class="export-bar">
+          <button type="button" class="btn-sm primary" id="btnExportJson" data-testid="export-json">Export JSON</button>
+          <button type="button" class="btn-sm" id="btnExportCsv" data-testid="export-csv">Export CSV</button>
+        </div>
+      </div>
+      <div class="kpi-grid" id="kpiGrid"></div>
+    </section>
+
+    <!-- Multi-Criteria Filters -->
+    <section class="filters-card" aria-label="Question filters">
+      <div class="filter-grid">
+        <div class="filter-field">
+          <label for="filterYear">Exam Year</label>
+          <select id="filterYear">
+            <option value="all">All Years (138)</option>
+            <option value="2024">2024 (7722)</option>
+            <option value="2025">2025 (8512)</option>
+            <option value="2026">2026 (9212)</option>
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="filterChapter">Chapter</label>
+          <select id="filterChapter">
+            <option value="all">All Chapters (1–8)</option>
+            <option value="1">Ch 1: Relations &amp; Functions</option>
+            <option value="2">Ch 2: Numbers &amp; Sequences</option>
+            <option value="3">Ch 3: Algebra</option>
+            <option value="4">Ch 4: Geometry</option>
+            <option value="5">Ch 5: Coordinate Geometry</option>
+            <option value="6">Ch 6: Trigonometry</option>
+            <option value="7">Ch 7: Mensuration</option>
+            <option value="8">Ch 8: Statistics &amp; Probability</option>
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="filterMarks">Marks</label>
+          <select id="filterMarks">
+            <option value="all">All Marks</option>
+            <option value="1">1 Mark (Part I)</option>
+            <option value="2">2 Marks (Part II)</option>
+            <option value="5">5 Marks (Part III)</option>
+            <option value="8">8 Marks (Part IV)</option>
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="filterStatus">Review / Source Filter</label>
+          <select id="filterStatus">
+            <option value="all">All Items</option>
+            <option value="geometry">Geometry Review Queue (9)</option>
+            <option value="incomplete">Incomplete Verbatim Wording (57)</option>
+            <option value="math_passed">Math: Automated Pass (129)</option>
+            <option value="math_geom">Math: Geometry Review (9)</option>
+            <option value="human_pending">Human Review: Pending</option>
+            <option value="human_approved">Human Review: Approved</option>
+            <option value="human_correction">Human Review: Correction Requested</option>
+            <option value="human_diagram">Human Review: Diagram Flagged</option>
+            <option value="pub_restricted">Publication: Restricted (138)</option>
+          </select>
+        </div>
+      </div>
+      <div class="quick-tabs" id="quickTabs">
+        <button type="button" class="qtab active" data-quick="all">All (138)</button>
+        <button type="button" class="qtab" data-quick="geometry">Geometry Queue (9)</button>
+        <button type="button" class="qtab" data-quick="incomplete">Source / Paraphrase (57)</button>
+        <button type="button" class="qtab" data-quick="human_pending">Pending Review</button>
+      </div>
+    </section>
+
+    <!-- Question Chips -->
+    <section class="qnav-card" aria-label="Filtered questions">
+      <div class="qnav-top">
+        <span id="qnavLabel">Filtered Questions</span>
+        <span id="qnavCount">0 / 0</span>
+      </div>
+      <div class="qchips" id="qchips"></div>
+    </section>
+
+    <!-- Breadcrumbs & Prev/Next -->
+    <div class="nav-strip">
+      <div class="breadcrumbs" id="breadcrumbs"></div>
+      <div class="prev-next">
+        <button type="button" class="nav-btn" id="btnPrev">← Prev</button>
+        <button type="button" class="nav-btn" id="btnNext">Next →</button>
+      </div>
+    </div>
+
+    <!-- Main Review Workspace -->
+    <div class="workspace-grid">
+      <article class="student-card" id="studentCard" aria-label="Question and solution presentation">
+        Loading canonical V0.6 dataset…
+      </article>
+      <div>
+        <section class="reviewer-card" id="reviewerCard" aria-label="Teacher review decision controls"></section>
+        <aside class="evidence-card" id="evidenceCard" aria-label="Verification and compliance evidence"></aside>
+      </div>
+    </div>
+  </main>
+
+  <script defer src="/site/assets/vendor/katex/katex.min.js"></script>
+  <script defer src="./diagrams.js"></script>
+  <script defer src="./studio.js"></script>
+</body>
+</html>

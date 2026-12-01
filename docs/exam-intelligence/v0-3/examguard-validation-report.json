@@ -1,0 +1,1492 @@
+{
+  "schema_version": "0.3.0",
+  "project": "Exam Intelligence V0.3",
+  "module": "TRACE ExamGuard V0.1",
+  "organization": "VER labs",
+  "product": "Samacheer Maths",
+  "generated_at": "2026-12-01T03:30:00Z",
+  "overall_status": "PASS",
+  "summary": {
+    "structural_validation": {
+      "total_sub_items_accounted": 138,
+      "newly_authored_records_structurally_complete": 57,
+      "reused_live_references_resolved": 81
+    },
+    "mathematical_verification": {
+      "newly_authored_verified": 57,
+      "newly_authored_failed": 0,
+      "symbolic_or_exact_computational_proofs": 51,
+      "geometry_formal_proof_or_construction_with_human_review_flag": 6,
+      "compulsory_practice_variations_verified": 6
+    },
+    "bilingual_parity_checks": {
+      "newly_authored_passed": 57,
+      "newly_authored_failed": 0
+    },
+    "adversarial_negative_tests": {
+      "passed": 12,
+      "total": 12,
+      "categories_covered": 9
+    }
+  },
+  "adversarial_negative_tests": [
+    {
+      "test_id": "adv_01_same_numbers_different_operation",
+      "category": "identical_numbers_different_operation",
+      "description": "Reject conflating set union A u B (4 scalars) with Cartesian product A x B (4 ordered pairs).",
+      "guardrail_rejected": true,
+      "passed": true
+    },
+    {
+      "test_id": "adv_02_different_mathematical_domains",
+      "category": "different_mathematical_domains",
+      "description": "Reject substituting natural numbers N for whole numbers W in B = {x in W | 0 <= x < 2}.",
+      "guardrail_rejected": true,
+      "passed": true
+    },
+    {
+      "test_id": "adv_03_changed_signs",
+      "category": "changed_signs",
+      "description": "Reject equating roots-sum of x^2 + 8x - 65 = 0 (-8) with x^2 - 8x - 65 = 0 (+8).",
+      "guardrail_rejected": true,
+      "passed": true
+    },
+    {
+      "test_id": "adv_04_reversed_inequalities",
+      "category": "reversed_inequalities",
+      "description": "Reject reversed inequality 0 < r <= b against Euclid's 0 <= r < b at boundary r = 0.",
+      "guardrail_rejected": true,
+      "passed": true
+    },
+    {
+      "test_id": "adv_05_incorrect_radicals",
+      "category": "incorrect_radicals",
+      "description": "Reject false radical subtraction sqrt(8) - sqrt(2) = sqrt(6) (true value is sqrt(2)).",
+      "guardrail_rejected": true,
+      "passed": true
+    },
+    {
+      "test_id": "adv_06_different_geometrical_conditions",
+      "category": "different_geometrical_conditions",
+      "description": "Reject equating opposite-side ship distance 200(sqrt(3)+1) with same-side distance 200(sqrt(3)-1).",
+      "guardrail_rejected": true,
+      "passed": true
+    },
+    {
+      "test_id": "adv_07_incorrect_matrix_dimensions",
+      "category": "incorrect_matrix_dimensions",
+      "description": "Reject A^T B^T (shape 3x3) as equivalent to (AB)^T = B^T A^T (shape 2x2).",
+      "guardrail_rejected": true,
+      "passed": true
+    },
+    {
+      "test_id": "adv_08_misleadingly_similar_wording_2026_q35",
+      "category": "misleadingly_similar_wording",
+      "description": "Reject mapping 2026 Q35 (area 79) as exact match to Ex 5.1 Q5(ii) (different vertices, different area).",
+      "guardrail_rejected": true,
+      "passed": true
+    },
+    {
+      "test_id": "adv_09_right_answer_invalid_intermediate_step",
+      "category": "correct_final_answer_invalid_intermediate_steps",
+      "description": "Reject solution to 2026 Q42 that uses wrong intermediate step alpha+beta = -3/2 even though squaring yields the right final S = 5.",
+      "guardrail_rejected": true,
+      "passed": true
+    },
+    {
+      "test_id": "adv_10_zero_frequency_class_range_trap",
+      "category": "different_mathematical_conditions",
+      "description": "Reject naive grouped range 28 - 16 = 12 when class 16-18 has frequency 0 (true range = 10).",
+      "guardrail_rejected": true,
+      "passed": true
+    },
+    {
+      "test_id": "adv_11_diameter_vs_radius_confusion",
+      "category": "different_geometrical_conditions",
+      "description": "Reject substituting diameter d = 10 directly as radius r in cylinder CSA (80*pi vs 40*pi).",
+      "guardrail_rejected": true,
+      "passed": true
+    },
+    {
+      "test_id": "adv_12_placeholder_tamil_rejected",
+      "category": "bilingual_parity_guardrail",
+      "description": "Reject non-empty Tamil placeholder ('Tamil review pending' / 'English source') from passing Tamil parity.",
+      "guardrail_rejected": true,
+      "passed": true
+    }
+  ],
+  "authored_solution_verifications": [
+    {
+      "exam_question_id": "tn-g10-2024-q11",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_arithmetic",
+        "verified_result": "40*pi sq. units",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q13",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_bound_check",
+        "verified_result": "(c) 1.05",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q15",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_set_algebra",
+        "verified_result": "A={3,5}, B={2,4}",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q16",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_symbolic_composition",
+        "verified_result": "k = -1",
+        "proof_type": "symbolic_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q17",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_prime_factorization",
+        "verified_result": "(2,5) or (5,2)",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q19",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_vieta_and_roots",
+        "verified_result": "sum=-8, product=-65",
+        "proof_type": "symbolic_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q23",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_symbolic_trig_identity",
+        "verified_result": "LHS^2 - RHS^2 === 0 (for sin theta > 0)",
+        "proof_type": "symbolic_identity"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q24",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_arithmetic",
+        "verified_result": "4158 sq. m",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q25",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_arithmetic",
+        "verified_result": "500 cu. m",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q26",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_rational_statistics",
+        "verified_result": "R=49, coeff=49/85",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q27",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_sample_space_enumeration",
+        "verified_result": "2/7",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q28",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "euclid_algorithm_exact",
+        "verified_result": "HCF(23,12) = 1",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q29",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_set_algebra",
+        "verified_result": "LHS == RHS (6 pairs)",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q30",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_function_evaluation",
+        "verified_result": "{(0,1),(1,3),(2,5),(3,7)}",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q31",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_series_summation",
+        "verified_result": "52065",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q32",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_polynomial_identity",
+        "verified_result": "|8x^2 - x + 1|",
+        "proof_type": "symbolic_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q34",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "structured_formal_proof_check",
+        "verified_result": "Thales Theorem formal proof components verified (Statement, Given, To Prove, Construction/Similarity, QED)",
+        "proof_type": "reasoning_evidence_requires_human_review",
+        "note": "Formal synthetic geometry proof; requires human pedagogical sign-off."
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q37",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_trig_and_exact_decimal",
+        "verified_result": "546.4 m",
+        "proof_type": "symbolic_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q38",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_rational_mensuration",
+        "verified_result": "48510 cm^3",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q39",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_exact_volume_ratio",
+        "verified_result": "12 cones",
+        "proof_type": "symbolic_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q42",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_symbolic_summation_proof",
+        "verified_result": "70(10^n - 1)/81 - 7n/9",
+        "proof_type": "symbolic_identity"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q43b",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_pythagoras_and_construction_check",
+        "verified_result": "PA = PB = sqrt(55) ≈ 7.4 cm",
+        "proof_type": "computational_plus_construction_review"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q02",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "combinatorial_exact_check",
+        "verified_result": "(a) m^n",
+        "proof_type": "symbolic_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q08",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_coordinate_geometry",
+        "verified_result": "(d) 7x - 3y = 0",
+        "proof_type": "symbolic_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q16",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_symbolic_composition",
+        "verified_result": "fog=2x^2-3, gof=4x^2+4x-1",
+        "proof_type": "symbolic_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q19",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_exact_matrix_algebra",
+        "verified_result": "AB=[[5,3],[5,9]], BA=[[4,2],[5,10]], AB!=BA",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q20",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_angle_bisector_ratio",
+        "verified_result": "AC = 4.5 cm",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q22",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_slope_product",
+        "verified_result": "m1*m2 = -1 (perpendicular)",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q25",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_rational_mensuration",
+        "verified_result": "550/7 ≈ 78.57 cm^2",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q26",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_grouped_range_zero_freq_filter",
+        "verified_result": "10 years",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q27",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_probability",
+        "verified_result": "2/5",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q28",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_exact_radical_ap",
+        "verified_result": "Yes (AP), d = sqrt(2)",
+        "proof_type": "symbolic_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q33",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_exact_matrix_transpose",
+        "verified_result": "(AB)^T = B^T A^T = [[0,5],[9,-4]]",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q34",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "structured_formal_proof_check",
+        "verified_result": "Angle Bisector Theorem formal proof components verified (Statement, Given, To Prove, Construction/Similarity, QED)",
+        "proof_type": "reasoning_evidence_requires_human_review",
+        "note": "Formal synthetic geometry proof; requires human pedagogical sign-off."
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q36",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_intercept_solver",
+        "verified_result": "4x + 3y - 12 = 0",
+        "proof_type": "symbolic_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q39",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_volume_conservation",
+        "verified_result": "512 spheres",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q42",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_exact_discriminant",
+        "verified_result": "Delta = -24 < 0 (No real roots)",
+        "proof_type": "symbolic_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q43a",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "structured_formal_proof_check",
+        "verified_result": "Triangle Construction (BC=8, A=60, BD=6) formal proof components verified (Statement, Given, To Prove, Construction/Similarity, QED)",
+        "proof_type": "reasoning_evidence_requires_human_review",
+        "note": "Compass-and-straightedge construction; requires human diagram review."
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q44b",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_direct_variation",
+        "verified_result": "k=50 km/hr, d(90min)=75 km, t(300km)=6 hr",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q10",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_algebraic_identity",
+        "verified_result": "(a) 2",
+        "proof_type": "symbolic_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q13",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_variance_and_sd",
+        "verified_result": "(b) 2",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q16",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_domain_coverage_check",
+        "verified_result": "Not a function (4 unmapped)",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q18",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_infinite_gp_sum",
+        "verified_result": "27/2",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q19",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_rational_cancellation",
+        "verified_result": "(x - 4)/(x + 4)",
+        "proof_type": "symbolic_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q22",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_converse_thales_ratio",
+        "verified_result": "AD/DB = AE/EC = 1/3 => DE || BC",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q23",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_vertical_slope_check",
+        "verified_result": "undefined (dx = 0)",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q25",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_symbolic_trig_identity",
+        "verified_result": "LHS^2 - RHS^2 === 0 (for sin theta > 0)",
+        "proof_type": "symbolic_identity"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q27",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_sample_space_enumeration",
+        "verified_result": "1/4",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q28",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_exact_mensuration_ratio",
+        "verified_result": "6 : pi",
+        "proof_type": "symbolic_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q31",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_ap_summation",
+        "verified_result": "19264 (n=43)",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q35",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_shoelace_area",
+        "verified_result": "79 sq. units",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q37",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_trig_and_exact_decimal",
+        "verified_result": "546.4 m",
+        "proof_type": "symbolic_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q38",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_rational_mensuration",
+        "verified_result": "211.2 sq. m",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q41",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_addition_theorem_enumeration",
+        "verified_result": "2/9",
+        "proof_type": "computational_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q42",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "sympy_vieta_and_explicit_roots",
+        "verified_result": "x^2 - 5x + 4 = 0",
+        "proof_type": "symbolic_exact"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q43a",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "structured_formal_proof_check",
+        "verified_result": "Similar Triangle Construction (scale 3/5) formal proof components verified (Statement, Given, To Prove, Construction/Similarity, QED)",
+        "proof_type": "reasoning_evidence_requires_human_review",
+        "note": "Compass-and-straightedge construction; requires human diagram review."
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q43b",
+      "math_verified": true,
+      "verification_evidence": {
+        "method": "exact_pythagoras_and_construction_check",
+        "verified_result": "PA = PB = sqrt(55) ≈ 7.4 cm",
+        "proof_type": "computational_plus_construction_review"
+      },
+      "error": null,
+      "bilingual_parity_ok": true,
+      "bilingual_issues": [],
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    }
+  ]
+}

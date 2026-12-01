@@ -23,7 +23,7 @@
     "publicExamYearTags": true,
     "marksBasedFiltering": true,
     "chapterWiseFrequencyAnalysis": true,
-    "v1PublishedIntelligence": false
+    "v1PublishedIntelligence": true
   },
   "scope": "public-grade-10",
   "gradeAccess": {
@@ -86,13 +86,6 @@
         "fileSizeBytes": 2748948,
         "sha256": "2d16464b2bb8b360c704936dfbd46131ba9c7fcbe93f203435c473cfee86b754"
       },
-      "mathsOnlyPdf": {
-        "path": "./pdfs/tn-g10-2026-mar-maths.pdf",
-        "fileSizeBytes": 146425,
-        "pageCount": 11,
-        "sha256": "f674fe59d9b7589217d1cd4e0715752ebf2d469d44abf0d5890be5d7a4651846",
-        "unmodifiedOriginalPages": true
-      },
       "verification": {
         "status": "verified",
         "verifiedAt": "2026-11-30",
@@ -103,7 +96,7 @@
       },
       "intelligence": {
         "schemaVersion": "1.0.0",
-        "status": "reserved_for_v1_1",
+        "status": "published_source_index",
         "questions": [],
         "chapterMappings": [],
         "textbookExerciseRefs": [],
@@ -111,7 +104,8 @@
         "examYearTags": [],
         "marksFilterReady": false,
         "chapterFrequencyAnalysis": null
-      }
+      },
+      "legacyPdfName": "tn-g10-2026-mar-maths.pdf"
     },
     {
       "id": "tn-dge-g10-2025-mar-maths",
@@ -161,13 +155,6 @@
         "fileSizeBytes": 2850910,
         "sha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384"
       },
-      "mathsOnlyPdf": {
-        "path": "./pdfs/tn-g10-2025-mar-maths.pdf",
-        "fileSizeBytes": 208476,
-        "pageCount": 11,
-        "sha256": "9117bdda59d740e9bb369be3e3ced82842df0a1a77ce2a20433a98031f256eff",
-        "unmodifiedOriginalPages": true
-      },
       "verification": {
         "status": "verified",
         "verifiedAt": "2026-11-30",
@@ -178,7 +165,7 @@
       },
       "intelligence": {
         "schemaVersion": "1.0.0",
-        "status": "reserved_for_v1_1",
+        "status": "published_source_index",
         "questions": [],
         "chapterMappings": [],
         "textbookExerciseRefs": [],
@@ -186,7 +173,8 @@
         "examYearTags": [],
         "marksFilterReady": false,
         "chapterFrequencyAnalysis": null
-      }
+      },
+      "legacyPdfName": "tn-g10-2025-mar-maths.pdf"
     },
     {
       "id": "tn-dge-g10-2024-mar-maths",
@@ -236,13 +224,6 @@
         "fileSizeBytes": 2046293,
         "sha256": "c2680b512807e159d8b612fe07e4eb323fe82756531f8598c02512a3e7bf2767"
       },
-      "mathsOnlyPdf": {
-        "path": "./pdfs/tn-g10-2024-mar-maths.pdf",
-        "fileSizeBytes": 143484,
-        "pageCount": 11,
-        "sha256": "3eca94bb8ae3660a117e5ede8de8656af208f3ae25f0a83025ee08d7dc131317",
-        "unmodifiedOriginalPages": true
-      },
       "verification": {
         "status": "verified",
         "verifiedAt": "2026-11-30",
@@ -253,7 +234,7 @@
       },
       "intelligence": {
         "schemaVersion": "1.0.0",
-        "status": "reserved_for_v1_1",
+        "status": "published_source_index",
         "questions": [],
         "chapterMappings": [],
         "textbookExerciseRefs": [],
@@ -261,7 +242,8 @@
         "examYearTags": [],
         "marksFilterReady": false,
         "chapterFrequencyAnalysis": null
-      }
+      },
+      "legacyPdfName": "tn-g10-2024-mar-maths.pdf"
     },
     {
       "id": "tn-dge-g10-2023-mar-maths",
@@ -311,13 +293,6 @@
         "fileSizeBytes": 2154088,
         "sha256": "4b024b4335889cbba4f4787230aaae1c76d28ae8948b4770539d515c58e0e65c"
       },
-      "mathsOnlyPdf": {
-        "path": "./pdfs/tn-g10-2023-mar-maths.pdf",
-        "fileSizeBytes": 228513,
-        "pageCount": 12,
-        "sha256": "293c8be34af172606b9dcf23b439b7afece556becbc39eb7a1fd1e422dc6b153",
-        "unmodifiedOriginalPages": true
-      },
       "verification": {
         "status": "verified",
         "verifiedAt": "2026-11-30",
@@ -336,7 +311,8 @@
         "examYearTags": [],
         "marksFilterReady": false,
         "chapterFrequencyAnalysis": null
-      }
+      },
+      "legacyPdfName": "tn-g10-2023-mar-maths.pdf"
     },
     {
       "id": "tn-dge-g10-2022-may-maths",
@@ -386,13 +362,6 @@
         "fileSizeBytes": 12239834,
         "sha256": "e4fc3ce6ef6c0dbc05190bf85dab0e287f4a21ccdb5a7729e02328b1f3f73ede"
       },
-      "mathsOnlyPdf": {
-        "path": "./pdfs/tn-g10-2022-may-maths.pdf",
-        "fileSizeBytes": 182652,
-        "pageCount": 11,
-        "sha256": "e6e585c4c84f617da74652de705519f872ceb56feb95ccc4f7348d4fa8134d08",
-        "unmodifiedOriginalPages": true
-      },
       "verification": {
         "status": "verified",
         "verifiedAt": "2026-11-30",
@@ -411,7 +380,8 @@
         "examYearTags": [],
         "marksFilterReady": false,
         "chapterFrequencyAnalysis": null
-      }
+      },
+      "legacyPdfName": "tn-g10-2022-may-maths.pdf"
     }
   ]
 }
