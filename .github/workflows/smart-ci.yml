@@ -263,7 +263,8 @@ jobs:
   g12-preview:
     name: Grade 12 published preview integrity
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    # Includes the full bilingual reviewer inventory and the public mobile builds.
+    timeout-minutes: 22
     steps:
       - uses: actions/checkout@v4
         with:
