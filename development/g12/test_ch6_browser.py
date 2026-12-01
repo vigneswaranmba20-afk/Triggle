@@ -16,6 +16,8 @@ from edition2025.ch6_ex6_5 import SOURCE as EX65
 from edition2025.ch6_ex6_6 import SOURCE as EX66
 from edition2025.ch6_ex6_7 import SOURCE as EX67
 from edition2025.ch6_ex6_8 import SOURCE as EX68
+from edition2025.ch6_ex6_9 import SOURCE as EX69
+from edition2025.ch6_ex6_10 import SOURCE as EX610
 from test_ch3_browser import Silent, check_source
 
 
@@ -33,7 +35,7 @@ def run(build):
                 page.on('pageerror',lambda error: errors.append(str(error)))
                 page.goto(url)
                 page.locator('a[href="#chapter-6"]').tap()
-                for source,count in ((EX61,14),(EX62,10),(EX63,10),(EX64,11),(EX65,7),(EX66,6),(EX67,7),(EX68,4)):
+                for source,count in ((EX61,14),(EX62,10),(EX63,10),(EX64,11),(EX65,7),(EX66,6),(EX67,7),(EX68,4),(EX69,8),(EX610,25)):
                     page.locator(f'a[href="#ex-{source["exercise"]}"]').tap()
                     expect(page.locator('.exercise-grid a')).to_have_count(count)
                     check_source(page,source,'en',width,overflows)
@@ -48,7 +50,7 @@ def run(build):
         server.server_close()
     assert not overflows,overflows
     assert not errors,errors
-    print('PASS all 69 Exercises 6.1–6.8 routes in EN/TA at 320/390/412px.')
+    print('PASS all 102 Chapter 6 routes in EN/TA at 320/390/412px.')
 
 
 if __name__=='__main__':

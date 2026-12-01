@@ -56,7 +56,9 @@
       "g12-ch6-ex6.5": 7,
       "g12-ch6-ex6.6": 6,
       "g12-ch6-ex6.7": 7,
-      "g12-ch6-ex6.8": 4
+      "g12-ch6-ex6.8": 4,
+      "g12-ch6-ex6.9": 8,
+      "g12-ch6-ex6.10": 25
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -922,8 +924,8 @@
       "title": "Applications of Vector Algebra",
       "numberedQuestions": 98,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 65,
-      "knownAuthoredTerminalItems": 69,
+      "newlyAuthoredNumbered": 98,
+      "knownAuthoredTerminalItems": 102,
       "exercises": {
         "6.1": {
           "volume": 1,
@@ -1071,16 +1073,16 @@
           "enPdfStart": 284,
           "taPdfStart": 311,
           "numberedQuestions": 8,
-          "terminalItems": null,
+          "terminalItems": 8,
           "questions": {
-            "g12-ch6-ex6.9-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.9-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.9-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.9-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.9-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.9-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.9-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.9-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch6-ex6.9-q1": {"status": "new", "sourcePdf": {"en": 284, "ta": 311}},
+            "g12-ch6-ex6.9-q2": {"status": "new", "sourcePdf": {"en": 284, "ta": 311}, "findings": ["The printed key gives one plane. The second original plane also contains the intersection line and meets the required unsigned distance."]},
+            "g12-ch6-ex6.9-q3": {"status": "new", "sourcePdf": {"en": 284, "ta": 311}},
+            "g12-ch6-ex6.9-q4": {"status": "new", "sourcePdf": {"en": 284, "ta": 311}},
+            "g12-ch6-ex6.9-q5": {"status": "new", "sourcePdf": {"en": 284, "ta": 311}},
+            "g12-ch6-ex6.9-q6": {"status": "new", "sourcePdf": {"en": 284, "ta": 311}},
+            "g12-ch6-ex6.9-q7": {"status": "new", "sourcePdf": {"en": 284, "ta": 311}},
+            "g12-ch6-ex6.9-q8": {"status": "new", "sourcePdf": {"en": 284, "ta": 311}}
           }
         },
         "6.10": {
@@ -1088,33 +1090,33 @@
           "enPdfStart": 284,
           "taPdfStart": 311,
           "numberedQuestions": 25,
-          "terminalItems": null,
+          "terminalItems": 25,
           "questions": {
-            "g12-ch6-ex6.10-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q16": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q17": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q18": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q19": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q20": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q21": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q22": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q23": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q24": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.10-q25": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch6-ex6.10-q1": {"status": "new", "sourcePdf": {"en": 284, "ta": 311}},
+            "g12-ch6-ex6.10-q2": {"status": "new", "sourcePdf": {"en": 284, "ta": 311}},
+            "g12-ch6-ex6.10-q3": {"status": "new", "sourcePdf": {"en": 284, "ta": 311}, "findings": ["The printed key assumes positive orientation. An ordered scalar triple product is signed, and its sign is not specified."]},
+            "g12-ch6-ex6.10-q4": {"status": "new", "sourcePdf": {"en": 284, "ta": 311}, "findings": ["The printed choice assumes same-direction unit vectors. Opposite-direction parallel vectors produce the negative of that choice."]},
+            "g12-ch6-ex6.10-q5": {"status": "new", "sourcePdf": {"en": 284, "ta": 311}},
+            "g12-ch6-ex6.10-q6": {"status": "new", "sourcePdf": {"en": 284, "ta": 312}},
+            "g12-ch6-ex6.10-q7": {"status": "new", "sourcePdf": {"en": 285, "ta": 312}, "findings": ["Only the acute answer is listed, but the supplementary angle also satisfies the stated equation."]},
+            "g12-ch6-ex6.10-q8": {"status": "new", "sourcePdf": {"en": 285, "ta": 312}},
+            "g12-ch6-ex6.10-q9": {"status": "new", "sourcePdf": {"en": 285, "ta": 312}},
+            "g12-ch6-ex6.10-q10": {"status": "new", "sourcePdf": {"en": 285, "ta": 312}},
+            "g12-ch6-ex6.10-q11": {"status": "new", "sourcePdf": {"en": 285, "ta": 312}},
+            "g12-ch6-ex6.10-q12": {"status": "new", "sourcePdf": {"en": 285, "ta": 312}},
+            "g12-ch6-ex6.10-q13": {"status": "new", "sourcePdf": {"en": 285, "ta": 312}},
+            "g12-ch6-ex6.10-q14": {"status": "new", "sourcePdf": {"en": 285, "ta": 313}},
+            "g12-ch6-ex6.10-q15": {"status": "new", "sourcePdf": {"en": 285, "ta": 313}},
+            "g12-ch6-ex6.10-q16": {"status": "new", "sourcePdf": {"en": 286, "ta": 313}},
+            "g12-ch6-ex6.10-q17": {"status": "new", "sourcePdf": {"en": 286, "ta": 313}},
+            "g12-ch6-ex6.10-q18": {"status": "new", "sourcePdf": {"en": 286, "ta": 313}},
+            "g12-ch6-ex6.10-q19": {"status": "new", "sourcePdf": {"en": 286, "ta": 313}},
+            "g12-ch6-ex6.10-q20": {"status": "new", "sourcePdf": {"en": 286, "ta": 313}},
+            "g12-ch6-ex6.10-q21": {"status": "new", "sourcePdf": {"en": 286, "ta": 313}},
+            "g12-ch6-ex6.10-q22": {"status": "new", "sourcePdf": {"en": 286, "ta": 313}},
+            "g12-ch6-ex6.10-q23": {"status": "new", "sourcePdf": {"en": 286, "ta": 313}},
+            "g12-ch6-ex6.10-q24": {"status": "new", "sourcePdf": {"en": 286, "ta": 314}},
+            "g12-ch6-ex6.10-q25": {"status": "new", "sourcePdf": {"en": 286, "ta": 314}}
           }
         }
       }
@@ -1992,14 +1994,22 @@
       "liveVerification": "authenticated_payload_count_and_access_gate_verified",
       "authenticatedReleaseRecords": 339,
       "exercises": ["4.1", "4.2", "4.3", "4.4", "4.5", "4.6"]
+    },
+    {
+      "commit": "16615d6ef79d44cf3b355e07e3531d502ba24d2b",
+      "pullRequest": 518,
+      "integration": "merged_main",
+      "qualityRun": 46592557844,
+      "deployment": "main_quality_run_pending",
+      "exercises": ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6"]
     }
   ],
   "resume": {
-    "exercise": "6.9",
-    "questionId": "g12-ch6-ex6.9-q1",
-    "volume": 1,
-    "enPdfStart": 284,
-    "taPdfStart": 311,
-    "instruction": "Compare both printed editions and applicable answer keys. Verify line and plane equations, distances, angle conventions and exceptional branches exactly."
+    "exercise": "7.1",
+    "questionId": "g12-ch7-ex7.1-q1",
+    "volume": 2,
+    "enPdfStart": 12,
+    "taPdfStart": 12,
+    "instruction": "Use both Volume II copies and their page offsets to audit the printed prompts, then verify the derivatives exactly."
   }
 }
