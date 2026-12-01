@@ -1,0 +1,66 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 9,
+  "exercise": "9.4",
+  "sourceReview": "Both exercise images were checked. Question 3 has upper bound 1 over square root of 2 and a square-root denominator.",
+  "questions": {
+    "1": {
+      "enPage": 115,
+      "taPage": 120,
+      "prompt": [
+        {
+          "en": "Evaluate the following.",
+          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "math": [
+            "\\int_0^1x^3e^{-2x}\\,dx"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 115,
+      "taPage": 120,
+      "prompt": [
+        {
+          "en": "Evaluate the following.",
+          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "math": [
+            "\\int_0^1\\dfrac{\\sin(3\\tan^{-1}x)\\tan^{-1}x}{1+x^2}\\,dx"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 115,
+      "taPage": 120,
+      "prompt": [
+        {
+          "en": "Evaluate the following.",
+          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "math": [
+            "\\int_0^{1/\\sqrt2}\\dfrac{e^{\\sin^{-1}x}\\sin^{-1}x}{\\sqrt{1-x^2}}\\,dx"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "enPage": 115,
+      "taPage": 120,
+      "prompt": [
+        {
+          "en": "Evaluate the following.",
+          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "math": [
+            "\\int_0^{\\pi/2}x^2\\cos(2x)\\,dx"
+          ]
+        }
+      ]
+    }
+  }
+}

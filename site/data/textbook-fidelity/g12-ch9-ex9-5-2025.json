@@ -1,0 +1,40 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 9,
+  "exercise": "9.5",
+  "sourceReview": "Both printed pages checked. The denominator terms are squared cosine and squared sine.",
+  "questions": {
+    "1-i": {
+      "enPage": 117,
+      "taPage": 122,
+      "prompt": [
+        {
+          "en": "Evaluate the following.",
+          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "math": [
+            "\\int_0^{\\pi/2}\\dfrac{dx}{1+5\\cos^2x}"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 117,
+      "taPage": 122,
+      "prompt": [
+        {
+          "en": "Evaluate the following.",
+          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "math": [
+            "\\int_0^{\\pi/2}\\dfrac{dx}{5+4\\sin^2x}"
+          ]
+        }
+      ]
+    }
+  }
+}

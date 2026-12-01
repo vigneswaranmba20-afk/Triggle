@@ -129,6 +129,8 @@ def check_source(page, source, lang, width, overflows):
                 for index in (0, 3):
                     choices.nth(index).tap()
                     expect(choices.nth(index)).to_have_class('good')
+            if source['exercise'] == '9.10' and key == '20':
+                expect(page.locator('.options button:disabled')).to_have_count(4)
             if source['exercise'] == '7.10':
                 if key == '11':
                     for index in ((2,) if lang == 'en' else (0, 1, 3)):
