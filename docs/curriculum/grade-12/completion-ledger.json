@@ -2236,15 +2236,27 @@
       "pullRequest": 523,
       "integration": "merged_main",
       "qualityRun": 46654014117,
+      "deployment": "cloudflare_reviewer_release_verified",
+      "deploymentRun": 46660356301,
+      "liveVerification": "authenticated_payload_matches_artifact_access_gate_bilingual_mobile_and_offline_verified",
+      "authenticatedReleaseRecords": 828,
+      "exercises": ["9.1", "9.2", "9.3", "9.4", "9.5", "9.6", "9.7", "9.8", "9.9", "9.10"]
+    },
+    {
+      "commit": "bd60a7d49931c5d4b93c9be4404aa2f092f5aafb",
+      "pullRequest": 524,
+      "integration": "merged_main",
+      "qualityRun": 46660960819,
       "deployment": "pending_main_quality_gate",
       "liveVerification": "pending",
-      "expectedProtectedReleaseRecords": 828,
-      "exercises": ["9.1", "9.2", "9.3", "9.4", "9.5", "9.6", "9.7", "9.8", "9.9", "9.10"]
+      "expectedProtectedReleaseRecords": 935,
+      "exercises": ["10.1", "10.2", "10.3", "10.4", "10.5", "10.6", "10.7", "10.8", "10.9"]
     }
   ],
   "candidateRelease": {
-    "chapter": "g12-ch10",
-    "expectedProtectedReleaseRecords": 935
+    "chapter": "g12-ch11",
+    "pullRequest": 525,
+    "expectedProtectedReleaseRecords": 1021
   },
   "resume": {
     "exercise": "12.1",
