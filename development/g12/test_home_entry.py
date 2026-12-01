@@ -12,7 +12,7 @@ from test_browser import Silent
 root=Path(sys.argv[1]).resolve()
 preview=root/'site/g12-preview'
 rows=json.loads((preview/'questions.json').read_text())
-assert len(rows)==299 and len({q['id'] for q in rows})==299
+assert len(rows)==319 and len({q['id'] for q in rows})==319
 assert len([q for q in rows if q['exercise']=='1.1'])==19
 assert len([q for q in rows if q.get('chapter')==2])==112
 assert 'noindex,nofollow' in (preview/'index.html').read_text()

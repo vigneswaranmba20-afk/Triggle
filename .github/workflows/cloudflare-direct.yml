@@ -306,7 +306,7 @@ jobs:
                   qst, qhdrs, qbody = req(f"{base}/site/g12-preview/questions.json", opener=opener)
                   assert qst == 200, f"{base} authenticated questions.json expected 200 got {qst}"
                   rows = json.loads(qbody.decode("utf-8"))
-                  assert len(rows) == 299, f"{base} expected 299 questions got {len(rows)}"
+                  assert len(rows) == 319, f"{base} expected 319 questions got {len(rows)}"
                   qlower = {k.lower(): v for k, v in qhdrs.items()}
                   assert "no-store" in qlower.get("cache-control", "").lower()
                   assert "noindex" in qlower.get("x-robots-tag", "").lower()

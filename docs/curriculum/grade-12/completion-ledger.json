@@ -40,7 +40,8 @@
       "g12-ch4-ex4.1": 12,
       "g12-ch4-ex4.2": 13,
       "g12-ch4-ex4.3": 10,
-      "g12-ch4-ex4.4": 6
+      "g12-ch4-ex4.4": 6,
+      "g12-ch4-ex4.5": 20
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -606,8 +607,8 @@
       "title": "Inverse Trigonometric Functions",
       "numberedQuestions": 51,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 21,
-      "knownAuthoredTerminalItems": 41,
+      "newlyAuthoredNumbered": 31,
+      "knownAuthoredTerminalItems": 61,
       "exercises": {
         "4.1": {
           "volume": 1,
@@ -691,18 +692,28 @@
           "enPdfStart": 174,
           "taPdfStart": 191,
           "numberedQuestions": 10,
-          "terminalItems": null,
+          "terminalItems": 20,
           "questions": {
-            "g12-ch4-ex4.5-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.5-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.5-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.5-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.5-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.5-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.5-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.5-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.5-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.5-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch4-ex4.5-q1-i": {"status": "new", "sourcePdf": {"en": 174, "ta": 191}},
+            "g12-ch4-ex4.5-q1-ii": {"status": "new", "sourcePdf": {"en": 174, "ta": 191}},
+            "g12-ch4-ex4.5-q1-iii": {"status": "new", "sourcePdf": {"en": 174, "ta": 191}},
+            "g12-ch4-ex4.5-q2-i": {"status": "new", "sourcePdf": {"en": 174, "ta": 191}, "diagram": "verified_reference_triangle_labels_and_bilingual_mobile"},
+            "g12-ch4-ex4.5-q2-ii": {"status": "new", "sourcePdf": {"en": 174, "ta": 191}, "diagram": "verified_reference_triangle_labels_and_bilingual_mobile", "findings": ["English prints (iii) twice. The second displayed expression is identified by its printed Tamil label (ii)."]},
+            "g12-ch4-ex4.5-q2-iii": {"status": "new", "sourcePdf": {"en": 174, "ta": 191}, "diagram": "verified_reference_triangle_labels_and_bilingual_mobile"},
+            "g12-ch4-ex4.5-q3-i": {"status": "new", "sourcePdf": {"en": 174, "ta": 191}},
+            "g12-ch4-ex4.5-q3-ii": {"status": "new", "sourcePdf": {"en": 174, "ta": 191}},
+            "g12-ch4-ex4.5-q3-iii": {"status": "new", "sourcePdf": {"en": 174, "ta": 191}},
+            "g12-ch4-ex4.5-q4-i": {"status": "new", "sourcePdf": {"en": 174, "ta": 191}},
+            "g12-ch4-ex4.5-q4-ii": {"status": "new", "sourcePdf": {"en": 174, "ta": 191}},
+            "g12-ch4-ex4.5-q5": {"status": "new", "sourcePdf": {"en": 174, "ta": 191}, "findings": ["The printed identity requires a principal-branch condition. It is false for unrestricted real inputs."]},
+            "g12-ch4-ex4.5-q6": {"status": "new", "sourcePdf": {"en": 174, "ta": 191}},
+            "g12-ch4-ex4.5-q7": {"status": "new", "sourcePdf": {"en": 174, "ta": 191}},
+            "g12-ch4-ex4.5-q8": {"status": "new", "sourcePdf": {"en": 174, "ta": 191}},
+            "g12-ch4-ex4.5-q9-i": {"status": "new", "sourcePdf": {"en": 174, "ta": 192}},
+            "g12-ch4-ex4.5-q9-ii": {"status": "new", "sourcePdf": {"en": 174, "ta": 192}},
+            "g12-ch4-ex4.5-q9-iii": {"status": "new", "sourcePdf": {"en": 174, "ta": 192}},
+            "g12-ch4-ex4.5-q9-iv": {"status": "new", "sourcePdf": {"en": 174, "ta": 192}},
+            "g12-ch4-ex4.5-q10": {"status": "new", "sourcePdf": {"en": 174, "ta": 192}}
           }
         },
         "4.6": {
@@ -1918,11 +1929,11 @@
     }
   },
   "resume": {
-    "exercise": "4.5",
-    "questionId": "g12-ch4-ex4.5-q1",
+    "exercise": "4.6",
+    "questionId": "g12-ch4-ex4.6-q1",
     "volume": 1,
     "enPdfStart": 174,
-    "taPdfStart": 191,
-    "instruction": "Inspect the paired Exercise 4.5 pages and all printed subparts before authoring. Carry through each inverse function’s domain and principal branch. Resolve Chapter 2 and Chapter 3 editorial findings before certifying bilingual completion."
+    "taPdfStart": 192,
+    "instruction": "Inspect both Exercise 4.6 pages and independently check all multiple-choice options against their printed keys and principal value restrictions. Resolve Chapter 2–4 editorial findings before certifying bilingual completion."
   }
 }

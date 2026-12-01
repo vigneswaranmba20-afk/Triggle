@@ -123,6 +123,12 @@ def check_source(page, source, lang, width, overflows):
             if key == '1':
                 choices.nth(3).tap()
                 expect(choices.nth(3)).to_have_class('good')
+        if qid in ('g12-ch4-ex4.5-q2-i', 'g12-ch4-ex4.5-q2-ii', 'g12-ch4-ex4.5-q2-iii'):
+            diagram = page.locator('.question-figure img')
+            expect(diagram).to_be_visible()
+            page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
+            assert diagram.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
+            assert '|u|' in diagram.get_attribute('alt')
         if qid == 'g12-ch3-ex3.6-q2':
             diagram = page.locator('.question-figure img')
             expect(diagram).to_be_visible()
