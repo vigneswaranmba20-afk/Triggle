@@ -333,7 +333,8 @@
       "main": 14,
       "mcq": 0,
       "enPdf": 239,
-      "taPdf": 259
+      "taPdf": 259,
+      "terminal": 14
     },
     {
       "exercise": "6.2",
@@ -341,7 +342,8 @@
       "main": 10,
       "mcq": 0,
       "enPdf": 245,
-      "taPdf": 266
+      "taPdf": 266,
+      "terminal": 10
     },
     {
       "exercise": "6.3",
@@ -349,7 +351,8 @@
       "main": 8,
       "mcq": 0,
       "enPdf": 250,
-      "taPdf": 271
+      "taPdf": 271,
+      "terminal": 10
     },
     {
       "exercise": "6.4",
@@ -357,7 +360,8 @@
       "main": 9,
       "mcq": 0,
       "enPdf": 257,
-      "taPdf": 280
+      "taPdf": 280,
+      "terminal": 11
     },
     {
       "exercise": "6.5",

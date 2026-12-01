@@ -1,0 +1,162 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 6,
+  "exercise": "6.3",
+  "sourceReview": "Compared both printed exercises and enumerated the two parts in questions 1 and 4.",
+  "questions": {
+    "1-i": {
+      "enPage": 242,
+      "taPage": 263,
+      "prompt": [
+        {
+          "en": "Given the following vectors, find part (i).",
+          "ta": "கீழ்க்கண்ட வெக்டர்களுக்குப் பகுதி (i)-ஐக் காண்க.",
+          "math": [
+            "\\mathbf a=\\hat i-2\\hat j+3\\hat k",
+            "\\mathbf b=2\\hat i+\\hat j-2\\hat k",
+            "\\mathbf c=3\\hat i+2\\hat j+\\hat k",
+            "(\\mathbf a\\times\\mathbf b)\\times\\mathbf c"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 242,
+      "taPage": 263,
+      "prompt": [
+        {
+          "en": "Given the following vectors, find part (ii).",
+          "ta": "கீழ்க்கண்ட வெக்டர்களுக்குப் பகுதி (ii)-ஐக் காண்க.",
+          "math": [
+            "\\mathbf a=\\hat i-2\\hat j+3\\hat k",
+            "\\mathbf b=2\\hat i+\\hat j-2\\hat k",
+            "\\mathbf c=3\\hat i+2\\hat j+\\hat k",
+            "\\mathbf a\\times(\\mathbf b\\times\\mathbf c)"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 242,
+      "taPage": 263,
+      "prompt": [
+        {
+          "en": "For any vector «\\mathbf a», prove the identity.",
+          "ta": "ஏதேனும் ஒரு வெக்டர் «\\mathbf a»-க்கு, பின்வரும் முற்றொருமையை நிறுவுக.",
+          "math": [
+            "\\begin{aligned}&\\hat i\\times(\\mathbf a\\times\\hat i)\\\\&+\\hat j\\times(\\mathbf a\\times\\hat j)\\\\&+\\hat k\\times(\\mathbf a\\times\\hat k)=2\\mathbf a\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 242,
+      "taPage": 263,
+      "prompt": [
+        {
+          "en": "Prove the following.",
+          "ta": "பின்வருமாறு என நிறுவுக.",
+          "math": [
+            "[\\mathbf a-\\mathbf b,\\mathbf b-\\mathbf c,\\mathbf c-\\mathbf a]=0"
+          ]
+        }
+      ]
+    },
+    "4-i": {
+      "enPage": 242,
+      "taPage": 264,
+      "prompt": [
+        {
+          "en": "Given the following vectors, verify part (i).",
+          "ta": "கீழ்க்கண்ட வெக்டர்களுக்குப் பகுதி (i)-ஐச் சரிபார்க்க.",
+          "math": [
+            "\\mathbf a=2\\hat i+3\\hat j-\\hat k",
+            "\\mathbf b=3\\hat i+5\\hat j+2\\hat k",
+            "\\mathbf c=-\\hat i-2\\hat j+3\\hat k",
+            "\\begin{aligned}(\\mathbf a\\times\\mathbf b)\\times\\mathbf c&=(\\mathbf a\\cdot\\mathbf c)\\mathbf b\\\\&\\quad-(\\mathbf b\\cdot\\mathbf c)\\mathbf a\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "4-ii": {
+      "enPage": 242,
+      "taPage": 264,
+      "prompt": [
+        {
+          "en": "Given the following vectors, verify part (ii).",
+          "ta": "கீழ்க்கண்ட வெக்டர்களுக்குப் பகுதி (ii)-ஐச் சரிபார்க்க.",
+          "math": [
+            "\\mathbf a=2\\hat i+3\\hat j-\\hat k",
+            "\\mathbf b=3\\hat i+5\\hat j+2\\hat k",
+            "\\mathbf c=-\\hat i-2\\hat j+3\\hat k",
+            "\\begin{aligned}\\mathbf a\\times(\\mathbf b\\times\\mathbf c)&=(\\mathbf a\\cdot\\mathbf c)\\mathbf b\\\\&\\quad-(\\mathbf a\\cdot\\mathbf b)\\mathbf c\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "5": {
+      "enPage": 242,
+      "taPage": 264,
+      "prompt": [
+        {
+          "en": "Given the following vectors, find the indicated scalar product.",
+          "ta": "கீழ்க்கண்ட வெக்டர்களுக்கு இறுதியில் குறிப்பிட்ட திசையிலிப் பெருக்கலைக் காண்க.",
+          "math": [
+            "\\mathbf a=2\\hat i+3\\hat j-\\hat k",
+            "\\mathbf b=-\\hat i+2\\hat j-4\\hat k",
+            "\\mathbf c=\\hat i+\\hat j+\\hat k",
+            "(\\mathbf a\\times\\mathbf b)\\cdot(\\mathbf a\\times\\mathbf c)"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "enPage": 242,
+      "taPage": 264,
+      "prompt": [
+        {
+          "en": "If «\\mathbf a,\\mathbf b,\\mathbf c,\\mathbf d» are coplanar vectors, show that",
+          "ta": "«\\mathbf a,\\mathbf b,\\mathbf c,\\mathbf d» என்பன ஒரு தள வெக்டர்கள் எனில் பின்வருமாறு என நிறுவுக.",
+          "math": [
+            "(\\mathbf a\\times\\mathbf b)\\times(\\mathbf c\\times\\mathbf d)=\\mathbf 0"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "enPage": 242,
+      "taPage": 264,
+      "prompt": [
+        {
+          "en": "For the following vectors and identity, find the values of «l,m,n».",
+          "ta": "கீழ்க்கண்ட வெக்டர்களும் தொடர்பும் கொடுக்கப்பட்டுள்ளன. «l,m,n»-ன் மதிப்புகளைக் காண்க.",
+          "math": [
+            "\\mathbf a=\\hat i+2\\hat j+3\\hat k",
+            "\\mathbf b=2\\hat i-\\hat j+\\hat k",
+            "\\mathbf c=3\\hat i+2\\hat j+\\hat k",
+            "\\begin{aligned}\\mathbf a\\times(\\mathbf b\\times\\mathbf c)&=l\\mathbf a+m\\mathbf b\\\\&\\quad+n\\mathbf c\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "8": {
+      "enPage": 242,
+      "taPage": 264,
+      "prompt": [
+        {
+          "en": "The vectors «\\hat a,\\hat b,\\hat c» are unit vectors, with «\\hat b» and «\\hat c» nonparallel. Given the following identity, find the angle between «\\hat a» and «\\hat c».",
+          "ta": "«\\hat a,\\hat b,\\hat c» என்ற மூன்று அலகு வெக்டர்களில் «\\hat b», «\\hat c» ஆகியவை இணை அல்லாதவை. பின்வரும் தொடர்பு உண்மையெனில் «\\hat a», «\\hat c» ஆகியவற்றுக்கு இடைப்பட்ட கோணத்தைக் காண்க.",
+          "math": [
+            "\\hat a\\times(\\hat b\\times\\hat c)=\\dfrac12\\hat b"
+          ]
+        }
+      ]
+    }
+  }
+}

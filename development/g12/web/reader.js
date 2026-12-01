@@ -109,6 +109,7 @@ const chapterTitles={
   3:{en:'Theory of Equations',ta:'சமன்பாட்டியல்'},
   4:{en:'Inverse Trigonometric Functions',ta:'நேர்மாறு முக்கோணவியல் சார்புகள்'},
   5:{en:'Two Dimensional Analytical Geometry-II',ta:'இரு பரிமாண பகுமுறை வடிவியல் – II'},
+  6:{en:'Applications of Vector Algebra',ta:'வெக்டர் இயற்கணிதத்தின் பயன்பாடுகள்'},
 };
 
 function breadcrumb(items){

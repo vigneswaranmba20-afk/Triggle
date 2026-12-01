@@ -48,7 +48,11 @@
       "g12-ch5-ex5.3": 6,
       "g12-ch5-ex5.4": 8,
       "g12-ch5-ex5.5": 11,
-      "g12-ch5-ex5.6": 25
+      "g12-ch5-ex5.6": 25,
+      "g12-ch6-ex6.1": 14,
+      "g12-ch6-ex6.2": 10,
+      "g12-ch6-ex6.3": 10,
+      "g12-ch6-ex6.4": 11
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -914,30 +918,30 @@
       "title": "Applications of Vector Algebra",
       "numberedQuestions": 98,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 0,
-      "knownAuthoredTerminalItems": 0,
+      "newlyAuthoredNumbered": 41,
+      "knownAuthoredTerminalItems": 45,
       "exercises": {
         "6.1": {
           "volume": 1,
           "enPdfStart": 239,
           "taPdfStart": 259,
           "numberedQuestions": 14,
-          "terminalItems": null,
+          "terminalItems": 14,
           "questions": {
-            "g12-ch6-ex6.1-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.1-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.1-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.1-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.1-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.1-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.1-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.1-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.1-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.1-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.1-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.1-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.1-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.1-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch6-ex6.1-q1": {"status": "new", "sourcePdf": {"en": 239, "ta": 259}, "findings": ["If the chord is a diameter, the midpoint and centre coincide. The two points then do not determine a line."]},
+            "g12-ch6-ex6.1-q2": {"status": "new", "sourcePdf": {"en": 239, "ta": 259}},
+            "g12-ch6-ex6.1-q3": {"status": "new", "sourcePdf": {"en": 239, "ta": 259}},
+            "g12-ch6-ex6.1-q4": {"status": "new", "sourcePdf": {"en": 239, "ta": 259}},
+            "g12-ch6-ex6.1-q5": {"status": "new", "sourcePdf": {"en": 239, "ta": 259}},
+            "g12-ch6-ex6.1-q6": {"status": "new", "sourcePdf": {"en": 239, "ta": 259}},
+            "g12-ch6-ex6.1-q7": {"status": "new", "sourcePdf": {"en": 239, "ta": 259}},
+            "g12-ch6-ex6.1-q8": {"status": "new", "sourcePdf": {"en": 239, "ta": 259}},
+            "g12-ch6-ex6.1-q9": {"status": "new", "sourcePdf": {"en": 239, "ta": 259}},
+            "g12-ch6-ex6.1-q10": {"status": "new", "sourcePdf": {"en": 239, "ta": 259}},
+            "g12-ch6-ex6.1-q11": {"status": "new", "sourcePdf": {"en": 239, "ta": 259}},
+            "g12-ch6-ex6.1-q12": {"status": "new", "sourcePdf": {"en": 239, "ta": 259}},
+            "g12-ch6-ex6.1-q13": {"status": "new", "sourcePdf": {"en": 239, "ta": 260}},
+            "g12-ch6-ex6.1-q14": {"status": "new", "sourcePdf": {"en": 239, "ta": 260}}
           }
         },
         "6.2": {
@@ -945,18 +949,18 @@
           "enPdfStart": 245,
           "taPdfStart": 266,
           "numberedQuestions": 10,
-          "terminalItems": null,
+          "terminalItems": 10,
           "questions": {
-            "g12-ch6-ex6.2-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.2-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.2-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.2-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.2-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.2-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.2-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.2-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.2-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.2-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch6-ex6.2-q1": {"status": "new", "sourcePdf": {"en": 245, "ta": 266}},
+            "g12-ch6-ex6.2-q2": {"status": "new", "sourcePdf": {"en": 245, "ta": 266}},
+            "g12-ch6-ex6.2-q3": {"status": "new", "sourcePdf": {"en": 245, "ta": 266}},
+            "g12-ch6-ex6.2-q4": {"status": "new", "sourcePdf": {"en": 245, "ta": 267}},
+            "g12-ch6-ex6.2-q5": {"status": "new", "sourcePdf": {"en": 245, "ta": 267}},
+            "g12-ch6-ex6.2-q6": {"status": "new", "sourcePdf": {"en": 245, "ta": 267}},
+            "g12-ch6-ex6.2-q7": {"status": "new", "sourcePdf": {"en": 245, "ta": 267}},
+            "g12-ch6-ex6.2-q8": {"status": "new", "sourcePdf": {"en": 246, "ta": 267}},
+            "g12-ch6-ex6.2-q9": {"status": "new", "sourcePdf": {"en": 246, "ta": 267}, "findings": ["Coplanarity implies c squared equals ab; the usual geometric mean requires nonnegative inputs and the nonnegative root."]},
+            "g12-ch6-ex6.2-q10": {"status": "new", "sourcePdf": {"en": 246, "ta": 267}}
           }
         },
         "6.3": {
@@ -964,16 +968,18 @@
           "enPdfStart": 250,
           "taPdfStart": 271,
           "numberedQuestions": 8,
-          "terminalItems": null,
+          "terminalItems": 10,
           "questions": {
-            "g12-ch6-ex6.3-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.3-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.3-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.3-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.3-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.3-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.3-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.3-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch6-ex6.3-q1-i": {"status": "new", "sourcePdf": {"en": 250, "ta": 271}},
+            "g12-ch6-ex6.3-q1-ii": {"status": "new", "sourcePdf": {"en": 250, "ta": 271}},
+            "g12-ch6-ex6.3-q2": {"status": "new", "sourcePdf": {"en": 250, "ta": 271}},
+            "g12-ch6-ex6.3-q3": {"status": "new", "sourcePdf": {"en": 250, "ta": 271}},
+            "g12-ch6-ex6.3-q4-i": {"status": "new", "sourcePdf": {"en": 250, "ta": 272}},
+            "g12-ch6-ex6.3-q4-ii": {"status": "new", "sourcePdf": {"en": 250, "ta": 272}},
+            "g12-ch6-ex6.3-q5": {"status": "new", "sourcePdf": {"en": 250, "ta": 272}},
+            "g12-ch6-ex6.3-q6": {"status": "new", "sourcePdf": {"en": 250, "ta": 272}},
+            "g12-ch6-ex6.3-q7": {"status": "new", "sourcePdf": {"en": 250, "ta": 272}},
+            "g12-ch6-ex6.3-q8": {"status": "new", "sourcePdf": {"en": 250, "ta": 272}}
           }
         },
         "6.4": {
@@ -981,17 +987,19 @@
           "enPdfStart": 257,
           "taPdfStart": 280,
           "numberedQuestions": 9,
-          "terminalItems": null,
+          "terminalItems": 11,
           "questions": {
-            "g12-ch6-ex6.4-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.4-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.4-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.4-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.4-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.4-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.4-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.4-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.4-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch6-ex6.4-q1": {"status": "new", "sourcePdf": {"en": 257, "ta": 280}},
+            "g12-ch6-ex6.4-q2": {"status": "new", "sourcePdf": {"en": 257, "ta": 280}},
+            "g12-ch6-ex6.4-q3": {"status": "new", "sourcePdf": {"en": 257, "ta": 280}},
+            "g12-ch6-ex6.4-q4": {"status": "new", "sourcePdf": {"en": 257, "ta": 280}},
+            "g12-ch6-ex6.4-q5-i": {"status": "new", "sourcePdf": {"en": 257, "ta": 280}, "findings": ["The vectors are antiparallel and the unoriented angle of the lines is zero, although the wording asks for an acute angle."]},
+            "g12-ch6-ex6.4-q5-ii": {"status": "new", "sourcePdf": {"en": 257, "ta": 280}},
+            "g12-ch6-ex6.4-q5-iii": {"status": "new", "sourcePdf": {"en": 257, "ta": 280}, "findings": ["The direction vectors are orthogonal and the angle is 90 degrees, although the wording asks for an acute angle."]},
+            "g12-ch6-ex6.4-q6": {"status": "new", "sourcePdf": {"en": 257, "ta": 280}},
+            "g12-ch6-ex6.4-q7": {"status": "new", "sourcePdf": {"en": 257, "ta": 280}},
+            "g12-ch6-ex6.4-q8": {"status": "new", "sourcePdf": {"en": 257, "ta": 280}, "findings": ["The textbook takes perpendicularity to mean orthogonal directions. For the sole value found the lines are skew, so there is no intersecting perpendicular pair."]},
+            "g12-ch6-ex6.4-q9": {"status": "new", "sourcePdf": {"en": 257, "ta": 280}}
           }
         },
         "6.5": {
@@ -1975,16 +1983,19 @@
       "pullRequest": 517,
       "integration": "merged_main",
       "qualityRun": 46587291241,
-      "deployment": "main_quality_run_pending",
+      "deployment": "cloudflare_reviewer_release_verified",
+      "deploymentRun": 46592690061,
+      "liveVerification": "authenticated_payload_count_and_access_gate_verified",
+      "authenticatedReleaseRecords": 339,
       "exercises": ["4.1", "4.2", "4.3", "4.4", "4.5", "4.6"]
     }
   ],
   "resume": {
-    "exercise": "6.1",
-    "questionId": "g12-ch6-ex6.1-q1",
+    "exercise": "6.5",
+    "questionId": "g12-ch6-ex6.5-q1",
     "volume": 1,
-    "enPdfStart": 239,
-    "taPdfStart": 259,
-    "instruction": "Compare both printed exercise pages, enumerate all labelled parts and verify product of vectors, areas and volumes from exact vector arithmetic."
+    "enPdfStart": 263,
+    "taPdfStart": 286,
+    "instruction": "Verify intersections, exact shortest distances and the distinction between orthogonal directions and lines that actually meet."
   }
 }

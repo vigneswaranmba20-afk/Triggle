@@ -1,0 +1,161 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 6,
+  "exercise": "6.2",
+  "sourceReview": "Compared English exercise pages 237–238 and Tamil pages 258–259. The proof of the geometric mean states the required sign assumptions.",
+  "questions": {
+    "1": {
+      "enPage": 237,
+      "taPage": 258,
+      "prompt": [
+        {
+          "en": "For the vectors below, find «\\mathbf a\\cdot(\\mathbf b\\times\\mathbf c)».",
+          "ta": "கீழ்க்கண்ட வெக்டர்களுக்கு «\\mathbf a\\cdot(\\mathbf b\\times\\mathbf c)» காண்க.",
+          "math": [
+            "\\mathbf a=\\hat{i}-2\\hat{j}+3\\hat{k}",
+            "\\mathbf b=2\\hat{i}+\\hat{j}-2\\hat{k}",
+            "\\mathbf c=3\\hat{i}+2\\hat{j}+\\hat{k}"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 237,
+      "taPage": 258,
+      "prompt": [
+        {
+          "en": "Find the volume of the parallelepiped whose coterminous edges are represented by the following vectors.",
+          "ta": "கீழ்க்கண்ட வெக்டர்களால் குறிப்பிடப்படும், ஒரு புள்ளியில் சந்திக்கும் விளிம்புகளைக் கொண்ட இணைகரத் திண்மத்தின் கன அளவைக் காண்க.",
+          "math": [
+            "-6\\hat{i}+14\\hat{j}+10\\hat{k}",
+            "14\\hat{i}-10\\hat{j}-6\\hat{k}",
+            "2\\hat{i}+4\\hat{j}-2\\hat{k}"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 237,
+      "taPage": 258,
+      "prompt": [
+        {
+          "en": "The volume of the parallelepiped whose coterminous edges are the following vectors is 90 cubic units. Find the value of «\\lambda».",
+          "ta": "கீழ்க்கண்ட வெக்டர்களை ஒரு புள்ளியில் சந்திக்கும் விளிம்புகளாகக் கொண்ட இணைகரத் திண்மத்தின் கன அளவு 90 கன அலகுகள் எனில், «\\lambda»-ன் மதிப்பைக் காண்க.",
+          "math": [
+            "7\\hat{i}+\\lambda\\hat{j}-3\\hat{k}",
+            "\\hat{i}+2\\hat{j}-\\hat{k}",
+            "-3\\hat{i}+7\\hat{j}+5\\hat{k}"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "enPage": 237,
+      "taPage": 259,
+      "prompt": [
+        {
+          "en": "If «\\mathbf a,\\mathbf b,\\mathbf c» are three noncoplanar vectors given by concurrent edges of a parallelepiped of volume 4 cubic units, find the value of",
+          "ta": "«\\mathbf a,\\mathbf b,\\mathbf c» என்ற ஒரு தளம் அமையா மூன்று வெக்டர்களை ஒரு புள்ளியில் சந்திக்கும் விளிம்புகளாகக் கொண்ட இணைகரத் திண்மத்தின் கன அளவு 4 கன அலகுகள் எனில், பின்வரும் மதிப்பைக் காண்க.",
+          "math": [
+            "\\begin{aligned}&(\\mathbf a+\\mathbf b)\\cdot(\\mathbf b\\times\\mathbf c)\\\\&+(\\mathbf b+\\mathbf c)\\cdot(\\mathbf c\\times\\mathbf a)\\\\&+(\\mathbf c+\\mathbf a)\\cdot(\\mathbf a\\times\\mathbf b)\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "5": {
+      "enPage": 237,
+      "taPage": 259,
+      "prompt": [
+        {
+          "en": "Find the altitude of the parallelepiped determined by the following vectors, taking the parallelogram formed by «\\mathbf b» and «\\mathbf c» as its base.",
+          "ta": "«\\mathbf b», «\\mathbf c» என்ற வெக்டர்களால் உருவாகும் இணைகரத்தை அடிப்பக்கமாகக் கொண்டு, கீழ்க்கண்ட வெக்டர்களால் உருவாகும் இணைகரத் திண்மத்தின் உயரத்தைக் காண்க.",
+          "math": [
+            "\\mathbf a=-2\\hat{i}+5\\hat{j}+3\\hat{k}",
+            "\\mathbf b=\\hat{i}+3\\hat{j}-2\\hat{k}",
+            "\\mathbf c=-3\\hat{i}+\\hat{j}+4\\hat{k}"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "enPage": 237,
+      "taPage": 259,
+      "prompt": [
+        {
+          "en": "Determine whether the following three vectors are coplanar.",
+          "ta": "பின்வரும் மூன்று வெக்டர்கள் ஒரு தள வெக்டர்களாகுமா எனக் காண்க.",
+          "math": [
+            "2\\hat{i}+3\\hat{j}+\\hat{k}",
+            "\\hat{i}-2\\hat{j}+2\\hat{k}",
+            "3\\hat{i}+\\hat{j}+3\\hat{k}"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "enPage": 237,
+      "taPage": 259,
+      "prompt": [
+        {
+          "en": "Let the vectors be as shown. If «c_1=1» and «c_2=2», find «c_3» such that «\\mathbf a,\\mathbf b,\\mathbf c» are coplanar.",
+          "ta": "வெக்டர்கள் கீழே கொடுக்கப்பட்டுள்ளன. «c_1=1», «c_2=2» எனில், «\\mathbf a,\\mathbf b,\\mathbf c» ஒரு தள வெக்டர்களாக இருக்குமாறு «c_3»-ன் மதிப்பைக் காண்க.",
+          "math": [
+            "\\mathbf a=\\hat{i}+\\hat{j}+\\hat{k}",
+            "\\mathbf b=\\hat{i}",
+            "\\mathbf c=c_1\\hat{i}+c_2\\hat{j}+c_3\\hat{k}"
+          ]
+        }
+      ]
+    },
+    "8": {
+      "enPage": 238,
+      "taPage": 259,
+      "prompt": [
+        {
+          "en": "For the vectors below, show that «[\\mathbf a,\\mathbf b,\\mathbf c]» depends on neither «x» nor «y».",
+          "ta": "கீழ்க்கண்ட வெக்டர்களுக்கு «[\\mathbf a,\\mathbf b,\\mathbf c]» என்பது «x», «y» ஆகிய எதையும் பொறுத்து அமையாது என நிரூபிக்க.",
+          "math": [
+            "\\mathbf a=\\hat{i}-\\hat{k}",
+            "\\mathbf b=x\\hat{i}+\\hat{j}+(1-x)\\hat{k}",
+            "\\mathbf c=y\\hat{i}+x\\hat{j}+(1+x-y)\\hat{k}"
+          ]
+        }
+      ]
+    },
+    "9": {
+      "enPage": 238,
+      "taPage": 259,
+      "prompt": [
+        {
+          "en": "If the following vectors are coplanar, prove that «c» is the geometric mean of «a» and «b».",
+          "ta": "பின்வரும் வெக்டர்கள் ஒரு தள வெக்டர்கள் எனில் «a», «b» ஆகியவற்றின் பெருக்குச் சராசரி «c» என நிரூபிக்க.",
+          "math": [
+            "a\\hat{i}+a\\hat{j}+c\\hat{k}",
+            "\\hat{i}+\\hat{k}",
+            "c\\hat{i}+c\\hat{j}+b\\hat{k}"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "Coplanarity implies c squared equals ab; the usual geometric mean requires nonnegative inputs and the nonnegative root."
+    },
+    "10": {
+      "enPage": 238,
+      "taPage": 259,
+      "prompt": [
+        {
+          "en": "Let «\\mathbf a,\\mathbf b,\\mathbf c» be nonzero vectors. The unit vector «\\mathbf c» is perpendicular to both «\\mathbf a» and «\\mathbf b». If the angle between «\\mathbf a» and «\\mathbf b» is «\\dfrac{\\pi}{6}», show that",
+          "ta": "«\\mathbf a,\\mathbf b,\\mathbf c» பூச்சியமற்ற வெக்டர்கள். «\\mathbf a», «\\mathbf b» இரண்டுக்கும் செங்குத்தான அலகு வெக்டர் «\\mathbf c». «\\mathbf a», «\\mathbf b» இவற்றுக்கு இடைப்பட்ட கோணம் «\\dfrac{\\pi}{6}» எனில் பின்வருமாறு என நிறுவுக.",
+          "math": [
+            "[\\mathbf a,\\mathbf b,\\mathbf c]^2=\\dfrac14|\\mathbf a|^2|\\mathbf b|^2"
+          ]
+        }
+      ]
+    }
+  }
+}
