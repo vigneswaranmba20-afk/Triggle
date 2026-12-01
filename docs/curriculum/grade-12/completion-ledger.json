@@ -38,7 +38,9 @@
       "g12-ch3-ex3.6": 5,
       "g12-ch3-ex3.7": 10,
       "g12-ch4-ex4.1": 12,
-      "g12-ch4-ex4.2": 13
+      "g12-ch4-ex4.2": 13,
+      "g12-ch4-ex4.3": 10,
+      "g12-ch4-ex4.4": 6
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -604,8 +606,8 @@
       "title": "Inverse Trigonometric Functions",
       "numberedQuestions": 51,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 15,
-      "knownAuthoredTerminalItems": 25,
+      "newlyAuthoredNumbered": 21,
+      "knownAuthoredTerminalItems": 41,
       "exercises": {
         "4.1": {
           "volume": 1,
@@ -655,12 +657,18 @@
           "enPdfStart": 155,
           "taPdfStart": 170,
           "numberedQuestions": 4,
-          "terminalItems": null,
+          "terminalItems": 10,
           "questions": {
-            "g12-ch4-ex4.3-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.3-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.3-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.3-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch4-ex4.3-q1-i": {"status": "new", "sourcePdf": {"en": 155, "ta": 170}},
+            "g12-ch4-ex4.3-q1-ii": {"status": "new", "sourcePdf": {"en": 155, "ta": 170}},
+            "g12-ch4-ex4.3-q2-i": {"status": "new", "sourcePdf": {"en": 155, "ta": 170}},
+            "g12-ch4-ex4.3-q2-ii": {"status": "new", "sourcePdf": {"en": 155, "ta": 170}},
+            "g12-ch4-ex4.3-q3-i": {"status": "new", "sourcePdf": {"en": 156, "ta": 171}},
+            "g12-ch4-ex4.3-q3-ii": {"status": "new", "sourcePdf": {"en": 156, "ta": 171}},
+            "g12-ch4-ex4.3-q3-iii": {"status": "new", "sourcePdf": {"en": 156, "ta": 171}},
+            "g12-ch4-ex4.3-q4-i": {"status": "new", "sourcePdf": {"en": 156, "ta": 171}},
+            "g12-ch4-ex4.3-q4-ii": {"status": "new", "sourcePdf": {"en": 156, "ta": 171}},
+            "g12-ch4-ex4.3-q4-iii": {"status": "new", "sourcePdf": {"en": 156, "ta": 171}}
           }
         },
         "4.4": {
@@ -668,10 +676,14 @@
           "enPdfStart": 162,
           "taPdfStart": 178,
           "numberedQuestions": 2,
-          "terminalItems": null,
+          "terminalItems": 6,
           "questions": {
-            "g12-ch4-ex4.4-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.4-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch4-ex4.4-q1-i": {"status": "new", "sourcePdf": {"en": 162, "ta": 178}},
+            "g12-ch4-ex4.4-q1-ii": {"status": "new", "sourcePdf": {"en": 162, "ta": 178}},
+            "g12-ch4-ex4.4-q1-iii": {"status": "new", "sourcePdf": {"en": 162, "ta": 178}},
+            "g12-ch4-ex4.4-q2-i": {"status": "new", "sourcePdf": {"en": 163, "ta": 178}},
+            "g12-ch4-ex4.4-q2-ii": {"status": "new", "sourcePdf": {"en": 163, "ta": 178}},
+            "g12-ch4-ex4.4-q2-iii": {"status": "new", "sourcePdf": {"en": 163, "ta": 178}}
           }
         },
         "4.5": {
@@ -1906,11 +1918,11 @@
     }
   },
   "resume": {
-    "exercise": "4.3",
-    "questionId": "g12-ch4-ex4.3-q1",
+    "exercise": "4.5",
+    "questionId": "g12-ch4-ex4.5-q1",
     "volume": 1,
-    "enPdfStart": 155,
-    "taPdfStart": 170,
-    "instruction": "Inspect both Exercise 4.3 question pages and enumerate labelled subparts. Validate inverse tangent ranges, branches and any exceptional inputs. Resolve Chapter 2 and Chapter 3 editorial findings before certifying bilingual completion."
+    "enPdfStart": 174,
+    "taPdfStart": 191,
+    "instruction": "Inspect the paired Exercise 4.5 pages and all printed subparts before authoring. Carry through each inverse function’s domain and principal branch. Resolve Chapter 2 and Chapter 3 editorial findings before certifying bilingual completion."
   }
 }

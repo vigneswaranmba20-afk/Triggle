@@ -1,0 +1,144 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 4,
+  "exercise": "4.3",
+  "sourceReview": "Compared the paired page images, including the radical and the one-half coefficient in question 1.",
+  "questions": {
+    "1-i": {
+      "enPage": 147,
+      "taPage": 162,
+      "prompt": [
+        {
+          "en": "Find the domain of the following functions : (i)",
+          "ta": "கீழ்க்காணும் சார்புகளின் சார்பகம் காண்க. (i)",
+          "math": [
+            "\\tan^{-1}\\left(\\sqrt{9-x^2}\\right)"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 147,
+      "taPage": 162,
+      "prompt": [
+        {
+          "en": "Find the domain of the following functions : (ii)",
+          "ta": "கீழ்க்காணும் சார்புகளின் சார்பகம் காண்க. (ii)",
+          "math": [
+            "\\dfrac12\\tan^{-1}(1-x^2)-\\dfrac\\pi4"
+          ]
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 147,
+      "taPage": 162,
+      "prompt": [
+        {
+          "en": "Find the value of (i)",
+          "ta": "மதிப்பு காண்க (i)",
+          "math": [
+            "\\tan^{-1}\\left(\\tan\\dfrac{5\\pi}{4}\\right)"
+          ]
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 147,
+      "taPage": 162,
+      "prompt": [
+        {
+          "en": "Find the value of (ii)",
+          "ta": "மதிப்பு காண்க (ii)",
+          "math": [
+            "\\tan^{-1}\\left(\\tan\\left(-\\dfrac\\pi6\\right)\\right)"
+          ]
+        }
+      ]
+    },
+    "3-i": {
+      "enPage": 148,
+      "taPage": 163,
+      "prompt": [
+        {
+          "en": "Find the value of (i)",
+          "ta": "மதிப்பு காண்க (i)",
+          "math": [
+            "\\tan\\left(\\tan^{-1}\\left(\\dfrac{7\\pi}4\\right)\\right)"
+          ]
+        }
+      ]
+    },
+    "3-ii": {
+      "enPage": 148,
+      "taPage": 163,
+      "prompt": [
+        {
+          "en": "Find the value of (ii)",
+          "ta": "மதிப்பு காண்க (ii)",
+          "math": [
+            "\\tan\\left(\\tan^{-1}(1947)\\right)"
+          ]
+        }
+      ]
+    },
+    "3-iii": {
+      "enPage": 148,
+      "taPage": 163,
+      "prompt": [
+        {
+          "en": "Find the value of (iii)",
+          "ta": "மதிப்பு காண்க (iii)",
+          "math": [
+            "\\tan\\left(\\tan^{-1}(-0.2021)\\right)"
+          ]
+        }
+      ]
+    },
+    "4-i": {
+      "enPage": 148,
+      "taPage": 163,
+      "prompt": [
+        {
+          "en": "Find the value of (i)",
+          "ta": "மதிப்பு காண்க (i)",
+          "math": [
+            "\\tan\\left(\\cos^{-1}\\left(\\dfrac12\\right)-\\sin^{-1}\\left(-\\dfrac12\\right)\\right)"
+          ]
+        }
+      ]
+    },
+    "4-ii": {
+      "enPage": 148,
+      "taPage": 163,
+      "prompt": [
+        {
+          "en": "Find the value of (ii)",
+          "ta": "மதிப்பு காண்க (ii)",
+          "math": [
+            "\\sin\\left(\\tan^{-1}\\left(\\dfrac12\\right)-\\cos^{-1}\\left(\\dfrac45\\right)\\right)"
+          ]
+        }
+      ]
+    },
+    "4-iii": {
+      "enPage": 148,
+      "taPage": 163,
+      "prompt": [
+        {
+          "en": "Find the value of (iii)",
+          "ta": "மதிப்பு காண்க (iii)",
+          "math": [
+            "\\cos\\left(\\sin^{-1}\\left(\\dfrac45\\right)-\\tan^{-1}\\left(\\dfrac34\\right)\\right)"
+          ]
+        }
+      ]
+    }
+  }
+}
