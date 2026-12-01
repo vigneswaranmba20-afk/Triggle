@@ -1,0 +1,4048 @@
+{
+  "schema_version": "0.3.0",
+  "project": "Exam Intelligence V0.3",
+  "organization": "VER labs",
+  "product": "Samacheer Maths",
+  "language": "ta",
+  "generated_at": "2026-12-01T03:30:00Z",
+  "marking_guidance_disclaimer": "மதிப்பெண்களுக்கு ஏற்ப அமைக்கப்பட்ட இப்பதில்கள் VER labs-இன் சுயாதீன கல்வி வழிகாட்டுதல் மட்டுமே; அதிகாரப்பூர்வ DGE மதிப்பெண் திட்டம் அல்ல.",
+  "total_solutions": 57,
+  "solutions": [
+    {
+      "exam_question_id": "tn-g10-2024-q11",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "11",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter": 7,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 20,
+        "pdf_page_local": 4,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_arithmetic",
+        "verified_result": "40*pi sq. units",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "அளவியல்",
+      "concept": "நேர்வட்ட உருளையின் வளைபரப்பு",
+      "required_mathematical_method": "அடிப்புற விட்டத்தை ஆரமாக மாற்றி (r = d/2), வளைபரப்பு = 2*pi*r*h சூத்திரத்தைப் பயன்படுத்தவும்.",
+      "quick_solution": "விடை (அ) 40*pi சதுர அலகுகள். விட்டம் d = 10 செ.மீ என்பதால் ஆரம் r = 5 செ.மீ மற்றும் உயரம் h = 4 செ.மீ; வளைபரப்பு = 2*pi*(5)*(4) = 40*pi சதுர அலகுகள்.",
+      "understand_deeply": "உருளையின் வளைபரப்பை விரித்தால், அதன் அடிப்புறச் சுற்றளவு (2*pi*r) நீளமாகவும் உயரம் h அகலமாகவும் கொண்ட செவ்வகம் கிடைக்கும். விட்டம் 10 என்பதை ஆரமாக நேரடியாகப் பிரதியிடுவது பொதுவான பிழை; அவ்வாறு செய்தால் 80*pi என்ற தவறான விடை வரும்.",
+      "required_formulas": [
+        {
+          "label": "விட்டத்திலிருந்து ஆரம்",
+          "eq": "r = d / 2",
+          "math": "r = \\dfrac{d}{2}"
+        },
+        {
+          "label": "நேர்வட்ட உருளையின் வளைபரப்பு",
+          "eq": "CSA = 2*pi*r*h",
+          "math": "\\text{CSA} = 2\\pi r h"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "கொடுக்கப்பட்ட அடிப்புற விட்டம் d = 10 செ.மீ-இலிருந்து ஆரத்தைக் காண்க.",
+          "eq": "r = 10 / 2 = 5 cm, h = 4 cm",
+          "math": "r = \\dfrac{10}{2} = 5\\text{ cm}, \\quad h = 4\\text{ cm}"
+        },
+        {
+          "explanation": "r மற்றும் h மதிப்புகளை வளைபரப்பு சூத்திரத்தில் பிரதியிடவும்.",
+          "eq": "CSA = 2*pi*r*h = 2*pi*(5)*(4) = 40*pi sq. units",
+          "math": "\\text{CSA} = 2\\pi r h = 2\\pi(5)(4) = 40\\pi\\text{ sq. units}"
+        }
+      ],
+      "final_answer": "(அ) 40*pi சதுர அலகுகள்",
+      "final_answer_math": "\\text{(a) } 40\\pi\\text{ sq. units}"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q13",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "13",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter": 8,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 20,
+        "pdf_page_local": 4,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_bound_check",
+        "verified_result": "(c) 1.05",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "புள்ளியியலும் நிகழ்தகவும்",
+      "concept": "நிகழ்ச்சியின் நிகழ்தகவு எல்லைகள்",
+      "required_mathematical_method": "ஒவ்வொரு விருப்பத்தையும் 0 <= P(E) <= 1 என்ற நிகழ்தகவின் அடிப்படை விதியுடன் ஒப்பிடவும்.",
+      "quick_solution": "விடை (இ) 1.05. எந்தவொரு நிகழ்ச்சியின் நிகழ்தகவும் 0 <= P(E) <= 1 என்ற எல்லையில் அமைய வேண்டும்; 1.05 > 1 என்பதால் இது நிகழ்தகவாக இருக்க முடியாது.",
+      "understand_deeply": "நிகழ்தகவு என்பது சாதகமான விளைவுகளுக்கும் மொத்த விளைவுகளுக்கும் உள்ள விகிதமாகும்; எனவே இது 0-ஐ விடக் குறைவாகவோ 1-ஐ விட அதிகமாகவோ இருக்க முடியாது. 0 (நடக்க இயலாத நிகழ்ச்சி) மற்றும் 1 (உறுதியான நிகழ்ச்சி) இரண்டும் சரியான நிகழ்தகவுகளாகும்.",
+      "required_formulas": [
+        {
+          "label": "நிகழ்தகவு எல்லை",
+          "eq": "0 <= P(E) <= 1",
+          "math": "0 \\le P(E) \\le 1"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "0, 0.5, 1.05 மற்றும் 1 ஆகிய மதிப்புகளுக்கு 0 <= P(E) <= 1 என்ற நிபந்தனையைச் சரிபார்க்கவும்.",
+          "eq": "0 <= 0, 0.5, 1 <= 1 (valid), whereas 1.05 > 1 (invalid)",
+          "math": "0 \\le 0,\\, 0.5,\\, 1 \\le 1 \\quad \\text{but} \\quad 1.05 > 1"
+        }
+      ],
+      "final_answer": "(இ) 1.05",
+      "final_answer_math": "\\text{(c) } 1.05"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q15",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "15",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 1,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 21,
+        "pdf_page_local": 5,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 1.2"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_set_algebra",
+        "verified_result": "A={3,5}, B={2,4}",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "உறவுகளும் சார்புகளும்",
+      "concept": "கார்டீசியன் பெருக்கலிலிருந்து கணங்களைக் காணுதல்",
+      "required_mathematical_method": "வரிசைச் சோடிகளின் முதல் உறுப்புகளின் கணமாக A-ஐயும், இரண்டாம் உறுப்புகளின் கணமாக B-ஐயும் எழுதவும்.",
+      "quick_solution": "A = {3, 5} (முதல் உறுப்புகளின் கணம்) மற்றும் B = {2, 4} (இரண்டாம் உறுப்புகளின் கணம்).",
+      "understand_deeply": "A x B-இல் உள்ள ஒவ்வொரு வரிசைச் சோடி (a, b)-இலும் முதல் உறுப்பு A-இலிருந்தும் இரண்டாம் உறுப்பு B-இலிருந்தும் எடுக்கப்படும். கணத்தில் உறுப்புகள் மீண்டும் எழுதப்படாது. n(A)*n(B) = 2*2 = 4 என்பது கொடுக்கப்பட்ட 4 சோடிகளுடன் பொருந்துகிறது.",
+      "required_formulas": [
+        {
+          "label": "கார்டீசியன் பெருக்கல் வரையறை",
+          "eq": "A x B = {(a, b) | a in A, b in B}",
+          "math": "A \\times B = \\{(a, b) \\mid a \\in A,\\; b \\in B\\}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "A x B-இல் உள்ள வரிசைச் சோடிகளின் அனைத்து முதல் உறுப்புகளின் கணமாக A-ஐ எழுதவும்.",
+          "eq": "A = {3, 5}",
+          "math": "A = \\{3, 5\\}"
+        },
+        {
+          "explanation": "A x B-இல் உள்ள வரிசைச் சோடிகளின் அனைத்து இரண்டாம் உறுப்புகளின் கணமாக B-ஐ எழுதவும்.",
+          "eq": "B = {2, 4}",
+          "math": "B = \\{2, 4\\}"
+        }
+      ],
+      "final_answer": "A = {3, 5} மற்றும் B = {2, 4}",
+      "final_answer_math": "A = \\{3, 5\\}, \\quad B = \\{2, 4\\}"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q16",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "16",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 1,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 21,
+        "pdf_page_local": 5,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 1.21"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_symbolic_composition",
+        "verified_result": "k = -1",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "உறவுகளும் சார்புகளும்",
+      "concept": "சார்புகளின் சேர்ப்பு",
+      "required_mathematical_method": "(f o g)(x) மற்றும் (g o f)(x) ஆகியவற்றைக் கணக்கிட்டுச் சமப்படுத்தி k-இன் மதிப்பைக் காண்க.",
+      "quick_solution": "(f o g)(x) = 6x + 3k - 2 மற்றும் (g o f)(x) = 6x - 4 + k. சமப்படுத்த, 3k - 2 = k - 4 => 2k = -2 => k = -1.",
+      "understand_deeply": "பொதுவாக சார்புகளின் சேர்ப்பு பரிமாற்றுப் பண்பு உடையதல்ல (f o g != g o f). இங்கு f o g = g o f எனச் சமப்படுத்தும்போது 6x உறுப்புகள் நீக்கப்பட்டு, k-க்கான எளிய நேரியல் சமன்பாடு கிடைக்கிறது.",
+      "required_formulas": [
+        {
+          "label": "சார்பு சேர்ப்பு",
+          "eq": "(f o g)(x) = f(g(x))",
+          "math": "(f \\circ g)(x) = f(g(x))"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "f(x) = 3x - 2-இல் g(x) = 2x + k-ஐப் பிரதியிட்டு (f o g)(x)-ஐக் காண்க.",
+          "eq": "(f o g)(x) = 3(2x + k) - 2 = 6x + 3k - 2",
+          "math": "(f \\circ g)(x) = f(2x + k) = 3(2x + k) - 2 = 6x + 3k - 2"
+        },
+        {
+          "explanation": "g(x) = 2x + k-இல் f(x) = 3x - 2-ஐப் பிரதியிட்டு (g o f)(x)-ஐக் காண்க.",
+          "eq": "(g o f)(x) = 2(3x - 2) + k = 6x - 4 + k",
+          "math": "(g \\circ f)(x) = g(3x - 2) = 2(3x - 2) + k = 6x - 4 + k"
+        },
+        {
+          "explanation": "(f o g)(x) = (g o f)(x) எனச் சமப்படுத்தி k-ஐத் தீர்க்கவும்.",
+          "eq": "6x + 3k - 2 = 6x - 4 + k => 2k = -2 => k = -1",
+          "math": "\\begin{aligned} 6x + 3k - 2 &= 6x - 4 + k \\\\ 3k - k &= -4 + 2 \\\\ 2k &= -2 \\implies k = -1 \\end{aligned}"
+        }
+      ],
+      "final_answer": "k = -1",
+      "final_answer_math": "k = -1"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q17",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "17",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 2,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 21,
+        "pdf_page_local": 5,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 2.10"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_prime_factorization",
+        "verified_result": "(2,5) or (5,2)",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "எண்களும் தொடர்வரிசைகளும்",
+      "concept": "அடிப்படை எண்கணிதத் தேற்றம் (பகாக் காரணிப்படுத்துதல்)",
+      "required_mathematical_method": "800-ஐப் பகாக் காரணிப்படுத்தி a^b * b^a வடிவத்துடன் ஒப்பிட்டு a, b மதிப்புகளைக் காண்க.",
+      "quick_solution": "800 = 2^5 * 5^2. இதனை a^b * b^a = 800 உடன் ஒப்பிட, a = 2, b = 5 (அல்லது a = 5, b = 2).",
+      "understand_deeply": "அடிப்படை எண்கணிதத் தேற்றத்தின்படி 800-இன் பகாக் காரணி வடிவம் 2^5 * 5^2 என்பது தனித்தது. பெருக்கல் பரிமாற்றுப் பண்பு கொண்டதால் (a = 2, b = 5) மற்றும் (a = 5, b = 2) ஆகிய இரண்டும் சரியான மிகை முழு தீர்வுகளாகும்.",
+      "required_formulas": [
+        {
+          "label": "தனித்த பகாக் காரணிப்படுத்துதல்",
+          "eq": "800 = 2^5 * 5^2",
+          "math": "800 = 2^5 \\times 5^2"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "800-ஐப் பகா எண்களின் அடுக்குகளின் பெருக்கலாக எழுதுக.",
+          "eq": "800 = 8 * 100 = 2^3 * 2^2 * 5^2 = 2^5 * 5^2",
+          "math": "800 = 8 \\times 100 = 2^3 \\times 2^2 \\times 5^2 = 2^5 \\times 5^2"
+        },
+        {
+          "explanation": "a^b * b^a = 800 உடன் ஒப்பிட்டு a மற்றும் b மதிப்புகளை எழுதுக.",
+          "eq": "a = 2, b = 5 (or a = 5, b = 2)",
+          "math": "a^b \\times b^a = 2^5 \\times 5^2 \\implies (a, b) = (2, 5) \\text{ or } (5, 2)"
+        }
+      ],
+      "final_answer": "a = 2, b = 5 (அல்லது a = 5, b = 2)",
+      "final_answer_math": "a = 2,\\, b = 5 \\quad (\\text{or } a = 5,\\, b = 2)"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q19",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "19",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 3,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 22,
+        "pdf_page_local": 6,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 3.24"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_vieta_and_roots",
+        "verified_result": "sum=-8, product=-65",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "இயற்கணிதம்",
+      "concept": "இருபடிச் சமன்பாட்டின் மூலங்களின் கூடுதல் மற்றும் பெருக்கற்பலன்",
+      "required_mathematical_method": "ax^2 + bx + c = 0 உடன் ஒப்பிட்டு alpha + beta = -b/a மற்றும் alpha*beta = c/a சூத்திரங்களைப் பயன்படுத்தவும்.",
+      "quick_solution": "இங்கு a = 1, b = 8, c = -65. மூலங்களின் கூடுதல் = -b/a = -8; மூலங்களின் பெருக்கற்பலன் = c/a = -65.",
+      "understand_deeply": "மூலங்களைத் தனித்தனியாகக் கண்டுபிடிக்காமலேயே அவற்றின் கூடுதல் மற்றும் பெருக்கற்பலனைக் கெழுக்களிலிருந்து நேரடியாகக் காணலாம். சரிபார்ப்பு: (x + 13)(x - 5) = 0 என்பதன் மூலங்கள் -13, 5; கூடுதல் -8, பெருக்கற்பலன் -65.",
+      "required_formulas": [
+        {
+          "label": "மூலங்களுக்கும் கெழுக்களுக்கும் உள்ள தொடர்பு",
+          "eq": "alpha + beta = -b/a, alpha*beta = c/a",
+          "math": "\\alpha + \\beta = -\\dfrac{b}{a}, \\quad \\alpha\\beta = \\dfrac{c}{a}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "x^2 + 8x - 65 = 0 என்பதை ax^2 + bx + c = 0 உடன் ஒப்பிடவும்.",
+          "eq": "a = 1, b = 8, c = -65",
+          "math": "a = 1, \\quad b = 8, \\quad c = -65"
+        },
+        {
+          "explanation": "மூலங்களின் கூடுதல் மற்றும் பெருக்கற்பலனைக் கணக்கிடுக.",
+          "eq": "alpha + beta = -8/1 = -8; alpha*beta = -65/1 = -65",
+          "math": "\\alpha + \\beta = -\\dfrac{8}{1} = -8, \\qquad \\alpha\\beta = \\dfrac{-65}{1} = -65"
+        }
+      ],
+      "final_answer": "மூலங்களின் கூடுதல் = -8, மூலங்களின் பெருக்கற்பலன் = -65",
+      "final_answer_math": "\\alpha + \\beta = -8, \\quad \\alpha\\beta = -65"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q23",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "23",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 6,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 22,
+        "pdf_page_local": 6,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 6.9"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_symbolic_trig_identity",
+        "verified_result": "LHS^2 - RHS^2 === 0 (for sin theta > 0)",
+        "proof_type": "symbolic_identity"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "முக்கோணவியல்",
+      "concept": "விகிதமுறுத்தல் மூலம் முக்கோணவியல் முற்றொருமை நிரூபணம்",
+      "required_mathematical_method": "வர்க்கமூலத்தினுள் தொகுதியையும் பகுதியையும் (1 + cos theta)-ஆல் பெருக்கி, 1 - cos^2 theta = sin^2 theta என மாற்றிப் பிரித்து எழுதவும்.",
+      "quick_solution": "வர்க்கமூலத்தினுள் (1+cos theta)/(1+cos theta)-ஆல் பெருக்க, sqrt((1+cos theta)^2 / sin^2 theta) = (1+cos theta)/sin theta = cosec theta + cot theta (0 < theta < pi).",
+      "understand_deeply": "இணைக் கோவையான (1 + cos theta)-ஆல் பெருக்குவதால் பகுதி 1 - cos^2 theta = sin^2 theta என முழு வர்க்கமாகிறது; இதனால் வர்க்கமூலத்தை எளிதாக நீக்கலாம் (sin theta > 0 எனும் குறுங்கோணங்களுக்கு).",
+      "required_formulas": [
+        {
+          "label": "பிதாகரஸ் முற்றொருமை",
+          "eq": "1 - cos^2(theta) = sin^2(theta)",
+          "math": "1 - \\cos^2\\theta = \\sin^2\\theta"
+        },
+        {
+          "label": "தலைகீழ் மற்றும் ஈவு முற்றொருமைகள்",
+          "eq": "1/sin(theta) = cosec(theta), cos(theta)/sin(theta) = cot(theta)",
+          "math": "\\dfrac{1}{\\sin\\theta} = \\operatorname{cosec}\\theta, \\quad \\dfrac{\\cos\\theta}{\\sin\\theta} = \\cot\\theta"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "இடது பக்கத்திலிருந்து தொடங்கி, வர்க்கமூலத்தினுள் தொகுதி மற்றும் பகுதியை (1 + cos theta)-ஆல் பெருக்குக.",
+          "eq": "LHS = sqrt(((1 + cos theta)(1 + cos theta)) / ((1 - cos theta)(1 + cos theta))) = sqrt((1 + cos theta)^2 / (1 - cos^2 theta))",
+          "math": "\\text{LHS} = \\sqrt{\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}\\cdot\\dfrac{1+\\cos\\theta}{1+\\cos\\theta}} = \\sqrt{\\dfrac{(1+\\cos\\theta)^2}{1-\\cos^2\\theta}}"
+        },
+        {
+          "explanation": "1 - cos^2 theta = sin^2 theta எனப் பிரதியிட்டு வர்க்கமூலம் காண்க (0 < theta < pi எனில் sin theta > 0).",
+          "eq": "LHS = sqrt((1 + cos theta)^2 / sin^2 theta) = (1 + cos theta) / sin theta",
+          "math": "\\text{LHS} = \\sqrt{\\dfrac{(1+\\cos\\theta)^2}{\\sin^2\\theta}} = \\dfrac{1+\\cos\\theta}{\\sin\\theta}"
+        },
+        {
+          "explanation": "இரு பின்னங்களாகப் பிரித்து வலது பக்கத்தைப் பெறுக.",
+          "eq": "= 1/sin theta + cos theta/sin theta = cosec theta + cot theta = RHS",
+          "math": "= \\dfrac{1}{\\sin\\theta} + \\dfrac{\\cos\\theta}{\\sin\\theta} = \\operatorname{cosec}\\theta + \\cot\\theta = \\text{RHS}"
+        }
+      ],
+      "final_answer": "நிரூபிக்கப்பட்டது: இடது பக்கம் = வலது பக்கம் = cosec theta + cot theta",
+      "final_answer_math": "\\sqrt{\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}} = \\operatorname{cosec}\\theta + \\cot\\theta"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q24",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "24",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 7,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 23,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 7.9"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_arithmetic",
+        "verified_result": "4158 sq. m",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "அளவியல்",
+      "concept": "திண்ம அரைக்கோளத்தின் மொத்தப் புறப்பரப்பு",
+      "required_mathematical_method": "திண்ம அரைக்கோளத்தின் மொத்தப் புறப்பரப்பு = 3 * (அடிப்பரப்பு) = 3 * pi * r^2 என்ற தொடர்பைப் பயன்படுத்தவும்.",
+      "quick_solution": "அடிப்பரப்பு = pi*r^2 = 1386 ச.மீ. எனவே மொத்தப் புறப்பரப்பு = 3*pi*r^2 = 3 * 1386 = 4158 ச.மீ.",
+      "understand_deeply": "திண்ம அரைக்கோளத்தின் வளைபரப்பு 2*pi*r^2 மற்றும் தட்டையான வட்ட அடிப்பரப்பு pi*r^2; எனவே மொத்தப் புறப்பரப்பு 3*pi*r^2 ஆகும். அடிப்பரப்பு pi*r^2 = 1386 ச.மீ நேரடியாகக் கொடுக்கப்பட்டுள்ளதால், 3-ஆல் பெருக்கினால் போதும்.",
+      "required_formulas": [
+        {
+          "label": "அரைக்கோளத்தின் அடிப்பரப்பு",
+          "eq": "Base area = pi*r^2",
+          "math": "\\text{Base area} = \\pi r^2"
+        },
+        {
+          "label": "திண்ம அரைக்கோளத்தின் மொத்தப் புறப்பரப்பு",
+          "eq": "TSA = 3*pi*r^2",
+          "math": "\\text{TSA} = 3\\pi r^2"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "அரைக்கோளத்தின் வட்ட அடிப்பரப்பு pi*r^2 = 1386 ச.மீ எனக் குறிக்கவும்.",
+          "eq": "pi*r^2 = 1386 sq. m",
+          "math": "\\pi r^2 = 1386\\text{ m}^2"
+        },
+        {
+          "explanation": "மொத்தப் புறப்பரப்பு TSA = 3*pi*r^2 என்பதைக் கணக்கிடுக.",
+          "eq": "TSA = 3 * 1386 = 4158 sq. m",
+          "math": "\\text{TSA} = 3\\pi r^2 = 3 \\times 1386 = 4158\\text{ m}^2"
+        }
+      ],
+      "final_answer": "4158 ச.மீ",
+      "final_answer_math": "4158\\text{ m}^2"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q25",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "25",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 7,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 23,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 7.15"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_arithmetic",
+        "verified_result": "500 cu. m",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "அளவியல்",
+      "concept": "அடிப்பரப்பு மற்றும் உயரத்திலிருந்து உருளையின் கன அளவு",
+      "required_mathematical_method": "கன அளவு = அடிப்பரப்பு * உயரம் என்ற சூத்திரத்தைப் பயன்படுத்தவும்.",
+      "quick_solution": "கன அளவு = அடிப்பரப்பு * உயரம் = 250 * 2 = 500 க.மீ.",
+      "understand_deeply": "வட்ட அடிப்பரப்பு pi*r^2 = 250 ச.மீ மற்றும் உயரம் h = 2 மீ என்பதால், இரண்டையும் பெருக்க உருளையின் கன அளவு கன மீட்டரில் (க.மீ) நேரடியாகக் கிடைக்கும்.",
+      "required_formulas": [
+        {
+          "label": "உருளையின் கன அளவு",
+          "eq": "V = pi*r^2*h = (Base area) * h",
+          "math": "V = \\pi r^2 h = (\\text{Base area}) \\times h"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "கொடுக்கப்பட்ட அடிப்பரப்பு மற்றும் உயரத்தை ஒரே அலகில் (மீட்டரில்) எழுதுக.",
+          "eq": "Base area = 250 sq. m, h = 2 m",
+          "math": "\\pi r^2 = 250\\text{ m}^2, \\quad h = 2\\text{ m}"
+        },
+        {
+          "explanation": "அடிப்பரப்பை உயரத்தால் பெருக்கி கன அளவைக் காண்க.",
+          "eq": "V = 250 * 2 = 500 cu. m",
+          "math": "V = 250 \\times 2 = 500\\text{ m}^3"
+        }
+      ],
+      "final_answer": "500 க.மீ",
+      "final_answer_math": "500\\text{ m}^3"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q26",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "26",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 8,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 23,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 8.1"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_rational_statistics",
+        "verified_result": "R=49, coeff=49/85",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "புள்ளியியலும் நிகழ்தகவும்",
+      "concept": "தரவுகளின் வீச்சு மற்றும் வீச்சுக்கெழு",
+      "required_mathematical_method": "மிகப்பெரிய மதிப்பு L மற்றும் மிகச்சிறிய மதிப்பு S-ஐக் கண்டறிந்து, வீச்சு R = L - S மற்றும் வீச்சுக்கெழு = (L - S)/(L + S) கணக்கிடுக.",
+      "quick_solution": "L = 67, S = 18. வீச்சு = 67 - 18 = 49. வீச்சுக்கெழு = 49 / (67 + 18) = 49 / 85 ≈ 0.576.",
+      "understand_deeply": "வீச்சு என்பது தரவின் பரவலைக் காட்டும் முழுமையான அளவு; வீச்சுக்கெழு என்பது அலகற்ற ஒப்பீட்டு அளவாகும். தரவுகளை ஏறுவரிசையில் எழுதுவது L மற்றும் S-ஐத் தவறின்றி அடையாளம் காண உதவும்.",
+      "required_formulas": [
+        {
+          "label": "வீச்சு",
+          "eq": "R = L - S",
+          "math": "R = L - S"
+        },
+        {
+          "label": "வீச்சுக்கெழு",
+          "eq": "Coeff. of range = (L - S) / (L + S)",
+          "math": "\\text{Coefficient of range} = \\dfrac{L - S}{L + S}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "25, 67, 48, 53, 18, 39, 44 என்ற தரவுகளில் மிகப்பெரிய (L) மற்றும் மிகச்சிறிய (S) மதிப்புகளைக் காண்க.",
+          "eq": "L = 67, S = 18",
+          "math": "L = 67, \\quad S = 18"
+        },
+        {
+          "explanation": "வீச்சு R = L - S என்பதைக் கணக்கிடுக.",
+          "eq": "R = 67 - 18 = 49",
+          "math": "R = 67 - 18 = 49"
+        },
+        {
+          "explanation": "வீச்சுக்கெழு (L - S)/(L + S) என்பதைக் கணக்கிடுக.",
+          "eq": "Coefficient of range = (67 - 18)/(67 + 18) = 49/85 ≈ 0.576",
+          "math": "\\text{Coefficient of range} = \\dfrac{67 - 18}{67 + 18} = \\dfrac{49}{85} \\approx 0.576"
+        }
+      ],
+      "final_answer": "வீச்சு = 49; வீச்சுக்கெழு = 49/85 (≈ 0.576)",
+      "final_answer_math": "R = 49, \\quad \\text{Coefficient of range} = \\dfrac{49}{85} \\approx 0.576"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q27",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "27",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 8,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 23,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 8.21"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_sample_space_enumeration",
+        "verified_result": "2/7",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "புள்ளியியலும் நிகழ்தகவும்",
+      "concept": "நெட்டாண்டு (லீப் வருடம்) நிகழ்தகவு",
+      "required_mathematical_method": "366 நாட்களை 52 முழு வாரங்கள் + 2 தொடர் நாட்கள் எனப் பிரித்து, 7 சம வாய்ப்புள்ள கூறுவெளியை எழுதி சனிக்கிழமை உள்ள வாய்ப்புகளை எண்ணுக.",
+      "quick_solution": "ஒரு நெட்டாண்டில் 366 நாட்கள் = 52 வாரங்கள் + 2 நாட்கள். மீதமுள்ள 2 தொடர் நாட்களுக்கான 7 வாய்ப்புகளில் {(வெள்ளி, சனி), (சனி, ஞாயிறு)} ஆகிய 2 வாய்ப்புகளில் சனிக்கிழமை உள்ளது; எனவே P(A) = 2/7.",
+      "understand_deeply": "52 முழு வாரங்களில் 52 சனிக்கிழமைகள் நிச்சயமாக அமையும். 53-ஆவது சனிக்கிழமை கிடைக்க, மீதமுள்ள 2 அடுத்தடுத்த நாட்களில் ஏதேனும் ஒரு நாள் சனிக்கிழமையாக இருக்க வேண்டும்.",
+      "required_formulas": [
+        {
+          "label": "நிகழ்தகவு சூத்திரம்",
+          "eq": "P(A) = n(A) / n(S)",
+          "math": "P(A) = \\dfrac{n(A)}{n(S)}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "நெட்டாண்டின் 366 நாட்களை வாரங்களாகவும் மீதமுள்ள நாட்களாகவும் எழுதுக.",
+          "eq": "366 = 52 * 7 + 2 (52 full weeks and 2 consecutive extra days)",
+          "math": "366 = 52 \\times 7 + 2"
+        },
+        {
+          "explanation": "மீதமுள்ள 2 தொடர் நாட்களுக்கான கூறுவெளி S எழுதுக: n(S) = 7.",
+          "eq": "S = {(Sun,Mon), (Mon,Tue), (Tue,Wed), (Wed,Thu), (Thu,Fri), (Fri,Sat), (Sat,Sun)}, n(S) = 7",
+          "math": "n(S) = 7"
+        },
+        {
+          "explanation": "53-ஆவது சனிக்கிழமை கிடைக்கும் நிகழ்ச்சி A = {(வெள்ளி, சனி), (சனி, ஞாயிறு)}, n(A) = 2.",
+          "eq": "P(A) = n(A)/n(S) = 2/7",
+          "math": "P(A) = \\dfrac{n(A)}{n(S)} = \\dfrac{2}{7}"
+        }
+      ],
+      "final_answer": "2/7",
+      "final_answer_math": "\\dfrac{2}{7}"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q28",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "28",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": true,
+      "chapter": 2,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 23,
+        "pdf_page_local": 7,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "euclid_algorithm_exact",
+        "verified_result": "HCF(23,12) = 1",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "எண்களும் தொடர்வரிசைகளும்",
+      "concept": "யூக்ளிடின் வகுத்தல் வழிமுறை / சார்பகா எண்களின் மீ.பொ.வ",
+      "required_mathematical_method": "மீதி 0 வரும் வரை யூக்ளிடின் வகுத்தல் வழிமுறையைத் தொடர்ந்து பயன்படுத்தவும்; கடைசி பூச்சியமற்ற வகுத்தி மீ.பொ.வ ஆகும்.",
+      "quick_solution": "23 = 12(1) + 11; 12 = 11(1) + 1; 11 = 1(11) + 0. கடைசி பூச்சியமற்ற வகுத்தி 1 என்பதால் மீ.பொ.வ(23, 12) = 1.",
+      "understand_deeply": "23 என்பது ஒரு பகா எண் மற்றும் 12-ஐ வகுக்காது என்பதால் 23-உம் 12-உம் சார்பகா எண்கள்; அவற்றின் மீ.பொ.வ 1 ஆகும். இருப்பினும் தேர்வில் முழு மதிப்பெண் பெற யூக்ளிடின் வகுத்தல் படிகளைத் தெளிவாக எழுதுவது அவசியம்.",
+      "required_formulas": [
+        {
+          "label": "யூக்ளிடின் வகுத்தல் துணைத் தேற்றம்",
+          "eq": "a = bq + r, 0 <= r < b",
+          "math": "a = bq + r, \\quad 0 \\le r < b"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "23 மற்றும் 12 (23 > 12) ஆகியவற்றிற்கு யூக்ளிடின் வகுத்தல் வழிமுறையைப் பயன்படுத்தவும்.",
+          "eq": "23 = 12 * 1 + 11 (remainder 11 != 0)",
+          "math": "23 = 12 \\times 1 + 11 \\quad (r = 11 \\neq 0)"
+        },
+        {
+          "explanation": "மீதி 0 வரும் வரை 12-ஐ 11-ஆலும், பின்னர் 11-ஐ 1-ஆலும் வகுக்கவும்.",
+          "eq": "12 = 11 * 1 + 1; 11 = 1 * 11 + 0",
+          "math": "\\begin{aligned} 12 &= 11 \\times 1 + 1 \\quad (r = 1 \\neq 0) \\\\ 11 &= 1 \\times 11 + 0 \\quad (r = 0) \\end{aligned}"
+        },
+        {
+          "explanation": "கடைசி பூச்சியமற்ற வகுத்தியான 1 என்பது மீ.பொ.வ ஆகும்.",
+          "eq": "HCF(23, 12) = 1",
+          "math": "\\text{HCF}(23, 12) = 1"
+        }
+      ],
+      "final_answer": "மீ.பொ.வ(23, 12) = 1",
+      "final_answer_math": "\\text{HCF}(23, 12) = 1"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q29",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "29",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 1,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 23,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 1.3"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_set_algebra",
+        "verified_result": "LHS == RHS (6 pairs)",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "உறவுகளும் சார்புகளும்",
+      "concept": "கணச் சேர்ப்பின் மீதான கார்டீசியன் பெருக்கலின் பங்கீட்டுப் பண்பு",
+      "required_mathematical_method": "A, B, C கணங்களைப் பட்டியல் முறையில் எழுதி, இடது பக்கம் A x (B u C) மற்றும் வலது பக்கம் (A x B) u (A x C) ஆகியவற்றைத் தனித்தனியாகக் கணக்கிட்டு ஒப்பிடுக.",
+      "quick_solution": "A = {2, 3}, B = {0, 1}, C = {1, 2}. இடது பக்கம் A x {0, 1, 2} மற்றும் வலது பக்கம் (A x B) u (A x C) இரண்டும் {(2,0), (2,1), (2,2), (3,0), (3,1), (3,2)} எனச் சமமாகின்றன. சரிபார்க்கப்பட்டது.",
+      "understand_deeply": "எண் தொகுப்புகளைக் கவனமாகப் பார்க்க வேண்டும்: இயல் எண்கள் N = {1, 2, 3, ...} 1-இல் தொடங்கும்; முழு எண்கள் W = {0, 1, 2, ...} 0-ஐ உள்ளடக்கும். < குறியீடு எல்லை மதிப்பைச் சேர்க்காது, <= சேர்க்கும்.",
+      "required_formulas": [
+        {
+          "label": "பங்கீட்டு விதி",
+          "eq": "A x (B u C) = (A x B) u (A x C)",
+          "math": "A \\times (B \\cup C) = (A \\times B) \\cup (A \\times C)"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "A, B மற்றும் C கணங்களைப் பட்டியல் முறையில் எழுதுக.",
+          "eq": "A = {2, 3}, B = {0, 1}, C = {1, 2}",
+          "math": "\\begin{aligned} A &= \\{x \\in \\mathbb{N} \\mid 1 < x < 4\\} = \\{2, 3\\} \\\\ B &= \\{x \\in \\mathbb{W} \\mid 0 \\le x < 2\\} = \\{0, 1\\} \\\\ C &= \\{x \\in \\mathbb{N} \\mid x < 3\\} = \\{1, 2\\} \\end{aligned}"
+        },
+        {
+          "explanation": "இடது பக்கம்: முதலில் B u C கண்டு, பின்னர் A x (B u C) காண்க.",
+          "eq": "B u C = {0, 1, 2}; A x (B u C) = {(2,0),(2,1),(2,2),(3,0),(3,1),(3,2)}",
+          "math": "\\begin{aligned} B \\cup C &= \\{0, 1, 2\\} \\\\ A \\times (B \\cup C) &= \\{(2,0),(2,1),(2,2),(3,0),(3,1),(3,2)\\} \\quad \\text{--- (1)} \\end{aligned}"
+        },
+        {
+          "explanation": "வலது பக்கம்: A x B, A x C மற்றும் அவற்றின் சேர்ப்பைக் காண்க.",
+          "eq": "A x B = {(2,0),(2,1),(3,0),(3,1)}; A x C = {(2,1),(2,2),(3,1),(3,2)}; (A x B) u (A x C) = {(2,0),(2,1),(2,2),(3,0),(3,1),(3,2)}",
+          "math": "\\begin{aligned} A \\times B &= \\{(2,0),(2,1),(3,0),(3,1)\\} \\\\ A \\times C &= \\{(2,1),(2,2),(3,1),(3,2)\\} \\\\ (A \\times B) \\cup (A \\times C) &= \\{(2,0),(2,1),(2,2),(3,0),(3,1),(3,2)\\} \\quad \\text{--- (2)} \\end{aligned}"
+        },
+        {
+          "explanation": "(1) மற்றும் (2)-இலிருந்து இடது பக்கம் = வலது பக்கம் எனச் சரிபார்க்கப்பட்டது.",
+          "eq": "A x (B u C) = (A x B) u (A x C)",
+          "math": "\\therefore\\; A \\times (B \\cup C) = (A \\times B) \\cup (A \\times C)"
+        }
+      ],
+      "final_answer": "சரிபார்க்கப்பட்டது: இரு பக்கங்களும் {(2,0), (2,1), (2,2), (3,0), (3,1), (3,2)} எனச் சமம்.",
+      "final_answer_math": "A \\times (B \\cup C) = (A \\times B) \\cup (A \\times C) = \\{(2,0),(2,1),(2,2),(3,0),(3,1),(3,2)\\}"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q30",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "30",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 1,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "arrow_diagram_and_discrete_graph",
+        "elements": [
+          "Oval A={0,1,2,3}",
+          "Oval B={1,3,5,7,9}",
+          "Arrows 0->1, 1->3, 2->5, 3->7",
+          "Cartesian plot of (0,1),(1,3),(2,5),(3,7)"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 24,
+        "pdf_page_local": 8,
+        "classification": "Similar question pattern",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_function_evaluation",
+        "verified_result": "{(0,1),(1,3),(2,5),(3,7)}",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "உறவுகளும் சார்புகளும்",
+      "concept": "சார்பினை நான்கு வகைகளில் குறித்தல்",
+      "required_mathematical_method": "A = {0, 1, 2, 3}-இன் ஒவ்வொரு உறுப்புக்கும் f(x) = 2x + 1 மதிப்பைக் கணக்கிட்டு அம்புக்குறி படம், அட்டவணை, வரிசைச் சோடிகளின் கணம் மற்றும் வரைபடம் ஆகியவற்றை அமைக்கவும்.",
+      "quick_solution": "f(0)=1, f(1)=3, f(2)=5, f(3)=7. வரிசைச் சோடிகளின் கணம்: {(0,1), (1,3), (2,5), (3,7)}. B-இல் உள்ள 9-க்கு முன்உரு இல்லை. அம்புக்குறி படம், அட்டவணை மற்றும் 4 புள்ளிகளின் வரைபடம் வரைக.",
+      "understand_deeply": "சார்பகம் A = {0, 1, 2, 3} ஒரு முடிவுறு கணம் என்பதால் வரைபடத்தில் 4 தனித்த புள்ளிகளை மட்டும் குறிக்க வேண்டும் (நேர்க்கோடாக இணைக்கக் கூடாது). அம்புக்குறி படத்தில் துணைச்சார்பகம் B-க்குள் 9-ஐ எழுத வேண்டும்.",
+      "required_formulas": [
+        {
+          "label": "கொடுக்கப்பட்ட சார்பு விதி",
+          "eq": "f(x) = 2x + 1",
+          "math": "f(x) = 2x + 1"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "A = {0, 1, 2, 3}-இல் உள்ள ஒவ்வொரு x-க்கும் f(x) = 2x + 1 மதிப்பைக் காண்க.",
+          "eq": "f(0)=1, f(1)=3, f(2)=5, f(3)=7",
+          "math": "\\begin{aligned} f(0) &= 2(0)+1 = 1 \\\\ f(1) &= 2(1)+1 = 3 \\\\ f(2) &= 2(2)+1 = 5 \\\\ f(3) &= 2(3)+1 = 7 \\end{aligned}"
+        },
+        {
+          "explanation": "(i) அம்புக்குறி படம்: A = {0, 1, 2, 3} மற்றும் B = {1, 3, 5, 7, 9} நீள்வட்டங்களை வரைந்து 0->1, 1->3, 2->5, 3->7 என அம்புக்குறிகள் இடுக (9 இணைக்கப்படாமல் இருக்கும்).",
+          "eq": "0->1, 1->3, 2->5, 3->7 (codomain B also contains 9)",
+          "math": "0 \\mapsto 1,\\quad 1 \\mapsto 3,\\quad 2 \\mapsto 5,\\quad 3 \\mapsto 7"
+        },
+        {
+          "explanation": "(ii) அட்டவணை: x வரிசை: 0, 1, 2, 3; f(x) வரிசை: 1, 3, 5, 7.",
+          "eq": "x: 0, 1, 2, 3 | f(x): 1, 3, 5, 7",
+          "math": "\\begin{array}{|c|c|c|c|c|}\\hline x & 0 & 1 & 2 & 3 \\\\ \\hline f(x) & 1 & 3 & 5 & 7 \\\\ \\hline \\end{array}"
+        },
+        {
+          "explanation": "(iii) வரிசைச் சோடிகளின் கணம்: f = {(0, 1), (1, 3), (2, 5), (3, 7)}.",
+          "eq": "f = {(0, 1), (1, 3), (2, 5), (3, 7)}",
+          "math": "f = \\{(0, 1),\\, (1, 3),\\, (2, 5),\\, (3, 7)\\}"
+        },
+        {
+          "explanation": "(iv) வரைபடம்: கார்டீசியன் தளத்தில் (0, 1), (1, 3), (2, 5), (3, 7) ஆகிய நான்கு புள்ளிகளைக் குறிக்கவும்.",
+          "eq": "Plot points (0,1), (1,3), (2,5), (3,7)",
+          "math": "\\text{Points: } (0,1),\\; (1,3),\\; (2,5),\\; (3,7)"
+        }
+      ],
+      "final_answer": "f = {(0, 1), (1, 3), (2, 5), (3, 7)} மற்றும் அதற்கான அம்புக்குறி படம், அட்டவணை, வரைபடம்.",
+      "final_answer_math": "f = \\{(0, 1),\\, (1, 3),\\, (2, 5),\\, (3, 7)\\}"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q31",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "31",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 2,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 24,
+        "pdf_page_local": 8,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 2.57"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_series_summation",
+        "verified_result": "52065",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "எண்களும் தொடர்வரிசைகளும்",
+      "concept": "தொடர்ச்சியான இயல் எண்களின் கனங்களின் கூடுதல்",
+      "required_mathematical_method": "9^3 + ... + 21^3 என்பதை (1^3 + ... + 21^3) - (1^3 + ... + 8^3) என மாற்றி [n(n+1)/2]^2 சூத்திரத்தைப் பயன்படுத்தவும்.",
+      "quick_solution": "கூடுதல் = (1^3+...+21^3) - (1^3+...+8^3) = (21*22/2)^2 - (8*9/2)^2 = 231^2 - 36^2 = 53361 - 1296 = 52065.",
+      "understand_deeply": "கனங்களின் கூடுதல் சூத்திரம் எப்போதும் 1^3-இலிருந்து தொடங்கும். 9^3 முதல் 21^3 வரை காண, 1^3 முதல் 8^3 வரையிலான கூடுதலைக் கழிக்க வேண்டும் (9^3-ஐக் கழிக்கக் கூடாது). சரிபார்ப்பு: 231^2 - 36^2 = 267 * 195 = 52065.",
+      "required_formulas": [
+        {
+          "label": "முதல் n இயல் எண்களின் கனங்களின் கூடுதல்",
+          "eq": "1^3 + 2^3 + ... + n^3 = [n(n+1)/2]^2",
+          "math": "\\sum_{k=1}^{n} k^3 = \\left[\\dfrac{n(n+1)}{2}\\right]^2"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "தொடரை 1^3-இல் தொடங்கும் இரு தொடர்களின் வித்தியாசமாக எழுதுக.",
+          "eq": "9^3 + 10^3 + ... + 21^3 = (1^3 + ... + 21^3) - (1^3 + ... + 8^3)",
+          "math": "9^3 + 10^3 + \\dots + 21^3 = (1^3 + 2^3 + \\dots + 21^3) - (1^3 + 2^3 + \\dots + 8^3)"
+        },
+        {
+          "explanation": "n = 21 மற்றும் n = 8 என [n(n+1)/2]^2 சூத்திரத்தைப் பயன்படுத்தவும்.",
+          "eq": "= [21*22/2]^2 - [8*9/2]^2 = (21*11)^2 - (4*9)^2 = 231^2 - 36^2",
+          "math": "= \\left[\\dfrac{21 \\times 22}{2}\\right]^2 - \\left[\\dfrac{8 \\times 9}{2}\\right]^2 = 231^2 - 36^2"
+        },
+        {
+          "explanation": "வர்க்கங்களைக் கணக்கிட்டுக் கழிக்கவும்.",
+          "eq": "= 53361 - 1296 = 52065",
+          "math": "= 53361 - 1296 = 52065"
+        }
+      ],
+      "final_answer": "52065",
+      "final_answer_math": "52065"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q32",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "32",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 3,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 24,
+        "pdf_page_local": 8,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 3.21"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_polynomial_identity",
+        "verified_result": "|8x^2 - x + 1|",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "இயற்கணிதம்",
+      "concept": "வகுத்தல் முறையில் பல்லுறுப்புக்கோவையின் வர்க்கமூலம்",
+      "required_mathematical_method": "x-இன் இறங்கு வரிசையில் அமைத்து, வகுத்தல் முறையில் பல்லுறுப்புக்கோவையின் வர்க்கமூலம் காண்க.",
+      "quick_solution": "வகுத்தல் முறையில் ஈவின் உறுப்புகள் 8x^2, -x, +1 மற்றும் மீதி 0. எனவே வர்க்கமூலம் = |8x^2 - x + 1|.",
+      "understand_deeply": "ஒவ்வொரு படியிலும் ஈவை 2-ஆல் பெருக்கி வகுத்தி அமைக்கிறோம்: 2(8x^2) = 16x^2 என்பதால் அடுத்த உறுப்பு -x; பின்னர் 2(8x^2 - x) = 16x^2 - 2x என்பதால் அடுத்த உறுப்பு +1. இறுதி விடையை |...| மட்டுக் குறியீட்டில் எழுத வேண்டும்.",
+      "required_formulas": [
+        {
+          "label": "மூவுறுப்புக் கோவையின் வர்க்கச் சரிபார்ப்பு",
+          "eq": "(ax^2 + bx + c)^2 = a^2 x^4 + 2ab x^3 + (b^2 + 2ac)x^2 + 2bc x + c^2",
+          "math": "(8x^2 - x + 1)^2 = 64x^4 - 16x^3 + 17x^2 - 2x + 1"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "படி 1: sqrt(64x^4) = 8x^2. 64x^4-ஐக் கழித்து -16x^3 + 17x^2-ஐக் கீழே இறக்குக.",
+          "eq": "Quotient term 1 = 8x^2; remainder = -16x^3 + 17x^2",
+          "math": "\\text{Term 1: } 8x^2, \\quad \\text{Remainder: } -16x^3 + 17x^2"
+        },
+        {
+          "explanation": "படி 2: 2(8x^2) = 16x^2. -16x^3 / 16x^2 = -x. (-x)(16x^2 - x) = -16x^3 + x^2-ஐக் கழிக்க, மீதி 16x^2 - 2x + 1.",
+          "eq": "(-16x^3 + 17x^2) - (-16x^3 + x^2) = 16x^2; bring down -2x + 1",
+          "math": "(-16x^3 + 17x^2) - (-16x^3 + x^2) = 16x^2 - 2x + 1"
+        },
+        {
+          "explanation": "படி 3: 2(8x^2 - x) = 16x^2 - 2x. 16x^2 / 16x^2 = +1. 1*(16x^2 - 2x + 1)-ஐக் கழிக்க மீதி 0.",
+          "eq": "(16x^2 - 2x + 1) - (16x^2 - 2x + 1) = 0 => sqrt = |8x^2 - x + 1|",
+          "math": "\\sqrt{64x^4 - 16x^3 + 17x^2 - 2x + 1} = |8x^2 - x + 1|"
+        }
+      ],
+      "final_answer": "|8x^2 - x + 1|",
+      "final_answer_math": "|8x^2 - x + 1|"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q34",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "34",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 4,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "geometry_theorem_figure",
+        "elements": [
+          "Triangle ABC",
+          "Line segment DE parallel to BC with D on AB and E on AC",
+          "Equal corresponding angle arcs at B, D and C, E"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 24,
+        "pdf_page_local": 8,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": "Theorem 1 (Ch 4)"
+      },
+      "mathematical_verification_evidence": {
+        "method": "structured_formal_proof_check",
+        "verified_result": "Thales Theorem formal proof components verified (Statement, Given, To Prove, Construction/Similarity, QED)",
+        "proof_type": "reasoning_evidence_requires_human_review",
+        "note": "Formal synthetic geometry proof; requires human pedagogical sign-off."
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "வடிவியல்",
+      "concept": "தேல்ஸ் தேற்றம் (அடிப்படை விகிதசம தேற்றம்)",
+      "required_mathematical_method": "கூற்று, படம், கொடுக்கப்பட்டவை, நிரூபிக்க வேண்டியது, அமைப்பு மற்றும் AA வடிவொத்த முக்கோண நிரூபணத்தை எழுதவும்.",
+      "quick_solution": "கூற்று: ஒரு முக்கோணத்தின் ஒரு பக்கத்திற்கு இணையாக வரையப்படும் நேர்க்கோடு மற்ற இரு பக்கங்களைச் சம விகிதத்தில் பிரிக்கும் (AD/DB = AE/EC). ஒத்த கோணங்கள் சமம் என்பதால் AA விதிப்படி முக்கோணம் ABC ~ முக்கோணம் ADE; இதிலிருந்து AB/AD = AC/AE பெற்று இருபுறமும் 1-ஐக் கழித்தால் DB/AD = EC/AE, தலைகீழாக AD/DB = AE/EC என நிரூபிக்கலாம்.",
+      "understand_deeply": "சமச்சீர் கல்வி 10-ஆம் வகுப்பு பாடநூலில் AA வடிவொத்த விதி மூலம் எளிதாக நிரூபிக்கப்படுகிறது: DE || BC என்பதால் ஒத்த கோணங்கள் சமம், கோணம் A பொது. AB = AD + DB மற்றும் AC = AE + EC எனப் பிரித்து 1-ஐ நீக்கித் தலைகீழாக எழுத AD/DB = AE/EC கிடைக்கும்.",
+      "required_formulas": [
+        {
+          "label": "தேல்ஸ் விகிதசமத் தொடர்பு",
+          "eq": "AD / DB = AE / EC",
+          "math": "\\dfrac{AD}{DB} = \\dfrac{AE}{EC}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "கூற்று: ஒரு முக்கோணத்தின் ஒரு பக்கத்திற்கு இணையாக வரையப்படும் நேர்க்கோடு மற்ற இரு பக்கங்களைச் சம விகிதத்தில் பிரிக்கும்.",
+          "eq": "If DE || BC in triangle ABC, then AD/DB = AE/EC",
+          "math": "\\text{In }\\triangle ABC,\\; DE \\parallel BC \\implies \\dfrac{AD}{DB} = \\dfrac{AE}{EC}"
+        },
+        {
+          "explanation": "கொடுக்கப்பட்டவை: முக்கோணம் ABC-இல் AB-இன் மேல் D மற்றும் AC-இன் மேல் E என்ற புள்ளிகள் DE || BC என அமைகின்றன. நிரூபிக்க வேண்டியது: AD/DB = AE/EC.",
+          "eq": "Given: DE || BC; To prove: AD/DB = AE/EC",
+          "math": "\\text{To prove: } \\dfrac{AD}{DB} = \\dfrac{AE}{EC}"
+        },
+        {
+          "explanation": "நிரூபணம்: முக்கோணம் ABC மற்றும் முக்கோணம் ADE-இல் கோணம் ABC = கோணம் ADE (ஒத்த கோணங்கள்), கோணம் ACB = கோணம் AED (ஒத்த கோணங்கள்), கோணம் A பொது. எனவே AAA வடிவொத்த விதிப்படி முக்கோணம் ABC ~ முக்கோணம் ADE.",
+          "eq": "triangle ABC ~ triangle ADE => AB/AD = AC/AE",
+          "math": "\\triangle ABC \\sim \\triangle ADE \\implies \\dfrac{AB}{AD} = \\dfrac{AC}{AE}"
+        },
+        {
+          "explanation": "AB = AD + DB மற்றும் AC = AE + EC எனப் பிரதியிட்டுச் சுருக்கித் தலைகீழாக எழுதுக.",
+          "eq": "(AD+DB)/AD = (AE+EC)/AE => 1 + DB/AD = 1 + EC/AE => DB/AD = EC/AE => AD/DB = AE/EC",
+          "math": "\\begin{aligned} \\dfrac{AD + DB}{AD} &= \\dfrac{AE + EC}{AE} \\\\ 1 + \\dfrac{DB}{AD} &= 1 + \\dfrac{EC}{AE} \\\\ \\dfrac{DB}{AD} &= \\dfrac{EC}{AE} \\implies \\dfrac{AD}{DB} = \\dfrac{AE}{EC} \\end{aligned}"
+        }
+      ],
+      "final_answer": "நிரூபிக்கப்பட்டது: AD / DB = AE / EC (தேல்ஸ் தேற்றம்).",
+      "final_answer_math": "\\dfrac{AD}{DB} = \\dfrac{AE}{EC}"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q37",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "37",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 6,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "heights_and_distances_triangle",
+        "elements": [
+          "Vertical lighthouse AB = 200 m",
+          "Horizontal sea line CAD",
+          "Ship C on left with 30 deg elevation to B",
+          "Ship D on right with 45 deg elevation to B"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 25,
+        "pdf_page_local": 9,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 6.20"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_trig_and_exact_decimal",
+        "verified_result": "546.4 m",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "முக்கோணவியல்",
+      "concept": "உயரங்களும் தொலைவுகளும் (எதிரெதிர் பக்க ஏற்றக்கோணங்கள்)",
+      "required_mathematical_method": "200 மீ கலங்கரை விளக்கத்தை பொது உயரமாகக் கொண்ட இரு செங்கோண முக்கோணங்களில் tan 30° மற்றும் tan 45° பயன்படுத்தி இரு கிடைமட்டத் தொலைவுகளையும் கூட்டவும்.",
+      "quick_solution": "கலங்கரை விளக்கம் AB = 200 மீ; இரு கப்பல்கள் C, D எதிரெதிர் பக்கங்களில் உள்ளன. AC = 200/tan 30° = 200*sqrt(3) = 346.4 மீ; AD = 200/tan 45° = 200 மீ. இரு கப்பல்களுக்கு இடையேயான தொலைவு CD = 346.4 + 200 = 546.4 மீ.",
+      "understand_deeply": "இரு கப்பல்களும் கலங்கரை விளக்கத்தின் இரு பக்கங்களிலும் உள்ளதால் மொத்தத் தொலைவு AC + AD எனக் கூட்ட வேண்டும் (ஒரே பக்கத்தில் இருந்தால் கழிக்க வேண்டும்). வினாவில் கொடுக்கப்பட்ட sqrt(3) = 1.732 மதிப்பைப் பயன்படுத்தவும்.",
+      "required_formulas": [
+        {
+          "label": "டான் விகிதம்",
+          "eq": "tan(theta) = opposite / adjacent",
+          "math": "\\tan\\theta = \\dfrac{\\text{Opposite}}{\\text{Adjacent}}"
+        },
+        {
+          "label": "நிலையான மதிப்புகள்",
+          "eq": "tan 30 deg = 1/sqrt(3), tan 45 deg = 1, sqrt(3) = 1.732",
+          "math": "\\tan 30^\\circ = \\dfrac{1}{\\sqrt{3}}, \\quad \\tan 45^\\circ = 1, \\quad \\sqrt{3} = 1.732"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "கலங்கரை விளக்கம் AB = 200 மீ, எதிரெதிர் பக்கங்களில் உள்ள கப்பல்கள் C, D; கோணம் ACB = 30° மற்றும் கோணம் ADB = 45° என்க.",
+          "eq": "AB = 200 m, angle ACB = 30 deg, angle ADB = 45 deg",
+          "math": "AB = 200\\text{ m}, \\quad \\angle ACB = 30^\\circ, \\quad \\angle ADB = 45^\\circ"
+        },
+        {
+          "explanation": "செங்கோண முக்கோணம் BAC-இல் tan 30° பயன்படுத்தி AC காண்க.",
+          "eq": "tan 30 deg = AB/AC => 1/sqrt(3) = 200/AC => AC = 200*sqrt(3)",
+          "math": "\\tan 30^\\circ = \\dfrac{AB}{AC} \\implies \\dfrac{1}{\\sqrt{3}} = \\dfrac{200}{AC} \\implies AC = 200\\sqrt{3}\\text{ m}"
+        },
+        {
+          "explanation": "செங்கோண முக்கோணம் BAD-இல் tan 45° பயன்படுத்தி AD காண்க.",
+          "eq": "tan 45 deg = AB/AD => 1 = 200/AD => AD = 200 m",
+          "math": "\\tan 45^\\circ = \\dfrac{AB}{AD} \\implies 1 = \\dfrac{200}{AD} \\implies AD = 200\\text{ m}"
+        },
+        {
+          "explanation": "sqrt(3) = 1.732 எனப் பிரதியிட்டு AC + AD காண்க.",
+          "eq": "CD = 200*sqrt(3) + 200 = 200*(1.732 + 1) = 200 * 2.732 = 546.4 m",
+          "math": "CD = 200\\sqrt{3} + 200 = 200(1.732 + 1) = 200 \\times 2.732 = 546.4\\text{ m}"
+        }
+      ],
+      "final_answer": "546.4 மீ",
+      "final_answer_math": "546.4\\text{ m}"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q38",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "38",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 7,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 25,
+        "pdf_page_local": 9,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 7.23"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_rational_mensuration",
+        "verified_result": "48510 cm^3",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "அளவியல்",
+      "concept": "கூம்பின் இடைக்கண்டத்தின் கன அளவு",
+      "required_mathematical_method": "h = 45 செ.மீ, R = 28 செ.மீ, r = 7 செ.மீ, pi = 22/7 ஆகியவற்றை V = (1/3)*pi*h*(R^2 + Rr + r^2) சூத்திரத்தில் பிரதியிடவும்.",
+      "quick_solution": "V = (1/3)*(22/7)*45*(28^2 + 28*7 + 7^2) = (22/7)*15*(784 + 196 + 49) = (22/7)*15*1029 = 22*15*147 = 48510 க.செ.மீ.",
+      "understand_deeply": "28 மற்றும் 7 இரண்டும் 7-இன் மடங்குகள் என்பதால் 784 + 196 + 49 = 1029 என்பது 7-ஆல் மீதியின்றி வகுபடும் (1029/7 = 147); இதனால் pi = 22/7 பயன்படுத்தும்போது துல்லியமான முழு எண் விடை கிடைக்கும்.",
+      "required_formulas": [
+        {
+          "label": "இடைக்கண்டத்தின் கன அளவு",
+          "eq": "V = (1/3)*pi*h*(R^2 + Rr + r^2)",
+          "math": "V = \\dfrac{1}{3}\\pi h (R^2 + Rr + r^2)"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "அளவுகளை எழுதுக: h = 45 செ.மீ, R = 28 செ.மீ, r = 7 செ.மீ.",
+          "eq": "h = 45 cm, R = 28 cm, r = 7 cm",
+          "math": "h = 45\\text{ cm}, \\quad R = 28\\text{ cm}, \\quad r = 7\\text{ cm}"
+        },
+        {
+          "explanation": "R^2 + Rr + r^2 மதிப்பைக் கணக்கிடுக.",
+          "eq": "28^2 + 28*7 + 7^2 = 784 + 196 + 49 = 1029",
+          "math": "R^2 + Rr + r^2 = 28^2 + (28)(7) + 7^2 = 784 + 196 + 49 = 1029"
+        },
+        {
+          "explanation": "pi = 22/7 என V = (1/3)*pi*h*(R^2 + Rr + r^2) சூத்திரத்தில் பிரதியிடவும்.",
+          "eq": "V = (1/3)*(22/7)*45*1029 = 22 * 15 * 147 = 48510 cm^3",
+          "math": "V = \\dfrac{1}{3} \\times \\dfrac{22}{7} \\times 45 \\times 1029 = 22 \\times 15 \\times 147 = 48510\\text{ cm}^3"
+        }
+      ],
+      "final_answer": "48510 க.செ.மீ",
+      "final_answer_math": "48510\\text{ cm}^3"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q39",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "39",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 7,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 25,
+        "pdf_page_local": 9,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 7.31"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_exact_volume_ratio",
+        "verified_result": "12 cones",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "அளவியல்",
+      "concept": "கன அளவு மாறா விதி — உருளையிலிருந்து கூம்பு + அரைக்கோள வடிவத்திற்கு மாற்றுதல்",
+      "required_mathematical_method": "உருளைப் பாத்திரத்தின் கன அளவையும், ஒரு பனிக்கூழ் கூம்பின் (கூம்பு + அரைக்கோளம்) கன அளவையும் pi வடிவில் கணக்கிட்டு வகுக்கவும்.",
+      "quick_solution": "உருளையின் கன அளவு = pi*(6^2)*15 = 540*pi க.செ.மீ. ஒரு கூம்பின் கன அளவு = (1/3)*pi*(3^2)*9 + (2/3)*pi*(3^3) = 27*pi + 18*pi = 45*pi க.செ.மீ. கூம்புகளின் எண்ணிக்கை = 540*pi / 45*pi = 12.",
+      "understand_deeply": "இறுதி வகுத்தல் வரை pi மதிப்பைப் பிரதியிடாமல் வைத்திருந்தால், pi முழுமையாக நீங்கி துல்லியமான விடை கிடைக்கும். அரைக்கோளத்தின் ஆரமும் கூம்பின் ஆரமும் சமம் (r = 3 செ.மீ).",
+      "required_formulas": [
+        {
+          "label": "உருளையின் கன அளவு",
+          "eq": "V_cyl = pi*R^2*H",
+          "math": "V_{\\text{cyl}} = \\pi R^2 H"
+        },
+        {
+          "label": "கூம்பு + அரைக்கோளத்தின் கன அளவு",
+          "eq": "V_one = (1/3)*pi*r^2*h + (2/3)*pi*r^3",
+          "math": "V_{\\text{one}} = \\dfrac{1}{3}\\pi r^2 h + \\dfrac{2}{3}\\pi r^3"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "உருளை வடிவப் பாத்திரத்தின் கன அளவைக் காண்க (R = 6 செ.மீ, H = 15 செ.மீ).",
+          "eq": "V_cyl = pi * 6^2 * 15 = 540*pi cm^3",
+          "math": "V_{\\text{cyl}} = \\pi (6)^2 (15) = 540\\pi\\text{ cm}^3"
+        },
+        {
+          "explanation": "ஒரு கூம்பு (r = 3 செ.மீ, h = 9 செ.மீ) மற்றும் அரைக்கோளத்தின் (r = 3 செ.மீ) மொத்தக் கன அளவைக் காண்க.",
+          "eq": "V_one = (1/3)*pi*3^2*9 + (2/3)*pi*3^3 = 27*pi + 18*pi = 45*pi cm^3",
+          "math": "V_{\\text{one}} = \\dfrac{1}{3}\\pi(3)^2(9) + \\dfrac{2}{3}\\pi(3)^3 = 27\\pi + 18\\pi = 45\\pi\\text{ cm}^3"
+        },
+        {
+          "explanation": "பாத்திரத்தின் கன அளவை ஒரு கூம்பின் கன அளவால் வகுக்கவும்.",
+          "eq": "Number of cones = 540*pi / (45*pi) = 12",
+          "math": "\\text{Number of cones} = \\dfrac{540\\pi}{45\\pi} = 12"
+        }
+      ],
+      "final_answer": "12 கூம்புகள்",
+      "final_answer_math": "12\\text{ cones}"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q42",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "42",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": true,
+      "chapter": 2,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 26,
+        "pdf_page_local": 10,
+        "classification": "Similar question pattern",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_symbolic_summation_proof",
+        "verified_result": "70(10^n - 1)/81 - 7n/9",
+        "proof_type": "symbolic_identity"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "எண்களும் தொடர்வரிசைகளும்",
+      "concept": "பெருக்குத் தொடர்வரிசையுடன் தொடர்புடைய சிறப்புத் தொடரின் n உறுப்புகளின் கூடுதல்",
+      "required_mathematical_method": "7-ஐப் பொதுவாக எடுத்து, 9-ஆல் பெருக்கி வகுத்து ஒவ்வொரு உறுப்பையும் 10^k - 1 வடிவில் மாற்றி, பெருக்குத் தொடர் கூடுதல் சூத்திரத்தைப் பயன்படுத்தவும்.",
+      "quick_solution": "தொடரின் n உறுப்புகளின் கூடுதல்: S_n = (7/9)[(10-1)+(100-1)+...+(10^n-1)] = 70(10^n - 1)/81 - 7n/9.",
+      "understand_deeply": "7 + 77 + 777 + ... என்பது நேரடியாகக் கூட்டுத் தொடரோ பெருக்குத் தொடரோ அல்ல. 9, 99, 999, ... என்பதை (10-1), (10^2-1), ... என மாற்றினால் பெருக்குத் தொடர் கிடைக்கும். சரிபார்ப்பு (n = 2): 70(99)/81 - 14/9 = 756/9 = 84 = 7 + 77.",
+      "required_formulas": [
+        {
+          "label": "பெருக்குத் தொடரின் n உறுப்புகளின் கூடுதல் (r > 1)",
+          "eq": "S_n = a(r^n - 1)/(r - 1)",
+          "math": "S_n = \\dfrac{a(r^n - 1)}{r - 1}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "7-ஐப் பொதுவாக எடுத்து, 9-ஆல் பெருக்கி வகுக்கவும்.",
+          "eq": "S_n = 7(1 + 11 + 111 + ... n terms) = (7/9)(9 + 99 + 999 + ... n terms)",
+          "math": "S_n = 7(1 + 11 + 111 + \\dots \\text{ to } n\\text{ terms}) = \\dfrac{7}{9}(9 + 99 + 999 + \\dots \\text{ to } n\\text{ terms})"
+        },
+        {
+          "explanation": "9 = 10 - 1, 99 = 100 - 1, ... என எழுதி 10-இன் அடுக்குகளையும், n முறை வரும் 1-களையும் தனித்தனியாகப் பிரிக்கவும்.",
+          "eq": "S_n = (7/9)[(10 + 10^2 + ... + 10^n) - (1 + 1 + ... + 1)]",
+          "math": "S_n = \\dfrac{7}{9}\\left[(10 + 10^2 + 10^3 + \\dots + 10^n) - (\\underbrace{1 + 1 + \\dots + 1}_{n\\text{ times}})\\right]"
+        },
+        {
+          "explanation": "பெருக்குத் தொடருக்கு a = 10, r = 10 எனக் கூடுதல் சூத்திரத்தைப் பயன்படுத்தவும்.",
+          "eq": "S_n = (7/9)[10(10^n - 1)/(10 - 1) - n] = (7/9)[10(10^n - 1)/9 - n]",
+          "math": "S_n = \\dfrac{7}{9}\\left[\\dfrac{10(10^n - 1)}{10 - 1} - n\\right] = \\dfrac{7}{9}\\left[\\dfrac{10(10^n - 1)}{9} - n\\right]"
+        },
+        {
+          "explanation": "7/9-ஐ உள்ளே பெருக்கி எளிய வடிவில் எழுதுக.",
+          "eq": "S_n = 70(10^n - 1)/81 - 7n/9",
+          "math": "S_n = \\dfrac{70(10^n - 1)}{81} - \\dfrac{7n}{9}"
+        }
+      ],
+      "final_answer": "70(10^n - 1)/81 - 7n/9",
+      "final_answer_math": "\\dfrac{70(10^n - 1)}{81} - \\dfrac{7n}{9}"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q43b",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "43(b)",
+      "part": "Part IV",
+      "marks": 8,
+      "compulsory": false,
+      "chapter": 4,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "geometric_construction_tangents",
+        "elements": [
+          "Rough diagram",
+          "Circle(O, r=3 cm)",
+          "Segment OP = 8 cm",
+          "Perpendicular bisector at M",
+          "Auxiliary circle(M, 4 cm)",
+          "Tangents PA and PB with right-angle markers at A and B"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 26,
+        "pdf_page_local": 10,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 4.31"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_pythagoras_and_construction_check",
+        "verified_result": "PA = PB = sqrt(55) ≈ 7.4 cm",
+        "proof_type": "computational_plus_construction_review"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "வடிவியல்",
+      "concept": "வெளிப்புறப் புள்ளியிலிருந்து வட்டத்திற்கு இரு தொடுகோடுகள் வரைதல்",
+      "required_mathematical_method": "விட்டம் 6 செ.மீ-ஐ ஆரம் r = 3 செ.மீ என மாற்றி, வட்டம் O(3 செ.மீ) வரைந்து, OP = 8 செ.மீ குறித்து, OP-இன் மையக்குத்துக்கோடு M வழியாக வட்டம் வரைந்து A, B வெட்டுப்புள்ளிகளில் PA, PB தொடுகோடுகள் வரைந்து பிதாகரஸ் தேற்றத்தால் சரிபார்க்கவும்.",
+      "quick_solution": "ஆரம் r = 6/2 = 3 செ.மீ; OP = 8 செ.மீ. O மையமாக 3 செ.மீ ஆரமுள்ள வட்டம் வரைந்து, OP = 8 செ.மீ குறிக்கவும். OP-இன் நடுப்புள்ளி M-ஐ மையமாகவும் MO ஆரமாகவும் கொண்டு வட்டம் வரைந்து முதல் வட்டத்தை A, B-இல் வெட்டச் செய்க. PA, PB-ஐ இணைக்கவும். தொடுகோட்டின் நீளம் PA = PB ≈ 7.4 செ.மீ (சரிபார்ப்பு: sqrt(55) ≈ 7.42 செ.மீ).",
+      "understand_deeply": "அரைவட்டத்தில் அமையும் கோணம் 90° என்பதால் கோணம் OAP = கோணம் OBP = 90°; இதனால் PA, PB ஆரங்களுக்குச் செங்குத்தாகித் தொடுகோடுகளாகின்றன. விட்டம் 6 செ.மீ-ஐ ஆரமாக எடுத்துக்கொள்வது பொதுவான தவறு; ஆரம் 3 செ.மீ என எடுக்க வேண்டும்.",
+      "required_formulas": [
+        {
+          "label": "தொடுகோட்டின் நீளச் சரிபார்ப்பு",
+          "eq": "PA = PB = sqrt(OP^2 - OA^2) = sqrt(8^2 - 3^2) = sqrt(55) ≈ 7.4 cm",
+          "math": "PA = PB = \\sqrt{OP^2 - OA^2} = \\sqrt{8^2 - 3^2} = \\sqrt{55} \\approx 7.4\\text{ cm}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "ஆரம் r = 6/2 = 3 செ.மீ எனக் கண்டு, O, P (OP = 8 செ.மீ) மற்றும் தொடுகோடுகள் PA, PB-ஐக் காட்டும் உதவிப் படம் வரைக.",
+          "eq": "r = 3 cm, OP = 8 cm",
+          "math": "r = \\dfrac{6}{2} = 3\\text{ cm}, \\quad OP = 8\\text{ cm}"
+        },
+        {
+          "explanation": "படி 1–2: O-ஐ மையமாகக் கொண்டு 3 செ.மீ ஆரமுள்ள வட்டம் வரைக. OP = 8 செ.மீ என்ற கோட்டுத்துண்டு வரைக.",
+          "eq": "Circle(O, 3 cm); segment OP = 8 cm",
+          "math": "\\text{Circle}(O, 3\\text{ cm}), \\quad OP = 8\\text{ cm}"
+        },
+        {
+          "explanation": "படி 3–4: OP-க்கு மையக்குத்துக்கோடு வரைந்து நடுப்புள்ளி M-ஐக் குறிக்கவும். M மையமாகவும் MO (= 4 செ.மீ) ஆரமாகவும் கொண்டு வரையும் வட்டம் முதல் வட்டத்தை A, B புள்ளிகளில் வெட்டட்டும்.",
+          "eq": "Midpoint M of OP (OM = MP = 4 cm); Circle(M, 4 cm) intersects Circle(O, 3 cm) at A, B",
+          "math": "OM = MP = 4\\text{ cm}"
+        },
+        {
+          "explanation": "படி 5–6: PA மற்றும் PB-ஐ இணைக்கவும். அளந்து பார்க்க PA = PB ≈ 7.4 செ.மீ; பிதாகரஸ் தேற்றத்தால் சரிபார்க்கவும்.",
+          "eq": "PA = PB = sqrt(8^2 - 3^2) = sqrt(64 - 9) = sqrt(55) ≈ 7.4 cm",
+          "math": "PA = PB = \\sqrt{8^2 - 3^2} = \\sqrt{64 - 9} = \\sqrt{55} \\approx 7.4\\text{ cm}"
+        }
+      ],
+      "final_answer": "PA மற்றும் PB தொடுகோடுகள் வரையப்பட்டன; நீளம் PA = PB = sqrt(55) ≈ 7.4 செ.மீ",
+      "final_answer_math": "PA = PB = \\sqrt{55} \\approx 7.4\\text{ cm}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q02",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "2",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter": 1,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 84,
+        "pdf_page_local": 2,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "combinatorial_exact_check",
+        "verified_result": "(a) m^n",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "உறவுகளும் சார்புகளும்",
+      "concept": "இரு முடிவுறு கணங்களுக்கு இடையேயான சார்புகளின் எண்ணிக்கை",
+      "required_mathematical_method": "சார்பகம் B (n உறுப்புகள்) மற்றும் துணைச்சார்பகம் A (m உறுப்புகள்); B-இன் ஒவ்வொரு உறுப்புக்கும் A-இல் m வாய்ப்புகள் உள்ளதால் மொத்த சார்புகள் m^n.",
+      "quick_solution": "விடை (அ) m^n. சார்பகம் B-இல் உள்ள n உறுப்புகளில் ஒவ்வொன்றும் துணைச்சார்பகம் A-இல் உள்ள m உறுப்புகளில் ஏதேனும் ஒன்றுடன் இணையலாம்; எனவே மொத்த சார்புகள் = m^n.",
+      "understand_deeply": "சார்பின் திசையைக் கவனமாகப் பார்க்கவும்: இது B-இலிருந்து A-க்கு (A-இலிருந்து B-க்கு அல்ல). எப்போதும் துணைச்சார்பக உறுப்புகளின் எண்ணிக்கை அடிமானமாகவும், சார்பக உறுப்புகளின் எண்ணிக்கை அடுக்காகவும் அமையும் (m^n).",
+      "required_formulas": [
+        {
+          "label": "B-இலிருந்து A-க்கு உள்ள சார்புகளின் எண்ணிக்கை",
+          "eq": "Number of functions (B -> A) = [n(A)]^[n(B)] = m^n",
+          "math": "\\text{Number of functions from } B \\text{ to } A = [n(A)]^{n(B)} = m^n"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "சார்பகம் n(B) = n மற்றும் துணைச்சார்பகம் n(A) = m என அடையாளம் காண்க.",
+          "eq": "Domain = B (n elements), Codomain = A (m elements)",
+          "math": "n(B) = n \\text{ (domain)}, \\quad n(A) = m \\text{ (codomain)}"
+        },
+        {
+          "explanation": "[துணைச்சார்பக எண்ணிக்கை]^[சார்பக எண்ணிக்கை] என்ற சூத்திரத்தைப் பயன்படுத்தவும்.",
+          "eq": "Total functions = m^n",
+          "math": "\\text{Total functions from } B \\text{ to } A = m^n"
+        }
+      ],
+      "final_answer": "(அ) m^n",
+      "final_answer_math": "\\text{(a) } m^n"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q08",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "8",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter": 5,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 85,
+        "pdf_page_local": 3,
+        "classification": "Similar question pattern",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_coordinate_geometry",
+        "verified_result": "(d) 7x - 3y = 0",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "ஆயத்தொலை வடிவியல்",
+      "concept": "ஆதிப்புள்ளி வழிச் செல்லும் இணை நேர்க்கோட்டின் சமன்பாடு",
+      "required_mathematical_method": "7x - 3y + 4 = 0-க்கு இணையான கோட்டின் சமன்பாடு 7x - 3y + k = 0; (0, 0)-ஐப் பிரதியிட k = 0 கிடைக்கும்.",
+      "quick_solution": "விடை (ஈ) 7x - 3y = 0. 7x - 3y + 4 = 0-க்கு இணையான கோடு 7x - 3y + k = 0; இது ஆதிப்புள்ளி (0, 0) வழிச் செல்வதால் k = 0.",
+      "understand_deeply": "இணை நேர்க்கோடுகளுக்கு x, y கெழுக்கள் (மற்றும் சாய்வு 7/3) சமமாக இருக்கும்; மாறிலி உறுப்பு மட்டுமே மாறுபடும். ஆதிப்புள்ளி (0, 0) வழிச் செல்லும் கோட்டிற்கு மாறிலி உறுப்பு 0 ஆகும்.",
+      "required_formulas": [
+        {
+          "label": "இணைக்கோட்டின் பொது வடிவம்",
+          "eq": "ax + by + k = 0",
+          "math": "ax + by + k = 0"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "7x - 3y + 4 = 0-க்கு இணையான கோட்டை எழுதி (0, 0)-ஐப் பிரதியிடுக.",
+          "eq": "7x - 3y + k = 0 => 7(0) - 3(0) + k = 0 => k = 0 => 7x - 3y = 0",
+          "math": "7x - 3y + k = 0 \\xrightarrow{(0,0)} k = 0 \\implies 7x - 3y = 0"
+        }
+      ],
+      "final_answer": "(ஈ) 7x - 3y = 0",
+      "final_answer_math": "\\text{(d) } 7x - 3y = 0"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q16",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "16",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 1,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 87,
+        "pdf_page_local": 5,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 1.19"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_symbolic_composition",
+        "verified_result": "fog=2x^2-3, gof=4x^2+4x-1",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "உறவுகளும் சார்புகளும்",
+      "concept": "சார்புகளின் சேர்ப்பு f o g மற்றும் g o f",
+      "required_mathematical_method": "f(g(x)) மற்றும் g(f(x)) ஆகியவற்றை நேரடிப் பிரதியிடல் மற்றும் விரிவாக்கம் மூலம் காண்க.",
+      "quick_solution": "சேர்ப்புச் சார்புகள்: (f o g)(x) = 2(x^2 - 2) + 1 = 2x^2 - 3 மற்றும் (g o f)(x) = (2x + 1)^2 - 2 = 4x^2 + 4x - 1.",
+      "understand_deeply": "(f o g)(x)-இல் முதலில் g(x)-ஐக் கணக்கிட்டு அதனை f-இல் உள்ளிட வேண்டும். 2x^2 - 3 != 4x^2 + 4x - 1 என்பதால் சார்புகளின் சேர்ப்பு பரிமாற்றுப் பண்பு கொண்டதல்ல என்பது தெளிவாகிறது.",
+      "required_formulas": [
+        {
+          "label": "சேர்ப்பு விதிகள்",
+          "eq": "(f o g)(x) = f(g(x)), (g o f)(x) = g(f(x))",
+          "math": "(f \\circ g)(x) = f(g(x)), \\quad (g \\circ f)(x) = g(f(x))"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "(f o g)(x) = f(g(x)) என்பதைக் கணக்கிடுக.",
+          "eq": "(f o g)(x) = f(x^2 - 2) = 2(x^2 - 2) + 1 = 2x^2 - 4 + 1 = 2x^2 - 3",
+          "math": "(f \\circ g)(x) = f(x^2 - 2) = 2(x^2 - 2) + 1 = 2x^2 - 3"
+        },
+        {
+          "explanation": "(g o f)(x) = g(f(x)) என்பதைக் கணக்கிடுக.",
+          "eq": "(g o f)(x) = g(2x + 1) = (2x + 1)^2 - 2 = 4x^2 + 4x + 1 - 2 = 4x^2 + 4x - 1",
+          "math": "(g \\circ f)(x) = g(2x + 1) = (2x + 1)^2 - 2 = 4x^2 + 4x + 1 - 2 = 4x^2 + 4x - 1"
+        }
+      ],
+      "final_answer": "(f o g)(x) = 2x^2 - 3; (g o f)(x) = 4x^2 + 4x - 1",
+      "final_answer_math": "(f \\circ g)(x) = 2x^2 - 3, \\quad (g \\circ f)(x) = 4x^2 + 4x - 1"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q19",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "19",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 3,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 87,
+        "pdf_page_local": 5,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 3.66"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_exact_matrix_algebra",
+        "verified_result": "AB=[[5,3],[5,9]], BA=[[4,2],[5,10]], AB!=BA",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "இயற்கணிதம்",
+      "concept": "அணிப் பெருக்கல் மற்றும் பரிமாற்றுப் பண்பு சரிபார்ப்பு",
+      "required_mathematical_method": "நிரை-நிரல் பெருக்கல் மூலம் AB மற்றும் BA ஆகிய 2x2 அணிகளைக் கணக்கிட்டு ஒத்த உறுப்புகளை ஒப்பிடுக.",
+      "quick_solution": "AB = [[5, 3], [5, 9]] மற்றும் BA = [[4, 2], [5, 10]]. AB != BA என்பதால் இங்கு AB = BA என்பது சரியல்ல.",
+      "understand_deeply": "A மற்றும் B இரண்டும் 2x2 சதுர அணிகளாக இருந்தாலும், நிரை-நிரல் பெருக்கல் வரிசை மாறுவதால் AB மற்றும் BA பொதுவாகச் சமமாக இருப்பதில்லை.",
+      "required_formulas": [
+        {
+          "label": "அணிப் பெருக்கல் உறுப்பு",
+          "eq": "(AB)_ij = sum_k A_ik B_kj",
+          "math": "(AB)_{ij} = \\sum_{k} A_{ik} B_{kj}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "A-இன் நிரைகளை B-இன் நிரல்களால் பெருக்கி AB காண்க.",
+          "eq": "AB = [[2*2+1*1, 2*0+1*3], [1*2+3*1, 1*0+3*3]] = [[5, 3], [5, 9]]",
+          "math": "AB = \\begin{pmatrix} 2 & 1 \\\\ 1 & 3 \\end{pmatrix}\\begin{pmatrix} 2 & 0 \\\\ 1 & 3 \\end{pmatrix} = \\begin{pmatrix} 4+1 & 0+3 \\\\ 2+3 & 0+9 \\end{pmatrix} = \\begin{pmatrix} 5 & 3 \\\\ 5 & 9 \\end{pmatrix}"
+        },
+        {
+          "explanation": "B-இன் நிரைகளை A-இன் நிரல்களால் பெருக்கி BA காண்க.",
+          "eq": "BA = [[2*2+0*1, 2*1+0*3], [1*2+3*1, 1*1+3*3]] = [[4, 2], [5, 10]]",
+          "math": "BA = \\begin{pmatrix} 2 & 0 \\\\ 1 & 3 \\end{pmatrix}\\begin{pmatrix} 2 & 1 \\\\ 1 & 3 \\end{pmatrix} = \\begin{pmatrix} 4+0 & 2+0 \\\\ 2+3 & 1+9 \\end{pmatrix} = \\begin{pmatrix} 4 & 2 \\\\ 5 & 10 \\end{pmatrix}"
+        },
+        {
+          "explanation": "AB மற்றும் BA-ஐ ஒப்பிடவும்.",
+          "eq": "AB != BA",
+          "math": "\\therefore\\; AB \\neq BA"
+        }
+      ],
+      "final_answer": "AB = [[5, 3], [5, 9]], BA = [[4, 2], [5, 10]]; AB != BA (சமமல்ல)",
+      "final_answer_math": "AB = \\begin{pmatrix} 5 & 3 \\\\ 5 & 9 \\end{pmatrix},\\; BA = \\begin{pmatrix} 4 & 2 \\\\ 5 & 10 \\end{pmatrix},\\; AB \\neq BA"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q20",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "20",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 4,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "triangle_angle_bisector_figure",
+        "elements": [
+          "Triangle ABC",
+          "Internal bisector AD to side BC",
+          "Labels AB=6 cm, BD=4 cm, DC=3 cm"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 88,
+        "pdf_page_local": 6,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 4.15"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_angle_bisector_ratio",
+        "verified_result": "AC = 4.5 cm",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "வடிவியல்",
+      "concept": "கோண இருசமவெட்டித் தேற்றத்தின் பயன்பாடு",
+      "required_mathematical_method": "உட்கோண இருசமவெட்டித் தேற்றம் AB/AC = BD/DC-ஐப் பயன்படுத்தி AC காண்க.",
+      "quick_solution": "கோண இருசமவெட்டித் தேற்றப்படி AB/AC = BD/DC => 6/AC = 4/3 => AC = (6 * 3)/4 = 18/4 = 4.5 செ.மீ.",
+      "understand_deeply": "கோணம் A-இன் உட்கோண இருசமவெட்டி AD எதிர்பக்கம் BC-ஐ அடுத்த பக்கங்களான AB, AC-இன் விகிதத்தில் பிரிக்கும். AB-க்கு BD-உம், AC-க்கு DC-உம் ஒத்த விகிதத்தில் அமைய வேண்டும்.",
+      "required_formulas": [
+        {
+          "label": "கோண இருசமவெட்டித் தேற்றம்",
+          "eq": "AB / AC = BD / DC",
+          "math": "\\dfrac{AB}{AC} = \\dfrac{BD}{DC}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "படத்திலிருந்து கொடுக்கப்பட்ட அளவுகள்: BD = 4 செ.மீ, DC = 3 செ.மீ, AB = 6 செ.மீ மற்றும் AD என்பது கோணம் A-இன் இருசமவெட்டி.",
+          "eq": "BD = 4 cm, DC = 3 cm, AB = 6 cm",
+          "math": "BD = 4\\text{ cm}, \\quad DC = 3\\text{ cm}, \\quad AB = 6\\text{ cm}"
+        },
+        {
+          "explanation": "கோண இருசமவெட்டித் தேற்றத்தைப் பயன்படுத்தி AC காண்க.",
+          "eq": "AB/AC = BD/DC => 6/AC = 4/3 => 4*AC = 18 => AC = 18/4 = 4.5 cm",
+          "math": "\\dfrac{AB}{AC} = \\dfrac{BD}{DC} \\implies \\dfrac{6}{AC} = \\dfrac{4}{3} \\implies AC = \\dfrac{18}{4} = 4.5\\text{ cm}"
+        }
+      ],
+      "final_answer": "AC = 4.5 செ.மீ",
+      "final_answer_math": "AC = 4.5\\text{ cm}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q22",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "22",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 5,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 88,
+        "pdf_page_local": 6,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 5.32"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_slope_product",
+        "verified_result": "m1*m2 = -1 (perpendicular)",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "ஆயத்தொலை வடிவியல்",
+      "concept": "இரு நேர்க்கோடுகள் செங்குத்தாக இருப்பதற்கான நிபந்தனை",
+      "required_mathematical_method": "m = -a/b சூத்திரத்தால் இரு கோடுகளின் சாய்வுகள் m1, m2 கண்டு, m1 * m2 = -1 எனச் சரிபார்க்கவும்.",
+      "quick_solution": "x - 2y + 3 = 0-இன் சாய்வு m1 = -1/(-2) = 1/2. 6x + 3y + 8 = 0-இன் சாய்வு m2 = -6/3 = -2. m1 * m2 = (1/2)(-2) = -1 என்பதால் இரு நேர்க்கோடுகளும் ஒன்றுக்கொன்று செங்குத்தானவை.",
+      "understand_deeply": "மாற்றுச் சரிபார்ப்பு: a1 a2 + b1 b2 = (1)(6) + (-2)(3) = 6 - 6 = 0 என்பதாலும் இரு கோடுகளும் செங்குத்தானவை என உறுதிப்படுத்தலாம்.",
+      "required_formulas": [
+        {
+          "label": "நேர்க்கோட்டின் சாய்வு",
+          "eq": "m = -a/b",
+          "math": "m = -\\dfrac{a}{b}"
+        },
+        {
+          "label": "செங்குத்து நிபந்தனை",
+          "eq": "m1 * m2 = -1",
+          "math": "m_1 \\times m_2 = -1"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "x - 2y + 3 = 0 என்ற நேர்க்கோட்டின் சாய்வு m1 காண்க.",
+          "eq": "m1 = -(1)/(-2) = 1/2",
+          "math": "m_1 = -\\dfrac{1}{-2} = \\dfrac{1}{2}"
+        },
+        {
+          "explanation": "6x + 3y + 8 = 0 என்ற நேர்க்கோட்டின் சாய்வு m2 காண்க.",
+          "eq": "m2 = -(6)/(3) = -2",
+          "math": "m_2 = -\\dfrac{6}{3} = -2"
+        },
+        {
+          "explanation": "m1 * m2 பெருக்கற்பலனைச் சரிபார்க்கவும்.",
+          "eq": "m1 * m2 = (1/2) * (-2) = -1 => lines are perpendicular",
+          "math": "m_1 \\times m_2 = \\dfrac{1}{2} \\times (-2) = -1 \\implies \\text{perpendicular}"
+        }
+      ],
+      "final_answer": "நிரூபிக்கப்பட்டது: m1 * m2 = -1 என்பதால் இரு நேர்க்கோடுகளும் செங்குத்தானவை.",
+      "final_answer_math": "m_1 m_2 = -1 \\implies \\text{Perpendicular}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q25",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "25",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 7,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 89,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 7.13"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_rational_mensuration",
+        "verified_result": "550/7 ≈ 78.57 cm^2",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "அளவியல்",
+      "concept": "கூம்பின் இடைக்கண்டத்தின் வளைபரப்பு",
+      "required_mathematical_method": "l = 5 செ.மீ, R = 4 செ.மீ, r = 1 செ.மீ ஆகியவற்றை வளைபரப்பு = pi*(R + r)*l சூத்திரத்தில் பிரதியிடவும்.",
+      "quick_solution": "வளைபரப்பு = pi*(4 + 1)*5 = 25*pi = 25*(22/7) = 550/7 ≈ 78.57 ச.செ.மீ.",
+      "understand_deeply": "சாயுயரம் l = 5 செ.மீ நேரடியாகக் கொடுக்கப்பட்டுள்ளதால் நேரடியாகச் சூத்திரத்தைப் பயன்படுத்தலாம். pi = 22/7 எனில் 550/7 ≈ 78.57 ச.செ.மீ கிடைக்கும்.",
+      "required_formulas": [
+        {
+          "label": "இடைக்கண்டத்தின் வளைபரப்பு",
+          "eq": "CSA = pi*(R + r)*l",
+          "math": "\\text{CSA} = \\pi(R + r)l"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "கொடுக்கப்பட்டவை: l = 5 செ.மீ, R = 4 செ.மீ, r = 1 செ.மீ.",
+          "eq": "l = 5 cm, R = 4 cm, r = 1 cm",
+          "math": "l = 5\\text{ cm}, \\quad R = 4\\text{ cm}, \\quad r = 1\\text{ cm}"
+        },
+        {
+          "explanation": "pi = 22/7 எனக் கொண்டு வளைபரப்பு = pi*(R + r)*l கணக்கிடுக.",
+          "eq": "CSA = (22/7)*(4 + 1)*5 = (22/7)*25 = 550/7 ≈ 78.57 cm^2",
+          "math": "\\text{CSA} = \\dfrac{22}{7}(4 + 1)(5) = \\dfrac{550}{7} \\approx 78.57\\text{ cm}^2"
+        }
+      ],
+      "final_answer": "78.57 ச.செ.மீ (துல்லியமாக: 25*pi ச.செ.மீ அல்லது 550/7 ச.செ.மீ)",
+      "final_answer_math": "\\dfrac{550}{7}\\text{ cm}^2 \\approx 78.57\\text{ cm}^2"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q26",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "26",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 8,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 89,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 8.2"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_grouped_range_zero_freq_filter",
+        "verified_result": "10 years",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "புள்ளியியலும் நிகழ்தகவும்",
+      "concept": "பூச்சிய நிகழ்வெண் கொண்ட பிரிவு இடைவெளி பரவலின் வீச்சு",
+      "required_mathematical_method": "நிகழ்வெண் 0 கொண்ட 16-18 பிரிவை நீக்கி, முதல் பூச்சியமற்ற பிரிவின் கீழ் எல்லை S = 18 மற்றும் கடைசிப் பிரிவின் மேல் எல்லை L = 28 என எடுத்து R = L - S காண்க.",
+      "quick_solution": "16–18 பிரிவில் மாணவர் எண்ணிக்கை 0 என்பதால் அதனைத் தவிர்க்க வேண்டும். மிகச்சிறிய எல்லை S = 18, மிகப்பெரிய எல்லை L = 28. வீச்சு = 28 - 18 = 10 வருடங்கள்.",
+      "understand_deeply": "இது ஒரு முக்கியத் தேர்வுப் பொறி: 16–18 பிரிவில் நிகழ்வெண் 0 என்பதால் 28 - 16 = 12 என எழுதினால் தவறாகும். எப்போதும் பூச்சியமற்ற நிகழ்வெண் கொண்ட முதல் மற்றும் கடைசிப் பிரிவுகளையே எடுத்துக்கொள்ள வேண்டும்.",
+      "required_formulas": [
+        {
+          "label": "தொகுக்கப்பட்ட தரவின் வீச்சு",
+          "eq": "R = L - S",
+          "math": "R = L - S"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "முதல் பிரிவு இடைவெளி 16–18-இன் நிகழ்வெண் 0 என்பதால், முதல் பூச்சியமற்ற பிரிவு 18–20 மற்றும் கடைசிப் பிரிவு 26–28 ஆகும்.",
+          "eq": "S = 18, L = 28",
+          "math": "S = 18, \\quad L = 28"
+        },
+        {
+          "explanation": "வீச்சு R = L - S என்பதைக் கணக்கிடுக.",
+          "eq": "R = 28 - 18 = 10 years",
+          "math": "R = 28 - 18 = 10\\text{ years}"
+        }
+      ],
+      "final_answer": "10 வருடங்கள்",
+      "final_answer_math": "10\\text{ years}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q27",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "27",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 8,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 89,
+        "pdf_page_local": 7,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_probability",
+        "verified_result": "2/5",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "புள்ளியியலும் நிகழ்தகவும்",
+      "concept": "சமவாய்ப்புத் தேர்வின் நிகழ்தகவு",
+      "required_mathematical_method": "மொத்தப் பூக்கள் n(S) = 80 + 70 + 50 = 200, மஞ்சள் பூக்கள் n(A) = 80 எனக் கொண்டு P(A) = 80/200 சுருக்கவும்.",
+      "quick_solution": "மொத்தப் பூக்கள் n(S) = 80 + 70 + 50 = 200; மஞ்சள் பூக்கள் n(A) = 80. P(மஞ்சள்) = 80/200 = 2/5.",
+      "understand_deeply": "நிகழ்தகவு பின்னத்தை எப்போதும் எளிய வடிவில் சுருக்கி எழுத வேண்டும்: 80/200-இன் தொகுதியையும் பகுதியையும் 40-ஆல் வகுக்க 2/5 கிடைக்கும்.",
+      "required_formulas": [
+        {
+          "label": "நிகழ்தகவு சூத்திரம்",
+          "eq": "P(A) = n(A) / n(S)",
+          "math": "P(A) = \\dfrac{n(A)}{n(S)}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "கூடையில் உள்ள மொத்தப் பூக்களின் எண்ணிக்கையைக் காண்க.",
+          "eq": "n(S) = 80 + 70 + 50 = 200",
+          "math": "n(S) = 80 + 70 + 50 = 200"
+        },
+        {
+          "explanation": "மஞ்சள் பூ தேர்ந்தெடுக்கும் நிகழ்ச்சி A என்க: n(A) = 80. P(A) காண்க.",
+          "eq": "P(A) = 80 / 200 = 2 / 5",
+          "math": "P(A) = \\dfrac{80}{200} = \\dfrac{2}{5}"
+        }
+      ],
+      "final_answer": "2/5",
+      "final_answer_math": "\\dfrac{2}{5}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q28",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "28",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": true,
+      "chapter": 2,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 89,
+        "pdf_page_local": 7,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_exact_radical_ap",
+        "verified_result": "Yes (AP), d = sqrt(2)",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "எண்களும் தொடர்வரிசைகளும்",
+      "concept": "வர்க்கமூல உறுப்புகள் கொண்ட கூட்டுத் தொடர்வரிசை சோதனை",
+      "required_mathematical_method": "ஒவ்வொரு வர்க்கமூலத்தையும் sqrt(2)-இன் மடங்காகச் சுருக்கி, அடுத்தடுத்த உறுப்புகளின் வித்தியாசங்கள் சமமாக உள்ளதா எனச் சோதிக்கவும்.",
+      "quick_solution": "சுருக்கினால் sqrt(2), 2*sqrt(2), 3*sqrt(2), 4*sqrt(2), 5*sqrt(2), ... கிடைக்கும். அடுத்தடுத்த உறுப்புகளின் வித்தியாசம் எப்போதும் sqrt(2) எனச் சமமாக உள்ளதால், இது ஒரு கூட்டுத் தொடர்வரிசை; பொது வித்தியாசம் d = sqrt(2).",
+      "understand_deeply": "வர்க்கமூலத்திற்கு உள்ளே உள்ள எண்களை நேரடியாகக் கழிப்பது (8 - 2 = 6, 18 - 8 = 10) பொதுவான பிழை. முதலில் ஒத்த முருடுகளாக (sqrt(2)-இன் மடங்குகளாக) மாற்றிய பின்னரே வித்தியாசம் காண வேண்டும்.",
+      "required_formulas": [
+        {
+          "label": "கூட்டுத் தொடர்வரிசை நிபந்தனை",
+          "eq": "t_2 - t_1 = t_3 - t_2 = ... = d",
+          "math": "t_2 - t_1 = t_3 - t_2 = t_4 - t_3 = d"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "தொடர்வரிசையின் ஒவ்வொரு வர்க்கமூல உறுப்பையும் எளிய வடிவில் எழுதுக.",
+          "eq": "t1 = sqrt(2), t2 = sqrt(8) = 2*sqrt(2), t3 = sqrt(18) = 3*sqrt(2), t4 = sqrt(32) = 4*sqrt(2), t5 = sqrt(50) = 5*sqrt(2)",
+          "math": "\\begin{aligned} t_1 &= \\sqrt{2}, \\quad t_2 = \\sqrt{8} = 2\\sqrt{2}, \\quad t_3 = \\sqrt{18} = 3\\sqrt{2} \\\\ t_4 &= \\sqrt{32} = 4\\sqrt{2}, \\quad t_5 = \\sqrt{50} = 5\\sqrt{2} \\end{aligned}"
+        },
+        {
+          "explanation": "அடுத்தடுத்த உறுப்புகளின் வித்தியாசங்களைக் காண்க.",
+          "eq": "t2 - t1 = 2*sqrt(2) - sqrt(2) = sqrt(2); t3 - t2 = 3*sqrt(2) - 2*sqrt(2) = sqrt(2); t4 - t3 = sqrt(2); t5 - t4 = sqrt(2)",
+          "math": "t_2 - t_1 = t_3 - t_2 = t_4 - t_3 = t_5 - t_4 = \\sqrt{2}"
+        },
+        {
+          "explanation": "வித்தியாசங்கள் சமம் என்பதால் இது ஒரு கூட்டுத் தொடர்வரிசை; பொது வித்தியாசம் d = sqrt(2).",
+          "eq": "Yes, it is an A.P.; d = sqrt(2)",
+          "math": "\\text{Yes, it is an A.P. with } d = \\sqrt{2}"
+        }
+      ],
+      "final_answer": "ஆம், இது ஒரு கூட்டுத் தொடர்வரிசை; பொது வித்தியாசம் d = sqrt(2)",
+      "final_answer_math": "\\text{Yes (A.P.), } d = \\sqrt{2}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q33",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "33",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 3,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 91,
+        "pdf_page_local": 9,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 3.70"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_exact_matrix_transpose",
+        "verified_result": "(AB)^T = B^T A^T = [[0,5],[9,-4]]",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "இயற்கணிதம்",
+      "concept": "அணி நிரை-நிரல் மாற்றுப் பண்பு: (AB)^T = B^T A^T",
+      "required_mathematical_method": "இடது பக்கத்திற்கு AB (2x2) கண்டு அதன் நிரை-நிரல் மாற்று (AB)^T காண்க; வலது பக்கத்திற்கு B^T (2x3) மற்றும் A^T (3x2) பெருக்கிச் சமம் எனக் காட்டுக.",
+      "quick_solution": "AB = [[0, 9], [5, -4]], எனவே (AB)^T = [[0, 5], [9, -4]]. B^T = [[2, -1, 0], [-1, 4, 2]], A^T = [[1, 2], [2, -1], [1, 1]]; பெருக்க B^T A^T = [[0, 5], [9, -4]]. ஆகவே (AB)^T = B^T A^T சரிபார்க்கப்பட்டது.",
+      "understand_deeply": "அணிகளின் வரிசைகளைச் சரிபார்க்கவும்: A (2x3), B (3x2) என்பதால் AB (2x2) மற்றும் (AB)^T (2x2). வலது பக்கத்தில் B^T (2x3), A^T (3x2) என்பதால் B^T A^T-உம் 2x2 அணியாகும்.",
+      "required_formulas": [
+        {
+          "label": "நிரை-நிரல் மாற்றுப் பண்பு",
+          "eq": "(AB)^T = B^T A^T",
+          "math": "(AB)^T = B^T A^T"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "AB பெருக்கலைக் கணக்கிடுக (2x3 மற்றும் 3x2 அணிகளின் பெருக்கல் 2x2 அணி).",
+          "eq": "AB = [[1*2+2*(-1)+1*0, 1*(-1)+2*4+1*2], [2*2+(-1)*(-1)+1*0, 2*(-1)+(-1)*4+1*2]] = [[0, 9], [5, -4]]",
+          "math": "AB = \\begin{pmatrix} 1 & 2 & 1 \\\\ 2 & -1 & 1 \\end{pmatrix}\\begin{pmatrix} 2 & -1 \\\\ -1 & 4 \\\\ 0 & 2 \\end{pmatrix} = \\begin{pmatrix} 2-2+0 & -1+8+2 \\\\ 4+1+0 & -2-4+2 \\end{pmatrix} = \\begin{pmatrix} 0 & 9 \\\\ 5 & -4 \\end{pmatrix}"
+        },
+        {
+          "explanation": "AB-இன் நிரை-நிரல் மாற்று அணி (AB)^T காண்க (இடது பக்கம்).",
+          "eq": "(AB)^T = [[0, 5], [9, -4]]",
+          "math": "\\text{LHS} = (AB)^T = \\begin{pmatrix} 0 & 5 \\\\ 9 & -4 \\end{pmatrix} \\quad \\text{--- (1)}"
+        },
+        {
+          "explanation": "B^T மற்றும் A^T எழுதி B^T A^T பெருக்கலைக் காண்க (வலது பக்கம்).",
+          "eq": "B^T = [[2,-1,0],[-1,4,2]], A^T = [[1,2],[2,-1],[1,1]]; B^T A^T = [[0, 5], [9, -4]]",
+          "math": "\\text{RHS} = B^T A^T = \\begin{pmatrix} 2 & -1 & 0 \\\\ -1 & 4 & 2 \\end{pmatrix}\\begin{pmatrix} 1 & 2 \\\\ 2 & -1 \\\\ 1 & 1 \\end{pmatrix} = \\begin{pmatrix} 2-2+0 & 4+1+0 \\\\ -1+8+2 & -2-4+2 \\end{pmatrix} = \\begin{pmatrix} 0 & 5 \\\\ 9 & -4 \\end{pmatrix} \\quad \\text{--- (2)}"
+        },
+        {
+          "explanation": "(1) மற்றும் (2)-இலிருந்து (AB)^T = B^T A^T எனச் சரிபார்க்கப்பட்டது.",
+          "eq": "(AB)^T = B^T A^T",
+          "math": "\\therefore\\; (AB)^T = B^T A^T"
+        }
+      ],
+      "final_answer": "சரிபார்க்கப்பட்டது: (AB)^T = B^T A^T = [[0, 5], [9, -4]]",
+      "final_answer_math": "(AB)^T = B^T A^T = \\begin{pmatrix} 0 & 5 \\\\ 9 & -4 \\end{pmatrix}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q34",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "34",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 4,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "geometry_theorem_figure",
+        "elements": [
+          "Triangle ABC",
+          "Internal bisector AD to BC",
+          "BA produced to E",
+          "Line CE parallel to DA",
+          "Equal angle marks at BAD, DAC, AEC, ACE"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 91,
+        "pdf_page_local": 9,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": "Theorem 3 (Ch 4)"
+      },
+      "mathematical_verification_evidence": {
+        "method": "structured_formal_proof_check",
+        "verified_result": "Angle Bisector Theorem formal proof components verified (Statement, Given, To Prove, Construction/Similarity, QED)",
+        "proof_type": "reasoning_evidence_requires_human_review",
+        "note": "Formal synthetic geometry proof; requires human pedagogical sign-off."
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "வடிவியல்",
+      "concept": "கோண இருசமவெட்டித் தேற்றம் (கூற்று மற்றும் நிரூபணம்)",
+      "required_mathematical_method": "கூற்று, படம், கொடுக்கப்பட்டவை, நிரூபிக்க வேண்டியது, அமைப்பு (DA-க்கு இணையாக C வழியாக CE வரைந்து BA-ஐ நீட்டி E-இல் சந்திக்கச் செய்க) மற்றும் தேல்ஸ் தேற்றம் + இருசமபக்க முக்கோணம் ACE மூலம் நிரூபிக்கவும்.",
+      "quick_solution": "கூற்று: ஒரு முக்கோணத்தின் ஒரு கோணத்தின் உட்புற இருசமவெட்டியானது அக்கோணத்தின் எதிர்பக்கத்தை உட்புறமாக அக்கோணத்தினை அடக்கிய பக்கங்களின் விகிதத்தில் பிரிக்கும் (AB/AC = BD/DC). அமைப்பு: C வழியாக DA-க்கு இணையாக CE வரைந்து, நீட்டப்பட்ட BA-ஐ E-இல் சந்திக்கச் செய்க. ஒத்த மற்றும் ஒன்றுவிட்ட கோணங்கள் மூலம் AE = AC எனக் காட்டி, முக்கோணம் BCE-இல் தேல்ஸ் தேற்றத்தைப் பயன்படுத்த AB/AC = BD/DC என நிரூபிக்கலாம்.",
+      "understand_deeply": "CE || DA என்ற துணை இணைக்கோடு கோண இருசமவெட்டி நிபந்தனையை இணைக்கோடு நிபந்தனையாக மாற்றுகிறது; இதனால் முக்கோணம் BCE-இல் தேல்ஸ் தேற்றத்தையும், முக்கோணம் ACE-இல் இருசமபக்கப் பண்பையும் (AE = AC) பயன்படுத்தி எளிதாக நிரூபிக்கலாம்.",
+      "required_formulas": [
+        {
+          "label": "கோண இருசமவெட்டித் தேற்றம்",
+          "eq": "AB / AC = BD / DC",
+          "math": "\\dfrac{AB}{AC} = \\dfrac{BD}{DC}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "கூற்று: ஒரு முக்கோணத்தின் ஒரு கோணத்தின் உட்புற இருசமவெட்டியானது அக்கோணத்தின் எதிர்பக்கத்தை உட்புறமாக அக்கோணத்தினை அடக்கிய பக்கங்களின் விகிதத்தில் பிரிக்கும்.",
+          "eq": "In triangle ABC, if AD bisects angle A, then AB/AC = BD/DC",
+          "math": "\\text{If } AD \\text{ bisects } \\angle A \\text{ in } \\triangle ABC, \\text{ then } \\dfrac{AB}{AC} = \\dfrac{BD}{DC}"
+        },
+        {
+          "explanation": "கொடுக்கப்பட்டவை: முக்கோணம் ABC-இல் AD என்பது கோணம் A-இன் உட்புற இருசமவெட்டி. நிரூபிக்க வேண்டியது: AB/AC = BD/DC. அமைப்பு: C வழியாக DA-க்கு இணையாக CE வரைந்து, நீட்டப்பட்ட BA-ஐ E-இல் சந்திக்கச் செய்க.",
+          "eq": "Construction: CE || DA meeting BA produced at E",
+          "math": "\\text{Construct } CE \\parallel DA \\text{ meeting } BA \\text{ produced at } E"
+        },
+        {
+          "explanation": "DA || CE என்பதால் கோணம் BAD = கோணம் AEC (ஒத்த கோணங்கள்) மற்றும் கோணம் DAC = கோணம் ACE (ஒன்றுவிட்ட கோணங்கள்). கோணம் BAD = கோணம் DAC என்பதால் கோணம் AEC = கோணம் ACE; எனவே முக்கோணம் ACE இருசமபக்க முக்கோணம் => AE = AC.",
+          "eq": "angle AEC = angle ACE => AE = AC",
+          "math": "\\angle AEC = \\angle ACE \\implies AE = AC"
+        },
+        {
+          "explanation": "முக்கோணம் BCE-இல் DA || CE என்பதால் தேல்ஸ் தேற்றத்தைப் பயன்படுத்தி AE = AC எனப் பிரதியிடவும்.",
+          "eq": "BA / AE = BD / DC => AB / AC = BD / DC",
+          "math": "\\dfrac{BA}{AE} = \\dfrac{BD}{DC} \\implies \\dfrac{AB}{AC} = \\dfrac{BD}{DC}"
+        }
+      ],
+      "final_answer": "நிரூபிக்கப்பட்டது: AB / AC = BD / DC (கோண இருசமவெட்டித் தேற்றம்).",
+      "final_answer_math": "\\dfrac{AB}{AC} = \\dfrac{BD}{DC}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q36",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "36",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 5,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 91,
+        "pdf_page_local": 9,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 5.29"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_intercept_solver",
+        "verified_result": "4x + 3y - 12 = 0",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "ஆயத்தொலை வடிவியல்",
+      "concept": "வெட்டுத்துண்டு வடிவ நேர்க்கோட்டின் சமன்பாடு",
+      "required_mathematical_method": "x/a + y/b = 1-இல் b = 7 - a (a > 0, b > 0) மற்றும் (-3, 8) பிரதியிட்டு a-இல் இருபடிச் சமன்பாடு அமைத்து, மிகை மதிப்பைத் தேர்ந்தெடுத்துச் சமன்பாடு காண்க.",
+      "quick_solution": "b = 7 - a மற்றும் (-3, 8)-ஐ x/a + y/b = 1-இல் பிரதியிட: -3/a + 8/(7-a) = 1 => a^2 + 4a - 21 = 0 => (a+7)(a-3) = 0. மிகை வெட்டுத்துண்டுகள் என்பதால் a = 3, b = 4. சமன்பாடு: x/3 + y/4 = 1 => 4x + 3y - 12 = 0.",
+      "understand_deeply": "வினாவில் 'மிகை வெட்டுத்துண்டுகள்' எனக் கொடுக்கப்பட்டுள்ளதால் a = -7 என்பதைத் தவிர்த்து a = 3, b = 4 எடுக்க வேண்டும். சரிபார்ப்பு: 4(-3) + 3(8) - 12 = 0.",
+      "required_formulas": [
+        {
+          "label": "வெட்டுத்துண்டு வடிவம்",
+          "eq": "x/a + y/b = 1",
+          "math": "\\dfrac{x}{a} + \\dfrac{y}{b} = 1"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "மிகை x மற்றும் y வெட்டுத்துண்டுகள் a, b என்க: a + b = 7 => b = 7 - a (a > 0, b > 0).",
+          "eq": "x/a + y/(7 - a) = 1",
+          "math": "\\dfrac{x}{a} + \\dfrac{y}{7 - a} = 1"
+        },
+        {
+          "explanation": "(-3, 8) புள்ளியைப் பிரதியிட்டுப் பகுதியை நீக்கவும்.",
+          "eq": "-3/a + 8/(7 - a) = 1 => -3(7 - a) + 8a = a(7 - a) => -21 + 11a = 7a - a^2",
+          "math": "\\begin{aligned} \\dfrac{-3}{a} + \\dfrac{8}{7 - a} &= 1 \\\\ -3(7 - a) + 8a &= a(7 - a) \\\\ a^2 + 4a - 21 &= 0 \\end{aligned}"
+        },
+        {
+          "explanation": "காரணிப்படுத்தி மிகை வெட்டுத்துண்டைத் தேர்ந்தெடுக்கவும்.",
+          "eq": "(a + 7)(a - 3) = 0 => a = 3 (since a > 0); b = 7 - 3 = 4",
+          "math": "(a + 7)(a - 3) = 0 \\implies a = 3 \\text{ (since } a > 0\\text{)}, \\quad b = 7 - 3 = 4"
+        },
+        {
+          "explanation": "நேர்க்கோட்டின் சமன்பாட்டைத் திட்ட வடிவில் எழுதுக.",
+          "eq": "x/3 + y/4 = 1 => 4x + 3y - 12 = 0",
+          "math": "\\dfrac{x}{3} + \\dfrac{y}{4} = 1 \\implies 4x + 3y - 12 = 0"
+        }
+      ],
+      "final_answer": "4x + 3y - 12 = 0",
+      "final_answer_math": "4x + 3y - 12 = 0"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q39",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "39",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 7,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 92,
+        "pdf_page_local": 10,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 7.29"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_volume_conservation",
+        "verified_result": "512 spheres",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "அளவியல்",
+      "concept": "கோளத்தை உருக்கிச் சிறு கோளங்களாக்குதல் (கன அளவு மாறா விதி)",
+      "required_mathematical_method": "n சிறு கோளங்களின் கன அளவு = பெரிய கோளத்தின் கன அளவு எனச் சமப்படுத்தி (4/3)*pi-ஐ நீக்க, n = (R/r)^3 கிடைக்கும்.",
+      "quick_solution": "n = [(4/3)*pi*16^3] / [(4/3)*pi*2^3] = (16/2)^3 = 8^3 = 512 சிறு பந்துகள்.",
+      "understand_deeply": "கோளத்தின் கன அளவு ஆரத்தின் மும்மடிக்கு (r^3) நேர்விகிதத்தில் இருப்பதால், ஆரம் 8 மடங்கு குறையும்போது பந்துகளின் எண்ணிக்கை 8^3 = 512 ஆகிறது.",
+      "required_formulas": [
+        {
+          "label": "கோளத்தின் கன அளவு",
+          "eq": "V = (4/3)*pi*r^3",
+          "math": "V = \\dfrac{4}{3}\\pi r^3"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "ஆரங்களை எழுதுக: பெரிய பந்து R = 16 செ.மீ, சிறு பந்து r = 2 செ.மீ.",
+          "eq": "R = 16 cm, r = 2 cm",
+          "math": "R = 16\\text{ cm}, \\quad r = 2\\text{ cm}"
+        },
+        {
+          "explanation": "கன அளவு மாறாததால் பெரிய கோளத்தின் கன அளவை ஒரு சிறு கோளத்தின் கன அளவால் வகுக்கவும்.",
+          "eq": "n = ((4/3)*pi*R^3) / ((4/3)*pi*r^3) = (16/2)^3 = 8^3 = 512",
+          "math": "n = \\dfrac{\\frac{4}{3}\\pi R^3}{\\frac{4}{3}\\pi r^3} = \\left(\\dfrac{16}{2}\\right)^3 = 8^3 = 512"
+        }
+      ],
+      "final_answer": "512 சிறு பந்துகள்",
+      "final_answer_math": "512\\text{ spheres}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q42",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "42",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": true,
+      "chapter": 3,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 92,
+        "pdf_page_local": 10,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_exact_discriminant",
+        "verified_result": "Delta = -24 < 0 (No real roots)",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "இயற்கணிதம்",
+      "concept": "தன்மைக்காட்டி மூலம் இருபடிச் சமன்பாட்டின் மூலங்களின் தன்மை",
+      "required_mathematical_method": "மூன்று வர்க்கங்களையும் விரித்து 3x^2 - 12x + 14 = 0 என்ற திட்ட வடிவிற்கு மாற்றி, தன்மைக்காட்டி Delta = b^2 - 4ac கணக்கிட்டு மூலங்களின் தன்மையைக் கூறுக.",
+      "quick_solution": "விரித்தெழுத (x^2-2x+1)+(x^2-4x+4)+(x^2-6x+9) = 3x^2 - 12x + 14 = 0. இங்கு a=3, b=-12, c=14; Delta = (-12)^2 - 4(3)(14) = 144 - 168 = -24 < 0. எனவே சமன்பாட்டிற்கு மெய் மூலங்கள் இல்லை.",
+      "understand_deeply": "மூன்று மெய் எண்களின் வர்க்கங்களின் கூடுதல் 0 ஆக வேண்டுமானால் x = 1, x = 2, x = 3 ஆகிய மூன்றும் ஒரே நேரத்தில் நிகழ வேண்டும் — இது சாத்தியமில்லை! வர்க்க நிறைவு செய்தாலும் 3(x - 2)^2 + 2 = 0 என வந்து மெய் மூலங்கள் இல்லை என்பது உறுதியாகிறது.",
+      "required_formulas": [
+        {
+          "label": "தன்மைக்காட்டி",
+          "eq": "Delta = b^2 - 4ac",
+          "math": "\\Delta = b^2 - 4ac"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "(a - b)^2 = a^2 - 2ab + b^2 சூத்திரத்தால் ஒவ்வொரு வர்க்கத்தையும் விரித்தெழுதுக.",
+          "eq": "(x^2 - 2x + 1) + (x^2 - 4x + 4) + (x^2 - 6x + 9) = 0",
+          "math": "(x^2 - 2x + 1) + (x^2 - 4x + 4) + (x^2 - 6x + 9) = 0"
+        },
+        {
+          "explanation": "ஒத்த உறுப்புகளைக் கூட்டித் திட்ட இருபடி வடிவத்தைப் பெறுக.",
+          "eq": "3x^2 - 12x + 14 = 0 (a = 3, b = -12, c = 14)",
+          "math": "3x^2 - 12x + 14 = 0 \\implies a = 3,\\; b = -12,\\; c = 14"
+        },
+        {
+          "explanation": "தன்மைக்காட்டி Delta = b^2 - 4ac கணக்கிடுக.",
+          "eq": "Delta = (-12)^2 - 4(3)(14) = 144 - 168 = -24 < 0",
+          "math": "\\Delta = (-12)^2 - 4(3)(14) = 144 - 168 = -24 < 0"
+        },
+        {
+          "explanation": "Delta < 0 என்பதால் கொடுக்கப்பட்ட சமன்பாட்டிற்கு மெய் மூலங்கள் இல்லை.",
+          "eq": "Delta < 0 => no real roots",
+          "math": "\\Delta < 0 \\implies \\text{No real roots}"
+        }
+      ],
+      "final_answer": "மெய் மூலங்கள் இல்லை (Delta = -24 < 0)",
+      "final_answer_math": "\\Delta = -24 < 0 \\implies \\text{No real roots}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q43a",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "43(a)",
+      "part": "Part IV",
+      "marks": 8,
+      "compulsory": false,
+      "chapter": 4,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "geometric_construction_triangle_bisector",
+        "elements": [
+          "Rough diagram",
+          "Base BC=8 cm",
+          "Ray BE at 60 deg below BC",
+          "Perpendicular BF to BE",
+          "Perpendicular bisector XY meeting BF at O and minor arc at I",
+          "Circle(O, OB)",
+          "Point D at BD=6 cm",
+          "Ray ID extended to A on major arc",
+          "Triangle ABC"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 93,
+        "pdf_page_local": 11,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 4.19"
+      },
+      "mathematical_verification_evidence": {
+        "method": "structured_formal_proof_check",
+        "verified_result": "Triangle Construction (BC=8, A=60, BD=6) formal proof components verified (Statement, Given, To Prove, Construction/Similarity, QED)",
+        "proof_type": "reasoning_evidence_requires_human_review",
+        "note": "Compass-and-straightedge construction; requires human diagram review."
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "வடிவியல்",
+      "concept": "அடிப்பக்கம், உச்சிக்கோணம் மற்றும் கோண இருசமவெட்டிப் புள்ளி கொடுக்கப்படும்போது முக்கோணம் வரைதல்",
+      "required_mathematical_method": "BC = 8 செ.மீ வரைந்து, கோணம் CBE = 60°, BF ⊥ BE மற்றும் BC-இன் மையக்குத்துக்கோடு வெட்டும் O மையமாக வட்டம் வரைக. BC-இல் BD = 6 செ.மீ குறித்து, வட்டத்தின் கீழ் வில்லின் நடுப்புள்ளி I வழியாக ID-ஐ நீட்டி மேல் வில்லை A-இல் வெட்டச் செய்து AB, AC இணைக்கவும்.",
+      "quick_solution": "BC = 8 செ.மீ வரைந்து, 60° உச்சிக்கோணம் தாங்கும் வட்டத்தை O மையமாகக் கொண்டு வரைக. BC-இல் BD = 6 செ.மீ குறிக்கவும். மையக்குத்துக்கோடு சிறிய வில்லை வெட்டும் புள்ளி I-இலிருந்து ID கதிரை நீட்டி பெரிய வில்லை A-இல் வெட்டச் செய்து AB, AC-ஐ இணைக்க முக்கோணம் ABC கிடைக்கும்.",
+      "understand_deeply": "I என்பது சிறிய வில் BC-இன் நடுப்புள்ளி என்பதால் சம விற்களான BI = IC பெரிய வில்லின் எந்தப் புள்ளி A-இலும் சம கோணங்களைத் (கோணம் BAI = கோணம் IAC) தாங்கும். எனவே AD தானாகவே கோணம் A-இன் இருசமவெட்டியாகவும் கோணம் BAC = 60° ஆகவும் அமையும்.",
+      "required_formulas": [
+        {
+          "label": "வட்டக்கோணம் மற்றும் இருசமவெட்டிப் பண்பு",
+          "eq": "Angle bisector of angle A passes through midpoint I of arc BC",
+          "math": "\\angle BAC = 60^\\circ,\\quad BD = 6\\text{ cm},\\quad DC = 2\\text{ cm}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "BC = 8 செ.மீ, கோணம் A = 60°, BD = 6 செ.மீ கொண்ட முக்கோணம் ABC-இன் உதவிப் படம் வரைக.",
+          "eq": "Rough diagram: BC = 8 cm, angle A = 60 deg, BD = 6 cm",
+          "math": "BC = 8\\text{ cm},\\quad \\angle A = 60^\\circ,\\quad BD = 6\\text{ cm}"
+        },
+        {
+          "explanation": "படி 1–3: BC = 8 செ.மீ வரைக. B-இல் கீழ்ப்புறமாக கோணம் CBE = 60° அமைய BE வரைந்து, BE-க்கு செங்குத்தாக BF வரைக.",
+          "eq": "angle CBE = 60 deg, BF perpendicular to BE",
+          "math": "\\angle CBE = 60^\\circ, \\quad BF \\perp BE"
+        },
+        {
+          "explanation": "படி 4–5: BC-இன் மையக்குத்துக்கோடு XY வரைந்து BC-ஐ G-இலும் BF-ஐ O-இலும் வெட்டச் செய்க. O மையமாக OB ஆரத்தில் வட்டம் வரைந்து, XY கீழ் வில்லை வெட்டும் புள்ளியை I எனக் குறிக்கவும்.",
+          "eq": "Circle(O, OB); XY meets minor arc BC at I",
+          "math": "\\text{Circle}(O, OB), \\quad XY \\cap \\text{minor arc } BC = \\{I\\}"
+        },
+        {
+          "explanation": "படி 6–7: BC-இல் BD = 6 செ.மீ என D-ஐக் குறிக்கவும். ID-ஐ இணைத்து நீட்டி மேல் வில்லை A-இல் வெட்டச் செய்க. AB மற்றும் AC-ஐ இணைக்கத் தேவையான முக்கோணம் ABC கிடைக்கும்.",
+          "eq": "BD = 6 cm; ray ID meets major arc at A; join AB, AC",
+          "math": "BD = 6\\text{ cm} \\implies \\triangle ABC \\text{ constructed}"
+        }
+      ],
+      "final_answer": "BC = 8 செ.மீ, கோணம் A = 60° மற்றும் கோணம் A-இன் இருசமவெட்டி AD ஆனது BD = 6 செ.மீ என BC-ஐச் சந்திக்குமாறு முக்கோணம் ABC வரையப்பட்டது.",
+      "final_answer_math": "\\triangle ABC:\\; BC = 8\\text{ cm},\\; \\angle A = 60^\\circ,\\; BD = 6\\text{ cm}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q44b",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "44(b)",
+      "part": "Part IV",
+      "marks": 8,
+      "compulsory": false,
+      "chapter": 3,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "direct_variation_graph",
+        "elements": [
+          "X-axis: Time (hours), 1 cm = 1 hr",
+          "Y-axis: Distance (km), 1 cm = 50 km",
+          "Line y=50x through (0,0) and (6,300)",
+          "Dashed lookup lines at (1.5, 75) and (6, 300)"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 93,
+        "pdf_page_local": 11,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 3.47"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_direct_variation",
+        "verified_result": "k=50 km/hr, d(90min)=75 km, t(300km)=6 hr",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "இயற்கணிதம்",
+      "concept": "நேர் மாறுபாட்டு வரைபடம் (தூரம்–நேரம் வரைபடம்)",
+      "required_mathematical_method": "நேரம் x (மணி) மற்றும் தூரம் y = 50x (கி.மீ) அட்டவணை அமைத்து ஆதிப்புள்ளி வழி நேர்க்கோடு வரைந்து, k = 50, 90 நிமிடங்களில் (1.5 மணி) தூரம் 75 கி.மீ, 300 கி.மீ-க்கு நேரம் 6 மணி எனக் காண்க.",
+      "quick_solution": "நேர் மாறுபாடு y = 50x (x = நேரம் மணியில், y = தூரம் கி.மீ-இல்). அட்டவணை: (1,50), (2,100), (3,150), (4,200), (5,250), (6,300). (i) விகிதசம மாறிலி k = 50 (கி.மீ/மணி) [நிமிடங்களில் k = 5/6 கி.மீ/நிமிடம்]. (ii) 90 நிமிடங்களில் (1.5 மணி) தூரம் = 75 கி.மீ. (iii) 300 கி.மீ தூரத்திற்கு ஆகும் நேரம் = 6 மணி நேரம்.",
+      "understand_deeply": "x-அச்சின் அலகைத் தெளிவாகக் குறிப்பிட வேண்டும்: x மணியில் இருந்தால் k = 50 கி.மீ/மணி; x நிமிடங்களில் இருந்தால் (பாடநூல் எடுத்துக்காட்டு 3.47) k = 5/6 கி.மீ/நிமிடம். இரண்டிலும் தூரம் = 75 கி.மீ, நேரம் = 6 மணி (360 நிமிடங்கள்) என ஒரே விடை கிடைக்கும்.",
+      "required_formulas": [
+        {
+          "label": "நேர் மாறுபாடு",
+          "eq": "y = kx => d = 50t",
+          "math": "y = kx \\implies d = 50t"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "நேரம் x (மணி) மற்றும் தூரம் y = 50x (கி.மீ) அட்டவணையை அமைக்கவும்.",
+          "eq": "x (hr): 1, 2, 3, 4, 5, 6 | y (km): 50, 100, 150, 200, 250, 300",
+          "math": "\\begin{array}{|c|c|c|c|c|c|c|}\\hline x\\text{ (hr)} & 1 & 2 & 3 & 4 & 5 & 6 \\\\ \\hline y\\text{ (km)} & 50 & 100 & 150 & 200 & 250 & 300 \\\\ \\hline \\end{array}"
+        },
+        {
+          "explanation": "அளவுத்திட்டம்: X-அச்சு 1 செ.மீ = 1 மணி, Y-அச்சு 1 செ.மீ = 50 கி.மீ என எடுத்துப் புள்ளிகளைக் குறித்து ஆதிப்புள்ளி வழி நேர்க்கோடாக இணைக்கவும்.",
+          "eq": "Linear graph y = 50x through (0, 0)",
+          "math": "y = 50x"
+        },
+        {
+          "explanation": "(i) விகிதசம மாறிலி k = y/x காண்க.",
+          "eq": "k = 50/1 = 50 km/hr (or 5/6 km/min in minutes)",
+          "math": "k = \\dfrac{y}{x} = \\dfrac{50}{1} = 50\\text{ km/hr} \\quad \\left(\\text{or } \\dfrac{5}{6}\\text{ km/min}\\right)"
+        },
+        {
+          "explanation": "(ii) 90 நிமிடங்கள் = 1.5 மணி நேரத்திற்கு வரைபடத்திலிருந்து தூரம் y = 75 கி.மீ எனக் காண்க.",
+          "eq": "x = 90/60 = 1.5 hr => y = 50 * 1.5 = 75 km",
+          "math": "x = \\dfrac{90}{60} = 1.5\\text{ hr} \\implies y = 50 \\times 1.5 = 75\\text{ km}"
+        },
+        {
+          "explanation": "(iii) 300 கி.மீ தூரத்திற்கு வரைபடத்திலிருந்து நேரம் x = 6 மணி நேரம் எனக் காண்க.",
+          "eq": "y = 300 km => x = 300 / 50 = 6 hours (360 minutes)",
+          "math": "y = 300\\text{ km} \\implies x = \\dfrac{300}{50} = 6\\text{ hours}"
+        }
+      ],
+      "final_answer": "(i) k = 50 கி.மீ/மணி (அல்லது 5/6 கி.மீ/நிமிடம்); (ii) 75 கி.மீ; (iii) 6 மணி நேரம் (360 நிமிடங்கள்)",
+      "final_answer_math": "\\text{(i) } k = 50\\text{ km/hr},\\quad \\text{(ii) } 75\\text{ km},\\quad \\text{(iii) } 6\\text{ hours}"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q10",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "10",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter": 6,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 80,
+        "pdf_page_local": 4,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_algebraic_identity",
+        "verified_result": "(a) 2",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "முக்கோணவியல்",
+      "concept": "தலைகீழ் முக்கோணவியல் கூடுதலின் வர்க்கம்",
+      "required_mathematical_method": "tan theta + cot theta = 2-ஐ இருபுறமும் வர்க்கப்படுத்தி tan theta * cot theta = 1 எனப் பிரதியிடவும்.",
+      "quick_solution": "விடை (அ) 2. tan theta + cot theta = 2-ஐ இருபுறமும் வர்க்கப்படுத்த, tan^2 theta + cot^2 theta + 2(1) = 4 => tan^2 theta + cot^2 theta = 2.",
+      "understand_deeply": "tan theta * cot theta = 1 என்பதால் நடு உறுப்பு 2 ஆகிறது. மேலும் tan theta = 1 (theta = 45°) என்பதாலும் 1^2 + 1^2 = 2 என எளிதில் சரிபார்க்கலாம்.",
+      "required_formulas": [
+        {
+          "label": "தலைகீழ் பெருக்கல்",
+          "eq": "tan(theta) * cot(theta) = 1",
+          "math": "\\tan\\theta \\cdot \\cot\\theta = 1"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "tan theta + cot theta = 2-ஐ வர்க்கப்படுத்தி tan theta * cot theta = 1-ஐப் பிரதியிடவும்.",
+          "eq": "(tan theta + cot theta)^2 = 4 => tan^2 theta + cot^2 theta + 2 = 4 => tan^2 theta + cot^2 theta = 2",
+          "math": "(\\tan\\theta + \\cot\\theta)^2 = 4 \\implies \\tan^2\\theta + \\cot^2\\theta + 2(1) = 4 \\implies \\tan^2\\theta + \\cot^2\\theta = 2"
+        }
+      ],
+      "final_answer": "(அ) 2",
+      "final_answer_math": "\\text{(a) } 2"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q13",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "13",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter": 8,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 81,
+        "pdf_page_local": 5,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_variance_and_sd",
+        "verified_result": "(b) 2",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "புள்ளியியலும் நிகழ்தகவும்",
+      "concept": "நேரடி கூடுதல் சூத்திரத்தால் திட்ட விலக்கம்",
+      "required_mathematical_method": "sum(x^2) = 140, sum(x) = 28, n = 7 ஆகியவற்றை sigma = sqrt((sum x^2)/n - (sum x / n)^2) சூத்திரத்தில் பிரதியிடவும்.",
+      "quick_solution": "விடை (ஆ) 2. sigma = sqrt(140/7 - (28/7)^2) = sqrt(20 - 16) = sqrt(4) = 2.",
+      "understand_deeply": "இறுதியில் வர்க்கமூலம் எடுக்க மறக்கக் கூடாது: 20 - 16 = 4 என்பது விலக்க வர்க்கச் சராசரி (sigma^2); திட்ட விலக்கம் sigma = sqrt(4) = 2 ஆகும்.",
+      "required_formulas": [
+        {
+          "label": "திட்ட விலக்கம் (நேரடி முறை)",
+          "eq": "sigma = sqrt(sum(x^2)/n - (sum(x)/n)^2)",
+          "math": "\\sigma = \\sqrt{\\dfrac{\\sum x^2}{n} - \\left(\\dfrac{\\sum x}{n}\\right)^2}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "sum(x^2) = 140, sum(x) = 28, n = 7 ஆகியவற்றைத் திட்ட விலக்கச் சூத்திரத்தில் பிரதியிடவும்.",
+          "eq": "sigma = sqrt(140/7 - (28/7)^2) = sqrt(20 - 4^2) = sqrt(20 - 16) = sqrt(4) = 2",
+          "math": "\\sigma = \\sqrt{\\dfrac{140}{7} - \\left(\\dfrac{28}{7}\\right)^2} = \\sqrt{20 - 16} = \\sqrt{4} = 2"
+        }
+      ],
+      "final_answer": "(ஆ) 2",
+      "final_answer_math": "\\text{(b) } 2"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q16",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "16",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 1,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 82,
+        "pdf_page_local": 6,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 1.6"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_domain_coverage_check",
+        "verified_result": "Not a function (4 unmapped)",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "உறவுகளும் சார்புகளும்",
+      "concept": "ஒரு உறவு சார்பாகுமா என்பதைச் சோதித்தல்",
+      "required_mathematical_method": "சார்பகம் X = {-5, 1, 3, 4}-இல் உள்ள ஒவ்வொரு உறுப்புக்கும் Y-இல் ஒரே ஒரு நிழல் உரு உள்ளதா எனச் சரிபார்க்கவும்.",
+      "quick_solution": "இல்லை, R என்பது X-இலிருந்து Y-க்கு ஒரு சார்பு அல்ல; ஏனெனில் X-இல் உள்ள உறுப்பு 4-க்கு Y-இல் நிழல் உரு இல்லை.",
+      "understand_deeply": "-5 மற்றும் 1 ஆகிய இரு உறுப்புகளுக்கும் 'a' என்ற ஒரே நிழல் உரு இருப்பது சார்பிற்குத் தடையல்ல; ஆனால் X-இல் உள்ள 4-க்கு எந்த நிழல் உருவும் இல்லாததால் R சார்பு ஆகாது.",
+      "required_formulas": [
+        {
+          "label": "சார்பு வரையறை",
+          "eq": "Every x in X must have a unique image y in Y",
+          "math": "\\forall x \\in X,\\; \\exists!\\, y \\in Y \\text{ such that } (x, y) \\in R"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "R = {(-5, a), (1, a), (3, b)} உறவில் X-இன் உறுப்புகளுக்கான நிழல் உருக்களை எழுதுக.",
+          "eq": "-5 -> a, 1 -> a, 3 -> b; 4 has no image in Y",
+          "math": "-5 \\mapsto a,\\quad 1 \\mapsto a,\\quad 3 \\mapsto b,\\quad 4 \\text{ has no image in } Y"
+        },
+        {
+          "explanation": "X-இல் உள்ள 4 என்ற உறுப்புக்கு Y-இல் நிழல் உரு இல்லாததால் R ஒரு சார்பு அல்ல.",
+          "eq": "R is not a function from X to Y",
+          "math": "4 \\in X \\text{ has no image in } Y \\implies R \\text{ is not a function}"
+        }
+      ],
+      "final_answer": "இல்லை, R என்பது X-இலிருந்து Y-க்கு ஒரு சார்பு அல்ல (4-க்கு நிழல் உரு இல்லை).",
+      "final_answer_math": "\\text{Not a function } (4 \\in X \\text{ has no image})"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q18",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "18",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 2,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 82,
+        "pdf_page_local": 6,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 2.49"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_infinite_gp_sum",
+        "verified_result": "27/2",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "எண்களும் தொடர்வரிசைகளும்",
+      "concept": "முடிவுறாப் பெருக்குத் தொடரின் கூடுதல்",
+      "required_mathematical_method": "முதல் உறுப்பு a = 9, பொது விகிதம் r = 3/9 = 1/3 (|r| < 1) எனக் கண்டு S_inf = a / (1 - r) சூத்திரத்தைப் பயன்படுத்தவும்.",
+      "quick_solution": "இங்கு a = 9, பொது விகிதம் r = 3/9 = 1/3 (< 1). முடிவுறாத் தொடரின் கூடுதல் S_inf = 9 / (1 - 1/3) = 9 / (2/3) = 27/2 (= 13.5).",
+      "understand_deeply": "|r| = 1/3 < 1 என்பதால் தொடரின் உறுப்புகள் பூச்சியத்தை நோக்கிக் குறைந்து முடிவுறாத் தொடரின் கூடுதல் 27/2 என்ற முடிவுறு மதிப்பை அடைகிறது.",
+      "required_formulas": [
+        {
+          "label": "முடிவுறாப் பெருக்குத் தொடரின் கூடுதல்",
+          "eq": "S_inf = a / (1 - r), |r| < 1",
+          "math": "S_{\\infty} = \\dfrac{a}{1 - r}, \\quad |r| < 1"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "9 + 3 + 1 + ... தொடரின் முதல் உறுப்பு a மற்றும் பொது விகிதம் r காண்க.",
+          "eq": "a = 9, r = 3/9 = 1/3 (|r| < 1)",
+          "math": "a = 9, \\quad r = \\dfrac{3}{9} = \\dfrac{1}{3} \\quad (|r| < 1)"
+        },
+        {
+          "explanation": "S_inf = a / (1 - r) சூத்திரத்தில் பிரதியிடவும்.",
+          "eq": "S_inf = 9 / (1 - 1/3) = 9 / (2/3) = 27/2",
+          "math": "S_{\\infty} = \\dfrac{9}{1 - \\frac{1}{3}} = \\dfrac{9}{\\frac{2}{3}} = \\dfrac{27}{2}"
+        }
+      ],
+      "final_answer": "27/2 (அல்லது 13.5)",
+      "final_answer_math": "\\dfrac{27}{2}"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q19",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "19",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 3,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 82,
+        "pdf_page_local": 6,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 3.13(ii)"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_rational_cancellation",
+        "verified_result": "(x - 4)/(x + 4)",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "இயற்கணிதம்",
+      "concept": "விகிதமுறு கோவையை எளிய வடிவில் சுருக்குதல்",
+      "required_mathematical_method": "தொகுதியை வர்க்கங்களின் வித்தியாசமாகவும் பகுதியை முழு வர்க்கமாகவும் காரணிப்படுத்தி பொதுக் காரணி (x + 4)-ஐ நீக்கவும்.",
+      "quick_solution": "எளிய வடிவம்: (x^2 - 16)/(x^2 + 8x + 16) = [(x - 4)(x + 4)] / (x + 4)^2 = (x - 4)/(x + 4), (x != -4).",
+      "understand_deeply": "கூட்டல் அல்லது கழித்தலில் உள்ள x^2 அல்லது 16 உறுப்புகளை நேரடியாக நீக்கக் கூடாது; முழுமையாகக் காரணிப்படுத்திய பிறகே பொதுக் காரணி (x + 4)-ஐ நீக்க வேண்டும்.",
+      "required_formulas": [
+        {
+          "label": "இயற்கணித முற்றொருமைகள்",
+          "eq": "a^2 - b^2 = (a-b)(a+b), (a+b)^2 = a^2 + 2ab + b^2",
+          "math": "a^2 - b^2 = (a - b)(a + b), \\quad (a + b)^2 = a^2 + 2ab + b^2"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "தொகுதி x^2 - 16 மற்றும் பகுதி x^2 + 8x + 16 ஆகியவற்றைக் காரணிப்படுத்துக.",
+          "eq": "x^2 - 16 = (x - 4)(x + 4); x^2 + 8x + 16 = (x + 4)^2",
+          "math": "\\dfrac{x^2 - 16}{x^2 + 8x + 16} = \\dfrac{(x - 4)(x + 4)}{(x + 4)^2}"
+        },
+        {
+          "explanation": "பொதுக் காரணி (x + 4)-ஐ நீக்கவும் (x != -4).",
+          "eq": "= (x - 4) / (x + 4)",
+          "math": "= \\dfrac{x - 4}{x + 4} \\quad (x \\neq -4)"
+        }
+      ],
+      "final_answer": "(x - 4) / (x + 4)",
+      "final_answer_math": "\\dfrac{x - 4}{x + 4}"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q22",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "22",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 4,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 83,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 4.13"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_converse_thales_ratio",
+        "verified_result": "AD/DB = AE/EC = 1/3 => DE || BC",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "வடிவியல்",
+      "concept": "தேல்ஸ் தேற்றத்தின் மறுதலை (DE || BC என நிறுவுதல்)",
+      "required_mathematical_method": "DB = AB - AD மற்றும் EC = AC - AE கணக்கிட்டு AD/DB = AE/EC எனக் காட்டி தேல்ஸ் தேற்றத்தின் மறுதலை மூலம் DE || BC என நிறுவுக.",
+      "quick_solution": "DB = 5.6 - 1.4 = 4.2 செ.மீ மற்றும் EC = 7.2 - 1.8 = 5.4 செ.மீ. AD/DB = 1.4/4.2 = 1/3 மற்றும் AE/EC = 1.8/5.4 = 1/3. AD/DB = AE/EC என்பதால் தேல்ஸ் தேற்றத்தின் மறுதலைப்படி DE || BC.",
+      "understand_deeply": "முழுப் பக்க விகிதங்களான AD/AB = 1.4/5.6 = 1/4 மற்றும் AE/AC = 1.8/7.2 = 1/4 சமமாக உள்ளதாலும் DE || BC என்பதை உறுதிப்படுத்தலாம்.",
+      "required_formulas": [
+        {
+          "label": "தேல்ஸ் தேற்றத்தின் மறுதலை",
+          "eq": "If AD/DB = AE/EC, then DE || BC",
+          "math": "\\dfrac{AD}{DB} = \\dfrac{AE}{EC} \\implies DE \\parallel BC"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "மீதமுள்ள கோட்டுத்துண்டுகள் DB மற்றும் EC-ஐக் காண்க.",
+          "eq": "DB = AB - AD = 5.6 - 1.4 = 4.2 cm; EC = AC - AE = 7.2 - 1.8 = 5.4 cm",
+          "math": "DB = 5.6 - 1.4 = 4.2\\text{ cm}, \\quad EC = 7.2 - 1.8 = 5.4\\text{ cm}"
+        },
+        {
+          "explanation": "AD/DB மற்றும் AE/EC விகிதங்களை ஒப்பிடுக.",
+          "eq": "AD/DB = 1.4/4.2 = 1/3; AE/EC = 1.8/5.4 = 1/3",
+          "math": "\\dfrac{AD}{DB} = \\dfrac{1.4}{4.2} = \\dfrac{1}{3}, \\qquad \\dfrac{AE}{EC} = \\dfrac{1.8}{5.4} = \\dfrac{1}{3}"
+        },
+        {
+          "explanation": "AD/DB = AE/EC என்பதால் தேல்ஸ் தேற்றத்தின் மறுதலைப்படி DE || BC என நிரூபிக்கப்பட்டது.",
+          "eq": "AD/DB = AE/EC => DE || BC",
+          "math": "\\dfrac{AD}{DB} = \\dfrac{AE}{EC} \\implies DE \\parallel BC"
+        }
+      ],
+      "final_answer": "நிரூபிக்கப்பட்டது: DE || BC (AD/DB = AE/EC = 1/3)",
+      "final_answer_math": "DE \\parallel BC"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q23",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "23",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 5,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 83,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 5.9(ii)"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_vertical_slope_check",
+        "verified_result": "undefined (dx = 0)",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "ஆயத்தொலை வடிவியல்",
+      "concept": "செங்குத்துக் கோட்டின் சாய்வு (வரையறுக்கப்படவில்லை)",
+      "required_mathematical_method": "m = (y2 - y1)/(x2 - x1) சூத்திரத்தைப் பயன்படுத்தும்போது பகுதி 0 ஆவதால் சாய்வு வரையறுக்கப்படவில்லை என எழுதவும்.",
+      "quick_solution": "m = (-6 - 10) / (14 - 14) = -16 / 0. பூச்சியத்தால் வகுக்க இயலாததால் சாய்வு வரையறுக்கப்படவில்லை (இது Y-அச்சுக்கு இணையான செங்குத்துக் கோடு x = 14).",
+      "understand_deeply": "வரையறுக்கப்படாத சாய்வை 0 சாய்வுடன் குழப்பிக்கொள்ளக் கூடாது: கிடைமட்டக் கோட்டின் சாய்வு 0; ஒரே x-ஆயத்தொலைவு (x = 14) கொண்ட செங்குத்துக் கோட்டின் சாய்வு வரையறுக்கப்படவில்லை.",
+      "required_formulas": [
+        {
+          "label": "இரு புள்ளிகளின் சாய்வு",
+          "eq": "m = (y2 - y1) / (x2 - x1)",
+          "math": "m = \\dfrac{y_2 - y_1}{x_2 - x_1}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "(x1, y1) = (14, 10) மற்றும் (x2, y2) = (14, -6) ஆகியவற்றைச் சாய்வு சூத்திரத்தில் பிரதியிடவும்.",
+          "eq": "m = (-6 - 10) / (14 - 14) = -16 / 0 (undefined)",
+          "math": "m = \\dfrac{-6 - 10}{14 - 14} = \\dfrac{-16}{0} \\implies \\text{undefined}"
+        }
+      ],
+      "final_answer": "சாய்வு வரையறுக்கப்படவில்லை.",
+      "final_answer_math": "m \\text{ is undefined}"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q25",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "25",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 6,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 83,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 6.9"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_symbolic_trig_identity",
+        "verified_result": "LHS^2 - RHS^2 === 0 (for sin theta > 0)",
+        "proof_type": "symbolic_identity"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "முக்கோணவியல்",
+      "concept": "விகிதமுறுத்தல் மூலம் முக்கோணவியல் முற்றொருமை (2024 Q23 மறுவருகை)",
+      "required_mathematical_method": "வர்க்கமூலத்தினுள் (1 + cos theta)/(1 + cos theta)-ஆல் பெருக்கி, 1 - cos^2 theta = sin^2 theta என மாற்றி cosec theta + cot theta என நிறுவுக.",
+      "quick_solution": "இடது பக்கம் = sqrt(((1+cos theta)^2)/(1-cos^2 theta)) = (1+cos theta)/sin theta = cosec theta + cot theta = வலது பக்கம்.",
+      "understand_deeply": "எடுத்துக்காட்டு 6.9-இன் இந்த முற்றொருமை 2024 (Q23) மற்றும் 2026 (Q25) ஆகிய இரு ஆண்டுகளிலும் கேட்கப்பட்டுள்ளது. இணைக் கோவையால் பெருக்குவது எளிய வழிமுறை.",
+      "required_formulas": [
+        {
+          "label": "பிதாகரஸ் முற்றொருமை",
+          "eq": "1 - cos^2(theta) = sin^2(theta)",
+          "math": "1 - \\cos^2\\theta = \\sin^2\\theta"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "வர்க்கமூலத்தினுள் தொகுதி மற்றும் பகுதியை (1 + cos theta)-ஆல் பெருக்குக.",
+          "eq": "LHS = sqrt((1 + cos theta)^2 / (1 - cos^2 theta))",
+          "math": "\\text{LHS} = \\sqrt{\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}\\cdot\\dfrac{1+\\cos\\theta}{1+\\cos\\theta}} = \\sqrt{\\dfrac{(1+\\cos\\theta)^2}{1-\\cos^2\\theta}}"
+        },
+        {
+          "explanation": "1 - cos^2 theta = sin^2 theta எனப் பிரதியிட்டு வர்க்கமூலம் எடுத்துப் பிரித்து எழுதுக.",
+          "eq": "= (1 + cos theta)/sin theta = 1/sin theta + cos theta/sin theta = cosec theta + cot theta = RHS",
+          "math": "= \\dfrac{1+\\cos\\theta}{\\sin\\theta} = \\dfrac{1}{\\sin\\theta} + \\dfrac{\\cos\\theta}{\\sin\\theta} = \\operatorname{cosec}\\theta + \\cot\\theta = \\text{RHS}"
+        }
+      ],
+      "final_answer": "நிரூபிக்கப்பட்டது: இடது பக்கம் = வலது பக்கம் = cosec theta + cot theta",
+      "final_answer_math": "\\sqrt{\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}} = \\operatorname{cosec}\\theta + \\cot\\theta"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q27",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "27",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 8,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 83,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 8.18"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_sample_space_enumeration",
+        "verified_result": "1/4",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "புள்ளியியலும் நிகழ்தகவும்",
+      "concept": "கூட்டுச் சோதனை கூறுவெளி (பகடை மற்றும் நாணயம்)",
+      "required_mathematical_method": "12 சம வாய்ப்புள்ள கூறுவெளி S எழுதி, ஒற்றைப்படை எண் மற்றும் தலை நிகழ்ச்சி A = {(1,H), (3,H), (5,H)} எனக் கொண்டு P(A) = 3/12 = 1/4 காண்க.",
+      "quick_solution": "n(S) = 6 * 2 = 12. சாதகமான விளைவுகள் A = {(1,H), (3,H), (5,H)}, n(A) = 3. P(A) = 3/12 = 1/4.",
+      "understand_deeply": "பகடையும் நாணயமும் சார்பற்றவை என்பதால் P(ஒற்றை) * P(தலை) = (1/2) * (1/2) = 1/4 எனச் சரிபார்க்கலாம்.",
+      "required_formulas": [
+        {
+          "label": "நிகழ்தகவு சூத்திரம்",
+          "eq": "P(A) = n(A) / n(S)",
+          "math": "P(A) = \\dfrac{n(A)}{n(S)}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "பகடை மற்றும் நாணயத்தின் கூறுவெளி S-ஐ எழுதுக.",
+          "eq": "S = {(1,H),(1,T),(2,H),(2,T),(3,H),(3,T),(4,H),(4,T),(5,H),(5,T),(6,H),(6,T)}, n(S) = 12",
+          "math": "n(S) = 6 \\times 2 = 12"
+        },
+        {
+          "explanation": "ஒற்றைப்படை எண் மற்றும் தலை கிடைக்கும் நிகழ்ச்சி A எழுதி P(A) காண்க.",
+          "eq": "A = {(1,H), (3,H), (5,H)}, n(A) = 3 => P(A) = 3/12 = 1/4",
+          "math": "A = \\{(1,H),(3,H),(5,H)\\},\\; n(A) = 3 \\implies P(A) = \\dfrac{3}{12} = \\dfrac{1}{4}"
+        }
+      ],
+      "final_answer": "1/4",
+      "final_answer_math": "\\dfrac{1}{4}"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q28",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "28",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": true,
+      "chapter": 7,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 83,
+        "pdf_page_local": 7,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_exact_mensuration_ratio",
+        "verified_result": "6 : pi",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "அளவியல்",
+      "concept": "கனச்சதுரம் மற்றும் அதனுள் பொருந்தும் மிகப்பெரிய கோளத்தின் கன அளவு விகிதம்",
+      "required_mathematical_method": "கனச்சதுரத்தின் பக்கம் a = 2r (கோளத்தின் விட்டம்) என எடுத்து, V_cube = 8r^3 மற்றும் V_sphere = (4/3)*pi*r^3 ஆகியவற்றின் விகிதத்தைச் சுருக்கவும்.",
+      "quick_solution": "கனச்சதுரத்தினுள் பொருந்தும் மிகப்பெரிய கோளத்தின் விட்டம் = கனச்சதுரத்தின் பக்கம் (a = 2r). எனவே விகிதம் = (2r)^3 : (4/3)*pi*r^3 = 8 : (4*pi/3) = 6 : pi.",
+      "understand_deeply": "r^3 முழுமையாக நீங்கிவிடுவதால் எந்த அளவுள்ள கனச்சதுரத்திற்கும் இந்த விகிதம் 6 : pi (pi = 22/7 எனில் 21 : 11) ஆகும். வினாவில் கேட்கப்பட்ட வரிசையை (கனச்சதுரம் : கோளம் = 6 : pi) மாற்றி எழுதக் கூடாது.",
+      "required_formulas": [
+        {
+          "label": "கனச்சதுரம் மற்றும் கோளத்தின் கன அளவுகள்",
+          "eq": "V_cube = a^3, V_sphere = (4/3)*pi*r^3",
+          "math": "V_{\\text{cube}} = a^3, \\quad V_{\\text{sphere}} = \\dfrac{4}{3}\\pi r^3"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "மிகப்பெரிய கோளத்தின் ஆரம் r எனில், கனச்சதுரத்தின் பக்கம் a = 2r ஆகும்.",
+          "eq": "a = 2r => V_cube = a^3 = (2r)^3 = 8r^3",
+          "math": "a = 2r \\implies V_{\\text{cube}} = (2r)^3 = 8r^3"
+        },
+        {
+          "explanation": "V_cube : V_sphere விகிதத்தைக் கண்டு சுருக்கவும்.",
+          "eq": "V_cube : V_sphere = 8r^3 : (4/3)*pi*r^3 = 8 : (4*pi/3) = 24 : 4*pi = 6 : pi",
+          "math": "\\dfrac{V_{\\text{cube}}}{V_{\\text{sphere}}} = \\dfrac{8r^3}{\\frac{4}{3}\\pi r^3} = \\dfrac{24}{4\\pi} = \\dfrac{6}{\\pi} \\implies 6 : \\pi"
+        }
+      ],
+      "final_answer": "6 : pi (pi = 22/7 எனில் 21 : 11)",
+      "final_answer_math": "6 : \\pi"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q31",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "31",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 2,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 84,
+        "pdf_page_local": 8,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 2.36"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_ap_summation",
+        "verified_result": "19264 (n=43)",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "எண்களும் தொடர்வரிசைகளும்",
+      "concept": "கொடுக்கப்பட்ட இடைவெளியில் உள்ள மடங்குகளின் கூட்டுத் தொடர் கூடுதல்",
+      "required_mathematical_method": "300-க்கும் 600-க்கும் இடையே 7-ஆல் வகுபடும் முதல் எண் a = 301, கடைசி எண் l = 595 எனக் கண்டு, உறுப்புகளின் எண்ணிக்கை n = 43 மற்றும் கூடுதல் S_n = (n/2)(a + l) கணக்கிடுக.",
+      "quick_solution": "300-க்கும் 600-க்கும் இடையே 7-ஆல் வகுபடும் எண்கள்: 301, 308, ..., 595 (a = 301, d = 7, l = 595). n = (595 - 301)/7 + 1 = 43. S_43 = (43/2)(301 + 595) = 43 * 448 = 19264.",
+      "understand_deeply": "எல்லை எண்களை வகுத்தல் மூலம் உறுதிப்படுத்தலாம்: 300 = 7(42) + 6 => முதல் எண் 301 = 7*43; 600 = 7(85) + 5 => கடைசி எண் 595 = 7*85. எண்ணிக்கை: 85 - 43 + 1 = 43.",
+      "required_formulas": [
+        {
+          "label": "கூட்டுத் தொடரில் உறுப்புகளின் எண்ணிக்கை",
+          "eq": "n = (l - a)/d + 1",
+          "math": "n = \\dfrac{l - a}{d} + 1"
+        },
+        {
+          "label": "கூட்டுத் தொடரின் கூடுதல்",
+          "eq": "S_n = (n/2)(a + l)",
+          "math": "S_n = \\dfrac{n}{2}(a + l)"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "300-க்கும் 600-க்கும் இடையே 7-ஆல் வகுபடும் முதல் மற்றும் கடைசி இயல் எண்களைக் காண்க.",
+          "eq": "AP: 301, 308, ..., 595; a = 301, d = 7, l = 595",
+          "math": "a = 301, \\quad d = 7, \\quad l = 595"
+        },
+        {
+          "explanation": "உறுப்புகளின் எண்ணிக்கை n காண்க.",
+          "eq": "n = (595 - 301)/7 + 1 = 294/7 + 1 = 42 + 1 = 43",
+          "math": "n = \\dfrac{595 - 301}{7} + 1 = \\dfrac{294}{7} + 1 = 43"
+        },
+        {
+          "explanation": "கூடுதல் S_43 = (n/2)(a + l) கணக்கிடுக.",
+          "eq": "S_43 = (43/2)(301 + 595) = (43/2)(896) = 43 * 448 = 19264",
+          "math": "S_{43} = \\dfrac{43}{2}(301 + 595) = \\dfrac{43}{2}(896) = 43 \\times 448 = 19264"
+        }
+      ],
+      "final_answer": "19264",
+      "final_answer_math": "19264"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q35",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "35",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 5,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "coordinate_quadrilateral_plot",
+        "elements": [
+          "Coordinate axes",
+          "Vertices A(8,6), B(5,11), C(-5,12), D(-4,3) plotted in counter-clockwise order"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 85,
+        "pdf_page_local": 9,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 5.6"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_shoelace_area",
+        "verified_result": "79 sq. units",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "ஆயத்தொலை வடிவியல்",
+      "concept": "நாற்கரத்தின் பரப்பளவு (ஆயத்தொலைவு சூத்திரம்)",
+      "required_mathematical_method": "(8, 6), (5, 11), (-5, 12), (-4, 3) என்ற முனைகள் கடிகார எதிர்த்திசையில் உள்ளதை உறுதிசெய்து நாற்கரப் பரப்பளவு சூத்திரத்தைப் பயன்படுத்தவும்.",
+      "quick_solution": "A(8,6), B(5,11), C(-5,12), D(-4,3) முனைகள் கடிகார எதிர்த்திசையில் அமைந்துள்ளன. முன்னோக்குப் பெருக்கல் கூடுதல் = 88 + 60 - 15 - 24 = 109; பின்னோக்குப் பெருக்கல் கூடுதல் = 30 - 55 - 48 + 24 = -49. பரப்பளவு = (1/2)[109 - (-49)] = 158/2 = 79 சதுர அலகுகள்.",
+      "understand_deeply": "தனித்த V0.3 தணிக்கை: இந்த வினாவின் முனைகள் (8,6), (5,11), (-5,12), (-4,3) பாடநூல் எடுத்துக்காட்டு 5.6-இலிருந்து வந்தவை. முனைகளை எப்போதும் கடிகார எதிர்த்திசையில் வரிசைப்படுத்தி சூத்திரத்தில் பிரதியிட்டால் நேர்மறைப் பரப்பளவு 79 ச.அலகுகள் கிடைக்கும்.",
+      "required_formulas": [
+        {
+          "label": "நாற்கரத்தின் பரப்பளவு",
+          "eq": "Area = (1/2)[(x1 y2 + x2 y3 + x3 y4 + x4 y1) - (y1 x2 + y2 x3 + y3 x4 + y4 x1)]",
+          "math": "\\text{Area} = \\dfrac{1}{2}\\Big[(x_1 y_2 + x_2 y_3 + x_3 y_4 + x_4 y_1) - (y_1 x_2 + y_2 x_3 + y_3 x_4 + y_4 x_1)\\Big]"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "A(8, 6), B(5, 11), C(-5, 12), D(-4, 3) முனைகள் கடிகார எதிர்த்திசையில் உள்ளதைக் குறிக்கவும்.",
+          "eq": "(x1,y1)=(8,6), (x2,y2)=(5,11), (x3,y3)=(-5,12), (x4,y4)=(-4,3)",
+          "math": "(x_1,y_1)=(8,6),\\; (x_2,y_2)=(5,11),\\; (x_3,y_3)=(-5,12),\\; (x_4,y_4)=(-4,3)"
+        },
+        {
+          "explanation": "முன்னோக்குக் குறுக்குப் பெருக்கல் கூடுதலைக் கணக்கிடுக.",
+          "eq": "8(11) + 5(12) + (-5)(3) + (-4)(6) = 88 + 60 - 15 - 24 = 109",
+          "math": "8(11) + 5(12) + (-5)(3) + (-4)(6) = 88 + 60 - 15 - 24 = 109"
+        },
+        {
+          "explanation": "பின்னோக்குக் குறுக்குப் பெருக்கல் கூடுதலைக் கணக்கிடுக.",
+          "eq": "6(5) + 11(-5) + 12(-4) + 3(8) = 30 - 55 - 48 + 24 = -49",
+          "math": "6(5) + 11(-5) + 12(-4) + 3(8) = 30 - 55 - 48 + 24 = -49"
+        },
+        {
+          "explanation": "இரு கூடுதல்களையும் பரப்பளவு சூத்திரத்தில் பிரதியிடவும்.",
+          "eq": "Area = (1/2)[109 - (-49)] = (1/2)(158) = 79 sq. units",
+          "math": "\\text{Area} = \\dfrac{1}{2}\\left[109 - (-49)\\right] = \\dfrac{158}{2} = 79\\text{ sq. units}"
+        }
+      ],
+      "final_answer": "79 சதுர அலகுகள்",
+      "final_answer_math": "79\\text{ sq. units}"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q37",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "37",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 6,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "heights_and_distances_triangle",
+        "elements": [
+          "Vertical lighthouse AB = 200 m",
+          "Ships C (30 deg) and D (45 deg) on opposite sides"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 85,
+        "pdf_page_local": 9,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 6.20"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_trig_and_exact_decimal",
+        "verified_result": "546.4 m",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "முக்கோணவியல்",
+      "concept": "உயரங்களும் தொலைவுகளும் (2024 Q37 மறுவருகை)",
+      "required_mathematical_method": "200 மீ கலங்கரை விளக்கத்தின் இருபுறமும் உள்ள செங்கோண முக்கோணங்களில் tan 30°, tan 45° பயன்படுத்தி இரு தொலைவுகளையும் கூட்டவும்.",
+      "quick_solution": "AC = 200/tan 30° = 200*sqrt(3) = 346.4 மீ; AD = 200/tan 45° = 200 மீ. இரு கப்பல்களுக்கு இடையேயான தொலைவு = 346.4 + 200 = 546.4 மீ.",
+      "understand_deeply": "2024 Q37 (எடுத்துக்காட்டு 6.20) போலவே, இரு கப்பல்களும் எதிரெதிர் பக்கங்களில் உள்ளதால் தொலைவுகளைக் கூட்ட வேண்டும்: 200(1.732 + 1) = 546.4 மீ.",
+      "required_formulas": [
+        {
+          "label": "டான் விகிதம்",
+          "eq": "tan(theta) = opposite / adjacent",
+          "math": "\\tan\\theta = \\dfrac{\\text{Opposite}}{\\text{Adjacent}}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "கலங்கரை விளக்கம் AB = 200 மீ; கப்பல்கள் C, D-இன் ஏற்றக்கோணங்கள் 30°, 45° என்க.",
+          "eq": "AB = 200 m, angle ACB = 30 deg, angle ADB = 45 deg",
+          "math": "AB = 200\\text{ m}, \\quad \\angle ACB = 30^\\circ, \\quad \\angle ADB = 45^\\circ"
+        },
+        {
+          "explanation": "tan 30° = 1/sqrt(3) மற்றும் tan 45° = 1 பயன்படுத்தி AC = 200*sqrt(3) மீ, AD = 200 மீ காண்க.",
+          "eq": "AC = 200*sqrt(3), AD = 200",
+          "math": "AC = 200\\sqrt{3}\\text{ m}, \\quad AD = 200\\text{ m}"
+        },
+        {
+          "explanation": "sqrt(3) = 1.732 எனப் பிரதியிட்டுக் கூட்டுக.",
+          "eq": "CD = 200*(1.732 + 1) = 546.4 m",
+          "math": "CD = 200(1.732 + 1) = 546.4\\text{ m}"
+        }
+      ],
+      "final_answer": "546.4 மீ",
+      "final_answer_math": "546.4\\text{ m}"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q38",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "38",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 7,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 85,
+        "pdf_page_local": 9,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 7.2"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_rational_mensuration",
+        "verified_result": "211.2 sq. m",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "அளவியல்",
+      "concept": "உருளும் சமன்படுத்தும் உருளை கடக்கும் பரப்பு (வளைபரப்பு * சுற்றுகள்)",
+      "required_mathematical_method": "விட்டம் 2.8 மீ-ஐ ஆரம் r = 1.4 மீ என மாற்றி, 1 சுற்றில் சமன் செய்யும் பரப்பு = வளைபரப்பு 2*pi*r*h கண்டு 8-ஆல் பெருக்கவும்.",
+      "quick_solution": "r = 2.8/2 = 1.4 மீ, h = 3 மீ. 1 சுற்றின் பரப்பு = 2*(22/7)*1.4*3 = 26.4 ச.மீ. 8 சுற்றுகளின் பரப்பு = 8 * 26.4 = 211.2 ச.மீ.",
+      "understand_deeply": "உருளை ஒரு முழுச் சுற்று உருளும்போது அதன் வளைபரப்புக்குச் (2*pi*r*h) சமமான பரப்பைச் சமன் செய்யும். r = 1.4 என்பது 7-ஆல் எளிதாக வகுபடுவதால் (0.2) துல்லியமாக 211.2 ச.மீ கிடைக்கும்.",
+      "required_formulas": [
+        {
+          "label": "1 சுற்றில் சமன் செய்யும் பரப்பு",
+          "eq": "CSA = 2*pi*r*h",
+          "math": "\\text{Area in 1 revolution} = 2\\pi r h"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "விட்டம் 2.8 மீ-இலிருந்து ஆரம் r = 1.4 மீ மற்றும் நீளம் h = 3 மீ என எழுதுக.",
+          "eq": "r = 2.8 / 2 = 1.4 m, h = 3 m",
+          "math": "r = \\dfrac{2.8}{2} = 1.4\\text{ m}, \\quad h = 3\\text{ m}"
+        },
+        {
+          "explanation": "1 சுற்றில் உருளை சமன் செய்யும் பரப்பைக் (வளைபரப்பு) கணக்கிடுக.",
+          "eq": "CSA = 2 * (22/7) * 1.4 * 3 = 2 * 22 * 0.2 * 3 = 26.4 m^2",
+          "math": "\\text{Area in 1 revolution} = 2 \\times \\dfrac{22}{7} \\times 1.4 \\times 3 = 26.4\\text{ m}^2"
+        },
+        {
+          "explanation": "8 சுற்றுகளில் சமன் செய்யும் மொத்தப் பரப்பைக் காண்க.",
+          "eq": "Total area = 8 * 26.4 = 211.2 m^2",
+          "math": "\\text{Area in 8 revolutions} = 8 \\times 26.4 = 211.2\\text{ m}^2"
+        }
+      ],
+      "final_answer": "211.2 ச.மீ",
+      "final_answer_math": "211.2\\text{ m}^2"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q41",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "41",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 8,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 86,
+        "pdf_page_local": 10,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 8.27"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_addition_theorem_enumeration",
+        "verified_result": "2/9",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "புள்ளியியலும் நிகழ்தகவும்",
+      "concept": "நிகழ்தகவின் கூட்டல் தேற்றம் (இரண்டு பகடைகள்)",
+      "required_mathematical_method": "A (இரு முகமதிப்புகளும் சமம்), B (கூடுதல் 4) மற்றும் A n B = {(2,2)} கண்டு, P(A u B) = P(A) + P(B) - P(A n B) சூத்திரத்தைப் பயன்படுத்தவும்.",
+      "quick_solution": "n(S) = 36. A (சம முகமதிப்புகள்) = {(1,1)..(6,6)}, n(A) = 6. B (கூடுதல் 4) = {(1,3),(2,2),(3,1)}, n(B) = 3. A n B = {(2,2)}, n(A n B) = 1. P(A u B) = 6/36 + 3/36 - 1/36 = 8/36 = 2/9.",
+      "understand_deeply": "(2, 2) என்ற விளைவு சம முகமதிப்பாகவும் உள்ளது, கூடுதல் 4 ஆகவும் உள்ளது; எனவே இதனை இருமுறை எண்ணுவதைத் தவிர்க்க P(A n B) = 1/36-ஐக் கழிக்க வேண்டும்.",
+      "required_formulas": [
+        {
+          "label": "நிகழ்தகவின் கூட்டல் தேற்றம்",
+          "eq": "P(A u B) = P(A) + P(B) - P(A n B)",
+          "math": "P(A \\cup B) = P(A) + P(B) - P(A \\cap B)"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "இரண்டு பகடைகள் உருட்டப்படும்போது கூறுவெளி n(S) = 36.",
+          "eq": "n(S) = 36",
+          "math": "n(S) = 6 \\times 6 = 36"
+        },
+        {
+          "explanation": "A (இரு முகமதிப்புகளும் சமம்), B (முகமதிப்புகளின் கூடுதல் 4) மற்றும் A n B ஆகியவற்றை எழுதுக.",
+          "eq": "A={(1,1),(2,2),(3,3),(4,4),(5,5),(6,6)}, n(A)=6; B={(1,3),(2,2),(3,1)}, n(B)=3; A n B={(2,2)}, n(A n B)=1",
+          "math": "\\begin{aligned} A &= \\{(1,1),(2,2),(3,3),(4,4),(5,5),(6,6)\\},\\; P(A) = \\dfrac{6}{36} \\\\ B &= \\{(1,3),(2,2),(3,1)\\},\\; P(B) = \\dfrac{3}{36} \\\\ A \\cap B &= \\{(2,2)\\},\\; P(A \\cap B) = \\dfrac{1}{36} \\end{aligned}"
+        },
+        {
+          "explanation": "நிகழ்தகவின் கூட்டல் தேற்றத்தைப் பயன்படுத்தவும்.",
+          "eq": "P(A u B) = 6/36 + 3/36 - 1/36 = 8/36 = 2/9",
+          "math": "P(A \\cup B) = \\dfrac{6}{36} + \\dfrac{3}{36} - \\dfrac{1}{36} = \\dfrac{8}{36} = \\dfrac{2}{9}"
+        }
+      ],
+      "final_answer": "2/9",
+      "final_answer_math": "\\dfrac{2}{9}"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q42",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "42",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": true,
+      "chapter": 3,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 86,
+        "pdf_page_local": 10,
+        "classification": "Similar question pattern",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_vieta_and_explicit_roots",
+        "verified_result": "x^2 - 5x + 4 = 0",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "இயற்கணிதம்",
+      "concept": "கொடுக்கப்பட்ட மூலங்களின் தலைகீழ் வர்க்கங்களை மூலங்களாகக் கொண்ட இருபடிச் சமன்பாடு அமைத்தல்",
+      "required_mathematical_method": "2x^2 - 3x + 1 = 0-இலிருந்து alpha + beta = 3/2, alpha*beta = 1/2 எனக் கண்டு, புதிய மூலங்களின் கூடுதல் S = 1/alpha^2 + 1/beta^2 மற்றும் பெருக்கற்பலன் P = 1/(alpha*beta)^2 கணக்கிட்டு x^2 - Sx + P = 0 அமைக்கவும்.",
+      "quick_solution": "2x^2 - 3x + 1 = 0-இல் alpha + beta = 3/2, alpha*beta = 1/2. புதிய மூலங்களின் கூடுதல் S = [(3/2)^2 - 2(1/2)]/(1/2)^2 = (5/4)/(1/4) = 5. புதிய பெருக்கற்பலன் P = 1/(1/4) = 4. தேவையான சமன்பாடு: x^2 - 5x + 4 = 0.",
+      "understand_deeply": "காரணிப்படுத்தல் மூலம் சரிபார்ப்பு: 2x^2 - 3x + 1 = (2x - 1)(x - 1) = 0 => மூலங்கள் 1/2, 1. எனவே 1/alpha^2 = 4 மற்றும் 1/beta^2 = 1; சமன்பாடு (x - 4)(x - 1) = x^2 - 5x + 4 = 0!",
+      "required_formulas": [
+        {
+          "label": "மூலங்கள்–கெழுக்கள் தொடர்பு",
+          "eq": "alpha^2 + beta^2 = (alpha + beta)^2 - 2*alpha*beta",
+          "math": "\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta"
+        },
+        {
+          "label": "இருபடிச் சமன்பாடு அமைத்தல்",
+          "eq": "x^2 - (Sum of roots)x + (Product of roots) = 0",
+          "math": "x^2 - Sx + P = 0"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "2x^2 - 3x + 1 = 0 (a = 2, b = -3, c = 1) என்பதிலிருந்து alpha + beta மற்றும் alpha*beta காண்க.",
+          "eq": "alpha + beta = 3/2, alpha*beta = 1/2",
+          "math": "\\alpha + \\beta = -\\dfrac{-3}{2} = \\dfrac{3}{2}, \\qquad \\alpha\\beta = \\dfrac{1}{2}"
+        },
+        {
+          "explanation": "புதிய மூலங்களின் கூடுதல் S = 1/alpha^2 + 1/beta^2 கணக்கிடுக.",
+          "eq": "S = (alpha^2 + beta^2)/(alpha*beta)^2 = [(3/2)^2 - 2(1/2)] / (1/2)^2 = (9/4 - 1)/(1/4) = (5/4)/(1/4) = 5",
+          "math": "S = \\dfrac{1}{\\alpha^2} + \\dfrac{1}{\\beta^2} = \\dfrac{(\\alpha + \\beta)^2 - 2\\alpha\\beta}{(\\alpha\\beta)^2} = \\dfrac{\\frac{9}{4} - 1}{\\frac{1}{4}} = \\dfrac{\\frac{5}{4}}{\\frac{1}{4}} = 5"
+        },
+        {
+          "explanation": "புதிய மூலங்களின் பெருக்கற்பலன் P = (1/alpha^2)(1/beta^2) கணக்கிடுக.",
+          "eq": "P = 1/(alpha*beta)^2 = 1/(1/2)^2 = 1/(1/4) = 4",
+          "math": "P = \\dfrac{1}{\\alpha^2} \\cdot \\dfrac{1}{\\beta^2} = \\dfrac{1}{(\\alpha\\beta)^2} = \\dfrac{1}{\\frac{1}{4}} = 4"
+        },
+        {
+          "explanation": "தேவையான இருபடிச் சமன்பாடு x^2 - Sx + P = 0 எழுதுக.",
+          "eq": "x^2 - 5x + 4 = 0",
+          "math": "x^2 - 5x + 4 = 0"
+        }
+      ],
+      "final_answer": "x^2 - 5x + 4 = 0",
+      "final_answer_math": "x^2 - 5x + 4 = 0"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q43a",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "43(a)",
+      "part": "Part IV",
+      "marks": 8,
+      "compulsory": false,
+      "chapter": 4,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "geometric_construction_similar_triangle",
+        "elements": [
+          "Rough diagram",
+          "Triangle PQR",
+          "Acute ray QX with 5 equal divisions Q1..Q5",
+          "Segment Q5R and parallel Q3R'",
+          "Parallel R'P' to RP",
+          "Inner similar triangle P'QR'"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 86,
+        "pdf_page_local": 10,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 4.10"
+      },
+      "mathematical_verification_evidence": {
+        "method": "structured_formal_proof_check",
+        "verified_result": "Similar Triangle Construction (scale 3/5) formal proof components verified (Statement, Given, To Prove, Construction/Similarity, QED)",
+        "proof_type": "reasoning_evidence_requires_human_review",
+        "note": "Compass-and-straightedge construction; requires human diagram review."
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "வடிவியல்",
+      "concept": "3/5 < 1 அளவு காரணியுடன் வடிவொத்த முக்கோணம் வரைதல்",
+      "required_mathematical_method": "முக்கோணம் PQR வரைந்து, QR-க்குக் கீழே குறுங்கோணக் கதிர் QX வரைந்து 5 சம பாகங்கள் Q1..Q5 குறித்து, Q5R இணைத்து Q3R' || Q5R மற்றும் R'P' || RP வரைந்தால் தேவையான வடிவொத்த முக்கோணம் P'QR' கிடைக்கும்.",
+      "quick_solution": "அளவு காரணி 3/5 < 1 என்பதால் புதிய முக்கோணம் P'QR' ஆனது முக்கோணம் PQR-இன் உள்ளே அமையும். QR-க்குக் கீழே QX கதிரில் 5 சம பாகங்கள் குறித்து, Q5R-க்கு இணையாக Q3R' மற்றும் RP-க்கு இணையாக R'P' வரைந்தால் முக்கோணம் P'QR' ~ முக்கோணம் PQR (விகிதம் 3/5) கிடைக்கும்.",
+      "understand_deeply": "எப்போதும் பகுதி-தொகுதியில் பெரிய எண்ணான 5 சம பாகங்களைக் குறிக்க வேண்டும்; பகுதி புள்ளி Q5-ஐ R-உடன் இணைத்து, தொகுதி புள்ளி Q3-இலிருந்து இணைக்கோடு வரைய வேண்டும். தேல்ஸ் தேற்றப்படி QR'/QR = 3/5 என உறுதியாகும்.",
+      "required_formulas": [
+        {
+          "label": "வடிவொத்த விகிதம்",
+          "eq": "QP'/QP = QR'/QR = P'R'/PR = 3/5",
+          "math": "\\dfrac{QP'}{QP} = \\dfrac{QR'}{QR} = \\dfrac{P'R'}{PR} = \\dfrac{3}{5}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "அளவு காரணி 3/5 < 1 என்பதால் முக்கோணம் PQR-க்குள் P'QR' அமையும் உதவிப் படம் வரைக.",
+          "eq": "Rough diagram: P'QR' inside PQR, ratio 3:5",
+          "math": "\\dfrac{3}{5} < 1 \\implies \\triangle P'QR' \\text{ lies inside } \\triangle PQR"
+        },
+        {
+          "explanation": "படி 1–3: ஏதேனும் ஒரு முக்கோணம் PQR வரைக. P-க்கு எதிர்ப்புறத்தில் QR-உடன் குறுங்கோணம் அமைய QX கதிர் வரைந்து, Q1..Q5 என்ற 5 சம தொலைவுப் புள்ளிகளைக் குறிக்கவும்.",
+          "eq": "QQ1 = Q1Q2 = Q2Q3 = Q3Q4 = Q4Q5",
+          "math": "QQ_1 = Q_1 Q_2 = Q_2 Q_3 = Q_3 Q_4 = Q_4 Q_5"
+        },
+        {
+          "explanation": "படி 4–5: Q5R-ஐ இணைக்கவும். Q3 வழியாக Q5R-க்கு இணையாகக் கோடு வரைந்து QR-ஐ R'-இல் வெட்டச் செய்க.",
+          "eq": "Q3R' || Q5R => QR'/QR = 3/5",
+          "math": "Q_3 R' \\parallel Q_5 R \\implies \\dfrac{QR'}{QR} = \\dfrac{3}{5}"
+        },
+        {
+          "explanation": "படி 6: R' வழியாக RP-க்கு இணையாகக் கோடு வரைந்து QP-ஐ P'-இல் வெட்டச் செய்க. முக்கோணம் P'QR' தேவையான வடிவொத்த முக்கோணமாகும்.",
+          "eq": "R'P' || RP => triangle P'QR' ~ triangle PQR with scale factor 3/5",
+          "math": "R'P' \\parallel RP \\implies \\triangle P'QR' \\sim \\triangle PQR \\text{ (scale factor } \\dfrac{3}{5}\\text{)}"
+        }
+      ],
+      "final_answer": "முக்கோணம் PQR-க்கு ஒத்த பக்கங்களின் விகிதம் 3/5 என அமையுமாறு வடிவொத்த முக்கோணம் P'QR' வரையப்பட்டது.",
+      "final_answer_math": "\\triangle P'QR' \\sim \\triangle PQR,\\quad \\text{scale factor } \\dfrac{3}{5}"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q43b",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "43(b)",
+      "part": "Part IV",
+      "marks": 8,
+      "compulsory": false,
+      "chapter": 4,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "geometric_construction_tangents",
+        "elements": [
+          "Rough diagram",
+          "Circle(O, r=3 cm)",
+          "Segment OP = 8 cm",
+          "Perpendicular bisector at M",
+          "Auxiliary circle(M, 4 cm)",
+          "Tangents PA and PB"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 86,
+        "pdf_page_local": 10,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 4.31"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_pythagoras_and_construction_check",
+        "verified_result": "PA = PB = sqrt(55) ≈ 7.4 cm",
+        "proof_type": "computational_plus_construction_review"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "ta",
+      "chapter_name": "வடிவியல்",
+      "concept": "வெளிப்புறப் புள்ளியிலிருந்து இரு தொடுகோடுகள் வரைதல் (2024 Q43(b) மறுவருகை)",
+      "required_mathematical_method": "ஆரம் r = 6/2 = 3 செ.மீ, OP = 8 செ.மீ; OP-இன் நடுப்புள்ளி M வழியாக துணை வட்டம் வரைந்து A, B வெட்டுப்புள்ளிகளில் PA, PB தொடுகோடுகள் வரைந்து sqrt(55) ≈ 7.4 செ.மீ எனச் சரிபார்க்கவும்.",
+      "quick_solution": "2024 Q43(b) (எடுத்துக்காட்டு 4.31) போலவே: ஆரம் r = 3 செ.மீ, OP = 8 செ.மீ. OP விட்டமாகக் கொண்ட துணை வட்டம் முதல் வட்டத்தை A, B-இல் வெட்டும்; PA, PB இணைக்கத் தொடுகோடுகள் கிடைக்கும். நீளம் PA = PB ≈ 7.4 செ.மீ.",
+      "understand_deeply": "விட்டம் 6 செ.மீ, OP = 8 செ.மீ கொண்ட இந்த அமைப்பு 2024 மற்றும் 2026 ஆகிய இரு ஆண்டுகளிலும் கேட்கப்பட்டுள்ளது. விட்டம் 6 செ.மீ-ஐ ஆரம் 3 செ.மீ என மாற்ற மறக்கக் கூடாது.",
+      "required_formulas": [
+        {
+          "label": "தொடுகோட்டின் நீளச் சரிபார்ப்பு",
+          "eq": "PA = PB = sqrt(OP^2 - OA^2) = sqrt(8^2 - 3^2) = sqrt(55) ≈ 7.4 cm",
+          "math": "PA = PB = \\sqrt{8^2 - 3^2} = \\sqrt{55} \\approx 7.4\\text{ cm}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "ஆரம் r = 6/2 = 3 செ.மீ எனக் கண்டு உதவிப் படம் வரைக.",
+          "eq": "r = 3 cm, OP = 8 cm",
+          "math": "r = 3\\text{ cm}, \\quad OP = 8\\text{ cm}"
+        },
+        {
+          "explanation": "O மையமாக 3 செ.மீ வட்டம், OP = 8 செ.மீ, அதன் நடுப்புள்ளி M மையமாக 4 செ.மீ துணை வட்டம் வரைந்து வெட்டுப்புள்ளிகள் A, B-ஐக் குறிக்கவும்.",
+          "eq": "Circle(M, 4 cm) intersects Circle(O, 3 cm) at A, B",
+          "math": "OM = MP = 4\\text{ cm}"
+        },
+        {
+          "explanation": "PA, PB-ஐ இணைத்து அளந்து பிதாகரஸ் தேற்றத்தால் சரிபார்க்கவும்.",
+          "eq": "PA = PB = sqrt(8^2 - 3^2) = sqrt(55) ≈ 7.4 cm",
+          "math": "PA = PB = \\sqrt{8^2 - 3^2} = \\sqrt{55} \\approx 7.4\\text{ cm}"
+        }
+      ],
+      "final_answer": "PA மற்றும் PB தொடுகோடுகள் வரையப்பட்டன; நீளம் PA = PB = sqrt(55) ≈ 7.4 செ.மீ",
+      "final_answer_math": "PA = PB = \\sqrt{55} \\approx 7.4\\text{ cm}"
+    }
+  ]
+}

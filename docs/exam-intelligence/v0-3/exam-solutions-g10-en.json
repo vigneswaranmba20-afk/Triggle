@@ -1,0 +1,4048 @@
+{
+  "schema_version": "0.3.0",
+  "project": "Exam Intelligence V0.3",
+  "organization": "VER labs",
+  "product": "Samacheer Maths",
+  "language": "en",
+  "generated_at": "2026-12-01T03:30:00Z",
+  "marking_guidance_disclaimer": "Presentation structure is tailored to marks allocated as independently authored educational guidance, NOT an official DGE marking scheme.",
+  "total_solutions": 57,
+  "solutions": [
+    {
+      "exam_question_id": "tn-g10-2024-q11",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "11",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter": 7,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 20,
+        "pdf_page_local": 4,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_arithmetic",
+        "verified_result": "40*pi sq. units",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Mensuration",
+      "concept": "Curved surface area of a right circular cylinder",
+      "required_mathematical_method": "Convert base diameter to radius (r = d/2) and apply CSA = 2*pi*r*h.",
+      "quick_solution": "Option (a) 40*pi sq. units. Since d = 10 cm, r = 5 cm and h = 4 cm; CSA = 2*pi*(5)*(4) = 40*pi sq. units.",
+      "understand_deeply": "Unrolling the curved surface of a cylinder produces a rectangle whose width is the base circumference (2*pi*r) and height is h. A common mistake is substituting the diameter d = 10 directly as r, which doubles the answer to 80*pi.",
+      "required_formulas": [
+        {
+          "label": "Radius from diameter",
+          "eq": "r = d / 2",
+          "math": "r = \\dfrac{d}{2}"
+        },
+        {
+          "label": "CSA of a right circular cylinder",
+          "eq": "CSA = 2*pi*r*h",
+          "math": "\\text{CSA} = 2\\pi r h"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Find the radius from the given base diameter d = 10 cm.",
+          "eq": "r = 10 / 2 = 5 cm, h = 4 cm",
+          "math": "r = \\dfrac{10}{2} = 5\\text{ cm}, \\quad h = 4\\text{ cm}"
+        },
+        {
+          "explanation": "Substitute r and h into the curved surface area formula.",
+          "eq": "CSA = 2*pi*r*h = 2*pi*(5)*(4) = 40*pi sq. units",
+          "math": "\\text{CSA} = 2\\pi r h = 2\\pi(5)(4) = 40\\pi\\text{ sq. units}"
+        }
+      ],
+      "final_answer": "(a) 40*pi sq. units",
+      "final_answer_math": "\\text{(a) } 40\\pi\\text{ sq. units}"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q13",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "13",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter": 8,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 20,
+        "pdf_page_local": 4,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_bound_check",
+        "verified_result": "(c) 1.05",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Statistics and Probability",
+      "concept": "Bounds of probability of an event",
+      "required_mathematical_method": "Check each option against the fundamental probability bound 0 <= P(E) <= 1.",
+      "quick_solution": "Option (c) 1.05. Since the probability of any event satisfies 0 <= P(E) <= 1, 1.05 > 1 cannot be a probability.",
+      "understand_deeply": "Probability measures the ratio of favourable outcomes to total outcomes, so it can never be negative or exceed 1. Both 0 (impossible event) and 1 (certain event) are valid probabilities.",
+      "required_formulas": [
+        {
+          "label": "Probability range",
+          "eq": "0 <= P(E) <= 1",
+          "math": "0 \\le P(E) \\le 1"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Apply the probability bound 0 <= P(E) <= 1 to the options 0, 0.5, 1.05, and 1.",
+          "eq": "0 <= 0, 0.5, 1 <= 1 (valid), whereas 1.05 > 1 (invalid)",
+          "math": "0 \\le 0,\\, 0.5,\\, 1 \\le 1 \\quad \\text{but} \\quad 1.05 > 1"
+        }
+      ],
+      "final_answer": "(c) 1.05",
+      "final_answer_math": "\\text{(c) } 1.05"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q15",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "15",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 1,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 21,
+        "pdf_page_local": 5,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 1.2"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_set_algebra",
+        "verified_result": "A={3,5}, B={2,4}",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Relations and Functions",
+      "concept": "Recovering sets from a Cartesian product",
+      "required_mathematical_method": "Collect the distinct first coordinates for A and distinct second coordinates for B.",
+      "quick_solution": "A = {3, 5} (set of first coordinates) and B = {2, 4} (set of second coordinates).",
+      "understand_deeply": "In A x B, every ordered pair (a, b) has its first entry from A and second entry from B. Because sets do not repeat elements, listing unique first entries gives A and unique second entries gives B; check n(A)*n(B) = 2*2 = 4 matches the 4 given pairs.",
+      "required_formulas": [
+        {
+          "label": "Cartesian product definition",
+          "eq": "A x B = {(a, b) | a in A, b in B}",
+          "math": "A \\times B = \\{(a, b) \\mid a \\in A,\\; b \\in B\\}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Identify A as the set of all first coordinates of elements in A x B.",
+          "eq": "A = {3, 5}",
+          "math": "A = \\{3, 5\\}"
+        },
+        {
+          "explanation": "Identify B as the set of all second coordinates of elements in A x B.",
+          "eq": "B = {2, 4}",
+          "math": "B = \\{2, 4\\}"
+        }
+      ],
+      "final_answer": "A = {3, 5} and B = {2, 4}",
+      "final_answer_math": "A = \\{3, 5\\}, \\quad B = \\{2, 4\\}"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q16",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "16",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 1,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 21,
+        "pdf_page_local": 5,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 1.21"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_symbolic_composition",
+        "verified_result": "k = -1",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Relations and Functions",
+      "concept": "Composition of functions",
+      "required_mathematical_method": "Compute (f o g)(x) and (g o f)(x), equate them, and solve for k.",
+      "quick_solution": "(f o g)(x) = 6x + 3k - 2 and (g o f)(x) = 6x - 4 + k. Equating gives 3k - 2 = k - 4, so 2k = -2 and k = -1.",
+      "understand_deeply": "Function composition is generally not commutative (f o g != g o f). Here, forcing f o g = g o f for all x causes the 6x terms to cancel, leaving a linear equation solely in the constant k.",
+      "required_formulas": [
+        {
+          "label": "Function composition",
+          "eq": "(f o g)(x) = f(g(x))",
+          "math": "(f \\circ g)(x) = f(g(x))"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Compute (f o g)(x) = f(g(x)) by substituting g(x) = 2x + k into f(x) = 3x - 2.",
+          "eq": "(f o g)(x) = 3(2x + k) - 2 = 6x + 3k - 2",
+          "math": "(f \\circ g)(x) = f(2x + k) = 3(2x + k) - 2 = 6x + 3k - 2"
+        },
+        {
+          "explanation": "Compute (g o f)(x) = g(f(x)) by substituting f(x) = 3x - 2 into g(x) = 2x + k.",
+          "eq": "(g o f)(x) = 2(3x - 2) + k = 6x - 4 + k",
+          "math": "(g \\circ f)(x) = g(3x - 2) = 2(3x - 2) + k = 6x - 4 + k"
+        },
+        {
+          "explanation": "Equate (f o g)(x) = (g o f)(x) and solve for k.",
+          "eq": "6x + 3k - 2 = 6x - 4 + k => 2k = -2 => k = -1",
+          "math": "\\begin{aligned} 6x + 3k - 2 &= 6x - 4 + k \\\\ 3k - k &= -4 + 2 \\\\ 2k &= -2 \\implies k = -1 \\end{aligned}"
+        }
+      ],
+      "final_answer": "k = -1",
+      "final_answer_math": "k = -1"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q17",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "17",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 2,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 21,
+        "pdf_page_local": 5,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 2.10"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_prime_factorization",
+        "verified_result": "(2,5) or (5,2)",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Numbers and Sequences",
+      "concept": "Fundamental Theorem of Arithmetic (prime factorization)",
+      "required_mathematical_method": "Prime factorize 800 and match the bases and exponents with a^b * b^a.",
+      "quick_solution": "800 = 2^5 * 5^2. Comparing with a^b * b^a = 800 gives a = 2, b = 5 (or a = 5, b = 2).",
+      "understand_deeply": "By the Fundamental Theorem of Arithmetic, 800 has a unique prime factorization 2^5 * 5^2. Since multiplication is commutative, a^b * b^a is symmetric in a and b, so both (2, 5) and (5, 2) are valid positive integer solutions.",
+      "required_formulas": [
+        {
+          "label": "Unique prime factorization",
+          "eq": "800 = 2^5 * 5^2",
+          "math": "800 = 2^5 \\times 5^2"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Express 800 as a product of prime powers.",
+          "eq": "800 = 8 * 100 = 2^3 * 2^2 * 5^2 = 2^5 * 5^2",
+          "math": "800 = 8 \\times 100 = 2^3 \\times 2^2 \\times 5^2 = 2^5 \\times 5^2"
+        },
+        {
+          "explanation": "Match with a^b * b^a = 800 to read off a and b.",
+          "eq": "a = 2, b = 5 (or a = 5, b = 2)",
+          "math": "a^b \\times b^a = 2^5 \\times 5^2 \\implies (a, b) = (2, 5) \\text{ or } (5, 2)"
+        }
+      ],
+      "final_answer": "a = 2, b = 5 (or a = 5, b = 2)",
+      "final_answer_math": "a = 2,\\, b = 5 \\quad (\\text{or } a = 5,\\, b = 2)"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q19",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "19",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 3,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 22,
+        "pdf_page_local": 6,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 3.24"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_vieta_and_roots",
+        "verified_result": "sum=-8, product=-65",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Algebra",
+      "concept": "Sum and product of roots of a quadratic equation",
+      "required_mathematical_method": "Compare with ax^2 + bx + c = 0 and apply alpha + beta = -b/a and alpha*beta = c/a.",
+      "quick_solution": "Here a = 1, b = 8, c = -65. Sum of roots = -b/a = -8; Product of roots = c/a = -65.",
+      "understand_deeply": "You do not need to solve for the individual roots to find their sum and product (though here x^2 + 8x - 65 = (x + 13)(x - 5) = 0 gives roots -13 and 5, whose sum is -8 and product is -65, confirming the Vieta result).",
+      "required_formulas": [
+        {
+          "label": "Vieta's relations",
+          "eq": "alpha + beta = -b/a, alpha*beta = c/a",
+          "math": "\\alpha + \\beta = -\\dfrac{b}{a}, \\quad \\alpha\\beta = \\dfrac{c}{a}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Compare x^2 + 8x - 65 = 0 with ax^2 + bx + c = 0.",
+          "eq": "a = 1, b = 8, c = -65",
+          "math": "a = 1, \\quad b = 8, \\quad c = -65"
+        },
+        {
+          "explanation": "Compute sum and product of roots.",
+          "eq": "alpha + beta = -8/1 = -8; alpha*beta = -65/1 = -65",
+          "math": "\\alpha + \\beta = -\\dfrac{8}{1} = -8, \\qquad \\alpha\\beta = \\dfrac{-65}{1} = -65"
+        }
+      ],
+      "final_answer": "Sum of roots = -8, Product of roots = -65",
+      "final_answer_math": "\\alpha + \\beta = -8, \\quad \\alpha\\beta = -65"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q23",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "23",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 6,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 22,
+        "pdf_page_local": 6,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 6.9"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_symbolic_trig_identity",
+        "verified_result": "LHS^2 - RHS^2 === 0 (for sin theta > 0)",
+        "proof_type": "symbolic_identity"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Trigonometry",
+      "concept": "Trigonometric identity via rationalization",
+      "required_mathematical_method": "Multiply numerator and denominator inside the radical by (1 + cos theta), apply 1 - cos^2 theta = sin^2 theta, and split the fraction.",
+      "quick_solution": "Multiply inside the root by (1+cos theta)/(1+cos theta) to get sqrt((1+cos theta)^2 / sin^2 theta) = (1+cos theta)/sin theta = cosec theta + cot theta (for 0 < theta < pi).",
+      "understand_deeply": "Multiplying by the conjugate (1 + cos theta) turns the denominator into 1 - cos^2 theta = sin^2 theta, allowing both numerator and denominator to exit the square root cleanly (for acute angles where sin theta > 0).",
+      "required_formulas": [
+        {
+          "label": "Pythagorean identity",
+          "eq": "1 - cos^2(theta) = sin^2(theta)",
+          "math": "1 - \\cos^2\\theta = \\sin^2\\theta"
+        },
+        {
+          "label": "Reciprocal and quotient identities",
+          "eq": "1/sin(theta) = cosec(theta), cos(theta)/sin(theta) = cot(theta)",
+          "math": "\\dfrac{1}{\\sin\\theta} = \\operatorname{cosec}\\theta, \\quad \\dfrac{\\cos\\theta}{\\sin\\theta} = \\cot\\theta"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Start from the LHS and multiply numerator and denominator inside the radical by (1 + cos theta).",
+          "eq": "LHS = sqrt(((1 + cos theta)(1 + cos theta)) / ((1 - cos theta)(1 + cos theta))) = sqrt((1 + cos theta)^2 / (1 - cos^2 theta))",
+          "math": "\\text{LHS} = \\sqrt{\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}\\cdot\\dfrac{1+\\cos\\theta}{1+\\cos\\theta}} = \\sqrt{\\dfrac{(1+\\cos\\theta)^2}{1-\\cos^2\\theta}}"
+        },
+        {
+          "explanation": "Replace 1 - cos^2 theta by sin^2 theta and simplify the square root (for 0 < theta < pi, sin theta > 0).",
+          "eq": "LHS = sqrt((1 + cos theta)^2 / sin^2 theta) = (1 + cos theta) / sin theta",
+          "math": "\\text{LHS} = \\sqrt{\\dfrac{(1+\\cos\\theta)^2}{\\sin^2\\theta}} = \\dfrac{1+\\cos\\theta}{\\sin\\theta}"
+        },
+        {
+          "explanation": "Split into two fractions to obtain the RHS.",
+          "eq": "= 1/sin theta + cos theta/sin theta = cosec theta + cot theta = RHS",
+          "math": "= \\dfrac{1}{\\sin\\theta} + \\dfrac{\\cos\\theta}{\\sin\\theta} = \\operatorname{cosec}\\theta + \\cot\\theta = \\text{RHS}"
+        }
+      ],
+      "final_answer": "Proved: LHS = RHS = cosec theta + cot theta",
+      "final_answer_math": "\\sqrt{\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}} = \\operatorname{cosec}\\theta + \\cot\\theta"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q24",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "24",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 7,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 23,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 7.9"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_arithmetic",
+        "verified_result": "4158 sq. m",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Mensuration",
+      "concept": "Total surface area of a solid hemisphere",
+      "required_mathematical_method": "Use the direct relation TSA of solid hemisphere = 3 * (base area) = 3 * pi * r^2.",
+      "quick_solution": "Base area = pi*r^2 = 1386 sq. m. Therefore TSA = 3*pi*r^2 = 3 * 1386 = 4158 sq. m.",
+      "understand_deeply": "A solid hemisphere has a curved surface of area 2*pi*r^2 plus a flat circular base of area pi*r^2, making TSA = 3*pi*r^2. Because pi*r^2 is already given as 1386 sq. m, multiplying directly by 3 avoids unnecessary radius calculation and rounding error.",
+      "required_formulas": [
+        {
+          "label": "Base area of hemisphere",
+          "eq": "Base area = pi*r^2",
+          "math": "\\text{Base area} = \\pi r^2"
+        },
+        {
+          "label": "TSA of solid hemisphere",
+          "eq": "TSA = 3*pi*r^2",
+          "math": "\\text{TSA} = 3\\pi r^2"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Note that the circular base area of the hemisphere is pi*r^2 = 1386 sq. m.",
+          "eq": "pi*r^2 = 1386 sq. m",
+          "math": "\\pi r^2 = 1386\\text{ m}^2"
+        },
+        {
+          "explanation": "Compute total surface area TSA = 3*pi*r^2.",
+          "eq": "TSA = 3 * 1386 = 4158 sq. m",
+          "math": "\\text{TSA} = 3\\pi r^2 = 3 \\times 1386 = 4158\\text{ m}^2"
+        }
+      ],
+      "final_answer": "4158 sq. m",
+      "final_answer_math": "4158\\text{ m}^2"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q25",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "25",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 7,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 23,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 7.15"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_arithmetic",
+        "verified_result": "500 cu. m",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Mensuration",
+      "concept": "Volume of a cylinder from base area and height",
+      "required_mathematical_method": "Apply Volume = Base area * height.",
+      "quick_solution": "Volume = Base area * height = 250 * 2 = 500 cu. m.",
+      "understand_deeply": "Since pi*r^2 is the area of the circular base, multiplying the given base area (250 m^2) by height (2 m) directly gives the volume in cubic metres.",
+      "required_formulas": [
+        {
+          "label": "Volume of a cylinder",
+          "eq": "V = pi*r^2*h = (Base area) * h",
+          "math": "V = \\pi r^2 h = (\\text{Base area}) \\times h"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "List the given base area and height in consistent units (metres).",
+          "eq": "Base area = 250 sq. m, h = 2 m",
+          "math": "\\pi r^2 = 250\\text{ m}^2, \\quad h = 2\\text{ m}"
+        },
+        {
+          "explanation": "Multiply base area by height to find the volume.",
+          "eq": "V = 250 * 2 = 500 cu. m",
+          "math": "V = 250 \\times 2 = 500\\text{ m}^3"
+        }
+      ],
+      "final_answer": "500 cu. m",
+      "final_answer_math": "500\\text{ m}^3"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q26",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "26",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 8,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 23,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 8.1"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_rational_statistics",
+        "verified_result": "R=49, coeff=49/85",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Statistics and Probability",
+      "concept": "Range and coefficient of range of raw data",
+      "required_mathematical_method": "Identify largest value L and smallest value S, then compute R = L - S and Coefficient of range = (L - S)/(L + S).",
+      "quick_solution": "L = 67, S = 18. Range = 67 - 18 = 49. Coefficient of range = 49 / (67 + 18) = 49 / 85 ≈ 0.576.",
+      "understand_deeply": "Range is an absolute measure of dispersion (in data units), whereas coefficient of range is a dimensionless relative measure used to compare spread across different datasets.",
+      "required_formulas": [
+        {
+          "label": "Range",
+          "eq": "R = L - S",
+          "math": "R = L - S"
+        },
+        {
+          "label": "Coefficient of range",
+          "eq": "Coeff. of range = (L - S) / (L + S)",
+          "math": "\\text{Coefficient of range} = \\dfrac{L - S}{L + S}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Identify the largest (L) and smallest (S) values from 25, 67, 48, 53, 18, 39, 44.",
+          "eq": "L = 67, S = 18",
+          "math": "L = 67, \\quad S = 18"
+        },
+        {
+          "explanation": "Calculate the range R = L - S.",
+          "eq": "R = 67 - 18 = 49",
+          "math": "R = 67 - 18 = 49"
+        },
+        {
+          "explanation": "Calculate the coefficient of range (L - S)/(L + S).",
+          "eq": "Coefficient of range = (67 - 18)/(67 + 18) = 49/85 ≈ 0.576",
+          "math": "\\text{Coefficient of range} = \\dfrac{67 - 18}{67 + 18} = \\dfrac{49}{85} \\approx 0.576"
+        }
+      ],
+      "final_answer": "Range = 49; Coefficient of range = 49/85 (≈ 0.576)",
+      "final_answer_math": "R = 49, \\quad \\text{Coefficient of range} = \\dfrac{49}{85} \\approx 0.576"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q27",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "27",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 8,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 23,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 8.21"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_sample_space_enumeration",
+        "verified_result": "2/7",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Statistics and Probability",
+      "concept": "Classical probability (leap year calendar problem)",
+      "required_mathematical_method": "Decompose 366 days into 52 complete weeks + 2 consecutive remaining days; list all 7 equally likely pairs and count those containing Saturday.",
+      "quick_solution": "A leap year has 366 days = 52 weeks + 2 days. Out of 7 consecutive day-pairs, 2 pairs {(Fri, Sat), (Sat, Sun)} contain a Saturday, so P(53 Saturdays) = 2/7.",
+      "understand_deeply": "Every leap year automatically contains 52 Saturdays from its 52 full weeks. A 53rd Saturday occurs if and only if one of the 2 consecutive leftover days is Saturday.",
+      "required_formulas": [
+        {
+          "label": "Classical probability",
+          "eq": "P(A) = n(A) / n(S)",
+          "math": "P(A) = \\dfrac{n(A)}{n(S)}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Express 366 days of a leap year in weeks and extra days.",
+          "eq": "366 = 52 * 7 + 2 (52 full weeks and 2 consecutive extra days)",
+          "math": "366 = 52 \\times 7 + 2"
+        },
+        {
+          "explanation": "Write the sample space S for the 2 consecutive remaining days: n(S) = 7.",
+          "eq": "S = {(Sun,Mon), (Mon,Tue), (Tue,Wed), (Wed,Thu), (Thu,Fri), (Fri,Sat), (Sat,Sun)}, n(S) = 7",
+          "math": "n(S) = 7"
+        },
+        {
+          "explanation": "Let A be the event of getting a 53rd Saturday: A = {(Fri, Sat), (Sat, Sun)}, n(A) = 2.",
+          "eq": "P(A) = n(A)/n(S) = 2/7",
+          "math": "P(A) = \\dfrac{n(A)}{n(S)} = \\dfrac{2}{7}"
+        }
+      ],
+      "final_answer": "2/7",
+      "final_answer_math": "\\dfrac{2}{7}"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q28",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "28",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": true,
+      "chapter": 2,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 23,
+        "pdf_page_local": 7,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "euclid_algorithm_exact",
+        "verified_result": "HCF(23,12) = 1",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Numbers and Sequences",
+      "concept": "Euclid's Division Algorithm / HCF of coprime numbers",
+      "required_mathematical_method": "Apply Euclid's Division Algorithm repeatedly until remainder is 0; the last non-zero divisor is the HCF.",
+      "quick_solution": "23 = 12(1) + 11; 12 = 11(1) + 1; 11 = 1(11) + 0. Last non-zero divisor is 1, so HCF(23, 12) = 1.",
+      "understand_deeply": "Since 23 is a prime number and 23 does not divide 12, 23 and 12 share no common prime factors (they are coprime), so their HCF is 1. Showing all three Euclid division steps earns full credit even when the answer is obvious by inspection.",
+      "required_formulas": [
+        {
+          "label": "Euclid's Division Lemma",
+          "eq": "a = bq + r, 0 <= r < b",
+          "math": "a = bq + r, \\quad 0 \\le r < b"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Apply Euclid's Division Algorithm to 23 and 12 (23 > 12).",
+          "eq": "23 = 12 * 1 + 11 (remainder 11 != 0)",
+          "math": "23 = 12 \\times 1 + 11 \\quad (r = 11 \\neq 0)"
+        },
+        {
+          "explanation": "Divide 12 by 11, then 11 by 1 until remainder reaches 0.",
+          "eq": "12 = 11 * 1 + 1; 11 = 1 * 11 + 0",
+          "math": "\\begin{aligned} 12 &= 11 \\times 1 + 1 \\quad (r = 1 \\neq 0) \\\\ 11 &= 1 \\times 11 + 0 \\quad (r = 0) \\end{aligned}"
+        },
+        {
+          "explanation": "Conclude that the last non-zero divisor 1 is the HCF.",
+          "eq": "HCF(23, 12) = 1",
+          "math": "\\text{HCF}(23, 12) = 1"
+        }
+      ],
+      "final_answer": "HCF(23, 12) = 1",
+      "final_answer_math": "\\text{HCF}(23, 12) = 1"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q29",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "29",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 1,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 23,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 1.3"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_set_algebra",
+        "verified_result": "LHS == RHS (6 pairs)",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Relations and Functions",
+      "concept": "Distributive property of Cartesian product over union",
+      "required_mathematical_method": "Convert set-builder forms of A, B, C into roster form, then compute LHS = A x (B u C) and RHS = (A x B) u (A x C) separately and compare.",
+      "quick_solution": "A = {2, 3}, B = {0, 1}, C = {1, 2}. Both LHS = A x {0, 1, 2} and RHS = (A x B) u (A x C) equal {(2,0), (2,1), (2,2), (3,0), (3,1), (3,2)}. Verified.",
+      "understand_deeply": "Watch the number-system domains carefully: N = {1, 2, 3, ...} starts at 1, whereas W = {0, 1, 2, ...} includes 0. Strict inequalities (<) exclude endpoints, while <= includes them.",
+      "required_formulas": [
+        {
+          "label": "Distributive law",
+          "eq": "A x (B u C) = (A x B) u (A x C)",
+          "math": "A \\times (B \\cup C) = (A \\times B) \\cup (A \\times C)"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Write sets A, B, and C in roster form.",
+          "eq": "A = {2, 3}, B = {0, 1}, C = {1, 2}",
+          "math": "\\begin{aligned} A &= \\{x \\in \\mathbb{N} \\mid 1 < x < 4\\} = \\{2, 3\\} \\\\ B &= \\{x \\in \\mathbb{W} \\mid 0 \\le x < 2\\} = \\{0, 1\\} \\\\ C &= \\{x \\in \\mathbb{N} \\mid x < 3\\} = \\{1, 2\\} \\end{aligned}"
+        },
+        {
+          "explanation": "Compute LHS: first find B u C, then take A x (B u C).",
+          "eq": "B u C = {0, 1, 2}; A x (B u C) = {(2,0),(2,1),(2,2),(3,0),(3,1),(3,2)}",
+          "math": "\\begin{aligned} B \\cup C &= \\{0, 1, 2\\} \\\\ A \\times (B \\cup C) &= \\{(2,0),(2,1),(2,2),(3,0),(3,1),(3,2)\\} \\quad \\text{--- (1)} \\end{aligned}"
+        },
+        {
+          "explanation": "Compute RHS: find A x B, A x C, and their union.",
+          "eq": "A x B = {(2,0),(2,1),(3,0),(3,1)}; A x C = {(2,1),(2,2),(3,1),(3,2)}; (A x B) u (A x C) = {(2,0),(2,1),(2,2),(3,0),(3,1),(3,2)}",
+          "math": "\\begin{aligned} A \\times B &= \\{(2,0),(2,1),(3,0),(3,1)\\} \\\\ A \\times C &= \\{(2,1),(2,2),(3,1),(3,2)\\} \\\\ (A \\times B) \\cup (A \\times C) &= \\{(2,0),(2,1),(2,2),(3,0),(3,1),(3,2)\\} \\quad \\text{--- (2)} \\end{aligned}"
+        },
+        {
+          "explanation": "From (1) and (2), LHS = RHS; hence verified.",
+          "eq": "A x (B u C) = (A x B) u (A x C)",
+          "math": "\\therefore\\; A \\times (B \\cup C) = (A \\times B) \\cup (A \\times C)"
+        }
+      ],
+      "final_answer": "Verified: both sides equal {(2,0), (2,1), (2,2), (3,0), (3,1), (3,2)}",
+      "final_answer_math": "A \\times (B \\cup C) = (A \\times B) \\cup (A \\times C) = \\{(2,0),(2,1),(2,2),(3,0),(3,1),(3,2)\\}"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q30",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "30",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 1,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "arrow_diagram_and_discrete_graph",
+        "elements": [
+          "Oval A={0,1,2,3}",
+          "Oval B={1,3,5,7,9}",
+          "Arrows 0->1, 1->3, 2->5, 3->7",
+          "Cartesian plot of (0,1),(1,3),(2,5),(3,7)"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 24,
+        "pdf_page_local": 8,
+        "classification": "Similar question pattern",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_function_evaluation",
+        "verified_result": "{(0,1),(1,3),(2,5),(3,7)}",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Relations and Functions",
+      "concept": "Four representations of a function",
+      "required_mathematical_method": "Evaluate f(x) = 2x + 1 for each x in A = {0, 1, 2, 3}, then present arrow diagram, table, set of ordered pairs, and coordinate graph.",
+      "quick_solution": "f(0)=1, f(1)=3, f(2)=5, f(3)=7. Ordered pairs: {(0,1), (1,3), (2,5), (3,7)}. Note 9 in B has no pre-image. Plot the 4 discrete points on the xy-plane and draw the arrow diagram and table.",
+      "understand_deeply": "Because the domain A = {0, 1, 2, 3} is a finite discrete set, the graph consists of 4 isolated points (0,1), (1,3), (2,5), (3,7) — do not join them into a continuous line. Include 9 inside codomain oval B in the arrow diagram even though no arrow points to it.",
+      "required_formulas": [
+        {
+          "label": "Given function rule",
+          "eq": "f(x) = 2x + 1",
+          "math": "f(x) = 2x + 1"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Evaluate f(x) = 2x + 1 for every x in A = {0, 1, 2, 3}.",
+          "eq": "f(0)=1, f(1)=3, f(2)=5, f(3)=7",
+          "math": "\\begin{aligned} f(0) &= 2(0)+1 = 1 \\\\ f(1) &= 2(1)+1 = 3 \\\\ f(2) &= 2(2)+1 = 5 \\\\ f(3) &= 2(3)+1 = 7 \\end{aligned}"
+        },
+        {
+          "explanation": "(i) Arrow diagram: Draw oval A = {0, 1, 2, 3} and oval B = {1, 3, 5, 7, 9} with arrows 0->1, 1->3, 2->5, 3->7 (9 remains unmatched).",
+          "eq": "0->1, 1->3, 2->5, 3->7 (codomain B also contains 9)",
+          "math": "0 \\mapsto 1,\\quad 1 \\mapsto 3,\\quad 2 \\mapsto 5,\\quad 3 \\mapsto 7"
+        },
+        {
+          "explanation": "(ii) Table form: Row x: 0, 1, 2, 3; Row f(x): 1, 3, 5, 7.",
+          "eq": "x: 0, 1, 2, 3 | f(x): 1, 3, 5, 7",
+          "math": "\\begin{array}{|c|c|c|c|c|}\\hline x & 0 & 1 & 2 & 3 \\\\ \\hline f(x) & 1 & 3 & 5 & 7 \\\\ \\hline \\end{array}"
+        },
+        {
+          "explanation": "(iii) Set of ordered pairs: f = {(0, 1), (1, 3), (2, 5), (3, 7)}.",
+          "eq": "f = {(0, 1), (1, 3), (2, 5), (3, 7)}",
+          "math": "f = \\{(0, 1),\\, (1, 3),\\, (2, 5),\\, (3, 7)\\}"
+        },
+        {
+          "explanation": "(iv) Graphical form: Plot the four points (0, 1), (1, 3), (2, 5), and (3, 7) on the Cartesian plane.",
+          "eq": "Plot points (0,1), (1,3), (2,5), (3,7)",
+          "math": "\\text{Points: } (0,1),\\; (1,3),\\; (2,5),\\; (3,7)"
+        }
+      ],
+      "final_answer": "f = {(0, 1), (1, 3), (2, 5), (3, 7)} with corresponding arrow diagram, table, and discrete point graph.",
+      "final_answer_math": "f = \\{(0, 1),\\, (1, 3),\\, (2, 5),\\, (3, 7)\\}"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q31",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "31",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 2,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 24,
+        "pdf_page_local": 8,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 2.57"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_series_summation",
+        "verified_result": "52065",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Numbers and Sequences",
+      "concept": "Sum of cubes of consecutive natural numbers",
+      "required_mathematical_method": "Rewrite 9^3 + ... + 21^3 as (1^3 + ... + 21^3) - (1^3 + ... + 8^3) and apply [n(n+1)/2]^2.",
+      "quick_solution": "(1^3+...+21^3) - (1^3+...+8^3) = (21*22/2)^2 - (8*9/2)^2 = 231^2 - 36^2 = 53361 - 1296 = 52065.",
+      "understand_deeply": "The standard cube-sum formula always begins at 1^3. To sum from 9^3 to 21^3, subtract the missing prefix 1^3 to 8^3 (not 9^3, because 9^3 must remain included). You can also check 231^2 - 36^2 = (231+36)(231-36) = 267 * 195 = 52065.",
+      "required_formulas": [
+        {
+          "label": "Sum of cubes of first n natural numbers",
+          "eq": "1^3 + 2^3 + ... + n^3 = [n(n+1)/2]^2",
+          "math": "\\sum_{k=1}^{n} k^3 = \\left[\\dfrac{n(n+1)}{2}\\right]^2"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Rewrite the series as the difference of two sums starting from 1^3.",
+          "eq": "9^3 + 10^3 + ... + 21^3 = (1^3 + ... + 21^3) - (1^3 + ... + 8^3)",
+          "math": "9^3 + 10^3 + \\dots + 21^3 = (1^3 + 2^3 + \\dots + 21^3) - (1^3 + 2^3 + \\dots + 8^3)"
+        },
+        {
+          "explanation": "Apply the formula [n(n+1)/2]^2 with n = 21 and n = 8.",
+          "eq": "= [21*22/2]^2 - [8*9/2]^2 = (21*11)^2 - (4*9)^2 = 231^2 - 36^2",
+          "math": "= \\left[\\dfrac{21 \\times 22}{2}\\right]^2 - \\left[\\dfrac{8 \\times 9}{2}\\right]^2 = 231^2 - 36^2"
+        },
+        {
+          "explanation": "Evaluate the squares and subtract.",
+          "eq": "= 53361 - 1296 = 52065",
+          "math": "= 53361 - 1296 = 52065"
+        }
+      ],
+      "final_answer": "52065",
+      "final_answer_math": "52065"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q32",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "32",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 3,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 24,
+        "pdf_page_local": 8,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 3.21"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_polynomial_identity",
+        "verified_result": "|8x^2 - x + 1|",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Algebra",
+      "concept": "Square root of a polynomial by division method",
+      "required_mathematical_method": "Arrange in descending powers of x and apply the polynomial square-root long-division algorithm.",
+      "quick_solution": "By long division: first term 8x^2, second term -x, third term +1, remainder 0. Hence sqrt(64x^4 - 16x^3 + 17x^2 - 2x + 1) = |8x^2 - x + 1|.",
+      "understand_deeply": "Each step doubles the current quotient to form the trial divisor: 2(8x^2) = 16x^2 gives -16x^3 / 16x^2 = -x; next 2(8x^2 - x) = 16x^2 - 2x gives 16x^2 / 16x^2 = +1. Always wrap the final polynomial square root in absolute value bars |...|.",
+      "required_formulas": [
+        {
+          "label": "Square of trinomial check",
+          "eq": "(ax^2 + bx + c)^2 = a^2 x^4 + 2ab x^3 + (b^2 + 2ac)x^2 + 2bc x + c^2",
+          "math": "(8x^2 - x + 1)^2 = 64x^4 - 16x^3 + 17x^2 - 2x + 1"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Step 1: sqrt(64x^4) = 8x^2. Subtract (8x^2)^2 = 64x^4; bring down -16x^3 + 17x^2.",
+          "eq": "Quotient term 1 = 8x^2; remainder = -16x^3 + 17x^2",
+          "math": "\\text{Term 1: } 8x^2, \\quad \\text{Remainder: } -16x^3 + 17x^2"
+        },
+        {
+          "explanation": "Step 2: Double 8x^2 to get 16x^2. Divide -16x^3 by 16x^2 to get -x. Subtract (-x)(16x^2 - x) = -16x^3 + x^2.",
+          "eq": "(-16x^3 + 17x^2) - (-16x^3 + x^2) = 16x^2; bring down -2x + 1",
+          "math": "(-16x^3 + 17x^2) - (-16x^3 + x^2) = 16x^2 - 2x + 1"
+        },
+        {
+          "explanation": "Step 3: Double (8x^2 - x) to get 16x^2 - 2x. Divide 16x^2 by 16x^2 to get +1. Subtract 1*(16x^2 - 2x + 1) to get remainder 0.",
+          "eq": "(16x^2 - 2x + 1) - (16x^2 - 2x + 1) = 0 => sqrt = |8x^2 - x + 1|",
+          "math": "\\sqrt{64x^4 - 16x^3 + 17x^2 - 2x + 1} = |8x^2 - x + 1|"
+        }
+      ],
+      "final_answer": "|8x^2 - x + 1|",
+      "final_answer_math": "|8x^2 - x + 1|"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q34",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "34",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 4,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "geometry_theorem_figure",
+        "elements": [
+          "Triangle ABC",
+          "Line segment DE parallel to BC with D on AB and E on AC",
+          "Equal corresponding angle arcs at B, D and C, E"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 24,
+        "pdf_page_local": 8,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": "Theorem 1 (Ch 4)"
+      },
+      "mathematical_verification_evidence": {
+        "method": "structured_formal_proof_check",
+        "verified_result": "Thales Theorem formal proof components verified (Statement, Given, To Prove, Construction/Similarity, QED)",
+        "proof_type": "reasoning_evidence_requires_human_review",
+        "note": "Formal synthetic geometry proof; requires human pedagogical sign-off."
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Geometry",
+      "concept": "Thales Theorem (Basic Proportionality Theorem)",
+      "required_mathematical_method": "Write formal Statement, Diagram, Given, To Prove, Construction, and AA-similarity Proof.",
+      "quick_solution": "Statement: A straight line drawn parallel to a side of a triangle intersecting the other two sides divides those sides in the same ratio (AD/DB = AE/EC). Prove via triangle ABC ~ triangle ADE by AA similarity (corresponding angles equal), yielding AB/AD = AC/AE, then split AB = AD + DB and AC = AE + EC and subtract 1.",
+      "understand_deeply": "Samacheer Kalvi Class 10 proves Thales Theorem cleanly via AA similarity: since DE || BC, angle ADE = angle ABC and angle AED = angle ACB, with angle A common. Splitting AB = AD + DB and AC = AE + EC converts AB/AD = AC/AE into 1 + DB/AD = 1 + EC/AE, and taking reciprocals gives AD/DB = AE/EC.",
+      "required_formulas": [
+        {
+          "label": "Thales proportionality relation",
+          "eq": "AD / DB = AE / EC",
+          "math": "\\dfrac{AD}{DB} = \\dfrac{AE}{EC}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Statement: A straight line drawn parallel to a side of a triangle intersecting the other two sides divides the sides in the same ratio.",
+          "eq": "If DE || BC in triangle ABC, then AD/DB = AE/EC",
+          "math": "\\text{In }\\triangle ABC,\\; DE \\parallel BC \\implies \\dfrac{AD}{DB} = \\dfrac{AE}{EC}"
+        },
+        {
+          "explanation": "Given: In triangle ABC, D is a point on AB and E is a point on AC such that DE || BC. To prove: AD/DB = AE/EC.",
+          "eq": "Given: DE || BC; To prove: AD/DB = AE/EC",
+          "math": "\\text{To prove: } \\dfrac{AD}{DB} = \\dfrac{AE}{EC}"
+        },
+        {
+          "explanation": "Proof (Similarity): In triangles ABC and ADE, angle ABC = angle ADE (corresponding angles, DE || BC), angle ACB = angle AED (corresponding angles), and angle A is common. By AAA/AA similarity, triangle ABC ~ triangle ADE.",
+          "eq": "triangle ABC ~ triangle ADE => AB/AD = AC/AE",
+          "math": "\\triangle ABC \\sim \\triangle ADE \\implies \\dfrac{AB}{AD} = \\dfrac{AC}{AE}"
+        },
+        {
+          "explanation": "Substitute AB = AD + DB and AC = AE + EC, simplify, and take reciprocals.",
+          "eq": "(AD+DB)/AD = (AE+EC)/AE => 1 + DB/AD = 1 + EC/AE => DB/AD = EC/AE => AD/DB = AE/EC",
+          "math": "\\begin{aligned} \\dfrac{AD + DB}{AD} &= \\dfrac{AE + EC}{AE} \\\\ 1 + \\dfrac{DB}{AD} &= 1 + \\dfrac{EC}{AE} \\\\ \\dfrac{DB}{AD} &= \\dfrac{EC}{AE} \\implies \\dfrac{AD}{DB} = \\dfrac{AE}{EC} \\end{aligned}"
+        }
+      ],
+      "final_answer": "Hence proved: AD / DB = AE / EC (Thales Theorem).",
+      "final_answer_math": "\\dfrac{AD}{DB} = \\dfrac{AE}{EC}"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q37",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "37",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 6,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "heights_and_distances_triangle",
+        "elements": [
+          "Vertical lighthouse AB = 200 m",
+          "Horizontal sea line CAD",
+          "Ship C on left with 30 deg elevation to B",
+          "Ship D on right with 45 deg elevation to B"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 25,
+        "pdf_page_local": 9,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 6.20"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_trig_and_exact_decimal",
+        "verified_result": "546.4 m",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Trigonometry",
+      "concept": "Heights and distances (angles of elevation on opposite sides)",
+      "required_mathematical_method": "Model two right triangles sharing the 200 m lighthouse height, use tan 30 deg and tan 45 deg to find both horizontal distances, and add them.",
+      "quick_solution": "Let AB = 200 m be the lighthouse and C, D the two ships on opposite sides. AC = 200/tan 30° = 200*sqrt(3) = 346.4 m; AD = 200/tan 45° = 200 m. Total distance CD = 346.4 + 200 = 546.4 m.",
+      "understand_deeply": "Because the ships are on opposite sides of the lighthouse, the distance between them is the SUM AC + AD (whereas if they were on the same side, you would subtract). Use the exact approximation sqrt(3) = 1.732 specified in the question.",
+      "required_formulas": [
+        {
+          "label": "Tangent ratio",
+          "eq": "tan(theta) = opposite / adjacent",
+          "math": "\\tan\\theta = \\dfrac{\\text{Opposite}}{\\text{Adjacent}}"
+        },
+        {
+          "label": "Standard values",
+          "eq": "tan 30 deg = 1/sqrt(3), tan 45 deg = 1, sqrt(3) = 1.732",
+          "math": "\\tan 30^\\circ = \\dfrac{1}{\\sqrt{3}}, \\quad \\tan 45^\\circ = 1, \\quad \\sqrt{3} = 1.732"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Let AB = 200 m be the lighthouse, with ships C and D on opposite sides such that angle ACB = 30° and angle ADB = 45°.",
+          "eq": "AB = 200 m, angle ACB = 30 deg, angle ADB = 45 deg",
+          "math": "AB = 200\\text{ m}, \\quad \\angle ACB = 30^\\circ, \\quad \\angle ADB = 45^\\circ"
+        },
+        {
+          "explanation": "In right triangle BAC, find AC using tan 30°.",
+          "eq": "tan 30 deg = AB/AC => 1/sqrt(3) = 200/AC => AC = 200*sqrt(3)",
+          "math": "\\tan 30^\\circ = \\dfrac{AB}{AC} \\implies \\dfrac{1}{\\sqrt{3}} = \\dfrac{200}{AC} \\implies AC = 200\\sqrt{3}\\text{ m}"
+        },
+        {
+          "explanation": "In right triangle BAD, find AD using tan 45°.",
+          "eq": "tan 45 deg = AB/AD => 1 = 200/AD => AD = 200 m",
+          "math": "\\tan 45^\\circ = \\dfrac{AB}{AD} \\implies 1 = \\dfrac{200}{AD} \\implies AD = 200\\text{ m}"
+        },
+        {
+          "explanation": "Add AC and AD using sqrt(3) = 1.732.",
+          "eq": "CD = 200*sqrt(3) + 200 = 200*(1.732 + 1) = 200 * 2.732 = 546.4 m",
+          "math": "CD = 200\\sqrt{3} + 200 = 200(1.732 + 1) = 200 \\times 2.732 = 546.4\\text{ m}"
+        }
+      ],
+      "final_answer": "546.4 m",
+      "final_answer_math": "546.4\\text{ m}"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q38",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "38",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 7,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 25,
+        "pdf_page_local": 9,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 7.23"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_rational_mensuration",
+        "verified_result": "48510 cm^3",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Mensuration",
+      "concept": "Volume of a frustum of a cone",
+      "required_mathematical_method": "Substitute h = 45 cm, R = 28 cm, r = 7 cm, pi = 22/7 into V = (1/3)*pi*h*(R^2 + Rr + r^2).",
+      "quick_solution": "V = (1/3)*(22/7)*45*(28^2 + 28*7 + 7^2) = (22/7)*15*(784 + 196 + 49) = (22/7)*15*1029 = 22*15*147 = 48510 cm^3.",
+      "understand_deeply": "Notice that both 28 and 7 are multiples of 7, so 784 + 196 + 49 = 1029 divides cleanly by 7 (1029/7 = 147), giving an exact integer volume with pi = 22/7.",
+      "required_formulas": [
+        {
+          "label": "Volume of a frustum",
+          "eq": "V = (1/3)*pi*h*(R^2 + Rr + r^2)",
+          "math": "V = \\dfrac{1}{3}\\pi h (R^2 + Rr + r^2)"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Identify the dimensions: h = 45 cm, R = 28 cm, r = 7 cm.",
+          "eq": "h = 45 cm, R = 28 cm, r = 7 cm",
+          "math": "h = 45\\text{ cm}, \\quad R = 28\\text{ cm}, \\quad r = 7\\text{ cm}"
+        },
+        {
+          "explanation": "Compute R^2 + Rr + r^2.",
+          "eq": "28^2 + 28*7 + 7^2 = 784 + 196 + 49 = 1029",
+          "math": "R^2 + Rr + r^2 = 28^2 + (28)(7) + 7^2 = 784 + 196 + 49 = 1029"
+        },
+        {
+          "explanation": "Substitute into V = (1/3)*pi*h*(R^2 + Rr + r^2) with pi = 22/7.",
+          "eq": "V = (1/3)*(22/7)*45*1029 = 22 * 15 * 147 = 48510 cm^3",
+          "math": "V = \\dfrac{1}{3} \\times \\dfrac{22}{7} \\times 45 \\times 1029 = 22 \\times 15 \\times 147 = 48510\\text{ cm}^3"
+        }
+      ],
+      "final_answer": "48510 cm^3",
+      "final_answer_math": "48510\\text{ cm}^3"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q39",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "39",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 7,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 25,
+        "pdf_page_local": 9,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 7.31"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_exact_volume_ratio",
+        "verified_result": "12 cones",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Mensuration",
+      "concept": "Volume conservation — cylinder transferred into composite cone + hemisphere",
+      "required_mathematical_method": "Compute volume of cylindrical container and volume of one ice-cream cone (cone + hemisphere) in terms of pi, then divide.",
+      "quick_solution": "V_cyl = pi*(6^2)*15 = 540*pi cm^3. V_one = (1/3)*pi*(3^2)*9 + (2/3)*pi*(3^3) = 27*pi + 18*pi = 45*pi cm^3. Number of cones = 540*pi / 45*pi = 12.",
+      "understand_deeply": "Keep pi symbolic until the final division: pi cancels out completely, preventing decimal approximation errors. Remember that the hemispherical top shares the same radius r = 3 cm as the cone.",
+      "required_formulas": [
+        {
+          "label": "Volume of cylinder",
+          "eq": "V_cyl = pi*R^2*H",
+          "math": "V_{\\text{cyl}} = \\pi R^2 H"
+        },
+        {
+          "label": "Volume of cone + hemisphere",
+          "eq": "V_one = (1/3)*pi*r^2*h + (2/3)*pi*r^3",
+          "math": "V_{\\text{one}} = \\dfrac{1}{3}\\pi r^2 h + \\dfrac{2}{3}\\pi r^3"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Find the volume of the cylindrical container (R = 6 cm, H = 15 cm).",
+          "eq": "V_cyl = pi * 6^2 * 15 = 540*pi cm^3",
+          "math": "V_{\\text{cyl}} = \\pi (6)^2 (15) = 540\\pi\\text{ cm}^3"
+        },
+        {
+          "explanation": "Find the volume of one cone (r = 3 cm, h = 9 cm) topped with a hemisphere (r = 3 cm).",
+          "eq": "V_one = (1/3)*pi*3^2*9 + (2/3)*pi*3^3 = 27*pi + 18*pi = 45*pi cm^3",
+          "math": "V_{\\text{one}} = \\dfrac{1}{3}\\pi(3)^2(9) + \\dfrac{2}{3}\\pi(3)^3 = 27\\pi + 18\\pi = 45\\pi\\text{ cm}^3"
+        },
+        {
+          "explanation": "Divide the container volume by the volume of one ice-cream cone.",
+          "eq": "Number of cones = 540*pi / (45*pi) = 12",
+          "math": "\\text{Number of cones} = \\dfrac{540\\pi}{45\\pi} = 12"
+        }
+      ],
+      "final_answer": "12 cones",
+      "final_answer_math": "12\\text{ cones}"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q42",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "42",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": true,
+      "chapter": 2,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 26,
+        "pdf_page_local": 10,
+        "classification": "Similar question pattern",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_symbolic_summation_proof",
+        "verified_result": "70(10^n - 1)/81 - 7n/9",
+        "proof_type": "symbolic_identity"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Numbers and Sequences",
+      "concept": "Sum to n terms of a repunit geometric-related series",
+      "required_mathematical_method": "Factor out 7, multiply and divide by 9 to express each term as 10^k - 1, split into a GP and a sum of n ones, and apply the GP sum formula.",
+      "quick_solution": "S_n = (7/9)[(10-1)+(100-1)+...+(10^n-1)] = (7/9)[10(10^n - 1)/9 - n] = 70(10^n - 1)/81 - 7n/9.",
+      "understand_deeply": "The series 7 + 77 + 777 + ... is neither an AP nor a GP directly. Converting 9, 99, 999, ... into (10-1), (10^2-1), (10^3-1), ... transforms it into a standard GP (10 + 10^2 + ... + 10^n) minus n. Verify with n = 2: 70(99)/81 - 14/9 = 770/9 - 14/9 = 756/9 = 84 = 7 + 77.",
+      "required_formulas": [
+        {
+          "label": "Sum of n terms of a GP (r > 1)",
+          "eq": "S_n = a(r^n - 1)/(r - 1)",
+          "math": "S_n = \\dfrac{a(r^n - 1)}{r - 1}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Factor out 7, then multiply and divide by 9.",
+          "eq": "S_n = 7(1 + 11 + 111 + ... n terms) = (7/9)(9 + 99 + 999 + ... n terms)",
+          "math": "S_n = 7(1 + 11 + 111 + \\dots \\text{ to } n\\text{ terms}) = \\dfrac{7}{9}(9 + 99 + 999 + \\dots \\text{ to } n\\text{ terms})"
+        },
+        {
+          "explanation": "Rewrite 9 = 10 - 1, 99 = 100 - 1, ..., and group powers of 10 separately from the n ones.",
+          "eq": "S_n = (7/9)[(10 + 10^2 + ... + 10^n) - (1 + 1 + ... + 1)]",
+          "math": "S_n = \\dfrac{7}{9}\\left[(10 + 10^2 + 10^3 + \\dots + 10^n) - (\\underbrace{1 + 1 + \\dots + 1}_{n\\text{ times}})\\right]"
+        },
+        {
+          "explanation": "Apply GP sum formula with a = 10, r = 10 to the geometric series.",
+          "eq": "S_n = (7/9)[10(10^n - 1)/(10 - 1) - n] = (7/9)[10(10^n - 1)/9 - n]",
+          "math": "S_n = \\dfrac{7}{9}\\left[\\dfrac{10(10^n - 1)}{10 - 1} - n\\right] = \\dfrac{7}{9}\\left[\\dfrac{10(10^n - 1)}{9} - n\\right]"
+        },
+        {
+          "explanation": "Distribute 7/9 to obtain the simplified closed form.",
+          "eq": "S_n = 70(10^n - 1)/81 - 7n/9",
+          "math": "S_n = \\dfrac{70(10^n - 1)}{81} - \\dfrac{7n}{9}"
+        }
+      ],
+      "final_answer": "70(10^n - 1)/81 - 7n/9",
+      "final_answer_math": "\\dfrac{70(10^n - 1)}{81} - \\dfrac{7n}{9}"
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q43b",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "43(b)",
+      "part": "Part IV",
+      "marks": 8,
+      "compulsory": false,
+      "chapter": 4,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "geometric_construction_tangents",
+        "elements": [
+          "Rough diagram",
+          "Circle(O, r=3 cm)",
+          "Segment OP = 8 cm",
+          "Perpendicular bisector at M",
+          "Auxiliary circle(M, 4 cm)",
+          "Tangents PA and PB with right-angle markers at A and B"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 26,
+        "pdf_page_local": 10,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 4.31"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_pythagoras_and_construction_check",
+        "verified_result": "PA = PB = sqrt(55) ≈ 7.4 cm",
+        "proof_type": "computational_plus_construction_review"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Geometry",
+      "concept": "Construction of pair of tangents from an external point",
+      "required_mathematical_method": "Convert diameter 6 cm to radius 3 cm, draw circle O(3 cm), mark P at OP = 8 cm, bisect OP at M, draw circle M(MO) intersecting original circle at A and B, join PA and PB, and verify by Pythagoras theorem.",
+      "quick_solution": "Radius r = 6/2 = 3 cm; OP = 8 cm. Draw circle with centre O and radius 3 cm, locate P with OP = 8 cm, bisect OP at M, draw circle with centre M and radius MO cutting the first circle at A and B. Join PA and PB. Measured tangent length: PA = PB ≈ 7.4 cm (verified: sqrt(55) ≈ 7.42 cm).",
+      "understand_deeply": "Angle in a semicircle is 90°, so angle OAP = angle OBP = 90°, making PA and PB perpendicular to radii OA and OB and therefore genuine tangents. A frequent mistake is using diameter 6 cm as radius instead of 3 cm.",
+      "required_formulas": [
+        {
+          "label": "Tangent length verification",
+          "eq": "PA = PB = sqrt(OP^2 - OA^2) = sqrt(8^2 - 3^2) = sqrt(55) ≈ 7.4 cm",
+          "math": "PA = PB = \\sqrt{OP^2 - OA^2} = \\sqrt{8^2 - 3^2} = \\sqrt{55} \\approx 7.4\\text{ cm}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Find radius r = diameter/2 = 6/2 = 3 cm and draw a rough diagram showing O, P (OP = 8 cm), and tangents PA, PB.",
+          "eq": "r = 3 cm, OP = 8 cm",
+          "math": "r = \\dfrac{6}{2} = 3\\text{ cm}, \\quad OP = 8\\text{ cm}"
+        },
+        {
+          "explanation": "Step 1–2: With centre O, draw a circle of radius 3 cm. Draw a line segment OP = 8 cm.",
+          "eq": "Circle(O, 3 cm); segment OP = 8 cm",
+          "math": "\\text{Circle}(O, 3\\text{ cm}), \\quad OP = 8\\text{ cm}"
+        },
+        {
+          "explanation": "Step 3–4: Draw the perpendicular bisector of OP to locate midpoint M. With M as centre and MO (= 4 cm) as radius, draw a circle intersecting the given circle at A and B.",
+          "eq": "Midpoint M of OP (OM = MP = 4 cm); Circle(M, 4 cm) intersects Circle(O, 3 cm) at A, B",
+          "math": "OM = MP = 4\\text{ cm}"
+        },
+        {
+          "explanation": "Step 5–6: Join PA and PB (the required tangents). Measure PA = PB ≈ 7.4 cm and verify algebraically.",
+          "eq": "PA = PB = sqrt(8^2 - 3^2) = sqrt(64 - 9) = sqrt(55) ≈ 7.4 cm",
+          "math": "PA = PB = \\sqrt{8^2 - 3^2} = \\sqrt{64 - 9} = \\sqrt{55} \\approx 7.4\\text{ cm}"
+        }
+      ],
+      "final_answer": "Tangents PA and PB constructed; length PA = PB = sqrt(55) ≈ 7.4 cm",
+      "final_answer_math": "PA = PB = \\sqrt{55} \\approx 7.4\\text{ cm}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q02",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "2",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter": 1,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 84,
+        "pdf_page_local": 2,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "combinatorial_exact_check",
+        "verified_result": "(a) m^n",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Relations and Functions",
+      "concept": "Number of functions between two finite sets",
+      "required_mathematical_method": "Identify domain B (size n) and codomain A (size m); each of the n elements in B has m choices in A, giving m^n.",
+      "quick_solution": "Option (a) m^n. Each of the n elements in domain B can be mapped independently to any of the m elements in codomain A, giving m * m * ... * m (n times) = m^n.",
+      "understand_deeply": "Notice the direction carefully: functions are from B to A (not A to B). From A to B would be n^m, and non-empty relations would be 2^(mn) - 1. Always put codomain size as the base and domain size as the exponent.",
+      "required_formulas": [
+        {
+          "label": "Number of functions from B to A",
+          "eq": "Number of functions (B -> A) = [n(A)]^[n(B)] = m^n",
+          "math": "\\text{Number of functions from } B \\text{ to } A = [n(A)]^{n(B)} = m^n"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Identify domain B with n(B) = n and codomain A with n(A) = m.",
+          "eq": "Domain = B (n elements), Codomain = A (m elements)",
+          "math": "n(B) = n \\text{ (domain)}, \\quad n(A) = m \\text{ (codomain)}"
+        },
+        {
+          "explanation": "Apply the counting formula [n(codomain)]^[n(domain)].",
+          "eq": "Total functions = m^n",
+          "math": "\\text{Total functions from } B \\text{ to } A = m^n"
+        }
+      ],
+      "final_answer": "(a) m^n",
+      "final_answer_math": "\\text{(a) } m^n"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q08",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "8",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter": 5,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 85,
+        "pdf_page_local": 3,
+        "classification": "Similar question pattern",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_coordinate_geometry",
+        "verified_result": "(d) 7x - 3y = 0",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Coordinate Geometry",
+      "concept": "Parallel straight line passing through the origin",
+      "required_mathematical_method": "A line parallel to 7x - 3y + 4 = 0 has the form 7x - 3y + k = 0; substitute (0, 0) to get k = 0.",
+      "quick_solution": "Option (d) 7x - 3y = 0. Parallel to 7x - 3y + 4 = 0 gives 7x - 3y + k = 0; passing through (0, 0) forces k = 0.",
+      "understand_deeply": "Parallel lines share the same x and y coefficients (same slope 7/3) and differ only in their constant term. Any straight line passing through the origin (0, 0) has zero constant term.",
+      "required_formulas": [
+        {
+          "label": "Parallel line family",
+          "eq": "ax + by + k = 0",
+          "math": "ax + by + k = 0"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Write the general line parallel to 7x - 3y + 4 = 0 and substitute (0, 0).",
+          "eq": "7x - 3y + k = 0 => 7(0) - 3(0) + k = 0 => k = 0 => 7x - 3y = 0",
+          "math": "7x - 3y + k = 0 \\xrightarrow{(0,0)} k = 0 \\implies 7x - 3y = 0"
+        }
+      ],
+      "final_answer": "(d) 7x - 3y = 0",
+      "final_answer_math": "\\text{(d) } 7x - 3y = 0"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q16",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "16",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 1,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 87,
+        "pdf_page_local": 5,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 1.19"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_symbolic_composition",
+        "verified_result": "fog=2x^2-3, gof=4x^2+4x-1",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Relations and Functions",
+      "concept": "Composition of functions f o g and g o f",
+      "required_mathematical_method": "Evaluate f(g(x)) and g(f(x)) by direct algebraic substitution and expansion.",
+      "quick_solution": "(f o g)(x) = 2(x^2 - 2) + 1 = 2x^2 - 3; (g o f)(x) = (2x + 1)^2 - 2 = 4x^2 + 4x - 1.",
+      "understand_deeply": "In (f o g)(x), apply the inner function g first, then feed the result into f. Notice that 2x^2 - 3 != 4x^2 + 4x - 1, illustrating that function composition is not commutative.",
+      "required_formulas": [
+        {
+          "label": "Composition rules",
+          "eq": "(f o g)(x) = f(g(x)), (g o f)(x) = g(f(x))",
+          "math": "(f \\circ g)(x) = f(g(x)), \\quad (g \\circ f)(x) = g(f(x))"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Compute (f o g)(x) = f(g(x)).",
+          "eq": "(f o g)(x) = f(x^2 - 2) = 2(x^2 - 2) + 1 = 2x^2 - 4 + 1 = 2x^2 - 3",
+          "math": "(f \\circ g)(x) = f(x^2 - 2) = 2(x^2 - 2) + 1 = 2x^2 - 3"
+        },
+        {
+          "explanation": "Compute (g o f)(x) = g(f(x)).",
+          "eq": "(g o f)(x) = g(2x + 1) = (2x + 1)^2 - 2 = 4x^2 + 4x + 1 - 2 = 4x^2 + 4x - 1",
+          "math": "(g \\circ f)(x) = g(2x + 1) = (2x + 1)^2 - 2 = 4x^2 + 4x + 1 - 2 = 4x^2 + 4x - 1"
+        }
+      ],
+      "final_answer": "(f o g)(x) = 2x^2 - 3; (g o f)(x) = 4x^2 + 4x - 1",
+      "final_answer_math": "(f \\circ g)(x) = 2x^2 - 3, \\quad (g \\circ f)(x) = 4x^2 + 4x - 1"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q19",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "19",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 3,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 87,
+        "pdf_page_local": 5,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 3.66"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_exact_matrix_algebra",
+        "verified_result": "AB=[[5,3],[5,9]], BA=[[4,2],[5,10]], AB!=BA",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Algebra",
+      "concept": "Matrix multiplication and non-commutativity",
+      "required_mathematical_method": "Compute 2x2 products AB and BA using row-by-column multiplication and compare corresponding entries.",
+      "quick_solution": "AB = [[5, 3], [5, 9]] and BA = [[4, 2], [5, 10]]. Since AB != BA, matrix multiplication is not commutative here.",
+      "understand_deeply": "Even when both A and B are 2x2 square matrices (so both AB and BA exist and have order 2x2), their products generally differ because row-by-column order matters.",
+      "required_formulas": [
+        {
+          "label": "Matrix product entry",
+          "eq": "(AB)_ij = sum_k A_ik B_kj",
+          "math": "(AB)_{ij} = \\sum_{k} A_{ik} B_{kj}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Compute AB by multiplying rows of A with columns of B.",
+          "eq": "AB = [[2*2+1*1, 2*0+1*3], [1*2+3*1, 1*0+3*3]] = [[5, 3], [5, 9]]",
+          "math": "AB = \\begin{pmatrix} 2 & 1 \\\\ 1 & 3 \\end{pmatrix}\\begin{pmatrix} 2 & 0 \\\\ 1 & 3 \\end{pmatrix} = \\begin{pmatrix} 4+1 & 0+3 \\\\ 2+3 & 0+9 \\end{pmatrix} = \\begin{pmatrix} 5 & 3 \\\\ 5 & 9 \\end{pmatrix}"
+        },
+        {
+          "explanation": "Compute BA by multiplying rows of B with columns of A.",
+          "eq": "BA = [[2*2+0*1, 2*1+0*3], [1*2+3*1, 1*1+3*3]] = [[4, 2], [5, 10]]",
+          "math": "BA = \\begin{pmatrix} 2 & 0 \\\\ 1 & 3 \\end{pmatrix}\\begin{pmatrix} 2 & 1 \\\\ 1 & 3 \\end{pmatrix} = \\begin{pmatrix} 4+0 & 2+0 \\\\ 2+3 & 1+9 \\end{pmatrix} = \\begin{pmatrix} 4 & 2 \\\\ 5 & 10 \\end{pmatrix}"
+        },
+        {
+          "explanation": "Compare AB and BA.",
+          "eq": "AB != BA",
+          "math": "\\therefore\\; AB \\neq BA"
+        }
+      ],
+      "final_answer": "AB = [[5, 3], [5, 9]], BA = [[4, 2], [5, 10]]; AB != BA (not equal)",
+      "final_answer_math": "AB = \\begin{pmatrix} 5 & 3 \\\\ 5 & 9 \\end{pmatrix},\\; BA = \\begin{pmatrix} 4 & 2 \\\\ 5 & 10 \\end{pmatrix},\\; AB \\neq BA"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q20",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "20",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 4,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "triangle_angle_bisector_figure",
+        "elements": [
+          "Triangle ABC",
+          "Internal bisector AD to side BC",
+          "Labels AB=6 cm, BD=4 cm, DC=3 cm"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 88,
+        "pdf_page_local": 6,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 4.15"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_angle_bisector_ratio",
+        "verified_result": "AC = 4.5 cm",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Geometry",
+      "concept": "Angle Bisector Theorem application",
+      "required_mathematical_method": "Apply the internal Angle Bisector Theorem AB/AC = BD/DC and solve for AC.",
+      "quick_solution": "By Angle Bisector Theorem, AB/AC = BD/DC => 6/AC = 4/3 => AC = (6 * 3)/4 = 18/4 = 4.5 cm.",
+      "understand_deeply": "The internal bisector AD of angle A divides the opposite side BC in the ratio of the adjacent sides AB and AC. Match BD with AB and DC with AC carefully.",
+      "required_formulas": [
+        {
+          "label": "Angle Bisector Theorem",
+          "eq": "AB / AC = BD / DC",
+          "math": "\\dfrac{AB}{AC} = \\dfrac{BD}{DC}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "State the given lengths from the diagram: BD = 4 cm, DC = 3 cm, AB = 6 cm, and AD bisects angle A.",
+          "eq": "BD = 4 cm, DC = 3 cm, AB = 6 cm",
+          "math": "BD = 4\\text{ cm}, \\quad DC = 3\\text{ cm}, \\quad AB = 6\\text{ cm}"
+        },
+        {
+          "explanation": "Apply the Angle Bisector Theorem and solve for AC.",
+          "eq": "AB/AC = BD/DC => 6/AC = 4/3 => 4*AC = 18 => AC = 18/4 = 4.5 cm",
+          "math": "\\dfrac{AB}{AC} = \\dfrac{BD}{DC} \\implies \\dfrac{6}{AC} = \\dfrac{4}{3} \\implies AC = \\dfrac{18}{4} = 4.5\\text{ cm}"
+        }
+      ],
+      "final_answer": "AC = 4.5 cm",
+      "final_answer_math": "AC = 4.5\\text{ cm}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q22",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "22",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 5,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 88,
+        "pdf_page_local": 6,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 5.32"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_slope_product",
+        "verified_result": "m1*m2 = -1 (perpendicular)",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Coordinate Geometry",
+      "concept": "Condition for perpendicularity of two straight lines",
+      "required_mathematical_method": "Find slopes m1 and m2 using m = -a/b and verify m1 * m2 = -1.",
+      "quick_solution": "Slope of x - 2y + 3 = 0 is m1 = -1/(-2) = 1/2. Slope of 6x + 3y + 8 = 0 is m2 = -6/3 = -2. Since m1 * m2 = (1/2)(-2) = -1, the two lines are perpendicular.",
+      "understand_deeply": "Equivalently, for lines a1 x + b1 y + c1 = 0 and a2 x + b2 y + c2 = 0, perpendicularity holds when a1 a2 + b1 b2 = 0; here (1)(6) + (-2)(3) = 6 - 6 = 0.",
+      "required_formulas": [
+        {
+          "label": "Slope of ax + by + c = 0",
+          "eq": "m = -a/b",
+          "math": "m = -\\dfrac{a}{b}"
+        },
+        {
+          "label": "Perpendicularity condition",
+          "eq": "m1 * m2 = -1",
+          "math": "m_1 \\times m_2 = -1"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Find the slope m1 of x - 2y + 3 = 0.",
+          "eq": "m1 = -(1)/(-2) = 1/2",
+          "math": "m_1 = -\\dfrac{1}{-2} = \\dfrac{1}{2}"
+        },
+        {
+          "explanation": "Find the slope m2 of 6x + 3y + 8 = 0.",
+          "eq": "m2 = -(6)/(3) = -2",
+          "math": "m_2 = -\\dfrac{6}{3} = -2"
+        },
+        {
+          "explanation": "Check the product m1 * m2.",
+          "eq": "m1 * m2 = (1/2) * (-2) = -1 => lines are perpendicular",
+          "math": "m_1 \\times m_2 = \\dfrac{1}{2} \\times (-2) = -1 \\implies \\text{perpendicular}"
+        }
+      ],
+      "final_answer": "Proved: m1 * m2 = -1, so the two straight lines are perpendicular.",
+      "final_answer_math": "m_1 m_2 = -1 \\implies \\text{Perpendicular}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q25",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "25",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 7,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 89,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 7.13"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_rational_mensuration",
+        "verified_result": "550/7 ≈ 78.57 cm^2",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Mensuration",
+      "concept": "Curved surface area of a frustum of a cone",
+      "required_mathematical_method": "Substitute l = 5 cm, R = 4 cm, r = 1 cm into CSA = pi*(R + r)*l.",
+      "quick_solution": "CSA = pi*(4 + 1)*5 = 25*pi = 25*(22/7) = 550/7 ≈ 78.57 cm^2.",
+      "understand_deeply": "The slant height l = 5 cm is given directly, so no Pythagorean step is required. Using pi = 22/7 gives 550/7 ≈ 78.57 cm^2 (exact form: 25*pi cm^2).",
+      "required_formulas": [
+        {
+          "label": "CSA of a frustum",
+          "eq": "CSA = pi*(R + r)*l",
+          "math": "\\text{CSA} = \\pi(R + r)l"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "List given values: l = 5 cm, R = 4 cm, r = 1 cm.",
+          "eq": "l = 5 cm, R = 4 cm, r = 1 cm",
+          "math": "l = 5\\text{ cm}, \\quad R = 4\\text{ cm}, \\quad r = 1\\text{ cm}"
+        },
+        {
+          "explanation": "Compute CSA = pi*(R + r)*l using pi = 22/7.",
+          "eq": "CSA = (22/7)*(4 + 1)*5 = (22/7)*25 = 550/7 ≈ 78.57 cm^2",
+          "math": "\\text{CSA} = \\dfrac{22}{7}(4 + 1)(5) = \\dfrac{550}{7} \\approx 78.57\\text{ cm}^2"
+        }
+      ],
+      "final_answer": "78.57 cm^2 (exact: 25*pi cm^2 or 550/7 cm^2)",
+      "final_answer_math": "\\dfrac{550}{7}\\text{ cm}^2 \\approx 78.57\\text{ cm}^2"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q26",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "26",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 8,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 89,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 8.2"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_grouped_range_zero_freq_filter",
+        "verified_result": "10 years",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Statistics and Probability",
+      "concept": "Range of a grouped frequency distribution with a zero-frequency leading class",
+      "required_mathematical_method": "Exclude the empty 16-18 class (frequency 0), take S = lower limit of first non-empty class (18) and L = upper limit of last non-empty class (28), then compute R = L - S.",
+      "quick_solution": "The class 16–18 has frequency 0, so it has no students. Smallest limit S = 18, largest limit L = 28. Range = 28 - 18 = 10 years.",
+      "understand_deeply": "This is a classic exam trap: blindly computing 28 - 16 = 12 is incorrect because zero students fall in the 16–18 interval. Always inspect the frequency row before picking S and L.",
+      "required_formulas": [
+        {
+          "label": "Range of grouped data",
+          "eq": "R = L - S",
+          "math": "R = L - S"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Observe that the first class interval 16–18 has frequency 0, so the lowest non-empty class is 18–20 and the highest is 26–28.",
+          "eq": "S = 18, L = 28",
+          "math": "S = 18, \\quad L = 28"
+        },
+        {
+          "explanation": "Compute Range R = L - S.",
+          "eq": "R = 28 - 18 = 10 years",
+          "math": "R = 28 - 18 = 10\\text{ years}"
+        }
+      ],
+      "final_answer": "10 years",
+      "final_answer_math": "10\\text{ years}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q27",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "27",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 8,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 89,
+        "pdf_page_local": 7,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_probability",
+        "verified_result": "2/5",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Statistics and Probability",
+      "concept": "Classical probability of a single random selection",
+      "required_mathematical_method": "Find total outcomes n(S) = 80 + 70 + 50 = 200 and favourable outcomes n(A) = 80, then simplify P(A) = 80/200.",
+      "quick_solution": "Total flowers n(S) = 80 + 70 + 50 = 200; yellow flowers n(A) = 80. P(yellow) = 80/200 = 2/5.",
+      "understand_deeply": "Always reduce probability fractions to lowest terms: dividing numerator and denominator of 80/200 by their HCF 40 gives 2/5 (= 0.4).",
+      "required_formulas": [
+        {
+          "label": "Classical probability",
+          "eq": "P(A) = n(A) / n(S)",
+          "math": "P(A) = \\dfrac{n(A)}{n(S)}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Find the total number of flowers in the basket.",
+          "eq": "n(S) = 80 + 70 + 50 = 200",
+          "math": "n(S) = 80 + 70 + 50 = 200"
+        },
+        {
+          "explanation": "Let A be the event of selecting a yellow flower: n(A) = 80. Compute P(A).",
+          "eq": "P(A) = 80 / 200 = 2 / 5",
+          "math": "P(A) = \\dfrac{80}{200} = \\dfrac{2}{5}"
+        }
+      ],
+      "final_answer": "2/5",
+      "final_answer_math": "\\dfrac{2}{5}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q28",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "28",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": true,
+      "chapter": 2,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 89,
+        "pdf_page_local": 7,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_exact_radical_ap",
+        "verified_result": "Yes (AP), d = sqrt(2)",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Numbers and Sequences",
+      "concept": "Testing an Arithmetic Progression involving radicals",
+      "required_mathematical_method": "Simplify each radical to multiples of sqrt(2), compute consecutive differences t2 - t1, t3 - t2, t4 - t3, t5 - t4, and confirm they are equal.",
+      "quick_solution": "Simplifying gives sqrt(2), 2*sqrt(2), 3*sqrt(2), 4*sqrt(2), 5*sqrt(2), ... Each consecutive difference equals sqrt(2), so it IS an A.P. with common difference d = sqrt(2).",
+      "understand_deeply": "Students often mistakenly subtract the numbers inside the radicals (8 - 2 = 6 vs 18 - 8 = 10) and falsely say 'not an AP'. Always simplify surds into like radicals first: sqrt(8) = 2*sqrt(2), sqrt(18) = 3*sqrt(2), etc.",
+      "required_formulas": [
+        {
+          "label": "AP condition",
+          "eq": "t_2 - t_1 = t_3 - t_2 = ... = d",
+          "math": "t_2 - t_1 = t_3 - t_2 = t_4 - t_3 = d"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Simplify each radical term in the sequence.",
+          "eq": "t1 = sqrt(2), t2 = sqrt(8) = 2*sqrt(2), t3 = sqrt(18) = 3*sqrt(2), t4 = sqrt(32) = 4*sqrt(2), t5 = sqrt(50) = 5*sqrt(2)",
+          "math": "\\begin{aligned} t_1 &= \\sqrt{2}, \\quad t_2 = \\sqrt{8} = 2\\sqrt{2}, \\quad t_3 = \\sqrt{18} = 3\\sqrt{2} \\\\ t_4 &= \\sqrt{32} = 4\\sqrt{2}, \\quad t_5 = \\sqrt{50} = 5\\sqrt{2} \\end{aligned}"
+        },
+        {
+          "explanation": "Check consecutive differences.",
+          "eq": "t2 - t1 = 2*sqrt(2) - sqrt(2) = sqrt(2); t3 - t2 = 3*sqrt(2) - 2*sqrt(2) = sqrt(2); t4 - t3 = sqrt(2); t5 - t4 = sqrt(2)",
+          "math": "t_2 - t_1 = t_3 - t_2 = t_4 - t_3 = t_5 - t_4 = \\sqrt{2}"
+        },
+        {
+          "explanation": "Conclude that the sequence is an A.P. with common difference d = sqrt(2).",
+          "eq": "Yes, it is an A.P.; d = sqrt(2)",
+          "math": "\\text{Yes, it is an A.P. with } d = \\sqrt{2}"
+        }
+      ],
+      "final_answer": "Yes, it is an A.P. with common difference d = sqrt(2)",
+      "final_answer_math": "\\text{Yes (A.P.), } d = \\sqrt{2}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q33",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "33",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 3,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 91,
+        "pdf_page_local": 9,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 3.70"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_exact_matrix_transpose",
+        "verified_result": "(AB)^T = B^T A^T = [[0,5],[9,-4]]",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Algebra",
+      "concept": "Reversal law of matrix transpose: (AB)^T = B^T A^T",
+      "required_mathematical_method": "Compute AB (2x2) and take its transpose for LHS; find B^T (2x3) and A^T (3x2), multiply B^T A^T for RHS, and verify equality.",
+      "quick_solution": "AB = [[0, 9], [5, -4]], so (AB)^T = [[0, 5], [9, -4]]. B^T = [[2, -1, 0], [-1, 4, 2]], A^T = [[1, 2], [2, -1], [1, 1]], giving B^T A^T = [[0, 5], [9, -4]]. Hence (AB)^T = B^T A^T.",
+      "understand_deeply": "Check matrix dimensions at every step: A is 2x3 and B is 3x2, so AB is 2x2 and (AB)^T is 2x2. On the RHS, B^T is 2x3 and A^T is 3x2, so B^T A^T is also 2x2 (whereas A^T B^T would be 3x3!).",
+      "required_formulas": [
+        {
+          "label": "Transpose reversal property",
+          "eq": "(AB)^T = B^T A^T",
+          "math": "(AB)^T = B^T A^T"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Compute AB (2x3 multiplied by 3x2 gives a 2x2 matrix).",
+          "eq": "AB = [[1*2+2*(-1)+1*0, 1*(-1)+2*4+1*2], [2*2+(-1)*(-1)+1*0, 2*(-1)+(-1)*4+1*2]] = [[0, 9], [5, -4]]",
+          "math": "AB = \\begin{pmatrix} 1 & 2 & 1 \\\\ 2 & -1 & 1 \\end{pmatrix}\\begin{pmatrix} 2 & -1 \\\\ -1 & 4 \\\\ 0 & 2 \\end{pmatrix} = \\begin{pmatrix} 2-2+0 & -1+8+2 \\\\ 4+1+0 & -2-4+2 \\end{pmatrix} = \\begin{pmatrix} 0 & 9 \\\\ 5 & -4 \\end{pmatrix}"
+        },
+        {
+          "explanation": "Take the transpose of AB to obtain the LHS.",
+          "eq": "(AB)^T = [[0, 5], [9, -4]]",
+          "math": "\\text{LHS} = (AB)^T = \\begin{pmatrix} 0 & 5 \\\\ 9 & -4 \\end{pmatrix} \\quad \\text{--- (1)}"
+        },
+        {
+          "explanation": "Write B^T and A^T and compute the product B^T A^T for the RHS.",
+          "eq": "B^T = [[2,-1,0],[-1,4,2]], A^T = [[1,2],[2,-1],[1,1]]; B^T A^T = [[0, 5], [9, -4]]",
+          "math": "\\text{RHS} = B^T A^T = \\begin{pmatrix} 2 & -1 & 0 \\\\ -1 & 4 & 2 \\end{pmatrix}\\begin{pmatrix} 1 & 2 \\\\ 2 & -1 \\\\ 1 & 1 \\end{pmatrix} = \\begin{pmatrix} 2-2+0 & 4+1+0 \\\\ -1+8+2 & -2-4+2 \\end{pmatrix} = \\begin{pmatrix} 0 & 5 \\\\ 9 & -4 \\end{pmatrix} \\quad \\text{--- (2)}"
+        },
+        {
+          "explanation": "From (1) and (2), (AB)^T = B^T A^T; hence verified.",
+          "eq": "(AB)^T = B^T A^T",
+          "math": "\\therefore\\; (AB)^T = B^T A^T"
+        }
+      ],
+      "final_answer": "Verified: (AB)^T = B^T A^T = [[0, 5], [9, -4]]",
+      "final_answer_math": "(AB)^T = B^T A^T = \\begin{pmatrix} 0 & 5 \\\\ 9 & -4 \\end{pmatrix}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q34",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "34",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 4,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "geometry_theorem_figure",
+        "elements": [
+          "Triangle ABC",
+          "Internal bisector AD to BC",
+          "BA produced to E",
+          "Line CE parallel to DA",
+          "Equal angle marks at BAD, DAC, AEC, ACE"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 91,
+        "pdf_page_local": 9,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": "Theorem 3 (Ch 4)"
+      },
+      "mathematical_verification_evidence": {
+        "method": "structured_formal_proof_check",
+        "verified_result": "Angle Bisector Theorem formal proof components verified (Statement, Given, To Prove, Construction/Similarity, QED)",
+        "proof_type": "reasoning_evidence_requires_human_review",
+        "note": "Formal synthetic geometry proof; requires human pedagogical sign-off."
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Geometry",
+      "concept": "Angle Bisector Theorem (statement and formal proof)",
+      "required_mathematical_method": "Write Statement, Diagram, Given, To Prove, Construction (CE || DA meeting BA produced at E), and Proof using Thales Theorem and isosceles triangle ACE.",
+      "quick_solution": "Statement: The internal bisector of an angle of a triangle divides the opposite side internally in the ratio of the corresponding sides containing the angle (AB/AC = BD/DC). Construct CE || DA meeting BA produced at E; show triangle ACE is isosceles (AE = AC) using alternate/corresponding angles, then apply Thales Theorem in triangle BCE to get BA/AE = BD/DC, hence AB/AC = BD/DC.",
+      "understand_deeply": "The auxiliary parallel line CE || DA converts the angle-bisector condition into a parallel-lines condition so Thales Theorem applies directly in triangle BCE, while the equal angles at A transfer to triangle ACE proving AE = AC.",
+      "required_formulas": [
+        {
+          "label": "Angle Bisector Theorem",
+          "eq": "AB / AC = BD / DC",
+          "math": "\\dfrac{AB}{AC} = \\dfrac{BD}{DC}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Statement: The internal bisector of an angle of a triangle divides the opposite side internally in the ratio of the corresponding sides containing the angle.",
+          "eq": "In triangle ABC, if AD bisects angle A, then AB/AC = BD/DC",
+          "math": "\\text{If } AD \\text{ bisects } \\angle A \\text{ in } \\triangle ABC, \\text{ then } \\dfrac{AB}{AC} = \\dfrac{BD}{DC}"
+        },
+        {
+          "explanation": "Given: In triangle ABC, AD is the internal bisector of angle A meeting BC at D. To prove: AB/AC = BD/DC. Construction: Draw CE || DA meeting BA produced at E.",
+          "eq": "Construction: CE || DA meeting BA produced at E",
+          "math": "\\text{Construct } CE \\parallel DA \\text{ meeting } BA \\text{ produced at } E"
+        },
+        {
+          "explanation": "Show AE = AC: Since DA || CE, angle BAD = angle AEC (corresponding angles) and angle DAC = angle ACE (alternate interior angles). Since angle BAD = angle DAC, we get angle AEC = angle ACE, so triangle ACE is isosceles and AE = AC.",
+          "eq": "angle AEC = angle ACE => AE = AC",
+          "math": "\\angle AEC = \\angle ACE \\implies AE = AC"
+        },
+        {
+          "explanation": "Apply Thales Theorem in triangle BCE (with DA || CE) and substitute AE = AC.",
+          "eq": "BA / AE = BD / DC => AB / AC = BD / DC",
+          "math": "\\dfrac{BA}{AE} = \\dfrac{BD}{DC} \\implies \\dfrac{AB}{AC} = \\dfrac{BD}{DC}"
+        }
+      ],
+      "final_answer": "Hence proved: AB / AC = BD / DC (Angle Bisector Theorem).",
+      "final_answer_math": "\\dfrac{AB}{AC} = \\dfrac{BD}{DC}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q36",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "36",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 5,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 91,
+        "pdf_page_local": 9,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 5.29"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_intercept_solver",
+        "verified_result": "4x + 3y - 12 = 0",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Coordinate Geometry",
+      "concept": "Intercept form of a straight line with sum-of-intercepts constraint",
+      "required_mathematical_method": "Use x/a + y/b = 1 with b = 7 - a (a > 0, b > 0), substitute (-3, 8) to form a quadratic in a, reject the non-positive root, and simplify.",
+      "quick_solution": "With b = 7 - a and (-3, 8) on x/a + y/b = 1: -3/a + 8/(7-a) = 1 => a^2 + 4a - 21 = 0 => (a+7)(a-3) = 0. Since intercepts are positive, a = 3, b = 4. Equation: x/3 + y/4 = 1 => 4x + 3y - 12 = 0.",
+      "understand_deeply": "Always re-check the sign condition in the problem statement: a = -7 is rejected specifically because the question specifies POSITIVE intercepts on the coordinate axes. Verify (-3, 8): 4(-3) + 3(8) - 12 = -12 + 24 - 12 = 0.",
+      "required_formulas": [
+        {
+          "label": "Intercept form of a line",
+          "eq": "x/a + y/b = 1",
+          "math": "\\dfrac{x}{a} + \\dfrac{y}{b} = 1"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Let the positive x- and y-intercepts be a and b, so a + b = 7 => b = 7 - a (with a > 0, b > 0).",
+          "eq": "x/a + y/(7 - a) = 1",
+          "math": "\\dfrac{x}{a} + \\dfrac{y}{7 - a} = 1"
+        },
+        {
+          "explanation": "Substitute the point (-3, 8) and clear denominators.",
+          "eq": "-3/a + 8/(7 - a) = 1 => -3(7 - a) + 8a = a(7 - a) => -21 + 11a = 7a - a^2",
+          "math": "\\begin{aligned} \\dfrac{-3}{a} + \\dfrac{8}{7 - a} &= 1 \\\\ -3(7 - a) + 8a &= a(7 - a) \\\\ a^2 + 4a - 21 &= 0 \\end{aligned}"
+        },
+        {
+          "explanation": "Factorize and select the positive intercept.",
+          "eq": "(a + 7)(a - 3) = 0 => a = 3 (since a > 0); b = 7 - 3 = 4",
+          "math": "(a + 7)(a - 3) = 0 \\implies a = 3 \\text{ (since } a > 0\\text{)}, \\quad b = 7 - 3 = 4"
+        },
+        {
+          "explanation": "Write the straight line equation in standard form.",
+          "eq": "x/3 + y/4 = 1 => 4x + 3y - 12 = 0",
+          "math": "\\dfrac{x}{3} + \\dfrac{y}{4} = 1 \\implies 4x + 3y - 12 = 0"
+        }
+      ],
+      "final_answer": "4x + 3y - 12 = 0",
+      "final_answer_math": "4x + 3y - 12 = 0"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q39",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "39",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 7,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 92,
+        "pdf_page_local": 10,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 7.29"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_volume_conservation",
+        "verified_result": "512 spheres",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Mensuration",
+      "concept": "Recasting a sphere into smaller spheres (volume conservation)",
+      "required_mathematical_method": "Equate total volume of n small spheres (radius r = 2 cm) to volume of large sphere (radius R = 16 cm); cancel (4/3)*pi to obtain n = (R/r)^3.",
+      "quick_solution": "n = [(4/3)*pi*16^3] / [(4/3)*pi*2^3] = (16/2)^3 = 8^3 = 512 small spheres.",
+      "understand_deeply": "Because volume scales with the cube of radius, halving or dividing radius by 8 multiplies the count by 8^3 = 512. Cancelling (4/3)*pi before multiplying keeps arithmetic clean and exact.",
+      "required_formulas": [
+        {
+          "label": "Volume of a sphere",
+          "eq": "V = (4/3)*pi*r^3",
+          "math": "V = \\dfrac{4}{3}\\pi r^3"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Identify radii: large sphere R = 16 cm, each small sphere r = 2 cm.",
+          "eq": "R = 16 cm, r = 2 cm",
+          "math": "R = 16\\text{ cm}, \\quad r = 2\\text{ cm}"
+        },
+        {
+          "explanation": "By volume conservation, divide the volume of the large sphere by the volume of one small sphere.",
+          "eq": "n = ((4/3)*pi*R^3) / ((4/3)*pi*r^3) = (16/2)^3 = 8^3 = 512",
+          "math": "n = \\dfrac{\\frac{4}{3}\\pi R^3}{\\frac{4}{3}\\pi r^3} = \\left(\\dfrac{16}{2}\\right)^3 = 8^3 = 512"
+        }
+      ],
+      "final_answer": "512 small spheres",
+      "final_answer_math": "512\\text{ spheres}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q42",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "42",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": true,
+      "chapter": 3,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 92,
+        "pdf_page_local": 10,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_exact_discriminant",
+        "verified_result": "Delta = -24 < 0 (No real roots)",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Algebra",
+      "concept": "Nature of roots of a quadratic equation via the discriminant",
+      "required_mathematical_method": "Expand all three squares, simplify to standard form 3x^2 - 12x + 14 = 0, compute discriminant Delta = b^2 - 4ac, and classify the roots.",
+      "quick_solution": "Expanding gives (x^2-2x+1)+(x^2-4x+4)+(x^2-6x+9) = 3x^2 - 12x + 14 = 0. Here a=3, b=-12, c=14, so Delta = (-12)^2 - 4(3)(14) = 144 - 168 = -24 < 0. Therefore, the equation has no real roots.",
+      "understand_deeply": "Intuitively, a sum of three squares of real numbers can equal 0 only if all three are simultaneously 0, which would require x = 1, x = 2, and x = 3 at the same time — impossible! Completing the square gives 3(x - 2)^2 + 2 = 0 >= 2 > 0, confirming no real roots.",
+      "required_formulas": [
+        {
+          "label": "Discriminant",
+          "eq": "Delta = b^2 - 4ac",
+          "math": "\\Delta = b^2 - 4ac"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Expand each squared binomial using (a - b)^2 = a^2 - 2ab + b^2.",
+          "eq": "(x^2 - 2x + 1) + (x^2 - 4x + 4) + (x^2 - 6x + 9) = 0",
+          "math": "(x^2 - 2x + 1) + (x^2 - 4x + 4) + (x^2 - 6x + 9) = 0"
+        },
+        {
+          "explanation": "Combine like terms to obtain the standard quadratic form.",
+          "eq": "3x^2 - 12x + 14 = 0 (a = 3, b = -12, c = 14)",
+          "math": "3x^2 - 12x + 14 = 0 \\implies a = 3,\\; b = -12,\\; c = 14"
+        },
+        {
+          "explanation": "Compute the discriminant Delta = b^2 - 4ac.",
+          "eq": "Delta = (-12)^2 - 4(3)(14) = 144 - 168 = -24 < 0",
+          "math": "\\Delta = (-12)^2 - 4(3)(14) = 144 - 168 = -24 < 0"
+        },
+        {
+          "explanation": "Since Delta < 0, conclude that the equation has no real roots (roots are imaginary / non-real).",
+          "eq": "Delta < 0 => no real roots",
+          "math": "\\Delta < 0 \\implies \\text{No real roots}"
+        }
+      ],
+      "final_answer": "No real roots (Delta = -24 < 0)",
+      "final_answer_math": "\\Delta = -24 < 0 \\implies \\text{No real roots}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q43a",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "43(a)",
+      "part": "Part IV",
+      "marks": 8,
+      "compulsory": false,
+      "chapter": 4,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "geometric_construction_triangle_bisector",
+        "elements": [
+          "Rough diagram",
+          "Base BC=8 cm",
+          "Ray BE at 60 deg below BC",
+          "Perpendicular BF to BE",
+          "Perpendicular bisector XY meeting BF at O and minor arc at I",
+          "Circle(O, OB)",
+          "Point D at BD=6 cm",
+          "Ray ID extended to A on major arc",
+          "Triangle ABC"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 93,
+        "pdf_page_local": 11,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 4.19"
+      },
+      "mathematical_verification_evidence": {
+        "method": "structured_formal_proof_check",
+        "verified_result": "Triangle Construction (BC=8, A=60, BD=6) formal proof components verified (Statement, Given, To Prove, Construction/Similarity, QED)",
+        "proof_type": "reasoning_evidence_requires_human_review",
+        "note": "Compass-and-straightedge construction; requires human diagram review."
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Geometry",
+      "concept": "Construction of triangle given base, vertical angle, and angle-bisector foot",
+      "required_mathematical_method": "Draw BC = 8 cm, construct the circular arc containing vertical angle 60° (via angle CBE = 60°, BF perpendicular to BE, perpendicular bisector of BC meeting BF at O), mark D on BC with BD = 6 cm, locate lowest arc midpoint I on the perpendicular bisector below BC, join ID and extend to meet the major arc at A, then join AB and AC.",
+      "quick_solution": "Draw BC = 8 cm; construct the circumcircle with chord BC subtending 60° (centre O = intersection of perpendicular to 60° ray at B and perpendicular bisector of BC). Mark D on BC with BD = 6 cm. Let the perpendicular bisector cut the minor arc BC at I. Draw ray ID to cut the major arc at A. Join AB and AC to obtain the required triangle ABC.",
+      "understand_deeply": "Why does ray ID locate vertex A? Because I is the midpoint of minor arc BC, equal arcs BI = IC subtend equal inscribed angles angle BAI = angle IAC at ANY point A on the major arc! Therefore AD automatically bisects angle A while angle BAC = 60° by the alternate segment theorem.",
+      "required_formulas": [
+        {
+          "label": "Inscribed angle & bisector property",
+          "eq": "Angle bisector of angle A passes through midpoint I of arc BC",
+          "math": "\\angle BAC = 60^\\circ,\\quad BD = 6\\text{ cm},\\quad DC = 2\\text{ cm}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Draw a rough diagram of triangle ABC with BC = 8 cm, angle A = 60°, and bisector AD meeting BC at D with BD = 6 cm.",
+          "eq": "Rough diagram: BC = 8 cm, angle A = 60 deg, BD = 6 cm",
+          "math": "BC = 8\\text{ cm},\\quad \\angle A = 60^\\circ,\\quad BD = 6\\text{ cm}"
+        },
+        {
+          "explanation": "Step 1–3: Draw BC = 8 cm. At B, draw ray BE below BC with angle CBE = 60°, and draw BF perpendicular to BE (angle EBF = 90°).",
+          "eq": "angle CBE = 60 deg, BF perpendicular to BE",
+          "math": "\\angle CBE = 60^\\circ, \\quad BF \\perp BE"
+        },
+        {
+          "explanation": "Step 4–5: Draw the perpendicular bisector XY of BC intersecting BC at G and BF at O. With O as centre and OB as radius, draw a circle; let XY meet the lower (minor) arc at I.",
+          "eq": "Circle(O, OB); XY meets minor arc BC at I",
+          "math": "\\text{Circle}(O, OB), \\quad XY \\cap \\text{minor arc } BC = \\{I\\}"
+        },
+        {
+          "explanation": "Step 6–7: Mark D on BC such that BD = 6 cm. Join I and D and extend ray ID to intersect the upper (major) arc at A. Join AB and AC. Triangle ABC is the required triangle.",
+          "eq": "BD = 6 cm; ray ID meets major arc at A; join AB, AC",
+          "math": "BD = 6\\text{ cm} \\implies \\triangle ABC \\text{ constructed}"
+        }
+      ],
+      "final_answer": "Triangle ABC constructed with BC = 8 cm, angle A = 60°, and internal angle bisector AD meeting BC at BD = 6 cm.",
+      "final_answer_math": "\\triangle ABC:\\; BC = 8\\text{ cm},\\; \\angle A = 60^\\circ,\\; BD = 6\\text{ cm}"
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q44b",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "44(b)",
+      "part": "Part IV",
+      "marks": 8,
+      "compulsory": false,
+      "chapter": 3,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "direct_variation_graph",
+        "elements": [
+          "X-axis: Time (hours), 1 cm = 1 hr",
+          "Y-axis: Distance (km), 1 cm = 50 km",
+          "Line y=50x through (0,0) and (6,300)",
+          "Dashed lookup lines at (1.5, 75) and (6, 300)"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 93,
+        "pdf_page_local": 11,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 3.47"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_direct_variation",
+        "verified_result": "k=50 km/hr, d(90min)=75 km, t(300km)=6 hr",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Algebra",
+      "concept": "Graph of direct variation (distance–time graph)",
+      "required_mathematical_method": "Tabulate distance y = 50x (in km) against time x (in hours), plot the straight line through the origin, identify k = y/x = 50, convert 90 minutes = 1.5 hours to read y = 75 km, and read x = 6 hours for y = 300 km.",
+      "quick_solution": "Direct variation y = 50x (time x in hours, distance y in km). Table: (1,50), (2,100), (3,150), (4,200), (5,250), (6,300). (i) Constant of variation k = 50 (km/hr) [or 50/60 = 5/6 km/min if time is in minutes]. (ii) In 90 min (= 1.5 hr), distance = 75 km. (iii) Time for 300 km = 6 hours (360 minutes).",
+      "understand_deeply": "Always state your x-axis unit clearly! In Samacheer Kalvi Example 3.47, using x in minutes gives k = 50/60 = 5/6 km/min (table: 60 min -> 50 km, 120 -> 100, ..., 360 -> 300), while using x in hours gives k = 50 km/hr (table: 1 hr -> 50 km, ..., 6 hr -> 300 km). Both give identical physical answers: 75 km and 6 hours (360 min).",
+      "required_formulas": [
+        {
+          "label": "Direct variation",
+          "eq": "y = kx => d = 50t",
+          "math": "y = kx \\implies d = 50t"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Set up the direct variation table with time x (hours) and distance y = 50x (km).",
+          "eq": "x (hr): 1, 2, 3, 4, 5, 6 | y (km): 50, 100, 150, 200, 250, 300",
+          "math": "\\begin{array}{|c|c|c|c|c|c|c|}\\hline x\\text{ (hr)} & 1 & 2 & 3 & 4 & 5 & 6 \\\\ \\hline y\\text{ (km)} & 50 & 100 & 150 & 200 & 250 & 300 \\\\ \\hline \\end{array}"
+        },
+        {
+          "explanation": "Plot points (1,50), (2,100), ..., (6,300) using scale X-axis: 1 cm = 1 hr, Y-axis: 1 cm = 50 km, and join them with a straight line through (0, 0).",
+          "eq": "Linear graph y = 50x through (0, 0)",
+          "math": "y = 50x"
+        },
+        {
+          "explanation": "(i) Find the constant of variation k = y/x.",
+          "eq": "k = 50/1 = 50 km/hr (or 5/6 km/min in minutes)",
+          "math": "k = \\dfrac{y}{x} = \\dfrac{50}{1} = 50\\text{ km/hr} \\quad \\left(\\text{or } \\dfrac{5}{6}\\text{ km/min}\\right)"
+        },
+        {
+          "explanation": "(ii) For 90 minutes = 1.5 hours, read y from the graph (and verify y = 50 * 1.5 = 75 km).",
+          "eq": "x = 90/60 = 1.5 hr => y = 50 * 1.5 = 75 km",
+          "math": "x = \\dfrac{90}{60} = 1.5\\text{ hr} \\implies y = 50 \\times 1.5 = 75\\text{ km}"
+        },
+        {
+          "explanation": "(iii) For distance y = 300 km, read x from the graph (and verify x = 300/50 = 6 hours).",
+          "eq": "y = 300 km => x = 300 / 50 = 6 hours (360 minutes)",
+          "math": "y = 300\\text{ km} \\implies x = \\dfrac{300}{50} = 6\\text{ hours}"
+        }
+      ],
+      "final_answer": "(i) k = 50 km/hr (or 5/6 km/min); (ii) 75 km; (iii) 6 hours (360 minutes)",
+      "final_answer_math": "\\text{(i) } k = 50\\text{ km/hr},\\quad \\text{(ii) } 75\\text{ km},\\quad \\text{(iii) } 6\\text{ hours}"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q10",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "10",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter": 6,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 80,
+        "pdf_page_local": 4,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_algebraic_identity",
+        "verified_result": "(a) 2",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Trigonometry",
+      "concept": "Algebraic squaring of reciprocal trigonometric sum",
+      "required_mathematical_method": "Square both sides of tan theta + cot theta = 2 and use tan theta * cot theta = 1.",
+      "quick_solution": "Option (a) 2. Squaring tan theta + cot theta = 2 gives tan^2 theta + cot^2 theta + 2(1) = 4, so tan^2 theta + cot^2 theta = 2.",
+      "understand_deeply": "Since tan theta * cot theta = 1, the cross term 2*tan theta*cot theta simplifies to 2. (Also note tan theta + 1/tan theta = 2 implies tan theta = 1, so theta = 45° and 1^2 + 1^2 = 2.)",
+      "required_formulas": [
+        {
+          "label": "Reciprocal product",
+          "eq": "tan(theta) * cot(theta) = 1",
+          "math": "\\tan\\theta \\cdot \\cot\\theta = 1"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Square both sides of tan theta + cot theta = 2 and apply tan theta * cot theta = 1.",
+          "eq": "(tan theta + cot theta)^2 = 4 => tan^2 theta + cot^2 theta + 2 = 4 => tan^2 theta + cot^2 theta = 2",
+          "math": "(\\tan\\theta + \\cot\\theta)^2 = 4 \\implies \\tan^2\\theta + \\cot^2\\theta + 2(1) = 4 \\implies \\tan^2\\theta + \\cot^2\\theta = 2"
+        }
+      ],
+      "final_answer": "(a) 2",
+      "final_answer_math": "\\text{(a) } 2"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q13",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "13",
+      "part": "Part I",
+      "marks": 1,
+      "compulsory": true,
+      "chapter": 8,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 81,
+        "pdf_page_local": 5,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_variance_and_sd",
+        "verified_result": "(b) 2",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Statistics and Probability",
+      "concept": "Standard deviation from direct summation formula",
+      "required_mathematical_method": "Substitute sum(x^2) = 140, sum(x) = 28, n = 7 into sigma = sqrt((sum x^2)/n - (sum x / n)^2).",
+      "quick_solution": "Option (b) 2. sigma = sqrt(140/7 - (28/7)^2) = sqrt(20 - 16) = sqrt(4) = 2.",
+      "understand_deeply": "Remember to take the square root at the end: 20 - 16 = 4 is the variance (sigma^2), whereas standard deviation is sigma = sqrt(4) = 2. Picking (a) 4 is the classic variance-vs-SD mistake.",
+      "required_formulas": [
+        {
+          "label": "Standard deviation (direct method)",
+          "eq": "sigma = sqrt(sum(x^2)/n - (sum(x)/n)^2)",
+          "math": "\\sigma = \\sqrt{\\dfrac{\\sum x^2}{n} - \\left(\\dfrac{\\sum x}{n}\\right)^2}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Substitute sum(x^2) = 140, sum(x) = 28, n = 7 into the direct SD formula.",
+          "eq": "sigma = sqrt(140/7 - (28/7)^2) = sqrt(20 - 4^2) = sqrt(20 - 16) = sqrt(4) = 2",
+          "math": "\\sigma = \\sqrt{\\dfrac{140}{7} - \\left(\\dfrac{28}{7}\\right)^2} = \\sqrt{20 - 16} = \\sqrt{4} = 2"
+        }
+      ],
+      "final_answer": "(b) 2",
+      "final_answer_math": "\\text{(b) } 2"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q16",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "16",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 1,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 82,
+        "pdf_page_local": 6,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 1.6"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_domain_coverage_check",
+        "verified_result": "Not a function (4 unmapped)",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Relations and Functions",
+      "concept": "Testing whether a relation is a function",
+      "required_mathematical_method": "Check whether every element of domain X = {-5, 1, 3, 4} has a unique image in Y under R.",
+      "quick_solution": "No, R is not a function from X to Y because the element 4 in X has no image in Y.",
+      "understand_deeply": "Two elements (-5 and 1) mapping to the same image 'a' is completely allowed in a function; what disqualifies R is that 4 in domain X is left unmapped.",
+      "required_formulas": [
+        {
+          "label": "Function definition",
+          "eq": "Every x in X must have a unique image y in Y",
+          "math": "\\forall x \\in X,\\; \\exists!\\, y \\in Y \\text{ such that } (x, y) \\in R"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "List the images of elements of X = {-5, 1, 3, 4} under R = {(-5, a), (1, a), (3, b)}.",
+          "eq": "-5 -> a, 1 -> a, 3 -> b; 4 has no image in Y",
+          "math": "-5 \\mapsto a,\\quad 1 \\mapsto a,\\quad 3 \\mapsto b,\\quad 4 \\text{ has no image in } Y"
+        },
+        {
+          "explanation": "Conclude that R is not a function from X to Y because 4 in X is not associated with any element in Y.",
+          "eq": "R is not a function from X to Y",
+          "math": "4 \\in X \\text{ has no image in } Y \\implies R \\text{ is not a function}"
+        }
+      ],
+      "final_answer": "No, R is not a function from X to Y (4 in X has no image in Y).",
+      "final_answer_math": "\\text{Not a function } (4 \\in X \\text{ has no image})"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q18",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "18",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 2,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 82,
+        "pdf_page_local": 6,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 2.49"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_infinite_gp_sum",
+        "verified_result": "27/2",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Numbers and Sequences",
+      "concept": "Sum to infinity of a convergent geometric series",
+      "required_mathematical_method": "Identify a = 9 and common ratio r = 3/9 = 1/3 (|r| < 1), then apply S_inf = a / (1 - r).",
+      "quick_solution": "a = 9, r = 3/9 = 1/3 (< 1). S_inf = 9 / (1 - 1/3) = 9 / (2/3) = 27/2 (= 13.5).",
+      "understand_deeply": "Because |r| = 1/3 < 1, the terms shrink toward zero fast enough for the infinite sum to converge to a finite exact limit 27/2.",
+      "required_formulas": [
+        {
+          "label": "Sum to infinity of GP",
+          "eq": "S_inf = a / (1 - r), |r| < 1",
+          "math": "S_{\\infty} = \\dfrac{a}{1 - r}, \\quad |r| < 1"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Identify the first term a and common ratio r of 9 + 3 + 1 + ...",
+          "eq": "a = 9, r = 3/9 = 1/3 (|r| < 1)",
+          "math": "a = 9, \\quad r = \\dfrac{3}{9} = \\dfrac{1}{3} \\quad (|r| < 1)"
+        },
+        {
+          "explanation": "Substitute into S_inf = a / (1 - r).",
+          "eq": "S_inf = 9 / (1 - 1/3) = 9 / (2/3) = 27/2",
+          "math": "S_{\\infty} = \\dfrac{9}{1 - \\frac{1}{3}} = \\dfrac{9}{\\frac{2}{3}} = \\dfrac{27}{2}"
+        }
+      ],
+      "final_answer": "27/2 (or 13.5)",
+      "final_answer_math": "\\dfrac{27}{2}"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q19",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "19",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 3,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 82,
+        "pdf_page_local": 6,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 3.13(ii)"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_rational_cancellation",
+        "verified_result": "(x - 4)/(x + 4)",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Algebra",
+      "concept": "Reducing a rational expression to lowest form",
+      "required_mathematical_method": "Factorize numerator using difference of squares and denominator as a perfect square, then cancel the common factor (x + 4).",
+      "quick_solution": "(x^2 - 16)/(x^2 + 8x + 16) = [(x - 4)(x + 4)] / (x + 4)^2 = (x - 4)/(x + 4), for x != -4.",
+      "understand_deeply": "Never cancel x^2 or 16 across addition/subtraction signs! Always factorize numerator and denominator completely before cancelling common multiplicative factors.",
+      "required_formulas": [
+        {
+          "label": "Algebraic identities",
+          "eq": "a^2 - b^2 = (a-b)(a+b), (a+b)^2 = a^2 + 2ab + b^2",
+          "math": "a^2 - b^2 = (a - b)(a + b), \\quad (a + b)^2 = a^2 + 2ab + b^2"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Factorize numerator x^2 - 16 and denominator x^2 + 8x + 16.",
+          "eq": "x^2 - 16 = (x - 4)(x + 4); x^2 + 8x + 16 = (x + 4)^2",
+          "math": "\\dfrac{x^2 - 16}{x^2 + 8x + 16} = \\dfrac{(x - 4)(x + 4)}{(x + 4)^2}"
+        },
+        {
+          "explanation": "Cancel the common factor (x + 4) (valid for x != -4).",
+          "eq": "= (x - 4) / (x + 4)",
+          "math": "= \\dfrac{x - 4}{x + 4} \\quad (x \\neq -4)"
+        }
+      ],
+      "final_answer": "(x - 4) / (x + 4)",
+      "final_answer_math": "\\dfrac{x - 4}{x + 4}"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q22",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "22",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 4,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 83,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 4.13"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_converse_thales_ratio",
+        "verified_result": "AD/DB = AE/EC = 1/3 => DE || BC",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Geometry",
+      "concept": "Converse of Thales Theorem (proving DE || BC)",
+      "required_mathematical_method": "Compute DB = AB - AD and EC = AC - AE, compare AD/DB with AE/EC (or AD/AB with AE/AC), and invoke the converse of Thales Theorem.",
+      "quick_solution": "DB = 5.6 - 1.4 = 4.2 cm and EC = 7.2 - 1.8 = 5.4 cm. AD/DB = 1.4/4.2 = 1/3 and AE/EC = 1.8/5.4 = 1/3. Since AD/DB = AE/EC, by converse of Thales Theorem, DE || BC.",
+      "understand_deeply": "You can also check the whole-side ratios directly: AD/AB = 1.4/5.6 = 1/4 and AE/AC = 1.8/7.2 = 1/4. Both methods are valid and confirm DE || BC.",
+      "required_formulas": [
+        {
+          "label": "Converse of Thales Theorem",
+          "eq": "If AD/DB = AE/EC, then DE || BC",
+          "math": "\\dfrac{AD}{DB} = \\dfrac{AE}{EC} \\implies DE \\parallel BC"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Find the remaining segments DB and EC.",
+          "eq": "DB = AB - AD = 5.6 - 1.4 = 4.2 cm; EC = AC - AE = 7.2 - 1.8 = 5.4 cm",
+          "math": "DB = 5.6 - 1.4 = 4.2\\text{ cm}, \\quad EC = 7.2 - 1.8 = 5.4\\text{ cm}"
+        },
+        {
+          "explanation": "Compare the ratios AD/DB and AE/EC.",
+          "eq": "AD/DB = 1.4/4.2 = 1/3; AE/EC = 1.8/5.4 = 1/3",
+          "math": "\\dfrac{AD}{DB} = \\dfrac{1.4}{4.2} = \\dfrac{1}{3}, \\qquad \\dfrac{AE}{EC} = \\dfrac{1.8}{5.4} = \\dfrac{1}{3}"
+        },
+        {
+          "explanation": "Since AD/DB = AE/EC, by converse of Thales Theorem, DE || BC.",
+          "eq": "AD/DB = AE/EC => DE || BC",
+          "math": "\\dfrac{AD}{DB} = \\dfrac{AE}{EC} \\implies DE \\parallel BC"
+        }
+      ],
+      "final_answer": "Proved: DE || BC (since AD/DB = AE/EC = 1/3)",
+      "final_answer_math": "DE \\parallel BC"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q23",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "23",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 5,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 83,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 5.9(ii)"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_vertical_slope_check",
+        "verified_result": "undefined (dx = 0)",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Coordinate Geometry",
+      "concept": "Slope of a vertical line (undefined slope)",
+      "required_mathematical_method": "Apply m = (y2 - y1)/(x2 - x1); denominator becomes 0, so slope is undefined.",
+      "quick_solution": "m = (-6 - 10) / (14 - 14) = -16 / 0, which is undefined (vertical line x = 14 parallel to the Y-axis).",
+      "understand_deeply": "Do not confuse undefined slope with zero slope: horizontal lines have slope 0 (numerator 0), whereas vertical lines (same x-coordinate, here x = 14) have undefined slope (denominator 0).",
+      "required_formulas": [
+        {
+          "label": "Two-point slope formula",
+          "eq": "m = (y2 - y1) / (x2 - x1)",
+          "math": "m = \\dfrac{y_2 - y_1}{x_2 - x_1}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Substitute (x1, y1) = (14, 10) and (x2, y2) = (14, -6) into the slope formula.",
+          "eq": "m = (-6 - 10) / (14 - 14) = -16 / 0 (undefined)",
+          "math": "m = \\dfrac{-6 - 10}{14 - 14} = \\dfrac{-16}{0} \\implies \\text{undefined}"
+        }
+      ],
+      "final_answer": "The slope is undefined.",
+      "final_answer_math": "m \\text{ is undefined}"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q25",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "25",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 6,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 83,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 6.9"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_symbolic_trig_identity",
+        "verified_result": "LHS^2 - RHS^2 === 0 (for sin theta > 0)",
+        "proof_type": "symbolic_identity"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Trigonometry",
+      "concept": "Trigonometric identity via rationalization (repeated from 2024 Q23)",
+      "required_mathematical_method": "Multiply inside the square root by (1 + cos theta)/(1 + cos theta), replace 1 - cos^2 theta with sin^2 theta, and split into cosec theta + cot theta.",
+      "quick_solution": "LHS = sqrt(((1+cos theta)^2)/(1-cos^2 theta)) = sqrt(((1+cos theta)^2)/sin^2 theta) = (1+cos theta)/sin theta = cosec theta + cot theta = RHS.",
+      "understand_deeply": "This exact Example 6.9 identity appeared in both 2024 (Q23) and 2026 (Q25). Multiplying by the conjugate (1 + cos theta) eliminates the radical cleanly for 0 < theta < pi.",
+      "required_formulas": [
+        {
+          "label": "Pythagorean identity",
+          "eq": "1 - cos^2(theta) = sin^2(theta)",
+          "math": "1 - \\cos^2\\theta = \\sin^2\\theta"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Multiply numerator and denominator under the radical by (1 + cos theta).",
+          "eq": "LHS = sqrt((1 + cos theta)^2 / (1 - cos^2 theta))",
+          "math": "\\text{LHS} = \\sqrt{\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}\\cdot\\dfrac{1+\\cos\\theta}{1+\\cos\\theta}} = \\sqrt{\\dfrac{(1+\\cos\\theta)^2}{1-\\cos^2\\theta}}"
+        },
+        {
+          "explanation": "Use 1 - cos^2 theta = sin^2 theta, extract the square root (sin theta > 0), and split.",
+          "eq": "= (1 + cos theta)/sin theta = 1/sin theta + cos theta/sin theta = cosec theta + cot theta = RHS",
+          "math": "= \\dfrac{1+\\cos\\theta}{\\sin\\theta} = \\dfrac{1}{\\sin\\theta} + \\dfrac{\\cos\\theta}{\\sin\\theta} = \\operatorname{cosec}\\theta + \\cot\\theta = \\text{RHS}"
+        }
+      ],
+      "final_answer": "Proved: LHS = RHS = cosec theta + cot theta",
+      "final_answer_math": "\\sqrt{\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}} = \\operatorname{cosec}\\theta + \\cot\\theta"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q27",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "27",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": false,
+      "chapter": 8,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 83,
+        "pdf_page_local": 7,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 8.18"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_sample_space_enumeration",
+        "verified_result": "1/4",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Statistics and Probability",
+      "concept": "Compound experiment sample space (die and coin)",
+      "required_mathematical_method": "List the 12 equally likely outcomes S = {1..6} x {H, T}, identify event A = {(1,H), (3,H), (5,H)}, and compute P(A) = 3/12 = 1/4.",
+      "quick_solution": "n(S) = 6 * 2 = 12. Favourable outcomes A = {(1,H), (3,H), (5,H)}, n(A) = 3. P(A) = 3/12 = 1/4.",
+      "understand_deeply": "Because the die and coin are independent, you can cross-check: P(odd) * P(head) = (3/6) * (1/2) = (1/2)*(1/2) = 1/4.",
+      "required_formulas": [
+        {
+          "label": "Classical probability",
+          "eq": "P(A) = n(A) / n(S)",
+          "math": "P(A) = \\dfrac{n(A)}{n(S)}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Write the sample space S for rolling a die and tossing a coin simultaneously.",
+          "eq": "S = {(1,H),(1,T),(2,H),(2,T),(3,H),(3,T),(4,H),(4,T),(5,H),(5,T),(6,H),(6,T)}, n(S) = 12",
+          "math": "n(S) = 6 \\times 2 = 12"
+        },
+        {
+          "explanation": "List event A (odd number on die and head on coin) and compute P(A).",
+          "eq": "A = {(1,H), (3,H), (5,H)}, n(A) = 3 => P(A) = 3/12 = 1/4",
+          "math": "A = \\{(1,H),(3,H),(5,H)\\},\\; n(A) = 3 \\implies P(A) = \\dfrac{3}{12} = \\dfrac{1}{4}"
+        }
+      ],
+      "final_answer": "1/4",
+      "final_answer_math": "\\dfrac{1}{4}"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q28",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "28",
+      "part": "Part II",
+      "marks": 2,
+      "compulsory": true,
+      "chapter": 7,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 83,
+        "pdf_page_local": 7,
+        "classification": "Concept-level match",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_exact_mensuration_ratio",
+        "verified_result": "6 : pi",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Mensuration",
+      "concept": "Volume ratio of a cube to its largest inscribed sphere",
+      "required_mathematical_method": "Set cube edge a = 2r (diameter of the inscribed sphere), compute V_cube = (2r)^3 = 8r^3 and V_sphere = (4/3)*pi*r^3, and simplify their ratio.",
+      "quick_solution": "For the largest sphere fitting inside a cube, diameter 2r = edge a. Thus V_cube : V_sphere = (2r)^3 : (4/3)*pi*r^3 = 8 : (4*pi/3) = 6 : pi.",
+      "understand_deeply": "Notice that r^3 cancels completely, so the ratio 6 : pi (≈ 21 : 11 using pi = 22/7) is universal for ANY cube size. Always preserve the requested order: cube FIRST, sphere SECOND (6 : pi, not pi : 6).",
+      "required_formulas": [
+        {
+          "label": "Volumes of cube and sphere",
+          "eq": "V_cube = a^3, V_sphere = (4/3)*pi*r^3",
+          "math": "V_{\\text{cube}} = a^3, \\quad V_{\\text{sphere}} = \\dfrac{4}{3}\\pi r^3"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Let the radius of the largest inscribed sphere be r; then the side of the cube is a = 2r.",
+          "eq": "a = 2r => V_cube = a^3 = (2r)^3 = 8r^3",
+          "math": "a = 2r \\implies V_{\\text{cube}} = (2r)^3 = 8r^3"
+        },
+        {
+          "explanation": "Take the ratio V_cube : V_sphere and simplify.",
+          "eq": "V_cube : V_sphere = 8r^3 : (4/3)*pi*r^3 = 8 : (4*pi/3) = 24 : 4*pi = 6 : pi",
+          "math": "\\dfrac{V_{\\text{cube}}}{V_{\\text{sphere}}} = \\dfrac{8r^3}{\\frac{4}{3}\\pi r^3} = \\dfrac{24}{4\\pi} = \\dfrac{6}{\\pi} \\implies 6 : \\pi"
+        }
+      ],
+      "final_answer": "6 : pi (or 21 : 11 with pi = 22/7)",
+      "final_answer_math": "6 : \\pi"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q31",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "31",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 2,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 84,
+        "pdf_page_local": 8,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 2.36"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_ap_summation",
+        "verified_result": "19264 (n=43)",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Numbers and Sequences",
+      "concept": "Sum of an Arithmetic Progression of multiples in an interval",
+      "required_mathematical_method": "Find first multiple a = 301 and last multiple l = 595 of 7 between 300 and 600, compute n = (l - a)/d + 1 = 43, and evaluate S_n = (n/2)(a + l).",
+      "quick_solution": "Multiples of 7 between 300 and 600 form the AP 301, 308, ..., 595 with a = 301, d = 7, l = 595. n = (595 - 301)/7 + 1 = 42 + 1 = 43. S_43 = (43/2)(301 + 595) = 43 * 448 = 19264.",
+      "understand_deeply": "Find the endpoints by division: 300 = 7(42) + 6 => next multiple is 301 (= 7*43); 600 = 7(85) + 5 => previous multiple is 595 (= 7*85). Count check: 85 - 43 + 1 = 43 terms.",
+      "required_formulas": [
+        {
+          "label": "Number of terms in AP",
+          "eq": "n = (l - a)/d + 1",
+          "math": "n = \\dfrac{l - a}{d} + 1"
+        },
+        {
+          "label": "Sum of AP",
+          "eq": "S_n = (n/2)(a + l)",
+          "math": "S_n = \\dfrac{n}{2}(a + l)"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Identify the first and last natural numbers between 300 and 600 divisible by 7.",
+          "eq": "AP: 301, 308, ..., 595; a = 301, d = 7, l = 595",
+          "math": "a = 301, \\quad d = 7, \\quad l = 595"
+        },
+        {
+          "explanation": "Find the number of terms n.",
+          "eq": "n = (595 - 301)/7 + 1 = 294/7 + 1 = 42 + 1 = 43",
+          "math": "n = \\dfrac{595 - 301}{7} + 1 = \\dfrac{294}{7} + 1 = 43"
+        },
+        {
+          "explanation": "Compute the sum S_43 = (n/2)(a + l).",
+          "eq": "S_43 = (43/2)(301 + 595) = (43/2)(896) = 43 * 448 = 19264",
+          "math": "S_{43} = \\dfrac{43}{2}(301 + 595) = \\dfrac{43}{2}(896) = 43 \\times 448 = 19264"
+        }
+      ],
+      "final_answer": "19264",
+      "final_answer_math": "19264"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q35",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "35",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 5,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "coordinate_quadrilateral_plot",
+        "elements": [
+          "Coordinate axes",
+          "Vertices A(8,6), B(5,11), C(-5,12), D(-4,3) plotted in counter-clockwise order"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 85,
+        "pdf_page_local": 9,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 5.6"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_shoelace_area",
+        "verified_result": "79 sq. units",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Coordinate Geometry",
+      "concept": "Area of a quadrilateral using the shoelace (determinant) formula",
+      "required_mathematical_method": "Plot/verify the vertices (8, 6), (5, 11), (-5, 12), (-4, 3) in counter-clockwise order and apply the quadrilateral shoelace area formula.",
+      "quick_solution": "Vertices A(8,6), B(5,11), C(-5,12), D(-4,3) are already in counter-clockwise order. Forward sum = 88 + 60 - 15 - 24 = 109; backward sum = 30 - 55 - 48 + 24 = -49. Area = (1/2)[109 - (-49)] = 158/2 = 79 sq. units.",
+      "understand_deeply": "Independent V0.3 audit finding: V0.2 mistakenly mapped this question to Ex 5.1 Q5(ii), which has completely different vertices (-9,0), (-8,6), (-1,-2), (-6,-3). The actual 2026 Q35 vertices (8,6), (5,11), (-5,12), (-4,3) come from Textbook Example 5.6 and yield 79 sq. units.",
+      "required_formulas": [
+        {
+          "label": "Area of a quadrilateral",
+          "eq": "Area = (1/2)[(x1 y2 + x2 y3 + x3 y4 + x4 y1) - (y1 x2 + y2 x3 + y3 x4 + y4 x1)]",
+          "math": "\\text{Area} = \\dfrac{1}{2}\\Big[(x_1 y_2 + x_2 y_3 + x_3 y_4 + x_4 y_1) - (y_1 x_2 + y_2 x_3 + y_3 x_4 + y_4 x_1)\\Big]"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Verify counter-clockwise order of vertices A(8, 6), B(5, 11), C(-5, 12), D(-4, 3).",
+          "eq": "(x1,y1)=(8,6), (x2,y2)=(5,11), (x3,y3)=(-5,12), (x4,y4)=(-4,3)",
+          "math": "(x_1,y_1)=(8,6),\\; (x_2,y_2)=(5,11),\\; (x_3,y_3)=(-5,12),\\; (x_4,y_4)=(-4,3)"
+        },
+        {
+          "explanation": "Compute the forward cross-product sum (x1 y2 + x2 y3 + x3 y4 + x4 y1).",
+          "eq": "8(11) + 5(12) + (-5)(3) + (-4)(6) = 88 + 60 - 15 - 24 = 109",
+          "math": "8(11) + 5(12) + (-5)(3) + (-4)(6) = 88 + 60 - 15 - 24 = 109"
+        },
+        {
+          "explanation": "Compute the backward cross-product sum (y1 x2 + y2 x3 + y3 x4 + y4 x1).",
+          "eq": "6(5) + 11(-5) + 12(-4) + 3(8) = 30 - 55 - 48 + 24 = -49",
+          "math": "6(5) + 11(-5) + 12(-4) + 3(8) = 30 - 55 - 48 + 24 = -49"
+        },
+        {
+          "explanation": "Substitute both sums into the area formula.",
+          "eq": "Area = (1/2)[109 - (-49)] = (1/2)(158) = 79 sq. units",
+          "math": "\\text{Area} = \\dfrac{1}{2}\\left[109 - (-49)\\right] = \\dfrac{158}{2} = 79\\text{ sq. units}"
+        }
+      ],
+      "final_answer": "79 sq. units",
+      "final_answer_math": "79\\text{ sq. units}"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q37",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "37",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 6,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "heights_and_distances_triangle",
+        "elements": [
+          "Vertical lighthouse AB = 200 m",
+          "Ships C (30 deg) and D (45 deg) on opposite sides"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 85,
+        "pdf_page_local": 9,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 6.20"
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_trig_and_exact_decimal",
+        "verified_result": "546.4 m",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Trigonometry",
+      "concept": "Heights and distances (opposite sides of lighthouse; repeated from 2024 Q37)",
+      "required_mathematical_method": "Use tan 30° and tan 45° in the two right triangles on opposite sides of the 200 m lighthouse and add horizontal distances.",
+      "quick_solution": "AC = 200/tan 30° = 200*sqrt(3) = 346.4 m; AD = 200/tan 45° = 200 m. Distance CD = 346.4 + 200 = 546.4 m.",
+      "understand_deeply": "Identical to 2024 Q37 (Example 6.20): ships on opposite sides means we add AC + AD = 200(sqrt(3) + 1) = 200(2.732) = 546.4 m.",
+      "required_formulas": [
+        {
+          "label": "Tangent ratio",
+          "eq": "tan(theta) = opposite / adjacent",
+          "math": "\\tan\\theta = \\dfrac{\\text{Opposite}}{\\text{Adjacent}}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Let AB = 200 m be the lighthouse and C, D the two ships with elevation angles 30° and 45°.",
+          "eq": "AB = 200 m, angle ACB = 30 deg, angle ADB = 45 deg",
+          "math": "AB = 200\\text{ m}, \\quad \\angle ACB = 30^\\circ, \\quad \\angle ADB = 45^\\circ"
+        },
+        {
+          "explanation": "Find AC = 200*sqrt(3) m and AD = 200 m using tan 30° = 1/sqrt(3) and tan 45° = 1.",
+          "eq": "AC = 200*sqrt(3), AD = 200",
+          "math": "AC = 200\\sqrt{3}\\text{ m}, \\quad AD = 200\\text{ m}"
+        },
+        {
+          "explanation": "Add AC and AD with sqrt(3) = 1.732.",
+          "eq": "CD = 200*(1.732 + 1) = 546.4 m",
+          "math": "CD = 200(1.732 + 1) = 546.4\\text{ m}"
+        }
+      ],
+      "final_answer": "546.4 m",
+      "final_answer_math": "546.4\\text{ m}"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q38",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "38",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 7,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 85,
+        "pdf_page_local": 9,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 7.2"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_rational_mensuration",
+        "verified_result": "211.2 sq. m",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Mensuration",
+      "concept": "Area covered by a rolling cylinder (CSA * revolutions)",
+      "required_mathematical_method": "Convert diameter 2.8 m to radius r = 1.4 m, compute area in 1 revolution = CSA = 2*pi*r*h, and multiply by 8 revolutions.",
+      "quick_solution": "r = 2.8/2 = 1.4 m, h = 3 m. Area in 1 revolution = 2*(22/7)*1.4*3 = 26.4 m^2. Area in 8 revolutions = 8 * 26.4 = 211.2 m^2.",
+      "understand_deeply": "Each full revolution of a cylindrical roller presses its curved surface area (2*pi*r*h) once onto the ground. Notice r = 1.4 m divides cleanly by 7 (1.4/7 = 0.2), yielding an exact terminating decimal 211.2 m^2.",
+      "required_formulas": [
+        {
+          "label": "Area in 1 revolution",
+          "eq": "CSA = 2*pi*r*h",
+          "math": "\\text{Area in 1 revolution} = 2\\pi r h"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Find the radius r from diameter 2.8 m and note length h = 3 m.",
+          "eq": "r = 2.8 / 2 = 1.4 m, h = 3 m",
+          "math": "r = \\dfrac{2.8}{2} = 1.4\\text{ m}, \\quad h = 3\\text{ m}"
+        },
+        {
+          "explanation": "Compute area levelled in 1 revolution (= CSA of cylinder).",
+          "eq": "CSA = 2 * (22/7) * 1.4 * 3 = 2 * 22 * 0.2 * 3 = 26.4 m^2",
+          "math": "\\text{Area in 1 revolution} = 2 \\times \\dfrac{22}{7} \\times 1.4 \\times 3 = 26.4\\text{ m}^2"
+        },
+        {
+          "explanation": "Multiply by 8 revolutions to get total area levelled.",
+          "eq": "Total area = 8 * 26.4 = 211.2 m^2",
+          "math": "\\text{Area in 8 revolutions} = 8 \\times 26.4 = 211.2\\text{ m}^2"
+        }
+      ],
+      "final_answer": "211.2 sq. m",
+      "final_answer_math": "211.2\\text{ m}^2"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q41",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "41",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": false,
+      "chapter": 8,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 86,
+        "pdf_page_local": 10,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 8.27"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_addition_theorem_enumeration",
+        "verified_result": "2/9",
+        "proof_type": "computational_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Statistics and Probability",
+      "concept": "Addition theorem of probability (non-mutually exclusive events on two dice)",
+      "required_mathematical_method": "Define A (doublet), B (face sum 4), find A n B = {(2,2)}, and apply P(A u B) = P(A) + P(B) - P(A n B).",
+      "quick_solution": "n(S) = 36. A (doublet) = {(1,1),(2,2),(3,3),(4,4),(5,5),(6,6)}, n(A) = 6. B (sum 4) = {(1,3),(2,2),(3,1)}, n(B) = 3. A n B = {(2,2)}, n(A n B) = 1. P(A u B) = 6/36 + 3/36 - 1/36 = 8/36 = 2/9.",
+      "understand_deeply": "The outcome (2, 2) is BOTH a doublet AND has face sum 4, so A and B are NOT mutually exclusive. Subtracting P(A n B) = 1/36 prevents double-counting (2, 2).",
+      "required_formulas": [
+        {
+          "label": "Addition theorem of probability",
+          "eq": "P(A u B) = P(A) + P(B) - P(A n B)",
+          "math": "P(A \\cup B) = P(A) + P(B) - P(A \\cap B)"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "When two dice are rolled, n(S) = 6 * 6 = 36.",
+          "eq": "n(S) = 36",
+          "math": "n(S) = 6 \\times 6 = 36"
+        },
+        {
+          "explanation": "Define A (getting a doublet) and B (getting face sum 4), and find their intersection.",
+          "eq": "A={(1,1),(2,2),(3,3),(4,4),(5,5),(6,6)}, n(A)=6; B={(1,3),(2,2),(3,1)}, n(B)=3; A n B={(2,2)}, n(A n B)=1",
+          "math": "\\begin{aligned} A &= \\{(1,1),(2,2),(3,3),(4,4),(5,5),(6,6)\\},\\; P(A) = \\dfrac{6}{36} \\\\ B &= \\{(1,3),(2,2),(3,1)\\},\\; P(B) = \\dfrac{3}{36} \\\\ A \\cap B &= \\{(2,2)\\},\\; P(A \\cap B) = \\dfrac{1}{36} \\end{aligned}"
+        },
+        {
+          "explanation": "Apply the addition theorem of probability.",
+          "eq": "P(A u B) = 6/36 + 3/36 - 1/36 = 8/36 = 2/9",
+          "math": "P(A \\cup B) = \\dfrac{6}{36} + \\dfrac{3}{36} - \\dfrac{1}{36} = \\dfrac{8}{36} = \\dfrac{2}{9}"
+        }
+      ],
+      "final_answer": "2/9",
+      "final_answer_math": "\\dfrac{2}{9}"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q42",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "42",
+      "part": "Part III",
+      "marks": 5,
+      "compulsory": true,
+      "chapter": 3,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": null,
+      "source_provenance": {
+        "pdf_page_official": 86,
+        "pdf_page_local": 10,
+        "classification": "Similar question pattern",
+        "worked_example_origin_ref": null
+      },
+      "mathematical_verification_evidence": {
+        "method": "sympy_vieta_and_explicit_roots",
+        "verified_result": "x^2 - 5x + 4 = 0",
+        "proof_type": "symbolic_exact"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Algebra",
+      "concept": "Forming a quadratic equation from reciprocal-square transformed roots",
+      "required_mathematical_method": "Extract alpha + beta = 3/2 and alpha*beta = 1/2 from 2x^2 - 3x + 1 = 0, compute sum S = 1/alpha^2 + 1/beta^2 and product P = 1/(alpha*beta)^2, and form x^2 - Sx + P = 0.",
+      "quick_solution": "For 2x^2 - 3x + 1 = 0, alpha + beta = 3/2 and alpha*beta = 1/2. New sum S = [(alpha+beta)^2 - 2*alpha*beta]/(alpha*beta)^2 = (9/4 - 1)/(1/4) = (5/4)/(1/4) = 5. New product P = 1/(1/2)^2 = 4. Required equation: x^2 - 5x + 4 = 0.",
+      "understand_deeply": "Independent check by factoring: 2x^2 - 3x + 1 = (2x - 1)(x - 1) = 0 has roots alpha = 1/2 and beta = 1. Thus 1/alpha^2 = 4 and 1/beta^2 = 1, whose quadratic equation is (x - 4)(x - 1) = x^2 - 5x + 4 = 0! Using Vieta's method works even when roots are irrational.",
+      "required_formulas": [
+        {
+          "label": "Vieta's relations & symmetric identity",
+          "eq": "alpha^2 + beta^2 = (alpha + beta)^2 - 2*alpha*beta",
+          "math": "\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta"
+        },
+        {
+          "label": "Forming quadratic equation",
+          "eq": "x^2 - (Sum of roots)x + (Product of roots) = 0",
+          "math": "x^2 - Sx + P = 0"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "From 2x^2 - 3x + 1 = 0 (a = 2, b = -3, c = 1), find alpha + beta and alpha*beta.",
+          "eq": "alpha + beta = 3/2, alpha*beta = 1/2",
+          "math": "\\alpha + \\beta = -\\dfrac{-3}{2} = \\dfrac{3}{2}, \\qquad \\alpha\\beta = \\dfrac{1}{2}"
+        },
+        {
+          "explanation": "Compute the sum of the new roots S = 1/alpha^2 + 1/beta^2.",
+          "eq": "S = (alpha^2 + beta^2)/(alpha*beta)^2 = [(3/2)^2 - 2(1/2)] / (1/2)^2 = (9/4 - 1)/(1/4) = (5/4)/(1/4) = 5",
+          "math": "S = \\dfrac{1}{\\alpha^2} + \\dfrac{1}{\\beta^2} = \\dfrac{(\\alpha + \\beta)^2 - 2\\alpha\\beta}{(\\alpha\\beta)^2} = \\dfrac{\\frac{9}{4} - 1}{\\frac{1}{4}} = \\dfrac{\\frac{5}{4}}{\\frac{1}{4}} = 5"
+        },
+        {
+          "explanation": "Compute the product of the new roots P = (1/alpha^2)(1/beta^2).",
+          "eq": "P = 1/(alpha*beta)^2 = 1/(1/2)^2 = 1/(1/4) = 4",
+          "math": "P = \\dfrac{1}{\\alpha^2} \\cdot \\dfrac{1}{\\beta^2} = \\dfrac{1}{(\\alpha\\beta)^2} = \\dfrac{1}{\\frac{1}{4}} = 4"
+        },
+        {
+          "explanation": "Form the required quadratic equation x^2 - Sx + P = 0.",
+          "eq": "x^2 - 5x + 4 = 0",
+          "math": "x^2 - 5x + 4 = 0"
+        }
+      ],
+      "final_answer": "x^2 - 5x + 4 = 0",
+      "final_answer_math": "x^2 - 5x + 4 = 0"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q43a",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "43(a)",
+      "part": "Part IV",
+      "marks": 8,
+      "compulsory": false,
+      "chapter": 4,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "geometric_construction_similar_triangle",
+        "elements": [
+          "Rough diagram",
+          "Triangle PQR",
+          "Acute ray QX with 5 equal divisions Q1..Q5",
+          "Segment Q5R and parallel Q3R'",
+          "Parallel R'P' to RP",
+          "Inner similar triangle P'QR'"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 86,
+        "pdf_page_local": 10,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 4.10"
+      },
+      "mathematical_verification_evidence": {
+        "method": "structured_formal_proof_check",
+        "verified_result": "Similar Triangle Construction (scale 3/5) formal proof components verified (Statement, Given, To Prove, Construction/Similarity, QED)",
+        "proof_type": "reasoning_evidence_requires_human_review",
+        "note": "Compass-and-straightedge construction; requires human diagram review."
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Geometry",
+      "concept": "Construction of a similar triangle with scale factor 3/5 < 1",
+      "required_mathematical_method": "Draw any triangle PQR, draw acute ray QX below QR, mark 5 equal arcs Q1..Q5, join Q5R, draw Q3R' || Q5R meeting QR at R', draw R'P' || RP meeting QP at P'; triangle P'QR' is the required similar triangle.",
+      "quick_solution": "Because scale factor 3/5 < 1, the similar triangle P'QR' lies INSIDE triangle PQR. Draw ray QX at an acute angle below QR, mark 5 equal segments Q1..Q5, join Q5 to R, draw Q3R' || Q5R (cutting QR at R'), and draw R'P' || RP (cutting QP at P'). Then triangle P'QR' ~ triangle PQR with ratio 3/5.",
+      "understand_deeply": "Always mark max(numerator, denominator) = 5 equal divisions on the acute ray, join the denominator point (Q5) to R, and draw the parallel from the numerator point (Q3). By Thales Theorem, QR'/QR = QQ3/QQ5 = 3/5, and R'P' || RP ensures AA similarity.",
+      "required_formulas": [
+        {
+          "label": "Similarity ratio",
+          "eq": "QP'/QP = QR'/QR = P'R'/PR = 3/5",
+          "math": "\\dfrac{QP'}{QP} = \\dfrac{QR'}{QR} = \\dfrac{P'R'}{PR} = \\dfrac{3}{5}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Draw a rough diagram showing triangle P'QR' inside triangle PQR with scale factor 3/5 < 1.",
+          "eq": "Rough diagram: P'QR' inside PQR, ratio 3:5",
+          "math": "\\dfrac{3}{5} < 1 \\implies \\triangle P'QR' \\text{ lies inside } \\triangle PQR"
+        },
+        {
+          "explanation": "Step 1–3: Draw any triangle PQR. Draw a ray QX making an acute angle with QR on the side opposite to P. Mark 5 equal points Q1, Q2, Q3, Q4, Q5 on QX so QQ1 = Q1Q2 = ... = Q4Q5.",
+          "eq": "QQ1 = Q1Q2 = Q2Q3 = Q3Q4 = Q4Q5",
+          "math": "QQ_1 = Q_1 Q_2 = Q_2 Q_3 = Q_3 Q_4 = Q_4 Q_5"
+        },
+        {
+          "explanation": "Step 4–5: Join Q5R. Through Q3, draw a line parallel to Q5R (copying corresponding angle at Q5) intersecting QR at R'.",
+          "eq": "Q3R' || Q5R => QR'/QR = 3/5",
+          "math": "Q_3 R' \\parallel Q_5 R \\implies \\dfrac{QR'}{QR} = \\dfrac{3}{5}"
+        },
+        {
+          "explanation": "Step 6: Through R', draw a line parallel to RP intersecting QP at P'. Triangle P'QR' is the required similar triangle.",
+          "eq": "R'P' || RP => triangle P'QR' ~ triangle PQR with scale factor 3/5",
+          "math": "R'P' \\parallel RP \\implies \\triangle P'QR' \\sim \\triangle PQR \\text{ (scale factor } \\dfrac{3}{5}\\text{)}"
+        }
+      ],
+      "final_answer": "Triangle P'QR' constructed inside triangle PQR with sides 3/5 of corresponding sides of triangle PQR.",
+      "final_answer_math": "\\triangle P'QR' \\sim \\triangle PQR,\\quad \\text{scale factor } \\dfrac{3}{5}"
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q43b",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "43(b)",
+      "part": "Part IV",
+      "marks": 8,
+      "compulsory": false,
+      "chapter": 4,
+      "marking_guidance_type": "independently_authored_educational_guidance",
+      "diagram_specification": {
+        "required": true,
+        "type": "geometric_construction_tangents",
+        "elements": [
+          "Rough diagram",
+          "Circle(O, r=3 cm)",
+          "Segment OP = 8 cm",
+          "Perpendicular bisector at M",
+          "Auxiliary circle(M, 4 cm)",
+          "Tangents PA and PB"
+        ]
+      },
+      "source_provenance": {
+        "pdf_page_official": 86,
+        "pdf_page_local": 10,
+        "classification": "Textbook worked-example origin",
+        "worked_example_origin_ref": "Example 4.31"
+      },
+      "mathematical_verification_evidence": {
+        "method": "exact_pythagoras_and_construction_check",
+        "verified_result": "PA = PB = sqrt(55) ≈ 7.4 cm",
+        "proof_type": "computational_plus_construction_review"
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      },
+      "publication_status": "isolated_pending_editorial_and_dge_clearance",
+      "language": "en",
+      "chapter_name": "Geometry",
+      "concept": "Construction of pair of tangents from an external point (repeated from 2024 Q43(b))",
+      "required_mathematical_method": "Radius r = 6/2 = 3 cm, OP = 8 cm; bisect OP at M, draw auxiliary circle(M, MO) intersecting Circle(O, 3 cm) at A and B, join PA and PB, measure and verify sqrt(55) ≈ 7.4 cm.",
+      "quick_solution": "Identical to 2024 Q43(b) (Example 4.31). Radius r = 3 cm, OP = 8 cm. Draw auxiliary circle on diameter OP cutting the given circle at A and B; join PA and PB. Measured length PA = PB ≈ 7.4 cm (verified: sqrt(55) ≈ 7.42 cm).",
+      "understand_deeply": "This exact construction (diameter 6 cm, OP = 8 cm) appeared in both 2024 and 2026. Remember to halve diameter 6 cm to radius 3 cm before opening the compass.",
+      "required_formulas": [
+        {
+          "label": "Tangent length verification",
+          "eq": "PA = PB = sqrt(OP^2 - OA^2) = sqrt(8^2 - 3^2) = sqrt(55) ≈ 7.4 cm",
+          "math": "PA = PB = \\sqrt{8^2 - 3^2} = \\sqrt{55} \\approx 7.4\\text{ cm}"
+        }
+      ],
+      "steps": [
+        {
+          "explanation": "Compute radius r = 6/2 = 3 cm and draw a rough diagram with O, P (OP = 8 cm), and tangents PA, PB.",
+          "eq": "r = 3 cm, OP = 8 cm",
+          "math": "r = 3\\text{ cm}, \\quad OP = 8\\text{ cm}"
+        },
+        {
+          "explanation": "Draw Circle(O, 3 cm), segment OP = 8 cm, perpendicular bisector of OP to locate M, and Circle(M, MO = 4 cm) cutting Circle(O, 3 cm) at A and B.",
+          "eq": "Circle(M, 4 cm) intersects Circle(O, 3 cm) at A, B",
+          "math": "OM = MP = 4\\text{ cm}"
+        },
+        {
+          "explanation": "Join PA and PB; measure PA = PB ≈ 7.4 cm and verify with Pythagoras theorem.",
+          "eq": "PA = PB = sqrt(8^2 - 3^2) = sqrt(55) ≈ 7.4 cm",
+          "math": "PA = PB = \\sqrt{8^2 - 3^2} = \\sqrt{55} \\approx 7.4\\text{ cm}"
+        }
+      ],
+      "final_answer": "Tangents PA and PB constructed; length PA = PB = sqrt(55) ≈ 7.4 cm",
+      "final_answer_math": "PA = PB = \\sqrt{55} \\approx 7.4\\text{ cm}"
+    }
+  ]
+}

@@ -1,0 +1,515 @@
+{
+  "schema_version": "0.3.0",
+  "project": "Exam Intelligence V0.3",
+  "organization": "VER labs",
+  "product": "Samacheer Maths",
+  "generated_at": "2026-12-01T03:30:00Z",
+  "summary": {
+    "compulsory_subjective_questions_solved": 6,
+    "compulsory_part1_mcqs_total": 42,
+    "practice_variations_authored_and_verified": 6
+  },
+  "disclaimer": "Historical compulsory question analysis does not imply that these questions or concepts are guaranteed to recur in future public examinations.",
+  "compulsory_subjective_solutions": [
+    {
+      "exam_question_id": "tn-g10-2024-q28",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "28",
+      "part": "Part II",
+      "marks": 2,
+      "chapter": 2,
+      "chapter_name_en": "Numbers and Sequences",
+      "chapter_name_ta": "எண்களும் தொடர்வரிசைகளும்",
+      "concept_en": "Euclid's Division Algorithm / HCF of coprime numbers",
+      "concept_ta": "யூக்ளிடின் வகுத்தல் வழிமுறை / சார்பகா எண்களின் மீ.பொ.வ",
+      "prerequisites_en": [
+        "Euclid's Division Lemma (a = bq + r, 0 <= r < b)",
+        "Concept of prime and coprime integers"
+      ],
+      "prerequisites_ta": [
+        "யூக்ளிடின் வகுத்தல் துணைத் தேற்றம் (a = bq + r, 0 <= r < b)",
+        "பகா எண்கள் மற்றும் சார்பகா எண்கள்"
+      ],
+      "common_mistakes_en": [
+        "Writing HCF = 1 directly without showing Euclid's division steps",
+        "Stopping at remainder 1 instead of showing the final zero-remainder step 11 = 1(11) + 0"
+      ],
+      "common_mistakes_ta": [
+        "யூக்ளிடின் வகுத்தல் படிகளை எழுதாமல் நேரடியாக மீ.பொ.வ = 1 என எழுதுதல்",
+        "மீதி 0 வரும் இறுதிப் படி 11 = 1(11) + 0-ஐ எழுத மறத்தல்"
+      ],
+      "recommended_textbook_practice_ids": [
+        "c10-2-ex2-2-q3",
+        "c10-2-ex2-1-q6-i"
+      ],
+      "bilingual_solution": {
+        "quick_solution_en": "23 = 12(1) + 11; 12 = 11(1) + 1; 11 = 1(11) + 0. Last non-zero divisor is 1, so HCF(23, 12) = 1.",
+        "understand_deeply_en": "Since 23 is a prime number and 23 does not divide 12, 23 and 12 share no common prime factors (they are coprime), so their HCF is 1. Showing all three Euclid division steps earns full credit even when the answer is obvious by inspection.",
+        "quick_solution_ta": "23 = 12(1) + 11; 12 = 11(1) + 1; 11 = 1(11) + 0. கடைசி பூச்சியமற்ற வகுத்தி 1 என்பதால் மீ.பொ.வ(23, 12) = 1.",
+        "understand_deeply_ta": "23 என்பது ஒரு பகா எண் மற்றும் 12-ஐ வகுக்காது என்பதால் 23-உம் 12-உம் சார்பகா எண்கள்; அவற்றின் மீ.பொ.வ 1 ஆகும். இருப்பினும் தேர்வில் முழு மதிப்பெண் பெற யூக்ளிடின் வகுத்தல் படிகளைத் தெளிவாக எழுதுவது அவசியம்.",
+        "required_formulas": [
+          {
+            "en": "Euclid's Division Lemma",
+            "ta": "யூக்ளிடின் வகுத்தல் துணைத் தேற்றம்",
+            "eq": "a = bq + r, 0 <= r < b",
+            "math": "a = bq + r, \\quad 0 \\le r < b"
+          }
+        ],
+        "steps": [
+          {
+            "en": "Apply Euclid's Division Algorithm to 23 and 12 (23 > 12).",
+            "ta": "23 மற்றும் 12 (23 > 12) ஆகியவற்றிற்கு யூக்ளிடின் வகுத்தல் வழிமுறையைப் பயன்படுத்தவும்.",
+            "eq": "23 = 12 * 1 + 11 (remainder 11 != 0)",
+            "math": "23 = 12 \\times 1 + 11 \\quad (r = 11 \\neq 0)"
+          },
+          {
+            "en": "Divide 12 by 11, then 11 by 1 until remainder reaches 0.",
+            "ta": "மீதி 0 வரும் வரை 12-ஐ 11-ஆலும், பின்னர் 11-ஐ 1-ஆலும் வகுக்கவும்.",
+            "eq": "12 = 11 * 1 + 1; 11 = 1 * 11 + 0",
+            "math": "\\begin{aligned} 12 &= 11 \\times 1 + 1 \\quad (r = 1 \\neq 0) \\\\ 11 &= 1 \\times 11 + 0 \\quad (r = 0) \\end{aligned}"
+          },
+          {
+            "en": "Conclude that the last non-zero divisor 1 is the HCF.",
+            "ta": "கடைசி பூச்சியமற்ற வகுத்தியான 1 என்பது மீ.பொ.வ ஆகும்.",
+            "eq": "HCF(23, 12) = 1",
+            "math": "\\text{HCF}(23, 12) = 1"
+          }
+        ],
+        "final_answer_en": "HCF(23, 12) = 1",
+        "final_answer_ta": "மீ.பொ.வ(23, 12) = 1",
+        "final_answer_math": "\\text{HCF}(23, 12) = 1"
+      },
+      "practice_variation": {
+        "label": "Independently authored practice variation (VER labs — NOT a past DGE exam question)",
+        "question_en": "Find the HCF of 29 and 16 using Euclid's Division Algorithm.",
+        "question_ta": "யூக்ளிடின் வகுத்தல் வழிமுறையைப் பயன்படுத்தி 29 மற்றும் 16 ஆகியவற்றின் மீ.பொ.வ காண்க.",
+        "answer_en": "HCF(29, 16) = 1 (29 = 16*1 + 13; 16 = 13*1 + 3; 13 = 3*4 + 1; 3 = 1*3 + 0)",
+        "answer_ta": "மீ.பொ.வ(29, 16) = 1 (29 = 16*1 + 13; 16 = 13*1 + 3; 13 = 3*4 + 1; 3 = 1*3 + 0)",
+        "verified_check": true
+      },
+      "historical_disclaimer": "Historical compulsory question analysis for educational practice only. Past compulsory questions are NOT guaranteed to recur in future examinations."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q42",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "42",
+      "part": "Part III",
+      "marks": 5,
+      "chapter": 2,
+      "chapter_name_en": "Numbers and Sequences",
+      "chapter_name_ta": "எண்களும் தொடர்வரிசைகளும்",
+      "concept_en": "Sum to n terms of a repunit geometric-related series",
+      "concept_ta": "பெருக்குத் தொடர்வரிசையுடன் தொடர்புடைய சிறப்புத் தொடரின் n உறுப்புகளின் கூடுதல்",
+      "prerequisites_en": [
+        "Geometric Progression sum formula S_n = a(r^n - 1)/(r - 1)",
+        "Algebraic factoring and grouping of series"
+      ],
+      "prerequisites_ta": [
+        "பெருக்குத் தொடரின் கூடுதல் சூத்திரம் S_n = a(r^n - 1)/(r - 1)",
+        "தொடர்களைப் பிரித்து அமைத்தல்"
+      ],
+      "common_mistakes_en": [
+        "Treating 7 + 77 + 777 + ... directly as a GP with r = 11",
+        "Forgetting to subtract n (from n copies of -1) inside the brackets"
+      ],
+      "common_mistakes_ta": [
+        "7 + 77 + 777 + ... தொடரை r = 11 கொண்ட பெருக்குத் தொடராகத் தவறாகக் கருதுதல்",
+        "அடைப்புக்குறிக்குள் உள்ள n முறை வரும் -1-இன் கூடுதல் (-n) என்பதை மறத்தல்"
+      ],
+      "recommended_textbook_practice_ids": [
+        "c10-2-ex2-8-q6-i",
+        "c10-2-ex2-8-q6-ii"
+      ],
+      "bilingual_solution": {
+        "quick_solution_en": "S_n = (7/9)[(10-1)+(100-1)+...+(10^n-1)] = (7/9)[10(10^n - 1)/9 - n] = 70(10^n - 1)/81 - 7n/9.",
+        "understand_deeply_en": "The series 7 + 77 + 777 + ... is neither an AP nor a GP directly. Converting 9, 99, 999, ... into (10-1), (10^2-1), (10^3-1), ... transforms it into a standard GP (10 + 10^2 + ... + 10^n) minus n. Verify with n = 2: 70(99)/81 - 14/9 = 770/9 - 14/9 = 756/9 = 84 = 7 + 77.",
+        "quick_solution_ta": "தொடரின் n உறுப்புகளின் கூடுதல்: S_n = (7/9)[(10-1)+(100-1)+...+(10^n-1)] = 70(10^n - 1)/81 - 7n/9.",
+        "understand_deeply_ta": "7 + 77 + 777 + ... என்பது நேரடியாகக் கூட்டுத் தொடரோ பெருக்குத் தொடரோ அல்ல. 9, 99, 999, ... என்பதை (10-1), (10^2-1), ... என மாற்றினால் பெருக்குத் தொடர் கிடைக்கும். சரிபார்ப்பு (n = 2): 70(99)/81 - 14/9 = 756/9 = 84 = 7 + 77.",
+        "required_formulas": [
+          {
+            "en": "Sum of n terms of a GP (r > 1)",
+            "ta": "பெருக்குத் தொடரின் n உறுப்புகளின் கூடுதல் (r > 1)",
+            "eq": "S_n = a(r^n - 1)/(r - 1)",
+            "math": "S_n = \\dfrac{a(r^n - 1)}{r - 1}"
+          }
+        ],
+        "steps": [
+          {
+            "en": "Factor out 7, then multiply and divide by 9.",
+            "ta": "7-ஐப் பொதுவாக எடுத்து, 9-ஆல் பெருக்கி வகுக்கவும்.",
+            "eq": "S_n = 7(1 + 11 + 111 + ... n terms) = (7/9)(9 + 99 + 999 + ... n terms)",
+            "math": "S_n = 7(1 + 11 + 111 + \\dots \\text{ to } n\\text{ terms}) = \\dfrac{7}{9}(9 + 99 + 999 + \\dots \\text{ to } n\\text{ terms})"
+          },
+          {
+            "en": "Rewrite 9 = 10 - 1, 99 = 100 - 1, ..., and group powers of 10 separately from the n ones.",
+            "ta": "9 = 10 - 1, 99 = 100 - 1, ... என எழுதி 10-இன் அடுக்குகளையும், n முறை வரும் 1-களையும் தனித்தனியாகப் பிரிக்கவும்.",
+            "eq": "S_n = (7/9)[(10 + 10^2 + ... + 10^n) - (1 + 1 + ... + 1)]",
+            "math": "S_n = \\dfrac{7}{9}\\left[(10 + 10^2 + 10^3 + \\dots + 10^n) - (\\underbrace{1 + 1 + \\dots + 1}_{n\\text{ times}})\\right]"
+          },
+          {
+            "en": "Apply GP sum formula with a = 10, r = 10 to the geometric series.",
+            "ta": "பெருக்குத் தொடருக்கு a = 10, r = 10 எனக் கூடுதல் சூத்திரத்தைப் பயன்படுத்தவும்.",
+            "eq": "S_n = (7/9)[10(10^n - 1)/(10 - 1) - n] = (7/9)[10(10^n - 1)/9 - n]",
+            "math": "S_n = \\dfrac{7}{9}\\left[\\dfrac{10(10^n - 1)}{10 - 1} - n\\right] = \\dfrac{7}{9}\\left[\\dfrac{10(10^n - 1)}{9} - n\\right]"
+          },
+          {
+            "en": "Distribute 7/9 to obtain the simplified closed form.",
+            "ta": "7/9-ஐ உள்ளே பெருக்கி எளிய வடிவில் எழுதுக.",
+            "eq": "S_n = 70(10^n - 1)/81 - 7n/9",
+            "math": "S_n = \\dfrac{70(10^n - 1)}{81} - \\dfrac{7n}{9}"
+          }
+        ],
+        "final_answer_en": "70(10^n - 1)/81 - 7n/9",
+        "final_answer_ta": "70(10^n - 1)/81 - 7n/9",
+        "final_answer_math": "\\dfrac{70(10^n - 1)}{81} - \\dfrac{7n}{9}"
+      },
+      "practice_variation": {
+        "label": "Independently authored practice variation (VER labs — NOT a past DGE exam question)",
+        "question_en": "Find the sum to n terms of the series 5 + 55 + 555 + ...",
+        "question_ta": "5 + 55 + 555 + ... என்ற தொடரின் n உறுப்புகளின் கூடுதல் காண்க.",
+        "answer_en": "50(10^n - 1)/81 - 5n/9",
+        "answer_ta": "50(10^n - 1)/81 - 5n/9",
+        "verified_check": true
+      },
+      "historical_disclaimer": "Historical compulsory question analysis for educational practice only. Past compulsory questions are NOT guaranteed to recur in future examinations."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q28",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "28",
+      "part": "Part II",
+      "marks": 2,
+      "chapter": 2,
+      "chapter_name_en": "Numbers and Sequences",
+      "chapter_name_ta": "எண்களும் தொடர்வரிசைகளும்",
+      "concept_en": "Testing an Arithmetic Progression involving radicals",
+      "concept_ta": "வர்க்கமூல உறுப்புகள் கொண்ட கூட்டுத் தொடர்வரிசை சோதனை",
+      "prerequisites_en": [
+        "Simplifying surds/radicals (sqrt(a^2 b) = a*sqrt(b))",
+        "Definition of Arithmetic Progression (constant common difference)"
+      ],
+      "prerequisites_ta": [
+        "முருடுகளை எளிய வடிவில் சுருக்குதல் (sqrt(a^2 b) = a*sqrt(b))",
+        "கூட்டுத் தொடர்வரிசையின் பொது வித்தியாசம்"
+      ],
+      "common_mistakes_en": [
+        "Subtracting radicands directly (claiming sqrt(8) - sqrt(2) = sqrt(6))",
+        "Checking only the first two differences instead of all given consecutive pairs"
+      ],
+      "common_mistakes_ta": [
+        "வர்க்கமூலத்தினுள் உள்ள எண்களை நேரடியாகக் கழித்தல் (sqrt(8) - sqrt(2) = sqrt(6) என்ற தவறு)",
+        "கொடுக்கப்பட்ட அனைத்து அடுத்தடுத்த உறுப்புகளின் வித்தியாசத்தையும் சரிபார்க்காமல் விடுதல்"
+      ],
+      "recommended_textbook_practice_ids": [
+        "c10-2-ex2-5-q1-i",
+        "c10-2-ex2-5-q1-ii"
+      ],
+      "bilingual_solution": {
+        "quick_solution_en": "Simplifying gives sqrt(2), 2*sqrt(2), 3*sqrt(2), 4*sqrt(2), 5*sqrt(2), ... Each consecutive difference equals sqrt(2), so it IS an A.P. with common difference d = sqrt(2).",
+        "understand_deeply_en": "Students often mistakenly subtract the numbers inside the radicals (8 - 2 = 6 vs 18 - 8 = 10) and falsely say 'not an AP'. Always simplify surds into like radicals first: sqrt(8) = 2*sqrt(2), sqrt(18) = 3*sqrt(2), etc.",
+        "quick_solution_ta": "சுருக்கினால் sqrt(2), 2*sqrt(2), 3*sqrt(2), 4*sqrt(2), 5*sqrt(2), ... கிடைக்கும். அடுத்தடுத்த உறுப்புகளின் வித்தியாசம் எப்போதும் sqrt(2) எனச் சமமாக உள்ளதால், இது ஒரு கூட்டுத் தொடர்வரிசை; பொது வித்தியாசம் d = sqrt(2).",
+        "understand_deeply_ta": "வர்க்கமூலத்திற்கு உள்ளே உள்ள எண்களை நேரடியாகக் கழிப்பது (8 - 2 = 6, 18 - 8 = 10) பொதுவான பிழை. முதலில் ஒத்த முருடுகளாக (sqrt(2)-இன் மடங்குகளாக) மாற்றிய பின்னரே வித்தியாசம் காண வேண்டும்.",
+        "required_formulas": [
+          {
+            "en": "AP condition",
+            "ta": "கூட்டுத் தொடர்வரிசை நிபந்தனை",
+            "eq": "t_2 - t_1 = t_3 - t_2 = ... = d",
+            "math": "t_2 - t_1 = t_3 - t_2 = t_4 - t_3 = d"
+          }
+        ],
+        "steps": [
+          {
+            "en": "Simplify each radical term in the sequence.",
+            "ta": "தொடர்வரிசையின் ஒவ்வொரு வர்க்கமூல உறுப்பையும் எளிய வடிவில் எழுதுக.",
+            "eq": "t1 = sqrt(2), t2 = sqrt(8) = 2*sqrt(2), t3 = sqrt(18) = 3*sqrt(2), t4 = sqrt(32) = 4*sqrt(2), t5 = sqrt(50) = 5*sqrt(2)",
+            "math": "\\begin{aligned} t_1 &= \\sqrt{2}, \\quad t_2 = \\sqrt{8} = 2\\sqrt{2}, \\quad t_3 = \\sqrt{18} = 3\\sqrt{2} \\\\ t_4 &= \\sqrt{32} = 4\\sqrt{2}, \\quad t_5 = \\sqrt{50} = 5\\sqrt{2} \\end{aligned}"
+          },
+          {
+            "en": "Check consecutive differences.",
+            "ta": "அடுத்தடுத்த உறுப்புகளின் வித்தியாசங்களைக் காண்க.",
+            "eq": "t2 - t1 = 2*sqrt(2) - sqrt(2) = sqrt(2); t3 - t2 = 3*sqrt(2) - 2*sqrt(2) = sqrt(2); t4 - t3 = sqrt(2); t5 - t4 = sqrt(2)",
+            "math": "t_2 - t_1 = t_3 - t_2 = t_4 - t_3 = t_5 - t_4 = \\sqrt{2}"
+          },
+          {
+            "en": "Conclude that the sequence is an A.P. with common difference d = sqrt(2).",
+            "ta": "வித்தியாசங்கள் சமம் என்பதால் இது ஒரு கூட்டுத் தொடர்வரிசை; பொது வித்தியாசம் d = sqrt(2).",
+            "eq": "Yes, it is an A.P.; d = sqrt(2)",
+            "math": "\\text{Yes, it is an A.P. with } d = \\sqrt{2}"
+          }
+        ],
+        "final_answer_en": "Yes, it is an A.P. with common difference d = sqrt(2)",
+        "final_answer_ta": "ஆம், இது ஒரு கூட்டுத் தொடர்வரிசை; பொது வித்தியாசம் d = sqrt(2)",
+        "final_answer_math": "\\text{Yes (A.P.), } d = \\sqrt{2}"
+      },
+      "practice_variation": {
+        "label": "Independently authored practice variation (VER labs — NOT a past DGE exam question)",
+        "question_en": "Check whether sqrt(3), sqrt(12), sqrt(27), sqrt(48), ... forms an A.P. If so, find its common difference.",
+        "question_ta": "sqrt(3), sqrt(12), sqrt(27), sqrt(48), ... என்பது ஒரு கூட்டுத் தொடர்வரிசையா எனச் சோதிக்க; ஆம் எனில் பொது வித்தியாசம் காண்க.",
+        "answer_en": "Yes, it is an A.P. (sqrt(3), 2*sqrt(3), 3*sqrt(3), 4*sqrt(3), ...) with d = sqrt(3).",
+        "answer_ta": "ஆம், இது ஒரு கூட்டுத் தொடர்வரிசை (sqrt(3), 2*sqrt(3), 3*sqrt(3), 4*sqrt(3), ...); பொது வித்தியாசம் d = sqrt(3).",
+        "verified_check": true
+      },
+      "historical_disclaimer": "Historical compulsory question analysis for educational practice only. Past compulsory questions are NOT guaranteed to recur in future examinations."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q42",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "42",
+      "part": "Part III",
+      "marks": 5,
+      "chapter": 3,
+      "chapter_name_en": "Algebra",
+      "chapter_name_ta": "இயற்கணிதம்",
+      "concept_en": "Nature of roots of a quadratic equation via the discriminant",
+      "concept_ta": "தன்மைக்காட்டி மூலம் இருபடிச் சமன்பாட்டின் மூலங்களின் தன்மை",
+      "prerequisites_en": [
+        "Binomial square expansion (a - b)^2 = a^2 - 2ab + b^2",
+        "Discriminant Delta = b^2 - 4ac and nature-of-roots classification"
+      ],
+      "prerequisites_ta": [
+        "(a - b)^2 = a^2 - 2ab + b^2 விரிவாக்கம்",
+        "தன்மைக்காட்டி Delta = b^2 - 4ac மூலம் மூலங்களின் தன்மை அறிதல்"
+      ],
+      "common_mistakes_en": [
+        "Dropping the middle -2ab terms when expanding (x-1)^2, (x-2)^2, (x-3)^2",
+        "Computing (-12)^2 as -144 instead of +144"
+      ],
+      "common_mistakes_ta": [
+        "வர்க்கங்களை விரிக்கும்போது -2ab நடு உறுப்புகளை விடுதல்",
+        "(-12)^2 என்பதை +144-க்குப் பதிலாக -144 எனத் தவறாக எழுதுதல்"
+      ],
+      "recommended_textbook_practice_ids": [
+        "c10-3-ex3-13-q1-i",
+        "c10-3-ex3-13-q1-ii"
+      ],
+      "bilingual_solution": {
+        "quick_solution_en": "Expanding gives (x^2-2x+1)+(x^2-4x+4)+(x^2-6x+9) = 3x^2 - 12x + 14 = 0. Here a=3, b=-12, c=14, so Delta = (-12)^2 - 4(3)(14) = 144 - 168 = -24 < 0. Therefore, the equation has no real roots.",
+        "understand_deeply_en": "Intuitively, a sum of three squares of real numbers can equal 0 only if all three are simultaneously 0, which would require x = 1, x = 2, and x = 3 at the same time — impossible! Completing the square gives 3(x - 2)^2 + 2 = 0 >= 2 > 0, confirming no real roots.",
+        "quick_solution_ta": "விரித்தெழுத (x^2-2x+1)+(x^2-4x+4)+(x^2-6x+9) = 3x^2 - 12x + 14 = 0. இங்கு a=3, b=-12, c=14; Delta = (-12)^2 - 4(3)(14) = 144 - 168 = -24 < 0. எனவே சமன்பாட்டிற்கு மெய் மூலங்கள் இல்லை.",
+        "understand_deeply_ta": "மூன்று மெய் எண்களின் வர்க்கங்களின் கூடுதல் 0 ஆக வேண்டுமானால் x = 1, x = 2, x = 3 ஆகிய மூன்றும் ஒரே நேரத்தில் நிகழ வேண்டும் — இது சாத்தியமில்லை! வர்க்க நிறைவு செய்தாலும் 3(x - 2)^2 + 2 = 0 என வந்து மெய் மூலங்கள் இல்லை என்பது உறுதியாகிறது.",
+        "required_formulas": [
+          {
+            "en": "Discriminant",
+            "ta": "தன்மைக்காட்டி",
+            "eq": "Delta = b^2 - 4ac",
+            "math": "\\Delta = b^2 - 4ac"
+          }
+        ],
+        "steps": [
+          {
+            "en": "Expand each squared binomial using (a - b)^2 = a^2 - 2ab + b^2.",
+            "ta": "(a - b)^2 = a^2 - 2ab + b^2 சூத்திரத்தால் ஒவ்வொரு வர்க்கத்தையும் விரித்தெழுதுக.",
+            "eq": "(x^2 - 2x + 1) + (x^2 - 4x + 4) + (x^2 - 6x + 9) = 0",
+            "math": "(x^2 - 2x + 1) + (x^2 - 4x + 4) + (x^2 - 6x + 9) = 0"
+          },
+          {
+            "en": "Combine like terms to obtain the standard quadratic form.",
+            "ta": "ஒத்த உறுப்புகளைக் கூட்டித் திட்ட இருபடி வடிவத்தைப் பெறுக.",
+            "eq": "3x^2 - 12x + 14 = 0 (a = 3, b = -12, c = 14)",
+            "math": "3x^2 - 12x + 14 = 0 \\implies a = 3,\\; b = -12,\\; c = 14"
+          },
+          {
+            "en": "Compute the discriminant Delta = b^2 - 4ac.",
+            "ta": "தன்மைக்காட்டி Delta = b^2 - 4ac கணக்கிடுக.",
+            "eq": "Delta = (-12)^2 - 4(3)(14) = 144 - 168 = -24 < 0",
+            "math": "\\Delta = (-12)^2 - 4(3)(14) = 144 - 168 = -24 < 0"
+          },
+          {
+            "en": "Since Delta < 0, conclude that the equation has no real roots (roots are imaginary / non-real).",
+            "ta": "Delta < 0 என்பதால் கொடுக்கப்பட்ட சமன்பாட்டிற்கு மெய் மூலங்கள் இல்லை.",
+            "eq": "Delta < 0 => no real roots",
+            "math": "\\Delta < 0 \\implies \\text{No real roots}"
+          }
+        ],
+        "final_answer_en": "No real roots (Delta = -24 < 0)",
+        "final_answer_ta": "மெய் மூலங்கள் இல்லை (Delta = -24 < 0)",
+        "final_answer_math": "\\Delta = -24 < 0 \\implies \\text{No real roots}"
+      },
+      "practice_variation": {
+        "label": "Independently authored practice variation (VER labs — NOT a past DGE exam question)",
+        "question_en": "Determine the nature of the roots of (x - 2)^2 + (x - 4)^2 = 0.",
+        "question_ta": "(x - 2)^2 + (x - 4)^2 = 0 என்ற சமன்பாட்டின் மூலங்களின் தன்மையை ஆராய்க.",
+        "answer_en": "Expands to 2x^2 - 12x + 20 = 0 (or x^2 - 6x + 10 = 0); Delta = 36 - 40 = -4 < 0, so no real roots.",
+        "answer_ta": "2x^2 - 12x + 20 = 0 (அல்லது x^2 - 6x + 10 = 0); Delta = 36 - 40 = -4 < 0 என்பதால் மெய் மூலங்கள் இல்லை.",
+        "verified_check": true
+      },
+      "historical_disclaimer": "Historical compulsory question analysis for educational practice only. Past compulsory questions are NOT guaranteed to recur in future examinations."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q28",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "28",
+      "part": "Part II",
+      "marks": 2,
+      "chapter": 7,
+      "chapter_name_en": "Mensuration",
+      "chapter_name_ta": "அளவியல்",
+      "concept_en": "Volume ratio of a cube to its largest inscribed sphere",
+      "concept_ta": "கனச்சதுரம் மற்றும் அதனுள் பொருந்தும் மிகப்பெரிய கோளத்தின் கன அளவு விகிதம்",
+      "prerequisites_en": [
+        "Volume of a cube (a^3) and sphere ((4/3)*pi*r^3)",
+        "Geometric tangency condition for an inscribed sphere (diameter 2r = cube edge a)"
+      ],
+      "prerequisites_ta": [
+        "கனச்சதுரத்தின் கன அளவு (a^3) மற்றும் கோளத்தின் கன அளவு ((4/3)*pi*r^3)",
+        "உள்ளமைந்த கோளத்தின் விட்டம் 2r = கனச்சதுரத்தின் பக்கம் a"
+      ],
+      "common_mistakes_en": [
+        "Setting a = r instead of a = 2r (losing a factor of 8)",
+        "Reversing the ratio order to pi : 6 instead of 6 : pi"
+      ],
+      "common_mistakes_ta": [
+        "கனச்சதுரப் பக்கம் a = 2r-க்குப் பதிலாக a = r எனத் தவறாக எடுத்தல்",
+        "விகித வரிசையை 6 : pi-க்குப் பதிலாக pi : 6 என மாற்றி எழுதுதல்"
+      ],
+      "recommended_textbook_practice_ids": [
+        "c10-7-ex7-5-q13",
+        "c10-7-ex7-3-q6"
+      ],
+      "bilingual_solution": {
+        "quick_solution_en": "For the largest sphere fitting inside a cube, diameter 2r = edge a. Thus V_cube : V_sphere = (2r)^3 : (4/3)*pi*r^3 = 8 : (4*pi/3) = 6 : pi.",
+        "understand_deeply_en": "Notice that r^3 cancels completely, so the ratio 6 : pi (≈ 21 : 11 using pi = 22/7) is universal for ANY cube size. Always preserve the requested order: cube FIRST, sphere SECOND (6 : pi, not pi : 6).",
+        "quick_solution_ta": "கனச்சதுரத்தினுள் பொருந்தும் மிகப்பெரிய கோளத்தின் விட்டம் = கனச்சதுரத்தின் பக்கம் (a = 2r). எனவே விகிதம் = (2r)^3 : (4/3)*pi*r^3 = 8 : (4*pi/3) = 6 : pi.",
+        "understand_deeply_ta": "r^3 முழுமையாக நீங்கிவிடுவதால் எந்த அளவுள்ள கனச்சதுரத்திற்கும் இந்த விகிதம் 6 : pi (pi = 22/7 எனில் 21 : 11) ஆகும். வினாவில் கேட்கப்பட்ட வரிசையை (கனச்சதுரம் : கோளம் = 6 : pi) மாற்றி எழுதக் கூடாது.",
+        "required_formulas": [
+          {
+            "en": "Volumes of cube and sphere",
+            "ta": "கனச்சதுரம் மற்றும் கோளத்தின் கன அளவுகள்",
+            "eq": "V_cube = a^3, V_sphere = (4/3)*pi*r^3",
+            "math": "V_{\\text{cube}} = a^3, \\quad V_{\\text{sphere}} = \\dfrac{4}{3}\\pi r^3"
+          }
+        ],
+        "steps": [
+          {
+            "en": "Let the radius of the largest inscribed sphere be r; then the side of the cube is a = 2r.",
+            "ta": "மிகப்பெரிய கோளத்தின் ஆரம் r எனில், கனச்சதுரத்தின் பக்கம் a = 2r ஆகும்.",
+            "eq": "a = 2r => V_cube = a^3 = (2r)^3 = 8r^3",
+            "math": "a = 2r \\implies V_{\\text{cube}} = (2r)^3 = 8r^3"
+          },
+          {
+            "en": "Take the ratio V_cube : V_sphere and simplify.",
+            "ta": "V_cube : V_sphere விகிதத்தைக் கண்டு சுருக்கவும்.",
+            "eq": "V_cube : V_sphere = 8r^3 : (4/3)*pi*r^3 = 8 : (4*pi/3) = 24 : 4*pi = 6 : pi",
+            "math": "\\dfrac{V_{\\text{cube}}}{V_{\\text{sphere}}} = \\dfrac{8r^3}{\\frac{4}{3}\\pi r^3} = \\dfrac{24}{4\\pi} = \\dfrac{6}{\\pi} \\implies 6 : \\pi"
+          }
+        ],
+        "final_answer_en": "6 : pi (or 21 : 11 with pi = 22/7)",
+        "final_answer_ta": "6 : pi (pi = 22/7 எனில் 21 : 11)",
+        "final_answer_math": "6 : \\pi"
+      },
+      "practice_variation": {
+        "label": "Independently authored practice variation (VER labs — NOT a past DGE exam question)",
+        "question_en": "Find the ratio of the volume of a right circular cylinder (with height equal to its base diameter) to that of the largest sphere that fits inside it.",
+        "question_ta": "அடிப்புற விட்டத்திற்குச் சமமான உயரம் கொண்ட நேர்வட்ட உருளையின் கன அளவிற்கும், அதனுள் சரியாகப் பொருந்தும் மிகப்பெரிய கோளத்தின் கன அளவிற்கும் உள்ள விகிதம் காண்க.",
+        "answer_en": "3 : 2 (V_cyl = pi*r^2*(2r) = 2*pi*r^3; V_sphere = (4/3)*pi*r^3 => ratio = 3 : 2)",
+        "answer_ta": "3 : 2 (V_cyl = 2*pi*r^3; V_sphere = (4/3)*pi*r^3 => விகிதம் = 3 : 2)",
+        "verified_check": true
+      },
+      "historical_disclaimer": "Historical compulsory question analysis for educational practice only. Past compulsory questions are NOT guaranteed to recur in future examinations."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q42",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "42",
+      "part": "Part III",
+      "marks": 5,
+      "chapter": 3,
+      "chapter_name_en": "Algebra",
+      "chapter_name_ta": "இயற்கணிதம்",
+      "concept_en": "Forming a quadratic equation from reciprocal-square transformed roots",
+      "concept_ta": "கொடுக்கப்பட்ட மூலங்களின் தலைகீழ் வர்க்கங்களை மூலங்களாகக் கொண்ட இருபடிச் சமன்பாடு அமைத்தல்",
+      "prerequisites_en": [
+        "Vieta's relations (alpha + beta = -b/a, alpha*beta = c/a)",
+        "Symmetric root identity alpha^2 + beta^2 = (alpha + beta)^2 - 2*alpha*beta",
+        "Forming quadratic equation x^2 - Sx + P = 0"
+      ],
+      "prerequisites_ta": [
+        "மூலங்கள்–கெழுக்கள் தொடர்பு (alpha + beta = -b/a, alpha*beta = c/a)",
+        "alpha^2 + beta^2 = (alpha + beta)^2 - 2*alpha*beta முற்றொருமை",
+        "இருபடிச் சமன்பாடு அமைத்தல் x^2 - Sx + P = 0"
+      ],
+      "common_mistakes_en": [
+        "Sign error writing alpha + beta = -3/2 instead of +3/2",
+        "Forgetting to square alpha*beta in the denominator of 1/alpha^2 + 1/beta^2"
+      ],
+      "common_mistakes_ta": [
+        "alpha + beta = -(-3)/2 = +3/2 என்பதற்குப் பதிலாக -3/2 எனக் குறிப் பிழை செய்தல்",
+        "1/alpha^2 + 1/beta^2 பகுதியான (alpha*beta)^2-இல் வர்க்கம் போட மறத்தல்"
+      ],
+      "recommended_textbook_practice_ids": [
+        "c10-3-ex3-14-q3-i",
+        "c10-3-ex3-14-q3-ii"
+      ],
+      "bilingual_solution": {
+        "quick_solution_en": "For 2x^2 - 3x + 1 = 0, alpha + beta = 3/2 and alpha*beta = 1/2. New sum S = [(alpha+beta)^2 - 2*alpha*beta]/(alpha*beta)^2 = (9/4 - 1)/(1/4) = (5/4)/(1/4) = 5. New product P = 1/(1/2)^2 = 4. Required equation: x^2 - 5x + 4 = 0.",
+        "understand_deeply_en": "Independent check by factoring: 2x^2 - 3x + 1 = (2x - 1)(x - 1) = 0 has roots alpha = 1/2 and beta = 1. Thus 1/alpha^2 = 4 and 1/beta^2 = 1, whose quadratic equation is (x - 4)(x - 1) = x^2 - 5x + 4 = 0! Using Vieta's method works even when roots are irrational.",
+        "quick_solution_ta": "2x^2 - 3x + 1 = 0-இல் alpha + beta = 3/2, alpha*beta = 1/2. புதிய மூலங்களின் கூடுதல் S = [(3/2)^2 - 2(1/2)]/(1/2)^2 = (5/4)/(1/4) = 5. புதிய பெருக்கற்பலன் P = 1/(1/4) = 4. தேவையான சமன்பாடு: x^2 - 5x + 4 = 0.",
+        "understand_deeply_ta": "காரணிப்படுத்தல் மூலம் சரிபார்ப்பு: 2x^2 - 3x + 1 = (2x - 1)(x - 1) = 0 => மூலங்கள் 1/2, 1. எனவே 1/alpha^2 = 4 மற்றும் 1/beta^2 = 1; சமன்பாடு (x - 4)(x - 1) = x^2 - 5x + 4 = 0!",
+        "required_formulas": [
+          {
+            "en": "Vieta's relations & symmetric identity",
+            "ta": "மூலங்கள்–கெழுக்கள் தொடர்பு",
+            "eq": "alpha^2 + beta^2 = (alpha + beta)^2 - 2*alpha*beta",
+            "math": "\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta"
+          },
+          {
+            "en": "Forming quadratic equation",
+            "ta": "இருபடிச் சமன்பாடு அமைத்தல்",
+            "eq": "x^2 - (Sum of roots)x + (Product of roots) = 0",
+            "math": "x^2 - Sx + P = 0"
+          }
+        ],
+        "steps": [
+          {
+            "en": "From 2x^2 - 3x + 1 = 0 (a = 2, b = -3, c = 1), find alpha + beta and alpha*beta.",
+            "ta": "2x^2 - 3x + 1 = 0 (a = 2, b = -3, c = 1) என்பதிலிருந்து alpha + beta மற்றும் alpha*beta காண்க.",
+            "eq": "alpha + beta = 3/2, alpha*beta = 1/2",
+            "math": "\\alpha + \\beta = -\\dfrac{-3}{2} = \\dfrac{3}{2}, \\qquad \\alpha\\beta = \\dfrac{1}{2}"
+          },
+          {
+            "en": "Compute the sum of the new roots S = 1/alpha^2 + 1/beta^2.",
+            "ta": "புதிய மூலங்களின் கூடுதல் S = 1/alpha^2 + 1/beta^2 கணக்கிடுக.",
+            "eq": "S = (alpha^2 + beta^2)/(alpha*beta)^2 = [(3/2)^2 - 2(1/2)] / (1/2)^2 = (9/4 - 1)/(1/4) = (5/4)/(1/4) = 5",
+            "math": "S = \\dfrac{1}{\\alpha^2} + \\dfrac{1}{\\beta^2} = \\dfrac{(\\alpha + \\beta)^2 - 2\\alpha\\beta}{(\\alpha\\beta)^2} = \\dfrac{\\frac{9}{4} - 1}{\\frac{1}{4}} = \\dfrac{\\frac{5}{4}}{\\frac{1}{4}} = 5"
+          },
+          {
+            "en": "Compute the product of the new roots P = (1/alpha^2)(1/beta^2).",
+            "ta": "புதிய மூலங்களின் பெருக்கற்பலன் P = (1/alpha^2)(1/beta^2) கணக்கிடுக.",
+            "eq": "P = 1/(alpha*beta)^2 = 1/(1/2)^2 = 1/(1/4) = 4",
+            "math": "P = \\dfrac{1}{\\alpha^2} \\cdot \\dfrac{1}{\\beta^2} = \\dfrac{1}{(\\alpha\\beta)^2} = \\dfrac{1}{\\frac{1}{4}} = 4"
+          },
+          {
+            "en": "Form the required quadratic equation x^2 - Sx + P = 0.",
+            "ta": "தேவையான இருபடிச் சமன்பாடு x^2 - Sx + P = 0 எழுதுக.",
+            "eq": "x^2 - 5x + 4 = 0",
+            "math": "x^2 - 5x + 4 = 0"
+          }
+        ],
+        "final_answer_en": "x^2 - 5x + 4 = 0",
+        "final_answer_ta": "x^2 - 5x + 4 = 0",
+        "final_answer_math": "x^2 - 5x + 4 = 0"
+      },
+      "practice_variation": {
+        "label": "Independently authored practice variation (VER labs — NOT a past DGE exam question)",
+        "question_en": "If alpha and beta are the roots of x^2 - 5x + 6 = 0, form the quadratic equation whose roots are 1/alpha^2 and 1/beta^2.",
+        "question_ta": "alpha மற்றும் beta என்பன x^2 - 5x + 6 = 0-இன் மூலங்கள் எனில், 1/alpha^2 மற்றும் 1/beta^2 ஆகியவற்றை மூலங்களாகக் கொண்ட இருபடிச் சமன்பாட்டைக் காண்க.",
+        "answer_en": "36x^2 - 13x + 1 = 0 (since S = 13/36 and P = 1/36)",
+        "answer_ta": "36x^2 - 13x + 1 = 0 (கூடுதல் S = 13/36, பெருக்கற்பலன் P = 1/36)",
+        "verified_check": true
+      },
+      "historical_disclaimer": "Historical compulsory question analysis for educational practice only. Past compulsory questions are NOT guaranteed to recur in future examinations."
+    }
+  ]
+}

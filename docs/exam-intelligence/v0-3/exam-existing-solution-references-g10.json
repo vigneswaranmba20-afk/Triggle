@@ -1,0 +1,2697 @@
+{
+  "schema_version": "0.3.0",
+  "project": "Exam Intelligence V0.3",
+  "organization": "VER labs",
+  "product": "Samacheer Maths",
+  "generated_at": "2026-12-01T03:30:00Z",
+  "summary": {
+    "total_reused_exact_matches": 81,
+    "all_english_solutions_present": 81,
+    "katex_math_present": 68,
+    "full_bilingual_parity_verified": 52,
+    "missing_tamil_question_count": 11,
+    "missing_tamil_steps_count": 29,
+    "missing_dedicated_tamil_answer_field_count": 78,
+    "subpart_subset_scope_flags": 3
+  },
+  "references": [
+    {
+      "exam_question_id": "tn-g10-2024-q01",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "1",
+      "marks": 1,
+      "chapter": 1,
+      "referenced_triggle_ids": [
+        "c10-1-1-6-q1"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": false,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q02",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "2",
+      "marks": 1,
+      "chapter": 1,
+      "referenced_triggle_ids": [
+        "c10-1-1-6-q11"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": false,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q03",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "3",
+      "marks": 1,
+      "chapter": 2,
+      "referenced_triggle_ids": [
+        "c10-2-ex2-10-q5"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": false,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": false,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q04",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "4",
+      "marks": 1,
+      "chapter": 2,
+      "referenced_triggle_ids": [
+        "c10-2-ex2-10-q10"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": false,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": false,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q05",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "5",
+      "marks": 1,
+      "chapter": 3,
+      "referenced_triggle_ids": [
+        "c10-3-ex3-20-q8"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q06",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "6",
+      "marks": 1,
+      "chapter": 3,
+      "referenced_triggle_ids": [
+        "c10-3-ex3-20-q12"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q07",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "7",
+      "marks": 1,
+      "chapter": 4,
+      "referenced_triggle_ids": [
+        "c10-4-ex4-5-q6"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q08",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "8",
+      "marks": 1,
+      "chapter": 4,
+      "referenced_triggle_ids": [
+        "c10-4-ex4-5-q12"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q09",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "9",
+      "marks": 1,
+      "chapter": 5,
+      "referenced_triggle_ids": [
+        "c10-5-ex5-5-q1"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q10",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "10",
+      "marks": 1,
+      "chapter": 6,
+      "referenced_triggle_ids": [
+        "c10-6-ex6-5-q7"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q12",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "12",
+      "marks": 1,
+      "chapter": 7,
+      "referenced_triggle_ids": [
+        "c10-7-ex7-5-q15"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q14",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "14",
+      "marks": 1,
+      "chapter": 8,
+      "referenced_triggle_ids": [
+        "c10-8-ex8-5-q12"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q18",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "18",
+      "marks": 2,
+      "chapter": 3,
+      "referenced_triggle_ids": [
+        "c10-3-ex3-5-q1-i"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q20",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "20",
+      "marks": 2,
+      "chapter": 4,
+      "referenced_triggle_ids": [
+        "c10-4-ex4-3-q1"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q21",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "21",
+      "marks": 2,
+      "chapter": 5,
+      "referenced_triggle_ids": [
+        "c10-5-ex5-1-q7"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q22",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "22",
+      "marks": 2,
+      "chapter": 5,
+      "referenced_triggle_ids": [
+        "c10-5-ex5-3-q10"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q33",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "33",
+      "marks": 5,
+      "chapter": 3,
+      "referenced_triggle_ids": [
+        "c10-3-ex3-19-q13"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q35",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "35",
+      "marks": 5,
+      "chapter": 5,
+      "referenced_triggle_ids": [
+        "c10-5-ex5-1-q5-i"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q36",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "36",
+      "marks": 5,
+      "chapter": 5,
+      "referenced_triggle_ids": [
+        "c10-5-ex5-4-q8"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q40",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "40",
+      "marks": 5,
+      "chapter": 8,
+      "referenced_triggle_ids": [
+        "c10-8-ex8-2-q5"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": true
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q41",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "41",
+      "marks": 5,
+      "chapter": 8,
+      "referenced_triggle_ids": [
+        "c10-8-ex8-4-q6"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q43a",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "43(a)",
+      "marks": 8,
+      "chapter": 4,
+      "referenced_triggle_ids": [
+        "c10-4-ex4-2-q11"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q44a",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "44(a)",
+      "marks": 8,
+      "chapter": 3,
+      "referenced_triggle_ids": [
+        "c10-3-ex3-16-q7"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q44b",
+      "v1_paper_id": "tn-dge-g10-2024-mar-maths",
+      "examination_year": 2024,
+      "question_number": "44(b)",
+      "marks": 8,
+      "chapter": 3,
+      "referenced_triggle_ids": [
+        "c10-3-ex3-15-q2-i",
+        "c10-3-ex3-15-q2-ii"
+      ],
+      "reuse_scope": "multi_id_composite_match",
+      "reuse_scope_note": "Maps 1 exam question to 2 live Triggle sub-part IDs.",
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q01",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "1",
+      "marks": 1,
+      "chapter": 1,
+      "referenced_triggle_ids": [
+        "c10-1-1-6-q5"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": false,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q03",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "3",
+      "marks": 1,
+      "chapter": 2,
+      "referenced_triggle_ids": [
+        "c10-2-ex2-10-q1"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": false,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": false,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q04",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "4",
+      "marks": 1,
+      "chapter": 2,
+      "referenced_triggle_ids": [
+        "c10-2-ex2-10-q9"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": false,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": false,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q05",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "5",
+      "marks": 1,
+      "chapter": 3,
+      "referenced_triggle_ids": [
+        "c10-3-ex3-20-q3"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q06",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "6",
+      "marks": 1,
+      "chapter": 3,
+      "referenced_triggle_ids": [
+        "c10-3-ex3-20-q17"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q07",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "7",
+      "marks": 1,
+      "chapter": 4,
+      "referenced_triggle_ids": [
+        "c10-4-ex4-5-q11"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": false,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q09",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "9",
+      "marks": 1,
+      "chapter": 5,
+      "referenced_triggle_ids": [
+        "c10-5-ex5-5-q7"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q10",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "10",
+      "marks": 1,
+      "chapter": 6,
+      "referenced_triggle_ids": [
+        "c10-6-ex6-5-q10"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q11",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "11",
+      "marks": 1,
+      "chapter": 7,
+      "referenced_triggle_ids": [
+        "c10-7-ex7-5-q1"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q12",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "12",
+      "marks": 1,
+      "chapter": 7,
+      "referenced_triggle_ids": [
+        "c10-7-ex7-5-q13"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q13",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "13",
+      "marks": 1,
+      "chapter": 8,
+      "referenced_triggle_ids": [
+        "c10-8-ex8-5-q9"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q14",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "14",
+      "marks": 1,
+      "chapter": 8,
+      "referenced_triggle_ids": [
+        "c10-8-ex8-5-q15"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q15",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "15",
+      "marks": 2,
+      "chapter": 1,
+      "referenced_triggle_ids": [
+        "c10-1-ex1-1-q2"
+      ],
+      "reuse_scope": "subpart_subset_of_live_exercise",
+      "reuse_scope_note": "Exam asks A x B only; referenced live item c10-1-ex1-1-q2 solves both A x B and B x A.",
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": false,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q17",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "17",
+      "marks": 2,
+      "chapter": 2,
+      "referenced_triggle_ids": [
+        "c10-2-ex2-1-q2"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q18",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "18",
+      "marks": 2,
+      "chapter": 3,
+      "referenced_triggle_ids": [
+        "c10-3-ex3-6-q1-iii"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q21",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "21",
+      "marks": 2,
+      "chapter": 5,
+      "referenced_triggle_ids": [
+        "c10-5-ex5-2-q7"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q23",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "23",
+      "marks": 2,
+      "chapter": 6,
+      "referenced_triggle_ids": [
+        "c10-6-ex6-3-q1"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q24",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "24",
+      "marks": 2,
+      "chapter": 7,
+      "referenced_triggle_ids": [
+        "c10-7-ex7-2-q7"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q29",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "29",
+      "marks": 5,
+      "chapter": 1,
+      "referenced_triggle_ids": [
+        "c10-1-ex1-1-q7-i"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": false,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q30",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "30",
+      "marks": 5,
+      "chapter": 1,
+      "referenced_triggle_ids": [
+        "c10-1-1-4-q2"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": false,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q31",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "31",
+      "marks": 5,
+      "chapter": 2,
+      "referenced_triggle_ids": [
+        "c10-2-ex2-2-q5"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": false,
+        "tamil_question_present": false,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": false,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q32",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "32",
+      "marks": 5,
+      "chapter": 2,
+      "referenced_triggle_ids": [
+        "c10-2-ex2-9-q1-v"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": false,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": false,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q35",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "35",
+      "marks": 5,
+      "chapter": 5,
+      "referenced_triggle_ids": [
+        "c10-5-ex5-1-q6"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q37",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "37",
+      "marks": 5,
+      "chapter": 6,
+      "referenced_triggle_ids": [
+        "c10-6-ex6-1-q6-ii"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q38",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "38",
+      "marks": 5,
+      "chapter": 7,
+      "referenced_triggle_ids": [
+        "c10-7-ex7-3-q2"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q40",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "40",
+      "marks": 5,
+      "chapter": 8,
+      "referenced_triggle_ids": [
+        "c10-8-ex8-2-q7"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": true
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q41",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "41",
+      "marks": 5,
+      "chapter": 8,
+      "referenced_triggle_ids": [
+        "c10-8-ex8-3-q9-i",
+        "c10-8-ex8-3-q9-ii",
+        "c10-8-ex8-3-q9-iii",
+        "c10-8-ex8-3-q9-iv"
+      ],
+      "reuse_scope": "multi_id_composite_match",
+      "reuse_scope_note": "Maps 1 exam question to 4 live Triggle sub-part IDs.",
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q43b",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "43(b)",
+      "marks": 8,
+      "chapter": 4,
+      "referenced_triggle_ids": [
+        "c10-4-ex4-4-q14"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q44a",
+      "v1_paper_id": "tn-dge-g10-2025-mar-maths",
+      "examination_year": 2025,
+      "question_number": "44(a)",
+      "marks": 8,
+      "chapter": 3,
+      "referenced_triggle_ids": [
+        "c10-3-ex3-16-q1-i"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q01",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "1",
+      "marks": 1,
+      "chapter": 1,
+      "referenced_triggle_ids": [
+        "c10-1-1-6-q8"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": false,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q02",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "2",
+      "marks": 1,
+      "chapter": 1,
+      "referenced_triggle_ids": [
+        "c10-1-1-6-q15"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": false,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q03",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "3",
+      "marks": 1,
+      "chapter": 2,
+      "referenced_triggle_ids": [
+        "c10-2-ex2-10-q3"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": false,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": false,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q04",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "4",
+      "marks": 1,
+      "chapter": 2,
+      "referenced_triggle_ids": [
+        "c10-2-ex2-10-q15"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": false,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": false,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q05",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "5",
+      "marks": 1,
+      "chapter": 3,
+      "referenced_triggle_ids": [
+        "c10-3-ex3-20-q2"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q06",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "6",
+      "marks": 1,
+      "chapter": 3,
+      "referenced_triggle_ids": [
+        "c10-3-ex3-20-q14"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q07",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "7",
+      "marks": 1,
+      "chapter": 4,
+      "referenced_triggle_ids": [
+        "c10-4-ex4-5-q9"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q08",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "8",
+      "marks": 1,
+      "chapter": 5,
+      "referenced_triggle_ids": [
+        "c10-5-ex5-5-q5"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q09",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "9",
+      "marks": 1,
+      "chapter": 5,
+      "referenced_triggle_ids": [
+        "c10-5-ex5-5-q3"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q11",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "11",
+      "marks": 1,
+      "chapter": 7,
+      "referenced_triggle_ids": [
+        "c10-7-ex7-5-q9"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q12",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "12",
+      "marks": 1,
+      "chapter": 7,
+      "referenced_triggle_ids": [
+        "c10-7-ex7-5-q12"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q14",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "14",
+      "marks": 1,
+      "chapter": 8,
+      "referenced_triggle_ids": [
+        "c10-8-ex8-5-q10"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q15",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "15",
+      "marks": 2,
+      "chapter": 1,
+      "referenced_triggle_ids": [
+        "c10-1-1-2-q3"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": false,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q17",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "17",
+      "marks": 2,
+      "chapter": 2,
+      "referenced_triggle_ids": [
+        "c10-2-ex2-3-q1-i"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": false,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": false,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q20",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "20",
+      "marks": 2,
+      "chapter": 3,
+      "referenced_triggle_ids": [
+        "c10-3-ex3-12-q1"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q21",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "21",
+      "marks": 2,
+      "chapter": 3,
+      "referenced_triggle_ids": [
+        "c10-3-ex3-17-q3-i"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q24",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "24",
+      "marks": 2,
+      "chapter": 5,
+      "referenced_triggle_ids": [
+        "c10-5-ex5-3-q12-i"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q26",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "26",
+      "marks": 2,
+      "chapter": 8,
+      "referenced_triggle_ids": [
+        "c10-8-ex8-1-q7"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": false,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": false,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q29",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "29",
+      "marks": 5,
+      "chapter": 1,
+      "referenced_triggle_ids": [
+        "c10-1-ex1-1-q6-ii"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": false,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q30",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "30",
+      "marks": 5,
+      "chapter": 1,
+      "referenced_triggle_ids": [
+        "c10-1-1-5-q8"
+      ],
+      "reuse_scope": "subpart_subset_of_live_exercise",
+      "reuse_scope_note": "Exam asks sub-part (i) only (f(x)=x-1, g(x)=3x+1, h(x)=x^2); referenced live item c10-1-1-5-q8 bundles (i)-(iii).",
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": false,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q32",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "32",
+      "marks": 5,
+      "chapter": 2,
+      "referenced_triggle_ids": [
+        "c10-2-ex2-8-q6-ii"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": false,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": false,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q33",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "33",
+      "marks": 5,
+      "chapter": 3,
+      "referenced_triggle_ids": [
+        "c10-3-ex3-19-q12"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q34",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "34",
+      "marks": 5,
+      "chapter": 4,
+      "referenced_triggle_ids": [
+        "c10-4-ex4-4-q9"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q36",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "36",
+      "marks": 5,
+      "chapter": 5,
+      "referenced_triggle_ids": [
+        "c10-5-ex5-4-q7"
+      ],
+      "reuse_scope": "subpart_subset_of_live_exercise",
+      "reuse_scope_note": "Exam asks altitude through A only; referenced live item c10-5-ex5-4-q7 solves altitudes through A and B.",
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": false,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": false,
+        "tamil_solution_math_verified": false,
+        "bilingual_semantic_parity_verified": false,
+        "human_editorial_review_pending": true,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q39",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "39",
+      "marks": 5,
+      "chapter": 7,
+      "referenced_triggle_ids": [
+        "c10-7-ex7-4-q4"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q40",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "40",
+      "marks": 5,
+      "chapter": 8,
+      "referenced_triggle_ids": [
+        "c10-8-ex8-2-q5"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": true
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q44a",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "44(a)",
+      "marks": 8,
+      "chapter": 3,
+      "referenced_triggle_ids": [
+        "c10-3-ex3-16-q1-v"
+      ],
+      "reuse_scope": "exact_full_match",
+      "reuse_scope_note": null,
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q44b",
+      "v1_paper_id": "tn-dge-g10-2026-mar-maths",
+      "examination_year": 2026,
+      "question_number": "44(b)",
+      "marks": 8,
+      "chapter": 3,
+      "referenced_triggle_ids": [
+        "c10-3-ex3-15-q3-i",
+        "c10-3-ex3-15-q3-ii"
+      ],
+      "reuse_scope": "multi_id_composite_match",
+      "reuse_scope_note": "Maps 1 exam question to 2 live Triggle sub-part IDs.",
+      "live_quality_audit": {
+        "english_steps_present": true,
+        "english_answer_present": true,
+        "katex_math_present": true,
+        "tamil_question_present": true,
+        "tamil_steps_present": true,
+        "tamil_dedicated_answer_field_present": false
+      },
+      "status_ladder": {
+        "source_verified": true,
+        "mapping_verified": true,
+        "english_solution_available": true,
+        "english_solution_math_verified": true,
+        "tamil_question_available": true,
+        "tamil_solution_available": true,
+        "tamil_solution_math_verified": true,
+        "bilingual_semantic_parity_verified": true,
+        "human_editorial_review_pending": false,
+        "publication_cleared": false
+      }
+    }
+  ]
+}
