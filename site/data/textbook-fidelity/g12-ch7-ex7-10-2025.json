@@ -1,0 +1,937 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 7,
+  "exercise": "7.10",
+  "sourceReview": "Compared both exercise page pairs and both printed answer keys. Wording differences affecting scoring are preserved.",
+  "questions": {
+    "1": {
+      "enPage": 54,
+      "taPage": 57,
+      "prompt": [
+        {
+          "en": "A sphere’s volume increases at «3\\pi» cubic centimetres per second. Find the rate of change of its radius when the radius is «\\frac12» centimetres.",
+          "ta": "ஒரு கோளத்தின் கன அளவு வினாடிக்கு «3\\pi» கன செ.மீ. வீதத்தில் அதிகரிக்கிறது. ஆரம் «\\frac12» செ.மீ. ஆக இருக்கும்போது ஆரத்தின் மாறுபாட்டு வீதத்தைக் காண்க.",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "3 cm/s",
+          "ta": "3 செ.மீ./வி.",
+          "math": []
+        },
+        {
+          "en": "2 cm/s",
+          "ta": "2 செ.மீ./வி.",
+          "math": []
+        },
+        {
+          "en": "1 cm/s",
+          "ta": "1 செ.மீ./வி.",
+          "math": []
+        },
+        {
+          "en": "cm/s",
+          "ta": "செ.மீ./வி.",
+          "math": [
+            "\\dfrac12"
+          ]
+        }
+      ],
+      "printedKey": {
+        "en": 1,
+        "ta": 1
+      }
+    },
+    "2": {
+      "enPage": 54,
+      "taPage": 57,
+      "prompt": [
+        {
+          "en": "A balloon rises straight up at 10 m/s. An observer is 40 m from its launch point. Find the rate of change of its angle of elevation in radians per second when it is 30 m above the ground.",
+          "ta": "ஒரு பலூன் வினாடிக்கு 10 மீ. வீதத்தில் செங்குத்தாக உயர்கிறது. ஒருவர் அது புறப்பட்ட இடத்திலிருந்து 40 மீ. தொலைவில் உள்ளார். பலூன் தரையிலிருந்து 30 மீ. உயரத்தில் இருக்கும்போது ஏற்றக் கோணத்தின் மாறுபாட்டு வீதத்தை ரேடியன்/வினாடியில் காண்க.",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "radians/s",
+          "ta": "ரேடியன்/வி.",
+          "math": [
+            "\\dfrac{3}{25}"
+          ]
+        },
+        {
+          "en": "radians/s",
+          "ta": "ரேடியன்/வி.",
+          "math": [
+            "\\dfrac{4}{25}"
+          ]
+        },
+        {
+          "en": "radians/s",
+          "ta": "ரேடியன்/வி.",
+          "math": [
+            "\\dfrac{1}{5}"
+          ]
+        },
+        {
+          "en": "radians/s",
+          "ta": "ரேடியன்/வி.",
+          "math": [
+            "\\dfrac{1}{3}"
+          ]
+        }
+      ],
+      "printedKey": {
+        "en": 2,
+        "ta": 2
+      }
+    },
+    "3": {
+      "enPage": 54,
+      "taPage": 57,
+      "prompt": [
+        {
+          "en": "The position of a particle moving along a horizontal line at time «t» is given below. When is the particle at rest?",
+          "ta": "கிடைமட்டக் கோட்டில் நகரும் துகளின் «t» நேர நிலை கீழே தரப்பட்டுள்ளது. துகள் ஓய்வு நிலைக்கு வரும் நேரம் எது?",
+          "math": [
+            "s(t)=3t^2-2t-8"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "t=0"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "t=\\dfrac13"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "t=1"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "t=3"
+          ]
+        }
+      ],
+      "printedKey": {
+        "en": 2,
+        "ta": 2
+      }
+    },
+    "4": {
+      "enPage": 54,
+      "taPage": 57,
+      "prompt": [
+        {
+          "en": "A stone is thrown vertically upward. Its height after «t» seconds is given below. At what time does it reach its maximum height?",
+          "ta": "ஒரு கல் செங்குத்தாக மேல்நோக்கி எறியப்படுகிறது. «t» வினாடிகளுக்குப் பின் அதன் உயரம் கீழே தரப்பட்டுள்ளது. அது அதிகபட்ச உயரத்தை எப்போது அடையும்?",
+          "math": [
+            "x=80t-16t^2"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2.5"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "3.5"
+          ]
+        }
+      ],
+      "printedKey": {
+        "en": 2,
+        "ta": 2
+      }
+    },
+    "5": {
+      "enPage": 54,
+      "taPage": 57,
+      "prompt": [
+        {
+          "en": "At which point of the curve does the «y»-coordinate change eight times as fast as the «x»-coordinate?",
+          "ta": "வளைவரையின் எந்தப் புள்ளியில் «y»-ஆயத்தொலைவின் மாறுபாட்டு வீதம் «x»-ஆயத்தொலைவின் மாறுபாட்டு வீதத்தின் எட்டு மடங்காகும்?",
+          "math": [
+            "6y=x^3+2"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(4,11)"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(4,-11)"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(-4,11)"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(-4,-11)"
+          ]
+        }
+      ],
+      "printedKey": {
+        "en": 1,
+        "ta": 1
+      }
+    },
+    "6": {
+      "enPage": 54,
+      "taPage": 57,
+      "prompt": [
+        {
+          "en": "Find the «x»-coordinate of the point where the tangent to the curve below has slope «-0.25».",
+          "ta": "கீழுள்ள வளைவரையின் தொடுகோட்டுச் சாய்வு «-0.25» ஆக அமையும் புள்ளியின் «x»-ஆயத்தொலைவைக் காண்க.",
+          "math": [
+            "f(x)=\\sqrt{8-2x}"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-8"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-4"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0"
+          ]
+        }
+      ],
+      "printedKey": {
+        "en": 2,
+        "ta": 2
+      }
+    },
+    "7": {
+      "enPage": 54,
+      "taPage": 57,
+      "prompt": [
+        {
+          "en": "Find the slope of the normal to the curve at «x=\\frac{\\pi}{12}».",
+          "ta": "«x=\\frac{\\pi}{12}»-இல் வளைவரைக்குரிய செங்கோட்டின் சாய்வைக் காண்க.",
+          "math": [
+            "f(x)=2\\cos4x"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-4\\sqrt3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-4"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\dfrac{\\sqrt3}{12}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "4\\sqrt3"
+          ]
+        }
+      ],
+      "printedKey": {
+        "en": 3,
+        "ta": 3
+      }
+    },
+    "8": {
+      "enPage": 54,
+      "taPage": 57,
+      "prompt": [
+        {
+          "en": "When is the tangent to this curve vertical?",
+          "ta": "இவ்வளைவரையின் தொடுகோடு எப்போது நிலைக்குத்தாக இருக்கும்?",
+          "math": [
+            "y^2-xy+9=0"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "y=0"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "y=\\pm\\sqrt3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "y=\\dfrac12"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "y=\\pm3"
+          ]
+        }
+      ],
+      "printedKey": {
+        "en": 4,
+        "ta": 4
+      }
+    },
+    "9": {
+      "enPage": 54,
+      "taPage": 57,
+      "prompt": [
+        {
+          "en": "Find the angle between the two curves at the origin.",
+          "ta": "ஆதியில் இரு வளைவரைகளுக்கு இடையிலான கோணத்தைக் காண்க.",
+          "math": [
+            "y^2=x,\\quad x^2=y"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\tan^{-1}\\left(\\dfrac34\\right)"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\tan^{-1}\\left(\\dfrac43\\right)"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\dfrac\\pi2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\dfrac\\pi4"
+          ]
+        }
+      ],
+      "printedKey": {
+        "en": 3,
+        "ta": 3
+      }
+    },
+    "10": {
+      "enPage": 54,
+      "taPage": 58,
+      "prompt": [
+        {
+          "en": "Find the following limit.",
+          "ta": "பின்வரும் எல்லையின் மதிப்பைக் காண்க.",
+          "math": [
+            "\\lim_{x\\to0}\\left(\\cot x-\\dfrac1x\\right)"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\infty"
+          ]
+        }
+      ],
+      "printedKey": {
+        "en": 1,
+        "ta": 1
+      }
+    },
+    "11": {
+      "enPage": 55,
+      "taPage": 58,
+      "prompt": [
+        {
+          "en": "In which interval is the following function increasing?",
+          "ta": "பின்வரும் சார்பு எந்த இடைவெளியில் இறங்கும்?",
+          "math": [
+            "\\sin^4x+\\cos^4x"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\left[\\dfrac{5\\pi}8,\\dfrac{3\\pi}4\\right]"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\left[\\dfrac\\pi2,\\dfrac{5\\pi}8\\right]"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\left[\\dfrac\\pi4,\\dfrac\\pi2\\right]"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\left[0,\\dfrac\\pi4\\right]"
+          ]
+        }
+      ],
+      "printedKey": {
+        "en": 3,
+        "ta": 3
+      },
+      "sourceDiscrepancy": "English asks increasing and Tamil asks decreasing. Both printed keys mark option 3. Tamil statement has three valid choices."
+    },
+    "12": {
+      "enPage": 55,
+      "taPage": 58,
+      "prompt": [
+        {
+          "en": "Find the value of «c» satisfying Rolle’s theorem for the function on the given interval.",
+          "ta": "கொடுத்த இடைவெளியில் கீழுள்ள சார்பிற்கு ரோலின் தேற்றத்தை நிறைவு செய்யும் «c»-இன் மதிப்பைக் காண்க.",
+          "math": [
+            "f(x)=x^3-3x^2,\\quad x\\in[0,3]"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\sqrt2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\dfrac32"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2"
+          ]
+        }
+      ],
+      "printedKey": {
+        "en": 4,
+        "ta": 4
+      }
+    },
+    "13": {
+      "enPage": 55,
+      "taPage": 58,
+      "prompt": [
+        {
+          "en": "Find the value of «c» satisfying the mean value theorem for the function on the given interval.",
+          "ta": "கொடுத்த இடைவெளியில் கீழுள்ள சார்பிற்குச் சராசரி மதிப்புத் தேற்றத்தை நிறைவு செய்யும் «c»-இன் மதிப்பைக் காண்க.",
+          "math": [
+            "f(x)=\\dfrac1x,\\quad x\\in[1,9]"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2.5"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "3.5"
+          ]
+        }
+      ],
+      "printedKey": {
+        "en": 3,
+        "ta": 3
+      }
+    },
+    "14": {
+      "enPage": 55,
+      "taPage": 58,
+      "prompt": [
+        {
+          "en": "Find the minimum value of the following function.",
+          "ta": "பின்வரும் சார்பின் குறைந்த மதிப்பைக் காண்க.",
+          "math": [
+            "f(x)=|3-x|+9"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "6"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "9"
+          ]
+        }
+      ],
+      "printedKey": {
+        "en": 4,
+        "ta": 4
+      }
+    },
+    "15": {
+      "enPage": 55,
+      "taPage": 58,
+      "prompt": [
+        {
+          "en": "Where on the specified interval is the tangent slope greatest?",
+          "ta": "கொடுக்கப்பட்ட இடைவெளியில் வளைவரையின் மீப்பெரு தொடுகோட்டுச் சாய்வு எங்கு அமையும்?",
+          "math": [
+            "y=e^x\\sin x,\\quad x\\in[0,2\\pi]"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "x=\\dfrac\\pi4"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "x=\\dfrac\\pi2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "x=\\pi"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "x=\\dfrac{3\\pi}2"
+          ]
+        }
+      ],
+      "printedKey": {
+        "en": 2,
+        "ta": 2
+      },
+      "sourceDiscrepancy": "The printed key gives the interior local maximum. The absolute maximum of the slope is at the included endpoint, missing from both sets of choices."
+    },
+    "16": {
+      "enPage": 55,
+      "taPage": 58,
+      "prompt": [
+        {
+          "en": "Find the maximum value of the function on its given domain.",
+          "ta": "கொடுத்த சார்பகத்தில் சார்பின் பெரும மதிப்பைக் காண்க.",
+          "math": [
+            "f(x)=x^2e^{-2x},\\quad x>0"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\dfrac1e"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\dfrac1{2e}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\dfrac1{e^2}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\dfrac4{e^4}"
+          ]
+        }
+      ],
+      "printedKey": {
+        "en": 3,
+        "ta": 3
+      }
+    },
+    "17": {
+      "enPage": 55,
+      "taPage": 58,
+      "prompt": [
+        {
+          "en": "Which listed point on the curve is closest to «(6,0)»?",
+          "ta": "வளைவரையில் «(6,0)»-க்கு மிக அருகில் உள்ள புள்ளி எது?",
+          "math": [
+            "x^2-y^2=4"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(2,0)"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(\\sqrt5,1)"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(3,\\sqrt5)"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(\\sqrt{13},-\\sqrt3)"
+          ]
+        }
+      ],
+      "printedKey": {
+        "en": 3,
+        "ta": 3
+      }
+    },
+    "18": {
+      "enPage": 55,
+      "taPage": 58,
+      "prompt": [
+        {
+          "en": "Find the maximum product of two positive numbers when the sum of their squares is 200.",
+          "ta": "இரண்டு மிகை எண்களின் கூடுதல் 200 எனில் அவற்றின் பெருக்கற்பலனின் பெரும மதிப்பைக் காண்க.",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "100"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "25\\sqrt7"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "28"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "24\\sqrt{14}"
+          ]
+        }
+      ],
+      "printedKey": {
+        "en": 1,
+        "ta": 1
+      },
+      "sourceDiscrepancy": "English specifies a sum of squares and Tamil specifies an ordinary sum. The Tamil maximum is absent from the options."
+    },
+    "19": {
+      "enPage": 55,
+      "taPage": 58,
+      "prompt": [
+        {
+          "en": "Which statement holds for this curve?",
+          "ta": "இவ்வளைவரைக்குப் பொருந்தும் கூற்று எது?",
+          "math": [
+            "y=ax^4+bx^2,\\quad ab>0"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "Has no horizontal tangent.",
+          "ta": "கிடைமட்டத் தொடுகோடு இல்லை.",
+          "math": []
+        },
+        {
+          "en": "Is concave up.",
+          "ta": "மேற்புறமாகக் குழிவு.",
+          "math": []
+        },
+        {
+          "en": "Is concave down.",
+          "ta": "கீழ்ப்புறமாகக் குழிவு.",
+          "math": []
+        },
+        {
+          "en": "Has no points of inflection.",
+          "ta": "வளைவு மாற்றப் புள்ளி இல்லை.",
+          "math": []
+        }
+      ],
+      "printedKey": {
+        "en": 4,
+        "ta": 4
+      }
+    },
+    "20": {
+      "enPage": 55,
+      "taPage": 58,
+      "prompt": [
+        {
+          "en": "Find the point of inflection.",
+          "ta": "வளைவு மாற்றப் புள்ளியைக் காண்க.",
+          "math": [
+            "y=(x-1)^3"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(0,0)"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(0,1)"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(1,0)"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(1,1)"
+          ]
+        }
+      ],
+      "printedKey": {
+        "en": 3,
+        "ta": 3
+      }
+    }
+  }
+}

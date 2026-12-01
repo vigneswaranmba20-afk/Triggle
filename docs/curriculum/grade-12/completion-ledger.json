@@ -67,7 +67,8 @@
       "g12-ch7-ex7.6": 9,
       "g12-ch7-ex7.7": 7,
       "g12-ch7-ex7.8": 12,
-      "g12-ch7-ex7.9": 9
+      "g12-ch7-ex7.9": 9,
+      "g12-ch7-ex7.10": 20
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -1134,8 +1135,8 @@
       "title": "Applications of Differential Calculus",
       "numberedQuestions": 85,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 65,
-      "knownAuthoredTerminalItems": 105,
+      "newlyAuthoredNumbered": 85,
+      "knownAuthoredTerminalItems": 125,
       "exercises": {
         "7.1": {
           "volume": 2,
@@ -1328,28 +1329,28 @@
           "enPdfStart": 58,
           "taPdfStart": 61,
           "numberedQuestions": 20,
-          "terminalItems": null,
+          "terminalItems": 20,
           "questions": {
-            "g12-ch7-ex7.10-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.10-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.10-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.10-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.10-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.10-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.10-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.10-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.10-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.10-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.10-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.10-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.10-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.10-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.10-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.10-q16": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.10-q17": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.10-q18": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.10-q19": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.10-q20": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch7-ex7.10-q1": {"status": "new", "sourcePdf": {"en": 58, "ta": 61}},
+            "g12-ch7-ex7.10-q2": {"status": "new", "sourcePdf": {"en": 58, "ta": 61}},
+            "g12-ch7-ex7.10-q3": {"status": "new", "sourcePdf": {"en": 58, "ta": 61}},
+            "g12-ch7-ex7.10-q4": {"status": "new", "sourcePdf": {"en": 58, "ta": 61}},
+            "g12-ch7-ex7.10-q5": {"status": "new", "sourcePdf": {"en": 58, "ta": 61}},
+            "g12-ch7-ex7.10-q6": {"status": "new", "sourcePdf": {"en": 58, "ta": 61}},
+            "g12-ch7-ex7.10-q7": {"status": "new", "sourcePdf": {"en": 58, "ta": 61}},
+            "g12-ch7-ex7.10-q8": {"status": "new", "sourcePdf": {"en": 58, "ta": 61}},
+            "g12-ch7-ex7.10-q9": {"status": "new", "sourcePdf": {"en": 58, "ta": 61}},
+            "g12-ch7-ex7.10-q10": {"status": "new", "sourcePdf": {"en": 58, "ta": 62}},
+            "g12-ch7-ex7.10-q11": {"status": "new", "sourcePdf": {"en": 59, "ta": 62}, "findings": ["English asks increasing and Tamil asks decreasing. Both printed keys mark option 3. Tamil statement has three valid choices."]},
+            "g12-ch7-ex7.10-q12": {"status": "new", "sourcePdf": {"en": 59, "ta": 62}},
+            "g12-ch7-ex7.10-q13": {"status": "new", "sourcePdf": {"en": 59, "ta": 62}},
+            "g12-ch7-ex7.10-q14": {"status": "new", "sourcePdf": {"en": 59, "ta": 62}},
+            "g12-ch7-ex7.10-q15": {"status": "new", "sourcePdf": {"en": 59, "ta": 62}, "findings": ["The printed key gives the interior local maximum. The absolute maximum of the slope is at the included endpoint, missing from both sets of choices."]},
+            "g12-ch7-ex7.10-q16": {"status": "new", "sourcePdf": {"en": 59, "ta": 62}},
+            "g12-ch7-ex7.10-q17": {"status": "new", "sourcePdf": {"en": 59, "ta": 62}},
+            "g12-ch7-ex7.10-q18": {"status": "new", "sourcePdf": {"en": 59, "ta": 62}, "findings": ["English specifies a sum of squares and Tamil specifies an ordinary sum. The Tamil maximum is absent from the options."]},
+            "g12-ch7-ex7.10-q19": {"status": "new", "sourcePdf": {"en": 59, "ta": 62}},
+            "g12-ch7-ex7.10-q20": {"status": "new", "sourcePdf": {"en": 59, "ta": 62}}
           }
         }
       }
@@ -2065,11 +2066,11 @@
     }
   ],
   "resume": {
-    "exercise": "7.10",
-    "questionId": "g12-ch7-ex7.10-q1",
+    "exercise": "8.1",
+    "questionId": "g12-ch8-ex8.1-q1",
     "volume": 2,
-    "enPdfStart": 58,
-    "taPdfStart": 61,
-    "instruction": "Use both Volume II page images. Verify derivatives, domains and the theorem or geometry assumptions exactly."
+    "enPdfStart": 68,
+    "taPdfStart": 71,
+    "instruction": "Use both Volume II page images. Complete differentials and approximation questions starting from the paired source pages. Check linearization, units and signed versus absolute changes."
   }
 }

@@ -13,6 +13,7 @@ from edition2025.ch4_ex4_6 import SOURCE as EX46
 from edition2025.ch5_ex5_6 import SOURCE as EX56
 from edition2025.ch6_ex6_10 import SOURCE as EX610
 from edition2025.ch7_ex7_5 import SOURCE as EX75
+from edition2025.ch7_ex7_10 import SOURCE as EX710
 
 
 def verify(source):
@@ -50,6 +51,11 @@ def verify(source):
                 ch6_key_page = 299 if lang == 'en' else 327
                 ch6_key = re.split(r'(?:Exercise|பயிற்சி)\s*6\.10', pages[ch6_key_page-1], flags=re.I)[1]
                 assert [int(choice) for choice in re.findall(r'\(([1-4])\)', ch6_key)[:25]] == EX610['printedAnswerKey']
+            elif vol==2:
+                key_page = 260 if lang == 'en' else 277
+                key_table = re.split(r'(?:Exercise|பயிற்சி)\s*7\.10', pages[key_page-1], flags=re.I)[1]
+                actual = [int(choice) for choice in re.findall(r'\(([1-4])\)', key_table)[:20]]
+                assert actual == [q['printedKey'][lang] for q in EX710['questions'].values()]
             print(f'PASS {path.name}, {book["pdfPages"]} pages, SHA-256 and source exercise headings.')
     rows = content()
     if printed_keys:
@@ -58,7 +64,7 @@ def verify(source):
         for q,key in zip(mcqs,printed_keys['en'],strict=True):
             if q['key']=='22':assert key==4 and q['correct']==[2,4]
             else:assert q['correct']==[key],q['id']
-        print('PASS paired printed answer keys for Exercises 1.8, 4.6, 5.6 and 6.10.')
+        print('PASS paired printed answer keys for Exercises 1.8, 4.6, 5.6, 6.10 and 7.10.')
     grouped = Counter(q['exercise'] for q in rows)
     assert grouped == {e['exercise']:e['terminal'] for e in exercises if 'terminal' in e}
     assert len({q['id'] for q in rows}) == len(rows)
