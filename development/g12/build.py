@@ -1,4 +1,4 @@
-"""Build the isolated Chapter 1 reader. Usage: python3 development/g12/build.py OUT."""
+"""Build the isolated Grade 12 reviewer reader. Usage: python3 development/g12/build.py OUT."""
 import argparse
 import hashlib
 import json
@@ -10,15 +10,15 @@ import sys
 HERE=Path(__file__).resolve().parent
 REPO=HERE.parents[1]
 sys.path.insert(0,str(REPO/'site/tools/bulk'))
-from edition2025 import legacy, systems, mcq, ch2_ex2_1_to_2_4, ch2_ex2_5_to_2_7, ch2_ex2_8_to_2_9
+from edition2025 import legacy, systems, mcq, ch2_ex2_1_to_2_4, ch2_ex2_5_to_2_7, ch2_ex2_8_to_2_9, ch3_ex3_1
 
 def content():
     ch1=list(legacy.records(REPO))+systems.records()+mcq.records()
     for r in ch1:
         r.setdefault('chapter',1)
     ch2=ch2_ex2_1_to_2_4.records()+ch2_ex2_5_to_2_7.records()+ch2_ex2_8_to_2_9.records()
-    rows=ch1+ch2
-    assert len({r['id'] for r in rows})==len(rows)==203
+    rows=ch1+ch2+ch3_ex3_1.records()
+    assert len({r['id'] for r in rows})==len(rows)
     return rows
 
 def build(out):
@@ -48,7 +48,7 @@ def build(out):
     ep_src = HERE/'exam-papers'
     if ep_src.is_dir():
         ep_out = out/'exam-papers'
-        shutil.copytree(ep_src, ep_out)
+        shutil.copytree(ep_src, ep_out, dirs_exist_ok=True)
         ep_css = (site/'exam-papers/exam-papers.css').read_text(encoding='utf-8').replace(
             '../assets/vendor/noto-sans-tamil/tamil.woff2', '../tamil.woff2'
         )
@@ -75,4 +75,4 @@ def build(out):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('output',type=Path)
-    print(f"Built 203 lesson records (91 Ch.1 + 112 Ch.2); {build(parser.parse_args().output):,} bytes before service worker.")
+    print(f"Built Grade 12 reviewer reader; {build(parser.parse_args().output):,} bytes before service worker.")

@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Grade 12 public-examination question mappings",
+  "description": "Optional companion to the existing VER labs exam-paper manifest. No mappings are asserted by this schema.",
+  "type": "object",
+  "required": ["schemaVersion", "questions"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "questions": {
+      "type": "object",
+      "description": "Keyed by stable question ID, for example the paper ID followed by the printed question label.",
+      "propertyNames": { "minLength": 1 },
+      "additionalProperties": { "$ref": "#/$defs/question" }
+    }
+  },
+  "$defs": {
+    "reference": { "type": "string", "minLength": 1 },
+    "source": {
+      "type": "object",
+      "required": ["url", "pdfPage"],
+      "additionalProperties": false,
+      "properties": {
+        "url": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "pdfPage": { "type": "integer", "minimum": 1 },
+        "printedPage": { "type": "integer", "minimum": 1 },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      }
+    },
+    "mapping": {
+      "type": "object",
+      "required": ["relation", "chapterId", "verificationStatus"],
+      "additionalProperties": false,
+      "properties": {
+        "relation": { "enum": ["exact_textbook_question", "mathematically_equivalent", "related_pattern"] },
+        "chapterId": { "type": "string", "pattern": "^g12-ch([1-9]|1[0-2])$" },
+        "exerciseId": { "$ref": "#/$defs/reference" },
+        "textbookQuestionId": { "type": "string", "pattern": "^g12-ch([1-9]|1[0-2])-ex" },
+        "conceptIds": { "type": "array", "items": { "$ref": "#/$defs/reference" }, "uniqueItems": true },
+        "patternId": { "$ref": "#/$defs/reference" },
+        "verificationStatus": { "enum": ["pending", "verified", "disputed"] },
+        "evidenceRef": { "$ref": "#/$defs/reference" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "relation": { "enum": ["exact_textbook_question", "mathematically_equivalent"] } } },
+          "then": { "required": ["exerciseId", "textbookQuestionId"] }
+        },
+        {
+          "if": { "properties": { "relation": { "const": "related_pattern" } } },
+          "then": { "required": ["patternId"] }
+        },
+        {
+          "if": { "properties": { "verificationStatus": { "const": "verified" } } },
+          "then": { "required": ["evidenceRef"] }
+        }
+      ]
+    },
+    "question": {
+      "type": "object",
+      "required": ["paperId", "questionNumber", "curriculumVersion", "officialSource", "verificationStatus"],
+      "additionalProperties": false,
+      "properties": {
+        "paperId": {
+          "$ref": "#/$defs/reference",
+          "description": "Foreign key to the existing paper manifest, which carries year, session, examination type and PDF."
+        },
+        "questionNumber": { "$ref": "#/$defs/reference" },
+        "marks": { "type": "number", "minimum": 0 },
+        "curriculumVersion": { "$ref": "#/$defs/reference" },
+        "officialSource": { "$ref": "#/$defs/source" },
+        "verificationStatus": { "enum": ["pending", "verified", "disputed"] },
+        "mappings": { "type": "array", "items": { "$ref": "#/$defs/mapping" }, "uniqueItems": true },
+        "workedSolutionRef": { "$ref": "#/$defs/reference" },
+        "markingGuidanceRef": { "$ref": "#/$defs/reference" },
+        "commonMistakeRefs": { "type": "array", "items": { "$ref": "#/$defs/reference" }, "uniqueItems": true }
+      }
+    }
+  }
+}

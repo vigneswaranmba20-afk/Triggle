@@ -284,6 +284,9 @@ jobs:
         run: |
           set -euo pipefail
           python development/g12/test_math.py
+          python development/g12/test_ch2_math.py
+          python development/g12/test_ch3_ex3_1.py
+          python development/g12/audit_sources.py
           mkdir -p /tmp/samacheer-release/site /tmp/samacheer-release/dashboard /tmp/g12-screenshots
           cp -a site/. /tmp/samacheer-release/site/
           TRIGGLE_G12_PREVIEW=1 node site/tools/build_student_release.cjs /tmp/samacheer-release/site
@@ -294,6 +297,8 @@ jobs:
           node --input-type=module --check < /tmp/samacheer-release/_worker.js
           node development/g12/test_auth_security.mjs /tmp/samacheer-release
           python development/g12/test_browser.py /tmp/samacheer-release/site/g12-preview /tmp/g12-screenshots
+          python development/g12/test_ch2_browser.py /tmp/samacheer-release/site/g12-preview /tmp/g12-screenshots
+          python development/g12/test_ch3_browser.py /tmp/samacheer-release/site/g12-preview
           python development/g12/test_cache.py /tmp/samacheer-release/site/g12-preview
           python development/g12/test_workshop.py /tmp/samacheer-release/site/g12-preview /tmp/g12-screenshots
           python development/g12/test_home_entry.py /tmp/samacheer-release

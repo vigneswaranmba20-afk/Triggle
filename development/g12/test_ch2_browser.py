@@ -40,7 +40,7 @@ def run(build, shots):
 
             p.goto(url)
             p.locator('.chapter-hub-card').first.wait_for(state='visible')
-            assert p.locator('.chapter-hub-card').count() == 2
+            assert p.locator('.chapter-hub-card').count() == 3
             assert p.locator('.chapter-block').count() == 0
             p.locator('a[href="#chapter-2"]').tap()
             assert p.locator('a[href^="#ex-1."]').count() == 0
@@ -132,6 +132,17 @@ def run(build, shots):
             assert p.locator('.options button').nth(2).get_attribute('class') == 'bad'
             p.locator('.options button').nth(0).tap()
             assert p.locator('.options button').nth(0).get_attribute('class') == 'good'
+
+            # The two editions ask for different extrema in Q8.
+            p.goto(url + '#g12-ch2-ex2.9-q8')
+            p.wait_for_function("document.querySelector('main').dataset.route.endsWith('q8')")
+            for lang, correct in (('en', 1), ('ta', 3)):
+                if p.locator('html').get_attribute('lang') != lang:
+                    p.locator('#language').tap()
+                p.locator('.options button').nth(correct - 1).tap()
+                assert p.locator('.options button').nth(correct - 1).get_attribute('class') == 'good'
+                p.locator('.options button').nth(3 - correct).tap()
+                assert p.locator('.options button').nth(3 - correct).get_attribute('class') == 'bad'
 
             # Offline reload check on Chapter 2
             p.evaluate('navigator.serviceWorker.ready')

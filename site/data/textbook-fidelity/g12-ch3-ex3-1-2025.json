@@ -1,0 +1,198 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "chapter": 3,
+  "exercise": "3.1",
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "sourceReview": "English and Tamil page images compared. Source spellings preserved, including the printed Tamil spelling in Q1.",
+  "questions": {
+    "1": {
+      "enPage": 106,
+      "taPage": 114,
+      "prompt": [
+        {
+          "en": "If the sides of a cubic box are increased by 1, 2, 3 units respectively to form a cuboid, then the volume is increased by 52 cubic units. Find the volume of the cuboid.",
+          "ta": "ஒரு கனச் சதுரப் பெட்டியின் பக்கங்களை 1, 2, 3 அலகுகள் அதிகரிப்பதால் கனச்சதுரப் பெட்டியின் கொள்ளளவைவிட 52 கன அலகுகள் அதிகமுள்ள கனச் செவ்வகம் கிடைக்கிறது எனில், கன செவ்கத்தின் கொள்ளளவைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 106,
+      "taPage": 114,
+      "prompt": [
+        {
+          "en": "Construct a cubic equation with roots",
+          "ta": "கொடுக்கப்பட்ட மூலங்களைக் கொண்டு முப்படி சமன்பாடுகளை உருவாக்குக",
+          "math": []
+        },
+        {
+          "en": "«1», «2», and «3»",
+          "ta": "«1», «2», மற்றும் «3»",
+          "math": []
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 106,
+      "taPage": 114,
+      "prompt": [
+        {
+          "en": "Construct a cubic equation with roots",
+          "ta": "கொடுக்கப்பட்ட மூலங்களைக் கொண்டு முப்படி சமன்பாடுகளை உருவாக்குக",
+          "math": []
+        },
+        {
+          "en": "«1», «1», and «-2»",
+          "ta": "«1», «1», மற்றும் «-2»",
+          "math": []
+        }
+      ]
+    },
+    "2-iii": {
+      "enPage": 106,
+      "taPage": 114,
+      "prompt": [
+        {
+          "en": "Construct a cubic equation with roots",
+          "ta": "கொடுக்கப்பட்ட மூலங்களைக் கொண்டு முப்படி சமன்பாடுகளை உருவாக்குக",
+          "math": []
+        },
+        {
+          "en": "«2», «\\dfrac12», and «1».",
+          "ta": "«2», «\\dfrac12», மற்றும் «1»",
+          "math": []
+        }
+      ]
+    },
+    "3-i": {
+      "enPage": 106,
+      "taPage": 115,
+      "prompt": [
+        {
+          "en": "If «\\alpha», «\\beta» and «\\gamma» are the roots of the cubic equation «x^3+2x^2+3x+4=0», form a cubic equation whose roots are",
+          "ta": "«x^3+2x^2+3x+4=0» எனும் முப்படி சமன்பாட்டின் மூலங்கள் «\\alpha», «\\beta» மற்றும் «\\gamma» எனில் கீழ்க்காணும் மூலங்களைக் கொண்டு முப்படி சமன்பாடுகளை உருவாக்குக.",
+          "math": []
+        },
+        {
+          "en": "«2\\alpha», «2\\beta», «2\\gamma»",
+          "ta": "«2\\alpha», «2\\beta» மற்றும் «2\\gamma»",
+          "math": []
+        }
+      ]
+    },
+    "3-ii": {
+      "enPage": 106,
+      "taPage": 115,
+      "prompt": [
+        {
+          "en": "If «\\alpha», «\\beta» and «\\gamma» are the roots of the cubic equation «x^3+2x^2+3x+4=0», form a cubic equation whose roots are",
+          "ta": "«x^3+2x^2+3x+4=0» எனும் முப்படி சமன்பாட்டின் மூலங்கள் «\\alpha», «\\beta» மற்றும் «\\gamma» எனில் கீழ்க்காணும் மூலங்களைக் கொண்டு முப்படி சமன்பாடுகளை உருவாக்குக.",
+          "math": []
+        },
+        {
+          "en": "«\\dfrac1\\alpha», «\\dfrac1\\beta», «\\dfrac1\\gamma»",
+          "ta": "«\\dfrac1\\alpha», «\\dfrac1\\beta» மற்றும் «\\dfrac1\\gamma»",
+          "math": []
+        }
+      ]
+    },
+    "3-iii": {
+      "enPage": 106,
+      "taPage": 115,
+      "prompt": [
+        {
+          "en": "If «\\alpha», «\\beta» and «\\gamma» are the roots of the cubic equation «x^3+2x^2+3x+4=0», form a cubic equation whose roots are",
+          "ta": "«x^3+2x^2+3x+4=0» எனும் முப்படி சமன்பாட்டின் மூலங்கள் «\\alpha», «\\beta» மற்றும் «\\gamma» எனில் கீழ்க்காணும் மூலங்களைக் கொண்டு முப்படி சமன்பாடுகளை உருவாக்குக.",
+          "math": []
+        },
+        {
+          "en": "«-\\alpha», «-\\beta», «-\\gamma»",
+          "ta": "«-\\alpha», «-\\beta» மற்றும் «-\\gamma»",
+          "math": []
+        }
+      ]
+    },
+    "4": {
+      "enPage": 106,
+      "taPage": 115,
+      "prompt": [
+        {
+          "en": "Solve the equation «3x^3-16x^2+23x-6=0» if the product of two roots is 1.",
+          "ta": "«3x^3-16x^2+23x-6=0» எனும் சமன்பாட்டின் இரு மூலங்களின் பெருக்கல் 1 எனில் சமன்பாட்டினைத் தீர்க்க.",
+          "math": []
+        }
+      ]
+    },
+    "5": {
+      "enPage": 106,
+      "taPage": 115,
+      "prompt": [
+        {
+          "en": "Find the sum of squares of roots of the equation «2x^4-8x^3+6x^2-3=0».",
+          "ta": "«2x^4-8x^3+6x^2-3=0» எனும் சமன்பாட்டின் மூலங்களின் வர்க்கங்களின் கூடுதல் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "6": {
+      "enPage": 107,
+      "taPage": 115,
+      "prompt": [
+        {
+          "en": "Solve the equation «x^3-9x^2+14x+24=0» if it is given that two of its roots are in the ratio «3:2».",
+          "ta": "«x^3-9x^2+14x+24=0» எனும் சமன்பாட்டின் இரு மூலங்கள் «3:2» என்ற விகிதத்தில் அமைந்ததால், சமன்பாட்டை தீர்க்க.",
+          "math": []
+        }
+      ]
+    },
+    "7": {
+      "enPage": 107,
+      "taPage": 115,
+      "prompt": [
+        {
+          "en": "If «\\alpha», «\\beta», and «\\gamma» are the roots of the polynomial equation «ax^3+bx^2+cx+d=0», find the value of «\\sum\\dfrac{\\alpha}{\\beta\\gamma}» in terms of the coefficients.",
+          "ta": "«\\alpha», «\\beta» மற்றும் «\\gamma» ஆகியன «ax^3+bx^2+cx+d=0» எனும் பல்லுறுப்புக்கோவை சமன்பாட்டின் மூலங்களாக இருப்பின், கெழுக்கள் வாயிலாக «\\sum\\dfrac{\\alpha}{\\beta\\gamma}»-ன் மதிப்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "8": {
+      "enPage": 107,
+      "taPage": 115,
+      "prompt": [
+        {
+          "en": "If «\\alpha», «\\beta», «\\gamma», and «\\delta» are the roots of the polynomial equation «2x^4+5x^3-7x^2+8=0», find a quadratic equation with integer coefficients whose roots are «\\alpha+\\beta+\\gamma+\\delta» and «\\alpha\\beta\\gamma\\delta».",
+          "ta": "«\\alpha», «\\beta», «\\gamma» மற்றும் «\\delta» ஆகியன «2x^4+5x^3-7x^2+8=0» எனும் பல்லுறுப்புக்கோவை சமன்பாட்டின் மூலங்கள் எனில், «\\alpha+\\beta+\\gamma+\\delta» மற்றும் «\\alpha\\beta\\gamma\\delta» ஆகியவற்றினை மூலங்களாகவும் முழு எண்களை கெழுக்களாகவும் கொண்ட ஓர் இருபடி சமன்பாட்டைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "9": {
+      "enPage": 107,
+      "taPage": 115,
+      "prompt": [
+        {
+          "en": "If the equations «x^2+px+q=0» and «x^2+p^{\\prime}x+q^{\\prime}=0» have a common root, show that it must be equal to «\\dfrac{pq^{\\prime}-p^{\\prime}q}{q-q^{\\prime}}» or «\\dfrac{q-q^{\\prime}}{p^{\\prime}-p}».",
+          "ta": "«x^2+px+q=0» மற்றும் «x^2+p^{\\prime}x+q^{\\prime}=0» ஆகிய இரு சமன்பாடுகளுக்கும் ஒரு பொதுவான மூலம் இருப்பின், அம் மூலம் «\\dfrac{pq^{\\prime}-p^{\\prime}q}{q-q^{\\prime}}» அல்லது «\\dfrac{q-q^{\\prime}}{p^{\\prime}-p}» ஆகும் எனக்காட்டுக.",
+          "math": []
+        }
+      ]
+    },
+    "10": {
+      "enPage": 107,
+      "taPage": 115,
+      "prompt": [
+        {
+          "en": "A 12 metre tall tree was broken into two parts. It was found that the height of the part which was left standing was the cube root of the length of the part that was cut away. Formulate this into a mathematical problem to find the height of the part which was left standing.",
+          "ta": "12 மீட்டர் உயரமுள்ள ஒரு மரம் இரு பகுதிகளாக முறிந்துள்ளது. முறிந்த இடம் வரை இருக்கும் கீழ்ப்பகுதி, உடைப்பின் மேற்பகுதியின் நீளத்தின் கனமூலம் ஆகும். இந்தத் தகவலை கீழ்ப்பகுதியின் நீளம் காணும் வகையில் கணிதவியல் கணக்காக மாற்றுக.",
+          "math": []
+        }
+      ]
+    }
+  }
+}
