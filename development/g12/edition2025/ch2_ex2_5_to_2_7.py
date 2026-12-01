@@ -198,9 +198,11 @@ def records():
         q(5, "10-i", 72, 78,
           [b("Find the square roots of «4 + 3i».", "«4 + 3i»-ன் வர்க்கமூலம் காண்க.")],
           [
-              b("Use the formula «\\sqrt{a + ib} = \\pm\\left(\\sqrt{\\dfrac{|z|+a}{2}} + i\\,\\dfrac{b}{|b|}\\sqrt{\\dfrac{|z|-a}{2}}\\right)» for «b \\neq 0».",
-                "சூத்திரத்தைப் பயன்படுத்துக: «\\sqrt{a + ib} = \\pm\\left(\\sqrt{\\dfrac{|z|+a}{2}} + i\\,\\dfrac{b}{|b|}\\sqrt{\\dfrac{|z|-a}{2}}\\right)».",
-                r"\begin{aligned} |4 + 3i| &= \sqrt{4^2 + 3^2} = 5,\qquad a = 4,\; b = 3 > 0 \\ \sqrt{4 + 3i} &= \pm\left(\sqrt{\frac{5+4}{2}} + i\sqrt{\frac{5-4}{2}}\right) = \pm\left(\frac{3}{\sqrt{2}} + i\frac{1}{\sqrt{2}}\right) \end{aligned}")
+              b("Write the square-root equation in terms of the two possible values of w. The sign of the imaginary part is set by b, which is positive here.",
+                "வர்க்கமூலச் சமன்பாட்டின் இரு தீர்வுகளை w மதிப்புகளாக எழுதுக. கற்பனைப் பகுதியின் குறியை b தீர்மானிக்கிறது; இங்கு b நேர்மம்.",
+                r"w^2=4+3i,\quad |4+3i|=5",
+                r"w=\pm\left(\sqrt{\dfrac{5+4}{2}}+i\sqrt{\dfrac{5-4}{2}}\right)",
+                r"w=\pm\left(\dfrac3{\sqrt2}+\dfrac i{\sqrt2}\right)")
           ],
           [
               b("Verification: «\\left(\\frac{3+i}{\\sqrt{2}}\\right)^2 = \\frac{9 + 6i - 1}{2} = \\frac{8 + 6i}{2} = 4 + 3i».",
@@ -215,7 +217,8 @@ def records():
           [
               b("Compute «|-6 + 8i| = 10» and apply the square-root formula with «a = -6, b = 8 > 0».",
                 "«|-6 + 8i| = 10», «a = -6, b = 8 > 0» எனப் பிரதியிடவும்.",
-                r"\sqrt{-6 + 8i} = \pm\left(\sqrt{\frac{10 + (-6)}{2}} + i\sqrt{\frac{10 - (-6)}{2}}\right) = \pm\left(\sqrt{2} + i\sqrt{8}\right) = \pm\left(\sqrt{2} + i\,2\sqrt{2}\right)")
+                r"w^2=-6+8i",
+                r"w = \pm\left(\sqrt{\frac{10 + (-6)}{2}} + i\sqrt{\frac{10 - (-6)}{2}}\right) = \pm\left(\sqrt{2} + i\sqrt{8}\right) = \pm\left(\sqrt{2} + i\,2\sqrt{2}\right)")
           ],
           [
               b("Verification: «(\\sqrt{2} + i2\\sqrt{2})^2 = 2 + 8i - 8 = -6 + 8i».",
@@ -228,7 +231,8 @@ def records():
           [
               b("Compute «|-5 - 12i| = 13». Since «b = -12 < 0», use the minus sign between real and imaginary parts.",
                 "«|-5 - 12i| = 13». «b = -12 < 0» என்பதால் நடுவில் கழித்தல் குறி இடவும்.",
-                r"\sqrt{-5 - 12i} = \pm\left(\sqrt{\frac{13 + (-5)}{2}} - i\sqrt{\frac{13 - (-5)}{2}}\right) = \pm(\sqrt{4} - i\sqrt{9}) = \pm(2 - 3i)")
+                r"w^2=-5-12i",
+                r"w = \pm\left(\sqrt{\frac{13 + (-5)}{2}} - i\sqrt{\frac{13 - (-5)}{2}}\right) = \pm(\sqrt{4} - i\sqrt{9}) = \pm(2 - 3i)")
           ],
           [
               b("Verification: «(2 - 3i)^2 = 4 - 12i - 9 = -5 - 12i».",

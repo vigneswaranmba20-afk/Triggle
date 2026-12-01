@@ -1,0 +1,141 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 11,
+  "exercise": "11.4",
+  "sourceReview": "Checked English printed page 210 and Tamil printed page 222. In Question 1(iv) the page image confirms exponent −x/2, matching the normalized density and both answer keys.",
+  "questions": {
+    "1-i": {
+      "enPage": 210,
+      "taPage": 222,
+      "prompt": [
+        {
+          "en": "For the given probability mass function, find the mean and variance of X.",
+          "ta": "கொடுக்கப்பட்ட நிகழ்தகவு நிறைச் சார்பிற்கு X-இன் சராசரியையும் பரவற்படியையும் காண்க.",
+          "math": [
+            "f(x)=\\begin{cases}1/10&x=2,5\\\\1/5&x=0,1,3,4\\end{cases}"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 210,
+      "taPage": 222,
+      "prompt": [
+        {
+          "en": "For the given probability mass function, find the mean and variance of X.",
+          "ta": "கொடுக்கப்பட்ட நிகழ்தகவு நிறைச் சார்பிற்கு X-இன் சராசரியையும் பரவற்படியையும் காண்க.",
+          "math": [
+            "f(x)=(4-x)/6,\\quad x=1,2,3"
+          ]
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 210,
+      "taPage": 222,
+      "prompt": [
+        {
+          "en": "For the given probability density function, find the mean and variance of X.",
+          "ta": "கொடுக்கப்பட்ட நிகழ்தகவு அடர்த்திச் சார்பிற்கு X-இன் சராசரியையும் பரவற்படியையும் காண்க.",
+          "math": [
+            "f(x)=\\begin{cases}2(x-1)&1<x<2\\\\0&x\\notin(1,2)\\end{cases}"
+          ]
+        }
+      ]
+    },
+    "1-iv": {
+      "enPage": 210,
+      "taPage": 222,
+      "prompt": [
+        {
+          "en": "For the given probability density function, find the mean and variance of X.",
+          "ta": "கொடுக்கப்பட்ட நிகழ்தகவு அடர்த்திச் சார்பிற்கு X-இன் சராசரியையும் பரவற்படியையும் காண்க.",
+          "math": [
+            "f(x)=\\begin{cases}\\tfrac12e^{-x/2}&x>0\\\\0&x\\le0\\end{cases}"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 210,
+      "taPage": 222,
+      "prompt": [
+        {
+          "en": "Two balls are drawn successively without replacement from an urn of four red and three black balls. Let X be the number of red balls drawn. Find its probability mass function and mean.",
+          "ta": "நான்கு சிவப்புப் பந்துகளும் மூன்று கருப்புப் பந்துகளும் உள்ள கூடையிலிருந்து பதிலீடு செய்யாமல் அடுத்தடுத்து இரண்டு பந்துகள் எடுக்கப்படுகின்றன. எடுக்கப்படும் சிவப்புப் பந்துகளின் எண்ணிக்கை X. அதன் நிகழ்தகவு நிறைச் சார்பையும் சராசரியையும் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "3": {
+      "enPage": 210,
+      "taPage": 222,
+      "prompt": [
+        {
+          "en": "The discrete random variable X has mean μ and variance σ². Given these two expectations, find μ and σ².",
+          "ta": "தனிநிலை சமவாய்ப்பு மாறி X-இன் சராசரி μ, பரவற்படி σ². கொடுக்கப்பட்ட இரு எதிர்பார்ப்பு மதிப்புகளிலிருந்து μ, σ² ஆகியவற்றைக் காண்க.",
+          "math": [
+            "E(X+3)=10",
+            "E((X+3)^2)=116"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "enPage": 210,
+      "taPage": 222,
+      "prompt": [
+        {
+          "en": "Four fair coins are tossed once. Find the probability mass function, mean and variance of the number of heads.",
+          "ta": "நான்கு சீரான நாணயங்கள் ஒருமுறை சுண்டப்படுகின்றன. விழும் தலைகளின் எண்ணிக்கைக்குரிய நிகழ்தகவு நிறைச் சார்பு, சராசரி, பரவற்படி ஆகியவற்றைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "5": {
+      "enPage": 210,
+      "taPage": 222,
+      "prompt": [
+        {
+          "en": "A commuter train arrives at a station on time every half hour. A student travels from home to the station each morning. Let X be the wait in minutes after arriving at the station. Use the given probability density to find and interpret its expected value.",
+          "ta": "பயணிகள் இரயில் ஒவ்வொரு அரை மணி நேரத்திற்கும் நிலையத்திற்குக் குறித்த நேரத்தில் வருகிறது. ஒரு மாணவர் தினமும் காலையில் வீட்டிலிருந்து நிலையத்திற்குச் செல்கிறார். நிலையத்தை அடைந்த பின் காத்திருக்கும் நேரம் நிமிடங்களில் X என்க. கொடுக்கப்பட்ட அடர்த்திச் சார்பிலிருந்து அதன் எதிர்பார்ப்பு மதிப்பைக் கணக்கிட்டு விளக்குக.",
+          "math": [
+            "f(x)=\\begin{cases}1/30&0<x<30\\\\0&x\\notin(0,30)\\end{cases}"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "enPage": 210,
+      "taPage": 222,
+      "prompt": [
+        {
+          "en": "The time until failure of a computer component, in thousands of hours, has the density shown. Find its expected life.",
+          "ta": "கணினியில் பயன்படும் ஒரு மின்னணுச் சாதனம் பழுதடையும் வரை உள்ள நேரம் ஆயிரம் மணிநேர அலகில் தரப்பட்டுள்ளது. கொடுக்கப்பட்ட நிகழ்தகவு அடர்த்திச் சார்பிலிருந்து அதன் எதிர்பார்க்கப்படும் ஆயுட்காலத்தைக் காண்க.",
+          "math": [
+            "f(x)=\\begin{cases}3e^{-3x}&x>0\\\\0&x\\le0\\end{cases}"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "enPage": 210,
+      "taPage": 222,
+      "prompt": [
+        {
+          "en": "For the given probability density function, find the mean and variance of X.",
+          "ta": "கொடுக்கப்பட்ட நிகழ்தகவு அடர்த்திச் சார்பிற்கு X-இன் சராசரியையும் பரவற்படியையும் காண்க.",
+          "math": [
+            "f(x)=\\begin{cases}16xe^{-4x}&x>0\\\\0&x\\le0\\end{cases}"
+          ]
+        }
+      ]
+    }
+  }
+}

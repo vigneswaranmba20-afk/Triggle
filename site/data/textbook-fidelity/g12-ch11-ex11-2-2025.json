@@ -1,0 +1,334 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 11,
+  "exercise": "11.2",
+  "sourceReview": "Compared English printed page 194 and Tamil printed pages 205–206, including all inequalities and both six-step distributions.",
+  "questions": {
+    "1": {
+      "enPage": 194,
+      "taPage": 205,
+      "prompt": [
+        {
+          "en": "Three fair coins are tossed together. Find the probability mass function of the number of heads.",
+          "ta": "மூன்று சீரான நாணயங்கள் ஒரே நேரத்தில் சுண்டப்படுகின்றன. கிடைக்கும் தலைகளின் எண்ணிக்கைக்கான நிகழ்தகவு நிறைச் சார்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 194,
+      "taPage": 205,
+      "prompt": [
+        {
+          "en": "A six-faced die has one face marked 1, two marked 3 and three marked 5. It is rolled twice. Let X be the total of the two scores.",
+          "ta": "ஆறு முகப் பகடையில் ஒரு முகத்தில் 1, இரு முகங்களில் 3, மூன்று முகங்களில் 5 குறிக்கப்பட்டுள்ளன. பகடை இருமுறை உருட்டப்படுகிறது. இரு எண்களின் கூட்டுத்தொகை X என்க.",
+          "math": []
+        },
+        {
+          "en": "Find the probability mass function.",
+          "ta": "நிகழ்தகவு நிறைச் சார்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 194,
+      "taPage": 205,
+      "prompt": [
+        {
+          "en": "A six-faced die has one face marked 1, two marked 3 and three marked 5. It is rolled twice. Let X be the total of the two scores.",
+          "ta": "ஆறு முகப் பகடையில் ஒரு முகத்தில் 1, இரு முகங்களில் 3, மூன்று முகங்களில் 5 குறிக்கப்பட்டுள்ளன. பகடை இருமுறை உருட்டப்படுகிறது. இரு எண்களின் கூட்டுத்தொகை X என்க.",
+          "math": []
+        },
+        {
+          "en": "Find the cumulative distribution function.",
+          "ta": "குவிவு பரவல் சார்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "2-iii": {
+      "enPage": 194,
+      "taPage": 205,
+      "prompt": [
+        {
+          "en": "A six-faced die has one face marked 1, two marked 3 and three marked 5. It is rolled twice. Let X be the total of the two scores.",
+          "ta": "ஆறு முகப் பகடையில் ஒரு முகத்தில் 1, இரு முகங்களில் 3, மூன்று முகங்களில் 5 குறிக்கப்பட்டுள்ளன. பகடை இருமுறை உருட்டப்படுகிறது. இரு எண்களின் கூட்டுத்தொகை X என்க.",
+          "math": []
+        },
+        {
+          "en": "Find the probability.",
+          "ta": "நிகழ்தகவைக் காண்க.",
+          "math": [
+            "P(4\\le X<10)"
+          ]
+        }
+      ]
+    },
+    "2-iv": {
+      "enPage": 194,
+      "taPage": 205,
+      "prompt": [
+        {
+          "en": "A six-faced die has one face marked 1, two marked 3 and three marked 5. It is rolled twice. Let X be the total of the two scores.",
+          "ta": "ஆறு முகப் பகடையில் ஒரு முகத்தில் 1, இரு முகங்களில் 3, மூன்று முகங்களில் 5 குறிக்கப்பட்டுள்ளன. பகடை இருமுறை உருட்டப்படுகிறது. இரு எண்களின் கூட்டுத்தொகை X என்க.",
+          "math": []
+        },
+        {
+          "en": "Find the probability.",
+          "ta": "நிகழ்தகவைக் காண்க.",
+          "math": [
+            "P(X\\ge6)"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 194,
+      "taPage": 205,
+      "prompt": [
+        {
+          "en": "Find the probability mass function and cumulative distribution function for the number of girls in a four-child family, assuming equal probabilities for boys and girls.",
+          "ta": "நான்கு குழந்தைகள் உள்ள குடும்பத்தில் மகன், மகள் பிறப்பதற்குச் சம நிகழ்தகவுகள் என்க. மகள்களின் எண்ணிக்கைக்குரிய நிகழ்தகவு நிறைச் சார்பையும் குவிவு பரவல் சார்பையும் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "4-i": {
+      "enPage": 194,
+      "taPage": 205,
+      "prompt": [
+        {
+          "en": "A discrete random variable takes only 0, 1 and 2 and has the probability mass function shown.",
+          "ta": "ஒரு தனிநிலை சமவாய்ப்பு மாறி 0, 1, 2 ஆகிய மதிப்புகளை மட்டுமே பெறுகிறது. அதன் நிகழ்தகவு நிறைச் சார்பு கீழே தரப்பட்டுள்ளது.",
+          "math": [
+            "f(x)=\\begin{cases}(x^2+1)/k&x=0,1,2\\\\0&x\\notin\\{0,1,2\\}\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find k.",
+          "ta": "k-இன் மதிப்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "4-ii": {
+      "enPage": 194,
+      "taPage": 205,
+      "prompt": [
+        {
+          "en": "A discrete random variable takes only 0, 1 and 2 and has the probability mass function shown.",
+          "ta": "ஒரு தனிநிலை சமவாய்ப்பு மாறி 0, 1, 2 ஆகிய மதிப்புகளை மட்டுமே பெறுகிறது. அதன் நிகழ்தகவு நிறைச் சார்பு கீழே தரப்பட்டுள்ளது.",
+          "math": [
+            "f(x)=\\begin{cases}(x^2+1)/k&x=0,1,2\\\\0&x\\notin\\{0,1,2\\}\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the cumulative distribution function.",
+          "ta": "குவிவு பரவல் சார்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "4-iii": {
+      "enPage": 194,
+      "taPage": 205,
+      "prompt": [
+        {
+          "en": "A discrete random variable takes only 0, 1 and 2 and has the probability mass function shown.",
+          "ta": "ஒரு தனிநிலை சமவாய்ப்பு மாறி 0, 1, 2 ஆகிய மதிப்புகளை மட்டுமே பெறுகிறது. அதன் நிகழ்தகவு நிறைச் சார்பு கீழே தரப்பட்டுள்ளது.",
+          "math": [
+            "f(x)=\\begin{cases}(x^2+1)/k&x=0,1,2\\\\0&x\\notin\\{0,1,2\\}\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the probability.",
+          "ta": "நிகழ்தகவைக் காண்க.",
+          "math": [
+            "P(X\\ge1)"
+          ]
+        }
+      ]
+    },
+    "5-i": {
+      "enPage": 194,
+      "taPage": 206,
+      "prompt": [
+        {
+          "en": "The cumulative distribution function of a discrete random variable is given.",
+          "ta": "ஒரு தனிநிலை சமவாய்ப்பு மாறியின் குவிவு பரவல் சார்பு தரப்பட்டுள்ளது.",
+          "math": [
+            "F(x)=\\begin{cases}0&x<-1\\\\0.15&-1\\le x<0\\\\0.35&0\\le x<1\\\\0.60&1\\le x<2\\\\0.85&2\\le x<3\\\\1&3\\le x\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the probability mass function.",
+          "ta": "நிகழ்தகவு நிறைச் சார்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "5-ii": {
+      "enPage": 194,
+      "taPage": 206,
+      "prompt": [
+        {
+          "en": "The cumulative distribution function of a discrete random variable is given.",
+          "ta": "ஒரு தனிநிலை சமவாய்ப்பு மாறியின் குவிவு பரவல் சார்பு தரப்பட்டுள்ளது.",
+          "math": [
+            "F(x)=\\begin{cases}0&x<-1\\\\0.15&-1\\le x<0\\\\0.35&0\\le x<1\\\\0.60&1\\le x<2\\\\0.85&2\\le x<3\\\\1&3\\le x\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the probability.",
+          "ta": "நிகழ்தகவைக் காண்க.",
+          "math": [
+            "P(X<1)"
+          ]
+        }
+      ]
+    },
+    "5-iii": {
+      "enPage": 194,
+      "taPage": 206,
+      "prompt": [
+        {
+          "en": "The cumulative distribution function of a discrete random variable is given.",
+          "ta": "ஒரு தனிநிலை சமவாய்ப்பு மாறியின் குவிவு பரவல் சார்பு தரப்பட்டுள்ளது.",
+          "math": [
+            "F(x)=\\begin{cases}0&x<-1\\\\0.15&-1\\le x<0\\\\0.35&0\\le x<1\\\\0.60&1\\le x<2\\\\0.85&2\\le x<3\\\\1&3\\le x\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the probability.",
+          "ta": "நிகழ்தகவைக் காண்க.",
+          "math": [
+            "P(X\\ge2)"
+          ]
+        }
+      ]
+    },
+    "6-i": {
+      "enPage": 194,
+      "taPage": 206,
+      "prompt": [
+        {
+          "en": "The probability mass function of X is given by the table.",
+          "ta": "X-இன் நிகழ்தகவு நிறைச் சார்பு அட்டவணையில் தரப்பட்டுள்ளது.",
+          "math": [
+            "\\begin{array}{c|rrrrr}x&1&2&3&4&5\\\\\\hline f(x)&k^2&2k^2&3k^2&2k&3k\\end{array}"
+          ]
+        },
+        {
+          "en": "Find k.",
+          "ta": "k-இன் மதிப்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "6-ii": {
+      "enPage": 194,
+      "taPage": 206,
+      "prompt": [
+        {
+          "en": "The probability mass function of X is given by the table.",
+          "ta": "X-இன் நிகழ்தகவு நிறைச் சார்பு அட்டவணையில் தரப்பட்டுள்ளது.",
+          "math": [
+            "\\begin{array}{c|rrrrr}x&1&2&3&4&5\\\\\\hline f(x)&k^2&2k^2&3k^2&2k&3k\\end{array}"
+          ]
+        },
+        {
+          "en": "Find the probability.",
+          "ta": "நிகழ்தகவைக் காண்க.",
+          "math": [
+            "P(2\\le X<5)"
+          ]
+        }
+      ]
+    },
+    "6-iii": {
+      "enPage": 194,
+      "taPage": 206,
+      "prompt": [
+        {
+          "en": "The probability mass function of X is given by the table.",
+          "ta": "X-இன் நிகழ்தகவு நிறைச் சார்பு அட்டவணையில் தரப்பட்டுள்ளது.",
+          "math": [
+            "\\begin{array}{c|rrrrr}x&1&2&3&4&5\\\\\\hline f(x)&k^2&2k^2&3k^2&2k&3k\\end{array}"
+          ]
+        },
+        {
+          "en": "Find the probability.",
+          "ta": "நிகழ்தகவைக் காண்க.",
+          "math": [
+            "P(3<X)"
+          ]
+        }
+      ]
+    },
+    "7-i": {
+      "enPage": 194,
+      "taPage": 206,
+      "prompt": [
+        {
+          "en": "The cumulative distribution function of a discrete random variable is given.",
+          "ta": "ஒரு தனிநிலை சமவாய்ப்பு மாறியின் குவிவு பரவல் சார்பு தரப்பட்டுள்ளது.",
+          "math": [
+            "F(x)=\\begin{cases}0&x<0\\\\1/2&0\\le x<1\\\\3/5&1\\le x<2\\\\4/5&2\\le x<3\\\\9/10&3\\le x<4\\\\1&4\\le x\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the probability mass function.",
+          "ta": "நிகழ்தகவு நிறைச் சார்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "7-ii": {
+      "enPage": 194,
+      "taPage": 206,
+      "prompt": [
+        {
+          "en": "The cumulative distribution function of a discrete random variable is given.",
+          "ta": "ஒரு தனிநிலை சமவாய்ப்பு மாறியின் குவிவு பரவல் சார்பு தரப்பட்டுள்ளது.",
+          "math": [
+            "F(x)=\\begin{cases}0&x<0\\\\1/2&0\\le x<1\\\\3/5&1\\le x<2\\\\4/5&2\\le x<3\\\\9/10&3\\le x<4\\\\1&4\\le x\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the probability.",
+          "ta": "நிகழ்தகவைக் காண்க.",
+          "math": [
+            "P(X<3)"
+          ]
+        }
+      ]
+    },
+    "7-iii": {
+      "enPage": 194,
+      "taPage": 206,
+      "prompt": [
+        {
+          "en": "The cumulative distribution function of a discrete random variable is given.",
+          "ta": "ஒரு தனிநிலை சமவாய்ப்பு மாறியின் குவிவு பரவல் சார்பு தரப்பட்டுள்ளது.",
+          "math": [
+            "F(x)=\\begin{cases}0&x<0\\\\1/2&0\\le x<1\\\\3/5&1\\le x<2\\\\4/5&2\\le x<3\\\\9/10&3\\le x<4\\\\1&4\\le x\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the probability.",
+          "ta": "நிகழ்தகவைக் காண்க.",
+          "math": [
+            "P(X\\ge2)"
+          ]
+        }
+      ]
+    }
+  }
+}

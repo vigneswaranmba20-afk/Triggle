@@ -1,0 +1,316 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 11,
+  "exercise": "11.3",
+  "sourceReview": "Checked English printed pages 202–203 and Tamil printed page 214. Question 2 writes x<2 in English and x≤2 in Tamil, with density zero at 2 under both. Question 4 uses exponent −x/3.",
+  "questions": {
+    "1": {
+      "enPage": 202,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "Find k for the following probability density of X.",
+          "ta": "X-இன் நிகழ்தகவு அடர்த்திச் சார்பு கீழே உள்ளது. k-இன் மதிப்பைக் காண்க.",
+          "math": [
+            "f(x)=\\begin{cases}kx e^{-2x}&x>0\\\\0&x\\le0\\end{cases}"
+          ]
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 202,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "The probability density of X is given below.",
+          "ta": "X-இன் நிகழ்தகவு அடர்த்திச் சார்பு கீழே தரப்பட்டுள்ளது.",
+          "math": [
+            "f(x)=\\begin{cases}x&0<x<1\\\\2-x&1\\le x<2\\\\0&x\\notin(0,2)\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the probability.",
+          "ta": "நிகழ்தகவைக் காண்க.",
+          "math": [
+            "P(0.2\\le X<0.6)"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "Tamil includes x=2 in the 2−x branch, English places it outside. Both assign f(2)=0 and define the same density."
+    },
+    "2-ii": {
+      "enPage": 202,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "The probability density of X is given below.",
+          "ta": "X-இன் நிகழ்தகவு அடர்த்திச் சார்பு கீழே தரப்பட்டுள்ளது.",
+          "math": [
+            "f(x)=\\begin{cases}x&0<x<1\\\\2-x&1\\le x<2\\\\0&x\\notin(0,2)\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the probability.",
+          "ta": "நிகழ்தகவைக் காண்க.",
+          "math": [
+            "P(1.2\\le X<1.8)"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "Tamil includes x=2 in the 2−x branch, English places it outside. Both assign f(2)=0 and define the same density."
+    },
+    "2-iii": {
+      "enPage": 202,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "The probability density of X is given below.",
+          "ta": "X-இன் நிகழ்தகவு அடர்த்திச் சார்பு கீழே தரப்பட்டுள்ளது.",
+          "math": [
+            "f(x)=\\begin{cases}x&0<x<1\\\\2-x&1\\le x<2\\\\0&x\\notin(0,2)\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the probability.",
+          "ta": "நிகழ்தகவைக் காண்க.",
+          "math": [
+            "P(0.5\\le X<1.5)"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "Tamil includes x=2 in the 2−x branch, English places it outside. Both assign f(2)=0 and define the same density."
+    },
+    "3-i": {
+      "enPage": 202,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "The daily amount of milk sold at a booth ranges from 200 to 600 litres and has the density shown.",
+          "ta": "ஒரு பால் விற்பனையகத்தில் நாள்தோறும் விற்கப்படும் பால் 200 முதல் 600 லிட்டர்கள் வரை உள்ளது. அதன் நிகழ்தகவு அடர்த்திச் சார்பு கீழே தரப்பட்டுள்ளது.",
+          "math": [
+            "f(x)=\\begin{cases}k&200\\le x\\le600\\\\0&x\\notin[200,600]\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find k.",
+          "ta": "k-இன் மதிப்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "3-ii": {
+      "enPage": 202,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "The daily amount of milk sold at a booth ranges from 200 to 600 litres and has the density shown.",
+          "ta": "ஒரு பால் விற்பனையகத்தில் நாள்தோறும் விற்கப்படும் பால் 200 முதல் 600 லிட்டர்கள் வரை உள்ளது. அதன் நிகழ்தகவு அடர்த்திச் சார்பு கீழே தரப்பட்டுள்ளது.",
+          "math": [
+            "f(x)=\\begin{cases}k&200\\le x\\le600\\\\0&x\\notin[200,600]\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the distribution function.",
+          "ta": "பரவல் சார்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "3-iii": {
+      "enPage": 202,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "The daily amount of milk sold at a booth ranges from 200 to 600 litres and has the density shown.",
+          "ta": "ஒரு பால் விற்பனையகத்தில் நாள்தோறும் விற்கப்படும் பால் 200 முதல் 600 லிட்டர்கள் வரை உள்ளது. அதன் நிகழ்தகவு அடர்த்திச் சார்பு கீழே தரப்பட்டுள்ளது.",
+          "math": [
+            "f(x)=\\begin{cases}k&200\\le x\\le600\\\\0&x\\notin[200,600]\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the probability of daily sales between 300 and 500 litres.",
+          "ta": "தினசரி விற்பனை 300 முதல் 500 லிட்டர்களுக்கு இடையில் இருப்பதன் நிகழ்தகவைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "4-i": {
+      "enPage": 202,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "The probability density of X is given below.",
+          "ta": "X-இன் நிகழ்தகவு அடர்த்திச் சார்பு கீழே தரப்பட்டுள்ளது.",
+          "math": [
+            "f(x)=\\begin{cases}ke^{-x/3}&x>0\\\\0&x\\le0\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find k.",
+          "ta": "k-இன் மதிப்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "4-ii": {
+      "enPage": 202,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "The probability density of X is given below.",
+          "ta": "X-இன் நிகழ்தகவு அடர்த்திச் சார்பு கீழே தரப்பட்டுள்ளது.",
+          "math": [
+            "f(x)=\\begin{cases}ke^{-x/3}&x>0\\\\0&x\\le0\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the distribution function.",
+          "ta": "பரவல் சார்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "4-iii": {
+      "enPage": 202,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "The probability density of X is given below.",
+          "ta": "X-இன் நிகழ்தகவு அடர்த்திச் சார்பு கீழே தரப்பட்டுள்ளது.",
+          "math": [
+            "f(x)=\\begin{cases}ke^{-x/3}&x>0\\\\0&x\\le0\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the probability.",
+          "ta": "நிகழ்தகவைக் காண்க.",
+          "math": [
+            "P(X<3)"
+          ]
+        }
+      ]
+    },
+    "4-iv": {
+      "enPage": 202,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "The probability density of X is given below.",
+          "ta": "X-இன் நிகழ்தகவு அடர்த்திச் சார்பு கீழே தரப்பட்டுள்ளது.",
+          "math": [
+            "f(x)=\\begin{cases}ke^{-x/3}&x>0\\\\0&x\\le0\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the probability.",
+          "ta": "நிகழ்தகவைக் காண்க.",
+          "math": [
+            "P(5\\le X)"
+          ]
+        }
+      ]
+    },
+    "4-v": {
+      "enPage": 202,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "The probability density of X is given below.",
+          "ta": "X-இன் நிகழ்தகவு அடர்த்திச் சார்பு கீழே தரப்பட்டுள்ளது.",
+          "math": [
+            "f(x)=\\begin{cases}ke^{-x/3}&x>0\\\\0&x\\le0\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the probability.",
+          "ta": "நிகழ்தகவைக் காண்க.",
+          "math": [
+            "P(X\\le4)"
+          ]
+        }
+      ]
+    },
+    "5-i": {
+      "enPage": 203,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "The probability density of X is given below.",
+          "ta": "X-இன் நிகழ்தகவு அடர்த்திச் சார்பு கீழே தரப்பட்டுள்ளது.",
+          "math": [
+            "f(x)=\\begin{cases}x+1&-1\\le x<0\\\\1-x&0\\le x<1\\\\0&x\\notin[-1,1)\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the distribution function.",
+          "ta": "பரவல் சார்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "5-ii": {
+      "enPage": 203,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "The probability density of X is given below.",
+          "ta": "X-இன் நிகழ்தகவு அடர்த்திச் சார்பு கீழே தரப்பட்டுள்ளது.",
+          "math": [
+            "f(x)=\\begin{cases}x+1&-1\\le x<0\\\\1-x&0\\le x<1\\\\0&x\\notin[-1,1)\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the probability.",
+          "ta": "நிகழ்தகவைக் காண்க.",
+          "math": [
+            "P(-0.5\\le X\\le0.5)"
+          ]
+        }
+      ]
+    },
+    "6-i": {
+      "enPage": 203,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "The cumulative distribution function of X is given below.",
+          "ta": "X-இன் குவிவு பரவல் சார்பு கீழே தரப்பட்டுள்ளது.",
+          "math": [
+            "F(x)=\\begin{cases}0&x<0\\\\(x^2+x)/2&0\\le x<1\\\\1&1\\le x\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the probability density.",
+          "ta": "நிகழ்தகவு அடர்த்திச் சார்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "6-ii": {
+      "enPage": 203,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "The cumulative distribution function of X is given below.",
+          "ta": "X-இன் குவிவு பரவல் சார்பு கீழே தரப்பட்டுள்ளது.",
+          "math": [
+            "F(x)=\\begin{cases}0&x<0\\\\(x^2+x)/2&0\\le x<1\\\\1&1\\le x\\end{cases}"
+          ]
+        },
+        {
+          "en": "Find the probability.",
+          "ta": "நிகழ்தகவைக் காண்க.",
+          "math": [
+            "P(0.3\\le X\\le0.6)"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "edition": 2025,
   "manifest": "docs/reference-library/2025-user-textbook-manifest.json",
-  "units": "One numbered main question per printed number. Each last exercise in a chapter is multiple choice. PDF page numbers are one-based. Volume 1 has eight preliminary pages and volume 2 has four. Terminal counts use printed subpart labels where audited. Whole-grade terminal counts remain unconfirmed.",
+  "units": "One numbered main question per printed number. Each last exercise in a chapter is multiple choice. PDF page numbers are one-based. Volume 1 has eight preliminary pages and volume 2 has four. Terminal counts use separately presented printed subparts. The 92 exercises contain 1,096 terminal solution records.",
   "exercises": [
     {
       "exercise": "1.1",
@@ -756,7 +756,8 @@
       "main": 4,
       "mcq": 0,
       "enPdf": 188,
-      "taPdf": 199
+      "taPdf": 199,
+      "terminal": 4
     },
     {
       "exercise": "11.2",
@@ -764,7 +765,8 @@
       "main": 7,
       "mcq": 0,
       "enPdf": 198,
-      "taPdf": 209
+      "taPdf": 209,
+      "terminal": 18
     },
     {
       "exercise": "11.3",
@@ -772,7 +774,8 @@
       "main": 6,
       "mcq": 0,
       "enPdf": 206,
-      "taPdf": 218
+      "taPdf": 218,
+      "terminal": 16
     },
     {
       "exercise": "11.4",
@@ -780,7 +783,8 @@
       "main": 7,
       "mcq": 0,
       "enPdf": 214,
-      "taPdf": 226
+      "taPdf": 226,
+      "terminal": 10
     },
     {
       "exercise": "11.5",
@@ -788,7 +792,8 @@
       "main": 9,
       "mcq": 0,
       "enPdf": 222,
-      "taPdf": 234
+      "taPdf": 234,
+      "terminal": 18
     },
     {
       "exercise": "11.6",
@@ -796,7 +801,8 @@
       "main": 20,
       "mcq": 20,
       "enPdf": 222,
-      "taPdf": 235
+      "taPdf": 235,
+      "terminal": 20
     },
     {
       "exercise": "12.1",
@@ -804,7 +810,8 @@
       "main": 10,
       "mcq": 0,
       "enPdf": 239,
-      "taPdf": 254
+      "taPdf": 254,
+      "terminal": 18
     },
     {
       "exercise": "12.2",
@@ -812,7 +819,8 @@
       "main": 15,
       "mcq": 0,
       "enPdf": 252,
-      "taPdf": 268
+      "taPdf": 268,
+      "terminal": 37
     },
     {
       "exercise": "12.3",
@@ -820,7 +828,8 @@
       "main": 20,
       "mcq": 20,
       "enPdf": 253,
-      "taPdf": 269
+      "taPdf": 269,
+      "terminal": 20
     }
   ]
 }

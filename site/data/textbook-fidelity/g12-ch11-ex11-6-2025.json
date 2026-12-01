@@ -1,0 +1,882 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 11,
+  "exercise": "11.6",
+  "sourceReview": "Compared the two printed exercise sets and answer keys. Question 10 calls the three answers distractors, but the key assumes three total choices. Tamil Question 18 uses பரவல் where English specifies variance.",
+  "questions": {
+    "1": {
+      "enPage": 218,
+      "taPage": 231,
+      "prompt": [
+        {
+          "en": "Which statement is correct for the random variable X with the given density?",
+          "ta": "கொடுக்கப்பட்ட அடர்த்தியுடைய சமவாய்ப்பு மாறி X-க்கு எக்கூற்று சரியானது?",
+          "math": [
+            "f(x)=\\begin{cases}2/x^3&x\\ge1\\\\0&x<1\\end{cases}"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "Both mean and variance exist.",
+          "ta": "சராசரி, பரவற்படி இரண்டும் உள்ளன.",
+          "math": []
+        },
+        {
+          "en": "Mean exists, but variance does not.",
+          "ta": "சராசரி உள்ளது; பரவற்படி இல்லை.",
+          "math": []
+        },
+        {
+          "en": "Neither mean nor variance exists.",
+          "ta": "சராசரி, பரவற்படி இரண்டும் இல்லை.",
+          "math": []
+        },
+        {
+          "en": "Variance exists, but mean does not.",
+          "ta": "பரவற்படி உள்ளது; சராசரி இல்லை.",
+          "math": []
+        }
+      ]
+    },
+    "2": {
+      "enPage": 219,
+      "taPage": 231,
+      "prompt": [
+        {
+          "en": "A rod of length 2ℓ breaks into two pieces at random. The shorter length has the stated density. Find its mean and variance, respectively.",
+          "ta": "2ℓ நீளமுள்ள கம்பி சமவாய்ப்புமுறையில் இரு துண்டுகளாக உடைகிறது. குறைந்த நீளத்தின் அடர்த்தி தரப்பட்டுள்ளது. அதன் சராசரி, பரவற்படி ஆகியவற்றை முறையே காண்க.",
+          "math": [
+            "f(x)=\\begin{cases}1/\\ell&0<x<\\ell\\\\0&\\ell\\le x<2\\ell\\end{cases}"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\ell/2,\\;\\ell^2/3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\ell/2,\\;\\ell^2/6"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\ell,\\;\\ell^2/12"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\ell/2,\\;\\ell^2/12"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 219,
+      "taPage": 231,
+      "prompt": [
+        {
+          "en": "A player rolls a fair six-faced die, wins ₹36 for a six and loses ₹k² if the face k is 1, 2, 3, 4 or 5. Find the expected net gain in rupees.",
+          "ta": "ஒருவர் சீரான ஆறு முகப் பகடையை உருட்டுகிறார். 6 எனில் ₹36 வெற்றி. முக எண் k என்பது 1, 2, 3, 4, 5 ஆகியவற்றில் ஒன்று எனில் ₹k² இழப்பு. ரூபாயில் எதிர்பார்க்கப்படும் நிகர வெற்றித் தொகையைக் காண்க.",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "19/6"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-19/6"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "3/2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-3/2"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "enPage": 219,
+      "taPage": 231,
+      "prompt": [
+        {
+          "en": "A six-faced die numbered 1 to 6 and a four-faced die numbered 1 to 4 are rolled. Let X be the sum. How many outcomes are in the inverse image of seven?",
+          "ta": "1 முதல் 6 வரை எண்கள் கொண்ட ஆறு முகப் பகடையும் 1 முதல் 4 வரை எண்கள் கொண்ட நான்கு முகப் பகடையும் உருட்டப்படுகின்றன. கூட்டுத்தொகை X எனில் 7-இன் நேர்மாறு பிம்பத்தில் எத்தனை விளைவுகள் உள்ளன?",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "4"
+          ]
+        }
+      ]
+    },
+    "5": {
+      "enPage": 219,
+      "taPage": 231,
+      "prompt": [
+        {
+          "en": "Find the standard deviation of the stated binomial variable.",
+          "ta": "கொடுக்கப்பட்ட ஈருறுப்பு மாறியின் திட்ட விலக்கத்தைக் காண்க.",
+          "math": [
+            "X\\sim B(25,0.8)"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "6"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "4"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "enPage": 219,
+      "taPage": 232,
+      "prompt": [
+        {
+          "en": "A coin is tossed n times. Let X be the number of heads minus the number of tails. Which are the possible values of X?",
+          "ta": "ஒரு நாணயம் n முறை சுண்டப்படுகிறது. தலைகளின் எண்ணிக்கையிலிருந்து பூக்களின் எண்ணிக்கையைக் கழித்தது X எனில் அதன் சாத்திய மதிப்புகள் எவை?",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "i+2n,\\ i=0,1,\\ldots,n"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2i-n,\\ i=0,1,\\ldots,n"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "n-i,\\ i=0,1,\\ldots,n"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2i+2n,\\ i=0,1,\\ldots,n"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "enPage": 219,
+      "taPage": 232,
+      "prompt": [
+        {
+          "en": "A continuous random variable has the stated density on its support. Which pair cannot be the endpoints a and b?",
+          "ta": "ஒரு தொடர்ச்சியான சமவாய்ப்பு மாறியின் இடைவெளியில் கொடுக்கப்பட்ட அடர்த்தி உள்ளது. a, b ஆகியவற்றுக்கு எந்த இணை பொருந்தாது?",
+          "math": [
+            "f(x)=1/12\\quad(a<x<b)"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0,12"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "5,17"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "7,19"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "16,24"
+          ]
+        }
+      ]
+    },
+    "8": {
+      "enPage": 219,
+      "taPage": 232,
+      "prompt": [
+        {
+          "en": "Four buses bring 160 pupils from one school to a football stadium, carrying 42, 36, 34 and 48, respectively. Select one pupil uniformly and let X be the number of pupils on that pupil’s bus. Select one of the four drivers uniformly and let Y be the number on that driver’s bus. Find the means of X and Y.",
+          "ta": "ஒரு பள்ளியிலிருந்து கால்பந்து அரங்கிற்கு நான்கு பேருந்துகளில் முறையே 42, 36, 34, 48 என மொத்தம் 160 மாணவர்கள் வருகின்றனர். ஒரு மாணவரைச் சமவாய்ப்பில் தேர்ந்தெடுக்கும்போது அவரது பேருந்திலுள்ள மாணவர் எண்ணிக்கை X. நான்கு ஓட்டுநர்களில் ஒருவரைச் சமவாய்ப்பில் தேர்ந்தெடுக்கும்போது அவரது பேருந்திலுள்ள மாணவர் எண்ணிக்கை Y. X, Y ஆகியவற்றின் சராசரிகளைக் காண்க.",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "50,40"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "40,50"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "40.75,40"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "41,41"
+          ]
+        }
+      ]
+    },
+    "9": {
+      "enPage": 219,
+      "taPage": 232,
+      "prompt": [
+        {
+          "en": "Two independent coin tosses have head probabilities 0.6 and 0.5. If X counts heads, find its expectation.",
+          "ta": "சார்பற்ற இரு நாணயச் சுண்டல்களில் தலை விழும் நிகழ்தகவுகள் 0.6, 0.5. தலைகளின் எண்ணிக்கை X எனில் அதன் எதிர்பார்ப்பு மதிப்பைக் காண்க.",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0.11"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1.1"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "11"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1"
+          ]
+        }
+      ]
+    },
+    "10": {
+      "enPage": 220,
+      "taPage": 232,
+      "prompt": [
+        {
+          "en": "A multiple-choice exam has five questions with three possible distractors per question. Find the probability that a student who guesses gets four or more right.",
+          "ta": "பலவுள் தெரிவுத் தேர்வில் ஐந்து வினாக்கள் உள்ளன. ஒவ்வொரு வினாவிற்கும் மூன்று கவனச் சிதறல் விடைகள் உள்ளன. ஊகித்து விடையளிக்கும் மாணவர் நான்கு அல்லது அதற்கு மேற்பட்ட வினாக்களைச் சரியாகச் செய்வதன் நிகழ்தகவைக் காண்க.",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "11/243"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "10/243"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1/243"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "5/243"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "Both printed texts use a word for distractors. Three incorrect alternatives plus one correct choice give 1/64, which is absent. The printed key assumes three total choices and gives choice 1. Scoring is disabled."
+    },
+    "11": {
+      "enPage": 220,
+      "taPage": 232,
+      "prompt": [
+        {
+          "en": "Given the two equations, find the probability that X is zero.",
+          "ta": "இரு சமன்பாடுகளும் கொடுக்கப்பட்டுள்ளன. X பூச்சியமாகும் நிகழ்தகவைக் காண்க.",
+          "math": [
+            "P(X=0)=1-P(X=1)",
+            "E(X)=3\\operatorname{Var}(X)"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2/3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2/5"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1/5"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1/3"
+          ]
+        }
+      ]
+    },
+    "12": {
+      "enPage": 220,
+      "taPage": 232,
+      "prompt": [
+        {
+          "en": "Let X be binomial with mean 6 and variance 2.4. Find the probability of five successes.",
+          "ta": "ஈருறுப்பு மாறி X-இன் சராசரி 6; பரவற்படி 2.4. ஐந்து வெற்றிகளின் நிகழ்தகவைக் காண்க.",
+          "math": [
+            "P(X=5)"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\binom{10}5(3/5)^6(2/5)^4"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\binom{10}5(3/5)^{10}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\binom{10}5(3/5)^4(2/5)^6"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\binom{10}5(3/5)^5(2/5)^5"
+          ]
+        }
+      ]
+    },
+    "13": {
+      "enPage": 220,
+      "taPage": 233,
+      "prompt": [
+        {
+          "en": "A random variable has the density and mean shown. Find a and b, respectively.",
+          "ta": "ஒரு சமவாய்ப்பு மாறியின் அடர்த்தியும் சராசரியும் தரப்பட்டுள்ளன. a, b ஆகியவற்றை முறையே காண்க.",
+          "math": [
+            "f(x)=\\begin{cases}ax+b&0<x<1\\\\0&x\\notin(0,1)\\end{cases}",
+            "E(X)=7/12"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1,\\;1/2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1/2,\\;1"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2,\\;1"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1,\\;2"
+          ]
+        }
+      ]
+    },
+    "14": {
+      "enPage": 220,
+      "taPage": 233,
+      "prompt": [
+        {
+          "en": "The only values of X are zero, one and two. Given the probability recurrence and the mass at zero, find k.",
+          "ta": "பூச்சியம், 1, 2 ஆகியவை X-இன் சாத்திய மதிப்புகள். நிகழ்தகவு மீள்வரையறையும் பூச்சியத்தின் நிறையும் கொடுக்கப்பட்டுள்ளன. k-ஐக் காண்க.",
+          "math": [
+            "P(X=i)=kP(X=i-1)",
+            "i=1,2,\\quad P(X=0)=1/7"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "4"
+          ]
+        }
+      ]
+    },
+    "15": {
+      "enPage": 220,
+      "taPage": 233,
+      "prompt": [
+        {
+          "en": "Which of the following are discrete random variables?",
+          "ta": "பின்வருவனவற்றுள் எவை தனிநிலை சமவாய்ப்பு மாறிகள்?",
+          "math": []
+        },
+        {
+          "en": "I. Cars passing a given traffic signal in one day.",
+          "ta": "I. ஒரு நாளில் குறிப்பிட்ட போக்குவரத்துச் சமிக்கையைக் கடக்கும் மகிழுந்துகளின் எண்ணிக்கை.",
+          "math": []
+        },
+        {
+          "en": "II. Customers in a queue for train tickets at a particular moment.",
+          "ta": "II. ஒரு குறிப்பிட்ட கணத்தில் தொடர்வண்டிச் சீட்டு வாங்க வரிசையில் காத்திருப்பவர்களின் எண்ணிக்கை.",
+          "math": []
+        },
+        {
+          "en": "III. Time taken to complete a phone call.",
+          "ta": "III. ஒரு தொலைபேசி அழைப்பை நிறைவு செய்யும் காலம்.",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "I and II",
+          "ta": "I மற்றும் II",
+          "math": []
+        },
+        {
+          "en": "II only",
+          "ta": "II மட்டும்",
+          "math": []
+        },
+        {
+          "en": "III only",
+          "ta": "III மட்டும்",
+          "math": []
+        },
+        {
+          "en": "II and III",
+          "ta": "II மற்றும் III",
+          "math": []
+        }
+      ]
+    },
+    "16": {
+      "enPage": 220,
+      "taPage": 233,
+      "prompt": [
+        {
+          "en": "The given function is a probability density. Find a.",
+          "ta": "கொடுக்கப்பட்ட சார்பு ஒரு நிகழ்தகவு அடர்த்திச் சார்பு. a-இன் மதிப்பைக் காண்க.",
+          "math": [
+            "f(x)=\\begin{cases}2x&0\\le x\\le a\\\\0&x\\notin[0,a]\\end{cases}"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "4"
+          ]
+        }
+      ]
+    },
+    "17": {
+      "enPage": 220,
+      "taPage": 233,
+      "prompt": [
+        {
+          "en": "Find the expectation of X from the given probability mass function.",
+          "ta": "கொடுக்கப்பட்ட நிகழ்தகவு நிறைச் சார்பிலிருந்து X-இன் எதிர்பார்ப்பு மதிப்பைக் காண்க.",
+          "math": [
+            "\\begin{array}{c|rrrrr}x&-2&-1&0&1&2\\\\\\hline f(x)&k&2k&3k&4k&5k\\end{array}"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1/15"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1/10"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1/3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2/3"
+          ]
+        }
+      ]
+    },
+    "18": {
+      "enPage": 221,
+      "taPage": 233,
+      "prompt": [
+        {
+          "en": "If X is Bernoulli with mean 0.4, find the variance of 2X−3.",
+          "ta": "சராசரி 0.4 கொண்ட பெர்னோலி பரவல் மாறி X எனில் 2X−3-இன் பரவற்படியைக் காண்க.",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0.24"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0.48"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0.6"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0.96"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "Tamil prints பரவல் (distribution or spread). The numerical choices and printed key support the variance explicitly requested in English."
+    },
+    "19": {
+      "enPage": 221,
+      "taPage": 233,
+      "prompt": [
+        {
+          "en": "A binomial variable from six trials obeys the given relation. Find the success probability.",
+          "ta": "ஆறு முயற்சிகளுக்கான ஈருறுப்பு மாறி கொடுக்கப்பட்ட தொடர்பை நிறைவு செய்கிறது. வெற்றி நிகழ்தகவைக் காண்க.",
+          "math": [
+            "9P(X=4)=P(X=2)"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0.125"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0.25"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0.375"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0.75"
+          ]
+        }
+      ]
+    },
+    "20": {
+      "enPage": 221,
+      "taPage": 233,
+      "prompt": [
+        {
+          "en": "Based on experience, a computer salesperson sells to one of every twenty customers entering the showroom. Find the probability of a sale to exactly two of the next three customers.",
+          "ta": "விற்பனையகத்திற்குள் வரும் இருபது வாடிக்கையாளர்களில் ஒருவருக்குக் கணினி விற்கப்படுவதாக விற்பனையாளர் தனது அனுபவத்தில் அறிந்துள்ளார். அடுத்த மூன்று வாடிக்கையாளர்களில் சரியாக இருவருக்குக் கணினி விற்கும் நிகழ்தகவைக் காண்க.",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "57/20^3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "57/20^2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "193/20^3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "57/20"
+          ]
+        }
+      ]
+    }
+  },
+  "printedAnswerKey": [
+    2,
+    4,
+    2,
+    4,
+    4,
+    2,
+    4,
+    3,
+    2,
+    1,
+    4,
+    4,
+    1,
+    2,
+    1,
+    1,
+    4,
+    4,
+    2,
+    1
+  ]
+}

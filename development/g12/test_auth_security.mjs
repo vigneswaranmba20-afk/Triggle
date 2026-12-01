@@ -12,6 +12,7 @@ import http from 'node:http';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { createRequire } from 'node:module';
+import { checkFinalStudyRoutes } from './test_live_reader.mjs';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
@@ -303,7 +304,7 @@ async function runUnitAndSecurityChecks(worker) {
   assert.match(authedData.headers.get('X-Robots-Tag') || '', /noindex/i);
   assert.equal(authedData.headers.get('X-G12-Access-Mode'), 'LOCKED');
   const rows = await authedData.json();
-  assert.equal(rows.length, 935);
+  assert.equal(rows.length, 1096);
 
   // 8. Expired cookie (> 8 hours) is rejected.
   const expiredRes = await worker.handleRequest(
@@ -482,6 +483,8 @@ async function runBrowserChecks(worker) {
       // Verify zero protected Grade 12 content was stored in Cache Storage while LOCKED.
       const g12Caches = await page.evaluate(async () => (await caches.keys()).filter(k => k.startsWith('samacheer-g12-preview-')));
       assert.deepEqual(g12Caches, [], 'Protected Grade 12 content must not be cached while locked');
+
+      if (lang === 'en') await checkFinalStudyRoutes(page, host.origin);
 
       // Clicking Lock preview signs out and returns to password gate; direct reload stays locked.
       await page.locator('#lock-preview').click();

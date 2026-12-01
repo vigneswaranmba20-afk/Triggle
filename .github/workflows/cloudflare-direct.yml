@@ -309,7 +309,7 @@ jobs:
                   expected = Path("cf-release/site/g12-preview/questions.json").read_bytes()
                   assert qbody == expected, f"{base} protected release questions differ from the validated artifact"
                   rows = json.loads(qbody.decode("utf-8"))
-                  assert len(rows) == 935, f"{base} expected 935 questions got {len(rows)}"
+                  assert len(rows) == 1096, f"{base} expected 1096 questions got {len(rows)}"
                   qlower = {k.lower(): v for k, v in qhdrs.items()}
                   assert "no-store" in qlower.get("cache-control", "").lower()
                   assert "noindex" in qlower.get("x-robots-tag", "").lower()
@@ -332,6 +332,13 @@ jobs:
           done
           echo "::error::Cloudflare release verification failed"
           exit 1
+
+      - name: Verify authenticated Grade 12 lessons on both production hosts
+        if: steps.final_head.outputs.deploy == 'true'
+        working-directory: release-tools
+        env:
+          G12_ACCESS_CODE: ${{ secrets.G12_ACCESS_CODE }}
+        run: node development/g12/test_live_reader.mjs
 
       - name: Verify live Cloudflare mobile, bilingual and offline behavior
         if: steps.final_head.outputs.deploy == 'true'
