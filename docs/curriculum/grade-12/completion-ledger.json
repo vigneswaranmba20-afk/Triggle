@@ -54,7 +54,9 @@
       "g12-ch6-ex6.3": 10,
       "g12-ch6-ex6.4": 11,
       "g12-ch6-ex6.5": 7,
-      "g12-ch6-ex6.6": 6
+      "g12-ch6-ex6.6": 6,
+      "g12-ch6-ex6.7": 7,
+      "g12-ch6-ex6.8": 4
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -920,8 +922,8 @@
       "title": "Applications of Vector Algebra",
       "numberedQuestions": 98,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 54,
-      "knownAuthoredTerminalItems": 58,
+      "newlyAuthoredNumbered": 65,
+      "knownAuthoredTerminalItems": 69,
       "exercises": {
         "6.1": {
           "volume": 1,
@@ -1040,15 +1042,15 @@
           "enPdfStart": 271,
           "taPdfStart": 296,
           "numberedQuestions": 7,
-          "terminalItems": null,
+          "terminalItems": 7,
           "questions": {
-            "g12-ch6-ex6.7-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.7-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.7-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.7-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.7-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.7-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.7-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch6-ex6.7-q1": {"status": "new", "sourcePdf": {"en": 271, "ta": 296}},
+            "g12-ch6-ex6.7-q2": {"status": "new", "sourcePdf": {"en": 271, "ta": 296}},
+            "g12-ch6-ex6.7-q3": {"status": "new", "sourcePdf": {"en": 271, "ta": 296}},
+            "g12-ch6-ex6.7-q4": {"status": "new", "sourcePdf": {"en": 271, "ta": 297}},
+            "g12-ch6-ex6.7-q5": {"status": "new", "sourcePdf": {"en": 271, "ta": 297}},
+            "g12-ch6-ex6.7-q6": {"status": "new", "sourcePdf": {"en": 271, "ta": 297}},
+            "g12-ch6-ex6.7-q7": {"status": "new", "sourcePdf": {"en": 271, "ta": 297}}
           }
         },
         "6.8": {
@@ -1056,12 +1058,12 @@
           "enPdfStart": 274,
           "taPdfStart": 299,
           "numberedQuestions": 4,
-          "terminalItems": null,
+          "terminalItems": 4,
           "questions": {
-            "g12-ch6-ex6.8-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.8-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.8-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch6-ex6.8-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch6-ex6.8-q1": {"status": "new", "sourcePdf": {"en": 274, "ta": 299}},
+            "g12-ch6-ex6.8-q2": {"status": "new", "sourcePdf": {"en": 274, "ta": 300}},
+            "g12-ch6-ex6.8-q3": {"status": "new", "sourcePdf": {"en": 274, "ta": 300}},
+            "g12-ch6-ex6.8-q4": {"status": "new", "sourcePdf": {"en": 274, "ta": 300}}
           }
         },
         "6.9": {
@@ -1993,11 +1995,11 @@
     }
   ],
   "resume": {
-    "exercise": "6.7",
-    "questionId": "g12-ch6-ex6.7-q1",
+    "exercise": "6.9",
+    "questionId": "g12-ch6-ex6.9-q1",
     "volume": 1,
-    "enPdfStart": 271,
-    "taPdfStart": 296,
+    "enPdfStart": 284,
+    "taPdfStart": 311,
     "instruction": "Compare both printed editions and applicable answer keys. Verify line and plane equations, distances, angle conventions and exceptional branches exactly."
   }
 }
