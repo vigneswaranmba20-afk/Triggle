@@ -2290,9 +2290,10 @@
       "pullRequest": 524,
       "integration": "merged_main",
       "qualityRun": 46660960819,
-      "deployment": "pending_main_quality_gate",
-      "liveVerification": "pending",
-      "expectedProtectedReleaseRecords": 935,
+      "deployment": "cloudflare_reviewer_release_verified",
+      "deploymentRun": 46664957623,
+      "liveVerification": "authenticated_payload_matches_artifact_access_gate_verified",
+      "authenticatedReleaseRecords": 935,
       "exercises": ["10.1", "10.2", "10.3", "10.4", "10.5", "10.6", "10.7", "10.8", "10.9"]
     }
   ],
@@ -2300,6 +2301,7 @@
     "chapters": ["g12-ch11", "g12-ch12"],
     "pullRequest": 526,
     "chapter11ValidationPullRequest": 525,
+    "chapter11ValidationRun": 46661262719,
     "dependsOnVerifiedReleaseOfPullRequest": 524,
     "expectedProtectedReleaseRecords": 1096,
     "bilingualNumberedQuestions": 784,
