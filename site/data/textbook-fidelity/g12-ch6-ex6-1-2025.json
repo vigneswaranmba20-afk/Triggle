@@ -1,0 +1,201 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 6,
+  "exercise": "6.1",
+  "sourceReview": "Compared all 14 printed prompts across English page 231 and Tamil pages 251–252.",
+  "questions": {
+    "1": {
+      "enPage": 231,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "Prove by vector method that if a line is drawn from the centre of a circle to the midpoint of a chord, then the line is perpendicular to the chord.",
+          "ta": "ஒரு வட்டத்தின் மையத்திலிருந்து அவ்வட்டத்தின் ஒரு நாணின் மையப்புள்ளிக்கு வரையப்படும் கோடு அந்நாணிற்குச் செங்குத்தாகும் என வெக்டர் முறையில் நிறுவுக.",
+          "math": []
+        }
+      ]
+    },
+    "2": {
+      "enPage": 231,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "Prove by vector method that the median to the base of an isosceles triangle is perpendicular to the base.",
+          "ta": "ஓர் இருசமப்பக்க முக்கோணத்தின் அடிப்பக்கத்திற்கு வரையப்படும் நடுக்கோடு அப்பக்கத்திற்குச் செங்குத்தாகும் என வெக்டர் முறையில் நிறுவுக.",
+          "math": []
+        }
+      ]
+    },
+    "3": {
+      "enPage": 231,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "Prove by vector method that an angle in a semicircle is a right angle.",
+          "ta": "வெக்டர் முறையில், ஓர் அரைவட்டத்தில் அமையும் கோணம் ஒரு செங்கோணம் என நிறுவுக.",
+          "math": []
+        }
+      ]
+    },
+    "4": {
+      "enPage": 231,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "Prove by vector method that the diagonals of a rhombus bisect each other at right angles.",
+          "ta": "ஒரு சாய்சதுரத்தின் மூலைவிட்டங்கள் ஒன்றையொன்று செங்குத்தாக இருசமக்கூறிடும் என வெக்டர் முறையில் நிறுவுக.",
+          "math": []
+        }
+      ]
+    },
+    "5": {
+      "enPage": 231,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "Using vector method, prove that if the diagonals of a parallelogram are equal, then it is a rectangle.",
+          "ta": "ஓர் இணைகரத்தின் மூலைவிட்டங்கள் சமம் எனில், அந்த இணைகரம் ஒரு செவ்வகமாகும் என வெக்டர் முறையில் நிறுவுக.",
+          "math": []
+        }
+      ]
+    },
+    "6": {
+      "enPage": 231,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "Prove by vector method that the area of the quadrilateral «ABCD» having diagonals «AC» and «BD» is",
+          "ta": "வெக்டர் முறையில், «AC» மற்றும் «BD» ஆகியவற்றை மூலைவிட்டங்களாகக் கொண்ட நாற்கரம் «ABCD»-ன் பரப்பு பின்வருமாறு என நிறுவுக.",
+          "math": [
+            "\\dfrac12\\left|\\overrightarrow{AC}\\times\\overrightarrow{BD}\\right|"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "enPage": 231,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "Prove by vector method that the parallelograms on the same base and between the same parallels are equal in area.",
+          "ta": "ஒரே அடிப்பக்கத்தின் மீதமைந்த இரு இணைகோடுகளுக்கு இடைப்பட்ட இணைகரங்களின் பரப்பளவுகள் சமமானவை என வெக்டர் முறையில் நிறுவுக.",
+          "math": []
+        }
+      ]
+    },
+    "8": {
+      "enPage": 231,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "If «G» is the centroid of «\\triangle ABC», prove that the areas satisfy the following equality. The brackets denote triangle area.",
+          "ta": "«\\triangle ABC»-ன் நடுக்கோட்டு மையம் «G» எனில், வெக்டர் முறையில் பரப்புகள் பின்வரும் சமனியை நிறைவு செய்கின்றன என நிறுவுக. சதுர அடைப்புக்குறிகள் முக்கோணப் பரப்பைக் குறிக்கின்றன.",
+          "math": [
+            "\\begin{aligned}[GAB]&=[GBC]=[GCA]\\\\&=\\dfrac13[ABC]\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "9": {
+      "enPage": 231,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "Using vector method, prove the identity.",
+          "ta": "வெக்டர் முறையில் பின்வரும் முற்றொருமையை நிறுவுக.",
+          "math": [
+            "\\begin{aligned}\\cos(\\alpha-\\beta)&=\\cos\\alpha\\cos\\beta\\\\&\\quad+\\sin\\alpha\\sin\\beta\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "10": {
+      "enPage": 231,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "Prove the identity by vector method.",
+          "ta": "பின்வரும் முற்றொருமையை வெக்டர் முறையில் நிறுவுக.",
+          "math": [
+            "\\begin{aligned}\\sin(\\alpha+\\beta)&=\\sin\\alpha\\cos\\beta\\\\&\\quad+\\cos\\alpha\\sin\\beta\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "11": {
+      "enPage": 231,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "A particle is acted on by the following constant forces.",
+          "ta": "ஒரு துகள் பின்வரும் மாறாத விசைகளின் செயல்பாட்டினால் நகர்த்தப்படுகிறது.",
+          "math": [
+            "8\\hat{i}+2\\hat{j}-6\\hat{k}",
+            "6\\hat{i}+2\\hat{j}-2\\hat{k}"
+          ]
+        },
+        {
+          "en": "The particle moves from «(1,2,3)» to «(5,4,1)». Find the total work done by the forces.",
+          "ta": "துகள் «(1,2,3)» எனும் புள்ளியிலிருந்து «(5,4,1)» எனும் புள்ளிக்கு நகர்த்தப்பட்டால், அவ்விசைகள் செய்த மொத்த வேலையைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "12": {
+      "enPage": 231,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "Forces of magnitudes «5\\sqrt2» and «10\\sqrt2» units act in the directions shown, respectively.",
+          "ta": "முறையே «5\\sqrt2» மற்றும் «10\\sqrt2» அலகுகள் எண்ணளவு கொண்ட விசைகள் பின்வரும் வெக்டர்களின் திசைகளில் அமைந்துள்ளன.",
+          "math": [
+            "3\\hat{i}+4\\hat{j}+5\\hat{k}",
+            "10\\hat{i}+6\\hat{j}-8\\hat{k}"
+          ]
+        },
+        {
+          "en": "The particle moves from the point with position vector «4\\hat{i}-3\\hat{j}-2\\hat{k}» to the point with position vector «6\\hat{i}+\\hat{j}-3\\hat{k}». Find the work done by the forces.",
+          "ta": "துகள் «4\\hat{i}-3\\hat{j}-2\\hat{k}» என்ற நிலைவெக்டருக்குரிய புள்ளியிலிருந்து «6\\hat{i}+\\hat{j}-3\\hat{k}» என்ற நிலைவெக்டருக்குரிய புள்ளிக்கு நகர்கிறது. அவ்விசைகள் செய்த வேலையைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "13": {
+      "enPage": 231,
+      "taPage": 252,
+      "prompt": [
+        {
+          "en": "Find the magnitude and direction cosines of the torque about the point with position vector «2\\hat{i}-3\\hat{j}+4\\hat{k}». The force «3\\hat{i}+4\\hat{j}-5\\hat{k}» acts through the point with position vector «4\\hat{i}+2\\hat{j}-3\\hat{k}».",
+          "ta": "«3\\hat{i}+4\\hat{j}-5\\hat{k}» என்னும் விசை «4\\hat{i}+2\\hat{j}-3\\hat{k}» என்ற நிலைவெக்டருக்குரிய புள்ளி வழியாகச் செயல்படுகிறது. «2\\hat{i}-3\\hat{j}+4\\hat{k}» என்ற நிலைவெக்டருக்குரிய புள்ளியைப் பொறுத்து திருப்புவிசையின் எண்ணளவு மற்றும் திசைக்கொசைன்களைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "14": {
+      "enPage": 231,
+      "taPage": 252,
+      "prompt": [
+        {
+          "en": "Find the torque of the resultant of the three forces listed below.",
+          "ta": "கீழே கொடுத்துள்ள மூன்று விசைகளின் தொகுபயன் விசையால் ஏற்படும் திருப்புத்திறனைக் காண்க.",
+          "math": [
+            "-3\\hat{i}+6\\hat{j}-3\\hat{k}",
+            "4\\hat{i}-10\\hat{j}+12\\hat{k}",
+            "4\\hat{i}+7\\hat{j}"
+          ]
+        },
+        {
+          "en": "They act at the point with position vector «8\\hat{i}-6\\hat{j}-4\\hat{k}». Find the torque about the point with position vector «18\\hat{i}+3\\hat{j}-9\\hat{k}».",
+          "ta": "அவ்விசைகள் «8\\hat{i}-6\\hat{j}-4\\hat{k}» என்ற நிலைவெக்டருக்குரிய புள்ளியில் செயல்படுகின்றன. «18\\hat{i}+3\\hat{j}-9\\hat{k}» என்ற நிலைவெக்டருக்குரிய புள்ளியைப் பொறுத்துத் திருப்புத்திறனைக் காண்க.",
+          "math": []
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 7,
+  "exercise": "7.9",
+  "sourceReview": "Checked both source editions. The radical in Question 1(iii) encloses the full denominator, and Question 2(ii) is a square-root function.",
+  "questions": {
+    "1-i": {
+      "enPage": 53,
+      "taPage": 56,
+      "prompt": [
+        {
+          "en": "Find the asymptotes of the displayed curve.",
+          "ta": "கொடுத்த வளைவரையின் தொலைத்தொடுகோடுகளைக் காண்க.",
+          "math": [
+            "f(x)=\\dfrac{x^2}{x^2-1}"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 53,
+      "taPage": 56,
+      "prompt": [
+        {
+          "en": "Find the asymptotes of the displayed curve.",
+          "ta": "கொடுத்த வளைவரையின் தொலைத்தொடுகோடுகளைக் காண்க.",
+          "math": [
+            "f(x)=\\dfrac{x^2}{x+1}"
+          ]
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 53,
+      "taPage": 56,
+      "prompt": [
+        {
+          "en": "Find the asymptotes of the displayed curve.",
+          "ta": "கொடுத்த வளைவரையின் தொலைத்தொடுகோடுகளைக் காண்க.",
+          "math": [
+            "f(x)=\\dfrac{3x}{\\sqrt{x^2+2}}"
+          ]
+        }
+      ]
+    },
+    "1-iv": {
+      "enPage": 53,
+      "taPage": 56,
+      "prompt": [
+        {
+          "en": "Find the asymptotes of the displayed curve.",
+          "ta": "கொடுத்த வளைவரையின் தொலைத்தொடுகோடுகளைக் காண்க.",
+          "math": [
+            "f(x)=\\dfrac{x^2-6x-1}{x+3}"
+          ]
+        }
+      ]
+    },
+    "1-v": {
+      "enPage": 53,
+      "taPage": 56,
+      "prompt": [
+        {
+          "en": "Find the asymptotes of the displayed curve.",
+          "ta": "கொடுத்த வளைவரையின் தொலைத்தொடுகோடுகளைக் காண்க.",
+          "math": [
+            "f(x)=\\dfrac{x^2+6x-4}{3x-6}"
+          ]
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 53,
+      "taPage": 56,
+      "prompt": [
+        {
+          "en": "Sketch the graph of the displayed function.",
+          "ta": "கொடுத்த சார்பின் வரைபடத்தை வரைக.",
+          "math": [
+            "y=-\\dfrac13(x^3-3x+2)"
+          ]
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 53,
+      "taPage": 56,
+      "prompt": [
+        {
+          "en": "Sketch the graph of the displayed function.",
+          "ta": "கொடுத்த சார்பின் வரைபடத்தை வரைக.",
+          "math": [
+            "y=x\\sqrt{4-x}"
+          ]
+        }
+      ]
+    },
+    "2-iii": {
+      "enPage": 53,
+      "taPage": 56,
+      "prompt": [
+        {
+          "en": "Sketch the graph of the displayed function.",
+          "ta": "கொடுத்த சார்பின் வரைபடத்தை வரைக.",
+          "math": [
+            "y=\\dfrac{x^2+1}{x^2-4}"
+          ]
+        }
+      ]
+    },
+    "2-iv": {
+      "enPage": 53,
+      "taPage": 56,
+      "prompt": [
+        {
+          "en": "Sketch the graph of the displayed function.",
+          "ta": "கொடுத்த சார்பின் வரைபடத்தை வரைக.",
+          "math": [
+            "y=\\dfrac1{1+e^{-x}}"
+          ]
+        }
+      ]
+    }
+  }
+}

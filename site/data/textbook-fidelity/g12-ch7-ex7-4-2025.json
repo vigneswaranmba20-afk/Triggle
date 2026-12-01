@@ -1,0 +1,125 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 7,
+  "exercise": "7.4",
+  "sourceReview": "Checked both printed editions for the logarithm and inverse tangent interval endpoints and the square on cosine in part 1(vi).",
+  "questions": {
+    "1-i": {
+      "enPage": 25,
+      "taPage": 26,
+      "prompt": [
+        {
+          "en": "Find the Maclaurin series of the displayed function.",
+          "ta": "கொடுத்த சார்பின் மெக்லாரனின் விரிவைக் காண்க.",
+          "math": [
+            "e^x"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 25,
+      "taPage": 26,
+      "prompt": [
+        {
+          "en": "Find the Maclaurin series of the displayed function.",
+          "ta": "கொடுத்த சார்பின் மெக்லாரனின் விரிவைக் காண்க.",
+          "math": [
+            "\\sin x"
+          ]
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 25,
+      "taPage": 26,
+      "prompt": [
+        {
+          "en": "Find the Maclaurin series of the displayed function.",
+          "ta": "கொடுத்த சார்பின் மெக்லாரனின் விரிவைக் காண்க.",
+          "math": [
+            "\\cos x"
+          ]
+        }
+      ]
+    },
+    "1-iv": {
+      "enPage": 25,
+      "taPage": 26,
+      "prompt": [
+        {
+          "en": "Find the Maclaurin series of the displayed function.",
+          "ta": "கொடுத்த சார்பின் மெக்லாரனின் விரிவைக் காண்க.",
+          "math": [
+            "\\log(1-x),\\quad -1\\leq x<1"
+          ]
+        }
+      ]
+    },
+    "1-v": {
+      "enPage": 25,
+      "taPage": 26,
+      "prompt": [
+        {
+          "en": "Find the Maclaurin series of the displayed function.",
+          "ta": "கொடுத்த சார்பின் மெக்லாரனின் விரிவைக் காண்க.",
+          "math": [
+            "\\tan^{-1}x,\\quad -1\\leq x\\leq1"
+          ]
+        }
+      ]
+    },
+    "1-vi": {
+      "enPage": 25,
+      "taPage": 26,
+      "prompt": [
+        {
+          "en": "Find the Maclaurin series of the displayed function.",
+          "ta": "கொடுத்த சார்பின் மெக்லாரனின் விரிவைக் காண்க.",
+          "math": [
+            "\\cos^2x"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 25,
+      "taPage": 26,
+      "prompt": [
+        {
+          "en": "Find the first three nonzero terms of the Taylor expansion of «\\log x» about «x=1», for «x>0».",
+          "ta": "«x>0» எனில் «\\log x»-ன் டெய்லர் தொடர் விரிவில் «x=1»-ஐப் பொறுத்த முதல் மூன்று பூச்சியமற்ற உறுப்புகளைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "3": {
+      "enPage": 25,
+      "taPage": 26,
+      "prompt": [
+        {
+          "en": "Expand «\\sin x» in ascending powers of «x-\\pi/4» through the first three nonzero terms.",
+          "ta": "«\\sin x»-ன் விரிவை «x-\\pi/4»-ன் ஏறுவரிசை அடுக்குகளாக முதல் மூன்று பூச்சியமற்ற உறுப்புகள் வரை காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "4": {
+      "enPage": 25,
+      "taPage": 26,
+      "prompt": [
+        {
+          "en": "Expand «f(x)=x^2-3x+2» in powers of «x-1».",
+          "ta": "«f(x)=x^2-3x+2» என்ற பல்லுறுப்புக்கோவையை «x-1»-ன் அடுக்குகளாக விரித்தெழுதுக.",
+          "math": []
+        }
+      ]
+    }
+  }
+}

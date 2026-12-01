@@ -1,0 +1,155 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 6,
+  "exercise": "6.4",
+  "sourceReview": "Compared both exercises, including all three parts of Question 5, with the printed keys where available.",
+  "questions": {
+    "1": {
+      "enPage": 249,
+      "taPage": 272,
+      "prompt": [
+        {
+          "en": "Find the non-parametric vector equation and the Cartesian equations of the line through the point with the first position vector and parallel to the second vector.",
+          "ta": "முதல் நிலைவெக்டருக்குரிய புள்ளி வழிச் செல்வதும் இரண்டாம் வெக்டருக்கு இணையானதுமான நேர்க்கோட்டின் துணையலகு அல்லாத வெக்டர் சமன்பாடு மற்றும் கார்டீசியன் சமன்பாடுகளைக் காண்க.",
+          "math": [
+            "4\\hat i+3\\hat j-7\\hat k",
+            "2\\hat i-6\\hat j+7\\hat k"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 249,
+      "taPage": 272,
+      "prompt": [
+        {
+          "en": "Find the parametric vector equation and Cartesian equations of the line through «(-2,3,4)» and parallel to the displayed line.",
+          "ta": "«(-2,3,4)» என்ற புள்ளி வழியாகச் செல்வதும் கொடுத்த கோட்டிற்கு இணையானதுமான நேர்க்கோட்டின் துணையலகு வெக்டர் சமன்பாடு மற்றும் கார்டீசியன் சமன்பாடுகளைக் காண்க.",
+          "math": [
+            "\\dfrac{x-1}{-4}=\\dfrac{y+3}{5}=\\dfrac{8-z}{6}"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 249,
+      "taPage": 272,
+      "prompt": [
+        {
+          "en": "Find the points where the line through «(6,7,4)» and «(8,4,9)» cuts the «xz» and «yz» planes.",
+          "ta": "«(6,7,4)», «(8,4,9)» என்ற புள்ளிகள் வழியாகச் செல்லும் கோடு «xz», «yz» தளங்களை வெட்டும் புள்ளிகளைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "4": {
+      "enPage": 249,
+      "taPage": 272,
+      "prompt": [
+        {
+          "en": "Find the direction cosines of the line through «(5,6,7)» and «(7,9,13)». Also find its parametric vector equation and Cartesian equations.",
+          "ta": "«(5,6,7)», «(7,9,13)» என்ற புள்ளிகள் வழியாகச் செல்லும் கோட்டின் திசைக்கொசைன்களைக் காண்க. மேலும் அதன் துணையலகு வெக்டர் சமன்பாடு மற்றும் கார்டீசியன் சமன்பாடுகளைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "5-i": {
+      "enPage": 249,
+      "taPage": 272,
+      "prompt": [
+        {
+          "en": "Find the acute angle between the lines in part (i).",
+          "ta": "பகுதி (i)-இல் கொடுத்த கோடுகளுக்கு இடைப்பட்ட குறுங்கோணத்தைக் காண்க.",
+          "math": [
+            "\\mathbf r=(4\\hat i-\\hat j)+t(\\hat i+2\\hat j-2\\hat k)",
+            "\\begin{aligned}\\mathbf r&=(\\hat i-2\\hat j+4\\hat k)\\\\&\\quad+s(-\\hat i-2\\hat j+2\\hat k)\\end{aligned}"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "The vectors are antiparallel and the unoriented angle of the lines is zero, although the wording asks for an acute angle."
+    },
+    "5-ii": {
+      "enPage": 249,
+      "taPage": 272,
+      "prompt": [
+        {
+          "en": "Find the acute angle between the lines in part (ii).",
+          "ta": "பகுதி (ii)-இல் கொடுத்த கோடுகளுக்கு இடைப்பட்ட குறுங்கோணத்தைக் காண்க.",
+          "math": [
+            "\\dfrac{x+4}{3}=\\dfrac{y-7}{4}=\\dfrac{z+5}{5}",
+            "\\mathbf r=4\\hat k+t(2\\hat i+\\hat j+\\hat k)"
+          ]
+        }
+      ]
+    },
+    "5-iii": {
+      "enPage": 249,
+      "taPage": 272,
+      "prompt": [
+        {
+          "en": "Find the acute angle between the lines in part (iii).",
+          "ta": "பகுதி (iii)-இல் கொடுத்த கோடுகளுக்கு இடைப்பட்ட குறுங்கோணத்தைக் காண்க.",
+          "math": [
+            "2x=3y=-z",
+            "6x=-y=-4z"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "The direction vectors are orthogonal and the angle is 90 degrees, although the wording asks for an acute angle."
+    },
+    "6": {
+      "enPage": 249,
+      "taPage": 272,
+      "prompt": [
+        {
+          "en": "The vertices of «\\triangle ABC» are «A(7,2,1)», «B(6,0,3)» and «C(4,2,4)». Find «\\angle ABC».",
+          "ta": "«A(7,2,1)», «B(6,0,3)», «C(4,2,4)» என்பன «\\triangle ABC»-ன் உச்சிகள் எனில் «\\angle ABC»-ஐக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "7": {
+      "enPage": 249,
+      "taPage": 272,
+      "prompt": [
+        {
+          "en": "If the line through «(2,1,4)» and «(a-1,4,-1)» is parallel to the line through «(0,2,b-1)» and «(5,3,-2)», find «a» and «b».",
+          "ta": "«(2,1,4)», «(a-1,4,-1)» ஆகியவற்றை இணைக்கும் கோடு «(0,2,b-1)», «(5,3,-2)» ஆகியவற்றை இணைக்கும் கோட்டிற்கு இணை எனில் «a», «b» ஆகியவற்றைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "8": {
+      "enPage": 249,
+      "taPage": 272,
+      "prompt": [
+        {
+          "en": "If the following lines are perpendicular, find «m».",
+          "ta": "பின்வரும் கோடுகள் ஒன்றுக்கொன்று செங்குத்தானவை எனில் «m»-ன் மதிப்பைக் காண்க.",
+          "math": [
+            "\\dfrac{x-5}{5m+2}=\\dfrac{2-y}{5}=\\dfrac{1-z}{-1}",
+            "x=\\dfrac{2y+1}{4m}=\\dfrac{1-z}{-3}"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "The textbook takes perpendicularity to mean orthogonal directions. For the sole value found the lines are skew, so there is no intersecting perpendicular pair."
+    },
+    "9": {
+      "enPage": 249,
+      "taPage": 272,
+      "prompt": [
+        {
+          "en": "Show that «(2,3,4)», «(-1,4,5)» and «(8,1,2)» are collinear.",
+          "ta": "«(2,3,4)», «(-1,4,5)», «(8,1,2)» ஆகியவை ஒரு கோடமைப் புள்ளிகள் எனக் காட்டுக.",
+          "math": []
+        }
+      ]
+    }
+  }
+}

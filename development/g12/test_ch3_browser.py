@@ -120,7 +120,7 @@ def check_source(page, source, lang, width, overflows):
             choices = page.locator('.options button')
             if source['exercise'] == '3.7' and (key == '8' or (key == '9' and lang == 'ta')):
                 expect(page.locator('.options button:disabled')).to_have_count(4)
-            if source['exercise'] == '5.6' and key == '6':
+            if (source['exercise'] == '5.6' and key == '6') or (source['exercise'] == '6.10' and key in {'3','4'}):
                 expect(page.locator('.options button:disabled')).to_have_count(4)
             if source['exercise'] == '5.6' and key == '14':
                 choices.nth(2).tap()
@@ -129,6 +129,13 @@ def check_source(page, source, lang, width, overflows):
                 for index in (0, 3):
                     choices.nth(index).tap()
                     expect(choices.nth(index)).to_have_class('good')
+            if source['exercise'] == '7.10':
+                if key == '11':
+                    for index in ((2,) if lang == 'en' else (0, 1, 3)):
+                        choices.nth(index).tap()
+                        expect(choices.nth(index)).to_have_class('good')
+                if key == '15' or (key == '18' and lang == 'ta'):
+                    expect(page.locator('.options button:disabled')).to_have_count(4)
             if source['exercise'] == '3.7' and key == '1':
                 choices.nth(3).tap()
                 expect(choices.nth(3)).to_have_class('good')
@@ -146,7 +153,7 @@ def check_source(page, source, lang, width, overflows):
             expect(page.locator('.question-figure figcaption')).to_contain_text(
                 'vertical scales' if lang == 'en' else 'செங்குத்து அளவுகோல்கள்',
             )
-        expect(page.locator('main .meta')).to_contain_text(f"PDF {evidence[lang + 'Page'] + 8}")
+        expect(page.locator('main .meta')).to_contain_text(f"PDF {evidence[lang + 'Page'] + source['pdfOffset']}")
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (width, lang, qid)
         for formula in page.locator('main .formula:visible').all():
             if not formula.evaluate('e => e.scrollWidth <= e.clientWidth + 1'):

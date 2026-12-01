@@ -1,0 +1,175 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 7,
+  "exercise": "7.2",
+  "sourceReview": "Checked the powers on the two parametric curves and the equivalent English normal and Tamil tangent conditions in Question 3.",
+  "questions": {
+    "1-i": {
+      "enPage": 14,
+      "taPage": 15,
+      "prompt": [
+        {
+          "en": "Find the tangent slope to «y=x^4+2x^2-x» at «x=1».",
+          "ta": "«y=x^4+2x^2-x» என்ற வளைவரைக்கு «x=1»-இல் தொடுகோட்டுச் சாய்வைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 14,
+      "taPage": 15,
+      "prompt": [
+        {
+          "en": "Find the tangent slope to the parametric curve at «t=\\pi/2».",
+          "ta": "துணையலகு வளைவரைக்கு «t=\\pi/2»-இல் தொடுகோட்டுச் சாய்வைக் காண்க.",
+          "math": [
+            "x=a\\cos^3 t,\\quad y=b\\sin^3 t"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "The direct derivative quotient at the given parameter is 0/0. The limiting tangent direction must be checked."
+    },
+    "2": {
+      "enPage": 14,
+      "taPage": 15,
+      "prompt": [
+        {
+          "en": "Find the point on «y=x^2-5x+4» where the tangent is parallel to «3x+y=7».",
+          "ta": "«y=x^2-5x+4» என்ற வளைவரைக்கு எப்புள்ளியில் தொடுகோடு «3x+y=7» என்ற கோட்டிற்கு இணையாக இருக்கும்?",
+          "math": []
+        }
+      ]
+    },
+    "3": {
+      "enPage": 14,
+      "taPage": 15,
+      "prompt": [
+        {
+          "en": "Find the points on «y=x^3-6x^2+x+3» where the normal is parallel to «x+y=1729».",
+          "ta": "«y=x^3-6x^2+x+3» என்ற வளைவரைக்கு எப்புள்ளிகளில் தொடுகோடு «x+y=1729» என்ற கோட்டிற்குச் செங்குத்தாக இருக்கும்?",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "English asks for a parallel normal. Tamil asks for a perpendicular tangent. These are equivalent at the same points."
+    },
+    "4": {
+      "enPage": 14,
+      "taPage": 15,
+      "prompt": [
+        {
+          "en": "Find the points on «y^2-4xy=x^2+5» where the tangent is horizontal.",
+          "ta": "«y^2-4xy=x^2+5» என்ற வளைவரைக்கு எப்புள்ளிகளில் தொடுகோடு கிடைமட்டமாக இருக்கும்?",
+          "math": []
+        }
+      ]
+    },
+    "5-i": {
+      "enPage": 15,
+      "taPage": 15,
+      "prompt": [
+        {
+          "en": "Find the tangent and normal to «y=x^2-x^4» at «(1,0)».",
+          "ta": "«y=x^2-x^4» என்ற வளைவரைக்கு «(1,0)»-இல் தொடுகோடு, செங்கோடு சமன்பாடுகளைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "5-ii": {
+      "enPage": 15,
+      "taPage": 15,
+      "prompt": [
+        {
+          "en": "Find the tangent and normal to «y=x^4+2e^x» at «(0,2)».",
+          "ta": "«y=x^4+2e^x» என்ற வளைவரைக்கு «(0,2)»-இல் தொடுகோடு, செங்கோடு சமன்பாடுகளைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "5-iii": {
+      "enPage": 15,
+      "taPage": 15,
+      "prompt": [
+        {
+          "en": "Find the tangent and normal to «y=x\\sin x» at «(\\pi/2,\\pi/2)».",
+          "ta": "«y=x\\sin x» என்ற வளைவரைக்கு «(\\pi/2,\\pi/2)»-இல் தொடுகோடு, செங்கோடு சமன்பாடுகளைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "5-iv": {
+      "enPage": 15,
+      "taPage": 15,
+      "prompt": [
+        {
+          "en": "Find the tangent and normal to the parametric curve at «t=\\pi/3».",
+          "ta": "துணையலகு வளைவரைக்கு «t=\\pi/3»-இல் தொடுகோடு, செங்கோடு சமன்பாடுகளைக் காண்க.",
+          "math": [
+            "x=\\cos t,\\quad y=2\\sin^2 t"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "enPage": 15,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "Find the tangents to «y=1+x^3» orthogonal to «x+12y=12».",
+          "ta": "«y=1+x^3» என்ற வளைவரைக்கு «x+12y=12» என்ற கோட்டிற்குச் செங்குத்தாக உள்ள தொடுகோடுகளின் சமன்பாடுகளைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "7": {
+      "enPage": 15,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "Find the tangents to «y=\\dfrac{x+1}{x-1}» parallel to «x+2y=6».",
+          "ta": "«y=\\dfrac{x+1}{x-1}» என்ற வளைவரைக்கு «x+2y=6» என்ற கோட்டிற்கு இணையாக உள்ள தொடுகோடுகளின் சமன்பாடுகளைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "8": {
+      "enPage": 15,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "Find the tangent and normal at any point on «x=7\\cos t», «y=2\\sin t», with «t\\in\\mathbb R».",
+          "ta": "«x=7\\cos t», «y=2\\sin t», «t\\in\\mathbb R» என்ற வளைவரைக்கு ஏதேனும் ஒரு புள்ளியில் தொடுகோடு, செங்கோடு சமன்பாடுகளைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "9": {
+      "enPage": 15,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "Find the angle between the rectangular hyperbola «xy=2» and the parabola «x^2+4y=0».",
+          "ta": "«xy=2» என்ற செவ்வக அதிபரவளையத்திற்கும் «x^2+4y=0» என்ற பரவளையத்திற்கும் இடைப்பட்ட கோணத்தைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "10": {
+      "enPage": 15,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "Show that the curves «x^2-y^2=r^2» and «xy=c^2» cut orthogonally, where «c», «r» are constants.",
+          "ta": "«x^2-y^2=r^2», «xy=c^2» என்ற வளைவரைகள் செங்குத்தாக வெட்டிக்கொள்ளும் எனக் காட்டுக. இங்கு «c», «r» மாறிலிகள்.",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "When both constants are zero the sole common point is singular and has no unique tangent to either curve."
+    }
+  }
+}

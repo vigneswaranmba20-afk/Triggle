@@ -1,0 +1,101 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 6,
+  "exercise": "6.7",
+  "sourceReview": "Compared both textbook editions, including signs and exponents in the symmetric coordinate equations.",
+  "questions": {
+    "1": {
+      "enPage": 263,
+      "taPage": 288,
+      "prompt": [
+        {
+          "en": "Find the non-parametric vector and Cartesian equations of the plane through «(2,3,6)» and parallel to the following two lines.",
+          "ta": "«(2,3,6)» என்ற புள்ளி வழிச் செல்வதும் பின்வரும் கோடுகளுக்கு இணையானதுமான தளத்தின் துணையலகு அல்லாத வெக்டர் மற்றும் கார்டீசியன் சமன்பாடுகளைக் காண்க.",
+          "math": [
+            "\\dfrac{x-1}{2}=\\dfrac{y+1}{3}=\\dfrac{z-3}{1}",
+            "\\dfrac{x+3}{2}=\\dfrac{y-3}{-5}=\\dfrac{z+1}{-3}"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 263,
+      "taPage": 288,
+      "prompt": [
+        {
+          "en": "Find the non-parametric vector and Cartesian equations of the plane through «(2,2,1)» and «(9,3,6)» and perpendicular to «2x+6y+6z=9».",
+          "ta": "«(2,2,1)», «(9,3,6)» ஆகிய புள்ளிகள் வழிச் செல்வதும் «2x+6y+6z=9» என்ற தளத்திற்குச் செங்குத்தானதுமான தளத்தின் துணையலகு அல்லாத வெக்டர் மற்றும் கார்டீசியன் சமன்பாடுகளைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "3": {
+      "enPage": 263,
+      "taPage": 288,
+      "prompt": [
+        {
+          "en": "Find the parametric vector and Cartesian equations of the plane through «(2,2,1)» and «(1,-2,3)» and parallel to the line through «(2,1,-3)» and «(-1,5,-8)».",
+          "ta": "«(2,2,1)», «(1,-2,3)» ஆகிய புள்ளிகள் வழிச் செல்வதும் «(2,1,-3)», «(-1,5,-8)» ஆகிய புள்ளிகள் வழிச் செல்லும் கோட்டிற்கு இணையானதுமான தளத்தின் துணையலகு வெக்டர் மற்றும் கார்டீசியன் சமன்பாடுகளைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "4": {
+      "enPage": 263,
+      "taPage": 289,
+      "prompt": [
+        {
+          "en": "Find the non-parametric vector and Cartesian equations of the plane through «(1,-2,4)», perpendicular to «x+2y-3z=11» and parallel to the following line.",
+          "ta": "«(1,-2,4)» என்ற புள்ளி வழிச் செல்வதும் «x+2y-3z=11» என்ற தளத்திற்குச் செங்குத்தாகவும் கொடுத்த கோட்டிற்கு இணையாகவும் அமையும் தளத்தின் துணையலகு அல்லாத வெக்டர் மற்றும் கார்டீசியன் சமன்பாடுகளைக் காண்க.",
+          "math": [
+            "\\dfrac{x+7}{3}=\\dfrac{y+3}{-1}=\\dfrac{z}{1}"
+          ]
+        }
+      ]
+    },
+    "5": {
+      "enPage": 263,
+      "taPage": 289,
+      "prompt": [
+        {
+          "en": "Find the parametric vector and Cartesian equations of the plane containing the displayed line and perpendicular to the displayed plane.",
+          "ta": "கொடுத்த கோட்டை உள்ளடக்கியதும் கொடுத்த தளத்திற்குச் செங்குத்தானதுமான தளத்தின் துணையலகு வெக்டர் மற்றும் கார்டீசியன் சமன்பாடுகளைக் காண்க.",
+          "math": [
+            "\\mathbf r=(\\hat i-\\hat j+3\\hat k)+t(2\\hat i-\\hat j+4\\hat k)",
+            "\\mathbf r\\cdot(\\hat i+2\\hat j+\\hat k)=8"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "enPage": 263,
+      "taPage": 289,
+      "prompt": [
+        {
+          "en": "Find the parametric vector, non-parametric vector and Cartesian equations of the plane through the noncollinear points «(3,6,-2)», «(-1,-2,6)» and «(6,4,-2)».",
+          "ta": "ஒரே கோட்டில் அமையாத «(3,6,-2)», «(-1,-2,6)», «(6,4,-2)» ஆகிய புள்ளிகள் வழிச் செல்லும் தளத்தின் துணையலகு வெக்டர், துணையலகு அல்லாத வெக்டர் மற்றும் கார்டீசியன் சமன்பாடுகளைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "7": {
+      "enPage": 263,
+      "taPage": 289,
+      "prompt": [
+        {
+          "en": "Find the non-parametric vector and Cartesian equations of the following plane.",
+          "ta": "கொடுத்த தளத்தின் துணையலகு அல்லாத வெக்டர் மற்றும் கார்டீசியன் சமன்பாடுகளைக் காண்க.",
+          "math": [
+            "\\begin{aligned}\\mathbf r&=(6\\hat i-\\hat j+\\hat k)\\\\&\\quad+s(-\\hat i+2\\hat j+\\hat k)\\\\&\\quad+t(-5\\hat i-4\\hat j-5\\hat k)\\end{aligned}"
+          ]
+        }
+      ]
+    }
+  }
+}
