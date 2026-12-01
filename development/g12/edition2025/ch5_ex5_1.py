@@ -82,7 +82,7 @@ def centre_records(q):
              'இரு மெய்யெண் வர்க்கங்களின் கூடுதல் பூச்சியமாக, இரு வர்க்கங்களும் பூச்சியமாக வேண்டும். மையம் என்ற ஒரு புள்ளி மட்டுமே நியமப்பாதை. அதன் ஆரம் பூச்சியம்.')],
           b('Centre and radius.', 'மையமும் ஆரமும்.',r'(0,-2),\quad r=0')),
         q('11-ii', [b('Group the terms by coordinate and complete each square.',
-                       'ஆயங்களின்படி உறுப்புகளைத் தொகுத்து இரண்டையும் முழு வர்க்கமாக்குக.',r'(x+3)^2+(y-2)^2=9+4-4=9')],
+                       'ஆயங்களின்படி உறுப்புகளைத் தொகுத்து இரண்டையும் முழு வர்க்கமாக்குக.',r'(x+3)^2+(y-2)^2=9')],
           [b('Half the coefficient of the linear term gives the shift inside each square. The centre has the opposite signs of those shifts, and the radius is the square root of the right-hand side.',
              'நேரிய உறுப்பின் கெழுவில் பாதி ஒவ்வொரு வர்க்கத்தினுள்ளும் வரும். மையத்தின் ஆயங்கள் அந்த மதிப்புகளின் எதிர்க்குறிகளைக் கொண்டவை. வலப்பக்கத்தின் வர்க்கமூலம் ஆரம்.')],
           b('Centre and radius.', 'மையமும் ஆரமும்.',r'(-3,2),\quad r=3')),

@@ -67,7 +67,7 @@ def records():
               r'\theta=\dfrac{\pi}{3}\ \Rightarrow\ (x,y)=(6,6)'),
             b('Differentiate implicitly and take the negative reciprocal for the normal.',
               'உட்கிடையாக வகையீடு செய்க. செங்கோட்டின் சாய்வுக்குத் தொடுகோட்டுச் சாய்வின் தலைகீழியை எதிர்க்குறியுடன் எடுக்கவும்.',
-              r'24x=18y\dfrac{dy}{dx}', r'm_{\text{tangent}}=\dfrac43,\quad m_{\text{normal}}=-\dfrac34'),
+              r'24x=18y\dfrac{dy}{dx}', r'm_T=\dfrac43,\quad m_N=-\dfrac34'),
         ], [
             b('Both lines use the same contact point. The tangent follows the curve at that point and the normal meets it at a right angle.',
               'இரு கோடுகளும் ஒரே தொடும் புள்ளி வழியே செல்கின்றன. அப்புள்ளியில் தொடுகோட்டின் சாய்வு வளைவரையின் சாய்வுக்குச் சமம். செங்கோடு தொடுகோட்டைச் செங்குத்தாகச் சந்திக்கிறது.',
