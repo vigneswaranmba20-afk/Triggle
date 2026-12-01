@@ -27,7 +27,9 @@ def run(build, shots):
     threading.Thread(target=server.serve_forever, daemon=True).start()
     url = f'http://127.0.0.1:{server.server_port}/'
     shots.mkdir(parents=True, exist_ok=True)
-    rows = [r for r in json.loads((build / 'questions.json').read_text()) if r.get('chapter') == 2]
+    questions = json.loads((build / 'questions.json').read_text())
+    chapters = {q['chapter'] for q in questions}
+    rows = [q for q in questions if q['chapter'] == 2]
     assert len(rows) == 112, len(rows)
     try:
         with sync_playwright() as pw:
@@ -40,7 +42,9 @@ def run(build, shots):
 
             p.goto(url)
             p.locator('.chapter-hub-card').first.wait_for(state='visible')
-            assert p.locator('.chapter-hub-card').count() == 5
+            assert p.locator('.chapter-hub-card').evaluate_all('cards => cards.map(card => card.hash)') == [
+                f'#chapter-{chapter}' for chapter in sorted(chapters)
+            ]
             assert p.locator('.chapter-block').count() == 0
             p.locator('a[href="#chapter-2"]').tap()
             assert p.locator('a[href^="#ex-1."]').count() == 0
