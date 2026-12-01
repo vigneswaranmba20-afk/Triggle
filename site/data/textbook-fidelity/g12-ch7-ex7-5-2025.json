@@ -1,0 +1,169 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 7,
+  "exercise": "7.5",
+  "sourceReview": "Checked both editions for square roots, powers and one-sided markers. English specifies a left limit in Question 4; Tamil has the same value as a two-sided limit.",
+  "questions": {
+    "1": {
+      "enPage": 31,
+      "taPage": 32,
+      "prompt": [
+        {
+          "en": "Evaluate this limit. Use L’Hôpital’s rule if needed.",
+          "ta": "இந்த எல்லையைக் காண்க. தேவைப்பட்டால் லோபிதாலின் விதியைப் பயன்படுத்துக.",
+          "math": [
+            "\\lim_{x\\to0}\\dfrac{1-\\cos x}{x^2}"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 31,
+      "taPage": 32,
+      "prompt": [
+        {
+          "en": "Evaluate this limit. Use L’Hôpital’s rule if needed.",
+          "ta": "இந்த எல்லையைக் காண்க. தேவைப்பட்டால் லோபிதாலின் விதியைப் பயன்படுத்துக.",
+          "math": [
+            "\\lim_{x\\to\\infty}\\dfrac{2x^2-3}{x^2-5x+3}"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 31,
+      "taPage": 32,
+      "prompt": [
+        {
+          "en": "Evaluate this limit. Use L’Hôpital’s rule if needed.",
+          "ta": "இந்த எல்லையைக் காண்க. தேவைப்பட்டால் லோபிதாலின் விதியைப் பயன்படுத்துக.",
+          "math": [
+            "\\lim_{x\\to\\infty}\\dfrac{x}{\\log x}"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "enPage": 31,
+      "taPage": 32,
+      "prompt": [
+        {
+          "en": "Evaluate the left-hand limit «\\lim_{x\\to(\\pi/2)^-}\\dfrac{\\sec x}{\\tan x}».",
+          "ta": "இருபக்க எல்லை «\\lim_{x\\to\\pi/2}\\dfrac{\\sec x}{\\tan x}»-ஐக் காண்க.",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "English marks the left-hand approach and Tamil prints the two-sided approach. The simplified expression has the same limit from both sides."
+    },
+    "5": {
+      "enPage": 31,
+      "taPage": 32,
+      "prompt": [
+        {
+          "en": "Evaluate this limit. Use L’Hôpital’s rule if needed.",
+          "ta": "இந்த எல்லையைக் காண்க. தேவைப்பட்டால் லோபிதாலின் விதியைப் பயன்படுத்துக.",
+          "math": [
+            "\\lim_{x\\to\\infty}e^{-x}\\sqrt{x}"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "enPage": 31,
+      "taPage": 32,
+      "prompt": [
+        {
+          "en": "Evaluate this limit. Use L’Hôpital’s rule if needed.",
+          "ta": "இந்த எல்லையைக் காண்க. தேவைப்பட்டால் லோபிதாலின் விதியைப் பயன்படுத்துக.",
+          "math": [
+            "\\lim_{x\\to0}\\left(\\dfrac1{\\sin x}-\\dfrac1x\\right)"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "enPage": 31,
+      "taPage": 32,
+      "prompt": [
+        {
+          "en": "Evaluate this limit. Use L’Hôpital’s rule if needed.",
+          "ta": "இந்த எல்லையைக் காண்க. தேவைப்பட்டால் லோபிதாலின் விதியைப் பயன்படுத்துக.",
+          "math": [
+            "\\lim_{x\\to1^+}\\left(\\dfrac2{x^2-1}-\\dfrac{x}{x-1}\\right)"
+          ]
+        }
+      ]
+    },
+    "8": {
+      "enPage": 31,
+      "taPage": 32,
+      "prompt": [
+        {
+          "en": "Evaluate this limit. Use L’Hôpital’s rule if needed.",
+          "ta": "இந்த எல்லையைக் காண்க. தேவைப்பட்டால் லோபிதாலின் விதியைப் பயன்படுத்துக.",
+          "math": [
+            "\\lim_{x\\to0^+}x^x"
+          ]
+        }
+      ]
+    },
+    "9": {
+      "enPage": 31,
+      "taPage": 32,
+      "prompt": [
+        {
+          "en": "Evaluate this limit. Use L’Hôpital’s rule if needed.",
+          "ta": "இந்த எல்லையைக் காண்க. தேவைப்பட்டால் லோபிதாலின் விதியைப் பயன்படுத்துக.",
+          "math": [
+            "\\lim_{x\\to\\infty}\\left(1+\\dfrac1x\\right)^x"
+          ]
+        }
+      ]
+    },
+    "10": {
+      "enPage": 32,
+      "taPage": 32,
+      "prompt": [
+        {
+          "en": "Evaluate this limit. Use L’Hôpital’s rule if needed.",
+          "ta": "இந்த எல்லையைக் காண்க. தேவைப்பட்டால் லோபிதாலின் விதியைப் பயன்படுத்துக.",
+          "math": [
+            "\\lim_{x\\to\\pi/2}(\\sin x)^{\\tan x}"
+          ]
+        }
+      ]
+    },
+    "11": {
+      "enPage": 32,
+      "taPage": 32,
+      "prompt": [
+        {
+          "en": "Evaluate this limit. Use L’Hôpital’s rule if needed.",
+          "ta": "இந்த எல்லையைக் காண்க. தேவைப்பட்டால் லோபிதாலின் விதியைப் பயன்படுத்துக.",
+          "math": [
+            "\\lim_{x\\to0^+}(\\cos x)^{1/x^2}"
+          ]
+        }
+      ]
+    },
+    "12": {
+      "enPage": 32,
+      "taPage": 33,
+      "prompt": [
+        {
+          "en": "An initial amount «A_0» earns interest at annual rate «r» compounded «n» times per year. Using the displayed formula after «t» years, show that the continuously compounded amount is «A_0e^{rt}» as «n\\to\\infty».",
+          "ta": "ஆரம்பத் தொகை «A_0» ஆண்டுக்கு «r» என்ற வட்டி வீதத்தில், ஆண்டுக்கு «n» முறை கூட்டு வட்டியில் முதலீடு செய்யப்படுகிறது. «t» ஆண்டுகளுக்குப் பின் கொடுத்த சூத்திரத்தைக் கொண்டு, «n\\to\\infty» எனும்போது தொடர்ச்சியான கூட்டு வட்டித் தொகை «A_0e^{rt}» எனக் காட்டுக.",
+          "math": [
+            "A=A_0\\left(1+\\dfrac rn\\right)^{nt}"
+          ]
+        }
+      ]
+    }
+  }
+}

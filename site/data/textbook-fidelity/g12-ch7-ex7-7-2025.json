@@ -1,0 +1,106 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 7,
+  "exercise": "7.7",
+  "sourceReview": "Checked both editions for concavity, inflection points and the second derivative test.",
+  "questions": {
+    "1-i": {
+      "enPage": 44,
+      "taPage": 46,
+      "prompt": [
+        {
+          "en": "Find the concavity intervals and inflection points.",
+          "ta": "குழிவு இடைவெளிகளையும் வளைவு மாற்றப் புள்ளிகளையும் காண்க.",
+          "math": [
+            "f(x)=x(x-4)^3"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 44,
+      "taPage": 46,
+      "prompt": [
+        {
+          "en": "Find the concavity intervals and inflection points.",
+          "ta": "குழிவு இடைவெளிகளையும் வளைவு மாற்றப் புள்ளிகளையும் காண்க.",
+          "math": [
+            "f(x)=\\sin x+\\cos x",
+            "0<x<2\\pi"
+          ]
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 44,
+      "taPage": 46,
+      "prompt": [
+        {
+          "en": "Find the concavity intervals and inflection points.",
+          "ta": "குழிவு இடைவெளிகளையும் வளைவு மாற்றப் புள்ளிகளையும் காண்க.",
+          "math": [
+            "f(x)=\\dfrac12(e^x-e^{-x})"
+          ]
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 44,
+      "taPage": 46,
+      "prompt": [
+        {
+          "en": "Use the second derivative test to find the local extrema.",
+          "ta": "இரண்டாம் வகைக்கெழுச் சோதனையைப் பயன்படுத்தி இடஞ்சார்ந்த அறுதி மதிப்புகளைக் காண்க.",
+          "math": [
+            "f(x)=-3x^5+5x^3"
+          ]
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 44,
+      "taPage": 46,
+      "prompt": [
+        {
+          "en": "Use the second derivative test to find the local extrema.",
+          "ta": "இரண்டாம் வகைக்கெழுச் சோதனையைப் பயன்படுத்தி இடஞ்சார்ந்த அறுதி மதிப்புகளைக் காண்க.",
+          "math": [
+            "f(x)=x\\log x"
+          ]
+        }
+      ]
+    },
+    "2-iii": {
+      "enPage": 44,
+      "taPage": 46,
+      "prompt": [
+        {
+          "en": "Use the second derivative test to find the local extrema.",
+          "ta": "இரண்டாம் வகைக்கெழுச் சோதனையைப் பயன்படுத்தி இடஞ்சார்ந்த அறுதி மதிப்புகளைக் காண்க.",
+          "math": [
+            "f(x)=x^2e^{-2x}"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 44,
+      "taPage": 46,
+      "prompt": [
+        {
+          "en": "Find the monotonicity intervals, local extrema, concavity intervals and inflection points of the displayed function.",
+          "ta": "கொடுத்த சார்பின் ஓரியல்பு இடைவெளிகள், இடஞ்சார்ந்த அறுதி மதிப்புகள், குழிவு இடைவெளிகள், வளைவு மாற்றப் புள்ளிகளைக் காண்க.",
+          "math": [
+            "f(x)=4x^3+3x^2-6x+1"
+          ]
+        }
+      ]
+    }
+  }
+}

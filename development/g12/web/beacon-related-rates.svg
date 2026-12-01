@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 345 170" role="img" aria-labelledby="title">
+  <title id="title">Beacon and the line of the shore</title>
+  <rect width="345" height="170" fill="#fff" rx="10"/>
+  <path d="M23 131h299" stroke="#26384e" stroke-width="2"/>
+  <path d="M84 31v100" stroke="#8293ab" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M84 31l100 100" stroke="#156da2" stroke-width="3"/>
+  <path d="M84 120h11v11M84 61a30 30 0 0 0 21.21-8.79" stroke="#596d83" stroke-width="1.5" fill="none"/>
+  <g fill="#1f3551"><circle cx="84" cy="31" r="4"/><circle cx="184" cy="131" r="4"/></g>
+  <g fill="#1f3551" font-family="system-ui,sans-serif" font-size="15" text-anchor="middle">
+    <text x="66" y="85">5</text><text x="110" y="79">θ</text><text x="133" y="152">x</text>
+  </g>
+</svg>

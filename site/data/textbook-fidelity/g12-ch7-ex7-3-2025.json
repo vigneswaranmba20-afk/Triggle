@@ -1,0 +1,230 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 7,
+  "exercise": "7.3",
+  "sourceReview": "Checked both editions for radicals, absolute values, interval endpoints and strict inequality.",
+  "questions": {
+    "1-i": {
+      "enPage": 21,
+      "taPage": 22,
+      "prompt": [
+        {
+          "en": "Explain why Rolle’s theorem does not apply on the displayed interval.",
+          "ta": "கொடுத்த இடைவெளியில் ரோலின் தேற்றம் ஏன் பொருந்தாது என்பதை விளக்குக.",
+          "math": [
+            "f(x)=\\left|\\dfrac1x\\right|,\\quad x\\in[-1,1]"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 21,
+      "taPage": 22,
+      "prompt": [
+        {
+          "en": "Explain why Rolle’s theorem does not apply on the displayed interval.",
+          "ta": "கொடுத்த இடைவெளியில் ரோலின் தேற்றம் ஏன் பொருந்தாது என்பதை விளக்குக.",
+          "math": [
+            "f(x)=\\tan x,\\quad x\\in[0,\\pi]"
+          ]
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 21,
+      "taPage": 22,
+      "prompt": [
+        {
+          "en": "Explain why Rolle’s theorem does not apply on the displayed interval.",
+          "ta": "கொடுத்த இடைவெளியில் ரோலின் தேற்றம் ஏன் பொருந்தாது என்பதை விளக்குக.",
+          "math": [
+            "f(x)=x-2\\log x,\\quad x\\in[2,7]"
+          ]
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 21,
+      "taPage": 22,
+      "prompt": [
+        {
+          "en": "Use Rolle’s theorem to find where the tangent is parallel to the «x»-axis.",
+          "ta": "ரோலின் தேற்றத்தைப் பயன்படுத்தித் தொடுகோடு «x»-அச்சிற்கு இணையாக இருக்கும் இடத்தைக் காண்க.",
+          "math": [
+            "f(x)=x^2-x,\\quad x\\in[0,1]"
+          ]
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 21,
+      "taPage": 22,
+      "prompt": [
+        {
+          "en": "Use Rolle’s theorem to find where the tangent is parallel to the «x»-axis.",
+          "ta": "ரோலின் தேற்றத்தைப் பயன்படுத்தித் தொடுகோடு «x»-அச்சிற்கு இணையாக இருக்கும் இடத்தைக் காண்க.",
+          "math": [
+            "f(x)=\\dfrac{x^2-2x}{x+2},\\quad x\\in[-1,6]"
+          ]
+        }
+      ]
+    },
+    "2-iii": {
+      "enPage": 21,
+      "taPage": 22,
+      "prompt": [
+        {
+          "en": "Use Rolle’s theorem to find where the tangent is parallel to the «x»-axis.",
+          "ta": "ரோலின் தேற்றத்தைப் பயன்படுத்தித் தொடுகோடு «x»-அச்சிற்கு இணையாக இருக்கும் இடத்தைக் காண்க.",
+          "math": [
+            "f(x)=\\sqrt x-\\dfrac x3,\\quad x\\in[0,9]"
+          ]
+        }
+      ]
+    },
+    "3-i": {
+      "enPage": 21,
+      "taPage": 22,
+      "prompt": [
+        {
+          "en": "Explain why Lagrange’s mean value theorem does not apply on the displayed interval.",
+          "ta": "கொடுத்த இடைவெளியில் லெக்ராஞ்சியின் சராசரி மதிப்புத் தேற்றம் ஏன் பொருந்தாது என்பதை விளக்குக.",
+          "math": [
+            "f(x)=\\dfrac{x+1}{x},\\quad x\\in[-1,2]"
+          ]
+        }
+      ]
+    },
+    "3-ii": {
+      "enPage": 21,
+      "taPage": 22,
+      "prompt": [
+        {
+          "en": "Explain why Lagrange’s mean value theorem does not apply on the displayed interval.",
+          "ta": "கொடுத்த இடைவெளியில் லெக்ராஞ்சியின் சராசரி மதிப்புத் தேற்றம் ஏன் பொருந்தாது என்பதை விளக்குக.",
+          "math": [
+            "f(x)=|3x+1|,\\quad x\\in[-1,3]"
+          ]
+        }
+      ]
+    },
+    "4-i": {
+      "enPage": 21,
+      "taPage": 22,
+      "prompt": [
+        {
+          "en": "Use Lagrange’s mean value theorem to find where the tangent is parallel to the secant through the interval endpoints.",
+          "ta": "லெக்ராஞ்சியின் சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்தி, கொடுத்த முனைப்புள்ளிகளின் நாணுக்குத் தொடுகோடு இணையாக இருக்கும் இடத்தைக் காண்க.",
+          "math": [
+            "f(x)=x^3-3x+2,\\quad x\\in[-2,2]"
+          ]
+        }
+      ]
+    },
+    "4-ii": {
+      "enPage": 21,
+      "taPage": 22,
+      "prompt": [
+        {
+          "en": "Use Lagrange’s mean value theorem to find where the tangent is parallel to the secant through the interval endpoints.",
+          "ta": "லெக்ராஞ்சியின் சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்தி, கொடுத்த முனைப்புள்ளிகளின் நாணுக்குத் தொடுகோடு இணையாக இருக்கும் இடத்தைக் காண்க.",
+          "math": [
+            "f(x)=(x-2)(x-7)",
+            "x\\in[3,11]"
+          ]
+        }
+      ]
+    },
+    "5-i": {
+      "enPage": 21,
+      "taPage": 22,
+      "prompt": [
+        {
+          "en": "Show that the mean value theorem gives «\\sqrt{ab}» for «f(x)=1/x» on a closed interval of positive numbers «[a,b]».",
+          "ta": "மிகை முழு எண்களை முனைகளாகக் கொண்ட «[a,b]» என்ற மூடிய இடைவெளியில் «f(x)=1/x»-க்குச் சராசரி மதிப்புத் தேற்றம் «\\sqrt{ab}»-ஐத் தருகிறது என நிறுவுக.",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "The English edition allows positive real endpoints. Tamil specifies positive integers. The proof works for positive real endpoints."
+    },
+    "5-ii": {
+      "enPage": 21,
+      "taPage": 22,
+      "prompt": [
+        {
+          "en": "Show that for «f(x)=Ax^2+Bx+C» on «[a,b]» the value in the mean value theorem is «(a+b)/2».",
+          "ta": "«f(x)=Ax^2+Bx+C» என்ற சார்பிற்கு «[a,b]» இடைவெளியில் சராசரி மதிப்புத் தேற்றத்தின்படி மதிப்பு «(a+b)/2» என நிறுவுக.",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "The midpoint works for all coefficients. If A is zero the function is affine and the midpoint is not unique."
+    },
+    "6": {
+      "enPage": 21,
+      "taPage": 22,
+      "prompt": [
+        {
+          "en": "A race car starts at kilometre marker 20 and never exceeds 150 km/h. What is the highest marker it can reach in the next two hours?",
+          "ta": "பந்தய மகிழுந்து 20-வது கிலோமீட்டர் கல்லில் உள்ளது. அதன் வேகம் மணிக்கு 150 கி.மீ.யைத் தாண்டவில்லை. அடுத்த இரண்டு மணிநேரத்தில் அது அடையக்கூடிய அதிகபட்சக் கிலோமீட்டர் கல் எது?",
+          "math": []
+        }
+      ]
+    },
+    "7": {
+      "enPage": 21,
+      "taPage": 23,
+      "prompt": [
+        {
+          "en": "Given «f^{\\prime}(x)\\leq1» for «1\\leq x\\leq4», show that «f(4)-f(1)\\leq3».",
+          "ta": "«1\\leq x\\leq4»-க்கு «f^{\\prime}(x)\\leq1» எனில் «f(4)-f(1)\\leq3» எனக் காட்டுக.",
+          "math": []
+        }
+      ]
+    },
+    "8": {
+      "enPage": 22,
+      "taPage": 23,
+      "prompt": [
+        {
+          "en": "Could a differentiable function satisfy «f(0)=-1», «f(2)=4», and «f^{\\prime}(x)\\leq2» for every «x»? Justify your answer.",
+          "ta": "வகையிடத்தக்க சார்பு எல்லா «x»-க்கும் «f^{\\prime}(x)\\leq2» என்றும் «f(0)=-1», «f(2)=4» என்றும் அமைய முடியுமா? விளக்குக.",
+          "math": []
+        }
+      ]
+    },
+    "9": {
+      "enPage": 22,
+      "taPage": 23,
+      "prompt": [
+        {
+          "en": "Show that the displayed curve has a tangent parallel to the «x»-axis in the stated interval.",
+          "ta": "கொடுத்த வளைவரையில் «x»-அச்சிற்கு இணையான தொடுகோட்டின் தொடுபுள்ளி கொடுத்த இடைவெளியின் உட்பகுதியில் அமையும் என நிறுவுக.",
+          "math": [
+            "f(x)=x(x+3)e^{-\\pi/2}",
+            "-3\\leq x\\leq0"
+          ]
+        }
+      ]
+    },
+    "10": {
+      "enPage": 22,
+      "taPage": 23,
+      "prompt": [
+        {
+          "en": "Use the mean value theorem to prove the displayed inequality for «a>0» and «b>0».",
+          "ta": "«a>0», «b>0» எனில் கொடுத்த சமனின்மையைச் சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்தி நிறுவுக.",
+          "math": [
+            "\\left|e^{-a}-e^{-b}\\right|<|a-b|"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "The strict inequality requires distinct positive inputs. Equal inputs give equality."
+    }
+  }
+}

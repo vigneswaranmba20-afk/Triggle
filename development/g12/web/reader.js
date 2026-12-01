@@ -110,6 +110,7 @@ const chapterTitles={
   4:{en:'Inverse Trigonometric Functions',ta:'நேர்மாறு முக்கோணவியல் சார்புகள்'},
   5:{en:'Two Dimensional Analytical Geometry-II',ta:'இரு பரிமாண பகுமுறை வடிவியல் – II'},
   6:{en:'Applications of Vector Algebra',ta:'வெக்டர் இயற்கணிதத்தின் பயன்பாடுகள்'},
+  7:{en:'Applications of Differential Calculus',ta:'வகை நுண்கணிதத்தின் பயன்பாடுகள்'},
 };
 
 function breadcrumb(items){
@@ -333,7 +334,9 @@ function question(q,keepOpen=false){
   if(ch===1)d.append(link(T('Look up a matrix symbol','அணிக் குறியீட்டின் பொருளைக் காண்க'),'lab-9'));
   if(ch===2)d.append(link(T('Look up a complex number symbol','கலப்பெண் குறியீட்டின் பொருளைக் காண்க'),'complex-glossary'));
   root.append(d);
-  const p=q.pages[lang];root.append(questionNav(q),el('p',T('2025 edition · English volume 1 · p. ','2025 பதிப்பு · தமிழ் தொகுதி 1 · ப. ')+p+' · PDF '+(p+8),'meta'));
+  const printedPage=q.pages[lang],volume=q.volume??1,pdfPage=printedPage+(q.pdfOffset??8);
+  const sourceLabel=T('2025 edition · English volume '+volume+' · p. ','2025 பதிப்பு · தமிழ் தொகுதி '+volume+' · ப. ');
+  root.append(questionNav(q),el('p',sourceLabel+printedPage+' · PDF '+pdfPage,'meta'));
 }
 
 function labs(index){

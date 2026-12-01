@@ -1,0 +1,148 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 7,
+  "exercise": "7.8",
+  "sourceReview": "Compared both versions, including the printed margin dimensions, fencing area and cone volume ratio.",
+  "questions": {
+    "1": {
+      "enPage": 47,
+      "taPage": 49,
+      "prompt": [
+        {
+          "en": "Find two positive numbers with sum 12 and maximum product.",
+          "ta": "இரண்டு மிகை எண்களின் கூட்டுத்தொகை 12. அவற்றின் பெருக்குத்தொகை பெருமம் எனில் அந்த எண்களைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "2": {
+      "enPage": 47,
+      "taPage": 49,
+      "prompt": [
+        {
+          "en": "Find two positive numbers with product 20 and minimum sum.",
+          "ta": "இரண்டு மிகை எண்களின் பெருக்குத்தொகை 20. அவற்றின் கூடுதல் சிறுமம் எனில் அந்த எண்களைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "3": {
+      "enPage": 47,
+      "taPage": 49,
+      "prompt": [
+        {
+          "en": "Find the smallest possible value of «x^2+y^2» given «x+y=10».",
+          "ta": "«x+y=10» எனக் கொண்டு «x^2+y^2»-ன் குறைந்த மதிப்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "4": {
+      "enPage": 47,
+      "taPage": 49,
+      "prompt": [
+        {
+          "en": "A rectangular garden is fenced with 40 metres of wire. Find the largest possible area.",
+          "ta": "ஒரு செவ்வகத் தோட்டத்திற்கு 40 மீட்டர் கம்பி வேலி அமைக்கப்படுகிறது. தோட்டத்தின் மீப்பெரு பரப்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "5": {
+      "enPage": 47,
+      "taPage": 49,
+      "prompt": [
+        {
+          "en": "A rectangular page must contain 24 cm² of print. Its top and bottom margins are 1.5 cm each, and the two side margins are 1 cm each. Find the page dimensions minimizing the paper area.",
+          "ta": "ஒரு செவ்வகப் பக்கத்தில் 24 சதுர செ.மீ. அளவிற்கு அச்சிடப்படுகிறது. மேல், கீழ் ஓரங்கள் ஒவ்வொன்றும் 1.5 செ.மீ. மற்ற இரு ஓரங்கள் ஒவ்வொன்றும் 1 செ.மீ. காகிதத்தின் குறைந்த பரப்பிற்கான பக்கப் பரிமாணங்களைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "6": {
+      "enPage": 47,
+      "taPage": 49,
+      "prompt": [
+        {
+          "en": "A rectangular pasture adjoining a river must have area 180,000 m². No fence is needed along the river. Find the minimum length of fencing.",
+          "ta": "ஆற்றை ஒட்டிய செவ்வக மேய்ச்சல் நிலத்தின் பரப்பு 1,80,000 சதுர மீட்டர். ஆற்றை ஒட்டிய பக்கத்தில் வேலி தேவையில்லை. தேவைப்படும் வேலிக் கம்பியின் குறைந்தபட்ச நீளத்தைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "7": {
+      "enPage": 47,
+      "taPage": 49,
+      "prompt": [
+        {
+          "en": "Find the dimensions of the maximum-area rectangle inscribed in a circle of radius 10 cm.",
+          "ta": "10 செ.மீ. ஆரமுள்ள வட்டத்தில் உள்ளமையும் மீப்பெரு பரப்புடைய செவ்வகத்தின் பரிமாணங்களைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "8": {
+      "enPage": 47,
+      "taPage": 49,
+      "prompt": [
+        {
+          "en": "Prove that among all rectangles of a given perimeter, the square has maximum area.",
+          "ta": "கொடுக்கப்பட்ட சுற்றளவுள்ள செவ்வகங்களுள் சதுரம் மீப்பெரு பரப்பைக் கொண்டிருக்கும் என நிறுவுக.",
+          "math": []
+        }
+      ]
+    },
+    "9": {
+      "enPage": 47,
+      "taPage": 49,
+      "prompt": [
+        {
+          "en": "Find the dimensions of the largest rectangle inscribed in a semicircle of radius «r» cm.",
+          "ta": "«r» செ.மீ. ஆரமுள்ள அரைவட்டத்தில் உள்ளமையும் மீப்பெரு செவ்வகத்தின் பரிமாணங்களைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "10": {
+      "enPage": 47,
+      "taPage": 49,
+      "prompt": [
+        {
+          "en": "An open box has a square base and surface area 108 cm². Find the dimensions giving maximum volume.",
+          "ta": "சதுர அடித்தளமும் 108 சதுர செ.மீ. வெளிப்புறப் பரப்பும் கொண்ட திறந்த பெட்டிக்கு மீப்பெரு கன அளவைக் கொடுக்கும் பரிமாணங்களைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "11": {
+      "enPage": 47,
+      "taPage": 50,
+      "prompt": [
+        {
+          "en": "The volume of a cylinder is «V=\\pi r^2h». Find its greatest and least values if «r+h=6».",
+          "ta": "உருளையின் கன அளவு «V=\\pi r^2h». «r+h=6» எனில் அதன் மீப்பெரு, மீச்சிறு மதிப்புகளைக் காண்க.",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "A positive-radius positive-height cylinder has no attained minimum. The limit 0 is attained only if degenerate endpoint cases are admitted."
+    },
+    "12": {
+      "enPage": 47,
+      "taPage": 50,
+      "prompt": [
+        {
+          "en": "A hollow cone of base radius «a» cm and height «b» cm is placed on a table. Show that the volume of the largest cylinder that can fit underneath is «4/9» of the cone’s volume.",
+          "ta": "«a» செ.மீ. அடிப்பக்க ஆரமும் «b» செ.மீ. உயரமும் கொண்ட வெற்றுக் கூம்பு மேசையில் வைக்கப்படுகிறது. இதன் அடியில் அமையும் மிகப்பெரிய உருளையின் கன அளவு கூம்பின் கன அளவின் «4/9» மடங்கு எனக் காட்டுக.",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "The classroom model uses an upright cylinder with bases parallel to the table. The solution states that geometric assumption."
+    }
+  }
+}
