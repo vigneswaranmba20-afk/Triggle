@@ -205,7 +205,7 @@ jobs:
             # Regional mirror downloads exhausted the entire job before WebKit could run.
             for source in /etc/apt/sources.list /etc/apt/sources.list.d/ubuntu.sources; do
               [ -f "$source" ] || continue
-              sudo sed -i 's|http://us-east-2\.ec2\.archive\.ubuntu\.com/ubuntu|https://archive.ubuntu.com/ubuntu|g' "$source"
+              sudo sed -E -i 's|https?://[a-z0-9-]+\.ec2\.archive\.ubuntu\.com/ubuntu|https://archive.ubuntu.com/ubuntu|g' "$source"
             done
             npx playwright install --with-deps --only-shell chromium webkit
           else
