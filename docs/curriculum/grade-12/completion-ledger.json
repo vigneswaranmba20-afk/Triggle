@@ -66,7 +66,8 @@
       "g12-ch7-ex7.5": 12,
       "g12-ch7-ex7.6": 9,
       "g12-ch7-ex7.7": 7,
-      "g12-ch7-ex7.8": 12
+      "g12-ch7-ex7.8": 12,
+      "g12-ch7-ex7.9": 9
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -1133,8 +1134,8 @@
       "title": "Applications of Differential Calculus",
       "numberedQuestions": 85,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 63,
-      "knownAuthoredTerminalItems": 96,
+      "newlyAuthoredNumbered": 65,
+      "knownAuthoredTerminalItems": 105,
       "exercises": {
         "7.1": {
           "volume": 2,
@@ -1309,10 +1310,17 @@
           "enPdfStart": 57,
           "taPdfStart": 60,
           "numberedQuestions": 2,
-          "terminalItems": null,
+          "terminalItems": 9,
           "questions": {
-            "g12-ch7-ex7.9-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.9-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch7-ex7.9-q1-i": {"status": "new", "sourcePdf": {"en": 57, "ta": 60}},
+            "g12-ch7-ex7.9-q1-ii": {"status": "new", "sourcePdf": {"en": 57, "ta": 60}},
+            "g12-ch7-ex7.9-q1-iii": {"status": "new", "sourcePdf": {"en": 57, "ta": 60}},
+            "g12-ch7-ex7.9-q1-iv": {"status": "new", "sourcePdf": {"en": 57, "ta": 60}},
+            "g12-ch7-ex7.9-q1-v": {"status": "new", "sourcePdf": {"en": 57, "ta": 60}},
+            "g12-ch7-ex7.9-q2-i": {"status": "new", "sourcePdf": {"en": 57, "ta": 60}, "diagram": "verified_geometry_and_bilingual_mobile"},
+            "g12-ch7-ex7.9-q2-ii": {"status": "new", "sourcePdf": {"en": 57, "ta": 60}, "diagram": "verified_geometry_and_bilingual_mobile"},
+            "g12-ch7-ex7.9-q2-iii": {"status": "new", "sourcePdf": {"en": 57, "ta": 60}, "diagram": "verified_geometry_and_bilingual_mobile"},
+            "g12-ch7-ex7.9-q2-iv": {"status": "new", "sourcePdf": {"en": 57, "ta": 60}, "diagram": "verified_geometry_and_bilingual_mobile"}
           }
         },
         "7.10": {
@@ -2057,11 +2065,11 @@
     }
   ],
   "resume": {
-    "exercise": "7.9",
-    "questionId": "g12-ch7-ex7.9-q1",
+    "exercise": "7.10",
+    "questionId": "g12-ch7-ex7.10-q1",
     "volume": 2,
-    "enPdfStart": 57,
-    "taPdfStart": 60,
+    "enPdfStart": 58,
+    "taPdfStart": 61,
     "instruction": "Use both Volume II page images. Verify derivatives, domains and the theorem or geometry assumptions exactly."
   }
 }

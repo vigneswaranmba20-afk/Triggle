@@ -16,6 +16,7 @@ from edition2025.ch7_ex7_5 import SOURCE as EX75
 from edition2025.ch7_ex7_6 import SOURCE as EX76
 from edition2025.ch7_ex7_7 import SOURCE as EX77
 from edition2025.ch7_ex7_8 import SOURCE as EX78
+from edition2025.ch7_ex7_9 import SOURCE as EX79
 from test_ch3_browser import Silent, check_source
 
 
@@ -50,7 +51,7 @@ def run(build):
                     page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
                     assert diagram.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
                     assert ('கி.மீ.' in diagram.get_attribute('alt'))==(lang=='ta')
-                for source,count in ((EX72,14),(EX73,17),(EX74,9),(EX75,12),(EX76,9),(EX77,7),(EX78,12)):
+                for source,count in ((EX72,14),(EX73,17),(EX74,9),(EX75,12),(EX76,9),(EX77,7),(EX78,12),(EX79,9)):
                     page.locator('.breadcrumb a[href="#chapter-7"]').tap()
                     page.locator(f'a[href="#ex-{source["exercise"]}"]').tap()
                     expect(page.locator('.exercise-grid a')).to_have_count(count)
@@ -59,8 +60,15 @@ def run(build):
                     check_source(page,source,'en',width,overflows)
                     page.locator('#language').tap()
                 for lang in ('ta','en'):
-                    for key, filename in (('9','semicircle-rectangle'),('12','cone-cylinder-optimization')):
-                        qid=f'g12-ch7-ex7.8-q{key}'
+                    for exercise,key,filename,translated in (
+                        ('7.8','9','semicircle-rectangle','உயரம்'),
+                        ('7.8','12','cone-cylinder-optimization','உயரம்'),
+                        ('7.9','2-i','sketch-cubic','வளைவரை'),
+                        ('7.9','2-ii','sketch-radical','வளைவரை'),
+                        ('7.9','2-iii','sketch-rational','கிளைகள்'),
+                        ('7.9','2-iv','sketch-logistic','வளைவரை'),
+                    ):
+                        qid=f'g12-ch7-ex{exercise}-q{key}'
                         page.evaluate('(id) => location.hash = id',qid)
                         expect(page.locator('main')).to_have_attribute('data-route',qid)
                         if page.locator('#deep').get_attribute('open') is None:
@@ -70,7 +78,7 @@ def run(build):
                         page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
                         assert figure.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
                         assert filename in figure.get_attribute('src')
-                        assert ('உயரம்' in figure.get_attribute('alt'))==(lang=='ta')
+                        assert (translated in figure.get_attribute('alt'))==(lang=='ta')
                     page.locator('#language').tap()
                 context.close()
             browser.close()
@@ -79,7 +87,7 @@ def run(build):
         server.server_close()
     assert not overflows,overflows
     assert not errors,errors
-    print('PASS all 96 Exercises 7.1–7.8 routes and three diagrams in EN/TA at 320/390/412px.')
+    print('PASS all 105 Exercises 7.1–7.9 routes and seven diagrams in EN/TA at 320/390/412px.')
 
 
 if __name__=='__main__':
