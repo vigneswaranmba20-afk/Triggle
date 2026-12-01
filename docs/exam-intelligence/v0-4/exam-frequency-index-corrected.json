@@ -1,0 +1,2267 @@
+{
+  "schema_version": "0.4.0",
+  "project": "Exam Intelligence V0.4",
+  "organization": "VER labs",
+  "product": "Samacheer Maths",
+  "generated_at": "2026-12-01T05:00:00Z",
+  "v0_2_erroneous_mapping_removed": {
+    "exam_question_id": "tn-g10-2026-q35",
+    "removed_wrong_exact_triggle_id": "c10-5-ex5-1-q5-ii",
+    "corrected_classification": "Textbook worked-example origin",
+    "corrected_worked_example_ref": "Example 5.6",
+    "verified_absent_from_exact_exercise_tags": true
+  },
+  "summary": {
+    "total_exam_sub_items": 138,
+    "exact_textbook_exercise_items": 81,
+    "unique_exact_triggle_ids": 85,
+    "repeated_exact_exercises": [
+      "c10-8-ex8-2-q5"
+    ],
+    "worked_example_origin_items": 41,
+    "repeated_worked_examples": [
+      "Example 4.31",
+      "Example 6.20",
+      "Example 6.9"
+    ],
+    "partial_scope_exact_matches_remediated_in_v0_4": [
+      "tn-g10-2025-q15",
+      "tn-g10-2026-q30",
+      "tn-g10-2026-q36"
+    ]
+  },
+  "chapter_weightage_corrected": [
+    {
+      "chapter": 1,
+      "total_items": 18,
+      "total_marks_across_3_papers": 48,
+      "exact_textbook_exercise_matches": 11,
+      "worked_example_origins": 5,
+      "similar_or_concept_matches": 2,
+      "years_present": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "chapter": 2,
+      "total_items": 18,
+      "total_marks_across_3_papers": 48,
+      "exact_textbook_exercise_matches": 11,
+      "worked_example_origins": 4,
+      "similar_or_concept_matches": 3,
+      "years_present": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "chapter": 3,
+      "total_items": 25,
+      "total_marks_across_3_papers": 98,
+      "exact_textbook_exercise_matches": 17,
+      "worked_example_origins": 6,
+      "similar_or_concept_matches": 2,
+      "years_present": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "chapter": 4,
+      "total_items": 16,
+      "total_marks_across_3_papers": 73,
+      "exact_textbook_exercise_matches": 8,
+      "worked_example_origins": 6,
+      "similar_or_concept_matches": 2,
+      "years_present": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "chapter": 5,
+      "total_items": 17,
+      "total_marks_across_3_papers": 47,
+      "exact_textbook_exercise_matches": 12,
+      "worked_example_origins": 4,
+      "similar_or_concept_matches": 1,
+      "years_present": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "chapter": 6,
+      "total_items": 9,
+      "total_marks_across_3_papers": 24,
+      "exact_textbook_exercise_matches": 4,
+      "worked_example_origins": 4,
+      "similar_or_concept_matches": 1,
+      "years_present": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "chapter": 7,
+      "total_items": 17,
+      "total_marks_across_3_papers": 46,
+      "exact_textbook_exercise_matches": 8,
+      "worked_example_origins": 7,
+      "similar_or_concept_matches": 2,
+      "years_present": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "chapter": 8,
+      "total_items": 18,
+      "total_marks_across_3_papers": 48,
+      "exact_textbook_exercise_matches": 10,
+      "worked_example_origins": 5,
+      "similar_or_concept_matches": 3,
+      "years_present": [
+        2024,
+        2025,
+        2026
+      ]
+    }
+  ],
+  "exact_exercise_frequency_index": [
+    {
+      "triggle_question_id": "c10-8-ex8-2-q5",
+      "appearance_count": 2,
+      "exam_years": [
+        2024,
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q40",
+          "year": 2024,
+          "question_number": "40",
+          "marks": 5,
+          "reuse_scope": "exact_full_match"
+        },
+        {
+          "exam_question_id": "tn-g10-2026-q40",
+          "year": 2026,
+          "question_number": "40",
+          "marks": 5,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": true
+    },
+    {
+      "triggle_question_id": "c10-1-1-2-q3",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q15",
+          "year": 2026,
+          "question_number": "15",
+          "marks": 2,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-1-1-4-q2",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q30",
+          "year": 2025,
+          "question_number": "30",
+          "marks": 5,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-1-1-5-q8",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q30",
+          "year": 2026,
+          "question_number": "30",
+          "marks": 5,
+          "reuse_scope": "subpart_subset_of_live_exercise"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-1-1-6-q1",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q01",
+          "year": 2024,
+          "question_number": "1",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-1-1-6-q11",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q02",
+          "year": 2024,
+          "question_number": "2",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-1-1-6-q15",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q02",
+          "year": 2026,
+          "question_number": "2",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-1-1-6-q5",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q01",
+          "year": 2025,
+          "question_number": "1",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-1-1-6-q8",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q01",
+          "year": 2026,
+          "question_number": "1",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-1-ex1-1-q2",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q15",
+          "year": 2025,
+          "question_number": "15",
+          "marks": 2,
+          "reuse_scope": "subpart_subset_of_live_exercise"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-1-ex1-1-q6-ii",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q29",
+          "year": 2026,
+          "question_number": "29",
+          "marks": 5,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-1-ex1-1-q7-i",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q29",
+          "year": 2025,
+          "question_number": "29",
+          "marks": 5,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-2-ex2-1-q2",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q17",
+          "year": 2025,
+          "question_number": "17",
+          "marks": 2,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-2-ex2-10-q1",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q03",
+          "year": 2025,
+          "question_number": "3",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-2-ex2-10-q10",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q04",
+          "year": 2024,
+          "question_number": "4",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-2-ex2-10-q15",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q04",
+          "year": 2026,
+          "question_number": "4",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-2-ex2-10-q3",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q03",
+          "year": 2026,
+          "question_number": "3",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-2-ex2-10-q5",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q03",
+          "year": 2024,
+          "question_number": "3",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-2-ex2-10-q9",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q04",
+          "year": 2025,
+          "question_number": "4",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-2-ex2-2-q5",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q31",
+          "year": 2025,
+          "question_number": "31",
+          "marks": 5,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-2-ex2-3-q1-i",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q17",
+          "year": 2026,
+          "question_number": "17",
+          "marks": 2,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-2-ex2-8-q6-ii",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q32",
+          "year": 2026,
+          "question_number": "32",
+          "marks": 5,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-2-ex2-9-q1-v",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q32",
+          "year": 2025,
+          "question_number": "32",
+          "marks": 5,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-3-ex3-12-q1",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q20",
+          "year": 2026,
+          "question_number": "20",
+          "marks": 2,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-3-ex3-15-q2-i",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q44b",
+          "year": 2024,
+          "question_number": "44(b)",
+          "marks": 8,
+          "reuse_scope": "multi_id_composite_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-3-ex3-15-q2-ii",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q44b",
+          "year": 2024,
+          "question_number": "44(b)",
+          "marks": 8,
+          "reuse_scope": "multi_id_composite_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-3-ex3-15-q3-i",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q44b",
+          "year": 2026,
+          "question_number": "44(b)",
+          "marks": 8,
+          "reuse_scope": "multi_id_composite_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-3-ex3-15-q3-ii",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q44b",
+          "year": 2026,
+          "question_number": "44(b)",
+          "marks": 8,
+          "reuse_scope": "multi_id_composite_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-3-ex3-16-q1-i",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q44a",
+          "year": 2025,
+          "question_number": "44(a)",
+          "marks": 8,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-3-ex3-16-q1-v",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q44a",
+          "year": 2026,
+          "question_number": "44(a)",
+          "marks": 8,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-3-ex3-16-q7",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q44a",
+          "year": 2024,
+          "question_number": "44(a)",
+          "marks": 8,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-3-ex3-17-q3-i",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q21",
+          "year": 2026,
+          "question_number": "21",
+          "marks": 2,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-3-ex3-19-q12",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q33",
+          "year": 2026,
+          "question_number": "33",
+          "marks": 5,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-3-ex3-19-q13",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q33",
+          "year": 2024,
+          "question_number": "33",
+          "marks": 5,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-3-ex3-20-q12",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q06",
+          "year": 2024,
+          "question_number": "6",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-3-ex3-20-q14",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q06",
+          "year": 2026,
+          "question_number": "6",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-3-ex3-20-q17",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q06",
+          "year": 2025,
+          "question_number": "6",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-3-ex3-20-q2",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q05",
+          "year": 2026,
+          "question_number": "5",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-3-ex3-20-q3",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q05",
+          "year": 2025,
+          "question_number": "5",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-3-ex3-20-q8",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q05",
+          "year": 2024,
+          "question_number": "5",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-3-ex3-5-q1-i",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q18",
+          "year": 2024,
+          "question_number": "18",
+          "marks": 2,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-3-ex3-6-q1-iii",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q18",
+          "year": 2025,
+          "question_number": "18",
+          "marks": 2,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-4-ex4-2-q11",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q43a",
+          "year": 2024,
+          "question_number": "43(a)",
+          "marks": 8,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-4-ex4-3-q1",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q20",
+          "year": 2024,
+          "question_number": "20",
+          "marks": 2,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-4-ex4-4-q14",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q43b",
+          "year": 2025,
+          "question_number": "43(b)",
+          "marks": 8,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-4-ex4-4-q9",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q34",
+          "year": 2026,
+          "question_number": "34",
+          "marks": 5,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-4-ex4-5-q11",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q07",
+          "year": 2025,
+          "question_number": "7",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-4-ex4-5-q12",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q08",
+          "year": 2024,
+          "question_number": "8",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-4-ex4-5-q6",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q07",
+          "year": 2024,
+          "question_number": "7",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-4-ex4-5-q9",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q07",
+          "year": 2026,
+          "question_number": "7",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-5-ex5-1-q5-i",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q35",
+          "year": 2024,
+          "question_number": "35",
+          "marks": 5,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-5-ex5-1-q6",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q35",
+          "year": 2025,
+          "question_number": "35",
+          "marks": 5,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-5-ex5-1-q7",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q21",
+          "year": 2024,
+          "question_number": "21",
+          "marks": 2,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-5-ex5-2-q7",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q21",
+          "year": 2025,
+          "question_number": "21",
+          "marks": 2,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-5-ex5-3-q10",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q22",
+          "year": 2024,
+          "question_number": "22",
+          "marks": 2,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-5-ex5-3-q12-i",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q24",
+          "year": 2026,
+          "question_number": "24",
+          "marks": 2,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-5-ex5-4-q7",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q36",
+          "year": 2026,
+          "question_number": "36",
+          "marks": 5,
+          "reuse_scope": "subpart_subset_of_live_exercise"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-5-ex5-4-q8",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q36",
+          "year": 2024,
+          "question_number": "36",
+          "marks": 5,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-5-ex5-5-q1",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q09",
+          "year": 2024,
+          "question_number": "9",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-5-ex5-5-q3",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q09",
+          "year": 2026,
+          "question_number": "9",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-5-ex5-5-q5",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q08",
+          "year": 2026,
+          "question_number": "8",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-5-ex5-5-q7",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q09",
+          "year": 2025,
+          "question_number": "9",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-6-ex6-1-q6-ii",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q37",
+          "year": 2025,
+          "question_number": "37",
+          "marks": 5,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-6-ex6-3-q1",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q23",
+          "year": 2025,
+          "question_number": "23",
+          "marks": 2,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-6-ex6-5-q10",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q10",
+          "year": 2025,
+          "question_number": "10",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-6-ex6-5-q7",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q10",
+          "year": 2024,
+          "question_number": "10",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-7-ex7-2-q7",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q24",
+          "year": 2025,
+          "question_number": "24",
+          "marks": 2,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-7-ex7-3-q2",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q38",
+          "year": 2025,
+          "question_number": "38",
+          "marks": 5,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-7-ex7-4-q4",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q39",
+          "year": 2026,
+          "question_number": "39",
+          "marks": 5,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-7-ex7-5-q1",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q11",
+          "year": 2025,
+          "question_number": "11",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-7-ex7-5-q12",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q12",
+          "year": 2026,
+          "question_number": "12",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-7-ex7-5-q13",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q12",
+          "year": 2025,
+          "question_number": "12",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-7-ex7-5-q15",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q12",
+          "year": 2024,
+          "question_number": "12",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-7-ex7-5-q9",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q11",
+          "year": 2026,
+          "question_number": "11",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-8-ex8-1-q7",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q26",
+          "year": 2026,
+          "question_number": "26",
+          "marks": 2,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-8-ex8-2-q7",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q40",
+          "year": 2025,
+          "question_number": "40",
+          "marks": 5,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-8-ex8-3-q9-i",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q41",
+          "year": 2025,
+          "question_number": "41",
+          "marks": 5,
+          "reuse_scope": "multi_id_composite_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-8-ex8-3-q9-ii",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q41",
+          "year": 2025,
+          "question_number": "41",
+          "marks": 5,
+          "reuse_scope": "multi_id_composite_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-8-ex8-3-q9-iii",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q41",
+          "year": 2025,
+          "question_number": "41",
+          "marks": 5,
+          "reuse_scope": "multi_id_composite_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-8-ex8-3-q9-iv",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q41",
+          "year": 2025,
+          "question_number": "41",
+          "marks": 5,
+          "reuse_scope": "multi_id_composite_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-8-ex8-4-q6",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q41",
+          "year": 2024,
+          "question_number": "41",
+          "marks": 5,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-8-ex8-5-q10",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q14",
+          "year": 2026,
+          "question_number": "14",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-8-ex8-5-q12",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q14",
+          "year": 2024,
+          "question_number": "14",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-8-ex8-5-q15",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q14",
+          "year": 2025,
+          "question_number": "14",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "triggle_question_id": "c10-8-ex8-5-q9",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q13",
+          "year": 2025,
+          "question_number": "13",
+          "marks": 1,
+          "reuse_scope": "exact_full_match"
+        }
+      ],
+      "repeated_across_years": false
+    }
+  ],
+  "worked_example_origin_frequency_index": [
+    {
+      "worked_example_ref": "Example 4.31",
+      "appearance_count": 2,
+      "exam_years": [
+        2024,
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q43b",
+          "year": 2024,
+          "question_number": "43(b)",
+          "marks": 8,
+          "chapter": 4
+        },
+        {
+          "exam_question_id": "tn-g10-2026-q43b",
+          "year": 2026,
+          "question_number": "43(b)",
+          "marks": 8,
+          "chapter": 4
+        }
+      ],
+      "repeated_across_years": true
+    },
+    {
+      "worked_example_ref": "Example 6.20",
+      "appearance_count": 2,
+      "exam_years": [
+        2024,
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q37",
+          "year": 2024,
+          "question_number": "37",
+          "marks": 5,
+          "chapter": 6
+        },
+        {
+          "exam_question_id": "tn-g10-2026-q37",
+          "year": 2026,
+          "question_number": "37",
+          "marks": 5,
+          "chapter": 6
+        }
+      ],
+      "repeated_across_years": true
+    },
+    {
+      "worked_example_ref": "Example 6.9",
+      "appearance_count": 2,
+      "exam_years": [
+        2024,
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q23",
+          "year": 2024,
+          "question_number": "23",
+          "marks": 2,
+          "chapter": 6
+        },
+        {
+          "exam_question_id": "tn-g10-2026-q25",
+          "year": 2026,
+          "question_number": "25",
+          "marks": 2,
+          "chapter": 6
+        }
+      ],
+      "repeated_across_years": true
+    },
+    {
+      "worked_example_ref": "Example 1.19",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q16",
+          "year": 2025,
+          "question_number": "16",
+          "marks": 2,
+          "chapter": 1
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 1.2",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q15",
+          "year": 2024,
+          "question_number": "15",
+          "marks": 2,
+          "chapter": 1
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 1.21",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q16",
+          "year": 2024,
+          "question_number": "16",
+          "marks": 2,
+          "chapter": 1
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 1.3",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q29",
+          "year": 2024,
+          "question_number": "29",
+          "marks": 5,
+          "chapter": 1
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 1.6",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q16",
+          "year": 2026,
+          "question_number": "16",
+          "marks": 2,
+          "chapter": 1
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 2.10",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q17",
+          "year": 2024,
+          "question_number": "17",
+          "marks": 2,
+          "chapter": 2
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 2.36",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q31",
+          "year": 2026,
+          "question_number": "31",
+          "marks": 5,
+          "chapter": 2
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 2.49",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q18",
+          "year": 2026,
+          "question_number": "18",
+          "marks": 2,
+          "chapter": 2
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 2.57",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q31",
+          "year": 2024,
+          "question_number": "31",
+          "marks": 5,
+          "chapter": 2
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 3.13(ii)",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q19",
+          "year": 2026,
+          "question_number": "19",
+          "marks": 2,
+          "chapter": 3
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 3.21",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q32",
+          "year": 2024,
+          "question_number": "32",
+          "marks": 5,
+          "chapter": 3
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 3.24",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q19",
+          "year": 2024,
+          "question_number": "19",
+          "marks": 2,
+          "chapter": 3
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 3.47",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q44b",
+          "year": 2025,
+          "question_number": "44(b)",
+          "marks": 8,
+          "chapter": 3
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 3.66",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q19",
+          "year": 2025,
+          "question_number": "19",
+          "marks": 2,
+          "chapter": 3
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 3.70",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q33",
+          "year": 2025,
+          "question_number": "33",
+          "marks": 5,
+          "chapter": 3
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 4.10",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q43a",
+          "year": 2026,
+          "question_number": "43(a)",
+          "marks": 8,
+          "chapter": 4
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 4.13",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q22",
+          "year": 2026,
+          "question_number": "22",
+          "marks": 2,
+          "chapter": 4
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 4.15",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q20",
+          "year": 2025,
+          "question_number": "20",
+          "marks": 2,
+          "chapter": 4
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 4.19",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q43a",
+          "year": 2025,
+          "question_number": "43(a)",
+          "marks": 8,
+          "chapter": 4
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 5.29",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q36",
+          "year": 2025,
+          "question_number": "36",
+          "marks": 5,
+          "chapter": 5
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 5.32",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q22",
+          "year": 2025,
+          "question_number": "22",
+          "marks": 2,
+          "chapter": 5
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 5.6",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q35",
+          "year": 2026,
+          "question_number": "35",
+          "marks": 5,
+          "chapter": 5
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 5.9(ii)",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q23",
+          "year": 2026,
+          "question_number": "23",
+          "marks": 2,
+          "chapter": 5
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 7.13",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q25",
+          "year": 2025,
+          "question_number": "25",
+          "marks": 2,
+          "chapter": 7
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 7.15",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q25",
+          "year": 2024,
+          "question_number": "25",
+          "marks": 2,
+          "chapter": 7
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 7.2",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q38",
+          "year": 2026,
+          "question_number": "38",
+          "marks": 5,
+          "chapter": 7
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 7.23",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q38",
+          "year": 2024,
+          "question_number": "38",
+          "marks": 5,
+          "chapter": 7
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 7.29",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q39",
+          "year": 2025,
+          "question_number": "39",
+          "marks": 5,
+          "chapter": 7
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 7.31",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q39",
+          "year": 2024,
+          "question_number": "39",
+          "marks": 5,
+          "chapter": 7
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 7.9",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q24",
+          "year": 2024,
+          "question_number": "24",
+          "marks": 2,
+          "chapter": 7
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 8.1",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q26",
+          "year": 2024,
+          "question_number": "26",
+          "marks": 2,
+          "chapter": 8
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 8.18",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q27",
+          "year": 2026,
+          "question_number": "27",
+          "marks": 2,
+          "chapter": 8
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 8.2",
+      "appearance_count": 1,
+      "exam_years": [
+        2025
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2025-q26",
+          "year": 2025,
+          "question_number": "26",
+          "marks": 2,
+          "chapter": 8
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 8.21",
+      "appearance_count": 1,
+      "exam_years": [
+        2024
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2024-q27",
+          "year": 2024,
+          "question_number": "27",
+          "marks": 2,
+          "chapter": 8
+        }
+      ],
+      "repeated_across_years": false
+    },
+    {
+      "worked_example_ref": "Example 8.27",
+      "appearance_count": 1,
+      "exam_years": [
+        2026
+      ],
+      "appearances": [
+        {
+          "exam_question_id": "tn-g10-2026-q41",
+          "year": 2026,
+          "question_number": "41",
+          "marks": 5,
+          "chapter": 8
+        }
+      ],
+      "repeated_across_years": false
+    }
+  ],
+  "historical_disclaimer": "Historical examination frequency analysis (2024–2026 SSLC Mathematics) only; past appearance does not guarantee future recurrence."
+}
