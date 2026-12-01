@@ -178,8 +178,9 @@ async function startServer(root, worker, envConfig) {
             await card.locator('summary').first().evaluate(el => { if (!el.parentElement.open) el.click(); });
             assert.equal(await card.locator('.katex').count(), 5);
             assert.equal(await card.locator('[data-math-error]').count(), 0);
-            assert.equal(await card.locator('.ei-math').evaluateAll(forms => forms.some(e => e.scrollWidth > e.clientWidth + 1)), false,
-              `Formula overflow: ${id} ${locale} ${width}px`);
+            const tooWide = await card.locator('.ei-math').evaluateAll(forms =>
+              forms.filter(e => e.scrollWidth > e.clientWidth + 1).map(e => e.firstElementChild.dataset.mathFallback));
+            assert.deepEqual(tooWide, [], `Practice formula overflow: ${id} ${locale} ${width}px`);
           }
         }
         await page.locator('#external-tangents details details summary').click();
