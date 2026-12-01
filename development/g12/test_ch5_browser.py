@@ -8,7 +8,9 @@ import threading
 
 from playwright.sync_api import expect, sync_playwright
 
-from edition2025.ch5_ex5_1 import SOURCE
+from edition2025.ch5_ex5_1 import SOURCE as EX51
+from edition2025.ch5_ex5_2 import SOURCE as EX52
+from edition2025.ch5_ex5_3 import SOURCE as EX53
 from test_ch3_browser import Silent, check_source
 
 
@@ -30,7 +32,7 @@ def run(build):
                 expect(page.locator('.exercise-grid a')).to_have_count(15)
                 for lang in ('en','ta'):
                     if lang=='ta': page.locator('#language').tap()
-                    check_source(page,SOURCE,lang,width,overflows)
+                    check_source(page,EX51,lang,width,overflows)
                     page.evaluate("location.hash = 'g12-ch5-ex5.1-q9'")
                     expect(page.locator('main')).to_have_attribute('data-route','g12-ch5-ex5.1-q9')
                     if page.locator('#deep').get_attribute('open') is None:
@@ -40,6 +42,14 @@ def run(build):
                     page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
                     assert graph.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
                     assert '(3, −3)' in graph.get_attribute('alt')
+                for source,count in ((EX52,28),(EX53,6)):
+                    page.locator('.breadcrumb a[href="#chapter-5"]').tap()
+                    page.locator(f'a[href="#ex-{source["exercise"]}"]').tap()
+                    expect(page.locator('.exercise-grid a')).to_have_count(count)
+                    check_source(page,source,'ta',width,overflows)
+                    page.locator('#language').tap()
+                    check_source(page,source,'en',width,overflows)
+                    page.locator('#language').tap()
                 context.close()
             browser.close()
     finally:
@@ -47,7 +57,7 @@ def run(build):
         server.server_close()
     assert not overflows,overflows
     assert not errors,errors
-    print('PASS all 15 Chapter 5 circle routes and tangent figure in EN/TA at 320/390/412px.')
+    print('PASS all 49 Chapter 5 routes and tangent figure in EN/TA at 320/390/412px.')
 
 
 if __name__=='__main__':
