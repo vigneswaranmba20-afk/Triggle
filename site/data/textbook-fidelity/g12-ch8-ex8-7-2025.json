@@ -1,0 +1,136 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 8,
+  "exercise": "8.7",
+  "sourceReview": "Paired page images checked. The radical in Question 1(iii) covers the numerator; Question 4 has a square root in its denominator. Real scaling and logarithm domains are stated explicitly in the solutions.",
+  "questions": {
+    "1-i": {
+      "enPage": 86,
+      "taPage": 90,
+      "prompt": [
+        {
+          "en": "Determine whether the function is homogeneous. If it is, find the degree.",
+          "ta": "சார்பு சமபடித்தானதா எனக் கண்டறிக. சமபடித்தானது எனில் அதன் படியையும் காண்க.",
+          "math": [
+            "f(x,y)=x^2y+6x^3+7"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 86,
+      "taPage": 90,
+      "prompt": [
+        {
+          "en": "Determine whether the function is homogeneous. If it is, find the degree.",
+          "ta": "சார்பு சமபடித்தானதா எனக் கண்டறிக. சமபடித்தானது எனில் அதன் படியையும் காண்க.",
+          "math": [
+            "h(x,y)=\\dfrac{6x^2y^3-\\pi y^5+9x^4y}{2020x^2+2019y^2}"
+          ]
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 86,
+      "taPage": 90,
+      "prompt": [
+        {
+          "en": "Determine whether the function is homogeneous. If it is, find the degree.",
+          "ta": "சார்பு சமபடித்தானதா எனக் கண்டறிக. சமபடித்தானது எனில் அதன் படியையும் காண்க.",
+          "math": [
+            "g(x,y,z)=\\dfrac{\\sqrt{3x^2+5y^2+z^2}}{4x+7y}"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "The textbook answer gives degree 0. This holds for positive dilations or dilations within either half-space; dilating by a negative factor between the two half-spaces changes the sign."
+    },
+    "1-iv": {
+      "enPage": 86,
+      "taPage": 90,
+      "prompt": [
+        {
+          "en": "Determine whether the function is homogeneous. If it is, find the degree.",
+          "ta": "சார்பு சமபடித்தானதா எனக் கண்டறிக. சமபடித்தானது எனில் அதன் படியையும் காண்க.",
+          "math": [
+            "U(x,y,z)=xy+\\sin\\left(\\dfrac{y^2-2z^2}{xy}\\right)"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 86,
+      "taPage": 90,
+      "prompt": [
+        {
+          "en": "Prove that «f» is homogeneous. What is the degree? Verify Euler’s theorem for «f».",
+          "ta": "«f» சமபடித்தானது என நிறுவுக. அதன் படியைக் கண்டு «f»-க்கு ஆய்லரின் தேற்றத்தைச் சரிபார்க்கவும்.",
+          "math": [
+            "f(x,y)=x^3-2x^2y+3xy^2+y^3"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 86,
+      "taPage": 90,
+      "prompt": [
+        {
+          "en": "Prove that «g» is homogeneous. What is the degree? Verify Euler’s theorem for «g».",
+          "ta": "«g» சமபடித்தானது என நிறுவுக. அதன் படியைக் கண்டு «g»-க்கு ஆய்லரின் தேற்றத்தைச் சரிபார்க்கவும்.",
+          "math": [
+            "g(x,y)=x\\log\\left(\\dfrac yx\\right)"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "enPage": 86,
+      "taPage": 90,
+      "prompt": [
+        {
+          "en": "Prove the displayed identity for the given function.",
+          "ta": "கொடுத்த சார்பிற்குப் பின்வரும் சமன்பாட்டை நிறுவுக.",
+          "math": [
+            "u(x,y)=\\dfrac{x^2+y^2}{\\sqrt{x+y}}",
+            "x\\dfrac{\\partial u}{\\partial x}+y\\dfrac{\\partial u}{\\partial y}=\\dfrac32u"
+          ]
+        }
+      ]
+    },
+    "5": {
+      "enPage": 86,
+      "taPage": 90,
+      "prompt": [
+        {
+          "en": "Prove the displayed identity for the given function.",
+          "ta": "கொடுத்த சார்பிற்குப் பின்வரும் சமன்பாட்டை நிறுவுக.",
+          "math": [
+            "v(x,y)=\\log\\left(\\dfrac{x^2+y^2}{x+y}\\right)",
+            "x\\dfrac{\\partial v}{\\partial x}+y\\dfrac{\\partial v}{\\partial y}=1"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "enPage": 86,
+      "taPage": 90,
+      "prompt": [
+        {
+          "en": "Find the indicated sum for the given function.",
+          "ta": "கொடுத்த சார்பிற்குக் குறிப்பிட்ட கூடுதலைக் காண்க.",
+          "math": [
+            "w(x,y,z)=\\log\\left(\\dfrac{N}{x^2+y^2}\\right)",
+            "\\begin{aligned}N={}&5x^3y^4+7y^2xz^4\\\\&-75y^3z^4\\end{aligned}",
+            "x\\dfrac{\\partial w}{\\partial x}+y\\dfrac{\\partial w}{\\partial y}+z\\dfrac{\\partial w}{\\partial z}"
+          ]
+        }
+      ]
+    }
+  }
+}

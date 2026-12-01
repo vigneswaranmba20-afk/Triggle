@@ -1,0 +1,226 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 8,
+  "exercise": "8.2",
+  "sourceReview": "Compared both exercise page pairs and printed keys. The painted-cube key uses one thickness for the total side increase; coating both opposite faces gives two.",
+  "questions": {
+    "1-i": {
+      "enPage": 67,
+      "taPage": 70,
+      "prompt": [
+        {
+          "en": "Find the differential «dy».",
+          "ta": "«dy» என்ற வகையீட்டைக் காண்க.",
+          "math": [
+            "y=\\dfrac{(1-2x)^3}{3-4x}"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 67,
+      "taPage": 70,
+      "prompt": [
+        {
+          "en": "Find the differential «dy».",
+          "ta": "«dy» என்ற வகையீட்டைக் காண்க.",
+          "math": [
+            "y=(3+\\sin(2x))^{2/3}"
+          ]
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 67,
+      "taPage": 70,
+      "prompt": [
+        {
+          "en": "Find the differential «dy».",
+          "ta": "«dy» என்ற வகையீட்டைக் காண்க.",
+          "math": [
+            "y=e^{x^2-5x+7}\\cos(x^2-1)"
+          ]
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 67,
+      "taPage": 70,
+      "prompt": [
+        {
+          "en": "Find the differential «df» and evaluate it at the indicated values.",
+          "ta": "«df» என்ற வகையீட்டைக் கண்டு, கொடுத்த மதிப்புகளில் கணக்கிடுக.",
+          "math": [
+            "f(x)=x^2+3x",
+            "x=2,\\quad dx=0.1"
+          ]
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 67,
+      "taPage": 70,
+      "prompt": [
+        {
+          "en": "Find the differential «df» and evaluate it at the indicated values.",
+          "ta": "«df» என்ற வகையீட்டைக் கண்டு, கொடுத்த மதிப்புகளில் கணக்கிடுக.",
+          "math": [
+            "f(x)=x^2+3x",
+            "x=3,\\quad dx=0.02"
+          ]
+        }
+      ]
+    },
+    "3-i": {
+      "enPage": 67,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "Find and compare «\\Delta f» and «df» for the given input and increment.",
+          "ta": "கொடுத்த உள்ளீட்டிற்கும் அதிகரிப்பிற்கும் «\\Delta f», «df» ஆகியவற்றைக் கண்டு ஒப்பிடுக.",
+          "math": [
+            "f(x)=x^3-2x^2",
+            "x=2,\\quad \\Delta x=dx=0.5"
+          ]
+        }
+      ]
+    },
+    "3-ii": {
+      "enPage": 67,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "Find and compare «\\Delta f» and «df» for the given input and increment.",
+          "ta": "கொடுத்த உள்ளீட்டிற்கும் அதிகரிப்பிற்கும் «\\Delta f», «df» ஆகியவற்றைக் கண்டு ஒப்பிடுக.",
+          "math": [
+            "f(x)=x^2+2x+3",
+            "x=-0.5,\\quad \\Delta x=dx=0.1"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "enPage": 67,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "Given «\\log_{10}e=0.4343», approximate «\\log_{10}1003».",
+          "ta": "«\\log_{10}e=0.4343» எனக் கொண்டு «\\log_{10}1003»-ன் தோராய மதிப்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "5-i": {
+      "enPage": 68,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "The diameter of a tree trunk is 30 cm. In the following year its circumference increases by 6 cm. Estimate the increase in diameter.",
+          "ta": "மரத்தண்டின் விட்டம் 30 செ.மீ. அடுத்த ஆண்டில் அதன் சுற்றளவு 6 செ.மீ. அதிகரிக்கிறது. விட்டத்தின் தோராய அதிகரிப்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "5-ii": {
+      "enPage": 68,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "The diameter of a tree trunk is 30 cm. In the following year its circumference increases by 6 cm. Find the approximate percentage increase in cross-sectional area.",
+          "ta": "மரத்தண்டின் விட்டம் 30 செ.மீ. அடுத்த ஆண்டில் அதன் சுற்றளவு 6 செ.மீ. அதிகரிக்கிறது. குறுக்கு வெட்டுப் பரப்பின் தோராயச் சதவீத அதிகரிப்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "6": {
+      "enPage": 68,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "An egg is nearly spherical. The inside radius of its shell is 5 mm and the outside radius is 5.3 mm. Estimate the volume of the shell.",
+          "ta": "ஒரு முட்டை ஏறத்தாழக் கோள வடிவம் உடையது. அதன் ஓட்டின் உள் ஆரம் 5 மி.மீ., வெளி ஆரம் 5.3 மி.மீ. ஓட்டின் கன அளவைக் தோராயமாகக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "7": {
+      "enPage": 68,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "An artery has a circular cross-section. A drug increases its radius from 2 mm to 2.1 mm. Estimate the increase in cross-sectional area.",
+          "ta": "ஒரு தமனியின் குறுக்கு வெட்டு வட்ட வடிவம் உடையது. மருந்தால் ஆரம் 2 மி.மீ.-லிருந்து 2.1 மி.மீ. ஆக அதிகரிக்கிறது. குறுக்கு வெட்டுப் பரப்பின் தோராய அதிகரிப்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "8": {
+      "enPage": 68,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "A new city’s voting population in thousands is modelled by «V(t)», where «t» is in years. Estimate the change in the number of voters from year 4 to «4\\tfrac16».",
+          "ta": "புதிய நகரத்தின் வாக்காளர் எண்ணிக்கை ஆயிரங்களில் «V(t)» என மதிப்பிடப்படுகிறது. «t» ஆண்டுகளைக் குறிக்கிறது. 4-ஆம் ஆண்டிலிருந்து «4\\tfrac16» ஆண்டுவரை வாக்காளர்களின் எண்ணிக்கை மாற்றத்தைத் தோராயமாகக் காண்க.",
+          "math": [
+            "V(t)=30+12t^2-t^3,\\quad 0\\le t\\le8"
+          ]
+        }
+      ]
+    },
+    "9-i": {
+      "enPage": 68,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "A person learns y words in x hours according to the given model. Estimate the additional words learned from 1 to 1.1 hours.",
+          "ta": "கொடுத்த மாதிரியின்படி ஒருவர் x மணி நேரத்தில் y சொற்களைக் கற்கிறார். 1 முதல் 1.1 மணி வரையில் கூடுதலாகக் கற்கும் சொற்களின் எண்ணிக்கையைத் தோராயமாகக் காண்க.",
+          "math": [
+            "y=52\\sqrt{x},\\quad 0\\le x\\le9"
+          ]
+        }
+      ]
+    },
+    "9-ii": {
+      "enPage": 68,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "A person learns y words in x hours according to the given model. Estimate the additional words learned from 4 to 4.1 hours.",
+          "ta": "கொடுத்த மாதிரியின்படி ஒருவர் x மணி நேரத்தில் y சொற்களைக் கற்கிறார். 4 முதல் 4.1 மணி வரையில் கூடுதலாகக் கற்கும் சொற்களின் எண்ணிக்கையைத் தோராயமாகக் காண்க.",
+          "math": [
+            "y=52\\sqrt{x},\\quad 0\\le x\\le9"
+          ]
+        }
+      ]
+    },
+    "10": {
+      "enPage": 68,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "A circular plate expands uniformly when heated. Its radius grows from 10.5 cm to 10.75 cm. Estimate the change in area and the percentage change.",
+          "ta": "வெப்பத்தால் ஒரு வட்டத் தகடு சீராக விரிவடைகிறது. ஆரம் 10.5 செ.மீ.-லிருந்து 10.75 செ.மீ. ஆக உயர்கிறது. பரப்பு மாற்றத்தையும் சதவீத மாற்றத்தையும் தோராயமாகக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "11": {
+      "enPage": 68,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "A 0.2 cm coat of paint is applied to the faces of a cube of edge 10 cm. Estimate the paint volume using differentials and calculate the exact volume.",
+          "ta": "10 செ.மீ. பக்கமுள்ள கனச்சதுரத்தின் முகங்களில் 0.2 செ.மீ. தடிமனுக்குச் சாயம் பூசப்படுகிறது. வகையீட்டால் சாயத்தின் தோராய கன அளவைக் கண்டு, துல்லியமான கன அளவையும் கணக்கிடுக.",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "The paired answer keys give 60 and 61.2 cubic centimetres, equivalent to a total edge increase of 0.2 cm. The stated thickness on each face gives an edge increase of 0.4 cm."
+    }
+  }
+}
