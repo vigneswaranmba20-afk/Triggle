@@ -129,6 +129,8 @@ def verify_ex2_4():
     assert item(4, "6-ii")['answer']['math'][0] == "n = 3"
     t71 = (2 + I * sqrt(3))**10 - (2 - I * sqrt(3))**10
     assert simplify(Re(t71)) == 0 and item(4, "7-i")['answer']['math'][0] == r"\bar{z} = -z"
+    assert simplify(t71 - 14632 * I * sqrt(3)) == 0
+    assert r"z=14632i\sqrt3" in item(4, "7-i")['deep'][-1]['math']
     t72 = ((19 - 7 * I) / (9 + I))**12 + ((20 - 5 * I) / (7 - 6 * I))**12
     assert simplify(Im(t72)) == 0 and item(4, "7-ii")['answer']['math'][0] == r"\bar{z} = z"
     print("PASS Ex 2.4 (14 items): conjugates, rationalization, least n, real/imaginary proofs.")
@@ -277,6 +279,10 @@ def verify_ex2_9():
     assert simplify(om**2020 + om**4040 - (-1)) == 0  # Q21
     det23 = Matrix([[1, 1, 1], [1, -om**2 - 1, om**2], [1, om**2, om**7]]).det()
     assert simplify(det23 / 3 - (-sqrt(3) * I)) == 0  # Q23
+    other = sp.conjugate(om)
+    alternate = Matrix([[1, 1, 1], [1, -other**2 - 1, other**2],
+                        [1, other**2, other**7]]).det()
+    assert simplify(alternate / 3 - sqrt(3) * I) == 0
     z = sp.Symbol('z')
     det25 = Matrix([[z + 1, om, om**2], [om, z + om**2, 1], [om**2, 1, z + om]]).det()
     assert simplify(det25 - z**3) == 0  # Q25: only distinct root is 0 (multiplicity 3)

@@ -554,8 +554,11 @@ def records():
           [
               b("Using conjugate properties avoids expanding 10th powers completely!",
                 "இணைக் கலப்பெண் பண்புகளைப் பயன்படுத்துவதால் 10-ஆம் அடுக்கை விரிக்க வேண்டிய அவசியம் இல்லை."),
-              b("Also note «2+i\\sqrt{3} \\neq 2-i\\sqrt{3}» and «\\arg(2+i\\sqrt{3}) = \\tan^{-1}(\\sqrt{3}/2)» is not a multiple of «\\pi/10», so «z \\neq 0».",
-                "மேலும் «z \\neq 0» என்பதால் «z» பூச்சியமற்ற முழுவதும் கற்பனை எண் ஆகும்.")
+              b("To verify that the imaginary part is nonzero, square the first base and expand its fifth power. The even powers of the imaginary term are real. The odd powers give the stated imaginary part. Subtracting the conjugate doubles it.",
+                "கற்பனைப் பகுதி பூச்சியமற்றது என்பதைச் சரிபார்க்க, முதல் அடிமானத்தை வர்க்கப்படுத்தி அதன் ஐந்தாம் அடுக்கை விரிவுபடுத்துக. கற்பனை உறுப்பின் இரட்டைப்படை அடுக்குகள் மெய்ப்பகுதியைத் தரும். ஒற்றைப்படை அடுக்குகள் கீழுள்ள கற்பனைப் பகுதியைத் தரும். இணைக் கலப்பெண்ணைக் கழிக்கும்போது அது இரட்டிப்பாகிறது.",
+                r"(2+i\sqrt3)^2=1+4i\sqrt3",
+                r"\operatorname{Im}\bigl((1+4i\sqrt3)^5\bigr)=7316\sqrt3",
+                r"z=14632i\sqrt3")
           ],
           b("Shown: «\\bar{z} = -z», hence purely imaginary", "நிறுவப்பட்டது: «\\bar{z} = -z», எனவே முழுவதும் கற்பனை", r"\bar{z} = -z")),
 

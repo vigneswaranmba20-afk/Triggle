@@ -7,7 +7,15 @@
     "bookManifest": "docs/reference-library/2025-user-textbook-manifest.json",
     "allFourPdfHashesMatched": true,
     "countingUnit": "Main textbook numbers are counted once. Explicitly labelled subparts count separately as terminal items. A null terminal count means subparts have not been enumerated.",
-    "currentPrinting": "All four Drive volumes match the recorded 2025 SHA-256 hashes and all 92 bilingual exercise headings were rechecked. A distinct 2026–27 prescribed printing has not been compared."
+    "currentPrinting": "All four Drive volumes match the recorded 2025 SHA-256 hashes and all 92 bilingual exercise headings were rechecked. A distinct 2026–27 prescribed printing has not been compared.",
+    "currentSyllabusContext": {
+      "checkedOn": "2026-12-01",
+      "finding": "The Tamil Nadu 2026–27 School Education policy note describes the policy rollout as beginning in Classes I–III. Reporting on Classes IV–XII describes the existing syllabus continuing during 2026–27. The review still does not assert a page-for-page match to a distinct reprint.",
+      "references": [
+        "https://essaaracademy.in/docs/policy-notes-2026/TN_School_Education_Policy_Note_2026-27_English.pdf#page=71",
+        "https://www.dtnext.in/news/tamilnadu/classes-4-12-curriculum-preparation-in-third-phase"
+      ]
+    }
   },
   "validation": {
     "traceMathGuard": {
@@ -24,6 +32,7 @@
       "falseNegative": 10,
       "trueNegative": 20,
       "missedGrammarMutations": 10,
+      "deterministicBenchmarkRecheckedOn": "2026-12-01",
       "productionGate": false
     },
     "chapter2InlineReview": "An inline formula difference is a review signal. Equivalent shortened working can trigger it.",
@@ -106,12 +115,13 @@
       "g12-ch12-ex12.2": 37,
       "g12-ch12-ex12.3": 20
     },
-    "chapter2InlineReviewCount": 81,
+    "chapter2InlineReviewCount": 80,
     "traceMathGuardV15a": {
       "commit": "985a9bbf6c34a9cd069a3cba3c04c078a0f3c0a1",
       "testsPassed": 59,
       "testsFailed": 0,
-      "scope": "Standalone upstream suite. Chapter 3 uses independent exact polynomial checks."
+      "checkedOn": "2026-12-01",
+      "scope": "Standalone upstream suite. Grade 12 exercises use independent exact chapter tests in the reviewer build."
     }
   },
   "statusProfiles": {
@@ -410,7 +420,7 @@
             "g12-ch2-ex2.4-q5-ii": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}, "findings": ["review_inline_math_differences"]},
             "g12-ch2-ex2.4-q6-i": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}, "findings": ["review_inline_math_differences"]},
             "g12-ch2-ex2.4-q6-ii": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}, "findings": ["review_inline_math_differences"]},
-            "g12-ch2-ex2.4-q7-i": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.4-q7-i": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}, "findings": ["review_inline_math_differences", "exact_nonzero_imaginary_part_added_bilingually"], "deployment": "candidate_correction_not_deployed"},
             "g12-ch2-ex2.4-q7-ii": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}, "findings": ["review_inline_math_differences"]}
           }
         },
@@ -433,9 +443,9 @@
             "g12-ch2-ex2.5-q7": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}},
             "g12-ch2-ex2.5-q8": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}, "findings": ["review_inline_math_differences"]},
             "g12-ch2-ex2.5-q9": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}, "findings": ["review_inline_math_differences"]},
-            "g12-ch2-ex2.5-q10-i": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}, "findings": ["review_inline_math_differences"]},
-            "g12-ch2-ex2.5-q10-ii": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}},
-            "g12-ch2-ex2.5-q10-iii": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}, "findings": ["review_inline_math_differences"]}
+            "g12-ch2-ex2.5-q10-i": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}, "findings": ["review_inline_math_differences", "distinguished_two_square_roots_from_principal_radical"], "deployment": "candidate_correction_not_deployed"},
+            "g12-ch2-ex2.5-q10-ii": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}, "findings": ["distinguished_two_square_roots_from_principal_radical"], "deployment": "candidate_correction_not_deployed"},
+            "g12-ch2-ex2.5-q10-iii": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}, "findings": ["review_inline_math_differences", "distinguished_two_square_roots_from_principal_radical"], "deployment": "candidate_correction_not_deployed"}
           }
         },
         "2.6": {
@@ -532,7 +542,7 @@
             "g12-ch2-ex2.9-q20": {"status": "baseline", "sourcePdf": {"en": 102, "ta": 108}, "findings": ["review_inline_math_differences"]},
             "g12-ch2-ex2.9-q21": {"status": "baseline", "sourcePdf": {"en": 102, "ta": 108}, "findings": ["review_inline_math_differences"]},
             "g12-ch2-ex2.9-q22": {"status": "baseline", "sourcePdf": {"en": 102, "ta": 108}, "findings": ["review_inline_math_differences"]},
-            "g12-ch2-ex2.9-q23": {"status": "baseline", "sourcePdf": {"en": 102, "ta": 108}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.9-q23": {"status": "baseline", "sourcePdf": {"en": 102, "ta": 108}, "findings": ["verified_both_cube_root_conventions_textbook_choice_preserved"], "deployment": "candidate_correction_not_deployed"},
             "g12-ch2-ex2.9-q24": {"status": "baseline", "sourcePdf": {"en": 102, "ta": 109}, "findings": ["review_inline_math_differences"]},
             "g12-ch2-ex2.9-q25": {"status": "baseline", "sourcePdf": {"en": 103, "ta": 109}}
           }
