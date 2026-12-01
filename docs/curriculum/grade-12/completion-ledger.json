@@ -34,7 +34,9 @@
       "g12-ch3-ex3.2": 5,
       "g12-ch3-ex3.3": 8,
       "g12-ch3-ex3.4": 3,
-      "g12-ch3-ex3.5": 10
+      "g12-ch3-ex3.5": 10,
+      "g12-ch3-ex3.6": 5,
+      "g12-ch3-ex3.7": 10
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -473,8 +475,8 @@
       "title": "Theory of Equations",
       "numberedQuestions": 46,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 31,
-      "knownAuthoredTerminalItems": 40,
+      "newlyAuthoredNumbered": 46,
+      "knownAuthoredTerminalItems": 55,
       "exercises": {
         "3.1": {
           "volume": 1,
@@ -566,13 +568,13 @@
           "enPdfStart": 135,
           "taPdfStart": 147,
           "numberedQuestions": 5,
-          "terminalItems": null,
+          "terminalItems": 5,
           "questions": {
-            "g12-ch3-ex3.6-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.6-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.6-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.6-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.6-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch3-ex3.6-q1": {"status": "new", "sourcePdf": {"en": 135, "ta": 147}},
+            "g12-ch3-ex3.6-q2": {"status": "new", "sourcePdf": {"en": 135, "ta": 147}, "diagram": "verified_exact_plots_and_bilingual_mobile"},
+            "g12-ch3-ex3.6-q3": {"status": "new", "sourcePdf": {"en": 135, "ta": 147}},
+            "g12-ch3-ex3.6-q4": {"status": "new", "sourcePdf": {"en": 135, "ta": 147}},
+            "g12-ch3-ex3.6-q5": {"status": "new", "sourcePdf": {"en": 135, "ta": 147}}
           }
         },
         "3.7": {
@@ -580,18 +582,18 @@
           "enPdfStart": 135,
           "taPdfStart": 147,
           "numberedQuestions": 10,
-          "terminalItems": null,
+          "terminalItems": 10,
           "questions": {
-            "g12-ch3-ex3.7-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.7-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.7-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.7-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.7-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.7-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.7-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.7-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.7-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.7-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch3-ex3.7-q1": {"status": "new", "sourcePdf": {"en": 135, "ta": 147}},
+            "g12-ch3-ex3.7-q2": {"status": "new", "sourcePdf": {"en": 135, "ta": 147}},
+            "g12-ch3-ex3.7-q3": {"status": "new", "sourcePdf": {"en": 135, "ta": 147}},
+            "g12-ch3-ex3.7-q4": {"status": "new", "sourcePdf": {"en": 135, "ta": 148}, "findings": ["The requested reciprocals require r != 0."]},
+            "g12-ch3-ex3.7-q5": {"status": "new", "sourcePdf": {"en": 135, "ta": 148}, "findings": ["Tamil prints 10^3 where English prints 10x^3. Both yield choice 3 by the rational-root theorem."], "tamilValidation": "printed_edition_difference_preserved_with_explanation"},
+            "g12-ch3-ex3.7-q6": {"status": "new", "sourcePdf": {"en": 136, "ta": 148}, "findings": ["Key includes repeated roots at |k| = 6."]},
+            "g12-ch3-ex3.7-q7": {"status": "new", "sourcePdf": {"en": 136, "ta": 148}, "findings": ["Both books omit = 0. The solution states the interpretation explicitly."]},
+            "g12-ch3-ex3.7-q8": {"status": "new", "sourcePdf": {"en": 136, "ta": 148}, "findings": ["Choice 3 is necessary only. Neither edition offers a necessary and sufficient condition."]},
+            "g12-ch3-ex3.7-q9": {"status": "new", "sourcePdf": {"en": 136, "ta": 148}, "findings": ["Tamil option 1 says real where English says imaginary. Tamil has no correct printed choice."], "tamilValidation": "printed_edition_difference_preserved_with_explanation"},
+            "g12-ch3-ex3.7-q10": {"status": "new", "sourcePdf": {"en": 136, "ta": 148}, "findings": ["English lower index is j but its summand uses r. Tamil uses r consistently. Key counts multiplicity."], "tamilValidation": "printed_edition_difference_preserved_with_explanation"}
           }
         }
       }
@@ -1892,11 +1894,11 @@
     }
   },
   "resume": {
-    "exercise": "3.6",
-    "questionId": "g12-ch3-ex3.6-q1",
+    "exercise": "4.1",
+    "questionId": "g12-ch4-ex4.1-q1",
     "volume": 1,
-    "enPdfStart": 135,
-    "taPdfStart": 147,
-    "instruction": "Complete Descartes’ rule questions and the required two-curve graph in Exercise 3.6. Record source and answer-key discrepancies in Exercise 3.7. Resolve Chapter 2 review signals before certifying bilingual completion."
+    "enPdfStart": 145,
+    "taPdfStart": 159,
+    "instruction": "Inspect both Exercise 4.1 question pages and enumerate subparts. Validate domains and principal branches. Resolve remaining Chapter 2 and Chapter 3 editorial findings before certifying bilingual completion."
   }
 }

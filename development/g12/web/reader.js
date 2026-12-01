@@ -280,11 +280,13 @@ function questionNav(q,top=false){
 function answerOptions(q){
   const group=el('div','','options'),status=el('p');
   status.setAttribute('role','status');
+  const correct=q.correctByLanguage?.[lang] ?? q.correct;
+  if(!correct.length)status.textContent=T('No printed choice is fully correct. See the solution below.','அச்சிட்ட விடைகளில் முழுமையாகச் சரியான விடை இல்லை. கீழுள்ள தீர்வைக் காண்க.');
   q.options.forEach((opt,i)=>{
-    const b=el('button');b.type='button';b.append(el('b',String(i+1)),paragraph(opt));
+    const b=el('button');b.type='button';b.disabled=!correct.length;b.append(el('b',String(i+1)),paragraph(opt));
     b.onclick=()=>{
       for(const p of group.querySelectorAll('button')){p.className='';p.setAttribute('aria-pressed','false');}
-      const right=(q.correctByLanguage?.[lang]||q.correct).includes(i+1);
+      const right=correct.includes(i+1);
       b.className=right?'good':'bad';b.setAttribute('aria-pressed','true');
       status.className=right?'good-text':'bad-text';
       status.textContent=right?T('Correct.','சரியான விடை.'):T('Try again. Compare this choice with the working below.','மீண்டும் முயல்க. இந்த விடையைச் செய்முறையுடன் ஒப்பிடுக.');

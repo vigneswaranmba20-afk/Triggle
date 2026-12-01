@@ -1,4 +1,4 @@
-"""Exercises 3.1–3.5 source-to-reader, mobile navigation and offline checks."""
+"""Exercises 3.1–3.7 source-to-reader, mobile navigation and offline checks."""
 import functools
 from http.server import ThreadingHTTPServer
 import os
@@ -14,6 +14,8 @@ from edition2025.ch3_ex3_2 import SOURCE as EX32
 from edition2025.ch3_ex3_3 import SOURCE as EX33
 from edition2025.ch3_ex3_4 import SOURCE as EX34
 from edition2025.ch3_ex3_5 import SOURCE as EX35
+from edition2025.ch3_ex3_6 import SOURCE as EX36
+from edition2025.ch3_ex3_7 import SOURCE as EX37
 from test_browser import Silent
 
 
@@ -68,7 +70,7 @@ def run(build):
                     expect(page.locator('.question-figure figcaption')).to_contain_text(
                         'intersections' if lang == 'en' else 'வெட்டுப்புள்ளிகள்',
                     )
-                for source in (EX33, EX34, EX35):
+                for source in (EX33, EX34, EX35, EX36, EX37):
                     page.locator('.breadcrumb a[href="#chapter-3"]').tap()
                     page.locator(f'a[href="#ex-{source["exercise"]}"]').tap()
                     expect(page.locator('.exercise-grid a')).to_have_count(len(source['questions']))
@@ -92,7 +94,7 @@ def run(build):
         server.server_close()
     assert not errors, errors
     assert not overflows, overflows
-    print('PASS all 40 Chapter 3 routes in EN/TA at 320/390/412px, exact source rendering, diagram, navigation and offline reload.')
+    print('PASS all 55 Chapter 3 routes in EN/TA at 320/390/412px, exact source rendering, diagram, navigation and offline reload.')
 
 
 def check_source(page, source, lang, width, overflows):
@@ -110,6 +112,25 @@ def check_source(page, source, lang, width, overflows):
             parts = re.split(r'«([^»]+)»', block[lang])
             assert step.locator(':scope > p').all_text_contents() == [p for p in parts[::2] if p.strip()]
             assert step.locator('annotation[encoding="application/x-tex"]').all_text_contents() == parts[1::2] + block['math']
+        if evidence.get('options'):
+            for option, source_option in zip(page.locator('.options .step').all(), evidence['options'], strict=True):
+                parts = re.split(r'«([^»]+)»', source_option[lang])
+                assert option.locator(':scope > p').all_text_contents() == [p for p in parts[::2] if p.strip()]
+                assert option.locator('annotation').all_text_contents() == parts[1::2] + source_option['math']
+            choices = page.locator('.options button')
+            if key == '8' or (key == '9' and lang == 'ta'):
+                expect(page.locator('.options button:disabled')).to_have_count(4)
+            if key == '1':
+                choices.nth(3).tap()
+                expect(choices.nth(3)).to_have_class('good')
+        if qid == 'g12-ch3-ex3.6-q2':
+            diagram = page.locator('.question-figure img')
+            expect(diagram).to_be_visible()
+            assert '(2.5, 9.75)' in diagram.get_attribute('alt')
+            assert diagram.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
+            expect(page.locator('.question-figure figcaption')).to_contain_text(
+                'vertical scales' if lang == 'en' else 'செங்குத்து அளவுகோல்கள்',
+            )
         expect(page.locator('main .meta')).to_contain_text(f"PDF {evidence[lang + 'Page'] + 8}")
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (width, lang, qid)
         for formula in page.locator('main .formula:visible').all():

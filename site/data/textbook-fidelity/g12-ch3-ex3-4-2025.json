@@ -18,7 +18,7 @@
           "en": "Solve : (i)",
           "ta": "தீர்க்க : (i)",
           "math": [
-            "(x-5)(x-7)(x+6)(x+4)=504"
+            "\\begin{aligned}&(x-5)(x-7)(x+6)(x+4)\\\\ &\\quad=504\\end{aligned}"
           ]
         }
       ]
@@ -31,7 +31,7 @@
           "en": "Solve : (ii)",
           "ta": "தீர்க்க : (ii)",
           "math": [
-            "(x-4)(x-7)(x-2)(x+1)=16"
+            "\\begin{aligned}&(x-4)(x-7)(x-2)(x+1)\\\\ &\\quad=16\\end{aligned}"
           ]
         }
       ]

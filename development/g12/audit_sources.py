@@ -8,6 +8,7 @@ import re
 import subprocess
 
 from build import HERE, REPO, content
+from edition2025.ch3_ex3_7 import SOURCE as EX37
 
 
 def verify(source):
@@ -64,8 +65,12 @@ def verify(source):
                 # The Chapter 2 legacy content uses separately authored prose.
                 # Record this signal for semantic review rather than equating it
                 # with a mathematical error.
-                assert q['chapter'] == 2, q['id']
-                inline_drift.add(q['id'])
+                if q['chapter'] == 2:
+                    inline_drift.add(q['id'])
+                else:
+                    assert q['exercise'] == '3.7', q['id']
+                    evidence = EX37['questions'][q['key']]
+                    assert evidence.get('sourceDiscrepancy') and b in evidence['prompt'], q['id']
             blocks += 1
     print(f'REVIEW {len(inline_drift)} Chapter 2 items with different inline expressions.')
     print(f'PASS 92 exercises, 784 numbered questions, 250 MCQs in inventory. {len(rows)} authored terminal items across {len(grouped)} exercises; {blocks} bilingual blocks including shared formulas.')
