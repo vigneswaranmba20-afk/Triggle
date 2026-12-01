@@ -606,8 +606,8 @@
       "taPage": 185,
       "prompt": [
         {
-          "en": "If «\\cot^{-1}(\\sqrt{\\sin\\alpha})+\\tan^{-1}(\\sqrt{\\sin\\alpha})=u», then «\\cos2u» is equal to",
-          "ta": "«\\cot^{-1}(\\sqrt{\\sin\\alpha})+\\tan^{-1}(\\sqrt{\\sin\\alpha})=u» எனில், «\\cos2u»-ன் மதிப்பு",
+          "en": "If «\\begin{aligned}&\\cot^{-1}(\\sqrt{\\sin\\alpha})\\\\ &\\quad{}+\\tan^{-1}(\\sqrt{\\sin\\alpha})=u\\end{aligned}», then «\\cos2u» is equal to",
+          "ta": "«\\begin{aligned}&\\cot^{-1}(\\sqrt{\\sin\\alpha})\\\\ &\\quad{}+\\tan^{-1}(\\sqrt{\\sin\\alpha})=u\\end{aligned}» எனில், «\\cos2u»-ன் மதிப்பு",
           "math": []
         }
       ],
