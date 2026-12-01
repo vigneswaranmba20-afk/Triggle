@@ -2297,9 +2297,10 @@
     }
   ],
   "candidateRelease": {
-    "chapter": "g12-ch12",
+    "chapters": ["g12-ch11", "g12-ch12"],
     "pullRequest": 526,
-    "dependsOnVerifiedReleaseOfPullRequest": 525,
+    "chapter11ValidationPullRequest": 525,
+    "dependsOnVerifiedReleaseOfPullRequest": 524,
     "expectedProtectedReleaseRecords": 1096,
     "bilingualNumberedQuestions": 784,
     "textbookExercises": 92,
@@ -2309,6 +2310,6 @@
   "resume": {
     "status": "all_paired_textbook_exercises_authored",
     "nextStage": "reviewer_release_and_editorial_follow_up",
-    "instruction": "Finish ordered Chapter 10, 11 and 12 reviewer deployments. Verify each authenticated payload and access gate on Cloudflare. Keep the flagged editions and Tamil editorial items open."
+    "instruction": "After verifying the Chapter 10 reviewer release, release the independently validated Chapters 11 and 12 together via PR 526. Verify the authenticated payload and access gate on Cloudflare. Track edition and Tamil editorial follow-up here."
   }
 }
