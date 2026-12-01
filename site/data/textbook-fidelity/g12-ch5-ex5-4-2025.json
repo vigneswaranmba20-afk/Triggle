@@ -1,0 +1,102 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 5,
+  "exercise": "5.4",
+  "sourceReview": "Compared both printed exercises. The algebraic proofs state the distinct-tangent and vertex conditions explicitly.",
+  "questions": {
+    "1": {
+      "enPage": 206,
+      "taPage": 225,
+      "prompt": [
+        {
+          "en": "Find the equations of the two tangents that can be drawn from «(5,2)» to the ellipse «2x^2+7y^2=14».",
+          "ta": "«(5,2)» என்ற புள்ளியிலிருந்து «2x^2+7y^2=14» என்ற நீள்வட்டத்திற்கு வரையப்படும் தொடுகோடுகளின் சமன்பாடுகளைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "2": {
+      "enPage": 206,
+      "taPage": 225,
+      "prompt": [
+        {
+          "en": "Find the equations of tangents to the hyperbola «\\dfrac{x^2}{16}-\\dfrac{y^2}{64}=1» which are parallel to «10x-3y+9=0».",
+          "ta": "«\\dfrac{x^2}{16}-\\dfrac{y^2}{64}=1» என்ற அதிபரவளையத்திற்கு, «10x-3y+9=0» என்ற நேர்க்கோட்டிற்கு இணையான தொடுகோட்டுச் சமன்பாடுகளைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "3": {
+      "enPage": 206,
+      "taPage": 225,
+      "prompt": [
+        {
+          "en": "Show that the line «x-y+4=0» is a tangent to the ellipse «x^2+3y^2=12». Also find the coordinates of the point of contact.",
+          "ta": "«x-y+4=0» என்ற நேர்க்கோடு «x^2+3y^2=12» என்ற நீள்வட்டத்தின் தொடுகோடு என நிறுவுக. மேலும் தொடும் புள்ளியைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "4": {
+      "enPage": 207,
+      "taPage": 225,
+      "prompt": [
+        {
+          "en": "Find the equation of the tangent to the parabola «y^2=16x» perpendicular to «2x+2y+3=0».",
+          "ta": "«y^2=16x» என்ற பரவளையத்திற்கு, «2x+2y+3=0» என்ற கோட்டிற்குச் செங்குத்தான தொடுகோட்டுச் சமன்பாடு காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "5": {
+      "enPage": 207,
+      "taPage": 225,
+      "prompt": [
+        {
+          "en": "Find the equation of the tangent at «t=2» to the parabola «y^2=8x». (Hint: use parametric form.)",
+          "ta": "«y^2=8x» என்ற பரவளையத்திற்கு «t=2»-இல் தொடுகோட்டுச் சமன்பாடு காண்க. (குறிப்பு: துணையலகு வடிவத்தைப் பயன்படுத்துக.)",
+          "math": []
+        }
+      ]
+    },
+    "6": {
+      "enPage": 207,
+      "taPage": 225,
+      "prompt": [
+        {
+          "en": "Find the equations of the tangent and normal to hyperbola «12x^2-9y^2=108» at «\\theta=\\dfrac{\\pi}{3}». (Hint: use parametric form.)",
+          "ta": "«12x^2-9y^2=108» என்ற அதிபரவளையத்திற்கு «\\theta=\\dfrac{\\pi}{3}»-இல் தொடுகோடு மற்றும் செங்கோட்டுச் சமன்பாடுகளைக் காண்க. (குறிப்பு: துணையலகு வடிவத்தைப் பயன்படுத்துக.)",
+          "math": []
+        }
+      ]
+    },
+    "7": {
+      "enPage": 207,
+      "taPage": 225,
+      "prompt": [
+        {
+          "en": "Prove that the point of intersection of the tangents at «t_1» and «t_2» on the parabola «y^2=4ax» is «[at_1t_2,a(t_1+t_2)]».",
+          "ta": "«y^2=4ax» என்ற பரவளையத்திற்கு «t_1» மற்றும் «t_2» ஆகிய புள்ளிகளில் அமையும் தொடுகோடுகள் «[at_1t_2,a(t_1+t_2)]» என்ற புள்ளியில் சந்திக்கின்றன என நிறுவுக.",
+          "math": []
+        }
+      ]
+    },
+    "8": {
+      "enPage": 207,
+      "taPage": 225,
+      "prompt": [
+        {
+          "en": "If the normal at the point «t_1» on the parabola «y^2=4ax» meets the parabola again at the point «t_2», then prove that «t_2=-\\left(t_1+\\dfrac{2}{t_1}\\right)».",
+          "ta": "«y^2=4ax» என்ற பரவளையத்திற்கு «t_1» என்ற புள்ளியில் வரையப்படும் செங்கோடு, பரவளையத்தை மீண்டும் «t_2» என்ற புள்ளியில் சந்திக்குமெனில், «t_2=-\\left(t_1+\\dfrac{2}{t_1}\\right)» என நிறுவுக.",
+          "math": []
+        }
+      ]
+    }
+  }
+}

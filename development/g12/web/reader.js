@@ -325,7 +325,9 @@ function question(q,keepOpen=false){
     const figure=el('figure','','question-figure');
     const image=el('img');image.src=releaseAsset(q.figure.src);image.alt=q.figure.alt[lang];
     const caption=el('figcaption');caption.append(paragraph(q.figure.caption));
-    figure.append(image,caption);d.append(figure);
+    figure.append(image,caption);
+    const container=q.figure.placement==='prompt'?prompt:d;
+    container.append(figure);
   }
   if(ch===1)d.append(link(T('Look up a matrix symbol','அணிக் குறியீட்டின் பொருளைக் காண்க'),'lab-9'));
   if(ch===2)d.append(link(T('Look up a complex number symbol','கலப்பெண் குறியீட்டின் பொருளைக் காண்க'),'complex-glossary'));

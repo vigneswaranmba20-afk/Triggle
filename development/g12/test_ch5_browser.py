@@ -11,6 +11,8 @@ from playwright.sync_api import expect, sync_playwright
 from edition2025.ch5_ex5_1 import SOURCE as EX51
 from edition2025.ch5_ex5_2 import SOURCE as EX52
 from edition2025.ch5_ex5_3 import SOURCE as EX53
+from edition2025.ch5_ex5_4 import SOURCE as EX54
+from edition2025.ch5_ex5_5 import SOURCE as EX55
 from test_ch3_browser import Silent, check_source
 
 
@@ -42,13 +44,25 @@ def run(build):
                     page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
                     assert graph.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
                     assert '(3, −3)' in graph.get_attribute('alt')
-                for source,count in ((EX52,28),(EX53,6)):
+                for source,count in ((EX52,28),(EX53,6),(EX54,8),(EX55,11)):
                     page.locator('.breadcrumb a[href="#chapter-5"]').tap()
                     page.locator(f'a[href="#ex-{source["exercise"]}"]').tap()
                     expect(page.locator('.exercise-grid a')).to_have_count(count)
                     check_source(page,source,'ta',width,overflows)
                     page.locator('#language').tap()
                     check_source(page,source,'en',width,overflows)
+                    page.locator('#language').tap()
+                for lang in ('ta','en'):
+                    for key, asset in (('5','suspension-cable'),('6','cooling-tower-section')):
+                        qid=f'g12-ch5-ex5.5-q{key}'
+                        page.evaluate('(id) => location.hash = id',qid)
+                        expect(page.locator('main')).to_have_attribute('data-route',qid)
+                        diagram=page.locator('.prompt .question-figure img')
+                        expect(diagram).to_be_visible()
+                        page.wait_for_function("document.querySelector('.prompt .question-figure img').naturalWidth > 0")
+                        assert diagram.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
+                        assert f'{asset}.svg' in diagram.get_attribute('src')
+                        assert ('மீ' in diagram.get_attribute('alt')) == (lang=='ta')
                     page.locator('#language').tap()
                 context.close()
             browser.close()
@@ -57,7 +71,7 @@ def run(build):
         server.server_close()
     assert not overflows,overflows
     assert not errors,errors
-    print('PASS all 49 Chapter 5 routes and tangent figure in EN/TA at 320/390/412px.')
+    print('PASS all 68 Chapter 5 routes and three figures in EN/TA at 320/390/412px.')
 
 
 if __name__=='__main__':

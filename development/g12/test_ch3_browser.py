@@ -108,7 +108,7 @@ def check_source(page, source, lang, width, overflows):
         expect(page.locator('.answer')).to_be_visible()
         expect(page.locator('.quick .katex')).not_to_have_count(0)
         expect(page.locator('.katex-error')).to_have_count(0)
-        for step, block in zip(page.locator('.prompt .step').all(), evidence['prompt'], strict=True):
+        for step, block in zip(page.locator('.prompt > .step').all(), evidence['prompt'], strict=True):
             parts = re.split(r'«([^»]+)»', block[lang])
             assert step.locator(':scope > p').all_text_contents() == [p for p in parts[::2] if p.strip()]
             assert step.locator('annotation[encoding="application/x-tex"]').all_text_contents() == parts[1::2] + block['math']
