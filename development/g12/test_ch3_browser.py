@@ -1,4 +1,4 @@
-"""Exercises 3.1 and 3.2 source-to-reader, mobile navigation and offline checks."""
+"""Exercises 3.1–3.4 source-to-reader, mobile navigation and offline checks."""
 import functools
 from http.server import ThreadingHTTPServer
 import os
@@ -11,6 +11,8 @@ from playwright.sync_api import expect, sync_playwright
 
 from edition2025.ch3_ex3_1 import SOURCE as EX31
 from edition2025.ch3_ex3_2 import SOURCE as EX32
+from edition2025.ch3_ex3_3 import SOURCE as EX33
+from edition2025.ch3_ex3_4 import SOURCE as EX34
 from test_browser import Silent
 
 
@@ -65,6 +67,16 @@ def run(build):
                     expect(page.locator('.question-figure figcaption')).to_contain_text(
                         'intersections' if lang == 'en' else 'வெட்டுப்புள்ளிகள்',
                     )
+                for source in (EX33, EX34):
+                    page.locator('.breadcrumb a[href="#chapter-3"]').tap()
+                    page.locator(f'a[href="#ex-{source["exercise"]}"]').tap()
+                    expect(page.locator('.exercise-grid a')).to_have_count(len(source['questions']))
+                    check_source(page, source, 'en', width, overflows)
+                    page.locator('#language').tap()
+                    check_source(page, source, 'ta', width, overflows)
+                    page.locator('#language').tap()
+                page.evaluate('(id) => location.hash = id', 'g12-ch3-ex3.2-q5')
+                expect(page.locator('main')).to_have_attribute('data-route', 'g12-ch3-ex3.2-q5')
                 page.evaluate('navigator.serviceWorker.ready')
                 page.wait_for_function('!!navigator.serviceWorker.controller')
                 context.set_offline(True)
@@ -79,7 +91,7 @@ def run(build):
         server.server_close()
     assert not errors, errors
     assert not overflows, overflows
-    print('PASS all 19 Chapter 3 routes in EN/TA at 320/390/412px, exact source rendering, diagram, navigation and offline reload.')
+    print('PASS all 30 Chapter 3 routes in EN/TA at 320/390/412px, exact source rendering, diagram, navigation and offline reload.')
 
 
 def check_source(page, source, lang, width, overflows):

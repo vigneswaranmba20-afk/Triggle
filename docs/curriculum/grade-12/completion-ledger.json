@@ -7,7 +7,7 @@
     "bookManifest": "docs/reference-library/2025-user-textbook-manifest.json",
     "allFourPdfHashesMatched": true,
     "countingUnit": "Main textbook numbers are counted once. Explicitly labelled subparts count separately as terminal items. A null terminal count means subparts have not been enumerated.",
-    "currentPrinting": "2025 revisions authenticated by manifest hashes. A distinct 2026–27 prescribed printing has not been compared."
+    "currentPrinting": "All four Drive volumes match the recorded 2025 SHA-256 hashes and all 92 bilingual exercise headings were rechecked. A distinct 2026–27 prescribed printing has not been compared."
   },
   "validation": {
     "traceMathGuard": {
@@ -31,9 +31,17 @@
       "g12-ch1": 91,
       "g12-ch2": 112,
       "g12-ch3-ex3.1": 14,
-      "g12-ch3-ex3.2": 5
+      "g12-ch3-ex3.2": 5,
+      "g12-ch3-ex3.3": 8,
+      "g12-ch3-ex3.4": 3
     },
-    "chapter2InlineReviewCount": 81
+    "chapter2InlineReviewCount": 81,
+    "traceMathGuardV15a": {
+      "commit": "985a9bbf6c34a9cd069a3cba3c04c078a0f3c0a1",
+      "testsPassed": 59,
+      "testsFailed": 0,
+      "scope": "Standalone upstream suite. Chapter 3 uses independent exact polynomial checks."
+    }
   },
   "statusProfiles": {
     "missing": {
@@ -464,8 +472,8 @@
       "title": "Theory of Equations",
       "numberedQuestions": 46,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 15,
-      "knownAuthoredTerminalItems": 19,
+      "newlyAuthoredNumbered": 24,
+      "knownAuthoredTerminalItems": 30,
       "exercises": {
         "3.1": {
           "volume": 1,
@@ -509,15 +517,16 @@
           "enPdfStart": 125,
           "taPdfStart": 135,
           "numberedQuestions": 7,
-          "terminalItems": null,
+          "terminalItems": 8,
           "questions": {
-            "g12-ch3-ex3.3-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.3-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.3-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.3-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.3-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.3-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.3-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch3-ex3.3-q1": {"status": "new", "sourcePdf": {"en": 125, "ta": 135}},
+            "g12-ch3-ex3.3-q2": {"status": "new", "sourcePdf": {"en": 125, "ta": 135}},
+            "g12-ch3-ex3.3-q3": {"status": "new", "sourcePdf": {"en": 125, "ta": 135}},
+            "g12-ch3-ex3.3-q4": {"status": "new", "sourcePdf": {"en": 125, "ta": 136}},
+            "g12-ch3-ex3.3-q5": {"status": "new", "sourcePdf": {"en": 125, "ta": 136}},
+            "g12-ch3-ex3.3-q6-i": {"status": "new", "sourcePdf": {"en": 125, "ta": 136}},
+            "g12-ch3-ex3.3-q6-ii": {"status": "new", "sourcePdf": {"en": 125, "ta": 136}},
+            "g12-ch3-ex3.3-q7": {"status": "new", "sourcePdf": {"en": 125, "ta": 136}}
           }
         },
         "3.4": {
@@ -525,10 +534,11 @@
           "enPdfStart": 126,
           "taPdfStart": 137,
           "numberedQuestions": 2,
-          "terminalItems": null,
+          "terminalItems": 3,
           "questions": {
-            "g12-ch3-ex3.4-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch3-ex3.4-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch3-ex3.4-q1-i": {"status": "new", "sourcePdf": {"en": 126, "ta": 137}},
+            "g12-ch3-ex3.4-q1-ii": {"status": "new", "sourcePdf": {"en": 126, "ta": 137}},
+            "g12-ch3-ex3.4-q2": {"status": "new", "sourcePdf": {"en": 126, "ta": 137}}
           }
         },
         "3.5": {
@@ -1878,11 +1888,11 @@
     }
   },
   "resume": {
-    "exercise": "3.3",
-    "questionId": "g12-ch3-ex3.3-q1",
+    "exercise": "3.5",
+    "questionId": "g12-ch3-ex3.5-q1",
     "volume": 1,
-    "enPdfStart": 125,
-    "taPdfStart": 135,
-    "instruction": "Compare both Exercise 3.3 question pages and enumerate labelled subparts before authoring. Continue in the isolated reviewer reader. Resolve Chapter 2 review signals before certifying bilingual completion."
+    "enPdfStart": 132,
+    "taPdfStart": 143,
+    "instruction": "Inspect both Exercise 3.5 page images. Preserve all labelled subparts and validate trigonometric, radical and rational-expression domains. Continue in the protected reviewer reader. Resolve Chapter 2 review signals before certifying bilingual completion."
   }
 }
