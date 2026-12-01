@@ -6,7 +6,7 @@ import json
 import os
 from pathlib import Path
 import threading
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 
 
 class Silent(SimpleHTTPRequestHandler):
@@ -48,7 +48,8 @@ def run(build, shots):
             assert p.locator('.breadcrumb').is_visible()
             p.locator('a[href="#g12-ch2-ex2.4-q4"]').tap()
             assert p.locator('.breadcrumb').is_visible()
-            assert p.locator('.nav-top a').count() == 2
+            expect(p.locator('main')).to_have_attribute('data-route', 'g12-ch2-ex2.4-q4')
+            expect(p.locator('.nav-top a')).to_have_count(2)
             p.locator('summary').tap()
             assert p.locator('#deep').get_attribute('open') is not None
             p.locator('#language').tap()
