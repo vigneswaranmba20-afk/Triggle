@@ -66,7 +66,7 @@ function conceptRule(tex){
   if(tex.includes(String.raw`R_i \leftrightarrow R_j`) && tex.includes(String.raw`R_i + kR_j`)){
     lines=[String.raw`R_i \leftrightarrow R_j`,String.raw`R_i \rightarrow kR_i\;(k\neq 0)`,String.raw`R_i \rightarrow R_i + kR_j`];
   }else if(tex.includes(String.raw`\rho([A \mid B])`) && tex.includes(String.raw`\text{unique}`)){
-    lines=[String.raw`\begin{aligned}\rho(A)=\rho([A\mid B])&=n\\&\Rightarrow\text{unique}\end{aligned}`,String.raw`\begin{aligned}\rho(A)=\rho([A\mid B])&<n\\&\Rightarrow\text{infinite}\end{aligned}`];
+    lines=[String.raw`\begin{aligned}\rho(A)=\rho([A\mid B])&=n\\&\Rightarrow\text{unique}\end{aligned}`,String.raw`\begin{aligned}&\rho(A)=\rho([A\mid B])<n\\&\Rightarrow\text{infinite}\end{aligned}`];
   }else{
     lines=tex.startsWith(String.raw`\begin{aligned}`)?[tex]:tex.split(/,\s*\\(?:qquad|quad|;)\s*/);
     const breaks=[
