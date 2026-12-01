@@ -16,6 +16,9 @@
       pageTitle: 'Public Exam Papers — Samacheer Maths',
       pageTitleG12: 'Class 12 Public Exam Papers (Reviewer) — Samacheer Maths',
       home: 'Home',
+      skip: 'Skip to examination papers',
+      classChoice: 'Choose class',
+      paperDetails: 'Paper details',
       preparation: 'Exam preparation',
       officialOnly: 'Open the Mathematics paper in the official question bank PDF using the page links above.',
       eyebrow: 'OFFICIAL PUBLIC EXAMINATION LIBRARY',
@@ -55,6 +58,9 @@
       pageTitle: 'பொதுத் தேர்வு வினாத்தாள்கள் — சமச்சீர் கணிதம்',
       pageTitleG12: '12 ஆம் வகுப்பு பொதுத் தேர்வு வினாத்தாள்கள் — சமச்சீர் கணிதம்',
       home: 'முகப்பு',
+      skip: 'வினாத்தாள்களுக்குச் செல்க',
+      classChoice: 'வகுப்பைத் தேர்ந்தெடுக்கவும்',
+      paperDetails: 'வினாத்தாள் விவரங்கள்',
       preparation: 'தேர்வுத் தயாரிப்பு',
       officialOnly: 'மேலுள்ள பக்க இணைப்புகள் மூலம் அதிகாரப்பூர்வ வினாத்தாள் வங்கியின் PDF-இல் கணித வினாத்தாளைப் பார்க்கலாம்.',
       eyebrow: 'அரசுப் பொதுத் தேர்வு வினாத்தாள் நூலகம்',
@@ -188,7 +194,7 @@
         <h2 class="ep-card-title">${escapeHtml(subject)} · ${escapeHtml(t.paperCode(paper.subject.code))}</h2>
         <p class="ep-card-sub">${escapeHtml(exam)}</p>
       </div>
-      <ul class="ep-meta-list" aria-label="Paper details">
+      <ul class="ep-meta-list" aria-label="${escapeHtml(t.paperDetails)}">
         <li class="ep-meta-pill">${escapeHtml(language)}</li>
         <li class="ep-meta-pill">${escapeHtml(t.marks(paper.marks))}</li>
         <li class="ep-meta-pill">${escapeHtml(duration)}</li>
@@ -222,6 +228,9 @@
     const baseHome = isG12Protected ? '../' : '../index.html';
     const homeHref = lang === 'ta' ? `${baseHome}?lang=ta` : baseHome;
     homeLink.href = homeHref;
+    homeLink.setAttribute('aria-label', t.home);
+    document.querySelector('.skip-link').textContent = t.skip;
+    document.querySelector('.ep-grade-tabs').setAttribute('aria-label', t.classChoice);
     brandLink.href = homeHref;
 
     $('epLangEn').classList.toggle('active', lang === 'en');

@@ -635,6 +635,60 @@
         "latex": "(f\\circ g)\\circ h=f\\circ(g\\circ h)",
         "fallback": "(f ∘ g) ∘ h = f ∘ (g ∘ h)"
       }
+    },
+    "tn-g10-2024-q17": {
+      "steps": [
+        {
+          "text": {
+            "en": "First check whether either base can be 1. If it is, the product equals the other base.",
+            "ta": "முதலில் ஏதேனும் ஓர் அடிமானம் 1 ஆக இருக்க முடியுமா எனக் காண்க. அது 1 எனில், பெருக்கற்பலன் மற்றோர் அடிமானத்திற்குச் சமம்."
+          },
+          "math": {
+            "latex": "(a,b)\\in\\{(1,800),(800,1)\\}",
+            "fallback": "(a, b) = (1, 800) or (800, 1)"
+          }
+        },
+        {
+          "text": {
+            "en": "Now suppose both bases exceed 1. At least one is divisible by 5. The equation is unchanged when the bases are exchanged, so take that base to be a.",
+            "ta": "இனி இரு அடிமானங்களும் 1-ஐ விடப் பெரியவை எனக் கொள்க. அவற்றில் குறைந்தது ஒன்று 5-ஆல் வகுபடும். அடிமானங்களை இடம் மாற்றினாலும் சமன்பாடு மாறாது. எனவே a ஆனது 5-ஆல் வகுபடும் எனக் கொள்க."
+          },
+          "math": {
+            "latex": "800=2^5\\cdot5^2",
+            "fallback": "800 = 2⁵ × 5²"
+          }
+        },
+        {
+          "text": {
+            "en": "Since a contains a factor of 5, its power contributes at least b factors of 5. There are only two in the product. As b exceeds 1, it must be 2.",
+            "ta": "a-இன் ஒரு காரணி 5. எனவே அதன் அடுக்கில் குறைந்தது b முறை 5 காரணியாக வரும். பெருக்கற்பலனில் 5 இருமுறை மட்டுமே காரணியாக வருகிறது. b ஆனது 1-ஐ விடப் பெரியது என்பதால் b = 2."
+          },
+          "math": {
+            "latex": "2\\leq b\\leq 2\\;\\Rightarrow\\;b=2",
+            "fallback": "2 ≤ b ≤ 2, so b = 2"
+          }
+        },
+        {
+          "text": {
+            "en": "The factor two to the power a divides 800, so a is at most 5. Since a is a positive multiple of 5, it equals 5. Check the product and exchange the bases for the other pair.",
+            "ta": "2-இன் a-ஆம் அடுக்கு 800-ஐ வகுப்பதால் a அதிகபட்சம் 5. a ஆனது 5-இன் மிகை மடங்கு என்பதால் a = 5. பெருக்கற்பலனைச் சரிபார்த்து, அடிமானங்களை இடம் மாற்றி மற்றொரு சோடியைப் பெறுக."
+          },
+          "math": {
+            "latex": "5^2\\cdot2^5=25\\cdot32=800",
+            "fallback": "5² × 2⁵ = 25 × 32 = 800"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\begin{gathered}(1,800),\\ (800,1)\\\\(2,5),\\ (5,2)\\end{gathered}",
+        "fallback": "(1, 800), (800, 1), (2, 5), (5, 2)"
+      }
+    }
+  },
+  "standaloneSolutionEvidence": {
+    "tn-g10-2024-q17": {
+      "officialPdfPage": 21,
+      "coverage": "Question inspected in both mediums; the text permits a base of 1."
     }
   }
 }

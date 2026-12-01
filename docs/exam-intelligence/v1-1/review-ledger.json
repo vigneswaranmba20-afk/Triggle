@@ -1,7 +1,7 @@
 {
   "summary": {
-    "metadata-and-original-solution": 9,
-    "metadata-only": 129
+    "metadata-and-original-solution": 10,
+    "metadata-only": 128
   },
   "records": [
     {
@@ -226,14 +226,11 @@
       "sourceFingerprint": "26d5a458ba9b846503787d0064d6b00514d7c0d032dc2094e2df8dbdc4a8d2a6",
       "independentAnswerOrOutcome": "[(1, 800), (2, 5), (5, 2), (800, 1)]",
       "v06BilingualAudit": "needs_source_verification",
-      "v11BilingualSolution": "held",
-      "publication": "metadata-only",
+      "v11BilingualSolution": "ai-verified-original-explanation",
+      "publication": "metadata-and-original-solution",
       "verbatimExamPermission": false,
       "humanTeacherApproval": false,
-      "holdReasons": [
-        "Two admissible positive-integer pairs omitted.",
-        "Full bilingual source-wording and original-practice review pending."
-      ]
+      "holdReasons": []
     },
     {
       "id": "tn-g10-2024-q18",

@@ -89,7 +89,11 @@ def main():
         assert set(item["references"]) <= {q["id"] for q in questions}
         assert item["isVerbatim"] is False and item["aiVerified"] is True
         assert item["humanApproved"] is False and item["publication"] == "original-practice"
-    assert set(review["solutions"]) == {key for key, row in review["relationships"].items() if row["kind"] != "pattern"}
+    matched = {key for key, row in review["relationships"].items() if row["kind"] != "pattern"}
+    standalone = review["standaloneSolutionEvidence"]
+    assert set(review["solutions"]) == matched | standalone.keys()
+    source_pages = {question["id"]: question["pdfPage"] for question in questions}
+    assert all(source_pages[eid] == entry["officialPdfPage"] for eid, entry in standalone.items())
     output = {
         "version": "1.1",
         "chapters": [{"id": i, **chapter} for i, chapter in enumerate(review["chapters"], 1)],
@@ -104,7 +108,7 @@ def main():
     else:
         dest.write_text(rendered, encoding="utf-8")
     print(f"PASS: {len(questions)} tags, {len(review['relationships'])} reviewed mappings, "
-          f"{len(review['practice'])} original bilingual practice records")
+          f"{len(review['solutions'])} bilingual solutions, {len(review['practice'])} original practice records")
 
 
 if __name__ == "__main__":

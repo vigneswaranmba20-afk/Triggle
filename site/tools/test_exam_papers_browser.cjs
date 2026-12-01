@@ -112,8 +112,8 @@ async function startServer(root, worker, envConfig) {
 
     const browser = await chromium.launch(launchOptions());
     try {
-      // 1. Test mobile widths 320px, 390px, 430px
-      for (const width of [320, 390, 430]) {
+      // 1. Test mobile widths 320px, 390px, 412px, 430px
+      for (const width of [320, 390, 412, 430]) {
         const ctx = await browser.newContext({ viewport: { width, height: 800 }, isMobile: true, serviceWorkers: 'block' });
         const page = await ctx.newPage();
         const errors = [];
@@ -161,11 +161,12 @@ async function startServer(root, worker, envConfig) {
         assert.equal(await page.locator('.ei-frequency td').evaluateAll(cells => cells.reduce((sum, e) => sum + Number(e.textContent), 0)), 138);
         for (const locale of ['en', 'ta']) {
           await page.click(locale === 'ta' ? '#epLangTa' : '#epLangEn');
+          assert.equal(await page.locator('#epHomeLink').getAttribute('aria-label'), locale === 'ta' ? 'முகப்பு' : 'Home');
           const worked = page.locator('.ei-list > li > details');
-          assert.equal(await worked.count(), 9);
+          assert.equal(await worked.count(), 10);
           for (const solution of await worked.all()) {
             await solution.locator('summary').evaluate(el => { if (!el.parentElement.open) el.click(); });
-            assert.equal(await solution.locator('.katex').count(), 3);
+            assert.equal(await solution.locator('.katex').count(), (await solution.locator('li').count()) + 1);
             assert.equal(await solution.locator('[data-math-error]').count(), 0);
             const tooWide = await solution.locator('.ei-math').evaluateAll(forms =>
               forms.filter(e => e.scrollWidth > e.clientWidth + 1).map(e => e.firstElementChild.dataset.mathFallback));

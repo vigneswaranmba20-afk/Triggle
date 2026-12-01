@@ -10,13 +10,13 @@ VER labs · Samacheer Maths · Grade 10 SSLC
 | Question tags and source locators | 138 | 46 sub-items per March paper for 2024–2026, including both alternatives for questions 43 and 44 |
 | Independent answer calculations or proof outcomes | 138 | SymPy, exact arithmetic, finite enumeration, symbolic identities, and analytical construction checks |
 | Textbook matches cleared for the index | 9 | Eight full exercise matches and one match limited to a textbook subpart, compared with the official paper and both prescribed textbooks |
-| Original bilingual solutions to cleared examination items | 9 | Authored English and Tamil steps with structured KaTeX |
+| Original bilingual solutions to cleared examination items | 10 | Authored English and Tamil steps with structured KaTeX |
 | Additional original bilingual practice problems | 4 | Independently authored question contexts, worked solutions, and one verified construction diagram |
-| Canonical solution candidates held out of the release | 129 | Individual reasons in the audit ledger |
+| Canonical solution candidates held out of the release | 128 | Individual reasons in the audit ledger |
 | Canonical geometry solutions cleared | 0 of 9 | Proof and construction mathematics checked, with drawing findings below |
 | Human teacher sign-offs | 0 | AI verification recorded separately |
 
-The public index contains the year, question number, marks, chapter, and official PDF page for all 138 sub-items. A source reference identifies the question even when its archived solution is held. The nine published solutions are independently authored explanations. The four new practice problems identify their associated examination items as related patterns or references. The revision CSV contains filtered public metadata and publisher links. Chapter counts cover the three March papers and include offered alternatives. They describe past papers.
+The public index contains the year, question number, marks, chapter, and official PDF page for all 138 sub-items. A source reference identifies the question even when its archived solution is held. The ten published solutions are independently authored explanations. The four new practice problems identify their associated examination items as related patterns or references. The revision CSV contains filtered public metadata and publisher links. Chapter counts cover the three March papers and include offered alternatives. They describe past papers.
 
 The prescribed source checks used the 2025 revised Grade 10 English and Tamil PDFs. Their downloaded bytes matched the book manifest. The PDF page locators below start at page 1. The publisher paper and textbook questions may vary in punctuation or phrasing. An exact exercise match requires the same mathematical task, scope, data and options.
 
@@ -36,13 +36,13 @@ Source books [English](https://drive.google.com/file/d/13XJXdPhuGqU3BG3BPrsmzZwU
 
 ## Mathematical and Tamil findings
 
-- **2024 Q17.** Both 1 and 800 are positive integers. The archive omits `(1,800)` and `(800,1)`. Since both bases divide 800, enumerating all divisor pairs proves that these and `(2,5)` and `(5,2)` are the complete answer.
+- **2024 Q17.** Both 1 and 800 are positive integers. The archive omits `(1,800)` and `(800,1)`. Since both bases divide 800, enumerating all divisor pairs proves that these and `(2,5)` and `(5,2)` are the complete answer. The corrected bilingual solution is included.
 - **2024 Q23 and 2026 Q25.** The principal radical is the absolute value of the right-hand side wherever both sides are defined. Equality as printed requires positive sine. The new practice solution explicitly distinguishes 90° and 270° and keeps the absolute value. The two exam solutions are held.
 - **2025 Q25.** The exact curved surface area is `25π cm²`. The archive also labels `550/7 cm²` exact. That value follows from the approximation `π ≈ 22/7`.
 - **2025 Q35.** Solving the absolute-value area equation produces two candidates. The second, 11, gives an intersection between non-adjacent sides. The only simple quadrilateral solution is −5. The archived working needs the rejection step.
 - **2025 Q38.** The exact model volume is `21π cm³`. The stated 66 follows when approximating π by 22/7.
 - **2026 Q14.** The symbolic probability assumes a nonempty jar and equally likely draws. Retain `p+q+r > 0` in a completed solution.
-- **Tamil.** Three exact-match destinations in Exercise 2.10 lacked Tamil prompts and working in the existing chapter reader. V1.1 supplies freshly authored Tamil explanations alongside English within the examination index. Terminology reviewed for the released scope includes கார்டீசியன் பெருக்கல், இருபுறச் சார்பு, சமனிச் சார்பு, வீச்சகம், மீப்பெரு பொது வகுத்தி and இரட்டைப்படை எண். The Tamil practice wording distinguishes an even die result from an arbitrary pair and retains the absolute value in the radical solution. Archive-wide editorial review is incomplete. Structural parity alone does not close the 35 semantic flags or the 57 source-wording flags.
+- **Tamil.** Three exact-match destinations in Exercise 2.10 lacked Tamil prompts and working in the existing chapter reader. V1.1 supplies freshly authored Tamil explanations alongside English within the examination index. Terminology reviewed for the released scope includes கார்டீசியன் பெருக்கல், இருபுறச் சார்பு, சமனிச் சார்பு, வீச்சகம், மீப்பெரு பொது வகுத்தி and இரட்டைப்படை எண். The Tamil practice wording distinguishes an even die result from an arbitrary pair and retains the absolute value in the radical solution. Archive-wide editorial review is incomplete. Among the held records, 31 still carry the V0.6 semantic flag and 56 carry its source-wording flag. The other 41 require full solution review despite passing the V0.6 bilingual checks.
 
 ## Geometry disposition
 
@@ -69,6 +69,6 @@ The prior published Cloudflare release is associated with main commit `34e97347d
 ## Reproduction
 
 - `python docs/exam-intelligence/v1-1/build_public_index.py --check` verifies the checked-in public projection. Add `--sources DIRECTORY` with the official combined PDFs named by year to repeat source-byte and question-placement checks.
-- `python docs/exam-intelligence/v1-1/verify_independent_math.py` computes the independent outcomes and verifies construction invariants.
+- `python docs/exam-intelligence/v1-1/verify_independent_math.py` computes the independent outcomes and verifies construction invariants. Add `--check-ledger` to compare those results with the checked-in per-record audit.
 - `python -m unittest discover -s docs/exam-intelligence/v0-6 -p test_examguard_v0_4.py -v` runs the inherited mutation and equivalent-answer controls.
 - `node site/tools/test_exam_papers.cjs` and `node site/tools/test_exam_papers_browser.cjs` check the release schema, both languages, mobile formula dimensions, official links, revision export, navigation, and the Grade 12 access gate.
