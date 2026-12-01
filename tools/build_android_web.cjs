@@ -76,12 +76,12 @@ function buildAndroidWebBundle() {
     fs.rmSync(path.join(OUT_DIR, redundant), { force: true });
   }
   // Remove raw unbundled JS/CSS in assets/ that were compiled into assets/student-*.{js,css}
-  // while preserving vendor/, diagrams (svg/png/webp/jpg/woff2), and student-* packs
+  // while preserving vendor/, diagrams, student packs and exam-page notation.
   const assetsDir = path.join(OUT_DIR, 'assets');
   for (const entry of fs.readdirSync(assetsDir, { withFileTypes: true })) {
     if (entry.isDirectory()) continue;
     const name = entry.name;
-    if (name.startsWith('student-')) continue;
+    if (name.startsWith('student-') || name === 'math-notation.js') continue;
     if (/\.(?:js|css)$/i.test(name)) {
       fs.rmSync(path.join(assetsDir, name), { force: true });
     }
@@ -91,7 +91,7 @@ function buildAndroidWebBundle() {
     fs.rmSync(path.join(OUT_DIR, forbidden), { recursive: true, force: true });
   }
 
-  // Copy lightweight Public Exam Papers UI & manifest (PDFs stay on-demand online, never bundled in APK)
+  // Copy the public exam page and its offline metadata and practice assets.
   const epOut = path.join(OUT_DIR, 'exam-papers');
   fs.mkdirSync(epOut, { recursive: true });
   for (const epFile of ['index.html', 'exam-papers.css', 'exam-papers.js', 'manifest.json', 'intelligence.js', 'intelligence.json', 'tangent-construction.svg']) {
