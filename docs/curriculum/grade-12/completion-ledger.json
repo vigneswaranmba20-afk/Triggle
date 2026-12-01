@@ -2298,7 +2298,8 @@
   ],
   "candidateRelease": {
     "chapter": "g12-ch12",
-    "dependsOnPullRequest": 525,
+    "pullRequest": 526,
+    "dependsOnVerifiedReleaseOfPullRequest": 525,
     "expectedProtectedReleaseRecords": 1096,
     "bilingualNumberedQuestions": 784,
     "textbookExercises": 92,
