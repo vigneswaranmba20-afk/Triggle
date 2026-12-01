@@ -1,0 +1,133 @@
+{
+  "schema_version": "0.2.0",
+  "project": "Exam Intelligence V0.2",
+  "organization": "VER labs",
+  "product": "Samacheer Maths",
+  "generated_at": "2026-12-01T01:45:00Z",
+  "disclaimer": "Historical compulsory question analysis for practice pathway design. Does not promise future marks or exam outcomes.",
+  "summary": {
+    "compulsory_subjective_questions_identified": 6,
+    "compulsory_subjective_requiring_creative_application": 5,
+    "compulsory_part1_mcqs_across_3_years": 42,
+    "total_compulsory_items_across_3_years": 48,
+    "chapters_tested_in_subjective_compulsory": [
+      2,
+      3,
+      7
+    ]
+  },
+  "subjective_compulsory_questions": [
+    {
+      "exam_question_id": "tn-g10-2024-q28",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "28",
+      "part": "Part II",
+      "marks": 2,
+      "chapter": 2,
+      "chapter_name": "Numbers and Sequences",
+      "concept": "Euclid's Division Algorithm / HCF",
+      "required_mathematical_method": "Euclid's division algorithm for coprime integers (23 = 12*1 + 11, 12 = 11*1 + 1 -> HCF = 1).",
+      "classification": "Concept-level match",
+      "requires_creative_application": true,
+      "relevant_existing_practice_ids": [
+        "c10-2-ex2-2-q3"
+      ],
+      "evidence": "Compulsory creative 2-mark question (coprime pair, HCF = 1); tests Euclid's algorithm / HCF concept from Ex 2.2 Q3."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q42",
+      "examination_year": 2024,
+      "paper_code": "7722",
+      "question_number": "42",
+      "part": "Part III",
+      "marks": 5,
+      "chapter": 2,
+      "chapter_name": "Numbers and Sequences",
+      "concept": "Sum of repunit geometric series",
+      "required_mathematical_method": "Factor out 7, multiply/divide by 9 to rewrite as (7/9)[(10-1)+(100-1)+...], sum GP.",
+      "classification": "Similar question pattern",
+      "requires_creative_application": false,
+      "relevant_existing_practice_ids": [
+        "c10-2-ex2-8-q6-i",
+        "c10-2-ex2-8-q6-ii"
+      ],
+      "evidence": "Compulsory 5-mark question using identical GP repunit transformation as Ex 2.8 Q6(i) (0.4+0.44+...) and Q6(ii) (3+33+333+...), with digit 7 instead of 3."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q28",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "28",
+      "part": "Part II",
+      "marks": 2,
+      "chapter": 2,
+      "chapter_name": "Numbers and Sequences",
+      "concept": "Checking AP with square-root terms",
+      "required_mathematical_method": "Simplify radicals to sqrt(2), 2*sqrt(2), 3*sqrt(2), ... and verify constant common difference d = sqrt(2).",
+      "classification": "Concept-level match",
+      "requires_creative_application": true,
+      "relevant_existing_practice_ids": [
+        "c10-2-ex2-5-q1-i"
+      ],
+      "evidence": "Compulsory creative 2-mark question (simplifies to sqrt(2), 2*sqrt(2), 3*sqrt(2), ... with d = sqrt(2)); visually verified radicals on p.89."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q42",
+      "examination_year": 2025,
+      "paper_code": "8512",
+      "question_number": "42",
+      "part": "Part III",
+      "marks": 5,
+      "chapter": 3,
+      "chapter_name": "Algebra",
+      "concept": "Nature of roots via discriminant",
+      "required_mathematical_method": "Expand squares to 3x^2 - 12x + 14 = 0, compute discriminant Delta = b^2 - 4ac = -24 < 0 (no real roots).",
+      "classification": "Concept-level match",
+      "requires_creative_application": true,
+      "relevant_existing_practice_ids": [
+        "c10-3-ex3-13-q1-i",
+        "c10-3-ex3-13-q1-ii"
+      ],
+      "evidence": "Compulsory creative 5-mark question (expands to 3x^2 - 12x + 14 = 0, Delta = -24 < 0 -> no real roots); tests Ex 3.13 discriminant method."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q28",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "28",
+      "part": "Part II",
+      "marks": 2,
+      "chapter": 7,
+      "chapter_name": "Mensuration",
+      "concept": "Inscribed sphere in cube volume ratio",
+      "required_mathematical_method": "Relate cube edge a = 2r to inscribed sphere radius r; compute ratio (2r)^3 : (4/3)*pi*r^3 = 6 : pi.",
+      "classification": "Concept-level match",
+      "requires_creative_application": true,
+      "relevant_existing_practice_ids": [
+        "c10-7-ex7-5-q13",
+        "c10-7-ex7-3-q6"
+      ],
+      "evidence": "Compulsory creative 2-mark question (a = 2r => V_cube : V_sphere = 6 : pi); tests Ch 7 inscribed-solid volume reasoning."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q42",
+      "examination_year": 2026,
+      "paper_code": "9212",
+      "question_number": "42",
+      "part": "Part III",
+      "marks": 5,
+      "chapter": 3,
+      "chapter_name": "Algebra",
+      "concept": "Forming quadratic equation from transformed roots",
+      "required_mathematical_method": "Use Vieta relations alpha+beta = 3/2, alpha*beta = 1/2 to form sum & product of 1/alpha^2 and 1/beta^2.",
+      "classification": "Similar question pattern",
+      "requires_creative_application": true,
+      "relevant_existing_practice_ids": [
+        "c10-3-ex3-14-q3-i",
+        "c10-3-ex3-14-q3-ii"
+      ],
+      "evidence": "Compulsory 5-mark question following the root-transformation method of Ex 3.14 Q3, with new equation 2x^2-3x+1=0 and combined reciprocal-square roots."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": "0.6.0",
+  "project": "Project Exam Intelligence V0.6 — Mission H (Publication Compliance Inventory)",
+  "generated_at": "2026-12-01T12:14:23Z",
+  "canonical_payload_sha256": "fc03d562ba339d1bc5301f11c86a309b55b67827fc9cb029ae7c4e8b2862e449",
+  "dge_permission_obtained": false,
+  "external_messages_sent": false,
+  "inventory_categories": {
+    "1_material_cleared_for_publication": {
+      "count": 0,
+      "items": [],
+      "note": "Zero new V0.6 exam answer records are cleared for public deployment pending human teacher sign-off and owner compliance decision."
+    },
+    "2_material_requiring_permission": {
+      "count": 10,
+      "items": [
+        "5 publicly hosted Grade 10 official DGE PDFs in site/exam-papers/pdfs/tn-g10-2022..2026-mar-maths.pdf",
+        "5 reviewer-protected Grade 12 official DGE PDFs in development/g12/exam-papers/pdfs/tn-g12-2022..2026-mar-maths.pdf"
+      ],
+      "authority": "Directorate of Government Examinations (DGE), Tamil Nadu",
+      "draft_letter_path": "docs/exam-intelligence/v0-4/DGE_PERMISSION_REQUEST_DRAFT.md"
+    },
+    "3_authorised_external_references": {
+      "count": 1,
+      "items": [
+        "https://apply1.tndge.org/dge-notification/questbank"
+      ],
+      "note": "Publicly linked official TNDGE portal reference; direct deep-linking/embedding policy should still be confirmed with DGE."
+    },
+    "4_original_educational_explanations": {
+      "count": 138,
+      "items": "All 138 Quick Solutions, Understand Deeply boxes, step-by-step derivations, and 15 original SVG diagrams authored by VER labs.",
+      "status": "Original VER labs authorship; pending human mathematics & Tamil teacher editorial sign-off."
+    },
+    "5_original_practice_questions": {
+      "count": 57,
+      "items": "57 independently authored bilingual practice-question paraphrases in practice_paraphrases_57.py (explicitly marked is_verbatim_exam_question: false).",
+      "status": "Pending owner legal/editorial decision and teacher sign-off."
+    },
+    "6_restricted_examination_wording": {
+      "count": 57,
+      "items": "Verbatim DGE public examination wording for the 57 non-exercise items — intentionally withheld from canonical V0.6 dataset."
+    },
+    "7_unverified_source_material": {
+      "count": 0,
+      "items": [],
+      "note": "All 138 items have verified paper codes, printed page numbers, and source provenance; 0 fabricated sources."
+    }
+  },
+  "owner_publication_options": [
+    {
+      "option_id": "option_1_full_dge_permission",
+      "title": "Obtain Written DGE Tamil Nadu Permission (Full Official Archive + Solutions)",
+      "limitations": "External approval timeline depends on DGE Tamil Nadu.",
+      "required_evidence": [
+        "Signed written permission from DGE Tamil Nadu (draft ready in v0-4/DGE_PERMISSION_REQUEST_DRAFT.md)",
+        "Signed human teacher approvals for all 138 items (including all 9 geometry items)"
+      ]
+    },
+    {
+      "option_id": "option_2_metadata_plus_original_practice_paraphrases",
+      "title": "Metadata-Only Official Reference + Original Practice-Question Paraphrases",
+      "limitations": "Does not display verbatim DGE question booklets or locally hosted DGE PDFs; clearly labels practice items as original Samacheer Maths practice questions inspired by exam concepts.",
+      "required_evidence": [
+        "Owner legal/product sign-off on metadata-only compliance mode",
+        "Signed human teacher approvals for all 138 bilingual solutions and 57 practice paraphrases",
+        "Removal/disabling of local DGE PDF downloads per v0-4/exam-publication-compliance-plan.json"
+      ]
+    },
+    {
+      "option_id": "option_3_exact_textbook_matches_only",
+      "title": "Phased Release — 78 Exact + 3 Partial-Scope Textbook Matches Only",
+      "limitations": "Covers 81/138 exam sub-items via existing Grade 10 textbook exercises with year tags; omits the 57 worked-example/concept items until Options 1 or 2 are approved.",
+      "required_evidence": [
+        "Human teacher sign-off on the 29 V0.4 Tamil patches, 3 partial-scope fixes, and 3 reused geometry items",
+        "Owner sign-off on exam-year metadata tagging"
+      ]
+    }
+  ],
+  "v0_4_compliance_plan_ref": "0.4.0"
+}

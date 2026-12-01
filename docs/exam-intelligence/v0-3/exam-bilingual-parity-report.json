@@ -1,0 +1,1004 @@
+{
+  "schema_version": "0.3.0",
+  "project": "Exam Intelligence V0.3",
+  "organization": "VER labs",
+  "product": "Samacheer Maths",
+  "generated_at": "2026-12-01T03:30:00Z",
+  "summary": {
+    "total_exam_sub_items": 138,
+    "newly_authored_bilingual_solutions": 57,
+    "newly_authored_passing_automated_parity": 57,
+    "newly_authored_human_tamil_review_completed": 0,
+    "reused_live_solutions_audited": 81,
+    "reused_live_with_full_q_and_steps_tamil": 52,
+    "reused_live_missing_tamil_question": 11,
+    "reused_live_missing_tamil_steps": 29,
+    "reused_live_missing_dedicated_tamil_answer_field": 78,
+    "complete_bilingual_sub_items_automated": 109,
+    "remaining_bilingual_gaps_in_reused_live": 29
+  },
+  "validation_tooling_note": "Checked programmatically via TRACE ExamGuard V0.1 Tamil Unicode presence, placeholder rejection, and EN/TA numerical parity. AI4Bharat/back-translation not invoked as proof; human Tamil editorial review remains explicitly pending.",
+  "isolated_remediation_proposals_for_live_items": [
+    {
+      "exam_question_id": "tn-g10-2024-q01",
+      "referenced_triggle_ids": [
+        "c10-1-1-6-q1"
+      ],
+      "chapter": 1,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-1-1-6-q1 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q02",
+      "referenced_triggle_ids": [
+        "c10-1-1-6-q11"
+      ],
+      "chapter": 1,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-1-1-6-q11 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q03",
+      "referenced_triggle_ids": [
+        "c10-2-ex2-10-q5"
+      ],
+      "chapter": 2,
+      "marks": 1,
+      "gap_types": [
+        "missing_tamil_question",
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_question, missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-2-ex2-10-q5 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q04",
+      "referenced_triggle_ids": [
+        "c10-2-ex2-10-q10"
+      ],
+      "chapter": 2,
+      "marks": 1,
+      "gap_types": [
+        "missing_tamil_question",
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_question, missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-2-ex2-10-q10 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q05",
+      "referenced_triggle_ids": [
+        "c10-3-ex3-20-q8"
+      ],
+      "chapter": 3,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-3-ex3-20-q8 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q06",
+      "referenced_triggle_ids": [
+        "c10-3-ex3-20-q12"
+      ],
+      "chapter": 3,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-3-ex3-20-q12 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q07",
+      "referenced_triggle_ids": [
+        "c10-4-ex4-5-q6"
+      ],
+      "chapter": 4,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-4-ex4-5-q6 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q08",
+      "referenced_triggle_ids": [
+        "c10-4-ex4-5-q12"
+      ],
+      "chapter": 4,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-4-ex4-5-q12 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q09",
+      "referenced_triggle_ids": [
+        "c10-5-ex5-5-q1"
+      ],
+      "chapter": 5,
+      "marks": 1,
+      "gap_types": [
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-5-ex5-5-q1 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q10",
+      "referenced_triggle_ids": [
+        "c10-6-ex6-5-q7"
+      ],
+      "chapter": 6,
+      "marks": 1,
+      "gap_types": [
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-6-ex6-5-q7 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q12",
+      "referenced_triggle_ids": [
+        "c10-7-ex7-5-q15"
+      ],
+      "chapter": 7,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-7-ex7-5-q15 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q14",
+      "referenced_triggle_ids": [
+        "c10-8-ex8-5-q12"
+      ],
+      "chapter": 8,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-8-ex8-5-q12 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q18",
+      "referenced_triggle_ids": [
+        "c10-3-ex3-5-q1-i"
+      ],
+      "chapter": 3,
+      "marks": 2,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-3-ex3-5-q1-i in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q20",
+      "referenced_triggle_ids": [
+        "c10-4-ex4-3-q1"
+      ],
+      "chapter": 4,
+      "marks": 2,
+      "gap_types": [
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-4-ex4-3-q1 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q21",
+      "referenced_triggle_ids": [
+        "c10-5-ex5-1-q7"
+      ],
+      "chapter": 5,
+      "marks": 2,
+      "gap_types": [
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-5-ex5-1-q7 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q22",
+      "referenced_triggle_ids": [
+        "c10-5-ex5-3-q10"
+      ],
+      "chapter": 5,
+      "marks": 2,
+      "gap_types": [
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-5-ex5-3-q10 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q33",
+      "referenced_triggle_ids": [
+        "c10-3-ex3-19-q13"
+      ],
+      "chapter": 3,
+      "marks": 5,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-3-ex3-19-q13 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q35",
+      "referenced_triggle_ids": [
+        "c10-5-ex5-1-q5-i"
+      ],
+      "chapter": 5,
+      "marks": 5,
+      "gap_types": [
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-5-ex5-1-q5-i in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q36",
+      "referenced_triggle_ids": [
+        "c10-5-ex5-4-q8"
+      ],
+      "chapter": 5,
+      "marks": 5,
+      "gap_types": [
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-5-ex5-4-q8 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q41",
+      "referenced_triggle_ids": [
+        "c10-8-ex8-4-q6"
+      ],
+      "chapter": 8,
+      "marks": 5,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-8-ex8-4-q6 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q43a",
+      "referenced_triggle_ids": [
+        "c10-4-ex4-2-q11"
+      ],
+      "chapter": 4,
+      "marks": 8,
+      "gap_types": [
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-4-ex4-2-q11 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q44a",
+      "referenced_triggle_ids": [
+        "c10-3-ex3-16-q7"
+      ],
+      "chapter": 3,
+      "marks": 8,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-3-ex3-16-q7 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q44b",
+      "referenced_triggle_ids": [
+        "c10-3-ex3-15-q2-i",
+        "c10-3-ex3-15-q2-ii"
+      ],
+      "chapter": 3,
+      "marks": 8,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-3-ex3-15-q2-i, c10-3-ex3-15-q2-ii in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q01",
+      "referenced_triggle_ids": [
+        "c10-1-1-6-q5"
+      ],
+      "chapter": 1,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-1-1-6-q5 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q03",
+      "referenced_triggle_ids": [
+        "c10-2-ex2-10-q1"
+      ],
+      "chapter": 2,
+      "marks": 1,
+      "gap_types": [
+        "missing_tamil_question",
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_question, missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-2-ex2-10-q1 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q04",
+      "referenced_triggle_ids": [
+        "c10-2-ex2-10-q9"
+      ],
+      "chapter": 2,
+      "marks": 1,
+      "gap_types": [
+        "missing_tamil_question",
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_question, missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-2-ex2-10-q9 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q05",
+      "referenced_triggle_ids": [
+        "c10-3-ex3-20-q3"
+      ],
+      "chapter": 3,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-3-ex3-20-q3 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q06",
+      "referenced_triggle_ids": [
+        "c10-3-ex3-20-q17"
+      ],
+      "chapter": 3,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-3-ex3-20-q17 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q07",
+      "referenced_triggle_ids": [
+        "c10-4-ex4-5-q11"
+      ],
+      "chapter": 4,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-4-ex4-5-q11 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q09",
+      "referenced_triggle_ids": [
+        "c10-5-ex5-5-q7"
+      ],
+      "chapter": 5,
+      "marks": 1,
+      "gap_types": [
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-5-ex5-5-q7 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q10",
+      "referenced_triggle_ids": [
+        "c10-6-ex6-5-q10"
+      ],
+      "chapter": 6,
+      "marks": 1,
+      "gap_types": [
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-6-ex6-5-q10 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q11",
+      "referenced_triggle_ids": [
+        "c10-7-ex7-5-q1"
+      ],
+      "chapter": 7,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-7-ex7-5-q1 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q12",
+      "referenced_triggle_ids": [
+        "c10-7-ex7-5-q13"
+      ],
+      "chapter": 7,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-7-ex7-5-q13 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q13",
+      "referenced_triggle_ids": [
+        "c10-8-ex8-5-q9"
+      ],
+      "chapter": 8,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-8-ex8-5-q9 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q14",
+      "referenced_triggle_ids": [
+        "c10-8-ex8-5-q15"
+      ],
+      "chapter": 8,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-8-ex8-5-q15 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q15",
+      "referenced_triggle_ids": [
+        "c10-1-ex1-1-q2"
+      ],
+      "chapter": 1,
+      "marks": 2,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-1-ex1-1-q2 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q17",
+      "referenced_triggle_ids": [
+        "c10-2-ex2-1-q2"
+      ],
+      "chapter": 2,
+      "marks": 2,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-2-ex2-1-q2 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q18",
+      "referenced_triggle_ids": [
+        "c10-3-ex3-6-q1-iii"
+      ],
+      "chapter": 3,
+      "marks": 2,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-3-ex3-6-q1-iii in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q21",
+      "referenced_triggle_ids": [
+        "c10-5-ex5-2-q7"
+      ],
+      "chapter": 5,
+      "marks": 2,
+      "gap_types": [
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-5-ex5-2-q7 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q23",
+      "referenced_triggle_ids": [
+        "c10-6-ex6-3-q1"
+      ],
+      "chapter": 6,
+      "marks": 2,
+      "gap_types": [
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-6-ex6-3-q1 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q24",
+      "referenced_triggle_ids": [
+        "c10-7-ex7-2-q7"
+      ],
+      "chapter": 7,
+      "marks": 2,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-7-ex7-2-q7 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q29",
+      "referenced_triggle_ids": [
+        "c10-1-ex1-1-q7-i"
+      ],
+      "chapter": 1,
+      "marks": 5,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-1-ex1-1-q7-i in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q30",
+      "referenced_triggle_ids": [
+        "c10-1-1-4-q2"
+      ],
+      "chapter": 1,
+      "marks": 5,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-1-1-4-q2 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q31",
+      "referenced_triggle_ids": [
+        "c10-2-ex2-2-q5"
+      ],
+      "chapter": 2,
+      "marks": 5,
+      "gap_types": [
+        "missing_tamil_question",
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_question, missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-2-ex2-2-q5 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q32",
+      "referenced_triggle_ids": [
+        "c10-2-ex2-9-q1-v"
+      ],
+      "chapter": 2,
+      "marks": 5,
+      "gap_types": [
+        "missing_tamil_question",
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_question, missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-2-ex2-9-q1-v in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q35",
+      "referenced_triggle_ids": [
+        "c10-5-ex5-1-q6"
+      ],
+      "chapter": 5,
+      "marks": 5,
+      "gap_types": [
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-5-ex5-1-q6 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q37",
+      "referenced_triggle_ids": [
+        "c10-6-ex6-1-q6-ii"
+      ],
+      "chapter": 6,
+      "marks": 5,
+      "gap_types": [
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-6-ex6-1-q6-ii in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q38",
+      "referenced_triggle_ids": [
+        "c10-7-ex7-3-q2"
+      ],
+      "chapter": 7,
+      "marks": 5,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-7-ex7-3-q2 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q41",
+      "referenced_triggle_ids": [
+        "c10-8-ex8-3-q9-i",
+        "c10-8-ex8-3-q9-ii",
+        "c10-8-ex8-3-q9-iii",
+        "c10-8-ex8-3-q9-iv"
+      ],
+      "chapter": 8,
+      "marks": 5,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-8-ex8-3-q9-i, c10-8-ex8-3-q9-ii, c10-8-ex8-3-q9-iii, c10-8-ex8-3-q9-iv in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q43b",
+      "referenced_triggle_ids": [
+        "c10-4-ex4-4-q14"
+      ],
+      "chapter": 4,
+      "marks": 8,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-4-ex4-4-q14 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q44a",
+      "referenced_triggle_ids": [
+        "c10-3-ex3-16-q1-i"
+      ],
+      "chapter": 3,
+      "marks": 8,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-3-ex3-16-q1-i in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q01",
+      "referenced_triggle_ids": [
+        "c10-1-1-6-q8"
+      ],
+      "chapter": 1,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-1-1-6-q8 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q02",
+      "referenced_triggle_ids": [
+        "c10-1-1-6-q15"
+      ],
+      "chapter": 1,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-1-1-6-q15 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q03",
+      "referenced_triggle_ids": [
+        "c10-2-ex2-10-q3"
+      ],
+      "chapter": 2,
+      "marks": 1,
+      "gap_types": [
+        "missing_tamil_question",
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_question, missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-2-ex2-10-q3 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q04",
+      "referenced_triggle_ids": [
+        "c10-2-ex2-10-q15"
+      ],
+      "chapter": 2,
+      "marks": 1,
+      "gap_types": [
+        "missing_tamil_question",
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_question, missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-2-ex2-10-q15 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q05",
+      "referenced_triggle_ids": [
+        "c10-3-ex3-20-q2"
+      ],
+      "chapter": 3,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-3-ex3-20-q2 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q06",
+      "referenced_triggle_ids": [
+        "c10-3-ex3-20-q14"
+      ],
+      "chapter": 3,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-3-ex3-20-q14 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q07",
+      "referenced_triggle_ids": [
+        "c10-4-ex4-5-q9"
+      ],
+      "chapter": 4,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-4-ex4-5-q9 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q08",
+      "referenced_triggle_ids": [
+        "c10-5-ex5-5-q5"
+      ],
+      "chapter": 5,
+      "marks": 1,
+      "gap_types": [
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-5-ex5-5-q5 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q09",
+      "referenced_triggle_ids": [
+        "c10-5-ex5-5-q3"
+      ],
+      "chapter": 5,
+      "marks": 1,
+      "gap_types": [
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-5-ex5-5-q3 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q11",
+      "referenced_triggle_ids": [
+        "c10-7-ex7-5-q9"
+      ],
+      "chapter": 7,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-7-ex7-5-q9 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q12",
+      "referenced_triggle_ids": [
+        "c10-7-ex7-5-q12"
+      ],
+      "chapter": 7,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-7-ex7-5-q12 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q14",
+      "referenced_triggle_ids": [
+        "c10-8-ex8-5-q10"
+      ],
+      "chapter": 8,
+      "marks": 1,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-8-ex8-5-q10 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q15",
+      "referenced_triggle_ids": [
+        "c10-1-1-2-q3"
+      ],
+      "chapter": 1,
+      "marks": 2,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-1-1-2-q3 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q17",
+      "referenced_triggle_ids": [
+        "c10-2-ex2-3-q1-i"
+      ],
+      "chapter": 2,
+      "marks": 2,
+      "gap_types": [
+        "missing_tamil_question",
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_question, missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-2-ex2-3-q1-i in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q20",
+      "referenced_triggle_ids": [
+        "c10-3-ex3-12-q1"
+      ],
+      "chapter": 3,
+      "marks": 2,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-3-ex3-12-q1 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q21",
+      "referenced_triggle_ids": [
+        "c10-3-ex3-17-q3-i"
+      ],
+      "chapter": 3,
+      "marks": 2,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-3-ex3-17-q3-i in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q24",
+      "referenced_triggle_ids": [
+        "c10-5-ex5-3-q12-i"
+      ],
+      "chapter": 5,
+      "marks": 2,
+      "gap_types": [
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-5-ex5-3-q12-i in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q26",
+      "referenced_triggle_ids": [
+        "c10-8-ex8-1-q7"
+      ],
+      "chapter": 8,
+      "marks": 2,
+      "gap_types": [
+        "missing_tamil_question",
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_question, missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-8-ex8-1-q7 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q29",
+      "referenced_triggle_ids": [
+        "c10-1-ex1-1-q6-ii"
+      ],
+      "chapter": 1,
+      "marks": 5,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-1-ex1-1-q6-ii in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q30",
+      "referenced_triggle_ids": [
+        "c10-1-1-5-q8"
+      ],
+      "chapter": 1,
+      "marks": 5,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-1-1-5-q8 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q32",
+      "referenced_triggle_ids": [
+        "c10-2-ex2-8-q6-ii"
+      ],
+      "chapter": 2,
+      "marks": 5,
+      "gap_types": [
+        "missing_tamil_question",
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_question, missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-2-ex2-8-q6-ii in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q33",
+      "referenced_triggle_ids": [
+        "c10-3-ex3-19-q12"
+      ],
+      "chapter": 3,
+      "marks": 5,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-3-ex3-19-q12 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q34",
+      "referenced_triggle_ids": [
+        "c10-4-ex4-4-q9"
+      ],
+      "chapter": 4,
+      "marks": 5,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-4-ex4-4-q9 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q36",
+      "referenced_triggle_ids": [
+        "c10-5-ex5-4-q7"
+      ],
+      "chapter": 5,
+      "marks": 5,
+      "gap_types": [
+        "missing_tamil_steps",
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_tamil_steps, missing_dedicated_tamil_answer_field for c10-5-ex5-4-q7 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q39",
+      "referenced_triggle_ids": [
+        "c10-7-ex7-4-q4"
+      ],
+      "chapter": 7,
+      "marks": 5,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-7-ex7-4-q4 in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q44a",
+      "referenced_triggle_ids": [
+        "c10-3-ex3-16-q1-v"
+      ],
+      "chapter": 3,
+      "marks": 8,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-3-ex3-16-q1-v in a dedicated Tamil parity PR."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q44b",
+      "referenced_triggle_ids": [
+        "c10-3-ex3-15-q3-i",
+        "c10-3-ex3-15-q3-ii"
+      ],
+      "chapter": 3,
+      "marks": 8,
+      "gap_types": [
+        "missing_dedicated_tamil_answer_field"
+      ],
+      "remediation_proposal": "Isolated proposal only (production site/data/ untouched): add natural Samacheer Kalvi Tamil missing_dedicated_tamil_answer_field for c10-3-ex3-15-q3-i, c10-3-ex3-15-q3-ii in a dedicated Tamil parity PR."
+    }
+  ]
+}
