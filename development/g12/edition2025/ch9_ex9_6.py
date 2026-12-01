@@ -1,0 +1,70 @@
+"""Exact reduction formulas and polynomial integrations."""
+from functools import partial
+
+from content import block as b, textbook_item, textbook_source
+
+SOURCE = textbook_source('g12-ch9-ex9-6-2025.json')
+
+
+def records():
+    q=partial(textbook_item,SOURCE)
+    reduction=b(r'Let «S_n» be the integral of the nth power of sine from zero to half pi.',
+                r'பூச்சியத்திலிருந்து அரைப் பை வரை சைனின் n-ஆம் அடுக்கின் தொகையீடு «S_n» என்க.',
+                r'S_n=\int_0^{\pi/2}\sin^n t\,dt',r'S_n=\dfrac{n-1}{n}S_{n-2}\quad(n\ge2)')
+    return [
+        q('1-i',[reduction,b('Apply the recurrence down to the zeroth power.',
+                              'பூச்சிய அடுக்கு வரை குறைப்புச் சூத்திரத்தைப் பயன்படுத்துக.',
+                              r'S_{10}=\dfrac9{10}\dfrac78\dfrac56\dfrac34\dfrac12 S_0')],
+          [b('Integrate one sine factor and differentiate the remaining power in integration by parts. The boundary contribution vanishes. Replacing cosine squared by one minus sine squared and collecting the original integral gives the recurrence. The zeroth-power integral is the interval length.',
+             'பகுதித் தொகையிடலில் ஒரு சைன் காரணியைத் தொகையிட்டு எஞ்சிய அடுக்கை வகையிடுக. முனை உறுப்புகள் பூச்சியம். கொசைன் வர்க்கத்தை 1 கழித்தல் சைன் வர்க்கம் என மாற்றி மூலத் தொகையீட்டைச் சேர்த்தால் குறைப்புச் சூத்திரம் கிடைக்கும். பூச்சிய அடுக்கின் தொகையீடு இடைவெளியின் நீளம்.')],
+          b('Use the interval length for the final factor.', 'இறுதிக் காரணியாக இடைவெளி நீளத்தைப் பயன்படுத்துக.',r'S_{10}=\dfrac{63\pi}{512}')),
+        q('1-ii',[reduction,b('Reflect the angle to turn cosine into sine, then reduce to the first power.',
+                               'கோணத்தைப் பிரதிபலித்துக் கொசைனைச் சைனாக மாற்றி, முதல் அடுக்கு வரை குறைக்கவும்.',
+                               r'\cos x=\sin(\pi/2-x)',
+                               r'S_7=\dfrac67\dfrac45\dfrac23S_1')],
+          [b('Reflection interchanges the bounds and introduces a minus sign in the differential. Reversing the new limits removes that sign. The last sine integral equals one.',
+             'பிரதிபலிப்பு எல்லைகளை இடமாற்றி வகையீட்டில் எதிர்மக் குறியைத் தருகிறது. புதிய எல்லைகளின் வரிசையை மாற்றினால் அக்குறி நீங்கும். கடைசி சைன் தொகையீடு 1.')],
+          b('The integral is', 'தொகையீட்டு மதிப்பு',r'S_7=\dfrac{16}{35}')),
+        q('1-iii',[reduction,b('Double the angle before reducing the sixth power.',
+                                'ஆறாம் அடுக்கைக் குறைப்பதற்கு முன் கோணத்தை இரட்டிப்பாக்குக.',
+                                r't=2x,\quad dx=\dfrac12\,dt',
+                                r'I=\dfrac12 S_6=\dfrac12\dfrac56\dfrac34\dfrac12 S_0')],
+          [b('The original upper angle doubles to half pi. The change in width contributes the extra one half outside the standard sine integral.',
+             'மூல மேல் கோணம் இரட்டிப்பாகி அரைப் பை ஆகிறது. அகலத்தின் மாற்றத்தால் வழக்கமான சைன் தொகையீட்டிற்கு வெளியே கூடுதல் அரைக் காரணி கிடைக்கிறது.')],
+          b('The integral is', 'தொகையீட்டு மதிப்பு',r'I=\dfrac{5\pi}{64}')),
+        q('1-iv',[reduction,b('Triple the angle and reduce the fifth power.',
+                               'கோணத்தை மூன்று மடங்காக்கி ஐந்தாம் அடுக்கைக் குறைக்கவும்.',
+                               r't=3x,\quad dx=\dfrac13\,dt',
+                               r'I=\dfrac13S_5=\dfrac13\dfrac45\dfrac23 S_1')],
+          [b('The new upper limit is half pi and the increment is three times the old increment. The inverse factor remains outside the integral. The odd exponent reduces to the first power.',
+             'புதிய மேல் எல்லை அரைப் பை. புதிய அதிகரிப்பு பழைய அதிகரிப்பின் மூன்று மடங்கு. அதன் தலைகீழிக் காரணி தொகையீட்டிற்கு வெளியே இருக்கும். ஒற்றைப்படை அடுக்கு முதல் அடுக்கு வரை குறைகிறது.')],
+          b('The integral is', 'தொகையீட்டு மதிப்பு',r'I=\dfrac8{45}')),
+        q('1-v',[b('Reduce the sine exponent, or write its square as one minus cosine squared.',
+                   'சைன் அடுக்கைக் குறைக்கவும் அல்லது அதன் வர்க்கத்தை 1 கழித்தல் கொசைன் வர்க்கம் என எழுதுக.',
+                   r'\sin^2x\cos^4x=\cos^4x-\cos^6x',
+                   r'C_6=\dfrac56 C_4,\quad C_4=\dfrac34\dfrac12\dfrac\pi2')],
+          [b(r'«C_n» denotes the integral of the nth cosine power on the quarter period. It obeys the same recurrence as the sine power by reflection. Subtracting leaves one sixth of the fourth-power integral.',
+             r'«C_n» என்பது கால் அலைவுக் கால இடைவெளியில் கொசைனின் n-ஆம் அடுக்குத் தொகையீடு. பிரதிபலிப்பால் சைன் அடுக்கின் அதே குறைப்புச் சூத்திரம் பொருந்தும். கழித்தபின் நான்காம் அடுக்குத் தொகையீட்டின் ஆறில் ஒரு பங்கு எஞ்சும்.')],
+          b('The integral is', 'தொகையீட்டு மதிப்பு',r'I=\dfrac16 C_4=\dfrac\pi{32}')),
+        q('1-vi',[reduction,b('Divide the angle by four and use the seventh-power reduction.',
+                               'கோணத்தை நான்கால் வகுத்து ஏழாம் அடுக்கின் குறைப்பைப் பயன்படுத்துக.',
+                               r't=x/4,\quad dx=4\,dt',
+                               r'I=4S_7=4\cdot\dfrac67\dfrac45\dfrac23 S_1')],
+          [b('At the upper endpoint the new angle is half pi. Each new unit of angle corresponds to four original units, so multiply the standard integral by four.',
+             'மேல் முனையில் புதிய கோணம் அரைப் பை. புதிய கோணத்தின் ஓர் அலகு பழைய கோணத்தின் நான்கு அலகுகளுக்குச் சமம். எனவே வழக்கமான தொகையீட்டை நான்கால் பெருக்குக.')],
+          b('The integral is', 'தொகையீட்டு மதிப்பு',r'I=\dfrac{64}{35}')),
+        q('1-vii',[b('Keep one sine for the differential and use cosine as the new variable.',
+                     'வகையீட்டிற்கு ஒரு சைனை வைத்துக் கொசைனைப் புதிய மாறியாகப் பயன்படுத்துக.',
+                     r'u=\cos\theta,\quad du=-\sin\theta\,d\theta',
+                     r'I=\int_0^1(u^5-u^7)\,du')],
+          [b('The remaining sine square becomes one minus u squared. The minus sign in the differential reverses the bounds from one to zero into zero to one.',
+             'எஞ்சிய சைன் வர்க்கம் 1 கழித்தல் u வர்க்கம் ஆகிறது. வகையீட்டின் எதிர்மக் குறி 1 முதல் பூச்சியம் வரையான எல்லைகளை மாற்றிப் பூச்சியம் முதல் 1 வரை ஆக்குகிறது.')],
+          b('The integral is', 'தொகையீட்டு மதிப்பு',r'I=\dfrac16-\dfrac18=\dfrac1{24}')),
+        q('1-viii',[b('Use the reduction formula for products of complementary powers.',
+                      'நிரப்புக் காரணிகளின் அடுக்குப் பெருக்கலுக்கான குறைப்புச் சூத்திரத்தைப் பயன்படுத்துக.',
+                      r'\int_0^1 x^m(1-x)^n\,dx=\dfrac{m!\,n!}{(m+n+1)!}',
+                      r'm=2,\quad n=3')],
+          [b('The formula applies here because both powers are nonnegative integers. It follows by integrating by parts until one exponent is zero. Expanding the cube first and integrating each term gives the same result.',
+             'இரு அடுக்குகளும் குறையெண்ணல்லாத முழுக்கள் என்பதால் சூத்திரம் பொருந்தும். ஓர் அடுக்கு பூச்சியம் ஆகும் வரை பகுதித் தொகையிடுவதால் அது கிடைக்கிறது. கனத்தை முதலில் விரிவாக்கி உறுப்பு வாரியாகத் தொகையிட்டாலும் அதே மதிப்பு கிடைக்கும்.')],
+          b('The integral is', 'தொகையீட்டு மதிப்பு',r'I=\dfrac{2!\,3!}{6!}=\dfrac1{60}')),
+    ]

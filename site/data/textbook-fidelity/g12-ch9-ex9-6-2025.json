@@ -1,0 +1,118 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 9,
+  "exercise": "9.6",
+  "sourceReview": "Both printed pages visually checked, including the angle x/4 and upper bound 2π in part (vi).",
+  "questions": {
+    "1-i": {
+      "enPage": 120,
+      "taPage": 125,
+      "prompt": [
+        {
+          "en": "Evaluate the following.",
+          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "math": [
+            "\\int_0^{\\pi/2}\\sin^{10}x\\,dx"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 120,
+      "taPage": 125,
+      "prompt": [
+        {
+          "en": "Evaluate the following.",
+          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "math": [
+            "\\int_0^{\\pi/2}\\cos^7x\\,dx"
+          ]
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 120,
+      "taPage": 125,
+      "prompt": [
+        {
+          "en": "Evaluate the following.",
+          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "math": [
+            "\\int_0^{\\pi/4}\\sin^6(2x)\\,dx"
+          ]
+        }
+      ]
+    },
+    "1-iv": {
+      "enPage": 120,
+      "taPage": 125,
+      "prompt": [
+        {
+          "en": "Evaluate the following.",
+          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "math": [
+            "\\int_0^{\\pi/6}\\sin^5(3x)\\,dx"
+          ]
+        }
+      ]
+    },
+    "1-v": {
+      "enPage": 120,
+      "taPage": 125,
+      "prompt": [
+        {
+          "en": "Evaluate the following.",
+          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "math": [
+            "\\int_0^{\\pi/2}\\sin^2x\\cos^4x\\,dx"
+          ]
+        }
+      ]
+    },
+    "1-vi": {
+      "enPage": 120,
+      "taPage": 125,
+      "prompt": [
+        {
+          "en": "Evaluate the following.",
+          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "math": [
+            "\\int_0^{2\\pi}\\sin^7\\left(\\dfrac x4\\right)dx"
+          ]
+        }
+      ]
+    },
+    "1-vii": {
+      "enPage": 120,
+      "taPage": 125,
+      "prompt": [
+        {
+          "en": "Evaluate the following.",
+          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "math": [
+            "\\int_0^{\\pi/2}\\sin^3\\theta\\cos^5\\theta\\,d\\theta"
+          ]
+        }
+      ]
+    },
+    "1-viii": {
+      "enPage": 120,
+      "taPage": 125,
+      "prompt": [
+        {
+          "en": "Evaluate the following.",
+          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "math": [
+            "\\int_0^1x^2(1-x)^3\\,dx"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 9,
+  "exercise": "9.7",
+  "sourceReview": "Both printed pages visually checked, including the power of cosine, the positive parameter, and the value 32.",
+  "questions": {
+    "1-i": {
+      "enPage": 122,
+      "taPage": 127,
+      "prompt": [
+        {
+          "en": "Evaluate the following.",
+          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "math": [
+            "\\int_0^\\infty x^5e^{-3x}\\,dx"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 122,
+      "taPage": 127,
+      "prompt": [
+        {
+          "en": "Evaluate the following.",
+          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "math": [
+            "\\int_0^{\\pi/2}\\dfrac{e^{-\\tan x}}{\\cos^6x}\\,dx"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 122,
+      "taPage": 127,
+      "prompt": [
+        {
+          "en": "Find «\\alpha» under the given conditions.",
+          "ta": "கொடுத்த நிபந்தனைகளுக்கு «\\alpha»-இன் மதிப்பைக் காண்க.",
+          "math": [
+            "\\int_0^\\infty e^{-\\alpha x^2}x^3\\,dx=32",
+            "\\alpha>0"
+          ]
+        }
+      ]
+    }
+  }
+}
