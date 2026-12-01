@@ -207,7 +207,7 @@ jobs:
             # Hosted images can use mirror+file:/etc/apt/apt-mirrors.txt.
             for source in /etc/apt/sources.list /etc/apt/sources.list.d/ubuntu.sources /etc/apt/apt-mirrors.txt; do
               [ -f "$source" ] || continue
-              sudo sed -E -i 's|https?://([a-z0-9-]+\.ec2\.|azure\.)archive\.ubuntu\.com/ubuntu|https://archive.ubuntu.com/ubuntu|g' "$source"
+              sudo sed -E -i 's#https?://([a-z0-9-]+\.ec2\.|azure\.)archive\.ubuntu\.com/ubuntu#https://archive.ubuntu.com/ubuntu#g' "$source"
             done
             npx playwright install --with-deps --only-shell chromium webkit
           else
