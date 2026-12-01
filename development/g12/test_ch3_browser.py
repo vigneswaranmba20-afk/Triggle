@@ -108,7 +108,7 @@ def check_source(page, source, lang, width, overflows):
         expect(page.locator('.answer')).to_be_visible()
         expect(page.locator('.quick .katex')).not_to_have_count(0)
         expect(page.locator('.katex-error')).to_have_count(0)
-        for step, block in zip(page.locator('.prompt .step').all(), evidence['prompt'], strict=True):
+        for step, block in zip(page.locator('.prompt > .step').all(), evidence['prompt'], strict=True):
             parts = re.split(r'«([^»]+)»', block[lang])
             assert step.locator(':scope > p').all_text_contents() == [p for p in parts[::2] if p.strip()]
             assert step.locator('annotation[encoding="application/x-tex"]').all_text_contents() == parts[1::2] + block['math']
@@ -120,6 +120,11 @@ def check_source(page, source, lang, width, overflows):
             choices = page.locator('.options button')
             if source['exercise'] == '3.7' and (key == '8' or (key == '9' and lang == 'ta')):
                 expect(page.locator('.options button:disabled')).to_have_count(4)
+            if source['exercise'] == '5.6' and key == '6':
+                expect(page.locator('.options button:disabled')).to_have_count(4)
+            if source['exercise'] == '5.6' and key == '14':
+                choices.nth(2).tap()
+                expect(choices.nth(2)).to_have_class('good')
             if source['exercise'] == '4.6' and key == '10':
                 for index in (0, 3):
                     choices.nth(index).tap()

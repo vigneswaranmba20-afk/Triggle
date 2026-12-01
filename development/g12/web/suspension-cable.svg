@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 354 181" role="img" aria-labelledby="title">
+  <title id="title">Parabolic suspension cable</title>
+  <rect width="354" height="181" rx="12" fill="#fff"/>
+  <g fill="none" stroke-width="1.5">
+    <path stroke="#8293ab" d="M39 42v80m276-80v80M177 107v15"/>
+    <path stroke="#cbd5e1" d="M66.6 65.4V122m27.6-38.4V122m27.6-25.4V122m27.6-17.6V122m55.2-17.6V122m27.6-25.4V122m27.6-38.4V122m27.6-56.6V122"/>
+    <path stroke="#156da2" stroke-width="2.6" d="M39 42Q177 172 315 42"/>
+    <path stroke="#26384e" stroke-width="2.4" d="M26 122h302"/>
+    <path stroke="#596d83" d="M39 134v22m276-22v22M39 149h276"/>
+  </g>
+  <g fill="#1f3551" font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">
+    <text x="54" y="37">16</text>
+    <text x="177" y="92">3</text>
+    <text x="177" y="169">60</text>
+  </g>
+</svg>

@@ -1,0 +1,355 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 5,
+  "exercise": "5.2",
+  "sourceReview": "Compared both exercise page pairs and retained the source statement where more than one conic is possible.",
+  "questions": {
+    "1-i": {
+      "enPage": 196,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "Find the equation of the parabola in each of the cases given below: (i) focus «(4,0)» and directrix «x=-4».",
+          "ta": "பின்வரும் ஒவ்வொன்றிற்கும் பரவளையத்தின் சமன்பாடு காண்க: (i) குவியம் «(4,0)» மற்றும் இயக்குவரை «x=-4».",
+          "math": []
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 196,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "Find the equation of the parabola in each of the cases given below: (ii) passes through «(2,-3)» and symmetric about «y»-axis.",
+          "ta": "பின்வரும் ஒவ்வொன்றிற்கும் பரவளையத்தின் சமன்பாடு காண்க: (ii) «y»-அச்சுக்கு சமச்சீரானது மற்றும் «(2,-3)» வழிச்செல்வது.",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "The vertex is free to move along the symmetry axis. The printed key assumes vertex at the origin."
+    },
+    "1-iii": {
+      "enPage": 196,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "Find the equation of the parabola in each of the cases given below: (iii) vertex «(1,-2)» and focus «(4,-2)».",
+          "ta": "பின்வரும் ஒவ்வொன்றிற்கும் பரவளையத்தின் சமன்பாடு காண்க: (iii) முனை «(1,-2)» மற்றும் குவியம் «(4,-2)».",
+          "math": []
+        }
+      ]
+    },
+    "1-iv": {
+      "enPage": 196,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "Find the equation of the parabola in each of the cases given below: (iv) end points of latus rectum «(4,-8)» and «(4,8)».",
+          "ta": "பின்வரும் ஒவ்வொன்றிற்கும் பரவளையத்தின் சமன்பாடு காண்க: (iv) செவ்வகலத்தின் முனைகள் «(4,-8)» மற்றும் «(4,8)».",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "Both opening directions satisfy the printed chord endpoints."
+    },
+    "2-i": {
+      "enPage": 196,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "Find the equation of the ellipse in each of the cases given below: (i) foci «(\\pm3,0)», «e=\\dfrac12».",
+          "ta": "பின்வரும் ஒவ்வொன்றிற்குமான நீள்வட்டத்தின் சமன்பாடு காண்க: (i) குவியங்கள் «(\\pm3,0)» மற்றும் «e=\\dfrac12».",
+          "math": []
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 196,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "Find the equation of the ellipse in each of the cases given below: (ii) foci «(0,\\pm4)» and end points of major axis are «(0,\\pm5)».",
+          "ta": "பின்வரும் ஒவ்வொன்றிற்குமான நீள்வட்டத்தின் சமன்பாடு காண்க: (ii) குவியங்கள் «(0,\\pm4)» மற்றும் நெட்டச்சின் முனைகள் «(0,\\pm5)».",
+          "math": []
+        }
+      ]
+    },
+    "2-iii": {
+      "enPage": 196,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "Find the equation of the ellipse in each of the cases given below: (iii) length of latus rectum 8, eccentricity «e=\\dfrac35», centre «(0,0)» and major axis on «x»-axis.",
+          "ta": "பின்வரும் ஒவ்வொன்றிற்குமான நீள்வட்டத்தின் சமன்பாடு காண்க: (iii) செவ்வகல நீளம் 8, «e=\\dfrac35», மையம் «(0,0)» மற்றும் நெட்டச்சு «x»-அச்சு.",
+          "math": []
+        }
+      ]
+    },
+    "2-iv": {
+      "enPage": 196,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "Find the equation of the ellipse in each of the cases given below: (iv) length of latus rectum 4, distance between foci «4\\sqrt2», centre «(0,0)» and major axis as «y»-axis.",
+          "ta": "பின்வரும் ஒவ்வொன்றிற்குமான நீள்வட்டத்தின் சமன்பாடு காண்க: (iv) செவ்வகல நீளம் 4, குவியங்களுக்கிடையேயான தூரம் «4\\sqrt2», மையம் «(0,0)» மற்றும் நெட்டச்சு «y»-அச்சு.",
+          "math": []
+        }
+      ]
+    },
+    "3-i": {
+      "enPage": 196,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "Find the equation of the hyperbola in each of the cases given below: (i) foci «(\\pm2,0)», eccentricity «e=\\dfrac32».",
+          "ta": "பின்வரும் ஒவ்வொன்றிற்குமான அதிபரவளையத்தின் சமன்பாடு காண்க: (i) குவியங்கள் «(\\pm2,0)», «e=\\dfrac32».",
+          "math": []
+        }
+      ]
+    },
+    "3-ii": {
+      "enPage": 196,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "Find the equation of the hyperbola in each of the cases given below: (ii) Centre «(2,1)», one of the foci «(8,1)» and corresponding directrix «x=4».",
+          "ta": "பின்வரும் ஒவ்வொன்றிற்குமான அதிபரவளையத்தின் சமன்பாடு காண்க: (ii) மையம் «(2,1)», ஒரு குவியம் «(8,1)» மற்றும் இதற்கொத்த இயக்குவரை «x=4».",
+          "math": []
+        }
+      ]
+    },
+    "3-iii": {
+      "enPage": 196,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "Find the equation of the hyperbola in each of the cases given below: (iii) passing through «(5,-2)» and the transverse axis is along the «x» axis and of length 8 units.",
+          "ta": "பின்வரும் ஒவ்வொன்றிற்குமான அதிபரவளையத்தின் சமன்பாடு காண்க: (iii) «(5,-2)» வழிச்செல்வது மற்றும் குறுக்கச்சியின் நீளம் 8 அலகுகள், குறுக்கச்சு «x» அச்சு",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "The centre can lie anywhere on the x-axis subject to the through-point condition. The printed key uses the origin."
+    },
+    "4-i": {
+      "enPage": 197,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "Find the vertex, focus, equation of directrix and length of the latus rectum of the following: (i)",
+          "ta": "பின்வருவனவற்றிற்கான முனை, குவியம், இயக்குவரையின் சமன்பாடு மற்றும் செவ்வகல நீளம் காண்க: (i)",
+          "math": [
+            "y^2=16x"
+          ]
+        }
+      ]
+    },
+    "4-ii": {
+      "enPage": 197,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "Find the vertex, focus, equation of directrix and length of the latus rectum of the following: (ii)",
+          "ta": "பின்வருவனவற்றிற்கான முனை, குவியம், இயக்குவரையின் சமன்பாடு மற்றும் செவ்வகல நீளம் காண்க: (ii)",
+          "math": [
+            "x^2=24y"
+          ]
+        }
+      ]
+    },
+    "4-iii": {
+      "enPage": 197,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "Find the vertex, focus, equation of directrix and length of the latus rectum of the following: (iii)",
+          "ta": "பின்வருவனவற்றிற்கான முனை, குவியம், இயக்குவரையின் சமன்பாடு மற்றும் செவ்வகல நீளம் காண்க: (iii)",
+          "math": [
+            "y^2=-8x"
+          ]
+        }
+      ]
+    },
+    "4-iv": {
+      "enPage": 197,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "Find the vertex, focus, equation of directrix and length of the latus rectum of the following: (iv)",
+          "ta": "பின்வருவனவற்றிற்கான முனை, குவியம், இயக்குவரையின் சமன்பாடு மற்றும் செவ்வகல நீளம் காண்க: (iv)",
+          "math": [
+            "x^2-2x+8y+17=0"
+          ]
+        }
+      ]
+    },
+    "4-v": {
+      "enPage": 197,
+      "taPage": 214,
+      "prompt": [
+        {
+          "en": "Find the vertex, focus, equation of directrix and length of the latus rectum of the following: (v)",
+          "ta": "பின்வருவனவற்றிற்கான முனை, குவியம், இயக்குவரையின் சமன்பாடு மற்றும் செவ்வகல நீளம் காண்க: (v)",
+          "math": [
+            "y^2-4y-8x+12=0"
+          ]
+        }
+      ]
+    },
+    "5-i": {
+      "enPage": 197,
+      "taPage": 215,
+      "prompt": [
+        {
+          "en": "Identify the type of conic and find centre, foci, vertices, and directrices of each of the following: (i)",
+          "ta": "பின்வரும் சமன்பாடுகளின் கூம்புவளைவின் வகையைக் கண்டறிந்து அவற்றின் மையம், குவியங்கள், முனைகள் மற்றும் இயக்குவரைகள் காண்க: (i)",
+          "math": [
+            "\\dfrac{x^2}{25}+\\dfrac{y^2}9=1"
+          ]
+        }
+      ]
+    },
+    "5-ii": {
+      "enPage": 197,
+      "taPage": 215,
+      "prompt": [
+        {
+          "en": "Identify the type of conic and find centre, foci, vertices, and directrices of each of the following: (ii)",
+          "ta": "பின்வரும் சமன்பாடுகளின் கூம்புவளைவின் வகையைக் கண்டறிந்து அவற்றின் மையம், குவியங்கள், முனைகள் மற்றும் இயக்குவரைகள் காண்க: (ii)",
+          "math": [
+            "\\dfrac{x^2}3+\\dfrac{y^2}{10}=1"
+          ]
+        }
+      ]
+    },
+    "5-iii": {
+      "enPage": 197,
+      "taPage": 215,
+      "prompt": [
+        {
+          "en": "Identify the type of conic and find centre, foci, vertices, and directrices of each of the following: (iii)",
+          "ta": "பின்வரும் சமன்பாடுகளின் கூம்புவளைவின் வகையைக் கண்டறிந்து அவற்றின் மையம், குவியங்கள், முனைகள் மற்றும் இயக்குவரைகள் காண்க: (iii)",
+          "math": [
+            "\\dfrac{x^2}{25}-\\dfrac{y^2}{144}=1"
+          ]
+        }
+      ]
+    },
+    "5-iv": {
+      "enPage": 197,
+      "taPage": 215,
+      "prompt": [
+        {
+          "en": "Identify the type of conic and find centre, foci, vertices, and directrices of each of the following: (iv)",
+          "ta": "பின்வரும் சமன்பாடுகளின் கூம்புவளைவின் வகையைக் கண்டறிந்து அவற்றின் மையம், குவியங்கள், முனைகள் மற்றும் இயக்குவரைகள் காண்க: (iv)",
+          "math": [
+            "\\dfrac{y^2}{16}-\\dfrac{x^2}9=1"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "enPage": 197,
+      "taPage": 215,
+      "prompt": [
+        {
+          "en": "Prove that the length of the latus rectum of the hyperbola «\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1» is «\\dfrac{2b^2}a».",
+          "ta": "«\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1» என்ற அதிபரவளையத்தின் செவ்வகல நீளம் «\\dfrac{2b^2}a» என நிறுவுக.",
+          "math": []
+        }
+      ]
+    },
+    "7": {
+      "enPage": 197,
+      "taPage": 215,
+      "prompt": [
+        {
+          "en": "Show that the absolute value of difference of the focal distances of any point «P» on the hyperbola is the length of its transverse axis.",
+          "ta": "அதிபரவளையத்தின் மீதுள்ள புள்ளி «P»-இலிருந்து அதன் குவியத்தூரங்களின் வித்தியாசத்தின் மட்டு மதிப்பு குறுக்கச்சின் நீளத்திற்குச் சமம் என நிறுவுக.",
+          "math": []
+        }
+      ]
+    },
+    "8-i": {
+      "enPage": 197,
+      "taPage": 215,
+      "prompt": [
+        {
+          "en": "Identify the type of conic and find centre, foci, vertices, and directrices of each of the following : (i)",
+          "ta": "பின்வரும் சமன்பாடுகளின் கூம்பு வளைவின் வகையைக் கண்டறிந்து அவற்றின் மையம், குவியங்கள், முனைகள் மற்றும் இயக்குவரைகளைக் காண்க: (i)",
+          "math": [
+            "\\dfrac{(x-3)^2}{225}+\\dfrac{(y-4)^2}{289}=1"
+          ]
+        }
+      ]
+    },
+    "8-ii": {
+      "enPage": 197,
+      "taPage": 215,
+      "prompt": [
+        {
+          "en": "Identify the type of conic and find centre, foci, vertices, and directrices of each of the following : (ii)",
+          "ta": "பின்வரும் சமன்பாடுகளின் கூம்பு வளைவின் வகையைக் கண்டறிந்து அவற்றின் மையம், குவியங்கள், முனைகள் மற்றும் இயக்குவரைகளைக் காண்க: (ii)",
+          "math": [
+            "\\dfrac{(x+1)^2}{100}+\\dfrac{(y-2)^2}{64}=1"
+          ]
+        }
+      ]
+    },
+    "8-iii": {
+      "enPage": 197,
+      "taPage": 215,
+      "prompt": [
+        {
+          "en": "Identify the type of conic and find centre, foci, vertices, and directrices of each of the following : (iii)",
+          "ta": "பின்வரும் சமன்பாடுகளின் கூம்பு வளைவின் வகையைக் கண்டறிந்து அவற்றின் மையம், குவியங்கள், முனைகள் மற்றும் இயக்குவரைகளைக் காண்க: (iii)",
+          "math": [
+            "\\dfrac{(x+3)^2}{225}-\\dfrac{(y-4)^2}{64}=1"
+          ]
+        }
+      ]
+    },
+    "8-iv": {
+      "enPage": 197,
+      "taPage": 215,
+      "prompt": [
+        {
+          "en": "Identify the type of conic and find centre, foci, vertices, and directrices of each of the following : (iv)",
+          "ta": "பின்வரும் சமன்பாடுகளின் கூம்பு வளைவின் வகையைக் கண்டறிந்து அவற்றின் மையம், குவியங்கள், முனைகள் மற்றும் இயக்குவரைகளைக் காண்க: (iv)",
+          "math": [
+            "\\dfrac{(y-2)^2}{25}-\\dfrac{(x+1)^2}{16}=1"
+          ]
+        }
+      ]
+    },
+    "8-v": {
+      "enPage": 197,
+      "taPage": 215,
+      "prompt": [
+        {
+          "en": "Identify the type of conic and find centre, foci, vertices, and directrices of each of the following : (v)",
+          "ta": "பின்வரும் சமன்பாடுகளின் கூம்பு வளைவின் வகையைக் கண்டறிந்து அவற்றின் மையம், குவியங்கள், முனைகள் மற்றும் இயக்குவரைகளைக் காண்க: (v)",
+          "math": [
+            "\\begin{aligned}&18x^2+12y^2-144x\\\\ &\\quad{}+48y+120=0\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "8-vi": {
+      "enPage": 197,
+      "taPage": 215,
+      "prompt": [
+        {
+          "en": "Identify the type of conic and find centre, foci, vertices, and directrices of each of the following : (vi)",
+          "ta": "பின்வரும் சமன்பாடுகளின் கூம்பு வளைவின் வகையைக் கண்டறிந்து அவற்றின் மையம், குவியங்கள், முனைகள் மற்றும் இயக்குவரைகளைக் காண்க: (vi)",
+          "math": [
+            "9x^2-y^2-36x-6y+18=0"
+          ]
+        }
+      ]
+    }
+  }
+}

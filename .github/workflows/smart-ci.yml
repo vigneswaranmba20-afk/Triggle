@@ -297,6 +297,12 @@ jobs:
           python development/g12/test_ch4_ex4_4.py
           python development/g12/test_ch4_ex4_5.py
           python development/g12/test_ch4_ex4_6.py
+          python development/g12/test_ch5_ex5_1.py
+          python development/g12/test_ch5_ex5_2.py
+          python development/g12/test_ch5_ex5_3.py
+          python development/g12/test_ch5_ex5_4.py
+          python development/g12/test_ch5_ex5_5.py
+          python development/g12/test_ch5_ex5_6.py
           python development/g12/audit_sources.py
           mkdir -p /tmp/samacheer-release/site /tmp/samacheer-release/dashboard /tmp/g12-screenshots
           cp -a site/. /tmp/samacheer-release/site/
@@ -311,6 +317,7 @@ jobs:
           python development/g12/test_ch2_browser.py /tmp/samacheer-release/site/g12-preview /tmp/g12-screenshots
           python development/g12/test_ch3_browser.py /tmp/samacheer-release/site/g12-preview
           python development/g12/test_ch4_browser.py /tmp/samacheer-release/site/g12-preview
+          python development/g12/test_ch5_browser.py /tmp/samacheer-release/site/g12-preview
           python development/g12/test_cache.py /tmp/samacheer-release/site/g12-preview
           python development/g12/test_workshop.py /tmp/samacheer-release/site/g12-preview /tmp/g12-screenshots
           python development/g12/test_home_entry.py /tmp/samacheer-release

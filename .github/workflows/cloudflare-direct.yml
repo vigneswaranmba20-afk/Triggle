@@ -261,6 +261,7 @@ jobs:
             if (( matching )); then
               python3 - <<'PY'
           import json, os, urllib.request, urllib.error, http.cookiejar
+          from pathlib import Path
 
           mode = (os.environ.get("G12_ACCESS_MODE") or "LOCKED").strip().upper()
           code = os.environ.get("G12_ACCESS_CODE", "")
@@ -305,8 +306,10 @@ jobs:
                   assert ust == 200, f"{base} unlock expected 200 got {ust}"
                   qst, qhdrs, qbody = req(f"{base}/site/g12-preview/questions.json", opener=opener)
                   assert qst == 200, f"{base} authenticated questions.json expected 200 got {qst}"
+                  expected = Path("cf-release/site/g12-preview/questions.json").read_bytes()
+                  assert qbody == expected, f"{base} protected release questions differ from the validated artifact"
                   rows = json.loads(qbody.decode("utf-8"))
-                  assert len(rows) == 339, f"{base} expected 339 questions got {len(rows)}"
+                  assert len(rows) == 432, f"{base} expected 432 questions got {len(rows)}"
                   qlower = {k.lower(): v for k, v in qhdrs.items()}
                   assert "no-store" in qlower.get("cache-control", "").lower()
                   assert "noindex" in qlower.get("x-robots-tag", "").lower()

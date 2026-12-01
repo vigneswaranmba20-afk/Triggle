@@ -42,7 +42,13 @@
       "g12-ch4-ex4.3": 10,
       "g12-ch4-ex4.4": 6,
       "g12-ch4-ex4.5": 20,
-      "g12-ch4-ex4.6": 20
+      "g12-ch4-ex4.6": 20,
+      "g12-ch5-ex5.1": 15,
+      "g12-ch5-ex5.2": 28,
+      "g12-ch5-ex5.3": 6,
+      "g12-ch5-ex5.4": 8,
+      "g12-ch5-ex5.5": 11,
+      "g12-ch5-ex5.6": 25
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -752,28 +758,31 @@
       "title": "Two Dimensional Analytical Geometry-II",
       "numberedQuestions": 69,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 0,
-      "knownAuthoredTerminalItems": 0,
+      "newlyAuthoredNumbered": 69,
+      "knownAuthoredTerminalItems": 93,
       "exercises": {
         "5.1": {
           "volume": 1,
           "enPdfStart": 190,
           "taPdfStart": 207,
           "numberedQuestions": 12,
-          "terminalItems": null,
+          "terminalItems": 15,
           "questions": {
-            "g12-ch5-ex5.1-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch5-ex5.1-q1": {"status": "new", "sourcePdf": {"en": 190, "ta": 207}},
+            "g12-ch5-ex5.1-q2": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q3": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q4": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q5": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q6": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q7": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q8": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q9": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}, "diagram": "verified_exact_tangent_normal_and_bilingual_mobile"},
+            "g12-ch5-ex5.1-q10": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q11-i": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}, "findings": ["Radius is zero. The point circle is treated as a degenerate case."]},
+            "g12-ch5-ex5.1-q11-ii": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q11-iii": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q11-iv": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q12": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}}
           }
         },
         "5.2": {
@@ -781,16 +790,36 @@
           "enPdfStart": 204,
           "taPdfStart": 222,
           "numberedQuestions": 8,
-          "terminalItems": null,
+          "terminalItems": 28,
           "questions": {
-            "g12-ch5-ex5.2-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.2-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.2-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.2-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.2-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.2-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.2-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.2-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch5-ex5.2-q1-i": {"status": "new", "sourcePdf": {"en": 204, "ta": 222}},
+            "g12-ch5-ex5.2-q1-ii": {"status": "new", "sourcePdf": {"en": 204, "ta": 222}, "findings": ["The vertex is free to move along the symmetry axis. The printed key assumes vertex at the origin."]},
+            "g12-ch5-ex5.2-q1-iii": {"status": "new", "sourcePdf": {"en": 204, "ta": 222}},
+            "g12-ch5-ex5.2-q1-iv": {"status": "new", "sourcePdf": {"en": 204, "ta": 222}, "findings": ["Both opening directions satisfy the printed chord endpoints."]},
+            "g12-ch5-ex5.2-q2-i": {"status": "new", "sourcePdf": {"en": 204, "ta": 222}},
+            "g12-ch5-ex5.2-q2-ii": {"status": "new", "sourcePdf": {"en": 204, "ta": 222}},
+            "g12-ch5-ex5.2-q2-iii": {"status": "new", "sourcePdf": {"en": 204, "ta": 222}},
+            "g12-ch5-ex5.2-q2-iv": {"status": "new", "sourcePdf": {"en": 204, "ta": 222}},
+            "g12-ch5-ex5.2-q3-i": {"status": "new", "sourcePdf": {"en": 204, "ta": 222}},
+            "g12-ch5-ex5.2-q3-ii": {"status": "new", "sourcePdf": {"en": 204, "ta": 222}},
+            "g12-ch5-ex5.2-q3-iii": {"status": "new", "sourcePdf": {"en": 204, "ta": 222}, "findings": ["The centre can lie anywhere on the x-axis subject to the through-point condition. The printed key uses the origin."]},
+            "g12-ch5-ex5.2-q4-i": {"status": "new", "sourcePdf": {"en": 205, "ta": 222}},
+            "g12-ch5-ex5.2-q4-ii": {"status": "new", "sourcePdf": {"en": 205, "ta": 222}},
+            "g12-ch5-ex5.2-q4-iii": {"status": "new", "sourcePdf": {"en": 205, "ta": 222}},
+            "g12-ch5-ex5.2-q4-iv": {"status": "new", "sourcePdf": {"en": 205, "ta": 222}},
+            "g12-ch5-ex5.2-q4-v": {"status": "new", "sourcePdf": {"en": 205, "ta": 222}},
+            "g12-ch5-ex5.2-q5-i": {"status": "new", "sourcePdf": {"en": 205, "ta": 223}},
+            "g12-ch5-ex5.2-q5-ii": {"status": "new", "sourcePdf": {"en": 205, "ta": 223}},
+            "g12-ch5-ex5.2-q5-iii": {"status": "new", "sourcePdf": {"en": 205, "ta": 223}},
+            "g12-ch5-ex5.2-q5-iv": {"status": "new", "sourcePdf": {"en": 205, "ta": 223}},
+            "g12-ch5-ex5.2-q6": {"status": "new", "sourcePdf": {"en": 205, "ta": 223}},
+            "g12-ch5-ex5.2-q7": {"status": "new", "sourcePdf": {"en": 205, "ta": 223}},
+            "g12-ch5-ex5.2-q8-i": {"status": "new", "sourcePdf": {"en": 205, "ta": 223}},
+            "g12-ch5-ex5.2-q8-ii": {"status": "new", "sourcePdf": {"en": 205, "ta": 223}},
+            "g12-ch5-ex5.2-q8-iii": {"status": "new", "sourcePdf": {"en": 205, "ta": 223}},
+            "g12-ch5-ex5.2-q8-iv": {"status": "new", "sourcePdf": {"en": 205, "ta": 223}},
+            "g12-ch5-ex5.2-q8-v": {"status": "new", "sourcePdf": {"en": 205, "ta": 223}},
+            "g12-ch5-ex5.2-q8-vi": {"status": "new", "sourcePdf": {"en": 205, "ta": 223}}
           }
         },
         "5.3": {
@@ -798,14 +827,14 @@
           "enPdfStart": 207,
           "taPdfStart": 225,
           "numberedQuestions": 6,
-          "terminalItems": null,
+          "terminalItems": 6,
           "questions": {
-            "g12-ch5-ex5.3-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.3-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.3-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.3-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.3-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.3-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch5-ex5.3-q1": {"status": "new", "sourcePdf": {"en": 207, "ta": 225}},
+            "g12-ch5-ex5.3-q2": {"status": "new", "sourcePdf": {"en": 207, "ta": 225}},
+            "g12-ch5-ex5.3-q3": {"status": "new", "sourcePdf": {"en": 207, "ta": 225}},
+            "g12-ch5-ex5.3-q4": {"status": "new", "sourcePdf": {"en": 207, "ta": 225}},
+            "g12-ch5-ex5.3-q5": {"status": "new", "sourcePdf": {"en": 207, "ta": 225}},
+            "g12-ch5-ex5.3-q6": {"status": "new", "sourcePdf": {"en": 207, "ta": 225}}
           }
         },
         "5.4": {
@@ -813,16 +842,16 @@
           "enPdfStart": 214,
           "taPdfStart": 233,
           "numberedQuestions": 8,
-          "terminalItems": null,
+          "terminalItems": 8,
           "questions": {
-            "g12-ch5-ex5.4-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.4-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.4-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.4-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.4-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.4-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.4-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.4-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch5-ex5.4-q1": {"status": "new", "sourcePdf": {"en": 214, "ta": 233}},
+            "g12-ch5-ex5.4-q2": {"status": "new", "sourcePdf": {"en": 214, "ta": 233}},
+            "g12-ch5-ex5.4-q3": {"status": "new", "sourcePdf": {"en": 214, "ta": 233}},
+            "g12-ch5-ex5.4-q4": {"status": "new", "sourcePdf": {"en": 215, "ta": 233}},
+            "g12-ch5-ex5.4-q5": {"status": "new", "sourcePdf": {"en": 215, "ta": 233}},
+            "g12-ch5-ex5.4-q6": {"status": "new", "sourcePdf": {"en": 215, "ta": 233}},
+            "g12-ch5-ex5.4-q7": {"status": "new", "sourcePdf": {"en": 215, "ta": 233}, "findings": ["The unique intersection requires distinct parameters."]},
+            "g12-ch5-ex5.4-q8": {"status": "new", "sourcePdf": {"en": 215, "ta": 233}, "findings": ["At the vertex the normal meets the parabola only once."]}
           }
         },
         "5.5": {
@@ -830,18 +859,19 @@
           "enPdfStart": 222,
           "taPdfStart": 241,
           "numberedQuestions": 10,
-          "terminalItems": null,
+          "terminalItems": 11,
           "questions": {
-            "g12-ch5-ex5.5-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.5-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.5-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.5-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.5-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.5-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.5-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.5-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.5-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.5-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch5-ex5.5-q1": {"status": "new", "sourcePdf": {"en": 222, "ta": 241}},
+            "g12-ch5-ex5.5-q2": {"status": "new", "sourcePdf": {"en": 222, "ta": 241}, "findings": ["The English question says approximately 5 m while Tamil gives 5 m. At nominal height 5 m the minimum width is exactly 80/3 m. The printed 26.6 m falls below that minimum."]},
+            "g12-ch5-ex5.5-q3": {"status": "new", "sourcePdf": {"en": 222, "ta": 241}},
+            "g12-ch5-ex5.5-q4-a": {"status": "new", "sourcePdf": {"en": 222, "ta": 241}},
+            "g12-ch5-ex5.5-q4-b": {"status": "new", "sourcePdf": {"en": 222, "ta": 241}},
+            "g12-ch5-ex5.5-q5": {"status": "new", "sourcePdf": {"en": 222, "ta": 241}, "diagram": "verified_textbook_geometry_and_bilingual_mobile"},
+            "g12-ch5-ex5.5-q6": {"status": "new", "sourcePdf": {"en": 222, "ta": 242}, "supplementalSourcePdf": {"ta": 241}, "findings": ["The English key says 148.91 m for the base diameter. The exact equation evaluates to about 148.98 m."], "diagram": "verified_textbook_geometry_and_bilingual_mobile"},
+            "g12-ch5-ex5.5-q7": {"status": "new", "sourcePdf": {"en": 223, "ta": 242}, "findings": ["Tamil explicitly asks for a proof that the locus is an ellipse. English states this as a given."]},
+            "g12-ch5-ex5.5-q8": {"status": "new", "sourcePdf": {"en": 223, "ta": 242}},
+            "g12-ch5-ex5.5-q9": {"status": "new", "sourcePdf": {"en": 223, "ta": 242}},
+            "g12-ch5-ex5.5-q10": {"status": "new", "sourcePdf": {"en": 223, "ta": 242}, "findings": ["The key gives the full hyperbola equation. The signed distance condition selects the branch nearer A."]}
           }
         },
         "5.6": {
@@ -849,33 +879,33 @@
           "enPdfStart": 223,
           "taPdfStart": 242,
           "numberedQuestions": 25,
-          "terminalItems": null,
+          "terminalItems": 25,
           "questions": {
-            "g12-ch5-ex5.6-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q16": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q17": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q18": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q19": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q20": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q21": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q22": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q23": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q24": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q25": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch5-ex5.6-q1": {"status": "new", "sourcePdf": {"en": 223, "ta": 242}},
+            "g12-ch5-ex5.6-q2": {"status": "new", "sourcePdf": {"en": 223, "ta": 243}},
+            "g12-ch5-ex5.6-q3": {"status": "new", "sourcePdf": {"en": 223, "ta": 243}},
+            "g12-ch5-ex5.6-q4": {"status": "new", "sourcePdf": {"en": 223, "ta": 243}},
+            "g12-ch5-ex5.6-q5": {"status": "new", "sourcePdf": {"en": 223, "ta": 243}},
+            "g12-ch5-ex5.6-q6": {"status": "new", "sourcePdf": {"en": 223, "ta": 243}, "findings": ["The equations bound a rectangle, not a square. The English prompt asks for its inscribed circle centre. Tamil asks for a radius but gives ordered-pair options. Neither edition has a valid answer as printed."]},
+            "g12-ch5-ex5.6-q7": {"status": "new", "sourcePdf": {"en": 224, "ta": 243}},
+            "g12-ch5-ex5.6-q8": {"status": "new", "sourcePdf": {"en": 224, "ta": 243}},
+            "g12-ch5-ex5.6-q9": {"status": "new", "sourcePdf": {"en": 224, "ta": 243}},
+            "g12-ch5-ex5.6-q10": {"status": "new", "sourcePdf": {"en": 224, "ta": 243}},
+            "g12-ch5-ex5.6-q11": {"status": "new", "sourcePdf": {"en": 224, "ta": 243}},
+            "g12-ch5-ex5.6-q12": {"status": "new", "sourcePdf": {"en": 224, "ta": 243}},
+            "g12-ch5-ex5.6-q13": {"status": "new", "sourcePdf": {"en": 224, "ta": 244}},
+            "g12-ch5-ex5.6-q14": {"status": "new", "sourcePdf": {"en": 224, "ta": 244}, "findings": ["The Tamil prompt calls the displayed hyperbola an ellipse. The displayed minus sign determines the hyperbola."]},
+            "g12-ch5-ex5.6-q15": {"status": "new", "sourcePdf": {"en": 224, "ta": 244}, "findings": ["The Tamil prompt asks for an ellipse. A general ellipse is not uniquely specified, while the listed options are circles and uniquely determine the intended circle."]},
+            "g12-ch5-ex5.6-q16": {"status": "new", "sourcePdf": {"en": 225, "ta": 244}},
+            "g12-ch5-ex5.6-q17": {"status": "new", "sourcePdf": {"en": 225, "ta": 244}},
+            "g12-ch5-ex5.6-q18": {"status": "new", "sourcePdf": {"en": 225, "ta": 244}},
+            "g12-ch5-ex5.6-q19": {"status": "new", "sourcePdf": {"en": 225, "ta": 244}},
+            "g12-ch5-ex5.6-q20": {"status": "new", "sourcePdf": {"en": 225, "ta": 245}},
+            "g12-ch5-ex5.6-q21": {"status": "new", "sourcePdf": {"en": 225, "ta": 245}},
+            "g12-ch5-ex5.6-q22": {"status": "new", "sourcePdf": {"en": 225, "ta": 245}},
+            "g12-ch5-ex5.6-q23": {"status": "new", "sourcePdf": {"en": 225, "ta": 245}},
+            "g12-ch5-ex5.6-q24": {"status": "new", "sourcePdf": {"en": 225, "ta": 245}},
+            "g12-ch5-ex5.6-q25": {"status": "new", "sourcePdf": {"en": 225, "ta": 245}}
           }
         }
       }
@@ -1929,12 +1959,32 @@
       }
     }
   },
+  "releaseEvidence": [
+    {
+      "commit": "197cf364dae2a8b4266a8fff8141d38d9dde5108",
+      "pullRequest": 516,
+      "deploymentRun": 46589064827,
+      "exercises": ["3.1", "3.2", "3.3", "3.4", "3.5", "3.6", "3.7"],
+      "integration": "merged_main",
+      "deployment": "cloudflare_reviewer_release_verified",
+      "liveVerification": "authenticated_payload_count_and_access_gate_verified",
+      "authenticatedReleaseRecords": 258
+    },
+    {
+      "commit": "c2871ac741b71f3ff62f2f52d4cb6cdfe6bd43dd",
+      "pullRequest": 517,
+      "integration": "merged_main",
+      "qualityRun": 46587291241,
+      "deployment": "main_quality_run_pending",
+      "exercises": ["4.1", "4.2", "4.3", "4.4", "4.5", "4.6"]
+    }
+  ],
   "resume": {
-    "exercise": "5.1",
-    "questionId": "g12-ch5-ex5.1-q1",
+    "exercise": "6.1",
+    "questionId": "g12-ch6-ex6.1-q1",
     "volume": 1,
-    "enPdfStart": 190,
-    "taPdfStart": 207,
-    "instruction": "Inspect both Exercise 5.1 page images and enumerate labelled subparts, then verify conic geometry and any required figures independently. Resolve Chapter 2–4 editorial findings before certifying bilingual completion."
+    "enPdfStart": 239,
+    "taPdfStart": 259,
+    "instruction": "Compare both printed exercise pages, enumerate all labelled parts and verify product of vectors, areas and volumes from exact vector arithmetic."
   }
 }
