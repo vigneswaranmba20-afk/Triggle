@@ -693,7 +693,8 @@
       "main": 8,
       "mcq": 0,
       "enPdf": 158,
-      "taPdf": 166
+      "taPdf": 166,
+      "terminal": 9
     },
     {
       "exercise": "10.4",
@@ -701,7 +702,8 @@
       "main": 8,
       "mcq": 0,
       "enPdf": 161,
-      "taPdf": 170
+      "taPdf": 170,
+      "terminal": 10
     },
     {
       "exercise": "10.5",
@@ -709,7 +711,8 @@
       "main": 4,
       "mcq": 0,
       "enPdf": 165,
-      "taPdf": 174
+      "taPdf": 174,
+      "terminal": 13
     },
     {
       "exercise": "10.6",
@@ -717,7 +720,8 @@
       "main": 8,
       "mcq": 0,
       "enPdf": 169,
-      "taPdf": 179
+      "taPdf": 179,
+      "terminal": 8
     },
     {
       "exercise": "10.7",
@@ -725,7 +729,8 @@
       "main": 15,
       "mcq": 0,
       "enPdf": 173,
-      "taPdf": 183
+      "taPdf": 183,
+      "terminal": 15
     },
     {
       "exercise": "10.8",
@@ -733,7 +738,8 @@
       "main": 10,
       "mcq": 0,
       "enPdf": 178,
-      "taPdf": 188
+      "taPdf": 188,
+      "terminal": 12
     },
     {
       "exercise": "10.9",
@@ -741,7 +747,8 @@
       "main": 25,
       "mcq": 25,
       "enPdf": 179,
-      "taPdf": 189
+      "taPdf": 189,
+      "terminal": 25
     },
     {
       "exercise": "11.1",
