@@ -1,0 +1,240 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 7,
+  "exercise": "7.1",
+  "sourceReview": "Compared printed pages 8–9 in both Volume II editions and checked the complete radicand 3x in Question 5.",
+  "questions": {
+    "1-i": {
+      "enPage": 8,
+      "taPage": 8,
+      "prompt": [
+        {
+          "en": "A particle moves along a straight line. After «t» seconds its distance from the origin is «s=2t^2+3t» metres.",
+          "ta": "ஆதிப்புள்ளியிலிருந்து «t» வினாடிகளுக்குப் பிறகு ஒரு துகள் உள்ள தூரத்தின் அளவு «s=2t^2+3t» மீட்டர் எனும்படி நேர்க்கோட்டில் ஒரு துகள் நகர்கிறது.",
+          "math": []
+        },
+        {
+          "en": "(i) Find the average velocity between «t=3» and «t=6» seconds.",
+          "ta": "(i) «t=3», «t=6» வினாடிகளுக்கிடையே உள்ள சராசரி திசைவேகம் என்ன?",
+          "math": []
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 8,
+      "taPage": 8,
+      "prompt": [
+        {
+          "en": "A particle moves along a straight line. After «t» seconds its distance from the origin is «s=2t^2+3t» metres.",
+          "ta": "ஆதிப்புள்ளியிலிருந்து «t» வினாடிகளுக்குப் பிறகு ஒரு துகள் உள்ள தூரத்தின் அளவு «s=2t^2+3t» மீட்டர் எனும்படி நேர்க்கோட்டில் ஒரு துகள் நகர்கிறது.",
+          "math": []
+        },
+        {
+          "en": "(ii) Find the instantaneous velocities at «t=3» and «t=6» seconds.",
+          "ta": "(ii) «t=3», «t=6» ஆகிய இரு கணங்களிலும் திசைவேகம் என்ன?",
+          "math": []
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 8,
+      "taPage": 8,
+      "prompt": [
+        {
+          "en": "A camera is accidentally knocked off a cliff 400 ft high. It falls a distance «s=16t^2» in «t» seconds.",
+          "ta": "400 அடி உயர மலை உச்சி முகட்டிலிருந்து தவறுதலாக ஒரு புகைப்படக் கருவி விழுகிறது. «t» வினாடிகளில் புகைப்படக் கருவி விழும் தூரம் «s=16t^2» ஆகும்.",
+          "math": []
+        },
+        {
+          "en": "(i) How long does the camera fall before hitting the ground?",
+          "ta": "(i) தரையைத் தொடும் முன்னர் புகைப்படக் கருவி விழ எடுத்துக்கொண்ட நேரம் என்ன?",
+          "math": []
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 8,
+      "taPage": 8,
+      "prompt": [
+        {
+          "en": "A camera is accidentally knocked off a cliff 400 ft high. It falls a distance «s=16t^2» in «t» seconds.",
+          "ta": "400 அடி உயர மலை உச்சி முகட்டிலிருந்து தவறுதலாக ஒரு புகைப்படக் கருவி விழுகிறது. «t» வினாடிகளில் புகைப்படக் கருவி விழும் தூரம் «s=16t^2» ஆகும்.",
+          "math": []
+        },
+        {
+          "en": "(ii) Find the average velocity during the last 2 seconds of its fall.",
+          "ta": "(ii) கீழே விழுந்த இறுதி 2 வினாடிகளில் புகைப்படக் கருவியின் சராசரி திசைவேகம் என்ன?",
+          "math": []
+        }
+      ]
+    },
+    "2-iii": {
+      "enPage": 8,
+      "taPage": 8,
+      "prompt": [
+        {
+          "en": "A camera is accidentally knocked off a cliff 400 ft high. It falls a distance «s=16t^2» in «t» seconds.",
+          "ta": "400 அடி உயர மலை உச்சி முகட்டிலிருந்து தவறுதலாக ஒரு புகைப்படக் கருவி விழுகிறது. «t» வினாடிகளில் புகைப்படக் கருவி விழும் தூரம் «s=16t^2» ஆகும்.",
+          "math": []
+        },
+        {
+          "en": "(iii) Find its instantaneous velocity when it hits the ground.",
+          "ta": "(iii) தரையைத் தொடும்போது புகைப்படக் கருவியின் கணப்பொழுது திசைவேகம் என்ன?",
+          "math": []
+        }
+      ]
+    },
+    "3-i": {
+      "enPage": 8,
+      "taPage": 8,
+      "prompt": [
+        {
+          "en": "A particle moves along a line according to «s(t)=2t^3-9t^2+12t-4», where «t\\geq0».",
+          "ta": "«s(t)=2t^3-9t^2+12t-4», இங்கு «t\\geq0» எனும் விதிப்படி ஒரு கோட்டில் ஒரு துகள் நகர்கிறது.",
+          "math": []
+        },
+        {
+          "en": "(i) At what times does the particle change direction?",
+          "ta": "(i) எந்நேரங்களில் துகளின் திசை மாறுகின்றது?",
+          "math": []
+        }
+      ]
+    },
+    "3-ii": {
+      "enPage": 8,
+      "taPage": 8,
+      "prompt": [
+        {
+          "en": "A particle moves along a line according to «s(t)=2t^3-9t^2+12t-4», where «t\\geq0».",
+          "ta": "«s(t)=2t^3-9t^2+12t-4», இங்கு «t\\geq0» எனும் விதிப்படி ஒரு கோட்டில் ஒரு துகள் நகர்கிறது.",
+          "math": []
+        },
+        {
+          "en": "(ii) Find the total distance travelled in the first 4 seconds.",
+          "ta": "(ii) முதல் 4 வினாடிகளில் துகள் பயணித்த தூரம் என்ன?",
+          "math": []
+        }
+      ]
+    },
+    "3-iii": {
+      "enPage": 8,
+      "taPage": 8,
+      "prompt": [
+        {
+          "en": "A particle moves along a line according to «s(t)=2t^3-9t^2+12t-4», where «t\\geq0».",
+          "ta": "«s(t)=2t^3-9t^2+12t-4», இங்கு «t\\geq0» எனும் விதிப்படி ஒரு கோட்டில் ஒரு துகள் நகர்கிறது.",
+          "math": []
+        },
+        {
+          "en": "(iii) Find the acceleration each time velocity is zero.",
+          "ta": "(iii) திசைவேகம் பூச்சிய மதிப்பை அடையும் நேரங்களில் எல்லாம் துகளின் முடுக்கத்தைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "4": {
+      "enPage": 8,
+      "taPage": 8,
+      "prompt": [
+        {
+          "en": "The volume of a cube of side «x» is «V=x^3». Find the rate of change of volume with respect to «x» at «x=5» units.",
+          "ta": "«x» பக்க அளவு கொண்ட கனசதுரத்தின் கன அளவு «V=x^3» எனில் «x=5» அலகுகளாக இருக்கும்போது «x»-ஐப் பொறுத்து கன அளவின் மாறுவீதத்தைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "5": {
+      "enPage": 8,
+      "taPage": 8,
+      "prompt": [
+        {
+          "en": "The mass «m(x)» in kilograms of a thin rod of length «x» metres is «m(x)=\\sqrt{3x}». Find the rate of change of mass with respect to length at «x=3» and «x=27» metres.",
+          "ta": "«x» மீட்டர் நீளமுள்ள மெல்லிய கோலின் நிறை «m(x)» கிலோகிராமில் «m(x)=\\sqrt{3x}» எனக் கொடுக்கப்பட்டுள்ளது. «x=3», «x=27» மீட்டராக இருக்கும்போது நீளத்தைப் பொறுத்து நிறையின் மாறுவீதத்தைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "6": {
+      "enPage": 8,
+      "taPage": 9,
+      "prompt": [
+        {
+          "en": "A dropped stone produces concentric ripples in a pond. Their outer radius «r» increases at 2 cm per second. Find the rate of change of the disturbed area when the radius is 5 cm.",
+          "ta": "குளத்தில் விழுந்த கல்லினால் பொது மைய வட்டங்களாகச் சிற்றலைகள் ஏற்படுகின்றன. வெளிப்புறச் சிற்றலையின் ஆரம் «r» வினாடிக்கு 2 செ.மீ. வீதம் அதிகரிக்கிறது. ஆரம் 5 செ.மீ. எனும்போது கலங்கும் நீரின் பரப்பளவு மாறுவீதம் என்ன?",
+          "math": []
+        }
+      ]
+    },
+    "7": {
+      "enPage": 8,
+      "taPage": 9,
+      "prompt": [
+        {
+          "en": "A beacon on a ship anchored 5 km from a straight shore revolves once every 10 seconds. How fast does the beam move along the shore when it makes an angle of «45^\\circ» with the shore?",
+          "ta": "கடற்கரையிலிருந்து 5 கி.மீ. தூரத்தில் நங்கூரமிட்ட கப்பலின் சுழலொளி விளக்கு 10 வினாடிகளுக்கு ஒரு முறை சுற்றுகிறது. ஒளிக்கற்றை கடற்கரையுடன் «45^\\circ» கோணத்தை ஏற்படுத்தும்போது கடற்கரையில் எவ்வளவு வேகமாக நகரும்?",
+          "math": []
+        }
+      ]
+    },
+    "8": {
+      "enPage": 8,
+      "taPage": 9,
+      "prompt": [
+        {
+          "en": "A conical tank with vertex down is 12 m high and has top radius 5 m. Water enters at 10 cubic metres per minute. At what rate does the depth increase when it is 8 m?",
+          "ta": "தலைகீழாக வைக்கப்பட்ட நேர்வட்டக் கூம்பு வடிவ நீர்த்தொட்டியின் ஆழம் 12 மீட்டர்; மேல் வட்டத்தின் ஆரம் 5 மீட்டர். நிமிடத்திற்கு 10 கன மீட்டர் வீதம் நீர் பாய்ச்சப்படுகிறது. நீர் 8 மீட்டர் ஆழத்தில் இருக்கும்போது ஆழம் அதிகரிக்கும் வீதம் என்ன?",
+          "math": []
+        }
+      ]
+    },
+    "9-i": {
+      "enPage": 8,
+      "taPage": 9,
+      "prompt": [
+        {
+          "en": "A 17 m ladder leans against a wall. Its base is pulled away at 5 m/s. At the instant considered the base is 8 m from the wall.",
+          "ta": "17 மீட்டர் நீளமுள்ள ஏணி செங்குத்தான சுவரில் சாய்த்து வைக்கப்பட்டுள்ளது. அடிப்பக்கம் வினாடிக்கு 5 மீட்டர் வீதம் விலகுகிறது. கருதப்படும் கணத்தில் அடிப்பக்கம் சுவரிலிருந்து 8 மீட்டர் தொலைவில் உள்ளது.",
+          "math": []
+        },
+        {
+          "en": "(i) How fast is the top moving down the wall?",
+          "ta": "(i) ஏணியின் உச்சி என்ன வீதத்தில் கீழ்நோக்கி இறங்கும் என்பதைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "9-ii": {
+      "enPage": 8,
+      "taPage": 9,
+      "prompt": [
+        {
+          "en": "A 17 m ladder leans against a wall. Its base is pulled away at 5 m/s. At the instant considered the base is 8 m from the wall.",
+          "ta": "17 மீட்டர் நீளமுள்ள ஏணி செங்குத்தான சுவரில் சாய்த்து வைக்கப்பட்டுள்ளது. அடிப்பக்கம் வினாடிக்கு 5 மீட்டர் வீதம் விலகுகிறது. கருதப்படும் கணத்தில் அடிப்பக்கம் சுவரிலிருந்து 8 மீட்டர் தொலைவில் உள்ளது.",
+          "math": []
+        },
+        {
+          "en": "(ii) At what rate is the area of the triangle formed by the ladder, wall and floor changing?",
+          "ta": "(ii) ஏணி, சுவர், தரை ஆகியவற்றால் உருவாகும் முக்கோணத்தின் பரப்பளவு எந்த வீதத்தில் மாறுகிறது?",
+          "math": []
+        }
+      ]
+    },
+    "10": {
+      "enPage": 9,
+      "taPage": 9,
+      "prompt": [
+        {
+          "en": "A police jeep approaching a right-angle intersection from the north chases a car that turned east. The jeep is 0.6 km north and the car is 0.8 km east when radar measures their separation increasing at 20 km/h. If the jeep’s speed is 60 km/h, find the car’s speed.",
+          "ta": "வடக்கிலிருந்து ஒரு செங்கோணச் சந்திப்பை அணுகும் காவல்துறை வாகனம், திரும்பிக் கிழக்கு நோக்கிச் செல்லும் மகிழுந்தைத் துரத்துகிறது. சந்திப்பிற்கு வடக்கே 0.6 கி.மீ. தொலைவில் காவல் வாகனமும், கிழக்கே 0.8 கி.மீ. தொலைவில் மகிழுந்தும் உள்ள கணத்தில், மின்காந்த அலைக் கருவியால் அவற்றுக்கிடையிலான தூரம் மணிக்கு 20 கி.மீ. வீதத்தில் அதிகரிப்பதாக அளக்கப்படுகிறது. காவல் வாகனம் மணிக்கு 60 கி.மீ. வேகத்தில் நகர்ந்தால் மகிழுந்தின் வேகம் என்ன?",
+          "math": []
+        }
+      ]
+    }
+  }
+}

@@ -146,7 +146,7 @@ def check_source(page, source, lang, width, overflows):
             expect(page.locator('.question-figure figcaption')).to_contain_text(
                 'vertical scales' if lang == 'en' else 'செங்குத்து அளவுகோல்கள்',
             )
-        expect(page.locator('main .meta')).to_contain_text(f"PDF {evidence[lang + 'Page'] + 8}")
+        expect(page.locator('main .meta')).to_contain_text(f"PDF {evidence[lang + 'Page'] + source['pdfOffset']}")
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (width, lang, qid)
         for formula in page.locator('main .formula:visible').all():
             if not formula.evaluate('e => e.scrollWidth <= e.clientWidth + 1'):

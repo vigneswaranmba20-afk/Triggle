@@ -58,7 +58,8 @@
       "g12-ch6-ex6.7": 7,
       "g12-ch6-ex6.8": 4,
       "g12-ch6-ex6.9": 8,
-      "g12-ch6-ex6.10": 25
+      "g12-ch6-ex6.10": 25,
+      "g12-ch7-ex7.1": 16
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -1125,26 +1126,32 @@
       "title": "Applications of Differential Calculus",
       "numberedQuestions": 85,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 0,
-      "knownAuthoredTerminalItems": 0,
+      "newlyAuthoredNumbered": 10,
+      "knownAuthoredTerminalItems": 16,
       "exercises": {
         "7.1": {
           "volume": 2,
           "enPdfStart": 12,
           "taPdfStart": 12,
           "numberedQuestions": 10,
-          "terminalItems": null,
+          "terminalItems": 16,
           "questions": {
-            "g12-ch7-ex7.1-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.1-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.1-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.1-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.1-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.1-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.1-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.1-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.1-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch7-ex7.1-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch7-ex7.1-q1-i": {"status": "new", "sourcePdf": {"en": 12, "ta": 12}},
+            "g12-ch7-ex7.1-q1-ii": {"status": "new", "sourcePdf": {"en": 12, "ta": 12}},
+            "g12-ch7-ex7.1-q2-i": {"status": "new", "sourcePdf": {"en": 12, "ta": 12}},
+            "g12-ch7-ex7.1-q2-ii": {"status": "new", "sourcePdf": {"en": 12, "ta": 12}},
+            "g12-ch7-ex7.1-q2-iii": {"status": "new", "sourcePdf": {"en": 12, "ta": 12}},
+            "g12-ch7-ex7.1-q3-i": {"status": "new", "sourcePdf": {"en": 12, "ta": 12}},
+            "g12-ch7-ex7.1-q3-ii": {"status": "new", "sourcePdf": {"en": 12, "ta": 12}},
+            "g12-ch7-ex7.1-q3-iii": {"status": "new", "sourcePdf": {"en": 12, "ta": 12}},
+            "g12-ch7-ex7.1-q4": {"status": "new", "sourcePdf": {"en": 12, "ta": 12}},
+            "g12-ch7-ex7.1-q5": {"status": "new", "sourcePdf": {"en": 12, "ta": 12}},
+            "g12-ch7-ex7.1-q6": {"status": "new", "sourcePdf": {"en": 12, "ta": 13}},
+            "g12-ch7-ex7.1-q7": {"status": "new", "sourcePdf": {"en": 12, "ta": 13}, "diagram": "verified_geometry_and_bilingual_mobile"},
+            "g12-ch7-ex7.1-q8": {"status": "new", "sourcePdf": {"en": 12, "ta": 13}},
+            "g12-ch7-ex7.1-q9-i": {"status": "new", "sourcePdf": {"en": 12, "ta": 13}},
+            "g12-ch7-ex7.1-q9-ii": {"status": "new", "sourcePdf": {"en": 12, "ta": 13}},
+            "g12-ch7-ex7.1-q10": {"status": "new", "sourcePdf": {"en": 13, "ta": 13}}
           }
         },
         "7.2": {
@@ -2005,11 +2012,11 @@
     }
   ],
   "resume": {
-    "exercise": "7.1",
-    "questionId": "g12-ch7-ex7.1-q1",
+    "exercise": "7.2",
+    "questionId": "g12-ch7-ex7.2-q1",
     "volume": 2,
-    "enPdfStart": 12,
-    "taPdfStart": 12,
-    "instruction": "Use both Volume II copies and their page offsets to audit the printed prompts, then verify the derivatives exactly."
+    "enPdfStart": 18,
+    "taPdfStart": 19,
+    "instruction": "Use both Volume II page images. Verify derivatives, domains and the theorem or geometry assumptions exactly."
   }
 }
