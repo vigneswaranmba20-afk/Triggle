@@ -95,7 +95,13 @@
       "g12-ch10-ex10.6": 8,
       "g12-ch10-ex10.7": 15,
       "g12-ch10-ex10.8": 12,
-      "g12-ch10-ex10.9": 25
+      "g12-ch10-ex10.9": 25,
+      "g12-ch11-ex11.1": 4,
+      "g12-ch11-ex11.2": 18,
+      "g12-ch11-ex11.3": 16,
+      "g12-ch11-ex11.4": 10,
+      "g12-ch11-ex11.5": 18,
+      "g12-ch11-ex11.6": 20
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -1932,20 +1938,20 @@
       "title": "Probability Distributions",
       "numberedQuestions": 53,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 0,
-      "knownAuthoredTerminalItems": 0,
+      "newlyAuthoredNumbered": 53,
+      "knownAuthoredTerminalItems": 86,
       "exercises": {
         "11.1": {
           "volume": 2,
           "enPdfStart": 188,
           "taPdfStart": 199,
           "numberedQuestions": 4,
-          "terminalItems": null,
+          "terminalItems": 4,
           "questions": {
-            "g12-ch11-ex11.1-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.1-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.1-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.1-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch11-ex11.1-q1": {"status": "new", "sourcePdf": {"en": 188, "ta": 199}},
+            "g12-ch11-ex11.1-q2": {"status": "new", "sourcePdf": {"en": 188, "ta": 199}, "findings": ["English explicitly counts the apples among the selected fruits. The Tamil sentence can be read as requiring all selected fruits to be apples, which would make X constant. The solutions explicitly define X and present both readings."]},
+            "g12-ch11-ex11.1-q3": {"status": "new", "sourcePdf": {"en": 188, "ta": 199}},
+            "g12-ch11-ex11.1-q4": {"status": "new", "sourcePdf": {"en": 188, "ta": 199}}
           }
         },
         "11.2": {
@@ -1953,15 +1959,26 @@
           "enPdfStart": 198,
           "taPdfStart": 209,
           "numberedQuestions": 7,
-          "terminalItems": null,
+          "terminalItems": 18,
           "questions": {
-            "g12-ch11-ex11.2-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.2-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.2-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.2-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.2-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.2-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.2-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch11-ex11.2-q1": {"status": "new", "sourcePdf": {"en": 198, "ta": 209}},
+            "g12-ch11-ex11.2-q2-i": {"status": "new", "sourcePdf": {"en": 198, "ta": 209}},
+            "g12-ch11-ex11.2-q2-ii": {"status": "new", "sourcePdf": {"en": 198, "ta": 209}},
+            "g12-ch11-ex11.2-q2-iii": {"status": "new", "sourcePdf": {"en": 198, "ta": 209}},
+            "g12-ch11-ex11.2-q2-iv": {"status": "new", "sourcePdf": {"en": 198, "ta": 209}},
+            "g12-ch11-ex11.2-q3": {"status": "new", "sourcePdf": {"en": 198, "ta": 209}},
+            "g12-ch11-ex11.2-q4-i": {"status": "new", "sourcePdf": {"en": 198, "ta": 209}},
+            "g12-ch11-ex11.2-q4-ii": {"status": "new", "sourcePdf": {"en": 198, "ta": 209}},
+            "g12-ch11-ex11.2-q4-iii": {"status": "new", "sourcePdf": {"en": 198, "ta": 209}},
+            "g12-ch11-ex11.2-q5-i": {"status": "new", "sourcePdf": {"en": 198, "ta": 210}},
+            "g12-ch11-ex11.2-q5-ii": {"status": "new", "sourcePdf": {"en": 198, "ta": 210}},
+            "g12-ch11-ex11.2-q5-iii": {"status": "new", "sourcePdf": {"en": 198, "ta": 210}},
+            "g12-ch11-ex11.2-q6-i": {"status": "new", "sourcePdf": {"en": 198, "ta": 210}},
+            "g12-ch11-ex11.2-q6-ii": {"status": "new", "sourcePdf": {"en": 198, "ta": 210}},
+            "g12-ch11-ex11.2-q6-iii": {"status": "new", "sourcePdf": {"en": 198, "ta": 210}},
+            "g12-ch11-ex11.2-q7-i": {"status": "new", "sourcePdf": {"en": 198, "ta": 210}},
+            "g12-ch11-ex11.2-q7-ii": {"status": "new", "sourcePdf": {"en": 198, "ta": 210}},
+            "g12-ch11-ex11.2-q7-iii": {"status": "new", "sourcePdf": {"en": 198, "ta": 210}}
           }
         },
         "11.3": {
@@ -1969,14 +1986,24 @@
           "enPdfStart": 206,
           "taPdfStart": 218,
           "numberedQuestions": 6,
-          "terminalItems": null,
+          "terminalItems": 16,
           "questions": {
-            "g12-ch11-ex11.3-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.3-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.3-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.3-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.3-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.3-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch11-ex11.3-q1": {"status": "new", "sourcePdf": {"en": 206, "ta": 218}},
+            "g12-ch11-ex11.3-q2-i": {"status": "new", "sourcePdf": {"en": 206, "ta": 218}, "findings": ["Tamil includes x=2 in the 2−x branch, English places it outside. Both assign f(2)=0 and define the same density."]},
+            "g12-ch11-ex11.3-q2-ii": {"status": "new", "sourcePdf": {"en": 206, "ta": 218}, "findings": ["Tamil includes x=2 in the 2−x branch, English places it outside. Both assign f(2)=0 and define the same density."]},
+            "g12-ch11-ex11.3-q2-iii": {"status": "new", "sourcePdf": {"en": 206, "ta": 218}, "findings": ["Tamil includes x=2 in the 2−x branch, English places it outside. Both assign f(2)=0 and define the same density."]},
+            "g12-ch11-ex11.3-q3-i": {"status": "new", "sourcePdf": {"en": 206, "ta": 218}},
+            "g12-ch11-ex11.3-q3-ii": {"status": "new", "sourcePdf": {"en": 206, "ta": 218}},
+            "g12-ch11-ex11.3-q3-iii": {"status": "new", "sourcePdf": {"en": 206, "ta": 218}},
+            "g12-ch11-ex11.3-q4-i": {"status": "new", "sourcePdf": {"en": 206, "ta": 218}},
+            "g12-ch11-ex11.3-q4-ii": {"status": "new", "sourcePdf": {"en": 206, "ta": 218}},
+            "g12-ch11-ex11.3-q4-iii": {"status": "new", "sourcePdf": {"en": 206, "ta": 218}},
+            "g12-ch11-ex11.3-q4-iv": {"status": "new", "sourcePdf": {"en": 206, "ta": 218}},
+            "g12-ch11-ex11.3-q4-v": {"status": "new", "sourcePdf": {"en": 206, "ta": 218}},
+            "g12-ch11-ex11.3-q5-i": {"status": "new", "sourcePdf": {"en": 207, "ta": 218}},
+            "g12-ch11-ex11.3-q5-ii": {"status": "new", "sourcePdf": {"en": 207, "ta": 218}},
+            "g12-ch11-ex11.3-q6-i": {"status": "new", "sourcePdf": {"en": 207, "ta": 218}},
+            "g12-ch11-ex11.3-q6-ii": {"status": "new", "sourcePdf": {"en": 207, "ta": 218}}
           }
         },
         "11.4": {
@@ -1984,15 +2011,18 @@
           "enPdfStart": 214,
           "taPdfStart": 226,
           "numberedQuestions": 7,
-          "terminalItems": null,
+          "terminalItems": 10,
           "questions": {
-            "g12-ch11-ex11.4-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.4-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.4-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.4-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.4-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.4-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.4-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch11-ex11.4-q1-i": {"status": "new", "sourcePdf": {"en": 214, "ta": 226}},
+            "g12-ch11-ex11.4-q1-ii": {"status": "new", "sourcePdf": {"en": 214, "ta": 226}},
+            "g12-ch11-ex11.4-q1-iii": {"status": "new", "sourcePdf": {"en": 214, "ta": 226}},
+            "g12-ch11-ex11.4-q1-iv": {"status": "new", "sourcePdf": {"en": 214, "ta": 226}},
+            "g12-ch11-ex11.4-q2": {"status": "new", "sourcePdf": {"en": 214, "ta": 226}},
+            "g12-ch11-ex11.4-q3": {"status": "new", "sourcePdf": {"en": 214, "ta": 226}},
+            "g12-ch11-ex11.4-q4": {"status": "new", "sourcePdf": {"en": 214, "ta": 226}},
+            "g12-ch11-ex11.4-q5": {"status": "new", "sourcePdf": {"en": 214, "ta": 226}},
+            "g12-ch11-ex11.4-q6": {"status": "new", "sourcePdf": {"en": 214, "ta": 226}},
+            "g12-ch11-ex11.4-q7": {"status": "new", "sourcePdf": {"en": 214, "ta": 226}}
           }
         },
         "11.5": {
@@ -2000,17 +2030,26 @@
           "enPdfStart": 222,
           "taPdfStart": 234,
           "numberedQuestions": 9,
-          "terminalItems": null,
+          "terminalItems": 18,
           "questions": {
-            "g12-ch11-ex11.5-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.5-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.5-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.5-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.5-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.5-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.5-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.5-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.5-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch11-ex11.5-q1-i": {"status": "new", "sourcePdf": {"en": 222, "ta": 234}},
+            "g12-ch11-ex11.5-q1-ii": {"status": "new", "sourcePdf": {"en": 222, "ta": 234}},
+            "g12-ch11-ex11.5-q1-iii": {"status": "new", "sourcePdf": {"en": 222, "ta": 234}},
+            "g12-ch11-ex11.5-q2-i": {"status": "new", "sourcePdf": {"en": 222, "ta": 234}},
+            "g12-ch11-ex11.5-q2-ii": {"status": "new", "sourcePdf": {"en": 222, "ta": 234}},
+            "g12-ch11-ex11.5-q3-i": {"status": "new", "sourcePdf": {"en": 222, "ta": 234}},
+            "g12-ch11-ex11.5-q3-ii": {"status": "new", "sourcePdf": {"en": 222, "ta": 234}},
+            "g12-ch11-ex11.5-q4": {"status": "new", "sourcePdf": {"en": 222, "ta": 234}},
+            "g12-ch11-ex11.5-q5-i": {"status": "new", "sourcePdf": {"en": 222, "ta": 234}},
+            "g12-ch11-ex11.5-q5-ii": {"status": "new", "sourcePdf": {"en": 222, "ta": 234}},
+            "g12-ch11-ex11.5-q6-i": {"status": "new", "sourcePdf": {"en": 222, "ta": 234}, "findings": ["English specifies a 600-hour threshold. Tamil uses 600 மணித்துளிகள். Each printed question gives probability 0.9 at its stated threshold; the requested binomial probabilities are identical."]},
+            "g12-ch11-ex11.5-q6-ii": {"status": "new", "sourcePdf": {"en": 222, "ta": 234}, "findings": ["English specifies a 600-hour threshold. Tamil uses 600 மணித்துளிகள். Each printed question gives probability 0.9 at its stated threshold; the requested binomial probabilities are identical."]},
+            "g12-ch11-ex11.5-q6-iii": {"status": "new", "sourcePdf": {"en": 222, "ta": 234}, "findings": ["English specifies a 600-hour threshold. Tamil uses 600 மணித்துளிகள். Each printed question gives probability 0.9 at its stated threshold; the requested binomial probabilities are identical."]},
+            "g12-ch11-ex11.5-q7-i": {"status": "new", "sourcePdf": {"en": 222, "ta": 235}},
+            "g12-ch11-ex11.5-q7-ii": {"status": "new", "sourcePdf": {"en": 222, "ta": 235}},
+            "g12-ch11-ex11.5-q7-iii": {"status": "new", "sourcePdf": {"en": 222, "ta": 235}},
+            "g12-ch11-ex11.5-q8": {"status": "new", "sourcePdf": {"en": 222, "ta": 235}},
+            "g12-ch11-ex11.5-q9": {"status": "new", "sourcePdf": {"en": 222, "ta": 235}}
           }
         },
         "11.6": {
@@ -2018,28 +2057,28 @@
           "enPdfStart": 222,
           "taPdfStart": 235,
           "numberedQuestions": 20,
-          "terminalItems": null,
+          "terminalItems": 20,
           "questions": {
-            "g12-ch11-ex11.6-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.6-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.6-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.6-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.6-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.6-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.6-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.6-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.6-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.6-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.6-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.6-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.6-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.6-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.6-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.6-q16": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.6-q17": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.6-q18": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.6-q19": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch11-ex11.6-q20": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch11-ex11.6-q1": {"status": "new", "sourcePdf": {"en": 222, "ta": 235}},
+            "g12-ch11-ex11.6-q2": {"status": "new", "sourcePdf": {"en": 223, "ta": 235}},
+            "g12-ch11-ex11.6-q3": {"status": "new", "sourcePdf": {"en": 223, "ta": 235}},
+            "g12-ch11-ex11.6-q4": {"status": "new", "sourcePdf": {"en": 223, "ta": 235}},
+            "g12-ch11-ex11.6-q5": {"status": "new", "sourcePdf": {"en": 223, "ta": 235}},
+            "g12-ch11-ex11.6-q6": {"status": "new", "sourcePdf": {"en": 223, "ta": 236}},
+            "g12-ch11-ex11.6-q7": {"status": "new", "sourcePdf": {"en": 223, "ta": 236}},
+            "g12-ch11-ex11.6-q8": {"status": "new", "sourcePdf": {"en": 223, "ta": 236}},
+            "g12-ch11-ex11.6-q9": {"status": "new", "sourcePdf": {"en": 223, "ta": 236}},
+            "g12-ch11-ex11.6-q10": {"status": "new", "sourcePdf": {"en": 224, "ta": 236}, "findings": ["Both printed texts use a word for distractors. Three incorrect alternatives plus one correct choice give 1/64, which is absent. The printed key assumes three total choices and gives choice 1. Scoring is disabled."]},
+            "g12-ch11-ex11.6-q11": {"status": "new", "sourcePdf": {"en": 224, "ta": 236}},
+            "g12-ch11-ex11.6-q12": {"status": "new", "sourcePdf": {"en": 224, "ta": 236}},
+            "g12-ch11-ex11.6-q13": {"status": "new", "sourcePdf": {"en": 224, "ta": 237}},
+            "g12-ch11-ex11.6-q14": {"status": "new", "sourcePdf": {"en": 224, "ta": 237}},
+            "g12-ch11-ex11.6-q15": {"status": "new", "sourcePdf": {"en": 224, "ta": 237}},
+            "g12-ch11-ex11.6-q16": {"status": "new", "sourcePdf": {"en": 224, "ta": 237}},
+            "g12-ch11-ex11.6-q17": {"status": "new", "sourcePdf": {"en": 224, "ta": 237}},
+            "g12-ch11-ex11.6-q18": {"status": "new", "sourcePdf": {"en": 225, "ta": 237}, "findings": ["Tamil prints பரவல் (distribution or spread). The numerical choices and printed key support the variance explicitly requested in English."]},
+            "g12-ch11-ex11.6-q19": {"status": "new", "sourcePdf": {"en": 225, "ta": 237}},
+            "g12-ch11-ex11.6-q20": {"status": "new", "sourcePdf": {"en": 225, "ta": 237}}
           }
         }
       }
@@ -2208,11 +2247,11 @@
     "expectedProtectedReleaseRecords": 935
   },
   "resume": {
-    "exercise": "11.1",
-    "questionId": "g12-ch11-ex11.1-q1",
+    "exercise": "12.1",
+    "questionId": "g12-ch12-ex12.1-q1-i",
     "volume": 2,
-    "enPdfStart": 188,
-    "taPdfStart": 199,
-    "instruction": "Start Probability Distributions. Compare both Volume II editions and use exact distribution probabilities and normalization checks."
+    "enPdfStart": 239,
+    "taPdfStart": 254,
+    "instruction": "Start Discrete Mathematics. Check operations for closure and preserve each relation domain and truth-table convention from the paired editions."
   }
 }
