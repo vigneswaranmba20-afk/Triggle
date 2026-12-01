@@ -1,0 +1,92 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 4,
+  "exercise": "4.4",
+  "sourceReview": "Compared English printed pages 154–155 and Tamil printed page 170. Confirmed principal branches in both editions.",
+  "questions": {
+    "1-i": {
+      "enPage": 154,
+      "taPage": 170,
+      "prompt": [
+        {
+          "en": "Find the principal value of (i)",
+          "ta": "முதன்மை மதிப்பு காண்க (i)",
+          "math": [
+            "\\sec^{-1}\\left(\\dfrac{2}{\\sqrt3}\\right)"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 154,
+      "taPage": 170,
+      "prompt": [
+        {
+          "en": "Find the principal value of (ii)",
+          "ta": "முதன்மை மதிப்பு காண்க (ii)",
+          "math": [
+            "\\cot^{-1}(\\sqrt3)"
+          ]
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 154,
+      "taPage": 170,
+      "prompt": [
+        {
+          "en": "Find the principal value of (iii)",
+          "ta": "முதன்மை மதிப்பு காண்க (iii)",
+          "math": [
+            "\\operatorname{cosec}^{-1}(-\\sqrt2)"
+          ]
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 155,
+      "taPage": 170,
+      "prompt": [
+        {
+          "en": "Find the value of (i)",
+          "ta": "மதிப்பு காண்க (i)",
+          "math": [
+            "\\tan^{-1}(\\sqrt3)-\\sec^{-1}(-2)"
+          ]
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 155,
+      "taPage": 170,
+      "prompt": [
+        {
+          "en": "Find the value of (ii)",
+          "ta": "மதிப்பு காண்க (ii)",
+          "math": [
+            "\\begin{aligned}&\\sin^{-1}(-1)+\\cos^{-1}\\left(\\dfrac12\\right)\\\\ &+\\cot^{-1}(2)\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "2-iii": {
+      "enPage": 155,
+      "taPage": 170,
+      "prompt": [
+        {
+          "en": "Find the value of (iii)",
+          "ta": "மதிப்பு காண்க (iii)",
+          "math": [
+            "\\begin{aligned}&\\cot^{-1}(1)+\\sin^{-1}\\left(-\\dfrac{\\sqrt3}{2}\\right)\\\\ &-\\sec^{-1}(-\\sqrt2)\\end{aligned}"
+          ]
+        }
+      ]
+    }
+  }
+}

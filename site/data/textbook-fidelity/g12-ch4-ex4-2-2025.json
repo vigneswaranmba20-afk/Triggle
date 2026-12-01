@@ -1,0 +1,171 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 4,
+  "exercise": "4.2",
+  "sourceReview": "Compared both 2025 textbook page images, including the absolute values and principal-value conditions.",
+  "questions": {
+    "1-i": {
+      "enPage": 142,
+      "taPage": 157,
+      "prompt": [
+        {
+          "en": "Find all values of «x» such that (i) «-6\\pi\\le x\\le6\\pi» and «\\cos x=0»",
+          "ta": "அனைத்து «x»-ன் மதிப்புகளையும் காண்க (i) «-6\\pi\\le x\\le6\\pi» மற்றும் «\\cos x=0»",
+          "math": []
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 142,
+      "taPage": 157,
+      "prompt": [
+        {
+          "en": "Find all values of «x» such that (ii) «-5\\pi\\le x\\le5\\pi» and «\\cos x=-1».",
+          "ta": "அனைத்து «x»-ன் மதிப்புகளையும் காண்க (ii) «-5\\pi\\le x\\le5\\pi» மற்றும் «\\cos x=-1».",
+          "math": []
+        }
+      ]
+    },
+    "2": {
+      "enPage": 142,
+      "taPage": 157,
+      "prompt": [
+        {
+          "en": "State the reason for «\\cos^{-1}\\left[\\cos\\left(-\\dfrac\\pi6\\right)\\right]\\ne-\\dfrac\\pi6».",
+          "ta": "«\\cos^{-1}\\left[\\cos\\left(-\\dfrac\\pi6\\right)\\right]\\ne-\\dfrac\\pi6» என இருப்பதற்கான காரணத்தைக் கூறுக.",
+          "math": []
+        }
+      ]
+    },
+    "3": {
+      "enPage": 142,
+      "taPage": 157,
+      "prompt": [
+        {
+          "en": "Is «\\cos^{-1}(-x)=\\pi-\\cos^{-1}(x)» true? Justify your answer.",
+          "ta": "«\\cos^{-1}(-x)=\\pi-\\cos^{-1}(x)» என்பது மெய்யாகுமா? விடைக்கு தக்க காரணம் கூறுக.",
+          "math": []
+        }
+      ]
+    },
+    "4": {
+      "enPage": 142,
+      "taPage": 157,
+      "prompt": [
+        {
+          "en": "Find the principal value of «\\cos^{-1}\\left(\\dfrac12\\right)».",
+          "ta": "«\\cos^{-1}\\left(\\dfrac12\\right)»-ன் முதன்மை மதிப்புக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "5-i": {
+      "enPage": 142,
+      "taPage": 157,
+      "prompt": [
+        {
+          "en": "Find the value of (i)",
+          "ta": "மதிப்பு காண்க (i)",
+          "math": [
+            "2\\cos^{-1}\\left(\\dfrac12\\right)+\\sin^{-1}\\left(\\dfrac12\\right)"
+          ]
+        }
+      ]
+    },
+    "5-ii": {
+      "enPage": 142,
+      "taPage": 157,
+      "prompt": [
+        {
+          "en": "Find the value of (ii)",
+          "ta": "மதிப்பு காண்க (ii)",
+          "math": [
+            "\\cos^{-1}\\left(\\dfrac12\\right)+\\sin^{-1}(-1)"
+          ]
+        }
+      ]
+    },
+    "5-iii": {
+      "enPage": 142,
+      "taPage": 157,
+      "prompt": [
+        {
+          "en": "Find the value of (iii)",
+          "ta": "மதிப்பு காண்க (iii)",
+          "math": [
+            "\\cos^{-1}\\!\\left(\\begin{aligned}&\\cos\\dfrac\\pi7\\cos\\dfrac\\pi{17}\\\\ &-\\sin\\dfrac\\pi7\\sin\\dfrac\\pi{17}\\end{aligned}\\right)"
+          ]
+        }
+      ]
+    },
+    "6-i": {
+      "enPage": 143,
+      "taPage": 157,
+      "prompt": [
+        {
+          "en": "Find the domain of (i)",
+          "ta": "சார்பகம் காண்க (i)",
+          "math": [
+            "\\begin{aligned}f(x)={}&\\sin^{-1}\\left(\\dfrac{|x|-2}3\\right)\\\\ &+\\cos^{-1}\\left(\\dfrac{1-|x|}4\\right)\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "6-ii": {
+      "enPage": 143,
+      "taPage": 157,
+      "prompt": [
+        {
+          "en": "Find the domain of (ii)",
+          "ta": "சார்பகம் காண்க (ii)",
+          "math": [
+            "g(x)=\\sin^{-1}x+\\cos^{-1}x"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "enPage": 143,
+      "taPage": 157,
+      "prompt": [
+        {
+          "en": "For what value of «x», the inequality «\\dfrac\\pi2<\\cos^{-1}(3x-1)<\\pi» holds?",
+          "ta": "«x»-ன் எந்த மதிப்பிற்கு, சமனிலை «\\dfrac\\pi2<\\cos^{-1}(3x-1)<\\pi» மெய்யாகும்?",
+          "math": []
+        }
+      ]
+    },
+    "8-i": {
+      "enPage": 143,
+      "taPage": 157,
+      "prompt": [
+        {
+          "en": "Find the value of (i)",
+          "ta": "மதிப்பு காண்க (i)",
+          "math": [
+            "\\cos\\left(\\cos^{-1}\\left(\\dfrac45\\right)+\\sin^{-1}\\left(\\dfrac45\\right)\\right)"
+          ]
+        }
+      ]
+    },
+    "8-ii": {
+      "enPage": 143,
+      "taPage": 157,
+      "prompt": [
+        {
+          "en": "Find the value of (ii)",
+          "ta": "மதிப்பு காண்க (ii)",
+          "math": [
+            "\\begin{aligned}&\\cos^{-1}\\left(\\cos\\left(\\dfrac{4\\pi}3\\right)\\right)\\\\ &+\\cos^{-1}\\left(\\cos\\left(\\dfrac{5\\pi}4\\right)\\right)\\end{aligned}"
+          ]
+        }
+      ]
+    }
+  }
+}

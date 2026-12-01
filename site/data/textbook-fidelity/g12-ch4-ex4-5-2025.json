@@ -1,0 +1,274 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 4,
+  "exercise": "4.5",
+  "sourceReview": "Compared both printed exercise pages. The English repeated (iii) label in question 2 is preserved.",
+  "questions": {
+    "1-i": {
+      "enPage": 166,
+      "taPage": 183,
+      "prompt": [
+        {
+          "en": "Find the value, if it exists. If not, give the reason for non-existence. (i)",
+          "ta": "மதிப்பு உள்ளது எனில் பின்வருவனவற்றிற்கு மதிப்பு காண்க. மதிப்பு இல்லையெனில் அதற்கான காரணம் தருக. (i)",
+          "math": [
+            "\\sin^{-1}(\\cos\\pi)"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 166,
+      "taPage": 183,
+      "prompt": [
+        {
+          "en": "Find the value, if it exists. If not, give the reason for non-existence. (ii)",
+          "ta": "மதிப்பு உள்ளது எனில் பின்வருவனவற்றிற்கு மதிப்பு காண்க. மதிப்பு இல்லையெனில் அதற்கான காரணம் தருக. (ii)",
+          "math": [
+            "\\tan^{-1}\\left(\\sin\\left(-\\dfrac{5\\pi}{2}\\right)\\right)"
+          ]
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 166,
+      "taPage": 183,
+      "prompt": [
+        {
+          "en": "Find the value, if it exists. If not, give the reason for non-existence. (iii)",
+          "ta": "மதிப்பு உள்ளது எனில் பின்வருவனவற்றிற்கு மதிப்பு காண்க. மதிப்பு இல்லையெனில் அதற்கான காரணம் தருக. (iii)",
+          "math": [
+            "\\sin^{-1}[\\sin5]"
+          ]
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 166,
+      "taPage": 183,
+      "prompt": [
+        {
+          "en": "Find the value of the expression in terms of «x», with the help of a reference triangle. (i)",
+          "ta": "முக்கோணத்தினை மேற்கோளாகக் கொண்டு «x»-ன் மதிப்பு காண்க. (i)",
+          "math": [
+            "\\sin(\\cos^{-1}(1-x))"
+          ]
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 166,
+      "taPage": 183,
+      "prompt": [
+        {
+          "en": "Find the value of the expression in terms of «x», with the help of a reference triangle. (iii)",
+          "ta": "முக்கோணத்தினை மேற்கோளாகக் கொண்டு «x»-ன் மதிப்பு காண்க. (ii)",
+          "math": [
+            "\\cos(\\tan^{-1}(3x-1))"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "English prints (iii) twice. The second displayed expression is identified by its printed Tamil label (ii)."
+    },
+    "2-iii": {
+      "enPage": 166,
+      "taPage": 183,
+      "prompt": [
+        {
+          "en": "Find the value of the expression in terms of «x», with the help of a reference triangle. (iii)",
+          "ta": "முக்கோணத்தினை மேற்கோளாகக் கொண்டு «x»-ன் மதிப்பு காண்க. (iii)",
+          "math": [
+            "\\tan\\left(\\sin^{-1}\\left(x+\\dfrac12\\right)\\right)"
+          ]
+        }
+      ]
+    },
+    "3-i": {
+      "enPage": 166,
+      "taPage": 183,
+      "prompt": [
+        {
+          "en": "Find the value of (i)",
+          "ta": "மதிப்பு காண்க (i)",
+          "math": [
+            "\\sin^{-1}\\left(\\cos\\left(\\sin^{-1}\\left(\\dfrac{\\sqrt3}2\\right)\\right)\\right)"
+          ]
+        }
+      ]
+    },
+    "3-ii": {
+      "enPage": 166,
+      "taPage": 183,
+      "prompt": [
+        {
+          "en": "Find the value of (ii)",
+          "ta": "மதிப்பு காண்க (ii)",
+          "math": [
+            "\\cot\\left(\\sin^{-1}\\dfrac35+\\sin^{-1}\\dfrac45\\right)"
+          ]
+        }
+      ]
+    },
+    "3-iii": {
+      "enPage": 166,
+      "taPage": 183,
+      "prompt": [
+        {
+          "en": "Find the value of (iii)",
+          "ta": "மதிப்பு காண்க (iii)",
+          "math": [
+            "\\tan\\left(\\sin^{-1}\\dfrac35+\\cot^{-1}\\dfrac32\\right)"
+          ]
+        }
+      ]
+    },
+    "4-i": {
+      "enPage": 166,
+      "taPage": 183,
+      "prompt": [
+        {
+          "en": "Prove that (i)",
+          "ta": "நிரூபிக்க (i)",
+          "math": [
+            "\\begin{aligned}&\\tan^{-1}\\dfrac2{11}+\\tan^{-1}\\dfrac7{24}\\\\ &\\quad=\\tan^{-1}\\dfrac12\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "4-ii": {
+      "enPage": 166,
+      "taPage": 183,
+      "prompt": [
+        {
+          "en": "Prove that (ii)",
+          "ta": "நிரூபிக்க (ii)",
+          "math": [
+            "\\begin{aligned}&\\sin^{-1}\\dfrac35-\\cos^{-1}\\dfrac{12}{13}\\\\ &\\quad=\\sin^{-1}\\dfrac{16}{65}\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "5": {
+      "enPage": 166,
+      "taPage": 183,
+      "prompt": [
+        {
+          "en": "Prove that",
+          "ta": "நிரூபிக்க",
+          "math": [
+            "\\begin{aligned}&\\tan^{-1}x+\\tan^{-1}y+\\tan^{-1}z\\\\ &\\quad=\\tan^{-1}\\left[\\dfrac{x+y+z-xyz}{1-xy-yz-zx}\\right]\\end{aligned}"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "The printed identity requires a principal-branch condition. It is false for unrestricted real inputs."
+    },
+    "6": {
+      "enPage": 166,
+      "taPage": 183,
+      "prompt": [
+        {
+          "en": "If «\\begin{aligned}&\\tan^{-1}x+\\tan^{-1}y\\\\ &\\quad{}+\\tan^{-1}z=\\pi\\end{aligned}», show that «x+y+z=xyz».",
+          "ta": "«\\begin{aligned}&\\tan^{-1}x+\\tan^{-1}y\\\\ &\\quad{}+\\tan^{-1}z=\\pi\\end{aligned}» எனில், «x+y+z=xyz» எனக் காட்டுக.",
+          "math": []
+        }
+      ]
+    },
+    "7": {
+      "enPage": 166,
+      "taPage": 183,
+      "prompt": [
+        {
+          "en": "Prove that",
+          "ta": "நிறுவுக",
+          "math": [
+            "\\begin{aligned}&\\tan^{-1}x+\\tan^{-1}\\dfrac{2x}{1-x^2}\\\\ &\\quad=\\tan^{-1}\\dfrac{3x-x^3}{1-3x^2},\\quad |x|<\\dfrac1{\\sqrt3}\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "8": {
+      "enPage": 166,
+      "taPage": 183,
+      "prompt": [
+        {
+          "en": "Simplify:",
+          "ta": "சுருக்குக:",
+          "math": [
+            "\\tan^{-1}\\dfrac xy-\\tan^{-1}\\dfrac{x-y}{x+y}"
+          ]
+        }
+      ]
+    },
+    "9-i": {
+      "enPage": 166,
+      "taPage": 184,
+      "prompt": [
+        {
+          "en": "Solve: (i)",
+          "ta": "தீர்க்க: (i)",
+          "math": [
+            "\\sin^{-1}\\dfrac5x+\\sin^{-1}\\dfrac{12}x=\\dfrac\\pi2"
+          ]
+        }
+      ]
+    },
+    "9-ii": {
+      "enPage": 166,
+      "taPage": 184,
+      "prompt": [
+        {
+          "en": "Solve: (ii)",
+          "ta": "தீர்க்க: (ii)",
+          "math": [
+            "\\begin{aligned}2\\tan^{-1}x&=\\cos^{-1}\\dfrac{1-a^2}{1+a^2}\\\\ &\\quad{}-\\cos^{-1}\\dfrac{1-b^2}{1+b^2}\\\\ &\\quad a>0,\\ b>0\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "9-iii": {
+      "enPage": 166,
+      "taPage": 184,
+      "prompt": [
+        {
+          "en": "Solve: (iii)",
+          "ta": "தீர்க்க: (iii)",
+          "math": [
+            "2\\tan^{-1}(\\cos x)=\\tan^{-1}(2\\operatorname{cosec} x)"
+          ]
+        }
+      ]
+    },
+    "9-iv": {
+      "enPage": 166,
+      "taPage": 184,
+      "prompt": [
+        {
+          "en": "Solve: (iv)",
+          "ta": "தீர்க்க: (iv)",
+          "math": [
+            "\\begin{aligned}&\\cot^{-1}x-\\cot^{-1}(x+2)\\\\ &\\quad=\\dfrac\\pi{12},\\quad x>0\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "10": {
+      "enPage": 166,
+      "taPage": 184,
+      "prompt": [
+        {
+          "en": "Find the number of solutions of the equation",
+          "ta": "சமன்பாட்டின் தீர்வுகளின் எண்ணிக்கையைக் காண்க",
+          "math": [
+            "\\begin{aligned}&\\tan^{-1}(x-1)+\\tan^{-1}x\\\\ &\\quad{}+\\tan^{-1}(x+1)=\\tan^{-1}(3x)\\end{aligned}"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 4,
+  "exercise": "4.1",
+  "sourceReview": "Compared both 2025 textbook page images, including inequalities and end points.",
+  "questions": {
+    "1-i": {
+      "enPage": 137,
+      "taPage": 151,
+      "prompt": [
+        {
+          "en": "Find all the values of «x» such that (i) «-10\\pi\\le x\\le10\\pi» and «\\sin x=0»",
+          "ta": "«x»-ன் அனைத்து மதிப்புகளையும் காண்க (i) «-10\\pi\\le x\\le10\\pi» மற்றும் «\\sin x=0»",
+          "math": []
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 137,
+      "taPage": 151,
+      "prompt": [
+        {
+          "en": "Find all the values of «x» such that (ii) «-3\\pi\\le x\\le3\\pi» and «\\sin x=-1».",
+          "ta": "«x»-ன் அனைத்து மதிப்புகளையும் காண்க (ii) «-3\\pi\\le x\\le3\\pi» மற்றும் «\\sin x=-1».",
+          "math": []
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 137,
+      "taPage": 151,
+      "prompt": [
+        {
+          "en": "Find the period and amplitude of (i)",
+          "ta": "பின்வருவனவற்றின் காலம் மற்றும் வீச்சு காண்க. (i)",
+          "math": [
+            "y=\\sin 7x"
+          ]
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 137,
+      "taPage": 151,
+      "prompt": [
+        {
+          "en": "Find the period and amplitude of (ii)",
+          "ta": "பின்வருவனவற்றின் காலம் மற்றும் வீச்சு காண்க. (ii)",
+          "math": [
+            "y=-\\sin\\left(\\dfrac13 x\\right)"
+          ]
+        }
+      ]
+    },
+    "2-iii": {
+      "enPage": 137,
+      "taPage": 151,
+      "prompt": [
+        {
+          "en": "Find the period and amplitude of (iii)",
+          "ta": "பின்வருவனவற்றின் காலம் மற்றும் வீச்சு காண்க. (iii)",
+          "math": [
+            "y=4\\sin(-2x)"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 137,
+      "taPage": 151,
+      "prompt": [
+        {
+          "en": "Sketch the graph of «y=\\sin\\left(\\dfrac13x\\right)» for «0\\le x<6\\pi».",
+          "ta": "«0\\le x<6\\pi» எனும்போது «y=\\sin\\left(\\dfrac13x\\right)»-ன் வரைபடம் வரைக.",
+          "math": []
+        }
+      ]
+    },
+    "4-i": {
+      "enPage": 137,
+      "taPage": 151,
+      "prompt": [
+        {
+          "en": "Find the value of (i)",
+          "ta": "மதிப்பு காண்க (i)",
+          "math": [
+            "\\sin^{-1}\\left(\\sin\\left(\\dfrac{2\\pi}{3}\\right)\\right)"
+          ]
+        }
+      ]
+    },
+    "4-ii": {
+      "enPage": 137,
+      "taPage": 151,
+      "prompt": [
+        {
+          "en": "Find the value of (ii)",
+          "ta": "மதிப்பு காண்க (ii)",
+          "math": [
+            "\\sin^{-1}\\left(\\sin\\left(\\dfrac{5\\pi}{4}\\right)\\right)"
+          ]
+        }
+      ]
+    },
+    "5": {
+      "enPage": 137,
+      "taPage": 151,
+      "prompt": [
+        {
+          "en": "For what value of «x» does «\\sin x=\\sin^{-1}x»?",
+          "ta": "«x»-ன் எந்த மதிப்பிற்கு «\\sin x=\\sin^{-1}x» ஆகும்?",
+          "math": []
+        }
+      ]
+    },
+    "6-i": {
+      "enPage": 137,
+      "taPage": 151,
+      "prompt": [
+        {
+          "en": "Find the domain of the following (i)",
+          "ta": "பின்வருவனவற்றிற்கு சார்பகம் காண்க (i)",
+          "math": [
+            "f(x)=\\sin^{-1}\\left(\\dfrac{x^2+1}{2x}\\right)"
+          ]
+        }
+      ]
+    },
+    "6-ii": {
+      "enPage": 137,
+      "taPage": 151,
+      "prompt": [
+        {
+          "en": "Find the domain of the following (ii)",
+          "ta": "பின்வருவனவற்றிற்கு சார்பகம் காண்க (ii)",
+          "math": [
+            "g(x)=2\\sin^{-1}(2x-1)-\\dfrac\\pi4"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "enPage": 137,
+      "taPage": 151,
+      "prompt": [
+        {
+          "en": "Find the value of",
+          "ta": "மதிப்பு காண்க",
+          "math": [
+            "\\sin^{-1}\\!\\left(\\begin{aligned}&\\sin\\dfrac{5\\pi}{9}\\cos\\dfrac\\pi9\\\\ &+\\cos\\dfrac{5\\pi}{9}\\sin\\dfrac\\pi9\\end{aligned}\\right)"
+          ]
+        }
+      ]
+    }
+  }
+}

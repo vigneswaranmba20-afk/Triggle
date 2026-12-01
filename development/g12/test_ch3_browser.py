@@ -99,7 +99,7 @@ def run(build):
 
 def check_source(page, source, lang, width, overflows):
     for key, evidence in source['questions'].items():
-        qid = f"g12-ch3-ex{source['exercise']}-q{key}"
+        qid = f"g12-ch{source['chapter']}-ex{source['exercise']}-q{key}"
         page.evaluate('(id) => location.hash = id', qid)
         expect(page.locator('main')).to_have_attribute('data-route', qid)
         if page.locator('#deep').get_attribute('open') is None:
@@ -118,11 +118,21 @@ def check_source(page, source, lang, width, overflows):
                 assert option.locator(':scope > p').all_text_contents() == [p for p in parts[::2] if p.strip()]
                 assert option.locator('annotation').all_text_contents() == parts[1::2] + source_option['math']
             choices = page.locator('.options button')
-            if key == '8' or (key == '9' and lang == 'ta'):
+            if source['exercise'] == '3.7' and (key == '8' or (key == '9' and lang == 'ta')):
                 expect(page.locator('.options button:disabled')).to_have_count(4)
-            if key == '1':
+            if source['exercise'] == '4.6' and key == '10':
+                for index in (0, 3):
+                    choices.nth(index).tap()
+                    expect(choices.nth(index)).to_have_class('good')
+            if source['exercise'] == '3.7' and key == '1':
                 choices.nth(3).tap()
                 expect(choices.nth(3)).to_have_class('good')
+        if qid in ('g12-ch4-ex4.5-q2-i', 'g12-ch4-ex4.5-q2-ii', 'g12-ch4-ex4.5-q2-iii'):
+            diagram = page.locator('.question-figure img')
+            expect(diagram).to_be_visible()
+            page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
+            assert diagram.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
+            assert '|u|' in diagram.get_attribute('alt')
         if qid == 'g12-ch3-ex3.6-q2':
             diagram = page.locator('.question-figure img')
             expect(diagram).to_be_visible()
