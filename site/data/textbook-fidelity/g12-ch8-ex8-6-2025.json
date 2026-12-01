@@ -1,0 +1,145 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 8,
+  "exercise": "8.6",
+  "sourceReview": "Compared the printed exercise pages in both editions, including the minus sign in Question 8 and the ordered evaluation point in Question 9.",
+  "questions": {
+    "1": {
+      "enPage": 84,
+      "taPage": 88,
+      "prompt": [
+        {
+          "en": "Find «\\dfrac{du}{dt}» and evaluate it at «t=0».",
+          "ta": "«\\dfrac{du}{dt}»-ஐக் கண்டு «t=0»-இல் அதன் மதிப்பைக் காண்க.",
+          "math": [
+            "u(x,y)=x^2y+3xy^4",
+            "x=e^t,\\quad y=\\sin t"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 84,
+      "taPage": 88,
+      "prompt": [
+        {
+          "en": "Find «\\dfrac{du}{dt}».",
+          "ta": "«\\dfrac{du}{dt}»-ஐக் காண்க.",
+          "math": [
+            "u(x,y,z)=xy^2z^3",
+            "x=\\sin t,\\quad y=\\cos t",
+            "z=1+e^{2t}"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 84,
+      "taPage": 88,
+      "prompt": [
+        {
+          "en": "Find «\\dfrac{dw}{dt}».",
+          "ta": "«\\dfrac{dw}{dt}»-ஐக் காண்க.",
+          "math": [
+            "w(x,y,z)=x^2+y^2+z^2",
+            "x=e^t,\\quad y=e^t\\sin t",
+            "z=e^t\\cos t"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "enPage": 84,
+      "taPage": 88,
+      "prompt": [
+        {
+          "en": "Find «\\dfrac{dU}{dt}».",
+          "ta": "«\\dfrac{dU}{dt}»-ஐக் காண்க.",
+          "math": [
+            "U(x,y,z)=xyz",
+            "x=e^{-t},\\quad y=e^{-t}\\cos t",
+            "z=\\sin t,\\quad t\\in\\mathbb R"
+          ]
+        }
+      ]
+    },
+    "5": {
+      "enPage": 84,
+      "taPage": 88,
+      "prompt": [
+        {
+          "en": "Find «\\dfrac{dw}{ds}» and evaluate it at «s=0».",
+          "ta": "«\\dfrac{dw}{ds}»-ஐக் கண்டு «s=0»-இல் அதன் மதிப்பைக் காண்க.",
+          "math": [
+            "w(x,y)=6x^3-3xy+2y^2",
+            "x=e^s,\\quad y=\\cos s,\\quad s\\in\\mathbb R"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "enPage": 84,
+      "taPage": 88,
+      "prompt": [
+        {
+          "en": "Find «\\dfrac{\\partial z}{\\partial s}» and «\\dfrac{\\partial z}{\\partial t}» at «s=t=1».",
+          "ta": "«\\dfrac{\\partial z}{\\partial s}», «\\dfrac{\\partial z}{\\partial t}» ஆகியவற்றை «s=t=1»-இல் காண்க.",
+          "math": [
+            "z(x,y)=x\\tan^{-1}(xy)",
+            "x=t^2,\\quad y=se^t,\\quad s,t\\in\\mathbb R"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "enPage": 84,
+      "taPage": 88,
+      "prompt": [
+        {
+          "en": "Find «\\dfrac{\\partial U}{\\partial s}» and «\\dfrac{\\partial U}{\\partial t}» and evaluate them at «s=t=1».",
+          "ta": "«\\dfrac{\\partial U}{\\partial s}», «\\dfrac{\\partial U}{\\partial t}» ஆகியவற்றைக் கண்டு «s=t=1»-இல் மதிப்பிடுக.",
+          "math": [
+            "U(x,y)=e^x\\sin y",
+            "x=st^2,\\quad y=s^2t,\\quad s,t\\in\\mathbb R"
+          ]
+        }
+      ]
+    },
+    "8": {
+      "enPage": 84,
+      "taPage": 88,
+      "prompt": [
+        {
+          "en": "Find «\\dfrac{\\partial z}{\\partial s}» and «\\dfrac{\\partial z}{\\partial t}».",
+          "ta": "«\\dfrac{\\partial z}{\\partial s}», «\\dfrac{\\partial z}{\\partial t}» ஆகியவற்றைக் காண்க.",
+          "math": [
+            "z(x,y)=x^3-3x^2y^3",
+            "x=se^t,\\quad y=se^{-t}",
+            "s,t\\in\\mathbb R"
+          ]
+        }
+      ]
+    },
+    "9": {
+      "enPage": 84,
+      "taPage": 88,
+      "prompt": [
+        {
+          "en": "Find «\\dfrac{\\partial W}{\\partial u}» and «\\dfrac{\\partial W}{\\partial v}» and evaluate them at «(1/2,1)».",
+          "ta": "«\\dfrac{\\partial W}{\\partial u}», «\\dfrac{\\partial W}{\\partial v}» ஆகியவற்றைக் கண்டு «(1/2,1)»-இல் மதிப்பிடுக.",
+          "math": [
+            "W(x,y,z)=xy+yz+zx",
+            "x=u-v,\\quad y=uv,\\quad z=u+v",
+            "u,v\\in\\mathbb R"
+          ]
+        }
+      ]
+    }
+  }
+}

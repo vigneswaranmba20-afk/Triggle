@@ -12,7 +12,7 @@ from test_browser import Silent
 root=Path(sys.argv[1]).resolve()
 preview=root/'site/g12-preview'
 rows=json.loads((preview/'questions.json').read_text())
-assert len(rows)==690 and len({q['id'] for q in rows})==690
+assert len(rows)==753 and len({q['id'] for q in rows})==753
 chapters=sorted({q['chapter'] for q in rows})
 assert len([q for q in rows if q['exercise']=='1.1'])==19
 assert len([q for q in rows if q.get('chapter')==2])==112

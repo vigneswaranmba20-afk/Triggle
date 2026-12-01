@@ -1,0 +1,70 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 8,
+  "exercise": "8.5",
+  "sourceReview": "Both printed exercise pages visually checked. English Question 4 continues on printed page 82.",
+  "questions": {
+    "1": {
+      "enPage": 81,
+      "taPage": 85,
+      "prompt": [
+        {
+          "en": "Find the linear approximation for «w» at «(1,-1)».",
+          "ta": "«(1,-1)» இல் «w»-இன் நேரியல் தோராய மதிப்பு காண்க.",
+          "math": [
+            "w(x,y)=x^3-3xy+2y^2",
+            "x,y\\in\\mathbb R"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 81,
+      "taPage": 85,
+      "prompt": [
+        {
+          "en": "Find the linear approximation for «z» at «(2,-1)».",
+          "ta": "«(2,-1)» இல் «z»-இன் நேரியல் தோராய மதிப்பு காண்க.",
+          "math": [
+            "z(x,y)=x^2y+3xy^4",
+            "x,y\\in\\mathbb R"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 81,
+      "taPage": 85,
+      "prompt": [
+        {
+          "en": "Find the differential «dv».",
+          "ta": "வகையீடு «dv»-ஐக் காண்க.",
+          "math": [
+            "v(x,y)=x^2-xy+\\dfrac14y^2+7",
+            "x,y\\in\\mathbb R"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "enPage": 82,
+      "taPage": 85,
+      "prompt": [
+        {
+          "en": "Find the differential «dV».",
+          "ta": "வகையீடு «dV»-ஐக் காண்க.",
+          "math": [
+            "V(x,y,z)=xy+yz+zx",
+            "x,y,z\\in\\mathbb R"
+          ]
+        }
+      ]
+    }
+  }
+}

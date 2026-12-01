@@ -70,7 +70,13 @@
       "g12-ch7-ex7.9": 9,
       "g12-ch7-ex7.10": 20,
       "g12-ch8-ex8.1": 14,
-      "g12-ch8-ex8.2": 17
+      "g12-ch8-ex8.2": 17,
+      "g12-ch8-ex8.3": 8,
+      "g12-ch8-ex8.4": 18,
+      "g12-ch8-ex8.5": 4,
+      "g12-ch8-ex8.6": 9,
+      "g12-ch8-ex8.7": 9,
+      "g12-ch8-ex8.8": 15
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -1361,8 +1367,8 @@
       "title": "Differentials and Partial Derivatives",
       "numberedQuestions": 69,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 18,
-      "knownAuthoredTerminalItems": 31,
+      "newlyAuthoredNumbered": 69,
+      "knownAuthoredTerminalItems": 94,
       "exercises": {
         "8.1": {
           "volume": 2,
@@ -1418,15 +1424,16 @@
           "enPdfStart": 77,
           "taPdfStart": 81,
           "numberedQuestions": 7,
-          "terminalItems": null,
+          "terminalItems": 8,
           "questions": {
-            "g12-ch8-ex8.3-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.3-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.3-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.3-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.3-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.3-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.3-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch8-ex8.3-q1": {"status": "new", "sourcePdf": {"en": 77, "ta": 81}},
+            "g12-ch8-ex8.3-q2": {"status": "new", "sourcePdf": {"en": 77, "ta": 81}},
+            "g12-ch8-ex8.3-q3": {"status": "new", "sourcePdf": {"en": 77, "ta": 81}, "findings": ["The printed premise excludes the origin only. The real quotient also requires x and y nonnegative and x unequal to y."]},
+            "g12-ch8-ex8.3-q4": {"status": "new", "sourcePdf": {"en": 77, "ta": 81}},
+            "g12-ch8-ex8.3-q5-i": {"status": "new", "sourcePdf": {"en": 77, "ta": 81}},
+            "g12-ch8-ex8.3-q5-ii": {"status": "new", "sourcePdf": {"en": 77, "ta": 81}},
+            "g12-ch8-ex8.3-q6": {"status": "new", "sourcePdf": {"en": 77, "ta": 81}},
+            "g12-ch8-ex8.3-q7": {"status": "new", "sourcePdf": {"en": 77, "ta": 81}}
           }
         },
         "8.4": {
@@ -1434,18 +1441,26 @@
           "enPdfStart": 83,
           "taPdfStart": 87,
           "numberedQuestions": 10,
-          "terminalItems": null,
+          "terminalItems": 18,
           "questions": {
-            "g12-ch8-ex8.4-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.4-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.4-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.4-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.4-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.4-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.4-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.4-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.4-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.4-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch8-ex8.4-q1-i": {"status": "new", "sourcePdf": {"en": 83, "ta": 87}},
+            "g12-ch8-ex8.4-q1-ii": {"status": "new", "sourcePdf": {"en": 83, "ta": 87}},
+            "g12-ch8-ex8.4-q1-iii": {"status": "new", "sourcePdf": {"en": 83, "ta": 87}},
+            "g12-ch8-ex8.4-q1-iv": {"status": "new", "sourcePdf": {"en": 83, "ta": 87}},
+            "g12-ch8-ex8.4-q2-i": {"status": "new", "sourcePdf": {"en": 83, "ta": 87}},
+            "g12-ch8-ex8.4-q2-ii": {"status": "new", "sourcePdf": {"en": 83, "ta": 87}},
+            "g12-ch8-ex8.4-q2-iii": {"status": "new", "sourcePdf": {"en": 83, "ta": 87}},
+            "g12-ch8-ex8.4-q3": {"status": "new", "sourcePdf": {"en": 83, "ta": 87}},
+            "g12-ch8-ex8.4-q4": {"status": "new", "sourcePdf": {"en": 83, "ta": 87}},
+            "g12-ch8-ex8.4-q5-i": {"status": "new", "sourcePdf": {"en": 83, "ta": 87}},
+            "g12-ch8-ex8.4-q5-ii": {"status": "new", "sourcePdf": {"en": 83, "ta": 87}},
+            "g12-ch8-ex8.4-q5-iii": {"status": "new", "sourcePdf": {"en": 83, "ta": 87}},
+            "g12-ch8-ex8.4-q6": {"status": "new", "sourcePdf": {"en": 83, "ta": 87}},
+            "g12-ch8-ex8.4-q7": {"status": "new", "sourcePdf": {"en": 83, "ta": 87}},
+            "g12-ch8-ex8.4-q8": {"status": "new", "sourcePdf": {"en": 83, "ta": 87}},
+            "g12-ch8-ex8.4-q9": {"status": "new", "sourcePdf": {"en": 84, "ta": 87}},
+            "g12-ch8-ex8.4-q10-i": {"status": "new", "sourcePdf": {"en": 84, "ta": 87}},
+            "g12-ch8-ex8.4-q10-ii": {"status": "new", "sourcePdf": {"en": 84, "ta": 87}}
           }
         },
         "8.5": {
@@ -1453,12 +1468,12 @@
           "enPdfStart": 85,
           "taPdfStart": 89,
           "numberedQuestions": 4,
-          "terminalItems": null,
+          "terminalItems": 4,
           "questions": {
-            "g12-ch8-ex8.5-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.5-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.5-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.5-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch8-ex8.5-q1": {"status": "new", "sourcePdf": {"en": 85, "ta": 89}},
+            "g12-ch8-ex8.5-q2": {"status": "new", "sourcePdf": {"en": 85, "ta": 89}},
+            "g12-ch8-ex8.5-q3": {"status": "new", "sourcePdf": {"en": 85, "ta": 89}},
+            "g12-ch8-ex8.5-q4": {"status": "new", "sourcePdf": {"en": 86, "ta": 89}}
           }
         },
         "8.6": {
@@ -1466,17 +1481,17 @@
           "enPdfStart": 88,
           "taPdfStart": 92,
           "numberedQuestions": 9,
-          "terminalItems": null,
+          "terminalItems": 9,
           "questions": {
-            "g12-ch8-ex8.6-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.6-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.6-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.6-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.6-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.6-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.6-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.6-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.6-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch8-ex8.6-q1": {"status": "new", "sourcePdf": {"en": 88, "ta": 92}},
+            "g12-ch8-ex8.6-q2": {"status": "new", "sourcePdf": {"en": 88, "ta": 92}},
+            "g12-ch8-ex8.6-q3": {"status": "new", "sourcePdf": {"en": 88, "ta": 92}},
+            "g12-ch8-ex8.6-q4": {"status": "new", "sourcePdf": {"en": 88, "ta": 92}},
+            "g12-ch8-ex8.6-q5": {"status": "new", "sourcePdf": {"en": 88, "ta": 92}},
+            "g12-ch8-ex8.6-q6": {"status": "new", "sourcePdf": {"en": 88, "ta": 92}},
+            "g12-ch8-ex8.6-q7": {"status": "new", "sourcePdf": {"en": 88, "ta": 92}},
+            "g12-ch8-ex8.6-q8": {"status": "new", "sourcePdf": {"en": 88, "ta": 92}},
+            "g12-ch8-ex8.6-q9": {"status": "new", "sourcePdf": {"en": 88, "ta": 92}}
           }
         },
         "8.7": {
@@ -1484,14 +1499,17 @@
           "enPdfStart": 90,
           "taPdfStart": 94,
           "numberedQuestions": 6,
-          "terminalItems": null,
+          "terminalItems": 9,
           "questions": {
-            "g12-ch8-ex8.7-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.7-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.7-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.7-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.7-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.7-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch8-ex8.7-q1-i": {"status": "new", "sourcePdf": {"en": 90, "ta": 94}},
+            "g12-ch8-ex8.7-q1-ii": {"status": "new", "sourcePdf": {"en": 90, "ta": 94}},
+            "g12-ch8-ex8.7-q1-iii": {"status": "new", "sourcePdf": {"en": 90, "ta": 94}, "findings": ["The textbook answer gives degree 0. This holds for positive dilations or dilations within either half-space; dilating by a negative factor between the two half-spaces changes the sign."]},
+            "g12-ch8-ex8.7-q1-iv": {"status": "new", "sourcePdf": {"en": 90, "ta": 94}},
+            "g12-ch8-ex8.7-q2": {"status": "new", "sourcePdf": {"en": 90, "ta": 94}},
+            "g12-ch8-ex8.7-q3": {"status": "new", "sourcePdf": {"en": 90, "ta": 94}},
+            "g12-ch8-ex8.7-q4": {"status": "new", "sourcePdf": {"en": 90, "ta": 94}},
+            "g12-ch8-ex8.7-q5": {"status": "new", "sourcePdf": {"en": 90, "ta": 94}},
+            "g12-ch8-ex8.7-q6": {"status": "new", "sourcePdf": {"en": 90, "ta": 94}}
           }
         },
         "8.8": {
@@ -1499,23 +1517,23 @@
           "enPdfStart": 91,
           "taPdfStart": 95,
           "numberedQuestions": 15,
-          "terminalItems": null,
+          "terminalItems": 15,
           "questions": {
-            "g12-ch8-ex8.8-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.8-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.8-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.8-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.8-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.8-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.8-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.8-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.8-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.8-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.8-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.8-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.8-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.8-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.8-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch8-ex8.8-q1": {"status": "new", "sourcePdf": {"en": 91, "ta": 95}},
+            "g12-ch8-ex8.8-q2": {"status": "new", "sourcePdf": {"en": 91, "ta": 95}},
+            "g12-ch8-ex8.8-q3": {"status": "new", "sourcePdf": {"en": 91, "ta": 95}},
+            "g12-ch8-ex8.8-q4": {"status": "new", "sourcePdf": {"en": 91, "ta": 95}},
+            "g12-ch8-ex8.8-q5": {"status": "new", "sourcePdf": {"en": 91, "ta": 95}},
+            "g12-ch8-ex8.8-q6": {"status": "new", "sourcePdf": {"en": 91, "ta": 95}},
+            "g12-ch8-ex8.8-q7": {"status": "new", "sourcePdf": {"en": 91, "ta": 95}, "findings": ["The listed value is the differential estimate. A finite positive or negative error has a different exact volume error."]},
+            "g12-ch8-ex8.8-q8": {"status": "new", "sourcePdf": {"en": 91, "ta": 95}, "findings": ["Both stems say change and both keys use the first-order differential. The exact change includes a second-order term."]},
+            "g12-ch8-ex8.8-q9": {"status": "new", "sourcePdf": {"en": 91, "ta": 95}, "findings": ["The English stem explicitly requests an approximation; Tamil asks for the change. The textbook key uses the linear approximation in both."]},
+            "g12-ch8-ex8.8-q10": {"status": "new", "sourcePdf": {"en": 91, "ta": 95}},
+            "g12-ch8-ex8.8-q11": {"status": "new", "sourcePdf": {"en": 92, "ta": 95}},
+            "g12-ch8-ex8.8-q12": {"status": "new", "sourcePdf": {"en": 92, "ta": 96}},
+            "g12-ch8-ex8.8-q13": {"status": "new", "sourcePdf": {"en": 92, "ta": 96}},
+            "g12-ch8-ex8.8-q14": {"status": "new", "sourcePdf": {"en": 92, "ta": 96}},
+            "g12-ch8-ex8.8-q15": {"status": "new", "sourcePdf": {"en": 92, "ta": 96}}
           }
         }
       }
@@ -2083,21 +2101,23 @@
       "exercises": ["6.1", "6.2", "6.3", "6.4", "6.5", "6.6", "6.7", "6.8", "6.9", "6.10"]
     },
     {
-      "commit": "2b58d36d1d5dba7e035dd54c8cc86a9eeaa452d9",
+      "commit": "dadbb2bacd78819a6ee03bd29195bc1c727f7200",
       "pullRequest": 520,
-      "integration": "submitted_quality_gate_pending",
+      "integration": "merged_main",
       "qualityRun": 46602914752,
-      "deployment": "not_deployed_at_checkpoint",
-      "candidateReleaseRecords": 659,
+      "deployment": "cloudflare_reviewer_release_verified",
+      "deploymentRun": 46610273117,
+      "liveVerification": "authenticated_payload_matches_artifact_and_access_gate_verified",
+      "authenticatedReleaseRecords": 659,
       "exercises": ["7.1", "7.2", "7.3", "7.4", "7.5", "7.6", "7.7", "7.8", "7.9", "7.10"]
     }
   ],
   "resume": {
-    "exercise": "8.3",
-    "questionId": "g12-ch8-ex8.3-q1",
+    "exercise": "9.1",
+    "questionId": "g12-ch9-ex9.1-q1",
     "volume": 2,
-    "enPdfStart": 77,
-    "taPdfStart": 81,
-    "instruction": "Use both Volume II page images. Verify the real domains of several-variable functions and justify bounds, exclusions and approach paths exactly."
+    "enPdfStart": 100,
+    "taPdfStart": 104,
+    "instruction": "Check both Volume II images and verify integration bounds, orientation, units and approximation rules."
   }
 }

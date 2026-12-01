@@ -1,0 +1,272 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 8,
+  "exercise": "8.4",
+  "sourceReview": "Paired Volume II page images checked. The square root in Question 6 covers the whole sum. Log denotes the natural logarithm in this differentiation exercise.",
+  "questions": {
+    "1-i": {
+      "enPage": 79,
+      "taPage": 83,
+      "prompt": [
+        {
+          "en": "Find the partial derivatives of the following function at the indicated point.",
+          "ta": "பின்வரும் சார்பிற்குக் கொடுக்கப்பட்ட புள்ளியில் பகுதி வகைக்கெழுக்கள் காண்க.",
+          "math": [
+            "f(x,y)=3x^2-2xy+y^2+5x+2",
+            "(2,-5)"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 79,
+      "taPage": 83,
+      "prompt": [
+        {
+          "en": "Find the partial derivatives of the following function at the indicated point.",
+          "ta": "பின்வரும் சார்பிற்குக் கொடுக்கப்பட்ட புள்ளியில் பகுதி வகைக்கெழுக்கள் காண்க.",
+          "math": [
+            "g(x,y)=3x^2+y^2+5x+2",
+            "(1,-2)"
+          ]
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 79,
+      "taPage": 83,
+      "prompt": [
+        {
+          "en": "Find the partial derivatives of the following function at the indicated point.",
+          "ta": "பின்வரும் சார்பிற்குக் கொடுக்கப்பட்ட புள்ளியில் பகுதி வகைக்கெழுக்கள் காண்க.",
+          "math": [
+            "h(x,y,z)=x\\sin(xy)+z^2x",
+            "\\left(2,\\dfrac\\pi4,1\\right)"
+          ]
+        }
+      ]
+    },
+    "1-iv": {
+      "enPage": 79,
+      "taPage": 83,
+      "prompt": [
+        {
+          "en": "Find the partial derivatives of the following function at the indicated point.",
+          "ta": "பின்வரும் சார்பிற்குக் கொடுக்கப்பட்ட புள்ளியில் பகுதி வகைக்கெழுக்கள் காண்க.",
+          "math": [
+            "G(x,y)=e^{x+3y}\\log(x^2+y^2)",
+            "(-1,1)"
+          ]
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 79,
+      "taPage": 83,
+      "prompt": [
+        {
+          "en": "Find «f_x», «f_y», and show that «f_{xy}=f_{yx}».",
+          "ta": "«f_x», «f_y» காண்க. மேலும் «f_{xy}=f_{yx}» எனக் காட்டுக.",
+          "math": [
+            "f(x,y)=\\dfrac{3x}{y+\\sin x}"
+          ]
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 79,
+      "taPage": 83,
+      "prompt": [
+        {
+          "en": "Find «f_x», «f_y», and show that «f_{xy}=f_{yx}».",
+          "ta": "«f_x», «f_y» காண்க. மேலும் «f_{xy}=f_{yx}» எனக் காட்டுக.",
+          "math": [
+            "f(x,y)=\\tan^{-1}\\left(\\dfrac xy\\right)"
+          ]
+        }
+      ]
+    },
+    "2-iii": {
+      "enPage": 79,
+      "taPage": 83,
+      "prompt": [
+        {
+          "en": "Find «f_x», «f_y», and show that «f_{xy}=f_{yx}».",
+          "ta": "«f_x», «f_y» காண்க. மேலும் «f_{xy}=f_{yx}» எனக் காட்டுக.",
+          "math": [
+            "f(x,y)=\\cos(x^2-3xy)"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 79,
+      "taPage": 83,
+      "prompt": [
+        {
+          "en": "For the given function, find «\\dfrac{\\partial U}{\\partial x}», «\\dfrac{\\partial U}{\\partial y}», and «\\dfrac{\\partial U}{\\partial z}».",
+          "ta": "கொடுத்த சார்பிற்கு «\\dfrac{\\partial U}{\\partial x}», «\\dfrac{\\partial U}{\\partial y}», «\\dfrac{\\partial U}{\\partial z}» ஆகியவற்றைக் காண்க.",
+          "math": [
+            "U(x,y,z)=\\dfrac{x^2+y^2}{xy}+3z^2y"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "enPage": 79,
+      "taPage": 83,
+      "prompt": [
+        {
+          "en": "For the given function, find the sum of the three partial derivatives.",
+          "ta": "கொடுத்த சார்பிற்கு மூன்று பகுதி வகைக்கெழுக்களின் கூடுதலைக் காண்க.",
+          "math": [
+            "U(x,y,z)=\\log(x^3+y^3+z^3)",
+            "\\dfrac{\\partial U}{\\partial x}+\\dfrac{\\partial U}{\\partial y}+\\dfrac{\\partial U}{\\partial z}"
+          ]
+        }
+      ]
+    },
+    "5-i": {
+      "enPage": 79,
+      "taPage": 83,
+      "prompt": [
+        {
+          "en": "Find «g_{xy}», «g_{xx}», «g_{yy}», and «g_{yx}».",
+          "ta": "«g_{xy}», «g_{xx}», «g_{yy}», «g_{yx}» ஆகியவற்றைக் காண்க.",
+          "math": [
+            "g(x,y)=xe^y+3x^2y"
+          ]
+        }
+      ]
+    },
+    "5-ii": {
+      "enPage": 79,
+      "taPage": 83,
+      "prompt": [
+        {
+          "en": "Find «g_{xy}», «g_{xx}», «g_{yy}», and «g_{yx}».",
+          "ta": "«g_{xy}», «g_{xx}», «g_{yy}», «g_{yx}» ஆகியவற்றைக் காண்க.",
+          "math": [
+            "g(x,y)=\\log(5x+3y)"
+          ]
+        }
+      ]
+    },
+    "5-iii": {
+      "enPage": 79,
+      "taPage": 83,
+      "prompt": [
+        {
+          "en": "Find «g_{xy}», «g_{xx}», «g_{yy}», and «g_{yx}».",
+          "ta": "«g_{xy}», «g_{xx}», «g_{yy}», «g_{yx}» ஆகியவற்றைக் காண்க.",
+          "math": [
+            "g(x,y)=x^2+3xy-7y+\\cos(5x)"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "enPage": 79,
+      "taPage": 83,
+      "prompt": [
+        {
+          "en": "Let the function below be defined for «(x,y,z)\\ne(0,0,0)». Show the stated identity.",
+          "ta": "«(x,y,z)\\ne(0,0,0)»-க்கு கீழுள்ள சார்பு கொடுக்கப்பட்டுள்ளது. கொடுத்த சமன்பாட்டை நிறுவுக.",
+          "math": [
+            "w(x,y,z)=\\dfrac1{\\sqrt{x^2+y^2+z^2}}",
+            "\\dfrac{\\partial^2w}{\\partial x^2}+\\dfrac{\\partial^2w}{\\partial y^2}+\\dfrac{\\partial^2w}{\\partial z^2}=0"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "enPage": 79,
+      "taPage": 83,
+      "prompt": [
+        {
+          "en": "For the given function, prove the identity below.",
+          "ta": "கொடுத்த சார்பிற்குப் பின்வரும் சமன்பாட்டை நிறுவுக.",
+          "math": [
+            "V(x,y)=e^x(x\\cos y-y\\sin y)",
+            "\\dfrac{\\partial^2V}{\\partial x^2}+\\dfrac{\\partial^2V}{\\partial y^2}=0"
+          ]
+        }
+      ]
+    },
+    "8": {
+      "enPage": 79,
+      "taPage": 83,
+      "prompt": [
+        {
+          "en": "For the given function, prove that the indicated mixed partial derivatives agree.",
+          "ta": "கொடுத்த சார்பிற்குக் குறிப்பிட்ட கலப்புப் பகுதி வகைக்கெழுக்கள் சமம் என நிறுவுக.",
+          "math": [
+            "w(x,y)=xy+\\sin(xy)",
+            "\\dfrac{\\partial^2 w}{\\partial y\\partial x}=\\dfrac{\\partial^2 w}{\\partial x\\partial y}"
+          ]
+        }
+      ]
+    },
+    "9": {
+      "enPage": 80,
+      "taPage": 83,
+      "prompt": [
+        {
+          "en": "For the given function, show that the indicated mixed partial derivatives agree.",
+          "ta": "கொடுத்த சார்பிற்குக் குறிப்பிட்ட கலப்புப் பகுதி வகைக்கெழுக்கள் சமம் என நிறுவுக.",
+          "math": [
+            "v(x,y,z)=x^3+y^3+z^3+3xyz",
+            "\\dfrac{\\partial^2 v}{\\partial y\\partial z}=\\dfrac{\\partial^2 v}{\\partial z\\partial y}"
+          ]
+        }
+      ]
+    },
+    "10-i": {
+      "enPage": 80,
+      "taPage": 83,
+      "prompt": [
+        {
+          "en": "A firm produces two types of calculators each week, «x» of type A and «y» of type B. The weekly revenue and cost functions in rupees are given below.",
+          "ta": "ஒரு நிறுவனம் ஒவ்வொரு வாரமும் இரு வகைக் கணிப்பான்களை உற்பத்தி செய்கிறது. A வகை «x» எண்ணிக்கையும் B வகை «y» எண்ணிக்கையும் உள்ளன. வார வரவு மற்றும் செலவுச் சார்புகள் ரூபாயில் கீழே தரப்பட்டுள்ளன.",
+          "math": [
+            "\\begin{aligned}R(x,y)={}&80x+90y+0.04xy\\\\&-0.05x^2-0.05y^2\\end{aligned}",
+            "C(x,y)=8x+6y+2000"
+          ]
+        },
+        {
+          "en": "Find the profit function «P(x,y)».",
+          "ta": "இலாபச் சார்பு «P(x,y)»-ஐக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "10-ii": {
+      "enPage": 80,
+      "taPage": 83,
+      "prompt": [
+        {
+          "en": "A firm produces two types of calculators each week, «x» of type A and «y» of type B. The weekly revenue and cost functions in rupees are given below.",
+          "ta": "ஒரு நிறுவனம் ஒவ்வொரு வாரமும் இரு வகைக் கணிப்பான்களை உற்பத்தி செய்கிறது. A வகை «x» எண்ணிக்கையும் B வகை «y» எண்ணிக்கையும் உள்ளன. வார வரவு மற்றும் செலவுச் சார்புகள் ரூபாயில் கீழே தரப்பட்டுள்ளன.",
+          "math": [
+            "\\begin{aligned}R(x,y)={}&80x+90y+0.04xy\\\\&-0.05x^2-0.05y^2\\end{aligned}",
+            "C(x,y)=8x+6y+2000"
+          ]
+        },
+        {
+          "en": "Find the following partial derivatives and interpret these results.",
+          "ta": "பின்வரும் பகுதி வகைக்கெழுக்களைக் கண்டு முடிவுகளை விளக்குக.",
+          "math": [
+            "\\dfrac{\\partial P}{\\partial x}(1200,1800)",
+            "\\dfrac{\\partial P}{\\partial y}(1200,1800)"
+          ]
+        }
+      ]
+    }
+  }
+}

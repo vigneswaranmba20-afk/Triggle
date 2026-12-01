@@ -1,0 +1,143 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 8,
+  "exercise": "8.3",
+  "sourceReview": "Both printed pages visually checked. In Question 3 the denominator contains two square roots, although the PDF text layer omits both radicals.",
+  "questions": {
+    "1": {
+      "enPage": 73,
+      "taPage": 77,
+      "prompt": [
+        {
+          "en": "Evaluate the limit, if the limit exists, where the function is given below.",
+          "ta": "கீழே கொடுக்கப்பட்ட சார்புக்கு எல்லை மதிப்பு இருக்குமானால் அதை மதிப்பிடுக.",
+          "math": [
+            "\\lim_{(x,y)\\to(1,2)}g(x,y)",
+            "g(x,y)=\\dfrac{3x^2-xy}{x^2+y^2+3}"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 73,
+      "taPage": 77,
+      "prompt": [
+        {
+          "en": "Evaluate the limit, if it exists.",
+          "ta": "எல்லை மதிப்பு இருக்குமானால் மதிப்பிடுக.",
+          "math": [
+            "\\lim_{(x,y)\\to(0,0)}\\cos\\left(\\dfrac{x^3+y^2}{x+y+2}\\right)"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 73,
+      "taPage": 77,
+      "prompt": [
+        {
+          "en": "Let the following hold for «(x,y)\\ne(0,0)».",
+          "ta": "«(x,y)\\ne(0,0)»-க்கு பின்வருமாறு என்க.",
+          "math": [
+            "f(x,y)=\\dfrac{y^2-xy}{\\sqrt{x}-\\sqrt{y}}"
+          ]
+        },
+        {
+          "en": "Show that the limit is zero.",
+          "ta": "எல்லை மதிப்பு பூச்சியம் என நிறுவுக.",
+          "math": [
+            "\\lim_{(x,y)\\to(0,0)}f(x,y)=0"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "The printed premise excludes the origin only. The real quotient also requires x and y nonnegative and x unequal to y."
+    },
+    "4": {
+      "enPage": 73,
+      "taPage": 77,
+      "prompt": [
+        {
+          "en": "Evaluate the limit, if the limit exists.",
+          "ta": "எல்லை மதிப்பு இருக்குமானால் மதிப்பிடுக.",
+          "math": [
+            "\\lim_{(x,y)\\to(0,0)}\\cos\\left(\\dfrac{e^x\\sin y}{y}\\right)"
+          ]
+        }
+      ]
+    },
+    "5-i": {
+      "enPage": 73,
+      "taPage": 77,
+      "prompt": [
+        {
+          "en": "Let the function be given by the following formulas.",
+          "ta": "சார்பு பின்வரும் சூத்திரங்களால் கொடுக்கப்பட்டுள்ளது என்க.",
+          "math": [
+            "g(x,y)=\\dfrac{x^2y}{x^4+y^2}",
+            "(x,y)\\ne(0,0),\\quad g(0,0)=0"
+          ]
+        },
+        {
+          "en": "Show that the limit is zero along every line «y=mx», «m\\in\\mathbb{R}».",
+          "ta": "ஒவ்வொரு «y=mx», «m\\in\\mathbb{R}» நேர்கோட்டுப் பாதையிலும் எல்லை மதிப்பு பூச்சியம் என நிறுவுக.",
+          "math": [
+            "\\lim_{(x,y)\\to(0,0)}g(x,y)=0"
+          ]
+        }
+      ]
+    },
+    "5-ii": {
+      "enPage": 73,
+      "taPage": 77,
+      "prompt": [
+        {
+          "en": "Let the function be given by the following formulas.",
+          "ta": "சார்பு பின்வரும் சூத்திரங்களால் கொடுக்கப்பட்டுள்ளது என்க.",
+          "math": [
+            "g(x,y)=\\dfrac{x^2y}{x^4+y^2}",
+            "(x,y)\\ne(0,0),\\quad g(0,0)=0"
+          ]
+        },
+        {
+          "en": "Show the stated limit along every parabola «y=kx^2», «k\\in\\mathbb{R}\\setminus\\{0\\}».",
+          "ta": "ஒவ்வொரு «y=kx^2», «k\\in\\mathbb{R}\\setminus\\{0\\}» பரவளையப் பாதையிலும் கொடுத்த எல்லை மதிப்பை நிறுவுக.",
+          "math": [
+            "\\lim_{(x,y)\\to(0,0)}g(x,y)=\\dfrac{k}{1+k^2}"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "enPage": 73,
+      "taPage": 77,
+      "prompt": [
+        {
+          "en": "Show that the function is continuous at every «(x,y)\\in\\mathbb{R}^2».",
+          "ta": "சார்பு ஒவ்வொரு «(x,y)\\in\\mathbb{R}^2»-க்கும் தொடர்ச்சியானது என நிறுவுக.",
+          "math": [
+            "f(x,y)=\\dfrac{x^2-y^2}{y^2+1}"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "enPage": 73,
+      "taPage": 77,
+      "prompt": [
+        {
+          "en": "Let the function be defined by the quotient for «x\\ne0», with «g(0,0)=1». Show that it is continuous at the origin.",
+          "ta": "«x\\ne0»-க்குச் சார்பு கீழுள்ள விகிதத்தால் தரப்படுகிறது. «g(0,0)=1» என்க. ஆதியில் சார்பு தொடர்ச்சியானது என நிறுவுக.",
+          "math": [
+            "g(x,y)=\\dfrac{e^y\\sin x}{x}"
+          ]
+        }
+      ]
+    }
+  }
+}

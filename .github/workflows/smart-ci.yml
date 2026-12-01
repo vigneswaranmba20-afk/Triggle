@@ -323,6 +323,12 @@ jobs:
           python development/g12/test_ch7_ex7_10.py
           python development/g12/test_ch8_ex8_1.py
           python development/g12/test_ch8_ex8_2.py
+          python development/g12/test_ch8_ex8_3.py
+          python development/g12/test_ch8_ex8_4.py
+          python development/g12/test_ch8_ex8_5.py
+          python development/g12/test_ch8_ex8_6.py
+          python development/g12/test_ch8_ex8_7.py
+          python development/g12/test_ch8_ex8_8.py
           python development/g12/audit_sources.py
           mkdir -p /tmp/samacheer-release/site /tmp/samacheer-release/dashboard /tmp/g12-screenshots
           cp -a site/. /tmp/samacheer-release/site/

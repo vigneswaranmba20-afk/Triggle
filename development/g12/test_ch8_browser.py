@@ -10,6 +10,12 @@ from playwright.sync_api import expect, sync_playwright
 
 from edition2025.ch8_ex8_1 import SOURCE as EX81
 from edition2025.ch8_ex8_2 import SOURCE as EX82
+from edition2025.ch8_ex8_3 import SOURCE as EX83
+from edition2025.ch8_ex8_4 import SOURCE as EX84
+from edition2025.ch8_ex8_5 import SOURCE as EX85
+from edition2025.ch8_ex8_6 import SOURCE as EX86
+from edition2025.ch8_ex8_7 import SOURCE as EX87
+from edition2025.ch8_ex8_8 import SOURCE as EX88
 from test_ch3_browser import Silent, check_source
 
 
@@ -26,7 +32,7 @@ def run(build):
                 page.on('pageerror',lambda error: errors.append(str(error)))
                 page.goto(f'http://127.0.0.1:{server.server_port}/')
                 page.locator('a[href="#chapter-8"]').tap()
-                for source in (EX81, EX82):
+                for source in (EX81, EX82, EX83, EX84, EX85, EX86, EX87, EX88):
                     page.locator(f'a[href="#ex-{source["exercise"]}"]').tap()
                     expect(page.locator('.exercise-grid a')).to_have_count(len(source['questions']))
                     check_source(page,source,'en',width,overflows)
@@ -41,7 +47,7 @@ def run(build):
         server.server_close()
     assert not overflows,overflows
     assert not errors,errors
-    print('PASS 31 Exercises 8.1–8.2 routes in English and Tamil at 320/390/412px.')
+    print('PASS 94 Exercises 8.1–8.8 routes in English and Tamil at 320/390/412px.')
 
 
 if __name__=='__main__':

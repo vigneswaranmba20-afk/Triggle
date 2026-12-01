@@ -1,0 +1,664 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 8,
+  "exercise": "8.8",
+  "sourceReview": "Compared both exercise page pairs and the paired printed 15-item answer key. Question 8 uses the differential as its listed answer; Question 9 explicitly says approximate in English.",
+  "questions": {
+    "1": {
+      "enPage": 87,
+      "taPage": 91,
+      "prompt": [
+        {
+          "en": "A circular template has radius 10 cm. Its radius measurement has an approximate error of 0.02 cm. Find the percentage error in its area.",
+          "ta": "ஒரு வட்ட வடிவ வார்ப்பின் ஆரம் 10 செ.மீ. ஆரத்தின் அளவில் தோராயமாக 0.02 செ.மீ. பிழை உள்ளது எனில் அதன் பரப்பின் தோராயச் சதவீதப் பிழையைக் காண்க.",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0.2\\%"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0.4\\%"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0.04\\%"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0.08\\%"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 87,
+      "taPage": 91,
+      "prompt": [
+        {
+          "en": "The percentage error in the fifth root of 31 is approximately how many times the percentage error in 31?",
+          "ta": "31-ன் ஐந்தாம் படி மூலத்தின் சதவீதப் பிழை தோராயமாக 31-ன் சதவீதப் பிழையின் எத்தனை மடங்காகும்?",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\dfrac1{31}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\dfrac15"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "5"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "31"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 87,
+      "taPage": 91,
+      "prompt": [
+        {
+          "en": "Find «\\dfrac{\\partial u}{\\partial x}».",
+          "ta": "«\\dfrac{\\partial u}{\\partial x}»-இன் மதிப்பைக் காண்க.",
+          "math": [
+            "u(x,y)=e^{x^2+y^2}"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "e^{x^2+y^2}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2xu"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "x^2u"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "y^2u"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "enPage": 87,
+      "taPage": 91,
+      "prompt": [
+        {
+          "en": "Find «\\dfrac{\\partial v}{\\partial x}+\\dfrac{\\partial v}{\\partial y}».",
+          "ta": "«\\dfrac{\\partial v}{\\partial x}+\\dfrac{\\partial v}{\\partial y}»-இன் மதிப்பைக் காண்க.",
+          "math": [
+            "v(x,y)=\\log(e^x+e^y)"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "e^x+e^y"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\dfrac1{e^x+e^y}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1"
+          ]
+        }
+      ]
+    },
+    "5": {
+      "enPage": 87,
+      "taPage": 91,
+      "prompt": [
+        {
+          "en": "Find «\\dfrac{\\partial w}{\\partial x}».",
+          "ta": "«\\dfrac{\\partial w}{\\partial x}»-இன் மதிப்பைக் காண்க.",
+          "math": [
+            "w(x,y)=x^y,\\quad x>0"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "x^y\\log x"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "y\\log x"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "yx^{y-1}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "x\\log y"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "enPage": 87,
+      "taPage": 91,
+      "prompt": [
+        {
+          "en": "Find «\\dfrac{\\partial^2 f}{\\partial x\\partial y}».",
+          "ta": "«\\dfrac{\\partial^2 f}{\\partial x\\partial y}»-இன் மதிப்பைக் காண்க.",
+          "math": [
+            "f(x,y)=e^{xy}"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "xye^{xy}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(1+xy)e^{xy}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(1+y)e^{xy}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(1+x)e^{xy}"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "enPage": 87,
+      "taPage": 91,
+      "prompt": [
+        {
+          "en": "A cube’s side is measured as 4 cm with an error of 0.1 cm. Find the error in the calculated volume.",
+          "ta": "ஒரு கனச்சதுரத்தின் பக்க அளவு 4 செ.மீ., அதன் பிழை 0.1 செ.மீ. எனில் கன அளவைக் கணக்கிடுவதில் ஏற்படும் பிழையைக் காண்க.",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "0.4 cu. cm",
+          "ta": "0.4 கன செ.மீ.",
+          "math": []
+        },
+        {
+          "en": "0.45 cu. cm",
+          "ta": "0.45 கன செ.மீ.",
+          "math": []
+        },
+        {
+          "en": "2 cu. cm",
+          "ta": "2 கன செ.மீ.",
+          "math": []
+        },
+        {
+          "en": "4.8 cu. cm",
+          "ta": "4.8 கன செ.மீ.",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "The listed value is the differential estimate. A finite positive or negative error has a different exact volume error."
+    },
+    "8": {
+      "enPage": 87,
+      "taPage": 91,
+      "prompt": [
+        {
+          "en": "Find the change in the surface area of a cube when its edge goes from «x_0» to «x_0+dx».",
+          "ta": "கனச்சதுரத்தின் பக்க அளவு «x_0»-இலிருந்து «x_0+dx» ஆக மாறும்போது வளைபரப்பில் ஏற்படும் மாற்றத்தைக் காண்க.",
+          "math": [
+            "S=6x^2"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "12x_0+dx"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "12x_0\\,dx"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "6x_0\\,dx"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "6x_0+dx"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "Both stems say change and both keys use the first-order differential. The exact change includes a second-order term."
+    },
+    "9": {
+      "enPage": 87,
+      "taPage": 91,
+      "prompt": [
+        {
+          "en": "Find the approximate change in volume of a cube of side «x» metres when the side increases by 1%.",
+          "ta": "கனச்சதுரத்தின் பக்க அளவு 1% அதிகரிக்கும்போது அதன் கன அளவில் ஏற்படும் மாற்றத்தைக் காண்க.",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "cubic metres",
+          "ta": "கன மீ.",
+          "math": [
+            "0.3x\\,dx"
+          ]
+        },
+        {
+          "en": "cubic metres",
+          "ta": "கன மீ.",
+          "math": [
+            "0.03x"
+          ]
+        },
+        {
+          "en": "cubic metres",
+          "ta": "கன மீ.",
+          "math": [
+            "0.03x^2"
+          ]
+        },
+        {
+          "en": "cubic metres",
+          "ta": "கன மீ.",
+          "math": [
+            "0.03x^3"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "The English stem explicitly requests an approximation; Tamil asks for the change. The textbook key uses the linear approximation in both."
+    },
+    "10": {
+      "enPage": 87,
+      "taPage": 91,
+      "prompt": [
+        {
+          "en": "Find «\\dfrac{dg}{dt}».",
+          "ta": "«\\dfrac{dg}{dt}»-இன் மதிப்பைக் காண்க.",
+          "math": [
+            "g(x,y)=3x^2-5y+2y^2",
+            "x(t)=e^t,\\quad y(t)=\\cos t"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "6e^{2t}+5\\sin t-4\\cos t\\sin t"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "6e^{2t}-5\\sin t+4\\cos t\\sin t"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "3e^{2t}+5\\sin t+4\\cos t\\sin t"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "3e^{2t}-5\\sin t+4\\cos t\\sin t"
+          ]
+        }
+      ]
+    },
+    "11": {
+      "enPage": 88,
+      "taPage": 91,
+      "prompt": [
+        {
+          "en": "Find the differential.",
+          "ta": "சார்பின் வகையீட்டைக் காண்க.",
+          "math": [
+            "f(x)=\\dfrac{x}{x+1}"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-\\dfrac1{(x+1)^2}\\,dx"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\dfrac1{(x+1)^2}\\,dx"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\dfrac1{x+1}\\,dx"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-\\dfrac1{x+1}\\,dx"
+          ]
+        }
+      ]
+    },
+    "12": {
+      "enPage": 88,
+      "taPage": 92,
+      "prompt": [
+        {
+          "en": "Find «\\left.\\dfrac{\\partial u}{\\partial x}\\right|_{(4,-5)}».",
+          "ta": "«\\left.\\dfrac{\\partial u}{\\partial x}\\right|_{(4,-5)}»-இன் மதிப்பைக் காண்க.",
+          "math": [
+            "u(x,y)=x^2+3xy+y-2019"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-4"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-7"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "13"
+          ]
+        }
+      ]
+    },
+    "13": {
+      "enPage": 88,
+      "taPage": 92,
+      "prompt": [
+        {
+          "en": "Find the linear approximation at «x=\\dfrac\\pi2».",
+          "ta": "«x=\\dfrac\\pi2»-இல் நேரியல் தோராய மதிப்பைக் காண்க.",
+          "math": [
+            "g(x)=\\cos x"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "x+\\dfrac\\pi2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-x+\\dfrac\\pi2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "x-\\dfrac\\pi2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-x-\\dfrac\\pi2"
+          ]
+        }
+      ]
+    },
+    "14": {
+      "enPage": 88,
+      "taPage": 92,
+      "prompt": [
+        {
+          "en": "Find «\\dfrac{\\partial w}{\\partial x}+\\dfrac{\\partial w}{\\partial y}+\\dfrac{\\partial w}{\\partial z}».",
+          "ta": "«\\dfrac{\\partial w}{\\partial x}+\\dfrac{\\partial w}{\\partial y}+\\dfrac{\\partial w}{\\partial z}»-இன் மதிப்பைக் காண்க.",
+          "math": [
+            "\\begin{aligned}w(x,y,z)={}&x^2(y-z)+y^2(z-x)\\\\&+z^2(x-y)\\end{aligned}"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "xy+yz+zx"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "x(y+z)"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "y(z+x)"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0"
+          ]
+        }
+      ]
+    },
+    "15": {
+      "enPage": 88,
+      "taPage": 92,
+      "prompt": [
+        {
+          "en": "Find «f_x-f_z».",
+          "ta": "«f_x-f_z»-இன் மதிப்பைக் காண்க.",
+          "math": [
+            "f(x,y,z)=xy+yz+zx"
+          ]
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "z-x"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "y-z"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "x-z"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "y-x"
+          ]
+        }
+      ]
+    }
+  },
+  "printedAnswerKey": [
+    2,
+    2,
+    2,
+    4,
+    3,
+    2,
+    4,
+    2,
+    4,
+    1,
+    2,
+    3,
+    2,
+    4,
+    1
+  ]
+}
