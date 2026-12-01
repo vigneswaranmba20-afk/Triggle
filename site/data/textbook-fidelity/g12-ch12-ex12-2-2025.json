@@ -1,0 +1,616 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 12,
+  "exercise": "12.2",
+  "sourceReview": "Compared English printed pages 248–249 and Tamil printed pages 264–265. Preserved differences in negation scope in Question 3(iii) and adjudicated free variables and a mislabelled key table.",
+  "questions": {
+    "1-i": {
+      "enPage": 248,
+      "taPage": 264,
+      "prompt": [
+        {
+          "en": "Let p mean “Jupiter is a planet” and q mean “India is an island.” Express the given statement in words.",
+          "ta": "p என்பது “வியாழன் ஒரு கோள்”; q என்பது “இந்தியா ஒரு தீவு”. கொடுக்கப்பட்ட கூற்றைச் சொற்களில் எழுதுக.",
+          "math": []
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\neg p"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 248,
+      "taPage": 264,
+      "prompt": [
+        {
+          "en": "Let p mean “Jupiter is a planet” and q mean “India is an island.” Express the given statement in words.",
+          "ta": "p என்பது “வியாழன் ஒரு கோள்”; q என்பது “இந்தியா ஒரு தீவு”. கொடுக்கப்பட்ட கூற்றைச் சொற்களில் எழுதுக.",
+          "math": []
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "p\\land\\neg q"
+          ]
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 248,
+      "taPage": 264,
+      "prompt": [
+        {
+          "en": "Let p mean “Jupiter is a planet” and q mean “India is an island.” Express the given statement in words.",
+          "ta": "p என்பது “வியாழன் ஒரு கோள்”; q என்பது “இந்தியா ஒரு தீவு”. கொடுக்கப்பட்ட கூற்றைச் சொற்களில் எழுதுக.",
+          "math": []
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\neg p\\lor q"
+          ]
+        }
+      ]
+    },
+    "1-iv": {
+      "enPage": 248,
+      "taPage": 264,
+      "prompt": [
+        {
+          "en": "Let p mean “Jupiter is a planet” and q mean “India is an island.” Express the given statement in words.",
+          "ta": "p என்பது “வியாழன் ஒரு கோள்”; q என்பது “இந்தியா ஒரு தீவு”. கொடுக்கப்பட்ட கூற்றைச் சொற்களில் எழுதுக.",
+          "math": []
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "p\\to\\neg q"
+          ]
+        }
+      ]
+    },
+    "1-v": {
+      "enPage": 248,
+      "taPage": 264,
+      "prompt": [
+        {
+          "en": "Let p mean “Jupiter is a planet” and q mean “India is an island.” Express the given statement in words.",
+          "ta": "p என்பது “வியாழன் ஒரு கோள்”; q என்பது “இந்தியா ஒரு தீவு”. கொடுக்கப்பட்ட கூற்றைச் சொற்களில் எழுதுக.",
+          "math": []
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "p\\leftrightarrow q"
+          ]
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 248,
+      "taPage": 264,
+      "prompt": [
+        {
+          "en": "Write the following sentence using statement variables p and q.",
+          "ta": "பின்வரும் வாக்கியத்தை p, q என்ற கூற்று மாறிகளைக் கொண்டு குறியீட்டில் எழுதுக.",
+          "math": []
+        },
+        {
+          "en": "19 is not prime and all angles of a triangle are equal.",
+          "ta": "19 ஒரு பகா எண் அல்ல; மேலும் ஒரு முக்கோணத்தின் அனைத்துக் கோணங்களும் சமம்.",
+          "math": []
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 248,
+      "taPage": 264,
+      "prompt": [
+        {
+          "en": "Write the following sentence using statement variables p and q.",
+          "ta": "பின்வரும் வாக்கியத்தை p, q என்ற கூற்று மாறிகளைக் கொண்டு குறியீட்டில் எழுதுக.",
+          "math": []
+        },
+        {
+          "en": "19 is prime or the angles of a triangle are not all equal.",
+          "ta": "19 ஒரு பகா எண் அல்லது ஒரு முக்கோணத்தின் அனைத்துக் கோணங்களும் சமம் அல்ல.",
+          "math": []
+        }
+      ]
+    },
+    "2-iii": {
+      "enPage": 248,
+      "taPage": 264,
+      "prompt": [
+        {
+          "en": "Write the following sentence using statement variables p and q.",
+          "ta": "பின்வரும் வாக்கியத்தை p, q என்ற கூற்று மாறிகளைக் கொண்டு குறியீட்டில் எழுதுக.",
+          "math": []
+        },
+        {
+          "en": "19 is prime and all angles of a triangle are equal.",
+          "ta": "19 ஒரு பகா எண்; மேலும் ஒரு முக்கோணத்தின் அனைத்துக் கோணங்களும் சமம்.",
+          "math": []
+        }
+      ]
+    },
+    "2-iv": {
+      "enPage": 248,
+      "taPage": 264,
+      "prompt": [
+        {
+          "en": "Write the following sentence using statement variables p and q.",
+          "ta": "பின்வரும் வாக்கியத்தை p, q என்ற கூற்று மாறிகளைக் கொண்டு குறியீட்டில் எழுதுக.",
+          "math": []
+        },
+        {
+          "en": "19 is not prime.",
+          "ta": "19 ஒரு பகா எண் அல்ல.",
+          "math": []
+        }
+      ]
+    },
+    "3-i": {
+      "enPage": 248,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Find the truth value of the given statement.",
+          "ta": "கொடுக்கப்பட்ட கூற்றின் மெய்மதிப்பைக் காண்க.",
+          "math": []
+        },
+        {
+          "en": "If «6+2=5», then milk is white.",
+          "ta": "«6+2=5» எனில் பாலின் நிறம் வெண்மை.",
+          "math": []
+        }
+      ]
+    },
+    "3-ii": {
+      "enPage": 248,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Find the truth value of the given statement.",
+          "ta": "கொடுக்கப்பட்ட கூற்றின் மெய்மதிப்பைக் காண்க.",
+          "math": []
+        },
+        {
+          "en": "China is in Europe or «\\sqrt3» is an integer.",
+          "ta": "சீனா ஐரோப்பாவில் உள்ளது அல்லது «\\sqrt3» ஒரு முழு எண்.",
+          "math": []
+        }
+      ]
+    },
+    "3-iii": {
+      "enPage": 248,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Find the truth value of the given statement.",
+          "ta": "கொடுக்கப்பட்ட கூற்றின் மெய்மதிப்பைக் காண்க.",
+          "math": []
+        },
+        {
+          "en": "It is not true that «5+5=9» or Earth is a planet.",
+          "ta": "«5+5=9» என்பது மெய்யல்ல அல்லது பூமி ஒரு கோள்.",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "English “It is not true that … or …” permits wide negation, giving false. Tamil explicitly negates only 5+5=9, giving true. Both answer keys use the narrow reading. Both readings are explained."
+    },
+    "3-iv": {
+      "enPage": 248,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Find the truth value of the given statement.",
+          "ta": "கொடுக்கப்பட்ட கூற்றின் மெய்மதிப்பைக் காண்க.",
+          "math": []
+        },
+        {
+          "en": "11 is prime and all sides of a rectangle are equal.",
+          "ta": "11 ஒரு பகா எண்; மேலும் ஒரு செவ்வகத்தின் எல்லாப் பக்கங்களும் சமம்.",
+          "math": []
+        }
+      ]
+    },
+    "4-i": {
+      "enPage": 248,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Decide whether the following sentence is a proposition.",
+          "ta": "பின்வரும் வாக்கியம் ஒரு கூற்றா எனத் தீர்மானிக்கவும்.",
+          "math": []
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "4+7=12"
+          ]
+        }
+      ]
+    },
+    "4-ii": {
+      "enPage": 248,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Decide whether the following sentence is a proposition.",
+          "ta": "பின்வரும் வாக்கியம் ஒரு கூற்றா எனத் தீர்மானிக்கவும்.",
+          "math": []
+        },
+        {
+          "en": "What are you doing?",
+          "ta": "நீ என்ன செய்துகொண்டிருக்கிறாய்?",
+          "math": []
+        }
+      ]
+    },
+    "4-iii": {
+      "enPage": 248,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Decide whether the following sentence is a proposition.",
+          "ta": "பின்வரும் வாக்கியம் ஒரு கூற்றா எனத் தீர்மானிக்கவும்.",
+          "math": []
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "3^n\\le81,\\quad n\\in\\mathbb N"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "Both keys call this a proposition. As written, n is free and the value depends on n. Explicit universal closure gives a false proposition. The solution shows both interpretations."
+    },
+    "4-iv": {
+      "enPage": 248,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Decide whether the following sentence is a proposition.",
+          "ta": "பின்வரும் வாக்கியம் ஒரு கூற்றா எனத் தீர்மானிக்கவும்.",
+          "math": []
+        },
+        {
+          "en": "The peacock is our national bird.",
+          "ta": "மயில் நமது தேசியப் பறவை.",
+          "math": []
+        }
+      ]
+    },
+    "4-v": {
+      "enPage": 248,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Decide whether the following sentence is a proposition.",
+          "ta": "பின்வரும் வாக்கியம் ஒரு கூற்றா எனத் தீர்மானிக்கவும்.",
+          "math": []
+        },
+        {
+          "en": "How tall this mountain is!",
+          "ta": "இந்த மலை எவ்வளவு உயரம்!",
+          "math": []
+        }
+      ]
+    },
+    "5-i": {
+      "enPage": 248,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Write the converse, inverse and contrapositive.",
+          "ta": "மறுதலை, எதிர்மறை, நேர்மாறு ஆகியவற்றை எழுதுக.",
+          "math": []
+        },
+        {
+          "en": "For numbers x and y, if x equals y then their squares are equal.",
+          "ta": "x, y எண்கள் சமம் எனில் அவற்றின் வர்க்கங்கள் சமம்.",
+          "math": [
+            "(x=y)\\to(x^2=y^2)"
+          ]
+        }
+      ]
+    },
+    "5-ii": {
+      "enPage": 248,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Write the converse, inverse and contrapositive.",
+          "ta": "மறுதலை, எதிர்மறை, நேர்மாறு ஆகியவற்றை எழுதுக.",
+          "math": []
+        },
+        {
+          "en": "If a quadrilateral is a square, then it is a rectangle.",
+          "ta": "ஒரு நாற்கரம் சதுரம் எனில் அது செவ்வகம்.",
+          "math": []
+        }
+      ]
+    },
+    "6-i": {
+      "enPage": 248,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Construct the truth table.",
+          "ta": "மெய்மை அட்டவணையை அமைக்கவும்.",
+          "math": []
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\neg p\\land\\neg q"
+          ]
+        }
+      ]
+    },
+    "6-ii": {
+      "enPage": 248,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Construct the truth table.",
+          "ta": "மெய்மை அட்டவணையை அமைக்கவும்.",
+          "math": []
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\neg(p\\land\\neg q)"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "Both answer keys mislabel the conclusion column as ¬(¬p∧¬q), while their truth values match the prompt ¬(p∧¬q)."
+    },
+    "6-iii": {
+      "enPage": 248,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Construct the truth table.",
+          "ta": "மெய்மை அட்டவணையை அமைக்கவும்.",
+          "math": []
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(p\\lor q)\\lor\\neg q"
+          ]
+        }
+      ]
+    },
+    "6-iv": {
+      "enPage": 248,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Construct the truth table.",
+          "ta": "மெய்மை அட்டவணையை அமைக்கவும்.",
+          "math": []
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(\\neg p\\to r)\\land(p\\leftrightarrow q)"
+          ]
+        }
+      ]
+    },
+    "7-i": {
+      "enPage": 249,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Decide whether the formula is a tautology, contradiction or contingency.",
+          "ta": "கோவை மெய்மமா, முரண்பாடா அல்லது நிச்சயமின்மையா எனத் தீர்மானிக்கவும்.",
+          "math": []
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(p\\land q)\\land\\neg(p\\lor q)"
+          ]
+        }
+      ]
+    },
+    "7-ii": {
+      "enPage": 249,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Decide whether the formula is a tautology, contradiction or contingency.",
+          "ta": "கோவை மெய்மமா, முரண்பாடா அல்லது நிச்சயமின்மையா எனத் தீர்மானிக்கவும்.",
+          "math": []
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "((p\\lor q)\\land\\neg p)\\to q"
+          ]
+        }
+      ]
+    },
+    "7-iii": {
+      "enPage": 249,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Decide whether the formula is a tautology, contradiction or contingency.",
+          "ta": "கோவை மெய்மமா, முரண்பாடா அல்லது நிச்சயமின்மையா எனத் தீர்மானிக்கவும்.",
+          "math": []
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(p\\to q)\\leftrightarrow(\\neg p\\to q)"
+          ]
+        }
+      ]
+    },
+    "7-iv": {
+      "enPage": 249,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Decide whether the formula is a tautology, contradiction or contingency.",
+          "ta": "கோவை மெய்மமா, முரண்பாடா அல்லது நிச்சயமின்மையா எனத் தீர்மானிக்கவும்.",
+          "math": []
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "((p\\to q)\\land(q\\to r))\\to(p\\to r)"
+          ]
+        }
+      ]
+    },
+    "8-i": {
+      "enPage": 249,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Prove the equivalence.",
+          "ta": "தர்க்கச் சமானத்தை நிறுவுக.",
+          "math": [
+            "\\neg(p\\land q)\\equiv\\neg p\\lor\\neg q"
+          ]
+        }
+      ]
+    },
+    "8-ii": {
+      "enPage": 249,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Prove the equivalence.",
+          "ta": "தர்க்கச் சமானத்தை நிறுவுக.",
+          "math": [
+            "\\neg(p\\to q)\\equiv p\\land\\neg q"
+          ]
+        }
+      ]
+    },
+    "9": {
+      "enPage": 249,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Prove the equivalence.",
+          "ta": "தர்க்கச் சமானத்தை நிறுவுக.",
+          "math": [
+            "q\\to p\\equiv\\neg p\\to\\neg q"
+          ]
+        }
+      ]
+    },
+    "10": {
+      "enPage": 249,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Show that the two implications are not logically equivalent.",
+          "ta": "இரு உட்கிடைகளும் தர்க்கச் சமானமற்றவை எனக் காட்டுக.",
+          "math": [
+            "p\\to q,\\quad q\\to p"
+          ]
+        }
+      ]
+    },
+    "11": {
+      "enPage": 249,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Prove the equivalence.",
+          "ta": "தர்க்கச் சமானத்தை நிறுவுக.",
+          "math": [
+            "\\neg(p\\leftrightarrow q)\\equiv p\\leftrightarrow\\neg q"
+          ]
+        }
+      ]
+    },
+    "12": {
+      "enPage": 249,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Determine whether the formula is a tautology or contradiction without a truth table.",
+          "ta": "மெய்மை அட்டவணையைப் பயன்படுத்தாமல் கோவை மெய்மமா முரண்பாடா எனச் சோதிக்கவும்.",
+          "math": [
+            "p\\to(q\\to p)"
+          ]
+        }
+      ]
+    },
+    "13": {
+      "enPage": 249,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Use a truth table to decide whether the two formulas are equivalent.",
+          "ta": "மெய்மை அட்டவணையைப் பயன்படுத்தி இரு கோவைகளும் தர்க்கச் சமானமானவையா எனச் சோதிக்கவும்.",
+          "math": [
+            "\\neg(p\\lor q)\\lor(\\neg p\\land q)",
+            "\\neg p"
+          ]
+        }
+      ]
+    },
+    "14": {
+      "enPage": 249,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Prove the equivalence without a truth table.",
+          "ta": "மெய்மை அட்டவணையைப் பயன்படுத்தாமல் தர்க்கச் சமானத்தை நிறுவுக.",
+          "math": [
+            "p\\to(q\\to r)\\equiv(p\\land q)\\to r"
+          ]
+        }
+      ]
+    },
+    "15": {
+      "enPage": 249,
+      "taPage": 265,
+      "prompt": [
+        {
+          "en": "Use a truth table to prove the equivalence.",
+          "ta": "மெய்மை அட்டவணையைப் பயன்படுத்தித் தர்க்கச் சமானத்தை நிறுவுக.",
+          "math": [
+            "p\\to(\\neg q\\lor r)",
+            "\\equiv\\neg p\\lor(\\neg q\\lor r)"
+          ]
+        }
+      ]
+    }
+  }
+}

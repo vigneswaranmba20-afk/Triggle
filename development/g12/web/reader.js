@@ -115,6 +115,7 @@ const chapterTitles={
   9:{en:'Applications of Integration',ta:'தொகை நுண்கணிதத்தின் பயன்பாடுகள்'},
   10:{en:'Ordinary Differential Equations',ta:'சாதாரண வகைக்கெழுச் சமன்பாடுகள்'},
   11:{en:'Probability Distributions',ta:'நிகழ்தகவு பரவல்கள்'},
+  12:{en:'Discrete Mathematics',ta:'தனிநிலைக் கணிதம்'},
 };
 
 function breadcrumb(items){

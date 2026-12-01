@@ -1,0 +1,264 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 12,
+  "exercise": "12.1",
+  "sourceReview": "Compared English printed pages 235–236 and Tamil printed pages 250–251. Images confirm the absolute value, radicals and matrix entries lost in plain-text extraction.",
+  "questions": {
+    "1-i": {
+      "enPage": 235,
+      "taPage": 250,
+      "prompt": [
+        {
+          "en": "Determine whether the rule is a binary operation on the given set.",
+          "ta": "கொடுக்கப்பட்ட கணத்தின் மீது இவ்விதி ஓர் ஈருறுப்புச் செயலியா எனத் தீர்மானிக்கவும்.",
+          "math": [
+            "a\\ast b=a|b|\\quad(a,b\\in\\mathbb R)"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 235,
+      "taPage": 250,
+      "prompt": [
+        {
+          "en": "Determine whether the rule is a binary operation on the given set.",
+          "ta": "கொடுக்கப்பட்ட கணத்தின் மீது இவ்விதி ஓர் ஈருறுப்புச் செயலியா எனத் தீர்மானிக்கவும்.",
+          "math": [
+            "A=\\{1,2,3,4,5\\}",
+            "a\\ast b=\\min(a,b)\\quad(a,b\\in A)"
+          ]
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 235,
+      "taPage": 250,
+      "prompt": [
+        {
+          "en": "Determine whether the rule is a binary operation on the given set.",
+          "ta": "கொடுக்கப்பட்ட கணத்தின் மீது இவ்விதி ஓர் ஈருறுப்புச் செயலியா எனத் தீர்மானிக்கவும்.",
+          "math": [
+            "a\\ast b=a\\sqrt b\\quad(a,b\\in\\mathbb R)"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 235,
+      "taPage": 250,
+      "prompt": [
+        {
+          "en": "Is the following a binary operation on the integers?",
+          "ta": "பின்வரும் விதி முழு எண்களின் கணத்தின் மீது ஓர் ஈருறுப்புச் செயலியா?",
+          "math": [
+            "m\\ast n=m^n+n^m\\quad(m,n\\in\\mathbb Z)"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 235,
+      "taPage": 250,
+      "prompt": [
+        {
+          "en": "Decide whether this defines a binary operation on the reals. If so, evaluate the stated expression.",
+          "ta": "இது மெய்யெண்களின் கணத்தின் மீது ஓர் ஈருறுப்புச் செயலியா எனத் தீர்மானிக்கவும். அவ்வாறெனில் கொடுத்த கோவையின் மதிப்பைக் காண்க.",
+          "math": [
+            "a\\ast b=a+b+ab-7",
+            "3\\ast(-7/15)"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "enPage": 235,
+      "taPage": 250,
+      "prompt": [
+        {
+          "en": "Is ordinary multiplication a binary operation on this set?",
+          "ta": "வழக்கமான பெருக்கல் இக்கணத்தின் மீது ஓர் ஈருறுப்புச் செயலியா?",
+          "math": [
+            "A=\\{a+\\sqrt5\\,b:a,b\\in\\mathbb Z\\}"
+          ]
+        }
+      ]
+    },
+    "5-i": {
+      "enPage": 235,
+      "taPage": 250,
+      "prompt": [
+        {
+          "en": "Does the following operation satisfy closure, commutativity and associativity?",
+          "ta": "பின்வரும் செயலி அடைவு, பரிமாற்று, சேர்ப்புப் பண்புகளை நிறைவு செய்கிறதா?",
+          "math": [
+            "a\\ast b=\\dfrac{a+b}2\\quad(a,b\\in\\mathbb Q)"
+          ]
+        }
+      ]
+    },
+    "5-ii": {
+      "enPage": 235,
+      "taPage": 250,
+      "prompt": [
+        {
+          "en": "Does the following operation have an identity element and inverses on the rationals?",
+          "ta": "விகிதமுறு எண்களின் கணத்தில் பின்வரும் செயலிக்குச் சமனி உறுப்பும் எதிர்மறை உறுப்புகளும் உள்ளனவா?",
+          "math": [
+            "a\\ast b=\\dfrac{a+b}2\\quad(a,b\\in\\mathbb Q)"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "enPage": 236,
+      "taPage": 250,
+      "prompt": [
+        {
+          "en": "Fill in the operation table on A={a,b,c} so the operation is commutative.",
+          "ta": "A={a,b,c} என்ற கணத்தின் மீது செயலி பரிமாற்றுப் பண்பு பெறுமாறு அட்டவணையை நிரப்புக.",
+          "math": [
+            "\\begin{array}{c|ccc}\\ast&a&b&c\\\\\\hline a&b&&\\\\b&c&b&a\\\\c&a&&c\\end{array}"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "enPage": 236,
+      "taPage": 250,
+      "prompt": [
+        {
+          "en": "Determine whether the operation on A={a,b,c,d} is commutative and associative.",
+          "ta": "A={a,b,c,d} என்ற கணத்தின் மீதான செயலி பரிமாற்றுப் பண்பையும் சேர்ப்புப் பண்பையும் பெற்றுள்ளதா?",
+          "math": [
+            "\\begin{array}{c|cccc}\\ast&a&b&c&d\\\\\\hline a&a&c&b&d\\\\b&d&a&b&c\\\\c&c&d&a&a\\\\d&d&b&a&c\\end{array}"
+          ]
+        }
+      ]
+    },
+    "8-i": {
+      "enPage": 236,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "For the three Boolean matrices of the same size, find the indicated result.",
+          "ta": "ஒரே அளவுள்ள மூன்று பூலியன் அணிகளுக்கு, குறிக்கப்பட்ட பெறுபேற்றைக் காண்க.",
+          "math": [
+            "A=\\begin{pmatrix}1&0&1&0\\\\0&1&0&1\\\\1&0&0&1\\end{pmatrix}",
+            "B=\\begin{pmatrix}0&1&0&1\\\\1&0&1&0\\\\1&0&0&1\\end{pmatrix}",
+            "C=\\begin{pmatrix}1&1&0&1\\\\0&1&1&0\\\\1&1&1&1\\end{pmatrix}",
+            "A\\lor B"
+          ]
+        }
+      ]
+    },
+    "8-ii": {
+      "enPage": 236,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "For the three Boolean matrices of the same size, find the indicated result.",
+          "ta": "ஒரே அளவுள்ள மூன்று பூலியன் அணிகளுக்கு, குறிக்கப்பட்ட பெறுபேற்றைக் காண்க.",
+          "math": [
+            "A=\\begin{pmatrix}1&0&1&0\\\\0&1&0&1\\\\1&0&0&1\\end{pmatrix}",
+            "B=\\begin{pmatrix}0&1&0&1\\\\1&0&1&0\\\\1&0&0&1\\end{pmatrix}",
+            "C=\\begin{pmatrix}1&1&0&1\\\\0&1&1&0\\\\1&1&1&1\\end{pmatrix}",
+            "A\\land B"
+          ]
+        }
+      ]
+    },
+    "8-iii": {
+      "enPage": 236,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "For the three Boolean matrices of the same size, find the indicated result.",
+          "ta": "ஒரே அளவுள்ள மூன்று பூலியன் அணிகளுக்கு, குறிக்கப்பட்ட பெறுபேற்றைக் காண்க.",
+          "math": [
+            "A=\\begin{pmatrix}1&0&1&0\\\\0&1&0&1\\\\1&0&0&1\\end{pmatrix}",
+            "B=\\begin{pmatrix}0&1&0&1\\\\1&0&1&0\\\\1&0&0&1\\end{pmatrix}",
+            "C=\\begin{pmatrix}1&1&0&1\\\\0&1&1&0\\\\1&1&1&1\\end{pmatrix}",
+            "(A\\lor B)\\land C"
+          ]
+        }
+      ]
+    },
+    "8-iv": {
+      "enPage": 236,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "For the three Boolean matrices of the same size, find the indicated result.",
+          "ta": "ஒரே அளவுள்ள மூன்று பூலியன் அணிகளுக்கு, குறிக்கப்பட்ட பெறுபேற்றைக் காண்க.",
+          "math": [
+            "A=\\begin{pmatrix}1&0&1&0\\\\0&1&0&1\\\\1&0&0&1\\end{pmatrix}",
+            "B=\\begin{pmatrix}0&1&0&1\\\\1&0&1&0\\\\1&0&0&1\\end{pmatrix}",
+            "C=\\begin{pmatrix}1&1&0&1\\\\0&1&1&0\\\\1&1&1&1\\end{pmatrix}",
+            "(A\\land B)\\lor C"
+          ]
+        }
+      ]
+    },
+    "9-i": {
+      "enPage": 236,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "Determine whether M is closed under matrix multiplication. If so, check commutativity and associativity.",
+          "ta": "அணிப் பெருக்கலைப் பொறுத்து M அடைவு பெற்றுள்ளதா? அவ்வாறெனில் பரிமாற்று, சேர்ப்புப் பண்புகளைச் சோதிக்கவும்.",
+          "math": [
+            "M=\\left\\{\\begin{pmatrix}x&x\\\\x&x\\end{pmatrix}:x\\in\\mathbb R\\setminus\\{0\\}\\right\\}"
+          ]
+        }
+      ]
+    },
+    "9-ii": {
+      "enPage": 236,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "Determine whether M is closed under matrix multiplication. If so, check for an identity and inverses within M.",
+          "ta": "அணிப் பெருக்கலைப் பொறுத்து M அடைவு பெற்றுள்ளதா? அவ்வாறெனில் M-இல் சமனியும் எதிர்மறை உறுப்புகளும் உள்ளனவா எனச் சோதிக்கவும்.",
+          "math": [
+            "M=\\left\\{\\begin{pmatrix}x&x\\\\x&x\\end{pmatrix}:x\\in\\mathbb R\\setminus\\{0\\}\\right\\}"
+          ]
+        }
+      ]
+    },
+    "10-i": {
+      "enPage": 236,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "Is the operation binary on A? If so, check commutativity and associativity.",
+          "ta": "A-ன் மீது இது ஓர் ஈருறுப்புச் செயலியா? அவ்வாறெனில் பரிமாற்று, சேர்ப்புப் பண்புகளைச் சோதிக்கவும்.",
+          "math": [
+            "A=\\mathbb Q\\setminus\\{1\\}",
+            "x\\ast y=x+y-xy"
+          ]
+        }
+      ]
+    },
+    "10-ii": {
+      "enPage": 236,
+      "taPage": 251,
+      "prompt": [
+        {
+          "en": "Is the operation binary on A? If so, check for an identity and inverses.",
+          "ta": "A-ன் மீது இது ஓர் ஈருறுப்புச் செயலியா? அவ்வாறெனில் சமனியும் எதிர்மறை உறுப்புகளும் உள்ளனவா எனச் சோதிக்கவும்.",
+          "math": [
+            "A=\\mathbb Q\\setminus\\{1\\}",
+            "x\\ast y=x+y-xy"
+          ]
+        }
+      ]
+    }
+  }
+}
