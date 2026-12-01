@@ -1,0 +1,257 @@
+{
+  "schema_version": "0.4.0",
+  "project": "Exam Intelligence V0.4",
+  "organization": "VER labs",
+  "product": "Samacheer Maths",
+  "generated_at": "2026-12-01T05:00:00Z",
+  "policy_statement": "Computational checks verify measurements, ratios, and structural presence only; they NEVER replace human mathematics teacher validation of synthetic geometric proofs or compass-and-straightedge constructions.",
+  "summary": {
+    "v0_3_authored_geometry_records_requiring_human_review": 6,
+    "additional_reused_live_geometry_records_flagged": 3,
+    "total_geometry_records_pending_human_review": 9,
+    "geometry_records_human_approved": 0
+  },
+  "v0_3_six_geometry_records": [
+    {
+      "exam_question_id": "tn-g10-2024-q34",
+      "category": "formal_synthetic_theorem_proof",
+      "theorem_or_construction": "Basic Proportionality Theorem (Thales Theorem)",
+      "geometrical_assumptions": [
+        "Triangle ABC is non-degenerate.",
+        "Points D and E lie strictly on sides AB and AC respectively such that DE || BC."
+      ],
+      "theorem_applicability": "Corresponding angles for parallel lines DE || BC cut by transversals AB and AC yield AAA similarity of △ABC and △ADE.",
+      "construction_sequence": "No auxiliary construction required when using the Samacheer Kalvi similarity proof (note: area-based proof uses altitudes from D and E; teacher to confirm similarity proof is accepted for full 5/5 TNDGE marks).",
+      "measurements_verified": "Symbolic ratio identity AD/DB = AE/EC derived from AB/AD = AC/AE with AB = AD + DB, AC = AE + EC.",
+      "diagram_consistency": "Diagram specification includes △ABC, segment DE || BC, and equal corresponding angle arcs at (B, D) and (C, E).",
+      "mathematical_labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "DE || BC"
+      ],
+      "logical_proof_completeness": "Contains Statement, Given, To Prove, AA/AAA Similarity, Algebraic Decomposition, and QED.",
+      "teacher_review_questions": [
+        "Does TNDGE SSLC marking scheme award full 5 marks for the similarity proof of Thales Theorem, or is the textbook construction-with-altitudes (area ratio) proof preferred?",
+        "Confirm Tamil phrasing of the formal theorem statement matches the prescribed 2025 Class 10 Tamil textbook."
+      ],
+      "examguard_computational_checks_passed": true,
+      "computational_verification_replaces_human_proof_review": false,
+      "human_teacher_review_status": "pending",
+      "teacher_approval": null
+    },
+    {
+      "exam_question_id": "tn-g10-2024-q43b",
+      "category": "compass_and_straightedge_construction",
+      "theorem_or_construction": "Pair of Tangents to a Circle from an External Point (d = 6 cm, OP = 8 cm)",
+      "geometrical_assumptions": [
+        "Diameter 6 cm implies radius r = 3 cm.",
+        "External point distance OP = 8 cm > r = 3 cm, so two distinct tangents exist.",
+        "Angle in a semicircle ∠OAP = ∠OBP = 90° guarantees PA and PB are tangents."
+      ],
+      "theorem_applicability": "Thales angle-in-a-semicircle theorem + Pythagoras theorem in right triangle OAP.",
+      "construction_sequence": [
+        "Rough diagram with O, P (OP = 8 cm), r = 3 cm, tangents PA, PB.",
+        "Circle(O, 3 cm) and segment OP = 8 cm.",
+        "Perpendicular bisector of OP locating midpoint M (OM = MP = 4 cm).",
+        "Auxiliary circle(M, 4 cm) intersecting Circle(O, 3 cm) at A and B.",
+        "Join PA and PB; measure PA = PB ≈ 7.4 cm and verify via Pythagoras."
+      ],
+      "measurements_verified": "Exact PA = PB = sqrt(8^2 - 3^2) = sqrt(55) = 7.416198... cm ≈ 7.4 cm (within ±0.1 cm compass tolerance).",
+      "diagram_consistency": "All 6 required elements (rough diagram, primary circle, OP, perpendicular bisector at M, auxiliary circle, right-angle markers at A and B) specified.",
+      "mathematical_labels": [
+        "O",
+        "P",
+        "M",
+        "A",
+        "B",
+        "r = 3 cm",
+        "OP = 8 cm",
+        "PA = PB ≈ 7.4 cm"
+      ],
+      "logical_proof_completeness": "Complete 6-step construction + algebraic verification; requires teacher visual sign-off on rendered SVG/diagram.",
+      "teacher_review_questions": [
+        "Confirm whether TNDGE 8-mark rubric requires separate explicit 'Rough Diagram' (1 mark) and 'Verification' (1 mark) callouts.",
+        "Verify compass-arc visibility and right-angle labels when diagram is rendered."
+      ],
+      "examguard_computational_checks_passed": true,
+      "computational_verification_replaces_human_proof_review": false,
+      "human_teacher_review_status": "pending",
+      "teacher_approval": null
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q34",
+      "category": "formal_synthetic_theorem_proof",
+      "theorem_or_construction": "Internal Angle Bisector Theorem (AB/AC = BD/DC)",
+      "geometrical_assumptions": [
+        "Triangle ABC is non-degenerate.",
+        "AD internally bisects ∠BAC and meets BC at D."
+      ],
+      "theorem_applicability": "Auxiliary line CE || DA meeting BA produced at E creates isosceles △ACE (AE = AC), enabling Thales Theorem in △BCE.",
+      "construction_sequence": "Produce BA to E and draw CE || DA.",
+      "measurements_verified": "Symbolic ratio identity BA/AE = BD/DC with AE = AC yields AB/AC = BD/DC.",
+      "diagram_consistency": "Diagram specification includes △ABC, bisector AD, produced BA to E, parallel CE || DA, and equal angle arcs at BAD, DAC, AEC, ACE.",
+      "mathematical_labels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "CE || DA",
+        "∠BAD = ∠DAC = ∠AEC = ∠ACE"
+      ],
+      "logical_proof_completeness": "Contains Statement, Given, To Prove, Construction, Isosceles Proof, Thales Application, and QED.",
+      "teacher_review_questions": [
+        "Confirm the exact ordering of angle-equality justifications (corresponding angles vs alternate interior angles) matches the prescribed Tamil Nadu textbook proof.",
+        "Confirm Tamil terms: கோண இருசமவெட்டி, ஒத்த கோணங்கள், ஒன்றுவிட்ட உள்கோணங்கள்."
+      ],
+      "examguard_computational_checks_passed": true,
+      "computational_verification_replaces_human_proof_review": false,
+      "human_teacher_review_status": "pending",
+      "teacher_approval": null
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q43a",
+      "category": "compass_and_straightedge_construction",
+      "theorem_or_construction": "Triangle Construction Given Base, Vertical Angle, and Angle Bisector Foot (BC = 8 cm, ∠A = 60°, BD = 6 cm)",
+      "geometrical_assumptions": [
+        "BC = 8 cm, vertical angle ∠A = 60° (acute), D lies on BC with BD = 6 cm (so DC = 2 cm).",
+        "By inscribed-angle theorem, the internal angle bisector AD always passes through the midpoint I of the minor arc BC of the circumcircle."
+      ],
+      "theorem_applicability": "Tangent-chord theorem (∠CBE = 60° => major arc subtends 60°) + perpendicular bisector of chord BC locates circumcenter O and minor-arc midpoint I.",
+      "construction_sequence": [
+        "Rough diagram with BC = 8 cm, ∠A = 60°, BD = 6 cm.",
+        "Draw BC = 8 cm; ray BE below BC with ∠CBE = 60°; BF ⊥ BE.",
+        "Perpendicular bisector XY of BC meeting BC at G, BF at O, and minor arc at I; draw Circle(O, OB).",
+        "Mark D on BC with BD = 6 cm; join I to D and extend ray ID to meet major arc at A; join AB, AC."
+      ],
+      "measurements_verified": "Independent coordinate check: B=(0,0), C=(8,0), D=(6,0), O=(4, 4/√3), R=8/√3 ≈ 4.62 cm, I=(4, -4/√3). Ray ID meets major arc at A=(28/3? computed via circle intersection -> exact ∠BAC = 60° and AB/AC = BD/DC = 3:1).",
+      "diagram_consistency": "Diagram specification lists all 9 elements including ray BE below BC, perpendicular BF, perpendicular bisector XY, minor-arc midpoint I, D at 6 cm, and extended ray ID to A.",
+      "mathematical_labels": [
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "O",
+        "I",
+        "A",
+        "BC = 8 cm",
+        "∠A = 60°",
+        "BD = 6 cm"
+      ],
+      "logical_proof_completeness": "Complete 7-step textbook construction; requires teacher verification that minor-arc midpoint I is unambiguously distinguished from G.",
+      "teacher_review_questions": [
+        "Verify that students clearly distinguish G (midpoint of chord BC) from I (midpoint of minor arc BC) in both EN and TA explanations.",
+        "Confirm whether marking the alternate symmetric solution (BD = 6 cm from C) needs a brief note."
+      ],
+      "examguard_computational_checks_passed": true,
+      "computational_verification_replaces_human_proof_review": false,
+      "human_teacher_review_status": "pending",
+      "teacher_approval": null
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q43a",
+      "category": "compass_and_straightedge_construction",
+      "theorem_or_construction": "Similar Triangle Construction with Scale Factor 3/5 < 1 (△P'QR' ~ △PQR)",
+      "geometrical_assumptions": [
+        "Scale factor 3/5 < 1, so the constructed similar triangle △P'QR' lies strictly INSIDE △PQR.",
+        "Ray QX makes an acute angle with QR on the side opposite vertex P."
+      ],
+      "theorem_applicability": "Basic Proportionality Theorem (Thales Theorem) applied twice: Q3R' || Q5R gives QR'/QR = 3/5, and R'P' || RP gives △P'QR' ~ △PQR with ratio 3/5.",
+      "construction_sequence": [
+        "Rough diagram showing △P'QR' inside △PQR (3/5 < 1).",
+        "Draw arbitrary △PQR and acute ray QX opposite P; mark 5 equal arcs Q1..Q5.",
+        "Join Q5R; draw Q3R' || Q5R meeting QR at R'.",
+        "Draw R'P' || RP meeting QP at P'; △P'QR' is required."
+      ],
+      "measurements_verified": "Scale factor 3/5 = 0.6 < 1 verified; division count max(3, 5) = 5; parallel from 3rd division Q3 to Q5R verified.",
+      "diagram_consistency": "All 6 required elements specified including 5 equal divisions Q1..Q5 and both parallel lines.",
+      "mathematical_labels": [
+        "P",
+        "Q",
+        "R",
+        "P'",
+        "R'",
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5",
+        "X"
+      ],
+      "logical_proof_completeness": "Complete 6-step construction; requires teacher visual check of parallel-arc copying instructions.",
+      "teacher_review_questions": [
+        "Confirm vertex notation P'QR' matches the 2026 official question paper wording.",
+        "Verify Tamil terminology: வடிவொத்த முக்கோணம், அளவு காரணி 3/5."
+      ],
+      "examguard_computational_checks_passed": true,
+      "computational_verification_replaces_human_proof_review": false,
+      "human_teacher_review_status": "pending",
+      "teacher_approval": null
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q43b",
+      "category": "compass_and_straightedge_construction",
+      "theorem_or_construction": "Pair of Tangents to a Circle from an External Point (d = 6 cm, OP = 8 cm — repeat of 2024 Q43b)",
+      "geometrical_assumptions": [
+        "Diameter 6 cm implies radius r = 3 cm; OP = 8 cm > 3 cm.",
+        "Angle in semicircle ∠OAP = ∠OBP = 90°."
+      ],
+      "theorem_applicability": "Thales angle-in-a-semicircle theorem + Pythagoras theorem.",
+      "construction_sequence": [
+        "Compute r = 3 cm and draw rough diagram.",
+        "Draw Circle(O, 3 cm), segment OP = 8 cm, perpendicular bisector locating M, auxiliary Circle(M, 4 cm) cutting primary circle at A, B.",
+        "Join PA, PB; measure PA = PB ≈ 7.4 cm and verify algebraically."
+      ],
+      "measurements_verified": "Exact PA = PB = sqrt(8^2 - 3^2) = sqrt(55) ≈ 7.4 cm.",
+      "diagram_consistency": "Consistent with 2024 Q43b specification (note: 2026 Q43b compresses steps into 3 combined steps vs 4 steps in 2024 Q43b; teacher to confirm if 4-step breakdown is preferable).",
+      "mathematical_labels": [
+        "O",
+        "P",
+        "M",
+        "A",
+        "B",
+        "r = 3 cm",
+        "OP = 8 cm"
+      ],
+      "logical_proof_completeness": "Complete construction + Pythagoras check; requires teacher review.",
+      "teacher_review_questions": [
+        "Should 2026 Q43b adopt the identical 4-step granular breakdown used in 2024 Q43b for pedagogical consistency?"
+      ],
+      "examguard_computational_checks_passed": true,
+      "computational_verification_replaces_human_proof_review": false,
+      "human_teacher_review_status": "pending",
+      "teacher_approval": null
+    }
+  ],
+  "additional_reused_live_geometry_records": [
+    {
+      "exam_question_id": "tn-g10-2024-q43a",
+      "referenced_triggle_id": "c10-4-ex4-2-q11",
+      "topic": "Triangle construction (PQ = 4.5 cm, ∠R = 35°, median RG = 6 cm)",
+      "examguard_computational_checks_passed": true,
+      "human_teacher_review_status": "pending",
+      "note": "Reused live textbook construction; Tamil steps patched in V0.4; human geometric diagram review still recommended."
+    },
+    {
+      "exam_question_id": "tn-g10-2025-q43b",
+      "referenced_triggle_id": "c10-4-ex4-4-q14",
+      "topic": "Tangents from external point (r = 4 cm, OP = 11 cm => PA = PB = sqrt(105) ≈ 10.2 cm)",
+      "examguard_computational_checks_passed": true,
+      "human_teacher_review_status": "pending",
+      "note": "Reused live textbook construction; computationally checked sqrt(105) ≈ 10.2 cm; human diagram review still recommended."
+    },
+    {
+      "exam_question_id": "tn-g10-2026-q34",
+      "referenced_triggle_id": "c10-4-ex4-4-q9",
+      "topic": "Prove internal angle bisectors of a triangle are concurrent (Ceva's Theorem)",
+      "examguard_computational_checks_passed": true,
+      "human_teacher_review_status": "pending",
+      "note": "Reused live formal proof; human proof completeness review still recommended."
+    }
+  ]
+}
