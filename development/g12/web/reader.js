@@ -108,6 +108,7 @@ const chapterOf=q=>q.chapter||Number(q.exercise.split('.')[0]);
 const chapterTitles={
   3:{en:'Theory of Equations',ta:'சமன்பாட்டியல்'},
   4:{en:'Inverse Trigonometric Functions',ta:'நேர்மாறு முக்கோணவியல் சார்புகள்'},
+  5:{en:'Two Dimensional Analytical Geometry-II',ta:'இரு பரிமாண பகுமுறை வடிவியல் – II'},
 };
 
 function breadcrumb(items){

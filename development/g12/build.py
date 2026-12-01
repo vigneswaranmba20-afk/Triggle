@@ -10,7 +10,7 @@ import sys
 HERE=Path(__file__).resolve().parent
 REPO=HERE.parents[1]
 sys.path.insert(0,str(REPO/'site/tools/bulk'))
-from edition2025 import legacy, systems, mcq, ch2_ex2_1_to_2_4, ch2_ex2_5_to_2_7, ch2_ex2_8_to_2_9, ch3_ex3_1, ch3_ex3_2, ch3_ex3_3, ch3_ex3_4, ch3_ex3_5, ch3_ex3_6, ch3_ex3_7, ch4_ex4_1, ch4_ex4_2, ch4_ex4_3, ch4_ex4_4, ch4_ex4_5, ch4_ex4_6
+from edition2025 import legacy, systems, mcq, ch2_ex2_1_to_2_4, ch2_ex2_5_to_2_7, ch2_ex2_8_to_2_9, ch3_ex3_1, ch3_ex3_2, ch3_ex3_3, ch3_ex3_4, ch3_ex3_5, ch3_ex3_6, ch3_ex3_7, ch4_ex4_1, ch4_ex4_2, ch4_ex4_3, ch4_ex4_4, ch4_ex4_5, ch4_ex4_6, ch5_ex5_1
 
 def content():
     ch1=list(legacy.records(REPO))+systems.records()+mcq.records()
@@ -20,7 +20,7 @@ def content():
     ch3 = ch3_ex3_1.records() + ch3_ex3_2.records() + ch3_ex3_3.records() + ch3_ex3_4.records()
     ch3 += ch3_ex3_5.records() + ch3_ex3_6.records() + ch3_ex3_7.records()
     ch4 = ch4_ex4_1.records() + ch4_ex4_2.records() + ch4_ex4_3.records() + ch4_ex4_4.records() + ch4_ex4_5.records() + ch4_ex4_6.records()
-    rows = ch1 + ch2 + ch3 + ch4
+    rows = ch1 + ch2 + ch3 + ch4 + ch5_ex5_1.records()
     assert len({r['id'] for r in rows})==len(rows)
     return rows
 

@@ -42,7 +42,8 @@
       "g12-ch4-ex4.3": 10,
       "g12-ch4-ex4.4": 6,
       "g12-ch4-ex4.5": 20,
-      "g12-ch4-ex4.6": 20
+      "g12-ch4-ex4.6": 20,
+      "g12-ch5-ex5.1": 15
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -752,28 +753,31 @@
       "title": "Two Dimensional Analytical Geometry-II",
       "numberedQuestions": 69,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 0,
-      "knownAuthoredTerminalItems": 0,
+      "newlyAuthoredNumbered": 12,
+      "knownAuthoredTerminalItems": 15,
       "exercises": {
         "5.1": {
           "volume": 1,
           "enPdfStart": 190,
           "taPdfStart": 207,
           "numberedQuestions": 12,
-          "terminalItems": null,
+          "terminalItems": 15,
           "questions": {
-            "g12-ch5-ex5.1-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.1-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch5-ex5.1-q1": {"status": "new", "sourcePdf": {"en": 190, "ta": 207}},
+            "g12-ch5-ex5.1-q2": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q3": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q4": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q5": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q6": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q7": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q8": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q9": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}, "diagram": "verified_exact_tangent_normal_and_bilingual_mobile"},
+            "g12-ch5-ex5.1-q10": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q11-i": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}, "findings": ["Radius is zero. The point circle is treated as a degenerate case."]},
+            "g12-ch5-ex5.1-q11-ii": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q11-iii": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q11-iv": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}},
+            "g12-ch5-ex5.1-q12": {"status": "new", "sourcePdf": {"en": 190, "ta": 208}}
           }
         },
         "5.2": {
@@ -1930,11 +1934,11 @@
     }
   },
   "resume": {
-    "exercise": "5.1",
-    "questionId": "g12-ch5-ex5.1-q1",
+    "exercise": "5.2",
+    "questionId": "g12-ch5-ex5.2-q1-i",
     "volume": 1,
-    "enPdfStart": 190,
-    "taPdfStart": 207,
-    "instruction": "Inspect both Exercise 5.1 page images and enumerate labelled subparts, then verify conic geometry and any required figures independently. Resolve Chapter 2–4 editorial findings before certifying bilingual completion."
+    "enPdfStart": 204,
+    "taPdfStart": 222,
+    "instruction": "Inspect both Exercise 5.2 page images and enumerate labelled subparts. Verify parabola, ellipse and hyperbola equations from their defining geometric properties. Resolve Chapter 2–4 editorial findings before certifying bilingual completion."
   }
 }

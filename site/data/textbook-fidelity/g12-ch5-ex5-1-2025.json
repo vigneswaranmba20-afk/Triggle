@@ -1,0 +1,187 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 5,
+  "exercise": "5.1",
+  "sourceReview": "Compared English page 182 to Tamil pages 199–200. Preserved differences in phrasing about general and standard form.",
+  "questions": {
+    "1": {
+      "enPage": 182,
+      "taPage": 199,
+      "prompt": [
+        {
+          "en": "Obtain the equation of the circles with radius 5 cm and touching «x»-axis at the origin in general form.",
+          "ta": "ஆரம் 5 செ.மீ. அலகுகள் உடையதும், «x»-அச்சை ஆதிப்புள்ளியில் தொட்டுச் செல்வதுமான வட்டத்தின் சமன்பாட்டைத் தருவிக்க.",
+          "math": []
+        }
+      ]
+    },
+    "2": {
+      "enPage": 182,
+      "taPage": 200,
+      "prompt": [
+        {
+          "en": "Find the equation of the circle with centre «(2,-1)» and passing through the point «(3,6)» in standard form.",
+          "ta": "«(2,-1)» என்ற புள்ளியை மையமாகவும், «(3,6)» என்ற புள்ளி வழிச் செல்வதுமான வட்டத்தின் சமன்பாடு காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "3": {
+      "enPage": 182,
+      "taPage": 200,
+      "prompt": [
+        {
+          "en": "Find the equation of circles that touch both the axes and pass through «(-4,-2)» in general form.",
+          "ta": "இரு அச்சுக்களையும் தொட்டுச் செல்வதும், «(-4,-2)» என்ற புள்ளி வழிச் செல்வதுமான வட்டத்தின் சமன்பாடு காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "4": {
+      "enPage": 182,
+      "taPage": 200,
+      "prompt": [
+        {
+          "en": "Find the equation of the circle with centre «(2,3)» and passing through the intersection of the lines «3x-2y-1=0» and «4x+y-27=0».",
+          "ta": "மையம் «(2,3)» உடையதும் «3x-2y-1=0» மற்றும் «4x+y-27=0» என்ற கோடுகள் வெட்டும் புள்ளி வழிச் செல்வதுமான வட்டத்தின் சமன்பாடு காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "5": {
+      "enPage": 182,
+      "taPage": 200,
+      "prompt": [
+        {
+          "en": "Obtain the equation of the circle for which «(3,4)» and «(2,-7)» are the ends of a diameter.",
+          "ta": "«(3,4)» மற்றும் «(2,-7)» என்ற புள்ளிகளை விட்டத்தின் முனைப்புள்ளிகளாகக் கொண்ட வட்டத்தின் சமன்பாட்டைப் பெறுக.",
+          "math": []
+        }
+      ]
+    },
+    "6": {
+      "enPage": 182,
+      "taPage": 200,
+      "prompt": [
+        {
+          "en": "Find the equation of the circle through the points «(1,0)», «(-1,0)», and «(0,1)».",
+          "ta": "«(1,0)», «(-1,0)», மற்றும் «(0,1)» என்ற புள்ளிகள் வழிச்செல்லும் வட்டத்தின் சமன்பாடு காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "7": {
+      "enPage": 182,
+      "taPage": 200,
+      "prompt": [
+        {
+          "en": "A circle of area «9\\pi» square units has two of its diameters along the lines «x+y=5» and «x-y=1». Find the equation of the circle.",
+          "ta": "«9\\pi» சதுர அலகுகள் பரப்பு கொண்ட வட்டத்தின் விட்டங்கள், «x+y=5» மற்றும் «x-y=1» என்ற நேர்கோடுகள் மீது அமைந்துள்ளன எனில் அந்த வட்டத்தின் சமன்பாடு காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "8": {
+      "enPage": 182,
+      "taPage": 200,
+      "prompt": [
+        {
+          "en": "If «y=2\\sqrt2 x+c» is a tangent to the circle «x^2+y^2=16», find the value of «c».",
+          "ta": "«y=2\\sqrt2 x+c» என்ற கோடு «x^2+y^2=16», என்ற வட்டத்தின் தொடுகோடு எனில், «c»-ன் மதிப்பு காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "9": {
+      "enPage": 182,
+      "taPage": 200,
+      "prompt": [
+        {
+          "en": "Find the equation of the tangent and normal to the circle «x^2+y^2-6x+6y-8=0» at «(2,2)».",
+          "ta": "«x^2+y^2-6x+6y-8=0» என்ற வட்டத்தின் தொடுகோடு மற்றும் செங்கோட்டுச் சமன்பாடுகளை «(2,2)» என்ற புள்ளியில் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "10": {
+      "enPage": 182,
+      "taPage": 200,
+      "prompt": [
+        {
+          "en": "Determine whether the points «(-2,1)», «(0,0)» and «(-4,-3)» lie outside, on or inside the circle «x^2+y^2-5x+2y-5=0».",
+          "ta": "«(-2,1)», «(0,0)» மற்றும் «(-4,-3)» என்ற புள்ளிகள் «x^2+y^2-5x+2y-5=0» என்ற வட்டத்திற்கு வெளியே, வட்டத்தின் மீது அல்லது உள்ளே இவற்றில் எங்கே உள்ளன எனத் தீர்மானிக்கவும்.",
+          "math": []
+        }
+      ]
+    },
+    "11-i": {
+      "enPage": 182,
+      "taPage": 200,
+      "prompt": [
+        {
+          "en": "Find centre and radius of the following circles. (i)",
+          "ta": "பின்வரும் வட்டங்களுக்கு மையத்தையும் ஆரத்தையும் காண்க. (i)",
+          "math": [
+            "x^2+(y+2)^2=0"
+          ]
+        }
+      ]
+    },
+    "11-ii": {
+      "enPage": 182,
+      "taPage": 200,
+      "prompt": [
+        {
+          "en": "Find centre and radius of the following circles. (ii)",
+          "ta": "பின்வரும் வட்டங்களுக்கு மையத்தையும் ஆரத்தையும் காண்க. (ii)",
+          "math": [
+            "x^2+y^2+6x-4y+4=0"
+          ]
+        }
+      ]
+    },
+    "11-iii": {
+      "enPage": 182,
+      "taPage": 200,
+      "prompt": [
+        {
+          "en": "Find centre and radius of the following circles. (iii)",
+          "ta": "பின்வரும் வட்டங்களுக்கு மையத்தையும் ஆரத்தையும் காண்க. (iii)",
+          "math": [
+            "x^2+y^2-x+2y-3=0"
+          ]
+        }
+      ]
+    },
+    "11-iv": {
+      "enPage": 182,
+      "taPage": 200,
+      "prompt": [
+        {
+          "en": "Find centre and radius of the following circles. (iv)",
+          "ta": "பின்வரும் வட்டங்களுக்கு மையத்தையும் ஆரத்தையும் காண்க. (iv)",
+          "math": [
+            "2x^2+2y^2-6x+4y+2=0"
+          ]
+        }
+      ]
+    },
+    "12": {
+      "enPage": 182,
+      "taPage": 200,
+      "prompt": [
+        {
+          "en": "If the equation «\\begin{aligned}&3x^2+(3-p)xy+qy^2\\\\ &\\quad{}-2px=8pq\\end{aligned}» represents a circle, find «p» and «q». Also determine the centre and radius of the circle.",
+          "ta": "«\\begin{aligned}&3x^2+(3-p)xy+qy^2\\\\ &\\quad{}-2px=8pq\\end{aligned}» என்ற சமன்பாடு வட்டத்தைக் குறிக்கும் எனில் «p» மற்றும் «q»-ன் மதிப்பு காண்க. மேலும் அந்த வட்டத்தின் மையம் மற்றும் ஆரம் காண்க.",
+          "math": []
+        }
+      ]
+    }
+  }
+}
