@@ -40,7 +40,7 @@ def run(build, shots):
 
             p.goto(url)
             p.locator('.chapter-hub-card').first.wait_for(state='visible')
-            assert p.locator('.chapter-hub-card').count() == 3
+            assert p.locator('.chapter-hub-card').count() == 4
             assert p.locator('.chapter-block').count() == 0
             p.locator('a[href="#chapter-2"]').tap()
             assert p.locator('a[href^="#ex-1."]').count() == 0

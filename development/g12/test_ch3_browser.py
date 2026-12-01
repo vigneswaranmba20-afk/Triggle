@@ -99,7 +99,7 @@ def run(build):
 
 def check_source(page, source, lang, width, overflows):
     for key, evidence in source['questions'].items():
-        qid = f"g12-ch3-ex{source['exercise']}-q{key}"
+        qid = f"g12-ch{source['chapter']}-ex{source['exercise']}-q{key}"
         page.evaluate('(id) => location.hash = id', qid)
         expect(page.locator('main')).to_have_attribute('data-route', qid)
         if page.locator('#deep').get_attribute('open') is None:

@@ -36,7 +36,8 @@
       "g12-ch3-ex3.4": 3,
       "g12-ch3-ex3.5": 10,
       "g12-ch3-ex3.6": 5,
-      "g12-ch3-ex3.7": 10
+      "g12-ch3-ex3.7": 10,
+      "g12-ch4-ex4.1": 12
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -602,23 +603,28 @@
       "title": "Inverse Trigonometric Functions",
       "numberedQuestions": 51,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 0,
-      "knownAuthoredTerminalItems": 0,
+      "newlyAuthoredNumbered": 7,
+      "knownAuthoredTerminalItems": 12,
       "exercises": {
         "4.1": {
           "volume": 1,
           "enPdfStart": 145,
           "taPdfStart": 159,
           "numberedQuestions": 7,
-          "terminalItems": null,
+          "terminalItems": 12,
           "questions": {
-            "g12-ch4-ex4.1-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.1-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.1-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.1-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.1-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.1-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch4-ex4.1-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch4-ex4.1-q1-i": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}},
+            "g12-ch4-ex4.1-q1-ii": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}},
+            "g12-ch4-ex4.1-q2-i": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}},
+            "g12-ch4-ex4.1-q2-ii": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}},
+            "g12-ch4-ex4.1-q2-iii": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}},
+            "g12-ch4-ex4.1-q3": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "diagram": "verified_quarter_period_anchors_and_bilingual_mobile"},
+            "g12-ch4-ex4.1-q4-i": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}},
+            "g12-ch4-ex4.1-q4-ii": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}},
+            "g12-ch4-ex4.1-q5": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}},
+            "g12-ch4-ex4.1-q6-i": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}},
+            "g12-ch4-ex4.1-q6-ii": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}},
+            "g12-ch4-ex4.1-q7": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}}
           }
         },
         "4.2": {
@@ -1894,11 +1900,11 @@
     }
   },
   "resume": {
-    "exercise": "4.1",
-    "questionId": "g12-ch4-ex4.1-q1",
+    "exercise": "4.2",
+    "questionId": "g12-ch4-ex4.2-q1",
     "volume": 1,
-    "enPdfStart": 145,
-    "taPdfStart": 159,
-    "instruction": "Inspect both Exercise 4.1 question pages and enumerate subparts. Validate domains and principal branches. Resolve remaining Chapter 2 and Chapter 3 editorial findings before certifying bilingual completion."
+    "enPdfStart": 150,
+    "taPdfStart": 165,
+    "instruction": "Inspect both Exercise 4.2 pages and enumerate labelled subparts, then author the cosine and inverse cosine solutions with exact domain and principal value checks. Resolve Chapter 2 and Chapter 3 editorial findings before certifying bilingual completion."
   }
 }
