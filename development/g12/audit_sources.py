@@ -91,6 +91,21 @@ def verify(source):
     expected_main = {e['exercise']: e['main'] for e in exercises if 'terminal' in e}
     by_number = Counter(ex for ex, _ in {(q['exercise'], q['key'].split('-')[0]) for q in rows})
     assert by_number == expected_main, by_number
+    ledger = json.loads((REPO/'docs/curriculum/grade-12/completion-ledger.json').read_text())
+    ledger_rows = {}
+    for chapter in ledger['chapters'].values():
+        for exercise, entry in chapter['exercises'].items():
+            assert entry['terminalItems'] == grouped[exercise], exercise
+            for question_id, evidence in entry['questions'].items():
+                assert question_id not in ledger_rows, question_id
+                assert evidence['status'] != 'missing', question_id
+                ledger_rows[question_id] = evidence
+    assert ledger_rows.keys() == {row['id'] for row in rows}
+    offsets = {e['exercise']: (8 if e['volume'] == 1 else 4) for e in exercises}
+    for row in rows:
+        expected_pages = {lang: row['pages'][lang] + offsets[row['exercise']] for lang in ('en', 'ta')}
+        assert ledger_rows[row['id']]['sourcePdf'] == expected_pages, row['id']
+    print(f'PASS {len(ledger_rows)} unique ledger IDs and both PDF anchors match the reviewer build.')
     blocks = 0
     inline_drift = set()
     for q in rows:

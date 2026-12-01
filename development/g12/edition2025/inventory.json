@@ -1,7 +1,7 @@
 {
   "edition": 2025,
   "manifest": "docs/reference-library/2025-user-textbook-manifest.json",
-  "units": "One numbered main question per printed number. Each last exercise in a chapter is multiple choice. PDF page numbers are one-based. Volume 1 has eight preliminary pages and volume 2 has four. Terminal counts use printed subpart labels where audited. Whole-grade terminal counts remain unconfirmed.",
+  "units": "One numbered main question per printed number. Each last exercise in a chapter is multiple choice. PDF page numbers are one-based. Volume 1 has eight preliminary pages and volume 2 has four. Terminal counts use separately presented printed subparts. The 92 exercises contain 1,096 terminal solution records.",
   "exercises": [
     {
       "exercise": "1.1",
