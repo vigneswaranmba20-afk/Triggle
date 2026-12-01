@@ -253,6 +253,7 @@ footer{border-top:1px solid var(--bond-border);margin-top:1rem;padding-block:.85
 /* MCQ options & feedback */
 .options{display:grid;gap:.45rem}
 .options button{justify-content:flex-start;gap:.6rem;min-width:0;text-align:start}
+.options button > .step{flex:1;min-width:0}
 .options button.bad{background:var(--surface-incorrect);border-color:var(--text-incorrect);color:var(--text-incorrect)}
 .options button.good{background:var(--surface-correct);border-color:var(--text-correct);color:var(--text-correct)}
 .bad-text{color:var(--text-incorrect)}

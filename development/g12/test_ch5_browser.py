@@ -13,6 +13,7 @@ from edition2025.ch5_ex5_2 import SOURCE as EX52
 from edition2025.ch5_ex5_3 import SOURCE as EX53
 from edition2025.ch5_ex5_4 import SOURCE as EX54
 from edition2025.ch5_ex5_5 import SOURCE as EX55
+from edition2025.ch5_ex5_6 import SOURCE as EX56
 from test_ch3_browser import Silent, check_source
 
 
@@ -44,7 +45,7 @@ def run(build):
                     page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
                     assert graph.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
                     assert '(3, −3)' in graph.get_attribute('alt')
-                for source,count in ((EX52,28),(EX53,6),(EX54,8),(EX55,11)):
+                for source,count in ((EX52,28),(EX53,6),(EX54,8),(EX55,11),(EX56,25)):
                     page.locator('.breadcrumb a[href="#chapter-5"]').tap()
                     page.locator(f'a[href="#ex-{source["exercise"]}"]').tap()
                     expect(page.locator('.exercise-grid a')).to_have_count(count)
@@ -71,7 +72,7 @@ def run(build):
         server.server_close()
     assert not overflows,overflows
     assert not errors,errors
-    print('PASS all 68 Chapter 5 routes and three figures in EN/TA at 320/390/412px.')
+    print('PASS all 93 Chapter 5 routes and three figures in EN/TA at 320/390/412px.')
 
 
 if __name__=='__main__':

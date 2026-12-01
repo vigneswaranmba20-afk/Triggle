@@ -47,7 +47,8 @@
       "g12-ch5-ex5.2": 28,
       "g12-ch5-ex5.3": 6,
       "g12-ch5-ex5.4": 8,
-      "g12-ch5-ex5.5": 11
+      "g12-ch5-ex5.5": 11,
+      "g12-ch5-ex5.6": 25
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -757,8 +758,8 @@
       "title": "Two Dimensional Analytical Geometry-II",
       "numberedQuestions": 69,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 44,
-      "knownAuthoredTerminalItems": 68,
+      "newlyAuthoredNumbered": 69,
+      "knownAuthoredTerminalItems": 93,
       "exercises": {
         "5.1": {
           "volume": 1,
@@ -878,33 +879,33 @@
           "enPdfStart": 223,
           "taPdfStart": 242,
           "numberedQuestions": 25,
-          "terminalItems": null,
+          "terminalItems": 25,
           "questions": {
-            "g12-ch5-ex5.6-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q16": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q17": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q18": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q19": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q20": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q21": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q22": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q23": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q24": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch5-ex5.6-q25": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch5-ex5.6-q1": {"status": "new", "sourcePdf": {"en": 223, "ta": 242}},
+            "g12-ch5-ex5.6-q2": {"status": "new", "sourcePdf": {"en": 223, "ta": 243}},
+            "g12-ch5-ex5.6-q3": {"status": "new", "sourcePdf": {"en": 223, "ta": 243}},
+            "g12-ch5-ex5.6-q4": {"status": "new", "sourcePdf": {"en": 223, "ta": 243}},
+            "g12-ch5-ex5.6-q5": {"status": "new", "sourcePdf": {"en": 223, "ta": 243}},
+            "g12-ch5-ex5.6-q6": {"status": "new", "sourcePdf": {"en": 223, "ta": 243}, "findings": ["The equations bound a rectangle, not a square. The English prompt asks for its inscribed circle centre. Tamil asks for a radius but gives ordered-pair options. Neither edition has a valid answer as printed."]},
+            "g12-ch5-ex5.6-q7": {"status": "new", "sourcePdf": {"en": 224, "ta": 243}},
+            "g12-ch5-ex5.6-q8": {"status": "new", "sourcePdf": {"en": 224, "ta": 243}},
+            "g12-ch5-ex5.6-q9": {"status": "new", "sourcePdf": {"en": 224, "ta": 243}},
+            "g12-ch5-ex5.6-q10": {"status": "new", "sourcePdf": {"en": 224, "ta": 243}},
+            "g12-ch5-ex5.6-q11": {"status": "new", "sourcePdf": {"en": 224, "ta": 243}},
+            "g12-ch5-ex5.6-q12": {"status": "new", "sourcePdf": {"en": 224, "ta": 243}},
+            "g12-ch5-ex5.6-q13": {"status": "new", "sourcePdf": {"en": 224, "ta": 244}},
+            "g12-ch5-ex5.6-q14": {"status": "new", "sourcePdf": {"en": 224, "ta": 244}, "findings": ["The Tamil prompt calls the displayed hyperbola an ellipse. The displayed minus sign determines the hyperbola."]},
+            "g12-ch5-ex5.6-q15": {"status": "new", "sourcePdf": {"en": 224, "ta": 244}, "findings": ["The Tamil prompt asks for an ellipse. A general ellipse is not uniquely specified, while the listed options are circles and uniquely determine the intended circle."]},
+            "g12-ch5-ex5.6-q16": {"status": "new", "sourcePdf": {"en": 225, "ta": 244}},
+            "g12-ch5-ex5.6-q17": {"status": "new", "sourcePdf": {"en": 225, "ta": 244}},
+            "g12-ch5-ex5.6-q18": {"status": "new", "sourcePdf": {"en": 225, "ta": 244}},
+            "g12-ch5-ex5.6-q19": {"status": "new", "sourcePdf": {"en": 225, "ta": 244}},
+            "g12-ch5-ex5.6-q20": {"status": "new", "sourcePdf": {"en": 225, "ta": 245}},
+            "g12-ch5-ex5.6-q21": {"status": "new", "sourcePdf": {"en": 225, "ta": 245}},
+            "g12-ch5-ex5.6-q22": {"status": "new", "sourcePdf": {"en": 225, "ta": 245}},
+            "g12-ch5-ex5.6-q23": {"status": "new", "sourcePdf": {"en": 225, "ta": 245}},
+            "g12-ch5-ex5.6-q24": {"status": "new", "sourcePdf": {"en": 225, "ta": 245}},
+            "g12-ch5-ex5.6-q25": {"status": "new", "sourcePdf": {"en": 225, "ta": 245}}
           }
         }
       }
@@ -1979,11 +1980,11 @@
     }
   ],
   "resume": {
-    "exercise": "5.6",
-    "questionId": "g12-ch5-ex5.6-q1",
+    "exercise": "6.1",
+    "questionId": "g12-ch6-ex6.1-q1",
     "volume": 1,
-    "enPdfStart": 223,
-    "taPdfStart": 242,
-    "instruction": "Compare every printed option and both answer keys before writing exact checks. Record ambiguous options and preserve the printed question and key."
+    "enPdfStart": 239,
+    "taPdfStart": 259,
+    "instruction": "Compare both printed exercise pages, enumerate all labelled parts and verify product of vectors, areas and volumes from exact vector arithmetic."
   }
 }
