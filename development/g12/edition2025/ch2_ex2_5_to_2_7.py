@@ -506,17 +506,26 @@ def records():
           [b("If «(x_1 + iy_1)(x_2 + iy_2)\\cdots(x_n + iy_n) = a + ib», show that «\\sum_{r=1}^{n} \\tan^{-1}\\left(\\dfrac{y_r}{x_r}\\right) = \\tan^{-1}\\left(\\dfrac{b}{a}\\right) + 2k\\pi,\\; k \\in \\mathbb{Z}».",
              "«(x_1 + iy_1)(x_2 + iy_2)\\cdots(x_n + iy_n) = a + ib» எனில் «\\sum_{r=1}^{n} \\tan^{-1}\\left(\\dfrac{y_r}{x_r}\\right) = \\tan^{-1}\\left(\\dfrac{b}{a}\\right) + 2k\\pi,\\; k \\in \\mathbb{Z}» எனக்காட்டுக.")],
           [
-              b("Write each factor in polar form «x_r + iy_r = r_r \\operatorname{cis}\\theta_r» and «a + ib = R \\operatorname{cis}\\phi».",
-                "ஒவ்வொரு காரணியையும் துருவ வடிவில் «x_r + iy_r = r_r \\operatorname{cis}\\theta_r» என எழுதுக.",
-                r"\arg\bigl((x_1+iy_1)\cdots(x_n+iy_n)\bigr) = \arg(a+ib) + 2k\pi \implies \sum_{r=1}^n \theta_r = \phi + 2k\pi"),
-              b("For positive real parts (or modulo «\\pi»/«2\\pi» branch adjustment), «\\theta_r = \\tan^{-1}(y_r/x_r)» and «\\phi = \\tan^{-1}(b/a)».",
-                "எனவே «\\sum_{r=1}^{n} \\tan^{-1}\\left(\\dfrac{y_r}{x_r}\\right) = \\tan^{-1}\\left(\\dfrac{b}{a}\\right) + 2k\\pi,\\; k \\in \\mathbb{Z}».")
+              b(r"The printed formula needs a quadrant condition. It holds, for example, if every «x_r>0» and «a>0». Then the principal inverse tangent gives the argument of each factor and of the product.",
+                r"அச்சிடப்பட்ட சூத்திரத்திற்குக் கால்பகுதி நிபந்தனை தேவை. எடுத்துக்காட்டாக எல்லா «x_r>0» மற்றும் «a>0» எனில், முதன்மை நேர்மாறு டேன் மதிப்பு ஒவ்வொரு காரணியின் வீச்சையும் பெருக்கற்பலனின் வீச்சையும் தரும்.",
+                r"\theta_r=\tan^{-1}\left(\dfrac{y_r}{x_r}\right)",
+                r"\phi=\tan^{-1}\left(\dfrac ba\right)"),
+              b(r"Multiplication adds arguments up to an integer multiple of «2\pi».",
+                r"கலப்பெண்களைப் பெருக்கும்போது வீச்சுகளின் கூடுதலுக்கும் பெருக்கற்பலனின் வீச்சுக்கும் இடையிலான வேறுபாடு «2\pi»-ன் முழு மடங்கு.",
+                r"\sum_{r=1}^n\theta_r=\phi+2k\pi"),
           ],
           [
-              b("Multiplying complex numbers adds their arguments up to an integer multiple of «2\\pi».",
-                "கலப்பெண்களைப் பெருக்கும்போது அவற்றின் வீச்சுகள் «2\\pi»-ன் முழு மடங்கிற்குள் கூடும்.")
+              b(r"For a negative real part, the principal inverse tangent can differ from the argument by «\pi». For example, take three factors equal to «1+i». Their product is «-2+2i».",
+                r"மெய்ப்பகுதி எதிர்மமாக இருந்தால், முதன்மை நேர்மாறு டேன் மதிப்புக்கும் வீச்சுக்கும் «\pi» வேறுபாடு இருக்கலாம். எடுத்துக்காட்டாக, «1+i» என்ற மூன்று காரணிகளை எடுத்துக்கொள்க. அவற்றின் பெருக்கற்பலன் «-2+2i».",
+                r"\sum_{r=1}^3\tan^{-1}(1)=\dfrac{3\pi}{4}",
+                r"\tan^{-1}\left(\dfrac{2}{-2}\right)=-\dfrac{\pi}{4}"),
+              b(r"The difference is «\pi», so the formula as printed fails here. If a real part in a denominator is zero, its displayed quotient is undefined. For nonzero complex numbers, use their actual arguments instead.",
+                r"வேறுபாடு «\pi». எனவே அச்சிட்ட சூத்திரம் இங்கு பொருந்தாது. பகுதியிலுள்ள மெய்ப்பகுதி பூச்சியமெனில், அந்தப் பின்னம் வரையறுக்கப்படாது. பூச்சியமற்ற கலப்பெண்களின் உண்மையான வீச்சுகளைப் பயன்படுத்தலாம்."),
           ],
-          b("Shown: argument sum identity", "நிறுவப்பட்டது", r"\sum_{r=1}^n \tan^{-1}\left(\frac{y_r}{x_r}\right) = \tan^{-1}\left(\frac{b}{a}\right) + 2k\pi")),
+          b(r"With principal inverse tangents and all printed quotients defined, the general relation is modulo π.",
+            r"அச்சிட்ட எல்லாப் பின்னங்களும் வரையறுக்கப்படும்போது, முதன்மை நேர்மாறு டேன் மதிப்புகளுக்கிடையிலான பொது உறவு பின்வருமாறு. வேறுபாடு π-ன் முழு மடங்கு.",
+            r"\sum_{r=1}^n\tan^{-1}\left(\dfrac{y_r}{x_r}\right)",
+            r"=\tan^{-1}\left(\dfrac ba\right)+m\pi,\quad m\in\mathbb Z")),
 
         q(7, "4", 83, 89,
           [b("If «\\dfrac{1 + z}{1 - z} = \\cos 2\\theta + i\\sin 2\\theta», show that «z = i\\tan\\theta».",
@@ -527,10 +536,8 @@ def records():
                 r"\begin{aligned} 1 + z &= (1 - z)e^{i2\theta} \implies z(1 + e^{i2\theta}) = e^{i2\theta} - 1 \\ z &= \frac{e^{i2\theta} - 1}{e^{i2\theta} + 1} = \frac{e^{i\theta}(e^{i\theta} - e^{-i\theta})}{e^{i\theta}(e^{i\theta} + e^{-i\theta})} = \frac{2i\sin\theta}{2\cos\theta} = i\tan\theta \end{aligned}")
           ],
           [
-              b("Alternatively, apply componendo and dividendo to «\\dfrac{1+z}{1-z} = \\dfrac{\\cos 2\\theta + i\\sin 2\\theta}{1}».",
-                "மாற்றாக, கூட்டல்-கழித்தல் விகித விதியை (componendo and dividendo) பயன்படுத்தலாம்."),
-              b("Domain note: «\\cos\\theta \\neq 0» (i.e., «e^{i2\\theta} \\neq -1» so «z \\neq \\infty»).",
-                "சார்பகக் குறிப்பு: «\\cos\\theta \\neq 0».")
+              b(r"The given fraction already requires «z\ne1». If «e^{2i\theta}=-1», then the cross-multiplied equation would give «1+z=-(1-z)», which simplifies to «1=-1». Thus «\cos\theta\ne0» whenever the given equality holds.",
+                r"கொடுக்கப்பட்ட பின்னம் வரையறுக்கப்பட «z\ne1» தேவை. «e^{2i\theta}=-1» எனில், குறுக்குப் பெருக்கலில் «1+z=-(1-z)» கிடைக்கும். இதைச் சுருக்க «1=-1» என்ற முரண்பாடு வருகிறது. எனவே கொடுத்த சமன்பாடு நிறைவேறும்போது «\cos\theta\ne0»."),
           ],
           b("Shown: «z = i\\tan\\theta»", "நிறுவப்பட்டது: «z = i\\tan\\theta»", r"z = i\tan\theta")),
 
@@ -575,12 +582,13 @@ def records():
                 "«z = x + iy» எனப் பிரதியிட்டுப் பகுதியை மெய்யாக்கவும்.",
                 r"\frac{x + i(y-1)}{(x+2) + iy} = \frac{\bigl(x(x+2) + y(y-1)\bigr) + i\bigl((x+2)(y-1) - xy\bigr)}{(x+2)^2 + y^2}"),
               b("Since the argument is «\\dfrac{\\pi}{4}», the real and imaginary parts are equal and positive, so «\\tan\\frac{\\pi}{4} = 1» gives:",
-                "வீச்சு «\\dfrac{\\pi}{4}» என்பதால் மெய் மற்றும் கற்பனைப் பகுதிகள் சமம்; எனவே:",
+                "வீச்சு «\\dfrac{\\pi}{4}» என்பதால் மெய் மற்றும் கற்பனைப் பகுதிகள் சமமாகவும் நேர்மமாகவும் இருக்கும். எனவே:",
                 r"\begin{aligned} (x+2)(y-1) - xy &= x(x+2) + y(y-1) \\ 2y - x - 2 &= x^2 + 2x + y^2 - y \\ x^2 + y^2 + 3x - 3y + 2 &= 0 \end{aligned}")
           ],
           [
-              b("Geometrically, «\\arg\\left(\\frac{z-i}{z+2}\\right) = \\frac{\\pi}{4}» is a circular arc (major arc) joining «(-2, 0)» and «(0, 1)» lying on the circle «x^2+y^2+3x-3y+2=0».",
-                "வடிவியலாக இது «(-2, 0)» மற்றும் «(0, 1)» புள்ளிகளை இணைக்கும் வட்ட வில்லாகும்.")
+              b("Only the arc satisfying the positivity condition also has the given argument. At the endpoints the quotient is zero or undefined, so neither endpoint has the specified argument.",
+                "நேர்ம நிபந்தனையை நிறைவேற்றும் வில்லில் மட்டுமே கொடுத்த வீச்சு கிடைக்கும். வில்லின் முனைப்புள்ளிகளில் பின்னம் பூச்சியமாகவோ வரையறுக்கப்படாமலோ இருப்பதால் கொடுத்த வீச்சு கிடைக்காது.",
+                r"2y-x-2>0", r"(x,y)\ne(-2,0),\quad (x,y)\ne(0,1)"),
           ],
           b("Shown: «x^2 + y^2 + 3x - 3y + 2 = 0»", "நிறுவப்பட்டது: «x^2 + y^2 + 3x - 3y + 2 = 0»", r"x^2 + y^2 + 3x - 3y + 2 = 0")),
     ]

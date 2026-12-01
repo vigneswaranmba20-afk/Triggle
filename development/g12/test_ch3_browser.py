@@ -1,0 +1,142 @@
+"""Exercises 3.1–3.7 source-to-reader, mobile navigation and offline checks."""
+import functools
+from http.server import ThreadingHTTPServer
+import os
+from pathlib import Path
+import re
+import sys
+import threading
+
+from playwright.sync_api import expect, sync_playwright
+
+from edition2025.ch3_ex3_1 import SOURCE as EX31
+from edition2025.ch3_ex3_2 import SOURCE as EX32
+from edition2025.ch3_ex3_3 import SOURCE as EX33
+from edition2025.ch3_ex3_4 import SOURCE as EX34
+from edition2025.ch3_ex3_5 import SOURCE as EX35
+from edition2025.ch3_ex3_6 import SOURCE as EX36
+from edition2025.ch3_ex3_7 import SOURCE as EX37
+from test_browser import Silent
+
+
+def run(build):
+    server = ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Silent, directory=build))
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    url = f'http://127.0.0.1:{server.server_port}/'
+    errors = []
+    overflows = []
+    try:
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch(
+                executable_path=os.environ.get('CHROMIUM_PATH') or None, args=['--no-sandbox'],
+            )
+            for width in (320, 390, 412):
+                context = browser.new_context(viewport={'width': width, 'height': 844}, is_mobile=True, has_touch=True)
+                page = context.new_page()
+                page.on('pageerror', lambda error: errors.append(str(error)))
+                page.goto(url)
+                page.locator('a[href="#chapter-3"]').tap()
+                page.locator('a[href="#ex-3.1"]').tap()
+                expect(page.locator('.exercise-grid a')).to_have_count(14)
+                page.locator('.exercise-grid a').first.tap()
+                page.locator('#deep summary').tap()
+                for lang in ('en', 'ta'):
+                    if lang == 'ta':
+                        page.locator('#language').tap()
+                        expect(page.locator('#deep')).to_have_attribute('open', '')
+                    expect(page.locator('html')).to_have_attribute('lang', lang)
+                    check_source(page, EX31, lang, width, overflows)
+                    page.locator('.nav-top a').first.tap()
+                    expect(page.locator('main')).to_have_attribute('data-route', 'g12-ch3-ex3.1-q9')
+                    page.locator('.nav-top a.next').tap()
+                    expect(page.locator('main')).to_have_attribute('data-route', 'g12-ch3-ex3.1-q10')
+                    page.locator('.breadcrumb a[href="#ex-3.1"]').tap()
+                    expect(page.locator('.exercise-grid a')).to_have_count(14)
+                    page.locator('.exercise-grid a').first.tap()
+                    if page.locator('#deep').get_attribute('open') is None:
+                        page.locator('#deep summary').tap()
+                page.locator('.breadcrumb a[href="#chapter-3"]').tap()
+                page.locator('a[href="#ex-3.2"]').tap()
+                expect(page.locator('.exercise-grid a')).to_have_count(5)
+                for lang in ('ta', 'en'):
+                    if lang == 'en':
+                        page.locator('#language').tap()
+                    check_source(page, EX32, lang, width, overflows)
+                    chart = page.locator('.question-figure img')
+                    expect(chart).to_be_visible()
+                    page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
+                    assert '(2, −2)' in chart.get_attribute('alt')
+                    assert chart.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
+                    expect(page.locator('.question-figure figcaption')).to_contain_text(
+                        'intersections' if lang == 'en' else 'வெட்டுப்புள்ளிகள்',
+                    )
+                for source in (EX33, EX34, EX35, EX36, EX37):
+                    page.locator('.breadcrumb a[href="#chapter-3"]').tap()
+                    page.locator(f'a[href="#ex-{source["exercise"]}"]').tap()
+                    expect(page.locator('.exercise-grid a')).to_have_count(len(source['questions']))
+                    check_source(page, source, 'en', width, overflows)
+                    page.locator('#language').tap()
+                    check_source(page, source, 'ta', width, overflows)
+                    page.locator('#language').tap()
+                page.evaluate('(id) => location.hash = id', 'g12-ch3-ex3.2-q5')
+                expect(page.locator('main')).to_have_attribute('data-route', 'g12-ch3-ex3.2-q5')
+                page.evaluate('navigator.serviceWorker.ready')
+                page.wait_for_function('!!navigator.serviceWorker.controller')
+                context.set_offline(True)
+                page.reload()
+                expect(page.locator('main')).to_have_attribute('data-route', 'g12-ch3-ex3.2-q5')
+                page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
+                expect(page.locator('.answer')).to_be_visible()
+                context.close()
+            browser.close()
+    finally:
+        server.shutdown()
+        server.server_close()
+    assert not errors, errors
+    assert not overflows, overflows
+    print('PASS all 55 Chapter 3 routes in EN/TA at 320/390/412px, exact source rendering, diagram, navigation and offline reload.')
+
+
+def check_source(page, source, lang, width, overflows):
+    for key, evidence in source['questions'].items():
+        qid = f"g12-ch3-ex{source['exercise']}-q{key}"
+        page.evaluate('(id) => location.hash = id', qid)
+        expect(page.locator('main')).to_have_attribute('data-route', qid)
+        if page.locator('#deep').get_attribute('open') is None:
+            page.locator('#deep summary').tap()
+        expect(page.locator('.quick')).to_be_visible()
+        expect(page.locator('.answer')).to_be_visible()
+        expect(page.locator('.quick .katex')).not_to_have_count(0)
+        expect(page.locator('.katex-error')).to_have_count(0)
+        for step, block in zip(page.locator('.prompt .step').all(), evidence['prompt'], strict=True):
+            parts = re.split(r'«([^»]+)»', block[lang])
+            assert step.locator(':scope > p').all_text_contents() == [p for p in parts[::2] if p.strip()]
+            assert step.locator('annotation[encoding="application/x-tex"]').all_text_contents() == parts[1::2] + block['math']
+        if evidence.get('options'):
+            for option, source_option in zip(page.locator('.options .step').all(), evidence['options'], strict=True):
+                parts = re.split(r'«([^»]+)»', source_option[lang])
+                assert option.locator(':scope > p').all_text_contents() == [p for p in parts[::2] if p.strip()]
+                assert option.locator('annotation').all_text_contents() == parts[1::2] + source_option['math']
+            choices = page.locator('.options button')
+            if key == '8' or (key == '9' and lang == 'ta'):
+                expect(page.locator('.options button:disabled')).to_have_count(4)
+            if key == '1':
+                choices.nth(3).tap()
+                expect(choices.nth(3)).to_have_class('good')
+        if qid == 'g12-ch3-ex3.6-q2':
+            diagram = page.locator('.question-figure img')
+            expect(diagram).to_be_visible()
+            assert '(2.5, 9.75)' in diagram.get_attribute('alt')
+            assert diagram.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
+            expect(page.locator('.question-figure figcaption')).to_contain_text(
+                'vertical scales' if lang == 'en' else 'செங்குத்து அளவுகோல்கள்',
+            )
+        expect(page.locator('main .meta')).to_contain_text(f"PDF {evidence[lang + 'Page'] + 8}")
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (width, lang, qid)
+        for formula in page.locator('main .formula:visible').all():
+            if not formula.evaluate('e => e.scrollWidth <= e.clientWidth + 1'):
+                overflows.append((width, lang, qid, formula.locator('annotation').text_content()))
+
+
+if __name__ == '__main__':
+    run(Path(sys.argv[1]).resolve())

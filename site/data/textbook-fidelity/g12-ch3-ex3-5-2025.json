@@ -1,0 +1,140 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "chapter": 3,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "exercise": "3.5",
+  "sourceReview": "Compared both 2025 textbook page images. Formula glyphs are represented in LaTeX.",
+  "questions": {
+    "1-i": {
+      "enPage": 124,
+      "taPage": 135,
+      "prompt": [
+        {
+          "en": "Solve the following equations (i)",
+          "ta": "பின்வரும் சமன்பாடுகளைத் தீர்க்க (i)",
+          "math": [
+            "\\sin^2 x-5\\sin x+4=0"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 124,
+      "taPage": 135,
+      "prompt": [
+        {
+          "en": "Solve the following equations (ii)",
+          "ta": "பின்வரும் சமன்பாடுகளைத் தீர்க்க (ii)",
+          "math": [
+            "12x^3+8x=29x^2-4"
+          ]
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 124,
+      "taPage": 135,
+      "prompt": [
+        {
+          "en": "Examine for the rational roots of (i)",
+          "ta": "விகிதமுறு மூலங்கள் உள்ளதா என ஆராய்க. (i)",
+          "math": [
+            "2x^3-x^2-1=0"
+          ]
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 124,
+      "taPage": 135,
+      "prompt": [
+        {
+          "en": "Examine for the rational roots of (ii)",
+          "ta": "விகிதமுறு மூலங்கள் உள்ளதா என ஆராய்க. (ii)",
+          "math": [
+            "x^8-3x+1=0"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 124,
+      "taPage": 135,
+      "prompt": [
+        {
+          "en": "Solve :",
+          "ta": "தீர்க்க :",
+          "math": [
+            "8x^{\\frac{3}{2n}}-8x^{\\frac{-3}{2n}}=63"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "enPage": 124,
+      "taPage": 135,
+      "prompt": [
+        {
+          "en": "Solve :",
+          "ta": "தீர்க்க :",
+          "math": [
+            "\\begin{aligned}&2\\sqrt{\\dfrac{x}{a}}+3\\sqrt{\\dfrac{a}{x}}\\\\ &\\qquad=\\dfrac{b}{a}+\\dfrac{6a}{b}\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "5-i": {
+      "enPage": 124,
+      "taPage": 135,
+      "prompt": [
+        {
+          "en": "Solve the equations (i)",
+          "ta": "சமன்பாடுகளைத் தீர்க்க: (i)",
+          "math": [
+            "\\begin{aligned}&6x^4-35x^3+62x^2\\\\ &\\qquad{}-35x+6=0\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "5-ii": {
+      "enPage": 124,
+      "taPage": 135,
+      "prompt": [
+        {
+          "en": "Solve the equations (ii)",
+          "ta": "சமன்பாடுகளைத் தீர்க்க: (ii)",
+          "math": [
+            "x^4+3x^3-3x-1=0"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "enPage": 124,
+      "taPage": 135,
+      "prompt": [
+        {
+          "en": "Find all real numbers satisfying «4^x-3(2^{x+2})+2^5=0».",
+          "ta": "«4^x-3(2^{x+2})+2^5=0» எனும் சமன்பாட்டை நிறைவு செய்யும் அனைத்து மெய்யெண்களையும் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "7": {
+      "enPage": 124,
+      "taPage": 135,
+      "prompt": [
+        {
+          "en": "Solve the equation «\\begin{aligned}&6x^4-5x^3-38x^2\\\\ &\\qquad{}-5x+6=0\\end{aligned}» if it is known that «\\dfrac13» is a solution.",
+          "ta": "«\\begin{aligned}&6x^4-5x^3-38x^2\\\\ &\\qquad{}-5x+6=0\\end{aligned}» எனும் சமன்பாட்டின் ஒரு தீர்வு «\\dfrac13» எனில், சமன்பாட்டின் தீர்வு காண்க.",
+          "math": []
+        }
+      ]
+    }
+  }
+}

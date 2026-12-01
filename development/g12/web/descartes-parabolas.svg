@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 350">
+  <g fill="none" stroke="#526071" stroke-width="1.5">
+    <path d="M35 115H286M44 134V24"/>
+    <path d="M35 303H286M44 320V182"/>
+  </g>
+  <!-- Common x scale: 42 px/unit. Upper origin (44,115), y scale 13 px/unit.
+       Lower origin (44,303), y scale 6 px/unit. Both curves span x = 0 to 5. -->
+  <path id="p" d="M44 37Q149 199.5 254 37" fill="none" stroke="#234c91" stroke-width="2.5"/>
+  <path id="q" d="M44 207Q149 282 254 207" fill="none" stroke="#234c91" stroke-width="2.5"/>
+  <g fill="#103a68">
+    <circle cx="128" cy="115" r="3.5"/>
+    <circle cx="170" cy="115" r="3.5"/>
+  </g>
+  <g fill="#526071" stroke="#526071">
+    <path d="M106 137L125 119M190 137L173 119" fill="none"/>
+    <path d="M149 252V300M146 303H152" fill="none" stroke-dasharray="3 3"/>
+    <circle cx="149" cy="244.5" r="2.5"/>
+  </g>
+  <g font-family="sans-serif" font-size="15" fill="#253041">
+    <text x="29" y="25">y</text><text x="29" y="132">0</text><text x="287" y="128">x</text>
+    <text x="68" y="153">(2, 0)</text><text x="185" y="153">(3, 0)</text>
+    <text x="232" y="26">y = P(x)</text>
+    <text x="29" y="185">y</text><text x="29" y="320">0</text><text x="287" y="317">x</text>
+    <text x="156" y="260">(2.5, 9.75)</text><text x="232" y="195">y = Q(x)</text>
+  </g>
+</svg>

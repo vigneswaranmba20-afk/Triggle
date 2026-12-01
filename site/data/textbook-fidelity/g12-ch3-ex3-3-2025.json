@@ -1,0 +1,106 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "chapter": 3,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "exercise": "3.3",
+  "sourceReview": "Compared both 2025 textbook page images. Formula glyphs are represented in LaTeX.",
+  "questions": {
+    "1": {
+      "enPage": 117,
+      "taPage": 127,
+      "prompt": [
+        {
+          "en": "Solve the cubic equation : «2x^3-x^2-18x+9=0» if sum of two of its roots vanishes.",
+          "ta": "«2x^3-x^2-18x+9=0» எனும் முப்படி பல்லுறுப்புக்கோவைச் சமன்பாட்டின் மூலங்களில் இரண்டின் கூட்டல் தொகை பூச்சியமெனில் சமன்பாட்டின் தீர்வு காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "2": {
+      "enPage": 117,
+      "taPage": 127,
+      "prompt": [
+        {
+          "en": "Solve the equation «9x^3-36x^2+44x-16=0» if the roots form an arithmetic progression.",
+          "ta": "«9x^3-36x^2+44x-16=0»-ன் மூலங்கள் கூட்டுத் தொடரில் அமைந்தவை எனில், சமன்பாட்டைத் தீர்க்க.",
+          "math": []
+        }
+      ]
+    },
+    "3": {
+      "enPage": 117,
+      "taPage": 127,
+      "prompt": [
+        {
+          "en": "Solve the equation «3x^3-26x^2+52x-24=0» if its roots form a geometric progression.",
+          "ta": "«3x^3-26x^2+52x-24=0»-ன் மூலங்கள் பெருக்குத்தொடரில் அமைந்தவை எனில், சமன்பாட்டைத் தீர்க்க.",
+          "math": []
+        }
+      ]
+    },
+    "4": {
+      "enPage": 117,
+      "taPage": 128,
+      "prompt": [
+        {
+          "en": "Determine «k» and solve the equation «2x^3-6x^2+3x+k=0» if one of its roots is twice the sum of the other two roots.",
+          "ta": "«2x^3-6x^2+3x+k=0» எனும் சமன்பாட்டின் ஒரு மூலம் மற்ற இரு மூலங்களின் கூடுதலின் இரு மடங்கு எனில், «k»-ன் மதிப்பைக் காண்க. மேலும் சமன்பாட்டைத் தீர்க்க.",
+          "math": []
+        }
+      ]
+    },
+    "5": {
+      "enPage": 117,
+      "taPage": 128,
+      "prompt": [
+        {
+          "en": "Find all zeros of the polynomial «\\begin{aligned}&x^6-3x^5-5x^4+22x^3\\\\ &\\quad{}-39x^2-39x+135\\end{aligned}», if it is known that «1+2i» and «\\sqrt{3}» are two of its zeros.",
+          "ta": "«1+2i» மற்றும் «\\sqrt{3}» ஆகியவை «\\begin{aligned}&x^6-3x^5-5x^4+22x^3\\\\ &\\quad{}-39x^2-39x+135\\end{aligned}» என்ற பல்லுறுப்புக் கோவையின் இரு பூச்சியமாக்கிகள் எனில் அனைத்து பூச்சியமாக்கிகளையும் கண்டறிக.",
+          "math": []
+        }
+      ]
+    },
+    "6-i": {
+      "enPage": 117,
+      "taPage": 128,
+      "prompt": [
+        {
+          "en": "Solve the cubic equations : (i)",
+          "ta": "பின்வரும் முப்படி சமன்பாடுகளைத் தீர்க்க: (i)",
+          "math": [
+            "2x^3-9x^2+10x=3"
+          ]
+        }
+      ]
+    },
+    "6-ii": {
+      "enPage": 117,
+      "taPage": 128,
+      "prompt": [
+        {
+          "en": "Solve the cubic equations : (ii)",
+          "ta": "பின்வரும் முப்படி சமன்பாடுகளைத் தீர்க்க: (ii)",
+          "math": [
+            "8x^3-2x^2-7x+3=0"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "enPage": 117,
+      "taPage": 128,
+      "prompt": [
+        {
+          "en": "Solve the equation : «x^4-14x^2+45=0».",
+          "ta": "«x^4-14x^2+45=0» எனும் சமன்பாட்டைத் தீர்க்க.",
+          "math": []
+        }
+      ]
+    }
+  }
+}

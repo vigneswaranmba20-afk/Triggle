@@ -199,13 +199,22 @@ def verify_ex2_7():
     assert r"\frac{1}{\sqrt{2}}(1 + i)" in item(7, "2-i")['answer']['math'][0]
     assert simplify((cos(pi / 6) - I * sin(pi / 6)) / (2 * (cos(pi / 3) + I * sin(pi / 3))) - (-I / 2)) == 0
     assert item(7, "2-ii")['answer']['math'][0] == r"\frac{-i}{2}"
-    item(7, "3-i"); item(7, "3-ii")
+    item(7, "3-i")
+    branch = item(7, "3-ii")
+    a, b = simplify((1 + I)**3).as_real_imag()
+    principal_difference = 3*sp.atan(1) - sp.atan(b/a)
+    assert principal_difference == pi and principal_difference % (2*pi) != 0
+    assert branch['answer']['math'][-1].endswith(r'+m\pi,\quad m\in\mathbb Z')
     th = sp.symbols('theta', real=True)
     z4 = (exp(2 * I * th) - 1) / (exp(2 * I * th) + 1)
     assert simplify((z4 - I * sp.tan(th)).rewrite(sp.cos)) == 0 and item(7, "4")['answer']['math'][0] == r"z = i\tan\theta"
     item(7, "5-i"); item(7, "5-ii")
-    # Verify (z-i)/(z+2) has arg pi/4 on x^2+y^2+3x-3y+2=0 (e.g. z = -1 + 2i? (-1+i)/(1+2i) -> no, check (-1+i)? Let's test z = 1+i -> 1/(3+i) no; solve x^2+y^2+3x-3y+2=0 at x=0: y^2-3y+2=0 -> y=2: (2i-i)/(2+0i)=i/2 (arg pi/2? no, at y=2: (0+i)/2 -> pi/2? Wait: x=0,y=2 -> z-i=i, z+2=2+2i -> i/(2+2i) = (2+2i)/8 -> arg pi/4!))
-    assert simplify(arg((2 * I - I) / (2 * I + 2)) - pi / 4) == 0
+    x, y = sp.symbols('x y', real=True)
+    quotient = (x + I*y - I)/(x + I*y + 2)
+    numerator = simplify((Re(quotient) - Im(quotient))*((x+2)**2+y**2))
+    assert expand(numerator) == x**2+y**2+3*x-3*y+2
+    assert simplify(Im(quotient)*((x+2)**2+y**2)) == -x+2*y-2
+    assert arg(quotient.subs({x: 0, y: 2})) == pi/4
     assert item(7, "6")['answer']['math'][0] == "x^2 + y^2 + 3x - 3y + 2 = 0"
     print("PASS Ex 2.7 (12 items): polar forms, principal arguments in (-pi, pi], Euler identities.")
 
@@ -252,6 +261,13 @@ def verify_ex2_9():
         r = item(9, str(n))
         assert r['correct'] == [ans], (n, r['correct'], ans)
     # Independent SymPy verification of key MCQs
+    q3 = item(9, "3")
+    assert '«z, iz,»' in q3['prompt'][0]['en']
+    assert '«z, iz,»' not in q3['prompt'][0]['ta'] and 'விடுபட்டுள்ளது' in q3['quick'][0]['ta']
+    x, y = sp.symbols('x y', real=True)
+    determinant = Matrix([[x, y], [-y, x]]).det()
+    assert determinant == x**2+y**2
+    assert q3['answer']['math'] == [r'\frac{1}{2}|z|^2']
     om = Rational(-1, 2) + I * sqrt(3) / 2
     assert simplify(Abs((sqrt(3) + I)**3 * (3 * I + 4)**2 / (8 + 6 * I)**2) - 2) == 0  # Q5
     assert simplify(Abs(Rational(3, 2) - 2 * I) - (Rational(3, 2) - 2 * I) - (1 + 2 * I)) == 0  # Q10
@@ -265,7 +281,12 @@ def verify_ex2_9():
     det25 = Matrix([[z + 1, om, om**2], [om, z + om**2, 1], [om**2, 1, z + om]]).det()
     assert simplify(det25 - z**3) == 0  # Q25: only distinct root is 0 (multiplicity 3)
     # Verify Q8 Tamil discrepancy is documented
-    assert "மீப்பெரு" in item(9, "8")['prompt'][0]['ta'] and "discrepancy" in item(9, "8")['deep'][0]['en'].lower()
+    q8 = item(9, "8")
+    assert "மீப்பெரு" in q8['prompt'][0]['ta'] and "discrepancy" in q8['deep'][0]['en'].lower()
+    assert q8['correct'] == [1] and q8['correctByLanguage'] == {'ta': [3]}
+    r = sp.Symbol('r', positive=True)
+    assert sp.solve_univariate_inequality(Abs(r-3/r) <= 2, r).as_set() == sp.Interval(1, 3)
+    assert all(abs(n - Rational(3, n)) == 2 for n in (1, 3))
     print("PASS Ex 2.9 (25 MCQs): printed answer keys, SymPy checks, and Q8 Tamil discrepancy.")
 
 

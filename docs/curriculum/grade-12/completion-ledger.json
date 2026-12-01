@@ -1,0 +1,1904 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "684da4da6e52eb98f954576daeb02c1143f591d5",
+  "edition": 2025,
+  "sourceAudit": {
+    "inventory": "development/g12/edition2025/inventory.json",
+    "bookManifest": "docs/reference-library/2025-user-textbook-manifest.json",
+    "allFourPdfHashesMatched": true,
+    "countingUnit": "Main textbook numbers are counted once. Explicitly labelled subparts count separately as terminal items. A null terminal count means subparts have not been enumerated.",
+    "currentPrinting": "All four Drive volumes match the recorded 2025 SHA-256 hashes and all 92 bilingual exercise headings were rechecked. A distinct 2026–27 prescribed printing has not been compared."
+  },
+  "validation": {
+    "traceMathGuard": {
+      "commit": "000c1d99",
+      "testsPassed": 95,
+      "testsFailed": 0,
+      "scope": "Separate TRACE launch candidate. Grade 12 independent oracles run in the reviewer build."
+    },
+    "tamilPilot": {
+      "commit": "8571bd1f",
+      "cases": 60,
+      "truePositive": 30,
+      "falsePositive": 0,
+      "falseNegative": 10,
+      "trueNegative": 20,
+      "missedGrammarMutations": 10,
+      "productionGate": false
+    },
+    "chapter2InlineReview": "An inline formula difference is a review signal. Equivalent shortened working can trigger it.",
+    "grade12Answers": {
+      "g12-ch1": 91,
+      "g12-ch2": 112,
+      "g12-ch3-ex3.1": 14,
+      "g12-ch3-ex3.2": 5,
+      "g12-ch3-ex3.3": 8,
+      "g12-ch3-ex3.4": 3,
+      "g12-ch3-ex3.5": 10,
+      "g12-ch3-ex3.6": 5,
+      "g12-ch3-ex3.7": 10
+    },
+    "chapter2InlineReviewCount": 81,
+    "traceMathGuardV15a": {
+      "commit": "985a9bbf6c34a9cd069a3cba3c04c078a0f3c0a1",
+      "testsPassed": 59,
+      "testsFailed": 0,
+      "scope": "Standalone upstream suite. Chapter 3 uses independent exact polynomial checks."
+    }
+  },
+  "statusProfiles": {
+    "missing": {
+      "sourceAvailability": "paired_textbook_pdfs_exercise_headings_confirmed",
+      "english": "missing",
+      "tamil": "missing",
+      "mathVerification": "pending",
+      "tamilValidation": "pending",
+      "diagram": "needs_triage",
+      "mobileUI": "pending",
+      "integration": "missing",
+      "deployment": "not_deployed",
+      "liveVerification": "pending",
+      "editorial": "pending",
+      "blockers": [
+        "Inspect both question pages and enumerate labelled subparts before authoring."
+      ]
+    },
+    "baseline": {
+      "sourceAvailability": "paired_2025_textbook_pdfs_historical_authoring_full_reaudit_pending",
+      "english": "authored",
+      "tamil": "authored",
+      "mathVerification": "chapter_oracle_answer_checks_passed",
+      "tamilValidation": "bilingual_fields_present_semantic_review_open",
+      "diagram": "needs_question_level_review",
+      "mobileUI": "baseline_chapter_browser_coverage",
+      "integration": "merged_baseline",
+      "deployment": "baseline_cloudflare_workflow_verified",
+      "liveVerification": "question_level_not_rechecked",
+      "editorial": "pending",
+      "blockers": [
+        "Audit source wording, diagram needs and Tamil educational depth per item."
+      ]
+    },
+    "new": {
+      "sourceAvailability": "both_2025_question_pages_visually_checked",
+      "english": "authored",
+      "tamil": "authored",
+      "mathVerification": "exact_answer_oracle_passed",
+      "tamilValidation": "paired_source_and_formula_review_grammar_editorial_pending",
+      "diagram": "not_required",
+      "mobileUI": "passed_320_390_412_en_ta",
+      "integration": "reviewer_bundle_validated_locally",
+      "deployment": "not_deployed",
+      "liveVerification": "pending",
+      "editorial": "pending",
+      "blockers": [
+        "Independent Tamil editorial review pending."
+      ]
+    }
+  },
+  "chapters": {
+    "g12-ch1": {
+      "title": "Applications of Matrices and Determinants",
+      "numberedQuestions": 63,
+      "previouslyAuthoredNumbered": 63,
+      "newlyAuthoredNumbered": 0,
+      "knownAuthoredTerminalItems": 91,
+      "exercises": {
+        "1.1": {
+          "volume": 1,
+          "enPdfStart": 23,
+          "taPdfStart": 24,
+          "numberedQuestions": 15,
+          "terminalItems": 19,
+          "questions": {
+            "g12-ch1-ex1.1-q1-i": {"status": "baseline", "sourcePdf": {"en": 23, "ta": 24}},
+            "g12-ch1-ex1.1-q1-ii": {"status": "baseline", "sourcePdf": {"en": 23, "ta": 24}},
+            "g12-ch1-ex1.1-q1-iii": {"status": "baseline", "sourcePdf": {"en": 23, "ta": 24}},
+            "g12-ch1-ex1.1-q2-i": {"status": "baseline", "sourcePdf": {"en": 23, "ta": 24}},
+            "g12-ch1-ex1.1-q2-ii": {"status": "baseline", "sourcePdf": {"en": 23, "ta": 24}},
+            "g12-ch1-ex1.1-q2-iii": {"status": "baseline", "sourcePdf": {"en": 23, "ta": 24}},
+            "g12-ch1-ex1.1-q3": {"status": "baseline", "sourcePdf": {"en": 23, "ta": 24}},
+            "g12-ch1-ex1.1-q4": {"status": "baseline", "sourcePdf": {"en": 23, "ta": 24}},
+            "g12-ch1-ex1.1-q5": {"status": "baseline", "sourcePdf": {"en": 23, "ta": 24}},
+            "g12-ch1-ex1.1-q6": {"status": "baseline", "sourcePdf": {"en": 24, "ta": 24}},
+            "g12-ch1-ex1.1-q7": {"status": "baseline", "sourcePdf": {"en": 24, "ta": 24}},
+            "g12-ch1-ex1.1-q8": {"status": "baseline", "sourcePdf": {"en": 24, "ta": 24}},
+            "g12-ch1-ex1.1-q9": {"status": "baseline", "sourcePdf": {"en": 24, "ta": 24}},
+            "g12-ch1-ex1.1-q10": {"status": "baseline", "sourcePdf": {"en": 24, "ta": 24}},
+            "g12-ch1-ex1.1-q11": {"status": "baseline", "sourcePdf": {"en": 24, "ta": 24}},
+            "g12-ch1-ex1.1-q12": {"status": "baseline", "sourcePdf": {"en": 24, "ta": 24}},
+            "g12-ch1-ex1.1-q13": {"status": "baseline", "sourcePdf": {"en": 24, "ta": 25}},
+            "g12-ch1-ex1.1-q14": {"status": "baseline", "sourcePdf": {"en": 24, "ta": 25}},
+            "g12-ch1-ex1.1-q15": {"status": "baseline", "sourcePdf": {"en": 24, "ta": 25}}
+          }
+        },
+        "1.2": {
+          "volume": 1,
+          "enPdfStart": 35,
+          "taPdfStart": 37,
+          "numberedQuestions": 3,
+          "terminalItems": 11,
+          "questions": {
+            "g12-ch1-ex1.2-q1-i": {"status": "baseline", "sourcePdf": {"en": 35, "ta": 37}},
+            "g12-ch1-ex1.2-q1-ii": {"status": "baseline", "sourcePdf": {"en": 35, "ta": 37}},
+            "g12-ch1-ex1.2-q1-iii": {"status": "baseline", "sourcePdf": {"en": 35, "ta": 37}},
+            "g12-ch1-ex1.2-q1-iv": {"status": "baseline", "sourcePdf": {"en": 35, "ta": 37}},
+            "g12-ch1-ex1.2-q1-v": {"status": "baseline", "sourcePdf": {"en": 35, "ta": 37}},
+            "g12-ch1-ex1.2-q2-i": {"status": "baseline", "sourcePdf": {"en": 35, "ta": 37}},
+            "g12-ch1-ex1.2-q2-ii": {"status": "baseline", "sourcePdf": {"en": 35, "ta": 37}},
+            "g12-ch1-ex1.2-q2-iii": {"status": "baseline", "sourcePdf": {"en": 35, "ta": 37}},
+            "g12-ch1-ex1.2-q3-i": {"status": "baseline", "sourcePdf": {"en": 35, "ta": 37}},
+            "g12-ch1-ex1.2-q3-ii": {"status": "baseline", "sourcePdf": {"en": 35, "ta": 37}},
+            "g12-ch1-ex1.2-q3-iii": {"status": "baseline", "sourcePdf": {"en": 35, "ta": 37}}
+          }
+        },
+        "1.3": {
+          "volume": 1,
+          "enPdfStart": 41,
+          "taPdfStart": 44,
+          "numberedQuestions": 5,
+          "terminalItems": 8,
+          "questions": {
+            "g12-ch1-ex1.3-q1-i": {"status": "baseline", "sourcePdf": {"en": 41, "ta": 44}},
+            "g12-ch1-ex1.3-q1-ii": {"status": "baseline", "sourcePdf": {"en": 41, "ta": 44}},
+            "g12-ch1-ex1.3-q1-iii": {"status": "baseline", "sourcePdf": {"en": 41, "ta": 44}},
+            "g12-ch1-ex1.3-q1-iv": {"status": "baseline", "sourcePdf": {"en": 41, "ta": 44}},
+            "g12-ch1-ex1.3-q2": {"status": "baseline", "sourcePdf": {"en": 41, "ta": 44}},
+            "g12-ch1-ex1.3-q3": {"status": "baseline", "sourcePdf": {"en": 41, "ta": 44}},
+            "g12-ch1-ex1.3-q4": {"status": "baseline", "sourcePdf": {"en": 41, "ta": 44}},
+            "g12-ch1-ex1.3-q5": {"status": "baseline", "sourcePdf": {"en": 41, "ta": 44}}
+          }
+        },
+        "1.4": {
+          "volume": 1,
+          "enPdfStart": 43,
+          "taPdfStart": 47,
+          "numberedQuestions": 5,
+          "terminalItems": 8,
+          "questions": {
+            "g12-ch1-ex1.4-q1-i": {"status": "baseline", "sourcePdf": {"en": 43, "ta": 47}},
+            "g12-ch1-ex1.4-q1-ii": {"status": "baseline", "sourcePdf": {"en": 43, "ta": 47}},
+            "g12-ch1-ex1.4-q1-iii": {"status": "baseline", "sourcePdf": {"en": 43, "ta": 47}},
+            "g12-ch1-ex1.4-q1-iv": {"status": "baseline", "sourcePdf": {"en": 43, "ta": 47}},
+            "g12-ch1-ex1.4-q2": {"status": "baseline", "sourcePdf": {"en": 43, "ta": 47}},
+            "g12-ch1-ex1.4-q3": {"status": "baseline", "sourcePdf": {"en": 43, "ta": 47}},
+            "g12-ch1-ex1.4-q4": {"status": "baseline", "sourcePdf": {"en": 43, "ta": 47}},
+            "g12-ch1-ex1.4-q5": {"status": "baseline", "sourcePdf": {"en": 44, "ta": 47}}
+          }
+        },
+        "1.5": {
+          "volume": 1,
+          "enPdfStart": 45,
+          "taPdfStart": 49,
+          "numberedQuestions": 4,
+          "terminalItems": 5,
+          "questions": {
+            "g12-ch1-ex1.5-q1-i": {"status": "baseline", "sourcePdf": {"en": 45, "ta": 49}},
+            "g12-ch1-ex1.5-q1-ii": {"status": "baseline", "sourcePdf": {"en": 45, "ta": 49}},
+            "g12-ch1-ex1.5-q2": {"status": "baseline", "sourcePdf": {"en": 45, "ta": 49}},
+            "g12-ch1-ex1.5-q3": {"status": "baseline", "sourcePdf": {"en": 45, "ta": 49}},
+            "g12-ch1-ex1.5-q4": {"status": "baseline", "sourcePdf": {"en": 45, "ta": 49}}
+          }
+        },
+        "1.6": {
+          "volume": 1,
+          "enPdfStart": 50,
+          "taPdfStart": 55,
+          "numberedQuestions": 3,
+          "terminalItems": 10,
+          "questions": {
+            "g12-ch1-ex1.6-q1-i": {"status": "baseline", "sourcePdf": {"en": 50, "ta": 55}},
+            "g12-ch1-ex1.6-q1-ii": {"status": "baseline", "sourcePdf": {"en": 50, "ta": 55}},
+            "g12-ch1-ex1.6-q1-iii": {"status": "baseline", "sourcePdf": {"en": 50, "ta": 55}},
+            "g12-ch1-ex1.6-q1-iv": {"status": "baseline", "sourcePdf": {"en": 50, "ta": 55}},
+            "g12-ch1-ex1.6-q2-i": {"status": "baseline", "sourcePdf": {"en": 50, "ta": 55}},
+            "g12-ch1-ex1.6-q2-ii": {"status": "baseline", "sourcePdf": {"en": 50, "ta": 55}},
+            "g12-ch1-ex1.6-q2-iii": {"status": "baseline", "sourcePdf": {"en": 50, "ta": 55}},
+            "g12-ch1-ex1.6-q3-i": {"status": "baseline", "sourcePdf": {"en": 50, "ta": 55}},
+            "g12-ch1-ex1.6-q3-ii": {"status": "baseline", "sourcePdf": {"en": 50, "ta": 55}},
+            "g12-ch1-ex1.6-q3-iii": {"status": "baseline", "sourcePdf": {"en": 50, "ta": 55}}
+          }
+        },
+        "1.7": {
+          "volume": 1,
+          "enPdfStart": 55,
+          "taPdfStart": 61,
+          "numberedQuestions": 3,
+          "terminalItems": 5,
+          "questions": {
+            "g12-ch1-ex1.7-q1-i": {"status": "baseline", "sourcePdf": {"en": 55, "ta": 61}},
+            "g12-ch1-ex1.7-q1-ii": {"status": "baseline", "sourcePdf": {"en": 55, "ta": 61}},
+            "g12-ch1-ex1.7-q2-i": {"status": "baseline", "sourcePdf": {"en": 55, "ta": 61}},
+            "g12-ch1-ex1.7-q2-ii": {"status": "baseline", "sourcePdf": {"en": 55, "ta": 61}},
+            "g12-ch1-ex1.7-q3": {"status": "baseline", "sourcePdf": {"en": 55, "ta": 61}}
+          }
+        },
+        "1.8": {
+          "volume": 1,
+          "enPdfStart": 56,
+          "taPdfStart": 61,
+          "numberedQuestions": 25,
+          "terminalItems": 25,
+          "questions": {
+            "g12-ch1-ex1.8-q1": {"status": "baseline", "sourcePdf": {"en": 56, "ta": 61}},
+            "g12-ch1-ex1.8-q2": {"status": "baseline", "sourcePdf": {"en": 56, "ta": 61}},
+            "g12-ch1-ex1.8-q3": {"status": "baseline", "sourcePdf": {"en": 56, "ta": 61}},
+            "g12-ch1-ex1.8-q4": {"status": "baseline", "sourcePdf": {"en": 56, "ta": 61}},
+            "g12-ch1-ex1.8-q5": {"status": "baseline", "sourcePdf": {"en": 56, "ta": 62}},
+            "g12-ch1-ex1.8-q6": {"status": "baseline", "sourcePdf": {"en": 56, "ta": 62}},
+            "g12-ch1-ex1.8-q7": {"status": "baseline", "sourcePdf": {"en": 56, "ta": 62}},
+            "g12-ch1-ex1.8-q8": {"status": "baseline", "sourcePdf": {"en": 56, "ta": 62}},
+            "g12-ch1-ex1.8-q9": {"status": "baseline", "sourcePdf": {"en": 56, "ta": 62}},
+            "g12-ch1-ex1.8-q10": {"status": "baseline", "sourcePdf": {"en": 56, "ta": 62}},
+            "g12-ch1-ex1.8-q11": {"status": "baseline", "sourcePdf": {"en": 57, "ta": 62}},
+            "g12-ch1-ex1.8-q12": {"status": "baseline", "sourcePdf": {"en": 57, "ta": 62}},
+            "g12-ch1-ex1.8-q13": {"status": "baseline", "sourcePdf": {"en": 57, "ta": 62}},
+            "g12-ch1-ex1.8-q14": {"status": "baseline", "sourcePdf": {"en": 57, "ta": 63}},
+            "g12-ch1-ex1.8-q15": {"status": "baseline", "sourcePdf": {"en": 57, "ta": 63}},
+            "g12-ch1-ex1.8-q16": {"status": "baseline", "sourcePdf": {"en": 57, "ta": 63}},
+            "g12-ch1-ex1.8-q17": {"status": "baseline", "sourcePdf": {"en": 57, "ta": 63}},
+            "g12-ch1-ex1.8-q18": {"status": "baseline", "sourcePdf": {"en": 57, "ta": 63}},
+            "g12-ch1-ex1.8-q19": {"status": "baseline", "sourcePdf": {"en": 57, "ta": 63}},
+            "g12-ch1-ex1.8-q20": {"status": "baseline", "sourcePdf": {"en": 58, "ta": 63}},
+            "g12-ch1-ex1.8-q21": {"status": "baseline", "sourcePdf": {"en": 58, "ta": 64}},
+            "g12-ch1-ex1.8-q22": {"status": "baseline", "sourcePdf": {"en": 58, "ta": 64}, "findings": ["printed_answer_key_omits_second_valid_option"]},
+            "g12-ch1-ex1.8-q23": {"status": "baseline", "sourcePdf": {"en": 58, "ta": 64}},
+            "g12-ch1-ex1.8-q24": {"status": "baseline", "sourcePdf": {"en": 58, "ta": 64}},
+            "g12-ch1-ex1.8-q25": {"status": "baseline", "sourcePdf": {"en": 58, "ta": 64}}
+          }
+        }
+      }
+    },
+    "g12-ch2": {
+      "title": "Complex Numbers",
+      "numberedQuestions": 74,
+      "previouslyAuthoredNumbered": 74,
+      "newlyAuthoredNumbered": 0,
+      "knownAuthoredTerminalItems": 112,
+      "exercises": {
+        "2.1": {
+          "volume": 1,
+          "enPdfStart": 62,
+          "taPdfStart": 68,
+          "numberedQuestions": 6,
+          "terminalItems": 6,
+          "questions": {
+            "g12-ch2-ex2.1-q1": {"status": "baseline", "sourcePdf": {"en": 62, "ta": 68}},
+            "g12-ch2-ex2.1-q2": {"status": "baseline", "sourcePdf": {"en": 62, "ta": 68}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.1-q3": {"status": "baseline", "sourcePdf": {"en": 62, "ta": 68}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.1-q4": {"status": "baseline", "sourcePdf": {"en": 62, "ta": 68}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.1-q5": {"status": "baseline", "sourcePdf": {"en": 62, "ta": 68}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.1-q6": {"status": "baseline", "sourcePdf": {"en": 62, "ta": 68}, "findings": ["review_inline_math_differences"]}
+          }
+        },
+        "2.2": {
+          "volume": 1,
+          "enPdfStart": 66,
+          "taPdfStart": 72,
+          "numberedQuestions": 3,
+          "terminalItems": 9,
+          "questions": {
+            "g12-ch2-ex2.2-q1-i": {"status": "baseline", "sourcePdf": {"en": 66, "ta": 72}},
+            "g12-ch2-ex2.2-q1-ii": {"status": "baseline", "sourcePdf": {"en": 66, "ta": 72}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.2-q1-iii": {"status": "baseline", "sourcePdf": {"en": 66, "ta": 72}},
+            "g12-ch2-ex2.2-q1-iv": {"status": "baseline", "sourcePdf": {"en": 66, "ta": 72}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.2-q1-v": {"status": "baseline", "sourcePdf": {"en": 66, "ta": 72}},
+            "g12-ch2-ex2.2-q1-vi": {"status": "baseline", "sourcePdf": {"en": 66, "ta": 72}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.2-q2-i": {"status": "baseline", "sourcePdf": {"en": 66, "ta": 72}, "findings": ["argand_plot_requested_diagram_pending"]},
+            "g12-ch2-ex2.2-q2-ii": {"status": "baseline", "sourcePdf": {"en": 66, "ta": 72}, "findings": ["argand_plot_requested_diagram_pending"]},
+            "g12-ch2-ex2.2-q3": {"status": "baseline", "sourcePdf": {"en": 66, "ta": 72}, "findings": ["review_inline_math_differences"]}
+          }
+        },
+        "2.3": {
+          "volume": 1,
+          "enPdfStart": 68,
+          "taPdfStart": 74,
+          "numberedQuestions": 3,
+          "terminalItems": 5,
+          "questions": {
+            "g12-ch2-ex2.3-q1-i": {"status": "baseline", "sourcePdf": {"en": 68, "ta": 74}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.3-q1-ii": {"status": "baseline", "sourcePdf": {"en": 68, "ta": 74}},
+            "g12-ch2-ex2.3-q2-i": {"status": "baseline", "sourcePdf": {"en": 68, "ta": 74}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.3-q2-ii": {"status": "baseline", "sourcePdf": {"en": 68, "ta": 74}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.3-q3": {"status": "baseline", "sourcePdf": {"en": 68, "ta": 74}, "findings": ["review_inline_math_differences"]}
+          }
+        },
+        "2.4": {
+          "volume": 1,
+          "enPdfStart": 73,
+          "taPdfStart": 79,
+          "numberedQuestions": 7,
+          "terminalItems": 14,
+          "questions": {
+            "g12-ch2-ex2.4-q1-i": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}},
+            "g12-ch2-ex2.4-q1-ii": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.4-q1-iii": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.4-q2-i": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}},
+            "g12-ch2-ex2.4-q2-ii": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.4-q2-iii": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.4-q3": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.4-q4": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.4-q5-i": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.4-q5-ii": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.4-q6-i": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.4-q6-ii": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.4-q7-i": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.4-q7-ii": {"status": "baseline", "sourcePdf": {"en": 73, "ta": 79}, "findings": ["review_inline_math_differences"]}
+          }
+        },
+        "2.5": {
+          "volume": 1,
+          "enPdfStart": 80,
+          "taPdfStart": 86,
+          "numberedQuestions": 10,
+          "terminalItems": 15,
+          "questions": {
+            "g12-ch2-ex2.5-q1-i": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.5-q1-ii": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.5-q1-iii": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.5-q1-iv": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.5-q2": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.5-q3": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.5-q4": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.5-q5": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.5-q6": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}},
+            "g12-ch2-ex2.5-q7": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}},
+            "g12-ch2-ex2.5-q8": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.5-q9": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.5-q10-i": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.5-q10-ii": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}},
+            "g12-ch2-ex2.5-q10-iii": {"status": "baseline", "sourcePdf": {"en": 80, "ta": 86}, "findings": ["review_inline_math_differences"]}
+          }
+        },
+        "2.6": {
+          "volume": 1,
+          "enPdfStart": 83,
+          "taPdfStart": 89,
+          "numberedQuestions": 5,
+          "terminalItems": 11,
+          "questions": {
+            "g12-ch2-ex2.6-q1": {"status": "baseline", "sourcePdf": {"en": 83, "ta": 89}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.6-q2": {"status": "baseline", "sourcePdf": {"en": 83, "ta": 89}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.6-q3-i": {"status": "baseline", "sourcePdf": {"en": 83, "ta": 89}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.6-q3-ii": {"status": "baseline", "sourcePdf": {"en": 83, "ta": 89}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.6-q3-iii": {"status": "baseline", "sourcePdf": {"en": 83, "ta": 89}},
+            "g12-ch2-ex2.6-q3-iv": {"status": "baseline", "sourcePdf": {"en": 83, "ta": 89}},
+            "g12-ch2-ex2.6-q4-i": {"status": "baseline", "sourcePdf": {"en": 83, "ta": 89}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.6-q4-ii": {"status": "baseline", "sourcePdf": {"en": 83, "ta": 89}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.6-q4-iii": {"status": "baseline", "sourcePdf": {"en": 83, "ta": 89}},
+            "g12-ch2-ex2.6-q5-i": {"status": "baseline", "sourcePdf": {"en": 83, "ta": 89}},
+            "g12-ch2-ex2.6-q5-ii": {"status": "baseline", "sourcePdf": {"en": 83, "ta": 89}}
+          }
+        },
+        "2.7": {
+          "volume": 1,
+          "enPdfStart": 91,
+          "taPdfStart": 97,
+          "numberedQuestions": 6,
+          "terminalItems": 12,
+          "questions": {
+            "g12-ch2-ex2.7-q1-i": {"status": "baseline", "sourcePdf": {"en": 91, "ta": 97}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.7-q1-ii": {"status": "baseline", "sourcePdf": {"en": 91, "ta": 97}},
+            "g12-ch2-ex2.7-q1-iii": {"status": "baseline", "sourcePdf": {"en": 91, "ta": 97}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.7-q1-iv": {"status": "baseline", "sourcePdf": {"en": 91, "ta": 97}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.7-q2-i": {"status": "baseline", "sourcePdf": {"en": 91, "ta": 97}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.7-q2-ii": {"status": "baseline", "sourcePdf": {"en": 91, "ta": 97}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.7-q3-i": {"status": "baseline", "sourcePdf": {"en": 91, "ta": 97}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.7-q3-ii": {"status": "baseline", "sourcePdf": {"en": 91, "ta": 97}, "deployment": "correction_not_deployed", "findings": ["printed_formula_missing_quadrant_condition"]},
+            "g12-ch2-ex2.7-q4": {"status": "baseline", "sourcePdf": {"en": 91, "ta": 97}, "deployment": "correction_not_deployed"},
+            "g12-ch2-ex2.7-q5-i": {"status": "baseline", "sourcePdf": {"en": 91, "ta": 97}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.7-q5-ii": {"status": "baseline", "sourcePdf": {"en": 91, "ta": 97}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.7-q6": {"status": "baseline", "sourcePdf": {"en": 91, "ta": 97}, "deployment": "correction_not_deployed", "findings": ["review_inline_math_differences"]}
+          }
+        },
+        "2.8": {
+          "volume": 1,
+          "enPdfStart": 100,
+          "taPdfStart": 106,
+          "numberedQuestions": 9,
+          "terminalItems": 15,
+          "questions": {
+            "g12-ch2-ex2.8-q1": {"status": "baseline", "sourcePdf": {"en": 100, "ta": 106}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.8-q2": {"status": "baseline", "sourcePdf": {"en": 100, "ta": 106}},
+            "g12-ch2-ex2.8-q3": {"status": "baseline", "sourcePdf": {"en": 100, "ta": 106}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.8-q4-i": {"status": "baseline", "sourcePdf": {"en": 100, "ta": 106}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.8-q4-ii": {"status": "baseline", "sourcePdf": {"en": 100, "ta": 106}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.8-q4-iii": {"status": "baseline", "sourcePdf": {"en": 100, "ta": 106}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.8-q4-iv": {"status": "baseline", "sourcePdf": {"en": 100, "ta": 106}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.8-q5": {"status": "baseline", "sourcePdf": {"en": 100, "ta": 106}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.8-q6": {"status": "baseline", "sourcePdf": {"en": 100, "ta": 106}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.8-q7": {"status": "baseline", "sourcePdf": {"en": 100, "ta": 106}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.8-q8-i": {"status": "baseline", "sourcePdf": {"en": 100, "ta": 106}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.8-q8-ii": {"status": "baseline", "sourcePdf": {"en": 100, "ta": 106}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.8-q9-i": {"status": "baseline", "sourcePdf": {"en": 100, "ta": 106}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.8-q9-ii": {"status": "baseline", "sourcePdf": {"en": 100, "ta": 106}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.8-q9-iii": {"status": "baseline", "sourcePdf": {"en": 100, "ta": 106}, "findings": ["review_inline_math_differences"]}
+          }
+        },
+        "2.9": {
+          "volume": 1,
+          "enPdfStart": 101,
+          "taPdfStart": 107,
+          "numberedQuestions": 25,
+          "terminalItems": 25,
+          "questions": {
+            "g12-ch2-ex2.9-q1": {"status": "baseline", "sourcePdf": {"en": 101, "ta": 107}},
+            "g12-ch2-ex2.9-q2": {"status": "baseline", "sourcePdf": {"en": 101, "ta": 107}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.9-q3": {"status": "baseline", "sourcePdf": {"en": 101, "ta": 107}, "findings": ["review_inline_math_differences", "tamil_print_omits_vertex_z"], "deployment": "correction_not_deployed", "tamilValidation": "source_discrepancy_confirmed"},
+            "g12-ch2-ex2.9-q4": {"status": "baseline", "sourcePdf": {"en": 101, "ta": 107}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.9-q5": {"status": "baseline", "sourcePdf": {"en": 101, "ta": 107}},
+            "g12-ch2-ex2.9-q6": {"status": "baseline", "sourcePdf": {"en": 101, "ta": 107}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.9-q7": {"status": "baseline", "sourcePdf": {"en": 101, "ta": 107}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.9-q8": {"status": "baseline", "sourcePdf": {"en": 101, "ta": 107}, "tamilValidation": "source_discrepancy_confirmed", "deployment": "correction_not_deployed", "findings": ["different_extrema_in_sources_english_option_1_tamil_option_3"]},
+            "g12-ch2-ex2.9-q9": {"status": "baseline", "sourcePdf": {"en": 101, "ta": 107}, "deployment": "correction_not_deployed"},
+            "g12-ch2-ex2.9-q10": {"status": "baseline", "sourcePdf": {"en": 101, "ta": 107}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.9-q11": {"status": "baseline", "sourcePdf": {"en": 101, "ta": 107}},
+            "g12-ch2-ex2.9-q12": {"status": "baseline", "sourcePdf": {"en": 101, "ta": 108}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.9-q13": {"status": "baseline", "sourcePdf": {"en": 102, "ta": 108}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.9-q14": {"status": "baseline", "sourcePdf": {"en": 102, "ta": 108}},
+            "g12-ch2-ex2.9-q15": {"status": "baseline", "sourcePdf": {"en": 102, "ta": 108}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.9-q16": {"status": "baseline", "sourcePdf": {"en": 102, "ta": 108}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.9-q17": {"status": "baseline", "sourcePdf": {"en": 102, "ta": 108}},
+            "g12-ch2-ex2.9-q18": {"status": "baseline", "sourcePdf": {"en": 102, "ta": 108}},
+            "g12-ch2-ex2.9-q19": {"status": "baseline", "sourcePdf": {"en": 102, "ta": 108}},
+            "g12-ch2-ex2.9-q20": {"status": "baseline", "sourcePdf": {"en": 102, "ta": 108}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.9-q21": {"status": "baseline", "sourcePdf": {"en": 102, "ta": 108}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.9-q22": {"status": "baseline", "sourcePdf": {"en": 102, "ta": 108}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.9-q23": {"status": "baseline", "sourcePdf": {"en": 102, "ta": 108}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.9-q24": {"status": "baseline", "sourcePdf": {"en": 102, "ta": 109}, "findings": ["review_inline_math_differences"]},
+            "g12-ch2-ex2.9-q25": {"status": "baseline", "sourcePdf": {"en": 103, "ta": 109}}
+          }
+        }
+      }
+    },
+    "g12-ch3": {
+      "title": "Theory of Equations",
+      "numberedQuestions": 46,
+      "previouslyAuthoredNumbered": 0,
+      "newlyAuthoredNumbered": 46,
+      "knownAuthoredTerminalItems": 55,
+      "exercises": {
+        "3.1": {
+          "volume": 1,
+          "enPdfStart": 114,
+          "taPdfStart": 122,
+          "numberedQuestions": 10,
+          "terminalItems": 14,
+          "questions": {
+            "g12-ch3-ex3.1-q1": {"status": "new", "sourcePdf": {"en": 114, "ta": 122}},
+            "g12-ch3-ex3.1-q2-i": {"status": "new", "sourcePdf": {"en": 114, "ta": 122}},
+            "g12-ch3-ex3.1-q2-ii": {"status": "new", "sourcePdf": {"en": 114, "ta": 122}},
+            "g12-ch3-ex3.1-q2-iii": {"status": "new", "sourcePdf": {"en": 114, "ta": 122}},
+            "g12-ch3-ex3.1-q3-i": {"status": "new", "sourcePdf": {"en": 114, "ta": 123}},
+            "g12-ch3-ex3.1-q3-ii": {"status": "new", "sourcePdf": {"en": 114, "ta": 123}},
+            "g12-ch3-ex3.1-q3-iii": {"status": "new", "sourcePdf": {"en": 114, "ta": 123}},
+            "g12-ch3-ex3.1-q4": {"status": "new", "sourcePdf": {"en": 114, "ta": 123}},
+            "g12-ch3-ex3.1-q5": {"status": "new", "sourcePdf": {"en": 114, "ta": 123}},
+            "g12-ch3-ex3.1-q6": {"status": "new", "sourcePdf": {"en": 115, "ta": 123}},
+            "g12-ch3-ex3.1-q7": {"status": "new", "sourcePdf": {"en": 115, "ta": 123}},
+            "g12-ch3-ex3.1-q8": {"status": "new", "sourcePdf": {"en": 115, "ta": 123}},
+            "g12-ch3-ex3.1-q9": {"status": "new", "sourcePdf": {"en": 115, "ta": 123}},
+            "g12-ch3-ex3.1-q10": {"status": "new", "sourcePdf": {"en": 115, "ta": 123}}
+          }
+        },
+        "3.2": {
+          "volume": 1,
+          "enPdfStart": 120,
+          "taPdfStart": 130,
+          "numberedQuestions": 5,
+          "terminalItems": 5,
+          "questions": {
+            "g12-ch3-ex3.2-q1": {"status": "new", "sourcePdf": {"en": 120, "ta": 130}},
+            "g12-ch3-ex3.2-q2": {"status": "new", "sourcePdf": {"en": 120, "ta": 130}},
+            "g12-ch3-ex3.2-q3": {"status": "new", "sourcePdf": {"en": 120, "ta": 130}},
+            "g12-ch3-ex3.2-q4": {"status": "new", "sourcePdf": {"en": 120, "ta": 130}},
+            "g12-ch3-ex3.2-q5": {"status": "new", "sourcePdf": {"en": 120, "ta": 130}, "diagram": "verified_exact_plot_and_bilingual_mobile"}
+          }
+        },
+        "3.3": {
+          "volume": 1,
+          "enPdfStart": 125,
+          "taPdfStart": 135,
+          "numberedQuestions": 7,
+          "terminalItems": 8,
+          "questions": {
+            "g12-ch3-ex3.3-q1": {"status": "new", "sourcePdf": {"en": 125, "ta": 135}},
+            "g12-ch3-ex3.3-q2": {"status": "new", "sourcePdf": {"en": 125, "ta": 135}},
+            "g12-ch3-ex3.3-q3": {"status": "new", "sourcePdf": {"en": 125, "ta": 135}},
+            "g12-ch3-ex3.3-q4": {"status": "new", "sourcePdf": {"en": 125, "ta": 136}},
+            "g12-ch3-ex3.3-q5": {"status": "new", "sourcePdf": {"en": 125, "ta": 136}},
+            "g12-ch3-ex3.3-q6-i": {"status": "new", "sourcePdf": {"en": 125, "ta": 136}},
+            "g12-ch3-ex3.3-q6-ii": {"status": "new", "sourcePdf": {"en": 125, "ta": 136}},
+            "g12-ch3-ex3.3-q7": {"status": "new", "sourcePdf": {"en": 125, "ta": 136}}
+          }
+        },
+        "3.4": {
+          "volume": 1,
+          "enPdfStart": 126,
+          "taPdfStart": 137,
+          "numberedQuestions": 2,
+          "terminalItems": 3,
+          "questions": {
+            "g12-ch3-ex3.4-q1-i": {"status": "new", "sourcePdf": {"en": 126, "ta": 137}},
+            "g12-ch3-ex3.4-q1-ii": {"status": "new", "sourcePdf": {"en": 126, "ta": 137}},
+            "g12-ch3-ex3.4-q2": {"status": "new", "sourcePdf": {"en": 126, "ta": 137}}
+          }
+        },
+        "3.5": {
+          "volume": 1,
+          "enPdfStart": 132,
+          "taPdfStart": 143,
+          "numberedQuestions": 7,
+          "terminalItems": 10,
+          "questions": {
+            "g12-ch3-ex3.5-q1-i": {"status": "new", "sourcePdf": {"en": 132, "ta": 143}},
+            "g12-ch3-ex3.5-q1-ii": {"status": "new", "sourcePdf": {"en": 132, "ta": 143}},
+            "g12-ch3-ex3.5-q2-i": {"status": "new", "sourcePdf": {"en": 132, "ta": 143}},
+            "g12-ch3-ex3.5-q2-ii": {"status": "new", "sourcePdf": {"en": 132, "ta": 143}},
+            "g12-ch3-ex3.5-q3": {"status": "new", "sourcePdf": {"en": 132, "ta": 143}},
+            "g12-ch3-ex3.5-q4": {"status": "new", "sourcePdf": {"en": 132, "ta": 143}},
+            "g12-ch3-ex3.5-q5-i": {"status": "new", "sourcePdf": {"en": 132, "ta": 143}},
+            "g12-ch3-ex3.5-q5-ii": {"status": "new", "sourcePdf": {"en": 132, "ta": 143}},
+            "g12-ch3-ex3.5-q6": {"status": "new", "sourcePdf": {"en": 132, "ta": 143}},
+            "g12-ch3-ex3.5-q7": {"status": "new", "sourcePdf": {"en": 132, "ta": 143}}
+          }
+        },
+        "3.6": {
+          "volume": 1,
+          "enPdfStart": 135,
+          "taPdfStart": 147,
+          "numberedQuestions": 5,
+          "terminalItems": 5,
+          "questions": {
+            "g12-ch3-ex3.6-q1": {"status": "new", "sourcePdf": {"en": 135, "ta": 147}},
+            "g12-ch3-ex3.6-q2": {"status": "new", "sourcePdf": {"en": 135, "ta": 147}, "diagram": "verified_exact_plots_and_bilingual_mobile"},
+            "g12-ch3-ex3.6-q3": {"status": "new", "sourcePdf": {"en": 135, "ta": 147}},
+            "g12-ch3-ex3.6-q4": {"status": "new", "sourcePdf": {"en": 135, "ta": 147}},
+            "g12-ch3-ex3.6-q5": {"status": "new", "sourcePdf": {"en": 135, "ta": 147}}
+          }
+        },
+        "3.7": {
+          "volume": 1,
+          "enPdfStart": 135,
+          "taPdfStart": 147,
+          "numberedQuestions": 10,
+          "terminalItems": 10,
+          "questions": {
+            "g12-ch3-ex3.7-q1": {"status": "new", "sourcePdf": {"en": 135, "ta": 147}},
+            "g12-ch3-ex3.7-q2": {"status": "new", "sourcePdf": {"en": 135, "ta": 147}},
+            "g12-ch3-ex3.7-q3": {"status": "new", "sourcePdf": {"en": 135, "ta": 147}},
+            "g12-ch3-ex3.7-q4": {"status": "new", "sourcePdf": {"en": 135, "ta": 148}, "findings": ["The requested reciprocals require r != 0."]},
+            "g12-ch3-ex3.7-q5": {"status": "new", "sourcePdf": {"en": 135, "ta": 148}, "findings": ["Tamil prints 10^3 where English prints 10x^3. Both yield choice 3 by the rational-root theorem."], "tamilValidation": "printed_edition_difference_preserved_with_explanation"},
+            "g12-ch3-ex3.7-q6": {"status": "new", "sourcePdf": {"en": 136, "ta": 148}, "findings": ["Key includes repeated roots at |k| = 6."]},
+            "g12-ch3-ex3.7-q7": {"status": "new", "sourcePdf": {"en": 136, "ta": 148}, "findings": ["Both books omit = 0. The solution states the interpretation explicitly."]},
+            "g12-ch3-ex3.7-q8": {"status": "new", "sourcePdf": {"en": 136, "ta": 148}, "findings": ["Choice 3 is necessary only. Neither edition offers a necessary and sufficient condition."]},
+            "g12-ch3-ex3.7-q9": {"status": "new", "sourcePdf": {"en": 136, "ta": 148}, "findings": ["Tamil option 1 says real where English says imaginary. Tamil has no correct printed choice."], "tamilValidation": "printed_edition_difference_preserved_with_explanation"},
+            "g12-ch3-ex3.7-q10": {"status": "new", "sourcePdf": {"en": 136, "ta": 148}, "findings": ["English lower index is j but its summand uses r. Tamil uses r consistently. Key counts multiplicity."], "tamilValidation": "printed_edition_difference_preserved_with_explanation"}
+          }
+        }
+      }
+    },
+    "g12-ch4": {
+      "title": "Inverse Trigonometric Functions",
+      "numberedQuestions": 51,
+      "previouslyAuthoredNumbered": 0,
+      "newlyAuthoredNumbered": 0,
+      "knownAuthoredTerminalItems": 0,
+      "exercises": {
+        "4.1": {
+          "volume": 1,
+          "enPdfStart": 145,
+          "taPdfStart": 159,
+          "numberedQuestions": 7,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch4-ex4.1-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.1-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.1-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.1-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.1-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.1-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.1-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "4.2": {
+          "volume": 1,
+          "enPdfStart": 150,
+          "taPdfStart": 165,
+          "numberedQuestions": 8,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch4-ex4.2-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.2-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.2-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.2-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.2-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.2-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.2-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.2-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "4.3": {
+          "volume": 1,
+          "enPdfStart": 155,
+          "taPdfStart": 170,
+          "numberedQuestions": 4,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch4-ex4.3-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.3-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.3-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.3-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "4.4": {
+          "volume": 1,
+          "enPdfStart": 162,
+          "taPdfStart": 178,
+          "numberedQuestions": 2,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch4-ex4.4-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.4-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "4.5": {
+          "volume": 1,
+          "enPdfStart": 174,
+          "taPdfStart": 191,
+          "numberedQuestions": 10,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch4-ex4.5-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.5-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.5-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.5-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.5-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.5-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.5-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.5-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.5-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.5-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "4.6": {
+          "volume": 1,
+          "enPdfStart": 174,
+          "taPdfStart": 192,
+          "numberedQuestions": 20,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch4-ex4.6-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.6-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.6-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.6-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.6-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.6-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.6-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.6-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.6-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.6-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.6-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.6-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.6-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.6-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.6-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.6-q16": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.6-q17": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.6-q18": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.6-q19": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch4-ex4.6-q20": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        }
+      }
+    },
+    "g12-ch5": {
+      "title": "Two Dimensional Analytical Geometry-II",
+      "numberedQuestions": 69,
+      "previouslyAuthoredNumbered": 0,
+      "newlyAuthoredNumbered": 0,
+      "knownAuthoredTerminalItems": 0,
+      "exercises": {
+        "5.1": {
+          "volume": 1,
+          "enPdfStart": 190,
+          "taPdfStart": 207,
+          "numberedQuestions": 12,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch5-ex5.1-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.1-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.1-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.1-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.1-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.1-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.1-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.1-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.1-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.1-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.1-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.1-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "5.2": {
+          "volume": 1,
+          "enPdfStart": 204,
+          "taPdfStart": 222,
+          "numberedQuestions": 8,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch5-ex5.2-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.2-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.2-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.2-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.2-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.2-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.2-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.2-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "5.3": {
+          "volume": 1,
+          "enPdfStart": 207,
+          "taPdfStart": 225,
+          "numberedQuestions": 6,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch5-ex5.3-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.3-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.3-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.3-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.3-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.3-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "5.4": {
+          "volume": 1,
+          "enPdfStart": 214,
+          "taPdfStart": 233,
+          "numberedQuestions": 8,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch5-ex5.4-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.4-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.4-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.4-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.4-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.4-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.4-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.4-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "5.5": {
+          "volume": 1,
+          "enPdfStart": 222,
+          "taPdfStart": 241,
+          "numberedQuestions": 10,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch5-ex5.5-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.5-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.5-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.5-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.5-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.5-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.5-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.5-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.5-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.5-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "5.6": {
+          "volume": 1,
+          "enPdfStart": 223,
+          "taPdfStart": 242,
+          "numberedQuestions": 25,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch5-ex5.6-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q16": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q17": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q18": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q19": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q20": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q21": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q22": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q23": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q24": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch5-ex5.6-q25": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        }
+      }
+    },
+    "g12-ch6": {
+      "title": "Applications of Vector Algebra",
+      "numberedQuestions": 98,
+      "previouslyAuthoredNumbered": 0,
+      "newlyAuthoredNumbered": 0,
+      "knownAuthoredTerminalItems": 0,
+      "exercises": {
+        "6.1": {
+          "volume": 1,
+          "enPdfStart": 239,
+          "taPdfStart": 259,
+          "numberedQuestions": 14,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch6-ex6.1-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.1-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.1-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.1-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.1-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.1-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.1-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.1-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.1-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.1-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.1-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.1-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.1-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.1-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "6.2": {
+          "volume": 1,
+          "enPdfStart": 245,
+          "taPdfStart": 266,
+          "numberedQuestions": 10,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch6-ex6.2-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.2-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.2-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.2-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.2-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.2-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.2-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.2-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.2-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.2-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "6.3": {
+          "volume": 1,
+          "enPdfStart": 250,
+          "taPdfStart": 271,
+          "numberedQuestions": 8,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch6-ex6.3-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.3-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.3-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.3-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.3-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.3-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.3-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.3-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "6.4": {
+          "volume": 1,
+          "enPdfStart": 257,
+          "taPdfStart": 280,
+          "numberedQuestions": 9,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch6-ex6.4-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.4-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.4-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.4-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.4-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.4-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.4-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.4-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.4-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "6.5": {
+          "volume": 1,
+          "enPdfStart": 263,
+          "taPdfStart": 286,
+          "numberedQuestions": 7,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch6-ex6.5-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.5-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.5-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.5-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.5-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.5-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.5-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "6.6": {
+          "volume": 1,
+          "enPdfStart": 267,
+          "taPdfStart": 292,
+          "numberedQuestions": 6,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch6-ex6.6-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.6-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.6-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.6-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.6-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.6-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "6.7": {
+          "volume": 1,
+          "enPdfStart": 271,
+          "taPdfStart": 296,
+          "numberedQuestions": 7,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch6-ex6.7-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.7-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.7-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.7-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.7-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.7-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.7-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "6.8": {
+          "volume": 1,
+          "enPdfStart": 274,
+          "taPdfStart": 299,
+          "numberedQuestions": 4,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch6-ex6.8-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.8-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.8-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.8-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "6.9": {
+          "volume": 1,
+          "enPdfStart": 284,
+          "taPdfStart": 311,
+          "numberedQuestions": 8,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch6-ex6.9-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.9-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.9-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.9-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.9-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.9-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.9-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.9-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "6.10": {
+          "volume": 1,
+          "enPdfStart": 284,
+          "taPdfStart": 311,
+          "numberedQuestions": 25,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch6-ex6.10-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q16": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q17": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q18": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q19": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q20": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q21": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q22": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q23": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q24": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch6-ex6.10-q25": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        }
+      }
+    },
+    "g12-ch7": {
+      "title": "Applications of Differential Calculus",
+      "numberedQuestions": 85,
+      "previouslyAuthoredNumbered": 0,
+      "newlyAuthoredNumbered": 0,
+      "knownAuthoredTerminalItems": 0,
+      "exercises": {
+        "7.1": {
+          "volume": 2,
+          "enPdfStart": 12,
+          "taPdfStart": 12,
+          "numberedQuestions": 10,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch7-ex7.1-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.1-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.1-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.1-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.1-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.1-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.1-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.1-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.1-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.1-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "7.2": {
+          "volume": 2,
+          "enPdfStart": 18,
+          "taPdfStart": 19,
+          "numberedQuestions": 10,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch7-ex7.2-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.2-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.2-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.2-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.2-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.2-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.2-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.2-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.2-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.2-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "7.3": {
+          "volume": 2,
+          "enPdfStart": 25,
+          "taPdfStart": 26,
+          "numberedQuestions": 10,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch7-ex7.3-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.3-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.3-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.3-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.3-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.3-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.3-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.3-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.3-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.3-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "7.4": {
+          "volume": 2,
+          "enPdfStart": 29,
+          "taPdfStart": 30,
+          "numberedQuestions": 4,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch7-ex7.4-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.4-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.4-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.4-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "7.5": {
+          "volume": 2,
+          "enPdfStart": 35,
+          "taPdfStart": 36,
+          "numberedQuestions": 12,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch7-ex7.5-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.5-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.5-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.5-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.5-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.5-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.5-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.5-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.5-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.5-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.5-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.5-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "7.6": {
+          "volume": 2,
+          "enPdfStart": 44,
+          "taPdfStart": 45,
+          "numberedQuestions": 2,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch7-ex7.6-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.6-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "7.7": {
+          "volume": 2,
+          "enPdfStart": 48,
+          "taPdfStart": 50,
+          "numberedQuestions": 3,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch7-ex7.7-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.7-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.7-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "7.8": {
+          "volume": 2,
+          "enPdfStart": 51,
+          "taPdfStart": 53,
+          "numberedQuestions": 12,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch7-ex7.8-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.8-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.8-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.8-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.8-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.8-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.8-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.8-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.8-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.8-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.8-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.8-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "7.9": {
+          "volume": 2,
+          "enPdfStart": 57,
+          "taPdfStart": 60,
+          "numberedQuestions": 2,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch7-ex7.9-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.9-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "7.10": {
+          "volume": 2,
+          "enPdfStart": 58,
+          "taPdfStart": 61,
+          "numberedQuestions": 20,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch7-ex7.10-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.10-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.10-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.10-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.10-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.10-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.10-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.10-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.10-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.10-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.10-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.10-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.10-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.10-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.10-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.10-q16": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.10-q17": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.10-q18": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.10-q19": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch7-ex7.10-q20": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        }
+      }
+    },
+    "g12-ch8": {
+      "title": "Differentials and Partial Derivatives",
+      "numberedQuestions": 69,
+      "previouslyAuthoredNumbered": 0,
+      "newlyAuthoredNumbered": 0,
+      "knownAuthoredTerminalItems": 0,
+      "exercises": {
+        "8.1": {
+          "volume": 2,
+          "enPdfStart": 68,
+          "taPdfStart": 71,
+          "numberedQuestions": 7,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch8-ex8.1-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.1-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.1-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.1-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.1-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.1-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.1-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "8.2": {
+          "volume": 2,
+          "enPdfStart": 71,
+          "taPdfStart": 74,
+          "numberedQuestions": 11,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch8-ex8.2-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.2-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.2-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.2-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.2-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.2-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.2-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.2-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.2-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.2-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.2-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "8.3": {
+          "volume": 2,
+          "enPdfStart": 77,
+          "taPdfStart": 81,
+          "numberedQuestions": 7,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch8-ex8.3-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.3-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.3-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.3-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.3-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.3-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.3-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "8.4": {
+          "volume": 2,
+          "enPdfStart": 83,
+          "taPdfStart": 87,
+          "numberedQuestions": 10,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch8-ex8.4-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.4-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.4-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.4-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.4-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.4-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.4-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.4-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.4-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.4-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "8.5": {
+          "volume": 2,
+          "enPdfStart": 85,
+          "taPdfStart": 89,
+          "numberedQuestions": 4,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch8-ex8.5-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.5-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.5-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.5-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "8.6": {
+          "volume": 2,
+          "enPdfStart": 88,
+          "taPdfStart": 92,
+          "numberedQuestions": 9,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch8-ex8.6-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.6-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.6-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.6-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.6-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.6-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.6-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.6-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.6-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "8.7": {
+          "volume": 2,
+          "enPdfStart": 90,
+          "taPdfStart": 94,
+          "numberedQuestions": 6,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch8-ex8.7-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.7-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.7-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.7-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.7-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.7-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "8.8": {
+          "volume": 2,
+          "enPdfStart": 91,
+          "taPdfStart": 95,
+          "numberedQuestions": 15,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch8-ex8.8-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.8-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.8-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.8-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.8-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.8-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.8-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.8-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.8-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.8-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.8-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.8-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.8-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.8-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch8-ex8.8-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        }
+      }
+    },
+    "g12-ch9": {
+      "title": "Applications of Integration",
+      "numberedQuestions": 50,
+      "previouslyAuthoredNumbered": 0,
+      "newlyAuthoredNumbered": 0,
+      "knownAuthoredTerminalItems": 0,
+      "exercises": {
+        "9.1": {
+          "volume": 2,
+          "enPdfStart": 100,
+          "taPdfStart": 104,
+          "numberedQuestions": 3,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch9-ex9.1-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.1-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.1-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "9.2": {
+          "volume": 2,
+          "enPdfStart": 102,
+          "taPdfStart": 106,
+          "numberedQuestions": 1,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch9-ex9.2-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "9.3": {
+          "volume": 2,
+          "enPdfStart": 116,
+          "taPdfStart": 121,
+          "numberedQuestions": 2,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch9-ex9.3-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.3-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "9.4": {
+          "volume": 2,
+          "enPdfStart": 119,
+          "taPdfStart": 124,
+          "numberedQuestions": 4,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch9-ex9.4-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.4-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.4-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.4-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "9.5": {
+          "volume": 2,
+          "enPdfStart": 121,
+          "taPdfStart": 126,
+          "numberedQuestions": 1,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch9-ex9.5-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "9.6": {
+          "volume": 2,
+          "enPdfStart": 124,
+          "taPdfStart": 129,
+          "numberedQuestions": 1,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch9-ex9.6-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "9.7": {
+          "volume": 2,
+          "enPdfStart": 126,
+          "taPdfStart": 131,
+          "numberedQuestions": 2,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch9-ex9.7-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.7-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "9.8": {
+          "volume": 2,
+          "enPdfStart": 138,
+          "taPdfStart": 144,
+          "numberedQuestions": 10,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch9-ex9.8-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.8-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.8-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.8-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.8-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.8-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.8-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.8-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.8-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.8-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "9.9": {
+          "volume": 2,
+          "enPdfStart": 143,
+          "taPdfStart": 150,
+          "numberedQuestions": 6,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch9-ex9.9-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.9-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.9-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.9-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.9-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.9-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "9.10": {
+          "volume": 2,
+          "enPdfStart": 143,
+          "taPdfStart": 150,
+          "numberedQuestions": 20,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch9-ex9.10-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.10-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.10-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.10-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.10-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.10-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.10-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.10-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.10-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.10-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.10-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.10-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.10-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.10-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.10-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.10-q16": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.10-q17": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.10-q18": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.10-q19": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch9-ex9.10-q20": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        }
+      }
+    },
+    "g12-ch10": {
+      "title": "Ordinary Differential Equations",
+      "numberedQuestions": 81,
+      "previouslyAuthoredNumbered": 0,
+      "newlyAuthoredNumbered": 0,
+      "knownAuthoredTerminalItems": 0,
+      "exercises": {
+        "10.1": {
+          "volume": 2,
+          "enPdfStart": 152,
+          "taPdfStart": 160,
+          "numberedQuestions": 1,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch10-ex10.1-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "10.2": {
+          "volume": 2,
+          "enPdfStart": 155,
+          "taPdfStart": 163,
+          "numberedQuestions": 2,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch10-ex10.2-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.2-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "10.3": {
+          "volume": 2,
+          "enPdfStart": 158,
+          "taPdfStart": 166,
+          "numberedQuestions": 8,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch10-ex10.3-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.3-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.3-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.3-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.3-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.3-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.3-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.3-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "10.4": {
+          "volume": 2,
+          "enPdfStart": 161,
+          "taPdfStart": 170,
+          "numberedQuestions": 8,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch10-ex10.4-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.4-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.4-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.4-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.4-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.4-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.4-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.4-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "10.5": {
+          "volume": 2,
+          "enPdfStart": 165,
+          "taPdfStart": 174,
+          "numberedQuestions": 4,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch10-ex10.5-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.5-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.5-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.5-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "10.6": {
+          "volume": 2,
+          "enPdfStart": 169,
+          "taPdfStart": 179,
+          "numberedQuestions": 8,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch10-ex10.6-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.6-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.6-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.6-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.6-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.6-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.6-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.6-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "10.7": {
+          "volume": 2,
+          "enPdfStart": 173,
+          "taPdfStart": 183,
+          "numberedQuestions": 15,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch10-ex10.7-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.7-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.7-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.7-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.7-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.7-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.7-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.7-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.7-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.7-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.7-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.7-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.7-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.7-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.7-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "10.8": {
+          "volume": 2,
+          "enPdfStart": 178,
+          "taPdfStart": 188,
+          "numberedQuestions": 10,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch10-ex10.8-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.8-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.8-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.8-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.8-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.8-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.8-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.8-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.8-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.8-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "10.9": {
+          "volume": 2,
+          "enPdfStart": 179,
+          "taPdfStart": 189,
+          "numberedQuestions": 25,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch10-ex10.9-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q16": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q17": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q18": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q19": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q20": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q21": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q22": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q23": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q24": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch10-ex10.9-q25": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        }
+      }
+    },
+    "g12-ch11": {
+      "title": "Probability Distributions",
+      "numberedQuestions": 53,
+      "previouslyAuthoredNumbered": 0,
+      "newlyAuthoredNumbered": 0,
+      "knownAuthoredTerminalItems": 0,
+      "exercises": {
+        "11.1": {
+          "volume": 2,
+          "enPdfStart": 188,
+          "taPdfStart": 199,
+          "numberedQuestions": 4,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch11-ex11.1-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.1-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.1-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.1-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "11.2": {
+          "volume": 2,
+          "enPdfStart": 198,
+          "taPdfStart": 209,
+          "numberedQuestions": 7,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch11-ex11.2-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.2-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.2-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.2-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.2-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.2-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.2-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "11.3": {
+          "volume": 2,
+          "enPdfStart": 206,
+          "taPdfStart": 218,
+          "numberedQuestions": 6,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch11-ex11.3-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.3-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.3-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.3-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.3-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.3-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "11.4": {
+          "volume": 2,
+          "enPdfStart": 214,
+          "taPdfStart": 226,
+          "numberedQuestions": 7,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch11-ex11.4-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.4-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.4-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.4-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.4-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.4-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.4-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "11.5": {
+          "volume": 2,
+          "enPdfStart": 222,
+          "taPdfStart": 234,
+          "numberedQuestions": 9,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch11-ex11.5-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.5-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.5-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.5-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.5-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.5-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.5-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.5-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.5-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "11.6": {
+          "volume": 2,
+          "enPdfStart": 222,
+          "taPdfStart": 235,
+          "numberedQuestions": 20,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch11-ex11.6-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.6-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.6-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.6-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.6-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.6-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.6-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.6-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.6-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.6-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.6-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.6-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.6-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.6-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.6-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.6-q16": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.6-q17": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.6-q18": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.6-q19": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch11-ex11.6-q20": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        }
+      }
+    },
+    "g12-ch12": {
+      "title": "Discrete Mathematics",
+      "numberedQuestions": 45,
+      "previouslyAuthoredNumbered": 0,
+      "newlyAuthoredNumbered": 0,
+      "knownAuthoredTerminalItems": 0,
+      "exercises": {
+        "12.1": {
+          "volume": 2,
+          "enPdfStart": 239,
+          "taPdfStart": 254,
+          "numberedQuestions": 10,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch12-ex12.1-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.1-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.1-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.1-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.1-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.1-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.1-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.1-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.1-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.1-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "12.2": {
+          "volume": 2,
+          "enPdfStart": 252,
+          "taPdfStart": 268,
+          "numberedQuestions": 15,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch12-ex12.2-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.2-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.2-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.2-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.2-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.2-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.2-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.2-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.2-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.2-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.2-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.2-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.2-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.2-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.2-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        },
+        "12.3": {
+          "volume": 2,
+          "enPdfStart": 253,
+          "taPdfStart": 269,
+          "numberedQuestions": 20,
+          "terminalItems": null,
+          "questions": {
+            "g12-ch12-ex12.3-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.3-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.3-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.3-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.3-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.3-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.3-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.3-q8": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.3-q9": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.3-q10": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.3-q11": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.3-q12": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.3-q13": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.3-q14": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.3-q15": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.3-q16": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.3-q17": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.3-q18": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.3-q19": {"status": "missing", "scope": "numbered_question_subparts_pending"},
+            "g12-ch12-ex12.3-q20": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+          }
+        }
+      }
+    }
+  },
+  "resume": {
+    "exercise": "4.1",
+    "questionId": "g12-ch4-ex4.1-q1",
+    "volume": 1,
+    "enPdfStart": 145,
+    "taPdfStart": 159,
+    "instruction": "Inspect both Exercise 4.1 question pages and enumerate subparts. Validate domains and principal branches. Resolve remaining Chapter 2 and Chapter 3 editorial findings before certifying bilingual completion."
+  }
+}

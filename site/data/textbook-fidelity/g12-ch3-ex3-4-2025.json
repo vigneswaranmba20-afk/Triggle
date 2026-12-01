@@ -1,0 +1,53 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "chapter": 3,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "exercise": "3.4",
+  "sourceReview": "Compared both 2025 textbook page images. Formula glyphs are represented in LaTeX.",
+  "questions": {
+    "1-i": {
+      "enPage": 118,
+      "taPage": 129,
+      "prompt": [
+        {
+          "en": "Solve : (i)",
+          "ta": "தீர்க்க : (i)",
+          "math": [
+            "\\begin{aligned}&(x-5)(x-7)(x+6)(x+4)\\\\ &\\quad=504\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 118,
+      "taPage": 129,
+      "prompt": [
+        {
+          "en": "Solve : (ii)",
+          "ta": "தீர்க்க : (ii)",
+          "math": [
+            "\\begin{aligned}&(x-4)(x-7)(x-2)(x+1)\\\\ &\\quad=16\\end{aligned}"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 118,
+      "taPage": 129,
+      "prompt": [
+        {
+          "en": "Solve :",
+          "ta": "தீர்க்க :",
+          "math": [
+            "\\begin{aligned}&(2x-1)(x+3)(x-2)(2x+3)\\\\ &\\quad{}+20=0\\end{aligned}"
+          ]
+        }
+      ]
+    }
+  }
+}

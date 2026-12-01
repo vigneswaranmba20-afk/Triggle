@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 264">
+  <path d="M35 132H291M72 246V18" fill="none" stroke="#526071" stroke-width="1.5"/>
+  <path d="m285 127 7 5-7 5M67 24l5-7 5 7" fill="none" stroke="#526071" stroke-width="1.5"/>
+  <g font-family="sans-serif" font-size="15" fill="#253041">
+    <text x="298" y="137">x</text>
+    <text x="60" y="19">y</text>
+    <text x="56" y="150">0</text>
+  </g>
+  <!-- Plot origin (72,132); 32 px per unit on both axes. The quadratic Bézier
+       has control points for x=y²/2 between y=3.25 and y=-3.25. -->
+  <path d="M241 28Q-97 132 241 236" fill="none" stroke="#234c91" stroke-width="3"/>
+  <path d="M136 23V241" fill="none" stroke="#a34d14" stroke-width="2" stroke-dasharray="6 4"/>
+  <g fill="#103a68">
+    <circle cx="136" cy="68" r="4.5"/>
+    <circle cx="136" cy="196" r="4.5"/>
+    <g font-family="sans-serif" font-size="15">
+      <text x="147" y="82">(2, 2)</text>
+      <text x="147" y="192">(2, −2)</text>
+    </g>
+  </g>
+</svg>

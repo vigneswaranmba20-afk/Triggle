@@ -66,7 +66,7 @@ function conceptRule(tex){
   if(tex.includes(String.raw`R_i \leftrightarrow R_j`) && tex.includes(String.raw`R_i + kR_j`)){
     lines=[String.raw`R_i \leftrightarrow R_j`,String.raw`R_i \rightarrow kR_i\;(k\neq 0)`,String.raw`R_i \rightarrow R_i + kR_j`];
   }else if(tex.includes(String.raw`\rho([A \mid B])`) && tex.includes(String.raw`\text{unique}`)){
-    lines=[String.raw`\begin{aligned}\rho(A)=\rho([A\mid B])&=n\\&\Rightarrow\text{unique}\end{aligned}`,String.raw`\begin{aligned}\rho(A)=\rho([A\mid B])&<n\\&\Rightarrow\text{infinite}\end{aligned}`];
+    lines=[String.raw`\begin{aligned}\rho(A)=\rho([A\mid B])&=n\\&\Rightarrow\text{unique}\end{aligned}`,String.raw`\begin{aligned}&\rho(A)=\rho([A\mid B])<n\\&\Rightarrow\text{infinite}\end{aligned}`];
   }else{
     lines=tex.startsWith(String.raw`\begin{aligned}`)?[tex]:tex.split(/,\s*\\(?:qquad|quad|;)\s*/);
     const breaks=[
@@ -104,7 +104,10 @@ function grid(){return el('nav','','grid');}
 const special=()=>location.hash.slice(1)||'home';
 const partLabel=key=>key.replace(/-(.+)$/, '($1)');
 const countLabel=(n)=>T(n+' items',n+' வினாக்கள்');
-const chapterOf=q=>q.chapter||(q.exercise.startsWith('2.')?2:1);
+const chapterOf=q=>q.chapter||Number(q.exercise.split('.')[0]);
+const chapterTitles={
+  3:{en:'Theory of Equations',ta:'சமன்பாட்டியல்'},
+};
 
 function breadcrumb(items){
   const nav=el('div','','breadcrumb');
@@ -134,6 +137,7 @@ function hubTile(hash,iconSvg,titleText,descText,metaText){
 
 const MATRIX_ICON='<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 8H7v32h7m20-32h7v32h-7" stroke-linecap="round"/><rect x="15" y="15" width="6" height="6" rx="1"/><rect x="27" y="15" width="6" height="6" rx="1"/><rect x="15" y="27" width="6" height="6" rx="1"/><rect x="27" y="27" width="6" height="6" rx="1"/></svg>';
 const COMPLEX_ICON='<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="32" x2="40" y2="32"/><line x1="16" y1="8" x2="16" y2="40"/><line x1="16" y1="32" x2="34" y2="14" stroke-width="2.4"/><circle cx="34" cy="14" r="3.2" fill="currentColor"/><path d="M24 32a8 8 0 0 0-2.3-5.6" stroke-dasharray="3 2"/></svg>';
+const EQUATION_ICON='<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 17 13 14m0-14L9 31m20-10h10m-10 7h10"/></svg>';
 const BOOK_ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5A2.5 2.5 0 0 1 20 22z"/></svg>';
 const LAB_ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4H4v16h3M17 4h3v16h-3"/><circle cx="10" cy="9" r="1.4" fill="currentColor"/><circle cx="14" cy="9" r="1.4" fill="currentColor"/><circle cx="10" cy="15" r="1.4" fill="currentColor"/><circle cx="14" cy="15" r="1.4" fill="currentColor"/></svg>';
 const GUIDE_ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 0 1 4.8.8c0 1.7-2.3 2.2-2.3 3.7"/><circle cx="12" cy="17.2" r=".8" fill="currentColor"/></svg>';
@@ -188,6 +192,25 @@ function renderChapter2Block(headingTag='h2',withDivider=false){
   return wrap;
 }
 
+function renderExerciseChapter(ch){
+  const wrap=el('section','','chapter-block');
+  wrap.append(el('p',T('Class 12 · Chapter ','வகுப்பு 12 · அத்தியாயம் ')+ch,'eyebrow'));
+  const title=el('div','','chapter-title'),mark=el('span','','complex-mark');mark.setAttribute('aria-hidden','true');
+  mark.innerHTML=EQUATION_ICON;
+  title.append(mark,el('h1',chapterTitles[ch][lang]));
+  wrap.append(title,el('h2',T('Exercises','பயிற்சிகள்'),'section'));
+  const g=grid();g.classList.add('chapter-grid');g.setAttribute('aria-label',T('Chapter exercises','அத்தியாயப் பயிற்சிகள்'));wrap.append(g);
+  const chapterQuestions=questions.filter(q=>chapterOf(q)===ch);
+  for(const ex of new Set(chapterQuestions.map(q=>q.exercise))){
+    const tile=el('a','','link exercise-tile');tile.href='#ex-'+ex;
+    const badge=el('span',ex,'ex-badge');badge.setAttribute('aria-hidden','true');
+    tile.append(badge,el('span',T('Exercise ','பயிற்சி ')+ex,'ex-title'),
+      el('small',countLabel(chapterQuestions.filter(q=>q.exercise===ex).length)));
+    g.append(tile);
+  }
+  return wrap;
+}
+
 function chapterHubCard(num,hash,iconSvg,titleText,metaText){
   const a=el('a','','chapter-hub-card');
   a.href='#'+hash;
@@ -210,6 +233,10 @@ function home(){
     chapterHubCard('01','chapter-1',MATRIX_ICON,T('Applications of Matrices and Determinants','அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்'),T('Ex 1.1–1.8 · 91 items · 10 concepts','பயிற்சி 1.1–1.8 · 91 வினாக்கள் · 10 கருத்துகள்')),
     chapterHubCard('02','chapter-2',COMPLEX_ICON,T('Complex Numbers','கலப்பு எண்கள்'),T('Ex 2.1–2.9 · 112 items · 9 concepts','பயிற்சி 2.1–2.9 · 112 வினாக்கள் · 9 கருத்துகள்'))
   );
+  for(const [ch,title] of Object.entries(chapterTitles)){
+    const count=questions.filter(q=>chapterOf(q)===Number(ch)).length;
+    if(count)chHub.append(chapterHubCard(ch.padStart(2,'0'),'chapter-'+ch,EQUATION_ICON,title[lang],countLabel(count)));
+  }
   root.append(chHub);
 }
 
@@ -220,12 +247,12 @@ function chapterView(ch){
       {label:T('Chapter '+ch,'அத்தியாயம் '+ch)}
     ]),
     link(T('← All chapters','← அனைத்து அத்தியாயங்கள்'),'home','back'),
-    ch===2?renderChapter2Block('h1',false):renderChapter1Block('h1')
+    ch===1?renderChapter1Block('h1'):ch===2?renderChapter2Block('h1',false):renderExerciseChapter(ch)
   );
 }
 
 function exercise(ex){
-  const ch=ex.startsWith('2.')?2:1;
+  const ch=Number(ex.split('.')[0]);
   const items=questions.filter(x=>x.exercise===ex),heading=el('div','','exercise-heading');
   heading.append(el('h1',T('Exercise ','பயிற்சி ')+ex),el('p',countLabel(items.length),'exercise-count'));
   root.append(
@@ -253,11 +280,13 @@ function questionNav(q,top=false){
 function answerOptions(q){
   const group=el('div','','options'),status=el('p');
   status.setAttribute('role','status');
+  const correct=q.correctByLanguage?.[lang] ?? q.correct;
+  if(!correct.length)status.textContent=T('No printed choice is fully correct. See the solution below.','அச்சிட்ட விடைகளில் முழுமையாகச் சரியான விடை இல்லை. கீழுள்ள தீர்வைக் காண்க.');
   q.options.forEach((opt,i)=>{
-    const b=el('button');b.type='button';b.append(el('b',String(i+1)),paragraph(opt));
+    const b=el('button');b.type='button';b.disabled=!correct.length;b.append(el('b',String(i+1)),paragraph(opt));
     b.onclick=()=>{
       for(const p of group.querySelectorAll('button')){p.className='';p.setAttribute('aria-pressed','false');}
-      const right=q.correct.includes(i+1);
+      const right=correct.includes(i+1);
       b.className=right?'good':'bad';b.setAttribute('aria-pressed','true');
       status.className=right?'good-text':'bad-text';
       status.textContent=right?T('Correct.','சரியான விடை.'):T('Try again. Compare this choice with the working below.','மீண்டும் முயல்க. இந்த விடையைச் செய்முறையுடன் ஒப்பிடுக.');
@@ -289,10 +318,16 @@ function question(q,keepOpen=false){
   const d=el('details');let remembered=false;try{remembered=sessionStorage.getItem('g12-open-'+q.id)==='true';}catch{}
   d.open=keepOpen||remembered;d.id='deep';
   d.ontoggle=()=>{try{sessionStorage.setItem('g12-open-'+q.id,String(d.open));}catch{}};const summary=el('summary',T('Understand Deeply','விரிவாகப் புரிந்துகொள்க'));
-  const glossaryLink=ch===2
-    ?link(T('Look up a complex number symbol','கலப்பெண் குறியீட்டின் பொருளைக் காண்க'),'complex-glossary')
-    :link(T('Look up a matrix symbol','அணிக் குறியீட்டின் பொருளைக் காண்க'),'lab-9');
-  d.append(summary,...q.deep.map(paragraph),glossaryLink);root.append(d);
+  d.append(summary,...q.deep.map(paragraph));
+  if(q.figure){
+    const figure=el('figure','','question-figure');
+    const image=el('img');image.src=releaseAsset(q.figure.src);image.alt=q.figure.alt[lang];
+    const caption=el('figcaption');caption.append(paragraph(q.figure.caption));
+    figure.append(image,caption);d.append(figure);
+  }
+  if(ch===1)d.append(link(T('Look up a matrix symbol','அணிக் குறியீட்டின் பொருளைக் காண்க'),'lab-9'));
+  if(ch===2)d.append(link(T('Look up a complex number symbol','கலப்பெண் குறியீட்டின் பொருளைக் காண்க'),'complex-glossary'));
+  root.append(d);
   const p=q.pages[lang];root.append(questionNav(q),el('p',T('2025 edition · English volume 1 · p. ','2025 பதிப்பு · தமிழ் தொகுதி 1 · ப. ')+p+' · PDF '+(p+8),'meta'));
 }
 
@@ -580,8 +615,8 @@ function render(keepOpen=false){
   const id=special();root.dataset.route=id;root.replaceChildren();document.documentElement.lang=lang;document.body.lang=lang;
   document.querySelector('.skip').textContent=T('Skip to lesson','பாடத்திற்குச் செல்க');const previewNote=document.getElementById('preview-note');if(previewNote)previewNote.textContent=T('Preview · Independent editorial review pending.','முன்னோட்டம் · ஆசிரியர் மதிப்பாய்வு நிலுவையில் உள்ளது.');const lockBtn=document.getElementById('lock-preview');if(lockBtn){const label=lockBtn.querySelector('span');if(label)label.textContent=T('Lock preview','முன்னோட்டத்தைப் பூட்டுக');lockBtn.setAttribute('aria-label',T('Lock preview and sign out','முன்னோட்டத்தைப் பூட்டி வெளியேறுக'));}language.textContent=T('தமிழ்','EN');language.lang=T('ta','en');const currentLanguage=document.getElementById('current-language');currentLanguage.textContent=T('EN','தமிழ்');currentLanguage.lang=lang;
   language.setAttribute('aria-label',T('தமிழுக்கு மாற்று','Switch to English'));const siteHome=document.getElementById('site-home');if(siteHome){siteHome.setAttribute('aria-label',T('Home','முகப்பு'));siteHome.href=location.pathname.includes('/g12-preview/')?('../'+(lang==='ta'?'?lang=ta':'')):'#home';}
-  if(id==='chapter-1')chapterView(1);
-  else if(id==='chapter-2')chapterView(2);
+  const chapter=id.match(/^chapter-(\d+)$/);
+  if(chapter&&questions.some(q=>chapterOf(q)===Number(chapter[1])))chapterView(Number(chapter[1]));
   else if(id.startsWith('ex-')&&questions.some(q=>q.exercise===id.slice(3)))exercise(id.slice(3));
   else if(id==='labs')labs(null);
   else if(/^lab-[0-9]$/.test(id))labs(Number(id.slice(4)));

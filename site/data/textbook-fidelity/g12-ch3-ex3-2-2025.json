@@ -1,0 +1,69 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "chapter": 3,
+  "exercise": "3.2",
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "sourceReview": "English and Tamil page images compared. Q2 is 2 plus i times the square root of 3 in both images.",
+  "questions": {
+    "1": {
+      "enPage": 112,
+      "taPage": 122,
+      "prompt": [
+        {
+          "en": "If «k» is real, discuss the nature of the roots of the polynomial equation «2x^2+kx+k=0», in terms of «k».",
+          "ta": "«k» என்பது மெய்யெண் எனில், «2x^2+kx+k=0» எனும் பல்லுறுப்புக் கோவைச் சமன்பாட்டின் மூலங்களின் இயல்பை, «k» வழியாக ஆராய்க.",
+          "math": []
+        }
+      ]
+    },
+    "2": {
+      "enPage": 112,
+      "taPage": 122,
+      "prompt": [
+        {
+          "en": "Find a polynomial equation of minimum degree with rational coefficients, having «2+\\sqrt{3}i» as a root.",
+          "ta": "«2+\\sqrt{3}i»-ஐ மூலமாகக் கொண்ட குறைந்தபட்ச படியுடன் விகிதமுறு கெழுக்களுடைய ஓர் பல்லுறுப்புக்கோவைச் சமன்பாட்டைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "3": {
+      "enPage": 112,
+      "taPage": 122,
+      "prompt": [
+        {
+          "en": "Find a polynomial equation of minimum degree with rational coefficients, having «2i+3» as a root.",
+          "ta": "«2i+3»-ஐ மூலமாகக் கொண்ட குறைந்தபட்ச படியுடன் விகிதமுறு கெழுக்களுடைய ஓர் பல்லுறுப்புக்கோவைச் சமன்பாட்டைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "4": {
+      "enPage": 112,
+      "taPage": 122,
+      "prompt": [
+        {
+          "en": "Find a polynomial equation of minimum degree with rational coefficients, having «\\sqrt5-\\sqrt3» as a root.",
+          "ta": "«\\sqrt5-\\sqrt3»-ஐ மூலமாகக் கொண்ட குறைந்தபட்ச படியுடன் விகிதமுறு கெழுக்களுடைய ஓர் பல்லுறுப்புக்கோவைச் சமன்பாட்டைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "5": {
+      "enPage": 112,
+      "taPage": 122,
+      "prompt": [
+        {
+          "en": "Prove that a straight line and parabola cannot intersect at more than two points.",
+          "ta": "ஒரு நேர்க்கோடும் ஒரு பரவளையமும் இரு புள்ளிகளுக்கு மேற்பட்டு வெட்டிக் கொள்ளாது என்பதனை நிரூபிக்க.",
+          "math": []
+        }
+      ]
+    }
+  }
+}
