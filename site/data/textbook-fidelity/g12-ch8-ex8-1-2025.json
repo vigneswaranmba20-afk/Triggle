@@ -1,0 +1,185 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 8,
+  "exercise": "8.1",
+  "sourceReview": "Compared both printed exercise pages and answer entries. Q4 follows the preceding exact-versus-linear-change definition of error. Both keys give units for the dimensionless relative error.",
+  "questions": {
+    "1": {
+      "enPage": 64,
+      "taPage": 67,
+      "prompt": [
+        {
+          "en": "Find the linear approximation to the cube-root function at «x=27» and use it to estimate «\\sqrt[3]{27.2}».",
+          "ta": "கனமூலச் சார்பிற்கு «x=27»-இல் நேரியல் தோராயத்தைக் காண்க. அதைப் பயன்படுத்தி «\\sqrt[3]{27.2}»-ஐ மதிப்பிடுக.",
+          "math": [
+            "f(x)=\\sqrt[3]x"
+          ]
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 64,
+      "taPage": 67,
+      "prompt": [
+        {
+          "en": "Estimate the value using linear approximation.",
+          "ta": "நேரியல் தோராய முறையில் மதிப்பைக் காண்க.",
+          "math": [
+            "123^{2/3}"
+          ]
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 64,
+      "taPage": 67,
+      "prompt": [
+        {
+          "en": "Estimate the value using linear approximation.",
+          "ta": "நேரியல் தோராய முறையில் மதிப்பைக் காண்க.",
+          "math": [
+            "\\sqrt[4]{15}"
+          ]
+        }
+      ]
+    },
+    "2-iii": {
+      "enPage": 64,
+      "taPage": 67,
+      "prompt": [
+        {
+          "en": "Estimate the value using linear approximation.",
+          "ta": "நேரியல் தோராய முறையில் மதிப்பைக் காண்க.",
+          "math": [
+            "\\sqrt[3]{26}"
+          ]
+        }
+      ]
+    },
+    "3-i": {
+      "enPage": 64,
+      "taPage": 67,
+      "prompt": [
+        {
+          "en": "Find the linear approximation at the indicated point.",
+          "ta": "கொடுத்த புள்ளியில் நேரியல் தோராயத்தைக் காண்க.",
+          "math": [
+            "f(x)=x^3-5x+12,\\quad x_0=2"
+          ]
+        }
+      ]
+    },
+    "3-ii": {
+      "enPage": 64,
+      "taPage": 67,
+      "prompt": [
+        {
+          "en": "Find the linear approximation at the indicated point.",
+          "ta": "கொடுத்த புள்ளியில் நேரியல் தோராயத்தைக் காண்க.",
+          "math": [
+            "g(x)=\\sqrt{x^2+9},\\quad x_0=-4"
+          ]
+        }
+      ]
+    },
+    "3-iii": {
+      "enPage": 64,
+      "taPage": 67,
+      "prompt": [
+        {
+          "en": "Find the linear approximation at the indicated point.",
+          "ta": "கொடுத்த புள்ளியில் நேரியல் தோராயத்தைக் காண்க.",
+          "math": [
+            "h(x)=\\dfrac{x}{x+1},\\quad x_0=1"
+          ]
+        }
+      ]
+    },
+    "4-i": {
+      "enPage": 64,
+      "taPage": 67,
+      "prompt": [
+        {
+          "en": "A circular plate has actual radius 12.5 cm and measured radius 12.65 cm. Find the absolute error in calculating the change in area.",
+          "ta": "வட்ட வடிவத் தகட்டின் உண்மை ஆரம் 12.5 செ.மீ. அளந்த ஆரம் 12.65 செ.மீ. பரப்பு மாற்றத்தைக் கணக்கிடுவதில் தனிப்பிழை காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "4-ii": {
+      "enPage": 64,
+      "taPage": 67,
+      "prompt": [
+        {
+          "en": "A circular plate has actual radius 12.5 cm and measured radius 12.65 cm. Find the relative error in calculating the change in area.",
+          "ta": "வட்ட வடிவத் தகட்டின் உண்மை ஆரம் 12.5 செ.மீ. அளந்த ஆரம் 12.65 செ.மீ. பரப்பு மாற்றத்தைக் கணக்கிடுவதில் சார்பிழை காண்க.",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "Relative error is dimensionless; both printed answers append square centimetres."
+    },
+    "4-iii": {
+      "enPage": 64,
+      "taPage": 67,
+      "prompt": [
+        {
+          "en": "A circular plate has actual radius 12.5 cm and measured radius 12.65 cm. Find the percentage error in calculating the change in area.",
+          "ta": "வட்ட வடிவத் தகட்டின் உண்மை ஆரம் 12.5 செ.மீ. அளந்த ஆரம் 12.65 செ.மீ. பரப்பு மாற்றத்தைக் கணக்கிடுவதில் சதவீதப் பிழை காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "5-i": {
+      "enPage": 64,
+      "taPage": 67,
+      "prompt": [
+        {
+          "en": "The radius of a sphere of ice decreases from 10 cm to 9.8 cm. Estimate the change in its volume.",
+          "ta": "பனிக்கட்டிக் கோளத்தின் ஆரம் 10 செ.மீ.-லிருந்து 9.8 செ.மீ. ஆகக் குறைகிறது. அதன் கன அளவு மாற்றத்தைத் தோராயமாகக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "5-ii": {
+      "enPage": 64,
+      "taPage": 67,
+      "prompt": [
+        {
+          "en": "The radius of a sphere of ice decreases from 10 cm to 9.8 cm. Estimate the change in its surface area.",
+          "ta": "பனிக்கட்டிக் கோளத்தின் ஆரம் 10 செ.மீ.-லிருந்து 9.8 செ.மீ. ஆகக் குறைகிறது. அதன் வளைபரப்பு மாற்றத்தைத் தோராயமாகக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "6": {
+      "enPage": 64,
+      "taPage": 67,
+      "prompt": [
+        {
+          "en": "The period «T» of a simple pendulum of length «l» is given below, where «g» is constant. Estimate the percentage error in «T» when the error in «l» is 2%.",
+          "ta": "«l» நீளமுள்ள தனி ஊசலின் முழு அலைவு நேரம் «T» கீழே தரப்பட்டுள்ளது. «g» ஒரு மாறிலி. «l»-இல் 2% பிழை இருந்தால் «T»-இல் ஏற்படும் தோராயச் சதவீதப் பிழையைக் காண்க.",
+          "math": [
+            "T=2\\pi\\sqrt{\\dfrac lg}"
+          ]
+        }
+      ]
+    },
+    "7": {
+      "enPage": 64,
+      "taPage": 67,
+      "prompt": [
+        {
+          "en": "Show that the percentage error in the «n»-th root of a number is approximately «1/n» times the percentage error in the number.",
+          "ta": "ஓர் எண்ணின் «n»-ஆம் படி மூலத்தின் சதவீதப் பிழை, அந்த எண்ணின் சதவீதப் பிழையின் ஏறத்தாழ «1/n» மடங்கு எனக் காட்டுக.",
+          "math": []
+        }
+      ]
+    }
+  }
+}

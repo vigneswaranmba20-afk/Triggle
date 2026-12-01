@@ -68,7 +68,8 @@
       "g12-ch7-ex7.7": 7,
       "g12-ch7-ex7.8": 12,
       "g12-ch7-ex7.9": 9,
-      "g12-ch7-ex7.10": 20
+      "g12-ch7-ex7.10": 20,
+      "g12-ch8-ex8.1": 14
     },
     "chapter2InlineReviewCount": 81,
     "traceMathGuardV15a": {
@@ -1359,23 +1360,30 @@
       "title": "Differentials and Partial Derivatives",
       "numberedQuestions": 69,
       "previouslyAuthoredNumbered": 0,
-      "newlyAuthoredNumbered": 0,
-      "knownAuthoredTerminalItems": 0,
+      "newlyAuthoredNumbered": 7,
+      "knownAuthoredTerminalItems": 14,
       "exercises": {
         "8.1": {
           "volume": 2,
           "enPdfStart": 68,
           "taPdfStart": 71,
           "numberedQuestions": 7,
-          "terminalItems": null,
+          "terminalItems": 14,
           "questions": {
-            "g12-ch8-ex8.1-q1": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.1-q2": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.1-q3": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.1-q4": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.1-q5": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.1-q6": {"status": "missing", "scope": "numbered_question_subparts_pending"},
-            "g12-ch8-ex8.1-q7": {"status": "missing", "scope": "numbered_question_subparts_pending"}
+            "g12-ch8-ex8.1-q1": {"status": "new", "sourcePdf": {"en": 68, "ta": 71}},
+            "g12-ch8-ex8.1-q2-i": {"status": "new", "sourcePdf": {"en": 68, "ta": 71}},
+            "g12-ch8-ex8.1-q2-ii": {"status": "new", "sourcePdf": {"en": 68, "ta": 71}},
+            "g12-ch8-ex8.1-q2-iii": {"status": "new", "sourcePdf": {"en": 68, "ta": 71}},
+            "g12-ch8-ex8.1-q3-i": {"status": "new", "sourcePdf": {"en": 68, "ta": 71}},
+            "g12-ch8-ex8.1-q3-ii": {"status": "new", "sourcePdf": {"en": 68, "ta": 71}},
+            "g12-ch8-ex8.1-q3-iii": {"status": "new", "sourcePdf": {"en": 68, "ta": 71}},
+            "g12-ch8-ex8.1-q4-i": {"status": "new", "sourcePdf": {"en": 68, "ta": 71}},
+            "g12-ch8-ex8.1-q4-ii": {"status": "new", "sourcePdf": {"en": 68, "ta": 71}, "findings": ["Relative error is dimensionless; both printed answers append square centimetres."]},
+            "g12-ch8-ex8.1-q4-iii": {"status": "new", "sourcePdf": {"en": 68, "ta": 71}},
+            "g12-ch8-ex8.1-q5-i": {"status": "new", "sourcePdf": {"en": 68, "ta": 71}},
+            "g12-ch8-ex8.1-q5-ii": {"status": "new", "sourcePdf": {"en": 68, "ta": 71}},
+            "g12-ch8-ex8.1-q6": {"status": "new", "sourcePdf": {"en": 68, "ta": 71}},
+            "g12-ch8-ex8.1-q7": {"status": "new", "sourcePdf": {"en": 68, "ta": 71}}
           }
         },
         "8.2": {
@@ -2061,16 +2069,28 @@
       "pullRequest": 519,
       "integration": "merged_main",
       "qualityRun": 46596941678,
-      "deployment": "main_quality_run_pending",
+      "deployment": "cloudflare_reviewer_release_verified",
+      "deploymentRun": 46603517102,
+      "liveVerification": "authenticated_payload_matches_artifact_and_access_gate_verified",
+      "authenticatedReleaseRecords": 534,
       "exercises": ["6.1", "6.2", "6.3", "6.4", "6.5", "6.6", "6.7", "6.8", "6.9", "6.10"]
+    },
+    {
+      "commit": "2b58d36d1d5dba7e035dd54c8cc86a9eeaa452d9",
+      "pullRequest": 520,
+      "integration": "submitted_quality_gate_pending",
+      "qualityRun": 46602914752,
+      "deployment": "not_deployed_at_checkpoint",
+      "candidateReleaseRecords": 659,
+      "exercises": ["7.1", "7.2", "7.3", "7.4", "7.5", "7.6", "7.7", "7.8", "7.9", "7.10"]
     }
   ],
   "resume": {
-    "exercise": "8.1",
-    "questionId": "g12-ch8-ex8.1-q1",
+    "exercise": "8.2",
+    "questionId": "g12-ch8-ex8.2-q1",
     "volume": 2,
-    "enPdfStart": 68,
-    "taPdfStart": 71,
-    "instruction": "Use both Volume II page images. Complete differentials and approximation questions starting from the paired source pages. Check linearization, units and signed versus absolute changes."
+    "enPdfStart": 71,
+    "taPdfStart": 74,
+    "instruction": "Use both Volume II page images. Verify signed changes and linear approximations with exact arithmetic, and distinguish differentials from actual changes."
   }
 }

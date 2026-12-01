@@ -111,6 +111,7 @@ const chapterTitles={
   5:{en:'Two Dimensional Analytical Geometry-II',ta:'இரு பரிமாண பகுமுறை வடிவியல் – II'},
   6:{en:'Applications of Vector Algebra',ta:'வெக்டர் இயற்கணிதத்தின் பயன்பாடுகள்'},
   7:{en:'Applications of Differential Calculus',ta:'வகை நுண்கணிதத்தின் பயன்பாடுகள்'},
+  8:{en:'Differentials and Partial Derivatives',ta:'வகையீடுகள் மற்றும் பகுதி வகைக்கெழுக்கள்'},
 };
 
 function breadcrumb(items){
