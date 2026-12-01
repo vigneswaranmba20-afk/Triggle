@@ -1,4 +1,4 @@
-"""Verify Exercise 4.1 in the bilingual mobile reviewer reader."""
+"""Verify Exercises 4.1 and 4.2 in the bilingual mobile reviewer reader."""
 import functools
 from http.server import ThreadingHTTPServer
 import os
@@ -8,7 +8,8 @@ import threading
 
 from playwright.sync_api import expect, sync_playwright
 
-from edition2025.ch4_ex4_1 import SOURCE
+from edition2025.ch4_ex4_1 import SOURCE as EX41
+from edition2025.ch4_ex4_2 import SOURCE as EX42
 from test_ch3_browser import Silent, check_source
 
 
@@ -31,7 +32,7 @@ def run(build):
                 for lang in ('en','ta'):
                     if lang == 'ta':
                         page.locator('#language').tap()
-                    check_source(page,SOURCE,lang,width,overflows)
+                    check_source(page,EX41,lang,width,overflows)
                     page.evaluate("location.hash = 'g12-ch4-ex4.1-q3'")
                     expect(page.locator('main')).to_have_attribute('data-route','g12-ch4-ex4.1-q3')
                     if page.locator('#deep').get_attribute('open') is None:
@@ -41,6 +42,13 @@ def run(build):
                     page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
                     assert graph.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
                     assert '6π' in graph.get_attribute('alt')
+                page.locator('.breadcrumb a[href="#chapter-4"]').tap()
+                page.locator('a[href="#ex-4.2"]').tap()
+                expect(page.locator('.exercise-grid a')).to_have_count(13)
+                for lang in ('ta','en'):
+                    if lang == 'en':
+                        page.locator('#language').tap()
+                    check_source(page,EX42,lang,width,overflows)
                 context.close()
             browser.close()
     finally:
@@ -48,7 +56,7 @@ def run(build):
         server.server_close()
     assert not overflows, overflows
     assert not errors, errors
-    print('PASS all 12 Chapter 4 routes and sine graph in EN/TA at 320/390/412px.')
+    print('PASS all 25 Chapter 4 routes and sine graph in EN/TA at 320/390/412px.')
 
 
 if __name__ == '__main__':
