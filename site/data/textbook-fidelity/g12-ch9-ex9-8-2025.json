@@ -1,0 +1,152 @@
+{
+  "edition": 2025,
+  "volume": 2,
+  "pdfOffset": 4,
+  "driveIds": {
+    "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+    "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+  },
+  "chapter": 9,
+  "exercise": "9.8",
+  "sourceReview": "Both printed page pairs checked. New coordinate sketches illustrate the bounded regions for Questions 6, 8 and 10.",
+  "questions": {
+    "1": {
+      "enPage": 134,
+      "taPage": 140,
+      "prompt": [
+        {
+          "en": "Find the area of the region bounded by the given lines and the x-axis.",
+          "ta": "கொடுத்த கோடுகள் மற்றும் x-அச்சு ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.",
+          "math": [
+            "3x-2y+6=0",
+            "x=-3,\\quad x=1"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 134,
+      "taPage": 140,
+      "prompt": [
+        {
+          "en": "Find the area of the region bounded by the given lines and the y-axis.",
+          "ta": "கொடுத்த கோடுகள் மற்றும் y-அச்சு ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.",
+          "math": [
+            "2x-y+1=0,\\quad y=-1,\\quad y=3"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 134,
+      "taPage": 140,
+      "prompt": [
+        {
+          "en": "Find the area of the region bounded by the given curve, the x-axis and the two vertical lines.",
+          "ta": "கொடுத்த வளைவரை, x-அச்சு மற்றும் இரு செங்குத்துக் கோடுகள் ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.",
+          "math": [
+            "2+x-x^2+y=0",
+            "x=-3,\\quad x=3"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "enPage": 134,
+      "taPage": 141,
+      "prompt": [
+        {
+          "en": "Find the area of the region bounded by the line and the parabola.",
+          "ta": "கொடுத்த கோடு மற்றும் பரவளையம் ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.",
+          "math": [
+            "y=2x+5,\\quad y=x^2-2x"
+          ]
+        }
+      ]
+    },
+    "5": {
+      "enPage": 134,
+      "taPage": 141,
+      "prompt": [
+        {
+          "en": "Find the area of the region bounded between the given curves and vertical lines.",
+          "ta": "கொடுத்த வளைவரைகளுக்கும் செங்குத்துக் கோடுகளுக்கும் இடையே அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.",
+          "math": [
+            "y=\\sin x,\\quad y=\\cos x",
+            "x=0,\\quad x=\\pi"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "enPage": 134,
+      "taPage": 141,
+      "prompt": [
+        {
+          "en": "Find the area of the region bounded by the given curves and lines.",
+          "ta": "கொடுத்த வளைவரைகள் மற்றும் கோடுகள் ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.",
+          "math": [
+            "y=\\tan x,\\quad y=\\cot x",
+            "x=0,\\quad x=\\dfrac\\pi2,\\quad y=0"
+          ]
+        }
+      ],
+      "diagramReviewed": true
+    },
+    "7": {
+      "enPage": 134,
+      "taPage": 141,
+      "prompt": [
+        {
+          "en": "Find the area of the region bounded by the parabola and the line.",
+          "ta": "பரவளையமும் கோடும் சேர்ந்து அடைக்கும் அரங்கத்தின் பரப்பைக் காண்க.",
+          "math": [
+            "y^2=x,\\quad y=x-2"
+          ]
+        }
+      ]
+    },
+    "8": {
+      "enPage": 135,
+      "taPage": 141,
+      "prompt": [
+        {
+          "en": "A father wants to divide the square field bounded by the given lines along the two given curves into three equal parts for his wife, daughter and son. Is it possible? If so, find the area of each part.",
+          "ta": "ஒரு குடும்பத் தலைவர் கொடுத்த கோடுகளால் அடைபடும் சதுர நிலத்தை இரு வளைவரைகளின் வழியாகத் தன்னுடைய மனைவி, மகள் மற்றும் மகன் ஆகியோருக்கு மூன்று சம பாகங்களாகப் பிரிக்க விரும்புகிறார். அவ்வாறு பிரிக்க இயலுமா? இயலும் எனில் ஒவ்வொருவருக்கும் கிடைக்கும் பரப்பைக் காண்க.",
+          "math": [
+            "x=0,\\quad x=4,\\quad y=4,\\quad y=0",
+            "y^2=4x,\\quad x^2=4y"
+          ]
+        }
+      ],
+      "diagramReviewed": true
+    },
+    "9": {
+      "enPage": 135,
+      "taPage": 141,
+      "prompt": [
+        {
+          "en": "The displayed curve has minimum point «P». The point «Q» is on the curve with slope of «PQ» equal to 2. Find the area bounded by the curve and the chord «PQ».",
+          "ta": "கொடுத்த வளைவரையின் மீச்சிறு புள்ளி «P». வளைவரையில் புள்ளி «Q» அமையும்போது «PQ»-இன் சாய்வு 2. வளைவரைக்கும் நாண் «PQ»-க்கும் இடையில் அடைபடும் பரப்பைக் காண்க.",
+          "math": [
+            "y=(x-2)^2+1"
+          ]
+        }
+      ]
+    },
+    "10": {
+      "enPage": 135,
+      "taPage": 141,
+      "prompt": [
+        {
+          "en": "Find the area of the region common to the circle and the parabola.",
+          "ta": "வட்டத்திற்கும் பரவளையத்திற்கும் பொதுவான அரங்கத்தின் பரப்பைக் காண்க.",
+          "math": [
+            "x^2+y^2=16,\\quad y^2=6x"
+          ]
+        }
+      ],
+      "diagramReviewed": true
+    }
+  }
+}
