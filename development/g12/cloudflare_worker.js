@@ -1,6 +1,6 @@
 /* Samacheer Maths — Grade 12 Secure Development Preview Worker (Cloudflare Pages).
  * Server-side authentication, signed 8-hour HttpOnly sessions, rate limiting,
- * CSRF/origin guards, fail-closed security, cache hygiene, and LOCKED/PUBLIC switch.
+ * CSRF/origin guards, fail-closed security, cache hygiene, and a separate public release.
  * Never hardcode access codes or signing keys in source. */
 
 const COOKIE_NAME = 'samacheer_g12_session';
@@ -43,11 +43,7 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
 self.addEventListener('fetch',()=>{});
 `;
 
-export function isPublicMode(env) {
-  return String(env?.G12_ACCESS_MODE ?? '').trim().toUpperCase() === 'PUBLIC';
-}
-
-export function hasValidAuthConfig(env) {
+function hasValidAuthConfig(env) {
   return typeof env?.G12_ACCESS_CODE === 'string' &&
     env.G12_ACCESS_CODE.length > 0 &&
     typeof env?.G12_SESSION_SECRET === 'string' &&
@@ -722,26 +718,21 @@ body:lang(ta) .status-row{border-radius:10px;font-size:.73rem;padding:.24rem .58
 </html>`;
 }
 
-function withProtectedAssetHeaders(assetResponse, url, publicMode) {
+function withProtectedAssetHeaders(assetResponse, url) {
   const headers = new Headers(assetResponse.headers);
-  const isPagesDev = url.hostname.endsWith('.pages.dev');
   const isPdf = url.pathname.toLowerCase().endsWith('.pdf');
   headers.set('X-Content-Type-Options', 'nosniff');
   headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
   headers.set('X-Frame-Options', isPdf ? 'SAMEORIGIN' : 'DENY');
-  headers.set('X-G12-Access-Mode', publicMode ? 'PUBLIC' : 'LOCKED');
-  if (!publicMode) {
-    headers.set('Cache-Control', 'private, no-store, no-cache, must-revalidate, max-age=0');
-    headers.set('Pragma', 'no-cache');
-    headers.set('Vary', 'Cookie');
-    headers.set('X-Robots-Tag', 'noindex, nofollow');
-    headers.set(
-      'Content-Security-Policy',
-      `default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors ${isPdf ? "'self'" : "'none'"}; base-uri 'self'; form-action 'self'`
-    );
-  } else if (isPagesDev) {
-    headers.set('X-Robots-Tag', 'noindex, nofollow');
-  }
+  headers.set('X-G12-Access-Mode', 'LOCKED');
+  headers.set('Cache-Control', 'private, no-store, no-cache, must-revalidate, max-age=0');
+  headers.set('Pragma', 'no-cache');
+  headers.set('Vary', 'Cookie');
+  headers.set('X-Robots-Tag', 'noindex, nofollow');
+  headers.set(
+    'Content-Security-Policy',
+    `default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors ${isPdf ? "'self'" : "'none'"}; base-uri 'self'; form-action 'self'`
+  );
   return new Response(assetResponse.body, {
     status: assetResponse.status,
     statusText: assetResponse.statusText,
@@ -749,15 +740,12 @@ function withProtectedAssetHeaders(assetResponse, url, publicMode) {
   });
 }
 
-async function handleAuthEndpoint(request, env, url, publicMode, nowSeconds) {
+async function handleAuthEndpoint(request, env, url, nowSeconds) {
   const { pathname } = url;
 
   if (pathname === '/site/g12-preview/__auth/status') {
     if (request.method !== 'GET' && request.method !== 'HEAD') {
       return jsonResponse({ ok: false, error: 'method_not_allowed' }, 405, { Allow: 'GET, HEAD' });
-    }
-    if (publicMode) {
-      return jsonResponse({ mode: 'PUBLIC', authenticated: true }, 200);
     }
     if (!hasValidAuthConfig(env)) {
       return jsonResponse({ mode: 'LOCKED', authenticated: false, configured: false }, 503);
@@ -785,9 +773,6 @@ async function handleAuthEndpoint(request, env, url, publicMode, nowSeconds) {
     }
     if (!checkSameOrigin(request, url)) {
       return jsonResponse({ ok: false, error: 'forbidden_origin' }, 403);
-    }
-    if (publicMode) {
-      return jsonResponse({ ok: true, mode: 'PUBLIC' }, 200);
     }
     if (!hasValidAuthConfig(env)) {
       return jsonResponse({ ok: false, error: 'unavailable' }, 503);
@@ -839,12 +824,46 @@ async function handleAuthEndpoint(request, env, url, publicMode, nowSeconds) {
   return jsonResponse({ ok: false, error: 'not_found' }, 404);
 }
 
+const PUBLIC_BASE = '/site/grade-12/';
+const PUBLIC_FILES = new Set(/* G12_PUBLIC_FILES */ []);
+
+async function servePublic(request, env, url) {
+  if (request.method !== 'GET' && request.method !== 'HEAD') {
+    return jsonResponse({ error: 'method_not_allowed' }, 405, { Allow: 'GET, HEAD' });
+  }
+  const path = url.pathname;
+  const canonical = path.endsWith('/index.html') ? path.slice(0, -'index.html'.length) : path + '/';
+  if (PUBLIC_FILES.has(canonical)) {
+    return new Response(null, { status: 308, headers: { Location: canonical + url.search } });
+  }
+  if (!PUBLIC_FILES.has(path)) {
+    const tamil = path.startsWith(PUBLIC_BASE + 'ta-') || url.searchParams.get('lang') === 'ta';
+    const title = tamil ? 'விரைவில் அறிமுகமாகும்' : 'Coming soon';
+    const home = tamil ? PUBLIC_BASE + 'ta-home/' : PUBLIC_BASE;
+    const label = tamil ? 'அனைத்து அத்தியாயங்கள்' : 'All chapters';
+    const link = PUBLIC_FILES.has(home) ? '<p><a href="' + home + '">' + label + '</a></p>' : '';
+    return new Response(request.method === 'HEAD' ? null : '<!doctype html><html lang="' + (tamil ? 'ta' : 'en') +
+      '"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
+      '<title>' + title + '</title><main><h1>' + title + '</h1>' + link + '</main></html>', {
+      status: 404,
+      headers: privateHeaders({ 'Content-Type': 'text/html; charset=utf-8' }),
+    });
+  }
+  const response = await env.ASSETS.fetch(request);
+  const headers = new Headers(response.headers);
+  if (!path.endsWith('/') || url.hostname !== 'samacheermaths.in') {
+    headers.set('X-Robots-Tag', 'noindex, nofollow');
+  }
+  headers.set('X-Content-Type-Options', 'nosniff');
+  return new Response(request.method === 'HEAD' ? null : response.body, { status: response.status, headers });
+}
+
 export async function handleRequest(request, env, options = {}) {
   const nowSeconds = options.nowSeconds ?? Math.floor(Date.now() / 1000);
   try {
     const url = new URL(request.url);
     const { pathname } = url;
-    const publicMode = isPublicMode(env);
+    if (pathname === '/site/grade-12' || pathname.startsWith(PUBLIC_BASE)) return await servePublic(request, env, url);
 
     // Normalize alternate Grade 12 entry points to the canonical protected path.
     if (pathname === '/site/g12-preview' || pathname === '/g12-preview' || pathname.startsWith('/g12-preview/')) {
@@ -857,12 +876,8 @@ export async function handleRequest(request, env, options = {}) {
       });
     }
 
-    // Legacy raw Grade 12 asset paths must never bypass protection while locked.
     if (LEGACY_G12_PATTERNS.some(pattern => pattern.test(pathname))) {
-      if (!publicMode) {
-        return jsonResponse({ ok: false, error: 'authentication_required' }, 401);
-      }
-      return env.ASSETS.fetch(request);
+      return jsonResponse({ ok: false, error: 'authentication_required' }, 401);
     }
 
     // Any route outside /site/g12-preview/ passes through untouched (Grades 9 & 10 remain public).
@@ -872,11 +887,11 @@ export async function handleRequest(request, env, options = {}) {
 
     // Auth endpoints under /site/g12-preview/__auth/*
     if (pathname.startsWith('/site/g12-preview/__auth/')) {
-      return handleAuthEndpoint(request, env, url, publicMode, nowSeconds);
+      return handleAuthEndpoint(request, env, url, nowSeconds);
     }
 
     // While locked, serve a zero-data cache-clearing service worker so returning devices purge stale G12 caches.
-    if (!publicMode && pathname === '/site/g12-preview/sw.js') {
+    if (pathname === '/site/g12-preview/sw.js') {
       return new Response(LOCKED_SERVICE_WORKER, {
         status: 200,
         headers: privateHeaders({
@@ -884,12 +899,6 @@ export async function handleRequest(request, env, options = {}) {
           'Service-Worker-Allowed': '/site/g12-preview/',
         }),
       });
-    }
-
-    // Public release switch (server-side only): serve Grade 12 directly when explicitly set to PUBLIC.
-    if (publicMode) {
-      const assetRes = await env.ASSETS.fetch(request);
-      return withProtectedAssetHeaders(assetRes, url, true);
     }
 
     // Fail closed when required authentication secrets are missing.
@@ -930,7 +939,7 @@ export async function handleRequest(request, env, options = {}) {
 
     // Authenticated preview visitor: serve protected asset with private no-store headers.
     const assetRes = await env.ASSETS.fetch(request);
-    return withProtectedAssetHeaders(assetRes, url, false);
+    return withProtectedAssetHeaders(assetRes, url);
   } catch {
     return jsonResponse({ ok: false, error: 'unavailable' }, 503);
   }

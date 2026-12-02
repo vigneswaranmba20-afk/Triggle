@@ -37,12 +37,7 @@ export async function checkFinalStudyRoutes(page, origin) {
 
 async function verifyLive() {
   const code = process.env.G12_ACCESS_CODE;
-  const mode = (process.env.G12_ACCESS_MODE || 'LOCKED').trim().toUpperCase();
   delete process.env.G12_ACCESS_CODE;
-  if (mode === 'PUBLIC') {
-    console.log('Reviewer authentication smoke check skipped for separately authorized public mode.');
-    return;
-  }
   assert(code, 'Missing reviewer authorization for live browser check');
   const options = launchOptions();
   const browser = await chromium.launch(options.executablePath ? options : { ...options, channel: 'chromium' });
