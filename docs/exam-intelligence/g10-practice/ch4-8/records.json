@@ -1,0 +1,4670 @@
+{
+  "tn-g10-2024-q07": {
+    "question": {
+      "en": "If in {{0}}, {{1}}, AB=3.6 cm, AC=2.4 cm and AD=2.1 cm then the length of AE is :",
+      "ta": "{{0}} -யில் {{1}}, AB=3.6 செ.மீ, AC=2.4 செ.மீ மற்றும் AD=2.1 செ.மீ எனில், AE -யின் நீளம் :",
+      "notation": [
+        {
+          "latex": "\\triangle ABC",
+          "fallback": "△ABC"
+        },
+        {
+          "latex": "DE\\parallel BC",
+          "fallback": "DE ∥ BC"
+        }
+      ],
+      "options": [
+        {
+          "en": "1.4 cm",
+          "ta": "1.4 செ.மீ"
+        },
+        {
+          "en": "1.8 cm",
+          "ta": "1.8 செ.மீ"
+        },
+        {
+          "en": "1.2 cm",
+          "ta": "1.2 செ.மீ"
+        },
+        {
+          "en": "1.05 cm",
+          "ta": "1.05 செ.மீ"
+        }
+      ],
+      "correctOption": 0,
+      "hint": {
+        "en": "Compare triangles ADE and ABC using corresponding angles.",
+        "ta": "ADE, ABC முக்கோணங்களின் ஒத்த கோணங்களை ஒப்பிடுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The parallel sides give equal corresponding angles, so triangles ADE and ABC are similar. Their corresponding sides are proportional.",
+            "ta": "இணைகோடுகளால் ஒத்த கோணங்கள் சமம். எனவே ADE, ABC ஆகிய முக்கோணங்கள் வடிவொத்தவை. அவற்றின் ஒத்த பக்கங்கள் விகிதச் சமம்."
+          },
+          "math": {
+            "latex": "\\dfrac{AE}{2.4}=\\dfrac{2.1}{3.6}",
+            "fallback": "AE/2.4 = 2.1/3.6"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "AE=1.4\\,\\mathrm{cm}",
+        "fallback": "AE = 1.4 cm"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 19,
+      "printedPage": 3,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "7/5",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q08": {
+    "question": {
+      "en": "How many tangents can be drawn to the circle from an exterior point ?",
+      "ta": "வட்டத்தின் வெளிப்புறப் புள்ளியிலிருந்து வட்டத்திற்கு எத்தனை தொடுகோடுகள் வரையலாம் ?",
+      "notation": [],
+      "options": [
+        {
+          "en": "One",
+          "ta": "ஒன்று"
+        },
+        {
+          "en": "Two",
+          "ta": "இரண்டு"
+        },
+        {
+          "en": "Infinite",
+          "ta": "முடிவற்ற எண்ணிக்கை"
+        },
+        {
+          "en": "Zero",
+          "ta": "பூஜ்ஜியம்"
+        }
+      ],
+      "correctOption": 1,
+      "hint": {
+        "en": "Think of the circle whose diameter joins the centre to the exterior point.",
+        "ta": "மையத்தையும் வெளிப்புறப் புள்ளியையும் இணைக்கும் கோட்டுத்துண்டை விட்டமாகக் கொண்ட வட்டத்தை எண்ணிப் பாருங்கள்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The circle on the diameter joining the centre to the exterior point meets the given circle at two points. The angle at each intersection is a right angle, so each line from the exterior point to an intersection is a tangent.",
+            "ta": "மையத்தையும் வெளிப்புறப் புள்ளியையும் இணைக்கும் கோட்டுத்துண்டை விட்டமாகக் கொண்ட வட்டம், கொடுத்த வட்டத்தை இரு புள்ளிகளில் வெட்டும். அரைவட்டத்தில் அமையும் கோணம் செங்கோணம் என்பதால், வெட்டுப்புள்ளிகள் ஒவ்வொன்றிலும் ஆரத்திற்குச் செங்குத்தாக ஒரு தொடுகோடு அமையும்."
+          },
+          "math": {
+            "latex": "90^\\circ",
+            "fallback": "90°"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "2",
+        "fallback": "2"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 19,
+      "printedPage": 3,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "2",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q09": {
+    "question": {
+      "en": "The area of triangle formed by the points {{0}} and {{1}} is :",
+      "ta": "{{0}} மற்றும் {{1}} ஆகிய புள்ளிகளால் அமைக்கப்படும் முக்கோணத்தின் பரப்பு :",
+      "notation": [
+        {
+          "latex": "(-5,0),\\ (0,-5)",
+          "fallback": "(-5, 0), (0, −5)"
+        },
+        {
+          "latex": "(5,0)",
+          "fallback": "(5,0)"
+        }
+      ],
+      "options": [
+        {
+          "en": "0 sq. units",
+          "ta": "0 ச. அலகுகள்"
+        },
+        {
+          "en": "25 sq. units",
+          "ta": "25 ச. அலகுகள்"
+        },
+        {
+          "en": "5 sq. units",
+          "ta": "5 ச. அலகுகள்"
+        },
+        {
+          "en": "10 sq. units",
+          "ta": "10 ச. அலகுகள்"
+        }
+      ],
+      "correctOption": 1,
+      "hint": {
+        "en": "Two vertices lie on the x-axis. Use that segment as the base.",
+        "ta": "இரு முனைகள் x அச்சில் உள்ளன. அவற்றை இணைக்கும் பக்கத்தை அடியாகக் கொள்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Use the segment on the x-axis as the base. Its length is 10 and the perpendicular distance of (0, −5) from it is 5.",
+            "ta": "x அச்சில் உள்ள பக்கத்தை அடியாகக் கொள்க. அதன் நீளம் 10. (0, −5) இலிருந்து x அச்சுக்குச் செங்குத்துத் தொலைவு 5."
+          },
+          "math": {
+            "latex": "A=\\tfrac12(10)(5)=25",
+            "fallback": "A = ½ × 10 × 5 = 25"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "25\\;\\mathrm{units}^2",
+        "fallback": "25 square units"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 19,
+      "printedPage": 3,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "25",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q10": {
+    "question": {
+      "en": "If {{0}} and {{1}}, then :",
+      "ta": "{{0}} மற்றும் {{1}} எனில்,",
+      "notation": [
+        {
+          "latex": "x=a\\tan\\theta",
+          "fallback": "x = a tan θ"
+        },
+        {
+          "latex": "y=b\\sec\\theta",
+          "fallback": "y = b sec θ"
+        }
+      ],
+      "options": [
+        {
+          "latex": "\\dfrac{y^2}{b^2}-\\dfrac{x^2}{a^2}=1",
+          "fallback": "y²/b² − x²/a² = 1"
+        },
+        {
+          "latex": "\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1",
+          "fallback": "x²/a² − y²/b² = 1"
+        },
+        {
+          "latex": "\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1",
+          "fallback": "x²/a² + y²/b² = 1"
+        },
+        {
+          "latex": "\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=0",
+          "fallback": "x²/a² − y²/b² = 0"
+        }
+      ],
+      "correctOption": 0,
+      "hint": {
+        "en": "Divide x by a and y by b before using the secant–tangent identity.",
+        "ta": "செகண்ட்–டான்ஜென்ட் முற்றொருமையைப் பயன்படுத்துமுன் x ஐ a ஆலும் y ஐ b ஆலும் வகுக்கவும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "For nonzero a and b, divide the given equations by a and b respectively. Substitute in the Pythagorean identity wherever the tangent and secant are defined.",
+            "ta": "a, b பூஜ்ஜியமற்றவை எனில், கொடுத்த சமன்பாடுகளை முறையே a, b ஆல் வகுக்கவும். tan θ, sec θ வரையறுக்கப்படும் கோணங்களுக்கு அவற்றின் மதிப்புகளை முற்றொருமையில் பிரதியிடுக."
+          },
+          "math": {
+            "latex": "\\sec^2\\theta-\\tan^2\\theta=1",
+            "fallback": "sec² θ − tan² θ = 1"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\dfrac{y^2}{b^2}-\\dfrac{x^2}{a^2}=1",
+        "fallback": "y²/b² − x²/a² = 1"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 20,
+      "printedPage": 4,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "sec²θ − tan²θ = 1, where cosθ≠0 and a,b≠0",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q11": {
+    "question": {
+      "en": "The curved surface area of a right circular cylinder of height 4 cm and base diameter 10 cm is :",
+      "ta": "4 செ.மீ உயரமும், 10 செ.மீ அடிப்புற விட்டமும் கொண்ட ஒரு நேர்வட்ட உருளையின் வளைபரப்பு :",
+      "notation": [],
+      "options": [
+        {
+          "en": "40π sq. units",
+          "ta": "40π சதுர அலகுகள்"
+        },
+        {
+          "en": "20π sq. units",
+          "ta": "20π சதுர அலகுகள்"
+        },
+        {
+          "en": "14π sq. units",
+          "ta": "14π சதுர அலகுகள்"
+        },
+        {
+          "en": "80π sq. units",
+          "ta": "80π சதுர அலகுகள்"
+        }
+      ],
+      "correctOption": 0,
+      "hint": {
+        "en": "Imagine unrolling just the curved wall of the cylinder into a rectangle.",
+        "ta": "உருளையின் வளைபரப்பை மட்டும் விரித்தால் கிடைக்கும் செவ்வகத்தின் பக்கங்களை எண்ணிப் பாருங்கள்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Unrolling the curved surface gives a rectangle of width equal to the base circumference and height 4 cm.",
+            "ta": "வளைபரப்பை விரித்தால் செவ்வகம் கிடைக்கும். அதன் ஒரு பக்கம் அடிவட்டச் சுற்றளவு, மற்றொரு பக்கம் உருளையின் உயரம்."
+          },
+          "math": {
+            "latex": "A=\\pi d h=\\pi(10)(4)",
+            "fallback": "A = π × 10 × 4"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "40\\pi\\,\\mathrm{cm}^2",
+        "fallback": "40π cm²"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 20,
+      "printedPage": 4,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "40*pi",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q12": {
+    "question": {
+      "en": "The ratio of the volumes of a cylinder, a cone and a sphere, if each has the same diameter and same height is :",
+      "ta": "சமமான விட்டம் மற்றும் உயரம் உடைய ஓர் உருளை, ஒரு கூம்பு மற்றும் ஒரு கோளத்தின் கன அளவுகளின் விகிதம் :",
+      "notation": [],
+      "options": [
+        "1 : 2 : 3",
+        "2 : 1 : 3",
+        "1 : 3 : 2",
+        "3 : 1 : 2"
+      ],
+      "correctOption": 3,
+      "hint": {
+        "en": "The sphere fixes the common height: compare it with the common diameter.",
+        "ta": "கோளத்தின் உயரத்தை அதன் விட்டத்துடன் ஒப்பிட்டுப் பொது உயரத்தை எழுதுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Let r be the common radius. The height of the sphere is its diameter, so all three heights are 2r. Substitute in the three volume formulas and cancel their common factor.",
+            "ta": "பொது ஆரம் r என்க. கோளத்தின் உயரம் அதன் விட்டம் என்பதால் மூன்றின் உயரமும் 2r. கன அளவுச் சூத்திரங்களில் இம்மதிப்புகளைப் பிரதியிட்டு, பொதுக் காரணியை நீக்குக."
+          },
+          "math": {
+            "latex": "2\\pi r^3:\\tfrac23\\pi r^3:\\tfrac43\\pi r^3",
+            "fallback": "2πr³ : (2/3)πr³ : (4/3)πr³"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "3:1:2",
+        "fallback": "3:1:2"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 20,
+      "printedPage": 4,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "(3, 1, 2)",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q13": {
+    "question": {
+      "en": "Which of the following values cannot be a probability of an event ?",
+      "ta": "கொடுக்கப்பட்ட மதிப்புகளில் எவை ஒரு நிகழ்ச்சியின் நிகழ்தகவாக இருக்க முடியாது ?",
+      "notation": [],
+      "options": [
+        "0",
+        "0.5",
+        "1.05",
+        "1"
+      ],
+      "correctOption": 2,
+      "hint": {
+        "en": "Which values lie inside the probability interval, including its endpoints?",
+        "ta": "நிகழ்தகவின் எல்லை மதிப்புகளையும் சேர்த்து எந்த மதிப்புகள் அவற்றுக்கிடையே உள்ளன?"
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "A probability lies between 0 and 1 inclusive. Of the four choices only 1.05 exceeds the upper limit.",
+            "ta": "நிகழ்தகவு 0 முதல் 1 வரை (இரண்டும் உட்பட) அமையும். கொடுத்தவற்றில் 1.05 மட்டுமே மேல் எல்லையை விட அதிகம்."
+          },
+          "math": {
+            "latex": "0\\le P(E)\\le1",
+            "fallback": "0 ≤ P(E) ≤ 1"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "1.05",
+        "fallback": "1.05"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 20,
+      "printedPage": 4,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "1.05",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q14": {
+    "question": {
+      "en": "The probability of getting a job for a person is {{0}}. If the probability of not getting the job is {{1}}, then the value of x is :",
+      "ta": "ஒரு நபருக்கு வேலை கிடைப்பதற்கான நிகழ்தகவானது {{0}}. வேலை கிடைக்காமல் இருப்பதற்கான நிகழ்தகவு {{1}} எனில், x -இன் மதிப்பானது :",
+      "notation": [
+        {
+          "latex": "\\dfrac{x}{3}",
+          "fallback": "x/3"
+        },
+        {
+          "latex": "\\dfrac23",
+          "fallback": "2/3"
+        }
+      ],
+      "options": [
+        "2",
+        "1",
+        "3",
+        "1.5"
+      ],
+      "correctOption": 1,
+      "hint": {
+        "en": "Getting the job and missing the job account for all outcomes.",
+        "ta": "வேலை கிடைப்பதும் கிடைக்காமல் இருப்பதும் சேர்ந்தால் எல்லா விளைவுகளும் அடங்கும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Getting the job and not getting it are complementary events. Their probabilities add to 1. Multiply by 3 and subtract 2.",
+            "ta": "வேலை கிடைப்பதும் கிடைக்காமல் இருப்பதும் நிரப்பு நிகழ்ச்சிகள். அவற்றின் நிகழ்தகவுகளின் கூடுதல் 1. இருபுறமும் 3 ஆல் பெருக்கி 2 ஐக் கழிக்கவும்."
+          },
+          "math": {
+            "latex": "\\dfrac{x}{3}+\\dfrac23=1\\implies x+2=3",
+            "fallback": "x/3 + 2/3 = 1, so x + 2 = 3"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "x=1",
+        "fallback": "x=1"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 21,
+      "printedPage": 5,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "1",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q20": {
+    "question": {
+      "en": "A man goes 18 m due East and then 24 m due North. Find the distance of his current position from the starting point.",
+      "ta": "ஒரு மனிதன் 18 மீ கிழக்கே சென்று பின்னர் 24 மீ வடக்கே செல்கிறான். தொடக்க நிலையிலிருந்து அவர் இருக்கும் தொலைவைக் காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "Sketch the east and north displacements as perpendicular segments.",
+        "ta": "கிழக்கு, வடக்கு இடப்பெயர்ச்சிகளைச் செங்குத்தான கோட்டுத்துண்டுகளாக வரைக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "East and north are perpendicular. The straight-line distance is the hypotenuse of a right triangle with legs 18 m and 24 m.",
+            "ta": "கிழக்கும் வடக்கும் ஒன்றுக்கொன்று செங்குத்தான திசைகள். எனவே 18 மீ, 24 மீ பக்கங்களைக் கொண்ட செங்கோண முக்கோணத்தின் கர்ணமே தேவையான தொலைவு."
+          },
+          "math": {
+            "latex": "d^2=18^2+24^2=324+576=900",
+            "fallback": "d² = 18² + 24² = 900"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "d=\\sqrt{900}=30\\,\\mathrm m",
+        "fallback": "d = √900 = 30 m"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 22,
+      "printedPage": 6,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "30",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q21": {
+    "question": {
+      "en": "If the points {{0}}, {{1}} and {{2}} are collinear and if a+b=1, then find a and b.",
+      "ta": "{{0}}, {{1}} மற்றும் {{2}} என்பன ஒரு கோடமைந்த புள்ளிகள் மற்றும் a+b=1 எனில், a மற்றும் b -யின் மதிப்பைக் காண்க.",
+      "notation": [
+        {
+          "latex": "A(-3,9)",
+          "fallback": "A(-3,9)"
+        },
+        {
+          "latex": "B(a,b)",
+          "fallback": "B(a,b)"
+        },
+        {
+          "latex": "C(4,-5)",
+          "fallback": "C(4,-5)"
+        }
+      ],
+      "hint": {
+        "en": "Find the slope of AC before using the condition on a+b.",
+        "ta": "a+b நிபந்தனைக்கு முன் AC இன் சாய்வைக் காண்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Compute the slope between A and C. Since B lies on this line, its coordinates satisfy the point-slope equation through A.",
+            "ta": "A, C வழிச் செல்லும் கோட்டின் சாய்வைக் காண்க. B இதே கோட்டில் இருப்பதால் அதன் ஆயங்கள் A வழிச் செல்லும் கோட்டுச் சமன்பாட்டை நிறைவு செய்யும்."
+          },
+          "math": {
+            "latex": "m=\\dfrac{-5-9}{4+3}=-2,\\quad b-9=-2(a+3)",
+            "fallback": "m = (−5 − 9)/(4 + 3) = −2, b − 9 = −2(a + 3)"
+          }
+        },
+        {
+          "text": {
+            "en": "Substitute the given sum. The two equations give a=2, then b=−1.",
+            "ta": "கொடுத்த கூடுதலிலிருந்து b=1−a. இதைப் பிரதியிட்டால் a=2. எனவே b=−1."
+          },
+          "math": {
+            "latex": "1-a=3-2a\\implies a=2",
+            "fallback": "1 − a = 3 − 2a gives a = 2"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "(a,b)=(2,-1)",
+        "fallback": "(a,b)=(2,-1)"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 22,
+      "printedPage": 6,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "{x: 2, y: -1}",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q22": {
+    "question": {
+      "en": "Find the equation of a straight line which has slope {{0}} and passing through the point {{1}}.",
+      "ta": "{{1}} என்ற புள்ளி வழி செல்லும், சாய்வு {{0}} உடையதுமான நேர்க்கோட்டின் சமன்பாட்டைக் காண்க.",
+      "notation": [
+        {
+          "latex": "-\\dfrac54",
+          "fallback": "−5/4"
+        },
+        {
+          "latex": "(-1,2)",
+          "fallback": "(-1,2)"
+        }
+      ],
+      "hint": {
+        "en": "Use the point (−1,2) in point-slope form. Watch the sign of the x-coordinate.",
+        "ta": "புள்ளி–சாய்வு வடிவத்தில் (−1,2) ஐப் பிரதியிடுக. x ஆயத்தின் குறியைக் கவனிக்கவும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Insert the given slope and point into the point-slope form.",
+            "ta": "கோட்டின் புள்ளி–சாய்வு வடிவத்தில் கொடுத்த புள்ளியையும் சாய்வையும் பிரதியிடுக."
+          },
+          "math": {
+            "latex": "y-2=-\\dfrac54(x+1)",
+            "fallback": "y − 2 = (−5/4)(x + 1)"
+          }
+        },
+        {
+          "text": {
+            "en": "Multiply by 4, expand and collect terms.",
+            "ta": "இருபுறமும் 4 ஆல் பெருக்கி, அடைப்புக்குறியை நீக்கி உறுப்புகளை ஒரே பக்கம் கொண்டுவருக."
+          },
+          "math": {
+            "latex": "4y-8=-5x-5",
+            "fallback": "4y-8=-5x-5"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "5x+4y-3=0",
+        "fallback": "5x+4y-3=0"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 22,
+      "printedPage": 6,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "5*x + 4*y - 3",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q23": {
+    "question": {
+      "en": "Prove that {{0}}.",
+      "ta": "{{0}} என்பதை நிரூபிக்கவும்.",
+      "notation": [
+        {
+          "latex": "\\sqrt{\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}}=\\operatorname{cosec}\\theta+\\cot\\theta",
+          "fallback": "√((1+cos θ)/(1−cos θ)) = cosec θ + cot θ"
+        }
+      ],
+      "hint": {
+        "en": "Rationalize the denominator and remember how a principal square root treats a squared expression.",
+        "ta": "பகுதியைப் பகுத்தெண்ணாக்குக. ஒரு வர்க்கத்தின் முதன்மை வர்க்கமூலம் எவ்வாறு அமையும் என நினைவுகூர்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Both sides are defined together when sin θ is nonzero. Multiply the fraction by (1+cos θ)/(1+cos θ) and use the Pythagorean identity.",
+            "ta": "sin θ பூஜ்ஜியமற்றபோது இரு பக்கங்களும் வரையறுக்கப்படும். பின்னத்தின் தொகுதியையும் பகுதியையும் 1+cos θ ஆல் பெருக்கி முற்றொருமையைப் பயன்படுத்துக."
+          },
+          "math": {
+            "latex": "\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}=\\dfrac{(1+\\cos\\theta)^2}{\\sin^2\\theta}",
+            "fallback": "(1+cos θ)/(1−cos θ) = (1+cos θ)²/sin² θ"
+          }
+        },
+        {
+          "text": {
+            "en": "The principal square root is nonnegative. Here 1+cos θ is positive, so the proposed equality holds for positive sine, including acute angles. At 270° the left side is 1 and the right side is −1.",
+            "ta": "முதன்மை வர்க்கமூலம் குறையற்றது. இங்கு 1+cos θ மிகை என்பதால் sin θ மிகையாக உள்ள கோணங்களுக்கு (குறுங்கோணங்கள் உட்பட) கொடுத்த சமன்பாடு பொருந்தும். 270° இல் இடப்பக்கம் 1, வலப்பக்கம் −1."
+          },
+          "math": {
+            "latex": "\\left\\lvert\\dfrac{1+\\cos\\theta}{\\sin\\theta}\\right\\rvert=\\left\\lvert\\operatorname{cosec}\\theta+\\cot\\theta\\right\\rvert",
+            "fallback": "abs((1+cos θ)/sin θ) = abs(cosec θ + cot θ)"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\sin\\theta>0\\implies\\sqrt{\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}}=\\operatorname{cosec}\\theta+\\cot\\theta",
+        "fallback": "The stated equality holds for sin θ > 0"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 22,
+      "printedPage": 6,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Equality where sin(theta)>0; both sides are defined when sin(theta)≠0",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q24": {
+    "question": {
+      "en": "If the base area of a hemispherical solid is 1386 sq. metres, then find its total surface area.",
+      "ta": "ஒரு திண்ம அரைக்கோளத்தின் அடிப்பரப்பு 1386 ச.மீ எனில், அதன் மொத்தப் புறப்பரப்பைக் காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "Compare the hemisphere’s curved area with its circular base area.",
+        "ta": "அரைக்கோளத்தின் வளைபரப்பை அதன் வட்ட அடிப்பரப்புடன் ஒப்பிடுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The circular base has area πr². The curved surface of the hemisphere is twice that area. Add the base and the curved surface.",
+            "ta": "வட்ட அடிப்பரப்பு πr². அரைக்கோளத்தின் வளைபரப்பு அதன் இரு மடங்கு. அடிப்பரப்பையும் வளைபரப்பையும் கூட்டுக."
+          },
+          "math": {
+            "latex": "A=\\pi r^2+2\\pi r^2=3(1386)",
+            "fallback": "A = πr² + 2πr² = 3 × 1386"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "A=4158\\,\\mathrm m^2",
+        "fallback": "A = 4158 m²"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 23,
+      "printedPage": 7,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "4158",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q25": {
+    "question": {
+      "en": "Find the volume of cylinder whose height is 2 m and base area is 250 sq. m.",
+      "ta": "உயரம் 2 மீ மற்றும் அடிப்பரப்பு 250 ச.மீ கொண்ட ஓர் உருளையின் கன அளவைக் காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "The full base area is already given. Think about the remaining dimension of the cylinder.",
+        "ta": "முழு அடிப்பரப்பு கொடுக்கப்பட்டுள்ளது. கன அளவுக்குத் தேவையான மற்றோர் அளவு எது?"
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Each horizontal cross-section has the same area as the base. Multiply the base area by the height.",
+            "ta": "உருளையின் கிடைமட்டக் குறுக்குவெட்டுகள் அனைத்திற்கும் அடிப்பரப்பே பரப்பளவு. அடிப்பரப்பை உயரத்தால் பெருக்குக."
+          },
+          "math": {
+            "latex": "V=Ah=250\\times2",
+            "fallback": "V = base area × height = 250 × 2"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "V=500\\,\\mathrm m^3",
+        "fallback": "V = 500 m³"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 23,
+      "printedPage": 7,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "500",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q26": {
+    "question": {
+      "en": "Find the range and coefficient of range of the following data : {{0}}",
+      "ta": "கொடுக்கப்பட்ட தரவுப் புள்ளிகளுக்கு வீச்சு மற்றும் வீச்சுக்கெழு ஆகியவற்றைக் காண்க. {{0}}",
+      "notation": [
+        {
+          "latex": "25,\\ 67,\\ 48,\\ 53,\\ 18,\\ 39,\\ 44",
+          "fallback": "25, 67, 48, 53, 18, 39, 44"
+        }
+      ],
+      "hint": {
+        "en": "First identify the largest and smallest observations, regardless of their order.",
+        "ta": "தரவின் வரிசையைக் கருதாமல் மிகப்பெரிய, மிகச்சிறிய மதிப்புகளை முதலில் கண்டறிக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The largest value L is 67 and the smallest value S is 18. Their difference is the range.",
+            "ta": "மிகப்பெரிய மதிப்பு L=67, மிகச்சிறிய மதிப்பு S=18. இவற்றின் வித்தியாசமே வீச்சு."
+          },
+          "math": {
+            "latex": "R=L-S=67-18=49",
+            "fallback": "R=L-S=67-18=49"
+          }
+        },
+        {
+          "text": {
+            "en": "Divide this difference by the sum of the extreme values to get the coefficient of range.",
+            "ta": "வீச்சுக்கெழு காண இந்த வித்தியாசத்தை அவ்விரு மதிப்புகளின் கூடுதலால் வகுக்கவும்."
+          },
+          "math": {
+            "latex": "C=\\dfrac{L-S}{L+S}=\\dfrac{49}{67+18}",
+            "fallback": "C = (L−S)/(L+S) = 49/(67+18)"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "R=49,\\quad C=\\dfrac{49}{85}",
+        "fallback": "R = 49, C = 49/85"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 23,
+      "printedPage": 7,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "(49, 49/85)",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q27": {
+    "question": {
+      "en": "What is the probability that a leap year selected at random will contain 53 Saturdays ?",
+      "ta": "ஒரு நெட்டாண்டில் (leap year) 53 சனிக்கிழமைகள் கிடைப்பதற்கான நிகழ்தகவு என்ன ?",
+      "notation": [],
+      "hint": {
+        "en": "After 52 full weeks, which weekdays could the extra pair begin on?",
+        "ta": "52 முழு வாரங்கள் கழிந்ததும் எஞ்சும் இரு நாள்கள் எந்தக் கிழமையில் தொடங்கலாம்?"
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "A leap year has 52 full weeks and two extra consecutive days. There is a 53rd Saturday exactly when one of these extra days is Saturday.",
+            "ta": "நெட்டாண்டில் 52 முழு வாரங்களும் கூடுதலாக அடுத்தடுத்த இரு நாள்களும் உள்ளன. அவ்விரு நாள்களில் ஒன்று சனிக்கிழமையாக இருந்தால் மட்டும் 53 சனிக்கிழமைகள் கிடைக்கும்."
+          },
+          "math": {
+            "latex": "366=52\\times7+2",
+            "fallback": "366 = 52 × 7 + 2"
+          }
+        },
+        {
+          "text": {
+            "en": "In the usual model the first weekday is equally likely to be any of the seven. Only a Friday or Saturday start includes Saturday in the extra pair.",
+            "ta": "ஆண்டின் முதல் கிழமை ஏழு கிழமைகளில் எதுவாகவும் சம வாய்ப்புள்ளது எனக் கொள்க. வெள்ளி அல்லது சனியில் தொடங்கினால் மட்டுமே கூடுதல் இரு நாள்களில் சனி அமையும்."
+          },
+          "math": {
+            "latex": "P=\\dfrac{2}{7}",
+            "fallback": "P = 2/7"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\dfrac27",
+        "fallback": "2/7"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 23,
+      "printedPage": 7,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "2/7",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q34": {
+    "question": {
+      "en": "State and prove Thales Theorem.",
+      "ta": "தேல்ஸ் தேற்றத்தை எழுதி நிரூபிக்கவும்.",
+      "notation": [],
+      "hint": {
+        "en": "Use DE as a common base for two triangles between the same parallels.",
+        "ta": "ஒரே இணைகோடுகளுக்கு இடையிலுள்ள இரு முக்கோணங்களுக்கு DE ஐப் பொது அடியாகக் கொள்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "A line parallel to one side of a triangle divides its other two sides in the same ratio. Let D lie on AB and E on AC, with DE parallel to BC. Write brackets for triangle areas.",
+            "ta": "முக்கோணத்தின் ஒரு பக்கத்திற்கு இணையாக வரையப்பட்ட கோடு மற்ற இரு பக்கங்களையும் ஒரே விகிதத்தில் பிரிக்கும். AB இல் D, AC இல் E அமையட்டும். DE, BC இரண்டும் இணை. முக்கோணப் பரப்பைச் சதுர அடைப்புக்குறியால் குறிப்போம்."
+          },
+          "math": {
+            "latex": "DE\\parallel BC",
+            "fallback": "DE ∥ BC"
+          }
+        },
+        {
+          "text": {
+            "en": "Triangles ADE and BDE have the same altitude from E to AB. Triangles ADE and CDE have the same altitude from D to AC. Their area ratios equal their base ratios.",
+            "ta": "ADE, BDE முக்கோணங்களுக்கு E இலிருந்து AB மீதுள்ள உயரம் பொது. ADE, CDE முக்கோணங்களுக்கு D இலிருந்து AC மீதுள்ள உயரம் பொது. எனவே அவற்றின் பரப்புகளின் விகிதம் அடிகளின் விகிதத்திற்குச் சமம்."
+          },
+          "math": {
+            "latex": "\\dfrac{[ADE]}{[BDE]}=\\dfrac{AD}{DB},\\qquad\\dfrac{[ADE]}{[CDE]}=\\dfrac{AE}{EC}",
+            "fallback": "[ADE]/[BDE] = AD/DB and [ADE]/[CDE] = AE/EC"
+          }
+        },
+        {
+          "text": {
+            "en": "BDE and CDE have the same base DE and lie between the same parallels. Their areas are equal, so the two ratios above are equal.",
+            "ta": "BDE, CDE முக்கோணங்களுக்கு DE பொது அடி. அவை ஒரே இணைகோடுகளுக்கிடையே அமைவதால் உயரங்களும் சமம். எனவே அவற்றின் பரப்புகளும் சமம்; மேலுள்ள இரு விகிதங்களும் சமம்."
+          },
+          "math": {
+            "latex": "[BDE]=[CDE]",
+            "fallback": "[BDE]=[CDE]"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\dfrac{AD}{DB}=\\dfrac{AE}{EC}",
+        "fallback": "AD/DB = AE/EC"
+      },
+      "figure": {
+        "file": "figures/thales-proportions.svg",
+        "caption": {
+          "en": "Parallel cut in a triangle",
+          "ta": "முக்கோணத்தில் இணைகோடு"
+        },
+        "alt": {
+          "en": "D lies on AB and E on AC. DE is parallel to BC. The dashed BE and CD show the triangles used in the area proof.",
+          "ta": "D, E முறையே AB, AC மீது உள்ளன. DE, BC க்கு இணை. பரப்புகளைக் கொண்டு நிரூபிக்கப் பயன்படும் முக்கோணங்களின் BE, CD பக்கங்கள் துண்டுக் கோடுகளாக உள்ளன."
+        }
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 24,
+      "printedPage": 8,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "AA similarity ⇒ AD/AB=AE/AC ⇒ AD/DB=AE/EC",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q35": {
+    "question": {
+      "en": "Find the area of quadrilateral whose vertices are at {{0}}, {{1}}, {{2}} and {{3}}.",
+      "ta": "{{0}}, {{1}}, {{2}} மற்றும் {{3}} ஆகிய புள்ளிகளை முனைகளாகக் கொண்ட நாற்கரத்தின் பரப்பைக் காண்க.",
+      "notation": [
+        {
+          "latex": "(-9,-2)",
+          "fallback": "(-9,-2)"
+        },
+        {
+          "latex": "(-8,-4)",
+          "fallback": "(-8,-4)"
+        },
+        {
+          "latex": "(2,2)",
+          "fallback": "(2,2)"
+        },
+        {
+          "latex": "(1,-3)",
+          "fallback": "(1,-3)"
+        }
+      ],
+      "hint": {
+        "en": "Plot all four vertices before choosing the boundary order.",
+        "ta": "சுற்று வரிசையைத் தேர்ந்தெடுக்குமுன் நான்கு முனைகளையும் குறிக்கவும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Call the given points A, B, C, D. Joining them in the printed order would cross two sides. Follow the boundary of the simple quadrilateral in order A, B, D, C, returning to A.",
+            "ta": "கொடுத்த புள்ளிகளை முறையே A, B, C, D என்க. கொடுத்த வரிசையிலேயே இணைத்தால் இரு பக்கங்கள் ஒன்றையொன்று வெட்டும். எளிய நாற்கரத்தின் சுற்று வரிசை A, B, D, C, மீண்டும் A."
+          },
+          "math": {
+            "latex": "A\\to B\\to D\\to C\\to A",
+            "fallback": "A → B → D → C → A"
+          }
+        },
+        {
+          "text": {
+            "en": "Multiply each x-coordinate by the next y-coordinate and add. Form the reverse sum in the same way.",
+            "ta": "ஒவ்வொரு x ஆயத்தையும் அடுத்த புள்ளியின் y ஆயத்தால் பெருக்கிக் கூட்டுக. அதேபோல் எதிர்வரிசைப் பெருக்கல்களின் கூடுதலைக் காண்க."
+          },
+          "math": {
+            "latex": "S_1=36+24+2-4=58,\\quad S_2=16-4-6-18=-12",
+            "fallback": "S₁ = 36+24+2−4 = 58, S₂ = 16−4−6−18 = −12"
+          }
+        },
+        {
+          "text": {
+            "en": "The polygon area is half the absolute difference of these sums.",
+            "ta": "இரு கூடுதல்களின் வித்தியாசத்தின் தனிமதிப்பில் பாதியே நாற்கரப் பரப்பு."
+          },
+          "math": {
+            "latex": "A=\\tfrac12\\lvert58-(-12)\\rvert",
+            "fallback": "A = ½ × abs(58 − (−12))"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "35\\,\\mathrm{units}^2",
+        "fallback": "35 square units"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 25,
+      "printedPage": 9,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "35",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q36": {
+    "question": {
+      "en": "Find the equation of the perpendicular bisector of the line joining the points {{0}} and {{1}}.",
+      "ta": "{{0}} மற்றும் {{1}} என்ற புள்ளிகளை இணைக்கும் மையக் குத்துக்கோட்டின் சமன்பாட்டைக் காண்க.",
+      "notation": [
+        {
+          "latex": "A(-4,2)",
+          "fallback": "A(-4,2)"
+        },
+        {
+          "latex": "B(6,-4)",
+          "fallback": "B(6,-4)"
+        }
+      ],
+      "hint": {
+        "en": "Which point must lie on every perpendicular bisector of a segment?",
+        "ta": "கோட்டுத்துண்டின் மையக் குத்துக்கோடு எந்தப் புள்ளி வழியே செல்ல வேண்டும்?"
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Average the corresponding coordinates to find the midpoint M.",
+            "ta": "ஒத்த ஆயங்களின் சராசரிகளைக் கண்டு நடுப்புள்ளி M ஐப் பெறுக."
+          },
+          "math": {
+            "latex": "M=\\left(\\dfrac{-4+6}2,\\dfrac{2-4}2\\right)=(1,-1)",
+            "fallback": "M = ((−4+6)/2, (2−4)/2) = (1, −1)"
+          }
+        },
+        {
+          "text": {
+            "en": "The segment has slope −3/5. Its perpendicular has slope 5/3.",
+            "ta": "கோட்டுத்துண்டின் சாய்வு −3/5. அதற்குச் செங்குத்தான கோட்டின் சாய்வு 5/3."
+          },
+          "math": {
+            "latex": "m_{AB}=\\dfrac{-4-2}{6-(-4)}=-\\dfrac35",
+            "fallback": "mAB = (−4−2)/(6+4) = −3/5"
+          }
+        },
+        {
+          "text": {
+            "en": "Use the point-slope equation through the midpoint and clear the denominator.",
+            "ta": "நடுப்புள்ளி வழிச் செல்லும் கோட்டின் புள்ளி–சாய்வு சமன்பாட்டை எழுதி பகுதியை நீக்குக."
+          },
+          "math": {
+            "latex": "3(y+1)=5(x-1)",
+            "fallback": "3(y+1) = 5(x−1)"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "5x-3y-8=0",
+        "fallback": "5x-3y-8=0"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 25,
+      "printedPage": 9,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "5*x - 3*y - 8",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q37": {
+    "question": {
+      "en": "Two ships are sailing in the sea on either sides of a lighthouse. The angle of elevation of the top of the lighthouse as observed from the ships are 30° and 45° respectively. If the lighthouse is 200 m high, find the distance between two ships. ({{0}})",
+      "ta": "இரு கப்பல்கள் கலங்கரை விளக்கத்தின் இரு பக்கங்களிலும் கடலில் பயணம் செய்கின்றன. இரு கப்பல்களிலிருந்து கலங்கரை விளக்கத்தின் உச்சியின் ஏற்றக் கோணங்கள் முறையே 30° மற்றும் 45° ஆகும். கலங்கரை விளக்கத்தின் உயரம் 200 மீ எனில், இரு கப்பல்களுக்கு இடையே உள்ள தொலைவைக் காண்க. ({{0}})",
+      "notation": [
+        {
+          "latex": "\\sqrt3=1.732",
+          "fallback": "√3 = 1.732"
+        }
+      ],
+      "hint": {
+        "en": "Give each ship its own horizontal distance from the foot of the lighthouse.",
+        "ta": "விளக்கத்தின் அடியிலிருந்து ஒவ்வொரு கப்பலுக்குமான கிடைமட்டத் தொலைவைத் தனியே குறிக்கவும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Let u and v be the horizontal distances to the foot of the lighthouse on opposite sides. For each right triangle, tangent equals height divided by horizontal distance.",
+            "ta": "கலங்கரை விளக்கத்தின் அடியிலிருந்து எதிரெதிர்ப் பக்கங்களில் உள்ள கப்பல்களின் தொலைவுகள் u, v என்க. ஒவ்வொரு செங்கோண முக்கோணத்திலும் ஏற்றக்கோணத்தின் டான்ஜென்ட் மதிப்பு உயரத்திற்கும் கிடைமட்டத் தொலைவிற்கும் உள்ள விகிதம்."
+          },
+          "math": {
+            "latex": "\\tan30^\\circ=\\dfrac{200}{u},\\quad\\tan45^\\circ=\\dfrac{200}{v}",
+            "fallback": "tan 30° = 200/u and tan 45° = 200/v"
+          }
+        },
+        {
+          "text": {
+            "en": "Use the standard tangent values and solve for each distance.",
+            "ta": "இக்கோணங்களுக்கான டான்ஜென்ட் மதிப்புகளைப் பிரதியிட்டு தொலைவுகளைக் காண்க."
+          },
+          "math": {
+            "latex": "u=200\\sqrt3,\\quad v=200",
+            "fallback": "u = 200√3, v = 200"
+          }
+        },
+        {
+          "text": {
+            "en": "The foot lies between the ships, so add the distances. Use the given approximation for the square root.",
+            "ta": "விளக்கத்தின் அடி இரு கப்பல்களுக்கும் இடையில் உள்ளது. எனவே தொலைவுகளைக் கூட்டுக. கொடுத்த வர்க்கமூலத் தோராய மதிப்பைப் பயன்படுத்துக."
+          },
+          "math": {
+            "latex": "u+v=200(1+\\sqrt3)\\approx200(2.732)",
+            "fallback": "u + v = 200(1+√3) ≈ 200 × 2.732"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "200(1+\\sqrt3)\\,\\mathrm m\\approx546.4\\,\\mathrm m",
+        "fallback": "200(1+√3) m ≈ 546.4 m"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 25,
+      "printedPage": 9,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "200 + 200*sqrt(3)",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q38": {
+    "question": {
+      "en": "If the radii of the circular ends of a frustum which is 45 cm high are 28 cm and 7 cm, find the volume of the frustum.",
+      "ta": "45 செ.மீ உயரமுள்ள ஓர் இடைக்கண்டத்தின் இரு புற ஆரங்கள் முறையே 28 செ.மீ மற்றும் 7 செ.மீ எனில், இடைக்கண்டத்தின் கன அளவைக் காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "Write down both radii and the perpendicular height before using the frustum volume formula.",
+        "ta": "இடைக்கண்டக் கன அளவுச் சூத்திரத்தைப் பயன்படுத்துமுன் இரு ஆரங்களையும் செங்குத்து உயரத்தையும் குறிக்கவும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Use the volume formula for a conical frustum with perpendicular height h and end radii R and r.",
+            "ta": "இடைக்கண்டத்தின் செங்குத்து உயரம் h, இரு ஆரங்கள் R, r எனக் கொண்டு கன அளவுச் சூத்திரத்தைப் பயன்படுத்துக."
+          },
+          "math": {
+            "latex": "V=\\dfrac{\\pi h}{3}(R^2+Rr+r^2)",
+            "fallback": "V = (πh/3)(R²+Rr+r²)"
+          }
+        },
+        {
+          "text": {
+            "en": "Insert h=45, R=28, r=7. Add the squared and product terms before multiplying by 15π.",
+            "ta": "h=45, R=28, r=7 எனப் பிரதியிடுக. அடைப்புக்குறிக்குள் உள்ள உறுப்புகளைக் கூட்டி 15π ஆல் பெருக்கவும்."
+          },
+          "math": {
+            "latex": "V=15\\pi(784+196+49)=15435\\pi",
+            "fallback": "V = 15π(784+196+49) = 15435π"
+          }
+        },
+        {
+          "text": {
+            "en": "Using 22/7 for π gives the usual school approximation of 48,510 cubic centimetres.",
+            "ta": "π இற்கு 22/7 என்ற தோராய மதிப்பைப் பயன்படுத்தினால் கன அளவு சுமார் 48,510 கன செ.மீ."
+          },
+          "math": {
+            "latex": "15435\\times\\dfrac{22}{7}=48510",
+            "fallback": "15435 × 22/7 = 48510"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "15435\\pi\\,\\mathrm{cm}^3",
+        "fallback": "15435π cm³"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 25,
+      "printedPage": 9,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "48510",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q39": {
+    "question": {
+      "en": "A right circular cylindrical container of base radius 6 cm and height 15 cm is full of ice-cream. The ice-cream is to be filled in cones of height 9 cm and base radius 3 cm, having a hemispherical cap. Find the number of cones needed to empty the container.",
+      "ta": "6 செ.மீ ஆரம் மற்றும் 15 செ.மீ உயரம் கொண்ட ஒரு நேர்வட்ட உருளை வடிவப் பாத்திரம் முழுவதுமாக பனிக்கூழ் (Ice-cream) உள்ளது. அந்தப் பனிக்கூழானது, கூம்பு மற்றும் அரைக்கோளம் இணைந்த வடிவத்தில் நிரப்பப்படுகிறது. கூம்பின் உயரம் 9 செ.மீ மற்றும் ஆரம் 3 செ.மீ எனில், பாத்திரத்தில் உள்ள பனிக்கூழை நிரப்ப எத்தனைக் கூம்புகள் தேவை ?",
+      "notation": [],
+      "hint": {
+        "en": "One serving includes both the conical portion and the hemispherical cap.",
+        "ta": "ஒரு பங்கில் கூம்புப் பகுதியும் அரைக்கோளப் பகுதியும் சேர்ந்துள்ளன."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Find the volume of ice cream in the cylindrical container. All volumes here are in cubic centimetres.",
+            "ta": "உருளைப் பாத்திரத்தில் உள்ள பனிக்கூழின் கன அளவைக் காண்க. இங்குக் கன அளவுகள் அனைத்தும் கன செ.மீ. அலகில் உள்ளன."
+          },
+          "math": {
+            "latex": "V=\\pi(6)^2(15)=540\\pi",
+            "fallback": "V = π × 6² × 15 = 540π"
+          }
+        },
+        {
+          "text": {
+            "en": "Each serving contains one cone and one hemisphere of the same radius. Add their volumes.",
+            "ta": "ஒவ்வொரு பங்கிலும் ஒரே ஆரமுள்ள ஒரு கூம்பும் ஓர் அரைக்கோளமும் உள்ளன. இவற்றின் கன அளவுகளைக் கூட்டுக."
+          },
+          "math": {
+            "latex": "v=\\tfrac13\\pi(3)^2(9)+\\tfrac23\\pi(3)^3=27\\pi+18\\pi=45\\pi",
+            "fallback": "v = (1/3)π3² × 9 + (2/3)π3³ = 45π"
+          }
+        },
+        {
+          "text": {
+            "en": "Divide the total volume by the volume of one complete serving.",
+            "ta": "மொத்தக் கன அளவை ஒரு முழுப் பங்கின் கன அளவால் வகுக்கவும்."
+          },
+          "math": {
+            "latex": "n=\\dfrac{540\\pi}{45\\pi}",
+            "fallback": "n = 540π/45π"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "n=12",
+        "fallback": "n=12"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 25,
+      "printedPage": 9,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "12",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q40": {
+    "question": {
+      "en": "Find the coefficient of variation of 24, 26, 33, 37, 29, 31.",
+      "ta": "24, 26, 33, 37, 29, 31 ஆகியவற்றின் மாறுபாட்டுக் கெழுவைக் காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "Compute the mean first; the coefficient uses deviation relative to this mean.",
+        "ta": "முதலில் சராசரியைக் காண்க. மாறுபாட்டுக் கெழுவில் திட்ட விலக்கத்தை இச்சராசரியுடன் ஒப்பிட வேண்டும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The sum is 180, so the mean of the six observations is 30. Their deviations from 30 are −6, −4, 3, 7, −1 and 1.",
+            "ta": "ஆறு மதிப்புகளின் கூடுதல் 180. எனவே சராசரி 30. இச்சராசரியிலிருந்து விலக்கங்கள் முறையே −6, −4, 3, 7, −1, 1."
+          },
+          "math": {
+            "latex": "\\bar x=\\dfrac{180}6=30",
+            "fallback": "mean = 180/6 = 30"
+          }
+        },
+        {
+          "text": {
+            "en": "Square the deviations, add them and divide by six for the variance. Take the positive square root to get the standard deviation.",
+            "ta": "விலக்கங்களை வர்க்கப்படுத்திக் கூட்டி ஆறால் வகுக்கவும். கிடைக்கும் மதிப்பின் நேர்ம வர்க்கமூலம் திட்ட விலக்கம்."
+          },
+          "math": {
+            "latex": "\\sigma=\\sqrt{\\dfrac{36+16+9+49+1+1}6}=\\sqrt{\\dfrac{56}3}",
+            "fallback": "σ = √((36+16+9+49+1+1)/6) = √(56/3)"
+          }
+        },
+        {
+          "text": {
+            "en": "Express the standard deviation as a percentage of the mean.",
+            "ta": "திட்ட விலக்கத்தைச் சராசரியால் வகுத்து நூறால் பெருக்கினால் மாறுபாட்டுக் கெழு கிடைக்கும்."
+          },
+          "math": {
+            "latex": "CV=\\dfrac{\\sigma}{\\bar x}\\times100=\\dfrac{20\\sqrt{42}}9\\%",
+            "fallback": "CV = (σ/mean) × 100 = (20√42/9)%"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "CV\\approx14.40\\%",
+        "fallback": "CV ≈ 14.40%"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 26,
+      "printedPage": 10,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "20*sqrt(42)/9",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q41": {
+    "question": {
+      "en": "Two dice are rolled once. Find the probability of getting an even number on the first die or the total of face sum 8.",
+      "ta": "இரண்டு பகடைகள் ஒரு முறை உருட்டப்படுகின்றன. முதல் பகடையில் முக மதிப்பு இரட்டைப் படை எண் அல்லது முக மதிப்புகளின் கூடுதல் 8 -ஆகக் கிடைப்பதற்கான நிகழ்தகவைக் காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "List the sum-eight pairs, then mark which ones also have an even first die.",
+        "ta": "கூடுதல் எட்டு தரும் சோடிகளை எழுதி அவற்றில் முதல் எண் இரட்டைப்படையாக உள்ளவற்றைக் குறிக்கவும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Two independent fair dice have 36 equally likely ordered outcomes. With an even first die (2, 4 or 6) there are 18 outcomes.",
+            "ta": "இரு சீரான, சார்பற்ற பகடைகளுக்கு 36 சமவாய்ப்பு வரிசைச் சோடிகள் உண்டு. முதல் பகடையில் 2, 4 அல்லது 6 வந்தால் 18 விளைவுகள் கிடைக்கும்."
+          },
+          "math": {
+            "latex": "n(A)=3\\times6=18",
+            "fallback": "n(A) = 3 × 6 = 18"
+          }
+        },
+        {
+          "text": {
+            "en": "The five pairs summing to eight are (2,6), (3,5), (4,4), (5,3), (6,2). Three of these already have an even first die.",
+            "ta": "கூடுதல் 8 தரும் ஐந்து சோடிகள் (2,6), (3,5), (4,4), (5,3), (6,2). இவற்றில் மூன்றின் முதல் எண் இரட்டைப்படை."
+          },
+          "math": {
+            "latex": "n(B)=5,\\quad n(A\\cap B)=3",
+            "fallback": "n(B) = 5, n(A ∩ B) = 3"
+          }
+        },
+        {
+          "text": {
+            "en": "Subtract the overlap once before dividing by the total.",
+            "ta": "இரண்டிலும் இடம்பெறும் விளைவுகளை ஒரு முறை கழித்து, மொத்த விளைவுகளின் எண்ணிக்கையால் வகுக்கவும்."
+          },
+          "math": {
+            "latex": "P(A\\cup B)=\\dfrac{18+5-3}{36}=\\dfrac{20}{36}",
+            "fallback": "P(A ∪ B) = (18+5−3)/36 = 20/36"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\dfrac59",
+        "fallback": "5/9"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 26,
+      "printedPage": 10,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "5/9",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q43a": {
+    "question": {
+      "en": "Construct a {{0}} which the base PQ=4.5 cm, {{1}} and the median RG from R to PQ is 6 cm.",
+      "ta": "PQ=4.5 செ.மீ, {{1}} மற்றும் உச்சி R -யிலிருந்து வரையப்பட்ட நடுக்கோட்டின் நீளம் RG=6 செ.மீ என அமையுமாறு {{0}} வரைக.",
+      "notation": [
+        {
+          "latex": "\\triangle PQR",
+          "fallback": "△PQR"
+        },
+        {
+          "latex": "\\angle R=35^\\circ",
+          "fallback": "∠R = 35°"
+        }
+      ],
+      "hint": {
+        "en": "Locate R using two conditions, its distance to the midpoint and the angle subtended by PQ.",
+        "ta": "நடுப்புள்ளியிலிருந்து R இன் தொலைவும் PQ தாங்கும் கோணமும் R ஐ எங்கு அமைக்கின்றன எனக் கருதுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Draw PQ of length 4.5 cm and construct its perpendicular bisector. Label the midpoint G. The vertex R must lie on the circle with centre G and radius 6 cm; draw this circle.",
+            "ta": "PQ=4.5 செ.மீ வரைந்து அதன் மையக் குத்துக்கோட்டை அமைக்கவும். நடுப்புள்ளி G என்க. உச்சி R, G மையமாகவும் 6 செ.மீ ஆரமாகவும் கொண்ட வட்டத்தில் அமைய வேண்டும். அவ்வட்டத்தை வரைக."
+          },
+          "math": {
+            "latex": "PG=GQ=2.25\\,\\mathrm{cm}",
+            "fallback": "PG = GQ = 2.25 cm"
+          }
+        },
+        {
+          "text": {
+            "en": "For an inscribed angle of 35°, the central angle subtending PQ must be 70°. In the isosceles centre triangle OPQ the base angles are therefore 55°. At P draw a ray making 55° with PQ; its intersection with the perpendicular bisector is O.",
+            "ta": "வட்டவில் கோணம் 35° எனில் அதே நாணுக்குரிய மையக்கோணம் 70°. சமபக்கங்களைக் கொண்ட OPQ முக்கோணத்தின் அடிக்கோணங்கள் இரண்டும் 55°. P இல் PQ உடன் 55° அமைக்கும் கதிர் வரைந்து, அது மையக் குத்துக்கோட்டை வெட்டும் புள்ளியை O என்க."
+          },
+          "math": {
+            "latex": "\\angle OPQ=\\dfrac{180^\\circ-70^\\circ}{2}=55^\\circ",
+            "fallback": "∠OPQ = (180°−70°)/2 = 55°"
+          }
+        },
+        {
+          "text": {
+            "en": "Draw the circle centred at O through P and Q. Select an intersection R of its major arc PQ with the circle about G. Join RP, RQ and RG. The major-arc point sees chord PQ under 35°, and RG equals the specified radius.",
+            "ta": "O மையமாக P, Q வழியாகச் செல்லும் வட்டம் வரைக. அதன் பெரிய வில் PQ ஐ G மைய வட்டம் வெட்டும் புள்ளிகளில் ஒன்றை R என்க. RP, RQ, RG ஐ இணைக்கவும். பெரிய வில்லில் உள்ள R இல் நாண் PQ தாங்கும் கோணம் 35°. RG கொடுத்த ஆரத்திற்குச் சமம்."
+          },
+          "math": {
+            "latex": "\\angle PRQ=\\tfrac12\\angle POQ=35^\\circ,\\quad RG=6\\,\\mathrm{cm}",
+            "fallback": "∠PRQ = ½∠POQ = 35°, RG = 6 cm"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\triangle PQR,\\quad PQ=4.5\\,\\mathrm{cm},\\ RG=6\\,\\mathrm{cm},\\ \\angle PRQ=35^\\circ",
+        "fallback": "△PQR: PQ = 4.5 cm, RG = 6 cm, ∠PRQ = 35°"
+      },
+      "figure": {
+        "file": "figures/median-45-angle35.svg",
+        "caption": {
+          "en": "Triangle with given median and vertex angle",
+          "ta": "நடுக்கோடும் உச்சிக்கோணமும் கொடுத்த முக்கோணம்"
+        },
+        "alt": {
+          "en": "G bisects the base PQ. The circle of radius 6 about G crosses the major arc PQ of the circle centred at O in R. PR and QR form the constructed triangle.",
+          "ta": "அடிப்பக்கம் PQ இன் நடுப்புள்ளி G. G மையமாக 6 ஆரமுள்ள வட்டம், O மைய வட்டத்தின் பெரிய வில் PQ ஐ R இல் வெட்டுகிறது. PR, QR ஐ இணைத்தால் வேண்டிய முக்கோணம் அமையும்."
+        }
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 26,
+      "printedPage": 10,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Point2D(sqrt(36 - 3025*tan(7*pi/36)**2/64), 55*tan(7*pi/36)/8)",
+      "figureRequired": true,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2024-q43b": {
+    "question": {
+      "en": "Draw a circle of diameter 6 cm from a point P, which is 8 cm. away from its centre. Draw two tangents PA and PB to the circle and measure their lengths.",
+      "ta": "6 செ.மீ விட்டமுள்ள வட்டம் வரைந்து வட்டத்தின் மையத்திலிருந்து 8 செ.மீ தொலைவில் P என்ற புள்ளியைக் குறிக்கவும். அப்புள்ளியிலிருந்து PA மற்றும் PB என்ற இரு தொடுகோடுகள் வரைந்து அவற்றின் நீளங்களை அளவிடுக.",
+      "notation": [],
+      "hint": {
+        "en": "What circle would guarantee a right angle at each point of tangency?",
+        "ta": "ஒவ்வொரு தொடுபுள்ளியிலும் செங்கோணத்தை உறுதி செய்யும் வட்டம் எது?"
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Draw the given circle with centre O and radius 3 cm. Mark a point P at distance 8 cm from O and join OP.",
+            "ta": "O மையமாக 3 செ.மீ ஆரமுள்ள வட்டம் வரைக. O இலிருந்து 8 செ.மீ தொலைவில் P ஐக் குறித்து OP ஐ இணைக்கவும்."
+          },
+          "math": {
+            "latex": "OP=8\\,\\mathrm{cm}",
+            "fallback": "OP = 8 cm"
+          }
+        },
+        {
+          "text": {
+            "en": "Bisect OP at M. With M as centre and MO as radius draw the circle on diameter OP. Label its two intersections with the given circle A and B.",
+            "ta": "OP இன் நடுப்புள்ளி M ஐ அமைக்கவும். M மையமாகவும் MO ஆரமாகவும் கொண்டு OP ஐ விட்டமாகக் கொண்ட வட்டம் வரைக. அது முதல் வட்டத்தை வெட்டும் புள்ளிகளை A, B எனக் குறிக்கவும்."
+          },
+          "math": {
+            "latex": "MO=MP=\\dfrac{OP}2",
+            "fallback": "MO = MP = OP/2"
+          }
+        },
+        {
+          "text": {
+            "en": "Join PA and PB. Angles OAP and OBP lie in semicircles, so each is a right angle. Each joining line is perpendicular to the radius at its point of contact, hence tangent.",
+            "ta": "PA, PB ஐ இணைக்கவும். OAP, OBP கோணங்கள் அரைவட்டத்தில் அமைவதால் இரண்டும் செங்கோணங்கள். ஆகவே இக்கோடுகள் தொடுபுள்ளிகளில் ஆரங்களுக்குச் செங்குத்தாக உள்ள தொடுகோடுகள்."
+          },
+          "math": {
+            "latex": "OA\\perp PA,\\quad OB\\perp PB",
+            "fallback": "OA ⟂ PA, OB ⟂ PB"
+          }
+        },
+        {
+          "text": {
+            "en": "Check the length on the scale drawing. Pythagoras gives the same length for both tangent segments.",
+            "ta": "அளவுகோலால் இரு தொடுகோட்டுத் துண்டுகளின் நீளங்களை அளக்கவும். பிதாகரஸ் தேற்றத்தாலும் இரண்டிற்கும் ஒரே நீளம் கிடைக்கும்."
+          },
+          "math": {
+            "latex": "PA^2=PB^2=8^2-3^2=55",
+            "fallback": "PA² = PB² = 8² − 3² = 55"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "PA=PB=\\sqrt{55}\\,\\mathrm{cm}\\approx7.42\\,\\mathrm{cm}",
+        "fallback": "PA = PB = √55 cm ≈ 7.42 cm"
+      },
+      "figure": {
+        "file": "figures/tangent-r3-d8.svg",
+        "caption": {
+          "en": "Construction of the two tangents",
+          "ta": "இரு தொடுகோடுகளின் அமைப்பு"
+        },
+        "alt": {
+          "en": "The circle centred at O, radius 3 cm, meets the auxiliary circle of diameter OP = 8 cm at A and B. PA and PB are perpendicular to OA and OB.",
+          "ta": "O மையமாக 3 செ.மீ ஆரமுள்ள வட்டமும், 8 செ.மீ நீளமுள்ள OP ஐ விட்டமாகக் கொண்ட துணை வட்டமும் A, B இல் சந்திக்கின்றன. PA, PB முறையே OA, OB இற்குச் செங்குத்து."
+        }
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 26,
+      "printedPage": 10,
+      "paperCode": "7722",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "sqrt(55)",
+      "figureRequired": true,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q07": {
+    "question": {
+      "en": "A tangent is perpendicular to the radius of a circle at the :",
+      "ta": "வட்டத்தின் தொடுகோடும் அதன் ஆரமும் செங்குத்தாக அமையும் இடம் :",
+      "notation": [],
+      "options": [
+        {
+          "en": "Centre",
+          "ta": "மையம்"
+        },
+        {
+          "en": "Point of Contact",
+          "ta": "தொடு புள்ளி"
+        },
+        {
+          "en": "Infinity",
+          "ta": "முடிவிலி"
+        },
+        {
+          "en": "Chord",
+          "ta": "நாண்"
+        }
+      ],
+      "correctOption": 1,
+      "hint": {
+        "en": "Draw a radius to the single point shared by the tangent and the circle.",
+        "ta": "தொடுகோடும் வட்டமும் பகிரும் ஒரே புள்ளிக்கு ஆரம் வரைக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "At the point T of contact, the radius OT from the centre is perpendicular to the tangent line.",
+            "ta": "தொடுபுள்ளி T இல் மையம் O இலிருந்து வரையப்படும் ஆரம் OT, தொடுகோட்டிற்குச் செங்குத்து."
+          },
+          "math": {
+            "latex": "OT\\perp\\ell",
+            "fallback": "OT ⟂ ℓ"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "T",
+        "fallback": "T"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 85,
+      "printedPage": 3,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "radius to point of contact",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q08": {
+    "question": {
+      "en": "The equation of a line passing through the origin and parallel to the line {{0}} is :",
+      "ta": "{{0}} என்ற நேர்கோட்டிற்கு இணையாகவும் ஆதிப்புள்ளி வழிச் செல்லும் நேர்கோட்டின் சமன்பாடு :",
+      "notation": [
+        {
+          "latex": "7x-3y+4=0",
+          "fallback": "7x-3y+4=0"
+        }
+      ],
+      "options": [
+        {
+          "latex": "7x-3y+4=0",
+          "fallback": "7x-3y+4=0"
+        },
+        {
+          "latex": "3x-7y+4=0",
+          "fallback": "3x-7y+4=0"
+        },
+        {
+          "latex": "3x+7y=0",
+          "fallback": "3x+7y=0"
+        },
+        {
+          "latex": "7x-3y=0",
+          "fallback": "7x-3y=0"
+        }
+      ],
+      "correctOption": 3,
+      "hint": {
+        "en": "Keep the normal direction of the given line and test the origin.",
+        "ta": "கொடுத்த கோட்டின் செங்குத்துத் திசையை மாற்றாமல் ஆதிப்புள்ளியைப் பிரதியிடுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Parallel lines have the same normal direction. Keep the coefficients 7 and −3, then use the origin to find the constant term.",
+            "ta": "இணைகோடுகளின் செங்குத்துத் திசை ஒன்றே. எனவே 7, −3 ஆகிய கெழுக்களை வைத்துக்கொண்டு ஆதிப்புள்ளியின் ஆயங்களைப் பிரதியிட்டால் மாறிலி கிடைக்கும்."
+          },
+          "math": {
+            "latex": "7x-3y+c=0,\\quad 7(0)-3(0)+c=0",
+            "fallback": "7x − 3y + c = 0, hence c = 0"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "7x-3y=0",
+        "fallback": "7x-3y=0"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 85,
+      "printedPage": 3,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "7*x - 3*y",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q09": {
+    "question": {
+      "en": "The slope of the line which is perpendicular to a line joining the points {{0}} and {{1}} is :",
+      "ta": "{{0}} மற்றும் {{1}} என்ற புள்ளிகளை இணைக்கும் கோட்டிற்குச் செங்குத்தான கோட்டின் சாய்வு :",
+      "notation": [
+        {
+          "latex": "(0,0)",
+          "fallback": "(0,0)"
+        },
+        {
+          "latex": "(-8,8)",
+          "fallback": "(-8,8)"
+        }
+      ],
+      "options": [
+        "−1",
+        "1",
+        {
+          "latex": "\\dfrac13",
+          "fallback": "1/3"
+        },
+        "−8"
+      ],
+      "correctOption": 1,
+      "hint": {
+        "en": "Find the slope through the two given points before taking its negative reciprocal.",
+        "ta": "எதிர்மறைத் தலைகீழ் மதிப்பை எடுக்குமுன் கொடுத்த புள்ளிகள் வழிச் செல்லும் கோட்டின் சாய்வைக் காண்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Compute the slope of the joining line. The perpendicular slope is its negative reciprocal.",
+            "ta": "புள்ளிகளை இணைக்கும் கோட்டின் சாய்வைக் காண்க. அதற்குச் செங்குத்தான கோட்டின் சாய்வு, இச்சாய்வின் எதிர்மறைத் தலைகீழ் மதிப்பாகும்."
+          },
+          "math": {
+            "latex": "m=\\dfrac{8-0}{-8-0}=-1,\\quad m_\\perp=-\\dfrac1m",
+            "fallback": "m = 8/(−8) = −1, perpendicular slope = −1/m"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "1",
+        "fallback": "1"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 85,
+      "printedPage": 3,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "1",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q10": {
+    "question": {
+      "en": "If the ratio of the height of a tower and the length of its shadow is {{0}}, then the angle of elevation of the sun has measure :",
+      "ta": "ஒரு கோபுரத்தின் உயரத்திற்கும் அதன் நிழலின் நீளத்திற்கும் உள்ள விகிதம் {{0}} எனில், சூரியனைக் காணும் ஏற்றக்கோண அளவானது :",
+      "notation": [
+        {
+          "latex": "\\sqrt3:1",
+          "fallback": "√3 : 1"
+        }
+      ],
+      "options": [
+        "45°",
+        "30°",
+        "90°",
+        "60°"
+      ],
+      "correctOption": 3,
+      "hint": {
+        "en": "Identify the side opposite the angle of elevation and the adjacent side.",
+        "ta": "ஏற்றக்கோணத்திற்கு எதிர்ப்பக்கத்தையும் அடுத்துள்ள பக்கத்தையும் கண்டறிக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The vertical height is opposite the angle and the shadow is adjacent. Their ratio is the tangent. Use the acute angle with this tangent.",
+            "ta": "ஏற்றக்கோணத்திற்கு எதிர்ப்பக்கம் கோபுர உயரம், அடுத்துள்ள பக்கம் நிழலின் நீளம். அவற்றின் விகிதம் அக்கோணத்தின் டான்ஜென்ட் மதிப்பு. இம்மதிப்பைக் கொண்ட குறுங்கோணத்தைக் காண்க."
+          },
+          "math": {
+            "latex": "\\tan\\theta=\\sqrt3=\\tan60^\\circ",
+            "fallback": "tan θ = √3 = tan 60°"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\theta=60^\\circ",
+        "fallback": "θ = 60°"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 85,
+      "printedPage": 3,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "60",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q11": {
+    "question": {
+      "en": "The curved surface area of a right circular cone of height 15 cm and base diameter 16 cm is :",
+      "ta": "15 செ.மீ. உயரமும் 16 செ.மீ. விட்டமும் கொண்ட ஒரு நேர்வட்டக் கூம்பின் வளைபரப்பு :",
+      "notation": [],
+      "options": [
+        {
+          "en": "60π cm²",
+          "ta": "60π ச.செ.மீ."
+        },
+        {
+          "en": "68π cm²",
+          "ta": "68π ச.செ.மீ."
+        },
+        {
+          "en": "120π cm²",
+          "ta": "120π ச.செ.மீ."
+        },
+        {
+          "en": "136π cm²",
+          "ta": "136π ச.செ.மீ."
+        }
+      ],
+      "correctOption": 3,
+      "hint": {
+        "en": "Find the slant height from the radius and vertical height first.",
+        "ta": "செங்குத்து உயரத்தையும் ஆரத்தையும் கொண்டு முதலில் சாயுயரத்தைக் காண்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The radius is half the diameter, or 8 cm. Pythagoras gives the slant height; multiply it by πr for the curved surface area.",
+            "ta": "விட்டத்தின் பாதியான ஆரம் 8 செ.மீ. பிதாகரஸ் தேற்றத்தால் சாயுயரத்தைக் கண்டு, அதை πr ஆல் பெருக்கினால் வளைபரப்பு கிடைக்கும்."
+          },
+          "math": {
+            "latex": "\\ell=\\sqrt{15^2+8^2}=17,\\quad A=\\pi(8)(17)",
+            "fallback": "ℓ = √(15² + 8²) = 17, A = π × 8 × 17"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "136\\pi\\,\\mathrm{cm}^2",
+        "fallback": "136π cm²"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 86,
+      "printedPage": 4,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "136*pi",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q12": {
+    "question": {
+      "en": "The volume (in cm³) of the greatest sphere that can be cut off from a cylindrical log of wood of base radius 1 cm and height 5 cm is :",
+      "ta": "1 செ.மீ. ஆரமும், 5 செ.மீ. உயரமும் கொண்ட ஒரு மர உருளையிலிருந்து அதிகபட்சக் கன அளவு கொண்ட கோளம் வெட்டி எடுக்கப்படுகிறது எனில் அதன் கன அளவு. (க.செ.மீ. -ல்)",
+      "notation": [],
+      "options": [
+        {
+          "latex": "\\dfrac43\\pi",
+          "fallback": "4π/3"
+        },
+        {
+          "latex": "\\dfrac{10}{3}\\pi",
+          "fallback": "10π/3"
+        },
+        {
+          "latex": "5\\pi",
+          "fallback": "5π"
+        },
+        {
+          "latex": "\\dfrac{20}{3}\\pi",
+          "fallback": "20π/3"
+        }
+      ],
+      "correctOption": 0,
+      "hint": {
+        "en": "Compare the available horizontal width with the vertical height of the log.",
+        "ta": "உருளையின் கிடைமட்ட அகலத்தையும் செங்குத்து உயரத்தையும் ஒப்பிடுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The log is 2 cm across and 5 cm high, so the largest sphere has diameter 2 cm and radius 1 cm. Substitute in the sphere volume formula.",
+            "ta": "உருளையின் விட்டம் 2 செ.மீ., உயரம் 5 செ.மீ. எனவே அதற்குள் அமையும் மிகப்பெரிய கோளத்தின் விட்டம் 2 செ.மீ., ஆரம் 1 செ.மீ. கோளத்தின் கன அளவுச் சூத்திரத்தில் பிரதியிடுக."
+          },
+          "math": {
+            "latex": "V=\\dfrac43\\pi r^3=\\dfrac43\\pi(1)^3",
+            "fallback": "V = (4/3)πr³ = (4/3)π × 1³"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\dfrac{4\\pi}{3}\\,\\mathrm{cm}^3",
+        "fallback": "4π/3 cm³"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 86,
+      "printedPage": 4,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "4*pi/3",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q13": {
+    "question": {
+      "en": "Which of the following is incorrect ?",
+      "ta": "கொடுக்கப்பட்டவைகளில் எது தவறானது ?",
+      "notation": [],
+      "options": [
+        {
+          "latex": "P(A)>1",
+          "fallback": "P(A)>1"
+        },
+        {
+          "latex": "0\\le P(A)\\le1",
+          "fallback": "0 ≤ P(A) ≤ 1"
+        },
+        {
+          "latex": "P(\\phi)=0",
+          "fallback": "P(ϕ) = 0"
+        },
+        {
+          "latex": "P(A)+P(\\overline A)=1",
+          "fallback": "P(A) + P(A complement) = 1"
+        }
+      ],
+      "correctOption": 0,
+      "hint": {
+        "en": "Check the bounds of probability and the rule for a complementary event.",
+        "ta": "நிகழ்தகவின் எல்லைகளையும் நிரப்பு நிகழ்ச்சிக்கான விதியையும் சரிபார்க்கவும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The empty event has probability zero and complementary probabilities add to one. Every event has probability at most one, so the first inequality is impossible.",
+            "ta": "வெற்று நிகழ்ச்சியின் நிகழ்தகவு பூஜ்ஜியம். நிரப்பு நிகழ்ச்சிகளின் நிகழ்தகவுகளின் கூடுதல் ஒன்று. ஒரு நிகழ்ச்சியின் நிகழ்தகவு ஒன்றை மீறாது என்பதால் முதல் அசமன்பாடு தவறு."
+          },
+          "math": {
+            "latex": "0\\le P(A)\\le1",
+            "fallback": "0 ≤ P(A) ≤ 1"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "P(A)>1",
+        "fallback": "P(A)>1"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 86,
+      "printedPage": 4,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "P(A)>1 is false",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q14": {
+    "question": {
+      "en": "A purse contains 10 notes of ₹ 2000, 15 notes of ₹ 500 and 25 notes of ₹ 200. One note is drawn at random. What is the probability that the note is either a ₹ 500 note or ₹ 200 note ?",
+      "ta": "ஒரு பணப்பையில் ₹ 2000 நோட்டுகள் 10-ம், ₹ 500 நோட்டுகள் 15 -ம், ₹ 200 நோட்டுகள் 25 -ம் உள்ளன. ஒரு நோட்டு சமவாய்ப்பு முறையில் எடுக்கப்படுகின்றது எனில், அந்த நோட்டு ₹ 500 நோட்டாகவோ அல்லது ₹ 200 நோட்டாகவோ இருப்பதற்கான நிகழ்தகவு என்ன ?",
+      "notation": [],
+      "options": [
+        {
+          "latex": "\\dfrac15",
+          "fallback": "1/5"
+        },
+        {
+          "latex": "\\dfrac3{10}",
+          "fallback": "3/10"
+        },
+        {
+          "latex": "\\dfrac23",
+          "fallback": "2/3"
+        },
+        {
+          "latex": "\\dfrac45",
+          "fallback": "4/5"
+        }
+      ],
+      "correctOption": 3,
+      "hint": {
+        "en": "Count the notes rather than adding their cash values.",
+        "ta": "நோட்டுகளின் பண மதிப்பைக் கூட்டாமல் அவற்றின் எண்ணிக்கைகளைப் பயன்படுத்துக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Each of the 50 notes is equally likely. The two favourable denominations are disjoint, so add their counts and divide by the total.",
+            "ta": "50 நோட்டுகளில் ஒவ்வொன்றையும் எடுக்கச் சம வாய்ப்புள்ளது. ₹ 500, ₹ 200 நோட்டுகள் வெவ்வேறு வகைகள். அவற்றின் எண்ணிக்கைகளைக் கூட்டி மொத்த நோட்டுகளின் எண்ணிக்கையால் வகுக்கவும்."
+          },
+          "math": {
+            "latex": "P=\\dfrac{15+25}{10+15+25}=\\dfrac{40}{50}",
+            "fallback": "P = (15 + 25)/(10 + 15 + 25) = 40/50"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\dfrac45",
+        "fallback": "4/5"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 86,
+      "printedPage": 4,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "4/5",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q20": {
+    "question": {
+      "en": "In the given diagram, AD is the bisector of {{0}}. If BD=4 cm, DC=3 cm and AB=6 cm, find AC.",
+      "ta": "கொடுக்கப்பட்ட படத்தில் {{0}} -யின் இருசமவெட்டி AD ஆகும். BD=4 செ.மீ., DC=3 செ.மீ. மற்றும் AB=6 செ.மீ. எனில் AC -ஐக் காண்க.",
+      "notation": [
+        {
+          "latex": "\\angle A",
+          "fallback": "∠A"
+        }
+      ],
+      "figure": {
+        "file": "figures/angle-bisector-data.svg",
+        "caption": {
+          "en": "Given lengths and the angle bisector",
+          "ta": "கொடுத்த நீளங்களும் கோண இருசமவெட்டியும்"
+        },
+        "alt": {
+          "en": "D lies between B and C. AB is 6 cm, BD is 4 cm and DC is 3 cm. AD bisects angle BAC.",
+          "ta": "BC மீது B, C இடையே D உள்ளது. AB=6 செ.மீ., BD=4 செ.மீ., DC=3 செ.மீ. AD கோணம் BAC ஐ இருசமமாகப் பிரிக்கிறது."
+        }
+      },
+      "hint": {
+        "en": "Match the two segments of BC with the adjacent sides at the bisected angle.",
+        "ta": "BC இன் இரு துண்டுகளையும் இருசமமாகப் பிரிக்கப்படும் கோணத்தை ஒட்டிய பக்கங்களுடன் பொருத்துக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "AD bisects the interior angle A. By the angle bisector theorem, the ratio of the adjacent sides equals the ratio of the segments on BC.",
+            "ta": "AD உள்கோணம் A ஐ இருசமமாகப் பிரிக்கிறது. கோண இருசமவெட்டித் தேற்றப்படி அடுத்துள்ள பக்கங்களின் விகிதம் BC இல் அமைந்த துண்டுகளின் விகிதத்திற்குச் சமம்."
+          },
+          "math": {
+            "latex": "\\dfrac{AB}{AC}=\\dfrac{BD}{DC}=\\dfrac43",
+            "fallback": "AB/AC = BD/DC = 4/3"
+          }
+        },
+        {
+          "text": {
+            "en": "Substitute AB=6 and solve the proportion.",
+            "ta": "AB=6 எனப் பிரதியிட்டு விகிதசமத்தைத் தீர்க்கவும்."
+          },
+          "math": {
+            "latex": "AC=\\dfrac{6\\times3}{4}",
+            "fallback": "AC = 6 × 3/4"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "AC=4.5\\,\\mathrm{cm}",
+        "fallback": "AC = 4.5 cm"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 88,
+      "printedPage": 6,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "9/2",
+      "figureRequired": true,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q21": {
+    "question": {
+      "en": "The line through the points {{0}} and {{1}} has slope {{2}}. Find the value of ‘a’.",
+      "ta": "{{0}} மற்றும் {{1}} என்ற புள்ளிகள் வழிச்செல்லும் நேர்கோட்டின் சாய்வு {{2}} எனில் a -யின் மதிப்பு காண்க.",
+      "notation": [
+        {
+          "latex": "(-2,a)",
+          "fallback": "(-2,a)"
+        },
+        {
+          "latex": "(9,3)",
+          "fallback": "(9,3)"
+        },
+        {
+          "latex": "-\\dfrac12",
+          "fallback": "−1/2"
+        }
+      ],
+      "hint": {
+        "en": "When subtracting the x-coordinates, remember that the first x-coordinate is negative.",
+        "ta": "x ஆயங்களைக் கழிக்கும்போது முதல் x ஆயம் குறை எண் என்பதை நினைவில் கொள்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Compute the change in y divided by the change in x in the same order, then equate it to the given slope.",
+            "ta": "ஒரே வரிசையில் y ஆயங்களின் வித்தியாசத்தை x ஆயங்களின் வித்தியாசத்தால் வகுத்து, கொடுத்த சாய்வுக்குச் சமப்படுத்துக."
+          },
+          "math": {
+            "latex": "\\dfrac{3-a}{9-(-2)}=-\\dfrac12",
+            "fallback": " (3−a)/11 = −1/2"
+          }
+        },
+        {
+          "text": {
+            "en": "Cross-multiply and solve the linear equation.",
+            "ta": "குறுக்குப் பெருக்கல் செய்து சமன்பாட்டைத் தீர்க்கவும்."
+          },
+          "math": {
+            "latex": "6-2a=-11\\implies2a=17",
+            "fallback": "6 − 2a = −11 gives 2a = 17"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "a=\\dfrac{17}{2}",
+        "fallback": "a = 17/2"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 88,
+      "printedPage": 6,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "17/2",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q22": {
+    "question": {
+      "en": "Show that the straight lines {{0}} and {{1}} are perpendicular.",
+      "ta": "{{0}}, {{1}} ஆகிய நேர்கோடுகள் ஒன்றுக்கொன்று செங்குத்தானவை எனக் காட்டுக.",
+      "notation": [
+        {
+          "latex": "x-2y+3=0",
+          "fallback": "x-2y+3=0"
+        },
+        {
+          "latex": "6x+3y+8=0",
+          "fallback": "6x+3y+8=0"
+        }
+      ],
+      "hint": {
+        "en": "Isolate y in each equation to read off its slope.",
+        "ta": "இரு சமன்பாடுகளிலும் y ஐத் தனிப்படுத்தி சாய்வைக் காண்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Solve each equation for y. The coefficient of x in this form is the slope.",
+            "ta": "ஒவ்வொரு சமன்பாட்டிலும் y ஐத் தனிப்படுத்துக. இவ்வடிவத்தில் x இன் கெழு அக்கோட்டின் சாய்வு."
+          },
+          "math": {
+            "latex": "y=\\tfrac12 x+\\tfrac32,\\quad y=-2x-\\tfrac83",
+            "fallback": "y = x/2 + 3/2, y = −2x − 8/3"
+          }
+        },
+        {
+          "text": {
+            "en": "The product of the two finite slopes is −1, which is the condition for perpendicularity.",
+            "ta": "இரு சாய்வுகளின் பெருக்கற்பலன் −1. எனவே கோடுகள் ஒன்றுக்கொன்று செங்குத்து."
+          },
+          "math": {
+            "latex": "m_1m_2=\\tfrac12(-2)=-1",
+            "fallback": "m₁m₂ = (1/2)(−2) = −1"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\ell_1\\perp\\ell_2",
+        "fallback": "ℓ₁ ⟂ ℓ₂"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 88,
+      "printedPage": 6,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "-1",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q23": {
+    "question": {
+      "en": "From the top of a rock {{0}} m high, the angle of depression of a car on the ground is observed to be 30°. Find the distance of the car from the rock.",
+      "ta": "{{0}} மீ. உயரமுள்ள ஒரு பாறையின் உச்சியிலிருந்து 30° இறக்கக் கோணத்தில் தரையிலுள்ள மகிழுந்து ஒன்று பார்க்கப்படுகிறது எனில், மகிழுந்திற்கும் பாறைக்கும் இடையேயுள்ள தொலைவைக் காண்க.",
+      "notation": [
+        {
+          "latex": "50\\sqrt3",
+          "fallback": "50√3"
+        }
+      ],
+      "hint": {
+        "en": "Draw a horizontal through the top of the rock and compare alternate angles.",
+        "ta": "பாறையின் உச்சி வழியே கிடைமட்டக் கோடு வரைந்து மாற்றுக்கோணங்களை ஒப்பிடுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The angle of elevation from the car equals the angle of depression. Let d be the horizontal distance from the foot of the rock.",
+            "ta": "பாறை உச்சியிலிருந்து இறக்கக்கோணமும் மகிழுந்திலிருந்து ஏற்றக்கோணமும் சமம். பாறையின் அடியிலிருந்து மகிழுந்துவரை உள்ள கிடைமட்டத் தொலைவு d என்க."
+          },
+          "math": {
+            "latex": "\\tan30^\\circ=\\dfrac{50\\sqrt3}{d}=\\dfrac1{\\sqrt3}",
+            "fallback": "tan 30° = 50√3/d = 1/√3"
+          }
+        },
+        {
+          "text": {
+            "en": "Cross-multiplication gives the ground distance.",
+            "ta": "குறுக்குப் பெருக்கல் செய்து கிடைமட்டத் தொலைவைக் காண்க."
+          },
+          "math": {
+            "latex": "d=50\\sqrt3\\times\\sqrt3",
+            "fallback": "d = 50√3 × √3"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "d=150\\,\\mathrm m",
+        "fallback": "d = 150 m"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 88,
+      "printedPage": 6,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "150",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q24": {
+    "question": {
+      "en": "If the ratio of radii of two spheres is 4 : 7, find the ratio of their volumes.",
+      "ta": "இரு கோளங்களின் ஆரங்களின் விகிதம் 4 : 7 எனில் அவற்றின் கன அளவுகளின் விகிதம் காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "How does the volume of a sphere scale when its radius changes?",
+        "ta": "ஆரம் மாறும்போது கோளத்தின் கன அளவு ஆரத்தின் எந்த அடுக்கிற்கு ஏற்ப மாறும்?"
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "A sphere’s volume is proportional to the cube of its radius. The common factor 4π/3 cancels in the ratio.",
+            "ta": "கோளத்தின் கன அளவு அதன் ஆரத்தின் கனத்திற்கு நேர்விகிதத்தில் அமையும். விகிதத்தில் பொதுக் காரணி 4π/3 நீங்கும்."
+          },
+          "math": {
+            "latex": "V_1:V_2=r_1^3:r_2^3=4^3:7^3",
+            "fallback": "V₁ : V₂ = r₁³ : r₂³ = 4³ : 7³"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "64:343",
+        "fallback": "64:343"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 89,
+      "printedPage": 7,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "(64, 343)",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q25": {
+    "question": {
+      "en": "The slant height of a frustum of a cone is 5 cm and the radii of its ends are 4 cm and 1 cm. Find its curved surface area.",
+      "ta": "ஒரு கூம்பின் இடைக்கண்டச் சாயுயரம் 5 செ.மீ ஆகும். அதன் இரு ஆரங்கள் 4 செ.மீ மற்றும் 1 செ.மீ எனில், இடைக்கண்டத்தின் வளைபரப்பைக் காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "Both end radii contribute to the curved area; the slant height is given directly.",
+        "ta": "இரு ஆரங்களும் வளைபரப்பில் இடம்பெறும். சாயுயரம் நேரடியாகக் கொடுக்கப்பட்டுள்ளது."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The curved area of a frustum is π times the sum of its end radii times the slant height. Substitute the two radii and the slant height.",
+            "ta": "கூம்பின் இடைக்கண்டத்தின் வளைபரப்பைக் காண இரு ஆரங்களின் கூடுதலைச் சாயுயரத்தாலும் π ஆலும் பெருக்குக."
+          },
+          "math": {
+            "latex": "A=\\pi(R+r)\\ell=\\pi(4+1)(5)",
+            "fallback": "A = π(R+r)ℓ = π × (4+1) × 5"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "25\\pi\\,\\mathrm{cm}^2",
+        "fallback": "25π cm²"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 89,
+      "printedPage": 7,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "25*pi",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q26": {
+    "question": {
+      "en": "Find the range of the following distribution :",
+      "ta": "கொடுக்கப்பட்ட பரவலின் வீச்சுக் காண்க.",
+      "notation": [],
+      "table": {
+        "rows": [
+          [
+            {
+              "en": "Age (in years)",
+              "ta": "வயது (வருடங்களில்)"
+            },
+            "16–18",
+            "18–20",
+            "20–22",
+            "22–24",
+            "24–26",
+            "26–28"
+          ],
+          [
+            {
+              "en": "Number of Students",
+              "ta": "மாணவர்களின் எண்ணிக்கை"
+            },
+            "0",
+            "4",
+            "6",
+            "8",
+            "2",
+            "2"
+          ]
+        ]
+      },
+      "hint": {
+        "en": "Check the frequency of the lowest class before choosing the lower boundary.",
+        "ta": "கீழ் எல்லையைத் தேர்ந்தெடுக்குமுன் முதல் பிரிவின் நிகழ்வெண்ணைக் கவனிக்கவும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The first class has zero frequency. The lowest occupied class starts at age 18 and the highest occupied class ends at 28.",
+            "ta": "முதல் பிரிவின் நிகழ்வெண் பூஜ்ஜியம். மாணவர்கள் உள்ள முதல் பிரிவின் கீழ் எல்லை 18. கடைசிப் பிரிவின் மேல் எல்லை 28."
+          },
+          "math": {
+            "latex": "L=18,\\quad U=28",
+            "fallback": "L = 18, U = 28"
+          }
+        },
+        {
+          "text": {
+            "en": "For these grouped data the range uses the boundaries of the occupied classes. Subtract the lower boundary from the upper.",
+            "ta": "இப்பிரிவுத் தரவின் வீச்சைக் காண நிகழ்வெண் உள்ள பிரிவுகளின் எல்லைகளைப் பயன்படுத்துக. மேல் எல்லையிலிருந்து கீழ் எல்லையைக் கழிக்கவும்."
+          },
+          "math": {
+            "latex": "R=U-L=28-18",
+            "fallback": "R = U−L = 28−18"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "R=10\\;\\mathrm{yr}",
+        "fallback": "R = 10 years"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 89,
+      "printedPage": 7,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "10",
+      "figureRequired": false,
+      "tableRequired": true
+    }
+  },
+  "tn-g10-2025-q27": {
+    "question": {
+      "en": "A flower is selected at random from a basket containing 80 yellow, 70 red and 50 white flowers. Find the probability of selecting a yellow coloured flower.",
+      "ta": "ஒரு கூடையிலுள்ள 80 மஞ்சள், 70 சிவப்பு மற்றும் 50 வெள்ளைப் பூக்களிலிருந்து சமவாய்ப்பு முறையில் ஒரு பூ தேர்ந்தெடுக்கும் போது அது மஞ்சள் நிறப் பூவாக இருக்க நிகழ்தகவு காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "Add the numbers of flowers of every colour to find the total.",
+        "ta": "மொத்தத்தைக் காண எல்லா நிறப் பூக்களின் எண்ணிக்கைகளையும் கூட்டுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "All flowers are equally likely. There are 80 favourable flowers among 200 in the basket.",
+            "ta": "ஒவ்வொரு பூவையும் தேர்வு செய்யச் சம வாய்ப்புள்ளது. கூடையில் உள்ள மொத்தம் 200 பூக்களில் 80 மஞ்சள் பூக்கள்."
+          },
+          "math": {
+            "latex": "P=\\dfrac{80}{80+70+50}=\\dfrac{80}{200}",
+            "fallback": "P = 80/(80+70+50) = 80/200"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\dfrac25",
+        "fallback": "2/5"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 89,
+      "printedPage": 7,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "2/5",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q34": {
+    "question": {
+      "en": "State and prove Angle Bisector Theorem.",
+      "ta": "கோண இருசமவெட்டித் தேற்றத்தை எழுதி நிறுவுக.",
+      "notation": [],
+      "hint": {
+        "en": "Compare the areas on either side of the angle bisector in two different ways.",
+        "ta": "கோண இருசமவெட்டியின் இருபுறப் பரப்புகளின் விகிதத்தை இரு முறைகளில் எழுதுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "In triangle ABC the internal bisector AD meets BC at D. The theorem says it divides BC in the ratio of the two adjacent sides. Write brackets for triangle areas.",
+            "ta": "ABC முக்கோணத்தில் உள்கோண இருசமவெட்டி AD, BC ஐ D இல் சந்திக்கிறது. அது எதிர்ப்பக்கத்தை அடுத்துள்ள இரு பக்கங்களின் விகிதத்தில் பிரிக்கும் என்பதே தேற்றம். சதுர அடைப்புக்குறி முக்கோணப் பரப்பைக் குறிக்கிறது."
+          },
+          "math": {
+            "latex": "\\angle BAD=\\angle DAC",
+            "fallback": "∠BAD = ∠DAC"
+          }
+        },
+        {
+          "text": {
+            "en": "Using bases BD and DC, the two triangles have the same altitude from A. Their area ratio therefore equals the ratio of these bases.",
+            "ta": "BD, DC ஆகியவற்றை அடிகளாகக் கொண்டால் இரு முக்கோணங்களுக்கும் A இலிருந்து ஒரே உயரம். எனவே பரப்புகளின் விகிதம் அடிகளின் விகிதத்திற்குச் சமம்."
+          },
+          "math": {
+            "latex": "\\dfrac{[ABD]}{[ACD]}=\\dfrac{BD}{DC}",
+            "fallback": "[ABD]/[ACD] = BD/DC"
+          }
+        },
+        {
+          "text": {
+            "en": "Alternatively use half the product of two sides and the sine of their included angle. AD is common and the angles at A are equal, so their sine factors cancel.",
+            "ta": "இரு பக்கங்கள் மற்றும் அவற்றின் இடைப்பட்ட கோணத்தின் சைன் மதிப்பு ஆகியவற்றின் பெருக்கற்பலனில் பாதியே பரப்பு. AD பொது. இடைப்பட்ட கோணங்கள் சமமாக இருப்பதால் அவற்றின் சைன் மதிப்புகளும் நீங்கும்."
+          },
+          "math": {
+            "latex": "\\dfrac{[ABD]}{[ACD]}=\\dfrac{AB\\cdot AD\\sin\\angle BAD}{AC\\cdot AD\\sin\\angle DAC}=\\dfrac{AB}{AC}",
+            "fallback": "[ABD]/[ACD] = AB × AD × sin(BAD)/(AC × AD × sin(DAC)) = AB/AC"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\dfrac{BD}{DC}=\\dfrac{AB}{AC}",
+        "fallback": "BD/DC = AB/AC"
+      },
+      "figure": {
+        "file": "figures/interior-angle-bisector.svg",
+        "caption": {
+          "en": "An interior angle bisector",
+          "ta": "உள்கோண இருசமவெட்டி"
+        },
+        "alt": {
+          "en": "The bisector from A meets BC at D. The two triangles ABD and ACD share the side AD.",
+          "ta": "A இலிருந்து வரையும் கோண இருசமவெட்டி BC ஐ D இல் சந்திக்கிறது. ABD, ACD முக்கோணங்களின் பொதுப் பக்கம் AD."
+        }
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 91,
+      "printedPage": 9,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Equal altitudes give BD/DC=[ABD]/[ACD]; equal angles give [ABD]/[ACD]=AB/AC",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q35": {
+    "question": {
+      "en": "Find the value of k, if the area of a quadrilateral is 28 sq. units, whose vertices are taken in the order {{0}}, {{1}}, {{2}} and {{3}}.",
+      "ta": "{{0}}, {{1}}, {{2}} மற்றும் {{3}} ஆகிய முனைகளை வரிசையாகக் கொண்ட நாற்கரத்தின் பரப்பு 28 ச. அலகுகள் எனில், k -யின் மதிப்பைக் காண்க.",
+      "notation": [
+        {
+          "latex": "(-4,-2)",
+          "fallback": "(-4,-2)"
+        },
+        {
+          "latex": "(-3,k)",
+          "fallback": "(-3,k)"
+        },
+        {
+          "latex": "(3,-2)",
+          "fallback": "(3,-2)"
+        },
+        {
+          "latex": "(2,3)",
+          "fallback": "(2,3)"
+        }
+      ],
+      "hint": {
+        "en": "After solving the area equation, check that the sides form a simple quadrilateral in the given order.",
+        "ta": "பரப்புச் சமன்பாட்டைத் தீர்த்தபின் கொடுத்த வரிசையில் பக்கங்கள் வெட்டிக்கொள்ளாத நாற்கரம் அமைகிறதா எனச் சரிபார்க்கவும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Label the vertices A, B, C, D in the given order. The two shoelace sums are −4k+11 and 3k−10, so twice the area is the absolute value of their difference.",
+            "ta": "கொடுத்த வரிசையில் முனைகளை A, B, C, D என்க. குறுக்குப் பெருக்குக் கூடுதல்கள் −4k+11, 3k−10. அவற்றின் வித்தியாசத்தின் தனிமதிப்பு பரப்பின் இரு மடங்கு."
+          },
+          "math": {
+            "latex": "\\lvert21-7k\\rvert=56\\implies k\\in\\{-5,11\\}",
+            "fallback": "abs(21−7k) = 56 gives −5 or 11"
+          }
+        },
+        {
+          "text": {
+            "en": "At k=11, side BC crosses side DA. Indeed BC runs from (−3,11) to (3,−2), and DA from (2,3) to (−4,−2). Their intersection lies inside both segments. This gives a crossed outline.",
+            "ta": "k=11 இல் BC, DA பக்கங்கள் ஒன்றையொன்று வெட்டும். BC இன் முனைகள் (−3,11), (3,−2); DA இன் முனைகள் (2,3), (−4,−2). இவற்றின் வெட்டுப்புள்ளி இரு துண்டுகளின் உட்பகுதியிலும் உள்ளதால் எளிய நாற்கரம் அமையாது."
+          },
+          "math": {
+            "latex": "BC\\cap DA=\\left(\\dfrac{19}{18},\\dfrac{239}{108}\\right)",
+            "fallback": "intersection = (19/18, 239/108)"
+          }
+        },
+        {
+          "text": {
+            "en": "At k=−5 the vertices run around a simple quadrilateral, with B and D on opposite sides of the horizontal diagonal AC. The base AC has length 7 and the heights are 3 and 5.",
+            "ta": "k=−5 இல் கிடைமட்ட மூலைவிட்டம் AC இன் எதிரெதிர்ப் பக்கங்களில் B, D உள்ளன. எனவே எளிய நாற்கரம் கிடைக்கிறது. AC இன் நீளம் 7; இரு உயரங்கள் 3, 5."
+          },
+          "math": {
+            "latex": "A=\\tfrac12(7)(3+5)=28",
+            "fallback": "A = ½ × 7 × (3+5) = 28"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "k=-5",
+        "fallback": "k=-5"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 91,
+      "printedPage": 9,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "[-5]",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q36": {
+    "question": {
+      "en": "A line makes positive intercepts on coordinate axes whose sum is 7 and it passes through {{0}}. Find its equation.",
+      "ta": "{{0}} என்ற புள்ளி வழிச் செல்வதும், ஆய அச்சுகளின் மிகை வெட்டுத் துண்டுகளின் கூடுதல் 7 உடையதுமான நேர்க்கோட்டின் சமன்பாட்டைக் காண்க.",
+      "notation": [
+        {
+          "latex": "(-3,8)",
+          "fallback": "(-3,8)"
+        }
+      ],
+      "hint": {
+        "en": "If one intercept is a, express the other in terms of a before using the given point.",
+        "ta": "ஒரு வெட்டுத்துண்டு a எனில் மற்றொன்றை a இன் வாயிலாக எழுதி, பின் கொடுத்த புள்ளியைப் பிரதியிடுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Call the positive intercepts a and b. Since their sum is seven, b=7−a and 0<a<7. Substitute the given point in intercept form.",
+            "ta": "மிகை வெட்டுத்துண்டுகள் a, b என்க. அவற்றின் கூடுதல் 7 என்பதால் b=7−a மற்றும் 0<a<7. வெட்டுத்துண்டு வடிவத்தில் கொடுத்த புள்ளியைப் பிரதியிடுக."
+          },
+          "math": {
+            "latex": "-\\dfrac3a+\\dfrac8{7-a}=1",
+            "fallback": "−3/a + 8/(7−a) = 1"
+          }
+        },
+        {
+          "text": {
+            "en": "Multiply by a(7−a) and rearrange. Only 3 lies in the permitted interval, so the intercepts are 3 and 4.",
+            "ta": "a(7−a) ஆல் பெருக்கி உறுப்புகளை மாற்றி அமைக்கவும். கிடைக்கும் மூலங்களில் 3 மட்டுமே அனுமதிக்கப்பட்ட இடைவெளியில் உள்ளது. வெட்டுத்துண்டுகள் 3, 4."
+          },
+          "math": {
+            "latex": "-3(7-a)+8a=a(7-a)\\implies(a-3)(a+7)=0",
+            "fallback": "−3(7−a)+8a = a(7−a) gives (a−3)(a+7) = 0"
+          }
+        },
+        {
+          "text": {
+            "en": "Put the intercepts into the line equation and multiply by 12.",
+            "ta": "வெட்டுத்துண்டுகளைச் சமன்பாட்டில் பிரதியிட்டு 12 ஆல் பெருக்குக."
+          },
+          "math": {
+            "latex": "\\dfrac x3+\\dfrac y4=1",
+            "fallback": "x/3 + y/4 = 1"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "4x+3y=12",
+        "fallback": "4x+3y=12"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 91,
+      "printedPage": 9,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "[3]",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q37": {
+    "question": {
+      "en": "Prove that : {{0}}",
+      "ta": "நிரூபிக்க : {{0}}",
+      "notation": [
+        {
+          "latex": "\\dfrac{\\sin^3 A+\\cos^3 A}{\\sin A+\\cos A}+\\dfrac{\\sin^3 A-\\cos^3 A}{\\sin A-\\cos A}=2",
+          "fallback": "(sin³ A+cos³ A)/(sin A+cos A) + (sin³ A−cos³ A)/(sin A−cos A) = 2"
+        }
+      ],
+      "hint": {
+        "en": "Factor the sum and difference of cubes before you combine the fractions.",
+        "ta": "பின்னங்களைக் கூட்டுமுன் கனங்களின் கூடுதலையும் வித்தியாசத்தையும் காரணிப்படுத்துக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Set u=sin A and v=cos A. The original expression requires both u+v and u−v to be nonzero. Factor the sum and difference of cubes.",
+            "ta": "u=sin A, v=cos A என்க. கொடுத்த கோவை வரையறுக்கப்பட u+v, u−v இரண்டும் பூஜ்ஜியமற்றவை. கனங்களின் கூடுதல், வித்தியாசம் ஆகியவற்றைக் காரணிப்படுத்துக."
+          },
+          "math": {
+            "latex": "\\begin{aligned}u^3+v^3&=(u+v)(u^2-uv+v^2)\\\\u^3-v^3&=(u-v)(u^2+uv+v^2)\\end{aligned}",
+            "fallback": "u³+v³ = (u+v)(u²−uv+v²), u³−v³ = (u−v)(u²+uv+v²)"
+          }
+        },
+        {
+          "text": {
+            "en": "Cancel the nonzero factors. Adding the quotients cancels the opposite uv terms. Use the fundamental identity.",
+            "ta": "பூஜ்ஜியமற்ற பொதுக் காரணிகளை நீக்குக. ஈவுகளைக் கூட்டும்போது எதிர்க்குறி கொண்ட uv உறுப்புகள் நீங்கும். அடிப்படை முற்றொருமையைப் பயன்படுத்துக."
+          },
+          "math": {
+            "latex": "(u^2-uv+v^2)+(u^2+uv+v^2)=2(u^2+v^2)",
+            "fallback": "sum = 2(u²+v²)"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "2(\\sin^2 A+\\cos^2 A)=2",
+        "fallback": "2(sin² A + cos² A) = 2"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 91,
+      "printedPage": 9,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "2*u**2 + 2*v**2",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q38": {
+    "question": {
+      "en": "Nathan, an engineering student was asked to make a model shaped like a cylinder with two cones attached at its two ends. The diameter of the model is 3 cm and its length is 12 cm. If each cone has a height of 2 cm, find the volume of the model that Nathan made.",
+      "ta": "நாதன் என்ற பொறியியல் மாணவர் ஓர் உருளையின் இருபுறமும் கூம்புகள் உள்ளவாறு மாதிரி ஒன்றை உருவாக்கினார். மாதிரியின் நீளம் 12 செ.மீ. மற்றும் விட்டம் 3 செ.மீ. ஆகும். ஒவ்வொரு கூம்பின் உயரமும் 2 செ.மீ. இருக்குமானால் நாதன் உருவாக்கிய மாதிரியின் கன அளவைக் காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "The stated length includes both cone heights. Find the cylinder length first.",
+        "ta": "கொடுத்த நீளத்தில் இரு கூம்புகளின் உயரங்களும் அடங்கும். உருளையின் நீளத்தை முதலில் காண்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The common radius is 1.5 cm. Subtract both cone heights from the overall length to obtain the cylinder height.",
+            "ta": "பொது ஆரம் 1.5 செ.மீ. முழு நீளத்திலிருந்து இரு கூம்புகளின் உயரங்களையும் கழித்தால் உருளையின் உயரம் கிடைக்கும்."
+          },
+          "math": {
+            "latex": "h=12-2-2=8\\,\\mathrm{cm}",
+            "fallback": "h = 12−2−2 = 8 cm"
+          }
+        },
+        {
+          "text": {
+            "en": "Add the volume of the cylinder to twice the volume of one cone. All pieces have the same circular base area.",
+            "ta": "ஒரே அடிவட்டப் பரப்புள்ள உருளையின் கன அளவுடன் ஒரு கூம்பின் கன அளவின் இரு மடங்கைக் கூட்டுக."
+          },
+          "math": {
+            "latex": "V=\\pi(1.5)^2(8)+2\\cdot\\tfrac13\\pi(1.5)^2(2)=18\\pi+3\\pi",
+            "fallback": "V = π × 1.5² × 8 + 2 × (1/3)π × 1.5² × 2 = 18π+3π"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "21\\pi\\,\\mathrm{cm}^3",
+        "fallback": "21π cm³"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 91,
+      "printedPage": 9,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "21*pi",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q39": {
+    "question": {
+      "en": "A metallic sphere of radius 16 cm is melted and recast into small spheres each of radius 2 cm. How many small spheres can be obtained ?",
+      "ta": "16 செ.மீ. ஆரமுள்ள ஓர் உலோகப் பந்து, உருக்கப்பட்டு 2 செ.மீ. ஆரமுள்ள சிறு பந்துகளாக்கப்பட்டால், எத்தனை பந்துகள் கிடைக்கும் ?",
+      "notation": [],
+      "hint": {
+        "en": "The amount of metal stays fixed. Compare the volume of one small sphere with the original.",
+        "ta": "உலோகத்தின் கன அளவு மாறாது. ஒரு சிறு கோளத்தின் கன அளவைப் பெரிய கோளத்துடன் ஒப்பிடுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Let n be the number of small spheres. Conservation of metal volume equates the original volume to n small sphere volumes.",
+            "ta": "சிறு பந்துகளின் எண்ணிக்கை n என்க. உருக்கும்போது உலோகத்தின் கன அளவு மாறாது. பெரிய பந்தின் கன அளவு n சிறு பந்துகளின் மொத்தக் கன அளவுக்குச் சமம்."
+          },
+          "math": {
+            "latex": "\\dfrac43\\pi(16)^3=n\\cdot\\dfrac43\\pi(2)^3",
+            "fallback": "4π × 16³/3 = n × 4π × 2³/3"
+          }
+        },
+        {
+          "text": {
+            "en": "Cancel the common sphere factor and cube the ratio of the radii.",
+            "ta": "பொதுக் காரணியை நீக்கி ஆரங்களின் விகிதத்தைக் கனப்படுத்துக."
+          },
+          "math": {
+            "latex": "n=\\left(\\dfrac{16}{2}\\right)^3=8^3",
+            "fallback": "n = (16/2)³ = 8³"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "n=512",
+        "fallback": "n=512"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 92,
+      "printedPage": 10,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "512",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q40": {
+    "question": {
+      "en": "The total marks scored by two students, Sathya and Vidhya in 5 subjects are 460 and 480 with standard deviation 4.6 and 2.4 respectively. Who is more consistent in performance ?",
+      "ta": "சத்யா மற்றும் வித்யா இருவரும் 5 பாடங்களில் பெற்ற மொத்த மதிப்பெண்கள் முறையே 460 மற்றும் 480 ஆகும். மேலும் அதன் திட்ட விலக்கங்கள் முறையே 4.6 மற்றும் 2.4 எனில், யாருடைய செயல்திறன், மிகுந்த நிலைத் தன்மை கொண்டது ?",
+      "notation": [],
+      "hint": {
+        "en": "Calculate the mean mark per subject before comparing relative variation.",
+        "ta": "ஒப்பிடுமுன் ஒவ்வொரு மாணவரின் ஒரு பாடத்திற்கான சராசரி மதிப்பெண்ணைக் காண்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Find the mean mark per subject for each student. Use S for Sathya and V for Vidhya.",
+            "ta": "ஒவ்வொருவருக்கும் ஒரு பாடத்திற்கான சராசரி மதிப்பெண்ணைக் காண்க. சத்யாவை S என்றும் வித்யாவை V என்றும் குறிக்கவும்."
+          },
+          "math": {
+            "latex": "\\bar x_S=\\dfrac{460}5=92,\\quad\\bar x_V=\\dfrac{480}5=96",
+            "fallback": "mean S = 460/5 = 92, mean V = 480/5 = 96"
+          }
+        },
+        {
+          "text": {
+            "en": "Compare standard deviation relative to each mean using the coefficient of variation.",
+            "ta": "திட்ட விலக்கத்தை அதற்குரிய சராசரியுடன் ஒப்பிட மாறுபாட்டுக் கெழுக்களைக் காண்க."
+          },
+          "math": {
+            "latex": "CV_S=\\dfrac{4.6}{92}\\times100=5\\%,\\quad CV_V=\\dfrac{2.4}{96}\\times100=2.5\\%",
+            "fallback": "CV S = 5%, CV V = 2.5%"
+          }
+        },
+        {
+          "text": {
+            "en": "Vidhya has the smaller coefficient of variation; her marks are more consistent.",
+            "ta": "வித்யாவின் மாறுபாட்டுக் கெழு சிறியது. எனவே வித்யாவின் மதிப்பெண்களே மிகுந்த நிலைத்தன்மை கொண்டவை."
+          },
+          "math": {
+            "latex": "2.5\\%<5\\%",
+            "fallback": "2.5% < 5%"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "CV_V<CV_S",
+        "fallback": "CV(V) < CV(S)"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 92,
+      "printedPage": 10,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "(5, 5/2)",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q41": {
+    "question": {
+      "en": "A bag contains 5 red balls, 6 white balls, 7 green balls, 8 black balls. One ball is drawn at random from the bag. Find the probability that the ball drawn is (i) white (ii) black or red (iii) not white (iv) neither white nor black",
+      "ta": "ஒரு பையில் 5 சிவப்பு நிறப் பந்துகளும், 6 வெள்ளை நிறப் பந்துகளும், 7 பச்சை நிறப் பந்துகளும், 8 கருப்பு நிறப் பந்துகளும் உள்ளன. சமவாய்ப்பு முறையில் பையிலிருந்து ஒரு பந்து எடுக்கப்படுகிறது. அந்தப் பந்து, (i) வெள்ளை (ii) கருப்பு அல்லது சிவப்பு (iii) வெள்ளையாக இல்லாமல் (iv) வெள்ளையாகவும், கருப்பாகவும் இல்லாமல் இருப்பதற்கான நிகழ்தகவுகளைக் காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "Use the same total number of balls for all four denominators.",
+        "ta": "நான்கு உட்பிரிவுகளிலும் பகுதி ஒரே மொத்தப் பந்துகளின் எண்ணிக்கையாக அமையும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "There are 26 equally likely balls. For each part divide the favourable count by 26.",
+            "ta": "மொத்தம் 26 பந்துகள். ஒவ்வொன்றையும் எடுக்கச் சம வாய்ப்பு. ஒவ்வொரு உட்பிரிவிலும் சாதகமான பந்துகளின் எண்ணிக்கையை 26 ஆல் வகுக்கவும்."
+          },
+          "math": {
+            "latex": "N=5+6+7+8=26",
+            "fallback": "N=5+6+7+8=26"
+          }
+        },
+        {
+          "text": {
+            "en": "For (i) count the six white balls. For (ii) add the eight black and five red balls, since the colours are disjoint.",
+            "ta": "(i) இல் 6 வெள்ளைப் பந்துகள். (ii) இல் கருப்பு, சிவப்பு வெவ்வேறு நிறங்கள் என்பதால் 8 கருப்பு, 5 சிவப்பு ஆகியவற்றைக் கூட்டுக."
+          },
+          "math": {
+            "latex": "P_i=\\dfrac6{26}=\\dfrac3{13},\\quad P_{ii}=\\dfrac{8+5}{26}=\\dfrac12",
+            "fallback": "(i) 6/26 = 3/13, (ii) 13/26 = 1/2"
+          }
+        },
+        {
+          "text": {
+            "en": "For (iii) exclude the white balls. For (iv) the remaining colours are red and green.",
+            "ta": "(iii) இல் வெள்ளைப் பந்துகளை நீக்குக. (iv) இல் சிவப்பு, பச்சை நிறங்கள் மட்டுமே மீதமுள்ளன."
+          },
+          "math": {
+            "latex": "P_{iii}=\\dfrac{26-6}{26}=\\dfrac{10}{13},\\quad P_{iv}=\\dfrac{5+7}{26}=\\dfrac6{13}",
+            "fallback": "(iii) 20/26 = 10/13, (iv) 12/26 = 6/13"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\left(\\dfrac3{13},\\ \\dfrac12,\\ \\dfrac{10}{13},\\ \\dfrac6{13}\\right)",
+        "fallback": "(i) 3/13, (ii) 1/2, (iii) 10/13, (iv) 6/13"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 92,
+      "printedPage": 10,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "(3/13, 1/2, 10/13, 6/13)",
+      "figureRequired": false,
+      "tableRequired": false,
+      "subparts": [
+        "i",
+        "ii",
+        "iii",
+        "iv"
+      ]
+    }
+  },
+  "tn-g10-2025-q43a": {
+    "question": {
+      "en": "Draw a triangle ABC of base BC=8 cm, {{0}} and the bisector of {{1}} meets BC at D such that BD=6 cm.",
+      "ta": "அடிப்பக்கம் BC=8 செ.மீ, {{0}} மற்றும் {{1}} -யின் இருசமவெட்டியானது BC -ஐ D என்ற புள்ளியில் BD=6 செ.மீ என்றவாறு சந்திக்கிறது எனில், முக்கோணம் ABC வரைக.",
+      "notation": [
+        {
+          "latex": "\\angle A=60^\\circ",
+          "fallback": "∠A = 60°"
+        },
+        {
+          "latex": "\\angle A",
+          "fallback": "∠A"
+        }
+      ],
+      "hint": {
+        "en": "The internal angle bisector goes through the midpoint of the opposite minor arc.",
+        "ta": "உள்கோண இருசமவெட்டி எதிர்ப்பக்கத்திற்குரிய சிறிய வில்லின் நடுப்புள்ளி வழிச் செல்லும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Draw BC=8 cm, mark D on BC 6 cm from B, and construct the perpendicular bisector of BC. To locate the circle in which chord BC subtends 60° at A, use central angle 120° and base angle 30° in triangle OBC.",
+            "ta": "BC=8 செ.மீ வரைக. B இலிருந்து 6 செ.மீ தொலைவில் BC மீது D ஐக் குறிக்கவும். BC இன் மையக் குத்துக்கோட்டை வரைக. நாண் BC, A இல் 60° கோணத்தைத் தாங்க, மையக்கோணம் 120° ஆக வேண்டும். OBC முக்கோணத்தின் அடிக்கோணம் 30°."
+          },
+          "math": {
+            "latex": "\\angle OBC=\\dfrac{180^\\circ-120^\\circ}{2}=30^\\circ",
+            "fallback": "∠OBC = (180°−120°)/2 = 30°"
+          }
+        },
+        {
+          "text": {
+            "en": "At B draw a 30° ray to BC. Call its intersection with the perpendicular bisector O. Draw the circle centred at O through B and C. The perpendicular bisector meets the minor arc BC at its midpoint M.",
+            "ta": "B இல் BC உடன் 30° அமைக்கும் கதிர் வரைக. அது மையக் குத்துக்கோட்டை வெட்டும் புள்ளி O. O மையமாக B, C வழிச் செல்லும் வட்டம் வரைக. சிறிய வில் BC ஐ மையக் குத்துக்கோடு வெட்டும் புள்ளி அவ்வில்லின் நடுப்புள்ளி M."
+          },
+          "math": {
+            "latex": "OB=OC,\\quad BM=MC",
+            "fallback": "OB = OC and BM = MC"
+          }
+        },
+        {
+          "text": {
+            "en": "Draw the line from M through D to meet the circle again at A. Join AB and AC. The angle at A is half the central angle over BC. Equal arcs BM and MC subtend equal angles at A, so AD bisects that angle.",
+            "ta": "M இலிருந்து D வழிச் செல்லும் கோடு வட்டத்தை மீண்டும் சந்திக்கும் புள்ளி A. AB, AC ஐ இணைக்கவும். A இன் கோணம் நாண் BC இற்குரிய மையக்கோணத்தின் பாதி. சம விற்கள் BM, MC ஆனவை A இல் சம கோணங்களைத் தாங்குவதால் AD கோண இருசமவெட்டி."
+          },
+          "math": {
+            "latex": "\\angle BAC=60^\\circ,\\quad\\angle BAD=\\angle DAC=30^\\circ",
+            "fallback": "∠BAC = 60°, ∠BAD = ∠DAC = 30°"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\triangle ABC,\\quad BC=8\\,\\mathrm{cm},\\ BD=6\\,\\mathrm{cm},\\ \\angle A=60^\\circ",
+        "fallback": "△ABC: BC = 8 cm, BD = 6 cm, ∠A = 60°"
+      },
+      "figure": {
+        "file": "figures/bisector-construction-8.svg",
+        "caption": {
+          "en": "Triangle with a prescribed angle bisector",
+          "ta": "கொடுத்த கோண இருசமவெட்டியுடன் முக்கோணம்"
+        },
+        "alt": {
+          "en": "B, D, C lie on the base, with BD 6 cm and DC 2 cm. The line through minor-arc midpoint M and D meets the circle again at A; AD bisects angle BAC.",
+          "ta": "B, D, C அடிப்பக்கத்தில் உள்ளன. BD=6 செ.மீ., DC=2 செ.மீ. சிறிய வில்லின் நடுப்புள்ளி M மற்றும் D வழிச் செல்லும் கோடு வட்டத்தை மீண்டும் A இல் சந்திக்கிறது. AD கோணம் BAC ஐ இருசமமாக்குகிறது."
+        }
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 93,
+      "printedPage": 11,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Point2D(60/7, 12*sqrt(3)/7)",
+      "figureRequired": true,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2025-q43b": {
+    "question": {
+      "en": "Take a point which is 11 cm away from the centre of a circle of radius 4 cm and draw the two tangents to the circle from that point.",
+      "ta": "4 செ.மீ ஆரமுள்ள வட்டம் வரைந்து அதன் மையத்திலிருந்து 11 செ.மீ தொலைவிலுள்ள ஒரு புள்ளியைக் குறித்து, அப்புள்ளியிலிருந்து வட்டத்திற்கு இரண்டு தொடுகோடுகள் வரைக.",
+      "notation": [],
+      "hint": {
+        "en": "Connect the exterior point to the centre and bisect that segment.",
+        "ta": "வெளிப்புறப் புள்ளியையும் மையத்தையும் இணைத்து அத்துண்டை இருசமமாகப் பிரிக்கவும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Draw the given circle with centre O and radius 4 cm. Mark a point P at distance 11 cm from O and join OP.",
+            "ta": "O மையமாக 4 செ.மீ ஆரமுள்ள வட்டம் வரைக. O இலிருந்து 11 செ.மீ தொலைவில் P ஐக் குறித்து OP ஐ இணைக்கவும்."
+          },
+          "math": {
+            "latex": "OP=11\\,\\mathrm{cm}",
+            "fallback": "OP = 11 cm"
+          }
+        },
+        {
+          "text": {
+            "en": "Bisect OP at M. With M as centre and MO as radius draw the circle on diameter OP. Label its two intersections with the given circle A and B.",
+            "ta": "OP இன் நடுப்புள்ளி M ஐ அமைக்கவும். M மையமாகவும் MO ஆரமாகவும் கொண்டு OP ஐ விட்டமாகக் கொண்ட வட்டம் வரைக. அது முதல் வட்டத்தை வெட்டும் புள்ளிகளை A, B எனக் குறிக்கவும்."
+          },
+          "math": {
+            "latex": "MO=MP=\\dfrac{OP}2",
+            "fallback": "MO = MP = OP/2"
+          }
+        },
+        {
+          "text": {
+            "en": "Join PA and PB. Angles OAP and OBP lie in semicircles, so each is a right angle. Each joining line is perpendicular to the radius at its point of contact, hence tangent.",
+            "ta": "PA, PB ஐ இணைக்கவும். OAP, OBP கோணங்கள் அரைவட்டத்தில் அமைவதால் இரண்டும் செங்கோணங்கள். ஆகவே இக்கோடுகள் தொடுபுள்ளிகளில் ஆரங்களுக்குச் செங்குத்தாக உள்ள தொடுகோடுகள்."
+          },
+          "math": {
+            "latex": "OA\\perp PA,\\quad OB\\perp PB",
+            "fallback": "OA ⟂ PA, OB ⟂ PB"
+          }
+        },
+        {
+          "text": {
+            "en": "Check the length on the scale drawing. Pythagoras gives the same length for both tangent segments.",
+            "ta": "அளவுகோலால் இரு தொடுகோட்டுத் துண்டுகளின் நீளங்களை அளக்கவும். பிதாகரஸ் தேற்றத்தாலும் இரண்டிற்கும் ஒரே நீளம் கிடைக்கும்."
+          },
+          "math": {
+            "latex": "PA^2=PB^2=11^2-4^2=105",
+            "fallback": "PA² = PB² = 11² − 4² = 105"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "PA=PB=\\sqrt{105}\\,\\mathrm{cm}\\approx10.25\\,\\mathrm{cm}",
+        "fallback": "PA = PB = √105 cm ≈ 10.25 cm"
+      },
+      "figure": {
+        "file": "figures/tangent-r4-d11.svg",
+        "caption": {
+          "en": "Construction of the two tangents",
+          "ta": "இரு தொடுகோடுகளின் அமைப்பு"
+        },
+        "alt": {
+          "en": "The circle centred at O, radius 4 cm, meets the auxiliary circle of diameter OP = 11 cm at A and B. PA and PB are perpendicular to OA and OB.",
+          "ta": "O மையமாக 4 செ.மீ ஆரமுள்ள வட்டமும், 11 செ.மீ நீளமுள்ள OP ஐ விட்டமாகக் கொண்ட துணை வட்டமும் A, B இல் சந்திக்கின்றன. PA, PB முறையே OA, OB இற்குச் செங்குத்து."
+        }
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 93,
+      "printedPage": 11,
+      "paperCode": "8512",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "sqrt(105)",
+      "figureRequired": true,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q07": {
+    "question": {
+      "en": "Two poles of heights 6 m and 11 m stand vertically on a plane ground. If the distance between their feet is 12 m, what is the distance between their tops ?",
+      "ta": "6 மீ மற்றும் 11 மீ உயரமுள்ள இரு கம்பங்கள் சமதளத் தரையில் செங்குத்தாக உள்ளன. அவற்றின் அடிகளுக்கு இடையேயுள்ள தொலைவு 12 மீ எனில், அவற்றின் உச்சிகளுக்கு இடையே உள்ள தொலைவு என்ன ?",
+      "notation": [],
+      "options": [
+        {
+          "en": "13 m",
+          "ta": "13 மீ"
+        },
+        {
+          "en": "14 m",
+          "ta": "14 மீ"
+        },
+        {
+          "en": "15 m",
+          "ta": "15 மீ"
+        },
+        {
+          "en": "12.8 m",
+          "ta": "12.8 மீ"
+        }
+      ],
+      "correctOption": 0,
+      "hint": {
+        "en": "Use the difference of the pole heights as a leg of a right triangle.",
+        "ta": "கம்பங்களின் உயர வித்தியாசத்தைச் செங்கோண முக்கோணத்தின் ஒரு பக்கமாகக் கொள்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The tops are 12 m apart horizontally and 5 m apart vertically. By the Pythagorean theorem, their distance is the hypotenuse.",
+            "ta": "உச்சிகளுக்கு இடையே கிடைமட்ட இடைவெளி 12 மீ. உயரங்களின் வித்தியாசம் 5 மீ. பிதாகரஸ் தேற்றத்தால் உச்சிகளை இணைக்கும் கர்ணத்தின் நீளத்தைக் காண்க."
+          },
+          "math": {
+            "latex": "d=\\sqrt{12^2+(11-6)^2}=\\sqrt{169}",
+            "fallback": "d = √(12² + (11−6)²) = √169"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "13\\,\\mathrm m",
+        "fallback": "13 m"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 79,
+      "printedPage": 3,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "13",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q08": {
+    "question": {
+      "en": "The point of intersection of the straight lines {{0}} and {{1}} is :",
+      "ta": "{{0}} மற்றும் {{1}} ஆகிய நேர்க்கோடுகள் சந்திக்கும் புள்ளி :",
+      "notation": [
+        {
+          "latex": "3x-y=4",
+          "fallback": "3x-y=4"
+        },
+        {
+          "latex": "x+y=8",
+          "fallback": "x+y=8"
+        }
+      ],
+      "options": [
+        {
+          "latex": "(5,3)",
+          "fallback": "(5,3)"
+        },
+        {
+          "latex": "(2,4)",
+          "fallback": "(2,4)"
+        },
+        {
+          "latex": "(3,5)",
+          "fallback": "(3,5)"
+        },
+        {
+          "latex": "(4,4)",
+          "fallback": "(4,4)"
+        }
+      ],
+      "correctOption": 2,
+      "hint": {
+        "en": "Adding the two line equations eliminates one coordinate.",
+        "ta": "இரு கோட்டுச் சமன்பாடுகளையும் கூட்டினால் ஓர் ஆயம் நீங்கும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Adding the equations eliminates y. Substitute x=3 in the second equation to find y.",
+            "ta": "சமன்பாடுகளைக் கூட்டினால் y நீங்கும். கிடைத்த x=3 ஐ இரண்டாம் சமன்பாட்டில் பிரதியிட்டு y ஐக் காண்க."
+          },
+          "math": {
+            "latex": "4x=12\\implies x=3,\\quad y=8-3=5",
+            "fallback": "4x = 12 gives x = 3 and y = 8−3 = 5"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "(3,5)",
+        "fallback": "(3,5)"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 80,
+      "printedPage": 4,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "{x: 3, y: 5}",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q09": {
+    "question": {
+      "en": "The straight line given by the equation {{0}} is :",
+      "ta": "{{0}} எனக் கொடுக்கப்பட்ட நேர்க்கோட்டின் சமன்பாடானது :",
+      "notation": [
+        {
+          "latex": "x=11",
+          "fallback": "x=11"
+        }
+      ],
+      "options": [
+        {
+          "en": "Parallel to X axis",
+          "ta": "X - அச்சுக்கு இணை"
+        },
+        {
+          "en": "Parallel to Y axis",
+          "ta": "Y - அச்சுக்கு இணை"
+        },
+        {
+          "en": "Passing through the origin",
+          "ta": "ஆதிப்புள்ளி வழிச் செல்லும்"
+        },
+        {
+          "en": "Passing through the point (0, 11)",
+          "ta": "(0, 11) என்ற புள்ளி வழிச்செல்லும்"
+        }
+      ],
+      "correctOption": 1,
+      "hint": {
+        "en": "Keep x fixed and try two different values of y to locate the line.",
+        "ta": "x ஐ மாறாமல் வைத்து இரு வெவ்வேறு y மதிப்புகளில் புள்ளிகளைக் குறிக்கவும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Every point has the same x-coordinate, while y can vary. The line is therefore vertical, like the y-axis.",
+            "ta": "எல்லாப் புள்ளிகளுக்கும் x ஆயம் 11. y ஆயம் மட்டும் மாறுவதால் இந்த நேர்க்கோடு y அச்சைப் போலச் செங்குத்தாக அமையும்."
+          },
+          "math": {
+            "latex": "(x,y)=(11,y)",
+            "fallback": "Every point is (11, y)"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\ell\\parallel Y",
+        "fallback": "ℓ ∥ Y axis"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 80,
+      "printedPage": 4,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "parallel to y-axis",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q10": {
+    "question": {
+      "en": "If {{0}}, then {{1}} is equal to :",
+      "ta": "{{0}} எனில் {{1}} -ன் மதிப்பு :",
+      "notation": [
+        {
+          "latex": "\\tan\\theta+\\cot\\theta=2",
+          "fallback": "tan θ + cot θ = 2"
+        },
+        {
+          "latex": "\\tan^2\\theta+\\cot^2\\theta",
+          "fallback": "tan² θ + cot² θ"
+        }
+      ],
+      "options": [
+        "2",
+        "4",
+        {
+          "latex": "\\sqrt2",
+          "fallback": "√2"
+        },
+        "0"
+      ],
+      "correctOption": 0,
+      "hint": {
+        "en": "Square the given sum and examine the product of tangent and cotangent.",
+        "ta": "கொடுத்த கூடுதலை வர்க்கப்படுத்தி tan, cot மதிப்புகளின் பெருக்கற்பலனைக் கவனிக்கவும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Square the given sum. Tangent and cotangent are reciprocals where both are defined, so their product is one. Subtract twice that product.",
+            "ta": "கொடுத்த கூடுதலை வர்க்கப்படுத்துக. tan θ, cot θ இரண்டும் வரையறுக்கப்படும் கோணங்களுக்கு அவற்றின் பெருக்கற்பலன் 1. அப்பெருக்கற்பலனின் இரு மடங்கைக் கழிக்கவும்."
+          },
+          "math": {
+            "latex": "\\tan^2\\theta+\\cot^2\\theta=2^2-2(1)",
+            "fallback": "tan² θ + cot² θ = 2² − 2 × 1"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "2",
+        "fallback": "2"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 80,
+      "printedPage": 4,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "2",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q11": {
+    "question": {
+      "en": "A solid sphere of radius x cm is melted and cast into a shape of a solid cone of same radius. The height of the cone is :",
+      "ta": "x செ.மீ ஆரமுள்ள ஒரு திண்மக்கோளம் உருக்கப்பட்டு அதே ஆரமுள்ள ஒரு கூம்பாக மாற்றப்படுகிறது எனில், கூம்பின் உயரம் :",
+      "notation": [],
+      "options": [
+        {
+          "en": "3x cm",
+          "ta": "3x செ.மீ"
+        },
+        {
+          "en": "x cm",
+          "ta": "x செ.மீ"
+        },
+        {
+          "en": "4x cm",
+          "ta": "4x செ.மீ"
+        },
+        {
+          "en": "2x cm",
+          "ta": "2x செ.மீ"
+        }
+      ],
+      "correctOption": 2,
+      "hint": {
+        "en": "Write the sphere and cone volumes with the same radius, then equate them.",
+        "ta": "ஒரே ஆரத்தைக் கொண்டு கோளம், கூம்பு இவற்றின் கன அளவுகளை எழுதி அவற்றைச் சமப்படுத்துக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The volume is conserved. Equate the sphere volume to the cone volume, then divide by πx²/3 for positive radius x.",
+            "ta": "உருக்கி மாற்றும்போது கன அளவு மாறாது. கோளம், கூம்பு இவற்றின் கன அளவுகளைச் சமப்படுத்துக. ஆரம் x மிகை என்பதால் இருபுறமும் πx²/3 ஆல் வகுக்கலாம்."
+          },
+          "math": {
+            "latex": "\\dfrac43\\pi x^3=\\dfrac13\\pi x^2h",
+            "fallback": "4πx³/3 = πx²h/3"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "h=4x\\,\\mathrm{cm}",
+        "fallback": "h = 4x cm"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 80,
+      "printedPage": 4,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "4*x",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q12": {
+    "question": {
+      "en": "A spherical ball of radius {{0}} units is melted to make 8 new identical balls each of radius {{1}} units. Then {{2}} is :",
+      "ta": "{{0}} அலகுகள் ஆரமுள்ள ஒரு கோளப்பந்து உருக்கப்பட்டு, {{1}} அலகுகள் ஆரமுடைய 8 சமகோள பந்துகளாக ஆக்கப்படுகிறது எனில், {{2}}",
+      "notation": [
+        {
+          "latex": "r_1",
+          "fallback": "r₁"
+        },
+        {
+          "latex": "r_2",
+          "fallback": "r₂"
+        },
+        {
+          "latex": "r_1:r_2",
+          "fallback": "r₁ : r₂"
+        }
+      ],
+      "options": [
+        "2 : 1",
+        "1 : 2",
+        "4 : 1",
+        "1 : 4"
+      ],
+      "correctOption": 0,
+      "hint": {
+        "en": "Compare the volume of the original sphere with eight small-sphere volumes.",
+        "ta": "பெரிய கோளத்தின் கன அளவை எட்டு சிறு கோளங்களின் மொத்தக் கன அளவுடன் ஒப்பிடுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The original volume equals eight small-ball volumes. Cancel the common sphere factor and take positive cube roots.",
+            "ta": "பெரிய கோளத்தின் கன அளவு எட்டு சிறிய கோளங்களின் மொத்தக் கன அளவுக்குச் சமம். பொதுக் காரணியை நீக்கி நேர்மக் கனமூலம் எடுக்கவும்."
+          },
+          "math": {
+            "latex": "r_1^3=8r_2^3\\implies r_1=2r_2",
+            "fallback": "r₁³ = 8r₂³ gives r₁ = 2r₂"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "2:1",
+        "fallback": "2:1"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 81,
+      "printedPage": 5,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "2",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q13": {
+    "question": {
+      "en": "For a collection of data, {{0}}, {{1}} and n=7, the standard deviation is :",
+      "ta": "ஒரு புள்ளி விவரத் தொகுப்பின், {{0}}, {{1}} மற்றும் n=7 எனில், அதன் திட்ட விலக்கம் :",
+      "notation": [
+        {
+          "latex": "\\sum x^2=140",
+          "fallback": "Σx² = 140"
+        },
+        {
+          "latex": "\\sum x=28",
+          "fallback": "Σx = 28"
+        }
+      ],
+      "options": [
+        "4",
+        "2",
+        "16",
+        "8"
+      ],
+      "correctOption": 1,
+      "hint": {
+        "en": "Compute the mean square and the square of the mean separately.",
+        "ta": "வர்க்கங்களின் சராசரியையும் சராசரியின் வர்க்கத்தையும் தனித்தனியே காண்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The variance is the mean of the squares minus the square of the mean. Take its nonnegative square root for the standard deviation.",
+            "ta": "விலக்க வர்க்கச் சராசரி என்பது மதிப்புகளின் வர்க்கங்களின் சராசரியிலிருந்து சராசரியின் வர்க்கத்தைக் கழித்துக் கிடைப்பது. அதன் குறையற்ற வர்க்கமூலமே திட்ட விலக்கம்."
+          },
+          "math": {
+            "latex": "\\sigma^2=\\dfrac{140}{7}-\\left(\\dfrac{28}{7}\\right)^2=20-16=4",
+            "fallback": "σ² = 140/7 − (28/7)² = 4"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\sigma=2",
+        "fallback": "σ = 2"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 81,
+      "printedPage": 5,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "2",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q14": {
+    "question": {
+      "en": "The probability of a red marble selected at random from a jar containing p red, q blue and r green marbles is :",
+      "ta": "p சிவப்பு, q நீல மற்றும் r பச்சை நிறக் கூழாங்கற்கள் உள்ள ஒரு குடுவையில் இருந்து ஒரு சிவப்பு கூழாங்கல் எடுப்பதற்கான நிகழ்தகவானது :",
+      "notation": [],
+      "options": [
+        {
+          "latex": "\\dfrac{q}{p+q+r}",
+          "fallback": "(q)/(p+q+r)"
+        },
+        {
+          "latex": "\\dfrac{p}{p+q+r}",
+          "fallback": "(p)/(p+q+r)"
+        },
+        {
+          "latex": "\\dfrac{p+q}{p+q+r}",
+          "fallback": "(p+q)/(p+q+r)"
+        },
+        {
+          "latex": "\\dfrac{p+r}{p+q+r}",
+          "fallback": "(p+r)/(p+q+r)"
+        }
+      ],
+      "correctOption": 1,
+      "hint": {
+        "en": "Count every colour in the denominator but only the favourable colour in the numerator.",
+        "ta": "பகுதியில் எல்லா நிறங்களின் எண்ணிக்கைகளையும் தொகுதியில் சாதகமான நிறத்தின் எண்ணிக்கையை மட்டும் கொள்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "In a nonempty jar, each marble is equally likely to be drawn. Divide the count of red marbles by the total count.",
+            "ta": "குடுவை காலியாக இல்லை. ஒவ்வொரு கல்லுக்கும் சம வாய்ப்புள்ளதால் சிவப்புக் கற்களின் எண்ணிக்கையை மொத்தக் கற்களின் எண்ணிக்கையால் வகுக்கவும்."
+          },
+          "math": {
+            "latex": "N=p+q+r>0,\\quad P=\\dfrac pN",
+            "fallback": "N = p + q + r > 0, P = p/N"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\dfrac{p}{p+q+r}",
+        "fallback": "p/(p+q+r)"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 81,
+      "printedPage": 5,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "p/(p+q+r), p+q+r>0",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q22": {
+    "question": {
+      "en": "D and E are respectively the points on the sides AB and AC of a {{0}} such that AB=5.6 cm, AD=1.4 cm, AC=7.2 cm and AE=1.8 cm, show that {{1}}.",
+      "ta": "{{0}} -யின் பக்கங்கள் AB மற்றும் AC -ல் அமைந்த புள்ளிகள் முறையே D மற்றும் E. மேலும் AB=5.6 செ.மீ, AD=1.4 செ.மீ, AC=7.2 செ.மீ மற்றும் AE=1.8 செ.மீ எனில், {{1}} எனக் காட்டுக.",
+      "notation": [
+        {
+          "latex": "\\triangle ABC",
+          "fallback": "△ABC"
+        },
+        {
+          "latex": "DE\\parallel BC",
+          "fallback": "DE ∥ BC"
+        }
+      ],
+      "hint": {
+        "en": "Compare the fractions AD/AB and AE/AC cut off from the same vertex.",
+        "ta": "ஒரே முனையிலிருந்து அமைந்த AD, AB மற்றும் AE, AC ஆகியவற்றின் விகிதங்களை ஒப்பிடுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Compare the fraction of each side cut off from vertex A.",
+            "ta": "A முனையிலிருந்து இரு பக்கங்களிலும் அமைந்துள்ள பகுதிகளின் விகிதங்களை ஒப்பிடுக."
+          },
+          "math": {
+            "latex": "\\dfrac{AD}{AB}=\\dfrac{1.4}{5.6}=\\dfrac14,\\quad\\dfrac{AE}{AC}=\\dfrac{1.8}{7.2}=\\dfrac14",
+            "fallback": "AD/AB = 1.4/5.6 = 1/4 and AE/AC = 1.8/7.2 = 1/4"
+          }
+        },
+        {
+          "text": {
+            "en": "Both sides are divided in the same ratio. The converse of the basic proportionality theorem makes the joining line parallel to the third side.",
+            "ta": "இரு பக்கங்களும் ஒரே விகிதத்தில் பிரிக்கப்படுகின்றன. அடிப்படை விகிதசமத் தேற்றத்தின் மறுதலைப்படி பிரிப்புப் புள்ளிகளை இணைக்கும் கோடு மூன்றாம் பக்கத்திற்கு இணை."
+          },
+          "math": {
+            "latex": "AD:DB=AE:EC=1:3",
+            "fallback": "AD : DB = AE : EC = 1 : 3"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "DE\\parallel BC",
+        "fallback": "DE ∥ BC"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 83,
+      "printedPage": 7,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "(1/3, 1/3)",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q23": {
+    "question": {
+      "en": "Find the slope of a line joining the points {{0}} and {{1}}.",
+      "ta": "{{0}} மற்றும் {{1}} ஆகிய புள்ளிகளை இணைக்கும் நேர்க்கோட்டின் சாய்வைக் காண்க.",
+      "notation": [
+        {
+          "latex": "(14,10)",
+          "fallback": "(14,10)"
+        },
+        {
+          "latex": "(14,-6)",
+          "fallback": "(14,-6)"
+        }
+      ],
+      "hint": {
+        "en": "Inspect the change in x before dividing the change in y by it.",
+        "ta": "y ஆயத்தின் மாற்றத்தை வகுக்குமுன் x ஆயத்தின் மாற்றத்தைப் பாருங்கள்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The two x-coordinates agree. Their difference is zero, so division in the slope formula is undefined. The joining line is vertical.",
+            "ta": "இரு புள்ளிகளின் x ஆயங்களும் சமம். அவற்றின் வித்தியாசம் பூஜ்ஜியம். சாய்வுச் சூத்திரத்தில் பூஜ்ஜியத்தால் வகுக்க இயலாததால் சாய்வு வரையறுக்கப்படவில்லை. இது ஒரு செங்குத்துக் கோடு."
+          },
+          "math": {
+            "latex": "m=\\dfrac{-6-10}{14-14}=\\dfrac{-16}{0}",
+            "fallback": "m would require division of −16 by zero"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "x=14,\\quad m\\notin\\mathbb R",
+        "fallback": "x = 14, slope undefined"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 83,
+      "printedPage": 7,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "undefined (vertical line)",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q24": {
+    "question": {
+      "en": "Find the equation of a straight line whose intercepts on the x and y axes are 4 and −6 respectively.",
+      "ta": "4 மற்றும் −6 -ஐ முறையே x மற்றும் y அச்சுகளின் வெட்டுத்துண்டுகளாக கொண்ட நேர்க்கோட்டின் சமன்பாட்டைக் காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "Use the signed y-intercept in the intercept form of a line.",
+        "ta": "கோட்டின் வெட்டுத்துண்டு வடிவத்தில் y வெட்டுத்துண்டின் குறியைக் கவனிக்கவும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "In intercept form divide x and y by their respective signed intercepts. Multiply through by 12 to clear the denominators.",
+            "ta": "வெட்டுத்துண்டு வடிவத்தில் x, y ஐ அவற்றின் குறியுடன் கூடிய வெட்டுத்துண்டுகளால் முறையே வகுக்கவும். பகுதிகளை நீக்க 12 ஆல் பெருக்குக."
+          },
+          "math": {
+            "latex": "\\dfrac x4+\\dfrac y{-6}=1\\implies3x-2y=12",
+            "fallback": "x/4 + y/(−6) = 1 gives 3x−2y = 12"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "3x-2y-12=0",
+        "fallback": "3x-2y-12=0"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 83,
+      "printedPage": 7,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "3*x - 2*y - 12",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q25": {
+    "question": {
+      "en": "Prove that {{0}}.",
+      "ta": "{{0}} என்பதை நிரூபிக்கவும்.",
+      "notation": [
+        {
+          "latex": "\\sqrt{\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}}=\\operatorname{cosec}\\theta+\\cot\\theta",
+          "fallback": "√((1+cos θ)/(1−cos θ)) = cosec θ + cot θ"
+        }
+      ],
+      "hint": {
+        "en": "The principal square root is nonnegative. Check the sign of the other side before concluding.",
+        "ta": "முதன்மை வர்க்கமூலம் குறையற்றது. முடிவு காணுமுன் வலப்பக்கத்தின் குறியைச் சரிபார்க்கவும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Both sides are defined together when sin θ is nonzero. Multiply the fraction by (1+cos θ)/(1+cos θ) and use the Pythagorean identity.",
+            "ta": "sin θ பூஜ்ஜியமற்றபோது இரு பக்கங்களும் வரையறுக்கப்படும். பின்னத்தின் தொகுதியையும் பகுதியையும் 1+cos θ ஆல் பெருக்கி முற்றொருமையைப் பயன்படுத்துக."
+          },
+          "math": {
+            "latex": "\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}=\\dfrac{(1+\\cos\\theta)^2}{\\sin^2\\theta}",
+            "fallback": "(1+cos θ)/(1−cos θ) = (1+cos θ)²/sin² θ"
+          }
+        },
+        {
+          "text": {
+            "en": "The principal square root is nonnegative. Here 1+cos θ is positive, so the proposed equality holds for positive sine, including acute angles. At 270° the left side is 1 and the right side is −1.",
+            "ta": "முதன்மை வர்க்கமூலம் குறையற்றது. இங்கு 1+cos θ மிகை என்பதால் sin θ மிகையாக உள்ள கோணங்களுக்கு (குறுங்கோணங்கள் உட்பட) கொடுத்த சமன்பாடு பொருந்தும். 270° இல் இடப்பக்கம் 1, வலப்பக்கம் −1."
+          },
+          "math": {
+            "latex": "\\left\\lvert\\dfrac{1+\\cos\\theta}{\\sin\\theta}\\right\\rvert=\\left\\lvert\\operatorname{cosec}\\theta+\\cot\\theta\\right\\rvert",
+            "fallback": "abs((1+cos θ)/sin θ) = abs(cosec θ + cot θ)"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\sin\\theta>0\\implies\\sqrt{\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}}=\\operatorname{cosec}\\theta+\\cot\\theta",
+        "fallback": "The stated equality holds for sin θ > 0"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 83,
+      "printedPage": 7,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Equality where sin(theta)>0; both sides are defined when sin(theta)≠0",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q26": {
+    "question": {
+      "en": "Find the Standard Deviation of first 21 natural numbers.",
+      "ta": "முதல் 21 இயல் எண்களின் திட்ட விலக்கத்தைக் காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "Pair the first and last natural numbers to see the mean, then use the sum of squares.",
+        "ta": "சராசரியைக் காண முதல் எண்ணையும் கடைசி எண்ணையும் இணைத்துப் பாருங்கள். பின் வர்க்கங்களின் கூடுதலைப் பயன்படுத்துக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The numbers run from 1 to 21. Symmetric pairs sum to 22, so the mean is 11. Use the sum of squares formula.",
+            "ta": "1 முதல் 21 வரை இரு முனைகளிலிருந்து இணையாக எடுக்கப்படும் எண்களின் கூடுதல் 22. எனவே சராசரி 11. வர்க்கங்களின் கூடுதல் சூத்திரத்தைப் பயன்படுத்துக."
+          },
+          "math": {
+            "latex": "\\sum_{k=1}^{21}k^2=\\dfrac{21(22)(43)}6=3311",
+            "fallback": "sum of squares = 21 × 22 × 43/6 = 3311"
+          }
+        },
+        {
+          "text": {
+            "en": "Subtract the squared mean from the mean square and take the positive square root.",
+            "ta": "வர்க்கங்களின் சராசரியிலிருந்து சராசரியின் வர்க்கத்தைக் கழித்து நேர்ம வர்க்கமூலம் எடுக்கவும்."
+          },
+          "math": {
+            "latex": "\\sigma^2=\\dfrac{3311}{21}-121=\\dfrac{110}{3}",
+            "fallback": "σ² = 3311/21 − 121 = 110/3"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\sigma=\\sqrt{\\dfrac{110}{3}}",
+        "fallback": "σ = √(110/3)"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 83,
+      "printedPage": 7,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "sqrt(330)/3",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q27": {
+    "question": {
+      "en": "A die is rolled and a coin is tossed simultaneously. Find the Probability that the die shows an odd number and the coin shows a head.",
+      "ta": "ஒரு பகடை உருட்டப்படும் அதே நேரத்தில் ஒரு நாணயமும் சுண்டப்படுகிறது. பகடையில் ஒற்றைப்படை எண் கிடைப்பதற்கும், நாணயத்தில் தலை கிடைப்பதற்குமான நிகழ்தகவைக் காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "Count outcomes on the die and on the coin as independent trials.",
+        "ta": "பகடை, நாணயம் ஆகியவற்றின் விளைவுகளைச் சார்பற்ற சோதனைகளாகக் கணக்கிடுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "A fair die has three odd faces (1, 3, 5) out of six. A fair coin has one head among its two outcomes. Since the trials are independent, multiply the two probabilities.",
+            "ta": "சீரான பகடையின் ஆறு முகங்களில் 1, 3, 5 ஆகிய மூன்று முகங்கள் ஒற்றைப்படை எண்கள். சீரான நாணயத்தின் இரு விளைவுகளில் ஒன்று தலை. இரு நிகழ்ச்சிகளும் சார்பற்றவை என்பதால் நிகழ்தகவுகளைப் பெருக்குக."
+          },
+          "math": {
+            "latex": "P=\\dfrac36\\times\\dfrac12=\\dfrac3{12}",
+            "fallback": "P = 3/6 × 1/2 = 3/12"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\dfrac14",
+        "fallback": "1/4"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 83,
+      "printedPage": 7,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "1/4",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q28": {
+    "question": {
+      "en": "Find the ratio of the volume of a cube to that of a largest sphere which exactly fits into the cube.",
+      "ta": "ஒரு கனச்சதுரத்தின் கன அளவிற்கும், அக்கனச்சதுரத்தினுள் சரியாக பொருந்தும் ஒரு மிகப்பெரிய கோளத்தின் கன அளவிற்கும் உள்ள விகிதம் காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "Relate the diameter of the largest sphere to an edge of the enclosing cube.",
+        "ta": "உள்ளடங்கும் மிகப்பெரிய கோளத்தின் விட்டத்தைக் கனச்சதுரத்தின் விளிம்புடன் ஒப்பிடுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The sphere touches both faces in each direction. Thus the cube edge is the diameter 2r. Divide the two volumes by their common factor r³.",
+            "ta": "கோளம் எதிரெதிர் முகங்களைத் தொடுவதால் கனச்சதுரத்தின் விளிம்பு கோளத்தின் விட்டம் 2r ஆகும். கன அளவுகளின் விகிதத்தில் பொதுக் காரணி r³ நீங்கும்."
+          },
+          "math": {
+            "latex": "(2r)^3:\\dfrac43\\pi r^3=8:\\dfrac{4\\pi}{3}",
+            "fallback": "(2r)³ : (4/3)πr³ = 8 : 4π/3"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "6:\\pi",
+        "fallback": "6 : π"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 83,
+      "printedPage": 7,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "6/pi",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q34": {
+    "question": {
+      "en": "Show that the angle bisectors of a triangle are concurrent.",
+      "ta": "ஒரு முக்கோணத்தின் கோண இருசமவெட்டிகள் ஒரு புள்ளியின் வழியாகச் செல்லும் எனக் காட்டுக.",
+      "notation": [],
+      "hint": {
+        "en": "A point on an internal angle bisector has equal perpendicular distances to its two sides.",
+        "ta": "உள்கோண இருசமவெட்டியின் மீதுள்ள புள்ளியிலிருந்து இரு பக்கங்களுக்கும் செங்குத்துத் தொலைவுகள் சமம்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Let the internal bisectors at A and B meet at I inside triangle ABC. Drop perpendiculars from I to AB, BC and CA, with feet U, V and W respectively.",
+            "ta": "ABC முக்கோணத்தின் A, B உள்கோண இருசமவெட்டிகள் முக்கோணத்தின் உள்ளே I இல் சந்திக்கட்டும். I இலிருந்து AB, BC, CA மீது வரையப்படும் செங்குத்துகளின் அடிகள் முறையே U, V, W என்க."
+          },
+          "math": {
+            "latex": "IU\\perp AB,\\quad IV\\perp BC,\\quad IW\\perp CA",
+            "fallback": "IU ⟂ AB, IV ⟂ BC, IW ⟂ CA"
+          }
+        },
+        {
+          "text": {
+            "en": "A point on an angle bisector is equidistant from its two sides. Applying this at A gives IU=IW, and at B gives IU=IV. Hence I is equally distant from CA and CB.",
+            "ta": "ஒரு கோணத்தின் இருசமவெட்டியில் உள்ள புள்ளியிலிருந்து அக்கோணத்தின் இரு பக்கங்களுக்கும் செங்குத்துத் தொலைவுகள் சமம். A இல் IU=IW; B இல் IU=IV. எனவே I இலிருந்து CA, CB இற்கான தொலைவுகள் சமம்."
+          },
+          "math": {
+            "latex": "IW=IU=IV",
+            "fallback": "IW = IU = IV"
+          }
+        },
+        {
+          "text": {
+            "en": "The right triangles CIW and CIV have common hypotenuse CI and equal legs IW and IV. They are congruent by RHS. Thus CI also bisects the interior angle at C; all three bisectors meet at I.",
+            "ta": "CIW, CIV செங்கோண முக்கோணங்களில் CI பொதுக் கர்ணம்; IW, IV சமப் பக்கங்கள். செங்கோணம்–கர்ணம்–பக்கம் விதிப்படி அவை சர்வசமம். எனவே CI உள்கோணம் C ஐ இருசமமாகப் பிரிக்கிறது. மூன்று இருசமவெட்டிகளும் I இல் சந்திக்கின்றன."
+          },
+          "math": {
+            "latex": "\\angle WCI=\\angle ICV",
+            "fallback": "∠WCI = ∠ICV"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "I\\in AI\\cap BI\\cap CI",
+        "fallback": "I is the common point of the three internal bisectors"
+      },
+      "figure": {
+        "file": "figures/concurrent-bisectors.svg",
+        "caption": {
+          "en": "The internal bisectors meet at I",
+          "ta": "உள்கோண இருசமவெட்டிகள் I இல் சந்திக்கின்றன"
+        },
+        "alt": {
+          "en": "The angle bisectors from A, B, C meet at I. The perpendicular feet from I to AB, BC and CA are U, V and W.",
+          "ta": "A, B, C இலிருந்து வரையும் கோண இருசமவெட்டிகள் I இல் சந்திக்கின்றன. I இலிருந்து AB, BC, CA மீதான செங்குத்துகளின் அடிகள் U, V, W."
+        }
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 85,
+      "printedPage": 9,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Ceva: (AB/AC)(BC/BA)(CA/CB)=1",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q35": {
+    "question": {
+      "en": "Find the area of the quadrilateral formed by the points {{0}}, {{1}}, {{2}} and {{3}}.",
+      "ta": "{{0}}, {{1}}, {{2}} மற்றும் {{3}} ஆகிய புள்ளிகளை முனைகளாகக் கொண்ட நாற்கரத்தின் பரப்பைக் காண்க.",
+      "notation": [
+        {
+          "latex": "(8,6)",
+          "fallback": "(8,6)"
+        },
+        {
+          "latex": "(5,11)",
+          "fallback": "(5,11)"
+        },
+        {
+          "latex": "(-5,12)",
+          "fallback": "(-5,12)"
+        },
+        {
+          "latex": "(-4,3)",
+          "fallback": "(-4,3)"
+        }
+      ],
+      "hint": {
+        "en": "Use the given boundary order and repeat the first point after the last.",
+        "ta": "கொடுத்த சுற்று வரிசையைப் பயன்படுத்திக் கடைசிப் புள்ளிக்குப் பின் முதல் புள்ளியை மீண்டும் எழுதுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Use the vertices in their given boundary order, returning to the first. Sum each x-coordinate times the next y-coordinate.",
+            "ta": "சுற்று வரிசையில் கொடுத்த முனைகளை எடுத்துக்கொண்டு முடிவில் முதல் முனைக்குத் திரும்புக. ஒவ்வொரு x ஆயத்தையும் அடுத்த y ஆயத்தால் பெருக்கிக் கூட்டுக."
+          },
+          "math": {
+            "latex": "S_1=8(11)+5(12)-5(3)-4(6)=109",
+            "fallback": "S₁ = 88 + 60 − 15 − 24 = 109"
+          }
+        },
+        {
+          "text": {
+            "en": "Sum each y-coordinate times the next x-coordinate. The shoelace formula takes half the absolute difference.",
+            "ta": "ஒவ்வொரு y ஆயத்தையும் அடுத்த x ஆயத்தால் பெருக்கிக் கூட்டுக. இரு கூடுதல்களின் வித்தியாசத்தின் தனிமதிப்பில் பாதியே பரப்பு."
+          },
+          "math": {
+            "latex": "S_2=6(5)+11(-5)+12(-4)+3(8)=-49",
+            "fallback": "S₂ = 30 − 55 − 48 + 24 = −49"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "A=\\tfrac12\\lvert109-(-49)\\rvert=79\\,\\mathrm{units}^2",
+        "fallback": "Area = ½ × abs(109−(−49)) = 79 square units"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 85,
+      "printedPage": 9,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "79",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q36": {
+    "question": {
+      "en": "{{0}}, {{1}} and {{2}} are the vertices of {{3}}. Find the equation of the altitude through A.",
+      "ta": "{{3}} -யின் முனைகள் {{0}}, {{1}} மற்றும் {{2}} எனில், முனை A-யிலிருந்து வரையப்படும் குத்துக்கோட்டின் சமன்பாட்டைக் காண்க.",
+      "notation": [
+        {
+          "latex": "A(-3,0)",
+          "fallback": "A(-3,0)"
+        },
+        {
+          "latex": "B(10,-2)",
+          "fallback": "B(10,-2)"
+        },
+        {
+          "latex": "C(12,3)",
+          "fallback": "C(12,3)"
+        },
+        {
+          "latex": "\\triangle ABC",
+          "fallback": "△ABC"
+        }
+      ],
+      "hint": {
+        "en": "Find the slope of BC; the altitude through A is perpendicular to BC.",
+        "ta": "BC இன் சாய்வைக் காண்க. A வழி குத்துக்கோடு BC இற்குச் செங்குத்து."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The altitude through A is perpendicular to BC. Compute the slope of BC, then take its negative reciprocal.",
+            "ta": "A வழியாகச் செல்லும் குத்துக்கோடு BC இற்குச் செங்குத்து. BC இன் சாய்வைக் கண்டு அதன் எதிர்மறைத் தலைகீழ் மதிப்பை எடுக்கவும்."
+          },
+          "math": {
+            "latex": "m_{BC}=\\dfrac{3-(-2)}{12-10}=\\dfrac52,\\quad m_\\perp=-\\dfrac25",
+            "fallback": "mBC = 5/2, perpendicular slope = −2/5"
+          }
+        },
+        {
+          "text": {
+            "en": "Use the point-slope form at A. Multiply by 5, expand and collect all terms.",
+            "ta": "A ஐக் கொண்டு புள்ளி–சாய்வு வடிவத்தை எழுதுக. 5 ஆல் பெருக்கி, அனைத்து உறுப்புகளையும் ஒரே பக்கத்தில் கொண்டுவருக."
+          },
+          "math": {
+            "latex": "y-0=-\\dfrac25(x+3)\\implies5y=-2x-6",
+            "fallback": "y = (−2/5)(x+3), so 5y = −2x−6"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "2x+5y+6=0",
+        "fallback": "2x+5y+6=0"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 85,
+      "printedPage": 9,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "2*x + 5*y + 6",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q37": {
+    "question": {
+      "en": "Two ships are sailing in the sea on either sides of a lighthouse. The angle of elevation of the top of the lighthouse as observed from the ships are 30° and 45° respectively. If the lighthouse is 200 m high, find the distance between two ships. ({{0}})",
+      "ta": "இரு கப்பல்கள் கலங்கரை விளக்கத்தின் இரு பக்கங்களிலும் கடலில் பயணம் செய்கின்றன. இரு கப்பல்களிலிருந்து கலங்கரை விளக்கத்தின் உச்சியின் ஏற்றக் கோணங்கள் முறையே 30° மற்றும் 45° ஆகும். கலங்கரை விளக்கத்தின் உயரம் 200 மீ எனில், இரு கப்பல்களுக்கு இடையே உள்ள தொலைவைக் காண்க. ({{0}})",
+      "notation": [
+        {
+          "latex": "\\sqrt3=1.732",
+          "fallback": "√3 = 1.732"
+        }
+      ],
+      "hint": {
+        "en": "Sketch the ships on opposite sides before deciding how to combine the horizontal distances.",
+        "ta": "கிடைமட்டத் தொலைவுகளை எவ்வாறு இணைப்பது எனத் தீர்மானிக்குமுன் எதிரெதிர்ப் பக்கங்களில் கப்பல்களைக் குறிக்கவும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Let u and v be the horizontal distances to the foot of the lighthouse on opposite sides. For each right triangle, tangent equals height divided by horizontal distance.",
+            "ta": "கலங்கரை விளக்கத்தின் அடியிலிருந்து எதிரெதிர்ப் பக்கங்களில் உள்ள கப்பல்களின் தொலைவுகள் u, v என்க. ஒவ்வொரு செங்கோண முக்கோணத்திலும் ஏற்றக்கோணத்தின் டான்ஜென்ட் மதிப்பு உயரத்திற்கும் கிடைமட்டத் தொலைவிற்கும் உள்ள விகிதம்."
+          },
+          "math": {
+            "latex": "\\tan30^\\circ=\\dfrac{200}{u},\\quad\\tan45^\\circ=\\dfrac{200}{v}",
+            "fallback": "tan 30° = 200/u and tan 45° = 200/v"
+          }
+        },
+        {
+          "text": {
+            "en": "Use the standard tangent values and solve for each distance.",
+            "ta": "இக்கோணங்களுக்கான டான்ஜென்ட் மதிப்புகளைப் பிரதியிட்டு தொலைவுகளைக் காண்க."
+          },
+          "math": {
+            "latex": "u=200\\sqrt3,\\quad v=200",
+            "fallback": "u = 200√3, v = 200"
+          }
+        },
+        {
+          "text": {
+            "en": "The foot lies between the ships, so add the distances. Use the given approximation for the square root.",
+            "ta": "விளக்கத்தின் அடி இரு கப்பல்களுக்கும் இடையில் உள்ளது. எனவே தொலைவுகளைக் கூட்டுக. கொடுத்த வர்க்கமூலத் தோராய மதிப்பைப் பயன்படுத்துக."
+          },
+          "math": {
+            "latex": "u+v=200(1+\\sqrt3)\\approx200(2.732)",
+            "fallback": "u + v = 200(1+√3) ≈ 200 × 2.732"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "200(1+\\sqrt3)\\,\\mathrm m\\approx546.4\\,\\mathrm m",
+        "fallback": "200(1+√3) m ≈ 546.4 m"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 85,
+      "printedPage": 9,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "200 + 200*sqrt(3)",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q38": {
+    "question": {
+      "en": "A garden roller whose length is 3 m long and whose diameter is 2.8 m is rolled to level a garden. How much area will it cover in 8 revolutions ?",
+      "ta": "நீளம் 3 மீ மற்றும் விட்டம் 2.8 மீ உடைய ஒரு சமன்படுத்தும் உருளையைக் கொண்டு ஒரு தோட்டம் சமன்படுத்தப்படுகிறது. 8 சுற்றுகளில் எவ்வளவு பரப்பை உருளை சமன் செய்யும் ?",
+      "notation": [],
+      "hint": {
+        "en": "One turn covers a rectangular strip whose length is the roller circumference.",
+        "ta": "ஒரு சுற்றில் சமன்படும் செவ்வகப் பகுதியின் ஒரு பக்கம் உருளையின் அடிவட்டச் சுற்றளவு."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "In one full revolution the roller moves forward by the circumference of its circular end. The strip has width equal to the roller length.",
+            "ta": "ஒரு முழுச் சுற்றில் உருளை அதன் அடிவட்டச் சுற்றளவுக்குச் சமமான தொலைவு நகரும். சமன்படுத்தப்படும் செவ்வகப் பகுதியின் அகலம் உருளையின் நீளம்."
+          },
+          "math": {
+            "latex": "A_1=\\pi dL=\\pi(2.8)(3)=8.4\\pi\\,\\mathrm m^2",
+            "fallback": "one revolution = π × 2.8 × 3 = 8.4π m²"
+          }
+        },
+        {
+          "text": {
+            "en": "Multiply by 8 for eight revolutions without overlap. Using 22/7 for π gives approximately 211.2 square metres.",
+            "ta": "ஒன்றன்மேல் ஒன்று படியாமல் எட்டுச் சுற்றுகள் உருட்டும்போது ஒரு சுற்றின் பரப்பை 8 ஆல் பெருக்குக. π இற்கு 22/7 எனக் கொண்டால் சுமார் 211.2 சதுர மீட்டர்."
+          },
+          "math": {
+            "latex": "A=8(8.4\\pi)=67.2\\pi",
+            "fallback": "A = 8 × 8.4π = 67.2π"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "67.2\\pi\\,\\mathrm m^2",
+        "fallback": "67.2π m²"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 85,
+      "printedPage": 9,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "1056/5",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q39": {
+    "question": {
+      "en": "A solid right circular cone of diameter 14 cm and height 8 cm is melted to form a hollow sphere. If the external diameter of the sphere is 10 cm, find the internal diameter.",
+      "ta": "விட்டம் 14 செ.மீ, உயரம் 8 செ.மீ உடைய ஒரு திண்ம நேர்வட்டக் கூம்பு ஓர் உள்ளீடற்ற கோளமாக உருமாற்றப்படுகிறது. கோளத்தின் வெளிவிட்டம் 10 செ.மீ எனில், உள்விட்டத்தைக் காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "Use outer sphere volume minus inner sphere volume for the metal in the shell.",
+        "ta": "உலோகத்தின் கன அளவைக் காண வெளிக்கோளக் கன அளவிலிருந்து உட்கோளக் கன அளவைக் கழிக்கவும்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The cone radius is 7 cm and the outer sphere radius is 5 cm. Let the inner sphere radius be r. The metal occupies the difference between the outer and inner sphere volumes.",
+            "ta": "கூம்பின் ஆரம் 7 செ.மீ., கோளத்தின் வெளி ஆரம் 5 செ.மீ. உள் ஆரம் r என்க. வெளிக்கோளம், உட்கோளம் ஆகியவற்றின் கன அளவுகளின் வித்தியாசமே உலோகத்தின் கன அளவு."
+          },
+          "math": {
+            "latex": "\\dfrac13\\pi(7)^2(8)=\\dfrac43\\pi(5^3-r^3)",
+            "fallback": "π × 7² × 8/3 = 4π(5³−r³)/3"
+          }
+        },
+        {
+          "text": {
+            "en": "Cancel π/3 and isolate the cube of the inner radius. Take the positive cube root and double it for the diameter.",
+            "ta": "π/3 ஐ நீக்கி உள் ஆரத்தின் கனத்தைத் தனிப்படுத்துக. நேர்மக் கனமூலம் ஆரத்தைத் தரும்; விட்டம் அதன் இரு மடங்கு."
+          },
+          "math": {
+            "latex": "392=4(125-r^3)\\implies r^3=27\\implies r=3",
+            "fallback": "392 = 4(125−r³), r³ = 27, r = 3"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "d=2r=6\\,\\mathrm{cm}",
+        "fallback": "d = 2r = 6 cm"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 85,
+      "printedPage": 9,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "6",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q40": {
+    "question": {
+      "en": "Find the coefficient of variation of 24, 26, 33, 37, 29, 31.",
+      "ta": "24, 26, 33, 37, 29, 31 ஆகியவற்றின் மாறுபாட்டுக் கெழுவைக் காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "Express each observation as a deviation from the mean before summing squares.",
+        "ta": "வர்க்கங்களைக் கூட்டுமுன் ஒவ்வொரு மதிப்பின் சராசரியிலிருந்து விலக்கத்தைக் காண்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The sum is 180, so the mean of the six observations is 30. Their deviations from 30 are −6, −4, 3, 7, −1 and 1.",
+            "ta": "ஆறு மதிப்புகளின் கூடுதல் 180. எனவே சராசரி 30. இச்சராசரியிலிருந்து விலக்கங்கள் முறையே −6, −4, 3, 7, −1, 1."
+          },
+          "math": {
+            "latex": "\\bar x=\\dfrac{180}6=30",
+            "fallback": "mean = 180/6 = 30"
+          }
+        },
+        {
+          "text": {
+            "en": "Square the deviations, add them and divide by six for the variance. Take the positive square root to get the standard deviation.",
+            "ta": "விலக்கங்களை வர்க்கப்படுத்திக் கூட்டி ஆறால் வகுக்கவும். கிடைக்கும் மதிப்பின் நேர்ம வர்க்கமூலம் திட்ட விலக்கம்."
+          },
+          "math": {
+            "latex": "\\sigma=\\sqrt{\\dfrac{36+16+9+49+1+1}6}=\\sqrt{\\dfrac{56}3}",
+            "fallback": "σ = √((36+16+9+49+1+1)/6) = √(56/3)"
+          }
+        },
+        {
+          "text": {
+            "en": "Express the standard deviation as a percentage of the mean.",
+            "ta": "திட்ட விலக்கத்தைச் சராசரியால் வகுத்து நூறால் பெருக்கினால் மாறுபாட்டுக் கெழு கிடைக்கும்."
+          },
+          "math": {
+            "latex": "CV=\\dfrac{\\sigma}{\\bar x}\\times100=\\dfrac{20\\sqrt{42}}9\\%",
+            "fallback": "CV = (σ/mean) × 100 = (20√42/9)%"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "CV\\approx14.40\\%",
+        "fallback": "CV ≈ 14.40%"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 86,
+      "printedPage": 10,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "20*sqrt(42)/9",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q41": {
+    "question": {
+      "en": "Two dice are rolled together. Find the Probability of getting a doublet or sum of faces as 4.",
+      "ta": "இரண்டு பகடைகள் உருட்டப்படுகின்றன. இரண்டு முக மதிப்புகளும் சமமாக இருக்க அல்லது முக மதிப்புகளின் கூடுதல் 4 ஆக இருப்பதற்கான நிகழ்தகவைக் காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "List the pairs summing to four and check which are already doublets.",
+        "ta": "கூடுதல் நான்கு தரும் சோடிகளை எழுதி அவற்றில் முக மதிப்புகள் சமமாக உள்ள சோடியைக் கண்டறிக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "For two independent fair dice there are 36 equally likely ordered pairs. Six are doublets, from (1,1) through (6,6).",
+            "ta": "சார்பற்ற இரு சீரான பகடைகளுக்கு 36 சமவாய்ப்பு வரிசைச் சோடிகள் உள்ளன. (1,1) முதல் (6,6) வரை இரு முக மதிப்புகளும் சமமாக உள்ள சோடிகள் ஆறு."
+          },
+          "math": {
+            "latex": "n(S)=6^2=36,\\quad n(D)=6",
+            "fallback": "36 outcomes, 6 doublets"
+          }
+        },
+        {
+          "text": {
+            "en": "Three pairs sum to four. Only (2,2) is also a doublet, so subtract it once in the union count.",
+            "ta": "கூடுதல் 4 தரும் சோடிகள் மூன்று. அவற்றில் (2,2) மட்டுமே சம முக மதிப்புகளைக் கொண்டது. எனவே ஒன்றிப்பில் இதை ஒரு முறை கழிக்கவும்."
+          },
+          "math": {
+            "latex": "T=\\{(1,3),(2,2),(3,1)\\},\\quad n(D\\cup T)=6+3-1=8",
+            "fallback": "T = {(1,3),(2,2),(3,1)}, favourable = 6+3−1 = 8"
+          }
+        },
+        {
+          "text": {
+            "en": "Divide the eight favourable outcomes by all 36 outcomes.",
+            "ta": "எட்டு சாதக விளைவுகளின் எண்ணிக்கையை மொத்தம் 36 விளைவுகளின் எண்ணிக்கையால் வகுக்கவும்."
+          },
+          "math": {
+            "latex": "P(D\\cup T)=\\dfrac8{36}",
+            "fallback": "P(D ∪ T) = 8/36"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\dfrac29",
+        "fallback": "2/9"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 86,
+      "printedPage": 10,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "2/9",
+      "figureRequired": false,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q43a": {
+    "question": {
+      "en": "Construct a triangle similar to a given triangle PQR with its sides equal to {{0}} of the corresponding sides of the triangle PQR. (Scale factor {{1}}).",
+      "ta": "கொடுக்கப்பட்ட முக்கோணம் PQR -க்கு ஒத்த பக்கங்களின் விகிதம் {{0}} என அமையுமாறு ஒரு வடிவொத்த முக்கோணம் வரைக. (அளவு காரணி {{1}})",
+      "notation": [
+        {
+          "latex": "\\dfrac35",
+          "fallback": "3/5"
+        },
+        {
+          "latex": "\\dfrac35<1",
+          "fallback": "3/5 < 1"
+        }
+      ],
+      "hint": {
+        "en": "Mark five equal steps on a ray from Q; a parallel line can transfer a part of that length to QR.",
+        "ta": "Q இலிருந்து ஒரு கதிரில் ஐந்து சம பகுதிகளைக் குறிக்கவும். இணைகோட்டால் அவற்றின் விகிதத்தை QR இற்கு மாற்றலாம்."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Use the given triangle PQR. From Q draw an auxiliary ray outside the triangle. Set off five equal consecutive intervals on it with a compass, ending at X₁ through X₅.",
+            "ta": "கொடுத்த PQR முக்கோணத்தில் Q இலிருந்து முக்கோணத்திற்கு வெளிப்புறமாக ஒரு துணைக் கதிர் வரைக. கவராயால் அதில் ஐந்து சம இடைவெளிகளைக் குறித்து அவற்றின் முனைகளை X₁ முதல் X₅ வரை குறிக்கவும்."
+          },
+          "math": {
+            "latex": "QX_3:QX_5=3:5",
+            "fallback": "QX₃ : QX₅ = 3 : 5"
+          }
+        },
+        {
+          "text": {
+            "en": "Join X₅R. Through X₃ draw a parallel to X₅R meeting QR at R′. Through R′ draw a parallel to RP meeting QP at P′.",
+            "ta": "X₅R ஐ இணைக்கவும். X₃ வழியாக X₅R இற்கு இணைகோடு வரைந்து அது QR ஐச் சந்திக்கும் புள்ளியை R′ என்க. R′ வழியாக RP இற்கு இணைகோடு வரைந்து அது QP ஐச் சந்திக்கும் புள்ளியை P′ என்க."
+          },
+          "math": {
+            "latex": "X_3R^\\prime\\parallel X_5R,\\quad R^\\prime P^\\prime\\parallel RP",
+            "fallback": "X₃R′ ∥ X₅R, R′P′ ∥ RP"
+          }
+        },
+        {
+          "text": {
+            "en": "By similarity of the auxiliary triangles, QR′/QR=3/5. The second parallel gives equal corresponding angles in QP′R′ and QPR, so every corresponding side has that ratio.",
+            "ta": "துணை முக்கோணங்கள் வடிவொத்தவை என்பதால் QR′/QR=3/5. இரண்டாம் இணைகோட்டால் QP′R′, QPR முக்கோணங்களின் ஒத்த கோணங்கள் சமம். ஆகவே அவற்றின் ஒவ்வோர் ஒத்த பக்கச் சோடியும் அதே விகிதத்தில் உள்ளது."
+          },
+          "math": {
+            "latex": "\\dfrac{QP^\\prime}{QP}=\\dfrac{QR^\\prime}{QR}=\\dfrac{P^\\prime R^\\prime}{PR}=\\dfrac35",
+            "fallback": "QP′/QP = QR′/QR = P′R′/PR = 3/5"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\triangle P^\\prime QR^\\prime\\sim\\triangle PQR",
+        "fallback": "△P′QR′ ∼ △PQR"
+      },
+      "figure": {
+        "file": "figures/similar-three-fifths.svg",
+        "caption": {
+          "en": "Similar triangle at three-fifths scale",
+          "ta": "ஐந்தில் மூன்று பங்கு அளவுள்ள வடிவொத்த முக்கோணம்"
+        },
+        "alt": {
+          "en": "Five equally spaced points lie on an auxiliary ray from Q. A parallel through X3 transfers the ratio to QR at R′. A parallel to RP through R′ meets QP at P′.",
+          "ta": "Q இலிருந்து வரையப்பட்ட துணைக் கதிரில் சம இடைவெளியில் ஐந்து புள்ளிகள் உள்ளன. X3 வழி வரையப்பட்ட இணைகோடு QR ஐ R′ இல் பிரிக்கிறது. R′ வழி RP இற்கு வரையப்படும் இணைகோடு QP ஐ P′ இல் சந்திக்கிறது."
+        }
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 86,
+      "printedPage": 10,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "3/5",
+      "figureRequired": true,
+      "tableRequired": false
+    }
+  },
+  "tn-g10-2026-q43b": {
+    "question": {
+      "en": "Draw a circle of diameter 6 cm from a point P, which is 8 cm. away from its centre. Draw two tangents PA and PB to the circle and measure their lengths.",
+      "ta": "6 செ.மீ விட்டமுள்ள வட்டம் வரைந்து வட்டத்தின் மையத்திலிருந்து 8 செ.மீ தொலைவில் P என்ற புள்ளியைக் குறிக்கவும். அப்புள்ளியிலிருந்து PA மற்றும் PB என்ற இரு தொடுகோடுகள் வரைந்து அவற்றின் நீளங்களை அளவிடுக.",
+      "notation": [],
+      "hint": {
+        "en": "The line to a tangent point must be perpendicular to the radius there. Recall the angle in a semicircle.",
+        "ta": "தொடுபுள்ளியில் தொடுகோடும் ஆரமும் செங்குத்து. அரைவட்டத்தில் அமையும் கோணத்தை நினைவுகூர்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Draw the given circle with centre O and radius 3 cm. Mark a point P at distance 8 cm from O and join OP.",
+            "ta": "O மையமாக 3 செ.மீ ஆரமுள்ள வட்டம் வரைக. O இலிருந்து 8 செ.மீ தொலைவில் P ஐக் குறித்து OP ஐ இணைக்கவும்."
+          },
+          "math": {
+            "latex": "OP=8\\,\\mathrm{cm}",
+            "fallback": "OP = 8 cm"
+          }
+        },
+        {
+          "text": {
+            "en": "Bisect OP at M. With M as centre and MO as radius draw the circle on diameter OP. Label its two intersections with the given circle A and B.",
+            "ta": "OP இன் நடுப்புள்ளி M ஐ அமைக்கவும். M மையமாகவும் MO ஆரமாகவும் கொண்டு OP ஐ விட்டமாகக் கொண்ட வட்டம் வரைக. அது முதல் வட்டத்தை வெட்டும் புள்ளிகளை A, B எனக் குறிக்கவும்."
+          },
+          "math": {
+            "latex": "MO=MP=\\dfrac{OP}2",
+            "fallback": "MO = MP = OP/2"
+          }
+        },
+        {
+          "text": {
+            "en": "Join PA and PB. Angles OAP and OBP lie in semicircles, so each is a right angle. Each joining line is perpendicular to the radius at its point of contact, hence tangent.",
+            "ta": "PA, PB ஐ இணைக்கவும். OAP, OBP கோணங்கள் அரைவட்டத்தில் அமைவதால் இரண்டும் செங்கோணங்கள். ஆகவே இக்கோடுகள் தொடுபுள்ளிகளில் ஆரங்களுக்குச் செங்குத்தாக உள்ள தொடுகோடுகள்."
+          },
+          "math": {
+            "latex": "OA\\perp PA,\\quad OB\\perp PB",
+            "fallback": "OA ⟂ PA, OB ⟂ PB"
+          }
+        },
+        {
+          "text": {
+            "en": "Check the length on the scale drawing. Pythagoras gives the same length for both tangent segments.",
+            "ta": "அளவுகோலால் இரு தொடுகோட்டுத் துண்டுகளின் நீளங்களை அளக்கவும். பிதாகரஸ் தேற்றத்தாலும் இரண்டிற்கும் ஒரே நீளம் கிடைக்கும்."
+          },
+          "math": {
+            "latex": "PA^2=PB^2=8^2-3^2=55",
+            "fallback": "PA² = PB² = 8² − 3² = 55"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "PA=PB=\\sqrt{55}\\,\\mathrm{cm}\\approx7.42\\,\\mathrm{cm}",
+        "fallback": "PA = PB = √55 cm ≈ 7.42 cm"
+      },
+      "figure": {
+        "file": "figures/tangent-r3-d8.svg",
+        "caption": {
+          "en": "Construction of the two tangents",
+          "ta": "இரு தொடுகோடுகளின் அமைப்பு"
+        },
+        "alt": {
+          "en": "The circle centred at O, radius 3 cm, meets the auxiliary circle of diameter OP = 8 cm at A and B. PA and PB are perpendicular to OA and OB.",
+          "ta": "O மையமாக 3 செ.மீ ஆரமுள்ள வட்டமும், 8 செ.மீ நீளமுள்ள OP ஐ விட்டமாகக் கொண்ட துணை வட்டமும் A, B இல் சந்திக்கின்றன. PA, PB முறையே OA, OB இற்குச் செங்குத்து."
+        }
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 86,
+      "printedPage": 10,
+      "paperCode": "9212",
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "sqrt(55)",
+      "figureRequired": true,
+      "tableRequired": false
+    }
+  }
+}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 450" role="img" aria-labelledby="title">
+<title id="title">f: A → B · (0,1),(1,3),(2,5),(3,7)</title>
+<rect width="340" height="450" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#205a64"/></marker></defs>
+<g font-family="system-ui,sans-serif" fill="#192b30" text-anchor="middle" font-size="14">
+<text x="79" y="19">A</text><text x="261" y="19">B</text>
+<rect x="53" y="27" width="52" height="154" rx="23" fill="#eff5f6" stroke="#68787d"/>
+<rect x="235" y="27" width="52" height="154" rx="23" fill="#eff5f6" stroke="#68787d"/>
+<text x="79" y="54">0</text><path d="M95 49 H244" fill="none" stroke="#205a64" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="79" y="76">1</text><path d="M95 71 H244" fill="none" stroke="#205a64" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="79" y="98">2</text><path d="M95 93 H244" fill="none" stroke="#205a64" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="79" y="120">3</text><path d="M95 115 H244" fill="none" stroke="#205a64" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="261" y="54">1</text>
+<text x="261" y="76">3</text>
+<text x="261" y="98">5</text>
+<text x="261" y="120">7</text>
+<text x="261" y="142">9</text>
+<path d="M55 415V243" stroke="#d5dfe0"/><text x="55" y="431">0</text>
+<path d="M119 415V243" stroke="#d5dfe0"/><text x="119" y="431">1</text>
+<path d="M183 415V243" stroke="#d5dfe0"/><text x="183" y="431">2</text>
+<path d="M247 415V243" stroke="#d5dfe0"/><text x="247" y="431">3</text>
+<path d="M51 411H247" stroke="#d5dfe0"/>
+<path d="M51 387H247" stroke="#d5dfe0"/>
+<text x="40" y="392">1</text>
+<path d="M51 363H247" stroke="#d5dfe0"/>
+<text x="40" y="368">2</text>
+<path d="M51 339H247" stroke="#d5dfe0"/>
+<text x="40" y="344">3</text>
+<path d="M51 315H247" stroke="#d5dfe0"/>
+<text x="40" y="320">4</text>
+<path d="M51 291H247" stroke="#d5dfe0"/>
+<text x="40" y="296">5</text>
+<path d="M51 267H247" stroke="#d5dfe0"/>
+<text x="40" y="272">6</text>
+<path d="M51 243H247" stroke="#d5dfe0"/>
+<text x="40" y="248">7</text>
+<path d="M55 203V411H302" fill="none" stroke="#314b54" stroke-width="2"/><text x="55" y="199">y</text><text x="317" y="415">x</text>
+<circle cx="55" cy="387" r="5" fill="#155b68" stroke="white" stroke-width="1.2"/>
+<circle cx="119" cy="339" r="5" fill="#155b68" stroke="white" stroke-width="1.2"/>
+<circle cx="183" cy="291" r="5" fill="#155b68" stroke="white" stroke-width="1.2"/>
+<circle cx="247" cy="243" r="5" fill="#155b68" stroke="white" stroke-width="1.2"/>
+</g></svg>

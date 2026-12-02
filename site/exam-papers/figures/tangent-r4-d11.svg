@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 347">
+<style>polyline,circle{fill:none;stroke-linejoin:round}.given{stroke:#28394b;stroke-width:2.2}.result{stroke:#155b74;stroke-width:3}.guide{stroke:#546579;stroke-width:1.5;stroke-dasharray:6 4}.dot{fill:#1a3441}text{font:17px Arial,sans-serif;text-anchor:middle;fill:#162a37;paint-order:stroke;stroke:white;stroke-width:4;stroke-linejoin:round}</style>
+<circle class="given" cx="134.156" cy="171.429" r="106.494"/>
+<circle class="guide" cx="280.584" cy="171.429" r="146.429"/>
+<polyline class="guide" points="134.156,171.429 427.013,171.429"/>
+<polyline class="given" points="134.156,171.429 172.881,72.226"/>
+<polyline class="result" points="172.881,72.226 427.013,171.429"/>
+<polyline class="given" points="134.156,171.429 172.881,270.632"/>
+<polyline class="result" points="172.881,270.632 427.013,171.429"/>
+<circle class="dot" cx="134.156" cy="171.429" r="3"/>
+<text x="124.156" y="190.429">O</text>
+<circle class="dot" cx="427.013" cy="171.429" r="3"/>
+<text x="437.013" y="188.429">P</text>
+<circle class="dot" cx="280.584" cy="171.429" r="3"/>
+<text x="280.584" y="192.429">M</text>
+<circle class="dot" cx="172.881" cy="72.226" r="3"/>
+<text x="172.881" y="62.226">A</text>
+<circle class="dot" cx="172.881" cy="270.632" r="3"/>
+<text x="170.881" y="291.632">B</text>
+</svg>

@@ -303,7 +303,7 @@
       },
       "intelligence": {
         "schemaVersion": "1.0.0",
-        "status": "reserved_for_v1_1",
+        "status": "published_source_index",
         "questions": [],
         "chapterMappings": [],
         "textbookExerciseRefs": [],
@@ -372,7 +372,7 @@
       },
       "intelligence": {
         "schemaVersion": "1.0.0",
-        "status": "reserved_for_v1_1",
+        "status": "published_source_index",
         "questions": [],
         "chapterMappings": [],
         "textbookExerciseRefs": [],

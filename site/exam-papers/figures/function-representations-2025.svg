@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 450" role="img" aria-labelledby="title">
+<title id="title">f: A → B · (2,0),(4,1),(6,2),(10,4),(12,5)</title>
+<rect width="340" height="450" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#205a64"/></marker></defs>
+<g font-family="system-ui,sans-serif" fill="#192b30" text-anchor="middle" font-size="14">
+<text x="79" y="19">A</text><text x="261" y="19">B</text>
+<rect x="53" y="27" width="52" height="154" rx="23" fill="#eff5f6" stroke="#68787d"/>
+<rect x="235" y="27" width="52" height="154" rx="23" fill="#eff5f6" stroke="#68787d"/>
+<text x="79" y="54">2</text><path d="M95 49 H244" fill="none" stroke="#205a64" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="79" y="76">4</text><path d="M95 71 H244" fill="none" stroke="#205a64" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="79" y="98">6</text><path d="M95 93 H244" fill="none" stroke="#205a64" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="79" y="120">10</text><path d="M95 115 H244" fill="none" stroke="#205a64" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="79" y="142">12</text><path d="M95 137 H244" fill="none" stroke="#205a64" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="261" y="54">0</text>
+<text x="261" y="76">1</text>
+<text x="261" y="98">2</text>
+<text x="261" y="120">4</text>
+<text x="261" y="142">5</text>
+<text x="261" y="164">9</text>
+<path d="M55 415V266" stroke="#d5dfe0"/><text x="55" y="431">0</text>
+<path d="M91 415V266" stroke="#d5dfe0"/><text x="91" y="431">2</text>
+<path d="M127 415V266" stroke="#d5dfe0"/><text x="127" y="431">4</text>
+<path d="M163 415V266" stroke="#d5dfe0"/><text x="163" y="431">6</text>
+<path d="M199 415V266" stroke="#d5dfe0"/><text x="199" y="431">8</text>
+<path d="M235 415V266" stroke="#d5dfe0"/><text x="235" y="431">10</text>
+<path d="M271 415V266" stroke="#d5dfe0"/><text x="271" y="431">12</text>
+<path d="M51 411H271" stroke="#d5dfe0"/>
+<path d="M51 382H271" stroke="#d5dfe0"/>
+<text x="40" y="387">1</text>
+<path d="M51 353H271" stroke="#d5dfe0"/>
+<text x="40" y="358">2</text>
+<path d="M51 324H271" stroke="#d5dfe0"/>
+<text x="40" y="329">3</text>
+<path d="M51 295H271" stroke="#d5dfe0"/>
+<text x="40" y="300">4</text>
+<path d="M51 266H271" stroke="#d5dfe0"/>
+<text x="40" y="271">5</text>
+<path d="M55 203V411H302" fill="none" stroke="#314b54" stroke-width="2"/><text x="55" y="199">y</text><text x="317" y="415">x</text>
+<circle cx="91" cy="411" r="5" fill="#155b68" stroke="white" stroke-width="1.2"/>
+<circle cx="127" cy="382" r="5" fill="#155b68" stroke="white" stroke-width="1.2"/>
+<circle cx="163" cy="353" r="5" fill="#155b68" stroke="white" stroke-width="1.2"/>
+<circle cx="235" cy="295" r="5" fill="#155b68" stroke="white" stroke-width="1.2"/>
+<circle cx="271" cy="266" r="5" fill="#155b68" stroke="white" stroke-width="1.2"/>
+</g></svg>
