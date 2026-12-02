@@ -10,6 +10,8 @@ const os = require('node:os');
 const path = require('node:path');
 const { buildCurriculumSync, verifyCurriculumSync } = require('../site/tools/build_curriculum_sync.cjs');
 
+const androidRelease = require('../site/assets/android-release-policy.js');
+const releaseVersion = require('../android/release-version.json');
 const REPO = path.resolve(__dirname, '..');
 const results = [];
 
@@ -35,7 +37,7 @@ test('Application identity & Capacitor configuration (Sections 3, 4)', () => {
   assert.equal(cfg.android.webContentsDebuggingEnabled, false);
 });
 
-test('Android SDK 36 target, version 1.0.2 (code 3), and 16 KB page-size compatibility (Section 15)', () => {
+test('Android SDK 36 target, shared release version, and 16 KB page-size compatibility (Section 15)', () => {
   const vars = fs.readFileSync(path.join(REPO, 'android/variables.gradle'), 'utf8');
   assert.match(vars, /compileSdkVersion\s*=\s*36/);
   assert.match(vars, /targetSdkVersion\s*=\s*36/);
@@ -44,12 +46,15 @@ test('Android SDK 36 target, version 1.0.2 (code 3), and 16 KB page-size compati
   const gradle = fs.readFileSync(path.join(REPO, 'android/app/build.gradle'), 'utf8');
   assert.match(gradle, /applicationId\s+"in\.samacheermaths\.app"/);
   assert.match(gradle, /useLegacyPackaging\s*=\s*false/);
-  assert.match(gradle, /"1\.0\.2"/);
-  assert.match(gradle, /:\s*3\)/);
+  assert.match(gradle, /release-version\.json/);
+  assert.match(gradle, /releaseVersion\.versionCode/);
+  assert.match(gradle, /releaseVersion\.versionName/);
+  assert.match(releaseVersion.versionName, /^\d+\.\d+\.\d+$/);
+  assert(releaseVersion.versionCode > 3);
   assert(!/storePassword\s+"[^"]+"/i.test(gradle), 'Hardcoded keystore password detected in build.gradle');
 
   const syncJs = fs.readFileSync(path.join(REPO, 'site/assets/curriculum-sync.js'), 'utf8');
-  assert.match(syncJs, /APP_VERSION\s*=\s*'1\.0\.2'/);
+  assert.match(syncJs, /APP_VERSION\s*=\s*document\.documentElement\.dataset\.appVersion/);
   assert.match(syncJs, /function isLocalTestRuntime\(\)/);
 
   const cfAdapt = fs.readFileSync(path.join(REPO, 'site/tools/adapt_cloudflare_release.py'), 'utf8');
@@ -106,7 +111,7 @@ test('Bilingual privacy policy & independent educational disclaimer (Section 14)
   assert.match(html, /--safe-area-inset-top/);
 });
 
-test('V1.1 Fix 1 — Grade 12 offline bilingual coming-soon dialog & website auth preservation', () => {
+test('Android grade and module boundary with website Grade 12 entry preserved', () => {
   const indexHtml = fs.readFileSync(path.join(REPO, 'site/index.html'), 'utf8');
   assert.match(indexHtml, /id="g12ComingSoonDialog"/);
   assert.match(indexHtml, /Development in progress\./);
@@ -116,9 +121,14 @@ test('V1.1 Fix 1 — Grade 12 offline bilingual coming-soon dialog & website aut
   // Website non-Android branch preserves ./g12-preview/ Cloudflare auth entry
   assert.match(discoveryJs, /href="\$\{href\}"/);
 
-  const pwaJs = fs.readFileSync(path.join(REPO, 'site/assets/triggle-pwa.js'), 'utf8');
-  assert.match(pwaJs, /Development in progress\./);
-  assert.match(pwaJs, /உருவாக்கப் பணிகள் நடைபெற்று வருகின்றன\./);
+  const base = 'https://app.samacheermaths.local';
+  for (const route of ['/exam-papers/index.html', '/site/g12-preview/', '/teacher-review.html',
+    '/?class=11', '/?chapter=g12-ch1', '/?question=c12-exercise', '/#exam-papers', '/%65xam-papers/']) {
+    assert(androidRelease.isExcludedRoute(new URL(route, base)), `Expected excluded route: ${route}`);
+  }
+  for (const route of ['/?class=9&chapter=g9-ch1', '/?class=10&question=c10-6-6-1-1', '/privacy.html']) {
+    assert(!androidRelease.isExcludedRoute(new URL(route, base)), `Expected supported route: ${route}`);
+  }
 });
 
 test('V1.1 Fix 2 — About Samacheer Maths separated from PWA install and visible on Android', () => {

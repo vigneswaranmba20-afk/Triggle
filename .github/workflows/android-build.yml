@@ -4,13 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       version_name:
-        description: 'Android versionName (e.g. 1.0.2)'
+        description: 'Android versionName (defaults to the source version)'
         required: false
-        default: '1.0.2'
       version_code:
-        description: 'Android versionCode (positive integer)'
+        description: 'Android versionCode (defaults to the source version)'
         required: false
-        default: '3'
   pull_request:
     branches: [main]
     paths:
@@ -19,7 +17,9 @@ on:
       - 'tools/build_android_web.cjs'
       - 'tools/test_launchpad_android.cjs'
       - 'tools/verify_android_package.cjs'
+      - 'tools/test_launchpad_e2e_browser.cjs'
       - 'site/assets/android-bridge.js'
+      - 'site/assets/android-release-policy.js'
       - 'site/assets/android-native.css'
       - 'site/assets/curriculum-sync.js'
       - 'site/assets/discovery.js'
@@ -39,7 +39,9 @@ on:
       - 'capacitor.config.json'
       - 'tools/build_android_web.cjs'
       - 'tools/verify_android_package.cjs'
+      - 'tools/test_launchpad_e2e_browser.cjs'
       - 'site/assets/android-bridge.js'
+      - 'site/assets/android-release-policy.js'
       - 'site/assets/android-native.css'
       - 'site/assets/curriculum-sync.js'
       - 'site/assets/discovery.js'
@@ -86,18 +88,32 @@ jobs:
       - name: Install dependencies
         run: npm ci --no-audit --no-fund
 
+      - name: Resolve Android version
+        env:
+          REQUESTED_VERSION_NAME: ${{ inputs.version_name }}
+          REQUESTED_VERSION_CODE: ${{ inputs.version_code }}
+        run: |
+          node <<'JS' >> "$GITHUB_ENV"
+          const {versionName, versionCode} = require('./android/release-version.json');
+          const name = process.env.REQUESTED_VERSION_NAME || versionName;
+          const code = process.env.REQUESTED_VERSION_CODE || String(versionCode);
+          if (!/^\d+\.\d+\.\d+$/.test(name) || !/^[1-9]\d*$/.test(code)) throw Error('Invalid Android version');
+          console.log('ANDROID_VERSION_NAME=' + name);
+          console.log('ANDROID_VERSION_CODE=' + code);
+          JS
+
       - name: Run site, curriculum, and Launchpad Android regression tests
         run: |
           npm run validate
           node tools/test_launchpad_android.cjs
 
       - name: Build offline-first Android web bundle and sync Capacitor
-        env:
-          ANDROID_VERSION_NAME: ${{ inputs.version_name || '1.0.2' }}
-          ANDROID_VERSION_CODE: ${{ inputs.version_code || '3' }}
+        run: npm run android:sync
+
+      - name: Test packaged WebView content and curriculum updates
         run: |
-          node tools/build_android_web.cjs
-          npx cap sync android
+          npx playwright install --with-deps chromium
+          npm run android:e2e
 
       - name: Decode owner upload keystore if configured
         id: signing
@@ -114,8 +130,6 @@ jobs:
 
       - name: Build signed test APK and release AAB
         env:
-          ANDROID_VERSION_NAME: ${{ inputs.version_name || '1.0.2' }}
-          ANDROID_VERSION_CODE: ${{ inputs.version_code || '3' }}
           ANDROID_KEYSTORE_FILE: ${{ steps.signing.outputs.keystore_file }}
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
@@ -131,8 +145,7 @@ jobs:
 
       - name: Native package inspection (identity, permissions, 16 KB page alignment, signatures)
         env:
-          ANDROID_VERSION_NAME: ${{ inputs.version_name || '1.0.2' }}
-          ANDROID_VERSION_CODE: ${{ inputs.version_code || '3' }}
+          EXPECT_SIGNED_AAB: ${{ steps.signing.outputs.signed }}
         run: |
           node tools/verify_android_package.cjs \
             android/app/build/outputs/apk/debug/app-debug.apk \
@@ -142,16 +155,14 @@ jobs:
       - name: Stage release artifacts and SHA-256 checksums
         id: stage
         env:
-          VER_NAME: ${{ inputs.version_name || '1.0.2' }}
-          VER_CODE: ${{ inputs.version_code || '3' }}
           IS_SIGNED: ${{ steps.signing.outputs.signed }}
         run: |
           mkdir -p release-artifacts
-          APK_NAME="samacheer-maths-v${VER_NAME}-c${VER_CODE}-test-signed.apk"
+          APK_NAME="samacheer-maths-v${ANDROID_VERSION_NAME}-c${ANDROID_VERSION_CODE}-test-signed.apk"
           if [ "$IS_SIGNED" = "true" ]; then
-            AAB_NAME="samacheer-maths-v${VER_NAME}-c${VER_CODE}-release-signed.aab"
+            AAB_NAME="samacheer-maths-v${ANDROID_VERSION_NAME}-c${ANDROID_VERSION_CODE}-release-signed.aab"
           else
-            AAB_NAME="samacheer-maths-v${VER_NAME}-c${VER_CODE}-release-unsigned.aab"
+            AAB_NAME="samacheer-maths-v${ANDROID_VERSION_NAME}-c${ANDROID_VERSION_CODE}-release-unsigned.aab"
           fi
           cp android/app/build/outputs/apk/debug/app-debug.apk "release-artifacts/${APK_NAME}"
           cp android/app/build/outputs/bundle/release/app-release.aab "release-artifacts/${AAB_NAME}"
@@ -162,9 +173,9 @@ jobs:
           {
             echo "## Samacheer Maths Android Build Summary"
             echo "- **Package ID:** \`in.samacheermaths.app\`"
-            echo "- **Version:** \`${VER_NAME}\` (versionCode \`${VER_CODE}\`)"
+            echo "- **Version:** \`${ANDROID_VERSION_NAME}\` (versionCode \`${ANDROID_VERSION_CODE}\`)"
             echo "- **Git Commit:** \`${GITHUB_SHA}\`"
-            echo "- **AAB Signing Status:** \`$([ "$IS_SIGNED" = "true" ] && echo "SIGNED (upload key — Play Console ready)" || echo "UNSIGNED (configure GitHub Secrets for Play Console upload)")\`"
+            echo "- **AAB Signing Status:** \`$([ "$IS_SIGNED" = "true" ] && echo "SIGNED (configured keystore)" || echo "UNSIGNED (configure GitHub Secrets for Play Console upload)")\`"
             echo "- **Artifacts:** \`${APK_NAME}\`, \`${AAB_NAME}\`"
             echo '```'
             cat release-artifacts/SHA256SUMS.txt

@@ -60,7 +60,8 @@
     const tr=x=>typeof x==='string'?x:(x?.[lang]||x?.en||'');
     const grades=curriculum.grades;
     // Show current priorities without deleting legacy curriculum or direct links.
-    const visibleGrades=grades.filter(g=>g.grade===9||g.grade===10);
+    const androidRelease=opts.androidRelease||window.SamacheerAndroidRelease;
+    const visibleGrades=grades.filter(g=>androidRelease?androidRelease.allowsGrade(g.grade):g.grade===9||g.grade===10);
     const chapters=visibleGrades.flatMap(g=>g.chapters.map(c=>({grade:g.grade,chapter:c})));
     // Only advertise a lab when both its lesson data and interactive viewer are loaded.
     const interactiveCount=id=>{
@@ -108,11 +109,12 @@
         <span class="home-chapter-count">${g.chapters.length} ${escapeHtml(t.homeChapterCount)}</span>
       </a>`;
     }
-    const isAndroidApp = Boolean(
+    const isAndroidApp = Boolean(androidRelease ||
       (typeof document !== 'undefined' && (document.documentElement.hasAttribute('data-android-bundled') || document.documentElement.classList.contains('android-native'))) ||
       (typeof window !== 'undefined' && window.Capacitor && typeof window.Capacitor.isNativePlatform === 'function' && window.Capacitor.isNativePlatform())
     );
     function grade12Card(){
+      if(androidRelease)return '';
       const enabled=opts.grade12Preview||window.TriggleStudentRelease?.grade12Preview;
       if(!enabled)return '';
       const isPublic=(opts.grade12Mode||window.TriggleStudentRelease?.grade12Mode)==='PUBLIC';
@@ -135,6 +137,7 @@
       return `<a class="g12-preview-entry g12-card-locked" href="${href}">${lockedInner}</a>`;
     }
     function examPapersCard(){
+      if(androidRelease)return '';
       const href='./exam-papers/'+(lang==='ta'?'?lang=ta':'');
       const title=lang==='ta'?'பொதுத் தேர்வு வினாத்தாள்கள்':'Public Exam Papers';
       const sub=lang==='ta'?'10 ஆம் வகுப்பு · 2022–2026 அரசுப் பொதுத் தேர்வு கணிதம்':'Class 10 · 2022–2026 official DGE Mathematics papers';
