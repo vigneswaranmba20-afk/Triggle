@@ -342,11 +342,18 @@ function pruneRawGrade12Files(out) {
   }
 }
 
-function buildStudentRelease(out, {androidRelease} = {}) {
+function buildStudentRelease(out, {
+  androidRelease,
+  publicManifestFile = path.resolve(source, '../development/g12/public-release.json'),
+} = {}) {
   assert(out !== source, 'Build into a staged copy of site, separate from authoring source');
   const buildG12Bundle = !androidRelease && process.env.TRIGGLE_G12_PREVIEW === '1';
   const grade12Preview = !androidRelease && (buildG12Bundle || process.env.TRIGGLE_G12_HOME_CARD === '1');
-  const grade12Mode = !androidRelease && String(process.env.G12_ACCESS_MODE || '').trim().toUpperCase() === 'PUBLIC' ? 'PUBLIC' : 'LOCKED';
+  const publicGrade12 = !androidRelease && process.env.TRIGGLE_G12_HOME_CARD === '1'
+    ? JSON.parse(fs.readFileSync(publicManifestFile, 'utf8'))
+    : null;
+  const grade12Mode = publicGrade12 &&
+    (Object.keys(publicGrade12.exercises).length || Object.keys(publicGrade12.concepts).length) ? 'PUBLIC' : 'LOCKED';
   if (buildG12Bundle) {
     const temporary = fs.mkdtempSync(path.join(os.tmpdir(), 'samacheer-g12-'));
     try {
@@ -363,6 +370,16 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   const files = [...html.matchAll(classicTag)].map(match => match[1]);
   assert(files.includes(mathFile) && files.includes(appFile) && files.includes('assets/visual-lessons.js'), 'Incomplete student script roster');
   const js = new Map(files.map(file => [file, read(file)]));
+  if (grade12Mode === 'PUBLIC') {
+    const file = 'assets/discovery.js';
+    const discovery = js.get(file);
+    const tab = '<a class="g12-preview-entry g12-card-public" href="${href}">';
+    const chapterLabel = "அத்தியாயம் 1 · அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்':'Chapter 1 · Applications of Matrices and Determinants";
+    assert(discovery.includes(tab) && discovery.includes(chapterLabel), 'Grade 12 public homepage markup changed');
+    js.set(file, discovery
+      .replace(tab, () => `<a class="g12-preview-entry g12-card-public" href="https://samacheermaths.in/site/grade-12/\${lang==='ta'?'ta-home/':''}">`)
+      .replace(chapterLabel, "அத்தியாயங்கள், கருத்துகள் மற்றும் பயிற்சிகள்':'Chapters, concepts and exercises"));
+  }
   const {classes, curriculum: fullCurriculum, changes, window} = sourceData(files, js);
   const curriculum = androidRelease ? androidRelease.supportedCurriculum(fullCurriculum) :
     {...fullCurriculum, grades:fullCurriculum.grades.filter(row => grades.includes(row.grade))};
@@ -508,7 +525,7 @@ function buildStudentRelease(out, {androidRelease} = {}) {
       fs.writeFileSync(filePath, raw.replace(/<head>/i, '<head><meta name="robots" content="noindex,nofollow">'));
     }
   }
-  if (grade12Mode !== 'PUBLIC') pruneRawGrade12Files(out);
+  pruneRawGrade12Files(out);
   writeSitemap(out,curriculum);
   buildCurriculumSync(out);
   return assets;

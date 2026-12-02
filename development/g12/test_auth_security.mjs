@@ -1,21 +1,25 @@
 /**
  * Comprehensive Grade 12 server-side authentication, authorization, security,
- * cache-hygiene, mobile visual parity, and PUBLIC-switch verification suite.
+ * cache-hygiene, mobile visual parity, and reviewer isolation suite.
  * Uses synthetic test-only credentials (never production secrets).
  *
  * Usage: node development/g12/test_auth_security.mjs PATH_TO_CF_RELEASE [SCREENSHOT_DIR]
  */
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
+import { execFileSync } from 'node:child_process';
+import os from 'node:os';
 import fs from 'node:fs/promises';
 import http from 'node:http';
 import path from 'node:path';
-import { pathToFileURL } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createRequire } from 'node:module';
 import { checkFinalStudyRoutes } from './test_live_reader.mjs';
+import { verifyPublicSite } from './test_public_live.mjs';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
+const { buildStudentRelease } = require('../../site/tools/build_student_release.cjs');
 const { launchOptions } = require('../../site/tools/dashboard_test_support.cjs');
 
 const releaseRoot = path.resolve(process.argv[2]);
@@ -107,7 +111,6 @@ function startWorkerServer(root, worker, getEnv) {
 async function runUnitAndSecurityChecks(worker) {
   const assets = makeAssetsBinding(releaseRoot);
   const env = {
-    G12_ACCESS_MODE: 'LOCKED',
     G12_ACCESS_CODE: TEST_CODE,
     G12_SESSION_SECRET: TEST_SECRET,
     ASSETS: assets,
@@ -115,10 +118,7 @@ async function runUnitAndSecurityChecks(worker) {
   const httpsBase = 'https://samacheermaths.in';
   worker.resetRateLimitsForTest();
 
-  // 1. Default mode is LOCKED; verify no hardcoded secrets in frontend bundle.
-  assert.equal(worker.isPublicMode({}), false);
-  assert.equal(worker.isPublicMode({ G12_ACCESS_MODE: 'LOCKED' }), false);
-  assert.equal(worker.isPublicMode({ G12_ACCESS_MODE: 'PUBLIC' }), true);
+  // 1. Verify no hardcoded secrets in frontend bundle.
   for (const rel of ['site/index.html', 'site/g12-preview/reader.js', 'site/g12-preview/index.html']) {
     const content = await fs.readFile(path.join(releaseRoot, rel), 'utf8');
     assert(!content.includes(TEST_CODE), 'Test code found in ' + rel);
@@ -348,20 +348,18 @@ async function runUnitAndSecurityChecks(worker) {
   const publicHome = await worker.handleRequest(new Request(httpsBase + '/site/'), env);
   assert.equal(publicHome.status, 200);
 
-  // 11. Server-side PUBLIC switch removes auth requirement cleanly.
+  // 11. A stale deployment variable cannot open the reviewer assets.
   const publicEnv = { ...env, G12_ACCESS_MODE: 'PUBLIC' };
   const pubData = await worker.handleRequest(new Request(httpsBase + '/site/g12-preview/questions.json'), publicEnv);
-  assert.equal(pubData.status, 200);
-  assert.equal(pubData.headers.get('X-G12-Access-Mode'), 'PUBLIC');
+  assert.equal(pubData.status, 401);
+  assert.match(pubData.headers.get('X-Robots-Tag'), /noindex/i);
 
-  console.log('PASS server-side auth security: fail-closed, leading-zero, HMAC cookies, 8h expiry, tampering, CSRF, rate-limit, logout, route protection & PUBLIC switch');
+  console.log('PASS server-side auth security: fail-closed, leading-zero, HMAC cookies, 8h expiry, tampering, CSRF, rate-limit, logout, reviewer route protection');
 }
 
 async function runBrowserChecks(worker) {
-  let mode = 'LOCKED';
   worker.resetRateLimitsForTest();
   const host = await startWorkerServer(releaseRoot, worker, () => ({
-    G12_ACCESS_MODE: mode,
     G12_ACCESS_CODE: TEST_CODE,
     G12_SESSION_SECRET: TEST_SECRET,
     G12_RATE_LIMIT_MAX: '5',
@@ -508,6 +506,63 @@ async function runBrowserChecks(worker) {
   }
 }
 
+async function runPublicProjectionChecks() {
+  const repo = fileURLToPath(new URL('../../', import.meta.url));
+  const temp = await fs.mkdtemp(path.join(os.tmpdir(), 'open-gate-fixture-'));
+  const site = path.join(temp, 'site');
+  const manifest = path.join(temp, 'public-fixture.json');
+  const env = { TRIGGLE_G12_HOME_CARD: process.env.TRIGGLE_G12_HOME_CARD, TRIGGLE_G12_PREVIEW: process.env.TRIGGLE_G12_PREVIEW };
+  try {
+    execFileSync('python3', ['development/g12/test_public_projection.py', path.join(releaseRoot, 'site/g12-preview'), manifest], {cwd:repo});
+    await fs.cp(path.join(repo, 'site'), site, { recursive: true });
+    await fs.cp(path.join(releaseRoot, 'site/g12-preview'), path.join(site, 'g12-preview'), { recursive: true });
+    for (const file of ['index.html', 'robots.txt']) await fs.copyFile(path.join(repo, file), path.join(temp, file));
+    process.env.TRIGGLE_G12_HOME_CARD = '1';
+    delete process.env.TRIGGLE_G12_PREVIEW;
+    buildStudentRelease(site, {publicManifestFile:manifest});
+    execFileSync('python3', ['-c',
+      'import sys; from pathlib import Path; sys.path.insert(0, "site/tools"); from adapt_cloudflare_release import adapt; adapt(Path(sys.argv[1]), Path(sys.argv[2]))',
+      temp, manifest], {cwd:repo, stdio:'inherit'});
+    const worker = await import(pathToFileURL(path.join(temp, '_worker.js')).href);
+    const assets = makeAssetsBinding(temp);
+    const primary = 'https://samacheermaths.in';
+    const publicPath = '/site/grade-12/';
+    const req = (suffix, origin=primary, method='GET') =>
+      worker.handleRequest(new Request(origin + publicPath + suffix, {method}), {ASSETS:assets});
+    assert.equal((await req('')).headers.get('X-Robots-Tag'), null);
+    assert.match((await req('', 'https://triggle-direct.pages.dev')).headers.get('X-Robots-Tag'), /noindex/);
+    assert.equal((await req('index.html')).headers.get('Location'), publicPath);
+    assert.equal((await req('', primary, 'POST')).status, 405);
+    for (const suffix of ['complex-labs.js', 'workshop.js', 'reader-data.json', 'ex-12.2/', 'ta-chapter-2/', '%65x-12.2/']) {
+      const unavailable = await req(suffix);
+      assert.equal(unavailable.status, 404);
+      assert.match(unavailable.headers.get('X-Robots-Tag'), /noindex/);
+    }
+    const rows = await (await req('questions.json')).json();
+    assert.equal(rows.length, 18);
+    assert(rows.every(row => row.exercise === '12.1'));
+    const xml = await fs.readFile(path.join(site, 'sitemap.xml'), 'utf8');
+    assert.match(xml, /grade-12\/ta-ex-12\.1\//);
+    assert.doesNotMatch(xml, /g12-preview|grade-12\/ex-12\.2\//);
+    const host = await startWorkerServer(temp, worker, () => ({
+      G12_ACCESS_CODE: TEST_CODE,
+      G12_SESSION_SECRET: TEST_SECRET,
+    }));
+    try {
+      await verifyPublicSite(host.origin, site, {local:true});
+    } finally {
+      await host.close();
+    }
+  } finally {
+    for (const [name, value] of Object.entries(env)) {
+      if (value === undefined) delete process.env[name];
+      else process.env[name] = value;
+    }
+    await fs.rm(temp, { recursive: true, force: true });
+  }
+}
+
 const workerMod = await import(pathToFileURL(path.join(releaseRoot, '_worker.js')).href);
 await runUnitAndSecurityChecks(workerMod);
 await runBrowserChecks(workerMod);
+await runPublicProjectionChecks();

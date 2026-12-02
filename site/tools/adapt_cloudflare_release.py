@@ -88,6 +88,8 @@ https://*.triggle-direct.pages.dev/*
 REPO_ROOT = Path(__file__).resolve().parents[2]
 G12_WORKER_SRC = REPO_ROOT / "development/g12/cloudflare_worker.js"
 G12_ROUTES_SRC = REPO_ROOT / "development/g12/cloudflare_routes.json"
+sys.path.insert(0, str(G12_ROUTES_SRC.parent))
+from public_release import BASE as G12_PUBLIC_PATH, MANIFEST as G12_MANIFEST, ORIGIN, build_public
 
 def prune_raw_g12_files(site):
     for rel in (
@@ -109,7 +111,7 @@ def prune_raw_g12_files(site):
                 if child.is_file() and child.name.lower().startswith("g12-"):
                     child.unlink()
 
-def adapt(root):
+def adapt(root, public_manifest=G12_MANIFEST):
     site = root / "site"
     root_path = root / "index.html"
     html_path = site / "index.html"
@@ -165,10 +167,22 @@ def adapt(root):
     assert sum("lang=ta" in u for u in urls) == 20
     assert sum("class=9" in u for u in urls) == 20
     assert sum("class=10" in u for u in urls) == 18
+    public_files, public_urls = build_public(site, public_manifest)
+    if public_urls:
+        public_entries = []
+        for pair in public_urls:
+            alternates_xml = "".join(
+                f'    <xhtml:link rel="alternate" hreflang="{lang}" href="{ORIGIN}{pair[target]}"/>\n'
+                for lang, target in (("en", "en"), ("ta", "ta"), ("x-default", "en"))
+            )
+            for url in pair.values():
+                public_entries.append(f"  <url>\n    <loc>{ORIGIN}{url}</loc>\n{alternates_xml}  </url>\n")
+        sitemap = sitemap.replace("</urlset>", "".join(public_entries) + "</urlset>")
     robots_text = robots_path.read_text(encoding="utf-8") if robots_path.is_file() else ROBOTS_TXT
     assert "Sitemap: https://samacheermaths.in/sitemap.xml" in robots_text
     assert "Disallow: /*class=11" in robots_text and "Disallow: /*class=12" in robots_text
     assert "Disallow: /site/g12-preview" in robots_text
+    assert f"Disallow: {G12_PUBLIC_PATH}" not in robots_text
     # Include the host entry in the cache identity and use it to fetch the shell.
     entry = '"entry":"./"'
     new = hashlib.sha256((head + body + manifest_text + sitemap + entry + old).encode()).hexdigest()[:16]
@@ -187,7 +201,10 @@ def adapt(root):
     assert G12_WORKER_SRC.is_file() and G12_ROUTES_SRC.is_file(), "Missing Grade 12 Cloudflare worker sources"
     routes_data = json.loads(G12_ROUTES_SRC.read_text(encoding="utf-8"))
     assert "/site/g12-preview/*" in routes_data.get("include", []), "Worker routes must protect /site/g12-preview/*"
-    (root / "_worker.js").write_text(G12_WORKER_SRC.read_text(encoding="utf-8"), encoding="utf-8")
+    worker_source = G12_WORKER_SRC.read_text(encoding="utf-8")
+    marker = "/* G12_PUBLIC_FILES */ []"
+    assert worker_source.count(marker) == 1 and G12_PUBLIC_PATH + "*" in routes_data["include"]
+    (root / "_worker.js").write_text(worker_source.replace(marker, json.dumps(public_files), 1), encoding="utf-8")
     (root / "_routes.json").write_text(json.dumps(routes_data, indent=2) + "\n", encoding="utf-8")
     # Older Android builds request the former public PDF paths directly.
     exam_manifest = json.loads((site / "exam-papers/manifest.json").read_text(encoding="utf-8"))

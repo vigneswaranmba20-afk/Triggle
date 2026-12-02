@@ -75,7 +75,6 @@ jobs:
       RELEASE_SHA: ${{ github.event.workflow_run.head_sha }}
       CF_PROJECT: triggle-direct
       CF_BASE: https://triggle-direct.pages.dev
-      G12_ACCESS_MODE: ${{ vars.G12_ACCESS_MODE || 'LOCKED' }}
     steps:
       - name: Reject stale release and check trusted source run
         id: freshness
@@ -202,22 +201,14 @@ jobs:
           set -euo pipefail
           test -n "$CLOUDFLARE_API_TOKEN" || { echo "::error::Missing CLOUDFLARE_API_TOKEN"; exit 1; }
           [[ "$CLOUDFLARE_ACCOUNT_ID" =~ ^[a-f0-9]{32}$ ]] || { echo "::error::Missing or invalid CLOUDFLARE_ACCOUNT_ID (or existing R2_ACCOUNT_ID)"; exit 1; }
-          mode="$(printf '%s' "${G12_ACCESS_MODE:-LOCKED}" | tr '[:lower:]' '[:upper:]')"
-          if [[ "$mode" != "PUBLIC" ]]; then
-            test -n "$G12_ACCESS_CODE" || { echo "::error::Missing G12_ACCESS_CODE secret; refusing to publish protected preview without auth secrets"; exit 1; }
-            test "${#G12_SESSION_SECRET}" -ge 32 || { echo "::error::Missing or weak G12_SESSION_SECRET secret; refusing to publish"; exit 1; }
-          fi
+          test -n "$G12_ACCESS_CODE" || { echo "::error::Missing G12_ACCESS_CODE secret; refusing to publish protected preview without auth secrets"; exit 1; }
+          test "${#G12_SESSION_SECRET}" -ge 32 || { echo "::error::Missing or weak G12_SESSION_SECRET secret; refusing to publish"; exit 1; }
           secrets_file="$(mktemp "$RUNNER_TEMP/g12-secrets.XXXXXX.json")"
           chmod 600 "$secrets_file"
           trap 'rm -f "$secrets_file"' EXIT
           python3 - "$secrets_file" <<'PY'
           import json, os, sys
-          mode = (os.environ.get("G12_ACCESS_MODE") or "LOCKED").strip().upper()
-          payload = {"G12_ACCESS_MODE": "PUBLIC" if mode == "PUBLIC" else "LOCKED"}
-          if os.environ.get("G12_ACCESS_CODE"):
-              payload["G12_ACCESS_CODE"] = os.environ["G12_ACCESS_CODE"]
-          if os.environ.get("G12_SESSION_SECRET"):
-              payload["G12_SESSION_SECRET"] = os.environ["G12_SESSION_SECRET"]
+          payload = {name: os.environ[name] for name in ("G12_ACCESS_CODE", "G12_SESSION_SECRET")}
           with open(sys.argv[1], "w", encoding="utf-8") as fh:
               json.dump(payload, fh)
           PY
@@ -263,7 +254,6 @@ jobs:
           import json, os, urllib.request, urllib.error, http.cookiejar
           from pathlib import Path
 
-          mode = (os.environ.get("G12_ACCESS_MODE") or "LOCKED").strip().upper()
           code = os.environ.get("G12_ACCESS_CODE", "")
           bases = ["https://triggle-direct.pages.dev", "https://samacheermaths.in"]
 
@@ -279,52 +269,63 @@ jobs:
                   return e.code, dict(e.headers.items()), e.read()
 
           for base in bases:
-              if mode != "PUBLIC":
-                  st, hdrs, body = req(f"{base}/site/g12-preview/")
-                  assert st == 401, f"{base} gate expected 401 got {st}"
-                  text = body.decode("utf-8", "replace")
-                  assert "Development in progress" in text and "Authorized preview access" in text, f"{base} missing gate UI"
-                  assert "g12-ch1-ex1.1" not in text and "g12-ch2-ex2.1" not in text, f"{base} leaked G12 question ID"
-                  lower = {k.lower(): v for k, v in hdrs.items()}
-                  assert "noindex" in lower.get("x-robots-tag", "").lower(), f"{base} missing X-Robots-Tag"
-                  assert "no-store" in lower.get("cache-control", "").lower(), f"{base} missing no-store"
-                  for protected in ("questions.json", "glossary.json", "ch2_glossary.json", "reader.js", "workshop.js", "complex-labs.js"):
-                      pst, _, _ = req(f"{base}/site/g12-preview/{protected}")
-                      assert pst == 401, f"{base} {protected} expected 401 got {pst}"
-                  lst, _, _ = req(f"{base}/site/data/class-12.js")
-                  assert lst in (401, 404), f"{base} legacy class-12.js expected 401/404 got {lst}"
-                  # Verify unlock with real secret without printing credentials, then logout.
-                  jar = http.cookiejar.CookieJar()
-                  opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
-                  ust, uhdrs, _ = req(
-                      f"{base}/site/g12-preview/__auth/unlock",
-                      method="POST",
-                      headers={"Content-Type": "application/json", "Origin": base, "X-Requested-With": "samacheer-g12-gate"},
-                      data=json.dumps({"code": code}).encode("utf-8"),
-                      opener=opener,
-                  )
-                  assert ust == 200, f"{base} unlock expected 200 got {ust}"
-                  qst, qhdrs, qbody = req(f"{base}/site/g12-preview/questions.json", opener=opener)
-                  assert qst == 200, f"{base} authenticated questions.json expected 200 got {qst}"
-                  expected = Path("cf-release/site/g12-preview/questions.json").read_bytes()
-                  assert qbody == expected, f"{base} protected release questions differ from the validated artifact"
-                  rows = json.loads(qbody.decode("utf-8"))
-                  assert len(rows) == 1096, f"{base} expected 1096 questions got {len(rows)}"
-                  qlower = {k.lower(): v for k, v in qhdrs.items()}
-                  assert "no-store" in qlower.get("cache-control", "").lower()
-                  assert "noindex" in qlower.get("x-robots-tag", "").lower()
-                  ost, _, _ = req(
-                      f"{base}/site/g12-preview/__auth/logout",
-                      method="POST",
-                      headers={"Origin": base, "X-Requested-With": "samacheer-g12-gate"},
-                      opener=opener,
-                  )
-                  assert ost == 200, f"{base} logout expected 200 got {ost}"
-                  after_st, _, _ = req(f"{base}/site/g12-preview/questions.json", opener=opener)
-                  assert after_st == 401, f"{base} post-logout expected 401 got {after_st}"
-          print("PASS live Cloudflare + samacheermaths.in server-side Grade 12 protection verified")
+              st, hdrs, body = req(f"{base}/site/g12-preview/")
+              assert st == 401, f"{base} gate expected 401 got {st}"
+              text = body.decode("utf-8", "replace")
+              assert "Development in progress" in text and "Authorized preview access" in text, f"{base} missing gate UI"
+              assert "g12-ch1-ex1.1" not in text and "g12-ch2-ex2.1" not in text, f"{base} leaked G12 question ID"
+              lower = {k.lower(): v for k, v in hdrs.items()}
+              assert "noindex" in lower.get("x-robots-tag", "").lower(), f"{base} missing X-Robots-Tag"
+              assert "no-store" in lower.get("cache-control", "").lower(), f"{base} missing no-store"
+              for protected in ("questions.json", "glossary.json", "ch2_glossary.json", "reader.js", "workshop.js", "complex-labs.js"):
+                  pst, _, _ = req(f"{base}/site/g12-preview/{protected}")
+                  assert pst == 401, f"{base} {protected} expected 401 got {pst}"
+              lst, _, _ = req(f"{base}/site/data/class-12.js")
+              assert lst in (401, 404), f"{base} legacy class-12.js expected 401/404 got {lst}"
+              # Verify unlock with real secret without printing credentials, then logout.
+              jar = http.cookiejar.CookieJar()
+              opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
+              ust, uhdrs, _ = req(
+                  f"{base}/site/g12-preview/__auth/unlock",
+                  method="POST",
+                  headers={"Content-Type": "application/json", "Origin": base, "X-Requested-With": "samacheer-g12-gate"},
+                  data=json.dumps({"code": code}).encode("utf-8"),
+                  opener=opener,
+              )
+              assert ust == 200, f"{base} unlock expected 200 got {ust}"
+              qst, qhdrs, qbody = req(f"{base}/site/g12-preview/questions.json", opener=opener)
+              assert qst == 200, f"{base} authenticated questions.json expected 200 got {qst}"
+              expected = Path("cf-release/site/g12-preview/questions.json").read_bytes()
+              assert qbody == expected, f"{base} protected release questions differ from the validated artifact"
+              rows = json.loads(qbody.decode("utf-8"))
+              assert len(rows) == 1096, f"{base} expected 1096 questions got {len(rows)}"
+              qlower = {k.lower(): v for k, v in qhdrs.items()}
+              assert "no-store" in qlower.get("cache-control", "").lower()
+              assert "noindex" in qlower.get("x-robots-tag", "").lower()
+              ost, _, _ = req(
+                  f"{base}/site/g12-preview/__auth/logout",
+                  method="POST",
+                  headers={"Origin": base, "X-Requested-With": "samacheer-g12-gate"},
+                  opener=opener,
+              )
+              assert ost == 200, f"{base} logout expected 200 got {ost}"
+              after_st, _, _ = req(f"{base}/site/g12-preview/questions.json", opener=opener)
+              assert after_st == 401, f"{base} post-logout expected 401 got {after_st}"
+              public = Path("cf-release/site/grade-12")
+              public_entry = public / "index.html"
+              status, headers, body = req(f"{base}/site/grade-12/")
+              if not public_entry.exists():
+                  assert status == 404, f"{base} empty Grade 12 release expected 404 got {status}"
+                  continue
+              assert status == 200 and body == public_entry.read_bytes(), base
+              assert "set-cookie" not in {k.lower() for k in headers}, base
+              status, _, body = req(f"{base}/site/grade-12/questions.json")
+              assert status == 200 and body == (public / "questions.json").read_bytes(), base
+              status, headers, body = req(f"{base}/site/grade-12/unavailable-lesson/")
+              assert status == 404 and b"Coming soon" in body, base
+          print("PASS both Cloudflare hosts serve the exact public projection and enforce reviewer protection")
           PY
-              echo "PASS: Cloudflare and samacheermaths.in serve the verified release with protected Grade 12 $RELEASE_SHA"
+              echo "PASS: Cloudflare and samacheermaths.in serve the verified student and reviewer releases $RELEASE_SHA"
               echo "Cloudflare mirror: $CF_BASE/site/ — verified release $RELEASE_SHA" >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
@@ -344,3 +345,8 @@ jobs:
         if: steps.final_head.outputs.deploy == 'true'
         working-directory: release-tools
         run: node site/tools/test_cloudflare_release_browser.cjs "$CF_BASE/site/"
+
+      - name: Verify public Grade 12 routes in a fresh browser
+        if: steps.final_head.outputs.deploy == 'true'
+        working-directory: release-tools
+        run: node development/g12/test_public_live.mjs ../cf-release

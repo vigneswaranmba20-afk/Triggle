@@ -1,6 +1,8 @@
 {
   "version": 1,
   "include": [
+    "/site/grade-12",
+    "/site/grade-12/*",
     "/site/g12-preview",
     "/site/g12-preview/*",
     "/g12-preview",
