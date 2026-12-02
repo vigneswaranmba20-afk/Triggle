@@ -109,5 +109,9 @@
     supportedCurriculum, allowsSyncEntry, allowsSyncPayload,
   });
   if (typeof module !== 'undefined' && module.exports) module.exports = policy;
-  else window.SamacheerAndroidRelease = policy;
+  else {
+    window.SamacheerAndroidRelease = policy;
+    const url = new URL(location.href);
+    if (isExcludedRoute(url)) history.replaceState(null, '', homeUrl(url, url));
+  }
 })();

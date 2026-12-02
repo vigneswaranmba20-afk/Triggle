@@ -6,7 +6,7 @@
 <script>
 // Redirect retired higher-grade student routes before the app renders.
 (()=>{const p=new URLSearchParams(location.search),g=p.get('class'),ch=p.get('chapter')||'',q=p.get('question')||'';
- if(!document.documentElement.hasAttribute('data-android-bundled')&&((g!==null&&g!=='9'&&g!=='10')||/^g1[12]-/.test(ch)||/^(?:c1[12]|g1[12])-/.test(q))){
+ if((g!==null&&g!=='9'&&g!=='10')||/^g1[12]-/.test(ch)||/^(?:c1[12]|g1[12])-/.test(q)){
    const m=document.createElement('meta');m.name='robots';m.content='noindex,nofollow';document.head.append(m);
    document.documentElement.style.visibility='hidden';location.replace('./index.html');
  }

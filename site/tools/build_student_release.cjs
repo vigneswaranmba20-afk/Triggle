@@ -139,8 +139,6 @@ function bootSource(index) {
   return `(()=>{
   const index=${json(index)};
   const androidRelease=window.SamacheerAndroidRelease;
-  const url=new URL(location.href);
-  if(androidRelease?.isExcludedRoute(url))history.replaceState(null,'',androidRelease.homeUrl(url,url));
   const params=new URLSearchParams(location.search);
   const grade=params.get('class')==='10'?10:9;
   const has=(g,id)=>Object.prototype.hasOwnProperty.call(index.ids[g]||{},id);
@@ -482,7 +480,8 @@ function buildStudentRelease(out, {androidRelease} = {}) {
       scriptsInserted=true;
       return '<script>window.TriggleStudentRelease.start();</script>';
     })
-    .replace('</head>',()=>'<meta name="robots" content="noindex,follow" data-github-pages-mirror>\n<link rel="sitemap" type="application/xml" href="./sitemap.xml">\n'+policyTag+'<script src="'+syncAsset+'"></script>\n<script>\n'+boot+'\n</script>\n</head>');
+    .replace('<script>',()=>policyTag+'<script>')
+    .replace('</head>',()=>'<meta name="robots" content="noindex,follow" data-github-pages-mirror>\n<link rel="sitemap" type="application/xml" href="./sitemap.xml">\n<script src="'+syncAsset+'"></script>\n<script>\n'+boot+'\n</script>\n</head>');
   const manifest = JSON.parse(read('manifest.webmanifest'));
   const fonts = fs.readdirSync(path.join(source,'assets/vendor/katex/fonts')).map(name=>'./assets/vendor/katex/fonts/'+name);
   const media = fs.readdirSync(path.join(source,'assets'),{recursive:true})
