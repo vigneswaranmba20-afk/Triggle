@@ -160,8 +160,8 @@
           <h1 id="discover-classes-title">${escapeHtml(t.classes)}</h1>
           <div class="discover-grade-grid">${visibleGrades.map(gradeCard).join('')}${grade12Card()}</div>
         </section>
-        ${showcase?.renderHomepageShowcase({lang,isAndroidApp,routeBase}) || ''}
         ${exam ? `<section class="home-exam-section" aria-label="${lang==='ta'?'தேர்வு வினாத்தாள்கள்':'Exam papers'}">${exam}</section>` : ''}
+        ${showcase?.renderHomepageShowcase({lang,isAndroidApp,routeBase}) || ''}
         <footer class="home-copyright">
           <button type="button" class="triggle-app-info" ${aboutAttrs}>${escapeHtml(t.about)}</button>
           <small>© 2026 VER labs</small>
