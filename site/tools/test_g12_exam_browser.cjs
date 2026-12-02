@@ -104,8 +104,18 @@ async function checkDraft(base, browser) {
       assert.equal(await page.locator('#epSolution li').count(), record.steps.length);
       assert.equal(await page.locator('#epSolution [data-math-error]').count(), 0, id);
       assert.equal(await page.locator('.ep-final p').textContent(), record.answer[lang]);
+      await fits(page, `solution ${id} ${lang} at 390px`);
     }
   }
+  await page.setViewportSize({ width: 320, height: 850 });
+  for (const lang of ['en', 'ta']) {
+    await page.goto(route(base, { lang, question: 'tn-dge-g12-2025-mar-maths-q42-b', answer: '1' }));
+    await page.locator('.ep-figure summary').click();
+    await page.waitForFunction(() => document.querySelector('.ep-figure img')?.naturalWidth > 0);
+    assert.match(await page.locator('.ep-figure img').getAttribute('alt'), lang === 'ta' ? /இட எல்லை/ : /shaded region/);
+    await fits(page, `bounded-area diagram ${lang} at 320px`);
+  }
+  await page.setViewportSize({ width: 390, height: 850 });
   await page.goto(route(base, { question: 'tn-dge-g12-2026-mar-maths-q43-b' }));
   const reveal = page.locator('#epReveal');
   await reveal.click();
@@ -161,7 +171,7 @@ async function checkDraft(base, browser) {
     browser = await chromium.launch(launchOptions());
     await checkPublic(publicServer.base + '/' + exam, browser);
     await checkDraft(draftServer.base + '/' + exam, browser);
-    console.log('PASS five public Grade 12 papers, 12 chapters, private draft maths (74 × 2), 6 widths at 200%, filters, progress, figures and retry');
+    console.log(`PASS five public Grade 12 papers, 12 chapters, private draft maths (${Object.keys(working).length} × 2), 6 widths at 200%, filters, progress, figures and retry`);
   } finally {
     if (browser) await browser.close();
     if (draftServer) await draftServer.close();

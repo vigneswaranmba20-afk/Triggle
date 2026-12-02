@@ -2,7 +2,7 @@
 import argparse
 from collections import Counter, defaultdict
 
-from build_catalogue import PUBLIC, read, write
+from build_catalogue import FIGURES, PUBLIC, read, write
 from build_inventory import HERE
 from verify_earlier import check_earlier
 from verify_pilot import check_pilot
@@ -55,7 +55,7 @@ def build(check):
                             "EARLIER_PAPERS_WORKING.json" if id in earlier else None),
                 "machine": "passed" if draft else "pending",
                 "tamilParity": "shared_equations_and_bilingual_prose_editorial_pending" if draft else "pending",
-                "diagram": ("original_logarithm_graph_in_local_draft" if id.endswith("2026-mar-maths-q43-b")
+                "diagram": ("original_solution_figure_in_local_draft" if id in FIGURES
                             else "no_supplied_source_figure_seen_review_for_useful_solution_figure"),
                 "editorial": "pending" if draft else "not_started",
                 "publication": "held" if draft else "not_ready",
@@ -74,7 +74,7 @@ def build(check):
     remaining = [id for id in records if id not in working]
     chapters = {f"g12-ch{n}": dict(chapter_totals[f"g12-ch{n}"]) for n in range(1, 13)}
     digest_evidence = {
-        "schemaVersion": 1, "scope": "March 2026 and bounded earlier-paper batches",
+        "schemaVersion": 1, "scope": "March 2024–2026 and checked May 2022 and March 2023 records",
         "machineAssertions": sum(row["assertions"] for row in math_checks.values()),
         "mathCheckedRecords": len(math_checks), "pilotChecks": pilot_checks,
         "earlierBatchChecks": earlier_checks, "sourceExceptions": exceptions,

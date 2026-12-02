@@ -69,6 +69,75 @@
           "evidenceRef": "Volume I Exercise 3.5 Q7; English printed 124 / PDF 132, Tamil printed 135 / PDF 143, compared to both media on this DGE locator"
         }
       ]
+    },
+    "tn-dge-g12-2025-mar-maths-q41-b": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "questionNumber": "41-b",
+      "curriculumVersion": "2025-revised",
+      "marks": 5,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_12_QUESTION_PAPER.pdf",
+        "pdfPage": 90,
+        "printedPage": 10,
+        "sha256": "872d4b7a48430cc7804f84aaa876f3ddc0b3c68d9b2c6ee0c67e18abc0355ba8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch7",
+          "exerciseId": "7.2",
+          "textbookQuestionId": "g12-ch7-ex7.2-q8",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume II Exercise 7.2 Q8; English printed 15 / PDF 19, Tamil printed 16 / PDF 20; same parametric equations, parameter domain and request for tangent and normal in both media"
+        }
+      ]
+    },
+    "tn-dge-g12-2026-mar-maths-q28": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "questionNumber": "28",
+      "curriculumVersion": "2025-revised",
+      "marks": 2,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/HSE2_2026_Q.pdf",
+        "pdfPage": 89,
+        "printedPage": 8,
+        "sha256": "2c2b4fe99e4933f058ad7de3c8ad046cc44e79cbc5d4578b1520737a715176a8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch9",
+          "exerciseId": "9.6",
+          "textbookQuestionId": "g12-ch9-ex9.6-q1-i",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume II Exercise 9.6 Q1(i); English printed 120 / PDF 124, Tamil printed 125 / PDF 129; both media have the same power, integrand, limits and evaluation task"
+        }
+      ]
+    },
+    "tn-dge-g12-2024-mar-maths-q28": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "questionNumber": "28",
+      "curriculumVersion": "2025-revised",
+      "marks": 2,
+      "officialSource": {
+        "url": "https://tnegadge.s3.amazonaws.com/notification/questbank/2200420242.pdf",
+        "pdfPage": 98,
+        "printedPage": 9,
+        "sha256": "0fddfd09bfb57dd559212d0631aa1dd571de90e8dac14d3e19787d9319de92a1"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch9",
+          "exerciseId": "9.6",
+          "textbookQuestionId": "g12-ch9-ex9.6-q1-i",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume II Exercise 9.6 Q1(i); English printed 120 / PDF 124, Tamil printed 125 / PDF 129; both media have the same power, integrand, limits and evaluation task"
+        }
+      ]
     }
   }
 }
