@@ -508,7 +508,7 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   assert(katexStyle,'Missing KaTeX stylesheet');
   const stylesAndIcons = [katexStyle,'./manifest.webmanifest',
     './icons/favicon.ico','./icons/icon-80.png', ...manifest.icons.map(icon=>icon.src)];
-  const shell = [style,pwa,syncAsset,androidBridgeAsset,packs.common,packs.directory,'./assets/home-studio.webp','./assets/home-studio-mobile.webp',
+  const shell = [style,pwa,syncAsset,androidBridgeAsset,packs.common,packs.directory,
     './assets/vendor/katex/fonts/KaTeX_Main-Regular.woff2','./assets/vendor/noto-sans-tamil/tamil.woff2',...stylesAndIcons];
   const chapterAssets = Object.fromEntries(chapterKeys.map(key=>[key,[packs.lesson,packs[key.split('-')[0]],packs[key]]]));
   const worker = fs.readFileSync(workerFile,'utf8');
@@ -525,7 +525,8 @@ function buildStudentRelease(out, {androidRelease} = {}) {
       fs.writeFileSync(filePath, raw.replace(/<head>/i, '<head><meta name="robots" content="noindex,nofollow">'));
     }
   }
-  if (grade12Mode !== 'PUBLIC') pruneRawGrade12Files(out);
+  // The canonical student reader has its own verified bundle in either access mode.
+  pruneRawGrade12Files(out);
   writeSitemap(out,curriculum);
   buildCurriculumSync(out);
   return assets;

@@ -35,15 +35,37 @@ export async function checkFinalStudyRoutes(page, origin) {
   await page.locator('main[data-route="chapter-12"] a[href="#ex-12.3"]').waitFor();
 }
 
+export async function checkPublicEntry(page, origin, lang) {
+  const base = origin + '/site/g12-preview/';
+  const response = await page.goto(base + '?lang=' + lang + '#home');
+  assert.equal(response.status(), 200);
+  assert.equal(response.headers()['x-g12-access-mode'], 'PUBLIC');
+  await page.locator('a[href="#chapter-1"]').waitFor();
+  assert.equal(await page.locator('html').getAttribute('lang'), lang);
+  assert.equal(await page.locator('#unlockForm, #lock-preview:visible').count(), 0);
+  const questions = await page.request.get(base + 'questions.json');
+  assert.equal(questions.headers()['x-g12-access-mode'], 'PUBLIC');
+  const rows = await questions.json();
+  assert(rows.some(q => q.id === 'g12-ch1-ex1.1-q1-i'));
+  await page.locator('a[href="#chapter-1"]').click();
+  await page.locator('a[href="#workshop"]').click();
+  await page.locator('main[data-route="workshop"]').waitFor();
+  await page.goto(base + '?lang=' + lang + '#g12-ch1-ex1.1-q1-i');
+  await page.locator('.answer .katex').first().waitFor();
+  await page.reload();
+  await page.locator('main[data-route="g12-ch1-ex1.1-q1-i"] .answer').waitFor();
+  assert.equal(await page.locator('html').getAttribute('lang'), lang);
+  assert.equal(await page.locator('#lock-preview:visible, input[type=password]').count(), 0);
+  assert(!(await page.context().cookies()).some(cookie => cookie.name === 'samacheer_g12_session'));
+  await page.locator('#site-home').click();
+  await page.locator('.discover-home-classes').waitFor();
+}
+
 async function verifyLive() {
   const code = process.env.G12_ACCESS_CODE;
   const mode = (process.env.G12_ACCESS_MODE || 'LOCKED').trim().toUpperCase();
   delete process.env.G12_ACCESS_CODE;
-  if (mode === 'PUBLIC') {
-    console.log('Reviewer authentication smoke check skipped for separately authorized public mode.');
-    return;
-  }
-  assert(code, 'Missing reviewer authorization for live browser check');
+  if (mode !== 'PUBLIC') assert(code, 'Missing reviewer authorization for live browser check');
   const options = launchOptions();
   const browser = await chromium.launch(options.executablePath ? options : { ...options, channel: 'chromium' });
   try {
@@ -52,15 +74,29 @@ async function verifyLive() {
         viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true,
       });
       try {
+        const page = await context.newPage();
+        const errors = [];
+        page.on('pageerror', error => errors.push(error.message));
+        if (mode === 'PUBLIC') {
+          for (const lang of ['en', 'ta']) {
+            await page.goto(origin + '/site/?lang=' + lang);
+            const card = page.locator('.discover-grade-12');
+            assert.match(await card.innerText(), /12.*\(\+2\)/);
+            await card.click();
+            await page.locator('.chapter-hub-card').first().waitFor();
+            await checkPublicEntry(page, origin, lang);
+          }
+          await checkFinalStudyRoutes(page, origin);
+          assert.deepEqual(errors, []);
+          console.log(`PASS anonymous bilingual reader, deep links, study routes and return home on ${origin}`);
+          continue;
+        }
         const login = await context.request.post(origin + '/site/g12-preview/__auth/unlock', {
           data: { code },
           headers: { Origin: origin, 'X-Requested-With': 'samacheer-g12-gate' },
           timeout: 15000,
         }).catch(() => null);
         assert.equal(login?.status(), 200, 'Protected reader login request failed');
-        const page = await context.newPage();
-        const errors = [];
-        page.on('pageerror', error => errors.push(error.message));
         await checkFinalStudyRoutes(page, origin);
         await page.locator('#lock-preview').tap();
         await page.locator('#unlockForm').waitFor();

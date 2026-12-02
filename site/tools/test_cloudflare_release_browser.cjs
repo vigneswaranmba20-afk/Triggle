@@ -211,7 +211,7 @@ async function checkBrand(context, page, base) {
     const title = lang === 'ta' ? 'சமச்சீர் கணிதம் — 9 மற்றும் 10 ஆம் வகுப்புகள்' : brand + ' — Classes 9 & 10';
     assert.equal(await page.title(), title);
     assert.equal(await page.locator('.home-wordmark b').innerText(), 'Samacheermaths');
-    assert.equal(await page.locator('.home-copyright').innerText(), '© 2026 VER labs');
+    assert.equal(await page.locator('.home-copyright small').innerText(), '© 2026 VER labs');
     for (const [width,height] of layouts) {
       await page.setViewportSize({width,height});
       const layout = await page.evaluate(async () => {

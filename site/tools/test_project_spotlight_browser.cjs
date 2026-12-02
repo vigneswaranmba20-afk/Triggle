@@ -61,11 +61,11 @@ async function run() {
       return { videoObj, libraryLinks, gradeLinks };
     });
     assert.ok(seo.videoObj && seo.videoObj.contentUrl.endsWith('.mp4') && seo.videoObj.duration === 'PT45S', 'Valid featured VideoObject JSON-LD');
-    assert.ok(seo.libraryLinks.length >= 2 && seo.libraryLinks.every(h => h.includes('video-lessons')), 'Crawlable Watch Video Lessons links');
+    assert.ok(seo.libraryLinks.length === 1 && seo.libraryLinks.every(h => h.includes('video-lessons')), 'Crawlable Watch Video Lessons links');
     assert.equal(seo.gradeLinks.length, 2, 'Grade 9 & 10 links preserved');
 
     // Verify Mathematics in Motion heading and featured Cylinder bilingual showcase
-    assert.equal(await page.locator('#spotlight-heading').innerText(), 'Mathematics in Motion');
+    assert.equal(await page.locator('#spotlight-heading').innerText(), 'Watch video lessons');
     assert.match(await page.locator('.spotlight-concept-title').innerText(), /cylinder surface area/i);
 
     // Click Play -> video instantiates on demand with native controls + fullscreen (NOT nofullscreen)
@@ -91,6 +91,14 @@ async function run() {
       v.addEventListener('error', () => { clearTimeout(timer); reject(new Error('Video load error')); }, { once: true });
     }));
 
+    await page.waitForFunction(() => document.querySelector('[data-spotlight-video-layer] video')?.currentTime > 0);
+    await videoEl.evaluate(v => { v.pause(); v.currentTime = 4; });
+    await page.waitForFunction(() => {
+      const v = document.querySelector('[data-spotlight-video-layer] video');
+      return v.paused && !v.seeking && Math.abs(v.currentTime - 4) < .5;
+    });
+    await videoEl.evaluate(v => { v.currentTime = 0; return v.play(); });
+
     // Verify speed control updates playbackRate
     await page.locator('[data-spotlight-speed]').selectOption('1.25');
     assert.equal(await videoEl.evaluate(v => v.playbackRate), 1.25, 'Playback speed selector works');
@@ -101,10 +109,12 @@ async function run() {
     await taVideo.waitFor({ state: 'visible' });
     assert.ok((await taVideo.getAttribute('src')).includes('/ta/47a73500'), 'Switches to verified Tamil cylinder stream');
 
-    // Quick-switch to Geometric Series (English-only — must transparently show English-only narration)
-    await page.locator('[data-spotlight-pick="g10-ch2-gp-sum"]').click();
-    assert.match(await page.locator('.spotlight-concept-title').innerText(), /Geometric series/i);
-    assert.equal(await page.locator('[data-spotlight-audio="ta"]').count(), 0, 'Must NOT show Tamil audio button on English-only video');
+    await taVideo.evaluate(v => v.pause());
+    assert(await taVideo.evaluate(v => v.paused));
+    await page.locator('[data-spotlight-fullscreen]').click();
+    await page.waitForFunction(() => document.fullscreenElement instanceof HTMLVideoElement);
+    await page.evaluate(() => document.exitFullscreen());
+    await page.locator('[data-spotlight-reset]').click();
 
     // Test missing-video recovery by intercepting MP4 with 404
     expectingSimulatedError = true;
@@ -118,9 +128,9 @@ async function run() {
     // Test homepage language switch to Tamil -> verifies Tamil UI + Tamil cylinder default + exam papers preserved
     await page.locator('#langTa').click();
     assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
-    assert.equal(await page.locator('#spotlight-heading').innerText(), 'இயக்கத்தில் கணிதம்');
+    assert.equal(await page.locator('#spotlight-heading').innerText(), 'காணொளிப் பாடங்கள்');
     assert.ok(await page.locator('[data-exam-papers-entry]').isVisible(), 'Exam papers entry preserved');
-    assert.equal(await page.locator('.home-copyright').innerText(), '© 2026 VER labs');
+    assert.equal(await page.locator('.home-copyright small').innerText(), '© 2026 VER labs');
     await ctx.close();
 
     // 3. Test Video Discovery Library (/video-lessons/), filters, modal playback, keyboard Escape, and zero empty categories
@@ -151,6 +161,9 @@ async function run() {
     await libPage.locator('#vlLangTa').click();
     assert.equal(await libPage.locator('html').getAttribute('lang'), 'ta');
     assert.equal(await libPage.locator('#vlHeading').innerText(), 'இயக்கத்தில் கணிதம்');
+    await libPage.locator('[data-filter-audio="all"]').click();
+    await libPage.locator('[data-open-video="g10-ch2-gp-sum"]').first().click();
+    assert.equal(await libPage.locator('#vlTheaterDialog [data-modal-audio="ta"]').count(), 0);
     await libCtx.close();
 
     // 4. Test mobile responsiveness + 0 horizontal overflow across 320/360/390/412/768/1280 + reduced motion
@@ -167,10 +180,7 @@ async function run() {
         const overflow = await respPage.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
         assert.ok(overflow <= 1, `Horizontal overflow ${overflow}px on ${route} at ${width}px`);
       }
-      if (!route.includes('video-lessons')) {
-        const animName = await respPage.locator('.spotlight-orbit-ring').first().evaluate(el => getComputedStyle(el).animationName);
-        assert.equal(animName, 'none', 'prefers-reduced-motion disables orbital animation');
-      }
+
     }
     await respCtx.close();
 
