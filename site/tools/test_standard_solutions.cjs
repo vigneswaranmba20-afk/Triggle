@@ -349,10 +349,10 @@ const g9SetEvidence = new Map([
   ...require('../data/textbook-fidelity/g9-ch1-ex1-6.json').items,
   ...require('../data/textbook-fidelity/g9-ch1-ex1-7.json').items
 ].map(row=>[row.id,row]));
-const g9Ex65Fidelity=require('../data/textbook-fidelity/g9-ch6-ex6-5-q5-q6.json');
-const g9Ex65NewIds=g9Ex65Fidelity.items.map(i=>i.id);
-const approvedG9Ids=[...g9AlgebraRows.map(p=>p.id),...g9Fidelity.partIds,...g9Q2Fidelity.parts.map(p=>p.id),...g9Q5Q6Fidelity.parts.map(p=>p.id),...g9Batch1Fidelity.parts.map(p=>p.id),...g9Q7Q10Fidelity.parts.map(p=>p.id),...g9Ex32NewIds,...g9Ch3CompleteNewIds,...g9Ex64NewIds,...g9Ex65NewIds,...g9Ch5CompleteNewIds,...g9GeometryNewIds,...g9SetEvidence.keys()];
-assert.equal(approvedG9Ids.length,444);
+const sourceClarifications=new Map(require('../data/textbook-fidelity/aegis-2025-source-clarifications.json').items.map(row=>[row.id,row]));
+assert.equal(sourceClarifications.size,8);
+const approvedG9Ids=[...g9AlgebraRows.map(p=>p.id),...g9Fidelity.partIds,...g9Q2Fidelity.parts.map(p=>p.id),...g9Q5Q6Fidelity.parts.map(p=>p.id),...g9Batch1Fidelity.parts.map(p=>p.id),...g9Q7Q10Fidelity.parts.map(p=>p.id),...g9Ex32NewIds,...g9Ch3CompleteNewIds,...g9Ex64NewIds,...g9Ch5CompleteNewIds,...g9GeometryNewIds,...g9SetEvidence.keys()];
+assert.equal(approvedG9Ids.length,442);
 assert(!approvedG9Ids.some(id=>Object.hasOwn(preserved.sha256,id)));
 
 assert.deepEqual(approvedBatch.records.map(r=>r.id),approvedEx22);
@@ -362,12 +362,20 @@ assert.match(preserved.baselineCommit,/^[a-f0-9]{40}$/);
 const old={window:{}};vm.runInNewContext(fs.readFileSync('docs/history/discontinued-explanation-modes/g12-explanation-catalog.js','utf8'),old);
 let count=0,reviewed=0;
 for(const [grade,data] of Object.entries(classes)){
- const baselineIds=preserved.grades[grade],currentIds=data.items.map(item=>item.id);
+ const baselineIds=preserved.grades[grade],currentIds=data.items.map(item=>item.id).filter(id=>!sourceClarifications.has(id));
  assert.equal(JSON.stringify(currentIds.slice(0,baselineIds.length)),JSON.stringify(baselineIds),'Original 568 IDs/order preserved as the exact prefix');
  assert.equal(JSON.stringify(currentIds.slice(baselineIds.length)),JSON.stringify(grade==='10'?approvedNewIds:grade==='9'?approvedG9Ids:[]),'Only source-aligned, evidence-indexed Grade 9/10 additions allowed');
  for(const item of data.items){
   const hash=crypto.createHash('sha256').update(JSON.stringify(item)).digest('hex');
-  if(grade==='10'&&geometryById.has(item.id)){
+  if(sourceClarifications.has(item.id)){
+   const evidence=sourceClarifications.get(item.id);
+   assert.equal(item.classNum,evidence.grade);
+   assert.equal(item.q.en,evidence.textbookPrompt.en);
+   assert.equal(item.q.ta,evidence.textbookPrompt.ta);
+   assert.equal(item.translationReview,'pending');
+   assert.ok(item.steps.length>=2&&item.steps.every(step=>step.en&&/\p{Script=Tamil}/u.test(step.ta)));
+   assert.equal(item.correctIndex,undefined,'A source clarification must be unscored');
+  }else if(grade==='10'&&geometryById.has(item.id)){
    const evidence=geometryById.get(item.id);
    assert.equal(item.q.en,evidence.textbookPrompt.en,'Geometry English source fidelity '+item.id);
    assert.equal(item.q.ta,evidence.textbookPrompt.ta,'Geometry Tamil source fidelity '+item.id);
@@ -730,13 +738,6 @@ for(const [grade,data] of Object.entries(classes)){
        assert.ok(item.q?.en&&item.q?.ta,'G9 bilingual prompt '+item.id);
        assert.ok(item.steps.length>=1&&item.steps.every(s=>s.en&&s.ta&&s.math?.latex),'G9 bilingual steps '+item.id);
        assert.equal(item.releaseStatus,'bilingual-2025-source-checked');
-     }else if(g9Ex65NewIds.includes(item.id)){
-       const fid=g9Ex65Fidelity.items.find(x=>x.id===item.id);
-       assert.equal(item.q.en,fid.textbookPrompt.en,'G9 Ex6.5 EN fidelity '+item.id);
-       assert.equal(item.q.ta,fid.textbookPrompt.ta,'G9 Ex6.5 TA fidelity '+item.id);
-       assert.ok(item.answer.startsWith(fid.verifiedAnswer),'G9 Ex6.5 answer '+item.id);
-       assert.equal(item.translationReview,'pending');
-       assert.ok(item.steps.length===3&&item.steps.every(s=>s.en&&s.ta&&s.math?.latex),'G9 Ex6.5 bilingual steps '+item.id);
      }else{
        const source=g9Q2Fidelity.parts.find(p=>p.id===item.id)||g9Q5Q6Fidelity.parts.find(p=>p.id===item.id)||g9Q7Q10Fidelity.parts.find(p=>p.id===item.id);
        assert.ok(source,'Missing Grade 9 Exercise 1.2 source '+item.id);
@@ -806,7 +807,7 @@ for(const record of classicRecords){
  assert.equal(item.answer,record.final,'Classic final answer matches canonical answer');
 }
 assert.ok(classic.includes('id="classicDifficulty"')&&classic.includes('./data/problem-difficulty.js'));
-const approvedCount=Object.entries(preserved.grades).reduce((sum,[grade,originalIds])=>sum+originalIds.length+(grade==='10'?approvedNewIds.length:grade==='9'?approvedG9Ids.length:0),0);
+const approvedCount=Object.entries(preserved.grades).reduce((sum,[grade,originalIds])=>sum+originalIds.length+(grade==='10'?approvedNewIds.length:grade==='9'?approvedG9Ids.length:0),sourceClarifications.size);
 assert.equal(count,approvedCount,'Every source-preserved or explicitly approved question has one difficulty record');assert.equal(reviewed,88);assert.equal(Object.keys(registry.entries).length,count);
 assert.equal(registry.get({id:'unavailable',classNum:12}),null);
 assert.equal(registry.get({id:classes[12].items[0].id,classNum:11}),null);

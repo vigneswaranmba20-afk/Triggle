@@ -5,6 +5,10 @@ const path=require('node:path');
 const {ROOT,loadRuntime}=require('../../../../site/tools/curriculum_bulk.cjs');
 const {reviewReference,statistics,mensuration,lateSequences,earlyMath,earlyAlgebra,relations}=require('./reviewed.cjs');
 const source=require('../../../curriculum/grade-10/trace/g10-2025-complete-inventory.json');
+const {items:clarifications}=require('../../../../site/data/textbook-fidelity/aegis-2025-source-clarifications.json');
+const grade10Clarifications=new Map(clarifications.filter(row=>row.grade===10).map(row=>[
+  [row.exercise,row.number,row.part].join('/'),row
+]));
 const read=filename=>JSON.parse(fs.readFileSync(filename,'utf8'));
 const numbers=v=>[...new Set([v].flat(Infinity).filter(Number.isInteger))].sort((a,b)=>a-b);
 function pages(v) {
@@ -76,6 +80,8 @@ function report(out,rows,concepts,errors,origin) {
       }
     }
     for(const [part,{prior,ids,t}] of parts) {
+      const clarification=grade10Clarifications.get(key+'/'+part);
+      if(clarification)ids.add(clarification.id);
       const recordsForPart=[...ids].map(id=>records.get(id));
       const available=lang=>recordsForPart.length===1&&['route','question','steps','answer'].every(k=>recordsForPart[0]?.[lang]?.[k])&&!recordsForPart[0]?.[lang]?.mathError;
       const hold=holds[key+'/'+part]??holds[key]??{};
@@ -84,14 +90,19 @@ function report(out,rows,concepts,errors,origin) {
       const located=rel?{...rel.pdf,basis:'chapter 1 page checks'}:early?{...early.pdf,basis:'early numbers and algebra page checks'}:alg?{en:[alg.pdf.en],ta:[alg.pdf.ta],basis:'algebra source audit'}:seq?{...seq.pdf,basis:'chapter 2 page checks'}:mens?{...mens.pdf,basis:'chapter 7 page checks'}:stats?{...stats.pdf,basis:'chapter 8 page checks'}:correctedPages[key]?{...correctedPages[key],basis:'page check'}:[...ids].map(id=>locators.get(id)).find(Boolean)??{en:[starts.get(key).en],ta:[starts.get(key).ta],basis:'printed number start; subpart continuation unverified'};
       const pass={};
       for(const lang of ['en','ta']){
-        const reason=baseReason||hold.both||hold[lang]||(early?.[lang+'Verified']===false&&early.issue);
+        const resolvedMedium=clarification&&!clarification.sourceHold.includes(lang);
+        const reason=!resolvedMedium&&(baseReason||hold.both||hold[lang]||(early?.[lang+'Verified']===false&&early.issue));
         pass[lang]=reason||(!available(lang)?'Rendered question, final answer, complete localized reasons, or route unavailable':null);
       }
       tasks.push({exercise:ex.exercise,chapter:ex.chapter,q:q.question,part,priorParts:prior,ids:[...ids],pdf:located,numberStartsAt:starts.get(key),
         printed:{en:located.en.map(n=>n-6),ta:located.ta.map(n=>n-6)},enRendered:available('en'),taRendered:available('ta'),enIssue:pass.en,taIssue:pass.ta});
     }
   }
-  for(const task of tasks)task.review={en:reviewReference(task,'en'),ta:reviewReference(task,'ta')};
+  for(const task of tasks){
+    const clarification=grade10Clarifications.get([task.exercise,task.q,task.part].join('/'));
+    const review=lang=>clarification&&!task[lang+'Issue']?'aegis-2025-source-clarification':reviewReference(task,lang);
+    task.review={en:review('en'),ta:review('ta')};
+  }
   fs.writeFileSync(path.join(out,'source-tasks.jsonl'),tasks.map(r=>JSON.stringify(r)).join('\n')+'\n');
   function total(set) {return {tasks:set.length,enReviewed:set.filter(t=>t.review.en).length,taReviewed:set.filter(t=>t.review.ta).length,enRendered:set.filter(t=>t.enRendered).length,taRendered:set.filter(t=>t.taRendered).length,enWithoutKnownBlock:set.filter(t=>!t.enIssue).length,taWithoutKnownBlock:set.filter(t=>!t.taIssue).length};}
   const summary={basis:'Rendered availability and known source holds. Absence of an identified issue does not certify every derivation, translation, figure or printed transcription.',origin,

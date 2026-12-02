@@ -2354,84 +2354,84 @@
     "ஒரு முக்கோணத்தின் நடுக்கோட்டு மையமும், அதன் பக்கங்களின் நடுப்புள்ளிகளை இணைத்து உருவாகும் முக்கோணத்தின் நடுக்கோட்டு மையமும் ஒன்றே."
   ],
   "g9-ch5-ex5.6-q1": [
-    "Every point on the x-axis has the form (x, 0), so its y-coordinate is 0. Correct option: (3).",
-    "x-அச்சின் மீதுள்ள ஒவ்வொரு புள்ளியும் (x, 0) என்ற வடிவில் இருக்கும்; எனவே y = 0 எனில் புள்ளி x-அச்சின் மீது அமையும். சரியான விடை: (3)."
+    "The y-coordinate measures vertical displacement from the horizontal axis. Start by thinking about where a point can be when that displacement is zero.",
+    "y-ஆயத்தொலைவு கிடைமட்ட அச்சிலிருந்து உள்ள செங்குத்து இடப்பெயர்ச்சியைக் குறிக்கும். அந்த இடப்பெயர்ச்சி பூச்சியமாக இருந்தால் புள்ளி எங்கு அமையும் எனச் சிந்திக்கவும்."
   ],
   "g9-ch5-ex5.6-q2": [
-    "(−5, 2) has signs (−, +) → II quadrant; (2, −5) has signs (+, −) → IV quadrant. Correct option: (3).",
-    "(−5, 2) என்பது (−, +) குறியுடன் II காற்பகுதியிலும், (2, −5) என்பது (+, −) குறியுடன் IV காற்பகுதியிலும் அமையும். சரியான விடை: (3)."
+    "Write the signs of x and y for (−5, 2) and (2, −5) separately. Match the sign pairs to the quadrant diagram in the same order.",
+    "(−5, 2), (2, −5) ஆகிய புள்ளிகளின் x, y ஆயத்தொலைவுகளின் குறிகளைத் தனித்தனியாக எழுதுக. அதே வரிசையில் அவற்றைக் காற்பகுதி வரைபடத்துடன் ஒப்பிடுக."
   ],
   "g9-ch5-ex5.6-q3": [
-    "CO lies on x = 0 (length 4) and AB lies on x = 3 (length 8). Since AB ∥ CO with unequal lengths (and OA = 5, BC = 3 are not parallel), OABC is a trapezium. Correct option: (3).",
-    "CO (x = 0, நீளம் 4) மற்றும் AB (x = 3, நீளம் 8) ஆகிய இரண்டும் செங்குத்துப் பக்கங்களாக இணையாக உள்ளன (நீளம் சமமல்ல). எனவே OABC ஒரு சரிவகம். சரியான விடை: (3)."
+    "Plot O, A, B and C and join them in the given order. Start by comparing the x-coordinates at the ends of AB and CO to see how those two sides run.",
+    "O, A, B, C புள்ளிகளைக் குறித்து, கொடுக்கப்பட்ட வரிசையில் இணைக்கவும். AB, CO ஆகிய பக்கங்களின் திசையை அறிய, அவற்றின் முனைகளிலுள்ள x-ஆயத்தொலைவுகளை முதலில் ஒப்பிடுக."
   ],
   "g9-ch5-ex5.6-q4": [
-    "Fourth quadrant points have (+, −) signs: Q(3, −4) and R(1, −1). Correct option: (2).",
-    "நான்காவது காற்பகுதியில் (+, −) குறிகள் இருக்கும்: Q(3, −4) மற்றும் R(1, −1). சரியான விடை: (2)."
+    "Mark the fourth quadrant on a sketch. Write the required signs of x and y, then check all five points against that sign pattern.",
+    "ஒரு வரைபடத்தில் நான்காம் காற்பகுதியைக் குறிக்கவும். அப்பகுதிக்குரிய x, y ஆயத்தொலைவுகளின் குறிகளை எழுதி, ஐந்து புள்ளிகளின் குறிகளையும் அவற்றுடன் ஒப்பிடுக."
   ],
   "g9-ch5-ex5.6-q5": [
-    "Any point on the y-axis has x = 0, and its ordinate is y = 4, so the point is (0, 4). Correct option: (2).",
-    "y-அச்சின் மீதுள்ள புள்ளியில் x = 0, y = 4 என்பதால் புள்ளி (0, 4) ஆகும். சரியான விடை: (2)."
+    "Write the ordinate 4 in the second position of an ordered pair. Use the point’s position on the y-axis to decide what belongs in the first position.",
+    "வரிசைச் சோடியின் இரண்டாம் இடத்தில் y-ஆயத்தொலைவான 4-ஐ எழுதுக. புள்ளி y-அச்சில் இருப்பதைப் பயன்படுத்தி முதல் இடத்தில் வர வேண்டிய ஆயத்தொலைவை முடிவு செய்க."
   ],
   "g9-ch5-ex5.6-q6": [
-    "d = √((1 − 2)² + (4 − 3)²) = √(1 + 1) = √2. Correct option: (4).",
-    "d = √((1 − 2)² + (4 − 3)²) = √(1 + 1) = √2. சரியான விடை: (4)."
+    "Find the coordinate differences by setting up 1 − 2 for x and 4 − 3 for y. Substitute both differences into the distance formula. Leave the expression unsimplified.",
+    "x-ஆயத்தொலைவுகளின் வேறுபாட்டை 1 − 2 எனவும் y-ஆயத்தொலைவுகளின் வேறுபாட்டை 4 − 3 எனவும் எழுதுக. இரு வேறுபாடுகளையும் தொலைவு வாய்ப்பாட்டில் பிரதியிடுக. கோவையைச் சுருக்க வேண்டாம்."
   ],
   "g9-ch5-ex5.6-q7": [
-    "Since C(3, a − 3) lies on the x-axis, its y-coordinate is 0: a − 3 = 0 ⇒ a = 3. Correct option: (3).",
-    "C(3, a − 3) ஆனது x-அச்சின் மீது உள்ளதால் y = 0 ⇒ a − 3 = 0 ⇒ a = 3. சரியான விடை: (3)."
+    "Use the x-axis condition for C. Set its second coordinate equal to zero. Stop before solving for a.",
+    "C புள்ளி x-அச்சில் இருப்பதைப் பயன்படுத்துக. அதன் இரண்டாம் ஆயத்தொலைவைப் பூச்சியத்திற்குச் சமப்படுத்துக. a-வின் மதிப்பை இப்போது காண வேண்டாம்."
   ],
   "g9-ch5-ex5.6-q8": [
-    "Equating corresponding coordinates: x + 2 = 5 ⇒ x = 3 and 4 = y − 2 ⇒ y = 6. Correct option: (3).",
-    "ஒத்த ஆயத்தொலைவுகளைச் சமப்படுத்த: x + 2 = 5 ⇒ x = 3 மற்றும் 4 = y − 2 ⇒ y = 6. சரியான விடை: (3)."
+    "Equal ordered pairs have equal corresponding coordinates. Match x + 2 with 5 first, then match the two second coordinates.",
+    "சமமான வரிசைச் சோடிகளில் ஒத்த ஆயத்தொலைவுகள் சமம். முதலில் x + 2 ஐ 5 உடனும், பின்னர் இரு சோடிகளின் இரண்டாம் ஆயத்தொலைவுகளையும் சமப்படுத்துக."
   ],
   "g9-ch5-ex5.6-q9": [
-    "The four quadrants are open regions that exclude the coordinate axes. Points in Q₂ have y > 0 while points in Q₃ have y < 0, so they share no common points: Q₂ ∩ Q₃ = ∅ (Null set). Correct option: (3).",
-    "நான்கு காற்பகுதிகளும் அச்சுகளை உள்ளடக்காத தனித்தனிப் பகுதிகளாகும். Q₂-இல் y > 0 மற்றும் Q₃-இல் y < 0 என்பதால் பொதுப் புள்ளிகள் இல்லை: Q₂ ∩ Q₃ = ∅ (வெற்றுக் கணம்). சரியான விடை: (3)."
+    "A point of Q₂ ∩ Q₃ would have to belong to both quadrants. Compare the signs required of its y-coordinate in the two quadrants.",
+    "Q₂ ∩ Q₃ இல் உள்ள புள்ளி இரண்டு காற்பகுதிகளிலும் இருக்க வேண்டும். இரு காற்பகுதிகளிலும் அதன் y-ஆயத்தொலைவுக்கு வேண்டிய குறிகளை ஒப்பிடுக."
   ],
   "g9-ch5-ex5.6-q10": [
-    "Distance from origin (0, 0) to (5, −1) is √(5² + (−1)²) = √(25 + 1) = √26. Correct option: (3).",
-    "ஆதிப்புள்ளி (0, 0)-லிருந்து (5, −1)-க்கு உள்ள தொலைவு √(5² + (−1)²) = √26. சரியான விடை: (3)."
+    "Write the origin as (0, 0). Set up the x- and y-coordinate differences from the origin to (5, −1) before squaring them in the distance formula.",
+    "ஆதிப்புள்ளியை (0, 0) என எழுதுக. தொலைவு வாய்ப்பாட்டில் வர்க்கம் காணும் முன், ஆதிப்புள்ளியிலிருந்து (5, −1) வரையிலான x, y ஆயத்தொலைவுகளின் வேறுபாடுகளை எழுதுக."
   ],
   "g9-ch5-ex5.6-q11": [
-    "C = ((2×5 + 1×2)/3, (2×7 + 1×4)/3) = (12/3, 18/3) = (4, 6). Correct option: (4).",
-    "C = ((2×5 + 1×2)/3, (2×7 + 1×4)/3) = (12/3, 18/3) = (4, 6). சரியான விடை: (4)."
+    "Write PC : CQ as 2 : 1. In the internal section formula, start with the x-coordinate by multiplying Q’s x-coordinate by 2 and P’s by 1.",
+    "PC : CQ என்ற விகிதத்தை 2 : 1 என எழுதுக. உட்புறப் பிரிவு வாய்ப்பாட்டில் முதலில் Q-வின் x-ஆயத்தொலைவை 2 ஆலும், P-யின் x-ஆயத்தொலைவை 1 ஆலும் பெருக்குக."
   ],
   "g9-ch5-ex5.6-q12": [
-    "Mid-point of (−4, 3) and (−2, 4) is (−3, 7/2). Equating a/3 = −3 ⇒ a = −9, and b/2 = 7/2 ⇒ b = 7. Correct option: (1).",
-    "நடுப்புள்ளி (−3, 7/2). எனவே a/3 = −3 ⇒ a = −9, மற்றும் b/2 = 7/2 ⇒ b = 7. சரியான விடை: (1)."
+    "Start with the x-coordinate of the midpoint P. Set the average of −4 and −2 equal to the first coordinate of P before working on the y-coordinate.",
+    "நடுப்புள்ளி P-யின் x-ஆயத்தொலைவில் தொடங்குக. y-ஆயத்தொலைவைக் கவனிக்கும் முன், −4 மற்றும் −2 இன் சராசரியை P-யின் முதல் ஆயத்தொலைவுடன் சமப்படுத்துக."
   ],
   "g9-ch5-ex5.6-q13": [
-    "Let ratio be k : 1. Equate x-coordinate: (−2k + 2)/(k + 1) = 1 ⇒ −2k + 2 = k + 1 ⇒ 3k = 1 ⇒ k = 1/3 (ratio 1:3). Correct option: (3).",
-    "விகிதம் k : 1 என்க. (−2k + 2)/(k + 1) = 1 ⇒ 3k = 1 ⇒ k = 1/3 (1:3). சரியான விடை: (3)."
+    "Keep the ratio in the order PQ : QR. Find the magnitudes of the horizontal changes from P to Q and from Q to R using their x-coordinates.",
+    "விகிதத்தை PQ : QR என்ற வரிசையில் வைத்துக்கொள்க. x-ஆயத்தொலைவுகளைப் பயன்படுத்தி P-லிருந்து Q வரையிலும், Q-லிருந்து R வரையிலும் உள்ள கிடைமட்ட மாற்றங்களின் அளவுகளைக் காண்க."
   ],
   "g9-ch5-ex5.6-q14": [
-    "Other end = (2(−3) − 3, 2(2) − 4) = (−9, 0). Correct option: (4).",
-    "மற்றொரு முனை = (2(−3) − 3, 2(2) − 4) = (−9, 0). சரியான விடை: (4)."
+    "Use the centre as the midpoint of the diameter. Set the average of the known and unknown x-coordinates equal to −3, the centre’s x-coordinate.",
+    "வட்டத்தின் மையத்தை விட்டத்தின் நடுப்புள்ளியாக எடுத்துக்கொள்க. தெரிந்த மற்றும் தெரியாத முனைகளின் x-ஆயத்தொலைவுகளின் சராசரியை மையத்தின் x-ஆயத்தொலைவான −3 உடன் சமப்படுத்துக."
   ],
   "g9-ch5-ex5.6-q15": [
-    "On the x-axis, y = 0. Let the ratio be k : 1, so (k b₂ + b₁)/(k + 1) = 0 ⇒ k = −b₁/b₂, i.e., −b₁ : b₂. Correct option: (2).",
-    "x-அச்சில் y = 0. விகிதம் k : 1 எனில் (kb₂ + b₁)/(k + 1) = 0 ⇒ k = −b₁/b₂, அதாவது −b₁ : b₂. சரியான விடை: (2)."
+    "Let the division ratio of AB be m : n. Write only the y-coordinate part of the internal section formula using b₁ and b₂, and set it equal to zero at the x-axis.",
+    "AB பிரிக்கப்படும் விகிதத்தை m : n என்க. b₁, b₂ ஆகியவற்றைப் பயன்படுத்தி உட்புறப் பிரிவு வாய்ப்பாட்டின் y-ஆயத்தொலைவை மட்டும் எழுதி, x-அச்சில் அதைப் பூச்சியத்திற்குச் சமப்படுத்துக."
   ],
   "g9-ch5-ex5.6-q16": [
-    "Ratio = −y₁ : y₂ = −4 : (−7) = 4 : 7. Correct option: (3).",
-    "விகிதம் = −y₁ : y₂ = −4 : (−7) = 4 : 7. சரியான விடை: (3)."
+    "Start with the y-coordinate of the crossing point. In the internal section formula, substitute the two endpoint ordinates 4 and −7 and set the crossing point’s ordinate to zero.",
+    "சந்திப்புப் புள்ளியின் y-ஆயத்தொலைவில் தொடங்குக. உட்புறப் பிரிவு வாய்ப்பாட்டில் முனைகளின் y-ஆயத்தொலைவுகளான 4, −7 ஐப் பிரதியிட்டு, சந்திப்புப் புள்ளியின் y-ஆயத்தொலைவைப் பூச்சியமாகக் கொள்ளவும்."
   ],
   "g9-ch5-ex5.6-q17": [
-    "A = mid(AB) + mid(CA) − mid(BC) = (3 + 2 − 1, 4 − 3 − 1) = (4, 0); B = mid(AB) + mid(BC) − mid(CA) = (3 + 1 − 2, 4 + 1 + 3) = (2, 8). Correct option: (2).",
-    "A = (3 + 2 − 1, 4 − 3 − 1) = (4, 0); B = (3 + 1 − 2, 4 + 1 + 3) = (2, 8). சரியான விடை: (2)."
+    "Start with the midpoint (3, 4) of AB. Use twice its x-coordinate to write an equation for the sum of the x-coordinates of A and B.",
+    "AB இன் நடுப்புள்ளியான (3, 4) இல் தொடங்குக. அதன் x-ஆயத்தொலைவின் இரு மடங்கைப் பயன்படுத்தி A, B ஆகியவற்றின் x-ஆயத்தொலைவுகளின் கூடுதலுக்கான சமன்பாட்டை எழுதுக."
   ],
   "g9-ch5-ex5.6-q18": [
-    "M = ((−a − 3a)/2, (2b − 4b)/2) = (−4a/2, −2b/2) = (−2a, −b). Correct option: (2).",
-    "M = ((−a − 3a)/2, (2b − 4b)/2) = (−2a, −b). சரியான விடை: (2)."
+    "Group −a with −3a for the x-coordinate, and 2b with −4b for the y-coordinate. Set up a separate average for each pair.",
+    "x-ஆயத்தொலைவுக்கு −a, −3a ஆகியவற்றையும், y-ஆயத்தொலைவுக்கு 2b, −4b ஆகியவற்றையும் சோடியாக்குக. ஒவ்வொரு சோடிக்கும் தனித்தனியாகச் சராசரியை அமைக்கவும்."
   ],
   "g9-ch5-ex5.6-q19": [
-    "On the y-axis, x = 0. Let the ratio be k : 1: (2k − 5)/(k + 1) = 0 ⇒ k = 5/2 ⇒ 5 : 2. Correct option: (4).",
-    "Y-அச்சில் x = 0. (2k − 5)/(k + 1) = 0 ⇒ k = 5/2 ⇒ 5 : 2. சரியான விடை: (4)."
+    "The crossing is on the y-axis. Set up the x-coordinate part of the internal section formula using −5 and 2, and set the crossing point’s x-coordinate to zero.",
+    "சந்திப்புப் புள்ளி y-அச்சில் உள்ளது. −5, 2 ஆகியவற்றைப் பயன்படுத்தி உட்புறப் பிரிவு வாய்ப்பாட்டின் x-ஆயத்தொலைவை எழுதி, சந்திப்புப் புள்ளியின் x-ஆயத்தொலைவைப் பூச்சியமாகக் கொள்ளவும்."
   ],
   "g9-ch5-ex5.6-q20": [
-    "Diagonals bisect each other: (1 + x)/2 = (3 + 3)/2 ⇒ 1 + x = 6 ⇒ x = 5. Correct option: (2).",
-    "மூலைவிட்டங்கள் ஒன்றையொன்று இருசமக் கூறிடும்: (1 + x)/2 = (3 + 3)/2 ⇒ x = 5. சரியான விடை: (2)."
+    "Pair the first and third vertices as one diagonal and the second and fourth as the other. Use the shared midpoint to equate the two x-coordinate averages.",
+    "முதல் மற்றும் மூன்றாம் முனைகளை ஒரு மூலைவிட்டத்தின் முனைகளாகவும், இரண்டாம் மற்றும் நான்காம் முனைகளை மற்றொரு மூலைவிட்டத்தின் முனைகளாகவும் எடுத்துக்கொள்க. பொது நடுப்புள்ளியைப் பயன்படுத்தி x-ஆயத்தொலைவுகளின் இரு சராசரிகளையும் சமப்படுத்துக."
   ],
   "c10-1-ex1-1-q1-i": [
     "In A × B, take each member of A first and pair it with both members of B.",

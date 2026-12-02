@@ -16,11 +16,16 @@ for (const [, file] of html.matchAll(/<script src="\.\/(data\/[^?"']+)(?:\?[^"']
 const grade = context.window.TRIGGLE_CLASSES[10];
 assert.equal(new Set(grade.items.map(row => row.id)).size, grade.items.length);
 const chapter = context.window.TRIGGLE_CURRICULUM.grades.find(g => g.grade === 10).chapters.find(c => c.number === 8);
-const items = grade.items.filter(row => row.chapter === '8' && row.exercise === '8.4');
+const allItems = grade.items.filter(row => row.chapter === '8' && row.exercise === '8.4');
 const canonical = inventory.questions.flatMap(q => q.parts.map(part =>
   'c10-8-ex8-4-q' + q.question + (part === 'whole' ? '' : '-' + part)));
 assert.equal(canonical.length, 15);
-assert.deepEqual([...evidence.blocked.map(row => row.id), ...Array.from(items, row => row.id)], canonical);
+assert.deepEqual(Array.from(allItems, row => row.id), canonical);
+const [diagnostic, ...items] = allItems;
+const [sourceHold] = evidence.blocked;
+assert.equal(diagnostic.id, sourceHold.id);
+assert.equal(diagnostic.correctIndex, undefined);
+for (const lang of ['en','ta']) assert.equal(diagnostic.q[lang], sourceHold.textbookPrompt[lang]);
 assert.equal(evidence.items.length, items.length);
 const cache = read('service-worker.js');
 assert.ok(cache.includes('./data/textbook-exercises/g10-ch8-ex8-4.js'));
@@ -109,4 +114,4 @@ assert.deepEqual(Array.from(items, row => row.answer.en), expected);
 assert.equal(Math.max(10, 6) > 5, true);
 assert.equal(10 + 6 - 5 > Math.min(10, 6), true);
 assert.match(evidence.blocked[0].reason.ta, /\p{Script=Tamil}/u);
-console.log('PASS: Exercise 8.4 source, runtime, KaTeX and independent arithmetic for 14 bilingual tasks, plus Q1 quarantine.');
+console.log('PASS: Exercise 8.4 arithmetic and source checks for 14 bilingual tasks, plus Q1 source clarification.');

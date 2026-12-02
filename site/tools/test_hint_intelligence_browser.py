@@ -8,6 +8,7 @@ practice-item isolation, and zero horizontal overflow at 320, 360, 390, and 412 
 
 from functools import partial
 import http.server
+import os
 from pathlib import Path
 import re
 import socketserver
@@ -25,6 +26,7 @@ CASES = [
     (9, "g9-ch3-ex3.1-q5-i"),
     (9, "g9-ch4-ex4.1-q2"),
     (9, "g9-ch5-ex5.2-q2"),
+    (9, "g9-ch5-ex5.6-q6"),
     (9, "c9-exercise-6-1-q1"),
     (9, "g9-ch7-ex7.1-q1"),
     (9, "g9-ch8-ex8.1-q1"),
@@ -62,7 +64,9 @@ def main():
 
     try:
         with sync_playwright() as p:
-            chrome = "/usr/bin/google-chrome" if Path("/usr/bin/google-chrome").exists() else None
+            chrome = os.environ.get("CHROMIUM_PATH")
+            if not chrome and Path("/usr/bin/google-chrome").exists():
+                chrome = "/usr/bin/google-chrome"
             browser = p.chromium.launch(
                 headless=True,
                 executable_path=chrome,
@@ -75,7 +79,7 @@ def main():
                 page.on("pageerror", lambda e: errors.append(f"pageerror({width}): {e}"))
 
                 seen_hints = {}
-                check_cases = CASES if width == 390 else CASES[:6]
+                check_cases = CASES if width == 390 else CASES[:7]
                 for grade, qid in check_cases:
                     page.goto(f"{base}/index.html?class={grade}&question={qid}", wait_until="domcontentloaded")
                     page.wait_for_selector("#g9GeometryHint summary", state="visible", timeout=10000)
@@ -99,6 +103,13 @@ def main():
                         page.locator("#g9GeometryHint summary").click()
                     ta_text = page.locator("#g9GeometryHint p").inner_text().strip()
                     assert re.search(r"[\u0B80-\u0BFF]", ta_text), f"Missing Tamil script on {qid}: {ta_text}"
+
+                    if qid == "g9-ch5-ex5.6-q6":
+                        assert "substitute" in en_text.lower() and "distance formula" in en_text
+                        assert "தொலைவு வாய்ப்பாட்டில் பிரதியிடுக" in ta_text
+                        for hint in (en_text, ta_text):
+                            assert "1 − 2" in hint and "4 − 3" in hint
+                            assert not re.search(r"√\s*(?:\(?\s*2|\(1\s*\+\s*1)|\(\s*4\s*\)", hint), hint
 
                     # Zero horizontal overflow
                     ov = page.evaluate("() => document.documentElement.scrollWidth > window.innerWidth + 1")

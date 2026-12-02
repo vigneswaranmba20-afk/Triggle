@@ -72,7 +72,11 @@ for (const file of files) {
 }
 assert.equal(total, 97);
 assert.equal(graphIds.size, 13);
-assert(!chapter.some(item => item.id === 'c10-3-ex3-20-q11'));
+const sourceClarification = chapter.find(item => item.id === 'c10-3-ex3-20-q11');
+assert.equal(sourceClarification?.correctIndex, undefined);
+assert.match(sourceClarification.answer.en, /G\.P\./);
+assert.match(sourceClarification.answer.ta, /கட்டாயப்படுத்தாது/);
+checkNotation(sourceClarification, sourceClarification.id);
 const inventory = buildInventory();
 const algebra = inventory.chapterSummaries.find(ch => ch.chapter === 3);
 assert.equal(algebra.numberedQuestions, 140);
@@ -80,4 +84,4 @@ assert.equal(algebra.subpartTasks, 236);
 assert.deepEqual(algebra.tasksByStatus, { COMPLETE: 235, PARTIAL: 0, MISSING: 0, DUPLICATE: 0, BLOCKED: 1 });
 assert.deepEqual(inventory.exercises.filter(e => e.chapter === 3).slice(-6).map(e => [e.numberedQuestionCount, e.subpartTaskCount]),
   [[8, 13], [7, 12], [8, 11], [13, 19], [20, 20], [20, 23]]);
-console.log('PASS Grade 10 Algebra: 97 registered and reviewed bilingual tasks, 13 graphs, 19 MCQs, one source quarantine.');
+console.log('PASS Grade 10 Algebra: 97 reviewed bilingual tasks, 13 graphs, 19 scored MCQs and one unscored source clarification.');

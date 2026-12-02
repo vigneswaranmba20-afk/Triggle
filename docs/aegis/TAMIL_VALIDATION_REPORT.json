@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "scope": "Paired-source review of the changed questions and solutions, benchmark reproduction, and deterministic review flags.",
+  "baseline": {
+    "revision": "8571bd1f950b64b0c6d38b946de80e9021c04a55",
+    "cases": 60,
+    "perCategory": {
+      "clean": {
+        "cases": 10,
+        "flagged": 0,
+        "sourceDrift": 0
+      },
+      "format": {
+        "cases": 10,
+        "flagged": 0,
+        "sourceDrift": 0
+      },
+      "quantity": {
+        "cases": 10,
+        "flagged": 10,
+        "sourceDrift": 10
+      },
+      "terminology": {
+        "cases": 10,
+        "flagged": 10,
+        "sourceDrift": 10
+      },
+      "meaning": {
+        "cases": 10,
+        "flagged": 10,
+        "sourceDrift": 10
+      },
+      "grammar": {
+        "cases": 10,
+        "flagged": 0,
+        "sourceDrift": 10
+      }
+    },
+    "confusion": {
+      "tp": 30,
+      "fp": 0,
+      "fn": 10,
+      "tn": 20
+    }
+  },
+  "additionalScreen": {
+    "heldOut": {
+      "cases": 12,
+      "classificationCorrect": 12,
+      "controls": [
+        {
+          "id": "g9-sets",
+          "expected": "predicate_agreement_shift",
+          "flags": [
+            "predicate_agreement_shift"
+          ]
+        },
+        {
+          "id": "g9-algebra",
+          "expected": "predicate_agreement_shift",
+          "flags": [
+            "predicate_agreement_shift"
+          ]
+        },
+        {
+          "id": "g9-coordinate-negative",
+          "expected": "signed_quantity",
+          "flags": [
+            "signed_quantity"
+          ]
+        },
+        {
+          "id": "g10-probability-bound",
+          "expected": "mathematical_relation",
+          "flags": [
+            "mathematical_relation"
+          ]
+        },
+        {
+          "id": "g10-geometry-quantity",
+          "expected": "signed_quantity",
+          "flags": [
+            "signed_quantity"
+          ]
+        },
+        {
+          "id": "g10-statistics-animate",
+          "expected": "predicate_agreement_shift",
+          "flags": [
+            "predicate_agreement_shift"
+          ]
+        },
+        {
+          "id": "g9-tamil-control",
+          "expected": null,
+          "flags": []
+        },
+        {
+          "id": "g10-sign-control",
+          "expected": null,
+          "flags": []
+        },
+        {
+          "id": "g10-inequality-control",
+          "expected": null,
+          "flags": []
+        },
+        {
+          "id": "g9-inanimate-control",
+          "expected": null,
+          "flags": []
+        },
+        {
+          "id": "g10-case-control",
+          "expected": null,
+          "flags": []
+        },
+        {
+          "id": "g9-nfc-control",
+          "expected": null,
+          "flags": []
+        }
+      ]
+    },
+    "original": {
+      "grammarCases": 10,
+      "grammarFlagged": 10,
+      "cleanAndFormattingFlagged": 0
+    }
+  },
+  "screenCommand": "node site/tools/aegis/check_tamil.cjs /workspace/scratch/aegis-tamil-baseline",
+  "mediumSpecificExample": {
+    "task": "g10/ch3/ex3.20/q11/whole",
+    "status": "English implication verified. Tamil premise independently tested and remains source-held."
+  },
+  "localizedCorrections": [
+    "Distinguished the three root cases in Grade 10 Exercise 3.13 Q4 and removed English leakage from the Tamil formula fallback.",
+    "Distinguished the exact intercept from the rounded answer-key choice in Grade 10 Exercise 5.5 Q12."
+  ],
+  "editorialReview": "Pending independent Tamil-medium teacher review. The held-out cases are separate authored controls and mutations, without external adjudication.",
+  "limits": "A reference-based agreement or symbol flag requests review. It does not assess unrestricted Tamil grammar, semantic equivalence of arbitrary paraphrases, or professional editorial quality."
+}

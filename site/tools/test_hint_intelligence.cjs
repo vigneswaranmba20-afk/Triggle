@@ -13,6 +13,8 @@ const { runAudit, loadPublishedRuntime, getPublishedQuestions } = require('./aud
 
 const REPO_ROOT = path.resolve(__dirname, '..', '..');
 const SITE_DIR = path.join(REPO_ROOT, 'site');
+const {items: clarifications} = require('../data/textbook-fidelity/aegis-2025-source-clarifications.json');
+const expectedPublished = 1610 + clarifications.length;
 
 function run() {
   const ctx = loadPublishedRuntime();
@@ -33,7 +35,7 @@ function run() {
   // 2. Complete audit across all published Grade 9 and Grade 10 exercise questions
   const audit = runAudit();
   const s = audit.summary;
-  assert.equal(s.total_questions, 1612, `Expected 1612 published G9/G10 exercise questions, got ${s.total_questions}`);
+  assert.equal(s.total_questions, expectedPublished);
   assert.equal(s.sources.exercise_fallback || 0, 0, 'Zero exercise_fallback hints permitted');
   assert.equal(s.sources.missing || 0, 0, 'Zero missing hints permitted');
   assert.equal(s.classifications.Generic || 0, 0, 'Zero Generic hints permitted');
@@ -47,8 +49,9 @@ function run() {
   assert(s.by_grade[9].average_score >= 95.0, `Grade 9 quality score ${s.by_grade[9].average_score} < 95.0`);
   assert(s.by_grade[10].average_score >= 95.0, `Grade 10 quality score ${s.by_grade[10].average_score} < 95.0`);
 
-  // 4. Verify deterministic resolveForQuestion coverage across all 1,612 items without mutating textbook items
+  // 4. Verify deterministic bilingual hint resolution across all published questions.
   const published = getPublishedQuestions(ctx);
+  for (const row of clarifications) assert.ok(published.some(({grade,item}) => grade === row.grade && item.id === row.id), row.id);
   let resolvedOk = 0;
   for (const { grade, item } of published) {
     const isG9Geo = grade === 9 && String(item.chapter) === '4' && String(item.exercise || '').startsWith('4.');
@@ -57,7 +60,7 @@ function run() {
     assert(r && r.en && r.ta && /[\u0B80-\u0BFF]/.test(r.ta), `Item ${item.id} failed deterministic bilingual hint resolution`);
     resolvedOk++;
   }
-  assert.equal(resolvedOk, 1612);
+  assert.equal(resolvedOk, expectedPublished);
 
   // 5. Offline registration checks
   const sw = fs.readFileSync(path.join(SITE_DIR, 'service-worker.js'), 'utf8');

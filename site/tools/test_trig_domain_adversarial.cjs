@@ -18,8 +18,7 @@ vm.createContext(ctx);
 for (const rel of [
   'data/class-9.js',
   'data/curriculum.js',
-  'data/textbook-exercises/g9-ch6-frontier-2025.js',
-  'data/textbook-exercises/g9-ch6-ex6-5-q5-q6.js'
+  'data/textbook-exercises/g9-ch6-frontier-2025.js'
 ]) {
   vm.runInContext(read(rel), ctx, { filename: rel });
 }
@@ -37,9 +36,9 @@ assert.deepEqual(validAnglesIn0To90, [30, 60], 'Both 30° and 60° satisfy 2 sin
 const q5 = items.find(x => x.id === 'c9-exercise-6-5-q5');
 assert.ok(q5, 'Missing c9-exercise-6-5-q5');
 assert.ok(q5.q.en.includes('(2) 30°') && q5.q.en.includes('(4) 60°'), 'Textbook options preserved');
-assert.ok(q5.steps.some(s => s.en.includes('0° < 2θ < 90°') && s.en.includes('60°')), 'EN working must state acute-angle restriction and note 60°');
-assert.ok(q5.steps.some(s => s.ta.includes('0° < 2θ < 90°') && s.ta.includes('60°')), 'TA working must state acute-angle restriction and note 60°');
-assert.ok(q5.answer.includes('30°') && q5.answer.includes('60°'), 'Answer must note both textbook acute-angle root and unrestricted root');
+assert.ok(q5.steps.some(s => s.eq.includes('0° < 2θ < 90°') && s.en.includes('no such restriction') && s.ta.includes('தரப்படவில்லை')));
+for (const lang of ['en','ta']) assert.match(q5.answer[lang],/30°.*60°/);
+assert.equal(q5.correctIndex,undefined);
 
 // 2. Adversarial check: c9-exercise-6-1-q6 (b sin θ = a cos θ) must retain its positive-length domain caveat.
 const q6 = items.find(x => x.id === 'c9-exercise-6-1-q6');

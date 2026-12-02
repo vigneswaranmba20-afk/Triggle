@@ -890,31 +890,41 @@ const entries=[
         }
       },
       {
-        "en": "Since the discriminant Δ is strictly positive (Δ > 0), the roots of the equation are real and unequal.",
+        "en": "For a ≠ b, the positive discriminant gives two distinct real roots.",
         "eq": "Δ > 0, hence the roots are real and unequal",
         "math": {
           "latex": "\\Delta>0\\quad(\\text{real and unequal roots})",
           "fallback": "Δ > 0, hence the roots are real and unequal",
           "display": true
         },
-        "ta": "தனிச்சுட்டி நேர்மறை என்பதால் மூலங்கள் மெய் மற்றும் சமமற்றவை.",
+        "ta": "a ≠ b எனில் தனிச்சுட்டி நேர்மறை என்பதால் இரு வெவ்வேறு மெய் மூலங்கள் கிடைக்கும்.",
         "mathTa": {
           "latex": "\\Delta>0\\quad(\\text{சமமற்ற மெய் மூலங்கள்})",
-          "fallback": "Δ > 0, எனவே the மூலங்கள் மெய் மற்றும் சமமற்றவை",
+          "fallback": "Δ > 0, எனவே மூலங்கள் மெய் மற்றும் சமமற்றவை",
+          "display": true
+        }
+      },
+      {
+        "en": "If a = b, substitute before applying the discriminant test. When a is nonzero the equation is linear, with only x = 0. When a = b = 0, every real x is a solution. The printed conclusion requires a ≠ b.",
+        "ta": "a = b எனில் தனிச்சுட்டியைப் பயன்படுத்துவதற்கு முன் பிரதியிடுக. a பூச்சியமல்ல என்றால் நேரியல் சமன்பாட்டிற்கு x = 0 மட்டுமே தீர்வு. a = b = 0 என்றால் எல்லா மெய் எண்களும் தீர்வுகள். அச்சிட்ட முடிவுக்கு a ≠ b தேவை.",
+        "eq": "a = b: −12ax = 0",
+        "math": {
+          "latex": "a=b:\\quad -12ax=0",
+          "fallback": "a = b: −12ax = 0",
           "display": true
         }
       }
     ],
-    "answer": "Hence proved: the roots are real and unequal.",
+    "answer": "Two distinct real roots when a ≠ b. If a = b ≠ 0, only x = 0. If a = b = 0, every real x.",
     "answerMath": {
       "en": {
-        "latex": "\\begin{aligned}\\Delta&=36\\big[(a+b)^2+(a-b)^2\\big]>0\\\\\\text{Roots }&\\text{are real and unequal}\\end{aligned}",
-        "fallback": "Hence proved: the roots are real and unequal.",
+        "latex": "\\begin{gathered}a\\ne b:\\quad\\text{two distinct real roots}\\\\a=b\\ne0:\\quad x=0\\\\a=b=0:\\quad x\\in\\mathbb{R}\\end{gathered}",
+        "fallback": "Two distinct real roots when a ≠ b. If a = b ≠ 0, only x = 0. If a = b = 0, every real x.",
         "display": true
       },
       "ta": {
-        "latex": "\\begin{aligned}\\Delta&=36\\big[(a+b)^2+(a-b)^2\\big]>0\\\\\\text{மூலங்கள் }&\\text{மெய் மற்றும் சமமற்றவை}\\end{aligned}",
-        "fallback": "நிரூபிக்கப்பட்டது: the மூலங்கள் மெய் மற்றும் சமமற்றவை.",
+        "latex": "\\begin{gathered}a\\ne b:\\quad\\text{இரு வெவ்வேறு மெய் மூலங்கள்}\\\\a=b\\ne0:\\quad x=0\\\\a=b=0:\\quad x\\in\\mathbb{R}\\end{gathered}",
+        "fallback": "a ≠ b எனில் இரு வெவ்வேறு மெய் மூலங்கள். a = b ≠ 0 எனில் x = 0 மட்டுமே. a = b = 0 எனில் எல்லா மெய் எண்களும் தீர்வுகள்.",
         "display": true
       }
     },

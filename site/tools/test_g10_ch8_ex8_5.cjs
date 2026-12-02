@@ -13,11 +13,20 @@ for (const [, file] of read('index.html').matchAll(/<script src="\.\/(data\/[^?"
 }
 const grade = context.window.TRIGGLE_CLASSES[10];
 const chapter = context.window.TRIGGLE_CURRICULUM.grades.find(g => g.grade === 10).chapters.find(c => c.number === 8);
-const items = grade.items.filter(row => row.chapter === '8' && row.exercise === '8.5');
+const allItems = grade.items.filter(row => row.chapter === '8' && row.exercise === '8.5');
 const canonical = inventory.questions.map(q => 'c10-8-ex8-5-q' + q.question);
 assert.equal(new Set(grade.items.map(row => row.id)).size, grade.items.length);
 assert.equal(canonical.length, 15);
 assert.deepEqual([...evidence.items, ...evidence.blocked].map(row => row.id).sort(), canonical.slice().sort());
+assert.deepEqual(Array.from(allItems, row => row.id), canonical);
+const [sourceHold] = evidence.blocked;
+const diagnostic = allItems.find(row => row.id === sourceHold.id);
+assert.equal(diagnostic.correctIndex, undefined);
+for (const lang of ['en','ta']) {
+  assert.equal(diagnostic.q[lang].split('\n')[0], sourceHold.textbookPrompt[lang]);
+  for (const choice of sourceHold.textbookChoices[lang]) assert.ok(diagnostic.q[lang].includes(choice));
+}
+const items = allItems.filter(row => row !== diagnostic);
 assert.deepEqual(Array.from(items, row => row.id), evidence.items.map(row => row.id));
 assert.ok(read('service-worker.js').includes('./data/textbook-exercises/g10-ch8-ex8-5.js'));
 

@@ -1,4 +1,4 @@
-/* Grade 10, revised 2025. Exercise 8.5. The under-specified Q11 is in the fidelity record. */
+/* Grade 10, revised 2025. Exercise 8.5. Q11 has a conditional, unscored explanation. */
 (() => {
   'use strict';
   const grade = window.TRIGGLE_CLASSES[10];
@@ -26,11 +26,10 @@
       title,
       q: both(literal(en), literal(ta)),
       questionMath: both(en, ta),
-      choices: answers.map((value, i) => both(
+      ...(answers ? {choices: answers.map((value, i) => both(
         ['(' + 'ABCD'[i] + ') ', value.en],
         ['(' + 'அஆஇஈ'[i] + ') ', value.ta]
-      )),
-      correctIndex,
+      )), correctIndex} : {}),
       steps,
       answer,
       ...(answerLatex ? {answerMath: math(answer.en, tex`\boxed{${answerLatex}}`)} : {}),
@@ -45,6 +44,24 @@
     };
   }
   const same = value => both(value, value);
+  const pageFractions = [fraction('3','10'), fraction('7','10'), fraction('3','9'), fraction('7','9')];
+  const pageChoices = letters => [...letters].flatMap((letter, i) => [(i ? '     ' : '\n') + '(' + letter + ') ', pageFractions[i]]);
+  const pageDigits = question(11, both('The page count changes the probability', 'பக்க எண்ணிக்கையைப் பொறுத்து நிகழ்தகவு மாறும்'),
+    ['11. A page is selected at random from a book. The probability that the digit at units place of the page number chosen is less than 7 is', ...pageChoices('ABCD')],
+    ['11. ஒரு புத்தகத்திலிருந்து சமவாய்ப்பு முறையில் ஒரு பக்கம் தேர்ந்தெடுக்கப்படுகிறது. அந்தப் பக்க எண்ணின் ஒன்றாம் இட மதிப்பானது 7-ஐ விடக் குறைவாக இருப்பதற்கான நிகழ்தகவானது', ...pageChoices('அஆஇஈ')],
+    null, null, [
+      step('In each full block of ten pages, the units digits below 7 are 0, 1, 2, 3, 4, 5 and 6. The remaining pages after the full blocks start with a units digit of 1.',
+        'ஒவ்வொரு முழுப் பத்துப் பக்கத் தொகுதியிலும் 7-ஐ விடக் குறைந்த ஒன்றாம் இட இலக்கங்கள் 0, 1, 2, 3, 4, 5, 6. முழுத் தொகுதிகளுக்குப் பின் மீதமுள்ள பக்கங்களில் ஒன்றாம் இட இலக்கம் 1-இல் தொடங்கும்.',
+        'For N = 10k + r, 0 ≤ r < 10: P = (7k + min(r, 6))/N',
+        tex`\begin{aligned}N&=10k+r,\quad 0\le r<10\\P&=\dfrac{7k+\min(r,6)}{N}\end{aligned}`),
+      step('For pages 1 to 10, seven pages qualify. For pages 1 to 9, only pages 1 to 6 qualify. Both books omit the number of pages. The English key gives 7/10, which is valid for a multiple of ten pages. The Tamil key gives 3/10, which counts the other three digits in a full block.',
+        '1 முதல் 10 வரையிலான பக்கங்களில் ஏழு பக்கங்கள் பொருந்தும். 1 முதல் 9 வரை இருந்தால் 1 முதல் 6 வரையிலான பக்கங்கள் மட்டுமே பொருந்தும். இரு நூல்களிலும் பக்க எண்ணிக்கை இல்லை. பக்க எண்ணிக்கை பத்தின் மடங்காக இருந்தால் ஆங்கில விடைக்குறிப்பிலுள்ள 7/10 பொருந்தும். தமிழ் விடைக்குறிப்பிலுள்ள 3/10 ஒரு முழுத் தொகுதியின் மற்ற மூன்று இலக்கங்களைக் கணக்கிடுகிறது.',
+        'N = 10 ⇒ P = 7/10; N = 9 ⇒ P = 6/9',
+        tex`N=10\implies P=\dfrac7{10},\quad N=9\implies P=\dfrac69`)
+    ], both('The printed information gives no unique probability. English key: (B) 7/10. Tamil key: (அ) 3/10.',
+      'அச்சிட்ட தகவலைக் கொண்டு ஒரே நிகழ்தகவைத் தீர்மானிக்க இயலாது. ஆங்கில விடைக்குறிப்பு (B) 7/10. தமிழ் விடைக்குறிப்பு (அ) 3/10.'));
+  pageDigits.hint = both('List the qualifying units digits for pages 1 to 9, then include page 10 and compare.',
+    '1 முதல் 9 வரையிலான பக்கங்களில் பொருந்தும் ஒன்றாம் இட இலக்கங்களைப் பட்டியலிடுக. பின்னர் 10-ஆம் பக்கத்தைச் சேர்த்து ஒப்பிடுக.');
   const items = [
     question(1, both('Recognising a measure of centre', 'மைய அளவை அறிதல்'),
       '1. Which of the following is not a measure of dispersion?',
@@ -154,6 +171,7 @@
           'ஒவ்வொரு கூழாங்கல்லும் சமவாய்ப்பில் கிடைப்பதால் சாதகமான எண்ணிக்கையை மொத்த எண்ணிக்கையால் வகுக்கவும்.',
           'P(A) = p/(p + q + r)', tex`P(A)=\dfrac{p}{p+q+r}`)
       ], same('p/(p + q + r)'), tex`\dfrac{p}{p+q+r}`),
+    pageDigits,
     question(12, both('Getting a job and its complement', 'வேலை கிடைப்பதும் அதன் நிரப்பு நிகழ்ச்சியும்'),
       ['12. The probability of getting a job for a person is ', fraction('x','3'), '. If the probability of not getting the job is ', fraction('2','3'), ' then the value of x is'],
       ['12. ஒரு நபருக்கு வேலை கிடைப்பதற்கான நிகழ்தகவானது ', fraction('x','3'), '. வேலை கிடைக்காமல் இருப்பதற்கான நிகழ்தகவு ', fraction('2','3'), ' எனில் x-யின் மதிப்பானது'],

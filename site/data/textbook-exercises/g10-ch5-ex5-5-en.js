@@ -1798,7 +1798,7 @@ const entries = [
     },
     "steps": [
       {
-        "en": "Quick Solution Plan: Divide 8y = 4x + 21 through by 8 to isolate y: y = 0.5x + 2.625, so slope is 0.5 and y-intercept rounds to 2.6 — Option (A).",
+        "en": "Quick Solution Plan: Divide 8y = 4x + 21 through by 8 to isolate y: y = 0.5x + 2.625. In the form y = mx + c, m is the slope and c is the exact y-intercept.",
         "eq": "y = (4/8)x + 21/8 = 0.5x + 2.625",
         "math": {
           "latex": "y = \\dfrac{4}{8}x + \\dfrac{21}{8} = 0.5x + 2.625",
@@ -1807,19 +1807,19 @@ const entries = [
         }
       },
       {
-        "en": "Understand Deeply — Comparing y = 0.5x + 2.625 against y = mx + c directly matches slope m = 0.5 and y-intercept c ≈ 2.6 (Option A).",
-        "eq": "m = 0.5 and c = 2.625 ≈ 2.6, option (A)",
+        "en": "Understand Deeply — None of the choices gives the exact intercept. The answer key’s option (A) corresponds to rounding 2.625 to one decimal place. The question does not request this rounding.",
+        "eq": "m = 0.5, c = 21/8 = 2.625",
         "math": {
-          "latex": "m = 0.5,\\qquad c \\approx 2.6\\quad(\\text{Option (A)})",
-          "fallback": "m = 0.5 and c = 2.625 ≈ 2.6, option (A)",
+          "latex": "m=0.5,\\qquad c=\\dfrac{21}{8}=2.625",
+          "fallback": "m = 0.5, c = 21/8 = 2.625",
           "display": true
         }
       }
     ],
-    "answer": "(A) The slope is 0.5 and the y intercept is 2.6",
+    "answer": "Exact slope: 0.5. Exact y-intercept: 2.625. Option (A) applies after rounding the intercept to one decimal place.",
     "answerMath": {
-      "latex": "\\text{(A) } m=0.5,\\; c \\approx 2.6",
-      "fallback": "(A) The slope is 0.5 and the y intercept is 2.6",
+      "latex": "\\begin{aligned}m&=0.5,\\quad c=\\dfrac{21}{8}=2.625\\\\ c&\\approx 2.6\\quad\\text{(A, to one decimal place)}\\end{aligned}",
+      "fallback": "Exact slope: 0.5. Exact y-intercept: 2.625. Option (A) applies after rounding the intercept to one decimal place.",
       "display": true
     },
     "kind": "textbook",

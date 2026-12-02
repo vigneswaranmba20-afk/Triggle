@@ -301,7 +301,7 @@ function buildInventory({ root = ROOT, deploymentStatus = 'merged-and-deployed-b
         let deployState = 'not-implemented';
         let note = null;
 
-        if (blockedReason && (partMatches.length === 0 || spec.chapter === 4)) {
+        if (blockedReason && (partMatches.length === 0 || spec.chapter === 4 || (spec.chapter === 3 && spec.exercise === '3.20') || spec.chapter === 8)) {
           status = 'BLOCKED';
           note = blockedReason;
           if (spec.chapter === 3 || spec.chapter === 4) {

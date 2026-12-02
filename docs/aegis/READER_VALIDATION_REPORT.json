@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "scope": "Browser observations on baseline and local candidate. Grade 9 unchanged coverage uses the historical TRACE sweep.",
+  "grade10Baseline": {
+    "tasks": 939,
+    "enReviewed": 918,
+    "taReviewed": 914,
+    "enRendered": 933,
+    "taRendered": 933,
+    "uniqueRoutes": 881,
+    "conceptRoutes": 194,
+    "conceptCheckFailures": 0,
+    "observedPageErrors": []
+  },
+  "grade10Candidate": {
+    "tasks": 939,
+    "enReviewed": 919,
+    "taReviewed": 914,
+    "enRendered": 939,
+    "taRendered": 939,
+    "uniqueRoutes": 887,
+    "conceptRoutes": 194,
+    "conceptCheckFailures": 0,
+    "observedPageErrors": []
+  },
+  "focused": {
+    "origin": "local-source",
+    "routes": 8,
+    "widths": [
+      320,
+      360,
+      390,
+      412,
+      768,
+      1280
+    ],
+    "checks": 96,
+    "unscored": true,
+    "hintResetVerified": true,
+    "savedProgressVerified": true,
+    "pageErrors": []
+  },
+  "diagramConcepts": {
+    "conceptLocaleRoutes": 310,
+    "missing": 0,
+    "routesWithSvg": 159,
+    "states": 1196,
+    "statesWithPictures": 807,
+    "renderedInstances": 1065,
+    "flaggedInstances": 231,
+    "boundaryFlags": 0,
+    "horizontallyClipped": 0
+  }
+}

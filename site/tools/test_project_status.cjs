@@ -15,6 +15,8 @@ for(const [label,stamp] of [['generated',generatedAt],['snapshot',snapshotAt]])
 // The snapshot is allowed to lag the head commit, but must never be future-dated.
 assert(Date.parse(snapshotAt)<=Date.now()+60000,'Snapshot provenance timestamp is in the future');
 assert.deepEqual(manifest.grades.map(g=>g.totalChapters),[9,8,12,12]);
+assert.deepEqual(manifest.curriculumCompletion.grades.map(g=>[g.grade,g.prescribedTasks,g.candidate.missingReader,g.candidate.sourceVerified.both]),
+  [[9,843,0,836],[10,939,0,913]]);
 for(const g of manifest.grades){assert.equal(g.completedEnglishChapters+g.partialChapters+g.pendingChapters,g.totalChapters);assert.equal(g.coveragePercent,null);assert.equal(g.wholeGradeTaskDenominator,null);}
 // AUD14-02: the seven published textbook parts must appear in the actual
 // chapter exercise inventory, not merely as directly addressable questions.

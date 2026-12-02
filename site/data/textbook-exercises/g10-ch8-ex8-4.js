@@ -24,8 +24,8 @@
       q: bilingual(fallback(questionMath.en), fallback(questionMath.ta)),
       questionMath,
       steps,
-      answer: bilingual(answer, answer),
-      answerMath: math(answer, tex`\boxed{${answerLatex}}`),
+      answer: typeof answer === 'string' ? bilingual(answer, answer) : answer,
+      ...(answerLatex ? {answerMath: math(answer, tex`\boxed{${answerLatex}}`)} : {}),
       kind: 'textbook',
       source,
       reference: `TN SCERT, Grade 10 Mathematics, revised 2025. English printed p. 329 / PDF p. 335. Tamil printed p. ${tamilPage} / PDF p. ${tamilPage + 6}. Both pages visually checked.`,
@@ -52,7 +52,27 @@
     'P(A ∪ B) = P(A) + P(B) − P(A ∩ B)', tex`P(A\cup B)=P(A)+P(B)-P(A\cap B)`);
   const plain = (en, ta) => bilingual(prompt(en), prompt(ta));
 
+  const impossibleGivens = ['P(A) = 2/3, P(B) = 2/5, P(A ∪ B) = 1/3',
+    tex`P(A)=\dfrac23,\quad P(B)=\dfrac25,\quad P(A\cup B)=\dfrac13`];
+  const intersection = ['P(A ∩ B)', tex`P(A\cap B)`];
+  const inconsistent = question('1', bilingual('Check whether these probabilities can coexist', 'இந்த நிகழ்தகவுகள் ஒரே நேரத்தில் அமையுமா?'),
+    bilingual(prompt('1. If ', impossibleGivens, ' then find ', intersection, '.'),
+      prompt('1. ', impossibleGivens, ' எனில், ', intersection, ' காண்க.')), [
+      step('Every outcome in A is also in the union. A union cannot have a smaller probability than A, but that is what the question gives.',
+        'A-இல் உள்ள ஒவ்வொரு விளைவும் சேர்ப்பிலும் உள்ளது. எனவே சேர்ப்பின் நிகழ்தகவு A-இன் நிகழ்தகவை விடக் குறைவாக இருக்க முடியாது. ஆனால் வினாவில் குறைவாகக் கொடுக்கப்பட்டுள்ளது.',
+        'A ⊆ A ∪ B ⇒ P(A ∪ B) ≥ P(A); 1/3 < 2/3',
+        tex`\begin{aligned}A\subseteq A\cup B&\implies P(A\cup B)\ge P(A)\\\dfrac13&<\dfrac23\end{aligned}`),
+      step('Substituting mechanically into the addition rule gives the answer key’s 11/15. An intersection is contained in each event, so 11/15 cannot be its probability here.',
+        'கூட்டல் விதியில் மதிப்புகளைப் பிரதியிட்டால் விடைக்குறிப்பிலுள்ள 11/15 கிடைக்கிறது. ஆனால் வெட்டு இரு நிகழ்ச்சிகளுக்கும் உட்கணம். எனவே இங்கு 11/15 அதன் நிகழ்தகவாக இருக்க முடியாது.',
+        '2/3 + 2/5 − 1/3 = 11/15 > 2/5',
+        tex`\dfrac23+\dfrac25-\dfrac13=\dfrac{11}{15}>\dfrac25`)
+    ], bilingual('No such events exist with the three printed probabilities. The answer key’s 11/15 is not a valid intersection probability.',
+      'அச்சிட்ட மூன்று நிகழ்தகவுகளும் பொருந்தும் நிகழ்ச்சிகள் இல்லை. விடைக்குறிப்பிலுள்ள 11/15 செல்லுபடியாகும் வெட்டு நிகழ்தகவு அல்ல.'));
+  inconsistent.hint = bilingual('Compare event A with the union. Which contains the other?',
+    'A நிகழ்ச்சியையும் சேர்ப்பையும் ஒப்பிடுக. எது மற்றொன்றை உள்ளடக்கியது?');
+
   const items = [
+    inconsistent,
     question('2(i)', bilingual('Probability of not A', 'A நிகழாமல் இருப்பதற்கான நிகழ்தகவு'), q2, [
       complement,
       step('Use the complement rule for A.', 'நிரப்பு நிகழ்ச்சிக்கான விதியை A-க்குப் பயன்படுத்துக.',
