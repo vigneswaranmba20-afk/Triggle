@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "branch": "codex/project-aegis-v1",
   "baselineCommit": "a4971e31d0b5e12991a12641eae23ee4b85c379a",
-  "currentCommit": "b4a2d49e92223133e089749dbbbb4046b9e54279",
+  "currentCommit": "0b533f6ad4b6602c4a63b554a936b12604ad386f",
   "commitBasis": "Latest implementation commit. Checkpoint-only commits are tracked by branch HEAD.",
   "completedPhases": [
     "A. Canonical inventory and source-count reconciliation",
@@ -27,10 +27,13 @@
     "docs/aegis/MATH_VALIDATION_REPORT.json",
     "docs/aegis/PROJECT_AEGIS_V1_REPORT.md",
     "docs/aegis/READER_VALIDATION_REPORT.json",
+    "docs/aegis/RESUME_CHECKPOINT.json",
     "docs/aegis/SOURCE_EXCEPTION_REGISTER.json",
     "docs/aegis/TAMIL_VALIDATION_REPORT.json",
     "docs/aegis/VIDEO_PRIORITY_BACKLOG.json",
     "docs/exam-intelligence/g10-practice/textbook/reconcile.cjs",
+    "site/assets/g10-ch6-concepts.js",
+    "site/assets/real-numbers-journey.js",
     "site/data/frontier-exercise-hints.js",
     "site/data/g10-ch8-concepts.js",
     "site/data/g9-clear-math.js",
@@ -48,6 +51,7 @@
     "site/data/why-step-g9.js",
     "site/service-worker.js",
     "site/tools/aegis/build_ledger.cjs",
+    "site/tools/aegis/check_diagrams.cjs",
     "site/tools/aegis/check_reader.cjs",
     "site/tools/aegis/check_tamil.cjs",
     "site/tools/aegis/verify_math.py",
@@ -59,7 +63,9 @@
     "site/tools/test_g10_ch3_final_release.cjs",
     "site/tools/test_g10_ch8_ex8_4.cjs",
     "site/tools/test_g10_ch8_ex8_5.cjs",
+    "site/tools/test_g10_ch8_ex8_5_browser.cjs",
     "site/tools/test_g10_geometry_completion.cjs",
+    "site/tools/test_g10_geometry_completion_browser.cjs",
     "site/tools/test_g9_ch5_complete.cjs",
     "site/tools/test_g9_clear_math.cjs",
     "site/tools/test_g9_ex6_5_q5_q6.cjs",
@@ -67,20 +73,20 @@
     "site/tools/test_hint_intelligence_browser.py",
     "site/tools/test_project_status.cjs",
     "site/tools/test_standard_solutions.cjs",
-    "site/tools/test_trig_domain_adversarial.cjs",
-    "docs/aegis/RESUME_CHECKPOINT.json"
+    "site/tools/test_trig_domain_adversarial.cjs"
   ],
   "verifiedCorrectionBatches": [
     "Eight source-held textbook routes in both languages",
     "Grade 10 Exercise 3.13 Q4 domain and degenerate cases",
     "Grade 10 Exercise 5.5 Q12 exact intercept and rounded choice",
     "Grade 9 Exercise 5.6 question-specific hints",
-    "Grade 10 probability containment explanation"
+    "Grade 10 probability containment explanation",
+    "Two concept diagrams with label collisions at the slider extrema"
   ],
   "outstandingDefects": [
     "33 tasks retain at least one source hold",
     "Independent Tamil editorial review pending",
-    "231 DiagramGuard rendered instances carry label or stroke flags requiring visual adjudication"
+    "205 rendered instances carry label-to-stroke flags requiring visual adjudication"
   ],
   "testsExecuted": [
     {
@@ -114,12 +120,34 @@
     {
       "command": "node site/tools/audit_diagramguard_concepts.cjs",
       "result": "310 localized concept routes, 0 missing, 0 boundary flags, 0 horizontal clipping flags"
+    },
+    {
+      "command": "npm test",
+      "result": "Passed the full repository unit and curriculum suite"
+    },
+    {
+      "command": "CHROMIUM_PATH=/usr/bin/chromium python site/tools/test_hint_intelligence_browser.py",
+      "result": "Passed at 320, 360, 390 and 412 CSS px"
+    },
+    {
+      "command": "CHROMIUM_PATH=/usr/bin/chromium node site/tools/test_launchguard_migration_browser.cjs",
+      "result": "Verified offline state and crash recovery through four release versions, interrupted updates and multi-tab coordination"
+    },
+    {
+      "command": "node site/tools/audit_diagramguard_concepts.cjs",
+      "result": "Label-overlap flags 16 to zero across 310 localized concept routes; zero boundaries and horizontal clipping flags"
+    },
+    {
+      "command": "CHROMIUM_PATH=/usr/bin/chromium node site/tools/aegis/check_diagrams.cjs",
+      "result": "Passed 48 settings across four widths and both languages"
     }
   ],
   "release": {
     "state": "candidate-pending-required-gates",
     "productionRevision": "a4971e31d0b5e12991a12641eae23ee4b85c379a",
-    "androidBuildRequested": false
+    "androidBuildRequested": false,
+    "pullRequest": 540,
+    "url": "https://github.com/vigneswaranmba20-afk/Triggle/pull/540"
   },
   "resumeCommands": [
     "git fetch origin main codex/project-aegis-v1",
@@ -131,6 +159,7 @@
     "CHROMIUM_PATH=/usr/bin/chromium node site/tools/aegis/check_reader.cjs",
     "gh pr checks --watch",
     "gh run list --branch main --workflow cloudflare-direct.yml",
-    "AEGIS_READER_URL=https://samacheermaths.in/site/index.html CHROMIUM_PATH=/usr/bin/chromium node site/tools/aegis/check_reader.cjs"
+    "AEGIS_READER_URL=https://samacheermaths.in/site/index.html CHROMIUM_PATH=/usr/bin/chromium node site/tools/aegis/check_reader.cjs",
+    "CHROMIUM_PATH=/usr/bin/chromium node site/tools/aegis/check_diagrams.cjs"
   ]
 }
