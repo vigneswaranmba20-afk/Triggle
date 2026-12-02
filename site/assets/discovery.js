@@ -5,52 +5,36 @@
   const escapeHtml=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const words={
     en:{
-      eyebrow:'WELCOME TO SAMACHEER MATHS',heading:'Maths should make sense.',
-      desc:'Explore one idea, see why it works, and solve the next problem yourself. Mathematics for Classes 9–10, in English and Tamil.',
-      start:'Start learning',discover:'Find a chapter',
       find:'Search by chapter or topic',findPlaceholder:'Try algebra, sets, கண மொழி...',
       quick:'Jump straight to a chapter',choose:'Choose a chapter…',
       classes:'Choose your class',class:'Class',chapter:'Chapter',
-      mapped:'Chapters mapped',questions:'Existing questions',
       readytag:'Interactive mini-lessons available',planned:'Chapter mapped · More lessons coming',
-      learn:'Understand one idea',explore:'Explore a visual',practice:'Try on paper',
-      step1:'Short, clear explanations in your language.',
-      step2:'Move a shape or number to understand the rule.',
-      step3:'Use what you learnt away from the screen.',
-      difference:'A simpler way to learn',access:'Free core learning · No sign-in · Offline after the first visit',
-      featured:'Try the interactive Set Language lesson',
-      featuredDesc:'Seven short ideas, a Venn-diagram lab, and step-by-step reasoning.',
-      view:'Open chapter',empty:'No matching chapters. Try another word.',
-      board:'Tamil Nadu State Board curriculum',subtitle:'Samacheer Kalvi Mathematics — Grades 9 & 10',about:'About Samacheer Maths',homeChapterCount:'chapters',mathematics:'Mathematics',chapterCount:'chapters',
-      yourClass:'Your class',pick:'Pick a chapter and start with what is available today.',
-      back:'All classes',chooseClass:'Change class',allChapters:'All chapters in this class',
-      tip:'You can always use the Chapters menu or the class numbers below.',
-      status:'Curriculum mapped, full lessons being developed',
-      startHere:'A good place to start'
+      empty:'No matching chapters. Try another word.',
+      board:'Tamil Nadu State Board · Free Learning',subtitle:'Free Samacheer Kalvi Maths for Classes 9 & 10 in English & Tamil — step-by-step exercises, visual concepts, animated videos and exam prep.',about:'About Samacheer Maths',homeChapterCount:'chapters',mathematics:'Mathematics',chapterCount:'chapters',
+      chooseClassJump:'Choose class',videoOne:'video lesson',videoMany:'video lessons',
+      pathwaysTitle:'Everything you need to master maths',
+      pathExTitle:'Textbook Exercises',pathExSub:'Complete step-by-step worked solutions',
+      pathConTitle:'Interactive Concepts',pathConSub:'Visual labs & geometric proofs',
+      pathVidTitle:'Animated Videos',pathVidSub:'Concept animations in EN & தமிழ்',
+      pathExamTitle:'Public Exam Prep',pathExamSub:'2022–2026 Class 10 DGE board papers',
+      trustLine:'100% Free · English & Tamil · No sign-in · Works offline',
+      chooseClass:'Change class',allChapters:'All chapters in this class'
     },
     ta:{
-      eyebrow:'சமச்சீர் கணிதத்திற்கு நல்வரவு',heading:'கணிதம் எளிதாகப் புரியட்டும்.',
-      desc:'ஒரு கருத்தை ஆராய்ந்து, அது ஏன் சரி என்பதைப் புரிந்து, அடுத்த கணக்கை நீங்களே செய்யுங்கள். 9–10 வகுப்புகளுக்கான ஆங்கில, தமிழ்வழிக் கணிதம்.',
-      start:'கற்கத் தொடங்கு',discover:'அத்தியாயத்தைத் தேடுக',
       find:'அத்தியாயம் அல்லது தலைப்பைத் தேடுக',findPlaceholder:'இயற்கணிதம், கண மொழி, trigonometry...',
       quick:'நேராக அத்தியாயத்திற்குச் செல்ல',choose:'அத்தியாயத்தைத் தேர்ந்தெடுக்கவும்…',
       classes:'உங்கள் வகுப்பைத் தேர்ந்தெடுக்கவும்',class:'வகுப்பு',chapter:'அத்தியாயம்',
-      mapped:'அத்தியாயங்கள் வரைபடமாக்கப்பட்டன',questions:'ஏற்கெனவே உள்ள வினாக்கள்',
       readytag:'சிறு செயல்வழிப் பாடங்கள் உள்ளன',planned:'அத்தியாயம் பட்டியலில் உள்ளது · பாடங்கள் உருவாகின்றன',
-      learn:'ஒரு கருத்தைப் புரிந்துகொள்',explore:'காட்சியில் ஆராய்க',practice:'தாளில் முயல்க',
-      step1:'உங்கள் மொழியில் தெளிவான சிறு விளக்கங்கள்.',
-      step2:'ஒரு படம் அல்லது எண்ணை மாற்றி விதியை அறிக.',
-      step3:'கைப்பேசியை வைத்துவிட்டு நீங்களே கணக்கிடுக.',
-      difference:'கணிதம் கற்க எளிய வழி',access:'அடிப்படைக் கல்வி இலவசம் · கணக்கு தேவையில்லை · முதல் வருகைக்குப் பின் இணையமின்றி இயங்கும்',
-      featured:'செயல்வழிக் கண மொழிப் பாடத்தை முயலுங்கள்',
-      featuredDesc:'ஏழு சிறு கருத்துகள், வென் பட ஆய்வகம், படிப்படியான காரண விளக்கம்.',
-      view:'அத்தியாயத்தைத் திறக்கவும்',empty:'பொருந்தும் அத்தியாயம் இல்லை. வேறு சொல்லை முயலுங்கள்.',
-      board:'தமிழ்நாடு மாநிலப் பாடத்திட்டம்',subtitle:'சமச்சீர் கல்வி கணிதம் — 9 மற்றும் 10 ஆம் வகுப்புகள்',about:'சமச்சீர் கணிதம் பற்றி',homeChapterCount:'இயல்கள்',mathematics:'கணிதம்',chapterCount:'அத்தியாயங்கள்',
-      yourClass:'உங்கள் வகுப்பு',pick:'இப்போது கிடைக்கும் பாடங்களிலிருந்து கற்க ஒரு அத்தியாயத்தைத் தேர்ந்தெடுக்கவும்.',
-      back:'அனைத்து வகுப்புகள்',chooseClass:'வகுப்பை மாற்றுக',allChapters:'இந்த வகுப்பின் எல்லா அத்தியாயங்களும்',
-      tip:'மேலுள்ள அத்தியாயப் பட்டியலையோ கீழுள்ள வகுப்பு எண்களையோ எப்போதும் பயன்படுத்தலாம்.',
-      status:'அத்தியாயப் பட்டியல் தயார்; முழுப் பாடங்கள் உருவாக்கப்படுகின்றன',
-      startHere:'இங்கே தொடங்கலாம்'
+      empty:'பொருந்தும் அத்தியாயம் இல்லை. வேறு சொல்லை முயலுங்கள்.',
+      board:'தமிழ்நாடு மாநிலப் பாடத்திட்டம் · இலவசக் கல்வி',subtitle:'9 & 10 ஆம் வகுப்புகளுக்கான இலவச சமச்சீர் கணிதம் (ஆங்கிலம் & தமிழ்) — படிப்படியான தீர்வுகள், காட்சிப் பாடங்கள், காணொளிகள் மற்றும் தேர்வுத் தயாரிப்பு.',about:'சமச்சீர் கணிதம் பற்றி',homeChapterCount:'இயல்கள்',mathematics:'கணிதம்',chapterCount:'அத்தியாயங்கள்',
+      chooseClassJump:'வகுப்பைத் தேர்ந்தெடு',videoOne:'காணொளிப் பாடம்',videoMany:'காணொளிப் பாடங்கள்',
+      pathwaysTitle:'கணிதத்தை எளிதாகக் கற்க தேவையான அனைத்தும்',
+      pathExTitle:'பாடநூல் பயிற்சிகள்',pathExSub:'படிப்படியான முழுத் தீர்வுகள்',
+      pathConTitle:'செயல்வழிக் கருத்துகள்',pathConSub:'காட்சி ஆய்வகங்களும் வடிவியல் நிரூபணங்களும்',
+      pathVidTitle:'காட்சி காணொளிகள்',pathVidSub:'ஆங்கிலம் & தமிழ் கருத்துப் பாடங்கள்',
+      pathExamTitle:'பொதுத் தேர்வுத் தயாரிப்பு',pathExamSub:'2022–2026 10 ஆம் வகுப்பு அரசு வினாத்தாள்கள்',
+      trustLine:'முற்றிலும் இலவசம் · ஆங்கிலம் & தமிழ் · உள்நுழைவு தேவையில்லை · இணையமின்றி இயங்கும்',
+      chooseClass:'வகுப்பை மாற்றுக',allChapters:'இந்த வகுப்பின் எல்லா அத்தியாயங்களும்'
     }
   };
   function mount(root,opts){
@@ -103,10 +87,14 @@
           '<option value="'+escapeHtml(c.id)+'">'+escapeHtml(t.chapter)+' '+c.number+' · '+escapeHtml(tr(c.title))+'</option>'
         ).join('')+'</optgroup>').join('');
     }
+    const videoMeta=window.TriggleVideoShowcase?.getSpotlight?.()||window.TRIGGLE_VIDEO_SPOTLIGHT||null;
     function gradeCard(g){
+      const vc=Number(videoMeta?.gradeCounts?.[g.grade])||0;
+      const vNote=vc>0?'<span class="home-grade-video-note"><span aria-hidden="true">▶</span> '+vc+' '+escapeHtml(vc===1?t.videoOne:t.videoMany)+'</span>':'';
       return `<a href="${escapeHtml(routeHref({class:g.grade}))}" data-grade="${g.grade}" class="discover-grade discover-grade-${g.grade}">
         <span class="home-grade-label">${escapeHtml(t.class)} <b>${g.grade}</b></span>
         <span class="home-chapter-count">${g.chapters.length} ${escapeHtml(t.homeChapterCount)}</span>
+        ${vNote}
       </a>`;
     }
     const isAndroidApp = Boolean(androidRelease ||
@@ -141,7 +129,7 @@
       const href='./exam-papers/'+(lang==='ta'?'?lang=ta':'');
       const title=lang==='ta'?'பொதுத் தேர்வு வினாத்தாள்கள்':'Public Exam Papers';
       const sub=lang==='ta'?'10 ஆம் வகுப்பு · 2022–2026 அரசுப் பொதுத் தேர்வு கணிதம்':'Class 10 · 2022–2026 official DGE Mathematics papers';
-      const badge=lang==='ta'?'2022–2026':'2022–2026';
+      const badge='2022–2026';
       return `<a class="home-exam-entry" href="${href}" data-exam-papers-entry>
         <span class="home-exam-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l5 5v13H6z"/><path d="M15 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span>
         <span class="home-exam-copy">
@@ -152,23 +140,42 @@
         <span class="home-exam-arrow" aria-hidden="true">→</span>
       </a>`;
     }
+    function pathwaysBlock(){
+      const vidCount=Number(videoMeta?.totalLessons)||0;
+      const vidSub=vidCount>0?vidCount+' '+(lang==='ta'?'காணொளிகள் · EN & தமிழ்':'lessons · EN & தமிழ்'):t.pathVidSub;
+      const ico=d=>'<span class="home-pathway-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+d+'</svg></span>';
+      const examTile=androidRelease?'':`<a class="home-pathway-card" href="./exam-papers/${lang==='ta'?'?lang=ta':''}">${ico('<path d="M6 3h9l5 5v13H6zM15 3v5h5M9 13h6M9 17h4"/>')}<strong>${escapeHtml(t.pathExamTitle)}</strong><span>${escapeHtml(t.pathExamSub)}</span></a>`;
+      return `<div class="home-pathways" role="region" aria-labelledby="home-pathways-title"><h2 id="home-pathways-title">${escapeHtml(t.pathwaysTitle)}</h2><div class="home-pathway-grid${androidRelease?' is-three':''}">`+
+        `<a class="home-pathway-card" href="${escapeHtml(routeHref({class:10}))}" data-grade="10">${ico('<path d="M4 6h16M4 11h16M4 16h9m6 1 2 2 4-4"/>')}<strong>${escapeHtml(t.pathExTitle)}</strong><span>${escapeHtml(t.pathExSub)}</span></a>`+
+        `<a class="home-pathway-card" href="${escapeHtml(routeHref({class:9}))}" data-grade="9">${ico('<circle cx="9" cy="12" r="5"/><circle cx="15" cy="12" r="5"/>')}<strong>${escapeHtml(t.pathConTitle)}</strong><span>${escapeHtml(t.pathConSub)}</span></a>`+
+        `<button type="button" class="home-pathway-card home-pathway-video" data-open-video-library aria-haspopup="dialog" aria-controls="spotlightLibraryDialog">${ico('<circle cx="12" cy="12" r="9"/><polygon points="10,8.5 16.5,12 10,15.5" fill="currentColor" stroke="none"/>')}<strong>${escapeHtml(t.pathVidTitle)}</strong><span>${escapeHtml(vidSub)}</span></button>`+
+        examTile+`</div><p class="home-trust-line">${escapeHtml(t.trustLine)}</p></div>`;
+    }
     let body='';
     if(mode==='home'){
       const aboutAttrs = isAndroidApp ? 'data-triggle-about' : 'data-triggle-install data-triggle-about';
+      const watchCta = window.TriggleVideoShowcase?.renderWatchCta?.(lang) || '';
+      const videoShowcase = window.TriggleVideoShowcase?.renderHomeSpotlight?.(lang, routeHref) || '';
       body=`<div class="discover-home-minimal">
         <header class="home-studio-cover">
           <div class="home-cover-type">
-            <p>${escapeHtml(t.board)}</p>
+            <p class="home-cover-eyebrow">${escapeHtml(t.board)}</p>
             <h1>${escapeHtml(t.mathematics)}</h1>
             <p class="home-cover-subtitle">${escapeHtml(t.subtitle)}</p>
+            <div class="home-cover-actions">
+              ${watchCta}
+              <a class="home-cover-jump" href="#discover-classes-title">${escapeHtml(t.chooseClassJump)} <span aria-hidden="true">↓</span></a>
+            </div>
           </div>
         </header>
+        ${videoShowcase}
         <section class="discover-home-classes" aria-labelledby="discover-classes-title">
           <h2 id="discover-classes-title">${escapeHtml(t.classes)}</h2>
           <div class="discover-grade-grid">${visibleGrades.map(gradeCard).join('')}</div>
           ${grade12Card()}
           ${examPapersCard()}
         </section>
+        ${pathwaysBlock()}
         <div class="home-app-info"><button type="button" class="triggle-app-info" ${aboutAttrs}>${escapeHtml(t.about)}</button></div>
         <footer class="home-copyright"><small>© 2026 VER labs</small></footer>
       </div>`;
@@ -198,6 +205,7 @@
       staticHome.replaceChildren(staticHome.firstElementChild,...[...next.children].slice(1));
       staticHome.removeAttribute('data-static-home');
     } else root.innerHTML=body;
+    if (mode==='home') window.TriggleVideoShowcase?.wire?.(root, {lang, routeHref});
     const switchClass=root.querySelector('[data-switch-class]');
     const classOptions=root.querySelector('#discover-class-options');
     if(switchClass&&classOptions){
