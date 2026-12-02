@@ -2,6 +2,24 @@
 
 The 2025 SCERT mathematics books in English and Tamil were retrieved from their registered Drive files. Both file hashes matched the source register. The 69 exercise sections contain 664 printed question numbers. Each language is an edition of the same exercise population. Historical example cards and separate original practice are excluded.
 
+## Coverage of the paired books
+
+The adapted release tested at 08:39:44 UTC on December 2, 2026 contained 933 of the 939 source tasks in each reader. Source wording, options, figures where applicable, worked mathematics and rendered content were reviewed for all 939. The audit credited 918 in English and 914 in Tamil. There are 913 tasks verified in both. Six tasks have no reader destination in either language. Among the 933 rendered tasks, 15 English and 19 Tamil solutions have an identified source caveat.
+
+| Chapter | Printed tasks | English verified | Tamil verified |
+| --- | ---: | ---: | ---: |
+| Relations and Functions | 132 | 131 | 131 |
+| Numbers and Sequences | 161 | 158 | 157 |
+| Algebra | 236 | 234 | 234 |
+| Geometry | 88 | 83 | 83 |
+| Coordinate Geometry | 97 | 94 | 94 |
+| Trigonometry | 69 | 64 | 62 |
+| Mensuration | 62 | 62 | 62 |
+| Statistics and Probability | 94 | 92 | 91 |
+| **Grade 10** | **939** | **918** | **914** |
+
+The exercise-level totals are in [summary.json](summary.json). Each omitted credit has a recorded reason in [source-tasks.jsonl](source-tasks.jsonl). [browser-evidence.json](browser-evidence.json) identifies the tested release by its eight content-addressed chapter bundles.
+
 ## Reading the evidence
 
 - `number-start-pages.jsonl` gives the one-based PDF page on which each printed question number starts in each book. `locate-pages.py` checks both hashes and finds the sequential printed numbers after the exercise heading. A subpart or diagram can continue on another page.
