@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "scope": "Independent calculations and selected intermediate-step checks for the changed solutions. Unchanged tasks retain linked source evidence.",
+  "mathGuard": {
+    "revision": "985a9bbf6c34a9cd069a3cba3c04c078a0f3c0a1",
+    "passed": 59,
+    "failed": 0,
+    "runtime": "Detached TRACE MathGuard V1.5a, pytest with SymPy 1.14.0"
+  },
+  "regressionCommand": "python site/tools/aegis/verify_math.py",
+  "readerClarifications": 8,
+  "existingSolutionCorrections": 2,
+  "checks": [
+    {
+      "task": "g9/ch6/ex6.5/q5/whole",
+      "method": "Substituted every printed angle into the original equation; 30° and 60° satisfy it.",
+      "passed": true
+    },
+    {
+      "task": "g9/ch6/ex6.5/q6/whole",
+      "method": "Evaluated the literal degree-mode products independently. The result is between 5.3984 and 5.3986.",
+      "passed": true
+    },
+    {
+      "task": "g10/ch3/ex3.20/q11/whole",
+      "method": "Rebuilt the monic polynomial of the squared roots using symmetric sums; checked nonzero q, zero ratio and a real counterexample to the Tamil premise.",
+      "passed": true
+    },
+    {
+      "task": "g10/ch4/ex4.unit/q6/i",
+      "method": "Expanded AC² from signed coordinates. Tested both sides of D, coincidence at D and positions on the line extensions.",
+      "passed": true
+    },
+    {
+      "task": "g10/ch4/ex4.unit/q6/ii",
+      "method": "Expanded AB² from signed coordinates. Tested the opposite sign and the same boundary cases.",
+      "passed": true
+    },
+    {
+      "task": "g10/ch4/ex4.unit/q10/whole",
+      "method": "Computed the conditional answer using barycentric concurrence independently of the student-facing Ceva derivation; tested two permissible unconstrained F positions.",
+      "passed": true
+    },
+    {
+      "task": "g10/ch8/ex8.4/q1/whole",
+      "method": "Used exact fractions and event containment. The formal 11/15 also violates the intersection bound.",
+      "passed": true
+    },
+    {
+      "task": "g10/ch8/ex8.5/q11/whole",
+      "method": "Enumerated qualifying pages for every total from 1 through 200 to check full blocks and all remainders.",
+      "passed": true
+    },
+    {
+      "task": "g10/ch3/ex3.13/q4/whole",
+      "method": "Checked the discriminant and both degenerate branches by symbolic substitution. The original proof handles the quadratic case.",
+      "passed": true
+    },
+    {
+      "task": "g10/ch5/ex5.5/q12/whole",
+      "method": "Divided coefficients exactly and checked rounding to one decimal place separately from equality.",
+      "passed": true
+    }
+  ],
+  "limits": "The executed checks cover these derivations and the inherited domain test suites. No automated proof claim is made for every textbook solution."
+}

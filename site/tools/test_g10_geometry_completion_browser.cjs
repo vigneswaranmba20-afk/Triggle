@@ -3,10 +3,15 @@
 const assert = require('node:assert/strict');
 const {chromium} = require('playwright');
 const {server, launchOptions} = require('./dashboard_test_support.cjs');
+const {items:clarifications} = require('../data/textbook-fidelity/aegis-2025-source-clarifications.json');
+const unitItems = [
+  ...require('../data/textbook-fidelity/g10-ch4-unit.json').items,
+  ...clarifications.filter(row=>row.grade===10 && row.exercise==='4.unit')
+].sort((a,b)=>a.id.localeCompare(b.id,undefined,{numeric:true}));
 const sections = [
   ['4.4', require('../data/textbook-fidelity/g10-ch4-ex4-4.json').items],
   ['4.5', require('../data/textbook-fidelity/g10-ch4-ex4-5.json').items],
-  ['4.unit', require('../data/textbook-fidelity/g10-ch4-unit.json').items]
+  ['4.unit', unitItems]
 ];
 
 async function checkQuestion(page, row, lang) {
@@ -105,7 +110,7 @@ async function checkQuestion(page, row, lang) {
       await ctx.close();
       console.log('PASS Geometry completion at '+width+'px in both languages.');
     }
-    assert.equal(checked,154);
+    assert.equal(checked,160);
     const figures = await browser.newPage();
     try {
       const files = require('node:fs').readdirSync('site/assets/grade10-geometry')

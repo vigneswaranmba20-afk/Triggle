@@ -99,6 +99,45 @@
         'd = √(40² + 60²) = √5200 = 20√13',tex`d=\sqrt{40^2+60^2}=\sqrt{5200}=20\sqrt{13}`)
     ],answer('Distance in kilometres.','தொலைவு கிலோமீட்டரில்.','20√13',tex`20\sqrt{13}`));
 
+  const stemEn = 'D is the mid point of side BC and AE ⟂ BC. If BC = a, AC = b, AB = c, ED = x, AD = p and AE = h, prove that';
+  const stemTa = 'BC-யின் மையப்புள்ளி D மற்றும் AE ⟂ BC. BC = a, AC = b, AB = c, ED = x, AD = p மற்றும் AE = h, எனில்';
+  const signedPosition = step('Set D at coordinate 0 on BC and take the direction toward C as positive. Then B and C have coordinates −a/2 and a/2. Write t for the coordinate of E, so ED = x = |t|.',
+    'BC கோட்டில் D-யின் ஆயத்தை 0 எனவும் C-யை நோக்கிய திசையை நேர்த்திசை எனவும் கொள்க. B, C ஆகியவற்றின் ஆயங்கள் முறையே −a/2, a/2. E-யின் ஆயத்தை t எனக் கொண்டால் ED = x = |t|.',
+    'Give the foot E a signed position so you can handle either side of D.',
+    'E-க்கு குறியுடன் கூடிய ஆயத்தைக் கொடுத்தால் D-யின் இரு பக்கங்களையும் ஆராயலாம்.',
+    'B: −a/2, D: 0, C: a/2; x = |t|', tex`B:-\dfrac a2,\ D:0,\ C:\dfrac a2;\quad x=|t|`);
+  const explainSign = both('The printed sign holds when E is on the B side of D, or when E = D. If E is on the C side, the sign reverses.',
+    'E என்பது D-யின் B பக்கத்தில் இருக்கும்போது அல்லது E = D எனும்போது அச்சிட்ட குறி பொருந்தும். E என்பது C பக்கத்தில் இருந்தால் குறி மாறும்.');
+  const squaredB = math('b² = p² + ax + a²/4', tex`b^2=p^2+ax+\dfrac{a^2}{4}`);
+  question(6, [stemEn+'\n(i) ',squaredB], [stemTa+'\n(i) ',squaredB,' என நிரூபிக்க'],
+    both('Which sign belongs in the formula for AC?', 'AC-க்கான சூத்திரத்தில் எந்தக் குறி வரும்?'), 'pythagoras', [
+      signedPosition,
+      step('The vertical distance is h. The horizontal differences from E to C and to D are a/2 − t and −t. Squaring and expanding gives the signed formula.',
+        'செங்குத்துத் தொலைவு h. E-யிலிருந்து C, D ஆகியவற்றுக்கான கிடைமட்ட வேறுபாடுகள் முறையே a/2 − t, −t. அவற்றை வர்க்கப்படுத்தி விரித்தால் குறியுடன் கூடிய சூத்திரம் கிடைக்கும்.',
+        'Pythagoras adds the squared horizontal and vertical differences.',
+        'பிதாகரஸ் தேற்றப்படி கிடைமட்ட, செங்குத்து வேறுபாடுகளின் வர்க்கங்களைக் கூட்டுக.',
+        'p² = h² + t²; b² = h² + (a/2 − t)² = p² − at + a²/4',
+        tex`\begin{aligned}p^2&=h^2+t^2\\b^2&=h^2+\left(\dfrac a2-t\right)^2\\&=p^2-at+\dfrac{a^2}{4}\end{aligned}`),
+      step('The B side gives t = −x and produces +ax as printed. The C side gives t = x and produces −ax. The question does not specify the side.',
+        'B பக்கத்தில் t = −x என்பதால் அச்சிட்டபடி +ax கிடைக்கும். C பக்கத்தில் t = x என்பதால் −ax கிடைக்கும். எந்தப் பக்கம் என்று வினாவில் குறிப்பிடப்படவில்லை.',
+        'The length ED has no sign, so the coordinate supplies it.',
+        'ED ஒரு நீளம் என்பதால் அதன் குறியை E-யின் ஆயம் தீர்மானிக்கிறது.')
+    ], answer(explainSign.en, explainSign.ta), null, 'i');
+  const squaredC = math('c² = p² − ax + a²/4', tex`c^2=p^2-ax+\dfrac{a^2}{4}`);
+  question(6, [stemEn+'\n(ii) ',squaredC], [stemTa+'\n(ii) ',squaredC,' என நிரூபிக்க'],
+    both('Which sign belongs in the formula for AB?', 'AB-க்கான சூத்திரத்தில் எந்தக் குறி வரும்?'), 'pythagoras', [
+      signedPosition,
+      step('The horizontal difference from B to E is a/2 + t. Apply Pythagoras and replace h² + t² by p².',
+        'B-யிலிருந்து E வரையிலான கிடைமட்ட வேறுபாடு a/2 + t. பிதாகரஸ் தேற்றத்தைப் பயன்படுத்தி h² + t² என்பதற்குப் பதிலாக p² என எழுதுக.',
+        'AB is measured from B, which lies on the opposite side of D from C.',
+        'AB-ஐக் கணக்கிட B-ஐப் பயன்படுத்துக. B, D-யின் மறுபுறத்தில் C-க்கு எதிராக உள்ளது.',
+        'p² = h² + t²; c² = h² + (a/2 + t)² = p² + at + a²/4',
+        tex`\begin{aligned}p^2&=h^2+t^2\\c^2&=h^2+\left(\dfrac a2+t\right)^2\\&=p^2+at+\dfrac{a^2}{4}\end{aligned}`),
+      step('The B side gives t = −x and produces −ax as printed. The C side gives t = x and produces +ax. The question does not specify the side.',
+        'B பக்கத்தில் t = −x என்பதால் அச்சிட்டபடி −ax கிடைக்கும். C பக்கத்தில் t = x என்பதால் +ax கிடைக்கும். எந்தப் பக்கம் என்று வினாவில் குறிப்பிடப்படவில்லை.',
+        'The length ED has no sign, so the coordinate supplies it.',
+        'ED ஒரு நீளம் என்பதால் அதன் குறியை E-யின் ஆயம் தீர்மானிக்கிறது.')
+    ], answer(explainSign.en, explainSign.ta), null, 'ii');
   const median = math('b² + c² = 2p² + a²/2',tex`b^2+c^2=2p^2+\dfrac{a^2}{2}`);
   question(6, ['D is the mid point of side BC and AE ⟂ BC. If BC = a, AC = b, AB = c, ED = x, AD = p and AE = h, prove that\n(iii) ',median],
     ['BC-யின் மையப்புள்ளி D மற்றும் AE ⟂ BC. BC = a, AC = b, AB = c, ED = x, AD = p மற்றும் AE = h, எனில்\n(iii) ',median,' என நிரூபிக்க'],
@@ -159,5 +198,23 @@
         'CD ∥ t',tex`CD\parallel t`)
     ],answer('CD is parallel to the tangent at P.','CD என்பது P-யில் உள்ள தொடுகோட்டிற்கு இணை.','CD ∥ t',tex`CD\parallel t`));
 
+  question(10, 'Let ABC be a triangle and D,E,F are points on the respective sides AB, BC, AC (or their extensions). Let AD : DB = 5 : 3, BE : EC = 3 : 2 and AC = 21. Find the length of the line segment CF.',
+    'ABC என்ற ஒரு முக்கோணத்தின் பக்கங்கள் AB, BC, AC-யின் (அல்லது பக்கங்களின் நீட்சி) மீது முறையே D, E, F என்ற புள்ளிகள் உள்ளன. AD : DB = 5 : 3, BE : EC = 3 : 2 மற்றும் AC = 21 எனில், கோட்டுத்துண்டு CF-யின் நீளம் காண்க.',
+    both('What would determine the location of F?', 'F-இன் இடத்தை எது தீர்மானிக்கும்?'), 'similarity-results', [
+      step('The ratios locate D and E along their own sides or extensions. Neither ratio gives a condition involving F. Even on segment AC, CF could be 7 or 14 without changing the other givens.',
+        'விகிதங்கள் D, E ஆகியவை தத்தம் பக்கங்களில் அல்லது அவற்றின் நீட்சிகளில் எங்கு இருக்கலாம் என்பதைக் காட்டுகின்றன. F-ஐப் பற்றிய நிபந்தனை எந்த விகிதத்திலும் இல்லை. மற்ற தரவுகளை மாற்றாமலேயே AC கோட்டுத்துண்டில் CF என்பது 7 ஆகவோ 14 ஆகவோ இருக்கலாம்.',
+        'Check whether the question connects F to D or E.', 'F-ஐ D அல்லது E உடன் இணைக்கும் நிபந்தனை வினாவில் உள்ளதா என்று பார்க்கவும்.'),
+      step('The answer key gives 6. One sufficient extra assumption is that D, E, F are inside their sides and the lines CD, AE and BF meet at one point. Then Ceva’s theorem makes the product of the three ratios equal to 1.',
+        'விடைக்குறிப்பு 6 எனத் தருகிறது. D, E, F ஆகியவை தத்தம் பக்கங்களின் உட்பகுதியில் இருந்து CD, AE, BF ஆகிய கோடுகள் ஒரே புள்ளியில் சந்தித்தால் அந்த விடை கிடைக்கும். அப்போது சீவாவின் தேற்றப்படி மூன்று விகிதங்களின் பெருக்கல் 1.',
+        'This is an extra assumption. It is absent from both editions.',
+        'இது ஒரு கூடுதல் நிபந்தனை. இரு பதிப்புகளிலும் இது தரப்படவில்லை.',
+        '(5/3)(3/2)(CF/FA) = 1 ⇒ CF/FA = 2/5',
+        tex`\dfrac53\cdot\dfrac32\cdot\dfrac{CF}{FA}=1\quad\Longrightarrow\quad\dfrac{CF}{FA}=\dfrac25`),
+      step('With the extra assumption, CF occupies two out of seven equal parts of AC.',
+        'கூடுதல் நிபந்தனையின் கீழ் AC-ஐ ஏழு சம பாகங்களாகப் பிரித்தால் CF அவற்றில் இரு பாகங்கள்.',
+        'F is internal here, so CF + FA = AC.', 'இங்கு F உட்புள்ளி என்பதால் CF + FA = AC.',
+        'CF = (2/7) × 21 = 6', tex`CF=\dfrac27\cdot21=6`)
+    ], answer('The printed givens do not determine CF. The key’s 6 follows under the additional assumptions above.',
+      'அச்சிட்ட தரவுகள் CF-ஐத் தீர்மானிக்கப் போதாது. மேலே கூறிய கூடுதல் நிபந்தனைகளின் கீழ் விடைக்குறிப்பிலுள்ள 6 கிடைக்கும்.'));
   register('4.unit', rows);
 })();

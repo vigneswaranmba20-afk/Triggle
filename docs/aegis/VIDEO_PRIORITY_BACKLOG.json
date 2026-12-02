@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "scoreMax": 10,
+  "weights": {
+    "difficulty": 2,
+    "benefitOfMotion": 2,
+    "misconceptionRisk": 2,
+    "examRelevance": 2,
+    "prerequisites": 1,
+    "durability": 1
+  },
+  "minimumForNewProduction": 8,
+  "catalog": {
+    "conceptCount": 12,
+    "streamCount": 13,
+    "englishCount": 12,
+    "tamilCount": 1,
+    "bilingualCount": 1
+  },
+  "streamProbes": [
+    {
+      "id": "g9-ch5-distance-formula",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch2-ap-sum",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch2-gp-sum",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch3-discriminant",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch4-bpt-thales",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch5-area-triangle",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch7-cylinder-surface-area",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch7-cylinder-surface-area",
+      "lang": "ta",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch7-cone-slant-surface",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch7-frustum-surface-volume",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch7-volumes-cylinder-cone",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch7-combined-solids",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch7-conversion-volume-conservation",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    }
+  ],
+  "playbackAcceptance": "Project Spotlight browser suite passed using system Chromium, including bilingual playback, error recovery, filters, controls and responsive homepage.",
+  "candidates": [
+    {
+      "grade": 9,
+      "concept": "Six trigonometric ratios",
+      "score": 10,
+      "points": {
+        "difficulty": 2,
+        "benefitOfMotion": 2,
+        "misconceptionRisk": 2,
+        "examRelevance": 2,
+        "prerequisites": 1,
+        "durability": 1
+      },
+      "newVideoRecommended": true,
+      "educationalRationale": "Rotate the marked acute angle in a fixed right triangle, track opposite and adjacent sides, then pair the reciprocal ratios."
+    },
+    {
+      "grade": 9,
+      "concept": "Algebraic identities from area",
+      "score": 10,
+      "points": {
+        "difficulty": 2,
+        "benefitOfMotion": 2,
+        "misconceptionRisk": 2,
+        "examRelevance": 2,
+        "prerequisites": 1,
+        "durability": 1
+      },
+      "newVideoRecommended": true,
+      "educationalRationale": "Rearrange area tiles to expose the two ab rectangles and distinguish squared sums from sums of squares."
+    },
+    {
+      "grade": 10,
+      "concept": "Heights and distances",
+      "score": 10,
+      "points": {
+        "difficulty": 2,
+        "benefitOfMotion": 2,
+        "misconceptionRisk": 2,
+        "examRelevance": 2,
+        "prerequisites": 1,
+        "durability": 1
+      },
+      "newVideoRecommended": true,
+      "educationalRationale": "Move the observer, preserve horizontal reference lines and distinguish elevation from depression on the same sightline."
+    },
+    {
+      "grade": 10,
+      "concept": "Circle tangents and constructions",
+      "score": 10,
+      "points": {
+        "difficulty": 2,
+        "benefitOfMotion": 2,
+        "misconceptionRisk": 2,
+        "examRelevance": 2,
+        "prerequisites": 1,
+        "durability": 1
+      },
+      "newVideoRecommended": true,
+      "educationalRationale": "Show construction arcs and the tangent-radius right angle while the exterior point moves."
+    },
+    {
+      "grade": 10,
+      "concept": "Completing the square",
+      "score": 10,
+      "points": {
+        "difficulty": 2,
+        "benefitOfMotion": 2,
+        "misconceptionRisk": 2,
+        "examRelevance": 2,
+        "prerequisites": 1,
+        "durability": 1
+      },
+      "newVideoRecommended": true,
+      "educationalRationale": "Rearrange tiles for positive coefficients and use algebra to handle signed coefficients without treating them as negative lengths."
+    },
+    {
+      "grade": 10,
+      "concept": "Standard deviation",
+      "score": 10,
+      "points": {
+        "difficulty": 2,
+        "benefitOfMotion": 2,
+        "misconceptionRisk": 2,
+        "examRelevance": 2,
+        "prerequisites": 1,
+        "durability": 1
+      },
+      "newVideoRecommended": true,
+      "educationalRationale": "Move data points while holding the mean fixed and show how squared deviations change."
+    },
+    {
+      "grade": 10,
+      "concept": "Slope and straight-line equations",
+      "score": 10,
+      "points": {
+        "difficulty": 2,
+        "benefitOfMotion": 2,
+        "misconceptionRisk": 2,
+        "examRelevance": 2,
+        "prerequisites": 1,
+        "durability": 1
+      },
+      "newVideoRecommended": true,
+      "educationalRationale": "Animate common rise/run errors, a vertical line, and the difference between slope and intercept."
+    },
+    {
+      "grade": 9,
+      "concept": "Circle chord properties",
+      "score": 9,
+      "points": {
+        "difficulty": 2,
+        "benefitOfMotion": 2,
+        "misconceptionRisk": 2,
+        "examRelevance": 1,
+        "prerequisites": 1,
+        "durability": 1
+      },
+      "newVideoRecommended": true,
+      "educationalRationale": "Move a chord and its perpendicular from the centre while preserving the midpoint relationship."
+    },
+    {
+      "grade": 9,
+      "concept": "Venn diagrams and De Morgan’s laws",
+      "score": 9,
+      "points": {
+        "difficulty": 2,
+        "benefitOfMotion": 2,
+        "misconceptionRisk": 2,
+        "examRelevance": 1,
+        "prerequisites": 1,
+        "durability": 1
+      },
+      "newVideoRecommended": true,
+      "educationalRationale": "Shade complements and animate each region’s inclusion while retaining the full universal set."
+    },
+    {
+      "grade": 10,
+      "concept": "Function mapping",
+      "score": 9,
+      "points": {
+        "difficulty": 1,
+        "benefitOfMotion": 2,
+        "misconceptionRisk": 2,
+        "examRelevance": 2,
+        "prerequisites": 1,
+        "durability": 1
+      },
+      "newVideoRecommended": true,
+      "educationalRationale": "Animate valid and invalid arrow assignments and show that many inputs may share an output."
+    },
+    {
+      "grade": 9,
+      "concept": "Experimental probability",
+      "score": 8,
+      "points": {
+        "difficulty": 1,
+        "benefitOfMotion": 2,
+        "misconceptionRisk": 2,
+        "examRelevance": 1,
+        "prerequisites": 1,
+        "durability": 1
+      },
+      "newVideoRecommended": true,
+      "educationalRationale": "Animate repeated trials and compare the cumulative relative frequency with the theoretical value without implying convergence is monotone."
+    },
+    {
+      "grade": 9,
+      "concept": "Irrational numbers",
+      "score": 7,
+      "points": {
+        "difficulty": 1,
+        "benefitOfMotion": 1,
+        "misconceptionRisk": 2,
+        "examRelevance": 1,
+        "prerequisites": 1,
+        "durability": 1
+      },
+      "newVideoRecommended": false,
+      "educationalRationale": "Existing number-line construction can show exact placement. The proof benefits more from careful written reasoning."
+    }
+  ],
+  "tamilNarrationReuse": [
+    {
+      "id": "g9-ch5-distance-formula",
+      "grade": 9,
+      "concept": "Distance between two points",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    },
+    {
+      "id": "g10-ch2-ap-sum",
+      "grade": 10,
+      "concept": "An A.P. sum pairs the first and last terms",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    },
+    {
+      "id": "g10-ch2-gp-sum",
+      "grade": 10,
+      "concept": "Geometric series: a shortcut for repeated growth",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    },
+    {
+      "id": "g10-ch3-discriminant",
+      "grade": 10,
+      "concept": "Nature of roots and the discriminant (Δ = b² − 4ac)",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    },
+    {
+      "id": "g10-ch4-bpt-thales",
+      "grade": 10,
+      "concept": "Basic Proportionality Theorem (Thales Theorem)",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    },
+    {
+      "id": "g10-ch5-area-triangle",
+      "grade": 10,
+      "concept": "Area of a triangle from coordinates",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    },
+    {
+      "id": "g10-ch7-cone-slant-surface",
+      "grade": 10,
+      "concept": "Right circular cone: slant height and surface area",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    },
+    {
+      "id": "g10-ch7-frustum-surface-volume",
+      "grade": 10,
+      "concept": "Frustum of a cone: slant height, surface area, and volume",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    },
+    {
+      "id": "g10-ch7-volumes-cylinder-cone",
+      "grade": 10,
+      "concept": "Volumes of solid/hollow cylinders and cones, and scaling",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    },
+    {
+      "id": "g10-ch7-combined-solids",
+      "grade": 10,
+      "concept": "Combined solids: exposed surfaces vs total volume",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    },
+    {
+      "id": "g10-ch7-conversion-volume-conservation",
+      "grade": 10,
+      "concept": "Conversion of solids and flow with volume conservation",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    }
+  ],
+  "productionActivity": "No new video generation or upload."
+}

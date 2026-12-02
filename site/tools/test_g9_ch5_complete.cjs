@@ -3,6 +3,8 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
+const { exercise56AnswerLeakage } = require('./audit_hint_intelligence.cjs');
+const exercise56Hints = require('./g9_ex56_hints.cjs');
 
 const root = path.join(__dirname, '..');
 const files = [
@@ -15,7 +17,8 @@ const files = [
   'data/textbook-exercises/g9-ch5-ex5-3.js',
   'data/textbook-exercises/g9-ch5-ex5-4.js',
   'data/textbook-exercises/g9-ch5-ex5-5.js',
-  'data/textbook-exercises/g9-ch5-ex5-6.js'
+  'data/textbook-exercises/g9-ch5-ex5-6.js',
+  'data/frontier-exercise-hints.js'
 ];
 
 const sandbox = { window: {}, console };
@@ -85,11 +88,49 @@ for (const item of ch5Items) {
   }
 }
 
-// Verify all 20 Ex 5.6 MCQs have 4 choices and valid correctIndex
+// Verify the visible hint and the answer-leak guard for every bilingual MCQ.
+const distinctHints = { en: new Set(), ta: new Set() };
 for (const q of byEx['5.6']) {
   assert(Array.isArray(q.choices) && q.choices.length === 4, `${q.id} must have 4 choices`);
   assert(Number.isInteger(q.correctIndex) && q.correctIndex >= 0 && q.correctIndex <= 3, `${q.id} must have valid correctIndex`);
   assert(q.choices.every(c => c.en && c.ta), `${q.id} choices must be bilingual`);
+  const resolved = sandbox.TriggleExerciseHints.resolveForQuestion(9, q);
+  assert.equal(resolved.source, 'question_registry', q.id);
+  assert.deepEqual([resolved.en, resolved.ta], exercise56Hints[q.id], q.id);
+  const number = q.correctIndex + 1;
+  const labels = {
+    en: ['Correct option: (' + number + ')', 'Choice ' + 'ABCD'[q.correctIndex]],
+    ta: ['சரியான விடை: (' + number + ')', 'தெரிவு ' + 'அஆஇஈ'[q.correctIndex], 'தேர்வு எண் ' + '௧௨௩௪'[q.correctIndex]],
+  };
+  for (const lang of ['en', 'ta']) {
+    const hint = resolved[lang];
+    const message = q.id + ' ' + lang;
+    distinctHints[lang].add(hint);
+    assert.equal(exercise56AnswerLeakage(q, hint), false, message);
+    const result = q.choices[q.correctIndex][lang].replace(/^\([1-4]\)\s*/u, '');
+    const stated = lang === 'ta' ? 'இதன் மதிப்பு ' + result + ' ஆகும்.' : 'The result is ' + result + '.';
+    assert.equal(exercise56AnswerLeakage(q, result), true, message + ' missed isolated result ' + result);
+    for (const leak of [stated, ...labels[lang]]) {
+      assert.equal(exercise56AnswerLeakage(q, hint + ' ' + leak), true, message + ' missed ' + leak);
+    }
+  }
+}
+assert.equal(distinctHints.en.size, 20);
+assert.equal(distinctHints.ta.size, 20);
+
+const [q6] = byEx['5.6'].filter(q => q.id === 'g9-ch5-ex5.6-q6');
+const q6Hint = sandbox.TriggleExerciseHints.resolveForQuestion(9, q6);
+assert.match(q6Hint.en, /coordinate differences.*1 − 2.*4 − 3.*substitute.*distance formula.*unsimplified/i);
+assert.match(q6Hint.ta, /வேறுபாட்டை 1 − 2.*வேறுபாட்டை 4 − 3.*தொலைவு வாய்ப்பாட்டில் பிரதியிடுக.*சுருக்க வேண்டாம்/u);
+for (const lang of ['en', 'ta']) {
+  assert.doesNotMatch(q6Hint[lang], /1\s*[−-]\s*2\s*=|4\s*[−-]\s*3\s*=|√\s*\(\s*1\s*\+\s*1\s*\)/u);
+}
+for (const result of ['d = \\sqrt{2}', 'The square root of 2 gives the distance.', '2 இன் வர்க்கமூலம் தொலைவு ஆகும்.']) {
+  assert.equal(exercise56AnswerLeakage(q6, result), true, result);
+}
+for (const [question, result] of [[7, 'a = 3'], [8, 'x = 3 and y = 6'], [9, 'Q₂ ∩ Q₃ = ∅'], [12, 'a = −9, b = 7'], [17, 'A = (4, 0) and B = (2, 8)']]) {
+  const item = byEx['5.6'].find(q => q.id === 'g9-ch5-ex5.6-q' + question);
+  assert.equal(exercise56AnswerLeakage(item, result), true, result);
 }
 
 // Verify Distance Formula concept + R2 video preserved
@@ -103,4 +144,4 @@ for (const id of ids) {
   assert(diffSrc.includes(`"${id}"`), `Missing difficulty metadata for ${id}`);
 }
 
-console.log(`PASS G9 Ch5 complete validation: 58/58 numbered questions across Ex 5.1–5.6, bilingual EN+TA, KaTeX, 7 SVGs, 20 MCQs, difficulty metadata, R2 concept preserved.`);
+console.log('PASS G9 Ch5 validation: 58 questions, 20 distinct bilingual Ex 5.6 first-step hints, answer and option leak checks, and preserved maths and media.');

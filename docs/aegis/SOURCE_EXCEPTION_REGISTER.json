@@ -1,0 +1,1320 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "a4971e31d0b5e12991a12641eae23ee4b85c379a",
+  "count": 33,
+  "items": [
+    {
+      "id": "g9/ch1/ex1.7/q12/whole",
+      "grade": 9,
+      "exercise": "1.7",
+      "questionNumber": 12,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            43
+          ],
+          "printedPages": [
+            37
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            46
+          ],
+          "printedPages": [
+            40
+          ]
+        }
+      },
+      "applicationCards": [
+        "g9-ch1-ex1.7-q12"
+      ],
+      "classification": "ambiguous-source-statement",
+      "reasons": {
+        "en": "Neither source states that all 50 boys play at least one game. The overlap is 5 plus the number who play neither, so the keyed 5 is conditional.",
+        "ta": "Neither source states that all 50 boys play at least one game. The overlap is 5 plus the number who play neither, so the keyed 5 is conditional."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g9/ch3/ex3.15/q9/whole",
+      "grade": 9,
+      "exercise": "3.15",
+      "questionNumber": 9,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            140
+          ],
+          "printedPages": [
+            134
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            151
+          ],
+          "printedPages": [
+            145
+          ]
+        }
+      },
+      "applicationCards": [
+        "g9-ch3-ex3.15-q9"
+      ],
+      "classification": "ambiguous-source-statement",
+      "reasons": {
+        "en": "By the remainder theorem, p(a)=0 makes x−a both a divisor and a factor. Each is a printed option in both editions.",
+        "ta": "By the remainder theorem, p(a)=0 makes x−a both a divisor and a factor. Each is a printed option in both editions."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g9/ch3/ex3.15/q28/whole",
+      "grade": 9,
+      "exercise": "3.15",
+      "questionNumber": 28,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            142
+          ],
+          "printedPages": [
+            136
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            152
+          ],
+          "printedPages": [
+            146
+          ]
+        }
+      },
+      "applicationCards": [
+        "g9-ch3-ex3.15-q28"
+      ],
+      "classification": "ambiguous-source-statement",
+      "reasons": {
+        "en": "Neither source says the primes are distinct. Repeating the same prime gives that prime as the GCD, including the other listed value 2.",
+        "ta": "Neither source says the primes are distinct. Repeating the same prime gives that prime as the GCD, including the other listed value 2."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g9/ch6/ex6.1/q6/whole",
+      "grade": 9,
+      "exercise": "6.1",
+      "questionNumber": 6,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            233
+          ],
+          "printedPages": [
+            227
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            247
+          ],
+          "printedPages": [
+            241
+          ]
+        }
+      },
+      "applicationCards": [
+        "c9-exercise-6-1-q6"
+      ],
+      "classification": "ambiguous-source-statement",
+      "reasons": {
+        "en": "Neither edition restricts the sign of b. For a = 3, b = −4 and acute θ with sin θ = 3/5, b sin θ = −12/5 while a cos θ = 12/5.",
+        "ta": "Neither edition restricts the sign of b. For a = 3, b = −4 and acute θ with sin θ = 3/5, b sin θ = −12/5 while a cos θ = 12/5."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g9/ch6/ex6.5/q5/whole",
+      "grade": 9,
+      "exercise": "6.5",
+      "questionNumber": 5,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            246
+          ],
+          "printedPages": [
+            240
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            260
+          ],
+          "printedPages": [
+            254
+          ]
+        }
+      },
+      "applicationCards": [
+        "c9-exercise-6-5-q5"
+      ],
+      "classification": "ambiguous-source-statement",
+      "reasons": {
+        "en": "Both 30° and 60° satisfy the printed equation 2 sin(2θ) = √3. Both are listed choices.",
+        "ta": "Both 30° and 60° satisfy the printed equation 2 sin(2θ) = √3. Both are listed choices."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": true,
+      "missingImplementationBefore": true,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g9/ch6/ex6.5/q6/whole",
+      "grade": 9,
+      "exercise": "6.5",
+      "questionNumber": 6,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            246
+          ],
+          "printedPages": [
+            240
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            260
+          ],
+          "printedPages": [
+            254
+          ]
+        }
+      },
+      "applicationCards": [
+        "c9-exercise-6-5-q6"
+      ],
+      "classification": "incorrect-textbook-answer-key",
+      "reasons": {
+        "en": "Both books give 3 sin(70°) sec(20°) + 2 sin(49°) sec(51°). It is about 5.3985 and none of the printed choices is exact.",
+        "ta": "Both books give 3 sin(70°) sec(20°) + 2 sin(49°) sec(51°). It is about 5.3985 and none of the printed choices is exact."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": true,
+      "missingImplementationBefore": true,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g9/ch7/ex7.4/q7/whole",
+      "grade": 9,
+      "exercise": "7.4",
+      "questionNumber": 7,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            270
+          ],
+          "printedPages": [
+            264
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            285
+          ],
+          "printedPages": [
+            279
+          ]
+        }
+      },
+      "applicationCards": [
+        "g9-ch7-ex7.4-q7"
+      ],
+      "classification": "ambiguous-source-statement",
+      "reasons": {
+        "en": "Both editions ask for the area ratio and list 4:9 and 16:36. Both answer appendices choose 4:9. The question does not ask for simplest form.",
+        "ta": "Both editions ask for the area ratio and list 4:9 and 16:36. Both answer appendices choose 4:9. The question does not ask for simplest form."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch1/ex1.5/q5/whole",
+      "grade": 10,
+      "exercise": "1.5",
+      "questionNumber": 5,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            37
+          ],
+          "printedPages": [
+            31
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            39
+          ],
+          "printedPages": [
+            33
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-1-1-5-q5"
+      ],
+      "classification": "ambiguous-source-statement",
+      "reasons": {
+        "en": "The printed key assumes unrestricted natural-number source sets. The answer gives the image conditionally on the unspecified sets.",
+        "ta": "The printed key assumes unrestricted natural-number source sets. The answer gives the image conditionally on the unspecified sets."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch2/ex2.2/q8/whole",
+      "grade": 10,
+      "exercise": "2.2",
+      "questionNumber": 8,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            52
+          ],
+          "printedPages": [
+            46
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            53
+          ],
+          "printedPages": [
+            47
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-2-ex2-2-q8"
+      ],
+      "classification": "incorrect-textbook-answer-key",
+      "reasons": {
+        "en": "Literal minimum 7 with zero quotients. The keyed minimum 3647 requires positive quotients.",
+        "ta": "Literal minimum 7 with zero quotients. The keyed minimum 3647 requires positive quotients."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch2/ex2.7/q12/whole",
+      "grade": 10,
+      "exercise": "2.7",
+      "questionNumber": 12,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            79
+          ],
+          "printedPages": [
+            73
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            79
+          ],
+          "printedPages": [
+            73
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-2-ex2-7-q12"
+      ],
+      "classification": "ambiguous-source-statement",
+      "reasons": {
+        "en": "The claim requires a condition on the bases, such as positivity. With a,b,c=1,3/2,2 and x,y,z=1,−1,1 the expression is −1.",
+        "ta": "The claim requires a condition on the bases, such as positivity. With a,b,c=1,3/2,2 and x,y,z=1,−1,1 the expression is −1."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch2/ex2.10/q1/whole",
+      "grade": 10,
+      "exercise": "2.10",
+      "questionNumber": 1,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            88
+          ],
+          "printedPages": [
+            82
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            88
+          ],
+          "printedPages": [
+            82
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-2-ex2-10-q1"
+      ],
+      "classification": "translation-mismatch",
+      "reasons": {
+        "en": null,
+        "ta": "Tamil calls q and r positive. Exact division permits r=0, and under positive r two printed choices hold."
+      },
+      "heldLanguages": [
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch2/ex2.unit/q4/whole",
+      "grade": 10,
+      "exercise": "2.unit",
+      "questionNumber": 4,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            89
+          ],
+          "printedPages": [
+            83
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            89
+          ],
+          "printedPages": [
+            83
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-2-unit-q4"
+      ],
+      "classification": "contradictory-source-statement",
+      "reasons": {
+        "en": "The printed universal quantifier fails. The equality 107=4q+3 holds only for q=26.",
+        "ta": null
+      },
+      "heldLanguages": [
+        "en"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch2/ex2.unit/q7/whole",
+      "grade": 10,
+      "exercise": "2.unit",
+      "questionNumber": 7,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            89
+          ],
+          "printedPages": [
+            83
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            90
+          ],
+          "printedPages": [
+            84
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-2-unit-q7"
+      ],
+      "classification": "translation-mismatch",
+      "reasons": {
+        "en": null,
+        "ta": "The printed Tamil sentence equates the constant gap between the sequences to their own common difference, which need not be the same."
+      },
+      "heldLanguages": [
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch3/ex3.13/q4/whole",
+      "grade": 10,
+      "exercise": "3.13",
+      "questionNumber": 4,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            125
+          ],
+          "printedPages": [
+            119
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            127
+          ],
+          "printedPages": [
+            121
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-3-ex3-13-q4"
+      ],
+      "classification": "ambiguous-source-statement",
+      "reasons": {
+        "en": "The claim about distinct roots fails when a=b. In particular, a=b=1 gives a linear equation, and a=b=0 gives an identity.",
+        "ta": "The claim about distinct roots fails when a=b. In particular, a=b=1 gives a linear equation, and a=b=0 gives an identity."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": true,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch3/ex3.20/q11/whole",
+      "grade": 10,
+      "exercise": "3.20",
+      "questionNumber": 11,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            161
+          ],
+          "printedPages": [
+            155
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            165
+          ],
+          "printedPages": [
+            159
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-3-ex3-20-q11"
+      ],
+      "classification": "translation-mismatch",
+      "reasons": {
+        "en": "The Tamil prompt reverses the English squared-roots premise. The keyed geometric progression does not follow from the Tamil premise.",
+        "ta": "The Tamil prompt reverses the English squared-roots premise. The keyed geometric progression does not follow from the Tamil premise."
+      },
+      "heldLanguages": [
+        "ta"
+      ],
+      "readerClarification": true,
+      "missingImplementationBefore": true,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch4/ex4.2/q8/i",
+      "grade": 10,
+      "exercise": "4.2",
+      "questionNumber": 8,
+      "part": "i",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            188
+          ],
+          "printedPages": [
+            182
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            194
+          ],
+          "printedPages": [
+            188
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-4-ex4-2-q8-i"
+      ],
+      "classification": "contradictory-source-statement",
+      "reasons": {
+        "en": "AB + BD + DC = AC in both editions. The existing student card explains the collinearity and is retained for bookmarks and progress.",
+        "ta": "AB + BD + DC = AC in both editions. The existing student card explains the collinearity and is retained for bookmarks and progress."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch4/ex4.unit/q6/i",
+      "grade": 10,
+      "exercise": "4.unit",
+      "questionNumber": 6,
+      "part": "i",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            207
+          ],
+          "printedPages": [
+            201
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            214
+          ],
+          "printedPages": [
+            208
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-4-unit-q6-i"
+      ],
+      "classification": "ambiguous-source-statement",
+      "reasons": {
+        "en": "Both editions omit the required order of E and D. With E on the C side of D, the ax term in the formula for b² has the opposite sign.",
+        "ta": "Both editions omit the required order of E and D. With E on the C side of D, the ax term in the formula for b² has the opposite sign."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": true,
+      "missingImplementationBefore": true,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch4/ex4.unit/q6/ii",
+      "grade": 10,
+      "exercise": "4.unit",
+      "questionNumber": 6,
+      "part": "ii",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            207
+          ],
+          "printedPages": [
+            201
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            214
+          ],
+          "printedPages": [
+            208
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-4-unit-q6-ii"
+      ],
+      "classification": "ambiguous-source-statement",
+      "reasons": {
+        "en": "Both editions omit the required order of E and D. With E on the C side of D, the ax term in the formula for c² has the opposite sign.",
+        "ta": "Both editions omit the required order of E and D. With E on the C side of D, the ax term in the formula for c² has the opposite sign."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": true,
+      "missingImplementationBefore": true,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch4/ex4.unit/q8/whole",
+      "grade": 10,
+      "exercise": "4.unit",
+      "questionNumber": 8,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            207
+          ],
+          "printedPages": [
+            201
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            214
+          ],
+          "printedPages": [
+            208
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-4-unit-q8"
+      ],
+      "classification": "insufficient-source-evidence",
+      "reasons": {
+        "en": "The location and height of the light are unspecified. The keyed shadow length assumes a point light at height 30.",
+        "ta": "The location and height of the light are unspecified. The keyed shadow length assumes a point light at height 30."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch4/ex4.unit/q10/whole",
+      "grade": 10,
+      "exercise": "4.unit",
+      "questionNumber": 10,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            207
+          ],
+          "printedPages": [
+            201
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            214
+          ],
+          "printedPages": [
+            208
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-4-unit-q10"
+      ],
+      "classification": "insufficient-source-evidence",
+      "reasons": {
+        "en": "Neither edition links F to D and E. The appendix value 6 would follow from Ceva if all three points were internal and CD, AE and BF were concurrent.",
+        "ta": "Neither edition links F to D and E. The appendix value 6 would follow from Ceva if all three points were internal and CD, AE and BF were concurrent."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": true,
+      "missingImplementationBefore": true,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch5/ex5.2/q12/whole",
+      "grade": 10,
+      "exercise": "5.2",
+      "questionNumber": 12,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            227
+          ],
+          "printedPages": [
+            221
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            234
+          ],
+          "printedPages": [
+            228
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-5-ex5-2-q12"
+      ],
+      "classification": "contradictory-source-statement",
+      "reasons": {
+        "en": "ABCD in the printed vertex order self-crosses. The four points give the pictured trapezium in order ABDC.",
+        "ta": "ABCD in the printed vertex order self-crosses. The four points give the pictured trapezium in order ABDC."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch5/ex5.3/q11/i",
+      "grade": 10,
+      "exercise": "5.3",
+      "questionNumber": 11,
+      "part": "i",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            236
+          ],
+          "printedPages": [
+            230
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            243
+          ],
+          "printedPages": [
+            237
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-5-ex5-3-q11-i"
+      ],
+      "classification": "insufficient-source-evidence",
+      "reasons": {
+        "en": "The source defines the dependent variable as a proportion. Converting it to MB requires a total storage size.",
+        "ta": "The source defines the dependent variable as a proportion. Converting it to MB requires a total storage size."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch5/ex5.5/q12/whole",
+      "grade": 10,
+      "exercise": "5.5",
+      "questionNumber": 12,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            242
+          ],
+          "printedPages": [
+            236
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            250
+          ],
+          "printedPages": [
+            244
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-5-ex5-5-q12"
+      ],
+      "classification": "incorrect-textbook-answer-key",
+      "reasons": {
+        "en": "The exact y-intercept is 21/8 = 2.625, absent from the four choices. Option A requires rounding.",
+        "ta": "The exact y-intercept is 21/8 = 2.625, absent from the four choices. Option A requires rounding."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": true,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch6/ex6.1/q7/i",
+      "grade": 10,
+      "exercise": "6.1",
+      "questionNumber": 7,
+      "part": "i",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            256
+          ],
+          "printedPages": [
+            250
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            264
+          ],
+          "printedPages": [
+            258
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-6-ex6-1-q7-i"
+      ],
+      "classification": "contradictory-source-statement",
+      "reasons": {
+        "en": "No real angle has sin θ + cos θ = √3 since the maximum is √2.",
+        "ta": "No real angle has sin θ + cos θ = √3 since the maximum is √2."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch6/ex6.1/q7/ii",
+      "grade": 10,
+      "exercise": "6.1",
+      "questionNumber": 7,
+      "part": "ii",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            256
+          ],
+          "printedPages": [
+            250
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            264
+          ],
+          "printedPages": [
+            258
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-6-ex6-1-q7-ii"
+      ],
+      "classification": "contradictory-source-statement",
+      "reasons": {
+        "en": "The premise forces tan θ = 1/√3. Both the triple-angle tangent and the displayed quotient are undefined.",
+        "ta": "The premise forces tan θ = 1/√3. Both the triple-angle tangent and the displayed quotient are undefined."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch6/ex6.unit/q3/whole",
+      "grade": 10,
+      "exercise": "6.unit",
+      "questionNumber": 3,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            273
+          ],
+          "printedPages": [
+            267
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            281
+          ],
+          "printedPages": [
+            275
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-6-unit-q3"
+      ],
+      "classification": "ambiguous-source-statement",
+      "reasons": {
+        "en": "The desired conclusion requires nonzero sine and cosine. Both givens also hold for θ=0°, x=y=0.",
+        "ta": "The desired conclusion requires nonzero sine and cosine. Both givens also hold for θ=0°, x=y=0."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch6/ex6.unit/q7/i",
+      "grade": 10,
+      "exercise": "6.unit",
+      "questionNumber": 7,
+      "part": "i",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            273
+          ],
+          "printedPages": [
+            267
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            281
+          ],
+          "printedPages": [
+            275
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-6-unit-q7-i"
+      ],
+      "classification": "ambiguous-source-statement",
+      "reasons": {
+        "en": "The first 35° angle has no reference axis. The printed key measures westward from north.",
+        "ta": "The first 35° angle has no reference axis. The printed key measures westward from north."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch6/ex6.unit/q7/ii",
+      "grade": 10,
+      "exercise": "6.unit",
+      "questionNumber": 7,
+      "part": "ii",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            273
+          ],
+          "printedPages": [
+            267
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            281
+          ],
+          "printedPages": [
+            275
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-6-unit-q7-ii"
+      ],
+      "classification": "ambiguous-source-statement",
+      "reasons": {
+        "en": "The first 35° angle has no reference axis. The printed key measures westward from north.",
+        "ta": "The first 35° angle has no reference axis. The printed key measures westward from north."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch6/ex6.unit/q7/iii",
+      "grade": 10,
+      "exercise": "6.unit",
+      "questionNumber": 7,
+      "part": "iii",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            273
+          ],
+          "printedPages": [
+            267
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            281
+          ],
+          "printedPages": [
+            275
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-6-unit-q7-iii"
+      ],
+      "classification": "translation-mismatch",
+      "reasons": {
+        "en": null,
+        "ta": "The Tamil wording describes a change in angle. Its north reference comes from the English bearing and the answer key."
+      },
+      "heldLanguages": [
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch6/ex6.unit/q7/iv",
+      "grade": 10,
+      "exercise": "6.unit",
+      "questionNumber": 7,
+      "part": "iv",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            273
+          ],
+          "printedPages": [
+            267
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            281
+          ],
+          "printedPages": [
+            275
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-6-unit-q7-iv"
+      ],
+      "classification": "translation-mismatch",
+      "reasons": {
+        "en": null,
+        "ta": "The Tamil wording describes a change in angle. Its north reference comes from the English bearing and the answer key."
+      },
+      "heldLanguages": [
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch8/ex8.1/q5/whole",
+      "grade": 10,
+      "exercise": "8.1",
+      "questionNumber": 5,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            319
+          ],
+          "printedPages": [
+            313
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            328
+          ],
+          "printedPages": [
+            322
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-8-ex8-1-q5"
+      ],
+      "classification": "translation-mismatch",
+      "reasons": {
+        "en": null,
+        "ta": "Tamil specifies ten workers but lists nine wages. Only the nine-entry calculation is determined."
+      },
+      "heldLanguages": [
+        "ta"
+      ],
+      "readerClarification": false,
+      "missingImplementationBefore": false,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch8/ex8.4/q1/whole",
+      "grade": 10,
+      "exercise": "8.4",
+      "questionNumber": 1,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            335
+          ],
+          "printedPages": [
+            329
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            347
+          ],
+          "printedPages": [
+            341
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-8-ex8-4-q1"
+      ],
+      "classification": "contradictory-source-statement",
+      "reasons": {
+        "en": "BILINGUAL_SOURCE_MATH_CONTRADICTION: Both English and Tamil 2025 editions print P(A)=2/3, P(B)=2/5, P(A∪B)=1/3, violating P(A∪B) >= P(A).",
+        "ta": "BILINGUAL_SOURCE_MATH_CONTRADICTION: Both English and Tamil 2025 editions print P(A)=2/3, P(B)=2/5, P(A∪B)=1/3, violating P(A∪B) >= P(A)."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": true,
+      "missingImplementationBefore": true,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    },
+    {
+      "id": "g10/ch8/ex8.5/q11/whole",
+      "grade": 10,
+      "exercise": "8.5",
+      "questionNumber": 11,
+      "part": "whole",
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            336
+          ],
+          "printedPages": [
+            330
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            349
+          ],
+          "printedPages": [
+            343
+          ]
+        }
+      },
+      "applicationCards": [
+        "c10-8-ex8-5-q11"
+      ],
+      "classification": "ambiguous-source-statement",
+      "reasons": {
+        "en": "The question omits the number of pages. The English and Tamil keys disagree. See the Chapter 8 release report.",
+        "ta": "The question omits the number of pages. The English and Tamil keys disagree. See the Chapter 8 release report."
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "readerClarification": true,
+      "missingImplementationBefore": true,
+      "resolution": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+    }
+  ]
+}

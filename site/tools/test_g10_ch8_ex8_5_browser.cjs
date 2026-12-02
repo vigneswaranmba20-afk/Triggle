@@ -55,7 +55,13 @@ const {items} = require('../data/textbook-fidelity/g10-ch8-ex8-5.json');
     }
     await open('c10-8-ex8-5-q10');
     await page.locator('#next').click();
+    await page.waitForURL(/question=c10-8-ex8-5-q11/);
+    assert.equal(await page.locator('.triggle-mcq-btn').count(), 0, 'Q11 is unscored');
+    assert.match(await page.locator('#answerText').textContent(), /3\/10/);
+    await page.locator('#next').click();
     await page.waitForURL(/question=c10-8-ex8-5-q12/);
+    await page.locator('#previous').click();
+    await page.waitForURL(/question=c10-8-ex8-5-q11/);
     await page.locator('#previous').click();
     await page.waitForURL(/question=c10-8-ex8-5-q10/);
     assert.deepEqual(errors, []);

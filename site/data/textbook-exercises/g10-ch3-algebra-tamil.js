@@ -44,4 +44,64 @@
       }
     }
   };
+
+  // The English and Tamil prints reverse which equation supplies the squared roots.
+  const grade = window.TRIGGLE_CLASSES[10];
+  const chapter = window.TRIGGLE_CURRICULUM.grades.find(g => g.grade === 10).chapters.find(c => c.number === 3);
+  const id = 'c10-3-ex3-20-q11';
+  const both = (en, ta) => ({en, ta});
+  const raw = String.raw;
+  const formula = (fallback, latex) => ({fallback, latex, display: false});
+  const squaredCoefficients = formula('q²x² + p²x + r² = 0', raw`q^2x^2+p^2x+r^2=0`);
+  const coefficients = formula('qx² + px + r = 0', raw`qx^2+px+r=0`);
+  const questionMath = both(
+    ['11. If the roots of the equation ', squaredCoefficients, ' are the squares of the roots of the equation ',
+      coefficients, ', then q, p, r are in _______\n(A) A.P     (B) G.P     (C) Both A.P and G.P     (D) none of these'],
+    ['11. ', squaredCoefficients, ' என்ற சமன்பாட்டின் மூலங்களின் வர்க்கங்கள், ', coefficients,
+      ' என்ற சமன்பாட்டின் மூலங்கள் எனில், q, p, r என்பன\n(அ) ஒரு கூட்டுத் தொடர்வரிசையில் உள்ளன\n(ஆ) ஒரு பெருக்குத் தொடர்வரிசையில் உள்ளன\n(இ) கூட்டுத் தொடர் வரிசை மற்றும் பெருக்குத் தொடர்வரிசை இரண்டிலும் உள்ளன.\n(ஈ) இதில் எதுவும் இல்லை.']
+  );
+  const literal = parts => parts.map(part => part.fallback ?? part).join('');
+  const englishDerivation = {
+    fallback: 'α + β = −p/q, αβ = r/q; α² + β² = p²/q² − 2r/q = −p²/q²; p² = qr',
+    latex: raw`\begin{aligned}\alpha+\beta&=-\dfrac pq,\quad \alpha\beta=\dfrac rq\\
+      \alpha^2+\beta^2&=\dfrac{p^2}{q^2}-\dfrac{2r}{q}\\
+      &=-\dfrac{p^2}{q^2}\quad\Longrightarrow\quad p^2=qr\end{aligned}`,
+    display: true
+  };
+  const tamilCounterexample = {
+    fallback: 'q = 1, p = −1, r = 0; x² + x = 0 gives −1, 0; x² − x = 0 gives 1, 0; p² = 1 ≠ 0 = qr',
+    latex: raw`\begin{aligned}(q,p,r)&=(1,-1,0)\\x^2+x=0&\implies x\in\{-1,0\}\\
+      x^2-x=0&\implies x\in\{1,0\}\\p^2&=1\ne 0=qr\end{aligned}`,
+    display: true
+  };
+  grade.items.push({
+    id, classNum: 10, chapter: '3', exercise: '3.20', kind: 'textbook', topic: chapter.title,
+    label: both('Exercise 3.20 · Q11', 'பயிற்சி 3.20 · வினா 11'),
+    title: both('Which roots are squared?', 'எந்த மூலங்கள் வர்க்கப்படுத்தப்படுகின்றன?'),
+    q: both(literal(questionMath.en), literal(questionMath.ta)), questionMath,
+    hint: both('Use the sum and product of the roots of the equation with coefficients q, p, r.',
+      'தமிழ் வினாவில் எந்தச் சமன்பாட்டின் மூலங்களை வர்க்கப்படுத்த வேண்டும் என்று முதலில் கவனிக்கவும்.'),
+    steps: [
+      {
+        en: 'In the English question, let α and β be the roots of the equation with coefficients q, p, r. Since the equations are quadratic, q is nonzero. Compute the sum of their squares from their sum and product. The squared-coefficient equation gives that same sum by Vieta’s formulas.',
+        ta: 'தமிழ் வினாவில் வர்க்கப்படுத்த வேண்டிய மூலங்கள் q², p², r² கெழுக்களைக் கொண்ட சமன்பாட்டினுடையவை. q = 1, p = −1, r = 0 என எடுத்துக்கொள்வோம். அந்தச் சமன்பாட்டின் மூலங்கள் −1, 0. அவற்றின் வர்க்கங்கள் 1, 0. இவையே q, p, r கெழுக்களைக் கொண்ட சமன்பாட்டின் மூலங்கள்.',
+        eq: englishDerivation.fallback, math: englishDerivation, mathTa: tamilCounterexample
+      },
+      {
+        en: 'Because q is nonzero, the multiplier p/q takes q to p and takes p to r. This proves the G.P. conclusion. An A.P. is not forced. For instance, q, p, r = 1, 2, 4 has the same multiplier 2 but unequal successive differences.',
+        ta: 'எடுத்துக்காட்டிலுள்ள 1, −1, 0 ஆகியவற்றின் அடுத்தடுத்த வித்தியாசங்கள் −2, 1. எனவே இது கூட்டுத் தொடர்வரிசை அல்ல. முதல் இரு உறுப்புகளின் விகிதம் −1, அடுத்த இரு உறுப்புகளின் விகிதம் 0. எனவே இது பெருக்குத் தொடர்வரிசையும் அல்ல.'
+      },
+      {
+        en: 'The Tamil edition reverses the premise. Its answer key also lists G.P., but the counterexample q = 1, p = −1, r = 0 satisfies the Tamil premise without forming either progression.',
+        ta: 'ஆங்கில வினாவில் q, p, r கெழுக்களைக் கொண்ட சமன்பாட்டின் மூலங்களைத்தான் வர்க்கப்படுத்த வேண்டும். அந்த நிபந்தனையில் பெருக்குத் தொடர்வரிசை கிடைக்கும். தமிழ் வினாவில் நிபந்தனை தலைகீழாக இருப்பதால் விடைக்குறிப்பிலுள்ள (ஆ) வினாவிலிருந்து பின்தொடரவில்லை.'
+      }
+    ],
+    answer: both('English premise: (B) G.P. The reversed Tamil premise does not force a progression.',
+      'தமிழில் அச்சிட்ட நிபந்தனை கூட்டுத் தொடர்வரிசையையோ பெருக்குத் தொடர்வரிசையையோ கட்டாயப்படுத்தாது. விடைக்குறிப்பு (ஆ) எனக் குறிப்பிடுகிறது.'),
+    edition: '2025', translationReview: 'pending',
+    source: 'https://drive.google.com/file/d/13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of/view',
+    reference: 'TN SCERT Grade 10 Mathematics, revised 2025. English printed p. 155 / PDF p. 161. Tamil printed p. 159 / PDF p. 165.',
+    sourceFidelity: {status: 'page-visual-checked', sourcePdfPage: {en: 161, ta: 165}}
+  });
+  (chapter.textbookQuestionIds ||= []).push(id);
 })();

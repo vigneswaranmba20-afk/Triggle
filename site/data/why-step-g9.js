@@ -354,16 +354,16 @@
     },
     "c9-exercise-6-5-q5": {
       "step": 0,
-      "expected": "Divide both sides of the equation by 2 to isolate sin 2θ.",
-      "en": "Isolating the trigonometric ratio first lets you match it to a standard angle value such as sin 60° = √3/2.",
-      "ta": "முதலில் முக்கோணவியல் விகிதத்தைத் தனியாகப் பிரித்தெடுத்தால், sin 60° = √3/2 போன்ற அடிப்படைக் கோண மதிப்புடன் ஒப்பிடலாம்.",
+      "expected": "Divide by 2. The sine values at 60° and 120° are equal",
+      "en": "Isolating the sine lets you compare each doubled angle with a known value. Supplementary angles can have the same sine.",
+      "ta": "சைனைத் தனியாக்கினால் இரட்டிப்பாக்கிய ஒவ்வொரு கோணத்தின் சைன் மதிப்பையும் தெரிந்த மதிப்புடன் ஒப்பிடலாம். கூடுதல் 180° ஆகும் இரு கோணங்களின் சைன் மதிப்புகள் சமம்.",
       "concept": "trigRatio"
     },
     "c9-exercise-6-5-q6": {
       "step": 0,
-      "expected": "Use the complementary-angle identity on the first term: sec 20° = cosec(90° − 20°) = cosec 70°, so 3 sin 70° sec 20° = 3(sin 70° cosec 70°) = 3.",
-      "en": "Since 70° + 20° = 90°, sec 20° = cosec 70° pairs directly with sin 70° to give 3; checking the second term (90° − 51° = 39° ≠ 49°) also reveals the textbook's complementary-pair typo.",
-      "ta": "70° + 20° = 90° என்பதால் sec 20° = cosec 70° என்பது sin 70° உடன் இணைந்து 3 தருகிறது; இரண்டாம் உறுப்பைச் சரிபார்க்கும்போது (90° − 51° = 39° ≠ 49°) பாடநூலின் அச்சுப்பிழையும் தெளிவாகிறது.",
+      "expected": "The first pair of angles sums to 90°",
+      "en": "When the angles add to 90°, the sine of one angle equals the cosine of the other. Only the first pair in the question has this relationship.",
+      "ta": "இரு கோணங்களின் கூடுதல் 90° எனில் ஒன்றின் சைன் மதிப்பு மற்றதன் கோசைன் மதிப்புக்குச் சமம். வினாவில் முதல் கோணச் சோடிக்கு மட்டுமே இந்தத் தொடர்பு உள்ளது.",
       "concept": "trigComplementary"
     },
     "c9-exercise-6-5-q7": {

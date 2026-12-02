@@ -59529,411 +59529,6 @@ const records=[
     ]
   },
   {
-    "id": "c9-exercise-6-5-q5",
-    "questionMath": {
-      "en": [
-        "If ",
-        {
-          "latex": "2\\sin 2\\theta = \\sqrt{3}",
-          "fallback": "2 sin 2θ = √3"
-        },
-        ", then the value of ",
-        {
-          "latex": "\\theta",
-          "fallback": "θ"
-        },
-        " is\n(1) 90°   (2) 30°\n(3) 45°   (4) 60°"
-      ],
-      "ta": [
-        {
-          "latex": "2\\sin 2\\theta = \\sqrt{3}",
-          "fallback": "2 sin 2θ = √3"
-        },
-        " எனில், ",
-        {
-          "latex": "\\theta",
-          "fallback": "θ"
-        },
-        " இன் மதிப்பு\n(1) 90°   (2) 30°\n(3) 45°   (4) 60°"
-      ]
-    },
-    "answerMath": {
-      "en": [
-        {
-          "latex": "\\text{(2) } 30^{\\circ}\\;(0^{\\circ} < 2\\theta < 90^{\\circ});\\quad \\text{unrestricted: } 30^{\\circ},\\, 60^{\\circ}",
-          "fallback": "(2) 30° (conditional: 0° < 2θ < 90°); unrestricted: 30° or 60°",
-          "display": false
-        }
-      ],
-      "ta": [
-        {
-          "latex": "\\text{(2) } 30^{\\circ}\\;(0^{\\circ} < 2\\theta < 90^{\\circ});\\quad \\text{வரம்பின்றி: } 30^{\\circ},\\, 60^{\\circ}",
-          "fallback": "(2) 30° (குறுங்கோண வரம்பு: 0° < 2θ < 90°); வரம்பின்றி: 30° அல்லது 60°",
-          "display": false
-        }
-      ]
-    },
-    "steps": [
-      {
-        "math": {
-          "latex": "\\sin 2\\theta = \\dfrac{\\sqrt{3}}{2}",
-          "fallback": "sin 2θ = √3 / 2",
-          "display": true
-        },
-        "reasonMath": {
-          "en": [
-            "Divide both sides of the equation by ",
-            {
-              "latex": "2",
-              "fallback": "2"
-            },
-            " to isolate ",
-            {
-              "latex": "\\sin 2 \\theta",
-              "fallback": "sin 2θ"
-            },
-            "."
-          ],
-          "ta": [
-            "சமன்பாட்டின் இருபுறமும் ",
-            {
-              "latex": "2",
-              "fallback": "2"
-            },
-            "-ஆல் வகுத்து ",
-            {
-              "latex": "\\sin 2 \\theta",
-              "fallback": "sin 2θ"
-            },
-            " மதிப்பைப் பெறுக."
-          ]
-        }
-      },
-      {
-        "math": {
-          "latex": "\\sin 2\\theta = \\sin 60^{\\circ}",
-          "fallback": "sin 2θ = sin 60°",
-          "display": true
-        },
-        "reasonMath": {
-          "en": [
-            "Recall the standard trigonometric value: ",
-            {
-              "latex": "\\sin 60^{\\circ} = \\dfrac{\\sqrt{3}}{2}",
-              "fallback": "sin 60° = √3 / 2"
-            },
-            "."
-          ],
-          "ta": [
-            "அடிப்படை முக்கோணவியல் மதிப்பின்படி, ",
-            {
-              "latex": "\\sin 60^{\\circ} = \\dfrac{\\sqrt{3}}{2}",
-              "fallback": "sin 60° = √3 / 2"
-            },
-            "."
-          ]
-        }
-      },
-      {
-        "math": {
-          "latex": "0^{\\circ} < 2\\theta < 90^{\\circ} \\implies 2\\theta = 60^{\\circ} \\implies \\theta = \\dfrac{60^{\\circ}}{2} = 30^{\\circ}",
-          "fallback": "0° < 2θ < 90° ⇒ 2θ = 60° ⇒ θ = 30° (if 2θ ≤ 180°, θ = 60° also satisfies sin 120° = √3/2)",
-          "display": true
-        },
-        "reasonMath": {
-          "en": [
-            "In Grade ",
-            {
-              "latex": "9",
-              "fallback": "9"
-            },
-            " right-triangle trigonometry, the angle ",
-            {
-              "latex": "2 \\theta",
-              "fallback": "2θ"
-            },
-            " is acute ",
-            {
-              "latex": "\\left(0^{\\circ} < 2 \\theta < 90^{\\circ}\\right)",
-              "fallback": "(0° < 2θ < 90°)"
-            },
-            ", so ",
-            {
-              "latex": "2 \\theta = 60^{\\circ}",
-              "fallback": "2θ = 60°"
-            },
-            " gives ",
-            {
-              "latex": "\\theta = 30^{\\circ}",
-              "fallback": "θ = 30°"
-            },
-            " (Option ",
-            {
-              "latex": "2",
-              "fallback": "2"
-            },
-            ", the textbook answer). Note: without restricting ",
-            {
-              "latex": "2 \\theta",
-              "fallback": "2θ"
-            },
-            " to be acute, ",
-            {
-              "latex": "2 \\theta = 120^{\\circ}",
-              "fallback": "2θ = 120°"
-            },
-            " (",
-            {
-              "latex": "\\theta = 60^{\\circ}",
-              "fallback": "θ = 60°"
-            },
-            ", Option ",
-            {
-              "latex": "4",
-              "fallback": "4"
-            },
-            ") also satisfies ",
-            {
-              "latex": "\\sin 2 \\theta = \\dfrac{\\sqrt{3}}{2}",
-              "fallback": "sin 2θ = √3 / 2"
-            },
-            "."
-          ],
-          "ta": [
-            {
-              "latex": "9",
-              "fallback": "9"
-            },
-            "-ஆம் வகுப்பு செங்கோண முக்கோணவியலில் ",
-            {
-              "latex": "2 \\theta",
-              "fallback": "2θ"
-            },
-            " ஒரு குறுங்கோணமாக ",
-            {
-              "latex": "\\left(0^{\\circ} < 2 \\theta < 90^{\\circ}\\right)",
-              "fallback": "(0° < 2θ < 90°)"
-            },
-            " கருதப்படுவதால் ",
-            {
-              "latex": "2 \\theta = 60^{\\circ} \\Rightarrow \\theta = 30^{\\circ}",
-              "fallback": "2θ = 60° ⇒ θ = 30°"
-            },
-            " (பாடநூல் விடை (2)) கிடைக்கிறது. குறிப்பு: ",
-            {
-              "latex": "2 \\theta",
-              "fallback": "2θ"
-            },
-            " குறுங்கோணம் என்ற நிபந்தனை இல்லையெனில் ",
-            {
-              "latex": "2 \\theta = 120^{\\circ}",
-              "fallback": "2θ = 120°"
-            },
-            " (",
-            {
-              "latex": "\\theta = 60^{\\circ}",
-              "fallback": "θ = 60°"
-            },
-            ", விருப்பம் ",
-            {
-              "latex": "4",
-              "fallback": "4"
-            },
-            ") என்பதும் ",
-            {
-              "latex": "\\sin 2 \\theta = \\dfrac{\\sqrt{3}}{2}",
-              "fallback": "sin 2θ = √3 / 2"
-            },
-            " ஐ நிறைவு செய்யும்."
-          ]
-        }
-      }
-    ]
-  },
-  {
-    "id": "c9-exercise-6-5-q6",
-    "questionMath": {
-      "en": [
-        "The value of ",
-        {
-          "latex": "3\\sin 70^{\\circ}\\sec 20^{\\circ} + 2\\sin 49^{\\circ}\\sec 51^{\\circ}",
-          "fallback": "3 sin 70° sec 20° + 2 sin 49° sec 51°"
-        },
-        " is\n(1) 2   (2) 3\n(3) 5   (4) 6"
-      ],
-      "ta": [
-        {
-          "latex": "3\\sin 70^{\\circ}\\sec 20^{\\circ} + 2\\sin 49^{\\circ}\\sec 51^{\\circ}",
-          "fallback": "3 sin 70° sec 20° + 2 sin 49° sec 51°"
-        },
-        " இன் மதிப்பு\n(1) 2   (2) 3\n(3) 5   (4) 6"
-      ]
-    },
-    "answerMath": {
-      "en": [
-        {
-          "latex": "\\text{Literal: } \\approx 5.3985;\\quad \\text{Textbook key: (3) } 5\\;\\text{(assumes }\\sec 41^{\\circ}\\text{)}",
-          "fallback": "(3) 5 (textbook key error/typo: assumes sec 41°; literal value ≈ 5.3985)",
-          "display": false
-        }
-      ],
-      "ta": [
-        {
-          "latex": "\\text{நேரடி மதிப்பு: } \\approx 5.3985;\\quad \\text{பாடநூல் விடை: (3) } 5",
-          "fallback": "(3) 5 (பாடநூல் அச்சுப்பிழை: sec 41° எனக் கருதியது; நேரடி மதிப்பு ≈ 5.3985)",
-          "display": false
-        }
-      ]
-    },
-    "steps": [
-      {
-        "math": {
-          "latex": "\\sec 20^{\\circ} = \\operatorname{cosec}(90^{\\circ} - 20^{\\circ}) = \\operatorname{cosec} 70^{\\circ} \\implies 3\\sin 70^{\\circ}\\sec 20^{\\circ} = 3",
-          "fallback": "sec 20° = cosec 70° ⇒ 3 sin 70° sec 20° = 3",
-          "display": true
-        },
-        "reasonMath": {
-          "en": [
-            "Use the complementary-angle identity on the first term: ",
-            {
-              "latex": "\\sec 20^{\\circ} = \\operatorname{cosec} \\left(90^{\\circ} - 20^{\\circ}\\right) = \\operatorname{cosec} 70^{\\circ}",
-              "fallback": "sec 20° = cosec(90° − 20°) = cosec 70°"
-            },
-            ", so ",
-            {
-              "latex": "3 \\sin 70^{\\circ} \\sec 20^{\\circ} = 3 \\left(\\sin 70^{\\circ} \\operatorname{cosec} 70^{\\circ}\\right) = 3",
-              "fallback": "3 sin 70° sec 20° = 3(sin 70° cosec 70°) = 3"
-            },
-            "."
-          ],
-          "ta": [
-            "முதல் உறுப்பில் நிரப்புக்கோண முற்றொருமையைப் பயன்படுத்துக: ",
-            {
-              "latex": "\\sec 20^{\\circ} = \\operatorname{cosec} \\left(90^{\\circ} - 20^{\\circ}\\right) = \\operatorname{cosec} 70^{\\circ}",
-              "fallback": "sec 20° = cosec(90° − 20°) = cosec 70°"
-            },
-            ", எனவே ",
-            {
-              "latex": "3 \\sin 70^{\\circ} \\sec 20^{\\circ} = 3",
-              "fallback": "3 sin 70° sec 20° = 3"
-            },
-            "."
-          ]
-        }
-      },
-      {
-        "math": {
-          "latex": "\\sec 51^{\\circ} = \\operatorname{cosec} 39^{\\circ} \\implies 3 + \\dfrac{2\\sin 49^{\\circ}}{\\sin 39^{\\circ}} \\approx 5.3985",
-          "fallback": "sec 51° = cosec 39° ⇒ 3 + 2 sin 49° / sin 39° ≈ 5.3985",
-          "display": true
-        },
-        "reasonMath": {
-          "en": [
-            "Check the second term: ",
-            {
-              "latex": "90^{\\circ} - 51^{\\circ} = 39^{\\circ} \\ne 49^{\\circ}",
-              "fallback": "90° − 51° = 39° ≠ 49°"
-            },
-            ", so ",
-            {
-              "latex": "\\sec 51^{\\circ} = \\operatorname{cosec} 39^{\\circ}",
-              "fallback": "sec 51° = cosec 39°"
-            },
-            " (not ",
-            {
-              "latex": "\\operatorname{cosec} 49^{\\circ}",
-              "fallback": "cosec 49°"
-            },
-            "). Literally, ",
-            {
-              "latex": "3 \\sin 70^{\\circ} \\sec 20^{\\circ} + 2 \\sin 49^{\\circ} \\sec 51^{\\circ} \\approx 3 + 2.3985 = 5.3985",
-              "fallback": "3 sin 70° sec 20° + 2 sin 49° sec 51° ≈ 3 + 2.3985 = 5.3985"
-            },
-            "."
-          ],
-          "ta": [
-            "இரண்டாம் உறுப்பைச் சரிபார்க்க: ",
-            {
-              "latex": "90^{\\circ} - 51^{\\circ} = 39^{\\circ} \\ne 49^{\\circ}",
-              "fallback": "90° − 51° = 39° ≠ 49°"
-            },
-            ", எனவே ",
-            {
-              "latex": "\\sec 51^{\\circ} = \\operatorname{cosec} 39^{\\circ}",
-              "fallback": "sec 51° = cosec 39°"
-            },
-            " ஆகும் (",
-            {
-              "latex": "\\operatorname{cosec} 49^{\\circ}",
-              "fallback": "cosec 49°"
-            },
-            " அல்ல). நேரடிக் கணக்கீட்டில் ",
-            {
-              "latex": "3 + 2.3985 \\approx 5.3985",
-              "fallback": "3 + 2.3985 ≈ 5.3985"
-            },
-            " கிடைக்கும்."
-          ]
-        }
-      },
-      {
-        "math": {
-          "latex": "\\text{Intended complementary pair: } 3 + 2 = 5",
-          "fallback": "If 2 sin 49° sec 41°: 3 + 2 = 5",
-          "display": true
-        },
-        "reasonMath": {
-          "en": [
-            "Textbook key note: the printed answer key (3) ",
-            {
-              "latex": "5",
-              "fallback": "5"
-            },
-            " assumes the complementary pair ",
-            {
-              "latex": "2 \\sin 49^{\\circ} \\sec 41^{\\circ}",
-              "fallback": "2 sin 49° sec 41°"
-            },
-            " (or ",
-            {
-              "latex": "2 \\sin 39^{\\circ} \\sec 51^{\\circ}",
-              "fallback": "2 sin 39° sec 51°"
-            },
-            "), which gives ",
-            {
-              "latex": "3 + 2 = 5",
-              "fallback": "3 + 2 = 5"
-            },
-            "."
-          ],
-          "ta": [
-            "பாடநூல் விடைக் குறிப்பு: விடை (3) ",
-            {
-              "latex": "5",
-              "fallback": "5"
-            },
-            " என்பது ",
-            {
-              "latex": "2 \\sin 49^{\\circ} \\sec 41^{\\circ}",
-              "fallback": "2 sin 49° sec 41°"
-            },
-            " (அல்லது ",
-            {
-              "latex": "2 \\sin 39^{\\circ} \\sec 51^{\\circ}",
-              "fallback": "2 sin 39° sec 51°"
-            },
-            ") என்ற நிரப்புக்கோண இணையைக் கருதி ",
-            {
-              "latex": "3 + 2 = 5",
-              "fallback": "3 + 2 = 5"
-            },
-            " எனத் தரப்பட்டுள்ளது."
-          ]
-        }
-      }
-    ]
-  },
-  {
     "id": "g9-ch5-ex5.1-q1",
     "questionMath": {
       "en": [
@@ -75836,103 +75431,54 @@ const texts={
     },
     "."
   ],
-  "Divide both sides of the equation by 2 to isolate sin 2θ.": [
-    "Divide both sides of the equation by ",
+  "Divide by 2. The sine values at 60° and 120° are equal": [
+    "Divide by ",
     {
       "latex": "2",
       "fallback": "2"
     },
-    " to isolate ",
+    ". The sine values at ",
     {
-      "latex": "\\sin 2 \\theta",
-      "fallback": "sin 2θ"
+      "latex": "60^{\\circ}",
+      "fallback": "60°"
     },
-    "."
+    " and ",
+    {
+      "latex": "120^{\\circ}",
+      "fallback": "120°"
+    },
+    " are equal"
   ],
-  "Isolating the trigonometric ratio first lets you match it to a standard angle value such as sin 60° = √3/2.": [
-    "Isolating the trigonometric ratio first lets you match it to a standard angle value such as ",
+  "சைனைத் தனியாக்கினால் இரட்டிப்பாக்கிய ஒவ்வொரு கோணத்தின் சைன் மதிப்பையும் தெரிந்த மதிப்புடன் ஒப்பிடலாம். கூடுதல் 180° ஆகும் இரு கோணங்களின் சைன் மதிப்புகள் சமம்.": [
+    "சைனைத் தனியாக்கினால் இரட்டிப்பாக்கிய ஒவ்வொரு கோணத்தின் சைன் மதிப்பையும் தெரிந்த மதிப்புடன் ஒப்பிடலாம். கூடுதல் ",
     {
-      "latex": "\\sin 60^{\\circ} = \\dfrac{\\sqrt{3}}{2}",
-      "fallback": "sin 60° = √3/2"
+      "latex": "180^{\\circ}",
+      "fallback": "180°"
     },
-    "."
+    " ஆகும் இரு கோணங்களின் சைன் மதிப்புகள் சமம்."
   ],
-  "முதலில் முக்கோணவியல் விகிதத்தைத் தனியாகப் பிரித்தெடுத்தால், sin 60° = √3/2 போன்ற அடிப்படைக் கோண மதிப்புடன் ஒப்பிடலாம்.": [
-    "முதலில் முக்கோணவியல் விகிதத்தைத் தனியாகப் பிரித்தெடுத்தால், ",
+  "The first pair of angles sums to 90°": [
+    "The first pair of angles sums to ",
     {
-      "latex": "\\sin 60^{\\circ} = \\dfrac{\\sqrt{3}}{2}",
-      "fallback": "sin 60° = √3/2"
-    },
-    " போன்ற அடிப்படைக் கோண மதிப்புடன் ஒப்பிடலாம்."
+      "latex": "90^{\\circ}",
+      "fallback": "90°"
+    }
   ],
-  "Use the complementary-angle identity on the first term: sec 20° = cosec(90° − 20°) = cosec 70°, so 3 sin 70° sec 20° = 3(sin 70° cosec 70°) = 3.": [
-    "Use the complementary-angle identity on the first term: ",
+  "When the angles add to 90°, the sine of one angle equals the cosine of the other. Only the first pair in the question has this relationship.": [
+    "When the angles add to ",
     {
-      "latex": "\\sec 20^{\\circ} = \\operatorname{cosec} \\left(90^{\\circ} - 20^{\\circ}\\right) = \\operatorname{cosec} 70^{\\circ}",
-      "fallback": "sec 20° = cosec(90° − 20°) = cosec 70°"
+      "latex": "90^{\\circ}",
+      "fallback": "90°"
     },
-    ", so ",
-    {
-      "latex": "3 \\sin 70^{\\circ} \\sec 20^{\\circ} = 3 \\left(\\sin 70^{\\circ} \\operatorname{cosec} 70^{\\circ}\\right) = 3",
-      "fallback": "3 sin 70° sec 20° = 3(sin 70° cosec 70°) = 3"
-    },
-    "."
+    ", the sine of one angle equals the cosine of the other. Only the first pair in the question has this relationship."
   ],
-  "Since 70° + 20° = 90°, sec 20° = cosec 70° pairs directly with sin 70° to give 3; checking the second term (90° − 51° = 39° ≠ 49°) also reveals the textbook's complementary-pair typo.": [
-    "Since ",
+  "இரு கோணங்களின் கூடுதல் 90° எனில் ஒன்றின் சைன் மதிப்பு மற்றதன் கோசைன் மதிப்புக்குச் சமம். வினாவில் முதல் கோணச் சோடிக்கு மட்டுமே இந்தத் தொடர்பு உள்ளது.": [
+    "இரு கோணங்களின் கூடுதல் ",
     {
-      "latex": "70^{\\circ} + 20^{\\circ} = 90^{\\circ}",
-      "fallback": "70° + 20° = 90°"
+      "latex": "90^{\\circ}",
+      "fallback": "90°"
     },
-    ",",
-    " ",
-    {
-      "latex": "\\sec 20^{\\circ} = \\operatorname{cosec} 70^{\\circ}",
-      "fallback": "sec 20° = cosec 70°"
-    },
-    " pairs directly with ",
-    {
-      "latex": "\\sin 70^{\\circ}",
-      "fallback": "sin 70°"
-    },
-    " to give ",
-    {
-      "latex": "3",
-      "fallback": "3"
-    },
-    "; checking the second term ",
-    {
-      "latex": "\\left(90^{\\circ} - 51^{\\circ} = 39^{\\circ} \\ne 49^{\\circ}\\right)",
-      "fallback": "(90° − 51° = 39° ≠ 49°)"
-    },
-    " also reveals the textbook's complementary-pair typo."
-  ],
-  "70° + 20° = 90° என்பதால் sec 20° = cosec 70° என்பது sin 70° உடன் இணைந்து 3 தருகிறது; இரண்டாம் உறுப்பைச் சரிபார்க்கும்போது (90° − 51° = 39° ≠ 49°) பாடநூலின் அச்சுப்பிழையும் தெளிவாகிறது.": [
-    {
-      "latex": "70^{\\circ} + 20^{\\circ} = 90^{\\circ}",
-      "fallback": "70° + 20° = 90°"
-    },
-    " என்பதால் ",
-    {
-      "latex": "\\sec 20^{\\circ} = \\operatorname{cosec} 70^{\\circ}",
-      "fallback": "sec 20° = cosec 70°"
-    },
-    " என்பது ",
-    {
-      "latex": "\\sin 70^{\\circ}",
-      "fallback": "sin 70°"
-    },
-    " உடன் இணைந்து ",
-    {
-      "latex": "3",
-      "fallback": "3"
-    },
-    " தருகிறது; இரண்டாம் உறுப்பைச் சரிபார்க்கும்போது ",
-    {
-      "latex": "\\left(90^{\\circ} - 51^{\\circ} = 39^{\\circ} \\ne 49^{\\circ}\\right)",
-      "fallback": "(90° − 51° = 39° ≠ 49°)"
-    },
-    " பாடநூலின் அச்சுப்பிழையும் தெளிவாகிறது."
+    " எனில் ஒன்றின் சைன் மதிப்பு மற்றதன் கோசைன் மதிப்புக்குச் சமம். வினாவில் முதல் கோணச் சோடிக்கு மட்டுமே இந்தத் தொடர்பு உள்ளது."
   ],
   "At 45°, tangent equals one.": [
     "At ",

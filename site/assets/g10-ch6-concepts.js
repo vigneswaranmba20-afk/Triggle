@@ -288,24 +288,23 @@ function mount(stage,host,lang){
       const pixelsPerUnit=10.4;
       const base=pixelsPerUnit*r.adj,rise=pixelsPerUnit*r.opp;
       const xO=54,yM=170,xM=xO+base,yP=yM-rise;
-      const len=Math.hypot(base,rise)||1;
-      const nx=-rise/len,ny=-base/len;
-      const hypX=(xO+xM)/2+nx*14,hypY=(yM+yP)/2+ny*14;
-      const oAngX=xO+(rise<30?10:16),oAngY=yM-(rise<30?16:7);
-      const pAngX=xM-(base<40?8:28),pAngY=yP+(base<40?-6:24);
-      svgWrap.innerHTML=`<svg class="g10ch4-svg" viewBox="0 0 320 200" role="img" aria-label="Right triangle OMP">
+      const square=Math.min(12,base/3,rise/3);
+      svgWrap.innerHTML=`<svg class="g10ch4-svg" data-trig-ratio-diagram viewBox="0 0 320 200" role="img" aria-label="${ta?'செங்கோண முக்கோணம் OMP':'Right triangle OMP'}">
+        <desc>${ta?'M-இல் செங்கோணம். O, P ஆகிய கோணங்களும் மூன்று பக்க நீளங்களும் வலப்புறத்தில் கொடுக்கப்பட்டுள்ளன.':'The right angle is at M. The angles at O and P and the three side lengths are listed at the right.'}</desc>
         <polygon points="${xO},${yM} ${xM},${yM} ${xM},${yP}" fill="#F3EFE8" stroke="#181B20" stroke-width="2.2"/>
-        <path d="M${xM-12},${yM} L${xM-12},${yM-12} L${xM},${yM-12}" fill="none" stroke="#525B62" stroke-width="1.5"/>
+        <path d="M${xM-square},${yM} L${xM-square},${yM-square} L${xM},${yM-square}" fill="none" stroke="#525B62" stroke-width="1.5"/>
         <circle cx="${xO}" cy="${yM}" r="4.5" fill="${!flipCorner?'#6E2933':'#525B62'}"/>
         <circle cx="${xM}" cy="${yP}" r="4.5" fill="${flipCorner?'#6E2933':'#525B62'}"/>
         <text x="${xO-14}" y="${yM+4}" font-size="12" font-weight="700" fill="#181B20">O</text>
         <text x="${xM+6}" y="${yM+4}" font-size="12" font-weight="700" fill="#181B20">M</text>
         <text x="${xM+6}" y="${yP-6}" font-size="12" font-weight="700" fill="#181B20">P</text>
-        <text x="${oAngX}" y="${oAngY}" font-size="11" font-weight="700" fill="${!flipCorner?'#6E2933':'#525B62'}" stroke="#FAF9F6" stroke-width="2.5" paint-order="stroke">${theta}°</text>
-        <text x="${pAngX}" y="${pAngY}" font-size="11" font-weight="700" text-anchor="${base<40?'end':'start'}" fill="${flipCorner?'#6E2933':'#525B62'}" stroke="#FAF9F6" stroke-width="2.5" paint-order="stroke">${90-theta}°</text>
-        <text x="${(xO+xM)/2}" y="${yM+18}" font-size="11" font-weight="700" text-anchor="middle" fill="${flipCorner?'#8C3B2B':'#1E5248'}">OM ≈ ${fmt(r.adj,2)}</text>
-        <text x="${xM+8}" y="${(yM+yP)/2+4}" font-size="11" font-weight="700" fill="${flipCorner?'#1E5248':'#8C3B2B'}">MP ≈ ${fmt(r.opp,2)}</text>
-        <text x="${hypX}" y="${hypY}" font-size="11" font-weight="700" text-anchor="end" fill="#525B62" stroke="#FAF9F6" stroke-width="2.5" paint-order="stroke">OP=${fmt(r.hyp,2)}</text>
+        <g font-size="13" font-weight="700">
+          <text x="215" y="50" fill="${!flipCorner?'#6E2933':'#525B62'}">∠O = ${theta}°</text>
+          <text x="215" y="72" fill="${flipCorner?'#6E2933':'#525B62'}">∠P = ${90-theta}°</text>
+          <text x="215" y="106" fill="${flipCorner?'#8C3B2B':'#1E5248'}">OM ≈ ${fmt(r.adj,2)}</text>
+          <text x="215" y="128" fill="${flipCorner?'#1E5248':'#8C3B2B'}">MP ≈ ${fmt(r.opp,2)}</text>
+          <text x="215" y="150" fill="#525B62">OP = ${fmt(r.hyp,2)}</text>
+        </g>
       </svg>`;
       const opp=flipCorner?r.adj:r.opp,adj=flipCorner?r.opp:r.adj;
       const oppSide=flipCorner?'OM':'MP',adjSide=flipCorner?'MP':'OM';

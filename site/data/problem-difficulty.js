@@ -5919,7 +5919,13 @@ const metadata={
     "g9-ch1-ex1.7-q19": {"grade":9,"level":"medium","basis":"Read the shaded part of three sets","review":"2025-textbook-set-language-source-audit"},
     "g9-ch1-ex1.7-q20": {"grade":9,"level":"medium","basis":"Subtract the disjoint group percentages","review":"2025-textbook-set-language-source-audit"},
     "c9-exercise-6-5-q5": {"grade":9,"level":"easy","basis":"Solve 2 sin 2θ = √3 using standard trigonometric values.","review":"implementation-audit"},
-    "c9-exercise-6-5-q6": {"grade":9,"level":"medium","basis":"Apply complementary-angle and reciprocal trigonometric identities.","review":"implementation-audit"}
+    "c9-exercise-6-5-q6": {"grade":9,"level":"medium","basis":"Apply complementary-angle and reciprocal trigonometric identities.","review":"implementation-audit"},
+    "c10-3-ex3-20-q11": {"grade":10,"level":"difficult","basis":"Compare squared roots using Vieta’s formulas and test a reversed premise.","review":"2025-textbook-source-audit"},
+    "c10-4-unit-q6-i": {"grade":10,"level":"difficult","basis":"Derive a squared length using a signed coordinate and resolve both cases.","review":"2025-textbook-source-audit"},
+    "c10-4-unit-q6-ii": {"grade":10,"level":"difficult","basis":"Derive a squared length using Pythagoras and resolve both cases.","review":"2025-textbook-source-audit"},
+    "c10-4-unit-q10": {"grade":10,"level":"difficult","basis":"Find the missing constraint and derive the conditional length with Ceva’s theorem.","review":"2025-textbook-source-audit"},
+    "c10-8-ex8-4-q1": {"grade":10,"level":"medium","basis":"Apply probability bounds and the addition rule.","review":"2025-textbook-source-audit"},
+    "c10-8-ex8-5-q11": {"grade":10,"level":"medium","basis":"Count units digits in complete and incomplete blocks.","review":"2025-textbook-source-audit"}
   },
   "solutionReviews": {
     "g12-ch1-ex1.1-q8": "Canonical answer and both-sign verification are correct. Retired pilot contains the intermediate cofactor matrix and transpose absent from canonical working. Mathematical editor should assess exam-mark completeness before supplementing; no content replaced."

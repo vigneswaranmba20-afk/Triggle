@@ -13,8 +13,9 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
-const { loadPublishedRuntime, getPublishedQuestions, resolveCurrentHint } = require('./audit_hint_intelligence.cjs');
+const { loadPublishedRuntime, getPublishedQuestions, resolveCurrentHint, exercise56AnswerLeakage } = require('./audit_hint_intelligence.cjs');
 const bespoke71 = require('./bespoke_hints_71.cjs');
+const exercise56Hints = require('./g9_ex56_hints.cjs');
 
 const REPO_ROOT = path.resolve(__dirname, '..', '..');
 const OUT_FILE = path.join(REPO_ROOT, 'site', 'data', 'frontier-exercise-hints.js');
@@ -136,6 +137,15 @@ function main() {
   let sharedVerifiedCount = 0;
 
   for (const { grade, item } of questions) {
+    const exercise56Hint = exercise56Hints[item.id];
+    if (exercise56Hint) {
+      if (exercise56Hint.some(hint => exercise56AnswerLeakage(item, hint))) {
+        throw new Error(`Exercise 5.6 hint reveals an answer: ${item.id}`);
+      }
+      questionHints[item.id] = exercise56Hint;
+      continue;
+    }
+
     const current = resolveCurrentHint(ctx, grade, item);
     if (current.source === 'question_authored' || current.source === 'g9_geometry_preserved') {
       preservedCount++;

@@ -115,6 +115,71 @@ function hasAnswerLeakage(item, hintEn) {
   return new RegExp(`(?:=|\\bis\\b|\\bequals\\b|\\bgives\\b)\\s*${esc}(?![\\d\\w])`, 'i').test(hintEn);
 }
 
+function normalizeMath(text) {
+  return text.normalize('NFKC').toLowerCase()
+    .replace(/[௦-௯]/gu, digit => String(digit.charCodeAt(0) - 0x0BE6))
+    .replace(/−/gu, '-')
+    .replace(/(?:\\?sqrt\s*[{(]\s*(\d+)\s*[})]|√\s*[(]\s*(\d+)\s*[)])/gu, (_, a, b) => '√' + (a || b))
+    .replace(/(?:\bsquare root of\s+(\d+)|(\d+)\s*-?\s*இன்\s+வர்க்க\s*மூலம்)/gu, (_, a, b) => '√' + (a || b))
+    .replace(/√\s+(\d)/gu, '√$1')
+    .replace(/\(\s+|\s+\)/gu, bracket => bracket.trim())
+    .replace(/\s*([,:])\s*/gu, '$1')
+    .trim();
+}
+
+const exercise56ConclusionForms = {
+  1: /\bon (?:the )?x[- ]axis\b/u,
+  2: /\bii\b.{0,100}\biv\b/u,
+  4: /\bq(?:\([^()]+\))?\s*(?:and|மற்றும்|,)\s*r\b/u,
+  9: /∅|\bempty set\b/u,
+};
+const escapePattern = text => text.replace(/[.*+?^$\{\}()|[\]\\]/gu, '\\$&');
+
+// Exercise 5.6 uses numbered choices and some one-digit answers. Read the
+// selected choice in each language so option markers and results are checked
+// separately, including when English text leaks into a Tamil hint.
+function exercise56AnswerLeakage(item, hint) {
+  const choice = item.choices?.[item.correctIndex];
+  if (!hint || !choice) return false;
+  const text = normalizeMath(hint);
+  const question = Number(item.id.split('-q').at(-1));
+  if (exercise56ConclusionForms[question]?.test(text)) return true;
+  const number = item.correctIndex + 1;
+  const labels = number + 'abcd'[item.correctIndex] + ['அ', 'ஆ', 'இ', 'ஈ'][item.correctIndex];
+  const marker = '(?:\\([' + labels + ']\\)|[' + labels + '](?![\\p{L}\\p{M}\\p{N}]))';
+  const cue = '(?:\\b(?:answer|choice|option)\\b|விடை|தேர்வு|தெரிவு|விருப்பம்)';
+  if (new RegExp('(?:\\(' + number + '\\)|^' + marker + '[.?!]?$|' +
+    cue + '\\s*[:=]?\\s*(?:(?:is|number|எண்)\\s*)?' + marker + ')', 'u').test(text)) return true;
+
+  for (const label of new Set([choice.en, choice.ta])) {
+    const value = normalizeMath(label).replace(/^\([1-4]\)|[.]$/gu, '').trim();
+    if (!value) continue;
+    const tuples = value.match(/\([^()]+\)/gu);
+    if (tuples?.some(tuple => text.includes(tuple))) return true;
+    const variables = { 8: 'xy', 12: 'ab' }[question];
+    if (variables && tuples) {
+      const coordinates = tuples[0].slice(1, -1).split(',');
+      if ([...variables].some((variable, i) => new RegExp(
+        '\\b' + variable + '\\s*=\\s*' + escapePattern(coordinates[i]) + '(?![\\p{L}\\p{N}]|[.]\\d|\\s*[+*/×÷-])',
+        'u'
+      ).test(text))) return true;
+    }
+    const escaped = escapePattern(value);
+    const token = '(?<![\\p{L}\\p{M}\\p{N}])' + escaped + '(?![\\p{L}\\p{M}\\p{N}])';
+    if (!/^\d+$/u.test(value)) {
+      if (new RegExp(token, 'u').test(text)) return true;
+      continue;
+    }
+    // A digit used as an operand remains a valid hint. A stated scalar
+    // result or an isolated answer does not.
+    const resultCue = '(?:=|⇒|→|\\b(?:is|equals|gives|yields)\\b|மதிப்பு|விடை|எனவே)';
+    const outcome = '(?:' + resultCue + '\\s*[:=]?\\s*' + token + '(?!\\s*[+−*/×÷-])|' +
+      token + '\\s*(?:ஆகும்|கிடைக்கும்)|^' + escaped + '[.?!]?$)';
+    if (new RegExp(outcome, 'u').test(text)) return true;
+  }
+  return false;
+}
+
 function hasTamilScript(str) {
   return /[\u0B80-\u0BFF]/.test(str || '');
 }
@@ -143,7 +208,9 @@ function scoreHint(item, resolved, exactDupCount) {
   }
 
   const issues = [];
-  const leak = hasAnswerLeakage(item, en);
+  const leak = item.id.startsWith('g9-ch5-ex5.6-q')
+    ? [en, ta].some(hint => exercise56AnswerLeakage(item, hint))
+    : hasAnswerLeakage(item, en);
   const taHasScript = hasTamilScript(ta);
   const taHasEnglishLeak = UNNECESSARY_ENGLISH_IN_TAMIL_RE.test(ta);
   const taIsEnglishFallback = !taHasScript || ta.trim() === en.trim();
@@ -325,4 +392,4 @@ if (require.main === module) {
   console.log(JSON.stringify(result.summary, null, 2));
 }
 
-module.exports = { runAudit, loadPublishedRuntime, getPublishedQuestions, resolveCurrentHint };
+module.exports = { runAudit, loadPublishedRuntime, getPublishedQuestions, resolveCurrentHint, exercise56AnswerLeakage };

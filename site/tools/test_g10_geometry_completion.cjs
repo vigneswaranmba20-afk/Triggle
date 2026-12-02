@@ -21,10 +21,10 @@ const checkMath = parts => {
 const cases = {
   '4.4': Array.from({length:16},(_,i)=>'c10-4-ex4-4-q'+(i+1)),
   '4.5': Array.from({length:15},(_,i)=>'c10-4-ex4-5-q'+(i+1)),
-  '4.unit': ['1-i','1-ii','2','3','4','5','6-iii','7','8','9'].map(n=>'c10-4-unit-q'+n)
+  '4.unit': ['1-i','1-ii','2','3','4','5','6-i','6-ii','6-iii','7','8','9','10'].map(n=>'c10-4-unit-q'+n)
 };
 assert.equal(byId.size,rows.length,'Geometry IDs must be unique');
-assert.equal(rows.length,85);
+assert.equal(rows.length,88);
 assert.equal(evidence.length,41);
 for (const [exercise, ids] of Object.entries(cases)) {
   assert.deepEqual(rows.filter(row=>row.exercise===exercise).map(row=>row.id),ids);
@@ -128,5 +128,8 @@ assert.notEqual(3**2+(5+2)**2,3**2+2**2-10*2+25);
 const ratio=1/((5/3)*(3/2));
 near(21*ratio/(1+ratio),6);  // Ceva: concurrent cevians, F internal.
 near(21*ratio/(1-ratio),14); // Menelaus: collinear points, F beyond C.
-for (const id of ['c10-4-unit-q6-i','c10-4-unit-q6-ii','c10-4-unit-q10']) assert.ok(!byId.has(id),id);
+for (const id of ['c10-4-unit-q6-i','c10-4-unit-q6-ii','c10-4-unit-q10']) {
+  assert.ok(byId.get(id)?.steps.every(step => step.en && step.ta), id);
+  assert.equal(byId.get(id).correctIndex, undefined, id);
+}
 console.log('PASS Grade 10 Geometry: 85 unique records, 41 new bilingual prompts and solutions, 15 MCQ answers, 17 original figures and deterministic checks.');

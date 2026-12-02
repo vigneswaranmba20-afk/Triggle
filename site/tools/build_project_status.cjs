@@ -10,6 +10,9 @@ const files=dir=>fs.existsSync(path.join(ROOT,dir))?fs.readdirSync(path.join(ROO
 function build(){
  const runtime=bulk.loadRuntime(), audit=read('docs/curriculum/audit-2026-11-10.json');
  const inputs=new Set(['site/index.html','docs/curriculum/audit-2026-11-10.json',...runtime.loaded.map(p=>'site/'+p)]);
+ const completionPath='docs/aegis/CURRICULUM_COMPLETION_LEDGER.json';
+ const {edition,baselineCommit,grades:canonicalGrades}=read(completionPath);
+ inputs.add(completionPath);
  const inventory=bulk.inventory(), actions=[], grades=[];
  const geometry=require('./test_g9_geometry_completion.cjs').verify(runtime);
  inputs.add(geometry.evidencePath);
@@ -79,7 +82,16 @@ function build(){
  const sourceCommit=cp.execFileSync('git',['log','-1','--format=%H','--',...Object.keys(inputHashes)],{cwd:ROOT,encoding:'utf8'}).trim();
  const updatedAt=cp.execFileSync('git',['show','-s','--format=%cI',sourceCommit],{cwd:ROOT,encoding:'utf8'}).trim();
  const knownRemaining=grades.flatMap(g=>g.chapters).reduce((n,c)=>n+(c.missingTasks||0),0);
- return {schemaVersion:1,repository:'vigneswaranmba20-afk/Triggle',sourceCommit,updatedAt,inputHashes,policy:{scope:'Textbook exercises only. Runtime availability is separate from source/math verification, deployment and private teacher approval.',verifiedCounts:'Integrated bulk validation and the bilingual Grade 9 Geometry reconciliation. Inherited Grade 9 visual evidence and accepted Grade 10 Chapter 1 reference are shown separately.',denominators:'Whole-grade denominators remain unknown. Known gaps are lower bounds; never show them as whole-project totals.',teacherSummary:'Private teacher feedback is available through the Teacher Dashboard.'},summary:{verifiedDeployedTasks:grades.flatMap(g=>g.chapters).flatMap(c=>c.exercises).filter(e=>e.stages.deployed).reduce((n,e)=>n+e.verifiedTasks,0),knownRemainingTasks:knownRemaining,remainingIsLowerBound:true,blockers:grades.map(g=>({grade:g.grade,text:'Whole-grade textbook question/subpart denominator and Tamil editorial review pending.',evidence:`docs/curriculum/grade-${g.grade}/checkpoint.json`})),recommendedActions:pending.length},grades,actions:pending};
+ const curriculumCompletion={edition,baselineCommit,source:completionPath,grades:canonicalGrades};
+ return {schemaVersion:1,repository:'vigneswaranmba20-afk/Triggle',sourceCommit,updatedAt,inputHashes,
+  curriculumCompletion,
+  policy:{scope:'Textbook exercises only. Runtime availability is separate from source/math verification, deployment and private teacher approval.',
+   verifiedCounts:'Use curriculumCompletion for Grades 9 and 10. The legacy bulk-batch totals and actions remain for historical traceability.',
+   denominators:'Grades 9 and 10 use the paired 2025 source task counts. Legacy fields and higher-grade gaps remain lower bounds.',
+   teacherSummary:'Private teacher feedback is available through the Teacher Dashboard.'},
+  summary:{verifiedDeployedTasks:grades.flatMap(g=>g.chapters).flatMap(c=>c.exercises).filter(e=>e.stages.deployed).reduce((n,e)=>n+e.verifiedTasks,0),
+   knownRemainingTasks:knownRemaining,remainingIsLowerBound:true,blockers:grades.filter(g=>g.grade>=11).map(g=>({grade:g.grade,text:'Whole-grade textbook question/subpart denominator and Tamil editorial review pending.',evidence:`docs/curriculum/grade-${g.grade}/checkpoint.json`})),
+   recommendedActions:pending.length},grades,actions:pending};
 }
 if(require.main===module){const out=path.join(ROOT,'site/data/project-status.json'),value=JSON.stringify(build(),null,2)+'\n';if(process.argv.includes('--check')){if(!fs.existsSync(out)||fs.readFileSync(out,'utf8')!==value)throw Error('Project status stale. Run npm run status:build and commit the generated projection.');console.log('PASS public project status matches validated repository sources');}else{fs.writeFileSync(out,value);console.log('Generated '+out);}}
 module.exports={build};

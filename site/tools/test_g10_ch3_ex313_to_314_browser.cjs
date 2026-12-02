@@ -24,7 +24,7 @@ async function swipeUp(cdp,x,start,end){
    ['c10-3-ex3-13-q2-i','(5k − 6)x² + 2kx + 1 = 0','2, 3'],
    ['c10-3-ex3-13-q2-ii','kx² + (6k + 2)x + 16 = 0','1, 1/9'],
    ['c10-3-ex3-13-q3','(a − b)x² + (b − c)x + (c − a) = 0','Hence proved: b, a, c are in arithmetic progression.'],
-   ['c10-3-ex3-13-q4','(a − b)x² − 6(a + b)x − 9(a − b) = 0','Hence proved: the roots are real and unequal.'],
+   ['c10-3-ex3-13-q4','(a − b)x² − 6(a + b)x − 9(a − b) = 0','Two distinct real roots when a ≠ b. If a = b ≠ 0, only x = 0. If a = b = 0, every real x.'],
    ['c10-3-ex3-13-q5','(c² − ab)x² − 2(a² − bc)x + b² − ac = 0','Hence proved: either a = 0 or a³ + b³ + c³ = 3abc.'],
    ['c10-3-ex3-14-q1-i','α/(3β) + β/(3α)','((α + β)² − 2αβ)/(3αβ)'],
    ['c10-3-ex3-14-q1-ii','1/(α²β) + 1/(β²α)','(α + β)/(αβ)²'],
