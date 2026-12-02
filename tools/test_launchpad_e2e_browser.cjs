@@ -4,7 +4,7 @@
 // offline web bundle (dist/android-web), including:
 // - Bilingual English & Tamil UI and KaTeX mathematical rendering (Sections 11, 18)
 // - Mobile responsive viewports (320px, 390px, 412px, landscape, dark mode) (Section 19)
-// - Grade 12 restriction preservation ("Development in progress") (Section 6)
+// - Android-only Grades 9/10 discovery, legacy navigation and cache boundary
 // - Mandatory 12-step Live Synchronization & Airplane-Mode Offline Demonstration (Section 20)
 // - Corrupted manifest / hash mismatch / unsupported schema / XSS rejection & rollback (Section 8)
 // - Genuine application screenshots for Google Play & PDF Completion Report (Sections 21, 25)
@@ -20,8 +20,9 @@ const { buildCurriculumSync } = require('../site/tools/build_curriculum_sync.cjs
 
 const REPO = path.resolve(__dirname, '..');
 const BUNDLE_DIR = path.join(REPO, 'dist', 'android-web');
-const SHOTS_DIR = path.join(REPO, 'docs', 'google-play', 'screenshots');
-const EVIDENCE_FILE = path.join(REPO, 'docs', 'google-play', 'launchpad-e2e-evidence.json');
+const RESULTS_DIR = path.join(REPO, 'test-results', 'launchpad-android');
+const SHOTS_DIR = path.join(RESULTS_DIR, 'screenshots');
+const EVIDENCE_FILE = path.join(RESULTS_DIR, 'evidence.json');
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
@@ -73,6 +74,7 @@ function startStaticServer(rootDir, testChannelDir) {
 async function run() {
   assert(fs.existsSync(path.join(BUNDLE_DIR, 'index.html')), 'Run `node tools/build_android_web.cjs` first');
   fs.mkdirSync(SHOTS_DIR, { recursive: true });
+  const release = JSON.parse(fs.readFileSync(path.join(BUNDLE_DIR, 'android-bundle-report.json'), 'utf8'));
 
   const testChannelDir = fs.mkdtempSync(path.join(os.tmpdir(), 'launchpad-test-channel-'));
   const { manifest: baselineManifest } = buildCurriculumSync(testChannelDir, {
@@ -100,6 +102,7 @@ async function run() {
 
     // 1. Mobile Android portrait context (390x844, Pixel-like)
     const context = await browser.newContext({
+      serviceWorkers: 'block',
       viewport: { width: 390, height: 844 },
       deviceScaleFactor: 2,
       isMobile: true,
@@ -118,10 +121,26 @@ async function run() {
     }
 
     // 1. Cold startup timing + Home screen (Screenshot 1: Premium homepage)
+    await context.route('**/*', route => new URL(route.request().url()).origin === baseUrl ? route.continue() : route.abort());
+    await context.setOffline(true);
     const tCold0 = Date.now();
+    // Serve only packaged files, as the native asset loader does while offline.
+    await context.route(`${baseUrl}/**`, async route => {
+      const requestPath = new URL(route.request().url()).pathname;
+      const file = path.join(BUNDLE_DIR, requestPath === '/' ? 'index.html' : requestPath);
+      if (!fs.existsSync(file) || !fs.statSync(file).isFile()) return route.abort();
+      await route.fulfill({ path: file });
+    });
     await page.goto(`${baseUrl}/index.html`, { waitUntil: 'networkidle' });
     await page.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
     perfMetrics.coldStartupMs = Date.now() - tCold0;
+    assert.equal(await page.evaluate(() => navigator.onLine), false);
+    await page.goto(`${baseUrl}/index.html?class=9&question=g9-ch1-ex1.1-q1-i&lang=ta`);
+    await page.locator('#stepsList li').first().waitFor();
+    record('Cold offline startup and bundled Tamil solution in a fresh browser profile', true);
+    await context.unroute(`${baseUrl}/**`);
+    await context.setOffline(false);
+    await page.goto(`${baseUrl}/index.html?lang=en`);
 
     // Warm reload timing
     const tWarm0 = Date.now();
@@ -149,11 +168,14 @@ async function run() {
     await page.screenshot({ path: path.join(SHOTS_DIR, '01-home-en.png'), fullPage: false });
     record('Home screen (EN) renders cleanly with Grades 9 & 10 and zero overflow', true, `overflow=${homeInfo.overflow}px, cold=${perfMetrics.coldStartupMs}ms, warm=${perfMetrics.warmStartupMs}ms`);
 
-    // Test 2: Restricted Grade 12 direct route redirects cleanly
-    await page.goto(`${baseUrl}/index.html?class=12`, { waitUntil: 'networkidle' });
-    const g12Url = page.url();
-    assert(!g12Url.includes('class=12'), `Grade 12 route was not restricted: ${g12Url}`);
-    record('Grade 12 direct route restriction intact', true, `redirected to ${g12Url}`);
+    // Old query routes normalize before startup, and retain explicit language.
+    for (const route of ['?class=11', '?class=12', '?chapter=g12-ch1', '?question=c12-old', '?section=exam-papers']) {
+      await page.goto(`${baseUrl}/index.html${route}&lang=ta`);
+      await page.locator('#discoveryView [data-grade="10"]').waitFor();
+      assert.equal(page.url(), `${baseUrl}/index.html?lang=ta`);
+      assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
+    }
+    record('Legacy Grade 11/12 and exam module query routes return to supported Tamil home', true);
 
     // Test 3: Grade 9 chapter selection (Screenshot 2) + chapter load timing
     const tCh0 = Date.now();
@@ -265,6 +287,30 @@ async function run() {
     await page.waitForTimeout(150);
     record('System dark-mode compatibility check', true, 'no crash or layout break');
     await page.emulateMedia({ colorScheme: 'light' });
+
+    for (const [width, grade, chapter, item] of [
+      [360, 9, 'g9-ch1', mathItem],
+      [412, 10, 'g10-ch2', g10MathItem],
+    ]) {
+      await page.setViewportSize({ width, height: 850 });
+      for (const lang of ['en', 'ta']) {
+        await page.goto(`${baseUrl}/index.html?class=${grade}&chapter=${chapter}&section=concepts&lang=${lang}`);
+        await page.locator('#chapterOverview').waitFor();
+        assert.equal(await page.locator('html').getAttribute('lang'), lang);
+        assert.match(page.url(), /section=concepts/);
+        assert((await page.locator('#chapterOverview').innerText()).trim().length > 100);
+        await page.goto(`${baseUrl}/index.html?class=${grade}&question=${item.id}&lang=${lang}`);
+        await page.locator('#stepsList li').first().waitFor();
+        const layout = await page.evaluate(() => ({
+          overflow: document.documentElement.scrollWidth - innerWidth,
+          formula: Boolean(document.querySelector('#stepsRegion .katex, #questionText .katex')),
+          answer: document.querySelector('#answerText').textContent.trim(),
+        }));
+        assert(layout.overflow <= 2 && layout.formula && layout.answer, JSON.stringify({ grade, lang, layout }));
+      }
+    }
+    await page.setViewportSize({ width: 390, height: 844 });
+    record('Grade 9 and 10 concepts, exercise solutions, KaTeX and answers at 360 px and 412 px in EN and TA', true);
 
     // =========================================================================
     // MANDATORY LIVE SYNCHRONIZATION DEMONSTRATION (SECTION 20 — STEPS 1 TO 12)
@@ -401,12 +447,88 @@ async function run() {
     syncLog.push({ step: '11-12 Corrupted updates rejected', badHashRes, badSchemaRes, xssRes });
     record('Section 20 Steps 11-12: Corrupted hash, unsupported schema & XSS safely rejected; last known good preserved', true, `preserved=${xssRes.activeVersion}`);
 
+    // Legitimate shared rows have grade=null, but may only describe supported content.
+    const metaPath = path.join(testChannelDir, 'sync/curriculum.json');
+    const manifestPath = path.join(testChannelDir, 'sync/manifest.json');
+    const safeMeta = fs.readFileSync(metaPath, 'utf8');
+    const unsupportedMeta = JSON.parse(safeMeta);
+    unsupportedMeta.curriculum.grades.push({ grade: 12, chapters: [{ id: 'g12-ch1' }] });
+    unsupportedMeta.curriculum.modules = [{ href: '/site/exam-papers/' }];
+    const unsupported = JSON.parse(JSON.stringify(v2Manifest));
+    unsupported.curriculumVersion = 'unsupported-shared-metadata';
+    const meta = unsupported.files.find(entry => entry.id === 'curriculum-meta');
+    const unsupportedText = JSON.stringify(unsupportedMeta);
+    meta.sha256 = crypto.createHash('sha256').update(unsupportedText).digest('hex');
+    meta.bytes = Buffer.byteLength(unsupportedText);
+    fs.writeFileSync(metaPath, unsupportedText);
+    fs.writeFileSync(updatedCh1Path, JSON.stringify(updatedCh1));
+    fs.writeFileSync(manifestPath, JSON.stringify(unsupported));
+    let rejected = await page.evaluate(() => window.SamacheerSync.checkForUpdates({ force: true }));
+    assert.match(rejected.reason, /Unsupported Android sync payload: curriculum-meta/);
+    assert.equal(rejected.activeVersion, '2026.11.30-sync-demo-v2');
+    unsupported.files.push({ ...meta, kind: 'media-index', id: 'exam-papers', path: 'sync/exam-papers.json' });
+    fs.writeFileSync(manifestPath, JSON.stringify(unsupported));
+    rejected = await page.evaluate(() => window.SamacheerSync.checkForUpdates({ force: true }));
+    assert.match(rejected.reason, /Unsupported Android sync file: exam-papers/);
+    fs.writeFileSync(metaPath, safeMeta);
+    fs.writeFileSync(manifestPath, JSON.stringify(v2Manifest));
+    record('Sync rejects unsupported shared payloads and module entries while retaining the working version', true);
+
     // Controlled Rollback check (v2 -> v1)
     const rollbackRes = await page.evaluate(() => window.SamacheerSync.rollback());
     assert.equal(rollbackRes.rolledBack, true);
     assert.equal(rollbackRes.activeVersion, '2026.11.30-sync-demo-v1');
     syncLog.push({ step: 'Controlled rollback v2 -> v1', rollbackRes });
     record('Controlled rollback restores previous verified curriculum version', true, `rolledBackTo=${rollbackRes.activeVersion}`);
+
+    // Emulate a pre-release cache on the same origin, including an obsolete
+    // resume pointer alongside a valid learned question and language preference.
+    const learnedId = g9Ch1Data.items.find(item => item.id === 'g9-ch1-ex1.1-q1-i').id;
+    await page.evaluate(async ({ learnedId, meta }) => {
+      localStorage.setItem('triggle-language', 'ta');
+      localStorage.setItem('triggle.learned.v119', JSON.stringify([learnedId]));
+      localStorage.setItem('triggle.lastByGrade.v119', JSON.stringify({ 9: learnedId, 12: 'c12-old' }));
+      const db = await new Promise((resolve, reject) => {
+        const open = indexedDB.open('samacheer-curriculum-sync-v1', 1);
+        open.onsuccess = () => resolve(open.result);
+        open.onerror = () => reject(open.error);
+      });
+      await new Promise((resolve, reject) => {
+        const tx = db.transaction(['files', 'staging'], 'readwrite');
+        tx.objectStore('files').put({ schemaVersion: 1, curriculum: { grades: [{ grade: 12 }] } },
+          `${meta.id}@${meta.sha256}`);
+        tx.objectStore('staging').put({ module: 'exam-papers' }, 'partial-obsolete-update');
+        tx.oncomplete = resolve;
+        tx.onerror = () => reject(tx.error);
+      });
+      db.close();
+    }, { learnedId, meta: v2Manifest.files.find(entry => entry.id === 'curriculum-meta') });
+    await context.route(`${baseUrl}/**`, async route => {
+      const file = path.join(BUNDLE_DIR, new URL(route.request().url()).pathname);
+      if (!fs.existsSync(file) || !fs.statSync(file).isFile()) return route.abort();
+      await route.fulfill({ path: file });
+    });
+    await context.setOffline(true);
+    await page.goto(`${baseUrl}/index.html?question=c12-old`);
+    await page.locator('#discoveryView [data-grade="9"]').waitFor();
+    assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
+    assert.equal(await page.evaluate(() => window.SamacheerSyncedCurriculum), undefined);
+    await page.goto(`${baseUrl}/index.html?class=9&question=${learnedId}`);
+    await page.locator('#markDone[aria-pressed="true"]').waitFor({ state: 'attached' });
+    await page.locator('#homeBtn').click();
+    await page.locator('#discoveryView [data-grade="9"]').waitFor();
+    const restored = await page.evaluate(() => ({
+      learned: JSON.parse(localStorage.getItem('triggle.learned.v119')),
+      last: JSON.parse(localStorage.getItem('triggle.lastByGrade.v119')),
+    }));
+    assert.deepEqual(restored.learned, [learnedId]);
+    assert.equal(restored.last['9'], learnedId);
+    await context.unroute(`${baseUrl}/**`);
+    await context.setOffline(false);
+    const repaired = await page.evaluate(() => window.SamacheerSync.checkForUpdates({ force: true }));
+    assert.equal(repaired.status, 'updated');
+    assert.equal(repaired.activeVersion, v2Manifest.curriculumVersion);
+    record('Offline reopening ignores stale cached content and restores a Tamil lesson link and learned progress', true);
 
     // Privacy policy page renders cleanly with safe-area padding
     await page.goto(`${baseUrl}/privacy.html`, { waitUntil: 'networkidle' });
@@ -447,19 +569,25 @@ async function run() {
     });
     await androidPage.waitForTimeout(100);
 
-    // V1.1 Fix 1: Class 12 card opens offline bilingual coming-soon dialog (never navigates to missing ./g12-preview/)
-    const g12Btn = androidPage.locator('[data-g12-coming-soon]');
-    assert(await g12Btn.isVisible(), 'Grade 12 coming-soon button must be visible on Android home');
-    assert.equal(await androidPage.locator('a[href*="g12-preview"]').count(), 0, 'Android home must not contain any ./g12-preview link');
-    await g12Btn.click();
-    await androidPage.locator('#g12ComingSoonDialog[open]').waitFor({ timeout: 5000 });
-    const g12EnText = await androidPage.locator('#g12ComingSoonDialog').innerText();
-    assert(g12EnText.includes('Development in progress.'), `Expected "Development in progress." in dialog, got: ${g12EnText}`);
-    assert(!androidPage.url().includes('g12-preview'), 'Clicking Grade 12 must not navigate to g12-preview');
-    // Android hardware/gesture back button closes the open dialog
-    await androidPage.evaluate(() => window.SamacheerAndroid.handleBackButton(false));
-    assert(await androidPage.locator('#g12ComingSoonDialog[open]').count() === 0, 'Android back button must close Grade 12 dialog');
-    record('V1.1 Fix 1 (EN): Grade 12 card opens offline coming-soon dialog ("Development in progress.") and closes on Android Back', true);
+    const excludedHome = '.g12-preview-entry, #g12ComingSoonDialog, [data-exam-papers-entry], [data-grade="11"], [data-grade="12"]';
+    assert.equal(await androidPage.locator(excludedHome).count(), 0);
+    const gradesOnHome = () => androidPage.locator('#discoveryView [data-grade]').evaluateAll(cards =>
+      cards.map(card => card.getAttribute('data-grade')));
+    assert.deepEqual(await gradesOnHome(), ['9', '10']);
+    for (const url of ['samacheermaths://open/exam-papers/?lang=ta',
+      'https://samacheermaths.in/site/g12-preview/?lang=ta',
+      'https://samacheermaths.in/site/teacher-review.html?class=10&lang=ta']) {
+      await androidPage.evaluate(url => window.SamacheerAndroid.handleDeepLink(url), url);
+      await androidPage.waitForURL('**/index.html?lang=ta');
+      await androidPage.locator('#discoveryView [data-grade="9"]').waitFor();
+      assert.equal(await androidPage.locator(excludedHome).count(), 0);
+    }
+    await androidPage.locator('#langEn').click();
+    await androidPage.evaluate(() => {
+      document.documentElement.style.setProperty('--safe-area-inset-top', '36px');
+      document.documentElement.style.setProperty('--safe-area-inset-bottom', '48px');
+    });
+    record('Android English home and legacy exam, reviewer and Grade 12 deep links', true);
 
     // V1.1 Fix 2: About Samacheer Maths button is visible under html.android-native and opens rich offline About dialog
     const aboutBtn = androidPage.locator('#discoveryView [data-triggle-about]');
@@ -474,32 +602,29 @@ async function run() {
       privacyHref: document.getElementById('triggleAboutPrivacy').getAttribute('href'),
       websiteHref: document.getElementById('triggleAboutWebsite').getAttribute('href'),
     }));
-    assert(aboutEn.text.includes('1.0.2'), 'About dialog missing version 1.0.2');
+    assert(aboutEn.text.includes(release.appVersion), 'About dialog missing release version');
     assert(aboutEn.text.includes('VER labs'), 'About dialog missing VER labs attribution');
     assert(/offline/i.test(aboutEn.text), 'About dialog missing offline functionality description');
     assert(/not affiliated with/i.test(aboutEn.text), 'About dialog missing independent educational disclaimer');
     assert.equal(aboutEn.privacyHref, './privacy.html');
     assert(aboutEn.websiteHref.includes('samacheermaths.in'));
     assert(aboutEn.installBtnHidden && aboutEn.helpHidden, 'Browser PWA install controls must stay hidden inside Android app');
-    await androidPage.locator('#triggleInstallClose').click();
+    await androidPage.evaluate(() => window.SamacheerAndroid.handleBackButton(false));
     assert(await androidPage.locator('#triggleInstallDialog[open]').count() === 0);
-    record('V1.1 Fix 2 (EN): About Samacheer Maths visible on Android home with version 1.0.2, VER labs, privacy, website, offline & disclaimer', true);
+    record('V1.1 Fix 2 (EN): About Samacheer Maths visible on Android home with release version, VER labs, privacy, website, offline & disclaimer', true);
 
     // Switch to Tamil & verify both Fix 1 and Fix 2 in Tamil
     await androidPage.locator('#langTa').click();
     await androidPage.waitForTimeout(200);
     assert(await androidPage.locator('#discoveryView [data-triggle-about]').isVisible(), 'Tamil About button must be visible on Android home');
-    await androidPage.locator('[data-g12-coming-soon]').click();
-    await androidPage.locator('#g12ComingSoonDialog[open]').waitFor({ timeout: 5000 });
-    const g12TaText = await androidPage.locator('#g12ComingSoonDialog').innerText();
-    assert(g12TaText.includes('உருவாக்கப் பணிகள் நடைபெற்று வருகின்றன.'), `Expected Tamil G12 status, got: ${g12TaText}`);
-    await androidPage.locator('#g12ComingSoonOk').click();
+    assert.deepEqual(await gradesOnHome(), ['9', '10']);
+    assert.equal(await androidPage.locator(excludedHome).count(), 0);
     await androidPage.locator('#discoveryView [data-triggle-about]').click();
     await androidPage.locator('#triggleInstallDialog[open]').waitFor({ timeout: 5000 });
     const aboutTaText = await androidPage.locator('#triggleInstallDialog').innerText();
-    assert(aboutTaText.includes('சமச்சீர் கணிதம் பற்றி') && aboutTaText.includes('1.0.2') && aboutTaText.includes('VER labs'), 'Tamil About dialog missing required content');
+    assert(aboutTaText.includes('சமச்சீர் கணிதம் பற்றி') && aboutTaText.includes(release.appVersion) && aboutTaText.includes('VER labs'), 'Tamil About dialog missing required content');
     await androidPage.locator('#triggleInstallClose').click();
-    record('V1.1 Fixes 1 & 2 (TA): Bilingual Tamil Grade 12 coming-soon dialog and About Samacheer Maths verified', true);
+    record('Tamil home shows only Grades 9 and 10, and opens About Samacheer Maths', true);
 
     // V1.1 Fix 3: Global safe-area compliance (no status bar / navigation bar overlap on home, lesson, sidebar, error.html)
     const homeSafe = await androidPage.evaluate(() => {
@@ -548,8 +673,8 @@ async function run() {
     const passedCount = results.filter(r => r.passed).length;
     const evidence = {
       executedAt: new Date().toISOString(),
-      appVersion: '1.0.2',
-      appVersionCode: 3,
+      appVersion: release.appVersion,
+      appVersionCode: release.appVersionCode,
       environment: 'Playwright Chromium headless mobile emulation (390x844, 320x568, 360x640, 412x915, 844x390 landscape, dark mode) — browser test, NOT physical Android device',
       bundlePath: 'dist/android-web',
       passed: passedCount,

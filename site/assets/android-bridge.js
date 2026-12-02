@@ -2,6 +2,7 @@
   'use strict';
 
   const cap = window.Capacitor;
+  const release = window.SamacheerAndroidRelease;
   const isNative = Boolean(cap && typeof cap.isNativePlatform === 'function' && cap.isNativePlatform());
   const plugins = (cap && cap.Plugins) || {};
 
@@ -72,18 +73,19 @@
     try {
       const parsed = new URL(rawUrl);
       const params = parsed.searchParams;
-      // Enforce Grade 9/10 public restriction on deep links
-      const g = params.get('class');
-      const ch = params.get('chapter') || '';
-      const q = params.get('question') || '';
-      if ((g !== null && g !== '9' && g !== '10') || /^g1[12]-/.test(ch) || /^(?:c1[12]|g1[12])-/.test(q)) {
-        location.assign('./index.html');
+      const next = release ? release.homeUrl(parsed, location.href) : new URL('./index.html', location.href);
+      const page = parsed.pathname.replace(/^\/site(?=\/|$)/, '');
+      if (release && release.isExcludedRoute(parsed)) {
+        location.replace(next.href);
         return;
       }
-      const next = new URL('./index.html', location.href);
-      for (const key of ['class', 'chapter', 'question', 'section', 'lang']) {
-        if (params.has(key)) next.searchParams.set(key, params.get(key));
+      if (release && page === '/privacy.html') next.pathname = '/privacy.html';
+      if (!release || ['', '/', '/index.html'].includes(page)) {
+        for (const key of ['class', 'chapter', 'question', 'section', 'concept', 'lang']) {
+          if (params.has(key)) next.searchParams.set(key, params.get(key));
+        }
       }
+      if (next.href === location.href) return;
       location.assign(next.href);
     } catch {}
   }
@@ -93,11 +95,17 @@
       const anchor = event.target && event.target.closest ? event.target.closest('a[href]') : null;
       if (!anchor) return;
       const href = anchor.getAttribute('href');
-      if (!href || href.startsWith('#') || href.startsWith('./') || href.startsWith('/')) return;
+      if (!href) return;
       let parsed;
       try {
         parsed = new URL(href, location.href);
       } catch {
+        return;
+      }
+      if (release && (parsed.origin === location.origin || parsed.hostname === 'samacheermaths.in') &&
+          release.isExcludedRoute(parsed)) {
+        event.preventDefault();
+        location.replace(release.homeUrl(parsed, location.href).href);
         return;
       }
       if (parsed.origin === location.origin) return;
@@ -178,8 +186,14 @@
         }
       }).catch(() => {});
 
+      let receivedUrl = false;
       plugins.App.addListener('appUrlOpen', ({ url }) => {
-        if (url) handleDeepLink(url);
+        if (url) {
+          receivedUrl = true;
+          handleDeepLink(url);
+        }
+      }).then(() => plugins.App.getLaunchUrl?.()).then(launch => {
+        if (!receivedUrl && launch?.url) handleDeepLink(launch.url);
       }).catch(() => {});
     }
 

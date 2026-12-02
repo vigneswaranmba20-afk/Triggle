@@ -1,7 +1,8 @@
 (() => {
   'use strict';
 
-  const APP_VERSION = '1.0.2';
+  const androidRelease = window.SamacheerAndroidRelease;
+  const APP_VERSION = document.documentElement.dataset.appVersion || '1.0.2';
   const SUPPORTED_SCHEMA_VERSION = 1;
   const DEFAULT_MANIFEST_URL = 'https://samacheermaths.in/site/sync/manifest.json';
   const DB_NAME = 'samacheer-curriculum-sync-v1';
@@ -200,6 +201,22 @@
     if (!vis || vis['9'] !== 'released' || vis['10'] !== 'released') {
       throw new Error('Invalid releaseVisibility for Grades 9/10');
     }
+    if (androidRelease) {
+      for (const [grade, status] of Object.entries(vis)) {
+        if (!androidRelease.allowsGrade(grade) && !['restricted', 'development_in_progress'].includes(status)) {
+          throw new Error(`Unsupported release visibility for grade ${grade}`);
+        }
+      }
+      for (const [grade, info] of Object.entries(manifest.grades || {})) {
+        if (!androidRelease.allowsGrade(grade) && (info?.chapters?.length || info?.totalQuestions)) {
+          throw new Error(`Unsupported grade contents in manifest: ${grade}`);
+        }
+      }
+      if (new Set(manifest.files.map(entry => entry?.id)).size !== manifest.files.length ||
+          new Set(manifest.files.map(entry => entry?.path)).size !== manifest.files.length) {
+        throw new Error('Duplicate sync manifest files');
+      }
+    }
     for (const entry of manifest.files) {
       if (!entry || typeof entry.id !== 'string' || typeof entry.path !== 'string' || typeof entry.sha256 !== 'string') {
         throw new Error('Malformed file entry in manifest');
@@ -210,11 +227,33 @@
       if (entry.grade !== null && entry.grade !== 9 && entry.grade !== 10) {
         throw new Error(`Restricted grade ${entry.grade} in manifest file ${entry.id}`);
       }
+      if (androidRelease && !androidRelease.allowsSyncEntry(entry)) {
+        throw new Error(`Unsupported Android sync file: ${entry.id}`);
+      }
       if (!/^[a-f0-9]{64}$/i.test(entry.sha256)) {
         throw new Error(`Invalid sha256 format for ${entry.id}`);
       }
     }
     return true;
+  }
+
+  function compatibleManifest(manifest) {
+    if (!manifest || !androidRelease) return manifest;
+    try {
+      validateManifest(manifest);
+      return manifest;
+    } catch {
+      return null;
+    }
+  }
+
+  function recordKey(entry) {
+    return `${entry.id}@${entry.sha256}`;
+  }
+
+  async function readCachedPayload(db, entry) {
+    const data = await txGet(db, 'files', recordKey(entry));
+    return androidRelease && !androidRelease.allowsSyncPayload(entry, data) ? null : data;
   }
 
   function validateDeclarativePayload(text, label) {
@@ -259,7 +298,7 @@
       try {
         const lastCheck = (await txGet(db, 'meta', META_KEY_LAST_CHECK)) || 0;
         if (!force && Date.now() - lastCheck < (options.throttleMs ?? RESUME_THROTTLE_MS)) {
-          const active = await txGet(db, 'meta', META_KEY_ACTIVE);
+          const active = compatibleManifest(await txGet(db, 'meta', META_KEY_ACTIVE));
           return { status: 'throttled', updated: false, activeVersion: active?.curriculumVersion || null };
         }
 
@@ -268,18 +307,22 @@
         const manifest = validateDeclarativePayload(manifestText, 'manifest.json');
         validateManifest(manifest);
 
-        const currentActive = await txGet(db, 'meta', META_KEY_ACTIVE);
+        const currentActive = compatibleManifest(await txGet(db, 'meta', META_KEY_ACTIVE));
+        const activeHashById = new Map((currentActive?.files || []).map(f => [f.id, f.sha256]));
+        const changedFiles = [];
+        for (const entry of manifest.files) {
+          if (activeHashById.get(entry.id) !== entry.sha256 ||
+              (androidRelease && !await readCachedPayload(db, entry))) {
+            changedFiles.push(entry);
+          }
+        }
         await txPut(db, 'meta', META_KEY_LAST_CHECK, Date.now());
 
-        if (currentActive && currentActive.curriculumVersion === manifest.curriculumVersion) {
+        if (!changedFiles.length && currentActive?.curriculumVersion === manifest.curriculumVersion) {
           const result = { status: 'up-to-date', updated: false, activeVersion: manifest.curriculumVersion };
           await txPut(db, 'meta', META_KEY_LAST_RESULT, { ...result, at: new Date().toISOString() });
           return result;
         }
-
-        // Incremental diff: download ONLY files whose sha256 changed
-        const activeHashById = new Map((currentActive?.files || []).map(f => [f.id, f.sha256]));
-        const changedFiles = manifest.files.filter(f => activeHashById.get(f.id) !== f.sha256);
 
         const baseUrl = new URL('./', manifestUrl).href.replace(/\/sync\/$/, '/');
         await txClear(db, 'staging');
@@ -300,9 +343,12 @@
           }
           const text = new TextDecoder('utf-8').decode(buf);
           const parsed = validateDeclarativePayload(text, entry.id);
-          const recordKey = `${entry.id}@${entry.sha256}`;
-          await txPut(db, 'staging', recordKey, parsed);
-          stagedEntries.push([recordKey, parsed]);
+          if (androidRelease && !androidRelease.allowsSyncPayload(entry, parsed)) {
+            throw new Error(`Unsupported Android sync payload: ${entry.id}`);
+          }
+          const key = recordKey(entry);
+          await txPut(db, 'staging', key, parsed);
+          stagedEntries.push([key, parsed]);
         }
 
         // Atomic commit: files + active manifest pointer + clear staging
@@ -321,7 +367,7 @@
         return result;
       } catch (err) {
         try { await txClear(db, 'staging'); } catch {}
-        const active = await txGet(db, 'meta', META_KEY_ACTIVE).catch(() => null);
+        const active = compatibleManifest(await txGet(db, 'meta', META_KEY_ACTIVE).catch(() => null));
         const failure = {
           status: 'rejected',
           updated: false,
@@ -344,7 +390,12 @@
   async function rollback() {
     const db = await openDb();
     try {
-      const prev = await txGet(db, 'meta', META_KEY_PREVIOUS);
+      const prev = compatibleManifest(await txGet(db, 'meta', META_KEY_PREVIOUS));
+      if (prev && androidRelease) {
+        for (const entry of prev.files) {
+          if (!await readCachedPayload(db, entry)) return { status: 'incompatible-previous', rolledBack: false };
+        }
+      }
       if (!prev) return { status: 'no-previous', rolledBack: false };
       await txPut(db, 'meta', META_KEY_ACTIVE, prev);
       const result = { status: 'rolled-back', rolledBack: true, activeVersion: prev.curriculumVersion };
@@ -359,27 +410,23 @@
     try {
       const db = await openDb();
       try {
-        const active = await txGet(db, 'meta', META_KEY_ACTIVE);
+        const active = compatibleManifest(await txGet(db, 'meta', META_KEY_ACTIVE));
         if (!active || !Array.isArray(active.files)) return { hydrated: false, version: 'bundled' };
 
         const withdrawnSet = new Set(active.releaseVisibility?.withdrawnIds || []);
-
-        // 1. Hydrate curriculum metadata if synced
         const metaEntry = active.files.find(f => f.id === 'curriculum-meta');
-        if (metaEntry) {
-          const metaData = await txGet(db, 'files', `${metaEntry.id}@${metaEntry.sha256}`);
-          if (metaData && metaData.curriculum && Array.isArray(metaData.curriculum.grades)) {
-            window.SamacheerSyncedCurriculum = metaData.curriculum;
-          }
+        const chapterEntry = chapterId && active.files.find(f => f.chapterId === chapterId && f.kind === 'chapter');
+        const [metaData, chapterData] = await Promise.all([
+          metaEntry && readCachedPayload(db, metaEntry),
+          chapterEntry && readCachedPayload(db, chapterEntry),
+        ]);
+        if (androidRelease && ((metaEntry && !metaData) || (chapterEntry && !chapterData))) {
+          return { hydrated: false, version: 'bundled' };
         }
-
-        // 2. Hydrate chapter payload if synced
-        let chapterData = null;
-        if (chapterId) {
-          const entry = active.files.find(f => f.chapterId === chapterId && f.kind === 'chapter');
-          if (entry) {
-            chapterData = await txGet(db, 'files', `${entry.id}@${entry.sha256}`);
-          }
+        if (metaData?.curriculum && Array.isArray(metaData.curriculum.grades)) {
+          window.SamacheerSyncedCurriculum = androidRelease
+            ? androidRelease.supportedCurriculum(metaData.curriculum)
+            : metaData.curriculum;
         }
 
         if (chapterData && window.TriggleChapterPayload) {
@@ -410,12 +457,14 @@
     try {
       const db = await openDb();
       try {
-        const [active, previous, lastCheck, lastResult] = await Promise.all([
+        const [storedActive, storedPrevious, lastCheck, lastResult] = await Promise.all([
           txGet(db, 'meta', META_KEY_ACTIVE),
           txGet(db, 'meta', META_KEY_PREVIOUS),
           txGet(db, 'meta', META_KEY_LAST_CHECK),
           txGet(db, 'meta', META_KEY_LAST_RESULT),
         ]);
+        const active = compatibleManifest(storedActive);
+        const previous = compatibleManifest(storedPrevious);
         return {
           appVersion: APP_VERSION,
           schemaVersion: SUPPORTED_SCHEMA_VERSION,

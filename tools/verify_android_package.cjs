@@ -10,6 +10,9 @@ const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
 const { execFileSync } = require('node:child_process');
+const { OUT_DIR } = require('./build_android_web.cjs');
+const androidRelease = require('../site/assets/android-release-policy.js');
+const releaseVersion = require('../android/release-version.json');
 
 const REPO = path.resolve(__dirname, '..');
 const DEFAULT_APK = path.join(REPO, 'android/app/build/outputs/apk/debug/app-debug.apk');
@@ -103,12 +106,31 @@ function inspectElf16KB(archivePath, entries) {
   };
 }
 
+function inspectWebAssets(archivePath, prefix, entries, expected) {
+  const assets = entries.filter(entry => entry.name.startsWith(prefix) && !entry.name.endsWith('/'));
+  const relativeNames = assets.map(entry => entry.name.slice(prefix.length));
+  assert.equal(new Set(relativeNames).size, relativeNames.length, `Duplicate web assets in ${archivePath}`);
+  const forbidden = relativeNames.filter(name => androidRelease.excludedPath(name) ||
+    /(?:video-factory|test-channel|\.(?:keystore|jks|pem)$)/i.test(name));
+  assert.deepEqual(forbidden, [], `Unsupported content packaged in ${archivePath}`);
+  const result = runCmd('python3', ['-c', [
+    'import hashlib, json, sys, zipfile',
+    'with zipfile.ZipFile(sys.argv[1]) as z:',
+    '    prefix = sys.argv[2]',
+    '    print(json.dumps({i.filename[len(prefix):]: hashlib.sha256(z.read(i)).hexdigest()',
+    '                      for i in z.infolist() if i.filename.startswith(prefix) and not i.is_dir()}))',
+  ].join('\n'), archivePath, prefix]);
+  assert(result.ok, `Cannot read web assets from ${archivePath}: ${result.stderr}`);
+  assert.deepEqual(JSON.parse(result.stdout), expected, `Packaged web assets differ from verified Android output: ${archivePath}`);
+  return relativeNames;
+}
+
 function main() {
   const apkPath = process.argv[2] || DEFAULT_APK;
   const aabPath = process.argv[3] || DEFAULT_AAB;
   const outPath = process.argv[4] || DEFAULT_OUT;
-  const expectedVersionName = process.env.ANDROID_VERSION_NAME || '1.0.2';
-  const expectedVersionCode = String(process.env.ANDROID_VERSION_CODE || '3');
+  const expectedVersionName = process.env.ANDROID_VERSION_NAME || releaseVersion.versionName;
+  const expectedVersionCode = String(process.env.ANDROID_VERSION_CODE || releaseVersion.versionCode);
 
   assert(fs.existsSync(apkPath), `Compiled APK not found: ${apkPath}`);
   assert(fs.existsSync(aabPath), `Compiled AAB not found: ${aabPath}`);
@@ -174,29 +196,38 @@ function main() {
   assert(apkElf.elf16KBCompliant, `APK 16 KB ELF check failed: ${apkElf.note}`);
   assert(aabElf.elf16KBCompliant, `AAB 16 KB ELF check failed: ${aabElf.note}`);
 
-  // 6. Verify bundled offline assets & zero restricted Grade 12 / test fixtures inside APK
-  const assetNames = apkEntries.map(e => e.name);
-  const requiredInApk = [
-    'assets/public/index.html',
-    'assets/public/privacy.html',
-    'assets/public/error.html',
-    'assets/public/sync/manifest.json',
-    'assets/public/android-bundle-report.json',
-  ];
-  for (const req of requiredInApk) {
-    assert(assetNames.includes(req), `Missing required bundled file in APK: ${req}`);
+  // 6. Match every offline web file in both binaries to the verified Android build.
+  const expectedAssets = Object.fromEntries(fs.readdirSync(OUT_DIR, { recursive: true, withFileTypes: true })
+    .filter(entry => entry.isFile()).map(entry => {
+      const file = path.join(entry.parentPath, entry.name);
+      return [path.relative(OUT_DIR, file), sha256File(file)];
+    }));
+  // Capacitor creates empty Cordova shims during sync for this app.
+  const emptyHash = crypto.createHash('sha256').update('').digest('hex');
+  expectedAssets['cordova.js'] = emptyHash;
+  expectedAssets['cordova_plugins.js'] = emptyHash;
+  const assetNames = inspectWebAssets(apkPath, 'assets/public/', apkEntries, expectedAssets);
+  const aabAssetNames = inspectWebAssets(aabPath, 'base/assets/public/', aabEntries, expectedAssets);
+  for (const req of ['index.html', 'privacy.html', 'error.html', 'sync/manifest.json', 'android-bundle-report.json']) {
+    assert(assetNames.includes(req), `Missing bundled file: ${req}`);
   }
-  const hasKatexFonts = assetNames.some(n => n.startsWith('assets/public/assets/vendor/katex/fonts/') && n.endsWith('.woff2'));
-  const hasStudentPacks = assetNames.some(n => /^assets\/public\/assets\/student-.*\.js$/.test(n));
-  const hasSvgDiagrams = assetNames.some(n => n.startsWith('assets/public/assets/') && n.endsWith('.svg'));
-  assert(hasKatexFonts, 'Missing bundled KaTeX woff2 fonts in APK');
-  assert(hasStudentPacks, 'Missing compiled student packs in APK');
-  assert(hasSvgDiagrams, 'Missing bundled SVG diagrams in APK');
+  const hasKatexFonts = assetNames.some(n => n.startsWith('assets/vendor/katex/fonts/') && n.endsWith('.woff2'));
+  const hasStudentPacks = androidRelease.grades.every(grade =>
+    assetNames.some(n => new RegExp(`^assets/student-g${grade}-ch1\\.[a-f0-9]+\\.js$`).test(n)));
+  const hasSvgDiagrams = assetNames.some(n => n.startsWith('assets/') && n.endsWith('.svg'));
+  assert(hasKatexFonts, 'Missing bundled KaTeX woff2 fonts');
+  assert(hasStudentPacks, 'Missing compiled Grade 9/10 student packs');
+  assert(hasSvgDiagrams, 'Missing bundled SVG diagrams');
+  assert(zipalign16KBPassed, 'APK failed 16 KB zip alignment');
+  assert(apkSignatureVerified, 'APK signature verification failed');
+  if (process.env.EXPECT_SIGNED_AAB === 'true') assert(aabIsSigned, 'Expected a signed AAB');
 
-  const forbiddenMatches = assetNames.filter(n =>
-    /g12-preview|class-12|teacher-review|dashboard\/|video-factory|\.keystore|\.jks|\.pem|test-channel/i.test(n)
-  );
-  assert.deepEqual(forbiddenMatches, [], `Forbidden files packaged in APK: ${forbiddenMatches.join(', ')}`);
+  let aabCertSha256 = null;
+  if (aabIsSigned) {
+    const cert = runCmd('keytool', ['-printcert', '-jarfile', aabPath], { env: { ...process.env, LANG: 'C' } });
+    aabCertSha256 = cert.stdout.match(/SHA256:\s*([0-9a-f:]+)/i)?.[1].replaceAll(':', '').toLowerCase();
+    assert(aabCertSha256, 'Could not read AAB signing certificate');
+  }
 
   const apkBytes = fs.statSync(apkPath).size;
   const aabBytes = fs.statSync(aabPath).size;
@@ -247,9 +278,10 @@ function main() {
         bytes: aabBytes,
         sizeMB: aabMB,
         sha256: sha256File(aabPath),
-        signedWithUploadKey: aabIsSigned,
+        signatureVerified: aabIsSigned,
+        certSha256: aabCertSha256,
         signingClassification: aabIsSigned
-          ? 'Production Upload-Key-Signed AAB (Google Play Console ready)'
+          ? 'Release AAB signed using configured credentials'
           : 'Unsigned Release AAB (NOT Play Console submission-ready — awaiting owner upload keystore secrets)',
       },
     },
@@ -260,7 +292,9 @@ function main() {
       katexFontsPresent: hasKatexFonts,
       studentPacksPresent: hasStudentPacks,
       svgDiagramsPresent: hasSvgDiagrams,
-      forbiddenFilesCount: forbiddenMatches.length,
+      supportedGrades: androidRelease.grades,
+      packagedWebFiles: aabAssetNames.length,
+      forbiddenFilesCount: 0,
     },
   };
 

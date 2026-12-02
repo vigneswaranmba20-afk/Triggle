@@ -138,6 +138,9 @@ function grade9Math(code) {
 function bootSource(index) {
   return `(()=>{
   const index=${json(index)};
+  const androidRelease=window.SamacheerAndroidRelease;
+  const url=new URL(location.href);
+  if(androidRelease?.isExcludedRoute(url))history.replaceState(null,'',androidRelease.homeUrl(url,url));
   const params=new URLSearchParams(location.search);
   const grade=params.get('class')==='10'?10:9;
   const has=(g,id)=>Object.prototype.hasOwnProperty.call(index.ids[g]||{},id);
@@ -220,6 +223,9 @@ function bootSource(index) {
       return pending.get(g);
     },
     open(g,route){
+      if(androidRelease&&(!androidRelease.allowsGrade(g)||
+        (route.chapter&&!androidRelease.chapterId(route.chapter,g))||
+        (route.question&&!androidRelease.questionId(route.question,g))))return false;
       const target=route.chapter||chapter(g,route.question);
       if(!target||target===current)return false;
       const next=new URL(location.href);
@@ -262,22 +268,12 @@ function bootSource(index) {
 }
 
 const escape = value => String(value).replace(/[&<>"]/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[char]);
-function staticHome(html,curriculum,discovery,grade12Preview,grade12Mode) {
+function staticHome(html,curriculum,discovery,grade12Preview,grade12Mode,androidRelease) {
   const window = {};
-  const isAndroidBundle = process.env.TRIGGLE_ANDROID_BUNDLE === '1';
-  const context = { window };
-  if (isAndroidBundle) {
-    context.document = {
-      documentElement: {
-        hasAttribute: attr => attr === 'data-android-bundled',
-        classList: { contains: () => false },
-      },
-    };
-  }
-  vm.runInNewContext(discovery, context);
+  vm.runInNewContext(discovery, {window});
   const templates = ['en','ta'].map(lang=>{
     const root = {querySelector:()=>null,querySelectorAll:()=>[]};
-    window.TriggleDiscovery.mount(root,{mode:'home',lang,curriculum,grade12Preview,grade12Mode});
+    window.TriggleDiscovery.mount(root,{mode:'home',lang,curriculum,grade12Preview,grade12Mode,androidRelease});
     const content = root.innerHTML.replace('class="discover-home-minimal"','class="discover-home-minimal" data-static-home');
     return '<template id="startup-'+lang+'">'+content+'</template>';
   }).join('');
@@ -348,11 +344,11 @@ function pruneRawGrade12Files(out) {
   }
 }
 
-function buildStudentRelease(out) {
+function buildStudentRelease(out, {androidRelease} = {}) {
   assert(out !== source, 'Build into a staged copy of site, separate from authoring source');
-  const buildG12Bundle = process.env.TRIGGLE_G12_PREVIEW === '1';
-  const grade12Preview = buildG12Bundle || process.env.TRIGGLE_G12_HOME_CARD === '1';
-  const grade12Mode = String(process.env.G12_ACCESS_MODE || '').trim().toUpperCase() === 'PUBLIC' ? 'PUBLIC' : 'LOCKED';
+  const buildG12Bundle = !androidRelease && process.env.TRIGGLE_G12_PREVIEW === '1';
+  const grade12Preview = !androidRelease && (buildG12Bundle || process.env.TRIGGLE_G12_HOME_CARD === '1');
+  const grade12Mode = !androidRelease && String(process.env.G12_ACCESS_MODE || '').trim().toUpperCase() === 'PUBLIC' ? 'PUBLIC' : 'LOCKED';
   if (buildG12Bundle) {
     const temporary = fs.mkdtempSync(path.join(os.tmpdir(), 'samacheer-g12-'));
     try {
@@ -365,12 +361,13 @@ function buildStudentRelease(out) {
       assert(fs.existsSync(path.join(dest,'questions.json')),'Missing Grade 12 data');
     } finally { fs.rmSync(temporary,{recursive:true,force:true}); }
   }
-  const html = read('index.html');
+  const html = androidRelease ? read('index.html').replace(/<dialog id="g12ComingSoonDialog"[\s\S]*?<\/dialog>\s*/, '') : read('index.html');
   const files = [...html.matchAll(classicTag)].map(match => match[1]);
   assert(files.includes(mathFile) && files.includes(appFile) && files.includes('assets/visual-lessons.js'), 'Incomplete student script roster');
   const js = new Map(files.map(file => [file, read(file)]));
   const {classes, curriculum: fullCurriculum, changes, window} = sourceData(files, js);
-  const curriculum = {...fullCurriculum, grades:fullCurriculum.grades.filter(row => grades.includes(row.grade))};
+  const curriculum = androidRelease ? androidRelease.supportedCurriculum(fullCurriculum) :
+    {...fullCurriculum, grades:fullCurriculum.grades.filter(row => grades.includes(row.grade))};
   const {ids, first, chapterKeys, lessons} = lessonScopes(classes, curriculum);
   const catalog = Object.fromEntries(Object.entries(classes).filter(([grade])=>grades.includes(Number(grade))).map(([grade, info]) => [grade, {
     ...info, items: info.items.map(item => catalogFields.map(key => item[key] ?? null)),
@@ -465,15 +462,17 @@ function buildStudentRelease(out) {
   }
   const pwa = writeAsset('pwa','js',js.get(pwaFile));
   const syncAsset = writeAsset('sync','js',js.get(syncFile));
+  const policyTag = androidRelease ? '<script src="'+writeAsset('android-policy','js',read('assets/android-release-policy.js'))+'"></script>\n' : '';
   const androidBridgeAsset = writeAsset('android-bridge','js',js.get(androidBridgeFile));
   const search = Object.fromEntries(grades.map(grade=>[grade,writeAsset('search-g'+grade,'json',json(
     Object.fromEntries(classes[grade].items.map(item=>[item.id,item.q]))))]));
-  const index = {ids,first,chapters:chapterKeys,conceptCounts:counts(window),packs,search,grade12Preview,grade12Mode};
+  const index = {ids,first,chapters:chapterKeys,conceptCounts:counts(window),packs,search,
+    ...(!androidRelease && {grade12Preview,grade12Mode})};
   const boot = bootSource(index);
   new vm.Script(boot,{filename:'student bootstrap'});
   let stylesInserted = false;
   let scriptsInserted = false;
-  const staged = staticHome(html, curriculum, js.get('assets/discovery.js'), grade12Preview, grade12Mode)
+  const staged = staticHome(html, curriculum, js.get('assets/discovery.js'), grade12Preview, grade12Mode, androidRelease)
     .replace(cssTag,()=>{if(stylesInserted)return '';stylesInserted=true;return '<link rel="stylesheet" href="'+style+'">';})
     .replace(classicTag,(_tag,file)=>{
       if(file===pwaFile)return '<script defer src="'+pwa+'"></script>';
@@ -483,7 +482,7 @@ function buildStudentRelease(out) {
       scriptsInserted=true;
       return '<script>window.TriggleStudentRelease.start();</script>';
     })
-    .replace('</head>',()=>'<meta name="robots" content="noindex,follow" data-github-pages-mirror>\n<link rel="sitemap" type="application/xml" href="./sitemap.xml">\n<script src="'+syncAsset+'"></script>\n<script>\n'+boot+'\n</script>\n</head>');
+    .replace('</head>',()=>'<meta name="robots" content="noindex,follow" data-github-pages-mirror>\n<link rel="sitemap" type="application/xml" href="./sitemap.xml">\n'+policyTag+'<script src="'+syncAsset+'"></script>\n<script>\n'+boot+'\n</script>\n</head>');
   const manifest = JSON.parse(read('manifest.webmanifest'));
   const fonts = fs.readdirSync(path.join(source,'assets/vendor/katex/fonts')).map(name=>'./assets/vendor/katex/fonts/'+name);
   const media = fs.readdirSync(path.join(source,'assets'),{recursive:true})
