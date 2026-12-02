@@ -19,6 +19,17 @@
   },
   "streamProbes": [
     {
+      "id": "g9-ch5-distance-formula",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
       "id": "g10-ch2-ap-sum",
       "lang": "en",
       "poster": true,
@@ -31,6 +42,39 @@
     },
     {
       "id": "g10-ch2-gp-sum",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch3-discriminant",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch4-bpt-thales",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch5-area-triangle",
       "lang": "en",
       "poster": true,
       "cardPosterOrFallback": true,
@@ -54,6 +98,61 @@
     {
       "id": "g10-ch7-cylinder-surface-area",
       "lang": "ta",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch7-cone-slant-surface",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch7-frustum-surface-volume",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch7-volumes-cylinder-cone",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch7-combined-solids",
+      "lang": "en",
+      "poster": true,
+      "cardPosterOrFallback": true,
+      "languageMatches": true,
+      "status": 206,
+      "bytes": 8192,
+      "hasMP4Signature": true,
+      "contentType": "video/mp4"
+    },
+    {
+      "id": "g10-ch7-conversion-volume-conservation",
+      "lang": "en",
       "poster": true,
       "cardPosterOrFallback": true,
       "languageMatches": true,
@@ -248,6 +347,12 @@
   ],
   "tamilNarrationReuse": [
     {
+      "id": "g9-ch5-distance-formula",
+      "grade": 9,
+      "concept": "Distance between two points",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    },
+    {
       "id": "g10-ch2-ap-sum",
       "grade": 10,
       "concept": "An A.P. sum pairs the first and last terms",
@@ -257,6 +362,54 @@
       "id": "g10-ch2-gp-sum",
       "grade": 10,
       "concept": "Geometric series: a shortcut for repeated growth",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    },
+    {
+      "id": "g10-ch3-discriminant",
+      "grade": 10,
+      "concept": "Nature of roots and the discriminant (Δ = b² − 4ac)",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    },
+    {
+      "id": "g10-ch4-bpt-thales",
+      "grade": 10,
+      "concept": "Basic Proportionality Theorem (Thales Theorem)",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    },
+    {
+      "id": "g10-ch5-area-triangle",
+      "grade": 10,
+      "concept": "Area of a triangle from coordinates",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    },
+    {
+      "id": "g10-ch7-cone-slant-surface",
+      "grade": 10,
+      "concept": "Right circular cone: slant height and surface area",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    },
+    {
+      "id": "g10-ch7-frustum-surface-volume",
+      "grade": 10,
+      "concept": "Frustum of a cone: slant height, surface area, and volume",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    },
+    {
+      "id": "g10-ch7-volumes-cylinder-cone",
+      "grade": 10,
+      "concept": "Volumes of solid/hollow cylinders and cones, and scaling",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    },
+    {
+      "id": "g10-ch7-combined-solids",
+      "grade": 10,
+      "concept": "Combined solids: exposed surfaces vs total volume",
+      "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
+    },
+    {
+      "id": "g10-ch7-conversion-volume-conservation",
+      "grade": 10,
+      "concept": "Conversion of solids and flow with volume conservation",
       "note": "Reuse the existing animation. Review timing, terminology, and any baked-in English labels before recording."
     }
   ],

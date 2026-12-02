@@ -63,6 +63,26 @@ async function run() {
         }
       }
     }
+    const correctedAnswers = [
+      ['c10-3-ex3-13-q4',['distinct real roots','வெவ்வேறு மெய் மூலங்கள்'],['every real','எல்லா மெய் எண்களும்']],
+      ['c10-5-ex5-5-q12',['2.625','2.625'],['one decimal place','ஒரு தசம இடத்திற்கு']]
+    ];
+    await page.setViewportSize({width:320,height:844});
+    for (const [id,...expected] of correctedAnswers) {
+      await page.goto(`${entry}?class=10&question=${id}`);
+      await page.waitForFunction(id => window.aegisLesson?.item?.id === id, id);
+      for (const [index,lang] of ['en','ta'].entries()) {
+        await page.locator(lang === 'en' ? '#langEn' : '#langTa').click();
+        const answer = await page.locator('#answerText').evaluate(node => {
+          const text = node.cloneNode(true);
+          for (const formula of text.querySelectorAll('[data-math-fallback]')) {
+            formula.replaceWith(document.createTextNode(formula.dataset.mathFallback));
+          }
+          return text.textContent;
+        });
+        for (const phrase of expected) assert.ok(answer.includes(phrase[index]),`${id} ${lang} answer must contain ${phrase[index]}`);
+      }
+    }
     await page.goto(`${entry}?class=9&question=c9-exercise-6-5-q5`);
     const hint = page.locator('#g9GeometryHint');
     await hint.locator('summary').click();
@@ -75,7 +95,7 @@ async function run() {
     await page.reload();
     await page.waitForFunction(() => document.getElementById('markDone')?.getAttribute('aria-pressed') === 'true');
     assert.deepEqual(pageErrors, []);
-    console.log(JSON.stringify({origin:live || 'local-source',routes:items.length,widths,checks,unscored:true,hintResetVerified:true,savedProgressVerified:true,pageErrors}));
+    console.log(JSON.stringify({origin:live || 'local-source',routes:items.length,widths,checks,correctedAnswers:correctedAnswers.length,unscored:true,hintResetVerified:true,savedProgressVerified:true,pageErrors}));
   } finally {
     await browser.close();
     await app?.close();

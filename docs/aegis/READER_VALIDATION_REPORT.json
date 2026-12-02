@@ -35,20 +35,36 @@
       1280
     ],
     "checks": 96,
+    "correctedAnswers": 2,
     "unscored": true,
     "hintResetVerified": true,
     "savedProgressVerified": true,
     "pageErrors": []
   },
   "diagramConcepts": {
-    "conceptLocaleRoutes": 310,
-    "missing": 0,
-    "routesWithSvg": 159,
-    "states": 1196,
-    "statesWithPictures": 807,
-    "renderedInstances": 1065,
-    "flaggedInstances": 231,
-    "boundaryFlags": 0,
-    "horizontallyClipped": 0
+    "before": {
+      "conceptLocaleRoutes": 310,
+      "missing": 0,
+      "routesWithSvg": 159,
+      "states": 1196,
+      "statesWithPictures": 807,
+      "renderedInstances": 1065,
+      "flaggedInstances": 231,
+      "boundaryFlags": 0,
+      "horizontallyClipped": 0,
+      "labelCollisionFlags": 16
+    },
+    "candidate": {
+      "conceptLocaleRoutes": 310,
+      "missing": 0,
+      "routesWithSvg": 160,
+      "states": 1196,
+      "statesWithPictures": 809,
+      "renderedInstances": 1067,
+      "flaggedInstances": 205,
+      "boundaryFlags": 0,
+      "horizontallyClipped": 0,
+      "labelCollisionFlags": 0
+    }
   }
 }

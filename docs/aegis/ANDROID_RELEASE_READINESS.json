@@ -18,7 +18,8 @@
   "websiteChangesForFutureRelease": [
     "Eight restored textbook reader routes and unscored handling of printed ambiguities.",
     "Corrected Grade 10 Exercise 3.13 Q4 and Exercise 5.5 Q12 solutions.",
-    "Twenty bilingual Grade 9 Exercise 5.6 hints and the Grade 10 probability concept explanation."
+    "Twenty bilingual Grade 9 Exercise 5.6 hints and the Grade 10 probability concept explanation.",
+    "Collision-free slider labels in the Grade 9 rational number line and Grade 10 trigonometric-ratios triangle."
   ],
   "futureAcceptance": [
     "Use the existing package ID and signing configuration. Confirm versionCode against Play Console before the approved build.",
