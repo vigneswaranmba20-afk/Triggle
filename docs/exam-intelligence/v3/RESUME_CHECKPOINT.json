@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "branch": "codex/exam-intelligence-v3",
   "baseMain": "e4c6f406f5ebad2213f03ce28b5005fbaa812f56",
-  "implementationCommit": "497f5d7bf04e5e7f22080debdd2c7f5de6ac952b",
+  "implementationCommit": "cc5fa501de3b88580466d4678b938b50d5498e10",
   "releaseStatus": "draft_unmerged_undeployed",
   "releaseBlockers": [
-    "196 records await original bilingual reasoning and independent examination checks.",
-    "74 worked records await Tamil and mathematical editorial sign-off, with 11 conditional source cases tracked.",
+    "92 records await original bilingual reasoning and independent examination checks. Of these, 50 are from March 2023 and 42 from May 2022.",
+    "178 worked records await Tamil and mathematical editorial sign-off, with 25 wording or domain exceptions tracked.",
     "Complete diagram and release-cache checks and run the protected gate on the final candidate.",
     "Public reproduction rights remain unconfirmed. Keep publisher locators and independently authored explanations."
   ],
@@ -78,9 +78,7 @@
         "tn-dge-g12-2025-mar-maths-q15",
         "tn-dge-g12-2025-mar-maths-q02",
         "tn-dge-g12-2025-mar-maths-q43-a",
-        "tn-dge-g12-2025-mar-maths-q10"
-      ],
-      "remainingIds": [
+        "tn-dge-g12-2025-mar-maths-q10",
         "tn-dge-g12-2025-mar-maths-q01",
         "tn-dge-g12-2025-mar-maths-q03",
         "tn-dge-g12-2025-mar-maths-q04",
@@ -130,7 +128,8 @@
         "tn-dge-g12-2025-mar-maths-q46-b",
         "tn-dge-g12-2025-mar-maths-q47-a",
         "tn-dge-g12-2025-mar-maths-q47-b"
-      ]
+      ],
+      "remainingIds": []
     },
     {
       "paperId": "tn-dge-g12-2024-mar-maths",
@@ -138,9 +137,7 @@
         "tn-dge-g12-2024-mar-maths-q09",
         "tn-dge-g12-2024-mar-maths-q26",
         "tn-dge-g12-2024-mar-maths-q06",
-        "tn-dge-g12-2024-mar-maths-q11"
-      ],
-      "remainingIds": [
+        "tn-dge-g12-2024-mar-maths-q11",
         "tn-dge-g12-2024-mar-maths-q01",
         "tn-dge-g12-2024-mar-maths-q02",
         "tn-dge-g12-2024-mar-maths-q03",
@@ -191,14 +188,16 @@
         "tn-dge-g12-2024-mar-maths-q46-b",
         "tn-dge-g12-2024-mar-maths-q47-a",
         "tn-dge-g12-2024-mar-maths-q47-b"
-      ]
+      ],
+      "remainingIds": []
     },
     {
       "paperId": "tn-dge-g12-2023-mar-maths",
       "completedDraftIds": [
         "tn-dge-g12-2023-mar-maths-q08",
         "tn-dge-g12-2023-mar-maths-q45-b",
-        "tn-dge-g12-2023-mar-maths-q07"
+        "tn-dge-g12-2023-mar-maths-q07",
+        "tn-dge-g12-2023-mar-maths-q11"
       ],
       "remainingIds": [
         "tn-dge-g12-2023-mar-maths-q01",
@@ -209,7 +208,6 @@
         "tn-dge-g12-2023-mar-maths-q06",
         "tn-dge-g12-2023-mar-maths-q09",
         "tn-dge-g12-2023-mar-maths-q10",
-        "tn-dge-g12-2023-mar-maths-q11",
         "tn-dge-g12-2023-mar-maths-q12",
         "tn-dge-g12-2023-mar-maths-q13",
         "tn-dge-g12-2023-mar-maths-q14",
@@ -264,13 +262,14 @@
         "tn-dge-g12-2022-may-maths-q05",
         "tn-dge-g12-2022-may-maths-q06",
         "tn-dge-g12-2022-may-maths-q12",
-        "tn-dge-g12-2022-may-maths-q15"
-      ],
-      "remainingIds": [
+        "tn-dge-g12-2022-may-maths-q15",
         "tn-dge-g12-2022-may-maths-q07",
         "tn-dge-g12-2022-may-maths-q08",
-        "tn-dge-g12-2022-may-maths-q09",
         "tn-dge-g12-2022-may-maths-q10",
+        "tn-dge-g12-2022-may-maths-q26"
+      ],
+      "remainingIds": [
+        "tn-dge-g12-2022-may-maths-q09",
         "tn-dge-g12-2022-may-maths-q11",
         "tn-dge-g12-2022-may-maths-q13",
         "tn-dge-g12-2022-may-maths-q14",
@@ -284,7 +283,6 @@
         "tn-dge-g12-2022-may-maths-q23",
         "tn-dge-g12-2022-may-maths-q24",
         "tn-dge-g12-2022-may-maths-q25",
-        "tn-dge-g12-2022-may-maths-q26",
         "tn-dge-g12-2022-may-maths-q27",
         "tn-dge-g12-2022-may-maths-q28",
         "tn-dge-g12-2022-may-maths-q29",
@@ -330,5 +328,10 @@
     "npm run test:security"
   ],
   "reviewPreview": "Use build_catalogue.py --preview-output on a staged copy outside this checkout. The browser test creates and verifies the same private preview without modifying the source tree.",
-  "nextMissionAfterRelease": "EUCLID V2.0"
+  "nextMissionAfterRelease": "EUCLID V2.0",
+  "priorDraftCI": {
+    "revision": "93dca3da0b8b74694d0c144e1cf396da39145863",
+    "qualityGate": "passed",
+    "url": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/46979104523"
+  }
 }
