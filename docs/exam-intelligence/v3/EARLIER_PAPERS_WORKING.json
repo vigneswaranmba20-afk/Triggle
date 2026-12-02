@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "status": "editorial_draft",
+  "records": {
+    "tn-dge-g12-2022-may-maths-q01": {
+      "chapterId": "g12-ch11",
+      "concept": "Normalizing a continuous density",
+      "hint": {
+        "en": "Integrate the positive piece of the density and set the result equal to total probability.",
+        "ta": "நிகழ்தகவு அடர்த்தியின் மிகைப் பகுதியைத் தொகையிட்டு, மொத்த நிகழ்தகவுக்குச் சமப்படுத்துக."
+      },
+      "steps": [
+        {
+          "en": "The support must have positive length. On that interval integrate 2x and use total probability 1. Only the positive root is admissible.",
+          "ta": "ஆதரவு இடைவெளியின் நீளம் மிகையாக வேண்டும். அவ்விடைவெளியில் 2x-ஐத் தொகையிட்டு மொத்த நிகழ்தகவு 1 எனப் பயன்படுத்துக. மிகை மூலம் மட்டுமே பொருந்தும்.",
+          "math": "1=\\int_0^a 2x\\,dx=a^2\\quad(a>0)"
+        }
+      ],
+      "answer": {
+        "en": "Option (b).",
+        "ta": "விடை (ஆ).",
+        "math": "a=1"
+      }
+    },
+    "tn-dge-g12-2022-may-maths-q02": {
+      "chapterId": "g12-ch11",
+      "concept": "Monotonicity of cumulative distribution",
+      "hint": {
+        "en": "Compare the events defined by two ordered cutoffs.",
+        "ta": "வரிசையிலுள்ள இரு வரம்புகள் தரும் நிகழ்ச்சிகளை ஒப்பிடுக."
+      },
+      "steps": [
+        {
+          "en": "If a ≤ b, every outcome at most a is also at most b. Taking probabilities proves that F cannot decrease.",
+          "ta": "a ≤ b எனில், a-ஐ விட அதிகமில்லாத எல்லா விளைவுகளும் b-ஐ விட அதிகமில்லை. நிகழ்தகவுகளை ஒப்பிட்டால் F குறையாது.",
+          "math": "\\{X\\le a\\}\\subseteq\\{X\\le b\\}"
+        },
+        {
+          "en": "Probabilities lie between 0 and 1. The cutoff limits at −∞ and +∞ yield 0 and 1, respectively.",
+          "ta": "நிகழ்தகவுகள் 0-க்கும் 1-க்கும் இடையில் உள்ளன. வரம்பு குறை முடிவிலி, மிகை முடிவிலியை அணுகும்போது முறையே 0, 1 கிடைக்கும்.",
+          "math": "\\lim_{x\\to-\\infty}F(x)=0,\\qquad\\lim_{x\\to\\infty}F(x)=1"
+        }
+      ],
+      "answer": {
+        "en": "Option (c) is false. The CDF is nondecreasing.",
+        "ta": "விடை (இ) தவறு. குவிவு பரவல் சார்பு குறையாதது.",
+        "math": "F(a)\\le F(b)\\quad(a\\le b)"
+      }
+    },
+    "tn-dge-g12-2022-may-maths-q03": {
+      "chapterId": "g12-ch8",
+      "concept": "Differential of a rational function",
+      "hint": {
+        "en": "Rewrite the numerator as the denominator minus one before differentiating.",
+        "ta": "வகையிடும் முன் தொகுதியைப் பகுதியிலிருந்து ஒன்றைக் கழித்த வடிவில் எழுதுக."
+      },
+      "steps": [
+        {
+          "en": "On its domain, the function equals one minus the reciprocal of x + 1. The two minus signs in the derivative cancel. Multiply the derivative by dx.",
+          "ta": "சார்பகத்தில், சார்பு மதிப்பு ஒன்று கழித்தல் x + 1-இன் தலைகீழி. வகைக்கெழுவில் இரு குறைக் குறிகளும் நீங்கும். வகைக்கெழுவை dx-ஆல் பெருக்கவும்.",
+          "math": "f(x)=1-(x+1)^{-1},\\qquad f'(x)=(x+1)^{-2}"
+        }
+      ],
+      "answer": {
+        "en": "Option (d).",
+        "ta": "விடை (ஈ).",
+        "math": "df=\\dfrac{1}{(x+1)^2}\\,dx,\\quad x\\ne-1"
+      }
+    },
+    "tn-dge-g12-2024-mar-maths-q09": {
+      "chapterId": "g12-ch8",
+      "concept": "Differential of a rational function",
+      "hint": {
+        "en": "Rewrite the numerator as the denominator minus one before differentiating.",
+        "ta": "வகையிடும் முன் தொகுதியைப் பகுதியிலிருந்து ஒன்றைக் கழித்த வடிவில் எழுதுக."
+      },
+      "steps": [
+        {
+          "en": "On its domain, the function equals one minus the reciprocal of x + 1. The two minus signs in the derivative cancel. Multiply the derivative by dx.",
+          "ta": "சார்பகத்தில், சார்பு மதிப்பு ஒன்று கழித்தல் x + 1-இன் தலைகீழி. வகைக்கெழுவில் இரு குறைக் குறிகளும் நீங்கும். வகைக்கெழுவை dx-ஆல் பெருக்கவும்.",
+          "math": "f(x)=1-(x+1)^{-1},\\qquad f'(x)=(x+1)^{-2}"
+        }
+      ],
+      "answer": {
+        "en": "Option (d).",
+        "ta": "விடை (ஈ).",
+        "math": "df=\\dfrac{1}{(x+1)^2}\\,dx,\\quad x\\ne-1"
+      }
+    },
+    "tn-dge-g12-2022-may-maths-q04": {
+      "chapterId": "g12-ch9",
+      "concept": "Integrating a product of powers over the unit interval",
+      "hint": {
+        "en": "Substitute one minus x and split the integrand into two powers.",
+        "ta": "ஒன்று கழித்தல் x என்பதைப் பதிலிட்டு தொகைக்குள் உள்ள கோவையை இரண்டு அடுக்குகளாகப் பிரிக்கவும்."
+      },
+      "steps": [
+        {
+          "en": "With u = 1 − x, the limits reverse and dx = −du, so the signs cancel and the new integral goes from 0 to 1.",
+          "ta": "u = 1 − x எனில் எல்லைகள் இடம் மாறும், dx = −du. குறிக் காரணிகள் நீங்குவதால் புதிய தொகை 0 முதல் 1 வரை அமையும்.",
+          "math": "\\int_0^1 x(1-x)^{99}\\,dx=\\int_0^1 (u^{99}-u^{100})\\,du"
+        },
+        {
+          "en": "Apply the power rule and subtract the two fractions.",
+          "ta": "அடுக்கு விதியைப் பயன்படுத்தி இரு பின்னங்களைக் கழிக்கவும்.",
+          "math": "\\dfrac1{100}-\\dfrac1{101}=\\dfrac1{10100}"
+        }
+      ],
+      "answer": {
+        "en": "Option (d).",
+        "ta": "விடை (ஈ).",
+        "math": "\\dfrac1{10100}"
+      }
+    },
+    "tn-dge-g12-2022-may-maths-q05": {
+      "chapterId": "g12-ch4",
+      "concept": "Principal value of inverse cosine",
+      "hint": {
+        "en": "Choose the reference angle in the principal interval for inverse cosine.",
+        "ta": "நேர்மாறு கொசைனின் முதன்மை இடைவெளிக்குள் உள்ள கோணத்தைத் தேர்ந்தெடுக்கவும்."
+      },
+      "steps": [
+        {
+          "en": "The cosine of π/6 has the given value, and π/6 lies in [0,π], where cosine is one-to-one.",
+          "ta": "π/6-இன் கொசைன் கொடுக்கப்பட்ட மதிப்பாகும். π/6, கொசைன் ஒன்றுக்கு ஒன்றான [0,π] இடைவெளியில் உள்ளது.",
+          "math": "\\cos(\\pi/6)=\\dfrac{\\sqrt3}{2}"
+        }
+      ],
+      "answer": {
+        "en": "Option (d), in radians.",
+        "ta": "விடை (ஈ), ரேடியனில்.",
+        "math": "\\dfrac\\pi6"
+      }
+    },
+    "tn-dge-g12-2022-may-maths-q06": {
+      "chapterId": "g12-ch1",
+      "concept": "Matrix inverse via a scalar square",
+      "hint": {
+        "en": "Right-multiply by the matrix to eliminate its inverse.",
+        "ta": "நேர்மாறு அணியை நீக்க வலப்புறத்தில் அசல் அணியால் பெருக்கவும்."
+      },
+      "steps": [
+        {
+          "en": "The matrix has nonzero determinant, so its inverse exists. Multiplying the given equation on the right by A yields λI = A².",
+          "ta": "அணிக்கோவை பூச்சியமல்ல என்பதால் நேர்மாறு அணி உண்டு. சமன்பாட்டை வலப்புறத்தில் A-ஆல் பெருக்கினால் λI = A².",
+          "math": "\\det A=2(-2)-3(5)=-19"
+        },
+        {
+          "en": "Compute the square. Both off-diagonal entries vanish and the diagonal entries equal 19.",
+          "ta": "அணியின் வர்க்கத்தைக் காண்க. மூலைவிட்டமல்லாத இரு உறுப்புகளும் பூச்சியம்; மூலைவிட்ட உறுப்புகள் 19.",
+          "math": "A^2=\\begin{bmatrix}4+15&6-6\\\\10-10&15+4\\end{bmatrix}=19I_2"
+        }
+      ],
+      "answer": {
+        "en": "Option (a).",
+        "ta": "விடை (அ).",
+        "math": "\\lambda=19"
+      }
+    },
+    "tn-dge-g12-2025-mar-maths-q06": {
+      "chapterId": "g12-ch1",
+      "concept": "Matrix inverse via a scalar square",
+      "hint": {
+        "en": "Right-multiply by the matrix to eliminate its inverse.",
+        "ta": "நேர்மாறு அணியை நீக்க வலப்புறத்தில் அசல் அணியால் பெருக்கவும்."
+      },
+      "steps": [
+        {
+          "en": "The matrix has nonzero determinant, so its inverse exists. Multiplying the given equation on the right by A yields λI = A².",
+          "ta": "அணிக்கோவை பூச்சியமல்ல என்பதால் நேர்மாறு அணி உண்டு. சமன்பாட்டை வலப்புறத்தில் A-ஆல் பெருக்கினால் λI = A².",
+          "math": "\\det A=2(-2)-3(5)=-19"
+        },
+        {
+          "en": "Compute the square. Both off-diagonal entries vanish and the diagonal entries equal 19.",
+          "ta": "அணியின் வர்க்கத்தைக் காண்க. மூலைவிட்டமல்லாத இரு உறுப்புகளும் பூச்சியம்; மூலைவிட்ட உறுப்புகள் 19.",
+          "math": "A^2=\\begin{bmatrix}4+15&6-6\\\\10-10&15+4\\end{bmatrix}=19I_2"
+        }
+      ],
+      "answer": {
+        "en": "Option (a).",
+        "ta": "விடை (அ).",
+        "math": "\\lambda=19"
+      }
+    },
+    "tn-dge-g12-2022-may-maths-q12": {
+      "chapterId": "g12-ch5",
+      "concept": "General form of a circle",
+      "hint": {
+        "en": "First write the centre-radius equation. Square the radius before expanding.",
+        "ta": "முதலில் மையம்–ஆரம் சமன்பாட்டை எழுதுக. விரிக்கும் முன் ஆரத்தை வர்க்கப்படுத்தவும்."
+      },
+      "steps": [
+        {
+          "en": "The squared distance from the centre to a point on the circle is 9. Expand each of the two squares and subtract 9.",
+          "ta": "மையத்திலிருந்து வட்டத்திலுள்ள புள்ளிக்கான தொலைவின் வர்க்கம் 9. இரு வர்க்கங்களையும் விரித்து 9-ஐக் கழிக்கவும்.",
+          "math": "(x+3)^2+(y+4)^2=9,\\qquad 9+16-9=16"
+        }
+      ],
+      "answer": {
+        "en": "Option (d).",
+        "ta": "விடை (ஈ).",
+        "math": "x^2+y^2+6x+8y+16=0"
+      }
+    },
+    "tn-dge-g12-2024-mar-maths-q26": {
+      "chapterId": "g12-ch5",
+      "concept": "General form of a circle",
+      "hint": {
+        "en": "First write the centre-radius equation. Square the radius before expanding.",
+        "ta": "முதலில் மையம்–ஆரம் சமன்பாட்டை எழுதுக. விரிக்கும் முன் ஆரத்தை வர்க்கப்படுத்தவும்."
+      },
+      "steps": [
+        {
+          "en": "The squared distance from the centre to a point on the circle is 9. Expand each of the two squares and subtract 9.",
+          "ta": "மையத்திலிருந்து வட்டத்திலுள்ள புள்ளிக்கான தொலைவின் வர்க்கம் 9. இரு வர்க்கங்களையும் விரித்து 9-ஐக் கழிக்கவும்.",
+          "math": "(x+3)^2+(y+4)^2=9,\\qquad 9+16-9=16"
+        }
+      ],
+      "answer": {
+        "en": "Circle of radius 3 with centre (−3, −4).",
+        "ta": "மையம் (−3, −4), ஆரம் 3 உடைய வட்டம்.",
+        "math": "x^2+y^2+6x+8y+16=0"
+      }
+    },
+    "tn-dge-g12-2022-may-maths-q15": {
+      "chapterId": "g12-ch7",
+      "concept": "Inflection and change of concavity",
+      "hint": {
+        "en": "Use the second derivative to find a candidate and test its sign to either side.",
+        "ta": "இரண்டாம் வகைக்கெழுவால் சாத்தியமான புள்ளியைக் கண்டு, அதன் இருபுறமும் குறியைச் சோதிக்கவும்."
+      },
+      "steps": [
+        {
+          "en": "The second derivative changes from negative to positive as x crosses 1. The curve therefore changes concavity at x = 1.",
+          "ta": "x, 1-ஐக் கடக்கும்போது இரண்டாம் வகைக்கெழு குறையிலிருந்து மிகையாக மாறுகிறது. எனவே x = 1-இல் வளைவுத் தன்மை மாறுகிறது.",
+          "math": "y'=3(x-1)^2,\\quad y''=6(x-1),\\quad y(1)=0"
+        }
+      ],
+      "answer": {
+        "en": "Option (a).",
+        "ta": "விடை (அ).",
+        "math": "(1,0)"
+      }
+    },
+    "tn-dge-g12-2025-mar-maths-q15": {
+      "chapterId": "g12-ch7",
+      "concept": "Inflection and change of concavity",
+      "hint": {
+        "en": "Use the second derivative to find a candidate and test its sign to either side.",
+        "ta": "இரண்டாம் வகைக்கெழுவால் சாத்தியமான புள்ளியைக் கண்டு, அதன் இருபுறமும் குறியைச் சோதிக்கவும்."
+      },
+      "steps": [
+        {
+          "en": "The second derivative changes from negative to positive as x crosses 1. The curve therefore changes concavity at x = 1.",
+          "ta": "x, 1-ஐக் கடக்கும்போது இரண்டாம் வகைக்கெழு குறையிலிருந்து மிகையாக மாறுகிறது. எனவே x = 1-இல் வளைவுத் தன்மை மாறுகிறது.",
+          "math": "y'=3(x-1)^2,\\quad y''=6(x-1),\\quad y(1)=0"
+        }
+      ],
+      "answer": {
+        "en": "Option (a).",
+        "ta": "விடை (அ).",
+        "math": "(1,0)"
+      }
+    },
+    "tn-dge-g12-2023-mar-maths-q08": {
+      "chapterId": "g12-ch11",
+      "concept": "Discrete probability normalization and recurrence",
+      "hint": {
+        "en": "Express both unknown masses in terms of P(X = 0). Exclude a negative probability.",
+        "ta": "அறியாத இரு நிறைகளையும் P(X = 0)-ஐக் கொண்டு எழுதுக. குறை நிகழ்தகவை விலக்குக."
+      },
+      "steps": [
+        {
+          "en": "The masses are 1/7, k/7 and k²/7. Their sum is one, so the quadratic factors into two linear terms.",
+          "ta": "நிகழ்தகவு நிறைகள் 1/7, k/7, k²/7. கூடுதல் ஒன்று என்பதால் இருபடிக் கோவை இரு நேரியல் காரணிகளாகப் பிரிகிறது.",
+          "math": "1+k+k^2=7\\quad\\Longrightarrow\\quad (k-2)(k+3)=0"
+        },
+        {
+          "en": "The root −3 makes the mass at 1 negative. The root 2 yields three nonnegative probabilities with sum one.",
+          "ta": "−3 என்ற மூலம் 1-இல் உள்ள நிறையைக் குறையாக்கும். 2 என்ற மூலம் குறையற்ற மூன்று நிகழ்தகவுகளைத் தருகிறது; அவற்றின் கூடுதல் ஒன்று.",
+          "math": "(P(0),P(1),P(2))=(1/7,2/7,4/7)"
+        }
+      ],
+      "answer": {
+        "en": "Option (d).",
+        "ta": "விடை (ஈ).",
+        "math": "k=2"
+      }
+    },
+    "tn-dge-g12-2025-mar-maths-q02": {
+      "chapterId": "g12-ch11",
+      "concept": "Discrete probability normalization and recurrence",
+      "hint": {
+        "en": "Express both unknown masses in terms of P(X = 0). Exclude a negative probability.",
+        "ta": "அறியாத இரு நிறைகளையும் P(X = 0)-ஐக் கொண்டு எழுதுக. குறை நிகழ்தகவை விலக்குக."
+      },
+      "steps": [
+        {
+          "en": "The masses are 1/7, k/7 and k²/7. Their sum is one, so the quadratic factors into two linear terms.",
+          "ta": "நிகழ்தகவு நிறைகள் 1/7, k/7, k²/7. கூடுதல் ஒன்று என்பதால் இருபடிக் கோவை இரு நேரியல் காரணிகளாகப் பிரிகிறது.",
+          "math": "1+k+k^2=7\\quad\\Longrightarrow\\quad (k-2)(k+3)=0"
+        },
+        {
+          "en": "The root −3 makes the mass at 1 negative. The root 2 yields three nonnegative probabilities with sum one.",
+          "ta": "−3 என்ற மூலம் 1-இல் உள்ள நிறையைக் குறையாக்கும். 2 என்ற மூலம் குறையற்ற மூன்று நிகழ்தகவுகளைத் தருகிறது; அவற்றின் கூடுதல் ஒன்று.",
+          "math": "(P(0),P(1),P(2))=(1/7,2/7,4/7)"
+        }
+      ],
+      "answer": {
+        "en": "Option (d).",
+        "ta": "விடை (ஈ).",
+        "math": "k=2"
+      }
+    },
+    "tn-dge-g12-2023-mar-maths-q45-b": {
+      "chapterId": "g12-ch3",
+      "concept": "Reciprocal polynomial roots",
+      "hint": {
+        "en": "Check whether the coefficients read the same forward and backward, then use the given nonzero root.",
+        "ta": "கெழுக்கள் முன்னும் பின்னும் ஒரே வரிசையிலுள்ளனவா எனக் கண்டு, கொடுக்கப்பட்ட பூச்சியமற்ற மூலத்தைப் பயன்படுத்துக."
+      },
+      "steps": [
+        {
+          "en": "The polynomial is reciprocal, so the reciprocal of the given nonzero root is also a root. The corresponding factors are 3x − 1 and x − 3.",
+          "ta": "இது தலைகீழிப் பல்லுறுப்புக்கோவை. எனவே கொடுக்கப்பட்ட பூச்சியமற்ற மூலத்தின் தலைகீழியும் ஒரு மூலம். அதற்குரிய காரணிகள் 3x − 1, x − 3.",
+          "math": "P(x)=x^4P(1/x)\\quad(x\\ne0)"
+        },
+        {
+          "en": "Divide out both factors. The quadratic quotient factors and gives the other two roots.",
+          "ta": "இரு காரணிகளாலும் வகுக்கவும். கிடைத்த இருபடி ஈவை காரணிப்படுத்தினால் மற்ற இரு மூலங்கள் கிடைக்கும்.",
+          "math": "P(x)=(3x-1)(x-3)(2x^2+5x+2)=(3x-1)(x-3)(2x+1)(x+2)"
+        }
+      ],
+      "answer": {
+        "en": "Four real roots.",
+        "ta": "நான்கு மெய் மூலங்கள்.",
+        "math": "x\\in\\{\\dfrac13,\\,3,\\,-\\dfrac12,\\,-2\\}"
+      }
+    },
+    "tn-dge-g12-2025-mar-maths-q43-a": {
+      "chapterId": "g12-ch3",
+      "concept": "Reciprocal polynomial roots",
+      "hint": {
+        "en": "Check whether the coefficients read the same forward and backward, then use the given nonzero root.",
+        "ta": "கெழுக்கள் முன்னும் பின்னும் ஒரே வரிசையிலுள்ளனவா எனக் கண்டு, கொடுக்கப்பட்ட பூச்சியமற்ற மூலத்தைப் பயன்படுத்துக."
+      },
+      "steps": [
+        {
+          "en": "The polynomial is reciprocal, so the reciprocal of the given nonzero root is also a root. The corresponding factors are 3x − 1 and x − 3.",
+          "ta": "இது தலைகீழிப் பல்லுறுப்புக்கோவை. எனவே கொடுக்கப்பட்ட பூச்சியமற்ற மூலத்தின் தலைகீழியும் ஒரு மூலம். அதற்குரிய காரணிகள் 3x − 1, x − 3.",
+          "math": "P(x)=x^4P(1/x)\\quad(x\\ne0)"
+        },
+        {
+          "en": "Divide out both factors. The quadratic quotient factors and gives the other two roots.",
+          "ta": "இரு காரணிகளாலும் வகுக்கவும். கிடைத்த இருபடி ஈவை காரணிப்படுத்தினால் மற்ற இரு மூலங்கள் கிடைக்கும்.",
+          "math": "P(x)=(3x-1)(x-3)(2x^2+5x+2)=(3x-1)(x-3)(2x+1)(x+2)"
+        }
+      ],
+      "answer": {
+        "en": "Four real roots.",
+        "ta": "நான்கு மெய் மூலங்கள்.",
+        "math": "x\\in\\{\\dfrac13,\\,3,\\,-\\dfrac12,\\,-2\\}"
+      }
+    },
+    "tn-dge-g12-2023-mar-maths-q07": {
+      "chapterId": "g12-ch3",
+      "concept": "Trigonometric equation treated as a quadratic",
+      "hint": {
+        "en": "Recognize the perfect square. Check how many times sine reaches either extreme in one turn.",
+        "ta": "முழு வர்க்கத்தைக் கண்டறிக. ஒரு முழுச் சுழற்சியில் சைன் எத்தனை முறை இரு எல்லை மதிப்புகளை அடைகிறது எனச் சரிபார்க்கவும்."
+      },
+      "steps": [
+        {
+          "en": "The paper gives an expression without an equation. Equating it to zero gives a perfect square in sine squared.",
+          "ta": "தாளில் ஒரு கோவை உள்ளது; சமன்பாடு இல்லை. கோவையைப் பூச்சியத்திற்குச் சமப்படுத்தினால் சைன் வர்க்கத்தில் முழு வர்க்கக் கோவை கிடைக்கும்.",
+          "math": "\\sin^4 x-2\\sin^2 x+1=(\\sin^2x-1)^2=0"
+        },
+        {
+          "en": "Within the given interval, sine is 1 at π/2 and −1 at 3π/2. These are the only places where its square is 1.",
+          "ta": "கொடுக்கப்பட்ட இடைவெளியில் π/2-இல் சைன் 1, 3π/2-இல் −1. இவ்விரு இடங்களில் மட்டுமே அதன் வர்க்கம் 1 ஆகும்.",
+          "math": "\\sin^2x=1\\quad\\Longleftrightarrow\\quad\\sin x=\\pm1"
+        }
+      ],
+      "answer": {
+        "en": "Option (b) if the printed expression is intended to equal zero.",
+        "ta": "அச்சிட்ட கோவை பூச்சியத்திற்குச் சமம் என்று கொண்டால் விடை (ஆ).",
+        "math": "x=\\dfrac\\pi2,\\quad\\dfrac{3\\pi}2"
+      },
+      "sourceException": "Both media omit the equality. Equating the expression to zero gives the intended two roots. Keep unscored."
+    },
+    "tn-dge-g12-2025-mar-maths-q10": {
+      "chapterId": "g12-ch3",
+      "concept": "Trigonometric equation treated as a quadratic",
+      "hint": {
+        "en": "Recognize the perfect square. Check how many times sine reaches either extreme in one turn.",
+        "ta": "முழு வர்க்கத்தைக் கண்டறிக. ஒரு முழுச் சுழற்சியில் சைன் எத்தனை முறை இரு எல்லை மதிப்புகளை அடைகிறது எனச் சரிபார்க்கவும்."
+      },
+      "steps": [
+        {
+          "en": "The paper gives an expression without an equation. Equating it to zero gives a perfect square in sine squared.",
+          "ta": "தாளில் ஒரு கோவை உள்ளது; சமன்பாடு இல்லை. கோவையைப் பூச்சியத்திற்குச் சமப்படுத்தினால் சைன் வர்க்கத்தில் முழு வர்க்கக் கோவை கிடைக்கும்.",
+          "math": "\\sin^4 x-2\\sin^2 x+1=(\\sin^2x-1)^2=0"
+        },
+        {
+          "en": "Within the given interval, sine is 1 at π/2 and −1 at 3π/2. These are the only places where its square is 1.",
+          "ta": "கொடுக்கப்பட்ட இடைவெளியில் π/2-இல் சைன் 1, 3π/2-இல் −1. இவ்விரு இடங்களில் மட்டுமே அதன் வர்க்கம் 1 ஆகும்.",
+          "math": "\\sin^2x=1\\quad\\Longleftrightarrow\\quad\\sin x=\\pm1"
+        }
+      ],
+      "answer": {
+        "en": "Option (b) if the printed expression is intended to equal zero.",
+        "ta": "அச்சிட்ட கோவை பூச்சியத்திற்குச் சமம் என்று கொண்டால் விடை (ஆ).",
+        "math": "x=\\dfrac\\pi2,\\quad\\dfrac{3\\pi}2"
+      },
+      "sourceException": "Both media omit the equality. Equating the expression to zero gives the intended two roots. Keep unscored."
+    },
+    "tn-dge-g12-2024-mar-maths-q06": {
+      "chapterId": "g12-ch6",
+      "concept": "Coplanarity and scalar triple product",
+      "hint": {
+        "en": "Ask whether the vector perpendicular to the plane can have a nonzero dot product with a vector in the plane.",
+        "ta": "தளத்துக்குச் செங்குத்தான வெக்டருக்கும் தளத்தில் உள்ள வெக்டருக்கும் புள்ளிப் பெருக்கல் பூச்சியமல்லாமல் இருக்குமா?"
+      },
+      "steps": [
+        {
+          "en": "The cross product of the spanning vectors is normal to the plane. Its dot product with the coplanar vector vanishes. The conclusion also holds if the cross product is zero.",
+          "ta": "தளத்தை அமைக்கும் வெக்டர்களின் குறுக்குப் பெருக்கல் தளத்துக்குச் செங்குத்து. தளத்திலுள்ள வெக்டருடன் அதன் புள்ளிப் பெருக்கல் பூச்சியம். குறுக்குப் பெருக்கல் பூச்சிய வெக்டராக இருந்தாலும் முடிவு பொருந்தும்.",
+          "math": "\\vec\\alpha\\cdot(\\vec\\beta\\times\\vec\\gamma)=0"
+        }
+      ],
+      "answer": {
+        "en": "Option (a).",
+        "ta": "விடை (அ).",
+        "math": "[\\vec\\alpha,\\vec\\beta,\\vec\\gamma]=0"
+      },
+      "reusesExamWorkingFrom": "tn-dge-g12-2026-mar-maths-q08"
+    },
+    "tn-dge-g12-2024-mar-maths-q11": {
+      "chapterId": "g12-ch7",
+      "concept": "Rolle's theorem",
+      "hint": {
+        "en": "Verify that the endpoint values agree and keep only derivative zeros strictly inside the interval.",
+        "ta": "முனைப்புள்ளிகளின் சார்பு மதிப்புகள் சமமா எனச் சரிபார்த்து, திறந்த இடைவெளிக்குள் உள்ள வகைக்கெழுவின் பூச்சியத்தைத் தேர்ந்தெடுக்கவும்."
+      },
+      "steps": [
+        {
+          "en": "The polynomial is continuous and differentiable, and both endpoint values are zero.",
+          "ta": "பல்லுறுப்புக்கோவை தொடர்ச்சியும் வகைமையும் உடையது. இரு முனைப்புள்ளிகளிலும் சார்பு மதிப்பு பூச்சியம்.",
+          "math": "f(0)=f(3)=0"
+        },
+        {
+          "en": "The derivative vanishes at zero and two. Zero is an endpoint, so only two lies in the required open interval.",
+          "ta": "வகைக்கெழு பூச்சியத்திலும் இரண்டிலும் மறைகிறது. பூச்சியம் முனைப்புள்ளி என்பதால் திறந்த இடைவெளிக்குள் இரண்டு மட்டுமே உள்ளது.",
+          "math": "f'(x)=3x(x-2)"
+        }
+      ],
+      "answer": {
+        "en": "Option (c).",
+        "ta": "விடை (இ).",
+        "math": "c=2"
+      },
+      "reusesExamWorkingFrom": "tn-dge-g12-2026-mar-maths-q11"
+    }
+  }
+}
