@@ -1,0 +1,262 @@
+{
+  "en:g12-ch4-ex4.3-q3-iii": {
+    "beforeDocH": 1425,
+    "afterDocH": 1084,
+    "docDeltaPct": -23.9,
+    "beforeQuickH": 348,
+    "afterQuickH": 210,
+    "quickDeltaPct": -39.7,
+    "beforeAnsH": 121,
+    "afterAnsH": 83
+  },
+  "en:g12-ch4-ex4.3-q4-ii": {
+    "beforeDocH": 1763,
+    "afterDocH": 1412,
+    "docDeltaPct": -19.9,
+    "beforeQuickH": 574,
+    "afterQuickH": 482,
+    "quickDeltaPct": -16.0,
+    "beforeAnsH": 140,
+    "afterAnsH": 101
+  },
+  "en:g12-ch4-ex4.3-q1-i": {
+    "beforeDocH": 1179,
+    "afterDocH": 1051,
+    "docDeltaPct": -10.9,
+    "beforeQuickH": 179,
+    "afterQuickH": 171,
+    "quickDeltaPct": -4.5,
+    "beforeAnsH": 121,
+    "afterAnsH": 111
+  },
+  "en:g12-ch4-ex4.5-q2-ii": {
+    "beforeDocH": 2015,
+    "afterDocH": 1557,
+    "docDeltaPct": -22.7,
+    "beforeQuickH": 368,
+    "afterQuickH": 271,
+    "quickDeltaPct": -26.4,
+    "beforeAnsH": 143,
+    "afterAnsH": 133
+  },
+  "en:g12-ch1-ex1.1-q10": {
+    "beforeDocH": 1988,
+    "afterDocH": 1803,
+    "docDeltaPct": -9.3,
+    "beforeQuickH": 450,
+    "afterQuickH": 411,
+    "quickDeltaPct": -8.7,
+    "beforeAnsH": 134,
+    "afterAnsH": 124
+  },
+  "en:g12-ch1-ex1.6-q3-iii": {
+    "beforeDocH": 1497,
+    "afterDocH": 1392,
+    "docDeltaPct": -7.0,
+    "beforeQuickH": 305,
+    "afterQuickH": 286,
+    "quickDeltaPct": -6.2,
+    "beforeAnsH": 92,
+    "afterAnsH": 84
+  },
+  "en:g12-ch2-ex2.5-q4": {
+    "beforeDocH": 1781,
+    "afterDocH": 1116,
+    "docDeltaPct": -37.3,
+    "beforeQuickH": 411,
+    "afterQuickH": 243,
+    "quickDeltaPct": -40.9,
+    "beforeAnsH": 154,
+    "afterAnsH": 78
+  },
+  "en:g12-ch3-ex3.5-q7": {
+    "beforeDocH": 1540,
+    "afterDocH": 1207,
+    "docDeltaPct": -21.6,
+    "beforeQuickH": 308,
+    "afterQuickH": 227,
+    "quickDeltaPct": -26.3,
+    "beforeAnsH": 135,
+    "afterAnsH": 125
+  },
+  "en:g12-ch6-ex6.1-q1": {
+    "beforeDocH": 1615,
+    "afterDocH": 1279,
+    "docDeltaPct": -20.8,
+    "beforeQuickH": 526,
+    "afterQuickH": 324,
+    "quickDeltaPct": -38.4,
+    "beforeAnsH": 113,
+    "afterAnsH": 103
+  },
+  "en:g12-ch9-ex9.3-q1-i": {
+    "beforeDocH": 1210,
+    "afterDocH": 1144,
+    "docDeltaPct": -5.5,
+    "beforeQuickH": 220,
+    "afterQuickH": 207,
+    "quickDeltaPct": -5.9,
+    "beforeAnsH": 142,
+    "afterAnsH": 132
+  },
+  "en:g12-ch10-ex10.7-q2": {
+    "beforeDocH": 1381,
+    "afterDocH": 1208,
+    "docDeltaPct": -12.5,
+    "beforeQuickH": 191,
+    "afterQuickH": 182,
+    "quickDeltaPct": -4.7,
+    "beforeAnsH": 214,
+    "afterAnsH": 204
+  },
+  "en:g12-ch11-ex11.5-q3-i": {
+    "beforeDocH": 1114,
+    "afterDocH": 1086,
+    "docDeltaPct": -2.5,
+    "beforeQuickH": 146,
+    "afterQuickH": 200,
+    "quickDeltaPct": 37.0,
+    "beforeAnsH": 122,
+    "afterAnsH": 84
+  },
+  "en:g12-ch12-ex12.1-q1-i": {
+    "beforeDocH": 1094,
+    "afterDocH": 1036,
+    "docDeltaPct": -5.3,
+    "beforeQuickH": 146,
+    "afterQuickH": 138,
+    "quickDeltaPct": -5.5,
+    "beforeAnsH": 122,
+    "afterAnsH": 112
+  },
+  "ta:g12-ch4-ex4.3-q3-iii": {
+    "beforeDocH": 1582,
+    "afterDocH": 1198,
+    "docDeltaPct": -24.3,
+    "beforeQuickH": 359,
+    "afterQuickH": 215,
+    "quickDeltaPct": -40.1,
+    "beforeAnsH": 123,
+    "afterAnsH": 83
+  },
+  "ta:g12-ch4-ex4.3-q4-ii": {
+    "beforeDocH": 1822,
+    "afterDocH": 1584,
+    "docDeltaPct": -13.1,
+    "beforeQuickH": 571,
+    "afterQuickH": 567,
+    "quickDeltaPct": -0.7,
+    "beforeAnsH": 142,
+    "afterAnsH": 101
+  },
+  "ta:g12-ch4-ex4.3-q1-i": {
+    "beforeDocH": 1291,
+    "afterDocH": 1193,
+    "docDeltaPct": -7.6,
+    "beforeQuickH": 236,
+    "afterQuickH": 227,
+    "quickDeltaPct": -3.8,
+    "beforeAnsH": 123,
+    "afterAnsH": 113
+  },
+  "ta:g12-ch4-ex4.5-q2-ii": {
+    "beforeDocH": 2121,
+    "afterDocH": 1702,
+    "docDeltaPct": -19.8,
+    "beforeQuickH": 347,
+    "afterQuickH": 277,
+    "quickDeltaPct": -20.2,
+    "beforeAnsH": 171,
+    "afterAnsH": 161
+  },
+  "ta:g12-ch1-ex1.1-q10": {
+    "beforeDocH": 2289,
+    "afterDocH": 2122,
+    "docDeltaPct": -7.3,
+    "beforeQuickH": 542,
+    "afterQuickH": 499,
+    "quickDeltaPct": -7.9,
+    "beforeAnsH": 134,
+    "afterAnsH": 124
+  },
+  "ta:g12-ch1-ex1.6-q3-iii": {
+    "beforeDocH": 1717,
+    "afterDocH": 1601,
+    "docDeltaPct": -6.8,
+    "beforeQuickH": 370,
+    "afterQuickH": 349,
+    "quickDeltaPct": -5.7,
+    "beforeAnsH": 92,
+    "afterAnsH": 84
+  },
+  "ta:g12-ch2-ex2.5-q4": {
+    "beforeDocH": 1733,
+    "afterDocH": 1187,
+    "docDeltaPct": -31.5,
+    "beforeQuickH": 345,
+    "afterQuickH": 221,
+    "quickDeltaPct": -35.9,
+    "beforeAnsH": 157,
+    "afterAnsH": 80
+  },
+  "ta:g12-ch3-ex3.5-q7": {
+    "beforeDocH": 1604,
+    "afterDocH": 1320,
+    "docDeltaPct": -17.7,
+    "beforeQuickH": 345,
+    "afterQuickH": 284,
+    "quickDeltaPct": -17.7,
+    "beforeAnsH": 137,
+    "afterAnsH": 127
+  },
+  "ta:g12-ch6-ex6.1-q1": {
+    "beforeDocH": 1840,
+    "afterDocH": 1490,
+    "docDeltaPct": -19.0,
+    "beforeQuickH": 567,
+    "afterQuickH": 358,
+    "quickDeltaPct": -36.9,
+    "beforeAnsH": 170,
+    "afterAnsH": 159
+  },
+  "ta:g12-ch9-ex9.3-q1-i": {
+    "beforeDocH": 1306,
+    "afterDocH": 1235,
+    "docDeltaPct": -5.4,
+    "beforeQuickH": 224,
+    "afterQuickH": 210,
+    "quickDeltaPct": -6.2,
+    "beforeAnsH": 144,
+    "afterAnsH": 133
+  },
+  "ta:g12-ch10-ex10.7-q2": {
+    "beforeDocH": 1526,
+    "afterDocH": 1382,
+    "docDeltaPct": -9.4,
+    "beforeQuickH": 222,
+    "afterQuickH": 211,
+    "quickDeltaPct": -5.0,
+    "beforeAnsH": 245,
+    "afterAnsH": 233
+  },
+  "ta:g12-ch11-ex11.5-q3-i": {
+    "beforeDocH": 1241,
+    "afterDocH": 1229,
+    "docDeltaPct": -1.0,
+    "beforeQuickH": 124,
+    "afterQuickH": 227,
+    "quickDeltaPct": 83.1,
+    "beforeAnsH": 124,
+    "afterAnsH": 84
+  },
+  "ta:g12-ch12-ex12.1-q1-i": {
+    "beforeDocH": 1269,
+    "afterDocH": 1206,
+    "docDeltaPct": -5.0,
+    "beforeQuickH": 176,
+    "afterQuickH": 168,
+    "quickDeltaPct": -4.5,
+    "beforeAnsH": 150,
+    "afterAnsH": 140
+  }
+}

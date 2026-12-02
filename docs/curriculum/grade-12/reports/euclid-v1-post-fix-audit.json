@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "pagesAudited": 2230,
+    "questionsAuditedPerLang": 1096,
+    "conceptsAuditedPerLang": 19,
+    "katexErrors": 0,
+    "emptyFormulas": 0,
+    "isolatedPunctPages": 0,
+    "isolatedPunctNodes": 0,
+    "rawLatexLeaks": 0,
+    "redundantAnswerLabels": 0,
+    "duplicateAnswerMath": 0,
+    "pageOverflow": 0,
+    "clippedFormulas": 0,
+    "inlineOverflow": 0,
+    "jsErrors": 0,
+    "viewportChecks": 238,
+    "viewportOverflows": 0
+  },
+  "jsErrors": [],
+  "sampleDefects": []
+}
