@@ -99,7 +99,7 @@ async function main() {
   async function checkMinimalHome(page) {
     const home = page.locator('.discover-home-minimal');
     assert.deepEqual(await home.locator(':scope > *').evaluateAll(nodes=>nodes.map(node=>node.className)),
-      ['discover-home-classes','home-video-showcase','home-exam-section','home-copyright']);
+      ['discover-home-classes','home-exam-section','home-video-showcase','home-copyright']);
     assert.equal(await home.locator('.discover-home-recent,#discover-recent-title,.discover-resume-card,.discover-no-recent').count(),0);
     assert.equal(await home.locator('footer .triggle-app-info').count(),1);
   }

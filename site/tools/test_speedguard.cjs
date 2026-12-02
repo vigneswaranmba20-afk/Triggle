@@ -46,7 +46,7 @@ async function checkBuild(root) {
     const home = html.match(new RegExp('<template id="startup-'+language+'">([\\s\\S]*?)</template>'))?.[1];
     assert(home, 'Missing prepainted home for '+language);
     assert.deepEqual([...home.matchAll(/<section class="([^"]+)"/g)].map(match=>match[1]),
-      ['discover-home-classes','home-video-showcase','home-exam-section']);
+      ['discover-home-classes','home-exam-section','home-video-showcase']);
     assert.doesNotMatch(home,/discover-home-recent|discover-resume-card|discover-no-recent/);
   }
   assert.equal(Object.keys(release.chapters).length,17);
