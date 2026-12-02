@@ -136,6 +136,13 @@ def adapt(root):
     head = head.replace(LEGACY + "index.html", PRIMARY).replace(LEGACY, PRIMARY)
     head = head.replace("location.replace('./index.html')", "location.replace('./')")
     body = body.replace('href="./index.html', 'href="./')
+    # Exam references belong to the public website. The shared Android shell
+    # and sync assets build independently of this Cloudflare adaptation.
+    exam_references = (site / "exam-papers/textbook-references.js").read_text(encoding="utf-8")
+    assert "</script" not in exam_references.lower()
+    author = '<meta name="author"'
+    assert author in head
+    head = head.replace(author, f"<script>\n{exam_references}</script>\n{author}", 1)
     assert "./site/index.html" in root_html
     root_html = root_html.replace(MIRROR_META + "\n", "").replace(MIRROR_META, "")
     root_html = root_html.replace("./site/index.html", "./site/")

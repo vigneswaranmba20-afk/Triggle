@@ -90,6 +90,24 @@ for (const year of [2024, 2025, 2026]) {
   }
 }
 const solutions = Object.entries(index.solutions);
+const prompts = JSON.parse(fs.readFileSync(path.join(G10_DIR, 'questions.json'), 'utf8'));
+assert.deepEqual(Object.keys(prompts).sort(), Object.keys(index.solutions).sort(),
+  'Every worked answer must have its original question and vice versa');
+const answerOptions = [2, 0, 3, 2, undefined, 2, 0, 3, 1, undefined];
+for (const [position, [id, prompt]] of Object.entries(prompts).entries()) {
+  assert.equal(prompt.correctOption, answerOptions[position], id);
+  for (const lang of ['en', 'ta']) {
+    assert(prompt[lang].trim().length > 10, id);
+    const tokens = [...prompt[lang].matchAll(/\{\{(\d+)\}\}/g)].map(match => Number(match[1]));
+    assert.deepEqual(tokens, prompt.notation.map((_, i) => i), id);
+  }
+  assert.match(prompt.ta, /[\u0b80-\u0bff]/u);
+  const options = prompt.options || [];
+  assert.equal(options.length, prompt.correctOption == null ? 0 : 4, id);
+  for (const formula of [...prompt.notation, ...options.filter(option => option.latex)]) {
+    assert(formula.latex && formula.fallback, id);
+  }
+}
 assert.equal(solutions.length, 10);
 for (const [examId, solution] of solutions) {
   const entry = index.questions.find(q => q.id === examId);
@@ -113,4 +131,4 @@ assert(!index.questions.find(q => q.id === 'tn-g10-2026-q35').relationship);
 const sw = fs.readFileSync(path.join(REPO, 'site/service-worker.js'), 'utf8');
 assert(!/\.pdf['"]/.test(sw), 'site/service-worker.js must not precache PDFs');
 
-console.log(`PASS Exam Intelligence V1.1 static verification: ${g10.papers.length} Grade 10 papers + ${g12.papers.length} Grade 12 papers verified (checksums, sizes, schema, zero G12 leaks, zero PDF precache)`);
+console.log(`PASS Exam Intelligence V2 static verification: 10 bilingual question–answer pairs, ${g10.papers.length} Grade 10 papers + ${g12.papers.length} Grade 12 papers verified (checksums, sizes, schema, zero G12 leaks, zero PDF precache)`);

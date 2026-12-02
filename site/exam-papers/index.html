@@ -13,87 +13,46 @@
 <link rel="alternate" hreflang="ta" href="https://samacheermaths.in/site/exam-papers/?lang=ta">
 <link rel="alternate" hreflang="x-default" href="https://samacheermaths.in/site/exam-papers/">
 <title>Public Exam Papers — Samacheer Maths</title>
-<link rel="stylesheet" href="./exam-papers.css?v=exam-v1-1">
-<link rel="stylesheet" href="../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/vendor/katex/katex.min.css?v=0.16.22">
+<link rel="stylesheet" href="../assets/discovery.css">
+<link rel="stylesheet" href="../assets/bond-light.css">
+<link rel="stylesheet" href="../assets/ver-glyph.css">
+<link rel="stylesheet" href="../assets/math-typesetting.css">
+<link rel="stylesheet" href="./student.css?v=2">
+<script defer src="../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../assets/math-notation.js"></script>
+<script defer src="../assets/ver-glyph.js"></script>
+<script defer src="./student-copy.js?v=2"></script>
+<script defer src="./student.js?v=2"></script>
 </head>
-<body>
-<a class="skip-link" href="#main">Skip to examination papers</a>
-<header class="ep-header">
+<body class="ver-glyph ep-student">
+<a id="epSkip" class="ep-skip" href="#main">Skip to exam papers</a>
+<header class="appbar ep-header">
   <div class="ep-header-inner">
-    <a id="epBrandLink" class="ep-brand" href="../index.html">
-      <img src="../icons/icon-80.png" width="34" height="34" alt="">
-      <span class="ep-brand-text" lang="en" translate="no">Samacheermaths</span>
+    <a id="epHomeLink" class="home-link ep-home" href="../index.html" aria-label="Samacheermaths · Home">
+      <img src="../icons/icon-80.png" width="32" height="32" alt="">
+      <b lang="en" translate="no">Samacheermaths</b>
+      <span class="ep-home-icon" data-ver-icon="home"></span>
+      <span id="epHomeLabel">Home</span>
     </a>
-    <div class="ep-header-actions">
-      <a id="epHomeLink" class="ep-home-link" aria-label="Home" href="../index.html">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v11h5v-6h4v6h5V9"/></svg>
-        <span id="epHomeLabel">Home</span>
-      </a>
-      <div class="ep-lang-switch" role="group" aria-label="Language">
-        <button type="button" id="epLangEn" lang="en" class="active" aria-pressed="true">EN</button>
-        <button type="button" id="epLangTa" lang="ta" aria-pressed="false">தமிழ்</button>
-      </div>
+    <div id="epLanguages" class="lang-switch" role="group" aria-label="Language">
+      <button type="button" id="epLangEn" lang="en" aria-label="EN (English)" aria-pressed="true" class="active">EN</button>
+      <button type="button" id="epLangTa" lang="ta" aria-label="தமிழ்" aria-pressed="false">தமிழ்</button>
     </div>
   </div>
 </header>
-
 <main id="main" class="ep-main" tabindex="-1">
-  <section class="ep-hero" aria-labelledby="epHeading">
-    <p class="ep-eyebrow"><span class="ep-eyebrow-dot" aria-hidden="true"></span><span id="epEyebrowText">OFFICIAL PUBLIC EXAMINATION LIBRARY</span></p>
-    <h1 id="epHeading">Public Exam Papers</h1>
-    <p id="epDesc" class="ep-hero-desc">Authentic Tamil Nadu State Board (TNDGE) Mathematics public examination question papers, newest first. Free, ad-free, and loaded on demand.</p>
-    <a id="epPreparationLink" class="ep-btn ep-btn-secondary" href="#epIntelligence" hidden>Exam preparation</a>
-  </section>
-
-  <div class="ep-grade-bar">
-    <div class="ep-grade-tabs" role="group" aria-label="Choose class">
-      <button type="button" id="epTabG10" class="ep-grade-tab" aria-pressed="true">
-        <span id="epTabG10Label">Class 10 (SSLC)</span>
-      </button>
-      <button type="button" id="epTabG12" class="ep-grade-tab" aria-pressed="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2.5"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-        <span id="epTabG12Label">Class 12 (+2)</span>
-      </button>
-    </div>
-    <span id="epCount" class="ep-count-pill" aria-live="polite"></span>
+  <nav id="epCrumbs" class="ep-crumbs" aria-label="Breadcrumb"></nav>
+  <h1 id="epHeading" tabindex="-1">Public Exam Papers</h1>
+  <nav id="epPathways" class="ep-pathways" aria-label="Exam preparation"></nav>
+  <div id="epContent">
+    <p id="epInitialStatus" role="status">Loading exam papers…</p>
+    <noscript><p><a href="https://apply1.tndge.org/dge-notification/questbank">Find Mathematics question papers in the official DGE question bank</a></p></noscript>
   </div>
-
-  <div id="epContent"></div>
-
-  <section id="epIntelligence" tabindex="-1" class="ei-preparation" aria-labelledby="ei-heading" hidden></section>
-
-  <aside class="ep-attribution" aria-labelledby="epAttrTitle">
-    <h2 id="epAttrTitle">Official Source &amp; Integrity</h2>
-    <p id="epAttrBody">All question papers are unmodified Mathematics (Part-III, Tamil &amp; English Version) booklets sourced directly from the Directorate of Government Examinations, Tamil Nadu Question Bank.</p>
-    <p><a id="epAttrPortal" href="https://apply1.tndge.org/dge-notification/questbank" target="_blank" rel="noopener noreferrer">Open official TNDGE Question Bank</a></p>
-    <p id="epAttrFree">Free forever · No advertisements, subscriptions, or student accounts required.</p>
-  </aside>
 </main>
-
 <footer class="ep-footer">
   <span>© 2026 VER labs · Samacheer Maths</span>
-  <span>Education should be free.</span>
+  <a id="epTabG12" href="?class=12">Class 12 reviewer access</a>
 </footer>
-
-<dialog id="epViewerDialog" class="ep-viewer-dialog" aria-labelledby="epViewerTitle" aria-modal="true">
-  <div class="ep-viewer-shell">
-    <header class="ep-viewer-head">
-      <h2 id="epViewerTitle" class="ep-viewer-title">Question Paper</h2>
-      <div class="ep-viewer-controls">
-        <a id="epViewerOpenTab" class="ep-btn ep-btn-secondary" href="#" target="_blank" rel="noopener noreferrer">Open in new tab</a>
-        <button type="button" id="epViewerClose" class="ep-btn ep-btn-primary">Close</button>
-      </div>
-    </header>
-    <div class="ep-viewer-body">
-      <iframe id="epViewerFrame" class="ep-viewer-frame" title="Official Mathematics Public Examination Question Paper PDF"></iframe>
-      <p id="epViewerNote" class="ep-viewer-note"></p>
-    </div>
-  </div>
-</dialog>
-
-<script src="../assets/vendor/katex/katex.min.js"></script>
-<script src="../assets/math-notation.js"></script>
-<script src="./intelligence.js?v=exam-v1-1"></script>
-<script src="./exam-papers.js?v=exam-v1-1"></script>
 </body>
 </html>

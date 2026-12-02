@@ -240,8 +240,8 @@
         },
         {
           "text": {
-            "en": "Cosine is zero at both angles. Although their sine values have opposite signs, both absolute values equal one.",
-            "ta": "இரு கோணங்களிலும் கொசைன் மதிப்பு பூச்சியம். சைன் மதிப்புகளின் குறிகள் எதிரெதிராக இருந்தாலும், இரண்டின் தனி மதிப்பும் ஒன்று."
+            "en": "Cosine is zero at both given angles. Although their sine values have opposite signs, both absolute values equal one. If sine is zero, check the original fraction directly. It equals zero when cosine is −1 and is undefined when cosine is 1.",
+            "ta": "கொடுக்கப்பட்ட இரு கோணங்களிலும் கொசைன் மதிப்பு பூச்சியம். சைன் மதிப்புகளின் குறிகள் எதிரெதிராக இருந்தாலும், இரண்டின் தனி மதிப்பும் ஒன்று. சைன் மதிப்பு பூச்சியம் எனில், அசல் பின்னத்தை நேரடியாகப் பார்க்கவும். கொசைன் மதிப்பு −1 எனில் கோவையின் மதிப்பு பூச்சியம். கொசைன் மதிப்பு 1 எனில் கோவை வரையறுக்கப்படவில்லை."
           },
           "math": {
             "latex": "\\sin90^\\circ=1,\\quad\\sin270^\\circ=-1",
@@ -250,8 +250,8 @@
         }
       ],
       "answer": {
-        "latex": "\\dfrac{1+\\cos\\theta}{|\\sin\\theta|};\\quad 1,\\ 1",
-        "fallback": "(1 + cos θ) divided by absolute value of sin θ; both values are 1"
+        "latex": "\\begin{gathered}\\dfrac{1+\\cos\\theta}{|\\sin\\theta|},\\quad \\sin\\theta\\ne 0\\\\[2pt]1,\\ 1\\end{gathered}",
+        "fallback": "(1 + cos θ) ÷ |sin θ| when sin θ ≠ 0; both given values are 1"
       },
       "isVerbatim": false,
       "aiVerified": true,
@@ -598,7 +598,7 @@
             "ta": "மீப்பெரு பொது வகுத்திக்கு 13-ஐப் பிரதியிட்டு, தெரியாத மதிப்பைக் காண்க."
           },
           "math": {
-            "latex": "65m-117=13\\;\\Rightarrow\\;65m=130",
+            "latex": "\\begin{aligned}65m-117&=13\\\\65m&=130\\end{aligned}",
             "fallback": "65m − 117 = 13, so 65m = 130"
           }
         }
