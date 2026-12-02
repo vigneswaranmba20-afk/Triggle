@@ -174,6 +174,55 @@
       dialog.setAttribute('aria-modal', 'true');
       document.body.append(dialog);
     }
+    if (!document.getElementById('sp-lib-style')) {
+      const st = document.createElement('style');
+      st.id = 'sp-lib-style';
+      st.textContent = '.sp-lib-theater[hidden]{display:none!important}' +
+        '.sp-library-dialog{width:min(94vw,68rem);max-width:none;max-height:min(92dvh,58rem);padding:0;border:1px solid var(--bond-border);border-radius:1.25rem;background:var(--surface-page);color:var(--text-primary);box-shadow:0 24px 70px rgba(15,18,25,.32);overflow:hidden}' +
+        '.sp-library-dialog::backdrop{background:rgba(18,21,28,.66);backdrop-filter:blur(4px)}' +
+        '.sp-lib-shell{display:flex;flex-direction:column;max-height:min(92dvh,58rem)}' +
+        '.sp-lib-header{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;padding:1.05rem clamp(1rem,2.5vw,1.5rem);background:var(--surface-content);border-bottom:1px solid var(--bond-border)}' +
+        '.sp-lib-header h2{margin:0;font:740 clamp(1.2rem,2.2vw,1.55rem)/1.25 system-ui,"Triggle Noto Sans Tamil",sans-serif;color:var(--text-primary)}' +
+        '.sp-lib-sub{margin:.22rem 0 0;font:460 .86rem/1.45 system-ui,"Triggle Noto Sans Tamil",sans-serif;color:var(--text-secondary)}' +
+        '.sp-lib-close{flex:none;display:inline-grid;place-items:center;width:44px;height:44px;border:1px solid var(--bond-border);border-radius:12px;background:var(--surface-page);color:var(--text-primary);font-size:1.05rem;cursor:pointer}' +
+        '.sp-lib-body{overflow-y:auto;padding:1rem clamp(.95rem,2.5vw,1.5rem) 1.4rem;display:flex;flex-direction:column;gap:1rem}' +
+        '.sp-lib-theater{border:1px solid var(--bond-border);border-radius:1rem;overflow:hidden;background:#141720;color:#FFF}' +
+        '.sp-lib-theater-inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}' +
+        '.sp-lib-theater-meta{display:flex;flex-direction:column;justify-content:space-between;gap:.85rem;padding:1rem 1.15rem;background:#181C26}' +
+        '.sp-lib-theater-head{display:flex;align-items:flex-start;justify-content:space-between;gap:.75rem}' +
+        '.sp-lib-theater-head .sp-chapter-line{color:#F7F6F2}' +
+        '.sp-lib-theater-head h3{margin:.2rem 0 0;font:700 1.12rem/1.35 system-ui,"Triggle Noto Sans Tamil",sans-serif;color:#FFF}' +
+        '.sp-lib-theater-meta .sp-player-bar{background:transparent;border-top-color:rgba(255,255,255,.12);padding:.75rem 0 0}' +
+        '.sp-lib-theater-meta .sp-concept-link{color:#FFF}' +
+        '.sp-lib-audio-pill{padding:.24rem .62rem;border-radius:999px;background:rgba(255,255,255,.1);color:#F7F6F2;font:600 .76rem/1.3 system-ui,"Triggle Noto Sans Tamil",sans-serif}' +
+        '.sp-lib-filters{display:flex;flex-direction:column;gap:.55rem}' +
+        '.sp-filter-row{display:flex;flex-wrap:wrap;gap:.45rem}' +
+        '.sp-chip{min-height:40px;padding:.38rem .8rem;border:1px solid var(--bond-border);border-radius:999px;background:var(--surface-content);color:var(--text-primary);font:620 .82rem/1.3 system-ui,"Triggle Noto Sans Tamil",sans-serif;cursor:pointer}' +
+        '.sp-chip.is-active{background:var(--text-primary);border-color:var(--text-primary);color:#FFF}' +
+        '.sp-chip-ta.is-active{background:var(--text-correct);border-color:var(--text-correct)}' +
+        '.sp-lib-status{margin:0;font:600 .8rem/1.4 system-ui,"Triggle Noto Sans Tamil",sans-serif;color:var(--text-secondary)}' +
+        '.sp-lib-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem}' +
+        '.sp-lib-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--bond-border);border-radius:1rem;background:var(--surface-content);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}' +
+        '.sp-lib-card.is-playing{border-color:var(--text-navigation);box-shadow:0 6px 20px rgba(110,41,51,.12)}' +
+        '.sp-lib-thumb{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:0;background:#141720 linear-gradient(145deg,#141720 0%,#1D2330 100%);cursor:pointer;overflow:hidden}' +
+        '.sp-lib-play-badge{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(110,41,51,.9);border:1.5px solid rgba(224,190,132,.85);color:#FFF;font-size:.95rem}' +
+        '.sp-lib-thumb .sp-duration-pill{position:absolute;right:.55rem;bottom:.55rem}' +
+        '.sp-lib-lang{position:absolute;left:.55rem;top:.55rem}' +
+        '.sp-lib-card-body{display:flex;flex-direction:column;flex:1 1 auto;gap:.38rem;padding:.85rem .9rem}' +
+        '.sp-lib-card-body h3{margin:0;font:700 .96rem/1.35 system-ui,"Triggle Noto Sans Tamil",sans-serif;color:var(--text-primary)}' +
+        '.sp-lib-card-desc{margin:0;font:450 .82rem/1.48 system-ui,"Triggle Noto Sans Tamil",sans-serif;color:var(--text-explanation);flex:1 1 auto}' +
+        '.sp-lib-card-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.45rem}' +
+        '.sp-lib-watch-btn{min-height:40px;padding:.38rem .82rem;border:0;border-radius:10px;background:var(--text-navigation);color:#FFF;font:660 .82rem/1.3 system-ui,"Triggle Noto Sans Tamil",sans-serif;cursor:pointer}' +
+        '.sp-lib-lesson-link{color:var(--text-secondary);font:620 .8rem/1.35 system-ui,"Triggle Noto Sans Tamil",sans-serif;text-decoration:underline;text-underline-offset:3px}' +
+        '.sp-lib-empty{margin:.5rem 0;color:var(--text-secondary)}' +
+        ':is(.sp-lib-close,.sp-chip,.sp-lib-thumb,.sp-lib-watch-btn,.sp-lib-lesson-link):focus-visible{outline:3px solid var(--text-navigation);outline-offset:3px}' +
+        '@media (hover:hover){.sp-lib-card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(24,27,32,.08);border-color:#C7C1B5}.sp-lib-watch-btn:hover{filter:brightness(1.08)}}' +
+        '@media (max-width:960px){.sp-lib-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}' +
+        '@media (max-width:820px){.sp-lib-theater-inner{grid-template-columns:1fr}}' +
+        '@media (max-width:600px){.sp-lib-grid{grid-template-columns:1fr}.sp-filter-chapters{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:.2rem}.sp-filter-chapters .sp-chip{flex:none;white-space:nowrap}.sp-library-dialog{width:96vw;max-height:94dvh;border-radius:1rem}.sp-lib-shell{max-height:94dvh}}' +
+        '@media (prefers-reduced-motion:reduce){.sp-lib-card{transition:none!important;transform:none!important}}';
+      document.head.append(st);
+    }
 
     function cleanup() {
       clearVideo(dialog.querySelector('[data-lib-video]'));

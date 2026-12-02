@@ -146,8 +146,8 @@
       const ico=d=>'<span class="home-pathway-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+d+'</svg></span>';
       const examTile=androidRelease?'':`<a class="home-pathway-card" href="./exam-papers/${lang==='ta'?'?lang=ta':''}">${ico('<path d="M6 3h9l5 5v13H6zM15 3v5h5M9 13h6M9 17h4"/>')}<strong>${escapeHtml(t.pathExamTitle)}</strong><span>${escapeHtml(t.pathExamSub)}</span></a>`;
       return `<div class="home-pathways" role="region" aria-labelledby="home-pathways-title"><h2 id="home-pathways-title">${escapeHtml(t.pathwaysTitle)}</h2><div class="home-pathway-grid${androidRelease?' is-three':''}">`+
-        `<a class="home-pathway-card" href="${escapeHtml(routeHref({class:10}))}" data-grade="10">${ico('<path d="M4 6h16M4 11h16M4 16h9m6 1 2 2 4-4"/>')}<strong>${escapeHtml(t.pathExTitle)}</strong><span>${escapeHtml(t.pathExSub)}</span></a>`+
-        `<a class="home-pathway-card" href="${escapeHtml(routeHref({class:9}))}" data-grade="9">${ico('<circle cx="9" cy="12" r="5"/><circle cx="15" cy="12" r="5"/>')}<strong>${escapeHtml(t.pathConTitle)}</strong><span>${escapeHtml(t.pathConSub)}</span></a>`+
+        `<a class="home-pathway-card" href="${escapeHtml(routeHref({class:10}))}" data-pathway-grade="10">${ico('<path d="M4 6h16M4 11h16M4 16h9m6 1 2 2 4-4"/>')}<strong>${escapeHtml(t.pathExTitle)}</strong><span>${escapeHtml(t.pathExSub)}</span></a>`+
+        `<a class="home-pathway-card" href="${escapeHtml(routeHref({class:9}))}" data-pathway-grade="9">${ico('<circle cx="9" cy="12" r="5"/><circle cx="15" cy="12" r="5"/>')}<strong>${escapeHtml(t.pathConTitle)}</strong><span>${escapeHtml(t.pathConSub)}</span></a>`+
         `<button type="button" class="home-pathway-card home-pathway-video" data-open-video-library aria-haspopup="dialog" aria-controls="spotlightLibraryDialog">${ico('<circle cx="12" cy="12" r="9"/><polygon points="10,8.5 16.5,12 10,15.5" fill="currentColor" stroke="none"/>')}<strong>${escapeHtml(t.pathVidTitle)}</strong><span>${escapeHtml(vidSub)}</span></button>`+
         examTile+`</div><p class="home-trust-line">${escapeHtml(t.trustLine)}</p></div>`;
     }
@@ -226,9 +226,9 @@
       });
     }
     const plainClick=e=>!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey&&e.button===0;
-    root.querySelectorAll('[data-grade]').forEach(btn=>btn.addEventListener('click',e=>{
+    root.querySelectorAll('[data-grade],[data-pathway-grade]').forEach(btn=>btn.addEventListener('click',e=>{
       if(btn.tagName==='A'){if(!plainClick(e))return;e.preventDefault();}
-      openGrade(Number(btn.dataset.grade));
+      openGrade(Number(btn.dataset.grade||btn.dataset.pathwayGrade));
     }));
     root.querySelectorAll('[data-home]').forEach(btn=>btn.addEventListener('click',goHome));
     root.querySelectorAll('[data-chapter]').forEach(btn=>btn.addEventListener('click',e=>{
