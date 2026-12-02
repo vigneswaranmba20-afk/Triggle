@@ -175,7 +175,7 @@ async function startServer(root, worker, envConfig) {
         assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
         await page.getByRole('link', { name: 'வினாத்தாளுக்குத் திரும்பவும்' }).click();
         await page.locator('[data-exam-id="tn-g10-2026-q01"]').waitFor();
-        assert.equal(await page.evaluate(() => document.activeElement.dataset.examId), 'tn-g10-2026-q01');
+        await page.waitForFunction(() => document.activeElement?.dataset.examId === 'tn-g10-2026-q01');
 
         // Each existing solution must follow the complete question, in both mediums.
         for (const locale of ['en', 'ta']) {
