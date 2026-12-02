@@ -1,0 +1,159 @@
+{"exercise":"2.1","q":"1","part":"whole","ids":["c10-2-ex2-1-q1"],"pdf":{"en":[48],"ta":[49]},"enVerified":true,"taVerified":true,"mathGate":"node site/tools/curriculum_bulk.cjs validate docs/curriculum/grade-10/batches/g10-ch2-ex2-1.json --integrated"}
+{"exercise":"2.1","q":"2","part":"whole","ids":["c10-2-ex2-1-q2"],"pdf":{"en":[48],"ta":[49]},"enVerified":true,"taVerified":true,"mathGate":"node site/tools/curriculum_bulk.cjs validate docs/curriculum/grade-10/batches/g10-ch2-ex2-1.json --integrated"}
+{"exercise":"2.1","q":"3","part":"whole","ids":["c10-2-ex2-1-q3"],"pdf":{"en":[49],"ta":[49]},"enVerified":true,"taVerified":true,"mathGate":"node site/tools/curriculum_bulk.cjs validate docs/curriculum/grade-10/batches/g10-ch2-ex2-1.json --integrated"}
+{"exercise":"2.1","q":"4","part":"whole","ids":["c10-2-ex2-1-q4"],"pdf":{"en":[49],"ta":[49]},"enVerified":true,"taVerified":true,"mathGate":"node site/tools/curriculum_bulk.cjs validate docs/curriculum/grade-10/batches/g10-ch2-ex2-1.json --integrated"}
+{"exercise":"2.1","q":"5","part":"whole","ids":["c10-2-ex2-1-q5"],"pdf":{"en":[49],"ta":[49]},"enVerified":true,"taVerified":true,"mathGate":"node site/tools/curriculum_bulk.cjs validate docs/curriculum/grade-10/batches/g10-ch2-ex2-1.json --integrated"}
+{"exercise":"2.1","q":"6","part":"i","ids":["c10-2-ex2-1-q6"],"pdf":{"en":[49],"ta":[49]},"enVerified":true,"taVerified":true,"mathGate":"node site/tools/curriculum_bulk.cjs validate docs/curriculum/grade-10/batches/g10-ch2-ex2-1.json --integrated"}
+{"exercise":"2.1","q":"6","part":"ii","ids":["c10-2-ex2-1-q6"],"pdf":{"en":[49],"ta":[49]},"enVerified":true,"taVerified":true,"mathGate":"node site/tools/curriculum_bulk.cjs validate docs/curriculum/grade-10/batches/g10-ch2-ex2-1.json --integrated"}
+{"exercise":"2.1","q":"6","part":"iii","ids":["c10-2-ex2-1-q6"],"pdf":{"en":[49],"ta":[49]},"enVerified":true,"taVerified":true,"mathGate":"node site/tools/curriculum_bulk.cjs validate docs/curriculum/grade-10/batches/g10-ch2-ex2-1.json --integrated"}
+{"exercise":"2.1","q":"6","part":"iv","ids":["c10-2-ex2-1-q6"],"pdf":{"en":[49],"ta":[49]},"enVerified":true,"taVerified":true,"mathGate":"node site/tools/curriculum_bulk.cjs validate docs/curriculum/grade-10/batches/g10-ch2-ex2-1.json --integrated"}
+{"exercise":"2.1","q":"7","part":"whole","ids":["c10-2-ex2-1-q7"],"pdf":{"en":[49],"ta":[49]},"enVerified":true,"taVerified":true,"mathGate":"node site/tools/curriculum_bulk.cjs validate docs/curriculum/grade-10/batches/g10-ch2-ex2-1.json --integrated"}
+{"exercise":"2.1","q":"8","part":"whole","ids":["c10-2-ex2-1-q8"],"pdf":{"en":[49],"ta":[49]},"enVerified":true,"taVerified":true,"mathGate":"node site/tools/curriculum_bulk.cjs validate docs/curriculum/grade-10/batches/g10-ch2-ex2-1.json --integrated"}
+{"exercise":"2.1","q":"9","part":"whole","ids":["c10-2-ex2-1-q9"],"pdf":{"en":[49],"ta":[49]},"enVerified":true,"taVerified":true,"mathGate":"node site/tools/curriculum_bulk.cjs validate docs/curriculum/grade-10/batches/g10-ch2-ex2-1.json --integrated"}
+{"exercise":"2.1","q":"10","part":"whole","ids":["c10-2-ex2-1-q10"],"pdf":{"en":[49],"ta":[49]},"enVerified":true,"taVerified":true,"mathGate":"node site/tools/curriculum_bulk.cjs validate docs/curriculum/grade-10/batches/g10-ch2-ex2-1.json --integrated"}
+{"exercise":"2.2","q":"1","part":"whole","ids":["c10-2-ex2-2-q1"],"pdf":{"en":[52],"ta":[52]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.2","q":"2","part":"whole","ids":["c10-2-ex2-2-q2"],"pdf":{"en":[52],"ta":[52]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.2","q":"3","part":"whole","ids":["c10-2-ex2-2-q3"],"pdf":{"en":[52],"ta":[52]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.2","q":"4","part":"whole","ids":["c10-2-ex2-2-q4"],"pdf":{"en":[52],"ta":[52]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.2","q":"5","part":"whole","ids":["c10-2-ex2-2-q5"],"pdf":{"en":[52],"ta":[52]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.2","q":"6","part":"whole","ids":["c10-2-ex2-2-q6"],"pdf":{"en":[52],"ta":[53]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.2","q":"7","part":"whole","ids":["c10-2-ex2-2-q7"],"pdf":{"en":[52],"ta":[53]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.2","q":"8","part":"whole","ids":["c10-2-ex2-2-q8"],"pdf":{"en":[52],"ta":[53]},"enVerified":false,"taVerified":false,"mathGate":"verify-additional-math.py","issue":"The literal minimum is 7. The prescribed positive-quotient interpretation yields 3647."}
+{"exercise":"2.2","q":"9","part":"whole","ids":["c10-2-ex2-2-q9"],"pdf":{"en":[52],"ta":[53]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.3","q":"1","part":"i","ids":["c10-2-ex2-3-q1-i"],"pdf":{"en":[57],"ta":[58]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.3","q":"1","part":"ii","ids":["c10-2-ex2-3-q1-ii"],"pdf":{"en":[57],"ta":[58]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.3","q":"1","part":"iii","ids":["c10-2-ex2-3-q1-iii"],"pdf":{"en":[57],"ta":[58]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.3","q":"1","part":"iv","ids":["c10-2-ex2-3-q1-iv"],"pdf":{"en":[57],"ta":[58]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.3","q":"1","part":"v","ids":["c10-2-ex2-3-q1-v"],"pdf":{"en":[57],"ta":[58]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.3","q":"2","part":"whole","ids":["c10-2-ex2-3-q2"],"pdf":{"en":[57],"ta":[58]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.3","q":"3","part":"whole","ids":["c10-2-ex2-3-q3"],"pdf":{"en":[57],"ta":[58]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.3","q":"4","part":"whole","ids":["c10-2-ex2-3-q4"],"pdf":{"en":[57],"ta":[58]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.3","q":"5","part":"whole","ids":["c10-2-ex2-3-q5"],"pdf":{"en":[57],"ta":[58]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.3","q":"6","part":"whole","ids":["c10-2-ex2-3-q6"],"pdf":{"en":[57],"ta":[58]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.3","q":"7","part":"whole","ids":["c10-2-ex2-3-q7"],"pdf":{"en":[57],"ta":[58]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.3","q":"8","part":"whole","ids":["c10-2-ex2-3-q8"],"pdf":{"en":[57],"ta":[58]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.3","q":"9","part":"whole","ids":["c10-2-ex2-3-q9"],"pdf":{"en":[57],"ta":[58]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.3","q":"10","part":"whole","ids":["c10-2-ex2-3-q10"],"pdf":{"en":[58],"ta":[58]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.4","q":"1","part":"i","ids":["c10-2-ex2-4-q1"],"pdf":{"en":[61],"ta":[62]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.4","q":"1","part":"ii","ids":["c10-2-ex2-4-q1"],"pdf":{"en":[61],"ta":[62]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.4","q":"1","part":"iii","ids":["c10-2-ex2-4-q1"],"pdf":{"en":[61],"ta":[62]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.4","q":"2","part":"i","ids":["c10-2-ex2-4-q2-i"],"pdf":{"en":[61],"ta":[62]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.4","q":"2","part":"ii","ids":["c10-2-ex2-4-q2-ii"],"pdf":{"en":[61],"ta":[62]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.4","q":"2","part":"iii","ids":["c10-2-ex2-4-q2-iii"],"pdf":{"en":[61],"ta":[62]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.4","q":"3","part":"i","ids":["c10-2-ex2-4-q3-i"],"pdf":{"en":[61],"ta":[62]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.4","q":"3","part":"ii","ids":["c10-2-ex2-4-q3-ii"],"pdf":{"en":[61],"ta":[62]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.4","q":"3","part":"iii","ids":["c10-2-ex2-4-q3-iii"],"pdf":{"en":[61],"ta":[62]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.4","q":"4","part":"i","ids":["c10-2-ex2-4-q4-i"],"pdf":{"en":[61],"ta":[62]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.4","q":"4","part":"ii","ids":["c10-2-ex2-4-q4-ii"],"pdf":{"en":[61],"ta":[62]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.4","q":"5","part":"whole","ids":["c10-2-ex2-4-q5"],"pdf":{"en":[61],"ta":[62]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.4","q":"6","part":"whole","ids":["c10-2-ex2-4-q6"],"pdf":{"en":[61],"ta":[62]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"1","part":"i","ids":["c10-2-ex2-5-q1-i"],"pdf":{"en":[67],"ta":[68]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"1","part":"ii","ids":["c10-2-ex2-5-q1-ii"],"pdf":{"en":[67],"ta":[68]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"1","part":"iii","ids":["c10-2-ex2-5-q1-iii"],"pdf":{"en":[67],"ta":[68]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"1","part":"iv","ids":["c10-2-ex2-5-q1-iv"],"pdf":{"en":[67],"ta":[68]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"1","part":"v","ids":["c10-2-ex2-5-q1-v"],"pdf":{"en":[67],"ta":[68]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"2","part":"i","ids":["c10-2-ex2-5-q2-i"],"pdf":{"en":[67],"ta":[68]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"2","part":"ii","ids":["c10-2-ex2-5-q2-ii"],"pdf":{"en":[67],"ta":[68]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"2","part":"iii","ids":["c10-2-ex2-5-q2-iii"],"pdf":{"en":[67],"ta":[68]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"3","part":"i","ids":["c10-2-ex2-5-q3-i"],"pdf":{"en":[68],"ta":[68]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"3","part":"ii","ids":["c10-2-ex2-5-q3-ii"],"pdf":{"en":[68],"ta":[68]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"4","part":"whole","ids":["c10-2-ex2-5-q4"],"pdf":{"en":[68],"ta":[68]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"5","part":"whole","ids":["c10-2-ex2-5-q5"],"pdf":{"en":[68],"ta":[68]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"6","part":"whole","ids":["c10-2-ex2-5-q6"],"pdf":{"en":[68],"ta":[68]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"7","part":"whole","ids":["c10-2-ex2-5-q7"],"pdf":{"en":[68],"ta":[68]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"8","part":"whole","ids":["c10-2-ex2-5-q8"],"pdf":{"en":[68],"ta":[68]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"9","part":"whole","ids":["c10-2-ex2-5-q9"],"pdf":{"en":[68],"ta":[69]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"10","part":"whole","ids":["c10-2-ex2-5-q10"],"pdf":{"en":[68],"ta":[69]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"11","part":"whole","ids":["c10-2-ex2-5-q11"],"pdf":{"en":[68],"ta":[69]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"12","part":"whole","ids":["c10-2-ex2-5-q12"],"pdf":{"en":[68],"ta":[69]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"13","part":"whole","ids":["c10-2-ex2-5-q13"],"pdf":{"en":[68],"ta":[69]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"2.5","q":"14","part":"whole","ids":["c10-2-ex2-5-q14"],"pdf":{"en":[68],"ta":[69]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"3.1","q":"1","part":"i","ids":["c10-3-ex3-1-q1-i"],"pdf":{"en":[98],"ta":[100]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"3.1","q":"1","part":"ii","ids":["c10-3-ex3-1-q1-ii"],"pdf":{"en":[98],"ta":[100]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"3.1","q":"1","part":"iii","ids":["c10-3-ex3-1-q1-iii"],"pdf":{"en":[98],"ta":[100]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"3.1","q":"2","part":"i","ids":["c10-3-ex3-1-q2-i"],"pdf":{"en":[99],"ta":[100]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"3.1","q":"2","part":"ii","ids":["c10-3-ex3-1-q2-ii"],"pdf":{"en":[99],"ta":[100]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"3.1","q":"2","part":"iii","ids":["c10-3-ex3-1-q2-iii"],"pdf":{"en":[99],"ta":[100]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"3.1","q":"3","part":"whole","ids":["c10-3-ex3-1-q3"],"pdf":{"en":[99],"ta":[100]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"3.1","q":"4","part":"whole","ids":["c10-3-ex3-1-q4"],"pdf":{"en":[99],"ta":[100]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"3.1","q":"5","part":"whole","ids":["c10-3-ex3-1-q5"],"pdf":{"en":[99],"ta":[100]},"enVerified":true,"taVerified":true,"mathGate":"verify-additional-math.py"}
+{"exercise":"3.7","q":"1","part":"i","ids":["c10-3-ex3-7-q1-i"],"pdf":{"en":[111],"ta":[113]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.7","q":"1","part":"ii","ids":["c10-3-ex3-7-q1-ii"],"pdf":{"en":[111],"ta":[113]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.7","q":"1","part":"iii","ids":["c10-3-ex3-7-q1-iii"],"pdf":{"en":[111],"ta":[113]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.7","q":"2","part":"i","ids":["c10-3-ex3-7-q2-i"],"pdf":{"en":[111],"ta":[113]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.7","q":"2","part":"ii","ids":["c10-3-ex3-7-q2-ii"],"pdf":{"en":[111],"ta":[113]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.7","q":"2","part":"iii","ids":["c10-3-ex3-7-q2-iii"],"pdf":{"en":[111],"ta":[113]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.7","q":"2","part":"iv","ids":["c10-3-ex3-7-q2-iv"],"pdf":{"en":[111],"ta":[113]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.8","q":"1","part":"i","ids":["c10-3-ex3-8-q1-i"],"pdf":{"en":[112],"ta":[114]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.8","q":"1","part":"ii","ids":["c10-3-ex3-8-q1-ii"],"pdf":{"en":[112],"ta":[114]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.8","q":"1","part":"iii","ids":["c10-3-ex3-8-q1-iii"],"pdf":{"en":[112],"ta":[114]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.8","q":"1","part":"iv","ids":["c10-3-ex3-8-q1-iv"],"pdf":{"en":[112],"ta":[114]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.8","q":"2","part":"i","ids":["c10-3-ex3-8-q2-i"],"pdf":{"en":[112],"ta":[114]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.8","q":"2","part":"ii","ids":["c10-3-ex3-8-q2-ii"],"pdf":{"en":[112],"ta":[114]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.8","q":"3","part":"i","ids":["c10-3-ex3-8-q3-i"],"pdf":{"en":[112],"ta":[114]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.8","q":"3","part":"ii","ids":["c10-3-ex3-8-q3-ii"],"pdf":{"en":[112],"ta":[114]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.9","q":"1","part":"i","ids":["c10-3-ex3-9-q1-i"],"pdf":{"en":[115],"ta":[117]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.9","q":"1","part":"ii","ids":["c10-3-ex3-9-q1-ii"],"pdf":{"en":[115],"ta":[117]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.9","q":"1","part":"iii","ids":["c10-3-ex3-9-q1-iii"],"pdf":{"en":[115],"ta":[117]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.9","q":"1","part":"iv","ids":["c10-3-ex3-9-q1-iv"],"pdf":{"en":[115],"ta":[117]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.9","q":"2","part":"i","ids":["c10-3-ex3-9-q2-i"],"pdf":{"en":[115],"ta":[117]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.9","q":"2","part":"ii","ids":["c10-3-ex3-9-q2-ii"],"pdf":{"en":[115],"ta":[117]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.9","q":"2","part":"iii","ids":["c10-3-ex3-9-q2-iii"],"pdf":{"en":[115],"ta":[117]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.9","q":"2","part":"iv","ids":["c10-3-ex3-9-q2-iv"],"pdf":{"en":[115],"ta":[117]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex37_to_39_release.cjs"}
+{"exercise":"3.10","q":"1","part":"i","ids":["c10-3-ex3-10-q1-i"],"pdf":{"en":[117],"ta":[119]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.10","q":"1","part":"ii","ids":["c10-3-ex3-10-q1-ii"],"pdf":{"en":[117],"ta":[119]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.10","q":"1","part":"iii","ids":["c10-3-ex3-10-q1-iii"],"pdf":{"en":[117],"ta":[119]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.10","q":"1","part":"iv","ids":["c10-3-ex3-10-q1-iv"],"pdf":{"en":[117],"ta":[119]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.10","q":"1","part":"v","ids":["c10-3-ex3-10-q1-v"],"pdf":{"en":[117],"ta":[119]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.10","q":"2","part":"whole","ids":["c10-3-ex3-10-q2"],"pdf":{"en":[117],"ta":[119]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.11","q":"1","part":"i","ids":["c10-3-ex3-11-q1-i"],"pdf":{"en":[120],"ta":[122]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.11","q":"1","part":"ii","ids":["c10-3-ex3-11-q1-ii"],"pdf":{"en":[120],"ta":[122]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.11","q":"2","part":"i","ids":["c10-3-ex3-11-q2-i"],"pdf":{"en":[120],"ta":[122]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.11","q":"2","part":"ii","ids":["c10-3-ex3-11-q2-ii"],"pdf":{"en":[120],"ta":[122]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.11","q":"2","part":"iii","ids":["c10-3-ex3-11-q2-iii"],"pdf":{"en":[120],"ta":[122]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.11","q":"2","part":"iv","ids":["c10-3-ex3-11-q2-iv"],"pdf":{"en":[120],"ta":[122]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.11","q":"3","part":"whole","ids":["c10-3-ex3-11-q3"],"pdf":{"en":[120],"ta":[122]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.12","q":"1","part":"whole","ids":["c10-3-ex3-12-q1"],"pdf":{"en":[122],"ta":[124]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.12","q":"2","part":"whole","ids":["c10-3-ex3-12-q2"],"pdf":{"en":[122],"ta":[124]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.12","q":"3","part":"whole","ids":["c10-3-ex3-12-q3"],"pdf":{"en":[122],"ta":[124]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.12","q":"4","part":"whole","ids":["c10-3-ex3-12-q4"],"pdf":{"en":[122],"ta":[124]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.12","q":"5","part":"whole","ids":["c10-3-ex3-12-q5"],"pdf":{"en":[122],"ta":[124]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.12","q":"6","part":"whole","ids":["c10-3-ex3-12-q6"],"pdf":{"en":[122],"ta":[125]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.12","q":"7","part":"whole","ids":["c10-3-ex3-12-q7"],"pdf":{"en":[123],"ta":[125]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.12","q":"8","part":"whole","ids":["c10-3-ex3-12-q8"],"pdf":{"en":[123],"ta":[125]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.12","q":"9","part":"whole","ids":["c10-3-ex3-12-q9"],"pdf":{"en":[123],"ta":[125]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex310_to_312_release.cjs"}
+{"exercise":"3.13","q":"1","part":"i","ids":["c10-3-ex3-13-q1-i"],"pdf":{"en":[125],"ta":[127]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.13","q":"1","part":"ii","ids":["c10-3-ex3-13-q1-ii"],"pdf":{"en":[125],"ta":[127]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.13","q":"1","part":"iii","ids":["c10-3-ex3-13-q1-iii"],"pdf":{"en":[125],"ta":[127]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.13","q":"1","part":"iv","ids":["c10-3-ex3-13-q1-iv"],"pdf":{"en":[125],"ta":[127]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.13","q":"1","part":"v","ids":["c10-3-ex3-13-q1-v"],"pdf":{"en":[125],"ta":[127]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.13","q":"2","part":"i","ids":["c10-3-ex3-13-q2-i"],"pdf":{"en":[125],"ta":[127]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.13","q":"2","part":"ii","ids":["c10-3-ex3-13-q2-ii"],"pdf":{"en":[125],"ta":[127]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.13","q":"3","part":"whole","ids":["c10-3-ex3-13-q3"],"pdf":{"en":[125],"ta":[127]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.13","q":"4","part":"whole","ids":["c10-3-ex3-13-q4"],"pdf":{"en":[125],"ta":[127]},"enVerified":false,"taVerified":false,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs","issue":"The proof needs a ≠ b. For equal nonzero parameters the equation is linear; if both vanish it is an identity."}
+{"exercise":"3.13","q":"5","part":"whole","ids":["c10-3-ex3-13-q5"],"pdf":{"en":[125],"ta":[127]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.14","q":"1","part":"i","ids":["c10-3-ex3-14-q1-i"],"pdf":{"en":[128],"ta":[130]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.14","q":"1","part":"ii","ids":["c10-3-ex3-14-q1-ii"],"pdf":{"en":[128],"ta":[130]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.14","q":"1","part":"iii","ids":["c10-3-ex3-14-q1-iii"],"pdf":{"en":[128],"ta":[130]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.14","q":"1","part":"iv","ids":["c10-3-ex3-14-q1-iv"],"pdf":{"en":[128],"ta":[130]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.14","q":"2","part":"i","ids":["c10-3-ex3-14-q2-i"],"pdf":{"en":[128],"ta":[130]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.14","q":"2","part":"ii","ids":["c10-3-ex3-14-q2-ii"],"pdf":{"en":[128],"ta":[130]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.14","q":"2","part":"iii","ids":["c10-3-ex3-14-q2-iii"],"pdf":{"en":[128],"ta":[130]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.14","q":"3","part":"i","ids":["c10-3-ex3-14-q3-i"],"pdf":{"en":[128],"ta":[130]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.14","q":"3","part":"ii","ids":["c10-3-ex3-14-q3-ii"],"pdf":{"en":[128],"ta":[130]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.14","q":"3","part":"iii","ids":["c10-3-ex3-14-q3-iii"],"pdf":{"en":[128],"ta":[130]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.14","q":"4","part":"whole","ids":["c10-3-ex3-14-q4"],"pdf":{"en":[128],"ta":[130]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.14","q":"5","part":"whole","ids":["c10-3-ex3-14-q5"],"pdf":{"en":[128],"ta":[130]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.14","q":"6","part":"whole","ids":["c10-3-ex3-14-q6"],"pdf":{"en":[128],"ta":[130]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex313_to_314_release.cjs"}
+{"exercise":"3.15","q":"1","part":"i","ids":["c10-3-ex3-15-q1-i"],"pdf":{"en":[135],"ta":[137]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex315_release.cjs"}
+{"exercise":"3.15","q":"1","part":"ii","ids":["c10-3-ex3-15-q1-ii"],"pdf":{"en":[135],"ta":[137]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex315_release.cjs"}
+{"exercise":"3.15","q":"2","part":"i","ids":["c10-3-ex3-15-q2-i"],"pdf":{"en":[135],"ta":[137]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex315_release.cjs"}
+{"exercise":"3.15","q":"2","part":"ii","ids":["c10-3-ex3-15-q2-ii"],"pdf":{"en":[135],"ta":[137]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex315_release.cjs"}
+{"exercise":"3.15","q":"3","part":"i","ids":["c10-3-ex3-15-q3-i"],"pdf":{"en":[135],"ta":[137]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex315_release.cjs"}
+{"exercise":"3.15","q":"3","part":"ii","ids":["c10-3-ex3-15-q3-ii"],"pdf":{"en":[135],"ta":[137]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex315_release.cjs"}
+{"exercise":"3.15","q":"4","part":"i","ids":["c10-3-ex3-15-q4-i"],"pdf":{"en":[135],"ta":[137]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex315_release.cjs"}
+{"exercise":"3.15","q":"4","part":"ii","ids":["c10-3-ex3-15-q4-ii"],"pdf":{"en":[135],"ta":[137]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex315_release.cjs"}
+{"exercise":"3.15","q":"5","part":"i","ids":["c10-3-ex3-15-q5-i"],"pdf":{"en":[135],"ta":[137]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex315_release.cjs"}
+{"exercise":"3.15","q":"5","part":"ii","ids":["c10-3-ex3-15-q5-ii"],"pdf":{"en":[135],"ta":[137]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex315_release.cjs"}
+{"exercise":"3.15","q":"6","part":"i","ids":["c10-3-ex3-15-q6-i"],"pdf":{"en":[135],"ta":[137]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex315_release.cjs"}
+{"exercise":"3.15","q":"6","part":"ii","ids":["c10-3-ex3-15-q6-ii"],"pdf":{"en":[135],"ta":[137]},"enVerified":true,"taVerified":true,"mathGate":"site/tools/test_g10_ch3_ex315_release.cjs"}

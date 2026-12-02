@@ -1,0 +1,2190 @@
+{
+  "sources": {
+    "en": {
+      "sha256": "602eb88de6fc05200199bcb4c31e7b8a02175513c6ac2594e49b479cc6aec09d",
+      "answerPdf": [
+        347,
+        348
+      ]
+    },
+    "ta": {
+      "sha256": "6c6629e39b3ba5c7fccf43c320dc54eec56f7aed393895409eaaad1a7907b22f",
+      "answerPdf": [
+        362,
+        363
+      ]
+    }
+  },
+  "printedNumbers": 60,
+  "sourceTasks": 62,
+  "locales": [
+    "en",
+    "ta"
+  ],
+  "rows": [
+    {
+      "id": "c10-7-ex7-1-q1",
+      "section": "7.1",
+      "number": 1,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          288
+        ],
+        "ta": [
+          296
+        ]
+      },
+      "printed": {
+        "en": [
+          282
+        ],
+        "ta": [
+          290
+        ]
+      },
+      "figureType": "none",
+      "requested": [
+        "radius",
+        "height"
+      ],
+      "en": {
+        "answer": "Radius = 25 cm; height = 35 cm.",
+        "steps": 4
+      },
+      "ta": {
+        "answer": "r=25 செ.மீ, h=35 செ.மீ",
+        "steps": 4
+      }
+    },
+    {
+      "id": "c10-7-ex7-1-q2",
+      "section": "7.1",
+      "number": 2,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          288
+        ],
+        "ta": [
+          296
+        ]
+      },
+      "printed": {
+        "en": [
+          282
+        ],
+        "ta": [
+          290
+        ]
+      },
+      "figureType": "none",
+      "requested": [
+        "radius",
+        "height"
+      ],
+      "en": {
+        "answer": "Radius = 7 cm; height = 35 cm.",
+        "steps": 5
+      },
+      "ta": {
+        "answer": "r=7 செ.மீ, h=35 செ.மீ",
+        "steps": 5
+      }
+    },
+    {
+      "id": "c10-7-ex7-1-q3",
+      "section": "7.1",
+      "number": 3,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          288
+        ],
+        "ta": [
+          296
+        ]
+      },
+      "printed": {
+        "en": [
+          282
+        ],
+        "ta": [
+          290
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "Total surface area = 2992 cm².",
+        "steps": 4
+      },
+      "ta": {
+        "answer": "மொத்தப் புறப்பரப்பு=2992 செ.மீ^(2)",
+        "steps": 4
+      }
+    },
+    {
+      "id": "c10-7-ex7-1-q4",
+      "section": "7.1",
+      "number": 4,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          288
+        ],
+        "ta": [
+          296
+        ]
+      },
+      "printed": {
+        "en": [
+          282
+        ],
+        "ta": [
+          290
+        ]
+      },
+      "figureType": "supplemental",
+      "en": {
+        "answer": "CSA_QR : CSA_PQ = 3 : 4 (CSA of the cone rotated about PQ is larger: 320π cm² > 240π cm²).",
+        "steps": 5,
+        "figure": {
+          "src": "assets/grade10-ch7/ex7-1-q4.svg",
+          "description": "Right triangle PQR with angle Q at 90 degrees, PQ 12 cm, QR 16 cm and hypotenuse PR 20 cm. Rotating about either leg produces a cone."
+        }
+      },
+      "ta": {
+        "answer": "வளைபரப்பு_QR:வளைபரப்பு_PQ=3:4  (வளைபரப்பு, அச்சு PQ பெரியது)",
+        "steps": 5,
+        "figure": {
+          "src": "./assets/grade10-ch7/ex7-1-q4-ta.svg",
+          "description": "Q-இல் செங்கோணம் கொண்ட PQR முக்கோணம். PQ = 12 செமீ, QR = 16 செமீ, கர்ணம் PR = 20 செமீ. செங்குத்தான இரு பக்கங்களில் ஏதேனும் ஒன்றை அச்சாகக் கொண்டு சுழற்றினால் கூம்பு கிடைக்கும்."
+        }
+      }
+    },
+    {
+      "id": "c10-7-ex7-1-q5",
+      "section": "7.1",
+      "number": 5,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          288
+        ],
+        "ta": [
+          296
+        ]
+      },
+      "printed": {
+        "en": [
+          282
+        ],
+        "ta": [
+          290
+        ]
+      },
+      "figureType": "supplemental",
+      "en": {
+        "answer": "Height of the tent ≈ 18.25 m.",
+        "steps": 4,
+        "figure": {
+          "src": "assets/grade10-ch7/ex7-1-q5.svg",
+          "description": "Conical tent with a 19-metre slant height, dashed central vertical height h, base radius r, and circular floor area 88 square metres."
+        }
+      },
+      "ta": {
+        "answer": "h=√(333) மீ≈18.25 மீ",
+        "steps": 4,
+        "figure": {
+          "src": "./assets/grade10-ch7/ex7-1-q5-ta.svg",
+          "description": "19 மீ சாயுயரமுள்ள கூம்பு வடிவக் கூடாரம். செங்குத்து உயரம் h, அடித்தள ஆரம் r. வட்ட அடித்தளப் பரப்பளவு 88 சதுர மீ."
+        }
+      }
+    },
+    {
+      "id": "c10-7-ex7-1-q6",
+      "section": "7.1",
+      "number": 6,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          288
+        ],
+        "ta": [
+          296
+        ]
+      },
+      "printed": {
+        "en": [
+          282
+        ],
+        "ta": [
+          290
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "28 birthday caps.",
+        "steps": 4
+      },
+      "ta": {
+        "answer": "28 பிறந்தநாள் தொப்பிகள்",
+        "steps": 4
+      }
+    },
+    {
+      "id": "c10-7-ex7-1-q7",
+      "section": "7.1",
+      "number": 7,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          288
+        ],
+        "ta": [
+          296
+        ]
+      },
+      "printed": {
+        "en": [
+          282
+        ],
+        "ta": [
+          290
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "Ratio = √5 : 9.",
+        "steps": 5
+      },
+      "ta": {
+        "answer": "√(5):9",
+        "steps": 5
+      }
+    },
+    {
+      "id": "c10-7-ex7-1-q8",
+      "section": "7.1",
+      "number": 8,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          288
+        ],
+        "ta": [
+          296
+        ]
+      },
+      "printed": {
+        "en": [
+          282
+        ],
+        "ta": [
+          290
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "Surface area increases by 56.25%.",
+        "steps": 4
+      },
+      "ta": {
+        "answer": "56.25% அதிகரிப்பு",
+        "steps": 4
+      }
+    },
+    {
+      "id": "c10-7-ex7-1-q9",
+      "section": "7.1",
+      "number": 9,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          288
+        ],
+        "ta": [
+          296
+        ]
+      },
+      "printed": {
+        "en": [
+          282
+        ],
+        "ta": [
+          290
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "Total painting cost = ₹302.72.",
+        "steps": 4
+      },
+      "ta": {
+        "answer": "ரூ. 302.72",
+        "steps": 4
+      }
+    },
+    {
+      "id": "c10-7-ex7-1-q10",
+      "section": "7.1",
+      "number": 10,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          288
+        ],
+        "ta": [
+          296
+        ]
+      },
+      "printed": {
+        "en": [
+          282
+        ],
+        "ta": [
+          290
+        ]
+      },
+      "figureType": "source",
+      "note": "Painted area = 216π cm². Cost = 432π rupees. Using 22/7 then rounding gives ₹1357.71. The key rounded area first and gives ₹1357.72.",
+      "en": {
+        "answer": "432π rupees (about ₹1357.71 using π ≈ 22/7).",
+        "steps": 6,
+        "figure": {
+          "src": "assets/grade10-ch7/ex7-1-q10.svg",
+          "description": "Original schematic of a lampshade frustum. The top radius is 6 cm, the bottom radius 12 cm, and the perpendicular height 8 cm. Painted surfaces are the exterior sloping surface and the top disk, not the open bottom."
+        }
+      },
+      "ta": {
+        "answer": "432π ரூபாய் (π ≈ 22/7 எனில் சுமார் ₹1357.71).",
+        "steps": 6,
+        "figure": {
+          "src": "./assets/grade10-ch7/ex7-1-q10-ta.svg",
+          "description": "இடைக்கண்ட வடிவ விளக்குக் கவசத்தின் மேல் ஆரம் 6 செமீ, கீழ் ஆரம் 12 செமீ, செங்குத்து உயரம் 8 செமீ. வெளிப்புறச் சாய்பரப்பிலும் மேல் வட்டத்திலும் வண்ணம் பூசப்படுகிறது. கீழ்ப்பகுதி திறந்துள்ளது."
+        }
+      }
+    },
+    {
+      "id": "c10-7-ex7-2-q1",
+      "section": "7.2",
+      "number": 1,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          296
+        ],
+        "ta": [
+          304
+        ]
+      },
+      "printed": {
+        "en": [
+          290
+        ],
+        "ta": [
+          298
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "Height of the embankment = 4.67 m.",
+        "steps": 4
+      },
+      "ta": {
+        "answer": "மேடையின் உயரம் = 4.67 மீ.",
+        "steps": 4
+      }
+    },
+    {
+      "id": "c10-7-ex7-2-q2",
+      "section": "7.2",
+      "number": 2,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          296
+        ],
+        "ta": [
+          304
+        ]
+      },
+      "printed": {
+        "en": [
+          290
+        ],
+        "ta": [
+          298
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "Raise of the water in the glass = 1 cm.",
+        "steps": 3
+      },
+      "ta": {
+        "answer": "குவளையில் ஏற்படும் நீரின் உயர்வு = 1 செ.மீ.",
+        "steps": 3
+      }
+    },
+    {
+      "id": "c10-7-ex7-2-q3",
+      "section": "7.2",
+      "number": 3,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          296
+        ],
+        "ta": [
+          304
+        ]
+      },
+      "printed": {
+        "en": [
+          290
+        ],
+        "ta": [
+          298
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "Volume of the conical wooden piece = 652190 cm³.",
+        "steps": 3
+      },
+      "ta": {
+        "answer": "மரக்கூம்பின் கன அளவு = 652190 க. செ.மீ.",
+        "steps": 3
+      }
+    },
+    {
+      "id": "c10-7-ex7-2-q4",
+      "section": "7.2",
+      "number": 4,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          296
+        ],
+        "ta": [
+          304
+        ]
+      },
+      "printed": {
+        "en": [
+          290
+        ],
+        "ta": [
+          298
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "63 minutes (approx).",
+        "steps": 3
+      },
+      "ta": {
+        "answer": "63 நிமிடங்கள் (தோராயமாக).",
+        "steps": 3
+      }
+    },
+    {
+      "id": "c10-7-ex7-2-q5",
+      "section": "7.2",
+      "number": 5,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          296
+        ],
+        "ta": [
+          304
+        ]
+      },
+      "printed": {
+        "en": [
+          290
+        ],
+        "ta": [
+          298
+        ]
+      },
+      "figureType": "none",
+      "note": "Cone volumes are 128π and 96π cm³. Difference = 32π cm³. Using 22/7 gives 100.57 cm³ at the end. The key gives 100.58.",
+      "en": {
+        "answer": "32π cm³ (about 100.57 cm³ using π ≈ 22/7).",
+        "steps": 4
+      },
+      "ta": {
+        "answer": "32π கன செ.மீ (π ≈ 22/7 எனில் சுமார் 100.57 கன செ.மீ).",
+        "steps": 4
+      }
+    },
+    {
+      "id": "c10-7-ex7-2-q6",
+      "section": "7.2",
+      "number": 6,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          296
+        ],
+        "ta": [
+          304
+        ]
+      },
+      "printed": {
+        "en": [
+          290
+        ],
+        "ta": [
+          298
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "Ratio of heights = 5 : 7.",
+        "steps": 3
+      },
+      "ta": {
+        "answer": "உயரங்களின் விகிதம் = 5 : 7.",
+        "steps": 3
+      }
+    },
+    {
+      "id": "c10-7-ex7-2-q7",
+      "section": "7.2",
+      "number": 7,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          296
+        ],
+        "ta": [
+          304
+        ]
+      },
+      "printed": {
+        "en": [
+          290
+        ],
+        "ta": [
+          298
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "Ratio of their volumes = 64 : 343.",
+        "steps": 3
+      },
+      "ta": {
+        "answer": "அவற்றின் கன அளவுகளின் விகிதம் = 64 : 343.",
+        "steps": 3
+      }
+    },
+    {
+      "id": "c10-7-ex7-2-q8",
+      "section": "7.2",
+      "number": 8,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          296
+        ],
+        "ta": [
+          304
+        ]
+      },
+      "printed": {
+        "en": [
+          290
+        ],
+        "ta": [
+          298
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "Ratio of their volumes = 3√3 : 4 (Proved).",
+        "steps": 4
+      },
+      "ta": {
+        "answer": "அவற்றின் கன அளவுகளின் விகிதம் = 3√3 : 4 (நிரூபிக்கப்பட்டது).",
+        "steps": 4
+      }
+    },
+    {
+      "id": "c10-7-ex7-2-q9",
+      "section": "7.2",
+      "number": 9,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          296
+        ],
+        "ta": [
+          304
+        ]
+      },
+      "printed": {
+        "en": [
+          290
+        ],
+        "ta": [
+          298
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "Volume of the material required = 4186.29 cm³.",
+        "steps": 4
+      },
+      "ta": {
+        "answer": "தேவையான தாமிரத்தின் கன அளவு = 4186.29 க. செ.மீ.",
+        "steps": 4
+      }
+    },
+    {
+      "id": "c10-7-ex7-2-q10",
+      "section": "7.2",
+      "number": 10,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          296
+        ],
+        "ta": [
+          304
+        ]
+      },
+      "printed": {
+        "en": [
+          290
+        ],
+        "ta": [
+          298
+        ]
+      },
+      "figureType": "none",
+      "note": "Frustum capacity = 3328π/1000 L. At ₹40/L, price = 133.12π rupees. Using 22/7 gives ₹418.38. The key gives ₹418.36.",
+      "en": {
+        "answer": "₹133.12π (about ₹418.38 using π ≈ 22/7).",
+        "steps": 4
+      },
+      "ta": {
+        "answer": "பாலின் விலை 133.12π ரூபாய் (π ≈ 22/7 எனில் சுமார் ₹418.38).",
+        "steps": 4
+      }
+    },
+    {
+      "id": "c10-7-ex7-3-q1",
+      "section": "7.3",
+      "number": 1,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          300
+        ],
+        "ta": [
+          308
+        ]
+      },
+      "printed": {
+        "en": [
+          294
+        ],
+        "ta": [
+          302
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "1642.67 cm³",
+        "steps": 4
+      },
+      "ta": {
+        "answer": "1642.67 கன செ.மீ",
+        "steps": 4
+      }
+    },
+    {
+      "id": "c10-7-ex7-3-q2",
+      "section": "7.3",
+      "number": 2,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          300
+        ],
+        "ta": [
+          308
+        ]
+      },
+      "printed": {
+        "en": [
+          294
+        ],
+        "ta": [
+          302
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "66 cm³",
+        "steps": 4
+      },
+      "ta": {
+        "answer": "66 கன செ.மீ",
+        "steps": 4
+      }
+    },
+    {
+      "id": "c10-7-ex7-3-q3",
+      "section": "7.3",
+      "number": 3,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          300
+        ],
+        "ta": [
+          308
+        ]
+      },
+      "printed": {
+        "en": [
+          294
+        ],
+        "ta": [
+          302
+        ]
+      },
+      "figureType": "none",
+      "note": "Cylinder minus cone = 0.784π cm³. English explicitly asks for the nearest whole cm³. Tamil asks simply for volume. Both printed keys report 2.46.",
+      "en": {
+        "answer": "2 cm³ to the nearest whole cubic centimetre.",
+        "steps": 4
+      },
+      "ta": {
+        "answer": "சுமார் 2.46 கன செ.மீ.",
+        "steps": 4
+      }
+    },
+    {
+      "id": "c10-7-ex7-3-q4",
+      "section": "7.3",
+      "number": 4,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          300
+        ],
+        "ta": [
+          308
+        ]
+      },
+      "printed": {
+        "en": [
+          294
+        ],
+        "ta": [
+          302
+        ]
+      },
+      "figureType": "source",
+      "en": {
+        "answer": "905.14 cm³",
+        "steps": 4,
+        "figure": {
+          "src": "assets/grade10-ch7/ex7-3-q4.svg",
+          "description": "Schematic diagram of a right circular cylinder of radius 6 cm and height 18 cm filled with water, containing an upright solid made of a hemisphere of radius 6 cm topped by a cone of height 12 cm and radius 6 cm."
+        }
+      },
+      "ta": {
+        "answer": "905.14 கன செ.மீ",
+        "steps": 4,
+        "figure": {
+          "src": "assets/grade10-ch7/ex7-3-q4.svg",
+          "description": "ஆரம் 6 செ.மீ மற்றும் உயரம் 18 செ.மீ கொண்ட நீர் நிரம்பிய உருளையினுள், 6 செ.மீ ஆரமுள்ள அரைக்கோளத்தின் மேல் 12 செ.மீ உயரமும் 6 செ.மீ ஆரமும் கொண்ட கூம்பு அமர்ந்த திண்மம் வைக்கப்பட்டுள்ள படம்."
+        }
+      }
+    },
+    {
+      "id": "c10-7-ex7-3-q5",
+      "section": "7.3",
+      "number": 5,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          300
+        ],
+        "ta": [
+          308
+        ]
+      },
+      "printed": {
+        "en": [
+          294
+        ],
+        "ta": [
+          302
+        ]
+      },
+      "figureType": "none",
+      "note": "The straight section is 9 mm. Cylinder plus sphere = (20.25 + 4.5)π mm³. Using 22/7 gives 77.79 mm³. The key gives 77.78.",
+      "en": {
+        "answer": "24.75π mm³ (about 77.79 mm³ using π ≈ 22/7).",
+        "steps": 4
+      },
+      "ta": {
+        "answer": "மருந்தின் கனஅளவு 24.75π கன மி.மீ (π ≈ 22/7 எனில் சுமார் 77.79 கன மி.மீ).",
+        "steps": 4
+      }
+    },
+    {
+      "id": "c10-7-ex7-3-q6",
+      "section": "7.3",
+      "number": 6,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          300
+        ],
+        "ta": [
+          308
+        ]
+      },
+      "printed": {
+        "en": [
+          294
+        ],
+        "ta": [
+          302
+        ]
+      },
+      "figureType": "source",
+      "en": {
+        "answer": "332.5 cm²",
+        "steps": 3,
+        "figure": {
+          "src": "assets/grade10-ch7/ex7-3-q6.svg",
+          "description": "Cubical block of side 7 cm surmounted by a hemisphere of diameter 7 cm (radius 3.5 cm). The circular base covers part of the top square face while the dome adds 2πr²."
+        }
+      },
+      "ta": {
+        "answer": "332.5 சதுர செ.மீ",
+        "steps": 3,
+        "figure": {
+          "src": "assets/grade10-ch7/ex7-3-q6.svg",
+          "description": "7 செ.மீ பக்க அளவுள்ள கனச்சதுரத்தின் மேல் 7 செ.மீ விட்டமும் 3.5 செ.மீ ஆரமும் கொண்ட அரைக்கோளம் பொருந்தியுள்ள படம்."
+        }
+      }
+    },
+    {
+      "id": "c10-7-ex7-3-q7-i",
+      "section": "7.3",
+      "number": 7,
+      "part": "i",
+      "priorParts": [
+        "i"
+      ],
+      "pdf": {
+        "en": [
+          300
+        ],
+        "ta": [
+          308
+        ]
+      },
+      "printed": {
+        "en": [
+          294
+        ],
+        "ta": [
+          302
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "4πr² sq. units",
+        "steps": 1
+      },
+      "ta": {
+        "answer": "4πr² சதுர அலகுகள்",
+        "steps": 1
+      }
+    },
+    {
+      "id": "c10-7-ex7-3-q7-ii",
+      "section": "7.3",
+      "number": 7,
+      "part": "ii",
+      "priorParts": [
+        "ii"
+      ],
+      "pdf": {
+        "en": [
+          300
+        ],
+        "ta": [
+          308
+        ]
+      },
+      "printed": {
+        "en": [
+          294
+        ],
+        "ta": [
+          302
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "4πr² sq. units",
+        "steps": 2
+      },
+      "ta": {
+        "answer": "4πr² சதுர அலகுகள்",
+        "steps": 2
+      }
+    },
+    {
+      "id": "c10-7-ex7-3-q7-iii",
+      "section": "7.3",
+      "number": 7,
+      "part": "iii",
+      "priorParts": [
+        "iii"
+      ],
+      "pdf": {
+        "en": [
+          300
+        ],
+        "ta": [
+          308
+        ]
+      },
+      "printed": {
+        "en": [
+          294
+        ],
+        "ta": [
+          302
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "1 : 1",
+        "steps": 2
+      },
+      "ta": {
+        "answer": "1 : 1",
+        "steps": 2
+      }
+    },
+    {
+      "id": "c10-7-ex7-4-q1",
+      "section": "7.4",
+      "number": 1,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          302
+        ],
+        "ta": [
+          310
+        ]
+      },
+      "printed": {
+        "en": [
+          296
+        ],
+        "ta": [
+          304
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "36 cm",
+        "steps": 3
+      },
+      "ta": {
+        "answer": "36 செ.மீ",
+        "steps": 3
+      }
+    },
+    {
+      "id": "c10-7-ex7-4-q2",
+      "section": "7.4",
+      "number": 2,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          302
+        ],
+        "ta": [
+          310
+        ]
+      },
+      "printed": {
+        "en": [
+          296
+        ],
+        "ta": [
+          304
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "Approximately 2 hours (using π ≈ 22/7).",
+        "steps": 4
+      },
+      "ta": {
+        "answer": "தோராயமாக 2 மணி நேரம் (π ≈ 22/7).",
+        "steps": 4
+      }
+    },
+    {
+      "id": "c10-7-ex7-4-q3",
+      "section": "7.4",
+      "number": 3,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          302
+        ],
+        "ta": [
+          310
+        ]
+      },
+      "printed": {
+        "en": [
+          296
+        ],
+        "ta": [
+          304
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "h/(3x²) units",
+        "steps": 3
+      },
+      "ta": {
+        "answer": "h/(3x²) அலகுகள்",
+        "steps": 3
+      }
+    },
+    {
+      "id": "c10-7-ex7-4-q4",
+      "section": "7.4",
+      "number": 4,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          303
+        ],
+        "ta": [
+          311
+        ]
+      },
+      "printed": {
+        "en": [
+          297
+        ],
+        "ta": [
+          305
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "6 cm",
+        "steps": 3
+      },
+      "ta": {
+        "answer": "6 செ.மீ",
+        "steps": 3
+      }
+    },
+    {
+      "id": "c10-7-ex7-4-q5",
+      "section": "7.4",
+      "number": 5,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          303
+        ],
+        "ta": [
+          311
+        ]
+      },
+      "printed": {
+        "en": [
+          297
+        ],
+        "ta": [
+          305
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "Approximately 1,812,000 cm³ = 1,812 litres (using π ≈ 22/7).",
+        "steps": 3
+      },
+      "ta": {
+        "answer": "தோராயமாக 1,812,000 கன செ.மீ = 1,812 லிட்டர் (π ≈ 22/7).",
+        "steps": 3
+      }
+    },
+    {
+      "id": "c10-7-ex7-4-q6",
+      "section": "7.4",
+      "number": 6,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          303
+        ],
+        "ta": [
+          311
+        ]
+      },
+      "printed": {
+        "en": [
+          297
+        ],
+        "ta": [
+          305
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "4/3 cm ≈ 1.33 cm",
+        "steps": 3
+      },
+      "ta": {
+        "answer": "4/3 செ.மீ ≈ 1.33 செ.மீ",
+        "steps": 3
+      }
+    },
+    {
+      "id": "c10-7-ex7-4-q7",
+      "section": "7.4",
+      "number": 7,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          303
+        ],
+        "ta": [
+          311
+        ]
+      },
+      "printed": {
+        "en": [
+          297
+        ],
+        "ta": [
+          305
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "1 cm",
+        "steps": 3
+      },
+      "ta": {
+        "answer": "1 செ.மீ",
+        "steps": 3
+      }
+    },
+    {
+      "id": "c10-7-ex7-4-q8",
+      "section": "7.4",
+      "number": 8,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          303
+        ],
+        "ta": [
+          311
+        ]
+      },
+      "printed": {
+        "en": [
+          297
+        ],
+        "ta": [
+          305
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "100%",
+        "steps": 3
+      },
+      "ta": {
+        "answer": "100%",
+        "steps": 3
+      }
+    },
+    {
+      "id": "c10-7-ex7-5-q1",
+      "section": "7.5",
+      "number": 1,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          303
+        ],
+        "ta": [
+          311
+        ]
+      },
+      "printed": {
+        "en": [
+          297
+        ],
+        "ta": [
+          305
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "(D) 136π cm2",
+        "steps": 2
+      },
+      "ta": {
+        "answer": "(ஈ) 136π ச.செ.மீ",
+        "steps": 2
+      }
+    },
+    {
+      "id": "c10-7-ex7-5-q2",
+      "section": "7.5",
+      "number": 2,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          303
+        ],
+        "ta": [
+          311
+        ]
+      },
+      "printed": {
+        "en": [
+          297
+        ],
+        "ta": [
+          305
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "(A) 4πr² sq. units",
+        "steps": 1
+      },
+      "ta": {
+        "answer": "(அ) 4πr² ச. அ",
+        "steps": 1
+      }
+    },
+    {
+      "id": "c10-7-ex7-5-q3",
+      "section": "7.5",
+      "number": 3,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          303
+        ],
+        "ta": [
+          311
+        ]
+      },
+      "printed": {
+        "en": [
+          297
+        ],
+        "ta": [
+          305
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "(A) 12 cm",
+        "steps": 2
+      },
+      "ta": {
+        "answer": "(அ) 12 செ.மீ",
+        "steps": 2
+      }
+    },
+    {
+      "id": "c10-7-ex7-5-q4",
+      "section": "7.5",
+      "number": 4,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          303
+        ],
+        "ta": [
+          311
+        ]
+      },
+      "printed": {
+        "en": [
+          297
+        ],
+        "ta": [
+          305
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "(B) 1:4",
+        "steps": 2
+      },
+      "ta": {
+        "answer": "(ஆ) 1:4",
+        "steps": 2
+      }
+    },
+    {
+      "id": "c10-7-ex7-5-q5",
+      "section": "7.5",
+      "number": 5,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          303
+        ],
+        "ta": [
+          311
+        ]
+      },
+      "printed": {
+        "en": [
+          297
+        ],
+        "ta": [
+          305
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "(C) 8πh²/9 sq.units",
+        "steps": 2
+      },
+      "ta": {
+        "answer": "(இ) 8πh²/9 ச. அ",
+        "steps": 2
+      }
+    },
+    {
+      "id": "c10-7-ex7-5-q6",
+      "section": "7.5",
+      "number": 6,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          303
+        ],
+        "ta": [
+          311
+        ]
+      },
+      "printed": {
+        "en": [
+          297
+        ],
+        "ta": [
+          305
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "(B) 1120π cm3",
+        "steps": 2
+      },
+      "ta": {
+        "answer": "(ஆ) 1120π க. செ.மீ",
+        "steps": 2
+      }
+    },
+    {
+      "id": "c10-7-ex7-5-q7",
+      "section": "7.5",
+      "number": 7,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          304
+        ],
+        "ta": [
+          312
+        ]
+      },
+      "printed": {
+        "en": [
+          298
+        ],
+        "ta": [
+          306
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "(B) made 18 times",
+        "steps": 2
+      },
+      "ta": {
+        "answer": "(ஆ) 18 மடங்கு",
+        "steps": 2
+      }
+    },
+    {
+      "id": "c10-7-ex7-5-q8",
+      "section": "7.5",
+      "number": 8,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          304
+        ],
+        "ta": [
+          312
+        ]
+      },
+      "printed": {
+        "en": [
+          298
+        ],
+        "ta": [
+          306
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "(C) 3π",
+        "steps": 2
+      },
+      "ta": {
+        "answer": "(இ) 3π",
+        "steps": 2
+      }
+    },
+    {
+      "id": "c10-7-ex7-5-q9",
+      "section": "7.5",
+      "number": 9,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          304
+        ],
+        "ta": [
+          312
+        ]
+      },
+      "printed": {
+        "en": [
+          298
+        ],
+        "ta": [
+          306
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "(C) 4x cm",
+        "steps": 2
+      },
+      "ta": {
+        "answer": "(இ) 4x செ.மீ",
+        "steps": 2
+      }
+    },
+    {
+      "id": "c10-7-ex7-5-q10",
+      "section": "7.5",
+      "number": 10,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          304
+        ],
+        "ta": [
+          312
+        ]
+      },
+      "printed": {
+        "en": [
+          298
+        ],
+        "ta": [
+          306
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "(A) 3328π cm3",
+        "steps": 2
+      },
+      "ta": {
+        "answer": "(அ) 3328π க. செ.மீ",
+        "steps": 2
+      }
+    },
+    {
+      "id": "c10-7-ex7-5-q11",
+      "section": "7.5",
+      "number": 11,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          304
+        ],
+        "ta": [
+          312
+        ]
+      },
+      "printed": {
+        "en": [
+          298
+        ],
+        "ta": [
+          306
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "(D) frustum of a cone and a hemisphere",
+        "steps": 1
+      },
+      "ta": {
+        "answer": "(ஈ) கூம்பின் இடைக்கண்டம் மற்றும் அரைக்கோளம்",
+        "steps": 1
+      }
+    },
+    {
+      "id": "c10-7-ex7-5-q12",
+      "section": "7.5",
+      "number": 12,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          304
+        ],
+        "ta": [
+          312
+        ]
+      },
+      "printed": {
+        "en": [
+          298
+        ],
+        "ta": [
+          306
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "(A) 2:1",
+        "steps": 2
+      },
+      "ta": {
+        "answer": "(அ) 2:1",
+        "steps": 2
+      }
+    },
+    {
+      "id": "c10-7-ex7-5-q13",
+      "section": "7.5",
+      "number": 13,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          304
+        ],
+        "ta": [
+          312
+        ]
+      },
+      "printed": {
+        "en": [
+          298
+        ],
+        "ta": [
+          306
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "(A) (4/3)π",
+        "steps": 2
+      },
+      "ta": {
+        "answer": "(அ) (4/3)π",
+        "steps": 2
+      }
+    },
+    {
+      "id": "c10-7-ex7-5-q14",
+      "section": "7.5",
+      "number": 14,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          304
+        ],
+        "ta": [
+          312
+        ]
+      },
+      "printed": {
+        "en": [
+          298
+        ],
+        "ta": [
+          306
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "(B) 1:2",
+        "steps": 2
+      },
+      "ta": {
+        "answer": "(ஆ) 1:2",
+        "steps": 2
+      }
+    },
+    {
+      "id": "c10-7-ex7-5-q15",
+      "section": "7.5",
+      "number": 15,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          304
+        ],
+        "ta": [
+          312
+        ]
+      },
+      "printed": {
+        "en": [
+          298
+        ],
+        "ta": [
+          306
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "(D) 3:1:2",
+        "steps": 3
+      },
+      "ta": {
+        "answer": "(ஈ) 3:1:2",
+        "steps": 3
+      }
+    },
+    {
+      "id": "c10-7-unit-q1",
+      "section": "7.unit",
+      "number": 1,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          304
+        ],
+        "ta": [
+          312
+        ]
+      },
+      "printed": {
+        "en": [
+          298
+        ],
+        "ta": [
+          306
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "Approximately 48,000 words",
+        "steps": 3
+      },
+      "ta": {
+        "answer": "தோராயமாக 48,000 வார்த்தைகள்",
+        "steps": 3
+      }
+    },
+    {
+      "id": "c10-7-unit-q2",
+      "section": "7.unit",
+      "number": 2,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          304
+        ],
+        "ta": [
+          312
+        ]
+      },
+      "printed": {
+        "en": [
+          298
+        ],
+        "ta": [
+          306
+        ]
+      },
+      "figureType": "none",
+      "note": "A 1.75-m hemispherical tank at 7 L/s takes about 26.74 minutes, rounded to 27; the Tamil answer names minutes.",
+      "en": {
+        "answer": "Approximately 27 minutes",
+        "steps": 3
+      },
+      "ta": {
+        "answer": "தோராயமாக 27 நிமிடங்கள்",
+        "steps": 3
+      }
+    },
+    {
+      "id": "c10-7-unit-q3",
+      "section": "7.unit",
+      "number": 3,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          304
+        ],
+        "ta": [
+          312
+        ]
+      },
+      "printed": {
+        "en": [
+          298
+        ],
+        "ta": [
+          306
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "πr³/3 cubic units",
+        "steps": 2
+      },
+      "ta": {
+        "answer": "πr³/3 கன அலகுகள்",
+        "steps": 2
+      }
+    },
+    {
+      "id": "c10-7-unit-q4",
+      "section": "7.unit",
+      "number": 4,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          304,
+          305
+        ],
+        "ta": [
+          312
+        ]
+      },
+      "printed": {
+        "en": [
+          298,
+          299
+        ],
+        "ta": [
+          306
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "249π cm² ≈ 782.57 cm²",
+        "steps": 4
+      },
+      "ta": {
+        "answer": "249π சதுர செ.மீ ≈ 782.57 சதுர செ.மீ",
+        "steps": 4
+      }
+    },
+    {
+      "id": "c10-7-unit-q5",
+      "section": "7.unit",
+      "number": 5,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          305
+        ],
+        "ta": [
+          313
+        ]
+      },
+      "printed": {
+        "en": [
+          299
+        ],
+        "ta": [
+          307
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "450 coins",
+        "steps": 3
+      },
+      "ta": {
+        "answer": "450 நாணயங்கள்",
+        "steps": 3
+      }
+    },
+    {
+      "id": "c10-7-unit-q6",
+      "section": "7.unit",
+      "number": 6,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          305
+        ],
+        "ta": [
+          313
+        ]
+      },
+      "printed": {
+        "en": [
+          299
+        ],
+        "ta": [
+          307
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "4.8 cm",
+        "steps": 3
+      },
+      "ta": {
+        "answer": "4.8 செ.மீ",
+        "steps": 3
+      }
+    },
+    {
+      "id": "c10-7-unit-q7",
+      "section": "7.unit",
+      "number": 7,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          305
+        ],
+        "ta": [
+          313
+        ]
+      },
+      "printed": {
+        "en": [
+          299
+        ],
+        "ta": [
+          307
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "₹6,800",
+        "steps": 3
+      },
+      "ta": {
+        "answer": "₹6,800",
+        "steps": 3
+      }
+    },
+    {
+      "id": "c10-7-unit-q8",
+      "section": "7.unit",
+      "number": 8,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          305
+        ],
+        "ta": [
+          313
+        ]
+      },
+      "printed": {
+        "en": [
+          299
+        ],
+        "ta": [
+          307
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "2 cm",
+        "steps": 3
+      },
+      "ta": {
+        "answer": "2 செ.மீ",
+        "steps": 3
+      }
+    },
+    {
+      "id": "c10-7-unit-q9",
+      "section": "7.unit",
+      "number": 9,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          305
+        ],
+        "ta": [
+          313
+        ]
+      },
+      "printed": {
+        "en": [
+          299
+        ],
+        "ta": [
+          307
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "Approximately 17 cm (π ≈ 22/7)",
+        "steps": 4
+      },
+      "ta": {
+        "answer": "தோராயமாக 17 செ.மீ (π ≈ 22/7)",
+        "steps": 4
+      }
+    },
+    {
+      "id": "c10-7-unit-q10",
+      "section": "7.unit",
+      "number": 10,
+      "part": "whole",
+      "priorParts": [
+        "whole"
+      ],
+      "pdf": {
+        "en": [
+          305
+        ],
+        "ta": [
+          313
+        ]
+      },
+      "printed": {
+        "en": [
+          299
+        ],
+        "ta": [
+          307
+        ]
+      },
+      "figureType": "none",
+      "en": {
+        "answer": "Approximately 2794.18 cm³",
+        "steps": 4
+      },
+      "ta": {
+        "answer": "தோராயமாக 2794.18 கன செ.மீ",
+        "steps": 4
+      }
+    }
+  ]
+}

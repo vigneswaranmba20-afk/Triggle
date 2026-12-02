@@ -1,0 +1,62 @@
+{
+  "scenes": [
+    {
+      "lang": "en",
+      "view": "overview",
+      "minForegroundContrast": 6.41,
+      "textContrastFailures": [],
+      "small": [],
+      "runningAnimations": 0
+    },
+    {
+      "lang": "en",
+      "view": "chapter",
+      "minForegroundContrast": 6.41,
+      "textContrastFailures": [],
+      "small": [],
+      "runningAnimations": 0
+    },
+    {
+      "lang": "en",
+      "view": "question",
+      "minForegroundContrast": 6.41,
+      "textContrastFailures": [],
+      "small": [],
+      "runningAnimations": 0
+    },
+    {
+      "lang": "ta",
+      "view": "overview",
+      "minForegroundContrast": 6.41,
+      "textContrastFailures": [],
+      "small": [],
+      "runningAnimations": 0
+    },
+    {
+      "lang": "ta",
+      "view": "chapter",
+      "minForegroundContrast": 6.41,
+      "textContrastFailures": [],
+      "small": [],
+      "runningAnimations": 0
+    },
+    {
+      "lang": "ta",
+      "view": "question",
+      "minForegroundContrast": 6.41,
+      "textContrastFailures": [],
+      "small": [],
+      "runningAnimations": 0
+    }
+  ],
+  "tamilWithWebfontRequestBlocked": {
+    "fonts": [
+      {
+        "familyName": "Noto Sans Tamil",
+        "postScriptName": "NotoSansTamil-Regular",
+        "isCustomFont": false,
+        "glyphCount": 4
+      }
+    ]
+  }
+}

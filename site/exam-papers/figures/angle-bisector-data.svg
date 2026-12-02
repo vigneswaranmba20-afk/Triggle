@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 316">
+<style>polyline,circle{fill:none;stroke-linejoin:round}.given{stroke:#28394b;stroke-width:2.2}.result{stroke:#155b74;stroke-width:3}.guide{stroke:#546579;stroke-width:1.5;stroke-dasharray:6 4}.dot{fill:#1a3441}text{font:17px Arial,sans-serif;text-anchor:middle;fill:#162a37;paint-order:stroke;stroke:white;stroke-width:4;stroke-linejoin:round}</style>
+<polyline class="given" points="36.081,260.473 292.331,48.701 423.919,260.473 36.081,260.473"/>
+<polyline class="result" points="292.331,48.701 257.703,260.473"/>
+<circle class="dot" cx="292.331" cy="48.701" r="3"/>
+<text x="292.331" y="38.701">A</text>
+<circle class="dot" cx="36.081" cy="260.473" r="3"/>
+<text x="26.081" y="268.473">B</text>
+<circle class="dot" cx="257.703" cy="260.473" r="3"/>
+<text x="257.703" y="280.473">D</text>
+<circle class="dot" cx="423.919" cy="260.473" r="3"/>
+<text x="433.919" y="268.473">C</text>
+<text x="142.206" y="150.587">6 cm</text>
+<text x="146.892" y="283.473">4 cm</text>
+<text x="340.811" y="283.473">3 cm</text>
+</svg>

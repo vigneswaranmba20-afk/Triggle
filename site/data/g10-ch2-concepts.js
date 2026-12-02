@@ -1,6 +1,6 @@
 /* VER Triggle | Grade 10 Chapter 2 | textbook-order concept foundations.
  * Original learning explanations/checks; NOT recreated textbook worked examples.
- * Grounded in Tamil Nadu Standard Ten Mathematics 2025, chapter sections 2.2–2.11.
+ * Grounded in Tamil Nadu Standard Ten Mathematics 2025, chapter sections 2.1–2.11.
  * Tamil copy is an initial authored draft; independent Tamil editorial review pending.
  * No network, tracking, account, or external media. */
 (()=>{'use strict';
@@ -13,14 +13,14 @@ window.TRIGGLE_G10_CH2_PATH={
       "id": "g10-ch2-division",
       "page": { "en": "37–39", "ta": "38–40" },
       "practiceId": "c10-2-ex2-1-q1",
-      "section": "2.2",
+      "section": "2.1–2.2",
       "title": {
         "en": "Division means groups and leftovers",
         "ta": "வகுத்தல்: குழுக்களும் மீதியும்"
       },
       "idea": {
-        "en": "Divide 34 objects into groups of 5. There are six complete groups and four left over. A remainder of 5 would make one more group.",
-        "ta": "34 பொருள்களை 5 வீதம் பிரித்தால் 6 முழுக் குழுக்களும் 4 மீதியும் கிடைக்கும். மீதி 5 என்றால் இன்னொரு முழுக் குழுவை அமைக்கலாம்."
+        "en": "Ancient counting marks recorded one object at a time. Grouping the marks shows how division works. Divide 34 objects into groups of 5. There are six complete groups and four left over. A remainder of 5 would make one more group.",
+        "ta": "பழங்காலத்தில் ஒவ்வொரு பொருளுக்கும் ஒரு கீறல் இட்டு எண்ணிக்கையைக் குறித்தனர். இந்தக் குறிகளைக் குழுக்களாகப் பிரிப்பது வகுத்தலை விளக்குகிறது. 34 பொருள்களை 5 வீதம் பிரித்தால் 6 முழுக் குழுக்களும் 4 மீதியும் கிடைக்கும். மீதி 5 என்றால் இன்னொரு முழுக் குழுவை அமைக்கலாம்."
       },
       "example": {
         "en": "In the rule, a is the total (dividend), b is the size of each group (divisor), q is the number of complete groups (quotient) and r is the remainder.",
@@ -55,7 +55,7 @@ window.TRIGGLE_G10_CH2_PATH={
       "correct": 2,
       "hint": {
         "en": "Find the largest multiple of five that fits inside 42. How many are left?",
-        "ta": "42-ஐ விடாத மிகப் பெரிய 5-இன் மடங்கைக் காணுங்கள். எத்தனை மீதம்?"
+        "ta": "42-ஐ மிகாத 5-இன் மிகப்பெரிய மடங்கைக் காண்க. எத்தனை மீதம்?"
       },
       "why": {
         "en": "Eight full groups use 40 objects. The remainder is 2.",

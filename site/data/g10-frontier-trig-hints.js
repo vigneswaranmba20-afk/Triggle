@@ -98,10 +98,10 @@
     "ஒரு மெய்க் கோணத்தில் சைனும் கோசைனும் சமமெனில் இரண்டில் எதுவும் பூச்சியமாகாது. அவற்றின் வர்க்கங்களின் கூட்டுத்தொகை ஒன்று. எனவே கோசைனால் வகுக்கலாம்.");
 
   add([
-    ["c10-6-unit-q3","Quick Solution Plan: Split y cos³θ as (y cos θ)cos²θ and substitute y co"]
+    ["c10-6-unit-q3","Replace y cos θ by x sin θ in the cubic equation"]
   ],
-    "Use the second equation first to express both cubic terms with the same linear factor. The remaining sine and cosine squares then add to one.",
-    "இரண்டாவது சமன்பாட்டைப் பயன்படுத்தி இரு கன உறுப்புகளுக்கும் ஒரே நேரியல் காரணியை உருவாக்குக. பின் எஞ்சிய சைன், கோசைன் வர்க்கங்கள் ஒன்றாகக் கூடுகின்றன.");
+    "Group y cos³θ as (y cos θ)cos²θ so both terms share a factor. Before dividing by a sine or a cosine, examine what the givens say if that factor is zero.",
+    "y cos³θ என்பதை (y cos θ)cos²θ என எழுதினால் இரு உறுப்புகளுக்கும் பொதுக் காரணி கிடைக்கும். சைன் அல்லது கோசைனால் வகுக்குமுன், அந்த மதிப்பு பூச்சியமாக இருந்தால் கொடுக்கப்பட்ட சமன்பாடுகள் என்ன கூறுகின்றன எனப் பாருங்கள்.");
 
   add([
     ["c10-6-ex6-2-q1","Quick Solution Plan: In the right triangle formed by the ground distance"],

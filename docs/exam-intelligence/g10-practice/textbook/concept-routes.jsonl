@@ -1,0 +1,194 @@
+{"chapter":1,"index":0,"id":"g10-ch1-section-1","lang":"en","title":"Introduction","route":true,"missingTargets":[]}
+{"chapter":1,"index":1,"id":"g10-ch1-section-2","lang":"en","title":"Ordered pair","route":true,"missingTargets":[]}
+{"chapter":1,"index":2,"id":"g10-ch1-section-3","lang":"en","title":"Cartesian product","route":true,"missingTargets":[]}
+{"chapter":1,"index":3,"id":"g10-ch1-section-4","lang":"en","title":"Relations","route":true,"missingTargets":[]}
+{"chapter":1,"index":4,"id":"g10-ch1-section-5","lang":"en","title":"Functions","route":true,"missingTargets":[]}
+{"chapter":1,"index":5,"id":"g10-ch1-section-6","lang":"en","title":"Representation of functions","route":true,"missingTargets":[]}
+{"chapter":1,"index":6,"id":"g10-ch1-section-7","lang":"en","title":"Types of functions","route":true,"missingTargets":[]}
+{"chapter":1,"index":7,"id":"g10-ch1-section-8","lang":"en","title":"Special cases of functions","route":true,"missingTargets":[]}
+{"chapter":1,"index":8,"id":"g10-ch1-section-9","lang":"en","title":"Composition of functions","route":true,"missingTargets":[]}
+{"chapter":1,"index":9,"id":"g10-ch1-section-10","lang":"en","title":"Graphs of linear, quadratic, cubic and reciprocal functions","route":true,"missingTargets":[]}
+{"chapter":1,"index":0,"id":"g10-ch1-section-1","lang":"ta","title":"அறிமுகம்","route":true,"missingTargets":[]}
+{"chapter":1,"index":1,"id":"g10-ch1-section-2","lang":"ta","title":"வரிசைச் சோடி","route":true,"missingTargets":[]}
+{"chapter":1,"index":2,"id":"g10-ch1-section-3","lang":"ta","title":"கார்டீசியன் பெருக்கல்","route":true,"missingTargets":[]}
+{"chapter":1,"index":3,"id":"g10-ch1-section-4","lang":"ta","title":"உறவுகள்","route":true,"missingTargets":[]}
+{"chapter":1,"index":4,"id":"g10-ch1-section-5","lang":"ta","title":"சார்புகள்","route":true,"missingTargets":[]}
+{"chapter":1,"index":5,"id":"g10-ch1-section-6","lang":"ta","title":"சார்புகளைக் குறிக்கும் முறை","route":true,"missingTargets":[]}
+{"chapter":1,"index":6,"id":"g10-ch1-section-7","lang":"ta","title":"சார்புகளின் வகைகள்","route":true,"missingTargets":[]}
+{"chapter":1,"index":7,"id":"g10-ch1-section-8","lang":"ta","title":"சார்புகளின் சிறப்பு வகைகள்","route":true,"missingTargets":[]}
+{"chapter":1,"index":8,"id":"g10-ch1-section-9","lang":"ta","title":"சார்புகளின் சேர்ப்பு","route":true,"missingTargets":[]}
+{"chapter":1,"index":9,"id":"g10-ch1-section-10","lang":"ta","title":"நேரிய, இருபடி, முப்படி மற்றும் தலைகீழ்ச் சார்புகளின் வரைபடங்கள்","route":true,"missingTargets":[]}
+{"chapter":2,"index":0,"id":"g10-ch2-division","lang":"en","title":"Division means groups and leftovers","route":true,"missingTargets":[]}
+{"chapter":2,"index":1,"id":"g10-ch2-gcd","lang":"en","title":"Find the HCF without guessing","route":true,"missingTargets":[]}
+{"chapter":2,"index":2,"id":"g10-ch2-bezout","lang":"en","title":"Why we work backwards","route":true,"missingTargets":[]}
+{"chapter":2,"index":3,"id":"g10-ch2-primes","lang":"en","title":"Prime factors are number fingerprints","route":true,"missingTargets":[]}
+{"chapter":2,"index":4,"id":"g10-ch2-modulo","lang":"en","title":"A clock is a number loop","route":true,"missingTargets":[]}
+{"chapter":2,"index":5,"id":"g10-ch2-congruence","lang":"en","title":"Same remainder means congruent","route":true,"missingTargets":[]}
+{"chapter":2,"index":6,"id":"g10-ch2-sequence","lang":"en","title":"A sequence is an ordered pattern","route":true,"missingTargets":[]}
+{"chapter":2,"index":7,"id":"g10-ch2-recursive","lang":"en","title":"A rule can refer to earlier terms","route":true,"missingTargets":[]}
+{"chapter":2,"index":8,"id":"g10-ch2-ap","lang":"en","title":"Arithmetic progression: add the same difference","route":true,"missingTargets":[]}
+{"chapter":2,"index":9,"id":"g10-ch2-ap-nth","lang":"en","title":"Find any A.P. term without writing every term","route":true,"missingTargets":[]}
+{"chapter":2,"index":10,"id":"g10-ch2-ap-sum","lang":"en","title":"An A.P. sum pairs the first and last terms","route":true,"missingTargets":[]}
+{"chapter":2,"index":11,"id":"g10-ch2-gp","lang":"en","title":"Geometric progression: multiply by the same ratio","route":true,"missingTargets":[]}
+{"chapter":2,"index":12,"id":"g10-ch2-gp-sum","lang":"en","title":"Geometric series: a shortcut for repeated growth","route":true,"missingTargets":[]}
+{"chapter":2,"index":13,"id":"g10-ch2-gp-infinite","lang":"en","title":"When an infinite sum can be finite","route":true,"missingTargets":[]}
+{"chapter":2,"index":14,"id":"g10-ch2-special","lang":"en","title":"Special series: numbers, squares or cubes?","route":true,"missingTargets":[]}
+{"chapter":2,"index":0,"id":"g10-ch2-division","lang":"ta","title":"வகுத்தல்: குழுக்களும் மீதியும்","route":true,"missingTargets":[]}
+{"chapter":2,"index":1,"id":"g10-ch2-gcd","lang":"ta","title":"ஊகிக்காமல் மீ.பொ.வ காண்போம்","route":true,"missingTargets":[]}
+{"chapter":2,"index":2,"id":"g10-ch2-bezout","lang":"ta","title":"ஏன் பின்னோக்கிக் கணக்கிடுகிறோம்?","route":true,"missingTargets":[]}
+{"chapter":2,"index":3,"id":"g10-ch2-primes","lang":"ta","title":"பகா காரணிகள் ஒரு எண்ணின் தனித்த அடையாளம்","route":true,"missingTargets":[]}
+{"chapter":2,"index":4,"id":"g10-ch2-modulo","lang":"ta","title":"கடிகாரம் ஒரு எண் சுழற்சி","route":true,"missingTargets":[]}
+{"chapter":2,"index":5,"id":"g10-ch2-congruence","lang":"ta","title":"ஒரே மீதி என்றால் ஒருங்கிசைவு","route":true,"missingTargets":[]}
+{"chapter":2,"index":6,"id":"g10-ch2-sequence","lang":"ta","title":"தொடர்வரிசை என்பது வரிசைப்படுத்தப்பட்ட அமைப்பு","route":true,"missingTargets":[]}
+{"chapter":2,"index":7,"id":"g10-ch2-recursive","lang":"ta","title":"முந்தைய உறுப்புகளைப் பயன்படுத்தும் விதி","route":true,"missingTargets":[]}
+{"chapter":2,"index":8,"id":"g10-ch2-ap","lang":"ta","title":"கூட்டுத்தொடர்: ஒரே வேறுபாட்டைக் கூட்டுதல்","route":true,"missingTargets":[]}
+{"chapter":2,"index":9,"id":"g10-ch2-ap-nth","lang":"ta","title":"எழுதாமலே n-ஆவது கூட்டுத்தொடர் உறுப்பைக் காண்க","route":true,"missingTargets":[]}
+{"chapter":2,"index":10,"id":"g10-ch2-ap-sum","lang":"ta","title":"கூட்டுத்தொடர் தொகை: முதல், கடைசி உறுப்புகளை இணைத்தல்","route":true,"missingTargets":[]}
+{"chapter":2,"index":11,"id":"g10-ch2-gp","lang":"ta","title":"பெருக்குத்தொடர்: ஒரே விகிதத்தால் பெருக்குதல்","route":true,"missingTargets":[]}
+{"chapter":2,"index":12,"id":"g10-ch2-gp-sum","lang":"ta","title":"பெருக்குத்தொடர் தொகைக்கான சுருக்குவழி","route":true,"missingTargets":[]}
+{"chapter":2,"index":13,"id":"g10-ch2-gp-infinite","lang":"ta","title":"முடிவில்லாத தொகையும் முடிவுள்ள மதிப்பும்","route":true,"missingTargets":[]}
+{"chapter":2,"index":14,"id":"g10-ch2-special","lang":"ta","title":"சிறப்புத் தொடர்கள்: எண்கள், வர்க்கங்கள், கனங்கள்","route":true,"missingTargets":[]}
+{"chapter":3,"index":0,"id":"g10-ch3-linear-3vars","lang":"en","title":"Simultaneous linear equations in three variables","route":true,"missingTargets":[]}
+{"chapter":3,"index":1,"id":"g10-ch3-poly-gcd","lang":"en","title":"Polynomial GCD by Euclid's division","route":true,"missingTargets":[]}
+{"chapter":3,"index":2,"id":"g10-ch3-poly-lcm-law","lang":"en","title":"LCM of polynomials and LCM × GCD = f(x) × g(x)","route":true,"missingTargets":[]}
+{"chapter":3,"index":3,"id":"g10-ch3-rational-excluded","lang":"en","title":"Rational expressions: factor to reduce & excluded values","route":true,"missingTargets":[]}
+{"chapter":3,"index":4,"id":"g10-ch3-rational-ops","lang":"en","title":"Operations on rational expressions (+, −, ×, ÷)","route":true,"missingTargets":[]}
+{"chapter":3,"index":5,"id":"g10-ch3-poly-sqrt","lang":"en","title":"Square root of polynomials: factoring & division","route":true,"missingTargets":[]}
+{"chapter":3,"index":6,"id":"g10-ch3-quad-form","lang":"en","title":"Zeroes, roots, and forming a quadratic equation","route":true,"missingTargets":[]}
+{"chapter":3,"index":7,"id":"g10-ch3-quad-solve","lang":"en","title":"Solving quadratic equations: three methods","route":true,"missingTargets":[]}
+{"chapter":3,"index":8,"id":"g10-ch3-discriminant","lang":"en","title":"Nature of roots and the discriminant (Δ = b² − 4ac)","route":true,"missingTargets":[]}
+{"chapter":3,"index":9,"id":"g10-ch3-roots-coeff","lang":"en","title":"Relation between roots and coefficients","route":true,"missingTargets":[]}
+{"chapter":3,"index":10,"id":"g10-ch3-variations","lang":"en","title":"Graphs of direct and inverse variations","route":true,"missingTargets":[]}
+{"chapter":3,"index":11,"id":"g10-ch3-quad-graphs","lang":"en","title":"Quadratic graphs: parabolas & solving by intersection","route":true,"missingTargets":[]}
+{"chapter":3,"index":12,"id":"g10-ch3-matrix-types","lang":"en","title":"Order, elements, types & transpose of a matrix","route":true,"missingTargets":[]}
+{"chapter":3,"index":13,"id":"g10-ch3-matrix-ops","lang":"en","title":"Operations on matrices (+, −, scalar & multiplication)","route":true,"missingTargets":[]}
+{"chapter":3,"index":0,"id":"g10-ch3-linear-3vars","lang":"ta","title":"மூன்று மாறிகளில் அமைந்த நேரிய ஒருங்கமை சமன்பாடுகள்","route":true,"missingTargets":[]}
+{"chapter":3,"index":1,"id":"g10-ch3-poly-gcd","lang":"ta","title":"யூக்ளிடின் வகுத்தல் முறையில் பல்லுறுப்புக் கோவைகளின் மீ.பெ.வ","route":true,"missingTargets":[]}
+{"chapter":3,"index":2,"id":"g10-ch3-poly-lcm-law","lang":"ta","title":"பல்லுறுப்புக் கோவைகளின் மீ.சி.ம மற்றும் மீ.சி.ம × மீ.பெ.வ தொடர்பு","route":true,"missingTargets":[]}
+{"chapter":3,"index":3,"id":"g10-ch3-rational-excluded","lang":"ta","title":"விகிதமுறு கோவைகளைச் சுருக்குதலும் விலக்கப்பட்ட மதிப்பும்","route":true,"missingTargets":[]}
+{"chapter":3,"index":4,"id":"g10-ch3-rational-ops","lang":"ta","title":"விகிதமுறு கோவைகள் மீதான செயல்கள் (+, −, ×, ÷)","route":true,"missingTargets":[]}
+{"chapter":3,"index":5,"id":"g10-ch3-poly-sqrt","lang":"ta","title":"பல்லுறுப்புக் கோவையின் வர்க்கமூலம்: காரணி & வகுத்தல் முறை","route":true,"missingTargets":[]}
+{"chapter":3,"index":6,"id":"g10-ch3-quad-form","lang":"ta","title":"பூச்சியங்கள், மூலங்கள் மற்றும் இருபடிச் சமன்பாட்டை அமைத்தல்","route":true,"missingTargets":[]}
+{"chapter":3,"index":7,"id":"g10-ch3-quad-solve","lang":"ta","title":"இருபடிச் சமன்பாட்டைத் தீர்க்கும் மூன்று முறைகள்","route":true,"missingTargets":[]}
+{"chapter":3,"index":8,"id":"g10-ch3-discriminant","lang":"ta","title":"தன்மைக்காட்டி (Δ = b² − 4ac) மற்றும் மூலங்களின் தன்மை","route":true,"missingTargets":[]}
+{"chapter":3,"index":9,"id":"g10-ch3-roots-coeff","lang":"ta","title":"மூலங்களுக்கும் கெழுக்களுக்கும் இடையேயுள்ள தொடர்பு","route":true,"missingTargets":[]}
+{"chapter":3,"index":10,"id":"g10-ch3-variations","lang":"ta","title":"நேர் மற்றும் எதிர் மாறுபாடுகளின் வரைபடங்கள்","route":true,"missingTargets":[]}
+{"chapter":3,"index":11,"id":"g10-ch3-quad-graphs","lang":"ta","title":"இருபடிச் சமன்பாடுகளின் வரைபடங்கள்: பரவளையம் & வெட்டுக் கோடுகள்","route":true,"missingTargets":[]}
+{"chapter":3,"index":12,"id":"g10-ch3-matrix-types","lang":"ta","title":"அணியின் வரிசை, உறுப்புகள், வகைகள் மற்றும் நிரை நிரல் மாற்று அணி","route":true,"missingTargets":[]}
+{"chapter":3,"index":13,"id":"g10-ch3-matrix-ops","lang":"ta","title":"அணிகளின் மீதான செயல்கள் (+, −, திசையிலி & அணிப் பெருக்கல்)","route":true,"missingTargets":[]}
+{"chapter":4,"index":0,"id":"g10-ch4-similarity-vs-congruence","lang":"en","title":"Similarity vs congruence & scale factor","route":true,"missingTargets":[]}
+{"chapter":4,"index":1,"id":"g10-ch4-similarity-criteria","lang":"en","title":"Similarity criteria: AA, SAS, SSS (and why SSA fails)","route":true,"missingTargets":[]}
+{"chapter":4,"index":2,"id":"g10-ch4-similarity-results","lang":"en","title":"Right-triangle altitude, perimeter & area-squared ratios","route":true,"missingTargets":[]}
+{"chapter":4,"index":3,"id":"g10-ch4-similar-construction","lang":"en","title":"Constructing a similar triangle (scale factor m/n)","route":true,"missingTargets":[]}
+{"chapter":4,"index":4,"id":"g10-ch4-bpt-thales","lang":"en","title":"Basic Proportionality Theorem (Thales Theorem)","route":true,"missingTargets":[]}
+{"chapter":4,"index":5,"id":"g10-ch4-converse-bpt","lang":"en","title":"Converse of Basic Proportionality Theorem","route":true,"missingTargets":[]}
+{"chapter":4,"index":6,"id":"g10-ch4-angle-bisector","lang":"en","title":"Angle Bisector Theorem (Internal)","route":true,"missingTargets":[]}
+{"chapter":4,"index":7,"id":"g10-ch4-converse-abt","lang":"en","title":"Converse of Angle Bisector Theorem & triangle validity","route":true,"missingTargets":[]}
+{"chapter":4,"index":8,"id":"g10-ch4-triangle-construction","lang":"en","title":"Constructing a triangle from base, vertical angle & median / altitude / bisector","route":true,"missingTargets":[]}
+{"chapter":4,"index":9,"id":"g10-ch4-pythagoras","lang":"en","title":"Pythagoras Theorem (Baudhayana) & Converse","route":true,"missingTargets":[]}
+{"chapter":4,"index":10,"id":"g10-ch4-circles-tangents","lang":"en","title":"Circles, Tangents & Alternate Segment Theorem","route":true,"missingTargets":[]}
+{"chapter":4,"index":11,"id":"g10-ch4-concurrency","lang":"en","title":"Concurrency Theorems: Ceva's & Menelaus's Theorems","route":true,"missingTargets":[]}
+{"chapter":4,"index":0,"id":"g10-ch4-similarity-vs-congruence","lang":"ta","title":"வடிவொத்தவை vs சர்வசமம் மற்றும் அளவு விகிதம்","route":true,"missingTargets":[]}
+{"chapter":4,"index":1,"id":"g10-ch4-similarity-criteria","lang":"ta","title":"வடிவொத்த முக்கோண விதிகள்: AA, SAS, SSS (SSA ஏன் போதாது?)","route":true,"missingTargets":[]}
+{"chapter":4,"index":2,"id":"g10-ch4-similarity-results","lang":"ta","title":"செங்கோணக் குத்துயரம், சுற்றளவு மற்றும் பரப்பளவு வர்க்க விகிதம்","route":true,"missingTargets":[]}
+{"chapter":4,"index":3,"id":"g10-ch4-similar-construction","lang":"ta","title":"வடிவொத்த முக்கோணம் வரைதல் (அளவுக் காரணி m/n)","route":true,"missingTargets":[]}
+{"chapter":4,"index":4,"id":"g10-ch4-bpt-thales","lang":"ta","title":"அடிப்படை விகிதசமத் தேற்றம் (தேல்ஸ் தேற்றம்)","route":true,"missingTargets":[]}
+{"chapter":4,"index":5,"id":"g10-ch4-converse-bpt","lang":"ta","title":"அடிப்படை விகிதசமத் தேற்றத்தின் மறுதலை","route":true,"missingTargets":[]}
+{"chapter":4,"index":6,"id":"g10-ch4-angle-bisector","lang":"ta","title":"கோண இருசமவெட்டித் தேற்றம் (உட்புறம்)","route":true,"missingTargets":[]}
+{"chapter":4,"index":7,"id":"g10-ch4-converse-abt","lang":"ta","title":"கோண இருசமவெட்டித் தேற்றத்தின் மறுதலை","route":true,"missingTargets":[]}
+{"chapter":4,"index":8,"id":"g10-ch4-triangle-construction","lang":"ta","title":"அடிப்பக்கம், உச்சிக்கோணம் மற்றும் நடுக்கோடு/குத்துயரம்/இருசமவெட்டி கொண்டு முக்கோணம் வரைதல்","route":true,"missingTargets":[]}
+{"chapter":4,"index":9,"id":"g10-ch4-pythagoras","lang":"ta","title":"பிதாகரஸ் தேற்றம் (பௌதாயனர் தேற்றம்) & மறுதலை","route":true,"missingTargets":[]}
+{"chapter":4,"index":10,"id":"g10-ch4-circles-tangents","lang":"ta","title":"வட்டங்கள், தொடுகோடுகள் & ஒன்றுவிட்ட துண்டுத் தேற்றம்","route":true,"missingTargets":[]}
+{"chapter":4,"index":11,"id":"g10-ch4-concurrency","lang":"ta","title":"ஒருங்கிசைவுத் தேற்றங்கள்: சீவாஸ் & மெனிலாஸ் தேற்றங்கள்","route":true,"missingTargets":[]}
+{"chapter":5,"index":0,"id":"g10-ch5-distance-midpoint-centroid","lang":"en","title":"Distance, section, midpoint & centroid recall","route":true,"missingTargets":[]}
+{"chapter":5,"index":1,"id":"g10-ch5-area-triangle","lang":"en","title":"Area of a triangle from coordinates","route":true,"missingTargets":[]}
+{"chapter":5,"index":2,"id":"g10-ch5-collinearity","lang":"en","title":"Collinearity of three points","route":true,"missingTargets":[]}
+{"chapter":5,"index":3,"id":"g10-ch5-area-quadrilateral","lang":"en","title":"Area of a quadrilateral & vertex order","route":true,"missingTargets":[]}
+{"chapter":5,"index":4,"id":"g10-ch5-inclination-slope","lang":"en","title":"Inclination of a line & slope m = tan θ","route":true,"missingTargets":[]}
+{"chapter":5,"index":5,"id":"g10-ch5-parallel-perpendicular-slopes","lang":"en","title":"Slopes of parallel & perpendicular lines","route":true,"missingTargets":[]}
+{"chapter":5,"index":6,"id":"g10-ch5-axes-and-parallel-lines","lang":"en","title":"Equations of axes & lines parallel to axes","route":true,"missingTargets":[]}
+{"chapter":5,"index":7,"id":"g10-ch5-slope-intercept-form","lang":"en","title":"Slope-intercept form y = mx + c","route":true,"missingTargets":[]}
+{"chapter":5,"index":8,"id":"g10-ch5-point-slope-and-two-point","lang":"en","title":"Point-slope & two-point forms","route":true,"missingTargets":[]}
+{"chapter":5,"index":9,"id":"g10-ch5-intercept-form","lang":"en","title":"Intercept form x/a + y/b = 1","route":true,"missingTargets":[]}
+{"chapter":5,"index":10,"id":"g10-ch5-general-form","lang":"en","title":"General form ax + by + c = 0 (slope & intercepts)","route":true,"missingTargets":[]}
+{"chapter":5,"index":11,"id":"g10-ch5-parallel-perpendicular-general","lang":"en","title":"Parallel & perpendicular lines in general form","route":true,"missingTargets":[]}
+{"chapter":5,"index":0,"id":"g10-ch5-distance-midpoint-centroid","lang":"ta","title":"தொலைவு, பிரிவு, நடுப்புள்ளி மற்றும் நடுக்கோட்டு மையம்","route":true,"missingTargets":[]}
+{"chapter":5,"index":1,"id":"g10-ch5-area-triangle","lang":"ta","title":"ஆயத்தொலைவுகளால் அமையும் முக்கோணத்தின் பரப்பு","route":true,"missingTargets":[]}
+{"chapter":5,"index":2,"id":"g10-ch5-collinearity","lang":"ta","title":"மூன்று புள்ளிகள் ஒரே நேர்க்கோட்டில் அமைவதற்கான நிபந்தனை","route":true,"missingTargets":[]}
+{"chapter":5,"index":3,"id":"g10-ch5-area-quadrilateral","lang":"ta","title":"நாற்கரத்தின் பரப்பு மற்றும் முனை வரிசை","route":true,"missingTargets":[]}
+{"chapter":5,"index":4,"id":"g10-ch5-inclination-slope","lang":"ta","title":"கோட்டின் சாய்வுக் கோணம் மற்றும் சாய்வு m = tan θ","route":true,"missingTargets":[]}
+{"chapter":5,"index":5,"id":"g10-ch5-parallel-perpendicular-slopes","lang":"ta","title":"இணை மற்றும் செங்குத்துக் கோடுகளின் சாய்வுகள்","route":true,"missingTargets":[]}
+{"chapter":5,"index":6,"id":"g10-ch5-axes-and-parallel-lines","lang":"ta","title":"ஆய அச்சுகள் மற்றும் அச்சுகளுக்கு இணையான கோடுகள்","route":true,"missingTargets":[]}
+{"chapter":5,"index":7,"id":"g10-ch5-slope-intercept-form","lang":"ta","title":"சாய்வு–வெட்டுத்துண்டு வடிவம் y = mx + c","route":true,"missingTargets":[]}
+{"chapter":5,"index":8,"id":"g10-ch5-point-slope-and-two-point","lang":"ta","title":"புள்ளி–சாய்வு மற்றும் இரு புள்ளி வடிவங்கள்","route":true,"missingTargets":[]}
+{"chapter":5,"index":9,"id":"g10-ch5-intercept-form","lang":"ta","title":"வெட்டுத்துண்டு வடிவம் x/a + y/b = 1","route":true,"missingTargets":[]}
+{"chapter":5,"index":10,"id":"g10-ch5-general-form","lang":"ta","title":"நேர்க்கோட்டுச் சமன்பாட்டின் பொது வடிவம் ax + by + c = 0","route":true,"missingTargets":[]}
+{"chapter":5,"index":11,"id":"g10-ch5-parallel-perpendicular-general","lang":"ta","title":"பொது வடிவில் இணை மற்றும் செங்குத்துக் கோடுகள்","route":true,"missingTargets":[]}
+{"chapter":6,"index":0,"id":"g10-ch6-trig-ratios","lang":"en","title":"Six trigonometric ratios in a right triangle","route":true,"missingTargets":[]}
+{"chapter":6,"index":1,"id":"g10-ch6-quotient-reciprocal","lang":"en","title":"Quotient and reciprocal links between the six ratios","route":true,"missingTargets":[]}
+{"chapter":6,"index":2,"id":"g10-ch6-complementary-angles","lang":"en","title":"Trigonometric ratios of complementary angles (90° − θ)","route":true,"missingTargets":[]}
+{"chapter":6,"index":3,"id":"g10-ch6-standard-angles","lang":"en","title":"Exact ratios for standard angles 0°, 30°, 45°, 60°, 90°","route":true,"missingTargets":[]}
+{"chapter":6,"index":4,"id":"g10-ch6-identity-sin-cos","lang":"en","title":"First fundamental identity: sin²θ + cos²θ = 1","route":true,"missingTargets":[]}
+{"chapter":6,"index":5,"id":"g10-ch6-identity-sec-cosec","lang":"en","title":"Secant-tangent and cosecant-cotangent Pythagorean identities","route":true,"missingTargets":[]}
+{"chapter":6,"index":6,"id":"g10-ch6-proving-identities","lang":"en","title":"Toolkit for proving trigonometric identities","route":true,"missingTargets":[]}
+{"chapter":6,"index":7,"id":"g10-ch6-angle-elevation","lang":"en","title":"Line of sight, clinometer and angle of elevation","route":true,"missingTargets":[]}
+{"chapter":6,"index":8,"id":"g10-ch6-angle-depression","lang":"en","title":"Angle of depression and alternate interior angle equality","route":true,"missingTargets":[]}
+{"chapter":6,"index":9,"id":"g10-ch6-combined-elevation-depression","lang":"en","title":"Two-triangle heights and combined elevation & depression","route":true,"missingTargets":[]}
+{"chapter":6,"index":0,"id":"g10-ch6-trig-ratios","lang":"ta","title":"செங்கோண முக்கோணத்தில் ஆறு முக்கோணவியல் விகிதங்கள்","route":true,"missingTargets":[]}
+{"chapter":6,"index":1,"id":"g10-ch6-quotient-reciprocal","lang":"ta","title":"விகிதங்களுக்கு இடையேயான ஈவு மற்றும் தலைகீழ் தொடர்புகள்","route":true,"missingTargets":[]}
+{"chapter":6,"index":2,"id":"g10-ch6-complementary-angles","lang":"ta","title":"நிரப்புக் கோணங்களின் முக்கோணவியல் விகிதங்கள் (90° − θ)","route":true,"missingTargets":[]}
+{"chapter":6,"index":3,"id":"g10-ch6-standard-angles","lang":"ta","title":"0°, 30°, 45°, 60°, 90° சிறப்புக் கோணங்களின் துல்லிய விகிதங்கள்","route":true,"missingTargets":[]}
+{"chapter":6,"index":4,"id":"g10-ch6-identity-sin-cos","lang":"ta","title":"முதல் அடிப்படை முற்றொருமை: sin²θ + cos²θ = 1","route":true,"missingTargets":[]}
+{"chapter":6,"index":5,"id":"g10-ch6-identity-sec-cosec","lang":"ta","title":"sec²θ = 1 + tan²θ மற்றும் cosec²θ = 1 + cot²θ முற்றொருமைகள்","route":true,"missingTargets":[]}
+{"chapter":6,"index":6,"id":"g10-ch6-proving-identities","lang":"ta","title":"முக்கோணவியல் முற்றொருமைகளை நிரூபிப்பதற்கான வழிமுறைகள்","route":true,"missingTargets":[]}
+{"chapter":6,"index":7,"id":"g10-ch6-angle-elevation","lang":"ta","title":"பார்வைக்கோடு, சாய்வுமானி மற்றும் ஏற்றக்கோணம்","route":true,"missingTargets":[]}
+{"chapter":6,"index":8,"id":"g10-ch6-angle-depression","lang":"ta","title":"இறக்கக்கோணம் மற்றும் ஒன்றுவிட்ட உள்கோணங்களின் சமத்துவம்","route":true,"missingTargets":[]}
+{"chapter":6,"index":9,"id":"g10-ch6-combined-elevation-depression","lang":"ta","title":"இரு செங்கோண முக்கோணங்கள் — ஏற்றமும் இறக்கமும் இணைந்த கணக்குகள்","route":true,"missingTargets":[]}
+{"chapter":7,"index":0,"id":"g10-ch7-solids-and-units","lang":"en","title":"3D solids, surface area vs volume, and units","route":true,"missingTargets":[]}
+{"chapter":7,"index":1,"id":"g10-ch7-cylinder-surface-area","lang":"en","title":"Right circular & hollow cylinder surface area","route":true,"missingTargets":[]}
+{"chapter":7,"index":2,"id":"g10-ch7-cone-slant-surface","lang":"en","title":"Right circular cone: slant height and surface area","route":true,"missingTargets":[]}
+{"chapter":7,"index":3,"id":"g10-ch7-sphere-hemisphere-surface","lang":"en","title":"Sphere, hemisphere, and hollow hemisphere surface area","route":true,"missingTargets":[]}
+{"chapter":7,"index":4,"id":"g10-ch7-frustum-surface-volume","lang":"en","title":"Frustum of a cone: slant height, surface area, and volume","route":true,"missingTargets":[]}
+{"chapter":7,"index":5,"id":"g10-ch7-volumes-cylinder-cone","lang":"en","title":"Volumes of solid/hollow cylinders and cones, and scaling","route":true,"missingTargets":[]}
+{"chapter":7,"index":6,"id":"g10-ch7-volumes-sphere-hemisphere","lang":"en","title":"Volumes of solid and hollow spheres and hemispheres","route":true,"missingTargets":[]}
+{"chapter":7,"index":7,"id":"g10-ch7-combined-solids","lang":"en","title":"Combined solids: exposed surfaces vs total volume","route":true,"missingTargets":[]}
+{"chapter":7,"index":8,"id":"g10-ch7-conversion-volume-conservation","lang":"en","title":"Conversion of solids and flow with volume conservation","route":true,"missingTargets":[]}
+{"chapter":7,"index":0,"id":"g10-ch7-solids-and-units","lang":"ta","title":"திண்ம உருவங்கள், புறப்பரப்பு, கன அளவு மற்றும் அலகுகள்","route":true,"missingTargets":[]}
+{"chapter":7,"index":1,"id":"g10-ch7-cylinder-surface-area","lang":"ta","title":"நேர் வட்ட உருளை மற்றும் உள்ளீடற்ற உருளையின் புறப்பரப்பு","route":true,"missingTargets":[]}
+{"chapter":7,"index":2,"id":"g10-ch7-cone-slant-surface","lang":"ta","title":"நேர் வட்டக் கூம்பு: சாயுயரம் மற்றும் புறப்பரப்பு","route":true,"missingTargets":[]}
+{"chapter":7,"index":3,"id":"g10-ch7-sphere-hemisphere-surface","lang":"ta","title":"கோளம், அரைக்கோளம் மற்றும் உள்ளீடற்ற அரைக்கோளத்தின் புறப்பரப்பு","route":true,"missingTargets":[]}
+{"chapter":7,"index":4,"id":"g10-ch7-frustum-surface-volume","lang":"ta","title":"கூம்பின் இடைக்கண்டம்: சாயுயரம், புறப்பரப்பு மற்றும் கன அளவு","route":true,"missingTargets":[]}
+{"chapter":7,"index":5,"id":"g10-ch7-volumes-cylinder-cone","lang":"ta","title":"திண்ம, உள்ளீடற்ற உருளை மற்றும் கூம்பின் கன அளவுகளும் அளவு மாற்றமும்","route":true,"missingTargets":[]}
+{"chapter":7,"index":6,"id":"g10-ch7-volumes-sphere-hemisphere","lang":"ta","title":"திண்ம, உள்ளீடற்ற கோளம் மற்றும் அரைக்கோளத்தின் கன அளவுகள்","route":true,"missingTargets":[]}
+{"chapter":7,"index":7,"id":"g10-ch7-combined-solids","lang":"ta","title":"இணைந்த உருவங்கள்: புலப்படும் புறப்பரப்பு மற்றும் மொத்த கன அளவு","route":true,"missingTargets":[]}
+{"chapter":7,"index":8,"id":"g10-ch7-conversion-volume-conservation","lang":"ta","title":"கன அளவு மாறாமல் திண்ம உருமாற்றம் மற்றும் நீர்வரத்து","route":true,"missingTargets":[]}
+{"chapter":8,"index":0,"id":"g10-ch8-mean","lang":"en","title":"Arithmetic mean and frequency","route":true,"missingTargets":[]}
+{"chapter":8,"index":1,"id":"g10-ch8-range","lang":"en","title":"Dispersion, range and coefficient of range","route":true,"missingTargets":[]}
+{"chapter":8,"index":2,"id":"g10-ch8-deviations","lang":"en","title":"Deviations and squared deviations","route":true,"missingTargets":[]}
+{"chapter":8,"index":3,"id":"g10-ch8-variance","lang":"en","title":"Population variance","route":true,"missingTargets":[]}
+{"chapter":8,"index":4,"id":"g10-ch8-standard-deviation","lang":"en","title":"Standard deviation and changes of scale","route":true,"missingTargets":[]}
+{"chapter":8,"index":5,"id":"g10-ch8-ungrouped-methods","lang":"en","title":"Standard deviation methods for ungrouped data","route":true,"missingTargets":[]}
+{"chapter":8,"index":6,"id":"g10-ch8-grouped-data","lang":"en","title":"Standard deviation of frequency distributions","route":true,"missingTargets":[]}
+{"chapter":8,"index":7,"id":"g10-ch8-coefficient-of-variation","lang":"en","title":"Coefficient of variation and consistency","route":true,"missingTargets":[]}
+{"chapter":8,"index":8,"id":"g10-ch8-sample-space","lang":"en","title":"Random experiments and sample spaces","route":true,"missingTargets":[]}
+{"chapter":8,"index":9,"id":"g10-ch8-tree-diagrams","lang":"en","title":"Tree diagrams and ordered outcomes","route":true,"missingTargets":[]}
+{"chapter":8,"index":10,"id":"g10-ch8-event-types","lang":"en","title":"Events and their relationships","route":true,"missingTargets":[]}
+{"chapter":8,"index":11,"id":"g10-ch8-probability","lang":"en","title":"Probability of an event and its complement","route":true,"missingTargets":[]}
+{"chapter":8,"index":12,"id":"g10-ch8-event-algebra","lang":"en","title":"Union, intersection and “only”","route":true,"missingTargets":[]}
+{"chapter":8,"index":13,"id":"g10-ch8-addition-two","lang":"en","title":"Addition theorem for two events","route":true,"missingTargets":[]}
+{"chapter":8,"index":14,"id":"g10-ch8-addition-three","lang":"en","title":"Addition theorem for three events","route":true,"missingTargets":[]}
+{"chapter":8,"index":0,"id":"g10-ch8-mean","lang":"ta","title":"கூட்டுச் சராசரியும் நிகழ்வெண்ணும்","route":true,"missingTargets":[]}
+{"chapter":8,"index":1,"id":"g10-ch8-range","lang":"ta","title":"பரவல், வீச்சு மற்றும் வீச்சுக்கெழு","route":true,"missingTargets":[]}
+{"chapter":8,"index":2,"id":"g10-ch8-deviations","lang":"ta","title":"விலக்கங்களும் விலக்க வர்க்கங்களும்","route":true,"missingTargets":[]}
+{"chapter":8,"index":3,"id":"g10-ch8-variance","lang":"ta","title":"விலக்க வர்க்கச் சராசரி","route":true,"missingTargets":[]}
+{"chapter":8,"index":4,"id":"g10-ch8-standard-deviation","lang":"ta","title":"திட்ட விலக்கமும் அளவுமாற்றமும்","route":true,"missingTargets":[]}
+{"chapter":8,"index":5,"id":"g10-ch8-ungrouped-methods","lang":"ta","title":"தொகுக்கப்படாத தரவுக்கான திட்ட விலக்க முறைகள்","route":true,"missingTargets":[]}
+{"chapter":8,"index":6,"id":"g10-ch8-grouped-data","lang":"ta","title":"நிகழ்வெண் பரவல்களின் திட்ட விலக்கம்","route":true,"missingTargets":[]}
+{"chapter":8,"index":7,"id":"g10-ch8-coefficient-of-variation","lang":"ta","title":"மாறுபாட்டுக் கெழுவும் நிலைத்தன்மையும்","route":true,"missingTargets":[]}
+{"chapter":8,"index":8,"id":"g10-ch8-sample-space","lang":"ta","title":"சமவாய்ப்புச் சோதனைகளும் கூறுவெளிகளும்","route":true,"missingTargets":[]}
+{"chapter":8,"index":9,"id":"g10-ch8-tree-diagrams","lang":"ta","title":"மர வரைபடங்களும் வரிசையான விளைவுகளும்","route":true,"missingTargets":[]}
+{"chapter":8,"index":10,"id":"g10-ch8-event-types","lang":"ta","title":"நிகழ்ச்சிகளும் அவற்றின் தொடர்புகளும்","route":true,"missingTargets":[]}
+{"chapter":8,"index":11,"id":"g10-ch8-probability","lang":"ta","title":"ஒரு நிகழ்ச்சியின் நிகழ்தகவும் அதன் நிரப்பும்","route":true,"missingTargets":[]}
+{"chapter":8,"index":12,"id":"g10-ch8-event-algebra","lang":"ta","title":"சேர்ப்பு, வெட்டு மற்றும் “மட்டும்”","route":true,"missingTargets":[]}
+{"chapter":8,"index":13,"id":"g10-ch8-addition-two","lang":"ta","title":"இரு நிகழ்ச்சிகளுக்கான கூட்டல் தேற்றம்","route":true,"missingTargets":[]}
+{"chapter":8,"index":14,"id":"g10-ch8-addition-three","lang":"ta","title":"மூன்று நிகழ்ச்சிகளுக்கான கூட்டல் தேற்றம்","route":true,"missingTargets":[]}

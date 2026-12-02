@@ -243,8 +243,8 @@ const entries = [
       "display": true
     },
     "figureSrc": "assets/grade10-ch6/ex6-4-q2.svg",
-    "figureAlt": { "en": "Observer on ship deck 40 m above sea sees top of hill at 60 degrees elevation and base of hill at 30 degrees depression.", "ta": "50 மீ உயர மரமும் கட்டடமும் கொண்ட ஏற்ற-இறக்கக்கோணப் படம்." },
-    "figureCaption": { "en": "Ship and hill diagram for Exercise 6.4 Q2", "ta": "மரமும் கட்டடமும் — 60°, 30° கோணப் படம்" },
+    "figureAlt": { "en": "Observer on ship deck 40 m above sea sees top of hill at 60 degrees elevation and base of hill at 30 degrees depression.", "ta": "நீர்மட்டத்திலிருந்து 40 மீ உயரமுள்ள கப்பல் தளத்திலிருந்து குன்றின் உச்சிக்கான ஏற்றக்கோணம் 60°. அதே இடத்திலிருந்து குன்றின் அடிக்கான இறக்கக்கோணம் 30°." },
+    "figureCaption": { "en": "Ship and hill diagram for Exercise 6.4 Q2", "ta": "கப்பல் தளத்திலிருந்து குன்றின் உச்சியையும் அடியையும் பார்த்தல்" },
     "kind": "textbook",
     "edition": "2025",
     "source": "https://drive.google.com/file/d/13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of/view",
@@ -1113,8 +1113,8 @@ const entries = [
       "display": true
     },
     "figureSrc": "assets/grade10-ch6/ex6-4-q6.svg",
-    "figureAlt": { "en": "Villager B lies horizontally 8 km from A at depression 20 degrees from A, and 12 km from C at elevation 30 degrees to C.", "ta": "கலங்கரை விளக்கத்தின் இரு பக்கங்களில் உள்ள கப்பல்களுக்கான இறக்கக்கோணப் படம்." },
-    "figureCaption": { "en": "Three villagers across valley diagram for Exercise 6.4 Q6", "ta": "கலங்கரை விளக்கமும் இரண்டு கப்பல்களும் — 45°, 30° படம்" },
+    "figureAlt": { "en": "Villager B lies horizontally 8 km from A at depression 20 degrees from A, and 12 km from C at elevation 30 degrees to C.", "ta": "பள்ளத்தாக்கில் A, B ஆகியோருக்கிடையிலான கிடைமட்டத் தொலைவு 8 கி.மீ. A-இலிருந்து B-க்கான இறக்கக்கோணம் 20°. B, C ஆகியோருக்கிடையிலான கிடைமட்டத் தொலைவு 12 கி.மீ. B-இலிருந்து C-க்கான ஏற்றக்கோணம் 30°." },
+    "figureCaption": { "en": "Three villagers across valley diagram for Exercise 6.4 Q6", "ta": "பள்ளத்தாக்கில் A, B, C ஆகிய மூவரின் நிலைகள்" },
     "kind": "textbook",
     "edition": "2025",
     "source": "https://drive.google.com/file/d/13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of/view",
@@ -1399,8 +1399,8 @@ const entries = [
       "display": true
     },
     "figureSrc": "assets/grade10-ch6/ex6-4-q6.svg",
-    "figureAlt": { "en": "Villager B lies horizontally 8 km from A at depression 20 degrees from A, and 12 km from C at elevation 30 degrees to C.", "ta": "கலங்கரை விளக்கத்தின் இரு பக்கங்களில் உள்ள கப்பல்களுக்கான இறக்கக்கோணப் படம்." },
-    "figureCaption": { "en": "Three villagers across valley diagram for Exercise 6.4 Q6", "ta": "கலங்கரை விளக்கமும் இரண்டு கப்பல்களும் — 45°, 30° படம்" },
+    "figureAlt": { "en": "Villager B lies horizontally 8 km from A at depression 20 degrees from A, and 12 km from C at elevation 30 degrees to C.", "ta": "பள்ளத்தாக்கில் A, B ஆகியோருக்கிடையிலான கிடைமட்டத் தொலைவு 8 கி.மீ. A-இலிருந்து B-க்கான இறக்கக்கோணம் 20°. B, C ஆகியோருக்கிடையிலான கிடைமட்டத் தொலைவு 12 கி.மீ. B-இலிருந்து C-க்கான ஏற்றக்கோணம் 30°." },
+    "figureCaption": { "en": "Three villagers across valley diagram for Exercise 6.4 Q6", "ta": "பள்ளத்தாக்கில் A, B, C ஆகிய மூவரின் நிலைகள்" },
     "kind": "textbook",
     "edition": "2025",
     "source": "https://drive.google.com/file/d/13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of/view",

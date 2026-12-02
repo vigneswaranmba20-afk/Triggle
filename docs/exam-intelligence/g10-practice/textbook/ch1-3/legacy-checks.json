@@ -1,0 +1,78 @@
+[
+  {
+    "command": "node site/tools/test_grade10_ch1_complete.cjs",
+    "exitCode": 0
+  },
+  {
+    "command": "node site/tools/test_g10_ch1_chatgpt_math.cjs",
+    "exitCode": 0
+  },
+  {
+    "command": "node docs/curriculum/grade-10/ex2-2-independent-arithmetic-checks.cjs",
+    "exitCode": 0
+  },
+  {
+    "command": "node site/tools/test_g10_ch2_ex2_2_release.cjs",
+    "exitCode": 0
+  },
+  {
+    "command": "node site/tools/test_g10_ch2_ex2_3_modular.cjs",
+    "exitCode": 0
+  },
+  {
+    "command": "node site/tools/test_g10_ch2_ex2_4_staging.cjs",
+    "exitCode": 0
+  },
+  {
+    "command": "node site/tools/test_g10_ch2_unit_and_ex31_release.cjs",
+    "exitCode": 0
+  },
+  {
+    "command": "python docs/curriculum/grade-10/tests/verify_algebra_source.py",
+    "exitCode": 0
+  },
+  {
+    "command": "node site/tools/test_g10_ch2_ex2_5_release.cjs",
+    "exitCode": 0
+  },
+  {
+    "command": "node site/tools/test_g10_ch2_ex2_6_release.cjs",
+    "exitCode": 0
+  },
+  {
+    "command": "node site/tools/test_g10_ch2_ex2_7_release.cjs",
+    "exitCode": 0
+  },
+  {
+    "command": "node site/tools/test_g10_ch2_ex2_8_release.cjs",
+    "exitCode": 0
+  },
+  {
+    "command": "node site/tools/test_g10_ch2_ex2_9_release.cjs",
+    "exitCode": 0
+  },
+  {
+    "command": "node site/tools/test_g10_ch3_final_release.cjs",
+    "exitCode": 0
+  },
+  {
+    "command": "node site/tools/test_g10_ch3_ex313_to_314_release.cjs",
+    "exitCode": 0
+  },
+  {
+    "command": "node site/tools/test_g10_ch3_ex32_to_36_release.cjs",
+    "exitCode": 0
+  },
+  {
+    "command": "node site/tools/test_g10_ch3_ex310_to_312_release.cjs",
+    "exitCode": 0
+  },
+  {
+    "command": "node site/tools/test_g10_ch3_ex315_release.cjs",
+    "exitCode": 0
+  },
+  {
+    "command": "node site/tools/test_g10_ch3_ex37_to_39_release.cjs",
+    "exitCode": 0
+  }
+]

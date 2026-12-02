@@ -69,7 +69,8 @@ for(const p of manifest.records){
 const q7=g.items.find(x=>x.id===ids[1]);assert.ok(q7.answerMath.latex.includes('\\sqrt5'),'Q7 answer must preserve square-root sign');
 const q10=g.items.find(x=>x.id===ids[4]);assert.ok(q10.figureSrc.endsWith('/ex7-1-q10.svg'),'lampshade source figure aid');
 assert.ok(q10.figureAlt.en.length>90);
-assert.match(q10.steps.at(-1).en,/one-paise difference/,'teach 2025 textbook rounding caveat');
+assert.match(q10.steps.at(-1).en,/1357\.72/,'explain the printed key');
+assert.match(q10.answerMath.fallback,/432π.*1357\.71/,'use the exact area before rounding the cost');
 const svg=read('site/'+q10.figureSrc);
 assert.match(svg,/<svg\s/);assert.match(svg,/<title\b/);assert.match(svg,/<desc\b/);
 assert.ok(!/<script\b/i.test(svg),'no executable script in SVG');

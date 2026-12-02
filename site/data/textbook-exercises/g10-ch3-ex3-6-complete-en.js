@@ -49,14 +49,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Since both rational expressions have the same denominator (x − 2), add their numerators over the common denominator (x − 2).",
+        "en": "Since both rational expressions have the same denominator (x − 2), add their numerators over the common denominator (x − 2). The original denominators require x ≠ 2.",
         "eq": "[x(x + 1) + x(1 − x)] / (x − 2) = (x² + x + x − x²) / (x − 2)",
         "math": {
           "latex": "\\dfrac{x(x+1)+x(1-x)}{x-2}=\\dfrac{x^2+x+x-x^2}{x-2}",
           "fallback": "[x(x + 1) + x(1 − x)] / (x − 2) = (x² + x + x − x²) / (x − 2)",
           "display": true
         },
-        "ta": "இரண்டு பின்னங்களுக்கும் ஒரே பகுதி x − 2 என்பதால், பகுதியை மாற்றாமல் தொகுதிகளைக் கூட்டுக."
+        "ta": "இரண்டு பின்னங்களுக்கும் ஒரே பகுதி x − 2 என்பதால், பகுதியை மாற்றாமல் தொகுதிகளைக் கூட்டுக. மூலக் கோவையின் பகுதிகள் பூச்சியமாகக் கூடாது என்பதால் x ≠ 2."
       },
       {
         "en": "Combine like terms in the numerator (x² − x² = 0 and x + x = 2x). Therefore, the simplified expression is 2x/(x − 2).",
@@ -123,14 +123,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Take the LCM of the denominators (x + 3)(x − 2) and combine the numerators.",
+        "en": "Take the LCM of the denominators (x + 3)(x − 2) and combine the numerators. The original denominators require x ≠ −3, 2.",
         "eq": "[(x + 2)(x − 2) + (x − 1)(x + 3)] / [(x + 3)(x − 2)]",
         "math": {
           "latex": "\\dfrac{(x+2)(x-2)+(x-1)(x+3)}{(x+3)(x-2)}",
           "fallback": "[(x + 2)(x − 2) + (x − 1)(x + 3)] / [(x + 3)(x − 2)]",
           "display": true
         },
-        "ta": "பகுதிகளின் மீ.சி.ம. (x + 3)(x − 2). இரு பின்னங்களையும் இப்பொதுப் பகுதிக்கு மாற்றித் தொகுதிகளைக் கூட்டுக."
+        "ta": "பகுதிகளின் மீ.சி.ம. (x + 3)(x − 2). இரு பின்னங்களையும் இப்பொதுப் பகுதிக்கு மாற்றித் தொகுதிகளைக் கூட்டுக. மூலக் கோவையின் பகுதிகள் பூச்சியமாகக் கூடாது என்பதால் x ≠ −3, 2."
       },
       {
         "en": "Expand both products in the numerator: (x + 2)(x − 2) = x² − 4 and (x − 1)(x + 3) = x² + 2x − 3, then collect like terms. Therefore, the simplified expression is (2x² + 2x − 7)/[(x + 3)(x − 2)].",
@@ -197,14 +197,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Since y − x = −(x − y), rewrite the second fraction with denominator (x − y) by changing the plus sign to a minus sign.",
+        "en": "Since y − x = −(x − y), rewrite the second fraction with denominator (x − y) by changing the plus sign to a minus sign. The original denominators require x ≠ y.",
         "eq": "x³/(x − y) − y³/(x − y) = (x³ − y³)/(x − y)",
         "math": {
           "latex": "\\dfrac{x^3}{x-y}-\\dfrac{y^3}{x-y}=\\dfrac{x^3-y^3}{x-y}",
           "fallback": "x³/(x − y) − y³/(x − y) = (x³ − y³)/(x − y)",
           "display": true
         },
-        "ta": "y − x = −(x − y) என்பதால் இரண்டாவது பின்னத்தின் குறியை மாற்றி ஒரே பகுதிக்கு எழுதுக."
+        "ta": "y − x = −(x − y) என்பதால் இரண்டாவது பின்னத்தின் குறியை மாற்றி ஒரே பகுதிக்கு எழுதுக. மூலக் கோவையின் பகுதிகள் பூச்சியமாகக் கூடாது என்பதால் x ≠ y."
       },
       {
         "en": "Factorize x³ − y³ as (x − y)(x² + xy + y²) and cancel the common factor (x − y). Therefore, the simplified expression is x² + xy + y².",
@@ -271,14 +271,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Expand (2x + 1)(x − 2) = 2x² − 3x − 2 and subtract the second numerator (2x² − 5x + 2) over the common denominator (x − 4).",
+        "en": "Expand (2x + 1)(x − 2) = 2x² − 3x − 2 and subtract the second numerator (2x² − 5x + 2) over the common denominator (x − 4). The original denominators require x ≠ 4.",
         "eq": "[(2x² − 3x − 2) − (2x² − 5x + 2)] / (x − 4) = (2x − 4)/(x − 4)",
         "math": {
           "latex": "\\dfrac{(2x^2-3x-2)-(2x^2-5x+2)}{x-4}=\\dfrac{2x-4}{x-4}",
           "fallback": "[(2x² − 3x − 2) − (2x² − 5x + 2)] / (x − 4) = (2x − 4)/(x − 4)",
           "display": true
         },
-        "ta": "முதல் தொகுதியை விரிவாக்கிப் பொதுப் பகுதி x − 4 மீது இரண்டாவது தொகுதியைக் கழிக்க. கழிக்கப்படும் தொகுதியின் எல்லா உறுப்புகளின் குறிகளையும் மாற்றுக."
+        "ta": "முதல் தொகுதியை விரிவாக்கிப் பொதுப் பகுதி x − 4 மீது இரண்டாவது தொகுதியைக் கழிக்க. கழிக்கப்படும் தொகுதியின் எல்லா உறுப்புகளின் குறிகளையும் மாற்றுக. மூலக் கோவையின் பகுதிகள் பூச்சியமாகக் கூடாது என்பதால் x ≠ 4."
       },
       {
         "en": "Factor out 2 from the numerator 2x − 4. Therefore, the simplified expression is 2(x − 2)/(x − 4).",
@@ -345,14 +345,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Factorize x² − 1 as (x − 1)(x + 1) so that the common denominator is (x − 1)(x + 1).",
+        "en": "Factorize x² − 1 as (x − 1)(x + 1) so that the common denominator is (x − 1)(x + 1). The original denominators require x ≠ −1, 1.",
         "eq": "[4x − (x + 1)²] / [(x − 1)(x + 1)] = [4x − (x² + 2x + 1)] / [(x − 1)(x + 1)]",
         "math": {
           "latex": "\\dfrac{4x-(x+1)^2}{(x-1)(x+1)}=\\dfrac{4x-(x^2+2x+1)}{(x-1)(x+1)}",
           "fallback": "[4x − (x + 1)²] / [(x − 1)(x + 1)] = [4x − (x² + 2x + 1)] / [(x − 1)(x + 1)]",
           "display": true
         },
-        "ta": "x² − 1 ஐ (x − 1)(x + 1) எனக் காரணிப்படுத்தி இரண்டாவது பின்னத்தை அதே பகுதிக்கு மாற்றுக."
+        "ta": "x² − 1 ஐ (x − 1)(x + 1) எனக் காரணிப்படுத்தி இரண்டாவது பின்னத்தை அதே பகுதிக்கு மாற்றுக. மூலக் கோவையின் பகுதிகள் பூச்சியமாகக் கூடாது என்பதால் x ≠ −1, 1."
       },
       {
         "en": "Simplify the numerator to −x² + 2x − 1 = −(x − 1)² and cancel (x − 1). Therefore, the simplified expression is (1 − x)/(1 + x).",
@@ -431,14 +431,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Write the subtraction with common denominator (x² + 2)² by multiplying the numerator and denominator of 1/(x² + 2) by (x² + 2).",
+        "en": "Write the subtraction with common denominator (x² + 2)² by multiplying the numerator and denominator of 1/(x² + 2) by (x² + 2). For every real x, x² + 2 is positive, so the denominators never vanish.",
         "eq": "(2x³ + x² + 3)/(x² + 2)² − 1/(x² + 2) = [(2x³ + x² + 3) − (x² + 2)] / (x² + 2)²",
         "math": {
           "latex": "\\dfrac{2x^3+x^2+3}{(x^2+2)^2}-\\dfrac{1}{x^2+2}=\\dfrac{(2x^3+x^2+3)-(x^2+2)}{(x^2+2)^2}",
           "fallback": "(2x³ + x² + 3)/(x² + 2)² − 1/(x² + 2) = [(2x³ + x² + 3) − (x² + 2)] / (x² + 2)²",
           "display": true
         },
-        "ta": "கழிக்க வேண்டிய பின்னத்தின் தொகுதியையும் பகுதியையும் x² + 2 ஆல் பெருக்கி, பொதுப் பகுதி (x² + 2)² ஐப் பெறுக."
+        "ta": "கழிக்க வேண்டிய பின்னத்தின் தொகுதியையும் பகுதியையும் x² + 2 ஆல் பெருக்கி, பொதுப் பகுதி (x² + 2)² ஐப் பெறுக. எந்த மெய்யெண் x-க்கும் x² + 2 நேர்மமாக இருப்பதால் பகுதி எப்போதும் பூச்சியமாகாது."
       },
       {
         "en": "Combine like terms in the numerator (x² − x² = 0 and 3 − 2 = 1). Therefore, the result is (2x³ + 1)/(x² + 2)².",
@@ -517,14 +517,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Let P be the required rational expression. Then P = (x² + 6x + 8)/(x³ + 8) − 3/(x² − 2x + 4). First simplify (x² + 6x + 8)/(x³ + 8) by factorizing the numerator as (x + 2)(x + 4) and the denominator as (x + 2)(x² − 2x + 4).",
+        "en": "Let P be the required rational expression. Then P = (x² + 6x + 8)/(x³ + 8) − 3/(x² − 2x + 4). First simplify (x² + 6x + 8)/(x³ + 8) by factorizing the numerator as (x + 2)(x + 4) and the denominator as (x + 2)(x² − 2x + 4). The original denominators require x ≠ −2.",
         "eq": "(x² + 6x + 8)/(x³ + 8) = [(x + 2)(x + 4)] / [(x + 2)(x² − 2x + 4)] = (x + 4)/(x² − 2x + 4)",
         "math": {
           "latex": "\\dfrac{x^2+6x+8}{x^3+8}=\\dfrac{(x+2)(x+4)}{(x+2)(x^2-2x+4)}=\\dfrac{x+4}{x^2-2x+4}",
           "fallback": "(x² + 6x + 8)/(x³ + 8) = [(x + 2)(x + 4)] / [(x + 2)(x² − 2x + 4)] = (x + 4)/(x² − 2x + 4)",
           "display": true
         },
-        "ta": "தேவையான கோவையை P என்க. முதல் கோவையிலிருந்து கொடுக்கப்பட்ட விடையைக் கழித்தால் P கிடைக்கும். முதல் கோவையின் தொகுதி, பகுதியைக் காரணிப்படுத்தி x + 2 ஐ நீக்குக."
+        "ta": "தேவையான கோவையை P என்க. முதல் கோவையிலிருந்து கொடுக்கப்பட்ட விடையைக் கழித்தால் P கிடைக்கும். முதல் கோவையின் தொகுதி, பகுதியைக் காரணிப்படுத்தி x + 2 ஐ நீக்குக. மூலக் கோவையின் பகுதிகள் பூச்சியமாகக் கூடாது என்பதால் x ≠ −2."
       },
       {
         "en": "Subtract 3/(x² − 2x + 4) from (x + 4)/(x² − 2x + 4) over the common denominator x² − 2x + 4. Therefore, the required rational expression is (x + 1)/(x² − 2x + 4).",
@@ -603,14 +603,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "First simplify the algebraic expression 1/(A − B) − 2B/(A² − B²) using A² − B² = (A − B)(A + B).",
+        "en": "First simplify the algebraic expression 1/(A − B) − 2B/(A² − B²) using A² − B² = (A − B)(A + B). The original denominators and every expression used as a divisor must be nonzero. This requires x ≠ −1/2, 1/2, 0.",
         "eq": "1/(A − B) − 2B/[(A − B)(A + B)] = (A + B − 2B)/[(A − B)(A + B)] = (A − B)/[(A − B)(A + B)] = 1/(A + B)",
         "math": {
           "latex": "\\dfrac{1}{A-B}-\\dfrac{2B}{(A-B)(A+B)}=\\dfrac{A+B-2B}{(A-B)(A+B)}=\\dfrac{A-B}{(A-B)(A+B)}=\\dfrac{1}{A+B}",
           "fallback": "1/(A − B) − 2B/[(A − B)(A + B)] = (A + B − 2B)/[(A − B)(A + B)] = (A − B)/[(A − B)(A + B)] = 1/(A + B)",
           "display": true
         },
-        "ta": "A² − B² ஐ (A − B)(A + B) எனக் காரணிப்படுத்தி, கொடுக்கப்பட்ட வேறுபாட்டைப் பொதுப் பகுதிக்கு மாற்றிச் சுருக்குக."
+        "ta": "A² − B² ஐ (A − B)(A + B) எனக் காரணிப்படுத்தி, கொடுக்கப்பட்ட வேறுபாட்டைப் பொதுப் பகுதிக்கு மாற்றிச் சுருக்குக. மூலக் கோவையின் பகுதிகளும் வகுக்கும் கோவைகளும் பூச்சியமாகக் கூடாது. எனவே x ≠ −1/2, 1/2, 0."
       },
       {
         "en": "Compute A + B by adding (2x + 1)/(2x − 1) and (2x − 1)/(2x + 1) over the common denominator (2x − 1)(2x + 1) = 4x² − 1.",
@@ -699,14 +699,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Evaluate A + B, A − B, and A ÷ B from A = x/(x + 1) and B = 1/(x + 1).",
+        "en": "Evaluate A + B, A − B, and A ÷ B from A = x/(x + 1) and B = 1/(x + 1). The original denominators and every expression used as a divisor must be nonzero. This requires x ≠ −1, 0.",
         "eq": "A + B = (x + 1)/(x + 1) = 1; A − B = (x − 1)/(x + 1); A ÷ B = [x/(x + 1)] × [(x + 1)/1] = x",
         "math": {
           "latex": "A+B=\\dfrac{x+1}{x+1}=1,\\quad A-B=\\dfrac{x-1}{x+1},\\quad A\\div B=\\dfrac{x}{x+1}\\times\\dfrac{x+1}{1}=x",
           "fallback": "A + B = (x + 1)/(x + 1) = 1; A − B = (x − 1)/(x + 1); A ÷ B = [x/(x + 1)] × [(x + 1)/1] = x",
           "display": true
         },
-        "ta": "A மற்றும் B இன் மதிப்புகளைப் பயன்படுத்தி அவற்றின் கூட்டுத்தொகை, வேறுபாடு மற்றும் ஈவைக் காண்க."
+        "ta": "A மற்றும் B இன் மதிப்புகளைப் பயன்படுத்தி அவற்றின் கூட்டுத்தொகை, வேறுபாடு மற்றும் ஈவைக் காண்க. மூலக் கோவையின் பகுதிகளும் வகுக்கும் கோவைகளும் பூச்சியமாகக் கூடாது. எனவே x ≠ −1, 0."
       },
       {
         "en": "Compute the numerator (A + B)² + (A − B)² by adding 1² and [(x − 1)/(x + 1)]² over (x + 1)².",

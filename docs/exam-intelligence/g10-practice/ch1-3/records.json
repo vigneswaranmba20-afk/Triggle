@@ -1,0 +1,3019 @@
+{
+  "tn-g10-2024-q05": {
+    "question": {
+      "en": "Which of the following should be added to make {{0}} a perfect square?",
+      "ta": "{{0}}-ஐ முழு வர்க்கமாக மாற்ற பின்வருவனவற்றுள் எதைக் கூட்ட வேண்டும்?",
+      "notation": [
+        {
+          "latex": "x^4+64",
+          "fallback": "x⁴+64"
+        }
+      ],
+      "hint": {
+        "en": "Identify the two squares in the expression.",
+        "ta": "கோவையில் உள்ள இரு வர்க்கங்களைக் கண்டறிக."
+      },
+      "options": [
+        {
+          "latex": "4x^2",
+          "fallback": "4x²"
+        },
+        {
+          "latex": "16x^2",
+          "fallback": "16x²"
+        },
+        {
+          "latex": "8x^2",
+          "fallback": "8x²"
+        },
+        {
+          "latex": "-8x^2",
+          "fallback": "-8x²"
+        }
+      ],
+      "correctOption": 1
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The given terms are the squares of x² and 8. The square of their sum also contains twice their product.",
+            "ta": "கொடுக்கப்பட்ட உறுப்புகள் x² மற்றும் 8-இன் வர்க்கங்கள். அவற்றின் கூட்டலின் வர்க்கத்தில் அவற்றின் பெருக்கற்பலனின் இருமடங்கும் இடம்பெறும்."
+          },
+          "math": {
+            "latex": "(x^2+8)^2=x^4+16x^2+64",
+            "fallback": "(x²+8)²=x⁴+16x²+64"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "16x^2",
+        "fallback": "16x²"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 18,
+      "printedPage": 2,
+      "sourceUrl": "https://tnegadge.s3.amazonaws.com/notification/questbank/1713432060.pdf",
+      "sha256": "c2680b512807e159d8b612fe07e4eb323fe82756531f8598c02512a3e7bf2767",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Expand the binomial and compare its middle coefficient with each option."
+    }
+  },
+  "tn-g10-2024-q06": {
+    "question": {
+      "en": "Graph of a linear equation is a ________.",
+      "ta": "ஒரு நேரிய சமன்பாட்டின் வரைபடம் ஒரு ________ ஆகும்.",
+      "notation": [],
+      "hint": {
+        "en": "Think of the slope of a linear equation.",
+        "ta": "ஒரு நேரிய சமன்பாட்டின் சாய்வைக் கவனிக்க."
+      },
+      "options": [
+        {
+          "en": "straight line",
+          "ta": "நேர்க்கோடு"
+        },
+        {
+          "en": "circle",
+          "ta": "வட்டம்"
+        },
+        {
+          "en": "parabola",
+          "ta": "பரவளையம்"
+        },
+        {
+          "en": "hyperbola",
+          "ta": "அதிபரவளையம்"
+        }
+      ],
+      "correctOption": 0
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "For a linear equation, if b is nonzero the slope is constant. If b is zero, x is constant and the line is vertical.",
+            "ta": "ஒரு நேரிய சமன்பாட்டில் b பூச்சியமற்றது எனில் சாய்வு மாறாது. b பூச்சியம் எனில் x மாறிலியாக இருப்பதால் ஒரு செங்குத்துக் கோடு கிடைக்கும்."
+          },
+          "math": {
+            "latex": "ax+by=c,\\quad(a,b)\\ne(0,0)",
+            "fallback": "ax+by=c, (a,b)≠(0,0)"
+          }
+        }
+      ],
+      "answer": {
+        "en": "straight line",
+        "ta": "நேர்க்கோடு"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 19,
+      "printedPage": 3,
+      "sourceUrl": "https://tnegadge.s3.amazonaws.com/notification/questbank/1713432060.pdf",
+      "sha256": "c2680b512807e159d8b612fe07e4eb323fe82756531f8598c02512a3e7bf2767",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Solve for y if b ≠ 0, or for x if b = 0; both loci are straight lines."
+    }
+  },
+  "tn-g10-2025-q02": {
+    "question": {
+      "en": "Let {{0}} and {{1}}, then the total number of functions that exist from B to A is :",
+      "ta": "{{0}} மற்றும் {{1}} எனில் B-லிருந்து A-க்கு வரையறுக்கப்பட்ட சார்புகளின் மொத்த எண்ணிக்கை :",
+      "notation": [
+        {
+          "latex": "n(A)=m",
+          "fallback": "n(A)=m"
+        },
+        {
+          "latex": "n(B)=n",
+          "fallback": "n(B)=n"
+        }
+      ],
+      "hint": {
+        "en": "Which set supplies the inputs?",
+        "ta": "எந்தக் கணத்தின் உறுப்புகள் உள்ளீடுகளாகின்றன?"
+      },
+      "options": [
+        {
+          "latex": "m^n",
+          "fallback": "mⁿ"
+        },
+        {
+          "latex": "n^m",
+          "fallback": "nᵐ"
+        },
+        {
+          "latex": "2^{mn}-1",
+          "fallback": "2^(mn) − 1"
+        },
+        {
+          "latex": "2^{mn}",
+          "fallback": "2^(mn)"
+        }
+      ],
+      "correctOption": 0
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Each of the n elements of B can map to any one of the m elements of A. Multiply the independent choices.",
+            "ta": "B-இல் உள்ள n உறுப்புகள் ஒவ்வொன்றுக்கும் A-இல் உள்ள m உறுப்புகளில் ஏதேனும் ஒன்றைப் பிம்பமாகத் தேர்ந்தெடுக்கலாம். இத்தேர்வுகளின் எண்ணிக்கைகளைப் பெருக்குக."
+          },
+          "math": {
+            "latex": "\\underbrace{m\\cdot m\\cdots m}_{n}=m^n",
+            "fallback": "m multiplied by itself n times = mⁿ"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "m^n",
+        "fallback": "mⁿ"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 84,
+      "printedPage": 2,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+      "sha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "The images form an ordered n-tuple from A; its cardinality is mⁿ."
+    }
+  },
+  "tn-g10-2025-q03": {
+    "question": {
+      "en": "Euclid’s division lemma states that for positive integers a and b, there exist unique positive integers q and r such that {{0}}, where r must satisfy.",
+      "ta": "யூக்ளிடின் வகுத்தல் துணைத் தேற்றத்தின்படி, a மற்றும் b என்ற மிகை முழுக்களுக்கு, தனித்த மிகை முழுக்கள் q மற்றும் r, {{0}} என்றவாறு அமையுமானால், இங்கு r ஆனது :",
+      "notation": [
+        {
+          "latex": "a=bq+r",
+          "fallback": "a=bq+r"
+        }
+      ],
+      "hint": {
+        "en": "Consider both exact division and the largest possible remainder.",
+        "ta": "மீதியின்றி வகுபடுவதையும், மீதியின் அதிகபட்ச மதிப்பையும் சிந்திக்க."
+      },
+      "options": [
+        {
+          "latex": "1<r<b",
+          "fallback": "1<r<b"
+        },
+        {
+          "latex": "0<r<b",
+          "fallback": "0<r<b"
+        },
+        {
+          "latex": "0\\le r<b",
+          "fallback": "0≤ r<b"
+        },
+        {
+          "latex": "0<r\\le b",
+          "fallback": "0<r≤ b"
+        }
+      ],
+      "correctOption": 2
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The remainder is zero for exact division. A remainder at least b would allow one more group of b. The paper calls q and r positive, but either can be zero in the lemma.",
+            "ta": "மீதியின்றி வகுபட்டால் மீதி பூச்சியம். மீதி b அல்லது அதனைவிட அதிகமாக இருந்தால் மேலும் ஒரு b-ஐக் கழிக்கலாம். வினாவில் q, r மிகை முழுக்கள் என உள்ளது. தேற்றத்தில் அவை பூச்சியமாகவும் இருக்கலாம்."
+          },
+          "math": {
+            "latex": "0\\le r<b",
+            "fallback": "0≤ r<b"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "0\\le r<b",
+        "fallback": "0≤ r<b"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 84,
+      "printedPage": 2,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+      "sha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Euclidean division gives q=floor(a/b), hence 0≤a−bq<b, including exact division."
+    }
+  },
+  "tn-g10-2025-q04": {
+    "question": {
+      "en": "If 6 times of 6th term of an A.P. is equal to 7 times the 7th term, then the 13th term of the A.P. is :",
+      "ta": "ஒரு கூட்டுத் தொடர் வரிசையின் 6 வது உறுப்பின் 6 மடங்கும் 7 வது உறுப்பின் 7 மடங்கும் சமம் எனில், அக்கூட்டுத் தொடர்வரிசையின் 13 வது உறுப்பு :",
+      "notation": [],
+      "hint": {
+        "en": "Express both given terms using the same first term and common difference.",
+        "ta": "இரு உறுப்புகளையும் ஒரே முதல் உறுப்பு மற்றும் பொது வித்தியாசத்தைப் பயன்படுத்தி எழுதுக."
+      },
+      "options": [
+        "0",
+        "6",
+        "7",
+        "13"
+      ],
+      "correctOption": 0
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Let a be the first term and d the common difference. Write the given equality and collect terms.",
+            "ta": "முதல் உறுப்பு a, பொது வித்தியாசம் d என்க. கொடுக்கப்பட்ட சமன்பாட்டை எழுதி உறுப்புகளைத் தொகுக்க."
+          },
+          "math": {
+            "latex": "6(a+5d)=7(a+6d)\\implies a+12d=0",
+            "fallback": "6(a+5d)=7(a+6d), so a+12d=0"
+          }
+        },
+        {
+          "text": {
+            "en": "The expression on the left is exactly the thirteenth term.",
+            "ta": "இடப்பக்கக் கோவையே பதின்மூன்றாவது உறுப்பு."
+          },
+          "math": {
+            "latex": "t_{13}=a+12d",
+            "fallback": "t₁₃=a+12d"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "0",
+        "fallback": "0"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 84,
+      "printedPage": 2,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+      "sha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Expand both sides to obtain 6a+30d=7a+42d, hence the 13th term vanishes."
+    }
+  },
+  "tn-g10-2025-q05": {
+    "question": {
+      "en": "If {{0}} is the H.C.F of {{1}} and {{2}}, then the value of k is :",
+      "ta": "{{1}} மற்றும் {{2}}-யின் மீ.பொ.வ {{0}} எனில், k-யின் மதிப்பு :",
+      "notation": [
+        {
+          "latex": "(x-6)",
+          "fallback": "(x-6)"
+        },
+        {
+          "latex": "x^2-2x-24",
+          "fallback": "x²-2x-24"
+        },
+        {
+          "latex": "x^2-kx-6",
+          "fallback": "x²-kx-6"
+        }
+      ],
+      "hint": {
+        "en": "Which input makes the common factor zero?",
+        "ta": "எந்த மதிப்பைப் பிரதியிட்டால் பொதுக் காரணி பூச்சியமாகும்?"
+      },
+      "options": [
+        "3",
+        "5",
+        "6",
+        "8"
+      ],
+      "correctOption": 1
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "By the factor theorem, substituting 6 in the second polynomial must give zero.",
+            "ta": "காரணித் தேற்றத்தின்படி இரண்டாவது பல்லுறுப்புக்கோவையில் 6-ஐப் பிரதியிட்டால் மதிப்பு பூச்சியம்."
+          },
+          "math": {
+            "latex": "36-6k-6=0\\implies k=5",
+            "fallback": "36−6k−6=0 gives k=5"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "k=5",
+        "fallback": "k=5"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 84,
+      "printedPage": 2,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+      "sha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "At k=5 the polynomials factor as (x−6)(x+4) and (x−6)(x+1), with exactly the stated HCF."
+    }
+  },
+  "tn-g10-2025-q06": {
+    "question": {
+      "en": "Transpose of a column matrix is :",
+      "ta": "ஒரு நிரல் அணியின், நிரை நிரல் மாற்று அணி :",
+      "notation": [],
+      "hint": {
+        "en": "Count columns before taking the transpose.",
+        "ta": "நிரை நிரல் மாற்றம் செய்வதற்கு முன் நிரல்களின் எண்ணிக்கையைக் கவனிக்க."
+      },
+      "options": [
+        {
+          "en": "unit matrix",
+          "ta": "அலகு அணி"
+        },
+        {
+          "en": "diagonal matrix",
+          "ta": "மூலைவிட்ட அணி"
+        },
+        {
+          "en": "column matrix",
+          "ta": "நிரல் அணி"
+        },
+        {
+          "en": "row matrix",
+          "ta": "நிரை அணி"
+        }
+      ],
+      "correctOption": 3
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Transposition exchanges rows and columns. The single column becomes a single row.",
+            "ta": "நிரை நிரல் மாற்றத்தில் நிரைகளும் நிரல்களும் இடம் மாறுகின்றன. ஒரே நிரல் ஒரே நிரையாகிறது."
+          },
+          "math": {
+            "latex": "m\\times1\\longrightarrow1\\times m",
+            "fallback": "m × 1 → 1 × m"
+          }
+        }
+      ],
+      "answer": {
+        "en": "row matrix",
+        "ta": "நிரை அணி"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 85,
+      "printedPage": 3,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+      "sha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Use (Aᵀ)₁ᵢ=Aᵢ₁ in an m×1 array."
+    }
+  },
+  "tn-g10-2026-q04": {
+    "question": {
+      "en": "The value of {{0}} is :",
+      "ta": "{{0}}-யின் மதிப்பு :",
+      "notation": [
+        {
+          "latex": "(1^3+2^3+3^3+\\cdots+15^3)-(1+2+3+\\cdots+15)",
+          "fallback": "(1³+2³+3³+…+15³)−(1+2+3+…+15)"
+        }
+      ],
+      "hint": {
+        "en": "Recall how the sum of cubes is related to the sum of the first n integers.",
+        "ta": "முதல் n இயல் எண்களின் கூடுதலுக்கும் அவற்றின் கனங்களின் கூடுதலுக்கும் உள்ள தொடர்பை நினைவுகூர்க."
+      },
+      "options": [
+        "14400",
+        "14200",
+        "14280",
+        "14520"
+      ],
+      "correctOption": 2
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Sum the first fifteen natural numbers. The sum of their cubes is the square of this sum.",
+            "ta": "முதல் பதினைந்து இயல் எண்களின் கூடுதலைக் காண்க. அவற்றின் கனங்களின் கூடுதல் இக்கூடுதலின் வர்க்கமாகும்."
+          },
+          "math": {
+            "latex": "S=\\dfrac{15\\cdot16}{2}=120",
+            "fallback": "S=(15×16)/2=120"
+          }
+        },
+        {
+          "text": {
+            "en": "Subtract the ordinary sum from the cube sum.",
+            "ta": "கனங்களின் கூடுதலிலிருந்து இயல் எண்களின் கூடுதலைக் கழிக்க."
+          },
+          "math": {
+            "latex": "120^2-120=14400-120=14280",
+            "fallback": "120²-120=14400-120=14280"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "14280",
+        "fallback": "14280"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 78,
+      "printedPage": 2,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf",
+      "sha256": "2d16464b2bb8b360c704936dfbd46131ba9c7fcbe93f203435c473cfee86b754",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Directly sum k³−k for k=1,…,15."
+    }
+  },
+  "tn-g10-2026-q05": {
+    "question": {
+      "en": "The solution of the system {{0}}, {{1}}, {{2}} is :",
+      "ta": "{{0}}, {{1}}, {{2}} என்ற தொகுப்பின் தீர்வு :",
+      "notation": [
+        {
+          "latex": "x+y-3z=-6",
+          "fallback": "x+y-3z=-6"
+        },
+        {
+          "latex": "-7y+7z=7",
+          "fallback": "-7y+7z=7"
+        },
+        {
+          "latex": "3z=9",
+          "fallback": "3z=9"
+        }
+      ],
+      "hint": {
+        "en": "Which equation contains only one unknown?",
+        "ta": "ஒரே ஒரு தெரியாத மாறி உள்ள சமன்பாடு எது?"
+      },
+      "options": [
+        {
+          "latex": "x=1,\\;y=2,\\;z=3",
+          "fallback": "x=1, y=2, z=3"
+        },
+        {
+          "latex": "x=-1,\\;y=2,\\;z=3",
+          "fallback": "x=-1, y=2, z=3"
+        },
+        {
+          "latex": "x=-1,\\;y=-2,\\;z=3",
+          "fallback": "x=-1, y=-2, z=3"
+        },
+        {
+          "latex": "x=1,\\;y=-2,\\;z=3",
+          "fallback": "x=1, y=-2, z=3"
+        }
+      ],
+      "correctOption": 0
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Start with the last equation, then substitute z in the second.",
+            "ta": "கடைசிச் சமன்பாட்டிலிருந்து z-ஐக் கண்டு இரண்டாவது சமன்பாட்டில் பிரதியிடுக."
+          },
+          "math": {
+            "latex": "z=3,\\quad-7y+21=7\\implies y=2",
+            "fallback": "z=3, −7y+21=7 gives y=2"
+          }
+        },
+        {
+          "text": {
+            "en": "Substitute both values in the first equation.",
+            "ta": "இரு மதிப்புகளையும் முதல் சமன்பாட்டில் பிரதியிடுக."
+          },
+          "math": {
+            "latex": "x+2-9=-6\\implies x=1",
+            "fallback": "x+2−9=−6 gives x=1"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "(x,y,z)=(1,2,3)",
+        "fallback": "(x,y,z)=(1,2,3)"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 79,
+      "printedPage": 3,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf",
+      "sha256": "2d16464b2bb8b360c704936dfbd46131ba9c7fcbe93f203435c473cfee86b754",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Substitute (1,2,3) into all three equations: left sides −6, 7 and 9."
+    }
+  },
+  "tn-g10-2026-q06": {
+    "question": {
+      "en": "For the given matrix {{0}} the order of the matrix Aᵀ is :",
+      "ta": "கொடுக்கப்பட்ட அணி {{0}}-க்கான நிரை நிரல் மாற்று அணியின் வரிசை :",
+      "notation": [
+        {
+          "latex": "A=\\begin{pmatrix}1&3&5&7\\\\2&4&6&8\\\\9&11&13&15\\end{pmatrix}",
+          "fallback": "A=[1, 3, 5, 7; 2, 4, 6, 8; 9, 11, 13, 15]"
+        }
+      ],
+      "hint": {
+        "en": "Count the rows and columns of A separately.",
+        "ta": "A-இன் நிரைகளையும் நிரல்களையும் தனித்தனியே எண்ணுக."
+      },
+      "options": [
+        {
+          "latex": "2\\times3",
+          "fallback": "2×3"
+        },
+        {
+          "latex": "3\\times2",
+          "fallback": "3×2"
+        },
+        {
+          "latex": "3\\times4",
+          "fallback": "3×4"
+        },
+        {
+          "latex": "4\\times3",
+          "fallback": "4×3"
+        }
+      ],
+      "correctOption": 3
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "A has three rows and four columns. Each of its columns is a row of its transpose.",
+            "ta": "A-இல் மூன்று நிரைகளும் நான்கு நிரல்களும் உள்ளன. A-இன் ஒவ்வொரு நிரலும் நிரை நிரல் மாற்று அணியின் ஒரு நிரையாகிறது."
+          },
+          "math": {
+            "latex": "3\\times4\\longrightarrow4\\times3",
+            "fallback": "3 × 4 → 4 × 3"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "4\\times3",
+        "fallback": "4×3"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 79,
+      "printedPage": 3,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf",
+      "sha256": "2d16464b2bb8b360c704936dfbd46131ba9c7fcbe93f203435c473cfee86b754",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Count the four columns of three entries; each becomes a row of three."
+    }
+  },
+  "tn-g10-2024-q15": {
+    "question": {
+      "en": "If {{0}} then find A and B.",
+      "ta": "{{0}} எனில், A மற்றும் B-ஐக் காண்க.",
+      "notation": [
+        {
+          "latex": "A\\times B=\\{(3,2),(3,4),(5,2),(5,4)\\}",
+          "fallback": "A× B={(3,2),(3,4),(5,2),(5,4)}"
+        }
+      ],
+      "hint": {
+        "en": "Read all distinct first coordinates together.",
+        "ta": "முதல் உறுப்புகளில் வெவ்வேறானவற்றைத் தனியே எழுதுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Identify A as the set of all first coordinates of elements in A x B.",
+            "ta": "A x B-இல் உள்ள வரிசைச் சோடிகளின் அனைத்து முதல் உறுப்புகளின் கணமாக A-ஐ எழுதவும்."
+          },
+          "math": {
+            "latex": "A = \\{3, 5\\}",
+            "fallback": "A = {3, 5}"
+          }
+        },
+        {
+          "text": {
+            "en": "Identify B as the set of all second coordinates of elements in A x B.",
+            "ta": "A x B-இல் உள்ள வரிசைச் சோடிகளின் அனைத்து இரண்டாம் உறுப்புகளின் கணமாக B-ஐ எழுதவும்."
+          },
+          "math": {
+            "latex": "B = \\{2, 4\\}",
+            "fallback": "B = {2, 4}"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "A=\\{3,5\\},\\quad B=\\{2,4\\}",
+        "fallback": "A={3,5}, B={2,4}"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 21,
+      "printedPage": 5,
+      "sourceUrl": "https://tnegadge.s3.amazonaws.com/notification/questbank/1713432060.pdf",
+      "sha256": "c2680b512807e159d8b612fe07e4eb323fe82756531f8598c02512a3e7bf2767",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Re-form the product from the two projections and recover all four pairs."
+    }
+  },
+  "tn-g10-2024-q16": {
+    "question": {
+      "en": "If {{0}}, {{1}} and {{2}}, then find the value of k.",
+      "ta": "{{0}}, {{1}} மற்றும் {{2}} எனில், k-இன் மதிப்பைக் காண்க.",
+      "notation": [
+        {
+          "latex": "f(x)=3x-2",
+          "fallback": "f(x)=3x-2"
+        },
+        {
+          "latex": "g(x)=2x+k",
+          "fallback": "g(x)=2x+k"
+        },
+        {
+          "latex": "f\\circ g=g\\circ f",
+          "fallback": "f∘ g=g∘ f"
+        }
+      ],
+      "hint": {
+        "en": "Insert g(x) as the input of f, then switch the order.",
+        "ta": "f-இன் உள்ளீடாக g(x)-ஐ இடுக. பின்னர் வரிசையை மாற்றுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Compute (f o g)(x) = f(g(x)) by substituting g(x) = 2x + k into f(x) = 3x - 2.",
+            "ta": "f(x) = 3x - 2-இல் g(x) = 2x + k-ஐப் பிரதியிட்டு (f o g)(x)-ஐக் காண்க."
+          },
+          "math": {
+            "latex": "(f \\circ g)(x) = f(2x + k) = 3(2x + k) - 2 = 6x + 3k - 2",
+            "fallback": "(f o g)(x) = 3(2x + k) - 2 = 6x + 3k - 2"
+          }
+        },
+        {
+          "text": {
+            "en": "Compute (g o f)(x) = g(f(x)) by substituting f(x) = 3x - 2 into g(x) = 2x + k.",
+            "ta": "g(x) = 2x + k-இல் f(x) = 3x - 2-ஐப் பிரதியிட்டு (g o f)(x)-ஐக் காண்க."
+          },
+          "math": {
+            "latex": "(g \\circ f)(x) = g(3x - 2) = 2(3x - 2) + k = 6x - 4 + k",
+            "fallback": "(g o f)(x) = 2(3x - 2) + k = 6x - 4 + k"
+          }
+        },
+        {
+          "text": {
+            "en": "Equate (f o g)(x) = (g o f)(x) and solve for k.",
+            "ta": "(f o g)(x) = (g o f)(x) எனச் சமப்படுத்தி k-ஐத் தீர்க்கவும்."
+          },
+          "math": {
+            "latex": "\\begin{aligned} 6x + 3k - 2 &= 6x - 4 + k \\\\ 3k - k &= -4 + 2 \\\\ 2k &= -2 \\implies k = -1 \\end{aligned}",
+            "fallback": "6x + 3k - 2 = 6x - 4 + k => 2k = -2 => k = -1"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "k=-1",
+        "fallback": "k=-1"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 21,
+      "printedPage": 5,
+      "sourceUrl": "https://tnegadge.s3.amazonaws.com/notification/questbank/1713432060.pdf",
+      "sha256": "c2680b512807e159d8b612fe07e4eb323fe82756531f8598c02512a3e7bf2767",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Both compositions equal 6x−5 at k=−1; equating constants forces this value."
+    }
+  },
+  "tn-g10-2024-q18": {
+    "question": {
+      "en": "Simplify : {{0}}",
+      "ta": "சுருக்குக : {{0}}",
+      "notation": [
+        {
+          "latex": "\\dfrac{4x^2y}{2z^2}\\times\\dfrac{6xz^3}{20y^4}",
+          "fallback": "(4x²y)/(2z²) × (6xz³)/(20y⁴)"
+        }
+      ],
+      "hint": {
+        "en": "Multiply coefficients and collect equal bases before cancelling.",
+        "ta": "கெழுக்களைப் பெருக்கி, ஒரே அடிமானமுள்ள உறுப்புகளைத் தொகுக்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Multiply the numerators together and the denominators together, combining powers of identical variables.",
+            "ta": "தொகுதிகளை ஒன்றாகவும் பகுதிகளை ஒன்றாகவும் பெருக்குக. ஒரே அடியுள்ள அடுக்குகளைப் பெருக்கும்போது அடுக்கெண்களைக் கூட்டுக."
+          },
+          "math": {
+            "latex": "\\dfrac{(4\\times 6)x^{2+1}yz^3}{(2\\times 20)y^4z^2}=\\dfrac{24x^3yz^3}{40y^4z^2}",
+            "fallback": "[(4 × 6) x^(2+1) y z³] / [(2 × 20) y⁴ z²] = (24x³yz³) / (40y⁴z²)"
+          }
+        },
+        {
+          "text": {
+            "en": "Divide the numerical coefficients 24 and 40 by 8, and cancel the common factors y and z² between the numerator and denominator. Therefore, the simplified expression is (3x³z)/(5y³).",
+            "ta": "24, 40 ஐ 8 ஆல் வகுத்து, தொகுதி மற்றும் பகுதியில் பொதுவாக உள்ள y, z² ஆகியவற்றை நீக்குக."
+          },
+          "math": {
+            "latex": "=\\dfrac{3x^3z}{5y^3}",
+            "fallback": "= (3x³z)/(5y³)"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\dfrac{3x^3z}{5y^3},\\quad y\\ne0,\\;z\\ne0",
+        "fallback": "(3x³z)/(5y³), y≠0, z≠0"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 21,
+      "printedPage": 5,
+      "sourceUrl": "https://tnegadge.s3.amazonaws.com/notification/questbank/1713432060.pdf",
+      "sha256": "c2680b512807e159d8b612fe07e4eb323fe82756531f8598c02512a3e7bf2767",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Compare numerator and denominator exponents and simplify 24/40; preserve both original denominator restrictions."
+    }
+  },
+  "tn-g10-2024-q19": {
+    "question": {
+      "en": "Find the sum and product of the roots for following quadratic equation. {{0}}",
+      "ta": "பின்வரும் இருபடிச் சமன்பாட்டின் மூலங்களின் கூடுதல் மற்றும் பெருக்கற்பலன் காண்க. {{0}}",
+      "notation": [
+        {
+          "latex": "x^2+8x-65=0",
+          "fallback": "x²+8x-65=0"
+        }
+      ],
+      "hint": {
+        "en": "Identify the coefficient of x and the constant term.",
+        "ta": "x-இன் கெழுவையும் மாறிலி உறுப்பையும் கண்டறிக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "For ax²+bx+c=0, the sum and product of its roots are determined by its coefficients. Here a=1, b=8 and c=−65.",
+            "ta": "ஒரு இருபடிச் சமன்பாட்டின் மூலங்களின் கூடுதல் மற்றும் பெருக்கற்பலனை அதன் கெழுக்களிலிருந்து காணலாம். இங்கு a=1, b=8, c=−65."
+          },
+          "math": {
+            "latex": "\\alpha+\\beta=-\\dfrac ba=-8,\\quad \\alpha\\beta=\\dfrac ca=-65",
+            "fallback": "α+β=−b/a=−8, αβ=c/a=−65"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\alpha+\\beta=-8,\\quad \\alpha\\beta=-65",
+        "fallback": "α+β=−8, αβ=−65"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 22,
+      "printedPage": 6,
+      "sourceUrl": "https://tnegadge.s3.amazonaws.com/notification/questbank/1713432060.pdf",
+      "sha256": "c2680b512807e159d8b612fe07e4eb323fe82756531f8598c02512a3e7bf2767",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Factor (x−5)(x+13); roots 5,−13 have the reported sum and product."
+    }
+  },
+  "tn-g10-2024-q28": {
+    "question": {
+      "en": "Find the HCF of 23 and 12.",
+      "ta": "23 மற்றும் 12 ஆகியவற்றின் மீ.பொ.வ. காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "Divide the larger number by the smaller and retain the remainder.",
+        "ta": "பெரிய எண்ணைச் சிறிய எண்ணால் வகுத்து மீதியைக் காண்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Apply Euclid's Division Algorithm to 23 and 12 (23 > 12).",
+            "ta": "23 மற்றும் 12 (23 > 12) ஆகியவற்றிற்கு யூக்ளிடின் வகுத்தல் வழிமுறையைப் பயன்படுத்தவும்."
+          },
+          "math": {
+            "latex": "23 = 12 \\times 1 + 11 \\quad (r = 11 \\neq 0)",
+            "fallback": "23 = 12 * 1 + 11 (remainder 11 != 0)"
+          }
+        },
+        {
+          "text": {
+            "en": "Divide 12 by 11, then 11 by 1 until remainder reaches 0.",
+            "ta": "மீதி 0 வரும் வரை 12-ஐ 11-ஆலும், பின்னர் 11-ஐ 1-ஆலும் வகுக்கவும்."
+          },
+          "math": {
+            "latex": "\\begin{aligned} 12 &= 11 \\times 1 + 1 \\quad (r = 1 \\neq 0) \\\\ 11 &= 1 \\times 11 + 0 \\quad (r = 0) \\end{aligned}",
+            "fallback": "12 = 11 * 1 + 1; 11 = 1 * 11 + 0"
+          }
+        },
+        {
+          "text": {
+            "en": "The last nonzero remainder is the HCF.",
+            "ta": "இறுதியாகக் கிடைத்த பூச்சியமற்ற மீதியே மீ.பொ.வ."
+          }
+        }
+      ],
+      "answer": {
+        "latex": "1",
+        "fallback": "1"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 23,
+      "printedPage": 7,
+      "sourceUrl": "https://tnegadge.s3.amazonaws.com/notification/questbank/1713432060.pdf",
+      "sha256": "c2680b512807e159d8b612fe07e4eb323fe82756531f8598c02512a3e7bf2767",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "23 is prime and does not divide 12, so 1 is the only common positive divisor."
+    }
+  },
+  "tn-g10-2025-q15": {
+    "question": {
+      "en": "Let {{0}} and B = {x | x is a prime number less than 10}. Find {{1}}.",
+      "ta": "{{0}} மற்றும் B = {x | x என்பது 10-ஐ விடச் சிறிய பகா எண்} எனில், {{1}}-ஐக் காண்க.",
+      "notation": [
+        {
+          "latex": "A=\\{1,2,3\\}",
+          "fallback": "A={1,2,3}"
+        },
+        {
+          "latex": "A\\times B",
+          "fallback": "A× B"
+        }
+      ],
+      "hint": {
+        "en": "List the primes below ten first.",
+        "ta": "முதலில் பத்திற்குக் குறைவான பகா எண்களைப் பட்டியலிடுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "List the prime numbers less than 10 to write set B in roster form.",
+            "ta": "10-ஐ விடச் சிறிய பகா எண்களைப் பட்டியலிட்டு கணம் B-ஐ எழுதுக."
+          },
+          "math": {
+            "latex": "A = \\{1, 2, 3\\},\\quad B = \\{2, 3, 5, 7\\}",
+            "fallback": "A = {1, 2, 3}; B = {2, 3, 5, 7}"
+          }
+        },
+        {
+          "text": {
+            "en": "Pair each first coordinate in A with all four elements of B. This gives twelve ordered pairs.",
+            "ta": "A-இன் ஒவ்வொரு உறுப்பையும் முதல் உறுப்பாகக் கொண்டு B-இன் நான்கு உறுப்புகளுடனும் இணைக்க. இவ்வாறு பன்னிரண்டு வரிசைச் சோடிகள் கிடைக்கும்."
+          },
+          "math": {
+            "latex": "3\\times4=12",
+            "fallback": "3×4=12"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\left\\{\\begin{array}{llll}(1,2),&(1,3),&(1,5),&(1,7),\\\\(2,2),&(2,3),&(2,5),&(2,7),\\\\(3,2),&(3,3),&(3,5),&(3,7)\\end{array}\\right\\}",
+        "fallback": "{(1,2),(1,3),(1,5),(1,7),(2,2),(2,3),(2,5),(2,7),(3,2),(3,3),(3,5),(3,7)}"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 87,
+      "printedPage": 5,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+      "sha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Enumerate the three by four Cartesian product; all pairs are distinct."
+    }
+  },
+  "tn-g10-2025-q16": {
+    "question": {
+      "en": "Find {{0}} and {{1}} when {{2}} and {{3}}.",
+      "ta": "{{2}} மற்றும் {{3}} எனில் {{0}} மற்றும் {{1}}-ஐக் காண்க.",
+      "notation": [
+        {
+          "latex": "f\\circ g",
+          "fallback": "f∘ g"
+        },
+        {
+          "latex": "g\\circ f",
+          "fallback": "g∘ f"
+        },
+        {
+          "latex": "f(x)=2x+1",
+          "fallback": "f(x)=2x+1"
+        },
+        {
+          "latex": "g(x)=x^2-2",
+          "fallback": "g(x)=x²-2"
+        }
+      ],
+      "hint": {
+        "en": "Read the composition from right to left.",
+        "ta": "சார்புகளின் சேர்ப்பை வலமிருந்து இடமாக வாசிக்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Use g(x) as the input in f.",
+            "ta": "f-இல் உள்ளீடாக g(x)-ஐ இடுக."
+          },
+          "math": {
+            "latex": "(f\\circ g)(x)=2(x^2-2)+1=2x^2-3",
+            "fallback": "(f∘ g)(x)=2(x²-2)+1=2x²-3"
+          }
+        },
+        {
+          "text": {
+            "en": "Use f(x) as the input in g, then expand the square.",
+            "ta": "g-இல் உள்ளீடாக f(x)-ஐ இட்டு வர்க்கத்தை விரிக்க."
+          },
+          "math": {
+            "latex": "(g\\circ f)(x)=(2x+1)^2-2=4x^2+4x-1",
+            "fallback": "(g∘ f)(x)=(2x+1)²-2=4x²+4x-1"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\begin{aligned}(f\\circ g)(x)&=2x^2-3\\\\(g\\circ f)(x)&=4x^2+4x-1\\end{aligned}",
+        "fallback": "(f∘g)(x)=2x²−3; (g∘f)(x)=4x²+4x−1"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 87,
+      "printedPage": 5,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+      "sha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Expand both substitutions symbolically, preserving the order of composition."
+    }
+  },
+  "tn-g10-2025-q17": {
+    "question": {
+      "en": "A man has 532 flower pots. He wants to arrange them in rows such that each row contains 21 flower pots. Find the number of completed rows and how many flower pots are left over.",
+      "ta": "ஒரு நபரிடம் 532 பூந்தொட்டிகள் உள்ளன. அவர் வரிசைக்கு 21 பூந்தொட்டிகள் வீதம் அடுக்க விரும்பினார். எத்தனை வரிசைகள் முழுமை பெறும் எனவும் மற்றும் எத்தனை பூந்தொட்டிகள் மீதமிருக்கும் எனவும் காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "In this division, what does the quotient count?",
+        "ta": "இவ்வகுத்தலில் ஈவு எதன் எண்ணிக்கையைக் குறிக்கிறது?"
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Divide the total number of flower pots by the number required in each row.",
+            "ta": "மொத்த பூந்தொட்டிகளின் எண்ணிக்கையான 532-ஐ ஒரு வரிசையில் உள்ள 21 பூந்தொட்டிகளால் யூக்ளிடின் வகுத்தல் துணைத் தேற்றப்படி வகுக்கவும்."
+          },
+          "math": {
+            "latex": "532 = 21 \\times 25 + 7",
+            "fallback": "532 = 21 × 25 + 7"
+          }
+        },
+        {
+          "text": {
+            "en": "The quotient counts complete rows, so 25 rows each contain 21 pots.",
+            "ta": "ஈவு 25 என்பது முழுமை பெற்ற வரிசைகளின் எண்ணிக்கையைக் குறிக்கும்; அதாவது 25 வரிசைகளில் தலா 21 பூந்தொட்டிகள் இருக்கும்."
+          },
+          "math": {
+            "latex": "21 \\times 25 = 525",
+            "fallback": "21 × 25 = 525"
+          }
+        },
+        {
+          "text": {
+            "en": "Subtract the pots already arranged. Seven cannot fill another row of 21.",
+            "ta": "அடுக்கப்பட்ட 525 பூந்தொட்டிகளை மொத்த எண்ணிக்கையிலிருந்து கழிக்கவும். மீதமுள்ள 7 பூந்தொட்டிகள் 21-ஐ விடக் குறைவு என்பதால் மற்றொரு வரிசையை நிறைவு செய்ய முடியாது."
+          },
+          "math": {
+            "latex": "532 - 525 = 7,\\quad 0 \\le 7 < 21",
+            "fallback": "532 − 525 = 7; 0 ≤ 7 < 21"
+          }
+        }
+      ],
+      "answer": {
+        "en": "25 complete rows and 7 pots left over",
+        "ta": "25 முழு வரிசைகள், மீதம் 7 பூந்தொட்டிகள்"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 87,
+      "printedPage": 5,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+      "sha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Check 21×25+7=532 and 0≤7<21."
+    }
+  },
+  "tn-g10-2025-q18": {
+    "question": {
+      "en": "Add : {{0}}",
+      "ta": "கூட்டுக : {{0}}",
+      "notation": [
+        {
+          "latex": "\\dfrac{x^3}{x-y}+\\dfrac{y^3}{y-x}",
+          "fallback": "x³/(x−y)+y³/(y−x)"
+        }
+      ],
+      "hint": {
+        "en": "Compare the two denominators before adding.",
+        "ta": "கூட்டுவதற்கு முன் இரு பகுதிகளின் குறிகளையும் ஒப்பிடுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Since y − x = −(x − y), rewrite the second fraction with denominator (x − y) by changing the plus sign to a minus sign.",
+            "ta": "y − x = −(x − y) என்பதால் இரண்டாவது பின்னத்தின் குறியை மாற்றி ஒரே பகுதிக்கு எழுதுக."
+          },
+          "math": {
+            "latex": "\\dfrac{x^3}{x-y}-\\dfrac{y^3}{x-y}=\\dfrac{x^3-y^3}{x-y}",
+            "fallback": "x³/(x − y) − y³/(x − y) = (x³ − y³)/(x − y)"
+          }
+        },
+        {
+          "text": {
+            "en": "Factorize x³ − y³ as (x − y)(x² + xy + y²) and cancel the common factor (x − y). Therefore, the simplified expression is x² + xy + y².",
+            "ta": "தொகுதியை (x − y)(x² + xy + y²) எனக் காரணிப்படுத்திப் பொதுக்காரணி x − y ஐ நீக்குக."
+          },
+          "math": {
+            "latex": "=\\dfrac{(x-y)(x^2+xy+y^2)}{x-y}=x^2+xy+y^2",
+            "fallback": "= [(x − y)(x² + xy + y²)] / (x − y) = x² + xy + y²"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "x^2+xy+y^2,\\quad x\\ne y",
+        "fallback": "x²+xy+y², x≠y"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 87,
+      "printedPage": 5,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+      "sha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Multiply by x−y, nonzero on the original domain, and verify the difference-of-cubes identity."
+    }
+  },
+  "tn-g10-2025-q19": {
+    "question": {
+      "en": "If {{0}}, {{1}} find AB and BA. Verify if {{2}}.",
+      "ta": "{{0}}, {{1}} எனில் AB மற்றும் BA காண்க. மேலும் {{2}} என்பது சரியா என ஆராய்க.",
+      "notation": [
+        {
+          "latex": "A=\\begin{pmatrix}2&1\\\\1&3\\end{pmatrix}",
+          "fallback": "A=[2, 1; 1, 3]"
+        },
+        {
+          "latex": "B=\\begin{pmatrix}2&0\\\\1&3\\end{pmatrix}",
+          "fallback": "B=[2, 0; 1, 3]"
+        },
+        {
+          "latex": "AB=BA",
+          "fallback": "AB=BA"
+        }
+      ],
+      "hint": {
+        "en": "Keep track of which matrix supplies each row.",
+        "ta": "ஒவ்வொரு நிரையும் எந்த அணியிலிருந்து எடுக்கப்படுகிறது என்பதைக் கவனிக்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Multiply each row of A by each column of B, taking the sum of corresponding products.",
+            "ta": "A-இன் ஒவ்வொரு நிரையையும் B-இன் ஒவ்வொரு நிரலுடனும் பெருக்கி, ஒத்த இடங்களின் பெருக்கற்பலன்களைக் கூட்டுக."
+          },
+          "math": {
+            "latex": "AB=\\begin{pmatrix}4+1&0+3\\\\2+3&0+9\\end{pmatrix}",
+            "fallback": "AB=[4+1, 0+3; 2+3, 0+9]"
+          }
+        },
+        {
+          "text": {
+            "en": "Reverse the order. The top-left entries already differ.",
+            "ta": "பெருக்கல் வரிசையை மாற்றுக. இரு அணிகளின் முதல் நிரையின் முதல் உறுப்புகளே வேறுபடுகின்றன."
+          },
+          "math": {
+            "latex": "BA=\\begin{pmatrix}4+0&2+0\\\\2+3&1+9\\end{pmatrix}",
+            "fallback": "BA=[4+0, 2+0; 2+3, 1+9]"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\begin{gathered}AB=\\begin{pmatrix}5&3\\\\5&9\\end{pmatrix},\\quad BA=\\begin{pmatrix}4&2\\\\5&10\\end{pmatrix}\\\\ AB\\ne BA\\end{gathered}",
+        "fallback": "AB=[5,3;5,9]; BA=[4,2;5,10]; AB≠BA"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 87,
+      "printedPage": 5,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+      "sha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Independently multiply both matrices; (AB)₁₁=5 while (BA)₁₁=4."
+    }
+  },
+  "tn-g10-2025-q28": {
+    "question": {
+      "en": "Check whether the sequence {{0}} is an A.P or not? If it is an A.P then find the common difference.",
+      "ta": "{{0}} என்ற தொடர்வரிசை ஒரு கூட்டுத்தொடர்வரிசையா இல்லையா என்பதை சோதிக்க. இது ஒரு கூட்டுத்தொடர்வரிசை எனில் அதன் பொது வித்தியாசம் காண்க.",
+      "notation": [
+        {
+          "latex": "\\sqrt{2},\\ \\sqrt{8},\\ \\sqrt{18},\\ \\sqrt{32},\\ \\sqrt{50},\\ldots",
+          "fallback": "√2, √8, √18, √32, √50, …"
+        }
+      ],
+      "hint": {
+        "en": "Write each radicand as two times a perfect square.",
+        "ta": "வர்க்கமூலக் குறிக்குள் உள்ள ஒவ்வொரு எண்ணையும் ஒரு முழு வர்க்கத்தின் இருமடங்காக எழுதுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The radicands are twice the successive squares. Taking the positive square root gives the nth term.",
+            "ta": "வர்க்கமூலக் குறிக்குள் உள்ள எண்கள் அடுத்தடுத்த இயல் எண்களின் வர்க்கங்களின் இருமடங்குகள். மிகை வர்க்கமூலம் எடுக்க, n-வது உறுப்பு கிடைக்கும்."
+          },
+          "math": {
+            "latex": "t_n=\\sqrt{2n^2}=n\\sqrt{2},\\quad n\\ge1",
+            "fallback": "tₙ=√(2n²)=n√2, n≥1"
+          }
+        },
+        {
+          "text": {
+            "en": "Subtract consecutive terms. The difference is independent of n, so this is an arithmetic progression.",
+            "ta": "அடுத்தடுத்த உறுப்புகளைக் கழிக்க. வித்தியாசம் n-ஐச் சாராததால் இது ஒரு கூட்டுத்தொடர்வரிசை."
+          },
+          "math": {
+            "latex": "t_{n+1}-t_n=(n+1)\\sqrt{2}-n\\sqrt{2}=\\sqrt{2}",
+            "fallback": "tₙ₊₁−tₙ=(n+1)√2−n√2=√2"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "d=\\sqrt{2}",
+        "fallback": "d=√2"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 89,
+      "printedPage": 7,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+      "sha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Simplify √(2n²) using n positive, then subtract consecutive terms symbolically."
+    }
+  },
+  "tn-g10-2026-q15": {
+    "question": {
+      "en": "A relation R is given by the set {{0}}. Determine its domain and range.",
+      "ta": "R என்ற உறவு {{0}} எனக் கொடுக்கப்பட்டுள்ளது. இதன் சார்பகத்தையும், வீச்சகத்தையும் கண்டறிக.",
+      "notation": [
+        {
+          "latex": "\\{(x,y)\\,/\\,y=x+3,\\ x\\in\\{0,1,2,3,4,5\\}\\}",
+          "fallback": "{(x,y) | y=x+3, x∈{0,1,2,3,4,5}}"
+        }
+      ],
+      "hint": {
+        "en": "Read off the allowed inputs, then apply the relation to each.",
+        "ta": "கொடுக்கப்பட்ட உள்ளீடுகள் ஒவ்வொன்றிற்கும் உரிய இரண்டாம் உறுப்பைக் காண்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The domain is the set of allowed first coordinates. Add three to each one to obtain the second coordinates, which form the range.",
+            "ta": "கொடுக்கப்பட்ட முதல் உறுப்புகளின் கணமே சார்பகம். ஒவ்வொன்றுடனும் மூன்றைக் கூட்டினால் கிடைக்கும் இரண்டாம் உறுப்புகளின் கணமே வீச்சகம்."
+          },
+          "math": {
+            "latex": "0\\mapsto3,\\ 1\\mapsto4,\\ 2\\mapsto5,\\ 3\\mapsto6,\\ 4\\mapsto7,\\ 5\\mapsto8",
+            "fallback": "0→3, 1→4, 2→5, 3→6, 4→7, 5→8"
+          }
+        }
+      ],
+      "answer": {
+        "en": "Domain = {0,1,2,3,4,5}, range = {3,4,5,6,7,8}",
+        "ta": "சார்பகம் = {0,1,2,3,4,5}, வீச்சகம் = {3,4,5,6,7,8}"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 82,
+      "printedPage": 6,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf",
+      "sha256": "2d16464b2bb8b360c704936dfbd46131ba9c7fcbe93f203435c473cfee86b754",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Enumerate x↦x+3 on the six specified inputs."
+    }
+  },
+  "tn-g10-2026-q16": {
+    "question": {
+      "en": "Let {{0}} and {{1}}. Determine whether the relation {{2}} is a function from X to Y?",
+      "ta": "{{0}} மற்றும் {{1}} என்க. {{2}} என்ற உறவானது X லிருந்து Y-க்கு ஒரு சார்பாகுமா?",
+      "notation": [
+        {
+          "latex": "X=\\{-5,1,3,4\\}",
+          "fallback": "X={-5,1,3,4}"
+        },
+        {
+          "latex": "Y=\\{a,b,c\\}",
+          "fallback": "Y={a,b,c}"
+        },
+        {
+          "latex": "R=\\{(-5,a)\\ (1,a)\\ (3,b)\\}",
+          "fallback": "R={(−5,a) (1,a) (3,b)}"
+        }
+      ],
+      "hint": {
+        "en": "Check whether every member of X appears as a first coordinate.",
+        "ta": "X-இன் ஒவ்வோர் உறுப்பும் முதல் உறுப்பாக உள்ளதா எனச் சரிபார்க்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "A function from X must assign exactly one image to every member of X. The listed first coordinates omit 4, so 4 has no image.",
+            "ta": "X-இலிருந்து வரையறுக்கப்படும் சார்பில் X-இன் ஒவ்வோர் உறுப்பிற்கும் ஒரே ஒரு பிம்பம் இருக்க வேண்டும். கொடுக்கப்பட்ட முதல் உறுப்புகளில் 4 இல்லாததால் 4-க்கு பிம்பம் இல்லை."
+          },
+          "math": {
+            "latex": "\\{-5,1,3\\}\\ne X",
+            "fallback": "{−5,1,3}≠X"
+          }
+        }
+      ],
+      "answer": {
+        "en": "R is not a function from X to Y.",
+        "ta": "R என்பது X-லிருந்து Y-க்கு ஒரு சார்பு அல்ல."
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 82,
+      "printedPage": 6,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf",
+      "sha256": "2d16464b2bb8b360c704936dfbd46131ba9c7fcbe93f203435c473cfee86b754",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "The first projection is a proper subset of X: 4 is absent. Repeated output a is allowed."
+    }
+  },
+  "tn-g10-2026-q17": {
+    "question": {
+      "en": "Find the least positive value of x such that {{0}}.",
+      "ta": "{{0}} என்ற சமன்பாட்டை நிறைவு செய்யக்கூடிய குறைந்தபட்ச மிகை முழு x-ன் மதிப்பைக் காண்க.",
+      "notation": [
+        {
+          "latex": "71\\equiv x\\pmod{8}",
+          "fallback": "71 ≡ x (mod 8)"
+        }
+      ],
+      "hint": {
+        "en": "Divide 71 by the modulus and inspect the remainder.",
+        "ta": "71-ஐ மட்டு எண்ணால் வகுத்து மீதியைக் கவனிக்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The symbol ≡ (mod 8) means these two integers must give the same remainder after division by 8.",
+            "ta": "≡ (மட்டு 8) என்பது இரு முழுக்களையும் 8-ஆல் வகுக்கும்போது ஒரே மீதி கிடைப்பதைக் குறிக்கும்: 71 = 8 × 8 + 7."
+          },
+          "math": {
+            "latex": "71=8\\cdot8+7",
+            "fallback": "71 = 8 × 8 + 7"
+          }
+        },
+        {
+          "text": {
+            "en": "The remainder 7 is already a positive number less than 8. So it is the least positive value of x.",
+            "ta": "மீதி 7 என்பது 8-ஐ விடச் சிறிய மிகை எண் என்பதால், x-யின் குறைந்தபட்ச மிகை மதிப்பு x = 7 ஆகும்."
+          },
+          "math": {
+            "latex": "x=7",
+            "fallback": "x = 7"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "x=7",
+        "fallback": "x=7"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 82,
+      "printedPage": 6,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf",
+      "sha256": "2d16464b2bb8b360c704936dfbd46131ba9c7fcbe93f203435c473cfee86b754",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "71−7=64 is divisible by 8; the preceding congruent integer is −1."
+    }
+  },
+  "tn-g10-2026-q18": {
+    "question": {
+      "en": "Find the sum to infinity of {{0}}.",
+      "ta": "{{0}} என்ற முடிவுறா தொடரின் கூடுதல் காண்க.",
+      "notation": [
+        {
+          "latex": "9+3+1+\\ldots",
+          "fallback": "9+3+1+…"
+        }
+      ],
+      "hint": {
+        "en": "Find the ratio of the second term to the first.",
+        "ta": "இரண்டாம் உறுப்பை முதல் உறுப்பால் வகுத்துப் பொது விகிதத்தைக் காண்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The common ratio is the ratio of successive terms. Its magnitude is below one, so the geometric series converges.",
+            "ta": "அடுத்தடுத்த உறுப்புகளின் விகிதம் பொது விகிதமாகும். அதன் தனி மதிப்பு ஒன்றைவிடக் குறைவாக உள்ளதால் பெருக்குத் தொடரின் முடிவிலிக் கூடுதல் உள்ளது."
+          },
+          "math": {
+            "latex": "r=\\dfrac39=\\dfrac13,\\quad |r|<1",
+            "fallback": "r=3/9=1/3, |r|<1"
+          }
+        },
+        {
+          "text": {
+            "en": "Use the infinite geometric sum formula with first term nine.",
+            "ta": "முதல் உறுப்பு 9 எனக் கொண்டு முடிவுறாப் பெருக்குத் தொடரின் கூடுதல் சூத்திரத்தைப் பயன்படுத்துக."
+          },
+          "math": {
+            "latex": "S_{\\infty}=\\dfrac{a}{1-r}=\\dfrac9{1-1/3}=\\dfrac{27}2",
+            "fallback": "S∞=a/(1−r)=9/(1−1/3)=27/2"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\dfrac{27}{2}",
+        "fallback": "27/2"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 82,
+      "printedPage": 6,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf",
+      "sha256": "2d16464b2bb8b360c704936dfbd46131ba9c7fcbe93f203435c473cfee86b754",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Multiply the convergent sum by 1−1/3 to recover its first term 9."
+    }
+  },
+  "tn-g10-2026-q19": {
+    "question": {
+      "en": "Reduce the rational expression {{0}} to its lowest form.",
+      "ta": "{{0}} எனும் விகிதமுறு கோவையை எளிய வடிவில் சுருக்குக.",
+      "notation": [
+        {
+          "latex": "\\dfrac{x^2-16}{x^2+8x+16}",
+          "fallback": "(x²−16)/(x²+8x+16)"
+        }
+      ],
+      "hint": {
+        "en": "Factor the denominator as a square.",
+        "ta": "பகுதியை ஒரு வர்க்கமாக எழுதுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Factor the difference of squares above and the perfect square below. The original denominator excludes −4.",
+            "ta": "தொகுதியை வர்க்கங்களின் வித்தியாசமாகவும் பகுதியை முழு வர்க்கமாகவும் காரணிப்படுத்துக. அசல் பகுதி பூச்சியமாகக் கூடாது என்பதால் x இன் மதிப்பு −4 ஆகாது."
+          },
+          "math": {
+            "latex": "\\dfrac{(x-4)(x+4)}{(x+4)^2}",
+            "fallback": "(x−4)(x+4)/(x+4)²"
+          }
+        },
+        {
+          "text": {
+            "en": "Cancel one common nonzero factor.",
+            "ta": "பொதுவாக உள்ள பூச்சியமற்ற காரணி ஒன்றை நீக்குக."
+          },
+          "math": {
+            "latex": "\\dfrac{x-4}{x+4}",
+            "fallback": "(x−4)/(x+4)"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\dfrac{x-4}{x+4},\\quad x\\ne-4",
+        "fallback": "(x−4)/(x+4), x≠−4"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 82,
+      "printedPage": 6,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf",
+      "sha256": "2d16464b2bb8b360c704936dfbd46131ba9c7fcbe93f203435c473cfee86b754",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Multiply the reduced fraction by (x+4)/(x+4) on the permitted domain."
+    }
+  },
+  "tn-g10-2026-q20": {
+    "question": {
+      "en": "If the difference between a number and its reciprocal is {{0}}, find the number.",
+      "ta": "ஓர் எண் மற்றும் அதன் தலைகீழி ஆகியவற்றின் வித்தியாசம் {{0}} எனில், அந்த எண்ணைக் காண்க.",
+      "notation": [
+        {
+          "latex": "\\dfrac{24}{5}",
+          "fallback": "24/5"
+        }
+      ],
+      "hint": {
+        "en": "The reciprocal of a nonzero number x is 1/x.",
+        "ta": "பூச்சியமற்ற x என்ற எண்ணின் தலைகீழியை எழுதி வித்தியாசத்திற்குச் சமன்பாடு அமைக்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Write x for the nonzero number. Multiply by 5x to clear both denominators.",
+            "ta": "பூச்சியமற்ற எண்ணை x என்க. பகுதிகளை நீக்க 5x-ஆல் பெருக்குக."
+          },
+          "math": {
+            "latex": "x-\\dfrac1x=\\dfrac{24}5\\implies 5x^2-24x-5=0",
+            "fallback": "x−1/x=24/5 gives 5x²−24x−5=0"
+          }
+        },
+        {
+          "text": {
+            "en": "Factor and set each factor equal to zero. Both values give the required difference when substituted.",
+            "ta": "காரணிப்படுத்தி ஒவ்வொரு காரணியையும் பூச்சியத்திற்குச் சமப்படுத்துக. இரு மதிப்புகளையும் பிரதியிட்டால் கொடுக்கப்பட்ட வித்தியாசம் கிடைக்கிறது."
+          },
+          "math": {
+            "latex": "(5x+1)(x-5)=0",
+            "fallback": "(5x+1)(x-5)=0"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "x\\in\\left\\{5,-\\dfrac15\\right\\}",
+        "fallback": "x∈{5,−1/5}"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 82,
+      "printedPage": 6,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf",
+      "sha256": "2d16464b2bb8b360c704936dfbd46131ba9c7fcbe93f203435c473cfee86b754",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "5−1/5=24/5 and (−1/5)−(−5)=24/5. The factored quadratic has no other roots."
+    }
+  },
+  "tn-g10-2026-q21": {
+    "question": {
+      "en": "Construct a {{0}} matrix whose elements are given by {{1}}.",
+      "ta": "{{1}} என்ற அமைப்பைக் கொண்ட {{0}} வரிசையுடைய அணியினைக் காண்க.",
+      "notation": [
+        {
+          "latex": "3\\times3",
+          "fallback": "3×3"
+        },
+        {
+          "latex": "a_{ij}=|i-2j|",
+          "fallback": "aᵢⱼ=|i−2j|"
+        }
+      ],
+      "hint": {
+        "en": "Keep i fixed while filling a row, and vary j from 1 to 3.",
+        "ta": "ஒரு நிரையை நிரப்பும்போது i மாறாமல் வைத்து j-க்கு 1 முதல் 3 வரை மதிப்பிடுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Use the row number for the first index and the column number for the second. Start with two entries in the first row.",
+            "ta": "முதல் குறியீட்டுக்கு நிரை எண்ணையும் இரண்டாவது குறியீட்டுக்கு நிரல் எண்ணையும் இடுக. முதல் நிரையின் முதல் இரு உறுப்புகளைக் காண்க."
+          },
+          "math": {
+            "latex": "\\begin{aligned}a_{11}&=|1-2(1)|=1\\\\a_{12}&=|1-2(2)|=3\\end{aligned}",
+            "fallback": "a₁₁=|1−2(1)|=1\na₁₂=|1−2(2)|=3"
+          }
+        },
+        {
+          "text": {
+            "en": "Use the same rule at every position and keep the entries in row order.",
+            "ta": "ஒவ்வோர் இடத்திலும் அதே விதியைப் பயன்படுத்தி, உறுப்புகளை நிரை வாரியாக எழுதுக."
+          },
+          "math": {
+            "latex": "A=\\begin{bmatrix}1&3&5\\\\0&2&4\\\\1&1&3\\end{bmatrix}",
+            "fallback": "A=[1, 3, 5; 0, 2, 4; 1, 1, 3]"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "A=\\begin{pmatrix}1&3&5\\\\0&2&4\\\\1&1&3\\end{pmatrix}",
+        "fallback": "A=[1, 3, 5; 0, 2, 4; 1, 1, 3]"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 82,
+      "printedPage": 6,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf",
+      "sha256": "2d16464b2bb8b360c704936dfbd46131ba9c7fcbe93f203435c473cfee86b754",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Evaluate all nine absolute differences for rows i=1…3 and columns j=1…3."
+    }
+  },
+  "tn-g10-2024-q29": {
+    "question": {
+      "en": "Let {{0}}, {{1}} and {{2}}. Then verify that {{3}}.",
+      "ta": "{{0}}, {{1}} மற்றும் {{2}} எனில், {{3}} என்பதை சரிபார்க்கவும்.",
+      "notation": [
+        {
+          "latex": "A=\\{x\\in\\mathbb N\\mid 1<x<4\\}",
+          "fallback": "A={x∈ℕ | 1<x<4}"
+        },
+        {
+          "latex": "B=\\{x\\in\\mathbb W\\mid 0\\le x<2\\}",
+          "fallback": "B={x∈W | 0≤x<2}"
+        },
+        {
+          "latex": "C=\\{x\\in\\mathbb N\\mid x<3\\}",
+          "fallback": "C={x∈ℕ | x<3}"
+        },
+        {
+          "latex": "A\\times(B\\cup C)=(A\\times B)\\cup(A\\times C)",
+          "fallback": "A×(B∪ C)=(A× B)∪(A× C)"
+        }
+      ],
+      "hint": {
+        "en": "Write each set in roster form and take the union inside the brackets first.",
+        "ta": "ஒவ்வொரு கணத்தையும் பட்டியல் முறையில் எழுதி அடைப்புக்குறிக்குள் உள்ள சேர்ப்பை முதலில் காண்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "List the members of each set. The natural numbers begin at 1 and the whole numbers at 0.",
+            "ta": "ஒவ்வொரு கணத்தின் உறுப்புகளையும் பட்டியலிடுக. இயல் எண்கள் 1-இலும் முழு எண்கள் 0-இலும் தொடங்கும்."
+          },
+          "math": {
+            "latex": "\\begin{gathered}A=\\{2,3\\},\\quad B=\\{0,1\\}\\\\ C=\\{1,2\\}\\end{gathered}",
+            "fallback": "A={2,3}, B={0,1}, C={1,2}"
+          }
+        },
+        {
+          "text": {
+            "en": "First combine B and C, then pair each member of A with every member of that result.",
+            "ta": "முதலில் B, C ஆகியவற்றுக்குக் கொடுக்கப்பட்ட கணச்செயலைச் செய்க. கிடைத்த கணத்தின் ஒவ்வோர் உறுப்புடனும் A-இன் ஒவ்வோர் உறுப்பையும் இணைக்க."
+          },
+          "math": {
+            "latex": "B\\cup C=\\{0,1,2\\}",
+            "fallback": "B∪C={0,1,2}"
+          }
+        },
+        {
+          "text": {
+            "en": "This gives the left side.",
+            "ta": "இதனால் இடப்பக்கம் கிடைக்கிறது."
+          },
+          "math": {
+            "latex": "\\{(2,0),(2,1),(2,2),(3,0),(3,1),(3,2)\\}",
+            "fallback": "{(2,0),(2,1),(2,2),(3,0),(3,1),(3,2)}"
+          }
+        },
+        {
+          "text": {
+            "en": "For the right side, form the two products separately.",
+            "ta": "வலப்பக்கத்திற்காக இரு கார்டீசியன் பெருக்கல்களையும் தனித்தனியே எழுதுக."
+          },
+          "math": {
+            "latex": "\\begin{aligned}A\\times B&=\\{(2,0),(2,1),(3,0),(3,1)\\}\\\\A\\times C&=\\{(2,1),(2,2),(3,1),(3,2)\\}\\end{aligned}",
+            "fallback": "A×B={(2,0),(2,1),(3,0),(3,1)}, A×C={(2,1),(2,2),(3,1),(3,2)}"
+          }
+        },
+        {
+          "text": {
+            "en": "Combine the two products, counting a repeated pair only once. The result agrees with the left side.",
+            "ta": "இரு பெருக்கல்களின் சேர்ப்பில் மீண்டும் வரும் சோடியை ஒருமுறை மட்டும் எழுதுக. கிடைத்த கணம் இடப்பக்கத்திற்குச் சமம்."
+          },
+          "math": {
+            "latex": "\\{(2,0),(2,1),(2,2),(3,0),(3,1),(3,2)\\}",
+            "fallback": "{(2,0),(2,1),(2,2),(3,0),(3,1),(3,2)}"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\{(2,0),(2,1),(2,2),(3,0),(3,1),(3,2)\\}",
+        "fallback": "{(2,0),(2,1),(2,2),(3,0),(3,1),(3,2)}"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 23,
+      "printedPage": 7,
+      "sourceUrl": "https://tnegadge.s3.amazonaws.com/notification/questbank/1713432060.pdf",
+      "sha256": "c2680b512807e159d8b612fe07e4eb323fe82756531f8598c02512a3e7bf2767",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Enumerate both products directly; the union contains six distinct pairs."
+    }
+  },
+  "tn-g10-2024-q31": {
+    "question": {
+      "en": "Find the sum of {{0}}.",
+      "ta": "கூடுதல் காண்க : {{0}}",
+      "notation": [
+        {
+          "latex": "9^3+10^3+\\ldots+21^3",
+          "fallback": "9³+10³+…+21³"
+        }
+      ],
+      "hint": {
+        "en": "Use two sums starting at 1; which last term must be subtracted?",
+        "ta": "1-லிருந்து தொடங்கும் இரு கூடுதல்களைப் பயன்படுத்துக. கழிக்க வேண்டிய கூடுதல் எங்கு முடிய வேண்டும்?"
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Subtract the sum through eight from the sum through twenty-one. The sum of the first n cubes is the square of the nth triangular number.",
+            "ta": "முதல் 21 கனங்களின் கூடுதலிலிருந்து முதல் 8 கனங்களின் கூடுதலைக் கழிக்க. முதல் n கனங்களின் கூடுதல் முதல் n இயல் எண்களின் கூடுதலின் வர்க்கமாகும்."
+          },
+          "math": {
+            "latex": "\\sum_{k=1}^{n}k^3=\\left(\\dfrac{n(n+1)}2\\right)^2",
+            "fallback": "1³+…+n³=[n(n+1)/2]²"
+          }
+        },
+        {
+          "text": {
+            "en": "Apply the formula [n(n+1)/2]^2 with n = 21 and n = 8.",
+            "ta": "n = 21 மற்றும் n = 8 என [n(n+1)/2]^2 சூத்திரத்தைப் பயன்படுத்தவும்."
+          },
+          "math": {
+            "latex": "= \\left[\\dfrac{21 \\times 22}{2}\\right]^2 - \\left[\\dfrac{8 \\times 9}{2}\\right]^2 = 231^2 - 36^2",
+            "fallback": "= [21*22/2]^2 - [8*9/2]^2 = (21*11)^2 - (4*9)^2 = 231^2 - 36^2"
+          }
+        },
+        {
+          "text": {
+            "en": "Evaluate the squares and subtract.",
+            "ta": "வர்க்கங்களைக் கணக்கிட்டுக் கழிக்கவும்."
+          },
+          "math": {
+            "latex": "= 53361 - 1296 = 52065",
+            "fallback": "= 53361 - 1296 = 52065"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "52065",
+        "fallback": "52065"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 24,
+      "printedPage": 8,
+      "sourceUrl": "https://tnegadge.s3.amazonaws.com/notification/questbank/1713432060.pdf",
+      "sha256": "c2680b512807e159d8b612fe07e4eb323fe82756531f8598c02512a3e7bf2767",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Direct sum of the thirteen cubes from 9 to 21 gives 52065."
+    }
+  },
+  "tn-g10-2024-q32": {
+    "question": {
+      "en": "Find the square root of {{0}}.",
+      "ta": "{{0}} என்பதன் வர்க்கமூலம் காண்க.",
+      "notation": [
+        {
+          "latex": "64x^4-16x^3+17x^2-2x+1",
+          "fallback": "64x⁴-16x³+17x²-2x+1"
+        }
+      ],
+      "hint": {
+        "en": "Use the leading term to identify the first term of the square root.",
+        "ta": "வர்க்கமூலத்தின் முதல் உறுப்பைக் காணக் கோவையின் முதல் உறுப்பைக் கவனிக்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The leading square is (8x²)². The next term in its square root must be −x, since the cross term is −16x³.",
+            "ta": "முதல் உறுப்பு (8x²)². குறுக்குப் பெருக்கலில் −16x³ கிடைக்க வர்க்கமூலத்தின் அடுத்த உறுப்பு −x ஆக வேண்டும்."
+          },
+          "math": {
+            "latex": "(8x^2-x)^2=64x^4-16x^3+x^2",
+            "fallback": "(8x²-x)²=64x⁴-16x³+x²"
+          }
+        },
+        {
+          "text": {
+            "en": "Subtract this square from the polynomial. The remainder is twice (8x²−x) plus 1, which completes a square.",
+            "ta": "கொடுக்கப்பட்ட கோவையிலிருந்து இவ்வர்க்கத்தைக் கழிக்க. மீதி, (8x²−x)-இன் இருமடங்குடன் 1-ஐக் கூட்டியதாகும். எனவே முழு வர்க்கம் கிடைக்கிறது."
+          },
+          "math": {
+            "latex": "16x^2-2x+1=2(8x^2-x)+1",
+            "fallback": "16x²-2x+1=2(8x²-x)+1"
+          }
+        },
+        {
+          "text": {
+            "en": "The trinomial inside the square is positive for every real x, so it is the principal square root.",
+            "ta": "வர்க்கத்தின் உள்ளே உள்ள மூவுறுப்புக்கோவை எல்லா மெய்யெண் x-க்கும் மிகையாக உள்ளது. எனவே அதுவே முதன்மை வர்க்கமூலம்."
+          },
+          "math": {
+            "latex": "8x^2-x+1=8\\left(x-\\dfrac1{16}\\right)^2+\\dfrac{31}{32}>0",
+            "fallback": "8x²−x+1=8(x−1/16)²+31/32>0"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "8x^2-x+1",
+        "fallback": "8x²-x+1"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 24,
+      "printedPage": 8,
+      "sourceUrl": "https://tnegadge.s3.amazonaws.com/notification/questbank/1713432060.pdf",
+      "sha256": "c2680b512807e159d8b612fe07e4eb323fe82756531f8598c02512a3e7bf2767",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Symbolically expand (8x²−x+1)²; complete the square to verify the positive sign for all real x."
+    }
+  },
+  "tn-g10-2024-q33": {
+    "question": {
+      "en": "If {{0}} show that {{1}}.",
+      "ta": "{{0}} எனில், {{1}} என நிறுவுக.",
+      "notation": [
+        {
+          "latex": "A=\\begin{bmatrix}3&1\\\\-1&2\\end{bmatrix}",
+          "fallback": "A=[3, 1; -1, 2]"
+        },
+        {
+          "latex": "A^2-5A+7I_2=0",
+          "fallback": "A²−5A+7I₂=0"
+        }
+      ],
+      "hint": {
+        "en": "Calculate A² using row-by-column multiplication.",
+        "ta": "நிரை-நிரல் பெருக்கல் மூலம் A²-ஐக் காண்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Square A using matrix multiplication. Form the two scalar multiples separately.",
+            "ta": "அணிப் பெருக்கலைப் பயன்படுத்தி A-யின் வர்க்கத்தைக் காண்க. இரு திசையிலிப் பெருக்கல்களைத் தனித்தனியாகக் காண்க."
+          },
+          "math": {
+            "latex": "\\begin{aligned}A^2&=\\begin{bmatrix}8&5\\\\-5&3\\end{bmatrix}\\\\5A&=\\begin{bmatrix}15&5\\\\-5&10\\end{bmatrix}\\\\7I_2&=\\begin{bmatrix}7&0\\\\0&7\\end{bmatrix}\\end{aligned}",
+            "fallback": "A²=[8, 5; −5, 3]\n5A=[15, 5; −5, 10]\n7I₂=[7, 0; 0, 7]"
+          }
+        },
+        {
+          "text": {
+            "en": "Combine entries position by position. Each entry becomes zero.",
+            "ta": "ஒத்த இடத்து உறுப்புகளைக் கழித்தும் கூட்டியும் காண்க. ஒவ்வோர் உறுப்பும் பூச்சியமாகிறது."
+          },
+          "math": {
+            "latex": "A^2-5A+7I_2=\\begin{bmatrix}0&0\\\\0&0\\end{bmatrix}",
+            "fallback": "A²−5A+7I₂=[0, 0; 0, 0]"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "A^2-5A+7I_2=\\begin{pmatrix}0&0\\\\0&0\\end{pmatrix}",
+        "fallback": "A^2-5A+7I_2=[0, 0; 0, 0]"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 24,
+      "printedPage": 8,
+      "sourceUrl": "https://tnegadge.s3.amazonaws.com/notification/questbank/1713432060.pdf",
+      "sha256": "c2680b512807e159d8b612fe07e4eb323fe82756531f8598c02512a3e7bf2767",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Direct matrix multiplication yields A²=[8,5;−5,3]. Trace(A)=5, det(A)=7 independently agree with the annihilating polynomial."
+    }
+  },
+  "tn-g10-2024-q42": {
+    "question": {
+      "en": "Find the sum to n terms of the series {{0}}.",
+      "ta": "{{0}} என்ற தொடர் வரிசையின் n உறுப்புகளின் கூடுதல் காண்க.",
+      "notation": [
+        {
+          "latex": "7+77+777+\\ldots",
+          "fallback": "7+77+777+…"
+        }
+      ],
+      "hint": {
+        "en": "How would you write 99 or 999 using powers of ten?",
+        "ta": "99, 999 போன்ற எண்களைப் பத்தின் அடுக்குகள் மூலம் எவ்வாறு எழுதலாம்?"
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Write the term containing k digits as a multiple of a string of k nines.",
+            "ta": "k இலக்கங்களைக் கொண்ட உறுப்பை, k ஒன்பதுகள் கொண்ட எண்ணின் மடங்காக எழுதுக."
+          },
+          "math": {
+            "latex": "t_k=\\dfrac{7}9(10^k-1)",
+            "fallback": "tₖ=7(10ᵏ−1)/9"
+          }
+        },
+        {
+          "text": {
+            "en": "Sum these expressions. Subtracting one for each of the n terms subtracts n in total.",
+            "ta": "இக்கோவைகளைக் கூட்டுக. n உறுப்புகள் ஒவ்வொன்றிலும் ஒன்று கழிக்கப்படுவதால் மொத்தம் n கழிக்கப்படுகிறது."
+          },
+          "math": {
+            "latex": "S_n=\\dfrac{7}9\\left(\\sum_{k=1}^{n}10^k-n\\right)",
+            "fallback": "Sₙ=7/9 × (10+10²+…+10ⁿ−n)"
+          }
+        },
+        {
+          "text": {
+            "en": "The powers of ten form a geometric series with first term and common ratio both ten. Substitute its sum and simplify.",
+            "ta": "பத்தின் அடுக்குகள் முதல் உறுப்பும் பொது விகிதமும் 10 ஆக உள்ள பெருக்குத் தொடராகும். அதன் கூடுதலைப் பிரதியிட்டுச் சுருக்குக."
+          },
+          "math": {
+            "latex": "\\sum_{k=1}^{n}10^k=\\dfrac{10(10^n-1)}{9}",
+            "fallback": "10+10²+…+10ⁿ=10(10ⁿ−1)/9"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "S_n=\\dfrac{70(10^n-1)}{81}-\\dfrac{7n}{9}",
+        "fallback": "Sₙ=70(10ⁿ−1)/81−7n/9"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 26,
+      "printedPage": 10,
+      "sourceUrl": "https://tnegadge.s3.amazonaws.com/notification/questbank/1713432060.pdf",
+      "sha256": "c2680b512807e159d8b612fe07e4eb323fe82756531f8598c02512a3e7bf2767",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "S₁=7 and Sₙ−Sₙ₋₁=7(10ⁿ−1)/9; together these prove the expression for each positive n."
+    }
+  },
+  "tn-g10-2025-q29": {
+    "question": {
+      "en": "Let A = The set of all natural numbers less than 8, B = The set of all prime numbers less than 8, C = The set of even prime numbers. Verify that {{0}}.",
+      "ta": "A என்பது 8-ஐ விடக் குறைவான இயல் எண்களின் கணம், B என்பது 8-ஐ விடக் குறைவான பகா எண்களின் கணம் மற்றும் C என்பது இரட்டைப் படை பகா எண்களின் கணம் எனில் {{0}} என்பதை சரிபார்.",
+      "notation": [
+        {
+          "latex": "(A\\cap B)\\times C=(A\\times C)\\cap(B\\times C)",
+          "fallback": "(A∩B)×C=(A×C)∩(B×C)"
+        }
+      ],
+      "hint": {
+        "en": "List even primes first; how many second coordinates are possible?",
+        "ta": "இரட்டைப் பகா எண்களை முதலில் பட்டியலிடுக. இரண்டாம் உறுப்புக்கு எத்தனை மதிப்புகள் இருக்கலாம்?"
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The only even prime is 2. Every element of B also belongs to A.",
+            "ta": "ஒரே இரட்டைப் பகா எண் 2. B-இன் ஒவ்வோர் உறுப்பும் A-இல் உள்ளது."
+          },
+          "math": {
+            "latex": "\\begin{gathered}A=\\{1,2,3,4,5,6,7\\}\\\\B=\\{2,3,5,7\\},\\quad C=\\{2\\}\\end{gathered}",
+            "fallback": "A={1,2,3,4,5,6,7}, B={2,3,5,7}, C={2}"
+          }
+        },
+        {
+          "text": {
+            "en": "Thus the intersection is B. Pair each member with 2 to get the left side.",
+            "ta": "எனவே வெட்டு B ஆகும். ஒவ்வோர் உறுப்பையும் 2 உடன் இணைத்து இடப்பக்கத்தைக் காண்க."
+          },
+          "math": {
+            "latex": "(A\\cap B)\\times C=\\{(2,2),(3,2),(5,2),(7,2)\\}",
+            "fallback": "(A∩ B)× C={(2,2),(3,2),(5,2),(7,2)}"
+          }
+        },
+        {
+          "text": {
+            "en": "Since B is contained in A, every pair in B × C also belongs to A × C. The intersection on the right is therefore B × C, the same set.",
+            "ta": "B ஆனது A-இன் உட்கணம். எனவே B × C-இல் உள்ள எல்லாச் சோடிகளும் A × C-இல் உள்ளன. வலப்பக்கத்தில் உள்ள வெட்டும் B × C என்பதால் இரு பக்கங்களும் சமம்."
+          },
+          "math": {
+            "latex": "(A\\times C)\\cap(B\\times C)=B\\times C",
+            "fallback": "(A×C)∩(B×C)=B×C"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\{(2,2),(3,2),(5,2),(7,2)\\}",
+        "fallback": "{(2,2),(3,2),(5,2),(7,2)}"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 90,
+      "printedPage": 8,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+      "sha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Enumerate the two finite Cartesian products and their intersection."
+    }
+  },
+  "tn-g10-2025-q31": {
+    "question": {
+      "en": "If {{0}} where {{1}} are primes in ascending order and {{2}} are integers, find the value of {{1}} and {{2}}.",
+      "ta": "{{0}} இங்கு {{1}} என்பன ஏறு வரிசையில் அமைந்த பகா எண்கள் மற்றும் {{2}} என்பன முழுக்கள் எனில் {{1}} மற்றும் {{2}} ஆகியவற்றின் மதிப்புகளைக் காண்க.",
+      "notation": [
+        {
+          "latex": "p_1^{x_1}\\times p_2^{x_2}\\times p_3^{x_3}\\times p_4^{x_4}=113400",
+          "fallback": "p₁^x₁ × p₂^x₂ × p₃^x₃ × p₄^x₄ =113400"
+        },
+        {
+          "latex": "p_1,p_2,p_3,p_4",
+          "fallback": "p₁,p₂,p₃,p₄"
+        },
+        {
+          "latex": "x_1,x_2,x_3,x_4",
+          "fallback": "x₁,x₂,x₃,x₄"
+        }
+      ],
+      "hint": {
+        "en": "Factor the final two zeros as a factor of 100.",
+        "ta": "கடைசியில் உள்ள இரு பூச்சியங்களைக் கொண்டு 100-ஐ ஒரு காரணியாகப் பிரிக்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Split the number into 1134 and 100. Divide 1134 by 2 and then by 7.",
+            "ta": "எண்ணை 1134, 100 ஆகியவற்றின் பெருக்கலாக எழுதுக. 1134-ஐ 2-ஆலும் அதன் ஈவை 7-ஆலும் வகுக்க."
+          },
+          "math": {
+            "latex": "1134=2\\cdot567=2\\cdot7\\cdot81",
+            "fallback": "1134=2·567=2·7·81"
+          }
+        },
+        {
+          "text": {
+            "en": "Write 81 and 100 in prime powers. Combine equal prime bases.",
+            "ta": "81, 100 ஆகியவற்றைப் பகா எண்களின் அடுக்குகளாக எழுதுக. ஒரே அடிமானத்திற்குரிய அடுக்குகளைச் சேர்க்க."
+          },
+          "math": {
+            "latex": "113400=(2\\cdot7\\cdot3^4)(2^2\\cdot5^2)=2^3\\cdot3^4\\cdot5^2\\cdot7",
+            "fallback": "113400=(2·7·3⁴)(2²·5²)=2³·3⁴·5²·7"
+          }
+        },
+        {
+          "text": {
+            "en": "Match the primes in ascending order and read off each exponent.",
+            "ta": "பகா எண்களை ஏறுவரிசையில் பொருத்தி ஒவ்வொன்றின் அடுக்கெண்ணையும் எழுதுக."
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\begin{aligned}(p_1,p_2,p_3,p_4)&=(2,3,5,7)\\\\(x_1,x_2,x_3,x_4)&=(3,4,2,1)\\end{aligned}",
+        "fallback": "(p₁,p₂,p₃,p₄)=(2,3,5,7); (x₁,x₂,x₃,x₄)=(3,4,2,1)"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 90,
+      "printedPage": 8,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+      "sha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Prime factorization is unique; 8×81×25×7=113400."
+    }
+  },
+  "tn-g10-2025-q32": {
+    "question": {
+      "en": "Find the sum of the series {{0}}.",
+      "ta": "கூடுதல் காண்க. {{0}}.",
+      "notation": [
+        {
+          "latex": "6^2+7^2+8^2+\\ldots+21^2",
+          "fallback": "6²+7²+8²+…+21²"
+        }
+      ],
+      "hint": {
+        "en": "Which five terms would be included unnecessarily in a sum starting at 1?",
+        "ta": "1-இல் தொடங்கினால் தேவைக்கு அதிகமாகச் சேரும் ஐந்து உறுப்புகள் எவை?"
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "The square sum begins at six, so subtract the first five squares from the first twenty-one squares.",
+            "ta": "வர்க்கங்களின் கூடுதல் 6-இல் தொடங்குவதால் முதல் 21 வர்க்கங்களின் கூடுதலிலிருந்து முதல் 5 வர்க்கங்களின் கூடுதலைக் கழிக்க."
+          },
+          "math": {
+            "latex": "\\sum_{k=1}^n k^2=\\dfrac{n(n+1)(2n+1)}6",
+            "fallback": "1²+…+n²=n(n+1)(2n+1)/6"
+          }
+        },
+        {
+          "text": {
+            "en": "Apply n(n + 1)(2n + 1)/6 with n = 21 and n = 5.",
+            "ta": "n = 21 மற்றும் n = 5 ஆகியவற்றிற்கு n(n + 1)(2n + 1)/6 சூத்திரத்தைப் பயன்படுத்துக: 3311 − 55."
+          },
+          "math": {
+            "latex": "\\dfrac{21\\times 22\\times 43}{6}-\\dfrac{5\\times 6\\times 11}{6}=3311-55",
+            "fallback": "(21 × 22 × 43)/6 − (5 × 6 × 11)/6 = 3311 − 55"
+          }
+        },
+        {
+          "text": {
+            "en": "Subtract 55 from 3311 to obtain the final sum.",
+            "ta": "3311-இலிருந்து 55-ஐக் கழித்து இறுதிக் கூடுதல் 3256-ஐக் காண்க."
+          },
+          "math": {
+            "latex": "3311-55=3256",
+            "fallback": "3311 − 55 = 3256"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "3256",
+        "fallback": "3256"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 90,
+      "printedPage": 8,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+      "sha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Direct summation of sixteen squares 6² through 21² gives 3256."
+    }
+  },
+  "tn-g10-2025-q33": {
+    "question": {
+      "en": "If {{0}} and {{1}}, show that {{2}}.",
+      "ta": "{{0}} மற்றும் {{1}} எனில் {{2}} என்பதைச் சரிபார்க்க.",
+      "notation": [
+        {
+          "latex": "A=\\begin{pmatrix}1&2&1\\\\2&-1&1\\end{pmatrix}",
+          "fallback": "A=[1, 2, 1; 2, -1, 1]"
+        },
+        {
+          "latex": "B=\\begin{pmatrix}2&-1\\\\-1&4\\\\0&2\\end{pmatrix}",
+          "fallback": "B=[2, -1; -1, 4; 0, 2]"
+        },
+        {
+          "latex": "(AB)^T=B^TA^T",
+          "fallback": "(AB)ᵀ=BᵀAᵀ"
+        }
+      ],
+      "hint": {
+        "en": "Multiply A by B before transposing the product.",
+        "ta": "நிரை நிரல் மாற்றம் செய்வதற்கு முன் A-ஐ B-ஆல் பெருக்குக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Take row-by-column products to find AB.",
+            "ta": "நிரை-நிரல் பெருக்கல் மூலம் AB-ஐக் காண்க."
+          },
+          "math": {
+            "latex": "AB=\\begin{pmatrix}0&9\\\\5&-4\\end{pmatrix}",
+            "fallback": "AB=[0, 9; 5, -4]"
+          }
+        },
+        {
+          "text": {
+            "en": "Exchange the rows and columns of this product.",
+            "ta": "இப்பெருக்கற்பலனின் நிரைகளையும் நிரல்களையும் இடம் மாற்றுக."
+          },
+          "math": {
+            "latex": "(AB)^T=\\begin{pmatrix}0&5\\\\9&-4\\end{pmatrix}",
+            "fallback": "(AB)^T=[0, 5; 9, -4]"
+          }
+        },
+        {
+          "text": {
+            "en": "Transpose B and A separately before multiplying them in reverse order.",
+            "ta": "B, A இரண்டிற்கும் தனித்தனியே நிரை நிரல் மாற்றம் செய்து வரிசையை மாற்றிப் பெருக்குக."
+          },
+          "math": {
+            "latex": "\\begin{gathered}B^T=\\begin{pmatrix}2&-1&0\\\\-1&4&2\\end{pmatrix}\\\\ A^T=\\begin{pmatrix}1&2\\\\2&-1\\\\1&1\\end{pmatrix}\\end{gathered}",
+            "fallback": "Bᵀ=[2, -1, 0; -1, 4, 2]; Aᵀ=[1, 2; 2, -1; 1, 1]"
+          }
+        },
+        {
+          "text": {
+            "en": "These row-by-column products match the entries of the transposed product.",
+            "ta": "இங்கு நிரை-நிரல் பெருக்கலால் கிடைக்கும் உறுப்புகள் (AB)-இன் நிரை நிரல் மாற்று அணியின் உறுப்புகளுடன் பொருந்துகின்றன."
+          },
+          "math": {
+            "latex": "B^TA^T=\\begin{pmatrix}2-2+0&4+1+0\\\\-1+8+2&-2-4+2\\end{pmatrix}",
+            "fallback": "B^TA^T=[2-2+0, 4+1+0; -1+8+2, -2-4+2]"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "(AB)^T=B^TA^T=\\begin{pmatrix}0&5\\\\9&-4\\end{pmatrix}",
+        "fallback": "(AB)^T=B^TA^T=[0, 5; 9, -4]"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 91,
+      "printedPage": 9,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+      "sha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Independently multiply the transposes and compare all four entries to (AB)ᵀ."
+    }
+  },
+  "tn-g10-2025-q42": {
+    "question": {
+      "en": "Determine the nature of the roots of the equation : {{0}}",
+      "ta": "{{0}} என்ற சமன்பாட்டின் மூலங்களின் தன்மையை ஆராய்க.",
+      "notation": [
+        {
+          "latex": "(x-1)^2+(x-2)^2+(x-3)^2=0",
+          "fallback": "(x-1)²+(x-2)²+(x-3)²=0"
+        }
+      ],
+      "hint": {
+        "en": "Find the discriminant after collecting like powers of x.",
+        "ta": "x-இன் ஒத்த அடுக்குகளின் உறுப்புகளைச் சேர்த்துத் தன்மைகாட்டியைக் காண்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Expand the squares and combine like terms to identify the quadratic coefficients.",
+            "ta": "வர்க்கங்களை விரித்து ஒத்த உறுப்புகளைக் கூட்டி இருபடிச் சமன்பாட்டின் கெழுக்களைக் காண்க."
+          },
+          "math": {
+            "latex": "3x^2-12x+14=0",
+            "fallback": "3x²-12x+14=0"
+          }
+        },
+        {
+          "text": {
+            "en": "Compute the discriminant. A negative discriminant gives two nonreal complex conjugate roots.",
+            "ta": "மூலங்களின் தன்மைகாட்டியைக் காண்க. அது எதிர்மம் என்பதால் மெய்யல்லாத இரு இணைச் சிக்கலெண் மூலங்கள் கிடைக்கும்."
+          },
+          "math": {
+            "latex": "\\Delta=(-12)^2-4(3)(14)=144-168=-24<0",
+            "fallback": "Δ=(−12)²−4(3)(14)=−24<0"
+          }
+        }
+      ],
+      "answer": {
+        "en": "Two nonreal complex conjugate roots.",
+        "ta": "மெய்யல்லாத இரு இணைச் சிக்கலெண் மூலங்கள்."
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 92,
+      "printedPage": 10,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+      "sha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Complete the square to obtain 3(x−2)²+2=0, independently excluding all real roots."
+    }
+  },
+  "tn-g10-2026-q29": {
+    "question": {
+      "en": "Let {{0}}, {{1}} and {{2}}. Verify that {{3}}.",
+      "ta": "{{0}}, {{1}} மற்றும் {{2}} எனில், {{3}} என்பதைச் சரிபார்க்கவும்.",
+      "notation": [
+        {
+          "latex": "A=\\{x\\in\\mathbb W\\,/\\,x<2\\}",
+          "fallback": "A={x∈W | x<2}"
+        },
+        {
+          "latex": "B=\\{x\\in\\mathbb N\\,/\\,1<x\\le4\\}",
+          "fallback": "B={x∈ℕ | 1<x≤4}"
+        },
+        {
+          "latex": "C=\\{3,5\\}",
+          "fallback": "C={3,5}"
+        },
+        {
+          "latex": "A\\times(B\\cap C)=(A\\times B)\\cap(A\\times C)",
+          "fallback": "A×(B∩ C)=(A× B)∩(A× C)"
+        }
+      ],
+      "hint": {
+        "en": "What is the only element common to B and C?",
+        "ta": "B, C இரண்டிற்கும் பொதுவான ஒரே உறுப்பு எது?"
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "List the members of each set. The natural numbers begin at 1 and the whole numbers at 0.",
+            "ta": "ஒவ்வொரு கணத்தின் உறுப்புகளையும் பட்டியலிடுக. இயல் எண்கள் 1-இலும் முழு எண்கள் 0-இலும் தொடங்கும்."
+          },
+          "math": {
+            "latex": "\\begin{gathered}A=\\{0,1\\},\\quad B=\\{2,3,4\\}\\\\ C=\\{3,5\\}\\end{gathered}",
+            "fallback": "A={0,1}, B={2,3,4}, C={3,5}"
+          }
+        },
+        {
+          "text": {
+            "en": "First combine B and C, then pair each member of A with every member of that result.",
+            "ta": "முதலில் B, C ஆகியவற்றுக்குக் கொடுக்கப்பட்ட கணச்செயலைச் செய்க. கிடைத்த கணத்தின் ஒவ்வோர் உறுப்புடனும் A-இன் ஒவ்வோர் உறுப்பையும் இணைக்க."
+          },
+          "math": {
+            "latex": "B\\cap C=\\{3\\}",
+            "fallback": "B∩C={3}"
+          }
+        },
+        {
+          "text": {
+            "en": "This gives the left side.",
+            "ta": "இதனால் இடப்பக்கம் கிடைக்கிறது."
+          },
+          "math": {
+            "latex": "\\{(0,3),(1,3)\\}",
+            "fallback": "{(0,3),(1,3)}"
+          }
+        },
+        {
+          "text": {
+            "en": "For the right side, form the two products separately.",
+            "ta": "வலப்பக்கத்திற்காக இரு கார்டீசியன் பெருக்கல்களையும் தனித்தனியே எழுதுக."
+          },
+          "math": {
+            "latex": "\\begin{aligned}A\\times B&=\\{(0,2),(0,3),(0,4),(1,2),(1,3),(1,4)\\}\\\\A\\times C&=\\{(0,3),(0,5),(1,3),(1,5)\\}\\end{aligned}",
+            "fallback": "A×B={(0,2),(0,3),(0,4),(1,2),(1,3),(1,4)}, A×C={(0,3),(0,5),(1,3),(1,5)}"
+          }
+        },
+        {
+          "text": {
+            "en": "Keep only pairs common to both products. The result agrees with the left side.",
+            "ta": "இரு பெருக்கல்களுக்கும் பொதுவான சோடிகளை மட்டும் எடுக்க. கிடைத்த கணம் இடப்பக்கத்திற்குச் சமம்."
+          },
+          "math": {
+            "latex": "\\{(0,3),(1,3)\\}",
+            "fallback": "{(0,3),(1,3)}"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "\\{(0,3),(1,3)\\}",
+        "fallback": "{(0,3),(1,3)}"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 84,
+      "printedPage": 8,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf",
+      "sha256": "2d16464b2bb8b360c704936dfbd46131ba9c7fcbe93f203435c473cfee86b754",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Enumerate both products and intersect them to obtain precisely (0,3),(1,3)."
+    }
+  },
+  "tn-g10-2026-q31": {
+    "question": {
+      "en": "Find the sum of all natural numbers between 300 and 600 which are divisible by 7.",
+      "ta": "300-க்கும் 600-க்கும் இடையே 7-ஆல் வகுபடும் அனைத்து இயல் எண்களின் கூடுதல் காண்க.",
+      "notation": [],
+      "hint": {
+        "en": "Find the first and last multiples of seven within the interval.",
+        "ta": "இடைவெளியில் உள்ள 7-இன் முதல் மற்றும் கடைசி மடங்குகளைக் காண்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Identify the first and last natural numbers between 300 and 600 divisible by 7.",
+            "ta": "300-க்கும் 600-க்கும் இடையே 7-ஆல் வகுபடும் முதல் மற்றும் கடைசி இயல் எண்களைக் காண்க."
+          },
+          "math": {
+            "latex": "a = 301, \\quad d = 7, \\quad l = 595",
+            "fallback": "AP: 301, 308, ..., 595; a = 301, d = 7, l = 595"
+          }
+        },
+        {
+          "text": {
+            "en": "Find the number of terms n.",
+            "ta": "உறுப்புகளின் எண்ணிக்கை n காண்க."
+          },
+          "math": {
+            "latex": "n = \\dfrac{595 - 301}{7} + 1 = \\dfrac{294}{7} + 1 = 43",
+            "fallback": "n = (595 - 301)/7 + 1 = 294/7 + 1 = 42 + 1 = 43"
+          }
+        },
+        {
+          "text": {
+            "en": "Compute the sum S_43 = (n/2)(a + l).",
+            "ta": "கூடுதல் S_43 = (n/2)(a + l) கணக்கிடுக."
+          },
+          "math": {
+            "latex": "S_{43} = \\dfrac{43}{2}(301 + 595) = \\dfrac{43}{2}(896) = 43 \\times 448 = 19264",
+            "fallback": "S_43 = (43/2)(301 + 595) = (43/2)(896) = 43 * 448 = 19264"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "19264",
+        "fallback": "19264"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 84,
+      "printedPage": 8,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf",
+      "sha256": "2d16464b2bb8b360c704936dfbd46131ba9c7fcbe93f203435c473cfee86b754",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "The multiples are 7×43,…,7×85; summing those forty-three multiples gives 19264."
+    }
+  },
+  "tn-g10-2026-q32": {
+    "question": {
+      "en": "Find the sum to n terms of the series. {{0}}",
+      "ta": "{{0}} என்ற தொடர் வரிசையின் n-உறுப்புகளின் கூடுதல் காண்க.",
+      "notation": [
+        {
+          "latex": "3+33+333+\\ldots",
+          "fallback": "3+33+333+…"
+        }
+      ],
+      "hint": {
+        "en": "Compare a number of repeating threes with the same number of repeating nines.",
+        "ta": "தொடர்ந்து 3 வரும் எண்ணை அதே எண்ணிக்கையிலான இலக்கங்கள் 9 ஆக உள்ள எண்ணுடன் ஒப்பிடுக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Write the term containing k digits as a multiple of a string of k nines.",
+            "ta": "k இலக்கங்களைக் கொண்ட உறுப்பை, k ஒன்பதுகள் கொண்ட எண்ணின் மடங்காக எழுதுக."
+          },
+          "math": {
+            "latex": "t_k=\\dfrac{3}9(10^k-1)",
+            "fallback": "tₖ=3(10ᵏ−1)/9"
+          }
+        },
+        {
+          "text": {
+            "en": "Sum these expressions. Subtracting one for each of the n terms subtracts n in total.",
+            "ta": "இக்கோவைகளைக் கூட்டுக. n உறுப்புகள் ஒவ்வொன்றிலும் ஒன்று கழிக்கப்படுவதால் மொத்தம் n கழிக்கப்படுகிறது."
+          },
+          "math": {
+            "latex": "S_n=\\dfrac{3}9\\left(\\sum_{k=1}^{n}10^k-n\\right)",
+            "fallback": "Sₙ=3/9 × (10+10²+…+10ⁿ−n)"
+          }
+        },
+        {
+          "text": {
+            "en": "The powers of ten form a geometric series with first term and common ratio both ten. Substitute its sum and simplify.",
+            "ta": "பத்தின் அடுக்குகள் முதல் உறுப்பும் பொது விகிதமும் 10 ஆக உள்ள பெருக்குத் தொடராகும். அதன் கூடுதலைப் பிரதியிட்டுச் சுருக்குக."
+          },
+          "math": {
+            "latex": "\\sum_{k=1}^{n}10^k=\\dfrac{10(10^n-1)}{9}",
+            "fallback": "10+10²+…+10ⁿ=10(10ⁿ−1)/9"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "S_n=\\dfrac{10(10^n-1)}{27}-\\dfrac n3",
+        "fallback": "Sₙ=10(10ⁿ−1)/27−n/3"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 84,
+      "printedPage": 8,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf",
+      "sha256": "2d16464b2bb8b360c704936dfbd46131ba9c7fcbe93f203435c473cfee86b754",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "S₁=3 and Sₙ−Sₙ₋₁=(10ⁿ−1)/3 for positive n."
+    }
+  },
+  "tn-g10-2026-q33": {
+    "question": {
+      "en": "If {{0}} and {{1}}, verify that {{2}}.",
+      "ta": "{{0}}, {{1}} எனில், {{2}} என்பதைச் சரிபார்க்கவும்.",
+      "notation": [
+        {
+          "latex": "A=\\begin{pmatrix}5&2&9\\\\1&2&8\\end{pmatrix}",
+          "fallback": "A=[5, 2, 9; 1, 2, 8]"
+        },
+        {
+          "latex": "B=\\begin{pmatrix}1&7\\\\1&2\\\\5&-1\\end{pmatrix}",
+          "fallback": "B=[1, 7; 1, 2; 5, -1]"
+        },
+        {
+          "latex": "(AB)^T=B^TA^T",
+          "fallback": "(AB)ᵀ=BᵀAᵀ"
+        }
+      ],
+      "hint": {
+        "en": "Multiply A by B before transposing the product.",
+        "ta": "நிரை நிரல் மாற்றம் செய்வதற்கு முன் A-ஐ B-ஆல் பெருக்குக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Take row-by-column products to find AB.",
+            "ta": "நிரை-நிரல் பெருக்கல் மூலம் AB-ஐக் காண்க."
+          },
+          "math": {
+            "latex": "AB=\\begin{pmatrix}52&30\\\\43&3\\end{pmatrix}",
+            "fallback": "AB=[52, 30; 43, 3]"
+          }
+        },
+        {
+          "text": {
+            "en": "Exchange the rows and columns of this product.",
+            "ta": "இப்பெருக்கற்பலனின் நிரைகளையும் நிரல்களையும் இடம் மாற்றுக."
+          },
+          "math": {
+            "latex": "(AB)^T=\\begin{pmatrix}52&43\\\\30&3\\end{pmatrix}",
+            "fallback": "(AB)^T=[52, 43; 30, 3]"
+          }
+        },
+        {
+          "text": {
+            "en": "Transpose B and A separately before multiplying them in reverse order.",
+            "ta": "B, A இரண்டிற்கும் தனித்தனியே நிரை நிரல் மாற்றம் செய்து வரிசையை மாற்றிப் பெருக்குக."
+          },
+          "math": {
+            "latex": "\\begin{gathered}B^T=\\begin{pmatrix}1&1&5\\\\7&2&-1\\end{pmatrix}\\\\ A^T=\\begin{pmatrix}5&1\\\\2&2\\\\9&8\\end{pmatrix}\\end{gathered}",
+            "fallback": "Bᵀ=[1, 1, 5; 7, 2, -1]; Aᵀ=[5, 1; 2, 2; 9, 8]"
+          }
+        },
+        {
+          "text": {
+            "en": "These row-by-column products match the entries of the transposed product.",
+            "ta": "இங்கு நிரை-நிரல் பெருக்கலால் கிடைக்கும் உறுப்புகள் (AB)-இன் நிரை நிரல் மாற்று அணியின் உறுப்புகளுடன் பொருந்துகின்றன."
+          },
+          "math": {
+            "latex": "B^TA^T=\\begin{pmatrix}5+2+45&1+2+40\\\\35+4-9&7+4-8\\end{pmatrix}",
+            "fallback": "B^TA^T=[5+2+45, 1+2+40; 35+4-9, 7+4-8]"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "(AB)^T=B^TA^T=\\begin{pmatrix}52&43\\\\30&3\\end{pmatrix}",
+        "fallback": "(AB)^T=B^TA^T=[52, 43; 30, 3]"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 84,
+      "printedPage": 8,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf",
+      "sha256": "2d16464b2bb8b360c704936dfbd46131ba9c7fcbe93f203435c473cfee86b754",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Independently multiply the transposes and compare all four entries to (AB)ᵀ."
+    }
+  },
+  "tn-g10-2026-q42": {
+    "question": {
+      "en": "If α and β are the roots of the equation {{0}}, then form a quadratic equation whose roots are {{1}} and {{2}}.",
+      "ta": "α மற்றும் β என்பன {{0}} எனும் இருபடிச்சமன்பாட்டின் மூலங்கள் எனில், {{1}} மற்றும் {{2}} ஆகியவற்றை மூலங்களாகக் கொண்ட இருபடிச்சமன்பாட்டைக் காண்க.",
+      "notation": [
+        {
+          "latex": "2x^2-3x+1=0",
+          "fallback": "2x²-3x+1=0"
+        },
+        {
+          "latex": "\\dfrac1{\\alpha^2}",
+          "fallback": "1/α²"
+        },
+        {
+          "latex": "\\dfrac1{\\beta^2}",
+          "fallback": "1/β²"
+        }
+      ],
+      "hint": {
+        "en": "Try factoring the original quadratic before transforming its roots.",
+        "ta": "மூலங்களை மாற்றுவதற்கு முன் கொடுக்கப்பட்ட கோவையைக் காரணிப்படுத்திப் பார்க்க."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Factor the given quadratic to find its roots. Neither root is zero, so their reciprocals exist.",
+            "ta": "கொடுக்கப்பட்ட இருபடிக் கோவையைக் காரணிப்படுத்தி மூலங்களைக் காண்க. இரு மூலங்களும் பூச்சியமற்றவை என்பதால் அவற்றின் தலைகீழிகள் உள்ளன."
+          },
+          "math": {
+            "latex": "(2x-1)(x-1)=0\\implies x\\in\\left\\{\\dfrac12,1\\right\\}",
+            "fallback": "(2x−1)(x−1)=0 gives x∈{1/2,1}"
+          }
+        },
+        {
+          "text": {
+            "en": "Square each root and take its reciprocal.",
+            "ta": "ஒவ்வொரு மூலத்தின் வர்க்கத்தையும் கண்டு அதன் தலைகீழியை எடுக்க."
+          },
+          "math": {
+            "latex": "\\dfrac1{(1/2)^2}=4,\\quad \\dfrac1{1^2}=1",
+            "fallback": "1/(1/2)²=4, 1/1²=1"
+          }
+        },
+        {
+          "text": {
+            "en": "A monic quadratic with these roots is the product of the corresponding linear factors, set equal to zero.",
+            "ta": "இம்மூலங்களுக்குரிய நேரிய காரணிகளைப் பெருக்கி பூச்சியத்திற்குச் சமப்படுத்தினால் வேண்டிய இருபடிச்சமன்பாடு கிடைக்கும்."
+          },
+          "math": {
+            "latex": "(x-4)(x-1)=x^2-5x+4",
+            "fallback": "(x-4)(x-1)=x²-5x+4"
+          }
+        }
+      ],
+      "answer": {
+        "latex": "x^2-5x+4=0",
+        "fallback": "x²-5x+4=0"
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 86,
+      "printedPage": 10,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf",
+      "sha256": "2d16464b2bb8b360c704936dfbd46131ba9c7fcbe93f203435c473cfee86b754",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Vieta gives sum 3/2 and product 1/2 for the original roots, hence new sum 5 and product 4."
+    }
+  },
+  "tn-g10-2024-q30": {
+    "question": {
+      "en": "Let {{0}} and {{1}} be two sets. Let {{2}} be a function given by {{3}}. Represent this function (i) by arrow diagram (ii) in a table form (iii) as a set of ordered pairs (iv) in a graphical form.",
+      "ta": "{{0}} மற்றும் {{1}} என்பன இரு கணங்கள் என்க. {{2}} எனும் சார்பு {{3}} எனக் கொடுக்கப்பட்டுள்ளது. இச்சார்பினைக் கொண்டு (i) அம்புக்குறி படம் (ii) அட்டவணை (iii) வரிசைச் சோடிகளின் கணம் (iv) வரைபடம் ஆகியவற்றைக் குறிக்கவும்.",
+      "notation": [
+        {
+          "latex": "A=\\{0,1,2,3\\}",
+          "fallback": "A={0,1,2,3}"
+        },
+        {
+          "latex": "B=\\{1,3,5,7,9\\}",
+          "fallback": "B={1,3,5,7,9}"
+        },
+        {
+          "latex": "f:A\\to B",
+          "fallback": "f:A→B"
+        },
+        {
+          "latex": "f(x)=2x+1",
+          "fallback": "f(x)=2x+1"
+        }
+      ],
+      "hint": {
+        "en": "Build a value table from only the supplied inputs.",
+        "ta": "கொடுக்கப்பட்ட உள்ளீடுகளை மட்டும் கொண்டு மதிப்பு அட்டவணையை உருவாக்குக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Evaluate the rule for each input in A. Each image is the second coordinate paired with that input.",
+            "ta": "A-இல் உள்ள ஒவ்வொரு உள்ளீட்டிற்கும் சார்பின் விதியைப் பயன்படுத்துக. ஒவ்வோர் உள்ளீட்டுடன் அதன் பிம்பத்தை இரண்டாம் உறுப்பாக இணைக்க."
+          },
+          "math": {
+            "latex": "f(0)=2(0)+1=1,\\quad f(3)=2(3)+1=7",
+            "fallback": "f(0)=2(0)+1=1,  f(3)=2(3)+1=7"
+          }
+        },
+        {
+          "text": {
+            "en": "In the arrow diagram, join each input to its image. The element 9 stays in B with no incoming arrow.",
+            "ta": "அம்புக்குறிப் படத்தில் ஒவ்வொரு உள்ளீட்டையும் அதன் பிம்பத்துடன் இணைக்க. B-இன் உறுப்பு 9-க்கு அம்புக்குறி எதுவும் வராது."
+          }
+        },
+        {
+          "text": {
+            "en": "Place the inputs in the first row and their images immediately below them.",
+            "ta": "முதல் நிரையில் உள்ளீடுகளையும் அவற்றிற்குக் கீழே பிம்பங்களையும் எழுதுக."
+          },
+          "math": {
+            "latex": "\\begin{array}{c|cccc}x&0&1&2&3\\\\\\hline f(x)&1&3&5&7\\end{array}",
+            "fallback": "x: 0, 1, 2, 3; f(x): 1, 3, 5, 7"
+          }
+        },
+        {
+          "text": {
+            "en": "Read the columns of the table as ordered pairs.",
+            "ta": "அட்டவணையின் நிரல்களை வரிசைச் சோடிகளாக வாசிக்க."
+          },
+          "math": {
+            "latex": "f=\\{(0,1),(1,3),(2,5),(3,7)\\}",
+            "fallback": "f={(0,1),(1,3),(2,5),(3,7)}"
+          }
+        },
+        {
+          "text": {
+            "en": "Plot these pairs as separate points. The domain contains only the listed inputs, so the points must stay unjoined.",
+            "ta": "வரிசைச் சோடிகளைத் தனித்தனிப் புள்ளிகளாகக் குறிக்க. பட்டியலில் உள்ள மதிப்புகள் மட்டுமே சார்பகத்தில் இருப்பதால் இப்புள்ளிகளை இணைக்கக் கூடாது."
+          }
+        }
+      ],
+      "answer": {
+        "latex": "f=\\{(0,1),(1,3),(2,5),(3,7)\\}",
+        "fallback": "f={(0,1),(1,3),(2,5),(3,7)}"
+      },
+      "figure": {
+        "path": "figures/function-representations-2024.svg",
+        "description": {
+          "en": "Arrows from A to B and separate graph points for (0,1),(1,3),(2,5),(3,7). There is no arrow ending at 9.",
+          "ta": "A-லிருந்து B-க்குச் செல்லும் அம்புகளும் வரைபடத்தில் தனித்தனிப் புள்ளிகளும் (0,1),(1,3),(2,5),(3,7) என்ற சோடிகளைக் குறிக்கின்றன. 9-இல் முடியும் அம்பு இல்லை."
+        }
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 24,
+      "printedPage": 8,
+      "sourceUrl": "https://tnegadge.s3.amazonaws.com/notification/questbank/1713432060.pdf",
+      "sha256": "c2680b512807e159d8b612fe07e4eb323fe82756531f8598c02512a3e7bf2767",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [
+        "i",
+        "ii",
+        "iii",
+        "iv"
+      ],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Evaluated the function on every domain element, checked every graph coordinate and arrow endpoint, and verified the extra codomain member 9 has no preimage."
+    }
+  },
+  "tn-g10-2025-q30": {
+    "question": {
+      "en": "Let {{2}} be a function defined by {{3}}, where {{0}}, {{1}}. Represent f by (i) set of ordered pairs (ii) a table (iii) an arrow diagram (iv) a graph.",
+      "ta": "{{2}} என்ற சார்பானது {{3}}, என வரையறுக்கப்படுகிறது. இங்கு, {{0}}, {{1}} ஆக இருக்கும்போது சார்பு f-ஐ பின்வரும் முறைகளில் குறிக்க. (i) வரிசைச் சோடிகளின் கணம் (ii) அட்டவணை (iii) அம்புக்குறி படம் (iv) வரைபடம்.",
+      "notation": [
+        {
+          "latex": "A=\\{2,4,6,10,12\\}",
+          "fallback": "A={2,4,6,10,12}"
+        },
+        {
+          "latex": "B=\\{0,1,2,4,5,9\\}",
+          "fallback": "B={0,1,2,4,5,9}"
+        },
+        {
+          "latex": "f:A\\to B",
+          "fallback": "f:A→B"
+        },
+        {
+          "latex": "f(x)=\\dfrac{x}{2}-1",
+          "fallback": "f(x)=x/2−1"
+        }
+      ],
+      "hint": {
+        "en": "Build a value table from only the supplied inputs.",
+        "ta": "கொடுக்கப்பட்ட உள்ளீடுகளை மட்டும் கொண்டு மதிப்பு அட்டவணையை உருவாக்குக."
+      }
+    },
+    "solution": {
+      "steps": [
+        {
+          "text": {
+            "en": "Evaluate the rule for each input in A. Each image is the second coordinate paired with that input.",
+            "ta": "A-இல் உள்ள ஒவ்வொரு உள்ளீட்டிற்கும் சார்பின் விதியைப் பயன்படுத்துக. ஒவ்வோர் உள்ளீட்டுடன் அதன் பிம்பத்தை இரண்டாம் உறுப்பாக இணைக்க."
+          },
+          "math": {
+            "latex": "f(2)=\\dfrac22-1=0,\\quad f(12)=\\dfrac{12}2-1=5",
+            "fallback": "f(2)=2/2−1=0, f(12)=12/2−1=5"
+          }
+        },
+        {
+          "text": {
+            "en": "Pair each input with the value obtained from the rule.",
+            "ta": "ஒவ்வொரு உள்ளீட்டிற்கும் சார்பின் விதியால் கிடைத்த மதிப்பை இணைக்க."
+          },
+          "math": {
+            "latex": "f=\\{(2,0),(4,1),(6,2),(10,4),(12,5)\\}",
+            "fallback": "f={(2,0),(4,1),(6,2),(10,4),(12,5)}"
+          }
+        },
+        {
+          "text": {
+            "en": "Place the inputs in the first row and their images immediately below them.",
+            "ta": "முதல் நிரையில் உள்ளீடுகளையும் அவற்றிற்குக் கீழே பிம்பங்களையும் எழுதுக."
+          },
+          "math": {
+            "latex": "\\begin{array}{c|ccccc}x&2&4&6&10&12\\\\\\hline f(x)&0&1&2&4&5\\end{array}",
+            "fallback": "x: 2, 4, 6, 10, 12; f(x): 0, 1, 2, 4, 5"
+          }
+        },
+        {
+          "text": {
+            "en": "In the arrow diagram, join each input to its image. The element 9 stays in B with no incoming arrow.",
+            "ta": "அம்புக்குறிப் படத்தில் ஒவ்வொரு உள்ளீட்டையும் அதன் பிம்பத்துடன் இணைக்க. B-இன் உறுப்பு 9-க்கு அம்புக்குறி எதுவும் வராது."
+          }
+        },
+        {
+          "text": {
+            "en": "Plot these pairs as separate points. The domain contains only the listed inputs, so the points must stay unjoined.",
+            "ta": "வரிசைச் சோடிகளைத் தனித்தனிப் புள்ளிகளாகக் குறிக்க. பட்டியலில் உள்ள மதிப்புகள் மட்டுமே சார்பகத்தில் இருப்பதால் இப்புள்ளிகளை இணைக்கக் கூடாது."
+          }
+        }
+      ],
+      "answer": {
+        "latex": "f=\\{(2,0),(4,1),(6,2),(10,4),(12,5)\\}",
+        "fallback": "f={(2,0),(4,1),(6,2),(10,4),(12,5)}"
+      },
+      "figure": {
+        "path": "figures/function-representations-2025.svg",
+        "description": {
+          "en": "Arrows from A to B and separate graph points for (2,0),(4,1),(6,2),(10,4),(12,5). There is no arrow ending at 9.",
+          "ta": "A-லிருந்து B-க்குச் செல்லும் அம்புகளும் வரைபடத்தில் தனித்தனிப் புள்ளிகளும் (2,0),(4,1),(6,2),(10,4),(12,5) என்ற சோடிகளைக் குறிக்கின்றன. 9-இல் முடியும் அம்பு இல்லை."
+        }
+      }
+    },
+    "evidence": {
+      "officialPdfPage": 90,
+      "printedPage": 8,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+      "sha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384",
+      "sourceReview": "Compared both language versions on the official page image.",
+      "subparts": [
+        "i",
+        "ii",
+        "iii",
+        "iv"
+      ],
+      "pageImageReviewed": [
+        "en",
+        "ta"
+      ],
+      "independentOutcome": "Evaluated the function on every domain element, checked every graph coordinate and arrow endpoint, and verified the extra codomain member 9 has no preimage."
+    }
+  }
+}

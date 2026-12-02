@@ -1,0 +1,18 @@
+{
+  "phase": "before",
+  "url": "https://samacheermaths.in/site/",
+  "checkedAt": "2026-12-02T07:31:56.608Z",
+  "shellStamp": "f1793baecb5d62ee",
+  "homeLabelVisible": false,
+  "answerOpen": "true",
+  "lang": "ta",
+  "examScripts": [
+    "https://samacheermaths.in/site/exam-papers/student-copy.js?v=2",
+    "https://samacheermaths.in/site/exam-papers/student.js?v=2"
+  ],
+  "learned": [
+    "c10-1-1-6-q8"
+  ],
+  "serviceWorkerController": "https://samacheermaths.in/site/service-worker.js",
+  "browser": "156.0.8078.79"
+}

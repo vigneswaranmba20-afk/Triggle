@@ -1,0 +1,42 @@
+{
+  "tn-g10-2022-q43a": {
+    "kind": "exact",
+    "id": "c10-4-ex4-2-q14",
+    "exercise": "4.2",
+    "exerciseQuestion": "14",
+    "evidence": {
+      "englishPdfPage": 188,
+      "tamilPdfPage": 195
+    }
+  },
+  "tn-g10-2024-q21": {
+    "kind": "exact",
+    "id": "c10-5-ex5-1-q7",
+    "exercise": "5.1",
+    "exerciseQuestion": "7",
+    "evidence": {
+      "englishPdfPage": 218,
+      "tamilPdfPage": 224
+    }
+  },
+  "tn-g10-2024-q43a": {
+    "kind": "exact",
+    "id": "c10-4-ex4-2-q11",
+    "exercise": "4.2",
+    "exerciseQuestion": "11",
+    "evidence": {
+      "englishPdfPage": 188,
+      "tamilPdfPage": 194
+    }
+  },
+  "tn-g10-2025-q35": {
+    "kind": "exact",
+    "id": "c10-5-ex5-1-q6",
+    "exercise": "5.1",
+    "exerciseQuestion": "6",
+    "evidence": {
+      "englishPdfPage": 218,
+      "tamilPdfPage": 224
+    }
+  }
+}

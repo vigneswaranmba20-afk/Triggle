@@ -19,7 +19,10 @@ CANONICAL = HERE.parent / "v0-6/canonical-exam-dataset-g10-v0-6.json"
 
 # Reviewed examination PDF page locations, including the page containing both
 # alternatives for each of Q43 and Q44. These are combined DGE PDF page numbers.
+PRACTICE = HERE.parent / "g10-practice"
 PAGE_GROUPS = {
+    2022: (82, [5, 10, 14, 18, 22, 28, 33, 38, 42, 44]),
+    2023: (18, [4, 7, 12, 17, 20, 26, 29, 33, 38, 42, 44]),
     2024: (18, [5, 9, 13, 18, 23, 29, 34, 39, 43, 44]),
     2025: (84, [5, 10, 14, 19, 23, 28, 32, 38, 42, 44]),
     2026: (78, [4, 7, 11, 14, 21, 28, 33, 39, 43, 44]),
@@ -83,7 +86,7 @@ def main():
     if args.sources:
         official_pages(papers, args.sources)
     questions = list(question_metadata(canonical, papers, review["relationships"]))
-    assert Counter(q["year"] for q in questions) == {y: 46 for y in PAGE_GROUPS}
+    assert Counter(q["year"] for q in questions) == {y: 46 for y in (2024, 2025, 2026)}
     assert len({item["id"] for item in review["practice"]}) == len(review["practice"])
     for item in review["practice"]:
         assert set(item["references"]) <= {q["id"] for q in questions}
@@ -94,6 +97,57 @@ def main():
     assert set(review["solutions"]) == matched | standalone.keys()
     source_pages = {question["id"]: question["pdfPage"] for question in questions}
     assert all(source_pages[eid] == entry["officialPdfPage"] for eid, entry in standalone.items())
+    older = json.loads((PRACTICE / "2022-23/inventory.json").read_text())["questions"]
+    for row in older:
+        year, number = row["year"], int(re.match(r"\d+", row["number"])[0])
+        start, ends = PAGE_GROUPS[year]
+        assert row["pdfPage"] == start + next(i for i, last in enumerate(ends) if number <= last)
+        assert row["printedPage"] == row["pdfPage"] - papers[year]["pageRange"]["start"] + 1
+        questions.append({k: row[k] for k in ("id", "year", "number", "marks", "chapter", "pdfPage")})
+    older_by_id = {row["id"]: row for row in older}
+    for row in questions:
+        old = older_by_id.get(row["id"], {})
+        figure = old.get("figureRequired")
+        if row["year"] >= 2024:
+            if row["id"] == "tn-g10-2025-q20":
+                figure = "question"
+            elif row["number"].startswith(("43(", "44(")) or row["number"] == "34" or (
+                    row["number"] == "30" and row["year"] in (2024, 2025)):
+                figure = "solution"
+        if figure:
+            row["requiredFigure"] = figure
+        if old.get("sourceTableRequired") or row["id"] == "tn-g10-2025-q26":
+            row["requiredTable"] = "question"
+    by_id = {row["id"]: row for row in questions}
+    for path in sorted(PRACTICE.glob("*/relationships.json")):
+        for eid, match in json.loads(path.read_text()).items():
+            assert match["kind"] == "exact" and "relationship" not in by_id[eid]
+            assert all(match["evidence"][k] > 0 for k in ("englishPdfPage", "tamilPdfPage"))
+            by_id[eid]["relationship"] = {k: v for k, v in match.items() if k != "evidence"}
+    expected = [str(i) for i in range(1, 43)] + ["43(a)", "43(b)", "44(a)", "44(b)"]
+    for year in PAGE_GROUPS:
+        assert {r["number"] for r in questions if r["year"] == year} == set(expected)
+    assert len(by_id) == len(questions) == 230
+    prompts = json.loads((PRACTICE / "v2-prompts.json").read_text())
+    for batch in sorted(PRACTICE.glob("*/records.json")):
+        for eid, content in json.loads(batch.read_text()).items():
+            row = by_id[eid]
+            assert eid not in prompts, f"duplicate {eid} in {batch}"
+            evidence = content["evidence"]
+            assert evidence["officialPdfPage"] == row["pdfPage"], eid
+            assert set(evidence["pageImageReviewed"]) == {"en", "ta"}, eid
+            assert evidence["independentOutcome"], eid
+            prompts[eid] = content["question"]
+            review["solutions"][eid] = content["solution"]
+    contract = json.loads(subprocess.run(
+        ["node", PRACTICE / "reader-contract.cjs"], check=True, text=True, capture_output=True,
+        input=json.dumps(dict(rows=questions, prompts=prompts, solutions=review["solutions"])),
+    ).stdout)
+    assert set(contract["available"]) == set(prompts) == set(review["solutions"]), (
+        "Incomplete publishable entries", sorted(set(prompts) - set(contract["available"])))
+    for eid, hint in contract["hints"].items():
+        prompts[eid].setdefault("hint", hint)
+
     output = {
         "version": "1.1",
         "chapters": [{"id": i, **chapter} for i, chapter in enumerate(review["chapters"], 1)],
@@ -101,14 +155,31 @@ def main():
         "practice": review["practice"],
         "solutions": review["solutions"],
     }
-    rendered = json.dumps(output, ensure_ascii=False, indent=2) + "\n"
-    dest = PUBLIC / "intelligence.json"
-    if args.check:
-        assert dest.read_text(encoding="utf-8") == rendered, "Public projection is stale"
-    else:
-        dest.write_text(rendered, encoding="utf-8")
-    print(f"PASS: {len(questions)} tags, {len(review['relationships'])} reviewed mappings, "
-          f"{len(review['solutions'])} bilingual solutions, {len(review['practice'])} original practice records")
+    payloads = {"intelligence.json": output, "questions.json": prompts}
+    overview = []
+    for chapter in output["chapters"]:
+        num = chapter["id"]
+        group = [q for q in questions if q["chapter"] == num]
+        ids = {q["id"] for q in group}
+        overview.append(dict(chapter, total=len(ids), worked=len(ids.intersection(contract["available"]))))
+        chapter_index = dict(version=output["version"], chapters=output["chapters"], questions=group,
+            solutions={eid: review["solutions"][eid] for eid in sorted(ids) if eid in review["solutions"]},
+            practice=[r for r in review["practice"] if r["references"][0] in ids])
+        payloads[f"chapters/{num}.json"] = dict(index=chapter_index,
+            prompts={eid: prompts[eid] for eid in sorted(ids) if eid in prompts})
+    payloads["chapters/overview.json"] = dict(chapters=overview)
+    for name, data in payloads.items():
+        rendered = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+        if name.startswith("chapters/"):
+            rendered = json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n"
+        dest = PUBLIC / name
+        if args.check:
+            assert dest.read_text(encoding="utf-8") == rendered, f"Stale {name}"
+        else:
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_text(rendered, encoding="utf-8")
+    print(f"PASS: {len(questions)} source records, {len(prompts)} bilingual worked questions, "
+          f"{len(review['practice'])} separately authored practice records")
 
 
 if __name__ == "__main__":

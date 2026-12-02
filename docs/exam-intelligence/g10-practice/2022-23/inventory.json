@@ -1,0 +1,991 @@
+{
+  "counting": "One record per numbered question or OR alternative. Separate labelled tasks within an alternative remain nested. English and Tamil share the same ID. Unlabelled multiple outputs remain part of their parent.",
+  "papers": {
+    "2022": {
+      "id": "tn-dge-g10-2022-may-maths",
+      "board": "Tamil Nadu Directorate of Government Examinations",
+      "grade": 10,
+      "subject": "Part III Mathematics",
+      "code": "6112",
+      "session": "May 2022",
+      "sourceUrl": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2022_May_SSLC.pdf",
+      "sha256": "e4fc3ce6ef6c0dbc05190bf85dab0e287f4a21ccdb5a7729e02328b1f3f73ede",
+      "pdfPages": [
+        81,
+        91
+      ]
+    },
+    "2023": {
+      "id": "tn-dge-g10-2023-mar-maths",
+      "board": "Tamil Nadu Directorate of Government Examinations",
+      "grade": 10,
+      "subject": "Part III Mathematics",
+      "code": "6822",
+      "session": "March 2023",
+      "sourceUrl": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2023_Mar_SSLC.pdf",
+      "sha256": "4b024b4335889cbba4f4787230aaae1c76d28ae8948b4770539d515c58e0e65c",
+      "pdfPages": [
+        17,
+        28
+      ]
+    }
+  },
+  "questions": [
+    {
+      "id": "tn-g10-2022-q01",
+      "year": 2022,
+      "number": "1",
+      "marks": 1,
+      "chapter": 1,
+      "pdfPage": 82,
+      "printedPage": 2,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q02",
+      "year": 2022,
+      "number": "2",
+      "marks": 1,
+      "chapter": 2,
+      "pdfPage": 82,
+      "printedPage": 2,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q03",
+      "year": 2022,
+      "number": "3",
+      "marks": 1,
+      "chapter": 2,
+      "pdfPage": 82,
+      "printedPage": 2,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q04",
+      "year": 2022,
+      "number": "4",
+      "marks": 1,
+      "chapter": 3,
+      "pdfPage": 82,
+      "printedPage": 2,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q05",
+      "year": 2022,
+      "number": "5",
+      "marks": 1,
+      "chapter": 3,
+      "pdfPage": 82,
+      "printedPage": 2,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q06",
+      "year": 2022,
+      "number": "6",
+      "marks": 1,
+      "chapter": 3,
+      "pdfPage": 83,
+      "printedPage": 3,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q07",
+      "year": 2022,
+      "number": "7",
+      "marks": 1,
+      "chapter": 4,
+      "pdfPage": 83,
+      "printedPage": 3,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q08",
+      "year": 2022,
+      "number": "8",
+      "marks": 1,
+      "chapter": 4,
+      "pdfPage": 83,
+      "printedPage": 3,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q09",
+      "year": 2022,
+      "number": "9",
+      "marks": 1,
+      "chapter": 5,
+      "pdfPage": 83,
+      "printedPage": 3,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q10",
+      "year": 2022,
+      "number": "10",
+      "marks": 1,
+      "chapter": 5,
+      "pdfPage": 83,
+      "printedPage": 3,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q11",
+      "year": 2022,
+      "number": "11",
+      "marks": 1,
+      "chapter": 6,
+      "pdfPage": 84,
+      "printedPage": 4,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q12",
+      "year": 2022,
+      "number": "12",
+      "marks": 1,
+      "chapter": 7,
+      "pdfPage": 84,
+      "printedPage": 4,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q13",
+      "year": 2022,
+      "number": "13",
+      "marks": 1,
+      "chapter": 7,
+      "pdfPage": 84,
+      "printedPage": 4,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q14",
+      "year": 2022,
+      "number": "14",
+      "marks": 1,
+      "chapter": 8,
+      "pdfPage": 84,
+      "printedPage": 4,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q15",
+      "year": 2022,
+      "number": "15",
+      "marks": 2,
+      "chapter": 1,
+      "pdfPage": 85,
+      "printedPage": 5,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q16",
+      "year": 2022,
+      "number": "16",
+      "marks": 2,
+      "chapter": 1,
+      "pdfPage": 85,
+      "printedPage": 5,
+      "subparts": [
+        "i",
+        "ii"
+      ],
+      "figureRequired": "question"
+    },
+    {
+      "id": "tn-g10-2022-q17",
+      "year": 2022,
+      "number": "17",
+      "marks": 2,
+      "chapter": 2,
+      "pdfPage": 85,
+      "printedPage": 5,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q18",
+      "year": 2022,
+      "number": "18",
+      "marks": 2,
+      "chapter": 2,
+      "pdfPage": 85,
+      "printedPage": 5,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q19",
+      "year": 2022,
+      "number": "19",
+      "marks": 2,
+      "chapter": 3,
+      "pdfPage": 86,
+      "printedPage": 6,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q20",
+      "year": 2022,
+      "number": "20",
+      "marks": 2,
+      "chapter": 4,
+      "pdfPage": 86,
+      "printedPage": 6,
+      "subparts": [],
+      "figureRequired": "question"
+    },
+    {
+      "id": "tn-g10-2022-q21",
+      "year": 2022,
+      "number": "21",
+      "marks": 2,
+      "chapter": 5,
+      "pdfPage": 86,
+      "printedPage": 6,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q22",
+      "year": 2022,
+      "number": "22",
+      "marks": 2,
+      "chapter": 5,
+      "pdfPage": 86,
+      "printedPage": 6,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q23",
+      "year": 2022,
+      "number": "23",
+      "marks": 2,
+      "chapter": 5,
+      "pdfPage": 87,
+      "printedPage": 7,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q24",
+      "year": 2022,
+      "number": "24",
+      "marks": 2,
+      "chapter": 6,
+      "pdfPage": 87,
+      "printedPage": 7,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q25",
+      "year": 2022,
+      "number": "25",
+      "marks": 2,
+      "chapter": 7,
+      "pdfPage": 87,
+      "printedPage": 7,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q26",
+      "year": 2022,
+      "number": "26",
+      "marks": 2,
+      "chapter": 7,
+      "pdfPage": 87,
+      "printedPage": 7,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q27",
+      "year": 2022,
+      "number": "27",
+      "marks": 2,
+      "chapter": 8,
+      "pdfPage": 87,
+      "printedPage": 7,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q28",
+      "year": 2022,
+      "number": "28",
+      "marks": 2,
+      "chapter": 3,
+      "pdfPage": 87,
+      "printedPage": 7,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q29",
+      "year": 2022,
+      "number": "29",
+      "marks": 5,
+      "chapter": 1,
+      "pdfPage": 88,
+      "printedPage": 8,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q30",
+      "year": 2022,
+      "number": "30",
+      "marks": 5,
+      "chapter": 2,
+      "pdfPage": 88,
+      "printedPage": 8,
+      "subparts": [
+        "i",
+        "ii"
+      ]
+    },
+    {
+      "id": "tn-g10-2022-q31",
+      "year": 2022,
+      "number": "31",
+      "marks": 5,
+      "chapter": 2,
+      "pdfPage": 88,
+      "printedPage": 8,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q32",
+      "year": 2022,
+      "number": "32",
+      "marks": 5,
+      "chapter": 3,
+      "pdfPage": 88,
+      "printedPage": 8,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q33",
+      "year": 2022,
+      "number": "33",
+      "marks": 5,
+      "chapter": 3,
+      "pdfPage": 88,
+      "printedPage": 8,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q34",
+      "year": 2022,
+      "number": "34",
+      "marks": 5,
+      "chapter": 3,
+      "pdfPage": 89,
+      "printedPage": 9,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q35",
+      "year": 2022,
+      "number": "35",
+      "marks": 5,
+      "chapter": 4,
+      "pdfPage": 89,
+      "printedPage": 9,
+      "subparts": [],
+      "figureRequired": "solution"
+    },
+    {
+      "id": "tn-g10-2022-q36",
+      "year": 2022,
+      "number": "36",
+      "marks": 5,
+      "chapter": 4,
+      "pdfPage": 89,
+      "printedPage": 9,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q37",
+      "year": 2022,
+      "number": "37",
+      "marks": 5,
+      "chapter": 5,
+      "pdfPage": 89,
+      "printedPage": 9,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q38",
+      "year": 2022,
+      "number": "38",
+      "marks": 5,
+      "chapter": 6,
+      "pdfPage": 89,
+      "printedPage": 9,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q39",
+      "year": 2022,
+      "number": "39",
+      "marks": 5,
+      "chapter": 7,
+      "pdfPage": 90,
+      "printedPage": 10,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q40",
+      "year": 2022,
+      "number": "40",
+      "marks": 5,
+      "chapter": 7,
+      "pdfPage": 90,
+      "printedPage": 10,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q41",
+      "year": 2022,
+      "number": "41",
+      "marks": 5,
+      "chapter": 8,
+      "pdfPage": 90,
+      "printedPage": 10,
+      "subparts": [
+        "i",
+        "ii",
+        "iii"
+      ]
+    },
+    {
+      "id": "tn-g10-2022-q42",
+      "year": 2022,
+      "number": "42",
+      "marks": 5,
+      "chapter": 5,
+      "pdfPage": 90,
+      "printedPage": 10,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2022-q43a",
+      "year": 2022,
+      "number": "43(a)",
+      "marks": 8,
+      "chapter": 4,
+      "pdfPage": 91,
+      "printedPage": 11,
+      "subparts": [],
+      "figureRequired": "solution"
+    },
+    {
+      "id": "tn-g10-2022-q43b",
+      "year": 2022,
+      "number": "43(b)",
+      "marks": 8,
+      "chapter": 4,
+      "pdfPage": 91,
+      "printedPage": 11,
+      "subparts": [],
+      "figureRequired": "solution"
+    },
+    {
+      "id": "tn-g10-2022-q44a",
+      "year": 2022,
+      "number": "44(a)",
+      "marks": 8,
+      "chapter": 3,
+      "pdfPage": 91,
+      "printedPage": 11,
+      "subparts": [],
+      "figureRequired": "solution"
+    },
+    {
+      "id": "tn-g10-2022-q44b",
+      "year": 2022,
+      "number": "44(b)",
+      "marks": 8,
+      "chapter": 3,
+      "pdfPage": 91,
+      "printedPage": 11,
+      "subparts": [],
+      "figureRequired": "solution"
+    },
+    {
+      "id": "tn-g10-2023-q01",
+      "year": 2023,
+      "number": "1",
+      "marks": 1,
+      "chapter": 1,
+      "pdfPage": 18,
+      "printedPage": 2,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q02",
+      "year": 2023,
+      "number": "2",
+      "marks": 1,
+      "chapter": 1,
+      "pdfPage": 18,
+      "printedPage": 2,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q03",
+      "year": 2023,
+      "number": "3",
+      "marks": 1,
+      "chapter": 2,
+      "pdfPage": 18,
+      "printedPage": 2,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q04",
+      "year": 2023,
+      "number": "4",
+      "marks": 1,
+      "chapter": 2,
+      "pdfPage": 18,
+      "printedPage": 2,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q05",
+      "year": 2023,
+      "number": "5",
+      "marks": 1,
+      "chapter": 3,
+      "pdfPage": 19,
+      "printedPage": 3,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q06",
+      "year": 2023,
+      "number": "6",
+      "marks": 1,
+      "chapter": 3,
+      "pdfPage": 19,
+      "printedPage": 3,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q07",
+      "year": 2023,
+      "number": "7",
+      "marks": 1,
+      "chapter": 4,
+      "pdfPage": 19,
+      "printedPage": 3,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q08",
+      "year": 2023,
+      "number": "8",
+      "marks": 1,
+      "chapter": 4,
+      "pdfPage": 20,
+      "printedPage": 4,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q09",
+      "year": 2023,
+      "number": "9",
+      "marks": 1,
+      "chapter": 5,
+      "pdfPage": 20,
+      "printedPage": 4,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q10",
+      "year": 2023,
+      "number": "10",
+      "marks": 1,
+      "chapter": 6,
+      "pdfPage": 20,
+      "printedPage": 4,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q11",
+      "year": 2023,
+      "number": "11",
+      "marks": 1,
+      "chapter": 7,
+      "pdfPage": 20,
+      "printedPage": 4,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q12",
+      "year": 2023,
+      "number": "12",
+      "marks": 1,
+      "chapter": 7,
+      "pdfPage": 20,
+      "printedPage": 4,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q13",
+      "year": 2023,
+      "number": "13",
+      "marks": 1,
+      "chapter": 8,
+      "pdfPage": 21,
+      "printedPage": 5,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q14",
+      "year": 2023,
+      "number": "14",
+      "marks": 1,
+      "chapter": 8,
+      "pdfPage": 21,
+      "printedPage": 5,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q15",
+      "year": 2023,
+      "number": "15",
+      "marks": 2,
+      "chapter": 1,
+      "pdfPage": 21,
+      "printedPage": 5,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q16",
+      "year": 2023,
+      "number": "16",
+      "marks": 2,
+      "chapter": 1,
+      "pdfPage": 21,
+      "printedPage": 5,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q17",
+      "year": 2023,
+      "number": "17",
+      "marks": 2,
+      "chapter": 2,
+      "pdfPage": 21,
+      "printedPage": 5,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q18",
+      "year": 2023,
+      "number": "18",
+      "marks": 2,
+      "chapter": 3,
+      "pdfPage": 22,
+      "printedPage": 6,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q19",
+      "year": 2023,
+      "number": "19",
+      "marks": 2,
+      "chapter": 3,
+      "pdfPage": 22,
+      "printedPage": 6,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q20",
+      "year": 2023,
+      "number": "20",
+      "marks": 2,
+      "chapter": 4,
+      "pdfPage": 22,
+      "printedPage": 6,
+      "subparts": [],
+      "figureRequired": "question"
+    },
+    {
+      "id": "tn-g10-2023-q21",
+      "year": 2023,
+      "number": "21",
+      "marks": 2,
+      "chapter": 5,
+      "pdfPage": 23,
+      "printedPage": 7,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q22",
+      "year": 2023,
+      "number": "22",
+      "marks": 2,
+      "chapter": 5,
+      "pdfPage": 23,
+      "printedPage": 7,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q23",
+      "year": 2023,
+      "number": "23",
+      "marks": 2,
+      "chapter": 6,
+      "pdfPage": 23,
+      "printedPage": 7,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q24",
+      "year": 2023,
+      "number": "24",
+      "marks": 2,
+      "chapter": 7,
+      "pdfPage": 23,
+      "printedPage": 7,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q25",
+      "year": 2023,
+      "number": "25",
+      "marks": 2,
+      "chapter": 7,
+      "pdfPage": 23,
+      "printedPage": 7,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q26",
+      "year": 2023,
+      "number": "26",
+      "marks": 2,
+      "chapter": 8,
+      "pdfPage": 23,
+      "printedPage": 7,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q27",
+      "year": 2023,
+      "number": "27",
+      "marks": 2,
+      "chapter": 8,
+      "pdfPage": 24,
+      "printedPage": 8,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q28",
+      "year": 2023,
+      "number": "28",
+      "marks": 2,
+      "chapter": 2,
+      "pdfPage": 24,
+      "printedPage": 8,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q29",
+      "year": 2023,
+      "number": "29",
+      "marks": 5,
+      "chapter": 1,
+      "pdfPage": 24,
+      "printedPage": 8,
+      "subparts": [
+        "i",
+        "ii",
+        "iii",
+        "iv"
+      ],
+      "figureRequired": "solution"
+    },
+    {
+      "id": "tn-g10-2023-q30",
+      "year": 2023,
+      "number": "30",
+      "marks": 5,
+      "chapter": 2,
+      "pdfPage": 25,
+      "printedPage": 9,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q31",
+      "year": 2023,
+      "number": "31",
+      "marks": 5,
+      "chapter": 2,
+      "pdfPage": 25,
+      "printedPage": 9,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q32",
+      "year": 2023,
+      "number": "32",
+      "marks": 5,
+      "chapter": 3,
+      "pdfPage": 25,
+      "printedPage": 9,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q33",
+      "year": 2023,
+      "number": "33",
+      "marks": 5,
+      "chapter": 3,
+      "pdfPage": 25,
+      "printedPage": 9,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q34",
+      "year": 2023,
+      "number": "34",
+      "marks": 5,
+      "chapter": 4,
+      "pdfPage": 26,
+      "printedPage": 10,
+      "subparts": [],
+      "figureRequired": "solution"
+    },
+    {
+      "id": "tn-g10-2023-q35",
+      "year": 2023,
+      "number": "35",
+      "marks": 5,
+      "chapter": 4,
+      "pdfPage": 26,
+      "printedPage": 10,
+      "subparts": [],
+      "figureRequired": "solution"
+    },
+    {
+      "id": "tn-g10-2023-q36",
+      "year": 2023,
+      "number": "36",
+      "marks": 5,
+      "chapter": 5,
+      "pdfPage": 26,
+      "printedPage": 10,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q37",
+      "year": 2023,
+      "number": "37",
+      "marks": 5,
+      "chapter": 5,
+      "pdfPage": 26,
+      "printedPage": 10,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q38",
+      "year": 2023,
+      "number": "38",
+      "marks": 5,
+      "chapter": 6,
+      "pdfPage": 26,
+      "printedPage": 10,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q39",
+      "year": 2023,
+      "number": "39",
+      "marks": 5,
+      "chapter": 7,
+      "pdfPage": 27,
+      "printedPage": 11,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q40",
+      "year": 2023,
+      "number": "40",
+      "marks": 5,
+      "chapter": 7,
+      "pdfPage": 27,
+      "printedPage": 11,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q41",
+      "year": 2023,
+      "number": "41",
+      "marks": 5,
+      "chapter": 8,
+      "pdfPage": 27,
+      "printedPage": 11,
+      "subparts": [
+        "i",
+        "ii",
+        "iii",
+        "iv"
+      ]
+    },
+    {
+      "id": "tn-g10-2023-q42",
+      "year": 2023,
+      "number": "42",
+      "marks": 5,
+      "chapter": 1,
+      "pdfPage": 27,
+      "printedPage": 11,
+      "subparts": []
+    },
+    {
+      "id": "tn-g10-2023-q43a",
+      "year": 2023,
+      "number": "43(a)",
+      "marks": 8,
+      "chapter": 4,
+      "pdfPage": 28,
+      "printedPage": 12,
+      "subparts": [],
+      "figureRequired": "solution"
+    },
+    {
+      "id": "tn-g10-2023-q43b",
+      "year": 2023,
+      "number": "43(b)",
+      "marks": 8,
+      "chapter": 4,
+      "pdfPage": 28,
+      "printedPage": 12,
+      "subparts": [],
+      "figureRequired": "solution"
+    },
+    {
+      "id": "tn-g10-2023-q44a",
+      "year": 2023,
+      "number": "44(a)",
+      "marks": 8,
+      "chapter": 3,
+      "pdfPage": 28,
+      "printedPage": 12,
+      "subparts": [],
+      "figureRequired": "solution",
+      "sourceTableRequired": true
+    },
+    {
+      "id": "tn-g10-2023-q44b",
+      "year": 2023,
+      "number": "44(b)",
+      "marks": 8,
+      "chapter": 3,
+      "pdfPage": 28,
+      "printedPage": 12,
+      "subparts": [],
+      "figureRequired": "solution"
+    }
+  ]
+}

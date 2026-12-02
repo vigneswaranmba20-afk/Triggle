@@ -1,0 +1,91 @@
+{"exercise":"2.6","q":"1","part":"i","ids":["c10-2-ex2-6-q1"],"pdf":{"en":[73],"ta":[73]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_6_release.cjs"}
+{"exercise":"2.6","q":"1","part":"ii","ids":["c10-2-ex2-6-q1"],"pdf":{"en":[73],"ta":[73]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_6_release.cjs"}
+{"exercise":"2.6","q":"1","part":"iii","ids":["c10-2-ex2-6-q1-iii"],"pdf":{"en":[73],"ta":[73]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_6_release.cjs"}
+{"exercise":"2.6","q":"2","part":"whole","ids":["c10-2-ex2-6-q2"],"pdf":{"en":[73],"ta":[73]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_6_release.cjs"}
+{"exercise":"2.6","q":"3","part":"whole","ids":["c10-2-ex2-6-q3"],"pdf":{"en":[73],"ta":[73]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_6_release.cjs"}
+{"exercise":"2.6","q":"4","part":"whole","ids":["c10-2-ex2-6-q4"],"pdf":{"en":[73],"ta":[73]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_6_release.cjs"}
+{"exercise":"2.6","q":"5","part":"whole","ids":["c10-2-ex2-6-q5"],"pdf":{"en":[73],"ta":[73]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_6_release.cjs"}
+{"exercise":"2.6","q":"6","part":"whole","ids":["c10-2-ex2-6-q6"],"pdf":{"en":[73],"ta":[73]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_6_release.cjs"}
+{"exercise":"2.6","q":"7","part":"whole","ids":["c10-2-ex2-6-q7"],"pdf":{"en":[73],"ta":[73]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_6_release.cjs"}
+{"exercise":"2.6","q":"8","part":"i","ids":["c10-2-ex2-6-q8"],"pdf":{"en":[73],"ta":[73]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_6_release.cjs"}
+{"exercise":"2.6","q":"8","part":"ii","ids":["c10-2-ex2-6-q8"],"pdf":{"en":[73],"ta":[73]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_6_release.cjs"}
+{"exercise":"2.6","q":"9","part":"whole","ids":["c10-2-ex2-6-q9"],"pdf":{"en":[73],"ta":[73]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_6_release.cjs"}
+{"exercise":"2.6","q":"10","part":"i","ids":["c10-2-ex2-6-q10"],"pdf":{"en":[73],"ta":[74]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_6_release.cjs"}
+{"exercise":"2.6","q":"10","part":"ii","ids":["c10-2-ex2-6-q10"],"pdf":{"en":[73],"ta":[74]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_6_release.cjs"}
+{"exercise":"2.6","q":"11","part":"whole","ids":["c10-2-ex2-6-q11"],"pdf":{"en":[73],"ta":[74]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_6_release.cjs"}
+{"exercise":"2.6","q":"12","part":"whole","ids":["c10-2-ex2-6-q12"],"pdf":{"en":[73],"ta":[74]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_6_release.cjs","observation":"Every printed term has denominator a+b, so a+b must be nonzero."}
+{"exercise":"2.7","q":"1","part":"i","ids":["c10-2-ex2-7-q1-i"],"pdf":{"en":[78],"ta":[78]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs"}
+{"exercise":"2.7","q":"1","part":"ii","ids":["c10-2-ex2-7-q1-ii"],"pdf":{"en":[78],"ta":[78]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs"}
+{"exercise":"2.7","q":"1","part":"iii","ids":["c10-2-ex2-7-q1-iii"],"pdf":{"en":[78],"ta":[78]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs"}
+{"exercise":"2.7","q":"1","part":"iv","ids":["c10-2-ex2-7-q1-iv"],"pdf":{"en":[78],"ta":[78]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs"}
+{"exercise":"2.7","q":"1","part":"v","ids":["c10-2-ex2-7-q1-v"],"pdf":{"en":[78],"ta":[78]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs"}
+{"exercise":"2.7","q":"1","part":"vi","ids":["c10-2-ex2-7-q1-vi"],"pdf":{"en":[78],"ta":[78]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs"}
+{"exercise":"2.7","q":"1","part":"vii","ids":["c10-2-ex2-7-q1-vii"],"pdf":{"en":[78],"ta":[78]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs"}
+{"exercise":"2.7","q":"2","part":"i","ids":["c10-2-ex2-7-q2"],"pdf":{"en":[78],"ta":[78]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs","observation":"The bundled first-three-terms record includes (ii); its standalone (ii) route is the canonical mapping."}
+{"exercise":"2.7","q":"2","part":"ii","ids":["c10-2-ex2-7-q2-ii"],"pdf":{"en":[78],"ta":[78]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs","observation":"The bundled first-three-terms record includes (ii); its standalone (ii) route is the canonical mapping."}
+{"exercise":"2.7","q":"2","part":"iii","ids":["c10-2-ex2-7-q2"],"pdf":{"en":[78],"ta":[78]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs","observation":"The bundled first-three-terms record includes (ii); its standalone (ii) route is the canonical mapping."}
+{"exercise":"2.7","q":"3","part":"whole","ids":["c10-2-ex2-7-q3"],"pdf":{"en":[78],"ta":[79]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs"}
+{"exercise":"2.7","q":"4","part":"whole","ids":["c10-2-ex2-7-q4"],"pdf":{"en":[78],"ta":[79]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs"}
+{"exercise":"2.7","q":"5","part":"i","ids":["c10-2-ex2-7-q5"],"pdf":{"en":[78],"ta":[79]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs"}
+{"exercise":"2.7","q":"5","part":"ii","ids":["c10-2-ex2-7-q5"],"pdf":{"en":[78],"ta":[79]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs"}
+{"exercise":"2.7","q":"6","part":"whole","ids":["c10-2-ex2-7-q6"],"pdf":{"en":[79],"ta":[79]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs"}
+{"exercise":"2.7","q":"7","part":"whole","ids":["c10-2-ex2-7-q7"],"pdf":{"en":[79],"ta":[79]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs"}
+{"exercise":"2.7","q":"8","part":"whole","ids":["c10-2-ex2-7-q8"],"pdf":{"en":[79],"ta":[79]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs"}
+{"exercise":"2.7","q":"9","part":"whole","ids":["c10-2-ex2-7-q9"],"pdf":{"en":[79],"ta":[79]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs"}
+{"exercise":"2.7","q":"10","part":"whole","ids":["c10-2-ex2-7-q10"],"pdf":{"en":[79],"ta":[79]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs"}
+{"exercise":"2.7","q":"11","part":"whole","ids":["c10-2-ex2-7-q11"],"pdf":{"en":[79],"ta":[79]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_7_release.cjs","observation":"Fourth-year salary follows three annual raises; currency rounded only after exponentiation."}
+{"exercise":"2.7","q":"12","part":"whole","ids":["c10-2-ex2-7-q12"],"pdf":{"en":[79],"ta":[79]},"enVerified":false,"taVerified":false,"mathGate":"test_g10_ch2_ex2_7_release.cjs","observation":"Counterexample with entirely defined real powers: a=1,b=3/2,c=2 and x=1,y=−1,z=1 give −1. The printed identity is valid for positive bases."}
+{"exercise":"2.8","q":"1","part":"i","ids":["c10-2-ex2-8-q1-i"],"pdf":{"en":[82],"ta":[82]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_8_release.cjs"}
+{"exercise":"2.8","q":"1","part":"ii","ids":["c10-2-ex2-8-q1-ii"],"pdf":{"en":[82],"ta":[82]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_8_release.cjs"}
+{"exercise":"2.8","q":"2","part":"whole","ids":["c10-2-ex2-8-q2"],"pdf":{"en":[82],"ta":[82]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_8_release.cjs"}
+{"exercise":"2.8","q":"3","part":"whole","ids":["c10-2-ex2-8-q3"],"pdf":{"en":[82],"ta":[82]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_8_release.cjs"}
+{"exercise":"2.8","q":"4","part":"i","ids":["c10-2-ex2-8-q4"],"pdf":{"en":[82],"ta":[82]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_8_release.cjs"}
+{"exercise":"2.8","q":"4","part":"ii","ids":["c10-2-ex2-8-q4"],"pdf":{"en":[82],"ta":[82]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_8_release.cjs"}
+{"exercise":"2.8","q":"5","part":"whole","ids":["c10-2-ex2-8-q5"],"pdf":{"en":[82],"ta":[82]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_8_release.cjs"}
+{"exercise":"2.8","q":"6","part":"i","ids":["c10-2-ex2-8-q6-i"],"pdf":{"en":[82],"ta":[83]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_8_release.cjs"}
+{"exercise":"2.8","q":"6","part":"ii","ids":["c10-2-ex2-8-q6-ii"],"pdf":{"en":[82],"ta":[83]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_8_release.cjs"}
+{"exercise":"2.8","q":"7","part":"whole","ids":["c10-2-ex2-8-q7"],"pdf":{"en":[82],"ta":[83]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_8_release.cjs"}
+{"exercise":"2.8","q":"8","part":"whole","ids":["c10-2-ex2-8-q8"],"pdf":{"en":[82],"ta":[83]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_8_release.cjs"}
+{"exercise":"2.8","q":"9","part":"whole","ids":["c10-2-ex2-8-q9"],"pdf":{"en":[82],"ta":[83]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_8_release.cjs","observation":"Both printed bars cover all three digits 123, giving 123/999=41/333."}
+{"exercise":"2.8","q":"10","part":"whole","ids":["c10-2-ex2-8-q10"],"pdf":{"en":[82],"ta":[83]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_8_release.cjs","observation":"The printed rational expression has domain x≠1 and y≠1. The corresponding finite sum at either ratio 1 is n."}
+{"exercise":"2.9","q":"1","part":"i","ids":["c10-2-ex2-9-q1-i"],"pdf":{"en":[87],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_9_release.cjs"}
+{"exercise":"2.9","q":"1","part":"ii","ids":["c10-2-ex2-9-q1-ii"],"pdf":{"en":[87],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_9_release.cjs"}
+{"exercise":"2.9","q":"1","part":"iii","ids":["c10-2-ex2-9-q1-iii"],"pdf":{"en":[87],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_9_release.cjs"}
+{"exercise":"2.9","q":"1","part":"iv","ids":["c10-2-ex2-9-q1-iv"],"pdf":{"en":[87],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_9_release.cjs"}
+{"exercise":"2.9","q":"1","part":"v","ids":["c10-2-ex2-9-q1-v"],"pdf":{"en":[87],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_9_release.cjs"}
+{"exercise":"2.9","q":"1","part":"vi","ids":["c10-2-ex2-9-q1-vi"],"pdf":{"en":[87],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_9_release.cjs"}
+{"exercise":"2.9","q":"1","part":"vii","ids":["c10-2-ex2-9-q1-vii"],"pdf":{"en":[87],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_9_release.cjs"}
+{"exercise":"2.9","q":"2","part":"whole","ids":["c10-2-ex2-9-q2"],"pdf":{"en":[87],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_9_release.cjs"}
+{"exercise":"2.9","q":"3","part":"whole","ids":["c10-2-ex2-9-q3"],"pdf":{"en":[87],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_9_release.cjs"}
+{"exercise":"2.9","q":"4","part":"whole","ids":["c10-2-ex2-9-q4"],"pdf":{"en":[87],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_9_release.cjs"}
+{"exercise":"2.9","q":"5","part":"whole","ids":["c10-2-ex2-9-q5"],"pdf":{"en":[87],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_9_release.cjs"}
+{"exercise":"2.9","q":"6","part":"whole","ids":["c10-2-ex2-9-q6"],"pdf":{"en":[87],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_9_release.cjs"}
+{"exercise":"2.9","q":"7","part":"i","ids":["c10-2-ex2-9-q7-i"],"pdf":{"en":[87],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_9_release.cjs"}
+{"exercise":"2.9","q":"7","part":"ii","ids":["c10-2-ex2-9-q7-ii"],"pdf":{"en":[87],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_ex2_9_release.cjs"}
+{"exercise":"2.10","q":"1","part":"whole","ids":["c10-2-ex2-10-q1"],"pdf":{"en":[88],"ta":[88]},"enVerified":true,"taVerified":false,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs","observation":"Only the Tamil edition calls q and r positive. Exact division gives remainder zero. With the printed positive-r premise both 0<r<b and 0≤r<b hold."}
+{"exercise":"2.10","q":"2","part":"whole","ids":["c10-2-ex2-10-q2"],"pdf":{"en":[88],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}
+{"exercise":"2.10","q":"3","part":"whole","ids":["c10-2-ex2-10-q3"],"pdf":{"en":[88],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}
+{"exercise":"2.10","q":"4","part":"whole","ids":["c10-2-ex2-10-q4"],"pdf":{"en":[88],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}
+{"exercise":"2.10","q":"5","part":"whole","ids":["c10-2-ex2-10-q5"],"pdf":{"en":[88],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}
+{"exercise":"2.10","q":"6","part":"whole","ids":["c10-2-ex2-10-q6"],"pdf":{"en":[88],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}
+{"exercise":"2.10","q":"7","part":"whole","ids":["c10-2-ex2-10-q7"],"pdf":{"en":[88],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}
+{"exercise":"2.10","q":"8","part":"whole","ids":["c10-2-ex2-10-q8"],"pdf":{"en":[88],"ta":[88]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}
+{"exercise":"2.10","q":"9","part":"whole","ids":["c10-2-ex2-10-q9"],"pdf":{"en":[88],"ta":[89]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}
+{"exercise":"2.10","q":"10","part":"whole","ids":["c10-2-ex2-10-q10"],"pdf":{"en":[88],"ta":[89]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}
+{"exercise":"2.10","q":"11","part":"whole","ids":["c10-2-ex2-10-q11"],"pdf":{"en":[88],"ta":[89]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}
+{"exercise":"2.10","q":"12","part":"whole","ids":["c10-2-ex2-10-q12"],"pdf":{"en":[88],"ta":[89]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}
+{"exercise":"2.10","q":"13","part":"whole","ids":["c10-2-ex2-10-q13"],"pdf":{"en":[89],"ta":[89]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}
+{"exercise":"2.10","q":"14","part":"whole","ids":["c10-2-ex2-10-q14"],"pdf":{"en":[89],"ta":[89]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}
+{"exercise":"2.10","q":"15","part":"whole","ids":["c10-2-ex2-10-q15"],"pdf":{"en":[89],"ta":[89]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}
+{"exercise":"2.unit","q":"1","part":"whole","ids":["c10-2-unit-q1"],"pdf":{"en":[89],"ta":[89]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}
+{"exercise":"2.unit","q":"2","part":"i","ids":["c10-2-unit-q2-i"],"pdf":{"en":[89],"ta":[89]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs","observation":"Tamil explicitly asks for greatest capacity. English permits capacities 35/k and counts 5k and 3k for integer k≥1. Routes give the full family and the maximum."}
+{"exercise":"2.unit","q":"2","part":"ii","ids":["c10-2-unit-q2-ii"],"pdf":{"en":[89],"ta":[89]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs","observation":"Tamil explicitly asks for greatest capacity. English permits capacities 35/k and counts 5k and 3k for integer k≥1. Routes give the full family and the maximum."}
+{"exercise":"2.unit","q":"2","part":"iii","ids":["c10-2-unit-q2-iii"],"pdf":{"en":[89],"ta":[89]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs","observation":"Tamil explicitly asks for greatest capacity. English permits capacities 35/k and counts 5k and 3k for integer k≥1. Routes give the full family and the maximum."}
+{"exercise":"2.unit","q":"3","part":"whole","ids":["c10-2-unit-q3"],"pdf":{"en":[89],"ta":[89]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}
+{"exercise":"2.unit","q":"4","part":"whole","ids":["c10-2-unit-q4"],"pdf":{"en":[89],"ta":[89]},"enVerified":false,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs","observation":"The English assertion for every q fails at q=0. The equality holds exactly for q=26. Tamil requests the representation using an integer."}
+{"exercise":"2.unit","q":"5","part":"whole","ids":["c10-2-unit-q5"],"pdf":{"en":[89],"ta":[89]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}
+{"exercise":"2.unit","q":"6","part":"whole","ids":["c10-2-unit-q6"],"pdf":{"en":[89],"ta":[89]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}
+{"exercise":"2.unit","q":"7","part":"whole","ids":["c10-2-unit-q7"],"pdf":{"en":[89],"ta":[90]},"enVerified":true,"taVerified":false,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs","observation":"Tamil adds that the difference between corresponding terms equals the common difference d. Constant difference 5 follows; d=1 is a counterexample."}
+{"exercise":"2.unit","q":"8","part":"whole","ids":["c10-2-unit-q8"],"pdf":{"en":[89],"ta":[90]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}
+{"exercise":"2.unit","q":"9","part":"whole","ids":["c10-2-unit-q9"],"pdf":{"en":[89],"ta":[90]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs","observation":"r⁴=9 gives both real choices ±√3, with both corresponding first terms."}
+{"exercise":"2.unit","q":"10","part":"whole","ids":["c10-2-unit-q10"],"pdf":{"en":[89],"ta":[90]},"enVerified":true,"taVerified":true,"mathGate":"test_g10_ch2_unit_and_ex31_release.cjs"}

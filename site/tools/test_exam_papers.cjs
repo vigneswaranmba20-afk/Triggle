@@ -56,7 +56,7 @@ function validateManifest(manifestPath, baseDir, expectedGrade, expectedYears) {
       assert.equal(header, '%PDF-', 'Invalid PDF magic header: ' + p.id);
     }
 
-    assert.equal(p.intelligence.status, expectedGrade === 10 && p.year >= 2024
+    assert.equal(p.intelligence.status, expectedGrade === 10
       ? 'published_source_index' : 'reserved_for_v1_1');
     assert.deepEqual(p.intelligence.questions, []);
     assert.deepEqual(p.intelligence.chapterMappings, []);
@@ -75,9 +75,9 @@ const g12 = validateManifest(path.join(G12_DIR, 'manifest.json'), G12_DIR, 12, [
 assert(!fs.existsSync(path.join(G10_DIR, 'pdfs')), 'Local booklet copies must stay outside the public archive');
 const index = JSON.parse(fs.readFileSync(path.join(G10_DIR, 'intelligence.json'), 'utf8'));
 assert.equal(index.version, '1.1');
-assert.equal(index.questions.length, 138);
-assert.equal(new Set(index.questions.map(q => q.id)).size, 138);
-for (const year of [2024, 2025, 2026]) {
+assert.equal(index.questions.length, 230);
+assert.equal(new Set(index.questions.map(q => q.id)).size, 230);
+for (const year of [2022, 2023, 2024, 2025, 2026]) {
   const paper = g10.papers.find(p => p.year === year);
   const questions = index.questions.filter(q => q.year === year);
   assert.equal(questions.length, 46);
@@ -86,37 +86,71 @@ for (const year of [2024, 2025, 2026]) {
     assert.match(q.id, /^tn-g10-20\d{2}-q\d{2}[ab]?$/);
     const expectedKeys = ['id', 'year', 'number', 'marks', 'chapter', 'pdfPage'];
     if (q.relationship) expectedKeys.push('relationship');
-    assert.deepEqual(Object.keys(q), expectedKeys, 'A public exam record must only contain metadata');
+    if (q.requiredFigure) expectedKeys.push('requiredFigure');
+    if (q.requiredTable) expectedKeys.push('requiredTable');
+    assert.deepEqual(Object.keys(q).sort(), expectedKeys.sort(), 'A public exam record must only contain metadata');
   }
 }
 const solutions = Object.entries(index.solutions);
 const prompts = JSON.parse(fs.readFileSync(path.join(G10_DIR, 'questions.json'), 'utf8'));
 assert.deepEqual(Object.keys(prompts).sort(), Object.keys(index.solutions).sort(),
   'Every worked answer must have its original question and vice versa');
-const answerOptions = [2, 0, 3, 2, undefined, 2, 0, 3, 1, undefined];
-for (const [position, [id, prompt]] of Object.entries(prompts).entries()) {
-  assert.equal(prompt.correctOption, answerOptions[position], id);
-  for (const lang of ['en', 'ta']) {
-    assert(prompt[lang].trim().length > 10, id);
-    const tokens = [...prompt[lang].matchAll(/\{\{(\d+)\}\}/g)].map(match => Number(match[1]));
-    assert.deepEqual(tokens, prompt.notation.map((_, i) => i), id);
+const { hasWorked } = require('../exam-papers/practice-availability.js');
+const katex = require('../assets/vendor/katex/katex.min.js');
+const evidenceDir = path.join(REPO, 'docs/exam-intelligence/g10-practice');
+const baseline = require(path.join(evidenceDir, 'v2-prompts.json'));
+const baselineAnswers = [2, 0, 3, 2, undefined, 2, 0, 3, 1, undefined];
+Object.entries(baseline).forEach(([id], i) => assert.equal(prompts[id].correctOption, baselineAnswers[i], id));
+const expected = new Set(Object.keys(baseline));
+for (const dir of fs.readdirSync(evidenceDir)) {
+  const file = path.join(evidenceDir, dir, 'records.json');
+  if (fs.existsSync(file)) Object.keys(require(file)).forEach(id => expected.add(id));
+}
+assert.deepEqual(new Set(Object.keys(prompts)), expected);
+function checkFormulae(value, id) {
+  if (!value || typeof value !== 'object') return;
+  if (value.latex) {
+    assert(value.fallback, id);
+    assert.doesNotThrow(() => katex.renderToString(value.latex, { throwOnError: true, trust: false }), id);
   }
-  assert.match(prompt.ta, /[\u0b80-\u0bff]/u);
-  const options = prompt.options || [];
-  assert.equal(options.length, prompt.correctOption == null ? 0 : 4, id);
-  for (const formula of [...prompt.notation, ...options.filter(option => option.latex)]) {
-    assert(formula.latex && formula.fallback, id);
+  for (const child of Object.values(value)) checkFormulae(child, id);
+}
+for (const row of index.questions) {
+  const prompt = prompts[row.id], solution = index.solutions[row.id];
+  assert.equal(hasWorked(row, prompt, solution), expected.has(row.id), row.id);
+  if (!prompt) continue;
+  checkFormulae([prompt, solution], row.id);
+  if (row.marks === 1) assert.equal(prompt.options.length, 4, row.id);
+  for (const figure of [prompt.figure, solution.figure].filter(Boolean)) {
+    const asset = figure.path || figure.file;
+    assert.match(asset, /^figures\/[a-z0-9-]+\.svg$/);
+    assert(fs.existsSync(path.join(G10_DIR, asset)), asset);
+    const alt = figure.description || figure.alt;
+    assert(alt.en && /[\u0b80-\u0bff]/u.test(alt.ta), asset);
   }
 }
-assert.equal(solutions.length, 10);
-for (const [examId, solution] of solutions) {
-  const entry = index.questions.find(q => q.id === examId);
-  assert(entry && (examId === 'tn-g10-2024-q17' || ['exact', 'partial'].includes(entry.relationship?.kind)));
-  assert.deepEqual(Object.keys(solution), ['steps', 'answer']);
-  assert(solution.steps.every(step => step.text.en && /[\u0b80-\u0bff]/u.test(step.text.ta)));
-  assert(solution.steps.every(step => step.math.latex && step.math.fallback));
-  assert(solution.answer.latex && solution.answer.fallback);
+const overview = require(path.join(G10_DIR, 'chapters/overview.json'));
+assert.deepEqual(overview.chapters.map(c => c.id), [1, 2, 3, 4, 5, 6, 7, 8]);
+for (const chapter of overview.chapters) {
+  const pack = require(path.join(G10_DIR, 'chapters', chapter.id + '.json'));
+  const rows = index.questions.filter(q => q.chapter === chapter.id);
+  assert.deepEqual(pack.index.questions, rows);
+  const ids = new Set(rows.map(q => q.id));
+  const subset = obj => Object.fromEntries(Object.entries(obj).filter(([id]) => ids.has(id)));
+  assert.deepEqual(pack.index.solutions, subset(index.solutions));
+  assert.deepEqual(pack.prompts, subset(prompts));
+  assert.deepEqual(pack.index.practice, index.practice.filter(item => ids.has(item.references[0])));
+  assert.equal(chapter.total, rows.length);
+  assert.equal(chapter.worked, rows.filter(row => hasWorked(row, pack.prompts[row.id], pack.index.solutions[row.id])).length);
 }
+const sample = index.questions.find(row => expected.has(row.id));
+const samplePrompt = prompts[sample.id], sampleSolution = index.solutions[sample.id];
+for (const partial of [null, { ...sampleSolution, steps: [] }, { ...sampleSolution, answer: {} },
+  { ...sampleSolution, releaseState: 'draft' }, { ...sampleSolution, steps: [{ text: { en: 'English only' } }] }]) {
+  assert.equal(hasWorked(sample, samplePrompt, partial), false);
+}
+assert.equal(hasWorked(sample, { ...samplePrompt, ta: samplePrompt.en }, sampleSolution), false);
+assert.equal(index.practice.length, 4);
 for (const item of index.practice) {
   assert.equal(item.isVerbatim, false);
   assert.equal(item.aiVerified, true);
@@ -131,4 +165,4 @@ assert(!index.questions.find(q => q.id === 'tn-g10-2026-q35').relationship);
 const sw = fs.readFileSync(path.join(REPO, 'site/service-worker.js'), 'utf8');
 assert(!/\.pdf['"]/.test(sw), 'site/service-worker.js must not precache PDFs');
 
-console.log(`PASS Exam Intelligence V2 static verification: 10 bilingual question–answer pairs, ${g10.papers.length} Grade 10 papers + ${g12.papers.length} Grade 12 papers verified (checksums, sizes, schema, zero G12 leaks, zero PDF precache)`);
+console.log(`PASS Grade 10 exam static verification: ${solutions.length} bilingual question–answer pairs, ${g10.papers.length} Grade 10 papers + ${g12.papers.length} Grade 12 papers verified (checksums, sizes, schema, zero G12 leaks, zero PDF precache)`);

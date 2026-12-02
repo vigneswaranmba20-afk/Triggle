@@ -311,28 +311,37 @@ const entries = [
     },
     "steps": [
       {
-        "en": "Quick Solution Plan: Split y cos³θ as (y cos θ)cos²θ and substitute y cos θ = x sin θ. Factoring out x sin θ lets sin²θ + cos²θ = 1 collapse the equation to x = cos θ, and then y = sin θ, so x² + y² = 1.",
-        "eq": "x sin³ θ + (x sin θ) cos² θ = sin θ cos θ",
+        "en": "Quick Solution Plan: Replace y cos θ by x sin θ in the cubic equation. Factor out x sin θ and use the Pythagorean identity.",
+        "eq": "x sin θ = sin θ cos θ",
         "math": {
-          "latex": "x\\sin^3\\theta + (x\\sin\\theta)\\cos^2\\theta = \\sin\\theta\\cos\\theta",
-          "fallback": "x sin³ θ + (x sin θ) cos² θ = sin θ cos θ",
+          "latex": "\\begin{aligned}x\\sin^3\\theta+y\\cos^3\\theta &= x\\sin\\theta(\\sin^2\\theta+\\cos^2\\theta)\\\\&=x\\sin\\theta=\\sin\\theta\\cos\\theta\\end{aligned}",
+          "fallback": "x sin θ = sin θ cos θ",
           "display": true
         }
       },
       {
-        "en": "Understand Deeply — Factor out x sin θ on the left side, cancel sin θ on both sides to find x = cos θ, plug back into x sin θ = y cos θ to find y = sin θ, and compute x² + y².",
-        "eq": "x = cos θ, y = sin θ gives x² + y² = 1",
+        "en": "Understand Deeply — If both sine and cosine are nonzero, divide by sin θ to obtain x. Substituting x into the other given equation and dividing by cos θ gives y.",
+        "eq": "x = cos θ, y = sin θ, x² + y² = 1",
         "math": {
-          "latex": "\\begin{aligned} x\\sin\\theta(\\sin^2\\theta + \\cos^2\\theta) &= \\sin\\theta\\cos\\theta \\quad\\text{gives}\\quad x = \\cos\\theta \\\\[4pt] (\\cos\\theta)\\sin\\theta = y\\cos\\theta \\quad&\\text{gives}\\quad y = \\sin\\theta \\\\[4pt] x^2 + y^2 &= \\cos^2\\theta + \\sin^2\\theta = 1 \\end{aligned}",
-          "fallback": "x = cos θ, y = sin θ gives x² + y² = 1",
+          "latex": "\\begin{aligned}x&=\\cos\\theta,\\quad y=\\sin\\theta\\\\x^2+y^2&=\\cos^2\\theta+\\sin^2\\theta=1\\end{aligned}",
+          "fallback": "x = cos θ, y = sin θ, x² + y² = 1",
+          "display": true
+        }
+      },
+      {
+        "en": "The printed question gives no restriction on θ. At zero degrees, taking x and y both zero satisfies both given equations, while their squares sum to zero. The conclusion therefore needs a restriction on the angle.",
+        "eq": "θ = 0°, x = y = 0: x² + y² = 0",
+        "math": {
+          "latex": "\\theta=0^\\circ,\\quad x=y=0,\\quad x^2+y^2=0",
+          "fallback": "θ = 0°, x = y = 0: x² + y² = 0",
           "display": true
         }
       }
     ],
-    "answer": "x² + y² = 1",
+    "answer": "x² + y² = 1 when sin θ cos θ ≠ 0. The givens alone do not imply it for every θ.",
     "answerMath": {
-      "latex": "x^2 + y^2 = 1",
-      "fallback": "x² + y² = 1",
+      "latex": "x^2+y^2=1\\quad(\\sin\\theta\\cos\\theta\\ne0)",
+      "fallback": "x² + y² = 1 when sin θ cos θ ≠ 0. The givens alone do not imply it for every θ.",
       "display": true
     },
     "kind": "textbook",
@@ -877,7 +886,7 @@ const entries = [
         }
       },
       {
-        "en": "Understand Deeply — Multiply 30 × 0.8192 = 24.576 km and round to two decimal places: 24.58 km (approx).",
+        "en": "Understand Deeply — The question omits the reference axis for 35°. The answer key and diagram measure this angle west of north, giving 24.58 km north. Measuring 35° north of west instead gives 30 cos 55° ≈ 17.21 km north.",
         "eq": "30 × 0.8192 ≈ 24.58 km (approx)",
         "math": {
           "latex": "30 \\times 0.8192 = 24.576 \\approx 24.58\\text{ km (approx)}",
@@ -893,8 +902,8 @@ const entries = [
       "display": true
     },
     "figureSrc": "assets/grade10-ch6/ex6-unit-q7.svg",
-    "figureAlt": { "en": "Bird flies 30 km from A to B at 35 degrees West of North (55 degrees from W), then 32 km from B to C on bearing 48 degrees (42 degrees from E).", "ta": "30 கி.மீ மற்றும் 32 கி.மீ தூரங்களில் கப்பல் செல்லும் திசைக்கோண முக்கோணப் படம்." },
-    "figureCaption": { "en": "Two-leg flight bearing diagram for Unit Exercise 6 Q7", "ta": "கப்பலின் திசைக்கோணமும் பயணப் படமும்" },
+    "figureAlt": { "en": "Bird flies 30 km from A to B at 35 degrees West of North (55 degrees from W), then 32 km from B to C on bearing 48 degrees (42 degrees from E).", "ta": "பறவை A-இலிருந்து வடக்கிலிருந்து மேற்காக 35° திசையில் 30 கி.மீ பறந்து B-ஐ அடைகிறது. B-இலிருந்து வடக்கிலிருந்து கிழக்காக 48° திசையில் 32 கி.மீ பறந்து C-ஐ அடைகிறது." },
+    "figureCaption": { "en": "Two-leg flight bearing diagram for Unit Exercise 6 Q7", "ta": "பறவையின் இரு பயணத் திசைகள்" },
     "kind": "textbook",
     "edition": "2025",
     "source": "https://drive.google.com/file/d/13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of/view",
@@ -1085,7 +1094,7 @@ const entries = [
         }
       },
       {
-        "en": "Understand Deeply — Multiply 30 × 0.5736 = 17.208 km and round to two decimal places: 17.21 km (approx).",
+        "en": "Understand Deeply — The question omits the reference axis for 35°. The answer key and diagram measure this angle west of north, giving 17.21 km west. Measuring 35° north of west instead gives 30 sin 55° ≈ 24.58 km west.",
         "eq": "30 × 0.5736 ≈ 17.21 km (approx)",
         "math": {
           "latex": "30 \\times 0.5736 = 17.208 \\approx 17.21\\text{ km (approx)}",
@@ -1101,8 +1110,8 @@ const entries = [
       "display": true
     },
     "figureSrc": "assets/grade10-ch6/ex6-unit-q7.svg",
-    "figureAlt": { "en": "Bird flies 30 km from A to B at 35 degrees West of North (55 degrees from W), then 32 km from B to C on bearing 48 degrees (42 degrees from E).", "ta": "30 கி.மீ மற்றும் 32 கி.மீ தூரங்களில் கப்பல் செல்லும் திசைக்கோண முக்கோணப் படம்." },
-    "figureCaption": { "en": "Two-leg flight bearing diagram for Unit Exercise 6 Q7", "ta": "கப்பலின் திசைக்கோணமும் பயணப் படமும்" },
+    "figureAlt": { "en": "Bird flies 30 km from A to B at 35 degrees West of North (55 degrees from W), then 32 km from B to C on bearing 48 degrees (42 degrees from E).", "ta": "பறவை A-இலிருந்து வடக்கிலிருந்து மேற்காக 35° திசையில் 30 கி.மீ பறந்து B-ஐ அடைகிறது. B-இலிருந்து வடக்கிலிருந்து கிழக்காக 48° திசையில் 32 கி.மீ பறந்து C-ஐ அடைகிறது." },
+    "figureCaption": { "en": "Two-leg flight bearing diagram for Unit Exercise 6 Q7", "ta": "பறவையின் இரு பயணத் திசைகள்" },
     "kind": "textbook",
     "edition": "2025",
     "source": "https://drive.google.com/file/d/13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of/view",
@@ -1309,8 +1318,8 @@ const entries = [
       "display": true
     },
     "figureSrc": "assets/grade10-ch6/ex6-unit-q7.svg",
-    "figureAlt": { "en": "Bird flies 30 km from A to B at 35 degrees West of North (55 degrees from W), then 32 km from B to C on bearing 48 degrees (42 degrees from E).", "ta": "30 கி.மீ மற்றும் 32 கி.மீ தூரங்களில் கப்பல் செல்லும் திசைக்கோண முக்கோணப் படம்." },
-    "figureCaption": { "en": "Two-leg flight bearing diagram for Unit Exercise 6 Q7", "ta": "கப்பலின் திசைக்கோணமும் பயணப் படமும்" },
+    "figureAlt": { "en": "Bird flies 30 km from A to B at 35 degrees West of North (55 degrees from W), then 32 km from B to C on bearing 48 degrees (42 degrees from E).", "ta": "பறவை A-இலிருந்து வடக்கிலிருந்து மேற்காக 35° திசையில் 30 கி.மீ பறந்து B-ஐ அடைகிறது. B-இலிருந்து வடக்கிலிருந்து கிழக்காக 48° திசையில் 32 கி.மீ பறந்து C-ஐ அடைகிறது." },
+    "figureCaption": { "en": "Two-leg flight bearing diagram for Unit Exercise 6 Q7", "ta": "பறவையின் இரு பயணத் திசைகள்" },
     "kind": "textbook",
     "edition": "2025",
     "source": "https://drive.google.com/file/d/13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of/view",
@@ -1517,8 +1526,8 @@ const entries = [
       "display": true
     },
     "figureSrc": "assets/grade10-ch6/ex6-unit-q7.svg",
-    "figureAlt": { "en": "Bird flies 30 km from A to B at 35 degrees West of North (55 degrees from W), then 32 km from B to C on bearing 48 degrees (42 degrees from E).", "ta": "30 கி.மீ மற்றும் 32 கி.மீ தூரங்களில் கப்பல் செல்லும் திசைக்கோண முக்கோணப் படம்." },
-    "figureCaption": { "en": "Two-leg flight bearing diagram for Unit Exercise 6 Q7", "ta": "கப்பலின் திசைக்கோணமும் பயணப் படமும்" },
+    "figureAlt": { "en": "Bird flies 30 km from A to B at 35 degrees West of North (55 degrees from W), then 32 km from B to C on bearing 48 degrees (42 degrees from E).", "ta": "பறவை A-இலிருந்து வடக்கிலிருந்து மேற்காக 35° திசையில் 30 கி.மீ பறந்து B-ஐ அடைகிறது. B-இலிருந்து வடக்கிலிருந்து கிழக்காக 48° திசையில் 32 கி.மீ பறந்து C-ஐ அடைகிறது." },
+    "figureCaption": { "en": "Two-leg flight bearing diagram for Unit Exercise 6 Q7", "ta": "பறவையின் இரு பயணத் திசைகள்" },
     "kind": "textbook",
     "edition": "2025",
     "source": "https://drive.google.com/file/d/13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of/view",
@@ -1623,8 +1632,8 @@ const entries = [
       "display": true
     },
     "figureSrc": "assets/grade10-ch6/ex6-unit-q8.svg",
-    "figureAlt": { "en": "Lighthouse of height h between two ships on opposite sides with depression angles 60 degrees and 45 degrees.", "ta": "கலங்கரை விளக்கத்திலிருந்து நகரும் கப்பலின் 30°, 60° இறக்கக்கோணப் படம்." },
-    "figureCaption": { "en": "Two ships and lighthouse diagram for Unit Exercise 6 Q8", "ta": "கலங்கரை விளக்கக் கப்பல் — 30°, 60° இறக்கக்கோணப் படம்" },
+    "figureAlt": { "en": "Lighthouse of height h between two ships on opposite sides with depression angles 60 degrees and 45 degrees.", "ta": "கலங்கரை விளக்கத்தின் எதிரெதிர்ப் பக்கங்களில் இரு கப்பல்கள் உள்ளன. அதன் உச்சியிலிருந்து கப்பல்களுக்கான இறக்கக்கோணங்கள் முறையே 60°, 45°." },
+    "figureCaption": { "en": "Two ships and lighthouse diagram for Unit Exercise 6 Q8", "ta": "கலங்கரை விளக்கத்தின் இருபுறமும் உள்ள கப்பல்கள்" },
     "kind": "textbook",
     "edition": "2025",
     "source": "https://drive.google.com/file/d/13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of/view",
@@ -1741,8 +1750,8 @@ const entries = [
       "display": true
     },
     "figureSrc": "assets/grade10-ch6/ex6-unit-q9.svg",
-    "figureAlt": { "en": "Building and statue on opposite sides of 35 m street; from building roof elevation to statue top is 24 degrees and depression to base is 34 degrees.", "ta": "கட்டிடம் மற்றும் கோபுரத்திற்கு இடையிலான ஏற்ற-இறக்கக்கோணப் படம்." },
-    "figureCaption": { "en": "Building and statue diagram for Unit Exercise 6 Q9", "ta": "கட்டிடமும் கோபுரமும் — ஏற்ற-இறக்கக்கோணப் படம்" },
+    "figureAlt": { "en": "Building and statue on opposite sides of 35 m street; from building roof elevation to statue top is 24 degrees and depression to base is 34 degrees.", "ta": "35 மீ அகலச் சாலையின் இருபுறமும் கட்டடமும் சிலையும் உள்ளன. கட்டடத்தின் கூரையிலிருந்து சிலையின் உச்சிக்கான ஏற்றக்கோணம் 24°. சிலையின் அடிக்கான இறக்கக்கோணம் 34°." },
+    "figureCaption": { "en": "Building and statue diagram for Unit Exercise 6 Q9", "ta": "கட்டடத்தின் கூரையிலிருந்து சிலையைப் பார்த்தல்" },
     "kind": "textbook",
     "edition": "2025",
     "source": "https://drive.google.com/file/d/13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of/view",

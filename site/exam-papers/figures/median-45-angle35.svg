@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 503">
+<style>polyline,circle{fill:none;stroke-linejoin:round}.given{stroke:#28394b;stroke-width:2.2}.result{stroke:#155b74;stroke-width:3}.guide{stroke:#546579;stroke-width:1.5;stroke-dasharray:6 4}.dot{fill:#1a3441}text{font:17px Arial,sans-serif;text-anchor:middle;fill:#162a37;paint-order:stroke;stroke:white;stroke-width:4;stroke-linejoin:round}</style>
+<circle class="guide" cx="230.000" cy="159.027" r="134.027"/>
+<circle class="guide" cx="230.000" cy="268.816" r="205.000"/>
+<polyline class="guide" points="230.000,159.027 230.000,268.816"/>
+<polyline class="guide" points="230.000,159.027 153.125,268.816"/>
+<polyline class="result" points="153.125,268.816 352.363,104.341 306.875,268.816 153.125,268.816"/>
+<polyline class="given" points="230.000,268.816 352.363,104.341"/>
+<circle class="dot" cx="153.125" cy="268.816" r="3"/>
+<text x="142.125" y="285.816">P</text>
+<circle class="dot" cx="306.875" cy="268.816" r="3"/>
+<text x="316.875" y="285.816">Q</text>
+<circle class="dot" cx="230.000" cy="268.816" r="3"/>
+<text x="230.000" y="287.816">G</text>
+<circle class="dot" cx="230.000" cy="159.027" r="3"/>
+<text x="218.000" y="159.027">O</text>
+<circle class="dot" cx="352.363" cy="104.341" r="3"/>
+<text x="364.363" y="104.341">R</text>
+</svg>

@@ -5,18 +5,73 @@ const copy = window.TriggleExamCopy;
 
 const $ = id => document.getElementById(id);
 const content = $('epContent');
-const catalogue = { papers: null, practice: null, failed: new Set() };
+const resources = new Map();
+const requests = new Map();
+const catalogue = {
+  get papers() { return resources.get('papers'); },
+  get practice() { return resources.get(practiceKey()) || resources.get('practice'); },
+  failed: new Set(),
+};
 const positions = new Map();
-const formulaObserver = new ResizeObserver(entries => {
-  for (const { target } of entries) {
-    if (target.clientWidth && target.scrollWidth > target.clientWidth + 1) {
-      target.tabIndex = 0;
-      target.setAttribute('role', 'group');
-      target.setAttribute('aria-label', copy[lang].scrollMath);
-    } else {
-      for (const attribute of ['tabindex', 'role', 'aria-label']) target.removeAttribute(attribute);
-    }
+function updateFormulaAccess(target) {
+  const needsScroll = target.clientWidth && target.scrollWidth > target.clientWidth + 1;
+  if (needsScroll && target.closest('.ep-preview')) {
+    const fallback = el('span', null, 'ep-preview-fallback');
+    const value = target.dataset.mathFallback || '';
+    for (const part of value.split(/(?<=[=+,;−×≤≥])/u)) fallback.append(part, el('wbr'));
+    formulaObserver.unobserve(target);
+    target.replaceWith(fallback);
+    return;
   }
+  if (needsScroll && !target.closest('a')) {
+    target.tabIndex = 0;
+    target.setAttribute('role', 'group');
+    target.setAttribute('aria-label', copy[lang].scrollMath);
+  } else {
+    for (const attribute of ['tabindex', 'role', 'aria-label']) target.removeAttribute(attribute);
+  }
+}
+
+function refreshFormulaAccess() {
+  content.querySelectorAll('.triggle-tex').forEach(updateFormulaAccess);
+}
+
+const formulaObserver = new ResizeObserver(entries => {
+  for (const { target } of entries) updateFormulaAccess(target);
+});
+document.fonts?.addEventListener('loadingdone', refreshFormulaAccess);
+
+const pendingPreviews = new Set();
+let previewTimer = 0;
+function hydratePreview() {
+  previewTimer = 0;
+  const target = pendingPreviews.values().next().value;
+  if (!target) return;
+  pendingPreviews.delete(target);
+  if (target.isConnected) {
+    const prompt = catalogue.practice.prompts[target.closest('[data-exam-id]').dataset.examId];
+    const preview = promptBody(prompt, 'ep-preview');
+    preview.setAttribute('aria-hidden', 'true');
+    previewObserver.unobserve(target);
+    target.replaceWith(preview);
+    for (const formula of preview.querySelectorAll('.triggle-tex')) formulaObserver.observe(formula);
+  }
+  if (pendingPreviews.size) schedulePreview();
+}
+
+function schedulePreview() {
+  if (!previewTimer) {
+    // First paint the readable source fallback, then typeset visible cards one at a time.
+    previewTimer = requestAnimationFrame(() => { previewTimer = setTimeout(hydratePreview, 0); });
+  }
+}
+
+const previewObserver = new IntersectionObserver(entries => {
+  for (const { target, isIntersecting } of entries) {
+    if (isIntersecting && target.isConnected) pendingPreviews.add(target);
+    else pendingPreviews.delete(target);
+  }
+  if (pendingPreviews.size) schedulePreview();
 });
 const archive = 'https://apply1.tndge.org/dge-notification/questbank';
 const nativeApp = document.documentElement.dataset.androidBundled === '1' ||
@@ -25,7 +80,7 @@ const nativeApp = document.documentElement.dataset.androidBundled === '1' ||
 let route = readRoute();
 let lang = route.lang || preferredLanguage();
 let t = copy[lang];
-let busy = false;
+let loadSequence = 0;
 let slow = false;
 let backPending = false;
 
@@ -47,6 +102,8 @@ function readRoute(url = location.href) {
     chapter: params.get('chapter') || '',
     paper: params.get('paper') || '',
     question: params.get('question') || (legacyPractice.includes(hash.slice(1)) ? hash.slice(1) : ''),
+    marks: params.get('marks') || '',
+    year: params.get('year') || '',
     answer: params.get('answer') === '1',
   };
 }
@@ -61,11 +118,12 @@ const pathState = () => ({
   class: route.grade === '10' ? '' : route.grade,
   view: route.view === 'papers' ? '' : route.view,
   chapter: route.chapter, paper: route.paper, question: route.question,
+  marks: route.marks, year: route.year,
   answer: route.answer ? '1' : '',
 });
 const routeKey = (url = location.href) => {
   const state = readRoute(url);
-  return JSON.stringify([state.grade, state.view, state.chapter, state.paper, state.question]);
+  return JSON.stringify([state.grade, state.view, state.chapter, state.paper, state.question, state.marks, state.year]);
 };
 
 function el(tag, value, cls) {
@@ -118,19 +176,30 @@ function equation(formula, display = false) {
 const paperId = paper => paper.id.replace(/^tn-dge-g10-/, '').replace(/-maths$/, '');
 const officialQuestions = () => catalogue.practice?.index.questions || [];
 const contentFor = q => catalogue.practice?.prompts[q.id];
-const hasWorked = q => Boolean(contentFor(q)?.[lang] && catalogue.practice.index.solutions[q.id]?.steps.every(s => s.text[lang]));
+const availability = new WeakMap();
+function hasWorked(q) {
+  if (!availability.has(q)) availability.set(q, window.EPPractice.hasWorked(q, contentFor(q), catalogue.practice.index.solutions[q.id]));
+  return availability.get(q);
+}
+const questionOrder = new Intl.Collator('en', { numeric: true });
 const ordered = (rows, newest = false) => [...rows].sort((a, b) => (newest ? b.year - a.year : a.year - b.year) ||
-  a.number.localeCompare(b.number, 'en', { numeric: true }));
+  questionOrder.compare(a.number, b.number));
 const related = () => catalogue.practice?.index.practice || [];
 const practiceChapter = item => officialQuestions().find(q => q.id === item.references[0])?.chapter;
 const selectedChapter = id => catalogue.practice?.index.chapters.find(c => String(c.id) === String(id));
 const selectedPaper = id => catalogue.papers?.find(p => paperId(p) === String(id) || String(p.year) === String(id));
 const paperState = paper => ({ paper: paperId(paper) });
-const chapterState = chapter => ({ view: 'chapters', chapter: chapter?.id });
-const questionState = (q, paper, chapter) => ({ ...(chapter ? chapterState(chapter) : paperState(paper)), question: q.id });
+const chapterState = (chapter, filters = {}) => ({ view: 'chapters', chapter: chapter?.id, ...filters });
+const filters = () => ({ marks: route.marks, year: route.year });
+const listState = chapter => chapterState(chapter, filters());
+const questionState = (q, paper, chapter) => ({ ...(chapter ? listState(chapter) : paperState(paper)), question: q.id });
 const pdfHref = (paper, page) => page ? `${paper.officialSource.pdfUrl}#page=${page}` : paper.officialSource.pdfUrlWithPage;
 const availableInPaper = paper => ordered(officialQuestions().filter(q => q.year === paper.year && hasWorked(q)));
-const availableInChapter = chapter => ordered(officialQuestions().filter(q => q.chapter === chapter.id && hasWorked(q)), true);
+const inChapter = chapter => officialQuestions().filter(q => q.chapter === chapter.id);
+const chapterResults = chapter => inChapter(chapter).filter(q =>
+  (!route.year || String(q.year) === route.year) && (!route.marks || String(q.marks) === route.marks))
+  .sort((a, b) => a.marks - b.marks || b.year - a.year ||
+    questionOrder.compare(a.number, b.number) || a.id.localeCompare(b.id));
 const options = () => lang === 'ta' ? ['அ', 'ஆ', 'இ', 'ஈ'] : ['a', 'b', 'c', 'd'];
 
 function title(label) {
@@ -144,7 +213,7 @@ function renderShell(crumbs = []) {
   $('epSkip').textContent = t.skip;
   $('epHomeLabel').textContent = t.home;
   $('epHomeLink').href = `../index.html?lang=${lang}`;
-  $('epHomeLink').setAttribute('aria-label', `Samacheermaths · ${t.home}`);
+  $('epHomeLink').setAttribute('aria-label', t.home);
   $('epLanguages').setAttribute('aria-label', t.language);
 
   for (const [id, locale] of [['epLangEn', 'en'], ['epLangTa', 'ta']]) {
@@ -168,14 +237,14 @@ function renderShell(crumbs = []) {
   nav.replaceChildren(paperLink, chapterLink);
 
   const list = el('ol');
-  for (const [index, [label, state]] of crumbs.entries()) {
+  for (const [label, state] of crumbs) {
     const item = el('li');
-    if (index === crumbs.length - 1) {
-      const current = el('span', label);
-      current.setAttribute('aria-current', 'page');
-      item.append(current);
-    } else {
+    if (label === t.class10) {
+      item.append(link(label, `../index.html?class=10&browse=chapters&lang=${lang}`, 'ep-crumb-link'));
+    } else if (state) {
       item.append(internal(label, state, 'ep-crumb-link', true));
+    } else {
+      item.append(el('span', label));
     }
     list.append(item);
   }
@@ -187,7 +256,10 @@ function setPage(label, body, crumbs = [[route.grade === '12' ? t.class12 : t.cl
   title(label);
   renderShell(crumbs);
   formulaObserver.disconnect();
+  previewObserver.disconnect();
+  pendingPreviews.clear();
   content.replaceChildren(...body);
+  for (const preview of content.querySelectorAll('[data-pending-preview]')) previewObserver.observe(preview);
   for (const formula of content.querySelectorAll('.triggle-tex')) formulaObserver.observe(formula);
 }
 
@@ -228,7 +300,8 @@ function paperCard(paper) {
   const card = el('article', null, 'ep-card ep-surface');
   card.dataset.year = paper.year;
   const count = availableInPaper(paper).length;
-  const status = catalogue.practice ? (count ? t.partial : t.none) : '';
+  const total = officialQuestions().filter(q => q.year === paper.year).length;
+  const status = catalogue.practice ? (count && count === total ? t.completePaper : count ? t.partial : t.none) : '';
   const actions = el('div', null, 'ep-card-actions');
   actions.append(pdfLink(paper));
   const practice = internal(count ? t.practise : t.paperDetails, paperState(paper));
@@ -252,10 +325,19 @@ function questionList(rows, chapter, paper) {
   const list = el('ul', null, 'ep-question-list');
   for (const q of rows) {
     const item = el('li');
-    const anchor = internal(t.question(q.number), questionState(q, paper, chapter), 'ep-question-link');
+    const anchor = internal('', questionState(q, paper, chapter), 'ep-question-link');
     anchor.dataset.examId = q.id;
-    const meta = [chapter ? selectedPaper(q.year)?.session[lang] : selectedChapter(q.chapter)?.[lang], t.marks(q.marks)];
-    anchor.append(el('span', meta.filter(Boolean).join(' · '), 'ep-muted'), icon('next'));
+    const prompt = contentFor(q);
+    const task = prompt?.[lang]
+      ? prompt[lang].replace(/\{\{(\d+)\}\}/g, (_, offset) => prompt.notation[Number(offset)].fallback)
+      : t.pdfTask(q.number);
+    const preview = el('span', task, 'ep-preview');
+    if (prompt?.notation?.length) preview.dataset.pendingPreview = '';
+    const session = (paper || selectedPaper(q.year)).session[lang];
+    const status = hasWorked(q) ? t.worked : prompt?.[lang] ? t.noSolution : t.pdfOnly;
+    const metadata = [session, t.question(q.number), t.marks(q.marks), status].join(' · ');
+    anchor.setAttribute('aria-label', `${task} · ${metadata}`);
+    anchor.append(preview, el('span', metadata, 'ep-muted'), icon('next'));
     item.append(anchor);
     list.append(item);
   }
@@ -294,34 +376,70 @@ function paperPage(paper) {
     body.push(practiceLoading());
   }
   body.push(el('p', t.attribution, 'ep-muted'), internal(t.allPapers, {}, 'ep-text-link', true));
-  setPage(paper.session[lang], body, [[t.class10, {}], [t.papers, {}], [paper.session[lang]]]);
+  setPage(paper.session[lang], body, [[t.class10], [t.allPapers, {}]]);
 }
 
 function chaptersPage() {
   const grid = el('div', null, 'discover-chapter-grid ep-chapter-grid');
-  for (const chapter of catalogue.practice.index.chapters) {
-    const count = availableInChapter(chapter).length;
+  const chapters = resources.get('overview')?.chapters || catalogue.practice.index.chapters;
+  for (const chapter of [...chapters].sort((a, b) => a.id - b.id)) {
+    const rows = chapter.total == null ? inChapter(chapter) : null;
+    const total = chapter.total ?? rows.length;
+    const worked = chapter.worked ?? rows.filter(hasWorked).length;
     const card = internal('', chapterState(chapter), 'discover-chapter');
-    const countLabel = count ? t.count(count) : t.chapterEmpty;
+    card.dataset.examId = `chapter-${chapter.id}`;
     card.append(icon(`g10-ch${chapter.id}`, true), el('span', t.chapter(chapter.id), 'discover-chapter-number'),
-      el('strong', chapter[lang]), el('span', countLabel, 'discover-chapter-meta'), icon('next'));
-    card.lastChild.classList.add('discover-card-arrow');
+      el('strong', chapter[lang]), el('span', t.totals(total, worked), 'discover-chapter-meta'));
     grid.append(card);
   }
-  setPage(t.chapters, [el('p', t.chapterIntro, 'ep-intro'), grid]);
+  setPage(t.chapters, [grid]);
+}
+
+function chapterFilters(chapter) {
+  const box = el('div', null, 'ep-filters');
+  const marks = el('nav', null, 'ep-mark-filters');
+  marks.setAttribute('aria-label', t.byMarks);
+  const values = [...new Set(inChapter(chapter).map(q => q.marks))].sort((a, b) => a - b);
+  for (const mark of ['', ...values]) {
+    const anchor = internal(mark ? t.marks(mark) : t.all, chapterState(chapter, { year: route.year, marks: mark }), 'ep-filter-link');
+    anchor.dataset.filterMarks = String(mark);
+    if (String(mark) === route.marks) anchor.setAttribute('aria-current', 'true');
+    marks.append(anchor);
+  }
+  const yearLabel = el('label', t.year, 'ep-year-label');
+  const year = el('select');
+  year.id = 'epYear';
+  yearLabel.htmlFor = year.id;
+  year.add(new Option(t.allYears, ''));
+  for (const value of [...new Set(inChapter(chapter).map(q => q.year))].sort((a, b) => b - a)) {
+    year.add(new Option(String(value), String(value)));
+  }
+  if (route.year && ![...year.options].some(option => option.value === route.year)) {
+    year.add(new Option(route.year, route.year));
+  }
+  year.value = route.year;
+  year.addEventListener('change', () => {
+    navigate(internal('', chapterState(chapter, { marks: route.marks, year: year.value })), 'epYear');
+  });
+  const years = el('div', null, 'ep-year-filter');
+  years.append(yearLabel, year);
+  if (route.year || route.marks) years.append(internal(t.clearFilters, chapterState(chapter), 'ep-text-link'));
+  box.append(marks, years);
+  return box;
 }
 
 function chapterPage(chapter) {
-  const exact = availableInChapter(chapter);
-  const extra = related().filter(item => practiceChapter(item) === chapter.id && item.question[lang]);
-  const body = [internal(t.clear, chapterState(), 'ep-text-link', true)];
-  if (exact.length) body.push(questionList(exact, chapter));
-  else body.push(message(t.chapterEmpty));
-  const pdfOnly = ordered(officialQuestions().filter(q => q.chapter === chapter.id && !hasWorked(q)), true);
-  if (pdfOnly.length) {
-    const locators = pdfLocators(pdfOnly);
-    locators.open = !exact.length;
-    body.push(locators);
+  const rows = chapterResults(chapter);
+  const all = inChapter(chapter);
+  const extra = route.year || route.marks ? [] : related().filter(item => practiceChapter(item) === chapter.id && item.question[lang]);
+  const body = [el('p', t.totals(all.length, all.filter(hasWorked).length), 'ep-chapter-count'), chapterFilters(chapter)];
+  if (!rows.length) body.push(message(t.empty));
+  for (const mark of new Set(rows.map(q => q.marks))) {
+    const group = rows.filter(q => q.marks === mark);
+    const block = titled('section', t.marks(mark), questionList(group, chapter));
+    block.className = 'ep-mark-group';
+    block.firstChild.append(el('span', t.results(group.length), 'ep-group-count'));
+    body.push(block);
   }
   if (extra.length) {
     const list = el('ul', null, 'ep-question-list');
@@ -335,18 +453,64 @@ function chapterPage(chapter) {
     }
     body.push(titled('section', t.related, el('p', t.relatedIntro), list));
   }
-  body.push(internal(t.papers, {}, 'ep-text-link'));
-  setPage(chapter[lang], body, [[t.class10, {}], [t.chapters, chapterState()], [chapter[lang]]]);
+  setPage(chapter[lang], body, [[t.class10], [t.allChapters, chapterState()]]);
 }
 
-function renderPrompt(prompt) {
-  const body = el('p', null, 'ep-prompt');
+function promptBody(prompt, cls) {
+  const body = el('span', null, cls);
   const parts = prompt[lang].split(/\{\{(\d+)\}\}/);
   for (const [index, text] of parts.entries()) {
     body.append(index % 2 ? equation(prompt.notation[Number(text)]) : text);
   }
+  return body;
+}
+
+function figureControl(data) {
+  const figure = el('details', null, 'ep-details ep-figure');
+  const image = el('img');
+  image.src = data.path || data.file;
+  image.alt = (data.description || data.alt)[lang];
+  image.loading = 'lazy';
+  const summary = el('summary', t.figureTitle);
+  summary.append(icon('figure'));
+  figure.append(summary, image, el('p', data.caption?.[lang] || image.alt, 'ep-muted'));
+  return figure;
+}
+
+function dataTable(data) {
+  const frame = el('div', null, 'ep-data-table');
+  frame.tabIndex = 0;
+  frame.setAttribute('role', 'region');
+  frame.setAttribute('aria-label', data.caption?.[lang] || t.tableTitle);
+  const table = el('table');
+  if (data.caption) table.append(el('caption', data.caption[lang]));
+  if (data.headings) {
+    const row = table.createTHead().insertRow();
+    for (const label of data.headings[lang]) {
+      const th = el('th', label);
+      th.scope = 'col';
+      row.append(th);
+    }
+  }
+  const body = table.createTBody();
+  for (const values of data.rows) {
+    const row = body.insertRow();
+    for (const [index, value] of values.entries()) {
+      const rowHeader = !data.headings && index === 0;
+      const cell = el(rowHeader ? 'th' : 'td', value?.[lang] ?? value);
+      if (rowHeader) cell.scope = 'row';
+      row.append(cell);
+    }
+  }
+  frame.append(table);
+  return frame;
+}
+
+function renderPrompt(prompt) {
   const block = el('div', null, 'ep-question-text');
-  block.append(body);
+  block.append(promptBody(prompt, 'ep-prompt'));
+  if (prompt.table) block.append(dataTable(prompt.table));
+  if (prompt.figure) block.append(figureControl(prompt.figure));
   if (prompt.options) {
     const list = el('ul', null, 'ep-options');
     for (const [index, option] of prompt.options.entries()) {
@@ -371,8 +535,11 @@ function solutionPanel(solution, correctOption) {
   }
   const answer = el('div', null, 'ep-final');
   answer.append(el('h3', correctOption == null ? t.answer : `${t.answer} (${options()[correctOption]})`),
-    equation(solution.answer, true));
-  section.append(el('h2', t.solution), steps, answer);
+    solution.answer.latex ? equation(solution.answer, true) : el('p', solution.answer[lang]));
+  section.append(el('h2', t.solution), steps);
+  if (solution.table) section.append(dataTable(solution.table));
+  if (solution.figure) section.append(figureControl(solution.figure));
+  section.append(answer);
   const button = el('button', route.answer ? t.hide : t.show, 'ep-button ep-primary');
   button.type = 'button';
   button.id = 'epReveal';
@@ -383,6 +550,7 @@ function solutionPanel(solution, correctOption) {
     route.answer = !route.answer;
     history.replaceState(history.state, '', href(pathState()));
     section.hidden = !route.answer;
+    if (route.answer) requestAnimationFrame(refreshFormulaAccess);
     button.replaceChildren(icon('solution'), route.answer ? t.hide : t.show);
     button.setAttribute('aria-expanded', String(route.answer));
   });
@@ -397,47 +565,64 @@ function source(q, paper) {
   if (match?.exercise) {
     const description = match.kind === 'exact' ? t.textbookMatch : t.textbookSubpart;
     info.append(el('p', `${description} · ${t.exercise(match.exercise, match.exerciseQuestion)}`));
-    // These three exercise destinations lack the corresponding Tamil prompt in the reader.
-    if (lang === 'en' || !match.id.startsWith('c10-2-ex2-10-')) {
-      const query = new URLSearchParams({ class: '10', question: match.id, lang });
-      info.append(link(t.textbook, `../index.html?${query}`, 'ep-text-link'));
-    }
+    const query = new URLSearchParams({ class: '10', question: match.id, lang });
+    info.append(link(t.textbook, `../index.html?${query}`, 'ep-text-link'));
   }
   return info;
 }
 
-function questionPage(q, paper, chapter) {
-  const body = [];
-  const label = t.question(q.number);
-  const prompt = contentFor(q);
-  const backPaper = internal(t.backPaper, paperState(paper), 'ep-button', true);
-  body.push(chapter ? internal(t.backChapter, chapterState(chapter), 'ep-text-link', true) : backPaper);
-  if (hasWorked(q)) {
-    const lesson = el('article', null, 'ep-lesson ep-surface');
-    lesson.append(el('p', `${t.original} · ${t.marks(q.marks)}`, 'ep-muted'), renderPrompt(prompt),
-      ...solutionPanel(catalogue.practice.index.solutions[q.id], prompt.correctOption));
-    body.push(lesson);
-    const group = chapter ? availableInChapter(chapter) : availableInPaper(paper);
-    const index = group.findIndex(item => item.id === q.id);
-    const nav = el('nav', null, 'ep-question-nav');
-    nav.setAttribute('aria-label', t.adjacent);
-    for (const [adjacent, text, direction] of [[group[index - 1], t.previous, 'previous'], [group[index + 1], t.next, 'next']]) {
-      if (adjacent) {
-        const action = internal(text, questionState(adjacent, paper, chapter));
-        if (direction === 'previous') action.prepend(icon(direction));
-        else action.append(icon(direction));
-        action.rel = direction === 'previous' ? 'prev' : 'next';
-        nav.append(action);
-      }
+function adjacentNav(group, q, chapter, paper) {
+  const idx = group.findIndex(item => item.id === q.id);
+  if (idx < 0) return null;
+  const nav = el('nav', null, 'ep-question-nav');
+  nav.setAttribute('aria-label', t.adjacent);
+  for (const [i, label, shortLabel, direction] of [[idx - 1, t.previous, t.previousShort, 'prev'], [idx + 1, t.next, t.nextShort, 'next']]) {
+    if (direction === 'next') {
+      const position = el('span', null, 'ep-position');
+      position.append(el('span', t.position(idx + 1, group.length), 'ep-sr-only'));
+      const counter = el('span', `${idx + 1} / ${group.length}`);
+      counter.setAttribute('aria-hidden', 'true');
+      position.append(counter);
+      nav.append(position);
     }
-    if (nav.childElementCount) body.push(nav);
-  } else {
-    body.push(message(prompt ? t.noMedium : t.questionOnly), pdfLink(paper, q.pdfPage));
+    if (!group[i]) continue;
+    const action = internal(shortLabel, questionState(group[i], paper, chapter), 'ep-adjacent');
+    action.setAttribute('aria-label', label);
+    if (direction === 'prev') action.prepend(icon('previous'));
+    else action.append(icon('next'));
+    action.rel = direction;
+    nav.append(action);
   }
+  return nav;
+}
+
+function questionPage(q, paper, chapter) {
+  const prompt = contentFor(q);
+  const lesson = el('article', null, 'ep-lesson ep-surface');
+  lesson.dataset.questionId = q.id;
+  lesson.append(el('p', `${t.original} · ${paper.session[lang]} · ${t.marks(q.marks)}`, 'ep-muted'));
+  if (prompt?.[lang]) {
+    lesson.append(renderPrompt(prompt));
+    if (prompt.hint?.[lang]) {
+      const hint = el('details', null, 'ep-details ep-hint');
+      hint.append(el('summary', t.hint), el('p', prompt.hint[lang]));
+      lesson.append(hint);
+    }
+    if (hasWorked(q)) lesson.append(...solutionPanel(catalogue.practice.index.solutions[q.id], prompt.correctOption));
+    else lesson.append(message(t.noSolution));
+  } else {
+    lesson.append(message(prompt ? t.noMedium : t.questionOnly), pdfLink(paper, q.pdfPage));
+  }
+  const group = chapter ? chapterResults(chapter) : availableInPaper(paper);
+  const body = [];
+  const nav = adjacentNav(group, q, chapter, paper);
+  if (nav) body.push(nav);
+  body.push(lesson);
+  if (nav) body.push(nav.cloneNode(true));
   body.push(source(q, paper));
-  if (chapter) body.push(backPaper);
-  const crumbs = [[t.class10, {}], [t.papers, {}], [paper.session[lang], paperState(paper)], [label]];
-  setPage(label, body, crumbs);
+  const crumbs = chapter ? [[t.class10], [t.allChapters, chapterState()], [t.returnList, listState(chapter)]]
+    : [[t.class10], [t.allChapters, chapterState()], [t.backPaper, paperState(paper)]];
+  setPage(t.question(q.number), body, crumbs);
 }
 
 function originalPractice(item, chapter) {
@@ -445,20 +630,8 @@ function originalPractice(item, chapter) {
   const text = el('div', null, 'ep-question-text');
   text.append(el('p', item.question[lang], 'ep-prompt'), equation(item.questionMath, true));
   lesson.append(text);
-  if (item.figure) {
-    const figure = el('details', null, 'ep-details ep-figure');
-    const image = el('img');
-    image.src = item.figure.path;
-    image.alt = item.figure.description[lang];
-    image.loading = 'lazy';
-    image.width = 320;
-    image.height = 245;
-    const summary = el('summary', t.figure);
-    summary.append(icon('figure'));
-    figure.append(summary, image, el('p', image.alt, 'ep-muted'));
-    lesson.append(figure);
-  }
-  lesson.append(...solutionPanel(item));
+  if (item.figure) lesson.append(figureControl(item.figure));
+  lesson.append(...solutionPanel({ steps: item.steps, answer: item.answer }));
   const references = titled('aside', t.relatedSources);
   for (const id of item.references) {
     const q = officialQuestions().find(row => row.id === id);
@@ -467,11 +640,11 @@ function originalPractice(item, chapter) {
       pdfHref(paper, q.pdfPage), 'ep-text-link'));
   }
   setPage(item.title[lang], [internal(t.backChapter, chapterState(chapter), 'ep-text-link', true), lesson, references],
-    [[t.class10, {}], [t.chapters, chapterState()], [chapter[lang], chapterState(chapter)], [t.related]]);
+    [[t.class10], [t.allChapters, chapterState()]]);
 }
 
 function practiceLoading() {
-  return catalogue.failed.has('practice')
+  return catalogue.failed.has(practiceKey())
     ? message(t.practiceUnavailable, { retry: true })
     : message(slow ? t.slow : t.loading, { loading: true });
 }
@@ -486,20 +659,21 @@ function locked() {
 }
 
 function invalid() {
-  setPage(t.invalid, [message(t.invalidHelp), internal(t.clear, route.view === 'chapters' ? chapterState() : {}),
-    internal(t.papers, {}, 'ep-text-link'), internal(t.chapters, chapterState(), 'ep-text-link')]);
+  setPage(t.invalid, [message(t.invalidHelp), internal(t.allPapers, {}), internal(t.allChapters, chapterState())]);
 }
 
 function render() {
   if (route.grade === '12') return locked();
   if (route.grade !== '10' || !['papers', 'chapters'].includes(route.view)) return invalid();
+  if (route.chapter && (!/^[1-8]$/.test(route.chapter) || route.view !== 'chapters')) return invalid();
   if (!catalogue.papers) {
     const failed = catalogue.failed.has('papers');
-    return setPage(t.heading, [message(failed ? t.unavailable : slow ? t.slow : t.loading,
+    return setPage(route.view === 'chapters' ? t.chapters : t.heading, [message(failed ? t.unavailable : slow ? t.slow : t.loading,
       { retry: failed, loading: !failed }), archiveLink()]);
   }
   const paper = route.paper && selectedPaper(route.paper);
   if (route.paper && !paper) return invalid();
+  if (practiceKey() === 'overview' && (resources.has('overview') || resources.has('practice'))) return chaptersPage();
   if ((route.view === 'chapters' || route.question) && !catalogue.practice) {
     return setPage(route.view === 'chapters' ? t.chapters : t.heading,
       [practiceLoading(), route.view === 'chapters' ? internal(t.papers, {}) : archiveLink()]);
@@ -526,31 +700,73 @@ async function json(file) {
   return response.json();
 }
 
-async function load() {
-  if (busy) return;
-  busy = true;
-  slow = false;
-  catalogue.failed.clear();
-  render();
-  const jobs = [];
-  const timer = setTimeout(() => {
-    slow = true;
-    if (!catalogue.papers || (!catalogue.practice && (route.view === 'chapters' || route.paper || route.question))) render();
-  }, 3000);
-  if (!catalogue.papers) jobs.push(json('./manifest.json').then(data => {
-    const papers = data.papers.filter(paper => paper.grade === 10 && paper.verification.status === 'verified');
+function practiceKey() {
+  if (route.view !== 'chapters' || route.paper) return 'practice';
+  if (/^[1-8]$/.test(route.chapter)) return 'chapter-' + route.chapter;
+  return route.question ? 'practice' : 'overview';
+}
+
+async function fetchResource(key) {
+  if (key === 'papers') {
+    const manifest = await json('./manifest.json');
+    const papers = manifest.papers.filter(paper => paper.grade === 10 && paper.verification.status === 'verified');
     if (!papers.length) throw new Error('Empty paper catalogue');
-    catalogue.papers = papers.sort((a, b) => b.year - a.year);
-    catalogue.preview = data.gradeAccess?.['12']?.previewPath;
-  }).catch(() => catalogue.failed.add('papers')).finally(render));
-  if (!catalogue.practice) jobs.push(Promise.all([json('./intelligence.json'), json('./questions.json?v=2')]).then(([index, prompts]) => {
-    if (!Array.isArray(index.questions) || !Array.isArray(index.chapters) ||
+    catalogue.preview = manifest.gradeAccess?.['12']?.previewPath;
+    return papers.sort((a, b) => b.year - a.year);
+  }
+  if (key === 'overview') {
+    const summary = await json('./chapters/overview.json');
+    const chapters = summary.chapters;
+    if (!Array.isArray(chapters) || chapters.length !== 8 || new Set(chapters.map(c => c.id)).size !== 8 ||
+      chapters.some(c => !Number.isInteger(c.id) || c.id < 1 || c.id > 8 || !c.en || !c.ta ||
+        !Number.isInteger(c.worked) || !Number.isInteger(c.total) || c.worked < 0 || c.worked > c.total)) {
+      throw new Error('Invalid chapter overview');
+    }
+    return summary;
+  }
+  let data;
+  if (key === 'practice') {
+    const [index, prompts] = await Promise.all([json('./intelligence.json'), json('./questions.json?v=3')]);
+    data = { index, prompts };
+  } else {
+    data = await json(`./chapters/${key.slice('chapter-'.length)}.json`);
+  }
+  const { index, prompts } = data;
+  if (!Array.isArray(index?.questions) || !index.questions.length || index.chapters?.length !== 8 ||
       !Array.isArray(index.practice) || !index.solutions || !prompts) throw new Error('Invalid question catalogue');
-    catalogue.practice = { index, prompts };
-  }).catch(() => catalogue.failed.add('practice')).finally(render));
+  return data;
+}
+
+function requestResource(key) {
+  if (!requests.has(key)) {
+    catalogue.failed.delete(key);
+    const job = fetchResource(key).then(value => resources.set(key, value))
+      .catch(() => catalogue.failed.add(key)).finally(() => requests.delete(key));
+    requests.set(key, job);
+  }
+  return requests.get(key);
+}
+
+async function load() {
+  const sequence = ++loadSequence;
+  const key = practiceKey();
+  const required = [];
+  if (!resources.has('papers')) required.push('papers');
+  if (route.grade === '10' && !resources.has(key) && !resources.has('practice') &&
+      (!route.chapter || /^[1-8]$/.test(route.chapter))) required.push(key);
+  slow = false;
+  const jobs = required.map(requestResource);
+  render();
+  if (!jobs.length) return;
+  const timer = setTimeout(() => {
+    if (sequence === loadSequence) {
+      slow = true;
+      render();
+    }
+  }, 3000);
   await Promise.all(jobs);
   clearTimeout(timer);
-  busy = false;
+  if (sequence === loadSequence) render();
 }
 
 function rememberPosition(trigger) {
@@ -572,7 +788,7 @@ function scrollToView(restored) {
   });
 }
 
-function navigate(anchor) {
+async function navigate(anchor, focusId) {
   const key = routeKey(anchor.href);
   if (key === routeKey()) return;
   rememberPosition(anchor);
@@ -581,10 +797,18 @@ function navigate(anchor) {
     history.back();
     return;
   }
-  history.pushState({ exam: true, parent: routeKey() }, '', anchor.href);
+  const destination = readRoute(anchor.href);
+  const listPosition = !route.question && destination.question ? history.state : history.state?.listPosition;
+  const restored = anchor.hasAttribute('data-exam-back') ? positions.get(key) ||
+    (destination.chapter && !destination.question ? listPosition : null) : null;
+  history.pushState({ ...restored, exam: true, parent: routeKey(), listPosition }, '', anchor.href);
   route = readRoute();
-  render();
-  scrollToView(anchor.hasAttribute('data-exam-back') ? positions.get(key) : null);
+  await load();
+  if (key !== routeKey()) return;
+  if (focusId) $(focusId)?.focus();
+  else if (anchor.hasAttribute('data-filter-marks')) {
+    content.querySelector('.ep-filter-link[aria-current]')?.focus();
+  } else scrollToView(restored);
 }
 
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
@@ -597,7 +821,7 @@ document.addEventListener('click', event => {
   navigate(anchor);
 });
 
-window.addEventListener('popstate', event => {
+window.addEventListener('popstate', async event => {
   backPending = false;
   route = readRoute();
   if (event.state?.exam) history.replaceState(event.state, '', href(pathState()));
@@ -605,8 +829,9 @@ window.addEventListener('popstate', event => {
     lang = route.lang || preferredLanguage();
     t = copy[lang];
   }
-  render();
-  scrollToView(event.state || positions.get(routeKey()));
+  const key = routeKey();
+  await load();
+  if (key === routeKey()) scrollToView(event.state || positions.get(key));
 });
 
 for (const [id, locale] of [['epLangEn', 'en'], ['epLangTa', 'ta']]) {

@@ -88,6 +88,156 @@ async function startServer(root, worker, envConfig) {
   };
 }
 
+function expectedExamRecords() {
+  const historical = require('../../docs/exam-intelligence/v0-6/canonical-exam-dataset-g10-v0-6.json');
+  const earlier = require('../../docs/exam-intelligence/g10-practice/2022-23/inventory.json');
+  const records = [...earlier.questions, ...historical.records.map(row => ({
+    id: row.exam_question_id, chapter: row.chapter, year: row.examination_year,
+    marks: row.marks, number: row.question_number, pdfPage: row.source_pdf_page,
+  }))];
+  assert.equal(new Set(records.map(q => q.id)).size, 230);
+  return records;
+}
+
+function chapterOrder(a, b) {
+  return a.marks - b.marks || b.year - a.year ||
+    a.number.localeCompare(b.number, 'en', { numeric: true });
+}
+
+async function checkHome(page, locale) {
+  const label = page.locator('#epHomeLabel');
+  assert.equal(await label.isVisible(), true, 'Visible Home label on ' + page.url());
+  assert.equal(await label.innerText(), locale === 'ta' ? 'முகப்பு' : 'Home');
+  assert.equal(await page.locator('.ep-home-icon').isVisible(), true);
+  const link = page.locator('#epHomeLink');
+  const target = new URL(await link.getAttribute('href'), page.url());
+  assert.equal(target.pathname, '/site/index.html');
+  assert.equal(target.searchParams.get('lang'), locale);
+  for (const target of [link, page.locator('#epLangTa'), page.locator('#epLangEn')]) {
+    const box = await target.boundingBox();
+    assert(box.width >= 48 && box.height >= 48, '48 CSS px for ' + await target.getAttribute('id') + ' at ' + page.url() + ': ' + JSON.stringify(box));
+  }
+}
+
+async function renderedQuestion(page, prompt, solution, locale) {
+  const text = await page.locator('.ep-prompt').evaluate(el => {
+    const copy = el.cloneNode(true);
+    for (const math of copy.querySelectorAll('.triggle-tex')) math.replaceWith(math.dataset.mathFallback);
+    return copy.textContent;
+  });
+  const expected = prompt[locale].replace(/\{\{(\d+)\}\}/g, (_, i) => prompt.notation[Number(i)].fallback);
+  assert.equal(text, expected, 'Rendered question text, notation and order at ' + page.url());
+  const steps = page.locator('#epSolution ol li');
+  assert.equal(await steps.count(), solution.steps.length);
+  for (let i = 0; i < solution.steps.length; i++) {
+    assert((await steps.nth(i).textContent()).includes(solution.steps[i].text[locale]));
+    if (solution.steps[i].math) {
+      assert.equal(await steps.nth(i).locator('annotation').textContent(), solution.steps[i].math.latex);
+    }
+  }
+  const final = page.locator('#epSolution .ep-final');
+  if (solution.answer.latex) {
+    assert.equal(await final.locator('annotation').textContent(), solution.answer.latex);
+  } else {
+    assert.equal(await final.locator('p').innerText(), solution.answer[locale]);
+  }
+  const renderedOptions = await page.locator('.ep-options li').evaluateAll(elements => elements.map(el => {
+    const copy = el.cloneNode(true);
+    for (const math of copy.querySelectorAll('.triggle-tex')) math.replaceWith(math.dataset.mathFallback);
+    return copy.textContent;
+  }));
+  const labels = locale === 'ta' ? ['அ','ஆ','இ','ஈ'] : ['a','b','c','d'];
+  if (prompt.options) {
+    assert((await final.locator('h3').innerText()).endsWith('(' + labels[prompt.correctOption] + ')'),
+      'Correct option label appears in final answer');
+  }
+  assert.deepEqual(renderedOptions, (prompt.options || []).map((opt, i) =>
+    '(' + labels[i] + ') ' + (typeof opt === 'string' ? opt : opt.fallback || opt[locale])));
+}
+
+async function checkChapterPayloads(page, url) {
+  await page.goto(url + '?lang=en&view=chapters');
+  await page.locator('.discover-chapter').first().waitFor();
+  const requested = () => page.evaluate(() => performance.getEntriesByType('resource')
+    .map(entry => new URL(entry.name).pathname)
+    .filter(path => path.startsWith('/site/exam-papers/') && path.endsWith('.json')));
+  const allData = ['/site/exam-papers/intelligence.json', '/site/exam-papers/questions.json'];
+  const overview = await requested();
+  assert(overview.includes('/site/exam-papers/chapters/overview.json'));
+  assert(!overview.some(url => allData.includes(url) || /\/chapters\/\d+\.json$/.test(url)),
+    'Chapter overview must not fetch question bodies');
+  await page.locator('[data-exam-id="chapter-1"]').click();
+  const examples = ['tn-g10-2026-q01', 'tn-g10-2025-q01'];
+  const accessibleNames = [];
+  for (const id of examples) {
+    const card = page.locator('a[data-exam-id="' + id + '"]');
+    await card.waitFor();
+    const name = await card.getAttribute('aria-label');
+    assert(name.includes('Question 1') && name.includes(id.split('-')[2]), 'Exam number and session in card name');
+    accessibleNames.push(name);
+  }
+  assert.notEqual(accessibleNames[0], accessibleNames[1], 'Distinct task previews for repeated paper numbers');
+  const chapter = await requested();
+  assert(chapter.includes('/site/exam-papers/chapters/1.json'));
+  assert(!chapter.some(url => allData.includes(url) || /\/chapters\/[2-8]\.json$/.test(url)),
+    'Only the selected chapter body should be requested');
+}
+
+async function checkFilters(page, url, expected) {
+  const chapter = expected.find(q => q.marks === 5).chapter;
+  const inChapter = expected.filter(q => q.chapter === chapter);
+  const five = inChapter.filter(q => q.marks === 5).sort(chapterOrder);
+  await page.goto(url + '?' + new URLSearchParams({ lang:'en', view:'chapters', chapter }));
+  const markLink = page.locator('a[href*="marks=5"]:not([data-exam-id])').first();
+  await markLink.press('Enter');
+  let cards = page.locator('[data-exam-id^="tn-g10-"]');
+  const displayedIds = () => cards.evaluateAll(els => els.map(el => el.dataset.examId));
+  assert.deepEqual(await displayedIds(), five.map(q => q.id));
+  assert(Number((await cards.first().boundingBox()).y) < 800, 'First question preview visible on phone');
+  const select = page.locator('#epYear');
+  const chosenYear = five.find(q => five.filter(row => row.year === q.year).length >= 2)?.year;
+  assert(chosenYear, 'Expected two 5-mark questions to test filtered adjacency');
+  await select.selectOption(String(chosenYear));
+  const filtered = five.filter(q => q.year === chosenYear);
+  assert.deepEqual(await displayedIds(), filtered.map(q => q.id));
+  const chosen = cards.nth(1);
+  await chosen.scrollIntoViewIfNeeded();
+  const offset = await page.evaluate(() => scrollY);
+  await chosen.press('Enter');
+  const requested = () => new URL(page.url()).searchParams;
+  assert.equal(requested().get('marks'), '5');
+  assert.equal(requested().get('year'), String(chosenYear));
+  assert.equal(requested().get('question'), filtered[1].id);
+  const previous = page.locator('[rel="prev"]');
+  assert.equal(await previous.count(), 2, 'Previous at top and bottom');
+  for (const url of await previous.evaluateAll(els => els.map(el => el.href))) {
+    const p = new URL(url).searchParams;
+    assert.equal(p.get('marks'), '5');
+    assert.equal(p.get('year'), String(chosenYear));
+    assert.equal(p.get('question'), filtered[0].id);
+    assert.equal(p.has('answer'), false);
+  }
+  await previous.first().click();
+  assert.equal(requested().get('question'), filtered[0].id);
+  await page.goBack();
+  assert.equal(requested().get('question'), filtered[1].id);
+  await page.goBack();
+  await page.waitForFunction(id => document.activeElement?.dataset.examId === id, filtered[1].id);
+  assert.deepEqual(await displayedIds(), filtered.map(q => q.id));
+  assert(Math.abs(offset - await page.evaluate(() => scrollY)) <= 2, 'Restore the same scroll position');
+  await page.getByRole('link', {name:'Clear filters', exact:true}).click();
+  assert.deepEqual(await displayedIds(), inChapter.sort(chapterOrder).map(q => q.id));
+
+  // All five offered sessions currently contain every marks band offered by
+  // this chapter. A bookmarked year outside the catalogue exercises no results.
+  const missingYear = Math.min(...expected.map(q => q.year)) - 1;
+  await page.goto(url + '?' + new URLSearchParams({lang:'en',view:'chapters',chapter,marks:5,year:missingYear}));
+  await page.getByRole('link', {name:'Clear filters', exact:true}).first().waitFor();
+  assert.equal(await cards.count(), 0);
+  await page.getByRole('link', {name:'Clear filters', exact:true}).first().press('Enter');
+  assert.equal(await cards.count(), inChapter.length);
+}
+
 (async () => {
   const stage = fs.mkdtempSync(path.join(os.tmpdir(), 'exam-intel-cf-'));
   try {
@@ -116,6 +266,26 @@ async function startServer(root, worker, envConfig) {
       const manifest = JSON.parse(fs.readFileSync(path.join(stage, 'site/exam-papers/manifest.json')));
       const index = JSON.parse(fs.readFileSync(path.join(stage, 'site/exam-papers/intelligence.json')));
       const prompts = JSON.parse(fs.readFileSync(path.join(stage, 'site/exam-papers/questions.json')));
+      const expected = expectedExamRecords();
+      const expectedIds = expected.map(q => q.id).sort();
+      assert.deepEqual(index.questions.map(q => q.id).sort(), expectedIds);
+      const published = new Set(Object.keys(index.solutions));
+      const priorPrompts = require('../../docs/exam-intelligence/g10-practice/v2-prompts.json');
+      const representative = new Set(Object.keys(priorPrompts));
+      for (const chapter of index.chapters) {
+        for (const locale of ['en', 'ta']) {
+          const candidates = expected.filter(q => q.chapter === chapter.id && published.has(q.id));
+          const size = q => prompts[q.id][locale].length + index.solutions[q.id].steps.reduce(
+            (n, step) => n + step.text[locale].length + (step.math?.latex.length || 0), 0);
+          candidates.sort((a, b) => size(b) - size(a));
+          if (candidates.length) representative.add(candidates[0].id);
+          for (const kind of ['figure', 'table']) {
+            const withRepresentation = candidates.find(q => prompts[q.id][kind] || index.solutions[q.id][kind]);
+            if (withRepresentation) representative.add(withRepresentation.id);
+          }
+        }
+      }
+      const statusCount = count => manifest.papers.filter(p => count(index.questions.filter(q => q.year === p.year && published.has(q.id)).length)).length;
       const url = srv.origin + '/site/exam-papers/';
       const visibleFits = async (page, width) => {
         const measured = await page.evaluate(() => ({ layout: document.documentElement.clientWidth, scroll: document.documentElement.scrollWidth }));
@@ -123,7 +293,7 @@ async function startServer(root, worker, envConfig) {
           `Page overflow at ${width}: ${JSON.stringify(measured)} for ${page.url()}`);
       };
 
-      for (const width of [320, 360, 390, 412, 768, 1440]) {
+      for (const width of [390, 320, 360, 412, 768, 1440]) {
         const ctx = await browser.newContext({ viewport: { width, height: 844 }, isMobile: width < 600, serviceWorkers: 'block' });
         const page = await ctx.newPage();
         const errors = [];
@@ -142,8 +312,8 @@ async function startServer(root, worker, envConfig) {
           [2026, 2025, 2024, 2023, 2022]);
         assert.deepEqual(await page.locator('.ep-card [target="_blank"]').evaluateAll(links => links.map(link => link.href)),
           manifest.papers.map(paper => paper.officialSource.pdfUrlWithPage));
-        assert.equal(await page.getByText('Partial worked answers', { exact: true }).count(), 3);
-        assert.equal(await page.getByText('Answers not yet available', { exact: true }).count(), 2);
+        assert.equal(await page.getByText('Partial worked answers', { exact: true }).count(), statusCount(n => n > 0 && n < 46));
+        assert.equal(await page.getByText('Answers not yet available', { exact: true }).count(), statusCount(n => n === 0));
         await visibleFits(page, width);
         assert.equal(await page.locator('.ep-card-actions a').evaluateAll(links => links.every(a => a.getBoundingClientRect().height >= 44)), true);
 
@@ -159,7 +329,15 @@ async function startServer(root, worker, envConfig) {
         await page.locator('[data-exam-id="tn-g10-2026-q01"]').click();
         assert.equal(await page.locator('#epSolution').isVisible(), false);
         assert.equal(await page.locator('.ep-options li').count(), 4);
-        await page.getByRole('button', { name: 'Show worked answer' }).press('Enter');
+        const hint = page.locator('.ep-hint');
+        await hint.locator('summary').press('Enter');
+        assert.equal(await hint.locator('p').innerText(), prompts['tn-g10-2026-q01'].hint.en);
+        assert.equal(await page.locator('#epSolution').isVisible(), false, 'Hint leaves solution hidden');
+        await hint.locator('summary').press('Space');
+        const progress = await page.evaluate(() => localStorage.getItem('triggle.learned.v119'));
+        await page.getByRole('button', { name: 'Show solution' }).press('Enter');
+        assert.equal(await page.evaluate(() => localStorage.getItem('triggle.learned.v119')), progress,
+          'Revealing a worked answer must preserve saved learning state');
         assert.equal(await page.locator('#epReveal').getAttribute('aria-expanded'), 'true');
         await page.click('#epLangTa');
         assert.match(await page.locator('.ep-prompt').innerText(), /சமனிச்சார்பு/);
@@ -167,7 +345,7 @@ async function startServer(root, worker, envConfig) {
         await page.reload();
         await page.locator('#epSolution').waitFor();
         assert.equal(new URL(page.url()).searchParams.get('answer'), '1');
-        await page.getByRole('link', { name: 'அடுத்த வினா' }).click();
+        await page.getByRole('link', { name: 'அடுத்த வினா' }).first().click();
         assert.equal(new URL(page.url()).searchParams.get('question'), 'tn-g10-2026-q02');
         assert.equal(await page.locator('#epSolution').isVisible(), false);
         await page.goBack();
@@ -179,22 +357,56 @@ async function startServer(root, worker, envConfig) {
 
         // Each existing solution must follow the complete question, in both mediums.
         for (const locale of ['en', 'ta']) {
-          for (const q of index.questions.filter(q => prompts[q.id])) {
+          for (const q of expected.filter(row => width === 390 || representative.has(row.id))) {
             await page.goto(url + '?' + new URLSearchParams({ lang: locale, question: q.id, answer: '1' }));
+            const source = page.locator('.ep-source a').first();
+            await source.waitFor();
+            assert.equal(await source.getAttribute('href'),
+              manifest.papers.find(paper => paper.year === q.year).officialSource.pdfUrl + '#page=' + q.pdfPage);
+            assert.equal(await page.locator('article[data-question-id]').getAttribute('data-question-id'), q.id);
+            await checkHome(page, locale);
+            if (!published.has(q.id)) {
+              assert.equal(await page.locator('#epReveal').count(), 0, 'Source-only record ' + q.id);
+              continue;
+            }
             const question = page.locator('.ep-question-text');
             const solution = page.locator('#epSolution');
             await solution.waitFor();
             assert.equal(await question.isVisible(), true);
             assert.equal(await page.locator('.ep-options li').count(), prompts[q.id].options?.length || 0);
-            assert.equal(await solution.locator('.katex').count(), index.solutions[q.id].steps.length + 1);
+            assert.equal(await solution.locator('.katex').count(), index.solutions[q.id].steps.filter(step => step.math).length + Number(Boolean(index.solutions[q.id].answer.latex)));
             assert.equal(await page.locator('[data-math-error]').count(), 0);
             assert.equal(await page.locator('.ep-source a').first().getAttribute('href'),
               manifest.papers.find(paper => paper.year === q.year).officialSource.pdfUrl + '#page=' + q.pdfPage);
+            await renderedQuestion(page, prompts[q.id], index.solutions[q.id], locale);
+            for (const [selector, data] of [['.ep-question-text', prompts[q.id]], ['#epSolution', index.solutions[q.id]]]) {
+              const frame = page.locator(selector);
+              if (data.figure) {
+                const figure = frame.locator('.ep-figure');
+                await figure.locator('summary').press('Enter');
+                const graphic = figure.locator('img');
+                await graphic.evaluate(img => img.decode());
+                assert.equal(await graphic.isVisible(), true);
+                assert.equal(await graphic.getAttribute('alt'), (data.figure.alt || data.figure.description)[locale]);
+              }
+              if (data.table) {
+                const rows = frame.locator('table tbody tr');
+                assert.deepEqual(await rows.evaluateAll(els => els.map(tr => [...tr.cells].map(c => c.textContent))),
+                  data.table.rows.map(row => row.map(cell => String(cell?.[locale] ?? cell))));
+              }
+            }
             if (locale === 'ta') assert.match(await question.innerText(), /[\u0b80-\u0bff]/u);
             await visibleFits(page, width);
             if (width === 320 || width === 390 || width === 412) {
+              await page.evaluate(async () => {
+                await document.fonts.ready;
+                await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+              });
               const overflow = await page.locator('.ep-solution .triggle-tex').evaluateAll(
-                forms => forms.filter(e => e.scrollWidth > e.clientWidth + 1).map(e => e.dataset.mathFallback));
+                (forms, fitsWithoutScrolling) => forms.filter(e => e.scrollWidth > e.clientWidth + 1 &&
+                  (fitsWithoutScrolling || !(e.tabIndex === 0 && e.getAttribute('aria-label') &&
+                    getComputedStyle(e).overflowX === 'auto'))).map(e => e.dataset.mathFallback),
+                Object.hasOwn(priorPrompts, q.id));
               assert.deepEqual(overflow, [], `Exam solution formula overflow: ${q.id} ${locale} ${width}px`);
             }
           }
@@ -218,26 +430,44 @@ async function startServer(root, worker, envConfig) {
         if (width === 390) {
           await page.goto(url + '?lang=en');
           await page.getByRole('link', { name: 'Practise by Chapter' }).click();
+          await page.locator('.discover-chapter').first().waitFor();
           assert.equal(await page.locator('.discover-chapter').count(), 8);
-          await page.locator('.discover-chapter').first().click();
-          assert.equal(await page.locator('.ep-question-list a').count(), 6);
-          await page.getByRole('link', { name: 'Clear selection' }).click();
+          for (const locale of ['en', 'ta']) {
+            const actual = [];
+            for (let chapter = 1; chapter <= 8; chapter++) {
+              await page.goto(url + '?' + new URLSearchParams({ lang: locale, view: 'chapters', chapter }));
+              const cards = page.locator('[data-exam-id^="tn-g10-"]');
+              await cards.first().waitFor();
+              await checkHome(page, locale);
+              const ids = await cards.evaluateAll(els => els.map(el => el.dataset.examId));
+              assert.deepEqual(ids, expected.filter(q => q.chapter === chapter).sort(chapterOrder).map(q => q.id));
+              actual.push(...ids);
+            }
+            assert.deepEqual(actual.sort(), expectedIds, 'All source IDs reachable from chapter lists in ' + locale);
+          }
+          await page.goto(url + '?lang=en&view=chapters&chapter=1');
+          await page.getByRole('link', { name: 'All chapters', exact: true }).first().click();
+          await page.locator('.discover-chapter').first().waitFor();
           assert.equal(await page.locator('.discover-chapter').count(), 8);
           assert.equal(new URL(page.url()).searchParams.has('chapter'), false);
-          await page.locator('.discover-chapter').nth(2).click();
-          await page.getByText('No worked exam questions yet', { exact: false }).waitFor();
-          assert.equal(await page.locator('.ep-chapter-locators a').count(), 25);
-          assert.equal(await page.locator('.ep-chapter-locators a').first().isVisible(), true);
-
+          await checkHome(page, 'en');
+          await checkChapterPayloads(page, url);
+          await checkFilters(page, url, expected);
           await page.goto(url + '?lang=ta&paper=2025-mar&question=bad');
-          await page.getByRole('link', { name: 'தேர்வை நீக்கவும்' }).click();
+          await page.locator('#epContent a').first().click();
           await page.locator('.ep-card').first().waitFor();
-          await page.goto(url + '?lang=en&paper=2024-mar&question=tn-g10-2024-q43b');
-          await page.getByText('A worked answer is unavailable.', { exact: false }).waitFor();
-          assert.equal(await page.locator('#epReveal').count(), 0);
+          const held = expected.find(q => !published.has(q.id));
+          if (held) {
+            await page.goto(url + '?' + new URLSearchParams({ lang:'en', question:held.id }));
+            await page.locator('.ep-source').waitFor();
+            assert.equal(await page.locator('#epReveal').count(), 0);
+          }
           await page.goto(url + '?lang=en&paper=2024-mar');
-          await page.getByText('Find other questions in the PDF').click();
-          assert.equal(await page.locator('.ep-locators a').count(), 41);
+          const pdfCount = expected.filter(q => q.year === 2024 && !published.has(q.id)).length;
+          if (pdfCount) {
+            await page.getByText('Find other questions in the PDF').click();
+            assert.equal(await page.locator('.ep-locators a').count(), pdfCount);
+          }
           await page.goto(url + '?lang=en&paper=2023-mar');
           await page.getByText('Download or Save', { exact: false }).waitFor();
           assert.equal(await page.getByRole('link', { name: 'Open official PDF', exact: false }).count(), 1);
@@ -297,6 +527,7 @@ async function startServer(root, worker, envConfig) {
         }
 
         assert.deepEqual(errors, [], `Console/page errors at ${width}px: ${errors.join('; ')}`);
+        console.log('PASS examination reader at ' + width + ' CSS px');
         await ctx.close();
       }
 
@@ -306,7 +537,7 @@ async function startServer(root, worker, envConfig) {
       let failPractice = false;
       let finishSlowRequest;
       const slowRequest = new Promise(resolve => { finishSlowRequest = resolve; });
-      await page.route('**/exam-papers/manifest.json', async route => {
+      await page.route(/\/exam-papers\/manifest\.json(?:\?|$)/, async route => {
         if (failManifest) {
           await slowRequest;
           return route.abort();
@@ -321,7 +552,7 @@ async function startServer(root, worker, envConfig) {
       await page.getByRole('button', { name: 'Try again' }).click();
       await page.locator('.ep-card').first().waitFor();
 
-      await page.route('**/exam-papers/intelligence.json', route => failPractice ? route.abort() : route.continue());
+      await page.route(/\/exam-papers\/intelligence\.json(?:\?|$)/, route => failPractice ? route.abort() : route.continue());
       failPractice = true;
       await page.reload();
       await page.getByRole('alert').filter({ hasText: 'Practice questions could not load' }).waitFor();
@@ -342,8 +573,20 @@ async function startServer(root, worker, envConfig) {
             formula.scrollWidth <= formula.clientWidth + 1 || formula.tabIndex === 0));
         }
       }
+      // A partial fetch failure in a bookmarked chapter retains the actual language and filters.
+      let failChapter = true;
+      await page.route(/\/chapters\/1\.json(?:\?|$)/, route => failChapter ? route.abort() : route.continue());
+      await page.goto(url + '?lang=ta&view=chapters&chapter=1&marks=5');
+      await page.getByRole('alert').waitFor();
+      assert.equal(await page.locator('[data-exam-id]').count(), 0);
+      failChapter = false;
+      await page.getByRole('button', {name:'மீண்டும் முயலவும்'}).click();
+      await page.locator('[data-exam-id^="tn-g10-"]').first().waitFor();
+      assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
+      assert.equal(new URL(page.url()).searchParams.get('marks'), '5');
+      assert.equal(new URL(page.url()).searchParams.get('chapter'), '1');
       await recovery.close();
-      console.log('PASS Exam Intelligence V2 browser journey, 6 viewports, 200% text, bilingual mathematics, recovery, reference links and Grade 12 access');
+      console.log('PASS Grade 10 examination reader, all source IDs and languages, chapter filters, 6 viewports, 200% text, recovery, reference links and Grade 12 access');
     } finally {
       await browser.close();
       await srv.close();

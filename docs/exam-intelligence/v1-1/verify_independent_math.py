@@ -234,7 +234,8 @@ assert outcomes[2024, '17'] == [(1, 800), (2, 5), (5, 2), (800, 1)]
 assert outcomes[2025, '33'][0] == outcomes[2025, '33'][1] == M([[0, 5], [9, -4]])
 assert outcomes[2026, '33'][0] == outcomes[2026, '33'][1]
 def audit_ledger():
-    public = json.loads((public_dir/'intelligence.json').read_text())
+    # Reproduce the historical V1.1 release ledger even as new batches ship.
+    public = json.loads((here/'reviewed-content.json').read_text())
     old_audit = json.loads((here.parent/'v0-6/bilingual-audit-138.json').read_text())
     status_by_id = {entry['exam_question_id']: entry['audit_status']
                     for entry in old_audit['records']}

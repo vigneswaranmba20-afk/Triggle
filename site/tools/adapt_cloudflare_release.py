@@ -139,6 +139,21 @@ def adapt(root):
     # Exam references belong to the public website. The shared Android shell
     # and sync assets build independently of this Cloudflare adaptation.
     exam_references = (site / "exam-papers/textbook-references.js").read_text(encoding="utf-8")
+    catalogue = json.loads((site / "exam-papers/intelligence.json").read_text())
+    exam_papers = json.loads((site / "exam-papers/manifest.json").read_text())["papers"]
+    sessions = {p["year"]: p for p in exam_papers}
+    references = {}
+    for row in sorted(catalogue["questions"], key=lambda r: -r["year"]):
+        match = row.get("relationship", {})
+        if match.get("kind") == "exact":
+            paper = sessions[row["year"]]
+            references.setdefault(match["id"], {
+                "id": row["id"], "paper": f'{row["year"]}-{paper["session"]["code"].lower()}',
+                "marks": row["marks"], "session": paper["session"],
+            })
+    token = "/* VERIFIED_EXAM_REFERENCES */ {}"
+    assert exam_references.count(token) == 1
+    exam_references = exam_references.replace(token, json.dumps(references, ensure_ascii=False, separators=(",", ":")))
     assert "</script" not in exam_references.lower()
     author = '<meta name="author"'
     assert author in head

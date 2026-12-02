@@ -169,7 +169,7 @@ const entries=[
         "display": true
       },
       "ta": {
-        "latex": "\\approx27\\,\\mathrm{min}",
+        "latex": "\\approx27\\text{ நிமிடங்கள்}",
         "fallback": "தோராயமாக 27 நிமிடங்கள்",
         "display": true
       }
