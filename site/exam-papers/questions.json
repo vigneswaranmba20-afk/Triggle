@@ -1,0 +1,229 @@
+{
+  "tn-g10-2024-q01": {
+    "en": "If {{0}} and {{1}}, then {{2}} is :",
+    "ta": "{{0}} மற்றும் {{1}} எனில், {{2}} ஆனது :",
+    "notation": [
+      {
+        "latex": "n(A\\times B)=6",
+        "fallback": "n(A×B)=6"
+      },
+      {
+        "latex": "A=\\{1,3\\}",
+        "fallback": "A={1, 3}"
+      },
+      {
+        "latex": "n(B)",
+        "fallback": "n(B)"
+      }
+    ],
+    "options": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ],
+    "correctOption": 2
+  },
+  "tn-g10-2024-q02": {
+    "en": "If {{0}} is a bijective function and if {{1}}, then {{2}} is equal to :",
+    "ta": "{{0}} ஆனது இருபுறச் சார்பு மற்றும் {{1}} எனில், {{2}} ஆனது :",
+    "notation": [
+      {
+        "latex": "f:A\\to B",
+        "fallback": "f : A → B"
+      },
+      {
+        "latex": "n(B)=7",
+        "fallback": "n(B)=7"
+      },
+      {
+        "latex": "n(A)",
+        "fallback": "n(A)"
+      }
+    ],
+    "options": [
+      "7",
+      "49",
+      "1",
+      "14"
+    ],
+    "correctOption": 0
+  },
+  "tn-g10-2024-q03": {
+    "en": "The least number that is divisible by all the numbers from 1 to 10 (both inclusive) is :",
+    "ta": "1 முதல் 10 வரையுள்ள (இரண்டு எண்களும் உட்பட) அனைத்து எண்களாலும் வகுபடும் மிகச்சிறிய எண் :",
+    "notation": [],
+    "options": [
+      "2025",
+      "5220",
+      "5025",
+      "2520"
+    ],
+    "correctOption": 3
+  },
+  "tn-g10-2024-q04": {
+    "en": "An A.P. consists of 31 terms. If its 16th term is {{0}}, then the sum of all the terms of this A.P. is :",
+    "ta": "ஒரு கூட்டுத் தொடர் வரிசையில் 31 உறுப்புகள் உள்ளன. அதன் 16-வது உறுப்பு {{0}} எனில், அந்தக் கூட்டுத் தொடர் வரிசையில் உள்ள எல்லா உறுப்புகளின் கூடுதல் :",
+    "notation": [
+      {
+        "latex": "m",
+        "fallback": "m"
+      }
+    ],
+    "options": [
+      {
+        "latex": "16m",
+        "fallback": "16 m"
+      },
+      {
+        "latex": "62m",
+        "fallback": "62 m"
+      },
+      {
+        "latex": "31m",
+        "fallback": "31 m"
+      },
+      {
+        "latex": "\\dfrac{31}{2}m",
+        "fallback": "(31/2)m"
+      }
+    ],
+    "correctOption": 2
+  },
+  "tn-g10-2024-q17": {
+    "en": "‘a’ and ‘b’ are two positive integers such that {{0}}. Find ‘a’ and ‘b’.",
+    "ta": "{{0}} என்றவாறு அமையும் இரு மிகை முழுக்கள் ‘a’ மற்றும் ‘b’-ஐக் காண்க.",
+    "notation": [
+      {
+        "latex": "a^b\\times b^a=800",
+        "fallback": "aᵇ × bᵃ = 800"
+      }
+    ]
+  },
+  "tn-g10-2025-q01": {
+    "en": "The range of the relation R = {(x, {{0}}) | x is a prime number less than 13} is :",
+    "ta": "R = {(x, {{0}}) | x ஆனது 13 ஐ விடக் குறைவான பகா எண்கள்} என்ற உறவின் வீச்சகமானது :",
+    "notation": [
+      {
+        "latex": "x^2",
+        "fallback": "x²"
+      }
+    ],
+    "options": [
+      {
+        "latex": "\\{2,3,5,7\\}",
+        "fallback": "{2, 3, 5, 7}"
+      },
+      {
+        "latex": "\\{2,3,5,7,11\\}",
+        "fallback": "{2, 3, 5, 7, 11}"
+      },
+      {
+        "latex": "\\{4,9,25,49,121\\}",
+        "fallback": "{4, 9, 25, 49, 121}"
+      },
+      {
+        "latex": "\\{1,4,9,25,49,121\\}",
+        "fallback": "{1, 4, 9, 25, 49, 121}"
+      }
+    ],
+    "correctOption": 2
+  },
+  "tn-g10-2026-q01": {
+    "en": "If {{0}} represents an identity function, then the value of a and b are respectively :",
+    "ta": "{{0}} ஆனது ஒரு சமனிச்சார்பு எனில், a மற்றும் b மதிப்புகளாவன முறையே :",
+    "notation": [
+      {
+        "latex": "\\{(a,8)\\ (6,b)\\}",
+        "fallback": "{(a, 8) (6, b)}"
+      }
+    ],
+    "options": [
+      {
+        "latex": "(8,6)",
+        "fallback": "(8, 6)"
+      },
+      {
+        "latex": "(8,8)",
+        "fallback": "(8, 8)"
+      },
+      {
+        "latex": "(6,8)",
+        "fallback": "(6, 8)"
+      },
+      {
+        "latex": "(6,6)",
+        "fallback": "(6, 6)"
+      }
+    ],
+    "correctOption": 0
+  },
+  "tn-g10-2026-q02": {
+    "en": "{{0}} represents a function which is :",
+    "ta": "{{0}} குறிப்பிடும் சார்பானது :",
+    "notation": [
+      {
+        "latex": "f(x)=(x+1)^3-(x-1)^3",
+        "fallback": "f(x)=(x+1)³−(x−1)³"
+      }
+    ],
+    "options": [
+      {
+        "en": "linear",
+        "ta": "நேரிய சார்பு"
+      },
+      {
+        "en": "cubic",
+        "ta": "ஒரு கனச் சார்பு"
+      },
+      {
+        "en": "reciprocal",
+        "ta": "தலைகீழ் சார்பு"
+      },
+      {
+        "en": "quadratic",
+        "ta": "இருபடிச் சார்பு"
+      }
+    ],
+    "correctOption": 3
+  },
+  "tn-g10-2026-q03": {
+    "en": "If the H.C.F of 65 and 117 is expressible in the form of {{0}}, then the value of m is :",
+    "ta": "65 மற்றும் 117-யின் மீ.பொ.வ-வை {{0}} என்ற வடிவில் எழுதும்போது, m-யின் மதிப்பு :",
+    "notation": [
+      {
+        "latex": "65m-117",
+        "fallback": "65m−117"
+      }
+    ],
+    "options": [
+      "4",
+      "2",
+      "1",
+      "3"
+    ],
+    "correctOption": 1
+  },
+  "tn-g10-2026-q30": {
+    "en": "If {{0}}, {{1}} and {{2}}, then prove that {{3}}.",
+    "ta": "{{0}}, {{1}} மற்றும் {{2}} எனில், {{3}} என நிறுவுக.",
+    "notation": [
+      {
+        "latex": "f(x)=x-1",
+        "fallback": "f(x)=x−1"
+      },
+      {
+        "latex": "g(x)=3x+1",
+        "fallback": "g(x)=3x+1"
+      },
+      {
+        "latex": "h(x)=x^2",
+        "fallback": "h(x)=x²"
+      },
+      {
+        "latex": "(f\\circ g)\\circ h=f\\circ(g\\circ h)",
+        "fallback": "(f ∘ g) ∘ h = f ∘ (g ∘ h)"
+      }
+    ]
+  }
+}
