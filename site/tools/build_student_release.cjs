@@ -369,7 +369,7 @@ function buildStudentRelease(out, {androidRelease} = {}) {
       assert(fs.existsSync(path.join(dest,'questions.json')),'Missing Grade 12 data');
     } finally { fs.rmSync(temporary,{recursive:true,force:true}); }
   }
-  const html = androidRelease ? read('index.html').replace(/<dialog id="g12ComingSoonDialog"[\s\S]*?<\/dialog>\s*/, '') : read('index.html');
+  const html = androidRelease || grade12Mode === 'PUBLIC' ? read('index.html').replace(/<dialog id="g12ComingSoonDialog"[\s\S]*?<\/dialog>\s*/, '') : read('index.html');
   const files = [...html.matchAll(classicTag)].map(match => match[1]);
   assert(files.includes(mathFile) && files.includes(appFile) && files.includes('assets/visual-lessons.js'), 'Incomplete student script roster');
   const js = new Map(files.map(file => [file, read(file)]));

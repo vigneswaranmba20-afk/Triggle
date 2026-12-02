@@ -403,3 +403,20 @@ html[lang=ta] .home-active .home-grade-label { font-size: clamp(1.25rem, 2.4vw, 
 .home-active .discover-grade-grid .discover-grade-10 { background-color: #f8f4e9; }
 .home-active .discover-grade-grid .discover-grade-12 { background-color: #eaf3f0; }
 .home-active .discover-grade-12::after { transform: rotate(45deg); border: 1px solid var(--bond-border); }
+
+/* Let enlarged text reflow inside the card and move the header controls to
+   their own row when their intrinsic widths exceed the available space. */
+.home-active .workspace { container-type: inline-size; }
+.home-active .discover-home-minimal :is(h1,h2,.home-grade-label,.home-chapter-count) {
+  max-inline-size: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+@container (max-width: 19rem) {
+  .home-active .appbar {
+    position: static;
+    grid-template: "brand brand" auto "menu language" auto / 1fr auto;
+  }
+  .home-active #browseBtn { justify-self: start; }
+  .home-active .discover-grade-grid { grid-template-columns: minmax(0, 1fr); }
+}

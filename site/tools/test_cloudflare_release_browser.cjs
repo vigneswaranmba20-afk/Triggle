@@ -228,6 +228,18 @@ async function checkBrand(context, page, base) {
       assert(layout.width <= width && layout.gap >= 4 && layout.controlsFit,
         `${lang} ${width}x${height}: ${JSON.stringify(layout)}`);
     }
+    await page.setViewportSize({width:320,height:800});
+    await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
+    const clipped = await page.locator('.discover-grade-grid a > span').evaluateAll(labels => labels.filter(label => {
+      const range = document.createRange();
+      range.selectNodeContents(label);
+      const text = range.getBoundingClientRect();
+      const card = label.parentElement.getBoundingClientRect();
+      return text.left < card.left - 1 || text.right > card.right + 1 || text.bottom > card.bottom + 1;
+    }).map(label => label.textContent));
+    assert.deepEqual(clipped, [], `Class card text clipped at 200% in ${lang}`);
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    await page.evaluate(() => { document.documentElement.style.fontSize = ''; });
     await page.setViewportSize(originalViewport);
     const button = page.getByRole('button', {name:about, exact:true});
     await button.tap();
