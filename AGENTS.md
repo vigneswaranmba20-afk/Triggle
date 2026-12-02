@@ -1,11 +1,10 @@
 # AI coding-agent guidance for Triggle
 
-## Active grade policy — 23 November 2026
+## Active grade policy — 2 December 2026
 
-**Student-facing Triggle supports Grades 9 and 10 only.** Keep the Grade 11/12 class cards, switchers, direct chapter/question routes, old Grade 12 pilots and resume shortcuts unavailable in the public site. Do not create, audit for publication, or deploy new Grade 11/12 curriculum or video work during the current freeze. Preserve historical sources and their provenance for reference without treating them as approved future-syllabus content.
+The public website offers Grades 9 and 10 in the main application and Class 12 (+2) through the maintained student reader at `/site/g12-preview/`. Production uses the versioned access mode in `development/g12/production.env`. Preserve private-mode authentication for intentionally locked deployments, Grade 11 restrictions, and the existing native Android grade allowlist. Keep legacy Grade 12 pilots and raw files out of the student release.
 
-The owner intends to revisit Grades 11 and 12 in roughly six months, using the **then-current new prescribed syllabus** as the source of truth, after its official release/verification. The date is an estimate, not an automatic unfreeze or a claim that the revised textbooks already exist. Grade 9/10 correctness and mobile usability remain the active priority.
-
+Public access to the existing reader does not certify curriculum completeness. Preserve individual availability and editorial notes. New higher-grade curriculum or video publication requires separate owner direction and prescribed-syllabus verification.
 
 ## Standing mathematics-notation requirement (user directive, 2026-11-13)
 

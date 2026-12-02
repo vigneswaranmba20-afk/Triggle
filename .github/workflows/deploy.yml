@@ -75,9 +75,10 @@ jobs:
       # Keep the maintained app at /site/ and publish only its public entry redirects.
       # Never publish unprotected Grade 12 preview math content on static GitHub Pages.
       - name: Stage the canonical Pages layout
-        env:
-          G12_ACCESS_MODE: ${{ vars.G12_ACCESS_MODE || 'LOCKED' }}
         run: |
+          set -a
+          source development/g12/production.env
+          set +a
           mkdir -p _pages/site _pages/dashboard
           cp -a site/. _pages/site/
           TRIGGLE_G12_HOME_CARD=1 node site/tools/build_student_release.cjs _pages/site

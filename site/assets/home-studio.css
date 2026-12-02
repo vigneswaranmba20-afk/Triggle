@@ -101,54 +101,21 @@ body.home-active {
   max-width: none;
   gap: 0;
 }
-.home-studio-cover {
-  position: relative;
-  isolation: isolate;
-  display: grid;
-  align-items: center;
-  min-height: clamp(17rem, 30vw, 24rem);
-  overflow: hidden;
-  border: 1px solid #cdd9cd;
-  border-radius: clamp(1.1rem, 2.5vw, 2rem);
-  background: #eff3e8;
+.home-active .discover-home-classes h1 {
+  margin: 0 0 1rem !important;
+  color: var(--studio-ink);
+  font: 700 clamp(1.65rem, 3vw, 2.6rem)/1.3 system-ui, "Triggle Noto Sans Tamil", sans-serif;
+  letter-spacing: -.035em;
 }
-.home-studio-cover::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset: 0 0 0 auto;
-  width: 68%;
-  background: url("home-studio.webp") right 56% / cover no-repeat;
-  mask-image: linear-gradient(90deg, transparent, #000 32%);
-}
-.home-cover-type { padding: 2rem clamp(1.5rem, 4vw, 3.9rem); }
-.home-cover-type p {
-  margin: 0 0 .6rem;
-  font: 720 .78rem/1.5 system-ui, "Triggle Noto Sans Tamil", sans-serif;
-  color: var(--text-secondary);
-  letter-spacing: .14em;
-  text-transform: uppercase;
-}
-.home-active .home-cover-type h1 {
-  margin: 0 !important;
-  color: var(--studio-ink) !important;
-  font: normal 400 clamp(3.6rem, 6.4vw, 6.4rem)/1.05 KaTeX_Main, Georgia, serif !important;
-  letter-spacing: -.065em;
-}
-.home-active .discover-home-classes { padding: clamp(1.3rem, 2.7vw, 2.4rem) 0 0; }
-.home-active .discover-home-classes h2 {
-  font: 720 clamp(1.2rem, 2vw, 1.65rem)/1.4 system-ui, "Triggle Noto Sans Tamil", sans-serif !important;
-  color: var(--studio-ink) !important;
-  margin: 0 0 .75rem !important;
-  letter-spacing: -.04em;
-}
+html[lang=ta] .home-active .discover-home-classes h1 { letter-spacing: 0; line-height: 1.5; }
 .home-active .discover-grade-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(.65rem, 1.7vw, 1.35rem); }
 .home-active .discover-grade-grid .discover-grade {
   position: relative;
   isolation: isolate;
   overflow: hidden;
   display: flex;
-  gap: .2rem;
+  flex-direction: column;
+  gap: .35rem;
   justify-content: center;
   align-items: flex-start;
   min-height: clamp(6.4rem, 9.2vw, 8.3rem);
@@ -187,6 +154,7 @@ body.home-active {
 .home-grade-label b { font: inherit; }
 .home-chapter-count { font: 550 .9rem/1.5 system-ui, "Triggle Noto Sans Tamil", sans-serif; }
 .home-copyright {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem;
   margin-top: clamp(1.25rem, 3vw, 2.5rem);
   padding-top: .85rem;
   border-top: 1px solid var(--studio-rule);
@@ -197,12 +165,6 @@ body.home-active {
   outline: 3px solid var(--text-navigation);
   outline-offset: 3px;
 }
-html[lang=ta] .home-active :is(.home-cover-type h1, .home-grade-label) {
-  font-family: "Triggle Noto Sans Tamil", system-ui, sans-serif !important;
-  letter-spacing: 0;
-}
-html[lang=ta] .home-active .home-cover-type p { letter-spacing: 0; }
-html[lang=ta] .home-active .discover-home-classes h2 { letter-spacing: 0; }
 html[lang=ta] .home-active .home-grade-label { font-size: clamp(1.25rem, 2.4vw, 2rem); line-height: 1.55; }
 
 @media (min-width: 801px) {
@@ -237,16 +199,6 @@ html[lang=ta] .home-active .home-grade-label { font-size: clamp(1.25rem, 2.4vw, 
     overflow: hidden;
   }
   .home-active .lesson-container { width: 92%; }
-  .home-studio-cover { min-height: 0; height: clamp(13.5rem, 73vw, 21rem); align-items: start; }
-  .home-studio-cover::before {
-    width: 100%;
-    mask-image: none;
-    background: linear-gradient(180deg, #f0f3e8fa, #f0f3e8e8 23%, #f0f3e82a 48%, transparent 63%),
-                url("home-studio-mobile.webp") right 60% / cover no-repeat;
-  }
-  .home-cover-type { padding: clamp(.9rem, 4.4vw, 1.6rem); }
-  .home-cover-type p { font-size: .72rem; margin-bottom: .22rem; letter-spacing: .1em; }
-  .home-active .home-cover-type h1 { font-size: clamp(2.65rem, 9vw, 3.65rem) !important; }
   .home-active .discover-grade-grid .discover-grade { padding-inline: clamp(.7rem, 4vw, 1.5rem); }
   .home-active .discover-grade::after { width: 8rem; height: 8rem; bottom: -4.9rem; right: -3.5rem; opacity: .24; }
 }
@@ -261,7 +213,7 @@ html[lang=ta] .home-active .home-grade-label { font-size: clamp(1.25rem, 2.4vw, 
 }
 
 /* Unified Grade 12 card matching Grade 9/10 Bond-light design tokens and dimensions. */
-.home-active .g12-preview-entry {
+.home-active .g12-card-locked {
   position: relative;
   isolation: isolate;
   overflow: hidden;
@@ -271,7 +223,7 @@ html[lang=ta] .home-active .home-grade-label { font-size: clamp(1.25rem, 2.4vw, 
   align-items: flex-start;
   gap: .28rem;
   width: 100%;
-  margin-top: clamp(.65rem, 1.7vw, 1.35rem);
+
   min-height: clamp(6.4rem, 9.2vw, 8.3rem);
   padding: .85rem clamp(1.1rem, 2.4vw, 2rem);
   border: 1px solid var(--bond-border);
@@ -285,7 +237,7 @@ html[lang=ta] .home-active .home-grade-label { font-size: clamp(1.25rem, 2.4vw, 
   box-sizing: border-box;
   transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
 }
-.home-active .g12-preview-entry::after {
+.home-active .g12-card-locked::after {
   content: "";
   position: absolute;
   z-index: -1;
@@ -345,23 +297,23 @@ html[lang=ta] .home-active .home-grade-label { font-size: clamp(1.25rem, 2.4vw, 
   background: var(--brand-gold);
   flex: none;
 }
-.home-active .g12-preview-entry:focus-visible {
+.home-active .g12-card-locked:focus-visible {
   outline: 3px solid var(--text-navigation);
   outline-offset: 3px;
 }
 @media (hover: hover) {
-  .home-active .g12-preview-entry:hover {
+  .home-active .g12-card-locked:hover {
     transform: translateY(-2px);
     box-shadow: 0 5px 15px #1c42301a;
     border-color: #C7C1B5;
   }
 }
 @media (max-width: 680px) {
-  .home-active .g12-preview-entry { padding-inline: clamp(.7rem, 4vw, 1.5rem); }
-  .home-active .g12-preview-entry::after { width: 8rem; height: 8rem; bottom: -4.9rem; right: -3.5rem; opacity: .24; }
+  .home-active .g12-card-locked { padding-inline: clamp(.7rem, 4vw, 1.5rem); }
+  .home-active .g12-card-locked::after { width: 8rem; height: 8rem; bottom: -4.9rem; right: -3.5rem; opacity: .24; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .home-active .g12-preview-entry { transition: none; transform: none; }
+  .home-active .g12-card-locked { transition: none; transform: none; }
 }
 
 /* Symbolic Public Exam Papers entry card matching Bond-Light design tokens. */
@@ -441,3 +393,30 @@ html[lang=ta] .home-active .home-grade-label { font-size: clamp(1.25rem, 2.4vw, 
   .home-active .home-exam-entry { transition: none; transform: none; }
 }
 
+
+.home-active .discover-grade-grid .g12-preview-entry { grid-column: 1 / -1; }
+@media (min-width: 681px) {
+  .home-active .discover-grade-grid:has(.g12-preview-entry) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .home-active .discover-grade-grid .g12-preview-entry { grid-column: auto; }
+}
+.home-active .discover-grade-grid .discover-grade { background-color: #eff6ee; }
+.home-active .discover-grade-grid .discover-grade-10 { background-color: #f8f4e9; }
+.home-active .discover-grade-grid .discover-grade-12 { background-color: #eaf3f0; }
+.home-active .discover-grade-12::after { transform: rotate(45deg); border: 1px solid var(--bond-border); }
+
+/* Let enlarged text reflow inside the card and move the header controls to
+   their own row when their intrinsic widths exceed the available space. */
+.home-active .workspace { container-type: inline-size; }
+.home-active .discover-home-minimal :is(h1,h2,.home-grade-label,.home-chapter-count) {
+  max-inline-size: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+@container (max-width: 19rem) {
+  .home-active .appbar {
+    position: static;
+    grid-template: "brand brand" auto "menu language" auto / 1fr auto;
+  }
+  .home-active #browseBtn { justify-self: start; }
+  .home-active .discover-grade-grid { grid-template-columns: minmax(0, 1fr); }
+}

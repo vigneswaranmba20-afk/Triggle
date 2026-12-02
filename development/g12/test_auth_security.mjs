@@ -12,7 +12,7 @@ import http from 'node:http';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { createRequire } from 'node:module';
-import { checkFinalStudyRoutes } from './test_live_reader.mjs';
+import { checkFinalStudyRoutes, checkPublicEntry } from './test_live_reader.mjs';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
@@ -406,13 +406,18 @@ async function runBrowserChecks(worker) {
       const g12Card = page.locator('.g12-preview-entry');
       await g12Card.waitFor({ state: 'visible' });
       const cardText = await g12Card.innerText();
-      if (lang === 'en') {
+      if (process.env.G12_ACCESS_MODE === 'PUBLIC') {
+        assert.match(cardText, /12.*\(\+2\)/);
+        assert.equal(await g12Card.locator('.g12-lock-badge').count(), 0);
+      } else if (lang === 'en') {
         assert(cardText.includes('Class 12') && cardText.includes('Development in progress') && cardText.includes('Coming soon'), cardText);
       } else {
         assert(cardText.includes('12 ஆம் வகுப்பு') && cardText.includes('உருவாக்கப் பணிகள் நடைபெற்று வருகின்றன') && cardText.includes('விரைவில் அறிமுகமாகும்'), cardText);
       }
-      const lockBox = await g12Card.locator('.g12-lock-badge svg').boundingBox();
-      assert(lockBox && lockBox.width >= 12 && lockBox.width <= 22, 'Lock icon must be small and elegant');
+      if (process.env.G12_ACCESS_MODE !== 'PUBLIC') {
+        const lockBox = await g12Card.locator('.g12-lock-badge svg').boundingBox();
+        assert(lockBox && lockBox.width >= 12 && lockBox.width <= 22, 'Lock icon must be small and elegant');
+      }
       if (shotDir) await page.screenshot({ path: path.join(shotDir, `home-${lang}-390.png`), fullPage: true });
 
       // Click Grade 12 card -> lands on password gate in the same language.
@@ -497,6 +502,10 @@ async function runBrowserChecks(worker) {
       await assert.rejects(page.goto(host.origin + '/site/g12-preview/#ex-1.1'));
       await ctx.setOffline(false);
 
+      // Reopen a device that has already visited the locked gate, after release.
+      mode = 'PUBLIC';
+      await checkPublicEntry(page, host.origin, lang);
+      mode = 'LOCKED';
       assert.deepEqual(errors, [], `Page errors in ${lang}: ${errors.join('; ')}`);
       await ctx.close();
       worker.resetRateLimitsForTest();

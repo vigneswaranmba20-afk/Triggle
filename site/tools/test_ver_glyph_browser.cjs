@@ -142,7 +142,7 @@ async function testActions(page, base) {
     }
   }
   await page.locator('#homeBtn').click();
-  assert.equal(await page.locator('.home-copyright').innerText(), '© 2026 VER labs');
+  assert.equal(await page.locator('.home-copyright small').innerText(), '© 2026 VER labs');
   for (const section of ['quizzes', 'activities']) {
     await page.goto(base + '/index.html?class=9&chapter=g9-ch3&section=' + section);
     for (const language of ['#langEn', '#langTa']) {

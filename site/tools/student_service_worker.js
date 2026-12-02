@@ -35,7 +35,7 @@ function canonical(address) {
 
 async function fetchAsset(address, current, request = address) {
   const response = await fetch(request);
-  if (response.ok && !response.redirected) {
+  if (response.status === 200 && !response.redirected) {
     // Storage quota or browser eviction must never prevent online learning.
     try { await current.put(address, response.clone()); } catch {}
   }

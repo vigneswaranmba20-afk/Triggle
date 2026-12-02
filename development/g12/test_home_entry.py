@@ -32,11 +32,15 @@ try:
             entry=page.locator('.g12-preview-entry')
             entry.wait_for(state='visible')
             card_text=entry.inner_text()
-            if lang=='en':
+            if os.environ.get('G12_ACCESS_MODE')=='PUBLIC':
+                assert ('வகுப்பு 12 (+2)' if lang=='ta' else 'Class 12 (+2)') in card_text
+                assert entry.locator('.g12-lock-badge').count()==0
+            elif lang=='en':
                 assert 'Class 12' in card_text and 'Development in progress' in card_text and 'Coming soon' in card_text, card_text
             else:
                 assert '12 ஆம் வகுப்பு' in card_text and 'உருவாக்கப் பணிகள் நடைபெற்று வருகின்றன' in card_text and 'விரைவில் அறிமுகமாகும்' in card_text, card_text
-            assert entry.locator('.g12-lock-badge svg').evaluate('e=>e.getBoundingClientRect().width')<=22
+            if os.environ.get('G12_ACCESS_MODE')!='PUBLIC':
+                assert entry.locator('.g12-lock-badge svg').evaluate('e=>e.getBoundingClientRect().width')<=22
             assert page.locator('.discover-grade-grid [data-grade]').count()==2
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
             entry.click()
@@ -77,4 +81,4 @@ try:
 finally:
     server.shutdown()
     server.server_close()
-print('PASS: Class 9/10 tiles preserved; Class 12 Development in progress card (EN/TA) opens exercise 1.1 and verified solution.')
+print('PASS: Class 9/10 tiles preserved; configured Class 12 card (EN/TA) opens exercise 1.1 and verified solution.')

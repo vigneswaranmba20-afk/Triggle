@@ -120,9 +120,9 @@
       const isPublic=(opts.grade12Mode||window.TriggleStudentRelease?.grade12Mode)==='PUBLIC';
       const href='./g12-preview/'+(lang==='ta'?'?lang=ta':'?lang=en')+'#home';
       if(isPublic && !isAndroidApp){
-        return `<a class="g12-preview-entry g12-card-public" href="${href}">
-          <span class="g12-card-top"><span class="home-grade-label">${lang==='ta'?'12 ஆம் வகுப்பு':'Class <b>12</b>'}</span></span>
-          <span class="home-chapter-count">${lang==='ta'?'அத்தியாயம் 1 · அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்':'Chapter 1 · Applications of Matrices and Determinants'}</span>
+        return `<a class="discover-grade discover-grade-12 g12-preview-entry" href="${href}">
+          <span class="home-grade-label">${lang==='ta'?'வகுப்பு 12':'Class 12'} (+2)</span>
+          <span class="home-chapter-count">${lang==='ta'?'அத்தியாயங்களைப் பார்க்க':'Explore chapters'}</span>
         </a>`;
       }
       const lockedInner=`<span class="g12-card-top">
@@ -141,14 +141,12 @@
       const href='./exam-papers/'+(lang==='ta'?'?lang=ta':'');
       const title=lang==='ta'?'பொதுத் தேர்வு வினாத்தாள்கள்':'Public Exam Papers';
       const sub=lang==='ta'?'10 ஆம் வகுப்பு · 2022–2026 அரசுப் பொதுத் தேர்வு கணிதம்':'Class 10 · 2022–2026 official DGE Mathematics papers';
-      const badge=lang==='ta'?'2022–2026':'2022–2026';
       return `<a class="home-exam-entry" href="${href}" data-exam-papers-entry>
         <span class="home-exam-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l5 5v13H6z"/><path d="M15 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span>
         <span class="home-exam-copy">
           <span class="home-exam-title">${escapeHtml(title)}</span>
           <span class="home-exam-sub">${escapeHtml(sub)}</span>
         </span>
-        <span class="home-exam-badge">${badge}</span>
         <span class="home-exam-arrow" aria-hidden="true">→</span>
       </a>`;
     }
@@ -156,37 +154,18 @@
     if(mode==='home'){
       const aboutAttrs = isAndroidApp ? 'data-triggle-about' : 'data-triggle-install data-triggle-about';
       const showcase = typeof window !== 'undefined' ? window.TriggleVideoShowcase : null;
-      const heroCopy = showcase?.COPY?.[lang === 'ta' ? 'ta' : 'en'];
-      const heroSubtitle = heroCopy?.heroSubtitle || t.subtitle;
-      const heroExtension = showcase ? showcase.renderHeroExtension({ lang, isAndroidApp, routeBase }) : '';
-      const videoShowcaseHtml = showcase ? showcase.renderHomepageShowcase({ lang, isAndroidApp, routeBase }) : '';
-      const pathwaysHtml = showcase ? showcase.renderPathways({ lang }) : '';
-      const examHtml = examPapersCard();
-      const examSectionHtml = examHtml
-        ? `<section class="home-exam-section" aria-labelledby="home-exam-title">
-            <h2 id="home-exam-title">${escapeHtml(heroCopy?.examTitle || (lang === 'ta' ? 'தேர்வுத் தயாரிப்பு' : 'Examination preparation'))}</h2>
-            ${examHtml}
-          </section>`
-        : '';
+      const exam = examPapersCard();
       body=`<div class="discover-home-minimal">
-        <header class="home-studio-cover">
-          <div class="home-cover-type">
-            <p>${escapeHtml(t.board)}</p>
-            <h1>${escapeHtml(t.mathematics)}</h1>
-            <p class="home-cover-subtitle">${escapeHtml(heroSubtitle)}</p>
-            ${heroExtension}
-          </div>
-        </header>
-        ${videoShowcaseHtml}
         <section class="discover-home-classes" aria-labelledby="discover-classes-title">
-          <h2 id="discover-classes-title">${escapeHtml(t.classes)}</h2>
-          <div class="discover-grade-grid">${visibleGrades.map(gradeCard).join('')}</div>
-          ${grade12Card()}
+          <h1 id="discover-classes-title">${escapeHtml(t.classes)}</h1>
+          <div class="discover-grade-grid">${visibleGrades.map(gradeCard).join('')}${grade12Card()}</div>
         </section>
-        ${pathwaysHtml}
-        ${examSectionHtml}
-        <div class="home-app-info"><button type="button" class="triggle-app-info" ${aboutAttrs}>${escapeHtml(t.about)}</button></div>
-        <footer class="home-copyright"><small>© 2026 VER labs</small></footer>
+        ${showcase?.renderHomepageShowcase({lang,isAndroidApp,routeBase}) || ''}
+        ${exam ? `<section class="home-exam-section" aria-label="${lang==='ta'?'தேர்வு வினாத்தாள்கள்':'Exam papers'}">${exam}</section>` : ''}
+        <footer class="home-copyright">
+          <button type="button" class="triggle-app-info" ${aboutAttrs}>${escapeHtml(t.about)}</button>
+          <small>© 2026 VER labs</small>
+        </footer>
       </div>`;
     }else{
       const g=visibleGrades.find(x=>x.grade===grade)||visibleGrades[0];
@@ -206,63 +185,44 @@
         '<label for="discover-jump">'+escapeHtml(t.quick)+'</label>'+
         '<select id="discover-jump" data-jump>'+jumpOptions(g.grade)+'</select></section>';
     }
-    const staticHome=root.querySelector('[data-static-home]');
     const startupTpl=mode==='home'&&!window.TriggleVideoShowcase&&typeof document!=='undefined'
       ?document.getElementById('startup-'+(lang==='ta'?'ta':'en')):null;
     if (mode==='home' && startupTpl) {
-      if (staticHome && document.documentElement.lang===lang) {
-        staticHome.removeAttribute('data-static-home');
-      } else {
-        root.replaceChildren(startupTpl.content.cloneNode(true));
-        root.querySelector('[data-static-home]')?.removeAttribute('data-static-home');
-      }
+      root.replaceChildren(startupTpl.content.cloneNode(true));
+      root.querySelector('[data-static-home]')?.removeAttribute('data-static-home');
+      const sc=root.querySelector('[data-spotlight-showcase]');
       const hydrate=()=>{
         const rel=window.TriggleStudentRelease;
         if(!rel||typeof rel.loadSpotlight!=='function')return Promise.resolve(null);
         return rel.loadSpotlight().then(api=>{
-          if(api&&!root.dataset.spotlightHydrated){
-            root.dataset.spotlightHydrated='1';
+          if(api && sc?.isConnected && !sc.dataset.hydrated){
+            sc.dataset.hydrated='1';
             api.attachHomepageShowcase(root,{lang,isAndroidApp,routeBase});
           }
           return api;
         }).catch(()=>null);
       };
-      if(root.dataset)delete root.dataset.spotlightHydrated;
-      const sc=root.querySelector('[data-spotlight-showcase]');
       if(sc){
         const warm=()=>{hydrate();};
         sc.addEventListener('pointerenter',warm,{once:true});
         sc.addEventListener('touchstart',warm,{once:true,passive:true});
         sc.addEventListener('focusin',warm,{once:true});
         sc.addEventListener('click',e=>{
-          if(root.dataset?.spotlightHydrated)return;
-          const btn=e.target.closest('[data-spotlight-play],[data-spotlight-play-btn],[data-spotlight-audio],[data-spotlight-pick],[data-open-video-library]');
+          if(sc.dataset.hydrated)return;
+          const btn=e.target.closest('[data-spotlight-play],[data-spotlight-play-btn],[data-spotlight-audio],[data-open-video-library]');
           if(!btn)return;
           e.preventDefault();
           hydrate().then(api=>{
-            if(!api)return;
+            if(!api || !btn.isConnected)return;
             if(btn.hasAttribute('data-spotlight-play'))root.querySelector('[data-spotlight-play]')?.click();
             else if(btn.hasAttribute('data-spotlight-play-btn'))root.querySelector('[data-spotlight-play-btn]')?.click();
             else if(btn.dataset.spotlightAudio)root.querySelector('[data-spotlight-audio="'+btn.dataset.spotlightAudio+'"]')?.click();
-            else if(btn.dataset.spotlightPick)root.querySelector('[data-spotlight-pick="'+btn.dataset.spotlightPick+'"]')?.click();
             else if(btn.hasAttribute('data-open-video-library'))root.querySelector('[data-open-video-library]')?.click();
           });
         });
       }
-      root.querySelector('.home-hero-video-cta[data-open-video-library]')?.addEventListener('click',e=>{
-        if(root.dataset?.spotlightHydrated)return;
-        e.preventDefault();
-        hydrate().then(api=>{if(api)root.querySelector('.home-hero-video-cta[data-open-video-library]')?.click();});
-      });
-    } else if (mode==='home' && staticHome) {
-      const template=document.createElement('template');
-      template.innerHTML=body;
-      const next=template.content.firstElementChild;
-      staticHome.replaceChildren(staticHome.firstElementChild,...[...next.children].slice(1));
-      staticHome.removeAttribute('data-static-home');
     } else root.innerHTML=body;
     if (mode==='home' && typeof window !== 'undefined' && window.TriggleVideoShowcase) {
-      if(root.dataset)root.dataset.spotlightHydrated='1';
       window.TriggleVideoShowcase.attachHomepageShowcase(root, { lang, isAndroidApp, routeBase });
     }
     const switchClass=root.querySelector('[data-switch-class]');

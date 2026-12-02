@@ -14,13 +14,7 @@
    const saved=p.get('lang')||localStorage.getItem('triggle-language');
    if(saved==='ta'||saved==='"ta"')document.documentElement.lang='ta';
  }catch{}
- if(!p.has('class')&&!p.has('chapter')&&!p.has('question')){
-   const small=matchMedia('(max-width: 680px)').matches;
-   const image=document.createElement('link');
-   image.rel='preload';image.as='image';image.fetchPriority='high';
-   image.href=small?'./assets/home-studio-mobile.webp':'./assets/home-studio.webp';
-   document.head.append(image);
- }
+
 })();
 </script>
 <meta name="theme-color" content="#FFFFFF">
