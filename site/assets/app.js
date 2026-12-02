@@ -847,10 +847,13 @@
       ({'4.1':1, '4.2':2, '4.3':4}[current.exercise] ?? -1);
   }
   const hintPanel = $('g9GeometryHint');
-  const authoredHint = current.hint || (isG9GeometryExercise(current) &&
-    window.TriggleGrade9Geometry?.preservedHints[current.id.slice(9)]);
-  const textbookHint = isTextbookExercise && (authoredHint?.en && authoredHint?.ta ? authoredHint :
-    window.TriggleExerciseHints?.forExercise(grade,current.exercise));
+  const preservedGeoHint = isG9GeometryExercise(current) &&
+    window.TriggleGrade9Geometry?.preservedHints[current.id.slice(9)];
+  const textbookHint = isTextbookExercise && (
+    window.TriggleExerciseHints?.resolveForQuestion
+      ? window.TriggleExerciseHints.resolveForQuestion(grade, current, preservedGeoHint)
+      : ((current.hint?.en && current.hint?.ta && current.hint) || (preservedGeoHint?.en && preservedGeoHint?.ta && preservedGeoHint) || null)
+  );
   hintPanel.hidden = !textbookHint;
   hintPanel.open = false;
   if (textbookHint) {

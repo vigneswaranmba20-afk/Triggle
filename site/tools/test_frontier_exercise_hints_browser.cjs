@@ -39,10 +39,9 @@ async function inspectHint(page, grade, id, exercise, language) {
   const observed = await details.locator('p').innerText();
   const expected = await page.evaluate(({grade, exercise, language}) => {
     const item = window.testExercise?.item;
-    const authored = item?.hint || (grade === 9 && exercise.startsWith('4.') &&
-      window.TriggleGrade9Geometry?.preservedHints[item.id.slice(9)]);
-    return authored?.en && authored?.ta ? authored[language] :
-      window.TriggleExerciseHints.forExercise(grade, exercise)[language];
+    const preserved = grade === 9 && exercise.startsWith('4.') &&
+      window.TriggleGrade9Geometry?.preservedHints[item.id.slice(9)];
+    return window.TriggleExerciseHints.resolveForQuestion(grade, item, preserved)[language];
   }, {grade, exercise, language});
   assert.equal(observed, expected, id + ' ' + language);
   assert.match(observed, language === 'ta' ? /\p{Script=Tamil}/u : /[A-Za-z]/, id);
