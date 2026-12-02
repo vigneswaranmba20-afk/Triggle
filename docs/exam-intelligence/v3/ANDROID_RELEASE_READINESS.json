@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "status": "web_checkpoint_only",
+  "applicationId": "in.samacheermaths.app",
+  "nativeStorageOrigin": "https://app.samacheermaths.local",
+  "gradeAllowlist": [
+    9,
+    10
+  ],
+  "signingAndVersionMetadataChanged": false,
+  "closedTestingTrackChanged": false,
+  "androidBundleGeneratedSignedOrUploaded": false,
+  "androidFilesChanged": [],
+  "changedFiles": [
+    "docs/exam-intelligence/v3/ANDROID_RELEASE_READINESS.json",
+    "docs/exam-intelligence/v3/CHAPTER_INDEX.json",
+    "docs/exam-intelligence/v3/EARLIER_PAPERS_WORKING.json",
+    "docs/exam-intelligence/v3/EXAMGUARD_VALIDATION_REPORT.json",
+    "docs/exam-intelligence/v3/EXAM_COMPLETION_LEDGER.json",
+    "docs/exam-intelligence/v3/EXAM_SOURCE_INVENTORY.json",
+    "docs/exam-intelligence/v3/IMPLEMENTATION_REPORT.md",
+    "docs/exam-intelligence/v3/MARCH_2026_WORKING.json",
+    "docs/exam-intelligence/v3/RESUME_CHECKPOINT.json",
+    "docs/exam-intelligence/v3/VERIFIED_TEXTBOOK_MAPPINGS.json",
+    "docs/exam-intelligence/v3/build_catalogue.py",
+    "docs/exam-intelligence/v3/build_evidence.py",
+    "docs/exam-intelligence/v3/build_inventory.py",
+    "docs/exam-intelligence/v3/verify_earlier.py",
+    "docs/exam-intelligence/v3/verify_pilot.py",
+    "site/exam-papers/g12/2022-may.json",
+    "site/exam-papers/g12/2023-mar.json",
+    "site/exam-papers/g12/2024-mar.json",
+    "site/exam-papers/g12/2025-mar.json",
+    "site/exam-papers/g12/2026-mar.json",
+    "site/exam-papers/g12/ch1.json",
+    "site/exam-papers/g12/ch10.json",
+    "site/exam-papers/g12/ch11.json",
+    "site/exam-papers/g12/ch12.json",
+    "site/exam-papers/g12/ch2.json",
+    "site/exam-papers/g12/ch3.json",
+    "site/exam-papers/g12/ch4.json",
+    "site/exam-papers/g12/ch5.json",
+    "site/exam-papers/g12/ch6.json",
+    "site/exam-papers/g12/ch7.json",
+    "site/exam-papers/g12/ch8.json",
+    "site/exam-papers/g12/ch9.json",
+    "site/exam-papers/g12/manifest.json",
+    "site/exam-papers/index.html",
+    "site/exam-papers/student-copy.js",
+    "site/exam-papers/student.js",
+    "site/tools/test_g12_exam_browser.cjs"
+  ],
+  "verification": {
+    "npm run android:test": "passed 12/12; no AAB produced"
+  },
+  "laterIntegration": [
+    "Keep exam data outside the native release until the Android Consolidation scope explicitly includes it.",
+    "Verify the grade allowlist, current signing, package ID, version metadata and storage origin.",
+    "Repeat web-bundle end-to-end and update/offline migration tests at the authorized consolidation revision."
+  ]
+}
