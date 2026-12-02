@@ -266,8 +266,10 @@ function bootSource(index) {
 }
 
 const escape = value => String(value).replace(/[&<>"]/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[char]);
-function staticHome(html,curriculum,discovery,grade12Preview,grade12Mode,androidRelease) {
+function staticHome(html,curriculum,discovery,grade12Preview,grade12Mode,androidRelease,spotlightData,videoShowcase) {
   const window = {};
+  if (spotlightData) vm.runInNewContext(spotlightData, {window});
+  if (videoShowcase) vm.runInNewContext(videoShowcase, {window});
   vm.runInNewContext(discovery, {window});
   const templates = ['en','ta'].map(lang=>{
     const root = {querySelector:()=>null,querySelectorAll:()=>[]};
@@ -470,7 +472,7 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   new vm.Script(boot,{filename:'student bootstrap'});
   let stylesInserted = false;
   let scriptsInserted = false;
-  const staged = staticHome(html, curriculum, js.get('assets/discovery.js'), grade12Preview, grade12Mode, androidRelease)
+  const staged = staticHome(html, curriculum, js.get('assets/discovery.js'), grade12Preview, grade12Mode, androidRelease, js.get('data/video-spotlight-featured.js'), js.get('assets/video-showcase.js'))
     .replace(cssTag,()=>{if(stylesInserted)return '';stylesInserted=true;return '<link rel="stylesheet" href="'+style+'">';})
     .replace(classicTag,(_tag,file)=>{
       if(file===pwaFile)return '<script defer src="'+pwa+'"></script>';
