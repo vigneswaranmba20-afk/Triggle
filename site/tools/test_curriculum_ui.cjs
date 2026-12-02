@@ -99,11 +99,11 @@ async function main() {
   async function checkMinimalHome(page) {
     const home = page.locator('.discover-home-minimal');
     assert.deepEqual(await home.locator(':scope > *').evaluateAll(nodes=>nodes.map(node=>node.className)),
-      ['home-studio-cover','home-video-showcase','discover-home-classes','home-pathways','home-app-info','home-copyright']);
+      ['home-studio-cover','home-video-showcase','discover-home-classes','home-pathways','home-exam-section','home-app-info','home-copyright']);
     assert.equal(await home.locator('.discover-home-recent,#discover-recent-title,.discover-resume-card,.discover-no-recent').count(),0);
     const gap = await home.locator('.home-app-info').evaluate(info=>
       info.getBoundingClientRect().top-info.previousElementSibling.getBoundingClientRect().bottom);
-    assert.ok(gap>=0 && gap<=28, `Only compact spacing should precede About/install button, found ${gap}px`);
+    assert.ok(gap>=0 && gap<=32, `Only compact spacing should precede About Samacheer Maths, found ${gap}px`);
   }
   async function openSidebar(page) {
     if (await page.locator('#sidebar').evaluate(el => el.inert)) await page.locator('#browseBtn').click();

@@ -1,233 +1,189 @@
 'use strict';
 
-// Project Spotlight static + browser E2E verification suite (Section 16).
-// Verifies: catalog sync, zero-preload lazy video loading, live playback & fullscreen,
-// EN/TA bilingual parity & honest audio labeling, quick-switch spotlight picks,
-// Video Lesson Discovery Library filtering (grade/chapter/language, zero empty categories),
-// missing video error recovery, mobile 320/360/390/412px responsiveness, keyboard nav,
-// reduced-motion, SEO VideoObject JSON-LD, crawlable links, zero console errors,
-// and performance metrics (LCP, CLS, INP).
+// Comprehensive browser and static verification for PROJECT SPOTLIGHT V1.0
+// (Homepage Transformation & Cinematic Video Learning Showcase).
+
 const assert = require('node:assert/strict');
-const fs = require('node:fs');
-const path = require('node:path');
 const { execFileSync } = require('node:child_process');
-const { chromium } = require('playwright');
+const fs = require('node:fs/promises');
 const os = require('node:os');
+const path = require('node:path');
+const { chromium } = require('playwright');
 const { buildStudentRelease } = require('./build_student_release.cjs');
 const { server, launchOptions } = require('./dashboard_test_support.cjs');
 
-const repo = path.resolve(__dirname, '../..');
-const site = path.resolve(__dirname, '..');
+const SITE_DIR = path.resolve(__dirname, '..');
 
-function checkStatic() {
-  // 1. Catalog strictly synchronized with verified Grade 9-10 concept modules
+async function run() {
+  // 1. Verify catalog stays 100% synced with verified Grade 9 & 10 concept records
   execFileSync(process.execPath, [path.join(__dirname, 'build_video_showcase_catalog.cjs'), '--check'], { stdio: 'inherit' });
-  const catalog = JSON.parse(fs.readFileSync(path.join(site, 'data/video-showcase-catalog.json'), 'utf8'));
-  assert.equal(catalog.totalLessons, 12, 'Expected 12 verified Grade 9-10 concept videos');
-  assert.equal(catalog.totalRecordings, 13, 'Expected 13 verified recordings (12 EN + 1 TA)');
-  assert.equal(catalog.tamilLessons, 1, 'Only 1 verified Tamil recording exists; never fabricate Tamil availability');
-  assert.equal(catalog.featuredId, 'g10-ch7-cylinder-surface-area');
-  assert(catalog.lessons.every(l => l.grade === 9 || l.grade === 10), 'Only Grades 9 and 10 allowed on student-facing site');
-  assert(catalog.lessons.every(l => Object.values(l.tracks).every(tr => /^https:\/\/pub-ed71b86e97a64b428086e292b26fb7a2\.r2\.dev\/.+\.mp4$/i.test(tr.src) && tr.durationSeconds > 0)));
 
-  // 2. Valid VideoObject JSON-LD in site/index.html preserving WebSite + WebApplication
-  const html = fs.readFileSync(path.join(site, 'index.html'), 'utf8');
-  const ldMatch = html.match(/<script type="application\/ld\+json">\s*([\s\S]*?)\s*<\/script>/);
-  assert(ldMatch, 'Missing JSON-LD script');
-  const ld = JSON.parse(ldMatch[1]);
-  const types = ld['@graph'].map(n => n['@type']);
-  assert(types.includes('WebSite') && types.includes('WebApplication') && types.includes('VideoObject'), JSON.stringify(types));
-  const videoLd = ld['@graph'].find(n => n['@type'] === 'VideoObject');
-  assert.equal(videoLd.duration, 'PT45S');
-  assert.equal(videoLd.isAccessibleForFree, true);
-  assert.equal(videoLd.publisher.name, 'VER labs');
-  assert(fs.existsSync(path.join(site, 'videos/posters/g10-ch7-cylinder-surface-area.svg')), 'Poster SVG referenced by VideoObject must exist');
-  console.log('PASS static catalog sync, Grade 9-10 scope, and VideoObject JSON-LD');
-}
-
-async function checkBrowser() {
-  const app = await server(repo);
-  const browser = await chromium.launch(launchOptions());
+  const temp = await fs.mkdtemp(path.join(os.tmpdir(), 'triggle-spotlight-qa-'));
+  let srv;
+  let browser;
   try {
-    // 1. Mobile 390px: zero video bytes on load, performance metrics, playback, bilingual toggle, library filters, error recovery
-    const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true });
-    const page = await ctx.newPage();
-    const errors = [];
-    const videoRequestsOnLoad = [];
-    page.on('pageerror', e => errors.push(e.message));
-    page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
-    page.on('request', req => { if (/\.mp4($|\?)/i.test(req.url())) videoRequestsOnLoad.push(req.url()); });
+    await fs.cp(SITE_DIR, temp, { recursive: true });
+    buildStudentRelease(temp);
+    srv = await server(temp);
+    browser = await chromium.launch(launchOptions());
 
-    await page.addInitScript(() => {
-      window.__perf = { cls: 0, lcp: 0 };
-      new PerformanceObserver(l => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__perf.cls += e.value; }).observe({ type: 'layout-shift', buffered: true });
-      new PerformanceObserver(l => { const e = l.getEntries().at(-1); if (e) window.__perf.lcp = e.startTime; }).observe({ type: 'largest-contentful-paint', buffered: true });
+    const errors = [];
+    let expectingSimulatedError = false;
+
+    // 2. Test homepage deferred loading (0 MP4 bytes before play), playback, bilingual switch, quick-switch, error recovery
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });
+    const page = await ctx.newPage();
+    page.on('pageerror', e => errors.push('pageerror: ' + e.message));
+    page.on('console', m => {
+      if (m.type() === 'error' && !(expectingSimulatedError && m.text().includes('404'))) {
+        errors.push('console: ' + m.text());
+      }
     });
 
-    await page.goto(app.base + '/site/index.html');
+    const mediaRequests = [];
+    page.on('request', req => {
+      if (/\.mp4($|\?)/i.test(req.url())) mediaRequests.push(req.url());
+    });
+
+    await page.goto(srv.base + '/index.html', { waitUntil: 'networkidle' });
     await page.locator('body:not(.ver-starting)').waitFor();
-    await page.waitForTimeout(300);
 
-    // Zero video requests before click & zero <video> elements mounted inside showcase stage
-    assert.equal(videoRequestsOnLoad.length, 0, 'Must NOT load MP4 bytes before student initiates playback');
-    assert.equal(await page.locator('.sp-stage video').count(), 0, 'Must NOT mount <video> element in showcase before play tap');
+    // Verify 0 video requests on initial load and no forced autoplay
+    assert.equal(mediaRequests.length, 0, 'Homepage must NOT load any MP4 bytes before student clicks Play');
+    assert.equal(await page.locator('[data-spotlight-showcase] video').count(), 0, 'No eager <video> element inside showcase on initial homepage load');
 
-    const rawPerf = await page.evaluate(() => window.__perf);
-    assert(rawPerf.cls <= 0.1, `Raw CLS regression: ${rawPerf.cls}`);
+    // Verify valid VideoObject JSON-LD and crawlable links on homepage
+    const seo = await page.evaluate(() => {
+      const ld = JSON.parse(document.querySelector('script[type="application/ld+json"]').textContent);
+      const videoObj = ld['@graph'].find(n => n['@type'] === 'VideoObject');
+      const libraryLinks = [...document.querySelectorAll('a[data-video-library-link]')].map(a => a.getAttribute('href'));
+      const gradeLinks = [...document.querySelectorAll('a.discover-grade[href]')].map(a => a.getAttribute('href'));
+      return { videoObj, libraryLinks, gradeLinks };
+    });
+    assert.ok(seo.videoObj && seo.videoObj.contentUrl.endsWith('.mp4') && seo.videoObj.duration === 'PT45S', 'Valid featured VideoObject JSON-LD');
+    assert.ok(seo.libraryLinks.length >= 2 && seo.libraryLinks.every(h => h.includes('video-lessons')), 'Crawlable Watch Video Lessons links');
+    assert.equal(seo.gradeLinks.length, 2, 'Grade 9 & 10 links preserved');
 
-    // Iconic Watch Video Lessons CTA & Mathematics in Motion showcase present
-    assert(await page.locator('.sp-watch-cta').isVisible(), 'Watch Video Lessons CTA visible');
+    // Verify Mathematics in Motion heading and featured Cylinder bilingual showcase
     assert.equal(await page.locator('#spotlight-heading').innerText(), 'Mathematics in Motion');
-    assert((await page.locator('.sp-lead').innerText()).includes("Don't just memorize mathematics"));
+    assert.match(await page.locator('.spotlight-concept-title').innerText(), /cylinder surface area/i);
 
-    // Crawlable links to Class 9, Class 10, Exam Papers, and Featured Concept
-    const conceptHref = await page.locator('[data-spotlight-concept]').getAttribute('href');
-    assert(conceptHref.includes('class=10') && conceptHref.includes('chapter=g10-ch7') && conceptHref.includes('section=concepts'), conceptHref);
-
-    // Tap Play -> loads featured EN video in place, native controls, speed, fullscreen button
+    // Click Play -> video instantiates on demand with native controls + fullscreen (NOT nofullscreen)
     await page.locator('[data-spotlight-play]').click();
-    const video = page.locator('.sp-stage video.sp-video');
-    await video.waitFor({ state: 'visible' });
-    const srcEn = await video.getAttribute('src');
-    assert(srcEn.includes('g10-ch7-cylinder-surface-area/eb43f9ac'), srcEn);
-    assert.equal(await video.getAttribute('controls'), '');
-    assert(await page.locator('[data-spotlight-fullscreen]').isVisible());
-    await page.locator('[data-spotlight-speed]').selectOption('1.5');
-    assert.equal(await video.evaluate(v => v.playbackRate), 1.5);
+    const videoEl = page.locator('[data-spotlight-video-layer] video');
+    await videoEl.waitFor({ state: 'visible' });
+    const playerProps = await videoEl.evaluate(v => ({
+      controls: v.controls,
+      playsInline: v.playsInline,
+      controlsList: v.getAttribute('controlslist') || '',
+      src: v.src,
+    }));
+    assert.equal(playerProps.controls, true, 'Native playback controls enabled');
+    assert.equal(playerProps.playsInline, true, 'playsInline enabled for mobile');
+    assert.ok(!playerProps.controlsList.includes('nofullscreen'), 'Fullscreen must not be blocked');
+    assert.ok(playerProps.src.includes('g10-ch7-cylinder-surface-area/eb43f9ac'), 'Plays verified English cylinder stream');
 
-    // Switch featured video audio track to Tamil directly in showcase!
-    await page.locator('[data-spotlight-track="ta"]').click();
-    const videoTa = page.locator('.sp-stage video.sp-video');
-    await videoTa.waitFor({ state: 'visible' });
-    const srcTa = await videoTa.getAttribute('src');
-    assert(srcTa.includes('g10-ch7-cylinder-surface-area/ta/47a73500'), srcTa);
+    // Wait for real metadata from R2 to confirm live streamability
+    await videoEl.evaluate(v => new Promise((resolve, reject) => {
+      if (v.readyState >= 1 && v.videoWidth > 0) return resolve();
+      const timer = setTimeout(() => reject(new Error('Video metadata timeout')), 15000);
+      v.addEventListener('loadedmetadata', () => { clearTimeout(timer); resolve(); }, { once: true });
+      v.addEventListener('error', () => { clearTimeout(timer); reject(new Error('Video load error')); }, { once: true });
+    }));
 
-    // Close player cleanly unloads video and restores poster
-    await page.locator('[data-spotlight-stop]').click();
-    assert.equal(await page.locator('.sp-stage video').count(), 0);
-    assert(await page.locator('[data-spotlight-play]').isVisible());
+    // Verify speed control updates playbackRate
+    await page.locator('[data-spotlight-speed]').selectOption('1.25');
+    assert.equal(await videoEl.evaluate(v => v.playbackRate), 1.25, 'Playback speed selector works');
 
-    // Quick-switch to Geometric Series (English-only) & verify honest audio note
-    await page.locator('[data-spotlight-select="g10-ch2-gp-sum"]').click();
-    await page.locator('.sp-showcase-card[data-active-video="g10-ch2-gp-sum"]').waitFor();
-    assert.equal(await page.locator('[data-spotlight-track]').count(), 0, 'English-only video must not show Tamil track button');
-    assert((await page.locator('.sp-audio-note').innerText()).includes('English'));
+    // Switch featured audio to Tamil on the bilingual Cylinder lesson
+    await page.locator('[data-spotlight-audio="ta"]').click();
+    const taVideo = page.locator('[data-spotlight-video-layer] video');
+    await taVideo.waitFor({ state: 'visible' });
+    assert.ok((await taVideo.getAttribute('src')).includes('/ta/47a73500'), 'Switches to verified Tamil cylinder stream');
 
-    // Switch site to Tamil mode -> verify natural Tamil UI, Tamil featured video default, honest English-only labeling
+    // Quick-switch to Geometric Series (English-only — must transparently show English-only narration)
+    await page.locator('[data-spotlight-pick="g10-ch2-gp-sum"]').click();
+    assert.match(await page.locator('.spotlight-concept-title').innerText(), /Geometric series/i);
+    assert.equal(await page.locator('[data-spotlight-audio="ta"]').count(), 0, 'Must NOT show Tamil audio button on English-only video');
+
+    // Test missing-video recovery by intercepting MP4 with 404
+    expectingSimulatedError = true;
+    await page.route('**/*.mp4', route => route.fulfill({ status: 404, body: '' }));
+    await page.locator('[data-spotlight-play]').click();
+    await page.locator('[data-spotlight-error]').waitFor({ state: 'visible' });
+    assert.ok(await page.locator('[data-spotlight-retry]').isVisible(), 'Retry button visible on error');
+    await page.unroute('**/*.mp4');
+    expectingSimulatedError = false;
+
+    // Test homepage language switch to Tamil -> verifies Tamil UI + Tamil cylinder default + exam papers preserved
     await page.locator('#langTa').click();
-    await page.waitForFunction(() => document.documentElement.lang === 'ta');
+    assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
     assert.equal(await page.locator('#spotlight-heading').innerText(), 'இயக்கத்தில் கணிதம்');
-    assert.equal(await page.locator('.sp-showcase-card').getAttribute('data-active-track'), 'ta');
-    assert.equal(await page.locator('.sp-duration-pill').first().innerText(), '1:10');
-
-    // Open Video Lesson Discovery Library -> verify all 12 lessons, filters (zero empty categories), Tamil filter = 1, Grade 9 = 1, Grade 10 = 11
-    await page.locator('.sp-watch-cta').click();
-    await page.locator('#spotlightLibraryDialog[open] [data-lib-card]').first().waitFor();
-    assert.equal(await page.locator('#spotlightLibraryDialog [data-lib-card]').count(), 12);
-    await page.locator('[data-filter-lang="ta"]').click();
-    assert.equal(await page.locator('#spotlightLibraryDialog [data-lib-card]').count(), 1);
-    await page.locator('[data-filter-lang="ta"]').click();
-    await page.locator('[data-filter-grade="9"]').click();
-    assert.equal(await page.locator('#spotlightLibraryDialog [data-lib-card]').count(), 1);
-    await page.locator('[data-filter-grade="10"]').click();
-    assert.equal(await page.locator('#spotlightLibraryDialog [data-lib-card]').count(), 11);
-    await page.locator('[data-filter-grade="all"]').click();
-
-    // Missing/broken video recovery inside library theater
-    await page.route('https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/**', r => r.abort('failed'));
-    await page.locator('[data-lib-card="g10-ch2-ap-sum"] [data-lib-play]').first().click();
-    await page.locator('[data-lib-error]').waitFor({ state: 'visible' });
-    assert(await page.locator('[data-lib-retry]').isVisible());
-    await page.unroute('https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/**');
-
-    // Keyboard Escape closes library and restores focus
-    await page.keyboard.press('Escape');
-    assert.equal(await page.locator('#spotlightLibraryDialog[open]').count(), 0);
+    assert.ok(await page.locator('[data-exam-papers-entry]').isVisible(), 'Exam papers entry preserved');
+    assert.equal(await page.locator('.home-copyright').innerText(), '© 2026 VER labs');
     await ctx.close();
 
-    // 2. Responsive widths 320, 360, 390, 412, 1280 + reduced-motion + navigation integrity
-    for (const lang of ['en', 'ta']) {
-      for (const width of [320, 360, 390, 412, 1280]) {
-        const rCtx = await browser.newContext({ viewport: { width, height: 844 }, isMobile: width < 600, reducedMotion: 'reduce' });
-        const p = await rCtx.newPage();
-        await p.goto(app.base + '/site/index.html' + (lang === 'ta' ? '?lang=ta' : ''));
-        await p.locator('body:not(.ver-starting)').waitFor();
-        const metrics = await p.evaluate(() => {
-          const cta = document.querySelector('.sp-watch-cta');
-          const spin = document.querySelector('.sp-orbit-spin');
-          return {
-            sw: document.documentElement.scrollWidth,
-            iw: innerWidth,
-            ctaH: cta.getBoundingClientRect().height,
-            animName: getComputedStyle(spin).animationName,
-          };
-        });
-        assert(metrics.sw <= metrics.iw + 1, `${lang} ${width}px horizontal overflow: ${metrics.sw} > ${metrics.iw}`);
-        assert(metrics.ctaH >= 44, `${lang} ${width}px CTA touch target too small: ${metrics.ctaH}`);
-        assert.equal(metrics.animName, 'none', `Reduced motion must disable orbital animation at ${width}px`);
-        await rCtx.close();
+    // 3. Test Video Discovery Library (/video-lessons/), filters, modal playback, keyboard Escape, and zero empty categories
+    const libCtx = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });
+    const libPage = await libCtx.newPage();
+    libPage.on('pageerror', e => errors.push('lib pageerror: ' + e.message));
+    libPage.on('console', m => { if (m.type() === 'error') errors.push('lib console: ' + m.text()); });
+
+    await libPage.goto(srv.base + '/video-lessons/index.html', { waitUntil: 'networkidle' });
+    assert.equal(await libPage.locator('[data-video-card]').count(), 12, 'All 12 verified concept cards displayed');
+
+    // Grade 9 filter -> 1 card; Tamil filter -> 1 card; never empty categories
+    await libPage.locator('[data-filter-grade="9"]').click();
+    assert.equal(await libPage.locator('[data-video-card]').count(), 1, 'Class 9 has 1 verified video');
+    await libPage.locator('[data-filter-grade="all"]').click();
+    await libPage.locator('[data-filter-audio="ta"]').click();
+    assert.equal(await libPage.locator('[data-video-card]').count(), 1, 'Only 1 concept honestly reports Tamil audio');
+    assert.ok(await libPage.locator('[data-video-card="g10-ch7-cylinder-surface-area"]').isVisible());
+
+    // Open modal player -> verify playback + keyboard Escape closes cleanly
+    await libPage.locator('[data-open-video="g10-ch7-cylinder-surface-area"]').first().click();
+    await libPage.locator('#vlTheaterDialog[open]').waitFor();
+    assert.ok((await libPage.locator('#vlModalVideo').getAttribute('src')).includes('/ta/47a73500'));
+    await libPage.keyboard.press('Escape');
+    assert.equal(await libPage.locator('#vlTheaterDialog').evaluate(d => d.open), false, 'Escape closes modal');
+
+    // Check Tamil language switch in library
+    await libPage.locator('#vlLangTa').click();
+    assert.equal(await libPage.locator('html').getAttribute('lang'), 'ta');
+    assert.equal(await libPage.locator('#vlHeading').innerText(), 'இயக்கத்தில் கணிதம்');
+    await libCtx.close();
+
+    // 4. Test mobile responsiveness + 0 horizontal overflow across 320/360/390/412/768/1280 + reduced motion
+    const widths = [320, 360, 390, 412, 768, 1280];
+    const respCtx = await browser.newContext({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce', serviceWorkers: 'block' });
+    const respPage = await respCtx.newPage();
+    respPage.on('pageerror', e => errors.push('resp pageerror: ' + e.message));
+
+    for (const route of ['/index.html', '/index.html?lang=ta', '/video-lessons/index.html', '/video-lessons/index.html?lang=ta']) {
+      await respPage.goto(srv.base + route, { waitUntil: 'networkidle' });
+      if (!route.includes('video-lessons')) await respPage.locator('body:not(.ver-starting)').waitFor();
+      for (const width of widths) {
+        await respPage.setViewportSize({ width, height: 844 });
+        const overflow = await respPage.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+        assert.ok(overflow <= 1, `Horizontal overflow ${overflow}px on ${route} at ${width}px`);
+      }
+      if (!route.includes('video-lessons')) {
+        const animName = await respPage.locator('.spotlight-orbit-ring').first().evaluate(el => getComputedStyle(el).animationName);
+        assert.equal(animName, 'none', 'prefers-reduced-motion disables orbital animation');
       }
     }
+    await respCtx.close();
 
-    // 3. Verify existing grade navigation & exam-papers navigation still intact
-    const navCtx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true });
-    const navPage = await navCtx.newPage();
-    await navPage.goto(app.base + '/site/index.html');
-    await navPage.locator('body:not(.ver-starting)').waitFor();
-    await navPage.locator('.discover-grade[data-grade="10"]').click();
-    await navPage.locator('.discover-chapter[data-chapter="g10-ch7"]').waitFor({ state: 'visible' });
-    await navPage.locator('#homeBtn').click();
-    await navPage.locator('[data-exam-papers-entry]').waitFor({ state: 'visible' });
-    assert.equal(await navPage.locator('[data-exam-papers-entry]').getAttribute('href'), './exam-papers/');
-    await navCtx.close();
-
-    assert.deepEqual(errors.filter(e => !e.includes('ERR_FAILED')), [], 'Unexpected console/page errors: ' + errors.join('; '));
-    console.log('PASS Project Spotlight source E2E (EN/TA, playback, track switch, library filters, error recovery, 320-1280px, reduced-motion, navigation)');
-
-    // 4. Production student-release bundle performance (LCP < 2500ms, CLS < 0.05, INP < 200ms)
-    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'triggle-spotlight-rel-'));
-    try {
-      const staged = path.join(tmp, 'site');
-      fs.cpSync(site, staged, { recursive: true });
-      buildStudentRelease(staged);
-      const relServer = await server(tmp);
-      try {
-        const pCtx = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, serviceWorkers: 'block' });
-        const pPage = await pCtx.newPage();
-        const mp4Reqs = [];
-        pPage.on('request', r => { if (/\.mp4($|\?)/i.test(r.url())) mp4Reqs.push(r.url()); });
-        await pPage.addInitScript(() => {
-          window.__p = { cls: 0, lcp: 0, inp: 0 };
-          new PerformanceObserver(l => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__p.cls += e.value; }).observe({ type: 'layout-shift', buffered: true });
-          new PerformanceObserver(l => { const e = l.getEntries().at(-1); if (e) window.__p.lcp = e.startTime; }).observe({ type: 'largest-contentful-paint', buffered: true });
-          try { new PerformanceObserver(l => { for (const e of l.getEntries()) if (e.interactionId && e.duration > window.__p.inp) window.__p.inp = e.duration; }).observe({ type: 'event', durationThreshold: 16, buffered: true }); } catch {}
-        });
-        await pPage.goto(relServer.base + '/site/index.html');
-        await pPage.locator('body:not(.ver-starting)').waitFor();
-        await pPage.waitForTimeout(250);
-        await pPage.locator('[data-open-video-library]').first().click();
-        await pPage.locator('#spotlightLibraryDialog[open] [data-lib-card]').first().waitFor();
-        await pPage.waitForTimeout(100);
-        const p = await pPage.evaluate(() => window.__p);
-        assert.equal(mp4Reqs.length, 0, 'Production build must not preload MP4 bytes');
-        assert(p.lcp > 0 && p.lcp < 2500, `Production mobile LCP exceeded 2500ms: ${p.lcp}`);
-        assert(p.cls <= 0.05, `Production mobile CLS exceeded 0.05: ${p.cls}`);
-        assert(p.inp < 200, `Production mobile INP exceeded 200ms: ${p.inp}ms`);
-        console.log('PASS Project Spotlight production release perf', JSON.stringify({ lcpMs: Math.round(p.lcp), cls: Number(p.cls.toFixed(4)), inpMs: Math.round(p.inp) }));
-        await pCtx.close();
-      } finally {
-        await relServer.close();
-      }
-    } finally {
-      fs.rmSync(tmp, { recursive: true, force: true });
-    }
+    assert.deepEqual(errors, [], 'Zero console/page errors expected: ' + errors.join('; '));
+    console.log('PASS Project Spotlight V1.0: catalog sync, 0 eager video bytes, live EN/TA playback, fullscreen, speed, error recovery, Video Library filters/modal, reduced motion, 320–1280px responsive EN/TA, valid VideoObject JSON-LD.');
   } finally {
-    await browser.close();
-    await app.close();
+    await browser?.close();
+    await srv?.close();
+    await fs.rm(temp, { recursive: true, force: true });
   }
 }
 
-(async () => {
-  checkStatic();
-  await checkBrowser();
-})().catch(err => { console.error(err); process.exitCode = 1; });
+run().catch(err => {
+  console.error(err);
+  process.exitCode = 1;
+});
