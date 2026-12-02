@@ -210,6 +210,15 @@ function bootSource(index) {
     grade12Mode:index.grade12Mode||'LOCKED',
     conceptCounts:index.conceptCounts,
     searchReady:g=>searched.has(g),
+    loadSpotlight(){
+      if(window.TriggleVideoShowcase)return Promise.resolve(window.TriggleVideoShowcase);
+      if(!index.spotlight)return Promise.resolve(null);
+      if(!pending.has('spotlight'))pending.set('spotlight',new Promise((resolve,reject)=>{
+        const s=document.createElement('script');s.src=index.spotlight;
+        s.onload=()=>resolve(window.TriggleVideoShowcase);s.onerror=reject;document.head.append(s);
+      }).finally(()=>pending.delete('spotlight')));
+      return pending.get('spotlight');
+    },
     loadSearch(g,items){
       if(!pending.has(g))pending.set(g,fetch(index.search[g]).then(response=>{
         if(!response.ok)throw Error('Search index '+response.status);
@@ -266,8 +275,9 @@ function bootSource(index) {
 }
 
 const escape = value => String(value).replace(/[&<>"]/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[char]);
-function staticHome(html,curriculum,discovery,grade12Preview,grade12Mode,androidRelease) {
-  const window = {};
+function staticHome(html,curriculum,discovery,grade12Preview,grade12Mode,androidRelease,spotlightScripts=[]) {
+  const window = {TRIGGLE_CURRICULUM: curriculum};
+  for (const code of spotlightScripts) if (code) vm.runInNewContext(code, {window});
   vm.runInNewContext(discovery, {window});
   const templates = ['en','ta'].map(lang=>{
     const root = {querySelector:()=>null,querySelectorAll:()=>[]};
@@ -392,9 +402,10 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   const difficulty = JSON.parse(difficultySource.match(difficultyShape)[1]);
   const activeChapters = new Map(Object.entries(ids).flatMap(([,rows])=>Object.entries(rows)));
   const reducedCurriculum = 'window.TRIGGLE_CURRICULUM=JSON.parse('+json(JSON.stringify(curriculum))+');';
+  const spotlightFiles = new Set(['data/video-showcase-config.js','data/video-showcase-home.js','assets/video-showcase.js']);
   files.forEach((file, slot) => {
     if (file === 'assets/student-records.js' || file === pwaFile ||
-        file === syncFile || file === androidBridgeFile ||
+        file === syncFile || file === androidBridgeFile || spotlightFiles.has(file) ||
         /^data\/class-1[12]\.js$/.test(file) || /^assets\/matrix-(?:core|concepts)\.js$/.test(file)) return;
     if (file === difficultyFile) {
       for (const chapter of chapterKeys) {
@@ -464,13 +475,19 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   const androidBridgeAsset = writeAsset('android-bridge','js',js.get(androidBridgeFile));
   const search = Object.fromEntries(grades.map(grade=>[grade,writeAsset('search-g'+grade,'json',json(
     Object.fromEntries(classes[grade].items.map(item=>[item.id,item.q]))))]));
-  const index = {ids,first,chapters:chapterKeys,conceptCounts:counts(window),packs,search,
+  const spotlightScripts = [
+    js.get('data/video-showcase-config.js'),
+    js.get('data/video-showcase-home.js'),
+    js.get('assets/video-showcase.js'),
+  ];
+  const spotlightAsset = writeAsset('spotlight','js',spotlightScripts.filter(Boolean).join('\n'));
+  const index = {ids,first,chapters:chapterKeys,conceptCounts:counts(window),packs,search,spotlight:spotlightAsset,
     ...(!androidRelease && {grade12Preview,grade12Mode})};
   const boot = bootSource(index);
   new vm.Script(boot,{filename:'student bootstrap'});
   let stylesInserted = false;
   let scriptsInserted = false;
-  const staged = staticHome(html, curriculum, js.get('assets/discovery.js'), grade12Preview, grade12Mode, androidRelease)
+  const staged = staticHome(html, curriculum, js.get('assets/discovery.js'), grade12Preview, grade12Mode, androidRelease, spotlightScripts)
     .replace(cssTag,()=>{if(stylesInserted)return '';stylesInserted=true;return '<link rel="stylesheet" href="'+style+'">';})
     .replace(classicTag,(_tag,file)=>{
       if(file===pwaFile)return '<script defer src="'+pwa+'"></script>';
