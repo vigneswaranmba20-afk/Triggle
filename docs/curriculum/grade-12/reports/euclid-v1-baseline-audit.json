@@ -1,0 +1,570 @@
+{
+  "counts": {
+    "pagesAudited": 2230,
+    "questionsAuditedPerLang": 1096,
+    "conceptsAuditedPerLang": 19,
+    "katexErrors": 0,
+    "emptyFormulas": 0,
+    "isolatedPunctPages": 633,
+    "isolatedPunctNodes": 1074,
+    "rawLatexLeaks": 0,
+    "redundantAnswerLabels": 146,
+    "duplicateAnswerMath": 76,
+    "pageOverflow": 0,
+    "clippedFormulas": 0,
+    "inlineOverflow": 0,
+    "jsErrors": 0,
+    "viewportChecks": 0,
+    "viewportOverflows": 0
+  },
+  "jsErrors": [],
+  "sampleDefects": [
+    {
+      "lang": "en",
+      "route": "g12-ch1-ex1.1-q10",
+      "isolatedPunct": [
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch1-ex1.1-q11",
+      "isolatedPunct": [
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch1-ex1.1-q12",
+      "isolatedPunct": [
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.1-q1",
+      "isolatedPunct": [
+        ".",
+        "."
+      ],
+      "redundantAnswerLabel": true
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.1-q2",
+      "isolatedPunct": [
+        ".",
+        "."
+      ],
+      "redundantAnswerLabel": true
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.1-q3",
+      "isolatedPunct": [
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.1-q4",
+      "isolatedPunct": [
+        ".",
+        ".",
+        "."
+      ],
+      "redundantAnswerLabel": true
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.1-q5",
+      "isolatedPunct": [
+        ".",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.1-q6",
+      "isolatedPunct": [
+        ",",
+        ",",
+        ".",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.2-q1-i",
+      "isolatedPunct": [
+        ".",
+        ".",
+        "."
+      ],
+      "redundantAnswerLabel": true
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.2-q1-ii",
+      "isolatedPunct": [
+        ".",
+        ".",
+        "."
+      ],
+      "redundantAnswerLabel": true
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.2-q1-iii",
+      "isolatedPunct": [
+        ".",
+        "."
+      ],
+      "redundantAnswerLabel": true
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.2-q1-iv",
+      "isolatedPunct": [
+        ".",
+        ".",
+        ".",
+        ",",
+        "."
+      ],
+      "redundantAnswerLabel": true
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.2-q1-v",
+      "isolatedPunct": [
+        ".",
+        ".",
+        "."
+      ],
+      "redundantAnswerLabel": true
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.2-q1-vi",
+      "isolatedPunct": [
+        ".",
+        "."
+      ],
+      "redundantAnswerLabel": true
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.2-q2-i",
+      "isolatedPunct": [
+        ",",
+        ",",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.2-q2-ii",
+      "isolatedPunct": [
+        ",",
+        ",",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.2-q3",
+      "isolatedPunct": [
+        ".",
+        ").",
+        ",",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.3-q1-i",
+      "isolatedPunct": [
+        ",",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.3-q1-ii",
+      "isolatedPunct": [
+        ",",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.3-q2-i",
+      "isolatedPunct": [
+        ",",
+        ".",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.3-q2-ii",
+      "isolatedPunct": [
+        ",",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.3-q3",
+      "isolatedPunct": [
+        ",",
+        ".",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.4-q1-i",
+      "isolatedPunct": [
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.4-q1-ii",
+      "isolatedPunct": [
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.4-q1-iii",
+      "isolatedPunct": [
+        ".",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.4-q2-i",
+      "isolatedPunct": [
+        ")."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.4-q2-ii",
+      "isolatedPunct": [
+        ".",
+        ",",
+        ",",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.4-q2-iii",
+      "isolatedPunct": [
+        ".",
+        ").",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.4-q3",
+      "isolatedPunct": [
+        ".",
+        ".",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.4-q4",
+      "isolatedPunct": [
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.4-q5-i",
+      "isolatedPunct": [
+        ".",
+        ".",
+        ")."
+      ],
+      "duplicateAnswerMath": true
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.4-q5-ii",
+      "isolatedPunct": [
+        ".",
+        ".",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.4-q6-i",
+      "isolatedPunct": [
+        ".",
+        ",",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.4-q6-ii",
+      "isolatedPunct": [
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.4-q7-i",
+      "isolatedPunct": [
+        ".",
+        ","
+      ],
+      "duplicateAnswerMath": true
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.4-q7-ii",
+      "isolatedPunct": [
+        ",",
+        "."
+      ],
+      "duplicateAnswerMath": true
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.5-q1-i",
+      "isolatedPunct": [
+        ".",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.5-q1-ii",
+      "isolatedPunct": [
+        ".",
+        ".",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.5-q1-iii",
+      "isolatedPunct": [
+        ".",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.5-q1-iv",
+      "isolatedPunct": [
+        ".",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.5-q2",
+      "isolatedPunct": [
+        ".",
+        ":",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.5-q3",
+      "isolatedPunct": [
+        ",",
+        ".",
+        ",",
+        ".",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.5-q4",
+      "isolatedPunct": [
+        ".",
+        ".",
+        "."
+      ],
+      "duplicateAnswerMath": true
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.5-q5",
+      "isolatedPunct": [
+        ".",
+        ".",
+        ")."
+      ],
+      "duplicateAnswerMath": true
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.5-q6",
+      "isolatedPunct": [
+        ".",
+        "."
+      ],
+      "duplicateAnswerMath": true
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.5-q7",
+      "isolatedPunct": [
+        ".",
+        ".",
+        ",",
+        "."
+      ],
+      "duplicateAnswerMath": true
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.5-q8",
+      "isolatedPunct": [
+        ".",
+        ".",
+        ".",
+        ","
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.5-q9",
+      "isolatedPunct": [
+        ".",
+        ".",
+        ")."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.5-q10-i",
+      "isolatedPunct": [
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.5-q10-ii",
+      "isolatedPunct": [
+        ".",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.5-q10-iii",
+      "isolatedPunct": [
+        ".",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.6-q1",
+      "isolatedPunct": [
+        ".",
+        "."
+      ],
+      "duplicateAnswerMath": true
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.6-q2",
+      "isolatedPunct": [
+        ".",
+        ")."
+      ],
+      "duplicateAnswerMath": true
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.6-q3-i",
+      "isolatedPunct": [
+        ".",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.6-q3-ii",
+      "isolatedPunct": [
+        ".",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.6-q3-iii",
+      "isolatedPunct": [
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.6-q3-iv",
+      "isolatedPunct": [
+        ".",
+        ")."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.6-q4-i",
+      "isolatedPunct": [
+        ".",
+        ".",
+        "."
+      ]
+    },
+    {
+      "lang": "en",
+      "route": "g12-ch2-ex2.6-q4-ii",
+      "isolatedPunct": [
+        ".",
+        "."
+      ]
+    }
+  ]
+}
