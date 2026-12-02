@@ -44,6 +44,14 @@ function localizeTex(tex){
   for(const [en,ta] of TA_TEX_MAP)out=out.replaceAll(en,ta);
   return out;
 }
+const DISPLAY_TEX_RE=/\\begin\{(?:aligned|align\*?|gathered|gather\*?|bmatrix|pmatrix|vmatrix|Bmatrix|Vmatrix|matrix|array|cases|dcases)\}|\\\\/;
+const TRAILING_GLUE_RE=/^([.,;:!?)\]]+|-[\u0B80-\u0BFF]+[.,;:!?]?)/u;
+const DISPLAY_PUNCT_RE=/^([.,;:!?]+)(?=\s|$)/;
+const STANDALONE_MATH_RE=/^\s*«([^»]+)»\s*([.,;:!?]?)\s*$/;
+const REDUNDANT_ANSWER_EN=/^(?:the\s+)?(?:value|result|answer|simplified\s+value)(?:\s+is)?[:.]?$/i;
+const REDUNDANT_ANSWER_TA=/^(?:விடை|மதிப்பு|சுருக்கிய\s+மதிப்பு|பதில்)[:.]?$/u;
+const normTex=s=>String(s||'').replace(/\s+/g,'');
+function isDisplayTex(tex){return DISPLAY_TEX_RE.test(tex);}
 function math(tex,display=true){
   const n=el(display?'div':'span','',display?'formula':'formula-inline');
   katex.render(localizeTex(tex),n,{displayMode:display,throwOnError:true,trust:false,strict:'ignore',output:'htmlAndMathml'});
@@ -90,15 +98,120 @@ function conceptRule(tex){
   return wrap;
 }
 
+function appendDisplayRow(container,tex,punct=''){
+  const row=el('div','','formula-display-row');
+  row.append(math(tex,true));
+  if(punct)row.append(el('span',punct,'display-punct'));
+  container.append(row);
+  return row;
+}
+
 function paragraph(b){
   const n=el('div','','step');
-  const parts=(b[lang]||'').split(/«([^»]+)»/);
-  parts.forEach((p,i)=>{if(p.trim())n.append(i%2?math(p):el('p',p));});
-  for(const formula of (b.math||[]))n.append(math(formula));
+  const raw=b[lang]||'';
+  const standalone=raw.match(STANDALONE_MATH_RE);
+  if(standalone){
+    appendDisplayRow(n,standalone[1],standalone[2]);
+  }else if(raw.trim()){
+    const parts=raw.split(/«([^»]+)»/);
+    let currentP=null;
+    let lastDisplayRow=null;
+    const flushP=()=>{
+      if(!currentP)return;
+      while(currentP.lastChild&&currentP.lastChild.nodeType===3){
+        const trimmed=currentP.lastChild.nodeValue.replace(/[ \t]+$/,'');
+        if(trimmed){currentP.lastChild.nodeValue=trimmed;break;}
+        currentP.removeChild(currentP.lastChild);
+      }
+      if(currentP.childNodes.length)n.append(currentP);
+      currentP=null;
+    };
+    const ensureP=()=>{
+      if(!currentP)currentP=el('p','','prose');
+      return currentP;
+    };
+    for(let i=0;i<parts.length;i++){
+      if(i%2===0){
+        let text=parts[i];
+        if(!text)continue;
+        if(lastDisplayRow&&!currentP){
+          const pm=text.match(DISPLAY_PUNCT_RE);
+          if(pm){
+            lastDisplayRow.append(el('span',pm[1],'display-punct'));
+            text=text.slice(pm[1].length).replace(/^[ \t]+/,'');
+          }else{
+            text=text.replace(/^[ \t]+/,'');
+          }
+          lastDisplayRow=null;
+        }else if(!currentP){
+          text=text.replace(/^[ \t]+/,'');
+        }
+        if(text&&text.trim()){
+          ensureP().append(document.createTextNode(text));
+        }else if(text&&currentP){
+          currentP.append(document.createTextNode(' '));
+        }
+      }else{
+        const tex=parts[i];
+        if(!tex.trim())continue;
+        if(isDisplayTex(tex)){
+          flushP();
+          lastDisplayRow=appendDisplayRow(n,tex);
+        }else{
+          lastDisplayRow=null;
+          const p=ensureP();
+          const mNode=math(tex,false);
+          const nextRaw=parts[i+1]||'';
+          const glue=nextRaw.match(TRAILING_GLUE_RE);
+          const canWrap=tex.length<=32&&!tex.includes(String.raw`\quad`)&&!tex.includes(String.raw`\qquad`);
+          if(glue&&canWrap){
+            const unit=el('span','','math-unit');
+            // Pull an immediately preceding opening delimiter into the unbroken unit.
+            if(p.lastChild&&p.lastChild.nodeType===3&&/[(\[]$/.test(p.lastChild.nodeValue)){
+              const openChar=p.lastChild.nodeValue.slice(-1);
+              p.lastChild.nodeValue=p.lastChild.nodeValue.slice(0,-1);
+              if(!p.lastChild.nodeValue)p.removeChild(p.lastChild);
+              unit.append(document.createTextNode(openChar));
+            }
+            unit.append(mNode,document.createTextNode(glue[1]));
+            p.append(unit);
+            parts[i+1]=nextRaw.slice(glue[1].length);
+          }else{
+            p.append(mNode);
+          }
+        }
+      }
+    }
+    flushP();
+  }
+  for(const formula of (b.math||[]))n.append(math(formula,true));
   return n;
 }
 function section(title,blocks,style='card'){
   const n=el('section','',style);n.append(el('h2',title),...blocks.map(paragraph));return n;
+}
+function answerSection(b){
+  const n=el('section','','card answer');
+  const h=el('h2');
+  const badge=el('span','✓','answer-badge');
+  badge.setAttribute('aria-hidden','true');
+  h.append(badge,document.createTextNode(T('Answer','விடை')));
+  n.append(h);
+  const rawText=(b[lang]||'').trim();
+  const formulas=Array.isArray(b.math)?b.math:[];
+  const redundantRe=lang==='ta'?REDUNDANT_ANSWER_TA:REDUNDANT_ANSWER_EN;
+  const suppressText=formulas.length>0&&rawText&&redundantRe.test(rawText);
+  const embeddedNorms=new Set();
+  if(!suppressText&&rawText.includes('«')){
+    for(const m of rawText.matchAll(/«([^»]+)»/g))embeddedNorms.add(normTex(m[1]));
+  }
+  const uniqueFormulas=formulas.filter(f=>!embeddedNorms.has(normTex(f)));
+  n.append(paragraph({
+    en:suppressText?'':(b.en||''),
+    ta:suppressText?'':(b.ta||''),
+    math:uniqueFormulas
+  }));
+  return n;
 }
 function grid(){return el('nav','','grid');}
 const special=()=>location.hash.slice(1)||'home';
@@ -323,7 +436,7 @@ function question(q,keepOpen=false){
   );
   const prompt=el('article','','card prompt');prompt.append(...q.prompt.map(paragraph));root.append(prompt);
   if(q.options)root.append(...answerOptions(q));
-  root.append(section(T('Quick Solution','சுருக்கமான தீர்வு'),q.quick,'card quick'),section(T('Answer','விடை'),[q.answer],'card answer'));
+  root.append(section(T('Quick Solution','சுருக்கமான தீர்வு'),q.quick,'card quick'),answerSection(q.answer));
   const d=el('details');let remembered=false;try{remembered=sessionStorage.getItem('g12-open-'+q.id)==='true';}catch{}
   d.open=keepOpen||remembered;d.id='deep';
   d.ontoggle=()=>{try{sessionStorage.setItem('g12-open-'+q.id,String(d.open));}catch{}};const summary=el('summary',T('Understand Deeply','விரிவாகப் புரிந்துகொள்க'));

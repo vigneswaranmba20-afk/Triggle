@@ -222,36 +222,55 @@ main[data-route^="workshop/"] > .workshop-title{font-size:clamp(1.02rem,3.6vw,1.
 .link.workshop-cta{width:100%;justify-content:center;margin:.5rem 0 .25rem;background:var(--bond-selection);border-color:#DEC8C3;color:var(--text-navigation);font-weight:740}
 .link.workshop-cta:hover{background:var(--bond-tint);border-color:var(--text-navigation);color:var(--text-navigation)}
 .link:focus-visible,.hub-tile:focus-visible,.concept-index-card:focus-visible,.home-icon:focus-visible,.formula:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--text-navigation);outline-offset:2px}
-.nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.45rem;margin:.8rem 0}
+.nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.45rem;margin:.6rem 0}
 .nav a{min-height:44px;font-size:.84rem;color:var(--text-navigation);font-weight:740}
 .nav .next{margin-inline-start:auto;background:var(--text-primary);border-color:var(--text-primary);color:#FFFFFF}
 .nav .next:hover{background:#2B3038;border-color:#2B3038;color:#FFFFFF}
-.nav-top{margin:.45rem 0 .65rem}
+.nav-top{margin:.36rem 0 .5rem}
 .question-heading{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.25rem .7rem}
-.question-heading h1{margin-bottom:.1rem}
+.question-heading h1{margin-bottom:.08rem}
 .question-position{font-size:.75rem;color:var(--text-secondary);margin:0}
-.card,details{background:var(--surface-content);border:1px solid var(--bond-border);border-radius:14px;padding:clamp(.8rem,2.6vw,1.18rem);margin:.6rem 0;min-width:0}
+.card,details{background:var(--surface-content);border:1px solid var(--bond-border);border-radius:14px;padding:clamp(.72rem,2.3vw,1.05rem);margin:.48rem 0;min-width:0}
 .prompt{border-inline-start:3px solid var(--brand-gold)}
-.card p,details p{font-size:.96rem;line-height:1.58;margin:.32rem 0}
+.card h2{margin-bottom:.42rem}
+.card p,details p{font-size:.95rem;line-height:1.64;margin:.22rem 0}
+.card .step>:first-child,details .step>:first-child{margin-top:0}
+.card .step>:last-child,details .step>:last-child{margin-bottom:0}
 .prompt p{font-weight:550;color:var(--text-primary)}
-.quick .step+.step{border-top:1px solid var(--bond-tint);padding-top:.55rem;margin-top:.55rem}
-.question-figure{margin:1rem auto;text-align:center;max-width:22rem}
+.quick .step+.step{border-top:1px solid var(--bond-tint);padding-top:.45rem;margin-top:.45rem}
+.question-figure{margin:.8rem auto;text-align:center;max-width:22rem}
 .question-figure img{display:block;width:100%;height:auto;aspect-ratio:320/264}
-details .step+.step{border-top:1px solid var(--bond-tint);margin-top:.8rem;padding-top:.65rem}
+.question-figure figcaption .formula .katex-display,.question-figure figcaption .formula .katex-display>.katex{text-align:center}
+details .step+.step{border-top:1px solid var(--bond-tint);margin-top:.55rem;padding-top:.5rem}
 .answer{background:var(--surface-correct);border-inline-start:3px solid var(--text-correct);border-color:#BEDFD2}
-.answer h2{color:var(--text-correct)}
-.answer p{color:var(--text-correct);font-weight:650}
-.formula{font-size:clamp(1.06rem,4.4vw,1.25rem);line-height:1.5;color:var(--text-primary);padding:.15rem .05em;max-width:100%;min-width:0;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}
-.formula .katex{font-size:1.04em}
-.formula .katex-display{margin:.18rem 0;text-align:start}
+.answer h2{display:flex;align-items:center;gap:.4rem;color:var(--text-correct);margin-bottom:.34rem}
+.answer-badge{display:inline-grid;place-items:center;width:1.22rem;height:1.22rem;border-radius:999px;background:var(--text-correct);color:#FFFFFF;font-size:.72rem;font-weight:800;line-height:1;flex:none}
+.answer p{color:var(--text-correct);font-weight:620}
+.formula{font-size:clamp(1rem,4vw,1.18rem);line-height:1.48;color:var(--text-primary);padding:.14rem .05em;margin:.2rem 0;max-width:100%;min-width:0;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}
+.formula[tabindex="0"]{padding-bottom:.28rem}
+.formula .katex{font-size:1.03em}
+.formula .katex-display{margin:.12rem 0;text-align:start}
 .formula .katex-display>.katex{text-align:start}
-.answer .formula{color:var(--text-correct)}
+.formula-display-row{display:flex;align-items:baseline;gap:.04rem;max-width:100%;min-width:0;margin:.22rem 0}
+.formula-display-row>.formula{flex:0 1 auto;margin:0;padding:.14rem .22em .14rem .04em}
+.formula-display-row:not(:has(.display-punct))>.formula{flex:1 1 100%;padding:.14rem .05em}
+@media(max-width:360px){.formula-display-row:has(.display-punct)>.formula{font-size:.96rem}}
+.display-punct{color:var(--text-explanation);font-size:.95rem;flex:none}
+.prompt .display-punct{color:var(--text-primary);font-weight:550}
+.formula-inline{display:inline;color:var(--text-primary);font-weight:400;vertical-align:baseline;margin-inline:.04em}
+.formula-inline .katex{font-size:1.02em;text-indent:0}
+.formula-inline .katex-html{white-space:normal}
+.math-unit{white-space:nowrap;display:inline-block;vertical-align:baseline;max-width:100%}
+.math-unit .formula-inline,.math-unit .katex,.math-unit .katex-html{white-space:nowrap}
+.math-unit .formula-inline{margin-inline-end:0}
+.answer .formula,.answer .formula-inline{color:var(--text-correct)}
+.answer .formula{font-size:clamp(1.06rem,4.2vw,1.22rem);margin:.12rem 0}
 summary{color:var(--text-navigation);font-size:.92rem;font-weight:750;min-height:44px;display:flex;align-items:center}
 .meta,footer{font-size:.75rem;color:var(--text-secondary)}
-footer{border-top:1px solid var(--bond-border);margin-top:1rem;padding-block:.85rem}
+footer{border-top:1px solid var(--bond-border);margin-top:.85rem;padding-block:.75rem}
 
 /* MCQ options & feedback */
-.options{display:grid;gap:.45rem}
+.options{display:grid;gap:.42rem}
 .options button{justify-content:flex-start;gap:.6rem;min-width:0;text-align:start}
 .options button > .step{flex:1;min-width:0}
 .options button.bad{background:var(--surface-incorrect);border-color:var(--text-incorrect);color:var(--text-incorrect)}
@@ -267,7 +286,8 @@ footer{border-top:1px solid var(--bond-border);margin-top:1rem;padding-block:.85
 /* Tamil typography comfort */
 body:lang(ta){line-height:1.7}
 body:lang(ta) h1{line-height:1.48;letter-spacing:0}
-body:lang(ta) .card p,body:lang(ta) details p{line-height:1.72}
+body:lang(ta) .card p,body:lang(ta) details p{font-size:.94rem;line-height:1.76}
+body:lang(ta) .formula-inline .katex{font-size:1em}
 body:lang(ta) .hub-tile-title{font-size:.91rem;line-height:1.38}
 body:lang(ta) .hub-tile-desc{font-size:.74rem;line-height:1.48}
 body:lang(ta) .grid .link{font-size:.84rem}

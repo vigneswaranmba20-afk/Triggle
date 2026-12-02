@@ -110,12 +110,26 @@ def check_source(page, source, lang, width, overflows):
         expect(page.locator('.katex-error')).to_have_count(0)
         for step, block in zip(page.locator('.prompt > .step').all(), evidence['prompt'], strict=True):
             parts = re.split(r'«([^»]+)»', block[lang])
-            assert step.locator(':scope > p').all_text_contents() == [p for p in parts[::2] if p.strip()]
+            actual_prose = step.evaluate(
+                """el => {
+                    const c = el.cloneNode(true);
+                    c.querySelectorAll('.katex').forEach(k => k.remove());
+                    return c.textContent.replace(/\\s+/g, '');
+                }"""
+            )
+            assert actual_prose == re.sub(r'\s+', '', ''.join(parts[::2])), (qid, lang, actual_prose)
             assert step.locator('annotation[encoding="application/x-tex"]').all_text_contents() == parts[1::2] + block['math']
         if evidence.get('options'):
             for option, source_option in zip(page.locator('.options .step').all(), evidence['options'], strict=True):
                 parts = re.split(r'«([^»]+)»', source_option[lang])
-                assert option.locator(':scope > p').all_text_contents() == [p for p in parts[::2] if p.strip()]
+                actual_prose = option.evaluate(
+                    """el => {
+                        const c = el.cloneNode(true);
+                        c.querySelectorAll('.katex').forEach(k => k.remove());
+                        return c.textContent.replace(/\\s+/g, '');
+                    }"""
+                )
+                assert actual_prose == re.sub(r'\s+', '', ''.join(parts[::2])), (qid, lang, actual_prose)
                 assert option.locator('annotation').all_text_contents() == parts[1::2] + source_option['math']
             choices = page.locator('.options button')
             if source['exercise'] == '3.7' and (key == '8' or (key == '9' and lang == 'ta')):
