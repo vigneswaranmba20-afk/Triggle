@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "branch": "codex/project-aegis-v1",
+  "baselineCommit": "a4971e31d0b5e12991a12641eae23ee4b85c379a",
+  "currentCommit": "b4a2d49e92223133e089749dbbbb4046b9e54279",
+  "commitBasis": "Latest implementation commit. Checkpoint-only commits are tracked by branch HEAD.",
+  "completedPhases": [
+    "A. Canonical inventory and source-count reconciliation",
+    "B. Eight reader restorations and exception classification",
+    "C. Independent regression checks for changed derivations",
+    "D. 60-case Tamil benchmark reproduction and separate held-out cases",
+    "F. Question-specific hints with source checks",
+    "H. Exam Intelligence regression",
+    "I. Existing video catalogue verification and scored backlog",
+    "J. Canonical dashboard projection",
+    "Android release readiness report"
+  ],
+  "remainingPhases": [
+    "E. Exhaustive independent pedagogical review across every concept",
+    "G. Manual adjudication of DiagramGuard visual flags",
+    "K. Finish all repository release gates against the candidate",
+    "L. Merge and verify Cloudflare publishing only after required gates pass"
+  ],
+  "changedFiles": [
+    "docs/aegis/ANDROID_RELEASE_READINESS.json",
+    "docs/aegis/CURRICULUM_COMPLETION_LEDGER.json",
+    "docs/aegis/MATH_VALIDATION_REPORT.json",
+    "docs/aegis/PROJECT_AEGIS_V1_REPORT.md",
+    "docs/aegis/READER_VALIDATION_REPORT.json",
+    "docs/aegis/SOURCE_EXCEPTION_REGISTER.json",
+    "docs/aegis/TAMIL_VALIDATION_REPORT.json",
+    "docs/aegis/VIDEO_PRIORITY_BACKLOG.json",
+    "docs/exam-intelligence/g10-practice/textbook/reconcile.cjs",
+    "site/data/frontier-exercise-hints.js",
+    "site/data/g10-ch8-concepts.js",
+    "site/data/g9-clear-math.js",
+    "site/data/problem-difficulty.js",
+    "site/data/project-status.json",
+    "site/data/textbook-exercises/g10-ch3-algebra-tamil.js",
+    "site/data/textbook-exercises/g10-ch3-ex3-13-complete-en.js",
+    "site/data/textbook-exercises/g10-ch4-unit.js",
+    "site/data/textbook-exercises/g10-ch5-ex5-5-en.js",
+    "site/data/textbook-exercises/g10-ch8-ex8-4.js",
+    "site/data/textbook-exercises/g10-ch8-ex8-5.js",
+    "site/data/textbook-exercises/g10-geometry-worked-tamil.js",
+    "site/data/textbook-exercises/g9-ch6-frontier-2025.js",
+    "site/data/textbook-fidelity/aegis-2025-source-clarifications.json",
+    "site/data/why-step-g9.js",
+    "site/service-worker.js",
+    "site/tools/aegis/build_ledger.cjs",
+    "site/tools/aegis/check_reader.cjs",
+    "site/tools/aegis/check_tamil.cjs",
+    "site/tools/aegis/verify_math.py",
+    "site/tools/audit_hint_intelligence.cjs",
+    "site/tools/build_hint_intelligence.cjs",
+    "site/tools/build_project_status.cjs",
+    "site/tools/bulk/trace_g10_inventory.cjs",
+    "site/tools/g9_ex56_hints.cjs",
+    "site/tools/test_g10_ch3_final_release.cjs",
+    "site/tools/test_g10_ch8_ex8_4.cjs",
+    "site/tools/test_g10_ch8_ex8_5.cjs",
+    "site/tools/test_g10_geometry_completion.cjs",
+    "site/tools/test_g9_ch5_complete.cjs",
+    "site/tools/test_g9_clear_math.cjs",
+    "site/tools/test_g9_ex6_5_q5_q6.cjs",
+    "site/tools/test_hint_intelligence.cjs",
+    "site/tools/test_hint_intelligence_browser.py",
+    "site/tools/test_project_status.cjs",
+    "site/tools/test_standard_solutions.cjs",
+    "site/tools/test_trig_domain_adversarial.cjs",
+    "docs/aegis/RESUME_CHECKPOINT.json"
+  ],
+  "verifiedCorrectionBatches": [
+    "Eight source-held textbook routes in both languages",
+    "Grade 10 Exercise 3.13 Q4 domain and degenerate cases",
+    "Grade 10 Exercise 5.5 Q12 exact intercept and rounded choice",
+    "Grade 9 Exercise 5.6 question-specific hints",
+    "Grade 10 probability containment explanation"
+  ],
+  "outstandingDefects": [
+    "33 tasks retain at least one source hold",
+    "Independent Tamil editorial review pending",
+    "231 DiagramGuard rendered instances carry label or stroke flags requiring visual adjudication"
+  ],
+  "testsExecuted": [
+    {
+      "command": "CHROMIUM_PATH=/usr/bin/chromium node site/tools/aegis/check_reader.cjs",
+      "result": "96 checks passed"
+    },
+    {
+      "command": "node site/tools/aegis/build_ledger.cjs --check",
+      "result": "1782 task records and 33 source exceptions passed"
+    },
+    {
+      "command": "python site/tools/aegis/verify_math.py",
+      "result": "Ten independent derivation checks passed"
+    },
+    {
+      "command": "PYTHONPATH=site/tools uv run --no-project --with pytest==9.0.2 --with sympy==1.14.0 python -m pytest -q site/tools/mathguard/tests",
+      "result": "59 passed in isolated TRACE worktree"
+    },
+    {
+      "command": "node site/tools/aegis/check_tamil.cjs /workspace/scratch/aegis-tamil-baseline",
+      "result": "10 of 10 original grammar mutations flagged, 12 of 12 separate cases passed"
+    },
+    {
+      "command": "CHROMIUM_PATH=/usr/bin/chromium node site/tools/test_exam_papers_browser.cjs",
+      "result": "Passed six widths and accessibility/recovery checks"
+    },
+    {
+      "command": "CHROMIUM_PATH=/usr/bin/chromium node site/tools/test_project_spotlight_browser.cjs",
+      "result": "Passed responsive and playback checks"
+    },
+    {
+      "command": "node site/tools/audit_diagramguard_concepts.cjs",
+      "result": "310 localized concept routes, 0 missing, 0 boundary flags, 0 horizontal clipping flags"
+    }
+  ],
+  "release": {
+    "state": "candidate-pending-required-gates",
+    "productionRevision": "a4971e31d0b5e12991a12641eae23ee4b85c379a",
+    "androidBuildRequested": false
+  },
+  "resumeCommands": [
+    "git fetch origin main codex/project-aegis-v1",
+    "git switch codex/project-aegis-v1",
+    "git status --short --branch",
+    "node site/tools/aegis/build_ledger.cjs --check",
+    "npm test",
+    "CHROMIUM_PATH=/usr/bin/chromium npm run test:browser",
+    "CHROMIUM_PATH=/usr/bin/chromium node site/tools/aegis/check_reader.cjs",
+    "gh pr checks --watch",
+    "gh run list --branch main --workflow cloudflare-direct.yml",
+    "AEGIS_READER_URL=https://samacheermaths.in/site/index.html CHROMIUM_PATH=/usr/bin/chromium node site/tools/aegis/check_reader.cjs"
+  ]
+}
