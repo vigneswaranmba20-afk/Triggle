@@ -430,6 +430,7 @@ async function checkFilters(page, url, expected) {
         if (width === 390) {
           await page.goto(url + '?lang=en');
           await page.getByRole('link', { name: 'Practise by Chapter' }).click();
+          await page.locator('.discover-chapter').first().waitFor();
           assert.equal(await page.locator('.discover-chapter').count(), 8);
           for (const locale of ['en', 'ta']) {
             const actual = [];
@@ -446,6 +447,7 @@ async function checkFilters(page, url, expected) {
           }
           await page.goto(url + '?lang=en&view=chapters&chapter=1');
           await page.getByRole('link', { name: 'All chapters', exact: true }).first().click();
+          await page.locator('.discover-chapter').first().waitFor();
           assert.equal(await page.locator('.discover-chapter').count(), 8);
           assert.equal(new URL(page.url()).searchParams.has('chapter'), false);
           await checkHome(page, 'en');
