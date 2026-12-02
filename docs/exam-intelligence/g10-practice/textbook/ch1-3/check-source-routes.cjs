@@ -42,6 +42,10 @@ const {items} = require('../../../../../site/data/textbook-fidelity/g10-practice
           assert.match(routed.answer.replaceAll(',', ''), /174760/);
           if (language === 'ta') assert.doesNotMatch(routed.steps, /Total postage cost|letters|Rs\./);
         }
+        if (item.id === 'c10-2-ex2-3-q10') {
+          assert.match(routed.shown, language === 'en' ? /British Airlines/ : /பிரிட்டிஷ் ஏர்லைன்ஸ்/);
+          assert.match(routed.answer, language === 'en' ? /Monday, 6:00 a.m./ : /திங்கட்கிழமை காலை 6 மணி/);
+        }
         if (item.workedAnswer) {
           const n = item.questionNumber;
           assert.ok(routed.answer.replace(/\s/g,'').includes(item.workedAnswer), item.id);
@@ -58,6 +62,6 @@ const {items} = require('../../../../../site/data/textbook-fidelity/g10-practice
         assert.equal(await page.locator('#lessonCard [data-math-error]').count(), 0);
       }
     }
-    console.log('Passed bilingual source, rendering and mathematical checks for Ex 1.3 Q4, Ex 2.8 Q8, Ex 2.10 Q3/Q5/Q10.');
+    console.log('Passed bilingual source, rendering and mathematical checks for Ex 1.3 Q4, Ex 2.3 Q10, Ex 2.8 Q8, Ex 2.10 Q3/Q5/Q10.');
   } finally { await browser.close(); await app?.close(); }
 })().catch(error => { console.error(error); process.exitCode = 1; });

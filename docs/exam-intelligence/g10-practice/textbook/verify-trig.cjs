@@ -50,7 +50,15 @@ const groups=[
       assert.equal(reasons.length,3);assert.match(reasons[2],lang==='ta'?/கட்டுப்பாடு/:/no restriction/);
       assert.match(reasons[1],lang==='ta'?/பூச்சியமற்றவை/:/nonzero/);
       assert.equal(await page.locator('#stepsList .katex-error').count(),0);
+      for(const part of ['i','ii']){
+        await page.goto(url('c10-6-unit-q7-'+part));
+        await page.locator(lang==='ta'?'#langTa':'#langEn').click();
+        const bearing=await page.locator('.step-reason').allTextContents();
+        assert.match(bearing[1],lang==='ta'?/வினா குறிப்பிடவில்லை/:/omits the reference axis/);
+        assert.match(bearing[1],/17.21/);
+        assert.match(bearing[1],/24.58/);
+      }
     }
-    console.log('PASS 16 Grade 10 Tamil inline/expanded figure descriptions and focus return, two bilingual saved routes, and both versions of Unit 6 Q3.');
+    console.log('PASS 16 Grade 10 Tamil inline/expanded figure descriptions and focus return, two bilingual saved routes, and both versions of the Unit 6 Q3 and Q7 conditional reasoning.');
   } finally {await browser.close();await local?.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});

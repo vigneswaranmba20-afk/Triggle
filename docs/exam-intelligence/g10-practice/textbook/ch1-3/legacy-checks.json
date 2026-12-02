@@ -1,97 +1,78 @@
 [
   {
     "command": "node site/tools/test_grade10_ch1_complete.cjs",
-    "exitCode": 0,
-    "output": "PASS Grade 10 Chapter 1: 69 numbered questions, 74 individual app records, 7 exercise groups, 3 figures.\n"
+    "exitCode": 0
   },
   {
     "command": "node site/tools/test_g10_ch1_chatgpt_math.cjs",
-    "exitCode": 0,
-    "output": "PASS 74 complete Class 10 Chapter 1 question parts, 259 unmodified steps, 517 valid KaTeX formulas, 40 real fractions, source hash unchanged, semantic MathML and offline cache.\n"
+    "exitCode": 0
   },
   {
     "command": "node docs/curriculum/grade-10/ex2-2-independent-arithmetic-checks.cjs",
-    "exitCode": 0,
-    "output": "{\"exercise\":\"2.2\",\"checked\":9,\"questionIds\":[\"Q1\",\"Q2\",\"Q3\",\"Q4\",\"Q5\",\"Q6\",\"Q7\",\"Q8\",\"Q9\"],\"passed\":true,\"q8EditorialCaveat\":\"Literal minimum 7; intended nontrivial answer 3647\"}\n"
+    "exitCode": 0
   },
   {
     "command": "node site/tools/test_g10_ch2_ex2_2_release.cjs",
-    "exitCode": 0,
-    "output": "PASS Grade 10 Exercise 2.2 release: nine source-checked records, Q8 disclosed without hiding literal minimum, navigation/offline/cache ready, no false complete claim\n"
+    "exitCode": 0
   },
   {
     "command": "node site/tools/test_g10_ch2_ex2_3_modular.cjs",
-    "exitCode": 0,
-    "output": "PASS Grade 10 Exercise 2.3: ten source-linked records, 6 numbered questions, integer arithmetic, 100 exponent checks, notation, navigation.\n"
+    "exitCode": 0
   },
   {
     "command": "node site/tools/test_g10_ch2_ex2_4_staging.cjs",
-    "exitCode": 0,
-    "output": "PASS source-checked Grade 10 Ex 2.4 integrated Q2–Q6: ten accurate parts, full math, source provenance and offline loaded.\n"
+    "exitCode": 0
   },
   {
     "command": "node site/tools/test_g10_ch2_unit_and_ex31_release.cjs",
-    "exitCode": 0,
-    "output": "PASS Grade 10 Ch 2 Ex 2.10 (15/15), Unit Ex 2 (12/12), Ch 3 Ex 3.1 (9/9) and TRACE inventory (654/664 questions, 921/932 tasks; Ch 1 & Ch 2 100% complete)\n"
+    "exitCode": 0
   },
   {
     "command": "python docs/curriculum/grade-10/tests/verify_algebra_source.py",
-    "exitCode": 0,
-    "output": "- y)*(k*x + y)*(k*y + x)\",\n  \"3.unit/5/whole\": \"x**2 + 2*x + 1\",\n  \"3.unit/6/i\": \"x^a - 2 on the domain of x^a\",\n  \"3.unit/6/ii\": \"5/2 - x\",\n  \"3.unit/7/whole\": \"(p+q+r)^2/(2qr), pqr(q+r)(q+r-p) ≠ 0\",\n  \"3.unit/8/whole\": \"(11, 22, 33)\",\n  \"3.unit/9/whole\": \"17*x**2 - 18*x + 19\",\n  \"3.unit/10/whole\": \"3\",\n  \"3.unit/11/whole\": \"14\",\n  \"3.unit/12/whole\": \"(120, 40)\",\n  \"3.unit/13/whole\": \"14\",\n  \"3.unit/14/whole\": \"25\",\n  \"3.unit/15/i\": \"x**2 - 6*x + 11\",\n  \"3.unit/15/ii\": \"x**2 - 2*x/3 + 1/3\",\n  \"3.unit/16/whole\": \"(3, 9/4)\",\n  \"3.unit/17/i\": \"[[750, 1500, 2250], [3750, 2250, 750]]\",\n  \"3.unit/17/ii\": \"[[8000, 16000, 24000], [40000, 24000, 8000]]\",\n  \"3.unit/18/whole\": \"sin θ if sin θ ≠ 0; all real x otherwise\",\n  \"3.unit/19/whole\": \"(8, 4)\",\n  \"3.unit/20/whole\": \"[[122, 71], [-58, -34]]\"\n}\n"
+    "exitCode": 0
   },
   {
     "command": "node site/tools/test_g10_ch2_ex2_5_release.cjs",
-    "exitCode": 0,
-    "output": "PASS English Exercise 2.5 has 21 of 21 source-audited tasks, six new unique parts, correct arithmetic and offline import; Tamil pending\n"
+    "exitCode": 0
   },
   {
     "command": "node site/tools/test_g10_ch2_ex2_6_release.cjs",
-    "exitCode": 0,
-    "output": "PASS English Exercise 2.6 has 13 student records covering all 16 of 16 source-audited tasks across 12 questions, five new unique parts, verified arithmetic/identities and offline import; Tamil pending\n"
+    "exitCode": 0
   },
   {
     "command": "node site/tools/test_g10_ch2_ex2_7_release.cjs",
-    "exitCode": 0,
-    "output": "PASS English Exercise 2.7 has 19 student records covering all 19 of 19 source-audited tasks across 12 questions, six new unique parts, verified GP arithmetic/identities and offline import; Tamil pending\n"
+    "exitCode": 0
   },
   {
     "command": "node site/tools/test_g10_ch2_ex2_8_release.cjs",
-    "exitCode": 0,
-    "output": "PASS English Exercise 2.8 has 12 student records covering all 13 of 13 source-audited tasks across 10 questions, seven new unique parts, verified GP sum/telescoping arithmetic and offline import; Tamil pending\n"
+    "exitCode": 0
   },
   {
     "command": "node site/tools/test_g10_ch2_ex2_9_release.cjs",
-    "exitCode": 0,
-    "output": "PASS English Exercise 2.9 has 14 student records covering all 14 of 14 source-audited tasks across 7 questions, nine new unique parts, verified special-series arithmetic/identities and offline import; Tamil pending\n"
+    "exitCode": 0
   },
   {
     "command": "node site/tools/test_g10_ch3_final_release.cjs",
-    "exitCode": 0,
-    "output": "PASS Grade 10 Algebra: 97 registered and reviewed bilingual tasks, 13 graphs, 19 MCQs, one source quarantine.\n"
+    "exitCode": 0
   },
   {
     "command": "node site/tools/test_g10_ch3_ex313_to_314_release.cjs",
-    "exitCode": 0,
-    "output": "PASS Grade 10 Ch 3 Exercises 3.13–3.14 release gate: 23/23 tasks across 11 numbered questions verified (KaTeX, source audit, no implication symbols, math identities, duplicate guards, and TRACE inventory 654/664 questions, 921/932 tasks).\n"
+    "exitCode": 0
   },
   {
     "command": "node site/tools/test_g10_ch3_ex32_to_36_release.cjs",
-    "exitCode": 0,
-    "output": "PASS Grade 10 Ch 3 Exercises 3.2–3.6 release gate: 49/49 tasks across 21 numbered questions verified (KaTeX, source audit, math identities, duplicate guards, and TRACE inventory 654/664 questions, 921/932 tasks).\n"
+    "exitCode": 0
   },
   {
     "command": "node site/tools/test_g10_ch3_ex310_to_312_release.cjs",
-    "exitCode": 0,
-    "output": "PASS Grade 10 Ch 3 Exercises 3.10–3.12 release gate: 22/22 tasks across 14 numbered questions verified (KaTeX, source audit, 5 SVGs, math identities, duplicate guards, and TRACE inventory 654/664 questions, 921/932 tasks).\n"
+    "exitCode": 0
   },
   {
     "command": "node site/tools/test_g10_ch3_ex315_release.cjs",
-    "exitCode": 0,
-    "output": "PASS G10 Ex 3.15 release: 6 printed questions, 12 EN+TA parts, 6 distinct graphs, 3 bilingual tables, KaTeX & numerical checks\n"
+    "exitCode": 0
   },
   {
     "command": "node site/tools/test_g10_ch3_ex37_to_39_release.cjs",
-    "exitCode": 0,
-    "output": "PASS Grade 10 Ch 3 Exercises 3.7–3.9 release gate: 23/23 tasks across 7 numbered questions verified (KaTeX, source audit, math identities, duplicate guards, and TRACE inventory 654/664 questions, 921/932 tasks).\n"
+    "exitCode": 0
   }
 ]

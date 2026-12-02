@@ -36,6 +36,19 @@ The original 138 IDs cover 151 atomic tasks. The two earlier papers contribute 9
 
 Both user-supplied 2025 editions matched their registered SHA-256 digests. The audit enumerated the 664 printed numbers in 69 sections from the books before comparing them with the reader. The [textbook report](textbook/README.md), [task ledger](textbook/source-tasks.jsonl), and [summary](textbook/summary.json) record the task recount, per-language coverage, canonical IDs, known source contradictions and verification limits. All 97 existing concept stages were exercised in both languages. The [concept audit](textbook/concepts/coverage.json) maps 56 top-level textbook sections and verifies the stages and their exercise destinations.
 
+The verified textbook total is **918/939 in English and 914/939 in Tamil**. Worked content renders for 933/939 in each language. These totals reflect the same 939 printed tasks in both editions. The [source exceptions](textbook/SOURCE_EXCEPTIONS.md) identify the questions, media and reasons that account for the difference. The six tasks without a working route are 3.20 Q11, Unit 4 Q6(i), Q6(ii) and Q10, 8.4 Q1 and 8.5 Q11. The English statement of 3.20 Q11 is independently solvable. The current reader omits that record in both media because the Tamil premise differs.
+
+| Chapter | Printed textbook tasks | Verified English | Verified Tamil |
+|---|---:|---:|---:|
+| 1 | 132 | 131 | 131 |
+| 2 | 161 | 158 | 157 |
+| 3 | 236 | 234 | 234 |
+| 4 | 88 | 83 | 83 |
+| 5 | 97 | 94 | 94 |
+| 6 | 69 | 64 | 62 |
+| 7 | 62 | 62 | 62 |
+| 8 | 94 | 92 | 91 |
+
 ## Release checks and restart point
 
 [Browser verification and screenshots](qa/README.md) cover both languages, every exam ID, source links, disclosure and filter history, accessible controls, retry, font fallback, rendering and cache upgrade. These are Chromium and release-build observations. The protected GitHub workflow additionally runs its configured browser partitions and Grade 12 access checks. Android regression uses the bundled web application. The installed Android release excludes the exam module. The website does not distribute a replacement Android bundle.

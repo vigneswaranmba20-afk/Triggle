@@ -165,6 +165,48 @@ for text in [current("8")["answer"],current("8")["answerTa"]]:
     assert list(map(int,re.findall(r"\d+",text)))==[apple,banana]
 record("8","recover weights from two costs, double unit price, total weight",[int(apple),int(banana)])
 
+# Check the restrictions as sets: compare square-free products of every excluded
+# factor. Include the numerator of a fraction used as a divisor. Globally positive
+# factors such as x² + 2 and 4x² + 1 have no real roots.
+domain_cases = {
+    "3.4": {
+        "1-i":x**2+x, "1-ii":x**2-4*x+4, "1-iii":x**3+8*x**2-9*x,
+        "1-iv":2*p**3-24*p**2+64*p,
+    },
+    "3.5": {
+        "1-i":2*z**2*20*y**4, "1-ii":(p-7)*(p-3)**2, "1-iii":(4*t-8)*10*t,
+        "2-i":(3*x+4*y)*(2*x**2+3*x-20),
+        "2-ii":(3*x**2+9*x*y+6*y**2)*(x**2-y**2),
+        "3-i":(2*a**2+7*a+6)*(-5*a**2-35*a-50)*(a**2+6*a+5),
+        "3-ii":(b**2+4*b+4)*(b**2-5*b-14)*(b**2-49),
+        "3-iii":4*y*12*y**2*(x**2-x-6),
+        "3-iv":3*t*(2*t**2+4*t)*(3*t**2+2*t-8),
+        "4":(3*a**2-3)*(2*a**2-2*a-4)*(a**2+2*a-8),
+    },
+    "3.6": {
+        "1-i":x-2,"1-ii":(x+3)*(x-2),"1-iii":(x-y)*(y-x),
+        "2-i":x-4,"2-ii":(x**2-1)*(x-1),"4":x+2,
+        "5":(2*x-1)*(2*x+1)*x,"6":x*(x+1),
+    },
+}
+for section, cases in domain_cases.items():
+    for key, denominators in cases.items():
+        row=current(key)
+        restrictions=re.search(r"([^.]*(?:≠)[^.]*)\.$", row["steps"][0]["en"])[1]
+        conditions=restrictions.split("require")[-1].lstrip("s ")
+        assert conditions in row["steps"][0]["ta"], row["id"]
+        originally_excluded=s.prod([factor for factor, exponent in s.factor_list(denominators)[1]])
+        excluded=s.Integer(1)
+        for clause in conditions.split(", "):
+            if "≠" in clause:
+                lhs,rhs=clause.split("≠")
+            else:
+                rhs=clause
+            excluded *= from_answer(lhs.strip())-from_answer(rhs.strip())
+        ratio=s.cancel(excluded/originally_excluded)
+        assert ratio!=0 and not ratio.free_symbols, (row["id"],ratio)
+        proofs[row["id"]]["domain"]=conditions
+
 assert set(proofs)=={task["id"] for task in source["tasks"]}
 for task in source["tasks"]:
     row=records[task["id"]]

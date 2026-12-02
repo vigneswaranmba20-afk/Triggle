@@ -539,12 +539,12 @@ const entries = [
     "kind": "textbook",
     "edition": "2025",
     "source": "https://drive.google.com/file/d/13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of/view",
-    "reference": "TN SCERT Standard Ten Mathematics, revised 2025, Exercise 4.3 Q6. English p. 188 (PDF p. 194); Tamil p. 194 (PDF p. 200).",
+    "reference": "TN SCERT Standard Ten Mathematics, revised 2025, Exercise 4.3 Q6. English p. 187 (PDF p. 193); Tamil p. 194 (PDF p. 200).",
     "translationReview": "pending",
     "sourceFidelity": {
       "status": "text-and-answer-key-checked",
       "sourcePdfPage": {
-        "en": 194,
+        "en": 193,
         "ta": 200
       }
     }

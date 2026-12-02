@@ -2122,6 +2122,1818 @@
           "mathErrors": 0
         }
       }
+    },
+    {
+      "id": "c10-4-ex4-1-q1-i",
+      "englishPdfPage": 176,
+      "tamilPdfPage": 181,
+      "classification": "verified",
+      "independentCheck": "The sides at A give AD/AB=3/8 and AE/AC=4/11. Cross-products 33 and 32 differ. The reversed correspondence likewise fails. The panel has no x label.",
+      "figure": "ex4-1-q1-i.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-1-q1-ii",
+      "englishPdfPage": 176,
+      "tamilPdfPage": 181,
+      "classification": "verified",
+      "independentCheck": "The interior angle at Q along QC is 180°−110°=70°, equal to angle B. The smaller triangle has half the base and therefore half of AB, giving PQ=2.5.",
+      "figure": "ex4-1-q1-ii.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-1-q2",
+      "englishPdfPage": 176,
+      "tamilPdfPage": 181,
+      "classification": "verified",
+      "independentCheck": "Similar reflection triangles yield H/6.6=1.25/2.5, giving 3.3 m.",
+      "figure": "ex4-1-q2.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-1-q3",
+      "englishPdfPage": 176,
+      "tamilPdfPage": 181,
+      "classification": "verified",
+      "independentCheck": "Convert 400 cm to 4 m before using H/28=6/4, so H=42 m.",
+      "figure": "ex4-1-q3.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-1-q4",
+      "englishPdfPage": 176,
+      "tamilPdfPage": 181,
+      "classification": "verified",
+      "independentCheck": "The right angles put P and S on the circle with diameter QR. Chords PR and SQ cross at T, giving PT·TR=ST·TQ.",
+      "figure": "ex4-1-q4.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-1-q5",
+      "englishPdfPage": 176,
+      "tamilPdfPage": 182,
+      "classification": "verified",
+      "independentCheck": "The large triangle has sides 5,12,13. By AA the smaller triangle has corresponding hypotenuse AD=3. Thus AE=15/13 and DE=36/13.",
+      "figure": "ex4-1-q5.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-1-q6",
+      "englishPdfPage": 176,
+      "tamilPdfPage": 182,
+      "classification": "verified",
+      "independentCheck": "The corresponding sides BC and PQ have scale ratio 2. Hence CA=2×2.8=5.6 and AQ=6.5/2=3.25.",
+      "figure": "ex4-1-q6.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-1-q7-i",
+      "englishPdfPage": 177,
+      "tamilPdfPage": 182,
+      "classification": "verified",
+      "independentCheck": "Both triangles are right-angled at the first named vertex. LO follows LM and OP is parallel to MQ, so ∠LOP=∠QMO, giving AA.",
+      "figure": "ex4-1-q7.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-1-q7-ii",
+      "englishPdfPage": 177,
+      "tamilPdfPage": 182,
+      "classification": "verified",
+      "independentCheck": "Right angles at L and R correspond. Since PL follows NL and PO parallels NR, ∠LPO=∠RNP, giving AA.",
+      "figure": "ex4-1-q7.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-1-q7-iii",
+      "englishPdfPage": 177,
+      "tamilPdfPage": 182,
+      "classification": "verified",
+      "independentCheck": "The ordered similarities in (i) and (ii) give QMO∼RPN by transitivity, with Q↔R, M↔P, O↔N.",
+      "figure": "ex4-1-q7.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-1-q7-iv",
+      "englishPdfPage": 177,
+      "tamilPdfPage": 182,
+      "classification": "verified",
+      "independentCheck": "From QMO∼RPN, MQ/PR=QO/RN. Thus MQ·RN=PR·QO=QR² by the equal square sides.",
+      "figure": "ex4-1-q7.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-1-q8",
+      "englishPdfPage": 177,
+      "tamilPdfPage": 182,
+      "classification": "verified",
+      "independentCheck": "Ratios of corresponding lengths are the square roots of area ratios. EF=2.1×4/3=2.8 cm.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-1-q9",
+      "englishPdfPage": 177,
+      "tamilPdfPage": 182,
+      "classification": "verified",
+      "independentCheck": "With the ground length normalized to 1, the descending and ascending line heights are 6(1-x) and 3x. They coincide at x=2/3, height 2 m.",
+      "figure": "ex4-1-q9.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-1-q10",
+      "englishPdfPage": 177,
+      "tamilPdfPage": 182,
+      "classification": "verified",
+      "independentCheck": "Divide an auxiliary ray into three equal steps. The parallel through the second mark scales both sides of PQR about Q by 2/3; the SVG vertex distances obey that ratio.",
+      "figure": "ex4-1-q10.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-1-q11",
+      "englishPdfPage": 177,
+      "tamilPdfPage": 182,
+      "classification": "verified",
+      "independentCheck": "The parallel through the fourth of five equal auxiliary steps scales LMN about M by 4/5; the SVG distances obey the ratio.",
+      "figure": "ex4-1-q11.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-1-q12",
+      "englishPdfPage": 177,
+      "tamilPdfPage": 182,
+      "classification": "verified",
+      "independentCheck": "The parallel through the sixth of six equal marks, using the fifth as reference, gives enlargement about B by 6/5 and preserves all angles.",
+      "figure": "ex4-1-q12.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-1-q13",
+      "englishPdfPage": 177,
+      "tamilPdfPage": 182,
+      "classification": "verified",
+      "independentCheck": "The parallel through the seventh auxiliary mark using the third as reference gives scale 7/3 about Q; the SVG distances obey the ratio.",
+      "figure": "ex4-1-q13.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-2-q1-i",
+      "englishPdfPage": 187,
+      "tamilPdfPage": 193,
+      "classification": "verified",
+      "independentCheck": "Cut ratio 3:4 makes AE three sevenths of 15, giving 45/7 cm.",
+      "figure": "ex4-2-q1-i.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-2-q1-ii",
+      "englishPdfPage": 187,
+      "tamilPdfPage": 193,
+      "classification": "verified",
+      "independentCheck": "Cross-multiplication gives (x−1)(2x+1)=0. At -1/2 the lengths are negative; x=1 gives lengths 1,2,1,2.",
+      "figure": "ex4-2-q1-ii.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-2-q2",
+      "englishPdfPage": 188,
+      "tamilPdfPage": 194,
+      "classification": "verified",
+      "independentCheck": "Corresponding cut fractions PD/AD=QC/BC=15/50. Thus AD=60 cm.",
+      "figure": "ex4-2-q2.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-2-q3",
+      "englishPdfPage": 188,
+      "tamilPdfPage": 194,
+      "classification": "verified",
+      "independentCheck": "AD/AB=8/12=AE/AC=12/18. The converse proportionality theorem gives DE parallel to BC.",
+      "figure": "ex4-2-q3.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-2-q4-i",
+      "englishPdfPage": 188,
+      "tamilPdfPage": 194,
+      "classification": "verified",
+      "independentCheck": "The two triangles cut by the parallel lines give AQ/AB=AP/AC=AR/AD.",
+      "figure": "ex4-2-q4.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-2-q4-ii",
+      "englishPdfPage": 188,
+      "tamilPdfPage": 194,
+      "classification": "verified",
+      "independentCheck": "Inverting the equal ratios of part (i) and subtracting 1 gives QB/AQ=DR/AR.",
+      "figure": "ex4-2-q4.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-2-q5",
+      "englishPdfPage": 188,
+      "tamilPdfPage": 194,
+      "classification": "verified",
+      "independentCheck": "Write s for the rhombus side. Its top side is parallel to BC; similarity gives (12−s)/12=s/6. Hence s=4 cm.",
+      "figure": "ex4-2-q5.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-2-q6",
+      "englishPdfPage": 188,
+      "tamilPdfPage": 194,
+      "classification": "verified",
+      "independentCheck": "The parallel lines AB, EF, DC cut both transversals AD and BC proportionally, giving AE/ED=BF/FC.",
+      "figure": "ex4-2-q6.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-2-q7",
+      "englishPdfPage": 188,
+      "tamilPdfPage": 194,
+      "classification": "verified",
+      "independentCheck": "The two pairs of parallel segments give AD/AB=AE/AC=AF/AD. Cross-multiplying gives AD²=AB·AF.",
+      "figure": "ex4-2-q7.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-2-q8-ii",
+      "englishPdfPage": 188,
+      "tamilPdfPage": 194,
+      "classification": "verified",
+      "independentCheck": "Side ratio AB/AC=4/6 agrees with BD/DC=1.6/2.4. The converse angle-bisector theorem applies to this nondegenerate triangle.",
+      "figure": "ex4-2-q8-ii.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-2-q9",
+      "englishPdfPage": 188,
+      "tamilPdfPage": 194,
+      "classification": "verified",
+      "independentCheck": "Write the angle-bisector intersection as (t,t), with the axes on PR and PQ. The hypotenuse has intercept form t/PR+t/PQ=1. Thus ST=t=PR·PQ/(PR+PQ).",
+      "figure": "ex4-2-q9.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-2-q10",
+      "englishPdfPage": 188,
+      "tamilPdfPage": 194,
+      "classification": "verified",
+      "independentCheck": "The angle bisectors give BE/EC=AB/AC=AD/AC=DF/FC. The converse proportionality theorem in triangle CBD then gives EF parallel to BD.",
+      "figure": "ex4-2-q10.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-2-q12",
+      "englishPdfPage": 188,
+      "tamilPdfPage": 194,
+      "classification": "verified",
+      "independentCheck": "The apex lies on the chord-angle circle and the 4.4 cm median circle. With base half-length 2.5 and centre height 2.5 cot 40°, the altitude is (4.4²−2.5²)/(5 cot 40°)≈2.20 cm. This explains the small discrepancy with the printed 2.1 cm measurement.",
+      "figure": "ex4-2-q12.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-2-q13",
+      "englishPdfPage": 188,
+      "tamilPdfPage": 194,
+      "classification": "verified",
+      "independentCheck": "The parallel 4.5 cm above a 6.5 cm chord meets the locus from which it subtends 60°. The rendered triangle's measured altitude and apex angle satisfy both conditions.",
+      "figure": "ex4-2-q13.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-2-q15",
+      "englishPdfPage": 189,
+      "tamilPdfPage": 195,
+      "classification": "verified",
+      "independentCheck": "BD=1.6 and DC=4. Join D to the midpoint of the base's opposite minor arc on the 40° locus. At its second intersection A the equal subarcs give equal angles BAD and DAC.",
+      "figure": "ex4-2-q15.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-2-q16",
+      "englishPdfPage": 189,
+      "tamilPdfPage": 195,
+      "classification": "verified",
+      "independentCheck": "PD=5.2 and DQ=1.6. The line through D and the midpoint of the opposite minor arc cuts the 50° angle locus at R. Equal arcs prove the bisector condition.",
+      "figure": "ex4-2-q16.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-1-to-4-2.json",
+      "mathGate": "test_g10_geometry_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-3-q1",
+      "englishPdfPage": 193,
+      "tamilPdfPage": 199,
+      "classification": "verified",
+      "independentCheck": "The direct distance is √(18²+24²)=30 m.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-3.json",
+      "mathGate": "test_g10_geometry_ex43_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      },
+      "sourceReview": "Current English and Tamil source-page images inspected directly; this supersedes the earlier text-only status in the per-exercise fidelity manifest."
+    },
+    {
+      "id": "c10-4-ex4-3-q2",
+      "englishPdfPage": 193,
+      "tamilPdfPage": 199,
+      "classification": "verified",
+      "independentCheck": "Perpendicular streets of 2 and 1.5 miles total 3.5 miles; the diagonal is 2.5, saving 1 mile.",
+      "figure": "ex4-3-q2.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-3.json",
+      "mathGate": "test_g10_geometry_ex43_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      },
+      "sourceReview": "Current English and Tamil source-page images inspected directly; this supersedes the earlier text-only status in the per-exercise fidelity manifest."
+    },
+    {
+      "id": "c10-4-ex4-3-q3",
+      "englishPdfPage": 193,
+      "tamilPdfPage": 199,
+      "classification": "verified",
+      "independentCheck": "Walking 75 m instead of √(34²+41²) m saves about 21.74 m, or 22 m to the requested nearest metre.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-3.json",
+      "mathGate": "test_g10_geometry_ex43_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      },
+      "sourceReview": "Current English and Tamil source-page images inspected directly; this supersedes the earlier text-only status in the per-exercise fidelity manifest."
+    },
+    {
+      "id": "c10-4-ex4-3-q4",
+      "englishPdfPage": 193,
+      "tamilPdfPage": 199,
+      "classification": "verified",
+      "independentCheck": "Both diagonals equal 13 and the side sum is 17. The positive pair satisfying a²+b²=169 is (12,5).",
+      "figure": "ex4-3-q4.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-3.json",
+      "mathGate": "test_g10_geometry_ex43_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      },
+      "sourceReview": "Current English and Tamil source-page images inspected directly; this supersedes the earlier text-only status in the per-exercise fidelity manifest."
+    },
+    {
+      "id": "c10-4-ex4-3-q5",
+      "englishPdfPage": 193,
+      "tamilPdfPage": 199,
+      "classification": "verified",
+      "independentCheck": "With shortest side s, legs are s and 2s+4 and the hypotenuse is 2s+6. Pythagoras leaves s=10 as the positive root, giving 10,24,26.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-3.json",
+      "mathGate": "test_g10_geometry_ex43_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      },
+      "sourceReview": "Current English and Tamil source-page images inspected directly; this supersedes the earlier text-only status in the per-exercise fidelity manifest."
+    },
+    {
+      "id": "c10-4-ex4-3-q6",
+      "englishPdfPage": 193,
+      "tamilPdfPage": 200,
+      "classification": "verified",
+      "independentCheck": "A 5 m ladder initially has base distance 3; after the move this is 1.4, giving height √(25−1.96)=4.8. It rises by 0.8 m.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-3.json",
+      "mathGate": "test_g10_geometry_ex43_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      },
+      "sourceReview": "Current English and Tamil source-page images inspected directly; this supersedes the earlier text-only status in the per-exercise fidelity manifest."
+    },
+    {
+      "id": "c10-4-ex4-3-q7",
+      "englishPdfPage": 194,
+      "tamilPdfPage": 200,
+      "classification": "verified",
+      "independentCheck": "Set SR=t, QS=3t and PS=h. Then 2(PQ²−PR²)=2[(h²+9t²)−(h²+t²)]=16t²=QR².",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-3.json",
+      "mathGate": "test_g10_geometry_ex43_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      },
+      "sourceReview": "Current English and Tamil source-page images inspected directly; this supersedes the earlier text-only status in the per-exercise fidelity manifest."
+    },
+    {
+      "id": "c10-4-ex4-3-q8",
+      "englishPdfPage": 194,
+      "tamilPdfPage": 200,
+      "classification": "verified",
+      "independentCheck": "For BD=DE=EC=t, AD²=h²+t², AE²=h²+4t² and AC²=h²+9t², so 3AC²+5AD²=8AE².",
+      "figure": "ex4-3-q8.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-3.json",
+      "mathGate": "test_g10_geometry_ex43_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 6,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 6,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      },
+      "sourceReview": "Current English and Tamil source-page images inspected directly; this supersedes the earlier text-only status in the per-exercise fidelity manifest."
+    },
+    {
+      "id": "c10-4-ex4-4-q1",
+      "englishPdfPage": 204,
+      "tamilPdfPage": 211,
+      "classification": "verified",
+      "independentCheck": "The radius is perpendicular to the tangent. √(25²−24²)=7 cm.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-4.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-4-q2",
+      "englishPdfPage": 204,
+      "tamilPdfPage": 211,
+      "classification": "verified",
+      "independentCheck": "The third side is 10, so r=(6+8−10)/2=2 cm.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-4.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-4-q3",
+      "englishPdfPage": 204,
+      "tamilPdfPage": 211,
+      "classification": "verified",
+      "independentCheck": "The semiperimeter is 15. The three pairs of equal tangents give lengths 15−8=7, 15−10=5 and 15−12=3.",
+      "figure": "ex4-4-q3.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-4.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-4-q4",
+      "englishPdfPage": 204,
+      "tamilPdfPage": 211,
+      "classification": "verified",
+      "independentCheck": "OQ is opposite OR, so ∠POQ=60°. With perpendicular OQ and tangent PQ, ∠OPQ=30°.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-4.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-4-q5",
+      "englishPdfPage": 204,
+      "tamilPdfPage": 211,
+      "classification": "verified",
+      "independentCheck": "Radius OB makes 90° with the tangent, giving ∠ABO=25°. The centrally isosceles triangle has angle AOB=130°.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-4.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-4-q6",
+      "englishPdfPage": 204,
+      "tamilPdfPage": 211,
+      "classification": "verified",
+      "independentCheck": "TP is the tangent of length √(13²−5²)=12. ET=8. Similar right triangles give EA=5×8/12=10/3. The symmetry of the tangent pair yields AB=20/3 cm.",
+      "figure": "ex4-4-q6.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-4.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-4-q7",
+      "englishPdfPage": 204,
+      "tamilPdfPage": 211,
+      "classification": "verified",
+      "independentCheck": "Radius to the tangent point bisects the chord; √(6²+8²)=10 cm.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-4.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-4-q8",
+      "englishPdfPage": 204,
+      "tamilPdfPage": 211,
+      "classification": "verified",
+      "independentCheck": "The right triangle of radii has hypotenuse 5 and altitude (3×4)/5. Reflecting that altitude across the line of centres gives common chord 4.8 cm.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-4.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-4-q9",
+      "englishPdfPage": 204,
+      "tamilPdfPage": 211,
+      "classification": "verified",
+      "independentCheck": "The intersection of two internal bisectors is equidistant from all three sides. Being inside the third angle selects its internal bisector as well.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-4.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-4-q10",
+      "englishPdfPage": 204,
+      "tamilPdfPage": 211,
+      "classification": "verified",
+      "independentCheck": "The pictured cevians concur. Ceva gives (5/BF)(3/10)(4/3)=1, hence the missing portion is 2 cm.",
+      "figure": "ex4-4-q10.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-4.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-4-q11",
+      "englishPdfPage": 204,
+      "tamilPdfPage": 211,
+      "classification": "verified",
+      "independentCheck": "At R on the given circle the line perpendicular to PR is tangent; P is the centre and PR=3.4 cm.",
+      "figure": "ex4-4-q11.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-4.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-4-q12",
+      "englishPdfPage": 204,
+      "tamilPdfPage": 211,
+      "classification": "verified",
+      "independentCheck": "After locating P on the 4.5 cm circle, copy the opposite inscribed angle to the appropriate side of the chord through P. The converse alternate-segment theorem gives a tangent.",
+      "figure": "ex4-4-q12.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-4.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-4-q13",
+      "englishPdfPage": 204,
+      "tamilPdfPage": 211,
+      "classification": "verified",
+      "independentCheck": "The circle with diameter OP locates perpendicular tangent radii. Each tangent has length √(10²−5²)=5√3≈8.7 cm.",
+      "figure": "ex4-4-q13.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-4.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-4-q14",
+      "englishPdfPage": 204,
+      "tamilPdfPage": 211,
+      "classification": "verified",
+      "independentCheck": "Using the diameter circle on OP, each tangent length is √(11²−4²)=√105≈10.247 cm, or 10.2 cm to one decimal. The appendix's ruler estimate is 10.3 cm.",
+      "figure": "ex4-4-q14.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-4.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-4-q15",
+      "englishPdfPage": 204,
+      "tamilPdfPage": 212,
+      "classification": "verified",
+      "independentCheck": "The diameter 6 gives radius 3. A point 5 cm from the centre has tangent lengths √(5²−3²)=4 cm.",
+      "figure": "ex4-4-q15.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-4.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-4-q16",
+      "englishPdfPage": 205,
+      "tamilPdfPage": 212,
+      "classification": "verified",
+      "independentCheck": "The diameter-circle tangent construction gives √(7.2²−3.6²)=3.6√3≈6.235 cm, or 6.2 cm to one decimal. The appendix gives a 6.3 cm ruler estimate.",
+      "figure": "ex4-4-q16.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-4.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-5-q1",
+      "englishPdfPage": 205,
+      "tamilPdfPage": 212,
+      "classification": "verified",
+      "independentCheck": "Equal ratios AB/DE and BC/FD involve the included angles at B and D. Their equality gives SAS (C).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-5.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-5-q2",
+      "englishPdfPage": 205,
+      "tamilPdfPage": 212,
+      "classification": "verified",
+      "independentCheck": "The third angle is 180°−60°−50°=70° and corresponds to R (B).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-5.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-5-q3",
+      "englishPdfPage": 205,
+      "tamilPdfPage": 212,
+      "classification": "verified",
+      "independentCheck": "The equal legs of the isosceles right triangle are each 5 cm, so the hypotenuse is 5√2 (D).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-5.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-5-q4",
+      "englishPdfPage": 205,
+      "tamilPdfPage": 212,
+      "classification": "verified",
+      "independentCheck": "Linear scale from PST to PQR is (2+3)/2=5/2. Area ratio is 25:4 (A).",
+      "figure": "ex4-5-q4.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-5.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-5-q5",
+      "englishPdfPage": 205,
+      "tamilPdfPage": 212,
+      "classification": "verified",
+      "independentCheck": "Perimeter scale 36/24 multiplies PQ=10 to give AB=15 cm (D).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-5.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-5-q6",
+      "englishPdfPage": 205,
+      "tamilPdfPage": 212,
+      "classification": "verified",
+      "independentCheck": "AE=AC×AD/AB=2.4×2.1/3.6=1.4 cm (A).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-5.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-5-q7",
+      "englishPdfPage": 205,
+      "tamilPdfPage": 212,
+      "classification": "verified",
+      "independentCheck": "The angle bisector theorem gives 8/AC=6/3, so AC=4 (B).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-5.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-5-q8",
+      "englishPdfPage": 205,
+      "tamilPdfPage": 212,
+      "classification": "verified",
+      "independentCheck": "The two small triangles on the altitude are similar, so BD·CD=AD² (C).",
+      "figure": "ex4-5-q8.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-5.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-5-q9",
+      "englishPdfPage": 205,
+      "tamilPdfPage": 212,
+      "classification": "verified",
+      "independentCheck": "Horizontal separation 12 and vertical difference 5 give 13 m (A).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-5.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-5-q10",
+      "englishPdfPage": 205,
+      "tamilPdfPage": 213,
+      "classification": "verified",
+      "independentCheck": "PAQ gives PQ=10. Since 10²+24²=26² the converse Pythagorean theorem gives angle PQR=90° (D).",
+      "figure": "ex4-5-q10.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-5.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-5-q11",
+      "englishPdfPage": 206,
+      "tamilPdfPage": 213,
+      "classification": "verified",
+      "independentCheck": "The radius is perpendicular to the tangent at its point of contact (B).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-5.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 1,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 1,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-5-q12",
+      "englishPdfPage": 206,
+      "tamilPdfPage": 213,
+      "classification": "verified",
+      "independentCheck": "Two tangents arise from the two intersections with the auxiliary diameter circle (B).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-5.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 1,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 1,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-5-q13",
+      "englishPdfPage": 206,
+      "tamilPdfPage": 213,
+      "classification": "verified",
+      "independentCheck": "Two right angles at the tangent points leave 360°−180°−70°=110° at the centre (B).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-ex4-5.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-5-q14",
+      "englishPdfPage": 206,
+      "tamilPdfPage": 213,
+      "classification": "verified",
+      "independentCheck": "Equal tangents give CQ=CP=11. The diagram has B between C and Q, so BQ=11−7=4=BR (D).",
+      "figure": "ex4-5-q14.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-5.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-5-q15",
+      "englishPdfPage": 206,
+      "tamilPdfPage": 213,
+      "classification": "verified",
+      "independentCheck": "The central angle subtended by chord PQ is twice the tangent-chord angle 60°, giving 120° (A).",
+      "figure": "ex4-5-q15.svg",
+      "pairedSourceRecord": "g10-ch4-ex4-5.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-unit-q1-i",
+      "englishPdfPage": 206,
+      "tamilPdfPage": 213,
+      "classification": "verified",
+      "independentCheck": "Triangles AEC and ADB share angle A and each has a right angle at the perpendicular foot. AA gives the ordered similarity.",
+      "figure": "unit-q1.svg",
+      "pairedSourceRecord": "g10-ch4-unit.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-unit-q1-ii",
+      "englishPdfPage": 206,
+      "tamilPdfPage": 213,
+      "classification": "verified",
+      "independentCheck": "In the ordered similarity AEC∼ADB, corresponding hypotenuses AC and AB have the same ratio as CE and DB.",
+      "figure": "unit-q1.svg",
+      "pairedSourceRecord": "g10-ch4-unit.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-unit-q2",
+      "englishPdfPage": 206,
+      "tamilPdfPage": 213,
+      "classification": "verified",
+      "independentCheck": "The crossing of the diagonals in the supplied parallel-sided drawing gives x=6×4/(6+4)=12/5. The remaining transversal section is y=5×4/6=10/3.",
+      "figure": "unit-q2.svg",
+      "pairedSourceRecord": "g10-ch4-unit.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-unit-q3",
+      "englishPdfPage": 206,
+      "tamilPdfPage": 213,
+      "classification": "verified",
+      "independentCheck": "Multiply the three angle-bisector identities AD/DB=AO/BO, BE/EC=BO/CO, CF/FA=CO/AO; the right sides telescope to 1.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-unit.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-unit-q4",
+      "englishPdfPage": 206,
+      "tamilPdfPage": 214,
+      "classification": "verified",
+      "independentCheck": "AD/AB=AE/AC gives DE parallel to BC. The isosceles base angles then show opposite angles BDE and BCE sum to 180°, so B,C,E,D are concyclic.",
+      "figure": "unit-q4.svg",
+      "pairedSourceRecord": "g10-ch4-unit.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-unit-q5",
+      "englishPdfPage": 206,
+      "tamilPdfPage": 214,
+      "classification": "verified",
+      "independentCheck": "In two hours travel distances are 40 and 60 km at right angles. The separation is √5200=20√13 km.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-unit.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-unit-q6-iii",
+      "englishPdfPage": 207,
+      "tamilPdfPage": 214,
+      "classification": "verified",
+      "independentCheck": "With signed E coordinate t relative to the midpoint, b²+c²=2h²+(a/2−t)²+(a/2+t)²=2p²+a²/2 for either foot orientation.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-unit.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-unit-q7",
+      "englishPdfPage": 207,
+      "tamilPdfPage": 214,
+      "classification": "verified",
+      "independentCheck": "Reflected rays give similar triangles, H/20=2/4; the tree is 10 m high.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-unit.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-unit-q8",
+      "englishPdfPage": 207,
+      "tamilPdfPage": 214,
+      "classification": "source-ambiguity-explained",
+      "independentCheck": "Neither source specifies where the light is. A source at height L gives s=8d/(L−8). The displayed 4d/11 is valid under the intended assumption L=30, a point light at the top of the pillar; both working sections state the assumption.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-unit.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-4-unit-q9",
+      "englishPdfPage": 207,
+      "tamilPdfPage": 214,
+      "classification": "verified",
+      "independentCheck": "On the second circle ∠(CA,CD)=∠(BA,BD). On the first circle the tangent-chord theorem gives ∠(PA,t)=∠(BA,BP); corresponding secant lines coincide, so CD is parallel to t.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch4-unit.json",
+      "mathGate": "test_g10_geometry_completion.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
     }
   ]
 }

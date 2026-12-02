@@ -163,6 +163,7 @@
     "c10-3-ex3-4-q1-i": {
       "method": "rational identity on the domain of the source expression",
       "result": "(x - 1)/x",
+      "domain": "x ≠ 0, −1",
       "pdf": {
         "en": 105,
         "ta": 107
@@ -171,6 +172,7 @@
     "c10-3-ex3-4-q1-ii": {
       "method": "rational identity on the domain of the source expression",
       "result": "(x - 9)/(x - 2)",
+      "domain": "x ≠ 2",
       "pdf": {
         "en": 105,
         "ta": 107
@@ -179,6 +181,7 @@
     "c10-3-ex3-4-q1-iii": {
       "method": "rational identity on the domain of the source expression",
       "result": "9/(x - 1)",
+      "domain": "x ≠ 0, −9, 1",
       "pdf": {
         "en": 105,
         "ta": 107
@@ -187,6 +190,7 @@
     "c10-3-ex3-4-q1-iv": {
       "method": "rational identity on the domain of the source expression",
       "result": "(p + 5)/(2*p*(p - 4))",
+      "domain": "p ≠ 0, 4, 8",
       "pdf": {
         "en": 105,
         "ta": 107
@@ -227,6 +231,7 @@
     "c10-3-ex3-5-q1-i": {
       "method": "rational identity on the domain of the source expression",
       "result": "3*x**3*z/(5*y**3)",
+      "domain": "y ≠ 0, z ≠ 0",
       "pdf": {
         "en": 107,
         "ta": 109
@@ -235,6 +240,7 @@
     "c10-3-ex3-5-q1-ii": {
       "method": "rational identity on the domain of the source expression",
       "result": "p + 4",
+      "domain": "p ≠ 7, 3",
       "pdf": {
         "en": 107,
         "ta": 109
@@ -243,6 +249,7 @@
     "c10-3-ex3-5-q1-iii": {
       "method": "rational identity on the domain of the source expression",
       "result": "3*t**2/4",
+      "domain": "t ≠ 0, 2",
       "pdf": {
         "en": 107,
         "ta": 109
@@ -251,6 +258,7 @@
     "c10-3-ex3-5-q2-i": {
       "method": "rational identity on the domain of the source expression",
       "result": "(3*x - 4*y)/(2*x - 5)",
+      "domain": "3x + 4y ≠ 0, x ≠ −4, 5/2",
       "pdf": {
         "en": 107,
         "ta": 109
@@ -259,6 +267,7 @@
     "c10-3-ex3-5-q2-ii": {
       "method": "rational identity on the domain of the source expression",
       "result": "(x**2 + x*y + y**2)/(3*(x + 2*y))",
+      "domain": "x ≠ −y, −2y, y",
       "pdf": {
         "en": 107,
         "ta": 109
@@ -267,6 +276,7 @@
     "c10-3-ex3-5-q3-i": {
       "method": "rational identity on the domain of the source expression",
       "result": "-5",
+      "domain": "a ≠ −2, −3/2, −5, −1",
       "pdf": {
         "en": 107,
         "ta": 109
@@ -275,6 +285,7 @@
     "c10-3-ex3-5-q3-ii": {
       "method": "rational identity on the domain of the source expression",
       "result": "(b - 4)/(b + 2)",
+      "domain": "b ≠ −2, 7, −7",
       "pdf": {
         "en": 107,
         "ta": 109
@@ -283,6 +294,7 @@
     "c10-3-ex3-5-q3-iii": {
       "method": "rational identity on the domain of the source expression",
       "result": "3*y/(x - 3)",
+      "domain": "y ≠ 0, x ≠ −2, 3",
       "pdf": {
         "en": 107,
         "ta": 109
@@ -291,6 +303,7 @@
     "c10-3-ex3-5-q3-iv": {
       "method": "rational identity on the domain of the source expression",
       "result": "4*(2*t - 1)/3",
+      "domain": "t ≠ 0, −2, 4/3",
       "pdf": {
         "en": 107,
         "ta": 109
@@ -299,6 +312,7 @@
     "c10-3-ex3-5-q4": {
       "method": "rational identity on the domain of the source expression",
       "result": "4/9",
+      "domain": "a ≠ −1, 1, 2, −4",
       "pdf": {
         "en": 107,
         "ta": 109
@@ -315,6 +329,7 @@
     "c10-3-ex3-6-q1-i": {
       "method": "rational identity on the domain of the source expression",
       "result": "2*x/(x - 2)",
+      "domain": "x ≠ 2",
       "pdf": {
         "en": 109,
         "ta": 111
@@ -323,6 +338,7 @@
     "c10-3-ex3-6-q1-ii": {
       "method": "rational identity on the domain of the source expression",
       "result": "(2*x**2 + 2*x - 7)/((x - 2)*(x + 3))",
+      "domain": "x ≠ −3, 2",
       "pdf": {
         "en": 109,
         "ta": 111
@@ -331,6 +347,7 @@
     "c10-3-ex3-6-q1-iii": {
       "method": "rational identity on the domain of the source expression",
       "result": "x**2 + x*y + y**2",
+      "domain": "x ≠ y",
       "pdf": {
         "en": 109,
         "ta": 111
@@ -339,6 +356,7 @@
     "c10-3-ex3-6-q2-i": {
       "method": "rational identity on the domain of the source expression",
       "result": "2*(x - 2)/(x - 4)",
+      "domain": "x ≠ 4",
       "pdf": {
         "en": 109,
         "ta": 111
@@ -347,6 +365,7 @@
     "c10-3-ex3-6-q2-ii": {
       "method": "rational identity on the domain of the source expression",
       "result": "-(x - 1)/(x + 1)",
+      "domain": "x ≠ −1, 1",
       "pdf": {
         "en": 109,
         "ta": 111
@@ -363,6 +382,7 @@
     "c10-3-ex3-6-q4": {
       "method": "rational identity on the domain of the source expression",
       "result": "(x + 1)/(x**2 - 2*x + 4)",
+      "domain": "x ≠ −2",
       "pdf": {
         "en": 109,
         "ta": 111
@@ -371,6 +391,7 @@
     "c10-3-ex3-6-q5": {
       "method": "rational identity on the domain of the source expression",
       "result": "(2*x - 1)*(2*x + 1)/(2*(4*x**2 + 1))",
+      "domain": "x ≠ −1/2, 1/2, 0",
       "pdf": {
         "en": 109,
         "ta": 111
@@ -379,6 +400,7 @@
     "c10-3-ex3-6-q6": {
       "method": "identity after explicit A,B substitution",
       "result": "2*(x**2 + 1)/(x*(x + 1)**2)",
+      "domain": "x ≠ −1, 0",
       "pdf": {
         "en": 109,
         "ta": 111

@@ -1,0 +1,500 @@
+{
+  "edition": "TN SCERT 2025 English and Tamil PDFs",
+  "records": {
+    "c10-2-ex2-2-q1": {
+      "pdf": {
+        "en": [
+          52
+        ],
+        "ta": [
+          52
+        ]
+      },
+      "printed": {
+        "en": [
+          46
+        ],
+        "ta": [
+          46
+        ]
+      },
+      "question": {
+        "en": "For what values of natural number n, 4ⁿ can end with the digit 6?",
+        "ta": "n ஓர் இயல் எண் எனில், எந்த n மதிப்புகளுக்கு 4ⁿ ஆனது 6 என்ற இலக்கத்தைக் கொண்டு முடியும்?"
+      },
+      "answer": "n = 2, 4, 6, … (all positive even natural numbers)."
+    },
+    "c10-2-ex2-2-q2": {
+      "pdf": {
+        "en": [
+          52
+        ],
+        "ta": [
+          52
+        ]
+      },
+      "printed": {
+        "en": [
+          46
+        ],
+        "ta": [
+          46
+        ]
+      },
+      "question": {
+        "en": "If m, n are natural numbers, for what values of m, does 2ⁿ × 5ᵐ ends in 5?",
+        "ta": "m மற்றும் n இயல் எண்கள் எனில், எந்த m–யின் மதிப்புகளுக்கு 2ⁿ×5ᵐ என்ற எண் 5 என்ற இலக்கத்தைக் கொண்டு முடியும்?"
+      },
+      "answer": "No positive natural number m; the product always ends in 0."
+    },
+    "c10-2-ex2-2-q3": {
+      "pdf": {
+        "en": [
+          52
+        ],
+        "ta": [
+          52
+        ]
+      },
+      "printed": {
+        "en": [
+          46
+        ],
+        "ta": [
+          46
+        ]
+      },
+      "question": {
+        "en": "Find the HCF of 252525 and 363636.",
+        "ta": "252525 மற்றும் 363636 என்ற எண்களின் மீ.பொ.வ காண்க."
+      },
+      "answer": "10101."
+    },
+    "c10-2-ex2-2-q4": {
+      "pdf": {
+        "en": [
+          52
+        ],
+        "ta": [
+          52
+        ]
+      },
+      "printed": {
+        "en": [
+          46
+        ],
+        "ta": [
+          46
+        ]
+      },
+      "question": {
+        "en": "If 13824 = 2ᵃ × 3ᵇ then find a and b.",
+        "ta": "13824=2ᵃ×3ᵇ எனில், a மற்றும் b –யின் மதிப்பு காண்க."
+      },
+      "answer": "a = 9, b = 3."
+    },
+    "c10-2-ex2-2-q5": {
+      "pdf": {
+        "en": [
+          52
+        ],
+        "ta": [
+          52
+        ]
+      },
+      "printed": {
+        "en": [
+          46
+        ],
+        "ta": [
+          46
+        ]
+      },
+      "question": {
+        "en": "If p₁ˣ¹ × p₂ˣ² × p₃ˣ³ × p₄ˣ⁴ = 113400 where p₁,p₂,p₃,p₄ are primes in ascending order and x₁,x₂,x₃,x₄ are integers, find the value of p₁,p₂,p₃,p₄ and x₁,x₂,x₃,x₄.",
+        "ta": "p₁^(x₁)×p₂^(x₂)×p₃^(x₃)×p₄^(x₄)=113400 இங்கு, p₁, p₂, p₃, p₄ என்பன ஏறு வரிசையில் அமைந்த பகா எண்கள் மற்றும் x₁, x₂, x₃, x₄ என்பன முழுக்கள் எனில், p₁, p₂, p₃, p₄ மற்றும் x₁, x₂, x₃, x₄ ஆகியவற்றின் மதிப்புகளைக் காண்க."
+      },
+      "answer": "p₁ = 2, p₂ = 3, p₃ = 5, p₄ = 7; x₁ = 3, x₂ = 4, x₃ = 2, x₄ = 1."
+    },
+    "c10-2-ex2-2-q6": {
+      "pdf": {
+        "en": [
+          52
+        ],
+        "ta": [
+          53
+        ]
+      },
+      "printed": {
+        "en": [
+          46
+        ],
+        "ta": [
+          47
+        ]
+      },
+      "question": {
+        "en": "Find the LCM and HCF of 408 and 170 by applying the fundamental theorem of arithmetic.",
+        "ta": "அடிப்படை எண்ணியல் தேற்றத்தைப் பயன்படுத்தி 408 மற்றும் 170 என்ற எண்களின் மீ.பொ.ம மற்றும் மீ.பொ.வ காண்க."
+      },
+      "answer": "LCM = 2040; HCF = 34."
+    },
+    "c10-2-ex2-2-q7": {
+      "pdf": {
+        "en": [
+          52
+        ],
+        "ta": [
+          53
+        ]
+      },
+      "printed": {
+        "en": [
+          46
+        ],
+        "ta": [
+          47
+        ]
+      },
+      "question": {
+        "en": "Find the greatest number consisting of 6 digits which is exactly divisible by 24,15,36?",
+        "ta": "24, 15, 36 ஆகிய எண்களால் மீதியின்றி வகுபடும் மிகப்பெரிய ஆறிலக்க எண்ணைக் காண்க."
+      },
+      "answer": "999720."
+    },
+    "c10-2-ex2-2-q8": {
+      "pdf": {
+        "en": [
+          52
+        ],
+        "ta": [
+          53
+        ]
+      },
+      "printed": {
+        "en": [
+          46
+        ],
+        "ta": [
+          47
+        ]
+      },
+      "question": {
+        "en": "What is the smallest number that when divided by three numbers such as 35, 56 and 91 leaves remainder 7 in each case?",
+        "ta": "35, 56 மற்றும் 91 ஆல் வகுக்கும்போது மீதி 7 ஐத் தரக்கூடிய மிகச்சிறிய எண் எது?"
+      },
+      "answer": "Textbook answer: 3647 (smallest with positive quotients). Literally, 7 is the smallest positive number satisfying the printed wording, since zero quotients are allowed."
+    },
+    "c10-2-ex2-2-q9": {
+      "pdf": {
+        "en": [
+          52
+        ],
+        "ta": [
+          53
+        ]
+      },
+      "printed": {
+        "en": [
+          46
+        ],
+        "ta": [
+          47
+        ]
+      },
+      "question": {
+        "en": "Find the least number that is divisible by the first ten natural numbers.",
+        "ta": "முதல் 10 இயல் எண்களால் மீதியின்றி வகுபடக்கூடிய சிறிய எண் எது?"
+      },
+      "answer": "2520."
+    },
+    "c10-3-ex3-1-q1-i": {
+      "pdf": {
+        "en": [
+          98
+        ],
+        "ta": [
+          100
+        ]
+      },
+      "printed": {
+        "en": [
+          92
+        ],
+        "ta": [
+          94
+        ]
+      },
+      "question": {
+        "en": "1. Solve the following system of linear equations in three variables. (i) x + y + z = 5; 2x − y + z = 9; x − 2y + 3z = 16.",
+        "ta": "கீழ்க்காணும் மூன்று மாறிகளில் அமைந்த ஒருங்கமை நேரியல் சமன்பாட்டுத் தொகுப்புகளைத் தீர்க்க. (i) x+y+z=5; 2x−y+z=9; x−2y+3z=16"
+      },
+      "answer": "(x, y, z) = (2, −1, 4)"
+    },
+    "c10-3-ex3-1-q1-ii": {
+      "pdf": {
+        "en": [
+          98
+        ],
+        "ta": [
+          100
+        ]
+      },
+      "printed": {
+        "en": [
+          92
+        ],
+        "ta": [
+          94
+        ]
+      },
+      "question": {
+        "en": "1. Solve the following system of linear equations in three variables. (ii) 1/x − 2/y + 4 = 0; 1/y − 1/z + 1 = 0; 2/z + 3/x = 14.",
+        "ta": "கீழ்க்காணும் மூன்று மாறிகளில் அமைந்த ஒருங்கமை நேரியல் சமன்பாட்டுத் தொகுப்புகளைத் தீர்க்க. (ii) 1/x−2/y+4=0; 1/y−1/z+1=0; 2/z+3/x=14"
+      },
+      "answer": "(x, y, z) = (1/2, 1/3, 1/4)"
+    },
+    "c10-3-ex3-1-q1-iii": {
+      "pdf": {
+        "en": [
+          98
+        ],
+        "ta": [
+          100
+        ]
+      },
+      "printed": {
+        "en": [
+          92
+        ],
+        "ta": [
+          94
+        ]
+      },
+      "question": {
+        "en": "1. Solve the following system of linear equations in three variables. (iii) x + 20 = 3y/2 + 10 = 2z + 5 = 110 − (y + z).",
+        "ta": "கீழ்க்காணும் மூன்று மாறிகளில் அமைந்த ஒருங்கமை நேரியல் சமன்பாட்டுத் தொகுப்புகளைத் தீர்க்க. (iii) x+20=3y/2+10=2z+5=110−(y+z)"
+      },
+      "answer": "(x, y, z) = (35, 30, 25)"
+    },
+    "c10-3-ex3-1-q2-i": {
+      "pdf": {
+        "en": [
+          99
+        ],
+        "ta": [
+          100
+        ]
+      },
+      "printed": {
+        "en": [
+          93
+        ],
+        "ta": [
+          94
+        ]
+      },
+      "question": {
+        "en": "Discuss the nature of solutions of the following system of equations (i) x + 2y − z = 6 ; −3x − 2y + 5z = −12 ; x − 2z = 3",
+        "ta": "கீழ்க்காணும் சமன்பாட்டுத் தொகுப்புகளின் தீர்வுகளின் தன்மையைக் காண்க. (i) x+2y−z=6; −3x−2y+5z=−12; x−2z=3"
+      },
+      "answer": "infinitely many solutions."
+    },
+    "c10-3-ex3-1-q2-ii": {
+      "pdf": {
+        "en": [
+          99
+        ],
+        "ta": [
+          100
+        ]
+      },
+      "printed": {
+        "en": [
+          93
+        ],
+        "ta": [
+          94
+        ]
+      },
+      "question": {
+        "en": "Discuss the nature of solutions of the following system of equations (ii) 2y + z = 3(−x + 1) ; −x + 3y − z = −4 ; 3x + 2y + z = −1/2",
+        "ta": "கீழ்க்காணும் சமன்பாட்டுத் தொகுப்புகளின் தீர்வுகளின் தன்மையைக் காண்க. (ii) 2y+z=3(−x+1); −x+3y−z=−4; 3x+2y+z=−1/2"
+      },
+      "answer": "no solution."
+    },
+    "c10-3-ex3-1-q2-iii": {
+      "pdf": {
+        "en": [
+          99
+        ],
+        "ta": [
+          100
+        ]
+      },
+      "printed": {
+        "en": [
+          93
+        ],
+        "ta": [
+          94
+        ]
+      },
+      "question": {
+        "en": "Discuss the nature of solutions of the following system of equations (iii) (y + z)/4 = (z + x)/3 = (x + y)/2 ; x + y + z = 27",
+        "ta": "கீழ்க்காணும் சமன்பாட்டுத் தொகுப்புகளின் தீர்வுகளின் தன்மையைக் காண்க. (iii) (y+z)/4=(z+x)/3=(x+y)/2; x+y+z=27"
+      },
+      "answer": "unique solution."
+    },
+    "c10-3-ex3-1-q3": {
+      "pdf": {
+        "en": [
+          99
+        ],
+        "ta": [
+          100
+        ]
+      },
+      "printed": {
+        "en": [
+          93
+        ],
+        "ta": [
+          94
+        ]
+      },
+      "question": {
+        "en": "Vani, her father and her grand father have an average age of 53. One-half of her grand father’s age plus one-third of her father’s age plus one fourth of Vani’s age is 65. Four years ago if Vani’s grandfather was four times as old as Vani then how old are they all now ?",
+        "ta": "தாத்தா, தந்தை மற்றும் வாணி ஆகிய மூவரின் சராசரி வயது 53. தாத்தாவின் வயதில் பாதி, தந்தையின் வயதில் மூன்றில் ஒரு பங்கு மற்றும் வாணியின் வயதில் நான்கில் ஒரு பங்கு ஆகியவற்றின் கூடுதல் 65. நான்கு ஆண்டுகளுக்கு முன் தாத்தாவின் வயது வாணியின் வயதைப்போல் நான்கு மடங்கு எனில் மூவரின் தற்போதைய வயதைக் காண்க?"
+      },
+      "answer": "24 years, 51 years, 84 years."
+    },
+    "c10-3-ex3-1-q4": {
+      "pdf": {
+        "en": [
+          99
+        ],
+        "ta": [
+          100
+        ]
+      },
+      "printed": {
+        "en": [
+          93
+        ],
+        "ta": [
+          94
+        ]
+      },
+      "question": {
+        "en": "The sum of the digits of a three-digit number is 11. If the digits are reversed, the new number is 46 more than five times the former number. If the hundreds digit plus twice the tens digit is equal to the units digit, then find the original three digit number ?",
+        "ta": "ஒரு மூவிலக்க எண்ணில், இலக்கங்களின் கூடுதல் 11. இலக்கங்களை இடமிருந்து வலமாக வரிசை மாற்றினால் புதிய எண் பழைய எண்ணின் ஐந்து மடங்கைவிட 46 அதிகம். பத்தாம் இட இலக்கத்தின் இரு மடங்கோடு நூறாம் இட இலக்கத்தைக் கூட்டினால் ஒன்றாம் இட இலக்கம் கிடைக்கும் எனில், அந்த மூவிலக்க எண்ணைக் காண்க."
+      },
+      "answer": "137."
+    },
+    "c10-3-ex3-1-q5": {
+      "pdf": {
+        "en": [
+          99
+        ],
+        "ta": [
+          100
+        ]
+      },
+      "printed": {
+        "en": [
+          93
+        ],
+        "ta": [
+          94
+        ]
+      },
+      "question": {
+        "en": "There are 12 pieces of five, ten and twenty rupee currencies whose total value is ₹105. When first 2 sorts are interchanged in their numbers its value will be increased by ₹20. Find the number of currencies in each sort.",
+        "ta": "ஐந்து, பத்து மற்றும் இருபது ரூபாய் நோட்டுகளின் மொத்த மதிப்பு ₹105 மற்றும் மொத்த நோட்டுகளின் எண்ணிக்கை 12. முதல் இரண்டு வகை நோட்டுகளின் எண்ணிக்கையை இடமாற்றம் செய்தால் முந்தைய மதிப்பை விட ₹20 அதிகரிக்கிறது எனில், எத்தனை ஐந்து, பத்து மற்றும் இருபது ரூபாய் நோட்டுகள் உள்ளன?"
+      },
+      "answer": "7, 3, 2."
+    },
+    "c10-3-ex3-7-q1-i": {
+      "pdf": {
+        "en": [
+          111
+        ],
+        "ta": [
+          113
+        ]
+      },
+      "printed": {
+        "en": [
+          105
+        ],
+        "ta": [
+          107
+        ]
+      },
+      "question": {
+        "en": "1. Find the square root of the following rational expressions.\n(i) (400x⁴y¹²z¹⁶)/(100x⁸y⁴z⁴)",
+        "ta": "பின்வருவனவற்றின் வர்க்கமூலம் காண்க. (i) (400x⁴y¹²z¹⁶)/(100x⁸y⁴z⁴)"
+      },
+      "answer": "2 |y⁴z⁶ / x²|",
+      "originalRestrictions": [
+        "x ≠ 0",
+        "y ≠ 0",
+        "z ≠ 0"
+      ]
+    },
+    "c10-3-ex3-7-q1-ii": {
+      "pdf": {
+        "en": [
+          111
+        ],
+        "ta": [
+          113
+        ]
+      },
+      "printed": {
+        "en": [
+          105
+        ],
+        "ta": [
+          107
+        ]
+      },
+      "question": {
+        "en": "1. Find the square root of the following rational expressions.\n(ii) (7x² + 2√14 x + 2) / (x² − (1/2)x + 1/16)",
+        "ta": "பின்வருவனவற்றின் வர்க்கமூலம் காண்க. (ii) (7x² + 2√14 x + 2) / (x² − (1/2)x + 1/16)"
+      },
+      "answer": "4 |(√7 x + √2)/(4x − 1)|",
+      "originalRestrictions": [
+        "x ≠ 1/4"
+      ]
+    },
+    "c10-3-ex3-7-q1-iii": {
+      "pdf": {
+        "en": [
+          111
+        ],
+        "ta": [
+          113
+        ]
+      },
+      "printed": {
+        "en": [
+          105
+        ],
+        "ta": [
+          107
+        ]
+      },
+      "question": {
+        "en": "1. Find the square root of the following rational expressions.\n(iii) [121(a + b)⁸(x + y)⁸(b − c)⁸] / [81(b − c)⁴(a − b)¹²(b − c)⁴]",
+        "ta": "பின்வருவனவற்றின் வர்க்கமூலம் காண்க. (iii) [121(a + b)⁸(x + y)⁸(b − c)⁸] / [81(b − c)⁴(a − b)¹²(b − c)⁴]"
+      },
+      "answer": "(11/9) |(a + b)⁴(x + y)⁴ / (a − b)⁶|",
+      "originalRestrictions": [
+        "a ≠ b",
+        "b ≠ c"
+      ]
+    }
+  }
+}

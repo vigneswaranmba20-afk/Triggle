@@ -3,7 +3,7 @@
 const fs=require('node:fs');
 const path=require('node:path');
 const {ROOT,loadRuntime}=require('../../../../site/tools/curriculum_bulk.cjs');
-const {reviewReference,statistics,mensuration,lateSequences}=require('./reviewed.cjs');
+const {reviewReference,statistics,mensuration,lateSequences,earlyMath,earlyAlgebra,relations}=require('./reviewed.cjs');
 const source=require('../../../curriculum/grade-10/trace/g10-2025-complete-inventory.json');
 const read=filename=>JSON.parse(fs.readFileSync(filename,'utf8'));
 const numbers=v=>[...new Set([v].flat(Infinity).filter(Number.isInteger))].sort((a,b)=>a-b);
@@ -37,6 +37,7 @@ const holds={
   '2.unit/4':{en:'The printed universal quantifier fails. The equality 107=4q+3 holds only for q=26.'},
   '2.unit/7':{ta:'The printed Tamil sentence equates the constant gap between the sequences to their own common difference, which need not be the same.'},
   '3.13/4':{both:'The claim about distinct roots fails when a=b. In particular, a=b=1 gives a linear equation, and a=b=0 gives an identity.'},
+  '4.unit/8':{both:'The location and height of the light are unspecified. The keyed shadow length assumes a point light at height 30.'},
   '5.2/12':{both:'ABCD in the printed vertex order self-crosses. The four points give the pictured trapezium in order ABDC.'},
   '5.3/11/i':{both:'The source defines the dependent variable as a proportion. Converting it to MB requires a total storage size.'},
   '5.5/12':{both:'The exact y-intercept is 21/8 = 2.625, absent from the four choices. Option A requires rounding.'},
@@ -79,11 +80,11 @@ function report(out,rows,concepts,errors,origin) {
       const available=lang=>recordsForPart.length===1&&['route','question','steps','answer'].every(k=>recordsForPart[0]?.[lang]?.[k])&&!recordsForPart[0]?.[lang]?.mathError;
       const hold=holds[key+'/'+part]??holds[key]??{};
       const baseReason=t.status==='BLOCKED'?t.note:null;
-      const seq=lateSequences.get(key+'/'+part),stats=statistics.get(key+'/'+part), mens=[...ids].map(id=>mensuration.get(id)).find(Boolean);
-      const located=seq?{...seq.pdf,basis:'chapter 2 page checks'}:mens?{...mens.pdf,basis:'chapter 7 page checks'}:stats?{...stats.pdf,basis:'chapter 8 page checks'}:correctedPages[key]?{...correctedPages[key],basis:'page check'}:[...ids].map(id=>locators.get(id)).find(Boolean)??{en:[starts.get(key).en],ta:[starts.get(key).ta],basis:'printed number start; subpart continuation unverified'};
+      const rel=relations.get(key+'/'+part),early=earlyMath.get(key+'/'+part), alg=[...ids].map(id=>earlyAlgebra[id]).find(Boolean),seq=lateSequences.get(key+'/'+part),stats=statistics.get(key+'/'+part), mens=[...ids].map(id=>mensuration.get(id)).find(Boolean);
+      const located=rel?{...rel.pdf,basis:'chapter 1 page checks'}:early?{...early.pdf,basis:'early numbers and algebra page checks'}:alg?{en:[alg.pdf.en],ta:[alg.pdf.ta],basis:'algebra source audit'}:seq?{...seq.pdf,basis:'chapter 2 page checks'}:mens?{...mens.pdf,basis:'chapter 7 page checks'}:stats?{...stats.pdf,basis:'chapter 8 page checks'}:correctedPages[key]?{...correctedPages[key],basis:'page check'}:[...ids].map(id=>locators.get(id)).find(Boolean)??{en:[starts.get(key).en],ta:[starts.get(key).ta],basis:'printed number start; subpart continuation unverified'};
       const pass={};
       for(const lang of ['en','ta']){
-        const reason=baseReason||hold.both||hold[lang];
+        const reason=baseReason||hold.both||hold[lang]||(early?.[lang+'Verified']===false&&early.issue);
         pass[lang]=reason||(!available(lang)?'Rendered question, final answer, complete localized reasons, or route unavailable':null);
       }
       tasks.push({exercise:ex.exercise,chapter:ex.chapter,q:q.question,part,priorParts:prior,ids:[...ids],pdf:located,numberStartsAt:starts.get(key),
