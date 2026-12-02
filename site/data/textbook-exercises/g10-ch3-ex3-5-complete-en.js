@@ -49,14 +49,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Multiply the numerators together and the denominators together, combining powers of identical variables.",
+        "en": "Multiply the numerators together and the denominators together, combining powers of identical variables. The original denominators require y ≠ 0, z ≠ 0.",
         "eq": "[(4 × 6) x^(2+1) y z³] / [(2 × 20) y⁴ z²] = (24x³yz³) / (40y⁴z²)",
         "math": {
           "latex": "\\dfrac{(4\\times 6)x^{2+1}yz^3}{(2\\times 20)y^4z^2}=\\dfrac{24x^3yz^3}{40y^4z^2}",
           "fallback": "[(4 × 6) x^(2+1) y z³] / [(2 × 20) y⁴ z²] = (24x³yz³) / (40y⁴z²)",
           "display": true
         },
-        "ta": "தொகுதிகளை ஒன்றாகவும் பகுதிகளை ஒன்றாகவும் பெருக்குக. ஒரே அடியுள்ள அடுக்குகளைப் பெருக்கும்போது அடுக்கெண்களைக் கூட்டுக."
+        "ta": "தொகுதிகளை ஒன்றாகவும் பகுதிகளை ஒன்றாகவும் பெருக்குக. ஒரே அடியுள்ள அடுக்குகளைப் பெருக்கும்போது அடுக்கெண்களைக் கூட்டுக. மூலக் கோவையின் பகுதிகள் பூச்சியமாகக் கூடாது என்பதால் y ≠ 0, z ≠ 0."
       },
       {
         "en": "Divide the numerical coefficients 24 and 40 by 8, and cancel the common factors y and z² between the numerator and denominator. Therefore, the simplified expression is (3x³z)/(5y³).",
@@ -123,14 +123,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Factorize both quadratic numerators: p² − 10p + 21 = (p − 7)(p − 3) and p² + p − 12 = (p + 4)(p − 3).",
+        "en": "Factorize both quadratic numerators: p² − 10p + 21 = (p − 7)(p − 3) and p² + p − 12 = (p + 4)(p − 3). The original denominators require p ≠ 7, 3.",
         "eq": "[(p − 7)(p − 3)] / (p − 7) × [(p + 4)(p − 3)] / (p − 3)²",
         "math": {
           "latex": "\\dfrac{(p-7)(p-3)}{p-7}\\times\\dfrac{(p+4)(p-3)}{(p-3)^2}",
           "fallback": "[(p − 7)(p − 3)] / (p − 7) × [(p + 4)(p − 3)] / (p − 3)²",
           "display": true
         },
-        "ta": "முதல் தொகுதியை (p − 7)(p − 3) என்றும் இரண்டாவது தொகுதியை (p + 4)(p − 3) என்றும் காரணிப்படுத்துக."
+        "ta": "முதல் தொகுதியை (p − 7)(p − 3) என்றும் இரண்டாவது தொகுதியை (p + 4)(p − 3) என்றும் காரணிப்படுத்துக. மூலக் கோவையின் பகுதிகள் பூச்சியமாகக் கூடாது என்பதால் p ≠ 7, 3."
       },
       {
         "en": "Cancel the common factors (p − 7) and (p − 3)² from the numerator and denominator. Therefore, the simplified expression is p + 4.",
@@ -197,14 +197,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Factor out 4 from the denominator 4t − 8 and factor out 6 from the numerator 6t − 12.",
+        "en": "Factor out 4 from the denominator 4t − 8 and factor out 6 from the numerator 6t − 12. The original denominators require t ≠ 0, 2.",
         "eq": "(5t³)/[4(t − 2)] × [6(t − 2)]/(10t)",
         "math": {
           "latex": "\\dfrac{5t^3}{4(t-2)}\\times\\dfrac{6(t-2)}{10t}",
           "fallback": "(5t³)/[4(t − 2)] × [6(t − 2)]/(10t)",
           "display": true
         },
-        "ta": "4t − 8 இலிருந்து 4 ஐயும் 6t − 12 இலிருந்து 6 ஐயும் பொதுக்காரணியாக வெளியே எடுக்க."
+        "ta": "4t − 8 இலிருந்து 4 ஐயும் 6t − 12 இலிருந்து 6 ஐயும் பொதுக்காரணியாக வெளியே எடுக்க. மூலக் கோவையின் பகுதிகள் பூச்சியமாகக் கூடாது என்பதால் t ≠ 0, 2."
       },
       {
         "en": "Cancel the common factor (t − 2), cancel 5t between 5t³ and 10t, and simplify 6 / (4 × 2) = 3/4. Therefore, the simplified expression is 3t²/4.",
@@ -271,14 +271,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Factorize 9x² − 16y² = (3x)² − (4y)² as (3x + 4y)(3x − 4y), and factorize 2x² + 3x − 20 into (2x − 5)(x + 4).",
+        "en": "Factorize 9x² − 16y² = (3x)² − (4y)² as (3x + 4y)(3x − 4y), and factorize 2x² + 3x − 20 into (2x − 5)(x + 4). The original denominators require 3x + 4y ≠ 0, x ≠ −4, 5/2.",
         "eq": "(x + 4)/(3x + 4y) × [(3x + 4y)(3x − 4y)] / [(2x − 5)(x + 4)]",
         "math": {
           "latex": "\\dfrac{x+4}{3x+4y}\\times\\dfrac{(3x+4y)(3x-4y)}{(2x-5)(x+4)}",
           "fallback": "(x + 4)/(3x + 4y) × [(3x + 4y)(3x − 4y)] / [(2x − 5)(x + 4)]",
           "display": true
         },
-        "ta": "வர்க்கங்களின் வித்தியாசமாக 9x² − 16y² ஐக் காரணிப்படுத்துக. 2x² + 3x − 20 ஐ (2x − 5)(x + 4) என எழுதுக."
+        "ta": "வர்க்கங்களின் வித்தியாசமாக 9x² − 16y² ஐக் காரணிப்படுத்துக. 2x² + 3x − 20 ஐ (2x − 5)(x + 4) என எழுதுக. மூலக் கோவையின் பகுதிகள் பூச்சியமாகக் கூடாது என்பதால் 3x + 4y ≠ 0, x ≠ −4, 5/2."
       },
       {
         "en": "Cancel the common factors (x + 4) and (3x + 4y). Therefore, the simplified expression is (3x − 4y)/(2x − 5).",
@@ -345,14 +345,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Factorize each polynomial: x³ − y³ = (x − y)(x² + xy + y²), 3x² + 9xy + 6y² = 3(x + y)(x + 2y), x² + 2xy + y² = (x + y)², and x² − y² = (x − y)(x + y).",
+        "en": "Factorize each polynomial: x³ − y³ = (x − y)(x² + xy + y²), 3x² + 9xy + 6y² = 3(x + y)(x + 2y), x² + 2xy + y² = (x + y)², and x² − y² = (x − y)(x + y). The original denominators require x ≠ −y, −2y, y.",
         "eq": "[(x − y)(x² + xy + y²)] / [3(x + y)(x + 2y)] × (x + y)² / [(x − y)(x + y)]",
         "math": {
           "latex": "\\dfrac{(x-y)(x^2+xy+y^2)}{3(x+y)(x+2y)}\\times\\dfrac{(x+y)^2}{(x-y)(x+y)}",
           "fallback": "[(x − y)(x² + xy + y²)] / [3(x + y)(x + 2y)] × (x + y)² / [(x − y)(x + y)]",
           "display": true
         },
-        "ta": "கனங்களின் வித்தியாசம், வர்க்கங்களின் வித்தியாசம் ஆகிய முற்றொருமைகளைப் பயன்படுத்தி எல்லாக் கோவைகளையும் காரணிப்படுத்துக. இரண்டாவது தொகுதி (x + y)²."
+        "ta": "கனங்களின் வித்தியாசம், வர்க்கங்களின் வித்தியாசம் ஆகிய முற்றொருமைகளைப் பயன்படுத்தி எல்லாக் கோவைகளையும் காரணிப்படுத்துக. இரண்டாவது தொகுதி (x + y)². மூலக் கோவையின் பகுதிகள் பூச்சியமாகக் கூடாது என்பதால் x ≠ −y, −2y, y."
       },
       {
         "en": "Cancel the common factors (x − y) and (x + y)² from the numerator and denominator. Therefore, the simplified expression is (x² + xy + y²)/[3(x + 2y)].",
@@ -419,14 +419,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Rewrite division by the second fraction as multiplication by its reciprocal, and factorize all four polynomials.",
+        "en": "Rewrite division by the second fraction as multiplication by its reciprocal, and factorize all four polynomials. The original denominators and every expression used as a divisor must be nonzero. This requires a ≠ −2, −3/2, −5, −1.",
         "eq": "[(2a + 3)(a + 1)] / [(2a + 3)(a + 2)] × [−5(a + 5)(a + 2)] / [(a + 5)(a + 1)]",
         "math": {
           "latex": "\\dfrac{(2a+3)(a+1)}{(2a+3)(a+2)}\\times\\dfrac{-5(a+5)(a+2)}{(a+5)(a+1)}",
           "fallback": "[(2a + 3)(a + 1)] / [(2a + 3)(a + 2)] × [−5(a + 5)(a + 2)] / [(a + 5)(a + 1)]",
           "display": true
         },
-        "ta": "இரண்டாவது பின்னத்தின் தலைகீழியால் பெருக்கலாக வகுத்தலை மாற்றுக. பின்னர் நான்கு கோவைகளையும் காரணிப்படுத்துக."
+        "ta": "இரண்டாவது பின்னத்தின் தலைகீழியால் பெருக்கலாக வகுத்தலை மாற்றுக. பின்னர் நான்கு கோவைகளையும் காரணிப்படுத்துக. மூலக் கோவையின் பகுதிகளும் வகுக்கும் கோவைகளும் பூச்சியமாகக் கூடாது. எனவே a ≠ −2, −3/2, −5, −1."
       },
       {
         "en": "Cancel the common factors (2a + 3), (a + 1), (a + 2), and (a + 5). Therefore, the simplified value is −5.",
@@ -493,14 +493,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Convert division into multiplication by the reciprocal and factorize each quadratic expression: b² + 3b − 28 = (b + 7)(b − 4), b² + 4b + 4 = (b + 2)², b² − 5b − 14 = (b − 7)(b + 2), and b² − 49 = (b − 7)(b + 7).",
+        "en": "Convert division into multiplication by the reciprocal and factorize each quadratic expression: b² + 3b − 28 = (b + 7)(b − 4), b² + 4b + 4 = (b + 2)², b² − 5b − 14 = (b − 7)(b + 2), and b² − 49 = (b − 7)(b + 7). The original denominators and every expression used as a divisor must be nonzero. This requires b ≠ −2, 7, −7.",
         "eq": "[(b + 7)(b − 4)] / (b + 2)² × [(b − 7)(b + 2)] / [(b − 7)(b + 7)]",
         "math": {
           "latex": "\\dfrac{(b+7)(b-4)}{(b+2)^2}\\times\\dfrac{(b-7)(b+2)}{(b-7)(b+7)}",
           "fallback": "[(b + 7)(b − 4)] / (b + 2)² × [(b − 7)(b + 2)] / [(b − 7)(b + 7)]",
           "display": true
         },
-        "ta": "இரண்டாவது பின்னத்தின் தலைகீழியால் பெருக்கி, நான்கு இருபடிக் கோவைகளையும் காரணிப்படுத்துக."
+        "ta": "இரண்டாவது பின்னத்தின் தலைகீழியால் பெருக்கி, நான்கு இருபடிக் கோவைகளையும் காரணிப்படுத்துக. மூலக் கோவையின் பகுதிகளும் வகுக்கும் கோவைகளும் பூச்சியமாகக் கூடாது. எனவே b ≠ −2, 7, −7."
       },
       {
         "en": "Cancel the common factors (b + 7), (b − 7), and (b + 2). Therefore, the simplified expression is (b − 4)/(b + 2).",
@@ -567,14 +567,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Multiply by the reciprocal of the second rational expression and factorize x² − x − 6 into (x − 3)(x + 2).",
+        "en": "Multiply by the reciprocal of the second rational expression and factorize x² − x − 6 into (x − 3)(x + 2). The original denominators and every expression used as a divisor must be nonzero. This requires y ≠ 0, x ≠ −2, 3.",
         "eq": "(x + 2)/(4y) × (12y²)/[(x − 3)(x + 2)]",
         "math": {
           "latex": "\\dfrac{x+2}{4y}\\times\\dfrac{12y^2}{(x-3)(x+2)}",
           "fallback": "(x + 2)/(4y) × (12y²)/[(x − 3)(x + 2)]",
           "display": true
         },
-        "ta": "இரண்டாவது கோவையின் தலைகீழியால் பெருக்குக. x² − x − 6 ஐ (x − 3)(x + 2) எனக் காரணிப்படுத்துக."
+        "ta": "இரண்டாவது கோவையின் தலைகீழியால் பெருக்குக. x² − x − 6 ஐ (x − 3)(x + 2) எனக் காரணிப்படுத்துக. மூலக் கோவையின் பகுதிகளும் வகுக்கும் கோவைகளும் பூச்சியமாகக் கூடாது. எனவே y ≠ 0, x ≠ −2, 3."
       },
       {
         "en": "Cancel the common factors (x + 2) and 4y (since 12y² / 4y = 3y). Therefore, the simplified expression is (3y)/(x − 3).",
@@ -641,14 +641,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Multiply by the reciprocal of the divisor and factorize each polynomial: 12t² − 22t + 8 = 2(3t − 4)(2t − 1), 2t² + 4t = 2t(t + 2), and 3t² + 2t − 8 = (3t − 4)(t + 2).",
+        "en": "Multiply by the reciprocal of the divisor and factorize each polynomial: 12t² − 22t + 8 = 2(3t − 4)(2t − 1), 2t² + 4t = 2t(t + 2), and 3t² + 2t − 8 = (3t − 4)(t + 2). The original denominators and every expression used as a divisor must be nonzero. This requires t ≠ 0, −2, 4/3.",
         "eq": "[2(3t − 4)(2t − 1)] / (3t) × [2t(t + 2)] / [(3t − 4)(t + 2)]",
         "math": {
           "latex": "\\dfrac{2(3t-4)(2t-1)}{3t}\\times\\dfrac{2t(t+2)}{(3t-4)(t+2)}",
           "fallback": "[2(3t − 4)(2t − 1)] / (3t) × [2t(t + 2)] / [(3t − 4)(t + 2)]",
           "display": true
         },
-        "ta": "வகுக்கும் கோவையின் தலைகீழியால் பெருக்குக. முதல் தொகுதியை 2(3t − 4)(2t − 1) என்றும் மற்ற கோவைகளை 2t(t + 2), (3t − 4)(t + 2) என்றும் காரணிப்படுத்துக."
+        "ta": "வகுக்கும் கோவையின் தலைகீழியால் பெருக்குக. முதல் தொகுதியை 2(3t − 4)(2t − 1) என்றும் மற்ற கோவைகளை 2t(t + 2), (3t − 4)(t + 2) என்றும் காரணிப்படுத்துக. மூலக் கோவையின் பகுதிகளும் வகுக்கும் கோவைகளும் பூச்சியமாகக் கூடாது. எனவே t ≠ 0, −2, 4/3."
       },
       {
         "en": "Cancel the common factors t, (3t − 4), and (t + 2). Multiplying the remaining factors gives 4(2t − 1)/3.",
@@ -739,14 +739,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Factorize and simplify x and y separately to their lowest forms.",
+        "en": "Factorize and simplify x and y separately to their lowest forms. The given x and y must be defined and y must be nonzero for the negative power. Together these require a ≠ −1, 1, 2, −4.",
         "eq": "x = [(a + 4)(a − 1)] / [3(a + 1)(a − 1)] = (a + 4)/[3(a + 1)]; y = [(a + 4)(a − 2)] / [2(a − 2)(a + 1)] = (a + 4)/[2(a + 1)]",
         "math": {
           "latex": "\\begin{aligned}x&=\\dfrac{(a+4)(a-1)}{3(a+1)(a-1)}=\\dfrac{a+4}{3(a+1)}\\\\y&=\\dfrac{(a+4)(a-2)}{2(a-2)(a+1)}=\\dfrac{a+4}{2(a+1)}\\end{aligned}",
           "fallback": "x = [(a + 4)(a − 1)] / [3(a + 1)(a − 1)] = (a + 4)/[3(a + 1)]; y = [(a + 4)(a − 2)] / [2(a − 2)(a + 1)] = (a + 4)/[2(a + 1)]",
           "display": true
         },
-        "ta": "x, y ஆகியவற்றின் தொகுதிகளையும் பகுதிகளையும் காரணிப்படுத்தித் தனித்தனியே சுருக்குக."
+        "ta": "x, y ஆகியவற்றின் தொகுதிகளையும் பகுதிகளையும் காரணிப்படுத்தித் தனித்தனியே சுருக்குக. கொடுக்கப்பட்ட x, y ஆகியவை வரையறுக்கப்பட்டிருக்க வேண்டும். எதிர்ம அடுக்கு இருப்பதால் y பூச்சியமாகவும் கூடாது. எனவே a ≠ −1, 1, 2, −4."
       },
       {
         "en": "Rewrite x²y⁻² as (x / y)² and divide x by y.",
@@ -879,14 +879,14 @@ const entries=[
         "ta": "q(x) ஐத் தனியே பெற p(x) ஐ ஈவின் தலைகீழியால் பெருக்கி x − 7 ஐ நீக்குக."
       },
       {
-        "en": "Expand (x + 2)² using (a + b)² = a² + 2ab + b². Therefore, the polynomial q(x) is x² + 4x + 4.",
+        "en": "Expand (x + 2)² using (a + b)² = a² + 2ab + b². Therefore, the polynomial q(x) is x² + 4x + 4. The original quotient is defined for x ≠ −2. The polynomial identity also holds at x = 7, where both sides of p(x) = q(x)(x − 7)/(x + 2) are zero.",
         "eq": "q(x) = x² + 4x + 4",
         "math": {
           "latex": "q(x)=x^2+4x+4",
           "fallback": "q(x) = x² + 4x + 4",
           "display": true
         },
-        "ta": "(x + 2)² ஐ விரிவாக்கினால் q(x) = x² + 4x + 4."
+        "ta": "(x + 2)² ஐ விரிவாக்கினால் q(x) = x² + 4x + 4. மூல ஈவு x ≠ −2 எனில் வரையறுக்கப்படும். x = 7 எனில் p(x) = q(x)(x − 7)/(x + 2) என்ற சமன்பாட்டின் இருபுறமும் பூச்சியமாகும்."
       }
     ],
     "answer": "x² + 4x + 4",

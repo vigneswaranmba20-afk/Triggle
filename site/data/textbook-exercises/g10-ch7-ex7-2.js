@@ -397,47 +397,47 @@ const entries = [
         }
       },
       {
-        "en": "Case 1: Revolve about the 8 cm side. Then height h₁ = 8 cm and radius r₁ = 6 cm. Find V₁ using π = 22/7.",
-        "ta": "நிலை 1: 8 செ.மீ பக்கத்தை மைய அச்சாகக் கொண்டு சுழற்றும்போது, உயரம் h₁ = 8 செ.மீ மற்றும் ஆரம் r₁ = 6 செ.மீ ஆகும். π = 22/7 எனக் கொண்டு கன அளவு V₁-ஐக் காண்போம்.",
-        "eq": "V₁ = (1/3)π(6²)(8) = 96π = 2112/7 ≈ 301.71 cm³",
+        "en": "Rotate about the 8 cm leg. It becomes the cone's height, and the 6 cm leg sweeps out its base radius.",
+        "ta": "8 செ.மீ பக்கத்தை அச்சாகக் கொண்டு சுழற்றினால், அந்தப் பக்கம் கூம்பின் உயரமாகவும் 6 செ.மீ பக்கம் அடிப்பரப்பின் ஆரமாகவும் அமையும்.",
+        "eq": "V₁ = ⅓π × 6² × 8 = 96π cm³",
         "math": {
-          "latex": "\\begin{aligned}V_1&=\\dfrac{1}{3}\\pi r_1^2 h_1=\\dfrac{1}{3}\\pi(6^2)(8)\\\\&=96\\pi=96\\times\\dfrac{22}{7}\\\\&=\\dfrac{2112}{7}\\approx301.71\\,\\mathrm{cm}^3\\end{aligned}",
-          "fallback": "V₁ = (1/3)π(6²)(8) = 96π = 2112/7 ≈ 301.71 cm³",
+          "latex": "V_1=\\frac13\\pi(6)^2(8)=96\\pi\\,\\mathrm{cm}^3",
+          "fallback": "V₁ = ⅓π × 6² × 8 = 96π cm³",
           "display": true
         }
       },
       {
-        "en": "Case 2: Revolve about the 6 cm side. Then height h₂ = 6 cm and radius r₂ = 8 cm. Find V₂ using π = 22/7.",
-        "ta": "நிலை 2: 6 செ.மீ பக்கத்தை மைய அச்சாகக் கொண்டு சுழற்றும்போது, உயரம் h₂ = 6 செ.மீ மற்றும் ஆரம் r₂ = 8 செ.மீ ஆகும். கன அளவு V₂-ஐக் காண்போம்.",
-        "eq": "V₂ = (1/3)π(8²)(6) = 128π = 2816/7 ≈ 402.29 cm³",
+        "en": "Rotate about the 6 cm leg. Now the cone has height 6 cm and radius 8 cm.",
+        "ta": "6 செ.மீ பக்கத்தை அச்சாகக் கொண்டு சுழற்றினால், கூம்பின் உயரம் 6 செ.மீ, ஆரம் 8 செ.மீ.",
+        "eq": "V₂ = ⅓π × 8² × 6 = 128π cm³",
         "math": {
-          "latex": "\\begin{aligned}V_2&=\\dfrac{1}{3}\\pi r_2^2 h_2=\\dfrac{1}{3}\\pi(8^2)(6)\\\\&=128\\pi=128\\times\\dfrac{22}{7}\\\\&=\\dfrac{2816}{7}\\approx402.29\\,\\mathrm{cm}^3\\end{aligned}",
-          "fallback": "V₂ = (1/3)π(8²)(6) = 128π = 2816/7 ≈ 402.29 cm³",
+          "latex": "V_2=\\frac13\\pi(8)^2(6)=128\\pi\\,\\mathrm{cm}^3",
+          "fallback": "V₂ = ⅓π × 8² × 6 = 128π cm³",
           "display": true
         }
       },
       {
-        "en": "Subtract V₁ from V₂. Using the textbook's two-decimal intermediate values gives 402.29 − 301.71 = 100.58 cm³ (note: subtracting exact values 128π − 96π = 32π = 704/7 gives 100.57 cm³ if rounded only at the end).",
-        "ta": "இரு கன அளவுகளின் வித்தியாசத்தைக் காண V₂-விலிருந்து V₁-ஐக் கழிக்க வேண்டும். பாடநூல் இடைநிலை முழுமையாக்கல் படி 402.29 − 301.71 = 100.58 க. செ.மீ கிடைக்கும் (குறிப்பு: துல்லிய மதிப்புகளைக் கழித்தால் 128π − 96π = 32π = 704/7 ≈ 100.57 க. செ.மீ கிடைக்கும்).",
-        "eq": "V₂ − V₁ = 402.29 − 301.71 = 100.58 cm³ (exact: 32π = 704/7 ≈ 100.57 cm³)",
+        "en": "Subtract the exact volumes first. With π approximated by 22/7, the difference rounds to 100.57 cm³. Rounding each cone's volume before subtracting gives the printed key's 100.58 cm³.",
+        "ta": "முதலில் இரு கனஅளவுகளின் துல்லிய மதிப்புகளைக் கழிக்கவும். π-க்கு 22/7 என்ற தோராய மதிப்பைப் பயன்படுத்தினால் விடை 100.57 கன செ.மீ. ஒவ்வொரு கனஅளவையும் தனித்தனியே முழுமையாக்கிக் கழித்தால் பாடநூல் விடையான 100.58 கன செ.மீ கிடைக்கும்.",
+        "eq": "V₂ − V₁ = (128 − 96)π = 32π cm³",
         "math": {
-          "latex": "\\begin{aligned}V_2-V_1&=402.29-301.71=100.58\\,\\mathrm{cm}^3\\\\(\\text{Exact: }32\\pi&=\\dfrac{704}{7}\\approx100.57\\,\\mathrm{cm}^3)\\end{aligned}",
-          "fallback": "V₂ − V₁ = 402.29 − 301.71 = 100.58 cm³ (exact: 32π = 704/7 ≈ 100.57 cm³)",
+          "latex": "V_2-V_1=(128-96)\\pi=32\\pi\\,\\mathrm{cm}^3",
+          "fallback": "V₂ − V₁ = (128 − 96)π = 32π cm³",
           "display": true
         }
       }
     ],
-    "answer": "Difference in volumes = 100.58 cm³.",
-    "answerTa": "கன அளவுகளின் வித்தியாசம் = 100.58 க. செ.மீ.",
+    "answer": "32π cm³ (about 100.57 cm³ using π ≈ 22/7).",
+    "answerTa": "32π கன செ.மீ (π ≈ 22/7 எனில் சுமார் 100.57 கன செ.மீ).",
     "answerMath": {
       "en": {
-        "latex": "\\boxed{100.58\\,\\mathrm{cm}^3}",
-        "fallback": "Difference in volumes = 100.58 cm³.",
+        "latex": "\\boxed{32\\pi\\,\\mathrm{cm}^3}",
+        "fallback": "32π cm³ (about 100.57 cm³ using π ≈ 22/7).",
         "display": true
       },
       "ta": {
-        "latex": "\\boxed{100.58\\,\\mathrm{cm}^3}",
-        "fallback": "கன அளவுகளின் வித்தியாசம் = 100.58 க. செ.மீ.",
+        "latex": "\\boxed{32\\pi\\text{ செ.மீ}^3}",
+        "fallback": "32π கன செ.மீ (π ≈ 22/7 எனில் சுமார் 100.57 கன செ.மீ).",
         "display": true
       }
     }
@@ -931,47 +931,47 @@ const entries = [
         }
       },
       {
-        "en": "Use the volume formula for a frustum of a cone: V = (1/3)πh(R² + Rr + r²) with π = 22/7.",
-        "ta": "கூம்பின் இடைக்கண்டத்தின் கன அளவு சூத்திரம் V = (1/3)πh(R² + Rr + r²) இல் π = 22/7 எனப் பிரதியிட்டுக் கன அளவைக் காண்போம்.",
-        "eq": "V = (1/3)(22/7)(16)(20² + 20×8 + 8²) = (1/3)(22/7)(16)(624)",
+        "en": "Substitute the height and both radii into the volume formula for a frustum.",
+        "ta": "கூம்பின் இடைக்கண்டத்தின் கனஅளவு சூத்திரத்தில் உயரத்தையும் இரு ஆரங்களையும் பிரதியிடுக.",
+        "eq": "V = (πh/3)(R² + Rr + r²) = (16π/3)(400 + 160 + 64)",
         "math": {
-          "latex": "\\begin{aligned}V&=\\dfrac{1}{3}\\pi h(R^2+Rr+r^2)\\\\&=\\dfrac{1}{3}\\times\\dfrac{22}{7}\\times16\\times(20^2+20\\times8+8^2)\\\\&=\\dfrac{1}{3}\\times\\dfrac{22}{7}\\times16\\times624\\end{aligned}",
-          "fallback": "V = (1/3)(22/7)(16)(20² + 20×8 + 8²) = (1/3)(22/7)(16)(624)",
+          "latex": "V=\\frac{\\pi h}{3}(R^2+Rr+r^2)=\\frac{16\\pi}{3}(400+160+64)",
+          "fallback": "V = (πh/3)(R² + Rr + r²) = (16π/3)(400 + 160 + 64)",
           "display": true
         }
       },
       {
-        "en": "Divide 624 by 3 to get 208, then multiply and convert cubic centimetres to litres using 1000 cm³ = 1 litre.",
-        "ta": "624-ஐ 3-ஆல் வகுத்தால் 208 கிடைக்கும். பெருக்கி கிடைக்கும் கன சென்டிமீட்டர் அளவை, 1000 க. செ.மீ = 1 லிட்டர் என்ற அடிப்படையில் லிட்டராக மாற்றுவோம்.",
-        "eq": "V = 73216/7 ≈ 10459.43 cm³ = 10.4594... L ≈ 10.459 L",
+        "en": "The sum inside the brackets is 624. Multiply to get the volume in cubic centimetres, then divide by 1000 to convert it to litres.",
+        "ta": "அடைப்புக்குறிக்குள் உள்ள கூடுதல் 624. பெருக்கிக் கிடைக்கும் கன சென்டிமீட்டர் அளவை 1000-ஆல் வகுத்து லிட்டராக மாற்றுக.",
+        "eq": "V = 3328π cm³ = 3.328π L",
         "math": {
-          "latex": "\\begin{aligned}V&=\\dfrac{22\\times16\\times208}{7}=\\dfrac{73216}{7}\\,\\mathrm{cm}^3\\\\&\\approx10459.43\\,\\mathrm{cm}^3\\\\&=10.4594\\ldots\\,\\mathrm{L}\\approx10.459\\,\\mathrm{L}\\end{aligned}",
-          "fallback": "V = 73216/7 ≈ 10459.43 cm³ = 10.4594... L ≈ 10.459 L",
+          "latex": "V=3328\\pi\\,\\mathrm{cm}^3=3.328\\pi\\,\\mathrm{L}",
+          "fallback": "V = 3328π cm³ = 3.328π L",
           "display": true
         }
       },
       {
-        "en": "Multiply the volume in litres by ₹40 per litre. Using the textbook's rounded 10.459 L gives ₹418.36 (keeping all digits unrounded gives ₹418.38).",
-        "ta": "லிட்டர் அளவை ஒரு லிட்டரின் விலை ₹40-ஆல் பெருக்குவோம். பாடநூல் முழுமையாக்கல் மதிப்பான 10.459 லிட்டரைப் பயன்படுத்தினால் ₹418.36 கிடைக்கும் (முழுமையாக்காமல் கணக்கிட்டால் ₹418.38 வரும்).",
-        "eq": "Cost = 10.459 × ₹40 = ₹418.36 (unrounded: ₹418.38)",
+        "en": "Multiply by ₹40 per litre and round to the nearest paise at the end. Using π ≈ 22/7 gives ₹418.38. Rounding the capacity first to 10.459 L gives the printed key's ₹418.36.",
+        "ta": "ஒரு லிட்டரின் விலை ₹40 என்பதால் கனஅளவை 40-ஆல் பெருக்குக. π ≈ 22/7 எனக் கொண்டு இறுதியில் அருகிலுள்ள பைசாவிற்கு முழுமையாக்கினால் ₹418.38. முதலில் கொள்ளளவை 10.459 லிட்டராக முழுமையாக்கினால் பாடநூல் விடையான ₹418.36 கிடைக்கும்.",
+        "eq": "C = 40 × 3.328π = 133.12π",
         "math": {
-          "latex": "\\begin{aligned}\\text{Cost}&=10.459\\times40=\\text{Rs.}\\,418.36\\\\(\\text{Unrounded: }&\\text{Rs.}\\,418.38)\\end{aligned}",
-          "fallback": "Cost = 10.459 × ₹40 = ₹418.36 (unrounded: ₹418.38)",
+          "latex": "C=40(3.328\\pi)=133.12\\pi",
+          "fallback": "C = 40 × 3.328π = 133.12π",
           "display": true
         }
       }
     ],
-    "answer": "Cost of milk = ₹418.36.",
-    "answerTa": "பாலின் மொத்த விலை = ₹418.36.",
+    "answer": "₹133.12π (about ₹418.38 using π ≈ 22/7).",
+    "answerTa": "பாலின் விலை 133.12π ரூபாய் (π ≈ 22/7 எனில் சுமார் ₹418.38).",
     "answerMath": {
       "en": {
-        "latex": "\\boxed{\\text{Rs.}\\,418.36}",
-        "fallback": "Cost of milk = ₹418.36.",
+        "latex": "\\boxed{133.12\\pi\\text{ rupees}}",
+        "fallback": "₹133.12π (about ₹418.38 using π ≈ 22/7).",
         "display": true
       },
       "ta": {
-        "latex": "\\boxed{\\text{Rs.}\\,418.36}",
-        "fallback": "பாலின் மொத்த விலை = ₹418.36.",
+        "latex": "\\boxed{133.12\\pi\\text{ ரூபாய்}}",
+        "fallback": "பாலின் விலை 133.12π ரூபாய் (π ≈ 22/7 எனில் சுமார் ₹418.38).",
         "display": true
       }
     }

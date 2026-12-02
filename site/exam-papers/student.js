@@ -5,7 +5,13 @@ const copy = window.TriggleExamCopy;
 
 const $ = id => document.getElementById(id);
 const content = $('epContent');
-const catalogue = { papers: null, practice: null, failed: new Set() };
+const resources = new Map();
+const requests = new Map();
+const catalogue = {
+  get papers() { return resources.get('papers'); },
+  get practice() { return resources.get(practiceKey()) || resources.get('practice'); },
+  failed: new Set(),
+};
 const positions = new Map();
 function updateFormulaAccess(target) {
   const needsScroll = target.clientWidth && target.scrollWidth > target.clientWidth + 1;
@@ -35,18 +41,38 @@ const formulaObserver = new ResizeObserver(entries => {
 });
 document.fonts?.addEventListener('loadingdone', refreshFormulaAccess);
 
-const previewObserver = new IntersectionObserver(entries => {
-  for (const { target, isIntersecting } of entries) {
-    if (!isIntersecting || !target.isConnected) continue;
+const pendingPreviews = new Set();
+let previewTimer = 0;
+function hydratePreview() {
+  previewTimer = 0;
+  const target = pendingPreviews.values().next().value;
+  if (!target) return;
+  pendingPreviews.delete(target);
+  if (target.isConnected) {
     const prompt = catalogue.practice.prompts[target.closest('[data-exam-id]').dataset.examId];
     const preview = promptBody(prompt, 'ep-preview');
-    // The descriptive link already has the complete plain accessible name.
     preview.setAttribute('aria-hidden', 'true');
+    previewObserver.unobserve(target);
     target.replaceWith(preview);
     for (const formula of preview.querySelectorAll('.triggle-tex')) formulaObserver.observe(formula);
-    previewObserver.unobserve(target);
   }
-}, { rootMargin: '160px' });
+  if (pendingPreviews.size) schedulePreview();
+}
+
+function schedulePreview() {
+  if (!previewTimer) {
+    // First paint the readable source fallback, then typeset visible cards one at a time.
+    previewTimer = requestAnimationFrame(() => { previewTimer = setTimeout(hydratePreview, 0); });
+  }
+}
+
+const previewObserver = new IntersectionObserver(entries => {
+  for (const { target, isIntersecting } of entries) {
+    if (isIntersecting && target.isConnected) pendingPreviews.add(target);
+    else pendingPreviews.delete(target);
+  }
+  if (pendingPreviews.size) schedulePreview();
+});
 const archive = 'https://apply1.tndge.org/dge-notification/questbank';
 const nativeApp = document.documentElement.dataset.androidBundled === '1' ||
   Boolean(window.Capacitor?.isNativePlatform?.());
@@ -54,7 +80,7 @@ const nativeApp = document.documentElement.dataset.androidBundled === '1' ||
 let route = readRoute();
 let lang = route.lang || preferredLanguage();
 let t = copy[lang];
-let busy = false;
+let loadSequence = 0;
 let slow = false;
 let backPending = false;
 
@@ -150,9 +176,14 @@ function equation(formula, display = false) {
 const paperId = paper => paper.id.replace(/^tn-dge-g10-/, '').replace(/-maths$/, '');
 const officialQuestions = () => catalogue.practice?.index.questions || [];
 const contentFor = q => catalogue.practice?.prompts[q.id];
-const hasWorked = q => window.EPPractice.hasWorked(q, contentFor(q), catalogue.practice.index.solutions[q.id]);
+const availability = new WeakMap();
+function hasWorked(q) {
+  if (!availability.has(q)) availability.set(q, window.EPPractice.hasWorked(q, contentFor(q), catalogue.practice.index.solutions[q.id]));
+  return availability.get(q);
+}
+const questionOrder = new Intl.Collator('en', { numeric: true });
 const ordered = (rows, newest = false) => [...rows].sort((a, b) => (newest ? b.year - a.year : a.year - b.year) ||
-  a.number.localeCompare(b.number, 'en', { numeric: true }));
+  questionOrder.compare(a.number, b.number));
 const related = () => catalogue.practice?.index.practice || [];
 const practiceChapter = item => officialQuestions().find(q => q.id === item.references[0])?.chapter;
 const selectedChapter = id => catalogue.practice?.index.chapters.find(c => String(c.id) === String(id));
@@ -168,7 +199,7 @@ const inChapter = chapter => officialQuestions().filter(q => q.chapter === chapt
 const chapterResults = chapter => inChapter(chapter).filter(q =>
   (!route.year || String(q.year) === route.year) && (!route.marks || String(q.marks) === route.marks))
   .sort((a, b) => a.marks - b.marks || b.year - a.year ||
-    a.number.localeCompare(b.number, 'en', { numeric: true }) || a.id.localeCompare(b.id));
+    questionOrder.compare(a.number, b.number) || a.id.localeCompare(b.id));
 const options = () => lang === 'ta' ? ['அ', 'ஆ', 'இ', 'ஈ'] : ['a', 'b', 'c', 'd'];
 
 function title(label) {
@@ -226,6 +257,7 @@ function setPage(label, body, crumbs = [[route.grade === '12' ? t.class12 : t.cl
   renderShell(crumbs);
   formulaObserver.disconnect();
   previewObserver.disconnect();
+  pendingPreviews.clear();
   content.replaceChildren(...body);
   for (const preview of content.querySelectorAll('[data-pending-preview]')) previewObserver.observe(preview);
   for (const formula of content.querySelectorAll('.triggle-tex')) formulaObserver.observe(formula);
@@ -349,12 +381,15 @@ function paperPage(paper) {
 
 function chaptersPage() {
   const grid = el('div', null, 'discover-chapter-grid ep-chapter-grid');
-  for (const chapter of [...catalogue.practice.index.chapters].sort((a, b) => a.id - b.id)) {
-    const rows = inChapter(chapter);
+  const chapters = resources.get('overview')?.chapters || catalogue.practice.index.chapters;
+  for (const chapter of [...chapters].sort((a, b) => a.id - b.id)) {
+    const rows = chapter.total == null ? inChapter(chapter) : null;
+    const total = chapter.total ?? rows.length;
+    const worked = chapter.worked ?? rows.filter(hasWorked).length;
     const card = internal('', chapterState(chapter), 'discover-chapter');
     card.dataset.examId = `chapter-${chapter.id}`;
     card.append(icon(`g10-ch${chapter.id}`, true), el('span', t.chapter(chapter.id), 'discover-chapter-number'),
-      el('strong', chapter[lang]), el('span', t.totals(rows.length, rows.filter(hasWorked).length), 'discover-chapter-meta'));
+      el('strong', chapter[lang]), el('span', t.totals(total, worked), 'discover-chapter-meta'));
     grid.append(card);
   }
   setPage(t.chapters, [grid]);
@@ -530,11 +565,8 @@ function source(q, paper) {
   if (match?.exercise) {
     const description = match.kind === 'exact' ? t.textbookMatch : t.textbookSubpart;
     info.append(el('p', `${description} · ${t.exercise(match.exercise, match.exerciseQuestion)}`));
-    // These three exercise destinations lack the corresponding Tamil prompt in the reader.
-    if (lang === 'en' || !match.id.startsWith('c10-2-ex2-10-')) {
-      const query = new URLSearchParams({ class: '10', question: match.id, lang });
-      info.append(link(t.textbook, `../index.html?${query}`, 'ep-text-link'));
-    }
+    const query = new URLSearchParams({ class: '10', question: match.id, lang });
+    info.append(link(t.textbook, `../index.html?${query}`, 'ep-text-link'));
   }
   return info;
 }
@@ -545,7 +577,14 @@ function adjacentNav(group, q, chapter, paper) {
   const nav = el('nav', null, 'ep-question-nav');
   nav.setAttribute('aria-label', t.adjacent);
   for (const [i, label, shortLabel, direction] of [[idx - 1, t.previous, t.previousShort, 'prev'], [idx + 1, t.next, t.nextShort, 'next']]) {
-    if (direction === 'next') nav.append(el('span', t.position(idx + 1, group.length), 'ep-position'));
+    if (direction === 'next') {
+      const position = el('span', null, 'ep-position');
+      position.append(el('span', t.position(idx + 1, group.length), 'ep-sr-only'));
+      const counter = el('span', `${idx + 1} / ${group.length}`);
+      counter.setAttribute('aria-hidden', 'true');
+      position.append(counter);
+      nav.append(position);
+    }
     if (!group[i]) continue;
     const action = internal(shortLabel, questionState(group[i], paper, chapter), 'ep-adjacent');
     action.setAttribute('aria-label', label);
@@ -605,7 +644,7 @@ function originalPractice(item, chapter) {
 }
 
 function practiceLoading() {
-  return catalogue.failed.has('practice')
+  return catalogue.failed.has(practiceKey())
     ? message(t.practiceUnavailable, { retry: true })
     : message(slow ? t.slow : t.loading, { loading: true });
 }
@@ -626,6 +665,7 @@ function invalid() {
 function render() {
   if (route.grade === '12') return locked();
   if (route.grade !== '10' || !['papers', 'chapters'].includes(route.view)) return invalid();
+  if (route.chapter && (!/^[1-8]$/.test(route.chapter) || route.view !== 'chapters')) return invalid();
   if (!catalogue.papers) {
     const failed = catalogue.failed.has('papers');
     return setPage(route.view === 'chapters' ? t.chapters : t.heading, [message(failed ? t.unavailable : slow ? t.slow : t.loading,
@@ -633,6 +673,7 @@ function render() {
   }
   const paper = route.paper && selectedPaper(route.paper);
   if (route.paper && !paper) return invalid();
+  if (practiceKey() === 'overview' && (resources.has('overview') || resources.has('practice'))) return chaptersPage();
   if ((route.view === 'chapters' || route.question) && !catalogue.practice) {
     return setPage(route.view === 'chapters' ? t.chapters : t.heading,
       [practiceLoading(), route.view === 'chapters' ? internal(t.papers, {}) : archiveLink()]);
@@ -659,31 +700,73 @@ async function json(file) {
   return response.json();
 }
 
-async function load() {
-  if (busy) return;
-  busy = true;
-  slow = false;
-  catalogue.failed.clear();
-  render();
-  const jobs = [];
-  const timer = setTimeout(() => {
-    slow = true;
-    if (!catalogue.papers || (!catalogue.practice && (route.view === 'chapters' || route.paper || route.question))) render();
-  }, 3000);
-  if (!catalogue.papers) jobs.push(json('./manifest.json').then(data => {
-    const papers = data.papers.filter(paper => paper.grade === 10 && paper.verification.status === 'verified');
+function practiceKey() {
+  if (route.view !== 'chapters' || route.paper) return 'practice';
+  if (/^[1-8]$/.test(route.chapter)) return 'chapter-' + route.chapter;
+  return route.question ? 'practice' : 'overview';
+}
+
+async function fetchResource(key) {
+  if (key === 'papers') {
+    const manifest = await json('./manifest.json');
+    const papers = manifest.papers.filter(paper => paper.grade === 10 && paper.verification.status === 'verified');
     if (!papers.length) throw new Error('Empty paper catalogue');
-    catalogue.papers = papers.sort((a, b) => b.year - a.year);
-    catalogue.preview = data.gradeAccess?.['12']?.previewPath;
-  }).catch(() => catalogue.failed.add('papers')).finally(render));
-  if (!catalogue.practice) jobs.push(Promise.all([json('./intelligence.json'), json('./questions.json?v=3')]).then(([index, prompts]) => {
-    if (!Array.isArray(index.questions) || !Array.isArray(index.chapters) ||
-      index.chapters.length !== 8 || !index.questions.length || !Array.isArray(index.practice) || !index.solutions || !prompts) throw new Error('Invalid question catalogue');
-    catalogue.practice = { index, prompts };
-  }).catch(() => catalogue.failed.add('practice')).finally(render));
+    catalogue.preview = manifest.gradeAccess?.['12']?.previewPath;
+    return papers.sort((a, b) => b.year - a.year);
+  }
+  if (key === 'overview') {
+    const summary = await json('./chapters/overview.json');
+    const chapters = summary.chapters;
+    if (!Array.isArray(chapters) || chapters.length !== 8 || new Set(chapters.map(c => c.id)).size !== 8 ||
+      chapters.some(c => !Number.isInteger(c.id) || c.id < 1 || c.id > 8 || !c.en || !c.ta ||
+        !Number.isInteger(c.worked) || !Number.isInteger(c.total) || c.worked < 0 || c.worked > c.total)) {
+      throw new Error('Invalid chapter overview');
+    }
+    return summary;
+  }
+  let data;
+  if (key === 'practice') {
+    const [index, prompts] = await Promise.all([json('./intelligence.json'), json('./questions.json?v=3')]);
+    data = { index, prompts };
+  } else {
+    data = await json(`./chapters/${key.slice('chapter-'.length)}.json`);
+  }
+  const { index, prompts } = data;
+  if (!Array.isArray(index?.questions) || !index.questions.length || index.chapters?.length !== 8 ||
+      !Array.isArray(index.practice) || !index.solutions || !prompts) throw new Error('Invalid question catalogue');
+  return data;
+}
+
+function requestResource(key) {
+  if (!requests.has(key)) {
+    catalogue.failed.delete(key);
+    const job = fetchResource(key).then(value => resources.set(key, value))
+      .catch(() => catalogue.failed.add(key)).finally(() => requests.delete(key));
+    requests.set(key, job);
+  }
+  return requests.get(key);
+}
+
+async function load() {
+  const sequence = ++loadSequence;
+  const key = practiceKey();
+  const required = [];
+  if (!resources.has('papers')) required.push('papers');
+  if (route.grade === '10' && !resources.has(key) && !resources.has('practice') &&
+      (!route.chapter || /^[1-8]$/.test(route.chapter))) required.push(key);
+  slow = false;
+  const jobs = required.map(requestResource);
+  render();
+  if (!jobs.length) return;
+  const timer = setTimeout(() => {
+    if (sequence === loadSequence) {
+      slow = true;
+      render();
+    }
+  }, 3000);
   await Promise.all(jobs);
   clearTimeout(timer);
-  busy = false;
+  if (sequence === loadSequence) render();
 }
 
 function rememberPosition(trigger) {
@@ -705,7 +788,7 @@ function scrollToView(restored) {
   });
 }
 
-function navigate(anchor, focusId) {
+async function navigate(anchor, focusId) {
   const key = routeKey(anchor.href);
   if (key === routeKey()) return;
   rememberPosition(anchor);
@@ -720,7 +803,8 @@ function navigate(anchor, focusId) {
     (destination.chapter && !destination.question ? listPosition : null) : null;
   history.pushState({ ...restored, exam: true, parent: routeKey(), listPosition }, '', anchor.href);
   route = readRoute();
-  render();
+  await load();
+  if (key !== routeKey()) return;
   if (focusId) $(focusId)?.focus();
   else if (anchor.hasAttribute('data-filter-marks')) {
     content.querySelector('.ep-filter-link[aria-current]')?.focus();
@@ -737,7 +821,7 @@ document.addEventListener('click', event => {
   navigate(anchor);
 });
 
-window.addEventListener('popstate', event => {
+window.addEventListener('popstate', async event => {
   backPending = false;
   route = readRoute();
   if (event.state?.exam) history.replaceState(event.state, '', href(pathState()));
@@ -745,8 +829,9 @@ window.addEventListener('popstate', event => {
     lang = route.lang || preferredLanguage();
     t = copy[lang];
   }
-  render();
-  scrollToView(event.state || positions.get(routeKey()));
+  const key = routeKey();
+  await load();
+  if (key === routeKey()) scrollToView(event.state || positions.get(key));
 });
 
 for (const [id, locale] of [['epLangEn', 'en'], ['epLangTa', 'ta']]) {

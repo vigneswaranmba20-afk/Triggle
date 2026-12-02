@@ -2,22 +2,22 @@
   "browser": "156.0.8078.79",
   "measurements": [
     {
-      "lcpMs": 640,
+      "lcpMs": 808,
       "cls": 0.04116023274739583,
-      "transferBytes": 1042160,
-      "chapterClickToSecondFrameMs": 255
+      "transferBytes": 475927,
+      "chapterClickToSecondFrameMs": 90
     },
     {
-      "lcpMs": 736,
+      "lcpMs": 664,
       "cls": 0.04116023274739583,
-      "transferBytes": 1042160,
-      "chapterClickToSecondFrameMs": 493
+      "transferBytes": 475927,
+      "chapterClickToSecondFrameMs": 64.1999999997206
     },
     {
-      "lcpMs": 564,
+      "lcpMs": 620,
       "cls": 0.04116023274739583,
-      "transferBytes": 1042160,
-      "chapterClickToSecondFrameMs": 310.30000000004657
+      "transferBytes": 475927,
+      "chapterClickToSecondFrameMs": 39.3000000002794
     }
   ],
   "layout": [

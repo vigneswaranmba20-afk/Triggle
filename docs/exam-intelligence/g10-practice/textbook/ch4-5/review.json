@@ -1,0 +1,2127 @@
+{
+  "scope": "Paired current-edition textbook prompts, diagrams and answer choices were compared with page-checked item manifests. Named derivations and numerical checks below were compared with English and Tamil working and the named release gates. Reader observations join the actual language route evidence in rendered-routes.jsonl. Figures named here include both required source drawings and instructional reconstructions. Source caveats are excluded from the clean count.",
+  "items": [
+    {
+      "id": "c10-4-ex4-2-q11",
+      "englishPdfPage": 188,
+      "tamilPdfPage": 194,
+      "classification": "verified",
+      "independentCheck": "The circle through P and Q has centre at the intersection of the perpendicular bisector of PQ and the ray at 55° from P. Its tangent makes 35° with the chord. Its major arc intersects the radius-6 circle centered at G, establishing both the angle and the median.",
+      "figure": "ex4-2-q11.svg",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0,
+          "figureInDialog": "ex4-2-q11.svg"
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0,
+          "figureInDialog": "ex4-2-q11.svg"
+        }
+      }
+    },
+    {
+      "id": "c10-4-ex4-2-q14",
+      "englishPdfPage": 188,
+      "tamilPdfPage": 195,
+      "classification": "verified",
+      "independentCheck": "The radius through A is at 65° to AB, so the tangent makes 25° with AB. Intersect the major arc with the parallel at height 4 cm. The altitude foot is outside AB, which the drawing extends.",
+      "figure": "ex4-2-q14.svg",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0,
+          "figureInDialog": "ex4-2-q14.svg"
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0,
+          "figureInDialog": "ex4-2-q14.svg"
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-1-q6",
+      "englishPdfPage": 218,
+      "tamilPdfPage": 224,
+      "classification": "verified",
+      "independentCheck": "The signed double area in the stated order is 21 − 7k = 56, so k = −5. Taking the absolute value also yields 11, but at k = 11 the ordered quadrilateral crosses itself.",
+      "figure": null,
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-1-q7",
+      "englishPdfPage": 218,
+      "tamilPdfPage": 224,
+      "classification": "verified",
+      "independentCheck": "The line through (−3,9) and (4,−5) has slope −2 and intercept 3, so b = −2a+3. With a+b = 1 the point is (2,−1).",
+      "figure": null,
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-1-q8",
+      "englishPdfPage": 218,
+      "tamilPdfPage": 224,
+      "classification": "verified",
+      "independentCheck": "A = P+R−Q = (7,7), B = P+Q−R = (15,7), C = Q+R−P = (12,1). Horizontal-base areas are (8×6)/2 = 24 and (4×3)/2 = 6.",
+      "figure": "ex5-1-q8.svg",
+      "rendered": {
+        "en": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0,
+          "figureInDialog": "inline coordinate plot"
+        },
+        "ta": {
+          "workedSteps": 5,
+          "answerRendered": true,
+          "mathErrors": 0,
+          "figureInDialog": "inline coordinate plot"
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-1-q9",
+      "englishPdfPage": 218,
+      "tamilPdfPage": 225,
+      "classification": "verified",
+      "independentCheck": "The eight printed coordinates give outer double area 424 and pool double area 180 by cyclic cross-products. The surrounding area is 122 square units.",
+      "figure": "ex5-1-q9.svg",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0,
+          "figureInDialog": "inline coordinate plot"
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0,
+          "figureInDialog": "inline coordinate plot"
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-1-q11-i",
+      "englishPdfPage": 218,
+      "tamilPdfPage": 225,
+      "classification": "verified",
+      "independentCheck": "AF is horizontal, length 3. G has height 2.5 from AF. (3×2.5)/2 = 3.75 square units.",
+      "figure": "ex5-1-q11-i.svg",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0,
+          "figureInDialog": "inline coordinate plot"
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0,
+          "figureInDialog": "inline coordinate plot"
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-1-q11-ii",
+      "englishPdfPage": 218,
+      "tamilPdfPage": 225,
+      "classification": "verified",
+      "independentCheck": "FD is horizontal, length 3. E has height 2 from FD. (3×2)/2 = 3 square units.",
+      "figure": "ex5-1-q11-ii.svg",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0,
+          "figureInDialog": "inline coordinate plot"
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0,
+          "figureInDialog": "inline coordinate plot"
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-1-q11-iii",
+      "englishPdfPage": 218,
+      "tamilPdfPage": 225,
+      "classification": "verified",
+      "independentCheck": "The shoelace sum on B,C,E,G is 27.75, so the exact area is 13.875 square units. The appendix rounds this to 13.88.",
+      "figure": "ex5-1-q11-iii.svg",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0,
+          "figureInDialog": "inline coordinate plot"
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0,
+          "figureInDialog": "inline coordinate plot"
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-2-q3-ii",
+      "englishPdfPage": 226,
+      "tamilPdfPage": 233,
+      "classification": "verified",
+      "independentCheck": "Coordinate differences are 2 cos θ and −2 sin θ. Their quotient is −cot θ for sin θ ≠ 0. For sin θ = 0 the points are (0,1) and (0,−1), giving an undefined slope.",
+      "figure": null,
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q11-i",
+      "englishPdfPage": 236,
+      "tamilPdfPage": 243,
+      "classification": "source-ambiguity-explained",
+      "independentCheck": "Both source keys on EN 346 and TA 361 give 1. The given proportion at x = 0 is 1 for any positive file size. At x = 5 two different example sizes leave 1 MB and 2 MB, respectively. A file size of 1 MB follows only if y is reinterpreted as remaining MB.",
+      "figure": null,
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q11-ii",
+      "englishPdfPage": 236,
+      "tamilPdfPage": 243,
+      "classification": "verified",
+      "independentCheck": "At 75% downloaded, y = 0.25. Solving 1 − 0.1x = 0.25 gives x = 7.5 seconds.",
+      "figure": null,
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q11-iii",
+      "englishPdfPage": 236,
+      "tamilPdfPage": 243,
+      "classification": "verified",
+      "independentCheck": "At completion y = 0, and 1 − 0.1x = 0 gives x = 10 seconds.",
+      "figure": null,
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-1-q1-i",
+      "englishPdfPage": 217,
+      "tamilPdfPage": 224,
+      "classification": "verified",
+      "independentCheck": "det((-5,7),(-4,-4)) = 48 gives area 24.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-1.json",
+      "mathGate": "test_g10_ch5_ex51_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-1-q1-ii",
+      "englishPdfPage": 217,
+      "tamilPdfPage": 224,
+      "classification": "verified",
+      "independentCheck": "det((2,3),(7,-1)) = -23 gives area 11.5.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-1.json",
+      "mathGate": "test_g10_ch5_ex51_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-1-q2-i",
+      "englishPdfPage": 217,
+      "tamilPdfPage": 224,
+      "classification": "verified",
+      "independentCheck": "Differences (-4.5,3) and (-3,2) are proportional.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-1.json",
+      "mathGate": "test_g10_ch5_ex51_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-1-q2-ii",
+      "englishPdfPage": 217,
+      "tamilPdfPage": 224,
+      "classification": "verified",
+      "independentCheck": "Every listed point satisfies x+y=a+b+c, including repeated-point cases.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-1.json",
+      "mathGate": "test_g10_ch5_ex51_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-1-q3-i",
+      "englishPdfPage": 217,
+      "tamilPdfPage": 224,
+      "classification": "verified",
+      "independentCheck": "Absolute double area |2p-48|=40 gives 44 or 4; positive orientation gives 44.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-1.json",
+      "mathGate": "test_g10_ch5_ex51_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-1-q3-ii",
+      "englishPdfPage": 217,
+      "tamilPdfPage": 224,
+      "classification": "verified",
+      "independentCheck": "Absolute double area |8p-40|=64 gives 13 or -3; positive orientation gives 13.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-1.json",
+      "mathGate": "test_g10_ch5_ex51_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-1-q4-i",
+      "englishPdfPage": 218,
+      "tamilPdfPage": 224,
+      "classification": "verified",
+      "independentCheck": "The first and last points have midpoint (4,0), so a=0.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-1.json",
+      "mathGate": "test_g10_ch5_ex51_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-1-q4-ii",
+      "englishPdfPage": 218,
+      "tamilPdfPage": 224,
+      "classification": "verified",
+      "independentCheck": "Cross product of the two side vectors vanishes when (2a-1)(a+1)=0. Both roots give collinear points.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-1.json",
+      "mathGate": "test_g10_ch5_ex51_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-1-q5-i",
+      "englishPdfPage": 218,
+      "tamilPdfPage": 224,
+      "classification": "verified",
+      "independentCheck": "The simple outer boundary is (-9,-2),(-8,-4),(1,-3),(2,2). Its double area is 70.",
+      "figure": "ex5-1-q5-i.svg",
+      "pairedSourceRecord": "g10-ch5-ex5-1.json",
+      "mathGate": "test_g10_ch5_ex51_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-1-q5-ii",
+      "englishPdfPage": 218,
+      "tamilPdfPage": 224,
+      "classification": "verified",
+      "independentCheck": "In the given boundary order, the absolute sum of cyclic determinants is 68 and area is 34.",
+      "figure": "ex5-1-q5-ii.svg",
+      "pairedSourceRecord": "g10-ch5-ex5-1.json",
+      "mathGate": "test_g10_ch5_ex51_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-1-q10",
+      "englishPdfPage": 218,
+      "tamilPdfPage": 225,
+      "classification": "verified",
+      "independentCheck": "Horizontal AC has length 12 and height 10 from B; 60 square feet requires 60/6=10 cans.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-1.json",
+      "mathGate": "test_g10_ch5_ex51_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-2-q1-i",
+      "englishPdfPage": 226,
+      "tamilPdfPage": 233,
+      "classification": "verified",
+      "independentCheck": "Rise divided by run on a vertical line has zero denominator.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-2.json",
+      "mathGate": "test_g10_ch5_ex52_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-2-q1-ii",
+      "englishPdfPage": 226,
+      "tamilPdfPage": 233,
+      "classification": "verified",
+      "independentCheck": "A horizontal line has zero rise over a nonzero run.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-2.json",
+      "mathGate": "test_g10_ch5_ex52_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-2-q2-i",
+      "englishPdfPage": 226,
+      "tamilPdfPage": 233,
+      "classification": "verified",
+      "independentCheck": "In the textbook inclination interval [0°,180°), tan θ=0 gives 0°.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-2.json",
+      "mathGate": "test_g10_ch5_ex52_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-2-q2-ii",
+      "englishPdfPage": 226,
+      "tamilPdfPage": 233,
+      "classification": "verified",
+      "independentCheck": "In [0°,180°), tan θ=1 gives 45°.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-2.json",
+      "mathGate": "test_g10_ch5_ex52_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-2-q3-i",
+      "englishPdfPage": 226,
+      "tamilPdfPage": 233,
+      "classification": "verified",
+      "independentCheck": "Rise over run from the origin is √5/5=1/√5.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-2.json",
+      "mathGate": "test_g10_ch5_ex52_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-2-q4",
+      "englishPdfPage": 226,
+      "tamilPdfPage": 233,
+      "classification": "verified",
+      "independentCheck": "P=(-1,3), so slope AP=-1/3 and its perpendicular slope is 3.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-2.json",
+      "mathGate": "test_g10_ch5_ex52_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-2-q5",
+      "englishPdfPage": 226,
+      "tamilPdfPage": 233,
+      "classification": "verified",
+      "independentCheck": "Both successive differences (10,6) and (5,3) have the same slope.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-2.json",
+      "mathGate": "test_g10_ch5_ex52_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-2-q6",
+      "englishPdfPage": 226,
+      "tamilPdfPage": 233,
+      "classification": "verified",
+      "independentCheck": "The fixed points lie on y=x-4, hence y=3 gives a=7.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-2.json",
+      "mathGate": "test_g10_ch5_ex52_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-2-q7",
+      "englishPdfPage": 226,
+      "tamilPdfPage": 233,
+      "classification": "verified",
+      "independentCheck": "(3-a)/11=-1/2 gives a=17/2.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-2.json",
+      "mathGate": "test_g10_ch5_ex52_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-2-q8",
+      "englishPdfPage": 226,
+      "tamilPdfPage": 233,
+      "classification": "verified",
+      "independentCheck": "Original slope is 1/3. The second slope is 12/(x-8)=-3, giving x=4.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-2.json",
+      "mathGate": "test_g10_ch5_ex52_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-2-q9-i",
+      "englishPdfPage": 226,
+      "tamilPdfPage": 233,
+      "classification": "verified",
+      "independentCheck": "AB·AC=(1,1)·(3,-3)=0 at A.",
+      "figure": "ex5-2-q9-i.svg",
+      "pairedSourceRecord": "g10-ch5-ex5-2.json",
+      "mathGate": "test_g10_ch5_ex52_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-2-q9-ii",
+      "englishPdfPage": 226,
+      "tamilPdfPage": 233,
+      "classification": "verified",
+      "independentCheck": "NM·NL=(6,-2)·(-3,-9)=0 at N.",
+      "figure": "ex5-2-q9-ii.svg",
+      "pairedSourceRecord": "g10-ch5-ex5-2.json",
+      "mathGate": "test_g10_ch5_ex52_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-2-q10",
+      "englishPdfPage": 227,
+      "tamilPdfPage": 234,
+      "classification": "verified",
+      "independentCheck": "Opposite directed side differences match up to sign: (7.5,-7.5) and (-7.5,1.5).",
+      "figure": "ex5-2-q10.svg",
+      "pairedSourceRecord": "g10-ch5-ex5-2.json",
+      "mathGate": "test_g10_ch5_ex52_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-2-q11",
+      "englishPdfPage": 227,
+      "tamilPdfPage": 234,
+      "classification": "verified",
+      "independentCheck": "Diagonals bisect each other so D=A+C-B=(5,2).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-2.json",
+      "mathGate": "test_g10_ch5_ex52_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-2-q13",
+      "englishPdfPage": 227,
+      "tamilPdfPage": 234,
+      "classification": "verified",
+      "independentCheck": "Varignon's theorem follows from midpoint segments parallel to the diagonals; both pairs have slopes 7/10 and -7/12.",
+      "figure": "ex5-2-q13.svg",
+      "pairedSourceRecord": "g10-ch5-ex5-2.json",
+      "mathGate": "test_g10_ch5_ex52_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q1-i",
+      "englishPdfPage": 235,
+      "tamilPdfPage": 242,
+      "classification": "verified",
+      "independentCheck": "The midpoint is (5/2,-3/2). Its horizontal line is 2y+3=0.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-3.json",
+      "mathGate": "test_g10_ch5_ex53_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q1-ii",
+      "englishPdfPage": 235,
+      "tamilPdfPage": 242,
+      "classification": "verified",
+      "independentCheck": "The midpoint is (5/2,-3/2). Its vertical line is 2x-5=0.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-3.json",
+      "mathGate": "test_g10_ch5_ex53_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q2",
+      "englishPdfPage": 235,
+      "tamilPdfPage": 242,
+      "classification": "verified",
+      "independentCheck": "Isolate y=x+5/2, giving slope 1, inclination 45° and intercept 5/2.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-3.json",
+      "mathGate": "test_g10_ch5_ex53_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q3",
+      "englishPdfPage": 235,
+      "tamilPdfPage": 242,
+      "classification": "verified",
+      "independentCheck": "y=x/√3-3 gives x-√3y-3√3=0.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-3.json",
+      "mathGate": "test_g10_ch5_ex53_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q4",
+      "englishPdfPage": 235,
+      "tamilPdfPage": 242,
+      "classification": "verified",
+      "independentCheck": "Divide by 1-√3 and rationalize. The slope is (3+√3)/2 and the intercept is -3(1+√3)/2.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-3.json",
+      "mathGate": "test_g10_ch5_ex53_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q5",
+      "englishPdfPage": 235,
+      "tamilPdfPage": 243,
+      "classification": "verified",
+      "independentCheck": "The given two-point slope is 2/10 so its perpendicular slope is -5.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-3.json",
+      "mathGate": "test_g10_ch5_ex53_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q6",
+      "englishPdfPage": 236,
+      "tamilPdfPage": 243,
+      "classification": "verified",
+      "independentCheck": "Using the given inclination 45°, y-3=x-19 gives x-y-16=0.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-3.json",
+      "mathGate": "test_g10_ch5_ex53_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q7-i",
+      "englishPdfPage": 236,
+      "tamilPdfPage": 243,
+      "classification": "verified",
+      "independentCheck": "Slope is 16/15; both (2,2/3) and (-1/2,-2) satisfy 16x-15y-22=0.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-3.json",
+      "mathGate": "test_g10_ch5_ex53_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q7-ii",
+      "englishPdfPage": 236,
+      "tamilPdfPage": 243,
+      "classification": "verified",
+      "independentCheck": "Slope is 4/9; both (2,3) and (-7,-1) satisfy 4x-9y+19=0.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-3.json",
+      "mathGate": "test_g10_ch5_ex53_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q8",
+      "englishPdfPage": 236,
+      "tamilPdfPage": 243,
+      "classification": "verified",
+      "independentCheck": "The shortest path follows the line with direction (11,15), hence 15x-11y+46=0.",
+      "figure": "ex5-3-q8.svg",
+      "pairedSourceRecord": "g10-ch5-ex5-3.json",
+      "mathGate": "test_g10_ch5_ex53_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q9-i",
+      "englishPdfPage": 236,
+      "tamilPdfPage": 243,
+      "classification": "verified",
+      "independentCheck": "Midpoint of BC is (-2,4); the line through it and A(6,2) has equation x+4y-14=0.",
+      "figure": "ex5-3-q9.svg",
+      "pairedSourceRecord": "g10-ch5-ex5-3.json",
+      "mathGate": "test_g10_ch5_ex53_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q9-ii",
+      "englishPdfPage": 236,
+      "tamilPdfPage": 243,
+      "classification": "verified",
+      "independentCheck": "BC has slope 5/3, so its perpendicular through A obeys 3x+5y-28=0.",
+      "figure": "ex5-3-q9.svg",
+      "pairedSourceRecord": "g10-ch5-ex5-3.json",
+      "mathGate": "test_g10_ch5_ex53_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q10",
+      "englishPdfPage": 236,
+      "tamilPdfPage": 243,
+      "classification": "verified",
+      "independentCheck": "Inserting (-1,2) into 5x+4y yields 3.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-3.json",
+      "mathGate": "test_g10_ch5_ex53_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q12-i",
+      "englishPdfPage": 236,
+      "tamilPdfPage": 243,
+      "classification": "verified",
+      "independentCheck": "Intercept form x/4-y/6=1 gives 3x-2y-12=0.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-3.json",
+      "mathGate": "test_g10_ch5_ex53_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q12-ii",
+      "englishPdfPage": 236,
+      "tamilPdfPage": 243,
+      "classification": "verified",
+      "independentCheck": "Intercept form -x/5+4y/3=1 gives 3x-20y+15=0.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-3.json",
+      "mathGate": "test_g10_ch5_ex53_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q13-i",
+      "englishPdfPage": 236,
+      "tamilPdfPage": 243,
+      "classification": "verified",
+      "independentCheck": "Set y=0 and x=0 separately in 3x-2y=6, obtaining 2 and -3.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-3.json",
+      "mathGate": "test_g10_ch5_ex53_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q13-ii",
+      "englishPdfPage": 236,
+      "tamilPdfPage": 243,
+      "classification": "verified",
+      "independentCheck": "Set y=0 and x=0 separately in 4x+3y=-12, obtaining -3 and -4.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-3.json",
+      "mathGate": "test_g10_ch5_ex53_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q14-i",
+      "englishPdfPage": 236,
+      "tamilPdfPage": 243,
+      "classification": "verified",
+      "independentCheck": "Write intercepts 2t and 5t. Through (1,-4), t=1/2-4/5=-3/10, so 5x+2y+3=0.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-3.json",
+      "mathGate": "test_g10_ch5_ex53_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 3,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-3-q14-ii",
+      "englishPdfPage": 236,
+      "tamilPdfPage": 243,
+      "classification": "verified",
+      "independentCheck": "Equal nonzero intercepts give x+y=k. The given point sets k=-4.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-3.json",
+      "mathGate": "test_g10_ch5_ex53_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-4-q1-i",
+      "englishPdfPage": 241,
+      "tamilPdfPage": 248,
+      "classification": "verified",
+      "independentCheck": "y=3/5 is constant, hence its slope is zero.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-4.json",
+      "mathGate": "test_g10_ch5_ex54_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-4-q1-ii",
+      "englishPdfPage": 241,
+      "tamilPdfPage": 248,
+      "classification": "verified",
+      "independentCheck": "x=3/119 is constant, hence the line has no finite slope.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-4.json",
+      "mathGate": "test_g10_ch5_ex54_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-4-q2-i",
+      "englishPdfPage": 241,
+      "tamilPdfPage": 248,
+      "classification": "verified",
+      "independentCheck": "A parallel line has the same slope, 0.7.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-4.json",
+      "mathGate": "test_g10_ch5_ex54_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-4-q2-ii",
+      "englishPdfPage": 241,
+      "tamilPdfPage": 248,
+      "classification": "verified",
+      "independentCheck": "A perpendicular to vertical x=-11 is horizontal, with slope zero.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-4.json",
+      "mathGate": "test_g10_ch5_ex54_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-4-q3-i",
+      "englishPdfPage": 241,
+      "tamilPdfPage": 248,
+      "classification": "verified",
+      "independentCheck": "Both slopes are -4/3 and twice the first constant is different from the second, so the lines are distinct and parallel.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-4.json",
+      "mathGate": "test_g10_ch5_ex54_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-4-q3-ii",
+      "englishPdfPage": 241,
+      "tamilPdfPage": 248,
+      "classification": "verified",
+      "independentCheck": "The slopes -5/23 and 23/5 multiply to -1, so the lines are perpendicular.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-4.json",
+      "mathGate": "test_g10_ch5_ex54_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-4-q4",
+      "englishPdfPage": 241,
+      "tamilPdfPage": 248,
+      "classification": "verified",
+      "independentCheck": "-(p+3)/12 times 12/7 equals -1; p=4.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-4.json",
+      "mathGate": "test_g10_ch5_ex54_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-4-q5",
+      "englishPdfPage": 241,
+      "tamilPdfPage": 248,
+      "classification": "verified",
+      "independentCheck": "QR has slope -3/4. At (-5,2), 3x+4y=-7.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-4.json",
+      "mathGate": "test_g10_ch5_ex54_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-4-q6",
+      "englishPdfPage": 241,
+      "tamilPdfPage": 248,
+      "classification": "verified",
+      "independentCheck": "The given slope is 5/2; perpendicular slope -2/5 through (6,-2) gives 2x+5y=2.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-4.json",
+      "mathGate": "test_g10_ch5_ex54_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-4-q7",
+      "englishPdfPage": 241,
+      "tamilPdfPage": 248,
+      "classification": "verified",
+      "independentCheck": "BC has slope 5/2, giving altitude −2/5 through A. AC has slope 1/5, yielding altitude −5 through B.",
+      "figure": "ex5-4-q7.svg",
+      "pairedSourceRecord": "g10-ch5-ex5-4.json",
+      "mathGate": "test_g10_ch5_ex54_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-4-q8",
+      "englishPdfPage": 241,
+      "tamilPdfPage": 249,
+      "classification": "verified",
+      "independentCheck": "Midpoint (1,-1), normal (-10,6), gives 5x-3y=8.",
+      "figure": "ex5-4-q8.svg",
+      "pairedSourceRecord": "g10-ch5-ex5-4.json",
+      "mathGate": "test_g10_ch5_ex54_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-4-q9",
+      "englishPdfPage": 241,
+      "tamilPdfPage": 249,
+      "classification": "verified",
+      "independentCheck": "Intersection (1,1) satisfies both equations. A parallel line has normal (13,5), so 13x+5y=18.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-4.json",
+      "mathGate": "test_g10_ch5_ex54_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-4-q10",
+      "englishPdfPage": 241,
+      "tamilPdfPage": 249,
+      "classification": "verified",
+      "independentCheck": "Intersection (16/7,11/7) with perpendicular normal (7,4) gives 49x+28y=156.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-4.json",
+      "mathGate": "test_g10_ch5_ex54_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-4-q11",
+      "englishPdfPage": 241,
+      "tamilPdfPage": 249,
+      "classification": "verified",
+      "independentCheck": "Intersections (0,-2) and (-15/11,9/11) both satisfy 31x+15y=-30.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-4.json",
+      "mathGate": "test_g10_ch5_ex54_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-4-q12",
+      "englishPdfPage": 241,
+      "tamilPdfPage": 249,
+      "classification": "verified",
+      "independentCheck": "Intersection (9/4,0) and midpoint (-1,1) both satisfy 4x+13y=9.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-4.json",
+      "mathGate": "test_g10_ch5_ex54_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-5-q1",
+      "englishPdfPage": 241,
+      "tamilPdfPage": 249,
+      "classification": "verified",
+      "independentCheck": "Horizontal base 10 times height 5 divided by 2 is 25, choice B.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-5.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-5-q2",
+      "englishPdfPage": 241,
+      "tamilPdfPage": 249,
+      "classification": "verified",
+      "independentCheck": "Distance to the y axis is |x|=10. Of the choices, only x=10 is possible (choice A).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-5.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-5-q3",
+      "englishPdfPage": 241,
+      "tamilPdfPage": 249,
+      "classification": "verified",
+      "independentCheck": "x=11 describes a vertical line, parallel to the y axis (B).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-5.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-5-q4",
+      "englishPdfPage": 242,
+      "tamilPdfPage": 249,
+      "classification": "verified",
+      "independentCheck": "Line through (5,7) and (6,6) has y=12-x; x=3 gives 9 (C).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-5.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-5-q5",
+      "englishPdfPage": 242,
+      "tamilPdfPage": 249,
+      "classification": "verified",
+      "independentCheck": "Adding the given equations gives 4x=12, so (3,5) (C).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-5.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-5-q6",
+      "englishPdfPage": 242,
+      "tamilPdfPage": 249,
+      "classification": "verified",
+      "independentCheck": "(a-3)/(4-12)=1/8 gives a=2 (D).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-5.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-5-q7",
+      "englishPdfPage": 242,
+      "tamilPdfPage": 249,
+      "classification": "verified",
+      "independentCheck": "Original slope is -1 and its perpendicular slope is 1 (B).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-5.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-5-q8",
+      "englishPdfPage": 242,
+      "tamilPdfPage": 249,
+      "classification": "verified",
+      "independentCheck": "The negative reciprocal of 1/√3 is -√3 (B).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-5.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-5-q9",
+      "englishPdfPage": 242,
+      "tamilPdfPage": 250,
+      "classification": "verified",
+      "independentCheck": "The intercepts (5,0) and (0,8) determine 8x+5y=40 (A).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-5.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-5-q10",
+      "englishPdfPage": 242,
+      "tamilPdfPage": 250,
+      "classification": "verified",
+      "independentCheck": "Perpendicular to slope 7/3 through the origin gives 3x+7y=0 (C).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-5.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-5-q11",
+      "englishPdfPage": 242,
+      "tamilPdfPage": 250,
+      "classification": "verified",
+      "independentCheck": "The four slopes are 4/3, 3/4, -3/4, -4/3. Only the statement about lines 2 and 4 in the listed choices is true (C).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-5.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-5-q13",
+      "englishPdfPage": 242,
+      "tamilPdfPage": 250,
+      "classification": "verified",
+      "independentCheck": "The textbook defines this trapezium by exactly one pair of parallel opposite sides, choice B.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-5.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-5-q14",
+      "englishPdfPage": 242,
+      "tamilPdfPage": 250,
+      "classification": "verified",
+      "independentCheck": "Verify slopes of both pairs of opposite sides, option B.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-5.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-ex5-5-q15",
+      "englishPdfPage": 242,
+      "tamilPdfPage": 250,
+      "classification": "verified",
+      "independentCheck": "Substitution of (2,1) yields 3 and 7 for the two left sides in option B.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-5.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-unit-q1",
+      "englishPdfPage": 243,
+      "tamilPdfPage": 250,
+      "classification": "verified",
+      "independentCheck": "Midpoints (-1,3/2),(2,4),(5,3/2),(2,-1) have equal successive distances √61/2; unequal perpendicular diagonals of lengths 6 and 5 rule out a square/rectangle.",
+      "figure": "ex5-unit-q1.svg",
+      "pairedSourceRecord": "g10-ch5-ex5-unit.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-unit-q2",
+      "englishPdfPage": 243,
+      "tamilPdfPage": 250,
+      "classification": "verified",
+      "independentCheck": "|3x+y-7|=10 and y=x+3 give two points (7/2,13/2) and (-3/2,3/2).",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-unit.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-unit-q3",
+      "englishPdfPage": 243,
+      "tamilPdfPage": 251,
+      "classification": "verified",
+      "independentCheck": "All three lines contain (1,-1); the degenerate triangle has zero area.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-unit.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-unit-q4",
+      "englishPdfPage": 243,
+      "tamilPdfPage": 251,
+      "classification": "verified",
+      "independentCheck": "The signed double area 124-4k has absolute value 144. k=-5 gives a simple quadrilateral; the alternative k=67 gives crossing sides.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-unit.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 4,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-unit-q5",
+      "englishPdfPage": 243,
+      "tamilPdfPage": 251,
+      "classification": "verified",
+      "independentCheck": "Opposite side vectors are negatives; slopes 1/6 and -3 establish both pairs parallel.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-unit.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-unit-q6",
+      "englishPdfPage": 243,
+      "tamilPdfPage": 251,
+      "classification": "verified",
+      "independentCheck": "The intercepts solve z²-z-6=0 and are 3 or -2. Permuting them gives 2x-3y-6=0 and 3x-2y+6=0.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-unit.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-unit-q7",
+      "englishPdfPage": 243,
+      "tamilPdfPage": 251,
+      "classification": "verified",
+      "independentCheck": "The linear demand changes by 240/2=120 litres per rupee. At ₹17 the predicted weekly sales are 980+3×120=1340 litres.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-unit.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-unit-q8",
+      "englishPdfPage": 243,
+      "tamilPdfPage": 251,
+      "classification": "verified",
+      "independentCheck": "The midpoint (1,2) of (3,8) and (-1,-4) lies on the mirror x+3y=7; joining them is perpendicular to it.",
+      "figure": "ex5-unit-q8.svg",
+      "pairedSourceRecord": "g10-ch5-ex5-unit.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-unit-q9",
+      "englishPdfPage": 243,
+      "tamilPdfPage": 251,
+      "classification": "verified",
+      "independentCheck": "The intersection (1/13,5/13) gives equal intercepts 6/13, hence 13x+13y-6=0.",
+      "figure": null,
+      "pairedSourceRecord": "g10-ch5-ex5-unit.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    },
+    {
+      "id": "c10-5-unit-q10",
+      "englishPdfPage": 243,
+      "tamilPdfPage": 251,
+      "classification": "verified",
+      "independentCheck": "The crossing (-1/17,22/17) lies on 119x+102y-125=0, with slope -7/6 perpendicular to the target path.",
+      "figure": "ex5-unit-q10.svg",
+      "pairedSourceRecord": "g10-ch5-ex5-unit.json",
+      "mathGate": "test_g10_ch5_ex55_unit_release.cjs",
+      "rendered": {
+        "en": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        },
+        "ta": {
+          "workedSteps": 2,
+          "answerRendered": true,
+          "mathErrors": 0
+        }
+      }
+    }
+  ]
+}

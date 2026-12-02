@@ -517,6 +517,12 @@ for(const [grade,data] of Object.entries(classes)){
    for(const field of ['q','topic','label','title']) delete original[field].ta;
    for(const step of original.steps){delete step.ta;delete step.mathTa;}
    for(const field of ['questionMath','answerTa','answerMath']) delete original[field];
+   if(item.id==='c10-1-1-3-q4'){
+    const evidence=require('../data/textbook-fidelity/g10-practice-20261202.json').items.find(record=>record.id===item.id);
+    assert.deepEqual(evidence.pageImageReviewed,['en','ta']);
+    for(const language of ['en','ta']) assert.equal(item.q[language],evidence.textbookPrompt[language],'Printed graph question '+language);
+    original.q.en=evidence.previousEnglishQuestion;
+   }
    if(item.id==='c10-1-1-6-q7'){
     assert.match(original.q.en,/\(A\)m\^n \(B\)n\^m/);
     original.q.en=original.q.en.replace('(A)m^n (B)n^m','(A)mn (B)nm');

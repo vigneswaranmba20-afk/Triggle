@@ -16,7 +16,12 @@ vm.runInContext(pathScript,ctx,{filename:'g10-ch2-concepts.js'});
 const foundations=window.TRIGGLE_G10_CH2_PATH;
 assert.equal(foundations.chapterId,'g10-ch2');
 assert.equal(foundations.stages.length,15,'15 textbook-ordered foundation steps');
-const secOrder=foundations.stages.map(s=>Number(s.section.split('.')[1]));assert(secOrder.every((x,i)=>i===0||x>=secOrder[i-1]),'Concepts in textbook order');
+const secOrder=foundations.stages.flatMap(stage=>stage.section.split('–')).map(label=>{
+ assert.match(label,/^2\.\d+$/,'Expected a Chapter 2 section number');
+ return Number(label.slice(2));
+});
+assert.deepEqual([...new Set(secOrder)],Array.from({length:11},(_,i)=>i+1),'All sections from 2.1 to 2.11 are covered');
+assert(secOrder.every((x,i)=>i===0||x>=secOrder[i-1]),'Concepts in textbook order');
 const answerPositions=[0,0,0];
 for(const s of foundations.stages){
  assert.match(s.id,/^g10-ch2-/);

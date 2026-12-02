@@ -691,7 +691,7 @@ const entries=[
         }
       },
       {
-        "en": "Since q = 26 is an integer and the remainder is 3, 107 is of the form 4q + 3.",
+        "en": "Solving 4q + 3 = 107 gives q = (107 − 3)/4 = 26. The printed phrase “for any integer q” fails at q = 0, where 4q + 3 = 3. The representation holds for exactly one integer, q = 26.",
         "eq": "107 = 4q + 3 where q = 26 ∈ ℤ",
         "math": {
           "latex": "107=4q+3\\quad(\\text{where }q=26\\in\\mathbb{Z})",
@@ -700,10 +700,10 @@ const entries=[
         }
       }
     ],
-    "answer": "107 = 4(26) + 3, which is of the form 4q + 3 with integer q = 26.",
+    "answer": "107 = 4(26) + 3. The equality holds exactly when q = 26.",
     "answerMath": {
-      "latex": "107=4(26)+3=4q+3\\quad(q=26\\in\\mathbb{Z}).",
-      "fallback": "107 = 4(26) + 3, which is of the form 4q + 3 with integer q = 26.",
+      "latex": "107=4(26)+3,\\qquad 107=4q+3\\iff q=26.",
+      "fallback": "107 = 4(26) + 3. The equality holds exactly when q = 26.",
       "display": true
     },
     "kind": "textbook",

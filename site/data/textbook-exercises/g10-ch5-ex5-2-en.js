@@ -215,13 +215,13 @@ const entries = [
         "math": { "latex": "m=\\dfrac{\\cos\\theta-(-\\cos\\theta)}{-\\sin\\theta-\\sin\\theta}=\\dfrac{2\\cos\\theta}{-2\\sin\\theta}", "fallback": "m = (cos θ − (−cos θ)) / (−sin θ − sin θ) = (2 cos θ) / (−2 sin θ)", "display": true }
       },
       {
-        "en": "Cancel the common factor 2 and rewrite cos θ / sin θ as cot θ (assuming sin θ ≠ 0), leaving −cot θ.",
+        "en": "When sin θ ≠ 0, cancel 2 and use cos θ / sin θ = cot θ. When sin θ = 0, both x-coordinates are zero and the y-coordinates are 1 and −1. The line is vertical, so its slope is undefined.",
         "eq": "m = −cos θ / sin θ = −cot θ",
         "math": { "latex": "m=-\\dfrac{\\cos\\theta}{\\sin\\theta}=-\\cot\\theta", "fallback": "m = −cos θ / sin θ = −cot θ", "display": true }
       }
     ],
-    "answer": "−cot θ",
-    "answerMath": { "latex": "-\\cot\\theta", "fallback": "−cot θ", "display": true },
+    "answer": "−cot θ if sin θ ≠ 0. The slope is undefined if sin θ = 0.",
+    "answerMath": {"latex": "m=\\begin{cases}-\\cot\\theta & \\sin\\theta\\ne0\\\\\\text{no finite slope} & \\sin\\theta=0\\end{cases}", "fallback": "−cot θ if sin θ ≠ 0. The slope is undefined if sin θ = 0.", "display": true},
     "kind": "textbook", "edition": "2025",
     "source": "https://drive.google.com/file/d/13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of/view",
     "reference": "TN SCERT Standard Ten Mathematics revised 2025, Exercise 5.2 Q3(ii). EN printed p. 220 (PDF p. 226); TA printed p. 227 (PDF p. 233); Answer Appendix EN PDF p. 346 / TA PDF p. 361.",

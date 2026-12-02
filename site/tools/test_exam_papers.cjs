@@ -88,7 +88,7 @@ for (const year of [2022, 2023, 2024, 2025, 2026]) {
     if (q.relationship) expectedKeys.push('relationship');
     if (q.requiredFigure) expectedKeys.push('requiredFigure');
     if (q.requiredTable) expectedKeys.push('requiredTable');
-    assert.deepEqual(Object.keys(q), expectedKeys, 'A public exam record must only contain metadata');
+    assert.deepEqual(Object.keys(q).sort(), expectedKeys.sort(), 'A public exam record must only contain metadata');
   }
 }
 const solutions = Object.entries(index.solutions);
@@ -128,6 +128,20 @@ for (const row of index.questions) {
     const alt = figure.description || figure.alt;
     assert(alt.en && /[\u0b80-\u0bff]/u.test(alt.ta), asset);
   }
+}
+const overview = require(path.join(G10_DIR, 'chapters/overview.json'));
+assert.deepEqual(overview.chapters.map(c => c.id), [1, 2, 3, 4, 5, 6, 7, 8]);
+for (const chapter of overview.chapters) {
+  const pack = require(path.join(G10_DIR, 'chapters', chapter.id + '.json'));
+  const rows = index.questions.filter(q => q.chapter === chapter.id);
+  assert.deepEqual(pack.index.questions, rows);
+  const ids = new Set(rows.map(q => q.id));
+  const subset = obj => Object.fromEntries(Object.entries(obj).filter(([id]) => ids.has(id)));
+  assert.deepEqual(pack.index.solutions, subset(index.solutions));
+  assert.deepEqual(pack.prompts, subset(prompts));
+  assert.deepEqual(pack.index.practice, index.practice.filter(item => ids.has(item.references[0])));
+  assert.equal(chapter.total, rows.length);
+  assert.equal(chapter.worked, rows.filter(row => hasWorked(row, pack.prompts[row.id], pack.index.solutions[row.id])).length);
 }
 const sample = index.questions.find(row => expected.has(row.id));
 const samplePrompt = prompts[sample.id], sampleSolution = index.solutions[sample.id];

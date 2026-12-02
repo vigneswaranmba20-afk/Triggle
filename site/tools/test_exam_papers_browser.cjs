@@ -147,8 +147,40 @@ async function renderedQuestion(page, prompt, solution, locale) {
     return copy.textContent;
   }));
   const labels = locale === 'ta' ? ['அ','ஆ','இ','ஈ'] : ['a','b','c','d'];
+  if (prompt.options) {
+    assert((await final.locator('h3').innerText()).endsWith('(' + labels[prompt.correctOption] + ')'),
+      'Correct option label appears in final answer');
+  }
   assert.deepEqual(renderedOptions, (prompt.options || []).map((opt, i) =>
     '(' + labels[i] + ') ' + (typeof opt === 'string' ? opt : opt.fallback || opt[locale])));
+}
+
+async function checkChapterPayloads(page, url) {
+  await page.goto(url + '?lang=en&view=chapters');
+  await page.locator('.discover-chapter').first().waitFor();
+  const requested = () => page.evaluate(() => performance.getEntriesByType('resource')
+    .map(entry => new URL(entry.name).pathname)
+    .filter(path => path.startsWith('/site/exam-papers/') && path.endsWith('.json')));
+  const allData = ['/site/exam-papers/intelligence.json', '/site/exam-papers/questions.json'];
+  const overview = await requested();
+  assert(overview.includes('/site/exam-papers/chapters/overview.json'));
+  assert(!overview.some(url => allData.includes(url) || /\/chapters\/\d+\.json$/.test(url)),
+    'Chapter overview must not fetch question bodies');
+  await page.locator('[data-exam-id="chapter-1"]').click();
+  const examples = ['tn-g10-2026-q01', 'tn-g10-2025-q01'];
+  const accessibleNames = [];
+  for (const id of examples) {
+    const card = page.locator('a[data-exam-id="' + id + '"]');
+    await card.waitFor();
+    const name = await card.getAttribute('aria-label');
+    assert(name.includes('Question 1') && name.includes(id.split('-')[2]), 'Exam number and session in card name');
+    accessibleNames.push(name);
+  }
+  assert.notEqual(accessibleNames[0], accessibleNames[1], 'Distinct task previews for repeated paper numbers');
+  const chapter = await requested();
+  assert(chapter.includes('/site/exam-papers/chapters/1.json'));
+  assert(!chapter.some(url => allData.includes(url) || /\/chapters\/[2-8]\.json$/.test(url)),
+    'Only the selected chapter body should be requested');
 }
 
 async function checkFilters(page, url, expected) {
@@ -297,7 +329,15 @@ async function checkFilters(page, url, expected) {
         await page.locator('[data-exam-id="tn-g10-2026-q01"]').click();
         assert.equal(await page.locator('#epSolution').isVisible(), false);
         assert.equal(await page.locator('.ep-options li').count(), 4);
+        const hint = page.locator('.ep-hint');
+        await hint.locator('summary').press('Enter');
+        assert.equal(await hint.locator('p').innerText(), prompts['tn-g10-2026-q01'].hint.en);
+        assert.equal(await page.locator('#epSolution').isVisible(), false, 'Hint leaves solution hidden');
+        await hint.locator('summary').press('Space');
+        const progress = await page.evaluate(() => localStorage.getItem('triggle.learned.v119'));
         await page.getByRole('button', { name: 'Show solution' }).press('Enter');
+        assert.equal(await page.evaluate(() => localStorage.getItem('triggle.learned.v119')), progress,
+          'Revealing a worked answer must preserve saved learning state');
         assert.equal(await page.locator('#epReveal').getAttribute('aria-expanded'), 'true');
         await page.click('#epLangTa');
         assert.match(await page.locator('.ep-prompt').innerText(), /சமனிச்சார்பு/);
@@ -409,6 +449,7 @@ async function checkFilters(page, url, expected) {
           assert.equal(await page.locator('.discover-chapter').count(), 8);
           assert.equal(new URL(page.url()).searchParams.has('chapter'), false);
           await checkHome(page, 'en');
+          await checkChapterPayloads(page, url);
           await checkFilters(page, url, expected);
           await page.goto(url + '?lang=ta&paper=2025-mar&question=bad');
           await page.locator('#epContent a').first().click();
@@ -484,6 +525,7 @@ async function checkFilters(page, url, expected) {
         }
 
         assert.deepEqual(errors, [], `Console/page errors at ${width}px: ${errors.join('; ')}`);
+        console.log('PASS examination reader at ' + width + ' CSS px');
         await ctx.close();
       }
 
@@ -530,18 +572,19 @@ async function checkFilters(page, url, expected) {
         }
       }
       // A partial fetch failure in a bookmarked chapter retains the actual language and filters.
-      failPractice = true;
+      let failChapter = true;
+      await page.route(/\/chapters\/1\.json(?:\?|$)/, route => failChapter ? route.abort() : route.continue());
       await page.goto(url + '?lang=ta&view=chapters&chapter=1&marks=5');
       await page.getByRole('alert').waitFor();
       assert.equal(await page.locator('[data-exam-id]').count(), 0);
-      failPractice = false;
+      failChapter = false;
       await page.getByRole('button', {name:'மீண்டும் முயலவும்'}).click();
       await page.locator('[data-exam-id^="tn-g10-"]').first().waitFor();
       assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
       assert.equal(new URL(page.url()).searchParams.get('marks'), '5');
       assert.equal(new URL(page.url()).searchParams.get('chapter'), '1');
       await recovery.close();
-      console.log('PASS Exam Intelligence V2 browser journey, 6 viewports, 200% text, bilingual mathematics, recovery, reference links and Grade 12 access');
+      console.log('PASS Grade 10 examination reader, all source IDs and languages, chapter filters, 6 viewports, 200% text, recovery, reference links and Grade 12 access');
     } finally {
       await browser.close();
       await srv.close();

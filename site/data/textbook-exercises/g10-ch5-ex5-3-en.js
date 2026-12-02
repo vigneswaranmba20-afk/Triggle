@@ -458,17 +458,17 @@ const entries = [
     },
     "steps": [
       {
-        "en": "Quick Solution Plan: At the start of the download (time x = 0 seconds), 100% of the song remains, so evaluate y at x = 0: y = 1 MB.",
+        "en": "Quick Solution Plan: Substitute x = 0 to find the fraction remaining at the start. The intercept 1 means that 100% of the file remains.",
         "eq": "At x = 0, y = −0.1(0) + 1 = 1",
         "math": { "latex": "\\text{At }x=0,\\quad y=-0.1(0)+1=1", "fallback": "At x = 0, y = −0.1(0) + 1 = 1", "display": true }
       },
       {
-        "en": "Understand Deeply — The y-intercept c = 1 represents the starting amount remaining before any seconds pass, which equals the total size of the song (1 MB).",
-        "eq": "Total MB = 1",
-        "math": { "latex": "\\text{Total size}=1\\text{ MB}", "fallback": "Total MB = 1", "display": true }
+        "en": "Understand Deeply — The same percentages fit files of different sizes. At 5 seconds half of either a 2 MB or a 4 MB file remains. The model would give a total of 1 MB only if y measured remaining megabytes directly. Both textbook answer keys print “1”.",
+        "eq": "At 5 s, y = 1/2. Files of 2 MB and 4 MB then have 1 MB and 2 MB remaining, respectively.",
+        "math": {"latex": "\\begin{aligned}y(5)&=1-0.1(5)=\\tfrac12\\\\ \\tfrac12(2\\text{ MB})&=1\\text{ MB}\\\\ \\tfrac12(4\\text{ MB})&=2\\text{ MB}\\end{aligned}", "fallback": "At 5 s, y = 1/2. Files of 2 MB and 4 MB then have 1 MB and 2 MB remaining, respectively.", "display": true}
       }
     ],
-    "answer": "1 MB (1)", "answerMath": { "latex": "1\\text{ MB}", "fallback": "1 MB (1)", "display": true },
+    "answer": "100% remains initially. File size in MB is undetermined.", "answerMath": {"latex": "\\begin{gathered}y(0)=1=100\\%\\\\\\text{File size in MB is undetermined.}\\end{gathered}", "fallback": "100% remains initially. File size in MB is undetermined.", "display": true},
     "kind": "textbook", "edition": "2025",
     "source": "https://drive.google.com/file/d/13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of/view",
     "reference": "TN SCERT Standard Ten Mathematics revised 2025, Exercise 5.3 Q11(i). EN printed p. 230 (PDF p. 236); TA printed p. 237 (PDF p. 243); Answer Appendix EN PDF p. 346 / TA PDF p. 361.",

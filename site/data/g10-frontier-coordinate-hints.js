@@ -162,7 +162,12 @@
     "நடுக்கோடு ஒரு முனையையும் அதன் எதிர்ப்பக்கத்தின் நடுப்புள்ளியையும் இணைக்கிறது. நேர்க்கோட்டுச் சமன்பாட்டை நிர்ணயிக்கத் தேவையான இரண்டாவது புள்ளி அந்த நடுப்புள்ளியே.");
 
   add([
-    ["c10-5-ex5-3-q11-i","Quick Solution Plan: At the start of the download (time x = 0 seconds),"],
+    ["c10-5-ex5-3-q11-i","Quick Solution Plan: Substitute x = 0 to find the fraction remaining"]
+  ],
+    "Imagine two songs of different sizes. At the start, the same fraction of each remains. What extra measurement would let you convert that fraction to megabytes?",
+    "வெவ்வேறு அளவுள்ள இரண்டு பாடல்களை எடுத்துக்கொள்க. தொடக்கத்தில் இரண்டிலும் ஒரே விகிதம் மீதமுள்ளது. அந்த விகிதத்தை மெகாபைட்டாக மாற்ற வேறு எந்த அளவு தேவை?");
+
+  add([
     ["c10-5-ex5-3-q11-ii","Quick Solution Plan: When 75% is already downloaded, 25% remains (y = 0."],
     ["c10-5-ex5-3-q11-iii","Quick Solution Plan: Complete download means 0 MB remaining (y = 0, the"]
   ],

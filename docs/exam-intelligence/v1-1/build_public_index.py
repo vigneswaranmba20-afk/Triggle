@@ -119,6 +119,11 @@ def main():
         if old.get("sourceTableRequired") or row["id"] == "tn-g10-2025-q26":
             row["requiredTable"] = "question"
     by_id = {row["id"]: row for row in questions}
+    for path in sorted(PRACTICE.glob("*/relationships.json")):
+        for eid, match in json.loads(path.read_text()).items():
+            assert match["kind"] == "exact" and "relationship" not in by_id[eid]
+            assert all(match["evidence"][k] > 0 for k in ("englishPdfPage", "tamilPdfPage"))
+            by_id[eid]["relationship"] = {k: v for k, v in match.items() if k != "evidence"}
     expected = [str(i) for i in range(1, 43)] + ["43(a)", "43(b)", "44(a)", "44(b)"]
     for year in PAGE_GROUPS:
         assert {r["number"] for r in questions if r["year"] == year} == set(expected)
@@ -150,12 +155,28 @@ def main():
         "practice": review["practice"],
         "solutions": review["solutions"],
     }
-    for name, data in (("intelligence.json", output), ("questions.json", prompts)):
+    payloads = {"intelligence.json": output, "questions.json": prompts}
+    overview = []
+    for chapter in output["chapters"]:
+        num = chapter["id"]
+        group = [q for q in questions if q["chapter"] == num]
+        ids = {q["id"] for q in group}
+        overview.append(dict(chapter, total=len(ids), worked=len(ids.intersection(contract["available"]))))
+        chapter_index = dict(version=output["version"], chapters=output["chapters"], questions=group,
+            solutions={eid: review["solutions"][eid] for eid in sorted(ids) if eid in review["solutions"]},
+            practice=[r for r in review["practice"] if r["references"][0] in ids])
+        payloads[f"chapters/{num}.json"] = dict(index=chapter_index,
+            prompts={eid: prompts[eid] for eid in sorted(ids) if eid in prompts})
+    payloads["chapters/overview.json"] = dict(chapters=overview)
+    for name, data in payloads.items():
         rendered = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+        if name.startswith("chapters/"):
+            rendered = json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n"
         dest = PUBLIC / name
         if args.check:
             assert dest.read_text(encoding="utf-8") == rendered, f"Stale {name}"
         else:
+            dest.parent.mkdir(parents=True, exist_ok=True)
             dest.write_text(rendered, encoding="utf-8")
     print(f"PASS: {len(questions)} source records, {len(prompts)} bilingual worked questions, "
           f"{len(review['practice'])} separately authored practice records")

@@ -128,14 +128,14 @@ const entries=[
         "ta": "மர வரைபடத்தில் முதல் நிலையை 1-ஆம் தேர்வு (பந்துகள் 1 முதல் 6) எனவும், இரண்டாம் நிலையை மீதமுள்ள 5 பந்துகளிலிருந்து 2-ஆம் தேர்வு எனவும் குறிக்கவும் (ஒரே பந்து இருமுறை வராது)."
       },
       {
-        "en": "List the ordered pairs (1st pick, 2nd pick) from all 6 × 5 = 30 branches. Note that each of the 15 unordered pairs {i, j} appears in two orders: (i, j) and (j, i).",
+        "en": "The textbook key records the balls in order, so the tree gives 6 × 5 = 30 ordered pairs (i, j). If only the two balls picked together are recorded, (i, j) and (j, i) represent the same selection. This gives 30 ÷ 2 = 15 outcomes {i, j} with i < j.",
         "eq": "n(S) = 6 × 5 = 30 ordered pairs",
         "math": {
           "latex": "\\begin{aligned}S=\\{&(1,2),(1,3),(1,4),(1,5),(1,6),\\\\&(2,1),(2,3),(2,4),(2,5),(2,6),\\\\&(3,1),(3,2),(3,4),(3,5),(3,6),\\\\&(4,1),(4,2),(4,3),(4,5),(4,6),\\\\&(5,1),(5,2),(5,3),(5,4),(5,6),\\\\&(6,1),(6,2),(6,3),(6,4),(6,5)\\}\\end{aligned}",
           "display": true,
           "fallback": "n(S) = 6 × 5 = 30 ordered pairs"
         },
-        "ta": "அனைத்து 6 × 5 = 30 கிளைகளிலிருந்தும் கிடைக்கும் வரிசைச் சோடிகளை எழுதுக. 15 வரிசையற்ற சோடிகள் ஒவ்வொன்றும் (i, j) மற்றும் (j, i) என இரு வரிசைகளில் இடம்பெறும்."
+        "ta": "பாடநூல் விடையில் பந்துகள் வரிசையாகப் பதிவு செய்யப்பட்டுள்ளன. எனவே மர வரைபடத்தில் 6 × 5 = 30 வரிசைச் சோடிகள் (i, j) கிடைக்கும். ஒரே நேரத்தில் எடுத்த இரு பந்துகளை மட்டும் பதிவு செய்தால் (i, j), (j, i) இரண்டும் ஒரே தேர்வாகும். இவ்வாறு i < j எனக் கொண்டால் 30 ÷ 2 = 15 வரிசையற்ற சோடிகள் {i, j} கிடைக்கும்."
       }
     ],
     "answer": {

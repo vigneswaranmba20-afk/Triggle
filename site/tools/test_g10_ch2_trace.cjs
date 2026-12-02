@@ -8,8 +8,10 @@ const ctx={window:{}};vm.runInNewContext(read('data/g10-ch2-concepts.js'),ctx,{t
 const entry=ctx.window.TRIGGLE_G10_CH2_PATH;
 assert.equal(entry.chapterId,'g10-ch2');
 assert.equal(entry.stages.length,15,'15 short, textbook-ordered foundations');
-const sections=['2.2','2.3','2.3','2.4','2.5','2.5','2.6','2.6','2.7','2.7','2.8','2.9','2.10','2.10','2.11'];
+const sections=['2.1–2.2','2.3','2.3','2.4','2.5','2.5','2.6','2.6','2.7','2.7','2.8','2.9','2.10','2.10','2.11'];
 assert.equal(JSON.stringify(entry.stages.map(s=>s.section)),JSON.stringify(sections));
+assert.match(entry.stages[0].idea.en,/counting marks/);
+assert.match(entry.stages[0].idea.ta,/கீறல்/);
 const answerKey=new Map([
  ['g10-ch2-division',String(42%5)],['g10-ch2-gcd','6'],['g10-ch2-bezout','x = −2, y = 3'],
  ['g10-ch2-primes','24'],['g10-ch2-modulo','11 a.m.'],['g10-ch2-congruence','13'],

@@ -326,3 +326,18 @@
 @media (max-height: 32rem), (max-width: 40rem) {
   body.ep-student .ep-header.appbar { position: static; }
 }
+
+.ep-question-list > li {
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 7rem;
+}
+.ep-position { white-space: nowrap; }
+.ep-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

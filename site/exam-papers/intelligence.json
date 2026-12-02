@@ -233,7 +233,13 @@
       "number": "21",
       "marks": 2,
       "chapter": 5,
-      "pdfPage": 22
+      "pdfPage": 22,
+      "relationship": {
+        "kind": "exact",
+        "id": "c10-5-ex5-1-q7",
+        "exercise": "5.1",
+        "exerciseQuestion": "7"
+      }
     },
     {
       "id": "tn-g10-2024-q22",
@@ -415,7 +421,13 @@
       "marks": 8,
       "chapter": 4,
       "pdfPage": 26,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "relationship": {
+        "kind": "exact",
+        "id": "c10-4-ex4-2-q11",
+        "exercise": "4.2",
+        "exerciseQuestion": "11"
+      }
     },
     {
       "id": "tn-g10-2024-q43b",
@@ -735,7 +747,13 @@
       "number": "35",
       "marks": 5,
       "chapter": 5,
-      "pdfPage": 91
+      "pdfPage": 91,
+      "relationship": {
+        "kind": "exact",
+        "id": "c10-5-ex5-1-q6",
+        "exercise": "5.1",
+        "exerciseQuestion": "6"
+      }
     },
     {
       "id": "tn-g10-2025-q36",
@@ -1581,7 +1599,13 @@
       "marks": 8,
       "chapter": 4,
       "pdfPage": 91,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "relationship": {
+        "kind": "exact",
+        "id": "c10-4-ex4-2-q14",
+        "exercise": "4.2",
+        "exerciseQuestion": "14"
+      }
     },
     {
       "id": "tn-g10-2022-q43b",

@@ -83,8 +83,8 @@ const entries = [
       "display": true
     },
     "figureSrc": "assets/grade10-ch6/ex6-3-q1.svg",
-    "figureAlt": { "en": "Angle of depression 30 degrees from rock height 50 root 3 m equals alternate elevation 30 degrees at car.", "ta": "கிடைமட்டக் கோட்டிலிருந்து அளக்கப்படும் இறக்கக்கோணப் படம்." },
-    "figureCaption": { "en": "Car viewed from top of 50 root 3 m rock at 30 degrees depression for Exercise 6.3 Q1", "ta": "இறக்கக்கோணம் — செங்கோண முக்கோணப் படம்" },
+    "figureAlt": { "en": "Angle of depression 30 degrees from rock height 50 root 3 m equals alternate elevation 30 degrees at car.", "ta": "50√3 மீ உயரப் பாறையின் உச்சியிலிருந்து தரையில் உள்ள காருக்கான இறக்கக்கோணம் 30°. இந்தச் செங்கோண முக்கோணத்தின் கிடைமட்டப் பக்கம் பாறையின் அடிக்கும் காருக்கும் இடையிலுள்ள தொலைவு." },
+    "figureCaption": { "en": "Car viewed from top of 50 root 3 m rock at 30 degrees depression for Exercise 6.3 Q1", "ta": "பாறையின் உச்சியிலிருந்து காரைப் பார்த்தல்" },
     "kind": "textbook",
     "edition": "2025",
     "source": "https://drive.google.com/file/d/13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of/view",
@@ -189,8 +189,8 @@ const entries = [
       "display": true
     },
     "figureSrc": "assets/grade10-ch6/ex6-3-q2.svg",
-    "figureAlt": { "en": "Second building is 120 m tall and first building roof is at 45 degrees depression across 70 m gap.", "ta": "கோபுர உச்சியிலிருந்து இறக்கக்கோணப் பார்வைக் கோடு படம்." },
-    "figureCaption": { "en": "Two buildings 70 m apart with 45 degrees depression for Exercise 6.3 Q2", "ta": "இறக்கக்கோணம் — கிடைமட்டத் தொலைவுப் படம்" },
+    "figureAlt": { "en": "Second building is 120 m tall and first building roof is at 45 degrees depression across 70 m gap.", "ta": "இரு கட்டடங்களுக்கு இடையிலான கிடைமட்டத் தொலைவு 70 மீ. 120 மீ உயரமுள்ள இரண்டாம் கட்டடத்தின் உச்சியிலிருந்து முதல் கட்டடத்தின் உச்சிக்கான இறக்கக்கோணம் 45°." },
+    "figureCaption": { "en": "Two buildings 70 m apart with 45 degrees depression for Exercise 6.3 Q2", "ta": "இரு கட்டடங்களின் உயர வேறுபாடு" },
     "kind": "textbook",
     "edition": "2025",
     "source": "https://drive.google.com/file/d/13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of/view",

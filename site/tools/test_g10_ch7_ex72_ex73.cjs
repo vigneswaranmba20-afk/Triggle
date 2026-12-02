@@ -216,7 +216,12 @@ const q72_5_V2 = (1 / 3) * PI * 8 * 8 * 6;
 const q72_5_diff = Math.abs(q72_5_V2 - q72_5_V1);
 assert.ok(close(q72_5_diff, 704 / 7));
 assert.equal(round2(round2(q72_5_V2) - round2(q72_5_V1)), 100.58);
-assert.ok(byId.get('c10-7-ex7-2-q5').answer.includes('100.58'));
+assert.equal(round2(q72_5_diff), 100.57);
+const q72_5 = byId.get('c10-7-ex7-2-q5');
+for (const answer of [q72_5.answer, q72_5.answerTa]) {
+  assert.ok(answer.includes('32π') && answer.includes('100.57'));
+}
+assert.ok(q72_5.steps.at(-1).en.includes('100.58'));
 
 // Q6: Volumes 3600 and 5040, same radius -> h1:h2
 assert.equal(3600 / 5040, 5 / 7);
@@ -253,7 +258,7 @@ assert.ok(q72_9.answer.includes('4186.29'), '7.2 Q9 must produce 4186.29');
 // Mutation check: forgetting (4/3) or using (R-r)^3 fails
 assert.equal(close((4 / 3) * PI * (12 - 9) ** 3, q72_9_V), false, 'Mutation: (R-r)^3 must fail');
 
-// Q10: Frustum h=16, r=8, R=20, price=40/L -> cost 418.36
+// Q10: Frustum h=16, r=8, R=20, price=40/L with π ≈ 22/7
 const q72_10_V_cm3 = (1 / 3) * PI * 16 * (20 * 20 + 20 * 8 + 8 * 8);
 const q72_10_litres = Math.floor((q72_10_V_cm3 / 1000) * 1000) / 1000; // 10.459 L
 assert.equal(q72_10_litres, 10.459);
@@ -262,7 +267,11 @@ const q72_10 = byId.get('c10-7-ex7-2-q10');
 for (const num of ['16', '8', '20', '40']) {
   assert.ok(q72_10.q.en.includes(num), `7.2 Q10 must use ${num}`);
 }
-assert.ok(q72_10.answer.includes('418.36'), '7.2 Q10 must produce 418.36');
+assert.equal(round2(q72_10_V_cm3 / 1000 * 40), 418.38);
+for (const answer of [q72_10.answer, q72_10.answerTa]) {
+  assert.ok(answer.includes('133.12π') && answer.includes('418.38'));
+}
+assert.ok(q72_10.steps.at(-1).en.includes('418.36'));
 // Mutation check: omitting R*r term in frustum formula fails
 assert.equal(close((1 / 3) * PI * 16 * (20 * 20 + 8 * 8), q72_10_V_cm3), false, 'Mutation: missing Rr must fail');
 
@@ -282,8 +291,10 @@ assert.ok(byId.get('c10-7-ex7-3-q2').answer.includes('66'));
 const q73_3_V = (2 / 3) * PI * 0.7 * 0.7 * 2.4;
 assert.ok(close(q73_3_V, 2.464));
 const q73_3 = byId.get('c10-7-ex7-3-q3');
-assert.ok(q73_3.answer.includes('2.46'), '7.3 Q3 must mention 2.46');
-assert.ok(q73_3.answer.includes('2 cm'), '7.3 Q3 must mention 2 cm (nearest whole cm³ note)');
+assert.equal(Math.round(q73_3_V), 2);
+assert.ok(q73_3.answerMath.en.fallback.startsWith('2 cm³'));
+assert.ok(q73_3.answerMath.ta.fallback.includes('2.46'));
+assert.ok(q73_3.steps.at(-1).en.includes('2.46'));
 // Mutation check: taking cone volume (1/3) instead of remaining (2/3) fails
 assert.equal(close((1 / 3) * PI * 0.7 * 0.7 * 2.4, q73_3_V), false, 'Mutation: 1/3 instead of 2/3 must fail');
 
@@ -297,7 +308,11 @@ assert.ok(byId.get('c10-7-ex7-3-q4').answer.includes('905.14'));
 const q73_5_V = PI * 1.5 * 1.5 * 9 + (4 / 3) * PI * 1.5 ** 3;
 assert.ok(close(q73_5_V, 1089 / 14));
 const q73_5 = byId.get('c10-7-ex7-3-q5');
-assert.ok(q73_5.answer.includes('77.78'));
+assert.equal(round2(q73_5_V), 77.79);
+for (const answer of [q73_5.answer, q73_5.answerTa]) {
+  assert.ok(answer.includes('24.75π') && answer.includes('77.79'));
+}
+assert.ok(q73_5.steps.at(-1).en.includes('77.78'));
 assert.ok(q73_5.answer.includes('mm³'), '7.3 Q5 answer must use mm³');
 assert.ok(q73_5.answerTa.includes('கன மி.மீ') || q73_5.answerTa.includes('மி.மீ³'), '7.3 Q5 answerTa must use கன மி.மீ / மி.மீ³');
 assert.ok(q73_5.answerMath.ta.latex.includes('மி.மீ}^3'), '7.3 Q5 answerMath.ta must use மி.மீ^3');

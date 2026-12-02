@@ -212,27 +212,32 @@ const entries=[
         }
       },
       {
-        en:"Rounding 2.464 cm³ to two decimal places gives 2.46 cm³ (which matches both the English and Tamil 2025 textbook answer keys). Note: rounding literally to the nearest whole cm³ as phrased in the English question gives 2 cm³.",
-        ta:"2.464 கன செ.மீ-ஐ இரண்டு தசம இடங்களுக்கு முழுமையாக்கினால் 2.46 கன செ.மீ கிடைக்கும் (இது 2025 தமிழ் மற்றும் ஆங்கிலப் பாடநூல் விடைக்குறிப்புடன் பொருந்துகிறது). முழு எண் கன செ.மீ-க்கு முழுமையாக்கினால் 2 கன செ.மீ ஆகும்.",
-        eq:"2.464 cm³ ≈ 2.46 cm³ (nearest whole cm³: 2 cm³)",
+        en:"The English question asks for the nearest whole cubic centimetre. The decimal part of 2.464 is below one half, so round down to 2. The printed answer key gives 2.46 cm³ to two decimal places.",
+        ta:"2.464 கன செ.மீ-ஐ இரண்டு தசம இடங்களுக்கு முழுமையாக்கினால் பாடநூல் விடையான 2.46 கன செ.மீ கிடைக்கும். ஆங்கில வினாவில் கேட்டபடி அருகிலுள்ள முழு கன செ.மீ-க்கு முழுமையாக்கினால் 2 கன செ.மீ கிடைக்கும்.",
+        eq:"2.464 cm³ ≈ 2 cm³ (nearest whole cm³)",
         math:{
-          latex:"2.464\\,\\mathrm{cm}^3\\approx2.46\\,\\mathrm{cm}^3",
-          fallback:"2.464 cm³ ≈ 2.46 cm³",
+          latex:"2.464\\,\\mathrm{cm}^3\\approx2\\,\\mathrm{cm}^3",
+          fallback:"2.464 cm³ ≈ 2 cm³ (nearest whole cm³)",
+          display:true
+        },
+        mathTa:{
+          latex:"2.464\\text{ செ.மீ}^3\\approx2.46\\text{ செ.மீ}^3",
+          fallback:"2.464 கன செ.மீ ≈ 2.46 கன செ.மீ",
           display:true
         }
       }
     ],
-    answer:"2.46 cm³ (2025 textbook key; 2 cm³ if rounded to the nearest whole cm³).",
-    answerTa:"2.46 கன செ.மீ (முழு எண் கன செ.மீ-க்கு முழுமையாக்கினால் 2 கன செ.மீ).",
+    answer:"2 cm³ to the nearest whole cubic centimetre.",
+    answerTa:"சுமார் 2.46 கன செ.மீ.",
     answerMath:{
       en:{
-        latex:"\\boxed{2.46\\,\\mathrm{cm}^3}",
-        fallback:"2.46 cm³",
+        latex:"\\boxed{2\\,\\mathrm{cm}^3}",
+        fallback:"2 cm³ to the nearest whole cubic centimetre.",
         display:true
       },
       ta:{
         latex:"\\boxed{2.46\\text{ செ.மீ}^3}",
-        fallback:"2.46 கன செ.மீ",
+        fallback:"சுமார் 2.46 கன செ.மீ.",
         display:true
       }
     }
@@ -365,27 +370,27 @@ const entries=[
         }
       },
       {
-        en:"Compute each part with π = 22/7 and r = 1.5 mm: cylinder ≈ 63.64 mm³ and sphere ≈ 14.14 mm³, giving 77.78 mm³ (note: exact value 1089/14 = 77.7857… mm³).",
-        ta:"π = 22/7 மற்றும் r = 1.5 மி.மீ எனப் பிரதியிட, உருளைப் பகுதியின் கனஅளவு ≈ 63.64 மி.மீ³ மற்றும் கோளப் பகுதியின் கனஅளவு ≈ 14.14 மி.மீ³ ஆகும். இவற்றின் கூட்டுத்தொகை 77.78 மி.மீ³ (துல்லிய மதிப்பு 1089/14 ≈ 77.7857… மி.மீ³).",
-        eq:"V = 63.64 + 14.14 = 77.78 mm³",
+        en:"Add the exact volumes, then approximate π by 22/7 and round once to get 77.79 mm³. Rounding the parts first gives 63.64 + 14.14 = 77.78 mm³, the value in the printed key.",
+        ta:"முதலில் துல்லியமான கனஅளவுகளைக் கூட்டுக. π ≈ 22/7 எனக் கொண்டு இறுதியில் முழுமையாக்கினால் 77.79 கன மி.மீ கிடைக்கும். இரு பகுதிகளையும் தனித்தனியே முழுமையாக்கிக் கூட்டினால் பாடநூல் விடையான 63.64 + 14.14 = 77.78 கன மி.மீ கிடைக்கும்.",
+        eq:"V = 20.25π + 4.5π = 24.75π mm³",
         math:{
-          latex:"\\begin{aligned}V_{\\text{cyl}}&=\\dfrac{22}{7}\\times(1.5)^2\\times9\\approx63.64\\,\\mathrm{mm}^3\\\\V_{\\text{sph}}&=\\dfrac{4}{3}\\times\\dfrac{22}{7}\\times(1.5)^3\\approx14.14\\,\\mathrm{mm}^3\\\\V&=63.64+14.14=77.78\\,\\mathrm{mm}^3\\end{aligned}",
-          fallback:"V = 63.64 + 14.14 = 77.78 mm³",
+          latex:"V=\\pi(1.5)^2(9)+\\frac43\\pi(1.5)^3=24.75\\pi\\,\\mathrm{mm}^3",
+          fallback:"V = 20.25π + 4.5π = 24.75π mm³",
           display:true
         }
       }
     ],
-    answer:"77.78 mm³ of medicine (exact 1089/14 mm³).",
-    answerTa:"அடைக்கப்படும் மருந்தின் கனஅளவு = 77.78 கன மி.மீ (துல்லியமாக 1089/14 கன மி.மீ).",
+    answer:"24.75π mm³ (about 77.79 mm³ using π ≈ 22/7).",
+    answerTa:"மருந்தின் கனஅளவு 24.75π கன மி.மீ (π ≈ 22/7 எனில் சுமார் 77.79 கன மி.மீ).",
     answerMath:{
       en:{
-        latex:"\\boxed{77.78\\,\\mathrm{mm}^3}",
-        fallback:"77.78 mm³",
+        latex:"\\boxed{24.75\\pi\\,\\mathrm{mm}^3}",
+        fallback:"24.75π mm³ (about 77.79 mm³ using π ≈ 22/7).",
         display:true
       },
       ta:{
-        latex:"\\boxed{77.78\\text{ மி.மீ}^3}",
-        fallback:"77.78 கன மி.மீ",
+        latex:"\\boxed{24.75\\pi\\text{ மி.மீ}^3}",
+        fallback:"மருந்தின் கனஅளவு 24.75π கன மி.மீ (π ≈ 22/7 எனில் சுமார் 77.79 கன மி.மீ).",
         display:true
       }
     }

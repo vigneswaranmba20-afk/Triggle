@@ -627,7 +627,7 @@ const entries = [
     "figureSrc": "assets/grade10-ch5/ex5-1-q8.svg",
     "figureAlt": {
       "en": "Coordinate diagram of triangle ABC with vertices A(7,7), B(15,7), C(12,1) and midpoint triangle P(11,7), Q(13.5,4), R(9.5,4) inside it.",
-      "ta": "A(7,7), B(15,7), C(12,1) முனைகளையும் நடுப்புள்ளி முக்கோணம் PQR-யையும் காட்டும் வரைபடம்."
+      "ta": "ABC முக்கோணத்தின் முனைகள் A(7,7), B(15,7), C(12,1). அதன் பக்க நடுப்புள்ளிகள் P(11,7), Q(13.5,4), R(9.5,4) இணைக்கப்பட்டு உள்ளே PQR முக்கோணம் அமைந்துள்ளது."
     },
     "figureCaption": { "en": "Midpoint triangle ΔPQR has 1/4 the area of ΔABC", "ta": "நடுப்புள்ளி முக்கோணம் ΔPQR பரப்பு = ΔABC பரப்பில் 1/4" },
     "kind": "textbook",
@@ -680,7 +680,7 @@ const entries = [
     "figureSrc": "assets/grade10-ch5/ex5-1-q9.svg",
     "figureAlt": {
       "en": "Outer concrete patio quadrilateral A(-4,-8), B(8,-4), C(6,10), D(-10,6) surrounding inner swimming pool quadrilateral E(-3,-5), F(6,-2), G(3,7), H(-6,4).",
-      "ta": "நீச்சல் குளம் EFGH மற்றும் சுற்றியுள்ள கான்கிரீட் உள்முற்றம் ABCD ஆயத்தொலைகளைக் காட்டும் வரைபடம்."
+      "ta": "வெளி நாற்கர முற்றத்தின் முனைகள் A(−4,−8), B(8,−4), C(6,10), D(−10,6). அதன் உள்ளே நீச்சல் குளத்தின் முனைகள் E(−3,−5), F(6,−2), G(3,7), H(−6,4)."
     },
     "figureCaption": { "en": "Outer patio ABCD minus inner pool EFGH", "ta": "வெளி நாற்கரம் ABCD − உள் குளம் EFGH" },
     "kind": "textbook",
@@ -851,7 +851,7 @@ const entries = [
         "math": { "latex": "B(-4,-2),\\quad C(2,-1),\\quad E(1.5,1),\\quad G(-4.5,0.5)", "fallback": "B(−4, −2), C(2, −1), E(1.5, 1), G(−4.5, 0.5)", "display": true }
       },
       {
-        "en": "Understand Deeply — Multiply the four downward cross-products S₁ and the four upward cross-products S₂ carefully, watching decimal decimals (0.5 and 1.5) and signs.",
+        "en": "Understand Deeply — Multiply the four downward cross-products S₁ and the four upward cross-products S₂ carefully, tracking the decimals (0.5 and 1.5) and their signs.",
         "eq": "S₁ = (−4)(−1)+(2)(1)+(1.5)(0.5)+(−4.5)(−2) = 4+2+0.75+9 = 15.75; S₂ = (−2)(2)+(−1)(1.5)+(1)(−4.5)+(0.5)(−4) = −4−1.5−4.5−2 = −12",
         "math": { "latex": "\\begin{aligned}S_1&=(-4)(-1)+(2)(1)+(1.5)(0.5)+(-4.5)(-2)=4+2+0.75+9=15.75\\\\ S_2&=(-2)(2)+(-1)(1.5)+(1)(-4.5)+(0.5)(-4)=-4-1.5-4.5-2=-12\\end{aligned}", "fallback": "S₁ = (−4)(−1)+(2)(1)+(1.5)(0.5)+(−4.5)(−2) = 4+2+0.75+9 = 15.75; S₂ = (−2)(2)+(−1)(1.5)+(1)(−4.5)+(0.5)(−4) = −4−1.5−4.5−2 = −12", "display": true }
       },
@@ -861,8 +861,8 @@ const entries = [
         "math": { "latex": "\\text{Area}(BCEG)=\\dfrac{1}{2}|15.75-(-12)|=\\dfrac{27.75}{2}=13.875\\approx 13.88\\text{ sq. units}", "fallback": "Area(BCEG) = (1/2)|15.75 − (−12)| = 27.75/2 = 13.875 ≈ 13.88 sq. units", "display": true }
       }
     ],
-    "answer": "13.88 sq. units",
-    "answerMath": { "latex": "13.88\\text{ sq. units}", "fallback": "13.88 sq. units", "display": true },
+    "answer": "13.875 sq. units ≈ 13.88 sq. units",
+    "answerMath": { "latex": "13.875\\text{ sq. units}\\approx 13.88\\text{ sq. units}", "fallback": "13.875 sq. units ≈ 13.88 sq. units", "display": true },
     "figureSrc": "assets/grade10-ch5/ex5-1-q11-iii.svg",
     "figureAlt": {
       "en": "Coordinate grid highlighting quadrilateral BCEG formed by B(-4,-2), C(2,-1), E(1.5,1), and G(-4.5,0.5).",

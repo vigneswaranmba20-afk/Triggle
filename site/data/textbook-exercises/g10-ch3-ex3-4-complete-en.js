@@ -49,14 +49,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Factorize the numerator x² − 1 using the difference of squares identity (x − 1)(x + 1), and factor out x from the denominator x² + x.",
+        "en": "Factorize the numerator x² − 1 using the difference of squares identity (x − 1)(x + 1), and factor out x from the denominator x² + x. The original denominators require x ≠ 0, −1.",
         "eq": "(x² − 1)/(x² + x) = [(x − 1)(x + 1)] / [x(x + 1)]",
         "math": {
           "latex": "\\dfrac{x^2-1}{x^2+x}=\\dfrac{(x-1)(x+1)}{x(x+1)}",
           "fallback": "(x² − 1)/(x² + x) = [(x − 1)(x + 1)] / [x(x + 1)]",
           "display": true
         },
-        "ta": "தொகுதியை வர்க்கங்களின் வித்தியாசமாக (x − 1)(x + 1) எனவும் பகுதியை x(x + 1) எனவும் காரணிப்படுத்துக."
+        "ta": "தொகுதியை வர்க்கங்களின் வித்தியாசமாக (x − 1)(x + 1) எனவும் பகுதியை x(x + 1) எனவும் காரணிப்படுத்துக. மூலக் கோவையின் பகுதிகள் பூச்சியமாகக் கூடாது என்பதால் x ≠ 0, −1."
       },
       {
         "en": "Cancel the common factor (x + 1) from the numerator and denominator. Therefore, the rational expression in its lowest form is (x − 1)/x.",
@@ -123,14 +123,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Factorize the numerator x² − 11x + 18 into (x − 9)(x − 2) and the denominator x² − 4x + 4 into (x − 2)².",
+        "en": "Factorize the numerator x² − 11x + 18 into (x − 9)(x − 2) and the denominator x² − 4x + 4 into (x − 2)². The original denominators require x ≠ 2.",
         "eq": "(x² − 11x + 18)/(x² − 4x + 4) = [(x − 9)(x − 2)] / [(x − 2)(x − 2)]",
         "math": {
           "latex": "\\dfrac{x^2-11x+18}{x^2-4x+4}=\\dfrac{(x-9)(x-2)}{(x-2)(x-2)}",
           "fallback": "(x² − 11x + 18)/(x² − 4x + 4) = [(x − 9)(x − 2)] / [(x − 2)(x − 2)]",
           "display": true
         },
-        "ta": "தொகுதி (x − 9)(x − 2) என்றும் பகுதி (x − 2)² என்றும் காரணிப்படும்."
+        "ta": "தொகுதி (x − 9)(x − 2) என்றும் பகுதி (x − 2)² என்றும் காரணிப்படும். மூலக் கோவையின் பகுதிகள் பூச்சியமாகக் கூடாது என்பதால் x ≠ 2."
       },
       {
         "en": "Cancel the common factor (x − 2) from the numerator and denominator. Therefore, the expression in its lowest form is (x − 9)/(x − 2).",
@@ -197,14 +197,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Factor out 9x from the numerator 9x² + 81x and factor out x from the denominator x³ + 8x² − 9x.",
+        "en": "Factor out 9x from the numerator 9x² + 81x and factor out x from the denominator x³ + 8x² − 9x. The original denominators require x ≠ 0, −9, 1.",
         "eq": "(9x² + 81x)/(x³ + 8x² − 9x) = [9x(x + 9)] / [x(x² + 8x − 9)]",
         "math": {
           "latex": "\\dfrac{9x^2+81x}{x^3+8x^2-9x}=\\dfrac{9x(x+9)}{x(x^2+8x-9)}",
           "fallback": "(9x² + 81x)/(x³ + 8x² − 9x) = [9x(x + 9)] / [x(x² + 8x − 9)]",
           "display": true
         },
-        "ta": "தொகுதியிலிருந்து 9x ஐயும் பகுதியிலிருந்து x ஐயும் பொதுக்காரணியாக வெளியே எடுக்க."
+        "ta": "தொகுதியிலிருந்து 9x ஐயும் பகுதியிலிருந்து x ஐயும் பொதுக்காரணியாக வெளியே எடுக்க. மூலக் கோவையின் பகுதிகள் பூச்சியமாகக் கூடாது என்பதால் x ≠ 0, −9, 1."
       },
       {
         "en": "Factorize the quadratic x² + 8x − 9 into (x + 9)(x − 1), then cancel the common factors x and (x + 9). Therefore, the rational expression in its lowest form is 9/(x − 1).",
@@ -271,14 +271,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Factorize the numerator p² − 3p − 40 into (p − 8)(p + 5) and factor out 2p from the denominator 2p³ − 24p² + 64p.",
+        "en": "Factorize the numerator p² − 3p − 40 into (p − 8)(p + 5) and factor out 2p from the denominator 2p³ − 24p² + 64p. The original denominators require p ≠ 0, 4, 8.",
         "eq": "(p² − 3p − 40)/(2p³ − 24p² + 64p) = [(p − 8)(p + 5)] / [2p(p² − 12p + 32)]",
         "math": {
           "latex": "\\dfrac{p^2-3p-40}{2p^3-24p^2+64p}=\\dfrac{(p-8)(p+5)}{2p(p^2-12p+32)}",
           "fallback": "(p² − 3p − 40)/(2p³ − 24p² + 64p) = [(p − 8)(p + 5)] / [2p(p² − 12p + 32)]",
           "display": true
         },
-        "ta": "தொகுதியை (p − 8)(p + 5) எனக் காரணிப்படுத்துக. பகுதியிலிருந்து 2p ஐ வெளியே எடுக்க."
+        "ta": "தொகுதியை (p − 8)(p + 5) எனக் காரணிப்படுத்துக. பகுதியிலிருந்து 2p ஐ வெளியே எடுக்க. மூலக் கோவையின் பகுதிகள் பூச்சியமாகக் கூடாது என்பதால் p ≠ 0, 4, 8."
       },
       {
         "en": "Factorize p² − 12p + 32 into (p − 8)(p − 4) and cancel the common factor (p − 8). Therefore, the rational expression in its lowest form is (p + 5)/[2p(p − 4)].",
@@ -513,18 +513,22 @@ const entries=[
         "ta": "எளிய வடிவத்தின் பகுதி x − 1 என்பதால் அதன் விலக்கப்பட்ட மதிப்பு 1. கொடுக்கப்பட்ட மூலக் கோவை x = −2 இலும் வரையறுக்கப்படாது."
       }
     ],
-    "answer": "1",
+    "answer": "Lowest form excludes 1. The original expression is undefined at −2 and 1.",
     "answerMath": {
-      "latex": "1",
-      "fallback": "1",
-      "display": true
+      "en": [
+        "Lowest form excludes 1. The original expression is undefined at −2 and 1."
+      ],
+      "ta": [
+        "எளிய வடிவத்தின் விலக்கப்பட்ட மதிப்பு 1. மூலக் கோவை −2 மற்றும் 1 ஆகிய மதிப்புகளில் வரையறுக்கப்படாது."
+      ]
     },
     "kind": "textbook",
     "edition": "2025",
     "source": "https://drive.google.com/file/d/13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of/view",
     "reference": "TN SCERT Standard Ten Mathematics revised 2025, English, Exercise 3.4 Q2(iii); printed p. 99, PDF p. 105; Answer Appendix printed p. 337, PDF p. 343; source image checked.",
     "translationReview": "pending",
-    "traceStatus": "English and Tamil prompts checked against the 2025 exercise pages; numbered explanations reviewed"
+    "traceStatus": "English and Tamil prompts checked against the 2025 exercise pages; numbered explanations reviewed",
+    "answerTa": "எளிய வடிவத்தின் விலக்கப்பட்ட மதிப்பு 1. மூலக் கோவை −2 மற்றும் 1 ஆகிய மதிப்புகளில் வரையறுக்கப்படாது."
   },
   {
     "id": "c10-3-ex3-4-q2-iv",

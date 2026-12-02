@@ -1,0 +1,95 @@
+{
+  "browser": "156.0.8078.79",
+  "profile": {
+    "cssViewport": "360 × 800",
+    "transferMbpsDown": 4,
+    "transferMbpsUp": 1,
+    "rttMs": 60,
+    "cpuSlowdown": 4,
+    "httpCache": "disabled",
+    "contentEncoding": "identity"
+  },
+  "click": "Chromium PerformanceEventTiming duration from trusted chapter-card click, quantized to 8 ms. Null = below 16 ms reporting threshold or unreported.",
+  "trials": [
+    {
+      "revision": "before",
+      "cardsReadyMs": 2014.9000000003725,
+      "firstQuestionAfterClickMs": 248.1999999997206,
+      "eventMs": 448,
+      "inputDelayMs": 43.5,
+      "handlerMs": 234.39999999990687
+    },
+    {
+      "revision": "after",
+      "cardsReadyMs": 2304.100000000093,
+      "firstQuestionAfterClickMs": 460.79999999981374,
+      "eventMs": 192,
+      "inputDelayMs": 3.2999999998137355,
+      "handlerMs": 156.39999999990687
+    },
+    {
+      "revision": "after",
+      "cardsReadyMs": 1928.7999999998137,
+      "firstQuestionAfterClickMs": 437.5,
+      "eventMs": 240,
+      "inputDelayMs": 94.70000000018626,
+      "handlerMs": 98.29999999981374
+    },
+    {
+      "revision": "before",
+      "cardsReadyMs": 2010.6000000000931,
+      "firstQuestionAfterClickMs": 57,
+      "eventMs": 88,
+      "inputDelayMs": 27.600000000093132,
+      "handlerMs": 29.399999999906868
+    },
+    {
+      "revision": "before",
+      "cardsReadyMs": 1627.2999999998137,
+      "firstQuestionAfterClickMs": 122.60000000009313,
+      "eventMs": 200,
+      "inputDelayMs": 48.10000000009313,
+      "handlerMs": 74.5
+    },
+    {
+      "revision": "after",
+      "cardsReadyMs": 1601.6000000000931,
+      "firstQuestionAfterClickMs": 437.70000000018626,
+      "eventMs": 96,
+      "inputDelayMs": 50,
+      "handlerMs": 25.5
+    },
+    {
+      "revision": "after",
+      "cardsReadyMs": 1629.6000000000931,
+      "firstQuestionAfterClickMs": 321.09999999962747,
+      "eventMs": 32,
+      "inputDelayMs": 6.899999999906868,
+      "handlerMs": 16.699999999720603
+    },
+    {
+      "revision": "before",
+      "cardsReadyMs": 2224.899999999907,
+      "firstQuestionAfterClickMs": 126.60000000009313,
+      "eventMs": 240,
+      "inputDelayMs": 39.5,
+      "handlerMs": 87.10000000009313
+    },
+    {
+      "revision": "before",
+      "cardsReadyMs": 1892.7999999998137,
+      "firstQuestionAfterClickMs": 69.10000000009313,
+      "eventMs": 152,
+      "inputDelayMs": 14.100000000093132,
+      "handlerMs": 55.10000000009313
+    },
+    {
+      "revision": "after",
+      "cardsReadyMs": 2006.5,
+      "firstQuestionAfterClickMs": 367.70000000018626,
+      "eventMs": 120,
+      "inputDelayMs": 34.60000000009313,
+      "handlerMs": 60.299999999813735
+    }
+  ]
+}

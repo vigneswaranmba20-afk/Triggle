@@ -403,7 +403,7 @@ const entries=[
         }
       },
       {
-        "en": "Following the textbook's intermediate-area rounding convention, first use π=22/7 and round painted area to two decimal places.",
+        "en": "As a check, approximate π by 22/7. The painted area is about 678.86 cm².",
         "eq": "A = 216×22/7 = 678.857… ≈ 678.86 cm²",
         "math": {
           "latex": "\\begin{aligned}A&=216\\times\\frac{22}{7}\\\\&=678.857\\ldots\\\\&\\approx678.86\\,\\mathrm{cm}^2\\end{aligned}",
@@ -412,19 +412,19 @@ const entries=[
         }
       },
       {
-        "en": "Multiply the rounded painted area by ₹2 per cm². This gives the printed textbook answer. Keeping all digits until the very end would instead round to ₹1357.71; the one-paise difference is a rounding-order choice, not a new formula.",
-        "eq": "Cost = 678.86×₹2 = ₹1357.72",
+        "en": "Multiply the exact painted area by ₹2 per cm². Using π ≈ 22/7 gives ₹1357.71 to the nearest paise. Rounding the area first to 678.86 cm² gives the printed key’s ₹1357.72.",
+        "eq": "C = 2 × 216π = 432π rupees",
         "math": {
-          "latex": "\\begin{aligned}C&=678.86\\times2\\\\&=\\text{Rs.}\\,1357.72\\end{aligned}",
-          "fallback": "Cost = 678.86×₹2 = ₹1357.72",
+          "latex": "C=2(216\\pi)=432\\pi",
+          "fallback": "C = 2 × 216π = 432π rupees",
           "display": true
         }
       }
     ],
-    "answer": "Total cost = ₹1357.72 (using the textbook's intermediate-area rounding).",
+    "answer": "432π rupees (about ₹1357.71 using π ≈ 22/7).",
     "answerMath": {
-      "latex": "\\boxed{\\text{Rs.}\\,1357.72}",
-      "fallback": "Cost = ₹1357.72 (textbook rounding).",
+      "latex": "\\boxed{\\text{Rs.}\\,432\\pi}",
+      "fallback": "432π rupees (about ₹1357.71 using π ≈ 22/7).",
       "display": true
     },
     "figureSrc": "assets/grade10-ch7/ex7-1-q10.svg",

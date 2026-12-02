@@ -44,7 +44,7 @@ async function run() {
         for (const [view,params,selector] of [
           ['overview',{view:'chapters'},'.discover-chapter'],
           ['chapter',{view:'chapters',chapter:'1'},'[data-exam-id]'],
-          ['question',{view:'chapters',question:longest,answer:'1'},'#epSolution'],
+          ['question',{view:'chapters',chapter:paper.questions.find(q=>q.id===longest).chapter,question:longest,answer:'1'},'#epSolution'],
         ]) {
           await page.goto(url + new URLSearchParams({ lang, ...params }));
           await page.locator(selector).first().waitFor();

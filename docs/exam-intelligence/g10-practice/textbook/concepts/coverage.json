@@ -1,0 +1,440 @@
+{
+  "source": "2025 Grade 10 textbook Contents in each medium, PDF pages 5–6; runtime stage section fields",
+  "origin": "local",
+  "scope": "Source section labels and all rendered concept routes, correct-choice feedback and linked exercise destinations. Subsection-level syllabus and Tamil semantic review are separate.",
+  "routes": 194,
+  "links": 346,
+  "chapters": [
+    {
+      "chapter": 1,
+      "stages": 10,
+      "sections": [
+        {
+          "section": "1.1",
+          "stages": [
+            "g10-ch1-section-1"
+          ]
+        },
+        {
+          "section": "1.2",
+          "stages": [
+            "g10-ch1-section-2"
+          ]
+        },
+        {
+          "section": "1.3",
+          "stages": [
+            "g10-ch1-section-3"
+          ]
+        },
+        {
+          "section": "1.4",
+          "stages": [
+            "g10-ch1-section-4"
+          ]
+        },
+        {
+          "section": "1.5",
+          "stages": [
+            "g10-ch1-section-5"
+          ]
+        },
+        {
+          "section": "1.6",
+          "stages": [
+            "g10-ch1-section-6"
+          ]
+        },
+        {
+          "section": "1.7",
+          "stages": [
+            "g10-ch1-section-7"
+          ]
+        },
+        {
+          "section": "1.8",
+          "stages": [
+            "g10-ch1-section-8"
+          ]
+        },
+        {
+          "section": "1.9",
+          "stages": [
+            "g10-ch1-section-9"
+          ]
+        },
+        {
+          "section": "1.10",
+          "stages": [
+            "g10-ch1-section-10"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "stages": 15,
+      "sections": [
+        {
+          "section": "2.1",
+          "stages": [
+            "g10-ch2-division"
+          ]
+        },
+        {
+          "section": "2.2",
+          "stages": [
+            "g10-ch2-division"
+          ]
+        },
+        {
+          "section": "2.3",
+          "stages": [
+            "g10-ch2-gcd",
+            "g10-ch2-bezout"
+          ]
+        },
+        {
+          "section": "2.4",
+          "stages": [
+            "g10-ch2-primes"
+          ]
+        },
+        {
+          "section": "2.5",
+          "stages": [
+            "g10-ch2-modulo",
+            "g10-ch2-congruence"
+          ]
+        },
+        {
+          "section": "2.6",
+          "stages": [
+            "g10-ch2-sequence",
+            "g10-ch2-recursive"
+          ]
+        },
+        {
+          "section": "2.7",
+          "stages": [
+            "g10-ch2-ap",
+            "g10-ch2-ap-nth"
+          ]
+        },
+        {
+          "section": "2.8",
+          "stages": [
+            "g10-ch2-ap-sum"
+          ]
+        },
+        {
+          "section": "2.9",
+          "stages": [
+            "g10-ch2-gp"
+          ]
+        },
+        {
+          "section": "2.10",
+          "stages": [
+            "g10-ch2-gp-sum",
+            "g10-ch2-gp-infinite"
+          ]
+        },
+        {
+          "section": "2.11",
+          "stages": [
+            "g10-ch2-special"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "stages": 14,
+      "sections": [
+        {
+          "section": "3.1",
+          "stages": [
+            "g10-ch3-linear-3vars"
+          ]
+        },
+        {
+          "section": "3.2",
+          "stages": [
+            "g10-ch3-linear-3vars"
+          ]
+        },
+        {
+          "section": "3.3",
+          "stages": [
+            "g10-ch3-poly-gcd",
+            "g10-ch3-poly-lcm-law"
+          ]
+        },
+        {
+          "section": "3.4",
+          "stages": [
+            "g10-ch3-rational-excluded",
+            "g10-ch3-rational-ops"
+          ]
+        },
+        {
+          "section": "3.5",
+          "stages": [
+            "g10-ch3-poly-sqrt"
+          ]
+        },
+        {
+          "section": "3.6",
+          "stages": [
+            "g10-ch3-quad-form",
+            "g10-ch3-quad-solve",
+            "g10-ch3-discriminant",
+            "g10-ch3-roots-coeff"
+          ]
+        },
+        {
+          "section": "3.7",
+          "stages": [
+            "g10-ch3-variations"
+          ]
+        },
+        {
+          "section": "3.8",
+          "stages": [
+            "g10-ch3-quad-graphs"
+          ]
+        },
+        {
+          "section": "3.9",
+          "stages": [
+            "g10-ch3-matrix-types",
+            "g10-ch3-matrix-ops"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "stages": 12,
+      "sections": [
+        {
+          "section": "4.1",
+          "stages": [
+            "g10-ch4-similarity-vs-congruence"
+          ]
+        },
+        {
+          "section": "4.2",
+          "stages": [
+            "g10-ch4-similarity-vs-congruence",
+            "g10-ch4-similarity-criteria",
+            "g10-ch4-similarity-results",
+            "g10-ch4-similar-construction"
+          ]
+        },
+        {
+          "section": "4.3",
+          "stages": [
+            "g10-ch4-bpt-thales",
+            "g10-ch4-converse-bpt",
+            "g10-ch4-angle-bisector",
+            "g10-ch4-converse-abt",
+            "g10-ch4-triangle-construction"
+          ]
+        },
+        {
+          "section": "4.4",
+          "stages": [
+            "g10-ch4-pythagoras"
+          ]
+        },
+        {
+          "section": "4.5",
+          "stages": [
+            "g10-ch4-circles-tangents"
+          ]
+        },
+        {
+          "section": "4.6",
+          "stages": [
+            "g10-ch4-concurrency"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "stages": 12,
+      "sections": [
+        {
+          "section": "5.1",
+          "stages": [
+            "g10-ch5-distance-midpoint-centroid"
+          ]
+        },
+        {
+          "section": "5.2",
+          "stages": [
+            "g10-ch5-area-triangle",
+            "g10-ch5-collinearity"
+          ]
+        },
+        {
+          "section": "5.3",
+          "stages": [
+            "g10-ch5-area-quadrilateral"
+          ]
+        },
+        {
+          "section": "5.4",
+          "stages": [
+            "g10-ch5-inclination-slope",
+            "g10-ch5-parallel-perpendicular-slopes"
+          ]
+        },
+        {
+          "section": "5.5",
+          "stages": [
+            "g10-ch5-axes-and-parallel-lines",
+            "g10-ch5-slope-intercept-form",
+            "g10-ch5-point-slope-and-two-point",
+            "g10-ch5-intercept-form"
+          ]
+        },
+        {
+          "section": "5.6",
+          "stages": [
+            "g10-ch5-general-form",
+            "g10-ch5-parallel-perpendicular-general"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "stages": 10,
+      "sections": [
+        {
+          "section": "6.1",
+          "stages": [
+            "g10-ch6-trig-ratios",
+            "g10-ch6-quotient-reciprocal",
+            "g10-ch6-complementary-angles",
+            "g10-ch6-standard-angles"
+          ]
+        },
+        {
+          "section": "6.2",
+          "stages": [
+            "g10-ch6-identity-sin-cos",
+            "g10-ch6-identity-sec-cosec",
+            "g10-ch6-proving-identities"
+          ]
+        },
+        {
+          "section": "6.3",
+          "stages": [
+            "g10-ch6-angle-elevation",
+            "g10-ch6-angle-depression",
+            "g10-ch6-combined-elevation-depression"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "stages": 9,
+      "sections": [
+        {
+          "section": "7.1",
+          "stages": [
+            "g10-ch7-solids-and-units"
+          ]
+        },
+        {
+          "section": "7.2",
+          "stages": [
+            "g10-ch7-cylinder-surface-area",
+            "g10-ch7-cone-slant-surface",
+            "g10-ch7-sphere-hemisphere-surface",
+            "g10-ch7-frustum-surface-volume"
+          ]
+        },
+        {
+          "section": "7.3",
+          "stages": [
+            "g10-ch7-frustum-surface-volume",
+            "g10-ch7-volumes-cylinder-cone",
+            "g10-ch7-volumes-sphere-hemisphere"
+          ]
+        },
+        {
+          "section": "7.4",
+          "stages": [
+            "g10-ch7-combined-solids"
+          ]
+        },
+        {
+          "section": "7.5",
+          "stages": [
+            "g10-ch7-conversion-volume-conservation"
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "stages": 15,
+      "sections": [
+        {
+          "section": "8.1",
+          "stages": [
+            "g10-ch8-mean"
+          ]
+        },
+        {
+          "section": "8.2",
+          "stages": [
+            "g10-ch8-range",
+            "g10-ch8-deviations",
+            "g10-ch8-variance",
+            "g10-ch8-standard-deviation",
+            "g10-ch8-ungrouped-methods",
+            "g10-ch8-grouped-data"
+          ]
+        },
+        {
+          "section": "8.3",
+          "stages": [
+            "g10-ch8-coefficient-of-variation"
+          ]
+        },
+        {
+          "section": "8.4",
+          "stages": [
+            "g10-ch8-sample-space",
+            "g10-ch8-tree-diagrams",
+            "g10-ch8-event-types",
+            "g10-ch8-probability"
+          ]
+        },
+        {
+          "section": "8.5",
+          "stages": [
+            "g10-ch8-event-algebra"
+          ]
+        },
+        {
+          "section": "8.6",
+          "stages": [
+            "g10-ch8-addition-two",
+            "g10-ch8-addition-three"
+          ]
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "errors": []
+}

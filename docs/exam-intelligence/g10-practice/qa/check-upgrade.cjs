@@ -73,7 +73,12 @@ async function run() {
     await page.goto(origin+'/site/?class=10&question=c10-1-1-6-q8&lang=ta');
     await page.waitForFunction(stamp=>document.documentElement.dataset.studentRelease===stamp,stamp);
     await page.waitForFunction(()=>document.querySelector('#markDone')?.getAttribute('aria-pressed')==='true');
-    console.log(JSON.stringify({before:oldStamp,after:stamp,example:newId,session:'same browser context and HTTP origin',preserved:['open Tamil answer','textbook progress','saved textbook state in reader']}));
+    await page.waitForFunction(()=>document.documentElement.dataset.offlineReady==='true');
+    await context.setOffline(true);
+    await page.reload();
+    await page.waitForFunction(()=>document.querySelector('#markDone')?.getAttribute('aria-pressed')==='true');
+    assert.equal(await page.locator('html').getAttribute('lang'),'ta');
+    console.log(JSON.stringify({before:oldStamp,after:stamp,example:newId,session:'same browser context and HTTP origin',preserved:['open Tamil answer','textbook progress','saved Tamil textbook question readable offline']}));
   } finally { await context.close(); await browser.close(); await new Promise(resolve=>server.close(resolve)); }
 }
 run().catch(error=>{console.error(error);process.exitCode=1;});

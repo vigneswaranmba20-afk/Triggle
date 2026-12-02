@@ -1,14 +1,16 @@
 """Build the per-question evidence ledger from both source inventories and observed reader checks."""
 import argparse
-import hashlib
 import json
 import subprocess
-from collections import Counter
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 PUBLIC = HERE.parents[2] / 'site/exam-papers'
-read = lambda p: json.loads(p.read_text())
+from functools import cache
+
+@cache
+def read(path):
+    return json.loads(path.read_text())
 # Explicitly numbered (i)… tasks on official page images. Other requested outputs
 # still belong to their parent solution. Q43/44 alternatives each have their own ID.
 PARTS = {
@@ -35,6 +37,13 @@ walk = {(i, lang): result == 'pass' and state == 'worked' for i,lang,state,resul
 contract = subprocess.run(['node', HERE/'reader-contract.cjs'], text=True, check=True, capture_output=True,
     input=json.dumps(dict(rows=index['questions'], prompts=prompts, solutions=index['solutions'])))
 worked = set(json.loads(contract.stdout)['available'])
+print_notes = {
+    "tn-g10-2023-q09": "The paper offers infinity for the slope of a vertical line. The solution states that the slope is undefined.",
+    "tn-g10-2023-q28": "The four bases are unique only under the prime-base interpretation. An explicit second solution demonstrates the ambiguity.",
+    "tn-g10-2024-q23": "The printed identity requires positive sine. The worked answer specifies its domain and gives a counterexample.",
+    "tn-g10-2025-q03": "Euclidean division allows a zero quotient or remainder. The worked answer corrects the printed positivity assumption.",
+    "tn-g10-2026-q25": "The printed identity requires positive sine. The worked answer specifies its domain and gives a counterexample.",
+}
 records = []
 for eid, item in sorted(expected.items()):
     row = rows[eid]
@@ -46,7 +55,7 @@ for eid, item in sorted(expected.items()):
     present = eid in worked
     seen = {lang: walk.get((eid, lang), False) for lang in ('en','ta')}
     records.append(dict(**row, paper=paper['id'], setCode=paper['subject']['code'], session=paper['session']['code'],
-        printedPage=row['pdfPage']-paper['pageRange']['start']+1, subparts=item['subparts'],
+        printedQualification=print_notes.get(eid), printedPage=row['pdfPage']-paper['pageRange']['start']+1, subparts=item['subparts'],
         atomicTasks=max(1,len(item['subparts'])), sourceImageEvidence=origin, bilingualSourceReviewed=bool(evidence or eid in read(HERE/'v2-prompts.json')),
         questionEN=bool(prompts.get(eid, {}).get('en')), questionTA=bool(prompts.get(eid, {}).get('ta')),
         solutionEN=present, solutionTA=present, localReader=seen, independentMathEvidence=origin,

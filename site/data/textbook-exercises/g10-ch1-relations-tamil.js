@@ -248,73 +248,19 @@
   },
   {
     "title": "வரைபடத்தில் சார்பின் மதிப்பு",
-    "prompt": [
-      "படம் ",
-      {
-        "latex": "1.16",
-        "fallback": "1.16"
-      },
-      " இல் கொடுக்கப்பட்ட வரைபடம் ",
-      {
-        "latex": "f \\left(x\\right)",
-        "fallback": "f(x)"
-      },
-      " இன் மூலமாக ",
-      {
-        "latex": "f",
-        "fallback": "f"
-      },
-      "(9)=",
-      {
-        "latex": "2",
-        "fallback": "2"
-      },
-      " என்பது தெளிவாகிறது. (i) பின்வரும் சார்புகளின் மதிப்புகளைக் காண்க. (அ) ",
-      {
-        "latex": "f \\left(0\\right)",
-        "fallback": "f(0)"
-      },
-      " (ஆ) ",
-      {
-        "latex": "f",
-        "fallback": "f"
-      },
-      "(7) (இ) ",
-      {
-        "latex": "f",
-        "fallback": "f"
-      },
-      "(2) (ஈ) ",
-      {
-        "latex": "f \\left(10\\right)",
-        "fallback": "f(10)"
-      },
-      ". (ii) ",
-      {
-        "latex": "x",
-        "fallback": "x"
-      },
-      " இன் எம்மதிப்பிற்கு ",
-      {
-        "latex": "f \\left(x\\right) = 1",
-        "fallback": "f(x)=1"
-      },
-      " ஆக இருக்கும்? (iii) படம் ",
-      {
-        "latex": "1.16",
-        "fallback": "1.16"
-      },
-      " இல் (1) சார்பகம் (2) வீச்சகம் காண்க. (iv) ",
-      {
-        "latex": "f",
-        "fallback": "f"
-      },
-      " என்ற சார்பில் ",
-      {
-        "latex": "6",
-        "fallback": "6"
-      },
-      " இன் நிழலுரு என்ன?"
+    enPrompt: [
+      'A graph representing the function ', tex('f(x)', 'f(x)'), ' is given in Fig.1.16 it is clear that ', tex('f(9)=2', 'f(9)=2'), '.',
+      '\n(i) Find the following values of the function (a) ', tex('f(0)', 'f(0)'), ' (b) ', tex('f(7)', 'f(7)'), ' (c) ', tex('f(2)', 'f(2)'), ' (d) ', tex('f(10)', 'f(10)'),
+      '\n(ii) For what value of x is ', tex('f(x)=1', 'f(x)=1'), '?',
+      '\n(iii) Describe the following (i) Domain (ii) Range.',
+      '\n(iv) What is the image of 6 under f?'
+    ],
+    prompt: [
+      'படம் 1.16-ல் கொடுக்கப்பட்ட வரைபடம் ', tex('f(x)', 'f(x)'), '-யின் மூலமாக, ', tex('f(9)=2', 'f(9)=2'), ' என்பது தெளிவாகிறது.',
+      '\n(i) பின்வரும் சார்புகளின் மதிப்புகளைக் காண்க (அ) ', tex('f(0)', 'f(0)'), ' (ஆ) ', tex('f(7)', 'f(7)'), ' (இ) ', tex('f(2)', 'f(2)'), ' (ஈ) ', tex('f(10)', 'f(10)'),
+      '\n(ii) x-இன் எம்மதிப்பிற்கு ', tex('f(x)=1', 'f(x)=1'), ' ஆக இருக்கும்?',
+      '\n(iii) படம் 1.16 யில் (1) சார்பகம் (2) வீச்சகம் காண்க.',
+      '\n(iv) f என்ற சார்பில் 6-ன் நிழல் உரு என்ன?'
     ],
     "reasons": [
       "படம் 1.16 இல் கொடுக்கப்பட்ட புள்ளிகளின் உயரங்களைப் படிக்கவும்.",
@@ -338,22 +284,22 @@
       ]
     },
     "answer": [
-      "(i) (a)",
+      "(i) (அ)",
       {
         "latex": "9",
         "fallback": "9"
       },
-      " (b)",
+      " (ஆ)",
       {
         "latex": "6",
         "fallback": "6"
       },
-      " (c)",
+      " (இ)",
       {
         "latex": "6",
         "fallback": "6"
       },
-      " (d)",
+      " (ஈ)",
       {
         "latex": "0",
         "fallback": "0"
@@ -917,8 +863,9 @@
       const en = item === countingRelations
         ? ['Let n(A)=m and n(B)=n. The total number of non-empty relations from A to B is (A) ',tex('m^n','m^n'),' (B) ',tex('n^m','n^m'),' (C) ',tex('2^{mn}-1','2^(mn)−1'),' (D) ',tex('2^{mn}','2^(mn)'),'.']
         : window.TriggleChapter1Math?.getQuestion(item,'en')?.en || item.q.en;
+      if (entry.enPrompt) item.q.en = plain(entry.enPrompt);
       item.q.ta = plain(entry.prompt);
-      item.questionMath = {en, ta:entry.prompt};
+      item.questionMath = {en:entry.enPrompt || en, ta:entry.prompt};
       item.steps.forEach((step,index) => {
         if (entry.reasons) step.ta = entry.reasons[index];
         if (entry.equations?.[index]) step.mathTa = entry.equations[index];

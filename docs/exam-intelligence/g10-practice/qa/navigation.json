@@ -1,0 +1,26 @@
+[
+  {
+    "lang": "en",
+    "action": "Grade 10 breadcrumb via keyboard",
+    "destination": "/site/index.html?lang=en&class=10&browse=chapters",
+    "chapters": 8
+  },
+  {
+    "lang": "en",
+    "action": "Home via keyboard",
+    "destination": "/site/index.html?lang=en",
+    "grades": 2
+  },
+  {
+    "lang": "ta",
+    "action": "Grade 10 breadcrumb via keyboard",
+    "destination": "/site/index.html?lang=ta&class=10&browse=chapters",
+    "chapters": 8
+  },
+  {
+    "lang": "ta",
+    "action": "Home via keyboard",
+    "destination": "/site/index.html?lang=ta",
+    "grades": 2
+  }
+]

@@ -49,14 +49,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "First divide the numerical coefficients (400 ÷ 100 = 4) and cancel the common powers of each variable using aᵐ / aⁿ = aᵐ⁻ⁿ. Because x⁸ in the denominator has a higher power than x⁴ in the numerator, x⁴ remains in the denominator (1 / x⁸⁻⁴ = 1 / x⁴).",
+        "en": "The original denominator requires x ≠ 0, y ≠ 0 and z ≠ 0. First divide the numerical coefficients (400 ÷ 100 = 4) and cancel the common powers of each variable using aᵐ / aⁿ = aᵐ⁻ⁿ. Because x⁸ in the denominator has a higher power than x⁴ in the numerator, x⁴ remains in the denominator (1 / x⁸⁻⁴ = 1 / x⁴).",
         "eq": "(400x⁴y¹²z¹⁶)/(100x⁸y⁴z⁴) = (4y¹²⁻⁴z¹⁶⁻⁴)/(x⁸⁻⁴) = (4y⁸z¹²)/x⁴",
         "math": {
           "latex": "\\begin{aligned}\\dfrac{400x^4y^{12}z^{16}}{100x^8y^4z^4}&=\\dfrac{4y^{12-4}z^{16-4}}{x^{8-4}}\\\\&=\\dfrac{4y^8z^{12}}{x^4}\\end{aligned}",
           "fallback": "(400x⁴y¹²z¹⁶)/(100x⁸y⁴z⁴) = (4y¹²⁻⁴z¹⁶⁻⁴)/(x⁸⁻⁴) = (4y⁸z¹²)/x⁴",
           "display": true
         },
-        "ta": "400 ஐ 100 ஆல் வகுக்க. ஒரே அடியுள்ள அடுக்குகளை வகுக்கும்போது அடுக்கெண்களைக் கழிக்க. x இன் அடுக்கு பகுதியில் அதிகமாக இருப்பதால் பகுதியில் x⁴ எஞ்சும்."
+        "ta": "கொடுக்கப்பட்ட பின்னத்தின் பகுதி பூச்சியமாகாமல் இருக்க x ≠ 0, y ≠ 0 மற்றும் z ≠ 0 ஆக வேண்டும். 400 ஐ 100 ஆல் வகுக்க. ஒரே அடியுள்ள அடுக்குகளை வகுக்கும்போது அடுக்கெண்களைக் கழிக்க. x இன் அடுக்கு பகுதியில் அதிகமாக இருப்பதால் பகுதியில் x⁴ எஞ்சும்."
       },
       {
         "en": "Now take the square root of both numerator and denominator. Since √4 = 2 and taking the square root of an even power halves its exponent (y⁸ → y⁴, z¹² → z⁶, x⁴ → x²), write absolute value bars around the variable expression because √(a²) = |a|.",
@@ -123,14 +123,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Factor the numerator using a² + 2ab + b² = (a + b)². Notice 7 = (√7)², 2 = (√2)², and 2√14 x = 2(√7 x)(√2), so the numerator is a perfect square (√7 x + √2)².",
+        "en": "The denominator is zero at x = 1/4, so the original expression requires x ≠ 1/4. Factor the numerator using a² + 2ab + b² = (a + b)². Notice 7 = (√7)², 2 = (√2)², and 2√14 x = 2(√7 x)(√2), so the numerator is a perfect square (√7 x + √2)².",
         "eq": "7x² + 2√14 x + 2 = (√7 x)² + 2(√7 x)(√2) + (√2)² = (√7 x + √2)²",
         "math": {
           "latex": "\\begin{aligned}7x^2+2\\sqrt{14}\\,x+2&=(\\sqrt{7}x)^2+2(\\sqrt{7}x)(\\sqrt{2})+(\\sqrt{2})^2\\\\&=(\\sqrt{7}x+\\sqrt{2})^2\\end{aligned}",
           "fallback": "7x² + 2√14 x + 2 = (√7 x)² + 2(√7 x)(√2) + (√2)² = (√7 x + √2)²",
           "display": true
         },
-        "ta": "தொகுதியில் முதல், கடைசி உறுப்புகள் முறையே √7 x மற்றும் √2 இன் வர்க்கங்கள். நடு உறுப்பு அவற்றின் பெருக்கற்பலனின் இருமடங்கு. எனவே தொகுதி (√7 x + √2)²."
+        "ta": "x = 1/4 எனில் பகுதி பூச்சியம். எனவே கொடுக்கப்பட்ட கோவைக்கு x ≠ 1/4. தொகுதியில் முதல், கடைசி உறுப்புகள் முறையே √7 x மற்றும் √2 இன் வர்க்கங்கள். நடு உறுப்பு அவற்றின் பெருக்கற்பலனின் இருமடங்கு. எனவே தொகுதி (√7 x + √2)²."
       },
       {
         "en": "Factor the denominator using a² − 2ab + b² = (a − b)². Here (1/2)x = 2(x)(1/4) and 1/16 = (1/4)², so x² − (1/2)x + 1/16 = (x − 1/4)². Combining over a common denominator 4 gives [(4x − 1)/4]² = (4x − 1)² / 16.",
@@ -207,14 +207,14 @@ const entries=[
     },
     "steps": [
       {
-        "en": "Notice that (b − c)⁴ appears twice in the denominator. Add their exponents using aᵐ × aⁿ = aᵐ⁺ⁿ: (b − c)⁴ × (b − c)⁴ = (b − c)⁸. Then cancel (b − c)⁸ in the numerator with (b − c)⁸ in the denominator (for b ≠ c).",
+        "en": "The original denominator requires both a ≠ b and b ≠ c. Notice that (b − c)⁴ appears twice in the denominator. Add their exponents using aᵐ × aⁿ = aᵐ⁺ⁿ: (b − c)⁴ × (b − c)⁴ = (b − c)⁸. Then cancel (b − c)⁸ in the numerator with (b − c)⁸ in the denominator (for b ≠ c).",
         "eq": "[121(a + b)⁸(x + y)⁸(b − c)⁸] / [81(a − b)¹²(b − c)⁸] = [121(a + b)⁸(x + y)⁸] / [81(a − b)¹²]",
         "math": {
           "latex": "\\begin{aligned}\\dfrac{121(a+b)^8(x+y)^8(b-c)^8}{81(b-c)^4(a-b)^{12}(b-c)^4}&=\\dfrac{121(a+b)^8(x+y)^8(b-c)^8}{81(a-b)^{12}(b-c)^8}\\\\&=\\dfrac{121(a+b)^8(x+y)^8}{81(a-b)^{12}}\\end{aligned}",
           "fallback": "[121(a + b)⁸(x + y)⁸(b − c)⁸] / [81(a − b)¹²(b − c)⁸] = [121(a + b)⁸(x + y)⁸] / [81(a − b)¹²]",
           "display": true
         },
-        "ta": "பகுதியில் (b − c)⁴ இருமுறை வருவதால் அவற்றின் பெருக்கற்பலன் (b − c)⁸. b ≠ c என்பதால் இக்காரணியைத் தொகுதியிலும் பகுதியிலும் நீக்கலாம்."
+        "ta": "கொடுக்கப்பட்ட பின்னத்தின் பகுதி பூச்சியமாகாமல் இருக்க a ≠ b மற்றும் b ≠ c ஆக வேண்டும். பகுதியில் (b − c)⁴ இருமுறை வருவதால் அவற்றின் பெருக்கற்பலன் (b − c)⁸. b ≠ c என்பதால் இக்காரணியைத் தொகுதியிலும் பகுதியிலும் நீக்கலாம்."
       },
       {
         "en": "Take the square root: √121 = 11, √81 = 9, and halve each even exponent: (a + b)⁸ → (a + b)⁴, (x + y)⁸ → (x + y)⁴, and (a − b)¹² → (a − b)⁶. Place absolute value bars around the expression.",
