@@ -130,4 +130,19 @@ Evidence: [SOURCE_EXCEPTION_REVIEW.json](SOURCE_EXCEPTION_REVIEW.json)
 - `node site/tools/test_cloudflare_release_browser.cjs --local ...` — PASSED (stale-worker migration, Grade 12 bilingual offline reload, 34 mobile touch paths)
 - `node development/g12/test_auth_security.mjs ...` — PASSED (server-side & browser auth security)
 
+## Live production deployment & independent verification
+
+- **Pull Request:** [#542](https://github.com/vigneswaranmba20-afk/Triggle/pull/542) (merged to `main` at `2026-12-03T05:45:56Z`)
+- **Final release commit:** `48b190a90f92ac999b74db48586d19174920dae9`
+- **CI & Production Workflows:**
+  - PR quality gate: [`47041368394`](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47041368394) (`success`)
+  - Post-merge quality gate & GitHub Pages publish: [`47044971791`](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47044971791) (`success`)
+  - Cloudflare Pages production mirror (`samacheermaths.in`): [`47048505885`](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47048505885) (`success`)
+- **Independent anonymous live verification (`2026-12-03T06:22:34Z`):**
+  - Live English route: https://samacheermaths.in/site/exam-papers/?class=12&mode=public&lang=en — PASSED (5 papers, 12 chapters, 0 overflow at 390px & 320px, no draft preview banner)
+  - Live Tamil route: https://samacheermaths.in/site/exam-papers/?class=12&mode=public&lang=ta — PASSED (5 papers, Tamil UI & corrected SCERT terms verified, 0 overflow at 390px & 320px)
+  - Live manifest & all 5 paper packs: `draftPreview: false`, **270/270 worked solutions** live (236 `published_ai_validated` + 34 `published_conditional`, `humanReviewedCount: 0`), **7/7 original SVG figures** HTTP 200 and loaded with `naturalWidth > 0`, live `project-status.json` aligned (`published: 270`, `held: 0`).
+  - Live Chromium checks across 16 question probes (all 5 exam years, EN & TA, 390px & 320px): 0 console errors, 0 page errors, 0 failed network requests, 0 KaTeX `[data-math-error]`, all hints collapsed by default, honest AI-validated note & exact textbook link verified, EN↔TA toggle preserves open solution & figure state, Grade 10 public exam papers regression-free.
+
 Evidence: [RESUME_CHECKPOINT.json](RESUME_CHECKPOINT.json) · [LIVE_VERIFICATION_REPORT.json](LIVE_VERIFICATION_REPORT.json)
+
