@@ -12,6 +12,7 @@
   "androidBundleGeneratedSignedOrUploaded": false,
   "androidFilesChanged": [],
   "changedFiles": [
+    ".github/workflows/smart-ci.yml",
     "docs/exam-intelligence/v3/ANDROID_RELEASE_READINESS.json",
     "docs/exam-intelligence/v3/CHAPTER_INDEX.json",
     "docs/exam-intelligence/v3/EARLIER_PAPERS_WORKING.json",
@@ -26,6 +27,7 @@
     "docs/exam-intelligence/v3/build_evidence.py",
     "docs/exam-intelligence/v3/build_inventory.py",
     "docs/exam-intelligence/v3/verify_earlier.py",
+    "docs/exam-intelligence/v3/verify_earliest.py",
     "docs/exam-intelligence/v3/verify_march_2024.py",
     "docs/exam-intelligence/v3/verify_march_2025.py",
     "docs/exam-intelligence/v3/verify_pilot.py",
@@ -50,6 +52,8 @@
     "site/exam-papers/index.html",
     "site/exam-papers/student-copy.js",
     "site/exam-papers/student.js",
+    "site/tools/student_service_worker.js",
+    "site/tools/test_cloudflare_release_browser.cjs",
     "site/tools/test_g12_exam_browser.cjs"
   ],
   "verification": {
