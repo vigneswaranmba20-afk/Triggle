@@ -35,7 +35,26 @@ async function checkPublic(base, browser) {
   page.on('request', request => {
     if (request.url().includes('/g12/')) loaded.push(new URL(request.url()).pathname);
   });
-  await page.goto(base);
+  await page.goto(base + '?class=12&lang=ta&view=chapters&chapter=3&marks=3&year=2026');
+  await page.locator('.ep-question-link').first().waitFor();
+  assert.equal(await page.locator('#epHeading .ep-chapter-label').innerText(), 'பாடம் 3');
+  assert.match(await page.title(), /^பாடம் 3/);
+  const canonical = new URL(page.url());
+  assert.deepEqual(Object.fromEntries(canonical.searchParams),
+    {class:'12', lang:'ta', view:'chapters', chapter:'3', marks:'3', year:'2026', mode:'public'});
+  await page.reload();
+  await page.locator('.ep-question-link').first().waitFor();
+  assert.equal(await page.locator('#epYear').inputValue(), '2026');
+  assert.equal(await page.locator('.ep-filter-link[aria-current]').getAttribute('data-filter-marks'), '3');
+  await page.goto(base + '?lang=en');
+  await page.locator('#epTabG12').click();
+  await page.locator('.ep-card').first().waitFor();
+  assert.equal(new URL(page.url()).searchParams.get('mode'), 'public');
+  await page.goBack();
+  await page.locator('.ep-card').first().waitFor();
+  assert.equal(new URL(page.url()).searchParams.get('class'), null);
+  loaded.length = 0;
+  await page.goto(base + '?lang=en');
   await page.locator('#epSwitchExamClass').click();
   await page.locator('.ep-card').first().waitFor();
   assert.deepEqual(await page.locator('.ep-card').evaluateAll(cards => cards.map(card => Number(card.dataset.year))),

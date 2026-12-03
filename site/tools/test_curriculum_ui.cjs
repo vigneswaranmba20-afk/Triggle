@@ -99,9 +99,10 @@ async function main() {
   async function checkMinimalHome(page) {
     const home = page.locator('.discover-home-minimal');
     assert.deepEqual(await home.locator(':scope > *').evaluateAll(nodes=>nodes.map(node=>node.className)),
-      ['discover-home-classes','home-exam-section','home-video-showcase','home-copyright']);
-    assert.equal(await home.locator('.discover-home-recent,#discover-recent-title,.discover-resume-card,.discover-no-recent').count(),0);
-    assert.equal(await home.locator('footer .triggle-app-info').count(),1);
+      ['discover-home-classes','home-exam-section','home-about','home-copyright']);
+    assert.equal(await home.locator('.discover-home-recent,#discover-recent-title,.discover-resume-card,.discover-no-recent,.home-video-showcase').count(),0);
+    assert.equal(await home.locator('footer [data-triggle-about]').count(),1);
+    assert.equal(await home.locator('#home-about-title').count(),1);
   }
   async function openSidebar(page) {
     if (await page.locator('#sidebar').evaluate(el => el.inert)) await page.locator('#browseBtn').click();

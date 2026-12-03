@@ -45,6 +45,7 @@ function run(catalog,label){
   const sandbox={window:win,document,location,history,URL,console,
     fetch:async uri=>({ok:true,json:async()=>uri.includes('video-production-plan')?plan:catalog}),
     localStorage:{getItem(){return'en'}},requestAnimationFrame:fn=>fn()};
+  vm.runInNewContext(fs.readFileSync(path.join(root,'assets/media-language-policy.js'),'utf8'),sandbox);
   vm.runInNewContext(fs.readFileSync(path.join(root,'assets/visual-lessons.js'),'utf8'),sandbox,{filename:'visual-lessons.js'});
   setTimeout(()=>{
    try{
@@ -96,6 +97,7 @@ function run(catalog,label){
 }
 (async()=>{
  await run({lessons:[]},'coming');
+ await run({lessons:[{...manifest.lessons[0],language:'ta'}]},'coming');
  await run({lessons:[{...plan.plans[0],status:'ready'}]},'native');
  await run(manifest,'published');
  const r2={...manifest.lessons[0],provider:'cloudflare-r2',video:'https://videos.triggle.example/grade-12/chapter-4/en.mp4',webm:'https://videos.triggle.example/grade-12/chapter-4/en.webm',downloadAllowed:false};

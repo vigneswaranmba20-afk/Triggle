@@ -1,7 +1,7 @@
 {
   "name": "Samacheer Maths",
   "short_name": "Samacheer Maths",
-  "description": "Free Samacheer Kalvi Mathematics for Classes 9 and 10 in English and Tamil.",
+  "description": "Free Samacheer Kalvi Mathematics in English and Tamil.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

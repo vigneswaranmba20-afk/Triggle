@@ -21,7 +21,7 @@ const examAssetPaths = new Set([
   './exam-papers/student-copy.js', './exam-papers/practice-availability.js',
   './assets/vendor/katex/katex.min.css', './assets/vendor/katex/katex.min.js',
   './assets/discovery.css', './assets/bond-light.css', './assets/ver-glyph.css',
-  './assets/math-typesetting.css', './assets/math-notation.js', './assets/ver-glyph.js',
+  './assets/math-typesetting.css', './assets/math-notation.js', './data/curriculum.js',
   './icons/icon-80.png',
 ].map(url));
 const examPack = /^g12\/(?:(?:manifest|2022-may|202[3-6]-mar|ch(?:[1-9]|1[0-2]))\.json|[a-z0-9-]+\.svg)$/;
@@ -228,7 +228,7 @@ async function navigation(address) {
 self.addEventListener('fetch', event => {
   const request = event.request;
   if (request.method !== 'GET' || !request.url.startsWith(scope) ||
-      request.headers.has('range') || request.destination === 'video') return;
+      request.headers.has('range') || ['video', 'audio'].includes(request.destination)) return;
   const address = new URL(request.url);
   if (address.pathname.includes('/g12-preview') || address.pathname.includes('/__auth')) return;
   if (request.mode === 'navigate' && [scope, shell].includes(address.origin + address.pathname)) {

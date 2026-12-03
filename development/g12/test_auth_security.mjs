@@ -407,7 +407,8 @@ async function runBrowserChecks(worker) {
       await g12Card.waitFor({ state: 'visible' });
       const cardText = await g12Card.innerText();
       if (process.env.G12_ACCESS_MODE === 'PUBLIC') {
-        assert.match(cardText, /12.*\(\+2\)/);
+        assert.equal(await g12Card.locator('.home-grade-label').innerText(), lang === 'ta' ? 'வகுப்பு 12' : 'Class 12');
+        assert.match(await g12Card.locator('.home-chapter-count').innerText(), /^12 /);
         assert.equal(await g12Card.locator('.g12-lock-badge').count(), 0);
       } else if (lang === 'en') {
         assert(cardText.includes('Class 12') && cardText.includes('Development in progress') && cardText.includes('Coming soon'), cardText);

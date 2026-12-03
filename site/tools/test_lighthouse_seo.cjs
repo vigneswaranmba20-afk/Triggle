@@ -113,7 +113,7 @@ async function checkRenderedCrawlability(cfDir) {
       canon: document.querySelector('link[rel=canonical]').href,
       gradeLinks: [...document.querySelectorAll('a.discover-grade[href]')].map(a => a.getAttribute('href')),
     }));
-    assert.equal(homeEn.title, 'Samacheer Maths — Classes 9 & 10');
+    assert.equal(homeEn.title, 'Samacheer Maths');
     assert(homeEn.desc.includes('Samacheer Kalvi Maths'), homeEn.desc);
     assert.equal(homeEn.canon, 'https://samacheermaths.in/site/');
     assert.deepEqual(homeEn.gradeLinks, ['./?class=9', './?class=10']);
@@ -126,8 +126,8 @@ async function checkRenderedCrawlability(cfDir) {
       canon: document.querySelector('link[rel=canonical]').href,
       gradeLinks: [...document.querySelectorAll('a.discover-grade[href]')].map(a => a.getAttribute('href')),
     }));
-    assert.equal(homeTa.title, 'சமச்சீர் கணிதம் — 9 மற்றும் 10 ஆம் வகுப்புகள்');
-    assert(homeTa.desc.includes('சமச்சீர் கல்வி கணிதம்') && homeTa.desc.includes('ஒன்பதாம் வகுப்பு கணிதம்') && homeTa.desc.includes('பத்தாம் வகுப்பு கணிதம்'), homeTa.desc);
+    assert.equal(homeTa.title, 'சமச்சீர் கணிதம்');
+    assert(homeTa.desc.includes('சமச்சீர் கல்வி கணிதம்') && homeTa.desc.includes('9, 10') && homeTa.desc.includes('தமிழிலும்'), homeTa.desc);
     assert.equal(homeTa.canon, 'https://samacheermaths.in/site/?lang=ta');
     assert.deepEqual(homeTa.gradeLinks, ['./?class=9&lang=ta', './?class=10&lang=ta']);
 

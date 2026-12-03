@@ -48,7 +48,7 @@ body.home-active {
   display: inline-flex;
   align-items: center;
   gap: clamp(.3rem, 1.4vw, .55rem);
-  white-space: nowrap;
+  min-inline-size: 0;
 }
 .home-wordmark img {
   display: block;
@@ -59,6 +59,7 @@ body.home-active {
 .home-wordmark b {
   font: 700 clamp(.875rem, 4.35vw, 1.6rem)/1.1 Arial, "Liberation Sans", Roboto, sans-serif;
   letter-spacing: -.035em;
+  overflow-wrap: anywhere;
   color: var(--text-primary);
 }
 .home-active #browseBtn {
@@ -118,7 +119,7 @@ html[lang=ta] .home-active .discover-home-classes h1 { letter-spacing: 0; line-h
   gap: .35rem;
   justify-content: center;
   align-items: flex-start;
-  min-height: clamp(6.4rem, 9.2vw, 8.3rem);
+  min-height: clamp(4.6rem, 8vw, 6rem);
   padding: .8rem clamp(1.1rem, 2.4vw, 2rem);
   border: 1px solid var(--bond-border);
   background: var(--surface-content);
@@ -316,89 +317,83 @@ html[lang=ta] .home-active .home-grade-label { font-size: clamp(1.25rem, 2.4vw, 
   .home-active .g12-card-locked { transition: none; transform: none; }
 }
 
-/* Symbolic Public Exam Papers entry card matching Bond-Light design tokens. */
+/* Shared spacing for the archive, inline About, and footer on the home route. */
+.home-active .g12-preview-entry { grid-column: 1 / -1; }
+.home-active .discover-home-minimal { gap: clamp(.75rem, 2vw, 1.25rem); }
+.home-exam-section, .home-about {
+  padding: clamp(.85rem, 2.5vw, 1.35rem);
+  border: 1px solid var(--bond-border);
+  border-radius: 1rem;
+}
+.home-exam-section { background: #f8eff0; color: var(--text-primary); }
+.home-about { background: var(--surface-content); color: var(--text-primary); }
+.home-section-heading { display: flex; align-items: flex-start; gap: .7rem; }
+.home-section-heading h2 {
+  margin: 0;
+  font: 720 clamp(1.2rem, 2.5vw, 1.5rem)/1.4 var(--ver-font, system-ui, sans-serif);
+}
+.home-section-heading p, .home-about > p {
+  margin: .2rem 0 0;
+  color: var(--text-secondary);
+  font-size: .95rem;
+  line-height: 1.6;
+}
+.home-about > p { margin-top: .55rem; max-width: 65ch; }
+.home-about img { flex: none; border-radius: .55rem; }
+.home-about .triggle-app-info { margin-top: .65rem; }
+.home-exam-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 2.35rem;
+  block-size: 2.35rem;
+  border: 1px solid #e5cbd0;
+  border-radius: .65rem;
+  background: #f1dfe2;
+  color: var(--text-navigation);
+}
+.home-exam-destinations {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.25rem), 1fr));
+  gap: .55rem;
+  margin-top: .75rem;
+}
 .home-active .home-exam-entry {
-  position: relative;
   display: flex;
   align-items: center;
-  gap: clamp(.65rem, 2vw, 1rem);
-  width: 100%;
-  margin-top: clamp(.65rem, 1.7vw, 1.2rem);
-  min-height: 4.4rem;
-  padding: .8rem clamp(.95rem, 2.2vw, 1.5rem);
-  border: 1px solid var(--bond-border);
-  border-radius: 1.05rem;
+  justify-content: space-between;
+  gap: .35rem;
+  min-height: 46px;
+  padding: .4rem .65rem;
+  border: 1px solid #cfabb4;
+  border-radius: .65rem;
   background: var(--surface-content);
-  color: var(--text-primary);
-  text-decoration: none;
-  box-sizing: border-box;
-  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
-}
-.home-active .home-exam-icon {
-  display: inline-grid;
-  place-items: center;
-  width: 42px;
-  height: 42px;
-  flex: 0 0 42px;
-  border-radius: 11px;
-  background: var(--bond-tint);
-  border: 1px solid #E3D8C3;
   color: var(--text-navigation);
-}
-.home-active .home-exam-copy {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  flex: 1 1 auto;
-}
-.home-active .home-exam-title {
-  font: 700 clamp(1rem, 2.2vw, 1.12rem)/1.3 system-ui, "Triggle Noto Sans Tamil", sans-serif;
-  color: var(--text-primary);
-}
-.home-active .home-exam-sub {
-  font: 500 .86rem/1.42 system-ui, "Triggle Noto Sans Tamil", sans-serif;
-  color: var(--text-secondary);
+  font-weight: 700;
+  text-decoration: none;
   overflow-wrap: anywhere;
 }
-.home-active .home-exam-badge {
-  flex: none;
-  padding: .16rem .55rem;
-  border-radius: 999px;
-  background: var(--bond-tint);
-  border: 1px solid #E3D8C3;
-  font: 650 .74rem/1.4 system-ui, sans-serif;
-  color: var(--text-primary);
-  white-space: nowrap;
-}
-.home-active .home-exam-arrow {
-  flex: none;
-  font-size: 1.05rem;
+.home-exam-entry:hover { background: #fcf8f8; border-color: var(--text-navigation); }
+.home-exam-arrow { display: flex; flex: none; --ver-icon: 1rem; }
+.home-active .home-copyright { margin: 0; padding-top: .15rem; }
+.home-footer-links { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
+.home-footer-links :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .25rem 0;
+  border: 0;
+  background: transparent;
   color: var(--text-navigation);
+  font: 600 .88rem/1.55 var(--ver-font, system-ui, sans-serif);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  cursor: pointer;
 }
-.home-active .home-exam-entry:focus-visible {
+.home-active :is(.home-exam-entry, .home-footer-links a, .home-footer-links button):focus-visible {
   outline: 3px solid var(--text-navigation);
   outline-offset: 3px;
 }
-@media (hover: hover) {
-  .home-active .home-exam-entry:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 5px 15px #1c42301a;
-    border-color: #C7C1B5;
-  }
-}
-@media (max-width: 520px) {
-  .home-active .home-exam-badge { display: none; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .home-active .home-exam-entry { transition: none; transform: none; }
-}
 
-
-.home-active .discover-grade-grid .g12-preview-entry { grid-column: 1 / -1; }
-@media (min-width: 681px) {
-  .home-active .discover-grade-grid:has(.g12-preview-entry) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .home-active .discover-grade-grid .g12-preview-entry { grid-column: auto; }
-}
 .home-active .discover-grade-grid .discover-grade { background-color: #eff6ee; }
 .home-active .discover-grade-grid .discover-grade-10 { background-color: #f8f4e9; }
 .home-active .discover-grade-grid .discover-grade-12 { background-color: #eaf3f0; }
@@ -418,5 +413,9 @@ html[lang=ta] .home-active .home-grade-label { font-size: clamp(1.25rem, 2.4vw, 
     grid-template: "brand brand" auto "menu language" auto / 1fr auto;
   }
   .home-active #browseBtn { justify-self: start; }
+
+}
+
+@container (max-width: 16rem) {
   .home-active .discover-grade-grid { grid-template-columns: minmax(0, 1fr); }
 }

@@ -52,8 +52,7 @@
    el.load();
  }
  function refresh(){
-   selected=catalog.find(r=>r.questionId===item?.id&&validRec(r)&&(r.language===lang||r.language==='visual'))
-     ||catalog.find(r=>r.questionId===item?.id&&validRec(r)&&r.language==='en')||null;
+   selected=catalog.find(r=>r.questionId===item?.id)||null;
    const isPlanned=!!item&&plannedIds.has(item.id);
    launcher.hidden=!selected&&!isPlanned;
    $('visualLessonBtn').hidden=!selected;
@@ -149,7 +148,7 @@
    fetch('./data/video-lessons.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('manifest '+r.status);return r.json()}).catch(err=>{console.warn('Triggle: no video manifest yet',err);return {lessons:[]}}),
    fetch('./data/video-production-plan.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('plan '+r.status);return r.json()}).catch(err=>{console.warn('Triggle: no video production plan',err);return {plans:[]}})
  ]).then(([d,plan])=>{
-   catalog=(d.lessons||[]).filter(validRec);
+   catalog=(d.lessons||[]).filter(r=>window.TriggleMediaLanguage?.allows(r)&&validRec(r));
    plannedIds=new Set((plan.plans||[]).map(r=>r.questionId).filter(Boolean));
    const params=new URL(location.href).searchParams,g=Number(params.get('class'))||9;
    item=(window.TRIGGLE_CLASSES?.[g]?.items||[]).find(i=>i.id===params.get('question'))||null;
