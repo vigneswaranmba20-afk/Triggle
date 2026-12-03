@@ -56,6 +56,8 @@ def verify():
     assert expand(substitution - a*(t-u)*(u*t+u*u+2)) == 0
     assert simplify(substitution.subs(t, -u-2/u)) == 0
     assert expand(substitution.subs(u, 0)) == 2*a*t
+    assert expand((u*(-u-2/u-u)) + 2*(u*u+1)) == 0
+    assert (u*u+1).is_positive
     print('PASS eight bilingual conic tangent and normal solutions, including the vertex exception.')
 
 

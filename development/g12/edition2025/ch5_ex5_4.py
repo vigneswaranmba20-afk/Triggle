@@ -78,8 +78,8 @@ def records():
               'இரு துணையலகு தொடுகோடுகளையும் எழுதிக் கழிக்கவும்.',
               r't_1y-x=at_1^2', r't_2y-x=at_2^2',
               r'(t_1-t_2)y=a(t_1-t_2)(t_1+t_2)'),
-            b('Cancel the nonzero factor and substitute back.',
-              'பூச்சியமற்ற பொதுக் காரணியை நீக்கி, மீண்டும் பிரதியிடுக.',
+            b(r'For distinct parameters, «t_1-t_2\ne0». Divide by that factor and substitute back.',
+              r'துணையலகுகள் வெவ்வேறெனில் «t_1-t_2\ne0». அந்தக் காரணியால் வகுத்து மீண்டும் பிரதியிடுக.',
               r'y=a(t_1+t_2)', r'x=at_1(t_1+t_2)-at_1^2=at_1t_2'),
         ], [
             b(r'The parameter gives the point «(at^2,2at)» and the tangent equation also works at the vertex, where it gives «x=0». The intersection is unique for distinct parameters. Equal parameters give the same line.',
@@ -93,5 +93,7 @@ def records():
         ], [
             b(r'The first factor recovers the original point. For a second point the other factor vanishes. When «t_1=0», the normal «y=0» meets only the vertex, so the premise of a second point requires a nonzero first parameter.',
               r'முதல் காரணி தொடக்கப் புள்ளியைத் தருகிறது. இரண்டாவது புள்ளிக்கு மற்ற காரணி பூச்சியம். «t_1=0» எனில் «y=0» என்ற செங்கோடு முனையை மட்டுமே சந்திக்கும். எனவே இரண்டாவது சந்திப்புப் புள்ளி கிடைக்க முதல் துணையலகு பூச்சியமற்றதாக இருக்க வேண்டும்.'),
+            b(r'For nonzero real «t_1», the second parameter is distinct. Equality «t_2=t_1» would require «t_1^2=-1».',
+              r'பூச்சியமற்ற மெய் «t_1»-க்கு இரண்டாவது துணையலகு வேறானது. «t_2=t_1» எனில் «t_1^2=-1» ஆக வேண்டும்.'),
         ], b('The second parameter is', 'இரண்டாவது துணையலகு', r't_2=-\left(t_1+\dfrac2{t_1}\right),\quad t_1\ne0')),
     ]

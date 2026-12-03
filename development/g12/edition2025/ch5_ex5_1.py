@@ -9,10 +9,10 @@ SOURCE = textbook_source('g12-ch5-ex5-1-2025.json')
 def records():
     q = partial(textbook_item, SOURCE)
     return [
-        q('1', [b(r'The radius to the origin is perpendicular to the «x»-axis. The centre is 5 units above or below it.',
-                   r'ஆதிப்புள்ளிக்குச் செல்லும் ஆரம் «x»-அச்சுக்குச் செங்குத்தானது. மையம் அதற்கு 5 அலகுகள் மேலே அல்லது கீழே உள்ளது.',r'(h,k)=(0,5),\ (0,-5)',r'x^2+(y\mp5)^2=25')],
-          [b('A circle consists of points at a fixed distance from its centre. The only two centres on the perpendicular through the origin at distance 5 give the two tangencies. Expanding the square cancels the constant on both sides.',
-             'மையத்திலிருந்து ஒரே தொலைவிலுள்ள புள்ளிகள் வட்டத்தை அமைக்கின்றன. ஆதிப்புள்ளி வழிச் செல்லும் செங்குத்துக் கோட்டில் 5 அலகுத் தொலைவில் இரு மையங்கள் மட்டுமே உண்டு. வர்க்கத்தை விரிக்க இரு பக்கங்களிலுள்ள மாறிலியும் நீங்கும்.')],
+        q('1', [b(r'The radius to the origin is perpendicular to the «x»-axis. Measure the coordinates in centimetres. The centre is 5 cm above or below the origin.',
+                   r'ஆதிப்புள்ளிக்குச் செல்லும் ஆரம் «x»-அச்சுக்குச் செங்குத்தானது. ஆயங்களைச் சென்டிமீட்டரில் அளக்கவும். மையம் ஆதிப்புள்ளிக்கு 5 செ.மீ. மேலே அல்லது கீழே உள்ளது.',r'(h,k)=(0,5),\ (0,-5)',r'x^2+(y\mp5)^2=25')],
+          [b('A circle consists of points at a fixed distance from its centre. The perpendicular through the origin contains exactly two points 5 cm from the origin, so there are two possible centres. Expanding the square cancels the constant on both sides.',
+             'மையத்திலிருந்து ஒரே தொலைவிலுள்ள புள்ளிகள் வட்டத்தை அமைக்கின்றன. ஆதிப்புள்ளி வழிச் செல்லும் செங்குத்துக் கோட்டில் ஆதிப்புள்ளியிலிருந்து 5 செ.மீ. தொலைவில் இரு புள்ளிகள் மட்டுமே உண்டு. அவை இரு சாத்தியமான மையங்கள். வர்க்கத்தை விரிக்க இரு பக்கங்களிலுள்ள மாறிலியும் நீங்கும்.')],
           b('The two general-form equations are', 'இரு பொது வடிவச் சமன்பாடுகள்',r'x^2+y^2-10y=0',r'x^2+y^2+10y=0')),
         q('2', [b(r'Find the squared distance from the centre to «(3,6)» and use it as the squared radius.',
                    r'மையத்திலிருந்து «(3,6)» வரை உள்ள தொலைவின் வர்க்கத்தைக் காண்க. அதையே ஆரத்தின் வர்க்கமாகப் பயன்படுத்துக.',r'r^2=(3-2)^2+(6+1)^2=50')],

@@ -63,8 +63,9 @@ def verify():
 
     rod = (x/q(9,10))**2+(y/q(3,10))**2
     assert expand(rod.subs({x:q(3,4)*u,y:q(1,4)*v}) - (u*u+v*v)/q(6,5)**2)==0
+    assert expand((4*x/3)**2+(4*y)**2-q(6,5)**2*rod)==0
     assert simplify(sqrt(1-(q(3,10)/q(9,10))**2))==2*sqrt(2)/3
-    assert rows['7']['answer']['math'] == [r'e=\dfrac{2\sqrt2}{3}']
+    assert rows['7']['answer']['math'] == [r'\dfrac{x^2}{(9/10)^2}+\dfrac{y^2}{(3/10)^2}=1', r'e=\dfrac{2\sqrt2}{3}']
     pipe=q(5,18)*x*x
     assert pipe.subs(x,3)==q(5,2)
     assert pipe.subs(x,3*sqrt(3))==q(15,2)

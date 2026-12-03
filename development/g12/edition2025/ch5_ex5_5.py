@@ -110,10 +110,14 @@ def records():
               'முனைப்புள்ளிகளின் ஆயங்களை நீக்குக.',
               r'\dfrac{x^2}{(9/10)^2}+\dfrac{y^2}{(3/10)^2}=1'),
         ], [
+            b(r'Every point on the ellipse can be obtained this way. For a point «(x,y)» on the ellipse, the endpoints «u=4x/3» and «v=4y» satisfy the rod length and recover that point at one quarter of the rod.',
+              r'நீள்வட்டத்தின் ஒவ்வொரு புள்ளியையும் இவ்வாறு பெறலாம். அதன் மீது «(x,y)» என்ற புள்ளிக்கு «u=4x/3», «v=4y» என்ற முனை ஆயங்கள் தடியின் நீள நிபந்தனையை நிறைவு செய்கின்றன. அவற்றைப் பயன்படுத்தினால் தடியின் நான்கில் ஒரு பங்கு தொலைவில் அப்புள்ளி கிடைக்கும்.'),
             b(r'The semi-major axis is «9/10» m and the semi-minor axis is «3/10» m. The larger denominator determines the major axis. In the eccentricity formula, only the ratio of the two lengths matters.',
               r'அரை நெட்டச்சு «9/10» மீ; அரை குற்றச்சு «3/10» மீ. பெரிய பகுதியுள்ள ஆய அச்சே நெட்டச்சு. மையத்தொலைத்தகவு சூத்திரத்தில் இரு நீளங்களின் விகிதம் மட்டுமே தேவை.',
               r'e=\sqrt{1-\left(\dfrac{1}{3}\right)^2}'),
-        ], b('The eccentricity is', 'மையத்தொலைத்தகவு',r'e=\dfrac{2\sqrt2}{3}')),
+        ], b('Equation and eccentricity of the ellipse.',
+             'நீள்வட்டத்தின் சமன்பாடும் மையத்தொலைத்தகவும்.',
+             r'\dfrac{x^2}{(9/10)^2}+\dfrac{y^2}{(3/10)^2}=1',r'e=\dfrac{2\sqrt2}{3}')),
         q('8', [
             b(r'Take the pipe opening as the origin and take «y» positive downwards. Use the known point «(3,2.5)».',
               r'குழாய் வாயை ஆதியாகக் கொள்க. கீழ்நோக்கிய திசையை நேர்ம «y» எனக் கொள்க. தெரிந்த புள்ளி «(3,2.5)»-ஐப் பயன்படுத்துக.',
