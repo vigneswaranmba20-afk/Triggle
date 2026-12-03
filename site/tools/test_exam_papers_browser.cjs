@@ -127,7 +127,7 @@ async function renderedQuestion(page, prompt, solution, locale) {
   });
   const expected = prompt[locale].replace(/\{\{(\d+)\}\}/g, (_, i) => prompt.notation[Number(i)].fallback);
   assert.equal(text, expected, 'Rendered question text, notation and order at ' + page.url());
-  const steps = page.locator('#epSolution ol li');
+  const steps = page.locator('#epSolution > ol > li');
   assert.equal(await steps.count(), solution.steps.length);
   for (let i = 0; i < solution.steps.length; i++) {
     assert((await steps.nth(i).textContent()).includes(solution.steps[i].text[locale]));
@@ -156,12 +156,19 @@ async function renderedQuestion(page, prompt, solution, locale) {
 }
 
 async function checkChapterPayloads(page, url) {
-  await page.goto(url + '?lang=en&view=chapters');
-  await page.locator('.discover-chapter').first().waitFor();
   const requested = () => page.evaluate(() => performance.getEntriesByType('resource')
     .map(entry => new URL(entry.name).pathname)
     .filter(path => path.startsWith('/site/exam-papers/') && path.endsWith('.json')));
   const allData = ['/site/exam-papers/intelligence.json', '/site/exam-papers/questions.json'];
+  await page.goto(url + '?lang=en');
+  await page.locator('.ep-card').first().waitFor();
+  assert.deepEqual((await requested()).sort(), ['/site/exam-papers/chapters/overview.json', '/site/exam-papers/manifest.json']);
+  await page.getByRole('link', { name: 'Practise questions · March 2026' }).click();
+  await page.locator('.ep-question-link').first().waitFor();
+  assert((await requested()).includes('/site/exam-papers/papers/2026.json'));
+  assert((await requested()).every(asset => !allData.includes(asset) && !/\/papers\/202[2-5]\.json$/.test(asset)));
+  await page.goto(url + '?lang=en&view=chapters');
+  await page.locator('.discover-chapter').first().waitFor();
   const overview = await requested();
   assert(overview.includes('/site/exam-papers/chapters/overview.json'));
   assert(!overview.some(url => allData.includes(url) || /\/chapters\/\d+\.json$/.test(url)),
@@ -320,7 +327,7 @@ async function checkFilters(page, url, expected) {
         await page.click('#epLangTa');
         assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
         assert.match(await page.locator('#epHeading').innerText(), /பொதுத் தேர்வு/);
-        assert.match(await page.locator('.ep-card').first().innerText(), /தமிழ் மற்றும் ஆங்கில வழி/);
+        assert.match(await page.locator('.ep-card').first().innerText(), /மார்ச் 2026/);
         await visibleFits(page, width);
         await page.click('#epLangEn');
 
@@ -360,7 +367,7 @@ async function checkFilters(page, url, expected) {
           for (const q of expected.filter(row => width === 390 || representative.has(row.id))) {
             await page.goto(url + '?' + new URLSearchParams({ lang: locale, question: q.id, answer: '1' }));
             const source = page.locator('.ep-source a').first();
-            await source.waitFor();
+            await source.waitFor({ state: 'attached' });
             assert.equal(await source.getAttribute('href'),
               manifest.papers.find(paper => paper.year === q.year).officialSource.pdfUrl + '#page=' + q.pdfPage);
             assert.equal(await page.locator('article[data-question-id]').getAttribute('data-question-id'), q.id);
@@ -373,8 +380,11 @@ async function checkFilters(page, url, expected) {
             const solution = page.locator('#epSolution');
             await solution.waitFor();
             assert.equal(await question.isVisible(), true);
+            assert.equal(await page.locator('.ep-lesson .ep-difficulty').count(), 1);
             assert.equal(await page.locator('.ep-options li').count(), prompts[q.id].options?.length || 0);
-            assert.equal(await solution.locator('.katex').count(), index.solutions[q.id].steps.filter(step => step.math).length + Number(Boolean(index.solutions[q.id].answer.latex)));
+            const authored = index.solutions[q.id];
+            assert.equal(await solution.locator(':scope > ol .katex, :scope > .ep-final .katex').count(),
+              authored.steps.filter(step => step.math).length + Number(Boolean(authored.answer.latex)));
             assert.equal(await page.locator('[data-math-error]').count(), 0);
             assert.equal(await page.locator('.ep-source a').first().getAttribute('href'),
               manifest.papers.find(paper => paper.year === q.year).officialSource.pdfUrl + '#page=' + q.pdfPage);
@@ -383,11 +393,18 @@ async function checkFilters(page, url, expected) {
               const frame = page.locator(selector);
               if (data.figure) {
                 const figure = frame.locator('.ep-figure');
-                await figure.locator('summary').press('Enter');
+                if (!(await figure.evaluate(el => el.open))) await figure.locator('summary').press('Enter');
                 const graphic = figure.locator('img');
                 await graphic.evaluate(img => img.decode());
                 assert.equal(await graphic.isVisible(), true);
                 assert.equal(await graphic.getAttribute('alt'), (data.figure.alt || data.figure.description)[locale]);
+                if (selector === '.ep-question-text') {
+                  const scale = figure.locator('.ep-figure-scale');
+                  await scale.click();
+                  assert.equal(await figure.locator('.ep-figure-enlarged').count(), 1);
+                  await scale.click();
+                  assert.equal(await figure.locator('.ep-figure-enlarged').count(), 0);
+                }
               }
               if (data.table) {
                 const rows = frame.locator('table tbody tr');
@@ -469,7 +486,8 @@ async function checkFilters(page, url, expected) {
             assert.equal(await page.locator('.ep-locators a').count(), pdfCount);
           }
           await page.goto(url + '?lang=en&paper=2023-mar');
-          await page.getByText('Download or Save', { exact: false }).waitFor();
+          await page.locator('.ep-paper-detail summary').click();
+          await page.getByText('including Q28 and Q42 respectively', { exact: false }).waitFor();
           assert.equal(await page.getByRole('link', { name: 'Open official PDF', exact: false }).count(), 1);
           assert.equal(await page.locator('#epReveal').count(), 0);
 
@@ -478,7 +496,7 @@ async function checkFilters(page, url, expected) {
             contentType: 'text/html', body: 'Publisher PDF request intercepted for destination assertion',
           }));
           await page.goto(url + '?lang=en');
-          await page.locator('.ep-card a').first().click();
+          await page.locator('.ep-card a[target="_blank"]').first().click();
           const popup = await externalRequest;
           await popup.waitForLoadState();
           assert.equal(popup.url(), official);
@@ -494,6 +512,7 @@ async function checkFilters(page, url, expected) {
           await reference.click();
           await page.locator('.ep-prompt').waitFor();
           assert.equal(new URL(page.url()).searchParams.get('question'), 'tn-g10-2026-q01');
+          await page.locator('.ep-source summary').click();
           await page.getByRole('link', { name: 'Open textbook question' }).click();
           assert.equal(new URL(page.url()).searchParams.get('question'), 'c10-1-1-6-q8');
           await page.goto(srv.origin + '/site/?class=10&question=c10-1-1-5-q8&lang=en');

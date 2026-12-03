@@ -68,9 +68,9 @@ async function checkPublic(base, browser) {
     assert.equal(await links.count(), paper.totals.selectableRecords);
     assert.deepEqual(await links.evaluateAll(anchors => anchors.map(anchor => anchor.dataset.examId)),
       paper.records.map(record => record.id));
-    assert.equal(await page.locator('.ep-paper-detail a.ep-primary').getAttribute('href'),
+    assert.equal(await page.locator('.ep-paper-detail a').getAttribute('href'),
       paper.officialSource.pdfUrlWithPage);
-    assert.match(await page.locator('main').innerText(), /54 selectable questions · \d+ tasks · 54 worked answers/);
+    assert.match(await page.locator('main').innerText(), /54 questions/);
   }
 
   // Verify exact textbook mapping, collapsed-by-default hint, honest AI-validated note, reveal, language switch, filters and resume
@@ -79,7 +79,9 @@ async function checkPublic(base, browser) {
   const exact = page.locator('[data-exam-id="tn-dge-g12-2026-mar-maths-q32"]');
   await exact.click();
   await page.locator('.ep-lesson').waitFor();
-  assert.match(await page.locator('.ep-lesson').innerText(), /AI-validated; human teacher review ongoing/);
+  const sourceDetails = page.locator('.ep-source');
+  await sourceDetails.locator('summary').click();
+  assert.match(await sourceDetails.innerText(), /AI-assisted mathematical review/);
   assert.doesNotMatch(await page.locator('.ep-lesson').innerText(), /Local review draft/);
   assert.equal(await page.locator('.ep-hint[open]').count(), 0, 'Hints must remain collapsed by default');
   assert.equal(await page.locator('#epReveal').count(), 1, 'Cleared public solution must expose reveal button');
@@ -89,7 +91,7 @@ async function checkPublic(base, browser) {
     /#g12-ch3-ex3\.5-q6$/);
   await page.locator('#epLangTa').click();
   assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
-  assert.match(await page.locator('.ep-lesson').innerText(), /செயற்கை நுண்ணறிவு சரிபார்ப்பு முடிந்தது/);
+  assert.match(await sourceDetails.innerText(), /செயற்கை நுண்ணறிவு உதவியுடன்/);
   await page.locator('#epCrumbs a').last().click();
   await exact.waitFor();
   assert.equal(new URL(page.url()).searchParams.get('year'), '2026');
@@ -129,12 +131,21 @@ async function checkPublic(base, browser) {
       await page.locator('#epSolution').waitFor();
       assert.equal(await page.locator('.ep-lesson').getAttribute('data-question-id'), id);
       assert.equal(await page.locator('.ep-hint p').textContent(), record.hint[lang]);
-      assert.equal(await page.locator('#epSolution li').count(), record.steps.length);
+      assert.equal(await page.locator('#epSolution > ol > li').count(), record.steps.length);
+      assert.equal(await page.locator('.ep-lesson .ep-difficulty').count(), 1);
       assert.equal(await page.locator('#epSolution [data-math-error]').count(), 0, id);
       assert.equal(await page.locator('.ep-final p').textContent(), record.answer[lang]);
       await fits(page, `solution ${id} ${lang} at 390px`);
     }
   }
+
+  await page.goto(route(base, { question: 'tn-dge-g12-2026-mar-maths-q42-b', answer: '1' }));
+  const deep = page.locator('.ep-deeper');
+  await deep.locator('summary').click();
+  assert.equal(await deep.locator('ol li').count(), working['tn-dge-g12-2026-mar-maths-q42-b'].deep.length);
+  await deep.getByRole('button', { name: 'Close explanation' }).click();
+  assert.equal(await deep.evaluate(el => el.open), false);
+  assert.equal(await deep.locator('summary').evaluate(el => el === document.activeElement), true);
 
   // DiagramGuard mobile checks for all 7 original published SVG figures (covering 8 records) at 320px & 200%
   await page.setViewportSize({ width: 320, height: 850 });

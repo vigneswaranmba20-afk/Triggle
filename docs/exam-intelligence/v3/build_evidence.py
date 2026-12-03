@@ -59,7 +59,8 @@ def build(check):
                 "paperId": paper["id"],
                 "sourcePages": src["pdfPages"],
                 "sourceStatus": "locator_verified_with_wording_exception" if problem else "locator_verified",
-                "questionRedistribution": "official_pdf_locator_only",
+                "questionRedistribution": ("approved_bilingual_statement" if public["prompts"].get(qid, {}).get("en")
+                                           else "official_pdf_locator_only"),
                 "taskIds": src["taskIds"],
                 "chapterId": chapter,
                 "concept": draft.get("concept") if draft else None,
