@@ -3,12 +3,14 @@ import argparse
 import hashlib
 import json
 import math
+import re
 from pathlib import Path
 
 from build_inventory import HERE, ROOT
 
 PUBLIC = ROOT / "site/exam-papers/g12"
 CLEARANCE_FILE = ROOT / "docs/exam-intelligence/v3-1/PUBLICATION_CLEARANCE_LEDGER.json"
+QUESTION_CLEARANCE = HERE / "QUESTION_PUBLICATION.json"
 BADGES = ("numbers", "algebra", "relations", "trigonometry", "coordinates", "geometry",
           "trigonometry", "algebra", "mensuration", "relations", "probability", "sets")
 
@@ -38,6 +40,46 @@ def is_record_cleared(qid, work, clearance_records):
         and entry.get("releaseStatus") == "published"
         and entry.get("contentFingerprint") == record_fingerprint(work)
     )
+
+
+def approved_statement(work, record, paper, approval):
+    """Question reproduction requires its own evidence, apart from solution clearance."""
+    prompt = work.get("question")
+    if not prompt or not approval:
+        return None
+    qid = record["id"]
+    if (not approval.get("publicationBasis") or not approval.get("evidenceReference")
+            or approval.get("paperId") != paper["id"]
+            or approval.get("sourceSha256") != paper["officialSource"]["sha256"]
+            or approval.get("pdfPages") != record["pdfPages"]
+            or set(approval.get("visualComparison", ())) != {"en", "ta"}
+            or approval.get("questionFingerprint") != record_fingerprint(prompt)):
+        raise ValueError(f"Question publication evidence differs for {qid}")
+    if not all(isinstance(prompt.get(lang), str) and prompt[lang].strip() for lang in ("en", "ta")):
+        raise ValueError(f"Missing bilingual question statement: {qid}")
+    if not re.search(r"[\u0b80-\u0bff]", prompt["ta"]) or prompt.get("taskIds") != record["taskIds"]:
+        raise ValueError(f"Incomplete question medium or subparts: {qid}")
+    notation = prompt.get("notation")
+    used = {int(i) for lang in ("en", "ta") for i in re.findall(r"\{\{(\d+)\}\}", prompt[lang])}
+    if (not isinstance(notation, list) or used != set(range(len(notation)))
+            or not all(part.get("latex") and part.get("fallback") for part in notation)):
+        raise ValueError(f"Invalid question notation: {qid}")
+    choices = prompt.get("options", [])
+    if (not isinstance(choices, list) or len(choices) != len(record["answerChoices"])
+            or any(not (isinstance(choice, str) and choice.strip() or isinstance(choice, dict) and (
+                choice.get("latex") and choice.get("fallback") or choice.get("en") and choice.get("ta")))
+                   for choice in choices)):
+        raise ValueError(f"Question options differ from the original paper: {qid}")
+    for required in approval.get("requiredAssets", []):
+        if required not in ("table", "figure") or not prompt.get(required):
+            raise ValueError(f"Missing {required} for {qid}")
+    if figure := prompt.get("figure"):
+        path = figure.get("path", "")
+        alt = figure.get("description", {})
+        if not (re.fullmatch(r"\./g12/[a-z0-9-]+\.svg", path)
+                and (PUBLIC.parent / path).is_file() and alt.get("en") and alt.get("ta")):
+            raise ValueError(f"Question figure lacks a local asset or bilingual description: {qid}")
+    return prompt
 
 
 def write(file, data, check):
@@ -257,6 +299,8 @@ def build(output, preview=False, check=False, clearance_path=None):
     primary_chapters = read(HERE / "CHAPTER_INDEX.json")["papers"]
     clearance_file = clearance_path or CLEARANCE_FILE
     clearance_records = read(clearance_file)["records"] if clearance_file.exists() else {}
+    question_clearance = read(QUESTION_CLEARANCE)["records"]
+    difficulty = read(HERE / "difficulty.json")
     curriculum_source = (ROOT / "site/data/curriculum.js").read_text(encoding="utf-8")
     curriculum = json.JSONDecoder().raw_decode(curriculum_source.split(
         "window.TRIGGLE_CURRICULUM =", 1)[1].lstrip())[0]
@@ -274,6 +318,8 @@ def build(output, preview=False, check=False, clearance_path=None):
         return (qid in working) if preview else (qid in cleared_ids)
 
     questions = []
+    approved_prompts = {}
+    source_papers = {paper["id"]: paper for paper in source["papers"]}
     for paper in source["papers"]:
         numbers = primary_chapters.get(str(paper["year"]))
         if numbers and len(numbers) != len(paper["records"]):
@@ -294,6 +340,16 @@ def build(output, preview=False, check=False, clearance_path=None):
                    "pdfPages": record["pdfPages"], "marks": record["marks"], "taskCount": len(record["taskIds"]),
                    "requirement": record["requirement"],
                    "answerStatus": ans_status}
+            rating = difficulty[key]
+            if (rating["level"] not in ("easy", "moderate", "challenging") or not rating["rationale"].strip()
+                    or rating["source"] != {"paperId": paper["id"], "pdfPages": record["pdfPages"]}):
+                raise ValueError(f"Invalid estimated difficulty evidence: {key}")
+            row["difficulty"] = rating["level"]
+            if key in question_clearance:
+                prompt = approved_statement(working.get(key, {}), record, paper, question_clearance[key])
+                if prompt is None:
+                    raise ValueError(f"Question approval has no matching statement: {key}")
+                approved_prompts[key] = prompt
             if key in working and working[key]["chapterId"] != f"g12-ch{ch}":
                 raise ValueError(f"Draft chapter differs for {key}")
             if key in matches:
@@ -301,13 +357,21 @@ def build(output, preview=False, check=False, clearance_path=None):
                 row["textbook"] = matches[key]["mappings"][0]["textbookQuestionId"]
                 row["exercise"] = matches[key]["mappings"][0]["exerciseId"]
             questions.append(row)
+    if set(question_clearance) != set(approved_prompts) or set(difficulty) != {row["id"] for row in questions}:
+        raise ValueError("Question publication or difficulty identifiers differ from the inventory")
 
     def count(rows):
         return {"total": len(rows), "tasks": sum(row["taskCount"] for row in rows),
-                "worked": sum(included(row["id"]) for row in rows)}
+                "worked": sum(included(row["id"]) for row in rows),
+                "inAppQuestions": sum(row["id"] in approved_prompts and included(row["id"]) for row in rows)}
 
     def formula(math_str, fallback):
         return {"latex": math_str, "fallback": fallback}
+
+    def solution_steps(steps):
+        return [{"text": {"en": step["en"], "ta": step["ta"]},
+                 **({"math": formula(step["math"], step["en"])} if step.get("math") else {})}
+                for step in steps]
 
     emitted_figures = {}
 
@@ -319,18 +383,21 @@ def build(output, preview=False, check=False, clearance_path=None):
                 continue
             work = working[qid]
             clearance = clearance_records.get(qid, {})
-            prompts[qid] = {"hint": work["hint"]}
-            steps = [{"text": {"en": step["en"], "ta": step["ta"]},
-                      **({"math": formula(step["math"], step["en"])} if step.get("math") else {})}
-                     for step in work["steps"]]
+            prompts[qid] = {**approved_prompts.get(qid, {}), "hint": work["hint"]}
             answer = work["answer"]
             conditional = bool(work.get("sourceException"))
-            solution = {"steps": steps,
+            solution = {"steps": solution_steps(work["steps"]),
                         "answer": {**formula(answer["math"], answer["en"]),
                                    "en": answer["en"], "ta": answer["ta"]},
                         "conditional": conditional,
                         "autoGradable": bool(clearance.get("autoGradable", not conditional)),
                         "reviewBasis": "draft_preview" if preview else "ai_validated_human_review_pending"}
+            for key in ("deep", "check"):
+                if key in work:
+                    solution[key] = solution_steps(work[key])
+            for key in ("interpretation", "examGuidance", "prerequisite"):
+                if key in work:
+                    solution[key] = work[key]
             if qid in FIGURES:
                 filename, render_figure, description = FIGURES[qid]
                 solution["figure"] = {"path": f"./g12/{filename}", "description": description}
@@ -344,7 +411,9 @@ def build(output, preview=False, check=False, clearance_path=None):
         rows = [q for q in questions if q["year"] == paper["year"]]
         public_fields = ("id", "grade", "year", "session", "examination", "language", "pageRange",
                          "officialSource", "verification", "marks", "durationMinutes", "durationLabel")
-        projected.append({**{key: paper[key] for key in public_fields}, **count(rows)})
+        origin = source_papers[paper["id"]]
+        projected.append({**{key: paper[key] for key in public_fields},
+                          "subject": origin["subject"], "series": origin["series"], **count(rows)})
     for chapter in chapters:
         rows = [q for q in questions if q["chapter"] == chapter["id"]]
         chapter.update(count(rows))

@@ -64,6 +64,8 @@ def inventory(paper, sources, fetch):
             f"Page text: {paper_id}")
     header = pages[0]
     booklet = paper["subject"]["code"]
+    series = re.search(r"^\s*([A-Z])[ \t]+Register Number", header, re.M)
+    require(series, f"Paper series: {paper_id}")
     require(f"!{booklet}Mathematics!" in header and "PART - III" in header
             and "Tamil & English Version" in header and "Maximum Marks : 90" in header
             and "Time Allowed : 3.00 Hours" in header, f"Cover: {paper_id}")
@@ -135,7 +137,7 @@ def inventory(paper, sources, fetch):
     return {
         "id": paper_id, "grade": paper["grade"], "year": paper["year"],
         "session": paper["session"], "language": paper["language"],
-        "subject": paper["subject"], "marks": paper["marks"],
+        "subject": paper["subject"], "series": series[1], "marks": paper["marks"],
         "durationMinutes": paper["durationMinutes"], "pageRange": bounds,
         "officialSource": official, "repositoryExtract": local,
         "parts": [{"part": part, "start": first, "end": last, "marksEach": marks,

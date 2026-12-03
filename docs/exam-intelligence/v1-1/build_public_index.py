@@ -37,6 +37,8 @@ def official_pages(baselines, sources):
             ["pdftotext", "-layout", "-f", str(start), "-l", str(start + len(ends) - 1), path, "-"],
             check=True, capture_output=True, text=True,
         ).stdout
+        assert all(re.search(rf"Question No\. {number} is compulsory\.", pdf, re.I)
+                   for number in (28, 42)), year
         for page, first, last in zip(pdf.split("\f"), [0, *ends], ends):
             observed = [int(q) for q in re.findall(r"^\s*(\d{1,2})\.\s", page, re.M)]
             assert observed == list(range(first + 1, last + 1)), (year, first, observed)
@@ -128,6 +130,16 @@ def main():
     for year in PAGE_GROUPS:
         assert {r["number"] for r in questions if r["year"] == year} == set(expected)
     assert len(by_id) == len(questions) == 230
+    difficulty = json.loads((PRACTICE / "difficulty.json").read_text(encoding="utf-8"))
+    assert set(difficulty) == set(by_id)
+    for row in questions:
+        rating = difficulty[row["id"]]
+        assert rating["level"] in {"easy", "moderate", "challenging"} and rating["rationale"].strip()
+        assert rating["source"] == {"paperId": papers[row["year"]]["id"], "pdfPage": row["pdfPage"]}
+        row["difficulty"] = rating["level"]
+        number = int(re.match(r"\d+", row["number"])[0])
+        row["requirement"] = ("choose_one_alternative" if number > 42 else "compulsory"
+                              if number <= 14 or number in (28, 42) else "optional_within_part")
     prompts = json.loads((PRACTICE / "v2-prompts.json").read_text())
     for batch in sorted(PRACTICE.glob("*/records.json")):
         for eid, content in json.loads(batch.read_text()).items():
@@ -156,21 +168,30 @@ def main():
         "solutions": review["solutions"],
     }
     payloads = {"intelligence.json": output, "questions.json": prompts}
+
+    def pack(group, practice):
+        ids = {q["id"] for q in group}
+        return {"index": {"version": output["version"], "chapters": output["chapters"],
+                          "questions": group, "practice": practice,
+                          "solutions": {eid: output["solutions"][eid] for eid in sorted(ids) if eid in output["solutions"]}},
+                "prompts": {eid: prompts[eid] for eid in sorted(ids) if eid in prompts}}
+
     overview = []
     for chapter in output["chapters"]:
         num = chapter["id"]
         group = [q for q in questions if q["chapter"] == num]
         ids = {q["id"] for q in group}
         overview.append(dict(chapter, total=len(ids), worked=len(ids.intersection(contract["available"]))))
-        chapter_index = dict(version=output["version"], chapters=output["chapters"], questions=group,
-            solutions={eid: review["solutions"][eid] for eid in sorted(ids) if eid in review["solutions"]},
-            practice=[r for r in review["practice"] if r["references"][0] in ids])
-        payloads[f"chapters/{num}.json"] = dict(index=chapter_index,
-            prompts={eid: prompts[eid] for eid in sorted(ids) if eid in prompts})
-    payloads["chapters/overview.json"] = dict(chapters=overview)
+        payloads[f"chapters/{num}.json"] = pack(group, [r for r in review["practice"] if r["references"][0] in ids])
+    paper_counts = {}
+    for year in PAGE_GROUPS:
+        group = [q for q in questions if q["year"] == year]
+        payloads[f"papers/{year}.json"] = pack(group, [])
+        paper_counts[year] = {"total": len(group), "worked": sum(q["id"] in contract["available"] for q in group)}
+    payloads["chapters/overview.json"] = dict(chapters=overview, papers=paper_counts)
     for name, data in payloads.items():
         rendered = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
-        if name.startswith("chapters/"):
+        if name.startswith(("chapters/", "papers/")):
             rendered = json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n"
         dest = PUBLIC / name
         if args.check:

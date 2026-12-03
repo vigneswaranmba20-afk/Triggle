@@ -29,6 +29,7 @@
         "en": "Mathematics",
         "ta": "கணிதம்"
       },
+      "series": "M",
       "marks": 90,
       "durationMinutes": 180,
       "pageRange": {
@@ -1068,6 +1069,7 @@
         "en": "Mathematics",
         "ta": "கணிதம்"
       },
+      "series": "A",
       "marks": 90,
       "durationMinutes": 180,
       "pageRange": {
@@ -2100,6 +2102,7 @@
         "en": "Mathematics",
         "ta": "கணிதம்"
       },
+      "series": "A",
       "marks": 90,
       "durationMinutes": 180,
       "pageRange": {
@@ -3133,6 +3136,7 @@
         "en": "Mathematics",
         "ta": "கணிதம்"
       },
+      "series": "A",
       "marks": 90,
       "durationMinutes": 180,
       "pageRange": {
@@ -4166,6 +4170,7 @@
         "en": "Mathematics",
         "ta": "கணிதம்"
       },
+      "series": "A",
       "marks": 90,
       "durationMinutes": 180,
       "pageRange": {

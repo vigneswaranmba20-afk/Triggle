@@ -1,0 +1,2973 @@
+{
+  "tn-dge-g12-2022-may-maths-q01": {
+    "level": "easy",
+    "rationale": "Normalizing a continuous density. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        86
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q02": {
+    "level": "easy",
+    "rationale": "Monotonicity of cumulative distribution. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        86
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q03": {
+    "level": "easy",
+    "rationale": "Differential of a rational function. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        86
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q04": {
+    "level": "challenging",
+    "rationale": "Integrating a product of powers over the unit interval. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        87
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q05": {
+    "level": "easy",
+    "rationale": "Principal value of inverse cosine. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        87
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q06": {
+    "level": "moderate",
+    "rationale": "Matrix inverse via a scalar square. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        87
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q07": {
+    "level": "moderate",
+    "rationale": "Reciprocal sum via Viète’s formulas. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        88
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q08": {
+    "level": "easy",
+    "rationale": "Multiplicativity of the squared modulus. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        88
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q09": {
+    "level": "easy",
+    "rationale": "Minimum of an absolute-value function. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        88
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q10": {
+    "level": "easy",
+    "rationale": "Period of powers of the imaginary unit. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        88
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q11": {
+    "level": "easy",
+    "rationale": "Coplanarity and the scalar triple product. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        89
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q12": {
+    "level": "easy",
+    "rationale": "General form of a circle. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        89
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q13": {
+    "level": "easy",
+    "rationale": "Homogeneous first-order linear equation. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        89
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q14": {
+    "level": "moderate",
+    "rationale": "Improper exponential moment. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        89
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q15": {
+    "level": "easy",
+    "rationale": "Inflection and change of concavity. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        90
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q16": {
+    "level": "easy",
+    "rationale": "Angle between two lines in space. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        90
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q17": {
+    "level": "easy",
+    "rationale": "Closure on the natural numbers. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        90
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q18": {
+    "level": "easy",
+    "rationale": "Scaling the adjugate. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        91
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q19": {
+    "level": "moderate",
+    "rationale": "Recovering a coefficient from an integrating factor. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        91
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q20": {
+    "level": "easy",
+    "rationale": "Latus rectum of a vertical parabola. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        91
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q21": {
+    "level": "easy",
+    "rationale": "Real and imaginary parts from conjugation. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        92
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q22": {
+    "level": "moderate",
+    "rationale": "Minimal polynomial of a quadratic irrational. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        92
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q23": {
+    "level": "easy",
+    "rationale": "Principal inverse tangent. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        92
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q24": {
+    "level": "moderate",
+    "rationale": "Tangents with a common slope. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        92
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q25": {
+    "level": "easy",
+    "rationale": "Differential of a quadratic. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        92
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q26": {
+    "level": "moderate",
+    "rationale": "Eliminating two constants by differentiation. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        93
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q27": {
+    "level": "challenging",
+    "rationale": "Separable square-root equation and inverse sine. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        93
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q28": {
+    "level": "easy",
+    "rationale": "Normalization of a discrete probability table. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        93
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q29": {
+    "level": "moderate",
+    "rationale": "Preimages of the tail count. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        93
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q30": {
+    "level": "easy",
+    "rationale": "Distance from the origin to a plane. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        93
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q31": {
+    "level": "moderate",
+    "rationale": "Rank from a nonzero minor. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        94
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q32": {
+    "level": "moderate",
+    "rationale": "Solving a linear system by matrix inversion. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        94
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q33": {
+    "level": "moderate",
+    "rationale": "Closest complex point. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        94
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q34": {
+    "level": "easy",
+    "rationale": "Cubic with a given root. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        94
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q35": {
+    "level": "moderate",
+    "rationale": "Torque and direction cosines. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        95
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q36": {
+    "level": "easy",
+    "rationale": "Limit of a rational function at infinity. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        95
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q37": {
+    "level": "easy",
+    "rationale": "Differential estimate of a circular area. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        95
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q38": {
+    "level": "challenging",
+    "rationale": "Arctangent integral after a secant substitution. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        95
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q39": {
+    "level": "easy",
+    "rationale": "Closure of a real polynomial operation. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        96
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q40": {
+    "level": "moderate",
+    "rationale": "Circle with endpoints of a diameter. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        96
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q41-a": {
+    "level": "moderate",
+    "rationale": "Why Cramer's rule fails for a singular system. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        96
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q41-b": {
+    "level": "moderate",
+    "rationale": "Classifying local minima. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        96
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q42-a": {
+    "level": "moderate",
+    "rationale": "Complex locus as a perpendicular bisector. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        97
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q42-b": {
+    "level": "challenging",
+    "rationale": "Reflection symmetry of a definite integral. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        97
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q43-a": {
+    "level": "moderate",
+    "rationale": "Parabola from focus and directrix. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        97
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q43-b": {
+    "level": "moderate",
+    "rationale": "Sum of principal inverse trigonometric values. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        97
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q44-a": {
+    "level": "easy",
+    "rationale": "Distance between the foci of an ellipse. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        98
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q44-b": {
+    "level": "challenging",
+    "rationale": "Sine addition formula from a cross product. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        98
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q45-a": {
+    "level": "challenging",
+    "rationale": "Plane through two points and perpendicular to a plane. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        98
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q45-b": {
+    "level": "challenging",
+    "rationale": "Angle of intersection of two parabolas. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        98
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q46-a": {
+    "level": "moderate",
+    "rationale": "Three probabilities from a continuous CDF. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        99
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q46-b": {
+    "level": "moderate",
+    "rationale": "Area between a line and the x-axis. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        99
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q47-a": {
+    "level": "moderate",
+    "rationale": "Separation leading to inverse tangent. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        99
+      ]
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q47-b": {
+    "level": "moderate",
+    "rationale": "Nested implications through a truth table. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPages": [
+        99
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q01": {
+    "level": "easy",
+    "rationale": "Full rank and invertibility. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        18
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q02": {
+    "level": "easy",
+    "rationale": "Point-to-plane distance. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        18
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q03": {
+    "level": "challenging",
+    "rationale": "Principal range and the triple-angle formula. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        18
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q04": {
+    "level": "easy",
+    "rationale": "Derivative of a quotient. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        18
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q05": {
+    "level": "challenging",
+    "rationale": "Normals to a parabola. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        18
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q06": {
+    "level": "easy",
+    "rationale": "Scalar triple product of dependent vectors. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        19
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q07": {
+    "level": "challenging",
+    "rationale": "Trigonometric equation treated as a quadratic. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        19
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q08": {
+    "level": "moderate",
+    "rationale": "Discrete probability normalization and recurrence. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        19
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q09": {
+    "level": "moderate",
+    "rationale": "Maximum of an exponential product. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        19
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q10": {
+    "level": "easy",
+    "rationale": "Closure under a binary operation. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        19
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q11": {
+    "level": "moderate",
+    "rationale": "Area bounded by a parabola and its latus rectum. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        20
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q12": {
+    "level": "easy",
+    "rationale": "Angle between perpendicular tangents. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        20
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q13": {
+    "level": "challenging",
+    "rationale": "Determinant of a repeated adjugate. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        20
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q14": {
+    "level": "moderate",
+    "rationale": "Powers of conjugate complex numbers. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        20
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q15": {
+    "level": "easy",
+    "rationale": "Conjugation on the unit circle. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        20
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q16": {
+    "level": "moderate",
+    "rationale": "Specified tangent slope. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        21
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q17": {
+    "level": "easy",
+    "rationale": "Definite integral of tangent. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        21
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q18": {
+    "level": "moderate",
+    "rationale": "Positive zeros with multiplicity. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        21
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q19": {
+    "level": "easy",
+    "rationale": "Principal inverse sine. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        21
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q20": {
+    "level": "challenging",
+    "rationale": "Maximum inscribed rectangle. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        22
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q21": {
+    "level": "moderate",
+    "rationale": "Sharp bounds for a complex modulus. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        22
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q22": {
+    "level": "challenging",
+    "rationale": "Handle the compatibility of complex square-root branches explicitly.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        22
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q23": {
+    "level": "moderate",
+    "rationale": "Tangent to a circle at a given slope. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        22
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q24": {
+    "level": "easy",
+    "rationale": "Differential of sphere volume. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        22
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q25": {
+    "level": "moderate",
+    "rationale": "Improper arctangent integral. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        23
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q26": {
+    "level": "moderate",
+    "rationale": "Planes at a prescribed distance. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        23
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q27": {
+    "level": "easy",
+    "rationale": "Entrywise Boolean join and meet. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        23
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q28": {
+    "level": "moderate",
+    "rationale": "Orthogonality of a rotation matrix. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        23
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q29": {
+    "level": "easy",
+    "rationale": "Tangent to a quadratic. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        23
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q30": {
+    "level": "easy",
+    "rationale": "Rectangular form of a complex exponential. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        23
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q31": {
+    "level": "moderate",
+    "rationale": "Parabola from a vertex and a point. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        24
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q32": {
+    "level": "easy",
+    "rationale": "Focal separation of an ellipse. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        24
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q33": {
+    "level": "moderate",
+    "rationale": "Inverse-cosine inequality. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        24
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q34": {
+    "level": "easy",
+    "rationale": "Direction angles of a line. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        24
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q35": {
+    "level": "easy",
+    "rationale": "Linear approximation of a power. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        24
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q36": {
+    "level": "moderate",
+    "rationale": "Differential equation with a product derivative. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        24
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q37": {
+    "level": "easy",
+    "rationale": "Inverse rotation through the opposite angle. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        25
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q38": {
+    "level": "moderate",
+    "rationale": "Counterexample for converse implications. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        25
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q39": {
+    "level": "easy",
+    "rationale": "Reciprocal of a complex product. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        25
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q40": {
+    "level": "moderate",
+    "rationale": "Rational roots via coefficient cancellation. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        25
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q41-a": {
+    "level": "moderate",
+    "rationale": "Cube roots of a negative imaginary number. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        25
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q41-b": {
+    "level": "challenging",
+    "rationale": "Exact derivative after dividing by a positive factor. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        25
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q42-a": {
+    "level": "moderate",
+    "rationale": "Difference of angles from a vector dot product. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        26
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q42-b": {
+    "level": "moderate",
+    "rationale": "Uniform density and distribution function. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        26
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q43-a": {
+    "level": "moderate",
+    "rationale": "Centre and axes of a vertical ellipse. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        26
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q43-b": {
+    "level": "challenging",
+    "rationale": "Identity from three inverse cosines. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        26
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q44-a": {
+    "level": "moderate",
+    "rationale": "Gaussian elimination for a quadratic path. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        27
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q44-b": {
+    "level": "moderate",
+    "rationale": "Orthogonal intersection of two conics. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        27
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q45-a": {
+    "level": "challenging",
+    "rationale": "Plane containing a line and perpendicular to a plane. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        27
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q45-b": {
+    "level": "moderate",
+    "rationale": "Reciprocal polynomial roots. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        27
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q46-a": {
+    "level": "easy",
+    "rationale": "Implication through a truth table. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        28
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q46-b": {
+    "level": "moderate",
+    "rationale": "Continuous compounding. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        28
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q47-a": {
+    "level": "moderate",
+    "rationale": "Maximum of a logarithmic quotient. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        28
+      ]
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q47-b": {
+    "level": "challenging",
+    "rationale": "Choose a coordinate scaling, account for its area factor, and distinguish the two candidate regions.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPages": [
+        28
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q01": {
+    "level": "moderate",
+    "rationale": "Area bounded by a parabola and its latus rectum. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        91
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q02": {
+    "level": "challenging",
+    "rationale": "Trigonometric substitution in a radical integral. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        91
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q03": {
+    "level": "easy",
+    "rationale": "Focal sum property of an ellipse. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        91
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q04": {
+    "level": "moderate",
+    "rationale": "Conjugation within a modulus identity. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        91
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q05": {
+    "level": "easy",
+    "rationale": "Counting rows of a truth table. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        92
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q06": {
+    "level": "easy",
+    "rationale": "Coplanarity and scalar triple product. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        92
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q07": {
+    "level": "moderate",
+    "rationale": "Eliminating two constants by differentiation. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        92
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q08": {
+    "level": "easy",
+    "rationale": "Horizontal asymptote of a reciprocal. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        93
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q09": {
+    "level": "easy",
+    "rationale": "Differential of a rational function. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        93
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q10": {
+    "level": "easy",
+    "rationale": "Multiplicativity of the squared modulus. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        93
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q11": {
+    "level": "moderate",
+    "rationale": "Rolle's theorem. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        93
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q12": {
+    "level": "moderate",
+    "rationale": "Classifying a conic by completing a square. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        94
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q13": {
+    "level": "easy",
+    "rationale": "Inverse of a transposed matrix. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        94
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q14": {
+    "level": "easy",
+    "rationale": "Angle between a line and plane. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        94
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q15": {
+    "level": "easy",
+    "rationale": "Complementary principal inverse trigonometric values. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        95
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q16": {
+    "level": "moderate",
+    "rationale": "Reciprocal sum via Viète’s formulas. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        95
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q17": {
+    "level": "easy",
+    "rationale": "Variance of a constant. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        95
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q18": {
+    "level": "easy",
+    "rationale": "Standard deviation of a binomial variable. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        95
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q19": {
+    "level": "moderate",
+    "rationale": "Order reversal for the adjugate of a product. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        96
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q20": {
+    "level": "moderate",
+    "rationale": "Testing a real root of a sum of cubes. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        96
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q21": {
+    "level": "easy",
+    "rationale": "Period of powers of the imaginary unit. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        96
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q22": {
+    "level": "moderate",
+    "rationale": "Quadratic from squares of two roots. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        96
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q23": {
+    "level": "easy",
+    "rationale": "Differential of a quadratic. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        97
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q24": {
+    "level": "moderate",
+    "rationale": "Differential equation of concurrent straight lines. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        97
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q25": {
+    "level": "moderate",
+    "rationale": "Continuous expectation and a printed medium discrepancy. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        97
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q26": {
+    "level": "easy",
+    "rationale": "General form of a circle. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        97
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q27": {
+    "level": "moderate",
+    "rationale": "Rank from a nonzero minor. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        98
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q28": {
+    "level": "moderate",
+    "rationale": "Reduction formula for an even sine power. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        98
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q29": {
+    "level": "moderate",
+    "rationale": "Limit after removing a common factor. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        98
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q30": {
+    "level": "moderate",
+    "rationale": "Coplanarity from a linear combination. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        98
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q31": {
+    "level": "challenging",
+    "rationale": "Principal inverse cotangent versus inverse secant. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        99
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q32": {
+    "level": "moderate",
+    "rationale": "Tangent and normal to a parabola. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        99
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q33": {
+    "level": "moderate",
+    "rationale": "Zero triple product from a telescoping sum. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        99
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q34": {
+    "level": "moderate",
+    "rationale": "Euler’s identity for a homogeneous function. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        99
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q35": {
+    "level": "moderate",
+    "rationale": "Maximum product for a fixed sum. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        99
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q36": {
+    "level": "challenging",
+    "rationale": "Reflection symmetry of a tangent integral. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        100
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q37": {
+    "level": "moderate",
+    "rationale": "Complex quotient powers in rectangular form. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        100
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q38": {
+    "level": "moderate",
+    "rationale": "Separating an inverse-tangent differential equation. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        100
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q39": {
+    "level": "moderate",
+    "rationale": "Probability mass function for the heads count. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        100
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q40": {
+    "level": "moderate",
+    "rationale": "Determinant of a double adjugate. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        100
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q41-a": {
+    "level": "moderate",
+    "rationale": "Acute angle between the tangents of two parabolas. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        101
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q41-b": {
+    "level": "challenging",
+    "rationale": "Use tangent addition without losing the principal-value and quadrant restrictions.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        101
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q42-a": {
+    "level": "moderate",
+    "rationale": "Dice convolution and cumulative probabilities. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        101
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q42-b": {
+    "level": "challenging",
+    "rationale": "Circle locus with an excluded pole. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        101
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q43-a": {
+    "level": "challenging",
+    "rationale": "Rate of depth change in a conical tank. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        102
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q43-b": {
+    "level": "challenging",
+    "rationale": "Vector proof of sine subtraction by an oriented area. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        102
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q44-a": {
+    "level": "moderate",
+    "rationale": "Horizontal launch path as a parabola. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        102
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q44-b": {
+    "level": "moderate",
+    "rationale": "First-order linear equation with a pole at zero. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        102
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q45-a": {
+    "level": "moderate",
+    "rationale": "Growth factor over two equal intervals. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        103
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q45-b": {
+    "level": "challenging",
+    "rationale": "Plane containing a line and parallel to another. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        103
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q46-a": {
+    "level": "moderate",
+    "rationale": "Area of an ellipse by integrating a quadrant. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        103
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q46-b": {
+    "level": "moderate",
+    "rationale": "Vertex, focus and directrix of a translated parabola. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        103
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q47-a": {
+    "level": "easy",
+    "rationale": "Biconditional as a conjunction of implications. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        104
+      ]
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q47-b": {
+    "level": "challenging",
+    "rationale": "Cramer’s rule after reciprocal substitution. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPages": [
+        104
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q01": {
+    "level": "easy",
+    "rationale": "Closure under subtraction. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        82
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q02": {
+    "level": "moderate",
+    "rationale": "Discrete probability normalization and recurrence. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        82
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q03": {
+    "level": "easy",
+    "rationale": "Determinant of the inverse. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        82
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q04": {
+    "level": "easy",
+    "rationale": "Vertex of a quadratic height function. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        82
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q05": {
+    "level": "moderate",
+    "rationale": "Order and degree after clearing a radical. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        82
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q06": {
+    "level": "moderate",
+    "rationale": "Matrix inverse via a scalar square. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        83
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q07": {
+    "level": "easy",
+    "rationale": "Antiderivative with a point condition. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        83
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q08": {
+    "level": "moderate",
+    "rationale": "Domain of inverse sine of a square root. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        83
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q09": {
+    "level": "moderate",
+    "rationale": "Partial derivative of a composite exponential. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        83
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q10": {
+    "level": "challenging",
+    "rationale": "Trigonometric equation treated as a quadratic. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        83
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q11": {
+    "level": "moderate",
+    "rationale": "Complex square roots. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        84
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q12": {
+    "level": "easy",
+    "rationale": "Period four of powers of i. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        84
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q13": {
+    "level": "moderate",
+    "rationale": "Interior and degenerate binomial cases. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        84
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q14": {
+    "level": "easy",
+    "rationale": "Angle between lines in three dimensions. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        84
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q15": {
+    "level": "easy",
+    "rationale": "Inflection and change of concavity. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        84
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q16": {
+    "level": "moderate",
+    "rationale": "Endpoint-singular definite integral. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        85
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q17": {
+    "level": "moderate",
+    "rationale": "Disk method of volumes. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        85
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q18": {
+    "level": "moderate",
+    "rationale": "Focal geometry of an ellipse. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        85
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q19": {
+    "level": "easy",
+    "rationale": "Volume from the scalar triple product. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        85
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q20": {
+    "level": "moderate",
+    "rationale": "Differential of a logarithm. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        86
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q21": {
+    "level": "challenging",
+    "rationale": "Sign ambiguity in recovering an inverse from its adjugate. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        86
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q22": {
+    "level": "easy",
+    "rationale": "Real part of a reciprocal. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        86
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q23": {
+    "level": "easy",
+    "rationale": "Principal inverse tangent. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        86
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q24": {
+    "level": "moderate",
+    "rationale": "Tangent distance to the centre of a circle. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        87
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q25": {
+    "level": "moderate",
+    "rationale": "Oblique asymptote by polynomial division. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        87
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q26": {
+    "level": "moderate",
+    "rationale": "Homogeneous function and its domain. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        87
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q27": {
+    "level": "challenging",
+    "rationale": "Separable radical ODE with two real regimes. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        87
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q28": {
+    "level": "easy",
+    "rationale": "Normalizing a quadratic probability density. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        87
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q29": {
+    "level": "easy",
+    "rationale": "Conjugate roots of rational polynomials. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        87
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q30": {
+    "level": "moderate",
+    "rationale": "Symmetry of sine on the integration interval. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        88
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q31": {
+    "level": "moderate",
+    "rationale": "Matrix inversion for a two-variable linear system. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        88
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q32": {
+    "level": "moderate",
+    "rationale": "Triangle and reverse triangle inequalities. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        88
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q33": {
+    "level": "moderate",
+    "rationale": "Factoring a reciprocal cubic. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        88
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q34": {
+    "level": "challenging",
+    "rationale": "Inverse-tangent addition with a range check. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        88
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q35": {
+    "level": "moderate",
+    "rationale": "Invariant scalar triple product by row operations. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        88
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q36": {
+    "level": "moderate",
+    "rationale": "Total derivative by product and chain rules. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        89
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q37": {
+    "level": "challenging",
+    "rationale": "Tangent substitution in a trigonometric integral. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        89
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q38": {
+    "level": "moderate",
+    "rationale": "Expected lottery profit. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        89
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q39": {
+    "level": "easy",
+    "rationale": "Taylor expansion of a cubic. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        89
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q40": {
+    "level": "moderate",
+    "rationale": "Solving a binary-operation equation. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        89
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q41-a": {
+    "level": "moderate",
+    "rationale": "Cramer's rule for three equations. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        90
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q41-b": {
+    "level": "moderate",
+    "rationale": "Tangent and normal without slope singularities. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        90
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q42-a": {
+    "level": "challenging",
+    "rationale": "Cube roots of unity applied to a shifted polynomial. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        90
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q42-b": {
+    "level": "challenging",
+    "rationale": "Area between curves using horizontal slices. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        90
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q43-a": {
+    "level": "moderate",
+    "rationale": "Reciprocal polynomial roots. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        90
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q43-b": {
+    "level": "challenging",
+    "rationale": "Linear differential equation in the square of y. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        90
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q44-a": {
+    "level": "moderate",
+    "rationale": "Modelling a symmetric parabolic arch. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        91
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q44-b": {
+    "level": "moderate",
+    "rationale": "Dot-product proof of the cosine subtraction identity. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        91
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q45-a": {
+    "level": "moderate",
+    "rationale": "Binomial convoy probabilities assuming independent voyages. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        91
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q45-b": {
+    "level": "challenging",
+    "rationale": "Ellipse from foci and latus rectum. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        91
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q46-a": {
+    "level": "moderate",
+    "rationale": "Plane normal from two line directions. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        92
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q46-b": {
+    "level": "moderate",
+    "rationale": "Exponential population growth. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        92
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q47-a": {
+    "level": "challenging",
+    "rationale": "Maximum cylinder volume inside a cone. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        92
+      ]
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q47-b": {
+    "level": "easy",
+    "rationale": "Truth table for distributivity of conjunction. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPages": [
+        92
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q01": {
+    "level": "challenging",
+    "rationale": "Coordinate transpose, inverse and the commutation hypothesis to justify exchanging factors.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        83
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q02": {
+    "level": "moderate",
+    "rationale": "Rank criterion for consistency. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        83
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q03": {
+    "level": "easy",
+    "rationale": "Conjugate and modulus. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        83
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q04": {
+    "level": "moderate",
+    "rationale": "Fourth roots and product of roots. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        83
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q05": {
+    "level": "moderate",
+    "rationale": "Degree and leading term of a polynomial composition. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        83
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q06": {
+    "level": "moderate",
+    "rationale": "Principal values of inverse tangent and inverse cotangent. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        84
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q07": {
+    "level": "easy",
+    "rationale": "Eccentricity of a circle. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        84
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q08": {
+    "level": "easy",
+    "rationale": "Coplanarity and scalar triple product. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        84
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q09": {
+    "level": "moderate",
+    "rationale": "Orthogonal projection onto a plane. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        84
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q10": {
+    "level": "challenging",
+    "rationale": "Constrained distance minimization. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        85
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q11": {
+    "level": "moderate",
+    "rationale": "Rolle's theorem. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        85
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q12": {
+    "level": "moderate",
+    "rationale": "Relative error via differentials. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        85
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q13": {
+    "level": "moderate",
+    "rationale": "Laplacian and harmonic functions. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        85
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q14": {
+    "level": "easy",
+    "rationale": "Fundamental theorem of integral calculus. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        86
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q15": {
+    "level": "moderate",
+    "rationale": "Change of variable and a variable upper limit. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        86
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q16": {
+    "level": "moderate",
+    "rationale": "Solving a separable first-order equation. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        86
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q17": {
+    "level": "moderate",
+    "rationale": "Exponential decay model. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        86
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q18": {
+    "level": "moderate",
+    "rationale": "Normalization of a uniform density. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        87
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q19": {
+    "level": "moderate",
+    "rationale": "Mean and variance of a continuous uniform distribution. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        87
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q20": {
+    "level": "easy",
+    "rationale": "Duality in propositional logic. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        87
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q21": {
+    "level": "easy",
+    "rationale": "Determinant of the adjugate. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        88
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q22": {
+    "level": "easy",
+    "rationale": "Period of powers of the imaginary unit. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        88
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q23": {
+    "level": "moderate",
+    "rationale": "Discriminant and repeated roots. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        88
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q24": {
+    "level": "easy",
+    "rationale": "Principal inverse sine value. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        88
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q25": {
+    "level": "moderate",
+    "rationale": "Circles tangent to a coordinate axis. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        88
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q26": {
+    "level": "moderate",
+    "rationale": "Derivative test for strict monotonicity. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        88
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q27": {
+    "level": "moderate",
+    "rationale": "Partial derivative of a composite inverse cosine. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        88
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q28": {
+    "level": "moderate",
+    "rationale": "Reduction formula for an even sine power. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        89
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q29": {
+    "level": "moderate",
+    "rationale": "Order and degree of a differential equation. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        89
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q30": {
+    "level": "easy",
+    "rationale": "Variance under affine transformations. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        89
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q31": {
+    "level": "moderate",
+    "rationale": "Rank via row echelon form. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        89
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q32": {
+    "level": "moderate",
+    "rationale": "Quadratic substitution in an exponential equation. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        89
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q33": {
+    "level": "challenging",
+    "rationale": "Principal values in inverse tangent addition. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        90
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q34": {
+    "level": "moderate",
+    "rationale": "Line intersection with coordinate planes. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        90
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q35": {
+    "level": "challenging",
+    "rationale": "Trigonometric limits and leading order. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        90
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q36": {
+    "level": "easy",
+    "rationale": "Linear approximation of a fourth root. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        90
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q37": {
+    "level": "challenging",
+    "rationale": "Gamma integral and convergence. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        90
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q38": {
+    "level": "moderate",
+    "rationale": "Binomial probability, mean and standard deviation. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        90
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q39": {
+    "level": "moderate",
+    "rationale": "Closure, associativity and identity. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        90
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q40": {
+    "level": "moderate",
+    "rationale": "Conjugation and powers of i. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        91
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q41-a": {
+    "level": "moderate",
+    "rationale": "Link the determinant, signed cofactors, adjugate and matrix product to solve a system.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        91
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q41-b": {
+    "level": "moderate",
+    "rationale": "Polar form with a conjugate term. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        91
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q42-a": {
+    "level": "easy",
+    "rationale": "Truth-table equivalence. Direct use of a definition, standard result or routine calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        91
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q42-b": {
+    "level": "challenging",
+    "rationale": "Recognize that reflecting the interval pairs logarithm arguments with constant product.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        91
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q43-a": {
+    "level": "challenging",
+    "rationale": "Reducing a quartic by pairing factors. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        92
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q43-b": {
+    "level": "moderate",
+    "rationale": "Sketch of a translated logarithm. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        92
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q44-a": {
+    "level": "challenging",
+    "rationale": "Tangent to an ellipse by repeated intersection. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        92
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q44-b": {
+    "level": "moderate",
+    "rationale": "Exponential decay and repeated time intervals. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        92
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q45-a": {
+    "level": "moderate",
+    "rationale": "Cosine addition via the dot product. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        92
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q45-b": {
+    "level": "challenging",
+    "rationale": "Implicit solution of a homogeneous differential equation. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        92
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q46-a": {
+    "level": "moderate",
+    "rationale": "Discrete probability and interval endpoints. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        92,
+        93
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q46-b": {
+    "level": "moderate",
+    "rationale": "Parabolic path in vertex form. Connect calculations, representations or concepts and choose the relevant relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        93
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q47-a": {
+    "level": "challenging",
+    "rationale": "Velocity sign, total distance and acceleration. Select a non-obvious strategy, resolve a branch or domain, or combine several dependencies.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        93
+      ]
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q47-b": {
+    "level": "challenging",
+    "rationale": "Translate two distinct geometric constraints into a common normal before building and verifying the plane.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPages": [
+        93
+      ]
+    }
+  }
+}

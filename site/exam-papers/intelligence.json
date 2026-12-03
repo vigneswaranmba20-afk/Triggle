@@ -55,7 +55,9 @@
         "id": "c10-1-1-6-q1",
         "exercise": "1.6",
         "exerciseQuestion": "1"
-      }
+      },
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2024-q02",
@@ -69,7 +71,9 @@
         "id": "c10-1-1-6-q11",
         "exercise": "1.6",
         "exerciseQuestion": "11"
-      }
+      },
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2024-q03",
@@ -83,7 +87,9 @@
         "id": "c10-2-ex2-10-q5",
         "exercise": "2.10",
         "exerciseQuestion": "5"
-      }
+      },
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2024-q04",
@@ -97,7 +103,9 @@
         "id": "c10-2-ex2-10-q10",
         "exercise": "2.10",
         "exerciseQuestion": "10"
-      }
+      },
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2024-q05",
@@ -105,7 +113,9 @@
       "number": "5",
       "marks": 1,
       "chapter": 3,
-      "pdfPage": 18
+      "pdfPage": 18,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2024-q06",
@@ -113,7 +123,9 @@
       "number": "6",
       "marks": 1,
       "chapter": 3,
-      "pdfPage": 19
+      "pdfPage": 19,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2024-q07",
@@ -121,7 +133,9 @@
       "number": "7",
       "marks": 1,
       "chapter": 4,
-      "pdfPage": 19
+      "pdfPage": 19,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2024-q08",
@@ -129,7 +143,9 @@
       "number": "8",
       "marks": 1,
       "chapter": 4,
-      "pdfPage": 19
+      "pdfPage": 19,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2024-q09",
@@ -137,7 +153,9 @@
       "number": "9",
       "marks": 1,
       "chapter": 5,
-      "pdfPage": 19
+      "pdfPage": 19,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2024-q10",
@@ -145,7 +163,9 @@
       "number": "10",
       "marks": 1,
       "chapter": 6,
-      "pdfPage": 20
+      "pdfPage": 20,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2024-q11",
@@ -153,7 +173,9 @@
       "number": "11",
       "marks": 1,
       "chapter": 7,
-      "pdfPage": 20
+      "pdfPage": 20,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2024-q12",
@@ -161,7 +183,9 @@
       "number": "12",
       "marks": 1,
       "chapter": 7,
-      "pdfPage": 20
+      "pdfPage": 20,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2024-q13",
@@ -169,7 +193,9 @@
       "number": "13",
       "marks": 1,
       "chapter": 8,
-      "pdfPage": 20
+      "pdfPage": 20,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2024-q14",
@@ -177,7 +203,9 @@
       "number": "14",
       "marks": 1,
       "chapter": 8,
-      "pdfPage": 21
+      "pdfPage": 21,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2024-q15",
@@ -185,7 +213,9 @@
       "number": "15",
       "marks": 2,
       "chapter": 1,
-      "pdfPage": 21
+      "pdfPage": 21,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q16",
@@ -193,7 +223,9 @@
       "number": "16",
       "marks": 2,
       "chapter": 1,
-      "pdfPage": 21
+      "pdfPage": 21,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q17",
@@ -201,7 +233,9 @@
       "number": "17",
       "marks": 2,
       "chapter": 2,
-      "pdfPage": 21
+      "pdfPage": 21,
+      "difficulty": "challenging",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q18",
@@ -209,7 +243,9 @@
       "number": "18",
       "marks": 2,
       "chapter": 3,
-      "pdfPage": 21
+      "pdfPage": 21,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q19",
@@ -217,7 +253,9 @@
       "number": "19",
       "marks": 2,
       "chapter": 3,
-      "pdfPage": 22
+      "pdfPage": 22,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q20",
@@ -225,7 +263,9 @@
       "number": "20",
       "marks": 2,
       "chapter": 4,
-      "pdfPage": 22
+      "pdfPage": 22,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q21",
@@ -239,7 +279,9 @@
         "id": "c10-5-ex5-1-q7",
         "exercise": "5.1",
         "exerciseQuestion": "7"
-      }
+      },
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q22",
@@ -247,7 +289,9 @@
       "number": "22",
       "marks": 2,
       "chapter": 5,
-      "pdfPage": 22
+      "pdfPage": 22,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q23",
@@ -258,7 +302,9 @@
       "pdfPage": 22,
       "relationship": {
         "kind": "pattern"
-      }
+      },
+      "difficulty": "challenging",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q24",
@@ -266,7 +312,9 @@
       "number": "24",
       "marks": 2,
       "chapter": 7,
-      "pdfPage": 23
+      "pdfPage": 23,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q25",
@@ -274,7 +322,9 @@
       "number": "25",
       "marks": 2,
       "chapter": 7,
-      "pdfPage": 23
+      "pdfPage": 23,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q26",
@@ -282,7 +332,9 @@
       "number": "26",
       "marks": 2,
       "chapter": 8,
-      "pdfPage": 23
+      "pdfPage": 23,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q27",
@@ -290,7 +342,9 @@
       "number": "27",
       "marks": 2,
       "chapter": 8,
-      "pdfPage": 23
+      "pdfPage": 23,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q28",
@@ -298,7 +352,9 @@
       "number": "28",
       "marks": 2,
       "chapter": 2,
-      "pdfPage": 23
+      "pdfPage": 23,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2024-q29",
@@ -306,7 +362,9 @@
       "number": "29",
       "marks": 5,
       "chapter": 1,
-      "pdfPage": 23
+      "pdfPage": 23,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q30",
@@ -315,7 +373,9 @@
       "marks": 5,
       "chapter": 1,
       "pdfPage": 24,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q31",
@@ -323,7 +383,9 @@
       "number": "31",
       "marks": 5,
       "chapter": 2,
-      "pdfPage": 24
+      "pdfPage": 24,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q32",
@@ -331,7 +393,9 @@
       "number": "32",
       "marks": 5,
       "chapter": 3,
-      "pdfPage": 24
+      "pdfPage": 24,
+      "difficulty": "challenging",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q33",
@@ -339,7 +403,9 @@
       "number": "33",
       "marks": 5,
       "chapter": 3,
-      "pdfPage": 24
+      "pdfPage": 24,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q34",
@@ -348,7 +414,9 @@
       "marks": 5,
       "chapter": 4,
       "pdfPage": 24,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q35",
@@ -356,7 +424,9 @@
       "number": "35",
       "marks": 5,
       "chapter": 5,
-      "pdfPage": 25
+      "pdfPage": 25,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q36",
@@ -364,7 +434,9 @@
       "number": "36",
       "marks": 5,
       "chapter": 5,
-      "pdfPage": 25
+      "pdfPage": 25,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q37",
@@ -372,7 +444,9 @@
       "number": "37",
       "marks": 5,
       "chapter": 6,
-      "pdfPage": 25
+      "pdfPage": 25,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q38",
@@ -380,7 +454,9 @@
       "number": "38",
       "marks": 5,
       "chapter": 7,
-      "pdfPage": 25
+      "pdfPage": 25,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q39",
@@ -388,7 +464,9 @@
       "number": "39",
       "marks": 5,
       "chapter": 7,
-      "pdfPage": 25
+      "pdfPage": 25,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q40",
@@ -396,7 +474,9 @@
       "number": "40",
       "marks": 5,
       "chapter": 8,
-      "pdfPage": 26
+      "pdfPage": 26,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q41",
@@ -404,7 +484,9 @@
       "number": "41",
       "marks": 5,
       "chapter": 8,
-      "pdfPage": 26
+      "pdfPage": 26,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2024-q42",
@@ -412,7 +494,9 @@
       "number": "42",
       "marks": 5,
       "chapter": 2,
-      "pdfPage": 26
+      "pdfPage": 26,
+      "difficulty": "challenging",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2024-q43a",
@@ -427,7 +511,9 @@
         "id": "c10-4-ex4-2-q11",
         "exercise": "4.2",
         "exerciseQuestion": "11"
-      }
+      },
+      "difficulty": "challenging",
+      "requirement": "choose_one_alternative"
     },
     {
       "id": "tn-g10-2024-q43b",
@@ -439,7 +525,9 @@
       "relationship": {
         "kind": "pattern"
       },
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "moderate",
+      "requirement": "choose_one_alternative"
     },
     {
       "id": "tn-g10-2024-q44a",
@@ -448,7 +536,9 @@
       "marks": 8,
       "chapter": 3,
       "pdfPage": 27,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "challenging",
+      "requirement": "choose_one_alternative"
     },
     {
       "id": "tn-g10-2024-q44b",
@@ -457,7 +547,9 @@
       "marks": 8,
       "chapter": 3,
       "pdfPage": 27,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "moderate",
+      "requirement": "choose_one_alternative"
     },
     {
       "id": "tn-g10-2025-q01",
@@ -471,7 +563,9 @@
         "id": "c10-1-1-6-q5",
         "exercise": "1.6",
         "exerciseQuestion": "5"
-      }
+      },
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2025-q02",
@@ -479,7 +573,9 @@
       "number": "2",
       "marks": 1,
       "chapter": 1,
-      "pdfPage": 84
+      "pdfPage": 84,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2025-q03",
@@ -487,7 +583,9 @@
       "number": "3",
       "marks": 1,
       "chapter": 2,
-      "pdfPage": 84
+      "pdfPage": 84,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2025-q04",
@@ -495,7 +593,9 @@
       "number": "4",
       "marks": 1,
       "chapter": 2,
-      "pdfPage": 84
+      "pdfPage": 84,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2025-q05",
@@ -503,7 +603,9 @@
       "number": "5",
       "marks": 1,
       "chapter": 3,
-      "pdfPage": 84
+      "pdfPage": 84,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2025-q06",
@@ -511,7 +613,9 @@
       "number": "6",
       "marks": 1,
       "chapter": 3,
-      "pdfPage": 85
+      "pdfPage": 85,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2025-q07",
@@ -519,7 +623,9 @@
       "number": "7",
       "marks": 1,
       "chapter": 4,
-      "pdfPage": 85
+      "pdfPage": 85,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2025-q08",
@@ -527,7 +633,9 @@
       "number": "8",
       "marks": 1,
       "chapter": 5,
-      "pdfPage": 85
+      "pdfPage": 85,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2025-q09",
@@ -535,7 +643,9 @@
       "number": "9",
       "marks": 1,
       "chapter": 5,
-      "pdfPage": 85
+      "pdfPage": 85,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2025-q10",
@@ -543,7 +653,9 @@
       "number": "10",
       "marks": 1,
       "chapter": 6,
-      "pdfPage": 85
+      "pdfPage": 85,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2025-q11",
@@ -551,7 +663,9 @@
       "number": "11",
       "marks": 1,
       "chapter": 7,
-      "pdfPage": 86
+      "pdfPage": 86,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2025-q12",
@@ -559,7 +673,9 @@
       "number": "12",
       "marks": 1,
       "chapter": 7,
-      "pdfPage": 86
+      "pdfPage": 86,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2025-q13",
@@ -567,7 +683,9 @@
       "number": "13",
       "marks": 1,
       "chapter": 8,
-      "pdfPage": 86
+      "pdfPage": 86,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2025-q14",
@@ -575,7 +693,9 @@
       "number": "14",
       "marks": 1,
       "chapter": 8,
-      "pdfPage": 86
+      "pdfPage": 86,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2025-q15",
@@ -583,7 +703,9 @@
       "number": "15",
       "marks": 2,
       "chapter": 1,
-      "pdfPage": 87
+      "pdfPage": 87,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q16",
@@ -591,7 +713,9 @@
       "number": "16",
       "marks": 2,
       "chapter": 1,
-      "pdfPage": 87
+      "pdfPage": 87,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q17",
@@ -599,7 +723,9 @@
       "number": "17",
       "marks": 2,
       "chapter": 2,
-      "pdfPage": 87
+      "pdfPage": 87,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q18",
@@ -607,7 +733,9 @@
       "number": "18",
       "marks": 2,
       "chapter": 3,
-      "pdfPage": 87
+      "pdfPage": 87,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q19",
@@ -615,7 +743,9 @@
       "number": "19",
       "marks": 2,
       "chapter": 3,
-      "pdfPage": 87
+      "pdfPage": 87,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q20",
@@ -624,7 +754,9 @@
       "marks": 2,
       "chapter": 4,
       "pdfPage": 88,
-      "requiredFigure": "question"
+      "requiredFigure": "question",
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q21",
@@ -632,7 +764,9 @@
       "number": "21",
       "marks": 2,
       "chapter": 5,
-      "pdfPage": 88
+      "pdfPage": 88,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q22",
@@ -640,7 +774,9 @@
       "number": "22",
       "marks": 2,
       "chapter": 5,
-      "pdfPage": 88
+      "pdfPage": 88,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q23",
@@ -648,7 +784,9 @@
       "number": "23",
       "marks": 2,
       "chapter": 6,
-      "pdfPage": 88
+      "pdfPage": 88,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q24",
@@ -656,7 +794,9 @@
       "number": "24",
       "marks": 2,
       "chapter": 7,
-      "pdfPage": 89
+      "pdfPage": 89,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q25",
@@ -664,7 +804,9 @@
       "number": "25",
       "marks": 2,
       "chapter": 7,
-      "pdfPage": 89
+      "pdfPage": 89,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q26",
@@ -673,7 +815,9 @@
       "marks": 2,
       "chapter": 8,
       "pdfPage": 89,
-      "requiredTable": "question"
+      "requiredTable": "question",
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q27",
@@ -681,7 +825,9 @@
       "number": "27",
       "marks": 2,
       "chapter": 8,
-      "pdfPage": 89
+      "pdfPage": 89,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q28",
@@ -689,7 +835,9 @@
       "number": "28",
       "marks": 2,
       "chapter": 2,
-      "pdfPage": 89
+      "pdfPage": 89,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2025-q29",
@@ -697,7 +845,9 @@
       "number": "29",
       "marks": 5,
       "chapter": 1,
-      "pdfPage": 90
+      "pdfPage": 90,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q30",
@@ -706,7 +856,9 @@
       "marks": 5,
       "chapter": 1,
       "pdfPage": 90,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q31",
@@ -714,7 +866,9 @@
       "number": "31",
       "marks": 5,
       "chapter": 2,
-      "pdfPage": 90
+      "pdfPage": 90,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q32",
@@ -722,7 +876,9 @@
       "number": "32",
       "marks": 5,
       "chapter": 2,
-      "pdfPage": 90
+      "pdfPage": 90,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q33",
@@ -730,7 +886,9 @@
       "number": "33",
       "marks": 5,
       "chapter": 3,
-      "pdfPage": 91
+      "pdfPage": 91,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q34",
@@ -739,7 +897,9 @@
       "marks": 5,
       "chapter": 4,
       "pdfPage": 91,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q35",
@@ -753,7 +913,9 @@
         "id": "c10-5-ex5-1-q6",
         "exercise": "5.1",
         "exerciseQuestion": "6"
-      }
+      },
+      "difficulty": "challenging",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q36",
@@ -761,7 +923,9 @@
       "number": "36",
       "marks": 5,
       "chapter": 5,
-      "pdfPage": 91
+      "pdfPage": 91,
+      "difficulty": "challenging",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q37",
@@ -769,7 +933,9 @@
       "number": "37",
       "marks": 5,
       "chapter": 6,
-      "pdfPage": 91
+      "pdfPage": 91,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q38",
@@ -777,7 +943,9 @@
       "number": "38",
       "marks": 5,
       "chapter": 7,
-      "pdfPage": 91
+      "pdfPage": 91,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q39",
@@ -785,7 +953,9 @@
       "number": "39",
       "marks": 5,
       "chapter": 7,
-      "pdfPage": 92
+      "pdfPage": 92,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q40",
@@ -793,7 +963,9 @@
       "number": "40",
       "marks": 5,
       "chapter": 8,
-      "pdfPage": 92
+      "pdfPage": 92,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q41",
@@ -801,7 +973,9 @@
       "number": "41",
       "marks": 5,
       "chapter": 8,
-      "pdfPage": 92
+      "pdfPage": 92,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2025-q42",
@@ -809,7 +983,9 @@
       "number": "42",
       "marks": 5,
       "chapter": 3,
-      "pdfPage": 92
+      "pdfPage": 92,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2025-q43a",
@@ -818,7 +994,9 @@
       "marks": 8,
       "chapter": 4,
       "pdfPage": 93,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "challenging",
+      "requirement": "choose_one_alternative"
     },
     {
       "id": "tn-g10-2025-q43b",
@@ -827,7 +1005,9 @@
       "marks": 8,
       "chapter": 4,
       "pdfPage": 93,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "moderate",
+      "requirement": "choose_one_alternative"
     },
     {
       "id": "tn-g10-2025-q44a",
@@ -836,7 +1016,9 @@
       "marks": 8,
       "chapter": 3,
       "pdfPage": 93,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "moderate",
+      "requirement": "choose_one_alternative"
     },
     {
       "id": "tn-g10-2025-q44b",
@@ -845,7 +1027,9 @@
       "marks": 8,
       "chapter": 3,
       "pdfPage": 93,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "moderate",
+      "requirement": "choose_one_alternative"
     },
     {
       "id": "tn-g10-2026-q01",
@@ -859,7 +1043,9 @@
         "id": "c10-1-1-6-q8",
         "exercise": "1.6",
         "exerciseQuestion": "8"
-      }
+      },
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2026-q02",
@@ -873,7 +1059,9 @@
         "id": "c10-1-1-6-q15",
         "exercise": "1.6",
         "exerciseQuestion": "15"
-      }
+      },
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2026-q03",
@@ -887,7 +1075,9 @@
         "id": "c10-2-ex2-10-q3",
         "exercise": "2.10",
         "exerciseQuestion": "3"
-      }
+      },
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2026-q04",
@@ -895,7 +1085,9 @@
       "number": "4",
       "marks": 1,
       "chapter": 2,
-      "pdfPage": 78
+      "pdfPage": 78,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2026-q05",
@@ -903,7 +1095,9 @@
       "number": "5",
       "marks": 1,
       "chapter": 3,
-      "pdfPage": 79
+      "pdfPage": 79,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2026-q06",
@@ -911,7 +1105,9 @@
       "number": "6",
       "marks": 1,
       "chapter": 3,
-      "pdfPage": 79
+      "pdfPage": 79,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2026-q07",
@@ -919,7 +1115,9 @@
       "number": "7",
       "marks": 1,
       "chapter": 4,
-      "pdfPage": 79
+      "pdfPage": 79,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2026-q08",
@@ -927,7 +1125,9 @@
       "number": "8",
       "marks": 1,
       "chapter": 5,
-      "pdfPage": 80
+      "pdfPage": 80,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2026-q09",
@@ -935,7 +1135,9 @@
       "number": "9",
       "marks": 1,
       "chapter": 5,
-      "pdfPage": 80
+      "pdfPage": 80,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2026-q10",
@@ -943,7 +1145,9 @@
       "number": "10",
       "marks": 1,
       "chapter": 6,
-      "pdfPage": 80
+      "pdfPage": 80,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2026-q11",
@@ -951,7 +1155,9 @@
       "number": "11",
       "marks": 1,
       "chapter": 7,
-      "pdfPage": 80
+      "pdfPage": 80,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2026-q12",
@@ -959,7 +1165,9 @@
       "number": "12",
       "marks": 1,
       "chapter": 7,
-      "pdfPage": 81
+      "pdfPage": 81,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2026-q13",
@@ -967,7 +1175,9 @@
       "number": "13",
       "marks": 1,
       "chapter": 8,
-      "pdfPage": 81
+      "pdfPage": 81,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2026-q14",
@@ -975,7 +1185,9 @@
       "number": "14",
       "marks": 1,
       "chapter": 8,
-      "pdfPage": 81
+      "pdfPage": 81,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2026-q15",
@@ -983,7 +1195,9 @@
       "number": "15",
       "marks": 2,
       "chapter": 1,
-      "pdfPage": 82
+      "pdfPage": 82,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q16",
@@ -991,7 +1205,9 @@
       "number": "16",
       "marks": 2,
       "chapter": 1,
-      "pdfPage": 82
+      "pdfPage": 82,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q17",
@@ -999,7 +1215,9 @@
       "number": "17",
       "marks": 2,
       "chapter": 2,
-      "pdfPage": 82
+      "pdfPage": 82,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q18",
@@ -1007,7 +1225,9 @@
       "number": "18",
       "marks": 2,
       "chapter": 2,
-      "pdfPage": 82
+      "pdfPage": 82,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q19",
@@ -1015,7 +1235,9 @@
       "number": "19",
       "marks": 2,
       "chapter": 3,
-      "pdfPage": 82
+      "pdfPage": 82,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q20",
@@ -1023,7 +1245,9 @@
       "number": "20",
       "marks": 2,
       "chapter": 3,
-      "pdfPage": 82
+      "pdfPage": 82,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q21",
@@ -1031,7 +1255,9 @@
       "number": "21",
       "marks": 2,
       "chapter": 3,
-      "pdfPage": 82
+      "pdfPage": 82,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q22",
@@ -1039,7 +1265,9 @@
       "number": "22",
       "marks": 2,
       "chapter": 4,
-      "pdfPage": 83
+      "pdfPage": 83,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q23",
@@ -1047,7 +1275,9 @@
       "number": "23",
       "marks": 2,
       "chapter": 5,
-      "pdfPage": 83
+      "pdfPage": 83,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q24",
@@ -1055,7 +1285,9 @@
       "number": "24",
       "marks": 2,
       "chapter": 5,
-      "pdfPage": 83
+      "pdfPage": 83,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q25",
@@ -1066,7 +1298,9 @@
       "pdfPage": 83,
       "relationship": {
         "kind": "pattern"
-      }
+      },
+      "difficulty": "challenging",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q26",
@@ -1074,7 +1308,9 @@
       "number": "26",
       "marks": 2,
       "chapter": 8,
-      "pdfPage": 83
+      "pdfPage": 83,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q27",
@@ -1085,7 +1321,9 @@
       "pdfPage": 83,
       "relationship": {
         "kind": "pattern"
-      }
+      },
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q28",
@@ -1093,7 +1331,9 @@
       "number": "28",
       "marks": 2,
       "chapter": 7,
-      "pdfPage": 83
+      "pdfPage": 83,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2026-q29",
@@ -1101,7 +1341,9 @@
       "number": "29",
       "marks": 5,
       "chapter": 1,
-      "pdfPage": 84
+      "pdfPage": 84,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q30",
@@ -1115,7 +1357,9 @@
         "id": "c10-1-1-5-q8",
         "exercise": "1.5",
         "exerciseQuestion": "8(i)"
-      }
+      },
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q31",
@@ -1123,7 +1367,9 @@
       "number": "31",
       "marks": 5,
       "chapter": 2,
-      "pdfPage": 84
+      "pdfPage": 84,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q32",
@@ -1131,7 +1377,9 @@
       "number": "32",
       "marks": 5,
       "chapter": 2,
-      "pdfPage": 84
+      "pdfPage": 84,
+      "difficulty": "challenging",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q33",
@@ -1139,7 +1387,9 @@
       "number": "33",
       "marks": 5,
       "chapter": 3,
-      "pdfPage": 84
+      "pdfPage": 84,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q34",
@@ -1148,7 +1398,9 @@
       "marks": 5,
       "chapter": 4,
       "pdfPage": 85,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "challenging",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q35",
@@ -1156,7 +1408,9 @@
       "number": "35",
       "marks": 5,
       "chapter": 5,
-      "pdfPage": 85
+      "pdfPage": 85,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q36",
@@ -1164,7 +1418,9 @@
       "number": "36",
       "marks": 5,
       "chapter": 5,
-      "pdfPage": 85
+      "pdfPage": 85,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q37",
@@ -1172,7 +1428,9 @@
       "number": "37",
       "marks": 5,
       "chapter": 6,
-      "pdfPage": 85
+      "pdfPage": 85,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q38",
@@ -1180,7 +1438,9 @@
       "number": "38",
       "marks": 5,
       "chapter": 7,
-      "pdfPage": 85
+      "pdfPage": 85,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q39",
@@ -1188,7 +1448,9 @@
       "number": "39",
       "marks": 5,
       "chapter": 7,
-      "pdfPage": 85
+      "pdfPage": 85,
+      "difficulty": "challenging",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q40",
@@ -1196,7 +1458,9 @@
       "number": "40",
       "marks": 5,
       "chapter": 8,
-      "pdfPage": 86
+      "pdfPage": 86,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q41",
@@ -1204,7 +1468,9 @@
       "number": "41",
       "marks": 5,
       "chapter": 8,
-      "pdfPage": 86
+      "pdfPage": 86,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2026-q42",
@@ -1212,7 +1478,9 @@
       "number": "42",
       "marks": 5,
       "chapter": 3,
-      "pdfPage": 86
+      "pdfPage": 86,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2026-q43a",
@@ -1221,7 +1489,9 @@
       "marks": 8,
       "chapter": 4,
       "pdfPage": 86,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "moderate",
+      "requirement": "choose_one_alternative"
     },
     {
       "id": "tn-g10-2026-q43b",
@@ -1233,7 +1503,9 @@
       "relationship": {
         "kind": "pattern"
       },
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "moderate",
+      "requirement": "choose_one_alternative"
     },
     {
       "id": "tn-g10-2026-q44a",
@@ -1242,7 +1514,9 @@
       "marks": 8,
       "chapter": 3,
       "pdfPage": 87,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "moderate",
+      "requirement": "choose_one_alternative"
     },
     {
       "id": "tn-g10-2026-q44b",
@@ -1251,7 +1525,9 @@
       "marks": 8,
       "chapter": 3,
       "pdfPage": 87,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "moderate",
+      "requirement": "choose_one_alternative"
     },
     {
       "id": "tn-g10-2022-q01",
@@ -1259,7 +1535,9 @@
       "number": "1",
       "marks": 1,
       "chapter": 1,
-      "pdfPage": 82
+      "pdfPage": 82,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2022-q02",
@@ -1267,7 +1545,9 @@
       "number": "2",
       "marks": 1,
       "chapter": 2,
-      "pdfPage": 82
+      "pdfPage": 82,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2022-q03",
@@ -1275,7 +1555,9 @@
       "number": "3",
       "marks": 1,
       "chapter": 2,
-      "pdfPage": 82
+      "pdfPage": 82,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2022-q04",
@@ -1283,7 +1565,9 @@
       "number": "4",
       "marks": 1,
       "chapter": 3,
-      "pdfPage": 82
+      "pdfPage": 82,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2022-q05",
@@ -1291,7 +1575,9 @@
       "number": "5",
       "marks": 1,
       "chapter": 3,
-      "pdfPage": 82
+      "pdfPage": 82,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2022-q06",
@@ -1299,7 +1585,9 @@
       "number": "6",
       "marks": 1,
       "chapter": 3,
-      "pdfPage": 83
+      "pdfPage": 83,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2022-q07",
@@ -1307,7 +1595,9 @@
       "number": "7",
       "marks": 1,
       "chapter": 4,
-      "pdfPage": 83
+      "pdfPage": 83,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2022-q08",
@@ -1315,7 +1605,9 @@
       "number": "8",
       "marks": 1,
       "chapter": 4,
-      "pdfPage": 83
+      "pdfPage": 83,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2022-q09",
@@ -1323,7 +1615,9 @@
       "number": "9",
       "marks": 1,
       "chapter": 5,
-      "pdfPage": 83
+      "pdfPage": 83,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2022-q10",
@@ -1331,7 +1625,9 @@
       "number": "10",
       "marks": 1,
       "chapter": 5,
-      "pdfPage": 83
+      "pdfPage": 83,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2022-q11",
@@ -1339,7 +1635,9 @@
       "number": "11",
       "marks": 1,
       "chapter": 6,
-      "pdfPage": 84
+      "pdfPage": 84,
+      "difficulty": "challenging",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2022-q12",
@@ -1347,7 +1645,9 @@
       "number": "12",
       "marks": 1,
       "chapter": 7,
-      "pdfPage": 84
+      "pdfPage": 84,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2022-q13",
@@ -1355,7 +1655,9 @@
       "number": "13",
       "marks": 1,
       "chapter": 7,
-      "pdfPage": 84
+      "pdfPage": 84,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2022-q14",
@@ -1363,7 +1665,9 @@
       "number": "14",
       "marks": 1,
       "chapter": 8,
-      "pdfPage": 84
+      "pdfPage": 84,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2022-q15",
@@ -1371,7 +1675,9 @@
       "number": "15",
       "marks": 2,
       "chapter": 1,
-      "pdfPage": 85
+      "pdfPage": 85,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q16",
@@ -1380,7 +1686,9 @@
       "marks": 2,
       "chapter": 1,
       "pdfPage": 85,
-      "requiredFigure": "question"
+      "requiredFigure": "question",
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q17",
@@ -1388,7 +1696,9 @@
       "number": "17",
       "marks": 2,
       "chapter": 2,
-      "pdfPage": 85
+      "pdfPage": 85,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q18",
@@ -1396,7 +1706,9 @@
       "number": "18",
       "marks": 2,
       "chapter": 2,
-      "pdfPage": 85
+      "pdfPage": 85,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q19",
@@ -1404,7 +1716,9 @@
       "number": "19",
       "marks": 2,
       "chapter": 3,
-      "pdfPage": 86
+      "pdfPage": 86,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q20",
@@ -1413,7 +1727,9 @@
       "marks": 2,
       "chapter": 4,
       "pdfPage": 86,
-      "requiredFigure": "question"
+      "requiredFigure": "question",
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q21",
@@ -1421,7 +1737,9 @@
       "number": "21",
       "marks": 2,
       "chapter": 5,
-      "pdfPage": 86
+      "pdfPage": 86,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q22",
@@ -1429,7 +1747,9 @@
       "number": "22",
       "marks": 2,
       "chapter": 5,
-      "pdfPage": 86
+      "pdfPage": 86,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q23",
@@ -1437,7 +1757,9 @@
       "number": "23",
       "marks": 2,
       "chapter": 5,
-      "pdfPage": 87
+      "pdfPage": 87,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q24",
@@ -1445,7 +1767,9 @@
       "number": "24",
       "marks": 2,
       "chapter": 6,
-      "pdfPage": 87
+      "pdfPage": 87,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q25",
@@ -1453,7 +1777,9 @@
       "number": "25",
       "marks": 2,
       "chapter": 7,
-      "pdfPage": 87
+      "pdfPage": 87,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q26",
@@ -1461,7 +1787,9 @@
       "number": "26",
       "marks": 2,
       "chapter": 7,
-      "pdfPage": 87
+      "pdfPage": 87,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q27",
@@ -1469,7 +1797,9 @@
       "number": "27",
       "marks": 2,
       "chapter": 8,
-      "pdfPage": 87
+      "pdfPage": 87,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q28",
@@ -1477,7 +1807,9 @@
       "number": "28",
       "marks": 2,
       "chapter": 3,
-      "pdfPage": 87
+      "pdfPage": 87,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2022-q29",
@@ -1485,7 +1817,9 @@
       "number": "29",
       "marks": 5,
       "chapter": 1,
-      "pdfPage": 88
+      "pdfPage": 88,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q30",
@@ -1493,7 +1827,9 @@
       "number": "30",
       "marks": 5,
       "chapter": 2,
-      "pdfPage": 88
+      "pdfPage": 88,
+      "difficulty": "challenging",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q31",
@@ -1501,7 +1837,9 @@
       "number": "31",
       "marks": 5,
       "chapter": 2,
-      "pdfPage": 88
+      "pdfPage": 88,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q32",
@@ -1509,7 +1847,9 @@
       "number": "32",
       "marks": 5,
       "chapter": 3,
-      "pdfPage": 88
+      "pdfPage": 88,
+      "difficulty": "challenging",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q33",
@@ -1517,7 +1857,9 @@
       "number": "33",
       "marks": 5,
       "chapter": 3,
-      "pdfPage": 88
+      "pdfPage": 88,
+      "difficulty": "challenging",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q34",
@@ -1525,7 +1867,9 @@
       "number": "34",
       "marks": 5,
       "chapter": 3,
-      "pdfPage": 89
+      "pdfPage": 89,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q35",
@@ -1534,7 +1878,9 @@
       "marks": 5,
       "chapter": 4,
       "pdfPage": 89,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q36",
@@ -1542,7 +1888,9 @@
       "number": "36",
       "marks": 5,
       "chapter": 4,
-      "pdfPage": 89
+      "pdfPage": 89,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q37",
@@ -1550,7 +1898,9 @@
       "number": "37",
       "marks": 5,
       "chapter": 5,
-      "pdfPage": 89
+      "pdfPage": 89,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q38",
@@ -1558,7 +1908,9 @@
       "number": "38",
       "marks": 5,
       "chapter": 6,
-      "pdfPage": 89
+      "pdfPage": 89,
+      "difficulty": "challenging",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q39",
@@ -1566,7 +1918,9 @@
       "number": "39",
       "marks": 5,
       "chapter": 7,
-      "pdfPage": 90
+      "pdfPage": 90,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q40",
@@ -1574,7 +1928,9 @@
       "number": "40",
       "marks": 5,
       "chapter": 7,
-      "pdfPage": 90
+      "pdfPage": 90,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q41",
@@ -1582,7 +1938,9 @@
       "number": "41",
       "marks": 5,
       "chapter": 8,
-      "pdfPage": 90
+      "pdfPage": 90,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2022-q42",
@@ -1590,7 +1948,9 @@
       "number": "42",
       "marks": 5,
       "chapter": 5,
-      "pdfPage": 90
+      "pdfPage": 90,
+      "difficulty": "challenging",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2022-q43a",
@@ -1605,7 +1965,9 @@
         "id": "c10-4-ex4-2-q14",
         "exercise": "4.2",
         "exerciseQuestion": "14"
-      }
+      },
+      "difficulty": "challenging",
+      "requirement": "choose_one_alternative"
     },
     {
       "id": "tn-g10-2022-q43b",
@@ -1614,7 +1976,9 @@
       "marks": 8,
       "chapter": 4,
       "pdfPage": 91,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "moderate",
+      "requirement": "choose_one_alternative"
     },
     {
       "id": "tn-g10-2022-q44a",
@@ -1623,7 +1987,9 @@
       "marks": 8,
       "chapter": 3,
       "pdfPage": 91,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "challenging",
+      "requirement": "choose_one_alternative"
     },
     {
       "id": "tn-g10-2022-q44b",
@@ -1632,7 +1998,9 @@
       "marks": 8,
       "chapter": 3,
       "pdfPage": 91,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "moderate",
+      "requirement": "choose_one_alternative"
     },
     {
       "id": "tn-g10-2023-q01",
@@ -1640,7 +2008,9 @@
       "number": "1",
       "marks": 1,
       "chapter": 1,
-      "pdfPage": 18
+      "pdfPage": 18,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2023-q02",
@@ -1648,7 +2018,9 @@
       "number": "2",
       "marks": 1,
       "chapter": 1,
-      "pdfPage": 18
+      "pdfPage": 18,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2023-q03",
@@ -1656,7 +2028,9 @@
       "number": "3",
       "marks": 1,
       "chapter": 2,
-      "pdfPage": 18
+      "pdfPage": 18,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2023-q04",
@@ -1664,7 +2038,9 @@
       "number": "4",
       "marks": 1,
       "chapter": 2,
-      "pdfPage": 18
+      "pdfPage": 18,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2023-q05",
@@ -1672,7 +2048,9 @@
       "number": "5",
       "marks": 1,
       "chapter": 3,
-      "pdfPage": 19
+      "pdfPage": 19,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2023-q06",
@@ -1680,7 +2058,9 @@
       "number": "6",
       "marks": 1,
       "chapter": 3,
-      "pdfPage": 19
+      "pdfPage": 19,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2023-q07",
@@ -1688,7 +2068,9 @@
       "number": "7",
       "marks": 1,
       "chapter": 4,
-      "pdfPage": 19
+      "pdfPage": 19,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2023-q08",
@@ -1696,7 +2078,9 @@
       "number": "8",
       "marks": 1,
       "chapter": 4,
-      "pdfPage": 20
+      "pdfPage": 20,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2023-q09",
@@ -1704,7 +2088,9 @@
       "number": "9",
       "marks": 1,
       "chapter": 5,
-      "pdfPage": 20
+      "pdfPage": 20,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2023-q10",
@@ -1712,7 +2098,9 @@
       "number": "10",
       "marks": 1,
       "chapter": 6,
-      "pdfPage": 20
+      "pdfPage": 20,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2023-q11",
@@ -1720,7 +2108,9 @@
       "number": "11",
       "marks": 1,
       "chapter": 7,
-      "pdfPage": 20
+      "pdfPage": 20,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2023-q12",
@@ -1728,7 +2118,9 @@
       "number": "12",
       "marks": 1,
       "chapter": 7,
-      "pdfPage": 20
+      "pdfPage": 20,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2023-q13",
@@ -1736,7 +2128,9 @@
       "number": "13",
       "marks": 1,
       "chapter": 8,
-      "pdfPage": 21
+      "pdfPage": 21,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2023-q14",
@@ -1744,7 +2138,9 @@
       "number": "14",
       "marks": 1,
       "chapter": 8,
-      "pdfPage": 21
+      "pdfPage": 21,
+      "difficulty": "easy",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2023-q15",
@@ -1752,7 +2148,9 @@
       "number": "15",
       "marks": 2,
       "chapter": 1,
-      "pdfPage": 21
+      "pdfPage": 21,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q16",
@@ -1760,7 +2158,9 @@
       "number": "16",
       "marks": 2,
       "chapter": 1,
-      "pdfPage": 21
+      "pdfPage": 21,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q17",
@@ -1768,7 +2168,9 @@
       "number": "17",
       "marks": 2,
       "chapter": 2,
-      "pdfPage": 21
+      "pdfPage": 21,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q18",
@@ -1776,7 +2178,9 @@
       "number": "18",
       "marks": 2,
       "chapter": 3,
-      "pdfPage": 22
+      "pdfPage": 22,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q19",
@@ -1784,7 +2188,9 @@
       "number": "19",
       "marks": 2,
       "chapter": 3,
-      "pdfPage": 22
+      "pdfPage": 22,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q20",
@@ -1793,7 +2199,9 @@
       "marks": 2,
       "chapter": 4,
       "pdfPage": 22,
-      "requiredFigure": "question"
+      "requiredFigure": "question",
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q21",
@@ -1801,7 +2209,9 @@
       "number": "21",
       "marks": 2,
       "chapter": 5,
-      "pdfPage": 23
+      "pdfPage": 23,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q22",
@@ -1809,7 +2219,9 @@
       "number": "22",
       "marks": 2,
       "chapter": 5,
-      "pdfPage": 23
+      "pdfPage": 23,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q23",
@@ -1817,7 +2229,9 @@
       "number": "23",
       "marks": 2,
       "chapter": 6,
-      "pdfPage": 23
+      "pdfPage": 23,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q24",
@@ -1825,7 +2239,9 @@
       "number": "24",
       "marks": 2,
       "chapter": 7,
-      "pdfPage": 23
+      "pdfPage": 23,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q25",
@@ -1833,7 +2249,9 @@
       "number": "25",
       "marks": 2,
       "chapter": 7,
-      "pdfPage": 23
+      "pdfPage": 23,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q26",
@@ -1841,7 +2259,9 @@
       "number": "26",
       "marks": 2,
       "chapter": 8,
-      "pdfPage": 23
+      "pdfPage": 23,
+      "difficulty": "easy",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q27",
@@ -1849,7 +2269,9 @@
       "number": "27",
       "marks": 2,
       "chapter": 8,
-      "pdfPage": 24
+      "pdfPage": 24,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q28",
@@ -1857,7 +2279,9 @@
       "number": "28",
       "marks": 2,
       "chapter": 2,
-      "pdfPage": 24
+      "pdfPage": 24,
+      "difficulty": "challenging",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2023-q29",
@@ -1866,7 +2290,9 @@
       "marks": 5,
       "chapter": 1,
       "pdfPage": 24,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q30",
@@ -1874,7 +2300,9 @@
       "number": "30",
       "marks": 5,
       "chapter": 2,
-      "pdfPage": 25
+      "pdfPage": 25,
+      "difficulty": "challenging",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q31",
@@ -1882,7 +2310,9 @@
       "number": "31",
       "marks": 5,
       "chapter": 2,
-      "pdfPage": 25
+      "pdfPage": 25,
+      "difficulty": "challenging",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q32",
@@ -1890,7 +2320,9 @@
       "number": "32",
       "marks": 5,
       "chapter": 3,
-      "pdfPage": 25
+      "pdfPage": 25,
+      "difficulty": "challenging",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q33",
@@ -1898,7 +2330,9 @@
       "number": "33",
       "marks": 5,
       "chapter": 3,
-      "pdfPage": 25
+      "pdfPage": 25,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q34",
@@ -1907,7 +2341,9 @@
       "marks": 5,
       "chapter": 4,
       "pdfPage": 26,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "challenging",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q35",
@@ -1916,7 +2352,9 @@
       "marks": 5,
       "chapter": 4,
       "pdfPage": 26,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q36",
@@ -1924,7 +2362,9 @@
       "number": "36",
       "marks": 5,
       "chapter": 5,
-      "pdfPage": 26
+      "pdfPage": 26,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q37",
@@ -1932,7 +2372,9 @@
       "number": "37",
       "marks": 5,
       "chapter": 5,
-      "pdfPage": 26
+      "pdfPage": 26,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q38",
@@ -1940,7 +2382,9 @@
       "number": "38",
       "marks": 5,
       "chapter": 6,
-      "pdfPage": 26
+      "pdfPage": 26,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q39",
@@ -1948,7 +2392,9 @@
       "number": "39",
       "marks": 5,
       "chapter": 7,
-      "pdfPage": 27
+      "pdfPage": 27,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q40",
@@ -1956,7 +2402,9 @@
       "number": "40",
       "marks": 5,
       "chapter": 7,
-      "pdfPage": 27
+      "pdfPage": 27,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q41",
@@ -1964,7 +2412,9 @@
       "number": "41",
       "marks": 5,
       "chapter": 8,
-      "pdfPage": 27
+      "pdfPage": 27,
+      "difficulty": "moderate",
+      "requirement": "optional_within_part"
     },
     {
       "id": "tn-g10-2023-q42",
@@ -1972,7 +2422,9 @@
       "number": "42",
       "marks": 5,
       "chapter": 1,
-      "pdfPage": 27
+      "pdfPage": 27,
+      "difficulty": "moderate",
+      "requirement": "compulsory"
     },
     {
       "id": "tn-g10-2023-q43a",
@@ -1981,7 +2433,9 @@
       "marks": 8,
       "chapter": 4,
       "pdfPage": 28,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "moderate",
+      "requirement": "choose_one_alternative"
     },
     {
       "id": "tn-g10-2023-q43b",
@@ -1990,7 +2444,9 @@
       "marks": 8,
       "chapter": 4,
       "pdfPage": 28,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "challenging",
+      "requirement": "choose_one_alternative"
     },
     {
       "id": "tn-g10-2023-q44a",
@@ -2000,7 +2456,9 @@
       "chapter": 3,
       "pdfPage": 28,
       "requiredFigure": "solution",
-      "requiredTable": "question"
+      "requiredTable": "question",
+      "difficulty": "moderate",
+      "requirement": "choose_one_alternative"
     },
     {
       "id": "tn-g10-2023-q44b",
@@ -2009,7 +2467,9 @@
       "marks": 8,
       "chapter": 3,
       "pdfPage": 28,
-      "requiredFigure": "solution"
+      "requiredFigure": "solution",
+      "difficulty": "challenging",
+      "requirement": "choose_one_alternative"
     }
   ],
   "practice": [
@@ -6594,6 +7054,47 @@
       "answer": {
         "latex": "\\sin\\theta>0\\implies\\sqrt{\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}}=\\operatorname{cosec}\\theta+\\cot\\theta",
         "fallback": "The stated equality holds for sin θ > 0"
+      },
+      "interpretation": {
+        "en": "The print gives no range for the angle. The equality holds for positive sine. Where the sine is negative, the right-hand side needs an absolute value.",
+        "ta": "கோணத்தின் வீச்சு அச்சிட்ட வினாவில் கொடுக்கப்படவில்லை. சைன் மிகையாக இருக்கும்போது சமன்பாடு பொருந்தும். சைன் குறையாக இருக்கும்போது வலப்பக்கத்தின் மட்டு மதிப்பைக் கொள்ள வேண்டும்."
+      },
+      "deep": [
+        {
+          "text": {
+            "en": "Multiplying by the conjugate makes the denominator a difference of squares. Replace that difference with the square of sine.",
+            "ta": "இணைக் கோவையால் பெருக்கினால் பகுதி இரு வர்க்கங்களின் வித்தியாசமாகும். அந்த வித்தியாசத்திற்குப் பதிலாக சைனின் வர்க்கத்தை எழுதுக."
+          },
+          "math": {
+            "latex": "(1-\\cos\\theta)(1+\\cos\\theta)=1-\\cos^2\\theta=\\sin^2\\theta",
+            "fallback": "(1−cos θ)(1+cos θ) = 1−cos² θ = sin² θ"
+          }
+        },
+        {
+          "text": {
+            "en": "The principal square root of a square is the absolute value. The numerator is positive wherever both sides are defined. The denominator therefore determines whether the absolute value changes the sign.",
+            "ta": "ஒரு வர்க்கத்தின் முதன்மை வர்க்கமூலம் அதன் மட்டு மதிப்பு. இரு பக்கங்களும் வரையறுக்கப்படும் இடங்களில் தொகுதி மிகை. எனவே மட்டு மதிப்பைக் கொள்ளும்போது குறி மாறுமா என்பதைப் பகுதியின் குறி தீர்மானிக்கிறது."
+          },
+          "math": {
+            "latex": "\\sqrt{u^2}=|u|",
+            "fallback": "√(u²) = |u|"
+          }
+        }
+      ],
+      "check": [
+        {
+          "text": {
+            "en": "At 90° both sides are one. At 270° the radicand is still one, but the printed right-hand side is negative.",
+            "ta": "90° இல் இரு பக்கங்களும் ஒன்று. 270° இலும் வர்க்கமூலத்தினுள் உள்ள மதிப்பு ஒன்று. ஆனால் அச்சிட்ட வலப்பக்கம் குறை மதிப்பைப் பெறுகிறது."
+          }
+        }
+      ],
+      "prerequisite": {
+        "path": "../index.html?class=10&chapter=g10-ch6&section=concepts&concept=6",
+        "title": {
+          "en": "Proving trigonometric identities",
+          "ta": "முக்கோணவியல் முற்றொருமைகளை நிறுவுதல்"
+        }
       }
     },
     "tn-g10-2024-q24": {
@@ -8076,6 +8577,47 @@
       "answer": {
         "latex": "\\sin\\theta>0\\implies\\sqrt{\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}}=\\operatorname{cosec}\\theta+\\cot\\theta",
         "fallback": "The stated equality holds for sin θ > 0"
+      },
+      "interpretation": {
+        "en": "The print gives no range for the angle. The equality holds for positive sine. Where the sine is negative, the right-hand side needs an absolute value.",
+        "ta": "கோணத்தின் வீச்சு அச்சிட்ட வினாவில் கொடுக்கப்படவில்லை. சைன் மிகையாக இருக்கும்போது சமன்பாடு பொருந்தும். சைன் குறையாக இருக்கும்போது வலப்பக்கத்தின் மட்டு மதிப்பைக் கொள்ள வேண்டும்."
+      },
+      "deep": [
+        {
+          "text": {
+            "en": "Multiplying by the conjugate makes the denominator a difference of squares. Replace that difference with the square of sine.",
+            "ta": "இணைக் கோவையால் பெருக்கினால் பகுதி இரு வர்க்கங்களின் வித்தியாசமாகும். அந்த வித்தியாசத்திற்குப் பதிலாக சைனின் வர்க்கத்தை எழுதுக."
+          },
+          "math": {
+            "latex": "(1-\\cos\\theta)(1+\\cos\\theta)=1-\\cos^2\\theta=\\sin^2\\theta",
+            "fallback": "(1−cos θ)(1+cos θ) = 1−cos² θ = sin² θ"
+          }
+        },
+        {
+          "text": {
+            "en": "The principal square root of a square is the absolute value. The numerator is positive wherever both sides are defined. The denominator therefore determines whether the absolute value changes the sign.",
+            "ta": "ஒரு வர்க்கத்தின் முதன்மை வர்க்கமூலம் அதன் மட்டு மதிப்பு. இரு பக்கங்களும் வரையறுக்கப்படும் இடங்களில் தொகுதி மிகை. எனவே மட்டு மதிப்பைக் கொள்ளும்போது குறி மாறுமா என்பதைப் பகுதியின் குறி தீர்மானிக்கிறது."
+          },
+          "math": {
+            "latex": "\\sqrt{u^2}=|u|",
+            "fallback": "√(u²) = |u|"
+          }
+        }
+      ],
+      "check": [
+        {
+          "text": {
+            "en": "At 90° both sides are one. At 270° the radicand is still one, but the printed right-hand side is negative.",
+            "ta": "90° இல் இரு பக்கங்களும் ஒன்று. 270° இலும் வர்க்கமூலத்தினுள் உள்ள மதிப்பு ஒன்று. ஆனால் அச்சிட்ட வலப்பக்கம் குறை மதிப்பைப் பெறுகிறது."
+          }
+        }
+      ],
+      "prerequisite": {
+        "path": "../index.html?class=10&chapter=g10-ch6&section=concepts&concept=6",
+        "title": {
+          "en": "Proving trigonometric identities",
+          "ta": "முக்கோணவியல் முற்றொருமைகளை நிறுவுதல்"
+        }
       }
     },
     "tn-g10-2026-q26": {
@@ -8339,6 +8881,43 @@
       "answer": {
         "latex": "d=2r=6\\,\\mathrm{cm}",
         "fallback": "d = 2r = 6 cm"
+      },
+      "deep": [
+        {
+          "text": {
+            "en": "Melting changes the shape. With no loss of metal, the original cone volume equals the volume of the outer sphere with the hollow centre removed.",
+            "ta": "உருக்குவதால் வடிவம் மாறுகிறது. உலோகம் வீணாகவில்லை எனில், கூம்பின் கன அளவு வெளிக்கோளத்தின் கன அளவிலிருந்து உட்கோளத்தின் கன அளவைக் கழித்ததற்குச் சமம்."
+          }
+        },
+        {
+          "text": {
+            "en": "The mass of metal fixes the difference of the cubes of the radii. Subtract the volumes before taking the cube root.",
+            "ta": "உலோகத்தின் கன அளவு ஆரங்களின் கனங்களுக்கிடையேயான வித்தியாசத்தை நிர்ணயிக்கிறது. கனமூலம் எடுப்பதற்கு முன் கன அளவுகளைக் கழிக்கவும்."
+          }
+        }
+      ],
+      "check": [
+        {
+          "text": {
+            "en": "The inner radius is positive and smaller than the outer radius. The shell volume equals the cone volume.",
+            "ta": "உள் ஆரம் மிகை. அது வெளி ஆரத்தைவிடச் சிறியது. கோள ஓட்டின் கன அளவும் கூம்பின் கன அளவும் சமம்."
+          },
+          "math": {
+            "latex": "4(5^3-3^3)=392=7^2\\cdot 8",
+            "fallback": "4(5³−3³) = 392 = 7² × 8"
+          }
+        }
+      ],
+      "examGuidance": {
+        "en": "Label the outer and inner radii, equate the metal volumes and convert the final inner radius to the requested diameter.",
+        "ta": "வெளி ஆரத்தையும் உள் ஆரத்தையும் குறிக்கவும். உலோகக் கன அளவுகளைச் சமன்படுத்தி, இறுதியில் உள் ஆரத்திலிருந்து கேட்ட உள்விட்டத்தைக் காண்க."
+      },
+      "prerequisite": {
+        "path": "../index.html?class=10&chapter=g10-ch7&section=concepts&concept=8",
+        "title": {
+          "en": "Conservation of volume",
+          "ta": "கன அளவு மாறாமை"
+        }
       }
     },
     "tn-g10-2026-q40": {

@@ -21,18 +21,26 @@ const examAssetPaths = new Set([
   './exam-papers/student-copy.js', './exam-papers/practice-availability.js',
   './assets/vendor/katex/katex.min.css', './assets/vendor/katex/katex.min.js',
   './assets/discovery.css', './assets/bond-light.css', './assets/ver-glyph.css',
-  './assets/math-typesetting.css', './assets/math-notation.js', './data/curriculum.js',
+  './assets/ver-glyph.js', './assets/math-typesetting.css', './assets/math-notation.js', './data/curriculum.js',
+  './assets/vendor/noto-sans-tamil/tamil.woff2',
   './icons/icon-80.png',
 ].map(url));
-const examPack = /^g12\/(?:(?:manifest|2022-may|202[3-6]-mar|ch(?:[1-9]|1[0-2]))\.json|[a-z0-9-]+\.svg)$/;
+const grade10ExamPack = /^(?:(?:manifest|intelligence|questions|chapters\/(?:overview|[1-8])|papers\/202[2-6])\.json|(?:figures\/[a-z0-9-]+|tangent-construction)\.svg)$/;
+const grade12ExamPack = /^g12\/(?:(?:manifest|2022-may|202[3-6]-mar|ch(?:[1-9]|1[0-2]))\.json|[a-z0-9-]+\.svg)$/;
 
 function isPublicExam(address) {
-  return address.origin + address.pathname === examRoot &&
-    address.searchParams.get('class') === '12' && address.searchParams.get('mode') === 'public';
+  const target = address.origin + address.pathname;
+  if (target !== examRoot && target !== examRoot + 'index.html') return false;
+  const grade = address.searchParams.get('class');
+  const mode = address.searchParams.get('mode');
+  return grade === '12' ? mode === 'public' : !grade || grade === '10';
 }
 
 function isExamPack(address) {
-  return address.href.startsWith(examRoot) && examPack.test(address.href.slice(examRoot.length));
+  const target = address.origin + address.pathname;
+  if (!target.startsWith(examRoot)) return false;
+  const path = target.slice(examRoot.length);
+  return grade10ExamPack.test(path) || grade12ExamPack.test(path);
 }
 
 async function examResource(request, key) {
@@ -105,7 +113,7 @@ async function carryForward(current) {
     for (const entry of await prior.keys()) {
       const address = new URL(entry.url);
       if (!address.href.startsWith(scope)) continue;
-      // Retain only visited Grade 12 catalogue resources, refreshed from the new release.
+      // Refresh visited public exam resources from the new release.
       if (address.href === examRoot || isExamPack(address) ||
           examAssetPaths.has(address.origin + address.pathname)) {
         supporting.add(address.href);

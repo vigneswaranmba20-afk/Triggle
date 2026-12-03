@@ -9,7 +9,9 @@
 .ep-student {
   --ep-width: 67rem;
   --ep-gutter: clamp(.75rem, 3vw, 2rem);
+  --surface-content: #fff;
   margin: 0;
+  background: #f7f5f4;
   line-height: var(--ver-prose-leading);
   -webkit-text-size-adjust: 100%;
 }
@@ -133,14 +135,12 @@
   padding: .875rem;
 }
 .ep-card h2 { font-size: 1.25rem; }
-.ep-paper-subject { font-weight: 650; }
 .ep-paper-info { color: var(--text-secondary); font-size: .875rem; }
 .ep-paper-info p { overflow-wrap: anywhere; }
-.ep-availability { color: var(--text-navigation); font-size: .875rem; font-weight: 650; }
 .ep-card-actions {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-start;
+  align-items: center;
   gap: .5rem;
   margin-top: auto;
   padding-top: .5rem;
@@ -184,7 +184,7 @@
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
   min-height: 48px;
-  gap: .125rem .625rem;
+  gap: .35rem .625rem;
   padding: .625rem .75rem;
   border: 1px solid var(--bond-border);
   border-radius: var(--ver-radius);
@@ -197,9 +197,16 @@
 .ep-question-link:hover { background: var(--bond-tint); }
 .ep-question-link .ep-muted { grid-column: 1; font-weight: 500; }
 .ep-question-link .ep-icon { grid-column: 2; grid-row: 1 / span 2; }
+.ep-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .5rem; }
+.ep-meta > span + span:not(.ep-difficulty)::before { content: '·'; margin-inline-end: .5rem; }
+.ep-difficulty { display: inline-block; padding: .1rem .5rem; border-radius: 999px; font-weight: 650; }
+.ep-difficulty-easy { background: #edf3eb; color: #35563e; }
+.ep-difficulty-moderate { background: #f4efe2; color: #624616; }
+.ep-difficulty-challenging { background: #f1e9ed; color: #633248; }
 
 .ep-lesson { padding: clamp(.625rem, 2vw, 1.25rem); }
-.ep-lesson > * + * { margin-top: .75rem; }
+.ep-lesson > * + * { margin-top: 1rem; }
+.ep-lesson > .ep-choice { margin-top: .25rem; }
 .ep-question-text {
   background: var(--ver-question-surface);
   border-radius: var(--ver-radius);
@@ -208,7 +215,7 @@
   font-size: 1.125rem;
   line-height: 1.65;
 }
-.ep-prompt { overflow-wrap: anywhere; }
+.ep-prompt { overflow-wrap: anywhere; white-space: pre-line; }
 .ep-inline-math { display: inline; }
 .ep-inline-math .triggle-tex { vertical-align: -.46em; }
 .ep-options {
@@ -225,7 +232,14 @@
 .ep-equation .triggle-tex .katex { text-align: start; }
 .ep-figure img { display: block; width: min(100%, 36rem); height: auto; margin-inline: auto; }
 .ep-figure p { margin-top: .375rem; }
+.ep-figure-frame { overflow-x: auto; }
+.ep-figure-enlarged img { width: max(100%, 42rem); max-width: none; }
+.ep-figure-scale { margin-block: .35rem; }
 .ep-solution { border-top: 1px solid var(--bond-border); padding-top: .75rem; }
+.ep-solution, .ep-hint { font-size: 1.0625rem; line-height: 1.65; }
+.ep-solution > :is(section,details) { margin-block: .875rem; }
+.ep-deeper { background: #fbf8f7; }
+.ep-deeper .ep-button { margin-block: .5rem; }
 .ep-solution ol { padding-inline-start: 1.375rem; margin-bottom: .625rem; }
 .ep-solution li { min-width: 0; }
 .ep-solution li + li { margin-top: .75rem; }
@@ -240,7 +254,7 @@
 .ep-position { flex: 1; min-width: min-content; color: var(--text-secondary); font-size: .875rem; text-align: center; }
 .ep-question-nav:has(.ep-position:first-child) .ep-position { text-align: start; }
 .ep-question-nav:has(.ep-position:last-child) .ep-position { text-align: end; }
-.ep-source h2 { font-size: 1rem; }
+.ep-source { font-size: .9375rem; }
 .ep-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; border-top: 1px solid var(--bond-border); align-items: center; padding-block: .625rem; }
 .ep-footer a { display: inline-flex; align-items: center; min-height: 48px; }
 @media (max-width: 38rem) {
@@ -252,20 +266,17 @@
   .ep-pathway { padding-inline: .375rem; text-align: center; overflow-wrap: anywhere; }
 }
 
-.ep-paper-detail .ep-download-help { margin-top: .5rem; color: var(--text-secondary); }
 
 .ep-crumbs li, .ep-crumbs a, .ep-footer a { min-width: 0; overflow-wrap: anywhere; }
 .ep-options .triggle-tex { display: inline-block; max-width: 100%; }
 
-.ep-paper-detail section { margin-top: .875rem; }
-.ep-paper-detail section h2 { font-size: 1rem; }
 
 .ep-chapter-locators { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
 .ep-main { overflow-wrap: anywhere; }
 
 .ep-main { min-height: calc(100vh - 7rem); }
 .ep-main:has(.ep-chapter-count) h1 { margin-bottom: .25rem; }
-.ep-chapter-count, .ep-group-count { color: var(--text-secondary); font-size: .875rem; }
+.ep-chapter-count { color: var(--text-secondary); font-size: .875rem; }
 .ep-student .ep-chapter-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); gap: .75rem; }
 .lang-ta .ep-chapter-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 11.5rem), 1fr)); }
 .ep-student .ep-chapter-grid .discover-chapter {
@@ -308,6 +319,7 @@
 }
 .ep-filter-label { font-size: .9rem; font-weight: 700; margin-inline-end: .35rem; }
 .ep-mark-filters > .ep-filter-label { flex: 0 0 100%; }
+.ep-student .ep-filter-link[data-filter-marks]:not([data-filter-marks=""]) { padding-inline: .5rem; }
 .ep-filter-link, #epYear {
   max-width: 100%;
   min-height: 44px;
@@ -355,7 +367,6 @@
   .ep-student .ep-filter-link[aria-current] { border-color: Highlight; color: Highlight; }
 }
 .ep-mark-group h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem; }
-.ep-group-count { font-weight: 450; }
 .ep-preview { font-weight: 550; color: var(--text-primary); font-size: 1.0625rem; line-height: 1.6; min-width: 0; }
 .ep-student .ep-question-link { padding: .75rem .875rem; }
 .ep-question-link .ep-muted { line-height: 1.5; }
@@ -365,7 +376,7 @@
 .ep-data-table :is(th, td) { border: 1px solid var(--bond-border); padding: .375rem .625rem; text-align: start; }
 .ep-data-table th { background: var(--bond-tint); }
 .ep-question-text > .ep-figure { margin-top: .5rem; }
-.ep-hint, .ep-figure { font-size: 1rem; }
+.ep-figure { font-size: 1rem; }
 .ep-solution .ep-figure { margin-bottom: .75rem; }
 .ep-lesson .ep-question-text { background: transparent; padding: 0; }
 .ep-solution li + li { margin-top: .5rem; }

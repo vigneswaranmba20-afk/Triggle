@@ -15,7 +15,28 @@ V31 = ROOT / "docs/exam-intelligence/v3-1"
 PUBLIC = ROOT / "site/exam-papers/g12"
 sys.path.insert(0, str(V3))
 
-from build_catalogue import FIGURES, build as build_catalogue  # noqa: E402
+from build_catalogue import FIGURES, approved_statement, record_fingerprint, build as build_catalogue  # noqa: E402
+
+
+def test_question_reproduction_guard():
+    """A solution fingerprint alone cannot authorize the statement."""
+    prompt = {"en": "Find the missing number in {{0}}.", "ta": "{{0}} இல் விடுபட்ட எண்ணைக் காண்க.",
+              "notation": [{"latex": "1+2=x", "fallback": "1 + 2 = x"}], "taskIds": ["fixture"]}
+    work = {"question": prompt}
+    record = {"id": "fixture", "pdfPages": [1], "answerChoices": [], "taskIds": ["fixture"]}
+    paper = {"id": "paper-fixture", "officialSource": {"sha256": "fixture-source-hash"}}
+    approval = {"publicationBasis": "test fixture", "evidenceReference": "test fixture",
+                "paperId": paper["id"], "sourceSha256": paper["officialSource"]["sha256"],
+                "pdfPages": [1], "visualComparison": ["en", "ta"],
+                "questionFingerprint": record_fingerprint(prompt)}
+    assert approved_statement(work, record, paper, None) is None
+    assert approved_statement(work, record, paper, approval) == prompt
+    for change in ({"questionFingerprint": "changed"}, {"visualComparison": ["en"]}, {"pdfPages": [2]}):
+        try:
+            approved_statement(work, record, paper, approval | change)
+        except ValueError:
+            continue
+        raise AssertionError(f"Unverified question reproduction passed: {change}")
 
 
 def test_clearance_safeguard():
@@ -91,6 +112,23 @@ def test_tamil_and_semantic_regressions():
 
 def test_independent_math_and_diagrams():
     x, y, t, a, b, h = sp.symbols("x y t a b h", real=True)
+    matrix = sp.Matrix([[2, 3, 3], [1, -2, 1], [3, -1, -2]])
+    cofactors = sp.Matrix([[5, 5, 5], [3, -13, 11], [9, 1, -7]])
+    assert matrix * cofactors.T == 40 * sp.eye(3)
+    assert matrix * sp.Matrix([1, 2, -1]) == sp.Matrix([5, -4, 3])
+    assert sp.simplify((1 + t) * (1 + (1 - t) / (1 + t))) == 2
+    midpoint = sp.tan(sp.pi / 8) + 1
+    assert sp.simplify(midpoint - sp.sqrt(2)) == 0
+    axis = sp.Matrix([3, -1, 1])
+    plane_normal = sp.Matrix([1, 2, -3])
+    normal = axis.cross(plane_normal)
+    assert normal == sp.Matrix([1, 10, 7])
+    assert normal.dot(sp.Matrix([1, -2, 4])) == 9
+    assert normal.dot(axis) == normal.dot(plane_normal) == 0
+    assert normal.dot(sp.Matrix([-7, -3, 0])) == -37
+    assert sp.integrate(sp.sqrt(1 - x**2) - (1 - x), (x, 0, 1)) == sp.pi / 4 - sp.Rational(1, 2)
+    assert sp.cos(3 * sp.pi / 2) == 0 and sp.sin(3 * sp.pi / 2) == -1
+    assert 4 * (5**3 - 3**3) == 7**2 * 8
     # 2023-mar-q43-b: boundary points x=1 or y=1 satisfy identity with sin >= 0
     for xv, yv in [(1, sp.Rational(1, 2)), (0, 1), (-1, 1)]:
         th3 = sp.pi - sp.acos(xv) - sp.acos(yv)
@@ -162,6 +200,7 @@ def test_public_release_compliance():
 
 if __name__ == "__main__":
     test_clearance_safeguard()
+    test_question_reproduction_guard()
     test_tamil_and_semantic_regressions()
     test_independent_math_and_diagrams()
     test_public_release_compliance()
