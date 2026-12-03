@@ -43,7 +43,7 @@ def records():
         q('2-iii', [b(r'Cotangent 1 gives «\dfrac\pi4». The inverse sine gives «-\dfrac\pi3». A secant of «-\sqrt2» gives cosine «-\dfrac1{\sqrt2}», so choose «\dfrac{3\pi}4».',
                        r'கோடான்ஜெண்ட் 1 தரும் கோணம் «\dfrac\pi4». நேர்மாறு சைன் தரும் கோணம் «-\dfrac\pi3». «-\sqrt2» சீகண்ட் மதிப்பின் கொசைன் «-\dfrac1{\sqrt2}» என்பதால் «\dfrac{3\pi}4»-ஐத் தேர்ந்தெடுக்கவும்.',
                        r'\dfrac\pi4-\dfrac\pi3-\dfrac{3\pi}4=-\dfrac{5\pi}6')],
-          [b(r'Check the individual angles in their own principal ranges before combining them. The entire expression subtracts the positive secant angle «\dfrac{3\pi}4».',
-             r'கோணங்களை இணைக்கும் முன் ஒவ்வொன்றும் அதற்குரிய முதன்மை வீச்சகத்தில் இருப்பதைச் சரிபார்க்கவும். முழுக் கோவையில் நேர்மையான சீகண்ட் கோணம் «\dfrac{3\pi}4» கழிக்கப்படுகிறது.')],
+          [b(r'Check the individual angles in their own principal ranges before combining them. The negative secant input «-\sqrt2» gives the angle «\dfrac{3\pi}4», which the expression subtracts.',
+             r'கோணங்களை இணைக்கும் முன் ஒவ்வொன்றும் அதற்குரிய முதன்மை வீச்சகத்தில் இருப்பதைச் சரிபார்க்கவும். குறையெண் சீகண்ட் உள்ளீடு «-\sqrt2» தரும் «\dfrac{3\pi}4» கோணம் கோவையில் கழிக்கப்படுகிறது.')],
           b('The value is', 'மதிப்பு',r'-\dfrac{5\pi}6')),
     ]
