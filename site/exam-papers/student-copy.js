@@ -1,6 +1,17 @@
 'use strict';
 window.TriggleExamCopy = {
   en: {
+    g10Structure: 'Part I: all 14 one-mark questions. Parts II and III: answer any ten in each part, including Q28 and Q42 respectively. Part IV: choose one alternative for Q43 and one for Q44.',
+    difficulty: { easy: 'Easy', moderate: 'Moderate', challenging: 'Challenging' },
+    estimatedDifficulty: 'Estimated difficulty',
+    difficultyDescription: 'Estimated difficulty reflects the concepts, choices and reasoning each question asks for.',
+    questionIndex: 'Questions in this paper',
+    statementUnavailable: 'The question statement is in the official PDF, which requires an internet connection.',
+    paperCode: (code, series) => `Paper ${code}${series ? ` · Series ${series}` : ''}`,
+    quick: 'Quick solution', deep: 'Understand deeply', closeDeep: 'Close explanation',
+    relatedConcept: 'Related concept',
+    check: 'Check the result', examGuidance: 'VER labs exam guidance',
+    enlargeFigure: 'Enlarge figure', fitFigure: 'Fit figure to page',
     g12: {
       entry: "Class 12 past papers",
       resume: "Resume last question",
@@ -59,7 +70,7 @@ window.TriggleExamCopy = {
     relatedSources: 'Related examination questions',
     textbookMatch: 'Also in the textbook', textbookSubpart: 'Related textbook subpart',
     exercise: (exercise, number) => `Exercise ${exercise}, Question ${number}`,
-    textbook: 'Open textbook question', source: 'Examination source', textbookChapters: 'Open the Class 10 chapters',
+    textbook: 'Open textbook question', source: 'Examination source', sourceDetails: 'Source and review details', textbookChapters: 'Open the Class 10 chapters',
     invalid: 'This examination link is unavailable.',
     invalidHelp: 'Choose a past paper or chapter to continue.',
     questionOnly: 'This question is available in the official PDF. A worked answer is unavailable.',
@@ -68,6 +79,17 @@ window.TriggleExamCopy = {
     noMedium: 'This question is unavailable in English. Read the original in the official PDF.',
   },
   ta: {
+    g10Structure: 'பகுதி I: 14 ஒரு மதிப்பெண் வினாக்களுக்கும் விடையளிக்கவும். பகுதிகள் II, III: முறையே வினா 28, 42 உட்பட தலா பத்து வினாக்களுக்கு விடையளிக்கவும். பகுதி IV: வினா 43, 44 இரண்டிலும் தலா ஒரு மாற்று வினாவைத் தேர்ந்தெடுக்கவும்.',
+    difficulty: { easy: 'எளிது', moderate: 'நடுத்தரம்', challenging: 'சவாலானது' },
+    estimatedDifficulty: 'மதிப்பிடப்பட்ட சிரம நிலை',
+    difficultyDescription: 'ஒவ்வொரு வினாவுக்கும் தேவைப்படும் கருத்துகள், முறைத் தேர்வு, காரணமறிதல் ஆகியவற்றின் அடிப்படையில் சிரம நிலை மதிப்பிடப்படுகிறது.',
+    questionIndex: 'இத்தாளில் உள்ள வினாக்கள்',
+    statementUnavailable: 'வினா அதிகாரப்பூர்வ PDF-இல் உள்ளது. அதைப் படிக்க இணைய இணைப்பு தேவை.',
+    paperCode: (code, series) => `வினாத்தாள் ${code}${series ? ` · தொடர் ${series}` : ''}`,
+    quick: 'சுருக்கமான தீர்வு', deep: 'விரிவாகப் புரிந்துகொள்ள', closeDeep: 'விளக்கத்தை மூடுக',
+    relatedConcept: 'தொடர்புடைய கருத்து',
+    check: 'விடையைச் சரிபார்க்க', examGuidance: 'VER labs தேர்வு வழிகாட்டல்',
+    enlargeFigure: 'படத்தைப் பெரிதாக்குக', fitFigure: 'படத்தைப் பக்க அளவுக்குக் குறைக்கவும்',
     g12: {
       entry: "12 ஆம் வகுப்பு வினாத்தாள்கள்",
       resume: "கடைசியாகப் பார்த்த வினாவைத் தொடரவும்",
@@ -126,7 +148,7 @@ window.TriggleExamCopy = {
     relatedSources: 'தொடர்புடைய தேர்வு வினாக்கள்',
     textbookMatch: 'பாடப்புத்தகத்திலும் உள்ளது', textbookSubpart: 'பாடப்புத்தகத்தில் தொடர்புடைய உட்பிரிவு',
     exercise: (exercise, number) => `பயிற்சி ${exercise}, வினா ${number}`,
-    textbook: 'பாடப்புத்தக வினாவைத் திறக்கவும்', source: 'தேர்வு மூலம்', textbookChapters: '10 ஆம் வகுப்புப் பாடங்களைத் திறக்கவும்',
+    textbook: 'பாடப்புத்தக வினாவைத் திறக்கவும்', source: 'தேர்வு மூலம்', sourceDetails: 'மூலம் மற்றும் மதிப்பாய்வு விவரங்கள்', textbookChapters: '10 ஆம் வகுப்புப் பாடங்களைத் திறக்கவும்',
     invalid: 'இந்தத் தேர்வு இணைப்பு கிடைக்கவில்லை.',
     invalidHelp: 'தொடர, முந்தைய வினாத்தாள் அல்லது பாடத்தைத் தேர்வு செய்யவும்.',
     questionOnly: 'இந்த வினா அதிகாரப்பூர்வ PDF-இல் உள்ளது. இதற்குத் தீர்வு கிடைக்கவில்லை.',
