@@ -109,6 +109,10 @@ async function checkMigration(browser, local) {
     await controlled(page);
     assert(await page.evaluate(async () =>
       (await (await caches.open('triggle-lightspeed-previous')).match('./index.html')).redirected));
+    await page.evaluate(async () => {
+      const cache = await caches.open('triggle-lightspeed-previous');
+      await cache.put('./exam-papers/g12/manifest.json', new Response('outdated catalogue'));
+    });
     const failed = await context.newPage();
     await assert.rejects(failed.goto(route(base, {class:10, chapter:'g10-ch6'}).href), /net::ERR_FAILED/);
     await failed.close();
@@ -137,14 +141,43 @@ async function checkMigration(browser, local) {
       return {redirected:response.redirected, url:response.url};
     }, keys[0]);
     assert.deepEqual(shell, {redirected:false, url:base.href});
+    assert(await page.evaluate(async key => {
+      const saved = await (await caches.open(key)).match('./exam-papers/g12/manifest.json');
+      return (await saved.json()).papers.length === 5;
+    }, keys[0]), 'Refresh a previously visited Grade 12 pack during worker migration');
+    const exam = route(base, {
+      class: 12, mode: 'public', lang: 'ta', question: 'tn-dge-g12-2026-mar-maths-q32',
+    }, 'exam-papers/');
+    await page.goto(exam.href);
+    const examQuestion = page.locator('[data-question-id="tn-dge-g12-2026-mar-maths-q32"]');
+    await examQuestion.waitFor();
+    assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
+    assert.match(await examQuestion.locator('a').first().getAttribute('href'), /^https:\/\//);
+    await page.waitForFunction(async key => {
+      const saved = await caches.open(key);
+      const files = await saved.keys();
+      return files.some(file => file.url.endsWith('/exam-papers/')) &&
+        files.some(file => file.url.endsWith('/g12/2026-mar.json')) &&
+        files.some(file => new URL(file.url).pathname.endsWith('/exam-papers/student.js'));
+    }, keys[0]);
+    assert.equal(await page.evaluate(async key =>
+      Boolean(await (await caches.open(key)).match('./exam-papers/g12/2022-may.json')), keys[0]), false);
     await context.setOffline(true);
+    await page.reload();
+    await examQuestion.waitFor();
+    assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
+    exam.searchParams.set('lang', 'en');
+    await page.goto(exam.href);
+    await examQuestion.waitFor();
+    assert.equal(await page.locator('html').getAttribute('lang'), 'en');
+    assert.match(await examQuestion.innerText(), /requires an internet connection/);
     const retained = route(base, {class:10, chapter:'g10-ch6', section:'concepts', concept:0, lang:'ta'}, 'index.html');
     retained.hash = 'reopen';
     await page.goto(retained.href);
     await checkShell(page, base, 'g10-ch6', 'ta');
     assert.equal(new URL(page.url()).hash, '#reopen');
     await page.locator('#chapterSectionContent [data-detail-view]:not([hidden])').waitFor();
-    console.log('PASS reproduced Chromium ERR_FAILED and replaced the active worker, retaining the saved chapter offline');
+    console.log('PASS stale-worker migration, retained Grade 10 access, refreshed Grade 12 catalogue, and bilingual exam reload offline');
   } finally {
     await context.close();
   }
