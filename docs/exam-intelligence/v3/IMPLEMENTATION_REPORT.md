@@ -1,5 +1,20 @@
 # Grade 12 Exam Intelligence V3.0
 
+## Textbook links across the five papers
+
+The December 3 follow-up screened all 270 selectable exam questions against the live Class 12 exercise catalogue. The four 2025-revised textbook PDFs matched the registered file hashes. For every published link, the English and Tamil textbook page images were compared with the bilingual DGE source pages. The [mapping records](VERIFIED_TEXTBOOK_MAPPINGS.json) identify each destination and both sets of source pages.
+
+| DGE session | Exact textbook exercises or subparts | Same question with reordered options |
+| --- | ---: | ---: |
+| May 2022 | 2 | 4 |
+| March 2023 | 3 | 6 |
+| March 2024 | 5 | 8 |
+| March 2025 | 4 | 4 |
+| March 2026 | 13 | 6 |
+| Total | 27 | 28 |
+
+The 55 verified matches link to the existing textbook reader in the student's selected language. March 2026 Q47(A) has three separate destinations in the textbook reader, one for each subpart. Reordered multiple-choice matches carry a bilingual note to compare the answer by value or wording. The 215 other exam entries use their official-paper locators and existing hints and worked solutions. A candidate with altered givens, a different request or uncertain visual evidence remains unlinked. These counts describe verified matches in this review.
+
 ## Checkpoint
 
 The candidate accounts for all five main Grade 12 Mathematics papers. The Grade 12 entry uses the existing public exam reader and links to the DGE-hosted bilingual PDFs. The local review build contains bilingual working and hints for all 270 selectable records, including all alternatives and 284 labelled tasks. The candidate’s public assets contain official question locators and zero worked answers. Content review and release remain open.

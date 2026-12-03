@@ -152,7 +152,8 @@ async function checkMigration(browser, local) {
     const examQuestion = page.locator('[data-question-id="tn-dge-g12-2026-mar-maths-q32"]');
     await examQuestion.waitFor();
     assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
-    assert.match(await examQuestion.locator('a').first().getAttribute('href'), /^https:\/\//);
+    assert.match(await examQuestion.locator('a[target="_blank"]').getAttribute('href'), /^https:\/\//);
+    assert.match(await examQuestion.locator('a').first().getAttribute('href'), /g12-preview\/\?lang=ta#g12-ch3-ex3\.5-q6$/);
     await page.waitForFunction(async key => {
       const saved = await caches.open(key);
       const files = await saved.keys();
@@ -170,6 +171,7 @@ async function checkMigration(browser, local) {
     await page.goto(exam.href);
     await examQuestion.waitFor();
     assert.equal(await page.locator('html').getAttribute('lang'), 'en');
+    assert.match(await examQuestion.locator('a').first().getAttribute('href'), /g12-preview\/\?lang=en#g12-ch3-ex3\.5-q6$/);
     assert.match(await examQuestion.innerText(), /requires an internet connection/);
     const retained = route(base, {class:10, chapter:'g10-ch6', section:'concepts', concept:0, lang:'ta'}, 'index.html');
     retained.hash = 'reopen';

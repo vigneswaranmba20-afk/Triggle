@@ -757,10 +757,6 @@ function source(q, paper, review) {
   info.append(el(grade12 ? 'h2' : 'summary', grade12 ? t.source : t.sourceDetails), external(label, pdfHref(paper, q.pdfPage), 'ep-text-link'));
   if (grade12) {
     for (const page of q.pdfPages.slice(1)) info.append(external(t.pdfPage(page), pdfHref(paper, page), 'ep-text-link'));
-    if (q.textbook) {
-      info.append(el('p', `${t.textbookMatch} · ${t.exercise(q.exercise, q.textbook.split('-q').at(-1))}`),
-        link(t.textbook, `../g12-preview/?lang=${lang}#${q.textbook}`, 'ep-text-link'));
-    }
   } else {
     if (paper.subject?.code) info.append(el('p', t.paperCode(paper.subject.code, paper.series), 'ep-muted'));
     info.append(el('p', paper.language[lang], 'ep-muted'), el('p', t.attribution, 'ep-muted'));
@@ -817,12 +813,34 @@ function grade10Question(lesson, q, paper, prompt, solution) {
   else if (prompt?.[lang]) lesson.append(message(t.noSolution));
 }
 
+function grade12Textbook(q, official) {
+  const destinations = q.textbookParts || [q.textbook];
+  const section = el('section', null, 'ep-textbook-route');
+  section.append(el('h2', t.textbookMatch));
+  if (q.textbookOptionsReordered) section.append(el('p', t.g12.reorderedOptions, 'ep-muted'));
+  const actions = el('div', null, 'ep-card-actions');
+  for (const id of destinations) {
+    const [number, part] = id.split('-q').at(-1).split('-');
+    const label = t.exercise(q.exercise, part ? `${number}(${part})` : number);
+    const action = link(destinations.length === 1 ? t.textbook : label,
+      `../g12-preview/?lang=${lang}#${id}`, 'ep-button ep-primary');
+    actions.append(action);
+    if (destinations.length === 1) section.append(el('p', label, 'ep-muted'));
+  }
+  official.className = 'ep-text-link';
+  actions.append(official);
+  section.append(actions, el('p', t.g12.online, 'ep-muted'));
+  return section;
+}
+
 function grade12Question(lesson, q, paper, prompt, solution) {
   saveGrade12Progress();
   lesson.append(el('p', `${t.original} · ${paper.session[lang]} · ${t.marks(q.marks)}`, 'ep-muted'),
     el('p', t.g12.requirement[q.requirement], 'ep-muted'));
   if (!solution) lesson.append(el('p', q.answerStatus === 'editorial_hold' ? t.g12.onHold : t.g12.noWorking));
-  lesson.append(el('p', t.g12.online, 'ep-muted'), pdfLink(paper, q.pdfPage));
+  const official = pdfLink(paper, q.pdfPage);
+  if (q.textbook) lesson.append(grade12Textbook(q, official));
+  else lesson.append(el('p', t.g12.online, 'ep-muted'), official);
   if (solution) {
     const hint = el('details', null, 'ep-details ep-hint');
     hint.append(el('summary', t.hint), el('p', prompt.hint[lang]));

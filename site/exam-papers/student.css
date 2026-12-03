@@ -385,6 +385,8 @@
   contain-intrinsic-block-size: auto 7rem;
 }
 .ep-position { white-space: nowrap; }
+.ep-lesson .ep-textbook-route { margin-block: .875rem; }
+.ep-textbook-route .ep-card-actions { align-items: center; }
 .ep-sr-only {
   position: absolute;
   width: 1px;

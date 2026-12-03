@@ -138,6 +138,1152 @@
           "evidenceRef": "Volume II Exercise 9.6 Q1(i); English printed 120 / PDF 124, Tamil printed 125 / PDF 129; both media have the same power, integrand, limits and evaluation task"
         }
       ]
+    },
+    "tn-dge-g12-2026-mar-maths-q03": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "questionNumber": "3",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/HSE2_2026_Q.pdf",
+        "pdfPage": 83,
+        "printedPage": 2,
+        "sha256": "2c2b4fe99e4933f058ad7de3c8ad046cc44e79cbc5d4578b1520737a715176a8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch2",
+          "exerciseId": "2.9",
+          "textbookQuestionId": "g12-ch2-ex2.9-q12",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 2.9 Q12. English printed 93 / PDF 101; Tamil printed 100 / PDF 108. Compared both 2025 textbook page images with the bilingual DGE source. Same modulus task and the four values 0, 1, 2 and 3. Order differs in both media."
+        }
+      ]
+    },
+    "tn-dge-g12-2026-mar-maths-q04": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "questionNumber": "4",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/HSE2_2026_Q.pdf",
+        "pdfPage": 83,
+        "printedPage": 2,
+        "sha256": "2c2b4fe99e4933f058ad7de3c8ad046cc44e79cbc5d4578b1520737a715176a8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch2",
+          "exerciseId": "2.9",
+          "textbookQuestionId": "g12-ch2-ex2.9-q22",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 2.9 Q22. English printed 94 / PDF 102; Tamil printed 100 / PDF 108. Compared both 2025 textbook page images with the bilingual DGE source. Same complex power, fractional exponent and four signed options. Order differs in both media."
+        }
+      ]
+    },
+    "tn-dge-g12-2026-mar-maths-q05": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "questionNumber": "5",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/HSE2_2026_Q.pdf",
+        "pdfPage": 83,
+        "printedPage": 2,
+        "sha256": "2c2b4fe99e4933f058ad7de3c8ad046cc44e79cbc5d4578b1520737a715176a8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch3",
+          "exerciseId": "3.7",
+          "textbookQuestionId": "g12-ch3-ex3.7-q2",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 3.7 Q2. English printed 127 / PDF 135; Tamil printed 139 / PDF 147. Compared both 2025 textbook page images with the bilingual DGE source. Same composition and polynomial degrees, with the same four expressions in a different order."
+        }
+      ]
+    },
+    "tn-dge-g12-2026-mar-maths-q08": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "questionNumber": "8",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/HSE2_2026_Q.pdf",
+        "pdfPage": 84,
+        "printedPage": 3,
+        "sha256": "2c2b4fe99e4933f058ad7de3c8ad046cc44e79cbc5d4578b1520737a715176a8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch6",
+          "exerciseId": "6.10",
+          "textbookQuestionId": "g12-ch6-ex6.10-q2",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 6.10 Q2. English printed 276 / PDF 284; Tamil printed 303 / PDF 311. Compared both 2025 textbook page images with the bilingual DGE source. Same coplanarity premise and four scalar triple-product values in a different order."
+        }
+      ]
+    },
+    "tn-dge-g12-2026-mar-maths-q12": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "questionNumber": "12",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/HSE2_2026_Q.pdf",
+        "pdfPage": 85,
+        "printedPage": 4,
+        "sha256": "2c2b4fe99e4933f058ad7de3c8ad046cc44e79cbc5d4578b1520737a715176a8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch8",
+          "exerciseId": "8.8",
+          "textbookQuestionId": "g12-ch8-ex8.8-q2",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 8.8 Q2. English printed 87 / PDF 91; Tamil printed 91 / PDF 95. Compared both 2025 textbook page images with the bilingual DGE source. Same fifth-root percentage error task and the same four ratios in a different order."
+        }
+      ]
+    },
+    "tn-dge-g12-2026-mar-maths-q17": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "questionNumber": "17",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/HSE2_2026_Q.pdf",
+        "pdfPage": 86,
+        "printedPage": 5,
+        "sha256": "2c2b4fe99e4933f058ad7de3c8ad046cc44e79cbc5d4578b1520737a715176a8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch10",
+          "exerciseId": "10.9",
+          "textbookQuestionId": "g12-ch10-ex10.9-q23",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 10.9 Q23. English printed 177 / PDF 181; Tamil printed 187 / PDF 191. Compared both 2025 textbook page images with the bilingual DGE source. Same proportional evaporation rate and four solution forms in a different order."
+        }
+      ]
+    },
+    "tn-dge-g12-2026-mar-maths-q22": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "questionNumber": "22",
+      "curriculumVersion": "2025-revised",
+      "marks": 2,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/HSE2_2026_Q.pdf",
+        "pdfPage": 88,
+        "printedPage": 7,
+        "sha256": "2c2b4fe99e4933f058ad7de3c8ad046cc44e79cbc5d4578b1520737a715176a8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch2",
+          "exerciseId": "2.1",
+          "textbookQuestionId": "g12-ch2-ex2.1-q3",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 2.1 Q3. English printed 54 / PDF 62; Tamil printed 60 / PDF 68. Compared both 2025 textbook page images with the bilingual DGE source. Same simplification and summation over powers of i, from 1 to 12."
+        }
+      ]
+    },
+    "tn-dge-g12-2026-mar-maths-q25": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "questionNumber": "25",
+      "curriculumVersion": "2025-revised",
+      "marks": 2,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/HSE2_2026_Q.pdf",
+        "pdfPage": 88,
+        "printedPage": 7,
+        "sha256": "2c2b4fe99e4933f058ad7de3c8ad046cc44e79cbc5d4578b1520737a715176a8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch5",
+          "exerciseId": "5.1",
+          "textbookQuestionId": "g12-ch5-ex5.1-q1",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 5.1 Q1. English printed 182 / PDF 190; Tamil printed 199 / PDF 207. Compared both 2025 textbook page images with the bilingual DGE source. Same radius, axis and point of tangency and the same circle-equation task."
+        }
+      ]
+    },
+    "tn-dge-g12-2026-mar-maths-q34": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "questionNumber": "34",
+      "curriculumVersion": "2025-revised",
+      "marks": 3,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/HSE2_2026_Q.pdf",
+        "pdfPage": 90,
+        "printedPage": 9,
+        "sha256": "2c2b4fe99e4933f058ad7de3c8ad046cc44e79cbc5d4578b1520737a715176a8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch6",
+          "exerciseId": "6.4",
+          "textbookQuestionId": "g12-ch6-ex6.4-q3",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 6.4 Q3. English printed 249 / PDF 257; Tamil printed 272 / PDF 280. Compared both 2025 textbook page images with the bilingual DGE source. Same two three-dimensional points, xz and yz planes and requested intersections."
+        }
+      ]
+    },
+    "tn-dge-g12-2026-mar-maths-q41-b": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "questionNumber": "41-b",
+      "curriculumVersion": "2025-revised",
+      "marks": 5,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/HSE2_2026_Q.pdf",
+        "pdfPage": 91,
+        "printedPage": 10,
+        "sha256": "2c2b4fe99e4933f058ad7de3c8ad046cc44e79cbc5d4578b1520737a715176a8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch2",
+          "exerciseId": "2.5",
+          "textbookQuestionId": "g12-ch2-ex2.5-q9",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 2.5 Q9. English printed 72 / PDF 80; Tamil printed 78 / PDF 86. Compared both 2025 textbook page images with the bilingual DGE source. Same cubic plus conjugate equation and five-solution claim."
+        }
+      ]
+    },
+    "tn-dge-g12-2026-mar-maths-q44-a": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "questionNumber": "44-a",
+      "curriculumVersion": "2025-revised",
+      "marks": 5,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/HSE2_2026_Q.pdf",
+        "pdfPage": 92,
+        "printedPage": 11,
+        "sha256": "2c2b4fe99e4933f058ad7de3c8ad046cc44e79cbc5d4578b1520737a715176a8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch5",
+          "exerciseId": "5.4",
+          "textbookQuestionId": "g12-ch5-ex5.4-q3",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 5.4 Q3. English printed 206 / PDF 214; Tamil printed 225 / PDF 233. Compared both 2025 textbook page images with the bilingual DGE source. Same line, ellipse and both tangent proof and point of contact."
+        }
+      ]
+    },
+    "tn-dge-g12-2026-mar-maths-q46-b": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "questionNumber": "46-b",
+      "curriculumVersion": "2025-revised",
+      "marks": 5,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/HSE2_2026_Q.pdf",
+        "pdfPage": 93,
+        "printedPage": 12,
+        "sha256": "2c2b4fe99e4933f058ad7de3c8ad046cc44e79cbc5d4578b1520737a715176a8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch5",
+          "exerciseId": "5.5",
+          "textbookQuestionId": "g12-ch5-ex5.5-q3",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 5.5 Q3. English printed 214 / PDF 222; Tamil printed 233 / PDF 241. Compared both 2025 textbook page images with the bilingual DGE source. Same fountain measurements, parabolic model and requested point."
+        }
+      ]
+    },
+    "tn-dge-g12-2026-mar-maths-q47-a": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "questionNumber": "47-a",
+      "curriculumVersion": "2025-revised",
+      "marks": 5,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/HSE2_2026_Q.pdf",
+        "pdfPage": 93,
+        "printedPage": 12,
+        "sha256": "2c2b4fe99e4933f058ad7de3c8ad046cc44e79cbc5d4578b1520737a715176a8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch7",
+          "exerciseId": "7.1",
+          "textbookQuestionId": "g12-ch7-ex7.1-q3-i",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 7.1 Q3-i. English printed 8 / PDF 12; Tamil printed 8 / PDF 12. Compared both 2025 textbook page images with the bilingual DGE source. Same displacement and time domain, with all three requests in print order.",
+          "examTaskId": "tn-dge-g12-2026-mar-maths-q47-a-i"
+        },
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch7",
+          "exerciseId": "7.1",
+          "textbookQuestionId": "g12-ch7-ex7.1-q3-ii",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 7.1 Q3-ii. English printed 8 / PDF 12; Tamil printed 8 / PDF 12. Compared both 2025 textbook page images with the bilingual DGE source. Same displacement and time domain, with all three requests in print order.",
+          "examTaskId": "tn-dge-g12-2026-mar-maths-q47-a-ii"
+        },
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch7",
+          "exerciseId": "7.1",
+          "textbookQuestionId": "g12-ch7-ex7.1-q3-iii",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 7.1 Q3-iii. English printed 8 / PDF 12; Tamil printed 8 / PDF 12. Compared both 2025 textbook page images with the bilingual DGE source. Same displacement and time domain, with all three requests in print order.",
+          "examTaskId": "tn-dge-g12-2026-mar-maths-q47-a-iii"
+        }
+      ]
+    },
+    "tn-dge-g12-2026-mar-maths-q47-b": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "questionNumber": "47-b",
+      "curriculumVersion": "2025-revised",
+      "marks": 5,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/HSE2_2026_Q.pdf",
+        "pdfPage": 93,
+        "printedPage": 12,
+        "sha256": "2c2b4fe99e4933f058ad7de3c8ad046cc44e79cbc5d4578b1520737a715176a8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch6",
+          "exerciseId": "6.7",
+          "textbookQuestionId": "g12-ch6-ex6.7-q4",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 6.7 Q4. English printed 263 / PDF 271; Tamil printed 289 / PDF 297. Compared both 2025 textbook page images with the bilingual DGE source. Same point, plane, line with signed denominators, and both requested equation forms."
+        }
+      ]
+    },
+    "tn-dge-g12-2022-may-maths-q07": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "questionNumber": "7",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2022_May_HSE_II.pdf",
+        "pdfPage": 88,
+        "printedPage": 4,
+        "sha256": "22715dd2104e03055fef587c29adf3ae5e261fd03db121dc08df997dca1b35fa"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch3",
+          "exerciseId": "3.7",
+          "textbookQuestionId": "g12-ch3-ex3.7-q4",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 3.7 Q4. English printed 127 / PDF 135; Tamil printed 140 / PDF 148. Compared both 2025 textbook page images with the bilingual DGE source. Same monic cubic, reciprocal-root sum and four signed ratios in a different order."
+        }
+      ]
+    },
+    "tn-dge-g12-2022-may-maths-q09": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "questionNumber": "9",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2022_May_HSE_II.pdf",
+        "pdfPage": 88,
+        "printedPage": 4,
+        "sha256": "22715dd2104e03055fef587c29adf3ae5e261fd03db121dc08df997dca1b35fa"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch7",
+          "exerciseId": "7.10",
+          "textbookQuestionId": "g12-ch7-ex7.10-q14",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 7.10 Q14. English printed 55 / PDF 59; Tamil printed 58 / PDF 62. Compared both 2025 textbook page images with the bilingual DGE source. Same absolute-value function and minimum task. The four possible values are reordered."
+        }
+      ]
+    },
+    "tn-dge-g12-2022-may-maths-q15": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "questionNumber": "15",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2022_May_HSE_II.pdf",
+        "pdfPage": 90,
+        "printedPage": 6,
+        "sha256": "22715dd2104e03055fef587c29adf3ae5e261fd03db121dc08df997dca1b35fa"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch7",
+          "exerciseId": "7.10",
+          "textbookQuestionId": "g12-ch7-ex7.10-q20",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 7.10 Q20. English printed 55 / PDF 59; Tamil printed 58 / PDF 62. Compared both 2025 textbook page images with the bilingual DGE source. Same cubic curve and four coordinate choices for its point of inflection, reordered."
+        }
+      ]
+    },
+    "tn-dge-g12-2022-may-maths-q17": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "questionNumber": "17",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2022_May_HSE_II.pdf",
+        "pdfPage": 90,
+        "printedPage": 6,
+        "sha256": "22715dd2104e03055fef587c29adf3ae5e261fd03db121dc08df997dca1b35fa"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch12",
+          "exerciseId": "12.3",
+          "textbookQuestionId": "g12-ch12-ex12.3-q3",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 12.3 Q3. English printed 249 / PDF 253; Tamil printed 266 / PDF 270. Compared both 2025 textbook page images with the bilingual DGE source. Same binary operation question on the natural numbers and same three operations and all-of-the-above choice, reordered."
+        }
+      ]
+    },
+    "tn-dge-g12-2022-may-maths-q25": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "questionNumber": "25",
+      "curriculumVersion": "2025-revised",
+      "marks": 2,
+      "officialSource": {
+        "url": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2022_May_HSE_II.pdf",
+        "pdfPage": 92,
+        "printedPage": 8,
+        "sha256": "22715dd2104e03055fef587c29adf3ae5e261fd03db121dc08df997dca1b35fa"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch8",
+          "exerciseId": "8.2",
+          "textbookQuestionId": "g12-ch8-ex8.2-q2-i",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 8.2 Q2-i. English printed 67 / PDF 71; Tamil printed 70 / PDF 74. Compared both 2025 textbook page images with the bilingual DGE source. The exam reproduces the first subpart, including the same function, x value, dx value and differential task."
+        }
+      ]
+    },
+    "tn-dge-g12-2022-may-maths-q33": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "questionNumber": "33",
+      "curriculumVersion": "2025-revised",
+      "marks": 3,
+      "officialSource": {
+        "url": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2022_May_HSE_II.pdf",
+        "pdfPage": 94,
+        "printedPage": 10,
+        "sha256": "22715dd2104e03055fef587c29adf3ae5e261fd03db121dc08df997dca1b35fa"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch2",
+          "exerciseId": "2.5",
+          "textbookQuestionId": "g12-ch2-ex2.5-q3",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 2.5 Q3. English printed 72 / PDF 80; Tamil printed 78 / PDF 86. Compared both 2025 textbook page images with the bilingual DGE source. Same pair of complex points and target point, with the same closest-point request."
+        }
+      ]
+    },
+    "tn-dge-g12-2023-mar-maths-q02": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "questionNumber": "2",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2023_Mar_HSE_II.pdf",
+        "pdfPage": 18,
+        "printedPage": 2,
+        "sha256": "0511210dcc70b45a6038e135c2b5a4246b9de7a52d8204b9949948d0cd145554"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch6",
+          "exerciseId": "6.10",
+          "textbookQuestionId": "g12-ch6-ex6.10-q19",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 6.10 Q19. English printed 278 / PDF 286; Tamil printed 305 / PDF 313. Compared both 2025 textbook page images with the bilingual DGE source. Same plane and distance from the origin, with four reordered choices."
+        }
+      ]
+    },
+    "tn-dge-g12-2023-mar-maths-q04": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "questionNumber": "4",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2023_Mar_HSE_II.pdf",
+        "pdfPage": 18,
+        "printedPage": 2,
+        "sha256": "0511210dcc70b45a6038e135c2b5a4246b9de7a52d8204b9949948d0cd145554"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch10",
+          "exerciseId": "10.9",
+          "textbookQuestionId": "g12-ch10-ex10.9-q6",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 10.9 Q6. English printed 175 / PDF 179; Tamil printed 186 / PDF 190. Compared both 2025 textbook page images with the bilingual DGE source. Same differential equation and four possible solution expressions, reordered."
+        }
+      ]
+    },
+    "tn-dge-g12-2023-mar-maths-q06": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "questionNumber": "6",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2023_Mar_HSE_II.pdf",
+        "pdfPage": 19,
+        "printedPage": 3,
+        "sha256": "0511210dcc70b45a6038e135c2b5a4246b9de7a52d8204b9949948d0cd145554"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch6",
+          "exerciseId": "6.10",
+          "textbookQuestionId": "g12-ch6-ex6.10-q1",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 6.10 Q1. English printed 276 / PDF 284; Tamil printed 303 / PDF 311. Compared both 2025 textbook page images with the bilingual DGE source. Same parallel-vector premise and scalar triple product in the same argument order, with reordered choices."
+        }
+      ]
+    },
+    "tn-dge-g12-2023-mar-maths-q09": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "questionNumber": "9",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2023_Mar_HSE_II.pdf",
+        "pdfPage": 19,
+        "printedPage": 3,
+        "sha256": "0511210dcc70b45a6038e135c2b5a4246b9de7a52d8204b9949948d0cd145554"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch7",
+          "exerciseId": "7.10",
+          "textbookQuestionId": "g12-ch7-ex7.10-q16",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 7.10 Q16. English printed 55 / PDF 59; Tamil printed 58 / PDF 62. Compared both 2025 textbook page images with the bilingual DGE source. Same exponential function, positive domain, maximum task and four reordered values."
+        }
+      ]
+    },
+    "tn-dge-g12-2023-mar-maths-q11": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "questionNumber": "11",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2023_Mar_HSE_II.pdf",
+        "pdfPage": 20,
+        "printedPage": 4,
+        "sha256": "0511210dcc70b45a6038e135c2b5a4246b9de7a52d8204b9949948d0cd145554"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch9",
+          "exerciseId": "9.10",
+          "textbookQuestionId": "g12-ch9-ex9.10-q8",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 9.10 Q8. English printed 140 / PDF 144; Tamil printed 147 / PDF 151. Compared both 2025 textbook page images with the bilingual DGE source. Same parabola, latus rectum and four area choices in a different order."
+        }
+      ]
+    },
+    "tn-dge-g12-2023-mar-maths-q12": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "questionNumber": "12",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2023_Mar_HSE_II.pdf",
+        "pdfPage": 20,
+        "printedPage": 4,
+        "sha256": "0511210dcc70b45a6038e135c2b5a4246b9de7a52d8204b9949948d0cd145554"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch7",
+          "exerciseId": "7.10",
+          "textbookQuestionId": "g12-ch7-ex7.10-q9",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 7.10 Q9. English printed 54 / PDF 58; Tamil printed 57 / PDF 61. Compared both 2025 textbook page images with the bilingual DGE source. Same curves and angle at the origin, with four reordered choices."
+        }
+      ]
+    },
+    "tn-dge-g12-2023-mar-maths-q26": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "questionNumber": "26",
+      "curriculumVersion": "2025-revised",
+      "marks": 2,
+      "officialSource": {
+        "url": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2023_Mar_HSE_II.pdf",
+        "pdfPage": 23,
+        "printedPage": 7,
+        "sha256": "0511210dcc70b45a6038e135c2b5a4246b9de7a52d8204b9949948d0cd145554"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch6",
+          "exerciseId": "6.6",
+          "textbookQuestionId": "g12-ch6-ex6.6-q1",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 6.6 Q1. English printed 259 / PDF 267; Tamil printed 284 / PDF 292. Compared both 2025 textbook page images with the bilingual DGE source. Same distance, direction ratios, and request for the vector plane equation."
+        }
+      ]
+    },
+    "tn-dge-g12-2023-mar-maths-q36": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "questionNumber": "36",
+      "curriculumVersion": "2025-revised",
+      "marks": 3,
+      "officialSource": {
+        "url": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2023_Mar_HSE_II.pdf",
+        "pdfPage": 24,
+        "printedPage": 8,
+        "sha256": "0511210dcc70b45a6038e135c2b5a4246b9de7a52d8204b9949948d0cd145554"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch10",
+          "exerciseId": "10.5",
+          "textbookQuestionId": "g12-ch10-ex10.5-q4-viii",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 10.5 Q4-viii. English printed 162 / PDF 166; Tamil printed 171 / PDF 175. Compared both 2025 textbook page images with the bilingual DGE source. Same differential equation and solve instruction as the eighth textbook subpart."
+        }
+      ]
+    },
+    "tn-dge-g12-2024-mar-maths-q01": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "questionNumber": "1",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3.amazonaws.com/notification/questbank/2200420242.pdf",
+        "pdfPage": 91,
+        "printedPage": 2,
+        "sha256": "0fddfd09bfb57dd559212d0631aa1dd571de90e8dac14d3e19787d9319de92a1"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch9",
+          "exerciseId": "9.10",
+          "textbookQuestionId": "g12-ch9-ex9.10-q8",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 9.10 Q8. English printed 140 / PDF 144; Tamil printed 147 / PDF 151. Compared both 2025 textbook page images with the bilingual DGE source. Same parabola, latus rectum and four area choices in a different order."
+        }
+      ]
+    },
+    "tn-dge-g12-2024-mar-maths-q03": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "questionNumber": "3",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3.amazonaws.com/notification/questbank/2200420242.pdf",
+        "pdfPage": 91,
+        "printedPage": 2,
+        "sha256": "0fddfd09bfb57dd559212d0631aa1dd571de90e8dac14d3e19787d9319de92a1"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch5",
+          "exerciseId": "5.6",
+          "textbookQuestionId": "g12-ch5-ex5.6-q8",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 5.6 Q8. English printed 216 / PDF 224; Tamil printed 235 / PDF 243. Compared both 2025 textbook page images with the bilingual DGE source. Same ellipse, foci and sum of focal distances, with reordered values."
+        }
+      ]
+    },
+    "tn-dge-g12-2024-mar-maths-q04": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "questionNumber": "4",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3.amazonaws.com/notification/questbank/2200420242.pdf",
+        "pdfPage": 91,
+        "printedPage": 2,
+        "sha256": "0fddfd09bfb57dd559212d0631aa1dd571de90e8dac14d3e19787d9319de92a1"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch2",
+          "exerciseId": "2.9",
+          "textbookQuestionId": "g12-ch2-ex2.9-q11",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 2.9 Q11. English printed 93 / PDF 101; Tamil printed 99 / PDF 107. Compared both 2025 textbook page images with the bilingual DGE source. Same complex moduli, coefficients and modulus task, with four reordered values."
+        }
+      ]
+    },
+    "tn-dge-g12-2024-mar-maths-q07": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "questionNumber": "7",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3.amazonaws.com/notification/questbank/2200420242.pdf",
+        "pdfPage": 92,
+        "printedPage": 3,
+        "sha256": "0fddfd09bfb57dd559212d0631aa1dd571de90e8dac14d3e19787d9319de92a1"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch10",
+          "exerciseId": "10.9",
+          "textbookQuestionId": "g12-ch10-ex10.9-q5",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 10.9 Q5. English printed 175 / PDF 179; Tamil printed 186 / PDF 190. Compared both 2025 textbook page images with the bilingual DGE source. Same exponential family and four choices of differential equation, reordered."
+        }
+      ]
+    },
+    "tn-dge-g12-2024-mar-maths-q10": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "questionNumber": "10",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3.amazonaws.com/notification/questbank/2200420242.pdf",
+        "pdfPage": 93,
+        "printedPage": 4,
+        "sha256": "0fddfd09bfb57dd559212d0631aa1dd571de90e8dac14d3e19787d9319de92a1"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch2",
+          "exerciseId": "2.9",
+          "textbookQuestionId": "g12-ch2-ex2.9-q18",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 2.9 Q18. English printed 94 / PDF 102; Tamil printed 100 / PDF 108. Compared both 2025 textbook page images with the bilingual DGE source. Same product of complex numbers, requested real product and four reordered expressions."
+        }
+      ]
+    },
+    "tn-dge-g12-2024-mar-maths-q11": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "questionNumber": "11",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3.amazonaws.com/notification/questbank/2200420242.pdf",
+        "pdfPage": 93,
+        "printedPage": 4,
+        "sha256": "0fddfd09bfb57dd559212d0631aa1dd571de90e8dac14d3e19787d9319de92a1"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch7",
+          "exerciseId": "7.10",
+          "textbookQuestionId": "g12-ch7-ex7.10-q12",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 7.10 Q12. English printed 55 / PDF 59; Tamil printed 58 / PDF 62. Compared both 2025 textbook page images with the bilingual DGE source. Same function, closed interval and Rolle theorem task, with four reordered values."
+        }
+      ]
+    },
+    "tn-dge-g12-2024-mar-maths-q16": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "questionNumber": "16",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3.amazonaws.com/notification/questbank/2200420242.pdf",
+        "pdfPage": 95,
+        "printedPage": 6,
+        "sha256": "0fddfd09bfb57dd559212d0631aa1dd571de90e8dac14d3e19787d9319de92a1"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch3",
+          "exerciseId": "3.7",
+          "textbookQuestionId": "g12-ch3-ex3.7-q4",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 3.7 Q4. English printed 127 / PDF 135; Tamil printed 140 / PDF 148. Compared both 2025 textbook page images with the bilingual DGE source. Same monic cubic, reciprocal-root sum and four signed ratios in a different order."
+        }
+      ]
+    },
+    "tn-dge-g12-2024-mar-maths-q20": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "questionNumber": "20",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3.amazonaws.com/notification/questbank/2200420242.pdf",
+        "pdfPage": 96,
+        "printedPage": 7,
+        "sha256": "0fddfd09bfb57dd559212d0631aa1dd571de90e8dac14d3e19787d9319de92a1"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch3",
+          "exerciseId": "3.7",
+          "textbookQuestionId": "g12-ch3-ex3.7-q1",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 3.7 Q1. English printed 127 / PDF 135; Tamil printed 139 / PDF 147. Compared both 2025 textbook page images with the bilingual DGE source. Same cubic and four possible zeros in a different order."
+        }
+      ]
+    },
+    "tn-dge-g12-2024-mar-maths-q35": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "questionNumber": "35",
+      "curriculumVersion": "2025-revised",
+      "marks": 3,
+      "officialSource": {
+        "url": "https://tnegadge.s3.amazonaws.com/notification/questbank/2200420242.pdf",
+        "pdfPage": 99,
+        "printedPage": 10,
+        "sha256": "0fddfd09bfb57dd559212d0631aa1dd571de90e8dac14d3e19787d9319de92a1"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch7",
+          "exerciseId": "7.8",
+          "textbookQuestionId": "g12-ch7-ex7.8-q1",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 7.8 Q1. English printed 47 / PDF 51; Tamil printed 49 / PDF 53. Compared both 2025 textbook page images with the bilingual DGE source. Same positivity condition, fixed sum and maximum-product request."
+        }
+      ]
+    },
+    "tn-dge-g12-2024-mar-maths-q39": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "questionNumber": "39",
+      "curriculumVersion": "2025-revised",
+      "marks": 3,
+      "officialSource": {
+        "url": "https://tnegadge.s3.amazonaws.com/notification/questbank/2200420242.pdf",
+        "pdfPage": 100,
+        "printedPage": 11,
+        "sha256": "0fddfd09bfb57dd559212d0631aa1dd571de90e8dac14d3e19787d9319de92a1"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch11",
+          "exerciseId": "11.2",
+          "textbookQuestionId": "g12-ch11-ex11.2-q1",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 11.2 Q1. English printed 194 / PDF 198; Tamil printed 205 / PDF 209. Compared both 2025 textbook page images with the bilingual DGE source. Same three fair coins and requested probability mass function of the head count."
+        }
+      ]
+    },
+    "tn-dge-g12-2024-mar-maths-q44-a": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "questionNumber": "44-a",
+      "curriculumVersion": "2025-revised",
+      "marks": 5,
+      "officialSource": {
+        "url": "https://tnegadge.s3.amazonaws.com/notification/questbank/2200420242.pdf",
+        "pdfPage": 102,
+        "printedPage": 13,
+        "sha256": "0fddfd09bfb57dd559212d0631aa1dd571de90e8dac14d3e19787d9319de92a1"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch5",
+          "exerciseId": "5.5",
+          "textbookQuestionId": "g12-ch5-ex5.5-q8",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 5.5 Q8. English printed 215 / PDF 223; Tamil printed 234 / PDF 242. Compared both 2025 textbook page images with the bilingual DGE source. Same pipe height, vertex, reference distances and requested horizontal distance to impact."
+        }
+      ]
+    },
+    "tn-dge-g12-2024-mar-maths-q45-a": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "questionNumber": "45-a",
+      "curriculumVersion": "2025-revised",
+      "marks": 5,
+      "officialSource": {
+        "url": "https://tnegadge.s3.amazonaws.com/notification/questbank/2200420242.pdf",
+        "pdfPage": 103,
+        "printedPage": 14,
+        "sha256": "0fddfd09bfb57dd559212d0631aa1dd571de90e8dac14d3e19787d9319de92a1"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch10",
+          "exerciseId": "10.8",
+          "textbookQuestionId": "g12-ch10-ex10.8-q1",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 10.8 Q1. English printed 174 / PDF 178; Tamil printed 184 / PDF 188. Compared both 2025 textbook page images with the bilingual DGE source. Same proportional growth model, tripling time and target time."
+        }
+      ]
+    },
+    "tn-dge-g12-2025-mar-maths-q01": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "questionNumber": "1",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_12_QUESTION_PAPER.pdf",
+        "pdfPage": 82,
+        "printedPage": 2,
+        "sha256": "872d4b7a48430cc7804f84aaa876f3ddc0b3c68d9b2c6ee0c67e18abc0355ba8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch12",
+          "exerciseId": "12.3",
+          "textbookQuestionId": "g12-ch12-ex12.3-q2",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 12.3 Q2. English printed 249 / PDF 253; Tamil printed 265 / PDF 269. Compared both 2025 textbook page images with the bilingual DGE source. Same failure of closure for subtraction and the same four sets in a different order."
+        }
+      ]
+    },
+    "tn-dge-g12-2025-mar-maths-q15": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "questionNumber": "15",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_12_QUESTION_PAPER.pdf",
+        "pdfPage": 84,
+        "printedPage": 4,
+        "sha256": "872d4b7a48430cc7804f84aaa876f3ddc0b3c68d9b2c6ee0c67e18abc0355ba8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch7",
+          "exerciseId": "7.10",
+          "textbookQuestionId": "g12-ch7-ex7.10-q20",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 7.10 Q20. English printed 55 / PDF 59; Tamil printed 58 / PDF 62. Compared both 2025 textbook page images with the bilingual DGE source. Same cubic curve and four coordinate choices for its point of inflection, reordered."
+        }
+      ]
+    },
+    "tn-dge-g12-2025-mar-maths-q17": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "questionNumber": "17",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_12_QUESTION_PAPER.pdf",
+        "pdfPage": 85,
+        "printedPage": 5,
+        "sha256": "872d4b7a48430cc7804f84aaa876f3ddc0b3c68d9b2c6ee0c67e18abc0355ba8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch9",
+          "exerciseId": "9.10",
+          "textbookQuestionId": "g12-ch9-ex9.10-q16",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 9.10 Q16. English printed 141 / PDF 145; Tamil printed 148 / PDF 152. Compared both 2025 textbook page images with the bilingual DGE source. Same curve and axis of revolution, with four reordered volume expressions."
+        }
+      ]
+    },
+    "tn-dge-g12-2025-mar-maths-q18": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "questionNumber": "18",
+      "curriculumVersion": "2025-revised",
+      "marks": 1,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_12_QUESTION_PAPER.pdf",
+        "pdfPage": 85,
+        "printedPage": 5,
+        "sha256": "872d4b7a48430cc7804f84aaa876f3ddc0b3c68d9b2c6ee0c67e18abc0355ba8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "same_question_reordered_options",
+          "chapterId": "g12-ch5",
+          "exerciseId": "5.6",
+          "textbookQuestionId": "g12-ch5-ex5.6-q19",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 5.6 Q19. English printed 217 / PDF 225; Tamil printed 236 / PDF 244. Compared both 2025 textbook page images with the bilingual DGE source. Same minor semiaxis, foci, right angle and eccentricity request, with four reordered choices."
+        }
+      ]
+    },
+    "tn-dge-g12-2025-mar-maths-q44-a": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "questionNumber": "44-a",
+      "curriculumVersion": "2025-revised",
+      "marks": 5,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_12_QUESTION_PAPER.pdf",
+        "pdfPage": 91,
+        "printedPage": 11,
+        "sha256": "872d4b7a48430cc7804f84aaa876f3ddc0b3c68d9b2c6ee0c67e18abc0355ba8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch5",
+          "exerciseId": "5.5",
+          "textbookQuestionId": "g12-ch5-ex5.5-q1",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 1, Exercise 5.5 Q1. English printed 214 / PDF 222; Tamil printed 233 / PDF 241. Compared both 2025 textbook page images with the bilingual DGE source. Same parabolic bridge dimensions, horizontal offset and requested arch height."
+        }
+      ]
+    },
+    "tn-dge-g12-2025-mar-maths-q47-a": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "questionNumber": "47-a",
+      "curriculumVersion": "2025-revised",
+      "marks": 5,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_12_QUESTION_PAPER.pdf",
+        "pdfPage": 92,
+        "printedPage": 12,
+        "sha256": "872d4b7a48430cc7804f84aaa876f3ddc0b3c68d9b2c6ee0c67e18abc0355ba8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch7",
+          "exerciseId": "7.8",
+          "textbookQuestionId": "g12-ch7-ex7.8-q12",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 7.8 Q12. English printed 47 / PDF 51; Tamil printed 50 / PDF 54. Compared both 2025 textbook page images with the bilingual DGE source. Same cone dimensions, maximum cylinder and claimed volume ratio of four ninths."
+        }
+      ]
+    },
+    "tn-dge-g12-2026-mar-maths-q36": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "questionNumber": "36",
+      "curriculumVersion": "2025-revised",
+      "marks": 3,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/HSE2_2026_Q.pdf",
+        "pdfPage": 90,
+        "printedPage": 9,
+        "sha256": "2c2b4fe99e4933f058ad7de3c8ad046cc44e79cbc5d4578b1520737a715176a8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch8",
+          "exerciseId": "8.1",
+          "textbookQuestionId": "g12-ch8-ex8.1-q2-ii",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 8.1 Q2-ii. English printed 64 / PDF 68; Tamil printed 67 / PDF 71. Compared both 2025 textbook page images with the bilingual DGE source. Same fourth root of 15 and required linear approximation as the second textbook subpart."
+        }
+      ]
+    },
+    "tn-dge-g12-2026-mar-maths-q42-a": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "questionNumber": "42-a",
+      "curriculumVersion": "2025-revised",
+      "marks": 5,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/HSE2_2026_Q.pdf",
+        "pdfPage": 91,
+        "printedPage": 10,
+        "sha256": "2c2b4fe99e4933f058ad7de3c8ad046cc44e79cbc5d4578b1520737a715176a8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch12",
+          "exerciseId": "12.2",
+          "textbookQuestionId": "g12-ch12-ex12.2-q15",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 12.2 Q15. English printed 249 / PDF 253; Tamil printed 265 / PDF 269. Compared both 2025 textbook page images with the bilingual DGE source. Same logical equivalence and required truth-table proof."
+        }
+      ]
+    },
+    "tn-dge-g12-2026-mar-maths-q44-b": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "questionNumber": "44-b",
+      "curriculumVersion": "2025-revised",
+      "marks": 5,
+      "officialSource": {
+        "url": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/HSE2_2026_Q.pdf",
+        "pdfPage": 92,
+        "printedPage": 11,
+        "sha256": "2c2b4fe99e4933f058ad7de3c8ad046cc44e79cbc5d4578b1520737a715176a8"
+      },
+      "verificationStatus": "verified",
+      "mappings": [
+        {
+          "relation": "exact_textbook_question",
+          "chapterId": "g12-ch10",
+          "exerciseId": "10.8",
+          "textbookQuestionId": "g12-ch10-ex10.8-q6",
+          "verificationStatus": "verified",
+          "evidenceRef": "Volume 2, Exercise 10.8 Q6. English printed 174 / PDF 178; Tamil printed 184 / PDF 188. Compared both 2025 textbook page images with the bilingual DGE source. Same proportional radioactive decay, ten percent decay in 100 years and fraction requested after 1000 years."
+        }
+      ]
     }
   }
 }
