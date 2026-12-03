@@ -84,11 +84,15 @@ for (const year of [2022, 2023, 2024, 2025, 2026]) {
   for (const q of questions) {
     assert(q.pdfPage >= paper.pageRange.start && q.pdfPage <= paper.pageRange.end);
     assert.match(q.id, /^tn-g10-20\d{2}-q\d{2}[ab]?$/);
-    const expectedKeys = ['id', 'year', 'number', 'marks', 'chapter', 'pdfPage'];
+    const expectedKeys = ['id', 'year', 'number', 'marks', 'chapter', 'pdfPage', 'difficulty', 'requirement'];
     if (q.relationship) expectedKeys.push('relationship');
     if (q.requiredFigure) expectedKeys.push('requiredFigure');
     if (q.requiredTable) expectedKeys.push('requiredTable');
     assert.deepEqual(Object.keys(q).sort(), expectedKeys.sort(), 'A public exam record must only contain metadata');
+    assert.match(q.difficulty, /^(easy|moderate|challenging)$/);
+    const number = Number.parseInt(q.number, 10);
+    assert.equal(q.requirement, number > 42 ? 'choose_one_alternative' :
+      number <= 14 || number === 28 || number === 42 ? 'compulsory' : 'optional_within_part');
   }
 }
 const solutions = Object.entries(index.solutions);
@@ -130,6 +134,16 @@ for (const row of index.questions) {
   }
 }
 const overview = require(path.join(G10_DIR, 'chapters/overview.json'));
+for (const { year } of g10.papers) {
+  const pack = require(path.join(G10_DIR, 'papers', year + '.json'));
+  const rows = index.questions.filter(q => q.year === year);
+  assert.deepEqual(pack.index.questions, rows);
+  assert.deepEqual(overview.papers[year], { total: rows.length, worked: Object.keys(pack.index.solutions).length });
+  for (const { id } of rows) {
+    assert.deepEqual(pack.index.solutions[id], index.solutions[id]);
+    assert.deepEqual(pack.prompts[id], prompts[id]);
+  }
+}
 assert.deepEqual(overview.chapters.map(c => c.id), [1, 2, 3, 4, 5, 6, 7, 8]);
 for (const chapter of overview.chapters) {
   const pack = require(path.join(G10_DIR, 'chapters', chapter.id + '.json'));

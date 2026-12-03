@@ -394,3 +394,28 @@
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+.ep-grade10 {
+  --surface-content: #fff;
+  background: #f7f5f4;
+}
+.ep-grade10 .ep-card-actions { align-items: center; }
+.ep-student.ep-grade10 .ep-question-link { gap: .35rem .625rem; }
+.ep-grade10 .ep-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .5rem; }
+.ep-grade10 .ep-meta > span + span:not(.ep-difficulty)::before { content: '·'; margin-inline-end: .5rem; }
+.ep-grade10 .ep-difficulty { display: inline-block; padding: .1rem .5rem; border-radius: 999px; font-weight: 650; }
+.ep-grade10 .ep-difficulty-easy { background: #edf3eb; color: #35563e; }
+.ep-grade10 .ep-difficulty-moderate { background: #f4efe2; color: #624616; }
+.ep-grade10 .ep-difficulty-challenging { background: #f1e9ed; color: #633248; }
+.ep-grade10 .ep-lesson > * + * { margin-top: 1rem; }
+.ep-grade10 .ep-lesson > .ep-choice { margin-top: .25rem; }
+.ep-grade10 .ep-prompt { white-space: pre-line; }
+.ep-grade10 .ep-figure-frame { overflow-x: auto; }
+.ep-grade10 .ep-figure-enlarged img { width: max(100%, 42rem); max-width: none; }
+.ep-grade10 .ep-figure-scale { margin-block: .35rem; }
+.ep-grade10 :is(.ep-solution, .ep-hint) { font-size: 1.0625rem; line-height: 1.65; }
+.ep-grade10 .ep-solution > :is(section, details) { margin-block: .875rem; }
+.ep-grade10 .ep-deeper { background: #fbf8f7; }
+.ep-grade10 .ep-deeper .ep-button { margin-block: .5rem; }
+.ep-grade10 .ep-source { font-size: .9375rem; }
+.ep-grade10 .ep-filter-link[data-filter-marks]:not([data-filter-marks=""]) { padding-inline: .5rem; }

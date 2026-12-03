@@ -24,15 +24,28 @@ const examAssetPaths = new Set([
   './assets/math-typesetting.css', './assets/math-notation.js', './data/curriculum.js',
   './icons/icon-80.png',
 ].map(url));
-const examPack = /^g12\/(?:(?:manifest|2022-may|202[3-6]-mar|ch(?:[1-9]|1[0-2]))\.json|[a-z0-9-]+\.svg)$/;
+const grade10ExamAssetPaths = new Set([
+  './assets/ver-glyph.js', './assets/vendor/noto-sans-tamil/tamil.woff2',
+].map(url));
+const grade10ExamPack = /^(?:(?:manifest|intelligence|questions|chapters\/(?:overview|[1-8])|papers\/202[2-6])\.json|(?:figures\/[a-z0-9-]+|tangent-construction)\.svg)$/;
+const grade12ExamPack = /^g12\/(?:(?:manifest|2022-may|202[3-6]-mar|ch(?:[1-9]|1[0-2]))\.json|[a-z0-9-]+\.svg)$/;
+
+function isGrade10Exam(address) {
+  const target = address.origin + address.pathname;
+  if (target !== examRoot && target !== examRoot + 'index.html') return false;
+  const grade = address.searchParams.get('class');
+  return !grade || grade === '10';
+}
 
 function isPublicExam(address) {
-  return address.origin + address.pathname === examRoot &&
-    address.searchParams.get('class') === '12' && address.searchParams.get('mode') === 'public';
+  return isGrade10Exam(address) || (address.origin + address.pathname === examRoot &&
+    address.searchParams.get('class') === '12' && address.searchParams.get('mode') === 'public');
 }
 
 function isExamPack(address) {
-  return address.href.startsWith(examRoot) && examPack.test(address.href.slice(examRoot.length));
+  const target = address.origin + address.pathname;
+  if (!target.startsWith(examRoot)) return false;
+  return grade10ExamPack.test(target.slice(examRoot.length)) || grade12ExamPack.test(address.href.slice(examRoot.length));
 }
 
 async function examResource(request, key) {
@@ -105,9 +118,9 @@ async function carryForward(current) {
     for (const entry of await prior.keys()) {
       const address = new URL(entry.url);
       if (!address.href.startsWith(scope)) continue;
-      // Retain only visited Grade 12 catalogue resources, refreshed from the new release.
+      // Refresh visited public exam resources from the new release.
       if (address.href === examRoot || isExamPack(address) ||
-          examAssetPaths.has(address.origin + address.pathname)) {
+          examAssetPaths.has(address.origin + address.pathname) || grade10ExamAssetPaths.has(address.href)) {
         supporting.add(address.href);
       }
       if (legacy(name)) {
@@ -245,10 +258,13 @@ self.addEventListener('fetch', event => {
   }
   const key = canonical(request.url);
   const asset = address.origin + address.pathname;
-  if (examAssetPaths.has(asset) && event.clientId) {
+  if ((examAssetPaths.has(asset) || grade10ExamAssetPaths.has(asset)) && event.clientId) {
     event.respondWith((async () => {
       const client = await self.clients.get(event.clientId);
-      if (client && isPublicExam(new URL(client.url))) return examResource(request, asset);
+      if (client) {
+        const view = new URL(client.url);
+        if (isGrade10Exam(view) || (examAssetPaths.has(asset) && isPublicExam(view))) return examResource(request, asset);
+      }
       if (!key) return fetch(request);
       const current = await cache();
       return await current.match(key) || fetchAsset(key, current, request);

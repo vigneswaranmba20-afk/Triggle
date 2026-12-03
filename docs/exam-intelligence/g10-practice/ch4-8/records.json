@@ -685,6 +685,47 @@
       "answer": {
         "latex": "\\sin\\theta>0\\implies\\sqrt{\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}}=\\operatorname{cosec}\\theta+\\cot\\theta",
         "fallback": "The stated equality holds for sin θ > 0"
+      },
+      "interpretation": {
+        "en": "The print gives no range for the angle. The equality holds for positive sine. Where the sine is negative, the right-hand side needs an absolute value.",
+        "ta": "கோணத்தின் வீச்சு அச்சிட்ட வினாவில் கொடுக்கப்படவில்லை. சைன் மிகையாக இருக்கும்போது சமன்பாடு பொருந்தும். சைன் குறையாக இருக்கும்போது வலப்பக்கத்தின் மட்டு மதிப்பைக் கொள்ள வேண்டும்."
+      },
+      "deep": [
+        {
+          "text": {
+            "en": "Multiplying by the conjugate makes the denominator a difference of squares. Replace that difference with the square of sine.",
+            "ta": "இணைக் கோவையால் பெருக்கினால் பகுதி இரு வர்க்கங்களின் வித்தியாசமாகும். அந்த வித்தியாசத்திற்குப் பதிலாக சைனின் வர்க்கத்தை எழுதுக."
+          },
+          "math": {
+            "latex": "(1-\\cos\\theta)(1+\\cos\\theta)=1-\\cos^2\\theta=\\sin^2\\theta",
+            "fallback": "(1−cos θ)(1+cos θ) = 1−cos² θ = sin² θ"
+          }
+        },
+        {
+          "text": {
+            "en": "The principal square root of a square is the absolute value. The numerator is positive wherever both sides are defined. The denominator therefore determines whether the absolute value changes the sign.",
+            "ta": "ஒரு வர்க்கத்தின் முதன்மை வர்க்கமூலம் அதன் மட்டு மதிப்பு. இரு பக்கங்களும் வரையறுக்கப்படும் இடங்களில் தொகுதி மிகை. எனவே மட்டு மதிப்பைக் கொள்ளும்போது குறி மாறுமா என்பதைப் பகுதியின் குறி தீர்மானிக்கிறது."
+          },
+          "math": {
+            "latex": "\\sqrt{u^2}=|u|",
+            "fallback": "√(u²) = |u|"
+          }
+        }
+      ],
+      "check": [
+        {
+          "text": {
+            "en": "At 90° both sides are one. At 270° the radicand is still one, but the printed right-hand side is negative.",
+            "ta": "90° இல் இரு பக்கங்களும் ஒன்று. 270° இலும் வர்க்கமூலத்தினுள் உள்ள மதிப்பு ஒன்று. ஆனால் அச்சிட்ட வலப்பக்கம் குறை மதிப்பைப் பெறுகிறது."
+          }
+        }
+      ],
+      "prerequisite": {
+        "path": "../index.html?class=10&chapter=g10-ch6&section=concepts&concept=6",
+        "title": {
+          "en": "Proving trigonometric identities",
+          "ta": "முக்கோணவியல் முற்றொருமைகளை நிறுவுதல்"
+        }
       }
     },
     "evidence": {
@@ -3858,6 +3899,47 @@
       "answer": {
         "latex": "\\sin\\theta>0\\implies\\sqrt{\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}}=\\operatorname{cosec}\\theta+\\cot\\theta",
         "fallback": "The stated equality holds for sin θ > 0"
+      },
+      "interpretation": {
+        "en": "The print gives no range for the angle. The equality holds for positive sine. Where the sine is negative, the right-hand side needs an absolute value.",
+        "ta": "கோணத்தின் வீச்சு அச்சிட்ட வினாவில் கொடுக்கப்படவில்லை. சைன் மிகையாக இருக்கும்போது சமன்பாடு பொருந்தும். சைன் குறையாக இருக்கும்போது வலப்பக்கத்தின் மட்டு மதிப்பைக் கொள்ள வேண்டும்."
+      },
+      "deep": [
+        {
+          "text": {
+            "en": "Multiplying by the conjugate makes the denominator a difference of squares. Replace that difference with the square of sine.",
+            "ta": "இணைக் கோவையால் பெருக்கினால் பகுதி இரு வர்க்கங்களின் வித்தியாசமாகும். அந்த வித்தியாசத்திற்குப் பதிலாக சைனின் வர்க்கத்தை எழுதுக."
+          },
+          "math": {
+            "latex": "(1-\\cos\\theta)(1+\\cos\\theta)=1-\\cos^2\\theta=\\sin^2\\theta",
+            "fallback": "(1−cos θ)(1+cos θ) = 1−cos² θ = sin² θ"
+          }
+        },
+        {
+          "text": {
+            "en": "The principal square root of a square is the absolute value. The numerator is positive wherever both sides are defined. The denominator therefore determines whether the absolute value changes the sign.",
+            "ta": "ஒரு வர்க்கத்தின் முதன்மை வர்க்கமூலம் அதன் மட்டு மதிப்பு. இரு பக்கங்களும் வரையறுக்கப்படும் இடங்களில் தொகுதி மிகை. எனவே மட்டு மதிப்பைக் கொள்ளும்போது குறி மாறுமா என்பதைப் பகுதியின் குறி தீர்மானிக்கிறது."
+          },
+          "math": {
+            "latex": "\\sqrt{u^2}=|u|",
+            "fallback": "√(u²) = |u|"
+          }
+        }
+      ],
+      "check": [
+        {
+          "text": {
+            "en": "At 90° both sides are one. At 270° the radicand is still one, but the printed right-hand side is negative.",
+            "ta": "90° இல் இரு பக்கங்களும் ஒன்று. 270° இலும் வர்க்கமூலத்தினுள் உள்ள மதிப்பு ஒன்று. ஆனால் அச்சிட்ட வலப்பக்கம் குறை மதிப்பைப் பெறுகிறது."
+          }
+        }
+      ],
+      "prerequisite": {
+        "path": "../index.html?class=10&chapter=g10-ch6&section=concepts&concept=6",
+        "title": {
+          "en": "Proving trigonometric identities",
+          "ta": "முக்கோணவியல் முற்றொருமைகளை நிறுவுதல்"
+        }
       }
     },
     "evidence": {
@@ -4367,6 +4449,43 @@
       "answer": {
         "latex": "d=2r=6\\,\\mathrm{cm}",
         "fallback": "d = 2r = 6 cm"
+      },
+      "deep": [
+        {
+          "text": {
+            "en": "Melting changes the shape. With no loss of metal, the original cone volume equals the volume of the outer sphere with the hollow centre removed.",
+            "ta": "உருக்குவதால் வடிவம் மாறுகிறது. உலோகம் வீணாகவில்லை எனில், கூம்பின் கன அளவு வெளிக்கோளத்தின் கன அளவிலிருந்து உட்கோளத்தின் கன அளவைக் கழித்ததற்குச் சமம்."
+          }
+        },
+        {
+          "text": {
+            "en": "The mass of metal fixes the difference of the cubes of the radii. Subtract the volumes before taking the cube root.",
+            "ta": "உலோகத்தின் கன அளவு ஆரங்களின் கனங்களுக்கிடையேயான வித்தியாசத்தை நிர்ணயிக்கிறது. கனமூலம் எடுப்பதற்கு முன் கன அளவுகளைக் கழிக்கவும்."
+          }
+        }
+      ],
+      "check": [
+        {
+          "text": {
+            "en": "The inner radius is positive and smaller than the outer radius. The shell volume equals the cone volume.",
+            "ta": "உள் ஆரம் மிகை. அது வெளி ஆரத்தைவிடச் சிறியது. கோள ஓட்டின் கன அளவும் கூம்பின் கன அளவும் சமம்."
+          },
+          "math": {
+            "latex": "4(5^3-3^3)=392=7^2\\cdot 8",
+            "fallback": "4(5³−3³) = 392 = 7² × 8"
+          }
+        }
+      ],
+      "examGuidance": {
+        "en": "Label the outer and inner radii, equate the metal volumes and convert the final inner radius to the requested diameter.",
+        "ta": "வெளி ஆரத்தையும் உள் ஆரத்தையும் குறிக்கவும். உலோகக் கன அளவுகளைச் சமன்படுத்தி, இறுதியில் உள் ஆரத்திலிருந்து கேட்ட உள்விட்டத்தைக் காண்க."
+      },
+      "prerequisite": {
+        "path": "../index.html?class=10&chapter=g10-ch7&section=concepts&concept=8",
+        "title": {
+          "en": "Conservation of volume",
+          "ta": "கன அளவு மாறாமை"
+        }
       }
     },
     "evidence": {

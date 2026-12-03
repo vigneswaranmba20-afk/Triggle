@@ -1,0 +1,2072 @@
+{
+  "tn-g10-2022-q01": {
+    "level": "easy",
+    "rationale": "Match the coordinates of equal ordered pairs.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 82
+    }
+  },
+  "tn-g10-2022-q02": {
+    "level": "moderate",
+    "rationale": "Find the HCF and use it in the stated linear relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 82
+    }
+  },
+  "tn-g10-2022-q03": {
+    "level": "easy",
+    "rationale": "Subtract two instances of the arithmetic progression term formula.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 82
+    }
+  },
+  "tn-g10-2022-q04": {
+    "level": "moderate",
+    "rationale": "Use the common factor to impose a root condition on the second polynomial.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 82
+    }
+  },
+  "tn-g10-2022-q05": {
+    "level": "moderate",
+    "rationale": "Recognize the missing middle term of a square.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 82
+    }
+  },
+  "tn-g10-2022-q06": {
+    "level": "easy",
+    "rationale": "Recognize the repeated zero and its single intercept.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-g10-2022-q07": {
+    "level": "easy",
+    "rationale": "Use Pythagoras with the two equal legs.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-g10-2022-q08": {
+    "level": "easy",
+    "rationale": "Apply the internal angle-bisector ratio.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-g10-2022-q09": {
+    "level": "moderate",
+    "rationale": "Equate slopes with an unknown coordinate.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-g10-2022-q10": {
+    "level": "moderate",
+    "rationale": "Find one slope and then its negative reciprocal.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-g10-2022-q11": {
+    "level": "challenging",
+    "rationale": "Model two shadow lengths and compare the two different angles.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-g10-2022-q12": {
+    "level": "easy",
+    "rationale": "Recognize that joining equal hemispheres makes a sphere.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-g10-2022-q13": {
+    "level": "easy",
+    "rationale": "Read radius scaling directly from the cylinder volume.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-g10-2022-q14": {
+    "level": "easy",
+    "rationale": "Use complementary probabilities.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-g10-2022-q15": {
+    "level": "easy",
+    "rationale": "List the primes and form ordered pairs in each direction.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-g10-2022-q16": {
+    "level": "moderate",
+    "rationale": "Read arrows and express the same relation in two representations.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-g10-2022-q17": {
+    "level": "easy",
+    "rationale": "Count the factors of two and three.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-g10-2022-q18": {
+    "level": "easy",
+    "rationale": "Solve the arithmetic progression formula for its index.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-g10-2022-q19": {
+    "level": "moderate",
+    "rationale": "Factor the denominator and exclude both zeros.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-g10-2022-q20": {
+    "level": "easy",
+    "rationale": "Substitute into the angle-bisector ratio shown in the figure.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-g10-2022-q21": {
+    "level": "moderate",
+    "rationale": "Show collinearity by comparing slopes with signed decimal coordinates.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-g10-2022-q22": {
+    "level": "moderate",
+    "rationale": "Compare the slopes of two lines and interpret parallelism.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-g10-2022-q23": {
+    "level": "easy",
+    "rationale": "Use the point-slope form with the supplied slope.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-g10-2022-q24": {
+    "level": "moderate",
+    "rationale": "Transfer the angle of depression to the ground triangle.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-g10-2022-q25": {
+    "level": "easy",
+    "rationale": "Square the ratio of radii.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-g10-2022-q26": {
+    "level": "easy",
+    "rationale": "Cancel the common factors in the two cone volumes.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-g10-2022-q27": {
+    "level": "easy",
+    "rationale": "List the four equally likely coin outcomes.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-g10-2022-q28": {
+    "level": "moderate",
+    "rationale": "Factor a difference of squares and retain the exclusions.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-g10-2022-q29": {
+    "level": "moderate",
+    "rationale": "Build the three sets and carry out the specified operations.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-g10-2022-q30": {
+    "level": "challenging",
+    "rationale": "Prove two cyclic identities from arbitrary arithmetic progression indices.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-g10-2022-q31": {
+    "level": "moderate",
+    "rationale": "Find the first term to common difference relation and form another ratio.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-g10-2022-q32": {
+    "level": "challenging",
+    "rationale": "Infer the unknown coefficients by matching a quadratic square.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-g10-2022-q33": {
+    "level": "challenging",
+    "rationale": "Find a factorization for symbolic coefficients and consider degeneracy.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-g10-2022-q34": {
+    "level": "moderate",
+    "rationale": "Connect the root difference to the sum and product of the roots.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-g10-2022-q35": {
+    "level": "moderate",
+    "rationale": "Construct the familiar proportional-area proof.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-g10-2022-q36": {
+    "level": "moderate",
+    "rationale": "Translate perpendicular flight paths into a right triangle.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-g10-2022-q37": {
+    "level": "moderate",
+    "rationale": "Calculate four midpoints and prove the parallelogram property.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-g10-2022-q38": {
+    "level": "challenging",
+    "rationale": "Use two angles with a common horizontal distance to isolate the tower height.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-g10-2022-q39": {
+    "level": "moderate",
+    "rationale": "Distinguish the open surface from the curved surface and base.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-g10-2022-q40": {
+    "level": "moderate",
+    "rationale": "Use the component dimensions in the composite-solid volume.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-g10-2022-q41": {
+    "level": "moderate",
+    "rationale": "Interpret a two-set overlap and count the requested events.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-g10-2022-q42": {
+    "level": "challenging",
+    "rationale": "Set up an intercept equation and retain admissible solutions.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-g10-2022-q43a": {
+    "level": "challenging",
+    "rationale": "Combine an inscribed-angle locus with a parallel locus for the altitude.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-g10-2022-q43b": {
+    "level": "moderate",
+    "rationale": "Construct the diameter circle and justify the two contacts.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-g10-2022-q44a": {
+    "level": "challenging",
+    "rationale": "Relate a shifted equation to a horizontal line on the starting graph.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-g10-2022-q44b": {
+    "level": "moderate",
+    "rationale": "Graph a quadratic and interpret the tangency to the axis.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2022-may-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-g10-2023-q01": {
+    "level": "moderate",
+    "rationale": "Form the union before counting ordered pairs.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 18
+    }
+  },
+  "tn-g10-2023-q02": {
+    "level": "moderate",
+    "rationale": "Recognize that a relation is any subset of a Cartesian product.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 18
+    }
+  },
+  "tn-g10-2023-q03": {
+    "level": "easy",
+    "rationale": "Iterate the supplied short recurrence.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 18
+    }
+  },
+  "tn-g10-2023-q04": {
+    "level": "moderate",
+    "rationale": "Explain what equally spaced indices do to an arithmetic progression.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 18
+    }
+  },
+  "tn-g10-2023-q05": {
+    "level": "moderate",
+    "rationale": "Invert the divisor and cancel under domain restrictions.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 19
+    }
+  },
+  "tn-g10-2023-q06": {
+    "level": "easy",
+    "rationale": "Recall the shape of a quadratic graph.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 19
+    }
+  },
+  "tn-g10-2023-q07": {
+    "level": "moderate",
+    "rationale": "Match the included angles to the corresponding sides.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 19
+    }
+  },
+  "tn-g10-2023-q08": {
+    "level": "easy",
+    "rationale": "Recall the tangent and radius property.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 20
+    }
+  },
+  "tn-g10-2023-q09": {
+    "level": "easy",
+    "rationale": "Recognize the undefined slope of a vertical line.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 20
+    }
+  },
+  "tn-g10-2023-q10": {
+    "level": "moderate",
+    "rationale": "Derive the trigonometric values from the given equality.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 20
+    }
+  },
+  "tn-g10-2023-q11": {
+    "level": "easy",
+    "rationale": "Apply Pythagoras to a cone cross-section.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 20
+    }
+  },
+  "tn-g10-2023-q12": {
+    "level": "moderate",
+    "rationale": "Choose consistent common dimensions before comparing the three volume formulas.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 20
+    }
+  },
+  "tn-g10-2023-q13": {
+    "level": "easy",
+    "rationale": "Recover sample size from a sum and mean.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 21
+    }
+  },
+  "tn-g10-2023-q14": {
+    "level": "easy",
+    "rationale": "Count the letters preceding the stated letter.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 21
+    }
+  },
+  "tn-g10-2023-q15": {
+    "level": "easy",
+    "rationale": "Read the two coordinate sets from the ordered pairs.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 21
+    }
+  },
+  "tn-g10-2023-q16": {
+    "level": "moderate",
+    "rationale": "Compose the given function with itself and solve.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 21
+    }
+  },
+  "tn-g10-2023-q17": {
+    "level": "moderate",
+    "rationale": "Set the middle squared term equal to the product of its neighbours.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 21
+    }
+  },
+  "tn-g10-2023-q18": {
+    "level": "moderate",
+    "rationale": "Factor the divisor and retain the original domain.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 22
+    }
+  },
+  "tn-g10-2023-q19": {
+    "level": "easy",
+    "rationale": "Use the discriminant to classify the roots.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 22
+    }
+  },
+  "tn-g10-2023-q20": {
+    "level": "moderate",
+    "rationale": "Split the base according to the angle-bisector ratio.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 22
+    }
+  },
+  "tn-g10-2023-q21": {
+    "level": "moderate",
+    "rationale": "Use coordinate differences to find the shortest distance and its direction if needed.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 23
+    }
+  },
+  "tn-g10-2023-q22": {
+    "level": "moderate",
+    "rationale": "Convert both equations to slopes and impose perpendicularity.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 23
+    }
+  },
+  "tn-g10-2023-q23": {
+    "level": "moderate",
+    "rationale": "Use a common denominator and the Pythagorean identity.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 23
+    }
+  },
+  "tn-g10-2023-q24": {
+    "level": "moderate",
+    "rationale": "Find the slant height and turn surface area into a length of canvas.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 23
+    }
+  },
+  "tn-g10-2023-q25": {
+    "level": "easy",
+    "rationale": "Cube the ratio of radii.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 23
+    }
+  },
+  "tn-g10-2023-q26": {
+    "level": "easy",
+    "rationale": "Read extreme values and use the range formulas.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 23
+    }
+  },
+  "tn-g10-2023-q27": {
+    "level": "moderate",
+    "rationale": "Use the given overlap with the union rule.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 24
+    }
+  },
+  "tn-g10-2023-q28": {
+    "level": "challenging",
+    "rationale": "Use prime exponents and distinguish the interpretation if the bases are arbitrary.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 24
+    }
+  },
+  "tn-g10-2023-q29": {
+    "level": "moderate",
+    "rationale": "Evaluate a function and represent the pairs in several ways.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 24
+    }
+  },
+  "tn-g10-2023-q30": {
+    "level": "challenging",
+    "rationale": "Build and solve an arithmetic sum balance on both sides of one house.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 25
+    }
+  },
+  "tn-g10-2023-q31": {
+    "level": "challenging",
+    "rationale": "Rewrite repeating digits as powers of ten and sum the resulting progression.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 25
+    }
+  },
+  "tn-g10-2023-q32": {
+    "level": "challenging",
+    "rationale": "Convert a chain of equalities into a linear system before solving it.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 25
+    }
+  },
+  "tn-g10-2023-q33": {
+    "level": "moderate",
+    "rationale": "Track matrix sizes and verify the transpose identity by computing both products.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 25
+    }
+  },
+  "tn-g10-2023-q34": {
+    "level": "challenging",
+    "rationale": "Build the similar triangles and eliminate the unknown horizontal distances.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 26
+    }
+  },
+  "tn-g10-2023-q35": {
+    "level": "moderate",
+    "rationale": "Give the standard construction and proof of the angle-bisector theorem.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 26
+    }
+  },
+  "tn-g10-2023-q36": {
+    "level": "moderate",
+    "rationale": "Use the ordered vertices in a coordinate area calculation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 26
+    }
+  },
+  "tn-g10-2023-q37": {
+    "level": "moderate",
+    "rationale": "Find an intersection and use its height to express the horizontal line.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 26
+    }
+  },
+  "tn-g10-2023-q38": {
+    "level": "moderate",
+    "rationale": "Interpret two opposite angles of depression and add the distances.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 26
+    }
+  },
+  "tn-g10-2023-q39": {
+    "level": "moderate",
+    "rationale": "Parameterize both dimensions by their ratio and solve the surface area equation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 27
+    }
+  },
+  "tn-g10-2023-q40": {
+    "level": "moderate",
+    "rationale": "Connect the per-person requirement to the dimensions of the tent.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 27
+    }
+  },
+  "tn-g10-2023-q41": {
+    "level": "moderate",
+    "rationale": "Enumerate ordered dice pairs for distinct event conditions.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 27
+    }
+  },
+  "tn-g10-2023-q42": {
+    "level": "moderate",
+    "rationale": "Build the sets, then compare both Cartesian-product expressions.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 27
+    }
+  },
+  "tn-g10-2023-q43a": {
+    "level": "moderate",
+    "rationale": "Construct two tangents with the diameter circle.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 28
+    }
+  },
+  "tn-g10-2023-q43b": {
+    "level": "challenging",
+    "rationale": "Locate the vertex using the angle-bisector ratio and an inscribed-angle construction.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 28
+    }
+  },
+  "tn-g10-2023-q44a": {
+    "level": "moderate",
+    "rationale": "Plot a proportional relationship and read it in both directions.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 28
+    }
+  },
+  "tn-g10-2023-q44b": {
+    "level": "challenging",
+    "rationale": "Use the supplied graph to solve a different level of the quadratic.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2023-mar-maths",
+      "pdfPage": 28
+    }
+  },
+  "tn-g10-2024-q01": {
+    "level": "easy",
+    "rationale": "Use the cardinality of a Cartesian product.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 18
+    }
+  },
+  "tn-g10-2024-q02": {
+    "level": "easy",
+    "rationale": "Use equality of cardinalities under a bijection.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 18
+    }
+  },
+  "tn-g10-2024-q03": {
+    "level": "easy",
+    "rationale": "Find the least common multiple of familiar integers.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 18
+    }
+  },
+  "tn-g10-2024-q04": {
+    "level": "moderate",
+    "rationale": "Recognize that a central arithmetic term is the mean of the terms.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 18
+    }
+  },
+  "tn-g10-2024-q05": {
+    "level": "moderate",
+    "rationale": "Recognize the missing middle term of a square.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 18
+    }
+  },
+  "tn-g10-2024-q06": {
+    "level": "easy",
+    "rationale": "Recall the straight-line graph of a linear equation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 19
+    }
+  },
+  "tn-g10-2024-q07": {
+    "level": "moderate",
+    "rationale": "Translate the parallel lines into a ratio of side segments.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 19
+    }
+  },
+  "tn-g10-2024-q08": {
+    "level": "easy",
+    "rationale": "Recall the number of tangents from an exterior point.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 19
+    }
+  },
+  "tn-g10-2024-q09": {
+    "level": "easy",
+    "rationale": "Read a horizontal base and vertical height from coordinates.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 19
+    }
+  },
+  "tn-g10-2024-q10": {
+    "level": "moderate",
+    "rationale": "Eliminate the angle with the secant and tangent identity.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 20
+    }
+  },
+  "tn-g10-2024-q11": {
+    "level": "easy",
+    "rationale": "Convert a diameter to a radius and use cylinder surface area.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 20
+    }
+  },
+  "tn-g10-2024-q12": {
+    "level": "moderate",
+    "rationale": "Choose common dimensions and compare three different volume formulas.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 20
+    }
+  },
+  "tn-g10-2024-q13": {
+    "level": "easy",
+    "rationale": "Apply the probability bounds.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 20
+    }
+  },
+  "tn-g10-2024-q14": {
+    "level": "easy",
+    "rationale": "Use complementary probabilities.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 21
+    }
+  },
+  "tn-g10-2024-q15": {
+    "level": "easy",
+    "rationale": "Recover the coordinate sets from a Cartesian product.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 21
+    }
+  },
+  "tn-g10-2024-q16": {
+    "level": "moderate",
+    "rationale": "Compose in both orders and equate the resulting expressions.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 21
+    }
+  },
+  "tn-g10-2024-q17": {
+    "level": "challenging",
+    "rationale": "Use prime factorization to restrict two unknown integer bases and exponents.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 21
+    }
+  },
+  "tn-g10-2024-q18": {
+    "level": "easy",
+    "rationale": "Cancel factors and combine monomial exponents.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 21
+    }
+  },
+  "tn-g10-2024-q19": {
+    "level": "easy",
+    "rationale": "Read the sum and product directly from the quadratic coefficients.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 22
+    }
+  },
+  "tn-g10-2024-q20": {
+    "level": "easy",
+    "rationale": "Use Pythagoras for perpendicular displacements.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 22
+    }
+  },
+  "tn-g10-2024-q21": {
+    "level": "moderate",
+    "rationale": "Translate collinearity to an equation and solve with the second constraint.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 22
+    }
+  },
+  "tn-g10-2024-q22": {
+    "level": "easy",
+    "rationale": "Apply point-slope form directly.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 22
+    }
+  },
+  "tn-g10-2024-q23": {
+    "level": "challenging",
+    "rationale": "Rationalize the radicand and account for the square root sign.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 22
+    }
+  },
+  "tn-g10-2024-q24": {
+    "level": "easy",
+    "rationale": "Relate total hemisphere area to the circular base area.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 23
+    }
+  },
+  "tn-g10-2024-q25": {
+    "level": "easy",
+    "rationale": "Multiply the given base area by height.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 23
+    }
+  },
+  "tn-g10-2024-q26": {
+    "level": "easy",
+    "rationale": "Read both extremes and use the range formulas.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 23
+    }
+  },
+  "tn-g10-2024-q27": {
+    "level": "moderate",
+    "rationale": "Identify the two possible extra weekdays in a leap year.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 23
+    }
+  },
+  "tn-g10-2024-q28": {
+    "level": "easy",
+    "rationale": "Apply Euclidean division or use primality to find the HCF.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 23
+    }
+  },
+  "tn-g10-2024-q29": {
+    "level": "moderate",
+    "rationale": "Build the sets and check distributivity with ordered pairs.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 23
+    }
+  },
+  "tn-g10-2024-q30": {
+    "level": "moderate",
+    "rationale": "Evaluate the function and translate it into several representations.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 24
+    }
+  },
+  "tn-g10-2024-q31": {
+    "level": "moderate",
+    "rationale": "Express a partial cube sum as a difference of two standard sums.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 24
+    }
+  },
+  "tn-g10-2024-q32": {
+    "level": "challenging",
+    "rationale": "Reconstruct the square root polynomial by coefficient comparison.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 24
+    }
+  },
+  "tn-g10-2024-q33": {
+    "level": "moderate",
+    "rationale": "Compute the matrix square and combine corresponding entries.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 24
+    }
+  },
+  "tn-g10-2024-q34": {
+    "level": "moderate",
+    "rationale": "Give the familiar area argument for the proportionality theorem.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 24
+    }
+  },
+  "tn-g10-2024-q35": {
+    "level": "moderate",
+    "rationale": "Use ordered vertices and interpret the orientation of the area sum.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 25
+    }
+  },
+  "tn-g10-2024-q36": {
+    "level": "moderate",
+    "rationale": "Find the midpoint and perpendicular slope, then construct the equation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 25
+    }
+  },
+  "tn-g10-2024-q37": {
+    "level": "moderate",
+    "rationale": "Relate the two elevation angles to distances on opposite sides.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 25
+    }
+  },
+  "tn-g10-2024-q38": {
+    "level": "easy",
+    "rationale": "Substitute the dimensions in the frustum volume formula.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 25
+    }
+  },
+  "tn-g10-2024-q39": {
+    "level": "moderate",
+    "rationale": "Combine cone and hemisphere volumes and compare with a cylinder.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 25
+    }
+  },
+  "tn-g10-2024-q40": {
+    "level": "moderate",
+    "rationale": "Compute the mean, standard deviation and relative variation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 26
+    }
+  },
+  "tn-g10-2024-q41": {
+    "level": "moderate",
+    "rationale": "Count the intersection as well as both dice events.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 26
+    }
+  },
+  "tn-g10-2024-q42": {
+    "level": "challenging",
+    "rationale": "Express repeating-digit terms as powers of ten and sum them.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 26
+    }
+  },
+  "tn-g10-2024-q43a": {
+    "level": "challenging",
+    "rationale": "Intersect the inscribed-angle locus with a circle for the median.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 26
+    }
+  },
+  "tn-g10-2024-q43b": {
+    "level": "moderate",
+    "rationale": "Construct tangents and justify the right angles at the contacts.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 26
+    }
+  },
+  "tn-g10-2024-q44a": {
+    "level": "challenging",
+    "rationale": "Recast the requested equation as a line intersecting the plotted parabola.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 27
+    }
+  },
+  "tn-g10-2024-q44b": {
+    "level": "moderate",
+    "rationale": "Select factor pairs, plot the positive branch and read both coordinates.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2024-mar-maths",
+      "pdfPage": 27
+    }
+  },
+  "tn-g10-2025-q01": {
+    "level": "easy",
+    "rationale": "Square the primes in the specified finite domain.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-g10-2025-q02": {
+    "level": "moderate",
+    "rationale": "Use independent output choices for each element of the domain.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-g10-2025-q03": {
+    "level": "easy",
+    "rationale": "Check the remainder bound in Euclidean division.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-g10-2025-q04": {
+    "level": "moderate",
+    "rationale": "Turn the relation between two terms into the requested later term.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-g10-2025-q05": {
+    "level": "moderate",
+    "rationale": "Use the factor condition to determine the unknown coefficient.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-g10-2025-q06": {
+    "level": "easy",
+    "rationale": "Recall how transpose exchanges rows and columns.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-g10-2025-q07": {
+    "level": "easy",
+    "rationale": "Recall where a tangent meets a perpendicular radius.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-g10-2025-q08": {
+    "level": "easy",
+    "rationale": "Reuse the slope of the parallel line through the origin.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-g10-2025-q09": {
+    "level": "moderate",
+    "rationale": "Find the given line slope and take its negative reciprocal.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-g10-2025-q10": {
+    "level": "easy",
+    "rationale": "Identify the standard angle from its tangent ratio.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-g10-2025-q11": {
+    "level": "moderate",
+    "rationale": "Find slant height before applying the cone area formula.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-g10-2025-q12": {
+    "level": "moderate",
+    "rationale": "Identify the binding dimension for the largest enclosed sphere.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-g10-2025-q13": {
+    "level": "moderate",
+    "rationale": "Check several statistical claims against the relevant definitions.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-g10-2025-q14": {
+    "level": "easy",
+    "rationale": "Count the eligible notes and total notes.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-g10-2025-q15": {
+    "level": "easy",
+    "rationale": "List the primes and form the pairs.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-g10-2025-q16": {
+    "level": "moderate",
+    "rationale": "Perform two substitutions in the two different composition orders.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-g10-2025-q17": {
+    "level": "easy",
+    "rationale": "Read complete rows and any remainder from division.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-g10-2025-q18": {
+    "level": "moderate",
+    "rationale": "Reverse a denominator and factor the difference of cubes.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-g10-2025-q19": {
+    "level": "moderate",
+    "rationale": "Compute two ordered matrix products and compare.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-g10-2025-q20": {
+    "level": "easy",
+    "rationale": "Read the diagram and substitute into the angle-bisector ratio.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-g10-2025-q21": {
+    "level": "easy",
+    "rationale": "Use the supplied slope and solve one linear equation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-g10-2025-q22": {
+    "level": "moderate",
+    "rationale": "Read both slopes and test their product.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-g10-2025-q23": {
+    "level": "moderate",
+    "rationale": "Transfer the depression angle to the ground triangle.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-g10-2025-q24": {
+    "level": "easy",
+    "rationale": "Cube the ratio of radii.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-g10-2025-q25": {
+    "level": "easy",
+    "rationale": "Use the frustum curved area formula with the given slant height.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-g10-2025-q26": {
+    "level": "easy",
+    "rationale": "Read the minimum and maximum values from the distribution.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-g10-2025-q27": {
+    "level": "easy",
+    "rationale": "Count the requested subset of flowers.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-g10-2025-q28": {
+    "level": "moderate",
+    "rationale": "Simplify radicals to recognize the shared arithmetic difference.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-g10-2025-q29": {
+    "level": "moderate",
+    "rationale": "Build the sets and carry out the specified operations.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-g10-2025-q30": {
+    "level": "moderate",
+    "rationale": "Evaluate the function and show it in several representations.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-g10-2025-q31": {
+    "level": "moderate",
+    "rationale": "Factor the integer and associate exponents with ascending primes.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-g10-2025-q32": {
+    "level": "moderate",
+    "rationale": "Subtract two standard square sums to handle the lower bound.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-g10-2025-q33": {
+    "level": "moderate",
+    "rationale": "Track matrix dimensions and compute both transpose products.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-g10-2025-q34": {
+    "level": "moderate",
+    "rationale": "Give the standard angle-bisector proof and its construction.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-g10-2025-q35": {
+    "level": "challenging",
+    "rationale": "Handle the absolute value of the signed area to find all admissible ordinates.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-g10-2025-q36": {
+    "level": "challenging",
+    "rationale": "Use the sum of intercepts to reduce the equation and enforce positivity.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-g10-2025-q37": {
+    "level": "moderate",
+    "rationale": "Factor both cubic expressions and use the Pythagorean identity.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-g10-2025-q38": {
+    "level": "moderate",
+    "rationale": "Break the composite solid into a cylinder and cones using the stated dimensions.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-g10-2025-q39": {
+    "level": "easy",
+    "rationale": "Compare the volumes by cubing the ratio of radii.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-g10-2025-q40": {
+    "level": "moderate",
+    "rationale": "Convert totals to means before comparing relative variability.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-g10-2025-q41": {
+    "level": "easy",
+    "rationale": "Count the requested outcomes in a single draw.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-g10-2025-q42": {
+    "level": "moderate",
+    "rationale": "Expand or use a sum-of-squares argument to classify real roots.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-g10-2025-q43a": {
+    "level": "challenging",
+    "rationale": "Combine a side ratio with an inscribed-angle locus.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 93
+    }
+  },
+  "tn-g10-2025-q43b": {
+    "level": "moderate",
+    "rationale": "Construct tangents from an external point and obtain their lengths.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 93
+    }
+  },
+  "tn-g10-2025-q44a": {
+    "level": "moderate",
+    "rationale": "Graph a quadratic and interpret both real intercepts.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 93
+    }
+  },
+  "tn-g10-2025-q44b": {
+    "level": "moderate",
+    "rationale": "Model linear variation and use the graph for the requested readings.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2025-mar-maths",
+      "pdfPage": 93
+    }
+  },
+  "tn-g10-2026-q01": {
+    "level": "easy",
+    "rationale": "Use equality of input and output under the identity function.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 78
+    }
+  },
+  "tn-g10-2026-q02": {
+    "level": "moderate",
+    "rationale": "Simplify the polynomial to identify the parity.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 78
+    }
+  },
+  "tn-g10-2026-q03": {
+    "level": "moderate",
+    "rationale": "Find the HCF and use the given linear relation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 78
+    }
+  },
+  "tn-g10-2026-q04": {
+    "level": "moderate",
+    "rationale": "Combine a cube-sum formula with an arithmetic sum.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 78
+    }
+  },
+  "tn-g10-2026-q05": {
+    "level": "moderate",
+    "rationale": "Back-substitute through a triangular linear system.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 79
+    }
+  },
+  "tn-g10-2026-q06": {
+    "level": "easy",
+    "rationale": "Exchange rows and columns to read transpose dimensions.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 79
+    }
+  },
+  "tn-g10-2026-q07": {
+    "level": "moderate",
+    "rationale": "Form the right triangle using the difference between pole heights.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 79
+    }
+  },
+  "tn-g10-2026-q08": {
+    "level": "easy",
+    "rationale": "Eliminate a variable by adding the two equations.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 80
+    }
+  },
+  "tn-g10-2026-q09": {
+    "level": "easy",
+    "rationale": "Recognize the vertical line with fixed x-coordinate.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 80
+    }
+  },
+  "tn-g10-2026-q10": {
+    "level": "moderate",
+    "rationale": "Square the sum and remove the cross term using the reciprocal identity.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 80
+    }
+  },
+  "tn-g10-2026-q11": {
+    "level": "moderate",
+    "rationale": "Conserve volume and equate sphere and cone formulas.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 80
+    }
+  },
+  "tn-g10-2026-q12": {
+    "level": "moderate",
+    "rationale": "Apply cubic scaling to the eight equal spheres.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 81
+    }
+  },
+  "tn-g10-2026-q13": {
+    "level": "easy",
+    "rationale": "Substitute the three supplied aggregates into the standard deviation formula.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 81
+    }
+  },
+  "tn-g10-2026-q14": {
+    "level": "easy",
+    "rationale": "Divide the red count by the total of three counts.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 81
+    }
+  },
+  "tn-g10-2026-q15": {
+    "level": "easy",
+    "rationale": "Evaluate a simple rule and list domain and range.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 82
+    }
+  },
+  "tn-g10-2026-q16": {
+    "level": "easy",
+    "rationale": "Check whether every input occurs in the ordered pairs.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 82
+    }
+  },
+  "tn-g10-2026-q17": {
+    "level": "easy",
+    "rationale": "Find the least nonnegative remainder and check positivity.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 82
+    }
+  },
+  "tn-g10-2026-q18": {
+    "level": "easy",
+    "rationale": "Use the convergent geometric sum with its common ratio.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 82
+    }
+  },
+  "tn-g10-2026-q19": {
+    "level": "moderate",
+    "rationale": "Factor and cancel while retaining the exclusion.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 82
+    }
+  },
+  "tn-g10-2026-q20": {
+    "level": "moderate",
+    "rationale": "Translate the reciprocal relation into a quadratic and check both roots.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 82
+    }
+  },
+  "tn-g10-2026-q21": {
+    "level": "easy",
+    "rationale": "Apply the supplied entry rule throughout the matrix.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 82
+    }
+  },
+  "tn-g10-2026-q22": {
+    "level": "moderate",
+    "rationale": "Compare side ratios and invoke the converse proportionality theorem.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-g10-2026-q23": {
+    "level": "easy",
+    "rationale": "Recognize a zero denominator in the slope.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-g10-2026-q24": {
+    "level": "easy",
+    "rationale": "Substitute the intercepts in the intercept form.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-g10-2026-q25": {
+    "level": "challenging",
+    "rationale": "Rationalize and track the sign of the square-root expression.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-g10-2026-q26": {
+    "level": "moderate",
+    "rationale": "Apply standard natural-number sums inside the variance formula.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-g10-2026-q27": {
+    "level": "easy",
+    "rationale": "Use the product of independent die and coin events.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-g10-2026-q28": {
+    "level": "moderate",
+    "rationale": "Identify the diameter restriction and compare cube and sphere volume.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-g10-2026-q29": {
+    "level": "moderate",
+    "rationale": "Build the sets and check intersection distributivity by ordered pairs.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-g10-2026-q30": {
+    "level": "moderate",
+    "rationale": "Trace nested compositions in both associations.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-g10-2026-q31": {
+    "level": "moderate",
+    "rationale": "Find the first and last multiples and count the arithmetic progression.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-g10-2026-q32": {
+    "level": "challenging",
+    "rationale": "Express repeating-digit terms via a geometric sum and simplify.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-g10-2026-q33": {
+    "level": "moderate",
+    "rationale": "Track matrix dimensions and compute both transpose products.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-g10-2026-q34": {
+    "level": "challenging",
+    "rationale": "Prove concurrence using an intersection of angle bisectors and equidistance.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-g10-2026-q35": {
+    "level": "moderate",
+    "rationale": "Apply coordinate area with the supplied vertex order.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-g10-2026-q36": {
+    "level": "moderate",
+    "rationale": "Find a side slope, use perpendicularity and write the altitude equation.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-g10-2026-q37": {
+    "level": "moderate",
+    "rationale": "Combine the two distances from opposite sides of the lighthouse.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-g10-2026-q38": {
+    "level": "moderate",
+    "rationale": "Unroll the roller surface and multiply by the number of turns.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-g10-2026-q39": {
+    "level": "challenging",
+    "rationale": "Conserve volume using the difference of two spheres and solve for thickness or inner diameter.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-g10-2026-q40": {
+    "level": "moderate",
+    "rationale": "Compute mean and standard deviation and convert their ratio to a percentage.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-g10-2026-q41": {
+    "level": "moderate",
+    "rationale": "Count the overlap before adding the dice events.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-g10-2026-q42": {
+    "level": "moderate",
+    "rationale": "Build symmetric expressions for the reciprocal-square roots.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-g10-2026-q43a": {
+    "level": "moderate",
+    "rationale": "Use rays and parallel lines to construct the requested scale factor.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-g10-2026-q43b": {
+    "level": "moderate",
+    "rationale": "Construct tangents and justify the right angles at the contacts.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-g10-2026-q44a": {
+    "level": "moderate",
+    "rationale": "Graph the quadratic and explain the repeated root at the vertex.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-g10-2026-q44b": {
+    "level": "moderate",
+    "rationale": "Plot a linear variation and use it to read values in both directions.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-mar-maths",
+      "pdfPage": 87
+    }
+  }
+}
