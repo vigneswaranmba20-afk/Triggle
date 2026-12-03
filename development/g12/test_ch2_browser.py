@@ -134,7 +134,7 @@ def run(build, shots):
                 for lang in ('en', 'ta'):
                     for route, endpoint in (
                         ('g12-ch2-ex2.2-q2-i', 'C'), ('g12-ch2-ex2.2-q2-ii', 'E'),
-                        ('g12-ch2-ex2.9-q3', '(1, 1)'),
+                        ('g12-ch2-ex2.5-q8', 'z+iz'), ('g12-ch2-ex2.9-q3', '(1, 1)'),
                     ):
                         p.goto(f'{url}?lang={lang}#{route}')
                         expect(p.locator('main')).to_have_attribute('data-route', route)
