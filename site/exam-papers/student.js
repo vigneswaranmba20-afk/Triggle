@@ -13,7 +13,8 @@ const catalogue = {
   failed: new Set(),
 };
 const positions = new Map();
-const isGrade12 = () => route.grade === '12' && route.mode === 'public';
+const publicExam = document.documentElement.dataset.examMode === 'public';
+const isGrade12 = () => publicExam && route.grade === '12' && route.mode === 'public';
 const chapterLimit = () => isGrade12() ? 12 : 8;
 const validChapter = id => /^(?:[1-9]|1[0-2])$/.test(id) && Number(id) <= chapterLimit();
 const examClass = () => isGrade12() ? t.class12 : t.class10;
@@ -104,8 +105,8 @@ function readRoute(url = location.href) {
   return {
     lang: Object.hasOwn(copy, params.get('lang')) ? params.get('lang') : '',
     grade: params.get('class') || '10',
-    mode: params.get('mode') || '',
-    view: params.get('view') || (hash === '#epIntelligence' || legacyPractice.includes(hash.slice(1)) ? 'chapters' : 'papers'),
+    mode: params.get('mode') || (publicExam && params.get('class') === '12' ? 'public' : ''),
+    view: params.get('view') || (params.get('chapter') || hash === '#epIntelligence' || legacyPractice.includes(hash.slice(1)) ? 'chapters' : 'papers'),
     chapter: params.get('chapter') || '',
     paper: params.get('paper') || '',
     question: params.get('question') || (legacyPractice.includes(hash.slice(1)) ? hash.slice(1) : ''),
@@ -195,6 +196,10 @@ const ordered = (rows, newest = false) => [...rows].sort((a, b) => (newest ? b.y
   questionOrder.compare(a.number, b.number));
 const related = () => catalogue.practice?.index.practice || [];
 const practiceChapter = item => officialQuestions().find(q => q.id === item.references[0])?.chapter;
+function chapterTitle(chapter) {
+  const curriculum = window.TRIGGLE_CURRICULUM?.grades.find(row => row.grade === Number(route.grade));
+  return curriculum?.chapters.find(record => Number(record.number) === chapter.id)?.title[lang] || chapter[lang];
+}
 const selectedChapter = id => catalogue.practice?.index.chapters.find(c => String(c.id) === String(id));
 const selectedPaper = id => catalogue.papers?.find(p => paperId(p) === String(id) || String(p.year) === String(id));
 const paperState = paper => ({ paper: paperId(paper) });
@@ -211,9 +216,14 @@ const chapterResults = chapter => inChapter(chapter).filter(q =>
     questionOrder.compare(a.number, b.number) || a.id.localeCompare(b.id));
 const options = () => lang === 'ta' ? ['அ', 'ஆ', 'இ', 'ஈ'] : ['a', 'b', 'c', 'd'];
 
-function title(label) {
-  $('epHeading').textContent = label;
-  document.title = `${label} — Samacheer Maths`;
+function title(label, chapterNumber) {
+  const heading = $('epHeading');
+  heading.replaceChildren(label);
+  if (chapterNumber) {
+    const number = el('span', t.chapter(chapterNumber), 'ep-chapter-label');
+    heading.prepend(number, ' ');
+  }
+  document.title = `${chapterNumber ? t.chapter(chapterNumber) + ' · ' : ''}${label} — Samacheer Maths`;
 }
 
 function renderShell(crumbs = []) {
@@ -230,8 +240,8 @@ function renderShell(crumbs = []) {
     $(id).classList.toggle('active', lang === locale);
   }
   const foot = $('epTabG12');
-  foot.textContent = t.class12Access;
-  foot.href = href({ class: '12' });
+  foot.textContent = publicExam ? t.class12 : t.class12Access;
+  foot.href = href({ class: '12', mode: publicExam ? 'public' : '' });
   foot.dataset.examRoute = '';
   foot.hidden = route.grade === '12' || nativeApp;
 
@@ -244,7 +254,7 @@ function renderShell(crumbs = []) {
     (route.view === 'chapters' ? chapterLink : paperLink).setAttribute('aria-current', 'true');
   }
   nav.replaceChildren(paperLink, chapterLink);
-  if (!nativeApp && !nav.hidden) {
+  if (publicExam && !nativeApp && !nav.hidden) {
     const destination = isGrade12() ? { lang } : { lang, class: '12', mode: 'public' };
     const gradeLink = link(isGrade12() ? t.g12.other : t.g12.entry, '?' + new URLSearchParams(destination), 'ep-pathway');
     gradeLink.id = 'epSwitchExamClass';
@@ -269,8 +279,8 @@ function renderShell(crumbs = []) {
   $('epCrumbs').replaceChildren(list);
 }
 
-function setPage(label, body, crumbs = [[route.grade === '12' ? t.class12 : t.class10]]) {
-  title(label);
+function setPage(label, body, crumbs = [[route.grade === '12' ? t.class12 : t.class10]], chapterNumber) {
+  title(label, chapterNumber);
   renderShell(crumbs);
   formulaObserver.disconnect();
   previewObserver.disconnect();
@@ -374,7 +384,9 @@ function questionList(rows, chapter, paper) {
     const preview = el('span', task, 'ep-preview');
     if (prompt?.notation?.length) preview.dataset.pendingPreview = '';
     const session = (paper || selectedPaper(q.year)).session[lang];
-    const status = hasWorked(q) ? t.worked : prompt?.[lang] ? t.noSolution : t.pdfOnly;
+    const status = hasWorked(q)
+      ? (q.answerStatus === 'published_conditional' ? t.g12.conditionalWorked : t.worked)
+      : prompt?.[lang] ? t.noSolution : t.pdfOnly;
     const metadata = [session, t.question(q.number), t.marks(q.marks),
       isGrade12() ? t.g12.requirement[q.requirement] : '', status].filter(Boolean).join(' · ');
     anchor.setAttribute('aria-label', `${task} · ${metadata}`);
@@ -437,24 +449,30 @@ function chaptersPage() {
     const badge = isGrade12() ? icon(chapter.icon) : icon(`g10-ch${chapter.id}`, true);
     badge.classList.add('ver-emblem');
     card.append(badge, el('span', t.chapter(chapter.id), 'discover-chapter-number'),
-      el('strong', chapter[lang]), el('span', t.totals(total, worked), 'discover-chapter-meta'));
+      el('strong', chapterTitle(chapter)), el('span', t.totals(total, worked), 'discover-chapter-meta'));
     grid.append(card);
   }
   setPage(t.chapters, isGrade12() ? [el('p', t.g12.relatedBasis, 'ep-muted'), grid] : [grid]);
 }
 
-function chapterFilters(chapter) {
+function chapterFilters(chapter, rows) {
   const box = el('div', null, 'ep-filters');
   const marks = el('nav', null, 'ep-mark-filters');
-  marks.setAttribute('aria-label', t.byMarks);
+  const marksLabel = el('span', t.marksLabel, 'ep-filter-label');
+  marksLabel.id = 'epMarksLabel';
+  marks.setAttribute('aria-labelledby', marksLabel.id);
+  marks.append(marksLabel);
   const values = [...new Set(inChapter(chapter).map(q => q.marks))].sort((a, b) => a - b);
   for (const mark of ['', ...values]) {
     const anchor = internal(mark ? t.marks(mark) : t.all, chapterState(chapter, { year: route.year, marks: mark }), 'ep-filter-link');
     anchor.dataset.filterMarks = String(mark);
-    if (String(mark) === route.marks) anchor.setAttribute('aria-current', 'true');
+    if (String(mark) === route.marks) {
+      anchor.setAttribute('aria-current', 'true');
+      anchor.prepend(icon('check'));
+    }
     marks.append(anchor);
   }
-  const yearLabel = el('label', t.year, 'ep-year-label');
+  const yearLabel = el('label', t.year, 'ep-filter-label');
   const year = el('select');
   year.id = 'epYear';
   yearLabel.htmlFor = year.id;
@@ -463,15 +481,19 @@ function chapterFilters(chapter) {
     year.add(new Option(String(value), String(value)));
   }
   if (route.year && ![...year.options].some(option => option.value === route.year)) {
-    year.add(new Option(route.year, route.year));
+    const unavailable = new Option(route.year, route.year);
+    unavailable.disabled = true;
+    year.add(unavailable);
   }
   year.value = route.year;
   year.addEventListener('change', () => {
     navigate(internal('', chapterState(chapter, { marks: route.marks, year: year.value })), 'epYear');
   });
   const years = el('div', null, 'ep-year-filter');
-  years.append(yearLabel, year);
-  if (route.year || route.marks) years.append(internal(t.clearFilters, chapterState(chapter), 'ep-text-link'));
+  const selectShell = el('span', null, 'ep-year-select');
+  selectShell.append(year);
+  years.append(yearLabel, selectShell);
+  if (rows.length && (route.year || route.marks)) years.append(internal(t.clearFilters, chapterState(chapter), 'ep-text-link'));
   box.append(marks, years);
   return box;
 }
@@ -480,10 +502,16 @@ function chapterPage(chapter) {
   const rows = chapterResults(chapter);
   const all = inChapter(chapter);
   const extra = route.year || route.marks ? [] : related().filter(item => practiceChapter(item) === chapter.id && item.question[lang]);
-  const body = [el('p', isGrade12() ? t.g12.count(all.length, chapter.tasks, all.filter(hasWorked).length)
-    : t.totals(all.length, all.filter(hasWorked).length), 'ep-chapter-count'), chapterFilters(chapter)];
+  const summary = route.year || route.marks ? t.results(rows.length)
+    : isGrade12() ? t.g12.count(all.length, chapter.tasks, all.filter(hasWorked).length)
+      : t.totals(all.length, all.filter(hasWorked).length);
+  const body = [el('p', summary, 'ep-chapter-count'), chapterFilters(chapter, rows)];
   if (isGrade12()) body.splice(1, 0, el('p', t.g12.relatedBasis, 'ep-muted'));
-  if (!rows.length) body.push(message(t.empty));
+  if (!rows.length) {
+    const empty = message(t.empty);
+    if (route.year || route.marks) empty.append(internal(t.clearFilters, chapterState(chapter), 'ep-text-link'));
+    body.push(empty);
+  }
   for (const mark of new Set(rows.map(q => q.marks))) {
     const group = rows.filter(q => q.marks === mark);
     const block = titled('section', t.marks(mark), questionList(group, chapter));
@@ -503,7 +531,8 @@ function chapterPage(chapter) {
     }
     body.push(titled('section', t.related, el('p', t.relatedIntro), list));
   }
-  setPage(chapter[lang], body, [[examClass()], [t.allChapters, chapterState()]]);
+  const title = chapterTitle(chapter);
+  setPage(title, body, [[examClass()], [t.allChapters, chapterState()], [t.chapter(chapter.id)]], chapter.id);
 }
 
 function promptBody(prompt, cls) {
@@ -672,7 +701,8 @@ function questionPage(q, paper, chapter) {
       hint.append(el('summary', t.hint), el('p', prompt.hint[lang]));
       const solution = catalogue.practice.index.solutions[q.id];
       const isDraft = Boolean(resources.get('g12/manifest')?.draftPreview);
-      lesson.append(el('p', isDraft ? t.g12.draft : t.g12.verifiedNote, 'ep-muted'), hint);
+      const status = isDraft ? t.g12.draft : solution.conditional ? t.g12.conditionalNote : t.g12.verifiedNote;
+      lesson.append(el('p', status, 'ep-muted'), hint);
       if (solution.conditional) lesson.append(el('p', t.g12.conditional, 'ep-muted'));
       lesson.append(...solutionPanel(solution));
     }
@@ -953,5 +983,12 @@ for (const [id, locale] of [['epLangEn', 'en'], ['epLangTa', 'ta']]) {
 }
 
 if (nativeApp) location.replace('../index.html');
-else load();
+else {
+  if (isGrade12() && !new URLSearchParams(location.search).get('mode')) {
+    const canonical = new URL(location.href);
+    canonical.searchParams.set('mode', 'public');
+    history.replaceState(history.state, '', canonical);
+  }
+  load();
+}
 })();

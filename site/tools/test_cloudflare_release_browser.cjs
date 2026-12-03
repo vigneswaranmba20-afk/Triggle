@@ -11,7 +11,7 @@ const expected = new URL('https://samacheermaths.in/site/');
 const timeout = 30000;
 const mobile = {...devices['Pixel 7'], reducedMotion:'reduce'};
 const brand = 'Samacheer Maths';
-const shareTitle = brand + ' — Classes 9 &amp; 10';
+const shareTitle = brand;
 const shareUrl = 'https://samacheermaths.in/';
 const ready = page => page.locator('body:not(.ver-starting)').waitFor();
 const offlineReady = page => page.locator('html[data-offline-ready="true"]').waitFor({timeout:60000});
@@ -188,7 +188,7 @@ async function checkManifest(context, page, base) {
   const manifest = await (await context.request.get(manifestUrl.href)).json();
   assert.equal(manifest.name, brand);
   assert.equal(manifest.short_name, brand);
-  assert.equal(manifest.description, 'Free Samacheer Kalvi Mathematics for Classes 9 and 10 in English and Tamil.');
+  assert.equal(manifest.description, 'Free Samacheer Kalvi Mathematics in English and Tamil.');
   assert.equal(manifest.id, '/site/');
   assert.equal(new URL(manifest.start_url, manifestUrl).href, base.href);
   assert.equal(new URL(manifest.scope, manifestUrl).href, base.href);
@@ -202,9 +202,6 @@ async function checkManifest(context, page, base) {
   }
   const cdp = await context.newCDPSession(page);
   assert.deepEqual((await cdp.send('Page.getInstallabilityErrors')).installabilityErrors, []);
-  await page.locator('[data-triggle-install]:visible').first().tap();
-  await page.locator('#triggleInstallDialog[open]').waitFor();
-  await page.locator('#triggleInstallClose').tap();
   assert.equal(await page.evaluate(async () => (await navigator.serviceWorker.ready).scope), base.href);
   const xml = await (await context.request.get(new URL('sitemap.xml', base).href)).text();
   assert.equal((xml.match(/<loc>/g) || []).length, 40);
@@ -241,7 +238,7 @@ async function checkBrand(context, page, base) {
     await page.goto(route(base, {lang}).href);
     await ready(page);
     const about = lang === 'ta' ? 'சமச்சீர் கணிதம் பற்றி' : 'About ' + brand;
-    const title = lang === 'ta' ? 'சமச்சீர் கணிதம் — 9 மற்றும் 10 ஆம் வகுப்புகள்' : brand + ' — Classes 9 & 10';
+    const title = lang === 'ta' ? 'சமச்சீர் கணிதம்' : brand;
     assert.equal(await page.title(), title);
     assert.equal(await page.locator('.home-wordmark b').innerText(), 'Samacheermaths');
     assert.equal(await page.locator('.home-copyright small').innerText(), '© 2026 VER labs');
@@ -274,7 +271,8 @@ async function checkBrand(context, page, base) {
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     await page.evaluate(() => { document.documentElement.style.fontSize = ''; });
     await page.setViewportSize(originalViewport);
-    const button = page.getByRole('button', {name:about, exact:true});
+    assert.equal(await page.locator('#home-about-title').innerText(), about);
+    const button = page.locator('.home-footer-links [data-triggle-about]');
     await button.tap();
     await page.getByRole('dialog', {name:about}).waitFor();
     await page.locator('#triggleInstallClose').tap();

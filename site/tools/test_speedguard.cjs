@@ -46,7 +46,7 @@ async function checkBuild(root) {
     const home = html.match(new RegExp('<template id="startup-'+language+'">([\\s\\S]*?)</template>'))?.[1];
     assert(home, 'Missing prepainted home for '+language);
     assert.deepEqual([...home.matchAll(/<section class="([^"]+)"/g)].map(match=>match[1]),
-      ['discover-home-classes','home-exam-section','home-video-showcase']);
+      ['discover-home-classes','home-exam-section','home-about']);
     assert.doesNotMatch(home,/discover-home-recent|discover-resume-card|discover-no-recent/);
   }
   assert.equal(Object.keys(release.chapters).length,17);
@@ -129,11 +129,13 @@ async function browserChecks(root, release) {
     assert(!homeCache.paths.some(file=>/student-(?:lesson|g(?:9|10))\./.test(file)),JSON.stringify(homeCache));
 
     const opener = page.locator('#discoveryView [data-triggle-install]');
-    await opener.click();
-    assert.match(await page.locator('#triggleInstallHelp').innerText(),/Add to Home screen/);
+    const details = page.locator('#discoveryView [data-triggle-about]');
+    assert(await opener.isHidden());
+    await details.click();
+    assert.match(await page.locator('#triggleAboutOffline').innerText(),/Downloaded lessons/);
     assert(await page.locator('#triggleNativeInstall').isHidden());
     await page.keyboard.press('Escape');
-    assert(await opener.evaluate(el=>document.activeElement===el));
+    assert(await details.evaluate(el=>document.activeElement===el));
     const evidence = process.env.TRIGGLE_SPEEDGUARD_EVIDENCE;
     const photo = file => evidence?page.screenshot({path:path.join(evidence,file)}):Promise.resolve();
     for (const choice of ['dismissed','accepted']) {
@@ -150,12 +152,13 @@ async function browserChecks(root, release) {
       await page.keyboard.press('Escape');
     }
     await page.locator('#langTa').click();
-    await opener.click();
+    await details.click();
     assert.equal(await page.locator('#triggleInstallTitle').innerText(),'சமச்சீர் கணிதம் பற்றி');
     await photo('install-tamil-fallback.png');
     await page.keyboard.press('Escape');
     await page.evaluate(()=>window.dispatchEvent(new Event('appinstalled')));
-    await opener.click();
+    assert(await opener.isHidden());
+    await details.click();
     assert.equal(await page.locator('#triggleInstallStatus').innerText(),'சமச்சீர் கணிதம் செயலி நிறுவப்பட்டதாக இந்த உலாவி தெரிவித்துள்ளது.');
     assert(await page.locator('#triggleNativeInstall').isHidden());
     await page.keyboard.press('Escape');

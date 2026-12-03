@@ -23,7 +23,8 @@
 .triggle-install-dialog {
   box-sizing: border-box;
   max-inline-size: min(29rem, calc(100% - 2rem));
-  max-block-size: 85dvh;
+  max-block-size: min(85dvh, calc(100dvh - 2rem));
+  overscroll-behavior: contain;
   padding: clamp(1rem, 5vw, 2rem);
   border: 1px solid #d5c9ba;
   border-radius: 1.2rem;
@@ -38,11 +39,18 @@
 .triggle-install-dialog p { margin-block: .55rem; color: #404650; overflow-wrap: anywhere; }
 .triggle-install-dialog p:empty { display: none; }
 .triggle-install-dialog .triggle-install-publisher { font-size: .85rem; color: #525b62; }
+#triggleInstallDialog > form {
+  position: sticky;
+  inset-block-start: 0;
+  display: flex;
+  justify-content: flex-end;
+  height: 0;
+  z-index: 1;
+}
 #triggleInstallClose {
-  float: inline-end;
   min-inline-size: 44px;
   min-block-size: 44px;
-  background: transparent;
+  background: #fffdf8;
   color: #181b20;
   border: 1px solid #d5c9ba;
   border-radius: .7rem;
@@ -125,7 +133,6 @@ html[lang=en] .triggle-unavailable [lang=ta], html[lang=ta] .triggle-unavailable
   color: #404650;
 }
 .g12-coming-soon-dialog .g12-dialog-close {
-  float: inline-end;
   min-inline-size: 44px;
   min-block-size: 44px;
   background: transparent;

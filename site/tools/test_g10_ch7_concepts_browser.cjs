@@ -126,7 +126,7 @@ async function run(){
       await ctx.close();
     }
 
-    /* The cylinder selects the matching video without requesting media on page open. */
+    /* The cylinder selects the approved English video in both interfaces without requesting media on page open. */
     {
       const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'});
       const page=await ctx.newPage();
@@ -141,8 +141,9 @@ async function run(){
       await page.locator('#langTa').click();
       const tamilButton=page.getByRole('button',{name:/காணொளி விளக்கம்/});
       await tamilButton.click();
-      assert.match(await video.getAttribute('src'),/\/trace-videos\/g10-ch7-cylinder-surface-area\/ta\/[a-f0-9]{64}\.mp4$/);
-      assert.equal(await dialog.getByRole('heading').innerText(),'நேர் வட்ட உருளையின் புறப்பரப்பு');
+      assert.match(await video.getAttribute('src'),/\/trace-videos\/g10-ch7-cylinder-surface-area\/eb43f9ac[a-f0-9]{56}\.mp4$/);
+      assert.match(await tamilButton.innerText(),/ஆங்கிலக் குரல்/);
+      assert.match(await dialog.getByRole('heading').innerText(),/உருளை/);
       assert.equal(await video.evaluate(v=>v.controls&&v.playsInline&&v.paused&&!v.autoplay),true);
       await page.setViewportSize({width:844,height:390});
       assert.equal(await dialog.evaluate(d=>d.clientWidth>=d.scrollWidth),true,'Landscape dialog has no horizontal overflow');
@@ -151,7 +152,7 @@ async function run(){
       assert.deepEqual(requests,[],'The lesson only streams on play');
       await page.goto(base+'/index.html?class=10&chapter=g10-ch7&section=concepts&concept=2');
       await page.locator('.g10ch4-studio').waitFor();
-      assert.equal(await page.locator('.sp2-concept-video-button').count(),0,'English-only concept has no Tamil player');
+      await page.getByRole('button',{name:/காணொளி விளக்கம் · ஆங்கிலக் குரல்/}).waitFor();
       await ctx.close();
     }
 

@@ -1,12 +1,11 @@
 /* Samacheer Maths — Dedicated Video Lessons Discovery Library (Project Spotlight V1.0)
-   Auto-organizes verified Grade 9 & 10 videos by Grade, Chapter, Concept, and Language.
+   Auto-organizes verified Grade 9 & 10 videos by class, chapter and concept.
    Zero fabricated videos, zero empty categories, deferred streaming on click only. */
 (() => {
   'use strict';
 
   const showcase = window.TriggleVideoShowcase;
-  const catalog = showcase?.getCatalog();
-  if (!showcase || !catalog) return;
+  if (!showcase) return;
 
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
@@ -23,17 +22,11 @@
       eyebrow: 'CINEMATIC VIDEO LESSONS',
       heading: 'Mathematics in Motion',
       subheading: 'Short, narrated mathematical animations for Samacheer Kalvi Classes 9 & 10. Free, ad-free, and built for mobile clarity.',
-      statConcepts: n => `${n} concepts`,
       statVideos: n => `${n} verified videos`,
-      statBilingual: n => `${n} in Tamil & English`,
       filterGrade: 'Class',
       filterChapter: 'Chapter',
-      filterLang: 'Audio language',
       all: 'All',
       allChapters: 'All chapters',
-      allLangs: 'All',
-      tamilAvailable: 'Tamil available',
-      englishAudio: 'English',
       classLabel: g => `Class ${g}`,
       chapterShort: n => `Ch ${n}`,
       chapterLabel: n => `Chapter ${n}`,
@@ -41,10 +34,8 @@
       watch: 'Watch',
       concept: 'Concept',
       openConcept: 'Open interactive concept',
-      bilingualBadge: 'English & தமிழ்',
       englishOnlyBadge: 'English audio',
-      englishOnlyNote: 'English narration available (Tamil recording not yet available)',
-      audioLabel: 'Narration:',
+      englishOnlyNote: 'English narration',
       close: 'Close',
       speed: 'Speed',
       fullscreen: 'Fullscreen',
@@ -61,17 +52,11 @@
       eyebrow: 'காட்சி வழி காணொளிப் பாடங்கள்',
       heading: 'இயக்கத்தில் கணிதம்',
       subheading: 'சமச்சீர் கல்வி 9 மற்றும் 10 ஆம் வகுப்புகளுக்கான சுருக்கமான, குரல் விளக்கக் கணிதக் காணொளிகள். முற்றிலும் இலவசம்.',
-      statConcepts: n => `${n} கருத்துகள்`,
       statVideos: n => `${n} சரிபார்க்கப்பட்ட காணொளிகள்`,
-      statBilingual: n => `${n} தமிழ் & ஆங்கிலம்`,
       filterGrade: 'வகுப்பு',
       filterChapter: 'இயல்',
-      filterLang: 'குரல் மொழி',
       all: 'அனைத்தும்',
       allChapters: 'அனைத்து இயல்கள்',
-      allLangs: 'அனைத்தும்',
-      tamilAvailable: 'தமிழ் குரல் உள்ளது',
-      englishAudio: 'ஆங்கிலம்',
       classLabel: g => `வகுப்பு ${g}`,
       chapterShort: n => `இயல் ${n}`,
       chapterLabel: n => `இயல் ${n}`,
@@ -79,10 +64,8 @@
       watch: 'பார்க்க',
       concept: 'கருத்து',
       openConcept: 'செயல்வழிக் கருத்தைத் திறக்கவும்',
-      bilingualBadge: 'தமிழ் & English',
       englishOnlyBadge: 'ஆங்கிலக் குரல்',
-      englishOnlyNote: 'ஆங்கிலக் குரல் விளக்கம் மட்டும் உள்ளது (தமிழ் பதிப்பு இன்னும் இல்லை)',
-      audioLabel: 'குரல் விளக்கம்:',
+      englishOnlyNote: 'ஆங்கிலக் குரல் விளக்கம்',
       close: 'மூடு',
       speed: 'வேகம்',
       fullscreen: 'முழுத்திரை',
@@ -100,14 +83,12 @@
     if (requestedLang === 'ta' || requestedLang === '"ta"') lang = 'ta';
   } catch {}
 
-  const videos = catalog.videos;
+  const videos = (window.TRIGGLE_VIDEO_CATALOG?.videos || []).filter(showcase.resolveStream);
   const availableGrades = [...new Set(videos.map(v => v.grade))].sort((a, b) => a - b);
   let selectedGrade = availableGrades.includes(Number(params.get('grade'))) ? Number(params.get('grade')) : null;
   let selectedChapter = null;
-  let selectedAudio = null; // null | 'ta' | 'en'
 
   let activeLesson = null;
-  let activeStreamLang = 'en';
   let modalOpener = null;
 
   const dialog = $('vlTheaterDialog');
@@ -145,19 +126,13 @@
       canonical.href = 'https://samacheermaths.in/site/video-lessons/' + (lang === 'ta' ? '?lang=ta' : '');
     }
 
-    const stats = catalog.stats;
-    $('vlStatsBar').innerHTML = [
-      `<span class="vl-stat-chip">${esc(t.statConcepts(stats.conceptCount))}</span>`,
-      `<span class="vl-stat-chip">${esc(t.statVideos(stats.streamCount))}</span>`,
-      stats.tamilCount > 0 ? `<span class="vl-stat-chip">${esc(t.statBilingual(stats.tamilCount))}</span>` : ''
-    ].join('');
+    $('vlStatsBar').textContent = t.statVideos(videos.length);
   }
 
   function filteredVideos() {
     return videos.filter(v => {
       if (selectedGrade !== null && v.grade !== selectedGrade) return false;
       if (selectedChapter !== null && v.chapterId !== selectedChapter) return false;
-      if (selectedAudio !== null && !v.languages.includes(selectedAudio)) return false;
       return true;
     });
   }
@@ -182,8 +157,6 @@
     const chapters = [...chapterMap.values()];
     if (selectedChapter && !chapterMap.has(selectedChapter)) selectedChapter = null;
 
-    const hasTamil = videos.some(v => v.languages.includes('ta'));
-
     $('vlFilters').innerHTML = `
       <div class="vl-filter-group" role="group" aria-label="${esc(t.filterGrade)}">
         <span class="vl-filter-label">${esc(t.filterGrade)}</span>
@@ -202,13 +175,7 @@
           return `<button type="button" class="vl-filter-chip" data-filter-chapter="${esc(ch.id)}" aria-pressed="${selectedChapter === ch.id}">${esc(label)}</button>`;
         }).join('')}
       </div>
-      ${hasTamil ? `
-      <div class="vl-filter-group" role="group" aria-label="${esc(t.filterLang)}">
-        <span class="vl-filter-label">${esc(t.filterLang)}</span>
-        <button type="button" class="vl-filter-chip" data-filter-audio="all" aria-pressed="${selectedAudio === null}">${esc(t.allLangs)}</button>
-        <button type="button" class="vl-filter-chip" data-filter-audio="ta" aria-pressed="${selectedAudio === 'ta'}">${esc(t.tamilAvailable)} (${videos.filter(v => v.languages.includes('ta')).length})</button>
-        <button type="button" class="vl-filter-chip" data-filter-audio="en" aria-pressed="${selectedAudio === 'en'}">${esc(t.englishAudio)} (${videos.filter(v => v.languages.includes('en')).length})</button>
-      </div>` : ''}`;
+      `;
 
     $('vlFilters').querySelectorAll('[data-filter-grade]').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -223,12 +190,7 @@
         renderAll();
       });
     });
-    $('vlFilters').querySelectorAll('[data-filter-audio]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        selectedAudio = btn.dataset.filterAudio === 'all' ? null : btn.dataset.filterAudio;
-        renderAll();
-      });
-    });
+
   }
 
   function renderGrid() {
@@ -237,14 +199,12 @@
     $('vlResultStatus').textContent = t.showing(items.length, videos.length);
 
     $('vlGrid').innerHTML = items.map(v => {
-      const stream = showcase.resolveStream(v, selectedAudio || lang);
-      const isBilingual = v.languages.length > 1;
-      const title = (stream?.language === 'ta' && stream.title) ? stream.title : (v.title[lang] || v.title.en);
+      const stream = showcase.resolveStream(v);
+      const title = v.title[lang] || v.title.en;
       const summary = v.summary[lang] || v.summary.en;
       const kicker = `${t.classLabel(v.grade)} · ${t.chapterLabel(v.chapterNumber)} · ${v.chapterTitle[lang] || v.chapterTitle.en}`;
-      const audioName = stream?.language === 'ta' ? 'தமிழ்' : 'English';
       return `<article class="vl-card" data-video-card="${esc(v.id)}">
-        <button type="button" class="vl-card-thumb-btn" data-open-video="${esc(v.id)}" aria-label="${esc(t.playAria(title, stream?.durationLabel || '', audioName))}">
+        <button type="button" class="vl-card-thumb-btn" data-open-video="${esc(v.id)}" aria-label="${esc(t.playAria(title, stream.durationLabel, t.englishOnlyNote))}">
           <img class="vl-card-thumb" src="../${esc(stream.cardPoster)}" alt="${esc(title)}" width="520" height="390" loading="lazy" decoding="async">
           <span class="vl-card-play" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="20" height="20"><polygon points="6,4 20,12 6,20" fill="#FFFFFF"/></svg>
@@ -256,7 +216,7 @@
           <h2 class="vl-card-title">${esc(title)}</h2>
           <p class="vl-card-summary">${esc(summary)}</p>
           <div class="vl-card-footer">
-            <span class="vl-lang-tag${isBilingual ? ' is-bilingual' : ''}">${esc(isBilingual ? t.bilingualBadge : t.englishOnlyBadge)}</span>
+            <span class="vl-lang-tag">${esc(t.englishOnlyBadge)}</span>
             <span class="vl-card-links">
               <button type="button" class="vl-card-watch-btn" data-open-video="${esc(v.id)}">▶ ${esc(t.watch)}</button>
               <a class="vl-card-concept-link" href="${esc(conceptLinkFor(v))}">${esc(t.concept)} →</a>
@@ -282,17 +242,17 @@
     } catch {}
   }
 
-  function loadModalStream(autoPlay) {
+  function loadModalStream() {
     if (!activeLesson) return;
     const t = UI[lang];
-    const stream = showcase.resolveStream(activeLesson, activeStreamLang);
+    const stream = showcase.resolveStream(activeLesson);
     const wrap = $('vlModalVideoWrap');
     const errorBox = $('vlModalError');
     const bar = $('vlModalBar');
 
     wrap.dataset.aspect = activeLesson.aspect;
     $('vlModalKicker').textContent = `${t.classLabel(activeLesson.grade)} · ${t.chapterLabel(activeLesson.chapterNumber)} · ${activeLesson.chapterTitle[lang] || activeLesson.chapterTitle.en}`;
-    const displayTitle = (stream?.language === 'ta' && stream.title) ? stream.title : (activeLesson.title[lang] || activeLesson.title.en);
+    const displayTitle = activeLesson.title[lang] || activeLesson.title.en;
     $('vlModalTitle').textContent = displayTitle;
     $('vlModalSummary').textContent = activeLesson.summary[lang] || activeLesson.summary.en;
     $('vlModalCloseLabel').textContent = t.close;
@@ -306,36 +266,10 @@
     $('vlModalConceptLink').href = conceptUrl;
     $('vlModalErrorConcept').href = conceptUrl;
 
-    const isBilingual = activeLesson.languages.length > 1;
-    $('vlModalAudioBox').innerHTML = isBilingual
-      ? `<div class="spotlight-audio-row">
-          <span class="spotlight-audio-label">${esc(t.audioLabel)}</span>
-          <div class="spotlight-audio-pills" role="group" aria-label="${esc(t.audioLabel)}">
-            ${activeLesson.languages.map(code => {
-              const s = activeLesson.streams[code];
-              const label = (code === 'ta' ? 'தமிழ்' : 'English') + (s.durationLabel ? ` · ${s.durationLabel}` : '');
-              const active = code === stream.language;
-              return `<button type="button" class="spotlight-audio-btn${active ? ' is-active' : ''}" data-modal-audio="${code}" aria-pressed="${active}">${esc(label)}</button>`;
-            }).join('')}
-          </div>
-        </div>`
-      : `<div class="spotlight-audio-row">
-          <span class="spotlight-audio-label">${esc(t.audioLabel)}</span>
-          <span class="spotlight-audio-only">${esc(t.englishOnlyNote)}</span>
-        </div>`;
-
-    $('vlModalAudioBox').querySelectorAll('[data-modal-audio]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const nextLang = btn.dataset.modalAudio;
-        if (nextLang && nextLang !== activeStreamLang) {
-          activeStreamLang = nextLang;
-          loadModalStream(true);
-        }
-      });
-    });
+    $('vlModalAudioBox').textContent = t.englishOnlyNote;
 
     stopModalVideo();
-    if (!stream || !showcase.isAllowedStreamUrl(stream.src)) {
+    if (!stream) {
       errorBox.hidden = false;
       modalVideo.hidden = true;
       bar.hidden = true;
@@ -349,18 +283,14 @@
     modalVideo.setAttribute('aria-label', displayTitle);
     modalVideo.src = stream.src;
     modalVideo.playbackRate = Number($('vlModalSpeed').value) || 1;
-    if (autoPlay) {
-      const p = modalVideo.play();
-      if (p && typeof p.catch === 'function') p.catch(() => {});
-    }
+
   }
 
   function openModal(lesson, opener) {
     activeLesson = lesson;
-    activeStreamLang = showcase.resolveStream(lesson, selectedAudio || lang)?.language || 'en';
     modalOpener = opener || document.activeElement;
     if (!dialog.open) dialog.showModal();
-    loadModalStream(true);
+    loadModalStream();
     $('vlModalClose').focus({ preventScroll: true });
   }
 
@@ -376,7 +306,7 @@
     $('vlModalBar').hidden = true;
   });
   $('vlModalClose').addEventListener('click', closeModal);
-  $('vlModalRetry').addEventListener('click', () => loadModalStream(true));
+  $('vlModalRetry').addEventListener('click', () => loadModalStream());
   $('vlModalSpeed').addEventListener('change', () => {
     modalVideo.playbackRate = Number($('vlModalSpeed').value) || 1;
   });
@@ -396,8 +326,7 @@
     try { history.replaceState(null, '', u.pathname + u.search + u.hash); } catch {}
     renderAll();
     if (dialog.open && activeLesson) {
-      activeStreamLang = showcase.resolveStream(activeLesson, lang)?.language || 'en';
-      loadModalStream(false);
+      loadModalStream();
     }
   }
 
@@ -418,9 +347,8 @@
     const found = videos.find(v => v.id === playParam);
     if (found) {
       activeLesson = found;
-      activeStreamLang = showcase.resolveStream(found, lang)?.language || 'en';
       if (!dialog.open) dialog.showModal();
-      loadModalStream(false);
+      loadModalStream();
       $('vlModalClose').focus({ preventScroll: true });
     }
   }

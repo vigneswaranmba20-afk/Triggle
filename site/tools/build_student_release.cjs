@@ -208,17 +208,9 @@ function bootSource(index) {
     home,
     grade12Preview:!!index.grade12Preview,
     grade12Mode:index.grade12Mode||'LOCKED',
+    grade12ChapterCount:index.grade12ChapterCount,
     conceptCounts:index.conceptCounts,
     searchReady:g=>searched.has(g),
-    loadSpotlight(){
-      if(window.TriggleVideoShowcase)return Promise.resolve(window.TriggleVideoShowcase);
-      if(!index.spotlight)return Promise.resolve(null);
-      if(!pending.has('spotlight'))pending.set('spotlight',new Promise((resolve,reject)=>{
-        const s=document.createElement('script');s.src=index.spotlight;
-        s.onload=()=>resolve(window.TriggleVideoShowcase);s.onerror=reject;document.head.append(s);
-      }).finally(()=>pending.delete('spotlight')));
-      return pending.get('spotlight');
-    },
     loadSearch(g,items){
       if(!pending.has(g))pending.set(g,fetch(index.search[g]).then(response=>{
         if(!response.ok)throw Error('Search index '+response.status);
@@ -275,13 +267,13 @@ function bootSource(index) {
 }
 
 const escape = value => String(value).replace(/[&<>"]/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[char]);
-function staticHome(html,curriculum,discovery,grade12Preview,grade12Mode,androidRelease,spotlightScripts=[]) {
+function staticHome(html,curriculum,discovery,glyph,homeOptions) {
   const window = {TRIGGLE_CURRICULUM: curriculum};
-  for (const code of spotlightScripts) if (code) vm.runInNewContext(code, {window});
+  vm.runInNewContext(glyph, {window, document:{querySelectorAll:()=>[]}});
   vm.runInNewContext(discovery, {window});
   const templates = ['en','ta'].map(lang=>{
     const root = {querySelector:()=>null,querySelectorAll:()=>[]};
-    window.TriggleDiscovery.mount(root,{mode:'home',lang,curriculum,grade12Preview,grade12Mode,androidRelease});
+    window.TriggleDiscovery.mount(root,{mode:'home',lang,curriculum,...homeOptions});
     const content = root.innerHTML.replace('class="discover-home-minimal"','class="discover-home-minimal" data-static-home');
     return '<template id="startup-'+lang+'">'+content+'</template>';
   }).join('');
@@ -402,10 +394,9 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   const difficulty = JSON.parse(difficultySource.match(difficultyShape)[1]);
   const activeChapters = new Map(Object.entries(ids).flatMap(([,rows])=>Object.entries(rows)));
   const reducedCurriculum = 'window.TRIGGLE_CURRICULUM=JSON.parse('+json(JSON.stringify(curriculum))+');';
-  const spotlightFiles = new Set(['data/video-showcase-config.js','data/video-showcase-home.js','assets/video-showcase.js']);
   files.forEach((file, slot) => {
     if (file === 'assets/student-records.js' || file === pwaFile ||
-        file === syncFile || file === androidBridgeFile || spotlightFiles.has(file) ||
+        file === syncFile || file === androidBridgeFile ||
         /^data\/class-1[12]\.js$/.test(file) || /^assets\/matrix-(?:core|concepts)\.js$/.test(file)) return;
     if (file === difficultyFile) {
       for (const chapter of chapterKeys) {
@@ -475,19 +466,15 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   const androidBridgeAsset = writeAsset('android-bridge','js',js.get(androidBridgeFile));
   const search = Object.fromEntries(grades.map(grade=>[grade,writeAsset('search-g'+grade,'json',json(
     Object.fromEntries(classes[grade].items.map(item=>[item.id,item.q]))))]));
-  const spotlightScripts = [
-    js.get('data/video-showcase-config.js'),
-    js.get('data/video-showcase-home.js'),
-    js.get('assets/video-showcase.js'),
-  ];
-  const spotlightAsset = writeAsset('spotlight','js',spotlightScripts.filter(Boolean).join('\n'));
-  const index = {ids,first,chapters:chapterKeys,conceptCounts:counts(window),packs,search,spotlight:spotlightAsset,
-    ...(!androidRelease && {grade12Preview,grade12Mode})};
+  const grade12ChapterCount = fullCurriculum.grades.find(row => row.grade === 12).chapters.length;
+  const index = {ids,first,chapters:chapterKeys,conceptCounts:counts(window),packs,search,
+    ...(!androidRelease && {grade12Preview,grade12Mode,grade12ChapterCount})};
   const boot = bootSource(index);
   new vm.Script(boot,{filename:'student bootstrap'});
   let stylesInserted = false;
   let scriptsInserted = false;
-  const staged = staticHome(html, curriculum, js.get('assets/discovery.js'), grade12Preview, grade12Mode, androidRelease, spotlightScripts)
+  const staged = staticHome(html, curriculum, js.get('assets/discovery.js'), js.get('assets/ver-glyph.js'),
+    {grade12Preview,grade12Mode,grade12ChapterCount,androidRelease})
     .replace(cssTag,()=>{if(stylesInserted)return '';stylesInserted=true;return '<link rel="stylesheet" href="'+style+'">';})
     .replace(classicTag,(_tag,file)=>{
       if(file===pwaFile)return '<script defer src="'+pwa+'"></script>';
@@ -502,7 +489,7 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   const manifest = JSON.parse(read('manifest.webmanifest'));
   const fonts = fs.readdirSync(path.join(source,'assets/vendor/katex/fonts')).map(name=>'./assets/vendor/katex/fonts/'+name);
   const media = fs.readdirSync(path.join(source,'assets'),{recursive:true})
-    .filter(file=>/\.(?:svg|png|webp|jpe?g|woff2?)$/i.test(file))
+    .filter(file=>/\.(?:svg|png|webp|jpe?g|woff2?)$/i.test(file) && !file.startsWith('video-posters/'))
     .map(file=>'./assets/'+file).sort();
   const katexStyle = html.match(/href="(\.\/assets\/vendor\/katex\/katex\.min\.css[^"]*)"/)?.[1];
   assert(katexStyle,'Missing KaTeX stylesheet');
@@ -512,9 +499,11 @@ function buildStudentRelease(out, {androidRelease} = {}) {
     './assets/vendor/katex/fonts/KaTeX_Main-Regular.woff2','./assets/vendor/noto-sans-tamil/tamil.woff2',...stylesAndIcons];
   const chapterAssets = Object.fromEntries(chapterKeys.map(key=>[key,[packs.lesson,packs[key.split('-')[0]],packs[key]]]));
   const worker = fs.readFileSync(workerFile,'utf8');
-  const stamp = digest(staged+assets.join('')+worker+[...stylesAndIcons,...media].map(file=>digest(
+  const webVersion = require('../../package.json').version;
+  const versioned = androidRelease ? staged : staged.replace('<html lang="en">', '<html lang="en" data-web-version="'+webVersion+'">');
+  const stamp = digest(versioned+assets.join('')+worker+[...stylesAndIcons,...media].map(file=>digest(
     fs.readFileSync(path.join(source,file.split('?')[0])))).join(''));
-  fs.writeFileSync(path.join(out,'index.html'),staged.replace('<html lang="en">','<html lang="en" data-student-release="'+stamp+'">'));
+  fs.writeFileSync(path.join(out,'index.html'),versioned.replace('<html lang="en"','<html lang="en" data-student-release="'+stamp+'"'));
   const workerConfig = {version:stamp, shell, immutable:[...assets,...stylesAndIcons], media, chapters:chapterAssets, fonts, ids};
   fs.writeFileSync(path.join(out,'service-worker.js'),worker.replace('/* STUDENT_RELEASE */ null',()=>json(workerConfig)));
   for (const legacy of ['matrix-pilot.html','grades-legacy.html','class9-classic.html','playground.html']) {
@@ -523,6 +512,13 @@ function buildStudentRelease(out, {androidRelease} = {}) {
     const raw = fs.readFileSync(filePath, 'utf8');
     if (!/<meta name="robots"/i.test(raw)) {
       fs.writeFileSync(filePath, raw.replace(/<head>/i, '<head><meta name="robots" content="noindex,nofollow">'));
+    }
+  }
+  if (!androidRelease && grade12Mode !== 'PUBLIC') {
+    const exams = path.join(out, 'exam-papers/index.html');
+    if (fs.existsSync(exams)) {
+      fs.writeFileSync(exams, read('exam-papers/index.html').replace('data-exam-mode="public"', 'data-exam-mode="locked"')
+        .replace('href="?class=12&amp;mode=public">Class 12', 'href="?class=12">Class 12 reviewer access'));
     }
   }
   // The canonical student reader has its own verified bundle in either access mode.

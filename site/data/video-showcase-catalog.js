@@ -10,13 +10,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
     "data/g10-ch5-concepts.js",
     "data/g10-ch7-concepts.js"
   ],
-  "stats": {
-    "conceptCount": 12,
-    "streamCount": 13,
-    "englishCount": 12,
-    "tamilCount": 1,
-    "bilingualCount": 1
-  },
   "videos": [
     {
       "id": "g9-ch5-distance-formula",
@@ -37,9 +30,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
         "ta": "இரு ஆயப் புள்ளிகள் எவ்வாறு செங்கோண முக்கோணத்தை உருவாக்கித் தொலைவு சூத்திரத்தைத் தருகின்றன என்பதைக் காணுங்கள்."
       },
       "aspect": "16:9",
-      "languages": [
-        "en"
-      ],
       "streams": {
         "en": {
           "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g9-ch5-distance-formula/8ada907f59bf11788bad196fc8e3ec876de4bc5d98caef53fa50368d78277323.mp4",
@@ -47,7 +37,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
           "durationSeconds": 75.6,
           "durationLabel": "1:16",
           "isoDuration": "PT1M16S",
-          "title": "Distance between two points",
           "poster": "assets/video-posters/g9-ch5-distance-formula.webp",
           "cardPoster": "assets/video-posters/g9-ch5-distance-formula-card.webp"
         }
@@ -72,9 +61,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
         "ta": "முதல் மற்றும் கடைசி உறுப்புகளை இணைக்கும்போது கூட்டுத்தொடர் தொகை சூத்திரம் எவ்வாறு உருவாகிறது என்பதைப் பாருங்கள்."
       },
       "aspect": "9:16",
-      "languages": [
-        "en"
-      ],
       "streams": {
         "en": {
           "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch2-ap-sum/c3d7df0a9e29b4bb59932525bb4b25be0e84f3c00651ef7dc10feb8042ce4188.mp4",
@@ -82,7 +68,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
           "durationSeconds": 106.69,
           "durationLabel": "1:47",
           "isoDuration": "PT1M47S",
-          "title": "An A.P. sum pairs the first and last terms",
           "poster": "assets/video-posters/g10-ch2-ap-sum.webp",
           "cardPoster": "assets/video-posters/g10-ch2-ap-sum-card.webp"
         }
@@ -107,9 +92,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
         "ta": "பெருக்குத்தொடரை அதன் பொது விகிதத்தால் பெருக்கி கழிக்கும்போது இடை உறுப்புகள் நீங்கும் அழகைப் பாருங்கள்."
       },
       "aspect": "9:16",
-      "languages": [
-        "en"
-      ],
       "streams": {
         "en": {
           "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch2-gp-sum/fa50e19cc4795e55839fedd37a9cb49bff499bbf05ad7ffc6d2772ef9f981977.mp4",
@@ -117,7 +99,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
           "durationSeconds": 108.62,
           "durationLabel": "1:49",
           "isoDuration": "PT1M49S",
-          "title": "Geometric series: a shortcut for repeated growth",
           "poster": "assets/video-posters/g10-ch2-gp-sum.webp",
           "cardPoster": "assets/video-posters/g10-ch2-gp-sum-card.webp"
         }
@@ -142,9 +123,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
         "ta": "பரவளையத்தை மேலும் கீழும் நகர்த்தி Δ = b² − 4ac எவ்வாறு மூலங்களின் தன்மையைத் தீர்மானிக்கிறது என்பதை அறிக."
       },
       "aspect": "9:16",
-      "languages": [
-        "en"
-      ],
       "streams": {
         "en": {
           "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch3-discriminant/4c692aa75bad331a6d1f859f3c8be79da3d621af15259ac5e79ebadb79eef890.mp4",
@@ -152,7 +130,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
           "durationSeconds": 152.44,
           "durationLabel": "2:32",
           "isoDuration": "PT2M32S",
-          "title": "Nature of roots and the discriminant (Δ = b² − 4ac)",
           "poster": "assets/video-posters/g10-ch3-discriminant.webp",
           "cardPoster": "assets/video-posters/g10-ch3-discriminant-card.webp"
         }
@@ -177,9 +154,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
         "ta": "முக்கோணத்தின் அடிப்பக்கத்திற்கு இணையான கோடு பக்கங்களை எப்போதும் சம விகிதத்தில் பிரிப்பதைக் காணுங்கள்."
       },
       "aspect": "9:16",
-      "languages": [
-        "en"
-      ],
       "streams": {
         "en": {
           "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch4-bpt-thales/2c07afb76d30e65c707b0df1e56a2aa99bbfc8d092efa949ec91d920d898f201.mp4",
@@ -187,7 +161,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
           "durationSeconds": 99.85,
           "durationLabel": "1:40",
           "isoDuration": "PT1M40S",
-          "title": "Basic Proportionality Theorem (Thales Theorem)",
           "poster": "assets/video-posters/g10-ch4-bpt-thales.webp",
           "cardPoster": "assets/video-posters/g10-ch4-bpt-thales-card.webp"
         }
@@ -212,9 +185,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
         "ta": "முனைப் புள்ளிகளின் ஆயத்தொலைவுகளிலிருந்து முக்கோணத்தின் பரப்பைக் காணும் குறுக்குப் பெருக்கல் முறையைப் பாருங்கள்."
       },
       "aspect": "9:16",
-      "languages": [
-        "en"
-      ],
       "streams": {
         "en": {
           "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch5-area-triangle/7b0eac211cb97175a46f335ad339a3fb91c7649124fd4021143cbc08b68575ec.mp4",
@@ -222,7 +192,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
           "durationSeconds": 109.6,
           "durationLabel": "1:50",
           "isoDuration": "PT1M50S",
-          "title": "Area of a triangle from coordinates",
           "poster": "assets/video-posters/g10-ch5-area-triangle.webp",
           "cardPoster": "assets/video-posters/g10-ch5-area-triangle-card.webp"
         }
@@ -247,10 +216,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
         "ta": "உருளையின் வளைபரப்பை 2πr × h செவ்வகமாக விரித்துப் பார்த்து, 2πrh சூத்திரம் உருவாகும் விதத்தை உணருங்கள்."
       },
       "aspect": "9:16",
-      "languages": [
-        "en",
-        "ta"
-      ],
       "streams": {
         "en": {
           "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch7-cylinder-surface-area/eb43f9acdb47ccec08209731a0fcdeb9936b0f3152a1618b5c87c77bf884e033.mp4",
@@ -258,19 +223,8 @@ window.TRIGGLE_VIDEO_CATALOG = {
           "durationSeconds": 45.42,
           "durationLabel": "0:45",
           "isoDuration": "PT45S",
-          "title": "Right circular & hollow cylinder surface area",
           "poster": "assets/video-posters/g10-ch7-cylinder-surface-area-en.webp",
           "cardPoster": "assets/video-posters/g10-ch7-cylinder-surface-area-en-card.webp"
-        },
-        "ta": {
-          "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch7-cylinder-surface-area/ta/47a73500d8475f6b01c0b0f39246eec7c603c1599a67750a1d6258c8d5657b99.mp4",
-          "language": "ta",
-          "durationSeconds": 70.25,
-          "durationLabel": "1:10",
-          "isoDuration": "PT1M10S",
-          "title": "நேர் வட்ட உருளையின் புறப்பரப்பு",
-          "poster": "assets/video-posters/g10-ch7-cylinder-surface-area-ta.webp",
-          "cardPoster": "assets/video-posters/g10-ch7-cylinder-surface-area-ta-card.webp"
         }
       }
     },
@@ -293,9 +247,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
         "ta": "கூம்பின் வளைபரப்பை வட்டக்கோணப் பகுதியாக விரித்து, சாயுயரம் l மற்றும் πrl தொடர்பைப் புரிந்துகொள்ளுங்கள்."
       },
       "aspect": "9:16",
-      "languages": [
-        "en"
-      ],
       "streams": {
         "en": {
           "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch7-cone-slant-surface/935196fd2e02b59b89e1547748c74069c67421f38ad5029444423449aca12b94.mp4",
@@ -303,7 +254,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
           "durationSeconds": 57.25,
           "durationLabel": "0:57",
           "isoDuration": "PT57S",
-          "title": "Right circular cone: slant height and surface area",
           "poster": "assets/video-posters/g10-ch7-cone-slant-surface.webp",
           "cardPoster": "assets/video-posters/g10-ch7-cone-slant-surface-card.webp"
         }
@@ -328,9 +278,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
         "ta": "கூம்பின் மேற்பகுதியை வெட்டி இடைக்கண்டத்தின் சாயுயரம், புறப்பரப்பு மற்றும் கன அளவு அமைப்பைப் பாருங்கள்."
       },
       "aspect": "9:16",
-      "languages": [
-        "en"
-      ],
       "streams": {
         "en": {
           "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch7-frustum-surface-volume/aa962dce89b98e8511e315de01141d0f9145be62dd138fffa28be53e76a9ca76.mp4",
@@ -338,7 +285,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
           "durationSeconds": 55.12,
           "durationLabel": "0:55",
           "isoDuration": "PT55S",
-          "title": "Frustum of a cone: slant height, surface area, and volume",
           "poster": "assets/video-posters/g10-ch7-frustum-surface-volume.webp",
           "cardPoster": "assets/video-posters/g10-ch7-frustum-surface-volume-card.webp"
         }
@@ -363,9 +309,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
         "ta": "சம ஆரம் மற்றும் உயரமுள்ள உருளையை நிரப்ப மூன்று கூம்புகள் தேவைப்படுவதன் மூலம் ⅓ கன அளவு தொடர்பைக் காணுங்கள்."
       },
       "aspect": "9:16",
-      "languages": [
-        "en"
-      ],
       "streams": {
         "en": {
           "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch7-volumes-cylinder-cone/9c0c9f031fd045dc8cc9b8c11b48d19b68db5f4f2f4f0ab91531b826cd369081.mp4",
@@ -373,7 +316,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
           "durationSeconds": 45.12,
           "durationLabel": "0:45",
           "isoDuration": "PT45S",
-          "title": "Volumes of solid/hollow cylinders and cones, and scaling",
           "poster": "assets/video-posters/g10-ch7-volumes-cylinder-cone.webp",
           "cardPoster": "assets/video-posters/g10-ch7-volumes-cylinder-cone-card.webp"
         }
@@ -398,9 +340,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
         "ta": "இரு திண்ம உருவங்கள் இணையும்போது எந்தப் பரப்புகள் வெளியில் தெரியும், எவை மறையும் என்பதைத் தெளிவாகப் பாருங்கள்."
       },
       "aspect": "9:16",
-      "languages": [
-        "en"
-      ],
       "streams": {
         "en": {
           "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch7-combined-solids/982f3036f54994d84a02ddda8dce6531fe34130c00577d27a5401d18aa1b201d.mp4",
@@ -408,7 +347,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
           "durationSeconds": 45.12,
           "durationLabel": "0:45",
           "isoDuration": "PT45S",
-          "title": "Combined solids: exposed surfaces vs total volume",
           "poster": "assets/video-posters/g10-ch7-combined-solids.webp",
           "cardPoster": "assets/video-posters/g10-ch7-combined-solids-card.webp"
         }
@@ -433,9 +371,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
         "ta": "கோளத்தை உருக்கி உருளையாக மாற்றும்போது வடிவம் மாறினாலும் மொத்த கன அளவு மாறாமல் இருப்பதைக் காணுங்கள்."
       },
       "aspect": "9:16",
-      "languages": [
-        "en"
-      ],
       "streams": {
         "en": {
           "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch7-conversion-volume-conservation/7fc65fdb191b0219f84c611501a1eadcfbc123ccc3922b6e7103450422b4941e.mp4",
@@ -443,7 +378,6 @@ window.TRIGGLE_VIDEO_CATALOG = {
           "durationSeconds": 47.04,
           "durationLabel": "0:47",
           "isoDuration": "PT47S",
-          "title": "Conversion of solids and flow with volume conservation",
           "poster": "assets/video-posters/g10-ch7-conversion-volume-conservation.webp",
           "cardPoster": "assets/video-posters/g10-ch7-conversion-volume-conservation-card.webp"
         }

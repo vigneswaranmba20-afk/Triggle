@@ -283,24 +283,77 @@
 .ep-student .ep-chapter-grid .discover-chapter :is(strong, .discover-chapter-meta) { grid-column: 1 / -1; }
 .ep-chapter-grid .discover-chapter strong { font-size: 1.0625rem; line-height: 1.5; }
 .ep-chapter-grid .discover-chapter .discover-chapter-meta { align-self: end; font-weight: 450; line-height: 1.5; }
-.ep-filters { display: grid; grid-template-columns: minmax(0, 1fr); gap: .375rem; }
-.ep-mark-filters, .ep-year-filter { display: flex; flex-wrap: wrap; gap: .25rem .375rem; align-items: center; }
+.ep-chapter-label {
+  display: block;
+  margin-bottom: .2rem;
+  font-size: .52em;
+  line-height: 1.45;
+  color: var(--text-navigation);
+}
+.ep-filters {
+  display: grid;
+  gap: .65rem;
+  width: 100%;
+  max-width: var(--ver-reader-width);
+  padding: .75rem;
+  border: 1px solid var(--bond-border);
+  border-radius: var(--ver-radius-surface);
+  background: var(--surface-content);
+}
+.ep-mark-filters, .ep-year-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  align-items: center;
+}
+.ep-filter-label { font-size: .9rem; font-weight: 700; margin-inline-end: .35rem; }
+.ep-mark-filters > .ep-filter-label { flex: 0 0 100%; }
 .ep-filter-link, #epYear {
   max-width: 100%;
-  min-height: 48px;
-  min-width: 48px;
-  border: 1px solid var(--ver-control-edge);
-  border-radius: var(--ver-radius);
-  background: var(--surface-content);
+  min-height: 44px;
+  min-width: 44px;
+  padding: .3rem .72rem;
+  border: 1px solid #b4a6a4;
+  border-radius: 999px;
+  background: #fbf8f5;
   color: var(--text-primary);
-  padding: .375rem .625rem;
   font: inherit;
   font-size: .9375rem;
 }
-.ep-student .ep-filter-link { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
-.ep-filter-link[aria-current] { font-weight: 700; border-color: var(--text-navigation); background: var(--bond-selection); box-shadow: inset 0 -2px var(--text-navigation); }
-.ep-year-label { font-size: .875rem; font-weight: 650; }
-.ep-year-filter .ep-text-link { margin-inline-start: .375rem; }
+.ep-student .ep-filter-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .28rem;
+  text-decoration: none;
+}
+.ep-filter-link .ep-icon { display: inline-flex; --ver-icon: .9rem; }
+.ep-filter-link:hover, #epYear:hover { border-color: var(--bond-burgundy); }
+.ep-student .ep-filter-link[aria-current] {
+  font-weight: 700;
+  border-color: var(--bond-burgundy);
+  background: var(--bond-burgundy);
+  color: white;
+}
+.ep-filters :is(a, select):focus-visible { outline: 2px solid var(--bond-burgundy); outline-offset: 2px; }
+.ep-year-select { position: relative; display: inline-flex; min-width: 0; max-width: 100%; }
+#epYear { appearance: none; padding-inline-end: 2rem; }
+.ep-year-select::after {
+  position: absolute;
+  inset-inline-end: .8rem;
+  inset-block-start: calc(50% - .3rem);
+  width: .48rem;
+  height: .48rem;
+  border: solid var(--text-primary);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  pointer-events: none;
+  content: '';
+}
+.ep-year-filter .ep-text-link { min-height: 44px; padding-inline: .35rem; font-size: .9rem; }
+@media (forced-colors: active) {
+  .ep-student .ep-filter-link[aria-current] { border-color: Highlight; color: Highlight; }
+}
 .ep-mark-group h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem; }
 .ep-group-count { font-weight: 450; }
 .ep-preview { font-weight: 550; color: var(--text-primary); font-size: 1.0625rem; line-height: 1.6; min-width: 0; }

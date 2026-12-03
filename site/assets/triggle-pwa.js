@@ -10,24 +10,21 @@
   const isAndroidBundled = () => isNativeAndroid() || document.documentElement.hasAttribute('data-android-bundled');
   const standalone = matchMedia('(display-mode: standalone)');
   const isStandalone = () => standalone.matches || navigator.standalone === true || isNativeAndroid();
-  const appVersion = () => document.documentElement.dataset.appVersion || '1.0.2';
+  const appVersion = () => document.documentElement.dataset.appVersion || document.documentElement.dataset.webVersion;
+  const supportsSafariInstall = () => /iPhone|iPad|iPod/i.test(navigator.userAgent) &&
+    /Version\/[\d.]+.*Safari/i.test(navigator.userAgent);
   const strings = {
     en: {
-      install: 'Install Samacheer Maths', about: 'About Samacheer Maths', close: 'Close',
-      title: 'Samacheer Maths — Classes 9 & 10',
-      subtitle: 'Samacheer Kalvi Mathematics — Grades 9 & 10',
-      benefits: 'Free in English and Tamil. No account required. Previously downloaded lessons are available offline while they remain on this device.',
+      install: 'Install Samacheer Maths', about: 'About Samacheer Maths', details: 'App details', publishedBy: 'Published by VER labs', close: 'Close',
+      title: 'Samacheer Maths',
+      offlineWeb: 'Downloaded lessons can be read offline while they’re stored on this device. Open a lesson online first. Videos and official exam PDFs require an internet connection.',
       offlineAndroid: 'Works completely offline for all Class 9 and Class 10 chapters, step-by-step solutions, concepts, and diagrams. Optional video lessons require an internet connection.',
       versionLabel: v => `Version ${v} · Published by VER labs`,
       privacy: 'Privacy Policy',
       website: 'Official Website (samacheermaths.in)',
       disclaimer: 'Independent educational application by VER labs. Not affiliated with, endorsed by, or an official application of the Government of Tamil Nadu, the Tamil Nadu State Board, or SCERT Tamil Nadu.',
-      publisher: '© 2026 VER labs · Independent learning app aligned with the Tamil Nadu State Board curriculum.',
-      native: 'Install from this browser without a Play Store download.',
-      android: 'Open the browser menu ⋮ and look for Install app or Add to Home screen. If the menu offers only a shortcut, it opens Samacheer Maths in your browser. If the option is missing, try opening this page directly in Chrome.',
-      edge: 'In Microsoft Edge, open the menu and look for Apps or Add to phone. Menu options vary by device.',
+      native: 'Install from this browser to open Samacheer Maths from your device’s app list.',
       ios: 'In Safari, open Share and choose Add to Home Screen.',
-      browser: 'In Chrome or Edge, look for Install in the address bar or browser menu. You can also use Samacheer Maths in this browser.',
       installed: 'Samacheer Maths is running as an installed app.', confirmed: 'This browser reported that Samacheer Maths was installed.',
       accepted: 'Installation accepted. Check your home screen or app drawer.',
       dismissed: 'Installation dismissed. You can keep learning here.',
@@ -38,21 +35,16 @@
       g12Body: 'Class 12 lessons are currently being prepared and verified against the Samacheer Kalvi syllabus. All Class 9 and Class 10 chapters, step-by-step solutions, diagrams, and interactive concepts are ready for offline learning.',
     },
     ta: {
-      install: 'சமச்சீர் கணிதம் செயலியை நிறுவுக', about: 'சமச்சீர் கணிதம் பற்றி', close: 'மூடு',
-      title: 'சமச்சீர் கணிதம் — 9 மற்றும் 10 ஆம் வகுப்புகள்',
-      subtitle: 'சமச்சீர் கல்வி கணிதம் — 9 மற்றும் 10 ஆம் வகுப்புகள்',
-      benefits: 'ஆங்கிலத்திலும் தமிழிலும் இலவசம். கணக்கு தேவையில்லை. ஏற்கெனவே பதிவிறக்கம் செய்த பாடங்கள் இந்தச் சாதனத்தில் இருக்கும் வரை இணையமின்றிப் படிக்கலாம்.',
+      install: 'சமச்சீர் கணிதம் செயலியை நிறுவுக', about: 'சமச்சீர் கணிதம் பற்றி', details: 'செயலி விவரங்கள்', publishedBy: 'VER labs வெளியீடு', close: 'மூடு',
+      title: 'சமச்சீர் கணிதம்',
+      offlineWeb: 'பதிவிறக்கிய பாடங்கள் இந்தச் சாதனத்தில் இருக்கும் வரை இணையமின்றிப் படிக்கலாம். பாடத்தை முதலில் இணைய இணைப்புடன் திறக்கவும். காணொளிகளுக்கும் அதிகாரப்பூர்வத் தேர்வு PDF கோப்புகளுக்கும் இணையம் தேவை.',
       offlineAndroid: '9 மற்றும் 10 ஆம் வகுப்புகளின் அனைத்து அத்தியாயங்கள், படிப்படியான தீர்வுகள், கருத்துகள் மற்றும் படங்கள் முழுமையாக இணையமின்றி இயங்கும். விருப்பக் காணொளிப் பாடங்களுக்கு மட்டும் இணைய இணைப்பு தேவை.',
       versionLabel: v => `பதிப்பு ${v} · VER labs வெளியீடு`,
       privacy: 'தனியுரிமைக் கொள்கை',
       website: 'அதிகாரப்பூர்வ இணையதளம் (samacheermaths.in)',
       disclaimer: 'இது VER labs வெளியிடும் சுயாதீனக் கல்விச் செயலியாகும். தமிழ்நாடு அரசு, தமிழ்நாடு மாநிலப் பாடத்திட்ட வாரியம் அல்லது SCERT தமிழ்நாடு ஆகியவற்றின் அதிகாரப்பூர்வ செயலி அல்ல.',
-      publisher: '© 2026 VER labs · தமிழ்நாடு மாநிலப் பாடத்திட்டத்தைப் பின்பற்றும் தனித்த கல்விச் செயலி.',
-      native: 'Play Store இலிருந்து பதிவிறக்கம் செய்யாமல் இந்த உலாவியிலேயே நிறுவலாம்.',
-      android: 'உலாவியின் ⋮ பட்டியலில் Install app அல்லது Add to Home screen என்பதைத் தேடுங்கள். குறுக்குவழி மட்டும் கிடைத்தால், அது சமச்சீர் கணிதம் தளத்தை உலாவியில் திறக்கும். அந்தத் தேர்வு இல்லாவிட்டால், இந்தப் பக்கத்தை Chrome உலாவியில் நேரடியாகத் திறக்கவும்.',
-      edge: 'Microsoft Edge பட்டியலில் Apps அல்லது Add to phone என்பதைத் தேடுங்கள். சாதனத்தைப் பொறுத்துத் தேர்வுகள் மாறலாம்.',
+      native: 'இந்த உலாவியிலிருந்து நிறுவி, சாதனத்தின் செயலிப் பட்டியலில் சமச்சீர் கணிதத்தைத் திறக்கலாம்.',
       ios: 'Safari உலாவியில் Share பட்டியலில் உள்ள Add to Home Screen என்பதைத் தேர்ந்தெடுங்கள்.',
-      browser: 'Chrome அல்லது Edge உலாவியின் முகவரிப் பட்டையிலோ பட்டியலிலோ Install என்பதைத் தேடுங்கள். இந்த உலாவியிலேயே சமச்சீர் கணிதம் தளத்தைப் பயன்படுத்தலாம்.',
       installed: 'சமச்சீர் கணிதம் நிறுவப்பட்ட செயலியாக இயங்குகிறது.', confirmed: 'சமச்சீர் கணிதம் செயலி நிறுவப்பட்டதாக இந்த உலாவி தெரிவித்துள்ளது.',
       accepted: 'நிறுவுதல் ஏற்கப்பட்டது. முகப்புத் திரையையோ செயலிப் பட்டியலையோ பார்க்கவும்.',
       dismissed: 'நிறுவுதல் தவிர்க்கப்பட்டது. இங்கேயே தொடர்ந்து படிக்கலாம்.',
@@ -76,6 +68,7 @@
 
   function routeCopy(lang, grade, chapterObj) {
     const ta = lang === 'ta';
+    const showGrade12 = !isAndroidBundled() && window.TriggleStudentRelease?.grade12Mode === 'PUBLIC';
     const homeTitle = strings[lang].title;
     if (chapterObj && (grade === 9 || grade === 10)) {
       const chTitle = chapterObj.title[lang] || chapterObj.title.en;
@@ -109,9 +102,11 @@
     }
     return {
       title: homeTitle,
-      description: ta
-        ? 'தமிழ்நாடு சமச்சீர் கல்வி கணிதம் — ஒன்பதாம் வகுப்பு கணிதம் மற்றும் பத்தாம் வகுப்பு கணிதம்: இலவச படிப்படியான பயிற்சி விடைகள், கருத்து விளக்கங்கள் மற்றும் படங்கள்.'
-        : 'Free Samacheer Kalvi Maths for Classes 9 & 10 in English and Tamil medium. Step-by-step Class 9 and Class 10 Maths solutions, visual concepts and diagrams.',
+      description: showGrade12
+        ? (ta ? '9, 10, 12 ஆம் வகுப்புகளுக்கான இலவச சமச்சீர் கல்வி கணிதம். ஆங்கிலத்திலும் தமிழிலும் பாடங்களும் தேர்வுப் பயிற்சியும் உள்ளன.'
+          : 'Free Samacheer Kalvi Maths for Classes 9, 10 and 12 in English and Tamil. Explore chapters, step-by-step explanations and Class 10 and 12 public exam practice.')
+        : (ta ? '9, 10 ஆம் வகுப்புகளுக்கான இலவச சமச்சீர் கல்வி கணிதம். ஆங்கிலத்திலும் தமிழிலும் பாடங்களைக் கற்கலாம்.'
+          : 'Free Samacheer Kalvi Maths for Classes 9 and 10 in English and Tamil. Explore chapters and step-by-step explanations.'),
     };
   }
 
@@ -139,13 +134,6 @@
   }
   const language = () => document.documentElement.lang === 'ta' ? 'ta' : 'en';
 
-  function browserHelp(t) {
-    const agent = navigator.userAgent;
-    if (/iPhone|iPad|iPod/i.test(agent)) return t.ios;
-    if (/Android/i.test(agent)) return /EdgA/i.test(agent) ? t.edge : t.android;
-    return t.browser;
-  }
-
   function updateGrade12Dialog() {
     if (!g12Dialog) return;
     const t = strings[language()];
@@ -170,50 +158,37 @@
 
   function update() {
     const t = strings[language()];
-    const nativeApp = isNativeAndroid();
+    const nativeApp = isAndroidBundled();
     const installed = isStandalone() || confirmed;
-    // Update dedicated About triggers (always visible, separated from browser PWA install)
-    for (const button of document.querySelectorAll('[data-triggle-about]')) {
-      button.hidden = false;
-      if (button.textContent !== t.about) button.textContent = t.about;
-      button.setAttribute('aria-haspopup', 'dialog');
-      button.setAttribute('aria-controls', dialog.id);
-    }
-    // Update browser PWA install triggers (hidden inside native Android app)
-    for (const button of document.querySelectorAll('[data-triggle-install]:not([data-triggle-about])')) {
-      if (nativeApp) {
-        button.hidden = true;
-        continue;
-      }
-      const title = installed ? t.about : t.install;
-      if (button.textContent === title && button.hasAttribute('aria-controls')) continue;
-      button.hidden = false;
-      button.textContent = title;
+    const canInstall = !nativeApp && !installed && Boolean(prompt || supportsSafariInstall());
+    for (const button of document.querySelectorAll('[data-triggle-about], [data-triggle-install]')) {
+      const details = button.hasAttribute('data-triggle-about');
+      button.hidden = !details && !canInstall;
+      const label = details ? t.details : t.install;
+      if (button.textContent !== label) button.textContent = label;
       button.setAttribute('aria-haspopup', 'dialog');
       button.setAttribute('aria-controls', dialog.id);
     }
     updateGrade12Dialog();
-    const title = installed || opener?.hasAttribute('data-triggle-about') ? t.about : t.install;
+    const installing = canInstall && opener?.hasAttribute('data-triggle-install');
+    const title = installing ? t.install : t.about;
     const ver = appVersion();
     const state = [t, installed, nativeApp, title, outcome, prompt, navigator.onLine, ver];
     if (display?.every((value,index) => value === state[index])) return;
     display = state;
     get('triggleInstallClose').setAttribute('aria-label', t.close);
     get('triggleInstallTitle').textContent = title;
-    get('triggleInstallSubtitle').textContent = t.subtitle;
-    get('triggleInstallBenefits').textContent = t.benefits;
-    get('triggleInstallPublisher').textContent = t.publisher;
-    get('triggleInstallHelp').textContent = installed ? '' : prompt ? t.native : browserHelp(t);
-    get('triggleInstallStatus').textContent = isStandalone() ? t.installed : confirmed ? t.confirmed : t[outcome] || '';
-    install.hidden = installed || !prompt;
+    get('triggleInstallHelp').textContent = installing ? (prompt ? t.native : t.ios) : '';
+    get('triggleInstallStatus').textContent = installed ? (confirmed ? t.confirmed : t.installed) : t[outcome] || '';
+    install.hidden = !installing || !prompt;
     install.textContent = t.install;
     const aboutVersion = get('triggleAboutVersion');
     const aboutOffline = get('triggleAboutOffline');
     const aboutPrivacy = get('triggleAboutPrivacy');
     const aboutWebsite = get('triggleAboutWebsite');
     const aboutDisclaimer = get('triggleAboutDisclaimer');
-    if (aboutVersion) aboutVersion.textContent = t.versionLabel(ver);
-    if (aboutOffline) aboutOffline.textContent = t.offlineAndroid;
+    if (aboutVersion) aboutVersion.textContent = ver ? t.versionLabel(ver) : t.publishedBy;
+    if (aboutOffline) aboutOffline.textContent = nativeApp ? t.offlineAndroid : t.offlineWeb;
     if (aboutPrivacy) aboutPrivacy.textContent = t.privacy;
     if (aboutWebsite) aboutWebsite.textContent = t.website;
     if (aboutDisclaimer) aboutDisclaimer.textContent = t.disclaimer;
@@ -234,7 +209,7 @@
     update();
   });
   install.addEventListener('click', async () => {
-    if (!prompt || isStandalone()) return;
+    if (!prompt || isStandalone() || isAndroidBundled()) return;
     const nativePrompt = prompt;
     prompt = undefined;
     install.disabled = true;
@@ -257,13 +232,14 @@
       return;
     }
     const button = event.target.closest('[data-triggle-about], [data-triggle-install]');
-    if (!button || dialog.open) return;
+    if (!button || button.hidden || dialog.open) return;
     opener = button;
     update();
     dialog.showModal();
   });
   dialog.addEventListener('close', () => {
-    if (opener?.isConnected) opener.focus({preventScroll:true});
+    if (opener?.isConnected && !opener.hidden) opener.focus({preventScroll:true});
+    else document.querySelector('.home-footer-links [data-triggle-about]')?.focus({preventScroll:true});
     opener = undefined;
     outcome = undefined;
   });

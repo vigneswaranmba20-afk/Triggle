@@ -109,6 +109,7 @@
         <span class="home-chapter-count">${g.chapters.length} ${escapeHtml(t.homeChapterCount)}</span>
       </a>`;
     }
+    const isPublic = (opts.grade12Mode || window.TriggleStudentRelease?.grade12Mode) === 'PUBLIC';
     const isAndroidApp = Boolean(androidRelease ||
       (typeof document !== 'undefined' && (document.documentElement.hasAttribute('data-android-bundled') || document.documentElement.classList.contains('android-native'))) ||
       (typeof window !== 'undefined' && window.Capacitor && typeof window.Capacitor.isNativePlatform === 'function' && window.Capacitor.isNativePlatform())
@@ -117,12 +118,13 @@
       if(androidRelease)return '';
       const enabled=opts.grade12Preview||window.TriggleStudentRelease?.grade12Preview;
       if(!enabled)return '';
-      const isPublic=(opts.grade12Mode||window.TriggleStudentRelease?.grade12Mode)==='PUBLIC';
       const href='./g12-preview/'+(lang==='ta'?'?lang=ta':'?lang=en')+'#home';
       if(isPublic && !isAndroidApp){
+        const chapterCount = opts.grade12ChapterCount ?? window.TriggleStudentRelease?.grade12ChapterCount ??
+          grades.find(entry => entry.grade === 12)?.chapters.length;
         return `<a class="discover-grade discover-grade-12 g12-preview-entry" href="${href}">
-          <span class="home-grade-label">${lang==='ta'?'வகுப்பு 12':'Class 12'} (+2)</span>
-          <span class="home-chapter-count">${lang==='ta'?'அத்தியாயங்களைப் பார்க்க':'Explore chapters'}</span>
+          <span class="home-grade-label">${t.class} <b>12</b></span>
+          <span class="home-chapter-count">${chapterCount === undefined ? '' : chapterCount + ' ' + t.homeChapterCount}</span>
         </a>`;
       }
       const lockedInner=`<span class="g12-card-top">
@@ -136,35 +138,63 @@
       }
       return `<a class="g12-preview-entry g12-card-locked" href="${href}">${lockedInner}</a>`;
     }
-    function examPapersCard(){
-      if(androidRelease)return '';
-      const href='./exam-papers/'+(lang==='ta'?'?lang=ta':'');
-      const title=lang==='ta'?'பொதுத் தேர்வு வினாத்தாள்கள்':'Public Exam Papers';
-      const sub=lang==='ta'?'10 ஆம் வகுப்பு · 2022–2026 அரசுப் பொதுத் தேர்வு கணிதம்':'Class 10 · 2022–2026 official DGE Mathematics papers';
-      return `<a class="home-exam-entry" href="${href}" data-exam-papers-entry>
-        <span class="home-exam-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l5 5v13H6z"/><path d="M15 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span>
-        <span class="home-exam-copy">
-          <span class="home-exam-title">${escapeHtml(title)}</span>
-          <span class="home-exam-sub">${escapeHtml(sub)}</span>
-        </span>
-        <span class="home-exam-arrow" aria-hidden="true">→</span>
-      </a>`;
+    const homeCopy = lang === 'ta' ? {
+      papers: 'பொதுத் தேர்வு வினாத்தாள்கள்',
+      papersIntro: 'முந்தைய வினாத்தாள்களையும் படிப்படியான விடைகளையும் பார்க்கலாம்.',
+      intro: 'தமிழ்நாடு மாநிலப் பாடத்திட்ட மாணவர்களுக்கு இலவசக் கல்வி.',
+      publicStudy: '9, 10, 12 ஆம் வகுப்புகளுக்கான பாடங்களும், 10, 12 ஆம் வகுப்புகளுக்கான தேர்வுப் பயிற்சியும் ஆங்கிலத்திலும் தமிழிலும் உள்ளன. கணக்கு தேவையில்லை.',
+      study: '9, 10 ஆம் வகுப்புகளுக்கான பாடங்களையும் படிப்படியான விளக்கங்களையும் ஆங்கிலத்திலும் தமிழிலும் படிக்கலாம். கணக்கு தேவையில்லை.',
+      privacy: 'தனியுரிமை',
+      details: 'செயலி விவரங்கள்',
+    } : {
+      papers: 'Public Exam Papers',
+      papersIntro: 'Explore past papers and worked answers.',
+      intro: 'Free learning for Tamil Nadu State Board students.',
+      publicStudy: 'Study chapters for Classes 9, 10 and 12, and practise for Class 10 and 12 exams in English and Tamil. No account required.',
+      study: 'Read chapters and step-by-step explanations for Classes 9 and 10 in English and Tamil. No account required.',
+      privacy: 'Privacy',
+      details: 'App details',
+    };
+    function examPapersSection() {
+      if (isAndroidApp) return '';
+      const glyph = window.TriggleGlyph;
+      const destinations = (isPublic ? [10, 12] : [10]).map(grade => {
+        const query = grade === 12 ? '?class=12&amp;mode=public' + (lang === 'ta' ? '&amp;lang=ta' : '')
+          : lang === 'ta' ? '?lang=ta' : '';
+        return `<a class="home-exam-entry" href="./exam-papers/${query}" data-exam-papers-entry>
+          <span>${t.class} ${grade}</span><span class="home-exam-arrow" aria-hidden="true">${glyph?.icon('next') || '→'}</span>
+        </a>`;
+      }).join('');
+      return `<section class="home-exam-section" aria-labelledby="home-exam-title">
+        <div class="home-section-heading">
+          <span class="home-exam-icon" aria-hidden="true">${glyph?.icon('papers') || ''}</span>
+          <div><h2 id="home-exam-title">${homeCopy.papers}</h2><p>${homeCopy.papersIntro}</p></div>
+        </div>
+        <div class="home-exam-destinations">${destinations}</div>
+      </section>`;
     }
     let body='';
     if(mode==='home'){
-      const aboutAttrs = isAndroidApp ? 'data-triggle-about' : 'data-triggle-install data-triggle-about';
-      const showcase = typeof window !== 'undefined' ? window.TriggleVideoShowcase : null;
-      const exam = examPapersCard();
       body=`<div class="discover-home-minimal">
         <section class="discover-home-classes" aria-labelledby="discover-classes-title">
           <h1 id="discover-classes-title">${escapeHtml(t.classes)}</h1>
           <div class="discover-grade-grid">${visibleGrades.map(gradeCard).join('')}${grade12Card()}</div>
         </section>
-        ${exam ? `<section class="home-exam-section" aria-label="${lang==='ta'?'தேர்வு வினாத்தாள்கள்':'Exam papers'}">${exam}</section>` : ''}
-        ${showcase?.renderHomepageShowcase({lang,isAndroidApp,routeBase}) || ''}
+        ${examPapersSection()}
+        <section class="home-about" aria-labelledby="home-about-title">
+          <div class="home-section-heading">
+            <img src="./icons/icon-80.png" width="36" height="36" alt="">
+            <div><h2 id="home-about-title">${t.about}</h2><p>${homeCopy.intro}</p></div>
+          </div>
+          <p>${isPublic && !isAndroidApp ? homeCopy.publicStudy : homeCopy.study}</p>
+          <button type="button" class="triggle-app-info" data-triggle-install hidden></button>
+        </section>
         <footer class="home-copyright">
-          <button type="button" class="triggle-app-info" ${aboutAttrs}>${escapeHtml(t.about)}</button>
           <small>© 2026 VER labs</small>
+          <div class="home-footer-links">
+            <a href="./privacy.html">${homeCopy.privacy}</a>
+            <button type="button" data-triggle-about>${homeCopy.details}</button>
+          </div>
         </footer>
       </div>`;
     }else{
@@ -185,46 +215,7 @@
         '<label for="discover-jump">'+escapeHtml(t.quick)+'</label>'+
         '<select id="discover-jump" data-jump>'+jumpOptions(g.grade)+'</select></section>';
     }
-    const startupTpl=mode==='home'&&!window.TriggleVideoShowcase&&typeof document!=='undefined'
-      ?document.getElementById('startup-'+(lang==='ta'?'ta':'en')):null;
-    if (mode==='home' && startupTpl) {
-      root.replaceChildren(startupTpl.content.cloneNode(true));
-      root.querySelector('[data-static-home]')?.removeAttribute('data-static-home');
-      const sc=root.querySelector('[data-spotlight-showcase]');
-      const hydrate=()=>{
-        const rel=window.TriggleStudentRelease;
-        if(!rel||typeof rel.loadSpotlight!=='function')return Promise.resolve(null);
-        return rel.loadSpotlight().then(api=>{
-          if(api && sc?.isConnected && !sc.dataset.hydrated){
-            sc.dataset.hydrated='1';
-            api.attachHomepageShowcase(root,{lang,isAndroidApp,routeBase});
-          }
-          return api;
-        }).catch(()=>null);
-      };
-      if(sc){
-        const warm=()=>{hydrate();};
-        sc.addEventListener('pointerenter',warm,{once:true});
-        sc.addEventListener('touchstart',warm,{once:true,passive:true});
-        sc.addEventListener('focusin',warm,{once:true});
-        sc.addEventListener('click',e=>{
-          if(sc.dataset.hydrated)return;
-          const btn=e.target.closest('[data-spotlight-play],[data-spotlight-play-btn],[data-spotlight-audio],[data-open-video-library]');
-          if(!btn)return;
-          e.preventDefault();
-          hydrate().then(api=>{
-            if(!api || !btn.isConnected)return;
-            if(btn.hasAttribute('data-spotlight-play'))root.querySelector('[data-spotlight-play]')?.click();
-            else if(btn.hasAttribute('data-spotlight-play-btn'))root.querySelector('[data-spotlight-play-btn]')?.click();
-            else if(btn.dataset.spotlightAudio)root.querySelector('[data-spotlight-audio="'+btn.dataset.spotlightAudio+'"]')?.click();
-            else if(btn.hasAttribute('data-open-video-library'))root.querySelector('[data-open-video-library]')?.click();
-          });
-        });
-      }
-    } else root.innerHTML=body;
-    if (mode==='home' && typeof window !== 'undefined' && window.TriggleVideoShowcase) {
-      window.TriggleVideoShowcase.attachHomepageShowcase(root, { lang, isAndroidApp, routeBase });
-    }
+    root.innerHTML=body;
     const switchClass=root.querySelector('[data-switch-class]');
     const classOptions=root.querySelector('#discover-class-options');
     if(switchClass&&classOptions){
