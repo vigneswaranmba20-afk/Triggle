@@ -46,7 +46,8 @@ def records():
         ], [
             b('The real roots are positive, negative or zero. At most two are positive and at most one is negative, so at most three are real. A ninth-degree polynomial has nine complex roots when counted with multiplicity.',
               'மெய்யெண் மூலங்கள் மிகையெண், குறையெண் அல்லது பூச்சியமாக இருக்கலாம். அதிகபட்சம் இரு மிகையெண் மூலங்களும் ஒரு குறையெண் மூலமும் இருப்பதால் மெய்யெண் மூலங்கள் அதிகபட்சம் மூன்று. ஒன்பதாம் படிக் கோவைக்கு மடங்குகளுடன் எண்ணும்போது ஒன்பது கலப்பெண் மூலங்கள் உள்ளன.'),
-        ], b('There are at least six non-real solutions.', 'குறைந்தபட்சம் ஆறு மெய்யற்ற கலப்பெண் தீர்வுகள் உள்ளன.', r'9-(2+1)=6')),
+        ], b('There are at least six non-real solutions, counted with multiplicity.',
+             'மடங்குகளுடன் எண்ணும்போது குறைந்தபட்சம் ஆறு மெய்யற்ற கலப்பெண் தீர்வுகள் உள்ளன.', r'9-(2+1)=6')),
         q('4', [
             b('Take out the common seventh power and factor the remaining quadratic.',
               'ஏழாம் அடுக்கைப் பொதுக் காரணியாகப் பிரித்து, மீதமுள்ள இருபடிக் கோவையைக் காரணிப்படுத்துக.',
@@ -63,5 +64,6 @@ def records():
         ], [
             b(r'Only the factor «x» can vanish for real inputs. Since the bracket is 3 at zero, the zero has multiplicity one. The degree is nine, leaving eight non-real zeros counted with multiplicity.',
               r'மெய்யெண் உள்ளீடுகளில் «x» என்ற காரணி மட்டுமே பூச்சியமாக முடியும். பூச்சியத்தில் அடைப்புக்குறிக்குள் உள்ள மதிப்பு 3 என்பதால் பூச்சிய மூலத்தின் மடங்கு ஒன்று. படி ஒன்பது என்பதால் மடங்குகளுடன் எண்ணினால் எட்டு மெய்யற்ற கலப்பெண் பூச்சியமாக்கிகள் உள்ளன.'),
-        ], b('Exactly one real zero, 0, and eight non-real zeros.', '0 என்ற ஒரே மெய்யெண் பூச்சியமாக்கியும் எட்டு மெய்யற்ற கலப்பெண் பூச்சியமாக்கிகளும் உள்ளன.')),
+        ], b('There is one real zero at 0. The eight remaining zeros are non-real when counted with multiplicity.',
+             '0 என்ற ஒரே மெய்யெண் பூச்சியமாக்கி உள்ளது. மடங்குகளுடன் எண்ணும்போது எஞ்சிய எட்டு பூச்சியமாக்கிகளும் மெய்யற்றவை.')),
     ]

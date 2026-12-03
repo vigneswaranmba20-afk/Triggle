@@ -46,6 +46,10 @@ def verify():
     n = symbols('n', integer=True, positive=True)
     assert (4**n)**(3/(2*n)) == 8
     assert solveset(8*t**2-63*t-8, t, domain=Interval.open(0, S.Infinity)) == {8}
+    for parameter, base in [(q(3, 4), -4**q(3, 4)), (q(3, 2), -q(1, 8))]:
+        power = base**(3/(2*parameter))
+        assert power in (8, -q(1, 8))
+        assert 8*power - 8/power == 63
     candidates = [b/(2*a), 3*a/b]
     assert expand(2*prod(t-root for root in candidates)) == expand(2*t**2-(b/a+6*a/b)*t+3)
     assert [a*root**2 for root in candidates] == [b**2/(4*a), 9*a**3/b**2]

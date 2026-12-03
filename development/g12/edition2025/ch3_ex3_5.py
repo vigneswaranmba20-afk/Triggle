@@ -50,10 +50,18 @@ def records():
               r'«n\ne0» எனக் கொண்டு நேர்ம மெய்யெண் களத்தில் «t=x^{\frac{3}{2n}}>0» எனப் பிரதியிடுக. «t»-ஆல் பெருக்குக.',
               r'8t^2-63t-8=(t-8)(8t+1)=0', r't=8=2^3\implies x=2^{2n}'),
         ], [
-            b(r'The negative exponent gives the reciprocal «\dfrac1t», so zero cannot be used. For positive integer «n», negative «x» gives no real value because the reduced exponent has even denominator. The negative root «-\dfrac18» of the quadratic is outside the substitution domain.',
-              r'எதிர்ம அடுக்கு «\dfrac1t» என்ற பெருக்கல் தலைகீழியைத் தருகிறது. எனவே பூச்சியத்தைப் பயன்படுத்த முடியாது. நேர்ம முழு எண் «n»-க்கு சுருக்கிய அடுக்கின் பகுதி இரட்டைப்படை என்பதால் எதிர்ம «x»-க்கு மெய் மதிப்பு கிடைக்காது. இருபடிச் சமன்பாட்டின் எதிர்ம மூலம் «-\dfrac18» பிரதியீட்டுக் களத்திற்கு வெளியே உள்ளது.'),
+            b(r'The negative exponent gives the reciprocal «\dfrac1t», so «x=0» is excluded. For nonzero integer «n», the reduced exponent has even denominator, so a negative base has no real value. The positive real solution is the one in both printed answer keys.',
+              r'எதிர்ம அடுக்கு «\dfrac1t» என்ற பெருக்கல் தலைகீழியைத் தருவதால் «x=0» நீக்கப்படுகிறது. பூச்சியமற்ற முழு எண் «n»-க்கு சுருக்கிய அடுக்கின் பகுதி இரட்டைப்படை. எனவே எதிர்ம அடிமானத்திற்கு மெய் மதிப்பு கிடைக்காது. இரு விடைப் பட்டியல்களிலும் நேர்ம மெய்த் தீர்வே கொடுக்கப்பட்டுள்ளது.'),
+            b(r'The printed question leaves the parameter domain open. For negative «x», a real rational power is possible if «\dfrac{3}{2n}=\dfrac pq» in lowest terms with odd positive «q». In that case the sign of «t» is «(-1)^p».',
+              r'அச்சிட்ட வினாவில் அளவுருவின் களம் குறிப்பிடப்படவில்லை. «\dfrac{3}{2n}=\dfrac pq» என்பது சுருக்கிய பின்னமாகவும் «q» மிகை ஒற்றைப்படை எண்ணாகவும் இருந்தால் எதிர்ம «x»-க்கு மெய் விகிதமுறு அடுக்கை வரையறுக்கலாம். அப்போது «t»-ன் குறி «(-1)^p».'),
+            b(r'An even «p» gives «t=8» and an odd «p» gives «t=-\dfrac18». Solving for the absolute value and taking the negative base gives:',
+              r'«p» இரட்டைப்படை எனில் «t=8»; «p» ஒற்றைப்படை எனில் «t=-\dfrac18». அறுதி மதிப்பைக் கண்ட பின் எதிர்ம அடிமானத்தை எடுத்தால் கீழுள்ள தீர்வுகள் கிடைக்கும்.',
+              r'p\equiv0\pmod2:\quad x=-4^n',
+              r'p\equiv1\pmod2:\quad x=-4^{-n}'),
             b('Substitution checks the original difference.', 'மீண்டும் பிரதியிட்டால் கொடுத்த வித்தியாசம் கிடைக்கிறது.', r'8\cdot8-8\cdot\dfrac18=64-1=63'),
-        ], b('On the stated real domain the solution is', 'குறிப்பிட்ட மெய்யெண் களத்தில் தீர்வு', r'x=4^n')),
+        ], b('For nonzero integer n, or when the domain is positive x, the solution is shown below. The extended working gives the additional negative-base cases.',
+             'பூச்சியமற்ற முழு எண் n-க்கு அல்லது நேர்ம x களத்தில் தீர்வு கீழே உள்ளது. எதிர்ம அடிமானத்திற்குரிய கூடுதல் நிலைகள் விரிவான தீர்வில் உள்ளன.',
+             r'x=4^n')),
 
         q('4', [
             b(r'For real radicals and defined fractions, require «a,b\ne0» and «\dfrac xa>0». Set «t=\sqrt{\dfrac xa}>0», so the other radical is «\dfrac1t».',
