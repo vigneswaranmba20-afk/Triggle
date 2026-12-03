@@ -349,7 +349,7 @@ html[lang=ta] .home-active .home-grade-label { font-size: clamp(1.25rem, 2.4vw, 
   border: 1px solid #e5cbd0;
   border-radius: .65rem;
   background: #f1dfe2;
-  color: #702d3a;
+  color: var(--text-navigation);
 }
 .home-exam-destinations {
   display: grid;
@@ -367,12 +367,12 @@ html[lang=ta] .home-active .home-grade-label { font-size: clamp(1.25rem, 2.4vw, 
   border: 1px solid #cfabb4;
   border-radius: .65rem;
   background: var(--surface-content);
-  color: #702d3a;
+  color: var(--text-navigation);
   font-weight: 700;
   text-decoration: none;
   overflow-wrap: anywhere;
 }
-.home-exam-entry:hover { background: #fcf8f8; border-color: #702d3a; }
+.home-exam-entry:hover { background: #fcf8f8; border-color: var(--text-navigation); }
 .home-exam-arrow { display: flex; flex: none; --ver-icon: 1rem; }
 .home-active .home-copyright { margin: 0; padding-top: .15rem; }
 .home-footer-links { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
