@@ -40,6 +40,8 @@ def check():
     assert [not (a and b) or not a for a,b in two]==[False,True,True,True]
     original=~(p|q)|(p|(p&~r))
     dual=~(p&q)&(p&(p|~r))
+    first_choice=~(p&q)&(p|(p&~r))
+    assert s.simplify_logic(s.Xor(first_choice,dual))==s.false
     for bits in product((s.true,s.false),repeat=3):
         direct=dual.subs(dict(zip((p,q,r),bits,strict=True)))
         flipped=original.subs(dict(zip((p,q,r),map(lambda a:~a,bits),strict=True)))
