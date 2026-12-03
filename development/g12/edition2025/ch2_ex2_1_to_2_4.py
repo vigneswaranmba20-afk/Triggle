@@ -15,7 +15,8 @@ def records():
         q(1, "1", 54, 60,
           [b("Simplify: «i^{1947} + i^{1950}»", "சுருக்குக: «i^{1947} + i^{1950}»")],
           [
-              b("Divide each exponent by 4 because «i^4 = 1».", "«i^4 = 1» என்பதால் ஒவ்வொரு அடுக்கையும் 4-ஆல் வகுக்கவும்.",
+              b("Use the remainder of each exponent on division by 4, since «i^4=1».",
+                "«i^4=1» என்பதால் ஒவ்வொரு அடுக்கையும் 4-ஆல் வகுக்கும்போது கிடைக்கும் மீதியைப் பயன்படுத்துக.",
                 r"\begin{aligned} 1947 &= 4(486) + 3 \implies i^{1947} = i^3 = -i \\ 1950 &= 4(487) + 2 \implies i^{1950} = i^2 = -1 \end{aligned}"),
               b("Add the two simplified values.", "இரு மதிப்புகளையும் கூட்டவும்.",
                 r"i^{1947} + i^{1950} = -i + (-1) = -1 - i")
@@ -31,7 +32,8 @@ def records():
         q(1, "2", 54, 60,
           [b("Simplify: «i^{1948} - i^{-1869}»", "சுருக்குக: «i^{1948} - i^{-1869}»")],
           [
-              b("Reduce both exponents modulo 4.", "இரு அடுக்குகளையும் 4-ன் மடங்காகச் சுருக்கவும்.",
+              b("Write each exponent as a multiple of 4 plus a remainder from 0 to 3.",
+                "ஒவ்வொரு அடுக்கையும் 4-ன் ஒரு மடங்குடன் 0 முதல் 3 வரையிலான மீதியைக் கூட்டி எழுதவும்.",
                 r"\begin{aligned} 1948 &= 4(487) + 0 \implies i^{1948} = i^0 = 1 \\ -1869 &= 4(-468) + 3 \implies i^{-1869} = i^3 = -i \end{aligned}"),
               b("Subtract the second term from the first.", "முதல் உறுப்பிலிருந்து இரண்டாவது உறுப்பைக் கழிக்கவும்.",
                 r"i^{1948} - i^{-1869} = 1 - (-i) = 1 + i")
@@ -274,8 +276,8 @@ def records():
                 "«\\text{LHS} = \\text{RHS} = 6 - 7i» என்பதால் கூட்டலின் சேர்ப்புப் பண்பு நிறுவப்பட்டது.")
           ],
           [
-              b("Associativity of addition means the grouping of parentheses does not change the sum.",
-                "கூட்டலின் சேர்ப்புப் பண்பு என்பது அடைப்புக்குறிகளின் வரிசையை மாற்றினாலும் கூடுதல் மாறாது என்பதாகும்."),
+              b("Associativity lets us regroup the same terms in the same order. Both groupings give the same sum.",
+                "உறுப்புகளின் வரிசையைப் பேணியபடி அவற்றை வேறு விதமாகத் தொகுத்தாலும் கூடுதல் மாறாது. இதுவே கூட்டலின் சேர்ப்புப் பண்பு."),
               b("Verification: both sides have real part «1 + 0 + 5 = 6» and imaginary part «-3 - 4 + 0 = -7».",
                 "சரிபார்ப்பு: இரு பக்கங்களிலும் மெய்ப்பகுதி «6», கற்பனைப் பகுதி «-7».")
           ],
@@ -336,7 +338,9 @@ def records():
           [
               b("The additive inverse of «z» is «-z», and for «z = x + iy \\neq 0» the multiplicative inverse is «z^{-1} = \\dfrac{x - iy}{x^2 + y^2}».",
                 "«z»-ன் கூட்டல் நேர்மாறு «-z»; மேலும் «z = x + iy \\neq 0»-ன் பெருக்கல் நேர்மாறு «z^{-1} = \\dfrac{x - iy}{x^2 + y^2}» ஆகும்.",
-                r"\begin{aligned} -z_1 &= -2 - 5i, & z_1^{-1} &= \frac{2 - 5i}{2^2 + 5^2} = \frac{1}{29}(2 - 5i) \\ -z_2 &= 3 + 4i, & z_2^{-1} &= \frac{-3 + 4i}{(-3)^2 + (-4)^2} = \frac{1}{25}(-3 + 4i) \\ -z_3 &= -1 - i, & z_3^{-1} &= \frac{1 - i}{1^2 + 1^2} = \frac{1}{2}(1 - i) \end{aligned}")
+                r"\begin{aligned}-z_1&=-2-5i\\z_1^{-1}&=\frac{2-5i}{2^2+5^2}=\frac{1}{29}(2-5i)\end{aligned}",
+                r"\begin{aligned}-z_2&=3+4i\\z_2^{-1}&=\frac{-3+4i}{(-3)^2+(-4)^2}=\frac{1}{25}(-3+4i)\end{aligned}",
+                r"\begin{aligned}-z_3&=-1-i\\z_3^{-1}&=\frac{1-i}{1^2+1^2}=\frac12(1-i)\end{aligned}")
           ],
           [
               b("Verification: «z_1 + (-z_1) = 0» and «z_1 \\cdot z_1^{-1} = \\dfrac{(2+5i)(2-5i)}{29} = \\dfrac{4+25}{29} = 1».",
@@ -345,7 +349,9 @@ def records():
                 "பொதுவான தவறு: பகுதியில் «x^2 + y^2»-க்குப் பதிலாக «x^2 - y^2» என எழுதுவது அல்லது கற்பனைப் பகுதியின் குறியை மாற்ற மறப்பது.")
           ],
           b("Additive and multiplicative inverses", "கூட்டல் மற்றும் பெருக்கல் நேர்மாறுகள்",
-            r"-z_1 = -2-5i,\; z_1^{-1}=\frac{1}{29}(2-5i);\quad -z_2 = 3+4i,\; z_2^{-1}=\frac{1}{25}(-3+4i);\quad -z_3 = -1-i,\; z_3^{-1}=\frac{1}{2}(1-i)")),
+            r"-z_1=-2-5i,\quad z_1^{-1}=\frac{1}{29}(2-5i)",
+            r"-z_2=3+4i,\quad z_2^{-1}=\frac{1}{25}(-3+4i)",
+            r"-z_3=-1-i,\quad z_3^{-1}=\frac{1}{2}(1-i)")),
 
         # --- Exercise 2.4 (EN p.65, TA p.71) ---
         q(4, "1-i", 65, 71,

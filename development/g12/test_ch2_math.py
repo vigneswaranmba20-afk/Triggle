@@ -109,9 +109,16 @@ def verify_ex2_3():
     a, b, c = sp.Integer(3), -7 * I, 5 + 4 * I
     assert simplify(a * (b + c) - (a * b + a * c)) == 0 and "15 - 9i" in item(3, "2-i")['answer']['math'][0]
     assert simplify((a + b) * c - (a * c + b * c)) == 0 and "43 - 23i" in item(3, "2-ii")['answer']['math'][0]
-    for zz, inv_z in [(2 + 5 * I, Rational(1, 29) * (2 - 5 * I)), (-3 - 4 * I, Rational(1, 25) * (-3 + 4 * I)), (1 + I, Rational(1, 2) * (1 - I))]:
+    inverse_rows = item(3, "3")['answer']['math']
+    for index, (zz, inv_z) in enumerate(
+        [(2 + 5 * I, Rational(1, 29) * (2 - 5 * I)), (-3 - 4 * I, Rational(1, 25) * (-3 + 4 * I)), (1 + I, Rational(1, 2) * (1 - I))],
+        start=1,
+    ):
         assert simplify(zz * inv_z - 1) == 0
-    assert "29" in item(3, "3")['answer']['math'][0] and "25" in item(3, "3")['answer']['math'][0]
+        denominator = expand(zz * conj(zz))
+        row = inverse_rows[index - 1]
+        assert f"-z_{index}=" in row and f"z_{index}^{{-1}}=" in row
+        assert fr"\frac{{1}}{{{denominator}}}" in row
     print("PASS Ex 2.3 (5 items): associative, distributive, additive & multiplicative inverses.")
 
 
@@ -258,13 +265,29 @@ def verify_ex2_7():
 def verify_ex2_8():
     om = Rational(-1, 2) + I * sqrt(3) / 2
     a, b_, c = sp.symbols('a b c')
-    expr1 = (a + b_ * om + c * om**2) / (b_ + c * om + a * om**2) + (a + b_ * om + c * om**2) / (c + a * om + b_ * om**2)
+    first_denominator = b_ + c * om + a * om**2
+    second_denominator = c + a * om + b_ * om**2
+    expr1 = (a + b_ * om + c * om**2) / first_denominator + (a + b_ * om + c * om**2) / second_denominator
     assert simplify(expr1.subs({a: 2, b_: 3, c: 5})) == -1 and item(8, "1")['answer']['math'][0] == "-1"
+    assert simplify(first_denominator.subs({a: 1, b_: 1, c: 1})) == 0
+    assert simplify(second_denominator.subs({a: 1, b_: 1, c: 1})) == 0
     assert simplify((sqrt(3) / 2 + I / 2)**5 + (sqrt(3) / 2 - I / 2)**5 - (-sqrt(3))) == 0 and item(8, "2")['answer']['math'][0] == r"-\sqrt{3}"
     e3 = ((1 + sin(pi / 10) + I * cos(pi / 10)) / (1 + sin(pi / 10) - I * cos(pi / 10)))**10
     assert simplify(e3 - 1) == 0 and item(8, "3")['answer']['math'][0] == "1"
     for k in ["4-i", "4-ii", "4-iii", "4-iv"]:
         item(8, k)
+    x = (1 + I*sqrt(3))/2
+    y = conj(x)
+    assert simplify(x + 1/x) == simplify(y + 1/y) == 1
+    # At alpha=beta=pi/3 and m=n=1, these values differ from all
+    # four unqualified printed results.
+    for actual, printed in [
+        (x/y + y/x, 2),
+        (x*y - 1/(x*y), I*sqrt(3)),
+        (x/y - y/x, 0),
+        (x*y + 1/(x*y), -1),
+    ]:
+        assert simplify(actual - printed) != 0
     roots5 = [3 * exp(I * pi / 3), sp.Integer(-3), 3 * exp(I * 5 * pi / 3)]
     for rt in roots5:
         assert simplify(rt**3 + 27) == 0

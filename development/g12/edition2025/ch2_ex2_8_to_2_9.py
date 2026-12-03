@@ -3,27 +3,31 @@ from content import block as b, ch2_item as q
 
 
 def records():
+    root_branches = b(
+        r"Each quadratic gives the two indicated sign choices. The printed result follows for the choices «x=e^{i\alpha}» and «y=e^{i\beta}».",
+        r"ஒவ்வொரு இருபடிச் சமன்பாட்டிற்கும் காட்டப்பட்ட இரு குறித் தேர்வுகள் கிடைக்கும். «x=e^{i\alpha}», «y=e^{i\beta}» என எடுத்தால் அச்சிடப்பட்ட முடிவு கிடைக்கும்.",
+        r"x^2-2x\cos\alpha+1=0\quad\Rightarrow\quad x=e^{\pm i\alpha}",
+        r"y^2-2y\cos\beta+1=0\quad\Rightarrow\quad y=e^{\pm i\beta}",
+    )
     return [
         # --- Exercise 2.8 (EN p.92, TA p.98) ---
         q(8, "1", 92, 98,
           [b("If «\\omega \\neq 1» is a cube root of unity, show that «\\dfrac{a + b\\omega + c\\omega^2}{b + c\\omega + a\\omega^2} + \\dfrac{a + b\\omega + c\\omega^2}{c + a\\omega + b\\omega^2} = -1».",
              "«\\omega \\neq 1» என்பது ஒன்றின் மூன்றாம் படி மூலம் எனில் «\\dfrac{a + b\\omega + c\\omega^2}{b + c\\omega + a\\omega^2} + \\dfrac{a + b\\omega + c\\omega^2}{c + a\\omega + b\\omega^2} = -1» என நிறுவுக.")],
           [
-              b("Use «\\omega^3 = 1» to rewrite the numerator in each fraction so it matches its denominator.",
-                "«\\omega^3 = 1» என்பதைப் பயன்படுத்தி ஒவ்வொரு பின்னத்தின் தொகுதியையும் பகுதிக்கு ஏற்ப மாற்றி எழுதுக.",
-                r"\begin{aligned} \frac{a + b\omega + c\omega^2}{b + c\omega + a\omega^2} &= \frac{\omega^2(a\omega + b\omega^2 + c)}{b + c\omega + a\omega^2} \cdot \text{? No, } \omega^2(b + c\omega + a\omega^2) = a\omega^4 + b\omega^2 + c\omega^3 = a\omega + b\omega^2 + c \\ \text{Instead: } \frac{a\omega^3 + b\omega + c\omega^2}{b + c\omega + a\omega^2} &= \frac{\omega(a\omega^2 + b + c\omega)}{b + c\omega + a\omega^2} = \omega \end{aligned}"),
-              b("Similarly, multiply the second numerator's «a» and «b» by «\\omega^3 = 1».",
-                "அதேபோல் இரண்டாவது பின்னத்தின் தொகுதியில் «\\omega^3 = 1» எனப் பிரதியிடவும்.",
-                r"\frac{a\omega^3 + b\omega^4 + c\omega^2}{c + a\omega + b\omega^2} = \frac{\omega^2(a\omega + b\omega^2 + c)}{c + a\omega + b\omega^2} = \omega^2"),
-              b("Add the two results using «1 + \\omega + \\omega^2 = 0».",
-                "«1 + \\omega + \\omega^2 = 0» எனக் கொண்டு கூட்டவும்.",
+              b(r"Let «N=a+b\omega+c\omega^2». Work where the two original denominators are nonzero. Multiplication by the shown powers of «\omega» gives the common numerator because «\omega^3=1».",
+                r"«N=a+b\omega+c\omega^2» என்க. இரு பகுதிகளும் பூச்சியமற்றபோது கணக்கிடுக. «\omega^3=1» என்பதால் கீழ்க்காணும் அடுக்குகளால் பெருக்கும்போது பொதுத் தொகுதி கிடைக்கும்.",
+                r"\omega(b+c\omega+a\omega^2)=a+b\omega+c\omega^2=N",
+                r"\omega^2(c+a\omega+b\omega^2)=a+b\omega+c\omega^2=N"),
+              b("The quotients are «\\omega» and «\\omega^2». Add them using «1+\\omega+\\omega^2=0».",
+                "ஈவுகள் «\\omega», «\\omega^2». «1+\\omega+\\omega^2=0» என்பதைக் கொண்டு அவற்றைக் கூட்டவும்.",
                 r"\omega + \omega^2 = -1")
           ],
           [
-              b("Note that the denominators are assumed nonzero. Replacing «1» with «\\omega^3» lets us factor out «\\omega» or «\\omega^2» cleanly without expanding.",
-                "பகுதிகள் பூச்சியமற்றவை எனக் கருதப்படுகிறது. «1»-க்குப் பதிலாக «\\omega^3» என எழுதுவதால் «\\omega» அல்லது «\\omega^2»-ஐ எளிதாகப் பொதுவாக எடுக்க முடிகிறது.")
+              b("The two denominators vanish exactly when «N=0». For example, «a=b=c=1» makes «N=1+\\omega+\\omega^2=0» and both original fractions are undefined.",
+                "«N=0» எனும் நிலையில்தான் இரு பகுதிகளும் பூச்சியமாகின்றன. எடுத்துக்காட்டாக «a=b=c=1» எனில் «N=1+\\omega+\\omega^2=0»; இரு அசல் பின்னங்களும் வரையறுக்கப்படவில்லை.")
           ],
-          b("Shown: «\\omega + \\omega^2 = -1»", "நிறுவப்பட்டது: «\\omega + \\omega^2 = -1»", r"-1")),
+          b("Where both denominators are nonzero, the sum is", "இரு பகுதிகளும் பூச்சியமற்றபோது கூடுதல்", r"-1")),
 
         q(8, "2", 92, 98,
           [b("Show that «\\left(\\dfrac{\\sqrt{3}}{2} + \\dfrac{i}{2}\\right)^5 + \\left(\\dfrac{\\sqrt{3}}{2} - \\dfrac{i}{2}\\right)^5 = -\\sqrt{3}».",
@@ -45,8 +49,8 @@ def records():
           [b("Find the value of «\\left(\\dfrac{1 + \\sin\\frac{\\pi}{10} + i\\cos\\frac{\\pi}{10}}{1 + \\sin\\frac{\\pi}{10} - i\\cos\\frac{\\pi}{10}}\\right)^{10}».",
              "«\\left(\\dfrac{1 + \\sin\\frac{\\pi}{10} + i\\cos\\frac{\\pi}{10}}{1 + \\sin\\frac{\\pi}{10} - i\\cos\\frac{\\pi}{10}}\\right)^{10}»-ன் மதிப்பு காண்க.")],
           [
-              b("Let «z = \\sin\\frac{\\pi}{10} + i\\cos\\frac{\\pi}{10} = \\cos\\frac{2\\pi}{5} + i\\sin\\frac{2\\pi}{5}». Since «|z| = 1», we have «\\bar{z} = \\dfrac{1}{z}».",
-                "«z = \\sin\\frac{\\pi}{10} + i\\cos\\frac{\\pi}{10} = \\operatorname{cis}\\frac{2\\pi}{5}» என்க. «|z| = 1» என்பதால் «\\bar{z} = \\dfrac{1}{z}».",
+              b("Let «z = \\sin\\frac{\\pi}{10} + i\\cos\\frac{\\pi}{10} = \\cos\\frac{2\\pi}{5} + i\\sin\\frac{2\\pi}{5}». Its modulus is 1, so «\\bar z=1/z». Its argument gives «z\\ne-1», so «1+z» can be cancelled.",
+                "«z = \\sin\\frac{\\pi}{10} + i\\cos\\frac{\\pi}{10} = \\operatorname{cis}\\frac{2\\pi}{5}» என்க. «|z|=1» என்பதால் «\\bar z=1/z». அதன் வீச்சிலிருந்து «z\\ne-1»; எனவே «1+z»-ஐச் சுருக்கலாம்.",
                 r"\frac{1 + z}{1 + \bar{z}} = \frac{1 + z}{1 + \frac{1}{z}} = z = \cos\frac{2\pi}{5} + i\sin\frac{2\pi}{5}"),
               b("Raise to the 10th power by De Moivre's theorem.", "டி மாய்வரின் தேற்றத்தால் 10-ஆம் அடுக்கைக் காண்க.",
                 r"z^{10} = \cos\left(10 \cdot \frac{2\pi}{5}\right) + i\sin\left(10 \cdot \frac{2\pi}{5}\right) = \cos 4\pi + i\sin 4\pi = 1")
@@ -63,57 +67,61 @@ def records():
           [b("If «2\\cos\\alpha = x + \\dfrac{1}{x}» and «2\\cos\\beta = y + \\dfrac{1}{y}», show that «\\dfrac{x}{y} + \\dfrac{y}{x} = 2\\cos(\\alpha - \\beta)».",
              "«2\\cos\\alpha = x + \\dfrac{1}{x}» மற்றும் «2\\cos\\beta = y + \\dfrac{1}{y}» எனக் கொண்டு, «\\dfrac{x}{y} + \\dfrac{y}{x} = 2\\cos(\\alpha - \\beta)» என நிறுவுக.")],
           [
-              b("Solve «x + \\dfrac{1}{x} = 2\\cos\\alpha» to get «x = \\cos\\alpha + i\\sin\\alpha» (or its conjugate) and «y = \\cos\\beta + i\\sin\\beta».",
-                "«x = \\cos\\alpha + i\\sin\\alpha» மற்றும் «y = \\cos\\beta + i\\sin\\beta» என்க.",
+              root_branches,
+              b("For the displayed choice, divide by subtracting the angles and add the quotient to its reciprocal.",
+                "காட்டப்பட்ட தேர்வில் கோணங்களைக் கழித்து வகுக்கவும். ஈவையும் அதன் தலைகீழியையும் கூட்டவும்.",
                 r"\begin{aligned} \frac{x}{y} &= \cos(\alpha - \beta) + i\sin(\alpha - \beta) \\ \frac{y}{x} &= \cos(\alpha - \beta) - i\sin(\alpha - \beta) \\ \frac{x}{y} + \frac{y}{x} &= 2\cos(\alpha - \beta) \end{aligned}")
           ],
           [
-              b("From «x^2 - (2\\cos\\alpha)x + 1 = 0», the roots are «\\cos\\alpha \\pm i\\sin\\alpha».",
-                "«x^2 - (2\\cos\\alpha)x + 1 = 0» சமன்பாட்டின் மூலங்கள் «\\cos\\alpha \\pm i\\sin\\alpha» ஆகும்.")
+              b(r"The givens also allow «\alpha=\beta=\pi/3», «x=e^{i\pi/3}», and «y=e^{-i\pi/3}». Then the sum of the quotients is «2\cos(2\pi/3)=-1». The printed right-hand side is «2\cos(0)=2».",
+                r"«\alpha=\beta=\pi/3», «x=e^{i\pi/3}», «y=e^{-i\pi/3}» ஆகியவையும் கொடுத்த சமன்பாடுகளை நிறைவு செய்கின்றன. இப்போது ஈவுகளின் கூடுதல் «2\cos(2\pi/3)=-1». அச்சிட்ட வலப்பக்கம் «2\cos(0)=2».")
           ],
-          b("Shown: «2\\cos(\\alpha - \\beta)»", "நிறுவப்பட்டது", r"2\cos(\alpha - \beta)")),
+          b("For the stated root choices, the sum is", "குறிப்பிட்ட மூலத் தேர்வுகளுக்கு ஈவுகளின் கூடுதல்", r"2\cos(\alpha-\beta)")),
 
         q(8, "4-ii", 92, 98,
           [b("If «2\\cos\\alpha = x + \\dfrac{1}{x}» and «2\\cos\\beta = y + \\dfrac{1}{y}», show that «xy - \\dfrac{1}{xy} = 2i\\sin(\\alpha + \\beta)».",
              "«2\\cos\\alpha = x + \\dfrac{1}{x}» மற்றும் «2\\cos\\beta = y + \\dfrac{1}{y}» எனக் கொண்டு, «xy - \\dfrac{1}{xy} = 2i\\sin(\\alpha + \\beta)» என நிறுவுக.")],
           [
-              b("Multiply «x = \\operatorname{cis}\\alpha» and «y = \\operatorname{cis}\\beta».",
-                "«x = \\operatorname{cis}\\alpha» மற்றும் «y = \\operatorname{cis}\\beta» ஆகியவற்றைப் பெருக்கவும்.",
+              root_branches,
+              b("For the displayed choice, multiply the roots and subtract the reciprocal of the product.",
+                "காட்டப்பட்ட தேர்வில் மூலங்களைப் பெருக்கிப் பெருக்கற்பலனிலிருந்து அதன் தலைகீழியைக் கழிக்கவும்.",
                 r"\begin{aligned} xy &= \cos(\alpha + \beta) + i\sin(\alpha + \beta) \\ \frac{1}{xy} &= \cos(\alpha + \beta) - i\sin(\alpha + \beta) \\ xy - \frac{1}{xy} &= 2i\sin(\alpha + \beta) \end{aligned}")
           ],
           [
-              b("Subtracting a unit-modulus number and its reciprocal isolates «2i\\sin\\theta».",
-                "அலகு மட்டு கொண்ட எண்ணிலிருந்து அதன் தலைகீழியைக் கழித்தால் «2i\\sin\\theta» கிடைக்கும்.")
+              b(r"With «\alpha=\beta=\pi/3», «x=e^{i\pi/3}», and «y=e^{-i\pi/3}», the givens still hold. Then «xy=1» and the difference is zero. The printed right-hand side is «i\sqrt3».",
+                r"«\alpha=\beta=\pi/3», «x=e^{i\pi/3}», «y=e^{-i\pi/3}» ஆகியவையும் கொடுத்த நிபந்தனைகளை நிறைவு செய்கின்றன. அப்போது «xy=1»; வேறுபாடு பூச்சியம். அச்சிட்ட வலப்பக்கம் «i\sqrt3».")
           ],
-          b("Shown: «2i\\sin(\\alpha + \\beta)»", "நிறுவப்பட்டது", r"2i\sin(\alpha + \beta)")),
+          b("For the stated root choices, the difference is", "குறிப்பிட்ட மூலத் தேர்வுகளுக்கு வேறுபாடு", r"2i\sin(\alpha+\beta)")),
 
         q(8, "4-iii", 92, 98,
           [b("If «2\\cos\\alpha = x + \\dfrac{1}{x}» and «2\\cos\\beta = y + \\dfrac{1}{y}», show that «\\dfrac{x^m}{y^n} - \\dfrac{y^n}{x^m} = 2i\\sin(m\\alpha - n\\beta)».",
              "«2\\cos\\alpha = x + \\dfrac{1}{x}» மற்றும் «2\\cos\\beta = y + \\dfrac{1}{y}» எனக் கொண்டு, «\\dfrac{x^m}{y^n} - \\dfrac{y^n}{x^m} = 2i\\sin(m\\alpha - n\\beta)» என நிறுவுக.")],
           [
-              b("By De Moivre's theorem, «x^m = \\operatorname{cis}(m\\alpha)» and «y^n = \\operatorname{cis}(n\\beta)».",
-                "டி மாய்வரின் தேற்றப்படி «x^m = \\operatorname{cis}(m\\alpha)» மற்றும் «y^n = \\operatorname{cis}(n\\beta)».",
+              root_branches,
+              b("For the displayed choice and integers «m,n», use De Moivre’s theorem to take the powers, then subtract the reciprocal of the quotient.",
+                "காட்டப்பட்ட தேர்வுக்கும் முழு எண்கள் «m,n»-க்கும் டி மாய்வர் தேற்றத்தால் அடுக்குகளைக் காண்க. ஈவிலிருந்து அதன் தலைகீழியைக் கழிக்கவும்.",
                 r"\begin{aligned} \frac{x^m}{y^n} &= \cos(m\alpha - n\beta) + i\sin(m\alpha - n\beta) \\ \frac{y^n}{x^m} &= \cos(m\alpha - n\beta) - i\sin(m\alpha - n\beta) \\ \frac{x^m}{y^n} - \frac{y^n}{x^m} &= 2i\sin(m\alpha - n\beta) \end{aligned}")
           ],
           [
-              b("Verification: when «m=1, n=1», this reduces to «\\frac{x}{y} - \\frac{y}{x} = 2i\\sin(\\alpha - \\beta)».",
-                "சரிபார்ப்பு: «m=1, n=1» எனில் «\\frac{x}{y} - \\frac{y}{x} = 2i\\sin(\\alpha - \\beta)».")
+              b(r"Set «m=n=1» and «\alpha=\beta=\pi/3». The allowed roots «x=e^{i\pi/3}», «y=e^{-i\pi/3}» give a difference of «2i\sin(2\pi/3)=i\sqrt3». The printed right-hand side is zero.",
+                r"«m=n=1», «\alpha=\beta=\pi/3» என்க. அனுமதிக்கப்படும் மூலங்கள் «x=e^{i\pi/3}», «y=e^{-i\pi/3}» கொடுக்கும் வேறுபாடு «2i\sin(2\pi/3)=i\sqrt3». அச்சிட்ட வலப்பக்கம் பூச்சியம்.")
           ],
-          b("Shown: «2i\\sin(m\\alpha - n\\beta)»", "நிறுவப்பட்டது", r"2i\sin(m\alpha - n\beta)")),
+          b("For the stated root choices, the difference is", "குறிப்பிட்ட மூலத் தேர்வுகளுக்கு வேறுபாடு", r"2i\sin(m\alpha-n\beta)")),
 
         q(8, "4-iv", 92, 98,
           [b("If «2\\cos\\alpha = x + \\dfrac{1}{x}» and «2\\cos\\beta = y + \\dfrac{1}{y}», show that «x^m y^n + \\dfrac{1}{x^m y^n} = 2\\cos(m\\alpha + n\\beta)».",
              "«2\\cos\\alpha = x + \\dfrac{1}{x}» மற்றும் «2\\cos\\beta = y + \\dfrac{1}{y}» எனக் கொண்டு, «x^m y^n + \\dfrac{1}{x^m y^n} = 2\\cos(m\\alpha + n\\beta)» என நிறுவுக.")],
           [
-              b("Multiply «x^m = \\operatorname{cis}(m\\alpha)» and «y^n = \\operatorname{cis}(n\\beta)».",
-                "«x^m = \\operatorname{cis}(m\\alpha)» மற்றும் «y^n = \\operatorname{cis}(n\\beta)» ஆகியவற்றைப் பெருக்கவும்.",
+              root_branches,
+              b("For the displayed choice and integers «m,n», use De Moivre’s theorem to take the powers, then add the product and its reciprocal.",
+                "காட்டப்பட்ட தேர்வுக்கும் முழு எண்கள் «m,n»-க்கும் டி மாய்வர் தேற்றத்தால் அடுக்குகளைக் காண்க. பெருக்கற்பலனையும் அதன் தலைகீழியையும் கூட்டவும்.",
                 r"\begin{aligned} x^m y^n &= \cos(m\alpha + n\beta) + i\sin(m\alpha + n\beta) \\ \frac{1}{x^m y^n} &= \cos(m\alpha + n\beta) - i\sin(m\alpha + n\beta) \\ x^m y^n + \frac{1}{x^m y^n} &= 2\cos(m\alpha + n\beta) \end{aligned}")
           ],
           [
-              b("These four identities are standard building blocks for trigonometric sums and Chebyshev-type expansions.",
-                "இந்நான்கு முற்றொருமைகளும் முக்கோணவியல் கூடுதல்கள் மற்றும் அடுக்கு விரிவாக்கங்களுக்கு அடித்தளமாக உள்ளன.")
+              b(r"Set «m=n=1» and «\alpha=\beta=\pi/3». The allowed roots «x=e^{i\pi/3}», «y=e^{-i\pi/3}» give «xy=1» and the sum is 2. The printed right-hand side is «2\cos(2\pi/3)=-1».",
+                r"«m=n=1», «\alpha=\beta=\pi/3» என்க. அனுமதிக்கப்படும் மூலங்கள் «x=e^{i\pi/3}», «y=e^{-i\pi/3}» எனில் «xy=1»; கூடுதல் 2. அச்சிட்ட வலப்பக்கம் «2\cos(2\pi/3)=-1».")
           ],
-          b("Shown: «2\\cos(m\\alpha + n\\beta)»", "நிறுவப்பட்டது", r"2\cos(m\alpha + n\beta)")),
+          b("For the stated root choices, the sum is", "குறிப்பிட்ட மூலத் தேர்வுகளுக்கு கூடுதல்", r"2\cos(m\alpha+n\beta)")),
 
         q(8, "5", 92, 98,
           [b("Solve the equation «z^3 + 27 = 0».", "«z^3 + 27 = 0» என்ற சமன்பாட்டைத் தீர்க்க.")],
@@ -126,7 +134,7 @@ def records():
           ],
           [
               b("In rectangular form, the three roots are «\\frac{3}{2} + i\\frac{3\\sqrt{3}}{2}», «-3», and «\\frac{3}{2} - i\\frac{3\\sqrt{3}}{2}». Notice they sit equally spaced by «120^\\circ» on the circle of radius «3».",
-                "செவ்வக வடிவில் மூன்று மூலங்களும் ஆரம் «3» கொண்ட வட்டத்தில் «120^\\circ» இடைவெளியில் சமமாக அமைந்துள்ளன.")
+                "செவ்வக வடிவில் மூன்று மூலங்கள் «\\frac{3}{2}+i\\frac{3\\sqrt{3}}{2}», «-3», «\\frac{3}{2}-i\\frac{3\\sqrt{3}}{2}». அவை ஆரம் «3» கொண்ட வட்டத்தில் «120^\\circ» இடைவெளியில் அமைகின்றன.")
           ],
           b("The roots are", "தீர்வுகள்", r"3\operatorname{cis}\frac{\pi}{3},\quad -3,\quad 3\operatorname{cis}\frac{5\pi}{3}")),
 
@@ -158,7 +166,7 @@ def records():
           ],
           [
               b("The sum of all «n»th roots of unity (for «n \\ge 2») is always «0». Removing the real root «1» leaves «-1».",
-                "ஒன்றின் அனைத்து «n»-ஆம் படி மூலங்களின் கூடுதல் எப்போதும் «0» ஆகும். மெய் மூலம் «1»-ஐ நீக்கினால் «-1» கிடைக்கும்."),
+                "«n\\ge2» எனில் ஒன்றின் அனைத்து «n»-ஆம் படி மூலங்களின் கூடுதல் «0». மெய் மூலம் «1»-ஐ நீக்கினால் «-1» கிடைக்கும்."),
               b("Common mistake: answering «0» by forgetting that the sum starts at «k = 1» rather than «k = 0».",
                 "பொதுவான தவறு: கூடுதல் «k = 0»-க்குப் பதிலாக «k = 1»-ல் தொடங்குவதை மறந்து «0» என எழுதுவது.")
           ],
@@ -185,7 +193,7 @@ def records():
              "«\\omega \\neq 1» என்பது ஒன்றின் முப்படி மூலம் எனில், «(1 + \\omega)(1 + \\omega^2)(1 + \\omega^4)(1 + \\omega^8)\\cdots(1 + \\omega^{2^{11}}) = 1» என நிறுவுக.")],
           [
               b("Reduce the exponents of «\\omega» modulo 3 using «2^2 \\equiv 1 \\pmod{3}».",
-                "«2^2 \\equiv 1 \\pmod{3}» என்பதால் «\\omega»-ன் அடுக்குகளை 3-ன் மடங்காகச் சுருக்கவும்.",
+                "«2^2 \\equiv 1 \\pmod{3}» என்பதால் «\\omega»-ன் அடுக்குகளை 3-ஆல் வகுத்துக் கிடைக்கும் மீதிகளைக் கொண்டு சுருக்கவும்.",
                 r"\omega^{2^0} = \omega,\quad \omega^{2^1} = \omega^2,\quad \omega^{2^2} = \omega^4 = \omega,\quad \omega^{2^3} = \omega^8 = \omega^2,\;\ldots"),
               b("The 12 factors alternate between «(1 + \\omega)» and «(1 + \\omega^2)», forming 6 identical pairs.",
                 "12 காரணிகளும் «(1 + \\omega)» மற்றும் «(1 + \\omega^2)» என மாறி மாறி 6 சோடிகளாக அமைகின்றன.",
