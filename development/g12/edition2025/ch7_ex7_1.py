@@ -17,8 +17,8 @@ def records():
               'இரு வெவ்வேறு நேரங்களைச் சராசரி திசைவேகம் ஒப்பிடுகிறது. நிலை–நேர வரைபடத்தில் இரு புள்ளிகளையும் இணைக்கும் வெட்டுக்கோட்டின் சாய்வே அது. இடைவெளி முழுவதும் துகள் ஆதியிலிருந்து விலகுவதால் தேர்ந்தெடுத்த குறி நேர்மம்.'),
         ],b('Average velocity is 21 m/s away from the origin.','சராசரி திசைவேகம் ஆதியிலிருந்து விலகும் திசையில் வினாடிக்கு 21 மீட்டர்.')),
         q('1-ii',[
-            b('Differentiate the position function and evaluate at the two times.',
-              'நிலைச் சார்பை வகையிட்டு இரு நேரங்களிலும் மதிப்பிடுக.',
+            b(r'Find the instantaneous velocity separately at «t=3» and «t=6». Differentiate the position function, then substitute each time.',
+              r'«t=3», «t=6» ஆகிய ஒவ்வொரு கணத்திலும் கணப்பொழுது திசைவேகத்தைக் காண்க. நிலைச் சார்பை வகையிட்டுப் பின்னர் ஒவ்வொரு நேரத்தையும் பிரதியிடுக.',
               r'v(t)=s^{\prime}(t)=4t+3',r'v(3)=15,\quad v(6)=27'),
         ],[
             b('Instantaneous velocity is the limiting slope as the time interval shrinks to a point. Evaluate the derivative at each time separately. Positive values indicate motion away from the origin with the chosen coordinate.',
