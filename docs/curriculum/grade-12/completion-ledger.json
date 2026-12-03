@@ -179,7 +179,7 @@
     "recordedOn": "2026-12-03",
     "status": "partial review, candidate pending publication",
     "recordHash": "SHA-256 of UTF-8 normalized JSON (sorted keys, ensure_ascii=false, compact separators).",
-    "questionBundleSha256": "1ca0c315699011226c3bc268438f94a92dbd5a3b500e8580707cffbe1c399888",
+    "questionBundleSha256": "3a8d6c6e962c758ddbcd7a4e6d76d91635eabd04e1dd760ad0226194b8dd4a78",
     "report": "reports/euclid-v2.md",
     "defaultEvidence": {
       "source": "2025 source locator retained. Whole-book SHA-256 and exercise headings checked. Page image and full wording pending unless explicit.",
@@ -190,11 +190,11 @@
       "live": "EUCLID corrections not live-verified at the checkpoint."
     },
     "counts": {
-      "reviewed": 286,
-      "corrected": 73,
+      "reviewed": 298,
+      "corrected": 76,
       "unresolvedReviewedExercises": 0,
       "sourceBlocked": 0,
-      "notReviewed": 810
+      "notReviewed": 798
     },
     "inventory": {
       "byChapter": {
@@ -243,8 +243,8 @@
           "figureRecords": 4,
           "conceptPages": 0,
           "workshopScenes": 0,
-          "reviewed": 8,
-          "corrected": 4
+          "reviewed": 20,
+          "corrected": 7
         },
         "5": {
           "exercises": 6,
@@ -458,7 +458,7 @@
         "2.8",
         "2.9"
       ],
-      "verifiedQuestionFigureRecords": 18
+      "verifiedQuestionFigureRecords": 21
     },
     "concepts": {
       "reviewed": {
@@ -1187,7 +1187,15 @@
       "grade12Reviewed": 170,
       "exerciseRecordsCorrected": 35,
       "mainQualityRun": 47081305542,
-      "releaseVerification": "production workflow pending when the follow-up was prepared"
+      "releaseVerification": "deployed and live verified on both production hosts",
+      "cloudflareRun": 47085430977,
+      "liveRevision": "aff61232283d391b",
+      "questionsSha256": "95b9bea23de5a35569816b5dae6c71ab2955fc78dbc0b08539ce210b094fd9b2",
+      "liveHosts": [
+        "https://samacheermaths.in/site/g12-preview/",
+        "https://triggle-direct.pages.dev/site/g12-preview/"
+      ],
+      "liveEvidence": "Identical anonymous question bundles on both hosts. Chromium checked the bilingual Argand and frustum figures, selected corrected routes, Tamil preference, open explanations, cache activation, offline reload and shared Grades 9 and 10 navigation."
     },
     "secondBatch": {
       "pullRequest": 547,
@@ -1712,18 +1720,18 @@
           "numberedQuestions": 7,
           "terminalItems": 12,
           "questions": {
-            "g12-ch4-ex4.1-q1-i": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"not reviewed","contentSha256":"3c8dfab7651ca93ab69b53319d5892832cd893b14e7fc02c8dcb9fb6b6adaa8b"}},
-            "g12-ch4-ex4.1-q1-ii": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"not reviewed","contentSha256":"b1844f516cc7b5f6092e27f2b2d60a8cfb7a86ffe9ff55795a5c3561a965f7a7"}},
-            "g12-ch4-ex4.1-q2-i": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"not reviewed","contentSha256":"d47759e860a1567253d9692e9f9bf49306849d3d264c0b28046fee640c887df8"}},
-            "g12-ch4-ex4.1-q2-ii": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"not reviewed","contentSha256":"99ee04cbb833d3331a36ead0cfab959353471cf412c77d251a6a272c64644016"}},
-            "g12-ch4-ex4.1-q2-iii": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"not reviewed","contentSha256":"d56b5c63736693e6ed5005eb746072af228207f51ef4105134f838fe45a33c70"}},
-            "g12-ch4-ex4.1-q3": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "diagram": "verified_quarter_period_anchors_and_bilingual_mobile", "euclidV2": {"state":"not reviewed","contentSha256":"f3c1de26273626611ff6f38ddf2e62e09d1234ee1b035c4a67bd92e833320369"}},
-            "g12-ch4-ex4.1-q4-i": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"not reviewed","contentSha256":"442e423655a5af811512786bc9b49a4bad0b2921416ba150e13212fe27665611"}},
-            "g12-ch4-ex4.1-q4-ii": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"not reviewed","contentSha256":"c45dfcaa7b8f3ff88ca5674df5878817e9fab033197efd5efdf32912e1af26dc"}},
-            "g12-ch4-ex4.1-q5": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"not reviewed","contentSha256":"ffb5e0996a4d26ee6d8d255e992e8664872278601ea607ce8593b3e7f35a07b7"}},
-            "g12-ch4-ex4.1-q6-i": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"not reviewed","contentSha256":"cef4af57618e46be52ab46da80660bbd1e1cfd7b0003feba682d82e09022e423"}},
-            "g12-ch4-ex4.1-q6-ii": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"not reviewed","contentSha256":"4a36ea8ae014f0c24fd113dfa783275b1783e0726ecb2d7f6ae70c04b0ae115c"}},
-            "g12-ch4-ex4.1-q7": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"not reviewed","contentSha256":"bcd19df9a2965490cc12572ca357b72561a40abbf41530c9d0e1ef606a19b35d"}}
+            "g12-ch4-ex4.1-q1-i": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"3c8dfab7651ca93ab69b53319d5892832cd893b14e7fc02c8dcb9fb6b6adaa8b","source":"paired printed question and key images compared against the dedicated exact-source file","tamil":"mathematical meaning reviewed in both working fields and final answer; editorial style pending","diagram":"no required figure found","method":"Zero sine occurs exactly at kπ on the real line. Include integers −10 through 10 from the given closed interval, giving 21 arguments.","finding":"Both printed keys and both working fields preserve both endpoints.","answerKeyPdf":{"en":[294],"ta":[322]},"answerKeyItemPresent":true,"tests":["test_ch4_ex4_1.py","test_ch4_browser.py"],"render":"candidate Chromium at 320/390/412/1280 px and 200% root text at 390 px, both languages"}},
+            "g12-ch4-ex4.1-q1-ii": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"b1844f516cc7b5f6092e27f2b2d60a8cfb7a86ffe9ff55795a5c3561a965f7a7","source":"paired printed question and key images compared against the dedicated exact-source file","tamil":"mathematical meaning reviewed in both working fields and final answer; editorial style pending","diagram":"no required figure found","method":"The sine minimum occurs at −π/2+2kπ. Substituting in the closed interval yields −5/4≤k≤7/4, hence k=−1,0,1.","finding":"Both printed keys and both source stems agree.","answerKeyPdf":{"en":[294],"ta":[322]},"answerKeyItemPresent":true,"tests":["test_ch4_ex4_1.py","test_ch4_browser.py"],"render":"candidate Chromium at 320/390/412/1280 px and 200% root text at 390 px, both languages"}},
+            "g12-ch4-ex4.1-q2-i": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"corrected and locally verified","contentSha256":"ea1364ebe9b935419b709e684364e3e6d3297e4d9e080d2f0d0808e1d08fcae3","source":"paired printed question and key images compared against the dedicated exact-source file","tamil":"mathematical meaning reviewed in both working fields and final answer; editorial style pending","diagram":"no required figure found","method":"Use nonzero coefficients A=1 and B=7. The least positive period is 2π/7, and the sine range [−1,1] gives amplitude 1.","finding":"Both printed keys list amplitude before period. The source questions and the labelled answers here list period first.","answerKeyPdf":{"en":[294],"ta":[322]},"answerKeyItemPresent":true,"tests":["test_ch4_ex4_1.py","test_ch4_browser.py"],"render":"candidate Chromium at 320/390/412/1280 px and 200% root text at 390 px, both languages"}},
+            "g12-ch4-ex4.1-q2-ii": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"corrected and locally verified","contentSha256":"1e4a824bc056498ec47e159fb72ae308d1611551e328aa1434a69f828a08b4aa","source":"paired printed question and key images compared against the dedicated exact-source file","tamil":"mathematical meaning reviewed in both working fields and final answer; editorial style pending","diagram":"no required figure found","method":"Negating sine preserves the amplitude 1. Scaling the argument by 1/3 makes the least period 6π.","finding":"Both printed keys list amplitude before period. The source questions and the labelled answers here list period first.","answerKeyPdf":{"en":[294],"ta":[322]},"answerKeyItemPresent":true,"tests":["test_ch4_ex4_1.py","test_ch4_browser.py"],"render":"candidate Chromium at 320/390/412/1280 px and 200% root text at 390 px, both languages"}},
+            "g12-ch4-ex4.1-q2-iii": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"corrected and locally verified","contentSha256":"6f516c49682abdf9d8267197438e6ab2a7039ee4ce7bf55c93d93241e27ea696","source":"paired printed question and key images compared against the dedicated exact-source file","tamil":"mathematical meaning reviewed in both working fields and final answer; editorial style pending","diagram":"no required figure found","method":"The negative argument reflects the wave. Its amplitude is 4 and frequency magnitude 2 gives period π.","finding":"Both printed keys list amplitude before period. The source questions and the labelled answers here list period first.","answerKeyPdf":{"en":[294],"ta":[322]},"answerKeyItemPresent":true,"tests":["test_ch4_ex4_1.py","test_ch4_browser.py"],"render":"candidate Chromium at 320/390/412/1280 px and 200% root text at 390 px, both languages"}},
+            "g12-ch4-ex4.1-q3": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "diagram": "verified_quarter_period_anchors_and_bilingual_mobile", "euclidV2": {"state":"reviewed with limitations","contentSha256":"f3c1de26273626611ff6f38ddf2e62e09d1234ee1b035c4a67bd92e833320369","source":"paired printed question and key images compared against the dedicated exact-source file","tamil":"mathematical meaning reviewed in both working fields and final answer; editorial style pending","diagram":"original sine sketch matched each quarter-turn and open endpoint","method":"Scale the argument by 1/3 to give quarter-turn inputs 0,3π/2,3π,9π/2,6π and sine values 0,1,0,−1,0. The right endpoint is excluded.","finding":"The original SVG uses equally spaced quarter-turn points with an open right endpoint at 6π. The approximation and labels agree in both languages. No printed key for the sketch.","answerKeyPdf":{"en":[294],"ta":[322]},"answerKeyItemPresent":false,"tests":["test_ch4_ex4_1.py","test_ch4_browser.py"],"render":"candidate Chromium at 320/390/412/1280 px and 200% root text at 390 px, both languages"}},
+            "g12-ch4-ex4.1-q4-i": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"442e423655a5af811512786bc9b49a4bad0b2921416ba150e13212fe27665611","source":"paired printed question and key images compared against the dedicated exact-source file","tamil":"mathematical meaning reviewed in both working fields and final answer; editorial style pending","diagram":"no required figure found","method":"The sine of 2π/3 equals the sine of its supplement π/3, which lies in the inverse range [−π/2,π/2].","finding":"Both printed keys and the principal range reasoning agree.","answerKeyPdf":{"en":[294],"ta":[322]},"answerKeyItemPresent":true,"tests":["test_ch4_ex4_1.py","test_ch4_browser.py"],"render":"candidate Chromium at 320/390/412/1280 px and 200% root text at 390 px, both languages"}},
+            "g12-ch4-ex4.1-q4-ii": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"c45dfcaa7b8f3ff88ca5674df5878817e9fab033197efd5efdf32912e1af26dc","source":"paired printed question and key images compared against the dedicated exact-source file","tamil":"mathematical meaning reviewed in both working fields and final answer; editorial style pending","diagram":"no required figure found","method":"The sine of 5π/4 equals −√2/2. The unique angle in the inverse range having this value is −π/4.","finding":"Both printed keys agree and the sign and principal branch are correct.","answerKeyPdf":{"en":[294],"ta":[322]},"answerKeyItemPresent":true,"tests":["test_ch4_ex4_1.py","test_ch4_browser.py"],"render":"candidate Chromium at 320/390/412/1280 px and 200% root text at 390 px, both languages"}},
+            "g12-ch4-ex4.1-q5": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"ffb5e0996a4d26ee6d8d255e992e8664872278601ea607ce8593b3e7f35a07b7","source":"paired printed question and key images compared against the dedicated exact-source file","tamil":"mathematical meaning reviewed in both working fields and final answer; editorial style pending","diagram":"no required figure found","method":"Any solution satisfies |x|≤1. For x>0, sin x<x and x=sin(arcsin x)<arcsin x because both arguments are positive. Oddness reverses the strict inequalities for x<0. Equality holds at zero.","finding":"Both keys give only zero. The proof excludes the entire nonzero domain.","answerKeyPdf":{"en":[294],"ta":[322]},"answerKeyItemPresent":true,"tests":["test_ch4_ex4_1.py","test_ch4_browser.py"],"render":"candidate Chromium at 320/390/412/1280 px and 200% root text at 390 px, both languages"}},
+            "g12-ch4-ex4.1-q6-i": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"cef4af57618e46be52ab46da80660bbd1e1cfd7b0003feba682d82e09022e423","source":"paired printed question and key images compared against the dedicated exact-source file","tamil":"mathematical meaning reviewed in both working fields and final answer; editorial style pending","diagram":"no required figure found","method":"Assume x≠0 and bound the absolute value of the arcsine input by 1. Multiplying by 2|x| gives (|x|−1)²≤0, so x=±1. Both endpoints produce defined inputs ±1.","finding":"Both printed keys and both branches agree.","answerKeyPdf":{"en":[294],"ta":[322]},"answerKeyItemPresent":true,"tests":["test_ch4_ex4_1.py","test_ch4_browser.py"],"render":"candidate Chromium at 320/390/412/1280 px and 200% root text at 390 px, both languages"}},
+            "g12-ch4-ex4.1-q6-ii": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"4a36ea8ae014f0c24fd113dfa783275b1783e0726ecb2d7f6ae70c04b0ae115c","source":"paired printed question and key images compared against the dedicated exact-source file","tamil":"mathematical meaning reviewed in both working fields and final answer; editorial style pending","diagram":"no required figure found","method":"Apply −1≤2x−1≤1, then divide by the positive coefficient 2. The domain is the closed interval [0,1].","finding":"Both keys agree. The output scaling and shift do not affect membership.","answerKeyPdf":{"en":[294],"ta":[322]},"answerKeyItemPresent":true,"tests":["test_ch4_ex4_1.py","test_ch4_browser.py"],"render":"candidate Chromium at 320/390/412/1280 px and 200% root text at 390 px, both languages"}},
+            "g12-ch4-ex4.1-q7": {"status": "new", "sourcePdf": {"en": 145, "ta": 159}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"bcd19df9a2965490cc12572ca357b72561a40abbf41530c9d0e1ef606a19b35d","source":"paired printed question and key images compared against the dedicated exact-source file","tamil":"mathematical meaning reviewed in both working fields and final answer; editorial style pending","diagram":"no required figure found","method":"Apply the sine addition formula with angles 5π/9 and π/9. The sum is 2π/3, with principal arcsine of its sine equal to π/3.","finding":"Both printed keys and the principal-branch argument agree.","answerKeyPdf":{"en":[294],"ta":[322]},"answerKeyItemPresent":true,"tests":["test_ch4_ex4_1.py","test_ch4_browser.py"],"render":"candidate Chromium at 320/390/412/1280 px and 200% root text at 390 px, both languages"}}
           }
         },
         "4.2": {

@@ -1422,7 +1422,19 @@
       "g12-ch3-ex3.6-q2",
       "g12-ch3-ex3.6-q3",
       "g12-ch3-ex3.6-q4",
-      "g12-ch3-ex3.6-q5"
+      "g12-ch3-ex3.6-q5",
+      "g12-ch4-ex4.1-q1-i",
+      "g12-ch4-ex4.1-q1-ii",
+      "g12-ch4-ex4.1-q2-i",
+      "g12-ch4-ex4.1-q2-ii",
+      "g12-ch4-ex4.1-q2-iii",
+      "g12-ch4-ex4.1-q3",
+      "g12-ch4-ex4.1-q4-i",
+      "g12-ch4-ex4.1-q4-ii",
+      "g12-ch4-ex4.1-q5",
+      "g12-ch4-ex4.1-q6-i",
+      "g12-ch4-ex4.1-q6-ii",
+      "g12-ch4-ex4.1-q7"
     ],
     "pendingIds": [
       "g12-ch1-ex1.1-q1-i",
@@ -1514,18 +1526,6 @@
       "g12-ch1-ex1.8-q23",
       "g12-ch1-ex1.8-q24",
       "g12-ch1-ex1.8-q25",
-      "g12-ch4-ex4.1-q1-i",
-      "g12-ch4-ex4.1-q1-ii",
-      "g12-ch4-ex4.1-q2-i",
-      "g12-ch4-ex4.1-q2-ii",
-      "g12-ch4-ex4.1-q2-iii",
-      "g12-ch4-ex4.1-q3",
-      "g12-ch4-ex4.1-q4-i",
-      "g12-ch4-ex4.1-q4-ii",
-      "g12-ch4-ex4.1-q5",
-      "g12-ch4-ex4.1-q6-i",
-      "g12-ch4-ex4.1-q6-ii",
-      "g12-ch4-ex4.1-q7",
       "g12-ch4-ex4.2-q1-i",
       "g12-ch4-ex4.2-q1-ii",
       "g12-ch4-ex4.2-q2",
@@ -2309,14 +2309,17 @@
       "g12-ch3-ex3.2-q1",
       "g12-ch3-ex3.5-q3",
       "g12-ch3-ex3.6-q3",
-      "g12-ch3-ex3.6-q5"
+      "g12-ch3-ex3.6-q5",
+      "g12-ch4-ex4.1-q2-i",
+      "g12-ch4-ex4.1-q2-ii",
+      "g12-ch4-ex4.1-q2-iii"
     ],
     "blockers": [
-      "PR #546 is merged. PR #547 is undergoing required checks. The Chapter 3 review is in a follow-up branch.",
+      "PR #546 is live and verified on both production hosts. PRs #547 and #548 are undergoing required checks. Exercise 4.1 is in a follow-up branch.",
       "The preceding verification-only PR #545 was blocked by full browser shard 0."
     ],
     "nextBatch": [
-      "Chapters 2 and 3 substantive exercise review is complete. Continue Chapter 4 with the unreviewed Exercise 4.1 records, then the remaining inverse-trigonometric domain cases.",
+      "Continue Exercise 4.2 and remaining inverse trigonometric domain cases. Chapters 2 and 3 and Exercise 4.1 have substantive reviews.",
       "Check diagram dependencies in unreviewed geometry and calculus exercises.",
       "Continue the Tamil Intelligence mission with the meaning-reviewed IDs and retain pending style/editorial status."
     ]

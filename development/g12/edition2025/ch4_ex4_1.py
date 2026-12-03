@@ -8,11 +8,13 @@ SOURCE = textbook_source('g12-ch4-ex4-1-2025.json')
 
 def period(question, a, frequency, math, answer):
     return question([
-        b(r'For «y=A\sin(Bx)», the amplitude is «|A|» and the period is «\dfrac{2\pi}{|B|}».',
-          r'«y=A\sin(Bx)» எனில் வீச்சு «|A|», காலம் «\dfrac{2\pi}{|B|}».', a, frequency, math),
+        b(r'For «y=A\sin(Bx)» with «A,B\ne0», the amplitude is «|A|» and the least positive period is «\dfrac{2\pi}{|B|}».',
+          r'«A,B\ne0» கொண்ட «y=A\sin(Bx)»-ன் வீச்சு «|A|». மீச்சிறு மிகைக் காலம் «\dfrac{2\pi}{|B|}».', a, frequency, math),
     ], [
         b(r'«A» multiplies the sine values, so the graph lies between «-|A|» and «|A|». A shift of «\dfrac{2\pi}{|B|}» in «x» changes «Bx» by a full turn in one direction. Neither a reflection nor a nonzero change of amplitude changes that period.',
           r'«A» சைன் மதிப்புகளைப் பெருக்குவதால் வரைபடம் «-|A|», «|A|» ஆகியவற்றுக்கு இடையில் அமையும். «x»-ஐ «\dfrac{2\pi}{|B|}» அளவு நகர்த்தினால் «Bx» ஒரு முழுச் சுற்று மாறும். பிரதிபலிப்போ பூச்சியமற்ற வேறு வீச்சோ அக்காலத்தை மாற்றாது.'),
+        b('Both printed answer keys list amplitude first. The question asks for period first, which is the order shown in the answer here.',
+          'இரு அச்சு விடைப் பட்டியல்களிலும் வீச்சு முதலில் உள்ளது. வினாவில் காலம் முதலில் கேட்கப்பட்டுள்ளது. இங்கு விடை வினாவின் வரிசையில் தரப்பட்டுள்ளது.'),
     ], b('Period and amplitude, respectively.', 'முறையே காலம் மற்றும் வீச்சு.', answer))
 
 
