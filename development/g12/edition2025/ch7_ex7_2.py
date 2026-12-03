@@ -24,6 +24,8 @@ def records():
         ],[
             b(r'For nonzero «a,b», the point is «(0,b)». As the parameter approaches the given value, the absolute slope grows without bound. Equivalently, the horizontal change is of third order and the vertical change of second order. The secant direction tends to vertical from either side.',
               r'பூச்சியமற்ற «a,b»-க்கு புள்ளி «(0,b)». துணையலகு கொடுத்த மதிப்பை அணுகும்போது சாய்வின் தனிமதிப்பு எல்லையின்றி அதிகரிக்கிறது. கிடைமட்ட மாற்றம் மூன்றாம் படியிலும் செங்குத்து மாற்றம் இரண்டாம் படியிலும் உள்ளது. இருபுறத்திலிருந்தும் வெட்டுக்கோட்டுத் திசை செங்குத்தை அணுகுகிறது.'),
+            b('Both printed keys use the infinity symbol for the vertical tangent. It describes unbounded slope magnitude near the point. The vertical line itself has undefined slope.',
+              'இரு அச்சு விடைக்குறிப்புகளிலும் செங்குத்துத் தொடுகோட்டிற்கு முடிவிலிக் குறி பயன்படுத்தப்பட்டுள்ளது. புள்ளிக்கு அருகில் சாய்வின் எண்ணளவு எல்லையின்றி அதிகரிப்பதை அது குறிக்கிறது. செங்குத்துக் கோட்டின் சாய்வு வரையறுக்கப்படவில்லை.'),
             b(r'If only «a=0», the curve lies on a vertical line. If only «b=0», it lies on a horizontal line. If both vanish there is only one point.',
               r'«a=0» மட்டும் எனில் வளைவரை செங்குத்துக் கோட்டில் உள்ளது. «b=0» மட்டும் எனில் கிடைமட்டக் கோட்டில் உள்ளது. இரண்டும் பூச்சியமானால் ஒரு புள்ளி மட்டுமே உள்ளது.'),
         ],b('For a nondegenerate curve the tangent is vertical and its slope is undefined.',
