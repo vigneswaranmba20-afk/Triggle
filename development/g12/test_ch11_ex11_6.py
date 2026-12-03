@@ -16,6 +16,10 @@ def check():
     printed = SOURCE['printedAnswerKey']
     assert actual == printed[:9]+[None]+printed[10:]
     assert '1/64' in SOURCE['questions']['10']['sourceDiscrepancy']
+    by_key={row['key']:row for row in answers}
+    assert r'p=1/4\implies P(X\ge4)=1/64' in by_key['10']['answer']['math']
+    assert r'P(X=0)=1\quad(p=0)' in by_key['11']['answer']['math']
+    assert 'பரவல் என்ன?' in by_key['18']['prompt'][0]['ta']
 
     x = s.symbols('x', real=True)
     l = s.symbols('ell', positive=True)
@@ -48,7 +52,10 @@ def check():
     assert set(s.solve(1+k+k**2-7,k))=={-3,2}
     assert s.solve(s.integrate(2*x,(x,0,l))-1,l)==[1]
     assert sum(F(n*(n+3),15) for n in range(-2,3))==F(2,3)
-    assert F(2,5)*(-1-F(-11,5))**2+F(3,5)*(-3-F(-11,5))**2==F(24,25)
+    transformed={2*x-3: mass for x,mass in ((0,F(3,5)),(1,F(2,5)))}
+    assert transformed=={-3:F(3,5),-1:F(2,5)}
+    mean=sum(value*mass for value,mass in transformed.items())
+    assert sum((value-mean)**2*mass for value,mass in transformed.items())==F(24,25)
     equality = 9*comb(6,4)*p**4*(1-p)**2-comb(6,2)*p**2*(1-p)**4
     assert set(s.solve(equality,p))=={0,1,s.Rational(1,4),s.Rational(-1,2)}
     sales = sum(F(1,20)**sum(toss)*F(19,20)**(3-sum(toss))

@@ -55,6 +55,9 @@ def check():
     p=s.symbols('p')
     equality = 4*comb(6,4)*p**4*(1-p)**2-comb(6,2)*p**2*(1-p)**4
     assert set(s.solve(equality,p))=={0,1,s.Rational(1,3),-1}
+    assert distribution(6,F(0))==[1,0,0,0,0,0,0]
+    assert distribution(6,F(1))==[0,0,0,0,0,0,1]
+    assert rows['8']['answer']['math'][-1]==r'\begin{array}{c|ccc}p&X&\mu&\sigma\\\hline 0&0&0&0\\1&6&6&0\end{array}'
     assert distribution(5,F(1,5))[1:3]==[F('0.4096'),F('0.2048')]
     print('PASS 18 bilingual binomial items with exact parameters, tails, moments and boundary cases.')
 
