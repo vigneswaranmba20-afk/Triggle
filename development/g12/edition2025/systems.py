@@ -48,7 +48,9 @@ def fixed(ex,key,rows,solution):
     if ra!=rb:
         verdict=("No solution. The last nonzero row requires zero to equal one.","தீர்வு இல்லை. இறுதிப் பூச்சியமற்ற நிரை 0 = 1 எனக் கூறுகிறது.")
     elif ra<n:
-        verdict=(f"Infinitely many solutions. There are {n-ra} free variables.","எண்ணற்ற தீர்வுகள். கட்டற்ற மாறிகளின் எண்ணிக்கை "+str(n-ra)+".")
+        free_count=n-ra
+        free_summary="There is one free variable." if free_count==1 else f"There are {free_count} free variables."
+        verdict=(f"Infinitely many solutions. {free_summary}",f"எண்ணற்ற தீர்வுகள். கட்டற்ற மாறிகளின் எண்ணிக்கை {free_count}.")
     else:
         verdict=("One solution. Each coefficient column has a pivot.","ஒரே தீர்வு. ஒவ்வொரு குணக நிரலிலும் ஒரு முதன்மை உறுப்பு உள்ளது.")
     detail=[block(reason,why,matrix(rows,True))]

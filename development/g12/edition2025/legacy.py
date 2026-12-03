@@ -70,6 +70,10 @@ def records(repo):
             ans=block('' if ansmath else r['answer'],'' if ansmath else TA_ANSWERS[(ex,q)],*ansmath)
             if (ex,q) in ((1,8),(1,9)):
                 ans.update(en="Both signs satisfy the data.",ta="இரு குறிகளும் கொடுக்கப்பட்ட நிபந்தனையை நிறைவு செய்கின்றன.")
+            if (ex,q)==(1,11):
+                ans=block("The identity holds wherever tangent is defined.",
+                          "டேன்ஜென்ட் வரையறுக்கப்படும் இடங்களில் இந்த முற்றொருமை பொருந்தும்.",
+                          ansmath[0].removesuffix(','),r'\cos x\ne0')
             # The short route retains a method, a computation and a check.
             indices=sorted({0,len(deep)//2,len(deep)-1})
             yield item(ex,key,ep,tp,[block(en,ta)],[deep[i] for i in indices],deep,ans)
