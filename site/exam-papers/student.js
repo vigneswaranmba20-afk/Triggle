@@ -631,7 +631,7 @@ function solutionSteps(items) {
   return steps;
 }
 
-function deeperSolution(steps) {
+function deeperSolution(steps, prerequisite) {
   const details = el('details', null, 'ep-details ep-deeper');
   const summary = el('summary', t.deep);
   const close = el('button', t.closeDeep, 'ep-button');
@@ -645,7 +645,13 @@ function deeperSolution(steps) {
     if (position != null) window.scrollTo(0, position);
     else summary.scrollIntoView({ block: 'nearest' });
   });
-  details.append(summary, solutionSteps(steps), close);
+  details.append(summary, solutionSteps(steps));
+  if (prerequisite) {
+    const destination = new URL(prerequisite.path, location.href);
+    destination.searchParams.set('lang', lang);
+    details.append(el('p', t.relatedConcept, 'ep-muted'), link(prerequisite.title[lang], destination.href, 'ep-text-link'));
+  }
+  details.append(close);
   return details;
 }
 
@@ -662,7 +668,7 @@ function solutionPanel(solution, correctOption) {
   section.append(solutionSteps(solution.steps));
   if (solution.table) section.append(dataTable(solution.table));
   if (solution.figure) section.append(figureControl(solution.figure));
-  if (solution.deep?.length) section.append(deeperSolution(solution.deep));
+  if (solution.deep?.length) section.append(deeperSolution(solution.deep, solution.prerequisite));
   if (isGrade12() && solution.answer.latex) answer.append(el('p', solution.answer[lang]));
   section.append(answer);
   if (solution.check) section.append(titled('section', t.check, solutionSteps(solution.check)));

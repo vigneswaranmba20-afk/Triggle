@@ -719,7 +719,14 @@
             "ta": "90° இல் இரு பக்கங்களும் ஒன்று. 270° இலும் வர்க்கமூலத்தினுள் உள்ள மதிப்பு ஒன்று. ஆனால் அச்சிட்ட வலப்பக்கம் குறை மதிப்பைப் பெறுகிறது."
           }
         }
-      ]
+      ],
+      "prerequisite": {
+        "path": "../index.html?class=10&chapter=g10-ch6&section=concepts&concept=6",
+        "title": {
+          "en": "Proving trigonometric identities",
+          "ta": "முக்கோணவியல் முற்றொருமைகளை நிறுவுதல்"
+        }
+      }
     },
     "evidence": {
       "officialPdfPage": 22,
@@ -3926,7 +3933,14 @@
             "ta": "90° இல் இரு பக்கங்களும் ஒன்று. 270° இலும் வர்க்கமூலத்தினுள் உள்ள மதிப்பு ஒன்று. ஆனால் அச்சிட்ட வலப்பக்கம் குறை மதிப்பைப் பெறுகிறது."
           }
         }
-      ]
+      ],
+      "prerequisite": {
+        "path": "../index.html?class=10&chapter=g10-ch6&section=concepts&concept=6",
+        "title": {
+          "en": "Proving trigonometric identities",
+          "ta": "முக்கோணவியல் முற்றொருமைகளை நிறுவுதல்"
+        }
+      }
     },
     "evidence": {
       "officialPdfPage": 83,
@@ -4465,6 +4479,13 @@
       "examGuidance": {
         "en": "Label the outer and inner radii, equate the metal volumes and convert the final inner radius to the requested diameter.",
         "ta": "வெளி ஆரத்தையும் உள் ஆரத்தையும் குறிக்கவும். உலோகக் கன அளவுகளைச் சமன்படுத்தி, இறுதியில் உள் ஆரத்திலிருந்து கேட்ட உள்விட்டத்தைக் காண்க."
+      },
+      "prerequisite": {
+        "path": "../index.html?class=10&chapter=g10-ch7&section=concepts&concept=8",
+        "title": {
+          "en": "Conservation of volume",
+          "ta": "கன அளவு மாறாமை"
+        }
       }
     },
     "evidence": {

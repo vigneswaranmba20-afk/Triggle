@@ -1023,6 +1023,13 @@
       "examGuidance": {
         "en": "Show the determinant, one signed cofactor calculation, the adjugate and the product with the right-hand column. Check all three original equations.",
         "ta": "அணிக்கோவை, குறியுடன் ஓர் இணைக்காரணி கணக்கு, சேர்ப்பு அணி மற்றும் வலப்பக்க நிரலுடனான பெருக்கல் ஆகியவற்றைக் காட்டுக. மூன்று அசல் சமன்பாடுகளிலும் விடையைச் சரிபார்க்கவும்."
+      },
+      "prerequisite": {
+        "path": "../g12-preview/#lab-0",
+        "title": {
+          "en": "Rows, columns and cofactors",
+          "ta": "நிரைகள், நிரல்கள், இணைக்காரணிகள்"
+        }
       }
     },
     "tn-dge-g12-2026-mar-maths-q41-b": {

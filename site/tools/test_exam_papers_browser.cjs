@@ -574,14 +574,22 @@ async function checkFilters(page, url, expected) {
       await page.getByRole('button', { name: 'Try again' }).click();
       await page.locator('.ep-card').first().waitFor();
 
-      await page.route(/\/exam-papers\/intelligence\.json(?:\?|$)/, route => failPractice ? route.abort() : route.continue());
+      await page.route(/\/exam-papers\/chapters\/overview\.json(?:\?|$)/, route => failPractice ? route.abort() : route.continue());
       failPractice = true;
       await page.reload();
       await page.getByRole('alert').filter({ hasText: 'Practice questions could not load' }).waitFor();
       assert.equal(await page.locator('.ep-card [target="_blank"]').count(), 5);
       failPractice = false;
       await page.getByRole('button', { name: 'Try again' }).click();
-      await page.getByRole('link', { name: /^Practise questions ·/ }).first().waitFor();
+      await page.getByText('Worked answers for every question', { exact: true }).first().waitFor();
+
+      let failPaper = true;
+      await page.route('**/exam-papers/papers/2026.json', route => failPaper ? route.abort() : route.continue());
+      await page.getByRole('link', { name: 'Practise questions · March 2026' }).click();
+      await page.getByRole('alert').filter({ hasText: 'Practice questions could not load' }).waitFor();
+      failPaper = false;
+      await page.getByRole('button', { name: 'Try again' }).click();
+      await page.locator('[data-exam-id="tn-g10-2026-q01"]').waitFor();
 
       for (const lang of ['en', 'ta']) {
         for (const question of ['tn-g10-2025-q01', 'tn-g10-2026-q02', 'tn-g10-2026-q30']) {

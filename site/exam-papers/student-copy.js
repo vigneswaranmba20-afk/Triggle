@@ -6,9 +6,10 @@ window.TriggleExamCopy = {
     estimatedDifficulty: 'Estimated difficulty',
     difficultyDescription: 'Estimated difficulty reflects the concepts, choices and reasoning each question asks for.',
     questionIndex: 'Questions in this paper',
-    statementUnavailable: 'The question statement is available in the official paper.',
+    statementUnavailable: 'The question statement is in the official PDF, which requires an internet connection.',
     paperCode: (code, series) => `Paper ${code}${series ? ` · Series ${series}` : ''}`,
     quick: 'Quick solution', deep: 'Understand deeply', closeDeep: 'Close explanation',
+    relatedConcept: 'Related concept',
     check: 'Check the result', examGuidance: 'VER labs exam guidance',
     enlargeFigure: 'Enlarge figure', fitFigure: 'Fit figure to page',
     g12: {
@@ -84,9 +85,10 @@ window.TriggleExamCopy = {
     estimatedDifficulty: 'மதிப்பிடப்பட்ட சிரம நிலை',
     difficultyDescription: 'ஒவ்வொரு வினாவுக்கும் தேவைப்படும் கருத்துகள், முறைத் தேர்வு, காரணமறிதல் ஆகியவற்றின் அடிப்படையில் சிரம நிலை மதிப்பிடப்படுகிறது.',
     questionIndex: 'இத்தாளில் உள்ள வினாக்கள்',
-    statementUnavailable: 'வினாவை அதிகாரப்பூர்வ வினாத்தாளில் படிக்கலாம்.',
+    statementUnavailable: 'வினா அதிகாரப்பூர்வ PDF-இல் உள்ளது. அதைப் படிக்க இணைய இணைப்பு தேவை.',
     paperCode: (code, series) => `வினாத்தாள் ${code}${series ? ` · தொடர் ${series}` : ''}`,
     quick: 'சுருக்கமான தீர்வு', deep: 'விரிவாகப் புரிந்துகொள்ள', closeDeep: 'விளக்கத்தை மூடுக',
+    relatedConcept: 'தொடர்புடைய கருத்து',
     check: 'விடையைச் சரிபார்க்க', examGuidance: 'VER labs தேர்வு வழிகாட்டல்',
     enlargeFigure: 'படத்தைப் பெரிதாக்குக', fitFigure: 'படத்தைப் பக்க அளவுக்குக் குறைக்கவும்',
     g12: {

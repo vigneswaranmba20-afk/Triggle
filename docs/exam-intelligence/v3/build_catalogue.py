@@ -395,7 +395,7 @@ def build(output, preview=False, check=False, clearance_path=None):
             for key in ("deep", "check"):
                 if key in work:
                     solution[key] = solution_steps(work[key])
-            for key in ("interpretation", "examGuidance"):
+            for key in ("interpretation", "examGuidance", "prerequisite"):
                 if key in work:
                     solution[key] = work[key]
             if qid in FIGURES:

@@ -39,6 +39,7 @@ The remaining prerequisite for import is a documented publication basis covering
 - The paper catalogue lists compact session cards. Class 10 uses a small overview and fetches only the selected paper or chapter. Class 12 retains the existing on-demand packs. Grade-specific choices, stable routes, selected filters, navigation, language and answer state are retained. The student worker caches previously visited public exam packs and figure assets, including the Class 10 question body.
 - The four targeted Class 12 answers were compared with the rendered source in both media. March 2026 Q41(A) shows the cofactor sign and verifies the system. Q42(B) shows the reflected substitution and checks the midpoint. Q47(B) derives the non-parametric form and checks both orthogonalities. March 2023 Q47(B) states explicitly that the away-from-centre segment is the conventional interpretation. It shows the area factor and gives the centre-side area too.
 - Class 10 March 2024 Q23 and March 2026 Q25 explain where the printed square-root identity holds. March 2026 Q39 explains volume conservation and checks the computed inner diameter. The original prompts were compared with rendered bilingual pages. The remaining existing solutions retain their authored working.
+- Deeper explanations link to the existing lessons on trigonometric proofs, conservation of volume and matrix cofactors where these topics are used.
 
 ## Reproduce the inventory and check the release condition
 
