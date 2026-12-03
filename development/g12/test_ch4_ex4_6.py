@@ -1,5 +1,5 @@
 """Verify all printed choices and independent exact Chapter 4 answers."""
-from sympy import Interval, Rational, acos, asin, atan, cos, expand_trig, pi, reduce_inequalities, simplify, sin, sqrt, symbols, tan
+from sympy import Interval, Rational, acos, asin, atan, cos, expand_trig, oo, pi, reduce_inequalities, simplify, sin, sqrt, symbols, tan
 
 from build import content
 from edition2025.ch4_ex4_6 import SOURCE
@@ -30,10 +30,15 @@ def verify():
     assert simplify(expand_trig(tan(atan(q(1,4))+atan(q(2,9)))))==q(1,2)
     assert cos(2*atan(q(1,2))).expand(trig=True).simplify()==q(3,5)
     assert 0<2*atan(q(1,2))<pi
+    assert 0<q(1,2)*asin(q(3,5))<atan(q(1,2))
+    assert 0<q(1,2)*atan(q(3,5))<atan(q(1,2))
     assert reduce_inequalities([x*x>=2,x*x<=4],x).as_set()==Interval(-2,-sqrt(2))|Interval(sqrt(2),2)
     assert simplify(expand_trig(tan(atan(q(1,2))+atan(q(1,3)))))==1
     assert asin(tan(pi/4))-asin(sqrt(q(3,4)))==pi/6
     assert [i for i,p in enumerate((x*x-x-6,x*x-x-12,x*x+x-12,x*x+x-6),1) if p.subs(x,4)==0]==[2]
+    domain=reduce_inequalities([3/x>=0,3/x<=1],x).as_set()
+    assert domain==Interval(3,oo)
+    assert -3 not in domain and (-3)**2-(-3)-12==0
     assert expand_trig(cos(2*x))==2*cos(x)**2-1
     assert simplify(1-2*sin(x)**2-(2*cos(x)**2-1))==0
     assert cos(2*(pi/2))==-1
