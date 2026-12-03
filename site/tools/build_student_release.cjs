@@ -517,7 +517,7 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   if (!androidRelease && grade12Mode !== 'PUBLIC') {
     const exams = path.join(out, 'exam-papers/index.html');
     if (fs.existsSync(exams)) {
-      fs.writeFileSync(exams, read('exam-papers/index.html').replace('data-exam-mode="public"', 'data-exam-mode="locked"')
+      fs.writeFileSync(exams, read('exam-papers/index.html').replace('data-exam-mode="public"', 'data-exam-mode="reviewer-default"')
         .replace('href="?class=12&amp;mode=public">Class 12', 'href="?class=12">Class 12 reviewer access'));
     }
   }

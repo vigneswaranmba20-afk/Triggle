@@ -13,8 +13,11 @@ const catalogue = {
   failed: new Set(),
 };
 const positions = new Map();
-const publicExam = document.documentElement.dataset.examMode === 'public';
-const isGrade12 = () => publicExam && route.grade === '12' && route.mode === 'public';
+// The deployment mode controls how bare legacy links are interpreted.
+// Explicit public links still address the published catalogue, separately
+// from the authenticated reviewer reader.
+const publicByDefault = document.documentElement.dataset.examMode === 'public';
+const isGrade12 = () => route.grade === '12' && route.mode === 'public';
 const chapterLimit = () => isGrade12() ? 12 : 8;
 const validChapter = id => /^(?:[1-9]|1[0-2])$/.test(id) && Number(id) <= chapterLimit();
 const examClass = () => isGrade12() ? t.class12 : t.class10;
@@ -105,7 +108,7 @@ function readRoute(url = location.href) {
   return {
     lang: Object.hasOwn(copy, params.get('lang')) ? params.get('lang') : '',
     grade: params.get('class') || '10',
-    mode: params.get('mode') || (publicExam && params.get('class') === '12' ? 'public' : ''),
+    mode: params.get('mode') || (publicByDefault && params.get('class') === '12' ? 'public' : ''),
     view: params.get('view') || (params.get('chapter') || hash === '#epIntelligence' || legacyPractice.includes(hash.slice(1)) ? 'chapters' : 'papers'),
     chapter: params.get('chapter') || '',
     paper: params.get('paper') || '',
@@ -240,8 +243,8 @@ function renderShell(crumbs = []) {
     $(id).classList.toggle('active', lang === locale);
   }
   const foot = $('epTabG12');
-  foot.textContent = publicExam ? t.class12 : t.class12Access;
-  foot.href = href({ class: '12', mode: publicExam ? 'public' : '' });
+  foot.textContent = publicByDefault ? t.class12 : t.class12Access;
+  foot.href = href({ class: '12', mode: publicByDefault ? 'public' : '' });
   foot.dataset.examRoute = '';
   foot.hidden = route.grade === '12' || nativeApp;
 
@@ -254,7 +257,7 @@ function renderShell(crumbs = []) {
     (route.view === 'chapters' ? chapterLink : paperLink).setAttribute('aria-current', 'true');
   }
   nav.replaceChildren(paperLink, chapterLink);
-  if (publicExam && !nativeApp && !nav.hidden) {
+  if (!nativeApp && !nav.hidden) {
     const destination = isGrade12() ? { lang } : { lang, class: '12', mode: 'public' };
     const gradeLink = link(isGrade12() ? t.g12.other : t.g12.entry, '?' + new URLSearchParams(destination), 'ep-pathway');
     gradeLink.id = 'epSwitchExamClass';
