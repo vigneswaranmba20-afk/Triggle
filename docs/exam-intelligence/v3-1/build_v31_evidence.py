@@ -582,8 +582,11 @@ def build(check=False, changelog_path=None):
     checkpoint = {
         "schemaVersion": 1,
         "mission": "PROJECT EXAM INTELLIGENCE V3.1",
-        "branch": "feat/exam-intelligence-v3-1-tamil-release",
+        "branch": "main",
         "baselineCommit": BASELINE_COMMIT,
+        "releaseCommit": "48b190a90f92ac999b74db48586d19174920dae9",
+        "pullRequest": "https://github.com/vigneswaranmba20-afk/Triggle/pull/542",
+        "cloudflareDeploymentRun": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47048505885",
         "completedPapers": [
             {"paperId": pid, "status": "validated_and_cleared", **info}
             for pid, info in paper_summary.items()
@@ -598,7 +601,7 @@ def build(check=False, changelog_path=None):
             "phaseG_controlledPublicPublication": "completed",
             "phaseH_studentInterfaceIntegration": "completed",
             "phaseI_qualityGates": "completed",
-            "phaseJ_mergeAndProductionDeploy": "ready_for_pr_and_deploy",
+            "phaseJ_mergeAndProductionDeploy": "completed",
         },
         "humanTeacherEditorialReview": "pending_ongoing_human_review",
     }

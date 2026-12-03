@@ -1,14 +1,358 @@
 {
   "schemaVersion": 1,
   "mission": "PROJECT EXAM INTELLIGENCE V3.1",
-  "status": "pending_production_deploy",
+  "status": "passed",
+  "verifiedAt": "2026-12-03T06:22:34.669Z",
   "baselineCommit": "2d410ace93f4e46815c9597acb1363b58334b392",
-  "releaseCommit": null,
-  "pullRequest": null,
-  "cloudflareDeploymentRun": null,
+  "releaseCommit": "48b190a90f92ac999b74db48586d19174920dae9",
+  "pullRequest": {
+    "number": 542,
+    "url": "https://github.com/vigneswaranmba20-afk/Triggle/pull/542",
+    "mergedAt": "2026-12-03T05:45:56Z"
+  },
+  "workflows": {
+    "prQualityRun": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47041368394",
+    "mainQualityAndPublishRun": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47044971791",
+    "cloudflareDeploymentRun": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47048505885"
+  },
   "destinations": {
     "en": "https://samacheermaths.in/site/exam-papers/?class=12&mode=public&lang=en",
-    "ta": "https://samacheermaths.in/site/exam-papers/?class=12&mode=public&lang=ta"
+    "ta": "https://samacheermaths.in/site/exam-papers/?class=12&mode=public&lang=ta",
+    "manifest": "https://samacheermaths.in/site/exam-papers/g12/manifest.json",
+    "projectStatus": "https://samacheermaths.in/site/data/project-status.json"
   },
-  "checks": []
+  "verificationMode": "anonymous_public_student_chromium_and_http",
+  "http": {
+    "manifest": {
+      "draftPreview": false,
+      "papers": 5,
+      "chapters": 12,
+      "totalItems": 270,
+      "totalWorked": 270,
+      "totalChapterWorked": 270
+    },
+    "packs": {
+      "totalItems": 270,
+      "totalWorked": 270,
+      "conditionalCount": 34,
+      "humanReviewedCount": 0,
+      "byPaper": {
+        "tn-dge-g12-2026-mar-maths": {
+          "year": 2026,
+          "total": 54,
+          "worked": 54,
+          "conditional": 9
+        },
+        "tn-dge-g12-2025-mar-maths": {
+          "year": 2025,
+          "total": 54,
+          "worked": 54,
+          "conditional": 7
+        },
+        "tn-dge-g12-2024-mar-maths": {
+          "year": 2024,
+          "total": 54,
+          "worked": 54,
+          "conditional": 7
+        },
+        "tn-dge-g12-2023-mar-maths": {
+          "year": 2023,
+          "total": 54,
+          "worked": 54,
+          "conditional": 8
+        },
+        "tn-dge-g12-2022-may-maths": {
+          "year": 2022,
+          "total": 54,
+          "worked": 54,
+          "conditional": 3
+        }
+      }
+    },
+    "svgsVerified": 7,
+    "svgStatus": {
+      "logarithm.svg": {
+        "status": 200,
+        "bytes": 1688
+      },
+      "bounded-area.svg": {
+        "status": 200,
+        "bytes": 2672
+      },
+      "elliptic-segment.svg": {
+        "status": 200,
+        "bytes": 798
+      },
+      "line-area.svg": {
+        "status": 200,
+        "bytes": 969
+      },
+      "ellipse-quadrant.svg": {
+        "status": 200,
+        "bytes": 843
+      },
+      "parabola-latus-rectum.svg": {
+        "status": 200,
+        "bytes": 3414
+      },
+      "cone-cylinder.svg": {
+        "status": 200,
+        "bytes": 757
+      }
+    },
+    "projectStatusG12": {
+      "totalRecords": 270,
+      "eligible": 270,
+      "published": 270,
+      "publishedEnglish": 270,
+      "publishedTamil": 270,
+      "publishedConditional": 34,
+      "held": 0,
+      "humanEditorialReviewed": 0
+    }
+  },
+  "browser": {
+    "landingPages": [
+      {
+        "lang": "en",
+        "viewport": "mobile-390",
+        "title": "Class 12 Public Exam Papers — Samacheer Maths",
+        "cardCount": 5,
+        "overflowPx": 0,
+        "has2026": true,
+        "has2022": true,
+        "hasAllWorkedCopy": true,
+        "hasDraftBanner": false
+      },
+      {
+        "lang": "ta",
+        "viewport": "mobile-390",
+        "title": "12 ஆம் வகுப்புப் பொதுத் தேர்வு வினாத்தாள்கள் — Samacheer Maths",
+        "cardCount": 5,
+        "overflowPx": 0,
+        "hasTamilCopy": true,
+        "has2026": true,
+        "has2022": true,
+        "hasDraftBanner": false
+      },
+      {
+        "lang": "en",
+        "viewport": "mobile-320",
+        "title": "Class 12 Public Exam Papers — Samacheer Maths",
+        "cardCount": 5,
+        "overflowPx": 0,
+        "has2026": true,
+        "has2022": true,
+        "hasAllWorkedCopy": true,
+        "hasDraftBanner": false
+      },
+      {
+        "lang": "ta",
+        "viewport": "mobile-320",
+        "title": "12 ஆம் வகுப்புப் பொதுத் தேர்வு வினாத்தாள்கள் — Samacheer Maths",
+        "cardCount": 5,
+        "overflowPx": 0,
+        "hasTamilCopy": true,
+        "has2026": true,
+        "has2022": true,
+        "hasDraftBanner": false
+      }
+    ],
+    "questions": [
+      {
+        "questionId": "tn-dge-g12-2026-mar-maths-q32",
+        "lang": "en",
+        "width": 390,
+        "hintCollapsedInitially": true,
+        "stepCount": 2,
+        "katexCount": 3,
+        "mathErrors": 0,
+        "overflowPx": 0,
+        "svg": null
+      },
+      {
+        "questionId": "tn-dge-g12-2026-mar-maths-q43-b",
+        "lang": "en",
+        "width": 390,
+        "hintCollapsedInitially": true,
+        "stepCount": 2,
+        "katexCount": 3,
+        "mathErrors": 0,
+        "overflowPx": 0,
+        "svg": "logarithm.svg"
+      },
+      {
+        "questionId": "tn-dge-g12-2026-mar-maths-q43-b",
+        "lang": "ta",
+        "width": 390,
+        "hintCollapsedInitially": true,
+        "stepCount": 2,
+        "katexCount": 3,
+        "mathErrors": 0,
+        "overflowPx": 0,
+        "svg": "logarithm.svg"
+      },
+      {
+        "questionId": "tn-dge-g12-2025-mar-maths-q42-b",
+        "lang": "en",
+        "width": 390,
+        "hintCollapsedInitially": true,
+        "stepCount": 2,
+        "katexCount": 3,
+        "mathErrors": 0,
+        "overflowPx": 0,
+        "svg": "bounded-area.svg"
+      },
+      {
+        "questionId": "tn-dge-g12-2025-mar-maths-q47-a",
+        "lang": "en",
+        "width": 390,
+        "hintCollapsedInitially": true,
+        "stepCount": 3,
+        "katexCount": 4,
+        "mathErrors": 0,
+        "overflowPx": 0,
+        "svg": "cone-cylinder.svg"
+      },
+      {
+        "questionId": "tn-dge-g12-2025-mar-maths-q39",
+        "lang": "ta",
+        "width": 390,
+        "hintCollapsedInitially": true,
+        "stepCount": 2,
+        "katexCount": 3,
+        "mathErrors": 0,
+        "overflowPx": 0,
+        "svg": null
+      },
+      {
+        "questionId": "tn-dge-g12-2024-mar-maths-q46-a",
+        "lang": "en",
+        "width": 390,
+        "hintCollapsedInitially": true,
+        "stepCount": 2,
+        "katexCount": 3,
+        "mathErrors": 0,
+        "overflowPx": 0,
+        "svg": "ellipse-quadrant.svg"
+      },
+      {
+        "questionId": "tn-dge-g12-2024-mar-maths-q01",
+        "lang": "en",
+        "width": 390,
+        "hintCollapsedInitially": true,
+        "stepCount": 2,
+        "katexCount": 3,
+        "mathErrors": 0,
+        "overflowPx": 0,
+        "svg": "parabola-latus-rectum.svg"
+      },
+      {
+        "questionId": "tn-dge-g12-2024-mar-maths-q31",
+        "lang": "en",
+        "width": 390,
+        "hintCollapsedInitially": true,
+        "stepCount": 2,
+        "katexCount": 2,
+        "mathErrors": 0,
+        "overflowPx": 0,
+        "svg": null
+      },
+      {
+        "questionId": "tn-dge-g12-2024-mar-maths-q42-a",
+        "lang": "ta",
+        "width": 390,
+        "hintCollapsedInitially": true,
+        "stepCount": 3,
+        "katexCount": 4,
+        "mathErrors": 0,
+        "overflowPx": 0,
+        "svg": null
+      },
+      {
+        "questionId": "tn-dge-g12-2023-mar-maths-q47-b",
+        "lang": "en",
+        "width": 390,
+        "hintCollapsedInitially": true,
+        "stepCount": 1,
+        "katexCount": 2,
+        "mathErrors": 0,
+        "overflowPx": 0,
+        "svg": "elliptic-segment.svg"
+      },
+      {
+        "questionId": "tn-dge-g12-2023-mar-maths-q43-b",
+        "lang": "ta",
+        "width": 390,
+        "hintCollapsedInitially": true,
+        "stepCount": 1,
+        "katexCount": 2,
+        "mathErrors": 0,
+        "overflowPx": 0,
+        "svg": null
+      },
+      {
+        "questionId": "tn-dge-g12-2022-may-maths-q46-b",
+        "lang": "en",
+        "width": 390,
+        "hintCollapsedInitially": true,
+        "stepCount": 1,
+        "katexCount": 2,
+        "mathErrors": 0,
+        "overflowPx": 0,
+        "svg": "line-area.svg"
+      },
+      {
+        "questionId": "tn-dge-g12-2022-may-maths-q47-a",
+        "lang": "ta",
+        "width": 390,
+        "hintCollapsedInitially": true,
+        "stepCount": 1,
+        "katexCount": 2,
+        "mathErrors": 0,
+        "overflowPx": 0,
+        "svg": null
+      },
+      {
+        "questionId": "tn-dge-g12-2026-mar-maths-q43-b",
+        "lang": "en",
+        "width": 320,
+        "hintCollapsedInitially": true,
+        "stepCount": 2,
+        "katexCount": 3,
+        "mathErrors": 0,
+        "overflowPx": 0,
+        "svg": "logarithm.svg"
+      },
+      {
+        "questionId": "tn-dge-g12-2025-mar-maths-q47-a",
+        "lang": "ta",
+        "width": 320,
+        "hintCollapsedInitially": true,
+        "stepCount": 3,
+        "katexCount": 4,
+        "mathErrors": 0,
+        "overflowPx": 0,
+        "svg": "cone-cylinder.svg"
+      }
+    ],
+    "languageToggle": {
+      "url": "https://samacheermaths.in/site/exam-papers/?lang=ta&class=12&mode=public&question=tn-dge-g12-2026-mar-maths-q43-b&answer=1",
+      "expandedPreserved": true,
+      "figurePreserved": true,
+      "tamilAlt": "மடக்கை வளைவரை x = −1-க்கு வலப்புறத்தில் தொடங்கி (0, 0), (e − 1, 1) வழியாக ஏறுகிறது. வலப்புறம் செல்லச் செல்ல சாய்வு குறைகிறது."
+    },
+    "chapterView": {
+      "chapterCount": 12,
+      "overflowPx": 0
+    },
+    "grade10Regression": {
+      "title": "Public Exam Papers — Samacheer Maths",
+      "cards": 5,
+      "overflowPx": 0
+    },
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": []
+  }
 }
