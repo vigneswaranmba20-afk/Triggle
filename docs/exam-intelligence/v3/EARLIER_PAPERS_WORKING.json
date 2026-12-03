@@ -4174,22 +4174,32 @@
     },
     "tn-dge-g12-2022-may-maths-q27": {
       "chapterId": "g12-ch10",
-      "concept": "Separable equation with equilibrium solutions",
+      "concept": "Separable square-root equation and inverse sine",
       "hint": {
-        "en": "Check constant solutions before dividing by 1−y².",
-        "ta": "1−y² ஆல் வகுக்குமுன் மாறாத தீர்வுகளைச் சரிபார்க்கவும்."
+        "en": "Check the radical domains and separate only where both square roots are positive.",
+        "ta": "வர்க்கமூலங்களின் சார்பகங்களைச் சரிபார்த்து இரு வர்க்கமூலங்களும் மிகையாக இருக்கும்போது மாறிகளைப் பிரிக்கவும்."
       },
       "steps": [
         {
-          "en": "For y≠±1 and x≠±1, separate variables and integrate using partial fractions. This yields equal half-logarithms up to a constant.",
-          "ta": "y≠±1, x≠±1 எனில் மாறிகளைப் பிரித்து பகுதிப் பின்னங்களால் தொகையிடுக. கிடைக்கும் அரை மடக்கைகள் ஒரு மாறிலி அளவு வேறுபடும்.",
-          "math": "\\frac{dy}{1-y^2}=\\frac{dx}{1-x^2}"
+          "en": "For a real solution the denominator requires −1<x<1, and the numerator requires −1≤y≤1. On an interval where −1<y<1, separate the two variables.",
+          "ta": "மெய்த் தீர்வுக்கு பகுதியால் −1<x<1, தொகுதியால் −1≤y≤1 தேவை. −1<y<1 உள்ள இடைவெளியில் இரு மாறிகளையும் பிரிக்கவும்.",
+          "math": "\\frac{dy}{\\sqrt{1-y^2}}=\\frac{dx}{\\sqrt{1-x^2}}"
+        },
+        {
+          "en": "Each primitive is an inverse sine. The relation applies while the angle on the right is in the interior of the principal range.",
+          "ta": "இரு எதிர்வகைக்கெழுக்களும் நேர்மாறு சைன் வடிவில் அமையும். வலப்பக்கக் கோணம் முதன்மை வீச்சகத்தின் உட்பகுதியில் இருக்கும்போது இத்தொடர்பு பொருந்தும்.",
+          "math": "\\sin^{-1}y=\\sin^{-1}x+C"
+        },
+        {
+          "en": "The constant branches y=−1 and y=1 also satisfy the equation. At a point where an interior branch reaches one of these values, its derivative tends to zero, so it can join that constant branch smoothly.",
+          "ta": "y=−1, y=1 என்ற மாறாத கிளைகளும் சமன்பாட்டை நிறைவு செய்கின்றன. உட்பகுதிக் கிளை இவற்றில் ஒரு மதிப்பை அடையும்போது அதன் வகைக்கெழு பூச்சியத்தை அணுகுகிறது. எனவே அங்கு மாறாத கிளையுடன் மென்மையாக இணைக்கலாம்.",
+          "math": "\\frac{dy}{dx}\\longrightarrow0\\quad\\text{as }y\\longrightarrow\\pm1,\\ \\lvert x\\rvert<1"
         }
       ],
       "answer": {
-        "en": "Add the two constant solutions that satisfy the original equation directly.",
-        "ta": "மூலச் சமன்பாட்டை நேரடியாக நிறைவு செய்யும் இரு மாறாத தீர்வுகளையும் சேர்க்கவும்.",
-        "math": "\\log\\left\\lvert\\frac{1+y}{1-y}\\right\\rvert=\\log\\left\\lvert\\frac{1+x}{1-x}\\right\\rvert+C,\\quad y\\equiv\\pm1\\text{ separately}"
+        "en": "Use the inverse-sine relation on the interior branches and include the constant solutions. The variable x stays strictly between −1 and 1.",
+        "ta": "உட்பகுதிக் கிளைகளுக்கு நேர்மாறு சைன் தொடர்பையும் மாறாத தீர்வுகளையும் சேர்க்கவும். x என்பது −1 மற்றும் 1 இடையே உள்ளது.",
+        "math": "\\begin{gathered}\\sin^{-1}y-\\sin^{-1}x=C\\quad(-1<y<1)\\\\y\\equiv-1,\\ \\ y\\equiv1;\\qquad -1<x<1\\end{gathered}"
       }
     },
     "tn-dge-g12-2022-may-maths-q28": {

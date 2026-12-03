@@ -26,9 +26,6 @@ def cases_earliest():
     second_plane = vec([3,4,-5])
     first_plane = vec([-9,2,5])
     point = vec([1,-1,3])
-    frac = lambda f: s.log(s.Abs((1+f)/(1-f)))
-    # Check the derivative of the log on every admissible real interval via its argument.
-    log_derivative = lambda v: s.factor(s.diff((1+v)/(1-v),v)/((1+v)/(1-v)))
     symmetric = vec([[1,2],[2,4]])
     sample = vec([[2,1],[3,5]])
     any_rank_basis = vec([[1,0],[0,0]])
@@ -41,6 +38,7 @@ def cases_earliest():
     P, Q = s.symbols("P Q", real=True)
     z = x+i*y
     polar = s.exp(s.cos(t)+i*s.sin(t))
+    sine_branch = s.sin(s.asin(x)+pi/6)
     trig_poly = 4*x**3-3*x
     return [
         (("2023/01",), "check rank-nullity and inverse on independent and deficient column spaces",
@@ -205,9 +203,14 @@ def cases_earliest():
          (s.solve(s.diff(h,x)-1,x) == [0,2], [h.subs(x,n) for n in [0,2]] == [-2,-4])),
         (("2022/25",), "take the linear coefficient of the Taylor expansion in the increment",
          (s.expand((x+b)**2+3*(x+b)).coeff(b).subs(x,2)*R(1,10) == R(7,10),)),
-        (("2022/27",), "verify each equilibrium and the derivative of the separating primitive",
-         (all((1-y*y).subs(y,v) == 0 for v in (-1,1)),
-          s.simplify(log_derivative(y)-2/(1-y*y)) == 0, frac(0) == 0)),
+        (("2022/27",), "differentiate a principal sine branch and verify the radicals and endpoint continuation",
+         (all(s.sqrt((1-y*y).subs(y,v)) == 0 for v in (-1,1)),
+          s.diff(s.asin(y),y) == 1/s.sqrt(1-y*y),
+          all(s.simplify(s.diff(sine_branch,x).subs(x,u)
+                         -s.sqrt((1-sine_branch**2).subs(x,u)/(1-u*u))) == 0
+              for u in [R(0),R(1,2)]),
+          sine_branch.subs(x,s.sqrt(3)/2) == 1,
+          s.diff(sine_branch,x).subs(x,s.sqrt(3)/2) == 0)),
         (("2022/28",), "sum and normalize all six exact masses",
          (sum(R(n,30) for n in [1,2,6,5,6,10]) == 1,)),
         (("2022/29",), "enumerate outcomes and count preimages",
