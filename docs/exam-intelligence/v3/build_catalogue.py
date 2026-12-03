@@ -72,6 +72,42 @@ def bounded_area_figure():
 '''
 
 
+def line_area_figure():
+    # The vertical scale puts the three line heights at -3/2, 0 and 9/2.
+    return '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 235" role="img">
+<title>Two triangular areas between a line and the x-axis</title>
+<rect width="380" height="235" rx="10" fill="#fff"/>
+<polygon points="50,162 50,198 118,162" fill="#eddef0"/>
+<polygon points="118,162 322,54 322,162" fill="#e0eef7"/>
+<path d="M23 162H356m-6-4 6 4-6 4M254 213V22m-4 6 4-6 4 6" fill="none" stroke="#53647c" stroke-width="1.4"/>
+<path d="M50 162V198M322 54V162" fill="none" stroke="#53647c" stroke-dasharray="4 3" stroke-width="1.4"/>
+<path d="M50 198L322 54" fill="none" stroke="#145b98" stroke-width="3"/>
+<g fill="#213249" font-family="system-ui, sans-serif" font-size="15">
+<text x="352" y="183">x</text><text x="263" y="23">y</text>
+<text x="40" y="148">−3</text><text x="109" y="188">−2</text><text x="318" y="182">1</text>
+<text x="34" y="219">(−3, −3/2)</text><text x="280" y="40">(1, 9/2)</text>
+<text x="65" y="180">3/4</text><text x="269" y="131">27/4</text>
+</g></svg>
+'''
+
+
+def elliptic_segment_figure():
+    # The scaled ellipse is a unit circle. Its chord joins (1,0) and (0,1).
+    return '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 263" role="img">
+<title>Minor segment of a unit circle cut by a chord</title>
+<rect width="380" height="263" rx="10" fill="#fff"/>
+<path d="M175 40A90 90 0 0 1 265 130L175 40Z" fill="#e0eef7"/>
+<path d="M53 130H301m-6-4 6 4-6 4M175 235V19m-4 6 4-6 4 6" fill="none" stroke="#53647c" stroke-width="1.4"/>
+<circle cx="175" cy="130" r="90" fill="none" stroke="#145b98" stroke-width="2.8"/>
+<path d="M175 40L265 130" fill="none" stroke="#955022" stroke-width="2.5"/>
+<g fill="#213249" font-family="system-ui, sans-serif" font-size="15">
+<text x="311" y="135">u</text><text x="184" y="25">v</text>
+<text x="115" y="42">(0, 1)</text><text x="270" y="151">(1, 0)</text>
+<text x="238" y="55">u + v = 1</text><text x="183" y="151">O</text>
+</g></svg>
+'''
+
+
 FIGURES = {
     "tn-dge-g12-2026-mar-maths-q43-b": (
         "logarithm.svg", logarithm_figure, {
@@ -82,6 +118,16 @@ FIGURES = {
         "bounded-area.svg", bounded_area_figure, {
             "en": "The shaded region has x = y² on the left and x = y + 2 on the right, between (1, −1) and (4, 2).",
             "ta": "நிறமிட்ட அரங்கத்தின் இட எல்லை x = y², வல எல்லை x = y + 2. சந்திப்புகள் (1, −1), (4, 2).",
+        }),
+    "tn-dge-g12-2022-may-maths-q46-b": (
+        "line-area.svg", line_area_figure, {
+            "en": "The line crosses the x-axis at −2. The left triangle is below the axis and has area 3/4. The right triangle is above the axis and has area 27/4.",
+            "ta": "கோடு x-அச்சை −2 இல் வெட்டுகிறது. அச்சுக்குக் கீழே உள்ள இடது முக்கோணத்தின் பரப்பு 3/4. அச்சுக்கு மேலே உள்ள வலது முக்கோணத்தின் பரப்பு 27/4.",
+        }),
+    "tn-dge-g12-2023-mar-maths-q47-b": (
+        "elliptic-segment.svg", elliptic_segment_figure, {
+            "en": "After scaling to a unit circle, the chord joins (0, 1) and (1, 0). The shaded minor segment lies between that chord and the quarter-circle arc.",
+            "ta": "அலகு வட்டமாக அளவுமாற்றிய பின் நாண் (0, 1), (1, 0) ஆகியவற்றை இணைக்கிறது. நிறமிட்ட சிறு துண்டு நாணுக்கும் கால் வட்ட வில்லுக்கும் இடையே உள்ளது.",
         }),
 }
 

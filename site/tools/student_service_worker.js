@@ -15,6 +15,39 @@ const chapters = Object.keys(release.chapters);
 const fonts = release.fonts.map(url);
 const cache = () => caches.open(cacheName);
 const legacy = name => name.startsWith('triggle-') && !name.startsWith(prefix);
+const examRoot = url('./exam-papers/');
+const examAssetPaths = new Set([
+  './exam-papers/student.css', './exam-papers/student.js',
+  './exam-papers/student-copy.js', './exam-papers/practice-availability.js',
+  './assets/vendor/katex/katex.min.css', './assets/vendor/katex/katex.min.js',
+  './assets/discovery.css', './assets/bond-light.css', './assets/ver-glyph.css',
+  './assets/math-typesetting.css', './assets/math-notation.js', './assets/ver-glyph.js',
+  './icons/icon-80.png',
+].map(url));
+const examPack = /^g12\/(?:manifest|2022-may|202[3-6]-mar|ch(?:[1-9]|1[0-2]))\.json$/;
+
+function isPublicExam(address) {
+  return address.origin + address.pathname === examRoot &&
+    address.searchParams.get('class') === '12' && address.searchParams.get('mode') === 'public';
+}
+
+function isExamPack(address) {
+  return address.href.startsWith(examRoot) && examPack.test(address.href.slice(examRoot.length));
+}
+
+async function examResource(request, key) {
+  const current = await cache();
+  try {
+    // Public locators are revalidated online and reused only if offline.
+    const response = await fetch(request);
+    if (response.ok && !response.redirected && response.type !== 'opaque') {
+      try { await current.put(key, response.clone()); } catch {}
+    }
+    return response;
+  } catch {
+    return await current.match(key) || Response.error();
+  }
+}
 
 function pageChapter(address) {
   const query = new URL(address).searchParams;
@@ -72,6 +105,11 @@ async function carryForward(current) {
     for (const entry of await prior.keys()) {
       const address = new URL(entry.url);
       if (!address.href.startsWith(scope)) continue;
+      // Retain only visited Grade 12 catalogue resources, refreshed from the new release.
+      if (address.href === examRoot || isExamPack(address) ||
+          examAssetPaths.has(address.origin + address.pathname)) {
+        supporting.add(address.href);
+      }
       if (legacy(name)) {
         // Previous releases precached every chapter. Only keep chapters for
         // which an actual navigation was stored, plus the current visit.
@@ -197,7 +235,26 @@ self.addEventListener('fetch', event => {
     event.respondWith(navigation(address));
     return;
   }
+  if (request.mode === 'navigate' && isPublicExam(address)) {
+    event.respondWith(examResource(request, examRoot));
+    return;
+  }
+  if (isExamPack(address)) {
+    event.respondWith(examResource(request, address.href));
+    return;
+  }
   const key = canonical(request.url);
+  const asset = address.origin + address.pathname;
+  if (examAssetPaths.has(asset) && event.clientId) {
+    event.respondWith((async () => {
+      const client = await self.clients.get(event.clientId);
+      if (client && isPublicExam(new URL(client.url))) return examResource(request, asset);
+      if (!key) return fetch(request);
+      const current = await cache();
+      return await current.match(key) || fetchAsset(key, current, request);
+    })());
+    return;
+  }
   if (!key) return;
   event.respondWith((async () => {
     const current = await cache();

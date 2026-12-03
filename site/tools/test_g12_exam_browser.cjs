@@ -108,12 +108,21 @@ async function checkDraft(base, browser) {
     }
   }
   await page.setViewportSize({ width: 320, height: 850 });
-  for (const lang of ['en', 'ta']) {
-    await page.goto(route(base, { lang, question: 'tn-dge-g12-2025-mar-maths-q42-b', answer: '1' }));
-    await page.locator('.ep-figure summary').click();
-    await page.waitForFunction(() => document.querySelector('.ep-figure img')?.naturalWidth > 0);
-    assert.match(await page.locator('.ep-figure img').getAttribute('alt'), lang === 'ta' ? /இட எல்லை/ : /shaded region/);
-    await fits(page, `bounded-area diagram ${lang} at 320px`);
+  const areaFigures = [
+    ['tn-dge-g12-2025-mar-maths-q42-b', /shaded region/, /இட எல்லை/],
+    ['tn-dge-g12-2022-may-maths-q46-b', /left triangle/, /இடது முக்கோணத்தின்/],
+    ['tn-dge-g12-2023-mar-maths-q47-b', /quarter-circle arc/, /கால் வட்ட வில்/],
+  ];
+  for (const [question, en, ta] of areaFigures) {
+    for (const lang of ['en', 'ta']) {
+      await page.goto(route(base, { lang, question, answer: '1' }));
+      await page.locator('.ep-figure summary').click();
+      await page.waitForFunction(() => document.querySelector('.ep-figure img')?.naturalWidth > 0);
+      assert.match(await page.locator('.ep-figure img').getAttribute('alt'), lang === 'ta' ? ta : en);
+      await fits(page, `${question} diagram ${lang} at 320px`);
+      await page.addStyleTag({content: 'html { font-size: 200% !important; }'});
+      await fits(page, `${question} diagram ${lang} at 200%`);
+    }
   }
   await page.setViewportSize({ width: 390, height: 850 });
   await page.goto(route(base, { question: 'tn-dge-g12-2026-mar-maths-q43-b' }));
@@ -168,7 +177,7 @@ async function checkDraft(base, browser) {
     execFileSync('python3', [path.join(repo, 'docs/exam-intelligence/v3/build_catalogue.py'),
       '--preview-output', path.join(tmp, 'exam-papers/g12')], { cwd: repo });
     draftServer = await server(tmp);
-    browser = await chromium.launch(launchOptions());
+    browser = await chromium.launch({ ...launchOptions(), channel: 'chromium' });
     await checkPublic(publicServer.base + '/' + exam, browser);
     await checkDraft(draftServer.base + '/' + exam, browser);
     console.log(`PASS five public Grade 12 papers, 12 chapters, private draft maths (${Object.keys(working).length} × 2), 6 widths at 200%, filters, progress, figures and retry`);

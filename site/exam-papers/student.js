@@ -662,9 +662,11 @@ function questionPage(q, paper, chapter) {
   lesson.append(el('p', `${t.original} · ${paper.session[lang]} · ${t.marks(q.marks)}`, 'ep-muted'));
   if (isGrade12()) {
     saveGrade12Progress();
-    lesson.append(el('p', t.g12.requirement[q.requirement], 'ep-muted'),
-      el('p', hasWorked(q) ? t.g12.online : q.answerStatus === 'editorial_hold'
-        ? t.g12.onHold : t.g12.noWorking), pdfLink(paper, q.pdfPage));
+    lesson.append(el('p', t.g12.requirement[q.requirement], 'ep-muted'));
+    if (!hasWorked(q)) {
+      lesson.append(el('p', q.answerStatus === 'editorial_hold' ? t.g12.onHold : t.g12.noWorking));
+    }
+    lesson.append(el('p', t.g12.online, 'ep-muted'), pdfLink(paper, q.pdfPage));
     if (hasWorked(q)) {
       const hint = el('details', null, 'ep-details ep-hint');
       hint.append(el('summary', t.hint), el('p', prompt.hint[lang]));

@@ -74,7 +74,7 @@ def build(check):
     remaining = [id for id in records if id not in working]
     chapters = {f"g12-ch{n}": dict(chapter_totals[f"g12-ch{n}"]) for n in range(1, 13)}
     digest_evidence = {
-        "schemaVersion": 1, "scope": "March 2024–2026 and checked May 2022 and March 2023 records",
+        "schemaVersion": 1, "scope": "All selectable records across the five May 2022 and March 2023–2026 papers",
         "machineAssertions": sum(row["assertions"] for row in math_checks.values()),
         "mathCheckedRecords": len(math_checks), "pilotChecks": pilot_checks,
         "earlierBatchChecks": earlier_checks, "sourceExceptions": exceptions,

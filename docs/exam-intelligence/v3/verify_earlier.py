@@ -5,6 +5,7 @@ import json
 import sympy as s
 
 from build_inventory import HERE
+from verify_earliest import cases_earliest
 from verify_march_2024 import cases_march_2024
 from verify_march_2025 import cases_march_2025
 
@@ -53,7 +54,7 @@ def check_earlier(pilot_results):
         return f"tn-dge-g12-{year}-{session}-maths-q{number}"
 
     checks = {}
-    for labels, method, claims in [*cases, *cases_march_2024(), *cases_march_2025()]:
+    for labels, method, claims in [*cases, *cases_earliest(), *cases_march_2024(), *cases_march_2025()]:
         assert all(claims), (labels, method, claims)
         for label in labels:
             checks[key(label)] = {"machine": "passed", "method": method, "assertions": len(claims)}
