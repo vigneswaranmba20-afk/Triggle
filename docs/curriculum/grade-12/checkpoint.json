@@ -2307,7 +2307,7 @@
       "g12-ch2-ex2.8-q8-ii"
     ],
     "blockers": [
-      "PR #546 is merged. PR #547 and the remaining Chapter 2 batch need required checks and production verification.",
+      "PR #546 is merged. PR #547 contains the complete Chapter 2 batch and needs required checks and production verification.",
       "The preceding verification-only PR #545 was blocked by full browser shard 0."
     ],
     "nextBatch": [

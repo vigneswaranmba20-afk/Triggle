@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "vigneswaranmba20-afk/Triggle",
-  "sourceCommit": "a215ee677a4c7f6d376de4a967f1baaef7cc9a36",
-  "updatedAt": "2026-12-03T10:00:34Z",
+  "sourceCommit": "61688430ebdfe9f87639f9c96a7c450e2be9c9ae",
+  "updatedAt": "2026-12-03T10:08:23Z",
   "inputHashes": {
     "docs/aegis/CURRICULUM_COMPLETION_LEDGER.json": "cb1807c4523884da77297a22e8669c297c9b2889e09a2895f7f33ba5240eed59",
     "docs/curriculum/audit-2026-11-10.json": "5103e989721ce2b66e5fff4360cb3ca953acee0ca9f7b0aaef52cad5e27b1fa5",
@@ -18,7 +18,7 @@
     "docs/curriculum/grade-12/batches/g12-ch1-ex1-2.json": "5c4f3cebe97702fc124c9a4039ee024b5d383a1b20bbb587404b0441d0919d8c",
     "docs/curriculum/grade-12/batches/g12-ch1-ex1-3.json": "4e86c82d425e31e954b68c2ebe39abca0d256e423f51e06bfa3a4fa87e97924e",
     "docs/curriculum/grade-12/chapters/g12-ch1.json": "d9f8ad4bb62397b8344833ddfc7b714c2997fca6496aabe1fde64c30443543d3",
-    "docs/curriculum/grade-12/checkpoint.json": "8a7add4e2d0d124100246e0c9ae80f3f5802ec90a6d339ea558fb9cf3f5d49d5",
+    "docs/curriculum/grade-12/checkpoint.json": "1708ccec128d2d1154bed25cc12864a6f2280a03c8a75c02ceeda8566d61f01d",
     "docs/curriculum/grade-9/batches/g9-ch3-ex3-2-english.json": "b5c8d23ea9129f7a902570293b2a6752b4c4fa39fd916b5d0ee0954e30ad2083",
     "docs/curriculum/grade-9/checkpoint.json": "c508c5edf1860a16fbd878280ae5d0154981fa6dfba56864a302b15548febfa5",
     "docs/exam-intelligence/v3-1/PUBLICATION_CLEARANCE_LEDGER.json": "cda8f383b71eb5750ec9c296f3b045e30790012e68d97fb33df3e09176dffad6",

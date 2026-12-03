@@ -1191,10 +1191,8 @@
     },
     "secondBatch": {
       "pullRequest": 547,
-      "head": "a215ee677a4c7f6d376de4a967f1baaef7cc9a36",
-      "grade12Reviewed": 215,
-      "exerciseRecordsCorrected": 55,
-      "qualityRun": 47081777024,
+      "grade12Reviewed": 241,
+      "exerciseRecordsCorrected": 68,
       "releaseVerification": "pending hosted checks"
     }
   },
