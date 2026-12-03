@@ -1153,8 +1153,8 @@
       "chapterId": "g12-ch2",
       "concept": "Period four of powers of i",
       "hint": {
-        "en": "Factor out 1 + i and group the remaining powers in blocks of four.",
-        "ta": "1 + i-ஐப் பொதுக் காரணியாக்கி, எஞ்சிய அடுக்குகளை நான்கு உறுப்புகளாகத் தொகுக்கவும்."
+        "en": "Look for a common factor, then group powers of i in blocks of four.",
+        "ta": "ஒரு பொதுக் காரணியைக் கண்டு, பின்னர் i இன் அடுக்குகளை நான்கு நான்காகத் தொகுக்கவும்."
       },
       "steps": [
         {
@@ -1605,8 +1605,8 @@
       "chapterId": "g12-ch3",
       "concept": "Factoring a reciprocal cubic",
       "hint": {
-        "en": "Move the terms to one side and test x = −1 before dividing the cubic.",
-        "ta": "உறுப்புகளை ஒருபுறம் கொண்டு வந்து, முப்படிக் கோவையை வகுக்கும் முன் x = −1-ஐச் சோதிக்கவும்."
+        "en": "Move all terms to one side, then use the rational root test to find a linear factor.",
+        "ta": "அனைத்து உறுப்புகளையும் ஒரே பக்கத்திற்குக் கொண்டு வந்து, விகிதமுறு மூலச் சோதனையால் ஒரு நேரியக் காரணியைக் காண்க."
       },
       "steps": [
         {
@@ -4116,8 +4116,8 @@
       "chapterId": "g12-ch4",
       "concept": "Principal inverse tangent",
       "hint": {
-        "en": "Recall the tangent at 60 degrees and check the principal range.",
-        "ta": "60 பாகையின் டேன்ஜென்ட் மதிப்பை நினைவுகூர்ந்து முதன்மை வீச்சைச் சரிபார்க்கவும்."
+        "en": "Compare the tangents of standard angles in the principal interval.",
+        "ta": "முதன்மை இடைவெளியிலுள்ள வழக்கமான கோணங்களின் டேன்ஜென்ட் மதிப்புகளை ஒப்பிடுக."
       },
       "steps": [
         {

@@ -1006,8 +1006,8 @@
       "chapterId": "g12-ch2",
       "concept": "Polar form with a conjugate term",
       "hint": {
-        "en": "Test zero first. For the remaining roots, put the complex number and its conjugate in polar form.",
-        "ta": "முதலில் பூச்சியத்தைச் சோதிக்கவும். மற்ற மூலங்களுக்கு கலப்பெண்ணையும் அதன் இணைக் கலப்பெண்ணையும் துருவ வடிவில் எழுதுக."
+        "en": "Check any values that division can discard before using polar forms to compare arguments.",
+        "ta": "வீச்சுகளைத் துருவ வடிவில் ஒப்பிடுமுன், வகுத்தலால் விடுபடக்கூடிய மதிப்புகளைச் சரிபார்க்கவும்."
       },
       "steps": [
         {
