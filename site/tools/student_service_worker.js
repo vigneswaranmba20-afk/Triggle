@@ -24,7 +24,7 @@ const examAssetPaths = new Set([
   './assets/math-typesetting.css', './assets/math-notation.js', './assets/ver-glyph.js',
   './icons/icon-80.png',
 ].map(url));
-const examPack = /^g12\/(?:manifest|2022-may|202[3-6]-mar|ch(?:[1-9]|1[0-2]))\.json$/;
+const examPack = /^g12\/(?:(?:manifest|2022-may|202[3-6]-mar|ch(?:[1-9]|1[0-2]))\.json|[a-z0-9-]+\.svg)$/;
 
 function isPublicExam(address) {
   return address.origin + address.pathname === examRoot &&

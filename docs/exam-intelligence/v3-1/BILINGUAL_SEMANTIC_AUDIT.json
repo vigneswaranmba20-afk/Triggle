@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 1,
+  "mission": "PROJECT EXAM INTELLIGENCE V3.1",
+  "baselineCommit": "2d410ace93f4e46815c9597acb1363b58334b392",
+  "scope": "English–Tamil mathematical equivalence audit across all 270 records (hints, steps, formulas, final answers, option letters, units, and source-exception qualifications).",
+  "totals": {
+    "recordsAudited": 270,
+    "recordsEquivalentOrSourceJustified": 270,
+    "semanticDefectsCorrected": 56,
+    "semanticRecordsCorrected": 45,
+    "optionParityMismatchesRemaining": 0,
+    "englishWordsInSharedLatexRemaining": 0,
+    "sourceEditionDiscrepanciesPreserved": 2
+  },
+  "preservedSourceDiscrepancies": [
+    "tn-dge-g12-2022-may-maths-q47-a",
+    "tn-dge-g12-2024-mar-maths-q25"
+  ],
+  "corrections": [
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q18",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "கொடுக்கப்பட்ட இடைவெளியே ஆதாரம் எனில் விடை (இ) சாத்தியமில்லை.",
+      "after": "கொடுக்கப்பட்ட இடைவெளிக்கு வெளியே அடர்த்தி பூச்சியம் எனில் விடை (இ) சாத்தியமில்லை.",
+      "reason": "Replace literal 'ஆதாரம்' ('support') with clear mathematical condition."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q29",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Degree 2 by the usual radical-clearing convention.",
+      "after": "Order 2, degree 2 by the usual radical-clearing convention.",
+      "reason": "State both order and degree explicitly in prose after removing English words from shared math."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q29",
+      "field": "answer.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_terminology"
+      ],
+      "before": "வர்க்கமூலத்தை நீக்கும் வழக்கமான மரபின்படி படி 2.",
+      "after": "வர்க்கமூலத்தை நீக்கும் வழக்கமான மரபின்படி வரிசை 2, படி 2.",
+      "reason": "State both order and degree explicitly in Tamil prose."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q33",
+      "field": "steps.1.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_grammar"
+      ],
+      "before": "இரண்டாம் கோணமும் குறுங்கோணம். டான்ஜென்ட் மதிப்புகளின் பெருக்கல் ஒன்றைவிடக் குறைவதால் கூட்டுக் கோணத்தின் கொசைன் மிகை. எனவே கூட்டுக் கோணம் குறுங்கோணம்.",
+      "after": "இரண்டாம் கோணமும் குறுங்கோணம். டான்ஜென்ட் மதிப்புகளின் பெருக்கல் 1-ஐ விடக் குறைவாக இருப்பதால் கூட்டுக் கோணத்தின் கொசைன் மிகை. எனவே கூட்டுக் கோணம் குறுங்கோணம்.",
+      "reason": "Match numeric '1' and natural Tamil phrasing."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q36",
+      "field": "steps.0.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Use f(x) = x to the one-fourth power at 16. Its derivative there is 1/32.",
+      "after": "Use f(x) = x^(1/4) at 16, where f(16) = 2 and its derivative is 1/32.",
+      "reason": "Align EN prose explicitly with f(16)=2 already stated in TA and math."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q38",
+      "field": "steps.2.ta",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "p = 0, p = 1 ஆகிய எல்லைகளில் கொடுக்கப்பட்ட இரு நிகழ்தகவுகளும் பூச்சியம். முறையே 0, 6 ஆகிய ஒற்றை மதிப்பில் நிறை குவியும். இரண்டிலும் திட்ட விலக்கம் பூச்சியம்.",
+      "after": "p = 0, p = 1 ஆகிய எல்லைகளில் கொடுக்கப்பட்ட இரு நிகழ்தகவுகளும் பூச்சியம். முறையே 0, 6 ஆகிய ஒற்றை மதிப்பில் நிறை குவியும். இரண்டிலும் திட்ட விலக்கம் 0.",
+      "reason": "Align numeric '0' with EN."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q41-b",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "பூச்சியம் சமன்பாட்டை நிறைவு செய்கிறது. மற்ற தீர்வுகளுக்கு r > 0 என வைத்து r மடங்கு இணை அலகுக் கோவையால் சமன்பாட்டை வகுக்கவும்.",
+      "after": "பூச்சியம் சமன்பாட்டை நிறைவு செய்கிறது. பூச்சியமற்ற தீர்வுகளுக்கு r > 0 என வைத்து r e^{−iθ}-ஆல் சமன்பாட்டை வகுக்கவும்.",
+      "reason": "Clarify divisor r e^{-iθ} instead of opaque 'இணை அலகுக் கோவை'."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q13",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "ஒவ்வொரு எல்லை மதிப்பிலும் பரவல் ஆதரவின் ஒரு முனைப்புள்ளியில் மட்டுமே நிறை பெறுகிறது. எனவே குறிப்பிட்ட இரு நிறைகளும் பூச்சியம்.",
+      "after": "ஒவ்வொரு எல்லை மதிப்பிலும் பரவல் 0 அல்லது n என்ற முனைப்புள்ளியில் மட்டுமே குவிகிறது. எனவே குறிப்பிட்ட இரு நிகழ்தகவுகளும் பூச்சியம்.",
+      "reason": "Replace literal 'ஆதரவு' ('support/backing') with clear mathematical endpoint description."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q13",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "கொடுக்கப்பட்ட விடைகளில் (ஈ). எல்லை ஈருறுப்புப் பரவல்கள் அனுமதிக்கப்பட்டால் p = 0, p = 1 ஆகியவையும் சமன்பாட்டை நிறைவு செய்கின்றன.",
+      "after": "கொடுக்கப்பட்ட விடைகளில் விடை (ஈ). சிதைந்த ஈருறுப்புப் பரவல்கள் அனுமதிக்கப்பட்டால் p = 0, p = 1 ஆகியவையும் சமன்பாட்டை நிறைவு செய்கின்றன.",
+      "reason": "Standardize option label 'விடை (ஈ)' and clarify degenerate binomial."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q22",
+      "field": "answer.ta",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "செவ்வக வடிவில் மெய்ப் பகுதியை எடுக்கவும்.",
+      "after": "செவ்வக வடிவில் மெய்ப் பகுதியின் (1-இன்) கெழுவை எடுக்கவும்.",
+      "reason": "Match EN reference to real part clearly."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q38",
+      "field": "steps.0.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "A uniformly selected ticket receives a mean gross payout of ₹1.50. Nonwinning tickets contribute zero to that gross mean.",
+      "after": "Let X be the gross payout of a uniformly selected ticket; its mean is ₹1.50. Nonwinning tickets contribute zero to that gross mean.",
+      "reason": "Introduce variable X cleanly so shared LaTeX needs no English words."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q38",
+      "field": "steps.0.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_terminology"
+      ],
+      "before": "சம வாய்ப்பில் தேர்ந்தெடுத்த சீட்டுக்கான மொத்தப் பரிசின் சராசரி ₹1.50. பரிசில்லாத சீட்டுகளின் மொத்தப் பரிசு பூச்சியம்.",
+      "after": "சம வாய்ப்பில் தேர்ந்தெடுத்த சீட்டின் மொத்தப் பரிசுத் தொகை X என்க; அதன் சராசரி ₹1.50. பரிசில்லாத சீட்டுகளின் மொத்தப் பரிசு பூச்சியம்.",
+      "reason": "Introduce variable X cleanly matching EN and shared math."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q39",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "x − 2-இன் ஒவ்வொரு படியின் கெழுவுக்காக அந்தந்த வகைக்கெழு மதிப்பை அதன் காரணியால் வகுக்கவும்.",
+      "after": "x − 2-இன் ஒவ்வொரு படியின் கெழுவுக்காக அந்தந்த வகைக்கெழு மதிப்பை அதன் தொடர் பெருக்கலால் (n!) வகுக்கவும்.",
+      "reason": "CRITICAL FIX: 'காரணி' means 'factor', NOT 'factorial' ('தொடர் பெருக்கல் n!')."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q47-a",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "For the standard upright cylinder in a right circular cone, the maximizing height is b/3 and its radius is 2a/3.",
+      "after": "For the standard upright cylinder in a right circular cone of volume V₀ = (1/3)πa²b, the maximizing height is b/3 and its radius is 2a/3.",
+      "reason": "Introduce V₀ cleanly so shared LaTeX needs no English words."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q47-a",
+      "field": "answer.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_terminology"
+      ],
+      "before": "நேர் வட்டக் கூம்பிலுள்ள செங்குத்து உருளைக்கு பெருமத்தைக் கொடுக்கும் உயரம் b/3; ஆரம் 2a/3.",
+      "after": "V₀ = (1/3)πa²b கனஅளவுடைய நேர் வட்டக் கூம்பிலுள்ள செங்குத்து உருளைக்கு பெருமத்தைக் கொடுக்கும் உயரம் b/3; ஆரம் 2a/3.",
+      "reason": "Introduce V₀ cleanly matching EN and shared math."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q19",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar",
+        "semantic_equivalence"
+      ],
+      "before": "பொதுவில் (ஈ) தவறு.",
+      "after": "விடை (ஈ) பொதுவாகத் தவறானது.",
+      "reason": "Standardize MCQ option format 'விடை (ஈ)'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q42-a",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "The mass and cumulative functions appear in parts (i) and (ii) below.",
+      "after": "The probability mass and cumulative distribution functions appear in steps (i) and (ii) above.",
+      "reason": "Fix directional defect: steps (i) and (ii) render ABOVE the final answer box, not below."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q42-a",
+      "field": "answer.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_terminology"
+      ],
+      "before": "நிறைச் சார்பும் குவிவுச் சார்பும் கீழே (i), (ii) பகுதிகளில் உள்ளன.",
+      "after": "நிகழ்தகவு நிறைச் சார்பும் குவிவுப் பரவல் சார்பும் மேலே (i), (ii) படிகளில் உள்ளன.",
+      "reason": "Fix 'கீழே' -> 'மேலே' and use full SCERT terms 'நிகழ்தகவு நிறைச் சார்பு', 'குவிவுப் பரவல் சார்பு'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q03",
+      "field": "steps.0.en",
+      "categories": [
+        "semantic_equivalence",
+        "euclid_typography"
+      ],
+      "before": "Put theta equal to the principal inverse cosine. The cubic becomes cos(3 theta). Inverse cosine returns 3 theta exactly when that angle lies in its principal range.",
+      "after": "Put θ equal to the principal inverse cosine. The cubic becomes cos(3θ). Inverse cosine returns 3θ exactly when that angle lies in its principal range.",
+      "reason": "Use mathematical symbol θ matching the equation and Tamil."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q03",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "தீட்டாவை முதன்மை நேர்மாறு கொசைன் கோணமாகக் கொள்க. முப்படிக் கோவை cos(3 தீட்டா) ஆகும். மூன்று தீட்டா முதன்மை வீச்சுக்குள் இருந்தால் மட்டுமே நேர்மாறு கொசைன் அதே கோணத்தைத் தரும்.",
+      "after": "θ-ஐ முதன்மை நேர்மாறு கொசைன் கோணமாகக் கொள்க. முப்படிக் கோவை cos(3θ) ஆகும். 3θ முதன்மை வீச்சகத்தில் இருந்தால் மட்டுமே நேர்மாறு கொசைன் அதே 3θ கோணத்தைத் தரும்.",
+      "reason": "Use mathematical symbol θ instead of transliterated 'தீட்டா' and align numeric 3 with EN."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q13",
+      "field": "steps.0.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_terminology"
+      ],
+      "before": "அடுத்தடுத்த அடுக்குகள் பெருகுகின்றன. முற்றொருமையாக அடுக்கை 16-க்குச் சமப்படுத்தினால் வரிசை 5 கிடைக்கும்.",
+      "after": "அடுத்தடுத்த அடுக்குகள் பெருக்கப்படுகின்றன. முற்றொருமையாக அடுக்கை 16-க்குச் சமப்படுத்தினால் வரிசை 5 கிடைக்கும்.",
+      "reason": "CRITICAL SEMANTIC FIX: 'பெருகுகின்றன' means 'increase/grow', NOT 'multiply together' ('பெருக்கப்படுகின்றன')."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q16",
+      "field": "steps.0.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "The derivative is negative one divided by the square root. Equating it to minus one quarter gives radicand 16.",
+      "after": "The derivative is −1 divided by the square root. Equating it to −1/4 gives radicand 16.",
+      "reason": "Align numeric tokens −1 and −1/4 cleanly with Tamil."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q16",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option D, the abscissa is minus four.",
+      "after": "Option (d), the abscissa is −4.",
+      "reason": "Standardize option label and numeric −4 matching Tamil."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q18",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "பல்லுறுப்புக்கோவை 1−x இன் n-ஆம் அடுக்கு. எனவே 1 மட்டுமே மூலம், அதன் மடங்கு n.",
+      "after": "பல்லுறுப்புக்கோவை (1 − x)-இன் n-ஆம் அடுக்கு. எனவே 1 மட்டுமே மூலம்; அதன் மீள் எண்ணிக்கை n.",
+      "reason": "Replace 'மடங்கு' ('multiple') with clear 'மீள் எண்ணிக்கை' (multiplicity)."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q21",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "முக்கோணச் சமனிலையையும் அதன் மறுதலையையும் பயன்படுத்துக.",
+      "after": "முக்கோண அசமன்பாட்டையும் அதன் மறுதலையையும் பயன்படுத்துக.",
+      "reason": "CRITICAL FIX: 'சமனிலை' means 'equilibrium', NOT 'inequality' ('அசமன்பாடு')."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q31",
+      "field": "steps.0.ta",
+      "categories": [
+        "math_derivation",
+        "semantic_equivalence"
+      ],
+      "before": "y+2=k(x+1)² என்ற வடிவில் (3,6)-ஐப் பதிலிட்டால் k=8/16.",
+      "after": "y + 2 = k(x + 1)² என்ற வடிவில் (3, 6)-ஐப் பதிலிட்டால் k = 8/16 = 1/2.",
+      "reason": "Show explicit reduction k = 8/16 = 1/2 matching EN."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q33",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "கொசைன் எடுக்கும்போது சமனிலைக் குறிகள் மாறும். உள்ளேயுள்ள கோணங்களுக்கு உரிய உள்ளீடுகள் −1 மற்றும் 0 இடையே அமையும்.",
+      "after": "கொசைன் எடுக்கும்போது அசமன்பாட்டுக் குறிகள் மாறும். உள்ளேயுள்ள கோணங்களுக்கு உரிய உள்ளீடுகள் −1 மற்றும் 0 இடையே அமையும்.",
+      "reason": "CRITICAL FIX: 'சமனிலைக் குறிகள்' means 'equilibrium signs', NOT 'inequality signs' ('அசமன்பாட்டுக் குறிகள்')."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q43-b",
+      "field": "steps.0.ta",
+      "categories": [
+        "math_derivation",
+        "semantic_equivalence"
+      ],
+      "before": "முதல் இரு முதன்மைக் கோணங்களின் சைன் மதிப்புகளும் மிகை. கொசைன் கூட்டுத்தொகையை விரித்து அவற்றின் பெருக்கலைத் தனிமைப்படுத்துக.",
+      "after": "முதல் இரு முதன்மைக் கோணங்களின் சைன் மதிப்புகளும் குறையற்றவை. கொசைன் கூட்டுத்தொகையை விரித்து அவற்றின் பெருக்கலைத் தனிமைப்படுத்துக.",
+      "reason": "Match EN precision fix: 'குறையற்றவை' (nonnegative) instead of 'மிகை' (positive)."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q47-b",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Scale areas back by ab. The larger region is the full ellipse minus the smaller segment.",
+      "after": "Scale areas back by ab to get the smaller segment A₁. The larger region A₂ is the full ellipse minus the smaller segment.",
+      "reason": "Introduce A₁ and A₂ cleanly so shared LaTeX needs no English words."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q47-b",
+      "field": "answer.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_terminology"
+      ],
+      "before": "பரப்பை ab ஆல் பெருக்கி மீண்டும் இயல்பளவுக்குக் கொண்டுவருக. பெரிய பகுதி முழு நீள்வட்டத்திலிருந்து சிறு துண்டைக் கழித்துக் கிடைக்கும்.",
+      "after": "பரப்பை ab-ஆல் பெருக்கி சிறு துண்டு A₁-ஐப் பெறுக. பெரிய பகுதி A₂ என்பது முழு நீள்வட்டப் பரப்பிலிருந்து சிறு துண்டைக் கழித்துக் கிடைக்கும்.",
+      "reason": "Introduce A₁ and A₂ cleanly matching EN and shared math."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q39",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "The operation is closed on the reals and the requested value is minus 88/15.",
+      "after": "The operation is closed on the reals and the requested value is −88/15.",
+      "reason": "Use '−88/15' matching Tamil numeric notation cleanly."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q09",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option C, attained at x=3.",
+      "after": "Option (c), attained at x=3.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q11",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option D.",
+      "after": "Option (d).",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q13",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option D, including y=0 when C=0.",
+      "after": "Option (d), including y=0 when C=0.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q14",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option C.",
+      "after": "Option (c).",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q16",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option A.",
+      "after": "Option (a).",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q17",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option A, multiplication.",
+      "after": "Option (a), multiplication.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q18",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option A is the incorrect statement. The correct exponent is n−1.",
+      "after": "Option (a) is the incorrect statement. The correct exponent is n−1.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q19",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option C.",
+      "after": "Option (c).",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q20",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option B. The chord length is 24.",
+      "after": "Option (b). The chord length is 24.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q01",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option B, full rank.",
+      "after": "Option (b), full rank.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q02",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option D, one unit.",
+      "after": "Option (d), one unit.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q03",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option B, both endpoints included.",
+      "after": "Option (b), both endpoints included.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q04",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option A, including the zero solution.",
+      "after": "Option (a), including the zero solution.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q05",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option A if the intended count is the maximum.",
+      "after": "Option (a) if the intended count is the maximum.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q06",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option C, zero.",
+      "after": "Option (c), zero.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q09",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option A, the value at x=1.",
+      "after": "Option (a), the value at x=1.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q10",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option D, the integers.",
+      "after": "Option (d), the integers.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q12",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option A, a right angle.",
+      "after": "Option (a), a right angle.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q13",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option C under the identity interpretation.",
+      "after": "Option (c) under the identity interpretation.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q14",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option C, the sum is two.",
+      "after": "Option (c), the sum is two.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q15",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option B wherever the quotient is defined.",
+      "after": "Option (b) wherever the quotient is defined.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q17",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option B, the natural logarithm of two.",
+      "after": "Option (b), the natural logarithm of two.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q18",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option D counting multiplicity.",
+      "after": "Option (d) counting multiplicity.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q19",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option A.",
+      "after": "Option (a).",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q20",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "The vertices (±a/√2,±b/√2) attain the bound. Option B.",
+      "after": "The vertices (±a/√2,±b/√2) attain the bound. Option (b).",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    }
+  ]
+}

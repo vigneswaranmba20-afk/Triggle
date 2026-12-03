@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "vigneswaranmba20-afk/Triggle",
-  "sourceCommit": "b4a2d49e92223133e089749dbbbb4046b9e54279",
-  "updatedAt": "2026-12-02T19:27:44Z",
+  "sourceCommit": "e4c6f406f5ebad2213f03ce28b5005fbaa812f56",
+  "updatedAt": "2026-12-03T01:51:11+05:30",
   "inputHashes": {
     "docs/aegis/CURRICULUM_COMPLETION_LEDGER.json": "cb1807c4523884da77297a22e8669c297c9b2889e09a2895f7f33ba5240eed59",
     "docs/curriculum/audit-2026-11-10.json": "5103e989721ce2b66e5fff4360cb3ca953acee0ca9f7b0aaef52cad5e27b1fa5",
@@ -21,6 +21,7 @@
     "docs/curriculum/grade-12/checkpoint.json": "772892ef0d43333117cc49fb8fd21828b33ae3f73b1c70bea62b78078139bd43",
     "docs/curriculum/grade-9/batches/g9-ch3-ex3-2-english.json": "b5c8d23ea9129f7a902570293b2a6752b4c4fa39fd916b5d0ee0954e30ad2083",
     "docs/curriculum/grade-9/checkpoint.json": "c508c5edf1860a16fbd878280ae5d0154981fa6dfba56864a302b15548febfa5",
+    "docs/exam-intelligence/v3-1/PUBLICATION_CLEARANCE_LEDGER.json": "cda8f383b71eb5750ec9c296f3b045e30790012e68d97fb33df3e09176dffad6",
     "site/assets/g9-geometry-constructions.js": "5a7c09327953e9460237b010c5eda53fc2b333b6f0fbea2e2807305e466abb80",
     "site/data/class-10-chapter-1.audit.json": "8f259327e163338c9f7ca01425fff4c3b3e66013c9733ba868553d48a1fb9cac",
     "site/data/class-10-chapter-1.js": "b75b0003c00ef01bbf8036b24982f463e258ba1ba39af11cadb5eeab3e638f6c",
@@ -911,6 +912,139 @@
         ]
       }
     ]
+  },
+  "examIntelligence": {
+    "grade12": {
+      "mission": "PROJECT EXAM INTELLIGENCE V3.1",
+      "source": "docs/exam-intelligence/v3-1/PUBLICATION_CLEARANCE_LEDGER.json",
+      "totals": {
+        "totalRecords": 270,
+        "eligible": 270,
+        "published": 270,
+        "publishedEnglish": 270,
+        "publishedTamil": 270,
+        "publishedConditional": 34,
+        "held": 0,
+        "humanEditorialReviewed": 0
+      },
+      "byPaper": {
+        "tn-dge-g12-2026-mar-maths": {
+          "year": 2026,
+          "totalRecords": 54,
+          "totalTasks": 61,
+          "published": 54,
+          "conditionalPublished": 9,
+          "held": 0
+        },
+        "tn-dge-g12-2025-mar-maths": {
+          "year": 2025,
+          "totalRecords": 54,
+          "totalTasks": 55,
+          "published": 54,
+          "conditionalPublished": 7,
+          "held": 0
+        },
+        "tn-dge-g12-2024-mar-maths": {
+          "year": 2024,
+          "totalRecords": 54,
+          "totalTasks": 56,
+          "published": 54,
+          "conditionalPublished": 7,
+          "held": 0
+        },
+        "tn-dge-g12-2023-mar-maths": {
+          "year": 2023,
+          "totalRecords": 54,
+          "totalTasks": 56,
+          "published": 54,
+          "conditionalPublished": 8,
+          "held": 0
+        },
+        "tn-dge-g12-2022-may-maths": {
+          "year": 2022,
+          "totalRecords": 54,
+          "totalTasks": 56,
+          "published": 54,
+          "conditionalPublished": 3,
+          "held": 0
+        }
+      },
+      "byChapter": {
+        "g12-ch1": {
+          "total": 25,
+          "published": 25,
+          "conditional": 2,
+          "held": 0
+        },
+        "g12-ch2": {
+          "total": 26,
+          "published": 26,
+          "conditional": 2,
+          "held": 0
+        },
+        "g12-ch3": {
+          "total": 19,
+          "published": 19,
+          "conditional": 8,
+          "held": 0
+        },
+        "g12-ch4": {
+          "total": 16,
+          "published": 16,
+          "conditional": 1,
+          "held": 0
+        },
+        "g12-ch5": {
+          "total": 24,
+          "published": 24,
+          "conditional": 1,
+          "held": 0
+        },
+        "g12-ch6": {
+          "total": 28,
+          "published": 28,
+          "conditional": 0,
+          "held": 0
+        },
+        "g12-ch7": {
+          "total": 31,
+          "published": 31,
+          "conditional": 0,
+          "held": 0
+        },
+        "g12-ch8": {
+          "total": 16,
+          "published": 16,
+          "conditional": 3,
+          "held": 0
+        },
+        "g12-ch9": {
+          "total": 24,
+          "published": 24,
+          "conditional": 6,
+          "held": 0
+        },
+        "g12-ch10": {
+          "total": 24,
+          "published": 24,
+          "conditional": 5,
+          "held": 0
+        },
+        "g12-ch11": {
+          "total": 22,
+          "published": 22,
+          "conditional": 6,
+          "held": 0
+        },
+        "g12-ch12": {
+          "total": 15,
+          "published": 15,
+          "conditional": 0,
+          "held": 0
+        }
+      },
+      "reviewBasis": "ai_validated_human_review_pending"
+    }
   },
   "policy": {
     "scope": "Textbook exercises only. Runtime availability is separate from source/math verification, deployment and private teacher approval.",

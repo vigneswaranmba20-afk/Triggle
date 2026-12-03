@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 245" role="img">
+<title>Ellipse with first quadrant shaded for area integration</title>
+<rect width="380" height="245" rx="10" fill="#fff"/>
+<path d="M190 125H316A126 76 0 0 0 190 49Z" fill="#e0eef7"/>
+<path d="M30 125H354m-6-4 6 4-6 4M190 226V20m-4 6 4-6 4 6" fill="none" stroke="#53647c" stroke-width="1.4"/>
+<ellipse cx="190" cy="125" rx="126" ry="76" fill="none" stroke="#145b98" stroke-width="2.8"/>
+<circle cx="316" cy="125" r="3.8" fill="#145b98"/>
+<circle cx="190" cy="49" r="3.8" fill="#145b98"/>
+<g fill="#213249" font-family="system-ui, sans-serif" font-size="14">
+<text x="358" y="130">x</text><text x="198" y="26">y</text>
+<text x="174" y="143">O</text><text x="318" y="144">(a, 0)</text><text x="198" y="44">(0, b)</text>
+<text x="225" y="96">A = 4 × Q₁</text>
+</g></svg>

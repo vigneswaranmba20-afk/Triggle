@@ -63,11 +63,11 @@
         {
           "en": "Write z as x + iy, with y nonzero. The reciprocal is its conjugate divided by the square of its modulus.",
           "ta": "z-ஐ x + iy எனக் கொள்க. y பூச்சியமல்ல. தலைகீழி என்பது இணைக் கலப்பெண்ணை மட்டின் வர்க்கத்தால் வகுத்த மதிப்பு.",
-          "math": "\\operatorname{Im}(z+1/z)=y\\left(1-\\dfrac{1}{x^2+y^2}\\right)=0"
+          "math": "\\operatorname{Im}\\!\\left(z+\\dfrac{1}{z}\\right)=y\\left(1-\\dfrac{1}{x^2+y^2}\\right)=0"
         },
         {
           "en": "Since y is nonzero, the bracket vanishes, so the squared modulus and therefore the modulus are both one.",
-          "ta": "y பூச்சியமல்ல என்பதால் அடைப்புக்குறிக்குள் உள்ள மதிப்பு பூச்சியம். எனவே மட்டின் வர்க்கமும் மட்டும் ஒன்று.",
+          "ta": "y பூச்சியமல்ல என்பதால் அடைப்புக்குறிக்குள் உள்ள கோவை பூச்சியமாகும். எனவே மட்டின் வர்க்கமும் மட்டு மதிப்பும் 1 ஆகும்.",
           "math": "x^2+y^2=1"
         }
       ],
@@ -138,19 +138,19 @@
       "steps": [
         {
           "en": "Let θ be the principal inverse cotangent. A negative cotangent puts θ between π/2 and π. Its tangent is 1/x.",
-          "ta": "θ-ஐ நேர்மாறு கோடான்ஜென்ட்டின் முதன்மை மதிப்பாகக் கொள்க. கோடான்ஜென்ட் குறை என்பதால் θ, π/2-க்கும் π-க்கும் இடையில் உள்ளது. அதன் டான்ஜென்ட் 1/x.",
-          "math": "\\theta\\in(\\pi/2,\\pi),\\quad \\tan\\theta=1/x"
+          "ta": "θ-ஐ நேர்மாறு கோடான்ஜென்ட்டின் முதன்மை மதிப்பாகக் கொள்க. கோடான்ஜென்ட் குறை என்பதால் θ, π/2-க்கும் π-க்கும் இடையில் உள்ளது. அதன் டான்ஜென்ட் மதிப்பு 1/x ஆகும்.",
+          "math": "\\theta\\in\\left(\\dfrac{\\pi}{2},\\pi\\right),\\quad \\tan\\theta=\\dfrac{1}{x}"
         },
         {
           "en": "Subtract π to reach the principal inverse tangent interval without changing the tangent.",
-          "ta": "டான்ஜென்ட் மதிப்பு மாறாமல் அதன் முதன்மை இடைவெளியை அடைய π-ஐக் கழிக்கவும்.",
-          "math": "\\theta-\\pi\\in(-\\pi/2,0)"
+          "ta": "டான்ஜென்ட் மதிப்பு மாறாமல் நேர்மாறு டான்ஜென்ட்டின் முதன்மை இடைவெளியை அடைய π-ஐக் கழிக்கவும்.",
+          "math": "\\theta-\\pi\\in\\left(-\\dfrac{\\pi}{2},0\\right)"
         }
       ],
       "answer": {
         "en": "Option (a).",
         "ta": "விடை (அ).",
-        "math": "\\tan^{-1}(1/x)=\\cot^{-1}(x)-\\pi"
+        "math": "\\tan^{-1}\\!\\left(\\dfrac{1}{x}\\right)=\\cot^{-1}(x)-\\pi"
       }
     },
     "tn-dge-g12-2026-mar-maths-q07": {
@@ -240,7 +240,7 @@
       "answer": {
         "en": "Option (a) is one of the two minimizers.",
         "ta": "விடை (அ) இரண்டு அண்மைப் புள்ளிகளில் ஒன்று.",
-        "math": "(3,\\sqrt5)\\quad\\text{and}\\quad(3,-\\sqrt5)"
+        "math": "(3,\\sqrt5),\\quad(3,-\\sqrt5)"
       }
     },
     "tn-dge-g12-2026-mar-maths-q11": {
@@ -258,7 +258,7 @@
         },
         {
           "en": "The derivative vanishes at zero and two. Zero is an endpoint, so only two lies in the required open interval.",
-          "ta": "வகைக்கெழு பூச்சியத்திலும் இரண்டிலும் மறைகிறது. பூச்சியம் முனைப்புள்ளி என்பதால் திறந்த இடைவெளிக்குள் இரண்டு மட்டுமே உள்ளது.",
+          "ta": "வகைக்கெழு பூச்சியத்திலும் இரண்டிலும் பூச்சியமாகிறது. பூச்சியம் முனைப்புள்ளி என்பதால் திறந்த இடைவெளிக்குள் 2 மட்டுமே உள்ளது.",
           "math": "f'(x)=3x(x-2)"
         }
       ],
@@ -307,12 +307,12 @@
         },
         {
           "en": "The paper specifies a two-component codomain. With the componentwise definition, both components satisfy the scalar equation and the right side is the zero vector.",
-          "ta": "தாளில் இரு கூறுகளைக் கொண்ட மதிப்பகம் கொடுக்கப்பட்டுள்ளது. கூறுவாரியான வரையறையில் இரு கூறுகளும் தனித்தனியாகச் சமன்பாட்டை நிறைவு செய்யும். வலப்பக்கம் பூச்சிய வெக்டர்."
+          "ta": "தாளில் இரு கூறுகளைக் கொண்ட துணைச் சார்பகம் கொடுக்கப்பட்டுள்ளது. கூறுவாரியான வரையறையில் இரு கூறுகளும் தனித்தனியாகச் சமன்பாட்டை நிறைவு செய்யும். வலப்பக்கம் பூச்சிய வெக்டர்."
         }
       ],
       "answer": {
         "en": "Option (a), interpreted componentwise for the printed codomain.",
-        "ta": "அச்சிட்ட மதிப்பகம் வெக்டர் மதிப்பகம் என்பதால் கூறுவாரியாகப் பொருள் கொண்டால் விடை (அ).",
+        "ta": "அச்சிட்ட துணைச் சார்பகம் வெக்டர் துணைச் சார்பகம் என்பதால் கூறுவாரியாகப் பொருள் கொண்டால் விடை (அ).",
         "math": "u_{xx}+u_{yy}=0"
       },
       "sourceException": "Paper prints a vector codomain. The equation is valid componentwise. Teacher review should confirm the terminology intended."
@@ -373,7 +373,7 @@
       "steps": [
         {
           "en": "Writing v = y + 3 gives a homogeneous first-order equation. On either side of zero its solutions are multiples of the square root of the absolute value of x.",
-          "ta": "v = y + 3 என வைத்தால் ஒருபடித்தான முதல் வரிசைச் சமன்பாடு கிடைக்கும். பூச்சியத்தின் இருபுறத்திலும் தீர்வு x-இன் தனி மதிப்பின் வர்க்கமூலத்தின் மடங்காகும்.",
+          "ta": "v = y + 3 என வைத்தால் சமபடித்தான முதல் வரிசைச் சமன்பாடு கிடைக்கும். பூச்சியத்தின் இருபுறத்திலும் தீர்வு x-இன் தனி மதிப்பின் வர்க்கமூலத்தின் மடங்காகும்.",
           "math": "2xv'=v,\\qquad v=C\\sqrt{|x|}"
         },
         {
@@ -398,7 +398,7 @@
       "steps": [
         {
           "en": "A positive evaporation rate decreases P. The rate equation is linear and its integrating factor gives a constant product.",
-          "ta": "ஆவியாதலின் மிகை வீதம் P-ஐக் குறைக்கிறது. இது நேரியல் வீதச் சமன்பாடு. அதன் தொகையிடும் காரணி மாறிலிப் பெருக்கற்பலனைத் தருகிறது.",
+          "ta": "ஆவியாதலின் மிகை வீதம் P-ஐக் குறைக்கிறது. இது நேரியல் வீதச் சமன்பாடு. அதன் தொகையீட்டுக் காரணி மாறிலிப் பெருக்கற்பலனைத் தருகிறது.",
           "math": "P'=-kP,\\qquad (e^{kt}P)'=0"
         },
         {
@@ -432,7 +432,7 @@
       ],
       "answer": {
         "en": "Option (c) is impossible if the specified interval is the support.",
-        "ta": "கொடுக்கப்பட்ட இடைவெளியே ஆதாரம் எனில் விடை (இ) சாத்தியமில்லை.",
+        "ta": "கொடுக்கப்பட்ட இடைவெளிக்கு வெளியே அடர்த்தி பூச்சியம் எனில் விடை (இ) சாத்தியமில்லை.",
         "math": "b-a=12,\\qquad 24-16=8"
       },
       "sourceException": "The printed description omits the outside-support value. The intended option assumes zero outside (a,b)."
@@ -442,7 +442,7 @@
       "concept": "Mean and variance of a continuous uniform distribution",
       "hint": {
         "en": "Compute the first and second moments before subtracting the square of the mean.",
-        "ta": "சராசரியின் வர்க்கத்தைக் கழிக்கும் முன் முதல் மற்றும் இரண்டாம் திருப்புத்திறன்களைக் கணக்கிடுக."
+        "ta": "சராசரியின் வர்க்கத்தைக் கழிக்கும் முன் முதல் மற்றும் இரண்டாம் எதிர்பார்ப்பு மதிப்புகளைக் (E(X), E(X²)) கணக்கிடுக."
       },
       "steps": [
         {
@@ -452,7 +452,7 @@
         },
         {
           "en": "Subtract the square of the mean from the second moment.",
-          "ta": "இரண்டாம் திருப்புத்திறனிலிருந்து சராசரியின் வர்க்கத்தைக் கழிக்கவும்.",
+          "ta": "இரண்டாம் எதிர்பார்ப்பு மதிப்பான E(X²)-இலிருந்து சராசரியின் வர்க்கத்தைக் கழிக்கவும்.",
           "math": "\\dfrac{\\ell^2}{3}-\\dfrac{\\ell^2}{4}=\\dfrac{\\ell^2}{12}"
         }
       ],
@@ -467,12 +467,12 @@
       "concept": "Duality in propositional logic",
       "hint": {
         "en": "Exchange conjunction and disjunction throughout the expression, including inside the negation.",
-        "ta": "மறுப்புக்குறிக்குள் இருப்பவை உட்பட, கோவை முழுவதிலும் இணைப்பையும் பிரிப்பையும் இடம் மாற்றுக."
+        "ta": "மறுப்புக்குறிக்குள் இருப்பவை உட்பட, கோவை முழுவதிலும் இணைப்பு (∧) மற்றும் பிரிப்பு (∨) ஆகியவற்றை இடம் மாற்றுக."
       },
       "steps": [
         {
           "en": "Apply duality recursively. Replace each OR by AND and each AND by OR. Keep variable names, negation signs and bracket groupings.",
-          "ta": "இரும விதியை ஒவ்வொரு உட்கோவைக்கும் பயன்படுத்துக. ஒவ்வொரு அல்லது இணைப்புக்கும் மற்றும் இணைப்பையும், ஒவ்வொரு மற்றும் இணைப்புக்கும் அல்லது இணைப்பையும் இடுக. மாறிகள், மறுப்புக் குறிகள், அடைப்புக்குறிகள் ஆகியவை மாறாது.",
+          "ta": "இருமைக் கொள்கையை ஒவ்வொரு உட்கோவைக்கும் பயன்படுத்துக. ஒவ்வொரு பிரிப்புக்கும் (∨) இணைப்பையும் (∧), ஒவ்வொரு இணைப்புக்கும் (∧) பிரிப்பையும் (∨) இடுக. மாறிகள், மறுப்புக் குறிகள், அடைப்புக்குறிகள் ஆகியவை மாறாது.",
           "math": "\\neg(p\\lor q)\\lor[p\\lor(p\\land\\neg r)]\\quad\\longmapsto\\quad\\neg(p\\land q)\\land[p\\land(p\\lor\\neg r)]"
         }
       ],
@@ -502,7 +502,7 @@
       ],
       "answer": {
         "en": "For a real nonsingular matrix of odd order.",
-        "ta": "ஒற்றை வரிசையுடைய பூச்சியமற்ற மெய்யெண் கோவை அணிக்குப் பொருந்தும்.",
+        "ta": "ஒற்றை வரிசையுடைய பூச்சியமற்றக் கோவை மெய்யெண் அணிக்கு இது பொருந்தும்.",
         "math": "\\det(\\operatorname{adj}A)=(\\det A)^{n-1}>0"
       }
     },
@@ -536,7 +536,7 @@
       "steps": [
         {
           "en": "The leading coefficient is 1, so repeated roots require zero discriminant.",
-          "ta": "தலைமைக் கெழு 1. சம மூலங்கள் கிடைக்க மூலவகைக்கெழு பூச்சியமாக வேண்டும்.",
+          "ta": "தலைமைக் கெழு 1. சம மூலங்கள் கிடைக்கத் தன்மைக்காட்டி பூச்சியமாக வேண்டும்.",
           "math": "4(k+2)^2-36k=4(k^2-5k+4)=4(k-1)(k-4)"
         },
         {
@@ -548,7 +548,7 @@
       "answer": {
         "en": "Both values give repeated roots.",
         "ta": "இரு மதிப்புகளிலும் சம மூலங்கள் கிடைக்கும்.",
-        "math": "k=1\\quad\\text{or}\\quad k=4"
+        "math": "k=1,\\quad k=4"
       }
     },
     "tn-dge-g12-2026-mar-maths-q24": {
@@ -593,7 +593,7 @@
       "answer": {
         "en": "The centres are (0, 5) and (0, −5), in centimetres.",
         "ta": "மையங்கள் (0, 5), (0, −5). அலகு சென்டிமீட்டர்.",
-        "math": "x^2+y^2-10y=0\\quad\\text{or}\\quad x^2+y^2+10y=0"
+        "math": "x^2+y^2-10y=0,\\qquad x^2+y^2+10y=0"
       }
     },
     "tn-dge-g12-2026-mar-maths-q26": {
@@ -627,12 +627,12 @@
         {
           "en": "The chain rule gives the product of the inverse-cosine derivative and the partial derivative of x/y.",
           "ta": "சங்கிலி விதிப்படி நேர்மாறு கொசைனின் வகைக்கெழுவையும் x/y-இன் பகுதி வகைக்கெழுவையும் பெருக்க வேண்டும்.",
-          "math": "f_y=\\dfrac{-1}{\\sqrt{1-x^2/y^2}}\\left(\\dfrac{-x}{y^2}\\right)"
+          "math": "f_y=\\dfrac{-1}{\\sqrt{1-\\dfrac{x^2}{y^2}}}\\left(\\dfrac{-x}{y^2}\\right)"
         },
         {
           "en": "The denominator simplifies using the absolute value of y. On the interior domain negative y reverses the sign relative to the printed formula when x is nonzero.",
           "ta": "பகுதியைச் சுருக்கும்போது y-இன் தனி மதிப்பு தேவை. உட்புறச் சார்பகத்தில் x பூச்சியமல்லாதபோது y குறையாக இருந்தால் அச்சிட்ட கோவையுடன் ஒப்பிடுகையில் குறி மாறும்.",
-          "math": "\\sqrt{1-x^2/y^2}=\\dfrac{\\sqrt{y^2-x^2}}{|y|}"
+          "math": "\\sqrt{1-\\dfrac{x^2}{y^2}}=\\dfrac{\\sqrt{y^2-x^2}}{|y|}"
         }
       ],
       "answer": {
@@ -687,9 +687,9 @@
         }
       ],
       "answer": {
-        "en": "Degree 2 by the usual radical-clearing convention.",
-        "ta": "வர்க்கமூலத்தை நீக்கும் வழக்கமான மரபின்படி படி 2.",
-        "math": "\\text{order}=2,\\quad\\text{degree}=2"
+        "en": "Order 2, degree 2 by the usual radical-clearing convention.",
+        "ta": "வர்க்கமூலத்தை நீக்கும் வழக்கமான மரபின்படி வரிசை 2, படி 2.",
+        "math": "(2,2)"
       }
     },
     "tn-dge-g12-2026-mar-maths-q30": {
@@ -759,7 +759,7 @@
       "answer": {
         "en": "These are all the real solutions.",
         "ta": "இவையே அனைத்து மெய்யெண் தீர்வுகளும்.",
-        "math": "x=2\\quad\\text{or}\\quad x=3"
+        "math": "x=2,\\quad x=3"
       }
     },
     "tn-dge-g12-2026-mar-maths-q33": {
@@ -773,12 +773,12 @@
         {
           "en": "The first angle θ lies between 0 and π/4, so 2θ is acute. The double-angle identity gives tan(2θ) = 4/3.",
           "ta": "முதல் கோணம் θ, 0-க்கும் π/4-க்கும் இடையில் உள்ளது. எனவே 2θ குறுங்கோணம். இரட்டை கோண முற்றொருமையால் tan(2θ) = 4/3.",
-          "math": "\\tan(2\\theta)=\\dfrac{2(1/2)}{1-(1/2)^2}=\\dfrac43"
+          "math": "\\tan(2\\theta)=\\dfrac{2\\left(\\tfrac12\\right)}{1-\\left(\\tfrac12\\right)^2}=\\dfrac43"
         },
         {
           "en": "The second angle is also acute. The cosine of the sum is positive because the product of the tangents is less than 1. The sum is therefore acute.",
-          "ta": "இரண்டாம் கோணமும் குறுங்கோணம். டான்ஜென்ட் மதிப்புகளின் பெருக்கல் ஒன்றைவிடக் குறைவதால் கூட்டுக் கோணத்தின் கொசைன் மிகை. எனவே கூட்டுக் கோணம் குறுங்கோணம்.",
-          "math": "\\tan(2\\theta+\\phi)=\\dfrac{4/3+1/7}{1-(4/3)(1/7)}=\\dfrac{31}{17}"
+          "ta": "இரண்டாம் கோணமும் குறுங்கோணம். டான்ஜென்ட் மதிப்புகளின் பெருக்கல் 1-ஐ விடக் குறைவாக இருப்பதால் கூட்டுக் கோணத்தின் கொசைன் மிகை. எனவே கூட்டுக் கோணம் குறுங்கோணம்.",
+          "math": "\\tan(2\\theta+\\phi)=\\dfrac{\\tfrac43+\\tfrac17}{1-\\left(\\tfrac43\\right)\\left(\\tfrac17\\right)}=\\dfrac{31}{17}"
         }
       ],
       "answer": {
@@ -822,7 +822,7 @@
         {
           "en": "Rewrite the quotient as a square of a sine quotient. If m is zero the limit is zero, so only nonzero m can satisfy the premise.",
           "ta": "விகிதத்தை சைன்களின் விகித வர்க்கமாக எழுதுக. m பூச்சியம் எனில் எல்லை பூச்சியம். எனவே நிபந்தனைக்குப் பூச்சியமற்ற m தேவை.",
-          "math": "\\dfrac{1-\\cos(m\\theta)}{1-\\cos(n\\theta)}=\\left(\\dfrac{\\sin(m\\theta/2)}{\\sin(n\\theta/2)}\\right)^2"
+          "math": "\\dfrac{1-\\cos(m\\theta)}{1-\\cos(n\\theta)}=\\left(\\dfrac{\\sin\\!\\left(\\tfrac{m\\theta}{2}\\right)}{\\sin\\!\\left(\\tfrac{n\\theta}{2}\\right)}\\right)^2"
         },
         {
           "en": "The standard sine limit gives (m/n)². Equating this to one gives the claimed two possibilities, both of which yield the original limit.",
@@ -845,9 +845,9 @@
       },
       "steps": [
         {
-          "en": "Use f(x) = x to the one-fourth power at 16. Its derivative there is 1/32.",
+          "en": "Use f(x) = x^(1/4) at 16, where f(16) = 2 and its derivative is 1/32.",
           "ta": "f(x) = x-இன் நான்காம் படி மூலம் என்க. 16-இல் அதன் மதிப்பு 2, வகைக்கெழு 1/32.",
-          "math": "f(16)=2,\\qquad f'(16)=\\dfrac1{4\\,16^{3/4}}=\\dfrac1{32}"
+          "math": "f(16)=2,\\qquad f'(16)=\\dfrac{1}{4\\cdot 16^{3/4}}=\\dfrac{1}{32}"
         },
         {
           "en": "Take an input change of −1. Concavity means the tangent-line approximation is slightly above the true value.",
@@ -902,18 +902,18 @@
         },
         {
           "en": "Use the binomial mass formula for each integer k from 0 to 6. The mean and variance are np and npq.",
-          "ta": "0 முதல் 6 வரை ஒவ்வொரு முழு எண் k-க்கும் ஈருறுப்பு நிறைச் சூத்திரத்தைப் பயன்படுத்துக. சராசரியும் பரவற்படியும் முறையே np மற்றும் npq.",
+          "ta": "0 முதல் 6 வரை ஒவ்வொரு முழு எண் k-க்கும் ஈருறுப்புப் பரவலின் நிகழ்தகவு நிறைச் சார்பைப் பயன்படுத்துக. சராசரியும் பரவற்படியும் முறையே np மற்றும் npq.",
           "math": "P(X=k)=\\binom6k\\left(\\dfrac13\\right)^k\\left(\\dfrac23\\right)^{6-k},\\quad np=2,\\quad npq=\\dfrac43"
         },
         {
           "en": "At p = 0 and p = 1 both given probabilities vanish. The respective distributions are point masses at 0 and 6, each with standard deviation 0.",
-          "ta": "p = 0, p = 1 ஆகிய எல்லைகளில் கொடுக்கப்பட்ட இரு நிகழ்தகவுகளும் பூச்சியம். முறையே 0, 6 ஆகிய ஒற்றை மதிப்பில் நிறை குவியும். இரண்டிலும் திட்ட விலக்கம் பூச்சியம்."
+          "ta": "p = 0, p = 1 ஆகிய எல்லைகளில் கொடுக்கப்பட்ட இரு நிகழ்தகவுகளும் பூச்சியம். முறையே 0, 6 ஆகிய ஒற்றை மதிப்பில் நிறை குவியும். இரண்டிலும் திட்ட விலக்கம் 0."
         }
       ],
       "answer": {
         "en": "For 0 < p < 1. If permitted, p = 0 and p = 1 also satisfy the premise.",
         "ta": "0 < p < 1 எனில். அனுமதிக்கப்பட்டால் p = 0 மற்றும் p = 1 ஆகியவையும் நிபந்தனையை நிறைவு செய்கின்றன.",
-        "math": "X\\sim\\mathrm{Bin}(6,1/3),\\quad \\mu=2,\\quad\\sigma=\\dfrac{2}{\\sqrt3}"
+        "math": "X\\sim\\mathrm{Bin}\\!\\left(6,\\dfrac13\\right),\\quad \\mu=2,\\quad\\sigma=\\dfrac{2}{\\sqrt3}"
       },
       "sourceException": "If the binomial convention includes endpoints, the premise permits three distributions."
     },
@@ -937,14 +937,14 @@
         },
         {
           "en": "(iii) Substituting zero on either side returns the other integer, so zero is a two-sided identity.",
-          "ta": "(iii) இருபுறத்திலும் பூச்சியத்தைப் பதிலிடும்போது மற்ற முழுவே கிடைக்கிறது. எனவே பூச்சியம் இருபுறச் சமனி.",
+          "ta": "(iii) இருபுறத்திலும் பூச்சியத்தைப் பதிலிடும்போது மற்ற முழு எண்ணே கிடைக்கிறது. எனவே பூச்சியம் இருபுறச் சமனி உறுப்பு.",
           "math": "m*0=0*m=m"
         }
       ],
       "answer": {
         "en": "All three properties hold on the integers.",
         "ta": "முழுக்களில் மூன்று பண்புகளும் பொருந்தும்.",
-        "math": "\\text{(i) closed}\\quad\\text{(ii) associative}\\quad\\text{(iii) identity }0"
+        "math": "\\text{(i) }m*n\\in\\mathbb{Z}\\quad\\text{(ii) }(m*n)*p=m*(n*p)\\quad\\text{(iii) }e=0"
       }
     },
     "tn-dge-g12-2026-mar-maths-q40": {
@@ -962,7 +962,7 @@
         },
         {
           "en": "Since 2026 leaves remainder 2 on division by 4, the power is −1, which equals its own reciprocal.",
-          "ta": "2026-ஐ 4-ஆல் வகுத்தால் மீதி 2. எனவே அடுக்கின் மதிப்பு −1; அதன் நேர்மாறும் −1.",
+          "ta": "2026-ஐ 4-ஆல் வகுத்தால் மீதி 2. எனவே அடுக்கின் மதிப்பு −1; அதன் பெருக்கல் நேர்மாறும் −1 ஆகும்.",
           "math": "(-i)^{2026}=(-i)^2=-1"
         }
       ],
@@ -1012,7 +1012,7 @@
       "steps": [
         {
           "en": "Zero satisfies the equation. For a nonzero solution, set r > 0 and divide the equation by r times the conjugate unit phase.",
-          "ta": "பூச்சியம் சமன்பாட்டை நிறைவு செய்கிறது. மற்ற தீர்வுகளுக்கு r > 0 என வைத்து r மடங்கு இணை அலகுக் கோவையால் சமன்பாட்டை வகுக்கவும்.",
+          "ta": "பூச்சியம் சமன்பாட்டை நிறைவு செய்கிறது. பூச்சியமற்ற தீர்வுகளுக்கு r > 0 என வைத்து r e^{−iθ}-ஆல் சமன்பாட்டை வகுக்கவும்.",
           "math": "z=re^{i\\theta},\\quad \\bar z=re^{-i\\theta},\\quad r^2e^{4i\\theta}=-2"
         },
         {
@@ -1024,7 +1024,7 @@
       "answer": {
         "en": "Exactly five distinct solutions.",
         "ta": "சரியாக ஐந்து வெவ்வேறு தீர்வுகள்.",
-        "math": "z=0\\quad\\text{or}\\quad z\\in\\{1+i,-1+i,-1-i,1-i\\}"
+        "math": "z\\in\\{0,\\,1+i,\\,-1+i,\\,-1-i,\\,1-i\\}"
       }
     },
     "tn-dge-g12-2026-mar-maths-q42-a": {
@@ -1043,7 +1043,7 @@
       ],
       "answer": {
         "en": "The final two truth-value columns agree on all eight rows.",
-        "ta": "எட்டு நிரைகளிலும் இறுதி இரண்டு மெய்ம்மை நிரல்கள் ஒத்துள்ளன.",
+        "ta": "எட்டு நிரைகளிலும் இறுதி இரண்டு மெய்மை நிரல்கள் ஒத்துள்ளன.",
         "math": "p\\to(\\neg q\\lor r)\\equiv\\neg p\\lor(\\neg q\\lor r)"
       }
     },
@@ -1058,7 +1058,7 @@
         {
           "en": "Reflect the integration variable in the interval. For t = tan x, the reflected tangent is (1 − t)/(1 + t).",
           "ta": "தொகையிடும் மாறியை இடைவெளியில் பிரதிபலிக்கவும். t = tan x எனில் பிரதிபலித்த கோணத்தின் டான்ஜென்ட் (1 − t)/(1 + t).",
-          "math": "1+\\tan(\\pi/4-x)=\\dfrac{2}{1+\\tan x}"
+          "math": "1+\\tan\\!\\left(\\dfrac{\\pi}{4}-x\\right)=\\dfrac{2}{1+\\tan x}"
         },
         {
           "en": "The arguments are positive on the entire interval. Add the reflected integral to the original and combine the logarithms to obtain the constant integrand log 2.",
@@ -1087,8 +1087,8 @@
         },
         {
           "en": "For u = 5 and u = 9, the two resulting quadratics have discriminants 21 and 37. The quadratic formula gives the roots shown.",
-          "ta": "u = 5, u = 9 என்ற மதிப்புகளால் கிடைக்கும் இருபடிச் சமன்பாடுகளின் மூலவகைக்கெழுக்கள் 21, 37. இருபடி வாய்பாட்டால் காட்டப்பட்ட மூலங்கள் கிடைக்கின்றன.",
-          "math": "x^2-x-5=0\\quad\\text{or}\\quad x^2-x-9=0"
+          "ta": "u = 5, u = 9 என்ற மதிப்புகளால் கிடைக்கும் இருபடிச் சமன்பாடுகளின் தன்மைக்காட்டிகள் 21, 37. இருபடி வாய்பாட்டால் காட்டப்பட்ட மூலங்கள் கிடைக்கின்றன.",
+          "math": "x^2-x-5=0,\\qquad x^2-x-9=0"
         }
       ],
       "answer": {
@@ -1119,7 +1119,7 @@
       "answer": {
         "en": "Increasing and concave down, with the vertical asymptote at x = −1.",
         "ta": "திட்டமாக ஏறும், கீழ்நோக்கிக் குழிவான வளைவரை. x = −1 செங்குத்துத் தொலைத்தொடுகோடு.",
-        "math": "x>-1,\\quad x=-1\\text{ (asymptote)},\\quad (0,0)"
+        "math": "x>-1,\\qquad x=-1,\\qquad(0,0)"
       }
     },
     "tn-dge-g12-2026-mar-maths-q44-a": {
@@ -1212,7 +1212,7 @@
         },
         {
           "en": "Integrate and apply y(1) = 1. The implicit relation defines one positive smooth branch for all real x: its right-hand side increases strictly from zero for y ≥ exp(−1/2). Differentiating the relation recovers the original equation, including at x = 0.",
-          "ta": "தொகையிட்டு y(1) = 1 நிபந்தனையைப் பயன்படுத்துக. y ≥ exp(−1/2) எனில் வலப்பக்கம் பூச்சியத்திலிருந்து திட்டமாக ஏறுவதால் எல்லா மெய் x-க்கும் ஒரே மிகை மென்மையான கிளை கிடைக்கிறது. உட்கிடைச் சமன்பாட்டை வகையிட்டால் x = 0 உட்பட அசல் சமன்பாடு கிடைக்கும்.",
+          "ta": "தொகையிட்டு y(1) = 1 நிபந்தனையைப் பயன்படுத்துக. y ≥ e^(−1/2) எனில் வலப்பக்கம் பூச்சியத்திலிருந்து திட்டமாக ஏறுவதால் எல்லா மெய் x-க்கும் ஒரே மிகை வகையிடத்தக்க கிளை கிடைக்கிறது. உட்கிடைச் சமன்பாட்டை வகையிட்டால் x = 0 உட்பட அசல் சமன்பாடு கிடைக்கும்.",
           "math": "x^2=y^2(1+2\\log y),\\qquad 2x=4y(1+\\log y)y'"
         },
         {
@@ -1233,7 +1233,7 @@
       "concept": "Discrete probability and interval endpoints",
       "hint": {
         "en": "Find the normalizing constant first, then list the integer outcomes admitted by each inequality.",
-        "ta": "முதலில் இயல்பாக்க மாறிலியைக் காண்க. பிறகு ஒவ்வொரு சமனிலியையும் நிறைவு செய்யும் முழு எண் விளைவுகளைப் பட்டியலிடுக."
+        "ta": "மொத்த நிகழ்தகவு 1 என்பதைப் பயன்படுத்தி முதலில் மாறிலி k-ஐக் காண்க. பிறகு ஒவ்வொரு அசமன்பாட்டையும் நிறைவு செய்யும் முழு எண் விளைவுகளைப் பட்டியலிடுக."
       },
       "steps": [
         {
@@ -1244,22 +1244,22 @@
         {
           "en": "(i) Only 3, 4 and 5 are strictly between 2 and 6.",
           "ta": "(i) 2-க்கும் 6-க்கும் இடையில் 3, 4, 5 மட்டுமே உள்ளன.",
-          "math": "(6+5+6)/30=17/30"
+          "math": "\\dfrac{6+5+6}{30}=\\dfrac{17}{30}"
         },
         {
           "en": "(ii) Include 2 and exclude 5, so sum 2, 3 and 4.",
           "ta": "(ii) 2-ஐச் சேர்த்து 5-ஐ விலக்குக. எனவே 2, 3, 4 ஆகியவற்றின் நிறைகளைக் கூட்டுக.",
-          "math": "(2+6+5)/30=13/30"
+          "math": "\\dfrac{2+6+5}{30}=\\dfrac{13}{30}"
         },
         {
           "en": "(iii) Include the four outcomes 1 through 4.",
           "ta": "(iii) 1 முதல் 4 வரையிலான நான்கு விளைவுகளையும் சேர்க்கவும்.",
-          "math": "(1+2+6+5)/30=14/30=7/15"
+          "math": "\\dfrac{1+2+6+5}{30}=\\dfrac{14}{30}=\\dfrac{7}{15}"
         },
         {
           "en": "(iv) Only 4, 5 and 6 are strictly greater than 3.",
           "ta": "(iv) 3-ஐ விடப் பெரிய விளைவுகள் 4, 5, 6 மட்டுமே.",
-          "math": "(5+6+10)/30=21/30=7/10"
+          "math": "\\dfrac{5+6+10}{30}=\\dfrac{21}{30}=\\dfrac{7}{10}"
         }
       ],
       "answer": {
@@ -1319,7 +1319,7 @@
       ],
       "answer": {
         "en": "Distance is in the position unit. The accelerations are in position units per second squared.",
-        "ta": "தொலைவு நிலையின் அலகில் உள்ளது. முடுக்கங்கள் வினாடி வர்க்கத்திற்கு நிலை அலகில் உள்ளன.",
+        "ta": "தொலைவு நிலையின் அலகில் உள்ளது. முடுக்கங்கள் நிலை அலகு / வினாடி² என்ற அலகில் உள்ளன.",
         "math": "\\text{(i) }1\\,\\mathrm{s},\\ 2\\,\\mathrm{s}\\quad\\text{(ii) }34\\quad\\text{(iii) }-6,\\ 6"
       }
     },

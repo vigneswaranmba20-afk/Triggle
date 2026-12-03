@@ -1,0 +1,4029 @@
+{
+  "schemaVersion": 1,
+  "mission": "PROJECT EXAM INTELLIGENCE V3.1",
+  "baselineCommit": "2d410ace93f4e46815c9597acb1363b58334b392",
+  "scope": "Independent whole-record Tamil editorial validation of all 270 Grade 12 public examination records (2022–2026) against prescribed Tamil Nadu SCERT Class 12 Mathematics terminology.",
+  "reviewBasis": "independent_ai_validation_human_teacher_review_pending",
+  "totals": {
+    "recordsInspected": 270,
+    "tamilRecordsVerified": 270,
+    "englishRecordsVerified": 270,
+    "bilingualRecordsCleared": 270,
+    "totalFieldEdits": 253,
+    "recordsEdited": 131,
+    "tamilGrammarDefectsCorrected": 40,
+    "tamilGrammarRecordsCorrected": 38,
+    "mathematicalTerminologyDefectsCorrected": 99,
+    "mathematicalTerminologyRecordsCorrected": 68,
+    "hintDefectsCorrected": 20,
+    "hintRecordsCorrected": 20,
+    "remainingCriticalTamilDefects": 0
+  },
+  "scertTerminologyStandardsApplied": {
+    "discriminant": "தன்மைக்காட்டி (replaced மூலவகைக்கெழு)",
+    "factorial": "தொடர் பெருக்கல் (n!) (replaced காரணி)",
+    "inequality": "அசமன்பாடு (replaced சமனிலை / சமனிலி)",
+    "scalar": "திசையிலி (replaced அளவெண்)",
+    "row": "நிரை (replaced வரிசை where row was intended)",
+    "integrand": "தொகையிடப்படும் சார்பு (replaced தொகையம்)",
+    "integrating_factor": "தொகையீட்டுக் காரணி (replaced தொகையிடும் காரணி)",
+    "homogeneous": "சமபடித்தான (replaced ஒருபடித்தான)",
+    "antecedent": "முன்கூற்று (replaced முன்னுரை)",
+    "implication": "உட்கிடக்கை (replaced உட்படுத்தல்)",
+    "codomain": "துணைச் சார்பகம் (standardized)",
+    "truth_value": "மெய்மை (standardized over மெய்ம்மை)",
+    "rounded": "முழுமையாக்கப்பட்ட (replaced வட்டமிட்ட)",
+    "multiplicity": "மீள் எண்ணிக்கை (replaced மடங்கு)",
+    "duality_principle": "இருமைக் கொள்கை",
+    "population": "மக்கள் தொகை (replaced குடியிருப்பு எண்ணிக்கை)"
+  },
+  "tamilCorrections": [
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q03",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_grammar",
+        "tamil_terminology"
+      ],
+      "before": "y பூச்சியமல்ல என்பதால் அடைப்புக்குறிக்குள் உள்ள மதிப்பு பூச்சியம். எனவே மட்டின் வர்க்கமும் மட்டும் ஒன்று.",
+      "after": "y பூச்சியமல்ல என்பதால் அடைப்புக்குறிக்குள் உள்ள கோவை பூச்சியமாகும். எனவே மட்டின் வர்க்கமும் மட்டு மதிப்பும் 1 ஆகும்.",
+      "reason": "Eliminate 'மட்டும்' (ambiguous between 'only' and 'modulus+உம்') by writing 'மட்டு மதிப்பும் 1 ஆகும்'."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q06",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "θ-ஐ நேர்மாறு கோடான்ஜென்ட்டின் முதன்மை மதிப்பாகக் கொள்க. கோடான்ஜென்ட் குறை என்பதால் θ, π/2-க்கும் π-க்கும் இடையில் உள்ளது. அதன் டான்ஜென்ட் 1/x.",
+      "after": "θ-ஐ நேர்மாறு கோடான்ஜென்ட்டின் முதன்மை மதிப்பாகக் கொள்க. கோடான்ஜென்ட் குறை என்பதால் θ, π/2-க்கும் π-க்கும் இடையில் உள்ளது. அதன் டான்ஜென்ட் மதிப்பு 1/x ஆகும்.",
+      "reason": "Complete Tamil predicate cleanly."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q06",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "டான்ஜென்ட் மதிப்பு மாறாமல் அதன் முதன்மை இடைவெளியை அடைய π-ஐக் கழிக்கவும்.",
+      "after": "டான்ஜென்ட் மதிப்பு மாறாமல் நேர்மாறு டான்ஜென்ட்டின் முதன்மை இடைவெளியை அடைய π-ஐக் கழிக்கவும்.",
+      "reason": "Specify inverse-tangent principal interval clearly in Tamil."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q10",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "(3,\\sqrt5)\\quad\\text{and}\\quad(3,-\\sqrt5)",
+      "after": "(3,\\sqrt5),\\quad(3,-\\sqrt5)",
+      "reason": "Remove English '\\text{and}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q11",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "வகைக்கெழு பூச்சியத்திலும் இரண்டிலும் மறைகிறது. பூச்சியம் முனைப்புள்ளி என்பதால் திறந்த இடைவெளிக்குள் இரண்டு மட்டுமே உள்ளது.",
+      "after": "வகைக்கெழு பூச்சியத்திலும் இரண்டிலும் பூச்சியமாகிறது. பூச்சியம் முனைப்புள்ளி என்பதால் திறந்த இடைவெளிக்குள் 2 மட்டுமே உள்ளது.",
+      "reason": "Replace literal 'மறைகிறது' ('disappears') with textbook term 'பூச்சியமாகிறது'."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q13",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "தாளில் இரு கூறுகளைக் கொண்ட மதிப்பகம் கொடுக்கப்பட்டுள்ளது. கூறுவாரியான வரையறையில் இரு கூறுகளும் தனித்தனியாகச் சமன்பாட்டை நிறைவு செய்யும். வலப்பக்கம் பூச்சிய வெக்டர்.",
+      "after": "தாளில் இரு கூறுகளைக் கொண்ட துணைச் சார்பகம் கொடுக்கப்பட்டுள்ளது. கூறுவாரியான வரையறையில் இரு கூறுகளும் தனித்தனியாகச் சமன்பாட்டை நிறைவு செய்யும். வலப்பக்கம் பூச்சிய வெக்டர்.",
+      "reason": "Use SCERT term 'துணைச் சார்பகம்' for codomain."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q13",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "அச்சிட்ட மதிப்பகம் வெக்டர் மதிப்பகம் என்பதால் கூறுவாரியாகப் பொருள் கொண்டால் விடை (அ).",
+      "after": "அச்சிட்ட துணைச் சார்பகம் வெக்டர் துணைச் சார்பகம் என்பதால் கூறுவாரியாகப் பொருள் கொண்டால் விடை (அ).",
+      "reason": "Use SCERT term 'துணைச் சார்பகம்' for codomain."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q16",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "v = y + 3 என வைத்தால் ஒருபடித்தான முதல் வரிசைச் சமன்பாடு கிடைக்கும். பூச்சியத்தின் இருபுறத்திலும் தீர்வு x-இன் தனி மதிப்பின் வர்க்கமூலத்தின் மடங்காகும்.",
+      "after": "v = y + 3 என வைத்தால் சமபடித்தான முதல் வரிசைச் சமன்பாடு கிடைக்கும். பூச்சியத்தின் இருபுறத்திலும் தீர்வு x-இன் தனி மதிப்பின் வர்க்கமூலத்தின் மடங்காகும்.",
+      "reason": "Use SCERT term 'சமபடித்தான' (homogeneous) instead of 'ஒருபடித்தான'."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q17",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "ஆவியாதலின் மிகை வீதம் P-ஐக் குறைக்கிறது. இது நேரியல் வீதச் சமன்பாடு. அதன் தொகையிடும் காரணி மாறிலிப் பெருக்கற்பலனைத் தருகிறது.",
+      "after": "ஆவியாதலின் மிகை வீதம் P-ஐக் குறைக்கிறது. இது நேரியல் வீதச் சமன்பாடு. அதன் தொகையீட்டுக் காரணி மாறிலிப் பெருக்கற்பலனைத் தருகிறது.",
+      "reason": "Use SCERT term 'தொகையீட்டுக் காரணி' (integrating factor)."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q18",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "கொடுக்கப்பட்ட இடைவெளியே ஆதாரம் எனில் விடை (இ) சாத்தியமில்லை.",
+      "after": "கொடுக்கப்பட்ட இடைவெளிக்கு வெளியே அடர்த்தி பூச்சியம் எனில் விடை (இ) சாத்தியமில்லை.",
+      "reason": "Replace literal 'ஆதாரம்' ('support') with clear mathematical condition."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q19",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "சராசரியின் வர்க்கத்தைக் கழிக்கும் முன் முதல் மற்றும் இரண்டாம் திருப்புத்திறன்களைக் கணக்கிடுக.",
+      "after": "சராசரியின் வர்க்கத்தைக் கழிக்கும் முன் முதல் மற்றும் இரண்டாம் எதிர்பார்ப்பு மதிப்புகளைக் (E(X), E(X²)) கணக்கிடுக.",
+      "reason": "Replace physics literalism 'திருப்புத்திறன்களைக்' with SCERT probability terminology."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q19",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "இரண்டாம் திருப்புத்திறனிலிருந்து சராசரியின் வர்க்கத்தைக் கழிக்கவும்.",
+      "after": "இரண்டாம் எதிர்பார்ப்பு மதிப்பான E(X²)-இலிருந்து சராசரியின் வர்க்கத்தைக் கழிக்கவும்.",
+      "reason": "Replace physics literalism 'திருப்புத்திறனிலிருந்து' with SCERT E(X²)."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q20",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "மறுப்புக்குறிக்குள் இருப்பவை உட்பட, கோவை முழுவதிலும் இணைப்பையும் பிரிப்பையும் இடம் மாற்றுக.",
+      "after": "மறுப்புக்குறிக்குள் இருப்பவை உட்பட, கோவை முழுவதிலும் இணைப்பு (∧) மற்றும் பிரிப்பு (∨) ஆகியவற்றை இடம் மாற்றுக.",
+      "reason": "Include logical connective symbols (∧, ∨) alongside SCERT Tamil names."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q20",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "இரும விதியை ஒவ்வொரு உட்கோவைக்கும் பயன்படுத்துக. ஒவ்வொரு அல்லது இணைப்புக்கும் மற்றும் இணைப்பையும், ஒவ்வொரு மற்றும் இணைப்புக்கும் அல்லது இணைப்பையும் இடுக. மாறிகள், மறுப்புக் குறிகள், அடைப்புக்குறிகள் ஆகியவை மாறாது.",
+      "after": "இருமைக் கொள்கையை ஒவ்வொரு உட்கோவைக்கும் பயன்படுத்துக. ஒவ்வொரு பிரிப்புக்கும் (∨) இணைப்பையும் (∧), ஒவ்வொரு இணைப்புக்கும் (∧) பிரிப்பையும் (∨) இடுக. மாறிகள், மறுப்புக் குறிகள், அடைப்புக்குறிகள் ஆகியவை மாறாது.",
+      "reason": "Use SCERT term 'இருமைக் கொள்கை' (duality principle) with explicit symbols."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q21",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology",
+        "tamil_grammar"
+      ],
+      "before": "ஒற்றை வரிசையுடைய பூச்சியமற்ற மெய்யெண் கோவை அணிக்குப் பொருந்தும்.",
+      "after": "ஒற்றை வரிசையுடைய பூச்சியமற்றக் கோவை மெய்யெண் அணிக்கு இது பொருந்தும்.",
+      "reason": "Fix 'பூச்சியமற்ற மெய்யெண் கோவை அணி' to SCERT 'பூச்சியமற்றக் கோவை மெய்யெண் அணி' (real nonsingular matrix)."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q23",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "தலைமைக் கெழு 1. சம மூலங்கள் கிடைக்க மூலவகைக்கெழு பூச்சியமாக வேண்டும்.",
+      "after": "தலைமைக் கெழு 1. சம மூலங்கள் கிடைக்கத் தன்மைக்காட்டி பூச்சியமாக வேண்டும்.",
+      "reason": "Replace incorrect 'மூலவகைக்கெழு' with SCERT term 'தன்மைக்காட்டி' (discriminant)."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q23",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "k=1\\quad\\text{or}\\quad k=4",
+      "after": "k=1,\\quad k=4",
+      "reason": "Remove English '\\text{or}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q25",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "x^2+y^2-10y=0\\quad\\text{or}\\quad x^2+y^2+10y=0",
+      "after": "x^2+y^2-10y=0,\\qquad x^2+y^2+10y=0",
+      "reason": "Remove English '\\text{or}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q29",
+      "field": "answer.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_terminology"
+      ],
+      "before": "வர்க்கமூலத்தை நீக்கும் வழக்கமான மரபின்படி படி 2.",
+      "after": "வர்க்கமூலத்தை நீக்கும் வழக்கமான மரபின்படி வரிசை 2, படி 2.",
+      "reason": "State both order and degree explicitly in Tamil prose."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q29",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "\\text{order}=2,\\quad\\text{degree}=2",
+      "after": "(2,2)",
+      "reason": "Remove English '\\text{order}, \\text{degree}' from shared LaTeX formula (matching 2025-q05 format)."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q32",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "x=2\\quad\\text{or}\\quad x=3",
+      "after": "x=2,\\quad x=3",
+      "reason": "Remove English '\\text{or}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q33",
+      "field": "steps.1.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_grammar"
+      ],
+      "before": "இரண்டாம் கோணமும் குறுங்கோணம். டான்ஜென்ட் மதிப்புகளின் பெருக்கல் ஒன்றைவிடக் குறைவதால் கூட்டுக் கோணத்தின் கொசைன் மிகை. எனவே கூட்டுக் கோணம் குறுங்கோணம்.",
+      "after": "இரண்டாம் கோணமும் குறுங்கோணம். டான்ஜென்ட் மதிப்புகளின் பெருக்கல் 1-ஐ விடக் குறைவாக இருப்பதால் கூட்டுக் கோணத்தின் கொசைன் மிகை. எனவே கூட்டுக் கோணம் குறுங்கோணம்.",
+      "reason": "Match numeric '1' and natural Tamil phrasing."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q38",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "0 முதல் 6 வரை ஒவ்வொரு முழு எண் k-க்கும் ஈருறுப்பு நிறைச் சூத்திரத்தைப் பயன்படுத்துக. சராசரியும் பரவற்படியும் முறையே np மற்றும் npq.",
+      "after": "0 முதல் 6 வரை ஒவ்வொரு முழு எண் k-க்கும் ஈருறுப்புப் பரவலின் நிகழ்தகவு நிறைச் சார்பைப் பயன்படுத்துக. சராசரியும் பரவற்படியும் முறையே np மற்றும் npq.",
+      "reason": "Use SCERT term 'ஈருறுப்புப் பரவலின் நிகழ்தகவு நிறைச் சார்பு'."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q39",
+      "field": "steps.2.ta",
+      "categories": [
+        "tamil_grammar",
+        "tamil_terminology"
+      ],
+      "before": "(iii) இருபுறத்திலும் பூச்சியத்தைப் பதிலிடும்போது மற்ற முழுவே கிடைக்கிறது. எனவே பூச்சியம் இருபுறச் சமனி.",
+      "after": "(iii) இருபுறத்திலும் பூச்சியத்தைப் பதிலிடும்போது மற்ற முழு எண்ணே கிடைக்கிறது. எனவே பூச்சியம் இருபுறச் சமனி உறுப்பு.",
+      "reason": "Fix awkward 'மற்ற முழுவே' to natural Tamil 'மற்ற முழு எண்ணே' and 'சமனி உறுப்பு'."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q39",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "\\text{(i) closed}\\quad\\text{(ii) associative}\\quad\\text{(iii) identity }0",
+      "after": "\\text{(i) }m*n\\in\\mathbb{Z}\\quad\\text{(ii) }(m*n)*p=m*(n*p)\\quad\\text{(iii) }e=0",
+      "reason": "Replace English words in shared LaTeX formula with universal mathematical notation."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q40",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "2026-ஐ 4-ஆல் வகுத்தால் மீதி 2. எனவே அடுக்கின் மதிப்பு −1; அதன் நேர்மாறும் −1.",
+      "after": "2026-ஐ 4-ஆல் வகுத்தால் மீதி 2. எனவே அடுக்கின் மதிப்பு −1; அதன் பெருக்கல் நேர்மாறும் −1 ஆகும்.",
+      "reason": "Specify multiplicative inverse clearly."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q41-b",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "பூச்சியம் சமன்பாட்டை நிறைவு செய்கிறது. மற்ற தீர்வுகளுக்கு r > 0 என வைத்து r மடங்கு இணை அலகுக் கோவையால் சமன்பாட்டை வகுக்கவும்.",
+      "after": "பூச்சியம் சமன்பாட்டை நிறைவு செய்கிறது. பூச்சியமற்ற தீர்வுகளுக்கு r > 0 என வைத்து r e^{−iθ}-ஆல் சமன்பாட்டை வகுக்கவும்.",
+      "reason": "Clarify divisor r e^{-iθ} instead of opaque 'இணை அலகுக் கோவை'."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q41-b",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "z=0\\quad\\text{or}\\quad z\\in\\{1+i,-1+i,-1-i,1-i\\}",
+      "after": "z\\in\\{0,\\,1+i,\\,-1+i,\\,-1-i,\\,1-i\\}",
+      "reason": "Remove English '\\text{or}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q42-a",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "எட்டு நிரைகளிலும் இறுதி இரண்டு மெய்ம்மை நிரல்கள் ஒத்துள்ளன.",
+      "after": "எட்டு நிரைகளிலும் இறுதி இரண்டு மெய்மை நிரல்கள் ஒத்துள்ளன.",
+      "reason": "Use consistent SCERT spelling 'மெய்மை'."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q43-a",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "u = 5, u = 9 என்ற மதிப்புகளால் கிடைக்கும் இருபடிச் சமன்பாடுகளின் மூலவகைக்கெழுக்கள் 21, 37. இருபடி வாய்பாட்டால் காட்டப்பட்ட மூலங்கள் கிடைக்கின்றன.",
+      "after": "u = 5, u = 9 என்ற மதிப்புகளால் கிடைக்கும் இருபடிச் சமன்பாடுகளின் தன்மைக்காட்டிகள் 21, 37. இருபடி வாய்பாட்டால் காட்டப்பட்ட மூலங்கள் கிடைக்கின்றன.",
+      "reason": "Replace incorrect 'மூலவகைக்கெழுக்கள்' with SCERT 'தன்மைக்காட்டிகள்' (discriminants)."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q43-a",
+      "field": "steps.1.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "x^2-x-5=0\\quad\\text{or}\\quad x^2-x-9=0",
+      "after": "x^2-x-5=0,\\qquad x^2-x-9=0",
+      "reason": "Remove English '\\text{or}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q43-b",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "x>-1,\\quad x=-1\\text{ (asymptote)},\\quad (0,0)",
+      "after": "x>-1,\\qquad x=-1,\\qquad(0,0)",
+      "reason": "Remove English '(asymptote)' from shared LaTeX formula (both EN & TA prose state it explicitly)."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q45-b",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "தொகையிட்டு y(1) = 1 நிபந்தனையைப் பயன்படுத்துக. y ≥ exp(−1/2) எனில் வலப்பக்கம் பூச்சியத்திலிருந்து திட்டமாக ஏறுவதால் எல்லா மெய் x-க்கும் ஒரே மிகை மென்மையான கிளை கிடைக்கிறது. உட்கிடைச் சமன்பாட்டை வகையிட்டால் x = 0 உட்பட அசல் சமன்பாடு கிடைக்கும்.",
+      "after": "தொகையிட்டு y(1) = 1 நிபந்தனையைப் பயன்படுத்துக. y ≥ e^(−1/2) எனில் வலப்பக்கம் பூச்சியத்திலிருந்து திட்டமாக ஏறுவதால் எல்லா மெய் x-க்கும் ஒரே மிகை வகையிடத்தக்க கிளை கிடைக்கிறது. உட்கிடைச் சமன்பாட்டை வகையிட்டால் x = 0 உட்பட அசல் சமன்பாடு கிடைக்கும்.",
+      "reason": "Replace literal 'மென்மையான கிளை' ('soft/smooth branch') with 'வகையிடத்தக்க கிளை' and use e^(−1/2) instead of exp(−1/2)."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q46-a",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "முதலில் இயல்பாக்க மாறிலியைக் காண்க. பிறகு ஒவ்வொரு சமனிலியையும் நிறைவு செய்யும் முழு எண் விளைவுகளைப் பட்டியலிடுக.",
+      "after": "மொத்த நிகழ்தகவு 1 என்பதைப் பயன்படுத்தி முதலில் மாறிலி k-ஐக் காண்க. பிறகு ஒவ்வொரு அசமன்பாட்டையும் நிறைவு செய்யும் முழு எண் விளைவுகளைப் பட்டியலிடுக.",
+      "reason": "Replace 'இயல்பாக்க மாறிலி' and 'சமனிலி' with textbook-clear 'மாறிலி k' and 'அசமன்பாடு'."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q47-a",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar",
+        "tamil_terminology"
+      ],
+      "before": "தொலைவு நிலையின் அலகில் உள்ளது. முடுக்கங்கள் வினாடி வர்க்கத்திற்கு நிலை அலகில் உள்ளன.",
+      "after": "தொலைவு நிலையின் அலகில் உள்ளது. முடுக்கங்கள் நிலை அலகு / வினாடி² என்ற அலகில் உள்ளன.",
+      "reason": "Make acceleration unit natural and unambiguous in Tamil."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q13",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "ஒவ்வொரு எல்லை மதிப்பிலும் பரவல் ஆதரவின் ஒரு முனைப்புள்ளியில் மட்டுமே நிறை பெறுகிறது. எனவே குறிப்பிட்ட இரு நிறைகளும் பூச்சியம்.",
+      "after": "ஒவ்வொரு எல்லை மதிப்பிலும் பரவல் 0 அல்லது n என்ற முனைப்புள்ளியில் மட்டுமே குவிகிறது. எனவே குறிப்பிட்ட இரு நிகழ்தகவுகளும் பூச்சியம்.",
+      "reason": "Replace literal 'ஆதரவு' ('support/backing') with clear mathematical endpoint description."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q13",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "கொடுக்கப்பட்ட விடைகளில் (ஈ). எல்லை ஈருறுப்புப் பரவல்கள் அனுமதிக்கப்பட்டால் p = 0, p = 1 ஆகியவையும் சமன்பாட்டை நிறைவு செய்கின்றன.",
+      "after": "கொடுக்கப்பட்ட விடைகளில் விடை (ஈ). சிதைந்த ஈருறுப்புப் பரவல்கள் அனுமதிக்கப்பட்டால் p = 0, p = 1 ஆகியவையும் சமன்பாட்டை நிறைவு செய்கின்றன.",
+      "reason": "Standardize option label 'விடை (ஈ)' and clarify degenerate binomial."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q16",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "விடை (ஆ). முனைப்புள்ளியில் தொகையம் வரையறுக்கப்படாவிட்டாலும் தொகை ஒருங்கும்.",
+      "after": "விடை (ஆ). முனைப்புள்ளியில் தொகையிடப்படும் சார்பு வரையறுக்கப்படாவிட்டாலும் தொகை ஒருங்கும்.",
+      "reason": "Replace non-SCERT 'தொகையம்' with 'தொகையிடப்படும் சார்பு' (integrand)."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q21",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "மெய்யெண்களில் இரு நேர்மாறு அணிகள் சாத்தியம். அணிக்கோவை மிகை எனில் கூட்டல் குறியுடையதே பொருந்தும்.",
+      "after": "மெய்யெண்களில் இரு நேர்மாறு அணிகள் சாத்தியம். அணிக்கோவை மிகை எனில் மிகைக் குறியுடையதே (+) பொருந்தும்.",
+      "reason": "Replace literal 'கூட்டல் குறியுடையதே' ('addition sign') with 'மிகைக் குறியுடையதே (+)' (positive sign)."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q32",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "நிலையான கலப்பெண்ணின் மட்டைக் காண்க; முக்கோணச் சமனிலியை இரு திசைகளிலும் பயன்படுத்துக.",
+      "after": "நிலையான கலப்பெண்ணின் மட்டைக் காண்க; முக்கோண அசமன்பாட்டை இரு திசைகளிலும் பயன்படுத்துக.",
+      "reason": "Use SCERT term 'முக்கோண அசமன்பாடு' (triangle inequality)."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q32",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "நிலையான கூட்டுறுப்பின் மட்டு 10. மேல் எல்லை இரு மட்டுகளின் கூடுதல். நிலையான கூட்டுறுப்பை (z + 6 + 8i) − z என எழுதி முக்கோணச் சமனிலியைப் பயன்படுத்தினால் கீழ் எல்லை கிடைக்கும்.",
+      "after": "நிலையான கூட்டுறுப்பின் மட்டு 10. மேல் எல்லை இரு மட்டுகளின் கூடுதல். நிலையான கூட்டுறுப்பை (z + 6 + 8i) − z என எழுதி முக்கோண அசமன்பாட்டைப் பயன்படுத்தினால் கீழ் எல்லை கிடைக்கும்.",
+      "reason": "Use SCERT term 'முக்கோண அசமன்பாடு'."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q35",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "மும்மைப் பெருக்கலின் மூன்றாம் உறுப்பிலிருந்து முதல் இரண்டில் ஒரு வெக்டரைக் கழிக்கவும்.",
+      "after": "திசையிலி முப்பெருக்கலின் மூன்றாம் உறுப்பிலிருந்து முதல் இரண்டில் ஒரு வெக்டரைக் கழிக்கவும்.",
+      "reason": "Use SCERT term 'திசையிலி முப்பெருக்கல்'."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q35",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "வெக்டர் நிரைகளைக் கொண்ட அணிக்கோவையாகப் பெருக்கலைக் கருதுக. மூன்றாம் நிரையிலிருந்து இரண்டாமதைக் கழித்தால் c. பின்னர் முதல் நிரையிலிருந்து மூன்றாமதைக் கழித்தால் a.",
+      "after": "வெக்டர் நிரைகளைக் கொண்ட அணிக்கோவையாகப் பெருக்கலைக் கருதுக. மூன்றாம் நிரையிலிருந்து இரண்டாம் நிரையைக் கழித்தால் c. பின்னர் முதல் நிரையிலிருந்து மூன்றாம் நிரையைக் கழித்தால் a.",
+      "reason": "Replace colloquial 'இரண்டாமதைக் / மூன்றாமதைக்' with formal textbook Tamil 'இரண்டாம் நிரையைக் / மூன்றாம் நிரையைக்'."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q37",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "x, π/2-க்குக் கீழே இருக்கும்போது டான்ஜென்ட் பதிலீட்டால் விகிதமுறு தொகையம் கிடைக்கும். மேல் எல்லையில் முடிவிலிக்கான எல்லை மதிப்பை எடுக்கவும்.",
+      "after": "x, π/2-க்குக் கீழே இருக்கும்போது டான்ஜென்ட் பதிலீட்டால் விகிதமுறு தொகையிடப்படும் சார்பு கிடைக்கும். மேல் எல்லையில் முடிவிலிக்கான எல்லை மதிப்பை எடுக்கவும்.",
+      "reason": "Replace non-SCERT 'தொகையம்' with 'தொகையிடப்படும் சார்பு'."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q37",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "அசல் வரையறுத்த தொகை முடிவுறுவதுடன் அதன் தொகையம் தொடர்ச்சியானது.",
+      "after": "அசல் வரையறுத்த தொகை முடிவுறுவதுடன் அதன் தொகையிடப்படும் சார்பு தொடர்ச்சியானது.",
+      "reason": "Replace non-SCERT 'தொகையம்' with 'தொகையிடப்படும் சார்பு'."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q38",
+      "field": "steps.0.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_terminology"
+      ],
+      "before": "சம வாய்ப்பில் தேர்ந்தெடுத்த சீட்டுக்கான மொத்தப் பரிசின் சராசரி ₹1.50. பரிசில்லாத சீட்டுகளின் மொத்தப் பரிசு பூச்சியம்.",
+      "after": "சம வாய்ப்பில் தேர்ந்தெடுத்த சீட்டின் மொத்தப் பரிசுத் தொகை X என்க; அதன் சராசரி ₹1.50. பரிசில்லாத சீட்டுகளின் மொத்தப் பரிசு பூச்சியம்.",
+      "reason": "Introduce variable X cleanly matching EN and shared math."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q38",
+      "field": "steps.0.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "\\operatorname E[\\text{payout}]=\\dfrac{200+4(100)+6(50)}{600}=\\dfrac32",
+      "after": "\\operatorname{E}(X)=\\dfrac{200+4(100)+6(50)}{600}=\\dfrac32",
+      "reason": "Remove English '\\text{payout}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q38",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "\\operatorname E[\\text{profit}]=-\\dfrac12",
+      "after": "\\operatorname{E}(X-2)=-\\dfrac12",
+      "reason": "Remove English '\\text{profit}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q39",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "x − 2-இன் ஒவ்வொரு படியின் கெழுவுக்காக அந்தந்த வகைக்கெழு மதிப்பை அதன் காரணியால் வகுக்கவும்.",
+      "after": "x − 2-இன் ஒவ்வொரு படியின் கெழுவுக்காக அந்தந்த வகைக்கெழு மதிப்பை அதன் தொடர் பெருக்கலால் (n!) வகுக்கவும்.",
+      "reason": "CRITICAL FIX: 'காரணி' means 'factor', NOT 'factorial' ('தொடர் பெருக்கல் n!')."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q46-b",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "தொடக்கக் குடியிருப்பு எண்ணிக்கையிலிருந்து அளந்த காலம்.",
+      "after": "தொடக்க மக்கள் தொகையிலிருந்து அளந்த காலம்.",
+      "reason": "Use SCERT term 'மக்கள் தொகை' (population) instead of 'குடியிருப்பு எண்ணிக்கை'."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q47-a",
+      "field": "answer.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_terminology"
+      ],
+      "before": "நேர் வட்டக் கூம்பிலுள்ள செங்குத்து உருளைக்கு பெருமத்தைக் கொடுக்கும் உயரம் b/3; ஆரம் 2a/3.",
+      "after": "V₀ = (1/3)πa²b கனஅளவுடைய நேர் வட்டக் கூம்பிலுள்ள செங்குத்து உருளைக்கு பெருமத்தைக் கொடுக்கும் உயரம் b/3; ஆரம் 2a/3.",
+      "reason": "Introduce V₀ cleanly matching EN and shared math."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q47-a",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "V_{\\max}=\\dfrac{4\\pi a^2b}{27}=\\dfrac49 V_{\\rm cone}",
+      "after": "V_{\\max}=\\dfrac{4\\pi a^2b}{27}=\\dfrac49 V_0",
+      "reason": "Remove English '\\rm cone' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q47-b",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "எட்டு மெய்ம்மை அமைப்புகளையும் பட்டியலிடுக. இட, வல கோவைகளை முறையே L, R நிரல்களில் கணக்கிடுக. 1 மெய், 0 பொய்.",
+      "after": "எட்டு மெய்மை அமைப்புகளையும் பட்டியலிடுக. இட, வல கோவைகளை முறையே L, R நிரல்களில் கணக்கிடுக. 1 மெய், 0 பொய்.",
+      "reason": "Use consistent SCERT spelling 'மெய்மை'."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q47-b",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "எல்லா மெய்ம்மை அமைப்புகளிலும் மதிப்புகள் சமம் என்பதால் இரு கோவைகளும் தர்க்கச் சமானம்.",
+      "after": "எல்லா மெய்மை அமைப்புகளிலும் மதிப்புகள் சமம் என்பதால் இரு கோவைகளும் தர்க்கச் சமானம்.",
+      "reason": "Use consistent SCERT spelling 'மெய்மை'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q05",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "வெவ்வேறு கூற்று மாறிகளை எண்ணி, ஒவ்வொன்றுக்கும் உள்ள மெய்ம்மைத் தேர்வுகளை எண்ணுக.",
+      "after": "வெவ்வேறு கூற்று மாறிகளை எண்ணி, ஒவ்வொன்றுக்கும் உள்ள மெய்மைத் தேர்வுகளை எண்ணுக.",
+      "reason": "Use consistent SCERT spelling 'மெய்மை'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q05",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "p, q, r என மூன்று மாறிகள். ஒவ்வொன்றுக்கும் இரு மெய்ம்மை மதிப்புகள் உண்டு. தனித்தனியாகத் தேர்வுசெய்தால் எட்டு நிரைகள் கிடைக்கும்.",
+      "after": "p, q, r என மூன்று மாறிகள். ஒவ்வொன்றுக்கும் இரு மெய்மை மதிப்புகள் உண்டு. தனித்தனியாகத் தேர்வுசெய்தால் எட்டு நிரைகள் கிடைக்கும்.",
+      "reason": "Use consistent SCERT spelling 'மெய்மை'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q08",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "கிடைமட்டத் தொலைத்தொடுகோடு, விடை (ஆ).",
+      "after": "விடை (ஆ), கிடைமட்டத் தொலைத்தொடுகோடு.",
+      "reason": "Standardize MCQ answer format 'விடை (ஆ), ...'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q11",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "வகைக்கெழு பூச்சியத்திலும் இரண்டிலும் மறைகிறது. பூச்சியம் முனைப்புள்ளி என்பதால் திறந்த இடைவெளிக்குள் இரண்டு மட்டுமே உள்ளது.",
+      "after": "வகைக்கெழு பூச்சியத்திலும் இரண்டிலும் பூச்சியமாகிறது. பூச்சியம் முனைப்புள்ளி என்பதால் திறந்த இடைவெளிக்குள் 2 மட்டுமே உள்ளது.",
+      "reason": "Sync fix from 2026-q11: replace literal 'மறைகிறது' with SCERT 'பூச்சியமாகிறது'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q19",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "அணிக்கோவை பரிமாறக்கூடிய அளவெண்களாகப் பிரிகிறது. ஆனால் AB-இன் நேர்மாறு B⁻¹A⁻¹; அது இரு சேர்ப்பு அணிகளின் வரிசையை நிர்ணயிக்கிறது.",
+      "after": "அணிக்கோவை பரிமாறக்கூடிய திசையிலிகளாகப் பிரிகிறது. ஆனால் AB-இன் நேர்மாறு B⁻¹A⁻¹; அது இரு சேர்ப்பு அணிகளின் வரிசையை நிர்ணயிக்கிறது.",
+      "reason": "Use SCERT term 'திசையிலி' (scalar) instead of 'அளவெண்'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q19",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar",
+        "semantic_equivalence"
+      ],
+      "before": "பொதுவில் (ஈ) தவறு.",
+      "after": "விடை (ஈ) பொதுவாகத் தவறானது.",
+      "reason": "Standardize MCQ option format 'விடை (ஈ)'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q25",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "கொடுத்த ஆதரவில் எவ்வகை விளக்கம் இயல்பாக்கப்படுகிறது எனப் பார்த்து அதற்கேற்ப சராசரியைக் காண்க.",
+      "after": "கொடுக்கப்பட்ட இடைவெளியில் எவ்வகைச் சார்பின் மொத்த நிகழ்தகவு 1 ஆகிறது எனச் சரிபார்த்து, அதற்கேற்ப சராசரியைக் காண்க.",
+      "reason": "Replace literal 'ஆதரவில் ... இயல்பாக்கப்படுகிறது' with clear SCERT phrasing."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q25",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "அடர்த்திச் சார்பை x-ஆல் பெருக்கி ஆதரவு இடைவெளியில் தொகையிடுக.",
+      "after": "அடர்த்திச் சார்பை x-ஆல் பெருக்கி கொடுக்கப்பட்ட இடைவெளியில் தொகையிடுக.",
+      "reason": "Replace literal 'ஆதரவு இடைவெளி' with 'கொடுக்கப்பட்ட இடைவெளி'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q30",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "முதல் வெக்டரின் இருமடங்கிலிருந்து இரண்டாமதைக் கூறுவாரியாகக் கழித்தால் மூன்றாவது கிடைக்கும். எனவே அது அவற்றால் உருவாகும் தளத்தில் உள்ளது.",
+      "after": "முதல் வெக்டரின் இருமடங்கிலிருந்து இரண்டாம் வெக்டரைக் கூறுவாரியாகக் கழித்தால் மூன்றாம் வெக்டர் கிடைக்கும். எனவே அது அவற்றால் உருவாகும் தளத்தில் உள்ளது.",
+      "reason": "Replace colloquial 'இரண்டாமதைக்' with formal textbook Tamil 'இரண்டாம் வெக்டரைக்'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q36",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "x-ஐ π/2 − x உடன் இணைத்து இரு தொகையங்களையும் ஒப்பிடுக.",
+      "after": "x-ஐ π/2 − x உடன் இணைத்து இரு தொகையிடப்படும் சார்புகளையும் ஒப்பிடுக.",
+      "reason": "Replace non-SCERT 'தொகையம்' with 'தொகையிடப்படும் சார்பு'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q36",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "இரு பிரதிபலித்த தொகையங்களின் கூடுதல் ஒன்று. எனவே தொகையின் இருமடங்கு இடைவெளியின் நீளம்.",
+      "after": "இரு பிரதிபலித்த தொகையிடப்படும் சார்புகளின் கூடுதல் ஒன்று. எனவே தொகையின் இருமடங்கு இடைவெளியின் நீளம்.",
+      "reason": "Replace non-SCERT 'தொகையம்' with 'தொகையிடப்படும் சார்பு'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q42-a",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "முகங்களின் பெருக்கெண்களுடன் 36 வரிசைப்படுத்திய இணைகளை எண்ணி, பின்னர் எண்ணிக்கைகளைக் குவிக்கவும்.",
+      "after": "பகடை முகங்களின் 36 வரிசைப்படுத்திய இணைகளை எண்ணி, பின்னர் நிகழ்தகவுகளைக் குவிக்கவும்.",
+      "reason": "Replace unclear 'பெருக்கெண்களுடன்' with clear student-friendly Tamil."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q42-a",
+      "field": "answer.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_terminology"
+      ],
+      "before": "நிறைச் சார்பும் குவிவுச் சார்பும் கீழே (i), (ii) பகுதிகளில் உள்ளன.",
+      "after": "நிகழ்தகவு நிறைச் சார்பும் குவிவுப் பரவல் சார்பும் மேலே (i), (ii) படிகளில் உள்ளன.",
+      "reason": "Fix 'கீழே' -> 'மேலே' and use full SCERT terms 'நிகழ்தகவு நிறைச் சார்பு', 'குவிவுப் பரவல் சார்பு'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q43-b",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_grammar",
+        "tamil_terminology"
+      ],
+      "before": "xy தளத்தில் β, α கோணங்களில் அலகு வெக்டர்களைக் கொள்க. வரிசைப்படுத்திய குறுக்குப் பெருக்கலின் z கூறு திசை வேறுபாட்டின் குறியுடனான சைன்.",
+      "after": "xy தளத்தில் β, α கோணங்களில் அலகு வெக்டர்களைக் கொள்க. வரிசைப்படுத்தப்பட்ட குறுக்குப் பெருக்கலின் z-கூறு கோண வேறுபாட்டின் குறியுடனான சைன் மதிப்பாகும்.",
+      "reason": "Polish unnatural literal translation for student clarity."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q47-a",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "இரு உட்கிடக்கைகளையும் பிரிப்புகளாக எழுதுக அல்லது நான்கு நிரைகளின் மெய்ம்மை மதிப்புகளை ஒப்பிடுக.",
+      "after": "இரு உட்கிடக்கைகளையும் பிரிப்புகளாக எழுதுக அல்லது நான்கு நிரைகளின் மெய்மை மதிப்புகளை ஒப்பிடுக.",
+      "reason": "Use consistent SCERT spelling 'மெய்மை'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q47-a",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "இருவழிக் கூற்றிற்கு இரு உட்கிடக்கைகளும் தேவை. ஒவ்வொரு திசையிலும் முன்கூற்று மெய்யாகவும் பின்கூற்று பொய்யாகவும் இருந்தால் மட்டுமே உட்கிடக்கை பொய். அதே பக்கத்திலுள்ள பிரிப்பும் அதே மெய்ம்மை மதிப்புகளைத் தருகிறது.",
+      "after": "இருவழிக் கூற்றிற்கு இரு உட்கிடக்கைகளும் தேவை. ஒவ்வொரு திசையிலும் முன்கூற்று மெய்யாகவும் பின்கூற்று பொய்யாகவும் இருந்தால் மட்டுமே உட்கிடக்கை பொய். அதே பக்கத்திலுள்ள பிரிப்பும் அதே மெய்மை மதிப்புகளைத் தருகிறது.",
+      "reason": "Use consistent SCERT spelling 'மெய்மை'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q01",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "நேர்மாறு உள்ள சதுர அணிக்கு எத்தனை முன்னோடி நிரல்கள் தேவை எனச் சிந்திக்கவும்.",
+      "after": "நேர்மாறு உள்ள சதுர அணிக்கு எத்தனை முன்னிலை உறுப்பு நிரல்கள் தேவை எனச் சிந்திக்கவும்.",
+      "reason": "Replace literal 'முன்னோடி' ('pioneer') with SCERT 'முன்னிலை உறுப்பு' (pivot)."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q01",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "நேர்மாறு உள்ள அணி சமனி அணியாகச் சுருங்கும். மறுதலையாக, n முன்னோடிகள் இருந்தால் n வரிசைச் சதுர அணியின் சுருங்கிய வடிவம் சமனி அணி.",
+      "after": "நேர்மாறு உள்ள அணி சமனி அணியாகச் சுருங்கும். மறுதலையாக, n முன்னிலை உறுப்புகள் இருந்தால் n வரிசைச் சதுர அணியின் சுருங்கிய வடிவம் சமனி அணி.",
+      "reason": "Replace literal 'முன்னோடிகள்' with SCERT 'முன்னிலை உறுப்புகள்'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q03",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "தீட்டாவை முதன்மை நேர்மாறு கொசைன் கோணமாகக் கொள்க. முப்படிக் கோவை cos(3 தீட்டா) ஆகும். மூன்று தீட்டா முதன்மை வீச்சுக்குள் இருந்தால் மட்டுமே நேர்மாறு கொசைன் அதே கோணத்தைத் தரும்.",
+      "after": "θ-ஐ முதன்மை நேர்மாறு கொசைன் கோணமாகக் கொள்க. முப்படிக் கோவை cos(3θ) ஆகும். 3θ முதன்மை வீச்சகத்தில் இருந்தால் மட்டுமே நேர்மாறு கொசைன் அதே 3θ கோணத்தைத் தரும்.",
+      "reason": "Use mathematical symbol θ instead of transliterated 'தீட்டா' and align numeric 3 with EN."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q06",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "அணிக்கோவையின் வரிசைகளுக்கிடையிலான சார்பைக் காண்க.",
+      "after": "அணிக்கோவையின் நிரைகளுக்கிடையிலான சார்பைக் காண்க.",
+      "reason": "Use SCERT 'நிரை' (row) instead of 'வரிசை' (order)."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q13",
+      "field": "steps.0.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_terminology"
+      ],
+      "before": "அடுத்தடுத்த அடுக்குகள் பெருகுகின்றன. முற்றொருமையாக அடுக்கை 16-க்குச் சமப்படுத்தினால் வரிசை 5 கிடைக்கும்.",
+      "after": "அடுத்தடுத்த அடுக்குகள் பெருக்கப்படுகின்றன. முற்றொருமையாக அடுக்கை 16-க்குச் சமப்படுத்தினால் வரிசை 5 கிடைக்கும்.",
+      "reason": "CRITICAL SEMANTIC FIX: 'பெருகுகின்றன' means 'increase/grow', NOT 'multiply together' ('பெருக்கப்படுகின்றன')."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q18",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "பல்லுறுப்புக்கோவை 1−x இன் n-ஆம் அடுக்கு. எனவே 1 மட்டுமே மூலம், அதன் மடங்கு n.",
+      "after": "பல்லுறுப்புக்கோவை (1 − x)-இன் n-ஆம் அடுக்கு. எனவே 1 மட்டுமே மூலம்; அதன் மீள் எண்ணிக்கை n.",
+      "reason": "Replace 'மடங்கு' ('multiple') with clear 'மீள் எண்ணிக்கை' (multiplicity)."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q21",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "முக்கோணச் சமனிலையையும் அதன் மறுதலையையும் பயன்படுத்துக.",
+      "after": "முக்கோண அசமன்பாட்டையும் அதன் மறுதலையையும் பயன்படுத்துக.",
+      "reason": "CRITICAL FIX: 'சமனிலை' means 'equilibrium', NOT 'inequality' ('அசமன்பாடு')."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q22",
+      "field": "answer.ta",
+      "categories": [
+        "source_exception_clarity",
+        "tamil_terminology"
+      ],
+      "before": "அவ்வாறு பொருந்தும் தேர்வுகளில் கூட்டுத்தொகை பூச்சியம்.",
+      "after": "அவ்வாறு பொருந்தும் கலப்பெண் வர்க்கமூலத் தேர்வுகளில் கூட்டுத்தொகை பூச்சியம். முதன்மை வர்க்கமூல மரபில் அச்சிட்ட முற்றொருமை தோல்வியடையலாம் (எடுத்துக்காட்டாக l = n = 1).",
+      "reason": "Explain source exception transparently in student-facing TA answer."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q24",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "\\text{decrease}\\approx40\\pi\\ \\mathrm{cm}^3",
+      "after": "dV\\approx -40\\pi\\,\\mathrm{cm}^3",
+      "reason": "Remove English '\\text{decrease}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q27",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "கிடைக்கும் அணிகள் முறையே சேர்ப்பு, சந்திப்பு. ",
+      "after": "கிடைக்கும் அணிகள் முறையே சேர்ப்பு (∨) மற்றும் சந்திப்பு (∧).",
+      "reason": "Trim trailing space and include Boolean symbols (∨, ∧)."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q33",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "கொசைன் எடுக்கும்போது சமனிலைக் குறிகள் மாறும். உள்ளேயுள்ள கோணங்களுக்கு உரிய உள்ளீடுகள் −1 மற்றும் 0 இடையே அமையும்.",
+      "after": "கொசைன் எடுக்கும்போது அசமன்பாட்டுக் குறிகள் மாறும். உள்ளேயுள்ள கோணங்களுக்கு உரிய உள்ளீடுகள் −1 மற்றும் 0 இடையே அமையும்.",
+      "reason": "CRITICAL FIX: 'சமனிலைக் குறிகள்' means 'equilibrium signs', NOT 'inequality signs' ('அசமன்பாட்டுக் குறிகள்')."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q34",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "பொதுத் துணையலகு அதிகரிக்கும் திசைக்குரிய கோணங்கள் இவை. ",
+      "after": "பொதுத் துணையலகு அதிகரிக்கும் திசைக்குரிய கோணங்கள் இவை.",
+      "reason": "Trim stray trailing space."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q38",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "ஒரு திசையில் முன்னுரை மெய்யாகவும் முடிவு பொய்யாகவும் தேர்ந்தெடுக்கவும்.",
+      "after": "ஒரு திசையில் முன்கூற்று மெய்யாகவும் பின்கூற்று பொய்யாகவும் தேர்ந்தெடுக்கவும்.",
+      "reason": "CRITICAL FIX: 'முன்னுரை' means 'preface/foreword'; SCERT logic term is 'முன்கூற்று' (antecedent)."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q38",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "p மெய், q பொய் எனில் முதல் உட்படுத்தல் பொய். மறுதலையில் முன்னுரை பொய் என்பதால் அது மெய்.",
+      "after": "p மெய், q பொய் எனில் முதல் உட்கிடக்கை பொய். மறுதலையில் முன்கூற்று பொய் என்பதால் அது மெய்.",
+      "reason": "Fix 'உட்படுத்தல்' -> 'உட்கிடக்கை' and 'முன்னுரை' -> 'முன்கூற்று'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q38",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "அந்த ஒதுக்கீட்டில் இரு மெய்மை மதிப்புகளும் வேறுபடுகின்றன.",
+      "after": "அந்த மெய்மை மதிப்பளிப்பில் இரு கூற்றுகளின் மெய்மை மதிப்புகளும் வேறுபடுகின்றன.",
+      "reason": "Replace literal 'ஒதுக்கீட்டில்' ('allocation') with 'மெய்மை மதிப்பளிப்பில்'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q44-a",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "மாறிலியை நீக்க, x=−2-க்குரிய வரிசையை மற்ற இரு வரிசைகளிலிருந்தும் கழிக்கவும்.",
+      "after": "மாறிலியை நீக்க, x = −2-க்குரிய சமன்பாட்டை மற்ற இரு சமன்பாடுகளிலிருந்தும் கழிக்கவும்.",
+      "reason": "Use 'சமன்பாடு' instead of 'வரிசை'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q46-a",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "உட்படுத்தலை மதிப்பிடுமுன் உள் பிரிப்பின் மெய்மை மதிப்பைக் காண்க.",
+      "after": "உட்கிடக்கையை மதிப்பிடுமுன் உள் பிரிப்பின் மெய்மை மதிப்பைக் காண்க.",
+      "reason": "Use SCERT 'உட்கிடக்கை' instead of 'உட்படுத்தல்'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q46-a",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "p, q, r க்கு TTT, TTF, TFT, TFF, FTT, FTF, FFT, FFF என்ற வரிசையை எடுக்கவும். q மெய், r பொய் ஆகிய வரிசைகளில் மட்டும் உள் பிரிப்பு பொய்.",
+      "after": "p, q, r க்கு TTT, TTF, TFT, TFF, FTT, FTF, FFT, FFF என்ற நிரை வரிசையை எடுக்கவும். q மெய், r பொய் ஆகிய நிரைகளில் மட்டும் உள் பிரிப்பு பொய்.",
+      "reason": "Use SCERT 'நிரை' (row) instead of 'வரிசை'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q46-a",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "எட்டு வரிசைகளிலும் இறுதி இரு நிரல்களின் மதிப்புகள் ஒத்துள்ளன.",
+      "after": "எட்டு நிரைகளிலும் இறுதி இரு நிரல்களின் மதிப்புகள் ஒத்துள்ளன.",
+      "reason": "Use SCERT 'நிரை' (row) instead of 'வரிசை'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q46-b",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "பைசா வரை வட்டமிட்ட இருப்பு ₹10,778.84.",
+      "after": "அருகிலுள்ள காசுக்கு முழுமையாக்கப்பட்ட இருப்பு ₹10,778.84.",
+      "reason": "Replace literal 'வட்டமிட்ட' ('circled') with SCERT 'முழுமையாக்கப்பட்ட' (rounded) and 'காசு'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q47-b",
+      "field": "answer.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_terminology"
+      ],
+      "before": "பரப்பை ab ஆல் பெருக்கி மீண்டும் இயல்பளவுக்குக் கொண்டுவருக. பெரிய பகுதி முழு நீள்வட்டத்திலிருந்து சிறு துண்டைக் கழித்துக் கிடைக்கும்.",
+      "after": "பரப்பை ab-ஆல் பெருக்கி சிறு துண்டு A₁-ஐப் பெறுக. பெரிய பகுதி A₂ என்பது முழு நீள்வட்டப் பரப்பிலிருந்து சிறு துண்டைக் கழித்துக் கிடைக்கும்.",
+      "reason": "Introduce A₁ and A₂ cleanly matching EN and shared math."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q47-b",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography",
+        "tamil_terminology"
+      ],
+      "before": "\\begin{gathered}A_{\\rm small}=ab(\\pi/4-1/2)\\\\A_{\\rm large}=ab(3\\pi/4+1/2)\\end{gathered}",
+      "after": "\\begin{gathered}A_1=ab\\left(\\dfrac{\\pi}{4}-\\dfrac{1}{2}\\right)\\\\A_2=ab\\left(\\dfrac{3\\pi}{4}+\\dfrac{1}{2}\\right)\\end{gathered}",
+      "reason": "Replace slash fractions and English subscripts small/large with stacked \\dfrac and A_1, A_2."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q01",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "ஆதரவு இடைவெளியின் நீளம் மிகையாக வேண்டும். அவ்விடைவெளியில் 2x-ஐத் தொகையிட்டு மொத்த நிகழ்தகவு 1 எனப் பயன்படுத்துக. மிகை மூலம் மட்டுமே பொருந்தும்.",
+      "after": "அடர்த்தி பூச்சியமல்லாத இடைவெளியின் நீளம் மிகையாக வேண்டும். அவ்விடைவெளியில் 2x-ஐத் தொகையிட்டு மொத்த நிகழ்தகவு 1 எனப் பயன்படுத்துக. மிகை மூலம் மட்டுமே பொருந்தும்.",
+      "reason": "Replace literal 'ஆதரவு இடைவெளி' with clear mathematical phrasing."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q11",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "நிலையான வெக்டர்களின் குறுக்குப் பெருக்கல் (−7,7,7). ஒருதளத் தன்மைக்கு (1,m,4) உடனான புள்ளிப் பெருக்கல் பூச்சியம். ",
+      "after": "நிலையான வெக்டர்களின் குறுக்குப் பெருக்கல் (−7,7,7). ஒருதளத் தன்மைக்கு (1,m,4) உடனான புள்ளிப் பெருக்கல் பூச்சியம்.",
+      "reason": "Trim stray trailing space."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q14",
+      "field": "steps.0.ta",
+      "categories": [
+        "euclid_typography",
+        "tamil_grammar"
+      ],
+      "before": "n-ஆம் படித் தொகையீட்டை I_n என்க. n≥1 இல் பகுதித் தொகையீட்டால் I_n=n I_{n−1}/3. அடுக்குக்குறிச் சார்பு அடுக்கைவிட வேகமாகக் குறைவதால் எல்லை உறுப்பு பூச்சியம்.",
+      "after": "n-ஆம் படித் தொகையீட்டை Iₙ என்க. n ≥ 1 எனில் பகுதித் தொகையீட்டால் Iₙ = (n/3) Iₙ₋₁. அடுக்குக்குறிச் சார்பு அடுக்கைவிட வேகமாகக் குறைவதால் எல்லை உறுப்பு பூச்சியம்.",
+      "reason": "Use Unicode subscripts matching EN."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q18",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "ஒவ்வொரு இணைக்காரணியின் அணிக்கோவையிலும் உள்ள வரிசைகளை எண்ணுக.",
+      "after": "ஒவ்வொரு இணைக்காரணியின் அணிக்கோவையிலும் உள்ள நிரைகளை எண்ணுக.",
+      "reason": "Use SCERT 'நிரை' (row) instead of 'வரிசை' (order)."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q18",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "தவறான கூற்று அ. சரியான அடுக்கு n−1.",
+      "after": "விடை (அ) தவறான கூற்று. சரியான அடுக்கு n−1.",
+      "reason": "Standardize MCQ option format 'விடை (அ)'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q27",
+      "field": "steps.2.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "y=−1, y=1 என்ற மாறாத கிளைகளும் சமன்பாட்டை நிறைவு செய்கின்றன. உட்பகுதிக் கிளை இவற்றில் ஒரு மதிப்பை அடையும்போது அதன் வகைக்கெழு பூச்சியத்தை அணுகுகிறது. எனவே அங்கு மாறாத கிளையுடன் மென்மையாக இணைக்கலாம்.",
+      "after": "y = −1, y = 1 என்ற மாறிலிக் கிளைகளும் சமன்பாட்டை நிறைவு செய்கின்றன. உட்பகுதிக் கிளை இவற்றில் ஒரு மதிப்பை அடையும்போது அதன் வகைக்கெழு பூச்சியத்தை அணுகுகிறது. எனவே அங்கு மாறிலிக் கிளையுடன் தொடர்ச்சியாகவும் வகையிடத்தக்கதாகவும் இணைக்கலாம்.",
+      "reason": "Replace literal 'மென்மையாக' ('softly') with mathematical 'தொடர்ச்சியாகவும் வகையிடத்தக்கதாகவும்'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q27",
+      "field": "steps.2.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "\\frac{dy}{dx}\\longrightarrow0\\quad\\text{as }y\\longrightarrow\\pm1,\\ \\lvert x\\rvert<1",
+      "after": "y\\longrightarrow\\pm1\\implies\\dfrac{dy}{dx}\\longrightarrow0\\quad(|x|<1)",
+      "reason": "Remove English '\\text{as }' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q31",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "முதல் மூன்று வரிசைகளின் அணிக்கோவையைக் காண்க.",
+      "after": "முதல் மூன்று நிரைகளின் அணிக்கோவையைக் காண்க.",
+      "reason": "Use SCERT 'நிரை' (row) instead of 'வரிசை' (order)."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q34",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "மற்ற மூலங்கள் அரையும் மூன்றும்.",
+      "after": "மற்ற மூலங்கள் 1/2 மற்றும் 3.",
+      "reason": "Replace colloquial 'அரையும் மூன்றும்' with clear textbook Tamil '1/2 மற்றும் 3'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q41-a",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "மூன்றாவது கெழு வரிசையை முதல் இரண்டுடன் ஒப்பிடுக.",
+      "after": "மூன்றாம் கெழு நிரையை முதல் இரு நிரைகளுடன் ஒப்பிடுக.",
+      "reason": "Use SCERT 'நிரை' (row) instead of 'வரிசை'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q41-a",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "மூன்றாம் வரிசை, முதல் வரிசையின் இரு மடங்கும் இரண்டாம் வரிசையும் சேர்ந்தது. வலப்பக்க மாறிலிகளும் அதே சார்பைப் பின்பற்றுகின்றன. முதல் இரு வரிசைகள் சார்பற்றவை.",
+      "after": "மூன்றாம் நிரை, முதல் நிரையின் இரு மடங்கும் இரண்டாம் நிரையும் சேர்ந்தது. வலப்பக்க மாறிலிகளும் அதே சார்பைப் பின்பற்றுகின்றன. முதல் இரு நிரைகள் சார்பற்றவை.",
+      "reason": "Use SCERT 'நிரை' (row) instead of 'வரிசை'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q46-a",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "பகுதி (i)-க்கு 3-இல் பரவல் சார்பு அரை. தொடர்ச்சியால் முனைப்புள்ளியில் நிகழ்தகவு பூச்சியம்.",
+      "after": "பகுதி (i)-க்கு 3-இல் குவிவுப் பரவல் சார்பின் மதிப்பு 1/2. தொடர்ச்சியால் முனைப்புள்ளியில் நிகழ்தகவு பூச்சியம்.",
+      "reason": "Replace colloquial 'அரை' with '1/2' and full SCERT term 'குவிவுப் பரவல் சார்பு'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q47-a",
+      "field": "answer.ta",
+      "categories": [
+        "source_exception_clarity",
+        "tamil_terminology"
+      ],
+      "before": "நேர்மாறு டேன்ஜென்ட் உறுப்புகளின் இரு வரிசைகளிலும் தன்னிச்சை மாறிலியின் குறி மட்டும் மாறும்.",
+      "after": "வகையிட்டுச் சரிபார்த்தால் நேர்மாறு டேன்ஜென்ட் வடிவமே சரியானது என உறுதிப்படுகிறது (தமிழ் வினாத்தாளின் முதல் அச்சு வடிவில் tan y-இல் −1 அடுக்கு விடுபட்டுள்ளது). இரு வரிசைகளிலும் தன்னிச்சை மாறிலியின் குறி மட்டும் மாறும்.",
+      "reason": "Document the Tamil-edition printing discrepancy clearly for students in TA."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q47-b",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "உள் உட்படுத்தலையும் சேர்க்கையையும் ஒரே வரிசை முறையில் பின்தொடரவும்.",
+      "after": "உள் உட்கிடக்கையையும் இணைப்பையும் ஒரே நிரை வரிசையில் பின்தொடரவும்.",
+      "reason": "Use SCERT terms 'உட்கிடக்கை', 'இணைப்பு', 'நிரை'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q47-b",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "p, q, r க்கு TTT, TTF, TFT, TFF, FTT, FTF, FFT, FFF என்ற வரிசையைப் பயன்படுத்துக. இரு இடைநிலை நிரல்களையும் கணக்கிடுக.",
+      "after": "p, q, r க்கு TTT, TTF, TFT, TFF, FTT, FTF, FFT, FFF என்ற நிரை வரிசையைப் பயன்படுத்துக. இரு இடைநிலை நிரல்களையும் கணக்கிடுக.",
+      "reason": "Use SCERT 'நிரை' (row)."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q47-b",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "எட்டு வரிசைகளிலும் இரு முழுக் கோவைகளின் மெய்மை மதிப்புகளும் ஒத்துள்ளன.",
+      "after": "எட்டு நிரைகளிலும் இரு முழுக் கோவைகளின் மெய்மை மதிப்புகளும் ஒத்துள்ளன.",
+      "reason": "Use SCERT 'நிரை' (row) instead of 'வரிசை'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q09",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை இ, x=3 இல் கிடைக்கும்.",
+      "after": "விடை (இ), x=3 இல் கிடைக்கும்.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q11",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை ஈ.",
+      "after": "விடை (ஈ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q13",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை ஈ. C=0 எனில் y=0 என்பதும் அடங்கும்.",
+      "after": "விடை (ஈ). C=0 எனில் y=0 என்பதும் அடங்கும்.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q14",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை இ.",
+      "after": "விடை (இ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q16",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை அ.",
+      "after": "விடை (அ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q17",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை அ, பெருக்கல்.",
+      "after": "விடை (அ), பெருக்கல்.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q19",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை இ.",
+      "after": "விடை (இ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q20",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை ஆ. செவ்வகல நீளம் 24.",
+      "after": "விடை (ஆ). செவ்வகல நீளம் 24.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q01",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை ஆ, முழுத் தரம்.",
+      "after": "விடை (ஆ), முழுத் தரம்.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q02",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை ஈ, ஓர் அலகு.",
+      "after": "விடை (ஈ), ஓர் அலகு.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q03",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை ஆ, இரு முனைகளும் அடங்கும்.",
+      "after": "விடை (ஆ), இரு முனைகளும் அடங்கும்.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q04",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை அ, பூச்சியத் தீர்வும் அடங்கும்.",
+      "after": "விடை (அ), பூச்சியத் தீர்வும் அடங்கும்.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q05",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "அதிகபட்ச எண்ணிக்கை எனப் பொருள் கொண்டால் விடை அ.",
+      "after": "அதிகபட்ச எண்ணிக்கை எனப் பொருள் கொண்டால் விடை (அ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q06",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை இ, பூச்சியம்.",
+      "after": "விடை (இ), பூச்சியம்.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q09",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை அ, x=1-இல் கிடைக்கும் மதிப்பு.",
+      "after": "விடை (அ), x=1-இல் கிடைக்கும் மதிப்பு.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q10",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை ஈ, முழுக்கள்.",
+      "after": "விடை (ஈ), முழுக்கள்.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q12",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை அ, செங்கோணம்.",
+      "after": "விடை (அ), செங்கோணம்.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q13",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "முற்றொருமை எனக் கொண்டால் விடை இ. ",
+      "after": "முற்றொருமை எனக் கொண்டால் விடை (இ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q14",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை இ, கூட்டுத்தொகை இரண்டு.",
+      "after": "விடை (இ), கூட்டுத்தொகை இரண்டு.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q15",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "பின்னம் வரையறுக்கப்பட்ட இடங்களில் விடை ஆ.",
+      "after": "பின்னம் வரையறுக்கப்பட்ட இடங்களில் விடை (ஆ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q16",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை ஈ, x ஆயத்தொலை −4.",
+      "after": "விடை (ஈ), x ஆயத்தொலை −4.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q17",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை ஆ, இரண்டின் இயல் மடக்கை.",
+      "after": "விடை (ஆ), இரண்டின் இயல் மடக்கை.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q18",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar",
+        "tamil_terminology"
+      ],
+      "before": "மடங்குடன் எண்ணினால் விடை ஈ. ",
+      "after": "மீள் எண்ணிக்கையுடன் எண்ணினால் விடை (ஈ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q19",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை அ. ",
+      "after": "விடை (அ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q20",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "(±a/√2,±b/√2) முனைகளில் இவ்வரம்பு எட்டப்படுகிறது. விடை ஆ.",
+      "after": "(±a/√2,±b/√2) முனைகளில் இவ்வரம்பு எட்டப்படுகிறது. விடை (ஆ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    }
+  ],
+  "allChanges": [
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q03",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\operatorname{Im}(z+1/z)=y\\left(1-\\dfrac{1}{x^2+y^2}\\right)=0",
+      "after": "\\operatorname{Im}\\!\\left(z+\\dfrac{1}{z}\\right)=y\\left(1-\\dfrac{1}{x^2+y^2}\\right)=0",
+      "reason": "Replace slash fraction 1/z with stacked \\dfrac{1}{z}."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q03",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_grammar",
+        "tamil_terminology"
+      ],
+      "before": "y பூச்சியமல்ல என்பதால் அடைப்புக்குறிக்குள் உள்ள மதிப்பு பூச்சியம். எனவே மட்டின் வர்க்கமும் மட்டும் ஒன்று.",
+      "after": "y பூச்சியமல்ல என்பதால் அடைப்புக்குறிக்குள் உள்ள கோவை பூச்சியமாகும். எனவே மட்டின் வர்க்கமும் மட்டு மதிப்பும் 1 ஆகும்.",
+      "reason": "Eliminate 'மட்டும்' (ambiguous between 'only' and 'modulus+உம்') by writing 'மட்டு மதிப்பும் 1 ஆகும்'."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q06",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "θ-ஐ நேர்மாறு கோடான்ஜென்ட்டின் முதன்மை மதிப்பாகக் கொள்க. கோடான்ஜென்ட் குறை என்பதால் θ, π/2-க்கும் π-க்கும் இடையில் உள்ளது. அதன் டான்ஜென்ட் 1/x.",
+      "after": "θ-ஐ நேர்மாறு கோடான்ஜென்ட்டின் முதன்மை மதிப்பாகக் கொள்க. கோடான்ஜென்ட் குறை என்பதால் θ, π/2-க்கும் π-க்கும் இடையில் உள்ளது. அதன் டான்ஜென்ட் மதிப்பு 1/x ஆகும்.",
+      "reason": "Complete Tamil predicate cleanly."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q06",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\theta\\in(\\pi/2,\\pi),\\quad \\tan\\theta=1/x",
+      "after": "\\theta\\in\\left(\\dfrac{\\pi}{2},\\pi\\right),\\quad \\tan\\theta=\\dfrac{1}{x}",
+      "reason": "Replace slash fractions π/2 and 1/x with stacked fractions."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q06",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "டான்ஜென்ட் மதிப்பு மாறாமல் அதன் முதன்மை இடைவெளியை அடைய π-ஐக் கழிக்கவும்.",
+      "after": "டான்ஜென்ட் மதிப்பு மாறாமல் நேர்மாறு டான்ஜென்ட்டின் முதன்மை இடைவெளியை அடைய π-ஐக் கழிக்கவும்.",
+      "reason": "Specify inverse-tangent principal interval clearly in Tamil."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q06",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\theta-\\pi\\in(-\\pi/2,0)",
+      "after": "\\theta-\\pi\\in\\left(-\\dfrac{\\pi}{2},0\\right)",
+      "reason": "Replace slash fraction -π/2 with stacked fraction."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q06",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\tan^{-1}(1/x)=\\cot^{-1}(x)-\\pi",
+      "after": "\\tan^{-1}\\!\\left(\\dfrac{1}{x}\\right)=\\cot^{-1}(x)-\\pi",
+      "reason": "Replace slash fraction 1/x with stacked fraction."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q10",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "(3,\\sqrt5)\\quad\\text{and}\\quad(3,-\\sqrt5)",
+      "after": "(3,\\sqrt5),\\quad(3,-\\sqrt5)",
+      "reason": "Remove English '\\text{and}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q11",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "வகைக்கெழு பூச்சியத்திலும் இரண்டிலும் மறைகிறது. பூச்சியம் முனைப்புள்ளி என்பதால் திறந்த இடைவெளிக்குள் இரண்டு மட்டுமே உள்ளது.",
+      "after": "வகைக்கெழு பூச்சியத்திலும் இரண்டிலும் பூச்சியமாகிறது. பூச்சியம் முனைப்புள்ளி என்பதால் திறந்த இடைவெளிக்குள் 2 மட்டுமே உள்ளது.",
+      "reason": "Replace literal 'மறைகிறது' ('disappears') with textbook term 'பூச்சியமாகிறது'."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q13",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "தாளில் இரு கூறுகளைக் கொண்ட மதிப்பகம் கொடுக்கப்பட்டுள்ளது. கூறுவாரியான வரையறையில் இரு கூறுகளும் தனித்தனியாகச் சமன்பாட்டை நிறைவு செய்யும். வலப்பக்கம் பூச்சிய வெக்டர்.",
+      "after": "தாளில் இரு கூறுகளைக் கொண்ட துணைச் சார்பகம் கொடுக்கப்பட்டுள்ளது. கூறுவாரியான வரையறையில் இரு கூறுகளும் தனித்தனியாகச் சமன்பாட்டை நிறைவு செய்யும். வலப்பக்கம் பூச்சிய வெக்டர்.",
+      "reason": "Use SCERT term 'துணைச் சார்பகம்' for codomain."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q13",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "அச்சிட்ட மதிப்பகம் வெக்டர் மதிப்பகம் என்பதால் கூறுவாரியாகப் பொருள் கொண்டால் விடை (அ).",
+      "after": "அச்சிட்ட துணைச் சார்பகம் வெக்டர் துணைச் சார்பகம் என்பதால் கூறுவாரியாகப் பொருள் கொண்டால் விடை (அ).",
+      "reason": "Use SCERT term 'துணைச் சார்பகம்' for codomain."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q16",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "v = y + 3 என வைத்தால் ஒருபடித்தான முதல் வரிசைச் சமன்பாடு கிடைக்கும். பூச்சியத்தின் இருபுறத்திலும் தீர்வு x-இன் தனி மதிப்பின் வர்க்கமூலத்தின் மடங்காகும்.",
+      "after": "v = y + 3 என வைத்தால் சமபடித்தான முதல் வரிசைச் சமன்பாடு கிடைக்கும். பூச்சியத்தின் இருபுறத்திலும் தீர்வு x-இன் தனி மதிப்பின் வர்க்கமூலத்தின் மடங்காகும்.",
+      "reason": "Use SCERT term 'சமபடித்தான' (homogeneous) instead of 'ஒருபடித்தான'."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q17",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "ஆவியாதலின் மிகை வீதம் P-ஐக் குறைக்கிறது. இது நேரியல் வீதச் சமன்பாடு. அதன் தொகையிடும் காரணி மாறிலிப் பெருக்கற்பலனைத் தருகிறது.",
+      "after": "ஆவியாதலின் மிகை வீதம் P-ஐக் குறைக்கிறது. இது நேரியல் வீதச் சமன்பாடு. அதன் தொகையீட்டுக் காரணி மாறிலிப் பெருக்கற்பலனைத் தருகிறது.",
+      "reason": "Use SCERT term 'தொகையீட்டுக் காரணி' (integrating factor)."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q18",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "கொடுக்கப்பட்ட இடைவெளியே ஆதாரம் எனில் விடை (இ) சாத்தியமில்லை.",
+      "after": "கொடுக்கப்பட்ட இடைவெளிக்கு வெளியே அடர்த்தி பூச்சியம் எனில் விடை (இ) சாத்தியமில்லை.",
+      "reason": "Replace literal 'ஆதாரம்' ('support') with clear mathematical condition."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q19",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "சராசரியின் வர்க்கத்தைக் கழிக்கும் முன் முதல் மற்றும் இரண்டாம் திருப்புத்திறன்களைக் கணக்கிடுக.",
+      "after": "சராசரியின் வர்க்கத்தைக் கழிக்கும் முன் முதல் மற்றும் இரண்டாம் எதிர்பார்ப்பு மதிப்புகளைக் (E(X), E(X²)) கணக்கிடுக.",
+      "reason": "Replace physics literalism 'திருப்புத்திறன்களைக்' with SCERT probability terminology."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q19",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "இரண்டாம் திருப்புத்திறனிலிருந்து சராசரியின் வர்க்கத்தைக் கழிக்கவும்.",
+      "after": "இரண்டாம் எதிர்பார்ப்பு மதிப்பான E(X²)-இலிருந்து சராசரியின் வர்க்கத்தைக் கழிக்கவும்.",
+      "reason": "Replace physics literalism 'திருப்புத்திறனிலிருந்து' with SCERT E(X²)."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q20",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "மறுப்புக்குறிக்குள் இருப்பவை உட்பட, கோவை முழுவதிலும் இணைப்பையும் பிரிப்பையும் இடம் மாற்றுக.",
+      "after": "மறுப்புக்குறிக்குள் இருப்பவை உட்பட, கோவை முழுவதிலும் இணைப்பு (∧) மற்றும் பிரிப்பு (∨) ஆகியவற்றை இடம் மாற்றுக.",
+      "reason": "Include logical connective symbols (∧, ∨) alongside SCERT Tamil names."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q20",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "இரும விதியை ஒவ்வொரு உட்கோவைக்கும் பயன்படுத்துக. ஒவ்வொரு அல்லது இணைப்புக்கும் மற்றும் இணைப்பையும், ஒவ்வொரு மற்றும் இணைப்புக்கும் அல்லது இணைப்பையும் இடுக. மாறிகள், மறுப்புக் குறிகள், அடைப்புக்குறிகள் ஆகியவை மாறாது.",
+      "after": "இருமைக் கொள்கையை ஒவ்வொரு உட்கோவைக்கும் பயன்படுத்துக. ஒவ்வொரு பிரிப்புக்கும் (∨) இணைப்பையும் (∧), ஒவ்வொரு இணைப்புக்கும் (∧) பிரிப்பையும் (∨) இடுக. மாறிகள், மறுப்புக் குறிகள், அடைப்புக்குறிகள் ஆகியவை மாறாது.",
+      "reason": "Use SCERT term 'இருமைக் கொள்கை' (duality principle) with explicit symbols."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q21",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology",
+        "tamil_grammar"
+      ],
+      "before": "ஒற்றை வரிசையுடைய பூச்சியமற்ற மெய்யெண் கோவை அணிக்குப் பொருந்தும்.",
+      "after": "ஒற்றை வரிசையுடைய பூச்சியமற்றக் கோவை மெய்யெண் அணிக்கு இது பொருந்தும்.",
+      "reason": "Fix 'பூச்சியமற்ற மெய்யெண் கோவை அணி' to SCERT 'பூச்சியமற்றக் கோவை மெய்யெண் அணி' (real nonsingular matrix)."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q23",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "தலைமைக் கெழு 1. சம மூலங்கள் கிடைக்க மூலவகைக்கெழு பூச்சியமாக வேண்டும்.",
+      "after": "தலைமைக் கெழு 1. சம மூலங்கள் கிடைக்கத் தன்மைக்காட்டி பூச்சியமாக வேண்டும்.",
+      "reason": "Replace incorrect 'மூலவகைக்கெழு' with SCERT term 'தன்மைக்காட்டி' (discriminant)."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q23",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "k=1\\quad\\text{or}\\quad k=4",
+      "after": "k=1,\\quad k=4",
+      "reason": "Remove English '\\text{or}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q25",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "x^2+y^2-10y=0\\quad\\text{or}\\quad x^2+y^2+10y=0",
+      "after": "x^2+y^2-10y=0,\\qquad x^2+y^2+10y=0",
+      "reason": "Remove English '\\text{or}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q27",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "f_y=\\dfrac{-1}{\\sqrt{1-x^2/y^2}}\\left(\\dfrac{-x}{y^2}\\right)",
+      "after": "f_y=\\dfrac{-1}{\\sqrt{1-\\dfrac{x^2}{y^2}}}\\left(\\dfrac{-x}{y^2}\\right)",
+      "reason": "Replace slash fraction x^2/y^2 with stacked \\dfrac{x^2}{y^2}."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q27",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\sqrt{1-x^2/y^2}=\\dfrac{\\sqrt{y^2-x^2}}{|y|}",
+      "after": "\\sqrt{1-\\dfrac{x^2}{y^2}}=\\dfrac{\\sqrt{y^2-x^2}}{|y|}",
+      "reason": "Replace slash fraction x^2/y^2 with stacked \\dfrac{x^2}{y^2}."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q29",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Degree 2 by the usual radical-clearing convention.",
+      "after": "Order 2, degree 2 by the usual radical-clearing convention.",
+      "reason": "State both order and degree explicitly in prose after removing English words from shared math."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q29",
+      "field": "answer.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_terminology"
+      ],
+      "before": "வர்க்கமூலத்தை நீக்கும் வழக்கமான மரபின்படி படி 2.",
+      "after": "வர்க்கமூலத்தை நீக்கும் வழக்கமான மரபின்படி வரிசை 2, படி 2.",
+      "reason": "State both order and degree explicitly in Tamil prose."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q29",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "\\text{order}=2,\\quad\\text{degree}=2",
+      "after": "(2,2)",
+      "reason": "Remove English '\\text{order}, \\text{degree}' from shared LaTeX formula (matching 2025-q05 format)."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q32",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "x=2\\quad\\text{or}\\quad x=3",
+      "after": "x=2,\\quad x=3",
+      "reason": "Remove English '\\text{or}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q33",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\tan(2\\theta)=\\dfrac{2(1/2)}{1-(1/2)^2}=\\dfrac43",
+      "after": "\\tan(2\\theta)=\\dfrac{2\\left(\\tfrac12\\right)}{1-\\left(\\tfrac12\\right)^2}=\\dfrac43",
+      "reason": "Replace slash fraction 1/2 with \\tfrac12."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q33",
+      "field": "steps.1.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_grammar"
+      ],
+      "before": "இரண்டாம் கோணமும் குறுங்கோணம். டான்ஜென்ட் மதிப்புகளின் பெருக்கல் ஒன்றைவிடக் குறைவதால் கூட்டுக் கோணத்தின் கொசைன் மிகை. எனவே கூட்டுக் கோணம் குறுங்கோணம்.",
+      "after": "இரண்டாம் கோணமும் குறுங்கோணம். டான்ஜென்ட் மதிப்புகளின் பெருக்கல் 1-ஐ விடக் குறைவாக இருப்பதால் கூட்டுக் கோணத்தின் கொசைன் மிகை. எனவே கூட்டுக் கோணம் குறுங்கோணம்.",
+      "reason": "Match numeric '1' and natural Tamil phrasing."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q33",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\tan(2\\theta+\\phi)=\\dfrac{4/3+1/7}{1-(4/3)(1/7)}=\\dfrac{31}{17}",
+      "after": "\\tan(2\\theta+\\phi)=\\dfrac{\\tfrac43+\\tfrac17}{1-\\left(\\tfrac43\\right)\\left(\\tfrac17\\right)}=\\dfrac{31}{17}",
+      "reason": "Replace slash fractions 4/3 and 1/7 with stacked fractions."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q35",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\dfrac{1-\\cos(m\\theta)}{1-\\cos(n\\theta)}=\\left(\\dfrac{\\sin(m\\theta/2)}{\\sin(n\\theta/2)}\\right)^2",
+      "after": "\\dfrac{1-\\cos(m\\theta)}{1-\\cos(n\\theta)}=\\left(\\dfrac{\\sin\\!\\left(\\tfrac{m\\theta}{2}\\right)}{\\sin\\!\\left(\\tfrac{n\\theta}{2}\\right)}\\right)^2",
+      "reason": "Replace slash fractions mθ/2 and nθ/2 with stacked fractions."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q36",
+      "field": "steps.0.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Use f(x) = x to the one-fourth power at 16. Its derivative there is 1/32.",
+      "after": "Use f(x) = x^(1/4) at 16, where f(16) = 2 and its derivative is 1/32.",
+      "reason": "Align EN prose explicitly with f(16)=2 already stated in TA and math."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q36",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "f(16)=2,\\qquad f'(16)=\\dfrac1{4\\,16^{3/4}}=\\dfrac1{32}",
+      "after": "f(16)=2,\\qquad f'(16)=\\dfrac{1}{4\\cdot 16^{3/4}}=\\dfrac{1}{32}",
+      "reason": "Add explicit multiplication dot between 4 and 16^{3/4} so it never reads like 416."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q38",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "0 முதல் 6 வரை ஒவ்வொரு முழு எண் k-க்கும் ஈருறுப்பு நிறைச் சூத்திரத்தைப் பயன்படுத்துக. சராசரியும் பரவற்படியும் முறையே np மற்றும் npq.",
+      "after": "0 முதல் 6 வரை ஒவ்வொரு முழு எண் k-க்கும் ஈருறுப்புப் பரவலின் நிகழ்தகவு நிறைச் சார்பைப் பயன்படுத்துக. சராசரியும் பரவற்படியும் முறையே np மற்றும் npq.",
+      "reason": "Use SCERT term 'ஈருறுப்புப் பரவலின் நிகழ்தகவு நிறைச் சார்பு'."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q38",
+      "field": "steps.2.ta",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "p = 0, p = 1 ஆகிய எல்லைகளில் கொடுக்கப்பட்ட இரு நிகழ்தகவுகளும் பூச்சியம். முறையே 0, 6 ஆகிய ஒற்றை மதிப்பில் நிறை குவியும். இரண்டிலும் திட்ட விலக்கம் பூச்சியம்.",
+      "after": "p = 0, p = 1 ஆகிய எல்லைகளில் கொடுக்கப்பட்ட இரு நிகழ்தகவுகளும் பூச்சியம். முறையே 0, 6 ஆகிய ஒற்றை மதிப்பில் நிறை குவியும். இரண்டிலும் திட்ட விலக்கம் 0.",
+      "reason": "Align numeric '0' with EN."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q38",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "X\\sim\\mathrm{Bin}(6,1/3),\\quad \\mu=2,\\quad\\sigma=\\dfrac{2}{\\sqrt3}",
+      "after": "X\\sim\\mathrm{Bin}\\!\\left(6,\\dfrac13\\right),\\quad \\mu=2,\\quad\\sigma=\\dfrac{2}{\\sqrt3}",
+      "reason": "Replace slash fraction 1/3 with stacked \\dfrac13."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q39",
+      "field": "steps.2.ta",
+      "categories": [
+        "tamil_grammar",
+        "tamil_terminology"
+      ],
+      "before": "(iii) இருபுறத்திலும் பூச்சியத்தைப் பதிலிடும்போது மற்ற முழுவே கிடைக்கிறது. எனவே பூச்சியம் இருபுறச் சமனி.",
+      "after": "(iii) இருபுறத்திலும் பூச்சியத்தைப் பதிலிடும்போது மற்ற முழு எண்ணே கிடைக்கிறது. எனவே பூச்சியம் இருபுறச் சமனி உறுப்பு.",
+      "reason": "Fix awkward 'மற்ற முழுவே' to natural Tamil 'மற்ற முழு எண்ணே' and 'சமனி உறுப்பு'."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q39",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "\\text{(i) closed}\\quad\\text{(ii) associative}\\quad\\text{(iii) identity }0",
+      "after": "\\text{(i) }m*n\\in\\mathbb{Z}\\quad\\text{(ii) }(m*n)*p=m*(n*p)\\quad\\text{(iii) }e=0",
+      "reason": "Replace English words in shared LaTeX formula with universal mathematical notation."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q40",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "2026-ஐ 4-ஆல் வகுத்தால் மீதி 2. எனவே அடுக்கின் மதிப்பு −1; அதன் நேர்மாறும் −1.",
+      "after": "2026-ஐ 4-ஆல் வகுத்தால் மீதி 2. எனவே அடுக்கின் மதிப்பு −1; அதன் பெருக்கல் நேர்மாறும் −1 ஆகும்.",
+      "reason": "Specify multiplicative inverse clearly."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q41-b",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "பூச்சியம் சமன்பாட்டை நிறைவு செய்கிறது. மற்ற தீர்வுகளுக்கு r > 0 என வைத்து r மடங்கு இணை அலகுக் கோவையால் சமன்பாட்டை வகுக்கவும்.",
+      "after": "பூச்சியம் சமன்பாட்டை நிறைவு செய்கிறது. பூச்சியமற்ற தீர்வுகளுக்கு r > 0 என வைத்து r e^{−iθ}-ஆல் சமன்பாட்டை வகுக்கவும்.",
+      "reason": "Clarify divisor r e^{-iθ} instead of opaque 'இணை அலகுக் கோவை'."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q41-b",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "z=0\\quad\\text{or}\\quad z\\in\\{1+i,-1+i,-1-i,1-i\\}",
+      "after": "z\\in\\{0,\\,1+i,\\,-1+i,\\,-1-i,\\,1-i\\}",
+      "reason": "Remove English '\\text{or}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q42-a",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "எட்டு நிரைகளிலும் இறுதி இரண்டு மெய்ம்மை நிரல்கள் ஒத்துள்ளன.",
+      "after": "எட்டு நிரைகளிலும் இறுதி இரண்டு மெய்மை நிரல்கள் ஒத்துள்ளன.",
+      "reason": "Use consistent SCERT spelling 'மெய்மை'."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q42-b",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "1+\\tan(\\pi/4-x)=\\dfrac{2}{1+\\tan x}",
+      "after": "1+\\tan\\!\\left(\\dfrac{\\pi}{4}-x\\right)=\\dfrac{2}{1+\\tan x}",
+      "reason": "Replace slash fraction π/4 with stacked \\dfrac{\\pi}{4}."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q43-a",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "u = 5, u = 9 என்ற மதிப்புகளால் கிடைக்கும் இருபடிச் சமன்பாடுகளின் மூலவகைக்கெழுக்கள் 21, 37. இருபடி வாய்பாட்டால் காட்டப்பட்ட மூலங்கள் கிடைக்கின்றன.",
+      "after": "u = 5, u = 9 என்ற மதிப்புகளால் கிடைக்கும் இருபடிச் சமன்பாடுகளின் தன்மைக்காட்டிகள் 21, 37. இருபடி வாய்பாட்டால் காட்டப்பட்ட மூலங்கள் கிடைக்கின்றன.",
+      "reason": "Replace incorrect 'மூலவகைக்கெழுக்கள்' with SCERT 'தன்மைக்காட்டிகள்' (discriminants)."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q43-a",
+      "field": "steps.1.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "x^2-x-5=0\\quad\\text{or}\\quad x^2-x-9=0",
+      "after": "x^2-x-5=0,\\qquad x^2-x-9=0",
+      "reason": "Remove English '\\text{or}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q43-b",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "x>-1,\\quad x=-1\\text{ (asymptote)},\\quad (0,0)",
+      "after": "x>-1,\\qquad x=-1,\\qquad(0,0)",
+      "reason": "Remove English '(asymptote)' from shared LaTeX formula (both EN & TA prose state it explicitly)."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q45-b",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "தொகையிட்டு y(1) = 1 நிபந்தனையைப் பயன்படுத்துக. y ≥ exp(−1/2) எனில் வலப்பக்கம் பூச்சியத்திலிருந்து திட்டமாக ஏறுவதால் எல்லா மெய் x-க்கும் ஒரே மிகை மென்மையான கிளை கிடைக்கிறது. உட்கிடைச் சமன்பாட்டை வகையிட்டால் x = 0 உட்பட அசல் சமன்பாடு கிடைக்கும்.",
+      "after": "தொகையிட்டு y(1) = 1 நிபந்தனையைப் பயன்படுத்துக. y ≥ e^(−1/2) எனில் வலப்பக்கம் பூச்சியத்திலிருந்து திட்டமாக ஏறுவதால் எல்லா மெய் x-க்கும் ஒரே மிகை வகையிடத்தக்க கிளை கிடைக்கிறது. உட்கிடைச் சமன்பாட்டை வகையிட்டால் x = 0 உட்பட அசல் சமன்பாடு கிடைக்கும்.",
+      "reason": "Replace literal 'மென்மையான கிளை' ('soft/smooth branch') with 'வகையிடத்தக்க கிளை' and use e^(−1/2) instead of exp(−1/2)."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q46-a",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "முதலில் இயல்பாக்க மாறிலியைக் காண்க. பிறகு ஒவ்வொரு சமனிலியையும் நிறைவு செய்யும் முழு எண் விளைவுகளைப் பட்டியலிடுக.",
+      "after": "மொத்த நிகழ்தகவு 1 என்பதைப் பயன்படுத்தி முதலில் மாறிலி k-ஐக் காண்க. பிறகு ஒவ்வொரு அசமன்பாட்டையும் நிறைவு செய்யும் முழு எண் விளைவுகளைப் பட்டியலிடுக.",
+      "reason": "Replace 'இயல்பாக்க மாறிலி' and 'சமனிலி' with textbook-clear 'மாறிலி k' and 'அசமன்பாடு'."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q46-a",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(6+5+6)/30=17/30",
+      "after": "\\dfrac{6+5+6}{30}=\\dfrac{17}{30}",
+      "reason": "Replace slash fraction with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q46-a",
+      "field": "steps.2.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(2+6+5)/30=13/30",
+      "after": "\\dfrac{2+6+5}{30}=\\dfrac{13}{30}",
+      "reason": "Replace slash fraction with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q46-a",
+      "field": "steps.3.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(1+2+6+5)/30=14/30=7/15",
+      "after": "\\dfrac{1+2+6+5}{30}=\\dfrac{14}{30}=\\dfrac{7}{15}",
+      "reason": "Replace slash fractions with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q46-a",
+      "field": "steps.4.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(5+6+10)/30=21/30=7/10",
+      "after": "\\dfrac{5+6+10}{30}=\\dfrac{21}{30}=\\dfrac{7}{10}",
+      "reason": "Replace slash fractions with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q47-a",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar",
+        "tamil_terminology"
+      ],
+      "before": "தொலைவு நிலையின் அலகில் உள்ளது. முடுக்கங்கள் வினாடி வர்க்கத்திற்கு நிலை அலகில் உள்ளன.",
+      "after": "தொலைவு நிலையின் அலகில் உள்ளது. முடுக்கங்கள் நிலை அலகு / வினாடி² என்ற அலகில் உள்ளன.",
+      "reason": "Make acceleration unit natural and unambiguous in Tamil."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q02",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(P(0),P(1),P(2))=(1/7,2/7,4/7)",
+      "after": "(P(0),P(1),P(2))=\\left(\\dfrac17,\\dfrac27,\\dfrac47\\right)",
+      "reason": "Replace slash fractions with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q04",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "80t-16t^2=100-16(t-5/2)^2",
+      "after": "80t-16t^2=100-16\\left(t-\\dfrac52\\right)^2",
+      "reason": "Replace slash fraction 5/2 with stacked \\dfrac52."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q13",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "ஒவ்வொரு எல்லை மதிப்பிலும் பரவல் ஆதரவின் ஒரு முனைப்புள்ளியில் மட்டுமே நிறை பெறுகிறது. எனவே குறிப்பிட்ட இரு நிறைகளும் பூச்சியம்.",
+      "after": "ஒவ்வொரு எல்லை மதிப்பிலும் பரவல் 0 அல்லது n என்ற முனைப்புள்ளியில் மட்டுமே குவிகிறது. எனவே குறிப்பிட்ட இரு நிகழ்தகவுகளும் பூச்சியம்.",
+      "reason": "Replace literal 'ஆதரவு' ('support/backing') with clear mathematical endpoint description."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q13",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "கொடுக்கப்பட்ட விடைகளில் (ஈ). எல்லை ஈருறுப்புப் பரவல்கள் அனுமதிக்கப்பட்டால் p = 0, p = 1 ஆகியவையும் சமன்பாட்டை நிறைவு செய்கின்றன.",
+      "after": "கொடுக்கப்பட்ட விடைகளில் விடை (ஈ). சிதைந்த ஈருறுப்புப் பரவல்கள் அனுமதிக்கப்பட்டால் p = 0, p = 1 ஆகியவையும் சமன்பாட்டை நிறைவு செய்கின்றன.",
+      "reason": "Standardize option label 'விடை (ஈ)' and clarify degenerate binomial."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q14",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(3,-2,0)\\cdot(1,3/2,2)=3-3=0",
+      "after": "(3,-2,0)\\cdot\\left(1,\\dfrac32,2\\right)=3-3=0",
+      "reason": "Replace slash fraction 3/2 with stacked \\dfrac32."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q16",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\dfrac{dx}{\\sqrt{4-9x^2}}=\\dfrac{(2/3)\\cos\\theta\\,d\\theta}{2\\cos\\theta}=\\dfrac13\\,d\\theta",
+      "after": "\\dfrac{dx}{\\sqrt{4-9x^2}}=\\dfrac{\\tfrac23\\cos\\theta\\,d\\theta}{2\\cos\\theta}=\\dfrac13\\,d\\theta",
+      "reason": "Replace slash fraction (2/3) with \\tfrac23."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q16",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\lim_{b\\uparrow2/3}\\dfrac13\\sin^{-1}(3b/2)=\\dfrac\\pi6",
+      "after": "\\lim_{b\\uparrow\\tfrac23}\\dfrac13\\sin^{-1}\\!\\left(\\dfrac{3b}{2}\\right)=\\dfrac\\pi6",
+      "reason": "Replace slash fractions 2/3 and 3b/2 with stacked fractions."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q16",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "விடை (ஆ). முனைப்புள்ளியில் தொகையம் வரையறுக்கப்படாவிட்டாலும் தொகை ஒருங்கும்.",
+      "after": "விடை (ஆ). முனைப்புள்ளியில் தொகையிடப்படும் சார்பு வரையறுக்கப்படாவிட்டாலும் தொகை ஒருங்கும்.",
+      "reason": "Replace non-SCERT 'தொகையம்' with 'தொகையிடப்படும் சார்பு' (integrand)."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q18",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "a^2=b^2+c^2=2c^2,\\quad e=c/a",
+      "after": "a^2=b^2+c^2=2c^2,\\quad e=\\dfrac{c}{a}",
+      "reason": "Replace slash fraction c/a with stacked \\dfrac{c}{a}."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q20",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "g'(x)=(1/f(x))f'(x)",
+      "after": "g'(x)=\\dfrac{1}{f(x)}f'(x)",
+      "reason": "Replace slash fraction 1/f(x) with stacked \\dfrac{1}{f(x)}."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q21",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "மெய்யெண்களில் இரு நேர்மாறு அணிகள் சாத்தியம். அணிக்கோவை மிகை எனில் கூட்டல் குறியுடையதே பொருந்தும்.",
+      "after": "மெய்யெண்களில் இரு நேர்மாறு அணிகள் சாத்தியம். அணிக்கோவை மிகை எனில் மிகைக் குறியுடையதே (+) பொருந்தும்.",
+      "reason": "Replace literal 'கூட்டல் குறியுடையதே' ('addition sign') with 'மிகைக் குறியுடையதே (+)' (positive sign)."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q22",
+      "field": "answer.ta",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "செவ்வக வடிவில் மெய்ப் பகுதியை எடுக்கவும்.",
+      "after": "செவ்வக வடிவில் மெய்ப் பகுதியின் (1-இன்) கெழுவை எடுக்கவும்.",
+      "reason": "Match EN reference to real part clearly."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q22",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\operatorname{Re}(1/z)=\\dfrac{x}{x^2+y^2},\\quad z\\ne0",
+      "after": "\\operatorname{Re}\\!\\left(\\dfrac1z\\right)=\\dfrac{x}{x^2+y^2},\\quad z\\ne0",
+      "reason": "Replace slash fraction 1/z with stacked \\dfrac1z."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q32",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "நிலையான கலப்பெண்ணின் மட்டைக் காண்க; முக்கோணச் சமனிலியை இரு திசைகளிலும் பயன்படுத்துக.",
+      "after": "நிலையான கலப்பெண்ணின் மட்டைக் காண்க; முக்கோண அசமன்பாட்டை இரு திசைகளிலும் பயன்படுத்துக.",
+      "reason": "Use SCERT term 'முக்கோண அசமன்பாடு' (triangle inequality)."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q32",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "நிலையான கூட்டுறுப்பின் மட்டு 10. மேல் எல்லை இரு மட்டுகளின் கூடுதல். நிலையான கூட்டுறுப்பை (z + 6 + 8i) − z என எழுதி முக்கோணச் சமனிலியைப் பயன்படுத்தினால் கீழ் எல்லை கிடைக்கும்.",
+      "after": "நிலையான கூட்டுறுப்பின் மட்டு 10. மேல் எல்லை இரு மட்டுகளின் கூடுதல். நிலையான கூட்டுறுப்பை (z + 6 + 8i) − z என எழுதி முக்கோண அசமன்பாட்டைப் பயன்படுத்தினால் கீழ் எல்லை கிடைக்கும்.",
+      "reason": "Use SCERT term 'முக்கோண அசமன்பாடு'."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q32",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "z=\\pm(6+8i)/5",
+      "after": "z=\\pm\\dfrac{6+8i}{5}",
+      "reason": "Replace slash fraction with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q34",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(2/11)(7/24)=14/264<1",
+      "after": "\\left(\\dfrac{2}{11}\\right)\\left(\\dfrac{7}{24}\\right)=\\dfrac{14}{264}<1",
+      "reason": "Replace slash fractions with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q34",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\dfrac{2/11+7/24}{1-(2/11)(7/24)}=\\dfrac{125}{250}=\\dfrac12",
+      "after": "\\dfrac{\\tfrac{2}{11}+\\tfrac{7}{24}}{1-\\left(\\tfrac{2}{11}\\right)\\left(\\tfrac{7}{24}\\right)}=\\dfrac{125}{250}=\\dfrac{1}{2}",
+      "reason": "Replace slash fractions with stacked fractions."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q34",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\arctan(2/11)+\\arctan(7/24)=\\arctan(1/2)",
+      "after": "\\arctan\\!\\left(\\dfrac{2}{11}\\right)+\\arctan\\!\\left(\\dfrac{7}{24}\\right)=\\arctan\\!\\left(\\dfrac{1}{2}\\right)",
+      "reason": "Replace slash fractions with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q35",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "மும்மைப் பெருக்கலின் மூன்றாம் உறுப்பிலிருந்து முதல் இரண்டில் ஒரு வெக்டரைக் கழிக்கவும்.",
+      "after": "திசையிலி முப்பெருக்கலின் மூன்றாம் உறுப்பிலிருந்து முதல் இரண்டில் ஒரு வெக்டரைக் கழிக்கவும்.",
+      "reason": "Use SCERT term 'திசையிலி முப்பெருக்கல்'."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q35",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "வெக்டர் நிரைகளைக் கொண்ட அணிக்கோவையாகப் பெருக்கலைக் கருதுக. மூன்றாம் நிரையிலிருந்து இரண்டாமதைக் கழித்தால் c. பின்னர் முதல் நிரையிலிருந்து மூன்றாமதைக் கழித்தால் a.",
+      "after": "வெக்டர் நிரைகளைக் கொண்ட அணிக்கோவையாகப் பெருக்கலைக் கருதுக. மூன்றாம் நிரையிலிருந்து இரண்டாம் நிரையைக் கழித்தால் c. பின்னர் முதல் நிரையிலிருந்து மூன்றாம் நிரையைக் கழித்தால் a.",
+      "reason": "Replace colloquial 'இரண்டாமதைக் / மூன்றாமதைக்' with formal textbook Tamil 'இரண்டாம் நிரையைக் / மூன்றாம் நிரையைக்'."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q37",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "x, π/2-க்குக் கீழே இருக்கும்போது டான்ஜென்ட் பதிலீட்டால் விகிதமுறு தொகையம் கிடைக்கும். மேல் எல்லையில் முடிவிலிக்கான எல்லை மதிப்பை எடுக்கவும்.",
+      "after": "x, π/2-க்குக் கீழே இருக்கும்போது டான்ஜென்ட் பதிலீட்டால் விகிதமுறு தொகையிடப்படும் சார்பு கிடைக்கும். மேல் எல்லையில் முடிவிலிக்கான எல்லை மதிப்பை எடுக்கவும்.",
+      "reason": "Replace non-SCERT 'தொகையம்' with 'தொகையிடப்படும் சார்பு'."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q37",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\int_0^\\infty\\dfrac{dt}{6+t^2}=\\dfrac1{\\sqrt6}\\left[\\arctan(t/\\sqrt6)\\right]_0^\\infty",
+      "after": "\\int_0^\\infty\\dfrac{dt}{6+t^2}=\\dfrac1{\\sqrt6}\\left[\\arctan\\!\\left(\\dfrac{t}{\\sqrt6}\\right)\\right]_0^\\infty",
+      "reason": "Replace slash fraction t/√6 with stacked \\dfrac{t}{\\sqrt6}."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q37",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "அசல் வரையறுத்த தொகை முடிவுறுவதுடன் அதன் தொகையம் தொடர்ச்சியானது.",
+      "after": "அசல் வரையறுத்த தொகை முடிவுறுவதுடன் அதன் தொகையிடப்படும் சார்பு தொடர்ச்சியானது.",
+      "reason": "Replace non-SCERT 'தொகையம்' with 'தொகையிடப்படும் சார்பு'."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q38",
+      "field": "steps.0.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "A uniformly selected ticket receives a mean gross payout of ₹1.50. Nonwinning tickets contribute zero to that gross mean.",
+      "after": "Let X be the gross payout of a uniformly selected ticket; its mean is ₹1.50. Nonwinning tickets contribute zero to that gross mean.",
+      "reason": "Introduce variable X cleanly so shared LaTeX needs no English words."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q38",
+      "field": "steps.0.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_terminology"
+      ],
+      "before": "சம வாய்ப்பில் தேர்ந்தெடுத்த சீட்டுக்கான மொத்தப் பரிசின் சராசரி ₹1.50. பரிசில்லாத சீட்டுகளின் மொத்தப் பரிசு பூச்சியம்.",
+      "after": "சம வாய்ப்பில் தேர்ந்தெடுத்த சீட்டின் மொத்தப் பரிசுத் தொகை X என்க; அதன் சராசரி ₹1.50. பரிசில்லாத சீட்டுகளின் மொத்தப் பரிசு பூச்சியம்.",
+      "reason": "Introduce variable X cleanly matching EN and shared math."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q38",
+      "field": "steps.0.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "\\operatorname E[\\text{payout}]=\\dfrac{200+4(100)+6(50)}{600}=\\dfrac32",
+      "after": "\\operatorname{E}(X)=\\dfrac{200+4(100)+6(50)}{600}=\\dfrac32",
+      "reason": "Remove English '\\text{payout}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q38",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "\\operatorname E[\\text{profit}]=-\\dfrac12",
+      "after": "\\operatorname{E}(X-2)=-\\dfrac12",
+      "reason": "Remove English '\\text{profit}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q39",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "x − 2-இன் ஒவ்வொரு படியின் கெழுவுக்காக அந்தந்த வகைக்கெழு மதிப்பை அதன் காரணியால் வகுக்கவும்.",
+      "after": "x − 2-இன் ஒவ்வொரு படியின் கெழுவுக்காக அந்தந்த வகைக்கெழு மதிப்பை அதன் தொடர் பெருக்கலால் (n!) வகுக்கவும்.",
+      "reason": "CRITICAL FIX: 'காரணி' means 'factor', NOT 'factorial' ('தொடர் பெருக்கல் n!')."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q43-a",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "P(x)=x^4P(1/x)\\quad(x\\ne0)",
+      "after": "P(x)=x^4P\\!\\left(\\dfrac1x\\right)\\quad(x\\ne0)",
+      "reason": "Replace slash fraction 1/x with stacked \\dfrac1x."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q45-a",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\binom63(8/9)^3(1/9)^3=20\\,\\dfrac{512}{9^6}=\\dfrac{10240}{531441}",
+      "after": "\\binom63\\left(\\dfrac89\\right)^3\\left(\\dfrac19\\right)^3=20\\cdot\\dfrac{512}{9^6}=\\dfrac{10240}{531441}",
+      "reason": "Replace slash fractions 8/9 and 1/9 with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q45-a",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(1/9)^4=\\dfrac1{6561}",
+      "after": "\\left(\\dfrac19\\right)^4=\\dfrac1{6561}",
+      "reason": "Replace slash fraction 1/9 with stacked \\dfrac19."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q46-b",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "தொடக்கக் குடியிருப்பு எண்ணிக்கையிலிருந்து அளந்த காலம்.",
+      "after": "தொடக்க மக்கள் தொகையிலிருந்து அளந்த காலம்.",
+      "reason": "Use SCERT term 'மக்கள் தொகை' (population) instead of 'குடியிருப்பு எண்ணிக்கை'."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q47-a",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "R=a(1-h/b),\\qquad V(h)=\\pi a^2h(1-h/b)^2",
+      "after": "R=a\\left(1-\\dfrac{h}{b}\\right),\\qquad V(h)=\\pi a^2h\\left(1-\\dfrac{h}{b}\\right)^2",
+      "reason": "Replace slash fraction h/b with stacked \\dfrac{h}{b}."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q47-a",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "V'(h)=\\pi a^2(1-h/b)(1-3h/b),\\qquad 0\\le h\\le b",
+      "after": "V'(h)=\\pi a^2\\left(1-\\dfrac{h}{b}\\right)\\left(1-\\dfrac{3h}{b}\\right),\\qquad 0\\le h\\le b",
+      "reason": "Replace slash fractions h/b and 3h/b with stacked fractions."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q47-a",
+      "field": "steps.2.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\dfrac{\\pi(2a/3)^2(b/3)}{\\pi a^2b/3}=\\dfrac49",
+      "after": "\\dfrac{\\pi\\left(\\tfrac{2a}{3}\\right)^2\\left(\\tfrac{b}{3}\\right)}{\\tfrac{1}{3}\\pi a^2b}=\\dfrac49",
+      "reason": "Replace slash fractions with stacked fractions."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q47-a",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "For the standard upright cylinder in a right circular cone, the maximizing height is b/3 and its radius is 2a/3.",
+      "after": "For the standard upright cylinder in a right circular cone of volume V₀ = (1/3)πa²b, the maximizing height is b/3 and its radius is 2a/3.",
+      "reason": "Introduce V₀ cleanly so shared LaTeX needs no English words."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q47-a",
+      "field": "answer.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_terminology"
+      ],
+      "before": "நேர் வட்டக் கூம்பிலுள்ள செங்குத்து உருளைக்கு பெருமத்தைக் கொடுக்கும் உயரம் b/3; ஆரம் 2a/3.",
+      "after": "V₀ = (1/3)πa²b கனஅளவுடைய நேர் வட்டக் கூம்பிலுள்ள செங்குத்து உருளைக்கு பெருமத்தைக் கொடுக்கும் உயரம் b/3; ஆரம் 2a/3.",
+      "reason": "Introduce V₀ cleanly matching EN and shared math."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q47-a",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "V_{\\max}=\\dfrac{4\\pi a^2b}{27}=\\dfrac49 V_{\\rm cone}",
+      "after": "V_{\\max}=\\dfrac{4\\pi a^2b}{27}=\\dfrac49 V_0",
+      "reason": "Remove English '\\rm cone' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q47-b",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "எட்டு மெய்ம்மை அமைப்புகளையும் பட்டியலிடுக. இட, வல கோவைகளை முறையே L, R நிரல்களில் கணக்கிடுக. 1 மெய், 0 பொய்.",
+      "after": "எட்டு மெய்மை அமைப்புகளையும் பட்டியலிடுக. இட, வல கோவைகளை முறையே L, R நிரல்களில் கணக்கிடுக. 1 மெய், 0 பொய்.",
+      "reason": "Use consistent SCERT spelling 'மெய்மை'."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q47-b",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "எல்லா மெய்ம்மை அமைப்புகளிலும் மதிப்புகள் சமம் என்பதால் இரு கோவைகளும் தர்க்கச் சமானம்.",
+      "after": "எல்லா மெய்மை அமைப்புகளிலும் மதிப்புகள் சமம் என்பதால் இரு கோவைகளும் தர்க்கச் சமானம்.",
+      "reason": "Use consistent SCERT spelling 'மெய்மை'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q01",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "A=\\int_{-2}^{2}(1-y^2/4)\\,dy=2[\\,y-y^3/12\\,]_0^2=\\dfrac83",
+      "after": "A=\\int_{-2}^{2}\\left(1-\\dfrac{y^2}{4}\\right)dy=2\\left[y-\\dfrac{y^3}{12}\\right]_0^2=\\dfrac83",
+      "reason": "Replace slash fractions y^2/4 and y^3/12 with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q04",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "|\\overline{z_1+z_2+z_3}|=12/6=2",
+      "after": "|\\overline{z_1+z_2+z_3}|=\\dfrac{12}{6}=2",
+      "reason": "Replace slash fraction 12/6 with stacked \\dfrac{12}{6}."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q05",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "வெவ்வேறு கூற்று மாறிகளை எண்ணி, ஒவ்வொன்றுக்கும் உள்ள மெய்ம்மைத் தேர்வுகளை எண்ணுக.",
+      "after": "வெவ்வேறு கூற்று மாறிகளை எண்ணி, ஒவ்வொன்றுக்கும் உள்ள மெய்மைத் தேர்வுகளை எண்ணுக.",
+      "reason": "Use consistent SCERT spelling 'மெய்மை'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q05",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "p, q, r என மூன்று மாறிகள். ஒவ்வொன்றுக்கும் இரு மெய்ம்மை மதிப்புகள் உண்டு. தனித்தனியாகத் தேர்வுசெய்தால் எட்டு நிரைகள் கிடைக்கும்.",
+      "after": "p, q, r என மூன்று மாறிகள். ஒவ்வொன்றுக்கும் இரு மெய்மை மதிப்புகள் உண்டு. தனித்தனியாகத் தேர்வுசெய்தால் எட்டு நிரைகள் கிடைக்கும்.",
+      "reason": "Use consistent SCERT spelling 'மெய்மை'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q08",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\lim_{x\\to\\infty}1/x=\\lim_{x\\to-\\infty}1/x=0",
+      "after": "\\lim_{x\\to\\infty}\\dfrac1x=\\lim_{x\\to-\\infty}\\dfrac1x=0",
+      "reason": "Replace slash fraction 1/x with stacked \\dfrac1x."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q08",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "கிடைமட்டத் தொலைத்தொடுகோடு, விடை (ஆ).",
+      "after": "விடை (ஆ), கிடைமட்டத் தொலைத்தொடுகோடு.",
+      "reason": "Standardize MCQ answer format 'விடை (ஆ), ...'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q11",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "வகைக்கெழு பூச்சியத்திலும் இரண்டிலும் மறைகிறது. பூச்சியம் முனைப்புள்ளி என்பதால் திறந்த இடைவெளிக்குள் இரண்டு மட்டுமே உள்ளது.",
+      "after": "வகைக்கெழு பூச்சியத்திலும் இரண்டிலும் பூச்சியமாகிறது. பூச்சியம் முனைப்புள்ளி என்பதால் திறந்த இடைவெளிக்குள் 2 மட்டுமே உள்ளது.",
+      "reason": "Sync fix from 2026-q11: replace literal 'மறைகிறது' with SCERT 'பூச்சியமாகிறது'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q12",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "x^2-5x=3y+3\\quad\\Longrightarrow\\quad(x-5/2)^2=3y+37/4",
+      "after": "x^2-5x=3y+3\\quad\\Longrightarrow\\quad\\left(x-\\dfrac52\\right)^2=3y+\\dfrac{37}{4}",
+      "reason": "Replace slash fractions 5/2 and 37/4 with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q12",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(x-5/2)^2=3(y+37/12)",
+      "after": "\\left(x-\\dfrac52\\right)^2=3\\left(y+\\dfrac{37}{12}\\right)",
+      "reason": "Replace slash fractions 5/2 and 37/12 with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q15",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "x=\\sin(\\pi/2-\\theta)=\\cos\\theta=\\dfrac1{\\sqrt{1^2+2^2}}",
+      "after": "x=\\sin\\!\\left(\\dfrac\\pi2-\\theta\\right)=\\cos\\theta=\\dfrac1{\\sqrt{1^2+2^2}}",
+      "reason": "Replace slash fraction π/2 with stacked \\dfrac\\pi2."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q19",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "அணிக்கோவை பரிமாறக்கூடிய அளவெண்களாகப் பிரிகிறது. ஆனால் AB-இன் நேர்மாறு B⁻¹A⁻¹; அது இரு சேர்ப்பு அணிகளின் வரிசையை நிர்ணயிக்கிறது.",
+      "after": "அணிக்கோவை பரிமாறக்கூடிய திசையிலிகளாகப் பிரிகிறது. ஆனால் AB-இன் நேர்மாறு B⁻¹A⁻¹; அது இரு சேர்ப்பு அணிகளின் வரிசையை நிர்ணயிக்கிறது.",
+      "reason": "Use SCERT term 'திசையிலி' (scalar) instead of 'அளவெண்'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q19",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar",
+        "semantic_equivalence"
+      ],
+      "before": "பொதுவில் (ஈ) தவறு.",
+      "after": "விடை (ஈ) பொதுவாகத் தவறானது.",
+      "reason": "Standardize MCQ option format 'விடை (ஈ)'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q22",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\alpha^2+\\beta^2=(7/2)^2-2(13/2)=-\\dfrac34,\\quad\\alpha^2\\beta^2=(13/2)^2=\\dfrac{169}4",
+      "after": "\\alpha^2+\\beta^2=\\left(\\dfrac72\\right)^2-2\\left(\\dfrac{13}{2}\\right)=-\\dfrac34,\\quad\\alpha^2\\beta^2=\\left(\\dfrac{13}{2}\\right)^2=\\dfrac{169}{4}",
+      "reason": "Replace slash fractions 7/2 and 13/2 with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q25",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "கொடுத்த ஆதரவில் எவ்வகை விளக்கம் இயல்பாக்கப்படுகிறது எனப் பார்த்து அதற்கேற்ப சராசரியைக் காண்க.",
+      "after": "கொடுக்கப்பட்ட இடைவெளியில் எவ்வகைச் சார்பின் மொத்த நிகழ்தகவு 1 ஆகிறது எனச் சரிபார்த்து, அதற்கேற்ப சராசரியைக் காண்க.",
+      "reason": "Replace literal 'ஆதரவில் ... இயல்பாக்கப்படுகிறது' with clear SCERT phrasing."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q25",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "அடர்த்திச் சார்பை x-ஆல் பெருக்கி ஆதரவு இடைவெளியில் தொகையிடுக.",
+      "after": "அடர்த்திச் சார்பை x-ஆல் பெருக்கி கொடுக்கப்பட்ட இடைவெளியில் தொகையிடுக.",
+      "reason": "Replace literal 'ஆதரவு இடைவெளி' with 'கொடுக்கப்பட்ட இடைவெளி'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q25",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\int_1^2 2x(x-1)\\,dx=[2x^3/3-x^2]_1^2=\\dfrac53",
+      "after": "\\int_1^2 2x(x-1)\\,dx=\\left[\\dfrac{2x^3}{3}-x^2\\right]_1^2=\\dfrac53",
+      "reason": "Replace slash fraction 2x^3/3 with stacked \\dfrac{2x^3}{3}."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q30",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "முதல் வெக்டரின் இருமடங்கிலிருந்து இரண்டாமதைக் கூறுவாரியாகக் கழித்தால் மூன்றாவது கிடைக்கும். எனவே அது அவற்றால் உருவாகும் தளத்தில் உள்ளது.",
+      "after": "முதல் வெக்டரின் இருமடங்கிலிருந்து இரண்டாம் வெக்டரைக் கூறுவாரியாகக் கழித்தால் மூன்றாம் வெக்டர் கிடைக்கும். எனவே அது அவற்றால் உருவாகும் தளத்தில் உள்ளது.",
+      "reason": "Replace colloquial 'இரண்டாமதைக்' with formal textbook Tamil 'இரண்டாம் வெக்டரைக்'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q32",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "y+3=-2(x-1),\\qquad y+3=(x-1)/2",
+      "after": "y+3=-2(x-1),\\qquad y+3=\\dfrac{x-1}{2}",
+      "reason": "Replace slash fraction (x-1)/2 with stacked \\dfrac{x-1}{2}."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q36",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "x-ஐ π/2 − x உடன் இணைத்து இரு தொகையங்களையும் ஒப்பிடுக.",
+      "after": "x-ஐ π/2 − x உடன் இணைத்து இரு தொகையிடப்படும் சார்புகளையும் ஒப்பிடுக.",
+      "reason": "Replace non-SCERT 'தொகையம்' with 'தொகையிடப்படும் சார்பு'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q36",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\tan(\\pi/2-x)=1/\\tan x",
+      "after": "\\tan\\!\\left(\\dfrac\\pi2-x\\right)=\\dfrac{1}{\\tan x}",
+      "reason": "Replace slash fractions π/2 and 1/tan x with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q36",
+      "field": "steps.1.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "இரு பிரதிபலித்த தொகையங்களின் கூடுதல் ஒன்று. எனவே தொகையின் இருமடங்கு இடைவெளியின் நீளம்.",
+      "after": "இரு பிரதிபலித்த தொகையிடப்படும் சார்புகளின் கூடுதல் ஒன்று. எனவே தொகையின் இருமடங்கு இடைவெளியின் நீளம்.",
+      "reason": "Replace non-SCERT 'தொகையம்' with 'தொகையிடப்படும் சார்பு'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q36",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\dfrac1{1+s}+\\dfrac1{1+1/s}=1,\\quad s=\\sqrt{\\tan x},\\qquad 2I=\\dfrac{3\\pi}8-\\dfrac\\pi8",
+      "after": "\\dfrac{1}{1+s}+\\dfrac{1}{1+\\tfrac1s}=1,\\quad s=\\sqrt{\\tan x},\\qquad 2I=\\dfrac{3\\pi}{8}-\\dfrac{\\pi}{8}",
+      "reason": "Replace slash fraction 1/s with \\tfrac1s."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q41-a",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\theta=\\arctan(3/4)",
+      "after": "\\theta=\\arctan\\!\\left(\\dfrac34\\right)",
+      "reason": "Replace slash fraction 3/4 with stacked \\dfrac34."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q42-a",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "முகங்களின் பெருக்கெண்களுடன் 36 வரிசைப்படுத்திய இணைகளை எண்ணி, பின்னர் எண்ணிக்கைகளைக் குவிக்கவும்.",
+      "after": "பகடை முகங்களின் 36 வரிசைப்படுத்திய இணைகளை எண்ணி, பின்னர் நிகழ்தகவுகளைக் குவிக்கவும்.",
+      "reason": "Replace unclear 'பெருக்கெண்களுடன்' with clear student-friendly Tamil."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q42-a",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "The mass and cumulative functions appear in parts (i) and (ii) below.",
+      "after": "The probability mass and cumulative distribution functions appear in steps (i) and (ii) above.",
+      "reason": "Fix directional defect: steps (i) and (ii) render ABOVE the final answer box, not below."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q42-a",
+      "field": "answer.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_terminology"
+      ],
+      "before": "நிறைச் சார்பும் குவிவுச் சார்பும் கீழே (i), (ii) பகுதிகளில் உள்ளன.",
+      "after": "நிகழ்தகவு நிறைச் சார்பும் குவிவுப் பரவல் சார்பும் மேலே (i), (ii) படிகளில் உள்ளன.",
+      "reason": "Fix 'கீழே' -> 'மேலே' and use full SCERT terms 'நிகழ்தகவு நிறைச் சார்பு', 'குவிவுப் பரவல் சார்பு'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q43-b",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_grammar",
+        "tamil_terminology"
+      ],
+      "before": "xy தளத்தில் β, α கோணங்களில் அலகு வெக்டர்களைக் கொள்க. வரிசைப்படுத்திய குறுக்குப் பெருக்கலின் z கூறு திசை வேறுபாட்டின் குறியுடனான சைன்.",
+      "after": "xy தளத்தில் β, α கோணங்களில் அலகு வெக்டர்களைக் கொள்க. வரிசைப்படுத்தப்பட்ட குறுக்குப் பெருக்கலின் z-கூறு கோண வேறுபாட்டின் குறியுடனான சைன் மதிப்பாகும்.",
+      "reason": "Polish unnatural literal translation for student clarity."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q46-a",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "A=4b\\int_0^a\\sqrt{1-x^2/a^2}\\,dx",
+      "after": "A=4b\\int_0^a\\sqrt{1-\\dfrac{x^2}{a^2}}\\,dx",
+      "reason": "Replace slash fraction x^2/a^2 with stacked \\dfrac{x^2}{a^2}."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q47-a",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "இரு உட்கிடக்கைகளையும் பிரிப்புகளாக எழுதுக அல்லது நான்கு நிரைகளின் மெய்ம்மை மதிப்புகளை ஒப்பிடுக.",
+      "after": "இரு உட்கிடக்கைகளையும் பிரிப்புகளாக எழுதுக அல்லது நான்கு நிரைகளின் மெய்மை மதிப்புகளை ஒப்பிடுக.",
+      "reason": "Use consistent SCERT spelling 'மெய்மை'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q47-a",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "இருவழிக் கூற்றிற்கு இரு உட்கிடக்கைகளும் தேவை. ஒவ்வொரு திசையிலும் முன்கூற்று மெய்யாகவும் பின்கூற்று பொய்யாகவும் இருந்தால் மட்டுமே உட்கிடக்கை பொய். அதே பக்கத்திலுள்ள பிரிப்பும் அதே மெய்ம்மை மதிப்புகளைத் தருகிறது.",
+      "after": "இருவழிக் கூற்றிற்கு இரு உட்கிடக்கைகளும் தேவை. ஒவ்வொரு திசையிலும் முன்கூற்று மெய்யாகவும் பின்கூற்று பொய்யாகவும் இருந்தால் மட்டுமே உட்கிடக்கை பொய். அதே பக்கத்திலுள்ள பிரிப்பும் அதே மெய்மை மதிப்புகளைத் தருகிறது.",
+      "reason": "Use consistent SCERT spelling 'மெய்மை'."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q47-b",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(1/x,1/y,1/z)=\\left(\\dfrac{-15}{-15},\\dfrac{-5}{-15},\\dfrac{-5}{-15}\\right)=(1,1/3,1/3)",
+      "after": "\\left(\\dfrac1x,\\dfrac1y,\\dfrac1z\\right)=\\left(\\dfrac{-15}{-15},\\dfrac{-5}{-15},\\dfrac{-5}{-15}\\right)=\\left(1,\\dfrac13,\\dfrac13\\right)",
+      "reason": "Replace slash fractions with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q47-b",
+      "field": "steps.2.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "3-4/3-2/3=1,\\quad1+2/3+1/3=2,\\quad2-5/3-4/3=-1",
+      "after": "3-\\dfrac43-\\dfrac23=1,\\quad 1+\\dfrac23+\\dfrac13=2,\\quad 2-\\dfrac53-\\dfrac43=-1",
+      "reason": "Replace slash fractions with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q01",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "நேர்மாறு உள்ள சதுர அணிக்கு எத்தனை முன்னோடி நிரல்கள் தேவை எனச் சிந்திக்கவும்.",
+      "after": "நேர்மாறு உள்ள சதுர அணிக்கு எத்தனை முன்னிலை உறுப்பு நிரல்கள் தேவை எனச் சிந்திக்கவும்.",
+      "reason": "Replace literal 'முன்னோடி' ('pioneer') with SCERT 'முன்னிலை உறுப்பு' (pivot)."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q01",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "நேர்மாறு உள்ள அணி சமனி அணியாகச் சுருங்கும். மறுதலையாக, n முன்னோடிகள் இருந்தால் n வரிசைச் சதுர அணியின் சுருங்கிய வடிவம் சமனி அணி.",
+      "after": "நேர்மாறு உள்ள அணி சமனி அணியாகச் சுருங்கும். மறுதலையாக, n முன்னிலை உறுப்புகள் இருந்தால் n வரிசைச் சதுர அணியின் சுருங்கிய வடிவம் சமனி அணி.",
+      "reason": "Replace literal 'முன்னோடிகள்' with SCERT 'முன்னிலை உறுப்புகள்'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q03",
+      "field": "steps.0.en",
+      "categories": [
+        "semantic_equivalence",
+        "euclid_typography"
+      ],
+      "before": "Put theta equal to the principal inverse cosine. The cubic becomes cos(3 theta). Inverse cosine returns 3 theta exactly when that angle lies in its principal range.",
+      "after": "Put θ equal to the principal inverse cosine. The cubic becomes cos(3θ). Inverse cosine returns 3θ exactly when that angle lies in its principal range.",
+      "reason": "Use mathematical symbol θ matching the equation and Tamil."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q03",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "தீட்டாவை முதன்மை நேர்மாறு கொசைன் கோணமாகக் கொள்க. முப்படிக் கோவை cos(3 தீட்டா) ஆகும். மூன்று தீட்டா முதன்மை வீச்சுக்குள் இருந்தால் மட்டுமே நேர்மாறு கொசைன் அதே கோணத்தைத் தரும்.",
+      "after": "θ-ஐ முதன்மை நேர்மாறு கொசைன் கோணமாகக் கொள்க. முப்படிக் கோவை cos(3θ) ஆகும். 3θ முதன்மை வீச்சகத்தில் இருந்தால் மட்டுமே நேர்மாறு கொசைன் அதே 3θ கோணத்தைத் தரும்.",
+      "reason": "Use mathematical symbol θ instead of transliterated 'தீட்டா' and align numeric 3 with EN."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q04",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(y/x)'=\\frac{xy'-y}{x^2}=0",
+      "after": "\\left(\\dfrac{y}{x}\\right)'=\\dfrac{xy'-y}{x^2}=0",
+      "reason": "Replace slash fraction y/x with stacked \\dfrac{y}{x}."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q06",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "அணிக்கோவையின் வரிசைகளுக்கிடையிலான சார்பைக் காண்க.",
+      "after": "அணிக்கோவையின் நிரைகளுக்கிடையிலான சார்பைக் காண்க.",
+      "reason": "Use SCERT 'நிரை' (row) instead of 'வரிசை' (order)."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q08",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(P(0),P(1),P(2))=(1/7,2/7,4/7)",
+      "after": "(P(0),P(1),P(2))=\\left(\\dfrac17,\\dfrac27,\\dfrac47\\right)",
+      "reason": "Replace slash fractions with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q11",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "A=\\int_{-2}^{2}(1-y^2/4)\\,dy=2[\\,y-y^3/12\\,]_0^2=\\dfrac83",
+      "after": "A=\\int_{-2}^{2}\\left(1-\\dfrac{y^2}{4}\\right)dy=2\\left[y-\\dfrac{y^3}{12}\\right]_0^2=\\dfrac83",
+      "reason": "Replace slash fractions y^2/4 and y^3/12 with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q13",
+      "field": "steps.0.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_terminology"
+      ],
+      "before": "அடுத்தடுத்த அடுக்குகள் பெருகுகின்றன. முற்றொருமையாக அடுக்கை 16-க்குச் சமப்படுத்தினால் வரிசை 5 கிடைக்கும்.",
+      "after": "அடுத்தடுத்த அடுக்குகள் பெருக்கப்படுகின்றன. முற்றொருமையாக அடுக்கை 16-க்குச் சமப்படுத்தினால் வரிசை 5 கிடைக்கும்.",
+      "reason": "CRITICAL SEMANTIC FIX: 'பெருகுகின்றன' means 'increase/grow', NOT 'multiply together' ('பெருக்கப்படுகின்றன')."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q13",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": " \\det(\\operatorname{adj}(\\operatorname{adj} A))=(\\det A)^{(n-1)^2}",
+      "after": "\\det(\\operatorname{adj}(\\operatorname{adj} A))=(\\det A)^{(n-1)^2}",
+      "reason": "Trim stray leading space in LaTeX."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q14",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "((1\\pm i)/\\sqrt2)^2=\\pm i",
+      "after": "\\left(\\dfrac{1\\pm i}{\\sqrt2}\\right)^2=\\pm i",
+      "reason": "Replace slash fraction with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q16",
+      "field": "steps.0.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "The derivative is negative one divided by the square root. Equating it to minus one quarter gives radicand 16.",
+      "after": "The derivative is −1 divided by the square root. Equating it to −1/4 gives radicand 16.",
+      "reason": "Align numeric tokens −1 and −1/4 cleanly with Tamil."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q16",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option D, the abscissa is minus four.",
+      "after": "Option (d), the abscissa is −4.",
+      "reason": "Standardize option label and numeric −4 matching Tamil."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q17",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\big[-\\log(\\cos x)\\big]_0^{\\pi/3}=-\\log(\\tfrac12)",
+      "after": "\\big[-\\log(\\cos x)\\big]_0^{\\pi/3}=-\\log\\!\\left(\\dfrac12\\right)",
+      "reason": "Use clear \\dfrac12 inside logarithm."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q18",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "பல்லுறுப்புக்கோவை 1−x இன் n-ஆம் அடுக்கு. எனவே 1 மட்டுமே மூலம், அதன் மடங்கு n.",
+      "after": "பல்லுறுப்புக்கோவை (1 − x)-இன் n-ஆம் அடுக்கு. எனவே 1 மட்டுமே மூலம்; அதன் மீள் எண்ணிக்கை n.",
+      "reason": "Replace 'மடங்கு' ('multiple') with clear 'மீள் எண்ணிக்கை' (multiplicity)."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q19",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\sin(-\\pi/6)=-\\tfrac12",
+      "after": "\\sin\\!\\left(-\\dfrac{\\pi}{6}\\right)=-\\dfrac12",
+      "reason": "Replace slash fraction -π/6 with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q21",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "முக்கோணச் சமனிலையையும் அதன் மறுதலையையும் பயன்படுத்துக.",
+      "after": "முக்கோண அசமன்பாட்டையும் அதன் மறுதலையையும் பயன்படுத்துக.",
+      "reason": "CRITICAL FIX: 'சமனிலை' means 'equilibrium', NOT 'inequality' ('அசமன்பாடு')."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q22",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "p+q=-n/l,\\quad pq=n/l",
+      "after": "p+q=-\\dfrac{n}{l},\\quad pq=\\dfrac{n}{l}",
+      "reason": "Replace slash fractions -n/l and n/l with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q22",
+      "field": "answer.en",
+      "categories": [
+        "source_exception_clarity"
+      ],
+      "before": "With those compatible choices the sum is zero.",
+      "after": "With those compatible complex square-root choices the sum is zero. Under principal square-root conventions the printed identity can fail (for example, at l = n = 1).",
+      "reason": "Explain source exception transparently in student-facing EN answer."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q22",
+      "field": "answer.ta",
+      "categories": [
+        "source_exception_clarity",
+        "tamil_terminology"
+      ],
+      "before": "அவ்வாறு பொருந்தும் தேர்வுகளில் கூட்டுத்தொகை பூச்சியம்.",
+      "after": "அவ்வாறு பொருந்தும் கலப்பெண் வர்க்கமூலத் தேர்வுகளில் கூட்டுத்தொகை பூச்சியம். முதன்மை வர்க்கமூல மரபில் அச்சிட்ட முற்றொருமை தோல்வியடையலாம் (எடுத்துக்காட்டாக l = n = 1).",
+      "reason": "Explain source exception transparently in student-facing TA answer."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q24",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "\\text{decrease}\\approx40\\pi\\ \\mathrm{cm}^3",
+      "after": "dV\\approx -40\\pi\\,\\mathrm{cm}^3",
+      "reason": "Remove English '\\text{decrease}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q25",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\frac{1}{a}\\big[\\tan^{-1}(x/a)\\big]_b^t",
+      "after": "\\dfrac{1}{a}\\left[\\tan^{-1}\\!\\left(\\dfrac{x}{a}\\right)\\right]_b^t",
+      "reason": "Replace slash fraction x/a with stacked \\dfrac{x}{a}."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q27",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "கிடைக்கும் அணிகள் முறையே சேர்ப்பு, சந்திப்பு. ",
+      "after": "கிடைக்கும் அணிகள் முறையே சேர்ப்பு (∨) மற்றும் சந்திப்பு (∧).",
+      "reason": "Trim trailing space and include Boolean symbols (∨, ∧)."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q31",
+      "field": "steps.0.en",
+      "categories": [
+        "math_derivation"
+      ],
+      "before": "In the form y+2=k(x+1)², the point (3,6) gives k=8/16.",
+      "after": "In the form y + 2 = k(x + 1)², the point (3, 6) gives k = 8/16 = 1/2.",
+      "reason": "Show explicit reduction k = 8/16 = 1/2 leading to (x+1)^2 = 2(y+2)."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q31",
+      "field": "steps.0.ta",
+      "categories": [
+        "math_derivation",
+        "semantic_equivalence"
+      ],
+      "before": "y+2=k(x+1)² என்ற வடிவில் (3,6)-ஐப் பதிலிட்டால் k=8/16.",
+      "after": "y + 2 = k(x + 1)² என்ற வடிவில் (3, 6)-ஐப் பதிலிட்டால் k = 8/16 = 1/2.",
+      "reason": "Show explicit reduction k = 8/16 = 1/2 matching EN."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q33",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology",
+        "semantic_equivalence"
+      ],
+      "before": "கொசைன் எடுக்கும்போது சமனிலைக் குறிகள் மாறும். உள்ளேயுள்ள கோணங்களுக்கு உரிய உள்ளீடுகள் −1 மற்றும் 0 இடையே அமையும்.",
+      "after": "கொசைன் எடுக்கும்போது அசமன்பாட்டுக் குறிகள் மாறும். உள்ளேயுள்ள கோணங்களுக்கு உரிய உள்ளீடுகள் −1 மற்றும் 0 இடையே அமையும்.",
+      "reason": "CRITICAL FIX: 'சமனிலைக் குறிகள்' means 'equilibrium signs', NOT 'inequality signs' ('அசமன்பாட்டுக் குறிகள்')."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q34",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "பொதுத் துணையலகு அதிகரிக்கும் திசைக்குரிய கோணங்கள் இவை. ",
+      "after": "பொதுத் துணையலகு அதிகரிக்கும் திசைக்குரிய கோணங்கள் இவை.",
+      "reason": "Trim stray trailing space."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q35",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "123^{2/3}\\approx \\tfrac{371}{15}",
+      "after": "123^{2/3}\\approx\\dfrac{371}{15}",
+      "reason": "Use display \\dfrac instead of cramped \\tfrac in final answer."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q36",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\cos y\\,dy=e^x(\\log x+1/x)\\,dx",
+      "after": "\\cos y\\,dy=e^x\\left(\\log x+\\dfrac1x\\right)dx",
+      "reason": "Replace slash fraction 1/x with stacked \\dfrac1x."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q38",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "ஒரு திசையில் முன்னுரை மெய்யாகவும் முடிவு பொய்யாகவும் தேர்ந்தெடுக்கவும்.",
+      "after": "ஒரு திசையில் முன்கூற்று மெய்யாகவும் பின்கூற்று பொய்யாகவும் தேர்ந்தெடுக்கவும்.",
+      "reason": "CRITICAL FIX: 'முன்னுரை' means 'preface/foreword'; SCERT logic term is 'முன்கூற்று' (antecedent)."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q38",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "p மெய், q பொய் எனில் முதல் உட்படுத்தல் பொய். மறுதலையில் முன்னுரை பொய் என்பதால் அது மெய்.",
+      "after": "p மெய், q பொய் எனில் முதல் உட்கிடக்கை பொய். மறுதலையில் முன்கூற்று பொய் என்பதால் அது மெய்.",
+      "reason": "Fix 'உட்படுத்தல்' -> 'உட்கிடக்கை' and 'முன்னுரை' -> 'முன்கூற்று'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q38",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "அந்த ஒதுக்கீட்டில் இரு மெய்மை மதிப்புகளும் வேறுபடுகின்றன.",
+      "after": "அந்த மெய்மை மதிப்பளிப்பில் இரு கூற்றுகளின் மெய்மை மதிப்புகளும் வேறுபடுகின்றன.",
+      "reason": "Replace literal 'ஒதுக்கீட்டில்' ('allocation') with 'மெய்மை மதிப்பளிப்பில்'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q40",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "x=1,\\quad x=c/a\\ (a\\ne0)",
+      "after": "x=1,\\quad x=\\dfrac{c}{a}\\ (a\\ne0)",
+      "reason": "Replace slash fraction c/a with stacked \\dfrac{c}{a}."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q41-a",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "z_k=2e^{i(-\\pi/6+2k\\pi/3)},\\quad k=0,1,2",
+      "after": "z_k=2e^{i\\left(-\\tfrac{\\pi}{6}+\\tfrac{2k\\pi}{3}\\right)},\\quad k=0,1,2",
+      "reason": "Replace slash fractions in exponent with clean \\tfrac."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q42-b",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "F(x)=\\begin{cases}0 & x<200\\\\(x-200)/400 & 200\\le x\\le600\\\\1 & x>600\\end{cases}",
+      "after": "F(x)=\\begin{cases}0 & x<200\\\\[4pt]\\dfrac{x-200}{400} & 200\\le x\\le600\\\\[4pt]1 & x>600\\end{cases}",
+      "reason": "Replace slash fraction (x-200)/400 with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q43-b",
+      "field": "steps.0.en",
+      "categories": [
+        "math_derivation"
+      ],
+      "before": "Both sine values for the first two principal angles are positive. Expand the cosine sum and isolate their product.",
+      "after": "Both sine values for the first two principal angles are nonnegative. Expand the cosine sum and isolate their product.",
+      "reason": "MATHEMATICAL PRECISION FIX: on [0, π], sin θ ≥ 0 (nonnegative, allowing endpoint x = ±1 where sin = 0), not strictly positive."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q43-b",
+      "field": "steps.0.ta",
+      "categories": [
+        "math_derivation",
+        "semantic_equivalence"
+      ],
+      "before": "முதல் இரு முதன்மைக் கோணங்களின் சைன் மதிப்புகளும் மிகை. கொசைன் கூட்டுத்தொகையை விரித்து அவற்றின் பெருக்கலைத் தனிமைப்படுத்துக.",
+      "after": "முதல் இரு முதன்மைக் கோணங்களின் சைன் மதிப்புகளும் குறையற்றவை. கொசைன் கூட்டுத்தொகையை விரித்து அவற்றின் பெருக்கலைத் தனிமைப்படுத்துக.",
+      "reason": "Match EN precision fix: 'குறையற்றவை' (nonnegative) instead of 'மிகை' (positive)."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q44-a",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "மாறிலியை நீக்க, x=−2-க்குரிய வரிசையை மற்ற இரு வரிசைகளிலிருந்தும் கழிக்கவும்.",
+      "after": "மாறிலியை நீக்க, x = −2-க்குரிய சமன்பாட்டை மற்ற இரு சமன்பாடுகளிலிருந்தும் கழிக்கவும்.",
+      "reason": "Use 'சமன்பாடு' instead of 'வரிசை'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q45-b",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "P(x)=x^4P(1/x)\\quad(x\\ne0)",
+      "after": "P(x)=x^4P\\!\\left(\\dfrac1x\\right)\\quad(x\\ne0)",
+      "reason": "Replace slash fraction 1/x with stacked \\dfrac1x."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q46-a",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "உட்படுத்தலை மதிப்பிடுமுன் உள் பிரிப்பின் மெய்மை மதிப்பைக் காண்க.",
+      "after": "உட்கிடக்கையை மதிப்பிடுமுன் உள் பிரிப்பின் மெய்மை மதிப்பைக் காண்க.",
+      "reason": "Use SCERT 'உட்கிடக்கை' instead of 'உட்படுத்தல்'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q46-a",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "p, q, r க்கு TTT, TTF, TFT, TFF, FTT, FTF, FFT, FFF என்ற வரிசையை எடுக்கவும். q மெய், r பொய் ஆகிய வரிசைகளில் மட்டும் உள் பிரிப்பு பொய்.",
+      "after": "p, q, r க்கு TTT, TTF, TFT, TFF, FTT, FTF, FFT, FFF என்ற நிரை வரிசையை எடுக்கவும். q மெய், r பொய் ஆகிய நிரைகளில் மட்டும் உள் பிரிப்பு பொய்.",
+      "reason": "Use SCERT 'நிரை' (row) instead of 'வரிசை'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q46-a",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "எட்டு வரிசைகளிலும் இறுதி இரு நிரல்களின் மதிப்புகள் ஒத்துள்ளன.",
+      "after": "எட்டு நிரைகளிலும் இறுதி இரு நிரல்களின் மதிப்புகள் ஒத்துள்ளன.",
+      "reason": "Use SCERT 'நிரை' (row) instead of 'வரிசை'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q46-b",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "பைசா வரை வட்டமிட்ட இருப்பு ₹10,778.84.",
+      "after": "அருகிலுள்ள காசுக்கு முழுமையாக்கப்பட்ட இருப்பு ₹10,778.84.",
+      "reason": "Replace literal 'வட்டமிட்ட' ('circled') with SCERT 'முழுமையாக்கப்பட்ட' (rounded) and 'காசு'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q47-b",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Scale areas back by ab. The larger region is the full ellipse minus the smaller segment.",
+      "after": "Scale areas back by ab to get the smaller segment A₁. The larger region A₂ is the full ellipse minus the smaller segment.",
+      "reason": "Introduce A₁ and A₂ cleanly so shared LaTeX needs no English words."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q47-b",
+      "field": "answer.ta",
+      "categories": [
+        "semantic_equivalence",
+        "tamil_terminology"
+      ],
+      "before": "பரப்பை ab ஆல் பெருக்கி மீண்டும் இயல்பளவுக்குக் கொண்டுவருக. பெரிய பகுதி முழு நீள்வட்டத்திலிருந்து சிறு துண்டைக் கழித்துக் கிடைக்கும்.",
+      "after": "பரப்பை ab-ஆல் பெருக்கி சிறு துண்டு A₁-ஐப் பெறுக. பெரிய பகுதி A₂ என்பது முழு நீள்வட்டப் பரப்பிலிருந்து சிறு துண்டைக் கழித்துக் கிடைக்கும்.",
+      "reason": "Introduce A₁ and A₂ cleanly matching EN and shared math."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q47-b",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography",
+        "tamil_terminology"
+      ],
+      "before": "\\begin{gathered}A_{\\rm small}=ab(\\pi/4-1/2)\\\\A_{\\rm large}=ab(3\\pi/4+1/2)\\end{gathered}",
+      "after": "\\begin{gathered}A_1=ab\\left(\\dfrac{\\pi}{4}-\\dfrac{1}{2}\\right)\\\\A_2=ab\\left(\\dfrac{3\\pi}{4}+\\dfrac{1}{2}\\right)\\end{gathered}",
+      "reason": "Replace slash fractions and English subscripts small/large with stacked \\dfrac and A_1, A_2."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q01",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "ஆதரவு இடைவெளியின் நீளம் மிகையாக வேண்டும். அவ்விடைவெளியில் 2x-ஐத் தொகையிட்டு மொத்த நிகழ்தகவு 1 எனப் பயன்படுத்துக. மிகை மூலம் மட்டுமே பொருந்தும்.",
+      "after": "அடர்த்தி பூச்சியமல்லாத இடைவெளியின் நீளம் மிகையாக வேண்டும். அவ்விடைவெளியில் 2x-ஐத் தொகையிட்டு மொத்த நிகழ்தகவு 1 எனப் பயன்படுத்துக. மிகை மூலம் மட்டுமே பொருந்தும்.",
+      "reason": "Replace literal 'ஆதரவு இடைவெளி' with clear mathematical phrasing."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q05",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\cos(\\pi/6)=\\dfrac{\\sqrt3}{2}",
+      "after": "\\cos\\!\\left(\\dfrac\\pi6\\right)=\\dfrac{\\sqrt3}{2}",
+      "reason": "Replace slash fraction π/6 with stacked \\dfrac\\pi6."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q11",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "நிலையான வெக்டர்களின் குறுக்குப் பெருக்கல் (−7,7,7). ஒருதளத் தன்மைக்கு (1,m,4) உடனான புள்ளிப் பெருக்கல் பூச்சியம். ",
+      "after": "நிலையான வெக்டர்களின் குறுக்குப் பெருக்கல் (−7,7,7). ஒருதளத் தன்மைக்கு (1,m,4) உடனான புள்ளிப் பெருக்கல் பூச்சியம்.",
+      "reason": "Trim stray trailing space."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q14",
+      "field": "steps.0.en",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "If I with index n denotes the moment of degree n, integration by parts gives I_n=n I_{n−1}/3 for n≥1. The boundary term is zero because the exponential decays faster than a power.",
+      "after": "If Iₙ denotes the integral of degree n, integration by parts gives Iₙ = (n/3) Iₙ₋₁ for n ≥ 1. The boundary term is zero because the exponential decays faster than a power.",
+      "reason": "Use Unicode subscripts in prose instead of raw ASCII underscores."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q14",
+      "field": "steps.0.ta",
+      "categories": [
+        "euclid_typography",
+        "tamil_grammar"
+      ],
+      "before": "n-ஆம் படித் தொகையீட்டை I_n என்க. n≥1 இல் பகுதித் தொகையீட்டால் I_n=n I_{n−1}/3. அடுக்குக்குறிச் சார்பு அடுக்கைவிட வேகமாகக் குறைவதால் எல்லை உறுப்பு பூச்சியம்.",
+      "after": "n-ஆம் படித் தொகையீட்டை Iₙ என்க. n ≥ 1 எனில் பகுதித் தொகையீட்டால் Iₙ = (n/3) Iₙ₋₁. அடுக்குக்குறிச் சார்பு அடுக்கைவிட வேகமாகக் குறைவதால் எல்லை உறுப்பு பூச்சியம்.",
+      "reason": "Use Unicode subscripts matching EN."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q14",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "I_2=\\tfrac2{27}",
+      "after": "I_2=\\dfrac{2}{27}",
+      "reason": "Use display \\dfrac in final answer."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q17",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "1/2\\notin\\mathbb N,\\quad1-2\\notin\\mathbb N",
+      "after": "\\dfrac12\\notin\\mathbb N,\\quad 1-2\\notin\\mathbb N",
+      "reason": "Replace slash fraction 1/2 with stacked \\dfrac12."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q18",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "ஒவ்வொரு இணைக்காரணியின் அணிக்கோவையிலும் உள்ள வரிசைகளை எண்ணுக.",
+      "after": "ஒவ்வொரு இணைக்காரணியின் அணிக்கோவையிலும் உள்ள நிரைகளை எண்ணுக.",
+      "reason": "Use SCERT 'நிரை' (row) instead of 'வரிசை' (order)."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q18",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "தவறான கூற்று அ. சரியான அடுக்கு n−1.",
+      "after": "விடை (அ) தவறான கூற்று. சரியான அடுக்கு n−1.",
+      "reason": "Standardize MCQ option format 'விடை (அ)'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q18",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": " \\operatorname{adj}(\\lambda A)=\\lambda^{n-1}\\operatorname{adj}(A)",
+      "after": "\\operatorname{adj}(\\lambda A)=\\lambda^{n-1}\\operatorname{adj}(A)",
+      "reason": "Trim stray leading space in LaTeX."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q23",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": " \\tan(\\pi/3)=\\sqrt3",
+      "after": "\\tan\\!\\left(\\dfrac\\pi3\\right)=\\sqrt3",
+      "reason": "Trim stray leading space and replace slash fraction π/3 with stacked \\dfrac\\pi3."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q27",
+      "field": "steps.2.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "y=−1, y=1 என்ற மாறாத கிளைகளும் சமன்பாட்டை நிறைவு செய்கின்றன. உட்பகுதிக் கிளை இவற்றில் ஒரு மதிப்பை அடையும்போது அதன் வகைக்கெழு பூச்சியத்தை அணுகுகிறது. எனவே அங்கு மாறாத கிளையுடன் மென்மையாக இணைக்கலாம்.",
+      "after": "y = −1, y = 1 என்ற மாறிலிக் கிளைகளும் சமன்பாட்டை நிறைவு செய்கின்றன. உட்பகுதிக் கிளை இவற்றில் ஒரு மதிப்பை அடையும்போது அதன் வகைக்கெழு பூச்சியத்தை அணுகுகிறது. எனவே அங்கு மாறிலிக் கிளையுடன் தொடர்ச்சியாகவும் வகையிடத்தக்கதாகவும் இணைக்கலாம்.",
+      "reason": "Replace literal 'மென்மையாக' ('softly') with mathematical 'தொடர்ச்சியாகவும் வகையிடத்தக்கதாகவும்'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q27",
+      "field": "steps.2.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "\\frac{dy}{dx}\\longrightarrow0\\quad\\text{as }y\\longrightarrow\\pm1,\\ \\lvert x\\rvert<1",
+      "after": "y\\longrightarrow\\pm1\\implies\\dfrac{dy}{dx}\\longrightarrow0\\quad(|x|<1)",
+      "reason": "Remove English '\\text{as }' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q31",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "முதல் மூன்று வரிசைகளின் அணிக்கோவையைக் காண்க.",
+      "after": "முதல் மூன்று நிரைகளின் அணிக்கோவையைக் காண்க.",
+      "reason": "Use SCERT 'நிரை' (row) instead of 'வரிசை' (order)."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q34",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "மற்ற மூலங்கள் அரையும் மூன்றும்.",
+      "after": "மற்ற மூலங்கள் 1/2 மற்றும் 3.",
+      "reason": "Replace colloquial 'அரையும் மூன்றும்' with clear textbook Tamil '1/2 மற்றும் 3'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q34",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "x=\\tfrac12,\\quad x=3",
+      "after": "x=\\dfrac12,\\quad x=3",
+      "reason": "Use display \\dfrac in final answer."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q36",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\frac{2-3/x^2}{1-5/x+3/x^2}\\longrightarrow\\frac21",
+      "after": "\\dfrac{2-\\tfrac{3}{x^2}}{1-\\tfrac{5}{x}+\\tfrac{3}{x^2}}\\longrightarrow\\dfrac21",
+      "reason": "Replace slash fractions 3/x^2 and 5/x with stacked fractions."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q39",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "The operation is closed on the reals and the requested value is minus 88/15.",
+      "after": "The operation is closed on the reals and the requested value is −88/15.",
+      "reason": "Use '−88/15' matching Tamil numeric notation cleanly."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q39",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "3*(-\\tfrac7{15})=-\\tfrac{88}{15}",
+      "after": "3*\\left(-\\dfrac{7}{15}\\right)=-\\dfrac{88}{15}",
+      "reason": "Use display \\dfrac in final answer."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q41-a",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "மூன்றாவது கெழு வரிசையை முதல் இரண்டுடன் ஒப்பிடுக.",
+      "after": "மூன்றாம் கெழு நிரையை முதல் இரு நிரைகளுடன் ஒப்பிடுக.",
+      "reason": "Use SCERT 'நிரை' (row) instead of 'வரிசை'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q41-a",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "மூன்றாம் வரிசை, முதல் வரிசையின் இரு மடங்கும் இரண்டாம் வரிசையும் சேர்ந்தது. வலப்பக்க மாறிலிகளும் அதே சார்பைப் பின்பற்றுகின்றன. முதல் இரு வரிசைகள் சார்பற்றவை.",
+      "after": "மூன்றாம் நிரை, முதல் நிரையின் இரு மடங்கும் இரண்டாம் நிரையும் சேர்ந்தது. வலப்பக்க மாறிலிகளும் அதே சார்பைப் பின்பற்றுகின்றன. முதல் இரு நிரைகள் சார்பற்றவை.",
+      "reason": "Use SCERT 'நிரை' (row) instead of 'வரிசை'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q43-b",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(\\cot^{-1}1,\\sin^{-1}(-\\sqrt3/2),\\sec^{-1}(-\\sqrt2))=(\\pi/4,-\\pi/3,3\\pi/4)",
+      "after": "\\left(\\cot^{-1}1,\\;\\sin^{-1}\\!\\left(-\\dfrac{\\sqrt3}{2}\\right),\\;\\sec^{-1}(-\\sqrt2)\\right)=\\left(\\dfrac{\\pi}{4},\\;-\\dfrac{\\pi}{3},\\;\\dfrac{3\\pi}{4}\\right)",
+      "reason": "Replace all slash fractions with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q45-b",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": " \\tan\\theta=\\frac{2-\\tfrac12}{1+2(\\tfrac12)}=\\tfrac34",
+      "after": "\\tan\\theta=\\dfrac{2-\\tfrac12}{1+2\\left(\\tfrac12\\right)}=\\dfrac34",
+      "reason": "Trim stray leading space and use display \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q45-b",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\theta=\\tan^{-1}(\\tfrac34)",
+      "after": "\\theta=\\tan^{-1}\\!\\left(\\dfrac34\\right)",
+      "reason": "Use display \\dfrac in final answer."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q46-a",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "பகுதி (i)-க்கு 3-இல் பரவல் சார்பு அரை. தொடர்ச்சியால் முனைப்புள்ளியில் நிகழ்தகவு பூச்சியம்.",
+      "after": "பகுதி (i)-க்கு 3-இல் குவிவுப் பரவல் சார்பின் மதிப்பு 1/2. தொடர்ச்சியால் முனைப்புள்ளியில் நிகழ்தகவு பூச்சியம்.",
+      "reason": "Replace colloquial 'அரை' with '1/2' and full SCERT term 'குவிவுப் பரவல் சார்பு'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q47-a",
+      "field": "answer.en",
+      "categories": [
+        "source_exception_clarity"
+      ],
+      "before": "The two orderings of the inverse tangents differ by the sign of the arbitrary constant.",
+      "after": "Differentiation confirms the inverse-tangent form (the first Tamil printed line omits the −1 exponent on tan y). The two orderings of the inverse tangents differ only by the sign of the arbitrary constant.",
+      "reason": "Document the Tamil-edition printing discrepancy clearly for students in EN."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q47-a",
+      "field": "answer.ta",
+      "categories": [
+        "source_exception_clarity",
+        "tamil_terminology"
+      ],
+      "before": "நேர்மாறு டேன்ஜென்ட் உறுப்புகளின் இரு வரிசைகளிலும் தன்னிச்சை மாறிலியின் குறி மட்டும் மாறும்.",
+      "after": "வகையிட்டுச் சரிபார்த்தால் நேர்மாறு டேன்ஜென்ட் வடிவமே சரியானது என உறுதிப்படுகிறது (தமிழ் வினாத்தாளின் முதல் அச்சு வடிவில் tan y-இல் −1 அடுக்கு விடுபட்டுள்ளது). இரு வரிசைகளிலும் தன்னிச்சை மாறிலியின் குறி மட்டும் மாறும்.",
+      "reason": "Document the Tamil-edition printing discrepancy clearly for students in TA."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q47-b",
+      "field": "hint.ta",
+      "categories": [
+        "hint_quality",
+        "tamil_terminology"
+      ],
+      "before": "உள் உட்படுத்தலையும் சேர்க்கையையும் ஒரே வரிசை முறையில் பின்தொடரவும்.",
+      "after": "உள் உட்கிடக்கையையும் இணைப்பையும் ஒரே நிரை வரிசையில் பின்தொடரவும்.",
+      "reason": "Use SCERT terms 'உட்கிடக்கை', 'இணைப்பு', 'நிரை'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q47-b",
+      "field": "steps.0.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "p, q, r க்கு TTT, TTF, TFT, TFF, FTT, FTF, FFT, FFF என்ற வரிசையைப் பயன்படுத்துக. இரு இடைநிலை நிரல்களையும் கணக்கிடுக.",
+      "after": "p, q, r க்கு TTT, TTF, TFT, TFF, FTT, FTF, FFT, FFF என்ற நிரை வரிசையைப் பயன்படுத்துக. இரு இடைநிலை நிரல்களையும் கணக்கிடுக.",
+      "reason": "Use SCERT 'நிரை' (row)."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q47-b",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_terminology"
+      ],
+      "before": "எட்டு வரிசைகளிலும் இரு முழுக் கோவைகளின் மெய்மை மதிப்புகளும் ஒத்துள்ளன.",
+      "after": "எட்டு நிரைகளிலும் இரு முழுக் கோவைகளின் மெய்மை மதிப்புகளும் ஒத்துள்ளன.",
+      "reason": "Use SCERT 'நிரை' (row) instead of 'வரிசை'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q09",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option C, attained at x=3.",
+      "after": "Option (c), attained at x=3.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q09",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை இ, x=3 இல் கிடைக்கும்.",
+      "after": "விடை (இ), x=3 இல் கிடைக்கும்.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q11",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option D.",
+      "after": "Option (d).",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q11",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை ஈ.",
+      "after": "விடை (ஈ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q13",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option D, including y=0 when C=0.",
+      "after": "Option (d), including y=0 when C=0.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q13",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை ஈ. C=0 எனில் y=0 என்பதும் அடங்கும்.",
+      "after": "விடை (ஈ). C=0 எனில் y=0 என்பதும் அடங்கும்.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q14",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option C.",
+      "after": "Option (c).",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q14",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை இ.",
+      "after": "விடை (இ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q16",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option A.",
+      "after": "Option (a).",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q16",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை அ.",
+      "after": "விடை (அ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q17",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option A, multiplication.",
+      "after": "Option (a), multiplication.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q17",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை அ, பெருக்கல்.",
+      "after": "விடை (அ), பெருக்கல்.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q18",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option A is the incorrect statement. The correct exponent is n−1.",
+      "after": "Option (a) is the incorrect statement. The correct exponent is n−1.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q19",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option C.",
+      "after": "Option (c).",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q19",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை இ.",
+      "after": "விடை (இ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q20",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option B. The chord length is 24.",
+      "after": "Option (b). The chord length is 24.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q20",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை ஆ. செவ்வகல நீளம் 24.",
+      "after": "விடை (ஆ). செவ்வகல நீளம் 24.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q01",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option B, full rank.",
+      "after": "Option (b), full rank.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q01",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை ஆ, முழுத் தரம்.",
+      "after": "விடை (ஆ), முழுத் தரம்.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q02",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option D, one unit.",
+      "after": "Option (d), one unit.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q02",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை ஈ, ஓர் அலகு.",
+      "after": "விடை (ஈ), ஓர் அலகு.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q03",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option B, both endpoints included.",
+      "after": "Option (b), both endpoints included.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q03",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை ஆ, இரு முனைகளும் அடங்கும்.",
+      "after": "விடை (ஆ), இரு முனைகளும் அடங்கும்.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q04",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option A, including the zero solution.",
+      "after": "Option (a), including the zero solution.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q04",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை அ, பூச்சியத் தீர்வும் அடங்கும்.",
+      "after": "விடை (அ), பூச்சியத் தீர்வும் அடங்கும்.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q05",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option A if the intended count is the maximum.",
+      "after": "Option (a) if the intended count is the maximum.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q05",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "அதிகபட்ச எண்ணிக்கை எனப் பொருள் கொண்டால் விடை அ.",
+      "after": "அதிகபட்ச எண்ணிக்கை எனப் பொருள் கொண்டால் விடை (அ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q06",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option C, zero.",
+      "after": "Option (c), zero.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q06",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை இ, பூச்சியம்.",
+      "after": "விடை (இ), பூச்சியம்.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q09",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option A, the value at x=1.",
+      "after": "Option (a), the value at x=1.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q09",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை அ, x=1-இல் கிடைக்கும் மதிப்பு.",
+      "after": "விடை (அ), x=1-இல் கிடைக்கும் மதிப்பு.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q10",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option D, the integers.",
+      "after": "Option (d), the integers.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q10",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை ஈ, முழுக்கள்.",
+      "after": "விடை (ஈ), முழுக்கள்.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q12",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option A, a right angle.",
+      "after": "Option (a), a right angle.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q12",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை அ, செங்கோணம்.",
+      "after": "விடை (அ), செங்கோணம்.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q13",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option C under the identity interpretation.",
+      "after": "Option (c) under the identity interpretation.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q13",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "முற்றொருமை எனக் கொண்டால் விடை இ. ",
+      "after": "முற்றொருமை எனக் கொண்டால் விடை (இ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q14",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option C, the sum is two.",
+      "after": "Option (c), the sum is two.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q14",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை இ, கூட்டுத்தொகை இரண்டு.",
+      "after": "விடை (இ), கூட்டுத்தொகை இரண்டு.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q15",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option B wherever the quotient is defined.",
+      "after": "Option (b) wherever the quotient is defined.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q15",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "பின்னம் வரையறுக்கப்பட்ட இடங்களில் விடை ஆ.",
+      "after": "பின்னம் வரையறுக்கப்பட்ட இடங்களில் விடை (ஆ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q16",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை ஈ, x ஆயத்தொலை −4.",
+      "after": "விடை (ஈ), x ஆயத்தொலை −4.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q17",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option B, the natural logarithm of two.",
+      "after": "Option (b), the natural logarithm of two.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q17",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை ஆ, இரண்டின் இயல் மடக்கை.",
+      "after": "விடை (ஆ), இரண்டின் இயல் மடக்கை.",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q18",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option D counting multiplicity.",
+      "after": "Option (d) counting multiplicity.",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q18",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar",
+        "tamil_terminology"
+      ],
+      "before": "மடங்குடன் எண்ணினால் விடை ஈ. ",
+      "after": "மீள் எண்ணிக்கையுடன் எண்ணினால் விடை (ஈ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q19",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "Option A.",
+      "after": "Option (a).",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q19",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "விடை அ. ",
+      "after": "விடை (அ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q20",
+      "field": "answer.en",
+      "categories": [
+        "semantic_equivalence"
+      ],
+      "before": "The vertices (±a/√2,±b/√2) attain the bound. Option B.",
+      "after": "The vertices (±a/√2,±b/√2) attain the bound. Option (b).",
+      "reason": "Standardize MCQ option notation to 'Option (a)/(b)/(c)/(d)'."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q20",
+      "field": "answer.ta",
+      "categories": [
+        "tamil_grammar"
+      ],
+      "before": "(±a/√2,±b/√2) முனைகளில் இவ்வரம்பு எட்டப்படுகிறது. விடை ஆ.",
+      "after": "(±a/√2,±b/√2) முனைகளில் இவ்வரம்பு எட்டப்படுகிறது. விடை (ஆ).",
+      "reason": "Standardize MCQ option notation to 'விடை (அ)/(ஆ)/(இ)/(ஈ)' and trim whitespace."
+    }
+  ]
+}

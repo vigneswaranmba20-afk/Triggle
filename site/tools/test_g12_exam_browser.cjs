@@ -29,6 +29,8 @@ async function fits(page, label) {
 async function checkPublic(base, browser) {
   const context = await browser.newContext();
   const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', error => errors.push(error.message));
   const loaded = [];
   page.on('request', request => {
     if (request.url().includes('/g12/')) loaded.push(new URL(request.url()).pathname);
@@ -49,20 +51,26 @@ async function checkPublic(base, browser) {
       paper.records.map(record => record.id));
     assert.equal(await page.locator('.ep-paper-detail a.ep-primary').getAttribute('href'),
       paper.officialSource.pdfUrlWithPage);
-    assert.match(await page.locator('main').innerText(), /54 selectable questions/);
+    assert.match(await page.locator('main').innerText(), /54 selectable questions · \d+ tasks · 54 worked answers/);
   }
 
+  // Verify exact textbook mapping, collapsed-by-default hint, honest AI-validated note, reveal, language switch, filters and resume
   await page.goto(route(base, { view: 'chapters', chapter: '3', marks: '3', year: '2026' }));
   await page.locator('.ep-question-link').first().waitFor();
   const exact = page.locator('[data-exam-id="tn-dge-g12-2026-mar-maths-q32"]');
   await exact.click();
   await page.locator('.ep-lesson').waitFor();
-  assert.match(await page.locator('.ep-lesson').innerText(), /pending review/);
-  assert.equal(await page.locator('#epReveal').count(), 0, 'Editorial drafts must never appear in public data');
+  assert.match(await page.locator('.ep-lesson').innerText(), /AI-validated; human teacher review ongoing/);
+  assert.doesNotMatch(await page.locator('.ep-lesson').innerText(), /Local review draft/);
+  assert.equal(await page.locator('.ep-hint[open]').count(), 0, 'Hints must remain collapsed by default');
+  assert.equal(await page.locator('#epReveal').count(), 1, 'Cleared public solution must expose reveal button');
+  await page.locator('#epReveal').click();
+  await page.locator('#epSolution .katex').first().waitFor();
   assert.match(await page.getByRole('link', { name: 'Open textbook question' }).getAttribute('href'),
     /#g12-ch3-ex3\.5-q6$/);
   await page.locator('#epLangTa').click();
   assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
+  assert.match(await page.locator('.ep-lesson').innerText(), /செயற்கை நுண்ணறிவு சரிபார்ப்பு முடிந்தது/);
   await page.locator('#epCrumbs a').last().click();
   await exact.waitFor();
   assert.equal(new URL(page.url()).searchParams.get('year'), '2026');
@@ -72,14 +80,13 @@ async function checkPublic(base, browser) {
   await page.locator('[data-question-id="tn-dge-g12-2026-mar-maths-q32"]').waitFor();
   await page.goto(route(base, { chapter: '13', view: 'chapters' }));
   await page.getByText('This examination link is unavailable.').first().waitFor();
-  await context.close();
-}
 
-async function checkDraft(base, browser) {
-  const context = await browser.newContext();
-  const page = await context.newPage();
-  const errors = [];
-  page.on('pageerror', error => errors.push(error.message));
+  // Verify conditional qualification banner on a conditional source-exception record
+  await page.goto(route(base, { lang: 'en', question: 'tn-dge-g12-2024-mar-maths-q31', answer: '1' }));
+  await page.locator('#epSolution .katex').first().waitFor();
+  assert.match(await page.locator('.ep-lesson').innerText(), /requires an assumption or a conditional answer/);
+
+  // Responsive checks across all 6 widths at 100% and 200% text scaling in EN & TA
   for (const width of widths) {
     await page.setViewportSize({ width, height: 850 });
     for (const lang of ['en', 'ta']) {
@@ -90,10 +97,12 @@ async function checkDraft(base, browser) {
       await page.goto(route(base, { lang, question: 'tn-dge-g12-2026-mar-maths-q41-a', answer: '1' }));
       await page.locator('#epSolution .katex').first().waitFor();
       await fits(page, `matrix ${lang} ${width}`);
-      await page.addStyleTag({content: 'html { font-size: 200% !important; }'});
+      await page.addStyleTag({ content: 'html { font-size: 200% !important; }' });
       await fits(page, `matrix ${lang} ${width} at 200%`);
     }
   }
+
+  // Full bilingual sweep of all 270 published worked solutions at 390px
   await page.setViewportSize({ width: 390, height: 850 });
   for (const lang of ['en', 'ta']) {
     for (const [id, record] of Object.entries(working)) {
@@ -107,23 +116,31 @@ async function checkDraft(base, browser) {
       await fits(page, `solution ${id} ${lang} at 390px`);
     }
   }
+
+  // DiagramGuard mobile checks for all 7 original published SVG figures (covering 8 records) at 320px & 200%
   await page.setViewportSize({ width: 320, height: 850 });
-  const areaFigures = [
+  const figures = [
+    ['tn-dge-g12-2026-mar-maths-q43-b', /logarithm rises/, /மடக்கை வளைவரை/],
     ['tn-dge-g12-2025-mar-maths-q42-b', /shaded region/, /இட எல்லை/],
     ['tn-dge-g12-2022-may-maths-q46-b', /left triangle/, /இடது முக்கோணத்தின்/],
     ['tn-dge-g12-2023-mar-maths-q47-b', /quarter-circle arc/, /கால் வட்ட வில்/],
+    ['tn-dge-g12-2024-mar-maths-q46-a', /first quadrant shaded/, /முதல் காற்பகுதி/],
+    ['tn-dge-g12-2024-mar-maths-q01', /latus rectum x = 1/, /செவ்வகலத்திற்கும்/],
+    ['tn-dge-g12-2025-mar-maths-q47-a', /similar triangles/, /ஒத்த முக்கோணங்களால்/],
   ];
-  for (const [question, en, ta] of areaFigures) {
+  for (const [question, en, ta] of figures) {
     for (const lang of ['en', 'ta']) {
       await page.goto(route(base, { lang, question, answer: '1' }));
       await page.locator('.ep-figure summary').click();
       await page.waitForFunction(() => document.querySelector('.ep-figure img')?.naturalWidth > 0);
       assert.match(await page.locator('.ep-figure img').getAttribute('alt'), lang === 'ta' ? ta : en);
       await fits(page, `${question} diagram ${lang} at 320px`);
-      await page.addStyleTag({content: 'html { font-size: 200% !important; }'});
+      await page.addStyleTag({ content: 'html { font-size: 200% !important; }' });
       await fits(page, `${question} diagram ${lang} at 200%`);
     }
   }
+
+  // State persistence, offline in-session navigation, and retry recovery
   await page.setViewportSize({ width: 390, height: 850 });
   await page.goto(route(base, { question: 'tn-dge-g12-2026-mar-maths-q43-b' }));
   const reveal = page.locator('#epReveal');
@@ -131,12 +148,11 @@ async function checkDraft(base, browser) {
   assert.equal(await reveal.getAttribute('aria-expanded'), 'true');
   await page.locator('.ep-figure summary').click();
   await page.locator('.ep-figure img').waitFor();
-  await page.waitForFunction(() => document.querySelector('.ep-figure img').naturalWidth > 0);
+  await page.waitForFunction(() => document.querySelector('.ep-figure img')?.naturalWidth > 0);
   await page.locator('#epLangTa').click();
   assert.equal(await reveal.getAttribute('aria-expanded'), 'true');
   assert.equal(await page.locator('.ep-figure[open]').count(), 1);
-  const alt = await page.locator('.ep-figure img').getAttribute('alt');
-  assert.match(alt, /மடக்கை/);
+  assert.match(await page.locator('.ep-figure img').getAttribute('alt'), /மடக்கை/);
   await page.reload();
   await page.locator('#epSolution').waitFor();
   assert.equal(await reveal.getAttribute('aria-expanded'), 'true');
@@ -163,27 +179,46 @@ async function checkDraft(base, browser) {
   await context.close();
 }
 
+async function checkHeldSafeguard(base, browser) {
+  const context = await browser.newContext();
+  const page = await context.newPage();
+  await page.goto(route(base, { question: 'tn-dge-g12-2026-mar-maths-q01' }));
+  await page.locator('.ep-lesson').waitFor();
+  assert.match(await page.locator('.ep-lesson').innerText(), /pending review/);
+  assert.equal(await page.locator('#epReveal').count(), 0, 'Held or un-cleared records must never expose worked answers');
+  await context.close();
+}
+
 (async () => {
-  const tmp = await fs.mkdtemp(path.join(os.tmpdir(), 'triggle-exam-v3-'));
+  const tmp = await fs.mkdtemp(path.join(os.tmpdir(), 'triggle-exam-v31-'));
   const publicServer = await server(source);
-  let draftServer;
+  let heldServer;
   let browser;
   try {
-    // Assemble only the needed site paths. Never write draft data into site/.
     for (const entry of ['assets', 'icons']) {
       await fs.symlink(path.join(source, entry), path.join(tmp, entry), 'dir');
     }
     await fs.cp(path.join(source, 'exam-papers'), path.join(tmp, 'exam-papers'), { recursive: true });
+    // Build a temporary site where Q01 is held to confirm the per-record clearance safeguard in the UI.
+    const ledger = JSON.parse(await fs.readFile(path.join(repo, 'docs/exam-intelligence/v3-1/PUBLICATION_CLEARANCE_LEDGER.json'), 'utf8'));
+    ledger.records['tn-dge-g12-2026-mar-maths-q01'].releaseStatus = 'held';
+    const heldLedger = path.join(tmp, 'held-clearance.json');
+    await fs.writeFile(heldLedger, JSON.stringify(ledger));
     execFileSync('python3', [path.join(repo, 'docs/exam-intelligence/v3/build_catalogue.py'),
-      '--preview-output', path.join(tmp, 'exam-papers/g12')], { cwd: repo });
-    draftServer = await server(tmp);
-    browser = await chromium.launch({ ...launchOptions(), channel: 'chromium' });
+      '--clearance', heldLedger, '--preview-output', path.join(tmp, 'unused-preview')], { cwd: repo });
+    // Build actual public-mode held copy via python snippet targeting tmp/exam-papers/g12
+    execFileSync('python3', ['-c',
+      `import sys; from pathlib import Path; sys.path.insert(0, ${JSON.stringify(path.join(repo, 'docs/exam-intelligence/v3'))}); ` +
+      `from build_catalogue import build; build(Path(${JSON.stringify(path.join(tmp, 'exam-papers/g12'))}), preview=False, check=False, clearance_path=Path(${JSON.stringify(heldLedger)}))`],
+      { cwd: repo });
+    heldServer = await server(tmp);
+    browser = await chromium.launch({ ...launchOptions(), ...(process.env.CHROMIUM_PATH ? {} : { channel: 'chromium' }) });
     await checkPublic(publicServer.base + '/' + exam, browser);
-    await checkDraft(draftServer.base + '/' + exam, browser);
-    console.log(`PASS five public Grade 12 papers, 12 chapters, private draft maths (${Object.keys(working).length} × 2), 6 widths at 200%, filters, progress, figures and retry`);
+    await checkHeldSafeguard(heldServer.base + '/' + exam, browser);
+    console.log(`PASS five public Grade 12 papers, 12 chapters, cleared public maths (${Object.keys(working).length} × 2), 7 original figures, 6 widths at 200%, clearance hold guard, filters, progress and retry`);
   } finally {
     if (browser) await browser.close();
-    if (draftServer) await draftServer.close();
+    if (heldServer) await heldServer.close();
     await publicServer.close();
     await fs.rm(tmp, { recursive: true, force: true });
   }
