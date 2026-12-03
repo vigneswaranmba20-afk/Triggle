@@ -8,6 +8,7 @@ import sympy as s
 from sympy import Matrix as M
 from build import content, REPO
 from content import matrix
+from edition2025.mcq import EX18
 from edition2025.systems import SYSTEMS
 from trace_exact_rows import reduced_rows
 
@@ -231,6 +232,12 @@ def check_mcq():
         opts=row(8,str(n))['options'];found=[i+1 for i,o in enumerate(opts) if value_matrix(o['math'][0])[0]==expected]
         assert found==row(8,str(n))['correct'];passed_item(8,n)
     option(1,str([n for n in (3,4,2,5) if (n-1)**2==9][0]))
+    for order in (2,3,4,5):
+        identity=s.eye(order)
+        assert adj(adj(identity)).det()==identity.det()**9
+    for key,source in EX18['questions'].items():
+        assert row(8,key)['prompt']==source['prompt']
+        assert row(8,key)['pages']=={'en':source['enPage'],'ta':source['taPage']}
     # Invertible A commuting with its transpose implies (A^-1 A^T)(A(A^T)^-1)=I.
     P=s.MatrixSymbol('P',3,3);assert s.simplify(P**-1*P*P.T*(P.T)**-1)==s.Identity(3);option(2,'I_3')
     A3=M([[3,5],[1,2]]);assert adj(adj(A3)).det()/(3*A3).det()==s.Rational(1,9);option(3,r'\frac19')

@@ -241,6 +241,8 @@ main[data-route^="workshop/"] > .workshop-title{font-size:clamp(1.02rem,3.6vw,1.
 .question-figure{margin:.8rem auto;text-align:center;max-width:22rem}
 .question-figure img{display:block;width:100%;height:auto;aspect-ratio:320/264}
 .question-figure figcaption .formula .katex-display,.question-figure figcaption .formula .katex-display>.katex{text-align:center}
+.solution-figure{padding:.35rem .65rem;margin:.65rem 0 0}
+.solution-figure summary{line-height:44px}
 details .step+.step{border-top:1px solid var(--bond-tint);margin-top:.55rem;padding-top:.5rem}
 .answer{background:var(--surface-correct);border-inline-start:3px solid var(--text-correct);border-color:#BEDFD2}
 .answer h2{display:flex;align-items:center;gap:.4rem;color:var(--text-correct);margin-bottom:.34rem}

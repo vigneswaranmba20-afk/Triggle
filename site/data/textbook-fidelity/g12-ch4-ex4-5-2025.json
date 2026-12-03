@@ -203,7 +203,8 @@
             "\\tan^{-1}\\dfrac xy-\\tan^{-1}\\dfrac{x-y}{x+y}"
           ]
         }
-      ]
+      ],
+      "sourceDiscrepancy": "Both printed keys give only pi/4. The principal-branch result is pi/4 when y(x+y) is positive and -3pi/4 when it is negative. The expression requires y and x+y to be nonzero."
     },
     "9-i": {
       "enPage": 166,

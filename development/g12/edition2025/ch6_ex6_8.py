@@ -50,7 +50,7 @@ def records():
               r'\lambda=-2\ \Rightarrow\ \mathbf n=(0,1,1)',
               r'\lambda=2\ \Rightarrow\ \mathbf n=(0,1,-1)'),
         ],[
-            b(r'Both parameter values are nonzero and each pair of directions is independent. Substituting the shared base point of the first line, «(1,-1,0)», fixes the constant for either normal.',
+            b(r'Both parameter values are nonzero and each pair of directions is independent. Substitute the base point of the first line, «(1,-1,0)», to find the constant for either normal.',
               r'இரு துணையலகு மதிப்புகளும் பூச்சியமற்றவை. ஒவ்வொரு திசைச் சோடியும் சார்பற்றது. முதல் கோட்டின் அடிப்புள்ளி «(1,-1,0)»-ஐப் பிரதியிட்டால் ஒவ்வொரு செங்குத்துக்கும் உரிய மாறிலி கிடைக்கும்.'),
         ],b('The two parameter values give these planes.','இரு துணையலகு மதிப்புகளுக்குரிய தளங்கள்',
              r'\lambda=-2:\quad y+z+1=0',r'\lambda=2:\quad y-z+1=0')),

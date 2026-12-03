@@ -49,7 +49,9 @@ def run(build):
                         route=f'g12-ch9-ex{exercise}-q{key}'
                         page.evaluate('(route) => location.hash = route',route)
                         expect(page.locator('main')).to_have_attribute('data-route',route)
-                        if page.locator('#deep').get_attribute('open') is None:
+                        if exercise == '9.9':
+                            expect(page.locator('.prompt .question-figure img')).to_be_visible()
+                        elif page.locator('#deep').get_attribute('open') is None:
                             page.locator('#deep summary').tap()
                         figure=page.locator('.question-figure img')
                         expect(figure).to_be_visible()

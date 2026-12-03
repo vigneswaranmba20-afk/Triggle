@@ -67,7 +67,7 @@ def run(build, shots):
                 for r in rows:
                     p.evaluate('(id) => location.hash = id', r['id'])
                     p.wait_for_function('(id) => document.querySelector("main").dataset.route === id', arg=r['id'])
-                    p.locator('details').evaluate('d => d.open = true')
+                    p.locator('#deep').evaluate('d => d.open = true')
                     assert p.locator('.answer').inner_text().strip(), r['id']
                     assert p.locator('.katex-error').count() == 0, r['id']
                     assert p.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (lang, r['id'])
@@ -113,7 +113,7 @@ def run(build, shots):
                         p.wait_for_function('(id) => document.querySelector("main").dataset.route === id', arg=rid)
                         p.locator('#main h1').wait_for()
                         if rid.startswith('g12'):
-                            p.locator('details').evaluate('d => d.open = true')
+                            p.locator('#deep').evaluate('d => d.open = true')
                         check_layout(p)
                         if (w, lang, rid) in [
                             (390, 'en', 'chapter-2'),
@@ -128,6 +128,63 @@ def run(build, shots):
                             p.evaluate('document.fonts.ready')
                             p.screenshot(path=shots / f'{lang}-{w}-{rid}.png')
                 print('PASS viewport', w, h, flush=True)
+
+            for w in (320, 390, 412, 1280):
+                p.set_viewport_size({'width': w, 'height': 844})
+                for lang in ('en', 'ta'):
+                    for route, endpoint in (
+                        ('g12-ch2-ex2.2-q2-i', 'C'), ('g12-ch2-ex2.2-q2-ii', 'E'),
+                        ('g12-ch2-ex2.9-q3', '(1, 1)'),
+                    ):
+                        p.goto(f'{url}?lang={lang}#{route}')
+                        expect(p.locator('main')).to_have_attribute('data-route', route)
+                        expect(p.locator('html')).to_have_attribute('lang', lang)
+                        control = p.locator('.solution-figure summary')
+                        expect(control).to_have_text('Figure' if lang == 'en' else 'படம்')
+                        plot = p.locator('.solution-figure img')
+                        expect(plot).to_be_hidden()
+                        control.focus()
+                        control.press('Enter')
+                        expect(plot).to_be_visible()
+                        assert plot.evaluate('img => img.complete && img.naturalWidth > 0')
+                        assert endpoint in plot.get_attribute('alt')
+                        assert p.locator('.answer .katex-mathml').count()
+                        check_layout(p)
+                        if w == 390:
+                            p.evaluate('document.fonts.ready')
+                            p.screenshot(path=shots / f'{lang}-{w}-{route}.png', full_page=True)
+                        control.press('Space')
+                        expect(plot).to_be_hidden()
+                    route = 'g12-ch2-ex2.2-q3'
+                    p.goto(f'{url}?lang={lang}#{route}')
+                    expect(p.locator('main')).to_have_attribute('data-route', route)
+                    expect(p.locator('.solution-figure')).to_have_count(0)
+            print('PASS Argand plots, bilingual figure controls and keyboard access at four widths', flush=True)
+
+            p.set_viewport_size({'width': 320, 'height': 740})
+            for lang in ('en', 'ta'):
+                for scene, values, expected_tex in (
+                    (1, ('4', '4', '4', '4'), '8 + 8i'),
+                    (2, ('-2', '2'), r'(-2)^2 + (2)^2'),
+                    (3, ('-3', '2'), r'(-3)^2 + (2)^2'),
+                    (8, ('2',), r'\sqrt[2]{27}'),
+                ):
+                    route = f'complex-lab-{scene}'
+                    p.goto(f'{url}?lang={lang}#{route}')
+                    expect(p.locator('main')).to_have_attribute('data-route', route)
+                    if scene == 8:
+                        p.locator('.cx-presets button').nth(1).tap()
+                    for control, value in zip(p.locator('.cx-controls input').all(), values, strict=True):
+                        control.fill(value)
+                    assert any(expected_tex in tex for tex in p.locator('.lab-output annotation').all_text_contents()), route
+                    assert p.locator('.cx-svg circle').evaluate_all('''circles => circles.every(c => {
+                        const [x, y, r] = ['cx', 'cy', 'r'].map(attr => Number(c.getAttribute(attr)));
+                        return x-r >= 0 && x+r <= 280 && y-r >= 0 && y+r <= 280;
+                    })'''), route
+                    if scene in (1, 8):
+                        expect(p.locator('.cx-presets button[aria-pressed="true"]')).to_have_count(0)
+                    check_layout(p)
+            print('PASS negative-square notation and plotted slider endpoints in both languages', flush=True)
 
             # MCQ feedback check on Ex 2.9 Q25 (option 1 is correct)
             p.set_viewport_size({'width': 390, 'height': 844})

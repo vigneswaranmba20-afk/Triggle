@@ -1,0 +1,136 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 2,
+  "exercise": "2.2",
+  "sourceReview": "Compared both question page images. Repeated the printed shared instruction on each labelled subpart. Both editions ask for student-drawn Argand diagrams in Q2 and print no supplied figure. English Q3 specifies real numbers. The Tamil stem leaves that assumption implicit.",
+  "questions": {
+    "1-i": {
+      "enPage": 58,
+      "taPage": 64,
+      "prompt": [
+        {
+          "en": "Evaluate the following if «z=5-2i» and «w=-1+3i»",
+          "ta": "«z=5-2i» மற்றும் «w=-1+3i» எனக்கொண்டு கீழ்க்காண்பவைகளின் மதிப்புகளைக் காண்க.",
+          "math": [
+            "z+w"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 58,
+      "taPage": 64,
+      "prompt": [
+        {
+          "en": "Evaluate the following if «z=5-2i» and «w=-1+3i»",
+          "ta": "«z=5-2i» மற்றும் «w=-1+3i» எனக்கொண்டு கீழ்க்காண்பவைகளின் மதிப்புகளைக் காண்க.",
+          "math": [
+            "z-iw"
+          ]
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 58,
+      "taPage": 64,
+      "prompt": [
+        {
+          "en": "Evaluate the following if «z=5-2i» and «w=-1+3i»",
+          "ta": "«z=5-2i» மற்றும் «w=-1+3i» எனக்கொண்டு கீழ்க்காண்பவைகளின் மதிப்புகளைக் காண்க.",
+          "math": [
+            "2z+3w"
+          ]
+        }
+      ]
+    },
+    "1-iv": {
+      "enPage": 58,
+      "taPage": 64,
+      "prompt": [
+        {
+          "en": "Evaluate the following if «z=5-2i» and «w=-1+3i»",
+          "ta": "«z=5-2i» மற்றும் «w=-1+3i» எனக்கொண்டு கீழ்க்காண்பவைகளின் மதிப்புகளைக் காண்க.",
+          "math": [
+            "zw"
+          ]
+        }
+      ]
+    },
+    "1-v": {
+      "enPage": 58,
+      "taPage": 64,
+      "prompt": [
+        {
+          "en": "Evaluate the following if «z=5-2i» and «w=-1+3i»",
+          "ta": "«z=5-2i» மற்றும் «w=-1+3i» எனக்கொண்டு கீழ்க்காண்பவைகளின் மதிப்புகளைக் காண்க.",
+          "math": [
+            "z^2+2zw+w^2"
+          ]
+        }
+      ]
+    },
+    "1-vi": {
+      "enPage": 58,
+      "taPage": 64,
+      "prompt": [
+        {
+          "en": "Evaluate the following if «z=5-2i» and «w=-1+3i»",
+          "ta": "«z=5-2i» மற்றும் «w=-1+3i» எனக்கொண்டு கீழ்க்காண்பவைகளின் மதிப்புகளைக் காண்க.",
+          "math": [
+            "(z+w)^2"
+          ]
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 58,
+      "taPage": 64,
+      "prompt": [
+        {
+          "en": "Given the complex number «z=2+3i», represent the complex numbers in Argand diagram.",
+          "ta": "«z=2+3i» எனக்கொண்டு கீழ்க்காணும் கலப்பெண்களை ஆர்கண்ட் தளத்தில் குறிக்க.",
+          "math": []
+        },
+        {
+          "en": "«z», «iz», and «z+iz».",
+          "ta": "«z», «iz», மற்றும் «z+iz».",
+          "math": []
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 58,
+      "taPage": 64,
+      "prompt": [
+        {
+          "en": "Given the complex number «z=2+3i», represent the complex numbers in Argand diagram.",
+          "ta": "«z=2+3i» எனக்கொண்டு கீழ்க்காணும் கலப்பெண்களை ஆர்கண்ட் தளத்தில் குறிக்க.",
+          "math": []
+        },
+        {
+          "en": "«z», «-iz», and «z-iz».",
+          "ta": "«z», «-iz», மற்றும் «z-iz».",
+          "math": []
+        }
+      ]
+    },
+    "3": {
+      "enPage": 58,
+      "taPage": 64,
+      "prompt": [
+        {
+          "en": "Find the values of the real numbers «x» and «y», if the complex numbers «(3-i)x-(2-i)y+2i+5» and «2x+(-1+2i)y+3+2i» are equal.",
+          "ta": "«(3-i)x-(2-i)y+2i+5» மற்றும் «2x+(-1+2i)y+3+2i» ஆகிய கலப்பெண்கள் சமம் எனில் «x» மற்றும் «y»-ன் மதிப்புகளைக் காண்க.",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "The English stem specifies real x and y. The Tamil solution explicitly uses the same assumption without adding words to the printed question."
+    }
+  }
+}

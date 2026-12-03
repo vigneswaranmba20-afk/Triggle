@@ -49,7 +49,7 @@ def records():
           b('The container volume is fourteen thirds pi cubic metres.',
             'கொள்கலனின் கனஅளவு மூன்றில் பதினான்கு பை கன மீட்டர்.',
             r'V=\dfrac{14\pi}{3}'),
-          figure={'src':'volume-frustum.svg','alt':pair('Conical frustum, lower radius 1 m, upper radius 2 m, vertical height 2 m.',
+          figure={'src':'volume-frustum.svg','placement':'prompt','alt':pair('Conical frustum, lower radius 1 m, upper radius 2 m, vertical height 2 m.',
                                                        'கூம்பின் இடைக்கண்டம். கீழ் ஆரம் 1 மீட்டர், மேல் ஆரம் 2 மீட்டர், செங்குத்து உயரம் 2 மீட்டர்.'),
                   'caption':b('The two horizontal dimensions are radii, measured from the axis.',
                               'இரு கிடைமட்ட அளவுகளும் அச்சிலிருந்து அளந்த ஆரங்கள்.')}),

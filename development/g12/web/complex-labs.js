@@ -212,18 +212,20 @@ const ComplexLabs = (() => {
         const s4 = slider('y₂', -4, 4, 1, y2, v => { y2 = v; draw(); });
         const b1 = makeChip('z, iz, z+iz (Ex 2.2 Q2i)', () => {
           x1 = 2; y1 = 3; x2 = -3; y2 = 2; s1.set(2); s2.set(3); s3.set(-3); s4.set(2);
-          b1.setAttribute('aria-pressed', 'true'); b2.setAttribute('aria-pressed', 'false'); draw();
+          draw();
         }, true);
         const b2 = makeChip('z, −iz, z−iz (Ex 2.2 Q2ii)', () => {
           x1 = 2; y1 = 3; x2 = 3; y2 = -2; s1.set(2); s2.set(3); s3.set(3); s4.set(-2);
-          b1.setAttribute('aria-pressed', 'false'); b2.setAttribute('aria-pressed', 'true'); draw();
+          draw();
         }, false);
         presets.append(b1, b2);
         ctrl.append(s1.wrap, s2.wrap, s3.wrap, s4.wrap);
         host.append(presets, ctrl, planeHost, mathHost);
         function draw() {
           const sx = x1 + x2, sy = y1 + y2;
-          const pl = makePlane(6);
+          const pl = makePlane(Math.max(6, Math.abs(sx), Math.abs(sy)));
+          b1.setAttribute('aria-pressed', String(x1 === 2 && y1 === 3 && x2 === -3 && y2 === 2));
+          b2.setAttribute('aria-pressed', String(x1 === 2 && y1 === 3 && x2 === 3 && y2 === -2));
           addVec(pl, 0, 0, x1, y1, COL.ink, 'z₁');
           addVec(pl, 0, 0, x2, y2, COL.emerald, 'z₂');
           addVec(pl, x1, y1, sx, sy, COL.muted, '', true);
@@ -316,7 +318,7 @@ const ComplexLabs = (() => {
           mathHost.replaceChildren(
             renderMath(`z = ${fmtC(x, y)},\\quad -z = ${fmtC(-x, -y)}`),
             renderMath(`z^{-1} = \\dfrac{${fmtC(x, -y)}}{${d}} = \\dfrac{${x}}{${d}} ${sign} \\dfrac{${Math.abs(y)}}{${d}}i`),
-            renderMath(`z \\cdot z^{-1} = \\dfrac{${x}^2 + (${y})^2}{${d}} = 1`)
+            renderMath(`z \\cdot z^{-1} = \\dfrac{(${x})^2 + (${y})^2}{${d}} = 1`)
           );
         }
         draw();
@@ -382,7 +384,7 @@ const ComplexLabs = (() => {
           planeHost.replaceChildren(pl.svg);
           mathHost.replaceChildren(
             renderMath(`z = ${fmtC(x, y)},\\quad \\bar{z} = ${fmtC(x, -y)}`),
-            renderMath(`z\\bar{z} = ${x}^2 + (${y})^2 = ${x * x + y * y} = |z|^2`),
+            renderMath(`z\\bar{z} = (${x})^2 + (${y})^2 = ${x * x + y * y} = |z|^2`),
             renderMath(`\\dfrac{z+\\bar{z}}{2} = ${x} = \\operatorname{Re}(z),\\quad \\dfrac{z-\\bar{z}}{2i} = ${y} = \\operatorname{Im}(z)`)
           );
         }
@@ -403,12 +405,12 @@ const ComplexLabs = (() => {
       },
       rule: '|z| = \\sqrt{x^2+y^2},\\quad |z_1 z_2| = |z_1||z_2|,\\quad \\big||z_1| - |z_2|\\big| \\le |z_1 + z_2| \\le |z_1| + |z_2|',
       mistake: {
-        en: 'Do not assume |z₁ + z₂| = |z₁| + |z₂| in general — equality happens only when z₁ and z₂ point in the exact same direction. Also keep the outer |·| on the lower bound ||z₁| − |z₂||.',
-        ta: '|z₁ + z₂| = |z₁| + |z₂| என எப்போதும் எடுத்துக்கொள்ளக் கூடாது — ஒரே திசையில் இருந்தால் மட்டுமே சமம். கீழ் வரம்பில் வெளி மட்டு ||z₁| − |z₂|| அவசியம்.'
+        en: 'The upper bound is attained when the two nonzero vectors point in the same direction or either vector is zero. Keep the outer modulus signs on the lower bound ||z₁| − |z₂||.',
+        ta: 'இரு பூச்சியமற்ற வெக்டர்களும் ஒரே திசையில் இருந்தாலோ அவற்றில் ஒன்று பூச்சியமாக இருந்தாலோ மேல் வரம்பு கிடைக்கும். கீழ் வரம்பு ||z₁| − |z₂||-இல் வெளி மட்டுக் குறிகளையும் எழுதுக.'
       },
       remember: {
-        en: 'Modulus distributes over multiplication, division and powers (|zⁿ| = |z|ⁿ), while addition/subtraction obey the triangle inequality bounds.',
-        ta: 'மட்டு மதிப்பு பெருக்கல், வகுத்தல் மற்றும் அடுக்குகளில் (|zⁿ| = |z|ⁿ) பகிர்ந்து கொள்ளும்; கூட்டல்/கழித்தலில் முக்கோண சமனிலி பயன்படும்.'
+        en: 'Modulus distributes over products, quotients with nonzero denominators, and powers where defined. Addition and subtraction obey the triangle inequalities.',
+        ta: 'பெருக்கல், பூச்சியமற்ற பகுதியைக் கொண்ட வகுத்தல், வரையறுக்கப்பட்ட அடுக்குகள் ஆகியவற்றில் மட்டு மதிப்பைப் பகிரலாம். கூட்டல், கழித்தலில் முக்கோணச் சமனிலிகள் பயன்படும்.'
       },
       check: {
         prompt: { en: 'If |z₁| = 3 and |z₂| = 5, what is the least possible value of |z₁ + z₂|?', ta: '|z₁| = 3 மற்றும் |z₂| = 5 எனில், |z₁ + z₂|-ன் மீச்சிறு மதிப்பு என்ன?' },
@@ -451,8 +453,6 @@ const ComplexLabs = (() => {
           const sx = x1 + x2, sy = y1 + y2;
           const m1 = Math.hypot(x1, y1), m2 = Math.hypot(x2, y2), ms = Math.hypot(sx, sy);
           const pl = makePlane(6);
-          const rPx = (2 / 12) * (280 - 44);
-          pl.svg.append(svgEl('circle', { cx: pl.toX(x1), cy: pl.toY(y1), r: rPx, fill: 'none', stroke: COL.gold, 'stroke-dasharray': '4 3', 'stroke-width': 1.4 }));
           addVec(pl, 0, 0, x1, y1, COL.ink, 'z₁');
           addVec(pl, x1, y1, sx, sy, COL.emerald, 'z₁+z₂');
           addVec(pl, 0, 0, sx, sy, COL.maroon, '', true);
@@ -560,8 +560,8 @@ const ComplexLabs = (() => {
         ta: 'கார்ட்டீசியன் (x, y) முறைக்குப் பதிலாக ஆதியிலிருந்து தொலைவு r = |z| மற்றும் மிகை மெய் அச்சிலிருந்து கோணம் θ மூலம் z = r(cos θ + i sin θ) = r e^(iθ) என எழுதுவதே துருவ வடிவம்.'
       },
       why: {
-        en: 'Because tan⁻¹|y/x| always gives an acute reference angle α ∈ (0, π/2), the quadrant of (x, y) decides the unique principal argument θ ∈ (−π, π]: Q-I: α, Q-II: π − α, Q-III: −(π − α), Q-IV: −α.',
-        ta: 'α = tan⁻¹|y/x| எப்போதும் குறுங்கோணமாக (0, π/2) இருப்பதால், (x, y) அமையும் கால்பகுதியைப் பொறுத்து முதன்மை வீச்சு θ ∈ (−π, π] தீர்மானிக்கப்படுகிறது: I: α, II: π − α, III: −(π − α), IV: −α.'
+        en: 'Off the axes, α = tan⁻¹|y/x| is acute. The quadrant determines the principal argument in (−π, π]: I: α, II: π − α, III: −(π − α), IV: −α.',
+        ta: 'அச்சுகளில் அமையாத புள்ளிக்கு α = tan⁻¹|y/x| ஒரு குறுங்கோணம். (−π, π] இடைவெளியிலுள்ள முதன்மை வீச்சைக் கால்பகுதி நிர்ணயிக்கிறது: I: α, II: π − α, III: −(π − α), IV: −α.'
       },
       rule: 'z = r(\\cos\\theta + i\\sin\\theta) = r e^{i\\theta},\\quad r = \\sqrt{x^2+y^2},\\quad \\operatorname{Arg}(z) \\in (-\\pi, \\pi]',
       mistake: {
@@ -569,8 +569,8 @@ const ComplexLabs = (() => {
         ta: 'θ = tan⁻¹(y/x) என நேரடியாகப் பயன்படுத்தக் கூடாது! z = −1 − i (3-ஆம் கால்பகுதி) என்பதன் முதன்மை வீச்சு π/4 அல்ல, −3π/4 ஆகும்.'
       },
       remember: {
-        en: 'Always plot the quadrant of (x, y) first, compute α = tan⁻¹|y/x|, then apply the quadrant rule so Arg(z) lies inside (−π, π].',
-        ta: 'முதலில் (x, y) அமையும் கால்பகுதியை அடையாளம் கண்டு, α = tan⁻¹|y/x| கணக்கிட்டு, அதன்பின் முதன்மை வீச்சு θ ∈ (−π, π] காண்க.'
+        en: 'On the positive and negative real axes the arguments are 0 and π. On the positive and negative imaginary axes they are π/2 and −π/2. The argument at the origin is undefined.',
+        ta: 'மிகை, குறை மெய் அச்சுகளில் வீச்சுகள் முறையே 0, π. மிகை, குறை கற்பனை அச்சுகளில் முறையே π/2, −π/2. ஆதியில் வீச்சு வரையறுக்கப்படவில்லை.'
       },
       check: {
         prompt: { en: 'What is the principal argument Arg(−1 − i)?', ta: '−1 − i என்பதன் முதன்மை வீச்சு Arg(−1 − i) என்ன?' },
@@ -688,8 +688,8 @@ const ComplexLabs = (() => {
       title: { en: "De Moivre's theorem and nth roots on a circle", ta: 'டி மாய்வர் தேற்றமும் வட்டத்தில் n-ஆம் படி மூலங்களும்' },
       subtitle: { en: "Section 2.8 · Powers (cos θ + i sin θ)ⁿ & cube/nth roots of unity", ta: 'பிரிவு 2.8 · அடுக்குகளும் ஒன்றின் n-ஆம் படி மூலங்களும்' },
       meaning: {
-        en: "De Moivre's theorem turns raising a polar number to power n into multiplying its angle by n. Running the rule in reverse finds all n complex roots of zⁿ = w: they sit evenly spaced by 360°/n around a circle of radius |w|^(1/n).",
-        ta: 'டி மாய்வர் தேற்றப்படி துருவ வடிவ எண்ணை n-ஆம் அடுக்கிற்கு உயர்த்தும்போது கோணம் n-ஆல் பெருக்கப்படும். இதன் எதிர்முறையால் zⁿ = w-ன் n மூலங்களும் |w|^(1/n) ஆரமுள்ள வட்டத்தில் 360°/n இடைவெளியில் சமமாக அமையும்.'
+        en: "De Moivre's theorem turns raising a polar number to power n into multiplying its angle by n. For w ≠ 0, the n distinct roots of zⁿ = w are spaced by 360°/n on a circle of radius |w|^(1/n).",
+        ta: 'டி மாய்வர் தேற்றப்படி துருவ வடிவ எண்ணை n-ஆம் அடுக்கிற்கு உயர்த்தும்போது கோணம் n-ஆல் பெருக்கப்படும். w ≠ 0 எனில், zⁿ = w-ன் n வெவ்வேறு மூலங்களும் |w|^(1/n) ஆரமுள்ள வட்டத்தில் 360°/n இடைவெளியில் அமையும்.'
       },
       why: {
         en: 'Adding 2kπ to the angle before dividing by n gives θ_k = (θ + 2kπ)/n for k = 0, 1, …, n − 1. For unity (z³ = 1), the roots 1, ω, ω² form an equilateral triangle with 1 + ω + ω² = 0.',
@@ -701,8 +701,8 @@ const ComplexLabs = (() => {
         ta: '(sin θ + i cos θ)ⁿ-க்கு நேரடியாக டி மாய்வர் தேற்றத்தைப் பயன்படுத்தக் கூடாது! முதலில் (cos φ + i sin φ)ⁿ வடிவில் மாற்றுக; n-ஆம் படி மூலம் காணும்போது 2kπ சேர்க்க மறக்காதீர்கள்.'
       },
       remember: {
-        en: 'The n roots of zⁿ = w always form a regular n-gon centered at the origin, and the sum of all nth roots of unity is always 0.',
-        ta: 'zⁿ = w-ன் n மூலங்களும் ஆதியை மையமாகக் கொண்ட ஒழுங்கு n-கோணத்தின் உச்சிகளாகும்; ஒன்றின் n-ஆம் படி மூலங்களின் கூடுதல் எப்போதும் 0.'
+        en: 'If w = 0, the only root is 0, with multiplicity n. For n ≥ 2 the sum of the nth roots of unity is 0.',
+        ta: 'w = 0 எனில், 0 மட்டுமே மூலம். அதன் மடங்கு n. n ≥ 2 எனில் ஒன்றின் n-ஆம் படி மூலங்களின் கூடுதல் 0.'
       },
       check: {
         prompt: { en: 'If ω is a non-real cube root of unity, what is 1 + ω + ω²?', ta: 'ω என்பது ஒன்றின் மெய்யல்லாத முப்படி மூலம் எனில், 1 + ω + ω² என்ன?' },
@@ -730,9 +730,8 @@ const ComplexLabs = (() => {
           ['z³ + 27 = 0', 3, 180, 27],
           ['z⁴ = −1 (Ex 2.9 Q22)', 4, 180, 1]
         ];
-        const chips = presetData.map(([lbl, nn, ang, rad], idx) => makeChip(lbl, () => {
+        const chips = presetData.map(([lbl, nn, ang, rad]) => makeChip(lbl, () => {
           n = nn; baseAngle = ang; radius = rad; sn.set(nn);
-          chips.forEach((c, j) => c.setAttribute('aria-pressed', String(j === idx)));
           draw();
         }, false));
         presets.append(...chips);
@@ -740,21 +739,25 @@ const ComplexLabs = (() => {
         host.append(presets, ctrl, planeHost, mathHost);
         function draw() {
           const rRoot = Math.pow(radius, 1 / n);
-          const pl = makePlane(4);
-          const rPx = (rRoot / 8) * pl.span;
+          const pl = makePlane(Math.max(4, Math.ceil(rRoot)));
+          const rPx = pl.toX(rRoot) - pl.toX(0);
+          chips.forEach((chip, index) => {
+            const [, degree, angle, modulus] = presetData[index];
+            chip.setAttribute('aria-pressed', String(n === degree && baseAngle === angle && radius === modulus));
+          });
           pl.svg.append(svgEl('circle', { cx: pl.toX(0), cy: pl.toY(0), r: rPx, fill: 'none', stroke: COL.gold, 'stroke-width': 1.5, 'stroke-dasharray': '4 3' }));
-          const pts = [];
+          const rootFormulas = [];
           for (let k = 0; k < n; k++) {
             const angDeg = (baseAngle + 360 * k) / n;
             const ang = angDeg * Math.PI / 180;
             const px = rRoot * Math.cos(ang), py = rRoot * Math.sin(ang);
-            pts.push([px, py, angDeg]);
             addVec(pl, 0, 0, px, py, k === 0 ? COL.maroon : COL.ink, `z_${k}`);
+            rootFormulas.push(renderMath(`z_${k} = \\sqrt[${n}]{${radius}}\\operatorname{cis}\\left(\\dfrac{${baseAngle}^\\circ+${k}\\cdot360^\\circ}{${n}}\\right)`));
           }
           planeHost.replaceChildren(pl.svg);
           mathHost.replaceChildren(
-            renderMath(`z^${n} = ${radius}\\operatorname{cis}(${baseAngle}^\\circ) \\implies r^{1/${n}} = ${fmt(rRoot)}`),
-            renderMath(pts.map(([, , d], k) => `z_${k} = ${fmt(rRoot)}\\operatorname{cis}(${fmt(d, 1)}^\\circ)`).join(',\\; '))
+            renderMath(`z^${n} = ${radius}\\operatorname{cis}(${baseAngle}^\\circ) \\implies |z| = \\sqrt[${n}]{${radius}}`),
+            ...rootFormulas
           );
         }
         draw();

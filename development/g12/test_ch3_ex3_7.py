@@ -1,6 +1,6 @@
 """Verify Chapter 3 multiple-choice answers and explicit handling of source defects."""
 
-from sympy import Interval, Poly, Rational, S, binomial, diff, discriminant, expand, sin, solveset, symbols
+from sympy import I, Interval, Poly, Rational, S, binomial, diff, discriminant, expand, sin, solveset, symbols
 
 from build import content
 from edition2025.ch3_ex3_7 import SOURCE
@@ -30,6 +30,9 @@ def verify():
                 if constant % n.p or 4 % n.q] == [3]
     assert discriminant(x**2-k*x+9, x) == k**2-36
     assert expand(x*(x-3)**2) == x**3-6*x**2+9*x
+    assert abs(7*I) >= 6
+    assert [root for root in Poly(x*(x**2-7*I*x+9), x).all_roots() if root.is_real] == [0]
+    assert r'k\in\mathbb R' in rows[5]['answer']['math'][0]
     assert solveset((sin(x)**2-1)**2, x, domain=Interval(0,2*S.Pi)) == {S.Pi/2,3*S.Pi/2}
     assert discriminant(12*x**2-10*x+1999, x) < 0
     assert Poly(x**3+12*x**2-10*x+1999,x).count_roots(0,S.Infinity) == 0

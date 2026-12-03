@@ -75,7 +75,8 @@
           "ta": "ஒரு தொங்கு பாலத்தின் 60 மீ சாலைப்பகுதிக்கு பரவளைய கம்பி வடம் படத்தில் உள்ளவாறு பொருத்தப்பட்டுள்ளது. செங்குத்துக் கம்பி வடங்கள் சாலைப்பகுதியில் ஒவ்வொன்றுக்கும் 6 மீ இடைவெளி இருக்குமாறு அமைக்கப்பட்டுள்ளது. முனையிலிருந்து முதல் இரண்டு செங்குத்துக் கம்பி வடங்களுக்கான நீளத்தைக் காண்க.",
           "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "Tamil prints 3.53 m for the first cable. The exact result 3.52 m agrees with the English key. Both keys give 5.08 m for the second cable."
     },
     "6": {
       "enPage": 214,
@@ -88,7 +89,7 @@
         }
       ],
       "taSupplementalPage": 233,
-      "sourceDiscrepancy": "The English key says 148.91 m for the base diameter. The exact equation evaluates to about 148.98 m."
+      "sourceDiscrepancy": "Both printed keys say 148.91 m for the base diameter. The exact equation gives about 148.98 m."
     },
     "7": {
       "enPage": 215,
