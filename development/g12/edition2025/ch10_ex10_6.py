@@ -17,7 +17,7 @@ def records():
              'பிரதியிட்ட பின் u மடங்கு கொசைன் உறுப்புகள் நீங்கும். மூல விகிதத்தின்படி பூச்சியமற்ற x-ஆல் வகுக்கவும். தொகையிட்டால் நேரடியாக சைன் கிடைக்கும்; கொசைனால் வகுக்கத் தேவையில்லை.')],
           b('The implicit relation gives differentiable branches where the displayed domain conditions hold.',
             'காட்டப்பட்ட சார்பக நிபந்தனைகள் நிறைவேறும் இடங்களில் மறைமுகத் தொடர்பு வகையிடத்தக்க கிளைகளைத் தரும்.',
-            r'\sin(y/x)=\ln|x|+C,\quad x\ne0,\quad \cos(y/x)\ne0')),
+            r'\sin(y/x)=\ln|x|+C',r'x\ne0,\quad \cos(y/x)\ne0')),
         q('2',[b('For nonzero y, multiply the equation to recognize an exact differential.',
                   'y பூச்சியமல்ல எனில் சமன்பாட்டைப் பெருக்கித் துல்லிய வகையீட்டை அடையாளம் காண்க.',
                   r'H=\dfrac{x^3}{y^3}-3\ln|y|',

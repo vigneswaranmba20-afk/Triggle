@@ -179,7 +179,7 @@
     "recordedOn": "2026-12-03",
     "status": "partial review, candidate pending publication",
     "recordHash": "SHA-256 of UTF-8 normalized JSON (sorted keys, ensure_ascii=false, compact separators).",
-    "questionBundleSha256": "13fdcba1e2dc5d513bb1e5e8792d5df5562f20a168438cc40dd04fef0fccf23b",
+    "questionBundleSha256": "95b9bea23de5a35569816b5dae6c71ab2955fc78dbc0b08539ce210b094fd9b2",
     "report": "reports/euclid-v2.md",
     "defaultEvidence": {
       "source": "2025 source locator retained. Whole-book SHA-256 and exercise headings checked. Page image and full wording pending unless explicit.",
@@ -190,11 +190,11 @@
       "live": "EUCLID corrections not live-verified at the checkpoint."
     },
     "counts": {
-      "reviewed": 160,
+      "reviewed": 170,
       "corrected": 35,
       "unresolvedReviewedExercises": 0,
       "sourceBlocked": 0,
-      "notReviewed": 936
+      "notReviewed": 926
     },
     "inventory": {
       "byChapter": {
@@ -339,7 +339,7 @@
           "figureRecords": 0,
           "conceptPages": 0,
           "workshopScenes": 0,
-          "reviewed": 8,
+          "reviewed": 18,
           "corrected": 0
         }
       },
@@ -472,8 +472,8 @@
         "complex-lab-7": "Euler product and axis values checked; Volume I EN 77/PDF 85, TA 83/PDF 91. Division prose still needs explicit denominator conditions reviewed.",
         "complex-lab-8": "Root geometry checked; Volume I EN 86–87/PDF 94–95, TA 92–93/PDF 100–101. Corrected distinct-root conditions, range, and exact magnitude output."
       },
-      "matrixConceptsPending": 10,
-      "matrixWorkshopScenesPending": 9,
+      "matrixConceptsPending": 0,
+      "matrixWorkshopScenesPending": 0,
       "chaptersWithoutDedicatedConceptPages": [
         3,
         4,
@@ -485,7 +485,700 @@
         10,
         11,
         12
-      ]
+      ],
+      "matrixConcepts": {
+        "lab-0": {
+          "source": {
+            "volume": 1,
+            "section": "§1.2.1, Definition 1.1 and Theorem 1.1",
+            "pageImages": {
+              "en": [
+                {
+                  "pdf": 10,
+                  "printed": 2,
+                  "imageSha256": "1d2fce9e9fe07fc9e1d081248e5deffb62a4f730bcfc4d2b762907578b95825d"
+                },
+                {
+                  "pdf": 11,
+                  "printed": 3,
+                  "imageSha256": "575de2ec7bd07aeb7ad44683ca2ecc9b7945260106ce7918d47db77e156457dd"
+                }
+              ],
+              "ta": [
+                {
+                  "pdf": 10,
+                  "printed": 2,
+                  "imageSha256": "7839d7ae7d4af34703c039a6cfad1a2726e65b66154197d02c2ac9d157bc1b44"
+                },
+                {
+                  "pdf": 11,
+                  "printed": 3,
+                  "imageSha256": "1bdda2507db86e3d1500f7174d80aa7da8789e58cf3ad467ee2e3ec6d91b8fd8"
+                }
+              ]
+            }
+          },
+          "mathematicalCheck": "For A=[[2,1],[3,4]], the four minor values are 4,3,1,2; their signed cofactors are 4,−3,−1,2. Transpose the cofactor matrix to get [[4,−1],[−3,2]]. Both matrix products give 5I. An independent singular example [[2,4],[1,2]] gives 0 in the same identity. For off-diagonal product entries, expansion with two identical rows yields zero.",
+          "baselineFindings": [
+            {
+              "severity": "P1",
+              "defect": "The meaning sentence in each language says deleting a row and column gives the minor Mᵢⱼ. Deletion produces a submatrix; its determinant gives the minor. The 2×2 example masks the error. State that A is square."
+            }
+          ],
+          "baselineBrowser": "browser-review.json",
+          "review": "paired source and bilingual mathematical review"
+        },
+        "lab-1": {
+          "source": {
+            "volume": 1,
+            "section": "§1.2.2, Definition 1.2 and Theorem 1.3",
+            "pageImages": {
+              "en": [
+                {
+                  "pdf": 12,
+                  "printed": 4,
+                  "imageSha256": "46ac4d466e0d4ddea30f709fc00be321c300aebab223bfc40c08dbe55a826210"
+                },
+                {
+                  "pdf": 13,
+                  "printed": 5,
+                  "imageSha256": "4e2dc3b726d369d3cb0a4dda0a1796cc45fafdac172dbe173c591a98033bb46a"
+                }
+              ],
+              "ta": [
+                {
+                  "pdf": 12,
+                  "printed": 4,
+                  "imageSha256": "fc15e254e284e2ef764267e41b7611058026e566bc51ef99905c4dc92c27fe83"
+                },
+                {
+                  "pdf": 13,
+                  "printed": 5,
+                  "imageSha256": "b92bc5608258782d1c35194fffa231e04748d8bf6d651047a073ada1e8a78bc3"
+                }
+              ]
+            }
+          },
+          "mathematicalCheck": "For A=diag(1,h), det(A)=h, A(3,2)=(3,2h), and h≠0 gives inverse diag(1,1/h). At h=0, (3,2) and (3,5) share (3,0). At h=2 scalar division of the actual output gives (3/2,2), not its input. Multiplying by adj(A)=diag(h,1) and dividing by h gives the correct result.",
+          "baselineFindings": [
+            {
+              "severity": "P1",
+              "defect": "Both “Why it works” sentences say dividing transformed coordinates by det(A) recovers them. Apply adj(A)/det(A), not just its scalar factor."
+            }
+          ],
+          "baselineBrowser": "browser-review.json",
+          "review": "paired source and bilingual mathematical review"
+        },
+        "lab-2": {
+          "source": {
+            "volume": 1,
+            "section": "§1.2.3, Theorem 1.7",
+            "pageImages": {
+              "en": [
+                {
+                  "pdf": 15,
+                  "printed": 7,
+                  "imageSha256": "d498294dec368ba4f6ffbbf4187e416d67fbd458d67f7758dab21d2db1ec1f62"
+                }
+              ],
+              "ta": [
+                {
+                  "pdf": 15,
+                  "printed": 7,
+                  "imageSha256": "1ed48246f3b9a719134ec674c4eb49271fcd7dcdbbc085a5ab316309d352d7ac"
+                }
+              ]
+            }
+          },
+          "mathematicalCheck": "The displayed A(x,y)=(x+y,y) and B(x,y)=(x,x+y) give AB=[[2,1],[1,1]] and BA=[[1,1],[1,2]]. Both are shears, and both matrices are invertible with determinant 1. Inverting any same-size nonsingular A,B reverses order by associativity. Replacing B by singular diag(1,0) makes AB singular and the inverse formula unavailable.",
+          "baselineFindings": [
+            {
+              "severity": "P1",
+              "defect": "The standalone product-inverse rule and reminder omit invertible, same-size square A and B, which both source theorem boxes explicitly require."
+            },
+            {
+              "severity": "P2",
+              "defect": "English calls the second linear transformation a vertical shift; the actual B is a vertical shear because its vertical displacement depends on x."
+            }
+          ],
+          "baselineBrowser": "browser-review.json",
+          "review": "paired source and bilingual mathematical review"
+        },
+        "lab-3": {
+          "source": {
+            "volume": 1,
+            "section": "§1.2.4, Figure 1.1 and Example 1.11",
+            "pageImages": {
+              "en": [
+                {
+                  "pdf": 20,
+                  "printed": 12,
+                  "imageSha256": "2b00c0c654269a6094e06954713c51dae0e1f325e101f82f6bdd9821e264d40b"
+                },
+                {
+                  "pdf": 21,
+                  "printed": 13,
+                  "imageSha256": "4ebe69668250a250925b5c4448c269797d47b938de8fffcc62d4792a98c1c769"
+                }
+              ],
+              "ta": [
+                {
+                  "pdf": 20,
+                  "printed": 12,
+                  "imageSha256": "58c98ef7446f70634ae55c1929a815fb6a9d722376fbeb4f9fac783a84313465"
+                },
+                {
+                  "pdf": 21,
+                  "printed": 13,
+                  "imageSha256": "cdb5e2164c7af34945e0379f856b051df68538b61533b758f3f2efe21f646bc8"
+                }
+              ]
+            }
+          },
+          "mathematicalCheck": "For P=(2,0), R(θ)P=(2cos θ,2sin θ). Active uses R(θ); passive uses R(θ)ᵀ and dot products with the rotated basis, giving (2cos θ,−2sin θ). Their norms equal 2; RᵀR=I. The outputs at θ=90° are respectively (0,2), (0,−2). At θ=0, both give (2,0).",
+          "baselineFindings": [
+            {
+              "severity": "P1 candidate",
+              "defect": "Restore counterclockwise direction to Tamil introductory text, since reversing it switches both demonstrated output signs."
+            },
+            {
+              "severity": "P2",
+              "defect": "The linked scene overlays P fixed on the new X axis label at θ=0 and 320 CSS px in both languages. SVG getBBox confirms overlap and θ=90° has none."
+            }
+          ],
+          "baselineBrowser": "browser-review.json",
+          "review": "paired source and bilingual mathematical review"
+        },
+        "lab-4": {
+          "source": {
+            "volume": 1,
+            "section": "§1.2.5, row-message encoding and decoding",
+            "pageImages": {
+              "en": [
+                {
+                  "pdf": 22,
+                  "printed": 14,
+                  "imageSha256": "d54612d47c93f94bd91e191dcab8e03176898cdc01a8aa0c52255a0e9c59b6ce"
+                },
+                {
+                  "pdf": 23,
+                  "printed": 15,
+                  "imageSha256": "b5b71368817a3fd0dbf9c060d6e8ee43c10a21ee922748f43063cf8184e2557f"
+                }
+              ],
+              "ta": [
+                {
+                  "pdf": 22,
+                  "printed": 14,
+                  "imageSha256": "25caeb6e478af2bf99c5d71d2263340e347605e9a74614ebf52250d92c70af2d"
+                },
+                {
+                  "pdf": 23,
+                  "printed": 15,
+                  "imageSha256": "68290908b9ed968202f02cc28bbc11bd0b3af54f1fe03a25ed1c8ae980551928"
+                }
+              ]
+            }
+          },
+          "mathematicalCheck": "K=[[1,1],[0,1]] is nonsingular with K⁻¹=[[1,−1],[0,1]]. Row convention gives (a,b)K=(a,a+b) and (a,a+b)K⁻¹=(a,b). The three outputs are HI=[8,17], ME=[13,18], GO=[7,22]; the original rows are [8,9], [13,5], [7,15]. With singular K=[[1,1],[0,0]], rows [8,9] and [8,10] collide, independently confirming invertibility is required.",
+          "baselineFindings": [],
+          "baselineBrowser": "browser-review.json",
+          "review": "paired source and bilingual mathematical review"
+        },
+        "lab-5": {
+          "sourcePdf": {
+            "en": [
+              25,
+              46
+            ],
+            "ta": [
+              25,
+              50
+            ]
+          },
+          "sourcePrinted": {
+            "en": [
+              17,
+              38
+            ],
+            "ta": [
+              17,
+              42
+            ]
+          },
+          "mathematicalCheck": "Swap, scale by 2, and target-minus-source transformations are multiplication by invertible elementary matrices. Each preserves rank and is undone by swapping again, dividing by 2, or adding back the unchanged source row. For AX=B, applying E to the entire augmented matrix gives EAX=EB and preserves solutions.",
+          "baselineFindings": [
+            "Add i≠j to displayed row addition. Otherwise k=−1 and i=j zero a row. Both textbooks phrase the addition using a nonzero multiple, with k=0 simply giving no change.",
+            "Qualify the solution-set claim with “apply the operation to the whole augmented matrix [A|B]”. Scaling one coefficient row in x=1 to 2x=1 while leaving the right-hand side unchanged disproves the current unqualified language.",
+            "The reader presentation splitter hardcodes the displayed row rules, so synchronize it with any authored rule correction."
+          ],
+          "baselineBrowser": "All authored states checked in EN and TA at 320, 390, 412 and 1024 CSS pixels and at 390 CSS pixels with 200% root text. Each state selected correctly and rendered the independent expected math. Default, boundary, arrow wrapping/focus and language-switch selection retention worked. No page overflow or formula scroll accessibility defect at the tested sizes.",
+          "review": "paired source and bilingual mathematical review"
+        },
+        "lab-6": {
+          "sourcePdf": {
+            "en": [
+              30
+            ],
+            "ta": [
+              31
+            ]
+          },
+          "sourcePrinted": {
+            "en": [
+              22
+            ],
+            "ta": [
+              23
+            ]
+          },
+          "mathematicalCheck": "Subtract first row from second to get [[1,2],[0,k−2]]. Rank is one at k=2 and two for k≠2. Original dependent rows give no additional pivot, but a specific original row need not be the one that turns into zero.",
+          "baselineFindings": [
+            "Replace “if one row is a combination of others, it turns into an all-zero row” in both languages with the invariant that it adds no independent pivot. Counterexample [[1,0],[2,0]]: the first row is a multiple of the second and can remain the pivot row after elimination."
+          ],
+          "baselineBrowser": "All authored states checked in EN and TA at 320, 390, 412 and 1024 CSS pixels and at 390 CSS pixels with 200% root text. Each state selected correctly and rendered the independent expected math. Default, boundary, arrow wrapping/focus and language-switch selection retention worked. No page overflow or formula scroll accessibility defect at the tested sizes.",
+          "review": "paired source and bilingual mathematical review"
+        },
+        "lab-7": {
+          "sourcePdf": {
+            "en": [
+              46,
+              49
+            ],
+            "ta": [
+              50,
+              53,
+              54
+            ]
+          },
+          "sourcePrinted": {
+            "en": [
+              38,
+              41
+            ],
+            "ta": [
+              42,
+              45,
+              46
+            ]
+          },
+          "mathematicalCheck": "Direct elimination and exact rank computations establish (2,2) with (x,y)=(2,1), (1,1) with (x,y)=(3−t,t), and (1,2) with contradiction 0=1. General inconsistency occurs iff the augmented rank is greater.",
+          "baselineFindings": [
+            "Spell out c≠0 in the generic contradictory equation 0=c and define n as the number of unknowns. The selected parallel example already displays c=1.",
+            "Consider including the rank mismatch case in the displayed summary, as both textbooks list it. The reader presentation splitter hardcodes the two displayed lines and must stay in sync.",
+            "Correct the enlarged-text overflow. The general formula scroller is overridden by overflow:visible in concept rules. Verify against the configured viewport because Chromium expands its reported innerWidth in this case."
+          ],
+          "baselineBrowser": "All authored states checked in EN and TA at 320, 390, 412 and 1024 CSS pixels and at 390 CSS pixels with 200% root text. Each state selected correctly and rendered the independent expected math. Default, boundary, arrow wrapping/focus and language-switch selection retention worked. At 390px with 200% root text, the concept rule content overflows and the formulas have overflow:visible rather than local scrolling. The tested page expands to 439 CSS pixels in EN and 510 in TA.",
+          "review": "paired source and bilingual mathematical review"
+        },
+        "lab-8": {
+          "sourcePdf": {
+            "en": [
+              50
+            ],
+            "ta": [
+              55
+            ]
+          },
+          "sourcePrinted": {
+            "en": [
+              42
+            ],
+            "ta": [
+              47
+            ]
+          },
+          "mathematicalCheck": "Subtracting the first equation from the third gives (λ−5)z=μ−9. The first two equations give two independent pivots, including 5x−10z=−1 by subtraction. The full matrix has determinant −15(λ−5). For λ≠5 all three unknowns are determined, for λ=5 and μ=9 they form the family (2t−1/5,47/15−3t,t), and any other μ on that boundary is inconsistent.",
+          "baselineFindings": [
+            "The meaning and takeaway should explicitly state two earlier independent pivot rows to avoid generalizing “nonzero coefficient ⇒ unique system”. The shown numerical example is source-aligned and all outcomes are correct."
+          ],
+          "baselineBrowser": "All authored states checked in EN and TA at 320, 390, 412 and 1024 CSS pixels and at 390 CSS pixels with 200% root text. Each state selected correctly and rendered the independent expected math. Default, boundary, arrow wrapping/focus and language-switch selection retention worked. No page overflow or formula scroll accessibility defect at the tested sizes.",
+          "review": "paired source and bilingual mathematical review"
+        },
+        "lab-9": {
+          "sourcePdf": {
+            "en": [
+              10,
+              13,
+              51
+            ],
+            "ta": [
+              10,
+              13,
+              56
+            ]
+          },
+          "sourcePrinted": {
+            "en": [
+              2,
+              5,
+              43
+            ],
+            "ta": [
+              2,
+              5,
+              48
+            ]
+          },
+          "mathematicalCheck": "M=[[2,1],[3,4]] has transpose [[2,3],[1,4]], determinant 5 and adjugate [[4,−1],[−3,2]]. Their product is 5I₂. Dividing the adjugate by 5 is the inverse, and the nullspace contains only zero. A singular square matrix with determinant zero has no inverse.",
+          "baselineFindings": [
+            "Add |A|≠0 to the displayed general inverse formula as both textbooks require. Keep the “same order” wording explicitly scoped to the shown square matrix.",
+            "Correct the enlarged-text overflow. The general formula scroller is overridden by overflow:visible in concept rules. Verify against the configured viewport because Chromium expands its reported innerWidth in this case."
+          ],
+          "baselineBrowser": "All authored states checked in EN and TA at 320, 390, 412 and 1024 CSS pixels and at 390 CSS pixels with 200% root text. Each state selected correctly and rendered the independent expected math. Default, boundary, arrow wrapping/focus and language-switch selection retention worked. At 390px with 200% root text, the concept rule content overflows and the formulas have overflow:visible rather than local scrolling. The tested page expands to 404 CSS pixels in EN and 547 in TA.",
+          "review": "paired source and bilingual mathematical review"
+        }
+      },
+      "workshopScenes": {
+        "workshop/0": {
+          "id": "cofactor",
+          "sourcePdf": {
+            "en": [
+              10,
+              11,
+              12
+            ],
+            "ta": [
+              10,
+              11,
+              12
+            ]
+          },
+          "sourcePrinted": {
+            "en": [
+              2,
+              3,
+              4
+            ],
+            "ta": [
+              2,
+              3,
+              4
+            ]
+          },
+          "mathematicalCheck": "Definition and notation: delete the chosen row and column, form the minor determinant, apply (−1)^(i+j), and transpose the cofactor matrix. The source distinguishes |A| from absolute value. Applied direct Laplace expansion independently to all 13 selectable cells of the two presets, checking the resulting submatrix, signed determinant, marked transpose position, all adjoint entries and A·adj(A)=det(A)I.",
+          "baselineFindings": "At both 2×2/3×3 selectors and every selected cell, the arithmetic and visual state were correct. Enter on a cell or size chip moves focus from its button to BODY, confirmed in both languages at all four widths.",
+          "baselineBrowser": "EN/TA Chromium baseline at 320/390/412/1024 CSS px. Exact DOM results, SVG coordinates where used, KaTeX presence, no runtime or horizontal-overflow errors. Focus loss where recorded. Physical-device, enlarged-text, offline and returning-client behavior were outside this pass."
+        },
+        "workshop/1": {
+          "id": "undo",
+          "sourcePdf": {
+            "en": [
+              12,
+              13
+            ],
+            "ta": [
+              12,
+              13
+            ]
+          },
+          "sourcePrinted": {
+            "en": [
+              4,
+              5
+            ],
+            "ta": [
+              4,
+              5
+            ]
+          },
+          "mathematicalCheck": "Visual source pages define both inverse identities and prove invertibility iff det(A)≠0. For A=[[2,1],[0,t]], det=2t and A⁻¹=[[1/2,−1/(2t)],[0,1/t]] for nonzero t. A(1,1)=(3,t). At t=0 the vertices lie on the x axis and (1,1) and (2,−1) both map to (3,0).",
+          "baselineFindings": "Checked the default t=1, stretch t=2 and flatten t=0, all transformed SVG vertices, output point, both exact inverse products, blocked undo and restored figure. General lesson wording only states collapse “onto a line,” but determinant zero may also collapse to a point if rank is zero.",
+          "baselineBrowser": "EN/TA Chromium baseline at 320/390/412/1024 CSS px. Exact DOM results, SVG coordinates where used, KaTeX presence, no runtime or horizontal-overflow errors. Focus loss where recorded. Physical-device, enlarged-text, offline and returning-client behavior were outside this pass."
+        },
+        "workshop/2": {
+          "id": "order",
+          "sourcePdf": {
+            "en": [
+              14,
+              15,
+              16
+            ],
+            "ta": [
+              14,
+              15,
+              16
+            ]
+          },
+          "sourcePrinted": {
+            "en": [
+              6,
+              7,
+              8
+            ],
+            "ta": [
+              6,
+              7,
+              8
+            ]
+          },
+          "mathematicalCheck": "Printed reversal theorem proves (AB)⁻¹=B⁻¹A⁻¹ for equal-order invertible matrices. Independently multiply A=[[1,1],[0,1]], B=[[2,0],[0,1]], v=(1,1). Sequence v→(2,1)→(3,1)→(2,1)→v.",
+          "baselineFindings": "Every vector point, both static matrices, primary and alternate undo controls, disabled final undo and reset agree.",
+          "baselineBrowser": "EN/TA Chromium baseline at 320/390/412/1024 CSS px. Exact DOM results, SVG coordinates where used, KaTeX presence, no runtime or horizontal-overflow errors. Focus loss where recorded. Physical-device, enlarged-text, offline and returning-client behavior were outside this pass."
+        },
+        "workshop/3": {
+          "id": "frames",
+          "sourcePdf": {
+            "en": [
+              20,
+              21
+            ],
+            "ta": [
+              20,
+              21
+            ]
+          },
+          "sourcePrinted": {
+            "en": [
+              12,
+              13
+            ],
+            "ta": [
+              12,
+              13
+            ]
+          },
+          "mathematicalCheck": "Both source editions write the passive formula old=R(θ)new and correctly show R(θ)⁻¹=R(θ)ᵀ, but the expanded final inverse multiplication wrongly uses active signs. Correct passive coordinates are (x cosθ+y sinθ,−x sinθ+y cosθ). Independently applied both transforms to (2,0) for all available angles.",
+          "baselineFindings": "All eight active/passive states produce expected coordinates; passive point stays fixed and rendered basis directions rotate counterclockwise, while active point moves and axes stay. The proof currently names the English p12 only, although the Tamil p12 shares the source error.",
+          "baselineBrowser": "EN/TA Chromium baseline at 320/390/412/1024 CSS px. Exact DOM results, SVG coordinates where used, KaTeX presence, no runtime or horizontal-overflow errors. Focus loss where recorded. Physical-device, enlarged-text, offline and returning-client behavior were outside this pass."
+        },
+        "workshop/4": {
+          "id": "secret",
+          "sourcePdf": {
+            "en": [
+              22,
+              23
+            ],
+            "ta": [
+              22,
+              23
+            ]
+          },
+          "sourcePrinted": {
+            "en": [
+              14,
+              15
+            ],
+            "ta": [
+              14,
+              15
+            ]
+          },
+          "mathematicalCheck": "Source example maps A–Z to 1–26 and blank to zero. Encrypt by right multiplication of each 1×3 row and decode by right multiplication by the inverse. The original workshop uses 2×2 rows instead and explains the simplification. Used an independent integer matrix product for all six allowed message/key pairs and verified the shown recovered rows and key inverse exactly.",
+          "baselineFindings": "All presets and three stages give correct arithmetic. The displayed recovered message interpolates the original input string directly, so that label would still claim recovery if decoded rows later regressed. No wrong output exists in tested presets.",
+          "baselineBrowser": "EN/TA Chromium baseline at 320/390/412/1024 CSS px. Exact DOM results, SVG coordinates where used, KaTeX presence, no runtime or horizontal-overflow errors. Focus loss where recorded. Physical-device, enlarged-text, offline and returning-client behavior were outside this pass."
+        },
+        "workshop/5": {
+          "id": "rows",
+          "source": {
+            "en": [
+              {
+                "printed": 16,
+                "pdf": 24,
+                "imageSha256": "260cf7ee962080b18efc48929fc9cf14ed6ec96e7100d59b8c33809145570d4d"
+              },
+              {
+                "printed": 17,
+                "pdf": 25,
+                "imageSha256": "4257eecb52c463f68846510f3639bc0e0b99362624b21943496879f2c1233558"
+              },
+              {
+                "printed": 30,
+                "pdf": 38,
+                "imageSha256": "c83b9cb845edbb0e3f272083eeb55e517c7f0624ae3df7caf89875b9d08c9662"
+              }
+            ],
+            "ta": [
+              {
+                "printed": 17,
+                "pdf": 25,
+                "imageSha256": "68bc84a51737d1e077e1820ba0b6429da424fb5406ecc682cd330f9942f953fc"
+              },
+              {
+                "printed": 18,
+                "pdf": 26,
+                "imageSha256": "245ba777e0f235a229b5773f5e91ffd13d0bc040badd5118a94d9e79347cc47d"
+              },
+              {
+                "printed": 33,
+                "pdf": 41,
+                "imageSha256": "c4c5caba25df7e308540e3108169ca1bdcc1439e0bbcf6d0b4d23c747102387b"
+              }
+            ]
+          },
+          "mathematicalCheck": "Every displayed nonzero scale, distinct-row swap and distinct-row addition preserves the entire augmented system. Initial rows [1,1,3],[2,3,8],[1,2,5] reduce via R2−2R1, R3−R1, R3−R2 to [1,1,3],[0,1,2],[0,0,0]. The solution is x=1,y=2. Boundary scales ±2 include constants. Same-row swap and addition and scale-by-zero are disabled. Reset/undo/history cap restore exact prior matrices. Actual desktop drag swaps full rows.",
+          "baselineFindings": [
+            "P2: After a quick swap, the live result still reads the pending independently selected R2 ← R2 + (−2)R1 rather than naming or clearly distinguishing the swap from the next configured step.",
+            "P2: k=0 is accepted and stored as an addition step although it makes no change, and both 2025 definitions specify adding a nonzero multiple of a different row.",
+            "P2 keyboard accessibility: Enter on a visually interactive row label selects the target and replaces the focused node. Focus moves to BODY. The regular segmented row controls continue to offer keyboard alternatives."
+          ],
+          "baselineBrowser": "Bilingual Chromium at 320/390/412/900 px, including available singular states."
+        },
+        "workshop/6": {
+          "id": "identity",
+          "source": {
+            "en": [
+              {
+                "printed": 19,
+                "pdf": 27,
+                "imageSha256": "87aa61054f8b12bd5e6414a7220b7ad4303845b069cb5314c17fb3cb3ad7988e"
+              },
+              {
+                "printed": 25,
+                "pdf": 33,
+                "imageSha256": "393585b98ca4c32d49a577b01131044e59d9fb30fdf24ba6f630ff4b367ddce2"
+              },
+              {
+                "printed": 26,
+                "pdf": 34,
+                "imageSha256": "d6386a98dc52891d615a21eaff5a5d26d56bb7bb17412999cddb1b27fb09fbde"
+              }
+            ],
+            "ta": [
+              {
+                "printed": 20,
+                "pdf": 28,
+                "imageSha256": "dd70f592fd974c01ab17b9053fa77d63b7b4fb9652ee859ab370d2510207d210"
+              },
+              {
+                "printed": 21,
+                "pdf": 29,
+                "imageSha256": "4a8eda51abdd83c97c1530bb01d3bc6f1ca27839ef03a010af186377f55e6f91"
+              },
+              {
+                "printed": 28,
+                "pdf": 36,
+                "imageSha256": "2af65f2ea454c12ee53cfb21c18bc6bc172a42bed539ed93dd2fa8e80cb536eb"
+              }
+            ]
+          },
+          "mathematicalCheck": "Default rank example R3=R1+R2 has rank 2, and toggling R3=[1,1,3] makes det(A)=1 so rank 3. For invertible [[1,2],[1,3]], the two demonstrated operations give [I|[[3,−2],[−1,1]]]. For singular [[1,2],[2,4]], R2−2R1 gives [0,0|−2,1] and the next control correctly disables. Both 2025 books restrict transformation to [I|A⁻¹] to a nonsingular square A.",
+          "baselineFindings": [
+            "P1: The visible stage inserts the flow [A | I] → [I | A⁻¹] while Singular is selected, even when its own result explains that no inverse exists. The static mathematical rule likewise displays the flow without its invertibility condition.",
+            "P2 keyboard accessibility: ArrowRight on the rank/inverse mode selector switches correctly but drops focus to BODY on rerender."
+          ],
+          "baselineBrowser": "Bilingual Chromium at 320/390/412/900 px, including available singular states."
+        },
+        "workshop/7": {
+          "id": "systems",
+          "source": {
+            "en": [
+              {
+                "printed": 27,
+                "pdf": 35,
+                "imageSha256": "785ffc05235f916334dddcf328891ed169c4cb00105e78d1d0895254b4c4ae98"
+              },
+              {
+                "printed": 28,
+                "pdf": 36,
+                "imageSha256": "e485d9f6c0eb27c1266b070fbc6d4ed1a2f5456b5c868ce96b10aafcbbcad0c9"
+              },
+              {
+                "printed": 29,
+                "pdf": 37,
+                "imageSha256": "c25ad5a8f87a3db881c38f38a081faf559bf46bc39cd2dc479197720b69a9e7c"
+              },
+              {
+                "printed": 30,
+                "pdf": 38,
+                "imageSha256": "c83b9cb845edbb0e3f272083eeb55e517c7f0624ae3df7caf89875b9d08c9662"
+              },
+              {
+                "printed": 31,
+                "pdf": 39,
+                "imageSha256": "e3042c74a42c8bebc50cad2315c805eb3766ee1b2c40e97f7c9f84966b9e10af"
+              },
+              {
+                "printed": 33,
+                "pdf": 41,
+                "imageSha256": "f5c60eacb01e72ed12504002895a334b46fcf422a6160d2e05e07a38d20131cd"
+              },
+              {
+                "printed": 36,
+                "pdf": 44,
+                "imageSha256": "83805ff9531b2ebcde2bda68712f1af84437262ac37fb8cc4661739b06a126ce"
+              }
+            ],
+            "ta": [
+              {
+                "printed": 30,
+                "pdf": 38,
+                "imageSha256": "52c6135805f956d1be10cf54499973f24246e07088f139dbcd1b1e938bb6dc62"
+              },
+              {
+                "printed": 32,
+                "pdf": 40,
+                "imageSha256": "80a12679fd927842ff5d0d297a9a9036f96bd38580df9a149e6b2a24223d3458"
+              },
+              {
+                "printed": 33,
+                "pdf": 41,
+                "imageSha256": "c4c5caba25df7e308540e3108169ca1bdcc1439e0bbcf6d0b4d23c747102387b"
+              },
+              {
+                "printed": 34,
+                "pdf": 42,
+                "imageSha256": "552721badf5761ed91b96085c93ef7f1a6cb996f7ab2cde0d295188cc60e7434"
+              },
+              {
+                "printed": 36,
+                "pdf": 44,
+                "imageSha256": "1bfe65cbb1a757a033a5a033f29e673b1c2b26a0c46a4131a09204ed0e85dcb3"
+              },
+              {
+                "printed": 39,
+                "pdf": 47,
+                "imageSha256": "0a8d9e1ce56873bf7e1072f4dee55f1e9548c4a1ec97b23224a14b351aae04b4"
+              }
+            ]
+          },
+          "mathematicalCheck": "All 18 combinations of m∈{−1,1}, b∈{1,3,5}, and inverse/Cramer/Gaussian checked. For m=−1 the intersections are (0,1),(1,2),(2,3); SVG projections and endpoint slopes agree independently. For m=1,b=1 the lines coincide. For m=1,b=3 or 5 the system is inconsistent. Inverse/Cramer stop when det(A)=0, and Gaussian shows 0=0 or 0=b−1. Original graph matches the mathematical cases illustrated in both books’ figs. 1.2–1.4, with different data.",
+          "baselineFindings": [],
+          "baselineBrowser": "Bilingual Chromium at 320/390/412/900 px, including available singular states."
+        },
+        "workshop/8": {
+          "id": "consistency",
+          "source": {
+            "en": [
+              {
+                "printed": 38,
+                "pdf": 46,
+                "imageSha256": "1d69cc0b0e22e39c9cd5eb6491ebe4ac410ea8c1ba8a83f2679d866a0d258b4f"
+              },
+              {
+                "printed": 43,
+                "pdf": 51,
+                "imageSha256": "61809501962503a53a4bbb0ecc29d8c18684d0b06070ae6400947d3f5c395e41"
+              }
+            ],
+            "ta": [
+              {
+                "printed": 42,
+                "pdf": 50,
+                "imageSha256": "b5f59966b2de19defcd89e47564040651089abe2f2b85d8cc5c1431aa5de8847"
+              },
+              {
+                "printed": 48,
+                "pdf": 56,
+                "imageSha256": "da7627fe1314c3091641e6b746099dbd40c1fe6ebc7fb041b7325c6260f91a4e"
+              }
+            ]
+          },
+          "mathematicalCheck": "All eight coefficient and right-hand-side combinations checked with independent ranks and reduced augmented rows. Nonhomogeneous computed outcomes have ranks (2,2) with unique solution (2,1), (1,1) with infinitely many, (1,2) inconsistent, and (2,2) with three unknowns and one free variable. Every homogeneous case has matching ranks and X=0, with nonzero solutions when rank < n.",
+          "baselineFindings": [
+            "P2 clarity: Selecting homogeneous B=0 overrides the RHS but the active conflict chip still describes “changed RHS”. The rendered matrix and consistency classification are correct."
+          ],
+          "baselineBrowser": "Bilingual Chromium at 320/390/412/900 px, including available singular states."
+        }
+      },
+      "candidateAssets": {
+        "labs.js": "2f4b684dcab32935b2dde37fad2089b5bae1a43cbb0c59a913bf97d67cbca674",
+        "workshop.js": "f89e5375913e61b37af7c28e1b5249a16ca77e239fe3eb9c09e225f8f4b759fe",
+        "matrix-concepts.js": "346228fe543be640d5e54d6925af5c9533216a1394831031524b0d717aab3b60",
+        "reader.js": "0c805e333d0164f7c6b1f6b168672bb6b416c5450563e8768cec3f16803b95ab",
+        "reader.css": "ef5584ea8648e8484405045907baacb8bd1176f4756bb3132eb38c8557107dd2"
+      },
+      "implementationEvidence": "reports/euclid-v2-matrix-review.md"
     }
   },
   "chapters": {
@@ -2170,7 +2863,7 @@
           "numberedQuestions": 8,
           "terminalItems": 8,
           "questions": {
-            "g12-ch10-ex10.6-q1": {"status": "new", "sourcePdf": {"en": 169, "ta": 179}, "euclidV2": {"state":"corrected and locally verified","contentSha256":"54b645efdcbed3b5993f93fb440581bdb4bbddd29f9fde263eeb4cfb2eb6057f","source":"paired page images visually compared for mathematical meaning, verbatim prose pending","tamil":"mathematical meaning reviewed in both working fields and final answer, editorial style pending","diagram":"no required figure found","method":"Rewrite x+y cos(y/x)=x cos(y/x)y′ with u=y/x, obtaining x cos(u)u′=1. Integrate (sin u)′=1/x. The implicit relation is correct, but local differentiable graphs require both x≠0 and cos(u)≠0, or equivalently |ln|x|+C|<1. The equality endpoints represent vertical tangencies in the differential form.","finding":"sin(y/x)=ln|x|+C","answerKeyPdf":{"en":263,"ta":279},"tests":["test_ch10_ex10_6.py"],"render":"candidate Chromium at 320/390/412/1280 px and 200% root text at 390 px, both languages","priorSha256":"5c26b9195231b78a9b587f968887ad26980a0d007cefeeb9ce105bf7cbf5af56","defectRegister":"reports/euclid-v2-defects.md"}},
+            "g12-ch10-ex10.6-q1": {"status": "new", "sourcePdf": {"en": 169, "ta": 179}, "euclidV2": {"state":"corrected and locally verified","contentSha256":"f9d3ed082f55e6832bd16787f78021dcecc82658ffac057ed1c0af3d158b314d","source":"paired page images visually compared for mathematical meaning, verbatim prose pending","tamil":"mathematical meaning reviewed in both working fields and final answer, editorial style pending","diagram":"no required figure found","method":"Rewrite x+y cos(y/x)=x cos(y/x)y′ with u=y/x, obtaining x cos(u)u′=1. Integrate (sin u)′=1/x. The implicit relation is correct, but local differentiable graphs require both x≠0 and cos(u)≠0, or equivalently |ln|x|+C|<1. The equality endpoints represent vertical tangencies in the differential form.","finding":"sin(y/x)=ln|x|+C","answerKeyPdf":{"en":263,"ta":279},"tests":["test_ch10_ex10_6.py"],"render":"candidate Chromium at 320/390/412/1280 px and 200% root text at 390 px, both languages","priorSha256":"5c26b9195231b78a9b587f968887ad26980a0d007cefeeb9ce105bf7cbf5af56","defectRegister":"reports/euclid-v2-defects.md"}},
             "g12-ch10-ex10.6-q2": {"status": "new", "sourcePdf": {"en": 169, "ta": 179}, "euclidV2": {"state":"corrected and locally verified","contentSha256":"39ea5ce10599b6fab354e52c07fbf32d33060f87ed58e7c5315f6f629c05a843","source":"paired page images visually compared for mathematical meaning, verbatim prose pending","tamil":"mathematical meaning reviewed in both working fields and final answer, editorial style pending","diagram":"no required figure found","method":"The invariant differential is 3[x²y dx−(x³+y³)dy]/y⁴. The nonzero solution and y≡0 are valid; for graphs the nonzero branch avoids y=−x unless x=0. Near the origin, set L=C+3ln|y| and x=y cbrt(L). The local inverse satisfies y/x→0 and y′=|L|^(2/3)/(L+1)→0, so a branch extends differentiably to the origin and can join a zero branch or a different constant branch across it.","finding":"x³/y³−3ln|y|=C where y≠0, also y≡0; origin continuations noted","answerKeyPdf":{"en":263,"ta":279},"tests":["test_ch10_ex10_6.py"],"render":"candidate Chromium at 320/390/412/1280 px and 200% root text at 390 px, both languages","priorSha256":"e7f955cd489c3dfb89a495ea9fd2d3e631bcb2231858628a07e636e634fdead2","defectRegister":"reports/euclid-v2-defects.md"}},
             "g12-ch10-ex10.6-q3": {"status": "new", "sourcePdf": {"en": 170, "ta": 179}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"0db72c48a180b6d327726a40d0baa0b797abb5950915970909c17897ff1466f0","source":"paired page images visually compared for mathematical meaning, verbatim prose pending","tamil":"mathematical meaning reviewed in both working fields and final answer, editorial style pending","diagram":"no required figure found","method":"Multiply the exact differential d(e^(x/y)−ln|y|) by y² to recover [ye^(x/y)dx−(xe^(x/y)+y)dy]. Original requires y≠0. The graph coefficient y(1+ue^u) never vanishes for real u=x/y since ue^u≥−1/e.","finding":"e^(x/y)−ln|y|=C","answerKeyPdf":{"en":263,"ta":279},"tests":["test_ch10_ex10_6.py"],"render":"baseline chapter browser test, both languages"}},
             "g12-ch10-ex10.6-q4": {"status": "new", "sourcePdf": {"en": 170, "ta": 179}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"2e864fa2f8f1a67e334113ca324a17d4b2e8fa97034d085a2e0843734c613fa0","source":"paired page images visually compared for mathematical meaning, verbatim prose pending","tamil":"mathematical meaning reviewed in both working fields and final answer, editorial style pending","diagram":"no required figure found","method":"The derivatives of x²y and (2/3)y³ sum to the given left-hand differential. The level derivative with respect to y is 3x²+6y² in the reported first integral. At the sole degenerate point (0,0), the zero level implies y=0.","finding":"3x²y+2y³=C","answerKeyPdf":{"en":263,"ta":279},"tests":["test_ch10_ex10_6.py"],"render":"baseline chapter browser test, both languages"}},
@@ -2424,24 +3117,24 @@
           "numberedQuestions": 10,
           "terminalItems": 18,
           "questions": {
-            "g12-ch12-ex12.1-q1-i": {"status": "new", "sourcePdf": {"en": 239, "ta": 254}, "euclidV2": {"state":"not reviewed","contentSha256":"84d0742c7c188ed97c01524faae1c547f0f83535e1e6b879bc720a695a93d169"}},
-            "g12-ch12-ex12.1-q1-ii": {"status": "new", "sourcePdf": {"en": 239, "ta": 254}, "euclidV2": {"state":"not reviewed","contentSha256":"c5901a9f4e86e436b49bbe0ca41cd44b5ca412cb7aadb6d60e582076f27df7a8"}},
-            "g12-ch12-ex12.1-q1-iii": {"status": "new", "sourcePdf": {"en": 239, "ta": 254}, "euclidV2": {"state":"not reviewed","contentSha256":"f43014808d592b6a7cb8cf972f5609de1f566a4c921acf6bf7ffc79c1c2e819b"}},
-            "g12-ch12-ex12.1-q2": {"status": "new", "sourcePdf": {"en": 239, "ta": 254}, "euclidV2": {"state":"not reviewed","contentSha256":"5df650248cbfc1e83095dd58dd924309cfc9028e6e96ff47c9a844c46282ddf0"}},
+            "g12-ch12-ex12.1-q1-i": {"status": "new", "sourcePdf": {"en": 239, "ta": 254}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"84d0742c7c188ed97c01524faae1c547f0f83535e1e6b879bc720a695a93d169","source":"paired page images visually compared for mathematical meaning, verbatim prose pending","tamil":"mathematical meaning reviewed in both working fields and final answer, editorial style pending","diagram":"no required figure found","method":"A real absolute value is a unique real number, and multiplication of two real numbers stays in ℝ. Thus all ordered pairs have one in-domain output.","finding":"accepted mathematical and bilingual meaning","answerKeyPdf":{"en":266,"ta":282},"tests":["test_ch12_ex12_1.py"],"render":"baseline browser and MathML checks at 320/390/412/1280 px, both languages"}},
+            "g12-ch12-ex12.1-q1-ii": {"status": "new", "sourcePdf": {"en": 239, "ta": 254}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"c5901a9f4e86e436b49bbe0ca41cd44b5ca412cb7aadb6d60e582076f27df7a8","source":"paired page images visually compared for mathematical meaning, verbatim prose pending","tamil":"mathematical meaning reviewed in both working fields and final answer, editorial style pending","diagram":"no required figure found","method":"Every pair in the ordered finite set has one minimum value. Exhausted all 25 ordered pairs, and each output lies in {1,2,3,4,5}. The Tamil print expresses min as the smaller of the pair.","finding":"accepted mathematical and bilingual meaning","answerKeyPdf":{"en":266,"ta":282},"tests":["test_ch12_ex12_1.py"],"render":"baseline browser and MathML checks at 320/390/412/1280 px, both languages"}},
+            "g12-ch12-ex12.1-q1-iii": {"status": "new", "sourcePdf": {"en": 239, "ta": 254}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"f43014808d592b6a7cb8cf972f5609de1f566a4c921acf6bf7ffc79c1c2e819b","source":"paired page images visually compared for mathematical meaning, verbatim prose pending","tamil":"mathematical meaning reviewed in both working fields and final answer, editorial style pending","diagram":"no required figure found","method":"With a=1, b=−1, the real square root needed by the rule does not exist. Both inputs are allowed, so the rule fails to give an in-domain output everywhere.","finding":"accepted mathematical and bilingual meaning","answerKeyPdf":{"en":266,"ta":282},"tests":["test_ch12_ex12_1.py"],"render":"baseline browser and MathML checks at 320/390/412/1280 px, both languages"}},
+            "g12-ch12-ex12.1-q2": {"status": "new", "sourcePdf": {"en": 239, "ta": 254}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"5df650248cbfc1e83095dd58dd924309cfc9028e6e96ff47c9a844c46282ddf0","source":"paired page images visually compared for mathematical meaning, verbatim prose pending","tamil":"mathematical meaning reviewed in both working fields and final answer, editorial style pending","diagram":"no required figure found","method":"With m=2, n=−1, 2^(−1)+(−1)^2=3/2, which lies outside ℤ. With m=0,n=−1, a term is undefined too. Tamil specifically asks closure while English asks whether the operation is binary. The same integer counterexample answers both.","finding":"accepted mathematical and bilingual meaning with a minor printed wording difference","answerKeyPdf":{"en":266,"ta":282},"tests":["test_ch12_ex12_1.py"],"render":"baseline browser and MathML checks at 320/390/412/1280 px, both languages"}},
             "g12-ch12-ex12.1-q3": {"status": "new", "sourcePdf": {"en": 239, "ta": 254}, "euclidV2": {"state":"not reviewed","contentSha256":"ba9ecf485f911e59b0d4c74a1548a1ba1bdbdf6b0e778f13922c8a2966021744"}},
             "g12-ch12-ex12.1-q4": {"status": "new", "sourcePdf": {"en": 239, "ta": 254}, "euclidV2": {"state":"not reviewed","contentSha256":"6c222e6947e4134978ec38a74c0f6e975997b8ecb9fe312d26a9c7d60230727c"}},
-            "g12-ch12-ex12.1-q5-i": {"status": "new", "sourcePdf": {"en": 239, "ta": 254}, "euclidV2": {"state":"not reviewed","contentSha256":"50457eb7e0f87de13cd96db40ca1904705de08de87202ae0b4fbec8a644a896d"}},
-            "g12-ch12-ex12.1-q5-ii": {"status": "new", "sourcePdf": {"en": 239, "ta": 254}, "euclidV2": {"state":"not reviewed","contentSha256":"82f6005efe71f8b207fe2061d4a52cb9e7bacbbe3613c60581166a699c1bc0f1"}},
+            "g12-ch12-ex12.1-q5-i": {"status": "new", "sourcePdf": {"en": 239, "ta": 254}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"50457eb7e0f87de13cd96db40ca1904705de08de87202ae0b4fbec8a644a896d","source":"paired page images visually compared for mathematical meaning, verbatim prose pending","tamil":"mathematical meaning reviewed in both working fields and final answer, editorial style pending","diagram":"no required figure found","method":"A rational mean is rational and unchanged by swapping operands. The two bracketings differ by (c−a)/4. For (0,0,4) they give 2 and 1.","finding":"accepted mathematical and bilingual meaning","answerKeyPdf":{"en":266,"ta":282},"tests":["test_ch12_ex12_1.py"],"render":"baseline browser and MathML checks at 320/390/412/1280 px, both languages"}},
+            "g12-ch12-ex12.1-q5-ii": {"status": "new", "sourcePdf": {"en": 239, "ta": 254}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"82f6005efe71f8b207fe2061d4a52cb9e7bacbbe3613c60581166a699c1bc0f1","source":"paired page images visually compared for mathematical meaning, verbatim prose pending","tamil":"mathematical meaning reviewed in both working fields and final answer, editorial style pending","diagram":"no required figure found","method":"A putative common identity e must satisfy (x+e)/2=x for all rational x, implying e=x. x=0 and x=1 require different values. Inverses relative to an identity are therefore unavailable.","finding":"accepted mathematical and bilingual meaning","answerKeyPdf":{"en":266,"ta":282},"tests":["test_ch12_ex12_1.py"],"render":"baseline browser and MathML checks at 320/390/412/1280 px, both languages"}},
             "g12-ch12-ex12.1-q6": {"status": "new", "sourcePdf": {"en": 240, "ta": 254}, "euclidV2": {"state":"not reviewed","contentSha256":"9280295aa4d3fd79f0506acb52d7b398af97fe09bc11cbffd0684d8e1944839f"}},
             "g12-ch12-ex12.1-q7": {"status": "new", "sourcePdf": {"en": 240, "ta": 254}, "euclidV2": {"state":"not reviewed","contentSha256":"f7d30d96199000a07464316c93c480cd5f3403fd13650b9f9ab9ab6205d47bcf"}},
             "g12-ch12-ex12.1-q8-i": {"status": "new", "sourcePdf": {"en": 240, "ta": 255}, "euclidV2": {"state":"not reviewed","contentSha256":"272be36617a4e3db261bfac8f207a30d09e02fa20d1bfc71bd3d2599c78b1dcb"}},
             "g12-ch12-ex12.1-q8-ii": {"status": "new", "sourcePdf": {"en": 240, "ta": 255}, "euclidV2": {"state":"not reviewed","contentSha256":"a1698ed452d4d9578fcca4554d62cd6adb0b18e91747deceb33e52f35116f2f0"}},
             "g12-ch12-ex12.1-q8-iii": {"status": "new", "sourcePdf": {"en": 240, "ta": 255}, "euclidV2": {"state":"not reviewed","contentSha256":"54a67599b21917e9cbef873b0352ef9702901994d6db308ffa821f8ab2db66a3"}},
             "g12-ch12-ex12.1-q8-iv": {"status": "new", "sourcePdf": {"en": 240, "ta": 255}, "euclidV2": {"state":"not reviewed","contentSha256":"5abf8e1ace4f06803668c4af4081300f6b8838e07ce7a7f681defb48bc327185"}},
-            "g12-ch12-ex12.1-q9-i": {"status": "new", "sourcePdf": {"en": 240, "ta": 255}, "euclidV2": {"state":"not reviewed","contentSha256":"114b139f58a45f124a55cb48a2ccab92bf3a5988530b1ae5ff680fe7530eb9fa"}},
-            "g12-ch12-ex12.1-q9-ii": {"status": "new", "sourcePdf": {"en": 240, "ta": 255}, "euclidV2": {"state":"not reviewed","contentSha256":"98f70969999cbec6ba3a9973e1bd57b8325464ebc897a19049a949df6d2e70f9"}},
-            "g12-ch12-ex12.1-q10-i": {"status": "new", "sourcePdf": {"en": 240, "ta": 255}, "euclidV2": {"state":"not reviewed","contentSha256":"f3c8cbe5e7bc9e8a2e74bb74fdbbf8704da91a21236cc7d6b9478ccec3dc705f"}},
-            "g12-ch12-ex12.1-q10-ii": {"status": "new", "sourcePdf": {"en": 240, "ta": 255}, "euclidV2": {"state":"not reviewed","contentSha256":"625b0e644e3d4dc454f4b1ecec6e404d9d30b5b0d3e386dbeeaecbd0ef9a01f2"}}
+            "g12-ch12-ex12.1-q9-i": {"status": "new", "sourcePdf": {"en": 240, "ta": 255}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"114b139f58a45f124a55cb48a2ccab92bf3a5988530b1ae5ff680fe7530eb9fa","source":"paired page images visually compared for mathematical meaning, verbatim prose pending","tamil":"mathematical meaning reviewed in both working fields and final answer, editorial style pending","diagram":"no required figure found","method":"Direct multiplication gives M(x)M(y)=M(2xy); xy is nonzero on the stated domain. Symmetry proves commutativity, and each bracketing of three factors yields M(4xyz).","finding":"accepted mathematical and bilingual meaning","answerKeyPdf":null,"tests":["test_ch12_ex12_1.py"],"render":"baseline browser and MathML checks at 320/390/412/1280 px, both languages"}},
+            "g12-ch12-ex12.1-q9-ii": {"status": "new", "sourcePdf": {"en": 240, "ta": 255}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"98f70969999cbec6ba3a9973e1bd57b8325464ebc897a19049a949df6d2e70f9","source":"paired page images visually compared for mathematical meaning, verbatim prose pending","tamil":"mathematical meaning reviewed in both working fields and final answer, editorial style pending","diagram":"no required figure found","method":"For M(e) to be an identity, 2xe=x implies e=1/2 since x≠0. Both products of M(x) and M(1/(4x)) equal M(1/2). The matrices have determinant zero in ordinary matrix algebra, which leaves the relative identity and inverse on M valid.","finding":"accepted mathematical and bilingual meaning","answerKeyPdf":null,"tests":["test_ch12_ex12_1.py"],"render":"baseline browser and MathML checks at 320/390/412/1280 px, both languages"}},
+            "g12-ch12-ex12.1-q10-i": {"status": "new", "sourcePdf": {"en": 240, "ta": 255}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"f3c8cbe5e7bc9e8a2e74bb74fdbbf8704da91a21236cc7d6b9478ccec3dc705f","source":"paired page images visually compared for mathematical meaning, verbatim prose pending","tamil":"mathematical meaning reviewed in both working fields and final answer, editorial style pending","diagram":"no required figure found","method":"The map h(x)=1−x bijects ℚ∖{1} with nonzero rationals and satisfies h(x∗y)=h(x)h(y). Nonzero products show closure, and injectivity transfers commutativity and associativity from multiplication.","finding":"accepted mathematical and bilingual meaning","answerKeyPdf":{"en":267,"ta":283},"tests":["test_ch12_ex12_1.py"],"render":"baseline browser and MathML checks at 320/390/412/1280 px, both languages"}},
+            "g12-ch12-ex12.1-q10-ii": {"status": "new", "sourcePdf": {"en": 240, "ta": 255}, "euclidV2": {"state":"reviewed with limitations","contentSha256":"625b0e644e3d4dc454f4b1ecec6e404d9d30b5b0d3e386dbeeaecbd0ef9a01f2","source":"paired page images visually compared for mathematical meaning, verbatim prose pending","tamil":"mathematical meaning reviewed in both working fields and final answer, editorial style pending","diagram":"no required figure found","method":"x∗0=0∗x=x. Solving x+y−xy=0 for y gives x/(x−1), valid because x≠1. Its complement is −1/(x−1)≠0, so y also belongs to A. Verify both products are zero.","finding":"accepted mathematical and bilingual meaning","answerKeyPdf":{"en":267,"ta":283},"tests":["test_ch12_ex12_1.py"],"render":"baseline browser and MathML checks at 320/390/412/1280 px, both languages"}}
           }
         },
         "12.2": {
