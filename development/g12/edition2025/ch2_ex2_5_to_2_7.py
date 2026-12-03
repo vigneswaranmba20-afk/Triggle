@@ -1,5 +1,5 @@
 """Chapter 2 Complex Numbers: Exercises 2.5 to 2.7 (2025 Tamil Nadu edition)."""
-from content import block as b, ch2_item as q
+from content import block as b, ch2_item as q, pair as p
 
 
 def records():
@@ -8,7 +8,8 @@ def records():
         q(5, "1-i", 72, 78,
           [b("Find the modulus of «\\dfrac{2i}{3 + 4i}».", "கலப்பெண்ணின் மட்டு மதிப்பினைக் காண்க: «\\dfrac{2i}{3 + 4i}».")],
           [
-              b("Use «\\left|\\dfrac{z_1}{z_2}\\right| = \\dfrac{|z_1|}{|z_2|}».", "«\\left|\\dfrac{z_1}{z_2}\\right| = \\dfrac{|z_1|}{|z_2|}» என்ற பண்பைப் பயன்படுத்துக.",
+              b("The denominator «3+4i» is nonzero. Divide the modulus of the numerator by the modulus of the denominator.",
+                "பகுதி «3+4i» பூச்சியமற்றது. தொகுதியின் மட்டு மதிப்பைப் பகுதியின் மட்டு மதிப்பால் வகுக்கவும்.",
                 r"\left|\frac{2i}{3 + 4i}\right| = \frac{|2i|}{|3 + 4i|} = \frac{2}{\sqrt{3^2 + 4^2}} = \frac{2}{5}")
           ],
           [
@@ -67,9 +68,12 @@ def records():
           [b("For any two complex numbers «z_1» and «z_2», such that «|z_1| = |z_2| = 1» and «z_1 z_2 \\neq -1», then show that «\\dfrac{z_1 + z_2}{1 + z_1 z_2}» is a real number.",
              "«z_1» மற்றும் «z_2» என்ற ஏதேனும் இரு கலப்பெண்களுக்கு «|z_1| = |z_2| = 1» மற்றும் «z_1 z_2 \\neq -1» எனில் «\\dfrac{z_1 + z_2}{1 + z_1 z_2}» ஓர் மெய் எண் எனக்காட்டுக.")],
           [
-              b("Since «|z_1| = 1 \\implies z_1 \\bar{z}_1 = 1 \\implies \\bar{z}_1 = \\dfrac{1}{z_1}» and similarly «\\bar{z}_2 = \\dfrac{1}{z_2}».",
-                "«|z_1| = 1 \\implies \\bar{z}_1 = \\dfrac{1}{z_1}» மற்றும் «\\bar{z}_2 = \\dfrac{1}{z_2}».",
-                r"\begin{aligned} \overline{\left(\frac{z_1 + z_2}{1 + z_1 z_2}\right)} &= \frac{\bar{z}_1 + \bar{z}_2}{1 + \bar{z}_1 \bar{z}_2} = \frac{\frac{1}{z_1} + \frac{1}{z_2}}{1 + \frac{1}{z_1 z_2}} \\ &= \frac{\frac{z_1 + z_2}{z_1 z_2}}{\frac{z_1 z_2 + 1}{z_1 z_2}} = \frac{z_1 + z_2}{1 + z_1 z_2} \end{aligned}"),
+              b("Call the given quotient «w». It is defined because «z_1 z_2\\ne-1». Each «z_j» has modulus 1, so «z_j\\bar z_j=1» and «\\bar z_j=1/z_j» for «j=1,2».",
+                "கொடுக்கப்பட்ட ஈவை «w» என்க. «z_1 z_2\\ne-1» என்பதால் ஈவு வரையறுக்கப்பட்டுள்ளது. ஒவ்வொரு «z_j»-ன் மட்டு 1 என்பதால் «j=1,2» எனும் இரு மதிப்புகளுக்கும் «z_j\\bar z_j=1», «\\bar z_j=1/z_j».",
+                r"w=\frac{z_1+z_2}{1+z_1z_2}"),
+              b("Take the conjugate and multiply the numerator and denominator by the nonzero product «z_1z_2».",
+                "இணைக் கலப்பெண்ணைக் கண்டு, தொகுதியையும் பகுதியையும் பூச்சியமற்ற பெருக்கற்பலன் «z_1z_2»-ஆல் பெருக்கவும்.",
+                r"\begin{aligned}\bar w&=\frac{\bar z_1+\bar z_2}{1+\bar z_1\bar z_2}\\ &=\frac{1/z_1+1/z_2}{1+1/(z_1z_2)}\\ &=\frac{z_1+z_2}{1+z_1z_2}=w.\end{aligned}"),
               b("Since the expression equals its own conjugate, it is a real number.",
                 "இக்கோவை அதன் இணைக் கலப்பெண்ணிற்குச் சமமாக உள்ளதால் இது ஒரு மெய் எண் ஆகும்.")
           ],
@@ -161,8 +165,8 @@ def records():
           [b("If the area of the triangle formed by the vertices «z, iz,» and «z + iz» is «50» square units, find the value of «|z|».",
              "«z, iz,» மற்றும் «z + iz» ஆகியவற்றை முனைப்புள்ளிகளாகக் கொண்டு அமைக்கப்படும் முக்கோணத்தின் பரப்பு «50» சதுர அலகுகள் எனில், «|z|»-ன் மதிப்பினைக் காண்க.")],
           [
-              b("Notice «z» and «iz» are perpendicular vectors of equal length «|z|».",
-                "«z» மற்றும் «iz» என்பன சம நீளம் «|z|» கொண்ட செங்குத்து வெக்டர்கள் ஆகும்.",
+              b("The area is positive, so «z\\ne0». The vectors from «z+iz» to «z» and «iz» are «-iz» and «-z». Multiplication by «i» rotates through 90°, so these sides are perpendicular and have length «|z|».",
+                "பரப்பு மிகை என்பதால் «z\\ne0». «z+iz»-இலிருந்து «z», «iz» ஆகிய முனைகளுக்குச் செல்லும் வெக்டர்கள் முறையே «-iz», «-z». «i»-ஆல் பெருக்குவது 90° சுழற்சி என்பதால் இப்பக்கங்கள் ஒன்றுக்கொன்று செங்குத்தாகவும் «|z|» என்ற சம நீளத்துடனும் உள்ளன.",
                 r"\text{Area} = \frac{1}{2} |z| \cdot |iz| = \frac{1}{2} |z|^2"),
               b("Set the area equal to 50 and solve for «|z| \\ge 0».",
                 "பரப்பை 50-க்குச் சமப்படுத்தி «|z| \\ge 0» காண்க.",
@@ -172,7 +176,15 @@ def records():
               b("The side lengths of the triangle with vertices «z, iz, z+iz» are «|(z+iz)-z| = |iz| = |z|», «|(z+iz)-iz| = |z|», and hypotenuse «|z - iz| = \\sqrt{2}|z|», forming an isosceles right triangle.",
                 "«z, iz, z+iz» முனைகள் ஒரு இருசமபக்கச் செங்கோண முக்கோணத்தை அமைக்கின்றன; அதன் செங்குத்துப் பக்கங்கள் ஒவ்வொன்றும் «|z|» ஆகும்.")
           ],
-          b("The modulus is", "மட்டு மதிப்பு", r"|z| = 10")),
+          b("The modulus is", "மட்டு மதிப்பு", r"|z| = 10"),
+          figure={
+              "src": "argand-area-triangle.svg",
+              "placement": "quick",
+              "alt": p("Example at z=1. The right angle is at z+iz between the segments to z and iz.",
+                       "z=1 என்ற எடுத்துக்காட்டு. z+iz முனையில் z மற்றும் iz நோக்கிச் செல்லும் பக்கங்களுக்கு இடையே செங்கோணம் உள்ளது."),
+              "caption": b("The diagram shows the shape at «z=1». For the given triangle each perpendicular side has length «|z|».",
+                           "படத்தில் «z=1» எனக் கொண்டு வடிவம் காட்டப்பட்டுள்ளது. கொடுக்கப்பட்ட முக்கோணத்தில் செங்குத்தாக அமையும் இரு பக்கங்களின் நீளமும் «|z|» ஆகும்."),
+          }),
 
         q(5, "9", 72, 78,
           [b("Show that the equation «z^3 + 2\\bar{z} = 0» has five solutions.",
@@ -184,8 +196,8 @@ def records():
               b("Case 1: «|z| = 0 \\implies z = 0» (1 solution). Case 2: «|z| = \\sqrt{2}» gives «z\\bar{z} = 2», so multiply «z^3 = -2\\bar{z}» by «z».",
                 "நிலை 1: «|z| = 0 \\implies z = 0» (1 தீர்வு). நிலை 2: «|z| = \\sqrt{2}» எனில் «z\\bar{z} = 2»; சமன்பாட்டை «z»-ஆல் பெருக்கவும்.",
                 r"z^4 = -2z\bar{z} = -4"),
-              b("Since «z^4 = -4» has 4 distinct fourth roots (all of modulus «\\sqrt{2} \\neq 0»), the total number of distinct solutions is «1 + 4 = 5».",
-                "«z^4 = -4»-க்கு 4 வெவ்வேறு நான்காம் படி மூலங்கள் (மட்டு «\\sqrt{2}») உள்ளதால் மொத்தத் தீர்வுகள் «1 + 4 = 5» ஆகும்.")
+              b("Each of the four distinct roots of «z^4=-4» has modulus «\\sqrt{2}». Then «z^4=-2z\\bar z» and dividing by nonzero «z» recovers the original equation. With «z=0», there are five solutions.",
+                "«z^4=-4»-ன் நான்கு வெவ்வேறு மூலங்களின் மட்டு «\\sqrt{2}». எனவே «z^4=-2z\\bar z». பூச்சியமற்ற «z»-ஆல் வகுத்தால் அசல் சமன்பாடு கிடைக்கும். «z=0»-ஐயும் சேர்த்து ஐந்து தீர்வுகள் உள்ளன.")
           ],
           [
               b("Explicitly, the 5 solutions are «0» and «\\pm 1 \\pm i» (all four sign combinations, since «(1+i)^4 = -4»).",
@@ -198,8 +210,8 @@ def records():
         q(5, "10-i", 72, 78,
           [b("Find the square roots of «4 + 3i».", "«4 + 3i»-ன் வர்க்கமூலம் காண்க.")],
           [
-              b("Write the square-root equation in terms of the two possible values of w. The sign of the imaginary part is set by b, which is positive here.",
-                "வர்க்கமூலச் சமன்பாட்டின் இரு தீர்வுகளை w மதிப்புகளாக எழுதுக. கற்பனைப் பகுதியின் குறியை b தீர்மானிக்கிறது; இங்கு b நேர்மம்.",
+              b("For the root «w=x+iy» with «x>0», squaring gives «x^2-y^2=4» and «2xy=3», so «y>0». The modulus also gives «x^2+y^2=5». Solve for both components, then include the opposite root.",
+                "«x>0» கொண்ட மூலம் «w=x+iy»-ஐ வர்க்கப்படுத்தினால் «x^2-y^2=4», «2xy=3» என்பவை கிடைக்கும். எனவே «y>0». மட்டிலிருந்து «x^2+y^2=5». இரு பகுதிகளையும் கண்டு, எதிர்க்குறி கொண்ட மூலத்தையும் சேர்க்கவும்.",
                 r"w^2=4+3i,\quad |4+3i|=5",
                 r"w=\pm\left(\sqrt{\dfrac{5+4}{2}}+i\sqrt{\dfrac{5-4}{2}}\right)",
                 r"w=\pm\left(\dfrac3{\sqrt2}+\dfrac i{\sqrt2}\right)")
@@ -215,8 +227,8 @@ def records():
         q(5, "10-ii", 72, 78,
           [b("Find the square roots of «-6 + 8i».", "«-6 + 8i»-ன் வர்க்கமூலம் காண்க.")],
           [
-              b("Compute «|-6 + 8i| = 10» and apply the square-root formula with «a = -6, b = 8 > 0».",
-                "«|-6 + 8i| = 10», «a = -6, b = 8 > 0» எனப் பிரதியிடவும்.",
+              b("For a root «w=x+iy», use «x^2+y^2=|-6+8i|=10» and «x^2-y^2=-6». For «x>0», the equation «2xy=8» gives «y>0». The other root is «-w».",
+                "மூலம் «w=x+iy» எனில் «x^2+y^2=|-6+8i|=10», «x^2-y^2=-6». «x>0» எனக் கொண்டால் «2xy=8» என்பதால் «y>0». மற்றொரு மூலம் «-w».",
                 r"w^2=-6+8i",
                 r"w = \pm\left(\sqrt{\frac{10 + (-6)}{2}} + i\sqrt{\frac{10 - (-6)}{2}}\right) = \pm\left(\sqrt{2} + i\sqrt{8}\right) = \pm\left(\sqrt{2} + i\,2\sqrt{2}\right)")
           ],
@@ -229,8 +241,8 @@ def records():
         q(5, "10-iii", 72, 78,
           [b("Find the square roots of «-5 - 12i».", "«-5 - 12i»-ன் வர்க்கமூலம் காண்க.")],
           [
-              b("Compute «|-5 - 12i| = 13». Since «b = -12 < 0», use the minus sign between real and imaginary parts.",
-                "«|-5 - 12i| = 13». «b = -12 < 0» என்பதால் நடுவில் கழித்தல் குறி இடவும்.",
+              b("For a root «w=x+iy», use «x^2+y^2=|-5-12i|=13» and «x^2-y^2=-5». For «x>0», the equation «2xy=-12» gives «y<0». The other root is «-w».",
+                "மூலம் «w=x+iy» எனில் «x^2+y^2=|-5-12i|=13», «x^2-y^2=-5». «x>0» எனக் கொண்டால் «2xy=-12» என்பதால் «y<0». மற்றொரு மூலம் «-w».",
                 r"w^2=-5-12i",
                 r"w = \pm\left(\sqrt{\frac{13 + (-5)}{2}} - i\sqrt{\frac{13 - (-5)}{2}}\right) = \pm(\sqrt{4} - i\sqrt{9}) = \pm(2 - 3i)")
           ],
@@ -247,10 +259,11 @@ def records():
           [b("If «z = x + iy» is a complex number such that «\\left|\\dfrac{z - 4i}{z + 4i}\\right| = 1», show that the locus of «z» is real axis.",
              "«z = x + iy» என்ற ஏதேனும் ஒரு கலப்பெண் «\\left|\\dfrac{z - 4i}{z + 4i}\\right| = 1» எனுமாறு அமைந்தால் «z»-ன் நியமப்பாதை மெய் அச்சு எனக் காட்டுக.")],
           [
-              b("Cross-multiply «|z - 4i| = |z + 4i|» and substitute «z = x + iy».",
-                "«|z - 4i| = |z + 4i|» என மாற்றி «z = x + iy» எனப் பிரதியிடவும்.",
+              b("The quotient is defined when «z\\ne -4i». Multiply by «|z+4i|>0» and substitute «z=x+iy». Both moduli are nonnegative, so squaring is reversible.",
+                "«z\\ne-4i» எனில் ஈவு வரையறுக்கப்பட்டுள்ளது. «|z+4i|>0»-ஆல் பெருக்கி «z=x+iy» எனப் பிரதியிடவும். இரு மட்டு மதிப்புகளும் குறையற்றவை என்பதால் வர்க்கப்படுத்திய சமன்பாட்டிலிருந்து முந்தைய சமன்பாட்டைப் பெறலாம்.",
                 r"\begin{aligned} |x + i(y - 4)| &= |x + i(y + 4)| \\ x^2 + (y - 4)^2 &= x^2 + (y + 4)^2 \\ y^2 - 8y + 16 &= y^2 + 8y + 16 \implies 16y = 0 \implies y = 0 \end{aligned}"),
-              b("The equation «y = 0» represents the real axis.", "«y = 0» என்பது மெய் அச்சின் சமன்பாடு ஆகும்.")
+              b("Every point on «y=0» has a nonzero denominator and satisfies the original condition.",
+                "«y=0» என்ற மெய் அச்சின் ஒவ்வொரு புள்ளிக்கும் பகுதி பூச்சியமற்றது. அவை கொடுக்கப்பட்ட நிபந்தனையை நிறைவு செய்கின்றன.")
           ],
           [
               b("Geometrically, «|z - 4i| = |z - (-4i)|» is the perpendicular bisector of the segment joining «(0, 4)» and «(0, -4)», which is the real axis «y = 0».",
@@ -262,18 +275,19 @@ def records():
           [b("If «z = x + iy» is a complex number such that «\\operatorname{Im}\\left(\\dfrac{2z + 1}{iz + 1}\\right) = 0», show that the locus of «z» is «2x^2 + 2y^2 + x - 2y = 0».",
              "«z = x + iy» என்ற ஏதேனும் ஒரு கலப்பெண் «\\operatorname{Im}\\left(\\dfrac{2z + 1}{iz + 1}\\right) = 0» எனுமாறு அமைந்தால் «z»-ன் நியமப்பாதை «2x^2 + 2y^2 + x - 2y = 0» எனக்காட்டுக.")],
           [
-              b("Substitute «z = x + iy» into numerator and denominator.",
-                "தொகுதி மற்றும் பகுதியில் «z = x + iy» எனப் பிரதியிடவும்.",
+              b("Substitute «z=x+iy». The denominator is zero at «(x,y)=(0,1)», so exclude that point.",
+                "«z=x+iy» எனப் பிரதியிடவும். «(x,y)=(0,1)» என்ற புள்ளியில் பகுதி பூச்சியமாகும். எனவே அந்தப் புள்ளியை நீக்கவும்.",
                 r"\frac{2(x + iy) + 1}{i(x + iy) + 1} = \frac{(2x + 1) + i(2y)}{(1 - y) + ix}"),
-              b("Multiply numerator and denominator by «(1 - y) - ix» and set the imaginary part of the numerator to 0 (with «(1-y)^2+x^2 \\neq 0»).",
-                "பகுதியின் இணை «(1 - y) - ix»-ஆல் பெருக்கி கற்பனைப் பகுதியை 0-க்குச் சமப்படுத்துக.",
+              b("Multiply numerator and denominator by «(1-y)-ix». The new denominator «(1-y)^2+x^2» is positive on the domain, so set the imaginary part of the numerator to zero.",
+                "தொகுதியையும் பகுதியையும் «(1-y)-ix»-ஆல் பெருக்கவும். வரையறைப் பகுதியில் புதிய பகுதி «(1-y)^2+x^2» மிகையானது. எனவே தொகுதியின் கற்பனைப் பகுதியைப் பூச்சியத்திற்குச் சமப்படுத்தவும்.",
                 r"2y(1 - y) - x(2x + 1) = 0 \implies 2y - 2y^2 - 2x^2 - x = 0 \implies 2x^2 + 2y^2 + x - 2y = 0")
           ],
           [
-              b("Notice «z \\neq i» (i.e., «(x, y) \\neq (0, 1)») so the denominator «iz + 1» is nonzero.",
-                "பகுதி «iz + 1» பூச்சியமாகாமல் இருக்க «z \\neq i» (அதாவது «(0, 1)» தவிர) இருக்க வேண்டும்.")
+              b("Both printed questions give the circle equation. The point «(0,1)» satisfies that equation. The original quotient is undefined there.",
+                "இரு பாடநூல் வினாக்களிலும் வட்டச் சமன்பாடு கொடுக்கப்பட்டுள்ளது. «(0,1)» அச்சமன்பாட்டை நிறைவு செய்கிறது. அப்புள்ளியில் அசல் ஈவு வரையறுக்கப்படவில்லை.")
           ],
-          b("Shown: «2x^2 + 2y^2 + x - 2y = 0»", "நிறுவப்பட்டது: «2x^2 + 2y^2 + x - 2y = 0»", r"2x^2 + 2y^2 + x - 2y = 0")),
+          b("The locus is the stated circle with «(0,1)» excluded.", "நியமப்பாதை என்பது «(0,1)» நீக்கப்பட்ட கொடுக்கப்பட்ட வட்டம்.",
+            r"2x^2+2y^2+x-2y=0", r"(x,y)\ne(0,1)")),
 
         q(6, "3-i", 75, 81,
           [b("Obtain the Cartesian form of the locus of «z = x + iy» for «[\\operatorname{Re}(iz)]^2 = 3».",
@@ -455,14 +469,16 @@ def records():
               b("Convert the numerator «-1 + i» (Quadrant II) to polar form.",
                 "தொகுதி «-1 + i»-ஐத் துருவ வடிவிற்கு மாற்றுக (இரண்டாம் கால்பகுதி).",
                 r"-1 + i = \sqrt{2}\left(\cos\frac{3\pi}{4} + i\sin\frac{3\pi}{4}\right)"),
-              b("Divide by subtracting arguments.", "வகுத்தலில் கோணங்களைக் கழிக்கவும்.",
+              b("Write «\\operatorname{cis}\\theta=\\cos\\theta+i\\sin\\theta». The divisor has modulus 1, so the quotient keeps the numerator's modulus and subtracts the angles.",
+                "«\\operatorname{cis}\\theta=\\cos\\theta+i\\sin\\theta» என்க. பகுதியின் மட்டு 1; எனவே ஈவின் மட்டு தொகுதியின் மட்டுக்குச் சமம். கோணங்களைக் கழிக்கவும்.",
                 r"\frac{\sqrt{2}\operatorname{cis}\frac{3\pi}{4}}{\operatorname{cis}\frac{\pi}{3}} = \sqrt{2}\operatorname{cis}\left(\frac{3\pi}{4} - \frac{\pi}{3}\right) = \sqrt{2}\operatorname{cis}\frac{5\pi}{12}"),
               b("Write the general polar form.", "பொது துருவ வடிவில் எழுதுக.",
                 r"\sqrt{2}\left(\cos\left(2k\pi + \frac{5\pi}{12}\right) + i\sin\left(2k\pi + \frac{5\pi}{12}\right)\right),\quad k \in \mathbb{Z}")
           ],
           [
-              b("Dividing in polar form divides the moduli and subtracts the arguments: «\\dfrac{r_1\\operatorname{cis}\\theta_1}{r_2\\operatorname{cis}\\theta_2} = \\dfrac{r_1}{r_2}\\operatorname{cis}(\\theta_1 - \\theta_2)».",
-                "துருவ வடிவில் வகுக்கும்போது மட்டுக்களை வகுத்து வீச்சுகளைக் கழிக்க வேண்டும்.")
+              b("For a divisor of modulus «r_2>0», divide the moduli and subtract the arguments.",
+                "பகுதியின் மட்டு «r_2>0» எனில் மட்டுக்களை வகுத்து வீச்சுகளைக் கழிக்கவும்.",
+                r"\begin{aligned}\frac{r_1\operatorname{cis}\theta_1}{r_2\operatorname{cis}\theta_2}&=\frac{r_1}{r_2}\operatorname{cis}(\theta_1-\theta_2)\end{aligned}")
           ],
           b("Polar form", "துருவ வடிவம்", r"\sqrt{2}\left(\cos\left(2k\pi + \frac{5\pi}{12}\right) + i\sin\left(2k\pi + \frac{5\pi}{12}\right)\right),\; k \in \mathbb{Z}")),
 
@@ -523,8 +539,10 @@ def records():
                 r"மெய்ப்பகுதி எதிர்மமாக இருந்தால், முதன்மை நேர்மாறு டேன் மதிப்புக்கும் வீச்சுக்கும் «\pi» வேறுபாடு இருக்கலாம். எடுத்துக்காட்டாக, «1+i» என்ற மூன்று காரணிகளை எடுத்துக்கொள்க. அவற்றின் பெருக்கற்பலன் «-2+2i».",
                 r"\sum_{r=1}^3\tan^{-1}(1)=\dfrac{3\pi}{4}",
                 r"\tan^{-1}\left(\dfrac{2}{-2}\right)=-\dfrac{\pi}{4}"),
-              b(r"The difference is «\pi», so the formula as printed fails here. If a real part in a denominator is zero, its displayed quotient is undefined. For nonzero complex numbers, use their actual arguments instead.",
-                r"வேறுபாடு «\pi». எனவே அச்சிட்ட சூத்திரம் இங்கு பொருந்தாது. பகுதியிலுள்ள மெய்ப்பகுதி பூச்சியமெனில், அந்தப் பின்னம் வரையறுக்கப்படாது. பூச்சியமற்ற கலப்பெண்களின் உண்மையான வீச்சுகளைப் பயன்படுத்தலாம்."),
+              b(r"The difference is «\pi», so the formula as printed fails here. If a real part in a denominator is zero, its displayed quotient is undefined.",
+                r"வேறுபாடு «\pi». எனவே அச்சிட்ட சூத்திரம் இங்கு பொருந்தாது. பகுதியிலுள்ள மெய்ப்பகுதி பூச்சியமெனில், அந்தப் பின்னம் வரையறுக்கப்படாது."),
+              b(r"Whenever the printed ratios are defined, each inverse tangent differs from the corresponding argument by a multiple of «\pi». The arguments add up to the product's argument modulo «2\pi», so the inverse tangents satisfy the same relation modulo «\pi».",
+                r"அச்சிட்ட பின்னங்கள் வரையறுக்கப்படும்போது, ஒவ்வொரு நேர்மாறு டேன் மதிப்புக்கும் அதற்குரிய வீச்சுக்கும் உள்ள வேறுபாடு «\pi»-ன் முழு மடங்கு. வீச்சுகளின் கூடுதலுக்கும் பெருக்கற்பலனின் வீச்சுக்கும் உள்ள வேறுபாடு «2\pi»-ன் முழு மடங்கு. எனவே நேர்மாறு டேன் மதிப்புகளின் உறவில் வேறுபாடு «\pi»-ன் முழு மடங்கு."),
           ],
           b(r"With principal inverse tangents and all printed quotients defined, the general relation is modulo π.",
             r"அச்சிட்ட எல்லாப் பின்னங்களும் வரையறுக்கப்படும்போது, முதன்மை நேர்மாறு டேன் மதிப்புகளுக்கிடையிலான பொது உறவு பின்வருமாறு. வேறுபாடு π-ன் முழு மடங்கு.",
@@ -535,13 +553,16 @@ def records():
           [b("If «\\dfrac{1 + z}{1 - z} = \\cos 2\\theta + i\\sin 2\\theta», show that «z = i\\tan\\theta».",
              "«\\dfrac{1 + z}{1 - z} = \\cos 2\\theta + i\\sin 2\\theta» எனில், «z = i\\tan\\theta» என நிறுவுக.")],
           [
-              b("Solve for «z» in terms of «e^{i2\\theta} = \\cos 2\\theta + i\\sin 2\\theta».",
-                "«e^{i2\\theta} = \\cos 2\\theta + i\\sin 2\\theta» எனக் கொண்டு «z»-க்குத் தீர்க்கவும்.",
-                r"\begin{aligned} 1 + z &= (1 - z)e^{i2\theta} \implies z(1 + e^{i2\theta}) = e^{i2\theta} - 1 \\ z &= \frac{e^{i2\theta} - 1}{e^{i2\theta} + 1} = \frac{e^{i\theta}(e^{i\theta} - e^{-i\theta})}{e^{i\theta}(e^{i\theta} + e^{-i\theta})} = \frac{2i\sin\theta}{2\cos\theta} = i\tan\theta \end{aligned}")
+              b("The given quotient requires «z\\ne1». Apply Euler’s formula to the right-hand side, cross-multiply and collect the terms containing «z».",
+                "கொடுக்கப்பட்ட ஈவு வரையறுக்கப்பட «z\\ne1» தேவை. வலப்பக்கத்தில் ஆய்லரின் சூத்திரத்தைப் பயன்படுத்திக் குறுக்குப் பெருக்கி «z» உள்ள உறுப்புகளைச் சேர்க்கவும்.",
+                r"\begin{aligned}1+z&=(1-z)e^{2i\theta}\\z(1+e^{2i\theta})&=e^{2i\theta}-1.\end{aligned}"),
+              b("If «e^{2i\\theta}=-1», the last equation gives «0=-2». Thus division by «1+e^{2i\\theta}» is valid and «\\cos\\theta\\ne0».",
+                "«e^{2i\\theta}=-1» எனில் கடைசிச் சமன்பாட்டிலிருந்து «0=-2» கிடைக்கும். எனவே «1+e^{2i\\theta}»-ஆல் வகுக்கலாம்; «\\cos\\theta\\ne0».",
+                r"\begin{aligned}z&=\frac{e^{2i\theta}-1}{e^{2i\theta}+1}\\&=\frac{e^{i\theta}-e^{-i\theta}}{e^{i\theta}+e^{-i\theta}}\\&=\frac{2i\sin\theta}{2\cos\theta}=i\tan\theta.\end{aligned}")
           ],
           [
-              b(r"The given fraction already requires «z\ne1». If «e^{2i\theta}=-1», then the cross-multiplied equation would give «1+z=-(1-z)», which simplifies to «1=-1». Thus «\cos\theta\ne0» whenever the given equality holds.",
-                r"கொடுக்கப்பட்ட பின்னம் வரையறுக்கப்பட «z\ne1» தேவை. «e^{2i\theta}=-1» எனில், குறுக்குப் பெருக்கலில் «1+z=-(1-z)» கிடைக்கும். இதைச் சுருக்க «1=-1» என்ற முரண்பாடு வருகிறது. எனவே கொடுத்த சமன்பாடு நிறைவேறும்போது «\cos\theta\ne0»."),
+              b(r"For real «\theta» with «\cos\theta\ne0», substitute «z=i\tan\theta» into the original quotient. Multiplying the numerator and denominator by «\cos\theta» gives «e^{i\theta}/e^{-i\theta}=e^{2i\theta}».",
+                r"மெய்க் கோணம் «\theta»-க்கு «\cos\theta\ne0» எனில், «z=i\tan\theta» என்பதை அசல் ஈவில் பிரதியிடவும். தொகுதியையும் பகுதியையும் «\cos\theta»-ஆல் பெருக்கினால் «e^{i\theta}/e^{-i\theta}=e^{2i\theta}» கிடைக்கும்."),
           ],
           b("Shown: «z = i\\tan\\theta»", "நிறுவப்பட்டது: «z = i\\tan\\theta»", r"z = i\tan\theta")),
 
@@ -557,8 +578,9 @@ def records():
                 r"\operatorname{cis}3\alpha + \operatorname{cis}3\beta + \operatorname{cis}3\gamma = 3\operatorname{cis}(\alpha+\beta+\gamma) \implies \cos 3\alpha + \cos 3\beta + \cos 3\gamma = 3\cos(\alpha+\beta+\gamma)")
           ],
           [
-              b("The algebraic identity «a+b+c=0 \\implies a^3+b^3+c^3=3abc» holds in «\\mathbb{C}» just as in «\\mathbb{R}».",
-                "«a+b+c=0 \\implies a^3+b^3+c^3=3abc» என்ற இயற்கணித முற்றொருமை கலப்பெண்களுக்கும் பொருந்தும்.")
+              b("To see the cubic identity, substitute «c=-a-b» and expand.",
+                "மூன்றாம் படி முற்றொருமையைப் பெற «c=-a-b» எனப் பிரதியிட்டு விரிக்கவும்.",
+                r"\begin{aligned}a^3+b^3+c^3&=a^3+b^3-(a+b)^3\\&=-3ab(a+b)=3abc.\end{aligned}")
           ],
           b("Shown: «\\cos 3\\alpha + \\cos 3\\beta + \\cos 3\\gamma = 3\\cos(\\alpha+\\beta+\\gamma)»",
             "நிறுவப்பட்டது", r"\cos 3\alpha + \cos 3\beta + \cos 3\gamma = 3\cos(\alpha+\beta+\gamma)")),
@@ -567,13 +589,13 @@ def records():
           [b("If «\\cos\\alpha + \\cos\\beta + \\cos\\gamma = \\sin\\alpha + \\sin\\beta + \\sin\\gamma = 0», show that «\\sin 3\\alpha + \\sin 3\\beta + \\sin 3\\gamma = 3\\sin(\\alpha + \\beta + \\gamma)».",
              "«\\cos\\alpha + \\cos\\beta + \\cos\\gamma = \\sin\\alpha + \\sin\\beta + \\sin\\gamma = 0» எனில், «\\sin 3\\alpha + \\sin 3\\beta + \\sin 3\\gamma = 3\\sin(\\alpha + \\beta + \\gamma)» என நிறுவுக.")],
           [
-              b("From part (i), «\\operatorname{cis}3\\alpha + \\operatorname{cis}3\\beta + \\operatorname{cis}3\\gamma = 3\\operatorname{cis}(\\alpha + \\beta + \\gamma)».",
-                "பகுதி (i)-லிருந்து «\\operatorname{cis}3\\alpha + \\operatorname{cis}3\\beta + \\operatorname{cis}3\\gamma = 3\\operatorname{cis}(\\alpha + \\beta + \\gamma)».",
+              b("Let «a=\\operatorname{cis}\\alpha», «b=\\operatorname{cis}\\beta» and «c=\\operatorname{cis}\\gamma». The two given sums make «a+b+c=0», so «a^3+b^3+c^3=3abc». Apply De Moivre’s theorem and equate imaginary parts.",
+                "«a=\\operatorname{cis}\\alpha», «b=\\operatorname{cis}\\beta», «c=\\operatorname{cis}\\gamma» என்க. கொடுக்கப்பட்ட இரு கூட்டல்களிலிருந்து «a+b+c=0»; எனவே «a^3+b^3+c^3=3abc». டி மாய்வரின் தேற்றத்தைப் பயன்படுத்திக் கற்பனைப் பகுதிகளைச் சமப்படுத்தவும்.",
                 r"\sin 3\alpha + \sin 3\beta + \sin 3\gamma = 3\sin(\alpha + \beta + \gamma)")
           ],
           [
-              b("Equating imaginary parts of the same complex identity proves part (ii) immediately.",
-                "அதே கலப்பெண் முற்றொருமையின் கற்பனைப் பகுதிகளைச் சமப்படுத்தினால் பகுதி (ii) உடனே கிடைக்கும்.")
+              b("Expanding «c^3=-(a+b)^3» gives the cubic identity. The product «abc» has angle «\\alpha+\\beta+\\gamma» and modulus 1.",
+                "«c^3=-(a+b)^3»-ஐ விரித்தால் மூன்றாம் படி முற்றொருமை கிடைக்கும். «abc»-ன் வீச்சு «\\alpha+\\beta+\\gamma», மட்டு 1.")
           ],
           b("Shown: «\\sin 3\\alpha + \\sin 3\\beta + \\sin 3\\gamma = 3\\sin(\\alpha+\\beta+\\gamma)»",
             "நிறுவப்பட்டது", r"\sin 3\alpha + \sin 3\beta + \sin 3\gamma = 3\sin(\alpha+\beta+\gamma)")),
@@ -582,8 +604,8 @@ def records():
           [b("If «z = x + iy» and «\\arg\\left(\\dfrac{z - i}{z + 2}\\right) = \\dfrac{\\pi}{4}», show that «x^2 + y^2 + 3x - 3y + 2 = 0».",
              "«z = x + iy» மற்றும் «\\arg\\left(\\dfrac{z - i}{z + 2}\\right) = \\dfrac{\\pi}{4}» எனில், «x^2 + y^2 + 3x - 3y + 2 = 0» எனக்காட்டுக.")],
           [
-              b("Substitute «z = x + iy» and rationalize «\\dfrac{x + i(y-1)}{(x+2) + iy}».",
-                "«z = x + iy» எனப் பிரதியிட்டுப் பகுதியை மெய்யாக்கவும்.",
+              b("The given argument requires a defined, nonzero quotient. Hence «z\\ne-2» and «z\\ne i». Substitute «z=x+iy» and rationalize the denominator.",
+                "கொடுக்கப்பட்ட வீச்சுக்கு ஈவு வரையறுக்கப்பட்டதாகவும் பூச்சியமற்றதாகவும் இருக்க வேண்டும். எனவே «z\\ne-2», «z\\ne i». «z=x+iy» எனப் பிரதியிட்டுப் பகுதியை மெய்யாக்கவும்.",
                 r"\frac{x + i(y-1)}{(x+2) + iy} = \frac{\bigl(x(x+2) + y(y-1)\bigr) + i\bigl((x+2)(y-1) - xy\bigr)}{(x+2)^2 + y^2}"),
               b("Since the argument is «\\dfrac{\\pi}{4}», the real and imaginary parts are equal and positive, so «\\tan\\frac{\\pi}{4} = 1» gives:",
                 "வீச்சு «\\dfrac{\\pi}{4}» என்பதால் மெய் மற்றும் கற்பனைப் பகுதிகள் சமமாகவும் நேர்மமாகவும் இருக்கும். எனவே:",

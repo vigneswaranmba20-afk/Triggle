@@ -15,7 +15,8 @@ def records():
         q(1, "1", 54, 60,
           [b("Simplify: «i^{1947} + i^{1950}»", "சுருக்குக: «i^{1947} + i^{1950}»")],
           [
-              b("Divide each exponent by 4 because «i^4 = 1».", "«i^4 = 1» என்பதால் ஒவ்வொரு அடுக்கையும் 4-ஆல் வகுக்கவும்.",
+              b("Use the remainder of each exponent on division by 4, since «i^4=1».",
+                "«i^4=1» என்பதால் ஒவ்வொரு அடுக்கையும் 4-ஆல் வகுக்கும்போது கிடைக்கும் மீதியைப் பயன்படுத்துக.",
                 r"\begin{aligned} 1947 &= 4(486) + 3 \implies i^{1947} = i^3 = -i \\ 1950 &= 4(487) + 2 \implies i^{1950} = i^2 = -1 \end{aligned}"),
               b("Add the two simplified values.", "இரு மதிப்புகளையும் கூட்டவும்.",
                 r"i^{1947} + i^{1950} = -i + (-1) = -1 - i")
@@ -31,7 +32,8 @@ def records():
         q(1, "2", 54, 60,
           [b("Simplify: «i^{1948} - i^{-1869}»", "சுருக்குக: «i^{1948} - i^{-1869}»")],
           [
-              b("Reduce both exponents modulo 4.", "இரு அடுக்குகளையும் 4-ன் மடங்காகச் சுருக்கவும்.",
+              b("Write each exponent as a multiple of 4 plus a remainder from 0 to 3.",
+                "ஒவ்வொரு அடுக்கையும் 4-ன் ஒரு மடங்குடன் 0 முதல் 3 வரையிலான மீதியைக் கூட்டி எழுதவும்.",
                 r"\begin{aligned} 1948 &= 4(487) + 0 \implies i^{1948} = i^0 = 1 \\ -1869 &= 4(-468) + 3 \implies i^{-1869} = i^3 = -i \end{aligned}"),
               b("Subtract the second term from the first.", "முதல் உறுப்பிலிருந்து இரண்டாவது உறுப்பைக் கழிக்கவும்.",
                 r"i^{1948} - i^{-1869} = 1 - (-i) = 1 + i")
@@ -274,8 +276,8 @@ def records():
                 "«\\text{LHS} = \\text{RHS} = 6 - 7i» என்பதால் கூட்டலின் சேர்ப்புப் பண்பு நிறுவப்பட்டது.")
           ],
           [
-              b("Associativity of addition means the grouping of parentheses does not change the sum.",
-                "கூட்டலின் சேர்ப்புப் பண்பு என்பது அடைப்புக்குறிகளின் வரிசையை மாற்றினாலும் கூடுதல் மாறாது என்பதாகும்."),
+              b("Associativity lets us regroup the same terms in the same order. Both groupings give the same sum.",
+                "உறுப்புகளின் வரிசையைப் பேணியபடி அவற்றை வேறு விதமாகத் தொகுத்தாலும் கூடுதல் மாறாது. இதுவே கூட்டலின் சேர்ப்புப் பண்பு."),
               b("Verification: both sides have real part «1 + 0 + 5 = 6» and imaginary part «-3 - 4 + 0 = -7».",
                 "சரிபார்ப்பு: இரு பக்கங்களிலும் மெய்ப்பகுதி «6», கற்பனைப் பகுதி «-7».")
           ],
@@ -336,7 +338,9 @@ def records():
           [
               b("The additive inverse of «z» is «-z», and for «z = x + iy \\neq 0» the multiplicative inverse is «z^{-1} = \\dfrac{x - iy}{x^2 + y^2}».",
                 "«z»-ன் கூட்டல் நேர்மாறு «-z»; மேலும் «z = x + iy \\neq 0»-ன் பெருக்கல் நேர்மாறு «z^{-1} = \\dfrac{x - iy}{x^2 + y^2}» ஆகும்.",
-                r"\begin{aligned} -z_1 &= -2 - 5i, & z_1^{-1} &= \frac{2 - 5i}{2^2 + 5^2} = \frac{1}{29}(2 - 5i) \\ -z_2 &= 3 + 4i, & z_2^{-1} &= \frac{-3 + 4i}{(-3)^2 + (-4)^2} = \frac{1}{25}(-3 + 4i) \\ -z_3 &= -1 - i, & z_3^{-1} &= \frac{1 - i}{1^2 + 1^2} = \frac{1}{2}(1 - i) \end{aligned}")
+                r"\begin{aligned}-z_1&=-2-5i\\z_1^{-1}&=\frac{2-5i}{2^2+5^2}=\frac{1}{29}(2-5i)\end{aligned}",
+                r"\begin{aligned}-z_2&=3+4i\\z_2^{-1}&=\frac{-3+4i}{(-3)^2+(-4)^2}=\frac{1}{25}(-3+4i)\end{aligned}",
+                r"\begin{aligned}-z_3&=-1-i\\z_3^{-1}&=\frac{1-i}{1^2+1^2}=\frac12(1-i)\end{aligned}")
           ],
           [
               b("Verification: «z_1 + (-z_1) = 0» and «z_1 \\cdot z_1^{-1} = \\dfrac{(2+5i)(2-5i)}{29} = \\dfrac{4+25}{29} = 1».",
@@ -345,7 +349,9 @@ def records():
                 "பொதுவான தவறு: பகுதியில் «x^2 + y^2»-க்குப் பதிலாக «x^2 - y^2» என எழுதுவது அல்லது கற்பனைப் பகுதியின் குறியை மாற்ற மறப்பது.")
           ],
           b("Additive and multiplicative inverses", "கூட்டல் மற்றும் பெருக்கல் நேர்மாறுகள்",
-            r"-z_1 = -2-5i,\; z_1^{-1}=\frac{1}{29}(2-5i);\quad -z_2 = 3+4i,\; z_2^{-1}=\frac{1}{25}(-3+4i);\quad -z_3 = -1-i,\; z_3^{-1}=\frac{1}{2}(1-i)")),
+            r"-z_1=-2-5i,\quad z_1^{-1}=\frac{1}{29}(2-5i)",
+            r"-z_2=3+4i,\quad z_2^{-1}=\frac{1}{25}(-3+4i)",
+            r"-z_3=-1-i,\quad z_3^{-1}=\frac{1}{2}(1-i)")),
 
         # --- Exercise 2.4 (EN p.65, TA p.71) ---
         q(4, "1-i", 65, 71,
@@ -373,8 +379,8 @@ def records():
                 r"\frac{10 - 5i}{6 + 2i} = \frac{(10 - 5i)(6 - 2i)}{(6 + 2i)(6 - 2i)} = \frac{60 - 20i - 30i + 10i^2}{36 + 4} = \frac{50 - 50i}{40} = \frac{5}{4}(1 - i)")
           ],
           [
-              b("Because «(a+ib)(a-ib) = a^2 + b^2», multiplying by the conjugate turns the denominator into a positive real number.",
-                "«(a+ib)(a-ib) = a^2 + b^2» என்பதால் இணைக் கலப்பெண்ணால் பெருக்கினால் பகுதி ஒரு மிகை மெய்யெண்ணாகும்."),
+              b("For a nonzero denominator «a+ib», its product with its conjugate is «a^2 + b^2 > 0». Here that product is «6^2+2^2=40».",
+                "பூச்சியமற்ற பகுதி «a+ib»-ஐ அதன் இணைக் கலப்பெண்ணால் பெருக்கினால் «a^2 + b^2 > 0». இங்கு அப்பெருக்கற்பலன் «6^2+2^2=40»."),
               b("Verification: «(6+2i)\\cdot\\frac{5}{4}(1-i) = \\frac{5}{4}(6 - 6i + 2i + 2) = \\frac{5}{4}(8 - 4i) = 10 - 5i».",
                 "சரிபார்ப்பு: «(6+2i)\\cdot\\frac{5}{4}(1-i) = 10 - 5i».")
           ],
@@ -385,7 +391,7 @@ def records():
              "செவ்வக வடிவில் எழுதுக: «\\overline{3i} + \\dfrac{1}{2 - i}»")],
           [
               b("Take «\\overline{3i} = -3i» and rationalize «\\dfrac{1}{2-i}» using «2+i».",
-                "«\\overline{3i} = -3i» எனக் கொண்டு, «\\dfrac{1}{2-i}»-ஐ «2+i»-ஆல் பெருக்கிச் சுருக்கவும்.",
+                "«\\overline{3i} = -3i» எனக் கொண்டு, «\\dfrac{1}{2-i}»-ன் தொகுதியையும் பகுதியையும் «2+i»-ஆல் பெருக்கவும்.",
                 r"\overline{3i} + \frac{1}{2 - i} = -3i + \frac{2 + i}{2^2 + 1^2} = -3i + \frac{2}{5} + \frac{i}{5} = \frac{2}{5} - \frac{14i}{5}")
           ],
           [
@@ -407,12 +413,12 @@ def records():
                 r"\operatorname{Re}\left(\frac{1}{z}\right) = \frac{x}{x^2 + y^2}")
           ],
           [
-              b("Note that «\\operatorname{Re}(1/z) \\neq 1/\\operatorname{Re}(z)» in general; you must first rationalize the denominator.",
-                "பொதுவாக «\\operatorname{Re}(1/z) \\neq 1/\\operatorname{Re}(z)»; முதலில் பகுதியை மெய்யாக்க வேண்டும்."),
+              b("The two expressions can have different domains. At «z=3i», «\\operatorname{Re}(1/z)=0» but «1/\\operatorname{Re}(z)» is undefined.",
+                "இரு கோவைகளின் வரையறைப் பகுதிகள் வேறுபடலாம். «z=3i» எனில் «\\operatorname{Re}(1/z)=0»; ஆனால் «1/\\operatorname{Re}(z)» வரையறுக்கப்படவில்லை."),
               b("Common mistake: writing «\\dfrac{1}{x}» without rationalizing.",
                 "பொதுவான தவறு: பகுதியை மெய்யாக்காமல் «\\dfrac{1}{x}» என எழுதுவது.")
           ],
-          b("The real part is", "மெய்ப்பகுதி", r"\frac{x}{x^2 + y^2}")),
+          b("The real part for «z \\neq 0» is", "«z \\neq 0» எனில் மெய்ப்பகுதி", r"\frac{x}{x^2 + y^2}")),
 
         q(4, "2-ii", 65, 71,
           [b("If «z = x + iy», find «\\operatorname{Re}(i\\bar{z})» in rectangular form.",
@@ -527,7 +533,9 @@ def records():
                 r"\begin{aligned} \sqrt{3} + i &= 2\left(\cos\frac{\pi}{6} + i\sin\frac{\pi}{6}\right) \\ (\sqrt{3} + i)^n &= 2^n\left(\cos\frac{n\pi}{6} + i\sin\frac{n\pi}{6}\right) \end{aligned}"),
               b("For this to be real, the imaginary part must vanish: «\\sin\\frac{n\\pi}{6} = 0».",
                 "இது மெய் எண்ணாக இருக்க «\\sin\\frac{n\\pi}{6} = 0» ஆக வேண்டும்.",
-                r"\frac{n\pi}{6} = k\pi \implies n = 6k \implies \text{least positive } n = 6")
+                r"\frac{n\pi}{6} = k\pi \implies n = 6k,\quad k\in\mathbb{Z}"),
+              b("Since «n>0», the least allowed integer «k» is 1, giving «n=6».",
+                "«n>0» என்பதால் அனுமதிக்கப்படும் மீச்சிறு முழு எண் «k=1». எனவே «n=6».")
           ],
           [
               b("Verification by direct powers: «(\\sqrt{3}+i)^2 = 2+2i\\sqrt{3}», «(\\sqrt{3}+i)^3 = 8i», so «(\\sqrt{3}+i)^6 = (8i)^2 = -64 \\in \\mathbb{R}».",
@@ -543,9 +551,9 @@ def records():
           [
               b("From «(\\sqrt{3} + i)^n = 2^n\\left(\\cos\\frac{n\\pi}{6} + i\\sin\\frac{n\\pi}{6}\\right)», set the real part to 0.",
                 "«(\\sqrt{3} + i)^n = 2^n\\left(\\cos\\frac{n\\pi}{6} + i\\sin\\frac{n\\pi}{6}\\right)»-ல் மெய்ப்பகுதியை 0 ஆக்குக.",
-                r"\cos\frac{n\pi}{6} = 0 \implies \frac{n\pi}{6} = (2k+1)\frac{\pi}{2} \implies n = 3(2k+1)"),
-              b("For «k = 0», the least positive integer is «n = 3».",
-                "«k = 0» எனில் மீச்சிறு மிகை முழு எண் «n = 3».")
+                r"\begin{aligned}\cos\frac{n\pi}{6} = 0&\implies \frac{n\pi}{6} = (2k+1)\frac{\pi}{2} \\ &\implies n = 3(2k+1),\quad k\in\mathbb{Z}\end{aligned}"),
+              b("For «n>0», the least allowed integer «k» is 0, giving «n=3». The modulus «2^n>0» ensures the resulting imaginary number is nonzero.",
+                "«n>0» என்பதால் அனுமதிக்கப்படும் மீச்சிறு முழு எண் «k=0». எனவே «n=3». மட்டு «2^n>0» என்பதால் கிடைக்கும் கற்பனை எண் பூச்சியமற்றது.")
           ],
           [
               b("Verification: «(\\sqrt{3}+i)^3 = 3\\sqrt{3} + 9i + 3\\sqrt{3}i^2 + i^3 = 8i», which is purely imaginary.",

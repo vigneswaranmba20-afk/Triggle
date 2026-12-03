@@ -470,8 +470,8 @@ const ComplexLabs = (() => {
       title: { en: 'Geometry and locus of complex numbers', ta: 'கலப்பெண்களின் வடிவியலும் நியமப்பாதையும்' },
       subtitle: { en: 'Section 2.6 · Circles |z − z₀| = r & perpendicular bisectors', ta: 'பிரிவு 2.6 · வட்டம் |z − z₀| = r மற்றும் செங்குத்து இருசமவெட்டி' },
       meaning: {
-        en: 'A locus is the set of all points z satisfying a geometric condition. |z − z₀| = r means every point at distance r from z₀ (a circle), while |z − z₁| = |z − z₂| means every point equidistant from z₁ and z₂ (the perpendicular bisector).',
-        ta: 'ஒரு வடிவியல் நிபந்தனையை நிறைவு செய்யும் அனைத்து z புள்ளிகளின் தொகுப்பே நியமப்பாதை. |z − z₀| = r என்பது z₀-லிருந்து r தொலைவில் உள்ள வட்டம்; |z − z₁| = |z − z₂| என்பது செங்குத்து இருசமவெட்டி.'
+        en: 'A locus is the set of all points z satisfying a geometric condition. For r > 0, |z − z₀| = r is the circle of points at distance r from z₀. For distinct z₁ and z₂, |z − z₁| = |z − z₂| is their perpendicular bisector.',
+        ta: 'ஒரு வடிவியல் நிபந்தனையை நிறைவு செய்யும் அனைத்து z புள்ளிகளின் தொகுப்பே நியமப்பாதை. r > 0 எனில் |z − z₀| = r என்பது z₀-லிருந்து r தொலைவிலுள்ள வட்டம். z₁, z₂ வெவ்வேறு புள்ளிகள் எனில் |z − z₁| = |z − z₂| என்பது அவற்றை இணைக்கும் கோட்டுத்துண்டின் செங்குத்து இருசமவெட்டி.'
       },
       why: {
         en: 'Substituting z = x + iy and squaring both sides converts distance formulas directly into Cartesian equations: (x − x₀)² + (y − y₀)² = r² for a circle, or a linear equation ax + by + c = 0 for a perpendicular bisector.',
@@ -506,9 +506,9 @@ const ComplexLabs = (() => {
         const planeHost = document.createElement('div');
         const mathHost = document.createElement('div'); mathHost.className = 'lab-output';
         mathHost.setAttribute('aria-live', 'polite');
-        const sx = slider(T(lang, 'Center x₀', 'மையம் x₀'), -2, 2, 1, cx, v => { cx = v; draw(); });
-        const sy = slider(T(lang, 'Center y₀', 'மையம் y₀'), -2, 2, 1, cy, v => { cy = v; draw(); });
-        const sr = slider(T(lang, 'Radius r', 'ஆரம் r'), 1, 3, 1, rad, v => { rad = v; draw(); });
+        const sx = slider(T(lang, 'Center x₀', 'மையம் x₀'), -2, 2, 1, cx, v => { cx = v; adjustCircle(); });
+        const sy = slider(T(lang, 'Center y₀', 'மையம் y₀'), -2, 2, 1, cy, v => { cy = v; adjustCircle(); });
+        const sr = slider(T(lang, 'Radius r', 'ஆரம் r'), 1, 3, 1, rad, v => { rad = v; adjustCircle(); });
         const modes = [
           ['circle', T(lang, 'Circle |z − z₀| = r', 'வட்டம் |z − z₀| = r')],
           ['bisector', T(lang, 'Bisector |z − 2| = |z + 2|', 'இருசமவெட்டி |z − 2| = |z + 2|')],
@@ -518,14 +518,18 @@ const ComplexLabs = (() => {
           mode = m;
           if (m === 'ex26') { cx = 2; cy = 1; rad = 3; sx.set(2); sy.set(1); sr.set(3); }
           else if (m === 'circle') { cx = 1; cy = 1; rad = 2; sx.set(1); sy.set(1); sr.set(2); }
-          chips.forEach((c, j) => c.setAttribute('aria-pressed', String(j === idx)));
-          ctrl.hidden = (mode === 'bisector');
           draw();
         }, idx === 0));
         presets.append(...chips);
         ctrl.append(sx.wrap, sy.wrap, sr.wrap);
         host.append(presets, ctrl, planeHost, mathHost);
+        function adjustCircle() {
+          mode = 'circle';
+          draw();
+        }
         function draw() {
+          chips.forEach((chip, i) => chip.setAttribute('aria-pressed', String(modes[i][0] === mode)));
+          ctrl.hidden = mode === 'bisector';
           const pl = makePlane(6);
           if (mode === 'bisector') {
             pl.svg.append(svgEl('line', { x1: pl.toX(0), y1: pl.pad, x2: pl.toX(0), y2: pl.size - pl.pad, stroke: COL.maroon, 'stroke-width': 2.5 }));
@@ -539,7 +543,7 @@ const ComplexLabs = (() => {
             return;
           }
           const rPx = (rad / 12) * pl.span;
-          pl.svg.append(svgEl('circle', { cx: pl.toX(cx), cy: pl.toY(cy), r: rPx, fill: 'rgba(183,146,83,0.12)', stroke: COL.maroon, 'stroke-width': 2.2 }));
+          pl.svg.append(svgEl('circle', { cx: pl.toX(cx), cy: pl.toY(cy), r: rPx, fill: 'none', stroke: COL.maroon, 'stroke-width': 2.2 }));
           pl.svg.append(svgEl('circle', { cx: pl.toX(cx), cy: pl.toY(cy), r: 3.8, fill: COL.ink }));
           pl.svg.append(svgEl('line', { x1: pl.toX(cx), y1: pl.toY(cy), x2: pl.toX(cx + rad), y2: pl.toY(cy), stroke: COL.emerald, 'stroke-width': 1.8, 'stroke-dasharray': '4 3' }));
           planeHost.replaceChildren(pl.svg);
@@ -626,21 +630,21 @@ const ComplexLabs = (() => {
       title: { en: 'Multiplication as rotation and scaling', ta: 'சுழற்சியும் அளவுமாற்றமும் ஆகப் பெருக்கல்' },
       subtitle: { en: 'Section 2.7 · Euler form & geometric product z₁z₂', ta: 'பிரிவு 2.7 · ஆய்லர் வடிவமும் பெருக்கலின் வடிவியலும்' },
       meaning: {
-        en: 'In polar/Euler form, multiplying z₁ = r₁e^(iθ₁) by z₂ = r₂e^(iθ₂) scales the length by r₂ and rotates counterclockwise by angle θ₂. Division divides the lengths and subtracts the angles.',
-        ta: 'துருவ/ஆய்லர் வடிவில் z₁ = r₁e^(iθ₁)-ஐ z₂ = r₂e^(iθ₂)-ஆல் பெருக்கும்போது நீளம் r₂ மடங்காகவும் கோணம் θ₂ அளவுக்குக் கடிகார எதிர்த்திசையில் சுழலும்.'
+        en: 'For a nonzero multiplier z₂ = r₂e^(iθ₂), multiplication scales length by r₂ and rotates through the signed angle θ₂. Positive angles turn counterclockwise. Dividing by z₂ scales length by 1/r₂ and rotates through −θ₂.',
+        ta: 'பூச்சியமற்ற z₂ = r₂e^(iθ₂)-ஆல் பெருக்கும்போது நீளம் r₂ மடங்காகி, குறியுடன் கூடிய கோணம் θ₂ அளவுக்குச் சுழலும். மிகைக் கோணம் கடிகார எதிர்த்திசையைக் குறிக்கும். z₂-ஆல் வகுக்கும்போது நீளம் 1/r₂ மடங்காகி, −θ₂ அளவுக்குச் சுழலும்.'
       },
       why: {
         en: 'Using e^(iθ₁)·e^(iθ₂) = e^(i(θ₁+θ₂)) (or the cos/sin addition identities), moduli multiply (r₁r₂) while arguments add (θ₁ + θ₂). Multiplying by e^(iθ) with r = 1 is a pure rotation!',
         ta: 'e^(iθ₁)·e^(iθ₂) = e^(i(θ₁+θ₂)) விதிப்படி மட்டுகள் பெருக்கப்படும் (r₁r₂), வீச்சுகள் கூட்டப்படும் (θ₁ + θ₂). r = 1 கொண்ட e^(iθ)-ஆல் பெருக்குவது தூய சுழற்சியாகும்!'
       },
-      rule: '(r_1\\operatorname{cis}\\theta_1)(r_2\\operatorname{cis}\\theta_2) = r_1 r_2\\operatorname{cis}(\\theta_1 + \\theta_2),\\quad \\dfrac{z_1}{z_2} = \\dfrac{r_1}{r_2}\\operatorname{cis}(\\theta_1 - \\theta_2)',
+      rule: '\\begin{aligned}z_1 z_2 &= r_1 r_2\\operatorname{cis}(\\theta_1 + \\theta_2) \\\\ \\dfrac{z_1}{z_2} &= \\dfrac{r_1}{r_2}\\operatorname{cis}(\\theta_1 - \\theta_2),\\quad r_2>0\\end{aligned}',
       mistake: {
         en: 'Do not multiply the angles! In z₁z₂, radii multiply (r₁·r₂) while angles ADD (θ₁ + θ₂).',
         ta: 'கோணங்களைப் பெருக்கக் கூடாது! z₁z₂-இல் ஆரங்கள் பெருக்கப்படும் (r₁·r₂), ஆனால் கோணங்கள் கூட்டப்படும் (θ₁ + θ₂).'
       },
       remember: {
-        en: 'Multiply lengths, add angles; divide lengths, subtract angles. Multiplying by i = cis(90°) rotates any complex number by +90°.',
-        ta: 'பெருக்கலில் நீளங்களைப் பெருக்கி கோணங்களைக் கூட்டுக; வகுத்தலில் நீளங்களை வகுத்து கோணங்களைக் கழிக்க.'
+        en: 'The zero complex number has no argument. Dividing by 0 is undefined. To give a principal argument for a nonzero result, adjust the angle by a multiple of 2π into (−π, π].',
+        ta: 'பூச்சியக் கலப்பெண்ணுக்கு வீச்சு இல்லை. 0-ஆல் வகுத்தல் வரையறுக்கப்படவில்லை. பூச்சியமற்ற முடிவின் முதன்மை வீச்சைக் காண, கோணத்தை 2π-இன் மடங்கைக் கூட்டியோ கழித்தோ (−π, π] இடைவெளிக்குள் கொண்டுவருக.'
       },
       check: {
         prompt: { en: 'If z₁ = 2 cis 30° and z₂ = 3 cis 60°, what is z₁z₂?', ta: 'z₁ = 2 cis 30° மற்றும் z₂ = 3 cis 60° எனில், z₁z₂ என்ன?' },

@@ -134,7 +134,7 @@ def run(build, shots):
                 for lang in ('en', 'ta'):
                     for route, endpoint in (
                         ('g12-ch2-ex2.2-q2-i', 'C'), ('g12-ch2-ex2.2-q2-ii', 'E'),
-                        ('g12-ch2-ex2.9-q3', '(1, 1)'),
+                        ('g12-ch2-ex2.5-q8', 'z+iz'), ('g12-ch2-ex2.9-q3', '(1, 1)'),
                     ):
                         p.goto(f'{url}?lang={lang}#{route}')
                         expect(p.locator('main')).to_have_attribute('data-route', route)
@@ -184,6 +184,26 @@ def run(build, shots):
                     if scene in (1, 8):
                         expect(p.locator('.cx-presets button[aria-pressed="true"]')).to_have_count(0)
                     check_layout(p)
+
+                p.goto(f'{url}?lang={lang}#complex-lab-5')
+                expect(p.locator('main')).to_have_attribute('data-route', 'complex-lab-5')
+                modes = p.locator('.cx-presets button')
+                modes.nth(2).tap()
+                expect(modes.nth(2)).to_have_attribute('aria-pressed', 'true')
+                expect(p.locator('.cx-svg circle').first).to_have_attribute('fill', 'none')
+                p.locator('.cx-controls input').last.fill('1')
+                expect(modes.first).to_have_attribute('aria-pressed', 'true')
+                expect(modes.nth(2)).to_have_attribute('aria-pressed', 'false')
+                assert any(r'(y - (1))^2 = 1' in tex for tex in p.locator('.lab-output annotation').all_text_contents())
+                modes.nth(1).tap()
+                expect(p.locator('.cx-controls')).to_be_hidden()
+                assert any('x = 0' in tex for tex in p.locator('.lab-output annotation').all_text_contents())
+                check_layout(p)
+
+                p.goto(f'{url}?lang={lang}#complex-lab-7')
+                expect(p.locator('main')).to_have_attribute('data-route', 'complex-lab-7')
+                assert any('r_2>0' in tex for tex in p.locator('.concept-brief annotation').all_text_contents())
+                check_layout(p)
             print('PASS negative-square notation and plotted slider endpoints in both languages', flush=True)
 
             # MCQ feedback check on Ex 2.9 Q25 (option 1 is correct)
