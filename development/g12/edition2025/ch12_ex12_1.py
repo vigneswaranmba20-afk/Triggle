@@ -123,7 +123,7 @@ def records():
              b('The AND has zeros in its first two rows, so those rows come directly from C. Its only ones are already ones in C, leaving C unchanged.',
                'மற்றும் செயலியின் முதல் இரு நிரைகளிலும் பூச்சியங்கள். எனவே அவ்விரு நிரைகளும் C-இலிருந்து நேரடியாகக் கிடைக்கும். அதன் 1 உறுப்புகள் C-இல் ஏற்கெனவே 1 ஆக இருப்பதால் C மாறாது.'),
              'The result equals C.', 'பெறுபேறு C-க்குச் சமம்.',
-             r'(A\land B)\lor C=C'),
+             r'(A\land B)\lor C=\begin{pmatrix}1&1&0&1\\0&1&1&0\\1&1&1&1\end{pmatrix}'),
         item('9-i',
              b('Let M(x) denote the two-by-two matrix with every entry x. Multiply two such matrices.',
                'அனைத்து உறுப்புகளும் x கொண்ட 2×2 அணியை M(x) என்க. அத்தகைய இரு அணிகளைப் பெருக்குக.',
