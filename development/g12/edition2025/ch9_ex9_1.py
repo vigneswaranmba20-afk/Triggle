@@ -8,8 +8,8 @@ SOURCE = textbook_source('g12-ch9-ex9-1-2025.json')
 
 def records():
     q=partial(textbook_item,SOURCE)
-    partition=b('Include the lower bound 1 as the first endpoint. There are five equal subintervals.',
-                'கீழ் எல்லை 1-ஐ முதல் முனையாகச் சேர்க்கவும். ஐந்து சமப் பகுதி இடைவெளிகள் கிடைக்கும்.',
+    partition=b('Both editions list partition points starting at 1.1. Include the integral’s lower bound 1 as the first endpoint to obtain five equal subintervals.',
+                'இரு பதிப்புகளிலும் பிரிவினைப் புள்ளிகள் 1.1-இல் தொடங்குகின்றன. ஐந்து சமப் பகுதி இடைவெளிகள் கிடைக்க, தொகையீட்டின் கீழ் எல்லை 1-ஐ முதல் முனையாகச் சேர்க்கவும்.',
                 r'x_i=1+0.1i,\quad i=0,\ldots,5',r'\Delta x=0.1')
     return [
         q('1',[partition,b('Use the five left endpoints as rectangle heights.',

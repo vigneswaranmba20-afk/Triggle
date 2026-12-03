@@ -35,10 +35,16 @@ def verify():
     assert s.integrate(1/(4+x*x),(x,0,2))==pi/8
     assert s.diff(s.atan(a/2),a).is_positive
     assert pi*s.integrate(x*(a-x),(x,0,a))==pi*a**3/6
+    assert pi*s.integrate(x*(-2-x),(x,-2,0))==4*pi/3
+    assert pi*s.integrate(x*(0-x),(x,0,0))==0
     assert s.simplify(s.diff(x*x,x)/(2*x*x)-1/x)==0
     assert (x*x).subs(x,3)==9 and (s.exp(s.sin(u))/u).is_positive
     assert s.integrate(t*t*s.cos(t),(t,0,pi/2))==pi**2/4-2
     assert s.integrate(s.cos(t)**4,(t,0,pi/2))==3*pi/16
+    integrand=(4-x*x)**R(3,2)
+    assert s.integrate(integrand,(x,0,2))==3*pi
+    assert s.integrate(integrand,(x,0,-2))==-3*pi
+    assert s.integrate(integrand,(x,0,0))==0
 
     f=1/(1+t)
     integral_equation=s.integrate(f,(t,0,x))-x-s.integrate(t*f,(t,x,1))
@@ -49,12 +55,16 @@ def verify():
     assert f.subs(t,1)==R(1,2)
     expected=[1,3,3,4,4,3,3,3,2,1,4,2,2,4,4,4,3,4,2,1]
     assert SOURCE['printedAnswerKey']==expected
-    for row,key in zip(records(),expected,strict=True):
+    rows=records()
+    for row,key in zip(rows,expected,strict=True):
         evidence=SOURCE['questions'][row['key']]
         assert row['pages']=={'en':evidence['enPage'],'ta':evidence['taPage']}
         assert row['prompt']==evidence['prompt']
         assert row['options']==evidence['options'] and len(row['options'])==4
         assert row['correct']==([] if row['key']=='20' else [key])
+    answers={row['key']:row['answer']['math'] for row in rows}
+    assert answers['16']==[r'V=\dfrac{\pi|a|^3}{6}']
+    assert answers['19']==[r'I=\dfrac{3\pi a|a|^3}{16}']
     print('PASS 20 bilingual integration MCQs including the contradiction in the last printed problem.')
 
 
