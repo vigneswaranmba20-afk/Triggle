@@ -373,8 +373,8 @@ def records():
                 r"\frac{10 - 5i}{6 + 2i} = \frac{(10 - 5i)(6 - 2i)}{(6 + 2i)(6 - 2i)} = \frac{60 - 20i - 30i + 10i^2}{36 + 4} = \frac{50 - 50i}{40} = \frac{5}{4}(1 - i)")
           ],
           [
-              b("Because «(a+ib)(a-ib) = a^2 + b^2», multiplying by the conjugate turns the denominator into a positive real number.",
-                "«(a+ib)(a-ib) = a^2 + b^2» என்பதால் இணைக் கலப்பெண்ணால் பெருக்கினால் பகுதி ஒரு மிகை மெய்யெண்ணாகும்."),
+              b("For a nonzero denominator «a+ib», its product with its conjugate is «a^2 + b^2 > 0». Here that product is «6^2+2^2=40».",
+                "பூச்சியமற்ற பகுதி «a+ib»-ஐ அதன் இணைக் கலப்பெண்ணால் பெருக்கினால் «a^2 + b^2 > 0». இங்கு அப்பெருக்கற்பலன் «6^2+2^2=40»."),
               b("Verification: «(6+2i)\\cdot\\frac{5}{4}(1-i) = \\frac{5}{4}(6 - 6i + 2i + 2) = \\frac{5}{4}(8 - 4i) = 10 - 5i».",
                 "சரிபார்ப்பு: «(6+2i)\\cdot\\frac{5}{4}(1-i) = 10 - 5i».")
           ],
@@ -385,7 +385,7 @@ def records():
              "செவ்வக வடிவில் எழுதுக: «\\overline{3i} + \\dfrac{1}{2 - i}»")],
           [
               b("Take «\\overline{3i} = -3i» and rationalize «\\dfrac{1}{2-i}» using «2+i».",
-                "«\\overline{3i} = -3i» எனக் கொண்டு, «\\dfrac{1}{2-i}»-ஐ «2+i»-ஆல் பெருக்கிச் சுருக்கவும்.",
+                "«\\overline{3i} = -3i» எனக் கொண்டு, «\\dfrac{1}{2-i}»-ன் தொகுதியையும் பகுதியையும் «2+i»-ஆல் பெருக்கவும்.",
                 r"\overline{3i} + \frac{1}{2 - i} = -3i + \frac{2 + i}{2^2 + 1^2} = -3i + \frac{2}{5} + \frac{i}{5} = \frac{2}{5} - \frac{14i}{5}")
           ],
           [
@@ -407,12 +407,12 @@ def records():
                 r"\operatorname{Re}\left(\frac{1}{z}\right) = \frac{x}{x^2 + y^2}")
           ],
           [
-              b("Note that «\\operatorname{Re}(1/z) \\neq 1/\\operatorname{Re}(z)» in general; you must first rationalize the denominator.",
-                "பொதுவாக «\\operatorname{Re}(1/z) \\neq 1/\\operatorname{Re}(z)»; முதலில் பகுதியை மெய்யாக்க வேண்டும்."),
+              b("The two expressions can have different domains. At «z=3i», «\\operatorname{Re}(1/z)=0» but «1/\\operatorname{Re}(z)» is undefined.",
+                "இரு கோவைகளின் வரையறைப் பகுதிகள் வேறுபடலாம். «z=3i» எனில் «\\operatorname{Re}(1/z)=0»; ஆனால் «1/\\operatorname{Re}(z)» வரையறுக்கப்படவில்லை."),
               b("Common mistake: writing «\\dfrac{1}{x}» without rationalizing.",
                 "பொதுவான தவறு: பகுதியை மெய்யாக்காமல் «\\dfrac{1}{x}» என எழுதுவது.")
           ],
-          b("The real part is", "மெய்ப்பகுதி", r"\frac{x}{x^2 + y^2}")),
+          b("The real part for «z \\neq 0» is", "«z \\neq 0» எனில் மெய்ப்பகுதி", r"\frac{x}{x^2 + y^2}")),
 
         q(4, "2-ii", 65, 71,
           [b("If «z = x + iy», find «\\operatorname{Re}(i\\bar{z})» in rectangular form.",
@@ -527,7 +527,9 @@ def records():
                 r"\begin{aligned} \sqrt{3} + i &= 2\left(\cos\frac{\pi}{6} + i\sin\frac{\pi}{6}\right) \\ (\sqrt{3} + i)^n &= 2^n\left(\cos\frac{n\pi}{6} + i\sin\frac{n\pi}{6}\right) \end{aligned}"),
               b("For this to be real, the imaginary part must vanish: «\\sin\\frac{n\\pi}{6} = 0».",
                 "இது மெய் எண்ணாக இருக்க «\\sin\\frac{n\\pi}{6} = 0» ஆக வேண்டும்.",
-                r"\frac{n\pi}{6} = k\pi \implies n = 6k \implies \text{least positive } n = 6")
+                r"\frac{n\pi}{6} = k\pi \implies n = 6k,\quad k\in\mathbb{Z}"),
+              b("Since «n>0», the least allowed integer «k» is 1, giving «n=6».",
+                "«n>0» என்பதால் அனுமதிக்கப்படும் மீச்சிறு முழு எண் «k=1». எனவே «n=6».")
           ],
           [
               b("Verification by direct powers: «(\\sqrt{3}+i)^2 = 2+2i\\sqrt{3}», «(\\sqrt{3}+i)^3 = 8i», so «(\\sqrt{3}+i)^6 = (8i)^2 = -64 \\in \\mathbb{R}».",
@@ -543,9 +545,9 @@ def records():
           [
               b("From «(\\sqrt{3} + i)^n = 2^n\\left(\\cos\\frac{n\\pi}{6} + i\\sin\\frac{n\\pi}{6}\\right)», set the real part to 0.",
                 "«(\\sqrt{3} + i)^n = 2^n\\left(\\cos\\frac{n\\pi}{6} + i\\sin\\frac{n\\pi}{6}\\right)»-ல் மெய்ப்பகுதியை 0 ஆக்குக.",
-                r"\cos\frac{n\pi}{6} = 0 \implies \frac{n\pi}{6} = (2k+1)\frac{\pi}{2} \implies n = 3(2k+1)"),
-              b("For «k = 0», the least positive integer is «n = 3».",
-                "«k = 0» எனில் மீச்சிறு மிகை முழு எண் «n = 3».")
+                r"\begin{aligned}\cos\frac{n\pi}{6} = 0&\implies \frac{n\pi}{6} = (2k+1)\frac{\pi}{2} \\ &\implies n = 3(2k+1),\quad k\in\mathbb{Z}\end{aligned}"),
+              b("For «n>0», the least allowed integer «k» is 0, giving «n=3». The modulus «2^n>0» ensures the resulting imaginary number is nonzero.",
+                "«n>0» என்பதால் அனுமதிக்கப்படும் மீச்சிறு முழு எண் «k=0». எனவே «n=3». மட்டு «2^n>0» என்பதால் கிடைக்கும் கற்பனை எண் பூச்சியமற்றது.")
           ],
           [
               b("Verification: «(\\sqrt{3}+i)^3 = 3\\sqrt{3} + 9i + 3\\sqrt{3}i^2 + i^3 = 8i», which is purely imaginary.",

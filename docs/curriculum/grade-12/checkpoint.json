@@ -1306,7 +1306,14 @@
       "g12-ch9-ex9.8-q6",
       "g12-ch9-ex9.8-q8",
       "g12-ch9-ex9.8-q10",
-      "g12-ch9-ex9.9-q5"
+      "g12-ch9-ex9.9-q5",
+      "g12-ch2-ex2.4-q1-i",
+      "g12-ch2-ex2.4-q1-ii",
+      "g12-ch2-ex2.4-q1-iii",
+      "g12-ch2-ex2.4-q5-i",
+      "g12-ch2-ex2.4-q5-ii",
+      "g12-ch2-ex2.4-q6-i",
+      "g12-ch2-ex2.4-q6-ii"
     ],
     "pendingIds": [
       "g12-ch1-ex1.1-q1-i",
@@ -1409,13 +1416,6 @@
       "g12-ch2-ex2.3-q2-i",
       "g12-ch2-ex2.3-q2-ii",
       "g12-ch2-ex2.3-q3",
-      "g12-ch2-ex2.4-q1-i",
-      "g12-ch2-ex2.4-q1-ii",
-      "g12-ch2-ex2.4-q1-iii",
-      "g12-ch2-ex2.4-q5-i",
-      "g12-ch2-ex2.4-q5-ii",
-      "g12-ch2-ex2.4-q6-i",
-      "g12-ch2-ex2.4-q6-ii",
       "g12-ch2-ex2.5-q1-i",
       "g12-ch2-ex2.5-q1-ii",
       "g12-ch2-ex2.5-q1-iii",
@@ -2271,15 +2271,20 @@
       "g12-ch9-ex9.9-q5",
       "g12-ch10-ex10.6-q1",
       "g12-ch10-ex10.6-q2",
-      "g12-ch11-ex11.1-q2"
+      "g12-ch11-ex11.1-q2",
+      "g12-ch2-ex2.4-q1-ii",
+      "g12-ch2-ex2.4-q1-iii",
+      "g12-ch2-ex2.4-q2-i",
+      "g12-ch2-ex2.4-q6-i",
+      "g12-ch2-ex2.4-q6-ii"
     ],
     "blockers": [
       "GitHub quality and production release verification pending for the candidate.",
       "The preceding verification-only PR #545 was blocked by full browser shard 0."
     ],
     "nextBatch": [
-      "Resume Exercise 2.4 with the unreviewed IDs, then triage the Chapter 2 inline-expression signals. Verify nonzero denominators before simplifying.",
-      "Check diagram dependencies in unreviewed geometry and calculus exercises. Continue the outstanding complex-lab circle and division wording review.",
+      "Continue Exercise 2.5 and then triage remaining Chapter 2 formula differences. Verify nonzero denominators before simplifying.",
+      "Check diagram dependencies in unreviewed geometry and calculus exercises.",
       "Continue the Tamil Intelligence mission with the meaning-reviewed IDs and retain pending style/editorial status."
     ]
   }
