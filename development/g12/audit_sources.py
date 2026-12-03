@@ -8,6 +8,7 @@ import re
 import subprocess
 
 from build import HERE, REPO, content
+from edition2025.ch3_ex3_1 import SOURCE as EX31
 from edition2025.ch3_ex3_7 import SOURCE as EX37
 from edition2025.ch4_ex4_6 import SOURCE as EX46
 from edition2025.ch5_ex5_6 import SOURCE as EX56
@@ -122,7 +123,7 @@ def verify(source):
                 if q['chapter'] == 2:
                     inline_drift.add(q['id'])
                 else:
-                    source_differences = {'3.7': EX37, '7.5': EX75, '8.8': EX88}
+                    source_differences = {'3.1': EX31, '3.7': EX37, '7.5': EX75, '8.8': EX88}
                     assert q['exercise'] in source_differences, q['id']
                     evidence = source_differences[q['exercise']]['questions'][q['key']]
                     assert evidence.get('sourceDiscrepancy') and b in evidence['prompt'], q['id']

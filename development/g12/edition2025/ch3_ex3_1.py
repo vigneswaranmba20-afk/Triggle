@@ -92,17 +92,26 @@ def records():
         ], b('One such equation is', 'தேவையான ஒரு சமன்பாடு', r'x^3-2x^2+3x-4=0')),
 
         q('4', [
-            b(r'The product of all roots is «-\dfrac{-6}{3}=2». Because two roots multiply to 1, the third root is 2.',
-              r'மூன்று மூலங்களின் பெருக்கல் «-\dfrac{-6}{3}=2». இரு மூலங்களின் பெருக்கல் 1 என்பதால் மூன்றாவது மூலம் 2.'),
+            b(r'English prints the constant term −6. Its three roots have product «-\dfrac{-6}{3}=2». Since the given pair has product 1, the third root is 2.',
+              r'ஆங்கிலப் பதிப்பில் மாறிலி உறுப்பு −6. அதன் மூன்று மூலங்களின் பெருக்கல் «-\dfrac{-6}{3}=2». கொடுத்த இரு மூலங்களின் பெருக்கல் 1 என்பதால் மூன்றாவது மூலம் 2.'),
             b('Divide by «x-2» and factor the quotient.', '«x-2»-ஆல் வகுத்து ஈவைக் காரணிப்படுத்துக.',
               r'\begin{aligned} &3x^3-16x^2+23x-6 \\ &=(x-2)(3x^2-10x+3) \end{aligned}',
               r'3x^2-10x+3=(3x-1)(x-3)'),
+            b(r'The Tamil equation has constant term zero. A product involving the zero root is 0. The other two roots have product «\dfrac{23}{3}», so the stated product condition cannot hold.',
+              r'தமிழ்ப் பதிப்பில் மாறிலி உறுப்பு பூச்சியம். ஒரு மூலம் பூச்சியம். அதை மற்றொரு மூலத்துடன் பெருக்கினால் பெருக்கல் 0. எஞ்சிய இரு மூலங்களின் பெருக்கல் «\dfrac{23}{3}». எனவே கொடுத்த பெருக்கல் நிபந்தனை நிறைவேறாது.',
+              r'\begin{aligned}&3x^3-16x^2+23x\\&=x(3x^2-16x+23)\end{aligned}'),
         ], [
             b(r'For a cubic with leading coefficient «a» and constant «d», the constant in its factored form is «-a» times the product of the three roots. Thus their product is «-\dfrac da».',
               r'ஒரு முப்படிக் கோவையின் முதன்மைக் கெழு «a», மாறிலி உறுப்பு «d» என்க. காரணிப்படுத்திய வடிவில் மூன்று மூலங்களின் பெருக்கலை «-a»-ஆல் பெருக்கினால் மாறிலி உறுப்பு கிடைக்கும். எனவே மூலங்களின் பெருக்கல் «-\dfrac da».'),
             b(r'The factors account for all three roots, and the two remaining roots multiply to «3\cdot\dfrac13=1».',
               r'மூன்று காரணிகளும் மூன்று மூலங்களையும் தருகின்றன. மீதமுள்ள இரண்டு மூலங்களின் பெருக்கல் «3\cdot\dfrac13=1».'),
-        ], b('The roots are', 'மூலங்கள்', r'x=\dfrac13,\ 2,\ 3')),
+            b('Both answer keys give the first set of roots below, which solves the English equation. The quadratic factor of the Tamil equation has discriminant −20. Apply the quadratic formula to get the two nonzero roots.',
+              'இரு விடைப் பட்டியல்களிலும் கீழுள்ள முதல் மூலத் தொகுப்பு தரப்பட்டுள்ளது. அது ஆங்கிலச் சமன்பாட்டிற்குப் பொருந்துகிறது. தமிழ்ச் சமன்பாட்டின் இருபடிக் காரணிக்குப் பாகுபாட்டி −20. இருபடிச் சூத்திரத்தைப் பயன்படுத்தினால் பூச்சியமற்ற இரு மூலங்கள் கிடைக்கும்.',
+              r'\frac{16\pm\sqrt{-20}}{6}=\frac{8\pm i\sqrt5}{3}'),
+        ], b('The first line solves the English equation and satisfies the product condition. The second line lists the roots of the Tamil equation. None of their pairwise products is 1.',
+             'முதல் வரியிலுள்ள மூலங்கள் ஆங்கிலச் சமன்பாட்டையும் பெருக்கல் நிபந்தனையையும் நிறைவு செய்கின்றன. இரண்டாவது வரியில் தமிழ்ச் சமன்பாட்டின் மூலங்கள் உள்ளன. அவற்றில் எந்த இரு மூலங்களின் பெருக்கலும் 1 ஆகாது.',
+             r'x=\dfrac13,\ 2,\ 3',
+             r'x=0,\ \dfrac{8+i\sqrt5}{3},\ \dfrac{8-i\sqrt5}{3}')),
 
         q('5', [
             b('Let «S_1» be the sum of the roots and «S_2» the sum of products over distinct pairs. Read both from the leading three coefficients.',
