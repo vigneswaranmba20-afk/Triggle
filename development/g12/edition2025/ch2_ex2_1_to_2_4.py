@@ -425,8 +425,8 @@ def records():
                 r"\operatorname{Re}(i\bar{z}) = y")
           ],
           [
-              b("Multiplying by «i» swaps the real and imaginary components (with a sign change on the original imaginary part).",
-                "«i»-ஆல் பெருக்கும்போது மெய் மற்றும் கற்பனைப் பகுதிகள் இடமாறும்."),
+              b(r"Multiplication by «i» sends «a+ib» to «-b+ia». The input here is the conjugate, so «a=x» and «b=-y». Its product with «i» has real part «y».",
+                r"«i»-ஆல் பெருக்கும்போது «a+ib» என்பது «-b+ia» ஆகிறது. இங்கு உள்ளீடு இணைக் கலப்பெண் என்பதால் «a=x» மற்றும் «b=-y». அதை «i»-ஆல் பெருக்கினால் மெய்ப்பகுதி «y»."),
               b("Verification: for «z = 3 + 4i», «\\bar{z} = 3 - 4i», «i\\bar{z} = 4 + 3i», so «\\operatorname{Re}(i\\bar{z}) = 4 = y».",
                 "சரிபார்ப்பு: «z = 3 + 4i» எனில் «i\\bar{z} = 4 + 3i», எனவே «\\operatorname{Re}(i\\bar{z}) = 4 = y».")
           ],
@@ -590,8 +590,8 @@ def records():
           [
               b("Verification: «(9+i)(2-i) = 18 - 9i + 2i + 1 = 19 - 7i» and «(7-6i)(2+i) = 14 + 7i - 12i + 6 = 20 - 5i».",
                 "சரிபார்ப்பு: «(9+i)(2-i) = 19 - 7i» மற்றும் «(7-6i)(2+i) = 20 - 5i»."),
-              b("Common mistake: taking conjugates before simplifying the two fractions, which hides the fact that one base is the conjugate of the other.",
-                "பொதுவான தவறு: பின்னங்களைச் சுருக்காமலேயே இணைக் கலப்பெண் எடுக்க முயல்வது.")
+              b("Simplifying the two fractions first makes it easier to see that one base is the conjugate of the other.",
+                "இரு பின்னங்களையும் முதலில் சுருக்கினால் ஓர் அடிமானம் மற்றதன் இணைக் கலப்பெண் என்பதை எளிதில் காணலாம்.")
           ],
           b("Shown: «\\bar{z} = z», hence real", "நிறுவப்பட்டது: «\\bar{z} = z», எனவே மெய் எண்", r"\bar{z} = z")),
     ]

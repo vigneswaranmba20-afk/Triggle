@@ -12,16 +12,16 @@ The base is `c818a61ae1862a421bd14251800b297e3ec3a8a9` (PR #544). The Grade 12 q
 | Exercises with paired terminal block records | 76 | All terminal stems in the exercise have English and Tamil fields in the dedicated fidelity record |
 | Exercises with other source-record coverage | 4 | Exercises 1.1–1.3 use earlier schemas, and 1.8 has a dedicated paired record for two questions |
 | Exercises without a dedicated exact-source file | 12 | Inventory and existing authoring still carry page locators. IDs are in the ledger |
-| Terminal records with fresh derivation and bilingual semantic review | 112 | At least one batch in each of the 12 chapters |
-| Corrected and locally rendered records | 27 | Subset of the 112 reviewed items |
+| Terminal records with fresh derivation and bilingual semantic review | 160 | At least one batch in each of the 12 chapters |
+| Corrected and locally rendered records | 35 | Subset of the 160 reviewed items |
 | Unresolved defects in the reviewed exercise records | 0 | Recorded textbook discrepancies retain their source wording and explanations |
 | Records blocked by source access | 0 | All four prescribed PDFs were available |
-| Terminal records awaiting substantive review | 984 | Explicit IDs in the checkpoint |
+| Terminal records awaiting substantive review | 936 | Explicit IDs in the checkpoint |
 | Concept pages | 19 | 10 matrix concepts and nine complex-number labs |
 | Concept pages with fresh mathematical and bilingual review | 9 | Chapter 2 labs, including boundary-state checks |
 | Additional workshop scenes | 9 | Matrix workshop, with passing baseline browser coverage. Substantive review pending |
 | Exercise records with an original figure | 23 | Figure files and associations in the generated release |
-| Figures with fresh math and visual checking | 10 | Seven prior associations and three new Argand drawings. Full question-level diagram dependency census is pending |
+| Figures with fresh math and visual checking | 17 | Fourteen prior associations and three new Argand drawings. Full question-level diagram dependency census is pending |
 
 The reader offers dedicated concept pages for Chapters 1 and 2. Chapters 3–12 lack dedicated concept pages, and some topics within the first two chapters lack a dedicated concept. The next review pass should identify formula and demonstration gaps against the prescribed content before filling them.
 
@@ -33,17 +33,17 @@ The four types of evidence have different coverage.
 
 - **Structural checks** cover the 92 exercises and 1,096 bilingual records, including stable ID uniqueness, authored/generated parity and page locators.
 - **PDF byte checks** match the four whole-file fingerprints and counts, exercise headings and selected answer keys via Poppler. Tamil font-extraction warnings occurred during the successful scan.
-- **Page-image review** covers the imprints and the PDF pages listed for each of the 112 reviewed exercise records and nine complex-number concepts. Repeated instructions and punctuation can be normalized in the bilingual reader. Remaining verbatim-fidelity checks are identified in the ledger.
+- **Page-image review** covers the imprints and the PDF pages listed for each of the 160 reviewed exercise records and nine complex-number concepts. Repeated instructions and punctuation can be normalized in the bilingual reader. Remaining verbatim-fidelity checks are identified in the ledger.
 - **Mathematics and Tamil meaning** were checked using exact arithmetic, symbolic derivatives, independent algebra, labelled figure relationships and exhaustive finite cases where appropriate. Read-only Codex passes supplemented the implementation review. Formal Tamil style and teacher editorial review remain pending.
 
 Key source exceptions were rechecked. Exercise 1.8 Q1 asks a conditional question, and Q22 has two solutions despite the single printed choice. Exercise 3.7 includes an English/Tamil coefficient discrepancy, a missing equality and a necessary condition printed as sufficient. Exercise 7.5 Q4 has different approach directions that yield the same limit. Exercise 8.8 Q9 prints an approximate request in English and a change request in Tamil. The [defect register](euclid-v2-defects.md) records the before-and-after evidence.
 
 ## Checks and release
 
-The PDF-backed audit, the exact textbook fidelity Node test and the focused chapter mathematics checks passed locally. The baseline also passed 70 exercise test programs, 14 Grade 12 browser programs and `npm test`. The release candidate passed `npm test` during implementation, bilingual Chapter 2 and Chapter 9 route checks, the cache upgrade check and the strict EUCLID typography sweep of 2,230 language-specific routes before the final Argand-triangle addition. The changed-content candidate check covered all 27 corrected routes at 320, 390, 412 and 1280 CSS pixels, including 200% root text at 390 px. The tests used Chromium emulation.
+The PDF-backed audit, the exact textbook fidelity Node test and the focused chapter mathematics checks passed locally. The baseline also passed 70 exercise test programs, 14 Grade 12 browser programs and `npm test`. The release candidate passed `npm test` during implementation, bilingual Chapter 2 and Chapter 9 route checks, the cache upgrade check and the strict EUCLID typography sweep of 2,230 language-specific routes before the final Argand-triangle addition. The changed-content candidate check covered all 35 corrected routes at 320, 390, 412 and 1280 CSS pixels, including 200% root text at 390 px. The tests used Chromium emulation.
 
 Representative candidate screenshots show the English and Tamil Argand figure and the frustum dimensions in the question. [Argand English](euclid-v2-screenshots/argand-en-390.png) · [Argand Tamil](euclid-v2-screenshots/argand-ta-390.png) · [Frustum English](euclid-v2-screenshots/frustum-en-390.png) · [Frustum Tamil](euclid-v2-screenshots/frustum-ta-390.png)
 
 Production configuration remains `PUBLIC`. The candidate is pending the full browser and GitHub release gates at this checkpoint. Its production routes will serve corrections only after the current Cloudflare workflow deploys the merged build. [Public reader](https://samacheermaths.in/site/g12-preview/) · [Argand route](https://samacheermaths.in/site/g12-preview/#g12-ch2-ex2.2-q2-i) · [Frustum route](https://samacheermaths.in/site/g12-preview/#g12-ch9-ex9.9-q5)
 
-Resume from the [checkpoint](../checkpoint.json) and [completion ledger](../completion-ledger.json), starting with Chapter 2 denominator conditions and remaining cross-medium formula signals. The Tamil Intelligence mission can reuse the 112 recorded semantic passes and should continue grammar and explanatory polish against the same source revisions.
+Resume from the [checkpoint](../checkpoint.json) and [completion ledger](../completion-ledger.json), starting with Chapter 2 denominator conditions and remaining cross-medium formula signals. The Tamil Intelligence mission can reuse the 160 recorded semantic passes and should continue grammar and explanatory polish against the same source revisions.

@@ -132,11 +132,12 @@
       "taPage": 71,
       "prompt": [
         {
-          "en": "The diameter of a tree trunk is 30 cm. In the following year its circumference increases by 6 cm. Find the approximate percentage increase in cross-sectional area.",
-          "ta": "மரத்தண்டின் விட்டம் 30 செ.மீ. அடுத்த ஆண்டில் அதன் சுற்றளவு 6 செ.மீ. அதிகரிக்கிறது. குறுக்கு வெட்டுப் பரப்பின் தோராயச் சதவீத அதிகரிப்பைக் காண்க.",
+          "en": "The diameter of a tree trunk is 30 cm. In the following year its circumference increases by 6 cm. What is the percentage increase in area of the tree’s cross-section?",
+          "ta": "மரத்தண்டின் விட்டம் 30 செ.மீ. அடுத்த ஆண்டில் அதன் சுற்றளவு 6 செ.மீ. அதிகரிக்கிறது. அதன் குறுக்கு வெட்டுப் பரப்பானது எவ்வளவு சதவீதம் அதிகரித்திருக்கும்?",
           "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "This subpart asks for the percentage increase. Both printed keys give the first-order estimate 40/pi percent. The exact increase includes an additional 4/pi^2 percentage points."
     },
     "6": {
       "enPage": 68,
