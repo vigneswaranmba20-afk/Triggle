@@ -1,5 +1,5 @@
 """Verify tangent domains, exact values and the undefined angle in Exercise 4.3."""
-from sympy import Interval, Rational, acos, asin, atan, cos, expand_trig, pi, reduce_inequalities, simplify, sin, sqrt, symbols, tan
+from sympy import Interval, Rational, acos, asin, atan, cos, expand_trig, limit, oo, pi, reduce_inequalities, simplify, sin, sqrt, symbols, tan
 
 from build import content
 from edition2025.ch4_ex4_3 import SOURCE
@@ -27,6 +27,8 @@ def verify():
         assert tan(atan(value)) == value
     angle=acos(Rational(1,2))-asin(-Rational(1,2))
     assert angle == pi/2 and cos(angle) == 0
+    assert limit(tan(x), x, angle, dir='-') == oo
+    assert limit(tan(x), x, angle, dir='+') == -oo
     assert 'no defined value' in rows['4-i']['answer']['en']
     assert 'வரையறுக்கப்படவில்லை' in rows['4-i']['answer']['ta']
     assert simplify(expand_trig(sin(atan(Rational(1,2))-acos(Rational(4,5))))) == -2*sqrt(5)/25
