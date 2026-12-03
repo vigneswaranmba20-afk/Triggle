@@ -13,7 +13,10 @@ def build(check):
     pilot = read(HERE / "MARCH_2026_WORKING.json")["records"]
     earlier = read(HERE / "EARLIER_PAPERS_WORKING.json")["records"]
     working = pilot | earlier
-    exact = read(HERE / "VERIFIED_TEXTBOOK_MAPPINGS.json")["questions"]
+    mappings = read(HERE / "VERIFIED_TEXTBOOK_MAPPINGS.json")["questions"]
+    reordered = {qid for qid, match in mappings.items()
+                 if match["mappings"][0]["relation"] == "same_question_reordered_options"}
+    exact = mappings.keys() - reordered
     projected = read(PUBLIC / "manifest.json")
     clearance_records = read(CLEARANCE_FILE)["records"] if CLEARANCE_FILE.exists() else {}
     pilot_checks = check_pilot()
@@ -44,7 +47,8 @@ def build(check):
         assert set(chapter_for) == paper_ids
         paper_totals[paper["id"]] = dict(paper["totals"],
                                        bilingualAuthored=0, mathChecked=0, editorialHeld=0,
-                                       sourceException=0, published=0, liveVerified=0, exactMappings=0)
+                                       sourceException=0, published=0, liveVerified=0, exactMappings=0,
+                                       reorderedOptionMappings=0)
         for src in paper["records"]:
             qid = src["id"]
             chapter = f"g12-ch{chapter_for[qid]}"
@@ -63,7 +67,8 @@ def build(check):
                 "taskIds": src["taskIds"],
                 "chapterId": chapter,
                 "concept": draft.get("concept") if draft else None,
-                "mapping": "verified_exact" if qid in exact else "related_primary_chapter",
+                "mapping": ("verified_exact" if qid in exact else
+                            "verified_reordered_options" if qid in reordered else "related_primary_chapter"),
                 "solutionStatus": ("bilingual_ai_validated" if is_cleared else
                                    "bilingual_draft" if draft else "not_authored"),
                 "working": ("MARCH_2026_WORKING.json" if qid in pilot else
@@ -89,11 +94,13 @@ def build(check):
             row["published"] += int(is_cleared)
             row["sourceException"] += int(bool(problem))
             row["exactMappings"] += int(qid in exact)
+            row["reorderedOptionMappings"] += int(qid in reordered)
             chapter_totals[chapter].update(records=1, tasks=len(src["taskIds"]),
                                            bilingualAuthored=int(bool(draft)),
                                            published=int(is_cleared),
-                                           exactMappings=int(qid in exact))
-    assert set(math_checks) <= set(records) and set(exact) <= set(records) and not projected["draftPreview"]
+                                           exactMappings=int(qid in exact),
+                                           reorderedOptionMappings=int(qid in reordered))
+    assert set(math_checks) <= set(records) and set(mappings) <= set(records) and not projected["draftPreview"]
     assert sum(row["records"] for row in chapter_totals.values()) == inventory["totals"]["selectableRecords"]
     assert sum(row["tasks"] for row in chapter_totals.values()) == inventory["totals"]["atomicTasks"]
     remaining = [qid for qid in records if qid not in working]

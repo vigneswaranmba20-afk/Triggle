@@ -297,10 +297,26 @@ def build(output, preview=False, check=False, clearance_path=None):
             if key in working and working[key]["chapterId"] != f"g12-ch{ch}":
                 raise ValueError(f"Draft chapter differs for {key}")
             if key in matches:
-                assert matches[key]["mappings"][0]["chapterId"] == f"g12-ch{ch}"
-                row["textbook"] = matches[key]["mappings"][0]["textbookQuestionId"]
-                row["exercise"] = matches[key]["mappings"][0]["exerciseId"]
+                match = matches[key]
+                mappings = match["mappings"]
+                first = mappings[0]
+                relation = first["relation"]
+                assert match["verificationStatus"] == "verified" and match["paperId"] == paper["id"]
+                assert match["officialSource"]["pdfPage"] == row["pdfPage"] and match["marks"] == row["marks"]
+                assert relation in {"exact_textbook_question", "same_question_reordered_options"}
+                assert all(m["chapterId"] == f"g12-ch{ch}" and m["exerciseId"] == first["exerciseId"]
+                           and m["relation"] == relation and m["verificationStatus"] == "verified"
+                           and m["evidenceRef"].strip() for m in mappings)
+                row["textbook"] = first["textbookQuestionId"]
+                row["exercise"] = first["exerciseId"]
+                if relation == "same_question_reordered_options":
+                    assert len(mappings) == 1 and row["marks"] == 1
+                    row["textbookOptionsReordered"] = True
+                if len(mappings) > 1:
+                    assert [m["examTaskId"] for m in mappings] == record["taskIds"]
+                    row["textbookParts"] = [m["textbookQuestionId"] for m in mappings]
             questions.append(row)
+    assert set(matches) <= {row["id"] for row in questions}
 
     def count(rows):
         return {"total": len(rows), "tasks": sum(row["taskCount"] for row in rows),

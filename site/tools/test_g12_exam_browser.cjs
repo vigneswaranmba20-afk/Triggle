@@ -11,6 +11,7 @@ const source = path.resolve(__dirname, '..');
 const repo = path.dirname(source);
 const exam = 'exam-papers/';
 const inventory = require('../../docs/exam-intelligence/v3/EXAM_SOURCE_INVENTORY.json');
+const textbookMatches = require('../../docs/exam-intelligence/v3/VERIFIED_TEXTBOOK_MAPPINGS.json').questions;
 const pilot = require('../../docs/exam-intelligence/v3/MARCH_2026_WORKING.json');
 const earlier = require('../../docs/exam-intelligence/v3/EARLIER_PAPERS_WORKING.json');
 const working = { ...pilot.records, ...earlier.records };
@@ -132,6 +133,16 @@ async function checkPublic(base, browser) {
       assert.equal(await page.locator('#epSolution li').count(), record.steps.length);
       assert.equal(await page.locator('#epSolution [data-math-error]').count(), 0, id);
       assert.equal(await page.locator('.ep-final p').textContent(), record.answer[lang]);
+      const textbookRoute = page.locator('.ep-lesson .ep-textbook-route');
+      const mappings = textbookMatches[id]?.mappings;
+      assert.equal(await textbookRoute.count(), Number(Boolean(mappings)), `${id} textbook route`);
+      if (mappings) {
+        assert.deepEqual(await textbookRoute.locator('a.ep-primary').evaluateAll(links => links.map(link => link.getAttribute('href'))),
+          mappings.map(({ textbookQuestionId }) => `../g12-preview/?lang=${lang}#${textbookQuestionId}`));
+        const notice = lang === 'en' ? /in a different order/ : /விடைத் தேர்வுகளின் வரிசை மாறியுள்ளது/;
+        assert.equal(notice.test(await textbookRoute.innerText()), mappings[0].relation === 'same_question_reordered_options');
+      }
+      assert.equal(await page.locator('.ep-lesson a[target="_blank"]').count(), 1, `${id} retains the official paper`);
       await fits(page, `solution ${id} ${lang} at 390px`);
     }
   }
@@ -234,7 +245,7 @@ async function checkHeldSafeguard(base, browser) {
     browser = await chromium.launch({ ...launchOptions(), ...(process.env.CHROMIUM_PATH ? {} : { channel: 'chromium' }) });
     await checkPublic(publicServer.base + '/' + exam, browser);
     await checkHeldSafeguard(heldServer.base + '/' + exam, browser);
-    console.log(`PASS five public Grade 12 papers, 12 chapters, cleared public maths (${Object.keys(working).length} × 2), 7 original figures, 6 widths at 200%, clearance hold guard, filters, progress and retry`);
+    console.log(`PASS five public Grade 12 papers, ${Object.keys(textbookMatches).length} bilingual textbook links, 12 chapters, cleared public maths (${Object.keys(working).length} × 2), 7 original figures, 6 widths at 200%, clearance hold guard, filters, progress and retry`);
   } finally {
     if (browser) await browser.close();
     if (heldServer) await heldServer.close();
