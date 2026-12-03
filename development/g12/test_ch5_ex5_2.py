@@ -1,5 +1,5 @@
 """Verify conics with exact focal distances, axes and directrix formulas."""
-from sympy import Point, Rational, expand, simplify, sqrt, symbols
+from sympy import Interval, Point, Rational, expand, oo, reduce_inequalities, simplify, sqrt, symbols
 
 from build import content
 from edition2025.ch5_ex5_2 import SOURCE
@@ -34,6 +34,9 @@ def verify():
     transverse= (x-h)**2/16-y*y*((5-h)**2-16)/64-1
     assert simplify(transverse.subs({x:5,y:-2}))==0
     assert transverse.subs(h,0).coeff(y,2)==-q(9,64)
+    allowed=reduce_inequalities([(5-h)**2-16>0],h).as_set()
+    assert allowed==Interval.open(-oo,1)|Interval.open(9,oo)
+    assert answer('3-iii')[1]==r'b^2=\dfrac{64}{(5-h)^2-16},\quad |5-h|>4'
     assert expand((x-1)**2+8*(y+2))==x*x-2*x+8*y+17
     assert expand((y-2)**2-8*(x-1))==y*y-4*y-8*x+12
     for key,(p,v,f,line) in {

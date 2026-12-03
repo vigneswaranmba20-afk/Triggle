@@ -77,7 +77,8 @@ def equation_records(q):
           [b(r'The squared conjugate semiaxis must be positive, so «|5-h|>4». The axis condition fixes only the vertical coordinate of the centre. In particular «h=0» gives the textbook answer.',
              r'அரை இணை அச்சின் வர்க்கம் மிகையெண்ணாக வேண்டும். எனவே «|5-h|>4». அச்சு நிபந்தனை மையத்தின் செங்குத்து ஆயத்தை மட்டும் நிர்ணயிக்கிறது. குறிப்பாக «h=0» பாடநூல் விடையைத் தருகிறது.')],
           b('The family and the origin-centred case are','சமன்பாட்டுக் குடும்பமும் ஆதிப்புள்ளி மைய நிலையும்',
-            r'\dfrac{(x-h)^2}{16}-\dfrac{y^2}{b^2}=1',r'h=0:\quad\dfrac{x^2}{16}-\dfrac{9y^2}{64}=1')),
+            r'\dfrac{(x-h)^2}{16}-\dfrac{y^2}{b^2}=1',r'b^2=\dfrac{64}{(5-h)^2-16},\quad |5-h|>4',
+            r'h=0:\quad\dfrac{x^2}{16}-\dfrac{9y^2}{64}=1')),
     ]
 
 
