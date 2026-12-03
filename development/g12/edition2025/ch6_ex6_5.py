@@ -13,10 +13,10 @@ def records():
               'இரு கோடுகளின் திசை வெக்டர்களை வெக்டர் பெருக்கல் செய்து அதற்கு விகிதமான முழு எண் கூறுகளுள்ள வெக்டரை எடுக்கவும்.',
               r'(2,-2,1)\times(1,2,2)=(-6,-3,6)',r'\mathbf d=(2,1,-2)'),
         ],[
-            b(r'The nonzero cross product is perpendicular to both directions. Use it through the given point. This line does not intersect either original line: the displacement between their base points has a nonzero scalar triple product with the respective two directions.',
-              r'பூச்சியமற்ற வெக்டர் பெருக்கல் இரு திசைகளுக்கும் செங்குத்து. கொடுத்த புள்ளி வழியாக அத்திசையைப் பயன்படுத்துக. இக்கோடு கொடுத்த எந்தக் கோட்டையும் சந்திக்காது. அடிப்புள்ளிகளுக்கு இடையிலான இடப்பெயர்வையும் உரிய இரு திசைகளையும் கொண்டு காணும் திசையிலி முப்பெருக்கல் பூச்சியமல்ல.'),
-        ],b('The line with direction orthogonal to both is',
-             'இரு திசைகளுக்கும் செங்குத்தான திசையைக் கொண்ட கோடு',
+            b(r'The nonzero cross product is perpendicular to both directions. Use it through the given point. If two lines intersect, their base-point displacement and their two directions lie in a plane, so their scalar triple product is zero. The respective products here are 72 and −33.',
+              r'பூச்சியமற்ற வெக்டர் பெருக்கல் இரு திசைகளுக்கும் செங்குத்து. கொடுத்த புள்ளி வழியாக அத்திசையைப் பயன்படுத்துக. இரு கோடுகள் சந்தித்தால் அவற்றின் அடிப்புள்ளி இடப்பெயர்வும் இரு திசைகளும் ஒரே தளத்தில் அமையும். அப்போது திசையிலி முப்பெருக்கல் பூச்சியம். இங்கு அப்பெருக்கல்கள் முறையே 72, −33.'),
+        ],b('This line is orthogonal in direction to both. It intersects neither given line.',
+             'இக்கோட்டின் திசை இரு திசைகளுக்கும் செங்குத்தானது. இது கொடுத்த இரு கோடுகளையும் சந்திக்காது.',
              r'\mathbf r=(5,2,8)+t(2,1,-2)',r'\dfrac{x-5}{2}=y-2=\dfrac{z-8}{-2}')),
         q('2',[
             b('Cross the two directions and take the scalar product with the displacement between base points.',
@@ -74,7 +74,9 @@ def records():
         ],[
             b('The cross-product magnitude is the parallelogram area. Divide it by the length of the common direction vector. This returns the height, which is the shortest distance between these parallel lines.',
               'வெக்டர் பெருக்கலின் எண்ணளவு இணைகரத்தின் பரப்பு. அதைப் பொதுத் திசை வெக்டரின் நீளத்தால் வகுத்தால் உயரம் கிடைக்கும். அந்த உயரமே இணைகோடுகளுக்கு இடையிலான மீச்சிறு தொலைவு.'),
-        ],b('The shortest distance in units is','மீச்சிறு தொலைவு, அலகுகளில்.',r'\dfrac{\sqrt{83}}{\sqrt6}')),
+        ],b('The parallel line and the shortest distance in units.',
+             'இணைகோட்டுச் சமன்பாடும் அலகுகளில் மீச்சிறு தொலைவும்.',
+             r'\mathbf r=(-1,2,1)+s(1,-2,1)',r'd=\dfrac{\sqrt{83}}{\sqrt6}')),
         q('7',[
             b(r'Let «H» be the foot, «P=(5,4,2)» the given point and «\mathbf d=(2,3,-1)» the line direction. Write the foot using a parameter.',
               r'செங்குத்தின் அடி «H», கொடுத்த புள்ளி «P=(5,4,2)», கோட்டின் திசை «\mathbf d=(2,3,-1)» என்க. துணையலகைக் கொண்டு அடிப்புள்ளியை எழுதுக.',

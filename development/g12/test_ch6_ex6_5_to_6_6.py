@@ -53,7 +53,7 @@ def verify():
     connector=Matrix([3,1,-2]); d=Matrix([1,-2,1])
     orthogonal=connector-connector.dot(d)/d.dot(d)*d
     assert simplify(orthogonal.norm()-sqrt(83)/sqrt(6))==0
-    assert rows['g12-ch6-ex6.5-q6']['answer']['math']==[r'\dfrac{\sqrt{83}}{\sqrt6}']
+    assert rows['g12-ch6-ex6.5-q6']['answer']['math']==[r'\mathbf r=(-1,2,1)+s(1,-2,1)', r'd=\dfrac{\sqrt{83}}{\sqrt6}']
     p=Matrix([5,4,2]); base=Matrix([-1,3,1]); d=Matrix([2,3,-1])
     foot=base+t*d
     assert solve((p-foot).dot(d),t)==[1]

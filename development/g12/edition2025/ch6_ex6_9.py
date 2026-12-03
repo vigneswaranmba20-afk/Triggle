@@ -28,8 +28,9 @@ def records():
               r'\dfrac{4\lambda^2}{3\lambda^2+4\lambda+14}=\dfrac43',
               r'4\lambda+14=0\ \Rightarrow\ \lambda=-\dfrac72'),
         ],[
-            b(r'The finite-parameter family does not include «F_2=0» itself because the coefficient of «F_1» was fixed at one. Check that plane separately. Its distance is also «2/\sqrt3». The printed key lists the first result only.',
-              r'«F_1»-ன் கெழுவை 1 என வைத்ததால் முடிவுறு துணையலகுத் தொகுதியில் «F_2=0» தளம் இடம்பெறாது. அத்தளத்தைத் தனியாகச் சரிபார்க்கவும். அதற்கான தொலைவும் «2/\sqrt3». அச்சிட்ட விடைக்குறிப்பில் முதல் தளம் மட்டுமே தரப்பட்டுள்ளது.'),
+            b(r'Fixing the coefficient of «F_1» at one leaves out «F_2=0» itself. At the given point «F_2=-2» and the length of its normal is «\sqrt3», so this plane also meets the distance condition. Both printed keys list the first result only.',
+              r'«F_1»-ன் கெழுவை 1 என வைத்ததால் «F_2=0» தளம் தொகுதியில் இடம்பெறாது. கொடுத்த புள்ளியில் «F_2=-2»; அதன் செங்குத்து வெக்டரின் நீளம் «\sqrt3». எனவே இந்தத் தளமும் தொலைவு நிபந்தனையை நிறைவு செய்கிறது. இரு அச்சு விடைக்குறிப்புகளிலும் முதல் தளம் மட்டுமே உள்ளது.',
+              r'd=\dfrac{|-2|}{\sqrt3}=\dfrac2{\sqrt3}'),
         ],b('Both planes meet the conditions.','இரு தளங்களும் நிபந்தனைகளை நிறைவு செய்கின்றன.',
              r'5x-11y+z-17=0',r'x-y+z-3=0')),
         q('3',[
