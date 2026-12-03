@@ -26,8 +26,8 @@
       "taPage": 195,
       "prompt": [
         {
-          "en": "An urn contains 5 mangoes and 4 apples. Select 3 fruits at random. Let X count the apples selected. Find the values of X and the number of outcomes in each inverse image.",
-          "ta": "ஒரு கூடையில் 5 மாங்கனிகளும் 4 ஆப்பிள்களும் உள்ளன. அதிலிருந்து 3 பழங்கள் சமவாய்ப்பு முறையில் தேர்ந்தெடுக்கப்படுகின்றன. தேர்ந்தெடுக்கப்படும் ஆப்பிள்களின் எண்ணிக்கை X. X-இன் மதிப்புகளையும் ஒவ்வொரு நேர்மாறு பிம்பத்திலுள்ள விளைவுகளின் எண்ணிக்கையையும் காண்க.",
+          "en": "An urn contains 5 mangoes and 4 apples. Three fruits are taken at random. If the number of apples taken is a random variable, then find the values of the random variable and number of points in its inverse images.",
+          "ta": "ஒரு கூடையில் 5 மாங்கனிகள் மற்றும் 4 ஆப்பிள்கள் உள்ளன. அதிலிருந்து மூன்று பழங்கள் சமவாய்ப்பு முறையில் தேர்ந்தெடுக்கப்படுகின்றன. அவ்வாறு தேர்ந்தெடுக்கும் பழங்கள் ஆப்பிள்கள் எனில், சமவாய்ப்பு மாறியான X-இன் மதிப்புகளையும் அதன் நேர்மாறு பிம்பங்களில் உள்ள புள்ளிகளின் எண்ணிக்கையையும் காண்க.",
           "math": []
         }
       ],

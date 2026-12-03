@@ -1,5 +1,12 @@
 """Chapter 2 Complex Numbers: Exercises 2.1 to 2.4 (2025 Tamil Nadu edition)."""
-from content import block as b, ch2_item as q, pair as p
+from content import block as b, ch2_item as q, pair as p, textbook_item, textbook_source
+
+
+EX22 = textbook_source('g12-ch2-ex2-2-2025.json')
+
+
+def ex22(key, quick, deep, answer, **extra):
+    return textbook_item(EX22, key, quick, deep, answer, **extra)
 
 
 def records():
@@ -108,8 +115,7 @@ def records():
           b("The sum is", "கூடுதல்", r"1 - i")),
 
         # --- Exercise 2.2 (EN p.58, TA p.64) ---
-        q(2, "1-i", 58, 64,
-          [b("Evaluate «z + w» if «z = 5 - 2i» and «w = -1 + 3i».", "«z = 5 - 2i» மற்றும் «w = -1 + 3i» எனில், «z + w» மதிப்பைக் காண்க.")],
+        ex22("1-i",
           [
               b("Add real parts together and imaginary parts together.", "மெய்ப்பகுதிகளையும் கற்பனைப் பகுதிகளையும் தனித்தனியே கூட்டவும்.",
                 r"z + w = (5 - 2i) + (-1 + 3i) = (5 - 1) + (-2 + 3)i = 4 + i")
@@ -122,8 +128,7 @@ def records():
           ],
           b("The value is", "மதிப்பு", r"4 + i")),
 
-        q(2, "1-ii", 58, 64,
-          [b("Evaluate «z - iw» if «z = 5 - 2i» and «w = -1 + 3i».", "«z = 5 - 2i» மற்றும் «w = -1 + 3i» எனில், «z - iw» மதிப்பைக் காண்க.")],
+        ex22("1-ii",
           [
               b("First compute «iw», then subtract from «z».", "முதலில் «iw» மதிப்பைக் கண்டு, பின் «z»-லிருந்து கழிக்கவும்.",
                 r"\begin{aligned} iw &= i(-1 + 3i) = -i + 3i^2 = -3 - i \\ z - iw &= (5 - 2i) - (-3 - i) = (5 + 3) + (-2 + 1)i = 8 - i \end{aligned}")
@@ -136,8 +141,7 @@ def records():
           ],
           b("The value is", "மதிப்பு", r"8 - i")),
 
-        q(2, "1-iii", 58, 64,
-          [b("Evaluate «2z + 3w» if «z = 5 - 2i» and «w = -1 + 3i».", "«z = 5 - 2i» மற்றும் «w = -1 + 3i» எனில், «2z + 3w» மதிப்பைக் காண்க.")],
+        ex22("1-iii",
           [
               b("Multiply each complex number by its scalar, then add.", "ஒவ்வொரு கலப்பெண்ணையும் அதன் திசையிலியால் பெருக்கிக் கூட்டவும்.",
                 r"\begin{aligned} 2z + 3w &= 2(5 - 2i) + 3(-1 + 3i) \\ &= (10 - 4i) + (-3 + 9i) = 7 + 5i \end{aligned}")
@@ -150,8 +154,7 @@ def records():
           ],
           b("The value is", "மதிப்பு", r"7 + 5i")),
 
-        q(2, "1-iv", 58, 64,
-          [b("Evaluate «zw» if «z = 5 - 2i» and «w = -1 + 3i».", "«z = 5 - 2i» மற்றும் «w = -1 + 3i» எனில், «zw» மதிப்பைக் காண்க.")],
+        ex22("1-iv",
           [
               b("Expand using the distributive law and substitute «i^2 = -1».", "பங்கீட்டு விதியைப் பயன்படுத்தி விரித்து «i^2 = -1» எனப் பிரதியிடவும்.",
                 r"\begin{aligned} zw &= (5 - 2i)(-1 + 3i) \\ &= -5 + 15i + 2i - 6i^2 \\ &= -5 + 17i + 6 = 1 + 17i \end{aligned}")
@@ -164,8 +167,7 @@ def records():
           ],
           b("The value is", "மதிப்பு", r"1 + 17i")),
 
-        q(2, "1-v", 58, 64,
-          [b("Evaluate «z^2 + 2zw + w^2» if «z = 5 - 2i» and «w = -1 + 3i».", "«z = 5 - 2i» மற்றும் «w = -1 + 3i» எனில், «z^2 + 2zw + w^2» மதிப்பைக் காண்க.")],
+        ex22("1-v",
           [
               b("Compute each term or use the algebraic identity «z^2 + 2zw + w^2 = (z + w)^2».",
                 "ஒவ்வொரு உறுப்பையும் கணக்கிடலாம் அல்லது «z^2 + 2zw + w^2 = (z + w)^2» முற்றொருமையைப் பயன்படுத்தலாம்.",
@@ -179,26 +181,23 @@ def records():
           ],
           b("The value is", "மதிப்பு", r"15 + 8i")),
 
-        q(2, "1-vi", 58, 64,
-          [b("Evaluate «(z + w)^2» if «z = 5 - 2i» and «w = -1 + 3i».", "«z = 5 - 2i» மற்றும் «w = -1 + 3i» எனில், «(z + w)^2» மதிப்பைக் காண்க.")],
+        ex22("1-vi",
           [
               b("Substitute «z + w = 4 + i» and square it.", "«z + w = 4 + i» எனப் பிரதியிட்டு வர்க்கப்படுத்தவும்.",
                 r"(z + w)^2 = (4 + i)^2 = 16 + 8i + i^2 = 15 + 8i")
           ],
           [
-              b("Notice that parts (v) and (vi) give the same result «15 + 8i», confirming the binomial identity for complex numbers.",
-                "பகுதி (v) மற்றும் (vi) இரண்டும் ஒரே விடை «15 + 8i»-ஐத் தருவது கலப்பெண்களுக்கான ஈருறுப்பு முற்றொருமையை உறுதிப்படுத்துகிறது."),
+              b("Notice that parts (v) and (vi) give the same result «15 + 8i». This checks the calculation using the binomial identity.",
+                "பகுதி (v) மற்றும் (vi) இரண்டிலும் ஒரே விடை «15 + 8i» கிடைக்கிறது. ஈருறுப்பு முற்றொருமையைப் பயன்படுத்திக் கணக்கைச் சரிபார்க்கலாம்."),
               b("Common mistake: writing «(4+i)^2 = 16 + 1 = 17» and omitting the cross term «8i» or using «i^2 = +1».",
                 "பொதுவான தவறு: «8i» உறுப்பைத் தவிர்ப்பது அல்லது «i^2 = +1» எனத் தவறாகப் பிரதியிடுவது.")
           ],
           b("The value is", "மதிப்பு", r"15 + 8i")),
 
-        q(2, "2-i", 58, 64,
-          [b("Given the complex number «z = 2 + 3i», represent «z, iz,» and «z + iz» in Argand diagram.",
-             "«z = 2 + 3i» எனக்கொண்டு «z, iz,» மற்றும் «z + iz» ஆகிய கலப்பெண்களை ஆர்கண்ட் தளத்தில் குறிக்க.")],
+        ex22("2-i",
           [
               b("Compute the rectangular coordinates of each point.", "ஒவ்வொரு புள்ளியின் செவ்வக ஆயத்தொலைவுகளையும் காண்க.",
-                r"\begin{aligned} z &= 2 + 3i \longleftrightarrow (2, 3) \\ iz &= i(2 + 3i) = -3 + 2i \longleftrightarrow (-3, 2) \\ z + iz &= (2 - 3) + (3 + 2)i = -1 + 5i \longleftrightarrow (-1, 5) \end{aligned}"),
+                r"\begin{aligned}z&=2+3i\longleftrightarrow(2,3)\\ iz&=i(2+3i)=-3+2i\\ &\longleftrightarrow(-3,2)\\ z+iz&=(2-3)+(3+2)i\\ &=-1+5i\longleftrightarrow(-1,5)\end{aligned}"),
               b("Plot «A(2, 3)», «B(-3, 2)», and «C(-1, 5)» on the Argand plane (horizontal real axis, vertical imaginary axis).",
                 "ஆர்கண்ட் தளத்தில் (கிடைமட்ட மெய் அச்சு, செங்குத்து கற்பனை அச்சு) «A(2, 3)», «B(-3, 2)», «C(-1, 5)» ஆகியவற்றைக் குறிக்கவும்.")
           ],
@@ -208,15 +207,22 @@ def records():
               b("The points «O, A, C, B» form a square in the Argand plane, and «C = z + iz» is the fourth vertex via vector addition.",
                 "ஆர்கண்ட் தளத்தில் «O, A, C, B» ஒரு சதுரத்தை அமைக்கின்றன; வெக்டர் கூட்டல் மூலம் «C = z + iz» நான்காவது முனையாகும்.")
           ],
-          b("Argand points are «(2, 3)», «(-3, 2)», and «(-1, 5)»", "ஆர்கண்ட் தளப் புள்ளிகள் «(2, 3)», «(-3, 2)», «(-1, 5)»",
-            r"z=(2,3),\quad iz=(-3,2),\quad z+iz=(-1,5)")),
+          b("Argand points", "ஆர்கண்ட் தளப் புள்ளிகள்",
+            r"\begin{aligned}z&\longleftrightarrow (2,3)\\ iz&\longleftrightarrow (-3,2)\\ z+iz&\longleftrightarrow (-1,5)\end{aligned}"),
+          figure={
+              "src": "argand-z-plus-iz.svg",
+              "placement": "quick",
+              "alt": p("Argand plane showing O at (0, 0), A at (2, 3), B at (−3, 2) and C at (−1, 5). O, A, C and B form a square.",
+                       "ஆர்கண்ட் தளத்தில் O (0, 0), A (2, 3), B (−3, 2), C (−1, 5) ஆகிய புள்ளிகள் உள்ளன. O, A, C, B ஒரு சதுரத்தை அமைக்கின்றன."),
+              "caption": b("The real axis is horizontal. The imaginary axis is vertical. The dashed sides meet at C.",
+                           "மெய் அச்சு கிடைமட்டமாகவும் கற்பனை அச்சு செங்குத்தாகவும் உள்ளது. கோடிட்ட பக்கங்கள் C-இல் சந்திக்கின்றன.",
+                           r"A:z,\quad B:iz,\quad C:z+iz"),
+          }),
 
-        q(2, "2-ii", 58, 64,
-          [b("Given the complex number «z = 2 + 3i», represent «z, -iz,» and «z - iz» in Argand diagram.",
-             "«z = 2 + 3i» எனக்கொண்டு «z, -iz,» மற்றும் «z - iz» ஆகிய கலப்பெண்களை ஆர்கண்ட் தளத்தில் குறிக்க.")],
+        ex22("2-ii",
           [
               b("Compute the rectangular coordinates of each point.", "ஒவ்வொரு புள்ளியின் செவ்வக ஆயத்தொலைவுகளையும் காண்க.",
-                r"\begin{aligned} z &= 2 + 3i \longleftrightarrow (2, 3) \\ -iz &= -i(2 + 3i) = 3 - 2i \longleftrightarrow (3, -2) \\ z - iz &= (2 + 3) + (3 - 2)i = 5 + i \longleftrightarrow (5, 1) \end{aligned}"),
+                r"\begin{aligned}z&=2+3i\longleftrightarrow(2,3)\\ -iz&=-i(2+3i)=3-2i\\ &\longleftrightarrow(3,-2)\\ z-iz&=(2+3)+(3-2)i\\ &=5+i\longleftrightarrow(5,1)\end{aligned}"),
               b("Plot «A(2, 3)», «D(3, -2)», and «E(5, 1)» on the Argand plane.",
                 "ஆர்கண்ட் தளத்தில் «A(2, 3)», «D(3, -2)», மற்றும் «E(5, 1)» ஆகியவற்றைக் குறிக்கவும்.")
           ],
@@ -226,14 +232,21 @@ def records():
               b("Again «O, A, E, D» form a square of side «\\sqrt{13}».",
                 "இங்கும் «O, A, E, D» என்பன «\\sqrt{13}» பக்க அளவு கொண்ட சதுரத்தை அமைக்கின்றன.")
           ],
-          b("Argand points are «(2, 3)», «(3, -2)», and «(5, 1)»", "ஆர்கண்ட் தளப் புள்ளிகள் «(2, 3)», «(3, -2)», «(5, 1)»",
-            r"z=(2,3),\quad -iz=(3,-2),\quad z-iz=(5,1)")),
+          b("Argand points", "ஆர்கண்ட் தளப் புள்ளிகள்",
+            r"\begin{aligned}z&\longleftrightarrow (2,3)\\ -iz&\longleftrightarrow (3,-2)\\ z-iz&\longleftrightarrow (5,1)\end{aligned}"),
+          figure={
+              "src": "argand-z-minus-iz.svg",
+              "placement": "quick",
+              "alt": p("Argand plane showing O at (0, 0), A at (2, 3), D at (3, −2) and E at (5, 1). O, A, E and D form a square.",
+                       "ஆர்கண்ட் தளத்தில் O (0, 0), A (2, 3), D (3, −2), E (5, 1) ஆகிய புள்ளிகள் உள்ளன. O, A, E, D ஒரு சதுரத்தை அமைக்கின்றன."),
+              "caption": b("The real axis is horizontal. The imaginary axis is vertical. The dashed sides meet at E.",
+                           "மெய் அச்சு கிடைமட்டமாகவும் கற்பனை அச்சு செங்குத்தாகவும் உள்ளது. கோடிட்ட பக்கங்கள் E-இல் சந்திக்கின்றன.",
+                           r"A:z,\quad D:-iz,\quad E:z-iz"),
+          }),
 
-        q(2, "3", 58, 64,
-          [b("Find the values of the real numbers «x» and «y», if the complex numbers «(3 - i)x - (2 - i)y + 2i + 5» and «2x + (-1 + 2i)y + 3 + 2i» are equal.",
-             "«(3 - i)x - (2 - i)y + 2i + 5» மற்றும் «2x + (-1 + 2i)y + 3 + 2i» ஆகிய கலப்பெண்கள் சமம் எனில் «x» மற்றும் «y»-ன் மதிப்புகளைக் காண்க.")],
+        ex22("3",
           [
-              b("Group real and imaginary parts of each expression.", "இரு கோவைகளிலும் மெய் மற்றும் கற்பனைப் பகுதிகளைத் தனித்தனியே பிரிக்கவும்.",
+              b("Since «x» and «y» are real, group the real and imaginary parts of each expression.", "«x», «y» ஆகியவை மெய்யெண்கள் எனக் கொண்டு, இரு கோவைகளிலும் மெய்ப்பகுதியையும் கற்பனைப் பகுதியையும் தனித்தனியே பிரிக்கவும்.",
                 r"\begin{aligned} z_1 &= (3x - 2y + 5) + i(-x + y + 2) \\ z_2 &= (2x - y + 3) + i(2y + 2) \end{aligned}"),
               b("Equate corresponding real and imaginary parts and solve the linear system.",
                 "மெய் மற்றும் கற்பனைப் பகுதிகளைச் சமப்படுத்தி நேரிய சமன்பாட்டுத் தொகுப்பைத் தீர்க்கவும்.",
@@ -412,8 +425,8 @@ def records():
                 r"\operatorname{Re}(i\bar{z}) = y")
           ],
           [
-              b("Multiplying by «i» swaps the real and imaginary components (with a sign change on the original imaginary part).",
-                "«i»-ஆல் பெருக்கும்போது மெய் மற்றும் கற்பனைப் பகுதிகள் இடமாறும்."),
+              b(r"Multiplication by «i» sends «a+ib» to «-b+ia». The input here is the conjugate, so «a=x» and «b=-y». Its product with «i» has real part «y».",
+                r"«i»-ஆல் பெருக்கும்போது «a+ib» என்பது «-b+ia» ஆகிறது. இங்கு உள்ளீடு இணைக் கலப்பெண் என்பதால் «a=x» மற்றும் «b=-y». அதை «i»-ஆல் பெருக்கினால் மெய்ப்பகுதி «y»."),
               b("Verification: for «z = 3 + 4i», «\\bar{z} = 3 - 4i», «i\\bar{z} = 4 + 3i», so «\\operatorname{Re}(i\\bar{z}) = 4 = y».",
                 "சரிபார்ப்பு: «z = 3 + 4i» எனில் «i\\bar{z} = 4 + 3i», எனவே «\\operatorname{Re}(i\\bar{z}) = 4 = y».")
           ],
@@ -577,8 +590,8 @@ def records():
           [
               b("Verification: «(9+i)(2-i) = 18 - 9i + 2i + 1 = 19 - 7i» and «(7-6i)(2+i) = 14 + 7i - 12i + 6 = 20 - 5i».",
                 "சரிபார்ப்பு: «(9+i)(2-i) = 19 - 7i» மற்றும் «(7-6i)(2+i) = 20 - 5i»."),
-              b("Common mistake: taking conjugates before simplifying the two fractions, which hides the fact that one base is the conjugate of the other.",
-                "பொதுவான தவறு: பின்னங்களைச் சுருக்காமலேயே இணைக் கலப்பெண் எடுக்க முயல்வது.")
+              b("Simplifying the two fractions first makes it easier to see that one base is the conjugate of the other.",
+                "இரு பின்னங்களையும் முதலில் சுருக்கினால் ஓர் அடிமானம் மற்றதன் இணைக் கலப்பெண் என்பதை எளிதில் காணலாம்.")
           ],
           b("Shown: «\\bar{z} = z», hence real", "நிறுவப்பட்டது: «\\bar{z} = z», எனவே மெய் எண்", r"\bar{z} = z")),
     ]

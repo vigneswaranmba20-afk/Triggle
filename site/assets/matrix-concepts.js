@@ -23,7 +23,7 @@
     {id:'undo',title:'Undo Machine',section:'1.2.2',pages:'4–5',
       question:'Can every transformation be undone?',
       meaning:'An inverse matrix A⁻¹ sends every transformed point AP right back to its exact starting point P.',
-      why:'The determinant measures area scaling. When |A| = 0, a 2D region collapses onto a line, merging distinct inputs permanently.',
+      why:'The absolute determinant measures area scaling. When |A| = 0, a 2D region collapses onto a line or a point. Distinct inputs can then share the same output.',
       rule:'A^{-1} = \\dfrac{1}{|A|}\\operatorname{adj}(A), \\quad |A| \\neq 0',
       check:'If a square is flattened to a line, can one inverse recover every original point?',options:['Yes','No'],answer:1,
       feedback:['Several original points now share an output. An inverse cannot know which one to recover.','Exactly. Information was lost, so a matrix inverse does not exist.'],
@@ -43,7 +43,7 @@
       rule:'\\begin{aligned}R(\\theta) &= \\begin{bmatrix}\\cos\\theta & -\\sin\\theta\\\\\\sin\\theta & \\cos\\theta\\end{bmatrix}\\\\R(-\\theta) &= R(\\theta)^T\\end{aligned}',
       check:'Axes turn 90° counterclockwise. A fixed point has old coordinates (2, 0). Its new coordinates are…',options:['(0, 2)','(0, −2)'],answer:1,
       feedback:['That is the active rotation of the point. With rotated axes, the fixed point lies along the negative new Y-axis.','Yes. Turning the reference frame uses the inverse rotation.'],
-      proof:'Angles here are counterclockwise. Define R(θ) = [[cosθ, −sinθ], [sinθ, cosθ]]. Active rotation: a point moves, fixed axes remain, p′ = R(θ)p. Passive rotation: the point stays fixed and axes turn; new coordinates = R(−θ) old coordinates = R(θ)ᵀ old coordinates. Thus X = x cosθ + y sinθ and Y = −x sinθ + y cosθ. The textbook p12 correctly states old = W new and W⁻¹ = Wᵀ, but the subsequent expanded inverse product repeats the active signs inconsistently. This lesson follows the correct inverse matrix. Since cos²θ + sin²θ = 1, det(R) = 1 and RᵀR = I; R is orthogonal.'},
+      proof:'Angles here are counterclockwise. Define R(θ) = [[cosθ, −sinθ], [sinθ, cosθ]]. Active rotation: a point moves, fixed axes remain, p′ = R(θ)p. Passive rotation: the point stays fixed and axes turn; new coordinates = R(−θ) old coordinates = R(θ)ᵀ old coordinates. Thus X = x cosθ + y sinθ and Y = −x sinθ + y cosθ. Both 2025 editions on p12 correctly state old = W new and W⁻¹ = Wᵀ. The subsequent expanded inverse product repeats the active signs inconsistently. This lesson follows the correct inverse matrix. Since cos²θ + sin²θ = 1, det(R) = 1 and RᵀR = I; R is orthogonal.'},
     {id:'secret',title:'Secret Message',section:'1.2.5',pages:'14–15',
       question:'How does the same key let us recover letters?',
       meaning:'Letters become number pairs P; multiplying on the right by an invertible key K scrambles them into coded rows PK.',
@@ -64,7 +64,7 @@
       question:'How many rows contribute a new direction?',
       meaning:'Rank ρ(A) counts the genuinely independent rows — the surviving pivots after row reduction.',
       why:'In Gauss–Jordan elimination, the same row steps that turn A into I apply E = A⁻¹ to I, producing [I | A⁻¹].',
-      rule:'\\begin{aligned}\\rho(A) &= \\text{pivots}\\\\{}[A \\mid I] &\\xrightarrow{\\text{row ops}} [I \\mid A^{-1}]\\end{aligned}',
+      rule:'\\begin{aligned}\\rho(A) &= \\text{pivots}\\\\{}[A \\mid I] &\\to [I \\mid A^{-1}]\\quad (|A|\\ne0)\\end{aligned}',
       check:'A 3-column matrix has two pivots. How many independent rows does it have?',options:['2','3'],answer:0,
       feedback:['Yes. Rank is the number of pivots, here 2.','Columns do not determine row independence. Count pivots in echelon form.'],
       proof:'The rank ρ(A) is the order of the largest nonzero minor; equivalently it is the number of pivots after elimination, or the number of independent rows. A nonzero row can still be dependent, so count pivots after reducing. Rank is unchanged by reversible elementary row/column operations. The zero matrix has rank 0. For Gauss–Jordan, put the identity beside A: [A | I]. Apply each entire row operation to both sides. If operations together form E and EA = I, then E = A⁻¹, so [A | I] → [I | A⁻¹]. If A is singular its left side cannot become I; do not label the right block as an inverse.'},
@@ -72,7 +72,7 @@
       question:'When do two equations agree on one point?',
       meaning:'A linear system AX = B asks where the graphs of the equations intersect simultaneously.',
       why:'When |A| ≠ 0, matrix inversion, Cramer’s rule, and Gaussian elimination all locate the exact same unique intersection.',
-      rule:'\\begin{aligned}AX &= B \\implies X = A^{-1}B\\\\x_j &= \\dfrac{\\Delta_j}{\\Delta}\\end{aligned}',
+      rule:'\\begin{aligned}&\\Delta=|A|\\ne0\\\\&AX=B\\implies X=A^{-1}B\\\\&x_j=\\dfrac{\\Delta_j}{\\Delta}\\end{aligned}',
       check:'Two distinct parallel lines have…',options:['One solution','No solution','Infinitely many'],answer:1,
       feedback:['A solution must lie on both lines. Distinct parallel lines never meet.','Yes. No point satisfies both equations.','Coincident lines have infinitely many points in common; distinct parallel lines have none.'],
       proof:'Choose unknowns x and y, translate each condition into an equation, and put coefficients in A, unknowns into the column X, constants into the column B. The system is AX = B. A solution satisfies every equation, so in 2D it is a common point of the lines. If A is square and det(A) ≠ 0, X = A⁻¹B. Cramer’s rule uses xⱼ = det(Aⱼ)/det(A), replacing column j of A with B; it has the same nonzero-determinant condition for a unique solution. Gaussian elimination applies reversible row operations to [A | B], then back-substitutes; it also detects dependent or contradictory equations. With det(A) = 0, do not use division by the determinant to decide between no solution and infinitely many.'},
@@ -179,10 +179,16 @@
         '</div>';
       const buttons=[...el.querySelectorAll('.mc-chip')];
       function choose(val,invoke=true){
+        const focused=el.contains(document.activeElement);
         el.dataset.value=String(val);
         buttons.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.option===String(val))));
         set(key,String(val));
-        if(invoke)callback(String(val));
+        if(invoke){
+          callback(String(val));
+          if(focused&&!el.isConnected){
+            panel.querySelector('[data-control="'+key+'"] [aria-pressed="true"]')?.focus({preventScroll:true});
+          }
+        }
       }
       buttons.forEach((btn,idx)=>{
         btn.onclick=()=>choose(btn.dataset.option,true);
@@ -249,7 +255,14 @@
         const [i,j]=cell,sub=M.minorMatrix(A,i,j),minor=M.det(sub),co=M.cofactor(A,i,j),C=M.cofactors(A),adj=M.adjoint(A);
         const extra=step===0?'<p class="mc-caption">Tap an entry. Rows run across; columns run down.</p>':step<3?'<div class="mc-equation"><span>Surviving matrix</span>'+mat(sub,'Surviving submatrix')+'</div>':'<div class="mc-equation"><span>adj(A) = Cᵀ</span>'+mat(adj,'Adjoint of A',{transpose:true,cell:[j,i]})+'</div>';
         visual('<div class="mc-equation"><b>A =</b>'+mat(A,'Matrix A',{cell,tap:true,fade:step>0})+'</div>'+extra);
-        panel.querySelectorAll('[data-cell]').forEach(b=>b.onclick=()=>{cell=b.dataset.cell.split(',').map(Number);set('cell',cell);draw();});
+        panel.querySelectorAll('[data-cell]').forEach(b=>b.onclick=()=>{
+          const focused=document.activeElement===b;
+          const key=b.dataset.cell;
+          cell=key.split(',').map(Number);
+          set('cell',cell);
+          draw();
+          if(focused)panel.querySelector('[data-cell="'+key+'"]').focus({preventScroll:true});
+        });
         if(step===0)result('a<sub>'+(i+1)+(j+1)+'</sub> = '+f(A[i][j])+' · row '+(i+1)+', column '+(j+1)+'. Order: '+n+' × '+n+'.');
         if(step===1)result('M<sub>'+(i+1)+(j+1)+'</sub> = '+(n===3?f(sub[0][0])+' × '+f(sub[1][1])+' − '+f(sub[0][1])+' × '+f(sub[1][0])+' = ':'')+f(minor)+'<br><small>A minor is a determinant: one number.</small>');
         if(step===2)result('C<sub>'+(i+1)+(j+1)+'</sub> = '+((i+j)%2?'−1':'1')+' × ('+f(minor)+') = '+f(co)+'<div class="mc-signs" aria-label="Alternating cofactor signs">'+Array.from({length:n},(_,r)=>Array.from({length:n},(_,c)=>(r+c)%2?'−':'+').join('　')).join('<br>')+'</div>');
@@ -300,7 +313,7 @@
       function draw(){
         const R=M.rotation(angle),inverse=M.rotation(angle,true),P=[2,0],coords=M.applyFloat(mode==='axes'?inverse:R,P),c=Math.cos(angle*Math.PI/180),s=Math.sin(angle*Math.PI/180);
         const axes=mode==='axes'?segment([-3*c,-3*s],[3*c,3*s],'mc-line-secondary')+segment([3*s,-3*c],[-3*s,3*c],'mc-line-secondary')+dot([2.6*c,2.6*s],'X','secondary',6,-8)+dot([-2.6*s,2.6*c],'Y','secondary',6,-8):'';
-        const moved=mode==='point'?segment([0,0],P,'mc-line-ghost','mc-arr-ghost')+segment([0,0],coords,'mc-line-primary','mc-arr-primary')+dot(P,'P','secondary',6,14)+dot(coords,'P′','primary',8,-10):segment([0,0],P,'mc-line-primary','mc-arr-primary')+dot(P,'P fixed','primary',6,-10);
+        const moved=mode==='point'?segment([0,0],P,'mc-line-ghost','mc-arr-ghost')+segment([0,0],coords,'mc-line-primary','mc-arr-primary')+dot(P,'P','secondary',6,14)+dot(coords,'P′','primary',8,-10):segment([0,0],P,'mc-line-primary','mc-arr-primary')+dot(P,'P fixed','primary',6,angle===0?16:-10);
         visual(plane(moved,mode==='axes'?'Point P stays at (2, 0) while the axes turn':'Point P rotates around the origin',axes));
         result((mode==='axes'?'Old (x, y) = (2, 0)<br>New (X, Y) ≈ ':'Original P = (2, 0)<br>Rotated P′ ≈ ')+point(coords)+'<br><small>Graph coordinates rounded to 2 decimals.</small><div class="mc-equation">'+mat(mode==='axes'?[['cosθ','sinθ'],['−sinθ','cosθ']]:[['cosθ','−sinθ'],['sinθ','cosθ']],mode==='axes'?'Passive rotation matrix':'Active rotation matrix')+'</div>');
         takeaway(mode==='axes'?'Axes turn; the point stays. New coordinates use R(−θ).':'Point turns; the axes stay. New point uses R(θ).');
@@ -313,6 +326,10 @@
       const next=button('Encode →',()=>{phase=(phase+1)%3;set('phase',phase);draw();},'cipher-step',true);
       function draw(){
         const K=key==='one'?[[1,1],[1,2]]:[[2,1],[1,1]],e=M.encode(message,K),inv=M.inverse(K),decoded=M.product(e.coded,inv);
+        const recovered=decoded.flat().map(value=>{
+          const {n,d}=M.q(value);
+          return d===1&&n>=0&&n<=26?(n?String.fromCharCode(64+n):' '):'�';
+        }).join('').trimEnd();
         visual(
           '<div class="mc-message">'+esc(message)+'</div>'+
           '<p class="mc-caption">A = 1 … Z = 26 · blank = 0</p>'+
@@ -323,13 +340,13 @@
           '</div>'+
           '<div class="mc-equation"><span>K =</span>'+mat(K,'Cipher key')+'<span>K⁻¹ =</span>'+mat(inv,'Inverse key')+'</div>'
         );
-        result(phase===0?'Each letter pair becomes a row. Multiply each row on the right by K.':phase===1?'First pair: '+mat([e.plain[0]],'First plain pair')+' × K = '+mat([e.coded[0]],'First coded pair'):mat([e.coded[0]],'First coded pair')+' × K⁻¹ = '+mat([decoded[0]],'First decoded pair')+'<br>Recovered message: '+esc(message));
+        result(phase===0?'Each letter pair becomes a row. Multiply each row on the right by K.':phase===1?'First pair: '+mat([e.plain[0]],'First plain pair')+' × K = '+mat([e.coded[0]],'First coded pair'):mat([e.coded[0]],'First coded pair')+' × K⁻¹ = '+mat([decoded[0]],'First decoded pair')+'<br>Recovered message: '+esc(recovered));
         next.textContent=['Encode →','Decode with K⁻¹ →','Start again ↺'][phase];
         takeaway('c = pK; cK⁻¹ = p. A classroom model, not modern secure encryption.');
       }draw();
     }
     function rows(){
-      const start=[[1,1,3],[2,3,8],[1,2,5]];let history=[];
+      const start=[[1,1,3],[2,3,8],[1,2,5]];let history=[],lastOperation=null;
       try{if(Array.isArray(states[active].history)&&states[active].history.length<=12)history=states[active].history.map(A=>{if(A.length!==3||A.some(r=>r.length!==3))throw Error();return M.matrix(A);});}catch{history=[];}
       let A=history.length?history[history.length-1]:M.matrix(start),kind=setting('kind','add',['add','swap','scale']),target=setting('target','2',['1','2','3']),source=setting('source','1',['1','2','3']),scalar=setting('scalar','-2',['-2','-1','0','1','2']);
       const quickOps=[
@@ -353,18 +370,32 @@
       const sourceCtrl=picker('Other row','source',[['1','R₁'],['2','R₂'],['3','R₃']],source,v=>{source=v;draw();});
       picker('Multiplier k','scalar',[['-2','−2'],['-1','−1'],['0','0'],['1','1'],['2','2']],scalar,v=>{scalar=v;draw();},'mc-control-full');
       const apply=button('Apply row operation',()=>perform({kind,target:+target-1,source:+source-1,k:+scalar}),'row-apply',true);
-      const undoBtn=button('Undo step',()=>{history.pop();A=history.length?history[history.length-1]:M.matrix(start);set('history',history);draw();},'row-undo');
-      button('Reset',()=>{history=[];A=M.matrix(start);set('history',history);draw();},'reset');
-      function perform(op){try{A=M.row(A,op);history.push(A);set('history',history);draw();}catch(e){result(esc(e.message));}}
+      const undoBtn=button('Undo step',()=>{history.pop();lastOperation=null;A=history.length?history[history.length-1]:M.matrix(start);set('history',history);draw();},'row-undo');
+      button('Reset',()=>{history=[];lastOperation=null;A=M.matrix(start);set('history',history);draw();},'reset');
+      function perform(op){try{A=M.row(A,op);lastOperation=op;history.push(A);set('history',history);draw();}catch(e){result(esc(e.message));}}
+      function describe({kind,target,source,k}){
+        const row='R'+(target+1),other='R'+(source+1);
+        if(kind==='swap')return row+' ↔ '+other;
+        if(kind==='scale')return row+' ← ('+k+')'+row;
+        return row+' ← '+row+' + ('+k+')'+other;
+      }
       function draw(){
-        const ec=M.echelon(A),invalid=(kind==='scale'&&+scalar===0)||(kind!=='scale'&&target===source);
+        const ec=M.echelon(A),zeroMultiplier=kind!=='swap'&&+scalar===0,sameRow=kind!=='scale'&&target===source;
         sourceCtrl.classList.toggle('is-muted',kind==='scale');
         visual('<div class="mc-equation">'+mat(A,'Augmented matrix of three equations',{split:2,pivots:ec.ok?ec.pivots:null})+'</div><p class="mc-caption">Last column = constants. Drag row labels to swap, or use the controls.</p><div class="mc-drag-rows">'+A.map((_,i)=>'<button type="button" draggable="true" data-drag-row="'+i+'" aria-pressed="'+String(target===String(i+1))+'" aria-label="Row '+(i+1)+': select as target row, or drag to swap">R'+(i+1)+'</button>').join('')+'</div>');
-        let drag=null;panel.querySelectorAll('[data-drag-row]').forEach(b=>{b.onclick=()=>{target=String(+b.dataset.dragRow+1);targetCtrl._setValue(target);draw();};b.ondragstart=e=>{drag=+b.dataset.dragRow;e.dataTransfer.setData('text/plain',String(drag));};b.ondragover=e=>e.preventDefault();b.ondrop=e=>{e.preventDefault();const from=drag===null?Number(e.dataTransfer.getData('text/plain')):drag,to=+b.dataset.dragRow;if(from!==to&&Number.isInteger(from)&&from>=0&&from<3&&history.length<12)perform({kind:'swap',target:to,source:from});drag=null;};});
-        apply.disabled=invalid||history.length>=12;
+        let drag=null;panel.querySelectorAll('[data-drag-row]').forEach(b=>{b.onclick=()=>{
+          const focused=document.activeElement===b,key=b.dataset.dragRow;
+          target=String(+key+1);targetCtrl._setValue(target);draw();
+          if(focused)panel.querySelector('[data-drag-row="'+key+'"]').focus({preventScroll:true});
+        };b.ondragstart=e=>{drag=+b.dataset.dragRow;e.dataTransfer.setData('text/plain',String(drag));};b.ondragover=e=>e.preventDefault();b.ondrop=e=>{e.preventDefault();const from=drag===null?Number(e.dataTransfer.getData('text/plain')):drag,to=+b.dataset.dragRow;if(from!==to&&Number.isInteger(from)&&from>=0&&from<3&&history.length<12)perform({kind:'swap',target:to,source:from});drag=null;};});
+        apply.disabled=zeroMultiplier||sameRow||history.length>=12;
         undoBtn.disabled=history.length===0;
         quickWrap.querySelectorAll('[data-quick-op]').forEach(b=>b.disabled=history.length>=12);
-        result(invalid?(kind==='scale'?'k must be nonzero. Multiplying by zero would erase an equation.':'Choose two different rows.'):history.length>=12?'12 steps explored. Reset to start a fresh sequence.':(kind==='add'?'R'+target+' ← R'+target+' + ('+scalar+')R'+source:kind==='swap'?'R'+target+' ↔ R'+source:'R'+target+' ← ('+scalar+')R'+target)+'<br>'+(ec.ok?'Echelon form: pivots step right; any zero rows are at the bottom.':'Not yet echelon form. Try R₂ ← R₂ − 2R₁, then R₃ ← R₃ − R₁, then R₃ ← R₃ − R₂.'));
+        const decision=history.length>=12?'12 steps explored. Reset to start a fresh sequence.':sameRow?'Choose two different rows.':
+          zeroMultiplier?(kind==='scale'?'k must be nonzero. Multiplying by zero would erase an equation.':'Adding zero leaves the row unchanged. Choose a nonzero multiplier.'):
+          'Selected operation: '+describe({kind,target:+target-1,source:+source-1,k:+scalar});
+        const last=lastOperation?'Last operation: '+describe(lastOperation)+'<br>':'';
+        result(last+decision+'<br>'+(ec.ok?'Echelon form: pivots step right; any zero rows are at the bottom.':'Not yet echelon form. Try R₂ ← R₂ − 2R₁, then R₃ ← R₃ − R₁, then R₃ ← R₃ − R₂.'));
         takeaway('Every legal operation is reversible and changes the whole equation, including its constant.');
       }draw();
     }
@@ -381,7 +412,8 @@
         }else {const A=caseName==='singular'?[[1,2],[2,4]]:[[1,2],[1,3]],I=M.identity(2);let aug=A.map((r,i)=>[...r,...I[i]]);
           if(step>=1)aug=M.row(aug,{kind:'add',target:1,source:0,k:caseName==='singular'?-2:-1});
           if(step===2&&caseName!=='singular')aug=M.row(aug,{kind:'add',target:0,source:1,k:-2});
-          visual('<p class="mc-caption">Apply the same row operation to both blocks.</p><div class="mc-equation">'+mat(aug,'Gauss–Jordan augmented matrix',{split:2})+'</div><p class="mc-flow">[ A | I ] → [ I | A⁻¹ ]</p>');
+          const flow=caseName==='singular'?(step?'A zero row stops the reduction.':'Test whether A can reduce to I.'):'[ A | I ] → [ I | A⁻¹ ]';
+          visual('<p class="mc-caption">Apply the same row operation to both blocks.</p><div class="mc-equation">'+mat(aug,'Gauss–Jordan augmented matrix',{split:2})+'</div><p class="mc-flow">'+flow+'</p>');
           result(step===0?'Start with A beside the identity I.':caseName==='singular'?'R₂ ← R₂ − 2R₁. The left block has a zero row: it cannot become I. No inverse exists.':step===1?'R₂ ← R₂ − R₁. The second pivot is now 1.':'R₁ ← R₁ − 2R₂. Left block = I. Right block = A⁻¹. Check A × '+mat(M.inverse(A),'Computed inverse')+' = I.');
           panel.querySelector('[data-action="identity-step"]').disabled=step===2||(caseName==='singular'&&step>=1);
           takeaway('Row operations multiply both blocks by the same matrix. Once the left is I, the right is the inverse.');

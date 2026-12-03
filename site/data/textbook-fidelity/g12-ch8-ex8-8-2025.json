@@ -354,35 +354,27 @@
       ],
       "options": [
         {
-          "en": "cubic metres",
-          "ta": "கன மீ.",
-          "math": [
-            "0.3x\\,dx"
-          ]
+          "en": "«0.3x\\,dx» cubic metres",
+          "ta": "«0.3x\\,dx» கன மீ.",
+          "math": []
         },
         {
-          "en": "cubic metres",
-          "ta": "கன மீ.",
-          "math": [
-            "0.03x"
-          ]
+          "en": "«0.03x» cubic metres",
+          "ta": "«0.03x» கன மீ.",
+          "math": []
         },
         {
-          "en": "cubic metres",
-          "ta": "கன மீ.",
-          "math": [
-            "0.03x^2"
-          ]
+          "en": "«0.03x^2» cubic metres",
+          "ta": "«0.03x^2» கன மீ.",
+          "math": []
         },
         {
-          "en": "cubic metres",
-          "ta": "கன மீ.",
-          "math": [
-            "0.03x^3"
-          ]
+          "en": "«0.03x^3» cubic metres",
+          "ta": "«0.03x^3» கன மீ.",
+          "math": []
         }
       ],
-      "sourceDiscrepancy": "The English stem explicitly requests an approximation; Tamil asks for the change. The textbook key uses the linear approximation in both."
+      "sourceDiscrepancy": "English specifies an approximate change and an original side of x metres. Tamil asks for the change and leaves x and metres implicit in the options. Both keys select the linear estimate."
     },
     "10": {
       "enPage": 87,

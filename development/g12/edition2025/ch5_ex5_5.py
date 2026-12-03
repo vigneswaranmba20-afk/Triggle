@@ -73,6 +73,8 @@ def records():
         ], [
             b('The vertex cable is already 3 m long. The first two away from it are one and two intervals from the centre. Since the road is horizontal at height zero, each cable length equals the height of the parabola there.',
               'முனையிலுள்ள கம்பிவடத்தின் நீளம் 3 மீ. முனையை விட்டு முதல் இரு கம்பிவடங்களும் முறையே ஒன்று, இரண்டு இடைவெளிகளில் உள்ளன. சாலை உயரம் பூச்சியம் என்பதால் ஒவ்வொரு கம்பிவடத்தின் நீளமும் அந்த இடத்திலுள்ள பரவளையத்தின் உயரத்திற்குச் சமம்.'),
+            b('The Tamil key gives 3.53 m for the first cable. The exact value is 3.52 m, which agrees with the English key.',
+              'தமிழ் விடைக்குறிப்பில் முதல் கம்பிவடத்தின் நீளம் 3.53 மீ என உள்ளது. துல்லிய மதிப்பு 3.52 மீ. இது ஆங்கில விடைக்குறிப்புடன் பொருந்துகிறது.'),
         ], b('The first two lengths are 3.52 m and 5.08 m.',
              'முதல் இரு நீளங்கள் 3.52 மீ மற்றும் 5.08 மீ.'),
           figure={'src':'suspension-cable.svg','placement':'prompt',
@@ -88,8 +90,8 @@ def records():
               'ஒரு குறிப்பிட்ட உயரத்தில் கிடைமட்ட அகலத்தைக் காண அதிபரவளையச் சமன்பாட்டைத் தீர்க்கவும்.',
               r'D(y)=2|x|=60\sqrt{1+\left(\dfrac{y}{44}\right)^2}'),
         ], [
-            b('At each height the sides occur at opposite horizontal coordinates, so the diameter is twice the positive horizontal coordinate. Substituting the base height gives about 148.98 m. The printed English key gives 148.91 m.',
-              'ஒவ்வொரு உயரத்திலும் இரு பக்கங்களின் கிடைமட்ட ஆயங்கள் எதிர்க்குறிகளுடன் சம அளவு கொண்டவை. நேர்ம கிடைமட்ட ஆயத்தின் இரு மடங்கே விட்டம். அடிப்பகுதியின் உயரத்தைப் பிரதியிட்டால் சுமார் 148.98 மீ கிடைக்கும். ஆங்கிலப் பாடநூல் விடைக்குறிப்பில் 148.91 மீ என அச்சிடப்பட்டுள்ளது.'),
+            b('At each height the sides occur at opposite horizontal coordinates, so the diameter is twice the positive horizontal coordinate. Substituting the base height gives about 148.98 m. Both printed keys give 148.91 m.',
+              'ஒவ்வொரு உயரத்திலும் இரு பக்கங்களின் கிடைமட்ட ஆயங்கள் எதிர்க்குறிகளுடன் சம அளவு கொண்டவை. நேர்ம கிடைமட்ட ஆயத்தின் இரு மடங்கே விட்டம். அடிப்பகுதியின் உயரத்தைப் பிரதியிட்டால் சுமார் 148.98 மீ கிடைக்கும். இரு பாடநூல்களின் விடைக்குறிப்புகளிலும் 148.91 மீ என அச்சிடப்பட்டுள்ளது.'),
         ], b('Top and base diameters, respectively, in metres.',
              'முறையே மேல்பகுதி மற்றும் அடிப்பகுதியின் விட்டங்கள், மீட்டரில்.',
              r'\dfrac{30\sqrt{1109}}{11}\approx90.82',

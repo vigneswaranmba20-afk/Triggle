@@ -72,9 +72,9 @@ function conceptRule(tex){
   }
   let lines;
   if(tex.includes(String.raw`R_i \leftrightarrow R_j`) && tex.includes(String.raw`R_i + kR_j`)){
-    lines=[String.raw`R_i \leftrightarrow R_j`,String.raw`R_i \rightarrow kR_i\;(k\neq 0)`,String.raw`R_i \rightarrow R_i + kR_j`];
+    lines=[String.raw`R_i \leftrightarrow R_j\;(i\ne j)`,String.raw`R_i \rightarrow kR_i\;(k\ne0)`,String.raw`\begin{aligned}&R_i \rightarrow R_i + kR_j\\&\quad (i\ne j,\;k\ne0)\end{aligned}`];
   }else if(tex.includes(String.raw`\rho([A \mid B])`) && tex.includes(String.raw`\text{unique}`)){
-    lines=[String.raw`\begin{aligned}\rho(A)=\rho([A\mid B])&=n\\&\Rightarrow\text{unique}\end{aligned}`,String.raw`\begin{aligned}&\rho(A)=\rho([A\mid B])<n\\&\Rightarrow\text{infinite}\end{aligned}`];
+    lines=[String.raw`\begin{aligned}&\rho(A)=\rho([A\mid B])=n\\&\Rightarrow\text{unique}\end{aligned}`,String.raw`\begin{aligned}&\rho(A)=\rho([A\mid B])<n\\&\Rightarrow\text{infinite}\end{aligned}`,String.raw`\begin{aligned}&\rho(A)<\rho([A\mid B])\\&\Rightarrow\text{no solution}\end{aligned}`];
   }else{
     lines=tex.startsWith(String.raw`\begin{aligned}`)?[tex]:tex.split(/,\s*\\(?:qquad|quad|;)\s*/);
     const breaks=[
@@ -436,7 +436,8 @@ function question(q,keepOpen=false){
   );
   const prompt=el('article','','card prompt');prompt.append(...q.prompt.map(paragraph));root.append(prompt);
   if(q.options)root.append(...answerOptions(q));
-  root.append(section(T('Quick Solution','சுருக்கமான தீர்வு'),q.quick,'card quick'),answerSection(q.answer));
+  const quick=section(T('Quick Solution','சுருக்கமான தீர்வு'),q.quick,'card quick');
+  root.append(quick,answerSection(q.answer));
   const d=el('details');let remembered=false;try{remembered=sessionStorage.getItem('g12-open-'+q.id)==='true';}catch{}
   d.open=keepOpen||remembered;d.id='deep';
   d.ontoggle=()=>{try{sessionStorage.setItem('g12-open-'+q.id,String(d.open));}catch{}};const summary=el('summary',T('Understand Deeply','விரிவாகப் புரிந்துகொள்க'));
@@ -446,8 +447,14 @@ function question(q,keepOpen=false){
     const image=el('img');image.src=releaseAsset(q.figure.src);image.alt=q.figure.alt[lang];
     const caption=el('figcaption');caption.append(paragraph(q.figure.caption));
     figure.append(image,caption);
-    const container=q.figure.placement==='prompt'?prompt:d;
-    container.append(figure);
+    if(q.figure.placement==='quick'){
+      const disclosure=el('details','','solution-figure');
+      disclosure.append(el('summary',T('Figure','படம்')),figure);
+      quick.append(disclosure);
+    }else{
+      const container=q.figure.placement==='prompt'?prompt:d;
+      container.append(figure);
+    }
   }
   if(ch===1)d.append(link(T('Look up a matrix symbol','அணிக் குறியீட்டின் பொருளைக் காண்க'),'lab-9'));
   if(ch===2)d.append(link(T('Look up a complex number symbol','கலப்பெண் குறியீட்டின் பொருளைக் காண்க'),'complex-glossary'));

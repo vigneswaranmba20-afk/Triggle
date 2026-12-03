@@ -68,8 +68,8 @@
       "taPage": 146,
       "prompt": [
         {
-          "en": "Find, by integration, the volume of the right circular conical frustum container in Fig. 9.46. The radii shown are 1 m and 2 m, and the height is 2 m.",
-          "ta": "படம் 9.46-ல் காட்டிய நேர்வட்டக் கூம்பின் இடைக்கண்ட வடிவக் கொள்கலனின் கனஅளவைத் தொகையிடலால் காண்க. படத்தில் ஆரங்கள் 1 மீ., 2 மீ.; உயரம் 2 மீ.",
+          "en": "Find, by integration, the volume of the container which is in the shape of a right circular conical frustum as shown in the Fig 9.46.",
+          "ta": "ஒரு கொள்கலன் (container) ஆனது நேர்வட்டக் கூம்பின் இடைக்கண்டம் (frustum of a cone) வடிவில் படம் 9.46-ல் உள்ளவாறு அமைந்துள்ளது எனில் அதன் கனஅளவைத் தொகையிடலைப் பயன்படுத்திக் காண்க.",
           "math": []
         }
       ],

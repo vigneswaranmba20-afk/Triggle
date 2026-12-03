@@ -40,6 +40,7 @@ def verify():
     assert s.diff(f,x)-s.diff(f,z)==z-x
 
     rows=records()
+    assert rows[8]['answer']['math'] == [r'dV=0.03x^3,\quad \Delta V=0.030301x^3']
     expected=[2,2,2,4,3,2,4,2,4,1,2,3,2,4,1]
     assert SOURCE['printedAnswerKey']==expected
     for row,key in zip(rows,expected,strict=True):

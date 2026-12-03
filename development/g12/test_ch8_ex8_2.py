@@ -31,6 +31,8 @@ def verify():
     increase = 6/s.diff(tree_c,diameter)
     assert increase==6/s.pi
     assert 100*(s.diff(tree_a,diameter)*increase/tree_a).subs(diameter,30)==40/s.pi
+    exact_percentage=100*(tree_a.subs(diameter,30+increase)-tree_a.subs(diameter,30))/tree_a.subs(diameter,30)
+    assert s.simplify(exact_percentage-40/s.pi-4/s.pi**2)==0
     area, volume = s.pi*r*r, 4*s.pi*r**3/3
     assert s.diff(volume,r).subs(r,5)*s.Rational(3,10)==30*s.pi
     assert s.diff(area,r).subs(r,2)*s.Rational(1,10)==2*s.pi/5

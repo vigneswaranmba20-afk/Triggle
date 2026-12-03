@@ -19,7 +19,12 @@ async function main(){
     assert.equal(await p.locator('.matrix-concepts').count(),0);
    }
    await p.goto(app.base+'/#home');
-   await p.locator('a[href="#chapter-1"]').waitFor();assert.equal(await p.locator('.chapter-hub-card').count(),2);assert.equal(await p.locator('.chapter-block').count(),0);
+   await p.locator('a[href="#chapter-1"]').waitFor();
+   assert.deepEqual(
+     await p.locator('.chapter-hub-card').evaluateAll(cards=>cards.map(card=>card.hash)),
+     Array.from({length:12},(_,index)=>'#chapter-'+(index+1))
+   );
+   assert.equal(await p.locator('.chapter-block').count(),0);
    await p.locator('a[href="#chapter-1"]').click();await p.locator('a[href="#labs"]').click();
    await p.locator('a[href="#lab-9"]').waitFor();assert.equal(await p.locator('a[href^="#lab-"]').count(),10,'Ten bilingual experiments');
    await p.locator('a[href="#workshop"]').click();await p.locator('[data-index-view]').waitFor();

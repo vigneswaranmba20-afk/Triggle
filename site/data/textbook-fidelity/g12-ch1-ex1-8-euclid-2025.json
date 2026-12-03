@@ -1,0 +1,60 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 1,
+  "exercise": "1.8",
+  "sourceReview": "Partial exercise record. Q1 and Q22 compared with both question page images and the paired printed keys (EN printed 283/PDF 291, TA printed 311/PDF 319).",
+  "questions": {
+    "1": {
+      "enPage": 48,
+      "taPage": 53,
+      "prompt": [
+        {
+          "en": "If «|\\operatorname{adj}(\\operatorname{adj} A)|=|A|^9», then the order of the square matrix «A» is",
+          "ta": "«|\\operatorname{adj}(\\operatorname{adj} A)|=|A|^9» எனில், சதுர அணி «A»-யின் வரிசையானது",
+          "math": []
+        }
+      ],
+      "printedChoice": {
+        "en": 2,
+        "ta": 2
+      },
+      "sourceDiscrepancy": "The printed premise is a conditional. Option 2 follows if the equality is intended as an identity in A. The equality for one fixed matrix does not determine its order."
+    },
+    "22": {
+      "enPage": 50,
+      "taPage": 56,
+      "prompt": [
+        {
+          "en": "If «0\\le\\theta\\le\\pi» and the system of equations",
+          "ta": "«0\\le\\theta\\le\\pi» மற்றும்",
+          "math": []
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "x+(\\sin\\theta)y-(\\cos\\theta)z=0,",
+            "(\\cos\\theta)x-y+z=0,",
+            "(\\sin\\theta)x+y-z=0"
+          ]
+        },
+        {
+          "en": "has a non-trivial solution then «\\theta» is",
+          "ta": "மற்றும் தொகுப்பானது வெளிப்படையற்றத் தீர்வு பெற்றிருப்பின், «\\theta»-ன் மதிப்பு",
+          "math": []
+        }
+      ],
+      "printedChoice": {
+        "en": 4,
+        "ta": 4
+      },
+      "sourceDiscrepancy": "Both editions ask for one value and key only option 4. The stated equations admit both options 2 and 4 in the printed interval."
+    }
+  }
+}

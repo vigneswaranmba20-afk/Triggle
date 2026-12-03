@@ -1,9 +1,11 @@
 """Independent SymPy & MathGuard verification for Grade 12 Chapter 2 (112 items)."""
 import json
 import re
+from xml.etree import ElementTree
 import sympy as sp
 from sympy import I, Rational, sqrt, cos, sin, exp, pi, arg, re as Re, im as Im, conjugate as conj, Abs, simplify, expand, Matrix
 from build import content, HERE
+from edition2025.ch2_ex2_1_to_2_4 import EX22
 
 inv = json.loads((HERE / 'edition2025/ch2_inventory.json').read_text())
 ch2 = {r['id']: r for r in content() if r.get('chapter') == 2}
@@ -53,6 +55,11 @@ def verify_ex2_1():
 
 
 def verify_ex2_2():
+    for key, source in EX22['questions'].items():
+        record = item(2, key)
+        assert record['pages'] == {'en': 58, 'ta': 64}, key
+        assert record['prompt'] == source['prompt'], key
+
     z, w = 5 - 2 * I, -1 + 3 * I
     checks = [
         ("1-i", z + w),
@@ -72,6 +79,21 @@ def verify_ex2_2():
     assert simplify(I * z0 - (-3 + 2 * I)) == 0 and simplify(z0 + I * z0 - (-1 + 5 * I)) == 0
     assert "(3,-2)" in item(2, "2-ii")['answer']['math'][0] and "(5,1)" in item(2, "2-ii")['answer']['math'][0]
     assert simplify(-I * z0 - (3 - 2 * I)) == 0 and simplify(z0 - I * z0 - (5 + I)) == 0
+    for part, turn, point_names in [('i', I, 'OABC'), ('ii', -I, 'OADE')]:
+        figure = item(2, '2-' + part)['figure']
+        assert figure['placement'] == 'quick'
+        svg = ElementTree.parse(HERE / 'web' / figure['src']).getroot()
+        points = {node.attrib['data-point']: (int(node.attrib['cx']), int(node.attrib['cy']))
+                  for node in svg.findall('.//{http://www.w3.org/2000/svg}circle')}
+        assert set(points) == set(point_names)
+        origin_x, origin_y = points['O']
+        offset_x, offset_y = points['A']
+        scale = Rational(offset_x - origin_x, Re(z0))
+        assert scale > 0 and Rational(origin_y - offset_y, Im(z0)) == scale
+        for name, value in zip(point_names, (0, z0, turn*z0, z0 + turn*z0), strict=True):
+            assert points[name] == (origin_x + Re(value)*scale, origin_y - Im(value)*scale), name
+        assert simplify(Re(z0)*Re(turn*z0) + Im(z0)*Im(turn*z0)) == 0
+        assert simplify(Abs(z0) - Abs(turn*z0)) == 0
     x, y = sp.symbols('x y', real=True)
     lhs = (3 - I) * x - (2 - I) * y + 2 * I + 5
     rhs = 2 * x + (-1 + 2 * I) * y + 3 + 2 * I
@@ -270,6 +292,18 @@ def verify_ex2_9():
     determinant = Matrix([[x, y], [-y, x]]).det()
     assert determinant == x**2+y**2
     assert q3['answer']['math'] == [r'\frac{1}{2}|z|^2']
+    triangle = ElementTree.parse(HERE / 'web' / q3['figure']['src']).getroot()
+    a, b, c = [Matrix([int(point.attrib['cx']), int(point.attrib['cy'])])
+               for point in triangle.findall('.//{http://www.w3.org/2000/svg}circle')]
+    assert a-c == Matrix([0,118]) and b-c == Matrix([-118,0])
+    unit_point = sp.exp(I * pi / 3)
+    assert simplify((1 + unit_point) / (1 + conj(unit_point)) - unit_point) == 0
+    assert 1 + conj(-1) == 0
+    for lang in ('en','ta'):
+        assert r'«z\ne-1»' in item(9, '9')['answer'][lang]
+    z_xy = x + I*y
+    assert simplify(Re((z_xy-1)/(z_xy+1)) - (x*x+y*y-1)/((x+1)**2+y*y)) == 0
+    assert ((z_xy-1)/(z_xy+1)).subs({x:1,y:0}) == 0
     om = Rational(-1, 2) + I * sqrt(3) / 2
     assert simplify(Abs((sqrt(3) + I)**3 * (3 * I + 4)**2 / (8 + 6 * I)**2) - 2) == 0  # Q5
     assert simplify(Abs(Rational(3, 2) - 2 * I) - (Rational(3, 2) - 2 * I) - (1 + 2 * I)) == 0  # Q10

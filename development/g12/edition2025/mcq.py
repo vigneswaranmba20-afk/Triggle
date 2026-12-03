@@ -1,26 +1,33 @@
 """Exercise 1.8. Option order is fixed to the 2025 English and Tamil editions."""
 from .mcq_checks import CHECKS
-from content import block, item, matrix as M
+from content import block, item, matrix as M, textbook_source
+
+EX18 = textbook_source("g12-ch1-ex1-8-euclid-2025.json")
 
 def records():
     bank=[]
-    def add(en,ta,given,choices,correct,quick,deep,math,*,note=None):
+    def add(en,ta,given,choices,correct,quick,deep,math,*,note=None,answer=None):
         q=len(bank)+1
         ep=48 if q<=10 else 49 if q<=19 else 50
         tp=53 if q<=4 else 54 if q<=13 else 55 if q<=20 else 56
         opts=[block(*v) if isinstance(v,tuple) else block("","",v) for v in choices]
         winners=correct if isinstance(correct,list) else [correct]
-        if len(winners)==1:
-            answer=block(f"Option {winners[0]}",f"விடை {winners[0]}")
-        else:
-            answer=block("Options "+" and ".join(map(str,winners)),"விடைகள் "+" மற்றும் ".join(map(str,winners)))
-        bank.append(item(8,str(q),ep,tp,[block(en,ta,*given)], [block(*quick,*math)], [block(*deep),block(*CHECKS[q-1])],answer,options=opts,correct=winners,editionNote=note))
+        if answer is None:
+            if len(winners)==1:
+                answer=block(f"Option {winners[0]}",f"விடை {winners[0]}")
+            else:
+                answer=block("Options "+" and ".join(map(str,winners)),"விடைகள் "+" மற்றும் ".join(map(str,winners)))
+        source=EX18['questions'].get(str(q))
+        prompt=source['prompt'] if source else [block(en,ta,*given)]
+        bank.append(item(8,str(q),ep,tp,prompt,[block(*quick,*math)],[block(*deep),block(*CHECKS[q-1])],answer,options=opts,correct=winners,editionNote=note))
     adj=r'\operatorname{adj}'
     inv=r'A^{-1}'
     A=M([[1,-2],[1,4]])
-    add("Find the order of the square matrix in this determinant identity.","இந்த அணிக்கோவை முற்றொருமையில் சதுர அணியின் வரிசையைக் காண்க.",[rf'|{adj}({adj} A)|=|A|^9'],['3','4','2','5'],2,
-        ("Apply the adjoint determinant law twice and match the exponents.","சேர்ப்பு அணியின் அணிக்கோவை விதியை இருமுறை பயன்படுத்தி அடுக்குகளை ஒப்பிடுக."),
-        ("An n by n adjoint has determinant det(A) raised to n−1. Orders 3, 2 and 5 give exponents 4, 1 and 16. The intended answer assumes an identity in A. A single matrix with determinant 1 would satisfy the equality in every order.","n வரிசை அணியின் சேர்ப்பு அணிக்கு அணிக்கோவையின் அடுக்கு n−1. வரிசைகள் 3, 2, 5 எனில் அடுக்குகள் 4, 1, 16. இங்கு எல்லா அணிகளுக்கும் பொருந்தும் விதி கருதப்படுகிறது. ஒரே அணிக்கு அணிக்கோவை 1 என்றால் மட்டும் வரிசையைத் தீர்மானிக்க இயலாது."),[r'(n-1)^2=9,\quad n=4'])
+    add("","",[],['3','4','2','5'],2,
+        ("For the intended identity in A, apply the adjoint determinant law twice and match the exponents.","A-க்கு இது ஒரு முற்றொருமை எனக் கொண்டு, சேர்ப்பு அணியின் அணிக்கோவை விதியை இருமுறை பயன்படுத்தி அடுக்குகளை ஒப்பிடுக."),
+        ("An identity matrix of any of the listed orders has determinant 1 and satisfies the equality. Its order cannot be determined from the equality alone.","கொடுக்கப்பட்ட எந்த வரிசையிலும் அலகு அணியின் அணிக்கோவை 1. அது சமன்பாட்டை நிறைவு செய்வதால் ஒரு தனி அணிக்கு இச்சமன்பாட்டிலிருந்து மட்டும் வரிசையைத் தீர்மானிக்க முடியாது."),
+        [r'|\operatorname{adj}(\operatorname{adj} A)|=|A|^{(n-1)^2}',r'(n-1)^2=9,\quad n=4'],
+        answer=block("Option 2 if the equality is an identity in A.", "A-க்கு இது முற்றொருமை எனில் விடை 2.", r'n=4'))
     add("A is a nonsingular matrix of order three. Find the product.","A என்பது பூச்சியமற்ற கோவை கொண்ட மூன்றாம் வரிசை அணி. பெருக்கற்பலனைக் காண்க.",[r'AA^T=A^TA,\quad B=A^{-1}A^T',r'BB^T=?'],['A','B','I_3','B^T'],3,
         ("Transpose the product, then use the given commutation to cancel inverse pairs.","பெருக்கலின் நிரல்நிரை மாற்றை எடுத்து, கேள்வியில் தரப்பட்ட பரிமாற்ற விதியால் நேர்மாறு இணைகளைச் சுருக்குக."),
         ("Transposing reverses the order of the factors. The condition lets you exchange only A and its transpose here. The product must act as the identity on all three coordinates.","பெருக்கலின் நிரல்நிரை மாற்றில் காரணிகளின் வரிசை மாறும். இங்கே A, அதன் நிரல்நிரை மாற்று இரண்டையும் இடமாற்ற அனுமதிப்பது கொடுக்கப்பட்ட நிபந்தனை. முடிவில் மூன்று ஆயங்களும் மாறாமல் இருக்கின்றன."),[r'BB^T=A^{-1}(A^TA)(A^T)^{-1}=I_3'])
@@ -63,7 +70,7 @@ def records():
         ("Statement (iii) uses the wrong exponent.","கூற்று (iii) இல் அடுக்கு தவறு."),("A cofactor uses n−1 entries in each product, giving exponent n−1. Transposing commutes with forming the adjoint, proving (i). Off-diagonal cofactors of a diagonal matrix vanish, proving (ii). Cofactor expansion gives (iv).","ஒவ்வோர் இணைக்காரணியின் பெருக்கற்பதத்திலும் n−1 உறுப்புகள் மட்டுமே உள்ளன. நிரல்நிரை மாற்றும் சேர்ப்பு அணி எடுத்தலும் இடம்மாறக்கூடும். இதனால் (i) சரி. மூலைவிட்ட அணியில் மூலைவிட்டத்திற்கு வெளியிலுள்ள இணைக்காரணிகள் பூச்சியம் என்பதால் (ii) சரி. இணைக்காரணி விரிவால் (iv) கிடைக்கிறது."),[rf'{adj}(\lambda A)=\lambda^{{n-1}}{adj}(A)'])
     add("What follows from equality of the two ranks?","இரு தரங்களும் சமமாக இருந்தால் என்ன முடிவு கிடைக்கும்?",[r'\rho(A)=\rho([A\mid B]),\quad AX=B'],[("Consistent with a unique solution","ஒருங்கமைவு உடையது, ஒரே தீர்வு"),("Consistent","ஒருங்கமைவு உடையது"),("Consistent with infinitely many solutions","ஒருங்கமைவு உடையது, எண்ணற்ற தீர்வுகள்"),("Inconsistent","ஒருங்கமைவு அற்றது")],2,
         ("Equal ranks guarantee that a solution exists.","தரங்கள் சமம் எனில் குறைந்தது ஒரு தீர்வு உண்டு."),("Uniqueness requires the common rank to equal the number of unknowns. A smaller common rank leaves a free variable. The question gives neither comparison.","ஒரே தீர்வு கிடைக்கப் பொதுத் தரம் மாறிகளின் எண்ணிக்கைக்குச் சமமாக வேண்டும். தரம் குறைந்தால் கட்டற்ற மாறி அமையும். கேள்வியில் இந்த ஒப்பீடு தரப்படவில்லை."),[r'\rho(A)=\rho([A\mid B])\Longleftrightarrow B\in\operatorname{col}(A)'])
-    add("Which listed angles give a non-trivial solution?","கொடுக்கப்பட்ட கோணங்களில் எவற்றிற்குப் பூச்சியமற்ற தீர்வு கிடைக்கும்?",[r'0\le\theta\le\pi',r'x+(\sin\theta)y-(\cos\theta)z=0',r'(\cos\theta)x-y+z=0',r'(\sin\theta)x+y-z=0'],[r'\frac{2\pi}3',r'\frac{3\pi}4',r'\frac{5\pi}6',r'\frac{\pi}4'],[2,4],
+    add("","",[],[r'\frac{2\pi}3',r'\frac{3\pi}4',r'\frac{5\pi}6',r'\frac{\pi}4'],[2,4],
         ("A nonzero solution requires zero determinant. Both options 2 and 4 satisfy it.","பூச்சியமற்ற தீர்வுக்கு அணிக்கோவை பூச்சியமாக வேண்டும். விடைகள் 2, 4 இரண்டும் இதை நிறைவு செய்கின்றன."),
         ("Write s=sin θ and c=cos θ. Expanding gives (s−c)(s+c)=0. Dividing by s+c would discard the second-quadrant angle. The printed key lists only option 4.","s=sin θ, c=cos θ என்க. விரித்தால் (s−c)(s+c)=0. s+c ஆல் வகுத்தால் இரண்டாம் கால்பகுதியின் கோணம் தவறிவிடும். நூலின் விடைக்குறிப்பில் 4 மட்டும் உள்ளது."),[r'\det A=\sin^2\theta-\cos^2\theta=-\cos(2\theta)',r'\theta\in\{\pi/4,3\pi/4\}'],note="Printed key lists only option 4; both 2 and 4 are accepted.")
     add("When are there infinitely many solutions?","எப்போது எண்ணற்ற தீர்வுகள் கிடைக்கும்?",[M([[1,2,7,3],[0,1,4,6],[0,0,r'\lambda-7',r'\mu+5']],True)],[r'\lambda=7,\ \mu\ne-5',r'\lambda=-7,\ \mu=5',r'\lambda\ne7,\ \mu\ne-5',r'\lambda=7,\ \mu=-5'],4,

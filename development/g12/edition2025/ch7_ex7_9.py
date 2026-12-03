@@ -104,8 +104,8 @@ def records():
              'பூச்சியம், ஒன்று ஆகிய உயரங்களில் கிடைமட்டத் தொலைத்தொடுகோடுகளுள்ள ஏறும் வளைவரை.',
              r'y=0,\quad y=1'),
           figure={'src':'sketch-logistic.svg',
-                  'alt':pair('The curve rises from the horizontal line y = 0 to y = 1 and changes concavity at (0, 1/2).',
-                             'வளைவரை கிடைமட்டக் கோடு y = 0-இலிருந்து y = 1 வரை ஏறி (0, 1/2)-இல் குழிவை மாற்றுகிறது.'),
+                  'alt':pair('The increasing curve approaches y = 0 on the left and y = 1 on the right. It changes concavity at (0, 1/2).',
+                             'ஏறும் வளைவரை இடப்புறத்தில் y = 0-ஐயும் வலப்புறத்தில் y = 1-ஐயும் அணுகுகிறது. (0, 1/2)-இல் குழிவை மாற்றுகிறது.'),
                   'caption':b('The slope is positive across the entire graph.',
                              'வரைபடம் முழுவதும் சாய்வு நேர்மம்.')}),
     ]

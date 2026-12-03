@@ -81,7 +81,8 @@ async function verifyLive() {
           for (const lang of ['en', 'ta']) {
             await page.goto(origin + '/site/?lang=' + lang);
             const card = page.locator('.discover-grade-12');
-            assert.match(await card.innerText(), /12.*\(\+2\)/);
+            assert.equal(await card.locator('.home-grade-label').innerText(), lang === 'ta' ? 'வகுப்பு 12' : 'Class 12');
+            assert.match(await card.locator('.home-chapter-count').innerText(), /^12 /);
             await card.click();
             await page.locator('.chapter-hub-card').first().waitFor();
             await checkPublicEntry(page, origin, lang);

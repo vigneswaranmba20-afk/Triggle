@@ -13,8 +13,8 @@ const Labs = (() => {
       title: b('Rows, columns and cofactors', 'நிரைகள், நிரல்கள், இணைக்காரணிகள்'),
       subtitle: b('Minors, checkerboard signs and adjoints', 'சிற்றணிக்கோவை, குறி அமைப்பு, சேர்ப்பு அணி'),
       meaning: b(
-        'Every entry aᵢⱼ sits at row i and column j. Deleting that row and column leaves its minor Mᵢⱼ; multiplying by (−1)ⁱ⁺ʲ gives its cofactor Cᵢⱼ.',
-        'ஒவ்வோர் உறுப்பு aᵢⱼ யும் i ஆம் நிரையிலும் j ஆம் நிரலிலும் அமையும். அந்த நிரை, நிரலை நீக்கினால் சிற்றணிக்கோவை Mᵢⱼ; (−1)ⁱ⁺ʲ ஆல் பெருக்கினால் இணைக்காரணி Cᵢⱼ கிடைக்கும்.'
+        'Entry aᵢⱼ lies in row i and column j. Delete that row and column, then take the determinant of the remaining submatrix to get the minor Mᵢⱼ. Multiply it by (−1)ⁱ⁺ʲ to get the cofactor Cᵢⱼ.',
+        'உறுப்பு aᵢⱼ என்பது i-ஆம் நிரையிலும் j-ஆம் நிரலிலும் அமையும். அந்த நிரையையும் நிரலையும் நீக்கி, எஞ்சிய அணியின் அணிக்கோவையைக் கண்டால் சிற்றணிக்கோவை Mᵢⱼ கிடைக்கும். அதை (−1)ⁱ⁺ʲ-ஆல் பெருக்கினால் இணைக்காரணி Cᵢⱼ கிடைக்கும்.'
       ),
       why: b(
         'Alternating signs match determinant expansion along any row, so transposing the cofactor matrix guarantees A · adj(A) = |A|I.',
@@ -62,8 +62,8 @@ const Labs = (() => {
         'அணி A செங்குத்து ஆயத்தை h மடங்கு ஆக்குகிறது. ஒவ்வொரு வெளியீட்டுப் புள்ளியையும் தனித்து மீட்க முடிந்தால் மட்டுமே A⁻¹ இருக்கும்.'
       ),
       why: b(
-        'Dividing by |A| scales back the transformed coordinates. When h = 0, |A| = 0 and different inputs collapse onto the same horizontal line.',
-        '|A| ஆல் வகுத்து ஆயங்களை மீட்கிறோம். h = 0 எனில் |A| = 0 ஆகி வெவ்வேறு உள்ளீடுகள் ஒரே கோட்டில் இணைந்துவிடும்.'
+        'When |A| is nonzero, apply adj(A) to the output and divide the result by |A|. Here the inverse leaves the horizontal coordinate fixed and divides the vertical coordinate by h. When h = 0, different inputs can land at the same point on the horizontal axis.',
+        '|A| பூச்சியமல்ல எனில் வெளியீட்டை adj(A)-ஆல் பெருக்கி, கிடைத்ததை |A|-ஆல் வகுக்கவும். இங்கு நேர்மாறு கிடைமட்ட ஆயத்தை மாற்றாமல் செங்குத்து ஆயத்தை h-ஆல் வகுக்கிறது. h = 0 எனில் வெவ்வேறு உள்ளீடுகளுக்குக் கிடைமட்ட அச்சில் ஒரே புள்ளி கிடைக்கலாம்.'
       ),
       rule: 'A^{-1} = \\dfrac{1}{|A|}\\operatorname{adj}(A), \\qquad |A| \\neq 0',
       prompt: b('Choose the vertical scale factor h', 'செங்குத்து அளவுக் காரணி h ஐத் தேர்ந்தெடுக்க'),
@@ -106,8 +106,8 @@ const Labs = (() => {
         'இடது அணியின் நிரையையும் வலது அணியின் நிரலையும் பெருக்கி அணிப் பெருக்கல் செய்யப்படுகிறது; வரிசையை மாற்றினால் இணையும் உறுப்புகள் மாறும்.'
       ),
       why: b(
-        'Matrices represent transformations. Applying shear then vertical shift generally produces a different result than applying them in reverse order.',
-        'அணிகள் உருமாற்றங்களைக் குறிக்கும். இரு உருமாற்றங்களை வரிசை மாற்றிச் செய்தால் பொதுவாக வெவ்வேறு விடை கிடைக்கும்.'
+        'The example uses a horizontal shear and a vertical shear. Applying them in opposite orders can give different results. The inverse rule applies to square, invertible A and B of the same order.',
+        'இங்கு கிடைமட்டச் சாய்ப்பு, செங்குத்துச் சாய்ப்பு ஆகியவை எடுத்துக்காட்டுகள். அவற்றின் வரிசையை மாற்றினால் வெவ்வேறு முடிவுகள் கிடைக்கலாம். ஒரே வரிசையுள்ள நேர்மாறுடைய சதுர அணிகள் A, B-க்கு நேர்மாறு விதி பொருந்தும்.'
       ),
       rule: '\\begin{aligned}AB &\\neq BA\\;(\\text{in general})\\\\(AB)^{-1} &= B^{-1}A^{-1}\\end{aligned}',
       prompt: b('Compare both multiplication orders', 'இரு பெருக்கல் வரிசைகளையும் ஒப்பிடுக'),
@@ -134,8 +134,8 @@ const Labs = (() => {
         };
       },
       remember: b(
-        'Never assume AB = BA. When taking the inverse or transpose of a product, reverse the order: (AB)⁻¹ = B⁻¹A⁻¹.',
-        'AB = BA என ஒருபோதும் கருதாதீர். பெருக்கலின் நேர்மாறு அல்லது நிரை நிரல் மாற்று எடுக்கும்போது வரிசை மாறும்: (AB)⁻¹ = B⁻¹A⁻¹.'
+        'The transpose of a product reverses the factor order. The product inverse also reverses the order when the two factors are invertible.',
+        'பெருக்கலின் நிரை நிரல் மாற்றில் காரணிகளின் வரிசை மாறும். இரு காரணிகளுக்கும் நேர்மாறு இருந்தால் பெருக்கலின் நேர்மாற்றிலும் வரிசை மாறும்.'
       ),
       workshop: 2
     },
@@ -144,7 +144,7 @@ const Labs = (() => {
       subtitle: b('Active vs passive 90° rotation signs', 'புள்ளி சுழற்சி மற்றும் அச்சு சுழற்சிக் குறிகள்'),
       meaning: b(
         'Keeping the axes fixed while rotating P = (2, 0) counterclockwise by 90° gives (0, 2); keeping P fixed while rotating the axes by 90° gives (0, −2).',
-        'அச்சுகளை நிலையாக வைத்து P = (2, 0) ஐ 90° சுழற்றினால் (0, 2); புள்ளியை நிலையாக வைத்து அச்சுகளை 90° சுழற்றினால் புதிய ஆயம் (0, −2) கிடைக்கும்.'
+        'அச்சுகளை நிலையாக வைத்து P = (2, 0)-ஐ எதிர்க்கடிகாரத் திசையில் 90° சுழற்றினால் (0, 2) கிடைக்கும். புள்ளியை நிலையாக வைத்து அச்சுகளை அதே திசையில் 90° சுழற்றினால் புதிய ஆயம் (0, −2).'
       ),
       why: b(
         'Rotating the coordinate frame is equivalent to rotating the point in the opposite direction: R(−θ) = R(θ)⁻¹ = R(θ)ᵀ.',
@@ -236,10 +236,10 @@ const Labs = (() => {
         'தகவல் மாறாமல் அணியை எளிமையாக்க மூன்று செயலிகள் உள்ளன: இரு நிரைகளை இடமாற்றுதல், பூச்சியமற்ற எண்ணால் பெருக்குதல், மற்றொரு நிரையின் மடங்கைக் கூட்டுதல்.'
       ),
       why: b(
-        'Every elementary row operation has an exact undo step, so the row-equivalent matrix keeps the exact same rank and solution set.',
-        'ஒவ்வொரு தொடக்கநிலை நிரைச் செயலையும் திருப்பிச் செய்ய முடிவதால் நிரைச் சமான அணியின் தரமும் தீர்வுத் தொகுப்பும் மாறாது.'
+        'Each operation is reversible and preserves matrix rank. For a system, apply it to the entire augmented row, including the constant, to preserve the solution set.',
+        'ஒவ்வொரு நிரைச் செயலையும் திருப்பிச் செய்யலாம். எனவே அணியின் தரம் மாறாது. சமன்பாட்டுத் தொகுப்பின் தீர்வுக் கணம் மாறாமல் இருக்க மாறிலி உட்பட முழு விரிவுபடுத்தப்பட்ட நிரைக்கும் செயலைப் பயன்படுத்துக.'
       ),
-      rule: '\\begin{aligned}&R_i \\leftrightarrow R_j, \\quad R_i \\rightarrow kR_i\\;(k\\neq 0)\\\\&R_i \\rightarrow R_i + kR_j\\end{aligned}',
+      rule: '\\begin{aligned}&R_i \\leftrightarrow R_j\\;(i\\ne j)\\\\&R_i \\rightarrow kR_i\\;(k\\ne 0)\\\\&R_i \\rightarrow R_i + kR_j\\;(i\\ne j,\\;k\\ne0)\\end{aligned}',
       prompt: b('Choose an elementary row operation', 'ஒரு தொடக்கநிலை நிரைச் செயலைத் தேர்ந்தெடுக்க'),
       choices: [
         { tex: 'R_1 \\leftrightarrow R_2', label: 'R₁ ↔ R₂' },
@@ -279,8 +279,8 @@ const Labs = (() => {
         'அணி A ஐ நிரை-படி வடிவிற்குச் சுருக்குக. ஒவ்வொரு பூச்சியமற்ற நிரையின் முதல் பூச்சியமற்ற உறுப்பே முதன்மை உறுப்பு; அவற்றின் எண்ணிக்கை தரம் ρ(A).'
       ),
       why: b(
-        'Row reduction reveals hidden dependencies: if one row is a combination of others, it turns into an all-zero row and does not add to the rank.',
-        'நிரைச் சுருக்கல் மறைந்த சார்புகளை வெளிப்படுத்தும்: ஒரு நிரை மற்ற நிரைகளின் சேர்க்கையாக இருந்தால் அது பூச்சிய நிரையாக மாறும்.'
+        'If the rows are dependent, the echelon form has fewer pivots than rows. The choice of row operations determines which row positions are eliminated.',
+        'நிரைகள் சார்புடையவை எனில், படி வடிவில் முதன்மை உறுப்புகளின் எண்ணிக்கை நிரைகளின் எண்ணிக்கையைவிடக் குறையும். எந்த நிரை இடம் நீங்கும் என்பது தேர்ந்தெடுத்த நிரைச் செயலிகளைப் பொறுத்தது.'
       ),
       rule: '\\rho(A) = \\text{number of nonzero rows in row-echelon form}',
       prompt: b('Change the bottom-right entry k', 'கீழ்-வலது உறுப்பு k ஐ மாற்றிப் பார்க்க'),
@@ -320,10 +320,10 @@ const Labs = (() => {
         'குணக அணியின் தரம் ρ(A) மற்றும் விரிவுபடுத்தப்பட்ட அணியின் தரம் ρ([A | B]) ஆகியவற்றை ஒப்பிட்டு தீர்வின் வகையை அறியலாம்.'
       ),
       why: b(
-        'If ρ(A) < ρ([A | B]), the constants column introduces an impossible equation 0 = c. If both ranks match, n − ρ(A) variables remain free.',
-        'ρ(A) < ρ([A | B]) எனில் 0 = c என்ற முரண்பாடு ஏற்படும். இரு தரங்களும் சமம் எனில் n − ρ(A) மாறிகள் கட்டற்றவையாக அமையும்.'
+        'If ρ(A) < ρ([A | B]), reduction yields 0 = c with c ≠ 0. If both ranks match, n − ρ(A) variables remain free.',
+        'ρ(A) < ρ([A | B]) எனில் சுருக்கலுக்குப் பின் c ≠ 0 உடன் 0 = c என்ற முரண்பாடு கிடைக்கும். இரு தரங்களும் சமம் எனில் n − ρ(A) மாறிகள் கட்டற்றவையாக அமையும்.'
       ),
-      rule: '\\begin{aligned}\\rho(A) = \\rho([A \\mid B]) &= n \\Rightarrow \\text{unique}\\\\\\rho(A) = \\rho([A \\mid B]) &< n \\Rightarrow \\text{infinite}\\end{aligned}',
+      rule: '\\begin{aligned}\\rho(A) = \\rho([A \\mid B]) &= n \\Rightarrow \\text{unique}\\\\\\rho(A) = \\rho([A \\mid B]) &< n \\Rightarrow \\text{infinite}\\\\\\rho(A)&<\\rho([A\\mid B])\\Rightarrow\\text{no solution}\\end{aligned}',
       prompt: b('Compare the three line configurations', 'மூன்று கோட்டு அமைப்புகளையும் ஒப்பிடுக'),
       choices: [
         b('Intersect', 'வெட்டும் கோடுகள்'),
@@ -356,8 +356,8 @@ const Labs = (() => {
       title: b('When a parameter changes the rank', 'அளபுரு மாறும்போது தரம்'),
       subtitle: b('Critical values of λ and μ in echelon form', 'படி வடிவில் λ, μ மதிப்புகளின் தாக்கம்'),
       meaning: b(
-        'After reducing the first two rows, the last row (λ − 5)z = μ − 9 controls whether a third pivot survives, vanishes cleanly, or creates a contradiction.',
-        'முதல் இரு நிரைகளைச் சுருக்கிய பின் இறுதி நிரை (λ − 5)z = μ − 9 மூன்றாம் முதன்மை உறுப்பு இருக்குமா, மறைந்துவிடுமா, முரண்படுமா என்பதைத் தீர்மானிக்கும்.'
+        'In Exercise 1.6 Q3 the first two nonzero rows give two independent pivots. The last row (λ − 5)z = μ − 9 determines whether the system gains a third pivot or has a contradiction.',
+        'பயிற்சி 1.6 வினா 3-இல் முதல் இரு பூச்சியமற்ற நிரைகள் இரு சார்பற்ற முதன்மை உறுப்புகளைத் தருகின்றன. இறுதி நிரை (λ − 5)z = μ − 9 மூன்றாம் முதன்மை உறுப்பு கிடைக்குமா, முரண்பாடு தோன்றுமா என்பதைத் தீர்மானிக்கிறது.'
       ),
       why: b(
         'Whenever λ − 5 ≠ 0 you can divide to get a unique z. Only at the critical value λ = 5 does μ decide between infinitely many solutions and none.',
@@ -387,8 +387,8 @@ const Labs = (() => {
         };
       },
       remember: b(
-        'Always split parameter problems into two cases first: coefficient ≠ 0 (unique) vs coefficient = 0 (check RHS).',
-        'அளபுரு கணக்குகளை முதலில் குணகம் ≠ 0 (ஒரே தீர்வு) மற்றும் குணகம் = 0 (வலப்பக்கச் சோதனை) எனப் பிரித்து ஆராய்க.'
+        'Count the earlier pivots before classifying the last row. If its coefficients are all zero, the right-hand side determines whether it adds a contradiction.',
+        'இறுதி நிரையை ஆராய்வதற்கு முன் முந்தைய முதன்மை உறுப்புகளை எண்ணுக. இறுதி நிரையின் குணகங்கள் அனைத்தும் பூச்சியமெனில், அதன் வலப்பக்கம் முரண்பாடு உள்ளதா என்பதைத் தீர்மானிக்கிறது.'
       ),
       workshop: 8
     },
@@ -403,7 +403,7 @@ const Labs = (() => {
         'Confusing |A| (a single number) with adj(A) or A⁻¹ (matrices) is the most common exam error; checking dimensions and outputs prevents it.',
         '|A| (ஒற்றை எண்) மற்றும் adj(A), A⁻¹ (அணிகள்) ஆகியவற்றைக் குழப்புவதைத் தவிர்க்க ஒவ்வொன்றின் வடிவத்தையும் ஒப்பிடுவது உதவும்.'
       ),
-      rule: '\\begin{aligned}&A^T, \\quad |A|, \\quad \\operatorname{adj} A, \\quad I_2\\\\&A^{-1} = \\dfrac{1}{|A|}\\operatorname{adj} A\\end{aligned}',
+      rule: '\\begin{aligned}&A^T, \\quad |A|, \\quad \\operatorname{adj} A\\\\&I_2, \\quad A^{-1} = \\dfrac{1}{|A|}\\operatorname{adj} A\\\\&\\quad |A|\\ne0\\end{aligned}',
       prompt: b('Tap any matrix symbol', 'ஏதேனும் ஒரு அணிக் குறியீட்டைத் தேர்ந்தெடுக்க'),
       choices: [
         { tex: 'A^T', label: 'Aᵀ' },

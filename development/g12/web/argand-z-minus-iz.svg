@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 264">
+  <rect x="1" y="1" width="318" height="262" rx="12" fill="#f8faff" stroke="#d4deec"/>
+  <g fill="none" stroke="#d4deec">
+    <path d="M50 49H282M50 78H282M50 107H282M50 165H282M50 194H282M50 223H282"/>
+    <path d="M50 49V223M79 49V223M137 49V223M166 49V223M195 49V223M224 49V223M253 49V223M282 49V223"/>
+  </g>
+  <g fill="none" stroke="#526071" stroke-width="1.6">
+    <path d="M35 136H288l-7-5m7 5-7 5M108 231V26l-5 7m5-7 5 7"/>
+  </g>
+  <g fill="none" stroke="#174b99" stroke-width="2.4">
+    <path d="M108 136L166 49M108 136L195 194"/>
+    <path d="M166 49L253 107 195 194" stroke-dasharray="6 4"/>
+  </g>
+  <g fill="#174b99">
+    <circle data-point="O" cx="108" cy="136" r="4"/>
+    <circle data-point="A" cx="166" cy="49" r="4"/>
+    <circle data-point="D" cx="195" cy="194" r="4"/>
+    <circle data-point="E" cx="253" cy="107" r="4"/>
+  </g>
+  <g fill="#202b3b" font-family="sans-serif" font-size="16" font-weight="600"
+     stroke="#f8faff" stroke-width="3" stroke-linejoin="round" paint-order="stroke">
+    <text x="292" y="142">Re</text><text x="118" y="30">Im</text>
+    <text x="92" y="155">O</text><text x="177" y="47">A (2, 3)</text>
+    <text x="201" y="212">D (3, −2)</text><text x="248" y="95">E (5, 1)</text>
+  </g>
+</svg>

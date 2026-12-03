@@ -77,6 +77,20 @@ def run(build,shots):
                         for formula in p.locator('.concept-rule .formula').all():
                             assert formula.evaluate('e=>e.scrollWidth<=e.clientWidth+1'),(w,lang,rid,formula.inner_text())
                         check(p)
+            p.set_viewport_size({'width':390,'height':844})
+            for lang in ('en','ta'):
+                if p.locator('html').get_attribute('lang')!=lang:
+                    p.locator('#language').tap()
+                for route in ('lab-7','lab-9'):
+                    p.goto(url+'#'+route)
+                    p.wait_for_function('(id)=>document.querySelector("main").dataset.route===id',arg=route)
+                    p.evaluate("document.documentElement.style.fontSize='200%'")
+                    p.evaluate('document.fonts.ready')
+                    assert p.evaluate('document.documentElement.scrollWidth')<=391,(lang,route)
+                    assert p.locator('.concept-rule .formula').evaluate_all(
+                        "nodes=>nodes.every(e=>e.scrollWidth<=e.clientWidth+1||getComputedStyle(e).overflowX==='auto')"
+                    ), (lang,route)
+                    p.evaluate("document.documentElement.style.fontSize=''")
             for w,h in [(320,568),(360,800),(390,844),(412,915),(768,1024),(1280,900),(844,390)]:
                 p.set_viewport_size({'width':w,'height':h})
                 for lang in ['en','ta']:

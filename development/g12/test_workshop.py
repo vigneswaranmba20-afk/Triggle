@@ -6,7 +6,7 @@ from pathlib import Path
 import os
 import re
 import threading
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 from test_browser import Silent,check
 
 def run(bundle,shots):
@@ -56,6 +56,36 @@ def run(bundle,shots):
                         p.locator('[data-check-toggle]').click();p.locator('[data-visual]').scroll_into_view_if_needed()
                         p.screenshot(path=shots/f'{lang}-390-cofactor-workshop.png')
                     check(p);p.locator('[data-index-toggle]').click()
+                p.goto(url+'#workshop/0')
+                cell=p.locator('[data-cell="0,0"]')
+                cell.focus()
+                cell.press('Enter')
+                expect(cell).to_be_focused()
+                size=p.locator('[data-control="size"] [data-option="2"]')
+                size.focus()
+                size.press('Enter')
+                expect(size).to_be_focused()
+
+                p.goto(url+'#workshop/5')
+                row=p.locator('[data-drag-row="0"]')
+                row.focus()
+                row.press('Enter')
+                expect(row).to_be_focused()
+                p.locator('[data-quick-op="0"]').click()
+                assert 'R1 ↔ R2' in p.locator('[data-result]').inner_text()
+                p.locator('[data-control="kind"] [data-option="add"]').click()
+                p.locator('[data-control="scalar"] [data-option="0"]').click()
+                expect(p.locator('[data-action="row-apply"]')).to_be_disabled()
+
+                p.goto(url+'#workshop/6')
+                rank=p.locator('[data-control="mode"] [data-option="rank"]')
+                rank.focus()
+                rank.press('ArrowRight')
+                expect(p.locator('[data-control="mode"] [data-option="inverse"]')).to_be_focused()
+                p.locator('[data-control="case"] [data-option="singular"]').click()
+                p.locator('[data-action="identity-step"]').click()
+                assert 'A⁻¹' not in p.locator('.mc-flow').inner_text()
+                expect(p.locator('[data-action="identity-step"]')).to_be_disabled()
                 assert not errors,errors
                 print('PASS nine workshop scenes, inline controls (0 dropdowns), static nav, prediction feedback, proof dialogs and focus/width in',lang,flush=True)
                 ctx.close()
