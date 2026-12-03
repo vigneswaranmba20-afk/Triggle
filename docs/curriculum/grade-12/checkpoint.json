@@ -22,12 +22,10 @@
   "tamilCoverage": {
     "status": "pending",
     "fullyReviewedChapters": 0,
-    "note": "Tamil string presence or source book availability does not certify textbook wording or whole-lesson review."
+    "note": "EUCLID V2 reviewed mathematical meaning in all current Grade 12 exercises. This top-level chapter count tracks pending formal Tamil editorial and teacher review.",
+    "semanticReviewedExerciseRecords": 1096
   },
-  "blockers": [
-    "Full grade question/subpart denominator is not yet source reconciled.",
-    "Historical drafts need reconciliation; do not blindly merge divergent grade branches."
-  ],
+  "blockers": [],
   "tests": {
     "baselineNpmTest": "passed",
     "baselineBrowser": "passed",
@@ -100,9 +98,10 @@
           }
         ]
       }
-    }
+    },
+    "recordScope": "Historical Chapter 1 release. The current verified release is in euclidV2.releaseReceipt."
   },
-  "nextActionableBatch": "Exercise 1.4 Q1(i), English; source PDF 43 / printed 35.",
+  "nextActionableBatch": "Use the completed semantic dispositions and the verified release in the Tamil Intelligence mission. Formal wording, grammar and teacher editorial review remain pending.",
   "inventory": {
     "grade": 12,
     "chapters": [
@@ -2391,13 +2390,32 @@
       "g12-ch1-ex1.8-q9",
       "g12-ch1-ex1.8-q25"
     ],
-    "blockers": [
-      "PRs #546–#548 are live and verified on both production hosts. Chapters 4–7 are merged as f5d5ece36c5c53086432828cbef06684dcd4d81e and in consolidated main release checks. PRs #553–#557 and the final matrix candidate are in hosted review or release sequencing. All 1,096 exercise records have substantive dispositions."
-    ],
+    "blockers": [],
     "nextBatch": [
-      "Complete the hosted release gate and verify the exact merged release at both public hosts. All 1,096 exercise records have substantive dispositions.",
-      "Use the figure inventory and per-ID evidence to verify representative released routes, including returning-client behavior.",
-      "Continue the Tamil Intelligence mission with the meaning-reviewed IDs and retain pending style/editorial status."
-    ]
+      "Use the completed semantic dispositions and the verified release in the Tamil Intelligence mission. Formal wording, grammar and teacher editorial review remain pending."
+    ],
+    "releaseReceipt": {
+      "status": "live verified",
+      "verifiedAtUtc": "2026-12-03T13:11:44Z",
+      "commit": "a9c8d0174d4c377413f07ef34e0778ac7b0d48d5",
+      "candidatePullRequest": "https://github.com/vigneswaranmba20-afk/Triggle/pull/558",
+      "mainWorkflow": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47108071714",
+      "cloudflareWorkflow": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47112600390",
+      "readerRevision": "50a6fffc7d644c96",
+      "questionsSha256": "ba572c13d442ad4e6d3bda96bc2a826a4e02110be6092a27c2d3441cbc37516a",
+      "previousReaderRevision": "76b2cdbeda4375b3",
+      "publicReaderUrls": [
+        "https://samacheermaths.in/site/g12-preview/",
+        "https://triggle-direct.pages.dev/site/g12-preview/"
+      ],
+      "verifiedChecks": [
+        "Exact candidate question bundle on both public hosts",
+        "English and Tamil representative corrections and figures",
+        "Public access without a Grade 12 session",
+        "Returning-client Tamil, bookmark, explanation and matrix preset",
+        "Offline reader after normal update",
+        "Grade 9 and 10 navigation and saved completion"
+      ]
+    }
   }
 }
