@@ -238,6 +238,9 @@ def verify_ex2_7():
     th = sp.symbols('theta', real=True)
     z4 = (exp(2 * I * th) - 1) / (exp(2 * I * th) + 1)
     assert simplify((z4 - I * sp.tan(th)).rewrite(sp.cos)) == 0 and item(7, "4")['answer']['math'][0] == r"z = i\tan\theta"
+    a, b = sp.symbols('a b')
+    c = -a-b
+    assert expand(a**3 + b**3 + c**3 - 3*a*b*c) == 0
     item(7, "5-i"); item(7, "5-ii")
     x, y = sp.symbols('x y', real=True)
     quotient = (x + I*y - I)/(x + I*y + 2)
@@ -245,6 +248,9 @@ def verify_ex2_7():
     assert expand(numerator) == x**2+y**2+3*x-3*y+2
     assert simplify(Im(quotient)*((x+2)**2+y**2)) == -x+2*y-2
     assert arg(quotient.subs({x: 0, y: 2})) == pi/4
+    opposite_branch = {x: -1, y: 0}
+    assert numerator.subs(opposite_branch) == 0
+    assert arg(quotient.subs(opposite_branch)) == -3*pi/4
     assert item(7, "6")['answer']['math'][0] == "x^2 + y^2 + 3x - 3y + 2 = 0"
     print("PASS Ex 2.7 (12 items): polar forms, principal arguments in (-pi, pi], Euler identities.")
 

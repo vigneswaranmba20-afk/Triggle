@@ -1339,7 +1339,19 @@
       "g12-ch2-ex2.6-q4-ii",
       "g12-ch2-ex2.6-q4-iii",
       "g12-ch2-ex2.6-q5-i",
-      "g12-ch2-ex2.6-q5-ii"
+      "g12-ch2-ex2.6-q5-ii",
+      "g12-ch2-ex2.7-q1-i",
+      "g12-ch2-ex2.7-q1-ii",
+      "g12-ch2-ex2.7-q1-iii",
+      "g12-ch2-ex2.7-q1-iv",
+      "g12-ch2-ex2.7-q2-i",
+      "g12-ch2-ex2.7-q2-ii",
+      "g12-ch2-ex2.7-q3-i",
+      "g12-ch2-ex2.7-q3-ii",
+      "g12-ch2-ex2.7-q4",
+      "g12-ch2-ex2.7-q5-i",
+      "g12-ch2-ex2.7-q5-ii",
+      "g12-ch2-ex2.7-q6"
     ],
     "pendingIds": [
       "g12-ch1-ex1.1-q1-i",
@@ -1442,18 +1454,6 @@
       "g12-ch2-ex2.3-q2-i",
       "g12-ch2-ex2.3-q2-ii",
       "g12-ch2-ex2.3-q3",
-      "g12-ch2-ex2.7-q1-i",
-      "g12-ch2-ex2.7-q1-ii",
-      "g12-ch2-ex2.7-q1-iii",
-      "g12-ch2-ex2.7-q1-iv",
-      "g12-ch2-ex2.7-q2-i",
-      "g12-ch2-ex2.7-q2-ii",
-      "g12-ch2-ex2.7-q3-i",
-      "g12-ch2-ex2.7-q3-ii",
-      "g12-ch2-ex2.7-q4",
-      "g12-ch2-ex2.7-q5-i",
-      "g12-ch2-ex2.7-q5-ii",
-      "g12-ch2-ex2.7-q6",
       "g12-ch2-ex2.8-q1",
       "g12-ch2-ex2.8-q2",
       "g12-ch2-ex2.8-q3",
@@ -2285,14 +2285,20 @@
       "g12-ch2-ex2.5-q10-ii",
       "g12-ch2-ex2.5-q10-iii",
       "g12-ch2-ex2.6-q1",
-      "g12-ch2-ex2.6-q2"
+      "g12-ch2-ex2.6-q2",
+      "g12-ch2-ex2.7-q1-iv",
+      "g12-ch2-ex2.7-q3-ii",
+      "g12-ch2-ex2.7-q4",
+      "g12-ch2-ex2.7-q5-i",
+      "g12-ch2-ex2.7-q5-ii",
+      "g12-ch2-ex2.7-q6"
     ],
     "blockers": [
-      "GitHub quality and production release verification pending for the candidate.",
+      "The first batch merged in PR #546. Its main quality run and Cloudflare verification are pending. The follow-up batch separately needs GitHub checks and deployment.",
       "The preceding verification-only PR #545 was blocked by full browser shard 0."
     ],
     "nextBatch": [
-      "Continue Exercise 2.7 with polar branches and the remaining Chapter 2 inline-expression signals.",
+      "Continue Exercise 2.8 and the remaining Chapter 2 inline-expression signals.",
       "Check diagram dependencies in unreviewed geometry and calculus exercises.",
       "Continue the Tamil Intelligence mission with the meaning-reviewed IDs and retain pending style/editorial status."
     ]

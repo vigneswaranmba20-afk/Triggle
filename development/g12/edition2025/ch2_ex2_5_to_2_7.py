@@ -469,14 +469,16 @@ def records():
               b("Convert the numerator «-1 + i» (Quadrant II) to polar form.",
                 "தொகுதி «-1 + i»-ஐத் துருவ வடிவிற்கு மாற்றுக (இரண்டாம் கால்பகுதி).",
                 r"-1 + i = \sqrt{2}\left(\cos\frac{3\pi}{4} + i\sin\frac{3\pi}{4}\right)"),
-              b("Divide by subtracting arguments.", "வகுத்தலில் கோணங்களைக் கழிக்கவும்.",
+              b("Write «\\operatorname{cis}\\theta=\\cos\\theta+i\\sin\\theta». The divisor has modulus 1, so the quotient keeps the numerator's modulus and subtracts the angles.",
+                "«\\operatorname{cis}\\theta=\\cos\\theta+i\\sin\\theta» என்க. பகுதியின் மட்டு 1; எனவே ஈவின் மட்டு தொகுதியின் மட்டுக்குச் சமம். கோணங்களைக் கழிக்கவும்.",
                 r"\frac{\sqrt{2}\operatorname{cis}\frac{3\pi}{4}}{\operatorname{cis}\frac{\pi}{3}} = \sqrt{2}\operatorname{cis}\left(\frac{3\pi}{4} - \frac{\pi}{3}\right) = \sqrt{2}\operatorname{cis}\frac{5\pi}{12}"),
               b("Write the general polar form.", "பொது துருவ வடிவில் எழுதுக.",
                 r"\sqrt{2}\left(\cos\left(2k\pi + \frac{5\pi}{12}\right) + i\sin\left(2k\pi + \frac{5\pi}{12}\right)\right),\quad k \in \mathbb{Z}")
           ],
           [
-              b("Dividing in polar form divides the moduli and subtracts the arguments: «\\dfrac{r_1\\operatorname{cis}\\theta_1}{r_2\\operatorname{cis}\\theta_2} = \\dfrac{r_1}{r_2}\\operatorname{cis}(\\theta_1 - \\theta_2)».",
-                "துருவ வடிவில் வகுக்கும்போது மட்டுக்களை வகுத்து வீச்சுகளைக் கழிக்க வேண்டும்.")
+              b("For a divisor of modulus «r_2>0», divide the moduli and subtract the arguments.",
+                "பகுதியின் மட்டு «r_2>0» எனில் மட்டுக்களை வகுத்து வீச்சுகளைக் கழிக்கவும்.",
+                r"\begin{aligned}\frac{r_1\operatorname{cis}\theta_1}{r_2\operatorname{cis}\theta_2}&=\frac{r_1}{r_2}\operatorname{cis}(\theta_1-\theta_2)\end{aligned}")
           ],
           b("Polar form", "துருவ வடிவம்", r"\sqrt{2}\left(\cos\left(2k\pi + \frac{5\pi}{12}\right) + i\sin\left(2k\pi + \frac{5\pi}{12}\right)\right),\; k \in \mathbb{Z}")),
 
@@ -537,8 +539,10 @@ def records():
                 r"மெய்ப்பகுதி எதிர்மமாக இருந்தால், முதன்மை நேர்மாறு டேன் மதிப்புக்கும் வீச்சுக்கும் «\pi» வேறுபாடு இருக்கலாம். எடுத்துக்காட்டாக, «1+i» என்ற மூன்று காரணிகளை எடுத்துக்கொள்க. அவற்றின் பெருக்கற்பலன் «-2+2i».",
                 r"\sum_{r=1}^3\tan^{-1}(1)=\dfrac{3\pi}{4}",
                 r"\tan^{-1}\left(\dfrac{2}{-2}\right)=-\dfrac{\pi}{4}"),
-              b(r"The difference is «\pi», so the formula as printed fails here. If a real part in a denominator is zero, its displayed quotient is undefined. For nonzero complex numbers, use their actual arguments instead.",
-                r"வேறுபாடு «\pi». எனவே அச்சிட்ட சூத்திரம் இங்கு பொருந்தாது. பகுதியிலுள்ள மெய்ப்பகுதி பூச்சியமெனில், அந்தப் பின்னம் வரையறுக்கப்படாது. பூச்சியமற்ற கலப்பெண்களின் உண்மையான வீச்சுகளைப் பயன்படுத்தலாம்."),
+              b(r"The difference is «\pi», so the formula as printed fails here. If a real part in a denominator is zero, its displayed quotient is undefined.",
+                r"வேறுபாடு «\pi». எனவே அச்சிட்ட சூத்திரம் இங்கு பொருந்தாது. பகுதியிலுள்ள மெய்ப்பகுதி பூச்சியமெனில், அந்தப் பின்னம் வரையறுக்கப்படாது."),
+              b(r"Whenever the printed ratios are defined, each inverse tangent differs from the corresponding argument by a multiple of «\pi». The arguments add up to the product's argument modulo «2\pi», so the inverse tangents satisfy the same relation modulo «\pi».",
+                r"அச்சிட்ட பின்னங்கள் வரையறுக்கப்படும்போது, ஒவ்வொரு நேர்மாறு டேன் மதிப்புக்கும் அதற்குரிய வீச்சுக்கும் உள்ள வேறுபாடு «\pi»-ன் முழு மடங்கு. வீச்சுகளின் கூடுதலுக்கும் பெருக்கற்பலனின் வீச்சுக்கும் உள்ள வேறுபாடு «2\pi»-ன் முழு மடங்கு. எனவே நேர்மாறு டேன் மதிப்புகளின் உறவில் வேறுபாடு «\pi»-ன் முழு மடங்கு."),
           ],
           b(r"With principal inverse tangents and all printed quotients defined, the general relation is modulo π.",
             r"அச்சிட்ட எல்லாப் பின்னங்களும் வரையறுக்கப்படும்போது, முதன்மை நேர்மாறு டேன் மதிப்புகளுக்கிடையிலான பொது உறவு பின்வருமாறு. வேறுபாடு π-ன் முழு மடங்கு.",
@@ -549,13 +553,16 @@ def records():
           [b("If «\\dfrac{1 + z}{1 - z} = \\cos 2\\theta + i\\sin 2\\theta», show that «z = i\\tan\\theta».",
              "«\\dfrac{1 + z}{1 - z} = \\cos 2\\theta + i\\sin 2\\theta» எனில், «z = i\\tan\\theta» என நிறுவுக.")],
           [
-              b("Solve for «z» in terms of «e^{i2\\theta} = \\cos 2\\theta + i\\sin 2\\theta».",
-                "«e^{i2\\theta} = \\cos 2\\theta + i\\sin 2\\theta» எனக் கொண்டு «z»-க்குத் தீர்க்கவும்.",
-                r"\begin{aligned} 1 + z &= (1 - z)e^{i2\theta} \implies z(1 + e^{i2\theta}) = e^{i2\theta} - 1 \\ z &= \frac{e^{i2\theta} - 1}{e^{i2\theta} + 1} = \frac{e^{i\theta}(e^{i\theta} - e^{-i\theta})}{e^{i\theta}(e^{i\theta} + e^{-i\theta})} = \frac{2i\sin\theta}{2\cos\theta} = i\tan\theta \end{aligned}")
+              b("The given quotient requires «z\\ne1». Apply Euler’s formula to the right-hand side, cross-multiply and collect the terms containing «z».",
+                "கொடுக்கப்பட்ட ஈவு வரையறுக்கப்பட «z\\ne1» தேவை. வலப்பக்கத்தில் ஆய்லரின் சூத்திரத்தைப் பயன்படுத்திக் குறுக்குப் பெருக்கி «z» உள்ள உறுப்புகளைச் சேர்க்கவும்.",
+                r"\begin{aligned}1+z&=(1-z)e^{2i\theta}\\z(1+e^{2i\theta})&=e^{2i\theta}-1.\end{aligned}"),
+              b("If «e^{2i\\theta}=-1», the last equation gives «0=-2». Thus division by «1+e^{2i\\theta}» is valid and «\\cos\\theta\\ne0».",
+                "«e^{2i\\theta}=-1» எனில் கடைசிச் சமன்பாட்டிலிருந்து «0=-2» கிடைக்கும். எனவே «1+e^{2i\\theta}»-ஆல் வகுக்கலாம்; «\\cos\\theta\\ne0».",
+                r"\begin{aligned}z&=\frac{e^{2i\theta}-1}{e^{2i\theta}+1}\\&=\frac{e^{i\theta}-e^{-i\theta}}{e^{i\theta}+e^{-i\theta}}\\&=\frac{2i\sin\theta}{2\cos\theta}=i\tan\theta.\end{aligned}")
           ],
           [
-              b(r"The given fraction already requires «z\ne1». If «e^{2i\theta}=-1», then the cross-multiplied equation would give «1+z=-(1-z)», which simplifies to «1=-1». Thus «\cos\theta\ne0» whenever the given equality holds.",
-                r"கொடுக்கப்பட்ட பின்னம் வரையறுக்கப்பட «z\ne1» தேவை. «e^{2i\theta}=-1» எனில், குறுக்குப் பெருக்கலில் «1+z=-(1-z)» கிடைக்கும். இதைச் சுருக்க «1=-1» என்ற முரண்பாடு வருகிறது. எனவே கொடுத்த சமன்பாடு நிறைவேறும்போது «\cos\theta\ne0»."),
+              b(r"For real «\theta» with «\cos\theta\ne0», substitute «z=i\tan\theta» into the original quotient. Multiplying the numerator and denominator by «\cos\theta» gives «e^{i\theta}/e^{-i\theta}=e^{2i\theta}».",
+                r"மெய்க் கோணம் «\theta»-க்கு «\cos\theta\ne0» எனில், «z=i\tan\theta» என்பதை அசல் ஈவில் பிரதியிடவும். தொகுதியையும் பகுதியையும் «\cos\theta»-ஆல் பெருக்கினால் «e^{i\theta}/e^{-i\theta}=e^{2i\theta}» கிடைக்கும்."),
           ],
           b("Shown: «z = i\\tan\\theta»", "நிறுவப்பட்டது: «z = i\\tan\\theta»", r"z = i\tan\theta")),
 
@@ -571,8 +578,9 @@ def records():
                 r"\operatorname{cis}3\alpha + \operatorname{cis}3\beta + \operatorname{cis}3\gamma = 3\operatorname{cis}(\alpha+\beta+\gamma) \implies \cos 3\alpha + \cos 3\beta + \cos 3\gamma = 3\cos(\alpha+\beta+\gamma)")
           ],
           [
-              b("The algebraic identity «a+b+c=0 \\implies a^3+b^3+c^3=3abc» holds in «\\mathbb{C}» just as in «\\mathbb{R}».",
-                "«a+b+c=0 \\implies a^3+b^3+c^3=3abc» என்ற இயற்கணித முற்றொருமை கலப்பெண்களுக்கும் பொருந்தும்.")
+              b("To see the cubic identity, substitute «c=-a-b» and expand.",
+                "மூன்றாம் படி முற்றொருமையைப் பெற «c=-a-b» எனப் பிரதியிட்டு விரிக்கவும்.",
+                r"\begin{aligned}a^3+b^3+c^3&=a^3+b^3-(a+b)^3\\&=-3ab(a+b)=3abc.\end{aligned}")
           ],
           b("Shown: «\\cos 3\\alpha + \\cos 3\\beta + \\cos 3\\gamma = 3\\cos(\\alpha+\\beta+\\gamma)»",
             "நிறுவப்பட்டது", r"\cos 3\alpha + \cos 3\beta + \cos 3\gamma = 3\cos(\alpha+\beta+\gamma)")),
@@ -581,13 +589,13 @@ def records():
           [b("If «\\cos\\alpha + \\cos\\beta + \\cos\\gamma = \\sin\\alpha + \\sin\\beta + \\sin\\gamma = 0», show that «\\sin 3\\alpha + \\sin 3\\beta + \\sin 3\\gamma = 3\\sin(\\alpha + \\beta + \\gamma)».",
              "«\\cos\\alpha + \\cos\\beta + \\cos\\gamma = \\sin\\alpha + \\sin\\beta + \\sin\\gamma = 0» எனில், «\\sin 3\\alpha + \\sin 3\\beta + \\sin 3\\gamma = 3\\sin(\\alpha + \\beta + \\gamma)» என நிறுவுக.")],
           [
-              b("From part (i), «\\operatorname{cis}3\\alpha + \\operatorname{cis}3\\beta + \\operatorname{cis}3\\gamma = 3\\operatorname{cis}(\\alpha + \\beta + \\gamma)».",
-                "பகுதி (i)-லிருந்து «\\operatorname{cis}3\\alpha + \\operatorname{cis}3\\beta + \\operatorname{cis}3\\gamma = 3\\operatorname{cis}(\\alpha + \\beta + \\gamma)».",
+              b("Let «a=\\operatorname{cis}\\alpha», «b=\\operatorname{cis}\\beta» and «c=\\operatorname{cis}\\gamma». The two given sums make «a+b+c=0», so «a^3+b^3+c^3=3abc». Apply De Moivre’s theorem and equate imaginary parts.",
+                "«a=\\operatorname{cis}\\alpha», «b=\\operatorname{cis}\\beta», «c=\\operatorname{cis}\\gamma» என்க. கொடுக்கப்பட்ட இரு கூட்டல்களிலிருந்து «a+b+c=0»; எனவே «a^3+b^3+c^3=3abc». டி மாய்வரின் தேற்றத்தைப் பயன்படுத்திக் கற்பனைப் பகுதிகளைச் சமப்படுத்தவும்.",
                 r"\sin 3\alpha + \sin 3\beta + \sin 3\gamma = 3\sin(\alpha + \beta + \gamma)")
           ],
           [
-              b("Equating imaginary parts of the same complex identity proves part (ii) immediately.",
-                "அதே கலப்பெண் முற்றொருமையின் கற்பனைப் பகுதிகளைச் சமப்படுத்தினால் பகுதி (ii) உடனே கிடைக்கும்.")
+              b("Expanding «c^3=-(a+b)^3» gives the cubic identity. The product «abc» has angle «\\alpha+\\beta+\\gamma» and modulus 1.",
+                "«c^3=-(a+b)^3»-ஐ விரித்தால் மூன்றாம் படி முற்றொருமை கிடைக்கும். «abc»-ன் வீச்சு «\\alpha+\\beta+\\gamma», மட்டு 1.")
           ],
           b("Shown: «\\sin 3\\alpha + \\sin 3\\beta + \\sin 3\\gamma = 3\\sin(\\alpha+\\beta+\\gamma)»",
             "நிறுவப்பட்டது", r"\sin 3\alpha + \sin 3\beta + \sin 3\gamma = 3\sin(\alpha+\beta+\gamma)")),
@@ -596,8 +604,8 @@ def records():
           [b("If «z = x + iy» and «\\arg\\left(\\dfrac{z - i}{z + 2}\\right) = \\dfrac{\\pi}{4}», show that «x^2 + y^2 + 3x - 3y + 2 = 0».",
              "«z = x + iy» மற்றும் «\\arg\\left(\\dfrac{z - i}{z + 2}\\right) = \\dfrac{\\pi}{4}» எனில், «x^2 + y^2 + 3x - 3y + 2 = 0» எனக்காட்டுக.")],
           [
-              b("Substitute «z = x + iy» and rationalize «\\dfrac{x + i(y-1)}{(x+2) + iy}».",
-                "«z = x + iy» எனப் பிரதியிட்டுப் பகுதியை மெய்யாக்கவும்.",
+              b("The given argument requires a defined, nonzero quotient. Hence «z\\ne-2» and «z\\ne i». Substitute «z=x+iy» and rationalize the denominator.",
+                "கொடுக்கப்பட்ட வீச்சுக்கு ஈவு வரையறுக்கப்பட்டதாகவும் பூச்சியமற்றதாகவும் இருக்க வேண்டும். எனவே «z\\ne-2», «z\\ne i». «z=x+iy» எனப் பிரதியிட்டுப் பகுதியை மெய்யாக்கவும்.",
                 r"\frac{x + i(y-1)}{(x+2) + iy} = \frac{\bigl(x(x+2) + y(y-1)\bigr) + i\bigl((x+2)(y-1) - xy\bigr)}{(x+2)^2 + y^2}"),
               b("Since the argument is «\\dfrac{\\pi}{4}», the real and imaginary parts are equal and positive, so «\\tan\\frac{\\pi}{4} = 1» gives:",
                 "வீச்சு «\\dfrac{\\pi}{4}» என்பதால் மெய் மற்றும் கற்பனைப் பகுதிகள் சமமாகவும் நேர்மமாகவும் இருக்கும். எனவே:",
