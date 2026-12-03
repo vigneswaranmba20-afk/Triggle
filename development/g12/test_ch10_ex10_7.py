@@ -27,6 +27,16 @@ def verify():
         assert s.trigsimp(s.simplify(remainder))==0,solution
     left=(C-s.log(-x-s.sqrt(x*x-1)))/s.sqrt(x*x-1)
     assert s.simplify((1-x*x)*s.diff(left,x)-x*left-1)==0
+    for endpoint, direction in ((-1,'+'),(1,'-')):
+        regular_numerator=s.asin(x)-s.asin(endpoint)
+        assert s.limit(regular_numerator/s.sqrt(1-x*x),x,endpoint,dir=direction)==-endpoint
+    assert s.limit((1-s.cos(x))/(x*s.sin(x)),x,0)==s.Rational(1,2)
+    assert s.limit((-1-s.cos(x))/(x*s.sin(x)),x,s.pi)==0
+    for endpoint in (-1,1):
+        constant=s.Integer(endpoint)
+        assert (y-s.exp(s.asin(constant)))*s.diff(constant,y)+s.sqrt(1-constant**2)==0
+    shifted=(x+a)**4/2+C*(x+a)**2
+    assert shifted.subs(x,-a)==s.diff(shifted,x).subs(x,-a)==0
     H=x*y*y-2*y**5
     assert s.diff(H,x)==y*y and s.expand(s.diff(H,y)-y*(2*x-10*y**3))==0
     H=x*y+s.atan(y)
@@ -36,6 +46,8 @@ def verify():
     rows=records()
     assert len(rows)==15 and {r['key'] for r in rows}==SOURCE['questions'].keys()
     assert all(r['pages']=={'en':169,'ta':179} and r['prompt']==SOURCE['questions'][r['key']]['prompt'] for r in rows)
+    answer=next(row['answer'] for row in rows if row['key']=='7')
+    assert answer['math'][-1]==r'x(y)\equiv1\quad\text{or}\quad x(y)\equiv-1'
     print('PASS 15 bilingual linear ODE solutions, exact substitutions and initial condition.')
 
 
