@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "mission": "PROJECT EXAM INTELLIGENCE V3.1",
+  "status": "pending_production_deploy",
+  "baselineCommit": "2d410ace93f4e46815c9597acb1363b58334b392",
+  "releaseCommit": null,
+  "pullRequest": null,
+  "cloudflareDeploymentRun": null,
+  "destinations": {
+    "en": "https://samacheermaths.in/site/exam-papers/?class=12&mode=public&lang=en",
+    "ta": "https://samacheermaths.in/site/exam-papers/?class=12&mode=public&lang=ta"
+  },
+  "checks": []
+}

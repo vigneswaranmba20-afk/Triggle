@@ -78,13 +78,27 @@ function build(){
  }
  // Omit accepted-complete reference exercises from the pending queue.
  const pending=actions.filter(a=>!grades.find(g=>g.grade===a.grade).chapters.find(c=>c.number===a.chapter)?.completeEnglish).sort((a,b)=>a.priority-b.priority|| (b.grade===12)-(a.grade===12)||Number(a.chapter)-Number(b.chapter)||a.exercise.localeCompare(b.exercise,undefined,{numeric:true}));
+ const examClearancePath='docs/exam-intelligence/v3-1/PUBLICATION_CLEARANCE_LEDGER.json';
+ const examClearance=read(examClearancePath);
+ inputs.add(examClearancePath);
  const inputHashes=Object.fromEntries([...inputs].sort().map(p=>[p,sha(p)]));
  const sourceCommit=cp.execFileSync('git',['log','-1','--format=%H','--',...Object.keys(inputHashes)],{cwd:ROOT,encoding:'utf8'}).trim();
  const updatedAt=cp.execFileSync('git',['show','-s','--format=%cI',sourceCommit],{cwd:ROOT,encoding:'utf8'}).trim();
  const knownRemaining=grades.flatMap(g=>g.chapters).reduce((n,c)=>n+(c.missingTasks||0),0);
  const curriculumCompletion={edition,baselineCommit,source:completionPath,grades:canonicalGrades};
+ const examIntelligence={
+  grade12:{
+   mission:examClearance.mission,
+   source:examClearancePath,
+   totals:examClearance.totals,
+   byPaper:examClearance.byPaper,
+   byChapter:examClearance.byChapter,
+   reviewBasis:'ai_validated_human_review_pending',
+  },
+ };
  return {schemaVersion:1,repository:'vigneswaranmba20-afk/Triggle',sourceCommit,updatedAt,inputHashes,
   curriculumCompletion,
+  examIntelligence,
   policy:{scope:'Textbook exercises only. Runtime availability is separate from source/math verification, deployment and private teacher approval.',
    verifiedCounts:'Use curriculumCompletion for Grades 9 and 10. The legacy bulk-batch totals and actions remain for historical traceability.',
    denominators:'Grades 9 and 10 use the paired 2025 source task counts. Legacy fields and higher-grade gaps remain lower bounds.',

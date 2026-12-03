@@ -1,5 +1,6 @@
-"""Build Grade 12 locator packs and a local-only reviewer preview."""
+"""Build Grade 12 public packs from clearance-verified records and a local-only reviewer preview."""
 import argparse
+import hashlib
 import json
 import math
 from pathlib import Path
@@ -7,6 +8,7 @@ from pathlib import Path
 from build_inventory import HERE, ROOT
 
 PUBLIC = ROOT / "site/exam-papers/g12"
+CLEARANCE_FILE = ROOT / "docs/exam-intelligence/v3-1/PUBLICATION_CLEARANCE_LEDGER.json"
 BADGES = ("numbers", "algebra", "relations", "trigonometry", "coordinates", "geometry",
           "trigonometry", "algebra", "mensuration", "relations", "probability", "sets")
 
@@ -15,11 +17,43 @@ def read(file):
     return json.loads(file.read_text(encoding="utf-8"))
 
 
+def record_fingerprint(record):
+    return hashlib.sha256(
+        json.dumps(record, ensure_ascii=False, sort_keys=True).encode("utf-8")
+    ).hexdigest()
+
+
+def is_record_cleared(qid, work, clearance_records):
+    entry = clearance_records.get(qid)
+    if not entry:
+        return False
+    return (
+        entry.get("canonicalQuestionId") == qid
+        and entry.get("englishValidationStatus") == "verified"
+        and entry.get("tamilValidationStatus") == "verified"
+        and entry.get("mathematicalVerificationStatus") == "verified"
+        and entry.get("diagramVerificationStatus") in ("not_required", "verified_original_figure")
+        and entry.get("sourceExceptionStatus") != "genuine_unresolved_mathematical_issue"
+        and entry.get("publicationEligibility") == "eligible"
+        and entry.get("releaseStatus") == "published"
+        and entry.get("contentFingerprint") == record_fingerprint(work)
+    )
+
+
 def write(file, data, check):
     content = json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n"
     if check:
         if file.read_text(encoding="utf-8") != content:
             raise ValueError(f"Stale projection: {file}")
+    else:
+        file.parent.mkdir(parents=True, exist_ok=True)
+        file.write_text(content, encoding="utf-8")
+
+
+def write_text(file, content, check):
+    if check:
+        if not file.exists() or file.read_text(encoding="utf-8") != content:
+            raise ValueError(f"Stale figure asset: {file}")
     else:
         file.parent.mkdir(parents=True, exist_ok=True)
         file.write_text(content, encoding="utf-8")
@@ -39,8 +73,8 @@ def logarithm_figure():
 <circle cx="{110+56*(math.e-1):.2f}" cy="53" r="3.8" fill="#145b98"/>
 <g fill="#213249" font-family="system-ui, sans-serif" font-size="14">
 <text x="370" y="109">x</text><text x="120" y="23">y</text>
-<text x="119" y="109">(0, 0)</text><text x="215" y="67">(e − 1, 1)</text>
-<text x="13" y="161">x = −1</text><text x="271" y="46">y = ln(1 + x)</text>
+<text x="119" y="109">(0, 0)</text><text x="215" y="69">(e − 1, 1)</text>
+<text x="13" y="161">x = −1</text><text x="252" y="24">y = ln(1 + x)</text>
 </g></svg>
 '''
 
@@ -49,12 +83,12 @@ def bounded_area_figure():
     def coordinate(x, y):
         return f"{52+62*x:.2f},{170-59*y:.2f}"
 
-    samples = [j/20 for j in range(-31,43)]
-    parabola = " ".join(coordinate(y*y,y) for y in samples)
-    inside = " ".join(coordinate(y*y,y) for y in samples if -1 <= y <= 2)
-    lower = coordinate(1,-1)
-    upper = coordinate(4,2)
-    line = f"{coordinate(0.45,-1.55)} {coordinate(4.12,2.12)}"
+    samples = [j/20 for j in range(-31, 43)]
+    parabola = " ".join(coordinate(y*y, y) for y in samples)
+    inside = " ".join(coordinate(y*y, y) for y in samples if -1 <= y <= 2)
+    lower = coordinate(1, -1)
+    upper = coordinate(4, 2)
+    line = f"{coordinate(0.45, -1.55)} {coordinate(4.12, 2.12)}"
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 290" role="img">
 <title>Area between x = y² and x = y + 2</title>
 <rect width="380" height="290" rx="10" fill="#fff"/>
@@ -108,6 +142,69 @@ def elliptic_segment_figure():
 '''
 
 
+def ellipse_quadrant_figure():
+    # Ellipse centred at (190, 125) with semi-axes rx=126 (a) and ry=76 (b); first quadrant shaded.
+    return '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 245" role="img">
+<title>Ellipse with first quadrant shaded for area integration</title>
+<rect width="380" height="245" rx="10" fill="#fff"/>
+<path d="M190 125H316A126 76 0 0 0 190 49Z" fill="#e0eef7"/>
+<path d="M30 125H354m-6-4 6 4-6 4M190 226V20m-4 6 4-6 4 6" fill="none" stroke="#53647c" stroke-width="1.4"/>
+<ellipse cx="190" cy="125" rx="126" ry="76" fill="none" stroke="#145b98" stroke-width="2.8"/>
+<circle cx="316" cy="125" r="3.8" fill="#145b98"/>
+<circle cx="190" cy="49" r="3.8" fill="#145b98"/>
+<g fill="#213249" font-family="system-ui, sans-serif" font-size="14">
+<text x="358" y="130">x</text><text x="198" y="26">y</text>
+<text x="174" y="143">O</text><text x="318" y="144">(a, 0)</text><text x="198" y="44">(0, b)</text>
+<text x="225" y="96">A = 4 × Q₁</text>
+</g></svg>
+'''
+
+
+def parabola_latus_rectum_figure():
+    # Parabola y^2 = 4x (x = y^2/4) and latus rectum x = 1; origin at (84, 125), sx=160, sy=40.
+    def coord(x, y):
+        return f"{84+160*x:.2f},{125-40*y:.2f}"
+
+    samples = [j/20 for j in range(-48, 49)]
+    curve = " ".join(coord(y*y/4, y) for y in samples)
+    inside = " ".join(coord(y*y/4, y) for y in samples if -2 <= y <= 2)
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 250" role="img">
+<title>Area bounded by the parabola y² = 4x and its latus rectum x = 1</title>
+<rect width="380" height="250" rx="10" fill="#fff"/>
+<polygon points="{inside} {coord(1, 2)} {coord(1, -2)}" fill="#e8dff7"/>
+<path d="M36 125H350m-6-4 6 4-6 4M84 234V18m-4 6 4-6 4 6" fill="none" stroke="#53647c" stroke-width="1.4"/>
+<polyline points="{curve}" fill="none" stroke="#145b98" stroke-width="3"/>
+<path d="M244 26V224" fill="none" stroke="#955022" stroke-width="2.4" stroke-dasharray="6 4"/>
+<circle cx="244" cy="125" r="3.8" fill="#955022"/>
+<circle cx="244" cy="45" r="3.8" fill="#213249"/>
+<circle cx="244" cy="205" r="3.8" fill="#213249"/>
+<g fill="#213249" font-family="system-ui, sans-serif" font-size="14">
+<text x="354" y="130">x</text><text x="93" y="24">y</text>
+<text x="66" y="143">O</text><text x="252" y="143">F(1, 0)</text>
+<text x="252" y="48">(1, 2)</text><text x="252" y="210">(1, −2)</text>
+<text x="252" y="88">x = 1</text><text x="148" y="34">y² = 4x</text>
+</g></svg>
+'''
+
+
+def cone_cylinder_figure():
+    # Axial cross-section of right circular cone (radius a, height b) with inscribed cylinder (radius R, height h).
+    # Apex (190, 28), base y=214, base left (74, 214), base right (306, 214) -> a=116, b=186.
+    # Cylinder at h = b/3 -> y = 214 - 62 = 152, R = (2/3)*116 = 77.33 -> x from 112.67 to 267.33.
+    return '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 250" role="img">
+<title>Axial cross-section of a cylinder inscribed in a right circular cone</title>
+<rect width="380" height="250" rx="10" fill="#fff"/>
+<rect x="112.67" y="152" width="154.66" height="62" fill="#e0eef7" stroke="#955022" stroke-width="2.4"/>
+<polygon points="190,28 74,214 306,214" fill="none" stroke="#145b98" stroke-width="2.8"/>
+<path d="M190 28V214" fill="none" stroke="#53647c" stroke-dasharray="5 4" stroke-width="1.5"/>
+<g fill="#213249" font-family="system-ui, sans-serif" font-size="14">
+<text x="197" y="100">b − h</text><text x="197" y="188">h</text>
+<text x="225" y="146">R</text><text x="244" y="232">a</text>
+<text x="275" y="188">R / a = (b − h) / b</text>
+</g></svg>
+'''
+
+
 FIGURES = {
     "tn-dge-g12-2026-mar-maths-q43-b": (
         "logarithm.svg", logarithm_figure, {
@@ -117,7 +214,7 @@ FIGURES = {
     "tn-dge-g12-2025-mar-maths-q42-b": (
         "bounded-area.svg", bounded_area_figure, {
             "en": "The shaded region has x = y² on the left and x = y + 2 on the right, between (1, −1) and (4, 2).",
-            "ta": "நிறமிட்ட அரங்கத்தின் இட எல்லை x = y², வல எல்லை x = y + 2. சந்திப்புகள் (1, −1), (4, 2).",
+            "ta": "நிறமிட்ட அரங்கத்தின் இட எல்லை x = y², வல எல்லை x = y + 2. சந்திப்புப் புள்ளிகள் (1, −1), (4, 2).",
         }),
     "tn-dge-g12-2022-may-maths-q46-b": (
         "line-area.svg", line_area_figure, {
@@ -129,15 +226,37 @@ FIGURES = {
             "en": "After scaling to a unit circle, the chord joins (0, 1) and (1, 0). The shaded minor segment lies between that chord and the quarter-circle arc.",
             "ta": "அலகு வட்டமாக அளவுமாற்றிய பின் நாண் (0, 1), (1, 0) ஆகியவற்றை இணைக்கிறது. நிறமிட்ட சிறு துண்டு நாணுக்கும் கால் வட்ட வில்லுக்கும் இடையே உள்ளது.",
         }),
+    "tn-dge-g12-2024-mar-maths-q46-a": (
+        "ellipse-quadrant.svg", ellipse_quadrant_figure, {
+            "en": "An ellipse centred at the origin with horizontal semiaxis a and vertical semiaxis b has its first quadrant shaded; total area is four times this quadrant.",
+            "ta": "ஆதியை மையமாகக் கொண்ட நீள்வட்டத்தின் கிடைமட்ட அரையச்சு a, செங்குத்து அரையச்சு b. முதல் காற்பகுதி நிறமிடப்பட்டுள்ளது; முழுப் பரப்பு அதன் நான்கு மடங்கு.",
+        }),
+    "tn-dge-g12-2024-mar-maths-q01": (
+        "parabola-latus-rectum.svg", parabola_latus_rectum_figure, {
+            "en": "The shaded region lies between the parabola y² = 4x on the left and its latus rectum x = 1 on the right, meeting at (1, 2) and (1, −2).",
+            "ta": "நிறமிட்ட அரங்கம் இடப்புறம் y² = 4x என்ற பரவளையத்திற்கும் வலப்புறம் x = 1 என்ற செவ்வகலத்திற்கும் இடையே (1, 2) மற்றும் (1, −2) புள்ளிகளுக்குள் உள்ளது.",
+        }),
+    "tn-dge-g12-2023-mar-maths-q11": (
+        "parabola-latus-rectum.svg", parabola_latus_rectum_figure, {
+            "en": "The shaded region lies between the parabola y² = 4x on the left and its latus rectum x = 1 on the right, meeting at (1, 2) and (1, −2).",
+            "ta": "நிறமிட்ட அரங்கம் இடப்புறம் y² = 4x என்ற பரவளையத்திற்கும் வலப்புறம் x = 1 என்ற செவ்வகலத்திற்கும் இடையே (1, 2) மற்றும் (1, −2) புள்ளிகளுக்குள் உள்ளது.",
+        }),
+    "tn-dge-g12-2025-mar-maths-q47-a": (
+        "cone-cylinder.svg", cone_cylinder_figure, {
+            "en": "An axial cross-section of a right circular cone of radius a and height b contains an inscribed cylinder of radius R and height h, giving similar triangles with R/a = (b − h)/b.",
+            "ta": "ஆரம் a, உயரம் b உடைய நேர் வட்டக் கூம்பின் அச்சுக் குறுக்குவெட்டில் ஆரம் R, உயரம் h உடைய உள்ளமைந்த உருளை காட்டப்பட்டுள்ளது; ஒத்த முக்கோணங்களால் R/a = (b − h)/b.",
+        }),
 }
 
 
-def build(output, preview=False, check=False):
+def build(output, preview=False, check=False, clearance_path=None):
     source = read(HERE / "EXAM_SOURCE_INVENTORY.json")
     manifest = read(ROOT / "development/g12/exam-papers/manifest.json")
     working = read(HERE / "MARCH_2026_WORKING.json")["records"]
     working.update(read(HERE / "EARLIER_PAPERS_WORKING.json")["records"])
     primary_chapters = read(HERE / "CHAPTER_INDEX.json")["papers"]
+    clearance_file = clearance_path or CLEARANCE_FILE
+    clearance_records = read(clearance_file)["records"] if clearance_file.exists() else {}
     curriculum_source = (ROOT / "site/data/curriculum.js").read_text(encoding="utf-8")
     curriculum = json.JSONDecoder().raw_decode(curriculum_source.split(
         "window.TRIGGLE_CURRICULUM =", 1)[1].lstrip())[0]
@@ -145,6 +264,15 @@ def build(output, preview=False, check=False):
     chapters = [{"id": i, **chapter["title"], "icon": icon}
                 for i, (chapter, icon) in enumerate(zip(syllabus, BADGES, strict=True), 1)]
     matches = read(HERE / "VERIFIED_TEXTBOOK_MAPPINGS.json")["questions"]
+
+    cleared_ids = {
+        qid for qid, work in working.items()
+        if is_record_cleared(qid, work, clearance_records)
+    }
+
+    def included(qid):
+        return (qid in working) if preview else (qid in cleared_ids)
+
     questions = []
     for paper in source["papers"]:
         numbers = primary_chapters.get(str(paper["year"]))
@@ -155,11 +283,17 @@ def build(output, preview=False, check=False):
             ch = numbers[i] if numbers else int(working[key]["chapterId"].removeprefix("g12-ch"))
             if ch not in range(1, 13):
                 raise ValueError(f"Invalid chapter for {key}")
+            if key in cleared_ids:
+                ans_status = "published_conditional" if working[key].get("sourceException") else "published_ai_validated"
+            elif key in working:
+                ans_status = "editorial_hold"
+            else:
+                ans_status = "not_authored"
             row = {"id": key, "number": str(record["printedNumber"]) + (record["alternative"] or "").upper(),
                    "year": paper["year"], "chapter": ch, "pdfPage": record["pdfPages"][0],
                    "pdfPages": record["pdfPages"], "marks": record["marks"], "taskCount": len(record["taskIds"]),
                    "requirement": record["requirement"],
-                   "answerStatus": "editorial_hold" if key in working else "not_authored"}
+                   "answerStatus": ans_status}
             if key in working and working[key]["chapterId"] != f"g12-ch{ch}":
                 raise ValueError(f"Draft chapter differs for {key}")
             if key in matches:
@@ -170,32 +304,38 @@ def build(output, preview=False, check=False):
 
     def count(rows):
         return {"total": len(rows), "tasks": sum(row["taskCount"] for row in rows),
-                "worked": sum(preview and row["id"] in working for row in rows)}
+                "worked": sum(included(row["id"]) for row in rows)}
 
-    def formula(math, fallback):
-        return {"latex": math, "fallback": fallback}
+    def formula(math_str, fallback):
+        return {"latex": math_str, "fallback": fallback}
+
+    emitted_figures = {}
 
     def pack(rows):
         prompts, solutions = {}, {}
-        if preview:
-            for row in rows:
-                id = row["id"]
-                if id not in working:
-                    continue
-                work = working[id]
-                prompts[id] = {"hint": work["hint"]}
-                steps = [{"text": {"en": step["en"], "ta": step["ta"]},
-                          **({"math": formula(step["math"], step["en"])} if step.get("math") else {})}
-                         for step in work["steps"]]
-                answer = work["answer"]
-                solution = {"steps": steps,
-                            "answer": {**formula(answer["math"], answer["en"]),
-                                       "en": answer["en"], "ta": answer["ta"]},
-                            "conditional": bool(work.get("sourceException"))}
-                if id in FIGURES:
-                    filename, _, description = FIGURES[id]
-                    solution["figure"] = {"path": f"./g12/{filename}", "description": description}
-                solutions[id] = solution
+        for row in rows:
+            qid = row["id"]
+            if not included(qid):
+                continue
+            work = working[qid]
+            clearance = clearance_records.get(qid, {})
+            prompts[qid] = {"hint": work["hint"]}
+            steps = [{"text": {"en": step["en"], "ta": step["ta"]},
+                      **({"math": formula(step["math"], step["en"])} if step.get("math") else {})}
+                     for step in work["steps"]]
+            answer = work["answer"]
+            conditional = bool(work.get("sourceException"))
+            solution = {"steps": steps,
+                        "answer": {**formula(answer["math"], answer["en"]),
+                                   "en": answer["en"], "ta": answer["ta"]},
+                        "conditional": conditional,
+                        "autoGradable": bool(clearance.get("autoGradable", not conditional)),
+                        "reviewBasis": "draft_preview" if preview else "ai_validated_human_review_pending"}
+            if qid in FIGURES:
+                filename, render_figure, description = FIGURES[qid]
+                solution["figure"] = {"path": f"./g12/{filename}", "description": description}
+                emitted_figures[filename] = render_figure
+            solutions[qid] = solution
         return {"index": {"questions": rows, "chapters": chapters, "practice": [], "solutions": solutions},
                 "prompts": prompts}
 
@@ -214,9 +354,8 @@ def build(output, preview=False, check=False):
     for chapter in chapters:
         write(output / f"ch{chapter['id']}.json", pack([q for q in questions if q["chapter"] == chapter["id"]]), check)
     write(output / "manifest.json", {"papers": projected, "chapters": chapters, "draftPreview": preview}, check)
-    if preview:
-        for filename, render_figure, _ in FIGURES.values():
-            (output / filename).write_text(render_figure(), encoding="utf-8")
+    for filename, render_figure in sorted(emitted_figures.items()):
+        write_text(output / filename, render_figure(), check)
     return projected, chapters
 
 
@@ -225,12 +364,16 @@ def main():
     parser.add_argument("--check", action="store_true")
     parser.add_argument("--preview-output", type=Path,
                         help="Write reviewer-only bilingual drafts into a staged site outside this checkout")
+    parser.add_argument("--clearance", type=Path, default=None,
+                        help="Optional path to a publication clearance ledger JSON")
     args = parser.parse_args()
     if args.preview_output and (args.preview_output.resolve().is_relative_to(ROOT) or args.check):
         parser.error("Use a separate directory for reviewer drafts. --check validates public files only.")
-    papers, chapters = build(args.preview_output or PUBLIC, bool(args.preview_output), args.check)
-    print(f"PASS {len(papers)} paper packs and {len(chapters)} chapter packs")
+    papers, chapters = build(args.preview_output or PUBLIC, bool(args.preview_output), args.check, args.clearance)
+    worked = sum(p["worked"] for p in papers)
+    print(f"PASS {len(papers)} paper packs, {len(chapters)} chapter packs, {worked} worked solutions projected")
 
 
 if __name__ == "__main__":
     main()
+

@@ -1,0 +1,1117 @@
+{
+  "schemaVersion": 1,
+  "mission": "PROJECT EXAM INTELLIGENCE V3.1",
+  "baselineCommit": "2d410ace93f4e46815c9597acb1363b58334b392",
+  "scope": "Independent mathematical QA of all 270 records (284 labelled tasks), reusing 546 SymPy assertions plus independent V3.1 derivation, branch, diagram, and Euclid typography checks.",
+  "totals": {
+    "recordsReviewed": 270,
+    "labelledTasksAccountedFor": 284,
+    "existingMachineAssertionsPassed": 546,
+    "v31IndependentSympyChecksPassed": 24,
+    "katexExpressionsValidated": 652,
+    "mathDerivationDefectsCorrected": 4,
+    "mathDerivationRecordsCorrected": 2,
+    "euclidTypographyDefectsCorrected": 94,
+    "euclidTypographyRecordsCorrected": 73,
+    "diagramDefectsCorrected": 2,
+    "newOriginalDiagramsAdded": 3,
+    "totalOriginalDiagrams": 7,
+    "recordsWithOriginalDiagrams": 8,
+    "remainingCriticalMathDefects": 0
+  },
+  "diagramGuardSummary": {
+    "existingFiguresAudited": [
+      {
+        "id": "tn-dge-g12-2026-mar-maths-q43-b",
+        "asset": "logarithm.svg",
+        "status": "corrected_label_clearance",
+        "note": "Repositioned 'y = ln(1 + x)' label above the curve for zero stroke collision."
+      },
+      {
+        "id": "tn-dge-g12-2025-mar-maths-q42-b",
+        "asset": "bounded-area.svg",
+        "status": "corrected_tamil_alt",
+        "note": "Verified intersections (1,−1), (4,2) and area 9/2; refined Tamil alt text."
+      },
+      {
+        "id": "tn-dge-g12-2022-may-maths-q46-b",
+        "asset": "line-area.svg",
+        "status": "verified",
+        "note": "Verified intercept (−2,0), endpoints (−3,−3/2) and (1,9/2), triangle areas 3/4 and 27/4."
+      },
+      {
+        "id": "tn-dge-g12-2023-mar-maths-q47-b",
+        "asset": "elliptic-segment.svg",
+        "status": "verified",
+        "note": "Verified unit-circle scaling, chord u+v=1, and minor segment area π/4 − 1/2."
+      }
+    ],
+    "newOriginalFiguresAdded": [
+      {
+        "ids": [
+          "tn-dge-g12-2024-mar-maths-q46-a"
+        ],
+        "asset": "ellipse-quadrant.svg",
+        "purpose": "Shows first-quadrant symmetry for area of ellipse x²/a² + y²/b² = 1."
+      },
+      {
+        "ids": [
+          "tn-dge-g12-2024-mar-maths-q01",
+          "tn-dge-g12-2023-mar-maths-q11"
+        ],
+        "asset": "parabola-latus-rectum.svg",
+        "purpose": "Shows bounded area between parabola y² = 4x and latus rectum x = 1 from y = −2 to y = 2."
+      },
+      {
+        "ids": [
+          "tn-dge-g12-2025-mar-maths-q47-a"
+        ],
+        "asset": "cone-cylinder.svg",
+        "purpose": "Shows axial cross-section and similar triangles R/a = (b−h)/b for inscribed cylinder in a cone."
+      }
+    ]
+  },
+  "corrections": [
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q03",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\operatorname{Im}(z+1/z)=y\\left(1-\\dfrac{1}{x^2+y^2}\\right)=0",
+      "after": "\\operatorname{Im}\\!\\left(z+\\dfrac{1}{z}\\right)=y\\left(1-\\dfrac{1}{x^2+y^2}\\right)=0",
+      "reason": "Replace slash fraction 1/z with stacked \\dfrac{1}{z}."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q06",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\theta\\in(\\pi/2,\\pi),\\quad \\tan\\theta=1/x",
+      "after": "\\theta\\in\\left(\\dfrac{\\pi}{2},\\pi\\right),\\quad \\tan\\theta=\\dfrac{1}{x}",
+      "reason": "Replace slash fractions π/2 and 1/x with stacked fractions."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q06",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\theta-\\pi\\in(-\\pi/2,0)",
+      "after": "\\theta-\\pi\\in\\left(-\\dfrac{\\pi}{2},0\\right)",
+      "reason": "Replace slash fraction -π/2 with stacked fraction."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q06",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\tan^{-1}(1/x)=\\cot^{-1}(x)-\\pi",
+      "after": "\\tan^{-1}\\!\\left(\\dfrac{1}{x}\\right)=\\cot^{-1}(x)-\\pi",
+      "reason": "Replace slash fraction 1/x with stacked fraction."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q10",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "(3,\\sqrt5)\\quad\\text{and}\\quad(3,-\\sqrt5)",
+      "after": "(3,\\sqrt5),\\quad(3,-\\sqrt5)",
+      "reason": "Remove English '\\text{and}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q23",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "k=1\\quad\\text{or}\\quad k=4",
+      "after": "k=1,\\quad k=4",
+      "reason": "Remove English '\\text{or}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q25",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "x^2+y^2-10y=0\\quad\\text{or}\\quad x^2+y^2+10y=0",
+      "after": "x^2+y^2-10y=0,\\qquad x^2+y^2+10y=0",
+      "reason": "Remove English '\\text{or}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q27",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "f_y=\\dfrac{-1}{\\sqrt{1-x^2/y^2}}\\left(\\dfrac{-x}{y^2}\\right)",
+      "after": "f_y=\\dfrac{-1}{\\sqrt{1-\\dfrac{x^2}{y^2}}}\\left(\\dfrac{-x}{y^2}\\right)",
+      "reason": "Replace slash fraction x^2/y^2 with stacked \\dfrac{x^2}{y^2}."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q27",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\sqrt{1-x^2/y^2}=\\dfrac{\\sqrt{y^2-x^2}}{|y|}",
+      "after": "\\sqrt{1-\\dfrac{x^2}{y^2}}=\\dfrac{\\sqrt{y^2-x^2}}{|y|}",
+      "reason": "Replace slash fraction x^2/y^2 with stacked \\dfrac{x^2}{y^2}."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q29",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "\\text{order}=2,\\quad\\text{degree}=2",
+      "after": "(2,2)",
+      "reason": "Remove English '\\text{order}, \\text{degree}' from shared LaTeX formula (matching 2025-q05 format)."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q32",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "x=2\\quad\\text{or}\\quad x=3",
+      "after": "x=2,\\quad x=3",
+      "reason": "Remove English '\\text{or}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q33",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\tan(2\\theta)=\\dfrac{2(1/2)}{1-(1/2)^2}=\\dfrac43",
+      "after": "\\tan(2\\theta)=\\dfrac{2\\left(\\tfrac12\\right)}{1-\\left(\\tfrac12\\right)^2}=\\dfrac43",
+      "reason": "Replace slash fraction 1/2 with \\tfrac12."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q33",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\tan(2\\theta+\\phi)=\\dfrac{4/3+1/7}{1-(4/3)(1/7)}=\\dfrac{31}{17}",
+      "after": "\\tan(2\\theta+\\phi)=\\dfrac{\\tfrac43+\\tfrac17}{1-\\left(\\tfrac43\\right)\\left(\\tfrac17\\right)}=\\dfrac{31}{17}",
+      "reason": "Replace slash fractions 4/3 and 1/7 with stacked fractions."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q35",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\dfrac{1-\\cos(m\\theta)}{1-\\cos(n\\theta)}=\\left(\\dfrac{\\sin(m\\theta/2)}{\\sin(n\\theta/2)}\\right)^2",
+      "after": "\\dfrac{1-\\cos(m\\theta)}{1-\\cos(n\\theta)}=\\left(\\dfrac{\\sin\\!\\left(\\tfrac{m\\theta}{2}\\right)}{\\sin\\!\\left(\\tfrac{n\\theta}{2}\\right)}\\right)^2",
+      "reason": "Replace slash fractions mθ/2 and nθ/2 with stacked fractions."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q36",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "f(16)=2,\\qquad f'(16)=\\dfrac1{4\\,16^{3/4}}=\\dfrac1{32}",
+      "after": "f(16)=2,\\qquad f'(16)=\\dfrac{1}{4\\cdot 16^{3/4}}=\\dfrac{1}{32}",
+      "reason": "Add explicit multiplication dot between 4 and 16^{3/4} so it never reads like 416."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q38",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "X\\sim\\mathrm{Bin}(6,1/3),\\quad \\mu=2,\\quad\\sigma=\\dfrac{2}{\\sqrt3}",
+      "after": "X\\sim\\mathrm{Bin}\\!\\left(6,\\dfrac13\\right),\\quad \\mu=2,\\quad\\sigma=\\dfrac{2}{\\sqrt3}",
+      "reason": "Replace slash fraction 1/3 with stacked \\dfrac13."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q39",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "\\text{(i) closed}\\quad\\text{(ii) associative}\\quad\\text{(iii) identity }0",
+      "after": "\\text{(i) }m*n\\in\\mathbb{Z}\\quad\\text{(ii) }(m*n)*p=m*(n*p)\\quad\\text{(iii) }e=0",
+      "reason": "Replace English words in shared LaTeX formula with universal mathematical notation."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q41-b",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "z=0\\quad\\text{or}\\quad z\\in\\{1+i,-1+i,-1-i,1-i\\}",
+      "after": "z\\in\\{0,\\,1+i,\\,-1+i,\\,-1-i,\\,1-i\\}",
+      "reason": "Remove English '\\text{or}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q42-b",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "1+\\tan(\\pi/4-x)=\\dfrac{2}{1+\\tan x}",
+      "after": "1+\\tan\\!\\left(\\dfrac{\\pi}{4}-x\\right)=\\dfrac{2}{1+\\tan x}",
+      "reason": "Replace slash fraction π/4 with stacked \\dfrac{\\pi}{4}."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q43-a",
+      "field": "steps.1.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "x^2-x-5=0\\quad\\text{or}\\quad x^2-x-9=0",
+      "after": "x^2-x-5=0,\\qquad x^2-x-9=0",
+      "reason": "Remove English '\\text{or}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q43-b",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "x>-1,\\quad x=-1\\text{ (asymptote)},\\quad (0,0)",
+      "after": "x>-1,\\qquad x=-1,\\qquad(0,0)",
+      "reason": "Remove English '(asymptote)' from shared LaTeX formula (both EN & TA prose state it explicitly)."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q46-a",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(6+5+6)/30=17/30",
+      "after": "\\dfrac{6+5+6}{30}=\\dfrac{17}{30}",
+      "reason": "Replace slash fraction with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q46-a",
+      "field": "steps.2.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(2+6+5)/30=13/30",
+      "after": "\\dfrac{2+6+5}{30}=\\dfrac{13}{30}",
+      "reason": "Replace slash fraction with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q46-a",
+      "field": "steps.3.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(1+2+6+5)/30=14/30=7/15",
+      "after": "\\dfrac{1+2+6+5}{30}=\\dfrac{14}{30}=\\dfrac{7}{15}",
+      "reason": "Replace slash fractions with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths-q46-a",
+      "field": "steps.4.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(5+6+10)/30=21/30=7/10",
+      "after": "\\dfrac{5+6+10}{30}=\\dfrac{21}{30}=\\dfrac{7}{10}",
+      "reason": "Replace slash fractions with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q02",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(P(0),P(1),P(2))=(1/7,2/7,4/7)",
+      "after": "(P(0),P(1),P(2))=\\left(\\dfrac17,\\dfrac27,\\dfrac47\\right)",
+      "reason": "Replace slash fractions with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q04",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "80t-16t^2=100-16(t-5/2)^2",
+      "after": "80t-16t^2=100-16\\left(t-\\dfrac52\\right)^2",
+      "reason": "Replace slash fraction 5/2 with stacked \\dfrac52."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q14",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(3,-2,0)\\cdot(1,3/2,2)=3-3=0",
+      "after": "(3,-2,0)\\cdot\\left(1,\\dfrac32,2\\right)=3-3=0",
+      "reason": "Replace slash fraction 3/2 with stacked \\dfrac32."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q16",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\dfrac{dx}{\\sqrt{4-9x^2}}=\\dfrac{(2/3)\\cos\\theta\\,d\\theta}{2\\cos\\theta}=\\dfrac13\\,d\\theta",
+      "after": "\\dfrac{dx}{\\sqrt{4-9x^2}}=\\dfrac{\\tfrac23\\cos\\theta\\,d\\theta}{2\\cos\\theta}=\\dfrac13\\,d\\theta",
+      "reason": "Replace slash fraction (2/3) with \\tfrac23."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q16",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\lim_{b\\uparrow2/3}\\dfrac13\\sin^{-1}(3b/2)=\\dfrac\\pi6",
+      "after": "\\lim_{b\\uparrow\\tfrac23}\\dfrac13\\sin^{-1}\\!\\left(\\dfrac{3b}{2}\\right)=\\dfrac\\pi6",
+      "reason": "Replace slash fractions 2/3 and 3b/2 with stacked fractions."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q18",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "a^2=b^2+c^2=2c^2,\\quad e=c/a",
+      "after": "a^2=b^2+c^2=2c^2,\\quad e=\\dfrac{c}{a}",
+      "reason": "Replace slash fraction c/a with stacked \\dfrac{c}{a}."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q20",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "g'(x)=(1/f(x))f'(x)",
+      "after": "g'(x)=\\dfrac{1}{f(x)}f'(x)",
+      "reason": "Replace slash fraction 1/f(x) with stacked \\dfrac{1}{f(x)}."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q22",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\operatorname{Re}(1/z)=\\dfrac{x}{x^2+y^2},\\quad z\\ne0",
+      "after": "\\operatorname{Re}\\!\\left(\\dfrac1z\\right)=\\dfrac{x}{x^2+y^2},\\quad z\\ne0",
+      "reason": "Replace slash fraction 1/z with stacked \\dfrac1z."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q32",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "z=\\pm(6+8i)/5",
+      "after": "z=\\pm\\dfrac{6+8i}{5}",
+      "reason": "Replace slash fraction with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q34",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(2/11)(7/24)=14/264<1",
+      "after": "\\left(\\dfrac{2}{11}\\right)\\left(\\dfrac{7}{24}\\right)=\\dfrac{14}{264}<1",
+      "reason": "Replace slash fractions with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q34",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\dfrac{2/11+7/24}{1-(2/11)(7/24)}=\\dfrac{125}{250}=\\dfrac12",
+      "after": "\\dfrac{\\tfrac{2}{11}+\\tfrac{7}{24}}{1-\\left(\\tfrac{2}{11}\\right)\\left(\\tfrac{7}{24}\\right)}=\\dfrac{125}{250}=\\dfrac{1}{2}",
+      "reason": "Replace slash fractions with stacked fractions."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q34",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\arctan(2/11)+\\arctan(7/24)=\\arctan(1/2)",
+      "after": "\\arctan\\!\\left(\\dfrac{2}{11}\\right)+\\arctan\\!\\left(\\dfrac{7}{24}\\right)=\\arctan\\!\\left(\\dfrac{1}{2}\\right)",
+      "reason": "Replace slash fractions with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q37",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\int_0^\\infty\\dfrac{dt}{6+t^2}=\\dfrac1{\\sqrt6}\\left[\\arctan(t/\\sqrt6)\\right]_0^\\infty",
+      "after": "\\int_0^\\infty\\dfrac{dt}{6+t^2}=\\dfrac1{\\sqrt6}\\left[\\arctan\\!\\left(\\dfrac{t}{\\sqrt6}\\right)\\right]_0^\\infty",
+      "reason": "Replace slash fraction t/√6 with stacked \\dfrac{t}{\\sqrt6}."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q38",
+      "field": "steps.0.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "\\operatorname E[\\text{payout}]=\\dfrac{200+4(100)+6(50)}{600}=\\dfrac32",
+      "after": "\\operatorname{E}(X)=\\dfrac{200+4(100)+6(50)}{600}=\\dfrac32",
+      "reason": "Remove English '\\text{payout}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q38",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "\\operatorname E[\\text{profit}]=-\\dfrac12",
+      "after": "\\operatorname{E}(X-2)=-\\dfrac12",
+      "reason": "Remove English '\\text{profit}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q43-a",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "P(x)=x^4P(1/x)\\quad(x\\ne0)",
+      "after": "P(x)=x^4P\\!\\left(\\dfrac1x\\right)\\quad(x\\ne0)",
+      "reason": "Replace slash fraction 1/x with stacked \\dfrac1x."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q45-a",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\binom63(8/9)^3(1/9)^3=20\\,\\dfrac{512}{9^6}=\\dfrac{10240}{531441}",
+      "after": "\\binom63\\left(\\dfrac89\\right)^3\\left(\\dfrac19\\right)^3=20\\cdot\\dfrac{512}{9^6}=\\dfrac{10240}{531441}",
+      "reason": "Replace slash fractions 8/9 and 1/9 with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q45-a",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(1/9)^4=\\dfrac1{6561}",
+      "after": "\\left(\\dfrac19\\right)^4=\\dfrac1{6561}",
+      "reason": "Replace slash fraction 1/9 with stacked \\dfrac19."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q47-a",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "R=a(1-h/b),\\qquad V(h)=\\pi a^2h(1-h/b)^2",
+      "after": "R=a\\left(1-\\dfrac{h}{b}\\right),\\qquad V(h)=\\pi a^2h\\left(1-\\dfrac{h}{b}\\right)^2",
+      "reason": "Replace slash fraction h/b with stacked \\dfrac{h}{b}."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q47-a",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "V'(h)=\\pi a^2(1-h/b)(1-3h/b),\\qquad 0\\le h\\le b",
+      "after": "V'(h)=\\pi a^2\\left(1-\\dfrac{h}{b}\\right)\\left(1-\\dfrac{3h}{b}\\right),\\qquad 0\\le h\\le b",
+      "reason": "Replace slash fractions h/b and 3h/b with stacked fractions."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q47-a",
+      "field": "steps.2.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\dfrac{\\pi(2a/3)^2(b/3)}{\\pi a^2b/3}=\\dfrac49",
+      "after": "\\dfrac{\\pi\\left(\\tfrac{2a}{3}\\right)^2\\left(\\tfrac{b}{3}\\right)}{\\tfrac{1}{3}\\pi a^2b}=\\dfrac49",
+      "reason": "Replace slash fractions with stacked fractions."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths-q47-a",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "V_{\\max}=\\dfrac{4\\pi a^2b}{27}=\\dfrac49 V_{\\rm cone}",
+      "after": "V_{\\max}=\\dfrac{4\\pi a^2b}{27}=\\dfrac49 V_0",
+      "reason": "Remove English '\\rm cone' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q01",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "A=\\int_{-2}^{2}(1-y^2/4)\\,dy=2[\\,y-y^3/12\\,]_0^2=\\dfrac83",
+      "after": "A=\\int_{-2}^{2}\\left(1-\\dfrac{y^2}{4}\\right)dy=2\\left[y-\\dfrac{y^3}{12}\\right]_0^2=\\dfrac83",
+      "reason": "Replace slash fractions y^2/4 and y^3/12 with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q04",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "|\\overline{z_1+z_2+z_3}|=12/6=2",
+      "after": "|\\overline{z_1+z_2+z_3}|=\\dfrac{12}{6}=2",
+      "reason": "Replace slash fraction 12/6 with stacked \\dfrac{12}{6}."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q08",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\lim_{x\\to\\infty}1/x=\\lim_{x\\to-\\infty}1/x=0",
+      "after": "\\lim_{x\\to\\infty}\\dfrac1x=\\lim_{x\\to-\\infty}\\dfrac1x=0",
+      "reason": "Replace slash fraction 1/x with stacked \\dfrac1x."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q12",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "x^2-5x=3y+3\\quad\\Longrightarrow\\quad(x-5/2)^2=3y+37/4",
+      "after": "x^2-5x=3y+3\\quad\\Longrightarrow\\quad\\left(x-\\dfrac52\\right)^2=3y+\\dfrac{37}{4}",
+      "reason": "Replace slash fractions 5/2 and 37/4 with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q12",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(x-5/2)^2=3(y+37/12)",
+      "after": "\\left(x-\\dfrac52\\right)^2=3\\left(y+\\dfrac{37}{12}\\right)",
+      "reason": "Replace slash fractions 5/2 and 37/12 with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q15",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "x=\\sin(\\pi/2-\\theta)=\\cos\\theta=\\dfrac1{\\sqrt{1^2+2^2}}",
+      "after": "x=\\sin\\!\\left(\\dfrac\\pi2-\\theta\\right)=\\cos\\theta=\\dfrac1{\\sqrt{1^2+2^2}}",
+      "reason": "Replace slash fraction π/2 with stacked \\dfrac\\pi2."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q22",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\alpha^2+\\beta^2=(7/2)^2-2(13/2)=-\\dfrac34,\\quad\\alpha^2\\beta^2=(13/2)^2=\\dfrac{169}4",
+      "after": "\\alpha^2+\\beta^2=\\left(\\dfrac72\\right)^2-2\\left(\\dfrac{13}{2}\\right)=-\\dfrac34,\\quad\\alpha^2\\beta^2=\\left(\\dfrac{13}{2}\\right)^2=\\dfrac{169}{4}",
+      "reason": "Replace slash fractions 7/2 and 13/2 with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q25",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\int_1^2 2x(x-1)\\,dx=[2x^3/3-x^2]_1^2=\\dfrac53",
+      "after": "\\int_1^2 2x(x-1)\\,dx=\\left[\\dfrac{2x^3}{3}-x^2\\right]_1^2=\\dfrac53",
+      "reason": "Replace slash fraction 2x^3/3 with stacked \\dfrac{2x^3}{3}."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q32",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "y+3=-2(x-1),\\qquad y+3=(x-1)/2",
+      "after": "y+3=-2(x-1),\\qquad y+3=\\dfrac{x-1}{2}",
+      "reason": "Replace slash fraction (x-1)/2 with stacked \\dfrac{x-1}{2}."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q36",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\tan(\\pi/2-x)=1/\\tan x",
+      "after": "\\tan\\!\\left(\\dfrac\\pi2-x\\right)=\\dfrac{1}{\\tan x}",
+      "reason": "Replace slash fractions π/2 and 1/tan x with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q36",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\dfrac1{1+s}+\\dfrac1{1+1/s}=1,\\quad s=\\sqrt{\\tan x},\\qquad 2I=\\dfrac{3\\pi}8-\\dfrac\\pi8",
+      "after": "\\dfrac{1}{1+s}+\\dfrac{1}{1+\\tfrac1s}=1,\\quad s=\\sqrt{\\tan x},\\qquad 2I=\\dfrac{3\\pi}{8}-\\dfrac{\\pi}{8}",
+      "reason": "Replace slash fraction 1/s with \\tfrac1s."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q41-a",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\theta=\\arctan(3/4)",
+      "after": "\\theta=\\arctan\\!\\left(\\dfrac34\\right)",
+      "reason": "Replace slash fraction 3/4 with stacked \\dfrac34."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q46-a",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "A=4b\\int_0^a\\sqrt{1-x^2/a^2}\\,dx",
+      "after": "A=4b\\int_0^a\\sqrt{1-\\dfrac{x^2}{a^2}}\\,dx",
+      "reason": "Replace slash fraction x^2/a^2 with stacked \\dfrac{x^2}{a^2}."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q47-b",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(1/x,1/y,1/z)=\\left(\\dfrac{-15}{-15},\\dfrac{-5}{-15},\\dfrac{-5}{-15}\\right)=(1,1/3,1/3)",
+      "after": "\\left(\\dfrac1x,\\dfrac1y,\\dfrac1z\\right)=\\left(\\dfrac{-15}{-15},\\dfrac{-5}{-15},\\dfrac{-5}{-15}\\right)=\\left(1,\\dfrac13,\\dfrac13\\right)",
+      "reason": "Replace slash fractions with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths-q47-b",
+      "field": "steps.2.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "3-4/3-2/3=1,\\quad1+2/3+1/3=2,\\quad2-5/3-4/3=-1",
+      "after": "3-\\dfrac43-\\dfrac23=1,\\quad 1+\\dfrac23+\\dfrac13=2,\\quad 2-\\dfrac53-\\dfrac43=-1",
+      "reason": "Replace slash fractions with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q03",
+      "field": "steps.0.en",
+      "categories": [
+        "semantic_equivalence",
+        "euclid_typography"
+      ],
+      "before": "Put theta equal to the principal inverse cosine. The cubic becomes cos(3 theta). Inverse cosine returns 3 theta exactly when that angle lies in its principal range.",
+      "after": "Put θ equal to the principal inverse cosine. The cubic becomes cos(3θ). Inverse cosine returns 3θ exactly when that angle lies in its principal range.",
+      "reason": "Use mathematical symbol θ matching the equation and Tamil."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q04",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(y/x)'=\\frac{xy'-y}{x^2}=0",
+      "after": "\\left(\\dfrac{y}{x}\\right)'=\\dfrac{xy'-y}{x^2}=0",
+      "reason": "Replace slash fraction y/x with stacked \\dfrac{y}{x}."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q08",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(P(0),P(1),P(2))=(1/7,2/7,4/7)",
+      "after": "(P(0),P(1),P(2))=\\left(\\dfrac17,\\dfrac27,\\dfrac47\\right)",
+      "reason": "Replace slash fractions with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q11",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "A=\\int_{-2}^{2}(1-y^2/4)\\,dy=2[\\,y-y^3/12\\,]_0^2=\\dfrac83",
+      "after": "A=\\int_{-2}^{2}\\left(1-\\dfrac{y^2}{4}\\right)dy=2\\left[y-\\dfrac{y^3}{12}\\right]_0^2=\\dfrac83",
+      "reason": "Replace slash fractions y^2/4 and y^3/12 with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q13",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": " \\det(\\operatorname{adj}(\\operatorname{adj} A))=(\\det A)^{(n-1)^2}",
+      "after": "\\det(\\operatorname{adj}(\\operatorname{adj} A))=(\\det A)^{(n-1)^2}",
+      "reason": "Trim stray leading space in LaTeX."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q14",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "((1\\pm i)/\\sqrt2)^2=\\pm i",
+      "after": "\\left(\\dfrac{1\\pm i}{\\sqrt2}\\right)^2=\\pm i",
+      "reason": "Replace slash fraction with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q17",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\big[-\\log(\\cos x)\\big]_0^{\\pi/3}=-\\log(\\tfrac12)",
+      "after": "\\big[-\\log(\\cos x)\\big]_0^{\\pi/3}=-\\log\\!\\left(\\dfrac12\\right)",
+      "reason": "Use clear \\dfrac12 inside logarithm."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q19",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\sin(-\\pi/6)=-\\tfrac12",
+      "after": "\\sin\\!\\left(-\\dfrac{\\pi}{6}\\right)=-\\dfrac12",
+      "reason": "Replace slash fraction -π/6 with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q22",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "p+q=-n/l,\\quad pq=n/l",
+      "after": "p+q=-\\dfrac{n}{l},\\quad pq=\\dfrac{n}{l}",
+      "reason": "Replace slash fractions -n/l and n/l with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q22",
+      "field": "answer.en",
+      "categories": [
+        "source_exception_clarity"
+      ],
+      "before": "With those compatible choices the sum is zero.",
+      "after": "With those compatible complex square-root choices the sum is zero. Under principal square-root conventions the printed identity can fail (for example, at l = n = 1).",
+      "reason": "Explain source exception transparently in student-facing EN answer."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q22",
+      "field": "answer.ta",
+      "categories": [
+        "source_exception_clarity",
+        "tamil_terminology"
+      ],
+      "before": "அவ்வாறு பொருந்தும் தேர்வுகளில் கூட்டுத்தொகை பூச்சியம்.",
+      "after": "அவ்வாறு பொருந்தும் கலப்பெண் வர்க்கமூலத் தேர்வுகளில் கூட்டுத்தொகை பூச்சியம். முதன்மை வர்க்கமூல மரபில் அச்சிட்ட முற்றொருமை தோல்வியடையலாம் (எடுத்துக்காட்டாக l = n = 1).",
+      "reason": "Explain source exception transparently in student-facing TA answer."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q24",
+      "field": "answer.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "\\text{decrease}\\approx40\\pi\\ \\mathrm{cm}^3",
+      "after": "dV\\approx -40\\pi\\,\\mathrm{cm}^3",
+      "reason": "Remove English '\\text{decrease}' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q25",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\frac{1}{a}\\big[\\tan^{-1}(x/a)\\big]_b^t",
+      "after": "\\dfrac{1}{a}\\left[\\tan^{-1}\\!\\left(\\dfrac{x}{a}\\right)\\right]_b^t",
+      "reason": "Replace slash fraction x/a with stacked \\dfrac{x}{a}."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q31",
+      "field": "steps.0.en",
+      "categories": [
+        "math_derivation"
+      ],
+      "before": "In the form y+2=k(x+1)², the point (3,6) gives k=8/16.",
+      "after": "In the form y + 2 = k(x + 1)², the point (3, 6) gives k = 8/16 = 1/2.",
+      "reason": "Show explicit reduction k = 8/16 = 1/2 leading to (x+1)^2 = 2(y+2)."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q31",
+      "field": "steps.0.ta",
+      "categories": [
+        "math_derivation",
+        "semantic_equivalence"
+      ],
+      "before": "y+2=k(x+1)² என்ற வடிவில் (3,6)-ஐப் பதிலிட்டால் k=8/16.",
+      "after": "y + 2 = k(x + 1)² என்ற வடிவில் (3, 6)-ஐப் பதிலிட்டால் k = 8/16 = 1/2.",
+      "reason": "Show explicit reduction k = 8/16 = 1/2 matching EN."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q35",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "123^{2/3}\\approx \\tfrac{371}{15}",
+      "after": "123^{2/3}\\approx\\dfrac{371}{15}",
+      "reason": "Use display \\dfrac instead of cramped \\tfrac in final answer."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q36",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\cos y\\,dy=e^x(\\log x+1/x)\\,dx",
+      "after": "\\cos y\\,dy=e^x\\left(\\log x+\\dfrac1x\\right)dx",
+      "reason": "Replace slash fraction 1/x with stacked \\dfrac1x."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q40",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "x=1,\\quad x=c/a\\ (a\\ne0)",
+      "after": "x=1,\\quad x=\\dfrac{c}{a}\\ (a\\ne0)",
+      "reason": "Replace slash fraction c/a with stacked \\dfrac{c}{a}."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q41-a",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "z_k=2e^{i(-\\pi/6+2k\\pi/3)},\\quad k=0,1,2",
+      "after": "z_k=2e^{i\\left(-\\tfrac{\\pi}{6}+\\tfrac{2k\\pi}{3}\\right)},\\quad k=0,1,2",
+      "reason": "Replace slash fractions in exponent with clean \\tfrac."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q42-b",
+      "field": "steps.1.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "F(x)=\\begin{cases}0 & x<200\\\\(x-200)/400 & 200\\le x\\le600\\\\1 & x>600\\end{cases}",
+      "after": "F(x)=\\begin{cases}0 & x<200\\\\[4pt]\\dfrac{x-200}{400} & 200\\le x\\le600\\\\[4pt]1 & x>600\\end{cases}",
+      "reason": "Replace slash fraction (x-200)/400 with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q43-b",
+      "field": "steps.0.en",
+      "categories": [
+        "math_derivation"
+      ],
+      "before": "Both sine values for the first two principal angles are positive. Expand the cosine sum and isolate their product.",
+      "after": "Both sine values for the first two principal angles are nonnegative. Expand the cosine sum and isolate their product.",
+      "reason": "MATHEMATICAL PRECISION FIX: on [0, π], sin θ ≥ 0 (nonnegative, allowing endpoint x = ±1 where sin = 0), not strictly positive."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q43-b",
+      "field": "steps.0.ta",
+      "categories": [
+        "math_derivation",
+        "semantic_equivalence"
+      ],
+      "before": "முதல் இரு முதன்மைக் கோணங்களின் சைன் மதிப்புகளும் மிகை. கொசைன் கூட்டுத்தொகையை விரித்து அவற்றின் பெருக்கலைத் தனிமைப்படுத்துக.",
+      "after": "முதல் இரு முதன்மைக் கோணங்களின் சைன் மதிப்புகளும் குறையற்றவை. கொசைன் கூட்டுத்தொகையை விரித்து அவற்றின் பெருக்கலைத் தனிமைப்படுத்துக.",
+      "reason": "Match EN precision fix: 'குறையற்றவை' (nonnegative) instead of 'மிகை' (positive)."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q45-b",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "P(x)=x^4P(1/x)\\quad(x\\ne0)",
+      "after": "P(x)=x^4P\\!\\left(\\dfrac1x\\right)\\quad(x\\ne0)",
+      "reason": "Replace slash fraction 1/x with stacked \\dfrac1x."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths-q47-b",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography",
+        "tamil_terminology"
+      ],
+      "before": "\\begin{gathered}A_{\\rm small}=ab(\\pi/4-1/2)\\\\A_{\\rm large}=ab(3\\pi/4+1/2)\\end{gathered}",
+      "after": "\\begin{gathered}A_1=ab\\left(\\dfrac{\\pi}{4}-\\dfrac{1}{2}\\right)\\\\A_2=ab\\left(\\dfrac{3\\pi}{4}+\\dfrac{1}{2}\\right)\\end{gathered}",
+      "reason": "Replace slash fractions and English subscripts small/large with stacked \\dfrac and A_1, A_2."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q05",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\cos(\\pi/6)=\\dfrac{\\sqrt3}{2}",
+      "after": "\\cos\\!\\left(\\dfrac\\pi6\\right)=\\dfrac{\\sqrt3}{2}",
+      "reason": "Replace slash fraction π/6 with stacked \\dfrac\\pi6."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q14",
+      "field": "steps.0.en",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "If I with index n denotes the moment of degree n, integration by parts gives I_n=n I_{n−1}/3 for n≥1. The boundary term is zero because the exponential decays faster than a power.",
+      "after": "If Iₙ denotes the integral of degree n, integration by parts gives Iₙ = (n/3) Iₙ₋₁ for n ≥ 1. The boundary term is zero because the exponential decays faster than a power.",
+      "reason": "Use Unicode subscripts in prose instead of raw ASCII underscores."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q14",
+      "field": "steps.0.ta",
+      "categories": [
+        "euclid_typography",
+        "tamil_grammar"
+      ],
+      "before": "n-ஆம் படித் தொகையீட்டை I_n என்க. n≥1 இல் பகுதித் தொகையீட்டால் I_n=n I_{n−1}/3. அடுக்குக்குறிச் சார்பு அடுக்கைவிட வேகமாகக் குறைவதால் எல்லை உறுப்பு பூச்சியம்.",
+      "after": "n-ஆம் படித் தொகையீட்டை Iₙ என்க. n ≥ 1 எனில் பகுதித் தொகையீட்டால் Iₙ = (n/3) Iₙ₋₁. அடுக்குக்குறிச் சார்பு அடுக்கைவிட வேகமாகக் குறைவதால் எல்லை உறுப்பு பூச்சியம்.",
+      "reason": "Use Unicode subscripts matching EN."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q14",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "I_2=\\tfrac2{27}",
+      "after": "I_2=\\dfrac{2}{27}",
+      "reason": "Use display \\dfrac in final answer."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q17",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "1/2\\notin\\mathbb N,\\quad1-2\\notin\\mathbb N",
+      "after": "\\dfrac12\\notin\\mathbb N,\\quad 1-2\\notin\\mathbb N",
+      "reason": "Replace slash fraction 1/2 with stacked \\dfrac12."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q18",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": " \\operatorname{adj}(\\lambda A)=\\lambda^{n-1}\\operatorname{adj}(A)",
+      "after": "\\operatorname{adj}(\\lambda A)=\\lambda^{n-1}\\operatorname{adj}(A)",
+      "reason": "Trim stray leading space in LaTeX."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q23",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": " \\tan(\\pi/3)=\\sqrt3",
+      "after": "\\tan\\!\\left(\\dfrac\\pi3\\right)=\\sqrt3",
+      "reason": "Trim stray leading space and replace slash fraction π/3 with stacked \\dfrac\\pi3."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q27",
+      "field": "steps.2.math",
+      "categories": [
+        "tamil_terminology",
+        "euclid_typography"
+      ],
+      "before": "\\frac{dy}{dx}\\longrightarrow0\\quad\\text{as }y\\longrightarrow\\pm1,\\ \\lvert x\\rvert<1",
+      "after": "y\\longrightarrow\\pm1\\implies\\dfrac{dy}{dx}\\longrightarrow0\\quad(|x|<1)",
+      "reason": "Remove English '\\text{as }' from shared LaTeX formula."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q34",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "x=\\tfrac12,\\quad x=3",
+      "after": "x=\\dfrac12,\\quad x=3",
+      "reason": "Use display \\dfrac in final answer."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q36",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\frac{2-3/x^2}{1-5/x+3/x^2}\\longrightarrow\\frac21",
+      "after": "\\dfrac{2-\\tfrac{3}{x^2}}{1-\\tfrac{5}{x}+\\tfrac{3}{x^2}}\\longrightarrow\\dfrac21",
+      "reason": "Replace slash fractions 3/x^2 and 5/x with stacked fractions."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q39",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "3*(-\\tfrac7{15})=-\\tfrac{88}{15}",
+      "after": "3*\\left(-\\dfrac{7}{15}\\right)=-\\dfrac{88}{15}",
+      "reason": "Use display \\dfrac in final answer."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q43-b",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "(\\cot^{-1}1,\\sin^{-1}(-\\sqrt3/2),\\sec^{-1}(-\\sqrt2))=(\\pi/4,-\\pi/3,3\\pi/4)",
+      "after": "\\left(\\cot^{-1}1,\\;\\sin^{-1}\\!\\left(-\\dfrac{\\sqrt3}{2}\\right),\\;\\sec^{-1}(-\\sqrt2)\\right)=\\left(\\dfrac{\\pi}{4},\\;-\\dfrac{\\pi}{3},\\;\\dfrac{3\\pi}{4}\\right)",
+      "reason": "Replace all slash fractions with stacked \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q45-b",
+      "field": "steps.0.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": " \\tan\\theta=\\frac{2-\\tfrac12}{1+2(\\tfrac12)}=\\tfrac34",
+      "after": "\\tan\\theta=\\dfrac{2-\\tfrac12}{1+2\\left(\\tfrac12\\right)}=\\dfrac34",
+      "reason": "Trim stray leading space and use display \\dfrac."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q45-b",
+      "field": "answer.math",
+      "categories": [
+        "euclid_typography"
+      ],
+      "before": "\\theta=\\tan^{-1}(\\tfrac34)",
+      "after": "\\theta=\\tan^{-1}\\!\\left(\\dfrac34\\right)",
+      "reason": "Use display \\dfrac in final answer."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q47-a",
+      "field": "answer.en",
+      "categories": [
+        "source_exception_clarity"
+      ],
+      "before": "The two orderings of the inverse tangents differ by the sign of the arbitrary constant.",
+      "after": "Differentiation confirms the inverse-tangent form (the first Tamil printed line omits the −1 exponent on tan y). The two orderings of the inverse tangents differ only by the sign of the arbitrary constant.",
+      "reason": "Document the Tamil-edition printing discrepancy clearly for students in EN."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths-q47-a",
+      "field": "answer.ta",
+      "categories": [
+        "source_exception_clarity",
+        "tamil_terminology"
+      ],
+      "before": "நேர்மாறு டேன்ஜென்ட் உறுப்புகளின் இரு வரிசைகளிலும் தன்னிச்சை மாறிலியின் குறி மட்டும் மாறும்.",
+      "after": "வகையிட்டுச் சரிபார்த்தால் நேர்மாறு டேன்ஜென்ட் வடிவமே சரியானது என உறுதிப்படுகிறது (தமிழ் வினாத்தாளின் முதல் அச்சு வடிவில் tan y-இல் −1 அடுக்கு விடுபட்டுள்ளது). இரு வரிசைகளிலும் தன்னிச்சை மாறிலியின் குறி மட்டும் மாறும்.",
+      "reason": "Document the Tamil-edition printing discrepancy clearly for students in TA."
+    }
+  ]
+}

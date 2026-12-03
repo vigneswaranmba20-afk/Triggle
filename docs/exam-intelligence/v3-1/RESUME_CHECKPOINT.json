@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "mission": "PROJECT EXAM INTELLIGENCE V3.1",
+  "branch": "feat/exam-intelligence-v3-1-tamil-release",
+  "baselineCommit": "2d410ace93f4e46815c9597acb1363b58334b392",
+  "completedPapers": [
+    {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "status": "validated_and_cleared",
+      "year": 2026,
+      "totalRecords": 54,
+      "totalTasks": 61,
+      "published": 54,
+      "conditionalPublished": 9,
+      "held": 0
+    },
+    {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "status": "validated_and_cleared",
+      "year": 2025,
+      "totalRecords": 54,
+      "totalTasks": 55,
+      "published": 54,
+      "conditionalPublished": 7,
+      "held": 0
+    },
+    {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "status": "validated_and_cleared",
+      "year": 2024,
+      "totalRecords": 54,
+      "totalTasks": 56,
+      "published": 54,
+      "conditionalPublished": 7,
+      "held": 0
+    },
+    {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "status": "validated_and_cleared",
+      "year": 2023,
+      "totalRecords": 54,
+      "totalTasks": 56,
+      "published": 54,
+      "conditionalPublished": 8,
+      "held": 0
+    },
+    {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "status": "validated_and_cleared",
+      "year": 2022,
+      "totalRecords": 54,
+      "totalTasks": 56,
+      "published": 54,
+      "conditionalPublished": 3,
+      "held": 0
+    }
+  ],
+  "phases": {
+    "phaseA_tamilEditorialValidation": "completed",
+    "phaseB_bilingualEquivalence": "completed",
+    "phaseC_independentMathQA": "completed",
+    "phaseD_sourceExceptionAdjudication": "completed",
+    "phaseE_diagramGuardValidation": "completed",
+    "phaseF_hintIntelligence": "completed",
+    "phaseG_controlledPublicPublication": "completed",
+    "phaseH_studentInterfaceIntegration": "completed",
+    "phaseI_qualityGates": "completed",
+    "phaseJ_mergeAndProductionDeploy": "ready_for_pr_and_deploy"
+  },
+  "humanTeacherEditorialReview": "pending_ongoing_human_review"
+}

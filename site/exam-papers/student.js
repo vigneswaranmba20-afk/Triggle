@@ -671,7 +671,8 @@ function questionPage(q, paper, chapter) {
       const hint = el('details', null, 'ep-details ep-hint');
       hint.append(el('summary', t.hint), el('p', prompt.hint[lang]));
       const solution = catalogue.practice.index.solutions[q.id];
-      lesson.append(el('p', t.g12.draft, 'ep-muted'), hint);
+      const isDraft = Boolean(resources.get('g12/manifest')?.draftPreview);
+      lesson.append(el('p', isDraft ? t.g12.draft : t.g12.verifiedNote, 'ep-muted'), hint);
       if (solution.conditional) lesson.append(el('p', t.g12.conditional, 'ep-muted'));
       lesson.append(...solutionPanel(solution));
     }

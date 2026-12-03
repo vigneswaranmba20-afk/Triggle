@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 250" role="img">
+<title>Axial cross-section of a cylinder inscribed in a right circular cone</title>
+<rect width="380" height="250" rx="10" fill="#fff"/>
+<rect x="112.67" y="152" width="154.66" height="62" fill="#e0eef7" stroke="#955022" stroke-width="2.4"/>
+<polygon points="190,28 74,214 306,214" fill="none" stroke="#145b98" stroke-width="2.8"/>
+<path d="M190 28V214" fill="none" stroke="#53647c" stroke-dasharray="5 4" stroke-width="1.5"/>
+<g fill="#213249" font-family="system-ui, sans-serif" font-size="14">
+<text x="197" y="100">b − h</text><text x="197" y="188">h</text>
+<text x="225" y="146">R</text><text x="244" y="232">a</text>
+<text x="275" y="188">R / a = (b − h) / b</text>
+</g></svg>

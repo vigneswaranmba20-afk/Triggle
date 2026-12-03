@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 235" role="img">
+<title>Two triangular areas between a line and the x-axis</title>
+<rect width="380" height="235" rx="10" fill="#fff"/>
+<polygon points="50,162 50,198 118,162" fill="#eddef0"/>
+<polygon points="118,162 322,54 322,162" fill="#e0eef7"/>
+<path d="M23 162H356m-6-4 6 4-6 4M254 213V22m-4 6 4-6 4 6" fill="none" stroke="#53647c" stroke-width="1.4"/>
+<path d="M50 162V198M322 54V162" fill="none" stroke="#53647c" stroke-dasharray="4 3" stroke-width="1.4"/>
+<path d="M50 198L322 54" fill="none" stroke="#145b98" stroke-width="3"/>
+<g fill="#213249" font-family="system-ui, sans-serif" font-size="15">
+<text x="352" y="183">x</text><text x="263" y="23">y</text>
+<text x="40" y="148">−3</text><text x="109" y="188">−2</text><text x="318" y="182">1</text>
+<text x="34" y="219">(−3, −3/2)</text><text x="280" y="40">(1, 9/2)</text>
+<text x="65" y="180">3/4</text><text x="269" y="131">27/4</text>
+</g></svg>

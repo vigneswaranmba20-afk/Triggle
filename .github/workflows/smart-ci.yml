@@ -359,8 +359,10 @@ jobs:
           python development/g12/test_ch12_ex12_2.py
           python development/g12/test_ch12_ex12_3.py
           python development/g12/audit_sources.py
+          python docs/exam-intelligence/v3-1/build_v31_evidence.py --check
           python docs/exam-intelligence/v3/build_catalogue.py --check
           python docs/exam-intelligence/v3/build_evidence.py --check
+          python docs/exam-intelligence/v3-1/test_v31_regression.py
           node site/tools/test_g12_exam_browser.cjs
           mkdir -p /tmp/samacheer-release/site /tmp/samacheer-release/dashboard /tmp/g12-screenshots
           cp -a site/. /tmp/samacheer-release/site/
