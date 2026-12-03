@@ -25,6 +25,8 @@ def verify():
     assert s.diff(F,t).subs(point)==2*s.atan(s.E)+3*s.E/(1+s.E**2)
     X,Y=p*t*t,p*p*t
     F=s.exp(X)*s.sin(Y)
+    assert s.expand(s.diff(F,p)-t*s.exp(X)*(t*s.sin(Y)+2*p*s.cos(Y)))==0
+    assert s.expand(s.diff(F,t)-p*s.exp(X)*(2*t*s.sin(Y)+p*s.cos(Y)))==0
     assert s.expand(s.diff(F,p).subs(point)-s.E*(s.sin(1)+2*s.cos(1)))==0
     assert s.expand(s.diff(F,t).subs(point)-s.E*(2*s.sin(1)+s.cos(1)))==0
     X,Y=p*s.exp(t),p*s.exp(-t)
@@ -39,6 +41,11 @@ def verify():
     rows=records()
     assert len(rows)==9 and {r['key'] for r in rows}==SOURCE['questions'].keys()
     assert all(r['pages']=={'en':84,'ta':88} and r['prompt']==SOURCE['questions'][r['key']]['prompt'] for r in rows)
+    answers={row['key']:row['answer']['math'] for row in rows}
+    assert answers['1'][0].startswith(r'\begin{aligned}u^{\prime}(t)') and answers['1'][1]==r'u^{\prime}(0)=1'
+    assert answers['5'][0].startswith(r'\begin{aligned}w^{\prime}(s)') and answers['5'][1]==r'w^{\prime}(0)=15'
+    assert [formula.split('=')[0] for formula in answers['7']]==['U_s','U_t','U_s(1,1)','U_t(1,1)']
+    assert [formula.split('=')[0] for formula in answers['9']]==['W_u','W_v','W_u(1/2,1)','W_v(1/2,1)']
     print('PASS nine bilingual chain-rule items, checked by direct symbolic composition.')
 
 
