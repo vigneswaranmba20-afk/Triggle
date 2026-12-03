@@ -47,8 +47,8 @@ def records():
             b(r'Set one vertex at the origin and call its adjacent side vectors «\mathbf u,\mathbf v». The diagonals have vectors «\mathbf u+\mathbf v» and «\mathbf v-\mathbf u».',
               r'ஒரு முனையை ஆதியாகக் கொண்டு அடுத்தடுத்த பக்க வெக்டர்களை «\mathbf u,\mathbf v» என்க. மூலைவிட்ட வெக்டர்கள் «\mathbf u+\mathbf v», «\mathbf v-\mathbf u».',
               r'(\mathbf u+\mathbf v)\cdot(\mathbf v-\mathbf u)',r'=|\mathbf v|^2-|\mathbf u|^2=0'),
-            b('The midpoint of either diagonal has the same position vector.',
-              'இரு மூலைவிட்டங்களின் நடுப்புள்ளிக்கும் ஒரே நிலைவெக்டர் கிடைக்கிறது.',
+            b('One diagonal joins the origin to the opposite vertex. The other joins the two adjacent vertices. Their midpoints have the same position vector.',
+              'ஒரு மூலைவிட்டம் ஆதியையும் எதிர் முனையையும் இணைக்கிறது. மற்றது இரு அடுத்தடுத்த முனைகளை இணைக்கிறது. அவற்றின் நடுப்புள்ளிகளுக்கு ஒரே நிலைவெக்டர் கிடைக்கிறது.',
               r'\dfrac{\mathbf 0+(\mathbf u+\mathbf v)}2=\dfrac{\mathbf u+\mathbf v}{2}'),
         ], [
             b('Equal sides give the zero scalar product, which gives the right angle. The midpoint identity comes from the parallelogram property and proves the diagonals bisect one another.',
@@ -78,8 +78,8 @@ def records():
         ], b('This gives the ordinary area of the simple planar quadrilateral.',
              'இதுவே தன்னைத்தானே வெட்டாத தள நாற்கரத்தின் பரப்பு.')),
         q('7', [
-            b(r'Let the common base vector be «\mathbf u». From one end of the base, let the vectors to the two opposite sides be «\mathbf v» and «\mathbf w». The endpoints are on a line parallel to «\mathbf u».',
-              r'பொது அடிப்பக்க வெக்டர் «\mathbf u» என்க. அதன் ஒரு முனையிலிருந்து எதிர்ப்பக்கங்களுக்குச் செல்லும் வெக்டர்களை «\mathbf v», «\mathbf w» என்க. அவற்றின் இறுதிப்புள்ளிகள் «\mathbf u»-க்கு இணையான கோட்டில் உள்ளன.',
+            b(r'Let the common base vector be «\mathbf u». From its starting vertex take the adjacent side vectors «\mathbf v» and «\mathbf w», one in each parallelogram. Their endpoints lie on the same line parallel to «\mathbf u».',
+              r'பொது அடிப்பக்க வெக்டர் «\mathbf u» என்க. அதன் தொடக்க முனையிலிருந்து ஒவ்வொரு இணைகரத்திலும் அடுத்துள்ள பக்க வெக்டர்களை முறையே «\mathbf v», «\mathbf w» என்க. அவற்றின் இறுதிப்புள்ளிகள் «\mathbf u»-க்கு இணையான ஒரே கோட்டில் உள்ளன.',
               r'\mathbf w=\mathbf v+\lambda\mathbf u',
               r'\mathbf u\times\mathbf w=\mathbf u\times\mathbf v'),
         ], [

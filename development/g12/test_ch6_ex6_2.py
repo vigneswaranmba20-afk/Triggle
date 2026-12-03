@@ -42,7 +42,7 @@ def verify():
 
     det=Matrix([[a,a,c],[1,0,1],[c,c,b]]).det()
     assert det==c*c-a*b and det.subs({a:1,b:1,c:-1})==0
-    assert rows[8]['answer']['math']==[r'c=\sqrt{ab}']
+    assert rows[8]['answer']['math']==[r'c^2=ab', r'c=\sqrt{ab}\quad(a,b,c\ge0)']
     first,second=symbols('first second',positive=True)
     u=Matrix([first,0,0])
     v=Matrix([second*cos(pi/6),second*sin(pi/6),0])

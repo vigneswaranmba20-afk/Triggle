@@ -100,8 +100,9 @@ def records():
         ], [
             b(r'The algebra proves «c^2=ab». For the usual geometric mean, require «a,b\geq0» and take the nonnegative root. Without these assumptions the signed value of «c» is not fixed, for example «a=b=1,c=-1» also gives coplanarity.',
               r'இயற்கணிதத்திலிருந்து «c^2=ab» கிடைக்கிறது. வழக்கமான பெருக்குச் சராசரிக்கு «a,b\geq0» வேண்டும்; குறையற்ற வர்க்கமூலத்தை எடுக்க வேண்டும். இந்த நிபந்தனைகள் இன்றி «c»-இன் குறியைத் தீர்மானிக்க முடியாது. எடுத்துக்காட்டாக «a=b=1,c=-1» என்றாலும் வெக்டர்கள் ஒரு தளத்தில் அமைகின்றன.'),
-        ], b('For nonnegative inputs and the nonnegative root, the geometric mean is',
-             'குறையற்ற உள்ளீடுகளுக்கும் குறையற்ற வர்க்கமூலத்திற்கும் பெருக்குச் சராசரி',r'c=\sqrt{ab}')),
+        ], b(r'Coplanarity gives the first relation. The geometric-mean conclusion requires «a,b\ge0» and «c\ge0».',
+             r'ஒரு தளத்தில் அமைவதால் முதல் தொடர்பு கிடைக்கிறது. பெருக்குச் சராசரி என்ற முடிவுக்கு «a,b\ge0», «c\ge0» தேவை.',
+             r'c^2=ab',r'c=\sqrt{ab}\quad(a,b,c\ge0)')),
         q('10', [
             b(r'The cross product of «\mathbf a» and «\mathbf b» is parallel or antiparallel to the unit vector «\mathbf c». Dotting with it keeps the magnitude, with possibly a minus sign.',
               r'«\mathbf a», «\mathbf b» ஆகியவற்றின் வெக்டர் பெருக்கல் அலகு வெக்டர் «\mathbf c»-க்கு இணையாகவோ எதிர்த்திசையிலோ அமையும். அதனுடன் திசையிலிப் பெருக்கல் செய்யும்போது எண்ணளவு மாறாது; குறி மாறலாம்.',

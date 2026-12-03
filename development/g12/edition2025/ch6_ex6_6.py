@@ -47,8 +47,8 @@ def records():
             b('Equal angles with the positive coordinate axes give equal components of the normal. Use the stated length.',
               'நேர்ம ஆய அச்சுகளுடன் சம கோணங்கள் ஏற்படுவதால் செங்குத்து வெக்டரின் கூறுகள் சமம். கொடுத்த நீளத்தைப் பயன்படுத்துக.',
               r'\mathbf n=(k,k,k)',r'\sqrt3\,|k|=3\sqrt3'),
-            b('The acute-angle choice takes the positive value. Any nonzero multiple gives the same normal direction for the plane.',
-              'குறுங்கோண நிபந்தனையால் நேர்ம மதிப்பு எடுக்கப்படுகிறது. செங்குத்து வெக்டரின் எந்தப் பூச்சியமற்ற மடங்கையும் தளச் சமன்பாட்டில் பயன்படுத்தலாம்.',
+            b('The English prompt specifies acute angles, which gives the positive components. The Tamil prompt specifies equal angles, which also allows the opposite normal. Either normal gives the same plane.',
+              'ஆங்கில வினாவில் குறுங்கோணங்கள் என்பதால் கூறுகள் மிகையெண்கள். தமிழ் வினாவில் சம கோணங்கள் என்பதால் எதிர்த்திசைச் செங்குத்தும் பொருந்தும். இரு செங்குத்து வெக்டர்களும் ஒரே தளத்தைத் தருகின்றன.',
               r'\mathbf n=(3,3,3)\parallel(1,1,1)'),
         ],[
             b(r'The opposite normal would give an equivalent equation. Substitute the given point into «x+y+z» to fix the constant at 2.',

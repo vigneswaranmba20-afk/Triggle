@@ -12,10 +12,10 @@ def records():
         q('1',[
             b(r'Read the given point vector as «\mathbf p=(4,3,-7)» and direction vector as «\mathbf d=(2,-6,7)».',
               r'கொடுத்த புள்ளியின் நிலைவெக்டர் «\mathbf p=(4,3,-7)». திசை வெக்டர் «\mathbf d=(2,-6,7)».',
-              r'\mathbf r-\mathbf p\parallel\mathbf d'),
+              r'\mathbf r-\mathbf p=t\mathbf d,\quad t\in\mathbb R'),
         ],[
-            b(r'The cross product vanishes exactly when the displacement from the given point is parallel to «\mathbf d», including zero displacement at the given point. Alternatively, equate the three coordinate ratios to one shared parameter.',
-              r'கொடுத்த புள்ளியிலிருந்து இடப்பெயர்ச்சி «\mathbf d»-க்கு இணையானால் வெக்டர் பெருக்கல் பூச்சியம். கொடுத்த புள்ளியிலேயே இடப்பெயர்ச்சி பூச்சியம். மாற்றாக, மூன்று ஆய விகிதங்களையும் ஒரே துணையலகிற்குச் சமப்படுத்தலாம்.'),
+            b(r'The cross product vanishes exactly when the displacement is a scalar multiple of the nonzero direction «\mathbf d». The zero multiple includes the given point. Alternatively, equate the three coordinate ratios to the same parameter.',
+              r'இடப்பெயர்ச்சி பூச்சியமற்ற «\mathbf d» திசை வெக்டரின் திசையிலி மடங்காக இருந்தால் மட்டுமே வெக்டர் பெருக்கல் பூச்சியம். பூச்சிய மடங்கு கொடுத்த புள்ளியைச் சேர்க்கிறது. மாற்றாக, மூன்று ஆய விகிதங்களையும் ஒரே துணையலகிற்குச் சமப்படுத்தலாம்.'),
         ],b('Vector form and Cartesian form.',
              'வெக்டர் வடிவமும் கார்டீசியன் வடிவமும்.',
              r'(\mathbf r-(4,3,-7))\times(2,-6,7)=\mathbf 0',

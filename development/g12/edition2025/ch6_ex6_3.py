@@ -76,9 +76,9 @@ def records():
               'ஒரே இடத்திலுள்ள ஆயங்களைப் பெருக்கி, குறியுடன் கூடிய மூன்று பெறுமானங்களையும் கூட்டுக. இது வெவ்வேறு இரு வெக்டர்களின் திசையிலிப் பெருக்கல் என்பதால் விடை எதிர்மமாக இருக்கலாம்.'),
         ],b('The value is −74.','மதிப்பு −74.')),
         q('6',[
-            b('Each cross product of two vectors in the common plane is perpendicular to that plane or zero.',
-              'ஒரே தளத்திலுள்ள இரு வெக்டர்களின் வெக்டர் பெருக்கல் அத்தளத்திற்குச் செங்குத்தாக இருக்கும் அல்லது பூச்சிய வெக்டராக இருக்கும்.',
-              r'\mathbf a\times\mathbf b\parallel\mathbf c\times\mathbf d'),
+            b(r'Let «\mathbf n» be a unit normal to the common plane. Each of the two cross products is a scalar multiple of this normal, including when a product is zero.',
+              r'பொதுத் தளத்திற்குச் செங்குத்தான அலகு வெக்டர் «\mathbf n» என்க. இரு வெக்டர் பெருக்கல்களும் இந்த அலகு வெக்டரின் திசையிலி மடங்குகள். பூச்சிய வெக்டரும் இதில் அடங்கும்.',
+              r'\mathbf a\times\mathbf b=\lambda\mathbf n',r'\mathbf c\times\mathbf d=\mu\mathbf n'),
         ],[
             b('If both normal vectors are nonzero, their angle is zero or a straight angle. Their cross product then vanishes. If either is zero, the cross product is also zero by bilinearity.',
               'இரு செங்குத்து வெக்டர்களும் பூச்சியமற்றவை எனில் அவற்றுக்கு இடையிலான கோணம் பூச்சியம் அல்லது 180 பாகை. எனவே அவற்றின் வெக்டர் பெருக்கல் பூச்சியம். ஏதேனும் ஒன்று பூச்சிய வெக்டராக இருந்தாலும் பெருக்கல் பூச்சியமே.'),
@@ -98,7 +98,7 @@ def records():
               r'\begin{aligned}&\left(\hat a\cdot\hat c-\dfrac12\right)\hat b\\&\quad-(\hat a\cdot\hat b)\hat c=\mathbf 0\end{aligned}'),
             b('The two directions are independent, so each coefficient vanishes.',
               'இரு திசை வெக்டர்களும் சார்பற்றவை. எனவே ஒவ்வொரு கெழுவும் பூச்சியம்.',
-              r'\hat a\cdot\hat c=\dfrac12'),
+              r'\hat a\cdot\hat c=\dfrac12',r'\hat a\cdot\hat b=0'),
         ],[
             b(r'The scalar product of unit vectors is the cosine of their included angle. The angle between vectors lies in «[0,\pi]», where exactly one angle has cosine one half.',
               r'அலகு வெக்டர்களின் திசையிலிப் பெருக்கல் அவற்றுக்கு இடையிலான கோணத்தின் கொசைன். வெக்டர்களுக்கு இடையிலான கோணம் «[0,\pi]»-இல் அமையும். அந்த இடைவெளியில் அரை எனும் கொசைன் மதிப்பு ஒரே கோணத்திற்கு மட்டுமே கிடைக்கும்.'),
