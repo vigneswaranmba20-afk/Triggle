@@ -193,7 +193,13 @@ def verify_ex2_6():
     x, y = sp.symbols('x y', real=True)
     z = x + I * y
     assert simplify(expand(Abs(z - 4 * I)**2 - Abs(z + 4 * I)**2)) == -16 * y and item(6, "1")['answer']['math'][0] == "y = 0"
-    item(6, "2")
+    circle = 2*x**2 + 2*y**2 + x - 2*y
+    denominator = (1 - y)**2 + x**2
+    imaginary_part = Im((2*z + 1)/(I*z + 1))
+    assert simplify(imaginary_part * denominator + circle) == 0
+    missing_point = {x: 0, y: 1}
+    assert circle.subs(missing_point) == denominator.subs(missing_point) == 0
+    assert item(6, "2")['answer']['math'][-1] == r"(x,y)\ne(0,1)"
     assert simplify(Re(I * z)**2 - y**2) == 0 and item(6, "3-i")['answer']['math'][0] == "y^2 = 3"
     assert simplify(Im((1 - I) * z + 1) - (y - x)) == 0 and item(6, "3-ii")['answer']['math'][0] == "x - y = 0"
     assert simplify(expand(Abs(z + I)**2 - Abs(z - 1)**2)) == 2 * x + 2 * y and item(6, "3-iii")['answer']['math'][0] == "x + y = 0"
