@@ -1,66 +1,81 @@
-# Project EUCLID V2 checkpoint
+# Project EUCLID V2
 
-The Grade 12 candidate reconciles 12 chapters, 92 exercises, 784 printed question numbers and 1,096 terminal records, including 250 multiple-choice records. All 1,096 are authored in English and Tamil, with prompt, quick working, extended working and answer fields. The 92 exercise counts match the authoring inventory and the release bundle. The maintained completion ledger records the current revision of every stable ID and preserves the earlier publication evidence.
+The audit covers all **1,096** terminal exercise records in the Grade 12 English and Tamil reader. It reconciles 12 chapters, 92 exercises, 784 printed question numbers and 250 multiple-choice records. The ledger records the exact candidate revision, source pages, derivation, Tamil meaning, figure needs and test evidence for each stable ID. The candidate has **154 corrected records**, **zero confirmed unresolved exercise defects**, **zero source-blocked records** and **zero unreviewed exercise records**. [Completion ledger](../completion-ledger.json) · [Release checkpoint](../checkpoint.json) · [Defect register](euclid-v2-defects.md)
 
-The base is `c818a61ae1862a421bd14251800b297e3ec3a8a9` (PR #544). The Grade 12 question bundle on the public custom domain matched the base build byte for byte. The earlier Cloudflare run deployed #544 and then failed its post-deploy reader check. PR #545 prepares the exact bilingual label check. Its full browser shard 0 and aggregate gate failed, so it was still open when EUCLID started from merged main. This candidate incorporates the smoke-test assertion from #545 for its own release verification. [PR #544](https://github.com/vigneswaranmba20-afk/Triggle/pull/544) · [Cloudflare run](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47065103101) · [PR #545](https://github.com/vigneswaranmba20-afk/Triggle/pull/545)
-
-## Review coverage
-
-| Measure | Count | Evidence |
-| --- | ---: | --- |
-| Terminal exercise records | 1,096 | Authored, generated and ledger IDs reconcile |
-| Exercises with paired terminal block records | 76 | All terminal stems in the exercise have English and Tamil fields in the dedicated fidelity record |
-| Exercises with other source-record coverage | 4 | Exercises 1.1–1.3 use earlier schemas, and 1.8 has a dedicated paired record for two questions |
-| Exercises without a dedicated exact-source file | 12 | Inventory and existing authoring still carry page locators. IDs are in the ledger |
-| Terminal records with fresh derivation and bilingual semantic review | 1,007 | All 112 Chapter 2, 55 Chapter 3, 81 Chapter 4, 93 Chapter 5, 102 Chapter 6, 125 Chapter 7, 94 Chapter 8, 75 Chapter 9, 107 Chapter 10, 86 Chapter 11 and 75 Chapter 12 records, plus two Chapter 1 records |
-| Corrected and locally rendered records | 148 | Subset of the 1,007 reviewed items |
-| Unresolved defects in the reviewed exercise records | 0 | Recorded textbook discrepancies retain their source wording and explanations |
-| Records blocked by source access | 0 | All four prescribed PDFs were available |
-| Terminal records awaiting substantive review | 89 | Explicit IDs in the checkpoint |
-| Concept pages | 19 | 10 matrix concepts and nine complex-number labs |
-| Concept pages with fresh mathematical and bilingual review | 19 | Matrix and complex-number labs, including controls and boundary states |
-| Additional workshop scenes | 9 | All nine matrix workshop scenes reviewed against the paired sources and exercised in Chromium |
-| Exercise records with an original figure | 24 | Figure files and associations in the generated release |
-| Figure associations with fresh math and visual checking | 24 | Each existing figure association now has geometry and mobile evidence in the ledger. Full question-level diagram dependency census is pending |
-
-The reader offers dedicated concept pages for Chapters 1 and 2. Full section coverage within those chapters still needs a topic-by-topic comparison. Chapters 3–12 have authored exercises with working, but the following prescribed topics have no dedicated reader concept page. Section numbers follow the authenticated English tables of contents, Volume I PDF pages 4–5 and Volume II PDF pages 3–4.
-
-| Chapter | Prescribed topics without a dedicated concept page |
-| --- | --- |
-| 3 | Vieta’s relations and transformed roots (§3.3), conjugate-root conditions (§3.4), polynomial models (§3.5), rational roots and Descartes’ rule (§§3.8–3.9) |
-| 4 | Inverse-function domains and ranges (§4.2), restricted trigonometric graphs (§§4.3–4.8), principal values and identities (§4.9) |
-| 5 | Circle and conic equations (§§5.2–5.4), parametric forms (§5.5), tangent and normal equations and applications (§§5.6–5.7) |
-| 6 | Scalar, vector and triple products (§§6.3–6.5), Jacobi and Lagrange identities (§6.6), lines, planes and reflection in 3D (§§6.7–6.9) |
-| 7 | Derivative as slope and rate (§7.2), mean value theorem, series and indeterminate forms (§§7.3–7.5), extrema, optimization, asymptotes and curve sketching (§§7.6–7.10) |
-| 8 | Linear approximations (§8.2), multivariable limits and continuity (§§8.3–8.4), partial derivatives and total differentials (§§8.5–8.6) |
-| 9 | Definite integrals and the fundamental theorems (§§9.2–9.3), Bernoulli, improper, reduction and gamma integrals (§§9.4–9.7), area and solids of revolution (§§9.8–9.9) |
-| 10 | Order, degree and classification (§§10.2–10.3), formation and solutions (§§10.4–10.5), first-order methods and applications (§§10.6–10.8) |
-| 11 | Random variables and their distributions (§§11.2–11.4), expectation and the binomial and Poisson distributions (§§11.5–11.6) |
-| 12 | Binary operations and their properties (§12.2), propositions, connectives, equivalence and truth tables (§12.3) |
+| Chapter | Reviewed | Corrected |
+| --- | ---: | ---: |
+| 1 Matrices and determinants | 91 | 8 |
+| 2 Complex numbers | 112 | 47 |
+| 3 Theory of equations | 55 | 6 |
+| 4 Inverse trigonometric functions | 81 | 13 |
+| 5 Two-dimensional analytical geometry | 93 | 10 |
+| 6 Vector algebra | 102 | 11 |
+| 7 Applications of differential calculus | 125 | 11 |
+| 8 Differentials and partial derivatives | 94 | 12 |
+| 9 Applications of integration | 75 | 7 |
+| 10 Ordinary differential equations | 107 | 10 |
+| 11 Probability distributions | 86 | 13 |
+| 12 Discrete mathematics | 75 | 6 |
+| **Total** | **1,096** | **154** |
 
 ## Textbook evidence and mathematics
 
-Authenticated Google Drive bytes for both 2025 English and Tamil volumes matched the recorded SHA-256 hashes. PDF page 2 in each book was visually checked for the 2025 revision. The PDF-enabled source audit matched all 184 exercise-heading locations and the selected paired answer keys it implements. Fresh item work compared the printed givens, formulas, instructions and relevant figures in both PDFs. The ledger identifies those pages and the printed key pages where checked. A distinct 2026–27 printing still needs a separate comparison. [Textbook manifest](../../../reference-library/2025-user-textbook-manifest.json)
+All four prescribed 2025 Google Drive PDFs matched the manifest’s SHA-256 hashes and page counts. Their page 2 imprints were visually checked. The source audit matched 184 exercise headings and selected answer keys in the extracted text. The per-record review compared both printed page images, including coefficients, wording, domains, units, notation and figures. Poppler produced Tamil font-extraction warnings, so page images were used to check mathematical meaning. A separate 2026–27 printing remains outside this comparison. [Textbook manifest](../../../reference-library/2025-user-textbook-manifest.json)
 
-The four types of evidence have different coverage.
+The 92 exercises reconcile with the generated question bundle. Seventy-six have dedicated paired terminal records. Exercises 1.1–1.3 use earlier source schemas, and Exercise 1.8 has dedicated paired evidence for two records. The remaining 12 exercises retain their existing authoring and PDF locators without a dedicated exact-source file. The mathematical and Tamil semantic review covers these exercises through the actual printed pages. Exact arithmetic, algebra and symbolic checks, independent row-operation replay, labelled geometry and exhaustive finite cases supplied the verification appropriate to each item. Read-only review passes supplemented implementation.
 
-- **Structural checks** cover the 92 exercises and 1,096 bilingual records, including stable ID uniqueness, authored/generated parity and page locators.
-- **PDF byte checks** match the four whole-file fingerprints and counts, exercise headings and selected answer keys via Poppler. Tamil font-extraction warnings occurred during the successful scan.
-- **Page-image review** covers the imprints and the PDF pages listed for each of the 1,007 reviewed exercise records and 19 concept pages. The nine workshop scenes have separate source and control evidence. Repeated instructions and punctuation can be normalized in the bilingual reader. Remaining verbatim-fidelity checks are identified in the ledger.
-- **Mathematics and Tamil meaning** were checked using exact arithmetic, symbolic derivatives, independent algebra, labelled figure relationships and exhaustive finite cases where appropriate. Read-only Codex passes supplemented the implementation review. Formal Tamil style and teacher editorial review remain pending.
+The paired source discrepancies include the two polynomials printed for Exercise 3.1 Q4, the empty conic locus identified as a circle in both 5.3 Q2 keys, the divergent integral whose symmetric principal value is printed in 9.3 Q2(ii), the constant solutions omitted from both 10.7 Q7 keys, and the distribution requested in Tamil and variance requested in English in 11.6 Q18. The defect register gives the before and after for each corrected batch. [Defect register](euclid-v2-defects.md)
 
-Key source exceptions were rechecked. Exercise 1.8 Q1 asks a conditional question, and Q22 has two solutions despite the single printed choice. Exercise 3.7 includes an English/Tamil coefficient discrepancy, a missing equality and a necessary condition printed as sufficient. Exercise 4.6 Q10 has two equivalent choices, though both printed keys give only choice 4. Exercise 5.3 Q2 is an empty real locus despite the circle label in both keys. Exercise 5.6 Q6 supplies lines that form a rectangle with unequal sides, although the English prompt calls it a square and asks for a radius in Tamil, with four point options. Exercise 7.5 Q4 has different approach directions that yield the same limit. Both Exercise 8.1 Q4(ii) keys give units to a relative error. Both Exercise 8.6 Q7 keys use total-derivative notation for a partial derivative. Exercise 8.8 Q9 prints an approximate request in English and a change request in Tamil. In Exercise 9.3 Q2(ii) the ordinary improper integral diverges, and both keys give the symmetric principal value. The Exercise 9.10 Q20 keyed value follows only from differentiation, which loses the contradictory endpoint constraint. In Exercise 11.6 Q18, the Tamil prompt asks for the transformed distribution and the English prompt asks for its variance. The reader presents both. The [defect register](euclid-v2-defects.md) records exercise findings. The [matrix review](euclid-v2-matrix-review.md) covers concept and workshop corrections.
+## Concepts and figures
 
-## Checks and release
+The review covers **19 existing concept pages** and **nine matrix workshop scenes**. The matrix pages map to §§1.1–1.5 and the complex-number labs map to §§2.1–2.8. The matrix material describes elementary column operations and the interactive activity performs row operations. The complex-number reader has separate labs on principal argument and on polar multiplication in the Euler-form section. Relevant controls, labels, formulas and boundary states were checked in both languages. [Matrix concepts and workshop](euclid-v2-matrix-review.md) · [Concept section inventory](../completion-ledger.json)
 
-The PDF-backed audit, the exact textbook fidelity Node test and the focused chapter mathematics checks passed locally. The baseline also passed 70 exercise test programs, 14 Grade 12 browser programs and `npm test`. The release candidate passed `npm test` during implementation, bilingual Chapter 2 and Chapter 9 route checks, the cache upgrade check and the strict EUCLID typography sweep of 2,230 language-specific routes before the final Argand-triangle addition. The first candidate passed 35 corrected routes at 320, 390, 412 and 1280 CSS pixels. The later checks covered the reviewed records in Chapters 2–12 at the same four widths and used 200% root text at 390 px. The tests used Chromium emulation. A hosted Chapter 10 check caught a wide domain-condition line at 320 px. The candidate splits the line, and the complete Chapter 10 browser test passes locally in both languages at 320, 390 and 412 px.
+The paired-page scan identified three printed question figures, eight terminal records with explicit sketch or plot requests and 13 additional exercise illustrations. All 24 reader associations point to original assets and passed geometry and render checks. The shared Argand triangle accounts for 23 unique assets across those 24 associations. The source-linked figures appear in Exercises 5.5 Q5 and Q6 and 9.9 Q5. Their dimensions, alternative text, reading order and mobile presentation were checked. [Figure census and stable IDs](../completion-ledger.json)
 
-Representative candidate screenshots show the Argand and frustum figures, corrected partial-derivative notation the distinction between improper integral and principal value, the recovered constant ODE solutions, the Bernoulli distribution and the logical dual in both languages. [Argand English](euclid-v2-screenshots/argand-en-390.png) · [Argand Tamil](euclid-v2-screenshots/argand-ta-390.png) · [Frustum English](euclid-v2-screenshots/frustum-en-390.png) · [Frustum Tamil](euclid-v2-screenshots/frustum-ta-390.png) · [Chain rule English](euclid-v2-screenshots/partial-chain-rule-en-390.png) · [Chain rule Tamil](euclid-v2-screenshots/partial-chain-rule-ta-390.png) · [Principal value English](euclid-v2-screenshots/principal-value-en-390.png) · [Principal value Tamil](euclid-v2-screenshots/principal-value-ta-390.png) · [ODE solutions English](euclid-v2-screenshots/ode-constant-branches-en-390.png) · [ODE solutions Tamil](euclid-v2-screenshots/ode-constant-branches-ta-390.png) · [Bernoulli English](euclid-v2-screenshots/bernoulli-distribution-en-390.png) · [Bernoulli Tamil](euclid-v2-screenshots/bernoulli-distribution-ta-390.png) · [Dual English](euclid-v2-screenshots/logical-dual-en-390.png) · [Dual Tamil](euclid-v2-screenshots/logical-dual-ta-390.png)
+Chapters 3–12 have exercise working and lack dedicated concept pages. The cited sections identify their textbook topics.
 
-Cloudflare published the first candidate from PR #546 as commit `a873a43acb03096ca4f0f733cdece25736b6b676`, reader revision `aff61232283d391b`. Both public hosts returned exactly the candidate question bundle and reported `PUBLIC`. Chromium verified the corrected Argand and frustum figures in English and Tamil, the corrected ODE and probability routes, offline reload, the retained Tamil preference and open explanation, and Grade 9 and 10 navigation. PRs #549–#552 cover Chapters 4–7. Their required checks passed and the four commits merged in order. The resulting main commit `f5d5ece36c5c53086432828cbef06684dcd4d81e` is running the consolidated release checks. PRs #553–#556 cover Chapters 8–11. All 75 Chapter 12 records have passed the local mathematics, PDF and bilingual browser checks. [PR #546](https://github.com/vigneswaranmba20-afk/Triggle/pull/546) · [PR #547](https://github.com/vigneswaranmba20-afk/Triggle/pull/547) · [PR #548](https://github.com/vigneswaranmba20-afk/Triggle/pull/548) · [PR #549](https://github.com/vigneswaranmba20-afk/Triggle/pull/549) · [PR #550](https://github.com/vigneswaranmba20-afk/Triggle/pull/550) · [PR #551](https://github.com/vigneswaranmba20-afk/Triggle/pull/551) · [PR #552](https://github.com/vigneswaranmba20-afk/Triggle/pull/552) · [PR #553](https://github.com/vigneswaranmba20-afk/Triggle/pull/553) · [PR #554](https://github.com/vigneswaranmba20-afk/Triggle/pull/554) · [PR #555](https://github.com/vigneswaranmba20-afk/Triggle/pull/555) · [PR #556](https://github.com/vigneswaranmba20-afk/Triggle/pull/556) · [Chapters 4–7 main checks](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47097944864) · [Main quality run](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47081305542) · [Cloudflare run](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47085430977) · [Public reader](https://samacheermaths.in/site/g12-preview/) · [Argand route](https://samacheermaths.in/site/g12-preview/#g12-ch2-ex2.2-q2-i) · [Frustum route](https://samacheermaths.in/site/g12-preview/#g12-ch9-ex9.9-q5)
+| Chapter | Textbook topics without dedicated concept pages |
+| --- | --- |
+| 3 | Polynomial basics, root and coefficient relations, transformed roots, polynomial models, methods for equations with and without additional data, and Descartes’ rule (§§3.2–3.9) |
+| 4 | Inverse-function domains and ranges, restricted trigonometric functions, principal values and identities (§§4.2–4.10) |
+| 5 | Circles, conics and their sections, parametric forms, tangents, normals and applications (§§5.2–5.7) |
+| 6 | Vector geometry, scalar and vector products, triple products, Jacobi and Lagrange identities, lines, planes, projections and intersections (§§6.2–6.10) |
+| 7 | Derivative meaning, mean value theorem, series, indeterminate forms, derivative applications, optimization, symmetry, asymptotes and curve sketching (§§7.2–7.10) |
+| 8 | Linear approximation, differentials, functions of several variables, limits and continuity, partial derivatives, the chain rule and Euler’s theorem (§§8.2–8.6) |
+| 9 | Definite integrals and fundamental theorems, Bernoulli’s formula, improper and reduction integrals, the gamma integral, area and volumes of revolution (§§9.2–9.9) |
+| 10 | Order and degree, classification, formation, solution methods, linear equations and applications (§§10.2–10.8) |
+| 11 | Random variables, discrete and continuous distributions, expectation and the prescribed theoretical distributions (§§11.2–11.6) |
+| 12 | Binary operations and their properties, propositions, connectives, equivalence and truth tables (§§12.2–12.3) |
 
-PR #547 completed Chapter 2 and published from `db92399e342cafbfbb3a2397e4bde2bffdfaea5a` as reader revision `a4d439c14c902203`. Both hosts reported `PUBLIC` and returned the exact bundle with SHA-256 `0b33668c5d32c0770d6d292e25ffb698933bc1ea1c58bf051ea7c0a348f7057d`. A returning Chromium profile initially reopened the old shell offline. After another normal online refresh and worker activation, the same profile passed offline reload, retained the Tamil preference and open explanation, and exercised the corrected routes and Grades 9 and 10 navigation on both hosts. [Chapter 2 Cloudflare run](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47091752721) · [Custom domain](https://samacheermaths.in/site/g12-preview/#g12-ch2-ex2.8-q4-iii) · [Direct Cloudflare host](https://triggle-direct.pages.dev/site/g12-preview/#g12-ch2-ex2.8-q4-iii)
+## Candidate checks
 
-PR #548 completed Chapter 3 and published from `184c6b76dfe8046c1930ea097e2f588eba646855` as reader revision `7cb6e168a5d8657b`. Both hosts reported `PUBLIC` and returned the exact SHA-256 `1ca0c315699011226c3bc268438f94a92dbd5a3b500e8580707cffbe1c399888` question bundle. The returning profile initially saw the previous offline reader during the transition. Rechecks in the same profile passed on both hosts once the update settled, including Tamil preference and open explanation across reload, the corrected polynomial in both languages, figures and Grade 9 and 10 navigation. [Chapter 3 main quality run](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47092666820) · [Chapter 3 Cloudflare run](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47096948555) · [Custom domain](https://samacheermaths.in/site/g12-preview/#g12-ch3-ex3.1-q4) · [Direct Cloudflare host](https://triggle-direct.pages.dev/site/g12-preview/#g12-ch3-ex3.1-q4)
+The exact reviewed question bundle has SHA-256 `ba572c13d442ad4e6d3bda96bc2a826a4e02110be6092a27c2d3441cbc37516a` and reader revision `50a6fffc7d644c96`. The PDF-backed audit, exact textbook-fidelity check, Chapter 1 display-bound check for 91 answers, chapter mathematics programs, `npm test`, Grade 12 workshop and two-revision cache checks passed. Chromium emulation exercised changed routes in both languages at 320, 390, 412 and 1280 CSS pixels and used 200% text size at 390 px. The hosted workflow runs the required Chromium, WebKit, Firestore and published-integrity gates of record.
 
-Resume from the [checkpoint](../checkpoint.json) and [completion ledger](../completion-ledger.json), starting with Chapter 1 matrix exercises and the topic and diagram inventories. The Tamil Intelligence mission can reuse the 1,007 recorded semantic passes and should continue grammar and explanatory polish against the same source revisions.
+Representative 390 px captures show the checked changes in both languages.
+
+| Example | English | Tamil |
+| --- | --- | --- |
+| Argand construction | [English](euclid-v2-screenshots/argand-en-390.png) | [Tamil](euclid-v2-screenshots/argand-ta-390.png) |
+| Frustum dimensions in the question | [English](euclid-v2-screenshots/frustum-en-390.png) | [Tamil](euclid-v2-screenshots/frustum-ta-390.png) |
+| Chain rule and partial notation | [English](euclid-v2-screenshots/partial-chain-rule-en-390.png) | [Tamil](euclid-v2-screenshots/partial-chain-rule-ta-390.png) |
+| Improper integral and principal value | [English](euclid-v2-screenshots/principal-value-en-390.png) | [Tamil](euclid-v2-screenshots/principal-value-ta-390.png) |
+| Constant differential-equation solutions | [English](euclid-v2-screenshots/ode-constant-branches-en-390.png) | [Tamil](euclid-v2-screenshots/ode-constant-branches-ta-390.png) |
+| Bernoulli distribution and variance | [English](euclid-v2-screenshots/bernoulli-distribution-en-390.png) | [Tamil](euclid-v2-screenshots/bernoulli-distribution-ta-390.png) |
+| Logical dual | [English](euclid-v2-screenshots/logical-dual-en-390.png) | [Tamil](euclid-v2-screenshots/logical-dual-ta-390.png) |
+| Matrix identity domain | [English](euclid-v2-screenshots/matrix-domain-en-390.png) | [Tamil](euclid-v2-screenshots/matrix-domain-ta-390.png) |
+
+## Release record
+
+The starting main commit was `c818a61ae1862a421bd14251800b297e3ec3a8a9`. PR #546 brought the bilingual live-reader label check into the audited release after the earlier verification-only PR #545 failed a required browser shard. The maintained Cloudflare workflow verifies the exact merged artifact before mirroring. [Starting release](https://github.com/vigneswaranmba20-afk/Triggle/pull/544) · [Verification-only PR](https://github.com/vigneswaranmba20-afk/Triggle/pull/545)
+
+| Batch | Production record |
+| --- | --- |
+| [#546](https://github.com/vigneswaranmba20-afk/Triggle/pull/546) | `a873a43acb03096ca4f0f733cdece25736b6b676`, reader `aff61232283d391b`. Both hosts returned the exact public bundle. Corrected figures, bilingual routes, offline updates and shared navigation passed. [Cloudflare run](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47085430977) |
+| [#547](https://github.com/vigneswaranmba20-afk/Triggle/pull/547) | `db92399e342cafbfbb3a2397e4bde2bffdfaea5a`, reader `a4d439c14c902203`. Both hosts returned the exact public bundle. The returning profile initially opened its previous shell and passed after normal refresh and activation. [Cloudflare run](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47091752721) |
+| [#548](https://github.com/vigneswaranmba20-afk/Triggle/pull/548) | `184c6b76dfe8046c1930ea097e2f588eba646855`, reader `7cb6e168a5d8657b`. Both hosts returned the exact public bundle. A repeat check after the worker update settled verified both polynomial prompts, figures, retained Tamil and open explanation, offline reload and Grades 9 and 10 navigation. [Cloudflare run](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47096948555) |
+| Chapters 4–7 | [#549](https://github.com/vigneswaranmba20-afk/Triggle/pull/549) · [#550](https://github.com/vigneswaranmba20-afk/Triggle/pull/550) · [#551](https://github.com/vigneswaranmba20-afk/Triggle/pull/551) · [#552](https://github.com/vigneswaranmba20-afk/Triggle/pull/552) passed their review gates and merged as a cumulative main tree at `f5d5ece36c5c53086432828cbef06684dcd4d81e`. The consolidated release check is in progress. [Main workflow](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47097944864) |
+| Chapters 8–12 and final Chapter 1 audit | [#553](https://github.com/vigneswaranmba20-afk/Triggle/pull/553) · [#554](https://github.com/vigneswaranmba20-afk/Triggle/pull/554) · [#555](https://github.com/vigneswaranmba20-afk/Triggle/pull/555) · [#556](https://github.com/vigneswaranmba20-afk/Triggle/pull/556) · [#557](https://github.com/vigneswaranmba20-afk/Triggle/pull/557) and the final candidate follow the existing merge and publication gates. |
+
+The correction batches update the [Grade 12 authoring modules](../../../../development/g12/edition2025), selected [textbook fidelity records](../../../../site/data/textbook-fidelity), the original figure assets, focused checks and the [project status data](../../../../site/data/project-status.json). Representative live routes are the [Chapter 3 equation](https://samacheermaths.in/site/g12-preview/#g12-ch3-ex3.1-q4), [Argand construction](https://samacheermaths.in/site/g12-preview/#g12-ch2-ex2.2-q2-i) and [frustum](https://triggle-direct.pages.dev/site/g12-preview/#g12-ch9-ex9.9-q5).
+
+The Tamil Intelligence mission can reuse the 1,096 semantic dispositions and their exact source and content revisions. Formal Tamil wording, grammar and teacher editorial review remain pending.

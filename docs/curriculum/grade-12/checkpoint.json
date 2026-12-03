@@ -2143,9 +2143,7 @@
       "g12-ch12-ex12.3-q17",
       "g12-ch12-ex12.3-q18",
       "g12-ch12-ex12.3-q19",
-      "g12-ch12-ex12.3-q20"
-    ],
-    "pendingIds": [
+      "g12-ch12-ex12.3-q20",
       "g12-ch1-ex1.1-q1-i",
       "g12-ch1-ex1.1-q1-ii",
       "g12-ch1-ex1.1-q1-iii",
@@ -2236,6 +2234,7 @@
       "g12-ch1-ex1.8-q24",
       "g12-ch1-ex1.8-q25"
     ],
+    "pendingIds": [],
     "correctedIds": [
       "g12-ch1-ex1.8-q1",
       "g12-ch1-ex1.8-q22",
@@ -2384,15 +2383,20 @@
       "g12-ch12-ex12.2-q4-ii",
       "g12-ch12-ex12.2-q4-iii",
       "g12-ch12-ex12.2-q4-v",
-      "g12-ch12-ex12.3-q17"
+      "g12-ch12-ex12.3-q17",
+      "g12-ch1-ex1.1-q11",
+      "g12-ch1-ex1.6-q1-ii",
+      "g12-ch1-ex1.7-q1-i",
+      "g12-ch1-ex1.7-q3",
+      "g12-ch1-ex1.8-q9",
+      "g12-ch1-ex1.8-q25"
     ],
     "blockers": [
-      "PRs #546–#548 are live and verified on both production hosts. Chapters 4–7 are merged as f5d5ece36c5c53086432828cbef06684dcd4d81e and in consolidated main release checks. PRs #553–#556 are in hosted review or release sequencing. All Chapter 12 exercise records have passed local checks.",
-      "The preceding verification-only PR #545 was blocked by full browser shard 0."
+      "PRs #546–#548 are live and verified on both production hosts. Chapters 4–7 are merged as f5d5ece36c5c53086432828cbef06684dcd4d81e and in consolidated main release checks. PRs #553–#557 and the final matrix candidate are in hosted review or release sequencing. All 1,096 exercise records have substantive dispositions."
     ],
     "nextBatch": [
-      "Complete Chapter 1 matrix exercises and the section-level concept and figure inventory. Chapters 2–12 have substantive reviews for every exercise.",
-      "Check diagram dependencies in unreviewed geometry and calculus exercises.",
+      "Complete the hosted release gate and verify the exact merged release at both public hosts. All 1,096 exercise records have substantive dispositions.",
+      "Use the figure inventory and per-ID evidence to verify representative released routes, including returning-client behavior.",
       "Continue the Tamil Intelligence mission with the meaning-reviewed IDs and retain pending style/editorial status."
     ]
   }
