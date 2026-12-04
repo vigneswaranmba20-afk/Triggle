@@ -30,6 +30,7 @@ def verify(source):
     assert sum(row['main'] for row in exercises) == 784
     assert sum(row['mcq'] for row in exercises) == 250
     printed_keys = {}
+    complex_keys = {}
     if source:
         for book in (b for b in manifest['books'] if b['grade'] == 12):
             lang, vol = book['medium'], book['volume']
@@ -48,6 +49,14 @@ def verify(source):
                 values=[int(k) for k in re.findall(r'\(([1-4])\)',key_table)[:25]]
                 assert len(values)==25
                 printed_keys[lang]=values
+                complex_key_page = 292 if lang == 'en' else 320
+                complex_key = re.split(r'(?:Exercise|பயிற்சி)\s*2\.9', pages[complex_key_page-1], flags=re.I)[1]
+                complex_keys[lang] = [int(choice) for choice in re.findall(r'\(([1-4])\)', complex_key)[:25]]
+                assert len(complex_keys[lang]) == 25
+                polynomial_reference = EX37['printedAnswerKey']
+                polynomial_key_page = polynomial_reference[lang+'PdfPage']
+                polynomial_key = re.split(r'(?:Exercise|பயிற்சி)\s*3\.7', pages[polynomial_key_page-1], flags=re.I)[1]
+                assert [int(choice) for choice in re.findall(r'\(([1-4])\)', polynomial_key)[:10]] == polynomial_reference['choices']
                 ch4_key_page = 295 if lang == 'en' else 323
                 ch4_key = re.split(r'(?:Exercise|பயிற்சி)\s*4\.6', pages[ch4_key_page-1], flags=re.I)[1]
                 assert [int(choice) for choice in re.findall(r'\(([1-4])\)', ch4_key)[:20]] == EX46['printedAnswerKey']
@@ -85,7 +94,15 @@ def verify(source):
         for q,key in zip(mcqs,printed_keys['en'],strict=True):
             if q['key']=='22':assert key==4 and q['correct']==[2,4]
             else:assert q['correct']==[key],q['id']
-        print('PASS paired printed answer keys for Exercises 1.8, 4.6, 5.6, 6.10, 7.10, 8.8, 9.10, 10.9, 11.6 and 12.3.')
+        assert complex_keys['en'] == complex_keys['ta']
+        complex_mcqs = [q for q in rows if q['exercise'] == '2.9']
+        for q, key in zip(complex_mcqs, complex_keys['en'], strict=True):
+            assert q['correct'] == [key], q['id']
+            if q['key'] == '8':
+                assert key == 1 and q['correctByLanguage']['ta'] == [3]
+            else:
+                assert q.get('correctByLanguage', {}).get('ta', q['correct']) == [key], q['id']
+        print('PASS paired printed answer keys for all 12 objective exercises; Exercise 2.9 Q8 retains its Tamil mathematical correction.')
     grouped = Counter(q['exercise'] for q in rows)
     assert grouped == {e['exercise']:e['terminal'] for e in exercises if 'terminal' in e}
     assert len({q['id'] for q in rows}) == len(rows)

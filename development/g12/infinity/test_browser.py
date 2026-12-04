@@ -124,7 +124,7 @@ def check(url, screenshots, axe=None):
                         check_accessibility(route)
                         page.screenshot(path=screenshots / f"practice-{chapter}-{lang}-390.png", full_page=True)
                     if width == 390:
-                        start = page.locator('form button[type="submit"]')
+                        start = page.locator('form:has(.infinity-form) button[type="submit"]')
                         if start.count():
                             page.locator('.infinity-form select').first.select_option('original')
                             start.tap()

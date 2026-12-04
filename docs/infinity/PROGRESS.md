@@ -1,6 +1,6 @@
 # Project Infinity V1.1 checkpoint
 
-The base is Triggle `main` at `30c9dcf7de8af6f41248450512a32a6f815de4e0`. The isolated branch is `codex/project-infinity-v1-1`. The first implementation checkpoint is `bb3e634`. Run `git log -3 --oneline` on the branch to identify the evidence and verification commits applied after it.
+The base is Triggle `main` at `30c9dcf7de8af6f41248450512a32a6f815de4e0`. The isolated branch is `codex/project-infinity-v1-1`. The first implementation checkpoint is `bb3e634` and the review submission is [draft PR #567](https://github.com/vigneswaranmba20-afk/Triggle/pull/567). Run `git log -3 --oneline` on the branch to identify the evidence and verification commits applied after it.
 
 | Wave | State |
 | --- | --- |

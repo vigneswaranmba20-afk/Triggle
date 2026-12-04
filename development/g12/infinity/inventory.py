@@ -31,6 +31,12 @@ LEGACY_NAVIGATION = {
     "originalPractice": "practice/",
     "concept": "concept/",
 }
+PRINTED_KEY_PDF = {
+    "1.8": (291, 319), "2.9": (292, 320), "3.7": (293, 321),
+    "4.6": (295, 323), "5.6": (297, 325), "6.10": (299, 327),
+    "7.10": (260, 277), "8.8": (261, 278), "9.10": (262, 278),
+    "10.9": (263, 280), "11.6": (266, 282), "12.3": (268, 284),
+}
 
 
 def write_json(name, data):
@@ -117,6 +123,8 @@ def main():
         "originalCount": len(items),
         "originalOptionCount": sum(len(item["options"]) for item in items),
         "chapterPracticeCount": len({row["chapter"] for row in mcqs}),
+        "objectiveExerciseKeyPdf": {exercise: dict(zip(("en", "ta"), pages, strict=True))
+                                    for exercise, pages in PRINTED_KEY_PDF.items()},
         "routes": LEGACY_NAVIGATION,
         "textbook": mcqs,
         "original": [{"id": item["id"], "chapter": item["chapter"], "concept": item["concept"],

@@ -6,7 +6,7 @@ This ranking is for the reviewed learning targets below. Keep production on hold
 
 | Record | Language | Coverage and availability | Captions and transcript |
 | --- | --- | --- | --- |
-| `triggle-c12-ex4-1-q1-ii-gemini-en`, linked to legacy `c12-4-4-1-2` | English | “All angles where sin x = −1,” 170.17 s, marked ready in the media manifest. R2 returned HTTP 206 with MP4 content. Local fallback hash and WebM checks passed. The maintained Grade 12 reader does not expose that legacy video ID. | Manifest records no Tamil subtitles. No separate English caption or transcript entry was found. |
+| `triggle-c12-ex4-1-q1-ii-gemini-en`, linked to legacy `c12-4-4-1-2` | English | “All angles where sin x = −1,” 170.17 s, marked ready in the media manifest. R2 returned HTTP 206 with MP4 content. Chromium played the 720 px source and reported 170.17 s. Local fallback hash and WebM checks passed. The maintained Grade 12 reader does not expose that legacy video ID. | Manifest records no Tamil subtitles. No separate English caption or transcript entry was found. |
 | Maintained Grade 12 reader concept inventory | English and Tamil | No video-tagged concept route was found in the reader. The legacy sine asset remains the only Grade 12 lesson in the repository’s video manifest. | Existing asset and caption status appear above. |
 
 The legacy sine video covers a trigonometric equation. It partly overlaps the branch lesson at the sine endpoint, but the review includes a reflection and principal range activity. A new inverse-trig video provides less incremental value than the two cases below. [Existing media manifest](../../site/data/video-lessons.json)
