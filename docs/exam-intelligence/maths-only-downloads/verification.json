@@ -1,0 +1,1071 @@
+{
+  "verifiedAt": "2026-12-04",
+  "scope": "Class 10 and Class 12 Mathematics-only exam downloads, 2022–2026",
+  "authorization": "Owner requested extraction of Mathematics pages and replacement of student downloads for both grades.",
+  "method": "Retained unmodified original PDF pages. Visually reviewed every Maths page and neighboring section boundaries; matched output render, text, page dimensions and hashes to original sources.",
+  "paperCount": 10,
+  "pageCount": 122,
+  "totalBytes": 2706790,
+  "bookletNote": "The 2022 Class 12 extract retains the complete Type A Maths paper represented by the catalogue. Its next source page begins a separate Type B Maths booklet.",
+  "papers": [
+    {
+      "id": "tn-dge-g10-2026-mar-maths",
+      "grade": 10,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf",
+      "sourceSha256": "2d16464b2bb8b360c704936dfbd46131ba9c7fcbe93f203435c473cfee86b754",
+      "sourcePages": {
+        "start": 77,
+        "end": 87
+      },
+      "pdf": {
+        "relativePath": "pdfs/tn-g10-2026-mar-maths.pdf",
+        "fileSizeBytes": 145925,
+        "sha256": "5227c64d3b71f5e412c07495863f2efc779590774876746bee0644ab89d7a399",
+        "pageCount": 11
+      },
+      "questionNumbers": "1–44, including alternatives",
+      "pageChecks": [
+        {
+          "sourcePage": 77,
+          "extractPage": 1,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 78,
+          "extractPage": 2,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 79,
+          "extractPage": 3,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 80,
+          "extractPage": 4,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 81,
+          "extractPage": 5,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 82,
+          "extractPage": 6,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 83,
+          "extractPage": 7,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 84,
+          "extractPage": 8,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 85,
+          "extractPage": 9,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 86,
+          "extractPage": 10,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 87,
+          "extractPage": 11,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        }
+      ],
+      "visualReview": "All 11 Maths pages inspected. Adjacent source page 76 is English; page 88 is a separator; page 89 starts Science. Q44 has both graph alternatives and end marker. No printed diagrams omitted."
+    },
+    {
+      "id": "tn-dge-g10-2025-mar-maths",
+      "grade": 10,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_10_QUESTION_PAPER.pdf",
+      "sourceSha256": "efdb418d36cb124a4ce4e28c58238fffb39a5451303c3ac36e3ef429a8621384",
+      "sourcePages": {
+        "start": 83,
+        "end": 93
+      },
+      "pdf": {
+        "relativePath": "pdfs/tn-g10-2025-mar-maths.pdf",
+        "fileSizeBytes": 207618,
+        "sha256": "4333d396d150dfcedf09e46f2329c8df4d58a316ca9acc3bdfaf00221ba1114c",
+        "pageCount": 11
+      },
+      "questionNumbers": "1–44, including alternatives",
+      "pageChecks": [
+        {
+          "sourcePage": 83,
+          "extractPage": 1,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 84,
+          "extractPage": 2,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 85,
+          "extractPage": 3,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 86,
+          "extractPage": 4,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 87,
+          "extractPage": 5,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 88,
+          "extractPage": 6,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 89,
+          "extractPage": 7,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 90,
+          "extractPage": 8,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 91,
+          "extractPage": 9,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 92,
+          "extractPage": 10,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 93,
+          "extractPage": 11,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        }
+      ],
+      "visualReview": "All 11 Maths pages inspected. Adjacent source page 82 is English; page 94 is a separator; page 95 starts Science. Q20 Tamil and English geometry diagrams and Q26 tables are intact. Q43 and Q44 include both alternatives, all Q44(b) subparts and end marker."
+    },
+    {
+      "id": "tn-dge-g10-2024-mar-maths",
+      "grade": 10,
+      "sourceUrl": "https://tnegadge.s3.amazonaws.com/notification/questbank/1713432060.pdf",
+      "sourceSha256": "c2680b512807e159d8b612fe07e4eb323fe82756531f8598c02512a3e7bf2767",
+      "sourcePages": {
+        "start": 17,
+        "end": 27
+      },
+      "pdf": {
+        "relativePath": "pdfs/tn-g10-2024-mar-maths.pdf",
+        "fileSizeBytes": 143032,
+        "sha256": "b83648cc8aaccd08a33bec2c947a709665d5c4ce5596b4b2211f6e0d2479f4db",
+        "pageCount": 11
+      },
+      "questionNumbers": "1–44, including alternatives",
+      "pageChecks": [
+        {
+          "sourcePage": 17,
+          "extractPage": 1,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 18,
+          "extractPage": 2,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 19,
+          "extractPage": 3,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 20,
+          "extractPage": 4,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 21,
+          "extractPage": 5,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 22,
+          "extractPage": 6,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 23,
+          "extractPage": 7,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 24,
+          "extractPage": 8,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 25,
+          "extractPage": 9,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 26,
+          "extractPage": 10,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 27,
+          "extractPage": 11,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        }
+      ],
+      "visualReview": "All 11 Maths pages inspected. Adjacent source page 16 is English; page 28 is a separator; page 29 starts Science. Q43 alternatives and Q44 graph alternatives with all subparts are intact through end marker."
+    },
+    {
+      "id": "tn-dge-g10-2023-mar-maths",
+      "grade": 10,
+      "sourceUrl": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2023_Mar_SSLC.pdf",
+      "sourceSha256": "4b024b4335889cbba4f4787230aaae1c76d28ae8948b4770539d515c58e0e65c",
+      "sourcePages": {
+        "start": 17,
+        "end": 28
+      },
+      "pdf": {
+        "relativePath": "pdfs/tn-g10-2023-mar-maths.pdf",
+        "fileSizeBytes": 228770,
+        "sha256": "6e4f717467717d7508ab6c1b2eba537c43fce1e7a66d309080331c0debc796d1",
+        "pageCount": 12
+      },
+      "questionNumbers": "1–44, including alternatives",
+      "pageChecks": [
+        {
+          "sourcePage": 17,
+          "extractPage": 1,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 18,
+          "extractPage": 2,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 19,
+          "extractPage": 3,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 20,
+          "extractPage": 4,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 21,
+          "extractPage": 5,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 22,
+          "extractPage": 6,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 23,
+          "extractPage": 7,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 24,
+          "extractPage": 8,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 25,
+          "extractPage": 9,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 26,
+          "extractPage": 10,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 27,
+          "extractPage": 11,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 28,
+          "extractPage": 12,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        }
+      ],
+      "visualReview": "All 12 Maths pages inspected. Adjacent source page 16 is English and page 29 starts Science. Both Q20 diagrams and both language tables in Q44(a) are intact. Final page contains Q43 and Q44 with alternatives and end marker."
+    },
+    {
+      "id": "tn-dge-g10-2022-may-maths",
+      "grade": 10,
+      "sourceUrl": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2022_May_SSLC.pdf",
+      "sourceSha256": "e4fc3ce6ef6c0dbc05190bf85dab0e287f4a21ccdb5a7729e02328b1f3f73ede",
+      "sourcePages": {
+        "start": 81,
+        "end": 91
+      },
+      "pdf": {
+        "relativePath": "pdfs/tn-g10-2022-may-maths.pdf",
+        "fileSizeBytes": 182746,
+        "sha256": "3abbde0381b4cdce000b85c718b93261368807cca1e54151dc0f0fb0e65eb4b9",
+        "pageCount": 11
+      },
+      "questionNumbers": "1–44, including alternatives",
+      "pageChecks": [
+        {
+          "sourcePage": 81,
+          "extractPage": 1,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 82,
+          "extractPage": 2,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 83,
+          "extractPage": 3,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 84,
+          "extractPage": 4,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 85,
+          "extractPage": 5,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 86,
+          "extractPage": 6,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 87,
+          "extractPage": 7,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 88,
+          "extractPage": 8,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 89,
+          "extractPage": 9,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 90,
+          "extractPage": 10,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        },
+        {
+          "sourcePage": 91,
+          "extractPage": 11,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "sizeAndRotationIdentical": true
+        }
+      ],
+      "visualReview": "All 11 Maths pages inspected. Adjacent source page 80 is English; page 92 is a separator. Printed header declares 11 pages. Q16 arrow diagrams and Q20 geometry diagrams in both languages are intact. Final page has Q43 and Q44 with both alternatives and end marker."
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths",
+      "grade": 12,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/HSE2_2026_Q.pdf",
+      "sourceSha256": "2c2b4fe99e4933f058ad7de3c8ad046cc44e79cbc5d4578b1520737a715176a8",
+      "sourcePages": {
+        "start": 82,
+        "end": 93
+      },
+      "pdf": {
+        "path": "./pdfs/tn-g12-2026-mar-maths.pdf",
+        "fileSizeBytes": 399334,
+        "pageCount": 12,
+        "sha256": "f210bcff0e35fc237bee7e76e39f78c797cdde3c70e48bcae63505f249aaed4d",
+        "unmodifiedOriginalPages": true
+      },
+      "questionNumbers": "1–47, including alternatives",
+      "pageChecks": [
+        {
+          "outputPage": 1,
+          "sourcePage": 82,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 2,
+          "sourcePage": 83,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 3,
+          "sourcePage": 84,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 4,
+          "sourcePage": 85,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 5,
+          "sourcePage": 86,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 6,
+          "sourcePage": 87,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 7,
+          "sourcePage": 88,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 8,
+          "sourcePage": 89,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 9,
+          "sourcePage": 90,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 10,
+          "sourcePage": 91,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 11,
+          "sourcePage": 92,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 12,
+          "sourcePage": 93,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        }
+      ],
+      "visualReview": "All output pages rendered and visually reviewed; original Maths headings, printed consecutive page numbers, questions 1–47, both languages, alternatives and end marker retained. No other subject pages, answer pages, introduced clipping, missing symbols or blank pages."
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths",
+      "grade": 12,
+      "sourceUrl": "https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/2025_MAR_12_QUESTION_PAPER.pdf",
+      "sourceSha256": "872d4b7a48430cc7804f84aaa876f3ddc0b3c68d9b2c6ee0c67e18abc0355ba8",
+      "sourcePages": {
+        "start": 81,
+        "end": 92
+      },
+      "pdf": {
+        "path": "./pdfs/tn-g12-2025-mar-maths.pdf",
+        "fileSizeBytes": 303265,
+        "pageCount": 12,
+        "sha256": "73d6cb32149487f2a8c37ac742109b5650d5611e20d1992da7b4244a829cd887",
+        "unmodifiedOriginalPages": true
+      },
+      "questionNumbers": "1–47, including alternatives",
+      "pageChecks": [
+        {
+          "outputPage": 1,
+          "sourcePage": 81,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 2,
+          "sourcePage": 82,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 3,
+          "sourcePage": 83,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 4,
+          "sourcePage": 84,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 5,
+          "sourcePage": 85,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 6,
+          "sourcePage": 86,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 7,
+          "sourcePage": 87,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 8,
+          "sourcePage": 88,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 9,
+          "sourcePage": 89,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 10,
+          "sourcePage": 90,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 11,
+          "sourcePage": 91,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 12,
+          "sourcePage": 92,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        }
+      ],
+      "visualReview": "All output pages rendered and visually reviewed; original Maths headings, printed consecutive page numbers, questions 1–47, both languages, alternatives and end marker retained. No other subject pages, answer pages, introduced clipping, missing symbols or blank pages."
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths",
+      "grade": 12,
+      "sourceUrl": "https://tnegadge.s3.amazonaws.com/notification/questbank/2200420242.pdf",
+      "sourceSha256": "0fddfd09bfb57dd559212d0631aa1dd571de90e8dac14d3e19787d9319de92a1",
+      "sourcePages": {
+        "start": 90,
+        "end": 104
+      },
+      "pdf": {
+        "path": "./pdfs/tn-g12-2024-mar-maths.pdf",
+        "fileSizeBytes": 385958,
+        "pageCount": 15,
+        "sha256": "3b18162ee7d3f34b16efc320308d43155ebf6b5965c3309c6dfca4420dffb893",
+        "unmodifiedOriginalPages": true
+      },
+      "questionNumbers": "1–47, including alternatives",
+      "pageChecks": [
+        {
+          "outputPage": 1,
+          "sourcePage": 90,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 2,
+          "sourcePage": 91,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 3,
+          "sourcePage": 92,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 4,
+          "sourcePage": 93,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 5,
+          "sourcePage": 94,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 6,
+          "sourcePage": 95,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 7,
+          "sourcePage": 96,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 8,
+          "sourcePage": 97,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 9,
+          "sourcePage": 98,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 10,
+          "sourcePage": 99,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 11,
+          "sourcePage": 100,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 12,
+          "sourcePage": 101,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 13,
+          "sourcePage": 102,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 14,
+          "sourcePage": 103,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 15,
+          "sourcePage": 104,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        }
+      ],
+      "visualReview": "All output pages rendered and visually reviewed; original Maths headings, printed consecutive page numbers, questions 1–47, both languages, alternatives and end marker retained. No other subject pages, answer pages, introduced clipping, missing symbols or blank pages."
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths",
+      "grade": 12,
+      "sourceUrl": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2023_Mar_HSE_II.pdf",
+      "sourceSha256": "0511210dcc70b45a6038e135c2b5a4246b9de7a52d8204b9949948d0cd145554",
+      "sourcePages": {
+        "start": 17,
+        "end": 28
+      },
+      "pdf": {
+        "path": "./pdfs/tn-g12-2023-mar-maths.pdf",
+        "fileSizeBytes": 307025,
+        "pageCount": 12,
+        "sha256": "6c58014895690468d281bfe8b0a9220cd8705ffe88d1f21eac6d7429dc764571",
+        "unmodifiedOriginalPages": true
+      },
+      "questionNumbers": "1–47, including alternatives",
+      "pageChecks": [
+        {
+          "outputPage": 1,
+          "sourcePage": 17,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 2,
+          "sourcePage": 18,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 3,
+          "sourcePage": 19,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 4,
+          "sourcePage": 20,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 5,
+          "sourcePage": 21,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 6,
+          "sourcePage": 22,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 7,
+          "sourcePage": 23,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 8,
+          "sourcePage": 24,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 9,
+          "sourcePage": 25,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 10,
+          "sourcePage": 26,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 11,
+          "sourcePage": 27,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 12,
+          "sourcePage": 28,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        }
+      ],
+      "visualReview": "All output pages rendered and visually reviewed; original Maths headings, printed consecutive page numbers, questions 1–47, both languages, alternatives and end marker retained. No other subject pages, answer pages, introduced clipping, missing symbols or blank pages."
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths",
+      "grade": 12,
+      "sourceUrl": "https://tnegadge.s3-ap-south-1.amazonaws.com/notification/questbank/2022_May_HSE_II.pdf",
+      "sourceSha256": "22715dd2104e03055fef587c29adf3ae5e261fd03db121dc08df997dca1b35fa",
+      "sourcePages": {
+        "start": 85,
+        "end": 99
+      },
+      "pdf": {
+        "path": "./pdfs/tn-g12-2022-may-maths.pdf",
+        "fileSizeBytes": 403117,
+        "pageCount": 15,
+        "sha256": "f8b7b331a2a2d706b5510bc539da5996b275ba83b6df811f5a2d2dae09b439d2",
+        "unmodifiedOriginalPages": true
+      },
+      "questionNumbers": "1–47, including alternatives",
+      "pageChecks": [
+        {
+          "outputPage": 1,
+          "sourcePage": 85,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 2,
+          "sourcePage": 86,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 3,
+          "sourcePage": 87,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 4,
+          "sourcePage": 88,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 5,
+          "sourcePage": 89,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 6,
+          "sourcePage": 90,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 7,
+          "sourcePage": 91,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 8,
+          "sourcePage": 92,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 9,
+          "sourcePage": 93,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 10,
+          "sourcePage": 94,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 11,
+          "sourcePage": 95,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 12,
+          "sourcePage": 96,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 13,
+          "sourcePage": 97,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 14,
+          "sourcePage": 98,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        },
+        {
+          "outputPage": 15,
+          "sourcePage": 99,
+          "pixelIdentical": true,
+          "textIdentical": true,
+          "samePageBounds": true
+        }
+      ],
+      "visualReview": "All output pages rendered and visually reviewed; original Maths headings, printed consecutive page numbers, questions 1–47, both languages, alternatives and end marker retained. No other subject pages, answer pages, introduced clipping, missing symbols or blank pages."
+    }
+  ]
+}

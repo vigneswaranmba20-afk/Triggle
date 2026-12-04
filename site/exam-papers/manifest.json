@@ -105,7 +105,14 @@
         "marksFilterReady": false,
         "chapterFrequencyAnalysis": null
       },
-      "legacyPdfName": "tn-g10-2026-mar-maths.pdf"
+      "legacyPdfName": "tn-g10-2026-mar-maths.pdf",
+      "mathsOnlyPdf": {
+        "path": "./pdfs/tn-g10-2026-mar-maths.pdf",
+        "fileSizeBytes": 145925,
+        "pageCount": 11,
+        "sha256": "5227c64d3b71f5e412c07495863f2efc779590774876746bee0644ab89d7a399",
+        "unmodifiedOriginalPages": true
+      }
     },
     {
       "id": "tn-dge-g10-2025-mar-maths",
@@ -174,7 +181,14 @@
         "marksFilterReady": false,
         "chapterFrequencyAnalysis": null
       },
-      "legacyPdfName": "tn-g10-2025-mar-maths.pdf"
+      "legacyPdfName": "tn-g10-2025-mar-maths.pdf",
+      "mathsOnlyPdf": {
+        "path": "./pdfs/tn-g10-2025-mar-maths.pdf",
+        "fileSizeBytes": 207618,
+        "pageCount": 11,
+        "sha256": "4333d396d150dfcedf09e46f2329c8df4d58a316ca9acc3bdfaf00221ba1114c",
+        "unmodifiedOriginalPages": true
+      }
     },
     {
       "id": "tn-dge-g10-2024-mar-maths",
@@ -243,7 +257,14 @@
         "marksFilterReady": false,
         "chapterFrequencyAnalysis": null
       },
-      "legacyPdfName": "tn-g10-2024-mar-maths.pdf"
+      "legacyPdfName": "tn-g10-2024-mar-maths.pdf",
+      "mathsOnlyPdf": {
+        "path": "./pdfs/tn-g10-2024-mar-maths.pdf",
+        "fileSizeBytes": 143032,
+        "pageCount": 11,
+        "sha256": "b83648cc8aaccd08a33bec2c947a709665d5c4ce5596b4b2211f6e0d2479f4db",
+        "unmodifiedOriginalPages": true
+      }
     },
     {
       "id": "tn-dge-g10-2023-mar-maths",
@@ -312,7 +333,14 @@
         "marksFilterReady": false,
         "chapterFrequencyAnalysis": null
       },
-      "legacyPdfName": "tn-g10-2023-mar-maths.pdf"
+      "legacyPdfName": "tn-g10-2023-mar-maths.pdf",
+      "mathsOnlyPdf": {
+        "path": "./pdfs/tn-g10-2023-mar-maths.pdf",
+        "fileSizeBytes": 228770,
+        "pageCount": 12,
+        "sha256": "6e4f717467717d7508ab6c1b2eba537c43fce1e7a66d309080331c0debc796d1",
+        "unmodifiedOriginalPages": true
+      }
     },
     {
       "id": "tn-dge-g10-2022-may-maths",
@@ -381,7 +409,14 @@
         "marksFilterReady": false,
         "chapterFrequencyAnalysis": null
       },
-      "legacyPdfName": "tn-g10-2022-may-maths.pdf"
+      "legacyPdfName": "tn-g10-2022-may-maths.pdf",
+      "mathsOnlyPdf": {
+        "path": "./pdfs/tn-g10-2022-may-maths.pdf",
+        "fileSizeBytes": 182746,
+        "pageCount": 11,
+        "sha256": "3abbde0381b4cdce000b85c718b93261368807cca1e54151dc0f0fb0e65eb4b9",
+        "unmodifiedOriginalPages": true
+      }
     }
   ]
 }

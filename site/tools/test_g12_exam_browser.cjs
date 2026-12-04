@@ -5,6 +5,7 @@ const { execFileSync } = require('node:child_process');
 const fs = require('node:fs/promises');
 const os = require('node:os');
 const path = require('node:path');
+const crypto = require('node:crypto');
 const { chromium } = require('playwright');
 const { server, launchOptions } = require('./dashboard_test_support.cjs');
 const source = path.resolve(__dirname, '..');
@@ -15,6 +16,8 @@ const textbookMatches = require('../../docs/exam-intelligence/v3/VERIFIED_TEXTBO
 const pilot = require('../../docs/exam-intelligence/v3/MARCH_2026_WORKING.json');
 const earlier = require('../../docs/exam-intelligence/v3/EARLIER_PAPERS_WORKING.json');
 const working = { ...pilot.records, ...earlier.records };
+const pdfLinks = require('../exam-papers/pdf-links.js');
+const publicManifest = require('../exam-papers/g12/manifest.json');
 const widths = [320, 360, 390, 412, 768, 1280];
 
 function route(base, values = {}) {
@@ -69,9 +72,31 @@ async function checkPublic(base, browser) {
     assert.equal(await links.count(), paper.totals.selectableRecords);
     assert.deepEqual(await links.evaluateAll(anchors => anchors.map(anchor => anchor.dataset.examId)),
       paper.records.map(record => record.id));
-    assert.equal(await page.locator('.ep-paper-detail a.ep-primary').getAttribute('href'),
-      paper.officialSource.pdfUrlWithPage);
+    const localPaper = publicManifest.papers.find(row => row.id === paper.id);
+    const downloadLink = page.locator('.ep-paper-detail a.ep-primary[download]');
+    assert.equal(await downloadLink.getAttribute('href'), pdfLinks.href(localPaper));
+    assert.equal(await downloadLink.getAttribute('download'), pdfLinks.filename(localPaper));
+    assert.equal(await downloadLink.getAttribute('target'), null, 'Maths paper download stays in the reader');
+    const downloadReady = page.waitForEvent('download');
+    await downloadLink.click();
+    const download = await downloadReady;
+    assert.equal(download.suggestedFilename(), pdfLinks.filename(localPaper));
+    assert.equal(download.url(), new URL(pdfLinks.href(localPaper), base).href);
+    const downloadedBytes = await fs.readFile(await download.path());
+    assert.equal(downloadedBytes.length, localPaper.mathsOnlyPdf.fileSizeBytes);
+    assert.equal(crypto.createHash('sha256').update(downloadedBytes).digest('hex'), localPaper.mathsOnlyPdf.sha256,
+      'Class 12 download must be the verified Mathematics extract');
     assert.match(await page.locator('main').innerText(), /54 selectable questions · \d+ tasks · 54 worked answers/);
+  }
+
+  if (process.env.EXAM_DOWNLOAD_SCREENSHOTS) {
+    await fs.mkdir(process.env.EXAM_DOWNLOAD_SCREENSHOTS, { recursive: true });
+    await page.setViewportSize({ width: 390, height: 844 });
+    for (const lang of ['en', 'ta']) {
+      await page.goto(route(base, { lang }));
+      await page.locator('.ep-card').first().waitFor();
+      await page.screenshot({ path: path.join(process.env.EXAM_DOWNLOAD_SCREENSHOTS, `g12-${lang}.png`), fullPage: true });
+    }
   }
 
   // Verify exact textbook mapping, collapsed-by-default hint, honest AI-validated note, reveal, language switch, filters and resume
@@ -80,6 +105,10 @@ async function checkPublic(base, browser) {
   const exact = page.locator('[data-exam-id="tn-dge-g12-2026-mar-maths-q32"]');
   await exact.click();
   await page.locator('.ep-lesson').waitFor();
+  const firstPaper = publicManifest.papers.find(row => row.year === 2026);
+  const firstRecord = inventory.papers.find(row => row.year === 2026).records.find(row => row.id === 'tn-dge-g12-2026-mar-maths-q32');
+  assert.equal(await page.locator('.ep-source a').first().getAttribute('href'),
+    pdfLinks.href(firstPaper, firstRecord.pdfPages[0]), 'Question source opens the same question inside the Maths extract');
   assert.match(await page.locator('.ep-lesson').innerText(), /AI-validated; human teacher review ongoing/);
   assert.doesNotMatch(await page.locator('.ep-lesson').innerText(), /Local review draft/);
   assert.equal(await page.locator('.ep-hint[open]').count(), 0, 'Hints must remain collapsed by default');

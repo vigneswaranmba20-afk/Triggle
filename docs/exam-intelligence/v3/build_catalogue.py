@@ -359,7 +359,7 @@ def build(output, preview=False, check=False, clearance_path=None):
     for paper in manifest["papers"]:
         rows = [q for q in questions if q["year"] == paper["year"]]
         public_fields = ("id", "grade", "year", "session", "examination", "language", "pageRange",
-                         "officialSource", "verification", "marks", "durationMinutes", "durationLabel")
+                         "officialSource", "mathsOnlyPdf", "verification", "marks", "durationMinutes", "durationLabel")
         projected.append({**{key: paper[key] for key in public_fields}, **count(rows)})
     for chapter in chapters:
         rows = [q for q in questions if q["chapter"] == chapter["id"]]
