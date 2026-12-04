@@ -4723,11 +4723,10 @@
         }
       ],
       "answer": {
-        "en": "Differentiation confirms the inverse-tangent form (the first Tamil printed line omits the −1 exponent on tan y). The two orderings of the inverse tangents differ only by the sign of the arbitrary constant.",
-        "ta": "வகையிட்டுச் சரிபார்த்தால் நேர்மாறு டேன்ஜென்ட் வடிவமே சரியானது என உறுதிப்படுகிறது (தமிழ் வினாத்தாளின் முதல் அச்சு வடிவில் tan y-இல் −1 அடுக்கு விடுபட்டுள்ளது). இரு வரிசைகளிலும் தன்னிச்சை மாறிலியின் குறி மட்டும் மாறும்.",
+        "en": "Integrating both sides gives tan⁻¹ y = tan⁻¹ x + C (or equivalently tan⁻¹ x = tan⁻¹ y + C, changing only the sign of the arbitrary constant).",
+        "ta": "இருபுறமும் தொகையிட tan⁻¹ y = tan⁻¹ x + C (அல்லது தன்னிச்சை மாறிலியின் குறியை மாற்றி tan⁻¹ x = tan⁻¹ y + C) எனக் கிடைக்கும்.",
         "math": "\\tan^{-1}y-\\tan^{-1}x=C"
-      },
-      "sourceException": "The English line and the second Tamil form give inverse tangent; the first Tamil form prints tan y without the inverse."
+      }
     },
     "tn-dge-g12-2022-may-maths-q47-b": {
       "chapterId": "g12-ch12",

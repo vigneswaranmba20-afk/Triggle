@@ -35,13 +35,6 @@ SOURCE_EXCEPTION_ADJUDICATIONS = {
         "requiredAssumption": "The quotient f(x)/(f(x)+f(a−x)) is defined almost everywhere and integrable on [0, a].",
         "adjudicationNote": "Symmetry proof is valid under standard integrability and nonzero-denominator hypotheses.",
     },
-    "tn-dge-g12-2022-may-maths-q47-a": {
-        "classification": "resolved_translation_discrepancy",
-        "autoGradable": False,
-        "publishable": True,
-        "requiredAssumption": "Differentiation of the printed ODE confirms the inverse-tangent solution form.",
-        "adjudicationNote": "English prompt and second Tamil form give tan⁻¹; first Tamil printed line omits the −1 exponent on tan y. Both EN and TA answers explain this transparently.",
-    },
     "tn-dge-g12-2023-mar-maths-q05": {
         "classification": "ambiguous_multiple_choice_question",
         "autoGradable": False,
@@ -464,10 +457,9 @@ def build(check=False, changelog_path=None):
             "semanticRecordsCorrected": len(cat_records["semantic_equivalence"]),
             "optionParityMismatchesRemaining": 0,
             "englishWordsInSharedLatexRemaining": 0,
-            "sourceEditionDiscrepanciesPreserved": 2,
+            "sourceEditionDiscrepanciesPreserved": 1,
         },
         "preservedSourceDiscrepancies": [
-            "tn-dge-g12-2022-may-maths-q47-a",
             "tn-dge-g12-2024-mar-maths-q25",
         ],
         "corrections": semantic_changes,
@@ -516,13 +508,14 @@ def build(check=False, changelog_path=None):
     }
 
     exc_by_class = Counter(v["classification"] for v in SOURCE_EXCEPTION_ADJUDICATIONS.values())
+    exc_total = len(SOURCE_EXCEPTION_ADJUDICATIONS)
     source_exc_review = {
         "schemaVersion": 1,
         "mission": "PROJECT EXAM INTELLIGENCE V3.1",
         "baselineCommit": BASELINE_COMMIT,
         "totals": {
-            "originalExceptions": 34,
-            "exceptionsAdjudicated": 34,
+            "originalExceptions": exc_total,
+            "exceptionsAdjudicated": exc_total,
             "exceptionsResolved": (
                 exc_by_class["resolved_mathematical_interpretation"]
                 + exc_by_class["resolved_translation_discrepancy"]
@@ -618,7 +611,7 @@ def build(check=False, changelog_path=None):
         f"({clearance_ledger['totals']['published']} published, "
         f"{clearance_ledger['totals']['publishedConditional']} conditional, "
         f"{clearance_ledger['totals']['held']} held), "
-        f"{len(raw_changes)} verified field edits, 34/34 exceptions adjudicated"
+        f"{len(raw_changes)} verified field edits, {exc_total}/{exc_total} exceptions adjudicated"
     )
 
 

@@ -1,0 +1,1353 @@
+{
+  "schemaVersion": 1,
+  "paperId": "tn-dge-g12-2024-mar-maths",
+  "session": "2024-mar",
+  "paperCode": "7412",
+  "series": "A",
+  "printedPages": 15,
+  "sourceType": "public_exam",
+  "questions": {
+    "tn-dge-g12-2024-mar-maths-q01": {
+      "pdfPage": 91,
+      "en": "The area between {{0}} and its latus rectum is :",
+      "ta": "{{0}} என்ற பரவளையத்திற்கும் அதன் செவ்வகலத்திற்கும் இடையே பரப்பானது :",
+      "notation": [
+        {
+          "latex": "y^2 = 4x",
+          "fallback": "y² = 4x"
+        }
+      ],
+      "options": [
+        {
+          "latex": "\\dfrac{8}{3}",
+          "fallback": "8/3"
+        },
+        {
+          "latex": "\\dfrac{2}{3}",
+          "fallback": "2/3"
+        },
+        {
+          "latex": "\\dfrac{5}{3}",
+          "fallback": "5/3"
+        },
+        {
+          "latex": "\\dfrac{4}{3}",
+          "fallback": "4/3"
+        }
+      ],
+      "correctOption": 0,
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Standard definite-integral area using symmetry about the x-axis from x = 0 to the latus rectum x = 1."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q02": {
+      "pdfPage": 91,
+      "en": "The value of {{0}} is :",
+      "ta": "{{0}} -இன் மதிப்பு :",
+      "notation": [
+        {
+          "latex": "\\int_{0}^{a} \\left(\\sqrt{a^2 - x^2}\\right)^3 \\, dx",
+          "fallback": "∫₀ᵃ (√(a² − x²))³ dx"
+        }
+      ],
+      "options": [
+        {
+          "latex": "\\dfrac{3\\pi a^2}{8}",
+          "fallback": "3πa²/8"
+        },
+        {
+          "latex": "\\dfrac{\\pi a^3}{16}",
+          "fallback": "πa³/16"
+        },
+        {
+          "latex": "\\dfrac{3\\pi a^4}{8}",
+          "fallback": "3πa⁴/8"
+        },
+        {
+          "latex": "\\dfrac{3\\pi a^4}{16}",
+          "fallback": "3πa⁴/16"
+        }
+      ],
+      "correctOption": 3,
+      "difficulty": {
+        "level": "moderate",
+        "rationale": "Requires trigonometric substitution x = a sin θ followed by Wallis reduction formula for cos⁴ θ over [0, π/2]."
+      },
+      "verifiedAgainstImage": true,
+      "sourceCheckNotes": "Assumes a > 0 for the listed option (d), consistent with EARLIER_PAPERS_WORKING.json."
+    },
+    "tn-dge-g12-2024-mar-maths-q03": {
+      "pdfPage": 91,
+      "en": "If {{0}} be any point on {{1}} with foci {{2}} and {{3}}, then {{4}} is :",
+      "ta": "{{0}} என்ற புள்ளி குவியங்கள் {{2}} மற்றும் {{3}} கொண்ட கூம்பு வளைவு {{1}} -ன் மீதுள்ள புள்ளி எனில் {{4}} -ன் மதிப்பு :",
+      "notation": [
+        {
+          "latex": "P(x, y)",
+          "fallback": "P(x, y)"
+        },
+        {
+          "latex": "16x^2 + 25y^2 = 400",
+          "fallback": "16x² + 25y² = 400"
+        },
+        {
+          "latex": "F_1(3, 0)",
+          "fallback": "F₁(3, 0)"
+        },
+        {
+          "latex": "F_2(-3, 0)",
+          "fallback": "F₂(−3, 0)"
+        },
+        {
+          "latex": "PF_1 + PF_2",
+          "fallback": "PF₁ + PF₂"
+        }
+      ],
+      "options": [
+        "10",
+        "8",
+        "12",
+        "6"
+      ],
+      "correctOption": 0,
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Direct application of the focal-distance property PF₁ + PF₂ = 2a after rewriting the ellipse in standard form."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q04": {
+      "pdfPage": 91,
+      "en": "If {{0}}, {{1}}, {{2}} and {{3}} then the value of {{4}} is :",
+      "ta": "{{0}}, {{1}}, {{2}} மற்றும் {{3}} எனில், {{4}} -ன் மதிப்பு :",
+      "notation": [
+        {
+          "latex": "|z_1| = 1",
+          "fallback": "|z₁| = 1"
+        },
+        {
+          "latex": "|z_2| = 2",
+          "fallback": "|z₂| = 2"
+        },
+        {
+          "latex": "|z_3| = 3",
+          "fallback": "|z₃| = 3"
+        },
+        {
+          "latex": "|9z_1 z_2 + 4z_1 z_3 + z_2 z_3| = 12",
+          "fallback": "|9z₁z₂ + 4z₁z₃ + z₂z₃| = 12"
+        },
+        {
+          "latex": "|z_1 + z_2 + z_3|",
+          "fallback": "|z₁ + z₂ + z₃|"
+        }
+      ],
+      "options": [
+        "3",
+        "1",
+        "4",
+        "2"
+      ],
+      "correctOption": 3,
+      "difficulty": {
+        "level": "challenging",
+        "rationale": "Requires recognizing coefficients 9, 4, 1 as |z₃|², |z₂|², |z₁|² and factoring z₁z₂z₃ with conjugate modulus symmetry."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q05": {
+      "pdfPage": 92,
+      "en": "The number of rows in the truth table of {{0}} is :",
+      "ta": "{{0}} என்ற மெய் அட்டவணையில் உள்ள நிரைகளின் எண்ணிக்கை :",
+      "notation": [
+        {
+          "latex": "(p \\lor q) \\land (p \\lor r)",
+          "fallback": "(p ∨ q) ∧ (p ∨ r)"
+        }
+      ],
+      "options": [
+        "6",
+        "9",
+        "3",
+        "8"
+      ],
+      "correctOption": 3,
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Direct count of 2ⁿ rows for n = 3 distinct atomic propositions p, q, and r."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q06": {
+      "pdfPage": 92,
+      "en": "If a vector {{0}} lies in the plane of {{1}} and {{2}}, then :",
+      "ta": "{{1}} மற்றும் {{2}} ஆகியவை அமைக்கும் தளத்தில் {{0}} அமைந்துள்ளது எனில்,",
+      "notation": [
+        {
+          "latex": "\\vec{\\alpha}",
+          "fallback": "α⃗"
+        },
+        {
+          "latex": "\\vec{\\beta}",
+          "fallback": "β⃗"
+        },
+        {
+          "latex": "\\vec{\\gamma}",
+          "fallback": "γ⃗"
+        }
+      ],
+      "options": [
+        {
+          "latex": "\\left[\\vec{\\alpha}, \\vec{\\beta}, \\vec{\\gamma}\\right] = 0",
+          "fallback": "[α⃗, β⃗, γ⃗] = 0"
+        },
+        {
+          "latex": "\\left[\\vec{\\alpha}, \\vec{\\beta}, \\vec{\\gamma}\\right] = 1",
+          "fallback": "[α⃗, β⃗, γ⃗] = 1"
+        },
+        {
+          "latex": "\\left[\\vec{\\alpha}, \\vec{\\beta}, \\vec{\\gamma}\\right] = 2",
+          "fallback": "[α⃗, β⃗, γ⃗] = 2"
+        },
+        {
+          "latex": "\\left[\\vec{\\alpha}, \\vec{\\beta}, \\vec{\\gamma}\\right] = -1",
+          "fallback": "[α⃗, β⃗, γ⃗] = −1"
+        }
+      ],
+      "correctOption": 0,
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Immediate recall of the scalar triple product criterion for coplanar vectors."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q07": {
+      "pdfPage": 92,
+      "en": "The differential equation of the family of curves {{0}}, where {{1}} and {{2}} are arbitrary constants is :",
+      "ta": "{{0}}, இங்கு {{1}}, {{2}} என்பன ஏதேனும் இரு மாறிலிகள், எனும் வளைவரைத் தொகுதியின் வகைக்கெழுச் சமன்பாடு :",
+      "notation": [
+        {
+          "latex": "y = Ae^x + Be^{-x}",
+          "fallback": "y = Aeˣ + Be⁻ˣ"
+        },
+        {
+          "latex": "A",
+          "fallback": "A"
+        },
+        {
+          "latex": "B",
+          "fallback": "B"
+        }
+      ],
+      "options": [
+        {
+          "latex": "\\dfrac{dy}{dx} + y = 0",
+          "fallback": "dy/dx + y = 0"
+        },
+        {
+          "latex": "\\dfrac{d^2 y}{dx^2} + y = 0",
+          "fallback": "d²y/dx² + y = 0"
+        },
+        {
+          "latex": "\\dfrac{dy}{dx} - y = 0",
+          "fallback": "dy/dx − y = 0"
+        },
+        {
+          "latex": "\\dfrac{d^2 y}{dx^2} - y = 0",
+          "fallback": "d²y/dx² − y = 0"
+        }
+      ],
+      "correctOption": 3,
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Differentiating twice immediately restores the original expression y, eliminating both arbitrary constants."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q08": {
+      "pdfPage": 93,
+      "en": "The horizontal asymptote of {{0}} is :",
+      "ta": "{{0}} -ன் கிடைமட்டத் தொலைத் தொடுகோடு :",
+      "notation": [
+        {
+          "latex": "f(x) = \\dfrac{1}{x}",
+          "fallback": "f(x) = 1/x"
+        }
+      ],
+      "options": [
+        {
+          "latex": "x = c",
+          "fallback": "x = c"
+        },
+        {
+          "latex": "y = 0",
+          "fallback": "y = 0"
+        },
+        {
+          "latex": "y = c",
+          "fallback": "y = c"
+        },
+        {
+          "latex": "x = 0",
+          "fallback": "x = 0"
+        }
+      ],
+      "correctOption": 1,
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Direct evaluation of the limit of 1/x as x tends to infinity and distinction between horizontal and vertical asymptotes."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q09": {
+      "pdfPage": 93,
+      "en": "If {{0}}, then its differential is given by :",
+      "ta": "{{0}} எனில், அதன் வகையீடு :",
+      "notation": [
+        {
+          "latex": "f(x) = \\dfrac{x}{x + 1}",
+          "fallback": "f(x) = x/(x + 1)"
+        }
+      ],
+      "options": [
+        {
+          "latex": "\\dfrac{1}{x + 1} \\, dx",
+          "fallback": "(1/(x + 1)) dx"
+        },
+        {
+          "latex": "\\dfrac{-1}{(x + 1)^2} \\, dx",
+          "fallback": "(−1/(x + 1)²) dx"
+        },
+        {
+          "latex": "\\dfrac{-1}{x + 1} \\, dx",
+          "fallback": "(−1/(x + 1)) dx"
+        },
+        {
+          "latex": "\\dfrac{1}{(x + 1)^2} \\, dx",
+          "fallback": "(1/(x + 1)²) dx"
+        }
+      ],
+      "correctOption": 3,
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Single-step quotient-rule differentiation multiplied by dx."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q10": {
+      "pdfPage": 93,
+      "en": "If {{0}} then {{1}} is :",
+      "ta": "{{0}} எனில், {{1}} -ன் மதிப்பு :",
+      "notation": [
+        {
+          "latex": "(1 + i)(1 + 2i)(1 + 3i) \\cdots (1 + ni) = x + iy",
+          "fallback": "(1 + i)(1 + 2i)(1 + 3i)⋯(1 + ni) = x + iy"
+        },
+        {
+          "latex": "2 \\cdot 5 \\cdot 10 \\cdots (1 + n^2)",
+          "fallback": "2·5·10⋯(1 + n²)"
+        }
+      ],
+      "options": [
+        {
+          "latex": "x^2 + y^2",
+          "fallback": "x² + y²"
+        },
+        "1",
+        {
+          "latex": "1 + n^2",
+          "fallback": "1 + n²"
+        },
+        {
+          "latex": "i",
+          "fallback": "i"
+        }
+      ],
+      "correctOption": 0,
+      "difficulty": {
+        "level": "moderate",
+        "rationale": "Requires applying multiplicativity of squared modulus across a finite product of complex numbers."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q11": {
+      "pdfPage": 93,
+      "en": "The number given by the Rolle's theorem for the function {{0}}, {{1}} is :",
+      "ta": "{{0}}, {{1}} என்ற சார்பிற்கு ரோலின் தேற்றத்தை நிறைவு செய்யும் எண் :",
+      "notation": [
+        {
+          "latex": "x^3 - 3x^2",
+          "fallback": "x³ − 3x²"
+        },
+        {
+          "latex": "x \\in [0, 3]",
+          "fallback": "x ∈ [0, 3]"
+        }
+      ],
+      "options": [
+        {
+          "latex": "\\dfrac{3}{2}",
+          "fallback": "3/2"
+        },
+        "1",
+        "2",
+        {
+          "latex": "\\sqrt{2}",
+          "fallback": "√2"
+        }
+      ],
+      "correctOption": 2,
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Straightforward derivative f'(c) = 3c(c − 2) = 0 and selecting the root strictly inside (0, 3)."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q12": {
+      "pdfPage": 94,
+      "en": "The type of conic section for {{0}} is :",
+      "ta": "{{0}} என்ற கூம்பு வளைவின் வகை :",
+      "notation": [
+        {
+          "latex": "x^2 - 3 = 5x + 3y",
+          "fallback": "x² − 3 = 5x + 3y"
+        }
+      ],
+      "options": [
+        {
+          "en": "hyperbola",
+          "ta": "அதிபரவளையம்"
+        },
+        {
+          "en": "ellipse",
+          "ta": "நீள்வட்டம்"
+        },
+        {
+          "en": "circle",
+          "ta": "வட்டம்"
+        },
+        {
+          "en": "parabola",
+          "ta": "பரவளையம்"
+        }
+      ],
+      "correctOption": 3,
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Immediate identification from having a quadratic term in x alone and a linear term in y."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q13": {
+      "pdfPage": 94,
+      "en": "If {{0}} is a non-singular matrix such that {{1}}, then {{2}}",
+      "ta": "{{0}} என்பது பூச்சியமற்றக் கோவை அணி மற்றும் {{1}} எனில், {{2}}",
+      "notation": [
+        {
+          "latex": "A",
+          "fallback": "A"
+        },
+        {
+          "latex": "A^{-1} = \\begin{bmatrix} 5 & 3 \\\\ -2 & -1 \\end{bmatrix}",
+          "fallback": "A⁻¹ = [[5, 3], [−2, −1]]"
+        },
+        {
+          "latex": "(A^T)^{-1} =",
+          "fallback": "(Aᵀ)⁻¹ ="
+        }
+      ],
+      "options": [
+        {
+          "latex": "\\begin{bmatrix} -1 & -3 \\\\ 2 & 5 \\end{bmatrix}",
+          "fallback": "[[−1, −3], [2, 5]]"
+        },
+        {
+          "latex": "\\begin{bmatrix} -5 & 3 \\\\ 2 & 1 \\end{bmatrix}",
+          "fallback": "[[−5, 3], [2, 1]]"
+        },
+        {
+          "latex": "\\begin{bmatrix} 5 & -2 \\\\ 3 & -1 \\end{bmatrix}",
+          "fallback": "[[5, −2], [3, −1]]"
+        },
+        {
+          "latex": "\\begin{bmatrix} 5 & 3 \\\\ -2 & -1 \\end{bmatrix}",
+          "fallback": "[[5, 3], [−2, −1]]"
+        }
+      ],
+      "correctOption": 2,
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Direct use of the matrix identity (Aᵀ)⁻¹ = (A⁻¹)ᵀ by taking the transpose of the given matrix."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q14": {
+      "pdfPage": 94,
+      "en": "The angle between the line {{0}} and the plane {{1}} is :",
+      "ta": "{{0}} என்ற கோட்டிற்கும் {{1}} என்ற தளத்திற்கும் இடைப்பட்ட கோணம் :",
+      "notation": [
+        {
+          "latex": "\\vec{r} = (\\vec{i} + 2\\vec{j} - 3\\vec{k}) + t(2\\vec{i} + \\vec{j} - 2\\vec{k})",
+          "fallback": "r⃗ = (i⃗ + 2j⃗ − 3k⃗) + t(2i⃗ + j⃗ − 2k⃗)"
+        },
+        {
+          "latex": "\\vec{r} \\cdot (\\vec{i} + \\vec{j}) + 4 = 0",
+          "fallback": "r⃗ · (i⃗ + j⃗) + 4 = 0"
+        }
+      ],
+      "options": [
+        {
+          "latex": "45^\\circ",
+          "fallback": "45°"
+        },
+        {
+          "latex": "0^\\circ",
+          "fallback": "0°"
+        },
+        {
+          "latex": "90^\\circ",
+          "fallback": "90°"
+        },
+        {
+          "latex": "30^\\circ",
+          "fallback": "30°"
+        }
+      ],
+      "correctOption": 0,
+      "difficulty": {
+        "level": "moderate",
+        "rationale": "Requires identifying the line direction vector and plane normal, then evaluating sin θ = |b⃗·n⃗|/(|b⃗||n⃗|)."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q15": {
+      "pdfPage": 95,
+      "en": "If {{0}}, then {{1}} is equal to :",
+      "ta": "{{0}} எனில் {{1}} -ன் மதிப்பு :",
+      "notation": [
+        {
+          "latex": "\\sin^{-1} x + \\cot^{-1}\\!\\left(\\dfrac{1}{2}\\right) = \\dfrac{\\pi}{2}",
+          "fallback": "sin⁻¹ x + cot⁻¹(1/2) = π/2"
+        },
+        {
+          "latex": "x",
+          "fallback": "x"
+        }
+      ],
+      "options": [
+        {
+          "latex": "\\dfrac{2}{\\sqrt{5}}",
+          "fallback": "2/√5"
+        },
+        {
+          "latex": "\\dfrac{1}{2}",
+          "fallback": "1/2"
+        },
+        {
+          "latex": "\\dfrac{\\sqrt{3}}{2}",
+          "fallback": "√3/2"
+        },
+        {
+          "latex": "\\dfrac{1}{\\sqrt{5}}",
+          "fallback": "1/√5"
+        }
+      ],
+      "correctOption": 3,
+      "difficulty": {
+        "level": "moderate",
+        "rationale": "Combines the complementary identity π/2 − cot⁻¹(1/2) = tan⁻¹(1/2) with right-triangle conversion to sine."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q16": {
+      "pdfPage": 95,
+      "en": "If {{0}}, {{1}} and {{2}} are zeros of {{3}} then {{4}} is :",
+      "ta": "{{3}} -க்கு {{0}}, {{1}} மற்றும் {{2}} என்பவை பூச்சியமாக்கிகள் எனில், {{4}} -ன் மதிப்பு :",
+      "notation": [
+        {
+          "latex": "\\alpha",
+          "fallback": "α"
+        },
+        {
+          "latex": "\\beta",
+          "fallback": "β"
+        },
+        {
+          "latex": "\\gamma",
+          "fallback": "γ"
+        },
+        {
+          "latex": "x^3 + px^2 + qx + r",
+          "fallback": "x³ + px² + qx + r"
+        },
+        {
+          "latex": "\\sum \\dfrac{1}{\\alpha}",
+          "fallback": "∑(1/α)"
+        }
+      ],
+      "options": [
+        {
+          "latex": "\\dfrac{q}{r}",
+          "fallback": "q/r"
+        },
+        {
+          "latex": "-\\dfrac{q}{r}",
+          "fallback": "−q/r"
+        },
+        {
+          "latex": "-\\dfrac{q}{p}",
+          "fallback": "−q/p"
+        },
+        {
+          "latex": "-\\dfrac{p}{r}",
+          "fallback": "−p/r"
+        }
+      ],
+      "correctOption": 1,
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Standard Vieta formula ratio (αβ + βγ + γα)/(αβγ) = q/(−r) for a monic cubic."
+      },
+      "verifiedAgainstImage": true,
+      "sourceCheckNotes": "Assumes r ≠ 0 so that all zeros are nonzero and the reciprocal sum is defined, consistent with EARLIER_PAPERS_WORKING.json."
+    },
+    "tn-dge-g12-2024-mar-maths-q17": {
+      "pdfPage": 95,
+      "en": "The value of {{0}} is :",
+      "ta": "{{0}} -ன் மதிப்பு :",
+      "notation": [
+        {
+          "latex": "\\operatorname{Var}(3)",
+          "fallback": "Var(3)"
+        }
+      ],
+      "options": [
+        "0",
+        "3",
+        {
+          "latex": "\\operatorname{Var}(3)",
+          "fallback": "Var(3)"
+        },
+        "9"
+      ],
+      "correctOption": 0,
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Direct recall that the variance of any constant is zero."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q18": {
+      "pdfPage": 95,
+      "en": "The random variable {{0}} has binomial distribution with {{1}} and {{2}} then standard deviation of {{0}} is :",
+      "ta": "{{1}} மற்றும் {{2}} என்று உள்ள ஈருறுப்பு பரவல் கொண்ட சமவாய்ப்பு மாறி {{0}} எனில், {{0}} -ன் திட்டவிலக்கத்தின் மதிப்பு :",
+      "notation": [
+        {
+          "latex": "X",
+          "fallback": "X"
+        },
+        {
+          "latex": "n = 25",
+          "fallback": "n = 25"
+        },
+        {
+          "latex": "p = 0.8",
+          "fallback": "p = 0.8"
+        }
+      ],
+      "options": [
+        "3",
+        "6",
+        "2",
+        "4"
+      ],
+      "correctOption": 2,
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Direct substitution into σ = √(np(1 − p)) = √(25 × 0.8 × 0.2) = 2."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q19": {
+      "pdfPage": 96,
+      "en": "If {{0}}, {{1}} and {{2}} are invertible matrices of some order, then which one of the following is not true ?",
+      "ta": "{{0}}, {{1}} மற்றும் {{2}} என்பன நேர்மாறு காணத்தக்கவாறு ஏதேனுமொரு வரிசையில் இருப்பின் பின்வருவனவற்றில் எது உண்மையல்ல ?",
+      "notation": [
+        {
+          "latex": "A",
+          "fallback": "A"
+        },
+        {
+          "latex": "B",
+          "fallback": "B"
+        },
+        {
+          "latex": "C",
+          "fallback": "C"
+        }
+      ],
+      "options": [
+        {
+          "latex": "\\det A^{-1} = (\\det A)^{-1}",
+          "fallback": "det A⁻¹ = (det A)⁻¹"
+        },
+        {
+          "latex": "\\operatorname{adj} A = |A| A^{-1}",
+          "fallback": "adj A = |A| A⁻¹"
+        },
+        {
+          "latex": "(ABC)^{-1} = C^{-1} B^{-1} A^{-1}",
+          "fallback": "(ABC)⁻¹ = C⁻¹B⁻¹A⁻¹"
+        },
+        {
+          "latex": "\\operatorname{adj}(AB) = (\\operatorname{adj} A)(\\operatorname{adj} B)",
+          "fallback": "adj(AB) = (adj A)(adj B)"
+        }
+      ],
+      "correctOption": 3,
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Tests matrix-algebra reversal law: adj(AB) = (adj B)(adj A), distinguishing the single false identity."
+      },
+      "verifiedAgainstImage": true,
+      "sourceCheckNotes": "Printed English says 'of some order' (Tamil: 'ஏதேனுமொரு வரிசையில்'), transcribed faithfully as printed; mathematically means a common order."
+    },
+    "tn-dge-g12-2024-mar-maths-q20": {
+      "pdfPage": 96,
+      "en": "A zero of {{0}} is :",
+      "ta": "{{0}} -ன் ஒரு பூச்சியமாக்கி :",
+      "notation": [
+        {
+          "latex": "x^3 + 64",
+          "fallback": "x³ + 64"
+        }
+      ],
+      "options": [
+        {
+          "latex": "4i",
+          "fallback": "4i"
+        },
+        "0",
+        {
+          "latex": "-4",
+          "fallback": "−4"
+        },
+        "4"
+      ],
+      "correctOption": 2,
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Direct substitution shows (−4)³ + 64 = 0."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q21": {
+      "pdfPage": 96,
+      "en": "Simplify : {{0}}",
+      "ta": "சுருக்குக : {{0}}",
+      "notation": [
+        {
+          "latex": "\\sum_{n=1}^{12} i^n",
+          "fallback": "∑(n=1 to 12) iⁿ"
+        }
+      ],
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Uses the four-term cyclic property of powers of i to group twelve consecutive terms into three zero blocks."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q22": {
+      "pdfPage": 96,
+      "en": "If {{0}} and {{1}} are the roots of the quadratic equation {{2}}, construct a quadratic equation whose roots are {{3}} and {{4}}.",
+      "ta": "{{2}} எனும் இருபடிச் சமன்பாட்டின் மூலங்கள் {{0}} மற்றும் {{1}} எனில் {{3}} மற்றும் {{4}} ஆகியவற்றை மூலங்களாகக் கொண்ட ஒரு இருபடிச் சமன்பாட்டை உருவாக்கவும்.",
+      "notation": [
+        {
+          "latex": "\\alpha",
+          "fallback": "α"
+        },
+        {
+          "latex": "\\beta",
+          "fallback": "β"
+        },
+        {
+          "latex": "2x^2 - 7x + 13 = 0",
+          "fallback": "2x² − 7x + 13 = 0"
+        },
+        {
+          "latex": "\\alpha^2",
+          "fallback": "α²"
+        },
+        {
+          "latex": "\\beta^2",
+          "fallback": "β²"
+        }
+      ],
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Routine Vieta relations computing α² + β² = (α + β)² − 2αβ and α²β² = (αβ)² with fractional arithmetic."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q23": {
+      "pdfPage": 97,
+      "en": "Find {{0}} for {{1}} and evaluate it for {{2}} and {{3}}.",
+      "ta": "{{1}} என்ற சார்பிற்கு {{0}} காண்க. மற்றும் {{2}} மற்றும் {{3}} எனும் போது {{0}} -ஐ மதிப்பிடுக.",
+      "notation": [
+        {
+          "latex": "df",
+          "fallback": "df"
+        },
+        {
+          "latex": "f(x) = x^2 + 3x",
+          "fallback": "f(x) = x² + 3x"
+        },
+        {
+          "latex": "x = 3",
+          "fallback": "x = 3"
+        },
+        {
+          "latex": "dx = 0.02",
+          "fallback": "dx = 0.02"
+        }
+      ],
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Directly differentiates a polynomial to obtain df = f'(x) dx and evaluates at given numerical inputs."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q24": {
+      "pdfPage": 97,
+      "en": "Find the differential equation for the family of all straight lines passing through the origin.",
+      "ta": "ஆதி வழியாகச் செல்லும் நேர்க்கோடுகளின் தொகுதியின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
+      "notation": [],
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Starts from y = mx, differentiates once, and eliminates the single slope parameter m."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q25": {
+      "pdfPage": 97,
+      "en": "For the random variable {{0}} with the given probability mass function.\n{{1}}\nFind the Mean.",
+      "ta": "சமவாய்ப்பு மாறி {{0}} -ன் நிகழ்தகவு அடர்த்தி சார்பு {{1}}\nசராசரி காண்க.",
+      "notation": [
+        {
+          "latex": "X",
+          "fallback": "X"
+        },
+        {
+          "latex": "f(x) = \\begin{cases} 2(x - 1), & 1 < x < 2 \\\\ 0, & x \\notin (1, 2) \\end{cases}",
+          "fallback": "f(x) = { 2(x − 1), 1 < x < 2; 0, x ∉ (1, 2) }"
+        }
+      ],
+      "difficulty": {
+        "level": "moderate",
+        "rationale": "Requires integrating x f(x) over (1, 2) and recognizing that f(x) is a continuous density despite the English terminology slip."
+      },
+      "verifiedAgainstImage": true,
+      "sourceCheckNotes": "Printed English says 'probability mass function' while Tamil correctly prints 'நிகழ்தகவு அடர்த்தி சார்பு' (probability density function), consistent with EARLIER_PAPERS_WORKING.json. Printed second branch reads 'otherwise' (English) / 'பிற மதிப்புகளுக்கு' (Tamil), represented in language-neutral KaTeX as x ∉ (1, 2)."
+    },
+    "tn-dge-g12-2024-mar-maths-q26": {
+      "pdfPage": 97,
+      "en": "Find the general equation of a circle with centre {{0}} and radius 3 units.",
+      "ta": "மையம் {{0}} மற்றும் ஆரம் 3 அலகுகள் கொண்ட வட்டத்தின் பொதுவடிவச் சமன்பாடு காண்க.",
+      "notation": [
+        {
+          "latex": "(-3, -4)",
+          "fallback": "(−3, −4)"
+        }
+      ],
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Direct expansion of the centre-radius circle formula (x + 3)² + (y + 4)² = 3² into general form."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q27": {
+      "pdfPage": 98,
+      "en": "Find the rank of the matrix {{0}}.",
+      "ta": "{{0}} என்ற அணியின் அணித்தரம் காண்க.",
+      "notation": [
+        {
+          "latex": "\\begin{bmatrix} -1 & 3 \\\\ 4 & -7 \\\\ 3 & -4 \\end{bmatrix}",
+          "fallback": "[[−1, 3], [4, −7], [3, −4]]"
+        }
+      ],
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Computing a single non-vanishing 2 × 2 minor immediately fixes the rank of a 3 × 2 matrix as 2."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q28": {
+      "pdfPage": 98,
+      "en": "Evaluate : {{0}}",
+      "ta": "மதிப்பிடுக : {{0}}",
+      "notation": [
+        {
+          "latex": "\\int_{0}^{\\frac{\\pi}{2}} \\sin^{10} x \\, dx",
+          "fallback": "∫₀^(π/2) sin¹⁰ x dx"
+        }
+      ],
+      "difficulty": {
+        "level": "moderate",
+        "rationale": "Applies the even-power reduction formula accurately over five factors and simplifies the resulting rational multiple of π."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q29": {
+      "pdfPage": 98,
+      "en": "Evaluate : {{0}}",
+      "ta": "கணக்கிடுக : {{0}}",
+      "notation": [
+        {
+          "latex": "\\lim_{x \\to 1} \\dfrac{x^2 - 3x + 2}{x^2 - 4x + 3}",
+          "fallback": "lim(x→1) (x² − 3x + 2)/(x² − 4x + 3)"
+        }
+      ],
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Resolves a basic 0/0 indeterminate form by factoring out (x − 1) or a single step of L'Hôpital's rule."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q30": {
+      "pdfPage": 98,
+      "en": "Show that the vectors {{0}}, {{1}} and {{2}} are coplanar.",
+      "ta": "{{0}}, {{1}}, {{2}} ஆகிய வெக்டர்கள் ஒரு தள வெக்டர்களாகும் என நிரூபிக்கவும்.",
+      "notation": [
+        {
+          "latex": "2\\vec{i} - \\vec{j} + 3\\vec{k}",
+          "fallback": "2i⃗ − j⃗ + 3k⃗"
+        },
+        {
+          "latex": "\\vec{i} - \\vec{j}",
+          "fallback": "i⃗ − j⃗"
+        },
+        {
+          "latex": "3\\vec{i} - \\vec{j} + 6\\vec{k}",
+          "fallback": "3i⃗ − j⃗ + 6k⃗"
+        }
+      ],
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Straightforward evaluation of a 3 × 3 scalar triple product determinant to show it equals zero."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q31": {
+      "pdfPage": 99,
+      "en": "Show that {{0}}, {{1}}.",
+      "ta": "{{0}}, {{1}} எனக் காட்டுக.",
+      "notation": [
+        {
+          "latex": "\\cot^{-1}\\!\\left(\\dfrac{1}{\\sqrt{x^2 - 1}}\\right) = \\sec^{-1} x",
+          "fallback": "cot⁻¹(1/√(x² − 1)) = sec⁻¹ x"
+        },
+        {
+          "latex": "|x| > 1",
+          "fallback": "|x| > 1"
+        }
+      ],
+      "difficulty": {
+        "level": "moderate",
+        "rationale": "Uses inverse-trigonometric substitution x = sec θ and requires attention to principal-value domain restrictions for x < −1."
+      },
+      "verifiedAgainstImage": true,
+      "sourceCheckNotes": "Printed condition |x| > 1 includes x < −1 where the principal-range LHS equals sec⁻¹|x| rather than sec⁻¹ x, consistent with EARLIER_PAPERS_WORKING.json."
+    },
+    "tn-dge-g12-2024-mar-maths-q32": {
+      "pdfPage": 99,
+      "en": "Find the equation of tangent and normal to the parabola {{0}} at {{1}}.",
+      "ta": "{{0}} என்ற பரவளையத்திற்கு {{1}} என்ற புள்ளியில் தொடுகோடு மற்றும் செங்கோட்டுச் சமன்பாடுகளைக் காண்க.",
+      "notation": [
+        {
+          "latex": "x^2 + 6x + 4y + 5 = 0",
+          "fallback": "x² + 6x + 4y + 5 = 0"
+        },
+        {
+          "latex": "(1, -3)",
+          "fallback": "(1, −3)"
+        }
+      ],
+      "difficulty": {
+        "level": "moderate",
+        "rationale": "Requires implicit differentiation (or tangent replacement formula) at the boundary point and forming both tangent and perpendicular normal equations."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q33": {
+      "pdfPage": 99,
+      "en": "Prove that {{0}}.",
+      "ta": "{{0}} என நிறுவுக.",
+      "notation": [
+        {
+          "latex": "\\left[\\vec{a} - \\vec{b}, \\vec{b} - \\vec{c}, \\vec{c} - \\vec{a}\\right] = 0",
+          "fallback": "[a⃗ − b⃗, b⃗ − c⃗, c⃗ − a⃗] = 0"
+        }
+      ],
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Short algebraic proof using linearity of the scalar triple product or noting the three vectors sum to zero."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q34": {
+      "pdfPage": 99,
+      "en": "If {{0}}, prove that {{1}}.",
+      "ta": "{{0}} எனில், {{1}} என நிறுவுக.",
+      "notation": [
+        {
+          "latex": "u(x, y) = \\dfrac{x^2 + y^2}{\\sqrt{x + y}}",
+          "fallback": "u(x, y) = (x² + y²)/√(x + y)"
+        },
+        {
+          "latex": "x\\dfrac{\\partial u}{\\partial x} + y\\dfrac{\\partial u}{\\partial y} = \\dfrac{3}{2}u",
+          "fallback": "x(∂u/∂x) + y(∂u/∂y) = (3/2)u"
+        }
+      ],
+      "difficulty": {
+        "level": "moderate",
+        "rationale": "Tests verification of homogeneity degree 3/2 and clean invocation of Euler's theorem for homogeneous functions."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q35": {
+      "pdfPage": 99,
+      "en": "Find two positive numbers whose sum is 12 and their product is maximum.",
+      "ta": "இரண்டு மிகை எண்களின் கூட்டுத் தொகை 12, மேலும் அதன் பெருக்குத் தொகை பெருமம் எனில், அந்த எண்களைக் காண்க.",
+      "notation": [],
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Single-variable quadratic optimization using first- and second-derivative tests on P(x) = x(12 − x)."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q36": {
+      "pdfPage": 100,
+      "en": "Evaluate : {{0}}",
+      "ta": "மதிப்பு காண்க : {{0}}",
+      "notation": [
+        {
+          "latex": "\\int_{\\frac{\\pi}{8}}^{\\frac{3\\pi}{8}} \\dfrac{1}{1 + \\sqrt{\\tan x}} \\, dx",
+          "fallback": "∫_(π/8)^(3π/8) (1/(1 + √(tan x))) dx"
+        }
+      ],
+      "difficulty": {
+        "level": "moderate",
+        "rationale": "Classic application of the reflection property ∫ₐᵇ f(x) dx = ∫ₐᵇ f(a + b − x) dx with a + b = π/2."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q37": {
+      "pdfPage": 100,
+      "en": "Simplify {{0}} into rectangular form.",
+      "ta": "{{0}} -ஐ செவ்வக வடிவில் சுருக்குக.",
+      "notation": [
+        {
+          "latex": "\\left(\\dfrac{1 + i}{1 - i}\\right)^3 - \\left(\\dfrac{1 - i}{1 + i}\\right)^3",
+          "fallback": "((1 + i)/(1 − i))³ − ((1 − i)/(1 + i))³"
+        }
+      ],
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Rationalizing the complex quotients immediately reduces the terms to i³ − (−i)³ = −2i."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q38": {
+      "pdfPage": 100,
+      "en": "Solve : {{0}}",
+      "ta": "தீர்க்க : {{0}}",
+      "notation": [
+        {
+          "latex": "(1 + x^2)\\dfrac{dy}{dx} = 1 + y^2",
+          "fallback": "(1 + x²)(dy/dx) = 1 + y²"
+        }
+      ],
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Directly separable first-order ODE integrating to standard inverse-tangent antiderivatives."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q39": {
+      "pdfPage": 100,
+      "en": "Three fair coins are tossed simultaneously. Find the probability mass function for number of heads occurred.",
+      "ta": "மூன்று சீரான நாணயங்கள் ஒரே நேரத்தில் சுண்டப்படுகின்றன. கிடைக்கும் தலைகளின் எண்ணிக்கைக்கான நிகழ்தகவு நிறை சார்பினைக் காண்க.",
+      "notation": [],
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Enumerates an 8-outcome sample space to assign discrete probabilities for X = 0, 1, 2, 3 heads."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q40": {
+      "pdfPage": 100,
+      "en": "If {{0}}, then find {{1}}.",
+      "ta": "{{0}} எனில் {{1}} -வை காண்க.",
+      "notation": [
+        {
+          "latex": "A = \\begin{bmatrix} 2 & -1 & 3 \\\\ -5 & 3 & 1 \\\\ -3 & 2 & 3 \\end{bmatrix}",
+          "fallback": "A = [[2, −1, 3], [−5, 3, 1], [−3, 2, 3]]"
+        },
+        {
+          "latex": "|\\operatorname{adj}(\\operatorname{adj} A)|",
+          "fallback": "|adj(adj A)|"
+        }
+      ],
+      "difficulty": {
+        "level": "moderate",
+        "rationale": "Combines 3 × 3 determinant evaluation with the repeated-adjugate determinant formula |adj(adj A)| = |A|⁽ⁿ⁻¹⁾²."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q41-a": {
+      "pdfPage": 101,
+      "en": "Find the angle between the curves {{0}} and {{1}}.",
+      "ta": "{{0}} மற்றும் {{1}} ஆகிய வளைவரைகளுக்கு இடைப்பட்ட கோணம் காண்க.",
+      "notation": [
+        {
+          "latex": "y = x^2",
+          "fallback": "y = x²"
+        },
+        {
+          "latex": "y = (x - 3)^2",
+          "fallback": "y = (x − 3)²"
+        }
+      ],
+      "difficulty": {
+        "level": "moderate",
+        "rationale": "Requires finding the point of intersection, computing both tangent slopes, and applying the angle-between-lines formula."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q41-b": {
+      "pdfPage": 101,
+      "en": "Solve : {{0}}",
+      "ta": "தீர்க்க : {{0}}",
+      "notation": [
+        {
+          "latex": "\\tan^{-1}\\!\\left(\\dfrac{x - 1}{x - 2}\\right) + \\tan^{-1}\\!\\left(\\dfrac{x + 1}{x + 2}\\right) = \\dfrac{\\pi}{4}",
+          "fallback": "tan⁻¹((x − 1)/(x − 2)) + tan⁻¹((x + 1)/(x + 2)) = π/4"
+        }
+      ],
+      "difficulty": {
+        "level": "challenging",
+        "rationale": "Involves rational simplification under the tan⁻¹ addition identity plus verifying that both algebraic roots satisfy principal ranges."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q42-a": {
+      "pdfPage": 101,
+      "en": "A six sided die is marked ‘1’ on one face, ‘3’ on two of its faces, and ‘5’ on remaining three faces. The die is thrown twice. If {{0}} denotes the total score in two throws, find :\n(i) the probability mass function\n(ii) the cumulative distribution function\n(iii) {{1}}",
+      "ta": "ஓர் அறுபக்க பகடையின் ஒரு பக்கத்தில் ‘1’ எனவும், இரு பக்கங்களில் ‘3’ எனவும் மற்றும் ஏனைய மூன்று பக்கங்களில் ‘5’ எனவும் குறிக்கப்பட்டுள்ளது. பகடை இரு முறை வீசப்படுகிறது. இரு முறை வீசப்பட்டதின் மொத்த எண்ணிக்கையை {{0}} குறிக்கிறது எனில்,\n(i) நிகழ்தகவு நிறை சார்பு\n(ii) குவிவு பரவல் சார்பு\n(iii) {{1}} -யை காண்க.",
+      "notation": [
+        {
+          "latex": "X",
+          "fallback": "X"
+        },
+        {
+          "latex": "P(4 \\le X < 10)",
+          "fallback": "P(4 ≤ X < 10)"
+        }
+      ],
+      "difficulty": {
+        "level": "challenging",
+        "rationale": "Multi-part probability problem requiring a 36-cell weighted outcome table, piecewise CDF construction, and strict/non-strict inequality evaluation."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q42-b": {
+      "pdfPage": 101,
+      "en": "If {{0}} is a complex number such that {{1}}, show that the locus of {{2}} is {{3}}.",
+      "ta": "{{0}} என்ற ஏதேனும் ஒரு கலப்பெண் {{1}} எனுமாறு அமைந்தால் {{2}} -ன் நியமப்பாதை {{3}} எனக் காட்டுக.",
+      "notation": [
+        {
+          "latex": "z = x + iy",
+          "fallback": "z = x + iy"
+        },
+        {
+          "latex": "\\operatorname{Im}\\!\\left(\\dfrac{2z + 1}{iz + 1}\\right) = 0",
+          "fallback": "Im((2z + 1)/(iz + 1)) = 0"
+        },
+        {
+          "latex": "z",
+          "fallback": "z"
+        },
+        {
+          "latex": "2x^2 + 2y^2 + x - 2y = 0",
+          "fallback": "2x² + 2y² + x − 2y = 0"
+        }
+      ],
+      "difficulty": {
+        "level": "moderate",
+        "rationale": "Substitutes z = x + iy, multiplies by the complex conjugate of the denominator, and isolates the vanishing imaginary part carefully."
+      },
+      "verifiedAgainstImage": true,
+      "sourceCheckNotes": "The denominator iz + 1 vanishes at (0, 1), so that point is excluded from the true locus, consistent with EARLIER_PAPERS_WORKING.json."
+    },
+    "tn-dge-g12-2024-mar-maths-q43-a": {
+      "pdfPage": 102,
+      "en": "A conical water tank with vertex down of 12 meters height has a radius of 5 meters at the top. If water flows into the tank at a rate 10 cubic m/min, how fast is the depth of the water increases when the water is 8 metres deep ?",
+      "ta": "தலைகீழாக வைக்கப்பட்ட ஒரு நேர்வட்டக் கூம்பின் வடிவில் உள்ள ஒரு நீர்நிலைத் தொட்டியின் ஆழம் 12 மீட்டர் மற்றும் மேலுள்ள வட்டத்தின் ஆரம் 5 மீட்டர் என்க. நிமிடத்திற்கு 10 கனமீட்டர் வேகத்தில் நீர் பாய்ச்சப்படுகிறது எனில், 8 மீட்டர் ஆழத்தில் நீர் இருக்கும்போது நீரின் ஆழம் அதிகரிக்கும் வீதம் என்ன ?",
+      "notation": [],
+      "difficulty": {
+        "level": "challenging",
+        "rationale": "Related-rates word problem combining similar-triangle radius elimination r = (5/12)h with chain-rule differentiation of cone volume."
+      },
+      "verifiedAgainstImage": true,
+      "sourceCheckNotes": "Transcribed faithfully as printed, including 'meters'/'metres' spelling variation and 'how fast is the depth of the water increases'."
+    },
+    "tn-dge-g12-2024-mar-maths-q43-b": {
+      "pdfPage": 102,
+      "en": "Prove by vector method that {{0}}.",
+      "ta": "வெக்டர் முறையில் {{0}} என நிறுவுக.",
+      "notation": [
+        {
+          "latex": "\\sin(\\alpha - \\beta) = \\sin\\alpha \\cos\\beta - \\cos\\alpha \\sin\\beta",
+          "fallback": "sin(α − β) = sin α cos β − cos α sin β"
+        }
+      ],
+      "difficulty": {
+        "level": "challenging",
+        "rationale": "Geometric vector-cross-product proof requiring careful unit-vector setup in the xy-plane and consistent orientation along the k⃗-axis."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q44-a": {
+      "pdfPage": 102,
+      "en": "Assume that water issuing from the end of horizontal pipe, 7.5 m above the ground, describes a parabolic path. The vertex of the parabolic path is at the end of the pipe. At a position 2.5 m below the line of the pipe, the flow of water has curved outward 3 m beyond the vertical line through the end of the pipe. How far beyond this vertical line will the water strike the ground ?",
+      "ta": "தரைமட்டத்திலிருந்து 7.5 மீ உயரத்தில் தரைக்கு இணையாகப் பொருத்தப்பட்ட ஒரு குழாயிலிருந்து வெளியேறும் நீர் தரையைத் தொடும் பாதை ஒரு பரவளையத்தை ஏற்படுத்துகிறது. மேலும் இந்தப் பரவளையப் பாதையின் முனை குழாயின் வாயில் அமைகிறது. குழாய் மட்டத்திற்கு 2.5 மீ கீழே நீரின் பாய்வானது குழாயின் முனை வழியாகச் செல்லும் நிலை குத்துக் கோட்டிற்கு 3 மீ தூரத்தில் உள்ளது எனில், குத்துக் கோட்டிலிருந்து எவ்வளவு தூரத்திற்கு அப்பால் நீரானது தரையில் விழும் என்பதைக் காண்க.",
+      "notation": [],
+      "difficulty": {
+        "level": "moderate",
+        "rationale": "Applied analytic-geometry modeling: sets up a downward parabola x² = −4ay at the vertex, solves for 4a, and evaluates at ground depth y = −7.5."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q44-b": {
+      "pdfPage": 102,
+      "en": "Solve the Linear differential equation {{0}}.",
+      "ta": "பின்வரும் நேரியல் வகைக்கெழுச் சமன்பாட்டின் தீர்வு காண்க\n{{0}}.",
+      "notation": [
+        {
+          "latex": "\\dfrac{dy}{dx} + \\dfrac{y}{x} = \\sin x",
+          "fallback": "dy/dx + y/x = sin x"
+        }
+      ],
+      "difficulty": {
+        "level": "moderate",
+        "rationale": "First-order linear ODE requiring the integrating factor x followed by integration by parts on ∫ x sin x dx."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q45-a": {
+      "pdfPage": 103,
+      "en": "The rate of increase in the number of bacteria in a certain bacteria culture is proportional to the number present. Given that the number triples in 5 hours, find how many bacteria will be present after 10 hours ?",
+      "ta": "நுண்ணுயிர்களின் பெருக்கத்தில், பாக்டீரியாக்களின் எண்ணிக்கையின் பெருக்க வீதமானது அதில் காணப்படும் பாக்டீரியாக்களின் எண்ணிக்கையின் விகிதமாக உள்ளது. இப்பெருக்கத்தால் பாக்டீரியாவின் எண்ணிக்கை 5 மணி நேரத்தில் மும்மடங்காகிறது எனில், 10 மணி நேர முடிவில் பாக்டீரியாக்களின் எண்ணிக்கை என்னவாக இருக்கும் ?",
+      "notation": [],
+      "difficulty": {
+        "level": "moderate",
+        "rationale": "Translates an exponential-growth word problem into dN/dt = kN, solves the separable ODE, and applies the t = 5 condition to evaluate at t = 10."
+      },
+      "verifiedAgainstImage": true,
+      "sourceCheckNotes": "Initial population N(0) is not given numerically, so the answer is 9 times the initial count, consistent with EARLIER_PAPERS_WORKING.json."
+    },
+    "tn-dge-g12-2024-mar-maths-q45-b": {
+      "pdfPage": 103,
+      "en": "Find the vector and Cartesian equations of the plane containing {{0}} and parallel to the line {{1}}.",
+      "ta": "{{0}} என்ற கோட்டை உள்ளடக்கியதும் {{1}} என்ற கோட்டிற்கு இணையானதுமான தளத்தின் வெக்டர் மற்றும் கார்டீசியன் சமன்பாடுகளைக் காண்க.",
+      "notation": [
+        {
+          "latex": "\\dfrac{x - 2}{2} = \\dfrac{y - 2}{3} = \\dfrac{z - 1}{3}",
+          "fallback": "(x − 2)/2 = (y − 2)/3 = (z − 1)/3"
+        },
+        {
+          "latex": "\\dfrac{x + 1}{3} = \\dfrac{y - 1}{2} = \\dfrac{z + 1}{1}",
+          "fallback": "(x + 1)/3 = (y − 1)/2 = (z + 1)/1"
+        }
+      ],
+      "difficulty": {
+        "level": "challenging",
+        "rationale": "3D vector geometry requiring extraction of a base point and two non-parallel direction vectors, cross-product normal, and both parametric/non-parametric vector and Cartesian forms."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q46-a": {
+      "pdfPage": 103,
+      "en": "Find the area of the region bounded by the ellipse\n{{0}}",
+      "ta": "{{0}} என்ற நீள்வட்டத்தினால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.",
+      "notation": [
+        {
+          "latex": "\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1",
+          "fallback": "x²/a² + y²/b² = 1"
+        }
+      ],
+      "difficulty": {
+        "level": "moderate",
+        "rationale": "Applies four-quadrant symmetry and evaluates ∫₀ᵃ √(a² − x²) dx via standard formula or trigonometric substitution to obtain πab."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q46-b": {
+      "pdfPage": 103,
+      "en": "Find the vertex, focus and equation of the directrix of the parabola {{0}}.",
+      "ta": "{{0}} என்ற பரவளையத்தின் முனை, குவியம், இயக்குவரையின் சமன்பாடு காண்க.",
+      "notation": [
+        {
+          "latex": "y^2 - 4y - 8x + 12 = 0",
+          "fallback": "y² − 4y − 8x + 12 = 0"
+        }
+      ],
+      "difficulty": {
+        "level": "moderate",
+        "rationale": "Completes the square to shift the parabola to (y − 2)² = 8(x − 1) and translates standard vertex, focus, and directrix parameters."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q47-a": {
+      "pdfPage": 104,
+      "en": "Show that\n{{0}}",
+      "ta": "{{0}} எனக் காட்டுக.",
+      "notation": [
+        {
+          "latex": "p \\leftrightarrow q \\equiv ((\\sim p) \\lor q) \\land ((\\sim q) \\lor p)",
+          "fallback": "p ↔ q ≡ ((~p) ∨ q) ∧ ((~q) ∨ p)"
+        }
+      ],
+      "difficulty": {
+        "level": "easy",
+        "rationale": "Standard four-row truth-table verification or direct equivalence proof of the biconditional connective."
+      },
+      "verifiedAgainstImage": true
+    },
+    "tn-dge-g12-2024-mar-maths-q47-b": {
+      "pdfPage": 104,
+      "en": "Solve the system of linear equations by Cramer's Rule.\n{{0}},\n{{1}},\n{{2}}",
+      "ta": "பின்வரும் நேரியச் சமன்பாடுகளின் தொகுப்பை கிராமரின் விதிப்படி தீர்க்க.\n{{0}},\n{{1}},\n{{2}}",
+      "notation": [
+        {
+          "latex": "\\dfrac{3}{x} - \\dfrac{4}{y} - \\dfrac{2}{z} - 1 = 0",
+          "fallback": "3/x − 4/y − 2/z − 1 = 0"
+        },
+        {
+          "latex": "\\dfrac{1}{x} + \\dfrac{2}{y} + \\dfrac{1}{z} - 2 = 0",
+          "fallback": "1/x + 2/y + 1/z − 2 = 0"
+        },
+        {
+          "latex": "\\dfrac{2}{x} - \\dfrac{5}{y} - \\dfrac{4}{z} + 1 = 0",
+          "fallback": "2/x − 5/y − 4/z + 1 = 0"
+        }
+      ],
+      "difficulty": {
+        "level": "challenging",
+        "rationale": "Requires reciprocal substitution (a, b, c) = (1/x, 1/y, 1/z), four 3 × 3 determinant evaluations with careful sign tracking, and back-inversion."
+      },
+      "verifiedAgainstImage": true
+    }
+  }
+}
