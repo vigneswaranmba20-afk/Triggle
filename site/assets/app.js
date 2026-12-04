@@ -609,9 +609,9 @@
    for(const block of $('lessonCard').querySelectorAll('.triggle-tex, .triggle-table-wrap')){
     if(block.closest('[hidden]'))continue;
     lessonMathObserver.observe(block);
-    // The KaTeX layer can be inline or fixed to the formula width. Observe the
-    // glyph boxes that actually resize as math fonts replace the fallbacks.
-    for(const content of block.querySelectorAll('.katex-html > .base, table')){
+    // Observe the whole KaTeX layer and the glyph boxes within it. The layer
+    // can be inline or fixed to the formula width as fonts replace fallbacks.
+    for(const content of block.querySelectorAll('.katex-html, .katex-html > .base, table')){
      lessonMathObserver.observe(content);
     }
    }
