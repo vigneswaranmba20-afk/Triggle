@@ -449,6 +449,15 @@
   "scope": "Browser and computational observations. Editorial, physical-device, prescribed 2026–27 edition and candidate-production verification remain open.",
   "implementationCommit": "be5f70ce026cf23c90fadecad52d4078252d42c2",
   "candidateQualityRun": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47346909701",
+  "candidateQualityRunResult": "success",
+  "candidateHostedRequiredJobs": {
+    "fullChromiumWebKitShardsPassed": 4,
+    "grade12PublishedPreviewIntegrity": "success",
+    "unitAndCurriculumVerification": "success",
+    "firestoreAuthorization": "success",
+    "qualityGate": "success",
+    "productionPublication": "skipped"
+  },
   "precedingQualityRun": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47344102635",
   "precedingQualityRunResult": "success",
   "localBrowserSuite": {
