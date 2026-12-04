@@ -269,6 +269,10 @@ async function main() {
       assert.equal(await page.locator('.workspace').evaluate(el=>el.inert),true);
       await page.locator('#search').focus();
       await page.keyboard.press('Tab');
+      assert.equal(await page.locator('#exerciseList [data-chapter-id]').first().evaluate(el=>el===document.activeElement),true,
+        'Tab moves from search into the chapter list');
+      await page.locator('#sidebar [data-triggle-about]').focus();
+      await page.keyboard.press('Tab');
       assert.equal(await page.locator('#sidebar .side-brand').evaluate(el=>el===document.activeElement),true);
       await page.keyboard.press('Escape');
       assert.equal(await trigger.getAttribute('aria-expanded'),'false');
