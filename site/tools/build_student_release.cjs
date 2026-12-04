@@ -353,11 +353,11 @@ function buildStudentRelease(out, {androidRelease} = {}) {
     const temporary = fs.mkdtempSync(path.join(os.tmpdir(), 'samacheer-g12-'));
     try {
       const built = path.join(temporary, 'reader');
-      execFileSync('python3', [path.resolve(source, '../development/g12/build.py'), built], {stdio:'inherit'});
+      execFileSync('python3', [path.resolve(source, '../development/g12/build.py'), '--production', built], {stdio:'inherit'});
       const dest = path.join(out,'g12-preview');
       assert(!fs.existsSync(dest),'Use a fresh staging copy for Grade 12 preview');
       fs.cpSync(built,dest,{recursive:true});
-      fs.rmSync(path.join(dest,'.g12-preview'),{force:true});
+      for (const marker of ['.g12-preview', '.infinity-review']) fs.rmSync(path.join(dest,marker),{force:true});
       assert(fs.existsSync(path.join(dest,'questions.json')),'Missing Grade 12 data');
     } finally { fs.rmSync(temporary,{recursive:true,force:true}); }
   }

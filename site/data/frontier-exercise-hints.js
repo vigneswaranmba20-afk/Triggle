@@ -1134,44 +1134,44 @@
     "பகுதிநேரம் மட்டும், முழுநேரம் மட்டும், இரு வகையும் ஆகிய மூன்று பிரிவுகளும் ஒன்றையொன்று விலக்குபவை."
   ],
   "g9-ch9-ex9.3-q1": [
-    "Identify what the question is asking about.",
-    "வினாவில் குறிப்பிடப்பட்ட கருத்தை அடையாளம் காண்க."
+    "Compare the names of the experiment, a result and a numerical measure of uncertainty.",
+    "முயற்சி, அதன் முடிவு, உறுதியின்மையை அளவிடும் எண் ஆகியவற்றின் பெயர்களை வேறுபடுத்துக."
   ],
   "g9-ch9-ex9.3-q2": [
-    "Identify what the question is asking about.",
-    "வினாவில் குறிப்பிடப்பட்ட கருத்தை அடையாளம் காண்க."
+    "Use an impossible event and a certain event to locate the ends of the probability scale.",
+    "நிகழ முடியாத நிகழ்ச்சியையும் உறுதியாக நிகழும் நிகழ்ச்சியையும் கொண்டு நிகழ்தகவு அளவுகோலின் எல்லைகளைக் காண்க."
   ],
   "g9-ch9-ex9.3-q3": [
-    "Identify what the question is asking about.",
-    "வினாவில் குறிப்பிடப்பட்ட கருத்தை அடையாளம் காண்க."
+    "Imagine repeating the experiment and recording how often the event occurs. Match that method to its name.",
+    "சோதனையைப் பலமுறை செய்து, நிகழ்ச்சி எத்தனை முறை நிகழ்கிறது எனப் பதிவு செய்வதாகக் கருதுக. இம்முறைக்குப் பொருந்தும் பெயரைத் தேர்ந்தெடுக்கவும்."
   ],
   "g9-ch9-ex9.3-q4": [
-    "Identify what the question is asking about.",
-    "வினாவில் குறிப்பிடப்பட்ட கருத்தை அடையாளம் காண்க."
+    "Write probability as a fraction of two counts. Check the possible sign of each count.",
+    "நிகழ்தகவை இரு எண்ணிக்கைகளின் பின்னமாக எழுதுக. ஒவ்வோர் எண்ணிக்கைக்கும் என்ன குறி இருக்க முடியும் எனச் சரிபார்க்கவும்."
   ],
   "g9-ch9-ex9.3-q5": [
-    "Identify what the question is asking about.",
-    "வினாவில் குறிப்பிடப்பட்ட கருத்தை அடையாளம் காண்க."
+    "Group all the possible outcomes as one event. Ask whether each trial must land in this group.",
+    "எல்லா முடிவுகளையும் ஒரே நிகழ்ச்சியாகக் கருதுக. ஒவ்வொரு முயற்சியின் முடிவும் இந்த நிகழ்ச்சிக்குள் இருக்குமா எனச் சிந்திக்கவும்."
   ],
   "g9-ch9-ex9.3-q6": [
-    "Identify what the question is asking about.",
-    "வினாவில் குறிப்பிடப்பட்ட கருத்தை அடையாளம் காண்க."
+    "Separate the sample space into A and the outcomes outside A. Write what their probabilities add up to.",
+    "முடிவுக் கணத்தை A, A-இல் இல்லாத முடிவுகள் என இரண்டாகப் பிரிக்கவும். அவற்றின் நிகழ்தகவுகளின் கூடுதலை எழுதுக."
   ],
   "g9-ch9-ex9.3-q7": [
-    "Identify what the question is asking about.",
-    "வினாவில் குறிப்பிடப்பட்ட கருத்தை அடையாளம் காண்க."
+    "Place the four choices on a number line and check which one is outside the probability scale.",
+    "நான்கு தெரிவுகளையும் எண்ணுக்கோட்டில் குறிக்கவும். நிகழ்தகவு அளவுகோலுக்கு வெளியே இருப்பதைக் கண்டறியவும்."
   ],
   "g9-ch9-ex9.3-q8": [
-    "Identify what the question is asking about.",
-    "வினாவில் குறிப்பிடப்பட்ட கருத்தை அடையாளம் காண்க."
+    "Think of one coin toss. Distinguish the act of tossing from the particular result you record.",
+    "ஒருமுறை நாணயத்தைச் சுண்டுவதாக எண்ணுக. சுண்டும் செயலையும் பதிவுசெய்யும் குறிப்பிட்ட முடிவையும் வேறுபடுத்துக."
   ],
   "g9-ch9-ex9.3-q9": [
-    "Identify what the question is asking about.",
-    "வினாவில் குறிப்பிடப்பட்ட கருத்தை அடையாளம் காண்க."
+    "Roll a die in your mind and group the faces that show an even number. Find the term for that group.",
+    "பகடையை உருட்டுவதாக எண்ணி, இரட்டை எண் காட்டும் முகங்களைத் தொகுக்கவும். அத்தொகுப்புக்கு உரிய பெயரைக் காண்க."
   ],
   "g9-ch9-ex9.3-q10": [
-    "Identify what the question is asking about.",
-    "வினாவில் குறிப்பிடப்பட்ட கருத்தை அடையாளம் காண்க."
+    "Compare the chance of each face appearing. Decide whether any face should be favoured.",
+    "ஒவ்வொரு முகமும் கிடைக்கும் வாய்ப்பை ஒப்பிடுக. எந்த முகத்திற்காவது அதிக வாய்ப்பு இருக்க வேண்டுமா எனச் சிந்திக்கவும்."
   ],
   "g9-ch9-ex9.1-q9": [
     "The textbook spinner has eight equal sections numbered 1 to 8.",

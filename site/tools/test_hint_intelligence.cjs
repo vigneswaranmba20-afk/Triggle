@@ -44,6 +44,14 @@ function run() {
   assert.equal(s.classifications['Translation defective'] || 0, 0, 'Zero Translation defective hints permitted');
   assert.equal(s.classifications.Missing || 0, 0, 'Zero Missing hints permitted');
 
+  for (const [exercise, count] of [['2.9', 20], ['9.3', 10]]) {
+    const choices = audit.records.filter(row => row.grade === 9 && row.exercise === exercise);
+    assert.equal(choices.length, count, exercise);
+    for (const language of ['en', 'ta']) {
+      assert.equal(new Set(choices.map(row => row['hint_' + language])).size, count, exercise + ' ' + language);
+    }
+  }
+
   // 3. Weighted quality score benchmark >= 95/100 overall and per grade
   assert(s.average_score >= 95.0, `Overall quality score ${s.average_score} < 95.0`);
   assert(s.by_grade[9].average_score >= 95.0, `Grade 9 quality score ${s.by_grade[9].average_score} < 95.0`);

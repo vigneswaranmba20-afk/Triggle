@@ -1,0 +1,94 @@
+.infinity-nav, .infinity-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem;
+  margin-block: .8rem 1.25rem;
+}
+.infinity-nav > a, .infinity-actions > a, .infinity-actions > button, .infinity-control {
+  min-height: 44px;
+}
+.infinity-nav > a, .infinity-actions > a, .infinity-actions > button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.infinity-panel {
+  margin-block: 1rem;
+  padding: clamp(.8rem, 3vw, 1.4rem);
+  min-width: 0;
+}
+.infinity-panel > :first-child { margin-top: 0; }
+.infinity-panel > :last-child { margin-bottom: 0; }
+.infinity-panel h2 { margin-block: 0 .55rem; }
+.infinity-panel .step { margin: .35rem 0; }
+.infinity-panel .prose { margin: .45rem 0; }
+.infinity-counter { margin-block: 0 .9rem; }
+.infinity-options { display: grid; gap: .55rem; margin-block: .8rem; }
+.infinity-option {
+  display: grid;
+  grid-template-columns: auto auto minmax(0, 1fr);
+  align-items: center;
+  gap: .65rem;
+  min-height: 48px;
+  padding: .45rem .65rem;
+  border: 1px solid #b8b0a6;
+  border-radius: .65rem;
+  cursor: pointer;
+}
+.infinity-option:has(:checked) { border-color: #6e2933; outline: 1px solid #6e2933; }
+.infinity-option:focus-within, .infinity-control:focus-visible {
+  outline: 3px solid #6e2933;
+  outline-offset: 2px;
+}
+.infinity-option input { accent-color: #6e2933; }
+.infinity-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .8rem; }
+.infinity-form label, .infinity-parameter { display: grid; gap: .3rem; min-width: 0; font-weight: 650; }
+.infinity-form label, .infinity-panel summary, .infinity-review-list a { overflow-wrap: anywhere; }
+.infinity-control { max-width: 100%; padding: .3rem .45rem; font: inherit; }
+.infinity-form label { position: relative; }
+.infinity-form label::after {
+  position: absolute;
+  inset-inline-end: .85rem;
+  inset-block-end: 1.1rem;
+  width: .48rem;
+  height: .48rem;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  pointer-events: none;
+  content: '';
+}
+.infinity-form select {
+  appearance: none;
+  width: 100%;
+  min-width: 0;
+  padding-inline-end: 1.8rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.infinity-fieldset { min-width: 0; padding: 0; border: 0; margin: 0; }
+.infinity-fieldset legend, .infinity-options .formula { max-width: 100%; }
+.infinity-result { margin-block: .85rem; padding-inline-start: .75rem; border-inline-start: 3px solid #6e2933; }
+.infinity-result:empty { display: none; }
+.infinity-graph { display: block; width: 100%; max-width: 31rem; height: auto; margin: .65rem auto; }
+.infinity-graph .grid-line { stroke: #ddd8d0; stroke-width: 1; }
+.infinity-graph .axis { stroke: #696661; stroke-width: 1.35; }
+.infinity-graph text { fill: #292725; font: 13px system-ui, sans-serif; }
+.infinity-graph .primary { stroke: #204e86; }
+.infinity-graph .secondary { stroke: #914828; }
+.infinity-graph .guide { stroke-dasharray: 5 4; }
+.infinity-graph .region { fill: #d8e8f6; }
+.infinity-graph .negative-region { fill: #f0d9ce; }
+.infinity-graph .spot { fill: #204e86; stroke: white; stroke-width: 1.5; }
+.infinity-scene-controls { display: grid; gap: .7rem; margin-block: .8rem; }
+.infinity-parameter input { width: 100%; margin: 0; accent-color: #204e86; }
+.infinity-table { border-collapse: collapse; margin-block: .5rem; }
+.infinity-table th, .infinity-table td { padding: .35rem .55rem; border: 1px solid #b8b0a6; text-align: center; }
+.infinity-review-list { display: grid; gap: .55rem; padding-inline-start: 1.3rem; }
+.infinity-review-list li { padding-block: .25rem; }

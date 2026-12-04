@@ -2328,71 +2328,71 @@
     "g9-ch9-ex9.3-q1": {
       "step": 1,
       "expected": "Apply the probability rule or definition.",
-      "en": "Probability is favourable equally likely outcomes divided by all equally likely outcomes. Define the sample space before counting favourable results.",
-      "ta": "நிகழ்தகவு என்பது சாதகமான சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையை எல்லா சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையால் வகுத்த விகிதம். முதலில் முடிவுக் கணத்தை அறியவும்.",
+      "en": "A trial is the act of carrying out the experiment. An event describes what can happen. The question asks for a numerical measure of how likely it is.",
+      "ta": "சோதனையை ஒருமுறை செய்வது முயற்சி. நிகழக்கூடிய முடிவுகளை நிகழ்ச்சி குறிக்கிறது. அது நிகழ்வதற்கான வாய்ப்பை அளவிடும் எண்ணையே வினா கேட்கிறது.",
       "concept": "probability"
     },
     "g9-ch9-ex9.3-q2": {
       "step": 1,
       "expected": "Apply the probability rule or definition.",
-      "en": "Probability is favourable equally likely outcomes divided by all equally likely outcomes. Define the sample space before counting favourable results.",
-      "ta": "நிகழ்தகவு என்பது சாதகமான சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையை எல்லா சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையால் வகுத்த விகிதம். முதலில் முடிவுக் கணத்தை அறியவும்.",
+      "en": "The impossible event contains no outcomes. The certain event contains the entire sample space. Every event lies between these two cases, including the endpoints.",
+      "ta": "நிகழ முடியாத நிகழ்ச்சியில் எந்த முடிவும் இல்லை. உறுதியாக நிகழும் நிகழ்ச்சியில் முடிவுக் கணம் முழுவதும் அடங்கும். ஒவ்வொரு நிகழ்ச்சியின் நிகழ்தகவும் இவ்விரு எல்லைகளுக்கு இடையில் அல்லது எல்லையிலேயே அமையும்.",
       "concept": "probability"
     },
     "g9-ch9-ex9.3-q3": {
       "step": 1,
       "expected": "Apply the probability rule or definition.",
-      "en": "Probability is favourable equally likely outcomes divided by all equally likely outcomes. Define the sample space before counting favourable results.",
-      "ta": "நிகழ்தகவு என்பது சாதகமான சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையை எல்லா சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையால் வகுத்த விகிதம். முதலில் முடிவுக் கணத்தை அறியவும்.",
+      "en": "Relative frequency is found from recorded trials. The classical method starts with a model of equally likely outcomes and counts favourable outcomes in that model.",
+      "ta": "செய்த முயற்சிகளின் பதிவிலிருந்து சார்பு நிகழ்வெண்ணைக் காணலாம். மரபுவழி முறையில் சமவாய்ப்புள்ள முடிவுகளைக் கொண்டு சாதகமான முடிவுகளை எண்ணுகிறோம்.",
       "concept": "probability"
     },
     "g9-ch9-ex9.3-q4": {
       "step": 1,
       "expected": "Apply the probability rule or definition.",
-      "en": "Probability is favourable equally likely outcomes divided by all equally likely outcomes. Define the sample space before counting favourable results.",
-      "ta": "நிகழ்தகவு என்பது சாதகமான சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையை எல்லா சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையால் வகுத்த விகிதம். முதலில் முடிவுக் கணத்தை அறியவும்.",
+      "en": "The number of favourable outcomes cannot be negative. A count of zero can describe an impossible event, and the full count can describe a certain event.",
+      "ta": "சாதகமான முடிவுகளின் எண்ணிக்கை குறையாக இருக்க முடியாது. எண்ணிக்கை பூச்சியம் எனில் நிகழ முடியாத நிகழ்ச்சியையும், எல்லா முடிவுகளும் சாதகமானால் உறுதி நிகழ்ச்சியையும் குறிக்கலாம்.",
       "concept": "probability"
     },
     "g9-ch9-ex9.3-q5": {
       "step": 1,
       "expected": "Apply the probability rule or definition.",
-      "en": "Probability is favourable equally likely outcomes divided by all equally likely outcomes. Define the sample space before counting favourable results.",
-      "ta": "நிகழ்தகவு என்பது சாதகமான சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையை எல்லா சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையால் வகுத்த விகிதம். முதலில் முடிவுக் கணத்தை அறியவும்.",
+      "en": "In any trial, exactly one of the possible outcomes occurs. Adding their probabilities counts the whole sample space once.",
+      "ta": "ஒவ்வொரு முயற்சியிலும் சாத்தியமான முடிவுகளில் ஒன்று மட்டுமே கிடைக்கும். அவற்றின் நிகழ்தகவுகளைக் கூட்டும்போது முடிவுக் கணம் முழுவதையும் ஒருமுறை கணக்கிடுகிறோம்.",
       "concept": "probability"
     },
     "g9-ch9-ex9.3-q6": {
       "step": 1,
       "expected": "Apply the probability rule or definition.",
-      "en": "Probability is favourable equally likely outcomes divided by all equally likely outcomes. Define the sample space before counting favourable results.",
-      "ta": "நிகழ்தகவு என்பது சாதகமான சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையை எல்லா சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையால் வகுத்த விகிதம். முதலில் முடிவுக் கணத்தை அறியவும்.",
+      "en": "The groups cover the sample space without overlap. The subtraction must use the probability of A, since A itself denotes a set of outcomes.",
+      "ta": "இரு பகுதிகளும் ஒன்றுடன் ஒன்று பொதுவான முடிவின்றி முடிவுக் கணம் முழுவதையும் கொண்டுள்ளன. A என்பது முடிவுகளின் கணம் என்பதால், கழித்தலில் A-இன் நிகழ்தகவையே பயன்படுத்த வேண்டும்.",
       "concept": "probability"
     },
     "g9-ch9-ex9.3-q7": {
       "step": 1,
       "expected": "Apply the probability rule or definition.",
-      "en": "Probability is favourable equally likely outcomes divided by all equally likely outcomes. Define the sample space before counting favourable results.",
-      "ta": "நிகழ்தகவு என்பது சாதகமான சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையை எல்லா சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையால் வகுத்த விகிதம். முதலில் முடிவுக் கணத்தை அறியவும்.",
+      "en": "A half represents an event with equal chances of happening and failing to happen. Both endpoints of the probability scale are also allowed.",
+      "ta": "ஒரு பாதி என்பது நிகழ்வதற்கும் நிகழாமல் இருப்பதற்கும் சம வாய்ப்புள்ள நிகழ்ச்சியைக் குறிக்கிறது. நிகழ்தகவு அளவுகோலின் இரு எல்லை மதிப்புகளும் ஏற்கத்தக்கவை.",
       "concept": "probability"
     },
     "g9-ch9-ex9.3-q8": {
       "step": 1,
       "expected": "Apply the probability rule or definition.",
-      "en": "Probability is favourable equally likely outcomes divided by all equally likely outcomes. Define the sample space before counting favourable results.",
-      "ta": "நிகழ்தகவு என்பது சாதகமான சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையை எல்லா சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையால் வகுத்த விகிதம். முதலில் முடிவுக் கணத்தை அறியவும்.",
+      "en": "A named result is an individual possibility. A simple event is a set containing just that one possibility.",
+      "ta": "குறிப்பிட்ட ஒரு முடிவு தனிப்பட்ட சாத்தியத்தைக் குறிக்கிறது. எளிய நிகழ்ச்சி என்பது அந்த ஒரு முடிவை மட்டும் கொண்ட கணம்.",
       "concept": "probability"
     },
     "g9-ch9-ex9.3-q9": {
       "step": 1,
       "expected": "Apply the probability rule or definition.",
-      "en": "Probability is favourable equally likely outcomes divided by all equally likely outcomes. Define the sample space before counting favourable results.",
-      "ta": "நிகழ்தகவு என்பது சாதகமான சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையை எல்லா சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையால் வகுத்த விகிதம். முதலில் முடிவுக் கணத்தை அறியவும்.",
+      "en": "One face is a single outcome. A condition such as showing an even number selects several outcomes, and they form a set.",
+      "ta": "ஒரு முகம் தனி முடிவைக் குறிக்கிறது. இரட்டை எண் காட்டுதல் போன்ற நிபந்தனை பல முடிவுகளைத் தேர்ந்தெடுக்கிறது. அவை ஒரு கணமாக அமைகின்றன.",
       "concept": "probability"
     },
     "g9-ch9-ex9.3-q10": {
       "step": 1,
       "expected": "Apply the probability rule or definition.",
-      "en": "Probability is favourable equally likely outcomes divided by all equally likely outcomes. Define the sample space before counting favourable results.",
-      "ta": "நிகழ்தகவு என்பது சாதகமான சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையை எல்லா சமவாய்ப்பு முடிவுகளின் எண்ணிக்கையால் வகுத்த விகிதம். முதலில் முடிவுக் கணத்தை அறியவும்.",
+      "en": "Having six faces determines the possible results. Equal likelihood is a further condition that each face has the same chance of landing uppermost.",
+      "ta": "ஆறு முகங்கள் இருப்பதால் சாத்தியமான முடிவுகள் தெரிகின்றன. ஒவ்வொரு முகமும் மேலே வருவதற்குச் சம வாய்ப்பு இருக்க வேண்டும் என்பது கூடுதல் நிபந்தனை.",
       "concept": "probability"
     },
     "g9-ch9-ex9.1-q9": {

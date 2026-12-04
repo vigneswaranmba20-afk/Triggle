@@ -211,7 +211,7 @@
           'Substitute k = 1/2 into the y-coordinate formula: ((1/2)(1) + 1(−5)) / (1/2 + 1) = (−9/2) / (3/2) = −3, which equals the y-coordinate of B.',
           'k = 1/2-ஐ y-ஆயத்தொலைவில் பிரதியிட: ((1/2)(1) + (−5))/(3/2) = −3, இது B-இன் y-ஆயத்தொலைவிற்குச் சமம்.',
           'y = −3 (matches B); ratio 1:2 ⇒ A, B, C are collinear',
-          'y = \\dfrac{\\frac{1}{2}(1)+1(-5)}{\\frac{1}{2}+1} = \\dfrac{-9/2}{3/2} = -3 \\implies \\text{A, B, C are collinear}'
+          '\\begin{aligned}y &= \\dfrac{\\tfrac{1}{2}(1)+1(-5)}{\\tfrac{1}{2}+1} \\\\ &= \\dfrac{-\\tfrac{9}{2}}{\\tfrac{3}{2}} = -3\\end{aligned}'
         )
       ],
       'Proved: B divides AC internally in the ratio 1:2, so A, B, C are collinear',

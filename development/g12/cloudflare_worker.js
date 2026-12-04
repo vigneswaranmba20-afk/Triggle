@@ -725,11 +725,18 @@ body:lang(ta) .status-row{border-radius:10px;font-size:.73rem;padding:.24rem .58
 function withProtectedAssetHeaders(assetResponse, url, publicMode) {
   const headers = new Headers(assetResponse.headers);
   const isPagesDev = url.hostname.endsWith('.pages.dev');
-  const isPdf = url.pathname.toLowerCase().endsWith('.pdf');
+  const filename = url.pathname.split('/').at(-1).toLowerCase();
+  const accessMode = publicMode ? 'PUBLIC' : 'LOCKED';
+  if (assetResponse.ok && filename.includes('.') && !filename.endsWith('.html') &&
+      /^text\/html\b/i.test(headers.get('Content-Type') || '')) {
+    // The Pages asset store can respond to a missing file with the site shell.
+    return jsonResponse({ ok: false, error: 'not_found' }, 404, { 'X-G12-Access-Mode': accessMode });
+  }
+  const isPdf = filename.endsWith('.pdf');
   headers.set('X-Content-Type-Options', 'nosniff');
   headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
   headers.set('X-Frame-Options', isPdf ? 'SAMEORIGIN' : 'DENY');
-  headers.set('X-G12-Access-Mode', publicMode ? 'PUBLIC' : 'LOCKED');
+  headers.set('X-G12-Access-Mode', accessMode);
   if (!publicMode) {
     headers.set('Cache-Control', 'private, no-store, no-cache, must-revalidate, max-age=0');
     headers.set('Pragma', 'no-cache');

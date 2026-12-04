@@ -1,0 +1,576 @@
+{
+  "date": "2026-12-04",
+  "baselineCommit": "b7e76bd7e51993d820a34fe98486374a590fc062",
+  "liveAnonymousChapterRoutes": {
+    "en": 29,
+    "ta": 29
+  },
+  "liveBaselineBrowser": [
+    {
+      "lang": "en",
+      "release": "5ff08da9bef081ec",
+      "ttfbMs": 116,
+      "domContentLoadedMs": 439,
+      "fcpMs": 416,
+      "transferBytes": 264159,
+      "canonicalCount": 1096,
+      "infinityAssetResponse": {
+        "status": 200,
+        "type": "text/html; charset=utf-8"
+      }
+    },
+    {
+      "lang": "ta",
+      "release": "5ff08da9bef081ec",
+      "ttfbMs": 9,
+      "domContentLoadedMs": 247,
+      "fcpMs": 228,
+      "transferBytes": 0,
+      "canonicalCount": 1096,
+      "infinityAssetResponse": {
+        "status": 200,
+        "type": "text/html; charset=utf-8"
+      }
+    }
+  ],
+  "canonicalGrade12": {
+    "exerciseRecords": 1096,
+    "objectiveItems": 250,
+    "pairedSourceHeadings": 92,
+    "baselinePayloadSha256": "ba572c13d442ad4e6d3bda96bc2a826a4e02110be6092a27c2d3441cbc37516a",
+    "candidatePayloadSha256": "b2e5d11439890d8a1b3bcf3aa54425d4706802ed5f8b40ff5e477c2b79ab1677",
+    "reviewPayloadMatchesStandard": true,
+    "maintainedMathematicsScriptsPassed": 72,
+    "baselineChapter2RecordsWithInlineExpressionDifferences": 73,
+    "candidateChapter2RecordsWithInlineExpressionDifferences": 71,
+    "chapter2SolutionBlocksIndependentlyReviewed": 86,
+    "chapter2SolutionOnlyChanges": [
+      "g12-ch2-ex2.3-q2-i",
+      "g12-ch2-ex2.3-q2-ii",
+      "g12-ch2-ex2.8-q7",
+      "g12-ch2-ex2.9-q13",
+      "g12-ch2-ex2.9-q21"
+    ],
+    "sourceSensitiveReviewHolds": 30,
+    "additionalStandardReaderScoringSuppressions": 9,
+    "historicalReviewHolds": 29,
+    "reviewScoredTextbookItems": 220,
+    "candidateChapter2InlineExpressionDifferenceBlocks": {
+      "prompt": 5,
+      "shortWorking": 24,
+      "detailedWorking": 57,
+      "answer": 4
+    }
+  },
+  "grade9And10PreparedRecords": {
+    "9": {
+      "items": 757,
+      "missingStepIds": [],
+      "missingAnswerIds": [],
+      "withScore": 79,
+      "duplicateId": [],
+      "byChapter": {
+        "1": {
+          "count": 121,
+          "tamilPrompts": 121,
+          "tamilStepsComplete": 121
+        },
+        "2": {
+          "count": 121,
+          "tamilPrompts": 121,
+          "tamilStepsComplete": 121
+        },
+        "3": {
+          "count": 226,
+          "tamilPrompts": 226,
+          "tamilStepsComplete": 226
+        },
+        "4": {
+          "count": 87,
+          "tamilPrompts": 87,
+          "tamilStepsComplete": 87
+        },
+        "5": {
+          "count": 59,
+          "tamilPrompts": 59,
+          "tamilStepsComplete": 59
+        },
+        "6": {
+          "count": 49,
+          "tamilPrompts": 49,
+          "tamilStepsComplete": 49
+        },
+        "7": {
+          "count": 37,
+          "tamilPrompts": 37,
+          "tamilStepsComplete": 37
+        },
+        "8": {
+          "count": 31,
+          "tamilPrompts": 31,
+          "tamilStepsComplete": 31
+        },
+        "9": {
+          "count": 26,
+          "tamilPrompts": 26,
+          "tamilStepsComplete": 26
+        }
+      }
+    },
+    "10": {
+      "items": 890,
+      "missingStepIds": [],
+      "missingAnswerIds": [],
+      "withScore": 48,
+      "duplicateId": [],
+      "byChapter": {
+        "1": {
+          "count": 74,
+          "tamilPrompts": 74,
+          "tamilStepsComplete": 74
+        },
+        "2": {
+          "count": 151,
+          "tamilPrompts": 151,
+          "tamilStepsComplete": 151
+        },
+        "3": {
+          "count": 237,
+          "tamilPrompts": 237,
+          "tamilStepsComplete": 237
+        },
+        "4": {
+          "count": 88,
+          "tamilPrompts": 88,
+          "tamilStepsComplete": 88
+        },
+        "5": {
+          "count": 98,
+          "tamilPrompts": 98,
+          "tamilStepsComplete": 98
+        },
+        "6": {
+          "count": 86,
+          "tamilPrompts": 86,
+          "tamilStepsComplete": 86
+        },
+        "7": {
+          "count": 62,
+          "tamilPrompts": 62,
+          "tamilStepsComplete": 62
+        },
+        "8": {
+          "count": 94,
+          "tamilPrompts": 94,
+          "tamilStepsComplete": 94
+        }
+      }
+    }
+  },
+  "grade9MathematicalNotation": {
+    "historicalAuditFlags": 122,
+    "historicalFlagsByChapter": {
+      "2": 103,
+      "3": 1,
+      "4": 3,
+      "7": 10,
+      "8": 3,
+      "9": 2
+    },
+    "confirmedDisplayedFractionFieldsFixed": 6,
+    "affectedReaderCards": 5,
+    "correctedStepAndAnswerSlashFlags": 0,
+    "fullBrowserSweep": [
+      {
+        "width": 320,
+        "questions": 757,
+        "languages": [
+          "en",
+          "ta"
+        ],
+        "formulas": 12899
+      },
+      {
+        "width": 360,
+        "questions": 757,
+        "languages": [
+          "en",
+          "ta"
+        ],
+        "formulas": 12899
+      },
+      {
+        "width": 393,
+        "questions": 757,
+        "languages": [
+          "en",
+          "ta"
+        ],
+        "formulas": 12899
+      },
+      {
+        "width": 430,
+        "questions": 757,
+        "languages": [
+          "en",
+          "ta"
+        ],
+        "formulas": 12899
+      }
+    ],
+    "focusedResponsiveObservations": 60
+  },
+  "examDownloads": [
+    {
+      "id": "tn-dge-g10-2026-mar-maths",
+      "grade": 10,
+      "year": 2026,
+      "officialRange": {
+        "start": 77,
+        "end": 87,
+        "count": 11,
+        "officialTotalPages": 173
+      },
+      "workedRecords": null,
+      "publicUrl": "https://samacheermaths.in/site/exam-papers/pdfs/tn-g10-2026-mar-maths.pdf",
+      "liveBytesMatch": true,
+      "officialHashMatches": true,
+      "localBytesMatch": true,
+      "matchedOriginalPages": 11,
+      "matchedOriginalTextPages": 11,
+      "httpStatus": 200
+    },
+    {
+      "id": "tn-dge-g10-2025-mar-maths",
+      "grade": 10,
+      "year": 2025,
+      "officialRange": {
+        "start": 83,
+        "end": 93,
+        "count": 11,
+        "officialTotalPages": 178
+      },
+      "workedRecords": null,
+      "publicUrl": "https://samacheermaths.in/site/exam-papers/pdfs/tn-g10-2025-mar-maths.pdf",
+      "liveBytesMatch": true,
+      "officialHashMatches": true,
+      "localBytesMatch": true,
+      "matchedOriginalPages": 11,
+      "matchedOriginalTextPages": 11,
+      "httpStatus": 200
+    },
+    {
+      "id": "tn-dge-g10-2024-mar-maths",
+      "grade": 10,
+      "year": 2024,
+      "officialRange": {
+        "start": 17,
+        "end": 27,
+        "count": 11,
+        "officialTotalPages": 113
+      },
+      "workedRecords": null,
+      "publicUrl": "https://samacheermaths.in/site/exam-papers/pdfs/tn-g10-2024-mar-maths.pdf",
+      "liveBytesMatch": true,
+      "officialHashMatches": true,
+      "localBytesMatch": true,
+      "matchedOriginalPages": 11,
+      "matchedOriginalTextPages": 11,
+      "httpStatus": 200
+    },
+    {
+      "id": "tn-dge-g10-2023-mar-maths",
+      "grade": 10,
+      "year": 2023,
+      "officialRange": {
+        "start": 17,
+        "end": 28,
+        "count": 12,
+        "officialTotalPages": 52
+      },
+      "workedRecords": null,
+      "publicUrl": "https://samacheermaths.in/site/exam-papers/pdfs/tn-g10-2023-mar-maths.pdf",
+      "liveBytesMatch": true,
+      "officialHashMatches": true,
+      "localBytesMatch": true,
+      "matchedOriginalPages": 12,
+      "matchedOriginalTextPages": 12,
+      "httpStatus": 200
+    },
+    {
+      "id": "tn-dge-g10-2022-may-maths",
+      "grade": 10,
+      "year": 2022,
+      "officialRange": {
+        "start": 81,
+        "end": 91,
+        "count": 11,
+        "officialTotalPages": 393
+      },
+      "workedRecords": null,
+      "publicUrl": "https://samacheermaths.in/site/exam-papers/pdfs/tn-g10-2022-may-maths.pdf",
+      "liveBytesMatch": true,
+      "officialHashMatches": true,
+      "localBytesMatch": true,
+      "matchedOriginalPages": 11,
+      "matchedOriginalTextPages": 11,
+      "httpStatus": 200
+    },
+    {
+      "id": "tn-dge-g12-2026-mar-maths",
+      "grade": 12,
+      "year": 2026,
+      "officialRange": {
+        "start": 82,
+        "end": 93,
+        "count": 12,
+        "officialTotalPages": 432
+      },
+      "workedRecords": 54,
+      "publicUrl": "https://samacheermaths.in/site/g12-preview/exam-papers/pdfs/tn-g12-2026-mar-maths.pdf",
+      "liveBytesMatch": true,
+      "officialHashMatches": true,
+      "localBytesMatch": true,
+      "matchedOriginalPages": 12,
+      "matchedOriginalTextPages": 12,
+      "httpStatus": 200
+    },
+    {
+      "id": "tn-dge-g12-2025-mar-maths",
+      "grade": 12,
+      "year": 2025,
+      "officialRange": {
+        "start": 81,
+        "end": 92,
+        "count": 12,
+        "officialTotalPages": 448
+      },
+      "workedRecords": 54,
+      "publicUrl": "https://samacheermaths.in/site/g12-preview/exam-papers/pdfs/tn-g12-2025-mar-maths.pdf",
+      "liveBytesMatch": true,
+      "officialHashMatches": true,
+      "localBytesMatch": true,
+      "matchedOriginalPages": 12,
+      "matchedOriginalTextPages": 12,
+      "httpStatus": 200
+    },
+    {
+      "id": "tn-dge-g12-2024-mar-maths",
+      "grade": 12,
+      "year": 2024,
+      "officialRange": {
+        "start": 90,
+        "end": 104,
+        "count": 15,
+        "officialTotalPages": 491
+      },
+      "workedRecords": 54,
+      "publicUrl": "https://samacheermaths.in/site/g12-preview/exam-papers/pdfs/tn-g12-2024-mar-maths.pdf",
+      "liveBytesMatch": true,
+      "officialHashMatches": true,
+      "localBytesMatch": true,
+      "matchedOriginalPages": 15,
+      "matchedOriginalTextPages": 15,
+      "httpStatus": 200
+    },
+    {
+      "id": "tn-dge-g12-2023-mar-maths",
+      "grade": 12,
+      "year": 2023,
+      "officialRange": {
+        "start": 17,
+        "end": 28,
+        "count": 12,
+        "officialTotalPages": 366
+      },
+      "workedRecords": 54,
+      "publicUrl": "https://samacheermaths.in/site/g12-preview/exam-papers/pdfs/tn-g12-2023-mar-maths.pdf",
+      "liveBytesMatch": true,
+      "officialHashMatches": true,
+      "localBytesMatch": true,
+      "matchedOriginalPages": 12,
+      "matchedOriginalTextPages": 12,
+      "httpStatus": 200
+    },
+    {
+      "id": "tn-dge-g12-2022-may-maths",
+      "grade": 12,
+      "year": 2022,
+      "officialRange": {
+        "start": 85,
+        "end": 99,
+        "count": 15,
+        "officialTotalPages": 2362
+      },
+      "workedRecords": 54,
+      "publicUrl": "https://samacheermaths.in/site/g12-preview/exam-papers/pdfs/tn-g12-2022-may-maths.pdf",
+      "liveBytesMatch": true,
+      "officialHashMatches": true,
+      "localBytesMatch": true,
+      "matchedOriginalPages": 15,
+      "matchedOriginalTextPages": 15,
+      "httpStatus": 200
+    }
+  ],
+  "localAccessibility": {
+    "standardGrade12AxeRouteLanguagePairs": 18,
+    "crossGradeAxeRouteLanguagePairs": 10,
+    "violations": 0,
+    "grade12Euclid": {
+      "pagesAudited": 2230,
+      "questionsAuditedPerLang": 1096,
+      "conceptsAuditedPerLang": 19,
+      "katexErrors": 0,
+      "emptyFormulas": 0,
+      "isolatedPunctPages": 0,
+      "isolatedPunctNodes": 0,
+      "rawLatexLeaks": 0,
+      "redundantAnswerLabels": 0,
+      "duplicateAnswerMath": 0,
+      "pageOverflow": 0,
+      "clippedFormulas": 0,
+      "inlineOverflow": 0,
+      "jsErrors": 0,
+      "viewportChecks": 238,
+      "viewportOverflows": 0
+    }
+  },
+  "speedGuard": {
+    "homeWireBytes": 272366,
+    "homeJavascriptBytes": 143341,
+    "homeCssBytes": 80231,
+    "homeRequests": 13,
+    "cumulativeLayoutShift": 0,
+    "questionWorkP95Ms": 143.9,
+    "questionPaintP95Ms": 217.8,
+    "homeCacheBytes": 1589566,
+    "visitedCacheBytes": 4227366
+  },
+  "scope": "Browser and computational observations. Editorial, physical-device, prescribed 2026–27 edition and candidate-production verification remain open.",
+  "implementationCommit": "be5f70ce026cf23c90fadecad52d4078252d42c2",
+  "candidateQualityRun": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47346909701",
+  "candidateQualityRunResult": "success",
+  "candidateHostedRequiredJobs": {
+    "fullChromiumWebKitShardsPassed": 4,
+    "grade12PublishedPreviewIntegrity": "success",
+    "unitAndCurriculumVerification": "success",
+    "firestoreAuthorization": "success",
+    "qualityGate": "success",
+    "productionPublication": "skipped"
+  },
+  "precedingQualityRun": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47344102635",
+  "precedingQualityRunResult": "success",
+  "localBrowserSuite": {
+    "maintainedBrowserScriptsPassedDuringConsolidation": 84,
+    "initialScriptsPassed": 73,
+    "remainingScriptsPassedAfterInstallingChromiumHeadlessShell": 11,
+    "candidateWebKitSuiteResult": "passed"
+  },
+  "runtimeDependencyAudit": {
+    "low": 1,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "advisory": "GHSA-238p-pmpm-9mq7"
+  },
+  "publishedTextbookHintAudit": {
+    "grade9": 748,
+    "grade10": 870,
+    "distinctEnglishHints": 1187,
+    "automatedScoreOutOf100": 96.58,
+    "assignmentsWithRepeatedEnglish": 575,
+    "repeatedEnglishTexts": 144,
+    "correctedBilingualHintAssignments": 46,
+    "correctedBilingualStepExplanations": 30,
+    "chromiumHintRouteObservations": 120,
+    "webKitHintRouteObservations": 60
+  },
+  "literalExerciseEqualities": {
+    "grade9": {"exerciseRecordsVisited": 757, "recordsWithComparisons": 216, "comparisons": 360},
+    "grade10": {"exerciseRecordsVisited": 890, "recordsWithComparisons": 294, "comparisons": 653},
+    "grade12": {"exerciseRecordsVisited": 1096, "recordsWithComparisons": 114, "comparisons": 357},
+    "intentionalContradiction": "Grade 12 Ex 1.6 Q1(iii) derives 0 = 1 in an inconsistent system",
+    "unexplainedDifferences": 0
+  },
+  "examMathematics": {
+    "grade10Records": 230,
+    "grade10LabelledTasks": 253,
+    "grade12Records": 270,
+    "grade10PublicationProjectionCheck": "passed",
+    "grade12V31Regression": "passed"
+  },
+  "publicVideoChromiumPlaybackStarts": 13,
+  "videoRangeChecks": [
+    {
+      "id": "g9-ch5-distance-formula",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch2-ap-sum",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch2-gp-sum",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch3-discriminant",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch4-bpt-thales",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch5-area-triangle",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch7-cylinder-surface-area",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch7-cone-slant-surface",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch7-frustum-surface-volume",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch7-volumes-cylinder-cone",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch7-combined-solids",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch7-conversion-volume-conservation",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "triggle-c12-ex4-1-q1-ii-gemini-en",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    }
+  ],
+  "infinityRouteSweep": {
+    "conceptsPerLanguage": 53,
+    "chapterHubsPerLanguage": 12,
+    "practiceEntryRoutesPerLanguage": 12,
+    "heldLinksPerLanguage": 30
+  }
+}

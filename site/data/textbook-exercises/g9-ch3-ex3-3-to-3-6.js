@@ -9,7 +9,7 @@
   chapter.textbookQuestionIds = chapter.textbookQuestionIds || [];
 
   const tex = (latex, fallback, display = false) => ({ latex, fallback, ...(display ? { display: true } : {}) });
-  const item = (id, ex, qNum, labelPart, topicEn, topicTa, titleEn, titleTa, qEn, qTa, qTex, ansEn, ansTa, ansTex, steps, diff = 'medium') => ({
+  const item = (id, ex, qNum, labelPart, topicEn, topicTa, titleEn, titleTa, qEn, qTa, qTex, ansEn, ansTa, ansTex, steps, diff = 'medium', ansTexTa) => ({
     id,
     classNum: 9,
     chapter: '3',
@@ -39,7 +39,10 @@
     })),
     answer: ansEn,
     answerTa: ansTa,
-    answerMath: tex(`\\boxed{${ansTex}}`, ansEn, false),
+    answerMath: {
+      ...tex(`\\boxed{${ansTex}}`, ansEn),
+      ...(ansTexTa ? {ta: tex(ansTexTa, ansTa)} : {})
+    },
     releaseStatus: 'bilingual-2025-source-checked',
     translationReview: '2025-tamil-pdf-checked-teacher-review-pending'
   });
@@ -78,7 +81,7 @@
         ['2x − 1 = 0 ⇒ x = 1/2', 'Find the zero of g(x) = 2x − 1.', 'g(x) = 2x − 1-இன் பூச்சியம் காண்க.', '2x - 1 = 0 \\implies x = \\dfrac{1}{2}'],
         ['p(1/2) = 4(1/2)³ − 12(1/2)² + 14(1/2) − 3', 'Substitute x = 1/2 into p(x).', 'p(x)-இல் x = 1/2 எனப் பிரதியிட.', 'p\\!\\left(\\dfrac{1}{2}\\right) = 4\\left(\\dfrac{1}{8}\\right) - 12\\left(\\dfrac{1}{4}\\right) + 14\\left(\\dfrac{1}{2}\\right) - 3'],
         ['= 1/2 − 3 + 7 − 3 = 3/2', 'Combine terms to get remainder 3/2.', 'சுருக்கக் கிடைக்கும் மீதி 3/2.', '\\dfrac{1}{2} - 3 + 7 - 3 = \\dfrac{3}{2}']
-      ], 'medium'),
+      ], 'medium', '\\text{மீதி}=\\dfrac{3}{2}'),
 
     item('g9-ch3-ex3.3-q2-iii', '3.3', 2, 'iii', 'Remainder Theorem', 'மீதித் தேற்றம்',
       'Find remainder when p(x) is divided by x − 3', 'மீதி காண்க: p(x) ÷ (x − 3)',

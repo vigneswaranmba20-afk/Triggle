@@ -365,6 +365,7 @@ function chapterView(ch){
     ]),
     ch===1?renderChapter1Block():ch===2?renderChapter2Block():renderExerciseChapter(ch)
   );
+  window.InfinityReview?.chapterLinks(ch);
 }
 
 function exercise(ex){
@@ -391,13 +392,28 @@ function questionNav(q,top=false){
   return nav;
 }
 
+// The worked solutions preserve interpretations of these printed stems.
+// Present their choices without marking a conditional answer as definitive.
+const sourceDependentChoices=new Set([
+  'g12-ch1-ex1.8-q1',
+  'g12-ch3-ex3.7-q6',
+  'g12-ch3-ex3.7-q7',
+  'g12-ch6-ex6.10-q7',
+  'g12-ch7-ex7.10-q5',
+  'g12-ch8-ex8.8-q8',
+  'g12-ch11-ex11.6-q11'
+]);
+const tamilSourceDependentChoices=new Set(['g12-ch2-ex2.9-q3','g12-ch8-ex8.8-q9']);
+
 function answerOptions(q){
   const group=el('div','','options'),status=el('p');
   status.setAttribute('role','status');
   const correct=q.correctByLanguage?.[lang] ?? q.correct;
-  if(!correct.length)status.textContent=T('No printed choice is fully correct. See the solution below.','அச்சிட்ட விடைகளில் முழுமையாகச் சரியான விடை இல்லை. கீழுள்ள தீர்வைக் காண்க.');
+  const sourceDependent=sourceDependentChoices.has(q.id) || (lang==='ta'&&tamilSourceDependentChoices.has(q.id));
+  if(sourceDependent)status.textContent=T('See the solution for the conditions that affect the answer.','விடையைப் பாதிக்கும் நிபந்தனைகளைக் கீழுள்ள தீர்வில் காண்க.');
+  else if(!correct.length)status.textContent=T('No printed choice is fully correct. See the solution below.','அச்சிட்ட விடைகளில் முழுமையாகச் சரியான விடை இல்லை. கீழுள்ள தீர்வைக் காண்க.');
   q.options.forEach((opt,i)=>{
-    const b=el('button');b.type='button';b.disabled=!correct.length;b.setAttribute('aria-pressed','false');b.append(el('b',String(i+1)),paragraph(opt));
+    const b=el('button');b.type='button';b.disabled=sourceDependent||!correct.length;b.setAttribute('aria-pressed','false');b.append(el('b',String(i+1)),paragraph(opt));
     b.onclick=()=>{
       for(const p of group.querySelectorAll('button')){p.className='';p.setAttribute('aria-pressed','false');}
       const right=correct.includes(i+1);
@@ -724,6 +740,7 @@ function render(keepOpen=false){
   document.querySelector('.skip').textContent=T('Skip to lesson','பாடத்திற்குச் செல்க');const previewNote=document.getElementById('preview-note');if(previewNote)previewNote.textContent=T('Preview · Independent editorial review pending.','முன்னோட்டம் · ஆசிரியர் மதிப்பாய்வு நிலுவையில் உள்ளது.');const lockBtn=document.getElementById('lock-preview');if(lockBtn){const label=lockBtn.querySelector('span');if(label)label.textContent=T('Lock preview','முன்னோட்டத்தைப் பூட்டுக');lockBtn.setAttribute('aria-label',T('Lock preview and sign out','முன்னோட்டத்தைப் பூட்டி வெளியேறுக'));}language.textContent=T('தமிழ்','EN');language.lang=T('ta','en');const currentLanguage=document.getElementById('current-language');currentLanguage.textContent=T('EN','தமிழ்');currentLanguage.lang=lang;
   language.setAttribute('aria-label',T('தமிழுக்கு மாற்று','Switch to English'));const siteHome=document.getElementById('site-home');if(siteHome){siteHome.setAttribute('aria-label',T('Home','முகப்பு'));siteHome.href=location.pathname.includes('/g12-preview/')?('../'+(lang==='ta'?'?lang=ta':'')):'#home';}
   const chapter=id.match(/^chapter-(\d+)$/);
+  if(window.InfinityReview?.render(id))return;
   if(chapter&&questions.some(q=>chapterOf(q)===Number(chapter[1])))chapterView(Number(chapter[1]));
   else if(id.startsWith('ex-')&&questions.some(q=>q.exercise===id.slice(3)))exercise(id.slice(3));
   else if(id==='labs')labs(null);
@@ -754,6 +771,7 @@ function render(keepOpen=false){
     },lang);
   }
   else {const q=questions.find(q=>q.id===id);if(q)question(q,keepOpen);else home();}
+  window.InfinityReview?.routeEnhance?.(id);
 }
 async function lockPreview(){
   const lockBtn=document.getElementById('lock-preview');

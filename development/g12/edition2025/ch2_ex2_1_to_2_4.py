@@ -308,8 +308,8 @@ def records():
                 r"\begin{aligned} \text{LHS} &= 3\bigl(-7i + (5 + 4i)\bigr) = 3(5 - 3i) = 15 - 9i \\ \text{RHS} &= 3(-7i) + 3(5 + 4i) = -21i + 15 + 12i = 15 - 9i \end{aligned}")
           ],
           [
-              b("This verifies the left distributive property of multiplication over addition in «\\mathbb{C}».",
-                "இது கூட்டலின் மீதான பெருக்கலின் இடது பங்கீட்டுப் பண்பை நிறுவுகிறது."),
+              b("This checks the left distributive property for the three given numbers.",
+                "கொடுக்கப்பட்ட மூன்று எண்களுக்கும் இடது பங்கீட்டுப் பண்பு பொருந்துவதை இக்கணக்கீடு சரிபார்க்கிறது."),
               b("Verification: both sides simplify to «15 - 9i».",
                 "சரிபார்ப்பு: இரு பக்கங்களும் «15 - 9i» எனச் சுருங்குகின்றன.")
           ],
@@ -325,8 +325,8 @@ def records():
                 r"\begin{aligned} \text{RHS} &= 3(5 + 4i) + (-7i)(5 + 4i) \\ &= (15 + 12i) + (-35i + 28) = 43 - 23i \end{aligned}")
           ],
           [
-              b("This verifies the right distributive property of multiplication over addition in «\\mathbb{C}».",
-                "இது கூட்டலின் மீதான பெருக்கலின் வலது பங்கீட்டுப் பண்பை நிறுவுகிறது."),
+              b("This checks the right distributive property for the three given numbers.",
+                "கொடுக்கப்பட்ட மூன்று எண்களுக்கும் வலது பங்கீட்டுப் பண்பு பொருந்துவதை இக்கணக்கீடு சரிபார்க்கிறது."),
               b("Verification: «15 + 28 = 43» and «12 - 35 = -23» on both sides.",
                 "சரிபார்ப்பு: இரு பக்கங்களிலும் «15 + 28 = 43» மற்றும் «12 - 35 = -23».")
           ],

@@ -345,6 +345,12 @@ def verify_ex2_9():
     assert simplify(arg(3 / (-1 + I)) - (-3 * pi / 4)) == 0  # Q16
     assert simplify((1 + om)**7 - (1 + 1 * om)) == 0  # Q19
     assert simplify(arg(simplify((1 + I * sqrt(3))**2 / (4 * I * (1 - I * sqrt(3))))) - pi / 2) == 0  # Q20
+    z1, z2, z3 = sp.symbols('z_1 z_2 z_3')
+    pairwise_products = z1*z2 + z2*z3 + z3*z1
+    assert expand((z1 + z2 + z3)**2 - 2*pairwise_products) == z1**2 + z2**2 + z3**2
+    assert r'-2(z_1z_2+z_2z_3+z_3z_1)' in item(9, "13")['quick'][1]['math'][0]
+    assert (2020 % 3, 4040 % 3) == (1, 2)
+    assert item(9, "21")['deep'][0]['math'] == [r'2020 \equiv 1 \pmod{3},\qquad 4040 \equiv 2 \pmod{3}']
     assert simplify(om**2020 + om**4040 - (-1)) == 0  # Q21
     det23 = Matrix([[1, 1, 1], [1, -om**2 - 1, om**2], [1, om**2, om**7]]).det()
     assert simplify(det23 / 3 - (-sqrt(3) * I)) == 0  # Q23

@@ -756,9 +756,9 @@
   },
   "g9-ch3-ex3.12-q1-iv": {
     "step": 0,
-    "expected": "Put u = 1/x, v = 1/y: 3u + 6v = 7 and 9u + 3v = 11.",
-    "en": "Put u = 1/x, v = 1/y: 3u + 6v = 7 and 9u + 3v = 11. (Solve by elimination: 3(2x + y) = 7xy; 3(x + 3y) = 11xy: (1, 3/2) and (0, 0))",
-    "ta": "(0, 0) ஒரு தீர்வு. x, y ≠ 0 எனில் u = 1/x, v = 1/y என்க. (நீக்கல் முறையில் தீர்க்க: 3(2x+y)=7xy; 3(x+3y)=11xy: (1, 3/2) மற்றும் (0, 0))"
+    "expected": "If either x or y is zero, the first equation forces the other to be zero.",
+    "en": "Division by the product of the variables can only track solutions with both variables nonzero. Check the zero case in the original equations before making that division.",
+    "ta": "மாறிகள் இரண்டும் பூச்சியமற்றவையாக இருந்தால்தான் அவற்றின் பெருக்கற்பலனால் வகுக்க முடியும். அவ்வாறு வகுப்பதற்கு முன் பூச்சிய நிலையைத் தொடக்கச் சமன்பாடுகளில் சரிபார்க்கவும்."
   },
   "g9-ch3-ex3.12-q1-v": {
     "step": 0,

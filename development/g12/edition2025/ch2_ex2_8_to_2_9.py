@@ -165,8 +165,8 @@ def records():
                 r"\sum_{k=1}^{8} \alpha^k = -1")
           ],
           [
-              b("The sum of all «n»th roots of unity (for «n \\ge 2») is always «0». Removing the real root «1» leaves «-1».",
-                "«n\\ge2» எனில் ஒன்றின் அனைத்து «n»-ஆம் படி மூலங்களின் கூடுதல் «0». மெய் மூலம் «1»-ஐ நீக்கினால் «-1» கிடைக்கும்."),
+              b("The sum of the «n»th roots of unity is «0» for every integer «n \\ge 2». Removing the root «1» leaves «-1».",
+                "«n \\ge 2» என்ற ஒவ்வொரு முழு எண்ணுக்கும், ஒன்றின் அனைத்து «n»-ஆம் படி மூலங்களின் கூடுதல் «0». மூலம் «1»-ஐ நீக்கினால் «-1» கிடைக்கும்."),
               b("Common mistake: answering «0» by forgetting that the sum starts at «k = 1» rather than «k = 0».",
                 "பொதுவான தவறு: கூடுதல் «k = 0»-க்குப் பதிலாக «k = 1»-ல் தொடங்குவதை மறந்து «0» என எழுதுவது.")
           ],
@@ -394,8 +394,9 @@ def records():
           [b("Take conjugates of «z_1 + z_2 + z_3 = 0» and use «\\bar{z}_k = 1/z_k».",
              "«z_1 + z_2 + z_3 = 0»-க்கு இணை எடுத்து «\\bar{z}_k = 1/z_k» பிரதியிடவும்.",
              r"\frac{1}{z_1} + \frac{1}{z_2} + \frac{1}{z_3} = 0 \implies z_1 z_2 + z_2 z_3 + z_3 z_1 = 0"),
-           b("Apply «z_1^2 + z_2^2 + z_3^2 = (z_1 + z_2 + z_3)^2 - 2(z_1 z_2 + z_2 z_3 + z_3 z_1) = 0».",
-             "எனவே «z_1^2 + z_2^2 + z_3^2 = 0 - 0 = 0».")],
+           b("Expand the square of the sum and subtract twice the sum of the pairwise products.",
+             "கூட்டுத்தொகையின் வர்க்கத்தை விரிக்கவும். ஒவ்வோர் இணையின் பெருக்கற்பலனையும் கூட்டி, அதன் இருமடங்கைக் கழிக்கவும்.",
+             r"\begin{aligned} z_1^2+z_2^2+z_3^2 &= (z_1+z_2+z_3)^2-2(z_1z_2+z_2z_3+z_3z_1) \\ &= 0^2-2(0)=0 \end{aligned}")],
           [b("Geometrically, «z_1, z_2, z_3» form an equilateral triangle on the unit circle.",
              "வடிவியலாக «z_1, z_2, z_3» அலகு வட்டத்தில் ஒரு சமபக்க முக்கோணத்தை அமைக்கும்.")],
           b("Option (4): «0»", "விடை (4): «0»", r"0"),
@@ -476,7 +477,9 @@ def records():
              "«x^2 + x + 1 = 0» என்ற சமன்பாட்டின் மூலங்கள் «\\alpha» மற்றும் «\\beta» எனில், «\\alpha^{2020} + \\beta^{2020}»-ன் மதிப்பு")],
           [b("The roots of «x^2 + x + 1 = 0» are «\\omega» and «\\omega^2».", "இதன் மூலங்கள் «\\omega» மற்றும் «\\omega^2» ஆகும்.",
              r"\omega^{2020} + \omega^{4040} = \omega^{3(673)+1} + \omega^{3(1346)+2} = \omega + \omega^2 = -1")],
-          [b("Verification: «2020 \\equiv 1 \\pmod{3}» and «4040 \\equiv 2 \\pmod{3}».", "சரிபார்ப்பு: «2020 \\equiv 1 \\pmod{3}».")],
+          [b("Check both remainders after dividing the exponents by three.",
+             "இரு அடுக்குகளையும் மூன்றால் வகுத்துக் கிடைக்கும் மீதிகளைச் சரிபார்க்கவும்.",
+             r"2020 \equiv 1 \pmod{3},\qquad 4040 \equiv 2 \pmod{3}")],
           b("Option (2): «-1»", "விடை (2): «-1»", r"-1"),
           options=[b("«-2»", "«-2»"), b("«-1»", "«-1»"), b("«1»", "«1»"), b("«2»", "«2»")], correct=[2]),
 

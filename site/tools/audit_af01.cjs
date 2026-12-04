@@ -9,6 +9,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
+const prepareStudentRecords = require('../assets/student-records.js');
 
 const repoRoot = path.resolve(__dirname, '../..');
 const siteRoot = path.join(repoRoot, 'site');
@@ -120,7 +121,14 @@ function loadRuntimeContext() {
   for (const m of html.matchAll(/<script(?: defer)? src="\.\/(data\/[^?"]+)[^"]*"/g)) {
     vm.runInNewContext(readSite(m[1]), ctx, { filename: m[1] });
   }
+  prepareStudentRecords(ctx.window);
   return ctx.window;
+}
+
+function showsSlashFraction(spec) {
+  if (Array.isArray(spec)) return spec.some(showsSlashFraction);
+  if (typeof spec === 'string') return /\d\s*\/\s*\d/.test(spec);
+  return typeof spec?.latex === 'string' && spec.latex.includes('/');
 }
 
 function checkStaticControls() {
@@ -201,8 +209,9 @@ function buildChapterScorecards(win, staticChecks) {
 
       for (const it of list) {
         if (!it.answer || (typeof it.answer === 'object' && !it.answer.en)) emptyAns++;
-        if (it.q?.ta) hasTaQ++;
+        if (it.q?.ta?.trim()) hasTaQ++;
         const geom = grade === 10 && ch === '4';
+        const grade9Math = grade === 9 && it.notationSource !== 'authored' ? g9m.get(it) : undefined;
 
         const steps = it.steps || [];
         if (steps.length === 0) emptyStep++;
@@ -212,11 +221,9 @@ function buildChapterScorecards(win, staticChecks) {
           const en = (s.en || '').trim();
           if (!Object.hasOwn(preserved.sha256, it.id) && en.length < 18) shortReason++;
 
-          let mathSpec = s.math || null;
+          let mathSpec = grade9Math?.steps?.[i]?.math || s.math || null;
           if (!mathSpec && grade === 10) {
             mathSpec = ch1?.getStep?.(it, i) || (!geom && rem?.getStep?.(it, i)) || g10Frac?.getStep?.(it, i) || null;
-          } else if (!mathSpec && grade === 9) {
-            mathSpec = g9m?.getStep?.(it, i) || null;
           }
           if (mathSpec) {
             const htmlOut = renderMath(mathSpec);
@@ -226,16 +233,17 @@ function buildChapterScorecards(win, staticChecks) {
                 console.error('[AF01 KaTeX] invalid step:', it.id, 'step', i, JSON.stringify(mathSpec.latex || mathSpec).slice(0,240));
               }
             }
-          } else if (/\d+\/\d+/.test(s.eq || '')) {
+          }
+          if (grade === 9
+            ? showsSlashFraction(mathSpec ?? s.eq) || showsSlashFraction(s.mathTa)
+            : !mathSpec && showsSlashFraction(s.eq)) {
             slashUnconverted++;
           }
         }
 
-        let ansSpec = it.answerMath || null;
+        let ansSpec = grade9Math?.answerMath || it.answerMath || null;
         if (!ansSpec && grade === 10) {
           ansSpec = ch1?.getAnswer?.(it) || (!geom && rem?.getAnswer?.(it)) || g10Frac?.getAnswer?.(it) || null;
-        } else if (!ansSpec && grade === 9) {
-          ansSpec = g9m?.getAnswer?.(it) || null;
         }
         if (ansSpec) {
           // Valid answerMath formats:
@@ -259,7 +267,7 @@ function buildChapterScorecards(win, staticChecks) {
             if (process.argv.includes('--check')) console.error('[AF01 KaTeX] missing English formula:', it.id, JSON.stringify(ansSpec).slice(0,240));
           }
           for (const spec of variants) {
-            if (!spec || (typeof spec === 'object' && !Array.isArray(spec) && typeof spec.latex !== 'string')) {
+            if (typeof spec !== 'string' && !Array.isArray(spec) && typeof spec?.latex !== 'string') {
               katexErr++;
               if (process.argv.includes('--check')) console.error('[AF01 KaTeX] unsupported answer shape:', it.id, JSON.stringify(spec).slice(0,240));
               continue;
@@ -273,11 +281,18 @@ function buildChapterScorecards(win, staticChecks) {
               }
             }
           }
-        } else if (typeof it.answer === 'string' && /\d+\/\d+/.test(it.answer)) {
+        }
+        const englishAnswer = ansSpec?.en ?? ansSpec ?? it.answer?.en ?? it.answer;
+        const tamilAnswer = ansSpec?.ta ?? ansSpec ?? it.answerTa ?? it.answer?.ta ?? englishAnswer;
+        if (grade === 9
+          ? showsSlashFraction(englishAnswer) || showsSlashFraction(tamilAnswer)
+          : !ansSpec && typeof it.answer === 'string' && showsSlashFraction(it.answer)) {
           slashUnconverted++;
         }
 
-        const h = whyHints?.[it.id];
+        // Concept exercises use inline explanations tied to their own steps.
+        const usesInlineWhy = grade === 9 && (it.geometryConcept !== undefined || it.realConcept !== undefined || it.setConcept);
+        const h = usesInlineWhy ? null : whyHints?.[it.id];
         if (h) {
           for (const hh of (Array.isArray(h) ? h : [h])) {
             const st = steps[hh.step];
@@ -418,6 +433,7 @@ function main() {
       assert.ok(ok, `AF-01 static regression guard failed: ${k}`);
     }
     assert.equal(totals.totalG10RemainingSlash, 0, `Expected 0 remaining plain slash fractions in Grade 10, found ${totals.totalG10RemainingSlash}`);
+    assert.equal(totals.totalG9RemainingSlash, 0, `Expected 0 remaining slash fractions in Grade 9 working and answers, found ${totals.totalG9RemainingSlash}`);
     assert.equal(totals.totalKaTeXErrors, 0, `KaTeX rendering errors detected: ${totals.totalKaTeXErrors}`);
     assert.equal(totals.totalBrokenWhy, 0, `Why-step mismatch detected: ${totals.totalBrokenWhy}`);
     assert.equal(totals.totalConceptIssues, 0, `Concept quiz integrity error detected: ${totals.totalConceptIssues}`);

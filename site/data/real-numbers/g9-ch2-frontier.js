@@ -356,22 +356,90 @@
   };
 
   const stageForQuestion = [0,0,0,1,0,0,1,1,4,2,0,0,4,4,4,5,4,3,3,6];
-  const hintForStage = {
-    0:bilingual('Recall the difference between rational and irrational numbers and how square roots are defined.',
-      'விகிதமுறு, விகிதமுறா எண்களின் வேறுபாட்டையும் வர்க்கமூலத்தின் பொருளையும் நினைவுகூர்க.'),
-    1:bilingual('Work with fractions in lowest terms and inspect the denominators.',
-      'பின்னங்களை எளிய வடிவில் எழுதி அவற்றின் பகுதிகளைக் கவனிக்கவும்.'),
-    2:bilingual('Turn each recurring decimal into a fraction before adding.',
-      'கூட்டுவதற்கு முன்பு ஒவ்வொரு சுழல் தசமத்தையும் பின்னமாக மாற்றுக.'),
-    3:bilingual('Rewrite the expressions using one common positive base.',
-      'கோவைகளை ஒரே மிகை அடிமானத்தின் அடுக்குகளாக எழுதுக.'),
-    4:bilingual('Use square factors to simplify the radicals before combining terms.',
-      'உறுப்புகளை இணைப்பதற்கு முன் வர்க்கக் காரணிகளைக் கொண்டு முறுடுகளைச் சுருக்குக.'),
-    5:bilingual('Look for a factor that turns the radical in the denominator into a whole number.',
-      'பகுதியிலுள்ள வர்க்கமூலத்தை ஒரு முழு எண்ணாக மாற்றும் காரணியைக் கண்டறிக.'),
-    6:bilingual('Write the area as a product of two lengths before simplifying the powers of ten.',
-      '10-இன் அடுக்குகளைச் சுருக்குவதற்கு முன்பு பரப்பளவை இரு நீளங்களின் பெருக்கலாக எழுதுக.')
-  };
+  const checkHints = [
+    bilingual('Try two natural numbers for n, one a perfect square and one between consecutive squares.',
+      'n-க்கு ஒரு பூரண வர்க்க எண்ணையும், அடுத்தடுத்த பூரண வர்க்கங்களுக்கு இடையிலுள்ள ஓர் இயல் எண்ணையும் எடுத்துச் சோதிக்கவும்.'),
+    bilingual('For a statement that begins with “every”, look for a single counterexample among small integers.',
+      '«ஒவ்வொரு» என்று தொடங்கும் கூற்றுக்கு, சிறிய முழுக்களில் ஒரே ஓர் எதிர் எடுத்துக்காட்டு கிடைக்கிறதா எனப் பார்க்கவும்.'),
+    bilingual('Compare adding a surd to its opposite with adding it to itself.',
+      'ஒரு முறுடுடன் அதன் கூட்டல் நேர்மாறியைக் கூட்டுவதையும், அதே முறுடை இருமுறை கூட்டுவதையும் ஒப்பிடுக.'),
+    bilingual('Factor each denominator after reducing the fraction. Which primes can divide a power of ten?',
+      'பின்னங்களைச் சுருக்கிப் பகுதிகளைப் பகாக் காரணிகளாகப் பிரிக்கவும். பத்தின் அடுக்கை எந்தப் பகா எண்கள் வகுக்கும்?'),
+    bilingual('Simplify the two square roots, then ask which results can be written as a ratio of integers.',
+      'இரு வர்க்கமூலங்களையும் சுருக்கவும். கிடைக்கும் மதிப்புகளில் எவற்றை இரு முழுக்களின் விகிதமாக எழுத முடியும்?'),
+    bilingual('Square the two positive bounds, then compare the numbers inside the square roots with those new bounds.',
+      'கொடுக்கப்பட்ட இரு மிகை எல்லைகளையும் வர்க்கமிடுக. புதிய எல்லைகளுடன் வர்க்கமூலக் குறிகளுக்குள் உள்ள எண்களை ஒப்பிடுக.'),
+    bilingual('Test each listed multiplier. After reducing the product, look for a terminating decimal with exactly one decimal digit.',
+      'கொடுக்கப்பட்ட ஒவ்வொரு பெருக்கியையும் பயன்படுத்துக. பெருக்கற்பலனைச் சுருக்கி, தசமப் புள்ளிக்குப் பின் ஒரே இலக்கம் உள்ள முடிவுறு தசமத்தைத் தேடுக.'),
+    bilingual('Start long division with remainder 5. Stop when that remainder returns and mark the digits produced between the two occurrences.',
+      '5-ஐத் தொடக்க மீதியாகக் கொண்டு நீள்வகுத்தல் செய்க. மீண்டும் 5 கிடைக்கும்போது நிறுத்தி, இடையில் கிடைத்த ஈவின் இலக்கங்களைக் குறிக்கவும்.'),
+    bilingual('Combine each product or quotient under one square root. Then check the four radicands for perfect squares.',
+      'ஒவ்வொரு பெருக்கலையும் வகுத்தலையும் ஒரே வர்க்கமூலக் குறிக்குள் எழுதவும். கிடைக்கும் நான்கு மூல எண்கள் பூரண வர்க்கங்களா எனச் சோதிக்கவும்.'),
+    bilingual('Choose a shift that aligns both repeating tails before subtraction. The two decimals need different pairs of shifts.',
+      'கழிப்பதற்கு முன் சுழலும் தசமப் பகுதிகள் ஒன்றுக்குக் கீழ் ஒன்று வருமாறு தசமப் புள்ளியை நகர்த்துக. இரு எண்களுக்கும் ஒரே நகர்த்தல் முறை தேவையில்லை.'),
+    bilingual('Separate the notation for a principal square root from the solutions of an equation of the form x² = a.',
+      'முதன்மை வர்க்கமூலக் குறியீட்டையும் x² = a என்ற சமன்பாட்டின் தீர்வுகளையும் வேறுபடுத்திப் பார்க்கவும்.'),
+    bilingual('Look for fractions that become ratios of perfect squares before deciding whether their square roots are rational.',
+      'ஒரு பின்னத்தின் வர்க்கமூலத்தை வகைப்படுத்தும் முன், அதை இரு பூரண வர்க்கங்களின் விகிதமாகச் சுருக்க முடியுமா எனப் பார்க்கவும்.'),
+    bilingual('Remove a square factor from each radical. Once the radical parts agree, combine only the coefficients.',
+      'ஒவ்வொரு முறுடிலிருந்தும் ஒரு வர்க்கக் காரணியை வெளியே எடுக்கவும். மூலப் பகுதிகள் சமமான பின் கெழுக்களை மட்டும் கூட்டுக.'),
+    bilingual('Write the radicand as 5 times a perfect square. The coefficient comes from taking the root of that square factor.',
+      'மூல எண்ணை 5-க்கும் ஒரு பூரண வர்க்கத்திற்கும் இடையிலான பெருக்கற்பலனாக எழுதுக. அந்த வர்க்கக் காரணியின் மூலத்தைக் கொண்டு கெழுவைக் காண்க.'),
+    bilingual('Group the factors outside the radicals together. Make a separate product of the numbers inside them.',
+      'வர்க்கமூலக் குறிகளுக்கு வெளியே உள்ள காரணிகளைத் தனியாகவும், உள்ளே உள்ள எண்களைத் தனியாகவும் பெருக்கவும்.'),
+    bilingual('Which square root can you multiply into both numerator and denominator to remove the root below the fraction bar?',
+      'பகுதியில் உள்ள வர்க்கமூலத்தை நீக்க, தொகுதியையும் பகுதியையும் எந்த வர்க்கமூலத்தால் பெருக்க வேண்டும்?'),
+    bilingual('Expand the square as two identical brackets. Track the signs of both cross-products before combining them.',
+      'வர்க்கத்தை ஒரே மாதிரியான இரு அடைப்புக்குறிகளின் பெருக்கலாக எழுதவும். குறுக்குப் பெருக்கல்களின் குறிகளைக் கவனித்துப் பின் அவற்றைக் கூட்டுக.'),
+    bilingual('Write the decimals as powers of one positive fraction. Combine the exponents before applying the reciprocal rule.',
+      'இரு தசமங்களையும் ஒரே மிகை பின்னத்தின் அடுக்குகளாக எழுதுக. தலைகீழ் விதியைப் பயன்படுத்தும் முன் அடுக்குகளை இணைக்கவும்.'),
+    bilingual('A square root halves the exponent and a cube root divides it by three. Apply these operations before comparing the powers of 9.',
+      'வர்க்கமூலம் அடுக்கைப் பாதியாக்கும். கனமூலம் அடுக்கை மூன்றால் வகுக்கும். இவற்றைப் பயன்படுத்திய பின் 9-இன் அடுக்குகளை ஒப்பிடுக.'),
+    bilingual('In the area product, multiply the leading numbers and combine the powers of ten separately. Keep track of the unit.',
+      'பரப்பளவைக் காண, முன்னிலையிலுள்ள எண்களைப் பெருக்கித் தனியாக 10-இன் அடுக்குகளை இணைக்கவும். அலகையும் கவனிக்கவும்.')
+  ];
+  const firstStepExplanations = [
+    bilingual('A rational square root of an integer must itself be an integer. Squaring a reduced fraction leaves its numerator and denominator coprime.',
+      'ஒரு முழுவின் வர்க்கமூலம் விகிதமுறு எனில் அது ஒரு முழுவாகவே இருக்க வேண்டும். சுருக்கிய பின்னத்தை வர்க்கமிட்டாலும் தொகுதியும் பகுதியும் சார்பகா எண்களாகவே இருக்கும்.'),
+    bilingual('One counterexample is enough because the claim covers every real number, including the integers.',
+      'கூற்று முழுக்கள் உட்பட எல்லா மெய்யெண்களுக்கும் பொருந்துவதாகக் கூறுவதால், ஓர் எதிர் எடுத்துக்காட்டே போதும்.'),
+    bilingual('Opposite signs can cancel an irrational part. In contrast, doubling a nonzero irrational number preserves its irrationality.',
+      'எதிரெதிர் குறிகள் விகிதமுறாப் பகுதியை நீக்கலாம். ஆனால் பூச்சியமற்ற விகிதமுறா எண்ணை இரட்டிப்பாக்கினால் அது விகிதமுறாவாகவே இருக்கும்.'),
+    bilingual('A terminating decimal can be written over a power of ten. Once reduced, its denominator can retain only the prime factors of ten.',
+      'முடிவுறு தசமத்தைப் பத்தின் அடுக்கைப் பகுதியாகக் கொண்ட பின்னமாக எழுதலாம். சுருக்கிய பின், பத்தின் பகாக் காரணிகள் மட்டுமே பகுதியில் இருக்க முடியும்.'),
+    bilingual('For nonnegative fractions, when both parts are perfect squares, the square root is the ratio of the two integer roots.',
+      'குறையற்ற பின்னத்தின் தொகுதியும் பகுதியும் பூரண வர்க்கங்களானால், அந்தப் பின்னத்தின் வர்க்கமூலம் இரு முழு வர்க்கமூலங்களின் விகிதமாக அமையும்.'),
+    bilingual('Squaring preserves order on the positive number line, so the comparison can be made exactly without approximating the roots.',
+      'மிகை எண்களை வர்க்கமிடும்போது அவற்றின் வரிசை மாறாது. எனவே வர்க்கமூலங்களைத் தோராயப்படுத்தாமல் துல்லியமாக ஒப்பிடலாம்.'),
+    bilingual('A one-place decimal has tenths as its units. After reduction, its denominator divides ten, and the result must still have a nonzero tenths digit.',
+      'ஓரிடத் தசமத்தின் அலகு பத்தில் ஒன்று. சுருக்கிய பின்னத்தின் பகுதி பத்தை வகுக்க வேண்டும். மேலும் பத்தில் ஓரிட இலக்கம் பூச்சியமாக இருக்கக் கூடாது.'),
+    bilingual('Each quotient digit and next remainder depend only on the current remainder. Returning to the starting remainder therefore repeats the entire block.',
+      'தற்போதைய மீதியே அடுத்த ஈவு இலக்கத்தையும் அடுத்த மீதியையும் தீர்மானிக்கிறது. தொடக்க மீதி மீண்டும் வந்தால் முழு இலக்கத் தொகுதியும் மீண்டும் வரும்.'),
+    bilingual('Positive square roots can be combined under one radical. The divisor is positive here, so combining a quotient is also valid.',
+      'மிகை எண்களின் வர்க்கமூலங்களை ஒரே வர்க்கமூலக் குறிக்குள் இணைக்கலாம். இங்கு வகுத்தி மிகை என்பதால் வகுத்தலையும் அவ்வாறு இணைக்கலாம்.'),
+    bilingual('Matching repeating tails cancel exactly in the subtraction. In the second decimal, a fixed tenths digit comes before the repeating tail.',
+      'ஒன்றுபோல் சுழலும் இறுதிப் பகுதிகள் கழித்தலில் முற்றிலும் நீங்கும். இரண்டாவது தசமத்தில் சுழலும் பகுதிக்கு முன் பத்தில் ஓரிடத்தில் ஓர் இலக்கம் நிலையாக உள்ளது.'),
+    bilingual('Squaring loses the sign, while the principal square-root operation chooses a single nonnegative value.',
+      'வர்க்கமிடும்போது குறி மறைகிறது. முதன்மை வர்க்கமூலம் ஒரே ஒரு குறையற்ற மதிப்பைத் தேர்ந்தெடுக்கிறது.'),
+    bilingual('Reducing the fraction inside a radical can reveal square factors hidden in the original numerator and denominator.',
+      'மூலத்திற்குள் உள்ள பின்னத்தைச் சுருக்கினால் அதன் தொடக்கத் தொகுதியிலும் பகுதியிலும் மறைந்துள்ள வர்க்கக் காரணிகள் தெரியலாம்.'),
+    bilingual('After extracting square factors, the matching radical is a common factor of both terms and can be taken outside the sum.',
+      'வர்க்கக் காரணிகளை வெளியே எடுத்த பின், ஒரே மூலப் பகுதி இரு உறுப்புகளுக்கும் பொதுக் காரணியாகிறது. அதைக் கூட்டலுக்கு வெளியே எடுக்கலாம்.'),
+    bilingual('Extracting the perfect-square factor leaves the same radical on both sides, so the two coefficients can be compared directly.',
+      'பூரண வர்க்கக் காரணியை வெளியே எடுத்தால் இருபுறமும் ஒரே மூலப் பகுதி இருக்கும். எனவே கெழுக்களை நேரடியாக ஒப்பிடலாம்.'),
+    bilingual('Regrouping uses commutativity and associativity of multiplication. The square-root product rule applies because both radicands are positive.',
+      'பெருக்கலின் பரிமாற்று விதியும் சேர்ப்பு விதியும் காரணிகளைத் தொகுக்க உதவுகின்றன. இரு மூல எண்களும் மிகை என்பதால் வர்க்கமூலப் பெருக்கல் விதியைப் பயன்படுத்தலாம்.'),
+    bilingual('Multiplying both parts by the same nonzero factor multiplies by one. Repeating the denominator radical then gives its radicand.',
+      'தொகுதியையும் பகுதியையும் ஒரே பூச்சியமற்ற காரணியால் பெருக்குவது ஒன்றால் பெருக்குவதற்குச் சமம். பகுதியிலுள்ள வர்க்கமூலத்தை அதனாலேயே பெருக்கினால் மூல எண் கிடைக்கும்.'),
+    bilingual('In the square of a difference, each mixed product has one minus sign. Together they give the negative middle term.',
+      'வித்தியாசத்தின் வர்க்கத்தில் ஒவ்வொரு குறுக்குப் பெருக்கலிலும் ஒரு குறைக் குறி இருக்கும். இரண்டையும் கூட்டினால் குறை நடு உறுப்பு கிடைக்கும்.'),
+    bilingual('A common base allows the power-of-a-power rule first and the product rule second. The positive base keeps the fractional powers real.',
+      'ஒரே அடிமானம் இருப்பதால் முதலில் அடுக்கின் அடுக்கு விதியையும் பின்னர் பெருக்கல் விதியையும் பயன்படுத்தலாம். மிகை அடிமானத்தால் பின்ன அடுக்குகள் மெய்யெண்களாகும்.'),
+    bilingual('Powers with base 9 increase as the exponent increases. Equal values can therefore come only from equal exponents.',
+      'அடிமானம் 9 எனில் அடுக்கு கூடும்போது அடுக்கு வடிவத்தின் மதிப்பும் கூடும். எனவே மதிப்புகள் சமமானால் அடுக்குகளும் சமமாகவே இருக்க வேண்டும்.'),
+    bilingual('In an area, multiplying the length units gives square units. Moving a factor of ten into the power changes the notation and preserves the area.',
+      'நீளத்தையும் அகலத்தையும் பெருக்கும்போது நீள அலகுகள் பெருகிச் சதுர அலகு கிடைக்கும். ஒரு பத்துக் காரணியை அடுக்கில் சேர்ப்பதால் குறியீடு மாறினாலும் பரப்பளவு மாறாது.')
+  ];
 
   window.TriggleG9RealFrontier = items => {
     const byId = new Map(items.filter(item=>item.chapter==='2').map(item=>[item.id,item]));
@@ -390,14 +458,14 @@
         return bilingual([number,value.en??value],[number,value.ta??value]);
       });
       const realConcept = stageForQuestion[index];
-      const why = window.TriggleWhyStepG9?.hints[item.id];
       const answer = choices[correct-1];
       Object.assign(item,{
         q:{en:flat(prompt.en),ta:flat(prompt.ta)},questionMath:prompt,
-        choices,correctIndex:correct-1,steps:steps.map((row,i)=>i===0&&why?{...row,why:{en:why.en,ta:why.ta}}:row),
+        choices,correctIndex:correct-1,
+        steps:[{...steps[0],why:firstStepExplanations[index]},...steps.slice(1)],
         answerTa:flat(['விடை ',answer.ta]),
         answerMath:bilingual(['Option ',answer.en],['விடை ',answer.ta]),
-        realConcept,hint:hintForStage[realConcept],notationSource:'authored'
+        realConcept,hint:checkHints[index],notationSource:'authored'
       });
     });
   };

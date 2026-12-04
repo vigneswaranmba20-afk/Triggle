@@ -97,6 +97,16 @@ const preservation=items.filter(q=>!newIds.has(q.id)).map(q=>{
  if(previousMcq)steps=previousMcq.steps;
  if(previousTrigonometry?.q)question=previousTrigonometry.q;
  if(previousTrigonometry?.steps)steps=previousTrigonometry.steps;
+ if(q.id==='g9-ch3-ex3.12-q1-iv'){
+  assert.match(steps[0].en,/either x or y is zero.*forces the other to be zero.*\(0, 0\) satisfies both equations.*divide by xy/);
+  assert.match(steps[0].ta,/ஒன்று பூச்சியமானால்.*மற்றொன்றும் பூச்சியமாகும்.*\(0, 0\) இரு சமன்பாடுகளையும் நிறைவு செய்கிறது/);
+  // Verify the original preservation hash after substituting the prior
+  // wording of the one corrected step. Its equation remains hash-pinned.
+  steps=[{...steps[0],
+   en:'Put u = 1/x, v = 1/y: 3u + 6v = 7 and 9u + 3v = 11.',
+   ta:'(0, 0) ஒரு தீர்வு. x, y ≠ 0 எனில் u = 1/x, v = 1/y என்க.'
+  },...steps.slice(1)];
+ }
  const answer=previousMcq?.answer??previousTrigonometry?.answer??ratio?.previousReader.answer??(legacy?(legacy.originalFinalAnswer||legacy.unchangedFinalAnswer):q.answer);
  return [q.id,q.chapter,q.exercise,q.kind,question,answer,
   steps.filter((_,idx)=>!(q.id==='g9-ch9-ex9.2-q5'&&idx===3)).map(({en,ta,eq},index)=>revisedReasons[q.id]?.includes(index)?[null,null,eq]:[en,ta,eq])];
