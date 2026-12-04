@@ -26,7 +26,7 @@ def content():
     assert len({r['id'] for r in rows})==len(rows)
     return rows
 
-def build(out):
+def build(out, *, infinity_review=False):
     out=out.resolve()
     if REPO==out or REPO in out.parents:
         raise ValueError("Use a separate build directory outside the checkout")
@@ -34,8 +34,15 @@ def build(out):
     if any(out.iterdir()) and not (out/'.g12-preview').is_file():
         raise ValueError("Choose an empty directory for the first build")
     (out/'.g12-preview').touch()
+    review_marker = out / '.infinity-review'
+    if review_marker.exists() and not infinity_review:
+        raise ValueError('Use a separate output directory for the standard Grade 12 build')
     for p in (HERE/'web').iterdir():
         shutil.copyfile(p,out/p.name)
+    if infinity_review:
+        from infinity import build_review
+        review_marker.touch()
+        build_review(out)
     site=REPO/'site'; assets=site/'assets'
     (out/'vendor/katex/fonts').mkdir(parents=True,exist_ok=True)
     for name in ['katex.min.css','katex.min.js','LICENSE']:
@@ -80,4 +87,6 @@ def build(out):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('output',type=Path)
-    print(f"Built Grade 12 reviewer reader; {build(parser.parse_args().output):,} bytes before service worker.")
+    parser.add_argument('--infinity-review', action='store_true', help='Include unreleased Project Infinity lessons and practice')
+    args = parser.parse_args()
+    print(f"Built Grade 12 reviewer reader; {build(args.output, infinity_review=args.infinity_review):,} bytes before service worker.")
