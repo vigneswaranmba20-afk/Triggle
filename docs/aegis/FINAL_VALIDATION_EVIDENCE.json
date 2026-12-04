@@ -436,20 +436,30 @@
     }
   },
   "speedGuard": {
-    "homeWireBytes": 272364,
+    "homeWireBytes": 272366,
     "homeJavascriptBytes": 143341,
     "homeCssBytes": 80231,
     "homeRequests": 13,
     "cumulativeLayoutShift": 0,
-    "questionWorkP95Ms": 127.7,
-    "questionPaintP95Ms": 205.8,
+    "questionWorkP95Ms": 143.9,
+    "questionPaintP95Ms": 217.8,
     "homeCacheBytes": 1589566,
-    "visitedCacheBytes": 4225151
+    "visitedCacheBytes": 4227366
   },
   "scope": "Browser and computational observations. Editorial, physical-device, prescribed 2026–27 edition and candidate-production verification remain open.",
-  "implementationCommit": "74b15c87a896b17f1ea33640c434b4d79aabae70",
-  "candidateQualityRun": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47345627758",
+  "implementationCommit": "be5f70ce026cf23c90fadecad52d4078252d42c2",
+  "candidateQualityRun": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47346909701",
   "precedingQualityRun": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47344102635",
+  "publishedTextbookHintAudit": {
+    "grade9": 748,
+    "grade10": 870,
+    "distinctEnglishHints": 1187,
+    "automatedScoreOutOf100": 96.58,
+    "assignmentsWithRepeatedEnglish": 575,
+    "repeatedEnglishTexts": 144,
+    "correctedBilingualHintAssignments": 46,
+    "correctedBilingualStepExplanations": 30
+  },
   "videoRangeChecks": [
     {
       "id": "g9-ch5-distance-formula",

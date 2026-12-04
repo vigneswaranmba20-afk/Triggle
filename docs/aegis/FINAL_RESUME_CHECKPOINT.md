@@ -5,12 +5,12 @@
 **INFINITY source** `32439a30d96f49ed8ccad170e811a69b67db9c48`
 **INFINITY integration commit** `f6fcb1a1`
 
-**Implementation commit** `74b15c87a896b17f1ea33640c434b4d79aabae70` · [GitHub quality run](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47345627758)
+**Implementation commit** `be5f70ce026cf23c90fadecad52d4078252d42c2` · [GitHub quality run](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47346909701)
 
 ## Completed in the candidate
 
 - Integrated INFINITY under its opt-in build gate. Both current builds share a canonical Grade 12 question-bank checksum, with five Chapter 2 solution-only edits relative to the integrated baseline. ZEN navigation remains the base for old and new routes.
-- Corrected six Grade 9 displayed fraction fields across five records, completed the zero-case justification in Ex 3.12 Q1(iv), and replaced hints for 20 Real Numbers MCQs and 16 geometry constructions.
+- Corrected six Grade 9 displayed fraction fields across five records, completed the zero-case justification in Ex 3.12 Q1(iv), and replaced hints for 20 Real Numbers MCQs, 10 Probability MCQs and 16 geometry constructions. The prepared-reader hint audit passed for 1,618 textbook cards.
 - Updated AF-01 to inspect prepared records and the runtime Grade 9 presentation lookup. All 245 Grade 10 Chapter 2 and Chapter 8 reader prompts and worked steps have Tamil data through the existing overlays.
 - Reconciled 62 historical source holds by ID and prevented scoring for one additional verified Tamil omission. All 10 live exam downloads matched the corresponding 122 original Mathematics pages. The candidate Cloudflare worker corrects missing static-asset responses in either access mode after authorization. The Grade 12 reader avoids definitive marking for seven source-dependent questions in both languages and two additional Tamil cases. Four Infinity lessons include corrected conditions for tangents, vector geometry, inflection and differentials.
 - Verified the Grade 12 source keys, canonical inventory, 72 maintained chapter mathematics scripts, original question options, interactive models, and the INFINITY browser suite with axe. Reviewed 86 flagged Chapter 2 solution blocks and corrected five. Verified anonymous production chapter navigation in both languages, local Cloudflare mobile, authentication, offline install and cache migration. The standalone Grade 9 typography sweep covered 757 cards in both languages at four widths. The Android web-bundle browser and unit suites passed.
