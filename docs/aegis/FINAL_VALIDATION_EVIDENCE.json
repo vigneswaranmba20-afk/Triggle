@@ -451,6 +451,12 @@
   "candidateQualityRun": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47346909701",
   "precedingQualityRun": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47344102635",
   "precedingQualityRunResult": "success",
+  "localBrowserSuite": {
+    "maintainedBrowserScriptsPassedDuringConsolidation": 84,
+    "initialScriptsPassed": 73,
+    "remainingScriptsPassedAfterInstallingChromiumHeadlessShell": 11,
+    "candidateWebKitSuiteResult": "passed"
+  },
   "runtimeDependencyAudit": {
     "low": 1,
     "moderate": 0,
@@ -484,6 +490,7 @@
     "grade10PublicationProjectionCheck": "passed",
     "grade12V31Regression": "passed"
   },
+  "publicVideoChromiumPlaybackStarts": 13,
   "videoRangeChecks": [
     {
       "id": "g9-ch5-distance-formula",
