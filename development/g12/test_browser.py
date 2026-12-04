@@ -109,7 +109,10 @@ def run(build,shots):
             for idx in [0,1,3,3]:
                 p.locator('.options button').nth(idx).tap()
                 assert p.locator('.options button').nth(idx).get_attribute('class')==('bad' if idx==0 else 'good')
-            assert p.locator('.burst').evaluate("e=>getComputedStyle(e,'::after').animationName==='none'")
+            feedback=p.locator('.options + [role="status"]')
+            assert feedback.inner_text() in ('Correct.','சரியான விடை.')
+            assert feedback.evaluate("""e=>e.getAnimations({subtree:true}).length===0
+                && getComputedStyle(e,'::after').animationName==='none'""")
             p.set_viewport_size({'width':390,'height':844});p.goto(url+'#g12-ch1-ex1.6-q2-ii');p.locator('details').evaluate('d=>d.open=false');p.locator('summary').focus();p.keyboard.press('Enter');assert p.locator('details').get_attribute('open') is not None
             p.locator('.nav a').last.click();p.go_back();assert p.url.endswith('q2-ii')
             p.add_style_tag(content='html{font-size:200%}');check(p)
