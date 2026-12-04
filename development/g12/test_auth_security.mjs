@@ -508,6 +508,7 @@ async function runBrowserChecks(worker) {
       assert.deepEqual(await exercise.locator('.breadcrumb a').evaluateAll(links => links.map(link => link.hash)),
         ['#home', '#chapter-1'], 'Breadcrumbs provide the return routes from the exercise');
       assert(await page.locator('#lock-preview').isVisible(), 'Lock preview button must be visible when authenticated');
+      assert(await page.locator('#preview-note').isVisible(), 'Authenticated reviewers should see the preview notice');
       assert(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
       if (shotDir) await page.screenshot({ path: path.join(shotDir, `unlocked-ex1-1-${lang}-390.png`), fullPage: true });
 
