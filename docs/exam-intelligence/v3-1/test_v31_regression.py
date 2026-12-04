@@ -160,9 +160,39 @@ def test_public_release_compliance():
     assert all(r["humanEditorialReviewed"] is False for r in ledger["records"].values())
 
 
+def test_transcribed_questions_and_difficulty():
+    import subprocess
+
+    subprocess.run(["node", str(V3 / "validate_questions.cjs")], check=True, cwd=str(ROOT))
+    diff_meta = json.loads((V3 / "DIFFICULTY_METADATA.json").read_text(encoding="utf-8"))
+    assert len(diff_meta) == 270
+    drive_manifest = json.loads((V3 / "DRIVE_SOURCE_MANIFEST.json").read_text(encoding="utf-8"))
+    rec = drive_manifest["markStructureReconciliation"]
+    obtainable = (
+        rec["partI"]["obtainableMarks"]
+        + rec["partII"]["obtainableMarks"]
+        + rec["partIII"]["obtainableMarks"]
+        + rec["partIV"]["obtainableMarks"]
+    )
+    assert obtainable == 90, f"Obtainable marks must equal 90, got {obtainable}"
+    for session in ("2026-mar", "2025-mar", "2024-mar", "2023-mar", "2022-may"):
+        pack = json.loads((PUBLIC / f"{session}.json").read_text(encoding="utf-8"))
+        assert len(pack["index"]["questions"]) == 54, session
+        for row in pack["index"]["questions"]:
+            assert row.get("difficulty") in {"easy", "moderate", "challenging"}, row["id"]
+            prompt = pack["prompts"][row["id"]]
+            assert prompt.get("en") and prompt.get("ta"), row["id"]
+            assert isinstance(prompt.get("notation"), list), row["id"]
+            if row["marks"] == 1:
+                assert len(prompt.get("options", [])) == 4, row["id"]
+                assert prompt.get("correctOption") in (0, 1, 2, 3), row["id"]
+
+
 if __name__ == "__main__":
     test_clearance_safeguard()
     test_tamil_and_semantic_regressions()
     test_independent_math_and_diagrams()
     test_public_release_compliance()
-    print("PASS V3.1 independent regression suite (clearance guard, Tamil/semantic, SymPy math, 7 SVGs, release compliance)")
+    test_transcribed_questions_and_difficulty()
+    print("PASS V3.1 independent regression suite (clearance guard, Tamil/semantic, SymPy math, 7 SVGs, 270 transcribed questions, release compliance)")
+

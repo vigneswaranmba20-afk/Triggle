@@ -249,11 +249,34 @@ FIGURES = {
 }
 
 
+QUESTIONS_DIR = HERE / "questions"
+
+
+def load_transcribed_questions():
+    transcribed = {}
+    paper_meta = {}
+    if not QUESTIONS_DIR.is_dir():
+        return transcribed, paper_meta
+    for path in sorted(QUESTIONS_DIR.glob("*.json")):
+        bundle = read(path)
+        pid = bundle["paperId"]
+        paper_meta[pid] = {
+            "paperCode": bundle.get("paperCode", ""),
+            "series": bundle.get("series", ""),
+        }
+        for qid, qdata in bundle.get("questions", {}).items():
+            if qid in transcribed:
+                raise ValueError(f"Duplicate transcribed question ID: {qid}")
+            transcribed[qid] = qdata
+    return transcribed, paper_meta
+
+
 def build(output, preview=False, check=False, clearance_path=None):
     source = read(HERE / "EXAM_SOURCE_INVENTORY.json")
     manifest = read(ROOT / "development/g12/exam-papers/manifest.json")
     working = read(HERE / "MARCH_2026_WORKING.json")["records"]
     working.update(read(HERE / "EARLIER_PAPERS_WORKING.json")["records"])
+    transcribed, paper_meta = load_transcribed_questions()
     primary_chapters = read(HERE / "CHAPTER_INDEX.json")["papers"]
     clearance_file = clearance_path or CLEARANCE_FILE
     clearance_records = read(clearance_file)["records"] if clearance_file.exists() else {}
@@ -294,6 +317,12 @@ def build(output, preview=False, check=False, clearance_path=None):
                    "pdfPages": record["pdfPages"], "marks": record["marks"], "taskCount": len(record["taskIds"]),
                    "requirement": record["requirement"],
                    "answerStatus": ans_status}
+            qdata = transcribed.get(key)
+            if qdata:
+                level = qdata["difficulty"]["level"]
+                if level not in {"easy", "moderate", "challenging"}:
+                    raise ValueError(f"Invalid difficulty {level} for {key}")
+                row["difficulty"] = level
             if key in working and working[key]["chapterId"] != f"g12-ch{ch}":
                 raise ValueError(f"Draft chapter differs for {key}")
             if key in matches:
@@ -335,7 +364,25 @@ def build(output, preview=False, check=False, clearance_path=None):
                 continue
             work = working[qid]
             clearance = clearance_records.get(qid, {})
-            prompts[qid] = {"hint": work["hint"]}
+            qdata = transcribed.get(qid)
+            if qdata:
+                prompt = {
+                    "en": qdata["en"],
+                    "ta": qdata["ta"],
+                    "notation": qdata["notation"],
+                    "hint": work["hint"],
+                }
+                if "options" in qdata:
+                    prompt["options"] = qdata["options"]
+                if "correctOption" in qdata:
+                    prompt["correctOption"] = qdata["correctOption"]
+                if "table" in qdata:
+                    prompt["table"] = qdata["table"]
+                if "figure" in qdata:
+                    prompt["figure"] = qdata["figure"]
+                prompts[qid] = prompt
+            else:
+                prompts[qid] = {"hint": work["hint"]}
             steps = [{"text": {"en": step["en"], "ta": step["ta"]},
                       **({"math": formula(step["math"], step["en"])} if step.get("math") else {})}
                      for step in work["steps"]]
@@ -360,7 +407,9 @@ def build(output, preview=False, check=False, clearance_path=None):
         rows = [q for q in questions if q["year"] == paper["year"]]
         public_fields = ("id", "grade", "year", "session", "examination", "language", "pageRange",
                          "officialSource", "verification", "marks", "durationMinutes", "durationLabel")
-        projected.append({**{key: paper[key] for key in public_fields}, **count(rows)})
+        meta = paper_meta.get(paper["id"], {})
+        extra = {k: v for k, v in meta.items() if v}
+        projected.append({**{key: paper[key] for key in public_fields}, **extra, **count(rows)})
     for chapter in chapters:
         rows = [q for q in questions if q["chapter"] == chapter["id"]]
         chapter.update(count(rows))
