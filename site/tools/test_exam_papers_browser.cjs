@@ -338,6 +338,19 @@ async function checkFilters(page, url, expected) {
         assert.match(await page.locator('#epHeading').innerText(), /பொதுத் தேர்வு/);
         assert.match(await page.locator('.ep-card').first().innerText(), /மார்ச்\s+2026/);
         await visibleFits(page, width);
+        if (width === 320) {
+          const enlarged = await page.addStyleTag({ content: 'html { font-size: 200%; }' });
+          await visibleFits(page, '320px / 200% text on paper overview');
+          const dates = page.locator('.ep-card-date');
+          assert(await dates.evaluateAll(labels => labels.every(label => label.scrollWidth <= label.clientWidth + 1)),
+            'Tamil paper dates must have room beside or above the actions at 200% text');
+          await page.click('#epLangEn');
+          await visibleFits(page, '320px / 200% text on English paper overview');
+          assert(await dates.evaluateAll(labels => labels.every(label => label.scrollWidth <= label.clientWidth + 1)),
+            'English paper dates must have room beside or above the actions at 200% text');
+          await enlarged.evaluate(style => style.remove());
+          await page.click('#epLangTa');
+        }
         if (width === 390 && process.env.EXAM_DOWNLOAD_SCREENSHOTS) {
           await page.screenshot({ path: path.join(process.env.EXAM_DOWNLOAD_SCREENSHOTS, 'g10-ta.png'), fullPage: true });
         }

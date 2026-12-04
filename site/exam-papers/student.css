@@ -580,8 +580,8 @@
 }
 
 .ep-editorial .ep-paper-grid .ep-card {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: .5rem;
   padding: .625rem;
@@ -592,6 +592,7 @@
 
 .ep-card-icon {
   display: grid;
+  flex: none;
   place-items: center;
   width: 2rem;
   height: 2rem;
@@ -602,6 +603,7 @@
 }
 
 .ep-editorial .ep-card-date {
+  flex: 1 1 auto;
   color: var(--editorial-text);
   font: 650 .9375rem/1.2 var(--editorial-sans);
 }
@@ -634,7 +636,7 @@
 }
 
 .ep-student.ep-editorial .ep-card-practise { background: var(--editorial-accent); color: var(--editorial-white); }
-.ep-card-status { grid-column: 2 / -1; color: var(--editorial-muted); font-size: .8125rem; }
+.ep-card-status { flex-basis: 100%; color: var(--editorial-muted); font-size: .8125rem; }
 .ep-editorial .ep-footer { border-color: var(--editorial-border); color: var(--editorial-muted); font-size: .8125rem; }
 
 .ep-student.ep-editorial :is(#epSkip, #epContent > a, .ep-footer a) {
@@ -681,7 +683,12 @@
 
 @media (min-width: 36rem) {
   .ep-paper-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .875rem; }
-  .ep-editorial .ep-paper-grid .ep-card { grid-template-columns: minmax(0, 1fr) auto; padding: 1rem; gap: .625rem; }
+  .ep-editorial .ep-paper-grid .ep-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: 1rem;
+    gap: .625rem;
+  }
   .ep-card-icon { grid-column: 2; grid-row: 1; align-self: start; width: 2.375rem; height: 2.375rem; --ver-icon: 1.25rem; }
   .ep-editorial .ep-card-date { grid-column: 1; grid-row: 1; }
   .ep-card-year { font-size: 2.125rem; }
