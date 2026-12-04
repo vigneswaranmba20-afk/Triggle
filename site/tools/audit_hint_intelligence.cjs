@@ -6,7 +6,7 @@
  * Organization: VER labs | Product: Samacheer Maths (https://samacheermaths.in)
  *
  * Loads every published Grade 9 and Grade 10 textbook exercise question via the exact
- * runtime chain (site/index.html data scripts + TriggleChapterHub.textbookExercises),
+ * runtime chain (site/index.html data scripts, reader overlays and textbook filter),
  * classifies every hint, computes weighted quality scores (target >= 95/100), and
  * outputs structured audit JSON for baseline and post-remediation comparison.
  */
@@ -14,6 +14,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
+const prepareStudentRecords = require('../assets/student-records.js');
 
 const REPO_ROOT = path.resolve(__dirname, '..', '..');
 const SITE_DIR = path.join(REPO_ROOT, 'site');
@@ -25,6 +26,8 @@ const PROHIBITED_GENERIC_PATTERNS = [
   /\bfollow the given steps\b/i,
   /\bapply the chapter rule\b/i,
   /\bsimplify and find the answer\b/i,
+  /^identify what the question is asking about\.?$/i,
+  /^read the mathematical property, not just the form of the expression\.?$/i,
 ];
 
 const UNNECESSARY_ENGLISH_IN_TAMIL_RE = /\b(?:therefore|hence|because|substitute|simplify|calculate|formula|answer|find|prove|show|check|apply)\b/i;
@@ -305,6 +308,7 @@ function scoreHint(item, resolved, exactDupCount) {
 
 function runAudit() {
   const ctx = loadPublishedRuntime();
+  prepareStudentRecords(ctx);
   const questions = getPublishedQuestions(ctx);
 
   // First pass: resolve hints & count exact EN duplication
