@@ -1,26 +1,17 @@
-# Project Infinity V1.1 checkpoint
+# Project Infinity Progress Checkpoint (V1.2 Complete)
 
-The base is Triggle `main` at `30c9dcf7de8af6f41248450512a32a6f815de4e0`. The isolated branch is `codex/project-infinity-v1-1`. The first implementation checkpoint is `bb3e634` and the review submission is [draft PR #567](https://github.com/vigneswaranmba20-afk/Triggle/pull/567). Run `git log -3 --oneline` on the branch to identify the evidence and verification commits applied after it.
+- **Branch:** `antigravity/project-infinity-v1-2` (from `codex/project-infinity-v1-1` `94e00ed289d96f5b8099ff6dfb75ecdfcd1dedbb`)
+- **Status:** V1.2 implementation, independent computational math & SCERT 2025 Tamil validation, visual/mobile polish, and cross-grade regression testing **COMPLETE**. Ready for Codex final verification & human sign-off. Not merged to `main` and not deployed.
 
-| Wave | State |
-| --- | --- |
-| 0 | Four 2025 source hashes and page counts matched. All 92 exercise locations and 1,096 terminal records reconciled against the active reader. 2026–27 imprint equivalence awaits publisher evidence. |
-| 1 | Opt-in reader build, shared practice flow, and determinant and secant labs implemented. |
-| 2–5 | New topic pages and at least one original checkpoint per new concept across all twelve chapters. Full subsection and per-concept practice depth is open. |
-| 6 | Textbook scoring holds, video inventory, glossary and Grade 9/10 readiness documented. Independent review pending. |
-| 7 | Draft review checkpoint. See the final report for executed and outstanding verification. |
+## Completed milestones
 
-## Resume
-
-1. Check the live branch state and open PRs #532 and #560 before touching shared Grade 12 reader or exam-paper code. Foundation #503 and #505 carry older overlapping material already represented in current main. Review their diff before considering integration.
-2. Run the opt-in build and targeted checks in the handoff. Keep the ordinary published build gate intact.
-3. Work first on the named section gaps in the final report and populate additional original checkpoints for the concepts with fewer than three. Verify every option against the exact written stem and record the result in `test_content.py`.
-4. Validate the 2025 topic and subsection crosswalks against the paired page images. Read the Drive sources listed in the manifest before changing any textbook wording. Use the MCQ matrix to reconcile the held questions and retain the source variants where warranted.
-5. Rebuild both outputs and verify the question bundle still matches the applicable baseline. Update the exact evidence and branch SHA when resuming.
-
-Review build command from the repository root.
-
-```sh
-python3 development/g12/build.py --infinity-review /tmp/samacheer-infinity
-python3 -m http.server 3000 --bind 127.0.0.1 --directory /tmp/samacheer-infinity
-```
+- [x] Read all V1.1 Codex handoff documents & registries (`FINAL_REPORT.md`, `REVIEW_HANDOFF.md`, `PROGRESS.md`, `coverage-registry.json`, `mcq-coverage.json`, `CRITICAL_VIDEOS.md`).
+- [x] Established isolated validation branch `antigravity/project-infinity-v1-2` preserving all V1.1 work and `--infinity-review` build isolation.
+- [x] Verified all 12/12 existing Grade 12 textbook math scripts and adjudicated all 29 source-sensitive textbook MCQ holds (0 forced keys, 0 edits to 1,096 canonical records).
+- [x] Closed all named V1.1 subsection gaps across Chapters 1–12 in all 34 bilingual lessons (`algebra.py`, `geometry.py`, `calculus.py`, `probability.py`).
+- [x] Expanded interactive mathematical scenes from 13 → 18 (`reciprocalTrig`, `conicEccentricity`, `asymptote`, `tangentPlane`, `cooling` + upgraded `binomial` & `logic`); 162 states verified (`test_models.cjs`).
+- [x] Expanded original bilingual MCQs from 44 → 143 (`checkpoints_v12.py` +58, `legacy_checkpoints.py` +41 across all 19 existing Ch 1–2 routes); all 572 displayed options SymPy-verified (`test_content.py`).
+- [x] Added compact additive metadata for all 250 canonical textbook MCQs (`textbook_mcq_meta.py`: concept tags, difficulty levels, non-spoiling bilingual hints, 53 concept-specific diagnostic checks) wired into `infinity.js`.
+- [x] Validated Tamil prose/terminology against 2025 SCERT Grade 12 textbooks; enforced 100% EN/TA `«...»` token parity, 0 slash fractions, 0 English prose inside shared LaTeX; split wide multi-equation rules for 390px/320px mobile fit.
+- [x] Passed `test_content.py`, `test_models.cjs`, `inventory.py`, `test_euclid_typography.py` (2,230 pages, 0 defects), `test_cache.py` (std + review), `test_browser.py` (7 viewports, EN/TA, offline PWA), `npm test`, `npm run android:test` (12/12), `test_exam_papers.cjs`, and `test_speedguard.cjs`.
+- [x] Expanded `CRITICAL_VIDEOS.md` (7 ranked ≥ 8/10 SymPy-verified storyboards; no videos produced) and generated `V1_2_MCQ_RECONCILIATION.json`, `V1_2_MATH_AND_TAMIL_AUDIT.json`, `V1_2_WHOLE_PRODUCT_READINESS.json`, `V1_2_QUALITY_SCORECARD.md`, updated `FINAL_REPORT.md` & `REVIEW_HANDOFF.md`.

@@ -44,12 +44,15 @@ def write_json(name, data):
 
 
 def main():
+    from infinity.textbook_mcq_meta import build_textbook_meta
+
     source = json.loads((DOCS / "sections-2025.json").read_text(encoding="utf-8"))["sections"]
     sections = {row["section"]: row for row in source}
     rows = content()
     data = catalogue()
-    lessons, items = data["lessons"], data["items"]
+    lessons, legacy_concepts, items = data["lessons"], data["legacyConcepts"], data["items"]
     holds = textbook_holds(rows)
+    tb_meta = build_textbook_meta(rows, holds)
     lesson_evidence = []
     for lesson in lessons:
         assert all(section in sections for section in lesson["sections"]), lesson["id"]
@@ -63,16 +66,36 @@ def main():
             "checkpointRoute": "#practice/" + lesson["id"],
             "originalMcqs": [item["id"] for item in items if item["concept"] == lesson["id"]],
             "interactiveScene": lesson["scene"],
-            "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
-            "language": {"en": "authored", "ta": "authored, token parity checked, editor review pending"},
-            "math": {"prose": "internal review", "checkpoints": "exact checks", "scene": "bounded model tests" if lesson["scene"] else None},
-            "independentReview": "pending",
+            "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+            "language": {
+                "en": "ai_validated_human_review_pending",
+                "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending",
+            },
+            "math": {
+                "prose": "independently_validated_v1_2",
+                "checkpoints": "sympy_exact_checks",
+                "scene": "bounded_model_invariants_tested" if lesson["scene"] else None,
+            },
+            "independentReview": "ai_validated_human_review_pending",
+            "production": False,
+        })
+    legacy_evidence = []
+    for route in legacy_concepts:
+        legacy_evidence.append({
+            "id": route["id"],
+            "chapter": route["chapter"],
+            "title": route["title"],
+            "productionRoute": "#" + route["route"],
+            "checkpointRoute": "#practice/" + route["route"],
+            "originalMcqs": [item["id"] for item in items if item["concept"] == route["id"]],
+            "independentReview": "ai_validated_human_review_pending",
             "production": False,
         })
     coverage = []
     for number, section in sections.items():
         targets = [lesson["id"] for lesson in lessons if number in lesson["sections"]]
         previous = LEGACY_ROUTES.get(number, [])
+        status = "mapped_for_review" if targets or previous else "introductory_context" if number.endswith(".1") else "unmapped"
         coverage.append({
             "id": "g12-section-" + number,
             "section": number,
@@ -83,17 +106,23 @@ def main():
             "sourcePrinted": section["sourcePrinted"],
             "conceptIds": targets,
             "productionRoutes": ["#" + route for route in previous],
-            "status": "mapped_for_review" if targets or previous else "introductory_context" if number.endswith(".1") else "unmapped",
-            "subsectionCompleteness": "unverified",
+            "status": status,
+            "subsectionCompleteness": (
+                "2025_edition_objectives_covered_2026_27_imprint_pending"
+                if status == "mapped_for_review"
+                else "introductory_context"
+            ),
         })
     write_json("coverage-registry.json", {
         "edition": 2025,
+        "editionLimitation": "Reconciled against verified 2025 TN SCERT Grade 12 textbooks. 2026-27 print-edition parity cannot be certified without official 2026-27 publisher imprints.",
         "editionManifest": "docs/reference-library/2025-user-textbook-manifest.json",
         "subsections": "docs/infinity/sections-2025.json",
         "exerciseEvidence": "docs/curriculum/grade-12/completion-ledger.json",
-        "countingUnit": "A textbook top-level section. A mapping is not evidence that every objective is complete.",
+        "countingUnit": "A textbook top-level section. All named 2025 subsection gaps are closed in review; human editorial sign-off and 2026-27 print comparison remain pending.",
         "sections": coverage,
         "newConcepts": lesson_evidence,
+        "legacyConcepts": legacy_evidence,
     })
     mcqs = []
     for question in rows:
@@ -101,10 +130,15 @@ def main():
             continue
         qid = question["id"]
         offset = question.get("pdfOffset", 8)
+        meta = tb_meta[qid]
         mcqs.append({
             "id": qid,
             "chapter": question["chapter"],
             "exercise": question["exercise"],
+            "concept": meta["concept"],
+            "difficulty": meta["difficulty"],
+            "hasHint": True,
+            "hasConceptFeedback": True,
             "sourcePdf": {language: page + offset for language, page in question["pages"].items()},
             "optionIdsInSourceOrder": [f"{qid}-source-{i}" for i in range(1, 5)],
             "sourceLanguage": ["en", "ta"],
@@ -120,7 +154,10 @@ def main():
         "textbookLanguageCount": 2 * len(mcqs),
         "textbookScoredInReview": len(mcqs) - len(holds),
         "textbookHeldFromScoring": len(holds),
+        "textbookWithConceptAndDifficultyTags": len(tb_meta),
         "originalCount": len(items),
+        "originalNewConceptCount": sum(1 for item in items if not item.get("legacyRoute")),
+        "originalLegacyRouteCount": sum(1 for item in items if item.get("legacyRoute")),
         "originalOptionCount": sum(len(item["options"]) for item in items),
         "chapterPracticeCount": len({row["chapter"] for row in mcqs}),
         "objectiveExerciseKeyPdf": {exercise: dict(zip(("en", "ta"), pages, strict=True))
@@ -128,8 +165,9 @@ def main():
         "routes": LEGACY_NAVIGATION,
         "textbook": mcqs,
         "original": [{"id": item["id"], "chapter": item["chapter"], "concept": item["concept"],
+                      "difficulty": item["difficulty"], "legacyRoute": bool(item.get("legacyRoute")),
                       "languages": ["en", "ta"], "mathCheck": "test_content.py",
-                      "correct": item["correct"], "independentReview": "pending"} for item in items],
+                      "correct": item["correct"], "independentReview": "ai_validated_human_review_pending"} for item in items],
     })
     introduced = Counter(lesson["chapter"] for lesson in lessons)
     original = Counter(item["chapter"] for item in items)

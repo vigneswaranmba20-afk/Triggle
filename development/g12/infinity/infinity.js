@@ -1,8 +1,10 @@
 'use strict';
 
 window.InfinityReview = (() => {
-  const {lessons, items: originalItems, textbookHolds} = window.InfinityContent;
+  const {lessons, legacyConcepts = [], items: originalItems, textbookHolds, textbookMeta = {}, conceptChecks = {}} = window.InfinityContent;
   const byConcept = new Map(lessons.map(lesson => [lesson.id, lesson]));
+  const byLegacy = new Map(legacyConcepts.map(entry => [entry.id, entry]));
+  const byAnyConcept = new Map([...byConcept, ...byLegacy]);
   const assessedConcepts = new Set(originalItems.map(item => item.concept));
   const heldQuestions = new Set(textbookHolds);
   const storageKey = 'g12-infinity-practice-v1';
@@ -54,6 +56,11 @@ window.InfinityReview = (() => {
     return concept ? 'practice/' + concept : 'practice/' + chapter;
   }
 
+  function conceptHash(id) {
+    if (byLegacy.has(id)) return byLegacy.get(id).route;
+    return 'concept/' + id;
+  }
+
   function chapterLinks(chapter) {
     const section = root.querySelector('.chapter-block');
     const navigation = el('nav', '', 'infinity-nav');
@@ -68,6 +75,22 @@ window.InfinityReview = (() => {
     const heading = section?.querySelector('h1');
     if (heading) (heading.closest('.chapter-title') || heading).after(navigation);
     else root.append(navigation);
+  }
+
+  function routeEnhance(id) {
+    let target = null;
+    if (byLegacy.has(id) && assessedConcepts.has(id)) {
+      target = id;
+    } else if (/^workshop\/([0-8])$/.test(id)) {
+      const idx = 'lab-' + id.split('/')[1];
+      if (byLegacy.has(idx) && assessedConcepts.has(idx)) target = idx;
+    }
+    if (!target) return;
+    const actions = el('div', '', 'infinity-actions');
+    actions.append(link(T('Try concept MCQs', 'கருத்துப் பயிற்சியை முயல்க'), 'practice/' + target, 'link next'));
+    const nav = root.querySelector('.nav');
+    if (nav) nav.before(actions);
+    else root.append(actions);
   }
 
   function crumbs(chapter, label, intermediate) {
@@ -141,14 +164,34 @@ window.InfinityReview = (() => {
 
   function textbookItem(question) {
     const key = choice => question.id + '-source-' + choice;
+    const meta = textbookMeta[question.id] || {};
+    const check = conceptChecks[meta.concept] || null;
+    const correctChoice = question.correct[0];
     return {
       id: question.id,
       chapter: chapterOf(question),
       origin: 'textbook',
+      concept: meta.concept || null,
+      difficulty: meta.difficulty || null,
+      hint: meta.hint || null,
       stem: question.prompt,
       figure: question.figure?.placement === 'prompt' ? question.figure : null,
-      correct: key(question.correct[0]),
-      options: question.options.map((option, index) => ({...option, id: key(index + 1)})),
+      correct: key(correctChoice),
+      options: question.options.map((option, index) => ({
+        ...option,
+        id: key(index + 1),
+        feedback: index + 1 === correctChoice
+          ? {
+              en: 'Matches the verified derivation and governing condition for this question.',
+              ta: 'இவ்வினாவுக்கான சரிபார்க்கப்பட்ட வருவிப்பு மற்றும் நிபந்தனையுடன் பொருந்துகிறது.'
+            }
+          : check
+            ? {
+                en: 'Does not satisfy the verified relation for this problem. ' + check.en,
+                ta: 'இக்கணக்கின் சரிபார்க்கப்பட்ட தொடர்பை நிறைவு செய்யவில்லை. ' + check.ta
+              }
+            : null
+      })),
       solution: question.quick
     };
   }
@@ -226,19 +269,15 @@ window.InfinityReview = (() => {
     return {mode, ids: items.map(item => item.id), index: 0, selected: {}, checked: {}, finished: false};
   }
 
-  function settings(chapter, lesson, items, key) {
+  function settings(chapter, targetConcept, items, key) {
     const form = el('form');
     const controls = el('div', '', 'infinity-form');
     const any = T('All', 'அனைத்தும்');
-    const chaptersLessons = lessons.filter(entry => entry.chapter === chapter && assessedConcepts.has(entry.id));
+    const chapterConcepts = [
+      ...lessons.filter(entry => entry.chapter === chapter && assessedConcepts.has(entry.id)),
+      ...legacyConcepts.filter(entry => entry.chapter === chapter && assessedConcepts.has(entry.id))
+    ];
     const update = () => {
-      const onlyTextbook = origin.value === 'textbook';
-      if (onlyTextbook) {
-        topic.value = '';
-        difficulty.value = '';
-      }
-      topic.disabled = onlyTextbook;
-      difficulty.disabled = onlyTextbook;
       const size = eligible().length;
       available.textContent = T(size + ' questions available', size + ' வினாக்கள் உள்ளன');
       start.disabled = !size;
@@ -248,7 +287,7 @@ window.InfinityReview = (() => {
       ['', any], ['original', T('Original practice', 'சுயமாக உருவாக்கிய பயிற்சி')], ['textbook', T('Textbook', 'பாடநூல்')]
     ], update);
     const [topicLabel, topic] = select(T('Concept', 'கருத்து'), [
-      ['', any], ...chaptersLessons.map(entry => [entry.id, entry.title[lang]])
+      ['', any], ...chapterConcepts.map(entry => [entry.id, entry.title[lang]])
     ], update);
     const [difficultyLabel, difficulty] = select(T('Difficulty', 'கடினநிலை'), [
       ['', any], ...Object.entries(difficultyLabels).map(([value, labels]) => [value, T(...labels)])
@@ -267,7 +306,7 @@ window.InfinityReview = (() => {
     start.type = 'submit';
     const actions = el('div', '', 'infinity-actions');
     actions.append(start);
-    if (lesson) {
+    if (targetConcept) {
       controls.append(difficultyLabel, modeLabel);
     } else {
       controls.append(originLabel, topicLabel, difficultyLabel, modeLabel, limitLabel);
@@ -283,7 +322,7 @@ window.InfinityReview = (() => {
     form.append(controls, available, actions);
     form.onsubmit = event => {
       event.preventDefault();
-      const selected = roundRobin(eligible(), lesson ? 10 : Number(limit.value));
+      const selected = roundRobin(eligible(), targetConcept ? 10 : Number(limit.value));
       if (!selected.length) return;
       storeSession(key, newSession(selected, mode.value));
       refresh();
@@ -330,8 +369,12 @@ window.InfinityReview = (() => {
     disclosure.append(el('summary', T('Worked reasoning', 'தீர்வுக்கான காரணம்')),
       ...(Array.isArray(item.solution) ? item.solution.map(text) : [text(item.solution)]));
     out.append(disclosure);
-    const target = item.concept ? 'concept/' + item.concept : item.id;
-    out.append(link(item.concept ? T('Review concept', 'கருத்தை மீள்பார்க்க') : T('Open textbook solution', 'பாடநூல் தீர்வைக் காண்க'), target));
+    if (item.origin === 'textbook') {
+      out.append(link(T('Open textbook solution', 'பாடநூல் தீர்வைக் காண்க'), item.id));
+    }
+    if (item.concept && byAnyConcept.has(item.concept)) {
+      out.append(link(T('Review concept', 'கருத்தை மீள்பார்க்க'), conceptHash(item.concept)));
+    }
     return out;
   }
 
@@ -456,10 +499,10 @@ window.InfinityReview = (() => {
       const areas = el('ul', '', 'infinity-review-list');
       for (const [id, result] of progress) {
         const row = el('li');
-        const lesson = byConcept.get(id);
+        const target = byAnyConcept.get(id);
         const label = result.correct + ' / ' + result.total + ' · ' +
-          (lesson?.title[lang] ?? T('Textbook questions', 'பாடநூல் வினாக்கள்'));
-        row.append(lesson ? link(label, 'concept/' + id) : el('span', label));
+          (target?.title[lang] ?? T('Textbook questions', 'பாடநூல் வினாக்கள்'));
+        row.append(target ? link(label, conceptHash(id)) : el('span', label));
         areas.append(row);
       }
       section.append(areas);
@@ -502,18 +545,18 @@ window.InfinityReview = (() => {
     root.append(panel('', details));
   }
 
-  function practice(chapter, lesson) {
-    const key = lesson?.id ?? String(chapter);
+  function practice(chapter, targetConcept) {
+    const key = targetConcept?.id ?? String(chapter);
     const all = bank(chapter);
-    const items = lesson ? all.items.filter(item => item.concept === lesson.id) : all.items;
+    const items = targetConcept ? all.items.filter(item => item.concept === targetConcept.id) : all.items;
     const byId = new Map(items.map(item => [item.id, item]));
     const heading = T('MCQ Practice', 'பலவுள் தெரிவுப் பயிற்சி');
-    root.append(crumbs(chapter, heading, lesson ? {label: lesson.title[lang], hash: 'concept/' + lesson.id} : null),
-      el('h1', heading), el('p', lesson?.title[lang] ?? title(chapter), 'concept-subtitle'));
+    root.append(crumbs(chapter, heading, targetConcept ? {label: targetConcept.title[lang], hash: conceptHash(targetConcept.id)} : null),
+      el('h1', heading), el('p', targetConcept?.title[lang] ?? title(chapter), 'concept-subtitle'));
     const state = restore(key, byId);
     if (!state) {
-      settings(chapter, lesson, items, key);
-      if (!lesson) exceptions(all.exceptions);
+      settings(chapter, targetConcept, items, key);
+      if (!targetConcept) exceptions(all.exceptions);
     } else if (state.finished) {
       summary(state, byId, key);
     } else {
@@ -534,15 +577,16 @@ window.InfinityReview = (() => {
       return true;
     }
     if (id.startsWith('practice/')) {
-      const key = id.slice(9);
-      const lesson = byConcept.get(key);
-      const chapter = lesson?.chapter ?? (/^\d{1,2}$/.test(key) ? Number(key) : 0);
-      if (chapter < 1 || chapter > 12 || (lesson && !assessedConcepts.has(key))) return false;
-      practice(chapter, lesson);
+      let key = id.slice(9);
+      if (/^workshop\/([0-8])$/.test(key)) key = 'lab-' + key.split('/')[1];
+      const targetConcept = byAnyConcept.get(key);
+      const chapter = targetConcept?.chapter ?? (/^\d{1,2}$/.test(key) ? Number(key) : 0);
+      if (chapter < 1 || chapter > 12 || (targetConcept && !assessedConcepts.has(key))) return false;
+      practice(chapter, targetConcept);
       return true;
     }
     return false;
   }
 
-  return {chapterLinks, render: renderRoute};
+  return {chapterLinks, routeEnhance, render: renderRoute};
 })();

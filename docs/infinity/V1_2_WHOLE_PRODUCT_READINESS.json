@@ -1,0 +1,614 @@
+{
+  "mission": "PROJECT INFINITY V1.2",
+  "assessmentScope": "Read-only whole-product readiness assessment of Grades 9, 10, and 12 (no cross-grade redesigns or modifications made).",
+  "curriculum2026_27Reconciliation": {
+    "authoritativeAvailableSource": "2025 TN SCERT prescribed Grade 12 Mathematics textbooks (Vol. I & Vol. II, English & Tamil) documented in docs/reference-library/2025-user-textbook-manifest.json.",
+    "grade12SectionsReconciledAgainst2025": {
+      "totalTopLevelSections": 91,
+      "mappedConceptSections": 80,
+      "introductoryContextSections": 11,
+      "unmappedSections": 0,
+      "namedSubsectionGapsFromV1_1Closed": true
+    },
+    "editionLimitation": "Official 2026-27 publisher print imprints are not present in the repository. Equivalence between the verified 2025 edition and any 2026-27 reprinting is NOT certified and remains explicitly pending prescribed-textbook verification.",
+    "grade11PolicyPreserved": "Grade 11 remains restricted per active owner policy."
+  },
+  "grades9And10ReadOnlyAssessment": {
+    "npmTestStatus": "PASS (all Grade 9, Grade 10, AF-01, AF-09, and 12/12 Launchpad Android tests pass).",
+    "automatedQualityScoresFromNpmTest": {
+      "grade9WeightedScoreOutOf10": 8.67,
+      "grade10WeightedScoreOutOf10": 9.38,
+      "grade9RemainingSlashFractions": 122,
+      "grade10RemainingSlashFractions": 0,
+      "grade10Ch2TamilPromptCoverage": "11/151 items have Tamil prompts (remaining 140 pending dedicated Tamil batch).",
+      "grade10Ch8TamilPromptCoverage": "78/94 items have Tamil prompts (remaining 16 pending dedicated Tamil batch).",
+      "katexErrorsAcrossG9AndG10": 0
+    },
+    "aegisHistoricalHoldsTotal": 33,
+    "aegisHoldsByGrade": {
+      "9": 7,
+      "10": 26
+    },
+    "aegisHoldsByClassification": {
+      "ambiguous-source-statement": 15,
+      "incorrect-textbook-answer-key": 3,
+      "translation-mismatch": 6,
+      "contradictory-source-statement": 6,
+      "insufficient-source-evidence": 3
+    },
+    "cardsPresentInSiteData": 33,
+    "cardsWithReaderClarification": 10,
+    "cardsWithoutReaderClarification": 23,
+    "unresolvedCount": 33,
+    "resolutionAssessment": "All 33 historical AEGIS holds (7 Grade 9, 26 Grade 10) remain genuinely unresolved external source defects (15 ambiguous-source-statement, 6 translation-mismatch, 6 contradictory-source-statement, 3 insufficient-source-evidence, 3 incorrect-textbook-answer-key). All 33 application cards exist in site/data/; 10 have explicit readerClarification flags and 23 do not. None can be closed unilaterally without official TN SCERT errata or prescribed 2026-27 print verification.",
+    "outstandingCrossGradeDefectsForFinalConsolidation": [
+      "Grade 9 still has 122 unconverted slash fractions (concentrated in G9 Ch 2: 103, Ch 7: 10, Ch 4: 3, Ch 8: 3, Ch 9: 2, Ch 3: 1) flagged by AF-01 audit.",
+      "Grade 10 Ch 2 (11/151) and Ch 8 (78/94) still have pending Tamil prompt parity.",
+      "23 of 33 historical AEGIS source holds lack in-app readerClarification disclosure banners while awaiting official SCERT errata."
+    ],
+    "holds": [
+      {
+        "id": "g9/ch1/ex1.7/q12/whole",
+        "grade": 9,
+        "exercise": "1.7",
+        "classification": "ambiguous-source-statement",
+        "applicationCards": [
+          "g9-ch1-ex1.7-q12"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g9/ch3/ex3.15/q9/whole",
+        "grade": 9,
+        "exercise": "3.15",
+        "classification": "ambiguous-source-statement",
+        "applicationCards": [
+          "g9-ch3-ex3.15-q9"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g9/ch3/ex3.15/q28/whole",
+        "grade": 9,
+        "exercise": "3.15",
+        "classification": "ambiguous-source-statement",
+        "applicationCards": [
+          "g9-ch3-ex3.15-q28"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g9/ch6/ex6.1/q6/whole",
+        "grade": 9,
+        "exercise": "6.1",
+        "classification": "ambiguous-source-statement",
+        "applicationCards": [
+          "c9-exercise-6-1-q6"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g9/ch6/ex6.5/q5/whole",
+        "grade": 9,
+        "exercise": "6.5",
+        "classification": "ambiguous-source-statement",
+        "applicationCards": [
+          "c9-exercise-6-5-q5"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": true,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g9/ch6/ex6.5/q6/whole",
+        "grade": 9,
+        "exercise": "6.5",
+        "classification": "incorrect-textbook-answer-key",
+        "applicationCards": [
+          "c9-exercise-6-5-q6"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": true,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g9/ch7/ex7.4/q7/whole",
+        "grade": 9,
+        "exercise": "7.4",
+        "classification": "ambiguous-source-statement",
+        "applicationCards": [
+          "g9-ch7-ex7.4-q7"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch1/ex1.5/q5/whole",
+        "grade": 10,
+        "exercise": "1.5",
+        "classification": "ambiguous-source-statement",
+        "applicationCards": [
+          "c10-1-1-5-q5"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch2/ex2.2/q8/whole",
+        "grade": 10,
+        "exercise": "2.2",
+        "classification": "incorrect-textbook-answer-key",
+        "applicationCards": [
+          "c10-2-ex2-2-q8"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch2/ex2.7/q12/whole",
+        "grade": 10,
+        "exercise": "2.7",
+        "classification": "ambiguous-source-statement",
+        "applicationCards": [
+          "c10-2-ex2-7-q12"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch2/ex2.10/q1/whole",
+        "grade": 10,
+        "exercise": "2.10",
+        "classification": "translation-mismatch",
+        "applicationCards": [
+          "c10-2-ex2-10-q1"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch2/ex2.unit/q4/whole",
+        "grade": 10,
+        "exercise": "2.unit",
+        "classification": "contradictory-source-statement",
+        "applicationCards": [
+          "c10-2-unit-q4"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "en"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch2/ex2.unit/q7/whole",
+        "grade": 10,
+        "exercise": "2.unit",
+        "classification": "translation-mismatch",
+        "applicationCards": [
+          "c10-2-unit-q7"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch3/ex3.13/q4/whole",
+        "grade": 10,
+        "exercise": "3.13",
+        "classification": "ambiguous-source-statement",
+        "applicationCards": [
+          "c10-3-ex3-13-q4"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": true,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch3/ex3.20/q11/whole",
+        "grade": 10,
+        "exercise": "3.20",
+        "classification": "translation-mismatch",
+        "applicationCards": [
+          "c10-3-ex3-20-q11"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": true,
+        "heldLanguages": [
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch4/ex4.2/q8/i",
+        "grade": 10,
+        "exercise": "4.2",
+        "classification": "contradictory-source-statement",
+        "applicationCards": [
+          "c10-4-ex4-2-q8-i"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch4/ex4.unit/q6/i",
+        "grade": 10,
+        "exercise": "4.unit",
+        "classification": "ambiguous-source-statement",
+        "applicationCards": [
+          "c10-4-unit-q6-i"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": true,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch4/ex4.unit/q6/ii",
+        "grade": 10,
+        "exercise": "4.unit",
+        "classification": "ambiguous-source-statement",
+        "applicationCards": [
+          "c10-4-unit-q6-ii"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": true,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch4/ex4.unit/q8/whole",
+        "grade": 10,
+        "exercise": "4.unit",
+        "classification": "insufficient-source-evidence",
+        "applicationCards": [
+          "c10-4-unit-q8"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch4/ex4.unit/q10/whole",
+        "grade": 10,
+        "exercise": "4.unit",
+        "classification": "insufficient-source-evidence",
+        "applicationCards": [
+          "c10-4-unit-q10"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": true,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch5/ex5.2/q12/whole",
+        "grade": 10,
+        "exercise": "5.2",
+        "classification": "contradictory-source-statement",
+        "applicationCards": [
+          "c10-5-ex5-2-q12"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch5/ex5.3/q11/i",
+        "grade": 10,
+        "exercise": "5.3",
+        "classification": "insufficient-source-evidence",
+        "applicationCards": [
+          "c10-5-ex5-3-q11-i"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch5/ex5.5/q12/whole",
+        "grade": 10,
+        "exercise": "5.5",
+        "classification": "incorrect-textbook-answer-key",
+        "applicationCards": [
+          "c10-5-ex5-5-q12"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": true,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch6/ex6.1/q7/i",
+        "grade": 10,
+        "exercise": "6.1",
+        "classification": "contradictory-source-statement",
+        "applicationCards": [
+          "c10-6-ex6-1-q7-i"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch6/ex6.1/q7/ii",
+        "grade": 10,
+        "exercise": "6.1",
+        "classification": "contradictory-source-statement",
+        "applicationCards": [
+          "c10-6-ex6-1-q7-ii"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch6/ex6.unit/q3/whole",
+        "grade": 10,
+        "exercise": "6.unit",
+        "classification": "ambiguous-source-statement",
+        "applicationCards": [
+          "c10-6-unit-q3"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch6/ex6.unit/q7/i",
+        "grade": 10,
+        "exercise": "6.unit",
+        "classification": "ambiguous-source-statement",
+        "applicationCards": [
+          "c10-6-unit-q7-i"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch6/ex6.unit/q7/ii",
+        "grade": 10,
+        "exercise": "6.unit",
+        "classification": "ambiguous-source-statement",
+        "applicationCards": [
+          "c10-6-unit-q7-ii"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch6/ex6.unit/q7/iii",
+        "grade": 10,
+        "exercise": "6.unit",
+        "classification": "translation-mismatch",
+        "applicationCards": [
+          "c10-6-unit-q7-iii"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch6/ex6.unit/q7/iv",
+        "grade": 10,
+        "exercise": "6.unit",
+        "classification": "translation-mismatch",
+        "applicationCards": [
+          "c10-6-unit-q7-iv"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch8/ex8.1/q5/whole",
+        "grade": 10,
+        "exercise": "8.1",
+        "classification": "translation-mismatch",
+        "applicationCards": [
+          "c10-8-ex8-1-q5"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": false,
+        "heldLanguages": [
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch8/ex8.4/q1/whole",
+        "grade": 10,
+        "exercise": "8.4",
+        "classification": "contradictory-source-statement",
+        "applicationCards": [
+          "c10-8-ex8-4-q1"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": true,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      },
+      {
+        "id": "g10/ch8/ex8.5/q11/whole",
+        "grade": 10,
+        "exercise": "8.5",
+        "classification": "ambiguous-source-statement",
+        "applicationCards": [
+          "c10-8-ex8-5-q11"
+        ],
+        "allCardsPresentInSiteData": true,
+        "readerClarificationInRegister": true,
+        "heldLanguages": [
+          "en",
+          "ta"
+        ],
+        "resolutionStatus": "unresolved_external_source_blocker",
+        "requiredClosure": "Retain the printed wording and disclose the issue. Require a corrected source or official clarification to close the hold."
+      }
+    ]
+  },
+  "protectedSurfacesVerifiedUntouched": {
+    "homepageCleanV2": "PASS VER SpeedGuard build (homeWire=273,627 B, homeJsWire=144,322 B, homeCssWire=80,454 B).",
+    "existingVideoManifestCount": 1,
+    "grade12VideoPresent": true,
+    "examPapersAndMathOnlyPdfs": "PASS Grade 10 exam static verification (230 bilingual Q&A pairs, 5 G10 + 5 G12 Math-only PDFs verified, zero PDF precache).",
+    "androidLaunchpadSuite": "PASS 12/12 Launchpad Android unit tests.",
+    "standardGrade12ProductionBuild": "Zero Infinity files emitted; questions.json SHA-256 identical to baseline ba572c13d442ad4e6d3bda96bc2a826a4e02110be6092a27c2d3441cbc37516a."
+  }
+}

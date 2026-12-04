@@ -781,6 +781,7 @@ function render(keepOpen=false){
     },lang);
   }
   else {const q=questions.find(q=>q.id===id);if(q)question(q,keepOpen);else home();}
+  window.InfinityReview?.routeEnhance?.(id);
 }
 async function lockPreview(){
   const lockBtn=document.getElementById('lock-preview');

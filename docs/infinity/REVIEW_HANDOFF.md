@@ -1,44 +1,58 @@
-# Independent review handoff
+# Final Verification & Release-Validation Handoff (Project Infinity V1.2)
 
-## Review boundary
+## Validation branch & baseline
 
-Review `codex/project-infinity-v1-1` against main `30c9dcf7de8af6f41248450512a32a6f815de4e0`. The opt-in build presents the existing reader plus the new concepts and practice. The draft contains additional ordinary authoring work recorded in the final report. Start by validating the available lessons and stable IDs. Update readiness only after authoring gaps and source holds are resolved.
+- **Validation branch:** `antigravity/project-infinity-v1-2`
+- **Branched from:** `codex/project-infinity-v1-1` (`94e00ed289d96f5b8099ff6dfb75ecdfcd1dedbb`, Draft PR #567)
+- **Repository base (`main`):** `30c9dcf7de8af6f41248450512a32a6f815de4e0`
+- **Production isolation:** Strictly preserved. Ordinary `development/g12/build.py` excludes all Infinity assets and reproduces exact baseline `questions.json` SHA-256 `ba572c13d442ad4e6d3bda96bc2a826a4e02110be6092a27c2d3441cbc37516a`.
+- **Conflict hygiene:** Kept shared diff outside `development/g12/infinity/` and `docs/infinity/` to a single 1-line guarded hook (`window.InfinityReview?.routeEnhance?.(id);`) in `development/g12/web/reader.js`.
 
-1. Check exact mathematical content and scope using the four SHA-pinned owner Drive PDFs. Compare the English and Tamil wording, conditions, branch choices, and signs. Open the [concept registry](coverage-registry.json) for exact IDs, source anchors, exercise links, visuals and assessments.
-2. Solve every original item from its final rendered stem and justify all four options independently of the authored key. Test the machine-generated option IDs and formulas against the visible choices. Review the [MCQ registry](mcq-coverage.json) and the remaining textbook source-key cases before proposing scoring changes.
-3. Review the Tamil for meaning and reading fluency. Pay particular attention to signed area versus geometric area, principal branch endpoints, derivative rates versus differential increments, and random-variable density versus point mass. See the glossary below.
-4. Use keyboard, touch and a screen reader in both languages. Include 200% text, offline reload, focus and graph-output equivalence. Verify the standard reader still excludes Infinity assets and that exam paths, published math-only downloads and existing videos work independently.
-5. Record any finding with concept or question ID, language, exact displayed text, source page, expected math, severity and reproduction steps. In editorial review, separate a genuine error from missing ordinary authoring and an unresolved external source. Keep shared files from #532 and #560 out of the review diff unless a specific conflict requires them.
+## What V1.2 completed for Codex final verification
 
-## Changed code and checks
+1. **All 12 chapters closed against 2025 TN SCERT objectives:** Upgraded all 34 bilingual lessons (`algebra.py`, `geometry.py`, `calculus.py`, `probability.py`), closing every subsection gap from V1.1 `FINAL_REPORT.md` (Ch 3–12) and splitting wide multi-equation rules for clean 390px/320px mobile readability.
+2. **18 interactive visualizations verified (162 states):** Added `reciprocalTrig`, `conicEccentricity`, `asymptote`, `tangentPlane`, and `cooling`; upgraded `binomial` (`Obs / 100`) and `logic` (`p ↔ q` + SCERT Tamil terms).
+3. **143 original bilingual MCQs (572 SymPy-verified options):** Added 58 items in `checkpoints_v12.py` (all 34 new concepts now have ≥ 3 original MCQs) and 41 scoped items in `legacy_checkpoints.py` covering all 19 existing Chapter 1–2 routes (`lab-0..9`, `complex-lab-0..8`, with 3 each on priority routes `#lab-7`/`#workshop/7`, `#complex-lab-5`, `#complex-lab-8`).
+4. **250 textbook MCQs reconciled & enhanced non-destructively:** Added `textbook_mcq_meta.py` assigning `concept`, `difficulty`, bilingual `hint`, and 53 concept-specific diagnostic checks (`conceptChecks`) across all 250 canonical textbook MCQs while keeping all 1,096 canonical exercise records untouched and all 29 source-sensitive holds transparently unscored.
+5. **Tamil & Euclid typography validated:** Corrected SCERT 2025 Tamil terminology across lessons, MCQs, and scenes; enforced 100% EN/TA `«...»` token parity, 0 slash fractions, and 0 English prose inside shared LaTeX.
+6. **Whole-product & video deliverables completed:** Produced `V1_2_MCQ_RECONCILIATION.json`, `V1_2_MATH_AND_TAMIL_AUDIT.json`, `V1_2_WHOLE_PRODUCT_READINESS.json`, `V1_2_QUALITY_SCORECARD.md`, and expanded `CRITICAL_VIDEOS.md` (7 ranked ≥ 8/10 SymPy-verified storyboards; no videos produced).
 
-- [Opt-in build](../../development/g12/build.py) and [reader extension points](../../development/g12/web/reader.js).
-- [Algebra](../../development/g12/infinity/algebra.py), [geometry](../../development/g12/infinity/geometry.py), [calculus](../../development/g12/infinity/calculus.py), [probability and logic](../../development/g12/infinity/probability.py), and [additional checkpoints](../../development/g12/infinity/checkpoints.py).
-- [Practice flow](../../development/g12/infinity/infinity.js) and [mathematical scenes](../../development/g12/infinity/infinity-models.js).
-- [Exact original option checks](../../development/g12/infinity/test_content.py), [model invariant checks](../../development/g12/infinity/test_models.cjs), and [browser checks](../../development/g12/infinity/test_browser.py).
+## Reproducible verification commands for Codex
 
 ```sh
-python3 development/g12/infinity/test_content.py
+# 1. Exact SymPy verification of all 34 lessons, 19 legacy routes, 143 original MCQs (572 options), 53 checks & 250 textbook meta
+python3 -W error::SyntaxWarning development/g12/infinity/test_content.py
+
+# 2. Bounded invariant verification across all 18 interactive scenes (162 states)
 node development/g12/infinity/test_models.cjs
+
+# 3. Registry regeneration & parity check
 python3 development/g12/infinity/inventory.py
-python3 development/g12/infinity/test_browser.py --screenshots /tmp/infinity-screenshots
+
+# 4. Build both standard production and opt-in review outputs & verify identical questions.json digest
+python3 development/g12/build.py /tmp/samacheer-std
+python3 development/g12/build.py --infinity-review /tmp/samacheer-infinity
+sha256sum /tmp/samacheer-std/questions.json /tmp/samacheer-infinity/questions.json
+
+# 5. Cache & Euclid typography gates (2,230 bilingual pages)
+python3 development/g12/test_cache.py /tmp/samacheer-std
+python3 development/g12/test_cache.py /tmp/samacheer-infinity
+python3 development/g12/test_euclid_typography.py /tmp/samacheer-infinity
+
+# 6. Full multi-viewport browser, legacy route, textbook Learn-mode, and offline PWA suite
+python3 -m http.server 3000 --bind 127.0.0.1 --directory /tmp/samacheer-infinity &
+CHROMIUM_PATH=/usr/bin/google-chrome python3 development/g12/infinity/test_browser.py --screenshots /tmp/infinity-screenshots
+
+# 7. Cross-grade, exam papers, homepage SpeedGuard, and Android Launchpad suites
+npm test
+npm run android:test
+node site/tools/test_exam_papers.cjs
+node site/tools/test_speedguard.cjs
 ```
 
-## Glossary for Tamil review
+## Remaining human/external gates before any production merge
 
-These are working terms to compare with the paired pages and full instructional sentences.
-
-| English | Tamil review term | Anchor |
-| --- | --- | --- |
-| Determinant and signed area | அணிக்கோவை, குறியுடனான பரப்பளவு | §1.2 |
-| Complex modulus and principal argument | மட்டு மதிப்பு, முதன்மை வீச்சு | §§2.5, 2.7 |
-| Polynomial roots and multiplicity | பல்லுறுப்புக்கோவையின் மூலங்கள், மடங்கு | §§3.2–3.4 |
-| Inverse function and principal value | நேர்மாறு சார்பு, முதன்மை மதிப்பு | §§4.2, 4.9 |
-| Focus, directrix and eccentricity | குவியம், இயக்குவரை, மையத்தொலைத்தகவு | §5.3 |
-| Scalar and vector triple products | திசையிலி முப்பெருக்கல், வெக்டர் முப்பெருக்கல் | §§6.4–6.5 |
-| Mean value theorem and rate | சராசரி மதிப்புத் தேற்றம், வீதம் | §§7.2–7.3 |
-| Differential and partial derivative | வகையீடு, பகுதி வகைக்கெழு | §§8.2, 8.5 |
-| Definite integral and reduction formula | வரையறுத்தத் தொகை, குறைப்புச் சூத்திரம் | §§9.2, 9.6 |
-| Integrating factor | தொகையீட்டுக் காரணி | §10.7 |
-| Random variable, mathematical expectation and density | சமவாய்ப்பு மாறி, கணித எதிர்பார்ப்பு, அடர்த்தி | §§11.2, 11.4–11.5 |
-| Binary operation, identity and truth table | ஈருறுப்புச் செயலி, சமனி, மெய்மை அட்டவணை | §§12.2–12.3 |
+1. **Human Tamil subject-editor review** of the 34 lessons and 143 original MCQs (AI SCERT-2025 validation is complete, not human teacher certification).
+2. **Physical mobile device & screen-reader (TalkBack/VoiceOver) smoke test** on the opt-in review build (and optional axe-core pass once installed in CI).
+3. **Official 2026–27 publisher imprint check** when prescribed 2026–27 print editions are available.
+4. **Owner decision on flipping `--infinity-review` into production** and handling the 29 Grade 12 / 33 Grade 9–10 external SCERT source holds.

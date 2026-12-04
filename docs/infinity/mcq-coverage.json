@@ -6,8 +6,11 @@
   "textbookLanguageCount": 500,
   "textbookScoredInReview": 221,
   "textbookHeldFromScoring": 29,
-  "originalCount": 44,
-  "originalOptionCount": 176,
+  "textbookWithConceptAndDifficultyTags": 250,
+  "originalCount": 143,
+  "originalNewConceptCount": 102,
+  "originalLegacyRouteCount": 41,
+  "originalOptionCount": 572,
   "chapterPracticeCount": 12,
   "objectiveExerciseKeyPdf": {
     "1.8": {
@@ -71,6 +74,10 @@
       "id": "g12-ch1-ex1.8-q1",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-0",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 56,
         "ta": 61
@@ -92,6 +99,10 @@
       "id": "g12-ch1-ex1.8-q2",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-2",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 56,
         "ta": 61
@@ -113,6 +124,10 @@
       "id": "g12-ch1-ex1.8-q3",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "g12-ch1-determinant-area",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 56,
         "ta": 61
@@ -134,6 +149,10 @@
       "id": "g12-ch1-ex1.8-q4",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-1",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 56,
         "ta": 61
@@ -155,6 +174,10 @@
       "id": "g12-ch1-ex1.8-q5",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-1",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 56,
         "ta": 62
@@ -176,6 +199,10 @@
       "id": "g12-ch1-ex1.8-q6",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-0",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 56,
         "ta": 62
@@ -197,6 +224,10 @@
       "id": "g12-ch1-ex1.8-q7",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-0",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 56,
         "ta": 62
@@ -218,6 +249,10 @@
       "id": "g12-ch1-ex1.8-q8",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-0",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 56,
         "ta": 62
@@ -239,6 +274,10 @@
       "id": "g12-ch1-ex1.8-q9",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-2",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 56,
         "ta": 62
@@ -260,6 +299,10 @@
       "id": "g12-ch1-ex1.8-q10",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-2",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 56,
         "ta": 62
@@ -281,6 +324,10 @@
       "id": "g12-ch1-ex1.8-q11",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-2",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 57,
         "ta": 62
@@ -302,6 +349,10 @@
       "id": "g12-ch1-ex1.8-q12",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-1",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 57,
         "ta": 62
@@ -323,6 +374,10 @@
       "id": "g12-ch1-ex1.8-q13",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-3",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 57,
         "ta": 62
@@ -344,6 +399,10 @@
       "id": "g12-ch1-ex1.8-q14",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-1",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 57,
         "ta": 63
@@ -365,6 +424,10 @@
       "id": "g12-ch1-ex1.8-q15",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-0",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 57,
         "ta": 63
@@ -386,6 +449,10 @@
       "id": "g12-ch1-ex1.8-q16",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-2",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 57,
         "ta": 63
@@ -407,6 +474,10 @@
       "id": "g12-ch1-ex1.8-q17",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-2",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 57,
         "ta": 63
@@ -428,6 +499,10 @@
       "id": "g12-ch1-ex1.8-q18",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-6",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 57,
         "ta": 63
@@ -449,6 +524,10 @@
       "id": "g12-ch1-ex1.8-q19",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-7",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 57,
         "ta": 63
@@ -470,6 +549,10 @@
       "id": "g12-ch1-ex1.8-q20",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-0",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 58,
         "ta": 63
@@ -491,6 +574,10 @@
       "id": "g12-ch1-ex1.8-q21",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-7",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 58,
         "ta": 64
@@ -512,6 +599,10 @@
       "id": "g12-ch1-ex1.8-q22",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-8",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 58,
         "ta": 64
@@ -533,6 +624,10 @@
       "id": "g12-ch1-ex1.8-q23",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-8",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 58,
         "ta": 64
@@ -554,6 +649,10 @@
       "id": "g12-ch1-ex1.8-q24",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-1",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 58,
         "ta": 64
@@ -575,6 +674,10 @@
       "id": "g12-ch1-ex1.8-q25",
       "chapter": 1,
       "exercise": "1.8",
+      "concept": "lab-0",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 58,
         "ta": 64
@@ -596,6 +699,10 @@
       "id": "g12-ch2-ex2.9-q1",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-0",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 101,
         "ta": 107
@@ -617,6 +724,10 @@
       "id": "g12-ch2-ex2.9-q2",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-0",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 101,
         "ta": 107
@@ -638,6 +749,10 @@
       "id": "g12-ch2-ex2.9-q3",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-1",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 101,
         "ta": 107
@@ -659,6 +774,10 @@
       "id": "g12-ch2-ex2.9-q4",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-3",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 101,
         "ta": 107
@@ -680,6 +799,10 @@
       "id": "g12-ch2-ex2.9-q5",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-4",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 101,
         "ta": 107
@@ -701,6 +824,10 @@
       "id": "g12-ch2-ex2.9-q6",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-4",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 101,
         "ta": 107
@@ -722,6 +849,10 @@
       "id": "g12-ch2-ex2.9-q7",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-4",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 101,
         "ta": 107
@@ -743,6 +874,10 @@
       "id": "g12-ch2-ex2.9-q8",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-4",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 101,
         "ta": 107
@@ -764,6 +899,10 @@
       "id": "g12-ch2-ex2.9-q9",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-3",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 101,
         "ta": 107
@@ -785,6 +924,10 @@
       "id": "g12-ch2-ex2.9-q10",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-2",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 101,
         "ta": 107
@@ -806,6 +949,10 @@
       "id": "g12-ch2-ex2.9-q11",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-4",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 101,
         "ta": 107
@@ -827,6 +974,10 @@
       "id": "g12-ch2-ex2.9-q12",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-5",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 101,
         "ta": 108
@@ -848,6 +999,10 @@
       "id": "g12-ch2-ex2.9-q13",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-3",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 102,
         "ta": 108
@@ -869,6 +1024,10 @@
       "id": "g12-ch2-ex2.9-q14",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-5",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 102,
         "ta": 108
@@ -890,6 +1049,10 @@
       "id": "g12-ch2-ex2.9-q15",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-5",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 102,
         "ta": 108
@@ -911,6 +1074,10 @@
       "id": "g12-ch2-ex2.9-q16",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-6",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 102,
         "ta": 108
@@ -932,6 +1099,10 @@
       "id": "g12-ch2-ex2.9-q17",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-6",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 102,
         "ta": 108
@@ -953,6 +1124,10 @@
       "id": "g12-ch2-ex2.9-q18",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-4",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 102,
         "ta": 108
@@ -974,6 +1149,10 @@
       "id": "g12-ch2-ex2.9-q19",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-8",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 102,
         "ta": 108
@@ -995,6 +1174,10 @@
       "id": "g12-ch2-ex2.9-q20",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "g12-ch2-complex-rotation",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 102,
         "ta": 108
@@ -1016,6 +1199,10 @@
       "id": "g12-ch2-ex2.9-q21",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-8",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 102,
         "ta": 108
@@ -1037,6 +1224,10 @@
       "id": "g12-ch2-ex2.9-q22",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-8",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 102,
         "ta": 108
@@ -1058,6 +1249,10 @@
       "id": "g12-ch2-ex2.9-q23",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-8",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 102,
         "ta": 108
@@ -1079,6 +1274,10 @@
       "id": "g12-ch2-ex2.9-q24",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "g12-ch2-complex-rotation",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 102,
         "ta": 109
@@ -1100,6 +1299,10 @@
       "id": "g12-ch2-ex2.9-q25",
       "chapter": 2,
       "exercise": "2.9",
+      "concept": "complex-lab-8",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 103,
         "ta": 109
@@ -1121,6 +1324,10 @@
       "id": "g12-ch3-ex3.7-q1",
       "chapter": 3,
       "exercise": "3.7",
+      "concept": "g12-ch3-polynomial-roots",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 135,
         "ta": 147
@@ -1142,6 +1349,10 @@
       "id": "g12-ch3-ex3.7-q2",
       "chapter": 3,
       "exercise": "3.7",
+      "concept": "g12-ch3-polynomial-roots",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 135,
         "ta": 147
@@ -1163,6 +1374,10 @@
       "id": "g12-ch3-ex3.7-q3",
       "chapter": 3,
       "exercise": "3.7",
+      "concept": "g12-ch3-polynomial-roots",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 135,
         "ta": 147
@@ -1184,6 +1399,10 @@
       "id": "g12-ch3-ex3.7-q4",
       "chapter": 3,
       "exercise": "3.7",
+      "concept": "g12-ch3-vieta-transformations",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 135,
         "ta": 148
@@ -1205,6 +1424,10 @@
       "id": "g12-ch3-ex3.7-q5",
       "chapter": 3,
       "exercise": "3.7",
+      "concept": "g12-ch3-higher-degree-equations",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 135,
         "ta": 148
@@ -1226,6 +1449,10 @@
       "id": "g12-ch3-ex3.7-q6",
       "chapter": 3,
       "exercise": "3.7",
+      "concept": "g12-ch3-polynomial-roots",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 136,
         "ta": 148
@@ -1247,6 +1474,10 @@
       "id": "g12-ch3-ex3.7-q7",
       "chapter": 3,
       "exercise": "3.7",
+      "concept": "g12-ch3-higher-degree-equations",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 136,
         "ta": 148
@@ -1268,6 +1499,10 @@
       "id": "g12-ch3-ex3.7-q8",
       "chapter": 3,
       "exercise": "3.7",
+      "concept": "g12-ch3-higher-degree-equations",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 136,
         "ta": 148
@@ -1289,6 +1524,10 @@
       "id": "g12-ch3-ex3.7-q9",
       "chapter": 3,
       "exercise": "3.7",
+      "concept": "g12-ch3-higher-degree-equations",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 136,
         "ta": 148
@@ -1310,6 +1549,10 @@
       "id": "g12-ch3-ex3.7-q10",
       "chapter": 3,
       "exercise": "3.7",
+      "concept": "g12-ch3-higher-degree-equations",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 136,
         "ta": 148
@@ -1331,6 +1574,10 @@
       "id": "g12-ch4-ex4.6-q1",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-principal-inverse-branches",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 174,
         "ta": 192
@@ -1352,6 +1599,10 @@
       "id": "g12-ch4-ex4.6-q2",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-inverse-trig-identities",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 174,
         "ta": 192
@@ -1373,6 +1624,10 @@
       "id": "g12-ch4-ex4.6-q3",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-inverse-trig-identities",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 175,
         "ta": 192
@@ -1394,6 +1649,10 @@
       "id": "g12-ch4-ex4.6-q4",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-principal-inverse-branches",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 175,
         "ta": 192
@@ -1415,6 +1674,10 @@
       "id": "g12-ch4-ex4.6-q5",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-principal-inverse-branches",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 175,
         "ta": 192
@@ -1436,6 +1699,10 @@
       "id": "g12-ch4-ex4.6-q6",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-principal-inverse-branches",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 175,
         "ta": 192
@@ -1457,6 +1724,10 @@
       "id": "g12-ch4-ex4.6-q7",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-reciprocal-trig-inverses",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 175,
         "ta": 192
@@ -1478,6 +1749,10 @@
       "id": "g12-ch4-ex4.6-q8",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-principal-inverse-branches",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 175,
         "ta": 192
@@ -1499,6 +1774,10 @@
       "id": "g12-ch4-ex4.6-q9",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-inverse-trig-identities",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 175,
         "ta": 193
@@ -1520,6 +1799,10 @@
       "id": "g12-ch4-ex4.6-q10",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-inverse-trig-identities",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 175,
         "ta": 193
@@ -1541,6 +1824,10 @@
       "id": "g12-ch4-ex4.6-q11",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-principal-inverse-branches",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 175,
         "ta": 193
@@ -1562,6 +1849,10 @@
       "id": "g12-ch4-ex4.6-q12",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-inverse-trig-identities",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 175,
         "ta": 193
@@ -1583,6 +1874,10 @@
       "id": "g12-ch4-ex4.6-q13",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-principal-inverse-branches",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 175,
         "ta": 193
@@ -1604,6 +1899,10 @@
       "id": "g12-ch4-ex4.6-q14",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-inverse-trig-identities",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 176,
         "ta": 193
@@ -1625,6 +1924,10 @@
       "id": "g12-ch4-ex4.6-q15",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-reciprocal-trig-inverses",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 176,
         "ta": 193
@@ -1646,6 +1949,10 @@
       "id": "g12-ch4-ex4.6-q16",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-inverse-trig-identities",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 176,
         "ta": 193
@@ -1667,6 +1974,10 @@
       "id": "g12-ch4-ex4.6-q17",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-inverse-trig-identities",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 176,
         "ta": 193
@@ -1688,6 +1999,10 @@
       "id": "g12-ch4-ex4.6-q18",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-inverse-trig-identities",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 176,
         "ta": 193
@@ -1709,6 +2024,10 @@
       "id": "g12-ch4-ex4.6-q19",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-reciprocal-trig-inverses",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 176,
         "ta": 194
@@ -1730,6 +2049,10 @@
       "id": "g12-ch4-ex4.6-q20",
       "chapter": 4,
       "exercise": "4.6",
+      "concept": "g12-ch4-inverse-trig-identities",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 176,
         "ta": 194
@@ -1751,6 +2074,10 @@
       "id": "g12-ch5-ex5.6-q1",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-circle-tangent-normal",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 223,
         "ta": 242
@@ -1772,6 +2099,10 @@
       "id": "g12-ch5-ex5.6-q2",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-ellipse-hyperbola-parameters",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 223,
         "ta": 243
@@ -1793,6 +2124,10 @@
       "id": "g12-ch5-ex5.6-q3",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-circle-tangent-normal",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 223,
         "ta": 243
@@ -1814,6 +2149,10 @@
       "id": "g12-ch5-ex5.6-q4",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-circle-tangent-normal",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 223,
         "ta": 243
@@ -1835,6 +2174,10 @@
       "id": "g12-ch5-ex5.6-q5",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-circle-tangent-normal",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 223,
         "ta": 243
@@ -1856,6 +2199,10 @@
       "id": "g12-ch5-ex5.6-q6",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-circle-tangent-normal",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 223,
         "ta": 243
@@ -1877,6 +2224,10 @@
       "id": "g12-ch5-ex5.6-q7",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-circle-tangent-normal",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 224,
         "ta": 243
@@ -1898,6 +2249,10 @@
       "id": "g12-ch5-ex5.6-q8",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-ellipse-hyperbola-parameters",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 224,
         "ta": 243
@@ -1919,6 +2274,10 @@
       "id": "g12-ch5-ex5.6-q9",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-circle-tangent-normal",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 224,
         "ta": 243
@@ -1940,6 +2299,10 @@
       "id": "g12-ch5-ex5.6-q10",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-ellipse-hyperbola-parameters",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 224,
         "ta": 243
@@ -1961,6 +2324,10 @@
       "id": "g12-ch5-ex5.6-q11",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-ellipse-hyperbola-parameters",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 224,
         "ta": 243
@@ -1982,6 +2349,10 @@
       "id": "g12-ch5-ex5.6-q12",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-ellipse-hyperbola-parameters",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 224,
         "ta": 243
@@ -2003,6 +2374,10 @@
       "id": "g12-ch5-ex5.6-q13",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-ellipse-hyperbola-parameters",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 224,
         "ta": 244
@@ -2024,6 +2399,10 @@
       "id": "g12-ch5-ex5.6-q14",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-ellipse-hyperbola-parameters",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 224,
         "ta": 244
@@ -2045,6 +2424,10 @@
       "id": "g12-ch5-ex5.6-q15",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-circle-tangent-normal",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 224,
         "ta": 244
@@ -2066,6 +2449,10 @@
       "id": "g12-ch5-ex5.6-q16",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-circle-tangent-normal",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 225,
         "ta": 244
@@ -2087,6 +2474,10 @@
       "id": "g12-ch5-ex5.6-q17",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-ellipse-hyperbola-parameters",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 225,
         "ta": 244
@@ -2108,6 +2499,10 @@
       "id": "g12-ch5-ex5.6-q18",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-ellipse-hyperbola-parameters",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 225,
         "ta": 244
@@ -2129,6 +2524,10 @@
       "id": "g12-ch5-ex5.6-q19",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-ellipse-hyperbola-parameters",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 225,
         "ta": 244
@@ -2150,6 +2549,10 @@
       "id": "g12-ch5-ex5.6-q20",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-ellipse-hyperbola-parameters",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 225,
         "ta": 245
@@ -2171,6 +2574,10 @@
       "id": "g12-ch5-ex5.6-q21",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-ellipse-hyperbola-parameters",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 225,
         "ta": 245
@@ -2192,6 +2599,10 @@
       "id": "g12-ch5-ex5.6-q22",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-circle-tangent-normal",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 225,
         "ta": 245
@@ -2213,6 +2624,10 @@
       "id": "g12-ch5-ex5.6-q23",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-focus-and-directrix",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 225,
         "ta": 245
@@ -2234,6 +2649,10 @@
       "id": "g12-ch5-ex5.6-q24",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-ellipse-hyperbola-parameters",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 225,
         "ta": 245
@@ -2255,6 +2674,10 @@
       "id": "g12-ch5-ex5.6-q25",
       "chapter": 5,
       "exercise": "5.6",
+      "concept": "g12-ch5-circle-tangent-normal",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 225,
         "ta": 245
@@ -2276,6 +2699,10 @@
       "id": "g12-ch6-ex6.10-q1",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 284,
         "ta": 311
@@ -2297,6 +2724,10 @@
       "id": "g12-ch6-ex6.10-q2",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 284,
         "ta": 311
@@ -2318,6 +2749,10 @@
       "id": "g12-ch6-ex6.10-q3",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 284,
         "ta": 311
@@ -2339,6 +2774,10 @@
       "id": "g12-ch6-ex6.10-q4",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 284,
         "ta": 311
@@ -2360,6 +2799,10 @@
       "id": "g12-ch6-ex6.10-q5",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 284,
         "ta": 311
@@ -2381,6 +2824,10 @@
       "id": "g12-ch6-ex6.10-q6",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 284,
         "ta": 312
@@ -2402,6 +2849,10 @@
       "id": "g12-ch6-ex6.10-q7",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 285,
         "ta": 312
@@ -2423,6 +2874,10 @@
       "id": "g12-ch6-ex6.10-q8",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 285,
         "ta": 312
@@ -2444,6 +2899,10 @@
       "id": "g12-ch6-ex6.10-q9",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 285,
         "ta": 312
@@ -2465,6 +2924,10 @@
       "id": "g12-ch6-ex6.10-q10",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 285,
         "ta": 312
@@ -2486,6 +2949,10 @@
       "id": "g12-ch6-ex6.10-q11",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 285,
         "ta": 312
@@ -2507,6 +2974,10 @@
       "id": "g12-ch6-ex6.10-q12",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 285,
         "ta": 312
@@ -2528,6 +2999,10 @@
       "id": "g12-ch6-ex6.10-q13",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 285,
         "ta": 312
@@ -2549,6 +3024,10 @@
       "id": "g12-ch6-ex6.10-q14",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 285,
         "ta": 313
@@ -2570,6 +3049,10 @@
       "id": "g12-ch6-ex6.10-q15",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-lines-planes-and-reflection",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 285,
         "ta": 313
@@ -2591,6 +3074,10 @@
       "id": "g12-ch6-ex6.10-q16",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-lines-planes-and-reflection",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 286,
         "ta": 313
@@ -2612,6 +3099,10 @@
       "id": "g12-ch6-ex6.10-q17",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-lines-planes-and-reflection",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 286,
         "ta": 313
@@ -2633,6 +3124,10 @@
       "id": "g12-ch6-ex6.10-q18",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-lines-planes-and-reflection",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 286,
         "ta": 313
@@ -2654,6 +3149,10 @@
       "id": "g12-ch6-ex6.10-q19",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-lines-planes-and-reflection",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 286,
         "ta": 313
@@ -2675,6 +3174,10 @@
       "id": "g12-ch6-ex6.10-q20",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-lines-planes-and-reflection",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 286,
         "ta": 313
@@ -2696,6 +3199,10 @@
       "id": "g12-ch6-ex6.10-q21",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-vector-projection",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 286,
         "ta": 313
@@ -2717,6 +3224,10 @@
       "id": "g12-ch6-ex6.10-q22",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-lines-planes-and-reflection",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 286,
         "ta": 313
@@ -2738,6 +3249,10 @@
       "id": "g12-ch6-ex6.10-q23",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-lines-planes-and-reflection",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 286,
         "ta": 313
@@ -2759,6 +3274,10 @@
       "id": "g12-ch6-ex6.10-q24",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-lines-planes-and-reflection",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 286,
         "ta": 314
@@ -2780,6 +3299,10 @@
       "id": "g12-ch6-ex6.10-q25",
       "chapter": 6,
       "exercise": "6.10",
+      "concept": "g12-ch6-lines-planes-and-reflection",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 286,
         "ta": 314
@@ -2801,6 +3324,10 @@
       "id": "g12-ch7-ex7.10-q1",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-secant-to-tangent",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 58,
         "ta": 61
@@ -2822,6 +3349,10 @@
       "id": "g12-ch7-ex7.10-q2",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-secant-to-tangent",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 58,
         "ta": 61
@@ -2843,6 +3374,10 @@
       "id": "g12-ch7-ex7.10-q3",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-secant-to-tangent",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 58,
         "ta": 61
@@ -2864,6 +3399,10 @@
       "id": "g12-ch7-ex7.10-q4",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-secant-to-tangent",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 58,
         "ta": 61
@@ -2885,6 +3424,10 @@
       "id": "g12-ch7-ex7.10-q5",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-secant-to-tangent",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 58,
         "ta": 61
@@ -2906,6 +3449,10 @@
       "id": "g12-ch7-ex7.10-q6",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-secant-to-tangent",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 58,
         "ta": 61
@@ -2927,6 +3474,10 @@
       "id": "g12-ch7-ex7.10-q7",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-secant-to-tangent",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 58,
         "ta": 61
@@ -2948,6 +3499,10 @@
       "id": "g12-ch7-ex7.10-q8",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-secant-to-tangent",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 58,
         "ta": 61
@@ -2969,6 +3524,10 @@
       "id": "g12-ch7-ex7.10-q9",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-secant-to-tangent",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 58,
         "ta": 61
@@ -2990,6 +3549,10 @@
       "id": "g12-ch7-ex7.10-q10",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-series-and-indeterminate-forms",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 58,
         "ta": 62
@@ -3011,6 +3574,10 @@
       "id": "g12-ch7-ex7.10-q11",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-extrema-and-curve-sketching",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 59,
         "ta": 62
@@ -3032,6 +3599,10 @@
       "id": "g12-ch7-ex7.10-q12",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-mean-value-theorem",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 59,
         "ta": 62
@@ -3053,6 +3624,10 @@
       "id": "g12-ch7-ex7.10-q13",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-mean-value-theorem",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 59,
         "ta": 62
@@ -3074,6 +3649,10 @@
       "id": "g12-ch7-ex7.10-q14",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-extrema-and-curve-sketching",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 59,
         "ta": 62
@@ -3095,6 +3674,10 @@
       "id": "g12-ch7-ex7.10-q15",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-extrema-and-curve-sketching",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 59,
         "ta": 62
@@ -3116,6 +3699,10 @@
       "id": "g12-ch7-ex7.10-q16",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-extrema-and-curve-sketching",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 59,
         "ta": 62
@@ -3137,6 +3724,10 @@
       "id": "g12-ch7-ex7.10-q17",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-extrema-and-curve-sketching",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 59,
         "ta": 62
@@ -3158,6 +3749,10 @@
       "id": "g12-ch7-ex7.10-q18",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-extrema-and-curve-sketching",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 59,
         "ta": 62
@@ -3179,6 +3774,10 @@
       "id": "g12-ch7-ex7.10-q19",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-extrema-and-curve-sketching",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 59,
         "ta": 62
@@ -3200,6 +3799,10 @@
       "id": "g12-ch7-ex7.10-q20",
       "chapter": 7,
       "exercise": "7.10",
+      "concept": "g12-ch7-extrema-and-curve-sketching",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 59,
         "ta": 62
@@ -3221,6 +3824,10 @@
       "id": "g12-ch8-ex8.8-q1",
       "chapter": 8,
       "exercise": "8.8",
+      "concept": "g12-ch8-differentials-and-linearization",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 91,
         "ta": 95
@@ -3242,6 +3849,10 @@
       "id": "g12-ch8-ex8.8-q2",
       "chapter": 8,
       "exercise": "8.8",
+      "concept": "g12-ch8-differentials-and-linearization",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 91,
         "ta": 95
@@ -3263,6 +3874,10 @@
       "id": "g12-ch8-ex8.8-q3",
       "chapter": 8,
       "exercise": "8.8",
+      "concept": "g12-ch8-partial-derivative-slices",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 91,
         "ta": 95
@@ -3284,6 +3899,10 @@
       "id": "g12-ch8-ex8.8-q4",
       "chapter": 8,
       "exercise": "8.8",
+      "concept": "g12-ch8-partial-derivative-slices",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 91,
         "ta": 95
@@ -3305,6 +3924,10 @@
       "id": "g12-ch8-ex8.8-q5",
       "chapter": 8,
       "exercise": "8.8",
+      "concept": "g12-ch8-partial-derivative-slices",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 91,
         "ta": 95
@@ -3326,6 +3949,10 @@
       "id": "g12-ch8-ex8.8-q6",
       "chapter": 8,
       "exercise": "8.8",
+      "concept": "g12-ch8-partial-derivative-slices",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 91,
         "ta": 95
@@ -3347,6 +3974,10 @@
       "id": "g12-ch8-ex8.8-q7",
       "chapter": 8,
       "exercise": "8.8",
+      "concept": "g12-ch8-differentials-and-linearization",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 91,
         "ta": 95
@@ -3368,6 +3999,10 @@
       "id": "g12-ch8-ex8.8-q8",
       "chapter": 8,
       "exercise": "8.8",
+      "concept": "g12-ch8-differentials-and-linearization",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 91,
         "ta": 95
@@ -3389,6 +4024,10 @@
       "id": "g12-ch8-ex8.8-q9",
       "chapter": 8,
       "exercise": "8.8",
+      "concept": "g12-ch8-differentials-and-linearization",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 91,
         "ta": 95
@@ -3410,6 +4049,10 @@
       "id": "g12-ch8-ex8.8-q10",
       "chapter": 8,
       "exercise": "8.8",
+      "concept": "g12-ch8-partial-derivative-slices",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 91,
         "ta": 95
@@ -3431,6 +4074,10 @@
       "id": "g12-ch8-ex8.8-q11",
       "chapter": 8,
       "exercise": "8.8",
+      "concept": "g12-ch8-differentials-and-linearization",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 92,
         "ta": 95
@@ -3452,6 +4099,10 @@
       "id": "g12-ch8-ex8.8-q12",
       "chapter": 8,
       "exercise": "8.8",
+      "concept": "g12-ch8-partial-derivative-slices",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 92,
         "ta": 96
@@ -3473,6 +4124,10 @@
       "id": "g12-ch8-ex8.8-q13",
       "chapter": 8,
       "exercise": "8.8",
+      "concept": "g12-ch8-differentials-and-linearization",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 92,
         "ta": 96
@@ -3494,6 +4149,10 @@
       "id": "g12-ch8-ex8.8-q14",
       "chapter": 8,
       "exercise": "8.8",
+      "concept": "g12-ch8-partial-derivative-slices",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 92,
         "ta": 96
@@ -3515,6 +4174,10 @@
       "id": "g12-ch8-ex8.8-q15",
       "chapter": 8,
       "exercise": "8.8",
+      "concept": "g12-ch8-partial-derivative-slices",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 92,
         "ta": 96
@@ -3536,6 +4199,10 @@
       "id": "g12-ch9-ex9.10-q1",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-signed-area-and-definite-integral",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 143,
         "ta": 150
@@ -3557,6 +4224,10 @@
       "id": "g12-ch9-ex9.10-q2",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-signed-area-and-definite-integral",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 144,
         "ta": 150
@@ -3578,6 +4249,10 @@
       "id": "g12-ch9-ex9.10-q3",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-signed-area-and-definite-integral",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 144,
         "ta": 151
@@ -3599,6 +4274,10 @@
       "id": "g12-ch9-ex9.10-q4",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-signed-area-and-definite-integral",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 144,
         "ta": 151
@@ -3620,6 +4299,10 @@
       "id": "g12-ch9-ex9.10-q5",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-signed-area-and-definite-integral",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 144,
         "ta": 151
@@ -3641,6 +4324,10 @@
       "id": "g12-ch9-ex9.10-q6",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-signed-area-and-definite-integral",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 144,
         "ta": 151
@@ -3662,6 +4349,10 @@
       "id": "g12-ch9-ex9.10-q7",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-signed-area-and-definite-integral",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 144,
         "ta": 151
@@ -3683,6 +4374,10 @@
       "id": "g12-ch9-ex9.10-q8",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-area-between-curves-and-volume",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 144,
         "ta": 151
@@ -3704,6 +4399,10 @@
       "id": "g12-ch9-ex9.10-q9",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-signed-area-and-definite-integral",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 144,
         "ta": 151
@@ -3725,6 +4424,10 @@
       "id": "g12-ch9-ex9.10-q10",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-signed-area-and-definite-integral",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 144,
         "ta": 151
@@ -3746,6 +4449,10 @@
       "id": "g12-ch9-ex9.10-q11",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-improper-reduction-gamma-integrals",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 144,
         "ta": 151
@@ -3767,6 +4474,10 @@
       "id": "g12-ch9-ex9.10-q12",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-signed-area-and-definite-integral",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 144,
         "ta": 151
@@ -3788,6 +4499,10 @@
       "id": "g12-ch9-ex9.10-q13",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-improper-reduction-gamma-integrals",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 145,
         "ta": 151
@@ -3809,6 +4524,10 @@
       "id": "g12-ch9-ex9.10-q14",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-improper-reduction-gamma-integrals",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 145,
         "ta": 152
@@ -3830,6 +4549,10 @@
       "id": "g12-ch9-ex9.10-q15",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-improper-reduction-gamma-integrals",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 145,
         "ta": 152
@@ -3851,6 +4574,10 @@
       "id": "g12-ch9-ex9.10-q16",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-area-between-curves-and-volume",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 145,
         "ta": 152
@@ -3872,6 +4599,10 @@
       "id": "g12-ch9-ex9.10-q17",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-signed-area-and-definite-integral",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 145,
         "ta": 152
@@ -3893,6 +4624,10 @@
       "id": "g12-ch9-ex9.10-q18",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-improper-reduction-gamma-integrals",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 145,
         "ta": 152
@@ -3914,6 +4649,10 @@
       "id": "g12-ch9-ex9.10-q19",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-improper-reduction-gamma-integrals",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 145,
         "ta": 152
@@ -3935,6 +4674,10 @@
       "id": "g12-ch9-ex9.10-q20",
       "chapter": 9,
       "exercise": "9.10",
+      "concept": "g12-ch9-signed-area-and-definite-integral",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 145,
         "ta": 152
@@ -3956,6 +4699,10 @@
       "id": "g12-ch10-ex10.9-q1",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-differential-equation-families",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 179,
         "ta": 189
@@ -3977,6 +4724,10 @@
       "id": "g12-ch10-ex10.9-q2",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-differential-equation-families",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 179,
         "ta": 189
@@ -3998,6 +4749,10 @@
       "id": "g12-ch10-ex10.9-q3",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-differential-equation-families",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 179,
         "ta": 189
@@ -4019,6 +4774,10 @@
       "id": "g12-ch10-ex10.9-q4",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-differential-equation-families",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 179,
         "ta": 190
@@ -4040,6 +4799,10 @@
       "id": "g12-ch10-ex10.9-q5",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-differential-equation-families",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 179,
         "ta": 190
@@ -4061,6 +4824,10 @@
       "id": "g12-ch10-ex10.9-q6",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-first-order-ode-methods",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 179,
         "ta": 190
@@ -4082,6 +4849,10 @@
       "id": "g12-ch10-ex10.9-q7",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-first-order-ode-methods",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 179,
         "ta": 190
@@ -4103,6 +4874,10 @@
       "id": "g12-ch10-ex10.9-q8",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-first-order-ode-methods",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 179,
         "ta": 190
@@ -4124,6 +4899,10 @@
       "id": "g12-ch10-ex10.9-q9",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-first-order-ode-methods",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 179,
         "ta": 190
@@ -4145,6 +4924,10 @@
       "id": "g12-ch10-ex10.9-q10",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-first-order-ode-methods",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 180,
         "ta": 190
@@ -4166,6 +4949,10 @@
       "id": "g12-ch10-ex10.9-q11",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-differential-equation-families",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 180,
         "ta": 190
@@ -4187,6 +4974,10 @@
       "id": "g12-ch10-ex10.9-q12",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-differential-equation-families",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 180,
         "ta": 190
@@ -4208,6 +4999,10 @@
       "id": "g12-ch10-ex10.9-q13",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-first-order-ode-methods",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 180,
         "ta": 190
@@ -4229,6 +5024,10 @@
       "id": "g12-ch10-ex10.9-q14",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-first-order-ode-methods",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 180,
         "ta": 190
@@ -4250,6 +5049,10 @@
       "id": "g12-ch10-ex10.9-q15",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-first-order-ode-methods",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 180,
         "ta": 191
@@ -4271,6 +5074,10 @@
       "id": "g12-ch10-ex10.9-q16",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-first-order-ode-methods",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 180,
         "ta": 191
@@ -4292,6 +5099,10 @@
       "id": "g12-ch10-ex10.9-q17",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-first-order-ode-methods",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 180,
         "ta": 191
@@ -4313,6 +5124,10 @@
       "id": "g12-ch10-ex10.9-q18",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-first-order-ode-methods",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 180,
         "ta": 191
@@ -4334,6 +5149,10 @@
       "id": "g12-ch10-ex10.9-q19",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-differential-equation-families",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 180,
         "ta": 191
@@ -4355,6 +5174,10 @@
       "id": "g12-ch10-ex10.9-q20",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-differential-equation-families",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 180,
         "ta": 191
@@ -4376,6 +5199,10 @@
       "id": "g12-ch10-ex10.9-q21",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-first-order-ode-methods",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 181,
         "ta": 191
@@ -4397,6 +5224,10 @@
       "id": "g12-ch10-ex10.9-q22",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-first-order-ode-methods",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 181,
         "ta": 191
@@ -4418,6 +5249,10 @@
       "id": "g12-ch10-ex10.9-q23",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-first-order-ode-methods",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 181,
         "ta": 191
@@ -4439,6 +5274,10 @@
       "id": "g12-ch10-ex10.9-q24",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-first-order-ode-methods",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 181,
         "ta": 191
@@ -4460,6 +5299,10 @@
       "id": "g12-ch10-ex10.9-q25",
       "chapter": 10,
       "exercise": "10.9",
+      "concept": "g12-ch10-differential-equation-families",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 181,
         "ta": 191
@@ -4481,6 +5324,10 @@
       "id": "g12-ch11-ex11.6-q1",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-expectation-and-variance",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 222,
         "ta": 235
@@ -4502,6 +5349,10 @@
       "id": "g12-ch11-ex11.6-q2",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-density-and-cumulative-probability",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 223,
         "ta": 235
@@ -4523,6 +5374,10 @@
       "id": "g12-ch11-ex11.6-q3",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-expectation-and-variance",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 223,
         "ta": 235
@@ -4544,6 +5399,10 @@
       "id": "g12-ch11-ex11.6-q4",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-random-variables-and-mass",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 223,
         "ta": 235
@@ -4565,6 +5424,10 @@
       "id": "g12-ch11-ex11.6-q5",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-bernoulli-and-binomial",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 223,
         "ta": 235
@@ -4586,6 +5449,10 @@
       "id": "g12-ch11-ex11.6-q6",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-random-variables-and-mass",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 223,
         "ta": 236
@@ -4607,6 +5474,10 @@
       "id": "g12-ch11-ex11.6-q7",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-density-and-cumulative-probability",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 223,
         "ta": 236
@@ -4628,6 +5499,10 @@
       "id": "g12-ch11-ex11.6-q8",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-expectation-and-variance",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 223,
         "ta": 236
@@ -4649,6 +5524,10 @@
       "id": "g12-ch11-ex11.6-q9",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-expectation-and-variance",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 223,
         "ta": 236
@@ -4670,6 +5549,10 @@
       "id": "g12-ch11-ex11.6-q10",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-bernoulli-and-binomial",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 224,
         "ta": 236
@@ -4691,6 +5574,10 @@
       "id": "g12-ch11-ex11.6-q11",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-random-variables-and-mass",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 224,
         "ta": 236
@@ -4712,6 +5599,10 @@
       "id": "g12-ch11-ex11.6-q12",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-bernoulli-and-binomial",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 224,
         "ta": 236
@@ -4733,6 +5624,10 @@
       "id": "g12-ch11-ex11.6-q13",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-density-and-cumulative-probability",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 224,
         "ta": 237
@@ -4754,6 +5649,10 @@
       "id": "g12-ch11-ex11.6-q14",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-random-variables-and-mass",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 224,
         "ta": 237
@@ -4775,6 +5674,10 @@
       "id": "g12-ch11-ex11.6-q15",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-random-variables-and-mass",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 224,
         "ta": 237
@@ -4796,6 +5699,10 @@
       "id": "g12-ch11-ex11.6-q16",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-density-and-cumulative-probability",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 224,
         "ta": 237
@@ -4817,6 +5724,10 @@
       "id": "g12-ch11-ex11.6-q17",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-expectation-and-variance",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 224,
         "ta": 237
@@ -4838,6 +5749,10 @@
       "id": "g12-ch11-ex11.6-q18",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-expectation-and-variance",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 225,
         "ta": 237
@@ -4859,6 +5774,10 @@
       "id": "g12-ch11-ex11.6-q19",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-bernoulli-and-binomial",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 225,
         "ta": 237
@@ -4880,6 +5799,10 @@
       "id": "g12-ch11-ex11.6-q20",
       "chapter": 11,
       "exercise": "11.6",
+      "concept": "g12-ch11-bernoulli-and-binomial",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 225,
         "ta": 237
@@ -4901,6 +5824,10 @@
       "id": "g12-ch12-ex12.3-q1",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-binary-operations-and-modular-arithmetic",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 253,
         "ta": 269
@@ -4922,6 +5849,10 @@
       "id": "g12-ch12-ex12.3-q2",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-binary-operations-and-modular-arithmetic",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 253,
         "ta": 269
@@ -4943,6 +5874,10 @@
       "id": "g12-ch12-ex12.3-q3",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-binary-operations-and-modular-arithmetic",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 253,
         "ta": 270
@@ -4964,6 +5899,10 @@
       "id": "g12-ch12-ex12.3-q4",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-binary-operations-and-modular-arithmetic",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 253,
         "ta": 270
@@ -4985,6 +5924,10 @@
       "id": "g12-ch12-ex12.3-q5",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-binary-operations-and-modular-arithmetic",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 253,
         "ta": 270
@@ -5006,6 +5949,10 @@
       "id": "g12-ch12-ex12.3-q6",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-binary-operations-and-modular-arithmetic",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 253,
         "ta": 270
@@ -5027,6 +5974,10 @@
       "id": "g12-ch12-ex12.3-q7",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-binary-operations-and-modular-arithmetic",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 253,
         "ta": 270
@@ -5048,6 +5999,10 @@
       "id": "g12-ch12-ex12.3-q8",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-truth-tables-and-equivalence",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 254,
         "ta": 270
@@ -5069,6 +6024,10 @@
       "id": "g12-ch12-ex12.3-q9",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-truth-tables-and-equivalence",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 254,
         "ta": 270
@@ -5090,6 +6049,10 @@
       "id": "g12-ch12-ex12.3-q10",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-truth-tables-and-equivalence",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 254,
         "ta": 270
@@ -5111,6 +6074,10 @@
       "id": "g12-ch12-ex12.3-q11",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-truth-tables-and-equivalence",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 254,
         "ta": 270
@@ -5132,6 +6099,10 @@
       "id": "g12-ch12-ex12.3-q12",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-truth-tables-and-equivalence",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 254,
         "ta": 270
@@ -5153,6 +6124,10 @@
       "id": "g12-ch12-ex12.3-q13",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-truth-tables-and-equivalence",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 254,
         "ta": 271
@@ -5174,6 +6149,10 @@
       "id": "g12-ch12-ex12.3-q14",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-truth-tables-and-equivalence",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 254,
         "ta": 271
@@ -5195,6 +6174,10 @@
       "id": "g12-ch12-ex12.3-q15",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-truth-tables-and-equivalence",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 255,
         "ta": 271
@@ -5216,6 +6199,10 @@
       "id": "g12-ch12-ex12.3-q16",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-truth-tables-and-equivalence",
+      "difficulty": "standard",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 255,
         "ta": 271
@@ -5237,6 +6224,10 @@
       "id": "g12-ch12-ex12.3-q17",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-truth-tables-and-equivalence",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 255,
         "ta": 271
@@ -5258,6 +6249,10 @@
       "id": "g12-ch12-ex12.3-q18",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-truth-tables-and-equivalence",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 255,
         "ta": 272
@@ -5279,6 +6274,10 @@
       "id": "g12-ch12-ex12.3-q19",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-truth-tables-and-equivalence",
+      "difficulty": "foundation",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 255,
         "ta": 272
@@ -5300,6 +6299,10 @@
       "id": "g12-ch12-ex12.3-q20",
       "chapter": 12,
       "exercise": "12.3",
+      "concept": "g12-ch12-truth-tables-and-equivalence",
+      "difficulty": "challenge",
+      "hasHint": true,
+      "hasConceptFeedback": true,
       "sourcePdf": {
         "en": 255,
         "ta": 272
@@ -5323,529 +6326,2003 @@
       "id": "g12-ch1-determinant-area-signed-area",
       "chapter": 1,
       "concept": "g12-ch1-determinant-area",
+      "difficulty": "foundation",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch1-determinant-area-signed-area-3",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch1-determinant-area-collinear-columns",
       "chapter": 1,
       "concept": "g12-ch1-determinant-area",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch1-determinant-area-collinear-columns-1",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch1-determinant-area-swap-columns",
       "chapter": 1,
       "concept": "g12-ch1-determinant-area",
+      "difficulty": "challenge",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch1-determinant-area-swap-columns-4",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch2-complex-rotation-quarter-turn",
       "chapter": 2,
       "concept": "g12-ch2-complex-rotation",
+      "difficulty": "foundation",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch2-complex-rotation-quarter-turn-2",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch3-polynomial-roots-touch-or-cross",
       "chapter": 3,
       "concept": "g12-ch3-polynomial-roots",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch3-polynomial-roots-touch-or-cross-4",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch4-principal-inverse-branches-folded-angle",
       "chapter": 4,
       "concept": "g12-ch4-principal-inverse-branches",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch4-principal-inverse-branches-folded-angle-2",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch5-focus-and-directrix-directrix-distance",
       "chapter": 5,
       "concept": "g12-ch5-focus-and-directrix",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch5-focus-and-directrix-directrix-distance-3",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch6-vector-projection-signed-component",
       "chapter": 6,
       "concept": "g12-ch6-vector-projection",
+      "difficulty": "foundation",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch6-vector-projection-signed-component-2",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch7-secant-to-tangent-tangent-slope",
       "chapter": 7,
       "concept": "g12-ch7-secant-to-tangent",
+      "difficulty": "foundation",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch7-secant-to-tangent-tangent-slope-1",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch7-secant-to-tangent-secant-exact",
       "chapter": 7,
       "concept": "g12-ch7-secant-to-tangent",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch7-secant-to-tangent-secant-exact-3",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch7-secant-to-tangent-related-rates-square",
       "chapter": 7,
       "concept": "g12-ch7-secant-to-tangent",
+      "difficulty": "challenge",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch7-secant-to-tangent-related-rates-square-4",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch8-partial-derivative-slices-hold-y-fixed",
       "chapter": 8,
       "concept": "g12-ch8-partial-derivative-slices",
+      "difficulty": "foundation",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch8-partial-derivative-slices-hold-y-fixed-2",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch9-signed-area-and-definite-integral-zero-integral-positive-area",
       "chapter": 9,
       "concept": "g12-ch9-signed-area-and-definite-integral",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch9-signed-area-and-definite-integral-zero-integral-positive-area-3",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch10-differential-equation-families-select-family-member",
       "chapter": 10,
       "concept": "g12-ch10-differential-equation-families",
+      "difficulty": "foundation",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch10-differential-equation-families-select-family-member-3",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch9-rectangles-to-integral-left-sum-decreasing",
       "chapter": 9,
       "concept": "g12-ch9-rectangles-to-integral",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch9-rectangles-to-integral-left-sum-decreasing-3",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch9-rectangles-to-integral-width-of-each-strip",
       "chapter": 9,
       "concept": "g12-ch9-rectangles-to-integral",
+      "difficulty": "foundation",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch9-rectangles-to-integral-width-of-each-strip-1",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch9-rectangles-to-integral-linear-bound-difference",
       "chapter": 9,
       "concept": "g12-ch9-rectangles-to-integral",
+      "difficulty": "challenge",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch9-rectangles-to-integral-linear-bound-difference-4",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch11-bernoulli-and-binomial-two-successful-trials",
       "chapter": 11,
       "concept": "g12-ch11-bernoulli-and-binomial",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch11-bernoulli-and-binomial-two-successful-trials-2",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch12-truth-tables-and-equivalence-only-false-row",
       "chapter": 12,
       "concept": "g12-ch12-truth-tables-and-equivalence",
+      "difficulty": "foundation",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch12-truth-tables-and-equivalence-only-false-row-3",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch3-vieta-transformations-root-sum-product",
       "chapter": 3,
       "concept": "g12-ch3-vieta-transformations",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch3-vieta-transformations-root-sum-product-2",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch3-polynomial-intersections-horizontal-line",
       "chapter": 3,
       "concept": "g12-ch3-polynomial-intersections",
+      "difficulty": "foundation",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch3-polynomial-intersections-horizontal-line-1",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch3-higher-degree-equations-descartes-bound",
       "chapter": 3,
       "concept": "g12-ch3-higher-degree-equations",
+      "difficulty": "challenge",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch3-higher-degree-equations-descartes-bound-4",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch4-reciprocal-trig-inverses-secant-principal-angle",
       "chapter": 4,
       "concept": "g12-ch4-reciprocal-trig-inverses",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch4-reciprocal-trig-inverses-secant-principal-angle-3",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch4-inverse-trig-identities-complement-endpoint",
       "chapter": 4,
       "concept": "g12-ch4-inverse-trig-identities",
+      "difficulty": "foundation",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch4-inverse-trig-identities-complement-endpoint-1",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch5-circle-tangent-normal-vertical-tangent",
       "chapter": 5,
       "concept": "g12-ch5-circle-tangent-normal",
+      "difficulty": "foundation",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch5-circle-tangent-normal-vertical-tangent-4",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch5-ellipse-hyperbola-parameters-ellipse-focal-distance",
       "chapter": 5,
       "concept": "g12-ch5-ellipse-hyperbola-parameters",
+      "difficulty": "foundation",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch5-ellipse-hyperbola-parameters-ellipse-focal-distance-2",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch6-cross-and-triple-products-coplanar-three-vectors",
       "chapter": 6,
       "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch6-cross-and-triple-products-coplanar-three-vectors-4",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch6-lines-planes-and-reflection-line-parallel-disjoint",
       "chapter": 6,
       "concept": "g12-ch6-lines-planes-and-reflection",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch6-lines-planes-and-reflection-line-parallel-disjoint-1",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch7-mean-value-theorem-matching-slope",
       "chapter": 7,
       "concept": "g12-ch7-mean-value-theorem",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch7-mean-value-theorem-matching-slope-2",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch7-series-and-indeterminate-forms-leading-term",
       "chapter": 7,
       "concept": "g12-ch7-series-and-indeterminate-forms",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch7-series-and-indeterminate-forms-leading-term-3",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch7-extrema-and-curve-sketching-closed-interval-endpoint",
       "chapter": 7,
       "concept": "g12-ch7-extrema-and-curve-sketching",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch7-extrema-and-curve-sketching-closed-interval-endpoint-4",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch8-differentials-and-linearization-square-differential",
       "chapter": 8,
       "concept": "g12-ch8-differentials-and-linearization",
+      "difficulty": "foundation",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch8-differentials-and-linearization-square-differential-1",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch8-two-variable-limits-squeeze-all-paths",
       "chapter": 8,
       "concept": "g12-ch8-two-variable-limits",
+      "difficulty": "challenge",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch8-two-variable-limits-squeeze-all-paths-1",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch9-improper-reduction-gamma-integrals-gamma-recurrence",
       "chapter": 9,
       "concept": "g12-ch9-improper-reduction-gamma-integrals",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch9-improper-reduction-gamma-integrals-gamma-recurrence-2",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch9-area-between-curves-and-volume-washers-constant-radii",
       "chapter": 9,
       "concept": "g12-ch9-area-between-curves-and-volume",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch9-area-between-curves-and-volume-washers-constant-radii-3",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch10-first-order-ode-methods-constant-solution",
       "chapter": 10,
       "concept": "g12-ch10-first-order-ode-methods",
+      "difficulty": "challenge",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch10-first-order-ode-methods-constant-solution-4",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch11-random-variables-and-mass-cdf-includes-endpoint",
       "chapter": 11,
       "concept": "g12-ch11-random-variables-and-mass",
+      "difficulty": "foundation",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch11-random-variables-and-mass-cdf-includes-endpoint-3",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch11-density-and-cumulative-probability-point-probability",
       "chapter": 11,
       "concept": "g12-ch11-density-and-cumulative-probability",
+      "difficulty": "foundation",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch11-density-and-cumulative-probability-point-probability-2",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch11-expectation-and-variance-affine-variance",
       "chapter": 11,
       "concept": "g12-ch11-expectation-and-variance",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch11-expectation-and-variance-affine-variance-4",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch12-binary-operations-and-modular-arithmetic-inverse-modulo-seven",
       "chapter": 12,
       "concept": "g12-ch12-binary-operations-and-modular-arithmetic",
+      "difficulty": "foundation",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch12-binary-operations-and-modular-arithmetic-inverse-modulo-seven-1",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch2-complex-rotation-polar-modulus",
       "chapter": 2,
       "concept": "g12-ch2-complex-rotation",
+      "difficulty": "foundation",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch2-complex-rotation-polar-modulus-3",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch2-complex-rotation-principal-argument-product",
       "chapter": 2,
       "concept": "g12-ch2-complex-rotation",
+      "difficulty": "challenge",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch2-complex-rotation-principal-argument-product-2",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch10-first-order-ode-methods-integrating-factor-exponent",
       "chapter": 10,
       "concept": "g12-ch10-first-order-ode-methods",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch10-first-order-ode-methods-integrating-factor-exponent-4",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
     },
     {
       "id": "g12-ch12-truth-tables-and-equivalence-count-true-rows",
       "chapter": 12,
       "concept": "g12-ch12-truth-tables-and-equivalence",
+      "difficulty": "standard",
+      "legacyRoute": false,
       "languages": [
         "en",
         "ta"
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch12-truth-tables-and-equivalence-count-true-rows-2",
-      "independentReview": "pending"
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch3-polynomial-roots-surd-conjugate-pair",
+      "chapter": 3,
+      "concept": "g12-ch3-polynomial-roots",
+      "difficulty": "foundation",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch3-polynomial-roots-surd-conjugate-pair-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch3-polynomial-roots-discriminant-nonreal-count",
+      "chapter": 3,
+      "concept": "g12-ch3-polynomial-roots",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch3-polynomial-roots-discriminant-nonreal-count-1",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch3-vieta-transformations-cubic-ap-middle-root",
+      "chapter": 3,
+      "concept": "g12-ch3-vieta-transformations",
+      "difficulty": "foundation",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch3-vieta-transformations-cubic-ap-middle-root-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch3-vieta-transformations-cubic-gp-middle-root",
+      "chapter": 3,
+      "concept": "g12-ch3-vieta-transformations",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch3-vieta-transformations-cubic-gp-middle-root-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch3-polynomial-intersections-line-circle-tangency-radius",
+      "chapter": 3,
+      "concept": "g12-ch3-polynomial-intersections",
+      "difficulty": "standard",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch3-polynomial-intersections-line-circle-tangency-radius-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch3-polynomial-intersections-parabola-line-intersection-count",
+      "chapter": 3,
+      "concept": "g12-ch3-polynomial-intersections",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch3-polynomial-intersections-parabola-line-intersection-count-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch3-higher-degree-equations-coefficient-sum-root",
+      "chapter": 3,
+      "concept": "g12-ch3-higher-degree-equations",
+      "difficulty": "foundation",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch3-higher-degree-equations-coefficient-sum-root-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch3-higher-degree-equations-odd-even-coefficient-sum",
+      "chapter": 3,
+      "concept": "g12-ch3-higher-degree-equations",
+      "difficulty": "standard",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch3-higher-degree-equations-odd-even-coefficient-sum-1",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch4-principal-inverse-branches-arccos-negative-endpoint",
+      "chapter": 4,
+      "concept": "g12-ch4-principal-inverse-branches",
+      "difficulty": "foundation",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch4-principal-inverse-branches-arccos-negative-endpoint-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch4-principal-inverse-branches-arctan-negative-exact",
+      "chapter": 4,
+      "concept": "g12-ch4-principal-inverse-branches",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch4-principal-inverse-branches-arctan-negative-exact-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch4-reciprocal-trig-inverses-csc-negative-value",
+      "chapter": 4,
+      "concept": "g12-ch4-reciprocal-trig-inverses",
+      "difficulty": "foundation",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch4-reciprocal-trig-inverses-csc-negative-value-1",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch4-reciprocal-trig-inverses-cot-negative-principal",
+      "chapter": 4,
+      "concept": "g12-ch4-reciprocal-trig-inverses",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch4-reciprocal-trig-inverses-cot-negative-principal-4",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch4-inverse-trig-identities-arctan-sum-small-product",
+      "chapter": 4,
+      "concept": "g12-ch4-inverse-trig-identities",
+      "difficulty": "standard",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch4-inverse-trig-identities-arctan-sum-small-product-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch4-inverse-trig-identities-cos-of-arcsin",
+      "chapter": 4,
+      "concept": "g12-ch4-inverse-trig-identities",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch4-inverse-trig-identities-cos-of-arcsin-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch5-circle-tangent-normal-circle-tangent-condition-c",
+      "chapter": 5,
+      "concept": "g12-ch5-circle-tangent-normal",
+      "difficulty": "standard",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch5-circle-tangent-normal-circle-tangent-condition-c-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch5-circle-tangent-normal-circle-radius-general-form",
+      "chapter": 5,
+      "concept": "g12-ch5-circle-tangent-normal",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch5-circle-tangent-normal-circle-radius-general-form-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch5-focus-and-directrix-parabola-latus-rectum-length",
+      "chapter": 5,
+      "concept": "g12-ch5-focus-and-directrix",
+      "difficulty": "foundation",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch5-focus-and-directrix-parabola-latus-rectum-length-4",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch5-focus-and-directrix-parabola-tangent-condition",
+      "chapter": 5,
+      "concept": "g12-ch5-focus-and-directrix",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch5-focus-and-directrix-parabola-tangent-condition-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch5-ellipse-hyperbola-parameters-hyperbola-eccentricity",
+      "chapter": 5,
+      "concept": "g12-ch5-ellipse-hyperbola-parameters",
+      "difficulty": "standard",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch5-ellipse-hyperbola-parameters-hyperbola-eccentricity-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch5-ellipse-hyperbola-parameters-ellipse-tangent-condition",
+      "chapter": 5,
+      "concept": "g12-ch5-ellipse-hyperbola-parameters",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch5-ellipse-hyperbola-parameters-ellipse-tangent-condition-1",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch6-vector-projection-orthogonal-parameter",
+      "chapter": 6,
+      "concept": "g12-ch6-vector-projection",
+      "difficulty": "standard",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch6-vector-projection-orthogonal-parameter-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch6-vector-projection-scalar-projection-value",
+      "chapter": 6,
+      "concept": "g12-ch6-vector-projection",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch6-vector-projection-scalar-projection-value-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch6-cross-and-triple-products-parallelogram-area-cross",
+      "chapter": 6,
+      "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "foundation",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch6-cross-and-triple-products-parallelogram-area-cross-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch6-cross-and-triple-products-tetrahedron-volume-triple",
+      "chapter": 6,
+      "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch6-cross-and-triple-products-tetrahedron-volume-triple-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch6-lines-planes-and-reflection-parallel-planes-distance",
+      "chapter": 6,
+      "concept": "g12-ch6-lines-planes-and-reflection",
+      "difficulty": "foundation",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch6-lines-planes-and-reflection-parallel-planes-distance-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch6-lines-planes-and-reflection-line-plane-sine-angle",
+      "chapter": 6,
+      "concept": "g12-ch6-lines-planes-and-reflection",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch6-lines-planes-and-reflection-line-plane-sine-angle-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch7-mean-value-theorem-rolle-stationary-point",
+      "chapter": 7,
+      "concept": "g12-ch7-mean-value-theorem",
+      "difficulty": "foundation",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch7-mean-value-theorem-rolle-stationary-point-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch7-mean-value-theorem-mvt-cubic-root",
+      "chapter": 7,
+      "concept": "g12-ch7-mean-value-theorem",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch7-mean-value-theorem-mvt-cubic-root-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch7-series-and-indeterminate-forms-lhopital-exp-limit",
+      "chapter": 7,
+      "concept": "g12-ch7-series-and-indeterminate-forms",
+      "difficulty": "foundation",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch7-series-and-indeterminate-forms-lhopital-exp-limit-4",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch7-series-and-indeterminate-forms-maclaurin-cubic-coeff",
+      "chapter": 7,
+      "concept": "g12-ch7-series-and-indeterminate-forms",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch7-series-and-indeterminate-forms-maclaurin-cubic-coeff-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch7-extrema-and-curve-sketching-oblique-asymptote-intercept",
+      "chapter": 7,
+      "concept": "g12-ch7-extrema-and-curve-sketching",
+      "difficulty": "foundation",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch7-extrema-and-curve-sketching-oblique-asymptote-intercept-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch7-extrema-and-curve-sketching-inflection-point-cubic",
+      "chapter": 7,
+      "concept": "g12-ch7-extrema-and-curve-sketching",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch7-extrema-and-curve-sketching-inflection-point-cubic-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch8-differentials-and-linearization-linearization-error-difference",
+      "chapter": 8,
+      "concept": "g12-ch8-differentials-and-linearization",
+      "difficulty": "standard",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch8-differentials-and-linearization-linearization-error-difference-1",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch8-differentials-and-linearization-total-differential-product",
+      "chapter": 8,
+      "concept": "g12-ch8-differentials-and-linearization",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch8-differentials-and-linearization-total-differential-product-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch8-two-variable-limits-path-limit-slope-two",
+      "chapter": 8,
+      "concept": "g12-ch8-two-variable-limits",
+      "difficulty": "foundation",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch8-two-variable-limits-path-limit-slope-two-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch8-two-variable-limits-continuous-polynomial-limit",
+      "chapter": 8,
+      "concept": "g12-ch8-two-variable-limits",
+      "difficulty": "standard",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch8-two-variable-limits-continuous-polynomial-limit-4",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch8-partial-derivative-slices-euler-homogeneous-degree",
+      "chapter": 8,
+      "concept": "g12-ch8-partial-derivative-slices",
+      "difficulty": "standard",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch8-partial-derivative-slices-euler-homogeneous-degree-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch8-partial-derivative-slices-chain-rule-single-t",
+      "chapter": 8,
+      "concept": "g12-ch8-partial-derivative-slices",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch8-partial-derivative-slices-chain-rule-single-t-4",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch9-signed-area-and-definite-integral-odd-function-symmetric-integral",
+      "chapter": 9,
+      "concept": "g12-ch9-signed-area-and-definite-integral",
+      "difficulty": "foundation",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch9-signed-area-and-definite-integral-odd-function-symmetric-integral-1",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch9-signed-area-and-definite-integral-ftc-quadratic-signed",
+      "chapter": 9,
+      "concept": "g12-ch9-signed-area-and-definite-integral",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch9-signed-area-and-definite-integral-ftc-quadratic-signed-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch9-improper-reduction-gamma-integrals-sine-reduction-i4",
+      "chapter": 9,
+      "concept": "g12-ch9-improper-reduction-gamma-integrals",
+      "difficulty": "foundation",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch9-improper-reduction-gamma-integrals-sine-reduction-i4-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch9-improper-reduction-gamma-integrals-improper-p-integral-value",
+      "chapter": 9,
+      "concept": "g12-ch9-improper-reduction-gamma-integrals",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch9-improper-reduction-gamma-integrals-improper-p-integral-value-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch9-area-between-curves-and-volume-horizontal-slice-area",
+      "chapter": 9,
+      "concept": "g12-ch9-area-between-curves-and-volume",
+      "difficulty": "foundation",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch9-area-between-curves-and-volume-horizontal-slice-area-4",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch9-area-between-curves-and-volume-y-axis-disc-volume",
+      "chapter": 9,
+      "concept": "g12-ch9-area-between-curves-and-volume",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch9-area-between-curves-and-volume-y-axis-disc-volume-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch10-differential-equation-families-order-and-degree-pair",
+      "chapter": 10,
+      "concept": "g12-ch10-differential-equation-families",
+      "difficulty": "standard",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch10-differential-equation-families-order-and-degree-pair-1",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch10-differential-equation-families-eliminate-one-constant",
+      "chapter": 10,
+      "concept": "g12-ch10-differential-equation-families",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch10-differential-equation-families-eliminate-one-constant-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch10-first-order-ode-methods-newton-cooling-equilibrium",
+      "chapter": 10,
+      "concept": "g12-ch10-first-order-ode-methods",
+      "difficulty": "foundation",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch10-first-order-ode-methods-newton-cooling-equilibrium-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch11-random-variables-and-mass-pmf-normalization-k",
+      "chapter": 11,
+      "concept": "g12-ch11-random-variables-and-mass",
+      "difficulty": "standard",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch11-random-variables-and-mass-pmf-normalization-k-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch11-random-variables-and-mass-pmf-from-cdf-jump",
+      "chapter": 11,
+      "concept": "g12-ch11-random-variables-and-mass",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch11-random-variables-and-mass-pmf-from-cdf-jump-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch11-density-and-cumulative-probability-pdf-normalization-constant",
+      "chapter": 11,
+      "concept": "g12-ch11-density-and-cumulative-probability",
+      "difficulty": "standard",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch11-density-and-cumulative-probability-pdf-normalization-constant-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch11-density-and-cumulative-probability-cdf-piecewise-continuity",
+      "chapter": 11,
+      "concept": "g12-ch11-density-and-cumulative-probability",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch11-density-and-cumulative-probability-cdf-piecewise-continuity-4",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch11-expectation-and-variance-discrete-expected-value",
+      "chapter": 11,
+      "concept": "g12-ch11-expectation-and-variance",
+      "difficulty": "foundation",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch11-expectation-and-variance-discrete-expected-value-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch11-expectation-and-variance-variance-from-moments",
+      "chapter": 11,
+      "concept": "g12-ch11-expectation-and-variance",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch11-expectation-and-variance-variance-from-moments-1",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch11-bernoulli-and-binomial-binomial-mean-variance-ratio",
+      "chapter": 11,
+      "concept": "g12-ch11-bernoulli-and-binomial",
+      "difficulty": "foundation",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch11-bernoulli-and-binomial-binomial-mean-variance-ratio-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch11-bernoulli-and-binomial-binomial-at-least-one",
+      "chapter": 11,
+      "concept": "g12-ch11-bernoulli-and-binomial",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch11-bernoulli-and-binomial-binomial-at-least-one-4",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch12-binary-operations-and-modular-arithmetic-mod-seven-mult-inverse",
+      "chapter": 12,
+      "concept": "g12-ch12-binary-operations-and-modular-arithmetic",
+      "difficulty": "standard",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch12-binary-operations-and-modular-arithmetic-mod-seven-mult-inverse-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch12-binary-operations-and-modular-arithmetic-cayley-identity-formula",
+      "chapter": 12,
+      "concept": "g12-ch12-binary-operations-and-modular-arithmetic",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch12-binary-operations-and-modular-arithmetic-cayley-identity-formula-4",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch12-truth-tables-and-equivalence-biconditional-true-rows",
+      "chapter": 12,
+      "concept": "g12-ch12-truth-tables-and-equivalence",
+      "difficulty": "challenge",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch12-truth-tables-and-equivalence-biconditional-true-rows-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-0-cofactor-sign",
+      "chapter": 1,
+      "concept": "lab-0",
+      "difficulty": "foundation",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-0-cofactor-sign-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-0-adjoint-det-order3",
+      "chapter": 1,
+      "concept": "lab-0",
+      "difficulty": "standard",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-0-adjoint-det-order3-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-1-singular-threshold",
+      "chapter": 1,
+      "concept": "lab-1",
+      "difficulty": "foundation",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-1-singular-threshold-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-1-inverse-determinant",
+      "chapter": 1,
+      "concept": "lab-1",
+      "difficulty": "standard",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-1-inverse-determinant-1",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-2-inverse-of-product-det",
+      "chapter": 1,
+      "concept": "lab-2",
+      "difficulty": "standard",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-2-inverse-of-product-det-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-2-diagonal-product-entry",
+      "chapter": 1,
+      "concept": "lab-2",
+      "difficulty": "foundation",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-2-diagonal-product-entry-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-3-orthogonal-det-square",
+      "chapter": 1,
+      "concept": "lab-3",
+      "difficulty": "foundation",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-3-orthogonal-det-square-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-3-rotation-matrix-trace",
+      "chapter": 1,
+      "concept": "lab-3",
+      "difficulty": "standard",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-3-rotation-matrix-trace-1",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-4-cipher-decode-det",
+      "chapter": 1,
+      "concept": "lab-4",
+      "difficulty": "foundation",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-4-cipher-decode-det-1",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-4-cipher-recover-x",
+      "chapter": 1,
+      "concept": "lab-4",
+      "difficulty": "standard",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-4-cipher-recover-x-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-5-row-op-det-invariance",
+      "chapter": 1,
+      "concept": "lab-5",
+      "difficulty": "foundation",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-5-row-op-det-invariance-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-5-row-scale-factor",
+      "chapter": 1,
+      "concept": "lab-5",
+      "difficulty": "standard",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-5-row-scale-factor-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-6-echelon-rank-count",
+      "chapter": 1,
+      "concept": "lab-6",
+      "difficulty": "foundation",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-6-echelon-rank-count-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-6-proportional-rows-rank",
+      "chapter": 1,
+      "concept": "lab-6",
+      "difficulty": "standard",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-6-proportional-rows-rank-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-7-cramer-solve-x",
+      "chapter": 1,
+      "concept": "lab-7",
+      "difficulty": "foundation",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-7-cramer-solve-x-1",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-7-rouche-capelli-inconsistent",
+      "chapter": 1,
+      "concept": "lab-7",
+      "difficulty": "standard",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-7-rouche-capelli-inconsistent-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-7-free-parameters-count",
+      "chapter": 1,
+      "concept": "lab-7",
+      "difficulty": "challenge",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-7-free-parameters-count-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-8-homogeneous-nontrivial-k",
+      "chapter": 1,
+      "concept": "lab-8",
+      "difficulty": "standard",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-8-homogeneous-nontrivial-k-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-8-parameter-consistent-b",
+      "chapter": 1,
+      "concept": "lab-8",
+      "difficulty": "challenge",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-8-parameter-consistent-b-4",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-9-entry-index-read",
+      "chapter": 1,
+      "concept": "lab-9",
+      "difficulty": "foundation",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-9-entry-index-read-4",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-lab-9-transpose-entry-swap",
+      "chapter": 1,
+      "concept": "lab-9",
+      "difficulty": "standard",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-lab-9-transpose-entry-swap-1",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-0-power-of-i-mod4",
+      "chapter": 2,
+      "concept": "complex-lab-0",
+      "difficulty": "foundation",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-0-power-of-i-mod4-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-0-four-consecutive-powers",
+      "chapter": 2,
+      "concept": "complex-lab-0",
+      "difficulty": "standard",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-0-four-consecutive-powers-1",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-1-argand-sum-real-part",
+      "chapter": 2,
+      "concept": "complex-lab-1",
+      "difficulty": "foundation",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-1-argand-sum-real-part-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-1-argand-distance-two-points",
+      "chapter": 2,
+      "concept": "complex-lab-1",
+      "difficulty": "standard",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-1-argand-distance-two-points-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-2-reciprocal-real-part",
+      "chapter": 2,
+      "concept": "complex-lab-2",
+      "difficulty": "standard",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-2-reciprocal-real-part-1",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-2-product-imaginary-part",
+      "chapter": 2,
+      "concept": "complex-lab-2",
+      "difficulty": "foundation",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-2-product-imaginary-part-4",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-3-conjugate-sum-identity",
+      "chapter": 2,
+      "concept": "complex-lab-3",
+      "difficulty": "foundation",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-3-conjugate-sum-identity-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-3-conjugate-product-norm",
+      "chapter": 2,
+      "concept": "complex-lab-3",
+      "difficulty": "standard",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-3-conjugate-product-norm-4",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-4-triangle-upper-bound",
+      "chapter": 2,
+      "concept": "complex-lab-4",
+      "difficulty": "foundation",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-4-triangle-upper-bound-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-4-triangle-lower-bound",
+      "chapter": 2,
+      "concept": "complex-lab-4",
+      "difficulty": "standard",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-4-triangle-lower-bound-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-5-circle-locus-radius",
+      "chapter": 2,
+      "concept": "complex-lab-5",
+      "difficulty": "foundation",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-5-circle-locus-radius-1",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-5-perp-bisector-equation",
+      "chapter": 2,
+      "concept": "complex-lab-5",
+      "difficulty": "standard",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-5-perp-bisector-equation-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-5-scaled-circle-radius",
+      "chapter": 2,
+      "concept": "complex-lab-5",
+      "difficulty": "challenge",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-5-scaled-circle-radius-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-6-principal-arg-q2",
+      "chapter": 2,
+      "concept": "complex-lab-6",
+      "difficulty": "foundation",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-6-principal-arg-q2-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-6-principal-arg-neg-real",
+      "chapter": 2,
+      "concept": "complex-lab-6",
+      "difficulty": "standard",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-6-principal-arg-neg-real-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-7-quotient-modulus",
+      "chapter": 2,
+      "concept": "complex-lab-7",
+      "difficulty": "foundation",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-7-quotient-modulus-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-7-quotient-argument",
+      "chapter": 2,
+      "concept": "complex-lab-7",
+      "difficulty": "standard",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-7-quotient-argument-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-8-demoivre-power-value",
+      "chapter": 2,
+      "concept": "complex-lab-8",
+      "difficulty": "foundation",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-8-demoivre-power-value-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-8-cube-roots-unity-sum",
+      "chapter": 2,
+      "concept": "complex-lab-8",
+      "difficulty": "standard",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-8-cube-roots-unity-sum-1",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-complex-lab-8-nth-roots-angle-step",
+      "chapter": 2,
+      "concept": "complex-lab-8",
+      "difficulty": "challenge",
+      "legacyRoute": true,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-complex-lab-8-nth-roots-angle-step-3",
+      "independentReview": "ai_validated_human_review_pending"
     }
   ]
 }

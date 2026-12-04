@@ -48,12 +48,16 @@ def item(concept, slug, difficulty, stem, hint, solution, correct, options):
 
 
 def catalogue():
-    from . import algebra, calculus, checkpoints, geometry, probability
+    from . import algebra, calculus, checkpoints, checkpoints_v12, geometry, legacy_checkpoints, probability
 
     modules = (algebra, geometry, calculus, probability)
     lessons = [lesson for module in modules for lesson in module.LESSONS]
-    items = [item for module in (*modules, checkpoints) for item in module.ITEMS]
-    return {"lessons": lessons, "items": items}
+    items = [item for module in (*modules, checkpoints, checkpoints_v12, legacy_checkpoints) for item in module.ITEMS]
+    return {
+        "lessons": lessons,
+        "legacyConcepts": legacy_checkpoints.LEGACY_CONCEPTS,
+        "items": items,
+    }
 
 
 def textbook_holds(rows):
@@ -80,8 +84,13 @@ def textbook_holds(rows):
 
 
 def build_review(out, rows):
+    from .textbook_mcq_meta import build_textbook_meta, concept_checks
+
     data = catalogue()
-    data["textbookHolds"] = list(textbook_holds(rows))
+    holds = textbook_holds(rows)
+    data["textbookHolds"] = list(holds)
+    data["textbookMeta"] = build_textbook_meta(rows, holds)
+    data["conceptChecks"] = concept_checks()
     # Stored as a versioned script so the existing offline worker precaches the
     # bank alongside the renderer. The standard build never copies these files.
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"))

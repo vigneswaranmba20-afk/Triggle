@@ -1,0 +1,135 @@
+{
+  "mission": "PROJECT INFINITY V1.2",
+  "scope": "Independent computational mathematics validation, SCERT 2025 Tamil terminology/grammar audit, Euclid KaTeX typesetting check, and subsection gap closure across all 12 Grade 12 chapters.",
+  "humanCertificationBoundary": "AI-executed independent validation with deterministic symbolic/numerical/browser checks. Does NOT constitute human Tamil subject-editor or SCERT teacher certification.",
+  "mathematicalValidation": {
+    "canonicalExerciseBank": {
+      "totalRecords": 1096,
+      "recordsAltered": 0,
+      "questionsJsonSha256": "ba572c13d442ad4e6d3bda96bc2a826a4e02110be6092a27c2d3441cbc37516a",
+      "independentChapterMathScriptsPassed": "12/12 (test_math.py, test_ch2_math.py, test_ch3_ex3_7.py .. test_ch12_ex12_3.py)",
+      "ch2InlineMathSpotCheck": "Audited 5 minor punctuation/variable-wrapping prompt diffs (g12-ch2-ex2.8-q9-i/ii/iii, ex2.9-q3, ex2.9-q13); 0 mathematical errors found."
+    },
+    "originalMcqBank": {
+      "totalItems": 143,
+      "displayedOptionsEvaluatedIndependentlyBySymPy": 572,
+      "uniqueAnswerMatchRate": "143/143 (100%)",
+      "duplicateEquivalentOptions": 0,
+      "defectsCaughtAndFixedDuringAuthoring": [
+        {
+          "id": "g12-ch3-higher-degree-equations-odd-even-coefficient-sum",
+          "issue": "Initial draft equation 2x^3 + 5x^2 + x - 2 = 0 had an unintended second integer root x = -2 alongside x = -1.",
+          "fix": "Replaced with 2x^3 + 3x^2 + 2x + 1 = 0, verified by SymPy to have unique real root x = -1."
+        }
+      ]
+    },
+    "interactiveSceneModels": {
+      "totalScenes": 18,
+      "v1_1BaselineScenes": 13,
+      "v1_2AddedScenes": [
+        "reciprocalTrig (Ch 4: sec^-1, csc^-1, cot^-1 domains & principal ranges)",
+        "conicEccentricity (Ch 5: unified PF/PM = e transition across ellipse, parabola, hyperbola)",
+        "asymptote (Ch 7: oblique asymptote y = x + 3 and vertical asymptote x = 1)",
+        "tangentPlane (Ch 8: linearization dy vs exact increment Delta y error comparison)",
+        "cooling (Ch 10: Newton's law of cooling decay curves toward ambient equilibrium)"
+      ],
+      "upgradedExistingScenes": [
+        "binomial (Ch 11: added deterministic seeded empirical frequency comparison Obs / 100)",
+        "logic (Ch 12: added biconditional p <-> q truth column and aligned SCERT Tamil terms)"
+      ],
+      "boundedStatesTested": 162,
+      "testRunner": "node development/g12/infinity/test_models.cjs (PASS)"
+    }
+  },
+  "tamilValidationAgainstScert2025": {
+    "referenceSources": [
+      "development/g12/edition2025/*.py",
+      "development/g12/web/glossary.json",
+      "development/g12/web/ch2_glossary.json"
+    ],
+    "tokenParityEnforced": "100% EN/TA inline-math «...» token parity across all 34 lessons, 143 original MCQs, 572 option feedbacks, 53 concept checks, and 250 textbook MCQ hints.",
+    "terminologyAndGrammarCorrections": [
+      {
+        "file": "development/g12/infinity/algebra.py",
+        "before": "முனைவடிவம்",
+        "after": "துருவ வடிவம்",
+        "reason": "SCERT 2025 Ch 2 consistently uses துருவ வடிவம் (18 occurrences) for polar form, never முனைவடிவம்."
+      },
+      {
+        "file": "development/g12/infinity/algebra.py",
+        "before": "சீகன்ட்",
+        "after": "சீகண்ட்",
+        "reason": "Standard SCERT Tamil transliteration uses ண்ட் cluster (சீகண்ட் / கொசீகண்ட்)."
+      },
+      {
+        "file": "development/g12/infinity/algebra.py",
+        "before": "பெருகுகின்றன",
+        "after": "பெருக்கப்படுகின்றன",
+        "reason": "Passive voice 'are multiplied' (பெருக்கப்படுகின்றன) rather than 'grow/increase' (பெருகுகின்றன)."
+      },
+      {
+        "file": "development/g12/infinity/calculus.py",
+        "before": "சமபடிச்",
+        "after": "சமபடித்தான",
+        "reason": "SCERT 2025 Ch 8/10 uses சமபடித்தான (6 occurrences) for homogeneous functions/equations."
+      },
+      {
+        "file": "development/g12/infinity/calculus.py",
+        "before": "ஒருங்காகாத",
+        "after": "ஒருங்காத",
+        "reason": "Grammatically correct Tamil negative participle for 'divergent / non-convergent' (ஒருங்காத)."
+      },
+      {
+        "file": "development/g12/infinity/calculus.py",
+        "before": "சமனிலி (Ch 9 integral bounds)",
+        "after": "அசமன்பாடு",
+        "reason": "Consistent Tamil term for general analytical inequality in Ch 9 (retaining முக்கோண சமனிலி specifically in Ch 2 per SCERT 2025 Ch 2 usage)."
+      },
+      {
+        "file": "development/g12/infinity/probability.py, checkpoints.py, infinity-models.js",
+        "before": "உட்குறிப்பு / மிகை மெய்மை / மெய்மாறி / தலைகீழ்க் கூற்று / மெய்ம்மை",
+        "after": "நிபந்தனைக் கூற்று / மெய்மம் / நிச்சயமின்மை / மறுதலை / மெய்மை",
+        "reason": "Exact SCERT 2025 Ch 12 logic vocabulary verified in development/g12/edition2025/ch12_ex12_2.py."
+      },
+      {
+        "file": "development/g12/infinity/checkpoints.py",
+        "before": "2 காரணிப்பெருக்கலால்",
+        "after": "2 தொடர் பெருக்கலால் (2!)",
+        "reason": "Clear government-school Tamil wording for factorial 2!."
+      },
+      {
+        "file": "development/g12/infinity/checkpoints_v12.py & legacy_checkpoints.py",
+        "before": "Formula-only Tamil solution/feedback strings lacking Tamil explanatory prose (40 items) and 5 inline-math token mismatches",
+        "after": "Natural Tamil explanatory framing added around every formula; 100% EN/TA token parity restored",
+        "reason": "Ensures Tamil-medium students receive full bilingual instructional prose on every solution and option feedback."
+      },
+      {
+        "file": "development/g12/infinity/textbook_mcq_meta.py",
+        "before": "5 Ch 2 Ex 2.9 hints inherited source step-0 strings whose Tamil text omitted English inline-math tokens",
+        "after": "Added 5 token-parity-verified bilingual hint overrides (ex2.9-q4, q7, q20, q21, q22) without altering canonical questions.json",
+        "reason": "Maintains 100% EN/TA inline-math token parity in Learn-mode textbook hints."
+      }
+    ]
+  },
+  "euclidMathNotationAudit": {
+    "slashFractionsInSharedLatexOrOptions": 0,
+    "englishProseInsideSharedLatex": 0,
+    "fixesApplied": [
+      "Replaced slash fractions (e.g. 1/2, 5/6, -7/2) in V1.1 checkpoints.py and lesson rules with stacked \\dfrac / \\tfrac.",
+      "Removed English \\text{sum}, \\text{product}, \\text{DNE} from shared LaTeX rules/options (using \\nexists and pure mathematical notation so Tamil UI shows zero English leakage inside KaTeX).",
+      "Executed full Project Euclid V1.0 typography gate across all 2,230 built bilingual pages (1,115 EN + 1,115 TA) + 238 multi-viewport checks: 0 KaTeX errors, 0 empty formulas, 0 isolated punctuation nodes, 0 raw LaTeX leaks, 0 clipped formulas, 0 horizontal overflows."
+    ]
+  },
+  "subsectionGapsClosedFromV1_1FinalReport": [
+    "Ch 3: §§3.7.1, 3.7.3-3.7.6, 3.8.2-3.8.3 (rational root theorem, reciprocal equations, Descartes bounds, sum/alternating coefficient tests).",
+    "Ch 4: Complete 6-function inverse trig domain/range/endpoint comparisons + new reciprocalTrig interactive scene.",
+    "Ch 5: §§5.6.1-5.6.3 tangency & normals across circle/parabola/ellipse/hyperbola + §5.7 real-life reflective applications + new conicEccentricity scene.",
+    "Ch 6: §§6.7.3-6.7.6 & §§6.8.3-6.8.15 skew/parallel line distances, intercept & 3-point planes, line-plane sine angle, parallel-plane distance, family of planes.",
+    "Ch 7: §§7.8 & 7.9.1-7.9.2 horizontal/vertical/oblique asymptotes & 7-step curve sketching + new asymptote scene.",
+    "Ch 8: Tangent-plane error comparison (Delta y vs dy) + §§8.6-8.7 multivariable chain rule & Euler's homogeneous theorem + new tangentPlane scene.",
+    "Ch 9: Worked sine/cosine reduction recurrence, p-integral convergence criterion (p > 1), piecewise boundary ordering & horizontal slices (right minus left).",
+    "Ch 10: §10.8 exponential growth/decay, Newton cooling, mixture models & equilibrium branches + new cooling scene.",
+    "Ch 11: Piecewise PDF <-> CDF boundary continuity conversions + seeded Binomial observed-frequency comparison (Obs / 100).",
+    "Ch 12: Cayley table identity/inverse proofs, Boolean matrix closure, all 5 connectives including biconditional p <-> q, and De Morgan/duality laws."
+  ]
+}

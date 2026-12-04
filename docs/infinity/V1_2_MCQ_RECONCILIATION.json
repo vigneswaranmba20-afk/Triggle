@@ -1,0 +1,584 @@
+{
+  "mission": "PROJECT INFINITY V1.2",
+  "canonicalExerciseRecordsPreserved": 1096,
+  "canonicalRecordsAltered": 0,
+  "textbookMcqSummary": {
+    "total": 250,
+    "scorableIndependentlyVerified": 221,
+    "heldSourceSensitive": 29,
+    "heldBreakdownByCategory": {
+      "source_discrepancy_file": 14,
+      "no_unique_key": 9,
+      "language_specific_key": 4,
+      "reviewed_unlisted_solution": 2
+    },
+    "taggedWithConceptAndDifficulty": 250,
+    "equippedWithBilingualHints": 250,
+    "conceptSpecificDistractorChecks": 53,
+    "independentMathScriptsPassed": 12,
+    "independentMathScriptsTotal": 12,
+    "policy": "Zero ambiguous or source-sensitive textbook MCQs were forced into single-key scoring; all 29 documented holds remain visible with links to full worked solutions."
+  },
+  "originalMcqSummary": {
+    "v1_1Baseline": 44,
+    "v1_2Total": 143,
+    "v1_2NetAdded": 99,
+    "newConceptMcqs": 102,
+    "legacyRouteMcqs": 41,
+    "displayedOptionsSympyVerified": 572,
+    "newConceptsCovered": 34,
+    "newConceptsWithAtLeast3Mcqs": 34,
+    "legacyRoutesCovered": 19,
+    "legacyRoutesWithAtLeast2Mcqs": 19,
+    "priorityLegacyRoutesWith3Mcqs": [
+      "lab-7",
+      "complex-lab-5",
+      "complex-lab-8"
+    ],
+    "difficultyDistribution": {
+      "foundation": 53,
+      "standard": 52,
+      "challenge": 38
+    },
+    "duplicateIds": 0
+  },
+  "byChapter": {
+    "1": {
+      "textbookTotal": 25,
+      "textbookScorableVerified": 23,
+      "textbookHeld": 2,
+      "originalTotal": 24,
+      "originalNewConcepts": 3,
+      "originalLegacyRoutes": 21,
+      "textbookDifficulty": {
+        "challenge": 7,
+        "standard": 11,
+        "foundation": 7
+      },
+      "originalDifficulty": {
+        "foundation": 10,
+        "standard": 11,
+        "challenge": 3
+      }
+    },
+    "2": {
+      "textbookTotal": 25,
+      "textbookScorableVerified": 24,
+      "textbookHeld": 1,
+      "originalTotal": 23,
+      "originalNewConcepts": 3,
+      "originalLegacyRoutes": 20,
+      "textbookDifficulty": {
+        "foundation": 5,
+        "standard": 13,
+        "challenge": 7
+      },
+      "originalDifficulty": {
+        "foundation": 11,
+        "challenge": 3,
+        "standard": 9
+      }
+    },
+    "3": {
+      "textbookTotal": 10,
+      "textbookScorableVerified": 3,
+      "textbookHeld": 7,
+      "originalTotal": 12,
+      "originalNewConcepts": 12,
+      "originalLegacyRoutes": 0,
+      "textbookDifficulty": {
+        "foundation": 3,
+        "standard": 4,
+        "challenge": 3
+      },
+      "originalDifficulty": {
+        "standard": 4,
+        "foundation": 4,
+        "challenge": 4
+      }
+    },
+    "4": {
+      "textbookTotal": 20,
+      "textbookScorableVerified": 19,
+      "textbookHeld": 1,
+      "originalTotal": 9,
+      "originalNewConcepts": 9,
+      "originalLegacyRoutes": 0,
+      "textbookDifficulty": {
+        "foundation": 6,
+        "standard": 9,
+        "challenge": 5
+      },
+      "originalDifficulty": {
+        "standard": 3,
+        "foundation": 3,
+        "challenge": 3
+      }
+    },
+    "5": {
+      "textbookTotal": 25,
+      "textbookScorableVerified": 22,
+      "textbookHeld": 3,
+      "originalTotal": 9,
+      "originalNewConcepts": 9,
+      "originalLegacyRoutes": 0,
+      "textbookDifficulty": {
+        "standard": 12,
+        "foundation": 6,
+        "challenge": 7
+      },
+      "originalDifficulty": {
+        "standard": 3,
+        "foundation": 3,
+        "challenge": 3
+      }
+    },
+    "6": {
+      "textbookTotal": 25,
+      "textbookScorableVerified": 22,
+      "textbookHeld": 3,
+      "originalTotal": 9,
+      "originalNewConcepts": 9,
+      "originalLegacyRoutes": 0,
+      "textbookDifficulty": {
+        "foundation": 8,
+        "challenge": 7,
+        "standard": 10
+      },
+      "originalDifficulty": {
+        "foundation": 3,
+        "standard": 3,
+        "challenge": 3
+      }
+    },
+    "7": {
+      "textbookTotal": 20,
+      "textbookScorableVerified": 16,
+      "textbookHeld": 4,
+      "originalTotal": 12,
+      "originalNewConcepts": 12,
+      "originalLegacyRoutes": 0,
+      "textbookDifficulty": {
+        "standard": 8,
+        "challenge": 6,
+        "foundation": 6
+      },
+      "originalDifficulty": {
+        "foundation": 4,
+        "standard": 4,
+        "challenge": 4
+      }
+    },
+    "8": {
+      "textbookTotal": 15,
+      "textbookScorableVerified": 12,
+      "textbookHeld": 3,
+      "originalTotal": 9,
+      "originalNewConcepts": 9,
+      "originalLegacyRoutes": 0,
+      "textbookDifficulty": {
+        "foundation": 6,
+        "standard": 4,
+        "challenge": 5
+      },
+      "originalDifficulty": {
+        "foundation": 3,
+        "challenge": 3,
+        "standard": 3
+      }
+    },
+    "9": {
+      "textbookTotal": 20,
+      "textbookScorableVerified": 18,
+      "textbookHeld": 2,
+      "originalTotal": 12,
+      "originalNewConcepts": 12,
+      "originalLegacyRoutes": 0,
+      "textbookDifficulty": {
+        "foundation": 6,
+        "challenge": 7,
+        "standard": 7
+      },
+      "originalDifficulty": {
+        "standard": 4,
+        "foundation": 4,
+        "challenge": 4
+      }
+    },
+    "10": {
+      "textbookTotal": 25,
+      "textbookScorableVerified": 25,
+      "textbookHeld": 0,
+      "originalTotal": 6,
+      "originalNewConcepts": 6,
+      "originalLegacyRoutes": 0,
+      "textbookDifficulty": {
+        "foundation": 9,
+        "standard": 10,
+        "challenge": 6
+      },
+      "originalDifficulty": {
+        "foundation": 2,
+        "challenge": 2,
+        "standard": 2
+      }
+    },
+    "11": {
+      "textbookTotal": 20,
+      "textbookScorableVerified": 17,
+      "textbookHeld": 3,
+      "originalTotal": 12,
+      "originalNewConcepts": 12,
+      "originalLegacyRoutes": 0,
+      "textbookDifficulty": {
+        "standard": 8,
+        "challenge": 6,
+        "foundation": 6
+      },
+      "originalDifficulty": {
+        "standard": 4,
+        "foundation": 4,
+        "challenge": 4
+      }
+    },
+    "12": {
+      "textbookTotal": 20,
+      "textbookScorableVerified": 20,
+      "textbookHeld": 0,
+      "originalTotal": 6,
+      "originalNewConcepts": 6,
+      "originalLegacyRoutes": 0,
+      "textbookDifficulty": {
+        "foundation": 9,
+        "challenge": 5,
+        "standard": 6
+      },
+      "originalDifficulty": {
+        "foundation": 2,
+        "standard": 2,
+        "challenge": 2
+      }
+    }
+  },
+  "heldTextbookMcqAdjudication": [
+    {
+      "id": "g12-ch1-ex1.8-q1",
+      "chapter": 1,
+      "exercise": "1.8",
+      "concept": "lab-0",
+      "difficulty": "challenge",
+      "holdReason": "site/data/textbook-fidelity/g12-ch1-ex1-8-euclid-2025.json",
+      "category": "source_discrepancy_file",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch1-ex1.8-q1"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q22",
+      "chapter": 1,
+      "exercise": "1.8",
+      "concept": "lab-8",
+      "difficulty": "challenge",
+      "holdReason": "no_unique_key",
+      "category": "no_unique_key",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch1-ex1.8-q22"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q8",
+      "chapter": 2,
+      "exercise": "2.9",
+      "concept": "complex-lab-4",
+      "difficulty": "challenge",
+      "holdReason": "language_specific_key",
+      "category": "language_specific_key",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch2-ex2.9-q8"
+    },
+    {
+      "id": "g12-ch3-ex3.7-q4",
+      "chapter": 3,
+      "exercise": "3.7",
+      "concept": "g12-ch3-vieta-transformations",
+      "difficulty": "standard",
+      "holdReason": "site/data/textbook-fidelity/g12-ch3-ex3-7-2025.json",
+      "category": "source_discrepancy_file",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch3-ex3.7-q4"
+    },
+    {
+      "id": "g12-ch3-ex3.7-q5",
+      "chapter": 3,
+      "exercise": "3.7",
+      "concept": "g12-ch3-higher-degree-equations",
+      "difficulty": "standard",
+      "holdReason": "site/data/textbook-fidelity/g12-ch3-ex3-7-2025.json",
+      "category": "source_discrepancy_file",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch3-ex3.7-q5"
+    },
+    {
+      "id": "g12-ch3-ex3.7-q6",
+      "chapter": 3,
+      "exercise": "3.7",
+      "concept": "g12-ch3-polynomial-roots",
+      "difficulty": "standard",
+      "holdReason": "site/data/textbook-fidelity/g12-ch3-ex3-7-2025.json",
+      "category": "source_discrepancy_file",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch3-ex3.7-q6"
+    },
+    {
+      "id": "g12-ch3-ex3.7-q7",
+      "chapter": 3,
+      "exercise": "3.7",
+      "concept": "g12-ch3-higher-degree-equations",
+      "difficulty": "challenge",
+      "holdReason": "site/data/textbook-fidelity/g12-ch3-ex3-7-2025.json",
+      "category": "source_discrepancy_file",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch3-ex3.7-q7"
+    },
+    {
+      "id": "g12-ch3-ex3.7-q8",
+      "chapter": 3,
+      "exercise": "3.7",
+      "concept": "g12-ch3-higher-degree-equations",
+      "difficulty": "challenge",
+      "holdReason": "no_unique_key",
+      "category": "no_unique_key",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch3-ex3.7-q8"
+    },
+    {
+      "id": "g12-ch3-ex3.7-q9",
+      "chapter": 3,
+      "exercise": "3.7",
+      "concept": "g12-ch3-higher-degree-equations",
+      "difficulty": "standard",
+      "holdReason": "language_specific_key",
+      "category": "language_specific_key",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch3-ex3.7-q9"
+    },
+    {
+      "id": "g12-ch3-ex3.7-q10",
+      "chapter": 3,
+      "exercise": "3.7",
+      "concept": "g12-ch3-higher-degree-equations",
+      "difficulty": "challenge",
+      "holdReason": "site/data/textbook-fidelity/g12-ch3-ex3-7-2025.json",
+      "category": "source_discrepancy_file",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch3-ex3.7-q10"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q10",
+      "chapter": 4,
+      "exercise": "4.6",
+      "concept": "g12-ch4-inverse-trig-identities",
+      "difficulty": "challenge",
+      "holdReason": "no_unique_key",
+      "category": "no_unique_key",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch4-ex4.6-q10"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q6",
+      "chapter": 5,
+      "exercise": "5.6",
+      "concept": "g12-ch5-circle-tangent-normal",
+      "difficulty": "challenge",
+      "holdReason": "no_unique_key",
+      "category": "no_unique_key",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch5-ex5.6-q6"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q14",
+      "chapter": 5,
+      "exercise": "5.6",
+      "concept": "g12-ch5-ellipse-hyperbola-parameters",
+      "difficulty": "challenge",
+      "holdReason": "site/data/textbook-fidelity/g12-ch5-ex5-6-2025.json",
+      "category": "source_discrepancy_file",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch5-ex5.6-q14"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q15",
+      "chapter": 5,
+      "exercise": "5.6",
+      "concept": "g12-ch5-circle-tangent-normal",
+      "difficulty": "standard",
+      "holdReason": "site/data/textbook-fidelity/g12-ch5-ex5-6-2025.json",
+      "category": "source_discrepancy_file",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch5-ex5.6-q15"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q3",
+      "chapter": 6,
+      "exercise": "6.10",
+      "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "challenge",
+      "holdReason": "no_unique_key",
+      "category": "no_unique_key",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch6-ex6.10-q3"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q4",
+      "chapter": 6,
+      "exercise": "6.10",
+      "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "challenge",
+      "holdReason": "no_unique_key",
+      "category": "no_unique_key",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch6-ex6.10-q4"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q7",
+      "chapter": 6,
+      "exercise": "6.10",
+      "concept": "g12-ch6-cross-and-triple-products",
+      "difficulty": "standard",
+      "holdReason": "site/data/textbook-fidelity/g12-ch6-ex6-10-2025.json",
+      "category": "source_discrepancy_file",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch6-ex6.10-q7"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q5",
+      "chapter": 7,
+      "exercise": "7.10",
+      "concept": "g12-ch7-secant-to-tangent",
+      "difficulty": "challenge",
+      "holdReason": "reviewed_unlisted_solution",
+      "category": "reviewed_unlisted_solution",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch7-ex7.10-q5"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q11",
+      "chapter": 7,
+      "exercise": "7.10",
+      "concept": "g12-ch7-extrema-and-curve-sketching",
+      "difficulty": "standard",
+      "holdReason": "language_specific_key",
+      "category": "language_specific_key",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch7-ex7.10-q11"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q15",
+      "chapter": 7,
+      "exercise": "7.10",
+      "concept": "g12-ch7-extrema-and-curve-sketching",
+      "difficulty": "challenge",
+      "holdReason": "no_unique_key",
+      "category": "no_unique_key",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch7-ex7.10-q15"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q18",
+      "chapter": 7,
+      "exercise": "7.10",
+      "concept": "g12-ch7-extrema-and-curve-sketching",
+      "difficulty": "challenge",
+      "holdReason": "language_specific_key",
+      "category": "language_specific_key",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch7-ex7.10-q18"
+    },
+    {
+      "id": "g12-ch8-ex8.8-q7",
+      "chapter": 8,
+      "exercise": "8.8",
+      "concept": "g12-ch8-differentials-and-linearization",
+      "difficulty": "challenge",
+      "holdReason": "site/data/textbook-fidelity/g12-ch8-ex8-8-2025.json",
+      "category": "source_discrepancy_file",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch8-ex8.8-q7"
+    },
+    {
+      "id": "g12-ch8-ex8.8-q8",
+      "chapter": 8,
+      "exercise": "8.8",
+      "concept": "g12-ch8-differentials-and-linearization",
+      "difficulty": "challenge",
+      "holdReason": "site/data/textbook-fidelity/g12-ch8-ex8-8-2025.json",
+      "category": "source_discrepancy_file",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch8-ex8.8-q8"
+    },
+    {
+      "id": "g12-ch8-ex8.8-q9",
+      "chapter": 8,
+      "exercise": "8.8",
+      "concept": "g12-ch8-differentials-and-linearization",
+      "difficulty": "challenge",
+      "holdReason": "site/data/textbook-fidelity/g12-ch8-ex8-8-2025.json",
+      "category": "source_discrepancy_file",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch8-ex8.8-q9"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q17",
+      "chapter": 9,
+      "exercise": "9.10",
+      "concept": "g12-ch9-signed-area-and-definite-integral",
+      "difficulty": "standard",
+      "holdReason": "site/data/textbook-fidelity/g12-ch9-ex9-10-2025.json",
+      "category": "source_discrepancy_file",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch9-ex9.10-q17"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q20",
+      "chapter": 9,
+      "exercise": "9.10",
+      "concept": "g12-ch9-signed-area-and-definite-integral",
+      "difficulty": "challenge",
+      "holdReason": "no_unique_key",
+      "category": "no_unique_key",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch9-ex9.10-q20"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q10",
+      "chapter": 11,
+      "exercise": "11.6",
+      "concept": "g12-ch11-bernoulli-and-binomial",
+      "difficulty": "challenge",
+      "holdReason": "no_unique_key",
+      "category": "no_unique_key",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch11-ex11.6-q10"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q11",
+      "chapter": 11,
+      "exercise": "11.6",
+      "concept": "g12-ch11-random-variables-and-mass",
+      "difficulty": "challenge",
+      "holdReason": "reviewed_unlisted_solution",
+      "category": "reviewed_unlisted_solution",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch11-ex11.6-q11"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q18",
+      "chapter": 11,
+      "exercise": "11.6",
+      "concept": "g12-ch11-expectation-and-variance",
+      "difficulty": "foundation",
+      "holdReason": "site/data/textbook-fidelity/g12-ch11-ex11-6-2025.json",
+      "category": "source_discrepancy_file",
+      "disposition": "preserved_held_not_forced",
+      "solutionRoute": "#g12-ch11-ex11.6-q18"
+    }
+  ]
+}

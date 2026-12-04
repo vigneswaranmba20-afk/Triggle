@@ -15,6 +15,22 @@ window.InfinityModels = (() => {
   const between = (p, q) => [p, q];
   const valuesByScene = new Map();
 
+  // Deterministic seeded PRNG (LCG) for reproducible Binomial observed frequencies (N = 100 trials)
+  function seededBinomialCounts(p, nTrials = 100) {
+    let seed = Math.round(p * 1000) * 1664525 + 1013904223;
+    const next = () => {
+      seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+      return seed / 4294967296;
+    };
+    const counts = [0, 0, 0, 0];
+    for (let t = 0; t < nTrials; t++) {
+      let s = 0;
+      for (let j = 0; j < 3; j++) if (next() < p) s++;
+      counts[s]++;
+    }
+    return counts;
+  }
+
   const scenes = {
     determinant: {
       task: ['Change the horizontal factor and predict which way the unit square faces. Watch what happens at zero.',
@@ -80,7 +96,35 @@ window.InfinityModels = (() => {
             line(samples(t => Math.sin(t), -pi/2, pi/2), 'secondary'),
             line(samples(t => Math.asin(t), -1, 1))],
           points: [[x, y], [y, x]],
-          equations: ['\\arcsin(' + x + ')\\approx ' + rounded(y)]
+          equations: ['\\sin^{-1}(' + x + ')\\approx ' + rounded(y)]
+        };
+      }
+    },
+    reciprocalTrig: {
+      task: ['Move x across both valid branches of inverse secant (|x| ≥ 1). Watch the horizontal asymptote at π/2 and the forbidden gap (−1, 1).',
+        'நேர்மாறு சீகண்டின் இரு செல்லுபடியாகும் கிளைகளிலும் (|x| ≥ 1) x-ஐ நகர்த்துக. π/2 கிடைத் தொலைத்தொடுகோட்டையும் விலக்கப்பட்ட இடைவெளி (−1, 1)-ஐயும் கவனிக்கவும்.'],
+      params: [variable('x', -4, 4, 0.5, 2)],
+      model([x]) {
+        const valid = Math.abs(x) >= 1;
+        const y = valid ? Math.acos(1 / x) : null;
+        return {
+          bounds: [-4, 4, -0.5, 3.5],
+          lines: [
+            line([[-4, pi / 2], [4, pi / 2]], 'secondary guide'),
+            line([[-1, -0.5], [-1, 3.5]], 'secondary guide'),
+            line([[1, -0.5], [1, 3.5]], 'secondary guide'),
+            line(samples(t => Math.acos(1 / t), -4, -1, 48)),
+            line(samples(t => Math.acos(1 / t), 1, 4, 48))
+          ],
+          points: valid ? [[x, y], [-1, pi], [1, 0]] : [[-1, pi], [1, 0]],
+          equations: valid
+            ? ['\\sec^{-1}(' + x + ')=\\cos^{-1}\\!\\left(\\dfrac{1}{' + x + '}\\right)\\approx ' + rounded(y)]
+            : ['|x|<1\\implies\\sec^{-1}(' + x + ')\\ \\nexists'],
+          state: valid
+            ? (x === -1 ? ['Left endpoint: sec⁻¹(−1) = π.', 'இடது முனை: sec⁻¹(−1) = π.']
+              : x === 1 ? ['Right endpoint: sec⁻¹(1) = 0.', 'வலது முனை: sec⁻¹(1) = 0.']
+                : ['Output stays in [0, π] and never equals π/2.', 'வெளியீடு [0, π]-இல் அமையும்; π/2 ஆகாது.'])
+            : ['Undefined inside (−1, 1) because |sec θ| ≥ 1.', '|sec θ| ≥ 1 என்பதால் (−1, 1)-இல் வரையறுக்கப்படவில்லை.']
         };
       }
     },
@@ -101,6 +145,56 @@ window.InfinityModels = (() => {
           points: [point, focus, foot],
           labels: [{point: focus, text: 'F'}, {point, text: 'P'}],
           equations: ['PF=\\operatorname{dist}(P,\\,x=-1)=' + rounded(x+1)]
+        };
+      }
+    },
+    conicEccentricity: {
+      task: ['Change eccentricity e across 1 with focus at the origin and directrix x = −2. Watch the curve switch from ellipse to parabola to hyperbola.',
+        'குவியம் ஆதியிலும் இயக்குவரை x = −2-லும் இருக்க மையத்தொலைத் தகவு e-ஐ 1-ஐக் கடந்து மாற்றுக. வளைவரை நீள்வட்டம் → பரவளையம் → அதிபரவளையம் என மாறுவதைக் காண்க.'],
+      params: [variable('e', 0.5, 1.5, 0.25, 0.75)],
+      model([e]) {
+        // Focus at (0,0), directrix x = -2: sqrt(x^2+y^2) = e|x+2|, polar r = 2e / (1 - e cos θ)
+        const lines = [line([[-2, -4], [-2, 4]], 'secondary guide')];
+        if (e < 1) {
+          const pts = [];
+          for (let i = 0; i <= 120; i++) {
+            const th = (2 * pi * i) / 120;
+            const r = (2 * e) / (1 - e * Math.cos(th));
+            pts.push([r * Math.cos(th), r * Math.sin(th)]);
+          }
+          lines.push(line(pts));
+        } else if (e === 1) {
+          lines.push(line(samples(y => (y * y - 4) / 4, -4, 4).map(([y, x]) => [x, y])));
+        } else {
+          // Right branch: cos θ < 1/e, i.e., θ in (acos(1/e)+eps, 2π - acos(1/e)-eps)
+          const cut = Math.acos(1 / e) + 0.18;
+          const rightBranch = [];
+          for (let i = 0; i <= 60; i++) {
+            const th = cut + ((2 * pi - 2 * cut) * i) / 60;
+            const r = (2 * e) / (1 - e * Math.cos(th));
+            rightBranch.push([r * Math.cos(th), r * Math.sin(th)]);
+          }
+          const leftBranch = [];
+          const cutL = Math.acos(1 / e) - 0.18;
+          for (let i = 0; i <= 40; i++) {
+            const th = -cutL + (2 * cutL * i) / 40;
+            const r = (2 * e) / (1 - e * Math.cos(th));
+            leftBranch.push([r * Math.cos(th), r * Math.sin(th)]);
+          }
+          lines.push(line(rightBranch), line(leftBranch, 'secondary'));
+        }
+        const vertexX = -2 * e / (1 + e);
+        return {
+          bounds: [-5, 5, -5, 5],
+          lines,
+          points: [[0, 0], [vertexX, 0]],
+          labels: [{point: [0, 0], text: 'F'}],
+          equations: ['e=' + rounded(e), 'r=\\dfrac{' + rounded(2 * e) + '}{1-' + rounded(e) + '\\cos\\theta}'],
+          state: e < 1
+            ? ['0 < e < 1: closed ellipse.', '0 < e < 1: மூடிய நீள்வட்டம்.']
+            : e === 1
+              ? ['e = 1: parabola.', 'e = 1: பரவளையம்.']
+              : ['e > 1: two-branch hyperbola.', 'e > 1: இரு கிளை அதிபரவளையம்.']
         };
       }
     },
@@ -131,6 +225,62 @@ window.InfinityModels = (() => {
           equations: [h === 0 ? 'f\'(1)=2' : '\\dfrac{f(1+h)-f(1)}{h}=' + rounded(slope)],
           state: h === 0 ? ['The tangent uses the limit. The secant quotient is undefined at zero.',
             'தொடுகோட்டுக்கு எல்லை மதிப்பு பயன்படுகிறது. பூச்சியத்தில் வெட்டுக்கோட்டின் வகுத்தல் வரையறுக்கப்படவில்லை.'] : null
+        };
+      }
+    },
+    asymptote: {
+      task: ['Move x away from 1 and watch f(x) = x + 1/(x − 1) hug its oblique asymptote y = x while blowing up near the vertical asymptote x = 1.',
+        'x-ஐ 1-இலிருந்து நகர்த்தி f(x) = x + 1/(x − 1) ஆனது சாய்வுத் தொலைத்தொடுகோடு y = x-ஐ நெருங்குவதையும் செங்குத்துத் தொலைத்தொடுகோடு x = 1-க்கு அருகில் முடிவிலியை நோக்கிச் செல்வதையும் காண்க.'],
+      params: [variable('x', -3, 5, 0.5, 2)],
+      model([x]) {
+        const defined = x !== 1;
+        const y = defined ? x + 1 / (x - 1) : null;
+        return {
+          bounds: [-4, 6, -5, 7],
+          lines: [
+            line([[1, -5], [1, 7]], 'secondary guide'),
+            line([[-4, -4], [6, 6]], 'secondary guide'),
+            line(samples(t => t + 1 / (t - 1), -4, 0.82, 48)),
+            line(samples(t => t + 1 / (t - 1), 1.18, 6, 48))
+          ],
+          points: defined ? [[x, y], [x, x]] : [[0, -1], [2, 3]],
+          equations: defined
+            ? ['f(' + x + ')=' + rounded(y), '|f(' + x + ')-(' + x + ')|=\\dfrac{1}{|' + rounded(x - 1) + '|}=' + rounded(Math.abs(1 / (x - 1)))]
+            : ['x=1\\implies f(x)\\ \\nexists'],
+          state: defined
+            ? (x === 0 ? ['Local maximum at (0, −1).', '(0, −1)-இல் உள்ளூர்ப் பெருமம்.']
+              : x === 2 ? ['Local minimum at (2, 3).', '(2, 3)-இல் உள்ளூர்ச் சிறுமம்.']
+                : ['Vertical gap to y = x shrinks as |x − 1| grows.', '|x − 1| பெருகும்போது y = x உடனான இடைவெளி சுருங்குகிறது.'])
+            : ['Vertical asymptote at x = 1 (denominator is zero).', 'x = 1-இல் செங்குத்துத் தொலைத்தொடுகோடு (பகுதி பூச்சியம்).']
+        };
+      }
+    },
+    tangentPlane: {
+      task: ['Vary the step dx around a = 2 on f(x) = x². Compare the linear tangent prediction dy with the exact change Δy and the curvature error (dx)².',
+        'f(x) = x²-க்கு a = 2-இல் dx மாற்றத்தை மாற்றுக. தொடுகோட்டின் நேரியல் கணிப்பு dy-ஐ துல்லிய மாற்றம் Δy மற்றும் வளைவுப் பிழை (dx)² உடன் ஒப்பிடுக.'],
+      params: [variable('dx', -1, 1, 0.25, 0.5)],
+      model([dx]) {
+        const x = 2 + dx;
+        const exact = x * x;
+        const lin = 4 + 4 * dx;
+        const dy = 4 * dx;
+        const deltaY = exact - 4;
+        const err = exact - lin;
+        return {
+          bounds: [0, 4, 0, 10],
+          lines: [
+            line(samples(t => t * t, 0, 3.2)),
+            line([[0.5, 4 + 4 * (0.5 - 2)], [3.5, 4 + 4 * (3.5 - 2)]], 'secondary'),
+            ...(dx !== 0 ? [line([[x, lin], [x, exact]], 'secondary guide')] : [])
+          ],
+          points: [[2, 4], [x, exact], [x, lin]],
+          equations: [
+            'dy=' + rounded(dy) + ',\\quad \\Delta y=' + rounded(deltaY),
+            '\\Delta y-dy=(dx)^2=' + rounded(err)
+          ],
+          state: dx === 0
+            ? ['At dx = 0, tangent and curve coincide with zero error.', 'dx = 0-இல் தொடுகோடும் வளைவரையும் பிழையின்றி ஒன்றிணைகின்றன.']
+            : ['Halving dx shrinks the quadratic error to one quarter.', 'dx-ஐப் பாதியாக்கினால் இருபடிப் பிழை கால் பங்காகச் சுருங்கும்.']
         };
       }
     },
@@ -183,8 +333,8 @@ window.InfinityModels = (() => {
           polygons,
           lines: [line(samples(x => x*x,0,1))],
           equations: ['L_{' + n + '}\\approx ' + rounded(estimate),
-            '\\displaystyle\\int_0^1 x^2\\,dx=\\dfrac13',
-            '\\dfrac13-L_{' + n + '}\\approx ' + rounded(1/3-estimate)]
+            '\\displaystyle\\int_0^1 x^2\\,dx=\\dfrac{1}{3}',
+            '\\dfrac{1}{3}-L_{' + n + '}\\approx ' + rounded(1/3-estimate)]
         };
       }
     },
@@ -202,29 +352,59 @@ window.InfinityModels = (() => {
         };
       }
     },
+    cooling: {
+      task: ['Advance time t on Newton’s cooling model T(t) = 20 + 60 e^(−0.5t). Watch both the temperature and cooling rate approach the constant equilibrium T = 20.',
+        'நியூட்டனின் குளிர்தல் மாதிரி T(t) = 20 + 60 e^(−0.5t)-இல் நேரம் t-ஐ முன்னேற்றுக. வெப்பநிலையும் குளிர்தல் வீதமும் T = 20 என்ற மாறிலி சமநிலையை அணுகுவதைக் காண்க.'],
+      params: [variable('t', 0, 4, 0.5, 1)],
+      model([t]) {
+        const temp = 20 + 60 * Math.exp(-0.5 * t);
+        const rate = -0.5 * (temp - 20);
+        return {
+          bounds: [0, 4, 0, 90],
+          verticalLabel: 'T',
+          horizontalLabel: 't',
+          lines: [
+            line([[0, 20], [4, 20]], 'secondary guide'),
+            line(samples(s => 20 + 60 * Math.exp(-0.5 * s), 0, 4))
+          ],
+          points: [[t, temp], [0, 80]],
+          equations: [
+            'T(' + t + ')\\approx ' + rounded(temp),
+            "T'(" + t + ')=-0.5(T-20)\\approx ' + rounded(rate)
+          ],
+          state: ['The equilibrium solution T ≡ 20 has T′ = 0 and acts as the horizontal asymptote.',
+            'T ≡ 20 என்ற சமநிலைத் தீர்வுக்கு T′ = 0; அதுவே கிடைத் தொலைத்தொடுகோடு.']
+        };
+      }
+    },
     binomial: {
-      task: ['Change the success probability. Predict how the distribution moves at 0, ½ and 1.',
-        'வெற்றிக்கான நிகழ்தகவை மாற்றுக. 0, ½, 1 மதிப்புகளில் பரவல் எவ்வாறு நகரும் என ஊகிக்கவும்.'],
+      task: ['Change the success probability p. Compare exact theoretical probabilities P(X = k) with seeded observed relative frequencies from 100 simulated experiments.',
+        'வெற்றிக்கான நிகழ்தகவு p-ஐ மாற்றுக. துல்லிய கோட்பாட்டு நிகழ்தகவு P(X = k)-ஐ 100 உருவகப்படுத்திய சோதனைகளின் உற்றுநோக்கிய ஒப்பு நிகழ்வெண்ணுடன் ஒப்பிடுக.'],
       params: [variable('p', 0, 1, .25, .5)],
       model([p]) {
         const probabilities = [1,3,3,1].map((choose,k) => choose * p**k * (1-p)**(3-k));
+        const obsCounts = seededBinomialCounts(p, 100);
+        const obsFreq = obsCounts.map(c => c / 100);
         return {
           bounds: [-.5,3.5,0,1.1],
           verticalLabel: 'P',
           polygons: probabilities.map((value,k) => region([[k-.23,0],[k+.23,0],[k+.23,value],[k-.23,value]])),
           points: probabilities.map((value,k) => [k,value]),
-          table: [['k','P(X = k)'], ...probabilities.map((value,k) => [k, rounded(value)])],
+          table: [
+            ['k', 'P(X = k)', 'Obs / 100'],
+            ...probabilities.map((value,k) => [k, rounded(value), rounded(obsFreq[k])])
+          ],
           equations: ['E[X]=' + rounded(3*p), '\\operatorname{Var}(X)=' + rounded(3*p*(1-p))]
         };
       }
     },
     logic: {
-      task: ['Try all four truth assignments. Find the only assignment making the implication false.',
-        'நான்கு மெய்ம்மை ஒதுக்கீடுகளையும் முயல்க. உட்குறிப்பைப் பொய்யாக்கும் ஒரே ஒதுக்கீட்டைக் கண்டறிக.'],
+      task: ['Try all four truth assignments. Find the only assignment making the conditional false.',
+        'நான்கு மெய்மை ஒதுக்கீடுகளையும் முயல்க. நிபந்தனைக் கூற்றைப் பொய்யாக்கும் ஒரே ஒதுக்கீட்டைக் கண்டறிக.'],
       params: [variable('p (0 / 1)', 0, 1, 1, 1), variable('q (0 / 1)', 0, 1, 1, 0)],
       model([p,q]) {
         return {
-          table: [['p','q','p → q','¬p ∨ q'], [p,q,Number(!p || q),Number(!p || q)]],
+          table: [['p','q','p → q','¬p ∨ q','p ↔ q'], [p,q,Number(!p || q),Number(!p || q),Number(p === q)]],
           state: ['1 means true and 0 means false.', '1 என்பது மெய். 0 என்பது பொய்.']
         };
       }
@@ -245,13 +425,15 @@ window.InfinityModels = (() => {
       class:kind, points:points.map(point => xy(point).join(',')).join(' '),
       ...(polygon ? {} : {fill:'none','stroke-width':2.3,'stroke-linejoin':'round'})
     });
-    for (let x = Math.ceil(x0); x <= x1; x++) {
+    const dx = x1 - x0 > 8 ? 2 : 1;
+    for (let x = Math.ceil(x0 / dx) * dx; x <= x1; x += dx) {
       inner.append(path([[x,y0],[x,y1]],x === 0 ? 'axis' : 'grid-line'));
       const label = svg('text',{x:xy([x,0])[0]+26,y:331,'text-anchor':'middle'});
       label.textContent=x;
       canvas.append(label);
     }
-    const dy = y1-y0 <= 2 ? .25 : (y1-y0 > 8 ? 2 : 1);
+    const spanY = y1 - y0;
+    const dy = spanY <= 2 ? .25 : (spanY > 40 ? 20 : (spanY > 8 ? 2 : 1));
     for (let y = Math.ceil(y0/dy)*dy; y <= y1; y += dy) {
       inner.append(path([[x0,y],[x1,y]],y === 0 ? 'axis' : 'grid-line'));
       const label = svg('text',{x:22,y:xy([0,y])[1]+26,'text-anchor':'end'});
@@ -274,7 +456,7 @@ window.InfinityModels = (() => {
     const vertical = svg('text',{x:26,y:14});
     vertical.textContent=model.verticalLabel ?? 'y';
     const horizontal = svg('text',{x:326,y:331});
-    horizontal.textContent=model.table ? 'k' : 'x';
+    horizontal.textContent=model.horizontalLabel ?? (model.table ? 'k' : 'x');
     canvas.append(vertical,horizontal);
     return canvas;
   }

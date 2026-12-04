@@ -96,10 +96,42 @@ def check(url, screenshots, axe=None):
         page.reload()
         page.get_by_text("Textbook questions with a source discrepancy").tap()
         assert page.locator('a[href="#g12-ch1-ex1.8-q22"]').is_visible()
+        # V1.2: Verify textbook MCQ Learn-mode hint disclosure and concept-specific choice feedback
+        page.get_by_label("Question source").select_option("textbook")
+        page.get_by_role("button", name="Start practice").tap()
+        assert page.locator("input[type=radio]").count() == 4
+        page.get_by_text("Hint", exact=True).tap()
+        page.locator(".infinity-option").nth(0).tap()
+        page.get_by_role("button", name="Check answer").tap()
+        assert page.locator(".infinity-result").inner_text().strip()
+        # V1.2: Verify legacy Ch 1 & Ch 2 concept routes inject scoped practice links and load MCQs
+        for legacy_route, expected_target in [("lab-7", "practice/lab-7"), ("workshop/7", "practice/lab-7"),
+                                              ("complex-lab-5", "practice/complex-lab-5"), ("complex-lab-8", "practice/complex-lab-8")]:
+            go(legacy_route)
+            no_overflow(legacy_route)
+            btn = page.locator(f'a[href="#{expected_target}"]')
+            assert btn.count() >= 1, (legacy_route, expected_target)
+            btn.first.tap()
+            page.wait_for_function("hash => document.querySelector('main').dataset.route === hash", arg=expected_target)
+            no_overflow(expected_target)
+            start_btn = page.get_by_role("button", name="Start practice")
+            if start_btn.count():
+                start_btn.tap()
+            assert page.locator("input[type=radio]").count() == 4
+            no_overflow(expected_target)
 
         data = page.evaluate("window.InfinityContent")
         by_chapter = {entry["chapter"]: entry for entry in reversed(data["lessons"])}
-        chapter_routes = [f"concept/{by_chapter[chapter]['id']}" for chapter in sorted(by_chapter)]
+        new_v12_scenes = [
+            "concept/g12-ch4-reciprocal-trig-inverses",
+            "concept/g12-ch5-ellipse-hyperbola-parameters",
+            "concept/g12-ch7-extrema-and-curve-sketching",
+            "concept/g12-ch8-differentials-and-linearization",
+            "concept/g12-ch10-first-order-ode-methods",
+        ]
+        chapter_routes = list(dict.fromkeys(
+            [f"concept/{by_chapter[chapter]['id']}" for chapter in sorted(by_chapter)] + new_v12_scenes
+        ))
         original_page = page
         for width, height in VIEWPORTS:
             device = browser.new_context(viewport={"width": width, "height": height},

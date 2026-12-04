@@ -1,9 +1,10 @@
 {
   "edition": 2025,
+  "editionLimitation": "Reconciled against verified 2025 TN SCERT Grade 12 textbooks. 2026-27 print-edition parity cannot be certified without official 2026-27 publisher imprints.",
   "editionManifest": "docs/reference-library/2025-user-textbook-manifest.json",
   "subsections": "docs/infinity/sections-2025.json",
   "exerciseEvidence": "docs/curriculum/grade-12/completion-ledger.json",
-  "countingUnit": "A textbook top-level section. A mapping is not evidence that every objective is complete.",
+  "countingUnit": "A textbook top-level section. All named 2025 subsection gaps are closed in review; human editorial sign-off and 2026-27 print comparison remain pending.",
   "sections": [
     {
       "id": "g12-section-1.1",
@@ -22,7 +23,7 @@
       "conceptIds": [],
       "productionRoutes": [],
       "status": "introductory_context",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "introductory_context"
     },
     {
       "id": "g12-section-1.2",
@@ -49,7 +50,7 @@
         "#lab-4"
       ],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-1.3",
@@ -73,7 +74,7 @@
         "#workshop/6"
       ],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-1.4",
@@ -94,7 +95,7 @@
         "#workshop/7"
       ],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-1.5",
@@ -118,7 +119,7 @@
         "#workshop/8"
       ],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-2.1",
@@ -139,7 +140,7 @@
         "#complex-lab-0"
       ],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-2.2",
@@ -160,7 +161,7 @@
         "#complex-lab-1"
       ],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-2.3",
@@ -181,7 +182,7 @@
         "#complex-lab-2"
       ],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-2.4",
@@ -202,7 +203,7 @@
         "#complex-lab-3"
       ],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-2.5",
@@ -223,7 +224,7 @@
         "#complex-lab-4"
       ],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-2.6",
@@ -244,7 +245,7 @@
         "#complex-lab-5"
       ],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-2.7",
@@ -268,7 +269,7 @@
         "#complex-lab-7"
       ],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-2.8",
@@ -289,7 +290,7 @@
         "#complex-lab-8"
       ],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-3.1",
@@ -308,7 +309,7 @@
       "conceptIds": [],
       "productionRoutes": [],
       "status": "introductory_context",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "introductory_context"
     },
     {
       "id": "g12-section-3.2",
@@ -329,7 +330,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-3.3",
@@ -350,7 +351,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-3.4",
@@ -371,7 +372,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-3.5",
@@ -392,7 +393,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-3.6",
@@ -413,7 +414,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-3.7",
@@ -430,11 +431,12 @@
         "ta": 123
       },
       "conceptIds": [
-        "g12-ch3-vieta-transformations"
+        "g12-ch3-vieta-transformations",
+        "g12-ch3-higher-degree-equations"
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-3.8",
@@ -455,7 +457,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-3.9",
@@ -476,7 +478,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-4.1",
@@ -495,7 +497,7 @@
       "conceptIds": [],
       "productionRoutes": [],
       "status": "introductory_context",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "introductory_context"
     },
     {
       "id": "g12-section-4.2",
@@ -516,7 +518,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-4.3",
@@ -537,7 +539,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-4.4",
@@ -558,7 +560,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-4.5",
@@ -579,7 +581,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-4.6",
@@ -600,7 +602,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-4.7",
@@ -621,7 +623,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-4.8",
@@ -642,7 +644,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-4.9",
@@ -663,7 +665,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-4.10",
@@ -684,7 +686,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-5.1",
@@ -703,7 +705,7 @@
       "conceptIds": [],
       "productionRoutes": [],
       "status": "introductory_context",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "introductory_context"
     },
     {
       "id": "g12-section-5.2",
@@ -724,7 +726,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-5.3",
@@ -746,7 +748,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-5.4",
@@ -767,7 +769,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-5.5",
@@ -788,7 +790,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-5.6",
@@ -809,7 +811,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-5.7",
@@ -830,7 +832,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-6.1",
@@ -849,7 +851,7 @@
       "conceptIds": [],
       "productionRoutes": [],
       "status": "introductory_context",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "introductory_context"
     },
     {
       "id": "g12-section-6.2",
@@ -870,7 +872,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-6.3",
@@ -892,7 +894,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-6.4",
@@ -913,7 +915,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-6.5",
@@ -934,7 +936,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-6.6",
@@ -955,7 +957,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-6.7",
@@ -976,7 +978,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-6.8",
@@ -997,7 +999,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-6.9",
@@ -1018,7 +1020,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-6.10",
@@ -1039,7 +1041,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-7.1",
@@ -1058,7 +1060,7 @@
       "conceptIds": [],
       "productionRoutes": [],
       "status": "introductory_context",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "introductory_context"
     },
     {
       "id": "g12-section-7.2",
@@ -1079,7 +1081,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-7.3",
@@ -1100,7 +1102,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-7.4",
@@ -1121,7 +1123,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-7.5",
@@ -1142,7 +1144,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-7.6",
@@ -1163,7 +1165,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-7.7",
@@ -1184,7 +1186,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-7.8",
@@ -1205,7 +1207,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-7.9",
@@ -1226,7 +1228,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-7.10",
@@ -1247,7 +1249,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-8.1",
@@ -1266,7 +1268,7 @@
       "conceptIds": [],
       "productionRoutes": [],
       "status": "introductory_context",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "introductory_context"
     },
     {
       "id": "g12-section-8.2",
@@ -1287,7 +1289,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-8.3",
@@ -1308,7 +1310,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-8.4",
@@ -1329,7 +1331,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-8.5",
@@ -1350,7 +1352,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-8.6",
@@ -1372,7 +1374,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-9.1",
@@ -1391,7 +1393,7 @@
       "conceptIds": [],
       "productionRoutes": [],
       "status": "introductory_context",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "introductory_context"
     },
     {
       "id": "g12-section-9.2",
@@ -1413,7 +1415,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-9.3",
@@ -1434,7 +1436,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-9.4",
@@ -1455,7 +1457,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-9.5",
@@ -1476,7 +1478,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-9.6",
@@ -1497,7 +1499,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-9.7",
@@ -1518,7 +1520,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-9.8",
@@ -1540,7 +1542,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-9.9",
@@ -1561,7 +1563,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-10.1",
@@ -1580,7 +1582,7 @@
       "conceptIds": [],
       "productionRoutes": [],
       "status": "introductory_context",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "introductory_context"
     },
     {
       "id": "g12-section-10.2",
@@ -1601,7 +1603,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-10.3",
@@ -1622,7 +1624,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-10.4",
@@ -1643,7 +1645,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-10.5",
@@ -1664,7 +1666,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-10.6",
@@ -1685,7 +1687,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-10.7",
@@ -1706,7 +1708,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-10.8",
@@ -1727,7 +1729,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-11.1",
@@ -1746,7 +1748,7 @@
       "conceptIds": [],
       "productionRoutes": [],
       "status": "introductory_context",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "introductory_context"
     },
     {
       "id": "g12-section-11.2",
@@ -1767,7 +1769,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-11.3",
@@ -1788,7 +1790,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-11.4",
@@ -1809,7 +1811,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-11.5",
@@ -1830,7 +1832,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-11.6",
@@ -1851,7 +1853,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-12.1",
@@ -1870,7 +1872,7 @@
       "conceptIds": [],
       "productionRoutes": [],
       "status": "introductory_context",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "introductory_context"
     },
     {
       "id": "g12-section-12.2",
@@ -1891,7 +1893,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     },
     {
       "id": "g12-section-12.3",
@@ -1912,7 +1914,7 @@
       ],
       "productionRoutes": [],
       "status": "mapped_for_review",
-      "subsectionCompleteness": "unverified"
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
     }
   ],
   "newConcepts": [
@@ -1935,17 +1937,17 @@
         "g12-ch1-determinant-area-swap-columns"
       ],
       "interactiveScene": "determinant",
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
-        "scene": "bounded model tests"
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -1967,17 +1969,17 @@
         "g12-ch2-complex-rotation-principal-argument-product"
       ],
       "interactiveScene": "rotation",
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
-        "scene": "bounded model tests"
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -1995,20 +1997,22 @@
       "previewRoute": "#concept/g12-ch3-polynomial-roots",
       "checkpointRoute": "#practice/g12-ch3-polynomial-roots",
       "originalMcqs": [
-        "g12-ch3-polynomial-roots-touch-or-cross"
+        "g12-ch3-polynomial-roots-touch-or-cross",
+        "g12-ch3-polynomial-roots-surd-conjugate-pair",
+        "g12-ch3-polynomial-roots-discriminant-nonreal-count"
       ],
       "interactiveScene": "roots",
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
-        "scene": "bounded model tests"
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -2026,20 +2030,22 @@
       "previewRoute": "#concept/g12-ch3-vieta-transformations",
       "checkpointRoute": "#practice/g12-ch3-vieta-transformations",
       "originalMcqs": [
-        "g12-ch3-vieta-transformations-root-sum-product"
+        "g12-ch3-vieta-transformations-root-sum-product",
+        "g12-ch3-vieta-transformations-cubic-ap-middle-root",
+        "g12-ch3-vieta-transformations-cubic-gp-middle-root"
       ],
       "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
         "scene": null
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -2056,20 +2062,22 @@
       "previewRoute": "#concept/g12-ch3-polynomial-intersections",
       "checkpointRoute": "#practice/g12-ch3-polynomial-intersections",
       "originalMcqs": [
-        "g12-ch3-polynomial-intersections-horizontal-line"
+        "g12-ch3-polynomial-intersections-horizontal-line",
+        "g12-ch3-polynomial-intersections-line-circle-tangency-radius",
+        "g12-ch3-polynomial-intersections-parabola-line-intersection-count"
       ],
       "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
         "scene": null
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -2081,6 +2089,7 @@
       },
       "sections": [
         "3.6",
+        "3.7",
         "3.8",
         "3.9"
       ],
@@ -2088,20 +2097,22 @@
       "previewRoute": "#concept/g12-ch3-higher-degree-equations",
       "checkpointRoute": "#practice/g12-ch3-higher-degree-equations",
       "originalMcqs": [
-        "g12-ch3-higher-degree-equations-descartes-bound"
+        "g12-ch3-higher-degree-equations-descartes-bound",
+        "g12-ch3-higher-degree-equations-coefficient-sum-root",
+        "g12-ch3-higher-degree-equations-odd-even-coefficient-sum"
       ],
       "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
         "scene": null
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -2122,20 +2133,22 @@
       "previewRoute": "#concept/g12-ch4-principal-inverse-branches",
       "checkpointRoute": "#practice/g12-ch4-principal-inverse-branches",
       "originalMcqs": [
-        "g12-ch4-principal-inverse-branches-folded-angle"
+        "g12-ch4-principal-inverse-branches-folded-angle",
+        "g12-ch4-principal-inverse-branches-arccos-negative-endpoint",
+        "g12-ch4-principal-inverse-branches-arctan-negative-exact"
       ],
       "interactiveScene": "inverse",
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
-        "scene": "bounded model tests"
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -2143,7 +2156,7 @@
       "chapter": 4,
       "title": {
         "en": "Inverse cosecant, secant and cotangent",
-        "ta": "நேர்மாறு கொசீகன்ட், சீகன்ட், கோடேன்ஜென்ட்"
+        "ta": "நேர்மாறு கொசீகண்ட், சீகண்ட், கோடேன்ஜென்ட்"
       },
       "sections": [
         "4.6",
@@ -2154,20 +2167,22 @@
       "previewRoute": "#concept/g12-ch4-reciprocal-trig-inverses",
       "checkpointRoute": "#practice/g12-ch4-reciprocal-trig-inverses",
       "originalMcqs": [
-        "g12-ch4-reciprocal-trig-inverses-secant-principal-angle"
+        "g12-ch4-reciprocal-trig-inverses-secant-principal-angle",
+        "g12-ch4-reciprocal-trig-inverses-csc-negative-value",
+        "g12-ch4-reciprocal-trig-inverses-cot-negative-principal"
       ],
-      "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "interactiveScene": "reciprocalTrig",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
-        "scene": null
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -2184,20 +2199,22 @@
       "previewRoute": "#concept/g12-ch4-inverse-trig-identities",
       "checkpointRoute": "#practice/g12-ch4-inverse-trig-identities",
       "originalMcqs": [
-        "g12-ch4-inverse-trig-identities-complement-endpoint"
+        "g12-ch4-inverse-trig-identities-complement-endpoint",
+        "g12-ch4-inverse-trig-identities-arctan-sum-small-product",
+        "g12-ch4-inverse-trig-identities-cos-of-arcsin"
       ],
       "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
         "scene": null
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -2214,20 +2231,22 @@
       "previewRoute": "#concept/g12-ch5-circle-tangent-normal",
       "checkpointRoute": "#practice/g12-ch5-circle-tangent-normal",
       "originalMcqs": [
-        "g12-ch5-circle-tangent-normal-vertical-tangent"
+        "g12-ch5-circle-tangent-normal-vertical-tangent",
+        "g12-ch5-circle-tangent-normal-circle-tangent-condition-c",
+        "g12-ch5-circle-tangent-normal-circle-radius-general-form"
       ],
       "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
         "scene": null
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -2245,28 +2264,30 @@
       "previewRoute": "#concept/g12-ch5-focus-and-directrix",
       "checkpointRoute": "#practice/g12-ch5-focus-and-directrix",
       "originalMcqs": [
-        "g12-ch5-focus-and-directrix-directrix-distance"
+        "g12-ch5-focus-and-directrix-directrix-distance",
+        "g12-ch5-focus-and-directrix-parabola-latus-rectum-length",
+        "g12-ch5-focus-and-directrix-parabola-tangent-condition"
       ],
       "interactiveScene": "parabola",
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
-        "scene": "bounded model tests"
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
       "id": "g12-ch5-ellipse-hyperbola-parameters",
       "chapter": 5,
       "title": {
-        "en": "Axes, parameters and tangents of conics",
-        "ta": "கூம்பு வளைவரைகளின் அச்சுகள், அளபுருக்கள், தொடுகோடுகள்"
+        "en": "Axes, tangents, normals and real-life conics",
+        "ta": "கூம்பு வளைவரைகளின் அச்சுகள், தொடுகோடுகள், செங்குத்துக்கோடுகள், பயன்பாடுகள்"
       },
       "sections": [
         "5.3",
@@ -2278,20 +2299,22 @@
       "previewRoute": "#concept/g12-ch5-ellipse-hyperbola-parameters",
       "checkpointRoute": "#practice/g12-ch5-ellipse-hyperbola-parameters",
       "originalMcqs": [
-        "g12-ch5-ellipse-hyperbola-parameters-ellipse-focal-distance"
+        "g12-ch5-ellipse-hyperbola-parameters-ellipse-focal-distance",
+        "g12-ch5-ellipse-hyperbola-parameters-hyperbola-eccentricity",
+        "g12-ch5-ellipse-hyperbola-parameters-ellipse-tangent-condition"
       ],
-      "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "interactiveScene": "conicEccentricity",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
-        "scene": null
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -2309,20 +2332,22 @@
       "previewRoute": "#concept/g12-ch6-vector-projection",
       "checkpointRoute": "#practice/g12-ch6-vector-projection",
       "originalMcqs": [
-        "g12-ch6-vector-projection-signed-component"
+        "g12-ch6-vector-projection-signed-component",
+        "g12-ch6-vector-projection-orthogonal-parameter",
+        "g12-ch6-vector-projection-scalar-projection-value"
       ],
       "interactiveScene": "projection",
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
-        "scene": "bounded model tests"
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -2342,28 +2367,30 @@
       "previewRoute": "#concept/g12-ch6-cross-and-triple-products",
       "checkpointRoute": "#practice/g12-ch6-cross-and-triple-products",
       "originalMcqs": [
-        "g12-ch6-cross-and-triple-products-coplanar-three-vectors"
+        "g12-ch6-cross-and-triple-products-coplanar-three-vectors",
+        "g12-ch6-cross-and-triple-products-parallelogram-area-cross",
+        "g12-ch6-cross-and-triple-products-tetrahedron-volume-triple"
       ],
       "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
         "scene": null
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
       "id": "g12-ch6-lines-planes-and-reflection",
       "chapter": 6,
       "title": {
-        "en": "Use a plane’s normal to intersect and reflect",
-        "ta": "தளத்தின் செங்குத்தால் சந்திப்பையும் எதிரொளிப்பையும் கண்டறிதல்"
+        "en": "Lines, skew distances, planes and reflection",
+        "ta": "கோடுகள், வெட்டாக்கோட்டுத் தொலைவு, தளங்கள், எதிரொளிப்பு"
       },
       "sections": [
         "6.7",
@@ -2375,20 +2402,22 @@
       "previewRoute": "#concept/g12-ch6-lines-planes-and-reflection",
       "checkpointRoute": "#practice/g12-ch6-lines-planes-and-reflection",
       "originalMcqs": [
-        "g12-ch6-lines-planes-and-reflection-line-parallel-disjoint"
+        "g12-ch6-lines-planes-and-reflection-line-parallel-disjoint",
+        "g12-ch6-lines-planes-and-reflection-parallel-planes-distance",
+        "g12-ch6-lines-planes-and-reflection-line-plane-sine-angle"
       ],
       "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
         "scene": null
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -2410,17 +2439,17 @@
         "g12-ch7-secant-to-tangent-related-rates-square"
       ],
       "interactiveScene": "secant",
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
-        "scene": "bounded model tests"
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -2437,20 +2466,22 @@
       "previewRoute": "#concept/g12-ch7-mean-value-theorem",
       "checkpointRoute": "#practice/g12-ch7-mean-value-theorem",
       "originalMcqs": [
-        "g12-ch7-mean-value-theorem-matching-slope"
+        "g12-ch7-mean-value-theorem-matching-slope",
+        "g12-ch7-mean-value-theorem-rolle-stationary-point",
+        "g12-ch7-mean-value-theorem-mvt-cubic-root"
       ],
       "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
         "scene": null
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -2468,28 +2499,30 @@
       "previewRoute": "#concept/g12-ch7-series-and-indeterminate-forms",
       "checkpointRoute": "#practice/g12-ch7-series-and-indeterminate-forms",
       "originalMcqs": [
-        "g12-ch7-series-and-indeterminate-forms-leading-term"
+        "g12-ch7-series-and-indeterminate-forms-leading-term",
+        "g12-ch7-series-and-indeterminate-forms-lhopital-exp-limit",
+        "g12-ch7-series-and-indeterminate-forms-maclaurin-cubic-coeff"
       ],
       "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
         "scene": null
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
       "id": "g12-ch7-extrema-and-curve-sketching",
       "chapter": 7,
       "title": {
-        "en": "Read shape and find extrema",
-        "ta": "வளைவரையின் வடிவத்தையும் உச்ச மதிப்புகளையும் கண்டறிதல்"
+        "en": "Extrema, asymptotes and complete curve sketching",
+        "ta": "உச்ச மதிப்புகள், தொலைத்தொடுகோடுகள், முழுமையான வளைவரை வரைதல்"
       },
       "sections": [
         "7.6",
@@ -2502,28 +2535,30 @@
       "previewRoute": "#concept/g12-ch7-extrema-and-curve-sketching",
       "checkpointRoute": "#practice/g12-ch7-extrema-and-curve-sketching",
       "originalMcqs": [
-        "g12-ch7-extrema-and-curve-sketching-closed-interval-endpoint"
+        "g12-ch7-extrema-and-curve-sketching-closed-interval-endpoint",
+        "g12-ch7-extrema-and-curve-sketching-oblique-asymptote-intercept",
+        "g12-ch7-extrema-and-curve-sketching-inflection-point-cubic"
       ],
-      "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "interactiveScene": "asymptote",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
-        "scene": null
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
       "id": "g12-ch8-differentials-and-linearization",
       "chapter": 8,
       "title": {
-        "en": "Estimate a change with a tangent",
-        "ta": "தொடுகோட்டால் மாற்றத்தைத் தோராயமாகக் காணுதல்"
+        "en": "Linearization, tangent planes and approximation error",
+        "ta": "நேரியல் தோராயம், தொடுதளம், தோராயப் பிழை"
       },
       "sections": [
         "8.2",
@@ -2533,20 +2568,22 @@
       "previewRoute": "#concept/g12-ch8-differentials-and-linearization",
       "checkpointRoute": "#practice/g12-ch8-differentials-and-linearization",
       "originalMcqs": [
-        "g12-ch8-differentials-and-linearization-square-differential"
+        "g12-ch8-differentials-and-linearization-square-differential",
+        "g12-ch8-differentials-and-linearization-linearization-error-difference",
+        "g12-ch8-differentials-and-linearization-total-differential-product"
       ],
-      "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "interactiveScene": "tangentPlane",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
-        "scene": null
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -2563,28 +2600,30 @@
       "previewRoute": "#concept/g12-ch8-two-variable-limits",
       "checkpointRoute": "#practice/g12-ch8-two-variable-limits",
       "originalMcqs": [
-        "g12-ch8-two-variable-limits-squeeze-all-paths"
+        "g12-ch8-two-variable-limits-squeeze-all-paths",
+        "g12-ch8-two-variable-limits-path-limit-slope-two",
+        "g12-ch8-two-variable-limits-continuous-polynomial-limit"
       ],
       "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
         "scene": null
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
       "id": "g12-ch8-partial-derivative-slices",
       "chapter": 8,
       "title": {
-        "en": "Freeze one input to read a partial derivative",
-        "ta": "ஓர் உள்ளீட்டை நிலைநிறுத்திப் பகுதி வகைக்கெழுவைக் காணுதல்"
+        "en": "Partial derivatives, multivariable chain rule and Euler’s theorem",
+        "ta": "பகுதி வகைக்கெழுக்கள், பலமாறிச் சங்கிலி விதி, ஆய்லர் தேற்றம்"
       },
       "sections": [
         "8.3",
@@ -2595,20 +2634,22 @@
       "previewRoute": "#concept/g12-ch8-partial-derivative-slices",
       "checkpointRoute": "#practice/g12-ch8-partial-derivative-slices",
       "originalMcqs": [
-        "g12-ch8-partial-derivative-slices-hold-y-fixed"
+        "g12-ch8-partial-derivative-slices-hold-y-fixed",
+        "g12-ch8-partial-derivative-slices-euler-homogeneous-degree",
+        "g12-ch8-partial-derivative-slices-chain-rule-single-t"
       ],
       "interactiveScene": "slice",
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
-        "scene": "bounded model tests"
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -2630,17 +2671,17 @@
         "g12-ch9-rectangles-to-integral-linear-bound-difference"
       ],
       "interactiveScene": "riemann",
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
-        "scene": "bounded model tests"
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -2659,28 +2700,30 @@
       "previewRoute": "#concept/g12-ch9-signed-area-and-definite-integral",
       "checkpointRoute": "#practice/g12-ch9-signed-area-and-definite-integral",
       "originalMcqs": [
-        "g12-ch9-signed-area-and-definite-integral-zero-integral-positive-area"
+        "g12-ch9-signed-area-and-definite-integral-zero-integral-positive-area",
+        "g12-ch9-signed-area-and-definite-integral-odd-function-symmetric-integral",
+        "g12-ch9-signed-area-and-definite-integral-ftc-quadratic-signed"
       ],
       "interactiveScene": "signedArea",
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
-        "scene": "bounded model tests"
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
       "id": "g12-ch9-improper-reduction-gamma-integrals",
       "chapter": 9,
       "title": {
-        "en": "Reduce an integral or explain why it diverges",
-        "ta": "தொகையை எளிமையாக்குதல் அல்லது அது விரிவதற்கான காரணத்தைக் காணுதல்"
+        "en": "Reduction recurrences, gamma integrals and convergence",
+        "ta": "குறைப்புச் சூத்திரங்கள், காமா தொகைகள், ஒருங்கல் நிபந்தனைகள்"
       },
       "sections": [
         "9.4",
@@ -2692,28 +2735,30 @@
       "previewRoute": "#concept/g12-ch9-improper-reduction-gamma-integrals",
       "checkpointRoute": "#practice/g12-ch9-improper-reduction-gamma-integrals",
       "originalMcqs": [
-        "g12-ch9-improper-reduction-gamma-integrals-gamma-recurrence"
+        "g12-ch9-improper-reduction-gamma-integrals-gamma-recurrence",
+        "g12-ch9-improper-reduction-gamma-integrals-sine-reduction-i4",
+        "g12-ch9-improper-reduction-gamma-integrals-improper-p-integral-value"
       ],
       "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
         "scene": null
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
       "id": "g12-ch9-area-between-curves-and-volume",
       "chapter": 9,
       "title": {
-        "en": "Slice a region and turn slices into volume",
-        "ta": "பகுதியைத் துண்டுகளாக்கிக் கனஅளவைப் பெறுதல்"
+        "en": "Vertical or horizontal slices for area and volume",
+        "ta": "பரப்பு மற்றும் கனஅளவுக்குச் செங்குத்து மற்றும் கிடைத் துண்டுகள்"
       },
       "sections": [
         "9.8",
@@ -2723,20 +2768,22 @@
       "previewRoute": "#concept/g12-ch9-area-between-curves-and-volume",
       "checkpointRoute": "#practice/g12-ch9-area-between-curves-and-volume",
       "originalMcqs": [
-        "g12-ch9-area-between-curves-and-volume-washers-constant-radii"
+        "g12-ch9-area-between-curves-and-volume-washers-constant-radii",
+        "g12-ch9-area-between-curves-and-volume-horizontal-slice-area",
+        "g12-ch9-area-between-curves-and-volume-y-axis-disc-volume"
       ],
       "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
         "scene": null
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -2756,28 +2803,30 @@
       "previewRoute": "#concept/g12-ch10-differential-equation-families",
       "checkpointRoute": "#practice/g12-ch10-differential-equation-families",
       "originalMcqs": [
-        "g12-ch10-differential-equation-families-select-family-member"
+        "g12-ch10-differential-equation-families-select-family-member",
+        "g12-ch10-differential-equation-families-order-and-degree-pair",
+        "g12-ch10-differential-equation-families-eliminate-one-constant"
       ],
       "interactiveScene": "ode",
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
-        "scene": "bounded model tests"
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
       "id": "g12-ch10-first-order-ode-methods",
       "chapter": 10,
       "title": {
-        "en": "Separate variables or use an integrating factor",
-        "ta": "மாறிகளைப் பிரித்தல் அல்லது தொகையீட்டுக் காரணியைப் பயன்படுத்துதல்"
+        "en": "First-order ODE methods, equilibria and applications",
+        "ta": "முதல் வரிசை வகைக்கெழுச் சமன்பாட்டு முறைகள், சமநிலைத் தீர்வுகள், பயன்பாடுகள்"
       },
       "sections": [
         "10.6",
@@ -2789,20 +2838,21 @@
       "checkpointRoute": "#practice/g12-ch10-first-order-ode-methods",
       "originalMcqs": [
         "g12-ch10-first-order-ode-methods-constant-solution",
-        "g12-ch10-first-order-ode-methods-integrating-factor-exponent"
+        "g12-ch10-first-order-ode-methods-integrating-factor-exponent",
+        "g12-ch10-first-order-ode-methods-newton-cooling-equilibrium"
       ],
-      "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "interactiveScene": "cooling",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
-        "scene": null
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -2820,28 +2870,30 @@
       "previewRoute": "#concept/g12-ch11-random-variables-and-mass",
       "checkpointRoute": "#practice/g12-ch11-random-variables-and-mass",
       "originalMcqs": [
-        "g12-ch11-random-variables-and-mass-cdf-includes-endpoint"
+        "g12-ch11-random-variables-and-mass-cdf-includes-endpoint",
+        "g12-ch11-random-variables-and-mass-pmf-normalization-k",
+        "g12-ch11-random-variables-and-mass-pmf-from-cdf-jump"
       ],
       "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
         "scene": null
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
       "id": "g12-ch11-density-and-cumulative-probability",
       "chapter": 11,
       "title": {
-        "en": "Read probability as area under a density",
-        "ta": "அடர்த்திக்குக் கீழுள்ள பரப்பாக நிகழ்தகவைக் காணுதல்"
+        "en": "Density, piecewise CDF conversion and interval probability",
+        "ta": "அடர்த்தி, துண்டுவாரித் திரள் பரவல் மாற்றம், இடைவெளி நிகழ்தகவு"
       },
       "sections": [
         "11.4"
@@ -2850,20 +2902,22 @@
       "previewRoute": "#concept/g12-ch11-density-and-cumulative-probability",
       "checkpointRoute": "#practice/g12-ch11-density-and-cumulative-probability",
       "originalMcqs": [
-        "g12-ch11-density-and-cumulative-probability-point-probability"
+        "g12-ch11-density-and-cumulative-probability-point-probability",
+        "g12-ch11-density-and-cumulative-probability-pdf-normalization-constant",
+        "g12-ch11-density-and-cumulative-probability-cdf-piecewise-continuity"
       ],
       "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
         "scene": null
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
@@ -2880,28 +2934,30 @@
       "previewRoute": "#concept/g12-ch11-expectation-and-variance",
       "checkpointRoute": "#practice/g12-ch11-expectation-and-variance",
       "originalMcqs": [
-        "g12-ch11-expectation-and-variance-affine-variance"
+        "g12-ch11-expectation-and-variance-affine-variance",
+        "g12-ch11-expectation-and-variance-discrete-expected-value",
+        "g12-ch11-expectation-and-variance-variance-from-moments"
       ],
       "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
         "scene": null
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
       "id": "g12-ch11-bernoulli-and-binomial",
       "chapter": 11,
       "title": {
-        "en": "From one Bernoulli trial to a count of successes",
-        "ta": "ஒரு பெர்னூலி முயற்சியிலிருந்து வெற்றிகளின் எண்ணிக்கைக்கு"
+        "en": "Bernoulli trials, binomial distribution and observed frequencies",
+        "ta": "பெர்னூலி முயற்சிகள், ஈருறுப்புப் பரவல், உற்றுநோக்கிய நிகழ்வெண்கள்"
       },
       "sections": [
         "11.6"
@@ -2910,28 +2966,30 @@
       "previewRoute": "#concept/g12-ch11-bernoulli-and-binomial",
       "checkpointRoute": "#practice/g12-ch11-bernoulli-and-binomial",
       "originalMcqs": [
-        "g12-ch11-bernoulli-and-binomial-two-successful-trials"
+        "g12-ch11-bernoulli-and-binomial-two-successful-trials",
+        "g12-ch11-bernoulli-and-binomial-binomial-mean-variance-ratio",
+        "g12-ch11-bernoulli-and-binomial-binomial-at-least-one"
       ],
       "interactiveScene": "binomial",
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
-        "scene": "bounded model tests"
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
       "id": "g12-ch12-binary-operations-and-modular-arithmetic",
       "chapter": 12,
       "title": {
-        "en": "Test a binary operation one property at a time",
-        "ta": "ஈருறுப்புச் செயலியின் பண்புகளை ஒவ்வொன்றாகச் சோதித்தல்"
+        "en": "Binary operations, Cayley tables and Boolean matrices",
+        "ta": "ஈருறுப்புச் செயலிகள், செயல் அட்டவணைகள், பூலியன் அணிகள்"
       },
       "sections": [
         "12.2"
@@ -2940,28 +2998,30 @@
       "previewRoute": "#concept/g12-ch12-binary-operations-and-modular-arithmetic",
       "checkpointRoute": "#practice/g12-ch12-binary-operations-and-modular-arithmetic",
       "originalMcqs": [
-        "g12-ch12-binary-operations-and-modular-arithmetic-inverse-modulo-seven"
+        "g12-ch12-binary-operations-and-modular-arithmetic-inverse-modulo-seven",
+        "g12-ch12-binary-operations-and-modular-arithmetic-mod-seven-mult-inverse",
+        "g12-ch12-binary-operations-and-modular-arithmetic-cayley-identity-formula"
       ],
       "interactiveScene": null,
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
         "scene": null
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     },
     {
       "id": "g12-ch12-truth-tables-and-equivalence",
       "chapter": 12,
       "title": {
-        "en": "Read implication with a truth table",
-        "ta": "மெய்மை அட்டவணையால் உட்குறிப்பைப் புரிதல்"
+        "en": "Connectives, truth tables, equivalence and duality",
+        "ta": "தர்க்க இணைப்புகள், மெய்மை அட்டவணைகள், சமானம், இருமை"
       },
       "sections": [
         "12.3"
@@ -2971,20 +3031,330 @@
       "checkpointRoute": "#practice/g12-ch12-truth-tables-and-equivalence",
       "originalMcqs": [
         "g12-ch12-truth-tables-and-equivalence-only-false-row",
-        "g12-ch12-truth-tables-and-equivalence-count-true-rows"
+        "g12-ch12-truth-tables-and-equivalence-count-true-rows",
+        "g12-ch12-truth-tables-and-equivalence-biconditional-true-rows"
       ],
       "interactiveScene": "logic",
-      "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
-        "en": "authored",
-        "ta": "authored, token parity checked, editor review pending"
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
       },
       "math": {
-        "prose": "internal review",
-        "checkpoints": "exact checks",
-        "scene": "bounded model tests"
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
       },
-      "independentReview": "pending",
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    }
+  ],
+  "legacyConcepts": [
+    {
+      "id": "lab-0",
+      "chapter": 1,
+      "title": {
+        "en": "Rows, columns and cofactors",
+        "ta": "நிரைகள், நிரல்கள், இணைக்காரணிகள்"
+      },
+      "productionRoute": "#lab-0",
+      "checkpointRoute": "#practice/lab-0",
+      "originalMcqs": [
+        "g12-lab-0-cofactor-sign",
+        "g12-lab-0-adjoint-det-order3"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "lab-1",
+      "chapter": 1,
+      "title": {
+        "en": "Can an inverse undo a stretch?",
+        "ta": "நீட்சியை நேர்மாறு மீட்டெடுக்குமா?"
+      },
+      "productionRoute": "#lab-1",
+      "checkpointRoute": "#practice/lab-1",
+      "originalMcqs": [
+        "g12-lab-1-singular-threshold",
+        "g12-lab-1-inverse-determinant"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "lab-2",
+      "chapter": 1,
+      "title": {
+        "en": "Order of multiplication",
+        "ta": "அணிப் பெருக்கலின் வரிசை"
+      },
+      "productionRoute": "#lab-2",
+      "checkpointRoute": "#practice/lab-2",
+      "originalMcqs": [
+        "g12-lab-2-inverse-of-product-det",
+        "g12-lab-2-diagonal-product-entry"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "lab-3",
+      "chapter": 1,
+      "title": {
+        "en": "Turn a point or its axes",
+        "ta": "புள்ளியைச் சுழற்றுவதா, அச்சுகளைச் சுழற்றுவதா?"
+      },
+      "productionRoute": "#lab-3",
+      "checkpointRoute": "#practice/lab-3",
+      "originalMcqs": [
+        "g12-lab-3-orthogonal-det-square",
+        "g12-lab-3-rotation-matrix-trace"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "lab-4",
+      "chapter": 1,
+      "title": {
+        "en": "Encode and recover two letters",
+        "ta": "இரு எழுத்துகளைக் குறியாக்கி மீட்டல்"
+      },
+      "productionRoute": "#lab-4",
+      "checkpointRoute": "#practice/lab-4",
+      "originalMcqs": [
+        "g12-lab-4-cipher-decode-det",
+        "g12-lab-4-cipher-recover-x"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "lab-5",
+      "chapter": 1,
+      "title": {
+        "en": "Elementary row operations",
+        "ta": "தொடக்கநிலை நிரைச் செயலிகள்"
+      },
+      "productionRoute": "#lab-5",
+      "checkpointRoute": "#practice/lab-5",
+      "originalMcqs": [
+        "g12-lab-5-row-op-det-invariance",
+        "g12-lab-5-row-scale-factor"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "lab-6",
+      "chapter": 1,
+      "title": {
+        "en": "Count independent rows",
+        "ta": "சார்பற்ற நிரைகளை எண்ணுதல்"
+      },
+      "productionRoute": "#lab-6",
+      "checkpointRoute": "#practice/lab-6",
+      "originalMcqs": [
+        "g12-lab-6-echelon-rank-count",
+        "g12-lab-6-proportional-rows-rank"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "lab-7",
+      "chapter": 1,
+      "title": {
+        "en": "One, none or infinitely many? (Linear systems)",
+        "ta": "ஒரு தீர்வா, தீர்வில்லையா, எண்ணற்ற தீர்வுகளா?"
+      },
+      "productionRoute": "#lab-7",
+      "checkpointRoute": "#practice/lab-7",
+      "originalMcqs": [
+        "g12-lab-7-cramer-solve-x",
+        "g12-lab-7-rouche-capelli-inconsistent",
+        "g12-lab-7-free-parameters-count"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "lab-8",
+      "chapter": 1,
+      "title": {
+        "en": "When a parameter changes the rank",
+        "ta": "அளபுரு மாறும்போது தரம்"
+      },
+      "productionRoute": "#lab-8",
+      "checkpointRoute": "#practice/lab-8",
+      "originalMcqs": [
+        "g12-lab-8-homogeneous-nontrivial-k",
+        "g12-lab-8-parameter-consistent-b"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "lab-9",
+      "chapter": 1,
+      "title": {
+        "en": "Read matrix notation",
+        "ta": "அணிக் குறியீடுகளைப் படித்தல்"
+      },
+      "productionRoute": "#lab-9",
+      "checkpointRoute": "#practice/lab-9",
+      "originalMcqs": [
+        "g12-lab-9-entry-index-read",
+        "g12-lab-9-transpose-entry-swap"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "complex-lab-0",
+      "chapter": 2,
+      "title": {
+        "en": "Powers of i and 90° rotations",
+        "ta": "i-ன் அடுக்குகளும் 90° சுழற்சியும்"
+      },
+      "productionRoute": "#complex-lab-0",
+      "checkpointRoute": "#practice/complex-lab-0",
+      "originalMcqs": [
+        "g12-complex-lab-0-power-of-i-mod4",
+        "g12-complex-lab-0-four-consecutive-powers"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "complex-lab-1",
+      "chapter": 2,
+      "title": {
+        "en": "Argand plane and vector addition",
+        "ta": "ஆர்கண்ட் தளமும் வெக்டர் கூட்டலும்"
+      },
+      "productionRoute": "#complex-lab-1",
+      "checkpointRoute": "#practice/complex-lab-1",
+      "originalMcqs": [
+        "g12-complex-lab-1-argand-sum-real-part",
+        "g12-complex-lab-1-argand-distance-two-points"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "complex-lab-2",
+      "chapter": 2,
+      "title": {
+        "en": "Algebraic properties and inverses",
+        "ta": "இயற்கணிதப் பண்புகளும் நேர்மாறுகளும்"
+      },
+      "productionRoute": "#complex-lab-2",
+      "checkpointRoute": "#practice/complex-lab-2",
+      "originalMcqs": [
+        "g12-complex-lab-2-reciprocal-real-part",
+        "g12-complex-lab-2-product-imaginary-part"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "complex-lab-3",
+      "chapter": 2,
+      "title": {
+        "en": "Conjugation as reflection",
+        "ta": "இணைக் கலப்பெண்ணும் பிரதிபலிப்பும்"
+      },
+      "productionRoute": "#complex-lab-3",
+      "checkpointRoute": "#practice/complex-lab-3",
+      "originalMcqs": [
+        "g12-complex-lab-3-conjugate-sum-identity",
+        "g12-complex-lab-3-conjugate-product-norm"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "complex-lab-4",
+      "chapter": 2,
+      "title": {
+        "en": "Modulus and triangle inequality",
+        "ta": "மட்டு மதிப்பும் முக்கோண சமனிலியும்"
+      },
+      "productionRoute": "#complex-lab-4",
+      "checkpointRoute": "#practice/complex-lab-4",
+      "originalMcqs": [
+        "g12-complex-lab-4-triangle-upper-bound",
+        "g12-complex-lab-4-triangle-lower-bound"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "complex-lab-5",
+      "chapter": 2,
+      "title": {
+        "en": "Geometry and locus of complex numbers",
+        "ta": "கலப்பெண்களின் வடிவியலும் நியமப்பாதையும்"
+      },
+      "productionRoute": "#complex-lab-5",
+      "checkpointRoute": "#practice/complex-lab-5",
+      "originalMcqs": [
+        "g12-complex-lab-5-circle-locus-radius",
+        "g12-complex-lab-5-perp-bisector-equation",
+        "g12-complex-lab-5-scaled-circle-radius"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "complex-lab-6",
+      "chapter": 2,
+      "title": {
+        "en": "Polar form and principal argument",
+        "ta": "துருவ வடிவமும் முதன்மை வீச்சும்"
+      },
+      "productionRoute": "#complex-lab-6",
+      "checkpointRoute": "#practice/complex-lab-6",
+      "originalMcqs": [
+        "g12-complex-lab-6-principal-arg-q2",
+        "g12-complex-lab-6-principal-arg-neg-real"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "complex-lab-7",
+      "chapter": 2,
+      "title": {
+        "en": "Multiplication as rotation and scaling",
+        "ta": "சுழற்சியும் அளவுமாற்றமும் ஆகப் பெருக்கல்"
+      },
+      "productionRoute": "#complex-lab-7",
+      "checkpointRoute": "#practice/complex-lab-7",
+      "originalMcqs": [
+        "g12-complex-lab-7-quotient-modulus",
+        "g12-complex-lab-7-quotient-argument"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "complex-lab-8",
+      "chapter": 2,
+      "title": {
+        "en": "De Moivre's theorem and nth roots on a circle",
+        "ta": "டி மாய்வர் தேற்றமும் வட்டத்தில் n-ஆம் படி மூலங்களும்"
+      },
+      "productionRoute": "#complex-lab-8",
+      "checkpointRoute": "#practice/complex-lab-8",
+      "originalMcqs": [
+        "g12-complex-lab-8-demoivre-power-value",
+        "g12-complex-lab-8-cube-roots-unity-sum",
+        "g12-complex-lab-8-nth-roots-angle-step"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
       "production": false
     }
   ]
