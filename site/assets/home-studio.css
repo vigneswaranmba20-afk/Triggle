@@ -419,3 +419,174 @@ html[lang=ta] .home-active .home-grade-label { font-size: clamp(1.25rem, 2.4vw, 
 @container (max-width: 16rem) {
   .home-active .discover-grade-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+
+/* PROJECT CLEAN V2 — Math Atlas / Launchpad.
+   Homepage only: lightweight mathematical geometry, real brand, readable bilingual controls.
+   The locked/restricted Grade 12 path and Android grade policy are unchanged. */
+body.home-active {
+  --studio-ink: var(--text-primary);
+  --studio-rule: #d5ded5;
+  --atlas-paper: #f8f8f2;
+  --atlas-ink: var(--text-primary);
+  --atlas-accent: #326c5d;
+  --studio-width: 54rem;
+  background: var(--atlas-paper);
+}
+.home-active .workspace { background: var(--atlas-paper); }
+body.home-active .appbar { background: #fff; }
+.home-active .home-wordmark b { color: var(--atlas-ink); }
+.home-active .lesson-container { width: min(92%, 50rem); }
+.home-active .discover-home-minimal { gap: clamp(1rem, 3vw, 1.6rem); }
+.home-active .discover-home-classes { position: relative; isolation: isolate; }
+.home-active .discover-home-classes::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto auto;
+  width: min(44%, 13rem);
+  height: clamp(3.5rem, 9vw, 5.75rem);
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, transparent 67.7%, #b9d4c7 68%, transparent 68.5%),
+    linear-gradient(0deg, transparent 24.7%, #b9d4c7 25%, transparent 25.5%),
+    repeating-radial-gradient(circle at 68% 75%, transparent 0 1.22rem, #b9d4c7 1.26rem 1.3rem, transparent 1.34rem 2.5rem);
+  opacity: .56;
+  mask-image: linear-gradient(90deg, transparent, #000 44%);
+}
+.home-active .discover-home-classes h1 {
+  position: relative;
+  color: var(--atlas-ink);
+  margin-bottom: clamp(.8rem, 2.2vw, 1.4rem) !important;
+  padding-block: .15rem;
+  font-size: clamp(1.55rem, 4.5vw, 2.5rem);
+}
+html[lang=ta] .home-active .discover-home-classes h1 {
+  font-size: clamp(1.25rem, 3.7vw, 2rem);
+  line-height: 1.5;
+}
+.home-active .discover-grade-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(.5rem, 2vw, 1rem);
+}
+.home-active .discover-grade-grid:has(> .discover-grade-12) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.home-active .discover-grade-grid > .discover-grade-12.g12-preview-entry { grid-column: auto; }
+.home-active .discover-grade-grid .discover-grade {
+  --atlas-card: #ecebd8;
+  --atlas-card-ink: var(--text-primary);
+  --atlas-card-border: #d4d6bf;
+  min-height: clamp(8rem, 22vw, 12rem);
+  padding: clamp(.65rem, 2.5vw, 1.35rem);
+  gap: .28rem;
+  justify-content: center;
+  background: var(--atlas-card);
+  color: var(--atlas-card-ink);
+  border: 1px solid var(--atlas-card-border);
+  border-radius: clamp(.65rem, 2vw, 1.15rem);
+  box-shadow: none;
+}
+.home-active .discover-grade-grid .discover-grade-10 {
+  --atlas-card: #f7e3cf;
+  --atlas-card-ink: var(--text-navigation);
+  --atlas-card-border: #e7cdb4;
+}
+.home-active .discover-grade-grid .discover-grade-12 {
+  --atlas-card: #dcebe4;
+  --atlas-card-ink: var(--text-correct);
+  --atlas-card-border: #c2d9ce;
+}
+.home-active .discover-grade-grid .discover-grade::after { content: none; }
+.home-active .home-atlas-number {
+  font: 400 clamp(2.35rem, 6vw, 4.5rem)/1.05 KaTeX_Main, Georgia, serif;
+  letter-spacing: -.045em;
+  color: inherit;
+  max-width: 100%;
+}
+.home-active .home-atlas-arrow {
+  position: absolute;
+  inset: .55rem .6rem auto auto;
+  font: 650 clamp(.9rem, 2.2vw, 1.3rem)/1.2 system-ui, sans-serif;
+  color: inherit;
+}
+.home-active .discover-grade-grid .discover-grade .home-grade-label,
+html[lang=ta] .home-active .discover-grade-grid .discover-grade .home-grade-label {
+  font: 700 clamp(.78rem, 1.8vw, 1.05rem)/1.5 var(--ver-font, system-ui, "Triggle Noto Sans Tamil", sans-serif);
+  color: inherit;
+  letter-spacing: 0;
+  overflow-wrap: anywhere;
+}
+.home-active .discover-grade-grid .discover-grade .home-chapter-count {
+  font: 500 clamp(.7rem, 1.5vw, .85rem)/1.5 var(--ver-font, system-ui, "Triggle Noto Sans Tamil", sans-serif);
+  color: inherit;
+  overflow-wrap: anywhere;
+}
+.home-active .home-exam-section {
+  padding: clamp(.8rem, 2.2vw, 1.25rem) 0 0;
+  border: 0;
+  border-top: 1px solid var(--studio-rule);
+  border-radius: 0;
+  background: transparent;
+  color: var(--atlas-ink);
+}
+.home-active .home-section-heading h2 {
+  color: var(--atlas-ink);
+  font-size: clamp(1.1rem, 2.8vw, 1.45rem);
+}
+.home-active .home-exam-destinations {
+  grid-template-columns: minmax(0, 1fr);
+  gap: .55rem;
+  margin-top: .75rem;
+}
+.home-active .home-exam-entry {
+  min-height: 3.25rem;
+  padding: .65rem .85rem;
+  border: 1px solid var(--studio-rule);
+  border-radius: .75rem;
+  background: #fff;
+  color: var(--atlas-ink);
+  font: 650 .95rem/1.5 var(--ver-font, system-ui, "Triggle Noto Sans Tamil", sans-serif);
+  transition: border-color .18s ease, background-color .18s ease, transform .18s ease;
+}
+.home-active .home-exam-entry-label { display: flex; align-items: center; gap: .65rem; min-width: 0; }
+.home-active .home-exam-entry-label > span:last-child { min-width: 0; overflow-wrap: anywhere; }
+.home-active .home-exam-paper-icon,
+.home-active .home-exam-arrow { display: inline-flex; flex: none; color: var(--atlas-accent); --ver-icon: 1.3rem; }
+.home-active .home-copyright {
+  justify-content: space-between;
+  align-items: center;
+  padding-top: .45rem;
+  margin-top: clamp(.35rem, 3vw, 1rem);
+  gap: .25rem 1rem;
+  color: var(--text-secondary);
+}
+.home-active .home-footer-links :is(a, button) { color: var(--text-navigation); font-size: .8rem; }
+.home-active .home-footer-links [hidden] { display: none !important; }
+@media (hover:hover) {
+  .home-active .discover-grade-grid .discover-grade:hover {
+    background: var(--atlas-card);
+    border-color: var(--atlas-card-ink);
+    box-shadow: 0 4px 14px #173c3512;
+  }
+  .home-active .home-exam-entry:hover { border-color: var(--atlas-accent); background: #f1f7f3; }
+}
+.home-active .discover-grade-grid .discover-grade:active,
+.home-active .home-exam-entry:active { transform: scale(.985); }
+@container (max-width: 16rem) {
+  .home-active .discover-grade-grid,
+  .home-active .discover-grade-grid:has(> .discover-grade-12) { grid-template-columns: minmax(0, 1fr); }
+  .home-active .home-atlas-arrow { inset: .6rem .6rem auto auto; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .home-active .discover-home-classes::before { animation: atlas-arrive .55s ease-out both; }
+}
+@keyframes atlas-arrive {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: .56; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-active .discover-home-classes::before { animation: none; }
+  .home-active .discover-grade-grid .discover-grade,
+  .home-active .home-exam-entry { transition: none; transform: none; }
+}
