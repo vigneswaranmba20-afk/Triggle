@@ -79,7 +79,7 @@ async function run(){
 
       await page.goto(base+'/index.html?class=10&browse=chapters',{waitUntil:'load'});
       const ch6Meta=await page.locator('.discover-chapter[data-chapter="g10-ch6"] .discover-chapter-meta').innerText();
-      assert.match(ch6Meta,/10 Interactive mini-lessons available/i);
+      assert.match(ch6Meta,/10 concepts/i);
 
       await page.locator('.discover-chapter[data-chapter="g10-ch6"]').click();
       assert.match(await page.locator('.hub-section-card[data-hub-section="concepts"] .hub-section-count').innerText(),/10 available/i);

@@ -451,13 +451,13 @@ async function main() {
       const chapter1=page.locator('.discover-chapter-grid [data-chapter="g9-ch1"] .discover-chapter-meta');
       const chapter2=page.locator('.discover-chapter-grid [data-chapter="g9-ch2"] .discover-chapter-meta');
       const chapter3=page.locator('.discover-chapter-grid [data-chapter="g9-ch3"] .discover-chapter-meta');
-      assert.match(await chapter1.innerText(),/7 Interactive mini-lessons available/i);
-      assert.match(await chapter2.innerText(),/8 Interactive mini-lessons available/i);
+      assert.match(await chapter1.innerText(),/7 concepts/i);
+      assert.match(await chapter2.innerText(),/8 concepts/i);
       assert.doesNotMatch(await chapter2.innerText(),/More lessons coming/i);
-      assert.match(await chapter3.innerText(),/10 Interactive mini-lessons available/i);
-      assert.match(await page.locator('#exerciseList [data-chapter-id="g9-ch2"] small').textContent(),/8 interactive concepts/);
+      assert.match(await chapter3.innerText(),/10 concepts/i);
+      assert.match(await page.locator('#exerciseList [data-chapter-id="g9-ch2"] small').textContent(),/8 concepts/);
       await page.locator('#langTa').click();
-      assert.match(await chapter2.innerText(),/8 சிறு செயல்வழிப் பாடங்கள் உள்ளன/);
+      assert.match(await chapter2.innerText(),/8 கருத்துகள்/);
       assert.match(await page.locator('#exerciseList [data-chapter-id="g9-ch2"] small').textContent(),/8 செயல்வழிக் கருத்துகள்/);
       await page.locator('.discover-chapter-grid [data-chapter="g9-ch2"]').click();
       assert.equal(await page.locator('#chapterOverview').isVisible(),true,'Real Numbers chapter has section menu');
