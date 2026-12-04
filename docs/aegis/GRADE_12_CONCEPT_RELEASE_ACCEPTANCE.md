@@ -4,6 +4,8 @@
 
 ## Implemented and verified
 
+The Grade 12 release implementation is commit `e116b1a75c10642d774ca2f6e7e915b8b7e6fefd` on `codex/project-aegis-final`. The current branch-only hosted regression was dispatched for that exact commit. It does not publish from this branch. [Candidate CI](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47373416262)
+
 - The review build shows one Concepts entry before Exercises in each chapter. Chapters 1 and 2 use the same index pattern and link directly to the existing labs from the index. Existing lab deep links stay valid.
 - The release acceptance test passed in Chromium and WebKit. It opened 12 chapter concept indexes and all 53 concept routes in each language at 390 × 844, moved the controls in all 18 visualizations, scored all 143 original MCQs in each language, and verified all 30 held textbook links. The independent checks evaluated 572 displayed original options and 162 visualization states.
 - WebKit exposed horizontal overflow from long Tamil labels in the practice selectors. The corrected controls preserve their full native option text and fit the page. All 24 chapter practice views and their topic selections passed in WebKit at 320 px and 200% text.
