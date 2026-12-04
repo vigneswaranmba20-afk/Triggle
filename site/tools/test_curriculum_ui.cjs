@@ -222,7 +222,7 @@ async function main() {
         assert.equal(new URL(page.url()).searchParams.get('browse'),'chapters');
         assert.equal(await page.locator('.discover-chapter-grid [data-chapter]').count(),8);
         assert.equal(await page.locator('#lessonCard').isVisible(),false);
-        const search=page.getByRole('searchbox',{name:'Search chapters'});
+        const search=page.getByRole('searchbox',{name:'Search chapters',exact:true});
         assert.equal(await page.locator('#discover-jump').count(),0,'Chapter cards provide direct navigation');
         await page.locator('[data-switch-class]').focus();
         await page.keyboard.press('Tab');
@@ -518,9 +518,12 @@ async function main() {
       await page.locator('#homeBtn').click();
       assert.equal(await page.locator('#discover-search').count(),0,'Home must not have an extra search panel');
       await page.locator('.discover-grade-grid [data-grade="9"]').click();
-      await page.locator('#discover-search').fill('கண மொழி');
+      await page.locator('#langTa').click();
+      const search=page.getByRole('searchbox',{name:'அத்தியாயங்களைத் தேடுக',exact:true});
+      await search.fill('கண மொழி');
       assert.equal(await page.locator('.discover-chapter-grid [data-chapter="g9-ch1"]:visible').count(),1,
         'Chapter search remains accessible inside the Class 9 directory');
+      assert.equal(await page.locator('[data-filter-status]').textContent(),'1 அத்தியாயங்கள் பொருந்துகின்றன');
       await page.locator('.discover-chapter-grid [data-chapter="g9-ch1"]').click();
       assert.equal(new URL(page.url()).searchParams.get('chapter'),'g9-ch1');
       assert.equal(await page.locator('.hub-section-card').count(),4);
