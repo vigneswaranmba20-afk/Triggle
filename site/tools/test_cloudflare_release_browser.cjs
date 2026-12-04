@@ -152,7 +152,9 @@ async function checkMigration(browser, local) {
     const examQuestion = page.locator('[data-question-id="tn-dge-g12-2026-mar-maths-q32"]');
     await examQuestion.waitFor();
     assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
-    assert.match(await examQuestion.locator('a[target="_blank"]').getAttribute('href'), /^https:\/\//);
+    assert.equal(await examQuestion.locator('a[target="_blank"]').getAttribute('href'),
+      './pdfs/tn-g12-2026-mar-maths.pdf#page=8',
+      'The migrated reader must open the Maths extract at Q32, not the all-subject source page');
     assert.match(await examQuestion.locator('a').first().getAttribute('href'), /g12-preview\/\?lang=ta#g12-ch3-ex3\.5-q6$/);
     await page.waitForFunction(async key => {
       const saved = await caches.open(key);
