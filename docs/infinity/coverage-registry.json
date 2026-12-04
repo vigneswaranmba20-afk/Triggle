@@ -1,0 +1,3361 @@
+{
+  "edition": 2025,
+  "editionLimitation": "Reconciled against verified 2025 TN SCERT Grade 12 textbooks. 2026-27 print-edition parity cannot be certified without official 2026-27 publisher imprints.",
+  "editionManifest": "docs/reference-library/2025-user-textbook-manifest.json",
+  "subsections": "docs/infinity/sections-2025.json",
+  "exerciseEvidence": "docs/curriculum/grade-12/completion-ledger.json",
+  "countingUnit": "A textbook top-level section. All named 2025 subsection gaps are closed in review; human editorial sign-off and 2026-27 print comparison remain pending.",
+  "sections": [
+    {
+      "id": "g12-section-1.1",
+      "section": "1.1",
+      "chapter": 1,
+      "title": "Introduction",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 9,
+        "ta": 9
+      },
+      "sourcePrinted": {
+        "en": 1,
+        "ta": 1
+      },
+      "conceptIds": [],
+      "productionRoutes": [],
+      "status": "introductory_context",
+      "subsectionCompleteness": "introductory_context"
+    },
+    {
+      "id": "g12-section-1.2",
+      "section": "1.2",
+      "chapter": 1,
+      "title": "Inverse of a Non-Singular Square Matrix",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 10,
+        "ta": 10
+      },
+      "sourcePrinted": {
+        "en": 2,
+        "ta": 2
+      },
+      "conceptIds": [
+        "g12-ch1-determinant-area"
+      ],
+      "productionRoutes": [
+        "#lab-0",
+        "#lab-1",
+        "#lab-2",
+        "#lab-3",
+        "#lab-4"
+      ],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-1.3",
+      "section": "1.3",
+      "chapter": 1,
+      "title": "Elementary Transformations of a Matrix",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 24,
+        "ta": 25
+      },
+      "sourcePrinted": {
+        "en": 16,
+        "ta": 17
+      },
+      "conceptIds": [],
+      "productionRoutes": [
+        "#lab-5",
+        "#lab-6",
+        "#workshop/5",
+        "#workshop/6"
+      ],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-1.4",
+      "section": "1.4",
+      "chapter": 1,
+      "title": "Applications of Matrices: Solving System of Linear Equations",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 35,
+        "ta": 38
+      },
+      "sourcePrinted": {
+        "en": 27,
+        "ta": 30
+      },
+      "conceptIds": [],
+      "productionRoutes": [
+        "#workshop/7"
+      ],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-1.5",
+      "section": "1.5",
+      "chapter": 1,
+      "title": "Applications of Matrices: Consistency of system of linear equations by rank method",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 46,
+        "ta": 49
+      },
+      "sourcePrinted": {
+        "en": 38,
+        "ta": 41
+      },
+      "conceptIds": [],
+      "productionRoutes": [
+        "#lab-7",
+        "#lab-8",
+        "#lab-9",
+        "#workshop/8"
+      ],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-2.1",
+      "section": "2.1",
+      "chapter": 2,
+      "title": "Introduction to Complex Numbers",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 60,
+        "ta": 66
+      },
+      "sourcePrinted": {
+        "en": 52,
+        "ta": 58
+      },
+      "conceptIds": [],
+      "productionRoutes": [
+        "#complex-lab-0"
+      ],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-2.2",
+      "section": "2.2",
+      "chapter": 2,
+      "title": "Complex Numbers",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 62,
+        "ta": 68
+      },
+      "sourcePrinted": {
+        "en": 54,
+        "ta": 60
+      },
+      "conceptIds": [],
+      "productionRoutes": [
+        "#complex-lab-1"
+      ],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-2.3",
+      "section": "2.3",
+      "chapter": 2,
+      "title": "Basic Algebraic Properties of Complex Numbers",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 66,
+        "ta": 72
+      },
+      "sourcePrinted": {
+        "en": 58,
+        "ta": 64
+      },
+      "conceptIds": [],
+      "productionRoutes": [
+        "#complex-lab-2"
+      ],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-2.4",
+      "section": "2.4",
+      "chapter": 2,
+      "title": "Conjugate of a Complex Number",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 68,
+        "ta": 74
+      },
+      "sourcePrinted": {
+        "en": 60,
+        "ta": 66
+      },
+      "conceptIds": [],
+      "productionRoutes": [
+        "#complex-lab-3"
+      ],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-2.5",
+      "section": "2.5",
+      "chapter": 2,
+      "title": "Modulus of a Complex Number",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 74,
+        "ta": 80
+      },
+      "sourcePrinted": {
+        "en": 66,
+        "ta": 72
+      },
+      "conceptIds": [],
+      "productionRoutes": [
+        "#complex-lab-4"
+      ],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-2.6",
+      "section": "2.6",
+      "chapter": 2,
+      "title": "Geometry and Locus of Complex Numbers",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 81,
+        "ta": 87
+      },
+      "sourcePrinted": {
+        "en": 73,
+        "ta": 79
+      },
+      "conceptIds": [],
+      "productionRoutes": [
+        "#complex-lab-5"
+      ],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-2.7",
+      "section": "2.7",
+      "chapter": 2,
+      "title": "Polar and Euler form of a Complex Number",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 83,
+        "ta": 89
+      },
+      "sourcePrinted": {
+        "en": 75,
+        "ta": 81
+      },
+      "conceptIds": [
+        "g12-ch2-complex-rotation"
+      ],
+      "productionRoutes": [
+        "#complex-lab-6",
+        "#complex-lab-7"
+      ],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-2.8",
+      "section": "2.8",
+      "chapter": 2,
+      "title": "De Moivre’s Theorem and its Applications",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 91,
+        "ta": 97
+      },
+      "sourcePrinted": {
+        "en": 83,
+        "ta": 89
+      },
+      "conceptIds": [],
+      "productionRoutes": [
+        "#complex-lab-8"
+      ],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-3.1",
+      "section": "3.1",
+      "chapter": 3,
+      "title": "Introduction",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 105,
+        "ta": 111
+      },
+      "sourcePrinted": {
+        "en": 97,
+        "ta": 103
+      },
+      "conceptIds": [],
+      "productionRoutes": [],
+      "status": "introductory_context",
+      "subsectionCompleteness": "introductory_context"
+    },
+    {
+      "id": "g12-section-3.2",
+      "section": "3.2",
+      "chapter": 3,
+      "title": "Basics of Polynomial Equations",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 107,
+        "ta": 113
+      },
+      "sourcePrinted": {
+        "en": 99,
+        "ta": 105
+      },
+      "conceptIds": [
+        "g12-ch3-polynomial-roots"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-3.3",
+      "section": "3.3",
+      "chapter": 3,
+      "title": "Vieta’s Formulae and Formation of Polynomial Equations",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 108,
+        "ta": 115
+      },
+      "sourcePrinted": {
+        "en": 100,
+        "ta": 107
+      },
+      "conceptIds": [
+        "g12-ch3-vieta-transformations"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-3.4",
+      "section": "3.4",
+      "chapter": 3,
+      "title": "Nature of Roots and Nature of Coefficients of Polynomial Equations",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 115,
+        "ta": 123
+      },
+      "sourcePrinted": {
+        "en": 107,
+        "ta": 115
+      },
+      "conceptIds": [
+        "g12-ch3-polynomial-roots"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-3.5",
+      "section": "3.5",
+      "chapter": 3,
+      "title": "Applications of Polynomial Equation in Geometry",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 119,
+        "ta": 129
+      },
+      "sourcePrinted": {
+        "en": 111,
+        "ta": 121
+      },
+      "conceptIds": [
+        "g12-ch3-polynomial-intersections"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-3.6",
+      "section": "3.6",
+      "chapter": 3,
+      "title": "Roots of Higher Degree Polynomial Equations",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 120,
+        "ta": 130
+      },
+      "sourcePrinted": {
+        "en": 112,
+        "ta": 122
+      },
+      "conceptIds": [
+        "g12-ch3-higher-degree-equations"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-3.7",
+      "section": "3.7",
+      "chapter": 3,
+      "title": "Polynomials with Additional Information",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 121,
+        "ta": 131
+      },
+      "sourcePrinted": {
+        "en": 113,
+        "ta": 123
+      },
+      "conceptIds": [
+        "g12-ch3-vieta-transformations",
+        "g12-ch3-higher-degree-equations"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-3.8",
+      "section": "3.8",
+      "chapter": 3,
+      "title": "Polynomial Equations with no additional information",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 126,
+        "ta": 137
+      },
+      "sourcePrinted": {
+        "en": 118,
+        "ta": 129
+      },
+      "conceptIds": [
+        "g12-ch3-higher-degree-equations"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-3.9",
+      "section": "3.9",
+      "chapter": 3,
+      "title": "Descartes Rule",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 132,
+        "ta": 143
+      },
+      "sourcePrinted": {
+        "en": 124,
+        "ta": 135
+      },
+      "conceptIds": [
+        "g12-ch3-higher-degree-equations"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-4.1",
+      "section": "4.1",
+      "chapter": 4,
+      "title": "Introduction",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 137,
+        "ta": 150
+      },
+      "sourcePrinted": {
+        "en": 129,
+        "ta": 142
+      },
+      "conceptIds": [],
+      "productionRoutes": [],
+      "status": "introductory_context",
+      "subsectionCompleteness": "introductory_context"
+    },
+    {
+      "id": "g12-section-4.2",
+      "section": "4.2",
+      "chapter": 4,
+      "title": "Some Fundamental Concepts",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 138,
+        "ta": 151
+      },
+      "sourcePrinted": {
+        "en": 130,
+        "ta": 143
+      },
+      "conceptIds": [
+        "g12-ch4-principal-inverse-branches"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-4.3",
+      "section": "4.3",
+      "chapter": 4,
+      "title": "Sine Function and Inverse Sine Function",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 141,
+        "ta": 154
+      },
+      "sourcePrinted": {
+        "en": 133,
+        "ta": 146
+      },
+      "conceptIds": [
+        "g12-ch4-principal-inverse-branches"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-4.4",
+      "section": "4.4",
+      "chapter": 4,
+      "title": "The Cosine Function and Inverse Cosine Function",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 146,
+        "ta": 160
+      },
+      "sourcePrinted": {
+        "en": 138,
+        "ta": 152
+      },
+      "conceptIds": [
+        "g12-ch4-principal-inverse-branches"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-4.5",
+      "section": "4.5",
+      "chapter": 4,
+      "title": "The Tangent Function and the Inverse Tangent Function",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 151,
+        "ta": 165
+      },
+      "sourcePrinted": {
+        "en": 143,
+        "ta": 157
+      },
+      "conceptIds": [
+        "g12-ch4-principal-inverse-branches"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-4.6",
+      "section": "4.6",
+      "chapter": 4,
+      "title": "The Cosecant Function and the Inverse Cosecant Function",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 156,
+        "ta": 171
+      },
+      "sourcePrinted": {
+        "en": 148,
+        "ta": 163
+      },
+      "conceptIds": [
+        "g12-ch4-reciprocal-trig-inverses"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-4.7",
+      "section": "4.7",
+      "chapter": 4,
+      "title": "The Secant Function and Inverse Secant Function",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 157,
+        "ta": 173
+      },
+      "sourcePrinted": {
+        "en": 149,
+        "ta": 165
+      },
+      "conceptIds": [
+        "g12-ch4-reciprocal-trig-inverses"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-4.8",
+      "section": "4.8",
+      "chapter": 4,
+      "title": "The Cotangent Function and the Inverse Cotangent Function",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 159,
+        "ta": 175
+      },
+      "sourcePrinted": {
+        "en": 151,
+        "ta": 167
+      },
+      "conceptIds": [
+        "g12-ch4-reciprocal-trig-inverses"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-4.9",
+      "section": "4.9",
+      "chapter": 4,
+      "title": "Principal Value of Inverse Trigonometric Functions",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 161,
+        "ta": 176
+      },
+      "sourcePrinted": {
+        "en": 153,
+        "ta": 168
+      },
+      "conceptIds": [
+        "g12-ch4-principal-inverse-branches"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-4.10",
+      "section": "4.10",
+      "chapter": 4,
+      "title": "Properties of Inverse Trigonometric Functions",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 163,
+        "ta": 179
+      },
+      "sourcePrinted": {
+        "en": 155,
+        "ta": 171
+      },
+      "conceptIds": [
+        "g12-ch4-inverse-trig-identities"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-5.1",
+      "section": "5.1",
+      "chapter": 5,
+      "title": "Introduction",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 180,
+        "ta": 197
+      },
+      "sourcePrinted": {
+        "en": 172,
+        "ta": 189
+      },
+      "conceptIds": [],
+      "productionRoutes": [],
+      "status": "introductory_context",
+      "subsectionCompleteness": "introductory_context"
+    },
+    {
+      "id": "g12-section-5.2",
+      "section": "5.2",
+      "chapter": 5,
+      "title": "Circle",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 181,
+        "ta": 198
+      },
+      "sourcePrinted": {
+        "en": 173,
+        "ta": 190
+      },
+      "conceptIds": [
+        "g12-ch5-circle-tangent-normal"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-5.3",
+      "section": "5.3",
+      "chapter": 5,
+      "title": "Conics",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 190,
+        "ta": 208
+      },
+      "sourcePrinted": {
+        "en": 182,
+        "ta": 200
+      },
+      "conceptIds": [
+        "g12-ch5-focus-and-directrix",
+        "g12-ch5-ellipse-hyperbola-parameters"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-5.4",
+      "section": "5.4",
+      "chapter": 5,
+      "title": "Conic Sections",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 205,
+        "ta": 223
+      },
+      "sourcePrinted": {
+        "en": 197,
+        "ta": 215
+      },
+      "conceptIds": [
+        "g12-ch5-focus-and-directrix"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-5.5",
+      "section": "5.5",
+      "chapter": 5,
+      "title": "Parametric form of Conics",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 207,
+        "ta": 225
+      },
+      "sourcePrinted": {
+        "en": 199,
+        "ta": 217
+      },
+      "conceptIds": [
+        "g12-ch5-ellipse-hyperbola-parameters"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-5.6",
+      "section": "5.6",
+      "chapter": 5,
+      "title": "Tangents and Normals to Conics",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 209,
+        "ta": 228
+      },
+      "sourcePrinted": {
+        "en": 201,
+        "ta": 220
+      },
+      "conceptIds": [
+        "g12-ch5-ellipse-hyperbola-parameters"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-5.7",
+      "section": "5.7",
+      "chapter": 5,
+      "title": "Real life Applications of Conics",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 215,
+        "ta": 233
+      },
+      "sourcePrinted": {
+        "en": 207,
+        "ta": 225
+      },
+      "conceptIds": [
+        "g12-ch5-ellipse-hyperbola-parameters"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-6.1",
+      "section": "6.1",
+      "chapter": 6,
+      "title": "Introduction",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 229,
+        "ta": 249
+      },
+      "sourcePrinted": {
+        "en": 221,
+        "ta": 241
+      },
+      "conceptIds": [],
+      "productionRoutes": [],
+      "status": "introductory_context",
+      "subsectionCompleteness": "introductory_context"
+    },
+    {
+      "id": "g12-section-6.2",
+      "section": "6.2",
+      "chapter": 6,
+      "title": "Geometric Introduction to Vectors",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 230,
+        "ta": 250
+      },
+      "sourcePrinted": {
+        "en": 222,
+        "ta": 242
+      },
+      "conceptIds": [
+        "g12-ch6-vector-projection"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-6.3",
+      "section": "6.3",
+      "chapter": 6,
+      "title": "Scalar Product and Vector Product",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 232,
+        "ta": 252
+      },
+      "sourcePrinted": {
+        "en": 224,
+        "ta": 244
+      },
+      "conceptIds": [
+        "g12-ch6-vector-projection",
+        "g12-ch6-cross-and-triple-products"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-6.4",
+      "section": "6.4",
+      "chapter": 6,
+      "title": "Scalar triple product",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 239,
+        "ta": 260
+      },
+      "sourcePrinted": {
+        "en": 231,
+        "ta": 252
+      },
+      "conceptIds": [
+        "g12-ch6-cross-and-triple-products"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-6.5",
+      "section": "6.5",
+      "chapter": 6,
+      "title": "Vector triple product",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 246,
+        "ta": 267
+      },
+      "sourcePrinted": {
+        "en": 238,
+        "ta": 259
+      },
+      "conceptIds": [
+        "g12-ch6-cross-and-triple-products"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-6.6",
+      "section": "6.6",
+      "chapter": 6,
+      "title": "Jacobi’s Identity and Lagrange’s Identity",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 247,
+        "ta": 269
+      },
+      "sourcePrinted": {
+        "en": 239,
+        "ta": 261
+      },
+      "conceptIds": [
+        "g12-ch6-cross-and-triple-products"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-6.7",
+      "section": "6.7",
+      "chapter": 6,
+      "title": "Application of Vectors to 3-Dimensional Geometry",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 250,
+        "ta": 272
+      },
+      "sourcePrinted": {
+        "en": 242,
+        "ta": 264
+      },
+      "conceptIds": [
+        "g12-ch6-lines-planes-and-reflection"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-6.8",
+      "section": "6.8",
+      "chapter": 6,
+      "title": "Different forms of Equation of a plane",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 263,
+        "ta": 287
+      },
+      "sourcePrinted": {
+        "en": 255,
+        "ta": 279
+      },
+      "conceptIds": [
+        "g12-ch6-lines-planes-and-reflection"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-6.9",
+      "section": "6.9",
+      "chapter": 6,
+      "title": "Image of a point in a plane",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 281,
+        "ta": 308
+      },
+      "sourcePrinted": {
+        "en": 273,
+        "ta": 300
+      },
+      "conceptIds": [
+        "g12-ch6-lines-planes-and-reflection"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-6.10",
+      "section": "6.10",
+      "chapter": 6,
+      "title": "Meeting point of a line and a plane",
+      "volume": 1,
+      "sourcePdf": {
+        "en": 282,
+        "ta": 309
+      },
+      "sourcePrinted": {
+        "en": 274,
+        "ta": 301
+      },
+      "conceptIds": [
+        "g12-ch6-lines-planes-and-reflection"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-7.1",
+      "section": "7.1",
+      "chapter": 7,
+      "title": "Introduction",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 5,
+        "ta": 5
+      },
+      "sourcePrinted": {
+        "en": 1,
+        "ta": 1
+      },
+      "conceptIds": [],
+      "productionRoutes": [],
+      "status": "introductory_context",
+      "subsectionCompleteness": "introductory_context"
+    },
+    {
+      "id": "g12-section-7.2",
+      "section": "7.2",
+      "chapter": 7,
+      "title": "Meaning of Derivatives",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 6,
+        "ta": 6
+      },
+      "sourcePrinted": {
+        "en": 2,
+        "ta": 2
+      },
+      "conceptIds": [
+        "g12-ch7-secant-to-tangent"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-7.3",
+      "section": "7.3",
+      "chapter": 7,
+      "title": "Mean Value Theorem",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 19,
+        "ta": 20
+      },
+      "sourcePrinted": {
+        "en": 15,
+        "ta": 16
+      },
+      "conceptIds": [
+        "g12-ch7-mean-value-theorem"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-7.4",
+      "section": "7.4",
+      "chapter": 7,
+      "title": "Series Expansions",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 26,
+        "ta": 27
+      },
+      "sourcePrinted": {
+        "en": 22,
+        "ta": 23
+      },
+      "conceptIds": [
+        "g12-ch7-series-and-indeterminate-forms"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-7.5",
+      "section": "7.5",
+      "chapter": 7,
+      "title": "Indeterminate Forms",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 29,
+        "ta": 30
+      },
+      "sourcePrinted": {
+        "en": 25,
+        "ta": 26
+      },
+      "conceptIds": [
+        "g12-ch7-series-and-indeterminate-forms"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-7.6",
+      "section": "7.6",
+      "chapter": 7,
+      "title": "Applications of First Derivative",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 36,
+        "ta": 37
+      },
+      "sourcePrinted": {
+        "en": 32,
+        "ta": 33
+      },
+      "conceptIds": [
+        "g12-ch7-extrema-and-curve-sketching"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-7.7",
+      "section": "7.7",
+      "chapter": 7,
+      "title": "Applications of Second Derivative",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 44,
+        "ta": 45
+      },
+      "sourcePrinted": {
+        "en": 40,
+        "ta": 41
+      },
+      "conceptIds": [
+        "g12-ch7-extrema-and-curve-sketching"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-7.8",
+      "section": "7.8",
+      "chapter": 7,
+      "title": "Applications in Optimization",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 48,
+        "ta": 50
+      },
+      "sourcePrinted": {
+        "en": 44,
+        "ta": 46
+      },
+      "conceptIds": [
+        "g12-ch7-extrema-and-curve-sketching"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-7.9",
+      "section": "7.9",
+      "chapter": 7,
+      "title": "Symmetry and Asymptotes",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 51,
+        "ta": 54
+      },
+      "sourcePrinted": {
+        "en": 47,
+        "ta": 50
+      },
+      "conceptIds": [
+        "g12-ch7-extrema-and-curve-sketching"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-7.10",
+      "section": "7.10",
+      "chapter": 7,
+      "title": "Sketching of Curves",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 54,
+        "ta": 56
+      },
+      "sourcePrinted": {
+        "en": 50,
+        "ta": 52
+      },
+      "conceptIds": [
+        "g12-ch7-extrema-and-curve-sketching"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-8.1",
+      "section": "8.1",
+      "chapter": 8,
+      "title": "Introduction",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 62,
+        "ta": 65
+      },
+      "sourcePrinted": {
+        "en": 58,
+        "ta": 61
+      },
+      "conceptIds": [],
+      "productionRoutes": [],
+      "status": "introductory_context",
+      "subsectionCompleteness": "introductory_context"
+    },
+    {
+      "id": "g12-section-8.2",
+      "section": "8.2",
+      "chapter": 8,
+      "title": "Linear Approximation and Differentials",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 64,
+        "ta": 67
+      },
+      "sourcePrinted": {
+        "en": 60,
+        "ta": 63
+      },
+      "conceptIds": [
+        "g12-ch8-differentials-and-linearization"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-8.3",
+      "section": "8.3",
+      "chapter": 8,
+      "title": "Functions of Several Variables",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 72,
+        "ta": 75
+      },
+      "sourcePrinted": {
+        "en": 68,
+        "ta": 71
+      },
+      "conceptIds": [
+        "g12-ch8-partial-derivative-slices"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-8.4",
+      "section": "8.4",
+      "chapter": 8,
+      "title": "Limit and Continuity of Functions of Two Variables",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 74,
+        "ta": 78
+      },
+      "sourcePrinted": {
+        "en": 70,
+        "ta": 74
+      },
+      "conceptIds": [
+        "g12-ch8-two-variable-limits"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-8.5",
+      "section": "8.5",
+      "chapter": 8,
+      "title": "Partial Derivatives",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 78,
+        "ta": 81
+      },
+      "sourcePrinted": {
+        "en": 74,
+        "ta": 77
+      },
+      "conceptIds": [
+        "g12-ch8-partial-derivative-slices"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-8.6",
+      "section": "8.6",
+      "chapter": 8,
+      "title": "Linear Approximation and Differential of a Function of Several Variables",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 84,
+        "ta": 87
+      },
+      "sourcePrinted": {
+        "en": 80,
+        "ta": 83
+      },
+      "conceptIds": [
+        "g12-ch8-differentials-and-linearization",
+        "g12-ch8-partial-derivative-slices"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-9.1",
+      "section": "9.1",
+      "chapter": 9,
+      "title": "Introduction",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 94,
+        "ta": 98
+      },
+      "sourcePrinted": {
+        "en": 90,
+        "ta": 94
+      },
+      "conceptIds": [],
+      "productionRoutes": [],
+      "status": "introductory_context",
+      "subsectionCompleteness": "introductory_context"
+    },
+    {
+      "id": "g12-section-9.2",
+      "section": "9.2",
+      "chapter": 9,
+      "title": "Definite Integral as the Limit of a Sum",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 96,
+        "ta": 100
+      },
+      "sourcePrinted": {
+        "en": 92,
+        "ta": 96
+      },
+      "conceptIds": [
+        "g12-ch9-rectangles-to-integral",
+        "g12-ch9-signed-area-and-definite-integral"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-9.3",
+      "section": "9.3",
+      "chapter": 9,
+      "title": "Fundamental Theorems of Integral Calculus and their Applications",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 102,
+        "ta": 106
+      },
+      "sourcePrinted": {
+        "en": 98,
+        "ta": 102
+      },
+      "conceptIds": [
+        "g12-ch9-signed-area-and-definite-integral"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-9.4",
+      "section": "9.4",
+      "chapter": 9,
+      "title": "Bernoulli’s Formula",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 117,
+        "ta": 122
+      },
+      "sourcePrinted": {
+        "en": 113,
+        "ta": 118
+      },
+      "conceptIds": [
+        "g12-ch9-improper-reduction-gamma-integrals"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-9.5",
+      "section": "9.5",
+      "chapter": 9,
+      "title": "Improper Integrals",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 119,
+        "ta": 124
+      },
+      "sourcePrinted": {
+        "en": 115,
+        "ta": 120
+      },
+      "conceptIds": [
+        "g12-ch9-improper-reduction-gamma-integrals"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-9.6",
+      "section": "9.6",
+      "chapter": 9,
+      "title": "Reduction Formulae",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 121,
+        "ta": 126
+      },
+      "sourcePrinted": {
+        "en": 117,
+        "ta": 122
+      },
+      "conceptIds": [
+        "g12-ch9-improper-reduction-gamma-integrals"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-9.7",
+      "section": "9.7",
+      "chapter": 9,
+      "title": "Gamma Integral",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 124,
+        "ta": 129
+      },
+      "sourcePrinted": {
+        "en": 120,
+        "ta": 125
+      },
+      "conceptIds": [
+        "g12-ch9-improper-reduction-gamma-integrals"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-9.8",
+      "section": "9.8",
+      "chapter": 9,
+      "title": "Evaluation of Bounded Plane Area by Integration",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 126,
+        "ta": 131
+      },
+      "sourcePrinted": {
+        "en": 122,
+        "ta": 127
+      },
+      "conceptIds": [
+        "g12-ch9-signed-area-and-definite-integral",
+        "g12-ch9-area-between-curves-and-volume"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-9.9",
+      "section": "9.9",
+      "chapter": 9,
+      "title": "Volume of a Solid obtained by Revolving Area about an Axis",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 139,
+        "ta": 145
+      },
+      "sourcePrinted": {
+        "en": 135,
+        "ta": 141
+      },
+      "conceptIds": [
+        "g12-ch9-area-between-curves-and-volume"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-10.1",
+      "section": "10.1",
+      "chapter": 10,
+      "title": "Introduction",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 148,
+        "ta": 155
+      },
+      "sourcePrinted": {
+        "en": 144,
+        "ta": 151
+      },
+      "conceptIds": [],
+      "productionRoutes": [],
+      "status": "introductory_context",
+      "subsectionCompleteness": "introductory_context"
+    },
+    {
+      "id": "g12-section-10.2",
+      "section": "10.2",
+      "chapter": 10,
+      "title": "Differential Equation, Order, and Degree",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 149,
+        "ta": 157
+      },
+      "sourcePrinted": {
+        "en": 145,
+        "ta": 153
+      },
+      "conceptIds": [
+        "g12-ch10-differential-equation-families"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-10.3",
+      "section": "10.3",
+      "chapter": 10,
+      "title": "Classification of Differential Equations",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 153,
+        "ta": 160
+      },
+      "sourcePrinted": {
+        "en": 149,
+        "ta": 156
+      },
+      "conceptIds": [
+        "g12-ch10-differential-equation-families"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-10.4",
+      "section": "10.4",
+      "chapter": 10,
+      "title": "Formation of Differential Equations",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 155,
+        "ta": 162
+      },
+      "sourcePrinted": {
+        "en": 151,
+        "ta": 158
+      },
+      "conceptIds": [
+        "g12-ch10-differential-equation-families"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-10.5",
+      "section": "10.5",
+      "chapter": 10,
+      "title": "Solution of Ordinary Differential Equations",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 159,
+        "ta": 167
+      },
+      "sourcePrinted": {
+        "en": 155,
+        "ta": 163
+      },
+      "conceptIds": [
+        "g12-ch10-differential-equation-families"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-10.6",
+      "section": "10.6",
+      "chapter": 10,
+      "title": "Solution of First Order and First Degree Differential Equations",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 162,
+        "ta": 170
+      },
+      "sourcePrinted": {
+        "en": 158,
+        "ta": 166
+      },
+      "conceptIds": [
+        "g12-ch10-first-order-ode-methods"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-10.7",
+      "section": "10.7",
+      "chapter": 10,
+      "title": "First Order Linear Differential Equations",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 170,
+        "ta": 179
+      },
+      "sourcePrinted": {
+        "en": 166,
+        "ta": 175
+      },
+      "conceptIds": [
+        "g12-ch10-first-order-ode-methods"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-10.8",
+      "section": "10.8",
+      "chapter": 10,
+      "title": "Applications of First Order Ordinary Differential Equations",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 174,
+        "ta": 183
+      },
+      "sourcePrinted": {
+        "en": 170,
+        "ta": 179
+      },
+      "conceptIds": [
+        "g12-ch10-first-order-ode-methods"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-11.1",
+      "section": "11.1",
+      "chapter": 11,
+      "title": "Introduction",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 183,
+        "ta": 194
+      },
+      "sourcePrinted": {
+        "en": 179,
+        "ta": 190
+      },
+      "conceptIds": [],
+      "productionRoutes": [],
+      "status": "introductory_context",
+      "subsectionCompleteness": "introductory_context"
+    },
+    {
+      "id": "g12-section-11.2",
+      "section": "11.2",
+      "chapter": 11,
+      "title": "Random Variable",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 183,
+        "ta": 194
+      },
+      "sourcePrinted": {
+        "en": 179,
+        "ta": 190
+      },
+      "conceptIds": [
+        "g12-ch11-random-variables-and-mass"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-11.3",
+      "section": "11.3",
+      "chapter": 11,
+      "title": "Types of Random Variable",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 188,
+        "ta": 199
+      },
+      "sourcePrinted": {
+        "en": 184,
+        "ta": 195
+      },
+      "conceptIds": [
+        "g12-ch11-random-variables-and-mass"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-11.4",
+      "section": "11.4",
+      "chapter": 11,
+      "title": "Continuous Distributions",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 199,
+        "ta": 210
+      },
+      "sourcePrinted": {
+        "en": 195,
+        "ta": 206
+      },
+      "conceptIds": [
+        "g12-ch11-density-and-cumulative-probability"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-11.5",
+      "section": "11.5",
+      "chapter": 11,
+      "title": "Mathematical Expectation",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 207,
+        "ta": 219
+      },
+      "sourcePrinted": {
+        "en": 203,
+        "ta": 215
+      },
+      "conceptIds": [
+        "g12-ch11-expectation-and-variance"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-11.6",
+      "section": "11.6",
+      "chapter": 11,
+      "title": "Theoretical Distributions: Some Special Discrete Distributions",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 215,
+        "ta": 227
+      },
+      "sourcePrinted": {
+        "en": 211,
+        "ta": 223
+      },
+      "conceptIds": [
+        "g12-ch11-bernoulli-and-binomial"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-12.1",
+      "section": "12.1",
+      "chapter": 12,
+      "title": "Introduction",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 228,
+        "ta": 241
+      },
+      "sourcePrinted": {
+        "en": 224,
+        "ta": 237
+      },
+      "conceptIds": [],
+      "productionRoutes": [],
+      "status": "introductory_context",
+      "subsectionCompleteness": "introductory_context"
+    },
+    {
+      "id": "g12-section-12.2",
+      "section": "12.2",
+      "chapter": 12,
+      "title": "Binary Operations",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 229,
+        "ta": 242
+      },
+      "sourcePrinted": {
+        "en": 225,
+        "ta": 238
+      },
+      "conceptIds": [
+        "g12-ch12-binary-operations-and-modular-arithmetic"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    },
+    {
+      "id": "g12-section-12.3",
+      "section": "12.3",
+      "chapter": 12,
+      "title": "Mathematical Logic",
+      "volume": 2,
+      "sourcePdf": {
+        "en": 241,
+        "ta": 255
+      },
+      "sourcePrinted": {
+        "en": 237,
+        "ta": 251
+      },
+      "conceptIds": [
+        "g12-ch12-truth-tables-and-equivalence"
+      ],
+      "productionRoutes": [],
+      "status": "mapped_for_review",
+      "subsectionCompleteness": "2025_edition_objectives_covered_2026_27_imprint_pending"
+    }
+  ],
+  "newConcepts": [
+    {
+      "id": "g12-ch1-determinant-area",
+      "chapter": 1,
+      "title": {
+        "en": "A determinant measures signed area",
+        "ta": "அணிக்கோவை குறியுடனான பரப்பளவை அளக்கிறது"
+      },
+      "sections": [
+        "1.2"
+      ],
+      "exerciseRoute": "#ex-1.1",
+      "previewRoute": "#concept/g12-ch1-determinant-area",
+      "checkpointRoute": "#practice/g12-ch1-determinant-area",
+      "originalMcqs": [
+        "g12-ch1-determinant-area-signed-area",
+        "g12-ch1-determinant-area-collinear-columns",
+        "g12-ch1-determinant-area-swap-columns"
+      ],
+      "interactiveScene": "determinant",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch2-complex-rotation",
+      "chapter": 2,
+      "title": {
+        "en": "Multiplication turns and scales",
+        "ta": "கலப்பெண் பெருக்கல் சுழற்சியும் அளவு மாற்றமும் செய்கிறது"
+      },
+      "sections": [
+        "2.7"
+      ],
+      "exerciseRoute": "#ex-2.8",
+      "previewRoute": "#concept/g12-ch2-complex-rotation",
+      "checkpointRoute": "#practice/g12-ch2-complex-rotation",
+      "originalMcqs": [
+        "g12-ch2-complex-rotation-quarter-turn",
+        "g12-ch2-complex-rotation-polar-modulus",
+        "g12-ch2-complex-rotation-principal-argument-product"
+      ],
+      "interactiveScene": "rotation",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch3-polynomial-roots",
+      "chapter": 3,
+      "title": {
+        "en": "Read roots from factors and graphs",
+        "ta": "காரணிகளிலிருந்தும் வரைபடத்திலிருந்தும் மூலங்களை அறிதல்"
+      },
+      "sections": [
+        "3.2",
+        "3.4"
+      ],
+      "exerciseRoute": "#ex-3.1",
+      "previewRoute": "#concept/g12-ch3-polynomial-roots",
+      "checkpointRoute": "#practice/g12-ch3-polynomial-roots",
+      "originalMcqs": [
+        "g12-ch3-polynomial-roots-touch-or-cross",
+        "g12-ch3-polynomial-roots-surd-conjugate-pair",
+        "g12-ch3-polynomial-roots-discriminant-nonreal-count"
+      ],
+      "interactiveScene": "roots",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch3-vieta-transformations",
+      "chapter": 3,
+      "title": {
+        "en": "Build and transform equations using Vieta",
+        "ta": "வியட்டாவின் விதியால் சமன்பாடுகளை அமைத்தலும் உருமாற்றுதலும்"
+      },
+      "sections": [
+        "3.3",
+        "3.7"
+      ],
+      "exerciseRoute": "#ex-3.2",
+      "previewRoute": "#concept/g12-ch3-vieta-transformations",
+      "checkpointRoute": "#practice/g12-ch3-vieta-transformations",
+      "originalMcqs": [
+        "g12-ch3-vieta-transformations-root-sum-product",
+        "g12-ch3-vieta-transformations-cubic-ap-middle-root",
+        "g12-ch3-vieta-transformations-cubic-gp-middle-root"
+      ],
+      "interactiveScene": null,
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": null
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch3-polynomial-intersections",
+      "chapter": 3,
+      "title": {
+        "en": "Count intersections using a polynomial",
+        "ta": "பல்லுறுப்புக்கோவையால் வெட்டுப்புள்ளிகளை எண்ணுதல்"
+      },
+      "sections": [
+        "3.5"
+      ],
+      "exerciseRoute": "#ex-3.2",
+      "previewRoute": "#concept/g12-ch3-polynomial-intersections",
+      "checkpointRoute": "#practice/g12-ch3-polynomial-intersections",
+      "originalMcqs": [
+        "g12-ch3-polynomial-intersections-horizontal-line",
+        "g12-ch3-polynomial-intersections-line-circle-tangency-radius",
+        "g12-ch3-polynomial-intersections-parabola-line-intersection-count"
+      ],
+      "interactiveScene": null,
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": null
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch3-higher-degree-equations",
+      "chapter": 3,
+      "title": {
+        "en": "Find and bound higher-degree roots",
+        "ta": "உயர்படிச் சமன்பாடுகளின் மூலங்களைக் கண்டறிதலும் வரம்பிடுதலும்"
+      },
+      "sections": [
+        "3.6",
+        "3.7",
+        "3.8",
+        "3.9"
+      ],
+      "exerciseRoute": "#ex-3.6",
+      "previewRoute": "#concept/g12-ch3-higher-degree-equations",
+      "checkpointRoute": "#practice/g12-ch3-higher-degree-equations",
+      "originalMcqs": [
+        "g12-ch3-higher-degree-equations-descartes-bound",
+        "g12-ch3-higher-degree-equations-coefficient-sum-root",
+        "g12-ch3-higher-degree-equations-odd-even-coefficient-sum"
+      ],
+      "interactiveScene": null,
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": null
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch4-principal-inverse-branches",
+      "chapter": 4,
+      "title": {
+        "en": "Choose one angle for each trigonometric value",
+        "ta": "ஒவ்வொரு முக்கோணவியல் மதிப்புக்கும் ஒரு கோணத்தைத் தேர்ந்தெடுத்தல்"
+      },
+      "sections": [
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.9"
+      ],
+      "exerciseRoute": "#ex-4.2",
+      "previewRoute": "#concept/g12-ch4-principal-inverse-branches",
+      "checkpointRoute": "#practice/g12-ch4-principal-inverse-branches",
+      "originalMcqs": [
+        "g12-ch4-principal-inverse-branches-folded-angle",
+        "g12-ch4-principal-inverse-branches-arccos-negative-endpoint",
+        "g12-ch4-principal-inverse-branches-arctan-negative-exact"
+      ],
+      "interactiveScene": "inverse",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch4-reciprocal-trig-inverses",
+      "chapter": 4,
+      "title": {
+        "en": "Inverse cosecant, secant and cotangent",
+        "ta": "நேர்மாறு கொசீகண்ட், சீகண்ட், கோடேன்ஜென்ட்"
+      },
+      "sections": [
+        "4.6",
+        "4.7",
+        "4.8"
+      ],
+      "exerciseRoute": "#ex-4.4",
+      "previewRoute": "#concept/g12-ch4-reciprocal-trig-inverses",
+      "checkpointRoute": "#practice/g12-ch4-reciprocal-trig-inverses",
+      "originalMcqs": [
+        "g12-ch4-reciprocal-trig-inverses-secant-principal-angle",
+        "g12-ch4-reciprocal-trig-inverses-csc-negative-value",
+        "g12-ch4-reciprocal-trig-inverses-cot-negative-principal"
+      ],
+      "interactiveScene": "reciprocalTrig",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch4-inverse-trig-identities",
+      "chapter": 4,
+      "title": {
+        "en": "Check ranges before simplifying inverse identities",
+        "ta": "நேர்மாற்று முற்றொருமைகளைச் சுருக்கும் முன் வீச்சகத்தைச் சரிபார்த்தல்"
+      },
+      "sections": [
+        "4.10"
+      ],
+      "exerciseRoute": "#ex-4.5",
+      "previewRoute": "#concept/g12-ch4-inverse-trig-identities",
+      "checkpointRoute": "#practice/g12-ch4-inverse-trig-identities",
+      "originalMcqs": [
+        "g12-ch4-inverse-trig-identities-complement-endpoint",
+        "g12-ch4-inverse-trig-identities-arctan-sum-small-product",
+        "g12-ch4-inverse-trig-identities-cos-of-arcsin"
+      ],
+      "interactiveScene": null,
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": null
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch5-circle-tangent-normal",
+      "chapter": 5,
+      "title": {
+        "en": "Locate a circle and find its tangent",
+        "ta": "வட்டத்தையும் அதன் தொடுகோட்டையும் கண்டறிதல்"
+      },
+      "sections": [
+        "5.2"
+      ],
+      "exerciseRoute": "#ex-5.2",
+      "previewRoute": "#concept/g12-ch5-circle-tangent-normal",
+      "checkpointRoute": "#practice/g12-ch5-circle-tangent-normal",
+      "originalMcqs": [
+        "g12-ch5-circle-tangent-normal-vertical-tangent",
+        "g12-ch5-circle-tangent-normal-circle-tangent-condition-c",
+        "g12-ch5-circle-tangent-normal-circle-radius-general-form"
+      ],
+      "interactiveScene": null,
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": null
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch5-focus-and-directrix",
+      "chapter": 5,
+      "title": {
+        "en": "Build a conic by measuring distances",
+        "ta": "தொலைவுகளின் விகிதத்தால் கூம்பு வளைவரையை அமைத்தல்"
+      },
+      "sections": [
+        "5.3",
+        "5.4"
+      ],
+      "exerciseRoute": "#ex-5.3",
+      "previewRoute": "#concept/g12-ch5-focus-and-directrix",
+      "checkpointRoute": "#practice/g12-ch5-focus-and-directrix",
+      "originalMcqs": [
+        "g12-ch5-focus-and-directrix-directrix-distance",
+        "g12-ch5-focus-and-directrix-parabola-latus-rectum-length",
+        "g12-ch5-focus-and-directrix-parabola-tangent-condition"
+      ],
+      "interactiveScene": "parabola",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch5-ellipse-hyperbola-parameters",
+      "chapter": 5,
+      "title": {
+        "en": "Axes, tangents, normals and real-life conics",
+        "ta": "கூம்பு வளைவரைகளின் அச்சுகள், தொடுகோடுகள், செங்குத்துக்கோடுகள், பயன்பாடுகள்"
+      },
+      "sections": [
+        "5.3",
+        "5.5",
+        "5.6",
+        "5.7"
+      ],
+      "exerciseRoute": "#ex-5.5",
+      "previewRoute": "#concept/g12-ch5-ellipse-hyperbola-parameters",
+      "checkpointRoute": "#practice/g12-ch5-ellipse-hyperbola-parameters",
+      "originalMcqs": [
+        "g12-ch5-ellipse-hyperbola-parameters-ellipse-focal-distance",
+        "g12-ch5-ellipse-hyperbola-parameters-hyperbola-eccentricity",
+        "g12-ch5-ellipse-hyperbola-parameters-ellipse-tangent-condition"
+      ],
+      "interactiveScene": "conicEccentricity",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch6-vector-projection",
+      "chapter": 6,
+      "title": {
+        "en": "Use the dot product to read a projection",
+        "ta": "புள்ளிப் பெருக்கலால் வெக்டர் வீழலை அறிதல்"
+      },
+      "sections": [
+        "6.2",
+        "6.3"
+      ],
+      "exerciseRoute": "#ex-6.2",
+      "previewRoute": "#concept/g12-ch6-vector-projection",
+      "checkpointRoute": "#practice/g12-ch6-vector-projection",
+      "originalMcqs": [
+        "g12-ch6-vector-projection-signed-component",
+        "g12-ch6-vector-projection-orthogonal-parameter",
+        "g12-ch6-vector-projection-scalar-projection-value"
+      ],
+      "interactiveScene": "projection",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch6-cross-and-triple-products",
+      "chapter": 6,
+      "title": {
+        "en": "Area, volume and order in vector products",
+        "ta": "வெக்டர் பெருக்கலில் பரப்பு, கனஅளவு, வரிசை"
+      },
+      "sections": [
+        "6.3",
+        "6.4",
+        "6.5",
+        "6.6"
+      ],
+      "exerciseRoute": "#ex-6.4",
+      "previewRoute": "#concept/g12-ch6-cross-and-triple-products",
+      "checkpointRoute": "#practice/g12-ch6-cross-and-triple-products",
+      "originalMcqs": [
+        "g12-ch6-cross-and-triple-products-coplanar-three-vectors",
+        "g12-ch6-cross-and-triple-products-parallelogram-area-cross",
+        "g12-ch6-cross-and-triple-products-tetrahedron-volume-triple"
+      ],
+      "interactiveScene": null,
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": null
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch6-lines-planes-and-reflection",
+      "chapter": 6,
+      "title": {
+        "en": "Lines, skew distances, planes and reflection",
+        "ta": "கோடுகள், வெட்டாக்கோட்டுத் தொலைவு, தளங்கள், எதிரொளிப்பு"
+      },
+      "sections": [
+        "6.7",
+        "6.8",
+        "6.9",
+        "6.10"
+      ],
+      "exerciseRoute": "#ex-6.8",
+      "previewRoute": "#concept/g12-ch6-lines-planes-and-reflection",
+      "checkpointRoute": "#practice/g12-ch6-lines-planes-and-reflection",
+      "originalMcqs": [
+        "g12-ch6-lines-planes-and-reflection-line-parallel-disjoint",
+        "g12-ch6-lines-planes-and-reflection-parallel-planes-distance",
+        "g12-ch6-lines-planes-and-reflection-line-plane-sine-angle"
+      ],
+      "interactiveScene": null,
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": null
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch7-secant-to-tangent",
+      "chapter": 7,
+      "title": {
+        "en": "From average rate to instantaneous rate",
+        "ta": "சராசரி வீதத்திலிருந்து கணநேர வீதத்திற்கு"
+      },
+      "sections": [
+        "7.2"
+      ],
+      "exerciseRoute": "#ex-7.1",
+      "previewRoute": "#concept/g12-ch7-secant-to-tangent",
+      "checkpointRoute": "#practice/g12-ch7-secant-to-tangent",
+      "originalMcqs": [
+        "g12-ch7-secant-to-tangent-tangent-slope",
+        "g12-ch7-secant-to-tangent-secant-exact",
+        "g12-ch7-secant-to-tangent-related-rates-square"
+      ],
+      "interactiveScene": "secant",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch7-mean-value-theorem",
+      "chapter": 7,
+      "title": {
+        "en": "When a tangent matches the average slope",
+        "ta": "தொடுகோட்டுச் சாய்வு சராசரிச் சாய்வுக்குச் சமமாகும் போது"
+      },
+      "sections": [
+        "7.3"
+      ],
+      "exerciseRoute": "#ex-7.3",
+      "previewRoute": "#concept/g12-ch7-mean-value-theorem",
+      "checkpointRoute": "#practice/g12-ch7-mean-value-theorem",
+      "originalMcqs": [
+        "g12-ch7-mean-value-theorem-matching-slope",
+        "g12-ch7-mean-value-theorem-rolle-stationary-point",
+        "g12-ch7-mean-value-theorem-mvt-cubic-root"
+      ],
+      "interactiveScene": null,
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": null
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch7-series-and-indeterminate-forms",
+      "chapter": 7,
+      "title": {
+        "en": "Use local expansions and limits carefully",
+        "ta": "தொடர் விரிவுகளையும் எல்லைகளையும் கவனமாகப் பயன்படுத்துதல்"
+      },
+      "sections": [
+        "7.4",
+        "7.5"
+      ],
+      "exerciseRoute": "#ex-7.5",
+      "previewRoute": "#concept/g12-ch7-series-and-indeterminate-forms",
+      "checkpointRoute": "#practice/g12-ch7-series-and-indeterminate-forms",
+      "originalMcqs": [
+        "g12-ch7-series-and-indeterminate-forms-leading-term",
+        "g12-ch7-series-and-indeterminate-forms-lhopital-exp-limit",
+        "g12-ch7-series-and-indeterminate-forms-maclaurin-cubic-coeff"
+      ],
+      "interactiveScene": null,
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": null
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch7-extrema-and-curve-sketching",
+      "chapter": 7,
+      "title": {
+        "en": "Extrema, asymptotes and complete curve sketching",
+        "ta": "உச்ச மதிப்புகள், தொலைத்தொடுகோடுகள், முழுமையான வளைவரை வரைதல்"
+      },
+      "sections": [
+        "7.6",
+        "7.7",
+        "7.8",
+        "7.9",
+        "7.10"
+      ],
+      "exerciseRoute": "#ex-7.8",
+      "previewRoute": "#concept/g12-ch7-extrema-and-curve-sketching",
+      "checkpointRoute": "#practice/g12-ch7-extrema-and-curve-sketching",
+      "originalMcqs": [
+        "g12-ch7-extrema-and-curve-sketching-closed-interval-endpoint",
+        "g12-ch7-extrema-and-curve-sketching-oblique-asymptote-intercept",
+        "g12-ch7-extrema-and-curve-sketching-inflection-point-cubic"
+      ],
+      "interactiveScene": "asymptote",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch8-differentials-and-linearization",
+      "chapter": 8,
+      "title": {
+        "en": "Linearization, tangent planes and approximation error",
+        "ta": "நேரியல் தோராயம், தொடுதளம், தோராயப் பிழை"
+      },
+      "sections": [
+        "8.2",
+        "8.6"
+      ],
+      "exerciseRoute": "#ex-8.1",
+      "previewRoute": "#concept/g12-ch8-differentials-and-linearization",
+      "checkpointRoute": "#practice/g12-ch8-differentials-and-linearization",
+      "originalMcqs": [
+        "g12-ch8-differentials-and-linearization-square-differential",
+        "g12-ch8-differentials-and-linearization-linearization-error-difference",
+        "g12-ch8-differentials-and-linearization-total-differential-product"
+      ],
+      "interactiveScene": "tangentPlane",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch8-two-variable-limits",
+      "chapter": 8,
+      "title": {
+        "en": "Approach a point along more than one path",
+        "ta": "ஒரு புள்ளியைப் பல பாதைகளில் அணுகுதல்"
+      },
+      "sections": [
+        "8.4"
+      ],
+      "exerciseRoute": "#ex-8.3",
+      "previewRoute": "#concept/g12-ch8-two-variable-limits",
+      "checkpointRoute": "#practice/g12-ch8-two-variable-limits",
+      "originalMcqs": [
+        "g12-ch8-two-variable-limits-squeeze-all-paths",
+        "g12-ch8-two-variable-limits-path-limit-slope-two",
+        "g12-ch8-two-variable-limits-continuous-polynomial-limit"
+      ],
+      "interactiveScene": null,
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": null
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch8-partial-derivative-slices",
+      "chapter": 8,
+      "title": {
+        "en": "Partial derivatives, multivariable chain rule and Euler’s theorem",
+        "ta": "பகுதி வகைக்கெழுக்கள், பலமாறிச் சங்கிலி விதி, ஆய்லர் தேற்றம்"
+      },
+      "sections": [
+        "8.3",
+        "8.5",
+        "8.6"
+      ],
+      "exerciseRoute": "#ex-8.4",
+      "previewRoute": "#concept/g12-ch8-partial-derivative-slices",
+      "checkpointRoute": "#practice/g12-ch8-partial-derivative-slices",
+      "originalMcqs": [
+        "g12-ch8-partial-derivative-slices-hold-y-fixed",
+        "g12-ch8-partial-derivative-slices-euler-homogeneous-degree",
+        "g12-ch8-partial-derivative-slices-chain-rule-single-t"
+      ],
+      "interactiveScene": "slice",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch9-rectangles-to-integral",
+      "chapter": 9,
+      "title": {
+        "en": "From rectangles to a definite integral",
+        "ta": "செவ்வகங்களிலிருந்து வரையறுத்தத் தொகைக்கு"
+      },
+      "sections": [
+        "9.2"
+      ],
+      "exerciseRoute": "#ex-9.1",
+      "previewRoute": "#concept/g12-ch9-rectangles-to-integral",
+      "checkpointRoute": "#practice/g12-ch9-rectangles-to-integral",
+      "originalMcqs": [
+        "g12-ch9-rectangles-to-integral-left-sum-decreasing",
+        "g12-ch9-rectangles-to-integral-width-of-each-strip",
+        "g12-ch9-rectangles-to-integral-linear-bound-difference"
+      ],
+      "interactiveScene": "riemann",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch9-signed-area-and-definite-integral",
+      "chapter": 9,
+      "title": {
+        "en": "Separate signed accumulation from area",
+        "ta": "குறியுடனான திரட்சியையும் பரப்பளவையும் வேறுபடுத்துதல்"
+      },
+      "sections": [
+        "9.2",
+        "9.3",
+        "9.8"
+      ],
+      "exerciseRoute": "#ex-9.6",
+      "previewRoute": "#concept/g12-ch9-signed-area-and-definite-integral",
+      "checkpointRoute": "#practice/g12-ch9-signed-area-and-definite-integral",
+      "originalMcqs": [
+        "g12-ch9-signed-area-and-definite-integral-zero-integral-positive-area",
+        "g12-ch9-signed-area-and-definite-integral-odd-function-symmetric-integral",
+        "g12-ch9-signed-area-and-definite-integral-ftc-quadratic-signed"
+      ],
+      "interactiveScene": "signedArea",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch9-improper-reduction-gamma-integrals",
+      "chapter": 9,
+      "title": {
+        "en": "Reduction recurrences, gamma integrals and convergence",
+        "ta": "குறைப்புச் சூத்திரங்கள், காமா தொகைகள், ஒருங்கல் நிபந்தனைகள்"
+      },
+      "sections": [
+        "9.4",
+        "9.5",
+        "9.6",
+        "9.7"
+      ],
+      "exerciseRoute": "#ex-9.5",
+      "previewRoute": "#concept/g12-ch9-improper-reduction-gamma-integrals",
+      "checkpointRoute": "#practice/g12-ch9-improper-reduction-gamma-integrals",
+      "originalMcqs": [
+        "g12-ch9-improper-reduction-gamma-integrals-gamma-recurrence",
+        "g12-ch9-improper-reduction-gamma-integrals-sine-reduction-i4",
+        "g12-ch9-improper-reduction-gamma-integrals-improper-p-integral-value"
+      ],
+      "interactiveScene": null,
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": null
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch9-area-between-curves-and-volume",
+      "chapter": 9,
+      "title": {
+        "en": "Vertical or horizontal slices for area and volume",
+        "ta": "பரப்பு மற்றும் கனஅளவுக்குச் செங்குத்து மற்றும் கிடைத் துண்டுகள்"
+      },
+      "sections": [
+        "9.8",
+        "9.9"
+      ],
+      "exerciseRoute": "#ex-9.9",
+      "previewRoute": "#concept/g12-ch9-area-between-curves-and-volume",
+      "checkpointRoute": "#practice/g12-ch9-area-between-curves-and-volume",
+      "originalMcqs": [
+        "g12-ch9-area-between-curves-and-volume-washers-constant-radii",
+        "g12-ch9-area-between-curves-and-volume-horizontal-slice-area",
+        "g12-ch9-area-between-curves-and-volume-y-axis-disc-volume"
+      ],
+      "interactiveScene": null,
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": null
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch10-differential-equation-families",
+      "chapter": 10,
+      "title": {
+        "en": "A differential equation describes a family",
+        "ta": "வகைக்கெழுச் சமன்பாடு வளைவரைக் குடும்பத்தை விளக்குகிறது"
+      },
+      "sections": [
+        "10.2",
+        "10.3",
+        "10.4",
+        "10.5"
+      ],
+      "exerciseRoute": "#ex-10.4",
+      "previewRoute": "#concept/g12-ch10-differential-equation-families",
+      "checkpointRoute": "#practice/g12-ch10-differential-equation-families",
+      "originalMcqs": [
+        "g12-ch10-differential-equation-families-select-family-member",
+        "g12-ch10-differential-equation-families-order-and-degree-pair",
+        "g12-ch10-differential-equation-families-eliminate-one-constant"
+      ],
+      "interactiveScene": "ode",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch10-first-order-ode-methods",
+      "chapter": 10,
+      "title": {
+        "en": "First-order ODE methods, equilibria and applications",
+        "ta": "முதல் வரிசை வகைக்கெழுச் சமன்பாட்டு முறைகள், சமநிலைத் தீர்வுகள், பயன்பாடுகள்"
+      },
+      "sections": [
+        "10.6",
+        "10.7",
+        "10.8"
+      ],
+      "exerciseRoute": "#ex-10.7",
+      "previewRoute": "#concept/g12-ch10-first-order-ode-methods",
+      "checkpointRoute": "#practice/g12-ch10-first-order-ode-methods",
+      "originalMcqs": [
+        "g12-ch10-first-order-ode-methods-constant-solution",
+        "g12-ch10-first-order-ode-methods-integrating-factor-exponent",
+        "g12-ch10-first-order-ode-methods-newton-cooling-equilibrium"
+      ],
+      "interactiveScene": "cooling",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch11-random-variables-and-mass",
+      "chapter": 11,
+      "title": {
+        "en": "Turn outcomes into a mass function",
+        "ta": "விளைவுகளை நிகழ்தகவு நிறைச் சார்பாக மாற்றுதல்"
+      },
+      "sections": [
+        "11.2",
+        "11.3"
+      ],
+      "exerciseRoute": "#ex-11.2",
+      "previewRoute": "#concept/g12-ch11-random-variables-and-mass",
+      "checkpointRoute": "#practice/g12-ch11-random-variables-and-mass",
+      "originalMcqs": [
+        "g12-ch11-random-variables-and-mass-cdf-includes-endpoint",
+        "g12-ch11-random-variables-and-mass-pmf-normalization-k",
+        "g12-ch11-random-variables-and-mass-pmf-from-cdf-jump"
+      ],
+      "interactiveScene": null,
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": null
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch11-density-and-cumulative-probability",
+      "chapter": 11,
+      "title": {
+        "en": "Density, piecewise CDF conversion and interval probability",
+        "ta": "அடர்த்தி, துண்டுவாரித் திரள் பரவல் மாற்றம், இடைவெளி நிகழ்தகவு"
+      },
+      "sections": [
+        "11.4"
+      ],
+      "exerciseRoute": "#ex-11.3",
+      "previewRoute": "#concept/g12-ch11-density-and-cumulative-probability",
+      "checkpointRoute": "#practice/g12-ch11-density-and-cumulative-probability",
+      "originalMcqs": [
+        "g12-ch11-density-and-cumulative-probability-point-probability",
+        "g12-ch11-density-and-cumulative-probability-pdf-normalization-constant",
+        "g12-ch11-density-and-cumulative-probability-cdf-piecewise-continuity"
+      ],
+      "interactiveScene": null,
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": null
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch11-expectation-and-variance",
+      "chapter": 11,
+      "title": {
+        "en": "Weighted centre and spread",
+        "ta": "எடையிட்ட மையமும் சிதறலும்"
+      },
+      "sections": [
+        "11.5"
+      ],
+      "exerciseRoute": "#ex-11.4",
+      "previewRoute": "#concept/g12-ch11-expectation-and-variance",
+      "checkpointRoute": "#practice/g12-ch11-expectation-and-variance",
+      "originalMcqs": [
+        "g12-ch11-expectation-and-variance-affine-variance",
+        "g12-ch11-expectation-and-variance-discrete-expected-value",
+        "g12-ch11-expectation-and-variance-variance-from-moments"
+      ],
+      "interactiveScene": null,
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": null
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch11-bernoulli-and-binomial",
+      "chapter": 11,
+      "title": {
+        "en": "Bernoulli trials, binomial distribution and observed frequencies",
+        "ta": "பெர்னூலி முயற்சிகள், ஈருறுப்புப் பரவல், உற்றுநோக்கிய நிகழ்வெண்கள்"
+      },
+      "sections": [
+        "11.6"
+      ],
+      "exerciseRoute": "#ex-11.5",
+      "previewRoute": "#concept/g12-ch11-bernoulli-and-binomial",
+      "checkpointRoute": "#practice/g12-ch11-bernoulli-and-binomial",
+      "originalMcqs": [
+        "g12-ch11-bernoulli-and-binomial-two-successful-trials",
+        "g12-ch11-bernoulli-and-binomial-binomial-mean-variance-ratio",
+        "g12-ch11-bernoulli-and-binomial-binomial-at-least-one"
+      ],
+      "interactiveScene": "binomial",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch12-binary-operations-and-modular-arithmetic",
+      "chapter": 12,
+      "title": {
+        "en": "Binary operations, Cayley tables and Boolean matrices",
+        "ta": "ஈருறுப்புச் செயலிகள், செயல் அட்டவணைகள், பூலியன் அணிகள்"
+      },
+      "sections": [
+        "12.2"
+      ],
+      "exerciseRoute": "#ex-12.1",
+      "previewRoute": "#concept/g12-ch12-binary-operations-and-modular-arithmetic",
+      "checkpointRoute": "#practice/g12-ch12-binary-operations-and-modular-arithmetic",
+      "originalMcqs": [
+        "g12-ch12-binary-operations-and-modular-arithmetic-inverse-modulo-seven",
+        "g12-ch12-binary-operations-and-modular-arithmetic-mod-seven-mult-inverse",
+        "g12-ch12-binary-operations-and-modular-arithmetic-cayley-identity-formula"
+      ],
+      "interactiveScene": null,
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": null
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "g12-ch12-truth-tables-and-equivalence",
+      "chapter": 12,
+      "title": {
+        "en": "Connectives, truth tables, equivalence and duality",
+        "ta": "தர்க்க இணைப்புகள், மெய்மை அட்டவணைகள், சமானம், இருமை"
+      },
+      "sections": [
+        "12.3"
+      ],
+      "exerciseRoute": "#ex-12.2",
+      "previewRoute": "#concept/g12-ch12-truth-tables-and-equivalence",
+      "checkpointRoute": "#practice/g12-ch12-truth-tables-and-equivalence",
+      "originalMcqs": [
+        "g12-ch12-truth-tables-and-equivalence-only-false-row",
+        "g12-ch12-truth-tables-and-equivalence-count-true-rows",
+        "g12-ch12-truth-tables-and-equivalence-biconditional-true-rows"
+      ],
+      "interactiveScene": "logic",
+      "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
+      "language": {
+        "en": "ai_validated_human_review_pending",
+        "ta": "scert_2025_terminology_and_token_parity_validated_human_review_pending"
+      },
+      "math": {
+        "prose": "independently_validated_v1_2",
+        "checkpoints": "sympy_exact_checks",
+        "scene": "bounded_model_invariants_tested"
+      },
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    }
+  ],
+  "legacyConcepts": [
+    {
+      "id": "lab-0",
+      "chapter": 1,
+      "title": {
+        "en": "Rows, columns and cofactors",
+        "ta": "நிரைகள், நிரல்கள், இணைக்காரணிகள்"
+      },
+      "productionRoute": "#lab-0",
+      "checkpointRoute": "#practice/lab-0",
+      "originalMcqs": [
+        "g12-lab-0-cofactor-sign",
+        "g12-lab-0-adjoint-det-order3"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "lab-1",
+      "chapter": 1,
+      "title": {
+        "en": "Can an inverse undo a stretch?",
+        "ta": "நீட்சியை நேர்மாறு மீட்டெடுக்குமா?"
+      },
+      "productionRoute": "#lab-1",
+      "checkpointRoute": "#practice/lab-1",
+      "originalMcqs": [
+        "g12-lab-1-singular-threshold",
+        "g12-lab-1-inverse-determinant"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "lab-2",
+      "chapter": 1,
+      "title": {
+        "en": "Order of multiplication",
+        "ta": "அணிப் பெருக்கலின் வரிசை"
+      },
+      "productionRoute": "#lab-2",
+      "checkpointRoute": "#practice/lab-2",
+      "originalMcqs": [
+        "g12-lab-2-inverse-of-product-det",
+        "g12-lab-2-diagonal-product-entry"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "lab-3",
+      "chapter": 1,
+      "title": {
+        "en": "Turn a point or its axes",
+        "ta": "புள்ளியைச் சுழற்றுவதா, அச்சுகளைச் சுழற்றுவதா?"
+      },
+      "productionRoute": "#lab-3",
+      "checkpointRoute": "#practice/lab-3",
+      "originalMcqs": [
+        "g12-lab-3-orthogonal-det-square",
+        "g12-lab-3-rotation-matrix-trace"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "lab-4",
+      "chapter": 1,
+      "title": {
+        "en": "Encode and recover two letters",
+        "ta": "இரு எழுத்துகளைக் குறியாக்கி மீட்டல்"
+      },
+      "productionRoute": "#lab-4",
+      "checkpointRoute": "#practice/lab-4",
+      "originalMcqs": [
+        "g12-lab-4-cipher-decode-det",
+        "g12-lab-4-cipher-recover-x"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "lab-5",
+      "chapter": 1,
+      "title": {
+        "en": "Elementary row operations",
+        "ta": "தொடக்கநிலை நிரைச் செயலிகள்"
+      },
+      "productionRoute": "#lab-5",
+      "checkpointRoute": "#practice/lab-5",
+      "originalMcqs": [
+        "g12-lab-5-row-op-det-invariance",
+        "g12-lab-5-row-scale-factor"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "lab-6",
+      "chapter": 1,
+      "title": {
+        "en": "Count independent rows",
+        "ta": "சார்பற்ற நிரைகளை எண்ணுதல்"
+      },
+      "productionRoute": "#lab-6",
+      "checkpointRoute": "#practice/lab-6",
+      "originalMcqs": [
+        "g12-lab-6-echelon-rank-count",
+        "g12-lab-6-proportional-rows-rank"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "lab-7",
+      "chapter": 1,
+      "title": {
+        "en": "One, none or infinitely many? (Linear systems)",
+        "ta": "ஒரு தீர்வா, தீர்வில்லையா, எண்ணற்ற தீர்வுகளா?"
+      },
+      "productionRoute": "#lab-7",
+      "checkpointRoute": "#practice/lab-7",
+      "originalMcqs": [
+        "g12-lab-7-cramer-solve-x",
+        "g12-lab-7-rouche-capelli-inconsistent",
+        "g12-lab-7-free-parameters-count"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "lab-8",
+      "chapter": 1,
+      "title": {
+        "en": "When a parameter changes the rank",
+        "ta": "அளபுரு மாறும்போது தரம்"
+      },
+      "productionRoute": "#lab-8",
+      "checkpointRoute": "#practice/lab-8",
+      "originalMcqs": [
+        "g12-lab-8-homogeneous-nontrivial-k",
+        "g12-lab-8-parameter-consistent-b"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "lab-9",
+      "chapter": 1,
+      "title": {
+        "en": "Read matrix notation",
+        "ta": "அணிக் குறியீடுகளைப் படித்தல்"
+      },
+      "productionRoute": "#lab-9",
+      "checkpointRoute": "#practice/lab-9",
+      "originalMcqs": [
+        "g12-lab-9-entry-index-read",
+        "g12-lab-9-transpose-entry-swap"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "complex-lab-0",
+      "chapter": 2,
+      "title": {
+        "en": "Powers of i and 90° rotations",
+        "ta": "i-ன் அடுக்குகளும் 90° சுழற்சியும்"
+      },
+      "productionRoute": "#complex-lab-0",
+      "checkpointRoute": "#practice/complex-lab-0",
+      "originalMcqs": [
+        "g12-complex-lab-0-power-of-i-mod4",
+        "g12-complex-lab-0-four-consecutive-powers"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "complex-lab-1",
+      "chapter": 2,
+      "title": {
+        "en": "Argand plane and vector addition",
+        "ta": "ஆர்கண்ட் தளமும் வெக்டர் கூட்டலும்"
+      },
+      "productionRoute": "#complex-lab-1",
+      "checkpointRoute": "#practice/complex-lab-1",
+      "originalMcqs": [
+        "g12-complex-lab-1-argand-sum-real-part",
+        "g12-complex-lab-1-argand-distance-two-points"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "complex-lab-2",
+      "chapter": 2,
+      "title": {
+        "en": "Algebraic properties and inverses",
+        "ta": "இயற்கணிதப் பண்புகளும் நேர்மாறுகளும்"
+      },
+      "productionRoute": "#complex-lab-2",
+      "checkpointRoute": "#practice/complex-lab-2",
+      "originalMcqs": [
+        "g12-complex-lab-2-reciprocal-real-part",
+        "g12-complex-lab-2-product-imaginary-part"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "complex-lab-3",
+      "chapter": 2,
+      "title": {
+        "en": "Conjugation as reflection",
+        "ta": "இணைக் கலப்பெண்ணும் பிரதிபலிப்பும்"
+      },
+      "productionRoute": "#complex-lab-3",
+      "checkpointRoute": "#practice/complex-lab-3",
+      "originalMcqs": [
+        "g12-complex-lab-3-conjugate-sum-identity",
+        "g12-complex-lab-3-conjugate-product-norm"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "complex-lab-4",
+      "chapter": 2,
+      "title": {
+        "en": "Modulus and triangle inequality",
+        "ta": "மட்டு மதிப்பும் முக்கோண சமனிலியும்"
+      },
+      "productionRoute": "#complex-lab-4",
+      "checkpointRoute": "#practice/complex-lab-4",
+      "originalMcqs": [
+        "g12-complex-lab-4-triangle-upper-bound",
+        "g12-complex-lab-4-triangle-lower-bound"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "complex-lab-5",
+      "chapter": 2,
+      "title": {
+        "en": "Geometry and locus of complex numbers",
+        "ta": "கலப்பெண்களின் வடிவியலும் நியமப்பாதையும்"
+      },
+      "productionRoute": "#complex-lab-5",
+      "checkpointRoute": "#practice/complex-lab-5",
+      "originalMcqs": [
+        "g12-complex-lab-5-circle-locus-radius",
+        "g12-complex-lab-5-perp-bisector-equation",
+        "g12-complex-lab-5-scaled-circle-radius"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "complex-lab-6",
+      "chapter": 2,
+      "title": {
+        "en": "Polar form and principal argument",
+        "ta": "துருவ வடிவமும் முதன்மை வீச்சும்"
+      },
+      "productionRoute": "#complex-lab-6",
+      "checkpointRoute": "#practice/complex-lab-6",
+      "originalMcqs": [
+        "g12-complex-lab-6-principal-arg-q2",
+        "g12-complex-lab-6-principal-arg-neg-real"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "complex-lab-7",
+      "chapter": 2,
+      "title": {
+        "en": "Multiplication as rotation and scaling",
+        "ta": "சுழற்சியும் அளவுமாற்றமும் ஆகப் பெருக்கல்"
+      },
+      "productionRoute": "#complex-lab-7",
+      "checkpointRoute": "#practice/complex-lab-7",
+      "originalMcqs": [
+        "g12-complex-lab-7-quotient-modulus",
+        "g12-complex-lab-7-quotient-argument"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    },
+    {
+      "id": "complex-lab-8",
+      "chapter": 2,
+      "title": {
+        "en": "De Moivre's theorem and nth roots on a circle",
+        "ta": "டி மாய்வர் தேற்றமும் வட்டத்தில் n-ஆம் படி மூலங்களும்"
+      },
+      "productionRoute": "#complex-lab-8",
+      "checkpointRoute": "#practice/complex-lab-8",
+      "originalMcqs": [
+        "g12-complex-lab-8-demoivre-power-value",
+        "g12-complex-lab-8-cube-roots-unity-sum",
+        "g12-complex-lab-8-nth-roots-angle-step"
+      ],
+      "independentReview": "ai_validated_human_review_pending",
+      "production": false
+    }
+  ]
+}
