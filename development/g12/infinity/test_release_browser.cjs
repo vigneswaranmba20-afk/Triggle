@@ -15,6 +15,15 @@ async function check(base, engine) {
         hasTouch: true, serviceWorkers: 'block'});
       const errors = [];
       page.on('pageerror', error => errors.push(error.message));
+      // Exercise a resize while the next script, reader.js, is still uninitialized.
+      await page.addInitScript(() => {
+        document.addEventListener('load', event => {
+          const script = event.target;
+          if (script instanceof HTMLScriptElement && /\/infinity\.js(?:\?|$)/.test(script.src)) {
+            window.dispatchEvent(new Event('resize'));
+          }
+        }, true);
+      });
       const url = new URL(base);
       url.searchParams.set('lang', language);
       const go = async hash => {

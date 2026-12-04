@@ -35,7 +35,7 @@ window.InfinityReview = (() => {
   }
 
   function allowEquationScroll() {
-    for (const formula of root.querySelectorAll('.infinity-panel .formula')) {
+    for (const formula of document.querySelectorAll('#main .infinity-panel .formula')) {
       if (formula.scrollWidth <= formula.clientWidth && formula.scrollHeight <= formula.clientHeight) continue;
       formula.tabIndex = 0;
       formula.setAttribute('role', 'region');
