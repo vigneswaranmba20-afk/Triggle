@@ -64,11 +64,11 @@ try:
             page.screenshot(path='/tmp/g12-screenshots/chapter1-'+lang+'-360.png',full_page=True)
             assert page.locator('html').get_attribute('lang')==lang
             page.locator('a[href="#ex-1.1"]').click()
-            expect(page.locator('main[data-route="ex-1.1"] nav a')).to_have_count(19)
+            expect(page.locator('main[data-route="ex-1.1"] .exercise-grid a')).to_have_count(19)
             assert page.locator('.exercise-grid').evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")>=2
             assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
             page.screenshot(path='/tmp/g12-screenshots/exercise1-1-'+lang+'-360.png',full_page=True)
-            page.locator('main[data-route="ex-1.1"] nav a').first.click()
+            page.locator('main[data-route="ex-1.1"] .exercise-grid a').first.click()
             page.locator('.answer').wait_for()
             assert page.locator('.katex-error').count()==0
             assert page.locator('#preview-note').is_visible()

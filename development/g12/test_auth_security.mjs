@@ -479,9 +479,13 @@ async function runBrowserChecks(worker) {
       await page.locator('#unlockForm').waitFor({ state: 'visible' });
       await page.locator('#accessCode').fill(TEST_CODE);
       await page.locator('#submitBtn').click();
-      await page.locator('main[data-route="ex-1.1"] nav a').first().waitFor({ state: 'visible' });
+      const exercise = page.locator('main[data-route="ex-1.1"]');
+      const questions = exercise.locator('.exercise-grid a');
+      await questions.first().waitFor({ state: 'visible' });
       assert.equal(await page.locator('html').getAttribute('lang'), lang);
-      assert.equal(await page.locator('main[data-route="ex-1.1"] nav a').count(), 19);
+      assert.equal(await questions.count(), 19, 'All 19 exercise questions are reachable after unlocking');
+      assert.deepEqual(await exercise.locator('.breadcrumb a').evaluateAll(links => links.map(link => link.hash)),
+        ['#home', '#chapter-1'], 'Breadcrumbs provide the return routes from the exercise');
       assert(await page.locator('#lock-preview').isVisible(), 'Lock preview button must be visible when authenticated');
       assert(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
       if (shotDir) await page.screenshot({ path: path.join(shotDir, `unlocked-ex1-1-${lang}-390.png`), fullPage: true });
