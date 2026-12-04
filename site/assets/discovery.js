@@ -105,6 +105,8 @@
     }
     function gradeCard(g){
       return `<a href="${escapeHtml(routeHref({class:g.grade}))}" data-grade="${g.grade}" class="discover-grade discover-grade-${g.grade}">
+        <span class="home-atlas-number" aria-hidden="true">${g.grade}</span>
+        <span class="home-atlas-arrow" aria-hidden="true">↗</span>
         <span class="home-grade-label">${escapeHtml(t.class)} <b>${g.grade}</b></span>
         <span class="home-chapter-count">${g.chapters.length} ${escapeHtml(t.homeChapterCount)}</span>
       </a>`;
@@ -123,6 +125,8 @@
         const chapterCount = opts.grade12ChapterCount ?? window.TriggleStudentRelease?.grade12ChapterCount ??
           grades.find(entry => entry.grade === 12)?.chapters.length;
         return `<a class="discover-grade discover-grade-12 g12-preview-entry" href="${href}">
+          <span class="home-atlas-number" aria-hidden="true">12</span>
+          <span class="home-atlas-arrow" aria-hidden="true">↗</span>
           <span class="home-grade-label">${t.class} <b>12</b></span>
           <span class="home-chapter-count">${chapterCount === undefined ? '' : chapterCount + ' ' + t.homeChapterCount}</span>
         </a>`;
@@ -140,18 +144,18 @@
     }
     const homeCopy = lang === 'ta' ? {
       papers: 'பொதுத் தேர்வு வினாத்தாள்கள்',
-      papersIntro: 'முந்தைய வினாத்தாள்களையும் படிப்படியான விடைகளையும் பார்க்கலாம்.',
-      intro: 'தமிழ்நாடு மாநிலப் பாடத்திட்ட மாணவர்களுக்கு இலவசக் கல்வி.',
-      publicStudy: '9, 10, 12 ஆம் வகுப்புகளுக்கான பாடங்களும், 10, 12 ஆம் வகுப்புகளுக்கான தேர்வுப் பயிற்சியும் ஆங்கிலத்திலும் தமிழிலும் உள்ளன. கணக்கு தேவையில்லை.',
-      study: '9, 10 ஆம் வகுப்புகளுக்கான பாடங்களையும் படிப்படியான விளக்கங்களையும் ஆங்கிலத்திலும் தமிழிலும் படிக்கலாம். கணக்கு தேவையில்லை.',
+
+
+
+
       privacy: 'தனியுரிமை',
       details: 'செயலி விவரங்கள்',
     } : {
       papers: 'Public Exam Papers',
-      papersIntro: 'Explore past papers and worked answers.',
-      intro: 'Free learning for Tamil Nadu State Board students.',
-      publicStudy: 'Study chapters for Classes 9, 10 and 12, and practise for Class 10 and 12 exams in English and Tamil. No account required.',
-      study: 'Read chapters and step-by-step explanations for Classes 9 and 10 in English and Tamil. No account required.',
+
+
+
+
       privacy: 'Privacy',
       details: 'App details',
     };
@@ -162,13 +166,13 @@
         const query = grade === 12 ? '?class=12&amp;mode=public' + (lang === 'ta' ? '&amp;lang=ta' : '')
           : lang === 'ta' ? '?lang=ta' : '';
         return `<a class="home-exam-entry" href="./exam-papers/${query}" data-exam-papers-entry>
-          <span>${t.class} ${grade}</span><span class="home-exam-arrow" aria-hidden="true">${glyph?.icon('next') || '→'}</span>
+          <span class="home-exam-entry-label"><span class="home-exam-paper-icon" aria-hidden="true">${glyph?.icon('papers') || '▤'}</span><span>${t.class} ${grade}</span></span>
+          <span class="home-exam-arrow" aria-hidden="true">${glyph?.icon('next') || '→'}</span>
         </a>`;
       }).join('');
       return `<section class="home-exam-section" aria-labelledby="home-exam-title">
         <div class="home-section-heading">
-          <span class="home-exam-icon" aria-hidden="true">${glyph?.icon('papers') || ''}</span>
-          <div><h2 id="home-exam-title">${homeCopy.papers}</h2><p>${homeCopy.papersIntro}</p></div>
+          <h2 id="home-exam-title">${homeCopy.papers}</h2>
         </div>
         <div class="home-exam-destinations">${destinations}</div>
       </section>`;
@@ -181,17 +185,10 @@
           <div class="discover-grade-grid">${visibleGrades.map(gradeCard).join('')}${grade12Card()}</div>
         </section>
         ${examPapersSection()}
-        <section class="home-about" aria-labelledby="home-about-title">
-          <div class="home-section-heading">
-            <img src="./icons/icon-80.png" width="36" height="36" alt="">
-            <div><h2 id="home-about-title">${t.about}</h2><p>${homeCopy.intro}</p></div>
-          </div>
-          <p>${isPublic && !isAndroidApp ? homeCopy.publicStudy : homeCopy.study}</p>
-          <button type="button" class="triggle-app-info" data-triggle-install hidden></button>
-        </section>
         <footer class="home-copyright">
           <small>© 2026 VER labs</small>
           <div class="home-footer-links">
+            <button type="button" data-triggle-install hidden></button>
             <a href="./privacy.html">${homeCopy.privacy}</a>
             <button type="button" data-triggle-about>${homeCopy.details}</button>
           </div>
