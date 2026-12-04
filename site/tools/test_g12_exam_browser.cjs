@@ -51,21 +51,26 @@ async function checkPublic(base, browser) {
   assert.equal(await page.locator('#epYear').inputValue(), '2026');
   assert.equal(await page.locator('.ep-filter-link[aria-current]').getAttribute('data-filter-marks'), '3');
   await page.goto(base + '?lang=en');
-  await page.locator('#epTabG12').click();
+  await page.locator('.ep-card').first().waitFor();
+  assert.equal(await page.locator('#epHeading').innerText(), '10th Public Exam Papers');
+  assert.equal(await page.locator('#epTabG12').isVisible(), false, 'Public overview uses Home for grade navigation');
+  assert.equal(await page.locator('#epHomeLink').getAttribute('href'), '../index.html?lang=en');
+  await page.goto(base + '?class=12&lang=en');
   await page.locator('.ep-card').first().waitFor();
   assert.equal(new URL(page.url()).searchParams.get('mode'), 'public');
+  assert.equal(await page.locator('#epHeading').innerText(), '12th Public Exam Papers');
   await page.goBack();
   await page.locator('.ep-card').first().waitFor();
   assert.equal(new URL(page.url()).searchParams.get('class'), null);
+
   loaded.length = 0;
-  await page.goto(base + '?lang=en');
-  await page.locator('#epSwitchExamClass').click();
+  await page.goto(route(base));
   await page.locator('.ep-card').first().waitFor();
   assert.deepEqual(await page.locator('.ep-card').evaluateAll(cards => cards.map(card => Number(card.dataset.year))),
     [2026, 2025, 2024, 2023, 2022]);
   assert.deepEqual(loaded, ['/exam-papers/g12/manifest.json'], 'Do not load paper or chapter packs on the landing page');
-  assert.equal(await page.locator('.ep-card a.ep-primary').count(), 5, 'Paper cards use Practise questions as primary CTA');
-  assert.equal(await page.locator('.ep-card a.ep-text-link[download]').count(), 5, 'Paper cards keep Maths PDF download as secondary link');
+  assert.equal(await page.locator('.ep-card .ep-card-practise').count(), 5, 'Paper cards use Practise as primary CTA');
+  assert.equal(await page.locator('.ep-card a[download]').count(), 5, 'Paper cards offer Mathematics-only PDF downloads');
 
   const questionBundles = {};
   for (const session of ['2026-mar', '2025-mar', '2024-mar', '2023-mar', '2022-may']) {
@@ -80,13 +85,13 @@ async function checkPublic(base, browser) {
     assert.equal(await links.count(), paper.totals.selectableRecords);
     assert.deepEqual(await links.evaluateAll(anchors => anchors.map(anchor => anchor.dataset.examId)),
       paper.records.map(record => record.id));
-    assert.equal(await page.locator('.ep-paper-detail[open]').count(), 0, 'Paper details collapsed by default so question list is immediate');
     const localPaper = publicManifest.papers.find(row => row.id === paper.id);
+    assert.equal(await page.locator('.ep-paper-detail[open]').count(), 0, 'Paper details collapsed by default');
+    await page.locator('.ep-paper-detail summary').click();
     const downloadLink = page.locator('.ep-paper-detail a[download]');
     assert.equal(await downloadLink.getAttribute('href'), pdfLinks.href(localPaper));
     assert.equal(await downloadLink.getAttribute('download'), pdfLinks.filename(localPaper));
     assert.equal(await downloadLink.getAttribute('target'), null, 'Maths paper download stays in the reader');
-    await page.locator('.ep-paper-detail summary').click();
     const downloadReady = page.waitForEvent('download');
     await downloadLink.click();
     const download = await downloadReady;
@@ -120,14 +125,14 @@ async function checkPublic(base, browser) {
   const exact = page.locator('[data-exam-id="tn-dge-g12-2026-mar-maths-q32"]');
   await exact.click();
   await page.locator('.ep-lesson').waitFor();
-  const firstPaper = publicManifest.papers.find(row => row.year === 2026);
-  const firstRecord = inventory.papers.find(row => row.year === 2026).records.find(row => row.id === 'tn-dge-g12-2026-mar-maths-q32');
-  assert.equal(await page.locator('.ep-source a').first().getAttribute('href'),
-    pdfLinks.href(firstPaper, firstRecord.pdfPages[0]), 'Question source opens the same question inside the Maths extract');
   await page.locator('#epSolution .katex').first().waitFor();
   assert.equal(await page.locator('.ep-question-text .ep-prompt').isVisible(), true, 'Complete question visible');
   assert.equal(await page.locator('#epSolution').isVisible(), true, 'Worked answer visible by default');
   assert.equal(await page.locator('#epReveal').getAttribute('aria-expanded'), 'true', 'Toggle reflects default-open solution');
+  const firstPaper = publicManifest.papers.find(row => row.year === 2026);
+  const firstRecord = inventory.papers.find(row => row.year === 2026).records.find(row => row.id === 'tn-dge-g12-2026-mar-maths-q32');
+  assert.equal(await page.locator('.ep-source a').first().getAttribute('href'),
+    pdfLinks.href(firstPaper, firstRecord.pdfPages[0]), 'Question source opens the same question inside the Mathematics extract');
   assert.match(await page.locator('.ep-lesson').innerText(), /AI-validated; human teacher review ongoing/);
   assert.doesNotMatch(await page.locator('.ep-lesson').innerText(), /Local review draft/);
   assert.equal(await page.locator('.ep-hint[open]').count(), 0, 'Hints must remain collapsed by default');
@@ -204,7 +209,7 @@ async function checkPublic(base, browser) {
         const notice = lang === 'en' ? /in a different order/ : /விடைத் தேர்வுகளின் வரிசை மாறியுள்ளது/;
         assert.equal(notice.test(await textbookRoute.innerText()), mappings[0].relation === 'same_question_reordered_options');
       }
-      assert.equal(await page.locator('.ep-source a[target="_blank"]').count() >= 1, true, `${id} retains secondary Maths PDF source link`);
+      assert.equal(await page.locator('.ep-source a[target="_blank"]').count() >= 1, true, `${id} retains secondary official PDF link`);
       await fits(page, `solution ${id} ${lang} at 390px`);
     }
   }

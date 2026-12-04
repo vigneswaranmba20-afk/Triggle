@@ -164,7 +164,7 @@ async function checkChapterPayloads(page, url) {
   await page.goto(url + '?lang=en');
   await page.locator('.ep-card').first().waitFor();
   assert.deepEqual((await requested()).sort(), ['/site/exam-papers/chapters/overview.json', '/site/exam-papers/manifest.json']);
-  await page.getByRole('link', { name: 'Practise questions · March 2026' }).click();
+  await page.getByRole('link', { name: 'Practise · March 2026' }).click();
   await page.locator('.ep-question-link').first().waitFor();
   assert((await requested()).includes('/site/exam-papers/papers/2026.json'));
   assert((await requested()).every(asset => !allData.includes(asset) && !/\/papers\/202[2-5]\.json$/.test(asset)));
@@ -300,7 +300,7 @@ async function checkFilters(page, url, expected) {
           `Page overflow at ${width}: ${JSON.stringify(measured)} for ${page.url()}`);
       };
 
-      for (const width of [390, 320, 360, 412, 768, 1440]) {
+      for (const width of [390, 320, 360, 375, 412, 430, 768, 1440]) {
         const ctx = await browser.newContext({ viewport: { width, height: 844 }, isMobile: width < 600, serviceWorkers: 'block' });
         const page = await ctx.newPage();
         const errors = [];
@@ -313,7 +313,10 @@ async function checkFilters(page, url, expected) {
         await page.locator('body:not(.ver-starting)').waitFor();
         await page.locator('a[data-exam-papers-entry]').click();
         await page.locator('.ep-card').first().waitFor();
-        await page.getByRole('link', { name: /^Practise questions ·/ }).first().waitFor();
+        await page.getByRole('link', { name: /^Practise ·/ }).first().waitFor();
+        assert.equal(await page.locator('#epHeading').innerText(), '10th Public Exam Papers');
+        assert.equal(await page.locator('#epCrumbs').isVisible(), false);
+        assert.equal(await page.getByText('Worked answers for every question', { exact: true }).count(), 0);
         assert.equal(pdfRequests.length, 0, 'Mathematics PDFs must load only on demand');
         assert.deepEqual(await page.locator('.ep-card').evaluateAll(cards => cards.map(card => Number(card.dataset.year))),
           [2026, 2025, 2024, 2023, 2022]);
@@ -333,15 +336,28 @@ async function checkFilters(page, url, expected) {
         await page.click('#epLangTa');
         assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
         assert.match(await page.locator('#epHeading').innerText(), /பொதுத் தேர்வு/);
-        assert.match(await page.locator('.ep-card').first().innerText(), /மார்ச் 2026/);
+        assert.match(await page.locator('.ep-card').first().innerText(), /மார்ச்\s+2026/);
         await visibleFits(page, width);
+        if (width === 320) {
+          const enlarged = await page.addStyleTag({ content: 'html { font-size: 200%; }' });
+          await visibleFits(page, '320px / 200% text on paper overview');
+          const dates = page.locator('.ep-card-date');
+          assert(await dates.evaluateAll(labels => labels.every(label => label.scrollWidth <= label.clientWidth + 1)),
+            'Tamil paper dates must have room beside or above the actions at 200% text');
+          await page.click('#epLangEn');
+          await visibleFits(page, '320px / 200% text on English paper overview');
+          assert(await dates.evaluateAll(labels => labels.every(label => label.scrollWidth <= label.clientWidth + 1)),
+            'English paper dates must have room beside or above the actions at 200% text');
+          await enlarged.evaluate(style => style.remove());
+          await page.click('#epLangTa');
+        }
         if (width === 390 && process.env.EXAM_DOWNLOAD_SCREENSHOTS) {
           await page.screenshot({ path: path.join(process.env.EXAM_DOWNLOAD_SCREENSHOTS, 'g10-ta.png'), fullPage: true });
         }
         await page.click('#epLangEn');
 
         // Real list/reader/back sequence with language, disclosure and reload.
-        await page.getByRole('link', { name: /^Practise questions ·/ }).first().click();
+        await page.getByRole('link', { name: /^Practise ·/ }).first().click();
         await page.locator('[data-exam-id="tn-g10-2026-q01"]').click();
         assert.equal(await page.locator('#epSolution').isVisible(), false);
         assert.equal(await page.locator('.ep-options li').count(), 4);
@@ -599,11 +615,12 @@ async function checkFilters(page, url, expected) {
       assert.equal(await page.locator('.ep-card a[download]').count(), 5);
       failPractice = false;
       await page.getByRole('button', { name: 'Try again' }).click();
-      await page.getByText('Worked answers for every question', { exact: true }).first().waitFor();
+      await page.getByRole('alert').filter({ hasText: 'Practice questions could not load' }).waitFor({ state: 'hidden' });
+      assert.equal(await page.locator('.ep-card a[download]').count(), 5, 'Retry restores the overview and keeps every download available');
 
       let failPaper = true;
       await page.route('**/exam-papers/papers/2026.json', route => failPaper ? route.abort() : route.continue());
-      await page.getByRole('link', { name: 'Practise questions · March 2026' }).click();
+      await page.getByRole('link', { name: 'Practise · March 2026' }).click();
       await page.getByRole('alert').filter({ hasText: 'Practice questions could not load' }).waitFor();
       failPaper = false;
       await page.getByRole('button', { name: 'Try again' }).click();
@@ -634,7 +651,7 @@ async function checkFilters(page, url, expected) {
       assert.equal(new URL(page.url()).searchParams.get('marks'), '5');
       assert.equal(new URL(page.url()).searchParams.get('chapter'), '1');
       await recovery.close();
-      console.log('PASS Grade 10 examination reader, all source IDs and languages, chapter filters, 6 viewports, 200% text, recovery, reference links and Grade 12 access');
+      console.log('PASS Grade 10 examination reader, all source IDs and languages, chapter filters, 8 viewports, 200% text, recovery, reference links and Grade 12 access');
     } finally {
       await browser.close();
       await srv.close();

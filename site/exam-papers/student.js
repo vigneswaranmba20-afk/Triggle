@@ -19,6 +19,8 @@ const positions = new Map();
 // from the authenticated reviewer reader.
 const publicByDefault = document.documentElement.dataset.examMode === 'public';
 const isGrade12 = () => route.grade === '12' && route.mode === 'public';
+const isOverview = () => (route.grade === '10' || isGrade12()) &&
+  ['papers', 'chapters'].includes(route.view) && !route.paper && !route.chapter && !route.question;
 const chapterLimit = () => isGrade12() ? 12 : 8;
 const validChapter = id => /^(?:[1-9]|1[0-2])$/.test(id) && Number(id) <= chapterLimit();
 const examClass = () => isGrade12() ? t.class12 : t.class10;
@@ -234,9 +236,12 @@ function title(label, chapterNumber) {
 }
 
 function renderShell(crumbs = []) {
+  const overview = isOverview();
   document.documentElement.lang = lang;
   document.body.classList.toggle('lang-ta', lang === 'ta');
   document.body.classList.toggle('ep-grade10', route.grade === '10' || isGrade12());
+  document.body.classList.toggle('ep-editorial', overview);
+  document.body.classList.toggle('ep-editorial-papers', overview && route.view === 'papers');
   $('epSkip').textContent = t.skip;
   $('epHomeLabel').textContent = t.home;
   $('epHomeLink').href = `../index.html?lang=${lang}`;
@@ -251,7 +256,7 @@ function renderShell(crumbs = []) {
   foot.textContent = publicByDefault ? t.class12 : t.class12Access;
   foot.href = href({ class: '12', mode: publicByDefault ? 'public' : '' });
   foot.dataset.examRoute = '';
-  foot.hidden = route.grade === '12' || nativeApp;
+  foot.hidden = route.grade === '12' || nativeApp || (overview && publicByDefault);
 
   const nav = $('epPathways');
   nav.setAttribute('aria-label', t.pathways);
@@ -259,18 +264,11 @@ function renderShell(crumbs = []) {
   const paperLink = internal(t.papers, {}, 'ep-pathway');
   const chapterLink = internal(t.chapters, { view: 'chapters' }, 'ep-pathway');
   if (route.view === 'papers' || route.view === 'chapters') {
-    (route.view === 'chapters' ? chapterLink : paperLink).setAttribute('aria-current', 'true');
+    (route.view === 'chapters' ? chapterLink : paperLink).setAttribute('aria-current', 'page');
   }
   nav.replaceChildren(paperLink, chapterLink);
-  if (!nativeApp && !nav.hidden) {
-    const destination = isGrade12() ? { lang } : { lang, class: '12', mode: 'public' };
-    const gradeLink = link(isGrade12() ? t.g12.other : t.g12.entry, '?' + new URLSearchParams(destination), 'ep-pathway');
-    gradeLink.id = 'epSwitchExamClass';
-    nav.append(gradeLink);
-  }
-
   const list = el('ol');
-  for (const [label, state] of crumbs) {
+  for (const [label, state] of overview ? [] : crumbs) {
     const item = el('li');
     if (isGrade12() && label === t.class12) {
       item.append(link(label, `../g12-preview/?lang=${lang}`, 'ep-crumb-link'));
@@ -283,12 +281,14 @@ function renderShell(crumbs = []) {
     }
     list.append(item);
   }
-  $('epCrumbs').setAttribute('aria-label', t.breadcrumb);
-  $('epCrumbs').replaceChildren(list);
+  const breadcrumb = $('epCrumbs');
+  breadcrumb.hidden = !list.childElementCount;
+  breadcrumb.setAttribute('aria-label', t.breadcrumb);
+  breadcrumb.replaceChildren(list);
 }
 
 function setPage(label, body, crumbs = [[route.grade === '12' ? t.class12 : t.class10]], chapterNumber) {
-  title(label, chapterNumber);
+  title(isOverview() && route.view === 'papers' ? t.paperHeadings[route.grade] : label, chapterNumber);
   renderShell(crumbs);
   formulaObserver.disconnect();
   previewObserver.disconnect();
@@ -319,10 +319,11 @@ function archiveLink() {
   return external(t.paperBank, archive, 'ep-text-link');
 }
 
-function pdfLink(paper, page) {
+function pdfLink(paper, page, short = false) {
   const download = page == null;
   const label = download ? t.download : t.openPdf;
-  const action = download ? link(label, pdfHref(paper), 'ep-text-link') : external(label, pdfHref(paper, page), 'ep-text-link');
+  const action = download ? link(short ? 'PDF' : label, pdfHref(paper), 'ep-text-link')
+    : external(label, pdfHref(paper, page), 'ep-text-link');
   if (download) action.download = pdf.filename(paper);
   action.setAttribute('aria-label', `${label} · ${paper.session[lang]}${download ? '' : ` (${t.newTab})`}`);
   return action;
@@ -346,44 +347,51 @@ function resumeGrade12() {
     const state = readRoute(url);
     if (state.grade !== '12' || state.mode !== 'public' || !G12_QUESTION.test(state.question)) return null;
     url.searchParams.set('lang', lang);
-    return link(t.g12.resume, url.href, 'ep-button');
+    return link(t.g12.resume, url.href, 'ep-text-link');
   } catch {
     return null;
   }
 }
 
 function paperCard(paper) {
-  const card = el('article', null, 'ep-card ep-surface');
+  const card = el('li', null, 'ep-card');
   card.dataset.year = paper.year;
-  const grade12 = isGrade12();
-  const summary = grade12 ? paper : resources.get('overview')?.papers?.[paper.year];
-  const status = summary ? (summary.worked && summary.worked === summary.total ? t.completePaper : summary.worked ? t.partial : t.none) : '';
-  const practice = internal(summary?.worked === 0 ? t.paperDetails : t.practise, paperState(paper), 'ep-button ep-primary');
-  practice.setAttribute('aria-label', `${practice.textContent} · ${paper.session[lang]}`);
-  const actions = el('div', null, 'ep-card-actions');
-  card.append(el('h2', paper.session[lang]));
-  if (grade12) {
-    card.append(el('p', t.g12.maths, 'ep-paper-subject'));
-    if (status) card.append(el('p', status, 'ep-muted'));
-    if (summary?.total != null) card.append(el('p', t.totals(summary.total, summary.worked), 'ep-muted'));
+  const session = paper.session[lang];
+  const year = String(paper.year);
+  const heading = el('h2', null, 'ep-card-date');
+  if (session.endsWith(` ${year}`)) {
+    heading.append(el('span', session.slice(0, -(year.length + 1)), 'ep-card-month'), ' ',
+      el('span', year, 'ep-card-year'));
   } else {
-    if (status) card.append(el('p', status, 'ep-muted'));
+    heading.append(el('span', session, 'ep-card-year'));
   }
-  card.append(el('p', t.mathsPages(pdf.pages(paper)), 'ep-muted'));
-  actions.append(practice, pdfLink(paper));
-  card.append(actions);
+  const summary = isGrade12() ? paper : resources.get('overview')?.papers?.[paper.year];
+  const practice = internal(summary?.worked === 0 ? t.paperView : t.paperPractise, paperState(paper),
+    'ep-card-action ep-card-practise');
+  practice.setAttribute('aria-label', `${practice.textContent} · ${session}`);
+  const download = pdfLink(paper, null, true);
+  download.className = 'ep-card-action ep-card-pdf';
+  download.prepend(icon('download'));
+  const actions = el('div', null, 'ep-card-actions');
+  actions.append(practice, download);
+  const documentIcon = icon('papers');
+  documentIcon.classList.add('ep-card-icon');
+  card.append(documentIcon, heading, actions);
+  if (Number.isInteger(summary?.worked) && summary.worked < summary.total) {
+    card.append(el('p', summary.worked ? t.partial : t.none, 'ep-card-status'));
+  }
   return card;
 }
 
 function papersPage() {
-  const grid = el('div', null, 'ep-grid');
+  const grid = el('ul', null, 'ep-paper-grid');
+  grid.setAttribute('role', 'list');
   grid.append(...catalogue.papers.map(paperCard));
   const body = [grid, archiveLink()];
   if (catalogue.failed.has('overview')) body.unshift(practiceLoading());
   if (isGrade12()) {
     const resume = resumeGrade12();
     if (resume) body.unshift(resume);
-    body.push(el('p', t.difficultyDescription, 'ep-muted'));
   }
   setPage(isGrade12() ? t.g12.heading : t.heading, body);
 }
@@ -1000,7 +1008,9 @@ async function fetchResource(key) {
   if (key.startsWith('g12/')) {
     const data = await json(`./${key}.json`);
     if (key === 'g12/manifest') {
-      if (data.papers?.length !== 5 || data.chapters?.length !== 12) throw new Error('Invalid Class 12 catalogue');
+      if (!Array.isArray(data.papers) || !data.papers.length || data.chapters?.length !== 12) {
+        throw new Error('Invalid Class 12 catalogue');
+      }
       data.papers.forEach(paper => pdf.pages(paper));
     } else if (!Array.isArray(data.index?.questions) || !data.index?.solutions || !data.prompts) {
       throw new Error('Invalid Class 12 question pack');

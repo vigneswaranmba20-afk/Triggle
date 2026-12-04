@@ -18,15 +18,15 @@
 <link rel="stylesheet" href="../assets/bond-light.css">
 <link rel="stylesheet" href="../assets/ver-glyph.css">
 <link rel="stylesheet" href="../assets/math-typesetting.css">
-<link rel="stylesheet" href="./student.css?v=7">
+<link rel="stylesheet" href="./student.css?v=8">
 <script defer src="../assets/vendor/katex/katex.min.js"></script>
 <script defer src="../assets/math-notation.js"></script>
-<script defer src="../assets/ver-glyph.js"></script>
-<script defer src="./student-copy.js?v=11"></script>
+<script defer src="../assets/ver-glyph.js?v=2"></script>
+<script defer src="./student-copy.js?v=12"></script>
 <script defer src="./practice-availability.js?v=4"></script>
 <script defer src="./pdf-links.js?v=1"></script>
 <script defer src="../data/curriculum.js"></script>
-<script defer src="./student.js?v=13"></script>
+<script defer src="./student.js?v=14"></script>
 </head>
 <body class="ver-glyph ep-student">
 <a id="epSkip" class="ep-skip" href="#main">Skip to exam papers</a>
@@ -48,7 +48,15 @@
 </header>
 <main id="main" class="ep-main" tabindex="-1">
   <nav id="epCrumbs" class="ep-crumbs" aria-label="Breadcrumb"></nav>
-  <h1 id="epHeading" tabindex="-1">Public Exam Papers</h1>
+  <div class="ep-heading">
+    <h1 id="epHeading" tabindex="-1">Public Exam Papers</h1>
+    <svg class="ep-editorial-book" viewBox="0 0 132 92" width="132" height="92" aria-hidden="true" focusable="false">
+      <path class="ep-book-cover" d="M65 75C52 68 33 66 10 70l9-52c19-5 35-2 47 7 12-9 28-12 47-7l9 52c-23-4-42-2-55 5z"/>
+      <path class="ep-book-pages" d="M66 70c-12-9-29-12-49-9l8-50c16-3 30 1 41 11 11-10 25-14 41-11l8 50c-20-3-37 0-49 9z"/>
+      <path class="ep-book-ink" d="M66 22v48M30 24c10 0 20 3 28 9m-30 1c11 0 20 3 30 9m-31 1c12 0 22 4 31 9m-33 1c5 0 12 1 17 3m60-33c-10 0-20 3-28 9m30 1c-11 0-20 3-30 9m31 1c-12 0-22 4-31 9m33 1c-5 0-12 1-17 3"/>
+      <path class="ep-book-ink ep-book-ground" d="M14 82h104m-79 5h54"/>
+    </svg>
+  </div>
   <nav id="epPathways" class="ep-pathways" aria-label="Exam preparation"></nav>
   <div id="epContent">
     <p id="epInitialStatus" role="status">Loading exam papers…</p>
@@ -57,7 +65,7 @@
 </main>
 <footer class="ep-footer">
   <span>© 2026 VER labs</span>
-  <a id="epTabG12" href="?class=12&amp;mode=public">Class 12</a>
+  <a id="epTabG12" href="?class=12&amp;mode=public" hidden>Class 12</a>
 </footer>
 </body>
 </html>
