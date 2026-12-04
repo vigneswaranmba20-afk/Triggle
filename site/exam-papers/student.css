@@ -449,7 +449,7 @@
   padding-left: max(var(--ep-gutter), env(safe-area-inset-left));
   padding-right: max(var(--ep-gutter), env(safe-area-inset-right));
 }
-.ep-editorial .ep-brand { color: var(--editorial-text); }
+.ep-editorial .ep-brand { color: var(--editorial-text); font-family: var(--editorial-sans); }
 .ep-editorial .ep-brand b { display: inline; font-size: .94rem; }
 .ep-editorial .ep-brand img { border-radius: .4rem; }
 .ep-student.ep-editorial .ep-home {
@@ -665,11 +665,12 @@
 }
 
 @media (max-width: 35rem) {
-  .ep-editorial .ep-header-inner { gap: .25rem .375rem; }
-  .ep-student.ep-editorial .ep-home { padding-inline: .375rem; }
+  .ep-editorial .ep-header-inner { gap: .25rem; }
+  .ep-editorial .ep-brand b { font-size: .8125rem; }
+  .ep-student.ep-editorial .ep-home { gap: .25rem; padding-inline: .375rem; }
 }
 
-@media (max-width: 23.5rem) {
+@media (max-width: 24rem) {
   .ep-editorial .ep-brand b { display: none; }
 }
 
