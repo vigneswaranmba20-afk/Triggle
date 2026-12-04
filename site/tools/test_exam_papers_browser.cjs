@@ -10,6 +10,7 @@ const { pathToFileURL } = require('node:url');
 const crypto = require('node:crypto');
 const { chromium } = require('playwright');
 const { launchOptions } = require('./dashboard_test_support.cjs');
+const pdfLinks = require('../exam-papers/pdf-links.js');
 
 const REPO = path.resolve(__dirname, '../..');
 const MIME = {
@@ -269,7 +270,6 @@ async function checkFilters(page, url, expected) {
 
     const browser = await chromium.launch(launchOptions());
     try {
-      const official = 'https://tnegadge.s3.ap-south-1.amazonaws.com/notification/questbank/SSLC_2026_Q.pdf#page=77';
       const manifest = JSON.parse(fs.readFileSync(path.join(stage, 'site/exam-papers/manifest.json')));
       const index = JSON.parse(fs.readFileSync(path.join(stage, 'site/exam-papers/intelligence.json')));
       const prompts = JSON.parse(fs.readFileSync(path.join(stage, 'site/exam-papers/questions.json')));
@@ -314,21 +314,30 @@ async function checkFilters(page, url, expected) {
         await page.locator('a[data-exam-papers-entry]').click();
         await page.locator('.ep-card').first().waitFor();
         await page.getByRole('link', { name: /^Practise questions ·/ }).first().waitFor();
-        assert.equal(pdfRequests.length, 0, 'Publisher PDFs must load only on demand');
+        assert.equal(pdfRequests.length, 0, 'Mathematics PDFs must load only on demand');
         assert.deepEqual(await page.locator('.ep-card').evaluateAll(cards => cards.map(card => Number(card.dataset.year))),
           [2026, 2025, 2024, 2023, 2022]);
-        assert.deepEqual(await page.locator('.ep-card [target="_blank"]').evaluateAll(links => links.map(link => link.href)),
-          manifest.papers.map(paper => paper.officialSource.pdfUrlWithPage));
+        assert.deepEqual(await page.locator('.ep-card a[download]').evaluateAll(links => links.map(link => link.href)),
+          manifest.papers.map(paper => new URL(pdfLinks.href(paper), url).href));
+        assert.deepEqual(await page.locator('.ep-card a[download]').evaluateAll(links => links.map(link => link.download)),
+          manifest.papers.map(pdfLinks.filename));
         assert.equal(await page.getByText('Partial worked answers', { exact: true }).count(), statusCount(n => n > 0 && n < 46));
         assert.equal(await page.getByText('Answers not yet available', { exact: true }).count(), statusCount(n => n === 0));
         await visibleFits(page, width);
         assert.equal(await page.locator('.ep-card-actions a').evaluateAll(links => links.every(a => a.getBoundingClientRect().height >= 44)), true);
+        if (width === 390 && process.env.EXAM_DOWNLOAD_SCREENSHOTS) {
+          fs.mkdirSync(process.env.EXAM_DOWNLOAD_SCREENSHOTS, { recursive: true });
+          await page.screenshot({ path: path.join(process.env.EXAM_DOWNLOAD_SCREENSHOTS, 'g10-en.png'), fullPage: true });
+        }
 
         await page.click('#epLangTa');
         assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
         assert.match(await page.locator('#epHeading').innerText(), /பொதுத் தேர்வு/);
         assert.match(await page.locator('.ep-card').first().innerText(), /மார்ச் 2026/);
         await visibleFits(page, width);
+        if (width === 390 && process.env.EXAM_DOWNLOAD_SCREENSHOTS) {
+          await page.screenshot({ path: path.join(process.env.EXAM_DOWNLOAD_SCREENSHOTS, 'g10-ta.png'), fullPage: true });
+        }
         await page.click('#epLangEn');
 
         // Real list/reader/back sequence with language, disclosure and reload.
@@ -369,7 +378,7 @@ async function checkFilters(page, url, expected) {
             const source = page.locator('.ep-source a').first();
             await source.waitFor({ state: 'attached' });
             assert.equal(await source.getAttribute('href'),
-              manifest.papers.find(paper => paper.year === q.year).officialSource.pdfUrl + '#page=' + q.pdfPage);
+              pdfLinks.href(manifest.papers.find(paper => paper.year === q.year), q.pdfPage));
             assert.equal(await page.locator('article[data-question-id]').getAttribute('data-question-id'), q.id);
             await checkHome(page, locale);
             if (!published.has(q.id)) {
@@ -387,7 +396,7 @@ async function checkFilters(page, url, expected) {
               authored.steps.filter(step => step.math).length + Number(Boolean(authored.answer.latex)));
             assert.equal(await page.locator('[data-math-error]').count(), 0);
             assert.equal(await page.locator('.ep-source a').first().getAttribute('href'),
-              manifest.papers.find(paper => paper.year === q.year).officialSource.pdfUrl + '#page=' + q.pdfPage);
+              pdfLinks.href(manifest.papers.find(paper => paper.year === q.year), q.pdfPage));
             await renderedQuestion(page, prompts[q.id], index.solutions[q.id], locale);
             for (const [selector, data] of [['.ep-question-text', prompts[q.id]], ['#epSolution', index.solutions[q.id]]]) {
               const frame = page.locator(selector);
@@ -488,24 +497,33 @@ async function checkFilters(page, url, expected) {
           await page.goto(url + '?lang=en&paper=2023-mar');
           await page.locator('.ep-paper-detail summary').click();
           await page.getByText('including Q28 and Q42 respectively', { exact: false }).waitFor();
-          assert.equal(await page.getByRole('link', { name: 'Open official PDF', exact: false }).count(), 1);
+          assert.equal(await page.getByRole('link', { name: 'Download Maths PDF', exact: false }).count(), 1);
           assert.equal(await page.locator('#epReveal').count(), 0);
 
-          const externalRequest = page.waitForEvent('popup');
-          await ctx.route('https://tnegadge.s3.ap-south-1.amazonaws.com/**', request => request.fulfill({
-            contentType: 'text/html', body: 'Publisher PDF request intercepted for destination assertion',
-          }));
           await page.goto(url + '?lang=en');
-          await page.locator('.ep-card a[target="_blank"]').first().click();
-          const popup = await externalRequest;
-          await popup.waitForLoadState();
-          assert.equal(popup.url(), official);
-          await popup.close();
+          const downloaded = page.waitForEvent('download');
+          await page.locator('.ep-card a[download]').first().click();
+          const download = await downloaded;
+          const firstPaper = manifest.papers[0];
+          assert.equal(download.suggestedFilename(), pdfLinks.filename(firstPaper));
+          assert.equal(download.url(), new URL(pdfLinks.href(firstPaper), url).href);
+          const downloadedPath = await download.path();
+          assert.equal(crypto.createHash('sha256').update(fs.readFileSync(downloadedPath)).digest('hex'),
+            firstPaper.mathsOnlyPdf.sha256, 'Download must contain the verified Mathematics extract');
 
-          const legacy = fs.readFileSync(path.join(stage, '_redirects'), 'utf8');
-          assert(legacy.includes('/site/exam-papers/pdfs/tn-g10-2026-mar-maths.pdf ' + official + ' 302'));
-          const oldAsset = await ctx.request.get(srv.origin + '/site/exam-papers/pdfs/tn-g10-2026-mar-maths.pdf');
-          assert.equal(oldAsset.status(), 404, 'Legacy path must not serve a local PDF');
+          const redirects = fs.readFileSync(path.join(stage, '_redirects'), 'utf8');
+          assert(!redirects.split('\n').filter(line => line && !line.startsWith('#')).some(line => line.includes('/exam-papers/pdfs/')),
+            'Mathematics download paths must never redirect to all-subject bundles');
+          const publicG12 = JSON.parse(fs.readFileSync(path.join(stage, 'site/exam-papers/g12/manifest.json')));
+          for (const paper of [...manifest.papers, ...publicG12.papers]) {
+            const asset = await ctx.request.get(new URL(pdfLinks.href(paper), url).href, { maxRedirects: 0 });
+            assert.equal(asset.status(), 200, paper.id + ' Mathematics download');
+            assert.equal(asset.headers()['content-type'], 'application/pdf');
+            const bytes = await asset.body();
+            assert.equal(bytes.subarray(0, 5).toString(), '%PDF-');
+            assert.equal(bytes.length, paper.mathsOnlyPdf.fileSizeBytes);
+            assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'), paper.mathsOnlyPdf.sha256);
+          }
           await page.goto(srv.origin + '/site/?class=10&question=c10-1-1-6-q8&lang=en');
           await page.locator('body:not(.ver-starting)').waitFor();
           const reference = page.getByRole('link', { name: 'Asked in March 2026 · 1 mark' });
@@ -578,7 +596,7 @@ async function checkFilters(page, url, expected) {
       failPractice = true;
       await page.reload();
       await page.getByRole('alert').filter({ hasText: 'Practice questions could not load' }).waitFor();
-      assert.equal(await page.locator('.ep-card [target="_blank"]').count(), 5);
+      assert.equal(await page.locator('.ep-card a[download]').count(), 5);
       failPractice = false;
       await page.getByRole('button', { name: 'Try again' }).click();
       await page.getByText('Worked answers for every question', { exact: true }).first().waitFor();

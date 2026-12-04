@@ -2,6 +2,7 @@
 'use strict';
 
 const copy = window.TriggleExamCopy;
+const pdf = window.EPExamPdf;
 
 const $ = id => document.getElementById(id);
 const content = $('epContent');
@@ -213,7 +214,7 @@ const chapterState = (chapter, filters = {}) => ({ view: 'chapters', chapter: ch
 const filters = () => ({ marks: route.marks, year: route.year });
 const listState = chapter => chapterState(chapter, filters());
 const questionState = (q, paper, chapter) => ({ ...(chapter ? listState(chapter) : paperState(paper)), question: q.id });
-const pdfHref = (paper, page) => page ? `${paper.officialSource.pdfUrl}#page=${page}` : paper.officialSource.pdfUrlWithPage;
+const pdfHref = (paper, page) => pdf.href(paper, page);
 const availableInPaper = paper => ordered(officialQuestions().filter(q => q.year === paper.year && hasWorked(q)));
 const inChapter = chapter => officialQuestions().filter(q => q.chapter === chapter.id);
 const chapterResults = chapter => inChapter(chapter).filter(q =>
@@ -319,8 +320,12 @@ function archiveLink() {
 }
 
 function pdfLink(paper, page) {
-  const action = external(t.openPdf, pdfHref(paper, page), 'ep-text-link');
-  action.setAttribute('aria-label', `${t.openPdf} · ${paper.session[lang]} (${t.newTab})`);
+  const cls = 'ep-text-link';
+  const download = page == null;
+  const label = download ? t.download : t.openPdf;
+  const action = download ? link(label, pdfHref(paper), cls) : external(label, pdfHref(paper, page), cls);
+  if (download) action.download = pdf.filename(paper);
+  action.setAttribute('aria-label', `${label} · ${paper.session[lang]}${download ? '' : ` (${t.newTab})`}`);
   return action;
 }
 
@@ -460,7 +465,7 @@ function paperPage(paper) {
   if (grade12 && paper.paperCode) {
     header.append(el('p', t.paperCode(paper.paperCode, paper.series), 'ep-muted'));
   }
-  header.append(el('p', t.pdfPages(paper.pageRange.start, paper.pageRange.end)), pdfLink(paper));
+  header.append(el('p', t.mathsPages(pdf.pages(paper))), pdfLink(paper));
   if (grade12) {
     header.append(el('p', t.g12.online, 'ep-muted'), el('p', t.save, 'ep-download-help'));
   }
@@ -767,10 +772,10 @@ function solutionPanel(solution, correctOption) {
 function source(q, paper, review) {
   const grade12 = isGrade12();
   const info = el('details', null, 'ep-details ep-source');
-  const label = `${t.official} · ${paper.session[lang]} · ${t.pdfPage(q.pdfPage)}`;
+  const label = `${t.official} · ${paper.session[lang]} · ${t.pdfPage(pdf.pageNumber(paper, q.pdfPage))}`;
   info.append(el('summary', t.sourceDetails), external(label, pdfHref(paper, q.pdfPage), 'ep-text-link'));
   if (grade12 && Array.isArray(q.pdfPages)) {
-    for (const page of q.pdfPages.slice(1)) info.append(external(t.pdfPage(page), pdfHref(paper, page), 'ep-text-link'));
+    for (const page of q.pdfPages.slice(1)) info.append(external(t.pdfPage(pdf.pageNumber(paper, page)), pdfHref(paper, page), 'ep-text-link'));
   }
   const code = paper.paperCode || paper.subject?.code;
   if (code) info.append(el('p', t.paperCode(code, paper.series), 'ep-muted'));
@@ -996,6 +1001,7 @@ async function fetchResource(key) {
     const data = await json(`./${key}.json`);
     if (key === 'g12/manifest') {
       if (data.papers?.length !== 5 || data.chapters?.length !== 12) throw new Error('Invalid Class 12 catalogue');
+      data.papers.forEach(paper => pdf.pages(paper));
     } else if (!Array.isArray(data.index?.questions) || !data.index?.solutions || !data.prompts) {
       throw new Error('Invalid Class 12 question pack');
     }
@@ -1005,6 +1011,7 @@ async function fetchResource(key) {
     const manifest = await json('./manifest.json');
     const papers = manifest.papers.filter(paper => paper.grade === 10 && paper.verification.status === 'verified');
     if (!papers.length) throw new Error('Empty paper catalogue');
+    papers.forEach(paper => pdf.pages(paper));
     catalogue.preview = manifest.gradeAccess?.['12']?.previewPath;
     return papers.sort((a, b) => b.year - a.year);
   }

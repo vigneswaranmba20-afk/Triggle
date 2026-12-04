@@ -181,7 +181,6 @@
     const language = paper.language[lang] || paper.language.en;
     const duration = paper.durationLabel[lang] || paper.durationLabel.en;
     const mathSize = formatBytes(paper.mathsOnlyPdf?.fileSizeBytes);
-    const officialSize = formatBytes(paper.officialSource.fileSizeBytes);
     const pdfHref = isG12Protected ? pdfHrefFor(paper) : '';
     const filename = pdfHref.split('/').pop();
 
@@ -210,9 +209,9 @@
           <span>${escapeHtml(t.downloadPdf(mathSize))}</span>
         </a>
         ` : ''}
-        <a class="ep-btn ${isG12Protected ? 'ep-btn-ghost' : 'ep-btn-primary'}" href="${escapeHtml(paper.officialSource.pdfUrlWithPage)}" target="_blank" rel="noopener noreferrer">
+        <a class="ep-btn ${isG12Protected ? 'ep-btn-ghost' : 'ep-btn-primary'}" href="${escapeHtml(paper.officialSource.portalUrl)}" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7m0-7L10 14M5 7v12h12"/></svg>
-          <span>${escapeHtml(t.officialPdf(paper.pageRange.start, paper.pageRange.end, officialSize))}</span>
+          <span>${escapeHtml(t.attributionPortal)}</span>
         </a>
       </div>
       <p class="ep-card-source">${escapeHtml(t.sourceLine)}</p>

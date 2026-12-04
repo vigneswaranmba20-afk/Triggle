@@ -5,6 +5,7 @@ const { execFileSync } = require('node:child_process');
 const fs = require('node:fs/promises');
 const os = require('node:os');
 const path = require('node:path');
+const crypto = require('node:crypto');
 const { chromium } = require('playwright');
 const { server, launchOptions } = require('./dashboard_test_support.cjs');
 const source = path.resolve(__dirname, '..');
@@ -15,6 +16,8 @@ const textbookMatches = require('../../docs/exam-intelligence/v3/VERIFIED_TEXTBO
 const pilot = require('../../docs/exam-intelligence/v3/MARCH_2026_WORKING.json');
 const earlier = require('../../docs/exam-intelligence/v3/EARLIER_PAPERS_WORKING.json');
 const working = { ...pilot.records, ...earlier.records };
+const pdfLinks = require('../exam-papers/pdf-links.js');
+const publicManifest = require('../exam-papers/g12/manifest.json');
 const widths = [320, 360, 390, 412, 768, 1280];
 
 function route(base, values = {}) {
@@ -62,7 +65,7 @@ async function checkPublic(base, browser) {
     [2026, 2025, 2024, 2023, 2022]);
   assert.deepEqual(loaded, ['/exam-papers/g12/manifest.json'], 'Do not load paper or chapter packs on the landing page');
   assert.equal(await page.locator('.ep-card a.ep-primary').count(), 5, 'Paper cards use Practise questions as primary CTA');
-  assert.equal(await page.locator('.ep-card a.ep-text-link[target="_blank"]').count(), 5, 'Paper cards keep official PDF as secondary link');
+  assert.equal(await page.locator('.ep-card a[download]').count(), 5, 'Paper cards offer Mathematics-only PDF downloads');
 
   const questionBundles = {};
   for (const session of ['2026-mar', '2025-mar', '2024-mar', '2023-mar', '2022-may']) {
@@ -77,9 +80,22 @@ async function checkPublic(base, browser) {
     assert.equal(await links.count(), paper.totals.selectableRecords);
     assert.deepEqual(await links.evaluateAll(anchors => anchors.map(anchor => anchor.dataset.examId)),
       paper.records.map(record => record.id));
-    assert.equal(await page.locator('.ep-paper-detail[open]').count(), 0, 'Paper details collapsed by default so question list is immediate');
-    assert.equal(await page.locator('.ep-paper-detail a.ep-text-link[target="_blank"]').getAttribute('href'),
-      paper.officialSource.pdfUrlWithPage);
+    const localPaper = publicManifest.papers.find(row => row.id === paper.id);
+    assert.equal(await page.locator('.ep-paper-detail[open]').count(), 0, 'Paper details collapsed by default');
+    await page.locator('.ep-paper-detail summary').click();
+    const downloadLink = page.locator('.ep-paper-detail a[download]');
+    assert.equal(await downloadLink.getAttribute('href'), pdfLinks.href(localPaper));
+    assert.equal(await downloadLink.getAttribute('download'), pdfLinks.filename(localPaper));
+    assert.equal(await downloadLink.getAttribute('target'), null, 'Maths paper download stays in the reader');
+    const downloadReady = page.waitForEvent('download');
+    await downloadLink.click();
+    const download = await downloadReady;
+    assert.equal(download.suggestedFilename(), pdfLinks.filename(localPaper));
+    assert.equal(download.url(), new URL(pdfLinks.href(localPaper), base).href);
+    const downloadedBytes = await fs.readFile(await download.path());
+    assert.equal(downloadedBytes.length, localPaper.mathsOnlyPdf.fileSizeBytes);
+    assert.equal(crypto.createHash('sha256').update(downloadedBytes).digest('hex'), localPaper.mathsOnlyPdf.sha256,
+      'Class 12 download must be the verified Mathematics extract');
     assert.match(await page.locator('main').innerText(), /54 selectable questions · \d+ tasks · 54 worked answers/);
     assert.equal(await page.locator('.ep-question-link .ep-difficulty').count(), 54, `${session}: difficulty tags on every question`);
     const previewTexts = await links.locator('.ep-preview').allInnerTexts();
@@ -98,6 +114,10 @@ async function checkPublic(base, browser) {
   assert.equal(await page.locator('.ep-question-text .ep-prompt').isVisible(), true, 'Complete question visible');
   assert.equal(await page.locator('#epSolution').isVisible(), true, 'Worked answer visible by default');
   assert.equal(await page.locator('#epReveal').getAttribute('aria-expanded'), 'true', 'Toggle reflects default-open solution');
+  const firstPaper = publicManifest.papers.find(row => row.year === 2026);
+  const firstRecord = inventory.papers.find(row => row.year === 2026).records.find(row => row.id === 'tn-dge-g12-2026-mar-maths-q32');
+  assert.equal(await page.locator('.ep-source a').first().getAttribute('href'),
+    pdfLinks.href(firstPaper, firstRecord.pdfPages[0]), 'Question source opens the same question inside the Mathematics extract');
   assert.match(await page.locator('.ep-lesson').innerText(), /AI-validated; human teacher review ongoing/);
   assert.doesNotMatch(await page.locator('.ep-lesson').innerText(), /Local review draft/);
   assert.equal(await page.locator('.ep-hint[open]').count(), 0, 'Hints must remain collapsed by default');
