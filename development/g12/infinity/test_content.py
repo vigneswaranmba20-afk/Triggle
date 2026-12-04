@@ -248,6 +248,38 @@ def validate():
             check_shared_latex(rule, lesson["id"])
         for field in ("title", "intuition", "reasoning", "application", "caution"):
             localized(lesson[field])
+    # The discriminant test assumes a genuine quadratic. Substituting an
+    # asymptote of the horizontal hyperbola gives the contradiction 0 = 1.
+    a, b = s.symbols("a b", positive=True)
+    slope, intercept = s.symbols("m c", real=True)
+    intersection = x**2/a**2 - (slope*x + intercept)**2/b**2 - 1
+    expected_discriminant = 4*(-a**2*slope**2 + b**2 + intercept**2)/(a**2*b**2)
+    assert s.simplify(s.discriminant(intersection, x) - expected_discriminant) == 0
+    for asymptote in (-b/a, b/a):
+        assert intersection.subs({slope: asymptote, intercept: 0}) == -1
+    assert r"c^2=a^2m^2-b^2,\qquad a^2m^2>b^2" in lessons["g12-ch5-ellipse-hyperbola-parameters"]["rules"]
+
+    # A line parallel to the plane makes zero angle with the plane and a
+    # right angle with its normal. The full plane family includes both planes.
+    line, normal = s.Matrix([1, 0, 0]), s.Matrix([0, 0, 1])
+    assert line.dot(normal) == s.cos(s.pi/2) == s.sin(0)
+    alpha, beta = s.symbols("alpha beta")
+    family = alpha*(x - 2) + beta*(y + 1)
+    assert family.subs({alpha: 0, beta: 1}) == y + 1
+    assert family.subs({alpha: 1, beta: 0}) == x - 2
+    assert r"\alpha(\mathbf r\cdot\mathbf n_1-d_1)+\beta(\mathbf r\cdot\mathbf n_2-d_2)=0" in lessons["g12-ch6-lines-planes-and-reflection"]["rules"]
+
+    # A particular step can be exact even for a nonlinear function.
+    cubic = x**3
+    error = s.factor(cubic.subs(x, 1+h) - cubic.subs(x, 1) - s.diff(cubic,x).subs(x, 1)*h)
+    assert error == h**2*(h+3)
+    assert error.subs(h,-3) == 0
+    assert error.subs(h,1) != 0
+    left, right = -x**2, x**2  # The two halves of x|x|.
+    assert left.subs(x, 0) == right.subs(x, 0)
+    assert s.diff(left, x, 2) == -2
+    assert s.diff(right, x, 2) == 2
+
     for question_id, entry in original.items():
         assert entry["concept"] in all_concepts, question_id
         assert all_concepts[entry["concept"]]["chapter"] == entry["chapter"], question_id
