@@ -1,0 +1,96 @@
+# PROJECT AEGIS FINAL
+
+Samacheer Maths · VER labs · 4 December 2026
+
+**Disposition** · Consolidated review candidate. Production release and independent editorial acceptance remain open.
+
+The consolidation branch starts at current `main` (`b7e76bd7e51993d820a34fe98486374a590fc062`), the merge of ZEN PR #568. GitHub showed 88 open pull requests at inspection, including the draft INFINITY V1.1 checkpoint #567. The Antigravity V1.2 head is `32439a30d96f49ed8ccad170e811a69b67db9c48`. The integration commit `f6fcb1a1` carries the relevant Grade 12 files and three guarded reader hooks onto ZEN. The existing homepage, student exam content and access policy use the current main implementation. [ZEN PR #568](https://github.com/vigneswaranmba20-afk/Triggle/pull/568) · [INFINITY PR #567](https://github.com/vigneswaranmba20-afk/Triggle/pull/567) · [V1.2 handoff](../infinity/REVIEW_HANDOFF.md)
+
+## Workstream counts
+
+| Workstream | Baseline | Corrected or integrated | Verified in AEGIS FINAL | Remaining |
+| --- | --- | --- | --- | --- |
+| Grade 9 fraction typography | 122 historical flags from a lookup that skipped the actual renderer mapping | Six displayed formula fields across five cards | Zero bare slash fractions in the corrected Grade 9 step and final-answer gate. 60 mobile, landscape and 200% text observations on the five affected cards | Full editorial typography review of other surfaces |
+| Grade 10 Tamil prompts | 11/151 Ch 2 and 78/94 Ch 8 populated in raw records. Their 140 and 16 missing values are supplied by the existing reader overlays | Zero new translations needed for availability | 151/151 Ch 2 and 94/94 Ch 8 prepared prompts and worked-step language fields. Paired page and mathematical review of all 9 Exercise 2.2 questions and all 16 Exercise 8.1 cards | Independent editor review. The 220 other Ch 2/8 cards have runtime presence and prior source evidence, with independent page-by-page reinspection pending |
+| Grade 9 and 10 curriculum | 843 and 939 prescribed terminal tasks in the AEGIS V1 source ledger | One missing zero-case justification repaired in Grade 9 Ex 3.12 Q1(iv) | 757 and 890 active reader cards including practice, with stable unique IDs, answer fields and worked steps. Maintained individual content tests and targeted independent calculations | Independent derivation-by-derivation sign-off across all 1,647 reader cards |
+| Grade 12 review | V1.1 checkpoint had 34 new lessons, 13 scenes and 44 original MCQs. Existing standard reader held 19 concept routes and 1,096 canonical exercises | 53 routes, including 34 new and 19 legacy. 18 scenes, 143 original MCQs, metadata for 250 textbook MCQs | 12 chapters, 92 exercise headings, both printed objective keys, 1,096 preserved rows, 72 canonical math scripts, 572 original choices and 162 scene states | 34 new lessons and 143 original MCQs await independent Tamil subject review, plus physical mobile and owner publication gates |
+| Source exceptions | 7 G9, 26 G10, 29 G12 | 62 dispositions reconciled by ID and retained | 33 prepared G9/10 cards have no single-answer auto-scoring for held records. All 29 G12 IDs match the generated Infinity hold list | 62 external source dispositions retained. Reopening requires evidence for the relevant edition or official clarification |
+| Hints and choice feedback | 20 Real Numbers MCQs shared seven stage hints and inherited older explanations. 16 geometry constructions shared one generic starting cue | 20 distinct bilingual MCQ hints and 20 distinct step explanations. 16 distinct bilingual construction cues | Existing G9 MCQ mathematics, choice order, stable IDs, bilingual cue uniqueness and 16 construction models | Remaining G9/10 repeated hints and per-option feedback audit across the full bank |
+| Public examination | Five papers per grade, May 2022 and March 2023–2026 | Zero paper or official wording changes | 10/10 live downloads, exact checked asset hashes, 122/122 original Mathematics pages matched for text and raster. Maintained Grade 10 reader gate covers 230 worked records. Grade 12 manifest lists 270 worked records | Independent solution-by-solution review across both banks |
+| Stability | ZEN on current main and existing Grade 12 production reader | Removed repeated Infinity breadcrumbs and repaired Grade 12 missing-asset HTTP status in the candidate | See regression and live evidence below | Complete local cross-browser regression and production observation after release |
+
+## Curriculum by chapter
+
+For Grades 9 and 10, prescribed tasks, previously reconciled reader tasks and bilingual source tasks use the 2025 AEGIS ledger. An exercise card can contain more than one prescribed task. Current reader cards include practice and retained navigation IDs where applicable. The Grade 12 source denominator is printed headings, including 11 introductory headings.
+
+
+| Grade | Chapter | Prescribed tasks | Existing reader tasks | Bilingual source tasks | Current reader cards | Holds |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| 9 | 1 Set Language | 176 | 176 | 175 | 121 | 1 |
+| 9 | 2 Real Numbers | 120 | 120 | 120 | 121 | 0 |
+| 9 | 3 Algebra | 227 | 227 | 225 | 226 | 2 |
+| 9 | 4 Geometry | 86 | 86 | 86 | 87 | 0 |
+| 9 | 5 Coordinate Geometry | 75 | 75 | 75 | 59 | 0 |
+| 9 | 6 Trigonometry | 54 | 54 | 51 | 49 | 3 |
+| 9 | 7 Mensuration | 42 | 42 | 41 | 37 | 1 |
+| 9 | 8 Statistics | 32 | 32 | 32 | 31 | 0 |
+| 9 | 9 Probability | 31 | 31 | 31 | 26 | 0 |
+| 10 | 1 Relations and Functions | 132 | 132 | 131 | 74 | 1 |
+| 10 | 2 Numbers and Sequences | 161 | 161 | 156 | 151 | 5 |
+| 10 | 3 Algebra | 236 | 236 | 234 | 237 | 2 |
+| 10 | 4 Geometry | 88 | 88 | 83 | 88 | 5 |
+| 10 | 5 Coordinate Geometry | 97 | 97 | 94 | 98 | 3 |
+| 10 | 6 Trigonometry | 69 | 69 | 62 | 86 | 7 |
+| 10 | 7 Mensuration | 62 | 62 | 62 | 62 | 0 |
+| 10 | 8 Statistics and Probability | 94 | 94 | 91 | 94 | 3 |
+
+[Grades 9 and 10 source ledger](CURRICULUM_COMPLETION_LEDGER.json)
+
+| Grade 12 chapter | Mapped / total headings | New and legacy concept routes | Scenes | Original MCQs | Textbook scored / held | Canonical exercise rows |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 Matrices and Determinants | 4/5 | 1 + 10 | 1 | 24 | 23 / 2 | 91 |
+| 2 Complex Numbers | 8/8 | 1 + 9 | 1 | 23 | 24 / 1 | 112 |
+| 3 Theory of Equations | 8/9 | 4 + 0 | 1 | 12 | 3 / 7 | 55 |
+| 4 Inverse Trigonometric Functions | 9/10 | 3 + 0 | 2 | 9 | 19 / 1 | 81 |
+| 5 Two-Dimensional Analytical Geometry | 6/7 | 3 + 0 | 2 | 9 | 22 / 3 | 93 |
+| 6 Vector Algebra | 9/10 | 3 + 0 | 1 | 9 | 22 / 3 | 102 |
+| 7 Differential Calculus | 9/10 | 4 + 0 | 2 | 12 | 16 / 4 | 125 |
+| 8 Partial Derivatives | 5/6 | 3 + 0 | 2 | 9 | 12 / 3 | 94 |
+| 9 Integration | 8/9 | 4 + 0 | 2 | 12 | 18 / 2 | 75 |
+| 10 Differential Equations | 7/8 | 2 + 0 | 2 | 6 | 25 / 0 | 107 |
+| 11 Probability Distributions | 5/6 | 4 + 0 | 1 | 12 | 17 / 3 | 86 |
+| 12 Discrete Mathematics | 2/3 | 2 + 0 | 1 | 6 | 20 / 0 | 75 |
+
+[Grade 12 curriculum section map](../infinity/sections-2025.json) · [Grade 12 MCQ reconciliation](../infinity/V1_2_MCQ_RECONCILIATION.json)
+
+## Mathematical and bilingual findings
+
+- The Grade 9 AF-01 audit called two nonexistent presentation getters, so its historical count missed the notation the reader already loaded. The corrected audit runs the same student-record preparation as the reader and checks its Grade 9 presentation lookup, bilingual answers and Tamil equation overrides. The existing plain-text fallbacks remain available.
+- Grade 9 Ex 3.1 Q1(vi) now renders both one-third powers as stacked superscript fractions through the authored notation overlay. Ex 3.3 Q2(ii) and Ex 3.12 Q1(iv) have stacked Tamil final answers. Ex 3.10 Q2(ii) renders the actual division of the entire second equation by three. Ex 5.4 Q6 groups a negative fractional numerator and a fractional denominator on separate aligned lines.
+- Grade 9 Ex 3.12 Q1(iv) now establishes the zero branch before dividing by the product of the unknowns. Independently, either zero makes both zero. For nonzero variables the linear system for their reciprocals gives 1 and 2/3. Substitution verifies both ordered pairs in both original equations. Independent checks also gave a remainder of 3/2 in Ex 3.3 Q2(ii), coincident lines in Ex 3.10 Q2(ii), and section-division ratio 1:2 with y = −3 in Ex 5.4 Q6.
+- The paired Grade 10 Exercise 2.2 pages are PDF p. 52 in English and pp. 52–53 in Tamil. Exercise 8.1 uses English pp. 319–320 and Tamil pp. 328–329. The Grade 10 PDFs match the 2025 source digests. The audit checked the reader fields after the overlays and retained the English and Tamil originals for known source differences.
+- Grade 10 Exercise 2.2 independently gives HCF 10,101 in Q3, factorization exponents 9 and 3 in Q4, exponents 3, 4, 2 and 1 for primes 2, 3, 5 and 7 in Q5, LCM 2,040 and HCF 34 in Q6, and 999,720 in Q7. In Q8 the literal least positive value is 7. The answer 3,647 requires positive quotients. The least common multiple in Q9 is 2,520.
+- Grade 10 Exercise 8.1 was checked using exact weighted sums and population variance. Q5 provides nine wages in both books while Tamil says ten workers. The nine listed values give variance 2,000/9 and standard deviation 20√5/3. The existing Tamil answer identifies this conditional calculation. The day in Q6 has 156 strikes with variance 143/12 across the 24 hours. The corrected mean and variance in Q14 are 60.5 and 4,271/20. Q15 yields the unordered pair 6 and 8. [Textbook edition digests](../reference-library/2025-user-textbook-manifest.json) · [Exercise 8.1 page evidence](../../site/data/textbook-fidelity/g10-ch8-ex8-1-bilingual.json)
+- All four Grade 12 PDF digests, 92 paired exercise headings and all 12 printed objective keys matched the 2025 references. The maintained audit reports 73 Chapter 2 records with differing inline expression counters. These are review signals and include differences in prose and typesetting. Further semantic adjudication is pending. The maintained scripts exercise exact arithmetic, symbolic derivations, numerical checks and answer choices with different coverage by chapter. A pass on all 72 scripts leaves item-by-item human mathematical and editorial review open.
+- The Tamil Nadu Textbook Corporation publishes 2026–27 distribution notices. The reviewed Mathematics print imprints and actual pages establish the revised 2025 edition. Equivalent prescribed printings for the 2026–27 school year still require paired authoritative page and imprint evidence. [Tamil Nadu Textbook Corporation](https://textbookcorp.in/)
+
+## Source exceptions and assessment
+
+[Final source exception register](FINAL_SOURCE_RECONCILIATION.json) tracks all 62 previously reported records. It keeps the historical source category, observed scoring treatment and applicable worked-solution route. Examples include alternate valid Grade 9 answers for coincident trigonometric values, language-specific Grade 12 minimum and maximum modulus choices, and Grade 12 cases where an answer derived by differentiation fails the original integral condition. The 33 Grade 9 and 10 source-held records still have worked reader cards. The historical register flags 10 with explicit reader clarification and 23 with other source notes or conditional working to inspect for disclosure placement. [AEGIS V1 register](SOURCE_EXCEPTION_REGISTER.json) · [Grade 12 math and Tamil handoff](../infinity/V1_2_MATH_AND_TAMIL_AUDIT.json)
+
+The prepared Grade 9 and Grade 10 readers expose 79 and 48 cards respectively with direct choice scoring. That count covers only records wired to that control. It excludes additional choices embedded in textbook prose and separate practice surfaces. The Grade 12 review bank includes 221 scored textbook items and 29 held items. Every textbook item has concept, difficulty and bilingual hint metadata. Its 53 concept checks provide conceptual feedback on wrong choices. Full option-specific editorial review of those checks remains open. The 143 original Grade 12 MCQs use individual bilingual choices and explanations and passed the maintained SymPy verification for 572 presented options.
+
+## Exam and product evidence
+
+- Both grade routes retain the five official Mathematics papers. Downloaded live bytes match each recorded SHA-256. Comparing each extract with the official TNDGE volume gave exact page text and pixel matches for Grade 10’s 56 pages and Grade 12’s 66 pages using MuPDF. Calendar years, original numbering and paper subjects were checked. The existing Grade 10 browser test covers paper filters, question routing, language switch, figures, external references and 200% text. Grade 12 exam download integration remains on its established reader route. [Official question bank](https://apply1.tndge.org/dge-notification/questbank) · [Live exam reader](https://samacheermaths.in/site/exam-papers/)
+- The standard Grade 12 build weighs 5,245,304 bytes and the opt-in review build 5,893,750 bytes before service workers. Both canonical exercise payloads have SHA-256 `ba572c13d442ad4e6d3bda96bc2a826a4e02110be6092a27c2d3441cbc37516a`. The standard build excludes Infinity assets. The review build requires `--infinity-review` and a separate output directory.
+- The live Grade 12 asset URL for the absent INFINITY script returned the homepage as HTML with HTTP 200. The candidate Cloudflare worker sends 404 for successful HTML fallback responses to missing static assets after the same access checks. Production never served the INFINITY script in that observation. Both public and authenticated locked response paths have a focused regression.
+- Maintained checks cover the Grade 9 and 10 adaptive reader, diagrams, progress restoration and offline flows. The Android web bundle passed 12 unit groups and 27 browser scenarios, including offline startup, incremental upgrade, rollback, corrupt payload rejection and 844 × 390 landscape. These are browser observations. Physical Android, iOS, TalkBack and VoiceOver checks remain open. The Android APK and AAB publication step belongs to the subsequent packaging assignment.
+- SpeedGuard build measurement was 272,365 bytes of compressed home wire assets, 143,341 for JavaScript and 80,231 for CSS in the baseline run. Launchpad Chromium observations reported 689 ms cold, 669 ms warm and 127 ms for an offline refreshed lesson. These are single-workspace observations. Physical-device timing and field performance remain open.
+- Video assets and both existing shortlists were preserved. The full product video suite executes along with `npm test`. Direct media playback verification on production remains a separate check.
+
+## Release status
+
+The production baseline at observation was the ZEN merge. Its GitHub Cloudflare mirror completed successfully in run `47336258640`, and live Mathematics files and the live Grade 12 question bank were checked directly. Candidate changes are for the isolated branch. The established main workflow publishes only after its required checks. A pull request targeting main with the changed `site/index.html` would also trigger the Android workflow’s signed release AAB packaging when signing is configured. The consolidation branch is the safe handoff within the current Android scope. [Production](https://samacheermaths.in/) · [Baseline Cloudflare deployment](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47336258640) · [Android workflow](../../.github/workflows/android-build.yml)
+
+Owner authorization is still required to publish Grade 12 INFINITY after independent Tamil subject-editor review, physical-device and screen-reader verification, and confirmation of the applicable prescribed edition. Official clarification remains necessary to close textbook holds where the source is ambiguous or contradictory. An exhaustive independent mathematics review and unsatisfied regression gates remain release blockers.

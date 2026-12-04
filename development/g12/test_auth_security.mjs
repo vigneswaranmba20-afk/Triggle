@@ -354,6 +354,23 @@ async function runUnitAndSecurityChecks(worker) {
   assert.equal(pubData.status, 200);
   assert.equal(pubData.headers.get('X-G12-Access-Mode'), 'PUBLIC');
 
+  // A Pages HTML fallback is valid for the navigation shell, but never for a
+  // missing Grade 12 asset. Locked mode still authorizes requests before lookup.
+  const missingAsset = httpsBase + '/site/g12-preview/infinity-content.js';
+  const pagesFallback = { fetch: async () => new Response('<html>Site shell</html>', {
+    headers: { 'Content-Type': 'text/html; charset=utf-8' },
+  }) };
+  for (const mode of ['PUBLIC', 'LOCKED']) {
+    const res = await worker.handleRequest(
+      new Request(missingAsset, { headers: { Cookie: cookiePair } }),
+      { ...env, G12_ACCESS_MODE: mode, ASSETS: pagesFallback },
+      { nowSeconds: now + 10 },
+    );
+    assert.equal(res.status, 404);
+    assert.equal(res.headers.get('X-G12-Access-Mode'), mode);
+    assert.equal((await res.json()).error, 'not_found');
+  }
+
   console.log('PASS server-side auth security: fail-closed, leading-zero, HMAC cookies, 8h expiry, tampering, CSRF, rate-limit, logout, route protection & PUBLIC switch');
 }
 

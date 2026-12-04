@@ -1,0 +1,1554 @@
+{
+  "edition": "TN SCERT revised 2025",
+  "baselineCommit": "b7e76bd7e51993d820a34fe98486374a590fc062",
+  "scope": "Reconciles prior identifiers and current scoring/solution handling. Source interpretations retain the original PDF audit and exercise evidence. External errata or editorial approval remain open.",
+  "priorRegisters": [
+    "SOURCE_EXCEPTION_REGISTER.json",
+    "../infinity/V1_2_MCQ_RECONCILIATION.json"
+  ],
+  "totals": {
+    "baseline": 62,
+    "classified": 62,
+    "runtimeDispositionChecked": 62,
+    "sourceHoldsRetained": 62
+  },
+  "items": [
+    {
+      "id": "g9/ch1/ex1.7/q12/whole",
+      "grade": 9,
+      "exercise": "1.7",
+      "classification": "Ambiguous source statement",
+      "legacyClassification": "ambiguous-source-statement",
+      "applicationCards": [
+        "g9-ch1-ex1.7-q12"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            43
+          ],
+          "printedPages": [
+            37
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            46
+          ],
+          "printedPages": [
+            40
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": "Neither source states that all 50 boys play at least one game. The overlap is 5 plus the number who play neither, so the keyed 5 is conditional.",
+        "ta": "Neither source states that all 50 boys play at least one game. The overlap is 5 plus the number who play neither, so the keyed 5 is conditional."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g9/ch3/ex3.15/q9/whole",
+      "grade": 9,
+      "exercise": "3.15",
+      "classification": "Multiple valid answers",
+      "legacyClassification": "ambiguous-source-statement",
+      "applicationCards": [
+        "g9-ch3-ex3.15-q9"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            140
+          ],
+          "printedPages": [
+            134
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            151
+          ],
+          "printedPages": [
+            145
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": "By the remainder theorem, p(a)=0 makes x−a both a divisor and a factor. Each is a printed option in both editions.",
+        "ta": "By the remainder theorem, p(a)=0 makes x−a both a divisor and a factor. Each is a printed option in both editions."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g9/ch3/ex3.15/q28/whole",
+      "grade": 9,
+      "exercise": "3.15",
+      "classification": "Multiple valid answers",
+      "legacyClassification": "ambiguous-source-statement",
+      "applicationCards": [
+        "g9-ch3-ex3.15-q28"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            142
+          ],
+          "printedPages": [
+            136
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            152
+          ],
+          "printedPages": [
+            146
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": "Neither source says the primes are distinct. Repeating the same prime gives that prime as the GCD, including the other listed value 2.",
+        "ta": "Neither source says the primes are distinct. Repeating the same prime gives that prime as the GCD, including the other listed value 2."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g9/ch6/ex6.1/q6/whole",
+      "grade": 9,
+      "exercise": "6.1",
+      "classification": "Ambiguous source statement",
+      "legacyClassification": "ambiguous-source-statement",
+      "applicationCards": [
+        "c9-exercise-6-1-q6"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            233
+          ],
+          "printedPages": [
+            227
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            247
+          ],
+          "printedPages": [
+            241
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": "Neither edition restricts the sign of b. For a = 3, b = −4 and acute θ with sin θ = 3/5, b sin θ = −12/5 while a cos θ = 12/5.",
+        "ta": "Neither edition restricts the sign of b. For a = 3, b = −4 and acute θ with sin θ = 3/5, b sin θ = −12/5 while a cos θ = 12/5."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g9/ch6/ex6.5/q5/whole",
+      "grade": 9,
+      "exercise": "6.5",
+      "classification": "Multiple valid answers",
+      "legacyClassification": "ambiguous-source-statement",
+      "applicationCards": [
+        "c9-exercise-6-5-q5"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            246
+          ],
+          "printedPages": [
+            240
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            260
+          ],
+          "printedPages": [
+            254
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": true,
+      "evidence": {
+        "en": "Both 30° and 60° satisfy the printed equation 2 sin(2θ) = √3. Both are listed choices.",
+        "ta": "Both 30° and 60° satisfy the printed equation 2 sin(2θ) = √3. Both are listed choices."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g9/ch6/ex6.5/q6/whole",
+      "grade": 9,
+      "exercise": "6.5",
+      "classification": "Confirmed textbook discrepancy",
+      "legacyClassification": "incorrect-textbook-answer-key",
+      "applicationCards": [
+        "c9-exercise-6-5-q6"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            246
+          ],
+          "printedPages": [
+            240
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            260
+          ],
+          "printedPages": [
+            254
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": true,
+      "evidence": {
+        "en": "Both books give 3 sin(70°) sec(20°) + 2 sin(49°) sec(51°). It is about 5.3985 and none of the printed choices is exact.",
+        "ta": "Both books give 3 sin(70°) sec(20°) + 2 sin(49°) sec(51°). It is about 5.3985 and none of the printed choices is exact."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g9/ch7/ex7.4/q7/whole",
+      "grade": 9,
+      "exercise": "7.4",
+      "classification": "Multiple valid answers",
+      "legacyClassification": "ambiguous-source-statement",
+      "applicationCards": [
+        "g9-ch7-ex7.4-q7"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            270
+          ],
+          "printedPages": [
+            264
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            285
+          ],
+          "printedPages": [
+            279
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": "Both editions ask for the area ratio and list 4:9 and 16:36. Both answer appendices choose 4:9. The question does not ask for simplest form.",
+        "ta": "Both editions ask for the area ratio and list 4:9 and 16:36. Both answer appendices choose 4:9. The question does not ask for simplest form."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch1/ex1.5/q5/whole",
+      "grade": 10,
+      "exercise": "1.5",
+      "classification": "Ambiguous source statement",
+      "legacyClassification": "ambiguous-source-statement",
+      "applicationCards": [
+        "c10-1-1-5-q5"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            37
+          ],
+          "printedPages": [
+            31
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            39
+          ],
+          "printedPages": [
+            33
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": "The printed key assumes unrestricted natural-number source sets. The answer gives the image conditionally on the unspecified sets.",
+        "ta": "The printed key assumes unrestricted natural-number source sets. The answer gives the image conditionally on the unspecified sets."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch2/ex2.2/q8/whole",
+      "grade": 10,
+      "exercise": "2.2",
+      "classification": "Confirmed textbook discrepancy",
+      "legacyClassification": "incorrect-textbook-answer-key",
+      "applicationCards": [
+        "c10-2-ex2-2-q8"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            52
+          ],
+          "printedPages": [
+            46
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            53
+          ],
+          "printedPages": [
+            47
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": "Literal minimum 7 with zero quotients. The keyed minimum 3647 requires positive quotients.",
+        "ta": "Literal minimum 7 with zero quotients. The keyed minimum 3647 requires positive quotients."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch2/ex2.7/q12/whole",
+      "grade": 10,
+      "exercise": "2.7",
+      "classification": "Ambiguous source statement",
+      "legacyClassification": "ambiguous-source-statement",
+      "applicationCards": [
+        "c10-2-ex2-7-q12"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            79
+          ],
+          "printedPages": [
+            73
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            79
+          ],
+          "printedPages": [
+            73
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": "The claim requires a condition on the bases, such as positivity. With a,b,c=1,3/2,2 and x,y,z=1,−1,1 the expression is −1.",
+        "ta": "The claim requires a condition on the bases, such as positivity. With a,b,c=1,3/2,2 and x,y,z=1,−1,1 the expression is −1."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch2/ex2.10/q1/whole",
+      "grade": 10,
+      "exercise": "2.10",
+      "classification": "English/Tamil source mismatch",
+      "legacyClassification": "translation-mismatch",
+      "applicationCards": [
+        "c10-2-ex2-10-q1"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            88
+          ],
+          "printedPages": [
+            82
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            88
+          ],
+          "printedPages": [
+            82
+          ]
+        }
+      },
+      "heldLanguages": [
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": null,
+        "ta": "Tamil calls q and r positive. Exact division permits r=0, and under positive r two printed choices hold."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch2/ex2.unit/q4/whole",
+      "grade": 10,
+      "exercise": "2.unit",
+      "classification": "Confirmed textbook discrepancy",
+      "legacyClassification": "contradictory-source-statement",
+      "applicationCards": [
+        "c10-2-unit-q4"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            89
+          ],
+          "printedPages": [
+            83
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            89
+          ],
+          "printedPages": [
+            83
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": "The printed universal quantifier fails. The equality 107=4q+3 holds only for q=26.",
+        "ta": null
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch2/ex2.unit/q7/whole",
+      "grade": 10,
+      "exercise": "2.unit",
+      "classification": "English/Tamil source mismatch",
+      "legacyClassification": "translation-mismatch",
+      "applicationCards": [
+        "c10-2-unit-q7"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            89
+          ],
+          "printedPages": [
+            83
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            90
+          ],
+          "printedPages": [
+            84
+          ]
+        }
+      },
+      "heldLanguages": [
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": null,
+        "ta": "The printed Tamil sentence equates the constant gap between the sequences to their own common difference, which need not be the same."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch3/ex3.13/q4/whole",
+      "grade": 10,
+      "exercise": "3.13",
+      "classification": "Ambiguous source statement",
+      "legacyClassification": "ambiguous-source-statement",
+      "applicationCards": [
+        "c10-3-ex3-13-q4"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            125
+          ],
+          "printedPages": [
+            119
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            127
+          ],
+          "printedPages": [
+            121
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": true,
+      "evidence": {
+        "en": "The claim about distinct roots fails when a=b. In particular, a=b=1 gives a linear equation, and a=b=0 gives an identity.",
+        "ta": "The claim about distinct roots fails when a=b. In particular, a=b=1 gives a linear equation, and a=b=0 gives an identity."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch3/ex3.20/q11/whole",
+      "grade": 10,
+      "exercise": "3.20",
+      "classification": "English/Tamil source mismatch",
+      "legacyClassification": "translation-mismatch",
+      "applicationCards": [
+        "c10-3-ex3-20-q11"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            161
+          ],
+          "printedPages": [
+            155
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            165
+          ],
+          "printedPages": [
+            159
+          ]
+        }
+      },
+      "heldLanguages": [
+        "ta"
+      ],
+      "establishedReaderClarification": true,
+      "evidence": {
+        "en": "The Tamil prompt reverses the English squared-roots premise. The keyed geometric progression does not follow from the Tamil premise.",
+        "ta": "The Tamil prompt reverses the English squared-roots premise. The keyed geometric progression does not follow from the Tamil premise."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch4/ex4.2/q8/i",
+      "grade": 10,
+      "exercise": "4.2",
+      "classification": "Confirmed textbook discrepancy",
+      "legacyClassification": "contradictory-source-statement",
+      "applicationCards": [
+        "c10-4-ex4-2-q8-i"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            188
+          ],
+          "printedPages": [
+            182
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            194
+          ],
+          "printedPages": [
+            188
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": "AB + BD + DC = AC in both editions. The existing student card explains the collinearity and is retained for bookmarks and progress.",
+        "ta": "AB + BD + DC = AC in both editions. The existing student card explains the collinearity and is retained for bookmarks and progress."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch4/ex4.unit/q6/i",
+      "grade": 10,
+      "exercise": "4.unit",
+      "classification": "Ambiguous source statement",
+      "legacyClassification": "ambiguous-source-statement",
+      "applicationCards": [
+        "c10-4-unit-q6-i"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            207
+          ],
+          "printedPages": [
+            201
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            214
+          ],
+          "printedPages": [
+            208
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": true,
+      "evidence": {
+        "en": "Both editions omit the required order of E and D. With E on the C side of D, the ax term in the formula for b² has the opposite sign.",
+        "ta": "Both editions omit the required order of E and D. With E on the C side of D, the ax term in the formula for b² has the opposite sign."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch4/ex4.unit/q6/ii",
+      "grade": 10,
+      "exercise": "4.unit",
+      "classification": "Ambiguous source statement",
+      "legacyClassification": "ambiguous-source-statement",
+      "applicationCards": [
+        "c10-4-unit-q6-ii"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            207
+          ],
+          "printedPages": [
+            201
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            214
+          ],
+          "printedPages": [
+            208
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": true,
+      "evidence": {
+        "en": "Both editions omit the required order of E and D. With E on the C side of D, the ax term in the formula for c² has the opposite sign.",
+        "ta": "Both editions omit the required order of E and D. With E on the C side of D, the ax term in the formula for c² has the opposite sign."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch4/ex4.unit/q8/whole",
+      "grade": 10,
+      "exercise": "4.unit",
+      "classification": "Insufficient authoritative evidence",
+      "legacyClassification": "insufficient-source-evidence",
+      "applicationCards": [
+        "c10-4-unit-q8"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            207
+          ],
+          "printedPages": [
+            201
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            214
+          ],
+          "printedPages": [
+            208
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": "The location and height of the light are unspecified. The keyed shadow length assumes a point light at height 30.",
+        "ta": "The location and height of the light are unspecified. The keyed shadow length assumes a point light at height 30."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch4/ex4.unit/q10/whole",
+      "grade": 10,
+      "exercise": "4.unit",
+      "classification": "Insufficient authoritative evidence",
+      "legacyClassification": "insufficient-source-evidence",
+      "applicationCards": [
+        "c10-4-unit-q10"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            207
+          ],
+          "printedPages": [
+            201
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            214
+          ],
+          "printedPages": [
+            208
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": true,
+      "evidence": {
+        "en": "Neither edition links F to D and E. The appendix value 6 would follow from Ceva if all three points were internal and CD, AE and BF were concurrent.",
+        "ta": "Neither edition links F to D and E. The appendix value 6 would follow from Ceva if all three points were internal and CD, AE and BF were concurrent."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch5/ex5.2/q12/whole",
+      "grade": 10,
+      "exercise": "5.2",
+      "classification": "Confirmed textbook discrepancy",
+      "legacyClassification": "contradictory-source-statement",
+      "applicationCards": [
+        "c10-5-ex5-2-q12"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            227
+          ],
+          "printedPages": [
+            221
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            234
+          ],
+          "printedPages": [
+            228
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": "ABCD in the printed vertex order self-crosses. The four points give the pictured trapezium in order ABDC.",
+        "ta": "ABCD in the printed vertex order self-crosses. The four points give the pictured trapezium in order ABDC."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch5/ex5.3/q11/i",
+      "grade": 10,
+      "exercise": "5.3",
+      "classification": "Insufficient authoritative evidence",
+      "legacyClassification": "insufficient-source-evidence",
+      "applicationCards": [
+        "c10-5-ex5-3-q11-i"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            236
+          ],
+          "printedPages": [
+            230
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            243
+          ],
+          "printedPages": [
+            237
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": "The source defines the dependent variable as a proportion. Converting it to MB requires a total storage size.",
+        "ta": "The source defines the dependent variable as a proportion. Converting it to MB requires a total storage size."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch5/ex5.5/q12/whole",
+      "grade": 10,
+      "exercise": "5.5",
+      "classification": "Confirmed textbook discrepancy",
+      "legacyClassification": "incorrect-textbook-answer-key",
+      "applicationCards": [
+        "c10-5-ex5-5-q12"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            242
+          ],
+          "printedPages": [
+            236
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            250
+          ],
+          "printedPages": [
+            244
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": true,
+      "evidence": {
+        "en": "The exact y-intercept is 21/8 = 2.625, absent from the four choices. Option A requires rounding.",
+        "ta": "The exact y-intercept is 21/8 = 2.625, absent from the four choices. Option A requires rounding."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch6/ex6.1/q7/i",
+      "grade": 10,
+      "exercise": "6.1",
+      "classification": "Confirmed textbook discrepancy",
+      "legacyClassification": "contradictory-source-statement",
+      "applicationCards": [
+        "c10-6-ex6-1-q7-i"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            256
+          ],
+          "printedPages": [
+            250
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            264
+          ],
+          "printedPages": [
+            258
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": "No real angle has sin θ + cos θ = √3 since the maximum is √2.",
+        "ta": "No real angle has sin θ + cos θ = √3 since the maximum is √2."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch6/ex6.1/q7/ii",
+      "grade": 10,
+      "exercise": "6.1",
+      "classification": "Confirmed textbook discrepancy",
+      "legacyClassification": "contradictory-source-statement",
+      "applicationCards": [
+        "c10-6-ex6-1-q7-ii"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            256
+          ],
+          "printedPages": [
+            250
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            264
+          ],
+          "printedPages": [
+            258
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": "The premise forces tan θ = 1/√3. Both the triple-angle tangent and the displayed quotient are undefined.",
+        "ta": "The premise forces tan θ = 1/√3. Both the triple-angle tangent and the displayed quotient are undefined."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch6/ex6.unit/q3/whole",
+      "grade": 10,
+      "exercise": "6.unit",
+      "classification": "Ambiguous source statement",
+      "legacyClassification": "ambiguous-source-statement",
+      "applicationCards": [
+        "c10-6-unit-q3"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            273
+          ],
+          "printedPages": [
+            267
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            281
+          ],
+          "printedPages": [
+            275
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": "The desired conclusion requires nonzero sine and cosine. Both givens also hold for θ=0°, x=y=0.",
+        "ta": "The desired conclusion requires nonzero sine and cosine. Both givens also hold for θ=0°, x=y=0."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch6/ex6.unit/q7/i",
+      "grade": 10,
+      "exercise": "6.unit",
+      "classification": "Ambiguous source statement",
+      "legacyClassification": "ambiguous-source-statement",
+      "applicationCards": [
+        "c10-6-unit-q7-i"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            273
+          ],
+          "printedPages": [
+            267
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            281
+          ],
+          "printedPages": [
+            275
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": "The first 35° angle has no reference axis. The printed key measures westward from north.",
+        "ta": "The first 35° angle has no reference axis. The printed key measures westward from north."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch6/ex6.unit/q7/ii",
+      "grade": 10,
+      "exercise": "6.unit",
+      "classification": "Ambiguous source statement",
+      "legacyClassification": "ambiguous-source-statement",
+      "applicationCards": [
+        "c10-6-unit-q7-ii"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            273
+          ],
+          "printedPages": [
+            267
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            281
+          ],
+          "printedPages": [
+            275
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": "The first 35° angle has no reference axis. The printed key measures westward from north.",
+        "ta": "The first 35° angle has no reference axis. The printed key measures westward from north."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch6/ex6.unit/q7/iii",
+      "grade": 10,
+      "exercise": "6.unit",
+      "classification": "English/Tamil source mismatch",
+      "legacyClassification": "translation-mismatch",
+      "applicationCards": [
+        "c10-6-unit-q7-iii"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            273
+          ],
+          "printedPages": [
+            267
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            281
+          ],
+          "printedPages": [
+            275
+          ]
+        }
+      },
+      "heldLanguages": [
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": null,
+        "ta": "The Tamil wording describes a change in angle. Its north reference comes from the English bearing and the answer key."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch6/ex6.unit/q7/iv",
+      "grade": 10,
+      "exercise": "6.unit",
+      "classification": "English/Tamil source mismatch",
+      "legacyClassification": "translation-mismatch",
+      "applicationCards": [
+        "c10-6-unit-q7-iv"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            273
+          ],
+          "printedPages": [
+            267
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            281
+          ],
+          "printedPages": [
+            275
+          ]
+        }
+      },
+      "heldLanguages": [
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": null,
+        "ta": "The Tamil wording describes a change in angle. Its north reference comes from the English bearing and the answer key."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch8/ex8.1/q5/whole",
+      "grade": 10,
+      "exercise": "8.1",
+      "classification": "English/Tamil source mismatch",
+      "legacyClassification": "translation-mismatch",
+      "applicationCards": [
+        "c10-8-ex8-1-q5"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            319
+          ],
+          "printedPages": [
+            313
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            328
+          ],
+          "printedPages": [
+            322
+          ]
+        }
+      },
+      "heldLanguages": [
+        "ta"
+      ],
+      "establishedReaderClarification": false,
+      "evidence": {
+        "en": null,
+        "ta": "Tamil specifies ten workers but lists nine wages. Only the nine-entry calculation is determined."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch8/ex8.4/q1/whole",
+      "grade": 10,
+      "exercise": "8.4",
+      "classification": "Confirmed textbook discrepancy",
+      "legacyClassification": "contradictory-source-statement",
+      "applicationCards": [
+        "c10-8-ex8-4-q1"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            335
+          ],
+          "printedPages": [
+            329
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            347
+          ],
+          "printedPages": [
+            341
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": true,
+      "evidence": {
+        "en": "BILINGUAL_SOURCE_MATH_CONTRADICTION: Both English and Tamil 2025 editions print P(A)=2/3, P(B)=2/5, P(A∪B)=1/3, violating P(A∪B) >= P(A).",
+        "ta": "BILINGUAL_SOURCE_MATH_CONTRADICTION: Both English and Tamil 2025 editions print P(A)=2/3, P(B)=2/5, P(A∪B)=1/3, violating P(A∪B) >= P(A)."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g10/ch8/ex8.5/q11/whole",
+      "grade": 10,
+      "exercise": "8.5",
+      "classification": "Ambiguous source statement",
+      "legacyClassification": "ambiguous-source-statement",
+      "applicationCards": [
+        "c10-8-ex8-5-q11"
+      ],
+      "sourcePages": {
+        "en": {
+          "pdfPages": [
+            336
+          ],
+          "printedPages": [
+            330
+          ]
+        },
+        "ta": {
+          "pdfPages": [
+            349
+          ],
+          "printedPages": [
+            343
+          ]
+        }
+      },
+      "heldLanguages": [
+        "en",
+        "ta"
+      ],
+      "establishedReaderClarification": true,
+      "evidence": {
+        "en": "The question omits the number of pages. The English and Tamil keys disagree. See the Chapter 8 release report.",
+        "ta": "The question omits the number of pages. The English and Tamil keys disagree. See the Chapter 8 release report."
+      },
+      "disposition": "Printed question and worked solution retained. The prepared reader has no single-answer scorer for these cards."
+    },
+    {
+      "id": "g12-ch1-ex1.8-q1",
+      "grade": 12,
+      "exercise": "1.8",
+      "classification": "Ambiguous source statement",
+      "legacyClassification": "source_discrepancy_file",
+      "evidence": "The determinant equality by itself can hold for individual matrices of other orders. Option 2 follows when it is an identity in A.",
+      "solutionRoute": "#g12-ch1-ex1.8-q1",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch1-ex1.8-q22",
+      "grade": 12,
+      "exercise": "1.8",
+      "classification": "Multiple valid answers",
+      "legacyClassification": "no_unique_key",
+      "evidence": "Two exact roots lie in the stated interval, options 2 and 4. The printed key selects only option 4.",
+      "solutionRoute": "#g12-ch1-ex1.8-q22",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch2-ex2.9-q8",
+      "grade": 12,
+      "exercise": "2.9",
+      "classification": "English/Tamil source mismatch",
+      "legacyClassification": "language_specific_key",
+      "evidence": "English asks for the minimum modulus 1, Tamil for the maximum modulus 3. Both are attainable.",
+      "solutionRoute": "#g12-ch2-ex2.9-q8",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch3-ex3.7-q4",
+      "grade": 12,
+      "exercise": "3.7",
+      "classification": "Ambiguous source statement",
+      "legacyClassification": "source_discrepancy_file",
+      "evidence": "Reciprocals of the roots require a nonzero constant term r. The displayed answer is conditional on that restriction.",
+      "solutionRoute": "#g12-ch3-ex3.7-q4",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch3-ex3.7-q5",
+      "grade": 12,
+      "exercise": "3.7",
+      "classification": "English/Tamil source mismatch",
+      "legacyClassification": "source_discrepancy_file",
+      "evidence": "The multiplier of the cubic term is written differently in the two media. The rational-root calculation gives 4/5 in both.",
+      "solutionRoute": "#g12-ch3-ex3.7-q5",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch3-ex3.7-q6",
+      "grade": 12,
+      "exercise": "3.7",
+      "classification": "Ambiguous source statement",
+      "legacyClassification": "source_discrepancy_file",
+      "evidence": "The boundary values k = ±6 yield repeated roots. The printed key includes equality by counting multiplicity.",
+      "solutionRoute": "#g12-ch3-ex3.7-q6",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch3-ex3.7-q7",
+      "grade": 12,
+      "exercise": "3.7",
+      "classification": "Confirmed textbook discrepancy",
+      "legacyClassification": "source_discrepancy_file",
+      "evidence": "Both stems omit the equation’s right-hand side. The worked answer states the interpretation that sets the expression equal to zero.",
+      "solutionRoute": "#g12-ch3-ex3.7-q7",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch3-ex3.7-q8",
+      "grade": 12,
+      "exercise": "3.7",
+      "classification": "Confirmed textbook discrepancy",
+      "legacyClassification": "no_unique_key",
+      "evidence": "The printed key supplies a necessary condition only. None of the listed conditions is sufficient as written.",
+      "solutionRoute": "#g12-ch3-ex3.7-q8",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch3-ex3.7-q9",
+      "grade": 12,
+      "exercise": "3.7",
+      "classification": "English/Tamil source mismatch",
+      "legacyClassification": "language_specific_key",
+      "evidence": "The mathematically correct root classification is printed as a selectable choice in English only.",
+      "solutionRoute": "#g12-ch3-ex3.7-q9",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch3-ex3.7-q10",
+      "grade": 12,
+      "exercise": "3.7",
+      "classification": "English/Tamil source mismatch",
+      "legacyClassification": "source_discrepancy_file",
+      "evidence": "English uses inconsistent summation indices. Tamil uses one index. The answer treats the count as including multiplicities.",
+      "solutionRoute": "#g12-ch3-ex3.7-q10",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch4-ex4.6-q10",
+      "grade": 12,
+      "exercise": "4.6",
+      "classification": "Multiple valid answers",
+      "legacyClassification": "no_unique_key",
+      "evidence": "Choices 1 and 4 represent the same inverse tangent, while the key selects only choice 4.",
+      "solutionRoute": "#g12-ch4-ex4.6-q10",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch5-ex5.6-q6",
+      "grade": 12,
+      "exercise": "5.6",
+      "classification": "English/Tamil source mismatch",
+      "legacyClassification": "no_unique_key",
+      "evidence": "The lines bound a rectangle rather than a square. English asks for the centre and Tamil asks for the radius, with coordinate pairs offered in both.",
+      "solutionRoute": "#g12-ch5-ex5.6-q6",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch5-ex5.6-q14",
+      "grade": 12,
+      "exercise": "5.6",
+      "classification": "English/Tamil source mismatch",
+      "legacyClassification": "source_discrepancy_file",
+      "evidence": "The Tamil stem calls the hyperbola an ellipse. The minus sign in its displayed equation identifies the intended conic.",
+      "solutionRoute": "#g12-ch5-ex5.6-q14",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch5-ex5.6-q15",
+      "grade": 12,
+      "exercise": "5.6",
+      "classification": "English/Tamil source mismatch",
+      "legacyClassification": "source_discrepancy_file",
+      "evidence": "Tamil asks for an ellipse. The listed equations are circles, and the source data do not specify a unique general ellipse.",
+      "solutionRoute": "#g12-ch5-ex5.6-q15",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch6-ex6.10-q3",
+      "grade": 12,
+      "exercise": "6.10",
+      "classification": "Ambiguous source statement",
+      "legacyClassification": "no_unique_key",
+      "evidence": "Pairwise orthogonality determines the magnitude of the scalar triple product. Its sign depends on orientation.",
+      "solutionRoute": "#g12-ch6-ex6.10-q3",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch6-ex6.10-q4",
+      "grade": 12,
+      "exercise": "6.10",
+      "classification": "Ambiguous source statement",
+      "legacyClassification": "no_unique_key",
+      "evidence": "Parallel unit vectors can be aligned or opposite. The vector triple product can be b or −b.",
+      "solutionRoute": "#g12-ch6-ex6.10-q4",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch6-ex6.10-q7",
+      "grade": 12,
+      "exercise": "6.10",
+      "classification": "Multiple valid answers",
+      "legacyClassification": "source_discrepancy_file",
+      "evidence": "The stated equation admits π/6 and 5π/6. The supplementary value is missing from the choices.",
+      "solutionRoute": "#g12-ch6-ex6.10-q7",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch7-ex7.10-q5",
+      "grade": 12,
+      "exercise": "7.10",
+      "classification": "Multiple valid answers",
+      "legacyClassification": "reviewed_unlisted_solution",
+      "evidence": "Differentiation gives x = ±4, with y = 11 or −31/3 respectively. Only (4,11) appears in the options.",
+      "solutionRoute": "#g12-ch7-ex7.10-q5",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch7-ex7.10-q11",
+      "grade": 12,
+      "exercise": "7.10",
+      "classification": "English/Tamil source mismatch",
+      "legacyClassification": "language_specific_key",
+      "evidence": "Choice 3 answers the English wording. Choices 1, 2 and 4 satisfy the Tamil wording.",
+      "solutionRoute": "#g12-ch7-ex7.10-q11",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch7-ex7.10-q15",
+      "grade": 12,
+      "exercise": "7.10",
+      "classification": "Confirmed textbook discrepancy",
+      "legacyClassification": "no_unique_key",
+      "evidence": "The largest slope occurs at x = 2π, which is absent from the choices.",
+      "solutionRoute": "#g12-ch7-ex7.10-q15",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch7-ex7.10-q18",
+      "grade": 12,
+      "exercise": "7.10",
+      "classification": "English/Tamil source mismatch",
+      "legacyClassification": "language_specific_key",
+      "evidence": "The English wording gives 100. The Tamil wording gives 10,000, which is absent from its choices.",
+      "solutionRoute": "#g12-ch7-ex7.10-q18",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch8-ex8.8-q7",
+      "grade": 12,
+      "exercise": "8.8",
+      "classification": "Ambiguous source statement",
+      "legacyClassification": "source_discrepancy_file",
+      "evidence": "The printed value is a differential estimate. The exact finite change depends on the direction of the error.",
+      "solutionRoute": "#g12-ch8-ex8.8-q7",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch8-ex8.8-q8",
+      "grade": 12,
+      "exercise": "8.8",
+      "classification": "Ambiguous source statement",
+      "legacyClassification": "source_discrepancy_file",
+      "evidence": "The first-order differential matches the key. The exact change includes the additional term 6(dx)^2.",
+      "solutionRoute": "#g12-ch8-ex8.8-q8",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch8-ex8.8-q9",
+      "grade": 12,
+      "exercise": "8.8",
+      "classification": "English/Tamil source mismatch",
+      "legacyClassification": "source_discrepancy_file",
+      "evidence": "English explicitly calls for an approximate change and names the unit. Tamil leaves these cues implicit.",
+      "solutionRoute": "#g12-ch8-ex8.8-q9",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch9-ex9.10-q17",
+      "grade": 12,
+      "exercise": "9.10",
+      "classification": "English/Tamil source mismatch",
+      "legacyClassification": "source_discrepancy_file",
+      "evidence": "The English fourth choice lacks its label. Both media use f(1) at the boundary of the stated domain, where the defining integral has a continuous extension.",
+      "solutionRoute": "#g12-ch9-ex9.10-q17",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch9-ex9.10-q20",
+      "grade": 12,
+      "exercise": "9.10",
+      "classification": "Confirmed textbook discrepancy",
+      "legacyClassification": "no_unique_key",
+      "evidence": "Differentiation yields a candidate that fails the original integral equation. The boundary condition excludes a continuous solution.",
+      "solutionRoute": "#g12-ch9-ex9.10-q20",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch11-ex11.6-q10",
+      "grade": 12,
+      "exercise": "11.6",
+      "classification": "Ambiguous source statement",
+      "legacyClassification": "no_unique_key",
+      "evidence": "The literal reading and the interpretation behind the key yield different probabilities. Neither matches a printed choice for the literal reading.",
+      "solutionRoute": "#g12-ch11-ex11.6-q10",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch11-ex11.6-q11",
+      "grade": 12,
+      "exercise": "11.6",
+      "classification": "Multiple valid answers",
+      "legacyClassification": "reviewed_unlisted_solution",
+      "evidence": "A degenerate distribution with p=0 also meets the equations, yielding P(X=0)=1. The listed choice 1/3 assumes p>0.",
+      "solutionRoute": "#g12-ch11-ex11.6-q11",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch11-ex11.6-q18",
+      "grade": 12,
+      "exercise": "11.6",
+      "classification": "English/Tamil source mismatch",
+      "legacyClassification": "source_discrepancy_file",
+      "evidence": "English explicitly requests variance. Tamil uses a term for distribution or spread. The worked solution gives both the distribution and variance.",
+      "solutionRoute": "#g12-ch11-ex11.6-q18",
+      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    }
+  ]
+}
