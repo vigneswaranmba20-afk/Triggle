@@ -5,9 +5,9 @@
 **INFINITY source** `32439a30d96f49ed8ccad170e811a69b67db9c48`
 **INFINITY integration commit** `f6fcb1a1`
 
-**Implementation commit** `be5f70ce026cf23c90fadecad52d4078252d42c2` · [GitHub quality run](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47346909701)
+**Accepted branch commit** `efa81fe522693da11060adf0d67bf2d20d825dcf` · [GitHub quality run](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47388553296)
 
-**Hosted quality gate** Passed on 4 December 2026. All four Chromium and WebKit shards and the Grade 12 published-preview, unit and Firestore jobs passed. The branch contains report-only commits after the tested implementation.
+**Hosted quality gate** Passed on 4 December 2026. All four Chromium and WebKit shards, the Grade 12 published-preview, unit and Firestore jobs, Cloudflare preflight and the focused Grade 9 and 10 workflows passed. The accepted branch tree matches the squash commit `b2968d113d1e49fcf209ae7e2042e1f10e55e9ab` on main. Android packaging skipped both the pull request and the main push. [Merged pull request](https://github.com/vigneswaranmba20-afk/Triggle/pull/569) · [Main release run](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47393858965)
 
 ## Completed in the candidate
 
@@ -23,7 +23,7 @@
 2. Inspect GitHub Actions for this branch and the commit being accepted. Run `npm test`, the maintained full browser regression, and Cloudflare acceptance on the candidate if evidence is missing. Local working evidence was written under `/workspace/scratch/aegis-tests` and `/workspace/scratch/aegis-final-tests`. Those scratch directories can be regenerated and may be unavailable on a new machine.
 3. Resolve any failing critical gate. Continue the independent mathematics review against the chapter ledgers and actual 2025 source pages. Review remaining high-risk Grade 9 and 10 derivations, Grade 12 questions outside the reviewed batches, exam answer explanations and remaining repeated hints. Keep the 63 source dispositions until evidence permits a change.
 4. The owner approved the web release and requested review after publication. `G12_INFINITY_RELEASE` is set to `RELEASED` in the candidate. The verified basis is the revised 2025 edition. Independent Tamil subject-editor and physical accessibility results, as well as prescribed 2026–27 edition evidence, remain follow-up items. Use the [Grade 12 release acceptance record](GRADE_12_CONCEPT_RELEASE_ACCEPTANCE.md) for the concept routes and deployment checks.
-5. Use `[Web only]` at the beginning of both the pull request title and the squash commit subject. The Android packaging job skips these events. The required web quality gate and Cloudflare preflight still run.
-6. After authorized publishing, verify production against the intended commit, including the absent-asset 404, English/Tamil entry and deep links, offline upgrade and exam assets. The observed baseline production stamp was `5ff08da9bef081ec`.
+5. Monitor [main CI](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47393858965) and the subsequent Cloudflare mirror for `b2968d113d1e49fcf209ae7e2042e1f10e55e9ab`. The merge is complete and public acceptance is still pending.
+6. Verify production against the intended commit, including the absent-asset 404, English/Tamil entry and deep links, offline upgrade and exam assets. The Grade 12 content stamp was `7c992259abe6c4a8` before deployment and is `464e0db06240d923` in the verified release build.
 
 The eight mathematics textbooks were accessed read-only using the owner’s Drive connection. The repository records edition hashes and source locations. Keep textbook copies, authenticated download references, and temporary emulator files out of Git.
