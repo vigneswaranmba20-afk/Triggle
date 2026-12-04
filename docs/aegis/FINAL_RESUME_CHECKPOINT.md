@@ -10,7 +10,7 @@
 - Integrated INFINITY under its opt-in build gate and kept the canonical Grade 12 question-bank checksum. ZEN navigation remains the base for old and new routes.
 - Corrected six Grade 9 displayed fraction fields across five records, completed the zero-case justification in Ex 3.12 Q1(iv), and replaced hints for 20 Real Numbers MCQs and 16 geometry constructions.
 - Updated AF-01 to inspect prepared records and the runtime Grade 9 presentation lookup. All 245 Grade 10 Chapter 2 and Chapter 8 reader prompts and worked steps have Tamil data through the existing overlays.
-- Reconciled 62 historical source holds by ID. All 10 live exam downloads matched the corresponding 122 original Mathematics pages. The candidate Cloudflare worker corrects missing static-asset responses in either access mode after authorization.
+- Reconciled 62 historical source holds by ID. All 10 live exam downloads matched the corresponding 122 original Mathematics pages. The candidate Cloudflare worker corrects missing static-asset responses in either access mode after authorization. The Grade 12 reader avoids definitive marking for seven source-dependent questions in both languages and one additional Tamil case.
 - Verified the Grade 12 source keys, canonical inventory, 72 maintained chapter mathematics scripts, original question options, interactive models, and the INFINITY browser suite with axe. Verified local Cloudflare mobile, authentication, offline install and cache migration. The standalone Grade 9 typography sweep covered 757 cards in both languages at four widths. The Android web-bundle browser and unit suites passed.
 
 ## Resume in order

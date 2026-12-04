@@ -1268,7 +1268,7 @@
       "legacyClassification": "source_discrepancy_file",
       "evidence": "The determinant equality by itself can hold for individual matrices of other orders. Option 2 follows when it is an identity in A.",
       "solutionRoute": "#g12-ch1-ex1.8-q1",
-      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+      "disposition": "Outside single-answer INFINITY practice. Both language views of the standard reader preserve the choices without marking and point to the canonical worked solution."
     },
     {
       "id": "g12-ch1-ex1.8-q22",
@@ -1318,7 +1318,7 @@
       "legacyClassification": "source_discrepancy_file",
       "evidence": "The boundary values k = ±6 yield repeated roots. The printed key includes equality by counting multiplicity.",
       "solutionRoute": "#g12-ch3-ex3.7-q6",
-      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+      "disposition": "Outside single-answer INFINITY practice. Both language views of the standard reader preserve the choices without marking and point to the canonical worked solution."
     },
     {
       "id": "g12-ch3-ex3.7-q7",
@@ -1328,7 +1328,7 @@
       "legacyClassification": "source_discrepancy_file",
       "evidence": "Both stems omit the equation’s right-hand side. The worked answer states the interpretation that sets the expression equal to zero.",
       "solutionRoute": "#g12-ch3-ex3.7-q7",
-      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+      "disposition": "Outside single-answer INFINITY practice. Both language views of the standard reader preserve the choices without marking and point to the canonical worked solution."
     },
     {
       "id": "g12-ch3-ex3.7-q8",
@@ -1428,7 +1428,7 @@
       "legacyClassification": "source_discrepancy_file",
       "evidence": "The stated equation admits π/6 and 5π/6. The supplementary value is missing from the choices.",
       "solutionRoute": "#g12-ch6-ex6.10-q7",
-      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+      "disposition": "Outside single-answer INFINITY practice. Both language views of the standard reader preserve the choices without marking and point to the canonical worked solution."
     },
     {
       "id": "g12-ch7-ex7.10-q5",
@@ -1438,7 +1438,7 @@
       "legacyClassification": "reviewed_unlisted_solution",
       "evidence": "Differentiation gives x = ±4, with y = 11 or −31/3 respectively. Only (4,11) appears in the options.",
       "solutionRoute": "#g12-ch7-ex7.10-q5",
-      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+      "disposition": "Outside single-answer INFINITY practice. Both language views of the standard reader preserve the choices without marking and point to the canonical worked solution."
     },
     {
       "id": "g12-ch7-ex7.10-q11",
@@ -1488,7 +1488,7 @@
       "legacyClassification": "source_discrepancy_file",
       "evidence": "The first-order differential matches the key. The exact change includes the additional term 6(dx)^2.",
       "solutionRoute": "#g12-ch8-ex8.8-q8",
-      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+      "disposition": "Outside single-answer INFINITY practice. Both language views of the standard reader preserve the choices without marking and point to the canonical worked solution."
     },
     {
       "id": "g12-ch8-ex8.8-q9",
@@ -1498,7 +1498,7 @@
       "legacyClassification": "source_discrepancy_file",
       "evidence": "English explicitly calls for an approximate change and names the unit. Tamil leaves these cues implicit.",
       "solutionRoute": "#g12-ch8-ex8.8-q9",
-      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+      "disposition": "Outside single-answer INFINITY practice. The standard reader preserves English approximate-change scoring and leaves the Tamil variant unscored, with the canonical solution available in both languages."
     },
     {
       "id": "g12-ch9-ex9.10-q17",
@@ -1538,7 +1538,7 @@
       "legacyClassification": "reviewed_unlisted_solution",
       "evidence": "A degenerate distribution with p=0 also meets the equations, yielding P(X=0)=1. The listed choice 1/3 assumes p>0.",
       "solutionRoute": "#g12-ch11-ex11.6-q11",
-      "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+      "disposition": "Outside single-answer INFINITY practice. Both language views of the standard reader preserve the choices without marking and point to the canonical worked solution."
     },
     {
       "id": "g12-ch11-ex11.6-q18",

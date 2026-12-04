@@ -113,6 +113,21 @@ def run(build,shots):
             assert feedback.inner_text() in ('Correct.','சரியான விடை.')
             assert feedback.evaluate("""e=>e.getAnimations({subtree:true}).length===0
                 && getComputedStyle(e,'::after').animationName==='none'""")
+            held = [
+                'g12-ch1-ex1.8-q1', 'g12-ch3-ex3.7-q6', 'g12-ch3-ex3.7-q7',
+                'g12-ch6-ex6.10-q7', 'g12-ch7-ex7.10-q5', 'g12-ch8-ex8.8-q8',
+                'g12-ch11-ex11.6-q11',
+            ]
+            for lang in ['en', 'ta']:
+                if p.locator('html').get_attribute('lang') != lang:
+                    p.locator('#language').tap()
+                for route in held + ['g12-ch8-ex8.8-q9']:
+                    p.goto(url+'#'+route)
+                    p.wait_for_function('(id)=>document.querySelector("main").dataset.route===id',arg=route)
+                    assert p.locator('.options button').count() == 4, (route, lang)
+                    disabled = 0 if route == 'g12-ch8-ex8.8-q9' and lang == 'en' else 4
+                    assert p.locator('.options button:disabled').count() == disabled, (route, lang)
+                    assert p.locator('.answer').count() == 1, (route, lang)
             p.set_viewport_size({'width':390,'height':844});p.goto(url+'#g12-ch1-ex1.6-q2-ii');p.locator('details').evaluate('d=>d.open=false');p.locator('summary').focus();p.keyboard.press('Enter');assert p.locator('details').get_attribute('open') is not None
             p.locator('.nav a').last.click();p.go_back();assert p.url.endswith('q2-ii')
             p.add_style_tag(content='html{font-size:200%}');check(p)
