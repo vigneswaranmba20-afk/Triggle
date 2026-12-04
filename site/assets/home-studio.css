@@ -425,10 +425,10 @@ html[lang=ta] .home-active .home-grade-label { font-size: clamp(1.25rem, 2.4vw, 
    Homepage only: lightweight mathematical geometry, real brand, readable bilingual controls.
    The locked/restricted Grade 12 path and Android grade policy are unchanged. */
 body.home-active {
-  --studio-ink: #173c35;
+  --studio-ink: var(--text-primary);
   --studio-rule: #d5ded5;
   --atlas-paper: #f8f8f2;
-  --atlas-ink: #173c35;
+  --atlas-ink: var(--text-primary);
   --atlas-accent: #326c5d;
   --studio-width: 54rem;
   background: var(--atlas-paper);
@@ -475,7 +475,7 @@ html[lang=ta] .home-active .discover-home-classes h1 {
 .home-active .discover-grade-grid > .discover-grade-12.g12-preview-entry { grid-column: auto; }
 .home-active .discover-grade-grid .discover-grade {
   --atlas-card: #ecebd8;
-  --atlas-card-ink: #404b33;
+  --atlas-card-ink: var(--text-primary);
   --atlas-card-border: #d4d6bf;
   min-height: clamp(8rem, 22vw, 12rem);
   padding: clamp(.65rem, 2.5vw, 1.35rem);
@@ -489,12 +489,12 @@ html[lang=ta] .home-active .discover-home-classes h1 {
 }
 .home-active .discover-grade-grid .discover-grade-10 {
   --atlas-card: #f7e3cf;
-  --atlas-card-ink: #79432a;
+  --atlas-card-ink: var(--text-navigation);
   --atlas-card-border: #e7cdb4;
 }
 .home-active .discover-grade-grid .discover-grade-12 {
   --atlas-card: #dcebe4;
-  --atlas-card-ink: #16564b;
+  --atlas-card-ink: var(--text-correct);
   --atlas-card-border: #c2d9ce;
 }
 .home-active .discover-grade-grid .discover-grade::after { content: none; }
@@ -559,9 +559,9 @@ html[lang=ta] .home-active .discover-grade-grid .discover-grade .home-grade-labe
   padding-top: .45rem;
   margin-top: clamp(.35rem, 3vw, 1rem);
   gap: .25rem 1rem;
-  color: #51615a;
+  color: var(--text-secondary);
 }
-.home-active .home-footer-links :is(a, button) { color: #326052; font-size: .8rem; }
+.home-active .home-footer-links :is(a, button) { color: var(--text-navigation); font-size: .8rem; }
 .home-active .home-footer-links [hidden] { display: none !important; }
 @media (hover:hover) {
   .home-active .discover-grade-grid .discover-grade:hover {
