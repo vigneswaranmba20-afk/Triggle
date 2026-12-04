@@ -406,7 +406,7 @@ def build(output, preview=False, check=False, clearance_path=None):
     for paper in manifest["papers"]:
         rows = [q for q in questions if q["year"] == paper["year"]]
         public_fields = ("id", "grade", "year", "session", "examination", "language", "pageRange",
-                         "officialSource", "verification", "marks", "durationMinutes", "durationLabel")
+                         "officialSource", "mathsOnlyPdf", "verification", "marks", "durationMinutes", "durationLabel")
         meta = paper_meta.get(paper["id"], {})
         extra = {k: v for k, v in meta.items() if v}
         projected.append({**{key: paper[key] for key in public_fields}, **extra, **count(rows)})

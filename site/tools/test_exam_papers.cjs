@@ -7,9 +7,34 @@ const path = require('node:path');
 const REPO = path.resolve(__dirname, '../..');
 const G10_DIR = path.join(REPO, 'site/exam-papers');
 const G12_DIR = path.join(REPO, 'development/g12/exam-papers');
+const pdfLinks = require('../exam-papers/pdf-links.js');
 
 function sha256(filePath) {
   return crypto.createHash('sha256').update(fs.readFileSync(filePath)).digest('hex');
+}
+
+function validatePdf(p, baseDir) {
+  const filename = `tn-g${p.grade}-${p.year}-${p.session.code.toLowerCase()}-maths.pdf`;
+  assert.equal(p.mathsOnlyPdf.path, './pdfs/' + filename);
+  assert.equal(p.mathsOnlyPdf.unmodifiedOriginalPages, true);
+  assert.equal(p.mathsOnlyPdf.pageCount, p.pageRange.count);
+  const pdfPath = path.resolve(baseDir, p.mathsOnlyPdf.path);
+  assert(fs.existsSync(pdfPath), 'Missing PDF: ' + pdfPath);
+  assert.equal(fs.statSync(pdfPath).size, p.mathsOnlyPdf.fileSizeBytes, 'Byte size mismatch: ' + p.id);
+  assert.equal(sha256(pdfPath), p.mathsOnlyPdf.sha256, 'SHA-256 mismatch: ' + p.id);
+  assert.equal(fs.readFileSync(pdfPath).subarray(0, 5).toString('ascii'), '%PDF-', 'Invalid PDF: ' + p.id);
+  assert.equal(pdfLinks.filename(p), filename);
+  assert.equal(pdfLinks.href(p), './pdfs/' + filename);
+  assert.equal(pdfLinks.pageNumber(p, p.pageRange.start), 1, 'First source page must open extract page 1');
+  assert.equal(pdfLinks.pageNumber(p, p.pageRange.end), p.pageRange.count, 'Last source page must open final Maths page');
+  assert.equal(pdfLinks.href(p, p.pageRange.start), './pdfs/' + filename + '#page=1');
+  assert.equal(pdfLinks.href(p, p.pageRange.end), './pdfs/' + filename + '#page=' + p.pageRange.count);
+  assert.throws(() => pdfLinks.href(p, p.pageRange.start - 1), RangeError,
+    'A preceding subject page must never become a Maths PDF destination');
+  assert.throws(() => pdfLinks.href(p, p.pageRange.end + 1), RangeError,
+    'A following subject page must never become a Maths PDF destination');
+  assert.throws(() => pdfLinks.href({ ...p, mathsOnlyPdf: undefined }),
+    'Missing local PDF metadata must not silently fall back to an all-subject bundle');
 }
 
 function validateManifest(manifestPath, baseDir, expectedGrade, expectedYears) {
@@ -41,20 +66,8 @@ function validateManifest(manifestPath, baseDir, expectedGrade, expectedYears) {
     assert.equal(p.pageRange.count, p.pageRange.end - p.pageRange.start + 1);
     assert(p.pageRange.count >= 10 && p.pageRange.count <= 20);
 
-    if (expectedGrade === 10) {
-      assert.equal(p.mathsOnlyPdf, undefined);
-      assert.match(p.legacyPdfName, /^tn-g10-20\d{2}-(mar|may)-maths\.pdf$/);
-      assert(!fs.existsSync(path.join(baseDir, 'pdfs', p.legacyPdfName)));
-    } else {
-      // Protected Grade 12 retains the original download behavior.
-      const pdfPath = path.resolve(baseDir, p.mathsOnlyPdf.path);
-      assert(fs.existsSync(pdfPath), 'Missing PDF: ' + pdfPath);
-      const stat = fs.statSync(pdfPath);
-      assert.equal(stat.size, p.mathsOnlyPdf.fileSizeBytes, 'Byte size mismatch: ' + p.id);
-      assert.equal(sha256(pdfPath), p.mathsOnlyPdf.sha256, 'SHA-256 mismatch: ' + p.id);
-      const header = fs.readFileSync(pdfPath).subarray(0, 5).toString('ascii');
-      assert.equal(header, '%PDF-', 'Invalid PDF magic header: ' + p.id);
-    }
+    validatePdf(p, baseDir);
+    if (expectedGrade === 10) assert.equal(p.legacyPdfName, pdfLinks.filename(p));
 
     assert.equal(p.intelligence.status, expectedGrade === 10
       ? 'published_source_index' : 'reserved_for_v1_1');
@@ -71,8 +84,22 @@ function validateManifest(manifestPath, baseDir, expectedGrade, expectedYears) {
 const g10 = validateManifest(path.join(G10_DIR, 'manifest.json'), G10_DIR, 10, [2026, 2025, 2024, 2023, 2022]);
 const g12 = validateManifest(path.join(G12_DIR, 'manifest.json'), G12_DIR, 12, [2026, 2025, 2024, 2023, 2022]);
 
-// Ensure Grade 12 PDFs are NOT placed inside public site/exam-papers/
-assert(!fs.existsSync(path.join(G10_DIR, 'pdfs')), 'Local booklet copies must stay outside the public archive');
+const publicG12 = JSON.parse(fs.readFileSync(path.join(G10_DIR, 'g12/manifest.json'), 'utf8'));
+assert.deepEqual(publicG12.papers.map(p => p.id), g12.papers.map(p => p.id));
+for (const paper of publicG12.papers) {
+  validatePdf(paper, G10_DIR);
+  const session = `${paper.year}-${paper.session.code.toLowerCase()}`;
+  const pack = JSON.parse(fs.readFileSync(path.join(G10_DIR, 'g12', session + '.json'), 'utf8'));
+  for (const question of pack.index.questions) {
+    for (const page of question.pdfPages || [question.pdfPage]) {
+      assert.equal(pdfLinks.pageNumber(paper, page), page - paper.pageRange.start + 1,
+        question.id + ' must point to the same source question in the extracted PDF');
+    }
+  }
+}
+const expectedPdfs = [...g10.papers, ...publicG12.papers].map(pdfLinks.filename).sort();
+assert.deepEqual(fs.readdirSync(path.join(G10_DIR, 'pdfs')).sort(), expectedPdfs,
+  'Public downloads must contain exactly the ten verified Mathematics extracts');
 const index = JSON.parse(fs.readFileSync(path.join(G10_DIR, 'intelligence.json'), 'utf8'));
 assert.equal(index.version, '1.1');
 assert.equal(index.questions.length, 230);
@@ -83,6 +110,7 @@ for (const year of [2022, 2023, 2024, 2025, 2026]) {
   assert.equal(questions.length, 46);
   for (const q of questions) {
     assert(q.pdfPage >= paper.pageRange.start && q.pdfPage <= paper.pageRange.end);
+    assert.equal(pdfLinks.pageNumber(paper, q.pdfPage), q.pdfPage - paper.pageRange.start + 1);
     assert.match(q.id, /^tn-g10-20\d{2}-q\d{2}[ab]?$/);
     const expectedKeys = ['id', 'year', 'number', 'marks', 'chapter', 'pdfPage', 'difficulty', 'requirement'];
     if (q.relationship) expectedKeys.push('relationship');
@@ -179,4 +207,4 @@ assert(!index.questions.find(q => q.id === 'tn-g10-2026-q35').relationship);
 const sw = fs.readFileSync(path.join(REPO, 'site/service-worker.js'), 'utf8');
 assert(!/\.pdf['"]/.test(sw), 'site/service-worker.js must not precache PDFs');
 
-console.log(`PASS Grade 10 exam static verification: ${solutions.length} bilingual question–answer pairs, ${g10.papers.length} Grade 10 papers + ${g12.papers.length} Grade 12 papers verified (checksums, sizes, schema, zero G12 leaks, zero PDF precache)`);
+console.log(`PASS Grade 10 exam static verification: ${solutions.length} bilingual question–answer pairs, ${g10.papers.length} Grade 10 papers + ${g12.papers.length} Grade 12 Mathematics downloads verified (checksums, sizes, local page offsets, exact asset inventory, zero PDF precache)`);

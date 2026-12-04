@@ -89,6 +89,27 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 G12_WORKER_SRC = REPO_ROOT / "development/g12/cloudflare_worker.js"
 G12_ROUTES_SRC = REPO_ROOT / "development/g12/cloudflare_routes.json"
 
+def verify_maths_downloads(exam_dir):
+    """Reject missing, unexpected, or altered files in the public PDF archive."""
+    expected_pdfs = set()
+    for grade, manifest_name in ((10, "manifest.json"), (12, "g12/manifest.json")):
+        exam_manifest = json.loads((exam_dir / manifest_name).read_text(encoding="utf-8"))
+        assert len(exam_manifest["papers"]) == 5, f"Incomplete Class {grade} PDF catalogue"
+        for paper in exam_manifest["papers"]:
+            local = paper["mathsOnlyPdf"]
+            filename = f'tn-g{grade}-{paper["year"]}-{paper["session"]["code"].lower()}-maths.pdf'
+            assert paper["grade"] == grade
+            assert local["path"] == "./pdfs/" + filename
+            assert local["unmodifiedOriginalPages"] is True
+            assert local["pageCount"] == paper["pageRange"]["count"]
+            pdf = exam_dir / "pdfs" / filename
+            data = pdf.read_bytes()
+            assert data.startswith(b"%PDF-"), f"Invalid Mathematics PDF: {filename}"
+            assert len(data) == local["fileSizeBytes"], f"PDF size mismatch: {filename}"
+            assert hashlib.sha256(data).hexdigest() == local["sha256"], f"PDF hash mismatch: {filename}"
+            expected_pdfs.add(filename)
+    assert {p.name for p in (exam_dir / "pdfs").iterdir()} == expected_pdfs, "Unexpected file in Mathematics downloads"
+
 def prune_raw_g12_files(site):
     for rel in (
         "data/class-12.js",
@@ -204,23 +225,11 @@ def adapt(root):
     assert "/site/g12-preview/*" in routes_data.get("include", []), "Worker routes must protect /site/g12-preview/*"
     (root / "_worker.js").write_text(G12_WORKER_SRC.read_text(encoding="utf-8"), encoding="utf-8")
     (root / "_routes.json").write_text(json.dumps(routes_data, indent=2) + "\n", encoding="utf-8")
-    # Older Android builds request the former public PDF paths directly.
-    exam_manifest = json.loads((site / "exam-papers/manifest.json").read_text(encoding="utf-8"))
-    redirects = []
-    for paper in exam_manifest["papers"]:
-        filename = paper["legacyPdfName"]
-        official = paper["officialSource"]["pdfUrlWithPage"]
-        assert re.fullmatch(r"tn-g10-20[0-9]{2}-(?:mar|may)-maths\.pdf", filename)
-        parsed = urlsplit(official)
-        assert parsed.scheme == "https" and parsed.netloc in {
-            "tnegadge.s3.amazonaws.com", "tnegadge.s3.ap-south-1.amazonaws.com",
-            "tnegadge.s3-ap-south-1.amazonaws.com",
-        }
-        assert re.fullmatch(r"/notification/questbank/[\w%.-]+\.pdf", parsed.path)
-        assert not parsed.query and re.fullmatch(r"page=[1-9]\d*", parsed.fragment)
-        assert not (site / "exam-papers/pdfs" / filename).exists()
-        redirects.append(f"/site/exam-papers/pdfs/{filename} {official} 302")
-    (root / "_redirects").write_text("\n".join(redirects) + "\n", encoding="utf-8")
+    # Serve only the verified Mathematics extracts at the canonical download
+    # paths. A #page anchor on the publisher's bundle never limits a download.
+    # Retaining these filenames also fixes links in older Android builds.
+    verify_maths_downloads(site / "exam-papers")
+    (root / "_redirects").write_text("# Mathematics-only PDFs are served directly from /site/exam-papers/pdfs/.\n", encoding="utf-8")
     prune_raw_g12_files(site)
     print("PASS Cloudflare entry routes, public metadata, robots.txt, root sitemap, _headers, _worker.js, _routes.json, PWA identity and synchronized cache revision")
 
