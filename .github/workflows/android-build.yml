@@ -64,6 +64,11 @@ concurrency:
 jobs:
   build-android:
     name: Build & Verify Android APK and AAB
+    # Web-only releases use the same title prefix on the PR and its squash commit.
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'pull_request' && !startsWith(github.event.pull_request.title, '[Web only]')) ||
+      (github.event_name == 'push' && !startsWith(github.event.head_commit.message, '[Web only]'))
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
