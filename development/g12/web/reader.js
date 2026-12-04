@@ -55,7 +55,13 @@ function isDisplayTex(tex){return DISPLAY_TEX_RE.test(tex);}
 function math(tex,display=true){
   const n=el(display?'div':'span','',display?'formula':'formula-inline');
   katex.render(localizeTex(tex),n,{displayMode:display,throwOnError:true,trust:false,strict:'ignore',output:'htmlAndMathml'});
-  if(display)requestAnimationFrame(()=>{if(n.scrollWidth>n.clientWidth+1){n.tabIndex=0;n.setAttribute('role','region');n.setAttribute('aria-label',T('Scrollable equation','நகர்த்திப் படிக்கக்கூடிய சமன்பாடு'));}});
+  if(display)requestAnimationFrame(()=>{
+    if(getComputedStyle(n).overflowX==='auto'&&n.scrollWidth>n.clientWidth+1){
+      n.tabIndex=0;
+      n.setAttribute('role','region');
+      n.setAttribute('aria-label',T('Scrollable equation','நகர்த்திப் படிக்கக்கூடிய சமன்பாடு'));
+    }
+  });
   return n;
 }
 
@@ -232,8 +238,7 @@ const chapterTitles={
 };
 
 function breadcrumb(items){
-  const nav=el('div','','breadcrumb');
-  nav.setAttribute('role','navigation');
+  const nav=el('nav','','breadcrumb');
   nav.setAttribute('aria-label',T('Breadcrumb','வழித்தடம்'));
   items.forEach((item,i)=>{
     if(i>0){const sep=el('span','›','crumb-sep');sep.setAttribute('aria-hidden','true');nav.append(sep);}
@@ -243,7 +248,7 @@ function breadcrumb(items){
   return nav;
 }
 
-function hubTile(hash,iconSvg,titleText,descText,metaText){
+function hubTile(hash,iconSvg,titleText,metaText,descText){
   const a=el('a','','hub-tile');
   a.href='#'+hash;
   const top=el('span','','hub-tile-top');
@@ -253,7 +258,9 @@ function hubTile(hash,iconSvg,titleText,descText,metaText){
   const arrow=el('span','→','hub-tile-arrow');
   arrow.setAttribute('aria-hidden','true');
   top.append(icon,arrow);
-  a.append(top,el('strong',titleText,'hub-tile-title'),el('span',descText,'hub-tile-desc'),el('small',metaText,'hub-tile-meta'));
+  a.append(top,el('strong',titleText,'hub-tile-title'));
+  if(descText)a.append(el('span',descText,'hub-tile-desc'));
+  a.append(el('small',metaText,'hub-tile-meta'));
   return a;
 }
 
@@ -264,59 +271,54 @@ const BOOK_ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stro
 const LAB_ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4H4v16h3M17 4h3v16h-3"/><circle cx="10" cy="9" r="1.4" fill="currentColor"/><circle cx="14" cy="9" r="1.4" fill="currentColor"/><circle cx="10" cy="15" r="1.4" fill="currentColor"/><circle cx="14" cy="15" r="1.4" fill="currentColor"/></svg>';
 const GUIDE_ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 0 1 4.8.8c0 1.7-2.3 2.2-2.3 3.7"/><circle cx="12" cy="17.2" r=".8" fill="currentColor"/></svg>';
 
-function renderChapter1Block(headingTag='h2'){
+function exerciseTile(ex,count){
+  const tile=link('', 'ex-'+ex, 'link exercise-tile');
+  tile.append(el('span',T('Exercise ','பயிற்சி ')+ex,'ex-title'),el('small',countLabel(count)));
+  return tile;
+}
+
+function renderChapter1Block(){
   const wrap=el('section','','chapter-block');
-  wrap.append(el('p',T('Class 12 · Chapter 1','வகுப்பு 12 · அத்தியாயம் 1'),'eyebrow'));
   const title=el('div','','chapter-title'),mark=el('span','','matrix-mark');mark.setAttribute('aria-hidden','true');
   mark.innerHTML=MATRIX_ICON;
-  title.append(mark,el(headingTag,T('Applications of Matrices and Determinants','அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்')));
+  title.append(mark,el('h1',T('Applications of Matrices and Determinants','அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்')));
   wrap.append(title);
   const sections=el('div','','section-links hub-tiles');
   sections.append(
-    hubTile('labs',BOOK_ICON,T('Concepts','கருத்துகள்'),T('Visual ideas & rules','காட்சி விளக்கங்களும் விதிகளும்'),T(Labs.length+' concepts',Labs.length+' கருத்துகள்')),
-    hubTile('workshop',LAB_ICON,T('Interactive workshop','ஊடாடும் பயிற்சிக்கூடம்'),T('Hands-on matrix labs','நேரடி அணிப் பயிற்சிகள்'),T('9 labs','9 ஆய்வகங்கள்'))
+    hubTile('labs',BOOK_ICON,T('Concepts','கருத்துகள்'),T(Labs.length+' concepts',Labs.length+' கருத்துகள்')),
+    hubTile('workshop',LAB_ICON,T('Interactive workshop','ஊடாடும் பயிற்சிக்கூடம்'),T('9 labs','9 ஆய்வகங்கள்'))
   );
-  wrap.append(sections,el('h2',T('Chapter 1 Exercises','அத்தியாயம் 1 பயிற்சிகள்'),'section'));
+  wrap.append(sections,el('h2',T('Exercises','பயிற்சிகள்'),'section'));
   const g=grid();g.classList.add('chapter-grid');g.setAttribute('aria-label',T('Chapter 1 exercises','அத்தியாயம் 1 பயிற்சிகள்'));wrap.append(g);
   for(let i=1;i<=8;i++){
     const ex='1.'+i,count=questions.filter(q=>q.exercise===ex).length;
-    const a=el('a','','link exercise-tile');a.href='#ex-'+ex;
-    const badge=el('span',ex,'ex-badge');badge.setAttribute('aria-hidden','true');
-    const titleSpan=el('span',T('Exercise ','பயிற்சி ')+ex,'ex-title');
-    a.append(badge,titleSpan,el('small',countLabel(count)));
-    g.append(a);
+    g.append(exerciseTile(ex,count));
   }
   return wrap;
 }
 
-function renderChapter2Block(headingTag='h2',withDivider=false){
-  const wrap=el('section','',withDivider?'chapter-block chapter-divider':'chapter-block');
-  wrap.append(el('p',T('Class 12 · Chapter 2','வகுப்பு 12 · அத்தியாயம் 2'),'eyebrow'));
+function renderChapter2Block(){
+  const wrap=el('section','','chapter-block');
   const title=el('div','','chapter-title'),mark=el('span','','complex-mark');mark.setAttribute('aria-hidden','true');
   mark.innerHTML=COMPLEX_ICON;
-  title.append(mark,el(headingTag,T('Complex Numbers','கலப்பு எண்கள்')));
+  title.append(mark,el('h1',T('Complex Numbers','கலப்பு எண்கள்')));
   wrap.append(title);
   const sections=el('div','','section-links hub-tiles');
   sections.append(
-    hubTile('complex-labs',BOOK_ICON,T('Concepts & Visual Labs','கருத்துகளும் காட்சி ஆய்வகங்களும்'),T('Step-by-step Argand labs & checks','ஆர்கண்ட் தள ஆய்வகங்களும் பயிற்சிகளும்'),T(ComplexLabs.scenes.length+' concepts',ComplexLabs.scenes.length+' கருத்துகள்')),
-    hubTile('complex-glossary',GUIDE_ICON,T('Symbol & Notation Guide','குறியீட்டு வழிகாட்டி'),T('Key formulas, Arg(z), cis θ & ω','முக்கிய குறியீடுகள், Arg(z), cis θ, ω'),T(ch2Glossary.length+' symbols',ch2Glossary.length+' குறியீடுகள்'))
+    hubTile('complex-labs',BOOK_ICON,T('Concepts & Visual Labs','கருத்துகளும் காட்சி ஆய்வகங்களும்'),T(ComplexLabs.scenes.length+' concepts',ComplexLabs.scenes.length+' கருத்துகள்')),
+    hubTile('complex-glossary',GUIDE_ICON,T('Symbol guide','குறியீட்டு வழிகாட்டி'),T(ch2Glossary.length+' symbols',ch2Glossary.length+' குறியீடுகள்'),T('Key formulas, Arg(z), cis θ & ω','முக்கிய குறியீடுகள், Arg(z), cis θ, ω'))
   );
-  wrap.append(sections,el('h2',T('Chapter 2 Exercises','அத்தியாயம் 2 பயிற்சிகள்'),'section'));
+  wrap.append(sections,el('h2',T('Exercises','பயிற்சிகள்'),'section'));
   const g=grid();g.classList.add('chapter-grid');g.setAttribute('aria-label',T('Chapter 2 exercises','அத்தியாயம் 2 பயிற்சிகள்'));wrap.append(g);
   for(let i=1;i<=9;i++){
     const ex='2.'+i,count=questions.filter(q=>q.exercise===ex).length;
-    const a=el('a','','link exercise-tile');a.href='#ex-'+ex;
-    const badge=el('span',ex,'ex-badge');badge.setAttribute('aria-hidden','true');
-    const titleSpan=el('span',T('Exercise ','பயிற்சி ')+ex,'ex-title');
-    a.append(badge,titleSpan,el('small',countLabel(count)));
-    g.append(a);
+    g.append(exerciseTile(ex,count));
   }
   return wrap;
 }
 
 function renderExerciseChapter(ch){
   const wrap=el('section','','chapter-block');
-  wrap.append(el('p',T('Class 12 · Chapter ','வகுப்பு 12 · அத்தியாயம் ')+ch,'eyebrow'));
   const title=el('div','','chapter-title'),mark=el('span','','complex-mark');mark.setAttribute('aria-hidden','true');
   mark.innerHTML=EQUATION_ICON;
   title.append(mark,el('h1',chapterTitles[ch][lang]));
@@ -324,11 +326,7 @@ function renderExerciseChapter(ch){
   const g=grid();g.classList.add('chapter-grid');g.setAttribute('aria-label',T('Chapter exercises','அத்தியாயப் பயிற்சிகள்'));wrap.append(g);
   const chapterQuestions=questions.filter(q=>chapterOf(q)===ch);
   for(const ex of new Set(chapterQuestions.map(q=>q.exercise))){
-    const tile=el('a','','link exercise-tile');tile.href='#ex-'+ex;
-    const badge=el('span',ex,'ex-badge');badge.setAttribute('aria-hidden','true');
-    tile.append(badge,el('span',T('Exercise ','பயிற்சி ')+ex,'ex-title'),
-      el('small',countLabel(chapterQuestions.filter(q=>q.exercise===ex).length)));
-    g.append(tile);
+    g.append(exerciseTile(ex,chapterQuestions.filter(q=>q.exercise===ex).length));
   }
   return wrap;
 }
@@ -340,15 +338,12 @@ function chapterHubCard(num,hash,iconSvg,titleText,metaText){
   const icon=el('span','','hub-tile-icon');icon.setAttribute('aria-hidden','true');icon.innerHTML=iconSvg;
   const arrow=el('span','→','hub-tile-arrow');arrow.setAttribute('aria-hidden','true');
   top.append(icon,arrow);
-  a.append(top,el('span',T('Chapter ','அத்தியாயம் ')+num,'chapter-hub-badge'),el('strong',titleText),el('small',metaText));
+  a.append(top,el('span',T('Chapter ','அத்தியாயம் ')+num,'chapter-hub-number'),el('strong',titleText),el('small',metaText));
   return a;
 }
 
 function home(){
-  root.append(
-    el('p',T('Class 12 · Samacheer Maths','வகுப்பு 12 · சமச்சீர் கணிதம்'),'eyebrow'),
-    el('h1',T('Higher Secondary Mathematics','மேல்நிலை இரண்டாம் ஆண்டு கணிதம்'))
-  );
+  root.append(el('h1',T('Class 12 Mathematics','12 ஆம் வகுப்புக் கணிதம்')));
   const chHub=el('nav','','chapter-hub-grid');
   chHub.setAttribute('aria-label',T('Chapters','அத்தியாயங்கள்'));
   chHub.append(
@@ -365,11 +360,10 @@ function home(){
 function chapterView(ch){
   root.append(
     breadcrumb([
-      {label:T('Class 12','வகுப்பு 12'),hash:'home'},
+      {label:T('Class 12 chapters','12 ஆம் வகுப்பு அத்தியாயங்கள்'),hash:'home'},
       {label:T('Chapter '+ch,'அத்தியாயம் '+ch)}
     ]),
-    link(T('← All chapters','← அனைத்து அத்தியாயங்கள்'),'home','back'),
-    ch===1?renderChapter1Block('h1'):ch===2?renderChapter2Block('h1',false):renderExerciseChapter(ch)
+    ch===1?renderChapter1Block():ch===2?renderChapter2Block():renderExerciseChapter(ch)
   );
 }
 
@@ -380,10 +374,8 @@ function exercise(ex){
   root.append(
     breadcrumb([
       {label:T('Class 12','வகுப்பு 12'),hash:'home'},
-      {label:T('Chapter '+ch,'அத்தியாயம் '+ch),hash:'chapter-'+ch},
-      {label:T('Exercise ','பயிற்சி ')+ex}
+      {label:T('Chapter '+ch,'அத்தியாயம் '+ch),hash:'chapter-'+ch}
     ]),
-    link(T('← Chapter '+ch,'← அத்தியாயம் '+ch),'chapter-'+ch,'back'),
     heading
   );
   const g=grid();g.classList.add('exercise-grid');g.setAttribute('aria-label',T('Exercise questions','பயிற்சி வினாக்கள்'));root.append(g);
@@ -405,14 +397,13 @@ function answerOptions(q){
   const correct=q.correctByLanguage?.[lang] ?? q.correct;
   if(!correct.length)status.textContent=T('No printed choice is fully correct. See the solution below.','அச்சிட்ட விடைகளில் முழுமையாகச் சரியான விடை இல்லை. கீழுள்ள தீர்வைக் காண்க.');
   q.options.forEach((opt,i)=>{
-    const b=el('button');b.type='button';b.disabled=!correct.length;b.append(el('b',String(i+1)),paragraph(opt));
+    const b=el('button');b.type='button';b.disabled=!correct.length;b.setAttribute('aria-pressed','false');b.append(el('b',String(i+1)),paragraph(opt));
     b.onclick=()=>{
       for(const p of group.querySelectorAll('button')){p.className='';p.setAttribute('aria-pressed','false');}
       const right=correct.includes(i+1);
       b.className=right?'good':'bad';b.setAttribute('aria-pressed','true');
       status.className=right?'good-text':'bad-text';
       status.textContent=right?T('Correct.','சரியான விடை.'):T('Try again. Compare this choice with the working below.','மீண்டும் முயல்க. இந்த விடையைச் செய்முறையுடன் ஒப்பிடுக.');
-      if(right){void status.offsetWidth;status.classList.add('burst');}
     };
     group.append(b);
   });
@@ -426,11 +417,8 @@ function question(q,keepOpen=false){
     breadcrumb([
       {label:T('Class 12','வகுப்பு 12'),hash:'home'},
       {label:T('Chapter '+ch,'அத்தியாயம் '+ch),hash:'chapter-'+ch},
-      {label:T('Exercise ','பயிற்சி ')+q.exercise,hash:'ex-'+q.exercise},
-      {label:T('Q','வினா ')+partLabel(q.key)}
+      {label:T('Exercise ','பயிற்சி ')+q.exercise,hash:'ex-'+q.exercise}
     ]),
-    link(T('← Exercise ','← பயிற்சி ')+q.exercise,'ex-'+q.exercise,'back'),
-    el('p',T('Class 12 · Chapter '+ch,'வகுப்பு 12 · அத்தியாயம் '+ch),'eyebrow'),
     heading,
     questionNav(q,true)
   );
@@ -469,11 +457,8 @@ function labs(index){
     root.append(
       breadcrumb([
         {label:T('Class 12','வகுப்பு 12'),hash:'home'},
-        {label:T('Chapter 1','அத்தியாயம் 1'),hash:'chapter-1'},
-        {label:T('Concepts','கருத்துகள்')}
+        {label:T('Chapter 1','அத்தியாயம் 1'),hash:'chapter-1'}
       ]),
-      link(T('← Chapter 1','← அத்தியாயம் 1'),'chapter-1','back'),
-      el('p',T('Class 12 · Chapter 1','வகுப்பு 12 · அத்தியாயம் 1'),'eyebrow'),
       el('h1',T('Matrix concepts','அணி கருத்துகள்'))
     );
     const list=el('nav','','concept-index');
@@ -496,13 +481,11 @@ function labs(index){
   root.append(breadcrumb([
     {label:T('Class 12','வகுப்பு 12'),hash:'home'},
     {label:T('Chapter 1','அத்தியாயம் 1'),hash:'chapter-1'},
-    {label:T('Concepts','கருத்துகள்'),hash:'labs'},
-    {label:s.title[lang]}
+    {label:T('Concepts','கருத்துகள்'),hash:'labs'}
   ]));
   const topBar=el('div','','concept-topbar');
-  topBar.append(link(T('← All concepts','← அனைத்துக் கருத்துகள்'),'labs','back'),el('span',(index+1)+' / '+Labs.length,'concept-counter'));
-  root.append(topBar);
-  root.append(el('h1',s.title[lang]),el('p',s.subtitle[lang],'concept-subtitle'));
+  topBar.append(el('h1',s.title[lang]),el('span',(index+1)+' / '+Labs.length,'concept-counter'));
+  root.append(topBar,el('p',s.subtitle[lang],'concept-subtitle'));
 
   const brief=el('section','','card concept-brief');
   const briefGrid=el('div','','concept-brief-grid');
@@ -624,11 +607,8 @@ function complexLabs(index){
     root.append(
       breadcrumb([
         {label:T('Class 12','வகுப்பு 12'),hash:'home'},
-        {label:T('Chapter 2','அத்தியாயம் 2'),hash:'chapter-2'},
-        {label:T('Concepts','கருத்துகள்')}
+        {label:T('Chapter 2','அத்தியாயம் 2'),hash:'chapter-2'}
       ]),
-      link(T('← Chapter 2','← அத்தியாயம் 2'),'chapter-2','back'),
-      el('p',T('Class 12 · Chapter 2','வகுப்பு 12 · அத்தியாயம் 2'),'eyebrow'),
       el('h1',T('Complex number concepts','கலப்பெண் கருத்துகள்'))
     );
     const list=el('nav','','concept-index');
@@ -651,13 +631,11 @@ function complexLabs(index){
   root.append(breadcrumb([
     {label:T('Class 12','வகுப்பு 12'),hash:'home'},
     {label:T('Chapter 2','அத்தியாயம் 2'),hash:'chapter-2'},
-    {label:T('Concepts','கருத்துகள்'),hash:'complex-labs'},
-    {label:s.title[lang]}
+    {label:T('Concepts','கருத்துகள்'),hash:'complex-labs'}
   ]));
   const topBar=el('div','','concept-topbar');
-  topBar.append(link(T('← All complex concepts','← அனைத்துக் கலப்பெண் கருத்துகள்'),'complex-labs','back'),el('span',(index+1)+' / '+ComplexLabs.scenes.length,'concept-counter'));
-  root.append(topBar);
-  root.append(el('h1',s.title[lang]),el('p',s.subtitle[lang],'concept-subtitle'));
+  topBar.append(el('h1',s.title[lang]),el('span',(index+1)+' / '+ComplexLabs.scenes.length,'concept-counter'));
+  root.append(topBar,el('p',s.subtitle[lang],'concept-subtitle'));
 
   /* 1 & 2. Intuitive explanation (What it means / Why it works) + 3. Mathematical derivation/rule */
   const brief=el('section','','card concept-brief');
@@ -726,11 +704,8 @@ function complexGlossaryView(){
     breadcrumb([
       {label:T('Class 12','வகுப்பு 12'),hash:'home'},
       {label:T('Chapter 2','அத்தியாயம் 2'),hash:'chapter-2'},
-      {label:T('Concepts','கருத்துகள்'),hash:'complex-labs'},
-      {label:T('Symbol guide','குறியீட்டு வழிகாட்டி')}
+      {label:T('Concepts','கருத்துகள்'),hash:'complex-labs'}
     ]),
-    link(T('← All complex concepts','← அனைத்துக் கலப்பெண் கருத்துகள்'),'complex-labs','back'),
-    el('p',T('Class 12 · Chapter 2','வகுப்பு 12 · அத்தியாயம் 2'),'eyebrow'),
     el('h1',T('Complex number symbol guide','கலப்பெண் குறியீட்டு வழிகாட்டி'))
   );
   const gSec=el('section','','card glossary-card');

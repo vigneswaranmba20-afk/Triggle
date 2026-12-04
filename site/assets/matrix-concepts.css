@@ -224,6 +224,7 @@
 }
 .mc-rule-math .katex-display{margin:.2rem 0;text-align:start}
 .mc-rule-math .katex-display>.katex{text-align:start}
+.mc-rule-math:focus-visible{outline:2px solid var(--mc-nav);outline-offset:2px}
 
 /* Interactive stage */
 .mc-stage{

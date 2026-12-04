@@ -132,7 +132,9 @@ async function browserChecks(root, release) {
     const details = page.locator('#discoveryView [data-triggle-about]');
     assert(await opener.isHidden());
     await details.click();
-    assert.match(await page.locator('#triggleAboutOffline').innerText(),/Downloaded lessons/);
+    const offlineHelp = await page.locator('#triggleAboutOffline').innerText();
+    assert.match(offlineHelp,/Open lessons online first\. Saved lessons work offline on this device\./);
+    assert.match(offlineHelp,/Videos and exam PDF downloads need internet\./);
     assert(await page.locator('#triggleNativeInstall').isHidden());
     await page.keyboard.press('Escape');
     assert(await details.evaluate(el=>document.activeElement===el));

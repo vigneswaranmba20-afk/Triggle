@@ -547,7 +547,7 @@ async function run(){
 
       await page.goto(base+'/index.html?class=10&browse=chapters',{waitUntil:'load'});
       const ch5Meta=await page.locator('.discover-chapter[data-chapter="g10-ch5"] .discover-chapter-meta').innerText();
-      assert.match(ch5Meta,/12 Interactive mini-lessons available/i);
+      assert.match(ch5Meta,/12 concepts/i);
 
       await page.locator('.discover-chapter[data-chapter="g10-ch5"]').click();
       assert.match(await page.locator('.hub-section-card[data-hub-section="concepts"] .hub-section-count').innerText(),/12 available/i);

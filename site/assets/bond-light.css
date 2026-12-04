@@ -86,7 +86,7 @@ body { background: var(--bond-ivory); color: var(--bond-graphite); }
 }
 
 /* Class rail and concise chapter/exercise wayfinding. */
-.sidebar, .sidebar-foot, .sidebar-search-bottom {
+.sidebar, .sidebar-foot {
   background: #FBFAF7;
   border-color: var(--bond-border);
 }
@@ -94,7 +94,7 @@ body { background: var(--bond-ivory); color: var(--bond-graphite); }
   background: var(--bond-graphite); color: #E0BE84;
 }
 .side-brand b { color: var(--bond-graphite); }
-.side-caption, .side-brand small, .side-count, .sidebar-foot p {
+.side-count, .sidebar-foot p {
   color: var(--bond-muted);
 }
 .side-grade { background: var(--bond-white); border-color: var(--bond-border); color: var(--bond-graphite); }

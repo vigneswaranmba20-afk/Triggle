@@ -44,7 +44,7 @@ async function verifyStatisticsDirectory(page,base,language) {
   const card=page.locator('.discover-chapter[data-chapter="g10-ch8"]');
   const meta=card.locator('.discover-chapter-meta.is-ready');
   await meta.waitFor();
-  assert.equal(await meta.textContent(),language==='ta'?'✦ 15 சிறு செயல்வழிப் பாடங்கள் உள்ளன':'✦ 15 Interactive mini-lessons available');
+  assert.equal(await meta.textContent(),language==='ta'?'15 கருத்துகள்':'15 concepts');
   assert.equal(await page.locator('html').getAttribute('lang'),language);
   const directory=await page.evaluate(()=>({
     staged:!!window.TriggleStudentRelease,

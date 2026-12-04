@@ -113,9 +113,6 @@ body { background: var(--bg); color: var(--ink); }
 .discover-grade:hover, .discover-chapter:hover {
   background: #FBFAFF; border-color: var(--paper-indigo);
 }
-.discover-find input, .discover-find select {
-  background: var(--paper-white); color: var(--paper-ink); border-color: var(--paper-rule);
-}
 .discover-back, .discover-change,
 .discover-feature button, .discover-feature-tag {
   color: var(--paper-indigo);

@@ -40,13 +40,19 @@
 .discover-grade-copy b{font-size:15px;line-height:1.3}
 .discover-grade-copy small{color:var(--text-secondary);font-size:11px;line-height:1.4}
 .discover-grade-arrow{position:absolute;right:16px;top:16px;color:#9b91ba;font-size:20px}
-.discover-find{background:#fff;padding:22px;border:1px solid #e8e5ed;border-radius:20px;box-shadow:var(--shadow)}
-.discover-find h2{margin-bottom:17px}
-.discover-find label{display:block;color:var(--text-secondary);font-size:12px;font-weight:760;margin-bottom:7px}
-.discover-find input,.discover-find select{width:100%;max-width:100%;min-height:48px;box-sizing:border-box;border:1px solid #d8d3e5;background:#faf9fe;color:var(--text-primary);border-radius:12px;padding:11px 14px;font-size:14px;font-family:inherit;outline-offset:3px}
-.discover-find input:focus,.discover-find select:focus{border-color:#8168bb;box-shadow:0 0 0 3px #8974c31c;outline:0}
-.discover-find input{margin-bottom:18px}
-.discover-find select{appearance:auto;background-color:#faf9fe}
+.discover-search{position:relative;width:min(100%,24rem);margin-block:0 1rem}
+.discover-search-label{position:absolute;inset-block:0;inset-inline-start:0;display:grid;place-items:center;width:2.6rem;color:var(--text-secondary);cursor:text}
+.discover-search-label .ver-icon{width:1.15rem;height:1.15rem}
+.discover-search input{
+  display:block;width:100%;min-height:44px;padding:.45em .75em .45em 2.65rem;
+  border:1px solid var(--ver-control-edge,#81788a);border-radius:10px;
+  background:#fff;color:var(--text-primary);font:inherit;line-height:1.4;
+}
+.discover-search input::placeholder{color:var(--text-secondary);opacity:1}
+.discover-search input:focus{box-shadow:none}
+.discover-visually-hidden{
+  position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;
+}
 .discover-results{margin:-11px 0 20px;display:grid;gap:5px;max-height:310px;overflow-y:auto;border-radius:13px;border:1px solid #e8e4ef;padding:7px;background:#fff}
 .discover-results[hidden]{display:none!important}
 .discover-results .discover-chapter{min-height:54px;padding:9px 12px;border-radius:9px}
@@ -73,7 +79,7 @@
 .discover-directory-head>p{color:var(--text-explanation);font-size:14px;line-height:1.6;max-width:620px;margin:8px 0}
 .discover-directory-summary{display:flex;gap:7px;flex-wrap:wrap;margin-top:15px}
 .discover-directory-summary span{padding:7px 11px;border:1px solid #e1d9ed;background:#fff;color:var(--text-secondary);border-radius:99px;font-size:11px;font-weight:720}
-.discover-filter-status{font-size:11px;color:var(--text-secondary);margin:-11px 0 12px;min-height:0}
+.discover-filter-status{font-size:.875rem;color:var(--text-secondary);margin:0 0 1rem}
 .discover-chapter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .discover-chapter{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-width:0;min-height:120px;width:100%;padding:16px 39px 15px 16px;text-align:left;border:1px solid #e7e2ee;background:#fff;border-radius:15px;color:#3d3858;box-shadow:0 3px 14px #3b34580b}
 .discover-chapter:hover{border-color:#b9a6df;background:#fcfaff}
@@ -116,7 +122,6 @@
  .discover-grade-number{width:40px;height:40px;font-size:24px;border-radius:13px}
  .discover-grade-copy b{font-size:14px}
  .discover-grade-copy small{font-size:10px}
- .discover-find{padding:17px 15px;border-radius:17px}
  .discover-chapter-grid{grid-template-columns:1fr}
  .discover-chapter{min-height:95px;padding:13px 38px 12px 14px}
  .discover-feature{gap:10px;padding:15px}

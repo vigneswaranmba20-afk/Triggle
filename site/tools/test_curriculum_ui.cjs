@@ -222,9 +222,21 @@ async function main() {
         assert.equal(new URL(page.url()).searchParams.get('browse'),'chapters');
         assert.equal(await page.locator('.discover-chapter-grid [data-chapter]').count(),8);
         assert.equal(await page.locator('#lessonCard').isVisible(),false);
-        await page.locator('#discover-search').fill('Algebra');
+        const search=page.getByRole('searchbox',{name:'Search chapters',exact:true});
+        assert.equal(await page.locator('#discover-jump').count(),0,'Chapter cards provide direct navigation');
+        await page.locator('[data-switch-class]').focus();
+        await page.keyboard.press('Tab');
+        assert.ok(await search.evaluate(el=>el===document.activeElement&&el.matches(':focus-visible')),
+          'Keyboard focus reaches search before chapter cards');
+        await search.fill('no-match');
+        assert.equal(await page.locator('[data-filter-status]').innerText(),'No matching chapters. Try another word.');
+        assert.equal(await page.locator('.discover-chapter-grid [data-chapter]:visible').count(),0);
+        await search.fill('Algebra');
         assert.equal(await page.locator('.discover-chapter-grid [data-chapter]:visible').count(),1);
-        await page.locator('#discover-jump').selectOption('g10-ch3');
+        assert.match(await page.locator('.discover-chapter-grid [data-chapter]:visible .discover-chapter-meta').innerText(),/^\d+ concepts$/);
+        await page.keyboard.press('Tab');
+        assert.equal(await page.locator('[data-chapter="g10-ch3"]').evaluate(el=>el===document.activeElement),true);
+        await page.keyboard.press('Enter');
         assert.equal(new URL(page.url()).searchParams.get('chapter'),'g10-ch3');
         assert.equal(await page.locator('#chapterOverviewTitle').innerText(),'Algebra');
         assert.equal(await page.locator('.hub-section-card').count(),3);
@@ -256,6 +268,10 @@ async function main() {
       assert.equal(await menu.isVisible(),true);
       assert.equal(await page.locator('.workspace').evaluate(el=>el.inert),true);
       await page.locator('#search').focus();
+      await page.keyboard.press('Tab');
+      assert.equal(await page.locator('#exerciseList [data-chapter-id]').first().evaluate(el=>el===document.activeElement),true,
+        'Tab moves from search into the chapter list');
+      await page.locator('#sidebar [data-triggle-about]').focus();
       await page.keyboard.press('Tab');
       assert.equal(await page.locator('#sidebar .side-brand').evaluate(el=>el===document.activeElement),true);
       await page.keyboard.press('Escape');
@@ -337,13 +353,17 @@ async function main() {
         assert.match(await page.locator('.discover-chapter-grid [data-chapter]').first().innerText(),/Chapter 1.*Set Language/s);
         const geom=await page.evaluate(()=>{
           const header=document.querySelector('.discover-class-header').getBoundingClientRect();
+          const search=document.querySelector('#discover-search').getBoundingClientRect();
           const first=document.querySelector('.discover-chapter-grid [data-chapter]').getBoundingClientRect();
           const dock=document.querySelector('.class-dock');
           return {headBottom:header.bottom,firstTop:first.top,firstLeft:first.left,firstRight:first.right,
+            searchTop:search.top,searchBottom:search.bottom,searchHeight:search.height,
             screen:innerHeight,width:innerWidth,dockDisplay:getComputedStyle(dock).display};
         });
         assert.ok(geom.firstTop<geom.screen*.55,'Chapter 1 must be on-screen immediately: '+JSON.stringify(geom));
-        assert.ok(geom.firstTop-geom.headBottom<=36,'No wasted hero/banner space before Chapter 1');
+        assert.ok(geom.searchTop>=geom.headBottom-1&&geom.firstTop>=geom.searchBottom-1,'Search sits between the heading and cards');
+        assert.ok(geom.searchHeight>=44&&geom.searchHeight<=56,'Search is compact and touch-friendly');
+        assert.ok(geom.firstTop-geom.headBottom-geom.searchHeight<=36,'No wasted hero/banner space before Chapter 1');
         assert.ok(geom.firstLeft>=-1&&geom.firstRight<=geom.width+1,'Chapter cards fit available width');
         if(width<=800){
           assert.equal(geom.dockDisplay,'none','Floating class bar must not obscure chapters');
@@ -439,14 +459,14 @@ async function main() {
       const chapter1=page.locator('.discover-chapter-grid [data-chapter="g9-ch1"] .discover-chapter-meta');
       const chapter2=page.locator('.discover-chapter-grid [data-chapter="g9-ch2"] .discover-chapter-meta');
       const chapter3=page.locator('.discover-chapter-grid [data-chapter="g9-ch3"] .discover-chapter-meta');
-      assert.match(await chapter1.innerText(),/7 Interactive mini-lessons available/i);
-      assert.match(await chapter2.innerText(),/8 Interactive mini-lessons available/i);
-      assert.doesNotMatch(await chapter2.innerText(),/More lessons coming/i);
-      assert.match(await chapter3.innerText(),/10 Interactive mini-lessons available/i);
-      assert.match(await page.locator('#exerciseList [data-chapter-id="g9-ch2"] small').textContent(),/8 interactive concepts/);
+      assert.match(await chapter1.innerText(),/7 concepts/i);
+      assert.match(await chapter2.innerText(),/8 concepts/i);
+      assert.doesNotMatch(await chapter2.innerText(),/Concepts coming soon/i);
+      assert.match(await chapter3.innerText(),/10 concepts/i);
+      assert.match(await page.locator('#exerciseList [data-chapter-id="g9-ch2"] small').textContent(),/8 concepts/);
       await page.locator('#langTa').click();
-      assert.match(await chapter2.innerText(),/8 சிறு செயல்வழிப் பாடங்கள் உள்ளன/);
-      assert.match(await page.locator('#exerciseList [data-chapter-id="g9-ch2"] small').textContent(),/8 செயல்வழிக் கருத்துகள்/);
+      assert.match(await chapter2.innerText(),/8 கருத்துகள்/);
+      assert.match(await page.locator('#exerciseList [data-chapter-id="g9-ch2"] small').textContent(),/8 கருத்துகள்/);
       await page.locator('.discover-chapter-grid [data-chapter="g9-ch2"]').click();
       assert.equal(await page.locator('#chapterOverview').isVisible(),true,'Real Numbers chapter has section menu');
       await page.locator('.hub-section-card[data-hub-section="concepts"]').click();
@@ -506,9 +526,12 @@ async function main() {
       await page.locator('#homeBtn').click();
       assert.equal(await page.locator('#discover-search').count(),0,'Home must not have an extra search panel');
       await page.locator('.discover-grade-grid [data-grade="9"]').click();
-      await page.locator('#discover-search').fill('கண மொழி');
+      await page.locator('#langTa').click();
+      const search=page.getByRole('searchbox',{name:'அத்தியாயங்களைத் தேடுக',exact:true});
+      await search.fill('கண மொழி');
       assert.equal(await page.locator('.discover-chapter-grid [data-chapter="g9-ch1"]:visible').count(),1,
         'Chapter search remains accessible inside the Class 9 directory');
+      assert.equal(await page.locator('[data-filter-status]').textContent(),'1 அத்தியாயம் பொருந்துகிறது');
       await page.locator('.discover-chapter-grid [data-chapter="g9-ch1"]').click();
       assert.equal(new URL(page.url()).searchParams.get('chapter'),'g9-ch1');
       assert.equal(await page.locator('.hub-section-card').count(),4);
@@ -526,23 +549,20 @@ async function main() {
         assert.equal(await page.locator('.crumb-link').count(),1,'Only Class 9 should be in the breadcrumb');
         assert.match(await page.locator('.crumb-link').innerText(),/Class 9/);
         assert.doesNotMatch(await page.locator('.crumb-link').innerText(),/Set Language/);
-        assert.equal(await page.locator('.hub-section-menu h3').innerText(),'Choose a section');
+        assert.equal(await page.getByRole('navigation',{name:'Chapter sections'}).filter({has:page.locator('.hub-section-grid')}).count(),1);
         assert.equal(await page.locator('.hub-section-card').count(),4);
-        assert.doesNotMatch(await page.locator('.hub-question-breakdown').innerText(),/worked examples/i);
+        assert.equal(await page.locator('.hub-section-menu h3,.hub-question-breakdown,.hub-section-description').count(),0);
+        assert.deepEqual(await page.locator('.hub-section-count').allTextContents(),['7 available','120 questions','7 quick checks','18 questions']);
         const layout=await page.evaluate(()=>{
           const card=document.querySelector('.hub-section-card').getBoundingClientRect();
           const nav=document.querySelector('.class-dock');
           const intro=document.querySelector('.hub-header').getBoundingClientRect();
-          const counts=document.querySelector('.hub-question-breakdown');
-          const countBox=counts.getBoundingClientRect();
           return {cardTop:card.top,cardLeft:card.left,cardRight:card.right,
-            cardWidth:card.width,headerBottom:intro.bottom,countsTop:countBox.top,
-            countBorder:getComputedStyle(counts).borderTopWidth,
+            cardWidth:card.width,headerBottom:intro.bottom,
             dock:getComputedStyle(nav).display,screen:innerHeight,viewport:innerWidth};
         });
         assert.ok(layout.cardTop<layout.screen-90,'Learning choices must be visible above the fold: '+JSON.stringify(layout));
         assert.ok(layout.cardLeft>=-1&&layout.cardRight<=layout.viewport+1,'Cards must fit narrow phones');
-        assert.equal(layout.countBorder,'0px','Counts should not be a large boxed callout');
         if(width<=800){
           assert.equal(layout.dock,'none','Floating Class 9–12 bar must not cover chapter content');
           const first=page.locator('.hub-section-card').first();
@@ -581,7 +601,8 @@ async function main() {
       assert.match(await page.locator('.crumb-link').innerText(),/வகுப்பு 9/);
       assert.equal(await page.locator('.crumb-link').count(),1);
       assert.equal(await page.locator('.hub-intro').count(),0);
-      assert.match(await page.locator('.hub-section-menu h3').innerText(),/ஒரு பகுதியைத்/);
+      assert.equal(await page.getByRole('navigation',{name:'அத்தியாயப் பகுதிகள்'}).filter({has:page.locator('.hub-section-grid')}).count(),1);
+      assert.deepEqual(await page.locator('.hub-section-count').allTextContents(),['7 உள்ளன','120 வினாக்கள்','7 சிறு வினாக்கள்','18 வினாக்கள்']);
       assert.equal(await page.locator('.class-dock').isVisible(),false);
       await page.locator('.hub-section-card[data-hub-section="exercises"]').click();
       assert.equal(new URL(page.url()).searchParams.get('section'),'exercises');
@@ -681,10 +702,10 @@ async function main() {
        assert.equal(await page.locator('#exerciseList [data-section]').count(),4);
        assert.equal(await page.locator('#exerciseList [data-section="examples"]').count(),0);
        const order=await page.evaluate(()=>{
-         const list=document.querySelector('#exerciseList'),search=document.querySelector('.sidebar-search-bottom');
-         return !!(list.compareDocumentPosition(search)&Node.DOCUMENT_POSITION_FOLLOWING);
+         const list=document.querySelector('#exerciseList'),search=document.querySelector('.sidebar-search');
+         return !!(search.compareDocumentPosition(list)&Node.DOCUMENT_POSITION_FOLLOWING);
        });
-       assert.ok(order,'Optional search stays below chapter navigation');
+       assert.ok(order,'Search precedes chapter navigation');
        await page.locator('#exerciseList [data-section="exercises"]').click();
       assert.equal(new URL(page.url()).searchParams.get('section'),'exercises');
       await page.locator('.hub-exercise-link').first().click();

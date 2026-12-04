@@ -62,9 +62,9 @@ async function main(){
       assert.equal(await page.locator('.hub-section-card[data-hub-section="'+key+'"]').count(),1,key);
     });
     await check(c,'Readiness and question categories are clear','orientation',async()=>{
-     const note=(await page.locator('.hub-question-breakdown').innerText()).trim();
-     assert.ok(note.length>30,'Missing clear count explanation');
-     assert.match(note,/\d+/,'Counts unavailable');
+     const exerciseCount=page.locator('[data-hub-section="exercises"] .hub-section-count');
+     assert.match((await exerciseCount.innerText()).trim(),lang==='ta'?/^\d+ வினாக்கள்$/:/^\d+ questions$/);
+     assert.ok(await page.locator('.hub-stage-note').isVisible(),'Textbook review status remains visible');
     });
     await check(c,'Interactive lesson stages available','interactivity',async()=>{
      await page.locator('.hub-section-card[data-hub-section="concepts"]').click();
