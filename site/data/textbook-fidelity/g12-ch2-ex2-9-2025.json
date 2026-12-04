@@ -1,0 +1,16 @@
+{
+  "grade": 12,
+  "chapter": 2,
+  "exercise": "2.9",
+  "edition": "TN SCERT Mathematics, revised 2025, Volume I",
+  "questions": {
+    "3": {
+      "applicationId": "g12-ch2-ex2.9-q3",
+      "sourcePdfPage": {"en": 101, "ta": 107},
+      "printedPage": {"en": 93, "ta": 99},
+      "pageImagesCompared": ["en", "ta"],
+      "sourceDiscrepancy": "The Tamil question prints only iz and z + iz, omitting z. Two vertices do not determine a triangle. The English prompt supplies all three vertices, yielding option 1 for nonzero z.",
+      "disposition": "Retain the printed choices and the bilingual worked clarification. Keep the Tamil standard exercise unscored and exclude the item from shared bilingual INFINITY practice."
+    }
+  }
+}

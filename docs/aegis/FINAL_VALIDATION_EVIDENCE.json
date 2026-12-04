@@ -36,8 +36,10 @@
     "canonicalPayloadSha256": "ba572c13d442ad4e6d3bda96bc2a826a4e02110be6092a27c2d3441cbc37516a",
     "maintainedMathematicsScriptsPassed": 72,
     "flaggedChapter2InlineExpressionDifferences": 73,
-    "sourceSensitiveReviewHolds": 29,
-    "additionalStandardReaderScoringSuppressions": 8
+    "sourceSensitiveReviewHolds": 30,
+    "additionalStandardReaderScoringSuppressions": 9,
+    "historicalReviewHolds": 29,
+    "reviewScoredTextbookItems": 220
   },
   "grade9And10PreparedRecords": {
     "9": {

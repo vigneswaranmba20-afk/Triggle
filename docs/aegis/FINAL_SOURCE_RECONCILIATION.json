@@ -7,10 +7,11 @@
     "../infinity/V1_2_MCQ_RECONCILIATION.json"
   ],
   "totals": {
-    "baseline": 62,
-    "classified": 62,
-    "runtimeDispositionChecked": 62,
-    "sourceHoldsRetained": 62
+    "historicalBaseline": 62,
+    "additionalSourceMismatchReconciled": 1,
+    "classified": 63,
+    "runtimeDispositionChecked": 63,
+    "sourceHoldsRetained": 63
   },
   "items": [
     {
@@ -1549,6 +1550,25 @@
       "evidence": "English explicitly requests variance. Tamil uses a term for distribution or spread. The worked solution gives both the distribution and variance.",
       "solutionRoute": "#g12-ch11-ex11.6-q18",
       "disposition": "Outside single-answer INFINITY practice. The canonical worked solution remains available."
+    },
+    {
+      "id": "g12-ch2-ex2.9-q3",
+      "grade": 12,
+      "exercise": "2.9",
+      "classification": "English/Tamil source mismatch",
+      "sourcePages": {
+        "en": {
+          "pdf": 101,
+          "printed": 93
+        },
+        "ta": {
+          "pdf": 107,
+          "printed": 99
+        }
+      },
+      "evidence": "The English page supplies z, iz and z + iz. The Tamil page omits z, so the printed stem gives only two vertices. With z restored, the perpendicular equal sides have length |z| and give area |z|²/2.",
+      "solutionRoute": "#g12-ch2-ex2.9-q3",
+      "disposition": "Additional hold in shared INFINITY practice. The standard Tamil reader shows the original choices without scoring. The standard English reader keeps its valid choice and both readers keep the existing worked clarification."
     }
   ]
 }

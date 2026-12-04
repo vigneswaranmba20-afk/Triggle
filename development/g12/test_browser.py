@@ -121,11 +121,12 @@ def run(build,shots):
             for lang in ['en', 'ta']:
                 if p.locator('html').get_attribute('lang') != lang:
                     p.locator('#language').tap()
-                for route in held + ['g12-ch8-ex8.8-q9']:
+                tamil_holds = ['g12-ch2-ex2.9-q3', 'g12-ch8-ex8.8-q9']
+                for route in held + tamil_holds:
                     p.goto(url+'#'+route)
                     p.wait_for_function('(id)=>document.querySelector("main").dataset.route===id',arg=route)
                     assert p.locator('.options button').count() == 4, (route, lang)
-                    disabled = 0 if route == 'g12-ch8-ex8.8-q9' and lang == 'en' else 4
+                    disabled = 0 if route in tamil_holds and lang == 'en' else 4
                     assert p.locator('.options button:disabled').count() == disabled, (route, lang)
                     assert p.locator('.answer').count() == 1, (route, lang)
             p.set_viewport_size({'width':390,'height':844});p.goto(url+'#g12-ch1-ex1.6-q2-ii');p.locator('details').evaluate('d=>d.open=false');p.locator('summary').focus();p.keyboard.press('Enter');assert p.locator('details').get_attribute('open') is not None

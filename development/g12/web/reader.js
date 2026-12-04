@@ -403,12 +403,13 @@ const sourceDependentChoices=new Set([
   'g12-ch8-ex8.8-q8',
   'g12-ch11-ex11.6-q11'
 ]);
+const tamilSourceDependentChoices=new Set(['g12-ch2-ex2.9-q3','g12-ch8-ex8.8-q9']);
 
 function answerOptions(q){
   const group=el('div','','options'),status=el('p');
   status.setAttribute('role','status');
   const correct=q.correctByLanguage?.[lang] ?? q.correct;
-  const sourceDependent=sourceDependentChoices.has(q.id) || (lang==='ta'&&q.id==='g12-ch8-ex8.8-q9');
+  const sourceDependent=sourceDependentChoices.has(q.id) || (lang==='ta'&&tamilSourceDependentChoices.has(q.id));
   if(sourceDependent)status.textContent=T('See the solution for the conditions that affect the answer.','விடையைப் பாதிக்கும் நிபந்தனைகளைக் கீழுள்ள தீர்வில் காண்க.');
   else if(!correct.length)status.textContent=T('No printed choice is fully correct. See the solution below.','அச்சிட்ட விடைகளில் முழுமையாகச் சரியான விடை இல்லை. கீழுள்ள தீர்வைக் காண்க.');
   q.options.forEach((opt,i)=>{

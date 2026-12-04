@@ -4,8 +4,8 @@
   "rights": "Existing reader records reused. No new textbook transcription introduced.",
   "textbookCanonicalCount": 250,
   "textbookLanguageCount": 500,
-  "textbookScoredInReview": 221,
-  "textbookHeldFromScoring": 29,
+  "textbookScoredInReview": 220,
+  "textbookHeldFromScoring": 30,
   "textbookWithConceptAndDifficultyTags": 250,
   "originalCount": 143,
   "originalNewConceptCount": 102,
@@ -768,7 +768,7 @@
         "ta"
       ],
       "solutionRoute": "#g12-ch2-ex2.9-q3",
-      "practiceDisposition": "eligible"
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch2-ex2-9-2025.json"
     },
     {
       "id": "g12-ch2-ex2.9-q4",

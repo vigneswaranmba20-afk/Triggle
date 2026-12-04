@@ -304,7 +304,9 @@ def validate():
     for cid, chk in checks.items():
         localized(chk)
     tb_rows = [row for row in rows if "options" in row]
-    tb_meta = build_textbook_meta(rows, textbook_holds(rows))
+    holds = textbook_holds(rows)
+    assert holds["g12-ch2-ex2.9-q3"] == "site/data/textbook-fidelity/g12-ch2-ex2-9-2025.json"
+    tb_meta = build_textbook_meta(rows, holds)
     assert len(tb_rows) == 250 and len(tb_meta) == 250, (len(tb_rows), len(tb_meta))
     for row in tb_rows:
         qid = row["id"]
