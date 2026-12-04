@@ -450,6 +450,14 @@
   "implementationCommit": "be5f70ce026cf23c90fadecad52d4078252d42c2",
   "candidateQualityRun": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47346909701",
   "precedingQualityRun": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47344102635",
+  "precedingQualityRunResult": "success",
+  "runtimeDependencyAudit": {
+    "low": 1,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "advisory": "GHSA-238p-pmpm-9mq7"
+  },
   "publishedTextbookHintAudit": {
     "grade9": 748,
     "grade10": 870,
@@ -458,7 +466,23 @@
     "assignmentsWithRepeatedEnglish": 575,
     "repeatedEnglishTexts": 144,
     "correctedBilingualHintAssignments": 46,
-    "correctedBilingualStepExplanations": 30
+    "correctedBilingualStepExplanations": 30,
+    "chromiumHintRouteObservations": 120,
+    "webKitHintRouteObservations": 60
+  },
+  "literalExerciseEqualities": {
+    "grade9": {"exerciseRecordsVisited": 757, "recordsWithComparisons": 216, "comparisons": 360},
+    "grade10": {"exerciseRecordsVisited": 890, "recordsWithComparisons": 294, "comparisons": 653},
+    "grade12": {"exerciseRecordsVisited": 1096, "recordsWithComparisons": 114, "comparisons": 357},
+    "intentionalContradiction": "Grade 12 Ex 1.6 Q1(iii) derives 0 = 1 in an inconsistent system",
+    "unexplainedDifferences": 0
+  },
+  "examMathematics": {
+    "grade10Records": 230,
+    "grade10LabelledTasks": 253,
+    "grade12Records": 270,
+    "grade10PublicationProjectionCheck": "passed",
+    "grade12V31Regression": "passed"
   },
   "videoRangeChecks": [
     {
