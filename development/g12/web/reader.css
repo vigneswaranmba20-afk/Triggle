@@ -20,6 +20,7 @@
   --ink:var(--text-navigation);
   --line:var(--bond-border);
   background:var(--surface-page);
+  scroll-padding-block-start:6rem;
   color:var(--text-primary);
   font-family:system-ui,Tamil,sans-serif;
   line-height:1.55;
@@ -269,7 +270,7 @@ footer{border-top:1px solid var(--bond-border);margin-top:.85rem;padding-block:.
 
 /* MCQ options & feedback */
 .options{display:grid;gap:.42rem}
-.options button{justify-content:flex-start;gap:.6rem;min-width:0;text-align:start}
+.options button{justify-content:flex-start;gap:.6rem;min-width:0;text-align:start;touch-action:manipulation}
 .options button > .step{flex:1;min-width:0}
 .options button:not(:disabled){overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}
 .options button:not(:disabled) .formula{overflow:visible}
