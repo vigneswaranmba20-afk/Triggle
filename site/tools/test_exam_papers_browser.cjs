@@ -513,7 +513,7 @@ async function checkFilters(page, url, expected) {
           await page.goto(url + '?lang=en&paper=2023-mar');
           await page.locator('.ep-paper-detail summary').click();
           await page.getByText('including Q28 and Q42 respectively', { exact: false }).waitFor();
-          assert.equal(await page.getByRole('link', { name: 'Download Maths PDF', exact: false }).count(), 1);
+          assert.equal(await page.locator('.ep-paper-detail').getByRole('link', { name: /^Download PDF · / }).count(), 1);
           assert.equal(await page.locator('#epReveal').count(), 0);
 
           await page.goto(url + '?lang=en');

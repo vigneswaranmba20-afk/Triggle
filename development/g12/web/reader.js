@@ -55,7 +55,13 @@ function isDisplayTex(tex){return DISPLAY_TEX_RE.test(tex);}
 function math(tex,display=true){
   const n=el(display?'div':'span','',display?'formula':'formula-inline');
   katex.render(localizeTex(tex),n,{displayMode:display,throwOnError:true,trust:false,strict:'ignore',output:'htmlAndMathml'});
-  if(display)requestAnimationFrame(()=>{if(n.scrollWidth>n.clientWidth+1){n.tabIndex=0;n.setAttribute('role','region');n.setAttribute('aria-label',T('Scrollable equation','நகர்த்திப் படிக்கக்கூடிய சமன்பாடு'));}});
+  if(display)requestAnimationFrame(()=>{
+    if(getComputedStyle(n).overflowX==='auto'&&n.scrollWidth>n.clientWidth+1){
+      n.tabIndex=0;
+      n.setAttribute('role','region');
+      n.setAttribute('aria-label',T('Scrollable equation','நகர்த்திப் படிக்கக்கூடிய சமன்பாடு'));
+    }
+  });
   return n;
 }
 

@@ -227,7 +227,7 @@
             '<div class="mc-pedagogy-item"><span class="mc-micro-label">What it means</span><p>'+esc(s.meaning)+'</p></div>'+
             '<div class="mc-pedagogy-item"><span class="mc-micro-label">Why it works</span><p>'+esc(s.why)+'</p></div>'+
           '</div>'+
-          '<div class="mc-rule-box" aria-label="Mathematical rule"><span class="mc-micro-label">Mathematical rule</span><div class="mc-rule-math">'+tex(s.rule,true)+'</div></div>'+
+          '<div class="mc-rule-box"><span class="mc-micro-label" id="mc-rule-label">Mathematical rule</span><div class="mc-rule-math" role="region" aria-labelledby="mc-rule-label" tabindex="0">'+tex(s.rule,true)+'</div></div>'+
         '</div>'+
         '<div class="mc-stage"><div class="mc-visual" data-visual></div><div class="mc-controls" data-controls></div><div class="mc-result" data-result role="status" aria-live="polite" aria-atomic="true"></div></div>'+
         '<p class="mc-takeaway" data-takeaway></p>'+
