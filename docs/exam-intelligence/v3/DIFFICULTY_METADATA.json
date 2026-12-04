@@ -1,0 +1,2432 @@
+{
+  "tn-dge-g12-2022-may-maths-q01": {
+    "level": "easy",
+    "rationale": "Direct application of the total-probability integral condition for a linear density function on [0, a].",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q02": {
+    "level": "easy",
+    "rationale": "Conceptual recall of the four defining monotonicity and boundary properties of a cumulative distribution function.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q03": {
+    "level": "easy",
+    "rationale": "Single-step quotient rule differentiation multiplied by dx to obtain the differential df.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q04": {
+    "level": "moderate",
+    "rationale": "Requires applying the symmetry property x → 1 − x (or u = 1 − x substitution) before integrating powers and combining fractions.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q05": {
+    "level": "easy",
+    "rationale": "Direct lookup of a standard trigonometric angle within the principal range [0, π] of inverse cosine.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q06": {
+    "level": "moderate",
+    "rationale": "Requires rewriting λA⁻¹ = A as A² = λI (or computing A⁻¹) and evaluating the 2×2 matrix product.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q07": {
+    "level": "moderate",
+    "rationale": "Combines algebraic manipulation of the reciprocal sum with Vieta's sign-sensitive formulas for a cubic polynomial.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q08": {
+    "level": "moderate",
+    "rationale": "Uses the multiplicative property of complex modulus squared across an n-term product.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q09": {
+    "level": "easy",
+    "rationale": "Direct consequence of the non-negativity of absolute value |3 − x| ≥ 0.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q10": {
+    "level": "easy",
+    "rationale": "Uses the 4-term periodicity of powers of i whose consecutive blocks of four sum to zero.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q11": {
+    "level": "moderate",
+    "rationale": "Sets the 3×3 scalar triple product determinant to zero and solves the resulting linear equation for m.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q12": {
+    "level": "easy",
+    "rationale": "Direct expansion of the standard centre-radius circle equation (x − h)² + (y − k)² = r².",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q13": {
+    "level": "moderate",
+    "rationale": "Requires separating variables and tracking the negative sign in the exponential after integrating dy/y = −p(x)dx.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q14": {
+    "level": "moderate",
+    "rationale": "Applies the Gamma-integral formula n!/a^(n+1) (or repeated integration by parts) for an improper integral.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q15": {
+    "level": "easy",
+    "rationale": "Quick second-derivative concavity sign-change test on a shifted cubic polynomial.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q16": {
+    "level": "moderate",
+    "rationale": "Extracts direction ratios from symmetric 3D line equations and verifies orthogonality via dot product.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q17": {
+    "level": "easy",
+    "rationale": "Direct closure check for basic arithmetic operations on the set of natural numbers.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q18": {
+    "level": "easy",
+    "rationale": "Tests precise recall of standard adjoint-matrix properties, specifically the exponent n − 1 in adj(λA).",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q19": {
+    "level": "moderate",
+    "rationale": "Inverts the integrating-factor relation e^(∫P dx) = sin x via logarithm and differentiation.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q20": {
+    "level": "easy",
+    "rationale": "Direct identification of 4a from the standard vertical parabola form x² = 4ay.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q21": {
+    "level": "easy",
+    "rationale": "Direct algebraic verification by substituting z = x + iy and z̄ = x − iy.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q22": {
+    "level": "moderate",
+    "rationale": "Applies the irrational conjugate root theorem to form the minimal quadratic over the rationals.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q23": {
+    "level": "easy",
+    "rationale": "Direct evaluation of inverse tangent for a standard value inside its principal branch (−π/2, π/2).",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q24": {
+    "level": "moderate",
+    "rationale": "Equates the derivative dy/dx to the line slope, solves a quadratic, and computes both y-coordinates.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q25": {
+    "level": "easy",
+    "rationale": "Differentiates a simple quadratic polynomial and substitutes given numerical values into df = f'(x)dx.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q26": {
+    "level": "easy",
+    "rationale": "Two consecutive differentiations directly eliminate both arbitrary constants.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 93
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q27": {
+    "level": "moderate",
+    "rationale": "Separable first-order ODE leading to inverse-sine antiderivatives and domain/boundary-solution awareness.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 93
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q28": {
+    "level": "easy",
+    "rationale": "Direct summation of discrete probability mass values set equal to 1 to solve for k.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 93
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q29": {
+    "level": "easy",
+    "rationale": "Enumerates the 8 outcomes of three coin tosses and groups them by tail count to find inverse-image sizes.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 93
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q30": {
+    "level": "easy",
+    "rationale": "Direct substitution of the origin (0, 0, 0) into the point-to-plane perpendicular distance formula.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 93
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q31": {
+    "level": "moderate",
+    "rationale": "Requires identifying the maximum possible rank min(4, 3) = 3 and computing a non-zero 3×3 minor or row-echelon form.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 94
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q32": {
+    "level": "moderate",
+    "rationale": "Multi-step matrix procedure: form AX = B, compute det(A), adj(A), A⁻¹, and multiply A⁻¹B.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 94
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q33": {
+    "level": "moderate",
+    "rationale": "Computes and compares two complex-plane Euclidean distances using moduli of differences.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 94
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q34": {
+    "level": "moderate",
+    "rationale": "Requires rewriting in standard form, dividing out the linear factor (x − 1), and factoring the quadratic quotient.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 94
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q35": {
+    "level": "moderate",
+    "rationale": "Combines correct orientation of the position vector r = O − P, cross-product torque evaluation, magnitude, and direction cosines.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 95
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q36": {
+    "level": "easy",
+    "rationale": "Standard rational limit at infinity resolved by dividing numerator and denominator by x² (or l'Hôpital's rule).",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 95
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q37": {
+    "level": "moderate",
+    "rationale": "Models a biomedical context with A = πr² and applies the linear differential approximation dA = 2πr dr.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 95
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q38": {
+    "level": "moderate",
+    "rationale": "Requires recognizing the u = sec x substitution, transforming definite integral limits, and evaluating inverse tangent.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 95
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q39": {
+    "level": "moderate",
+    "rationale": "Checks closure of an abstract binary operation on R and evaluates rational arithmetic accurately.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 96
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q40": {
+    "level": "easy",
+    "rationale": "Direct substitution of diameter endpoints into (x − x₁)(x − x₂) + (y − y₁)(y − y₂) = 0 and expansion.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 96
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q41-a": {
+    "level": "moderate",
+    "rationale": "Evaluates a 3×3 coefficient determinant to show Δ = 0 and explains why Cramer's rule requires a non-singular matrix.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 96
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q41-b": {
+    "level": "challenging",
+    "rationale": "Requires finding all stationary points of a degree-6 polynomial, handling the degenerate point x = 0 via higher-order/sign tests, and confirming local minima at x = ±1.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 96
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q42-a": {
+    "level": "easy",
+    "rationale": "Straightforward substitution of z = x + iy, squaring both complex moduli, and cancelling quadratic terms.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 97
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q42-b": {
+    "level": "moderate",
+    "rationale": "Abstract definite-integral proof applying the substitution u = a − x and adding the two integral representations.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 97
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q43-a": {
+    "level": "easy",
+    "rationale": "Direct application of the focus-directrix distance definition (or standard left-opening parabola form) with a = √2.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 97
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q43-b": {
+    "level": "moderate",
+    "rationale": "Requires careful use of three distinct principal-value ranges—especially for negative arguments of sin⁻¹ and sec⁻¹—before summing fractions of π.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 97
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q44-a": {
+    "level": "easy",
+    "rationale": "Links aphelion a + c and perihelion a − c directly to obtain inter-focal distance 2c by subtraction and scientific-notation conversion.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 98
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q44-b": {
+    "level": "challenging",
+    "rationale": "Requires constructing correctly oriented unit vectors in quadrants I and IV and equating geometric and determinant forms of their cross product.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 98
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q45-a": {
+    "level": "challenging",
+    "rationale": "Synthesizes 3D geometry by combining a point-to-point direction vector with the normal of a perpendicular plane via cross product or determinant form.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 98
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q45-b": {
+    "level": "moderate",
+    "rationale": "Computes tangent slopes of both parabolas at (1, 1) using explicit/implicit differentiation and applies the angle-between-lines formula.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 98
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q46-a": {
+    "level": "easy",
+    "rationale": "Direct evaluation of interval and tail probabilities from a given piecewise-linear CDF for a continuous variable.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 99
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q46-b": {
+    "level": "challenging",
+    "rationale": "Requires locating the x-intercept x = −2 inside [−3, 1] and splitting the integral so the region below the x-axis contributes positive area.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 99
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q47-a": {
+    "level": "easy",
+    "rationale": "Direct variable separation into standard inverse-tangent integrals with sign absorption into the arbitrary constant C.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 99
+    }
+  },
+  "tn-dge-g12-2022-may-maths-q47-b": {
+    "level": "moderate",
+    "rationale": "Constructs an 8-row truth table for three propositional variables and compares nested implication against conjunction-implication.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "pdfPage": 99
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q01": {
+    "level": "easy",
+    "rationale": "Direct recall of the full-rank criterion for invertibility of an n × n matrix.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 18
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q02": {
+    "level": "easy",
+    "rationale": "Single-step substitution into the origin-to-plane distance formula with a Pythagorean quadruple.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 18
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q03": {
+    "level": "moderate",
+    "rationale": "Requires mapping the principal range [0, π] of cos⁻¹ through the triple-angle identity and verifying closed endpoints.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 18
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q04": {
+    "level": "easy",
+    "rationale": "Immediate separation of variables followed by elementary logarithmic integration.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 18
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q05": {
+    "level": "easy",
+    "rationale": "Standard recall of the maximum number of co-normal points from the cubic normal equation of a parabola.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 18
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q06": {
+    "level": "easy",
+    "rationale": "Direct property that a scalar triple product vanishes whenever two of its vectors are parallel.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 19
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q07": {
+    "level": "moderate",
+    "rationale": "Requires factoring the quartic in sin x as (sin²x − 1)² = 0 and counting solutions across [0, 2π].",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 19
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q08": {
+    "level": "moderate",
+    "rationale": "Combines a probability recurrence with total probability normalization to form a quadratic and discard the negative root.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 19
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q09": {
+    "level": "moderate",
+    "rationale": "Applies the product rule to locate the unique positive stationary point x = 1 and evaluates the maximum value.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 19
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q10": {
+    "level": "easy",
+    "rationale": "Checks closure under division by 7 across standard number systems.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 19
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q11": {
+    "level": "easy",
+    "rationale": "Standard area integral bounded by a parabola and its latus rectum x = 1.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 20
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q12": {
+    "level": "easy",
+    "rationale": "Tangents at the origin are the coordinate axes themselves, which intersect at π/2.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 20
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q13": {
+    "level": "easy",
+    "rationale": "Direct application of the determinant identity |adj(adj A)| = |A|^{(n−1)²} to solve (n − 1)² = 16.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 20
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q14": {
+    "level": "easy",
+    "rationale": "Squaring each base first yields i and −i, whose fourth powers both equal 1.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 20
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q15": {
+    "level": "easy",
+    "rationale": "Uses the unit-modulus relation z z̄ = 1 to cancel (1 + z̄) directly.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 20
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q16": {
+    "level": "easy",
+    "rationale": "Applies the chain rule to a square root and solves a single radical equation for x.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 21
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q17": {
+    "level": "easy",
+    "rationale": "Direct evaluation of the standard antiderivative −log(cos x) on [0, π/3].",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 21
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q18": {
+    "level": "moderate",
+    "rationale": "Requires recognizing the binomial sum as (1 − x)ⁿ and counting the positive root x = 1 with multiplicity n.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 21
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q19": {
+    "level": "easy",
+    "rationale": "Direct evaluation of inverse sine within its principal range [−π/2, π/2].",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 21
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q20": {
+    "level": "moderate",
+    "rationale": "Maximizes the parametric rectangle area 4ab cos θ sin θ = 2ab sin 2θ (or scales from the unit circle).",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 22
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q21": {
+    "level": "easy",
+    "rationale": "Direct two-sided application of the triangle inequality using |3 + 4i| = 5.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 22
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q22": {
+    "level": "moderate",
+    "rationale": "Combines Vieta's sum and product relations with careful radical manipulation of p + q = −pq = −n/l.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 22
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q23": {
+    "level": "easy",
+    "rationale": "Direct substitution into the circle tangency condition c² = a²(1 + m²).",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 22
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q24": {
+    "level": "easy",
+    "rationale": "Single-step differential approximation dV = 4πr² dr for the volume of a sphere.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 22
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q25": {
+    "level": "easy",
+    "rationale": "Standard improper integral evaluated directly using the arctangent antiderivative and its upper limit.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 23
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q26": {
+    "level": "easy",
+    "rationale": "Normalizes the given normal vector and substitutes directly into the normal form r⃗ · n̂ = p.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 23
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q27": {
+    "level": "easy",
+    "rationale": "Entrywise Boolean join (∨) and meet (∧) on two small 2 × 2 matrices.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 23
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q28": {
+    "level": "easy",
+    "rationale": "Direct 2 × 2 matrix multiplication AAᵀ = AᵀA = I₂ using the Pythagorean identity.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 23
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q29": {
+    "level": "easy",
+    "rationale": "Basic polynomial differentiation to find slope at (1, 2), followed by point-slope form.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 23
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q30": {
+    "level": "easy",
+    "rationale": "Separates the real and imaginary parts of the exponent and applies Euler's formula.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 23
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q31": {
+    "level": "easy",
+    "rationale": "Substitutes the vertex and passing point into the shifted vertical parabola equation (x − h)² = 4a(y − k).",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 24
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q32": {
+    "level": "easy",
+    "rationale": "Identifies aphelion a + c and perihelion a − c so that the focal distance 2c is their difference.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 24
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q33": {
+    "level": "moderate",
+    "rationale": "Requires reversing the strict inequality when applying the strictly decreasing cosine function on [0, π].",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 24
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q34": {
+    "level": "easy",
+    "rationale": "Rewrites −z as z/(−1) to read direction ratios (2, 2, −1) and extract direction cosines.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 24
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q35": {
+    "level": "moderate",
+    "rationale": "Selects the nearby perfect cube x₀ = 125, differentiates x^{2/3}, and computes the tangent-line estimate.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 24
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q36": {
+    "level": "moderate",
+    "rationale": "Separates variables and recognizes eˣ(log x + 1/x) as the derivative of eˣ log x.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 24
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q37": {
+    "level": "moderate",
+    "rationale": "Verifies the 3 × 3 matrix inverse either via determinant and adjugate or by multiplying F(α)F(−α) = I₃ using parity identities.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 25
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q38": {
+    "level": "easy",
+    "rationale": "Constructs a 4-row truth table for a conditional and its converse to exhibit non-matching truth values.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 25
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q39": {
+    "level": "easy",
+    "rationale": "Expands a complex product and rationalizes its reciprocal using the complex conjugate.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 25
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q40": {
+    "level": "moderate",
+    "rationale": "Uses a + b + c = 0 to collapse all three coefficients to −2(ax² + bx + c) = 0 and shows its discriminant is a rational square.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 25
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q41-a": {
+    "level": "moderate",
+    "rationale": "Converts −8i to polar form and applies De Moivre's theorem to extract all three distinct complex cube roots.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 25
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q41-b": {
+    "level": "challenging",
+    "rationale": "Requires restructuring the ODE into a linear equation in x(y) or dividing by (1 + y²) to recognize an exact differential involving tan⁻¹y.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 25
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q42-a": {
+    "level": "moderate",
+    "rationale": "Constructs two unit vectors on the unit circle and equates their componentwise and geometric dot products.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 26
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q42-b": {
+    "level": "moderate",
+    "rationale": "Multi-part continuous probability problem requiring normalization of a uniform density, piecewise CDF integration, and interval probability.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 26
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q43-a": {
+    "level": "moderate",
+    "rationale": "Completes the square in x and y to reduce the conic to shifted vertical ellipse form and extract centre, foci, and vertices.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 26
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q43-b": {
+    "level": "moderate",
+    "rationale": "Isolates one inverse cosine, applies the cosine addition formula, and squares carefully to eliminate square roots.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 26
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q44-a": {
+    "level": "moderate",
+    "rationale": "Sets up a 3 × 3 linear system for quadratic coefficients, reduces to row-echelon form by Gaussian elimination, and tests a fourth point.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 27
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q44-b": {
+    "level": "moderate",
+    "rationale": "Solves for the intersection points, computes slopes via implicit differentiation, and verifies orthogonality m₁m₂ = −1.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 27
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q45-a": {
+    "level": "challenging",
+    "rationale": "Combines 3D line-plane incidence and perpendicularity to identify two spanning direction vectors and derive both parametric vector and Cartesian equations.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 27
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q45-b": {
+    "level": "moderate",
+    "rationale": "Uses symmetry of a reciprocal quartic to deduce the reciprocal root 3, divides out the quadratic factor, and solves the remaining quadratic.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 27
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q46-a": {
+    "level": "easy",
+    "rationale": "Systematic 8-row truth-table verification for three Boolean propositions.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 28
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q46-b": {
+    "level": "moderate",
+    "rationale": "Models continuous compounding with the separable differential equation dA/dt = 0.05A and evaluates at t = 1.5 years.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 28
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q47-a": {
+    "level": "moderate",
+    "rationale": "Applies the quotient rule and derivative test on (0, ∞) to prove the global maximum occurs at x = e.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 28
+    }
+  },
+  "tn-dge-g12-2023-mar-maths-q47-b": {
+    "level": "challenging",
+    "rationale": "Requires finding the intersection intercepts, setting up the bounded area integral between ellipse and chord, and evaluating the radical integral ∫√(a² − x²) dx.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "pdfPage": 28
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q01": {
+    "level": "easy",
+    "rationale": "Standard definite-integral area using symmetry about the x-axis from x = 0 to the latus rectum x = 1.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q02": {
+    "level": "moderate",
+    "rationale": "Requires trigonometric substitution x = a sin θ followed by Wallis reduction formula for cos⁴ θ over [0, π/2].",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q03": {
+    "level": "easy",
+    "rationale": "Direct application of the focal-distance property PF₁ + PF₂ = 2a after rewriting the ellipse in standard form.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q04": {
+    "level": "challenging",
+    "rationale": "Requires recognizing coefficients 9, 4, 1 as |z₃|², |z₂|², |z₁|² and factoring z₁z₂z₃ with conjugate modulus symmetry.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q05": {
+    "level": "easy",
+    "rationale": "Direct count of 2ⁿ rows for n = 3 distinct atomic propositions p, q, and r.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q06": {
+    "level": "easy",
+    "rationale": "Immediate recall of the scalar triple product criterion for coplanar vectors.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q07": {
+    "level": "easy",
+    "rationale": "Differentiating twice immediately restores the original expression y, eliminating both arbitrary constants.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q08": {
+    "level": "easy",
+    "rationale": "Direct evaluation of the limit of 1/x as x tends to infinity and distinction between horizontal and vertical asymptotes.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 93
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q09": {
+    "level": "easy",
+    "rationale": "Single-step quotient-rule differentiation multiplied by dx.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 93
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q10": {
+    "level": "moderate",
+    "rationale": "Requires applying multiplicativity of squared modulus across a finite product of complex numbers.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 93
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q11": {
+    "level": "easy",
+    "rationale": "Straightforward derivative f'(c) = 3c(c − 2) = 0 and selecting the root strictly inside (0, 3).",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 93
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q12": {
+    "level": "easy",
+    "rationale": "Immediate identification from having a quadratic term in x alone and a linear term in y.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 94
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q13": {
+    "level": "easy",
+    "rationale": "Direct use of the matrix identity (Aᵀ)⁻¹ = (A⁻¹)ᵀ by taking the transpose of the given matrix.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 94
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q14": {
+    "level": "moderate",
+    "rationale": "Requires identifying the line direction vector and plane normal, then evaluating sin θ = |b⃗·n⃗|/(|b⃗||n⃗|).",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 94
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q15": {
+    "level": "moderate",
+    "rationale": "Combines the complementary identity π/2 − cot⁻¹(1/2) = tan⁻¹(1/2) with right-triangle conversion to sine.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 95
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q16": {
+    "level": "easy",
+    "rationale": "Standard Vieta formula ratio (αβ + βγ + γα)/(αβγ) = q/(−r) for a monic cubic.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 95
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q17": {
+    "level": "easy",
+    "rationale": "Direct recall that the variance of any constant is zero.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 95
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q18": {
+    "level": "easy",
+    "rationale": "Direct substitution into σ = √(np(1 − p)) = √(25 × 0.8 × 0.2) = 2.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 95
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q19": {
+    "level": "easy",
+    "rationale": "Tests matrix-algebra reversal law: adj(AB) = (adj B)(adj A), distinguishing the single false identity.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 96
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q20": {
+    "level": "easy",
+    "rationale": "Direct substitution shows (−4)³ + 64 = 0.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 96
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q21": {
+    "level": "easy",
+    "rationale": "Uses the four-term cyclic property of powers of i to group twelve consecutive terms into three zero blocks.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 96
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q22": {
+    "level": "easy",
+    "rationale": "Routine Vieta relations computing α² + β² = (α + β)² − 2αβ and α²β² = (αβ)² with fractional arithmetic.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 96
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q23": {
+    "level": "easy",
+    "rationale": "Directly differentiates a polynomial to obtain df = f'(x) dx and evaluates at given numerical inputs.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 97
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q24": {
+    "level": "easy",
+    "rationale": "Starts from y = mx, differentiates once, and eliminates the single slope parameter m.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 97
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q25": {
+    "level": "moderate",
+    "rationale": "Requires integrating x f(x) over (1, 2) and recognizing that f(x) is a continuous density despite the English terminology slip.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 97
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q26": {
+    "level": "easy",
+    "rationale": "Direct expansion of the centre-radius circle formula (x + 3)² + (y + 4)² = 3² into general form.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 97
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q27": {
+    "level": "easy",
+    "rationale": "Computing a single non-vanishing 2 × 2 minor immediately fixes the rank of a 3 × 2 matrix as 2.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 98
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q28": {
+    "level": "moderate",
+    "rationale": "Applies the even-power reduction formula accurately over five factors and simplifies the resulting rational multiple of π.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 98
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q29": {
+    "level": "easy",
+    "rationale": "Resolves a basic 0/0 indeterminate form by factoring out (x − 1) or a single step of L'Hôpital's rule.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 98
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q30": {
+    "level": "easy",
+    "rationale": "Straightforward evaluation of a 3 × 3 scalar triple product determinant to show it equals zero.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 98
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q31": {
+    "level": "moderate",
+    "rationale": "Uses inverse-trigonometric substitution x = sec θ and requires attention to principal-value domain restrictions for x < −1.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 99
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q32": {
+    "level": "moderate",
+    "rationale": "Requires implicit differentiation (or tangent replacement formula) at the boundary point and forming both tangent and perpendicular normal equations.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 99
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q33": {
+    "level": "easy",
+    "rationale": "Short algebraic proof using linearity of the scalar triple product or noting the three vectors sum to zero.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 99
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q34": {
+    "level": "moderate",
+    "rationale": "Tests verification of homogeneity degree 3/2 and clean invocation of Euler's theorem for homogeneous functions.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 99
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q35": {
+    "level": "easy",
+    "rationale": "Single-variable quadratic optimization using first- and second-derivative tests on P(x) = x(12 − x).",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 99
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q36": {
+    "level": "moderate",
+    "rationale": "Classic application of the reflection property ∫ₐᵇ f(x) dx = ∫ₐᵇ f(a + b − x) dx with a + b = π/2.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 100
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q37": {
+    "level": "easy",
+    "rationale": "Rationalizing the complex quotients immediately reduces the terms to i³ − (−i)³ = −2i.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 100
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q38": {
+    "level": "easy",
+    "rationale": "Directly separable first-order ODE integrating to standard inverse-tangent antiderivatives.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 100
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q39": {
+    "level": "easy",
+    "rationale": "Enumerates an 8-outcome sample space to assign discrete probabilities for X = 0, 1, 2, 3 heads.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 100
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q40": {
+    "level": "moderate",
+    "rationale": "Combines 3 × 3 determinant evaluation with the repeated-adjugate determinant formula |adj(adj A)| = |A|⁽ⁿ⁻¹⁾².",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 100
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q41-a": {
+    "level": "moderate",
+    "rationale": "Requires finding the point of intersection, computing both tangent slopes, and applying the angle-between-lines formula.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 101
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q41-b": {
+    "level": "challenging",
+    "rationale": "Involves rational simplification under the tan⁻¹ addition identity plus verifying that both algebraic roots satisfy principal ranges.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 101
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q42-a": {
+    "level": "challenging",
+    "rationale": "Multi-part probability problem requiring a 36-cell weighted outcome table, piecewise CDF construction, and strict/non-strict inequality evaluation.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 101
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q42-b": {
+    "level": "moderate",
+    "rationale": "Substitutes z = x + iy, multiplies by the complex conjugate of the denominator, and isolates the vanishing imaginary part carefully.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 101
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q43-a": {
+    "level": "challenging",
+    "rationale": "Related-rates word problem combining similar-triangle radius elimination r = (5/12)h with chain-rule differentiation of cone volume.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 102
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q43-b": {
+    "level": "challenging",
+    "rationale": "Geometric vector-cross-product proof requiring careful unit-vector setup in the xy-plane and consistent orientation along the k⃗-axis.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 102
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q44-a": {
+    "level": "moderate",
+    "rationale": "Applied analytic-geometry modeling: sets up a downward parabola x² = −4ay at the vertex, solves for 4a, and evaluates at ground depth y = −7.5.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 102
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q44-b": {
+    "level": "moderate",
+    "rationale": "First-order linear ODE requiring the integrating factor x followed by integration by parts on ∫ x sin x dx.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 102
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q45-a": {
+    "level": "moderate",
+    "rationale": "Translates an exponential-growth word problem into dN/dt = kN, solves the separable ODE, and applies the t = 5 condition to evaluate at t = 10.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 103
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q45-b": {
+    "level": "challenging",
+    "rationale": "3D vector geometry requiring extraction of a base point and two non-parallel direction vectors, cross-product normal, and both parametric/non-parametric vector and Cartesian forms.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 103
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q46-a": {
+    "level": "moderate",
+    "rationale": "Applies four-quadrant symmetry and evaluates ∫₀ᵃ √(a² − x²) dx via standard formula or trigonometric substitution to obtain πab.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 103
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q46-b": {
+    "level": "moderate",
+    "rationale": "Completes the square to shift the parabola to (y − 2)² = 8(x − 1) and translates standard vertex, focus, and directrix parameters.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 103
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q47-a": {
+    "level": "easy",
+    "rationale": "Standard four-row truth-table verification or direct equivalence proof of the biconditional connective.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 104
+    }
+  },
+  "tn-dge-g12-2024-mar-maths-q47-b": {
+    "level": "challenging",
+    "rationale": "Requires reciprocal substitution (a, b, c) = (1/x, 1/y, 1/z), four 3 × 3 determinant evaluations with careful sign tracking, and back-inversion.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "pdfPage": 104
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q01": {
+    "level": "easy",
+    "rationale": "Tests closure of subtraction on standard number sets using a single counterexample in the natural numbers.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 82
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q02": {
+    "level": "moderate",
+    "rationale": "Requires translating a recurrence relation into discrete probabilities, setting their sum to 1, and rejecting the negative quadratic root.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 82
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q03": {
+    "level": "easy",
+    "rationale": "Direct single-step application of the determinant inverse identity |A⁻¹| = 1/|A| while ignoring the matrix-order distractor.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 82
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q04": {
+    "level": "easy",
+    "rationale": "Differentiates a simple quadratic height function and sets dx/dt = 0 to solve for the time of maximum height.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 82
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q05": {
+    "level": "easy",
+    "rationale": "Isolates and squares the square-root radical on the first derivative to read off order 1 and polynomial degree 2.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 82
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q06": {
+    "level": "easy",
+    "rationale": "Rewrites the matrix equation as A² = λI and computes one diagonal entry of A² directly.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q07": {
+    "level": "easy",
+    "rationale": "Integrates 3x² directly and uses a single point substitution to determine the constant of integration.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q08": {
+    "level": "easy",
+    "rationale": "Combines the radical domain x − 1 ≥ 0 with the inverse-sine input bound √(x − 1) ≤ 1.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q09": {
+    "level": "easy",
+    "rationale": "Direct chain-rule partial differentiation with respect to x while holding y constant.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q10": {
+    "level": "moderate",
+    "rationale": "Factors the quartic trigonometric expression as (sin²x − 1)² = 0 and counts solutions of sin x = ±1 on [0, 2π].",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q11": {
+    "level": "easy",
+    "rationale": "Standard complex square-root evaluation for i using polar form or direct squaring verification.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q12": {
+    "level": "easy",
+    "rationale": "Factors out (1 + i) and applies the 4-term cyclic zero-sum property of consecutive powers of i.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q13": {
+    "level": "moderate",
+    "rationale": "Cancels equal binomial coefficients C(6, 4) = C(6, 2) and solves the resulting quadratic ratio 9p² = (1 − p)² for p ∈ (0, 1).",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q14": {
+    "level": "moderate",
+    "rationale": "Requires rewriting non-standard line equations (z = 2 and 2y + 3) into direction ratios before checking that their dot product vanishes.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q15": {
+    "level": "easy",
+    "rationale": "Differentiates twice to find y'' = 6(x − 1), verifying a concavity sign change at x = 1 with y(1) = 0.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q16": {
+    "level": "moderate",
+    "rationale": "Applies scaling u = 3x to the inverse-sine antiderivative and evaluates cleanly at the integrable upper endpoint x = 2/3.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q17": {
+    "level": "moderate",
+    "rationale": "Identifies integration limits 0 and a from y = 0 and evaluates the disk-method integral π ∫ y² dx.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q18": {
+    "level": "moderate",
+    "rationale": "Translates the right-angle condition ∠FBF' = 90° into b = ae via slopes or dot product, then solves for e using b² = a²(1 − e²).",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q19": {
+    "level": "easy",
+    "rationale": "Computes the absolute value of a sparse 3 × 3 scalar triple product determinant.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q20": {
+    "level": "easy",
+    "rationale": "Applies the chain rule directly to obtain the differential dg = g'(x) dx of a composite logarithm.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q21": {
+    "level": "easy",
+    "rationale": "Evaluates a 3 × 3 determinant and applies the standard formula A⁻¹ = ±(1/√|adj A|) adj A.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q22": {
+    "level": "easy",
+    "rationale": "Multiplies numerator and denominator by the complex conjugate x − iy and extracts the real part.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q23": {
+    "level": "easy",
+    "rationale": "Direct evaluation using the principal value range (−π/2, π/2) of tan⁻¹ and the standard angle π/3.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q24": {
+    "level": "easy",
+    "rationale": "Applies the circle tangency condition c² = r²(1 + m²) directly to yield both signs of c.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q25": {
+    "level": "easy",
+    "rationale": "Performs a single polynomial division of a quadratic by a linear factor to read off the slant asymptote y = x − 11.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q26": {
+    "level": "easy",
+    "rationale": "Substitutes (λx, λy) directly into numerator and denominator to factor out λ¹.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q27": {
+    "level": "easy",
+    "rationale": "Separates variables cleanly into two standard inverse-sine integrals.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q28": {
+    "level": "easy",
+    "rationale": "Integrates Cx² over (1, 4) and solves the resulting linear equation ∫ f(x) dx = 1 for C.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q29": {
+    "level": "easy",
+    "rationale": "Pairs −2 + i with its complex conjugate −2 − i and computes sum and product of roots to form a monic quadratic.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q30": {
+    "level": "easy",
+    "rationale": "Splits the integral at π/2 and uses the symmetry substitution u = π − x with sin(π − x) = sin x.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q31": {
+    "level": "easy",
+    "rationale": "Routine 2 × 2 matrix inverse calculation with determinant −1 followed by matrix-vector multiplication.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q32": {
+    "level": "easy",
+    "rationale": "Applies forward and reverse triangle inequalities directly using the Pythagorean modulus |6 + 8i| = 10.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q33": {
+    "level": "moderate",
+    "rationale": "Rearranges into an odd-degree reciprocal cubic, identifies x = −1 as a root, and factors the depressed quadratic.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q34": {
+    "level": "easy",
+    "rationale": "Checks the product condition xy < 1 and simplifies the inverse-tangent addition formula with exact fractions.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q35": {
+    "level": "moderate",
+    "rationale": "Requires applying multilinearity and alternating properties (or the 3 × 3 transformation determinant) of the scalar triple product.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q36": {
+    "level": "moderate",
+    "rationale": "Combines partial derivatives with the multivariable chain rule and cleanly simplifies the resulting expression in t.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q37": {
+    "level": "moderate",
+    "rationale": "Requires dividing numerator and denominator by cos²x, substituting t = tan x, and evaluating an arctangent integral to ∞.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q38": {
+    "level": "easy",
+    "rationale": "Computes the expected prize from a finite discrete distribution and subtracts the fixed ticket price to find expected net profit.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q39": {
+    "level": "easy",
+    "rationale": "Evaluates a cubic polynomial and its first three derivatives at x = 2 to assemble a terminating Taylor expansion.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q40": {
+    "level": "easy",
+    "rationale": "Substitutes a = 3/2 and b = m into the defined binary operation and solves a linear equation in fractions.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q41-a": {
+    "level": "moderate",
+    "rationale": "Requires accurately forming four 3 × 3 determinants with zero placeholders for missing variables and computing their ratios.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q41-b": {
+    "level": "moderate",
+    "rationale": "Uses parametric differentiation for a general parameter t and simplifies both tangent and normal equations with trigonometric identities.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q42-a": {
+    "level": "moderate",
+    "rationale": "Reduces the shifted complex cubic to ((z − 1)/(−2))³ = 1 and maps the cube roots of unity {1, ω, ω²} back to z.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q42-b": {
+    "level": "moderate",
+    "rationale": "Finds intersection coordinates and selects horizontal strips (integrating with respect to y) to compute the enclosed area cleanly.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q43-a": {
+    "level": "moderate",
+    "rationale": "Recognizes an even-degree reciprocal quartic so 3 is also a root, divides by (3x − 1)(x − 3), and solves the remaining quadratic.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q43-b": {
+    "level": "challenging",
+    "rationale": "Solves a homogeneous first-order ODE via y = vx (or Bernoulli reduction u = y²), requiring careful logarithmic integration and back-substitution.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q44-a": {
+    "level": "moderate",
+    "rationale": "Sets up a coordinate model for a downward-opening parabolic arch, determines its focal parameter from the span, and evaluates height at x = ±6.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q44-b": {
+    "level": "moderate",
+    "rationale": "Constructs unit position vectors at angles α and β and equates the geometric and component expressions of their dot product.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q45-a": {
+    "level": "moderate",
+    "rationale": "Distinguishes survival probability 8/9 from sinking probability 1/9 and applies the binomial model across two distinct convoy sizes.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q45-b": {
+    "level": "moderate",
+    "rationale": "Finds the shifted centre (0, 1) and focal distance c = 2 from the foci, then solves the quadratic linking a² − b² = 4 with 2b²/a = 6.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q46-a": {
+    "level": "moderate",
+    "rationale": "Extracts the two line direction vectors, computes their cross product to obtain the normal, and writes both vector and Cartesian plane forms.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q46-b": {
+    "level": "moderate",
+    "rationale": "Models exponential growth via dP/dt = kP, solves for the rate constant from the 50-year doubling condition, and computes the tripling time.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q47-a": {
+    "level": "challenging",
+    "rationale": "Multi-step 3D optimization combining similar-triangle constraints, single-variable calculus extrema testing, and volume ratio verification.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-dge-g12-2025-mar-maths-q47-b": {
+    "level": "easy",
+    "rationale": "Straightforward 8-row truth-table construction verifying the distributive equivalence of three logical variables.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q01": {
+    "level": "moderate",
+    "rationale": "Requires combining the reversal law for transposes, inverse-transpose commutation, and the given normality condition.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q02": {
+    "level": "easy",
+    "rationale": "Direct recall of the Rouché–Capelli consistency criterion without overclaiming uniqueness when the number of unknowns is unspecified.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q03": {
+    "level": "moderate",
+    "rationale": "Requires translating the reality condition via the conjugate or imaginary part and using the non-real hypothesis to cancel the nonzero factor.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q04": {
+    "level": "challenging",
+    "rationale": "Combines De Moivre's fractional power expansion with summing arguments of fourth roots or applying Vieta's product-of-roots formula.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q05": {
+    "level": "easy",
+    "rationale": "Direct application of how leading-term powers multiply under polynomial composition.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 83
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q06": {
+    "level": "moderate",
+    "rationale": "Requires careful tracking of the principal value branches of inverse tangent and inverse cotangent for negative arguments.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q07": {
+    "level": "easy",
+    "rationale": "Direct recall of the eccentricity value of a circle as the degenerate case of an ellipse with coinciding foci.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q08": {
+    "level": "easy",
+    "rationale": "Direct recognition that coplanar vectors have zero scalar triple product.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q09": {
+    "level": "easy",
+    "rationale": "Recognizing that the foot of the perpendicular is the midpoint of a point and its mirror image yields the answer in one step.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 84
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q10": {
+    "level": "moderate",
+    "rationale": "Requires setting up squared distance as a single-variable quadratic using the hyperbola constraint and verifying the minimizer lies on the curve.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q11": {
+    "level": "easy",
+    "rationale": "Routine differentiation to solve f'(c) = 0 and selecting the root strictly inside the open interval (0, 3).",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q12": {
+    "level": "moderate",
+    "rationale": "Connects logarithmic differentiation / differentials to relative and percentage errors for a fractional power.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q13": {
+    "level": "easy",
+    "rationale": "Direct identification of Laplace's equation defining a harmonic function.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 85
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q14": {
+    "level": "easy",
+    "rationale": "Direct application of the First Fundamental Theorem of Calculus to a continuous integrand.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q15": {
+    "level": "challenging",
+    "rationale": "Requires spotting the non-obvious u = x² substitution to transform dx/x into du/(2u) and adjusting the upper integration limit.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q16": {
+    "level": "moderate",
+    "rationale": "Requires separating variables, integrating logarithmically, and recognizing the resulting family (y+3)² = C²|x| as parabolas.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q17": {
+    "level": "easy",
+    "rationale": "Standard exponential decay model distinguishing a negative rate constant for evaporation from exponential growth.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 86
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q18": {
+    "level": "easy",
+    "rationale": "Direct application of unit total probability area requiring interval length b − a = 12.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q19": {
+    "level": "moderate",
+    "rationale": "Requires integrating both E(X) and E(X²) over (0, l) and applying Var(X) = E(X²) − [E(X)]² without confusing E(X²) with the variance.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q20": {
+    "level": "easy",
+    "rationale": "Direct syntactic swap of conjunction and disjunction while leaving negations and grouping intact.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 87
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q21": {
+    "level": "moderate",
+    "rationale": "Requires deriving |adj A| = |A|^(n−1) from A(adj A) = |A|Iₙ and arguing parity of the exponent for nonzero real determinants.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q22": {
+    "level": "easy",
+    "rationale": "Direct grouping of powers of i into three complete periods of four consecutive terms.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q23": {
+    "level": "easy",
+    "rationale": "Standard zero-discriminant setup yielding a factorable quadratic in k.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q24": {
+    "level": "moderate",
+    "rationale": "Requires placing the radian angle 10 relative to multiples of π and reflecting into the principal range [−π/2, π/2].",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q25": {
+    "level": "easy",
+    "rationale": "Geometric identification of both centres (0, ±5) on the y-axis followed by expanding the standard circle equation.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q26": {
+    "level": "easy",
+    "rationale": "Direct first-derivative sign check showing f'(x) = 2(x − 1) > 0 for all x > 2.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q27": {
+    "level": "moderate",
+    "rationale": "Applies the chain rule to a two-variable inverse cosine while simplifying radicals involving y².",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 88
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q28": {
+    "level": "easy",
+    "rationale": "Direct evaluation using the standard Wallis reduction formula for an even power of sine on [0, π/2].",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q29": {
+    "level": "moderate",
+    "rationale": "Requires clearing the fractional exponent on a lower-order derivative before reading off the degree of the highest derivative.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q30": {
+    "level": "easy",
+    "rationale": "Requires squaring the given standard deviation and applying Var(aX + b) = a²Var(X).",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q31": {
+    "level": "moderate",
+    "rationale": "Involves multi-step elementary row operations on a 3×4 integer matrix with careful sign tracking.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q32": {
+    "level": "easy",
+    "rationale": "Standard substitution u = 2ˣ converts the exponential equation into an easily factored quadratic.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 89
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q33": {
+    "level": "moderate",
+    "rationale": "Requires chaining the double-angle and addition formulas for inverse tangent while ensuring arguments stay within principal bounds.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q34": {
+    "level": "moderate",
+    "rationale": "Requires writing the 3D two-point line equation in parametric form and solving separately for y = 0 and x = 0.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q35": {
+    "level": "moderate",
+    "rationale": "Applies either L'Hôpital's rule twice or half-angle trigonometric identities to evaluate the 0/0 indeterminate form.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q36": {
+    "level": "easy",
+    "rationale": "Straightforward tangent-line linearization of x^(1/4) at the nearby perfect fourth power x₀ = 16.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q37": {
+    "level": "challenging",
+    "rationale": "Connects the improper Gamma integral to factorials and its recurrence Iₙ = n Iₙ₋₁ while recognizing the implicit positive-domain assumption on n.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q38": {
+    "level": "moderate",
+    "rationale": "Requires solving a binomial probability ratio for parameter p and then computing the PMF, mean np, and standard deviation √(npq).",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q39": {
+    "level": "moderate",
+    "rationale": "Requires checking three binary-operation axioms systematically, including expanding nested expressions for associativity and verifying two-sided identity.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 90
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q40": {
+    "level": "moderate",
+    "rationale": "Tests careful reading of two different conjugation placements, quotient simplification to −i, modular reduction of a high power, and taking the multiplicative inverse.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q41-a": {
+    "level": "moderate",
+    "rationale": "Standard 3×3 matrix inversion workflow requiring determinant, nine signed cofactors, adjugate transposition, and matrix-vector multiplication.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q41-b": {
+    "level": "challenging",
+    "rationale": "Non-polynomial complex equation involving conjugation; requires handling z = 0 separately and using modulus-argument or z⁴ = −2|z|² reasoning.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q42-a": {
+    "level": "easy",
+    "rationale": "Mechanical 8-row truth table construction comparing the conditional column with its equivalent disjunction.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q42-b": {
+    "level": "challenging",
+    "rationale": "Classic definite-integral proof combining the King property x ↦ π/4 − x, the tangent subtraction identity, and logarithm algebra.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 91
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q43-a": {
+    "level": "moderate",
+    "rationale": "Requires pairing linear factors to match the x-coefficient, solving the reduced quadratic in u = x² − x, and applying the quadratic formula twice.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q43-b": {
+    "level": "moderate",
+    "rationale": "Requires complete curve-sketching analysis: domain, intercepts, vertical asymptote at x = −1, monotonicity, and concavity.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q44-a": {
+    "level": "moderate",
+    "rationale": "Combines converting the ellipse to standard form (or direct substitution) with verifying the tangency condition c² = a²m² + b² and locating the contact point.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q44-b": {
+    "level": "moderate",
+    "rationale": "Requires formulating the first-order decay ODE from prose, converting 10% decay to 90% remaining, and raising the 100-year survival factor to the tenth power.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q45-a": {
+    "level": "moderate",
+    "rationale": "Requires choosing unit vectors at angles α and −β in the plane and equating the geometric and component dot products.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q45-b": {
+    "level": "challenging",
+    "rationale": "Homogeneous first-order ODE requiring x = vy substitution (or linearizing in x²), careful logarithmic integration, initial-value determination, and solving at y = e.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q46-a": {
+    "level": "easy",
+    "rationale": "Straightforward normalization ∑f(x) = 1 to find k followed by summing PMF values while respecting strict vs. inclusive inequalities.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 92
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q46-b": {
+    "level": "moderate",
+    "rationale": "Requires translating a word problem into a downward-opening parabola in vertex form, fixing the parameter from the origin, and evaluating at x = 0.75 m.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 93
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q47-a": {
+    "level": "moderate",
+    "rationale": "Multi-part kinematics problem requiring velocity sign analysis, splitting the interval to compute total distance rather than net displacement, and evaluating acceleration at stationary times.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 93
+    }
+  },
+  "tn-dge-g12-2026-mar-maths-q47-b": {
+    "level": "moderate",
+    "rationale": "Combines extracting normal and direction vectors from plane/line equations, taking their cross product for the desired plane normal, and writing both vector and Cartesian forms.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "pdfPage": 93
+    }
+  }
+}

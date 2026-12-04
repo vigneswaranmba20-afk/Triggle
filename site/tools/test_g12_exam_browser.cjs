@@ -61,6 +61,14 @@ async function checkPublic(base, browser) {
   assert.deepEqual(await page.locator('.ep-card').evaluateAll(cards => cards.map(card => Number(card.dataset.year))),
     [2026, 2025, 2024, 2023, 2022]);
   assert.deepEqual(loaded, ['/exam-papers/g12/manifest.json'], 'Do not load paper or chapter packs on the landing page');
+  assert.equal(await page.locator('.ep-card a.ep-primary').count(), 5, 'Paper cards use Practise questions as primary CTA');
+  assert.equal(await page.locator('.ep-card a.ep-text-link[target="_blank"]').count(), 5, 'Paper cards keep official PDF as secondary link');
+
+  const questionBundles = {};
+  for (const session of ['2026-mar', '2025-mar', '2024-mar', '2023-mar', '2022-may']) {
+    Object.assign(questionBundles, require(`../../docs/exam-intelligence/v3/questions/${session}.json`).questions);
+  }
+
   for (const paper of inventory.papers) {
     const session = paper.id.replace('tn-dge-g12-', '').replace('-maths', '');
     await page.goto(route(base, { paper: session }));
@@ -69,23 +77,30 @@ async function checkPublic(base, browser) {
     assert.equal(await links.count(), paper.totals.selectableRecords);
     assert.deepEqual(await links.evaluateAll(anchors => anchors.map(anchor => anchor.dataset.examId)),
       paper.records.map(record => record.id));
-    assert.equal(await page.locator('.ep-paper-detail a.ep-primary').getAttribute('href'),
+    assert.equal(await page.locator('.ep-paper-detail[open]').count(), 0, 'Paper details collapsed by default so question list is immediate');
+    assert.equal(await page.locator('.ep-paper-detail a.ep-text-link[target="_blank"]').getAttribute('href'),
       paper.officialSource.pdfUrlWithPage);
     assert.match(await page.locator('main').innerText(), /54 selectable questions · \d+ tasks · 54 worked answers/);
+    assert.equal(await page.locator('.ep-question-link .ep-difficulty').count(), 54, `${session}: difficulty tags on every question`);
+    const previewTexts = await links.locator('.ep-preview').allInnerTexts();
+    assert(previewTexts.every(txt => !/Read Question \d+ in the official paper/.test(txt)),
+      `${session}: no PDF-only placeholder previews`);
   }
 
-  // Verify exact textbook mapping, collapsed-by-default hint, honest AI-validated note, reveal, language switch, filters and resume
+  // Verify Grade 10-style reading flow: complete question -> default-visible worked answer -> clear final answer,
+  // collapsed-by-default hint, honest AI-validated note, collapse/expand toggle, textbook link, language switch, filters and resume
   await page.goto(route(base, { view: 'chapters', chapter: '3', marks: '3', year: '2026' }));
   await page.locator('.ep-question-link').first().waitFor();
   const exact = page.locator('[data-exam-id="tn-dge-g12-2026-mar-maths-q32"]');
   await exact.click();
   await page.locator('.ep-lesson').waitFor();
+  await page.locator('#epSolution .katex').first().waitFor();
+  assert.equal(await page.locator('.ep-question-text .ep-prompt').isVisible(), true, 'Complete question visible');
+  assert.equal(await page.locator('#epSolution').isVisible(), true, 'Worked answer visible by default');
+  assert.equal(await page.locator('#epReveal').getAttribute('aria-expanded'), 'true', 'Toggle reflects default-open solution');
   assert.match(await page.locator('.ep-lesson').innerText(), /AI-validated; human teacher review ongoing/);
   assert.doesNotMatch(await page.locator('.ep-lesson').innerText(), /Local review draft/);
   assert.equal(await page.locator('.ep-hint[open]').count(), 0, 'Hints must remain collapsed by default');
-  assert.equal(await page.locator('#epReveal').count(), 1, 'Cleared public solution must expose reveal button');
-  await page.locator('#epReveal').click();
-  await page.locator('#epSolution .katex').first().waitFor();
   assert.match(await page.getByRole('link', { name: 'Open textbook question' }).getAttribute('href'),
     /#g12-ch3-ex3\.5-q6$/);
   await page.locator('#epLangTa').click();
@@ -102,7 +117,7 @@ async function checkPublic(base, browser) {
   await page.getByText('This examination link is unavailable.').first().waitFor();
 
   // Verify conditional qualification banner on a conditional source-exception record
-  await page.goto(route(base, { lang: 'en', question: 'tn-dge-g12-2024-mar-maths-q31', answer: '1' }));
+  await page.goto(route(base, { lang: 'en', question: 'tn-dge-g12-2024-mar-maths-q31' }));
   await page.locator('#epSolution .katex').first().waitFor();
   assert.match(await page.locator('.ep-lesson').innerText(), /requires an assumption or a conditional answer/);
 
@@ -114,7 +129,7 @@ async function checkPublic(base, browser) {
       await page.locator('.discover-chapter').first().waitFor();
       assert.equal(await page.locator('.discover-chapter').count(), 12);
       await fits(page, `chapters ${lang} ${width}`);
-      await page.goto(route(base, { lang, question: 'tn-dge-g12-2026-mar-maths-q41-a', answer: '1' }));
+      await page.goto(route(base, { lang, question: 'tn-dge-g12-2026-mar-maths-q41-a' }));
       await page.locator('#epSolution .katex').first().waitFor();
       await fits(page, `matrix ${lang} ${width}`);
       await page.addStyleTag({ content: 'html { font-size: 200% !important; }' });
@@ -122,13 +137,30 @@ async function checkPublic(base, browser) {
     }
   }
 
-  // Full bilingual sweep of all 270 published worked solutions at 390px
+  // Full bilingual sweep of all 270 published questions + default-visible worked solutions at 390px
   await page.setViewportSize({ width: 390, height: 850 });
   for (const lang of ['en', 'ta']) {
+    const optLabels = lang === 'ta' ? ['அ', 'ஆ', 'இ', 'ஈ'] : ['a', 'b', 'c', 'd'];
     for (const [id, record] of Object.entries(working)) {
-      await page.goto(route(base, { lang, question: id, answer: '1' }));
+      const qdata = questionBundles[id];
+      assert(qdata, `Missing transcribed question for ${id}`);
+      await page.goto(route(base, { lang, question: id }));
       await page.locator('#epSolution').waitFor();
       assert.equal(await page.locator('.ep-lesson').getAttribute('data-question-id'), id);
+      assert.equal(await page.locator('.ep-lesson .ep-difficulty').count(), 1, `${id} difficulty badge`);
+      assert.equal(await page.locator('.ep-question-text .ep-prompt').isVisible(), true, `${id} full question visible`);
+      assert.equal(await page.locator('.ep-question-text [data-math-error]').count(), 0, `${id} question math error`);
+      assert.equal(await page.locator('#epSolution').isVisible(), true, `${id} solution visible by default`);
+      if (qdata.options) {
+        assert.equal(await page.locator('.ep-options li').count(), 4, `${id} four MCQ options`);
+        if (!record.sourceException) {
+          assert((await page.locator('.ep-final h3').innerText()).endsWith(`(${optLabels[qdata.correctOption]})`),
+            `${id} final answer shows correct option label`);
+        }
+      }
+      if (qdata.table) {
+        assert.equal(await page.locator('.ep-question-text .ep-data-table table').count(), 1, `${id} question table`);
+      }
       assert.equal(await page.locator('.ep-hint p').textContent(), record.hint[lang]);
       assert.equal(await page.locator('#epSolution li').count(), record.steps.length);
       assert.equal(await page.locator('#epSolution [data-math-error]').count(), 0, id);
@@ -142,7 +174,7 @@ async function checkPublic(base, browser) {
         const notice = lang === 'en' ? /in a different order/ : /விடைத் தேர்வுகளின் வரிசை மாறியுள்ளது/;
         assert.equal(notice.test(await textbookRoute.innerText()), mappings[0].relation === 'same_question_reordered_options');
       }
-      assert.equal(await page.locator('.ep-lesson a[target="_blank"]').count(), 1, `${id} retains the official paper`);
+      assert.equal(await page.locator('.ep-source a[target="_blank"]').count() >= 1, true, `${id} retains secondary official PDF link`);
       await fits(page, `solution ${id} ${lang} at 390px`);
     }
   }
@@ -160,7 +192,7 @@ async function checkPublic(base, browser) {
   ];
   for (const [question, en, ta] of figures) {
     for (const lang of ['en', 'ta']) {
-      await page.goto(route(base, { lang, question, answer: '1' }));
+      await page.goto(route(base, { lang, question }));
       await page.locator('.ep-figure summary').click();
       await page.waitForFunction(() => document.querySelector('.ep-figure img')?.naturalWidth > 0);
       assert.match(await page.locator('.ep-figure img').getAttribute('alt'), lang === 'ta' ? ta : en);
@@ -170,12 +202,12 @@ async function checkPublic(base, browser) {
     }
   }
 
-  // State persistence, offline in-session navigation, and retry recovery
+  // State persistence (default open, collapse/expand toggle, reload, figure, language), offline in-session navigation, and retry recovery
   await page.setViewportSize({ width: 390, height: 850 });
   await page.goto(route(base, { question: 'tn-dge-g12-2026-mar-maths-q43-b' }));
   const reveal = page.locator('#epReveal');
-  await reveal.click();
   assert.equal(await reveal.getAttribute('aria-expanded'), 'true');
+  assert.equal(await page.locator('#epSolution').isVisible(), true);
   await page.locator('.ep-figure summary').click();
   await page.locator('.ep-figure img').waitFor();
   await page.waitForFunction(() => document.querySelector('.ep-figure img')?.naturalWidth > 0);
@@ -183,12 +215,18 @@ async function checkPublic(base, browser) {
   assert.equal(await reveal.getAttribute('aria-expanded'), 'true');
   assert.equal(await page.locator('.ep-figure[open]').count(), 1);
   assert.match(await page.locator('.ep-figure img').getAttribute('alt'), /மடக்கை/);
+  await reveal.click();
+  assert.equal(await reveal.getAttribute('aria-expanded'), 'false');
+  assert.equal(await page.locator('#epSolution').isVisible(), false);
   await page.reload();
-  await page.locator('#epSolution').waitFor();
-  assert.equal(await reveal.getAttribute('aria-expanded'), 'true');
+  await page.locator('#epReveal').waitFor();
+  assert.equal(await page.locator('#epReveal').getAttribute('aria-expanded'), 'false');
+  await page.locator('#epReveal').click();
+  assert.equal(await page.locator('#epReveal').getAttribute('aria-expanded'), 'true');
   await context.setOffline(true);
   await page.locator('.ep-question-nav a[rel=next]').first().click();
   await page.locator('[data-question-id="tn-dge-g12-2026-mar-maths-q44-a"]').waitFor();
+  assert.equal(await page.locator('#epSolution').isVisible(), true);
   await page.locator('#epCrumbs a').last().click();
   await page.locator('.ep-question-link').first().waitFor();
   await context.setOffline(false);

@@ -7,6 +7,12 @@
   const displayedValue = value => formula(value) || bilingual(value);
   const released = value => !value?.releaseState || value.releaseState === 'published';
 
+  function validOption(v) {
+    if (text(v) || formula(v)) return true;
+    if (!bilingual(v)) return false;
+    return !v.notation || (Array.isArray(v.notation) && v.notation.every(formula));
+  }
+
   function validPrompt(question, marks) {
     if (!bilingual(question) || !Array.isArray(question.notation) || !question.notation.every(formula)) return false;
     const used = new Set();
@@ -18,7 +24,7 @@
     if (used.size !== question.notation.length) return false;
     if (marks !== 1 && !question.options) return question.correctOption == null;
     return Array.isArray(question.options) && question.options.length === 4 &&
-      question.options.every(v => text(v) || displayedValue(v)) &&
+      question.options.every(validOption) &&
       Number.isInteger(question.correctOption) && question.correctOption >= 0 && question.correctOption < 4;
   }
 

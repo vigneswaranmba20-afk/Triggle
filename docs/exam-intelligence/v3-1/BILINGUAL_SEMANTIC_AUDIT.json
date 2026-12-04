@@ -10,10 +10,9 @@
     "semanticRecordsCorrected": 45,
     "optionParityMismatchesRemaining": 0,
     "englishWordsInSharedLatexRemaining": 0,
-    "sourceEditionDiscrepanciesPreserved": 2
+    "sourceEditionDiscrepanciesPreserved": 1
   },
   "preservedSourceDiscrepancies": [
-    "tn-dge-g12-2022-may-maths-q47-a",
     "tn-dge-g12-2024-mar-maths-q25"
   ],
   "corrections": [

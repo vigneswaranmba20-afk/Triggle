@@ -2,7 +2,7 @@
 import argparse
 from collections import Counter, defaultdict
 
-from build_catalogue import CLEARANCE_FILE, FIGURES, PUBLIC, is_record_cleared, read, write
+from build_catalogue import CLEARANCE_FILE, FIGURES, PUBLIC, is_record_cleared, load_transcribed_questions, read, write
 from build_inventory import HERE
 from verify_earlier import check_earlier
 from verify_pilot import check_pilot
@@ -13,6 +13,7 @@ def build(check):
     pilot = read(HERE / "MARCH_2026_WORKING.json")["records"]
     earlier = read(HERE / "EARLIER_PAPERS_WORKING.json")["records"]
     working = pilot | earlier
+    transcribed, _ = load_transcribed_questions()
     mappings = read(HERE / "VERIFIED_TEXTBOOK_MAPPINGS.json")["questions"]
     reordered = {qid for qid, match in mappings.items()
                  if match["mappings"][0]["relation"] == "same_question_reordered_options"}
@@ -59,11 +60,13 @@ def build(check):
             problem = draft and draft.get("sourceException")
             if problem:
                 exceptions[qid] = problem
+            qdata = transcribed.get(qid)
             records[qid] = {
                 "paperId": paper["id"],
                 "sourcePages": src["pdfPages"],
                 "sourceStatus": "locator_verified_with_wording_exception" if problem else "locator_verified",
-                "questionRedistribution": "official_pdf_locator_only",
+                "questionRedistribution": "bilingual_transcribed_image_verified" if (qdata and qdata.get("verifiedAgainstImage")) else "official_pdf_locator_only",
+                "difficulty": qdata["difficulty"]["level"] if qdata else None,
                 "taskIds": src["taskIds"],
                 "chapterId": chapter,
                 "concept": draft.get("concept") if draft else None,

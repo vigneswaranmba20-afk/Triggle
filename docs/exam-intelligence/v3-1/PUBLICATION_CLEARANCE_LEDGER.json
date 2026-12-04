@@ -13,7 +13,7 @@
     "published": 270,
     "publishedEnglish": 270,
     "publishedTamil": 270,
-    "publishedConditional": 34,
+    "publishedConditional": 33,
     "held": 0,
     "humanEditorialReviewed": 0
   },
@@ -55,7 +55,7 @@
       "totalRecords": 54,
       "totalTasks": 56,
       "published": 54,
-      "conditionalPublished": 3,
+      "conditionalPublished": 2,
       "held": 0
     }
   },
@@ -117,7 +117,7 @@
     "g12-ch10": {
       "total": 24,
       "published": 24,
-      "conditional": 5,
+      "conditional": 4,
       "held": 0
     },
     "g12-ch11": {
@@ -5235,10 +5235,10 @@
       "mathematicalVerificationStatus": "verified",
       "diagramVerificationStatus": "not_required",
       "diagramAsset": null,
-      "sourceExceptionStatus": "resolved_translation_discrepancy",
-      "conditional": true,
-      "autoGradable": false,
-      "contentFingerprint": "2e5a5235c24d65d4cb039643776e70f113ee5603a26067fdc9e6b939de361105",
+      "sourceExceptionStatus": "none",
+      "conditional": false,
+      "autoGradable": true,
+      "contentFingerprint": "c08241300950287513df319cb9877ac33d0dbf3decb9bf704d216c68dddac6a7",
       "aiReviewed": true,
       "humanEditorialReviewed": false,
       "publicationEligibility": "eligible",
