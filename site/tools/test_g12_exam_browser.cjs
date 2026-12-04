@@ -108,6 +108,16 @@ async function checkPublic(base, browser) {
       `${session}: no PDF-only placeholder previews`);
   }
 
+  if (process.env.EXAM_DOWNLOAD_SCREENSHOTS) {
+    await fs.mkdir(process.env.EXAM_DOWNLOAD_SCREENSHOTS, { recursive: true });
+    await page.setViewportSize({ width: 390, height: 844 });
+    for (const lang of ['en', 'ta']) {
+      await page.goto(route(base, { lang }));
+      await page.locator('.ep-card').first().waitFor();
+      await page.screenshot({ path: path.join(process.env.EXAM_DOWNLOAD_SCREENSHOTS, `g12-${lang}.png`), fullPage: true });
+    }
+  }
+
   // Verify Grade 10-style reading flow: complete question -> default-visible worked answer -> clear final answer,
   // collapsed-by-default hint, honest AI-validated note, collapse/expand toggle, textbook link, language switch, filters and resume
   await page.goto(route(base, { view: 'chapters', chapter: '3', marks: '3', year: '2026' }));
