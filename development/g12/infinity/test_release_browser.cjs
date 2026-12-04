@@ -65,6 +65,10 @@ async function check(base, engine) {
       const checked = new Set();
       for (const entry of concepts) {
         await go(routeFor(entry));
+        if (entry.route?.startsWith('complex-lab-')) {
+          assert(await page.locator(':is(.concept-rule,.lab-output) .formula').evaluateAll(nodes =>
+            nodes.every(node => node.scrollHeight <= node.clientHeight)), entry.id + ' has a vertically scrolling equation');
+        }
         const practiceRoute = 'practice/' + entry.id;
         assert(await page.locator('main a[href="#' + practiceRoute + '"]').count(), entry.id);
         if (entry.scene) {

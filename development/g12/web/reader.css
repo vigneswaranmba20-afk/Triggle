@@ -249,6 +249,8 @@ details .step+.step{border-top:1px solid var(--bond-tint);margin-top:.55rem;padd
 .formula[tabindex="0"]{padding-bottom:.28rem}
 .formula .katex{font-size:1.03em}
 .formula .katex-display{margin:.12rem 0;text-align:start}
+/* Keep tall fractions inside the display so only wide equations need to scroll. */
+main[data-route^="complex-lab-"] :is(.concept-rule,.lab-output) .formula .katex-display{padding-block-end:.25em}
 .formula .katex-display>.katex{text-align:start}
 .formula-display-row{display:flex;align-items:baseline;gap:.04rem;max-width:100%;min-width:0;margin:.22rem 0}
 .formula-display-row>.formula{flex:0 1 auto;margin:0;padding:.14rem .22em .14rem .04em}
