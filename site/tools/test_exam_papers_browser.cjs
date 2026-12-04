@@ -314,6 +314,9 @@ async function checkFilters(page, url, expected) {
         await page.locator('a[data-exam-papers-entry]').click();
         await page.locator('.ep-card').first().waitFor();
         await page.getByRole('link', { name: /^Practise ·/ }).first().waitFor();
+        assert.equal(await page.locator('#epHeading').innerText(), '10th Public Exam Papers');
+        assert.equal(await page.locator('#epCrumbs').isVisible(), false);
+        assert.equal(await page.getByText('Worked answers for every question', { exact: true }).count(), 0);
         assert.equal(pdfRequests.length, 0, 'Mathematics PDFs must load only on demand');
         assert.deepEqual(await page.locator('.ep-card').evaluateAll(cards => cards.map(card => Number(card.dataset.year))),
           [2026, 2025, 2024, 2023, 2022]);
@@ -599,7 +602,8 @@ async function checkFilters(page, url, expected) {
       assert.equal(await page.locator('.ep-card a[download]').count(), 5);
       failPractice = false;
       await page.getByRole('button', { name: 'Try again' }).click();
-      await page.getByText('Worked answers for every question', { exact: true }).first().waitFor();
+      await page.getByRole('alert').filter({ hasText: 'Practice questions could not load' }).waitFor({ state: 'hidden' });
+      assert.equal(await page.locator('.ep-card a[download]').count(), 5, 'Retry restores the overview and keeps every download available');
 
       let failPaper = true;
       await page.route('**/exam-papers/papers/2026.json', route => failPaper ? route.abort() : route.continue());
@@ -634,7 +638,7 @@ async function checkFilters(page, url, expected) {
       assert.equal(new URL(page.url()).searchParams.get('marks'), '5');
       assert.equal(new URL(page.url()).searchParams.get('chapter'), '1');
       await recovery.close();
-      console.log('PASS Grade 10 examination reader, all source IDs and languages, chapter filters, 6 viewports, 200% text, recovery, reference links and Grade 12 access');
+      console.log('PASS Grade 10 examination reader, all source IDs and languages, chapter filters, 8 viewports, 200% text, recovery, reference links and Grade 12 access');
     } finally {
       await browser.close();
       await srv.close();
