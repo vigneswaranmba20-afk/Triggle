@@ -389,6 +389,19 @@ jobs:
           python development/g12/test_workshop.py /tmp/samacheer-release/site/g12-preview /tmp/g12-screenshots
           python development/g12/test_home_entry.py /tmp/samacheer-release
           node site/tools/test_cloudflare_release_browser.cjs --local /tmp/samacheer-release
+      - name: Verify all Grade 12 INFINITY routes and practice in both languages
+        run: |
+          set -euo pipefail
+          python development/g12/infinity/test_content.py
+          node development/g12/infinity/test_models.cjs
+          review="$RUNNER_TEMP/g12-infinity"
+          python development/g12/build.py --infinity-review "$review"
+          cmp "$review/questions.json" /tmp/samacheer-release/site/g12-preview/questions.json
+          python -m http.server 8124 --bind 127.0.0.1 --directory "$review" > "$RUNNER_TEMP/g12-infinity.log" 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl --retry 5 --retry-connrefused --retry-delay 1 -fsS -o /dev/null http://127.0.0.1:8124/
+          node development/g12/infinity/test_release_browser.cjs http://127.0.0.1:8124/
       - uses: actions/upload-artifact@v4
         if: failure()
         with:

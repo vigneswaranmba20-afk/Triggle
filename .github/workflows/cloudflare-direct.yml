@@ -150,9 +150,10 @@ jobs:
           set -euo pipefail
           rm -rf cf-release/site/g12-preview
           g12_tmp="$(mktemp -d)"
-          python3 release-tools/development/g12/build.py "$g12_tmp/reader"
+          python3 release-tools/development/g12/build.py --production "$g12_tmp/reader"
           cp -a "$g12_tmp/reader" cf-release/site/g12-preview
-          rm -rf "$g12_tmp" cf-release/site/g12-preview/.g12-preview
+          rm -rf "$g12_tmp"
+          rm -f cf-release/site/g12-preview/{.g12-preview,.infinity-review}
           test -s cf-release/site/g12-preview/index.html
           test -s cf-release/site/g12-preview/questions.json
           python3 release-tools/site/tools/adapt_cloudflare_release.py cf-release
@@ -269,6 +270,9 @@ jobs:
           from pathlib import Path
 
           mode = (os.environ.get("G12_ACCESS_MODE") or "LOCKED").strip().upper()
+          infinity_released = os.environ["G12_INFINITY_RELEASE"] == "RELEASED"
+          infinity_assets = ("infinity-content.js", "infinity-models.js", "infinity.js", "infinity.css")
+          grade12 = Path("cf-release/site/g12-preview")
           code = os.environ.get("G12_ACCESS_CODE", "")
           bases = ["https://triggle-direct.pages.dev", "https://samacheermaths.in"]
 
@@ -288,6 +292,10 @@ jobs:
                   st, hdrs, body = req(f"{base}/site/g12-preview/questions.json")
                   assert st == 200 and body == Path("cf-release/site/g12-preview/questions.json").read_bytes()
                   assert {k.lower(): v for k, v in hdrs.items()}.get("x-g12-access-mode") == "PUBLIC"
+                  if infinity_released:
+                      for asset in infinity_assets:
+                          st, _, body = req(f"{base}/site/g12-preview/{asset}")
+                          assert st == 200 and body == (grade12 / asset).read_bytes(), f"{base} {asset}"
               else:
                   st, hdrs, body = req(f"{base}/site/g12-preview/")
                   assert st == 401, f"{base} gate expected 401 got {st}"
@@ -297,7 +305,11 @@ jobs:
                   lower = {k.lower(): v for k, v in hdrs.items()}
                   assert "noindex" in lower.get("x-robots-tag", "").lower(), f"{base} missing X-Robots-Tag"
                   assert "no-store" in lower.get("cache-control", "").lower(), f"{base} missing no-store"
-                  for protected in ("questions.json", "glossary.json", "ch2_glossary.json", "reader.js", "workshop.js", "complex-labs.js"):
+                  protected_assets = ("questions.json", "glossary.json", "ch2_glossary.json",
+                                      "reader.js", "workshop.js", "complex-labs.js")
+                  if infinity_released:
+                      protected_assets += infinity_assets
+                  for protected in protected_assets:
                       pst, _, _ = req(f"{base}/site/g12-preview/{protected}")
                       assert pst == 401, f"{base} {protected} expected 401 got {pst}"
                   lst, _, _ = req(f"{base}/site/data/class-12.js")
@@ -315,7 +327,7 @@ jobs:
                   assert ust == 200, f"{base} unlock expected 200 got {ust}"
                   qst, qhdrs, qbody = req(f"{base}/site/g12-preview/questions.json", opener=opener)
                   assert qst == 200, f"{base} authenticated questions.json expected 200 got {qst}"
-                  expected = Path("cf-release/site/g12-preview/questions.json").read_bytes()
+                  expected = (grade12 / "questions.json").read_bytes()
                   assert qbody == expected, f"{base} protected release questions differ from the validated artifact"
                   rows = json.loads(qbody.decode("utf-8"))
                   assert len(rows) == 1096, f"{base} expected 1096 questions got {len(rows)}"
@@ -348,6 +360,11 @@ jobs:
         env:
           G12_ACCESS_CODE: ${{ secrets.G12_ACCESS_CODE }}
         run: node development/g12/test_live_reader.mjs
+
+      - name: Verify public INFINITY chapter concepts on samacheermaths.in
+        if: steps.final_head.outputs.deploy == 'true' && env.G12_INFINITY_RELEASE == 'RELEASED' && env.G12_ACCESS_MODE == 'PUBLIC'
+        working-directory: release-tools
+        run: node development/g12/infinity/test_release_browser.cjs https://samacheermaths.in/site/g12-preview/
 
       - name: Verify live Cloudflare mobile, bilingual and offline behavior
         if: steps.final_head.outputs.deploy == 'true'

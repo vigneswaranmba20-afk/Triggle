@@ -63,18 +63,24 @@ window.InfinityReview = (() => {
 
   function chapterLinks(chapter) {
     const section = root.querySelector('.chapter-block');
-    const navigation = el('nav', '', 'infinity-nav');
-    navigation.setAttribute('aria-label', T('Concepts and practice', 'கருத்துகளும் பயிற்சியும்'));
-    if (lessons.some(lesson => lesson.chapter === chapter)) {
-      navigation.append(link(
-        chapter <= 2 ? T('More concept lessons', 'மேலும் கருத்துப் பாடங்கள்') : T('Concepts', 'கருத்துகள்'),
-        'concepts-' + chapter
-      ));
+    const count = lessons.filter(lesson => lesson.chapter === chapter).length +
+      legacyConcepts.filter(entry => entry.chapter === chapter).length;
+    const conceptsTile = hubTile('concepts-' + chapter, BOOK_ICON, T('Concepts', 'கருத்துகள்'),
+      T(count + ' concepts', count + ' கருத்துகள்'));
+    const legacyIndex = chapter === 1 ? 'labs' : 'complex-labs';
+    const legacyTile = chapter <= 2 && section.querySelector('a[href="#' + legacyIndex + '"]');
+    const exercises = section.querySelector('h2.section');
+    if (legacyTile) {
+      legacyTile.replaceWith(conceptsTile);
+    } else {
+      const sections = el('div', '', 'section-links hub-tiles');
+      sections.append(conceptsTile);
+      exercises.before(sections);
     }
+    const navigation = el('nav', '', 'infinity-nav');
+    navigation.setAttribute('aria-label', T('MCQ Practice', 'பலவுள் தெரிவுப் பயிற்சி'));
     navigation.append(link(T('MCQ Practice', 'பலவுள் தெரிவுப் பயிற்சி'), route(chapter)));
-    const heading = section?.querySelector('h1');
-    if (heading) (heading.closest('.chapter-title') || heading).after(navigation);
-    else root.append(navigation);
+    exercises.before(navigation);
   }
 
   function routeEnhance(id) {
@@ -106,9 +112,10 @@ window.InfinityReview = (() => {
     root.append(crumbs(chapter), el('h1', heading), el('p', title(chapter), 'concept-subtitle'));
     const list = el('nav', '', 'concept-index');
     list.setAttribute('aria-label', heading);
-    const previousIndex = {1: 'labs', 2: 'complex-labs'}[chapter];
-    if (previousIndex) {
-      list.append(link(T('Existing concepts and labs', 'ஏற்கெனவே உள்ள கருத்துகளும் ஆய்வகங்களும்'), previousIndex, 'concept-index-card'));
+    for (const entry of legacyConcepts.filter(item => item.chapter === chapter)) {
+      const anchor = link('', entry.route, 'concept-index-card');
+      anchor.append(el('strong', entry.title[lang]));
+      list.append(anchor);
     }
     for (const lesson of lessons.filter(entry => entry.chapter === chapter)) {
       const anchor = link('', 'concept/' + lesson.id, 'concept-index-card');

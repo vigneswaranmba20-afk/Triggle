@@ -26,6 +26,14 @@ def content():
     assert len({r['id'] for r in rows})==len(rows)
     return rows
 
+def production_infinity_enabled(config=HERE/'production.env'):
+    key = 'G12_INFINITY_RELEASE='
+    values = [line[len(key):].strip() for line in config.read_text().splitlines() if line.startswith(key)]
+    if len(values) != 1 or values[0] not in {'HOLD', 'RELEASED'}:
+        raise ValueError('Set G12_INFINITY_RELEASE to HOLD or RELEASED in production.env')
+    return values[0] == 'RELEASED'
+
+
 def build(out, *, infinity_review=False):
     out=out.resolve()
     if REPO==out or REPO in out.parents:
@@ -87,6 +95,9 @@ def build(out, *, infinity_review=False):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('output',type=Path)
-    parser.add_argument('--infinity-review', action='store_true', help='Include unreleased Project Infinity lessons and practice')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--infinity-review', action='store_true', help='Include Project Infinity in an isolated review build')
+    mode.add_argument('--production', action='store_true', help='Use the versioned Grade 12 content release setting')
     args = parser.parse_args()
-    print(f"Built Grade 12 reviewer reader; {build(args.output, infinity_review=args.infinity_review):,} bytes before service worker.")
+    include_infinity = production_infinity_enabled() if args.production else args.infinity_review
+    print(f"Built Grade 12 reader; {build(args.output, infinity_review=include_infinity):,} bytes before service worker.")

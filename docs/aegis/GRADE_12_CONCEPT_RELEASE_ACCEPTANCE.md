@@ -1,0 +1,41 @@
+# Grade 12 public concept acceptance
+
+**Status on 4 December 2026** · INFINITY is on hold. The public reader still offers the original concept indexes for Chapters 1 and 2. Anonymous Chromium opened all twelve chapter hubs in English and Tamil on samacheermaths.in. Chapters 3–12 offered Exercises and had no Concepts entry. None of the twenty-four chapter views loaded the INFINITY catalogue. The observed Grade 12 reader release stamp was `7c992259abe6c4a8`. [Live Grade 12 reader](https://samacheermaths.in/site/g12-preview/)
+
+## Implemented and verified
+
+- The review build shows one Concepts entry before Exercises in each chapter. Chapters 1 and 2 use the same index pattern and link directly to the existing labs from the index. Existing lab deep links stay valid.
+- The release acceptance test opened 12 chapter concept indexes and all 53 concept routes in each language at 390 × 844. It moved the controls in all 18 visualizations, selected and scored every one of the 143 original MCQs in each language, and verified all 30 held textbook links. The independent checks evaluated 572 displayed original options and 162 visualization states.
+- The maintained review browser suite also passed the seven viewport profiles, axe checks, keyboard controls and offline reload. These are automated browser results. Physical-device and screen-reader results are pending.
+- The held production build matched the prior standard reader. A separate local fixture with the release setting enabled produced the reviewed INFINITY build byte for byte. Both modes preserved the canonical 1,096-record exercise payload. The staged Cloudflare authentication suite passed with the existing access policy.
+- The Cloudflare mirror now builds the mode in `development/g12/production.env`. The versioned setting remains `G12_INFINITY_RELEASE=HOLD`. Once an authorized release sets `RELEASED`, the established workflow compares all four INFINITY assets on both production hosts and runs the bilingual acceptance test on samacheermaths.in if Grade 12 public access is enabled. The separate `G12_ACCESS_MODE` and its authorization checks still apply. [Production settings](../../development/g12/production.env) · [Cloudflare workflow](../../.github/workflows/cloudflare-direct.yml) · [Browser acceptance test](../../development/g12/infinity/test_release_browser.cjs)
+
+## Direct chapter routes
+
+The chapter hubs below work on the public site today. Each concept index route works on the authenticated review build. On the public host, the same concept index routes become available only after the released bundle is deployed and the live acceptance test passes.
+
+| Chapter | Existing live chapter hub | Concept index fragment |
+| --- | --- | --- |
+| 1 · Applications of Matrices and Determinants | [Chapter 1](https://samacheermaths.in/site/g12-preview/#chapter-1) | `#concepts-1` |
+| 2 · Complex Numbers | [Chapter 2](https://samacheermaths.in/site/g12-preview/#chapter-2) | `#concepts-2` |
+| 3 · Theory of Equations | [Chapter 3](https://samacheermaths.in/site/g12-preview/#chapter-3) | `#concepts-3` |
+| 4 · Inverse Trigonometric Functions | [Chapter 4](https://samacheermaths.in/site/g12-preview/#chapter-4) | `#concepts-4` |
+| 5 · Two Dimensional Analytical Geometry-II | [Chapter 5](https://samacheermaths.in/site/g12-preview/#chapter-5) | `#concepts-5` |
+| 6 · Applications of Vector Algebra | [Chapter 6](https://samacheermaths.in/site/g12-preview/#chapter-6) | `#concepts-6` |
+| 7 · Applications of Differential Calculus | [Chapter 7](https://samacheermaths.in/site/g12-preview/#chapter-7) | `#concepts-7` |
+| 8 · Differentials and Partial Derivatives | [Chapter 8](https://samacheermaths.in/site/g12-preview/#chapter-8) | `#concepts-8` |
+| 9 · Applications of Integration | [Chapter 9](https://samacheermaths.in/site/g12-preview/#chapter-9) | `#concepts-9` |
+| 10 · Ordinary Differential Equations | [Chapter 10](https://samacheermaths.in/site/g12-preview/#chapter-10) | `#concepts-10` |
+| 11 · Probability Distributions | [Chapter 11](https://samacheermaths.in/site/g12-preview/#chapter-11) | `#concepts-11` |
+| 12 · Discrete Mathematics | [Chapter 12](https://samacheermaths.in/site/g12-preview/#chapter-12) | `#concepts-12` |
+
+The two existing concept indexes on production are [Chapter 1 matrix concepts](https://samacheermaths.in/site/g12-preview/#labs) and [Chapter 2 complex-number concepts](https://samacheermaths.in/site/g12-preview/#complex-labs).
+
+## Open release decisions
+
+1. Record the Tamil subject-editor review of the 34 lessons and 143 original questions.
+2. Record the physical mobile and TalkBack/VoiceOver smoke tests required by the INFINITY handoff.
+3. Verify the prescribed 2026–27 Grade 12 Mathematics editions in English and Tamil, both volumes. The owner-supplied revised 2025 books were verified. The publisher's school-book notices and the 2026–27 Class 12 exam schedule establish current-year availability and dates without identifying the imprints and content of the prescribed Mathematics volumes. [Textbook publisher](https://textbookcorp.in/) · [Official examination schedule](https://dge.tn.gov.in/docs/hsesslc/2027/2026-27_public_exam_time_table.pdf)
+4. Record the owner decision authorizing public release once those gates are satisfied, with the 30 Grade 12 source holds still excluded from automatic scoring. The existing AEGIS branch also touches paths that trigger Android packaging on a main-targeted pull request. Keep that packaging outside the current scope.
+
+Public delivery remains open until the intended Cloudflare artifact is live and the release acceptance test passes against the custom domain. [INFINITY handoff](../infinity/REVIEW_HANDOFF.md) · [AEGIS resume checkpoint](FINAL_RESUME_CHECKPOINT.md)
