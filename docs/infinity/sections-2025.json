@@ -1,0 +1,3622 @@
+{
+  "edition": 2025,
+  "subsectionStatus": "Numbered headings extracted from paired text with bounded page ranges. Individual subheadings and thematic objectives require visual cross-check.",
+  "sections": [
+    {
+      "section": "1.1",
+      "volume": 1,
+      "heading": "Introduction",
+      "sourcePrinted": {
+        "en": 1,
+        "ta": 1
+      },
+      "sourcePdf": {
+        "en": 9,
+        "ta": 9
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "1.2",
+      "volume": 1,
+      "heading": "Inverse of a Non-Singular Square Matrix",
+      "sourcePrinted": {
+        "en": 2,
+        "ta": 2
+      },
+      "sourcePdf": {
+        "en": 10,
+        "ta": 10
+      },
+      "indexedSubsections": [
+        {
+          "id": "1.2.1",
+          "sourcePdf": {
+            "en": 10,
+            "ta": 10
+          },
+          "sourcePrinted": {
+            "en": 2,
+            "ta": 2
+          },
+          "heading": "Adjoint of a Square Matrix"
+        },
+        {
+          "id": "1.2.2",
+          "sourcePdf": {
+            "en": 12,
+            "ta": 12
+          },
+          "sourcePrinted": {
+            "en": 4,
+            "ta": 4
+          },
+          "heading": "Definition of inverse matrix of a square matrix"
+        },
+        {
+          "id": "1.2.3",
+          "sourcePdf": {
+            "en": 14,
+            "ta": 14
+          },
+          "sourcePrinted": {
+            "en": 6,
+            "ta": 6
+          },
+          "heading": "Properties of inverses of matrices"
+        },
+        {
+          "id": "1.2.4",
+          "sourcePdf": {
+            "en": 20,
+            "ta": 20
+          },
+          "sourcePrinted": {
+            "en": 12,
+            "ta": 12
+          },
+          "heading": "Application of matrices to Geometry"
+        },
+        {
+          "id": "1.2.5",
+          "sourcePdf": {
+            "en": 22,
+            "ta": 22
+          },
+          "sourcePrinted": {
+            "en": 14,
+            "ta": 14
+          },
+          "heading": "Application of matrices to Cryptography"
+        }
+      ]
+    },
+    {
+      "section": "1.3",
+      "volume": 1,
+      "heading": "Elementary Transformations of a Matrix",
+      "sourcePrinted": {
+        "en": 16,
+        "ta": 17
+      },
+      "sourcePdf": {
+        "en": 24,
+        "ta": 25
+      },
+      "indexedSubsections": [
+        {
+          "id": "1.3.1",
+          "sourcePdf": {
+            "en": 24,
+            "ta": 25
+          },
+          "sourcePrinted": {
+            "en": 16,
+            "ta": 17
+          },
+          "heading": "Elementary row and column operations"
+        },
+        {
+          "id": "1.3.2",
+          "sourcePdf": {
+            "en": 25,
+            "ta": 26
+          },
+          "sourcePrinted": {
+            "en": 17,
+            "ta": 18
+          },
+          "heading": "Row-Echelon form"
+        },
+        {
+          "id": "1.3.3",
+          "sourcePdf": {
+            "en": 27,
+            "ta": 28
+          },
+          "sourcePrinted": {
+            "en": 19,
+            "ta": 20
+          },
+          "heading": "Rank of a Matrix"
+        },
+        {
+          "id": "1.3.4",
+          "sourcePdf": {
+            "en": 33,
+            "ta": 36
+          },
+          "sourcePrinted": {
+            "en": 25,
+            "ta": 28
+          },
+          "heading": "Gauss-Jordan Method"
+        }
+      ]
+    },
+    {
+      "section": "1.4",
+      "volume": 1,
+      "heading": "Applications of Matrices: Solving System of Linear Equations",
+      "sourcePrinted": {
+        "en": 27,
+        "ta": 30
+      },
+      "sourcePdf": {
+        "en": 35,
+        "ta": 38
+      },
+      "indexedSubsections": [
+        {
+          "id": "1.4.1",
+          "sourcePdf": {
+            "en": 35,
+            "ta": 38
+          },
+          "sourcePrinted": {
+            "en": 27,
+            "ta": 30
+          },
+          "heading": "Formation of a System of Linear Equations"
+        },
+        {
+          "id": "1.4.2",
+          "sourcePdf": {
+            "en": 36,
+            "ta": 38
+          },
+          "sourcePrinted": {
+            "en": 28,
+            "ta": 30
+          },
+          "heading": "System of Linear Equations in Matrix Form"
+        },
+        {
+          "id": "1.4.3",
+          "sourcePdf": {
+            "en": 37,
+            "ta": 40
+          },
+          "sourcePrinted": {
+            "en": 29,
+            "ta": 32
+          },
+          "heading": "Solution to a System of Linear equations"
+        }
+      ]
+    },
+    {
+      "section": "1.5",
+      "volume": 1,
+      "heading": "Applications of Matrices: Consistency of system of linear equations by rank method",
+      "sourcePrinted": {
+        "en": 38,
+        "ta": 41
+      },
+      "sourcePdf": {
+        "en": 46,
+        "ta": 49
+      },
+      "indexedSubsections": [
+        {
+          "id": "1.5.1",
+          "sourcePdf": {
+            "en": 46,
+            "ta": 50
+          },
+          "sourcePrinted": {
+            "en": 38,
+            "ta": 42
+          },
+          "heading": "Non-homogeneous Linear Equations"
+        },
+        {
+          "id": "1.5.2",
+          "sourcePdf": {
+            "en": 51,
+            "ta": 56
+          },
+          "sourcePrinted": {
+            "en": 43,
+            "ta": 48
+          },
+          "heading": "Homogeneous system of linear equations"
+        }
+      ]
+    },
+    {
+      "section": "2.1",
+      "volume": 1,
+      "heading": "Introduction to Complex Numbers",
+      "sourcePrinted": {
+        "en": 52,
+        "ta": 58
+      },
+      "sourcePdf": {
+        "en": 60,
+        "ta": 66
+      },
+      "indexedSubsections": [
+        {
+          "id": "2.1.1",
+          "sourcePdf": {
+            "en": 61,
+            "ta": 67
+          },
+          "sourcePrinted": {
+            "en": 53,
+            "ta": 59
+          },
+          "heading": "Powers of imaginary unit i"
+        }
+      ]
+    },
+    {
+      "section": "2.2",
+      "volume": 1,
+      "heading": "Complex Numbers",
+      "sourcePrinted": {
+        "en": 54,
+        "ta": 60
+      },
+      "sourcePdf": {
+        "en": 62,
+        "ta": 68
+      },
+      "indexedSubsections": [
+        {
+          "id": "2.2.1",
+          "sourcePdf": {
+            "en": 63,
+            "ta": 69
+          },
+          "sourcePrinted": {
+            "en": 55,
+            "ta": 61
+          },
+          "heading": "Rectangular form"
+        },
+        {
+          "id": "2.2.2",
+          "sourcePdf": {
+            "en": 63,
+            "ta": 69
+          },
+          "sourcePrinted": {
+            "en": 55,
+            "ta": 61
+          },
+          "heading": "Argand plane"
+        },
+        {
+          "id": "2.2.3",
+          "sourcePdf": {
+            "en": 64,
+            "ta": 70
+          },
+          "sourcePrinted": {
+            "en": 56,
+            "ta": 62
+          },
+          "heading": "Algebraic operations on complex numbers"
+        }
+      ]
+    },
+    {
+      "section": "2.3",
+      "volume": 1,
+      "heading": "Basic Algebraic Properties of Complex Numbers",
+      "sourcePrinted": {
+        "en": 58,
+        "ta": 64
+      },
+      "sourcePdf": {
+        "en": 66,
+        "ta": 72
+      },
+      "indexedSubsections": [
+        {
+          "id": "2.3.1",
+          "sourcePdf": {
+            "en": 66,
+            "ta": 72
+          },
+          "sourcePrinted": {
+            "en": 58,
+            "ta": 64
+          },
+          "heading": "Properties of complex numbers"
+        }
+      ]
+    },
+    {
+      "section": "2.4",
+      "volume": 1,
+      "heading": "Conjugate of a Complex Number",
+      "sourcePrinted": {
+        "en": 60,
+        "ta": 66
+      },
+      "sourcePdf": {
+        "en": 68,
+        "ta": 74
+      },
+      "indexedSubsections": [
+        {
+          "id": "2.4.1",
+          "sourcePdf": {
+            "en": 69,
+            "ta": 75
+          },
+          "sourcePrinted": {
+            "en": 61,
+            "ta": 67
+          },
+          "heading": "Geometrical representation of conjugate of a complex number"
+        },
+        {
+          "id": "2.4.2",
+          "sourcePdf": {
+            "en": 69,
+            "ta": 75
+          },
+          "sourcePrinted": {
+            "en": 61,
+            "ta": 67
+          },
+          "heading": "Properties of Complex Conjugates"
+        }
+      ]
+    },
+    {
+      "section": "2.5",
+      "volume": 1,
+      "heading": "Modulus of a Complex Number",
+      "sourcePrinted": {
+        "en": 66,
+        "ta": 72
+      },
+      "sourcePdf": {
+        "en": 74,
+        "ta": 80
+      },
+      "indexedSubsections": [
+        {
+          "id": "2.5.1",
+          "sourcePdf": {
+            "en": 74,
+            "ta": 80
+          },
+          "sourcePrinted": {
+            "en": 66,
+            "ta": 72
+          },
+          "heading": "Properties of Modulus of a complex number"
+        },
+        {
+          "id": "2.5.2",
+          "sourcePdf": {
+            "en": 79,
+            "ta": 85
+          },
+          "sourcePrinted": {
+            "en": 71,
+            "ta": 77
+          },
+          "heading": "Square roots of a complex number"
+        }
+      ]
+    },
+    {
+      "section": "2.6",
+      "volume": 1,
+      "heading": "Geometry and Locus of Complex Numbers",
+      "sourcePrinted": {
+        "en": 73,
+        "ta": 79
+      },
+      "sourcePdf": {
+        "en": 81,
+        "ta": 87
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "2.7",
+      "volume": 1,
+      "heading": "Polar and Euler form of a Complex Number",
+      "sourcePrinted": {
+        "en": 75,
+        "ta": 81
+      },
+      "sourcePdf": {
+        "en": 83,
+        "ta": 89
+      },
+      "indexedSubsections": [
+        {
+          "id": "2.7.1",
+          "sourcePdf": {
+            "en": 83,
+            "ta": 89
+          },
+          "sourcePrinted": {
+            "en": 75,
+            "ta": 81
+          },
+          "heading": "Polar form of a complex number"
+        },
+        {
+          "id": "2.7.2",
+          "sourcePdf": {
+            "en": 85,
+            "ta": 91
+          },
+          "sourcePrinted": {
+            "en": 77,
+            "ta": 83
+          },
+          "heading": "Euler’s Form of the complex number"
+        }
+      ]
+    },
+    {
+      "section": "2.8",
+      "volume": 1,
+      "heading": "De Moivre’s Theorem and its Applications",
+      "sourcePrinted": {
+        "en": 83,
+        "ta": 89
+      },
+      "sourcePdf": {
+        "en": 91,
+        "ta": 97
+      },
+      "indexedSubsections": [
+        {
+          "id": "2.8.1",
+          "sourcePdf": {
+            "en": 91,
+            "ta": 97
+          },
+          "sourcePrinted": {
+            "en": 83,
+            "ta": 89
+          },
+          "heading": "De Moivre's Theorem"
+        },
+        {
+          "id": "2.8.2",
+          "sourcePdf": {
+            "en": 94,
+            "ta": 100
+          },
+          "sourcePrinted": {
+            "en": 86,
+            "ta": 92
+          },
+          "heading": "Finding nth roots of a complex number"
+        },
+        {
+          "id": "2.8.3",
+          "sourcePdf": {
+            "en": 95,
+            "ta": 101
+          },
+          "sourcePrinted": {
+            "en": 87,
+            "ta": 93
+          },
+          "heading": "The nth roots of unity"
+        }
+      ]
+    },
+    {
+      "section": "3.1",
+      "volume": 1,
+      "heading": "Introduction",
+      "sourcePrinted": {
+        "en": 97,
+        "ta": 103
+      },
+      "sourcePdf": {
+        "en": 105,
+        "ta": 111
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "3.2",
+      "volume": 1,
+      "heading": "Basics of Polynomial Equations",
+      "sourcePrinted": {
+        "en": 99,
+        "ta": 105
+      },
+      "sourcePdf": {
+        "en": 107,
+        "ta": 113
+      },
+      "indexedSubsections": [
+        {
+          "id": "3.2.1",
+          "sourcePdf": {
+            "en": 107,
+            "ta": 113
+          },
+          "sourcePrinted": {
+            "en": 99,
+            "ta": 105
+          },
+          "heading": "Different types of Polynomial Equations"
+        },
+        {
+          "id": "3.2.2",
+          "sourcePdf": {
+            "en": 108,
+            "ta": 115
+          },
+          "sourcePrinted": {
+            "en": 100,
+            "ta": 107
+          },
+          "heading": "Quadratic Equations"
+        }
+      ]
+    },
+    {
+      "section": "3.3",
+      "volume": 1,
+      "heading": "Vieta’s Formulae and Formation of Polynomial Equations",
+      "sourcePrinted": {
+        "en": 100,
+        "ta": 107
+      },
+      "sourcePdf": {
+        "en": 108,
+        "ta": 115
+      },
+      "indexedSubsections": [
+        {
+          "id": "3.3.1",
+          "sourcePdf": {
+            "en": 108,
+            "ta": 115
+          },
+          "sourcePrinted": {
+            "en": 100,
+            "ta": 107
+          },
+          "heading": "Vieta’s formula for Quadratic Equations"
+        },
+        {
+          "id": "3.3.2",
+          "sourcePdf": {
+            "en": 110,
+            "ta": 117
+          },
+          "sourcePrinted": {
+            "en": 102,
+            "ta": 109
+          },
+          "heading": "Vieta’s formula for Polynomial Equations"
+        },
+        {
+          "id": "3.3.2(a)",
+          "sourcePdf": {
+            "en": 110,
+            "ta": 117
+          },
+          "sourcePrinted": {
+            "en": 102,
+            "ta": 109
+          },
+          "heading": "The Fundamental Theorem of Algebra"
+        },
+        {
+          "id": "3.3.2(b)",
+          "sourcePdf": {
+            "en": 110,
+            "ta": 118
+          },
+          "sourcePrinted": {
+            "en": 102,
+            "ta": 110
+          },
+          "heading": "Vieta’s Formula"
+        },
+        {
+          "id": "3.3.2(c)",
+          "sourcePdf": {
+            "en": 112,
+            "ta": 120
+          },
+          "sourcePrinted": {
+            "en": 104,
+            "ta": 112
+          },
+          "heading": "Formation of Polynomial Equations with given Roots"
+        }
+      ]
+    },
+    {
+      "section": "3.4",
+      "volume": 1,
+      "heading": "Nature of Roots and Nature of Coefficients of Polynomial Equations",
+      "sourcePrinted": {
+        "en": 107,
+        "ta": 115
+      },
+      "sourcePdf": {
+        "en": 115,
+        "ta": 123
+      },
+      "indexedSubsections": [
+        {
+          "id": "3.4.1",
+          "sourcePdf": {
+            "ta": 123,
+            "en": 115
+          },
+          "sourcePrinted": {
+            "ta": 115,
+            "en": 107
+          },
+          "heading": "Imaginary Roots"
+        },
+        {
+          "id": "3.4.2",
+          "sourcePdf": {
+            "ta": 125,
+            "en": 116
+          },
+          "sourcePrinted": {
+            "ta": 117,
+            "en": 108
+          },
+          "heading": "Irrational Roots"
+        },
+        {
+          "id": "3.4.3",
+          "sourcePdf": {
+            "en": 119,
+            "ta": 128
+          },
+          "sourcePrinted": {
+            "en": 111,
+            "ta": 120
+          },
+          "heading": "Rational Roots"
+        }
+      ]
+    },
+    {
+      "section": "3.5",
+      "volume": 1,
+      "heading": "Applications of Polynomial Equation in Geometry",
+      "sourcePrinted": {
+        "en": 111,
+        "ta": 121
+      },
+      "sourcePdf": {
+        "en": 119,
+        "ta": 129
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "3.6",
+      "volume": 1,
+      "heading": "Roots of Higher Degree Polynomial Equations",
+      "sourcePrinted": {
+        "en": 112,
+        "ta": 122
+      },
+      "sourcePdf": {
+        "en": 120,
+        "ta": 130
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "3.7",
+      "volume": 1,
+      "heading": "Polynomials with Additional Information",
+      "sourcePrinted": {
+        "en": 113,
+        "ta": 123
+      },
+      "sourcePdf": {
+        "en": 121,
+        "ta": 131
+      },
+      "indexedSubsections": [
+        {
+          "id": "3.7.1",
+          "sourcePdf": {
+            "en": 121,
+            "ta": 131
+          },
+          "sourcePrinted": {
+            "en": 113,
+            "ta": 123
+          },
+          "heading": "Imaginary or Surds Roots"
+        },
+        {
+          "id": "3.7.2",
+          "sourcePdf": {
+            "en": 122,
+            "ta": 132
+          },
+          "sourcePrinted": {
+            "en": 114,
+            "ta": 124
+          },
+          "heading": "Polynomial equations with Even Powers Only"
+        },
+        {
+          "id": "3.7.3",
+          "sourcePdf": {
+            "en": 123,
+            "ta": 133
+          },
+          "sourcePrinted": {
+            "en": 115,
+            "ta": 125
+          },
+          "heading": "Zero Sum of all Coefficients"
+        },
+        {
+          "id": "3.7.4",
+          "sourcePdf": {
+            "en": 123,
+            "ta": 133
+          },
+          "sourcePrinted": {
+            "en": 115,
+            "ta": 125
+          },
+          "heading": "Equal Sums of Coefficients of Odd and Even Powers"
+        },
+        {
+          "id": "3.7.5",
+          "sourcePdf": {
+            "en": 123,
+            "ta": 134
+          },
+          "sourcePrinted": {
+            "en": 115,
+            "ta": 126
+          },
+          "heading": "Roots in Progressions"
+        },
+        {
+          "id": "3.7.6",
+          "sourcePdf": {
+            "en": 125,
+            "ta": 136
+          },
+          "sourcePrinted": {
+            "en": 117,
+            "ta": 128
+          },
+          "heading": "Partly Factored Polynomials"
+        }
+      ]
+    },
+    {
+      "section": "3.8",
+      "volume": 1,
+      "heading": "Polynomial Equations with no additional information",
+      "sourcePrinted": {
+        "en": 118,
+        "ta": 129
+      },
+      "sourcePdf": {
+        "en": 126,
+        "ta": 137
+      },
+      "indexedSubsections": [
+        {
+          "id": "3.8.1",
+          "sourcePdf": {
+            "en": 126,
+            "ta": 137
+          },
+          "sourcePrinted": {
+            "en": 118,
+            "ta": 129
+          },
+          "heading": "Rational Root Theorem"
+        },
+        {
+          "id": "3.8.2",
+          "sourcePdf": {
+            "en": 128,
+            "ta": 139
+          },
+          "sourcePrinted": {
+            "en": 120,
+            "ta": 131
+          },
+          "heading": "Reciprocal Equations"
+        },
+        {
+          "id": "3.8.3",
+          "sourcePdf": {
+            "en": 131,
+            "ta": 142
+          },
+          "sourcePrinted": {
+            "en": 123,
+            "ta": 134
+          },
+          "heading": "Non-polynomial Equations"
+        }
+      ]
+    },
+    {
+      "section": "3.9",
+      "volume": 1,
+      "heading": "Descartes Rule",
+      "sourcePrinted": {
+        "en": 124,
+        "ta": 135
+      },
+      "sourcePdf": {
+        "en": 132,
+        "ta": 143
+      },
+      "indexedSubsections": [
+        {
+          "id": "3.9.1",
+          "sourcePdf": {
+            "en": 132,
+            "ta": 144
+          },
+          "sourcePrinted": {
+            "en": 124,
+            "ta": 136
+          },
+          "heading": "Statement of Descartes Rule"
+        },
+        {
+          "id": "3.9.2",
+          "sourcePdf": {
+            "en": 133,
+            "ta": 145
+          },
+          "sourcePrinted": {
+            "en": 125,
+            "ta": 137
+          },
+          "heading": "Attainment of bounds"
+        },
+        {
+          "id": "3.9.2(a)",
+          "sourcePdf": {
+            "en": 133,
+            "ta": 145
+          },
+          "sourcePrinted": {
+            "en": 125,
+            "ta": 137
+          },
+          "heading": "Bounds for the number of real roots"
+        },
+        {
+          "id": "3.9.2(b)",
+          "sourcePdf": {
+            "en": 134,
+            "ta": 146
+          },
+          "sourcePrinted": {
+            "en": 126,
+            "ta": 138
+          },
+          "heading": "Bounds for the number of Imaginary (Nonreal Complex)roots"
+        }
+      ]
+    },
+    {
+      "section": "4.1",
+      "volume": 1,
+      "heading": "Introduction",
+      "sourcePrinted": {
+        "en": 129,
+        "ta": 142
+      },
+      "sourcePdf": {
+        "en": 137,
+        "ta": 150
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "4.2",
+      "volume": 1,
+      "heading": "Some Fundamental Concepts",
+      "sourcePrinted": {
+        "en": 130,
+        "ta": 143
+      },
+      "sourcePdf": {
+        "en": 138,
+        "ta": 151
+      },
+      "indexedSubsections": [
+        {
+          "id": "4.2.1",
+          "sourcePdf": {
+            "en": 139,
+            "ta": 152
+          },
+          "sourcePrinted": {
+            "en": 131,
+            "ta": 144
+          },
+          "heading": "Domain and Range of trigonometric functions"
+        },
+        {
+          "id": "4.2.2",
+          "sourcePdf": {
+            "en": 139,
+            "ta": 152
+          },
+          "sourcePrinted": {
+            "en": 131,
+            "ta": 144
+          },
+          "heading": "Graphs of functions"
+        },
+        {
+          "id": "4.2.3",
+          "sourcePdf": {
+            "en": 139,
+            "ta": 153
+          },
+          "sourcePrinted": {
+            "en": 131,
+            "ta": 145
+          },
+          "heading": "Amplitude and Period of a graph"
+        },
+        {
+          "id": "4.2.4",
+          "sourcePdf": {
+            "en": 140,
+            "ta": 153
+          },
+          "sourcePrinted": {
+            "en": 132,
+            "ta": 145
+          },
+          "heading": "Inverse functions"
+        },
+        {
+          "id": "4.2.5",
+          "sourcePdf": {
+            "en": 140,
+            "ta": 154
+          },
+          "sourcePrinted": {
+            "en": 132,
+            "ta": 146
+          },
+          "heading": "Graphs of inverse functions"
+        }
+      ]
+    },
+    {
+      "section": "4.3",
+      "volume": 1,
+      "heading": "Sine Function and Inverse Sine Function",
+      "sourcePrinted": {
+        "en": 133,
+        "ta": 146
+      },
+      "sourcePdf": {
+        "en": 141,
+        "ta": 154
+      },
+      "indexedSubsections": [
+        {
+          "id": "4.3.1",
+          "sourcePdf": {
+            "en": 141,
+            "ta": 154
+          },
+          "sourcePrinted": {
+            "en": 133,
+            "ta": 146
+          },
+          "heading": "The graph of sine function"
+        },
+        {
+          "id": "4.3.2",
+          "sourcePdf": {
+            "en": 142,
+            "ta": 155
+          },
+          "sourcePrinted": {
+            "en": 134,
+            "ta": 147
+          },
+          "heading": "Properties of the sine function"
+        },
+        {
+          "id": "4.3.3",
+          "sourcePdf": {
+            "en": 142,
+            "ta": 155
+          },
+          "sourcePrinted": {
+            "en": 134,
+            "ta": 147
+          },
+          "heading": "The inverse sine function and its properties"
+        },
+        {
+          "id": "4.3.4",
+          "sourcePdf": {
+            "en": 143,
+            "ta": 157
+          },
+          "sourcePrinted": {
+            "en": 135,
+            "ta": 149
+          },
+          "heading": "Graph of the inverse sine function"
+        }
+      ]
+    },
+    {
+      "section": "4.4",
+      "volume": 1,
+      "heading": "The Cosine Function and Inverse Cosine Function",
+      "sourcePrinted": {
+        "en": 138,
+        "ta": 152
+      },
+      "sourcePdf": {
+        "en": 146,
+        "ta": 160
+      },
+      "indexedSubsections": [
+        {
+          "id": "4.4.1",
+          "sourcePdf": {
+            "en": 146,
+            "ta": 160
+          },
+          "sourcePrinted": {
+            "en": 138,
+            "ta": 152
+          },
+          "heading": "Graph of cosine function"
+        },
+        {
+          "id": "4.4.2",
+          "sourcePdf": {
+            "en": 147,
+            "ta": 161
+          },
+          "sourcePrinted": {
+            "en": 139,
+            "ta": 153
+          },
+          "heading": "Properties of the cosine function"
+        },
+        {
+          "id": "4.4.3",
+          "sourcePdf": {
+            "en": 148,
+            "ta": 162
+          },
+          "sourcePrinted": {
+            "en": 140,
+            "ta": 154
+          },
+          "heading": "The inverse cosine function and its"
+        },
+        {
+          "id": "4.4.4",
+          "sourcePdf": {
+            "en": 149,
+            "ta": 163
+          },
+          "sourcePrinted": {
+            "en": 141,
+            "ta": 155
+          },
+          "heading": "Graph of the inverse cosine function"
+        }
+      ]
+    },
+    {
+      "section": "4.5",
+      "volume": 1,
+      "heading": "The Tangent Function and the Inverse Tangent Function",
+      "sourcePrinted": {
+        "en": 143,
+        "ta": 157
+      },
+      "sourcePdf": {
+        "en": 151,
+        "ta": 165
+      },
+      "indexedSubsections": [
+        {
+          "id": "4.5.1",
+          "sourcePdf": {
+            "en": 151,
+            "ta": 165
+          },
+          "sourcePrinted": {
+            "en": 143,
+            "ta": 157
+          },
+          "heading": "The graph of tangent function"
+        },
+        {
+          "id": "4.5.2",
+          "sourcePdf": {
+            "en": 152,
+            "ta": 167
+          },
+          "sourcePrinted": {
+            "en": 144,
+            "ta": 159
+          },
+          "heading": "Properties of the tangent function"
+        },
+        {
+          "id": "4.5.3",
+          "sourcePdf": {
+            "en": 153,
+            "ta": 167
+          },
+          "sourcePrinted": {
+            "en": 145,
+            "ta": 159
+          },
+          "heading": "The inverse tangent function and its properties"
+        },
+        {
+          "id": "4.5.4",
+          "sourcePdf": {
+            "en": 153,
+            "ta": 168
+          },
+          "sourcePrinted": {
+            "en": 145,
+            "ta": 160
+          },
+          "heading": "Graph of the inverse tangent function"
+        }
+      ]
+    },
+    {
+      "section": "4.6",
+      "volume": 1,
+      "heading": "The Cosecant Function and the Inverse Cosecant Function",
+      "sourcePrinted": {
+        "en": 148,
+        "ta": 163
+      },
+      "sourcePdf": {
+        "en": 156,
+        "ta": 171
+      },
+      "indexedSubsections": [
+        {
+          "id": "4.6.1",
+          "sourcePdf": {
+            "en": 156,
+            "ta": 171
+          },
+          "sourcePrinted": {
+            "en": 148,
+            "ta": 163
+          },
+          "heading": "Graph of the cosecant function"
+        },
+        {
+          "id": "4.6.2",
+          "sourcePdf": {
+            "en": 157,
+            "ta": 172
+          },
+          "sourcePrinted": {
+            "en": 149,
+            "ta": 164
+          },
+          "heading": "The inverse cosecant function"
+        },
+        {
+          "id": "4.6.3",
+          "sourcePdf": {
+            "en": 157,
+            "ta": 172
+          },
+          "sourcePrinted": {
+            "en": 149,
+            "ta": 164
+          },
+          "heading": "Graph of the inverse cosecant function"
+        }
+      ]
+    },
+    {
+      "section": "4.7",
+      "volume": 1,
+      "heading": "The Secant Function and Inverse Secant Function",
+      "sourcePrinted": {
+        "en": 149,
+        "ta": 165
+      },
+      "sourcePdf": {
+        "en": 157,
+        "ta": 173
+      },
+      "indexedSubsections": [
+        {
+          "id": "4.7.1",
+          "sourcePdf": {
+            "en": 158,
+            "ta": 173
+          },
+          "sourcePrinted": {
+            "en": 150,
+            "ta": 165
+          },
+          "heading": "The graph of the secant function"
+        },
+        {
+          "id": "4.7.2",
+          "sourcePdf": {
+            "en": 158,
+            "ta": 174
+          },
+          "sourcePrinted": {
+            "en": 150,
+            "ta": 166
+          },
+          "heading": "Inverse secant function"
+        },
+        {
+          "id": "4.7.3",
+          "sourcePdf": {
+            "en": 159,
+            "ta": 174
+          },
+          "sourcePrinted": {
+            "en": 151,
+            "ta": 166
+          },
+          "heading": "Graph of the inverse secant function"
+        }
+      ]
+    },
+    {
+      "section": "4.8",
+      "volume": 1,
+      "heading": "The Cotangent Function and the Inverse Cotangent Function",
+      "sourcePrinted": {
+        "en": 151,
+        "ta": 167
+      },
+      "sourcePdf": {
+        "en": 159,
+        "ta": 175
+      },
+      "indexedSubsections": [
+        {
+          "id": "4.8.1",
+          "sourcePdf": {
+            "en": 159,
+            "ta": 175
+          },
+          "sourcePrinted": {
+            "en": 151,
+            "ta": 167
+          },
+          "heading": "The graph of the cotangent function"
+        },
+        {
+          "id": "4.8.2",
+          "sourcePdf": {
+            "en": 160,
+            "ta": 175
+          },
+          "sourcePrinted": {
+            "en": 152,
+            "ta": 167
+          },
+          "heading": "Inverse cotangent function"
+        },
+        {
+          "id": "4.8.3",
+          "sourcePdf": {
+            "en": 160,
+            "ta": 176
+          },
+          "sourcePrinted": {
+            "en": 152,
+            "ta": 168
+          },
+          "heading": "Graph of the inverse cotangent function"
+        }
+      ]
+    },
+    {
+      "section": "4.9",
+      "volume": 1,
+      "heading": "Principal Value of Inverse Trigonometric Functions",
+      "sourcePrinted": {
+        "en": 153,
+        "ta": 168
+      },
+      "sourcePdf": {
+        "en": 161,
+        "ta": 176
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "4.10",
+      "volume": 1,
+      "heading": "Properties of Inverse Trigonometric Functions",
+      "sourcePrinted": {
+        "en": 155,
+        "ta": 171
+      },
+      "sourcePdf": {
+        "en": 163,
+        "ta": 179
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "5.1",
+      "volume": 1,
+      "heading": "Introduction",
+      "sourcePrinted": {
+        "en": 172,
+        "ta": 189
+      },
+      "sourcePdf": {
+        "en": 180,
+        "ta": 197
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "5.2",
+      "volume": 1,
+      "heading": "Circle",
+      "sourcePrinted": {
+        "en": 173,
+        "ta": 190
+      },
+      "sourcePdf": {
+        "en": 181,
+        "ta": 198
+      },
+      "indexedSubsections": [
+        {
+          "id": "5.2.1",
+          "sourcePdf": {
+            "en": 181,
+            "ta": 199
+          },
+          "sourcePrinted": {
+            "en": 173,
+            "ta": 191
+          },
+          "heading": "Equation of a circle in standard form"
+        },
+        {
+          "id": "5.2.2",
+          "sourcePdf": {
+            "en": 187,
+            "ta": 204
+          },
+          "sourcePrinted": {
+            "en": 179,
+            "ta": 196
+          },
+          "heading": "Equations of tangent and normal at a point P on a given circle"
+        },
+        {
+          "id": "5.2.3",
+          "sourcePdf": {
+            "en": 188,
+            "ta": 205
+          },
+          "sourcePrinted": {
+            "en": 180,
+            "ta": 197
+          },
+          "heading": "Condition for the line y = mx + c to be a tangent to the circle x 2 + y 2 = a 2"
+        }
+      ]
+    },
+    {
+      "section": "5.3",
+      "volume": 1,
+      "heading": "Conics",
+      "sourcePrinted": {
+        "en": 182,
+        "ta": 200
+      },
+      "sourcePdf": {
+        "en": 190,
+        "ta": 208
+      },
+      "indexedSubsections": [
+        {
+          "id": "5.3.1",
+          "sourcePdf": {
+            "en": 191,
+            "ta": 208
+          },
+          "sourcePrinted": {
+            "en": 183,
+            "ta": 200
+          },
+          "heading": "The general equation of a Conic"
+        },
+        {
+          "id": "5.3.2",
+          "sourcePdf": {
+            "en": 191,
+            "ta": 209
+          },
+          "sourcePrinted": {
+            "en": 183,
+            "ta": 201
+          },
+          "heading": "Parabola"
+        },
+        {
+          "id": "5.3.3",
+          "sourcePdf": {
+            "en": 194,
+            "ta": 212
+          },
+          "sourcePrinted": {
+            "en": 186,
+            "ta": 204
+          },
+          "heading": "Ellipse"
+        },
+        {
+          "id": "5.3.4",
+          "sourcePdf": {
+            "en": 197,
+            "ta": 215
+          },
+          "sourcePrinted": {
+            "en": 189,
+            "ta": 207
+          },
+          "heading": "Hyperbola"
+        }
+      ]
+    },
+    {
+      "section": "5.4",
+      "volume": 1,
+      "heading": "Conic Sections",
+      "sourcePrinted": {
+        "en": 197,
+        "ta": 215
+      },
+      "sourcePdf": {
+        "en": 205,
+        "ta": 223
+      },
+      "indexedSubsections": [
+        {
+          "id": "5.4.1",
+          "sourcePdf": {
+            "en": 205,
+            "ta": 223
+          },
+          "sourcePrinted": {
+            "en": 197,
+            "ta": 215
+          },
+          "heading": "Geometric description of conic section"
+        },
+        {
+          "id": "5.4.2",
+          "sourcePdf": {
+            "en": 206,
+            "ta": 224
+          },
+          "sourcePrinted": {
+            "en": 198,
+            "ta": 216
+          },
+          "heading": "Degenerate Forms"
+        },
+        {
+          "id": "5.4.3",
+          "sourcePdf": {
+            "en": 206,
+            "ta": 224
+          },
+          "sourcePrinted": {
+            "en": 198,
+            "ta": 216
+          },
+          "heading": "Identifying the conics from the general equation of the conic"
+        }
+      ]
+    },
+    {
+      "section": "5.5",
+      "volume": 1,
+      "heading": "Parametric form of Conics",
+      "sourcePrinted": {
+        "en": 199,
+        "ta": 217
+      },
+      "sourcePdf": {
+        "en": 207,
+        "ta": 225
+      },
+      "indexedSubsections": [
+        {
+          "id": "5.5.1",
+          "sourcePdf": {
+            "en": 207,
+            "ta": 225
+          },
+          "sourcePrinted": {
+            "en": 199,
+            "ta": 217
+          },
+          "heading": "Parametric equations"
+        }
+      ]
+    },
+    {
+      "section": "5.6",
+      "volume": 1,
+      "heading": "Tangents and Normals to Conics",
+      "sourcePrinted": {
+        "en": 201,
+        "ta": 220
+      },
+      "sourcePdf": {
+        "en": 209,
+        "ta": 228
+      },
+      "indexedSubsections": [
+        {
+          "id": "5.6.1",
+          "sourcePdf": {
+            "en": 209,
+            "ta": 228
+          },
+          "sourcePrinted": {
+            "en": 201,
+            "ta": 220
+          },
+          "heading": "Equation of tangent and normal to the parabola y 2 = 4ax"
+        },
+        {
+          "id": "5.6.2",
+          "sourcePdf": {
+            "en": 211,
+            "ta": 229
+          },
+          "sourcePrinted": {
+            "en": 203,
+            "ta": 221
+          },
+          "heading": "Equations of tangent and normal to Ellipse and Hyperbola"
+        },
+        {
+          "id": "5.6.3",
+          "sourcePdf": {
+            "en": 212,
+            "ta": 230
+          },
+          "sourcePrinted": {
+            "en": 204,
+            "ta": 222
+          },
+          "heading": "Condition for the line y = mx + c to be a tangent to the conic sections"
+        }
+      ]
+    },
+    {
+      "section": "5.7",
+      "volume": 1,
+      "heading": "Real life Applications of Conics",
+      "sourcePrinted": {
+        "en": 207,
+        "ta": 225
+      },
+      "sourcePdf": {
+        "en": 215,
+        "ta": 233
+      },
+      "indexedSubsections": [
+        {
+          "id": "5.7.1",
+          "sourcePdf": {
+            "en": 215,
+            "ta": 233
+          },
+          "sourcePrinted": {
+            "en": 207,
+            "ta": 225
+          },
+          "heading": "Parabola"
+        },
+        {
+          "id": "5.7.2",
+          "sourcePdf": {
+            "en": 215,
+            "ta": 234
+          },
+          "sourcePrinted": {
+            "en": 207,
+            "ta": 226
+          },
+          "heading": "Ellipse"
+        },
+        {
+          "id": "5.7.3",
+          "sourcePdf": {
+            "en": 216,
+            "ta": 235
+          },
+          "sourcePrinted": {
+            "en": 208,
+            "ta": 227
+          },
+          "heading": "Hyperbola"
+        },
+        {
+          "id": "5.7.4",
+          "sourcePdf": {
+            "en": 218,
+            "ta": 237
+          },
+          "sourcePrinted": {
+            "en": 210,
+            "ta": 229
+          },
+          "heading": "Reflective property of parabola"
+        },
+        {
+          "id": "5.7.5",
+          "sourcePdf": {
+            "en": 219,
+            "ta": 238
+          },
+          "sourcePrinted": {
+            "en": 211,
+            "ta": 230
+          },
+          "heading": "Reflective Property of an Ellipse"
+        },
+        {
+          "id": "5.7.6",
+          "sourcePdf": {
+            "en": 220,
+            "ta": 239
+          },
+          "sourcePrinted": {
+            "en": 212,
+            "ta": 231
+          },
+          "heading": "Reflective Property of a Hyperbola"
+        }
+      ]
+    },
+    {
+      "section": "6.1",
+      "volume": 1,
+      "heading": "Introduction",
+      "sourcePrinted": {
+        "en": 221,
+        "ta": 241
+      },
+      "sourcePdf": {
+        "en": 229,
+        "ta": 249
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "6.2",
+      "volume": 1,
+      "heading": "Geometric Introduction to Vectors",
+      "sourcePrinted": {
+        "en": 222,
+        "ta": 242
+      },
+      "sourcePdf": {
+        "en": 230,
+        "ta": 250
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "6.3",
+      "volume": 1,
+      "heading": "Scalar Product and Vector Product",
+      "sourcePrinted": {
+        "en": 224,
+        "ta": 244
+      },
+      "sourcePdf": {
+        "en": 232,
+        "ta": 252
+      },
+      "indexedSubsections": [
+        {
+          "id": "6.3.1",
+          "sourcePdf": {
+            "en": 232,
+            "ta": 252
+          },
+          "sourcePrinted": {
+            "en": 224,
+            "ta": 244
+          },
+          "heading": "Geometrical interpretation"
+        },
+        {
+          "id": "6.3.2",
+          "sourcePdf": {
+            "en": 233,
+            "ta": 253
+          },
+          "sourcePrinted": {
+            "en": 225,
+            "ta": 245
+          },
+          "heading": "Application of dot and cross products in plane Trigonometry"
+        },
+        {
+          "id": "6.3.3",
+          "sourcePdf": {
+            "en": 235,
+            "ta": 255
+          },
+          "sourcePrinted": {
+            "en": 227,
+            "ta": 247
+          },
+          "heading": "Application of dot and cross products in Geometry"
+        },
+        {
+          "id": "6.3.4",
+          "sourcePdf": {
+            "en": 237,
+            "ta": 257
+          },
+          "sourcePrinted": {
+            "en": 229,
+            "ta": 249
+          },
+          "heading": "Application of dot and cross product in Physics"
+        }
+      ]
+    },
+    {
+      "section": "6.4",
+      "volume": 1,
+      "heading": "Scalar triple product",
+      "sourcePrinted": {
+        "en": 231,
+        "ta": 252
+      },
+      "sourcePdf": {
+        "en": 239,
+        "ta": 260
+      },
+      "indexedSubsections": [
+        {
+          "id": "6.4.1",
+          "sourcePdf": {
+            "en": 240,
+            "ta": 261
+          },
+          "sourcePrinted": {
+            "en": 232,
+            "ta": 253
+          },
+          "heading": "Properties of the scalar triple product"
+        }
+      ]
+    },
+    {
+      "section": "6.5",
+      "volume": 1,
+      "heading": "Vector triple product",
+      "sourcePrinted": {
+        "en": 238,
+        "ta": 259
+      },
+      "sourcePdf": {
+        "en": 246,
+        "ta": 267
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "6.6",
+      "volume": 1,
+      "heading": "Jacobi’s Identity and Lagrange’s Identity",
+      "sourcePrinted": {
+        "en": 239,
+        "ta": 261
+      },
+      "sourcePdf": {
+        "en": 247,
+        "ta": 269
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "6.7",
+      "volume": 1,
+      "heading": "Application of Vectors to 3-Dimensional Geometry",
+      "sourcePrinted": {
+        "en": 242,
+        "ta": 264
+      },
+      "sourcePdf": {
+        "en": 250,
+        "ta": 272
+      },
+      "indexedSubsections": [
+        {
+          "id": "6.7.1",
+          "sourcePdf": {
+            "en": 251,
+            "ta": 272
+          },
+          "sourcePrinted": {
+            "en": 243,
+            "ta": 264
+          },
+          "heading": "Different forms of equation of a straight line"
+        },
+        {
+          "id": "6.7.2",
+          "sourcePdf": {
+            "en": 251,
+            "ta": 273
+          },
+          "sourcePrinted": {
+            "en": 243,
+            "ta": 265
+          },
+          "heading": "A point on the straight line and the direction of the straight line"
+        },
+        {
+          "id": "6.7.3",
+          "sourcePdf": {
+            "en": 252,
+            "ta": 274
+          },
+          "sourcePrinted": {
+            "en": 244,
+            "ta": 266
+          },
+          "heading": "Straight Line passing through two given points"
+        },
+        {
+          "id": "6.7.4",
+          "sourcePdf": {
+            "en": 255,
+            "ta": 277
+          },
+          "sourcePrinted": {
+            "en": 247,
+            "ta": 269
+          },
+          "heading": "Angle between two straight lines"
+        },
+        {
+          "id": "6.7.5",
+          "sourcePdf": {
+            "en": 258,
+            "ta": 281
+          },
+          "sourcePrinted": {
+            "en": 250,
+            "ta": 273
+          },
+          "heading": "Point of intersection of two straight lines"
+        },
+        {
+          "id": "6.7.6",
+          "sourcePdf": {
+            "en": 258,
+            "ta": 282
+          },
+          "sourcePrinted": {
+            "en": 250,
+            "ta": 274
+          },
+          "heading": "Shortest distance between two straight lines"
+        }
+      ]
+    },
+    {
+      "section": "6.8",
+      "volume": 1,
+      "heading": "Different forms of Equation of a plane",
+      "sourcePrinted": {
+        "en": 255,
+        "ta": 279
+      },
+      "sourcePdf": {
+        "en": 263,
+        "ta": 287
+      },
+      "indexedSubsections": [
+        {
+          "id": "6.8.1",
+          "sourcePdf": {
+            "en": 263,
+            "ta": 288
+          },
+          "sourcePrinted": {
+            "en": 255,
+            "ta": 280
+          },
+          "heading": "Equation of a plane when a normal to the plane and the distance of"
+        },
+        {
+          "id": "6.8.2",
+          "sourcePdf": {
+            "en": 264,
+            "ta": 289
+          },
+          "sourcePrinted": {
+            "en": 256,
+            "ta": 281
+          },
+          "heading": "Equation of a plane perpendicular to a vector and passing through"
+        },
+        {
+          "id": "6.8.3",
+          "sourcePdf": {
+            "en": 265,
+            "ta": 289
+          },
+          "sourcePrinted": {
+            "en": 257,
+            "ta": 281
+          },
+          "heading": "Intercept form of the equation of a plane"
+        },
+        {
+          "id": "6.8.4",
+          "sourcePdf": {
+            "en": 268,
+            "ta": 292
+          },
+          "sourcePrinted": {
+            "en": 260,
+            "ta": 284
+          },
+          "heading": "Equation of a plane passing through three given non-collinear points"
+        },
+        {
+          "id": "6.8.7",
+          "sourcePdf": {
+            "en": 271,
+            "ta": 297
+          },
+          "sourcePrinted": {
+            "en": 263,
+            "ta": 289
+          },
+          "heading": "Condition for a line to lie in a plane"
+        },
+        {
+          "id": "6.8.8",
+          "sourcePdf": {
+            "en": 272,
+            "ta": 297
+          },
+          "sourcePrinted": {
+            "en": 264,
+            "ta": 289
+          },
+          "heading": "Condition for coplanarity of two lines"
+        },
+        {
+          "id": "6.8.9",
+          "sourcePdf": {
+            "en": 272,
+            "ta": 298
+          },
+          "sourcePrinted": {
+            "en": 264,
+            "ta": 290
+          },
+          "heading": "Equation of plane containing two non-parallel coplanar lines"
+        },
+        {
+          "id": "6.8.10",
+          "sourcePdf": {
+            "en": 274,
+            "ta": 300
+          },
+          "sourcePrinted": {
+            "en": 266,
+            "ta": 292
+          },
+          "heading": "Angle between two planes"
+        },
+        {
+          "id": "6.8.11",
+          "sourcePdf": {
+            "en": 275,
+            "ta": 301
+          },
+          "sourcePrinted": {
+            "en": 267,
+            "ta": 293
+          },
+          "heading": "Angle between a line and a plane"
+        },
+        {
+          "id": "6.8.12",
+          "sourcePdf": {
+            "en": 276,
+            "ta": 303
+          },
+          "sourcePrinted": {
+            "en": 268,
+            "ta": 295
+          },
+          "heading": "Distance of a point from a plane"
+        },
+        {
+          "id": "6.8.13",
+          "sourcePdf": {
+            "en": 278,
+            "ta": 305
+          },
+          "sourcePrinted": {
+            "en": 270,
+            "ta": 297
+          },
+          "heading": "Distance between two parallel planes"
+        },
+        {
+          "id": "6.8.14",
+          "sourcePdf": {
+            "en": 279,
+            "ta": 306
+          },
+          "sourcePrinted": {
+            "en": 271,
+            "ta": 298
+          },
+          "heading": "Equation of line of intersection of two planes"
+        },
+        {
+          "id": "6.8.15",
+          "sourcePdf": {
+            "en": 280,
+            "ta": 306
+          },
+          "sourcePrinted": {
+            "en": 272,
+            "ta": 298
+          },
+          "heading": "Equation of a plane passing through the line of intersection of two"
+        },
+        {
+          "id": "6.8.5",
+          "sourcePdf": {
+            "ta": 294
+          },
+          "sourcePrinted": {
+            "ta": 286
+          }
+        },
+        {
+          "id": "6.8.6",
+          "sourcePdf": {
+            "ta": 295
+          },
+          "sourcePrinted": {
+            "ta": 287
+          }
+        }
+      ]
+    },
+    {
+      "section": "6.9",
+      "volume": 1,
+      "heading": "Image of a point in a plane",
+      "sourcePrinted": {
+        "en": 273,
+        "ta": 300
+      },
+      "sourcePdf": {
+        "en": 281,
+        "ta": 308
+      },
+      "indexedSubsections": [
+        {
+          "id": "6.9.1",
+          "sourcePdf": {
+            "en": 282,
+            "ta": 308
+          },
+          "sourcePrinted": {
+            "en": 274,
+            "ta": 300
+          },
+          "heading": "The coordinates of the image of a point in a plane"
+        }
+      ]
+    },
+    {
+      "section": "6.10",
+      "volume": 1,
+      "heading": "Meeting point of a line and a plane",
+      "sourcePrinted": {
+        "en": 274,
+        "ta": 301
+      },
+      "sourcePdf": {
+        "en": 282,
+        "ta": 309
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "7.1",
+      "volume": 2,
+      "heading": "Introduction",
+      "sourcePrinted": {
+        "en": 1,
+        "ta": 1
+      },
+      "sourcePdf": {
+        "en": 5,
+        "ta": 5
+      },
+      "indexedSubsections": [
+        {
+          "id": "7.1.1",
+          "sourcePdf": {
+            "en": 5,
+            "ta": 5
+          },
+          "sourcePrinted": {
+            "en": 1,
+            "ta": 1
+          },
+          "heading": "Early Developments"
+        }
+      ]
+    },
+    {
+      "section": "7.2",
+      "volume": 2,
+      "heading": "Meaning of Derivatives",
+      "sourcePrinted": {
+        "en": 2,
+        "ta": 2
+      },
+      "sourcePdf": {
+        "en": 6,
+        "ta": 6
+      },
+      "indexedSubsections": [
+        {
+          "id": "7.2.1",
+          "sourcePdf": {
+            "en": 6,
+            "ta": 6
+          },
+          "sourcePrinted": {
+            "en": 2,
+            "ta": 2
+          },
+          "heading": "Derivative as slope"
+        },
+        {
+          "id": "7.2.2",
+          "sourcePdf": {
+            "en": 7,
+            "ta": 7
+          },
+          "sourcePrinted": {
+            "en": 3,
+            "ta": 3
+          },
+          "heading": "Derivative as rate of change"
+        },
+        {
+          "id": "7.2.3",
+          "sourcePdf": {
+            "en": 10,
+            "ta": 10
+          },
+          "sourcePrinted": {
+            "en": 6,
+            "ta": 6
+          },
+          "heading": "Related rates"
+        },
+        {
+          "id": "7.2.4",
+          "sourcePdf": {
+            "en": 13,
+            "ta": 13
+          },
+          "sourcePrinted": {
+            "en": 9,
+            "ta": 9
+          },
+          "heading": "Equations of Tangent and Normal"
+        },
+        {
+          "id": "7.2.5",
+          "sourcePdf": {
+            "en": 15,
+            "ta": 15
+          },
+          "sourcePrinted": {
+            "en": 11,
+            "ta": 11
+          },
+          "heading": "Angle between two curves"
+        }
+      ]
+    },
+    {
+      "section": "7.3",
+      "volume": 2,
+      "heading": "Mean Value Theorem",
+      "sourcePrinted": {
+        "en": 15,
+        "ta": 16
+      },
+      "sourcePdf": {
+        "en": 19,
+        "ta": 20
+      },
+      "indexedSubsections": [
+        {
+          "id": "7.3.1",
+          "sourcePdf": {
+            "en": 19,
+            "ta": 20
+          },
+          "sourcePrinted": {
+            "en": 15,
+            "ta": 16
+          },
+          "heading": "Rolle’s Theorem"
+        },
+        {
+          "id": "7.3.2",
+          "sourcePdf": {
+            "en": 22,
+            "ta": 23
+          },
+          "sourcePrinted": {
+            "en": 18,
+            "ta": 19
+          },
+          "heading": "Lagrange’s Mean Value Theorem"
+        },
+        {
+          "id": "7.3.3",
+          "sourcePdf": {
+            "en": 24,
+            "ta": 25
+          },
+          "sourcePrinted": {
+            "en": 20,
+            "ta": 21
+          },
+          "heading": "Applications"
+        }
+      ]
+    },
+    {
+      "section": "7.4",
+      "volume": 2,
+      "heading": "Series Expansions",
+      "sourcePrinted": {
+        "en": 22,
+        "ta": 23
+      },
+      "sourcePdf": {
+        "en": 26,
+        "ta": 27
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "7.5",
+      "volume": 2,
+      "heading": "Indeterminate Forms",
+      "sourcePrinted": {
+        "en": 25,
+        "ta": 26
+      },
+      "sourcePdf": {
+        "en": 29,
+        "ta": 30
+      },
+      "indexedSubsections": [
+        {
+          "id": "7.5.1",
+          "sourcePdf": {
+            "en": 29,
+            "ta": 30
+          },
+          "sourcePrinted": {
+            "en": 25,
+            "ta": 26
+          },
+          "heading": "A Limit Process"
+        },
+        {
+          "id": "7.5.2",
+          "sourcePdf": {
+            "en": 30,
+            "ta": 31
+          },
+          "sourcePrinted": {
+            "en": 26,
+            "ta": 27
+          },
+          "heading": "The L’Hôpital’s Rule"
+        },
+        {
+          "id": "7.5.3",
+          "sourcePdf": {
+            "en": 30,
+            "ta": 31
+          },
+          "sourcePrinted": {
+            "en": 26,
+            "ta": 27
+          },
+          "heading": "Indeterminate forms"
+        },
+        {
+          "id": "7.5.4",
+          "sourcePdf": {
+            "en": 33,
+            "ta": 34
+          },
+          "sourcePrinted": {
+            "en": 29,
+            "ta": 30
+          },
+          "heading": "Indeterminate forms 00,1∞ and ∞0"
+        }
+      ]
+    },
+    {
+      "section": "7.6",
+      "volume": 2,
+      "heading": "Applications of First Derivative",
+      "sourcePrinted": {
+        "en": 32,
+        "ta": 33
+      },
+      "sourcePdf": {
+        "en": 36,
+        "ta": 37
+      },
+      "indexedSubsections": [
+        {
+          "id": "7.6.1",
+          "sourcePdf": {
+            "en": 36,
+            "ta": 37
+          },
+          "sourcePrinted": {
+            "en": 32,
+            "ta": 33
+          },
+          "heading": "Monotonicity of functions"
+        },
+        {
+          "id": "7.6.2",
+          "sourcePdf": {
+            "en": 38,
+            "ta": 39
+          },
+          "sourcePrinted": {
+            "en": 34,
+            "ta": 35
+          },
+          "heading": "Absolute maxima and minima"
+        },
+        {
+          "id": "7.6.3",
+          "sourcePdf": {
+            "en": 40,
+            "ta": 40
+          },
+          "sourcePrinted": {
+            "en": 36,
+            "ta": 36
+          },
+          "heading": "Relative Extrema on an Interval"
+        },
+        {
+          "id": "7.6.4",
+          "sourcePdf": {
+            "en": 40,
+            "ta": 41
+          },
+          "sourcePrinted": {
+            "en": 36,
+            "ta": 37
+          },
+          "heading": "Extrema using First Derivative Test"
+        }
+      ]
+    },
+    {
+      "section": "7.7",
+      "volume": 2,
+      "heading": "Applications of Second Derivative",
+      "sourcePrinted": {
+        "en": 40,
+        "ta": 41
+      },
+      "sourcePdf": {
+        "en": 44,
+        "ta": 45
+      },
+      "indexedSubsections": [
+        {
+          "id": "7.7.1",
+          "sourcePdf": {
+            "en": 44,
+            "ta": 45
+          },
+          "sourcePrinted": {
+            "en": 40,
+            "ta": 41
+          },
+          "heading": "Concavity, Convexity, and Points of Inflection"
+        },
+        {
+          "id": "7.7.2",
+          "sourcePdf": {
+            "en": 46,
+            "ta": 48
+          },
+          "sourcePrinted": {
+            "en": 42,
+            "ta": 44
+          },
+          "heading": "Extrema using Second Derivative Test"
+        }
+      ]
+    },
+    {
+      "section": "7.8",
+      "volume": 2,
+      "heading": "Applications in Optimization",
+      "sourcePrinted": {
+        "en": 44,
+        "ta": 46
+      },
+      "sourcePdf": {
+        "en": 48,
+        "ta": 50
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "7.9",
+      "volume": 2,
+      "heading": "Symmetry and Asymptotes",
+      "sourcePrinted": {
+        "en": 47,
+        "ta": 50
+      },
+      "sourcePdf": {
+        "en": 51,
+        "ta": 54
+      },
+      "indexedSubsections": [
+        {
+          "id": "7.9.1",
+          "sourcePdf": {
+            "en": 51,
+            "ta": 54
+          },
+          "sourcePrinted": {
+            "en": 47,
+            "ta": 50
+          },
+          "heading": "Symmetry"
+        },
+        {
+          "id": "7.9.2",
+          "sourcePdf": {
+            "en": 52,
+            "ta": 55
+          },
+          "sourcePrinted": {
+            "en": 48,
+            "ta": 51
+          },
+          "heading": "Asymptotes"
+        }
+      ]
+    },
+    {
+      "section": "7.10",
+      "volume": 2,
+      "heading": "Sketching of Curves",
+      "sourcePrinted": {
+        "en": 50,
+        "ta": 52
+      },
+      "sourcePdf": {
+        "en": 54,
+        "ta": 56
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "8.1",
+      "volume": 2,
+      "heading": "Introduction",
+      "sourcePrinted": {
+        "en": 58,
+        "ta": 61
+      },
+      "sourcePdf": {
+        "en": 62,
+        "ta": 65
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "8.2",
+      "volume": 2,
+      "heading": "Linear Approximation and Differentials",
+      "sourcePrinted": {
+        "en": 60,
+        "ta": 63
+      },
+      "sourcePdf": {
+        "en": 64,
+        "ta": 67
+      },
+      "indexedSubsections": [
+        {
+          "id": "8.2.1",
+          "sourcePdf": {
+            "en": 64,
+            "ta": 67
+          },
+          "sourcePrinted": {
+            "en": 60,
+            "ta": 63
+          },
+          "heading": "Linear Approximation"
+        },
+        {
+          "id": "8.2.2",
+          "sourcePdf": {
+            "en": 65,
+            "ta": 68
+          },
+          "sourcePrinted": {
+            "en": 61,
+            "ta": 64
+          },
+          "heading": "Errors: Absolute Error, Relative Error, and Percentage Error"
+        },
+        {
+          "id": "8.2.3",
+          "sourcePdf": {
+            "en": 68,
+            "ta": 71
+          },
+          "sourcePrinted": {
+            "en": 64,
+            "ta": 67
+          },
+          "heading": "Differentials"
+        }
+      ]
+    },
+    {
+      "section": "8.3",
+      "volume": 2,
+      "heading": "Functions of Several Variables",
+      "sourcePrinted": {
+        "en": 68,
+        "ta": 71
+      },
+      "sourcePdf": {
+        "en": 72,
+        "ta": 75
+      },
+      "indexedSubsections": [
+        {
+          "id": "8.3.1",
+          "sourcePdf": {
+            "en": 73,
+            "ta": 76
+          },
+          "sourcePrinted": {
+            "en": 69,
+            "ta": 72
+          },
+          "heading": "Recall of Limit and Continuity of Functions of One Variable"
+        }
+      ]
+    },
+    {
+      "section": "8.4",
+      "volume": 2,
+      "heading": "Limit and Continuity of Functions of Two Variables",
+      "sourcePrinted": {
+        "en": 70,
+        "ta": 74
+      },
+      "sourcePdf": {
+        "en": 74,
+        "ta": 78
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "8.5",
+      "volume": 2,
+      "heading": "Partial Derivatives",
+      "sourcePrinted": {
+        "en": 74,
+        "ta": 77
+      },
+      "sourcePdf": {
+        "en": 78,
+        "ta": 81
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "8.6",
+      "volume": 2,
+      "heading": "Linear Approximation and Differential of a Function of Several Variables",
+      "sourcePrinted": {
+        "en": 80,
+        "ta": 83
+      },
+      "sourcePdf": {
+        "en": 84,
+        "ta": 87
+      },
+      "indexedSubsections": [
+        {
+          "id": "8.6.1",
+          "sourcePdf": {
+            "en": 86,
+            "ta": 89
+          },
+          "sourcePrinted": {
+            "en": 82,
+            "ta": 85
+          },
+          "heading": "Function of Function Rule"
+        },
+        {
+          "id": "8.6.2",
+          "sourcePdf": {
+            "en": 88,
+            "ta": 92
+          },
+          "sourcePrinted": {
+            "en": 84,
+            "ta": 88
+          },
+          "heading": "Homogeneous Functions and Euler’s Theorem"
+        }
+      ]
+    },
+    {
+      "section": "9.1",
+      "volume": 2,
+      "heading": "Introduction",
+      "sourcePrinted": {
+        "en": 90,
+        "ta": 94
+      },
+      "sourcePdf": {
+        "en": 94,
+        "ta": 98
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "9.2",
+      "volume": 2,
+      "heading": "Definite Integral as the Limit of a Sum",
+      "sourcePrinted": {
+        "en": 92,
+        "ta": 96
+      },
+      "sourcePdf": {
+        "en": 96,
+        "ta": 100
+      },
+      "indexedSubsections": [
+        {
+          "id": "9.2.1",
+          "sourcePdf": {
+            "en": 96,
+            "ta": 100
+          },
+          "sourcePrinted": {
+            "en": 92,
+            "ta": 96
+          },
+          "heading": "Riemann Integral"
+        },
+        {
+          "id": "9.2.2",
+          "sourcePdf": {
+            "en": 100,
+            "ta": 104
+          },
+          "sourcePrinted": {
+            "en": 96,
+            "ta": 100
+          },
+          "heading": "Limit Formula to Evaluate"
+        }
+      ]
+    },
+    {
+      "section": "9.3",
+      "volume": 2,
+      "heading": "Fundamental Theorems of Integral Calculus and their Applications",
+      "sourcePrinted": {
+        "en": 98,
+        "ta": 102
+      },
+      "sourcePdf": {
+        "en": 102,
+        "ta": 106
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "9.4",
+      "volume": 2,
+      "heading": "Bernoulli’s Formula",
+      "sourcePrinted": {
+        "en": 113,
+        "ta": 118
+      },
+      "sourcePdf": {
+        "en": 117,
+        "ta": 122
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "9.5",
+      "volume": 2,
+      "heading": "Improper Integrals",
+      "sourcePrinted": {
+        "en": 115,
+        "ta": 120
+      },
+      "sourcePdf": {
+        "en": 119,
+        "ta": 124
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "9.6",
+      "volume": 2,
+      "heading": "Reduction Formulae",
+      "sourcePrinted": {
+        "en": 117,
+        "ta": 122
+      },
+      "sourcePdf": {
+        "en": 121,
+        "ta": 126
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "9.7",
+      "volume": 2,
+      "heading": "Gamma Integral",
+      "sourcePrinted": {
+        "en": 120,
+        "ta": 125
+      },
+      "sourcePdf": {
+        "en": 124,
+        "ta": 129
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "9.8",
+      "volume": 2,
+      "heading": "Evaluation of Bounded Plane Area by Integration",
+      "sourcePrinted": {
+        "en": 122,
+        "ta": 127
+      },
+      "sourcePdf": {
+        "en": 126,
+        "ta": 131
+      },
+      "indexedSubsections": [
+        {
+          "id": "9.8.1",
+          "sourcePdf": {
+            "en": 126,
+            "ta": 131
+          },
+          "sourcePrinted": {
+            "en": 122,
+            "ta": 127
+          },
+          "heading": "Area of the region bounded by a curve, x – axis and the lines x = a"
+        },
+        {
+          "id": "9.8.2",
+          "sourcePdf": {
+            "en": 128,
+            "ta": 133
+          },
+          "sourcePrinted": {
+            "en": 124,
+            "ta": 129
+          },
+          "heading": "Area of the region bounded by a curve, y– axis and the lines y = c"
+        },
+        {
+          "id": "9.8.3",
+          "sourcePdf": {
+            "en": 132,
+            "ta": 138
+          },
+          "sourcePrinted": {
+            "en": 128,
+            "ta": 134
+          },
+          "heading": "Area of the region bounded between two curves"
+        }
+      ]
+    },
+    {
+      "section": "9.9",
+      "volume": 2,
+      "heading": "Volume of a Solid obtained by Revolving Area about an Axis",
+      "sourcePrinted": {
+        "en": 135,
+        "ta": 141
+      },
+      "sourcePdf": {
+        "en": 139,
+        "ta": 145
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "10.1",
+      "volume": 2,
+      "heading": "Introduction",
+      "sourcePrinted": {
+        "en": 144,
+        "ta": 151
+      },
+      "sourcePdf": {
+        "en": 148,
+        "ta": 155
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "10.2",
+      "volume": 2,
+      "heading": "Differential Equation, Order, and Degree",
+      "sourcePrinted": {
+        "en": 145,
+        "ta": 153
+      },
+      "sourcePdf": {
+        "en": 149,
+        "ta": 157
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "10.3",
+      "volume": 2,
+      "heading": "Classification of Differential Equations",
+      "sourcePrinted": {
+        "en": 149,
+        "ta": 156
+      },
+      "sourcePdf": {
+        "en": 153,
+        "ta": 160
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "10.4",
+      "volume": 2,
+      "heading": "Formation of Differential Equations",
+      "sourcePrinted": {
+        "en": 151,
+        "ta": 158
+      },
+      "sourcePdf": {
+        "en": 155,
+        "ta": 162
+      },
+      "indexedSubsections": [
+        {
+          "id": "10.4.1",
+          "sourcePdf": {
+            "en": 155,
+            "ta": 162
+          },
+          "sourcePrinted": {
+            "en": 151,
+            "ta": 158
+          },
+          "heading": "Formation of Differential equations from Physical Situations"
+        },
+        {
+          "id": "10.4.2",
+          "sourcePdf": {
+            "en": 156,
+            "ta": 164
+          },
+          "sourcePrinted": {
+            "en": 152,
+            "ta": 160
+          },
+          "heading": "Formation of Differential Equations from Geometrical Problems"
+        }
+      ]
+    },
+    {
+      "section": "10.5",
+      "volume": 2,
+      "heading": "Solution of Ordinary Differential Equations",
+      "sourcePrinted": {
+        "en": 155,
+        "ta": 163
+      },
+      "sourcePdf": {
+        "en": 159,
+        "ta": 167
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "10.6",
+      "volume": 2,
+      "heading": "Solution of First Order and First Degree Differential Equations",
+      "sourcePrinted": {
+        "en": 158,
+        "ta": 166
+      },
+      "sourcePdf": {
+        "en": 162,
+        "ta": 170
+      },
+      "indexedSubsections": [
+        {
+          "id": "10.6.1",
+          "sourcePdf": {
+            "en": 162,
+            "ta": 170
+          },
+          "sourcePrinted": {
+            "en": 158,
+            "ta": 166
+          },
+          "heading": "Variables Separable Method"
+        },
+        {
+          "id": "10.6.2",
+          "sourcePdf": {
+            "en": 163,
+            "ta": 172
+          },
+          "sourcePrinted": {
+            "en": 159,
+            "ta": 168
+          },
+          "heading": "Substitution Method"
+        },
+        {
+          "id": "10.6.3",
+          "sourcePdf": {
+            "en": 166,
+            "ta": 175
+          },
+          "sourcePrinted": {
+            "en": 162,
+            "ta": 171
+          },
+          "heading": "Homogeneous Form or Homogeneous Differential Equation"
+        }
+      ]
+    },
+    {
+      "section": "10.7",
+      "volume": 2,
+      "heading": "First Order Linear Differential Equations",
+      "sourcePrinted": {
+        "en": 166,
+        "ta": 175
+      },
+      "sourcePdf": {
+        "en": 170,
+        "ta": 179
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "10.8",
+      "volume": 2,
+      "heading": "Applications of First Order Ordinary Differential Equations",
+      "sourcePrinted": {
+        "en": 170,
+        "ta": 179
+      },
+      "sourcePdf": {
+        "en": 174,
+        "ta": 183
+      },
+      "indexedSubsections": [
+        {
+          "id": "10.8.1",
+          "sourcePdf": {
+            "en": 174,
+            "ta": 184
+          },
+          "sourcePrinted": {
+            "en": 170,
+            "ta": 180
+          },
+          "heading": "Population growth"
+        },
+        {
+          "id": "10.8.2",
+          "sourcePdf": {
+            "en": 175,
+            "ta": 185
+          },
+          "sourcePrinted": {
+            "en": 171,
+            "ta": 181
+          },
+          "heading": "Radioactive decay"
+        },
+        {
+          "id": "10.8.3",
+          "sourcePdf": {
+            "en": 176,
+            "ta": 186
+          },
+          "sourcePrinted": {
+            "en": 172,
+            "ta": 182
+          },
+          "heading": "Newton’s Law of cooling/warming"
+        },
+        {
+          "id": "10.8.4",
+          "sourcePdf": {
+            "en": 177,
+            "ta": 187
+          },
+          "sourcePrinted": {
+            "en": 173,
+            "ta": 183
+          },
+          "heading": "Mixture problems"
+        }
+      ]
+    },
+    {
+      "section": "11.1",
+      "volume": 2,
+      "heading": "Introduction",
+      "sourcePrinted": {
+        "en": 179,
+        "ta": 190
+      },
+      "sourcePdf": {
+        "en": 183,
+        "ta": 194
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "11.2",
+      "volume": 2,
+      "heading": "Random Variable",
+      "sourcePrinted": {
+        "en": 179,
+        "ta": 190
+      },
+      "sourcePdf": {
+        "en": 183,
+        "ta": 194
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "11.3",
+      "volume": 2,
+      "heading": "Types of Random Variable",
+      "sourcePrinted": {
+        "en": 184,
+        "ta": 195
+      },
+      "sourcePdf": {
+        "en": 188,
+        "ta": 199
+      },
+      "indexedSubsections": [
+        {
+          "id": "11.3.1",
+          "sourcePdf": {
+            "en": 188,
+            "ta": 200
+          },
+          "sourcePrinted": {
+            "en": 184,
+            "ta": 196
+          },
+          "heading": "Discrete random variables"
+        },
+        {
+          "id": "11.3.2",
+          "sourcePdf": {
+            "en": 189,
+            "ta": 200
+          },
+          "sourcePrinted": {
+            "en": 185,
+            "ta": 196
+          },
+          "heading": "Probability Mass Function"
+        },
+        {
+          "id": "11.3.3",
+          "sourcePdf": {
+            "en": 191,
+            "ta": 203
+          },
+          "sourcePrinted": {
+            "en": 187,
+            "ta": 199
+          },
+          "heading": "Cumulative Distribution Function or Distribution Function"
+        },
+        {
+          "id": "11.3.4",
+          "sourcePdf": {
+            "en": 192,
+            "ta": 204
+          },
+          "sourcePrinted": {
+            "en": 188,
+            "ta": 200
+          },
+          "heading": "Cumulative Distribution Function from Probability Mass function"
+        },
+        {
+          "id": "11.3.5",
+          "sourcePdf": {
+            "en": 195,
+            "ta": 207
+          },
+          "sourcePrinted": {
+            "en": 191,
+            "ta": 203
+          },
+          "heading": "Probability Mass Function from Cumulative Distribution Function"
+        }
+      ]
+    },
+    {
+      "section": "11.4",
+      "volume": 2,
+      "heading": "Continuous Distributions",
+      "sourcePrinted": {
+        "en": 195,
+        "ta": 206
+      },
+      "sourcePdf": {
+        "en": 199,
+        "ta": 210
+      },
+      "indexedSubsections": [
+        {
+          "id": "11.4.1",
+          "sourcePdf": {
+            "en": 199,
+            "ta": 211
+          },
+          "sourcePrinted": {
+            "en": 195,
+            "ta": 207
+          },
+          "heading": "The definition of continuous random variable"
+        },
+        {
+          "id": "11.4.2",
+          "sourcePdf": {
+            "en": 199,
+            "ta": 211
+          },
+          "sourcePrinted": {
+            "en": 195,
+            "ta": 207
+          },
+          "heading": "Probability density function"
+        },
+        {
+          "id": "11.4.3",
+          "sourcePdf": {
+            "en": 200,
+            "ta": 211
+          },
+          "sourcePrinted": {
+            "en": 196,
+            "ta": 207
+          },
+          "heading": "Distribution function (Cumulative distribution function)"
+        },
+        {
+          "id": "11.4.4",
+          "sourcePdf": {
+            "en": 202,
+            "ta": 213
+          },
+          "sourcePrinted": {
+            "en": 198,
+            "ta": 209
+          },
+          "heading": "Distribution function from Probability density function"
+        },
+        {
+          "id": "11.4.5",
+          "sourcePdf": {
+            "en": 203,
+            "ta": 215
+          },
+          "sourcePrinted": {
+            "en": 199,
+            "ta": 211
+          },
+          "heading": "Probability density function from Probability distribution function."
+        }
+      ]
+    },
+    {
+      "section": "11.5",
+      "volume": 2,
+      "heading": "Mathematical Expectation",
+      "sourcePrinted": {
+        "en": 203,
+        "ta": 215
+      },
+      "sourcePdf": {
+        "en": 207,
+        "ta": 219
+      },
+      "indexedSubsections": [
+        {
+          "id": "11.5.1",
+          "sourcePdf": {
+            "en": 208,
+            "ta": 220
+          },
+          "sourcePrinted": {
+            "en": 204,
+            "ta": 216
+          },
+          "heading": "Mean"
+        },
+        {
+          "id": "11.5.2",
+          "sourcePdf": {
+            "en": 209,
+            "ta": 220
+          },
+          "sourcePrinted": {
+            "en": 205,
+            "ta": 216
+          },
+          "heading": "Variance"
+        },
+        {
+          "id": "11.5.3",
+          "sourcePdf": {
+            "en": 209,
+            "ta": 221
+          },
+          "sourcePrinted": {
+            "en": 205,
+            "ta": 217
+          },
+          "heading": "Properties of Mathematical expectation and variance"
+        }
+      ]
+    },
+    {
+      "section": "11.6",
+      "volume": 2,
+      "heading": "Theoretical Distributions: Some Special Discrete Distributions",
+      "sourcePrinted": {
+        "en": 211,
+        "ta": 223
+      },
+      "sourcePdf": {
+        "en": 215,
+        "ta": 227
+      },
+      "indexedSubsections": [
+        {
+          "id": "11.6.1",
+          "sourcePdf": {
+            "en": 215,
+            "ta": 227
+          },
+          "sourcePrinted": {
+            "en": 211,
+            "ta": 223
+          },
+          "heading": "The One point distribution"
+        },
+        {
+          "id": "11.6.2",
+          "sourcePdf": {
+            "en": 215,
+            "ta": 227
+          },
+          "sourcePrinted": {
+            "en": 211,
+            "ta": 223
+          },
+          "heading": "The Two point distribution"
+        },
+        {
+          "id": "11.6.3",
+          "sourcePdf": {
+            "en": 216,
+            "ta": 228
+          },
+          "sourcePrinted": {
+            "en": 212,
+            "ta": 224
+          },
+          "heading": "The Bernoulli distribution"
+        },
+        {
+          "id": "11.6.4",
+          "sourcePdf": {
+            "en": 217,
+            "ta": 229
+          },
+          "sourcePrinted": {
+            "en": 213,
+            "ta": 225
+          },
+          "heading": "The Binomial Distribution"
+        }
+      ]
+    },
+    {
+      "section": "12.1",
+      "volume": 2,
+      "heading": "Introduction",
+      "sourcePrinted": {
+        "en": 224,
+        "ta": 237
+      },
+      "sourcePdf": {
+        "en": 228,
+        "ta": 241
+      },
+      "indexedSubsections": []
+    },
+    {
+      "section": "12.2",
+      "volume": 2,
+      "heading": "Binary Operations",
+      "sourcePrinted": {
+        "en": 225,
+        "ta": 238
+      },
+      "sourcePdf": {
+        "en": 229,
+        "ta": 242
+      },
+      "indexedSubsections": [
+        {
+          "id": "12.2.1",
+          "sourcePdf": {
+            "en": 229,
+            "ta": 242
+          },
+          "sourcePrinted": {
+            "en": 225,
+            "ta": 238
+          },
+          "heading": "Definitions"
+        },
+        {
+          "id": "12.2.2",
+          "sourcePdf": {
+            "en": 231,
+            "ta": 245
+          },
+          "sourcePrinted": {
+            "en": 227,
+            "ta": 241
+          },
+          "heading": "Some more properties of a binary operation"
+        },
+        {
+          "id": "12.2.3",
+          "sourcePdf": {
+            "en": 235,
+            "ta": 249
+          },
+          "sourcePrinted": {
+            "en": 231,
+            "ta": 245
+          },
+          "heading": "Some binary operations on Boolean Matrices"
+        },
+        {
+          "id": "12.2.4",
+          "sourcePdf": {
+            "en": 236,
+            "ta": 251
+          },
+          "sourcePrinted": {
+            "en": 232,
+            "ta": 247
+          },
+          "heading": "Modular Arithmetic"
+        }
+      ]
+    },
+    {
+      "section": "12.3",
+      "volume": 2,
+      "heading": "Mathematical Logic",
+      "sourcePrinted": {
+        "en": 237,
+        "ta": 251
+      },
+      "sourcePdf": {
+        "en": 241,
+        "ta": 255
+      },
+      "indexedSubsections": [
+        {
+          "id": "12.3.1",
+          "sourcePdf": {
+            "en": 241,
+            "ta": 256
+          },
+          "sourcePrinted": {
+            "en": 237,
+            "ta": 252
+          },
+          "heading": "Statement and its truth value"
+        },
+        {
+          "id": "12.3.2",
+          "sourcePdf": {
+            "en": 242,
+            "ta": 257
+          },
+          "sourcePrinted": {
+            "en": 238,
+            "ta": 253
+          },
+          "heading": "Compound Statements, Logical Connectives, and Truth Tables"
+        },
+        {
+          "id": "12.3.3",
+          "sourcePdf": {
+            "en": 246,
+            "ta": 262
+          },
+          "sourcePrinted": {
+            "en": 242,
+            "ta": 258
+          },
+          "heading": "Tautology, Contradiction, and Contingency"
+        },
+        {
+          "id": "12.3.4",
+          "sourcePdf": {
+            "en": 247,
+            "ta": 263
+          },
+          "sourcePrinted": {
+            "en": 243,
+            "ta": 259
+          },
+          "heading": "Duality"
+        },
+        {
+          "id": "12.3.5",
+          "sourcePdf": {
+            "en": 248,
+            "ta": 264
+          },
+          "sourcePrinted": {
+            "en": 244,
+            "ta": 260
+          },
+          "heading": "Logical Equivalence"
+        }
+      ]
+    }
+  ]
+}

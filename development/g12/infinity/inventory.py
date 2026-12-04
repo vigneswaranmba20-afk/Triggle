@@ -1,0 +1,147 @@
+"""Reconcile Infinity's section and MCQ coverage with the maintained reader."""
+
+import json
+from collections import Counter
+from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from build import content
+from infinity import REPO, catalogue, textbook_holds
+
+DOCS = REPO / "docs/infinity"
+LEGACY_ROUTES = {
+    "1.2": ["lab-0", "lab-1", "lab-2", "lab-3", "lab-4"],
+    "1.3": ["lab-5", "lab-6", "workshop/5", "workshop/6"],
+    "1.4": ["workshop/7"],
+    "1.5": ["lab-7", "lab-8", "lab-9", "workshop/8"],
+    "2.1": ["complex-lab-0"],
+    "2.2": ["complex-lab-1"],
+    "2.3": ["complex-lab-2"],
+    "2.4": ["complex-lab-3"],
+    "2.5": ["complex-lab-4"],
+    "2.6": ["complex-lab-5"],
+    "2.7": ["complex-lab-6", "complex-lab-7"],
+    "2.8": ["complex-lab-8"],
+}
+LEGACY_NAVIGATION = {
+    "grade12": "/site/g12-preview/",
+    "exercise": "ex-",
+    "question": "",
+    "originalPractice": "practice/",
+    "concept": "concept/",
+}
+PRINTED_KEY_PDF = {
+    "1.8": (291, 319), "2.9": (292, 320), "3.7": (293, 321),
+    "4.6": (295, 323), "5.6": (297, 325), "6.10": (299, 327),
+    "7.10": (260, 277), "8.8": (261, 278), "9.10": (262, 278),
+    "10.9": (263, 280), "11.6": (266, 282), "12.3": (268, 284),
+}
+
+
+def write_json(name, data):
+    (DOCS / name).write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def main():
+    source = json.loads((DOCS / "sections-2025.json").read_text(encoding="utf-8"))["sections"]
+    sections = {row["section"]: row for row in source}
+    rows = content()
+    data = catalogue()
+    lessons, items = data["lessons"], data["items"]
+    holds = textbook_holds(rows)
+    lesson_evidence = []
+    for lesson in lessons:
+        assert all(section in sections for section in lesson["sections"]), lesson["id"]
+        lesson_evidence.append({
+            "id": lesson["id"],
+            "chapter": lesson["chapter"],
+            "title": lesson["title"],
+            "sections": lesson["sections"],
+            "exerciseRoute": "#ex-" + lesson["exercise"],
+            "previewRoute": "#concept/" + lesson["id"],
+            "checkpointRoute": "#practice/" + lesson["id"],
+            "originalMcqs": [item["id"] for item in items if item["concept"] == lesson["id"]],
+            "interactiveScene": lesson["scene"],
+            "accessibility": "keyboard and emulated touch checked, device and screen-reader review pending",
+            "language": {"en": "authored", "ta": "authored, token parity checked, editor review pending"},
+            "math": {"prose": "internal review", "checkpoints": "exact checks", "scene": "bounded model tests" if lesson["scene"] else None},
+            "independentReview": "pending",
+            "production": False,
+        })
+    coverage = []
+    for number, section in sections.items():
+        targets = [lesson["id"] for lesson in lessons if number in lesson["sections"]]
+        previous = LEGACY_ROUTES.get(number, [])
+        coverage.append({
+            "id": "g12-section-" + number,
+            "section": number,
+            "chapter": int(number.split(".")[0]),
+            "title": section["heading"],
+            "volume": section["volume"],
+            "sourcePdf": section["sourcePdf"],
+            "sourcePrinted": section["sourcePrinted"],
+            "conceptIds": targets,
+            "productionRoutes": ["#" + route for route in previous],
+            "status": "mapped_for_review" if targets or previous else "introductory_context" if number.endswith(".1") else "unmapped",
+            "subsectionCompleteness": "unverified",
+        })
+    write_json("coverage-registry.json", {
+        "edition": 2025,
+        "editionManifest": "docs/reference-library/2025-user-textbook-manifest.json",
+        "subsections": "docs/infinity/sections-2025.json",
+        "exerciseEvidence": "docs/curriculum/grade-12/completion-ledger.json",
+        "countingUnit": "A textbook top-level section. A mapping is not evidence that every objective is complete.",
+        "sections": coverage,
+        "newConcepts": lesson_evidence,
+    })
+    mcqs = []
+    for question in rows:
+        if "options" not in question:
+            continue
+        qid = question["id"]
+        offset = question.get("pdfOffset", 8)
+        mcqs.append({
+            "id": qid,
+            "chapter": question["chapter"],
+            "exercise": question["exercise"],
+            "sourcePdf": {language: page + offset for language, page in question["pages"].items()},
+            "optionIdsInSourceOrder": [f"{qid}-source-{i}" for i in range(1, 5)],
+            "sourceLanguage": ["en", "ta"],
+            "solutionRoute": "#" + qid,
+            "practiceDisposition": holds.get(qid, "eligible"),
+        })
+    assert len(mcqs) == len({row["id"] for row in mcqs}) == 250
+    write_json("mcq-coverage.json", {
+        "edition": 2025,
+        "sourceAudit": "development/g12/audit_sources.py",
+        "rights": "Existing reader records reused. No new textbook transcription introduced.",
+        "textbookCanonicalCount": len(mcqs),
+        "textbookLanguageCount": 2 * len(mcqs),
+        "textbookScoredInReview": len(mcqs) - len(holds),
+        "textbookHeldFromScoring": len(holds),
+        "originalCount": len(items),
+        "originalOptionCount": sum(len(item["options"]) for item in items),
+        "chapterPracticeCount": len({row["chapter"] for row in mcqs}),
+        "objectiveExerciseKeyPdf": {exercise: dict(zip(("en", "ta"), pages, strict=True))
+                                    for exercise, pages in PRINTED_KEY_PDF.items()},
+        "routes": LEGACY_NAVIGATION,
+        "textbook": mcqs,
+        "original": [{"id": item["id"], "chapter": item["chapter"], "concept": item["concept"],
+                      "languages": ["en", "ta"], "mathCheck": "test_content.py",
+                      "correct": item["correct"], "independentReview": "pending"} for item in items],
+    })
+    introduced = Counter(lesson["chapter"] for lesson in lessons)
+    original = Counter(item["chapter"] for item in items)
+    visual = Counter(lesson["chapter"] for lesson in lessons if lesson["scene"])
+    scored = Counter(q["chapter"] for q in mcqs if q["id"] not in holds)
+    total_mcq = Counter(q["chapter"] for q in mcqs)
+    terminal = Counter(q["chapter"] for q in rows)
+    mapped = Counter(row["chapter"] for row in coverage if row["status"] == "mapped_for_review")
+    all_sections = Counter(row["chapter"] for row in coverage)
+    for ch in range(1, 13):
+        print(ch, mapped[ch], all_sections[ch], introduced[ch], visual[ch], total_mcq[ch], scored[ch], original[ch], terminal[ch])
+
+
+if __name__ == "__main__":
+    main()

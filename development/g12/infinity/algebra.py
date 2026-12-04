@@ -1,0 +1,215 @@
+"""Matrix, complex number, polynomial and inverse-trigonometry lessons."""
+
+from . import item, lesson
+
+
+DETERMINANT = lesson(
+    1, "determinant-area", "1.2", "1.1",
+    ("A determinant measures signed area", "அணிக்கோவை குறியுடனான பரப்பளவை அளக்கிறது"),
+    ("The two columns of a planar matrix tell you where the two unit directions land. Together they form the sides of the transformed unit square, whose area is S.",
+     "தள அணியின் இரண்டு நிரல்களும் அலகுத் திசை வெக்டர்கள் எங்கு செல்கின்றன என்பதைக் காட்டுகின்றன. அவையே உருமாறிய அலகுச் சதுரத்தின் பக்கங்கள். அதன் பரப்பு S."),
+    [r"A=\begin{bmatrix}a&\tfrac12\\0&2\end{bmatrix}", r"\det A=2a,\quad S=|2a|"],
+    ("The first side has length «|a|». The second has perpendicular height 2 above that side, so base × height gives «2|a|». For general columns «(a,c)» and «(b,d)», their signed area is «ad-bc». Swapping the columns reverses the orientation and negates the determinant.",
+     "முதல் பக்கத்தின் நீளம் «|a|». இரண்டாவது பக்கத்தின் செங்குத்து உயரம் 2 என்பதால் அடிப்பக்கம் × உயரம் என்பது «2|a|». பொதுவாக «(a,c)», «(b,d)» ஆகிய நிரல்களின் குறியுடனான பரப்பளவு «ad-bc». நிரல்களை இடமாற்றினால் திசையமைப்பும் அணிக்கோவையின் குறியும் மாறும்."),
+    ("For «a=-1», the image has area 2 and reversed orientation. For «a=0», its two columns no longer span the plane, so multiple points map to the same image and an inverse cannot recover them.",
+     "«a=-1» எனில் உருவத்தின் பரப்பளவு 2, திசையமைப்பு தலைகீழ். «a=0» எனில் இரண்டு நிரல்களும் தளம் முழுவதையும் உருவாக்குவதில்லை. பல புள்ளிகளின் உருக்கள் ஒன்றாவதால் நேர்மாற்றினால் அவற்றை மீட்க இயலாது."),
+    ("Area cannot be negative. The sign tells you the orientation and the absolute value tells you the area multiplier.",
+     "பரப்பளவு குறை எண்ணாக இருக்க முடியாது. குறி திசையமைப்பைக் குறிக்கிறது. தனிமதிப்பு பரப்பு மாறும் விகிதத்தைக் குறிக்கிறது."),
+    scene="determinant",
+)
+
+ROTATION = lesson(
+    2, "complex-rotation", "2.7", "2.8",
+    ("Multiplication turns and scales", "கலப்பெண் பெருக்கல் சுழற்சியும் அளவு மாற்றமும் செய்கிறது"),
+    ("A nonzero complex number acts like an instruction: scale distances from the origin and then turn around it. Its modulus sets the scale and its argument sets the turn.",
+     "பூச்சியமற்ற கலப்பெண்ணால் பெருக்கும்போது ஆதியிலிருந்து உள்ள தொலைவுகள் ஒரு காரணியால் பெருகுகின்றன. பின்னர் ஆதியைச் சுற்றிச் சுழல்கின்றன. மட்டு அளவையும் வீச்சு சுழற்சிக் கோணத்தையும் தருகின்றன."),
+    [r"i(x+iy)=-y+ix", r"r e^{i\theta}s e^{i\phi}=rs e^{i(\theta+\phi)}"],
+    ("A quarter-turn takes «(x,y)» to «(-y,x)», exactly the result of multiplying by «i». For general polar numbers, the sine and cosine angle addition formulas give the summed angle and the product of the moduli.",
+     "கால் சுற்றுச் சுழற்சி «(x,y)»-ஐ «(-y,x)» ஆக மாற்றுகிறது. இது «i»-ஆல் பெருக்குவதற்குச் சமம். முனைவடிவத்தில் சைன், கொசைன் கோணக் கூட்டல் சூத்திரங்களால் வீச்சுகள் கூடுவதும் மட்டுகள் பெருகுவதும் கிடைக்கின்றன."),
+    (r"Starting at «2+i», multiplying by «i» lands at «-1+2i». Multiplying again gives «-2-i». Both points are at distance «\sqrt5» from the origin.",
+     r"«2+i»-இலிருந்து தொடங்கி «i»-ஆல் பெருக்கினால் «-1+2i» கிடைக்கும். மீண்டும் பெருக்கினால் «-2-i» கிடைக்கும். இரு புள்ளிகளும் ஆதியிலிருந்து «\sqrt5» தொலைவில் உள்ளன."),
+    (r"After adding arguments, reduce by a multiple of «2\pi» when a principal argument is requested. Zero has no argument.",
+     r"வீச்சுகளைக் கூட்டிய பின் முதன்மை வீச்சு கேட்கப்பட்டால் «2\pi»-ன் மடங்கைச் சேர்த்தோ கழித்தோ உரிய இடைவெளிக்குள் கொண்டுவருக. பூச்சியத்திற்கு வீச்சு இல்லை."),
+    scene="rotation",
+)
+
+ROOTS = lesson(
+    3, "polynomial-roots", "3.2 3.4", "3.1",
+    ("Read roots from factors and graphs", "காரணிகளிலிருந்தும் வரைபடத்திலிருந்தும் மூலங்களை அறிதல்"),
+    ("A root is an input making a polynomial zero. A real root lies on the horizontal axis of its graph. Its multiplicity counts how often its linear factor occurs.",
+     "பல்லுறுப்புக்கோவையைப் பூச்சியமாக்கும் உள்ளீடு அதன் மூலம். மெய் மூலம் வரைபடத்தின் கிடை அச்சில் அமையும். அதற்குரிய நேரியல் காரணி எத்தனை முறை வருகிறது என்பது மூலத்தின் மடங்கு."),
+    [r"p(x)=(x-r)^m q(x),\quad q(r)\ne0", r"\Delta=b^2-4ac"],
+    (r"Near a real root «r», «q(x)» keeps its sign. An odd power of «x-r» changes sign across «r» and an even power keeps the sign. For a real quadratic with «a\ne0», the discriminant «\Delta» distinguishes two distinct real roots, a repeated root and a conjugate non-real pair.",
+     r"மெய் மூலம் «r»-க்கு அருகில் «q(x)»-ன் குறி மாறாது. «x-r»-ன் ஒற்றை அடுக்கு «r»-ஐக் கடக்கும்போது குறி மாறும். இரட்டை அடுக்கில் குறி மாறாது. «a\ne0» உடைய மெய்க்கெழு இருபடிச் சமன்பாட்டில் «\Delta» இரு வெவ்வேறு மெய் மூலங்கள், மீளும் மூலம், மெய்யல்லாத இணை மூலங்கள் ஆகிய நிலைகளை வேறுபடுத்தும்."),
+    ("In «(x+2)(x-1)^2», the graph crosses at «-2» and touches at «1». There are two distinct roots and three roots counted with multiplicity.",
+     "«(x+2)(x-1)^2»-ன் வரைபடம் «-2»-இல் அச்சைக் கடக்கிறது. «1»-இல் அச்சைத் தொடுகிறது. தனித்த மூலங்கள் இரண்டு. மடங்குடன் எண்ணினால் மூன்று."),
+    ("The real graph only shows real roots. For example, «x^2+4» never meets the axis and still has roots «2i» and «-2i».",
+     "மெய் வரைபடத்தில் மெய் மூலங்களே தெரியும். «x^2+4» அச்சைச் சந்திக்காது. ஆயினும் அதற்கு «2i», «-2i» ஆகிய மூலங்கள் உண்டு."),
+    scene="roots",
+)
+
+VIETA = lesson(
+    3, "vieta-transformations", "3.3 3.7", "3.2",
+    ("Build and transform equations using Vieta", "வியட்டாவின் விதியால் சமன்பாடுகளை அமைத்தலும் உருமாற்றுதலும்"),
+    ("The coefficients of a polynomial contain information about its roots even before we solve it. Scaling or shifting the roots can be done by substituting in the old equation.",
+     "சமன்பாட்டைத் தீர்க்கும் முன்பே அதன் கெழுக்கள் மூலங்களைப் பற்றிய செய்தியைத் தருகின்றன. மூலங்களின் அளவையோ இடத்தையோ மாற்றப் பழைய சமன்பாட்டில் பதிலிடலாம்."),
+    [r"\alpha+\beta=-\dfrac ba,\quad \alpha\beta=\dfrac ca",
+     r"y=sx+t,\quad p\!\left(\dfrac{y-t}{s}\right)=0,\ s\ne0"],
+    (r"Expanding «a(x-\alpha)(x-\beta)» gives the coefficient of «x» as minus the sum times «a». In a monic cubic, the coefficients are the negative sum, sum of pairwise products and negative triple product. Substitution uses the inverse map from each new root back to its old root.",
+     r"«a(x-\alpha)(x-\beta)»-ஐ விரித்தால் «x»-ன் கெழு மூலங்களின் கூடுதலின் எதிரெண்ணை «a»-ஆல் பெருக்கியதாகும். தலைமைக் கெழு ஒன்று உடைய முப்படியில் கெழுக்கள் முறையே கூடுதலின் எதிரெண், சோடிப் பெருக்கல்களின் கூடுதல், முப்பெருக்கலின் எதிரெண். புதிய மூலத்திலிருந்து பழைய மூலத்திற்குச் செல்லும் நேர்மாற்றைப் பதிலிடுக."),
+    ("If «p(x)=x^2-5x+6», shifting both roots up by 1 gives «p(y-1)=(y-1)^2-5(y-1)+6=y^2-7y+12». Its roots 3 and 4 carry the original multiplicities.",
+     "«p(x)=x^2-5x+6» எனில் இரு மூலங்களோடும் 1-ஐக் கூட்டுவதற்கு «p(y-1)=(y-1)^2-5(y-1)+6=y^2-7y+12» என அமைக்கவும். புதிய மூலங்கள் 3, 4. மடங்குகள் மாறாது."),
+    ("A reciprocal root exists only for a nonzero original root. Factor out any zero roots before reversing coefficients, and state which roots have been removed.",
+     "பூச்சியமற்ற மூலத்திற்கே தலைகீழி உண்டு. கெழுக்களின் வரிசையைத் திருப்புவதற்கு முன் பூச்சிய மூலங்களுக்கான காரணியைப் பிரித்து, நீக்கிய மூலங்களைக் குறிப்பிடுக."),
+)
+
+METHODS = lesson(
+    3, "higher-degree-equations", "3.6 3.8 3.9", "3.6",
+    ("Find and bound higher-degree roots", "உயர்படிச் சமன்பாடுகளின் மூலங்களைக் கண்டறிதலும் வரம்பிடுதலும்"),
+    ("Look for structure before expanding. A known root lowers the degree, a power substitution can make a quadratic, and signs constrain how many positive and negative roots are possible.",
+     "விரிப்பதற்கு முன் சமன்பாட்டின் அமைப்பைக் கவனிக்கவும். தெரிந்த மூலம் படியைக் குறைக்கும். அடுக்குக்குப் பதிலிடுவது இருபடியாக்கலாம். குறிகள் மிகை, குறை மெய் மூலங்களின் எண்ணிக்கையை வரம்பிடுகின்றன."),
+    [r"p(r)=0\iff (x-r)\mid p(x)", r"x^4-5x^2+4=0\implies u^2-5u+4=0,\ u=x^2"],
+    ("For integer coefficients, a rational root in lowest terms has numerator dividing the constant coefficient and denominator dividing the leading coefficient. Test candidates and divide out verified factors. Descartes’ rule counts sign changes after zero coefficients are omitted. For negative roots use «p(-x)». The positive root count with multiplicity is the sign-change count or smaller by an even integer.",
+     "முழு எண் கெழுக்கள் இருந்தால் எளிய பின்ன வடிவிலுள்ள விகிதமுறு மூலத்தின் தொகுதி மாறிலிக் கெழுவையும் பகுதி தலைமைக் கெழுவையும் வகுக்கும். வாய்ப்புகளைச் சோதித்து உறுதியான காரணிகளால் வகுக்கவும். டெஸ்கார்ட்டே விதிக்குப் பூச்சியக் கெழுக்களை நீக்கிக் குறி மாற்றங்களை எண்ணுக. குறை மூலங்களுக்கு «p(-x)»-ஐப் பயன்படுத்துக. மிகை மூலங்களின் எண்ணிக்கை குறி மாற்றங்களின் எண்ணிக்கையோ அதைவிட ஓர் இரட்டை எண் குறைவாகவோ இருக்கும். மடங்கையும் எண்ணுக."),
+    (r"The quadratic in «u» factors as «(u-1)(u-4)». Undoing the substitution gives four real roots «-2,-1,1,2». In a reciprocal polynomial, pairing «x» with «1/x» can similarly reduce degree via «u=x+1/x» after checking «x\ne0».",
+     r"«u»-வுக்கான இருபடி «(u-1)(u-4)» எனக் காரணிப்படும். பதிலீட்டை மீட்டால் «-2,-1,1,2» ஆகிய நான்கு மெய் மூலங்கள் கிடைக்கின்றன. தலைகீழிச் சமன்பாட்டில் «x\ne0» என்பதை உறுதிசெய்த பின் «x», «1/x» ஆகியவற்றை இணைத்து «u=x+1/x» எனப் பதிலிட்டுப் படியைக் குறைக்கலாம்."),
+    ("A sign-change count is a bound, not generally the exact root count. For real roots after «u=x^2», discard negative «u» and take both signs of the square root of positive «u».",
+     "குறி மாற்றங்களின் எண்ணிக்கை ஒரு வரம்பு. அது எப்போதும் மூலங்களின் துல்லிய எண்ணிக்கையல்ல. «u=x^2» எனில் மெய் மூலங்களுக்கு குறை «u»-ஐ விலக்கி, மிகை «u»-க்கு வர்க்கமூலத்தின் இரு குறிகளையும் எடுக்கவும்."),
+)
+
+ARCSINE = lesson(
+    4, "principal-inverse-branches", "4.2 4.3 4.4 4.5 4.9", "4.2",
+    ("Choose one angle for each trigonometric value", "ஒவ்வொரு முக்கோணவியல் மதிப்புக்கும் ஒரு கோணத்தைத் தேர்ந்தெடுத்தல்"),
+    ("Sine repeats its values. To reverse it, keep only an interval on which each possible sine value occurs once. The inverse sends a sine value to the unique angle in that interval.",
+     "சைன் மதிப்புகள் மீண்டும் வருகின்றன. ஒவ்வொரு மதிப்பும் ஒருமுறை மட்டும் வரும் ஓர் இடைவெளியில் சைனை வரையறுத்தால் அதை நேர்மாற்றலாம். நேர்மாறு அந்த இடைவெளியிலுள்ள ஒரே கோணத்தைத் தருகிறது."),
+    [r"\arcsin:[-1,1]\to[-\pi/2,\pi/2]", r"\arccos:[-1,1]\to[0,\pi]", r"\arctan:\mathbb R\to(-\pi/2,\pi/2)"],
+    ("Each restriction is strictly monotone and covers the full corresponding input set of its inverse. Switching the coordinates of each graph point swaps input and output and reflects the curve across «y=x». Tangent approaches its excluded angle endpoints but never takes them.",
+     "ஒவ்வொரு கட்டுப்படுத்திய சார்பும் கண்டிப்பாக ஒருதிசையில் மாறி, நேர்மாற்றின் முழு உள்ளீட்டுக் கணத்தையும் அடைகிறது. வரைபடப் புள்ளிகளின் ஆயத்தொலைகளை இடமாற்றினால் உள்ளீடும் வெளியீடும் மாறும். வளைவரை «y=x» கோட்டில் எதிரொளிக்கும். டேன்ஜென்ட் விலக்கப்பட்ட முனைக் கோணங்களை நெருங்கும். அவற்றை அடையாது."),
+    (r"For «\arcsin(\sin(5\pi/6))», first find the sine value «1/2». The angle with this sine in the required branch is «\pi/6».",
+     r"«\arcsin(\sin(5\pi/6))»-க்கு முதலில் சைன் மதிப்பு «1/2»-ஐக் காண்க. குறிப்பிட்ட கிளையில் இதே சைன் மதிப்பைக் கொண்ட கோணம் «\pi/6»."),
+    (r"The symbol «\sin^{-1}x» asks for an angle here. The reciprocal of sine is «\csc x». Direct cancellation «\arcsin(\sin x)=x» requires x inside the principal interval.",
+     r"இங்கு «\sin^{-1}x» என்பது கோணத்தைக் கேட்கிறது. சைனின் தலைகீழி «\csc x». «\arcsin(\sin x)=x» என நேரடியாகக் கூற x முதன்மை இடைவெளிக்குள் இருக்க வேண்டும்."),
+    scene="inverse",
+)
+
+RECIPROCAL = lesson(
+    4, "reciprocal-trig-inverses", "4.6 4.7 4.8", "4.4",
+    ("Inverse cosecant, secant and cotangent", "நேர்மாறு கொசீகன்ட், சீகன்ட், கோடேன்ஜென்ட்"),
+    ("Reciprocal trigonometric functions need their own principal intervals. For secant and cosecant, no input between −1 and 1 is allowed in the inverse, because their magnitudes are always at least 1.",
+     "தலைகீழி முக்கோணவியல் சார்புகளுக்குத் தனித்த முதன்மை இடைவெளிகள் தேவை. சீகன்ட், கொசீகன்ட் தனிமதிப்புகள் குறைந்தபட்சம் 1. எனவே அவற்றின் நேர்மாற்றுக்கு −1, 1 இடையிலுள்ள உள்ளீடுகள் இயலாது."),
+    [r"\csc^{-1}x=\arcsin(1/x),\quad |x|\ge1",
+     r"\sec^{-1}x=\arccos(1/x),\quad |x|\ge1",
+     r"\cot^{-1}x\in(0,\pi),\quad x\in\mathbb R"],
+    (r"Taking the reciprocal first converts the first two equations to ordinary sine or cosine equations on their principal intervals. This excludes 0 as an output for inverse cosecant and «\pi/2» for inverse secant. Cotangent decreases across «(0,\pi)», through zero at «\pi/2», and covers all real inputs.",
+     r"முதலில் தலைகீழி எடுத்தால் முதல் இரு சமன்பாடுகளும் முதன்மை இடைவெளியிலுள்ள சைன் அல்லது கொசைன் சமன்பாடுகளாகும். நேர்மாறு கொசீகன்ட்டின் வெளியீட்டில் 0-உம் நேர்மாறு சீகன்ட்டின் வெளியீட்டில் «\pi/2»-உம் விலகுகின்றன. «(0,\pi)»-இல் கோடேன்ஜென்ட் குறைந்து «\pi/2»-இல் பூச்சியமாகிறது. அதன் மதிப்புகள் எல்லா மெய்யெண்களையும் அடையும்."),
+    (r"For «\sec^{-1}(-2)», find the angle in «[0,\pi]» with cosine «-1/2». It is «2\pi/3».",
+     r"«\sec^{-1}(-2)»-க்கு கொசைன் «-1/2» ஆக உள்ள «[0,\pi]» இடைவெளிக் கோணத்தைக் காண்க. அது «2\pi/3»."),
+    (r"A negative cotangent puts its principal angle in the second quadrant, so «\arctan(1/x)» is not directly interchangeable with «\cot^{-1}x» for negative x.",
+     r"குறை கோடேன்ஜென்ட்டின் முதன்மைக் கோணம் இரண்டாம் காற்பகுதியில் அமையும். எனவே குறை x-க்கு «\arctan(1/x)»-ஐ «\cot^{-1}x» உடன் நேரடியாக மாற்ற முடியாது."),
+)
+
+IDENTITIES = lesson(
+    4, "inverse-trig-identities", "4.10", "4.5",
+    ("Check ranges before simplifying inverse identities", "நேர்மாற்று முற்றொருமைகளைச் சுருக்கும் முன் வீச்சகத்தைச் சரிபார்த்தல்"),
+    ("An ordinary trigonometric identity can identify the sine or tangent of an angle. A branch check is what identifies the angle itself.",
+     "சாதாரண முக்கோணவியல் முற்றொருமை ஒரு கோணத்தின் சைன் அல்லது டேன்ஜென்ட்டைக் காட்டும். எந்தக் கோணம் என்பதை முதன்மை இடைவெளி உறுதிசெய்யும்."),
+    [r"\arcsin x+\arccos x=\pi/2,\quad |x|\le1",
+     r"\tan(A+B)=\dfrac{\tan A+\tan B}{1-\tan A\tan B}"],
+    (r"If «A=\arcsin x», then «\cos(\pi/2-A)=x» and «\pi/2-A» lies in the arccosine interval. For tangent sums, the angle formula alone identifies a class modulo «\pi». Recover the correct representative from the sign and size of the sum.",
+     r"«A=\arcsin x» எனில் «\cos(\pi/2-A)=x». மேலும் «\pi/2-A» நேர்மாறு கொசைனின் இடைவெளியில் உள்ளது. டேன்ஜென்ட் கூட்டல் சூத்திரம் «\pi»-ன் மடங்கு வேறுபாட்டுடன் கோணங்களைக் காட்டும். கூட்டலின் குறியையும் அளவையும் கொண்டு உரிய கோணத்தைக் கண்டறிக."),
+    (r"Take «A=B=\arctan 2». Each angle exceeds «\pi/4», so their sum lies in «(\pi/2,\pi)». Its tangent is «-4/3», so the sum is «\pi+\arctan(-4/3)».",
+     r"«A=B=\arctan 2» என்க. ஒவ்வொரு கோணமும் «\pi/4»-ஐவிடப் பெரியது. கூடுதல் «(\pi/2,\pi)»-இல் அமையும். அதன் டேன்ஜென்ட் «-4/3». எனவே கூடுதல் «\pi+\arctan(-4/3)»."),
+    (r"If the tangent addition denominator is zero, do not evaluate a quotient. Check the angle directly, for example «\arctan 1+\arctan 1=\pi/2».",
+     r"டேன்ஜென்ட் கூட்டல் சூத்திரத்தின் பகுதி பூச்சியமெனில் வகுக்க வேண்டாம். «\arctan 1+\arctan 1=\pi/2» போல் கோணத்தை நேரடியாகக் காண்க."),
+)
+
+INTERSECTIONS = lesson(
+    3, "polynomial-intersections", "3.5", "3.2",
+    ("Count intersections using a polynomial", "பல்லுறுப்புக்கோவையால் வெட்டுப்புள்ளிகளை எண்ணுதல்"),
+    ("A point where a line meets a circle has to satisfy both equations. Substitution turns this geometric question into a root-count question.",
+     "கோடும் வட்டமும் சந்திக்கும் புள்ளி இரு சமன்பாடுகளையும் நிறைவு செய்ய வேண்டும். பதிலீடு வடிவியல் கேள்வியை மூலங்களை எண்ணும் கேள்வியாக மாற்றுகிறது."),
+    [r"x^2+y^2=r^2,\quad y=mx+b",
+     r"(1+m^2)x^2+2mbx+b^2-r^2=0"],
+    ("Since the leading coefficient is positive, there are at most two real x values, each giving one y. A repeated root gives one point of tangency. For a vertical line, substitute its constant x and solve a quadratic in y instead.",
+     "தலைமைக் கெழு மிகை என்பதால் அதிகபட்சம் இரு மெய் x மதிப்புகள் கிடைக்கும். ஒவ்வொன்றுக்கும் ஓர் y உண்டு. மீளும் மூலம் ஒரு தொடுபுள்ளியைத் தருகிறது. செங்குத்துக் கோட்டிற்கு மாறாத x-ஐப் பதிலிட்டு y-க்கான இருபடியைத் தீர்க்கவும்."),
+    ("For a circle of radius 2 and horizontal line «y=1», solving «x^2=3» gives two intersections. Raising the line to «y=2» makes both roots coalesce at zero.",
+     "ஆரம் 2 கொண்ட வட்டத்திற்கும் «y=1» கிடைக்கோட்டிற்கும் «x^2=3» இரு வெட்டுப்புள்ளிகளைத் தரும். கோட்டை «y=2» வரை உயர்த்தும்போது இரு மூலங்களும் பூச்சியத்தில் ஒன்றாகின்றன."),
+    ("Non-real roots of the substituted equation do not give real points in the plane.",
+     "பதிலிட்ட சமன்பாட்டின் மெய்யல்லாத மூலங்கள் தளத்தில் மெய் புள்ளிகளைத் தருவதில்லை."),
+)
+
+LESSONS = [DETERMINANT, ROTATION, ROOTS, VIETA, INTERSECTIONS, METHODS, ARCSINE, RECIPROCAL, IDENTITIES]
+
+ITEMS = [
+    item(DETERMINANT, "signed-area", "foundation",
+         ("A planar transformation has determinant «-5». A triangle of area 3 is transformed. What is the image area?",
+          "ஒரு தள உருமாற்றத்தின் அணிக்கோவை «-5». பரப்பளவு 3 கொண்ட முக்கோணம் உருமாற்றப்படுகிறது. உருவத்தின் பரப்பளவு என்ன?"),
+         ("Use the determinant's magnitude to measure area.", "பரப்பளவை அளக்க அணிக்கோவையின் தனிமதிப்பைப் பயன்படுத்துக."),
+         (r"Every triangle has half the area of its corresponding parallelogram. Both scale by «|-5|=5», so the area becomes «5\cdot3=15».",
+          r"முக்கோணப் பரப்பு அதற்குரிய இணைகரத்தின் பரப்பில் பாதி. இரண்டும் «|-5|=5» மடங்காகும். எனவே பரப்பளவு «5\cdot3=15»."),
+         3, [
+             ("-15", "This uses the signed factor. A geometric area is nonnegative.", "இது குறியுடனான காரணியைப் பயன்படுத்தியது. வடிவியல் பரப்பளவு குறையாகாது."),
+             (r"\dfrac35", "Dividing by 5 reverses the direction of the requested area scaling.", "5-ஆல் வகுத்தால் கேட்ட அளவு மாற்றத்தின் நேர்மாறு கிடைக்கும்."),
+             ("15", "The magnitude 5 multiplies the starting area 3.", "தனிமதிப்பு 5, தொடக்கப் பரப்பு 3-ஐப் பெருக்குகிறது."),
+             ("5", "This is the area scale, not the transformed area.", "இது பரப்பு மாறும் காரணி. உருமாறிய பரப்பளவு அன்று."),
+         ]),
+    item(DETERMINANT, "collinear-columns", "standard",
+         ("The columns of a planar transformation are «(2,-1)» and «(-6,3)». What is its determinant?",
+          "ஒரு தள உருமாற்றத்தின் நிரல்கள் «(2,-1)», «(-6,3)». அதன் அணிக்கோவை என்ன?"),
+         ("Check whether one column is a multiple of the other.", "ஒரு நிரல் மற்றதன் மடங்கா எனச் சரிபார்க்கவும்."),
+         ("The second column is minus three times the first. The transformed square has zero height relative to its first side, so the determinant is zero.",
+          "இரண்டாம் நிரல் முதல் நிரலின் குறை மூன்று மடங்கு. முதல் பக்கத்தைப் பொறுத்த உயரம் பூச்சியம். எனவே அணிக்கோவை பூச்சியம்."),
+         1, [
+             ("0", "Linearly dependent columns give determinant zero.", "நேரியல் சார்புடைய நிரல்களுக்கு அணிக்கோவை பூச்சியம்."),
+             ("-3", "This is the ratio between columns and does not give the signed area.", "இது நிரல்களின் விகிதம். குறியுடனான பரப்பளவு அன்று."),
+             ("6", "The diagonal product is 6. The other product is also 6 and must be subtracted.", "ஒரு மூலைவிட்டப் பெருக்கல் 6. மற்றதும் 6. அதைக் கழிக்க வேண்டும்."),
+             ("12", "Adding the two diagonal products does not compute a two-by-two determinant.", "மூலைவிட்டப் பெருக்கல்களைக் கூட்டுவது இரண்டாம் வரிசை அணிக்கோவையைத் தராது."),
+         ]),
+    item(DETERMINANT, "swap-columns", "challenge",
+         ("An invertible planar matrix has determinant 4. Its columns are swapped and the resulting first column is doubled. What is the new determinant?",
+          "ஒரு நேர்மாறுள்ள தள அணியின் அணிக்கோவை 4. நிரல்கள் இடமாற்றப்பட்டு, புதிய முதல் நிரல் இரட்டிக்கப்படுகிறது. புதிய அணிக்கோவை என்ன?"),
+         ("Track how each column operation affects the sign or scale.", "ஒவ்வொரு நிரல் செயலும் குறியையும் அளவையும் எவ்வாறு மாற்றுகிறது எனக் காண்க."),
+         ("The swap changes 4 to «-4». Doubling one column multiplies the determinant by 2, giving «-8».",
+          "இடமாற்றம் 4-ஐ «-4» ஆக்குகிறது. ஒரு நிரலை இரட்டித்தால் அணிக்கோவையும் இரட்டிக்கும். விடை «-8»."),
+         4, [
+             ("-4", "This accounts for the swap but omits the doubling.", "இடமாற்றம் மட்டும் கணக்கிடப்பட்டுள்ளது. இரட்டித்தல் விடுபட்டுள்ளது."),
+             ("8", "The scale is right. The swap reverses orientation.", "அளவு சரி. இடமாற்றம் திசையமைப்பை மாற்றுகிறது."),
+             ("-16", "Doubling both columns would multiply the determinant by 4. Only one was doubled.", "இரு நிரல்களையும் இரட்டித்தால் அணிக்கோவை 4 மடங்காகும். இங்கு ஒரு நிரல் மட்டுமே இரட்டிக்கப்பட்டது."),
+             ("-8", "The successive determinant factors are −1 and 2.", "அடுத்தடுத்த அணிக்கோவைக் காரணிகள் −1 மற்றும் 2."),
+         ]),
+    item(ROTATION, "quarter-turn", "foundation",
+         ("Which point represents «i(3-2i)»?", "«i(3-2i)»-ஐ எந்தப் புள்ளி குறிக்கிறது?"),
+         ("Use «i^2=-1» to simplify.", "சுருக்க «i^2=-1»-ஐப் பயன்படுத்துக."),
+         ("Distribute to get «3i-2i^2=2+3i». The coordinates are «(2,3)».",
+          "பெருக்கலைப் பிரித்தால் «3i-2i^2=2+3i». ஆயத்தொலைகள் «(2,3)»."),
+         2, [
+             ("(-2,3)", "Swapping the coordinates alone misses the sign of the squared unit.", "ஆயத்தொலைகளை மட்டும் மாற்றினால் கற்பனை அலகின் வர்க்கக் குறி விடுபடும்."),
+             ("(2,3)", "The quarter-turn maps (x,y) to (−y,x).", "கால் சுற்றில் (x,y) என்பது (−y,x) ஆகும்."),
+             ("(-2,-3)", "This is the clockwise quarter-turn, from multiplication by −i.", "இது −i-ஆல் பெருக்கும்போது வரும் கடிகாரத் திசைக் கால் சுற்று."),
+             ("(3,2)", "This is conjugation, which reflects across the real axis.", "இது மெய் அச்சில் எதிரொளிக்கும் இணை எண்."),
+         ]),
+    item(ROOTS, "touch-or-cross", "standard",
+         ("At which real root does «(x-4)^2(x+2)^3» cross the horizontal axis?",
+          "«(x-4)^2(x+2)^3» எந்த மெய் மூலத்தில் கிடை அச்சைக் கடக்கும்?"),
+         ("Look at the parity of each exponent.", "ஒவ்வொரு அடுக்கும் ஒற்றையா இரட்டையா எனப் பார்க்கவும்."),
+         ("The exponent at «-2» is three, so «(x+2)^3» changes sign there. At 4 the exponent is two, so the graph touches without crossing.",
+          "«-2»-இல் அடுக்கு மூன்று. அங்கு «(x+2)^3» குறி மாறுகிறது. 4-இல் அடுக்கு இரண்டு. எனவே வளைவரை அச்சைத் தொட்டுக் கடக்காது."),
+         4, [
+             ("4", "The factor at 4 is squared, so it preserves its sign.", "4-க்கான காரணி வர்க்கமாக இருப்பதால் குறி மாறாது."),
+             ("2", "Substituting positive 2 makes neither factor vanish.", "மிகை 2-ஐப் பதிலிட்டால் எந்தக் காரணியும் பூச்சியமாகாது."),
+             ("-4", "The root of x−4 is positive 4.", "x−4-ன் மூலம் மிகை 4."),
+             ("-2", "The factor of odd multiplicity changes sign at −2.", "ஒற்றை மடங்குள்ள காரணி −2-இல் குறி மாறுகிறது."),
+         ]),
+    item(ARCSINE, "folded-angle", "standard",
+         (r"What is «\arcsin(\sin(7\pi/6))»?", r"«\arcsin(\sin(7\pi/6))»-ன் மதிப்பு என்ன?"),
+         ("Find the signed sine first, then choose the angle in the principal interval.",
+          "முதலில் குறியுடனான சைன் மதிப்பைக் காண்க. பின்னர் முதன்மை இடைவெளியிலுள்ள கோணத்தைத் தேர்ந்தெடுக்கவும்."),
+         (r"The input sine is «-1/2». The angle with that sine in «[-\pi/2,\pi/2]» is «-\pi/6».",
+          r"உள்ளீட்டுச் சைன் «-1/2». «[-\pi/2,\pi/2]»-இல் அந்தச் சைன் கொண்ட கோணம் «-\pi/6»."),
+         2, [
+             (r"\dfrac{7\pi}{6}", "The original angle is outside the principal interval.", "தொடக்கக் கோணம் முதன்மை இடைவெளிக்கு வெளியே உள்ளது."),
+             (r"-\dfrac{\pi}{6}", "It has sine −1/2 and is inside the required interval.", "இதன் சைன் −1/2. உரிய இடைவெளிக்குள் உள்ளது."),
+             (r"\dfrac{\pi}{6}", "This angle has positive sine.", "இக்கோணத்தின் சைன் மிகை."),
+             (r"-\dfrac{5\pi}{6}", "Its sine is −1/2 but its angle lies outside the required interval.", "இதன் சைன் −1/2 என்றாலும் கோணம் உரிய இடைவெளிக்கு வெளியே உள்ளது."),
+         ]),
+]

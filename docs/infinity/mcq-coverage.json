@@ -1,0 +1,5851 @@
+{
+  "edition": 2025,
+  "sourceAudit": "development/g12/audit_sources.py",
+  "rights": "Existing reader records reused. No new textbook transcription introduced.",
+  "textbookCanonicalCount": 250,
+  "textbookLanguageCount": 500,
+  "textbookScoredInReview": 221,
+  "textbookHeldFromScoring": 29,
+  "originalCount": 44,
+  "originalOptionCount": 176,
+  "chapterPracticeCount": 12,
+  "objectiveExerciseKeyPdf": {
+    "1.8": {
+      "en": 291,
+      "ta": 319
+    },
+    "2.9": {
+      "en": 292,
+      "ta": 320
+    },
+    "3.7": {
+      "en": 293,
+      "ta": 321
+    },
+    "4.6": {
+      "en": 295,
+      "ta": 323
+    },
+    "5.6": {
+      "en": 297,
+      "ta": 325
+    },
+    "6.10": {
+      "en": 299,
+      "ta": 327
+    },
+    "7.10": {
+      "en": 260,
+      "ta": 277
+    },
+    "8.8": {
+      "en": 261,
+      "ta": 278
+    },
+    "9.10": {
+      "en": 262,
+      "ta": 278
+    },
+    "10.9": {
+      "en": 263,
+      "ta": 280
+    },
+    "11.6": {
+      "en": 266,
+      "ta": 282
+    },
+    "12.3": {
+      "en": 268,
+      "ta": 284
+    }
+  },
+  "routes": {
+    "grade12": "/site/g12-preview/",
+    "exercise": "ex-",
+    "question": "",
+    "originalPractice": "practice/",
+    "concept": "concept/"
+  },
+  "textbook": [
+    {
+      "id": "g12-ch1-ex1.8-q1",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 56,
+        "ta": 61
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q1-source-1",
+        "g12-ch1-ex1.8-q1-source-2",
+        "g12-ch1-ex1.8-q1-source-3",
+        "g12-ch1-ex1.8-q1-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q1",
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch1-ex1-8-euclid-2025.json"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q2",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 56,
+        "ta": 61
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q2-source-1",
+        "g12-ch1-ex1.8-q2-source-2",
+        "g12-ch1-ex1.8-q2-source-3",
+        "g12-ch1-ex1.8-q2-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q2",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q3",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 56,
+        "ta": 61
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q3-source-1",
+        "g12-ch1-ex1.8-q3-source-2",
+        "g12-ch1-ex1.8-q3-source-3",
+        "g12-ch1-ex1.8-q3-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q3",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q4",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 56,
+        "ta": 61
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q4-source-1",
+        "g12-ch1-ex1.8-q4-source-2",
+        "g12-ch1-ex1.8-q4-source-3",
+        "g12-ch1-ex1.8-q4-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q4",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q5",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 56,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q5-source-1",
+        "g12-ch1-ex1.8-q5-source-2",
+        "g12-ch1-ex1.8-q5-source-3",
+        "g12-ch1-ex1.8-q5-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q5",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q6",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 56,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q6-source-1",
+        "g12-ch1-ex1.8-q6-source-2",
+        "g12-ch1-ex1.8-q6-source-3",
+        "g12-ch1-ex1.8-q6-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q6",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q7",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 56,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q7-source-1",
+        "g12-ch1-ex1.8-q7-source-2",
+        "g12-ch1-ex1.8-q7-source-3",
+        "g12-ch1-ex1.8-q7-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q7",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q8",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 56,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q8-source-1",
+        "g12-ch1-ex1.8-q8-source-2",
+        "g12-ch1-ex1.8-q8-source-3",
+        "g12-ch1-ex1.8-q8-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q8",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q9",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 56,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q9-source-1",
+        "g12-ch1-ex1.8-q9-source-2",
+        "g12-ch1-ex1.8-q9-source-3",
+        "g12-ch1-ex1.8-q9-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q9",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q10",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 56,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q10-source-1",
+        "g12-ch1-ex1.8-q10-source-2",
+        "g12-ch1-ex1.8-q10-source-3",
+        "g12-ch1-ex1.8-q10-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q10",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q11",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 57,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q11-source-1",
+        "g12-ch1-ex1.8-q11-source-2",
+        "g12-ch1-ex1.8-q11-source-3",
+        "g12-ch1-ex1.8-q11-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q11",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q12",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 57,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q12-source-1",
+        "g12-ch1-ex1.8-q12-source-2",
+        "g12-ch1-ex1.8-q12-source-3",
+        "g12-ch1-ex1.8-q12-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q12",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q13",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 57,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q13-source-1",
+        "g12-ch1-ex1.8-q13-source-2",
+        "g12-ch1-ex1.8-q13-source-3",
+        "g12-ch1-ex1.8-q13-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q13",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q14",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 57,
+        "ta": 63
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q14-source-1",
+        "g12-ch1-ex1.8-q14-source-2",
+        "g12-ch1-ex1.8-q14-source-3",
+        "g12-ch1-ex1.8-q14-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q14",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q15",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 57,
+        "ta": 63
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q15-source-1",
+        "g12-ch1-ex1.8-q15-source-2",
+        "g12-ch1-ex1.8-q15-source-3",
+        "g12-ch1-ex1.8-q15-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q15",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q16",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 57,
+        "ta": 63
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q16-source-1",
+        "g12-ch1-ex1.8-q16-source-2",
+        "g12-ch1-ex1.8-q16-source-3",
+        "g12-ch1-ex1.8-q16-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q16",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q17",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 57,
+        "ta": 63
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q17-source-1",
+        "g12-ch1-ex1.8-q17-source-2",
+        "g12-ch1-ex1.8-q17-source-3",
+        "g12-ch1-ex1.8-q17-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q17",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q18",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 57,
+        "ta": 63
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q18-source-1",
+        "g12-ch1-ex1.8-q18-source-2",
+        "g12-ch1-ex1.8-q18-source-3",
+        "g12-ch1-ex1.8-q18-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q18",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q19",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 57,
+        "ta": 63
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q19-source-1",
+        "g12-ch1-ex1.8-q19-source-2",
+        "g12-ch1-ex1.8-q19-source-3",
+        "g12-ch1-ex1.8-q19-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q19",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q20",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 58,
+        "ta": 63
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q20-source-1",
+        "g12-ch1-ex1.8-q20-source-2",
+        "g12-ch1-ex1.8-q20-source-3",
+        "g12-ch1-ex1.8-q20-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q20",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q21",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 58,
+        "ta": 64
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q21-source-1",
+        "g12-ch1-ex1.8-q21-source-2",
+        "g12-ch1-ex1.8-q21-source-3",
+        "g12-ch1-ex1.8-q21-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q21",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q22",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 58,
+        "ta": 64
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q22-source-1",
+        "g12-ch1-ex1.8-q22-source-2",
+        "g12-ch1-ex1.8-q22-source-3",
+        "g12-ch1-ex1.8-q22-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q22",
+      "practiceDisposition": "no_unique_key"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q23",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 58,
+        "ta": 64
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q23-source-1",
+        "g12-ch1-ex1.8-q23-source-2",
+        "g12-ch1-ex1.8-q23-source-3",
+        "g12-ch1-ex1.8-q23-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q23",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q24",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 58,
+        "ta": 64
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q24-source-1",
+        "g12-ch1-ex1.8-q24-source-2",
+        "g12-ch1-ex1.8-q24-source-3",
+        "g12-ch1-ex1.8-q24-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q24",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch1-ex1.8-q25",
+      "chapter": 1,
+      "exercise": "1.8",
+      "sourcePdf": {
+        "en": 58,
+        "ta": 64
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch1-ex1.8-q25-source-1",
+        "g12-ch1-ex1.8-q25-source-2",
+        "g12-ch1-ex1.8-q25-source-3",
+        "g12-ch1-ex1.8-q25-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch1-ex1.8-q25",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q1",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 101,
+        "ta": 107
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q1-source-1",
+        "g12-ch2-ex2.9-q1-source-2",
+        "g12-ch2-ex2.9-q1-source-3",
+        "g12-ch2-ex2.9-q1-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q1",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q2",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 101,
+        "ta": 107
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q2-source-1",
+        "g12-ch2-ex2.9-q2-source-2",
+        "g12-ch2-ex2.9-q2-source-3",
+        "g12-ch2-ex2.9-q2-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q2",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q3",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 101,
+        "ta": 107
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q3-source-1",
+        "g12-ch2-ex2.9-q3-source-2",
+        "g12-ch2-ex2.9-q3-source-3",
+        "g12-ch2-ex2.9-q3-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q3",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q4",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 101,
+        "ta": 107
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q4-source-1",
+        "g12-ch2-ex2.9-q4-source-2",
+        "g12-ch2-ex2.9-q4-source-3",
+        "g12-ch2-ex2.9-q4-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q4",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q5",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 101,
+        "ta": 107
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q5-source-1",
+        "g12-ch2-ex2.9-q5-source-2",
+        "g12-ch2-ex2.9-q5-source-3",
+        "g12-ch2-ex2.9-q5-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q5",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q6",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 101,
+        "ta": 107
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q6-source-1",
+        "g12-ch2-ex2.9-q6-source-2",
+        "g12-ch2-ex2.9-q6-source-3",
+        "g12-ch2-ex2.9-q6-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q6",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q7",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 101,
+        "ta": 107
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q7-source-1",
+        "g12-ch2-ex2.9-q7-source-2",
+        "g12-ch2-ex2.9-q7-source-3",
+        "g12-ch2-ex2.9-q7-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q7",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q8",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 101,
+        "ta": 107
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q8-source-1",
+        "g12-ch2-ex2.9-q8-source-2",
+        "g12-ch2-ex2.9-q8-source-3",
+        "g12-ch2-ex2.9-q8-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q8",
+      "practiceDisposition": "language_specific_key"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q9",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 101,
+        "ta": 107
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q9-source-1",
+        "g12-ch2-ex2.9-q9-source-2",
+        "g12-ch2-ex2.9-q9-source-3",
+        "g12-ch2-ex2.9-q9-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q9",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q10",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 101,
+        "ta": 107
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q10-source-1",
+        "g12-ch2-ex2.9-q10-source-2",
+        "g12-ch2-ex2.9-q10-source-3",
+        "g12-ch2-ex2.9-q10-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q10",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q11",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 101,
+        "ta": 107
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q11-source-1",
+        "g12-ch2-ex2.9-q11-source-2",
+        "g12-ch2-ex2.9-q11-source-3",
+        "g12-ch2-ex2.9-q11-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q11",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q12",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 101,
+        "ta": 108
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q12-source-1",
+        "g12-ch2-ex2.9-q12-source-2",
+        "g12-ch2-ex2.9-q12-source-3",
+        "g12-ch2-ex2.9-q12-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q12",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q13",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 102,
+        "ta": 108
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q13-source-1",
+        "g12-ch2-ex2.9-q13-source-2",
+        "g12-ch2-ex2.9-q13-source-3",
+        "g12-ch2-ex2.9-q13-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q13",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q14",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 102,
+        "ta": 108
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q14-source-1",
+        "g12-ch2-ex2.9-q14-source-2",
+        "g12-ch2-ex2.9-q14-source-3",
+        "g12-ch2-ex2.9-q14-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q14",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q15",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 102,
+        "ta": 108
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q15-source-1",
+        "g12-ch2-ex2.9-q15-source-2",
+        "g12-ch2-ex2.9-q15-source-3",
+        "g12-ch2-ex2.9-q15-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q15",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q16",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 102,
+        "ta": 108
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q16-source-1",
+        "g12-ch2-ex2.9-q16-source-2",
+        "g12-ch2-ex2.9-q16-source-3",
+        "g12-ch2-ex2.9-q16-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q16",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q17",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 102,
+        "ta": 108
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q17-source-1",
+        "g12-ch2-ex2.9-q17-source-2",
+        "g12-ch2-ex2.9-q17-source-3",
+        "g12-ch2-ex2.9-q17-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q17",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q18",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 102,
+        "ta": 108
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q18-source-1",
+        "g12-ch2-ex2.9-q18-source-2",
+        "g12-ch2-ex2.9-q18-source-3",
+        "g12-ch2-ex2.9-q18-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q18",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q19",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 102,
+        "ta": 108
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q19-source-1",
+        "g12-ch2-ex2.9-q19-source-2",
+        "g12-ch2-ex2.9-q19-source-3",
+        "g12-ch2-ex2.9-q19-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q19",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q20",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 102,
+        "ta": 108
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q20-source-1",
+        "g12-ch2-ex2.9-q20-source-2",
+        "g12-ch2-ex2.9-q20-source-3",
+        "g12-ch2-ex2.9-q20-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q20",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q21",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 102,
+        "ta": 108
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q21-source-1",
+        "g12-ch2-ex2.9-q21-source-2",
+        "g12-ch2-ex2.9-q21-source-3",
+        "g12-ch2-ex2.9-q21-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q21",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q22",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 102,
+        "ta": 108
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q22-source-1",
+        "g12-ch2-ex2.9-q22-source-2",
+        "g12-ch2-ex2.9-q22-source-3",
+        "g12-ch2-ex2.9-q22-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q22",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q23",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 102,
+        "ta": 108
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q23-source-1",
+        "g12-ch2-ex2.9-q23-source-2",
+        "g12-ch2-ex2.9-q23-source-3",
+        "g12-ch2-ex2.9-q23-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q23",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q24",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 102,
+        "ta": 109
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q24-source-1",
+        "g12-ch2-ex2.9-q24-source-2",
+        "g12-ch2-ex2.9-q24-source-3",
+        "g12-ch2-ex2.9-q24-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q24",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch2-ex2.9-q25",
+      "chapter": 2,
+      "exercise": "2.9",
+      "sourcePdf": {
+        "en": 103,
+        "ta": 109
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch2-ex2.9-q25-source-1",
+        "g12-ch2-ex2.9-q25-source-2",
+        "g12-ch2-ex2.9-q25-source-3",
+        "g12-ch2-ex2.9-q25-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch2-ex2.9-q25",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch3-ex3.7-q1",
+      "chapter": 3,
+      "exercise": "3.7",
+      "sourcePdf": {
+        "en": 135,
+        "ta": 147
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch3-ex3.7-q1-source-1",
+        "g12-ch3-ex3.7-q1-source-2",
+        "g12-ch3-ex3.7-q1-source-3",
+        "g12-ch3-ex3.7-q1-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch3-ex3.7-q1",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch3-ex3.7-q2",
+      "chapter": 3,
+      "exercise": "3.7",
+      "sourcePdf": {
+        "en": 135,
+        "ta": 147
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch3-ex3.7-q2-source-1",
+        "g12-ch3-ex3.7-q2-source-2",
+        "g12-ch3-ex3.7-q2-source-3",
+        "g12-ch3-ex3.7-q2-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch3-ex3.7-q2",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch3-ex3.7-q3",
+      "chapter": 3,
+      "exercise": "3.7",
+      "sourcePdf": {
+        "en": 135,
+        "ta": 147
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch3-ex3.7-q3-source-1",
+        "g12-ch3-ex3.7-q3-source-2",
+        "g12-ch3-ex3.7-q3-source-3",
+        "g12-ch3-ex3.7-q3-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch3-ex3.7-q3",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch3-ex3.7-q4",
+      "chapter": 3,
+      "exercise": "3.7",
+      "sourcePdf": {
+        "en": 135,
+        "ta": 148
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch3-ex3.7-q4-source-1",
+        "g12-ch3-ex3.7-q4-source-2",
+        "g12-ch3-ex3.7-q4-source-3",
+        "g12-ch3-ex3.7-q4-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch3-ex3.7-q4",
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch3-ex3-7-2025.json"
+    },
+    {
+      "id": "g12-ch3-ex3.7-q5",
+      "chapter": 3,
+      "exercise": "3.7",
+      "sourcePdf": {
+        "en": 135,
+        "ta": 148
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch3-ex3.7-q5-source-1",
+        "g12-ch3-ex3.7-q5-source-2",
+        "g12-ch3-ex3.7-q5-source-3",
+        "g12-ch3-ex3.7-q5-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch3-ex3.7-q5",
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch3-ex3-7-2025.json"
+    },
+    {
+      "id": "g12-ch3-ex3.7-q6",
+      "chapter": 3,
+      "exercise": "3.7",
+      "sourcePdf": {
+        "en": 136,
+        "ta": 148
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch3-ex3.7-q6-source-1",
+        "g12-ch3-ex3.7-q6-source-2",
+        "g12-ch3-ex3.7-q6-source-3",
+        "g12-ch3-ex3.7-q6-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch3-ex3.7-q6",
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch3-ex3-7-2025.json"
+    },
+    {
+      "id": "g12-ch3-ex3.7-q7",
+      "chapter": 3,
+      "exercise": "3.7",
+      "sourcePdf": {
+        "en": 136,
+        "ta": 148
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch3-ex3.7-q7-source-1",
+        "g12-ch3-ex3.7-q7-source-2",
+        "g12-ch3-ex3.7-q7-source-3",
+        "g12-ch3-ex3.7-q7-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch3-ex3.7-q7",
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch3-ex3-7-2025.json"
+    },
+    {
+      "id": "g12-ch3-ex3.7-q8",
+      "chapter": 3,
+      "exercise": "3.7",
+      "sourcePdf": {
+        "en": 136,
+        "ta": 148
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch3-ex3.7-q8-source-1",
+        "g12-ch3-ex3.7-q8-source-2",
+        "g12-ch3-ex3.7-q8-source-3",
+        "g12-ch3-ex3.7-q8-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch3-ex3.7-q8",
+      "practiceDisposition": "no_unique_key"
+    },
+    {
+      "id": "g12-ch3-ex3.7-q9",
+      "chapter": 3,
+      "exercise": "3.7",
+      "sourcePdf": {
+        "en": 136,
+        "ta": 148
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch3-ex3.7-q9-source-1",
+        "g12-ch3-ex3.7-q9-source-2",
+        "g12-ch3-ex3.7-q9-source-3",
+        "g12-ch3-ex3.7-q9-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch3-ex3.7-q9",
+      "practiceDisposition": "language_specific_key"
+    },
+    {
+      "id": "g12-ch3-ex3.7-q10",
+      "chapter": 3,
+      "exercise": "3.7",
+      "sourcePdf": {
+        "en": 136,
+        "ta": 148
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch3-ex3.7-q10-source-1",
+        "g12-ch3-ex3.7-q10-source-2",
+        "g12-ch3-ex3.7-q10-source-3",
+        "g12-ch3-ex3.7-q10-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch3-ex3.7-q10",
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch3-ex3-7-2025.json"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q1",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 174,
+        "ta": 192
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q1-source-1",
+        "g12-ch4-ex4.6-q1-source-2",
+        "g12-ch4-ex4.6-q1-source-3",
+        "g12-ch4-ex4.6-q1-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q1",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q2",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 174,
+        "ta": 192
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q2-source-1",
+        "g12-ch4-ex4.6-q2-source-2",
+        "g12-ch4-ex4.6-q2-source-3",
+        "g12-ch4-ex4.6-q2-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q2",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q3",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 175,
+        "ta": 192
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q3-source-1",
+        "g12-ch4-ex4.6-q3-source-2",
+        "g12-ch4-ex4.6-q3-source-3",
+        "g12-ch4-ex4.6-q3-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q3",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q4",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 175,
+        "ta": 192
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q4-source-1",
+        "g12-ch4-ex4.6-q4-source-2",
+        "g12-ch4-ex4.6-q4-source-3",
+        "g12-ch4-ex4.6-q4-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q4",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q5",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 175,
+        "ta": 192
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q5-source-1",
+        "g12-ch4-ex4.6-q5-source-2",
+        "g12-ch4-ex4.6-q5-source-3",
+        "g12-ch4-ex4.6-q5-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q5",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q6",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 175,
+        "ta": 192
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q6-source-1",
+        "g12-ch4-ex4.6-q6-source-2",
+        "g12-ch4-ex4.6-q6-source-3",
+        "g12-ch4-ex4.6-q6-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q6",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q7",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 175,
+        "ta": 192
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q7-source-1",
+        "g12-ch4-ex4.6-q7-source-2",
+        "g12-ch4-ex4.6-q7-source-3",
+        "g12-ch4-ex4.6-q7-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q7",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q8",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 175,
+        "ta": 192
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q8-source-1",
+        "g12-ch4-ex4.6-q8-source-2",
+        "g12-ch4-ex4.6-q8-source-3",
+        "g12-ch4-ex4.6-q8-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q8",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q9",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 175,
+        "ta": 193
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q9-source-1",
+        "g12-ch4-ex4.6-q9-source-2",
+        "g12-ch4-ex4.6-q9-source-3",
+        "g12-ch4-ex4.6-q9-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q9",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q10",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 175,
+        "ta": 193
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q10-source-1",
+        "g12-ch4-ex4.6-q10-source-2",
+        "g12-ch4-ex4.6-q10-source-3",
+        "g12-ch4-ex4.6-q10-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q10",
+      "practiceDisposition": "no_unique_key"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q11",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 175,
+        "ta": 193
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q11-source-1",
+        "g12-ch4-ex4.6-q11-source-2",
+        "g12-ch4-ex4.6-q11-source-3",
+        "g12-ch4-ex4.6-q11-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q11",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q12",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 175,
+        "ta": 193
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q12-source-1",
+        "g12-ch4-ex4.6-q12-source-2",
+        "g12-ch4-ex4.6-q12-source-3",
+        "g12-ch4-ex4.6-q12-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q12",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q13",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 175,
+        "ta": 193
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q13-source-1",
+        "g12-ch4-ex4.6-q13-source-2",
+        "g12-ch4-ex4.6-q13-source-3",
+        "g12-ch4-ex4.6-q13-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q13",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q14",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 176,
+        "ta": 193
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q14-source-1",
+        "g12-ch4-ex4.6-q14-source-2",
+        "g12-ch4-ex4.6-q14-source-3",
+        "g12-ch4-ex4.6-q14-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q14",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q15",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 176,
+        "ta": 193
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q15-source-1",
+        "g12-ch4-ex4.6-q15-source-2",
+        "g12-ch4-ex4.6-q15-source-3",
+        "g12-ch4-ex4.6-q15-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q15",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q16",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 176,
+        "ta": 193
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q16-source-1",
+        "g12-ch4-ex4.6-q16-source-2",
+        "g12-ch4-ex4.6-q16-source-3",
+        "g12-ch4-ex4.6-q16-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q16",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q17",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 176,
+        "ta": 193
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q17-source-1",
+        "g12-ch4-ex4.6-q17-source-2",
+        "g12-ch4-ex4.6-q17-source-3",
+        "g12-ch4-ex4.6-q17-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q17",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q18",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 176,
+        "ta": 193
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q18-source-1",
+        "g12-ch4-ex4.6-q18-source-2",
+        "g12-ch4-ex4.6-q18-source-3",
+        "g12-ch4-ex4.6-q18-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q18",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q19",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 176,
+        "ta": 194
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q19-source-1",
+        "g12-ch4-ex4.6-q19-source-2",
+        "g12-ch4-ex4.6-q19-source-3",
+        "g12-ch4-ex4.6-q19-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q19",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch4-ex4.6-q20",
+      "chapter": 4,
+      "exercise": "4.6",
+      "sourcePdf": {
+        "en": 176,
+        "ta": 194
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch4-ex4.6-q20-source-1",
+        "g12-ch4-ex4.6-q20-source-2",
+        "g12-ch4-ex4.6-q20-source-3",
+        "g12-ch4-ex4.6-q20-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch4-ex4.6-q20",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q1",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 223,
+        "ta": 242
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q1-source-1",
+        "g12-ch5-ex5.6-q1-source-2",
+        "g12-ch5-ex5.6-q1-source-3",
+        "g12-ch5-ex5.6-q1-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q1",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q2",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 223,
+        "ta": 243
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q2-source-1",
+        "g12-ch5-ex5.6-q2-source-2",
+        "g12-ch5-ex5.6-q2-source-3",
+        "g12-ch5-ex5.6-q2-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q2",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q3",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 223,
+        "ta": 243
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q3-source-1",
+        "g12-ch5-ex5.6-q3-source-2",
+        "g12-ch5-ex5.6-q3-source-3",
+        "g12-ch5-ex5.6-q3-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q3",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q4",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 223,
+        "ta": 243
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q4-source-1",
+        "g12-ch5-ex5.6-q4-source-2",
+        "g12-ch5-ex5.6-q4-source-3",
+        "g12-ch5-ex5.6-q4-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q4",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q5",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 223,
+        "ta": 243
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q5-source-1",
+        "g12-ch5-ex5.6-q5-source-2",
+        "g12-ch5-ex5.6-q5-source-3",
+        "g12-ch5-ex5.6-q5-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q5",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q6",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 223,
+        "ta": 243
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q6-source-1",
+        "g12-ch5-ex5.6-q6-source-2",
+        "g12-ch5-ex5.6-q6-source-3",
+        "g12-ch5-ex5.6-q6-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q6",
+      "practiceDisposition": "no_unique_key"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q7",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 224,
+        "ta": 243
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q7-source-1",
+        "g12-ch5-ex5.6-q7-source-2",
+        "g12-ch5-ex5.6-q7-source-3",
+        "g12-ch5-ex5.6-q7-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q7",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q8",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 224,
+        "ta": 243
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q8-source-1",
+        "g12-ch5-ex5.6-q8-source-2",
+        "g12-ch5-ex5.6-q8-source-3",
+        "g12-ch5-ex5.6-q8-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q8",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q9",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 224,
+        "ta": 243
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q9-source-1",
+        "g12-ch5-ex5.6-q9-source-2",
+        "g12-ch5-ex5.6-q9-source-3",
+        "g12-ch5-ex5.6-q9-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q9",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q10",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 224,
+        "ta": 243
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q10-source-1",
+        "g12-ch5-ex5.6-q10-source-2",
+        "g12-ch5-ex5.6-q10-source-3",
+        "g12-ch5-ex5.6-q10-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q10",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q11",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 224,
+        "ta": 243
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q11-source-1",
+        "g12-ch5-ex5.6-q11-source-2",
+        "g12-ch5-ex5.6-q11-source-3",
+        "g12-ch5-ex5.6-q11-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q11",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q12",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 224,
+        "ta": 243
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q12-source-1",
+        "g12-ch5-ex5.6-q12-source-2",
+        "g12-ch5-ex5.6-q12-source-3",
+        "g12-ch5-ex5.6-q12-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q12",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q13",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 224,
+        "ta": 244
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q13-source-1",
+        "g12-ch5-ex5.6-q13-source-2",
+        "g12-ch5-ex5.6-q13-source-3",
+        "g12-ch5-ex5.6-q13-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q13",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q14",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 224,
+        "ta": 244
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q14-source-1",
+        "g12-ch5-ex5.6-q14-source-2",
+        "g12-ch5-ex5.6-q14-source-3",
+        "g12-ch5-ex5.6-q14-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q14",
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch5-ex5-6-2025.json"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q15",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 224,
+        "ta": 244
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q15-source-1",
+        "g12-ch5-ex5.6-q15-source-2",
+        "g12-ch5-ex5.6-q15-source-3",
+        "g12-ch5-ex5.6-q15-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q15",
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch5-ex5-6-2025.json"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q16",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 225,
+        "ta": 244
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q16-source-1",
+        "g12-ch5-ex5.6-q16-source-2",
+        "g12-ch5-ex5.6-q16-source-3",
+        "g12-ch5-ex5.6-q16-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q16",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q17",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 225,
+        "ta": 244
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q17-source-1",
+        "g12-ch5-ex5.6-q17-source-2",
+        "g12-ch5-ex5.6-q17-source-3",
+        "g12-ch5-ex5.6-q17-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q17",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q18",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 225,
+        "ta": 244
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q18-source-1",
+        "g12-ch5-ex5.6-q18-source-2",
+        "g12-ch5-ex5.6-q18-source-3",
+        "g12-ch5-ex5.6-q18-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q18",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q19",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 225,
+        "ta": 244
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q19-source-1",
+        "g12-ch5-ex5.6-q19-source-2",
+        "g12-ch5-ex5.6-q19-source-3",
+        "g12-ch5-ex5.6-q19-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q19",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q20",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 225,
+        "ta": 245
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q20-source-1",
+        "g12-ch5-ex5.6-q20-source-2",
+        "g12-ch5-ex5.6-q20-source-3",
+        "g12-ch5-ex5.6-q20-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q20",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q21",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 225,
+        "ta": 245
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q21-source-1",
+        "g12-ch5-ex5.6-q21-source-2",
+        "g12-ch5-ex5.6-q21-source-3",
+        "g12-ch5-ex5.6-q21-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q21",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q22",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 225,
+        "ta": 245
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q22-source-1",
+        "g12-ch5-ex5.6-q22-source-2",
+        "g12-ch5-ex5.6-q22-source-3",
+        "g12-ch5-ex5.6-q22-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q22",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q23",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 225,
+        "ta": 245
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q23-source-1",
+        "g12-ch5-ex5.6-q23-source-2",
+        "g12-ch5-ex5.6-q23-source-3",
+        "g12-ch5-ex5.6-q23-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q23",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q24",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 225,
+        "ta": 245
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q24-source-1",
+        "g12-ch5-ex5.6-q24-source-2",
+        "g12-ch5-ex5.6-q24-source-3",
+        "g12-ch5-ex5.6-q24-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q24",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch5-ex5.6-q25",
+      "chapter": 5,
+      "exercise": "5.6",
+      "sourcePdf": {
+        "en": 225,
+        "ta": 245
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch5-ex5.6-q25-source-1",
+        "g12-ch5-ex5.6-q25-source-2",
+        "g12-ch5-ex5.6-q25-source-3",
+        "g12-ch5-ex5.6-q25-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch5-ex5.6-q25",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q1",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 284,
+        "ta": 311
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q1-source-1",
+        "g12-ch6-ex6.10-q1-source-2",
+        "g12-ch6-ex6.10-q1-source-3",
+        "g12-ch6-ex6.10-q1-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q1",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q2",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 284,
+        "ta": 311
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q2-source-1",
+        "g12-ch6-ex6.10-q2-source-2",
+        "g12-ch6-ex6.10-q2-source-3",
+        "g12-ch6-ex6.10-q2-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q2",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q3",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 284,
+        "ta": 311
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q3-source-1",
+        "g12-ch6-ex6.10-q3-source-2",
+        "g12-ch6-ex6.10-q3-source-3",
+        "g12-ch6-ex6.10-q3-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q3",
+      "practiceDisposition": "no_unique_key"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q4",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 284,
+        "ta": 311
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q4-source-1",
+        "g12-ch6-ex6.10-q4-source-2",
+        "g12-ch6-ex6.10-q4-source-3",
+        "g12-ch6-ex6.10-q4-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q4",
+      "practiceDisposition": "no_unique_key"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q5",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 284,
+        "ta": 311
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q5-source-1",
+        "g12-ch6-ex6.10-q5-source-2",
+        "g12-ch6-ex6.10-q5-source-3",
+        "g12-ch6-ex6.10-q5-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q5",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q6",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 284,
+        "ta": 312
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q6-source-1",
+        "g12-ch6-ex6.10-q6-source-2",
+        "g12-ch6-ex6.10-q6-source-3",
+        "g12-ch6-ex6.10-q6-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q6",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q7",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 285,
+        "ta": 312
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q7-source-1",
+        "g12-ch6-ex6.10-q7-source-2",
+        "g12-ch6-ex6.10-q7-source-3",
+        "g12-ch6-ex6.10-q7-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q7",
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch6-ex6-10-2025.json"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q8",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 285,
+        "ta": 312
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q8-source-1",
+        "g12-ch6-ex6.10-q8-source-2",
+        "g12-ch6-ex6.10-q8-source-3",
+        "g12-ch6-ex6.10-q8-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q8",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q9",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 285,
+        "ta": 312
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q9-source-1",
+        "g12-ch6-ex6.10-q9-source-2",
+        "g12-ch6-ex6.10-q9-source-3",
+        "g12-ch6-ex6.10-q9-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q9",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q10",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 285,
+        "ta": 312
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q10-source-1",
+        "g12-ch6-ex6.10-q10-source-2",
+        "g12-ch6-ex6.10-q10-source-3",
+        "g12-ch6-ex6.10-q10-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q10",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q11",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 285,
+        "ta": 312
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q11-source-1",
+        "g12-ch6-ex6.10-q11-source-2",
+        "g12-ch6-ex6.10-q11-source-3",
+        "g12-ch6-ex6.10-q11-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q11",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q12",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 285,
+        "ta": 312
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q12-source-1",
+        "g12-ch6-ex6.10-q12-source-2",
+        "g12-ch6-ex6.10-q12-source-3",
+        "g12-ch6-ex6.10-q12-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q12",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q13",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 285,
+        "ta": 312
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q13-source-1",
+        "g12-ch6-ex6.10-q13-source-2",
+        "g12-ch6-ex6.10-q13-source-3",
+        "g12-ch6-ex6.10-q13-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q13",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q14",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 285,
+        "ta": 313
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q14-source-1",
+        "g12-ch6-ex6.10-q14-source-2",
+        "g12-ch6-ex6.10-q14-source-3",
+        "g12-ch6-ex6.10-q14-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q14",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q15",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 285,
+        "ta": 313
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q15-source-1",
+        "g12-ch6-ex6.10-q15-source-2",
+        "g12-ch6-ex6.10-q15-source-3",
+        "g12-ch6-ex6.10-q15-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q15",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q16",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 286,
+        "ta": 313
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q16-source-1",
+        "g12-ch6-ex6.10-q16-source-2",
+        "g12-ch6-ex6.10-q16-source-3",
+        "g12-ch6-ex6.10-q16-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q16",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q17",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 286,
+        "ta": 313
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q17-source-1",
+        "g12-ch6-ex6.10-q17-source-2",
+        "g12-ch6-ex6.10-q17-source-3",
+        "g12-ch6-ex6.10-q17-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q17",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q18",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 286,
+        "ta": 313
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q18-source-1",
+        "g12-ch6-ex6.10-q18-source-2",
+        "g12-ch6-ex6.10-q18-source-3",
+        "g12-ch6-ex6.10-q18-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q18",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q19",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 286,
+        "ta": 313
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q19-source-1",
+        "g12-ch6-ex6.10-q19-source-2",
+        "g12-ch6-ex6.10-q19-source-3",
+        "g12-ch6-ex6.10-q19-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q19",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q20",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 286,
+        "ta": 313
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q20-source-1",
+        "g12-ch6-ex6.10-q20-source-2",
+        "g12-ch6-ex6.10-q20-source-3",
+        "g12-ch6-ex6.10-q20-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q20",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q21",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 286,
+        "ta": 313
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q21-source-1",
+        "g12-ch6-ex6.10-q21-source-2",
+        "g12-ch6-ex6.10-q21-source-3",
+        "g12-ch6-ex6.10-q21-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q21",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q22",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 286,
+        "ta": 313
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q22-source-1",
+        "g12-ch6-ex6.10-q22-source-2",
+        "g12-ch6-ex6.10-q22-source-3",
+        "g12-ch6-ex6.10-q22-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q22",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q23",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 286,
+        "ta": 313
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q23-source-1",
+        "g12-ch6-ex6.10-q23-source-2",
+        "g12-ch6-ex6.10-q23-source-3",
+        "g12-ch6-ex6.10-q23-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q23",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q24",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 286,
+        "ta": 314
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q24-source-1",
+        "g12-ch6-ex6.10-q24-source-2",
+        "g12-ch6-ex6.10-q24-source-3",
+        "g12-ch6-ex6.10-q24-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q24",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch6-ex6.10-q25",
+      "chapter": 6,
+      "exercise": "6.10",
+      "sourcePdf": {
+        "en": 286,
+        "ta": 314
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch6-ex6.10-q25-source-1",
+        "g12-ch6-ex6.10-q25-source-2",
+        "g12-ch6-ex6.10-q25-source-3",
+        "g12-ch6-ex6.10-q25-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch6-ex6.10-q25",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q1",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 58,
+        "ta": 61
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q1-source-1",
+        "g12-ch7-ex7.10-q1-source-2",
+        "g12-ch7-ex7.10-q1-source-3",
+        "g12-ch7-ex7.10-q1-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q1",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q2",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 58,
+        "ta": 61
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q2-source-1",
+        "g12-ch7-ex7.10-q2-source-2",
+        "g12-ch7-ex7.10-q2-source-3",
+        "g12-ch7-ex7.10-q2-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q2",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q3",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 58,
+        "ta": 61
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q3-source-1",
+        "g12-ch7-ex7.10-q3-source-2",
+        "g12-ch7-ex7.10-q3-source-3",
+        "g12-ch7-ex7.10-q3-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q3",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q4",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 58,
+        "ta": 61
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q4-source-1",
+        "g12-ch7-ex7.10-q4-source-2",
+        "g12-ch7-ex7.10-q4-source-3",
+        "g12-ch7-ex7.10-q4-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q4",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q5",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 58,
+        "ta": 61
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q5-source-1",
+        "g12-ch7-ex7.10-q5-source-2",
+        "g12-ch7-ex7.10-q5-source-3",
+        "g12-ch7-ex7.10-q5-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q5",
+      "practiceDisposition": "reviewed_unlisted_solution"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q6",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 58,
+        "ta": 61
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q6-source-1",
+        "g12-ch7-ex7.10-q6-source-2",
+        "g12-ch7-ex7.10-q6-source-3",
+        "g12-ch7-ex7.10-q6-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q6",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q7",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 58,
+        "ta": 61
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q7-source-1",
+        "g12-ch7-ex7.10-q7-source-2",
+        "g12-ch7-ex7.10-q7-source-3",
+        "g12-ch7-ex7.10-q7-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q7",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q8",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 58,
+        "ta": 61
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q8-source-1",
+        "g12-ch7-ex7.10-q8-source-2",
+        "g12-ch7-ex7.10-q8-source-3",
+        "g12-ch7-ex7.10-q8-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q8",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q9",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 58,
+        "ta": 61
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q9-source-1",
+        "g12-ch7-ex7.10-q9-source-2",
+        "g12-ch7-ex7.10-q9-source-3",
+        "g12-ch7-ex7.10-q9-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q9",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q10",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 58,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q10-source-1",
+        "g12-ch7-ex7.10-q10-source-2",
+        "g12-ch7-ex7.10-q10-source-3",
+        "g12-ch7-ex7.10-q10-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q10",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q11",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 59,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q11-source-1",
+        "g12-ch7-ex7.10-q11-source-2",
+        "g12-ch7-ex7.10-q11-source-3",
+        "g12-ch7-ex7.10-q11-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q11",
+      "practiceDisposition": "language_specific_key"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q12",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 59,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q12-source-1",
+        "g12-ch7-ex7.10-q12-source-2",
+        "g12-ch7-ex7.10-q12-source-3",
+        "g12-ch7-ex7.10-q12-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q12",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q13",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 59,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q13-source-1",
+        "g12-ch7-ex7.10-q13-source-2",
+        "g12-ch7-ex7.10-q13-source-3",
+        "g12-ch7-ex7.10-q13-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q13",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q14",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 59,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q14-source-1",
+        "g12-ch7-ex7.10-q14-source-2",
+        "g12-ch7-ex7.10-q14-source-3",
+        "g12-ch7-ex7.10-q14-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q14",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q15",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 59,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q15-source-1",
+        "g12-ch7-ex7.10-q15-source-2",
+        "g12-ch7-ex7.10-q15-source-3",
+        "g12-ch7-ex7.10-q15-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q15",
+      "practiceDisposition": "no_unique_key"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q16",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 59,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q16-source-1",
+        "g12-ch7-ex7.10-q16-source-2",
+        "g12-ch7-ex7.10-q16-source-3",
+        "g12-ch7-ex7.10-q16-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q16",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q17",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 59,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q17-source-1",
+        "g12-ch7-ex7.10-q17-source-2",
+        "g12-ch7-ex7.10-q17-source-3",
+        "g12-ch7-ex7.10-q17-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q17",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q18",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 59,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q18-source-1",
+        "g12-ch7-ex7.10-q18-source-2",
+        "g12-ch7-ex7.10-q18-source-3",
+        "g12-ch7-ex7.10-q18-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q18",
+      "practiceDisposition": "language_specific_key"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q19",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 59,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q19-source-1",
+        "g12-ch7-ex7.10-q19-source-2",
+        "g12-ch7-ex7.10-q19-source-3",
+        "g12-ch7-ex7.10-q19-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q19",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch7-ex7.10-q20",
+      "chapter": 7,
+      "exercise": "7.10",
+      "sourcePdf": {
+        "en": 59,
+        "ta": 62
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch7-ex7.10-q20-source-1",
+        "g12-ch7-ex7.10-q20-source-2",
+        "g12-ch7-ex7.10-q20-source-3",
+        "g12-ch7-ex7.10-q20-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch7-ex7.10-q20",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch8-ex8.8-q1",
+      "chapter": 8,
+      "exercise": "8.8",
+      "sourcePdf": {
+        "en": 91,
+        "ta": 95
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch8-ex8.8-q1-source-1",
+        "g12-ch8-ex8.8-q1-source-2",
+        "g12-ch8-ex8.8-q1-source-3",
+        "g12-ch8-ex8.8-q1-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch8-ex8.8-q1",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch8-ex8.8-q2",
+      "chapter": 8,
+      "exercise": "8.8",
+      "sourcePdf": {
+        "en": 91,
+        "ta": 95
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch8-ex8.8-q2-source-1",
+        "g12-ch8-ex8.8-q2-source-2",
+        "g12-ch8-ex8.8-q2-source-3",
+        "g12-ch8-ex8.8-q2-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch8-ex8.8-q2",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch8-ex8.8-q3",
+      "chapter": 8,
+      "exercise": "8.8",
+      "sourcePdf": {
+        "en": 91,
+        "ta": 95
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch8-ex8.8-q3-source-1",
+        "g12-ch8-ex8.8-q3-source-2",
+        "g12-ch8-ex8.8-q3-source-3",
+        "g12-ch8-ex8.8-q3-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch8-ex8.8-q3",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch8-ex8.8-q4",
+      "chapter": 8,
+      "exercise": "8.8",
+      "sourcePdf": {
+        "en": 91,
+        "ta": 95
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch8-ex8.8-q4-source-1",
+        "g12-ch8-ex8.8-q4-source-2",
+        "g12-ch8-ex8.8-q4-source-3",
+        "g12-ch8-ex8.8-q4-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch8-ex8.8-q4",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch8-ex8.8-q5",
+      "chapter": 8,
+      "exercise": "8.8",
+      "sourcePdf": {
+        "en": 91,
+        "ta": 95
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch8-ex8.8-q5-source-1",
+        "g12-ch8-ex8.8-q5-source-2",
+        "g12-ch8-ex8.8-q5-source-3",
+        "g12-ch8-ex8.8-q5-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch8-ex8.8-q5",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch8-ex8.8-q6",
+      "chapter": 8,
+      "exercise": "8.8",
+      "sourcePdf": {
+        "en": 91,
+        "ta": 95
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch8-ex8.8-q6-source-1",
+        "g12-ch8-ex8.8-q6-source-2",
+        "g12-ch8-ex8.8-q6-source-3",
+        "g12-ch8-ex8.8-q6-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch8-ex8.8-q6",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch8-ex8.8-q7",
+      "chapter": 8,
+      "exercise": "8.8",
+      "sourcePdf": {
+        "en": 91,
+        "ta": 95
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch8-ex8.8-q7-source-1",
+        "g12-ch8-ex8.8-q7-source-2",
+        "g12-ch8-ex8.8-q7-source-3",
+        "g12-ch8-ex8.8-q7-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch8-ex8.8-q7",
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch8-ex8-8-2025.json"
+    },
+    {
+      "id": "g12-ch8-ex8.8-q8",
+      "chapter": 8,
+      "exercise": "8.8",
+      "sourcePdf": {
+        "en": 91,
+        "ta": 95
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch8-ex8.8-q8-source-1",
+        "g12-ch8-ex8.8-q8-source-2",
+        "g12-ch8-ex8.8-q8-source-3",
+        "g12-ch8-ex8.8-q8-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch8-ex8.8-q8",
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch8-ex8-8-2025.json"
+    },
+    {
+      "id": "g12-ch8-ex8.8-q9",
+      "chapter": 8,
+      "exercise": "8.8",
+      "sourcePdf": {
+        "en": 91,
+        "ta": 95
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch8-ex8.8-q9-source-1",
+        "g12-ch8-ex8.8-q9-source-2",
+        "g12-ch8-ex8.8-q9-source-3",
+        "g12-ch8-ex8.8-q9-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch8-ex8.8-q9",
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch8-ex8-8-2025.json"
+    },
+    {
+      "id": "g12-ch8-ex8.8-q10",
+      "chapter": 8,
+      "exercise": "8.8",
+      "sourcePdf": {
+        "en": 91,
+        "ta": 95
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch8-ex8.8-q10-source-1",
+        "g12-ch8-ex8.8-q10-source-2",
+        "g12-ch8-ex8.8-q10-source-3",
+        "g12-ch8-ex8.8-q10-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch8-ex8.8-q10",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch8-ex8.8-q11",
+      "chapter": 8,
+      "exercise": "8.8",
+      "sourcePdf": {
+        "en": 92,
+        "ta": 95
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch8-ex8.8-q11-source-1",
+        "g12-ch8-ex8.8-q11-source-2",
+        "g12-ch8-ex8.8-q11-source-3",
+        "g12-ch8-ex8.8-q11-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch8-ex8.8-q11",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch8-ex8.8-q12",
+      "chapter": 8,
+      "exercise": "8.8",
+      "sourcePdf": {
+        "en": 92,
+        "ta": 96
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch8-ex8.8-q12-source-1",
+        "g12-ch8-ex8.8-q12-source-2",
+        "g12-ch8-ex8.8-q12-source-3",
+        "g12-ch8-ex8.8-q12-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch8-ex8.8-q12",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch8-ex8.8-q13",
+      "chapter": 8,
+      "exercise": "8.8",
+      "sourcePdf": {
+        "en": 92,
+        "ta": 96
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch8-ex8.8-q13-source-1",
+        "g12-ch8-ex8.8-q13-source-2",
+        "g12-ch8-ex8.8-q13-source-3",
+        "g12-ch8-ex8.8-q13-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch8-ex8.8-q13",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch8-ex8.8-q14",
+      "chapter": 8,
+      "exercise": "8.8",
+      "sourcePdf": {
+        "en": 92,
+        "ta": 96
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch8-ex8.8-q14-source-1",
+        "g12-ch8-ex8.8-q14-source-2",
+        "g12-ch8-ex8.8-q14-source-3",
+        "g12-ch8-ex8.8-q14-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch8-ex8.8-q14",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch8-ex8.8-q15",
+      "chapter": 8,
+      "exercise": "8.8",
+      "sourcePdf": {
+        "en": 92,
+        "ta": 96
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch8-ex8.8-q15-source-1",
+        "g12-ch8-ex8.8-q15-source-2",
+        "g12-ch8-ex8.8-q15-source-3",
+        "g12-ch8-ex8.8-q15-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch8-ex8.8-q15",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q1",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 143,
+        "ta": 150
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q1-source-1",
+        "g12-ch9-ex9.10-q1-source-2",
+        "g12-ch9-ex9.10-q1-source-3",
+        "g12-ch9-ex9.10-q1-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q1",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q2",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 144,
+        "ta": 150
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q2-source-1",
+        "g12-ch9-ex9.10-q2-source-2",
+        "g12-ch9-ex9.10-q2-source-3",
+        "g12-ch9-ex9.10-q2-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q2",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q3",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 144,
+        "ta": 151
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q3-source-1",
+        "g12-ch9-ex9.10-q3-source-2",
+        "g12-ch9-ex9.10-q3-source-3",
+        "g12-ch9-ex9.10-q3-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q3",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q4",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 144,
+        "ta": 151
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q4-source-1",
+        "g12-ch9-ex9.10-q4-source-2",
+        "g12-ch9-ex9.10-q4-source-3",
+        "g12-ch9-ex9.10-q4-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q4",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q5",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 144,
+        "ta": 151
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q5-source-1",
+        "g12-ch9-ex9.10-q5-source-2",
+        "g12-ch9-ex9.10-q5-source-3",
+        "g12-ch9-ex9.10-q5-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q5",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q6",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 144,
+        "ta": 151
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q6-source-1",
+        "g12-ch9-ex9.10-q6-source-2",
+        "g12-ch9-ex9.10-q6-source-3",
+        "g12-ch9-ex9.10-q6-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q6",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q7",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 144,
+        "ta": 151
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q7-source-1",
+        "g12-ch9-ex9.10-q7-source-2",
+        "g12-ch9-ex9.10-q7-source-3",
+        "g12-ch9-ex9.10-q7-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q7",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q8",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 144,
+        "ta": 151
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q8-source-1",
+        "g12-ch9-ex9.10-q8-source-2",
+        "g12-ch9-ex9.10-q8-source-3",
+        "g12-ch9-ex9.10-q8-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q8",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q9",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 144,
+        "ta": 151
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q9-source-1",
+        "g12-ch9-ex9.10-q9-source-2",
+        "g12-ch9-ex9.10-q9-source-3",
+        "g12-ch9-ex9.10-q9-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q9",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q10",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 144,
+        "ta": 151
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q10-source-1",
+        "g12-ch9-ex9.10-q10-source-2",
+        "g12-ch9-ex9.10-q10-source-3",
+        "g12-ch9-ex9.10-q10-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q10",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q11",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 144,
+        "ta": 151
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q11-source-1",
+        "g12-ch9-ex9.10-q11-source-2",
+        "g12-ch9-ex9.10-q11-source-3",
+        "g12-ch9-ex9.10-q11-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q11",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q12",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 144,
+        "ta": 151
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q12-source-1",
+        "g12-ch9-ex9.10-q12-source-2",
+        "g12-ch9-ex9.10-q12-source-3",
+        "g12-ch9-ex9.10-q12-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q12",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q13",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 145,
+        "ta": 151
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q13-source-1",
+        "g12-ch9-ex9.10-q13-source-2",
+        "g12-ch9-ex9.10-q13-source-3",
+        "g12-ch9-ex9.10-q13-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q13",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q14",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 145,
+        "ta": 152
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q14-source-1",
+        "g12-ch9-ex9.10-q14-source-2",
+        "g12-ch9-ex9.10-q14-source-3",
+        "g12-ch9-ex9.10-q14-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q14",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q15",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 145,
+        "ta": 152
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q15-source-1",
+        "g12-ch9-ex9.10-q15-source-2",
+        "g12-ch9-ex9.10-q15-source-3",
+        "g12-ch9-ex9.10-q15-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q15",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q16",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 145,
+        "ta": 152
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q16-source-1",
+        "g12-ch9-ex9.10-q16-source-2",
+        "g12-ch9-ex9.10-q16-source-3",
+        "g12-ch9-ex9.10-q16-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q16",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q17",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 145,
+        "ta": 152
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q17-source-1",
+        "g12-ch9-ex9.10-q17-source-2",
+        "g12-ch9-ex9.10-q17-source-3",
+        "g12-ch9-ex9.10-q17-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q17",
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch9-ex9-10-2025.json"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q18",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 145,
+        "ta": 152
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q18-source-1",
+        "g12-ch9-ex9.10-q18-source-2",
+        "g12-ch9-ex9.10-q18-source-3",
+        "g12-ch9-ex9.10-q18-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q18",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q19",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 145,
+        "ta": 152
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q19-source-1",
+        "g12-ch9-ex9.10-q19-source-2",
+        "g12-ch9-ex9.10-q19-source-3",
+        "g12-ch9-ex9.10-q19-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q19",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch9-ex9.10-q20",
+      "chapter": 9,
+      "exercise": "9.10",
+      "sourcePdf": {
+        "en": 145,
+        "ta": 152
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch9-ex9.10-q20-source-1",
+        "g12-ch9-ex9.10-q20-source-2",
+        "g12-ch9-ex9.10-q20-source-3",
+        "g12-ch9-ex9.10-q20-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch9-ex9.10-q20",
+      "practiceDisposition": "no_unique_key"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q1",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 179,
+        "ta": 189
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q1-source-1",
+        "g12-ch10-ex10.9-q1-source-2",
+        "g12-ch10-ex10.9-q1-source-3",
+        "g12-ch10-ex10.9-q1-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q1",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q2",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 179,
+        "ta": 189
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q2-source-1",
+        "g12-ch10-ex10.9-q2-source-2",
+        "g12-ch10-ex10.9-q2-source-3",
+        "g12-ch10-ex10.9-q2-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q2",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q3",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 179,
+        "ta": 189
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q3-source-1",
+        "g12-ch10-ex10.9-q3-source-2",
+        "g12-ch10-ex10.9-q3-source-3",
+        "g12-ch10-ex10.9-q3-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q3",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q4",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 179,
+        "ta": 190
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q4-source-1",
+        "g12-ch10-ex10.9-q4-source-2",
+        "g12-ch10-ex10.9-q4-source-3",
+        "g12-ch10-ex10.9-q4-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q4",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q5",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 179,
+        "ta": 190
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q5-source-1",
+        "g12-ch10-ex10.9-q5-source-2",
+        "g12-ch10-ex10.9-q5-source-3",
+        "g12-ch10-ex10.9-q5-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q5",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q6",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 179,
+        "ta": 190
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q6-source-1",
+        "g12-ch10-ex10.9-q6-source-2",
+        "g12-ch10-ex10.9-q6-source-3",
+        "g12-ch10-ex10.9-q6-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q6",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q7",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 179,
+        "ta": 190
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q7-source-1",
+        "g12-ch10-ex10.9-q7-source-2",
+        "g12-ch10-ex10.9-q7-source-3",
+        "g12-ch10-ex10.9-q7-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q7",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q8",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 179,
+        "ta": 190
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q8-source-1",
+        "g12-ch10-ex10.9-q8-source-2",
+        "g12-ch10-ex10.9-q8-source-3",
+        "g12-ch10-ex10.9-q8-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q8",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q9",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 179,
+        "ta": 190
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q9-source-1",
+        "g12-ch10-ex10.9-q9-source-2",
+        "g12-ch10-ex10.9-q9-source-3",
+        "g12-ch10-ex10.9-q9-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q9",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q10",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 180,
+        "ta": 190
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q10-source-1",
+        "g12-ch10-ex10.9-q10-source-2",
+        "g12-ch10-ex10.9-q10-source-3",
+        "g12-ch10-ex10.9-q10-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q10",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q11",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 180,
+        "ta": 190
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q11-source-1",
+        "g12-ch10-ex10.9-q11-source-2",
+        "g12-ch10-ex10.9-q11-source-3",
+        "g12-ch10-ex10.9-q11-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q11",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q12",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 180,
+        "ta": 190
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q12-source-1",
+        "g12-ch10-ex10.9-q12-source-2",
+        "g12-ch10-ex10.9-q12-source-3",
+        "g12-ch10-ex10.9-q12-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q12",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q13",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 180,
+        "ta": 190
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q13-source-1",
+        "g12-ch10-ex10.9-q13-source-2",
+        "g12-ch10-ex10.9-q13-source-3",
+        "g12-ch10-ex10.9-q13-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q13",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q14",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 180,
+        "ta": 190
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q14-source-1",
+        "g12-ch10-ex10.9-q14-source-2",
+        "g12-ch10-ex10.9-q14-source-3",
+        "g12-ch10-ex10.9-q14-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q14",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q15",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 180,
+        "ta": 191
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q15-source-1",
+        "g12-ch10-ex10.9-q15-source-2",
+        "g12-ch10-ex10.9-q15-source-3",
+        "g12-ch10-ex10.9-q15-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q15",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q16",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 180,
+        "ta": 191
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q16-source-1",
+        "g12-ch10-ex10.9-q16-source-2",
+        "g12-ch10-ex10.9-q16-source-3",
+        "g12-ch10-ex10.9-q16-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q16",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q17",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 180,
+        "ta": 191
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q17-source-1",
+        "g12-ch10-ex10.9-q17-source-2",
+        "g12-ch10-ex10.9-q17-source-3",
+        "g12-ch10-ex10.9-q17-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q17",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q18",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 180,
+        "ta": 191
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q18-source-1",
+        "g12-ch10-ex10.9-q18-source-2",
+        "g12-ch10-ex10.9-q18-source-3",
+        "g12-ch10-ex10.9-q18-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q18",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q19",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 180,
+        "ta": 191
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q19-source-1",
+        "g12-ch10-ex10.9-q19-source-2",
+        "g12-ch10-ex10.9-q19-source-3",
+        "g12-ch10-ex10.9-q19-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q19",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q20",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 180,
+        "ta": 191
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q20-source-1",
+        "g12-ch10-ex10.9-q20-source-2",
+        "g12-ch10-ex10.9-q20-source-3",
+        "g12-ch10-ex10.9-q20-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q20",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q21",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 181,
+        "ta": 191
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q21-source-1",
+        "g12-ch10-ex10.9-q21-source-2",
+        "g12-ch10-ex10.9-q21-source-3",
+        "g12-ch10-ex10.9-q21-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q21",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q22",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 181,
+        "ta": 191
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q22-source-1",
+        "g12-ch10-ex10.9-q22-source-2",
+        "g12-ch10-ex10.9-q22-source-3",
+        "g12-ch10-ex10.9-q22-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q22",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q23",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 181,
+        "ta": 191
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q23-source-1",
+        "g12-ch10-ex10.9-q23-source-2",
+        "g12-ch10-ex10.9-q23-source-3",
+        "g12-ch10-ex10.9-q23-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q23",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q24",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 181,
+        "ta": 191
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q24-source-1",
+        "g12-ch10-ex10.9-q24-source-2",
+        "g12-ch10-ex10.9-q24-source-3",
+        "g12-ch10-ex10.9-q24-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q24",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch10-ex10.9-q25",
+      "chapter": 10,
+      "exercise": "10.9",
+      "sourcePdf": {
+        "en": 181,
+        "ta": 191
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch10-ex10.9-q25-source-1",
+        "g12-ch10-ex10.9-q25-source-2",
+        "g12-ch10-ex10.9-q25-source-3",
+        "g12-ch10-ex10.9-q25-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch10-ex10.9-q25",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q1",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 222,
+        "ta": 235
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q1-source-1",
+        "g12-ch11-ex11.6-q1-source-2",
+        "g12-ch11-ex11.6-q1-source-3",
+        "g12-ch11-ex11.6-q1-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q1",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q2",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 223,
+        "ta": 235
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q2-source-1",
+        "g12-ch11-ex11.6-q2-source-2",
+        "g12-ch11-ex11.6-q2-source-3",
+        "g12-ch11-ex11.6-q2-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q2",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q3",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 223,
+        "ta": 235
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q3-source-1",
+        "g12-ch11-ex11.6-q3-source-2",
+        "g12-ch11-ex11.6-q3-source-3",
+        "g12-ch11-ex11.6-q3-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q3",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q4",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 223,
+        "ta": 235
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q4-source-1",
+        "g12-ch11-ex11.6-q4-source-2",
+        "g12-ch11-ex11.6-q4-source-3",
+        "g12-ch11-ex11.6-q4-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q4",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q5",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 223,
+        "ta": 235
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q5-source-1",
+        "g12-ch11-ex11.6-q5-source-2",
+        "g12-ch11-ex11.6-q5-source-3",
+        "g12-ch11-ex11.6-q5-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q5",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q6",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 223,
+        "ta": 236
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q6-source-1",
+        "g12-ch11-ex11.6-q6-source-2",
+        "g12-ch11-ex11.6-q6-source-3",
+        "g12-ch11-ex11.6-q6-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q6",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q7",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 223,
+        "ta": 236
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q7-source-1",
+        "g12-ch11-ex11.6-q7-source-2",
+        "g12-ch11-ex11.6-q7-source-3",
+        "g12-ch11-ex11.6-q7-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q7",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q8",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 223,
+        "ta": 236
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q8-source-1",
+        "g12-ch11-ex11.6-q8-source-2",
+        "g12-ch11-ex11.6-q8-source-3",
+        "g12-ch11-ex11.6-q8-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q8",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q9",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 223,
+        "ta": 236
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q9-source-1",
+        "g12-ch11-ex11.6-q9-source-2",
+        "g12-ch11-ex11.6-q9-source-3",
+        "g12-ch11-ex11.6-q9-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q9",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q10",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 224,
+        "ta": 236
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q10-source-1",
+        "g12-ch11-ex11.6-q10-source-2",
+        "g12-ch11-ex11.6-q10-source-3",
+        "g12-ch11-ex11.6-q10-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q10",
+      "practiceDisposition": "no_unique_key"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q11",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 224,
+        "ta": 236
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q11-source-1",
+        "g12-ch11-ex11.6-q11-source-2",
+        "g12-ch11-ex11.6-q11-source-3",
+        "g12-ch11-ex11.6-q11-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q11",
+      "practiceDisposition": "reviewed_unlisted_solution"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q12",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 224,
+        "ta": 236
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q12-source-1",
+        "g12-ch11-ex11.6-q12-source-2",
+        "g12-ch11-ex11.6-q12-source-3",
+        "g12-ch11-ex11.6-q12-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q12",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q13",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 224,
+        "ta": 237
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q13-source-1",
+        "g12-ch11-ex11.6-q13-source-2",
+        "g12-ch11-ex11.6-q13-source-3",
+        "g12-ch11-ex11.6-q13-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q13",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q14",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 224,
+        "ta": 237
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q14-source-1",
+        "g12-ch11-ex11.6-q14-source-2",
+        "g12-ch11-ex11.6-q14-source-3",
+        "g12-ch11-ex11.6-q14-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q14",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q15",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 224,
+        "ta": 237
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q15-source-1",
+        "g12-ch11-ex11.6-q15-source-2",
+        "g12-ch11-ex11.6-q15-source-3",
+        "g12-ch11-ex11.6-q15-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q15",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q16",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 224,
+        "ta": 237
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q16-source-1",
+        "g12-ch11-ex11.6-q16-source-2",
+        "g12-ch11-ex11.6-q16-source-3",
+        "g12-ch11-ex11.6-q16-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q16",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q17",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 224,
+        "ta": 237
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q17-source-1",
+        "g12-ch11-ex11.6-q17-source-2",
+        "g12-ch11-ex11.6-q17-source-3",
+        "g12-ch11-ex11.6-q17-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q17",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q18",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 225,
+        "ta": 237
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q18-source-1",
+        "g12-ch11-ex11.6-q18-source-2",
+        "g12-ch11-ex11.6-q18-source-3",
+        "g12-ch11-ex11.6-q18-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q18",
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch11-ex11-6-2025.json"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q19",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 225,
+        "ta": 237
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q19-source-1",
+        "g12-ch11-ex11.6-q19-source-2",
+        "g12-ch11-ex11.6-q19-source-3",
+        "g12-ch11-ex11.6-q19-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q19",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch11-ex11.6-q20",
+      "chapter": 11,
+      "exercise": "11.6",
+      "sourcePdf": {
+        "en": 225,
+        "ta": 237
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch11-ex11.6-q20-source-1",
+        "g12-ch11-ex11.6-q20-source-2",
+        "g12-ch11-ex11.6-q20-source-3",
+        "g12-ch11-ex11.6-q20-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch11-ex11.6-q20",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q1",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 253,
+        "ta": 269
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q1-source-1",
+        "g12-ch12-ex12.3-q1-source-2",
+        "g12-ch12-ex12.3-q1-source-3",
+        "g12-ch12-ex12.3-q1-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q1",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q2",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 253,
+        "ta": 269
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q2-source-1",
+        "g12-ch12-ex12.3-q2-source-2",
+        "g12-ch12-ex12.3-q2-source-3",
+        "g12-ch12-ex12.3-q2-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q2",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q3",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 253,
+        "ta": 270
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q3-source-1",
+        "g12-ch12-ex12.3-q3-source-2",
+        "g12-ch12-ex12.3-q3-source-3",
+        "g12-ch12-ex12.3-q3-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q3",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q4",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 253,
+        "ta": 270
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q4-source-1",
+        "g12-ch12-ex12.3-q4-source-2",
+        "g12-ch12-ex12.3-q4-source-3",
+        "g12-ch12-ex12.3-q4-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q4",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q5",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 253,
+        "ta": 270
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q5-source-1",
+        "g12-ch12-ex12.3-q5-source-2",
+        "g12-ch12-ex12.3-q5-source-3",
+        "g12-ch12-ex12.3-q5-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q5",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q6",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 253,
+        "ta": 270
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q6-source-1",
+        "g12-ch12-ex12.3-q6-source-2",
+        "g12-ch12-ex12.3-q6-source-3",
+        "g12-ch12-ex12.3-q6-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q6",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q7",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 253,
+        "ta": 270
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q7-source-1",
+        "g12-ch12-ex12.3-q7-source-2",
+        "g12-ch12-ex12.3-q7-source-3",
+        "g12-ch12-ex12.3-q7-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q7",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q8",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 254,
+        "ta": 270
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q8-source-1",
+        "g12-ch12-ex12.3-q8-source-2",
+        "g12-ch12-ex12.3-q8-source-3",
+        "g12-ch12-ex12.3-q8-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q8",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q9",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 254,
+        "ta": 270
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q9-source-1",
+        "g12-ch12-ex12.3-q9-source-2",
+        "g12-ch12-ex12.3-q9-source-3",
+        "g12-ch12-ex12.3-q9-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q9",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q10",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 254,
+        "ta": 270
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q10-source-1",
+        "g12-ch12-ex12.3-q10-source-2",
+        "g12-ch12-ex12.3-q10-source-3",
+        "g12-ch12-ex12.3-q10-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q10",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q11",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 254,
+        "ta": 270
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q11-source-1",
+        "g12-ch12-ex12.3-q11-source-2",
+        "g12-ch12-ex12.3-q11-source-3",
+        "g12-ch12-ex12.3-q11-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q11",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q12",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 254,
+        "ta": 270
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q12-source-1",
+        "g12-ch12-ex12.3-q12-source-2",
+        "g12-ch12-ex12.3-q12-source-3",
+        "g12-ch12-ex12.3-q12-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q12",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q13",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 254,
+        "ta": 271
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q13-source-1",
+        "g12-ch12-ex12.3-q13-source-2",
+        "g12-ch12-ex12.3-q13-source-3",
+        "g12-ch12-ex12.3-q13-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q13",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q14",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 254,
+        "ta": 271
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q14-source-1",
+        "g12-ch12-ex12.3-q14-source-2",
+        "g12-ch12-ex12.3-q14-source-3",
+        "g12-ch12-ex12.3-q14-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q14",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q15",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 255,
+        "ta": 271
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q15-source-1",
+        "g12-ch12-ex12.3-q15-source-2",
+        "g12-ch12-ex12.3-q15-source-3",
+        "g12-ch12-ex12.3-q15-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q15",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q16",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 255,
+        "ta": 271
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q16-source-1",
+        "g12-ch12-ex12.3-q16-source-2",
+        "g12-ch12-ex12.3-q16-source-3",
+        "g12-ch12-ex12.3-q16-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q16",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q17",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 255,
+        "ta": 271
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q17-source-1",
+        "g12-ch12-ex12.3-q17-source-2",
+        "g12-ch12-ex12.3-q17-source-3",
+        "g12-ch12-ex12.3-q17-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q17",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q18",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 255,
+        "ta": 272
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q18-source-1",
+        "g12-ch12-ex12.3-q18-source-2",
+        "g12-ch12-ex12.3-q18-source-3",
+        "g12-ch12-ex12.3-q18-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q18",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q19",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 255,
+        "ta": 272
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q19-source-1",
+        "g12-ch12-ex12.3-q19-source-2",
+        "g12-ch12-ex12.3-q19-source-3",
+        "g12-ch12-ex12.3-q19-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q19",
+      "practiceDisposition": "eligible"
+    },
+    {
+      "id": "g12-ch12-ex12.3-q20",
+      "chapter": 12,
+      "exercise": "12.3",
+      "sourcePdf": {
+        "en": 255,
+        "ta": 272
+      },
+      "optionIdsInSourceOrder": [
+        "g12-ch12-ex12.3-q20-source-1",
+        "g12-ch12-ex12.3-q20-source-2",
+        "g12-ch12-ex12.3-q20-source-3",
+        "g12-ch12-ex12.3-q20-source-4"
+      ],
+      "sourceLanguage": [
+        "en",
+        "ta"
+      ],
+      "solutionRoute": "#g12-ch12-ex12.3-q20",
+      "practiceDisposition": "eligible"
+    }
+  ],
+  "original": [
+    {
+      "id": "g12-ch1-determinant-area-signed-area",
+      "chapter": 1,
+      "concept": "g12-ch1-determinant-area",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch1-determinant-area-signed-area-3",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch1-determinant-area-collinear-columns",
+      "chapter": 1,
+      "concept": "g12-ch1-determinant-area",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch1-determinant-area-collinear-columns-1",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch1-determinant-area-swap-columns",
+      "chapter": 1,
+      "concept": "g12-ch1-determinant-area",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch1-determinant-area-swap-columns-4",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch2-complex-rotation-quarter-turn",
+      "chapter": 2,
+      "concept": "g12-ch2-complex-rotation",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch2-complex-rotation-quarter-turn-2",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch3-polynomial-roots-touch-or-cross",
+      "chapter": 3,
+      "concept": "g12-ch3-polynomial-roots",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch3-polynomial-roots-touch-or-cross-4",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch4-principal-inverse-branches-folded-angle",
+      "chapter": 4,
+      "concept": "g12-ch4-principal-inverse-branches",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch4-principal-inverse-branches-folded-angle-2",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch5-focus-and-directrix-directrix-distance",
+      "chapter": 5,
+      "concept": "g12-ch5-focus-and-directrix",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch5-focus-and-directrix-directrix-distance-3",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch6-vector-projection-signed-component",
+      "chapter": 6,
+      "concept": "g12-ch6-vector-projection",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch6-vector-projection-signed-component-2",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch7-secant-to-tangent-tangent-slope",
+      "chapter": 7,
+      "concept": "g12-ch7-secant-to-tangent",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch7-secant-to-tangent-tangent-slope-1",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch7-secant-to-tangent-secant-exact",
+      "chapter": 7,
+      "concept": "g12-ch7-secant-to-tangent",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch7-secant-to-tangent-secant-exact-3",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch7-secant-to-tangent-related-rates-square",
+      "chapter": 7,
+      "concept": "g12-ch7-secant-to-tangent",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch7-secant-to-tangent-related-rates-square-4",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch8-partial-derivative-slices-hold-y-fixed",
+      "chapter": 8,
+      "concept": "g12-ch8-partial-derivative-slices",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch8-partial-derivative-slices-hold-y-fixed-2",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch9-signed-area-and-definite-integral-zero-integral-positive-area",
+      "chapter": 9,
+      "concept": "g12-ch9-signed-area-and-definite-integral",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch9-signed-area-and-definite-integral-zero-integral-positive-area-3",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch10-differential-equation-families-select-family-member",
+      "chapter": 10,
+      "concept": "g12-ch10-differential-equation-families",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch10-differential-equation-families-select-family-member-3",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch9-rectangles-to-integral-left-sum-decreasing",
+      "chapter": 9,
+      "concept": "g12-ch9-rectangles-to-integral",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch9-rectangles-to-integral-left-sum-decreasing-3",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch9-rectangles-to-integral-width-of-each-strip",
+      "chapter": 9,
+      "concept": "g12-ch9-rectangles-to-integral",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch9-rectangles-to-integral-width-of-each-strip-1",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch9-rectangles-to-integral-linear-bound-difference",
+      "chapter": 9,
+      "concept": "g12-ch9-rectangles-to-integral",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch9-rectangles-to-integral-linear-bound-difference-4",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch11-bernoulli-and-binomial-two-successful-trials",
+      "chapter": 11,
+      "concept": "g12-ch11-bernoulli-and-binomial",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch11-bernoulli-and-binomial-two-successful-trials-2",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch12-truth-tables-and-equivalence-only-false-row",
+      "chapter": 12,
+      "concept": "g12-ch12-truth-tables-and-equivalence",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch12-truth-tables-and-equivalence-only-false-row-3",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch3-vieta-transformations-root-sum-product",
+      "chapter": 3,
+      "concept": "g12-ch3-vieta-transformations",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch3-vieta-transformations-root-sum-product-2",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch3-polynomial-intersections-horizontal-line",
+      "chapter": 3,
+      "concept": "g12-ch3-polynomial-intersections",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch3-polynomial-intersections-horizontal-line-1",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch3-higher-degree-equations-descartes-bound",
+      "chapter": 3,
+      "concept": "g12-ch3-higher-degree-equations",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch3-higher-degree-equations-descartes-bound-4",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch4-reciprocal-trig-inverses-secant-principal-angle",
+      "chapter": 4,
+      "concept": "g12-ch4-reciprocal-trig-inverses",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch4-reciprocal-trig-inverses-secant-principal-angle-3",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch4-inverse-trig-identities-complement-endpoint",
+      "chapter": 4,
+      "concept": "g12-ch4-inverse-trig-identities",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch4-inverse-trig-identities-complement-endpoint-1",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch5-circle-tangent-normal-vertical-tangent",
+      "chapter": 5,
+      "concept": "g12-ch5-circle-tangent-normal",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch5-circle-tangent-normal-vertical-tangent-4",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch5-ellipse-hyperbola-parameters-ellipse-focal-distance",
+      "chapter": 5,
+      "concept": "g12-ch5-ellipse-hyperbola-parameters",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch5-ellipse-hyperbola-parameters-ellipse-focal-distance-2",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch6-cross-and-triple-products-coplanar-three-vectors",
+      "chapter": 6,
+      "concept": "g12-ch6-cross-and-triple-products",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch6-cross-and-triple-products-coplanar-three-vectors-4",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch6-lines-planes-and-reflection-line-parallel-disjoint",
+      "chapter": 6,
+      "concept": "g12-ch6-lines-planes-and-reflection",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch6-lines-planes-and-reflection-line-parallel-disjoint-1",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch7-mean-value-theorem-matching-slope",
+      "chapter": 7,
+      "concept": "g12-ch7-mean-value-theorem",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch7-mean-value-theorem-matching-slope-2",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch7-series-and-indeterminate-forms-leading-term",
+      "chapter": 7,
+      "concept": "g12-ch7-series-and-indeterminate-forms",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch7-series-and-indeterminate-forms-leading-term-3",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch7-extrema-and-curve-sketching-closed-interval-endpoint",
+      "chapter": 7,
+      "concept": "g12-ch7-extrema-and-curve-sketching",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch7-extrema-and-curve-sketching-closed-interval-endpoint-4",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch8-differentials-and-linearization-square-differential",
+      "chapter": 8,
+      "concept": "g12-ch8-differentials-and-linearization",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch8-differentials-and-linearization-square-differential-1",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch8-two-variable-limits-squeeze-all-paths",
+      "chapter": 8,
+      "concept": "g12-ch8-two-variable-limits",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch8-two-variable-limits-squeeze-all-paths-1",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch9-improper-reduction-gamma-integrals-gamma-recurrence",
+      "chapter": 9,
+      "concept": "g12-ch9-improper-reduction-gamma-integrals",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch9-improper-reduction-gamma-integrals-gamma-recurrence-2",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch9-area-between-curves-and-volume-washers-constant-radii",
+      "chapter": 9,
+      "concept": "g12-ch9-area-between-curves-and-volume",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch9-area-between-curves-and-volume-washers-constant-radii-3",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch10-first-order-ode-methods-constant-solution",
+      "chapter": 10,
+      "concept": "g12-ch10-first-order-ode-methods",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch10-first-order-ode-methods-constant-solution-4",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch11-random-variables-and-mass-cdf-includes-endpoint",
+      "chapter": 11,
+      "concept": "g12-ch11-random-variables-and-mass",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch11-random-variables-and-mass-cdf-includes-endpoint-3",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch11-density-and-cumulative-probability-point-probability",
+      "chapter": 11,
+      "concept": "g12-ch11-density-and-cumulative-probability",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch11-density-and-cumulative-probability-point-probability-2",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch11-expectation-and-variance-affine-variance",
+      "chapter": 11,
+      "concept": "g12-ch11-expectation-and-variance",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch11-expectation-and-variance-affine-variance-4",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch12-binary-operations-and-modular-arithmetic-inverse-modulo-seven",
+      "chapter": 12,
+      "concept": "g12-ch12-binary-operations-and-modular-arithmetic",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch12-binary-operations-and-modular-arithmetic-inverse-modulo-seven-1",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch2-complex-rotation-polar-modulus",
+      "chapter": 2,
+      "concept": "g12-ch2-complex-rotation",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch2-complex-rotation-polar-modulus-3",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch2-complex-rotation-principal-argument-product",
+      "chapter": 2,
+      "concept": "g12-ch2-complex-rotation",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch2-complex-rotation-principal-argument-product-2",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch10-first-order-ode-methods-integrating-factor-exponent",
+      "chapter": 10,
+      "concept": "g12-ch10-first-order-ode-methods",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch10-first-order-ode-methods-integrating-factor-exponent-4",
+      "independentReview": "pending"
+    },
+    {
+      "id": "g12-ch12-truth-tables-and-equivalence-count-true-rows",
+      "chapter": 12,
+      "concept": "g12-ch12-truth-tables-and-equivalence",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch12-truth-tables-and-equivalence-count-true-rows-2",
+      "independentReview": "pending"
+    }
+  ]
+}
