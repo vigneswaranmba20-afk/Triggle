@@ -453,8 +453,8 @@
 .ep-editorial .ep-brand b { display: inline; font-size: .94rem; }
 .ep-editorial .ep-brand img { border-radius: .4rem; }
 .ep-student.ep-editorial .ep-home {
-  min-height: 44px;
-  min-width: 44px;
+  min-height: 48px;
+  min-width: 48px;
   justify-content: center;
   padding-inline: .5rem;
   border-radius: .375rem;
@@ -473,8 +473,8 @@
 }
 
 .ep-student.ep-editorial .appbar .lang-switch button {
-  min-width: 44px;
-  min-height: 44px;
+  min-width: 48px;
+  min-height: 48px;
   border-radius: .375rem;
   padding: .125rem .5rem;
   color: var(--editorial-accent);
@@ -482,7 +482,7 @@
   font-size: .8125rem;
 }
 
-.ep-student.ep-editorial .appbar .lang-switch button:lang(ta) { font-family: var(--editorial-tamil); }
+.ep-student.ep-editorial.lang-ta .appbar .lang-switch button:lang(ta) { font-family: var(--editorial-tamil); }
 .ep-student.ep-editorial .appbar .lang-switch button.active {
   background: var(--editorial-tint);
   color: var(--editorial-deep);
