@@ -206,7 +206,8 @@ async function navigateOffline(browser, base) {
     const image = page.locator('#inlineFigureVisual img');
     await image.evaluate(img=>img.decode());
     await page.locator('#homeBtn').click();
-    assert.equal(await page.locator('.discover-home-minimal > section').count(),3);
+    assert.deepEqual(await page.locator('.discover-home-minimal > section').evaluateAll(nodes => nodes.map(node => node.className)), ['discover-home-classes', 'home-exam-section']);
+    assert.equal(await page.locator('.discover-home-minimal .home-about').count(),0);
     assert.equal(await page.locator('.discover-home-recent,.discover-resume-card').count(),0);
     assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('triggle.lastOpened.v1'))),
       {grade:10,questionId:geometry});
