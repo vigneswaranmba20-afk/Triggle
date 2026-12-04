@@ -609,11 +609,11 @@
    for(const block of $('lessonCard').querySelectorAll('.triggle-tex, .triggle-table-wrap')){
     if(block.closest('[hidden]'))continue;
     lessonMathObserver.observe(block);
-    // KaTeX glyph widths can change after fonts settle without resizing the
-    // outer formula box. Observe the painted glyph layer too, so formulas
-    // that newly overflow immediately become keyboard-scrollable.
-    const content=block.querySelector('.katex-html, table');
-    if(content)lessonMathObserver.observe(content);
+    // The KaTeX layer can be inline or fixed to the formula width. Observe the
+    // glyph boxes that actually resize as math fonts replace the fallbacks.
+    for(const content of block.querySelectorAll('.katex-html > .base, table')){
+     lessonMathObserver.observe(content);
+    }
    }
   }else{
    // Older browsers without ResizeObserver still get a post-layout measurement.
@@ -621,7 +621,7 @@
   }
  }
  document.fonts?.addEventListener('loadingdone',()=>{
-  if(!$('lessonCard').hidden)prepareLessonMath();
+  if(!$('lessonCard').hidden)requestAnimationFrame(prepareLessonMath);
  });
  const ch1SvgFigures={
   'c10-1-1-2-q4':{src:'./assets/grade10-ch1/ex1-2-q4.svg',alt:'Arrow diagrams and coordinate plots for Exercise 1.2 Q4',altTa:'பயிற்சி 1.2 வினா 4-க்கான அம்புக்குறிப் படங்கள் மற்றும் வரைபடங்கள்',caption:'Original arrow diagram and plot representing relations in Exercise 1.2 Q4.',captionTa:'பயிற்சி 1.2 வினா 4-இன் உறவுகளைக் குறிக்கும் அம்புக்குறிப் படம் மற்றும் வரைபடம்.'},

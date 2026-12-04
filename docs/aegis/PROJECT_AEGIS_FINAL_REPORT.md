@@ -6,6 +6,8 @@ Samacheer Maths · VER labs · 4 December 2026
 
 The follow-up [Grade 12 public concept acceptance record](GRADE_12_CONCEPT_RELEASE_ACCEPTANCE.md) records which concepts students can access today and the checks required to accept the authorized INFINITY deployment.
 
+The initial release merge passed pull request acceptance. The main-branch browser run then caught a Grade 10 Chapter 3 equation that could lose keyboard scrolling after the math fonts loaded. A six-run local stress check reproduced the defect in four runs at 320 px. The reader now observes the KaTeX glyph boxes that actually change width, and measures again after font layout. The main release gate withheld publication while this correction was prepared. [Main browser failure](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47393858965/job/145254197285)
+
 The consolidation branch starts at current `main` (`b7e76bd7e51993d820a34fe98486374a590fc062`), the merge of ZEN PR #568. GitHub showed 88 open pull requests at inspection, including the draft INFINITY V1.1 checkpoint #567. The Antigravity V1.2 head is `32439a30d96f49ed8ccad170e811a69b67db9c48`. The integration commit `f6fcb1a1` carries the relevant Grade 12 files and three guarded reader hooks onto ZEN. The existing homepage, student exam content and access policy use the current main implementation. [ZEN PR #568](https://github.com/vigneswaranmba20-afk/Triggle/pull/568) · [INFINITY PR #567](https://github.com/vigneswaranmba20-afk/Triggle/pull/567) · [V1.2 handoff](../infinity/REVIEW_HANDOFF.md)
 
 ## Workstream counts
