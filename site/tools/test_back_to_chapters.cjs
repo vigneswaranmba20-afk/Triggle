@@ -35,16 +35,17 @@ assert.match(hubCss,/font-size:var\(--triggle-nav-font-size,16px\)/,'Chapter nav
 assert.match(js,/if\(!chapterOverview\)\{choices\.push\(/,'Chapter overview breadcrumb must keep class-only navigation');
 assert.match(hub,/chapterNumber\+\(section\?/,'Chapter number is a compact identifier rather than a repeated heading');
 assert.ok(!hub.includes("t.eyebrow+' · '+t.navigation+' · '+grade"),'Remove redundant chapter header metadata');
-assert.match(hub,/breakdown\.className='hub-question-breakdown'/,'Compact bilingual section counts remain available');
-assert.ok(hub.indexOf('menu.append(grid);root.append(menu);')<hub.indexOf('metadata.textContent=grade9Pilot'),
+assert.match(hub,/class="hub-section-count">('\+e\(countFor\(kind\)\)\+)/,'Each section card shows its own count');
+assert.ok(hub.indexOf('menu.append(grid);root.append(menu);')<hub.indexOf('metadata.textContent=stages.length'),
   'Show section choices before small textbook review note');
 assert.match(css,/body\.chapter-overview-active \.class-dock\{display:none!important\}/,'Floating class dock must not obscure hub cards');
 assert.match(css,/body\.chapter-overview-active \.app-shell\{height:100dvh!important/,'Chapter content fills viewport once grade dock is removed');
-assert.match(hubCss,/\.chapter-hub \.hub-question-breakdown\{[\s\S]*?border:0/,'Replace large statistics callout with quiet compact text');
+assert.doesNotMatch(hub+hubCss,/hub-question-breakdown/,'Section counts appear once');
 const discover=read('site/assets/discovery.js'),discoverCss=read('site/assets/discovery.css');
 assert.match(discover,/class="discover-class-header"/,'Directory has one compact class heading');
 assert.match(discover,/class="discover-class-switch" data-switch-class/,'Class heading is an accessible class selector');
-assert.match(discover,/class="discover-directory-list"/,'Chapter list starts directly after compact header');
+assert.ok(discover.indexOf('id="discover-search"')<discover.indexOf('class="discover-directory-list"'),'Search precedes the chapter list');
+assert.doesNotMatch(discover,/discover-jump/,'The chapter list is the only chapter picker in the directory');
 assert.match(discover,/class="discover-class-options"/,'Class switcher expands inline, not over chapter cards');
 assert.ok(!discover.includes("body='<section class=\"discover-directory-head\">'"),'Oversized introductory class panel must be removed');
 assert.match(discoverCss,/\.discover-class-options\[hidden\]\{display:none!important\}/,'Collapsed class options must not take space');

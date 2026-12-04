@@ -17,7 +17,7 @@
     en: {
       install: 'Install Samacheer Maths', about: 'About Samacheer Maths', details: 'App details', publishedBy: 'Published by VER labs', close: 'Close',
       title: 'Samacheer Maths',
-      offlineWeb: 'Downloaded lessons can be read offline while they’re stored on this device. Open a lesson online first. Videos and official exam PDFs require an internet connection.',
+      offlineWeb: 'Open lessons online first. Saved lessons work offline on this device. Videos and exam PDF downloads need internet.',
       offlineAndroid: 'Works completely offline for all Class 9 and Class 10 chapters, step-by-step solutions, concepts, and diagrams. Optional video lessons require an internet connection.',
       versionLabel: v => `Version ${v} · Published by VER labs`,
       privacy: 'Privacy Policy',
@@ -37,7 +37,7 @@
     ta: {
       install: 'சமச்சீர் கணிதம் செயலியை நிறுவுக', about: 'சமச்சீர் கணிதம் பற்றி', details: 'செயலி விவரங்கள்', publishedBy: 'VER labs வெளியீடு', close: 'மூடு',
       title: 'சமச்சீர் கணிதம்',
-      offlineWeb: 'பதிவிறக்கிய பாடங்கள் இந்தச் சாதனத்தில் இருக்கும் வரை இணையமின்றிப் படிக்கலாம். பாடத்தை முதலில் இணைய இணைப்புடன் திறக்கவும். காணொளிகளுக்கும் அதிகாரப்பூர்வத் தேர்வு PDF கோப்புகளுக்கும் இணையம் தேவை.',
+      offlineWeb: 'பாடங்களை முதலில் இணையத்துடன் திறக்கவும். சேமித்த பாடங்களை இச்சாதனத்தில் இணையமின்றிப் படிக்கலாம். காணொளிகளுக்கும் தேர்வு PDF பதிவிறக்கங்களுக்கும் இணையம் தேவை.',
       offlineAndroid: '9 மற்றும் 10 ஆம் வகுப்புகளின் அனைத்து அத்தியாயங்கள், படிப்படியான தீர்வுகள், கருத்துகள் மற்றும் படங்கள் முழுமையாக இணையமின்றி இயங்கும். விருப்பக் காணொளிப் பாடங்களுக்கு மட்டும் இணைய இணைப்பு தேவை.',
       versionLabel: v => `பதிப்பு ${v} · VER labs வெளியீடு`,
       privacy: 'தனியுரிமைக் கொள்கை',

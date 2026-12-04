@@ -7,16 +7,10 @@
   const displayMath=value=>window.TriggleNotation?.renderLatex?.(value.latex,{displayMode:true,fallback:value.fallback})||e(value.fallback);
   const texts={
     en:{
-      eyebrow:'YOUR CHAPTER',choose:'Choose a section',
-      intro:'Choose one section. You can come back here whenever you want.',
       concepts:'Concepts',examples:'Worked Examples',exercises:'Exercises',exerciseSingle:'Exercise',unitExercise:'Unit Exercise',quizzes:'Quizzes',activities:'Thinking Corner & Activities',
-      conceptsHint:'Learn ideas with short, interactive explanations',
-      examplesHint:'Study questions solved step by step',
-      exercisesHint:'Choose a numbered exercise to start solving',
-      quizzesHint:'Check what you remember',activitiesHint:'Open textbook thinking questions and activities with worked answers',
       available:'available',soon:'More coming',checks:'quick checks',questions:'questions',worked:'examples',
       back:'Back to chapter',classBack:'Back to all chapters',home:'Home',
-      resources:'Textbook references and chapter information',navigate:'Jump to a section',choosePrompt:'Choose a section…',
+      resources:'Textbook references',
       learning:'Explore the concepts',noneConcept:'Concept lessons for this chapter are coming soon. There is no concept activity here yet.',
       practiceInstead:'You can still explore questions with complete step-by-step solutions in Exercises.',
       noneWorked:'No questions in this chapter are explicitly labelled worked examples yet.',
@@ -32,7 +26,6 @@
       navigation:'Chapter sections',review:'Editorial review',sources:'Source books',
       sectionStatus:'Chapter under development · more lessons coming.',
       learningStatus:'Textbook verification is in progress.',
-      questionBreakdown:(total,examples,exercises,quizzes)=>`${exercises} exercises & practice · ${quizzes} quick checks`,
       returnHelp:'Use the chapter menu to switch between Concepts, Exercises and Quizzes.',
       selectQuestion:'Choose an exercise',group:'Exercise group',jumpConcept:'Open a concept',lab:'Venn diagram lab',
       existingExamples:'Some worked examples are available',noPublished:'Complete chapter review is still pending',
@@ -40,16 +33,10 @@
        exerciseCoverageNote:(count)=>`Exercise 1.1 · ${count} of 30 textbook subparts available. All 30 Exercise 1.1 subparts follow the source-checked 2025 EN/Tamil textbook pages. Exercises 1.2–1.7 still require textbook comparison. Independent Tamil editorial review remains pending.`
     },
     ta:{
-      eyebrow:'உங்கள் அத்தியாயம்',choose:'ஒரு பகுதியைத் தேர்ந்தெடுக்கவும்',
-      intro:'ஒரு பகுதியைத் தேர்ந்தெடுக்கவும். எப்போது வேண்டுமானாலும் இங்கு திரும்பலாம்.',
       concepts:'கருத்துகள்',examples:'தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்',exercises:'பயிற்சிகள்',exerciseSingle:'பயிற்சி',unitExercise:'அலகுப் பயிற்சி',quizzes:'சிறு தேர்வுகள்',activities:'சிந்தனை மூலை & செயல்பாடுகள்',
-      conceptsHint:'சிறு விளக்கங்களுடன் செயல்வழியாகக் கற்றுக்கொள்ளுங்கள்',
-      examplesHint:'படிப்படியாகத் தீர்க்கப்பட்ட வினாக்களைப் பாருங்கள்',
-      exercisesHint:'பயிற்சி எண்ணைத் தேர்ந்தெடுத்து வினாக்களுக்குச் செல்லுங்கள்',
-      quizzesHint:'நினைவில் உள்ளதைச் சரிபாருங்கள்',activitiesHint:'பாடநூல் சிந்தனை வினாக்களும் செயல்பாடுகளும், விளக்க விடைகளுடன்',
       available:'கிடைக்கிறது',soon:'மேலும் உருவாகின்றன',checks:'சிறு வினாக்கள்',questions:'வினாக்கள்',worked:'எடுத்துக்காட்டுகள்',
       back:'அத்தியாயத்திற்குத் திரும்பு',classBack:'அனைத்து அத்தியாயங்களுக்கும் திரும்பு',home:'முகப்பு',
-      resources:'பாடநூல் குறிப்புகள் மற்றும் அத்தியாய விவரம்',navigate:'பகுதிக்குச் செல்லுங்கள்',choosePrompt:'ஒரு பகுதியைத் தேர்ந்தெடுக்கவும்…',
+      resources:'பாடநூல் குறிப்புகள்',
       learning:'கருத்துகளை ஆராயுங்கள்',noneConcept:'இந்த அத்தியாயத்திற்கான கருத்துப் பாடங்கள் உருவாக்கப்படுகின்றன. இங்கு இன்னும் செயல்வழிப் பாடங்கள் இல்லை.',
       practiceInstead:'பயிற்சிகள் பகுதியில் உள்ள வினாக்களின் படிப்படியான தீர்வுகளைப் பயன்படுத்தலாம்.',
       noneWorked:'இந்த அத்தியாயத்தில் எடுத்துக்காட்டு எனத் தனியாகக் குறிக்கப்பட்ட வினாக்கள் இன்னும் இல்லை.',
@@ -65,7 +52,6 @@
       navigation:'அத்தியாயப் பகுதிகள்',review:'மீளாய்வு நிலை',sources:'பாடநூல் ஆதாரங்கள்',
       sectionStatus:'மேலும் பாடங்கள் உருவாக்கப்படுகின்றன.',
       learningStatus:'பாடநூல் ஒப்பீடு இன்னும் நடைபெறுகிறது.',
-      questionBreakdown:(total,examples,exercises,quizzes)=>`${exercises} பயிற்சி வினாக்கள் · ${quizzes} சிறு சோதனைகள்`,
       returnHelp:'கருத்துகள், எடுத்துக்காட்டுகள், பயிற்சிகள் மற்றும் சிறு தேர்வுகளுக்குச் செல்ல அத்தியாயத் தேர்வைப் பயன்படுத்துங்கள்.',
       selectQuestion:'ஒரு வினாவைத் தேர்ந்தெடுக்கவும்',group:'பயிற்சித் தொகுதி',jumpConcept:'கருத்தைப் படிக்கவும்',lab:'வென் பட ஆய்வகம்',
       existingExamples:'சில தீர்க்கப்பட்ட எடுத்துக்காட்டுகள் உள்ளன',noPublished:'முழு அத்தியாய மீளாய்வு இன்னும் முடியவில்லை',
@@ -412,7 +398,8 @@
     const seconds=Math.round(Number(media.durationSeconds)||0);
     const durationLabel=seconds?Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0'):'';
     const durationSuffix=durationLabel?' · '+durationLabel:'';
-    button.textContent=(ta?'▶ காணொளி விளக்கம் · ஆங்கிலக் குரல்':'▶ Watch video explanation')+durationSuffix;
+    const play=document.createElement('span');play.textContent='▶';play.setAttribute('aria-hidden','true');
+    button.append(play,(ta?' காணொளி விளக்கம் · ஆங்கிலக் குரல்':' Watch video')+durationSuffix);
     const anchor=panel.querySelector('.sp2-recall') || panel.querySelector('.sp2-lesson-note');
     const studioHeading=panel.querySelector('.g10ch4-studio')&&panel.querySelector('.sp2-concept-heading');
     if(studioHeading)studioHeading.after(button);
@@ -428,27 +415,26 @@
        const area=stage.id==='g10-ch5-area-triangle';
        const distance=stage.id==='g9-ch5-distance-formula';
        title.textContent=mensuration ? stage.title[lang] : distance
-         ?(ta?'இரு புள்ளிகளுக்கு இடையேயான தொலைவு (ஆங்கிலக் குரல்)':'Why the distance formula works')
+         ?(ta?'இரு புள்ளிகளுக்கு இடையேயான தொலைவு':'Why the distance formula works')
          :area
-         ?(ta?'ஆயத்தொலைவுகள் மூலம் முக்கோணத்தின் பரப்பு (ஆங்கிலக் குரல்)':'Area of a triangle from coordinates')
+         ?(ta?'ஆயத்தொலைவுகள் மூலம் முக்கோணத்தின் பரப்பு':'Area of a triangle from coordinates')
          :thales
-         ?(ta?'தேல்ஸ் தேற்றம் — அடிப்படை விகிதசமத் தேற்றம் (ஆங்கிலக் குரல்)':'Thales theorem — the proportionality of parallel lines')
+         ?(ta?'தேல்ஸ் தேற்றம் — அடிப்படை விகிதசமத் தேற்றம்':'Thales theorem — the proportionality of parallel lines')
          :(discriminant
-           ?(ta?'தன்மைக்காட்டி — மூலங்களின் தன்மை (ஆங்கிலக் குரல்)':'The discriminant — nature of roots')
+           ?(ta?'தன்மைக்காட்டி — மூலங்களின் தன்மை':'The discriminant — nature of roots')
            :(ta?(gp?'பெருக்குத்தொடரின் கூட்டுத்தொகை — நீக்கும் முறை':'கூட்டுத்தொடர் தொகை — இணைத்துக் கூட்டுதல்'):
              (gp?'Geometric series — discover cancellation':'Arithmetic progression — pairing the ends')));
+      if(ta)title.textContent+=' · ஆங்கிலக் குரல்';
       const close=document.createElement('button');close.type='button';close.className='sp2-concept-video-close';
-      close.textContent=ta?'✕ மூடு':'✕ Close';close.setAttribute('aria-label',ta?'காணொளியை மூடு':'Close visual lesson');
+      close.textContent='×';close.setAttribute('aria-label',ta?'காணொளியை மூடு':'Close video');
       header.append(title,close);
       const video=document.createElement('video');video.controls=true;video.playsInline=true;
       video.preload='none';video.src=url.href;video.setAttribute('aria-label',title.textContent);
-      const note=document.createElement('p');note.className='sp2-concept-video-note';
-      note.textContent=ta?'ஆங்கிலக் குரல் · சிந்திக்க வேண்டுமென்றால் இடைநிறுத்துங்கள்':'Pause whenever you need more thinking time.';
       const error=document.createElement('p');error.className='sp2-concept-video-note';
       error.hidden=true;error.setAttribute('role','alert');
       error.textContent=ta?'தற்போது காணொளியை இயக்க முடியவில்லை. எழுத்து விளக்கம் தொடர்ந்து கிடைக்கும்.':'Video is temporarily unavailable. The written lesson still works.';
-      video.addEventListener('error',()=>{error.hidden=false;note.hidden=true;});
-      dialog.setAttribute('aria-labelledby',title.id);dialog.append(header,video,note,error);document.body.append(dialog);
+      video.addEventListener('error',()=>{error.hidden=false;});
+      dialog.setAttribute('aria-labelledby',title.id);dialog.append(header,video,error);document.body.append(dialog);
       dialog.addEventListener('close',()=>{
         video.pause();video.removeAttribute('src');video.load();dialog.remove();
         if(button.isConnected)button.focus({preventScroll:true});
@@ -752,7 +738,6 @@
     const symbols={concepts:'concept',exercises:'exercises',quizzes:'check',activities:'explore'};
     const available={concepts:stages.length>0,examples:counts.examples>0,exercises:counts.exercises>0,quizzes:counts.quizzes>0,activities:counts.activities>0};
     const labelFor=kind=>({concepts:t.concepts,examples:t.examples,exercises:t.exercises,quizzes:t.quizzes,activities:t.activities})[kind];
-    const noteFor=kind=>({concepts:t.conceptsHint,examples:t.examplesHint,exercises:t.exercisesHint,quizzes:t.quizzesHint,activities:t.activitiesHint})[kind];
     const countFor=kind=>available[kind]?
       counts[kind]+' '+(kind==='concepts'?t.available:kind==='examples'?t.worked:kind==='quizzes'?t.checks:t.questions):t.soon;
     root.replaceChildren();
@@ -790,24 +775,14 @@
     }
     root.append(heading);
     if(!section){
-      const grade9Pilot=chapter.id==='g9-ch1'||chapter.id==='g9-ch2';
-      if(grade9Pilot){
-        const breakdown=document.createElement('p');
-        breakdown.className='hub-question-breakdown';
-        breakdown.textContent=t.questionBreakdown(questions.length,counts.examples,counts.exercises,counts.quizzes);
-        root.append(breakdown);
-      }
       const menu=document.createElement('nav');menu.className='hub-section-menu';
       menu.setAttribute('aria-label',t.navigation);
-      menu.innerHTML='<h3>'+e(t.choose)+'</h3>';
       const grid=document.createElement('div');grid.className='hub-section-grid';
-      grid.setAttribute('role','group');grid.setAttribute('aria-label',t.navigation);
       kinds.forEach(kind=>{
         const b=document.createElement('button');b.type='button';b.dataset.hubSection=kind;
         b.className='hub-section-card'+(available[kind]?'':' is-upcoming');
         b.innerHTML='<span class="hub-section-icon" aria-hidden="true">'+(window.TriggleGlyph?.icon(symbols[kind])||'')+'</span>'+
           '<strong>'+e(labelFor(kind))+'</strong>'+
-          '<span class="hub-section-description">'+e(noteFor(kind))+'</span>'+
           '<span class="hub-section-count">'+e(countFor(kind))+'</span>'+
           '<span class="hub-section-arrow" aria-hidden="true">'+(window.TriggleGlyph?.icon('next')||'→')+'</span>';
         b.addEventListener('click',()=>onSection(kind));
@@ -817,10 +792,10 @@
       // Keep honest editorial status visible, without pushing the section cards
       // below a second introduction and a large callout.
       const metadata=document.createElement('p');metadata.className='hub-stage-note';
-      metadata.textContent=grade9Pilot?t.learningStatus:((stages.length>0&&available.exercises)?t.learningStatus:t.sectionStatus);
+      metadata.textContent=stages.length>0&&available.exercises?t.learningStatus:t.sectionStatus;
       root.append(metadata);
       const footer=document.createElement('div');footer.className='hub-footer';
-      footer.append(mk('ⓘ '+t.resources,()=>onSection('sources'),'hub-resource-link'));
+      footer.append(mk(t.resources,()=>onSection('sources'),'hub-resource-link'));
       root.append(footer);
       return;
     }
@@ -903,7 +878,7 @@
           const button=document.createElement('button');
           button.type='button';button.className='hub-exercise-link';button.dataset.exercise=key;
           const label=document.createElement('strong');label.textContent=name;
-          const count=document.createElement('small');count.textContent=items.length+' '+t.questions+' '+t.available;
+          const count=document.createElement('small');count.textContent=items.length+' '+(lang==='en'&&items.length===1?'question':t.questions);
           const arrow=document.createElement('span');arrow.className='hub-exercise-arrow';arrow.textContent='›';arrow.setAttribute('aria-hidden','true');
           button.append(label,count,arrow);
           button.addEventListener('click',()=>onQuestion(items[0]));

@@ -104,13 +104,13 @@ html[lang="ta"] .ver-loading [lang="en"] { display: none; }
   box-shadow: none;
 }
 
-.ver-glyph :is(.sidebar, .sidebar-foot, .sidebar-search-bottom) { background: var(--ver-paper); }
+.ver-glyph :is(.sidebar, .sidebar-foot) { background: var(--ver-paper); }
 .ver-glyph .sidebar[inert] { content-visibility: hidden; }
 .ver-glyph :is(.sidebar .side-grade, .sidebar .chapter-link, .sidebar-chapter-sections button) {
   border-radius: var(--ver-radius);
   box-shadow: none;
 }
-.ver-glyph .sidebar :is(.chapter-link small, .sidebar-search-bottom p),
+.ver-glyph .sidebar .chapter-link small,
 .ver-glyph .sidebar .search-field input::placeholder {
   color: var(--ver-muted);
   opacity: 1;

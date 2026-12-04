@@ -374,9 +374,7 @@ function paperCard(paper) {
   download.prepend(icon('download'));
   const actions = el('div', null, 'ep-card-actions');
   actions.append(practice, download);
-  const documentIcon = icon('papers');
-  documentIcon.classList.add('ep-card-icon');
-  card.append(documentIcon, heading, actions);
+  card.append(heading, actions);
   if (Number.isInteger(summary?.worked) && summary.worked < summary.total) {
     card.append(el('p', summary.worked ? t.partial : t.none, 'ep-card-status'));
   }
@@ -531,9 +529,9 @@ function chapterFilters(chapter, rows) {
   marks.append(marksLabel);
   const values = [...new Set(inChapter(chapter).map(q => q.marks))].sort((a, b) => a - b);
   for (const mark of ['', ...values]) {
-    const label = mark ? (isGrade12() ? t.marks(mark) : String(mark)) : t.all;
+    const label = mark ? String(mark) : t.all;
     const anchor = internal(label, chapterState(chapter, { year: route.year, marks: mark }), 'ep-filter-link');
-    if (mark && !isGrade12()) anchor.setAttribute('aria-label', t.marks(mark));
+    if (mark) anchor.setAttribute('aria-label', t.marks(mark));
     anchor.dataset.filterMarks = String(mark);
     if (String(mark) === route.marks) {
       anchor.setAttribute('aria-current', 'true');
@@ -600,10 +598,10 @@ function chapterPage(chapter) {
       li.append(anchor);
       list.append(li);
     }
-    body.push(titled('section', t.related, el('p', t.relatedIntro), list));
+    body.push(titled('section', t.related, list));
   }
   const title = chapterTitle(chapter);
-  setPage(title, body, [[examClass()], [t.allChapters, chapterState()], [t.chapter(chapter.id)]], chapter.id);
+  setPage(title, body, [[examClass()], [t.allChapters, chapterState()]], chapter.id);
 }
 
 function promptBody(prompt, cls) {

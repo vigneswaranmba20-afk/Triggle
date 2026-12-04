@@ -32,6 +32,7 @@ window.TriggleFeedback = Object.freeze({
     hint: ['<path d="M9 18h6m-5 3h4M8 14a6 6 0 1 1 8 0l-1 2H9Z"/>'],
     figure: ['<path d="M3 19 10 5l11 14ZM10 5v14m0-3h3v3"/>'],
     papers: ['<path d="M8 3h8l4 4v14H8zM16 3v5h4M11 12h6m-6 4h6M5 18H4V6h1"/>'],
+    search: ['<circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4.5 4.5"/>'],
     download: ['<path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>'],
     exercises: ['<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>'],
     home: ['<path d="m3 10 9-7 9 7M5 9v11h5v-6h4v6h5V9"/>'],

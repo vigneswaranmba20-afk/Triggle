@@ -135,7 +135,7 @@ async function run(){
       const dialog=page.locator('.sp2-concept-video-dialog');
       const video=dialog.locator('video');
       await page.goto(base+'/index.html?class=10&chapter=g10-ch7&section=concepts&concept=1');
-      await page.getByRole('button',{name:/Watch video explanation/}).click();
+      await page.getByRole('button',{name:/^Watch video/}).click();
       assert.equal(await video.getAttribute('src'),'https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch7-cylinder-surface-area/eb43f9acdb47ccec08209731a0fcdeb9936b0f3152a1618b5c87c77bf884e033.mp4');
       await dialog.getByRole('button',{name:'Close visual lesson'}).click();
       await page.locator('#langTa').click();

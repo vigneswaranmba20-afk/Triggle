@@ -277,13 +277,11 @@
 }
 .ep-filters {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: .65rem;
   width: 100%;
   max-width: var(--ver-reader-width);
-  padding: .75rem;
-  border: 1px solid var(--bond-border);
-  border-radius: var(--ver-radius-surface);
-  background: var(--surface-content);
+  margin-block: .25rem .75rem;
 }
 .ep-mark-filters, .ep-year-filter {
   display: flex;
@@ -322,7 +320,7 @@
 }
 .ep-filters :is(a, select):focus-visible { outline: 2px solid var(--bond-burgundy); outline-offset: 2px; }
 .ep-year-select { position: relative; display: inline-flex; min-width: 0; max-width: 100%; }
-#epYear { appearance: none; padding-inline-end: 2rem; }
+#epYear { appearance: none; min-width: 0; padding-inline-end: 2rem; }
 .ep-year-select::after {
   position: absolute;
   inset-inline-end: .8rem;
@@ -590,18 +588,6 @@
   background: var(--editorial-white);
 }
 
-.ep-card-icon {
-  display: grid;
-  flex: none;
-  place-items: center;
-  width: 2rem;
-  height: 2rem;
-  border-radius: .4375rem;
-  background: var(--editorial-tint);
-  color: var(--editorial-accent);
-  --ver-icon: 1.125rem;
-}
-
 .ep-editorial .ep-card-date {
   flex: 1 1 auto;
   color: var(--editorial-text);
@@ -677,7 +663,6 @@
 }
 
 @media (max-width: 25rem) {
-  .ep-editorial .ep-card-icon { width: 1.75rem; height: 1.75rem; }
   .ep-editorial .ep-card-action { padding-inline: .375rem; }
 }
 
@@ -685,15 +670,11 @@
   .ep-paper-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .875rem; }
   .ep-editorial .ep-paper-grid .ep-card {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 1fr);
     padding: 1rem;
     gap: .625rem;
   }
-  .ep-card-icon { grid-column: 2; grid-row: 1; align-self: start; width: 2.375rem; height: 2.375rem; --ver-icon: 1.25rem; }
-  .ep-editorial .ep-card-date { grid-column: 1; grid-row: 1; }
   .ep-card-year { font-size: 2.125rem; }
-  .ep-card-status { grid-column: 1 / -1; grid-row: 2; }
-  .ep-editorial .ep-card-actions { grid-column: 1 / -1; grid-row: 3; }
   .ep-student.ep-editorial .ep-card-action { padding-inline: .75rem; font-size: .875rem; }
 }
 

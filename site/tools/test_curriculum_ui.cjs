@@ -222,9 +222,21 @@ async function main() {
         assert.equal(new URL(page.url()).searchParams.get('browse'),'chapters');
         assert.equal(await page.locator('.discover-chapter-grid [data-chapter]').count(),8);
         assert.equal(await page.locator('#lessonCard').isVisible(),false);
-        await page.locator('#discover-search').fill('Algebra');
+        const search=page.getByRole('searchbox',{name:'Search chapters'});
+        assert.equal(await page.locator('#discover-jump').count(),0,'Chapter cards provide direct navigation');
+        await page.locator('[data-switch-class]').focus();
+        await page.keyboard.press('Tab');
+        assert.ok(await search.evaluate(el=>el===document.activeElement&&el.matches(':focus-visible')),
+          'Keyboard focus reaches search before chapter cards');
+        await search.fill('no-match');
+        assert.equal(await page.locator('[data-filter-status]').innerText(),'No matching chapters. Try another word.');
+        assert.equal(await page.locator('.discover-chapter-grid [data-chapter]:visible').count(),0);
+        await search.fill('Algebra');
         assert.equal(await page.locator('.discover-chapter-grid [data-chapter]:visible').count(),1);
-        await page.locator('#discover-jump').selectOption('g10-ch3');
+        assert.match(await page.locator('.discover-chapter-grid [data-chapter]:visible .discover-chapter-meta').innerText(),/^\d+ concepts$/);
+        await page.keyboard.press('Tab');
+        assert.equal(await page.locator('[data-chapter="g10-ch3"]').evaluate(el=>el===document.activeElement),true);
+        await page.keyboard.press('Enter');
         assert.equal(new URL(page.url()).searchParams.get('chapter'),'g10-ch3');
         assert.equal(await page.locator('#chapterOverviewTitle').innerText(),'Algebra');
         assert.equal(await page.locator('.hub-section-card').count(),3);
@@ -526,23 +538,20 @@ async function main() {
         assert.equal(await page.locator('.crumb-link').count(),1,'Only Class 9 should be in the breadcrumb');
         assert.match(await page.locator('.crumb-link').innerText(),/Class 9/);
         assert.doesNotMatch(await page.locator('.crumb-link').innerText(),/Set Language/);
-        assert.equal(await page.locator('.hub-section-menu h3').innerText(),'Choose a section');
+        assert.equal(await page.getByRole('navigation',{name:'Chapter sections'}).filter({has:page.locator('.hub-section-grid')}).count(),1);
         assert.equal(await page.locator('.hub-section-card').count(),4);
-        assert.doesNotMatch(await page.locator('.hub-question-breakdown').innerText(),/worked examples/i);
+        assert.equal(await page.locator('.hub-section-menu h3,.hub-question-breakdown,.hub-section-description').count(),0);
+        assert.deepEqual(await page.locator('.hub-section-count').allTextContents(),['7 available','120 questions','7 quick checks','18 questions']);
         const layout=await page.evaluate(()=>{
           const card=document.querySelector('.hub-section-card').getBoundingClientRect();
           const nav=document.querySelector('.class-dock');
           const intro=document.querySelector('.hub-header').getBoundingClientRect();
-          const counts=document.querySelector('.hub-question-breakdown');
-          const countBox=counts.getBoundingClientRect();
           return {cardTop:card.top,cardLeft:card.left,cardRight:card.right,
-            cardWidth:card.width,headerBottom:intro.bottom,countsTop:countBox.top,
-            countBorder:getComputedStyle(counts).borderTopWidth,
+            cardWidth:card.width,headerBottom:intro.bottom,
             dock:getComputedStyle(nav).display,screen:innerHeight,viewport:innerWidth};
         });
         assert.ok(layout.cardTop<layout.screen-90,'Learning choices must be visible above the fold: '+JSON.stringify(layout));
         assert.ok(layout.cardLeft>=-1&&layout.cardRight<=layout.viewport+1,'Cards must fit narrow phones');
-        assert.equal(layout.countBorder,'0px','Counts should not be a large boxed callout');
         if(width<=800){
           assert.equal(layout.dock,'none','Floating Class 9–12 bar must not cover chapter content');
           const first=page.locator('.hub-section-card').first();
@@ -581,7 +590,8 @@ async function main() {
       assert.match(await page.locator('.crumb-link').innerText(),/வகுப்பு 9/);
       assert.equal(await page.locator('.crumb-link').count(),1);
       assert.equal(await page.locator('.hub-intro').count(),0);
-      assert.match(await page.locator('.hub-section-menu h3').innerText(),/ஒரு பகுதியைத்/);
+      assert.equal(await page.getByRole('navigation',{name:'அத்தியாயப் பகுதிகள்'}).filter({has:page.locator('.hub-section-grid')}).count(),1);
+      assert.deepEqual(await page.locator('.hub-section-count').allTextContents(),['7 கிடைக்கிறது','120 வினாக்கள்','7 சிறு வினாக்கள்','18 வினாக்கள்']);
       assert.equal(await page.locator('.class-dock').isVisible(),false);
       await page.locator('.hub-section-card[data-hub-section="exercises"]').click();
       assert.equal(new URL(page.url()).searchParams.get('section'),'exercises');
@@ -681,10 +691,10 @@ async function main() {
        assert.equal(await page.locator('#exerciseList [data-section]').count(),4);
        assert.equal(await page.locator('#exerciseList [data-section="examples"]').count(),0);
        const order=await page.evaluate(()=>{
-         const list=document.querySelector('#exerciseList'),search=document.querySelector('.sidebar-search-bottom');
-         return !!(list.compareDocumentPosition(search)&Node.DOCUMENT_POSITION_FOLLOWING);
+         const list=document.querySelector('#exerciseList'),search=document.querySelector('.sidebar-search');
+         return !!(search.compareDocumentPosition(list)&Node.DOCUMENT_POSITION_FOLLOWING);
        });
-       assert.ok(order,'Optional search stays below chapter navigation');
+       assert.ok(order,'Search precedes chapter navigation');
        await page.locator('#exerciseList [data-section="exercises"]').click();
       assert.equal(new URL(page.url()).searchParams.get('section'),'exercises');
       await page.locator('.hub-exercise-link').first().click();

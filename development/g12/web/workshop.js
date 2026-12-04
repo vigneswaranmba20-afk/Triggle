@@ -72,7 +72,6 @@ const Workshop = (() => {
       if(!b)return;
       const correct=Number(b.dataset.answer)===original.scenes[scene()].answer;
       const msg=widget.querySelector('[data-feedback]');msg.className=correct?'good-text':'bad-text';
-      if(correct){void msg.offsetWidth;msg.classList.add('burst');}
     });
     if(lang==='en')return;
     const phrases=new Map(Object.entries(messages));

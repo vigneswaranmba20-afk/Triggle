@@ -8,11 +8,10 @@
       eyebrow:'WELCOME TO SAMACHEER MATHS',heading:'Maths should make sense.',
       desc:'Explore one idea, see why it works, and solve the next problem yourself. Mathematics for Classes 9–10, in English and Tamil.',
       start:'Start learning',discover:'Find a chapter',
-      find:'Search by chapter or topic',findPlaceholder:'Try algebra, sets, கண மொழி...',
-      quick:'Jump straight to a chapter',choose:'Choose a chapter…',
+      find:'Search chapters',matches:count=>count===1?'1 matching chapter':count+' matching chapters',
       classes:'Choose your class',class:'Class',chapter:'Chapter',
       mapped:'Chapters mapped',questions:'Existing questions',
-      readytag:'Interactive mini-lessons available',planned:'Chapter mapped · More lessons coming',
+      concepts:count=>count===1?'1 concept':count+' concepts',planned:'Concepts coming soon',
       learn:'Understand one idea',explore:'Explore a visual',practice:'Try on paper',
       step1:'Short, clear explanations in your language.',
       step2:'Move a shape or number to understand the rule.',
@@ -32,11 +31,10 @@
       eyebrow:'சமச்சீர் கணிதத்திற்கு நல்வரவு',heading:'கணிதம் எளிதாகப் புரியட்டும்.',
       desc:'ஒரு கருத்தை ஆராய்ந்து, அது ஏன் சரி என்பதைப் புரிந்து, அடுத்த கணக்கை நீங்களே செய்யுங்கள். 9–10 வகுப்புகளுக்கான ஆங்கில, தமிழ்வழிக் கணிதம்.',
       start:'கற்கத் தொடங்கு',discover:'அத்தியாயத்தைத் தேடுக',
-      find:'அத்தியாயம் அல்லது தலைப்பைத் தேடுக',findPlaceholder:'இயற்கணிதம், கண மொழி, trigonometry...',
-      quick:'நேராக அத்தியாயத்திற்குச் செல்ல',choose:'அத்தியாயத்தைத் தேர்ந்தெடுக்கவும்…',
+      find:'அத்தியாயங்களைத் தேடுக',matches:count=>count+' அத்தியாயங்கள் பொருந்துகின்றன',
       classes:'உங்கள் வகுப்பைத் தேர்ந்தெடுக்கவும்',class:'வகுப்பு',chapter:'அத்தியாயம்',
       mapped:'அத்தியாயங்கள் வரைபடமாக்கப்பட்டன',questions:'ஏற்கெனவே உள்ள வினாக்கள்',
-      readytag:'சிறு செயல்வழிப் பாடங்கள் உள்ளன',planned:'அத்தியாயம் பட்டியலில் உள்ளது · பாடங்கள் உருவாகின்றன',
+      concepts:count=>count+' கருத்துகள்',planned:'கருத்துப் பாடங்கள் விரைவில்',
       learn:'ஒரு கருத்தைப் புரிந்துகொள்',explore:'காட்சியில் ஆராய்க',practice:'தாளில் முயல்க',
       step1:'உங்கள் மொழியில் தெளிவான சிறு விளக்கங்கள்.',
       step2:'ஒரு படம் அல்லது எண்ணை மாற்றி விதியை அறிக.',
@@ -94,14 +92,8 @@
         '<span class="discover-chapter-number">'+escapeHtml(t.chapter)+' '+c.number+'</span>'+
         '<strong>'+escapeHtml(tr(c.title))+'</strong>'+
         '<span class="discover-chapter-meta'+(available?' is-ready':'')+'">'+
-        (available?'✦ '+count+' '+escapeHtml(t.readytag):escapeHtml(t.planned))+'</span>'+
+        escapeHtml(available?t.concepts(count):t.planned)+'</span>'+
         '<span class="discover-card-arrow" aria-hidden="true">'+(window.TriggleGlyph?.icon('next')||'→')+'</span></a>';
-    }
-    function jumpOptions(selectedGrade){
-      return '<option value="">'+escapeHtml(t.choose)+'</option>'+visibleGrades.filter(g=>!selectedGrade||selectedGrade===g.grade)
-        .map(g=>'<optgroup label="'+escapeHtml(t.class)+' '+g.grade+'">'+g.chapters.map(c=>
-          '<option value="'+escapeHtml(c.id)+'">'+escapeHtml(t.chapter)+' '+c.number+' · '+escapeHtml(tr(c.title))+'</option>'
-        ).join('')+'</optgroup>').join('');
     }
     function gradeCard(g){
       return `<a href="${escapeHtml(routeHref({class:g.grade}))}" data-grade="${g.grade}" class="discover-grade discover-grade-${g.grade}">
@@ -196,21 +188,21 @@
       </div>`;
     }else{
       const g=visibleGrades.find(x=>x.grade===grade)||visibleGrades[0];
-      // Chapter-first directory: a single compact, interactive heading followed
-      // immediately by Chapter 1. Class switching expands in document flow.
       body='<header class="discover-class-header">'+
         '<h1><button type="button" class="discover-class-switch" data-switch-class aria-controls="discover-class-options" aria-expanded="false" aria-label="'+escapeHtml(t.class+' '+g.grade+' '+t.mathematics+' · '+t.chooseClass)+'">'+
         escapeHtml(t.class)+' '+g.grade+' '+escapeHtml(t.mathematics)+' <span aria-hidden="true">⌄</span></button></h1>'+
         '<span class="discover-class-count">'+g.chapters.length+' '+escapeHtml(t.chapterCount)+'</span></header>'+
         '<div id="discover-class-options" class="discover-class-options" role="group" aria-label="'+escapeHtml(t.chooseClass)+'" hidden>'+
         visibleGrades.map(option=>'<button type="button" class="discover-class-option'+(option.grade===g.grade?' is-current':'')+'" data-grade="'+option.grade+'" aria-pressed="'+(option.grade===g.grade)+'">'+escapeHtml(t.class)+' '+option.grade+'</button>').join('')+'</div>'+
+        '<div class="discover-search" role="search" aria-label="'+escapeHtml(t.find)+'">'+
+        '<label for="discover-search" class="discover-search-label">'+
+        '<span class="discover-visually-hidden">'+escapeHtml(t.find)+'</span>'+
+        (window.TriggleGlyph?.icon('search')||'')+'</label>'+
+        '<input id="discover-search" type="search" autocomplete="off" enterkeyhint="search" placeholder="'+escapeHtml(t.find)+'">'+
+        '</div>'+
+        '<p class="discover-filter-status discover-visually-hidden" data-filter-status role="status"></p>'+
         '<section class="discover-directory-list" aria-label="'+escapeHtml(t.allChapters)+'">'+
-        '<div class="discover-chapter-grid" data-chapter-grid>'+g.chapters.map(c=>chapterCard({grade:g.grade,chapter:c})).join('')+'</div></section>'+
-        '<section class="discover-section discover-find"><label for="discover-search">'+escapeHtml(t.find)+'</label>'+
-        '<input id="discover-search" data-search type="search" autocomplete="off" enterkeyhint="search" placeholder="'+escapeHtml(t.findPlaceholder)+'">'+
-        '<p class="discover-filter-status" data-filter-status role="status"></p>'+
-        '<label for="discover-jump">'+escapeHtml(t.quick)+'</label>'+
-        '<select id="discover-jump" data-jump>'+jumpOptions(g.grade)+'</select></section>';
+        '<div class="discover-chapter-grid" data-chapter-grid>'+g.chapters.map(c=>chapterCard({grade:g.grade,chapter:c})).join('')+'</div></section>';
     }
     root.innerHTML=body;
     const switchClass=root.querySelector('[data-switch-class]');
@@ -244,30 +236,25 @@
       const entry=chapters.find(x=>x.chapter.id===id);
       if(entry)openChapter(entry.grade,entry.chapter);
     }));
-    root.querySelector('[data-jump]')?.addEventListener('change',e=>{
-      const entry=chapters.find(x=>x.chapter.id===e.target.value);
-      if(entry)openChapter(entry.grade,entry.chapter);
-    });
-    const search=root.querySelector('[data-search]');
-    if(search)search.addEventListener('input',()=>{
-      const query=search.value.trim().toLocaleLowerCase(),items=chapters.filter(x=>
-        (mode==='home'||x.grade===grade)&&[x.chapter.title.en,x.chapter.title.ta,x.chapter.number,String(x.grade),t.class+' '+x.grade].join(' ').toLocaleLowerCase().includes(query)
-      );
-      if(mode==='home'){
-        const results=root.querySelector('[data-results]');
-        results.hidden=!query;
-        if(!query){results.replaceChildren();return;}
-        results.innerHTML=items.slice(0,10).map(x=>chapterCard(x)).join('')||'<p class="discover-empty">'+escapeHtml(t.empty)+'</p>';
-        results.querySelectorAll('[data-chapter]').forEach(b=>b.addEventListener('click',e=>{
-          if(b.tagName==='A'){if(!plainClick(e))return;e.preventDefault();}
-          const entry=items.find(x=>x.chapter.id===b.dataset.chapter);
-          if(entry)openChapter(entry.grade,entry.chapter);
-        }));
-      }else{
-        root.querySelectorAll('[data-chapter-grid] [data-chapter]').forEach(b=>{b.hidden=!items.some(x=>x.chapter.id===b.dataset.chapter);});
-        root.querySelector('[data-filter-status]').textContent=items.length+' / '+grades.find(x=>x.grade===grade).chapters.length;
-      }
-    });
+    const search=root.querySelector('#discover-search');
+    if(search){
+      const status=root.querySelector('[data-filter-status]');
+      const cards=[...root.querySelectorAll('[data-chapter-grid] [data-chapter]')].map(card=>{
+        const {title,number}=chapters.find(entry=>entry.chapter.id===card.dataset.chapter).chapter;
+        const terms=[title.en,title.ta,'Chapter '+number,'அத்தியாயம் '+number];
+        return {card,terms:terms.filter(Boolean).map(term=>term.normalize().toLocaleLowerCase())};
+      });
+      search.addEventListener('input',()=>{
+        const query=search.value.trim().normalize().toLocaleLowerCase();
+        let count=0;
+        for(const {card,terms} of cards){
+          card.hidden=!terms.some(term=>term.includes(query));
+          if(!card.hidden)count++;
+        }
+        status.classList.toggle('discover-visually-hidden',count>0);
+        status.textContent=!query?'':count?t.matches(count):t.empty;
+      });
+    }
   }
   window.TriggleDiscovery=Object.freeze({mount});
 })();
