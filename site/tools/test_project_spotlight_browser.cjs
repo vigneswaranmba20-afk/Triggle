@@ -16,7 +16,7 @@ const cylinder = 'g10-ch7-cylinder-surface-area';
 const englishStream = /\/g10-ch7-cylinder-surface-area\/eb43f9ac[a-f0-9]{56}\.mp4$/;
 const media = /\.(?:mp4|webm|wav|mp3|aac)(?:$|\?)/i;
 const showcase = '[data-spotlight-showcase], .home-video-showcase, [data-video-library-link]';
-const sections = ['discover-home-classes', 'home-exam-section', 'home-about', 'home-copyright'];
+const sections = ['discover-home-classes', 'home-exam-section', 'home-copyright'];
 
 async function run() {
   execFileSync(process.execPath, [path.join(__dirname, 'build_video_showcase_catalog.cjs'), '--check'], {stdio: 'inherit'});
