@@ -1,12 +1,12 @@
 'use strict';
 
 const assert = require('node:assert/strict');
-const {chromium} = require('playwright');
+const {chromium, webkit} = require('playwright');
 
-async function check(base) {
+async function check(base, engine) {
   const proxy = !['localhost', '127.0.0.1'].includes(base.hostname) && process.env.HTTPS_PROXY;
-  const browser = await chromium.launch({
-    executablePath: process.env.CHROMIUM_PATH || chromium.executablePath(),
+  const browser = await engine.launch({
+    executablePath: (engine === chromium && process.env.CHROMIUM_PATH) || engine.executablePath(),
     ...(proxy ? {proxy: {server: proxy}} : {})
   });
   try {
@@ -20,8 +20,9 @@ async function check(base) {
       const go = async hash => {
         url.hash = hash;
         const response = await page.goto(url.href);
-        if (response) assert.equal(response.status(), 200, url.href);
+        if (response) assert([200, 304].includes(response.status()), url.href + ' returned ' + response.status());
         await page.waitForFunction(route => document.querySelector('main')?.dataset.route === route, hash);
+        await page.evaluate(() => document.fonts.ready);
         assert.equal(await page.locator('html').getAttribute('lang'), language, hash);
         assert.equal(await page.locator('main h1').count(), 1, hash);
         assert.equal(await page.locator('main .katex-error').count(), 0, hash);
@@ -112,7 +113,7 @@ async function check(base) {
       assert.equal(data.textbookHolds.length, 30);
       assert.deepEqual(heldLinks, new Set(data.textbookHolds));
       assert.deepEqual(errors, []);
-      console.log(`PASS ${language} · ${base.origin} · 12 chapter concept indexes, 53 concept routes, 18 scenes, 143 MCQ answers and 30 held links`);
+      console.log(`PASS ${engine.name()} ${language} · ${base.origin} · 12 chapter concept indexes, 53 concept routes, 18 scenes, 143 MCQ answers and 30 held links`);
       await page.close();
     }
   } finally {
@@ -120,7 +121,8 @@ async function check(base) {
   }
 }
 
-check(new URL(process.argv[2])).catch(error => {
+const engine = process.argv.includes('--webkit') ? webkit : chromium;
+check(new URL(process.argv[2]), engine).catch(error => {
   console.error(error);
   process.exitCode = 1;
 });

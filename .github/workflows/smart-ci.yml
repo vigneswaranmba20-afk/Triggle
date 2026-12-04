@@ -223,6 +223,17 @@ jobs:
       - name: WebKit coordinate line and construction figures
         if: matrix.shard == 2
         run: node site/tools/test_g10_ch5_line_figures_browser.cjs --webkit
+      - name: Grade 12 INFINITY bilingual student routes in WebKit
+        if: matrix.shard == 2
+        run: |
+          set -euo pipefail
+          review="$RUNNER_TEMP/g12-infinity"
+          python3 development/g12/build.py --infinity-review "$review"
+          python3 -m http.server 8124 --bind 127.0.0.1 --directory "$review" > "$RUNNER_TEMP/g12-infinity.log" 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl --retry 5 --retry-connrefused --retry-delay 1 -fsS -o /dev/null http://127.0.0.1:8124/
+          node development/g12/infinity/test_release_browser.cjs http://127.0.0.1:8124/ --webkit
       - name: Check VER SpeedGuard in Chromium
         if: matrix.shard == 3
         run: node site/tools/test_speedguard.cjs --browser

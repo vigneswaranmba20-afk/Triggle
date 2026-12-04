@@ -13,6 +13,10 @@
   justify-content: center;
   align-items: center;
   text-align: center;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 .infinity-panel {
   margin-block: 1rem;
@@ -45,8 +49,29 @@
 .infinity-option input { accent-color: #6e2933; }
 .infinity-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .8rem; }
 .infinity-form label, .infinity-parameter { display: grid; gap: .3rem; min-width: 0; font-weight: 650; }
+.infinity-form label, .infinity-panel summary, .infinity-review-list a { overflow-wrap: anywhere; }
 .infinity-control { max-width: 100%; padding: .3rem .45rem; font: inherit; }
-.infinity-form select { width: 100%; min-width: 0; }
+.infinity-form label { position: relative; }
+.infinity-form label::after {
+  position: absolute;
+  inset-inline-end: .85rem;
+  inset-block-end: 1.1rem;
+  width: .48rem;
+  height: .48rem;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  pointer-events: none;
+  content: '';
+}
+.infinity-form select {
+  appearance: none;
+  width: 100%;
+  min-width: 0;
+  padding-inline-end: 1.8rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 .infinity-fieldset { min-width: 0; padding: 0; border: 0; margin: 0; }
 .infinity-fieldset legend, .infinity-options .formula { max-width: 100%; }
 .infinity-result { margin-block: .85rem; padding-inline-start: .75rem; border-inline-start: 3px solid #6e2933; }
