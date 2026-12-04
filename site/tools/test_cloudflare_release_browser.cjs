@@ -261,6 +261,18 @@ async function checkBrand(context, page, base) {
       });
       assert(layout.width <= width && layout.gap >= 4 && layout.controlsFit,
         `${lang} ${width}x${height}: ${JSON.stringify(layout)}`);
+      const atlas = await page.locator('.discover-home-minimal').evaluate(root => {
+        const classes = [...root.querySelectorAll('.discover-grade')];
+        const exams = [...root.querySelectorAll('.home-exam-entry')];
+        const cards = [...classes, ...exams].map(node => node.getBoundingClientRect());
+        const fits = cards.every(b => b.width >= 44 && b.height >= 44 && b.left >= -1 && b.right <= innerWidth + 1);
+        const overlap = cards.some((a,i) => cards.slice(i+1).some(b => a.left < b.right - 1 && a.right > b.left + 1 && a.top < b.bottom - 1 && a.bottom > b.top + 1));
+        const classBottom = Math.max(...classes.map(node => node.getBoundingClientRect().bottom));
+        const examTop = Math.min(...exams.map(node => node.getBoundingClientRect().top));
+        return {fits, overlap, ordered: classBottom <= examTop, classes: classes.length, exams: exams.length};
+      });
+      assert(atlas.fits && !atlas.overlap && atlas.ordered && atlas.classes >= 2 && atlas.exams >= 1,
+        `${lang} ${width}x${height} Atlas: ${JSON.stringify(atlas)}`);
     }
     await page.setViewportSize({width:320,height:800});
     await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
@@ -275,7 +287,10 @@ async function checkBrand(context, page, base) {
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     await page.evaluate(() => { document.documentElement.style.fontSize = ''; });
     await page.setViewportSize(originalViewport);
-    assert.equal(await page.locator('#home-about-title').innerText(), about);
+    assert.equal(await page.locator('.discover-home-minimal .home-about, .discover-home-minimal #home-about-title').count(), 0);
+    assert.equal(await page.locator('.home-exam-section .home-section-heading p').count(), 0);
+    assert.equal(await page.locator('.discover-grade .home-atlas-number').count(), await page.locator('.discover-grade').count());
+    assert.equal(await page.locator('.home-exam-entry .home-exam-paper-icon').count(), await page.locator('.home-exam-entry').count());
     const button = page.locator('.home-footer-links [data-triggle-about]');
     await button.tap();
     await page.getByRole('dialog', {name:about}).waitFor();
