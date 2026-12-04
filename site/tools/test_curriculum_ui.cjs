@@ -353,13 +353,17 @@ async function main() {
         assert.match(await page.locator('.discover-chapter-grid [data-chapter]').first().innerText(),/Chapter 1.*Set Language/s);
         const geom=await page.evaluate(()=>{
           const header=document.querySelector('.discover-class-header').getBoundingClientRect();
+          const search=document.querySelector('#discover-search').getBoundingClientRect();
           const first=document.querySelector('.discover-chapter-grid [data-chapter]').getBoundingClientRect();
           const dock=document.querySelector('.class-dock');
           return {headBottom:header.bottom,firstTop:first.top,firstLeft:first.left,firstRight:first.right,
+            searchTop:search.top,searchBottom:search.bottom,searchHeight:search.height,
             screen:innerHeight,width:innerWidth,dockDisplay:getComputedStyle(dock).display};
         });
         assert.ok(geom.firstTop<geom.screen*.55,'Chapter 1 must be on-screen immediately: '+JSON.stringify(geom));
-        assert.ok(geom.firstTop-geom.headBottom<=36,'No wasted hero/banner space before Chapter 1');
+        assert.ok(geom.searchTop>=geom.headBottom-1&&geom.firstTop>=geom.searchBottom-1,'Search sits between the heading and cards');
+        assert.ok(geom.searchHeight>=44&&geom.searchHeight<=56,'Search is compact and touch-friendly');
+        assert.ok(geom.firstTop-geom.headBottom-geom.searchHeight<=36,'No wasted hero/banner space before Chapter 1');
         assert.ok(geom.firstLeft>=-1&&geom.firstRight<=geom.width+1,'Chapter cards fit available width');
         if(width<=800){
           assert.equal(geom.dockDisplay,'none','Floating class bar must not obscure chapters');
