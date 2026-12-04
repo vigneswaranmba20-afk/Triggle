@@ -51,20 +51,25 @@ async function checkPublic(base, browser) {
   assert.equal(await page.locator('#epYear').inputValue(), '2026');
   assert.equal(await page.locator('.ep-filter-link[aria-current]').getAttribute('data-filter-marks'), '3');
   await page.goto(base + '?lang=en');
-  await page.locator('#epTabG12').click();
+  await page.locator('.ep-card').first().waitFor();
+  assert.equal(await page.locator('#epHeading').innerText(), '10th Public Exam Papers');
+  assert.equal(await page.locator('#epTabG12').isVisible(), false, 'Public overview uses Home for grade navigation');
+  assert.equal(await page.locator('#epHomeLink').getAttribute('href'), '../index.html?lang=en');
+  await page.goto(base + '?class=12&lang=en');
   await page.locator('.ep-card').first().waitFor();
   assert.equal(new URL(page.url()).searchParams.get('mode'), 'public');
+  assert.equal(await page.locator('#epHeading').innerText(), '12th Public Exam Papers');
   await page.goBack();
   await page.locator('.ep-card').first().waitFor();
   assert.equal(new URL(page.url()).searchParams.get('class'), null);
+
   loaded.length = 0;
-  await page.goto(base + '?lang=en');
-  await page.locator('#epSwitchExamClass').click();
+  await page.goto(route(base));
   await page.locator('.ep-card').first().waitFor();
   assert.deepEqual(await page.locator('.ep-card').evaluateAll(cards => cards.map(card => Number(card.dataset.year))),
     [2026, 2025, 2024, 2023, 2022]);
   assert.deepEqual(loaded, ['/exam-papers/g12/manifest.json'], 'Do not load paper or chapter packs on the landing page');
-  assert.equal(await page.locator('.ep-card a.ep-primary').count(), 5, 'Paper cards use Practise questions as primary CTA');
+  assert.equal(await page.locator('.ep-card .ep-card-practise').count(), 5, 'Paper cards use Practise as primary CTA');
   assert.equal(await page.locator('.ep-card a[download]').count(), 5, 'Paper cards offer Mathematics-only PDF downloads');
 
   const questionBundles = {};
