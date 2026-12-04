@@ -1,6 +1,10 @@
 {
   "date": "2026-12-04",
   "baselineCommit": "b7e76bd7e51993d820a34fe98486374a590fc062",
+  "liveAnonymousChapterRoutes": {
+    "en": 29,
+    "ta": 29
+  },
   "liveBaselineBrowser": [
     {
       "lang": "en",
@@ -33,13 +37,30 @@
     "exerciseRecords": 1096,
     "objectiveItems": 250,
     "pairedSourceHeadings": 92,
-    "canonicalPayloadSha256": "ba572c13d442ad4e6d3bda96bc2a826a4e02110be6092a27c2d3441cbc37516a",
+    "baselinePayloadSha256": "ba572c13d442ad4e6d3bda96bc2a826a4e02110be6092a27c2d3441cbc37516a",
+    "candidatePayloadSha256": "b2e5d11439890d8a1b3bcf3aa54425d4706802ed5f8b40ff5e477c2b79ab1677",
+    "reviewPayloadMatchesStandard": true,
     "maintainedMathematicsScriptsPassed": 72,
-    "flaggedChapter2InlineExpressionDifferences": 73,
+    "baselineChapter2RecordsWithInlineExpressionDifferences": 73,
+    "candidateChapter2RecordsWithInlineExpressionDifferences": 71,
+    "chapter2SolutionBlocksIndependentlyReviewed": 86,
+    "chapter2SolutionOnlyChanges": [
+      "g12-ch2-ex2.3-q2-i",
+      "g12-ch2-ex2.3-q2-ii",
+      "g12-ch2-ex2.8-q7",
+      "g12-ch2-ex2.9-q13",
+      "g12-ch2-ex2.9-q21"
+    ],
     "sourceSensitiveReviewHolds": 30,
     "additionalStandardReaderScoringSuppressions": 9,
     "historicalReviewHolds": 29,
-    "reviewScoredTextbookItems": 220
+    "reviewScoredTextbookItems": 220,
+    "candidateChapter2InlineExpressionDifferenceBlocks": {
+      "prompt": 5,
+      "shortWorking": 24,
+      "detailedWorking": 57,
+      "answer": 4
+    }
   },
   "grade9And10PreparedRecords": {
     "9": {
@@ -425,5 +446,81 @@
     "homeCacheBytes": 1589566,
     "visitedCacheBytes": 4225151
   },
-  "scope": "Browser and computational observations. Editorial, physical-device, prescribed 2026–27 edition and candidate-production verification remain open."
+  "scope": "Browser and computational observations. Editorial, physical-device, prescribed 2026–27 edition and candidate-production verification remain open.",
+  "implementationCommit": "74b15c87a896b17f1ea33640c434b4d79aabae70",
+  "candidateQualityRun": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47345627758",
+  "precedingQualityRun": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47344102635",
+  "videoRangeChecks": [
+    {
+      "id": "g9-ch5-distance-formula",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch2-ap-sum",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch2-gp-sum",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch3-discriminant",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch4-bpt-thales",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch5-area-triangle",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch7-cylinder-surface-area",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch7-cone-slant-surface",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch7-frustum-surface-volume",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch7-volumes-cylinder-cone",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch7-combined-solids",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "g10-ch7-conversion-volume-conservation",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    },
+    {
+      "id": "triggle-c12-ex4-1-q1-ii-gemini-en",
+      "isMp4": true,
+      "http": "206 video/mp4"
+    }
+  ],
+  "infinityRouteSweep": {
+    "conceptsPerLanguage": 53,
+    "chapterHubsPerLanguage": 12,
+    "practiceEntryRoutesPerLanguage": 12,
+    "heldLinksPerLanguage": 30
+  }
 }
