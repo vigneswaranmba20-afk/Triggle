@@ -10,7 +10,7 @@ from playwright.sync_api import sync_playwright
 VIEWPORTS = [(320,568), (360,800), (390,844), (412,915), (768,1024), (1280,900), (844,390)]
 
 
-def check(url, screenshots):
+def check(url, screenshots, axe=None):
     screenshots.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=os.environ.get("CHROMIUM_PATH", "/usr/bin/chromium"))
@@ -31,12 +31,25 @@ def check(url, screenshots):
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), route
             assert not page.locator(".katex-error").count(), (route, page.locator(".katex-error").all_text_contents())
 
+        def check_accessibility(route):
+            if not axe:
+                return
+            if not page.evaluate("Boolean(window.axe)"):
+                page.add_script_tag(path=axe)
+            failures = page.evaluate("""async () => {
+                const result = await axe.run(document, {runOnly:{type:'tag',
+                    values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}});
+                return result.violations.map(entry => [entry.id, entry.nodes.map(node => node.target)]);
+            }""")
+            assert not failures, (route, failures)
+
         go("chapter-1")
         page.locator('a[href="#practice/1"]').tap()
         page.get_by_label("Mode").select_option("exam")
         page.get_by_label("Question source").select_option("original")
         page.get_by_role("button", name="Start practice").tap()
         assert page.locator("input[type=radio]").count() == 4
+        check_accessibility("exam-question")
         assert not page.get_by_text("Hint", exact=True).count()
         assert not page.get_by_text("Worked reasoning").count()
         page.locator(".infinity-option").nth(0).tap()
@@ -76,6 +89,7 @@ def check(url, screenshots):
         assert "Correct" in page.locator(".infinity-result").inner_text()
         page.get_by_text("Worked reasoning").tap()
         assert "Differentiate" in page.locator(".infinity-result").inner_text()
+        check_accessibility("learn-feedback")
 
         go("practice/1")
         page.evaluate("localStorage.removeItem('g12-infinity-practice-v1:1')")
@@ -100,13 +114,23 @@ def check(url, screenshots):
                     go(route)
                     no_overflow(route)
                     if width == 390:
+                        check_accessibility(route)
                         page.screenshot(path=screenshots / f"{route.split('/')[-1]}-{lang}-390.png", full_page=True)
-                for chapter in (1, 7, 12):
+                for chapter in range(1, 13):
                     route = f"practice/{chapter}"
                     go(route)
                     no_overflow(route)
-                    if width == 390:
+                    if width == 390 and chapter in (1, 7, 12):
+                        check_accessibility(route)
                         page.screenshot(path=screenshots / f"practice-{chapter}-{lang}-390.png", full_page=True)
+                    if width == 390:
+                        start = page.locator('form button[type="submit"]')
+                        if start.count():
+                            page.locator('.infinity-form select').first.select_option('original')
+                            start.tap()
+                        assert page.locator('input[type="radio"]').count() == 4
+                        no_overflow(route)
+                        page.screenshot(path=screenshots / f"question-{chapter}-{lang}-390.png", full_page=True)
             device.close()
         page = original_page
         for lang in ("en", "ta"):
@@ -140,5 +164,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--url", default="http://127.0.0.1:3000/")
     parser.add_argument("--screenshots", type=Path, required=True)
+    parser.add_argument("--axe", type=Path)
     args = parser.parse_args()
-    check(args.url, args.screenshots)
+    check(args.url, args.screenshots, args.axe)

@@ -39,10 +39,11 @@ def build(out, *, infinity_review=False):
         raise ValueError('Use a separate output directory for the standard Grade 12 build')
     for p in (HERE/'web').iterdir():
         shutil.copyfile(p,out/p.name)
+    rows=content()
     if infinity_review:
         from infinity import build_review
         review_marker.touch()
-        build_review(out)
+        build_review(out, rows)
     site=REPO/'site'; assets=site/'assets'
     (out/'vendor/katex/fonts').mkdir(parents=True,exist_ok=True)
     for name in ['katex.min.css','katex.min.js','LICENSE']:
@@ -66,7 +67,6 @@ def build(out, *, infinity_review=False):
         )
         (ep_out/'exam-papers.css').write_text(ep_css, encoding='utf-8')
         shutil.copyfile(site/'exam-papers/exam-papers.js', ep_out/'exam-papers.js')
-    rows=content()
     (out/'questions.json').write_text(json.dumps(rows,ensure_ascii=False,separators=(',',':')))
     files=sorted(p for p in out.rglob('*') if p.is_file() and not p.name.startswith('.') and p.name!='sw.js')
     precache_files=[p for p in files if p.suffix.lower()!='.pdf']

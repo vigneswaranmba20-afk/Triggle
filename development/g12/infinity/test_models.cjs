@@ -69,6 +69,13 @@ for (let b = -1; b <= 2; b += .25) {
   near(positive-negative,(b*b-1)/2);
   near(positive+negative,b <= 0 ? (1-b*b)/2 : (1+b*b)/2);
 }
+for (let n = 1; n <= 12; n++) {
+  const model = scenes.riemann.model([n]);
+  assert.equal(model.polygons.length,n);
+  const estimate = model.polygons.reduce((sum, rectangle) => sum+signedArea(rectangle.points),0);
+  near(estimate,(n-1)*(2*n-1)/(6*n*n));
+  assert(estimate < 1/3);
+}
 for (let c = -2; c <= 2; c++) {
   const model = scenes.ode.model([c]);
   const curve = model.lines.at(-1).points;
@@ -93,4 +100,7 @@ for (let p = 0; p <= 1; p++) for (let q = 0; q <= 1; q++) {
   const row = scenes.logic.model([p,q]).table[1];
   points(row,[p,q,+(p<=q),+(p<=q)]);
 }
-console.log('PASS all 106 supported input states across 12 Grade 12 scenes, including limits, singular matrices, geometry, moments and truth assignments.');
+const stateCount = Object.values(scenes).reduce((count, scene) => count + scene.params.reduce(
+  (product, {min, max, step}) => product * (Math.round((max-min)/step)+1), 1
+), 0);
+console.log(`PASS ${stateCount} supported input states across ${Object.keys(scenes).length} Grade 12 scenes, including limits, singular matrices, geometry, moments and truth assignments.`);

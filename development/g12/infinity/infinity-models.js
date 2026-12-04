@@ -168,6 +168,26 @@ window.InfinityModels = (() => {
         };
       }
     },
+    riemann: {
+      task: ['Increase the number of equal strips. Watch where the left-endpoint rectangles leave gaps beneath the curve.',
+        'சம அகலத் துண்டுகளின் எண்ணிக்கையை அதிகரிக்கவும். இடது முனைச் செவ்வகங்கள் வளைவரைக்குக் கீழே விட்டுச் செல்லும் இடைவெளிகளைக் கவனிக்கவும்.'],
+      params: [variable('n', 1, 12, 1, 4)],
+      model([n]) {
+        const polygons = Array.from({length:n}, (_, i) => {
+          const left = i/n, right = (i+1)/n, height = left*left;
+          return region([[left,0],[right,0],[right,height],[left,height]]);
+        });
+        const estimate = polygons.reduce((sum, {points}) => sum + points[2][1]/n, 0);
+        return {
+          bounds: [-.125,1.125,-.125,1.125],
+          polygons,
+          lines: [line(samples(x => x*x,0,1))],
+          equations: ['L_{' + n + '}\\approx ' + rounded(estimate),
+            '\\displaystyle\\int_0^1 x^2\\,dx=\\dfrac13',
+            '\\dfrac13-L_{' + n + '}\\approx ' + rounded(1/3-estimate)]
+        };
+      }
+    },
     ode: {
       task: ['Change the initial value. All curves have the same slope at each fixed x. Which one passes through x = 0 at height C?',
         'தொடக்க மதிப்பை மாற்றுக. ஒவ்வொரு x மதிப்பிலும் வளைவரைகளின் சாய்வு ஒன்றே. x = 0-இல் C உயரத்தைக் கடப்பது எது?'],

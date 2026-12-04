@@ -1,9 +1,10 @@
 'use strict';
 
 window.InfinityReview = (() => {
-  const {lessons, items: originalItems} = window.InfinityContent;
+  const {lessons, items: originalItems, textbookHolds} = window.InfinityContent;
   const byConcept = new Map(lessons.map(lesson => [lesson.id, lesson]));
   const assessedConcepts = new Set(originalItems.map(item => item.concept));
+  const heldQuestions = new Set(textbookHolds);
   const storageKey = 'g12-infinity-practice-v1';
   const sessions = new Map();
   const preferences = new Map();
@@ -30,6 +31,17 @@ window.InfinityReview = (() => {
     section.append(...children);
     return section;
   }
+
+  function allowEquationScroll() {
+    for (const formula of root.querySelectorAll('.infinity-panel .formula')) {
+      if (formula.scrollWidth <= formula.clientWidth && formula.scrollHeight <= formula.clientHeight) continue;
+      formula.tabIndex = 0;
+      formula.setAttribute('role', 'region');
+      formula.setAttribute('aria-label', T('Scrollable equation', 'நகர்த்திப் படிக்கக்கூடிய சமன்பாடு'));
+    }
+  }
+
+  window.addEventListener('resize', allowEquationScroll);
 
   function button(label, action) {
     const node = el('button', label, 'link');
@@ -117,12 +129,14 @@ window.InfinityReview = (() => {
     navigation.append(link(T('All concepts', 'அனைத்துக் கருத்துகள்'), 'concepts-' + chapter));
     if (index < entries.length - 1) navigation.append(link(T('Next concept →', 'அடுத்த கருத்து →'), 'concept/' + entries[index + 1].id));
     root.append(navigation);
+    requestAnimationFrame(allowEquationScroll);
+    document.fonts.ready.then(allowEquationScroll);
   }
 
   // Textbook options preserve printed order. Question-local choice IDs are
   // derived from the canonical question ID and the original source number.
   function disputed(question) {
-    return question.correctByLanguage || question.correct.length !== 1;
+    return heldQuestions.has(question.id) || question.correctByLanguage || question.correct.length !== 1;
   }
 
   function textbookItem(question) {
@@ -302,7 +316,11 @@ window.InfinityReview = (() => {
     const used = item.options.find(option => option.id === choice);
     const out = el('div', '', 'infinity-result');
     out.append(el('p', heading));
-    if (!correct && used?.feedback) out.append(text(used.feedback));
+    if (!correct && used) {
+      out.append(el('p', T('Your answer', 'உங்கள் விடை')),
+        item.origin === 'textbook' ? text(used) : math(used.math, false));
+      if (used.feedback) out.append(text(used.feedback));
+    }
     if (!correct) {
       const term = el('p', T('Correct answer', 'சரியான விடை'));
       out.append(term, item.origin === 'textbook' ? text(answer) : math(answer.math, false));
@@ -425,6 +443,27 @@ window.InfinityReview = (() => {
       ids.length + ' வினாக்களில் ' + score + ' சரியானவை · ' + answered + ' முயன்றவை'
     )));
     section.classList.add('infinity-summary');
+    const progress = new Map();
+    for (const id of ids) {
+      const item = byId.get(id);
+      const conceptId = item.concept ?? 'textbook';
+      if (!progress.has(conceptId)) progress.set(conceptId, {total: 0, correct: 0});
+      const record = progress.get(conceptId);
+      record.total++;
+      if (selected[id] === item.correct) record.correct++;
+    }
+    if (progress.size > 1) {
+      const areas = el('ul', '', 'infinity-review-list');
+      for (const [id, result] of progress) {
+        const row = el('li');
+        const lesson = byConcept.get(id);
+        const label = result.correct + ' / ' + result.total + ' · ' +
+          (lesson?.title[lang] ?? T('Textbook questions', 'பாடநூல் வினாக்கள்'));
+        row.append(lesson ? link(label, 'concept/' + id) : el('span', label));
+        areas.append(row);
+      }
+      section.append(areas);
+    }
     const actions = el('div', '', 'infinity-actions');
     if (missed.length) actions.append(button(T('Retry missed questions', 'தவறிய வினாக்களை மீண்டும் முயல்க'), () =>
       setAndRefresh(key, newSession(missed.map(id => byId.get(id)), state.mode))));

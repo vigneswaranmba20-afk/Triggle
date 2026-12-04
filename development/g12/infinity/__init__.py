@@ -5,6 +5,7 @@ from pathlib import Path
 import shutil
 
 HERE = Path(__file__).resolve().parent
+REPO = HERE.parents[2]
 
 
 def bilingual(en, ta):
@@ -55,8 +56,32 @@ def catalogue():
     return {"lessons": lessons, "items": items}
 
 
-def build_review(out):
+def textbook_holds(rows):
+    questions = {row["id"]: row for row in rows if "options" in row}
+    holds = {}
+    for qid, row in questions.items():
+        if row.get("correctByLanguage"):
+            holds[qid] = "language_specific_key"
+        elif len(row["correct"]) != 1:
+            holds[qid] = "no_unique_key"
+    sources = REPO / "site/data/textbook-fidelity"
+    for path in sorted(sources.glob("g12*.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(data.get("questions"), dict):
+            continue
+        for key, source in data["questions"].items():
+            qid = f"g12-ch{data.get('chapter')}-ex{data.get('exercise')}-q{key}"
+            if qid in questions and isinstance(source, dict) and source.get("sourceDiscrepancy"):
+                holds.setdefault(qid, str(path.relative_to(REPO)))
+    for qid in ("g12-ch7-ex7.10-q5", "g12-ch11-ex11.6-q11"):
+        if qid in questions:
+            holds.setdefault(qid, "reviewed_unlisted_solution")
+    return holds
+
+
+def build_review(out, rows):
     data = catalogue()
+    data["textbookHolds"] = list(textbook_holds(rows))
     # Stored as a versioned script so the existing offline worker precaches the
     # bank alongside the renderer. The standard build never copies these files.
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"))

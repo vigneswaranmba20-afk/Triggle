@@ -1,10 +1,10 @@
 """Additional original checkpoints. Each choice has its own worked feedback."""
 
 from . import item
-from .algebra import IDENTITIES, INTERSECTIONS, METHODS, RECIPROCAL, VIETA
+from .algebra import IDENTITIES, INTERSECTIONS, METHODS, RECIPROCAL, ROTATION, VIETA
 from .calculus import DIFFERENTIAL, EXTREMA, LIMITS_2D, METHODS as INTEGRATION_METHODS, MVT, ODE_METHODS, SERIES, VOLUME
 from .geometry import AXES, CIRCLE, PLANES, PRODUCTS
-from .probability import DENSITY, EXPECTATION, MASS, OPERATIONS
+from .probability import DENSITY, EXPECTATION, LOGIC, MASS, OPERATIONS
 
 
 ITEMS = [
@@ -253,5 +253,60 @@ ITEMS = [
              ("0", "Adding the identity leaves 5 unchanged.", "சமனியைக் கூட்டினால் 5 மாறாது."),
              ("3", "The sum 8 leaves remainder 1.", "கூடுதல் 8. மீதி 1."),
              ("5", "The sum 10 leaves remainder 3.", "கூடுதல் 10. மீதி 3."),
+         ]),
+]
+
+# Alternate tasks on the same concepts use different reasoning, not just new values.
+ITEMS += [
+    item(ROTATION, "polar-modulus", "foundation",
+         (r"A nonzero point z is multiplied by «2e^{i\pi/3}». What is the ratio of its new modulus to its original modulus?",
+          r"பூச்சியமற்ற புள்ளி z-ஐ «2e^{i\pi/3}»-ஆல் பெருக்குக. புதிய மட்டு மதிப்பிற்கும் பழைய மட்டு மதிப்பிற்கும் உள்ள விகிதம் என்ன?"),
+         ("Separate the modulus of the multiplier from its argument.",
+          "பெருக்கும் கலப்பெண்ணின் மட்டு மதிப்பையும் வீச்சையும் பிரித்துக் காண்க."),
+         (r"«|e^{i\pi/3}|=1», so the multiplier has modulus 2. Since «|wz|=|w||z|», the ratio is 2.",
+          r"«|e^{i\pi/3}|=1» என்பதால் பெருக்கும் எண்ணின் மட்டு மதிப்பு 2. «|wz|=|w||z|» எனவே விகிதம் 2."),
+         3, [
+             ("1", "The exponential alone has modulus one. Its coefficient also matters.", "அடுக்குக்குறிச் சார்பு மட்டும் மட்டு மதிப்பு ஒன்று கொண்டது. அதன் கெழுவையும் சேர்க்க வேண்டும்."),
+             (r"\pi/3", "This measures the turn in radians, not the length multiplier.", "இது ரேடியனில் சுழற்சியை அளவிடுகிறது. நீளக் காரணி அன்று."),
+             ("2", "Multiplication scales distance by the modulus of the multiplier.", "பெருக்கல் தொலைவைப் பெருக்கும் எண்ணின் மட்டு மதிப்பால் மாற்றுகிறது."),
+             ("4", "This would be the ratio of the squared moduli.", "இது மட்டு மதிப்புகளின் வர்க்க விகிதம்."),
+         ]),
+    item(ROTATION, "principal-argument-product", "challenge",
+         (r"Two nonzero numbers have principal arguments «3\pi/4» and «\pi/2». What is the principal argument of their product in «(-\pi,\pi]»?",
+          r"பூச்சியமற்ற இரு எண்களின் முதன்மை வீச்சுகள் «3\pi/4», «\pi/2». அவற்றின் பெருக்கலுக்கு «(-\pi,\pi]»-இல் முதன்மை வீச்சு என்ன?"),
+         (r"Add the arguments first, then shift by a full turn if necessary.",
+          r"முதலில் வீச்சுகளைக் கூட்டவும். தேவைப்பட்டால் ஒரு முழுச் சுற்றால் மாற்றவும்."),
+         (r"The sum is «5\pi/4». Subtract «2\pi» to obtain «-3\pi/4» in the required interval.",
+          r"கூடுதல் «5\pi/4». «2\pi»-ஐக் கழித்தால் உரிய இடைவெளியில் «-3\pi/4» கிடைக்கும்."),
+         2, [
+             (r"5\pi/4", "This is an argument but lies above the principal bound.", "இது ஒரு வீச்சு. முதன்மை இடைவெளிக்கு மேல் உள்ளது."),
+             (r"-3\pi/4", "This is the same direction after subtracting one full turn.", "ஒரு முழுச் சுற்றைக் கழித்த பின்பும் அதே திசை."),
+             (r"\pi/4", "This subtracts the second angle, which applies to division.", "இரண்டாம் கோணத்தைக் கழித்துள்ளீர்கள். அது வகுத்தலுக்குப் பொருந்தும்."),
+             (r"-\pi/4", "This points into the fourth quadrant, whereas the sum points into the third.", "இது நான்காம் காற்பகுதியில் உள்ளது. கூடுதல் மூன்றாம் காற்பகுதியில் உள்ளது."),
+         ]),
+    item(ODE_METHODS, "integrating-factor-exponent", "standard",
+         (r"For «y'+4xy=x», choose an integrating factor of the form «e^{g(x)}». Which g works?",
+          r"«y'+4xy=x»-க்கு «e^{g(x)}» வடிவில் ஒரு தொகையீட்டுக் காரணியைத் தேர்ந்தெடுக்கவும். எந்த g பொருந்தும்?"),
+         ("Integrate the coefficient multiplying y.", "y-ஐப் பெருக்கும் கெழுவைத் தொகையிடுக."),
+         (r"The factor must satisfy «\mu'/\mu=g'=4x». Take «g=2x^2».",
+          r"காரணி «\mu'/\mu=g'=4x»-ஐ நிறைவு செய்ய வேண்டும். «g=2x^2» என எடுக்கலாம்."),
+         4, [
+             ("4x", "This is the coefficient. Its derivative is 4, not 4x.", "இது கெழு. அதன் வகைக்கெழு 4. 4x அன்று."),
+             ("x^2", "Its derivative is 2x, half the needed coefficient.", "இதன் வகைக்கெழு 2x. தேவைப்படும் கெழுவில் பாதி."),
+             ("-2x^2", "Its derivative has the wrong sign for the integrating factor.", "இதன் வகைக்கெழுக் குறி தொகையீட்டுக் காரணிக்குப் பொருந்தாது."),
+             ("2x^2", "Its derivative is the coefficient 4x.", "இதன் வகைக்கெழு 4x என்ற கெழுவே."),
+         ]),
+    item(LOGIC, "count-true-rows", "standard",
+         (r"In how many of the four truth assignments to p and q is «(p\Rightarrow q)\land p» true?",
+          r"p, q-க்கான நான்கு மெய்மை ஒதுக்கீடுகளில் எத்தனையில் «(p\Rightarrow q)\land p» மெய்?"),
+         ("The final conjunction requires p to be true. Check the two remaining rows.",
+          "இறுதியிலுள்ள இணைப்பு p மெய்யாக இருக்க வேண்டும் எனக் கோருகிறது. மீதமுள்ள இரு நிரைகளைச் சோதிக்கவும்."),
+         ("When p is true, the implication has q's truth value. Therefore both p and q must be true.",
+          "p மெய்யானால் உட்குறிப்பு q-ன் மெய்மை மதிப்பைப் பெறுகிறது. எனவே p, q இரண்டுமே மெய்யாக வேண்டும்."),
+         2, [
+             ("0", "Both p and q true satisfies the expression.", "p, q இரண்டும் மெய்யானால் கோவை நிறைவு பெறும்."),
+             ("1", "Only the assignment with both propositions true works.", "இரு கூற்றுகளும் மெய்யான ஒரே ஒதுக்கீடு பொருந்தும்."),
+             ("2", "There are two assignments with p true, but q false makes the implication false.", "p மெய்யாக இரு ஒதுக்கீடுகள் உண்டு. q பொய் எனில் உட்குறிப்பும் பொய்யாகும்."),
+             ("3", "Implication alone is true in three rows. The second condition removes two of them.", "உட்குறிப்பு மட்டும் மூன்று நிரைகளில் மெய். இரண்டாம் நிபந்தனை அவற்றில் இரண்டை விலக்குகிறது."),
          ]),
 ]

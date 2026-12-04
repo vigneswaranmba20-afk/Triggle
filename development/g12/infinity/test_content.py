@@ -29,6 +29,8 @@ def values():
         "g12-ch1-determinant-area-collinear-columns": s.Matrix([[2, -6], [-1, 3]]).det(),
         "g12-ch1-determinant-area-swap-columns": s.Matrix([[0, 1], [8, 0]]).det(),
         "g12-ch2-complex-rotation-quarter-turn": (s.re(z), s.im(z)),
+        "g12-ch2-complex-rotation-polar-modulus": s.Abs(2*s.exp(s.I*s.pi/3)),
+        "g12-ch2-complex-rotation-principal-argument-product": s.arg(s.exp(s.I*3*s.pi/4)*s.exp(s.I*s.pi/2)),
         "g12-ch3-polynomial-roots-touch-or-cross": next(root for root, m in s.roots((x-4)**2*(x+2)**3).items() if m % 2),
         "g12-ch3-vieta-transformations-root-sum-product": x*x - (-3)*x + (-10),
         "g12-ch3-polynomial-intersections-horizontal-line": len(s.solveset(x*x+16-9, x, domain=s.S.Reals)),
@@ -52,16 +54,23 @@ def values():
         "g12-ch8-two-variable-limits-squeeze-all-paths": s.limit(abs(y), y, 0),
         "g12-ch8-partial-derivative-slices-hold-y-fixed": s.diff(g,x).subs({x:3,y:-2}),
         "g12-ch9-signed-area-and-definite-integral-zero-integral-positive-area": s.integrate(2*abs(x),(x,-2,2)),
+        "g12-ch9-rectangles-to-integral-left-sum-decreasing": sum(2-k for k in range(2)),
+        "g12-ch9-rectangles-to-integral-width-of-each-strip": rat(5-2,6),
+        "g12-ch9-rectangles-to-integral-linear-bound-difference": sum(rat(k,2)*rat(1,2) for k in range(1,9))-sum(rat(k,2)*rat(1,2) for k in range(8)),
         "g12-ch9-improper-reduction-gamma-integrals-gamma-recurrence": s.integrate(x**4*s.exp(-x),(x,0,s.oo)),
         "g12-ch9-area-between-curves-and-volume-washers-constant-radii": s.pi*s.integrate(3**2-1,(x,0,2)),
         "g12-ch10-differential-equation-families-select-family-member": s.integrate(2*x,x)+5-s.integrate(2*x,x).subs(x,1),
         "g12-ch10-first-order-ode-methods-constant-solution": {r for r in s.solve(y*(y-3),y)},
+        "g12-ch10-first-order-ode-methods-integrating-factor-exponent": s.integrate(4*x,x),
         "g12-ch11-random-variables-and-mass-cdf-includes-endpoint": sum(p for k,p in enumerate([rat(1,5),rat(1,2),rat(3,10)]) if k<=1),
         "g12-ch11-density-and-cumulative-probability-point-probability": s.Integral(4, (x,rat(1,8),rat(1,8))).doit(),
         "g12-ch11-expectation-and-variance-affine-variance": sum((3*k-5-1)**2 for k in [0,4])/s.Integer(2),
         "g12-ch11-bernoulli-and-binomial-two-successful-trials": s.binomial(4,2)*rat(1,2)**4,
         "g12-ch12-binary-operations-and-modular-arithmetic-inverse-modulo-seven": next(k for k in range(7) if (k+5)%7==0),
         "g12-ch12-truth-tables-and-equivalence-only-false-row": next((p,q) for p in range(2) for q in range(2) if not s.Implies(bool(p),bool(q))),
+        "g12-ch12-truth-tables-and-equivalence-count-true-rows": sum(
+            int(bool(p and s.Implies(bool(p),bool(q)))) for p in range(2) for q in range(2)
+        ),
     }
 
 

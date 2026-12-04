@@ -184,7 +184,22 @@ ODE_METHODS = lesson(
      "பூச்சியமாகக்கூடிய சார்பால் வகுப்பதற்கு முன் விடுபடும் தீர்வுகளைச் சரிபார்க்க வேண்டும். நேரியல் சூத்திரத்திற்கு «P», «Q» தொடர்ச்சியாக இருக்கும் இடைவெளியைக் கவனிக்கவும்."),
 )
 
-LESSONS = [SECANT, MVT, SERIES, EXTREMA, DIFFERENTIAL, LIMITS_2D, PARTIALS, SIGNED, METHODS, VOLUME, ODE, ODE_METHODS]
+RIEMANN = lesson(
+    9, "rectangles-to-integral", "9.2", "9.1",
+    ("From rectangles to a definite integral", "செவ்வகங்களிலிருந்து வரையறுத்தத் தொகைக்கு"),
+    ("If a curved boundary makes the area hard to calculate directly, divide the interval into thin strips. A rectangle gives an estimate for each strip. A finer partition gives a better estimate in this model.",
+     "வளைந்த எல்லையால் பரப்பை நேரடியாகக் கணக்கிடுவது கடினமெனில் இடைவெளியை மெல்லிய துண்டுகளாகப் பிரிக்கவும். ஒவ்வொரு துண்டுக்கும் ஒரு செவ்வகம் தோராய மதிப்பைத் தருகிறது. இம்மாதிரியில் இன்னும் நுணுக்கமாகப் பிரித்தால் சிறந்த தோராயம் கிடைக்கும்."),
+    [r"\Delta x=\dfrac{b-a}{n}", r"L_n=\sum_{i=0}^{n-1} f(a+i\Delta x)\Delta x"],
+    (r"For an increasing function on «[a,b]», each left endpoint gives the smallest height on its strip and each right endpoint the largest. The two sums differ by «\Delta x[f(b)-f(a)]», which tends to zero as «n\to\infty».",
+     r"«[a,b]»-இல் ஏறும் சார்புக்கு ஒவ்வொரு துண்டின் இடது முனை சிறிய உயரத்தையும் வலது முனை பெரிய உயரத்தையும் தருகிறது. இரு கூடுதல்களின் வித்தியாசம் «\Delta x[f(b)-f(a)]». «n\to\infty» எனும்போது இது பூச்சியத்தை அணுகும்."),
+    (r"For «f(x)=x^2» on «[0,1]» with two strips, the widths are «\tfrac12» and the left heights are «0,\tfrac14». The left sum is «\tfrac18». Right heights «\tfrac14,1» give «\tfrac58». The exact integral «\tfrac13» lies between the sums.",
+     r"«[0,1]»-இல் «f(x)=x^2»-க்கு இரு துண்டுகள் எனில் அகலங்கள் «\tfrac12», இடது உயரங்கள் «0,\tfrac14». இடது கூடுதல் «\tfrac18». வலது உயரங்கள் «\tfrac14,1» என்பதால் வலது கூடுதல் «\tfrac58». துல்லியத் தொகை «\tfrac13» இக்கூடுதல்களுக்கு இடையில் உள்ளது."),
+    ("The left-endpoint estimate is below the integral here because the function is increasing. For a decreasing function the inequality reverses.",
+     "இங்கு சார்பு ஏறுவதால் இடது முனைத் தோராயம் தொகையைவிடக் குறைவு. இறங்கும் சார்பில் சமனிலி மாறும்."),
+    scene="riemann",
+)
+
+LESSONS = [SECANT, MVT, SERIES, EXTREMA, DIFFERENTIAL, LIMITS_2D, PARTIALS, RIEMANN, SIGNED, METHODS, VOLUME, ODE, ODE_METHODS]
 
 ITEMS = [
     item(SECANT, "tangent-slope", "foundation",
@@ -257,5 +272,45 @@ ITEMS = [
              ("2x+3", "It passes through the point but its derivative is the constant 2.", "இது புள்ளியைக் கடக்கிறது. ஆனால் வகைக்கெழு மாறிலி 2."),
              ("x^2+4", "Its derivative and the initial condition both agree.", "வகைக்கெழுவும் தொடக்க நிபந்தனையும் பொருந்துகின்றன."),
              ("x^2-4", "Its derivative is right but y(1) = −3.", "வகைக்கெழு சரி. ஆனால் y(1) = −3."),
+         ]),
+]
+
+ITEMS += [
+    item(RIEMANN, "left-sum-decreasing", "standard",
+         ("With two equal strips on «[0,2]», what left-endpoint sum estimates the integral of «f(x)=2-x»?",
+          "«[0,2]»-இல் இரு சம துண்டுகளுடன் «f(x)=2-x»-ன் தொகைக்கு இடது முனைக் கூடுதல் என்ன?"),
+         ("Use the smaller x-coordinate, not the smaller height, on each strip.",
+          "ஒவ்வொரு துண்டிலும் சிறிய உயரத்தை விடச் சிறிய x ஆயத்தொலையைப் பயன்படுத்துக."),
+         ("The strips each have width 1. Left inputs 0 and 1 give heights 2 and 1, so the sum is 3.",
+          "ஒவ்வொரு துண்டின் அகலம் 1. இடது உள்ளீடுகள் 0, 1 உயரங்கள் 2, 1-ஐத் தரும். கூடுதல் 3."),
+         3, [
+             ("1", "This uses the right-endpoint heights 1 and 0.", "இது வலது முனை உயரங்களான 1, 0-ஐப் பயன்படுத்துகிறது."),
+             ("2", "This is the exact triangle area, not the requested rectangle sum.", "இது துல்லிய முக்கோணப் பரப்பு. கேட்ட செவ்வகக் கூடுதல் அன்று."),
+             ("3", "Multiply the two left heights by the common width 1.", "இரு இடது உயரங்களையும் பொது அகலம் 1-ஆல் பெருக்குக."),
+             ("6", "Each strip has width 1. Using width 2 counts the whole interval twice.", "ஒவ்வொரு துண்டின் அகலம் 1. அகலம் 2 முழு இடைவெளியை இருமுறை எண்ணும்."),
+         ]),
+    item(RIEMANN, "width-of-each-strip", "foundation",
+         ("What is the width of each of six equal strips dividing «[2,5]»?",
+          "«[2,5]»-ஐப் பிரிக்கும் ஆறு சம துண்டுகளில் ஒவ்வொன்றின் அகலம் என்ன?"),
+         ("Divide the interval length by the strip count.", "இடைவெளியின் நீளத்தைத் துண்டுகளின் எண்ணிக்கையால் வகுக்கவும்."),
+         ("The full interval length is 3. Dividing it by 6 gives one half.",
+          "முழு இடைவெளி நீளம் 3. அதை 6-ஆல் வகுத்தால் அரை கிடைக்கும்."),
+         1, [
+             (r"\dfrac12", "Six strips of width one half cover the full length of three.", "அரை அகலமுள்ள ஆறு துண்டுகள் மூன்று அலகு நீளத்தை நிரப்புகின்றன."),
+             ("3", "This is the entire interval length, before division.", "இது வகுப்பதற்கு முந்தைய முழு இடைவெளி நீளம்."),
+             ("2", "Dividing the strip count by length gives the reciprocal width.", "துண்டுகளின் எண்ணிக்கையை நீளத்தால் வகுத்தால் அகலத்தின் தலைகீழி கிடைக்கும்."),
+             (r"\dfrac56", "Subtract the lower endpoint before dividing.", "வகுப்பதற்கு முன் கீழ் முனை மதிப்பைக் கழிக்கவும்."),
+         ]),
+    item(RIEMANN, "linear-bound-difference", "challenge",
+         ("For «f(x)=x» on «[0,4]», what is the right sum minus the left sum when there are eight equal strips?",
+          "«[0,4]»-இல் «f(x)=x»-க்கு எட்டு சம துண்டுகள் எனில் வலது கூடுதலிலிருந்து இடது கூடுதலைக் கழித்தால் என்ன?"),
+         ("Each right height except the last also occurs in the left sum.", "கடைசியைத் தவிர ஒவ்வொரு வலது உயரமும் இடது கூடுதலிலும் வருகிறது."),
+         ("All shared heights cancel. The last height exceeds the first by 4 and their width is one half. The difference is 2.",
+          "பொது உயரங்கள் ஒன்றையொன்று நீக்கும். கடைசி உயரம் முதல் உயரத்தைவிட 4 அதிகம். அகலம் அரை. வித்தியாசம் 2."),
+         4, [
+             ("4", "This is the remaining height difference, before multiplying by width.", "இது அகலத்தால் பெருக்குவதற்கு முந்தைய எஞ்சிய உயர வித்தியாசம்."),
+             ("8", "This is the exact integral, not the difference between estimates.", "இது துல்லியத் தொகை. தோராயங்களுக்கு இடையிலான வித்தியாசம் அன்று."),
+             (r"\dfrac12", "This is only the strip width.", "இது துண்டின் அகலம் மட்டும்."),
+             ("2", "The unmatched heights differ by 4 and the strip width is one half.", "எஞ்சிய உயரங்களின் வித்தியாசம் 4. துண்டின் அகலம் அரை."),
          ]),
 ]
