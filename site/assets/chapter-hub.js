@@ -33,9 +33,9 @@
        exerciseCoverageNote:(count)=>`Exercise 1.1 · ${count} of 30 textbook subparts available. All 30 Exercise 1.1 subparts follow the source-checked 2025 EN/Tamil textbook pages. Exercises 1.2–1.7 still require textbook comparison. Independent Tamil editorial review remains pending.`
     },
     ta:{
-      concepts:'கருத்துகள்',examples:'தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்',exercises:'பயிற்சிகள்',exerciseSingle:'பயிற்சி',unitExercise:'அலகுப் பயிற்சி',quizzes:'சிறு தேர்வுகள்',activities:'சிந்தனை மூலை & செயல்பாடுகள்',
-      available:'கிடைக்கிறது',soon:'மேலும் உருவாகின்றன',checks:'சிறு வினாக்கள்',questions:'வினாக்கள்',worked:'எடுத்துக்காட்டுகள்',
-      back:'அத்தியாயத்திற்குத் திரும்பு',classBack:'அனைத்து அத்தியாயங்களுக்கும் திரும்பு',home:'முகப்பு',
+      concepts:'கருத்துகள்',examples:'தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்',exercises:'பயிற்சிகள்',exerciseSingle:'பயிற்சி',unitExercise:'அலகுப் பயிற்சி',quizzes:'சிறு தேர்வுகள்',activities:'சிந்தனை மூலை, செயல்பாடுகள்',
+      available:'உள்ளன',soon:'மேலும் உருவாகின்றன',checks:'சிறு வினாக்கள்',questions:'வினாக்கள்',worked:'எடுத்துக்காட்டுகள்',
+      back:'அத்தியாயத்திற்குத் திரும்பு',classBack:'அனைத்து அத்தியாயங்கள்',home:'முகப்பு',
       resources:'பாடநூல் குறிப்புகள்',
       learning:'கருத்துகளை ஆராயுங்கள்',noneConcept:'இந்த அத்தியாயத்திற்கான கருத்துப் பாடங்கள் உருவாக்கப்படுகின்றன. இங்கு இன்னும் செயல்வழிப் பாடங்கள் இல்லை.',
       practiceInstead:'பயிற்சிகள் பகுதியில் உள்ள வினாக்களின் படிப்படியான தீர்வுகளைப் பயன்படுத்தலாம்.',

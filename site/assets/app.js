@@ -322,7 +322,7 @@
    if(sidebarView===view)return;
    const container=$('exerciseList');container.replaceChildren();
    const menuNames=lang==='ta'
-     ?{concepts:'கருத்துகள்',exercises:'பயிற்சிகள்',quizzes:'சிறு தேர்வுகள்',activities:'சிந்தனை மூலை & செயல்பாடுகள்'}
+     ?{concepts:'கருத்துகள்',exercises:'பயிற்சிகள்',quizzes:'சிறு தேர்வுகள்',activities:'சிந்தனை மூலை, செயல்பாடுகள்'}
      :{concepts:'Concepts',exercises:'Exercises',quizzes:'Quizzes',activities:'Thinking Corner & Activities'};
    const matches=item=>[item.label?.en,item.label?.ta,item.title?.en,item.title?.ta,item.q?.en,item.q?.ta,item.topic?.en,item.topic?.ta,item.exercise].join(' ').toLocaleLowerCase().includes(query);
    let visible=0;

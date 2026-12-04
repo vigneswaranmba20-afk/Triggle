@@ -594,7 +594,7 @@ async function main() {
       assert.equal(await page.locator('.crumb-link').count(),1);
       assert.equal(await page.locator('.hub-intro').count(),0);
       assert.equal(await page.getByRole('navigation',{name:'அத்தியாயப் பகுதிகள்'}).filter({has:page.locator('.hub-section-grid')}).count(),1);
-      assert.deepEqual(await page.locator('.hub-section-count').allTextContents(),['7 கிடைக்கிறது','120 வினாக்கள்','7 சிறு வினாக்கள்','18 வினாக்கள்']);
+      assert.deepEqual(await page.locator('.hub-section-count').allTextContents(),['7 உள்ளன','120 வினாக்கள்','7 சிறு வினாக்கள்','18 வினாக்கள்']);
       assert.equal(await page.locator('.class-dock').isVisible(),false);
       await page.locator('.hub-section-card[data-hub-section="exercises"]').click();
       assert.equal(new URL(page.url()).searchParams.get('section'),'exercises');
