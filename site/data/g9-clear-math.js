@@ -37504,7 +37504,7 @@ const records=[
     "steps": [
       {
         "math": {
-          "latex": "\\sqrt[3]{m}=m^{1/3}",
+          "latex": "\\sqrt[3]{m}=m^{\\tfrac{1}{3}}",
           "fallback": "∛m = m¹ᐟ³",
           "display": true
         },
@@ -37515,7 +37515,7 @@ const records=[
       },
       {
         "math": {
-          "latex": "m^2-m^{1/3}+7m-10",
+          "latex": "m^2-m^{\\tfrac{1}{3}}+7m-10",
           "fallback": "m² − m¹ᐟ³ + 7m − 10",
           "display": true
         },
@@ -44309,11 +44309,12 @@ const records=[
       ]
     },
     "answerMath": {
-      "en": {
-        "latex": "\\boxed{\\dfrac{3}{2}}",
-        "fallback": "Remainder = 3/2"
-      },
-      "ta": "மீதி = 3/2"
+      "latex": "\\boxed{\\dfrac{3}{2}}",
+      "fallback": "Remainder = 3/2",
+      "ta": {
+        "latex": "\\text{மீதி}=\\dfrac{3}{2}",
+        "fallback": "மீதி = 3/2"
+      }
     },
     "steps": [
       {
@@ -53954,7 +53955,7 @@ const records=[
     "steps": [
       {
         "math": {
-          "latex": "a_1/a_2 = b_1/b_2 = c_1/c_2 = 1/3",
+          "latex": "\\dfrac{9x+6y-12}{3}=0\\implies 3x+2y=4",
           "fallback": "9x + 6y − 12 = 0 ÷ 3 gives 3x + 2y = 4"
         },
         "reasonMath": {
@@ -55357,11 +55358,12 @@ const records=[
       ]
     },
     "answerMath": {
-      "en": {
-        "latex": "\\boxed{(1,\\; \\dfrac{3}{2}) \\text{ and } (0, 0)}",
-        "fallback": "(1, 3/2) and (0, 0)"
-      },
-      "ta": "(1, 3/2) மற்றும் (0, 0)"
+      "latex": "\\boxed{(1,\\; \\dfrac{3}{2}) \\text{ and } (0, 0)}",
+      "fallback": "(1, 3/2) and (0, 0)",
+      "ta": {
+        "latex": "\\left(1,\\dfrac{3}{2}\\right)\\text{ மற்றும் }(0,0)",
+        "fallback": "(1, 3/2) மற்றும் (0, 0)"
+      }
     },
     "steps": [
       {
@@ -55371,7 +55373,22 @@ const records=[
         },
         "reasonMath": {
           "en": [
-            "Put ",
+            "If either ",
+            {
+              "latex": "x",
+              "fallback": "x"
+            },
+            " or ",
+            {
+              "latex": "y",
+              "fallback": "y"
+            },
+            " is zero, the first equation forces the other to be zero. The pair (0, 0) satisfies both equations. For all other solutions, divide by ",
+            {
+              "latex": "xy",
+              "fallback": "xy"
+            },
+            " and put ",
             {
               "latex": "\\displaystyle u = \\frac{1}{x}",
               "fallback": "u = 1/x"
@@ -55381,30 +55398,24 @@ const records=[
               "latex": "\\displaystyle v = \\frac{1}{y}",
               "fallback": "v = 1/y"
             },
-            ": ",
-            {
-              "latex": "3 u + 6 v = 7",
-              "fallback": "3u + 6v = 7"
-            },
-            " and ",
-            {
-              "latex": "9 u + 3 v = 11",
-              "fallback": "9u + 3v = 11"
-            },
             "."
           ],
           "ta": [
-            "(0, 0) ஒரு தீர்வு. ",
             {
               "latex": "x",
               "fallback": "x"
             },
             ", ",
             {
-              "latex": "y \\ne 0",
-              "fallback": "y ≠ 0"
+              "latex": "y",
+              "fallback": "y"
             },
-            " எனில் ",
+            " இரண்டில் ஒன்று பூச்சியமானால் முதல் சமன்பாட்டின்படி மற்றொன்றும் பூச்சியமாகும். (0, 0) இரு சமன்பாடுகளையும் நிறைவு செய்கிறது. மற்ற தீர்வுகளுக்கு ",
+            {
+              "latex": "xy",
+              "fallback": "xy"
+            },
+            "-ஆல் வகுத்து ",
             {
               "latex": "\\displaystyle u = \\frac{1}{x}",
               "fallback": "u = 1/x"
@@ -64254,7 +64265,7 @@ const records=[
       },
       {
         "math": {
-          "latex": "y = \\dfrac{\\frac{1}{2}(1)+1(-5)}{\\frac{1}{2}+1} = \\dfrac{-9/2}{3/2} = -3 \\implies \\text{A, B, C are collinear}",
+          "latex": "\\begin{aligned}y &= \\dfrac{\\tfrac{1}{2}(1)+1(-5)}{\\tfrac{1}{2}+1} \\\\ &= \\dfrac{-\\tfrac{9}{2}}{\\tfrac{3}{2}} = -3\\end{aligned}",
           "fallback": "y = −3 (matches B); ratio 1:2 ⇒ A, B, C are collinear",
           "display": true
         },
@@ -85981,86 +85992,18 @@ const texts={
     },
     ")"
   ],
-  "Put u = 1/x, v = 1/y: 3u + 6v = 7 and 9u + 3v = 11.": [
-    "Put ",
+  "If either x or y is zero, the first equation forces the other to be zero.": [
+    "If either ",
     {
-      "latex": "u = \\dfrac{1}{x}",
-      "fallback": "u = 1/x"
+      "latex": "x",
+      "fallback": "x"
     },
-    ",",
-    " ",
+    " or ",
     {
-      "latex": "v = \\dfrac{1}{y} : 3 u + 6 v = 7",
-      "fallback": "v = 1/y: 3u + 6v = 7"
+      "latex": "y",
+      "fallback": "y"
     },
-    " and ",
-    {
-      "latex": "9 u + 3 v = 11",
-      "fallback": "9u + 3v = 11"
-    },
-    "."
-  ],
-  "Put u = 1/x, v = 1/y: 3u + 6v = 7 and 9u + 3v = 11. (Solve by elimination: 3(2x + y) = 7xy; 3(x + 3y) = 11xy: (1, 3/2) and (0, 0))": [
-    "Put ",
-    {
-      "latex": "u = \\dfrac{1}{x}",
-      "fallback": "u = 1/x"
-    },
-    ",",
-    " ",
-    {
-      "latex": "v = \\dfrac{1}{y} : 3 u + 6 v = 7",
-      "fallback": "v = 1/y: 3u + 6v = 7"
-    },
-    " and ",
-    {
-      "latex": "9 u + 3 v = 11",
-      "fallback": "9u + 3v = 11"
-    },
-    ". (Solve by elimination: ",
-    {
-      "latex": "3 \\left(2 x + y\\right) = 7 xy;\\quad 3 \\left(x + 3 y\\right) = 11 xy : \\left(1, \\dfrac{3}{2}\\right)",
-      "fallback": "3(2x + y) = 7xy; 3(x + 3y) = 11xy: (1, 3/2)"
-    },
-    " and ",
-    {
-      "latex": "\\left(0, 0\\right)",
-      "fallback": "(0, 0)"
-    },
-    ")"
-  ],
-  "(0, 0) ஒரு தீர்வு. x, y ≠ 0 எனில் u = 1/x, v = 1/y என்க. (நீக்கல் முறையில் தீர்க்க: 3(2x+y)=7xy; 3(x+3y)=11xy: (1, 3/2) மற்றும் (0, 0))": [
-    {
-      "latex": "\\left(0, 0\\right)",
-      "fallback": "(0, 0)"
-    },
-    " ஒரு தீர்வு. ",
-    {
-      "latex": "x, y \\ne 0",
-      "fallback": "x, y ≠ 0"
-    },
-    " எனில் ",
-    {
-      "latex": "u = \\dfrac{1}{x}",
-      "fallback": "u = 1/x"
-    },
-    ",",
-    " ",
-    {
-      "latex": "v = \\dfrac{1}{y}",
-      "fallback": "v = 1/y"
-    },
-    " என்க. (நீக்கல் முறையில் தீர்க்க: ",
-    {
-      "latex": "3 \\left(2 x + y\\right) = 7 xy;\\quad 3 \\left(x + 3 y\\right) = 11 xy : \\left(1, \\dfrac{3}{2}\\right)",
-      "fallback": "3(2x+y)=7xy; 3(x+3y)=11xy: (1, 3/2)"
-    },
-    " மற்றும் ",
-    {
-      "latex": "\\left(0, 0\\right)",
-      "fallback": "(0, 0)"
-    },
-    ")"
+    " is zero, the first equation forces the other to be zero."
   ],
   "Substitute u = 1/x.": [
     "Substitute ",

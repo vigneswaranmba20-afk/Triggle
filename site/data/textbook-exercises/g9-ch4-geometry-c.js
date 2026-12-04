@@ -4,6 +4,32 @@
   const {batch,step} = window.TriggleGrade9Geometry;
   const ex5 = batch(5,6,183,194);
   const ex6 = batch(6,6,186,198);
+  const constructionHints = {
+    G: [
+      ['Use LM as the base. The two other side lengths tell you how far N must be from L and M.', 'LM-ஐ அடிப்பக்கமாகக் கொள்க. மற்ற இரு பக்கங்களின் நீளங்கள் L, M ஆகியவற்றிலிருந்து N எவ்வளவு தொலைவில் இருக்க வேண்டும் எனக் காட்டுகின்றன.'],
+      ['Choose AB as the base and put the perpendicular at A. Use the length AC on that perpendicular.', 'AB-ஐ அடிப்பக்கமாகக் கொண்டு A-இல் செங்குத்து வரைக. அச்செங்குத்தில் AC நீளத்தைக் குறிக்கவும்.'],
+      ['The angle is at B, while the known side AC is measured from A. Use a ray from one point and an arc from the other.', 'கோணம் B-இல் அமைந்துள்ளது. AC நீளம் A-இலிருந்து அளக்கப்படுகிறது. ஒரு புள்ளியிலிருந்து கதிரையும் மற்றொரு புள்ளியை மையமாகக் கொண்டு வில்லையும் வரைக.'],
+      ['Use P for both the angle construction and the length PR. Once the triangle is drawn, find side midpoints.', 'கோணத்தையும் PR நீளத்தையும் P-இலிருந்து அமைக்கவும். முக்கோணம் வரைந்த பின் பக்கங்களின் நடுப்புள்ளிகளைக் காண்க.']
+    ],
+    H: [
+      ['With PQ drawn, use the distances to P and Q to locate R. For the centre, look for perpendiculars from vertices to opposite sides.', 'PQ வரைந்த பின் P, Q ஆகியவற்றிலிருந்து உள்ள தொலைவுகளால் R-ஐக் குறிக்கவும். மையத்தைக் காண முனைகளிலிருந்து எதிர்ப்பக்கங்களுக்குச் செங்குத்துகளை வரைக.'],
+      ['All three side lengths are equal. Reuse the same compass opening at both ends of the base, then construct altitudes.', 'மூன்று பக்கங்களும் சம நீளமுள்ளவை. அடிப்பக்கத்தின் இரு முனைகளிலும் ஒரே கவராயத் திறப்பைப் பயன்படுத்தவும். பின் குத்துக்கோடுகளை வரைக.'],
+      ['Construct the obtuse angle at B first. If an altitude misses an opposite side segment, extend that side as a line.', 'முதலில் B-இல் விரிகோணத்தை அமைக்கவும். குத்துக்கோடு எதிர்ப்பக்கக் கோட்டுத்துண்டை வெட்டாவிட்டால் அந்தப் பக்கத்தை நீட்டிக்கவும்.'],
+      ['Identify the hypotenuse by comparing the three side lengths. Check which perpendicular sides can serve as altitudes.', 'மூன்று பக்க நீளங்களையும் ஒப்பிட்டுக் கர்ணத்தைக் காண்க. எந்தச் செங்குத்துப் பக்கங்கள் குத்துக்கோடுகளாகவும் அமையும் எனப் பார்க்கவும்.']
+    ],
+    S: [
+      ['Both measured sides meet at B. Draw the included angle there, then compare distances from the centre to the vertices.', 'அளவு கொடுக்கப்பட்ட இரு பக்கங்களும் B-இல் சந்திக்கின்றன. இடைப்பட்ட கோணத்தை அங்கே அமைக்கவும். பின் மையத்திலிருந்து முனைகளுக்கான தொலைவுகளை ஒப்பிடுக.'],
+      ['Put the two given legs at right angles. Which side subtends a right angle when viewed from the third vertex?', 'கொடுக்கப்பட்ட இரு செங்குத்துப் பக்கங்களையும் செங்கோணத்தில் அமைக்கவும். எந்தப் பக்கம் எதிர் முனையில் செங்கோணத்தை ஏற்படுத்துகிறது?'],
+      ['After constructing the angle at B, extend the perpendicular bisectors far enough to meet, even if they leave the triangle.', 'B-இல் கோணத்தை அமைத்த பின் மையக்குத்துக்கோடுகள் முக்கோணத்துக்கு வெளியே சென்றாலும் அவை சந்திக்கும் வரை நீட்டிக்கவும்.'],
+      ['Use QR as the base. Translate the equality PQ = PR into an equality between the angles at the ends of QR.', 'QR-ஐ அடிப்பக்கமாகக் கொள்க. PQ = PR என்ற சமத்துவத்திலிருந்து QR-இன் இரு முனைகளிலுள்ள கோணங்களின் தொடர்பைக் காண்க.']
+    ],
+    I: [
+      ['Use equal compass openings to form the equilateral triangle. For the incircle, compare distances to the sides rather than the vertices.', 'சம கவராயத் திறப்பால் சமபக்க முக்கோணத்தை அமைக்கவும். உள்வட்டத்துக்கு முனைகளுக்கான தொலைவுகளுக்குப் பதிலாகப் பக்கங்களுக்கான தொலைவுகளை ஒப்பிடுக.'],
+      ['Choose the given leg as the base. Use the hypotenuse length from the other end of that base to cut the perpendicular.', 'கொடுக்கப்பட்ட செங்குத்துப் பக்கத்தை அடிப்பக்கமாகத் தேர்க. அதன் மறுமுனையைக் கவராய மையமாகக் கொண்டு கர்ண நீளத்தில் வில் வரைந்து செங்குத்தை வெட்டுக.'],
+      ['Read the given angles at A and B from opposite ends of AB. The incircle uses bisectors of the interior angles of the resulting triangle.', 'AB-இன் எதிரெதிர் முனைகளான A, B-இல் கொடுக்கப்பட்ட கோணங்களை அமைக்கவும். உருவாகும் முக்கோணத்தின் உட்கோண இருசமவெட்டிகளை உள்வட்டத்திற்குப் பயன்படுத்துக.'],
+      ['Place the equal lengths on the two rays from B. Use angle bisectors and a perpendicular to a side to prepare the incircle.', 'B-இலிருந்து செல்லும் இரு கதிர்களிலும் சம நீளங்களைக் குறிக்கவும். உள்வட்டத்தை வரையக் கோண இருசமவெட்டிகளையும் ஒரு பக்கத்திற்கான செங்குத்தையும் பயன்படுத்துக.']
+    ]
+  };
   const centreSteps = {
     G: [
       step('Bisect the first two sides. For each side, make equal compass arcs from its ends, using an opening greater than half the side. Join the two arc crossings and mark where the line cuts the side.',
@@ -48,10 +74,10 @@
   function item(add,n,q,geometry,base,rays,centre,pages,special) {
     const [vertices,mode,length,a,b] = geometry;
     const [A,B,C] = vertices;
+    const hintIndex = ['H','I'].includes(centre) ? n - 5 : n - 1;
     const first = step('Draw '+A+B+' = '+length+' cm.',
       A+B+' = '+length+' செமீ நீளமுள்ள கோட்டுத்துண்டு வரைக.',
-      'Start with the stated base and keep the compass scale fixed for each given length.',
-      'கொடுக்கப்பட்ட அடிப்பக்கத்தில் தொடங்குக. ஒவ்வொரு கொடுக்கப்பட்ட நீளத்துக்கும் கவராயத் திறப்பை மாற்றாமல் பயன்படுத்துக.');
+      ...constructionHints[centre][hintIndex]);
     const second = step(rays[0],rays[1],'The two construction guides fix the position of '+C+'.','இரு வழிகாட்டிகளும் '+C+' இன் இடத்தைத் தீர்மானிக்கின்றன.');
     const third = step('Join '+C+' to '+A+' and '+B+' to complete the triangle.',
       'முக்கோணத்தை முடிக்க '+C+' ஐ '+A+', '+B+' ஆகியவற்றுடன் இணைக்கவும்.',

@@ -59,6 +59,14 @@ function verify() {
   assert.equal(new Set(front.map(item=>item.id)).size,40);
   const mcq=front.filter(item=>item.exercise==='2.9');
   assert.equal(mcq.length,20);
+  for (const lang of ['en','ta']) {
+    assert.equal(new Set(mcq.map(item=>item.hint[lang])).size,20,'Each MCQ needs its own hint');
+    assert.equal(new Set(mcq.map(item=>item.steps[0].why[lang])).size,20,'Each MCQ needs its own step explanation');
+    for (const item of mcq) {
+      assert.notEqual(item.hint[lang],item.steps[0].why[lang],item.id);
+      assert.doesNotMatch(item.hint[lang],/\b(?:choice|option)\s+\(?[1-4]\b|(?:தேர்வு|விடை)\s+\(?[1-4]/iu,item.id);
+    }
+  }
   const lesson=n=>mcq[n-1];
   const picked=n=>plain(lesson(n).choices[lesson(n).correctIndex].en).slice(4);
   const key=(n,correct,value)=>{

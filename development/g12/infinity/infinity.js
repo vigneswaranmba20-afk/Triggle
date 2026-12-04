@@ -93,18 +93,17 @@ window.InfinityReview = (() => {
     else root.append(actions);
   }
 
-  function crumbs(chapter, label, intermediate) {
+  function crumbs(chapter, intermediate) {
     return breadcrumb([
       {label: T('Class 12', 'வகுப்பு 12'), hash: 'home'},
-      {label: title(chapter), hash: 'chapter-' + chapter},
-      ...(intermediate ? [intermediate] : []),
-      {label}
+      {label: T('Chapter ', 'அத்தியாயம் ') + chapter, hash: 'chapter-' + chapter},
+      ...(intermediate ? [intermediate] : [])
     ]);
   }
 
   function concepts(chapter) {
     const heading = T('Concepts', 'கருத்துகள்');
-    root.append(crumbs(chapter, heading), el('h1', heading), el('p', title(chapter), 'concept-subtitle'));
+    root.append(crumbs(chapter), el('h1', heading), el('p', title(chapter), 'concept-subtitle'));
     const list = el('nav', '', 'concept-index');
     list.setAttribute('aria-label', heading);
     const previousIndex = {1: 'labs', 2: 'complex-labs'}[chapter];
@@ -124,7 +123,7 @@ window.InfinityReview = (() => {
   function concept(lesson) {
     const {chapter} = lesson;
     root.append(
-      crumbs(chapter, lesson.title[lang], {label: T('Concepts', 'கருத்துகள்'), hash: 'concepts-' + chapter}),
+      crumbs(chapter, {label: T('Concepts', 'கருத்துகள்'), hash: 'concepts-' + chapter}),
       el('h1', lesson.title[lang]),
       panel('', text(lesson.intuition), ...lesson.rules.map(rule => math(rule)))
     );
@@ -551,8 +550,9 @@ window.InfinityReview = (() => {
     const items = targetConcept ? all.items.filter(item => item.concept === targetConcept.id) : all.items;
     const byId = new Map(items.map(item => [item.id, item]));
     const heading = T('MCQ Practice', 'பலவுள் தெரிவுப் பயிற்சி');
-    root.append(crumbs(chapter, heading, targetConcept ? {label: targetConcept.title[lang], hash: conceptHash(targetConcept.id)} : null),
-      el('h1', heading), el('p', targetConcept?.title[lang] ?? title(chapter), 'concept-subtitle'));
+    root.append(crumbs(chapter, targetConcept ? {label: targetConcept.title[lang], hash: conceptHash(targetConcept.id)} : null),
+      el('h1', heading));
+    if (!targetConcept) root.append(el('p', title(chapter), 'concept-subtitle'));
     const state = restore(key, byId);
     if (!state) {
       settings(chapter, targetConcept, items, key);

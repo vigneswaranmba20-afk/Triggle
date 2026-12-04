@@ -9,7 +9,7 @@
   chapter.textbookQuestionIds = chapter.textbookQuestionIds || [];
 
   const tex = (latex, fallback, display = false) => ({ latex, fallback, ...(display ? { display: true } : {}) });
-  const item = (id, ex, qNum, labelPart, topicEn, topicTa, titleEn, titleTa, qEn, qTa, qTex, ansEn, ansTa, ansTex, steps, diff = 'medium') => ({
+  const item = (id, ex, qNum, labelPart, topicEn, topicTa, titleEn, titleTa, qEn, qTa, qTex, ansEn, ansTa, ansTex, steps, diff = 'medium', ansTexTa) => ({
     id,
     classNum: 9,
     chapter: '3',
@@ -36,7 +36,10 @@
     })),
     answer: ansEn,
     answerTa: ansTa,
-    answerMath: tex(`\\boxed{${ansTex}}`, ansEn, false),
+    answerMath: {
+      ...tex(`\\boxed{${ansTex}}`, ansEn),
+      ...(ansTexTa ? {ta: tex(ansTexTa, ansTa)} : {})
+    },
     releaseStatus: 'bilingual-2025-source-checked',
     translationReview: '2025-tamil-pdf-checked-teacher-review-pending'
   });
@@ -109,7 +112,7 @@
       '3x + 2y = 4;\\quad 9x + 6y - 12 = 0',
       'Infinitely many solutions (coinciding lines)', 'எண்ணற்ற தீர்வுகள் (ஒன்றிய கோடுகள்)',
       '\\text{Infinitely many solutions (coinciding lines)}', [
-        ['9x + 6y − 12 = 0 ÷ 3 gives 3x + 2y = 4', 'Both equations represent the exact same line through (0, 2) and (2, −1).', 'இரு சமன்பாடுகளும் ஒரே கோட்டைக் குறிக்கின்றன.', 'a_1/a_2 = b_1/b_2 = c_1/c_2 = 1/3'],
+        ['9x + 6y − 12 = 0 ÷ 3 gives 3x + 2y = 4', 'Both equations represent the exact same line through (0, 2) and (2, −1).', 'இரு சமன்பாடுகளும் ஒரே கோட்டைக் குறிக்கின்றன.', '\\dfrac{9x+6y-12}{3}=0\\implies 3x+2y=4'],
         ['Lines coincide ⇒ infinitely many solutions', 'Every point on 3x + 2y = 4 is a solution.', 'ஒன்றிய கோடுகள் என்பதால் எண்ணற்ற தீர்வுகள்.', '\\text{Infinitely many solutions}']
       ], 'medium'),
 
@@ -270,9 +273,9 @@
       '1. நீக்கல் முறையில் தீர்வு காண்க\n(iv) 3(2x + y) = 7xy; 3(x + 3y) = 11xy',
       '3(2x + y) = 7xy;\\quad 3(x + 3y) = 11xy',
       '(1, 3/2) and (0, 0)', '(1, 3/2) மற்றும் (0, 0)', '(1,\\; \\dfrac{3}{2}) \\text{ and } (0, 0)', [
-        ['Note (0, 0) satisfies both equations. For x, y ≠ 0, divide by xy:', 'Put u = 1/x, v = 1/y: 3u + 6v = 7 and 9u + 3v = 11.', '(0, 0) ஒரு தீர்வு. x, y ≠ 0 எனில் u = 1/x, v = 1/y என்க.', '3u + 6v = 7;\\; 9u + 3v = 11'],
+        ['Note (0, 0) satisfies both equations. For x, y ≠ 0, divide by xy:', 'If either x or y is zero, the first equation forces the other to be zero. The pair (0, 0) satisfies both equations. For all other solutions, divide by xy and put u = 1/x, v = 1/y.', 'x, y இரண்டில் ஒன்று பூச்சியமானால் முதல் சமன்பாட்டின்படி மற்றொன்றும் பூச்சியமாகும். (0, 0) இரு சமன்பாடுகளையும் நிறைவு செய்கிறது. மற்ற தீர்வுகளுக்கு xy-ஆல் வகுத்து u = 1/x, v = 1/y என்க.', '3u + 6v = 7;\\; 9u + 3v = 11'],
         ['18u + 6v = 22 ⇒ 15u = 15 ⇒ u = 1, v = 2/3 ⇒ x = 1, y = 3/2', 'Solve for u, v and invert.', 'u = 1, v = 2/3 ⇒ x = 1, y = 3/2.', 'x = 1,\\; y = \\dfrac{3}{2}']
-      ], 'difficult'),
+      ], 'difficult', '\\left(1,\\dfrac{3}{2}\\right)\\text{ மற்றும் }(0,0)'),
 
     item('g9-ch3-ex3.12-q1-v', '3.12', 1, 'v', 'Elimination Method', 'நீக்கல் முறை',
       'Solve by elimination: 4/x + 5y = 7; 3/x + 4y = 5', 'நீக்கல் முறையில் தீர்க்க: 4/x + 5y = 7; 3/x + 4y = 5',

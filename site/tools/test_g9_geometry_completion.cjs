@@ -118,6 +118,9 @@ function verify(runtime = bulk.loadRuntime()) {
   vm.runInNewContext(fs.readFileSync(path.join(bulk.ROOT,'site/assets/g9-geometry-constructions.js'),'utf8'),{window});
   const construction = rows.filter(x=>x.geometryConstruction);
   assert.equal(construction.length,16);
+  for (const lang of ['en','ta']) {
+    assert.equal(new Set(construction.map(item=>item.hint[lang])).size,16,'Each construction needs a distinct starting cue');
+  }
   for (const {geometryConstruction:spec,id} of construction) {
     const m = window.TriggleGeometryConstruction.model(spec);
     const [A,B,C] = m.vertices;
