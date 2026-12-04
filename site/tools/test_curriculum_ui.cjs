@@ -523,7 +523,7 @@ async function main() {
       await search.fill('கண மொழி');
       assert.equal(await page.locator('.discover-chapter-grid [data-chapter="g9-ch1"]:visible').count(),1,
         'Chapter search remains accessible inside the Class 9 directory');
-      assert.equal(await page.locator('[data-filter-status]').textContent(),'1 அத்தியாயங்கள் பொருந்துகின்றன');
+      assert.equal(await page.locator('[data-filter-status]').textContent(),'1 அத்தியாயம் பொருந்துகிறது');
       await page.locator('.discover-chapter-grid [data-chapter="g9-ch1"]').click();
       assert.equal(new URL(page.url()).searchParams.get('chapter'),'g9-ch1');
       assert.equal(await page.locator('.hub-section-card').count(),4);
