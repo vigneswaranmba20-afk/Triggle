@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "vigneswaranmba20-afk/Triggle",
-  "sourceCommit": "5042e5a15c2b93514fa0cd11ea68ba53f7af84c6",
-  "updatedAt": "2026-12-04T11:10:33Z",
+  "sourceCommit": "1a50cf7eebfd04ddfb8850b5a62cb22d796e008e",
+  "updatedAt": "2026-12-04T13:09:28Z",
   "inputHashes": {
     "docs/aegis/CURRICULUM_COMPLETION_LEDGER.json": "cb1807c4523884da77297a22e8669c297c9b2889e09a2895f7f33ba5240eed59",
     "docs/curriculum/audit-2026-11-10.json": "5103e989721ce2b66e5fff4360cb3ca953acee0ca9f7b0aaef52cad5e27b1fa5",
@@ -170,7 +170,7 @@
     "site/data/textbook-exercises/g9-ch1-ex1-6.js": "8a751a17bddd23477f02450326f5db9c2b519f74049fdf4e5165339f528d7b3b",
     "site/data/textbook-exercises/g9-ch1-ex1-7.js": "1427fe8576c6e5126bf8fd67db7a6f79b127ef965fddf0b52a2e01d0b63c0d53",
     "site/data/textbook-exercises/g9-ch3-ex3-1-ex3-2-ta.js": "19b8a0f53e6940f3d0b4ebd2f56aaea853a4a1e4af1ed7a3467094bea68bd90d",
-    "site/data/textbook-exercises/g9-ch3-ex3-1-q1-q2-en.js": "9eb28a8250ac3c302ba6d5c26b1e48e6fa69a6858b80ff53a48e20debb44848b",
+    "site/data/textbook-exercises/g9-ch3-ex3-1-q1-q2-en.js": "cd4c14c019118abbef5138718efb5ca6228723768dbee28c5eef0428e10ab279",
     "site/data/textbook-exercises/g9-ch3-ex3-1-q10-q12-en.js": "a2d28615eb66e3bc38029ca9ffd73e4602d16bb154abb7a468234f7469023726",
     "site/data/textbook-exercises/g9-ch3-ex3-1-q3-q9-en.js": "a27eb351d6e7c2eda77158f8e5d090435ba17524335a5f879170dfeab5ecb3bc",
     "site/data/textbook-exercises/g9-ch3-ex3-10-to-3-14.js": "b92deb257c9d5b6d627126529991445877c98cd25cbcb0881739358af68c677a",
@@ -229,7 +229,7 @@
     "site/data/why-step-g9-ex3-2.js": "39cfd6e5f1706c837dcbf3db2b29ae591f4d1af74478ec4e67c1d8cc411d4060",
     "site/data/why-step-g9-frontier.js": "d598f9622e04022df11638a56ece19ad5136657d26f6f341356ddd7092ce6ce8",
     "site/data/why-step-g9.js": "90a457457d10d043b57ce9eb5a1a90cfad0af127f3a0d03393c14bb3e06b4da3",
-    "site/index.html": "38cc9666eb3c3d703a7e79d51aefabdd1b7ede2edc3114fad404b3f6e244e3cb",
+    "site/index.html": "ce959b6e19974d9f0c0d61fdf48f509e0de25dfbe1a5733286346ac27a9f0536",
     "site/tools/test_g9_geometry_completion.cjs": "78ecce98f7563f86369bfd1d1980e7b52a9d78e5c308bf7ed4f4a8a9bc758893",
     "site/tools/test_grade10_ch1_complete.cjs": "9026856132e6ec58a013b4ced02d0c4b1106375ec8f1484f3a9775b697a70028"
   },
@@ -3808,7 +3808,7 @@
                   "url": "../index.html?class=9&question=g9-ch3-ex3.1-q1-vi",
                   "englishAvailable": true,
                   "tamilAvailable": true,
-                  "recordSha256": "b6ccfa0d4ff67e727b8dc377e4fcd9e6ffb5fcab6250128665459c84fa3d707a",
+                  "recordSha256": "ab0f25435e480650e3caac90e645036e2f123e77128d508cfd22cd0218ae177f",
                   "verified": false
                 },
                 {

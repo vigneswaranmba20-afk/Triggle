@@ -538,7 +538,7 @@ const entries=[
         "en": "A cube root can be written as a fractional exponent one-third.",
         "eq": "∛m = m¹ᐟ³",
         "math": {
-          "latex": "\\sqrt[3]{m}=m^{\\tfrac{1}{3}}",
+          "latex": "\\sqrt[3]{m}=m^{1/3}",
           "fallback": "∛m = m¹ᐟ³",
           "display": true
         },
@@ -550,7 +550,7 @@ const entries=[
         "en": "Rewrite the expression with that exponent to check whether each variable power is a whole number.",
         "eq": "m² − m¹ᐟ³ + 7m − 10",
         "math": {
-          "latex": "m^2-m^{\\tfrac{1}{3}}+7m-10",
+          "latex": "m^2-m^{1/3}+7m-10",
           "fallback": "m² − m¹ᐟ³ + 7m − 10",
           "display": true
         },
