@@ -15,6 +15,6 @@ The flagship waits for (0, 2), then (−1, 2), then the learner’s predicted (�
 | Class 12 conjugation | −2 − 3i | Same real coordinate, negated imaginary coordinate |
 | Class 12 quarter-turn | −1 + 2i | (x, y) maps to (−y, x) |
 
-`node development/g12/infinity/test_models.cjs` passed 1,178 supported model states across 36 scenes, 1,000 vector triples, 75 circle tangent cases, 77 cutoff cases and additional model invariants. The staged NEXUS browser suite independently drove four direct-control families. The remaining INFINITY handles share the adapter and their models have unit evidence, while their individual pointer paths remain pending.
+`node development/g12/infinity/test_models.cjs` passed 1,178 supported model states across 36 scenes, 1,000 vector triples, 75 circle tangent cases, 77 cutoff cases and additional model invariants. Twelve INFINITY scenes passed individual touch-driven parameter checks in both languages, covering axis-limited positions, fractional parameters, angular projection and degenerate values.
 
 [Machine-readable evidence](INTERACTION_COVERAGE.json)

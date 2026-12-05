@@ -8,7 +8,7 @@
     "retainedParameter": 190,
     "retainedStatic": 338,
     "implemented": 20,
-    "independentlyBrowserValidated": 12,
+    "independentlyBrowserValidated": 20,
     "pendingEligibility": 165
   },
   "activities": [
@@ -100,7 +100,7 @@
       "type": "direct conversion",
       "activity": "shiftedRoots",
       "mathematicalConstraints": "Use the authored parameter domains and model in shiftedRoots without changing derived mathematics.",
-      "validation": "model tests; individual pointer test pending"
+      "validation": "independent browser journey and model checks"
     },
     {
       "grade": 12,
@@ -110,7 +110,7 @@
       "type": "direct conversion",
       "activity": "intersection",
       "mathematicalConstraints": "Use the authored parameter domains and model in intersection without changing derived mathematics.",
-      "validation": "model tests; individual pointer test pending"
+      "validation": "independent browser journey and model checks"
     },
     {
       "grade": 12,
@@ -120,7 +120,7 @@
       "type": "direct conversion",
       "activity": "repeatedRoots",
       "mathematicalConstraints": "Use the authored parameter domains and model in repeatedRoots without changing derived mathematics.",
-      "validation": "model tests; individual pointer test pending"
+      "validation": "independent browser journey and model checks"
     },
     {
       "grade": 12,
@@ -130,7 +130,7 @@
       "type": "direct conversion",
       "activity": "inverse",
       "mathematicalConstraints": "Use the authored parameter domains and model in inverse without changing derived mathematics.",
-      "validation": "model tests; individual pointer test pending"
+      "validation": "independent browser journey and model checks"
     },
     {
       "grade": 12,
@@ -160,7 +160,7 @@
       "type": "direct conversion",
       "activity": "curveShape",
       "mathematicalConstraints": "Use the authored parameter domains and model in curveShape without changing derived mathematics.",
-      "validation": "model tests; individual pointer test pending"
+      "validation": "independent browser journey and model checks"
     },
     {
       "grade": 12,
@@ -170,7 +170,7 @@
       "type": "direct conversion",
       "activity": "slice",
       "mathematicalConstraints": "Use the authored parameter domains and model in slice without changing derived mathematics.",
-      "validation": "model tests; individual pointer test pending"
+      "validation": "independent browser journey and model checks"
     },
     {
       "grade": 12,
@@ -180,7 +180,7 @@
       "type": "direct conversion",
       "activity": "signedArea",
       "mathematicalConstraints": "Use the authored parameter domains and model in signedArea without changing derived mathematics.",
-      "validation": "model tests; individual pointer test pending"
+      "validation": "independent browser journey and model checks"
     },
     {
       "grade": 12,
@@ -190,7 +190,7 @@
       "type": "direct conversion",
       "activity": "horizontalSlices",
       "mathematicalConstraints": "Use the authored parameter domains and model in horizontalSlices without changing derived mathematics.",
-      "validation": "model tests; individual pointer test pending"
+      "validation": "independent browser journey and model checks"
     },
     {
       "grade": 12,
@@ -217,5 +217,10 @@
     "merged": false,
     "deployed": false,
     "verifiedLive": false
+  },
+  "baselineBrowserAudit": {
+    "grade9and10ConceptLocaleRoutes": 310,
+    "grade9and10ExerciseLocaleRoutes": 632,
+    "uniqueGrade9and10ExerciseRoutesWithFigures": 316
   }
 }

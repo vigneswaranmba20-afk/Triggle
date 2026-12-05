@@ -132,40 +132,39 @@ async function verifyActivity(page, base, lang, [id,route,target], width) {
   assert.equal(await card.getAttribute('data-stage'),'discover',id+' progress');
 }
 
-async function verifyInfinity(page,base) {
-  // Direct point, horizontal parameter, vertical parameter and angular projection.
+async function verifyInfinity(page,base,lang) {
   const cases = [
-    ['g12-ch7-secant-to-tangent',0,[1,1],0],
-    ['g12-ch10-differential-equation-families',0,[0,-2],-2],
-    ['g12-ch5-circle-tangent-normal',0,[0,3],90],
-    ['g12-ch11-density-and-cumulative-probability',1,[4,.25],4]
+    ['g12-ch3-vieta-transformations',0,[-6,6,-12,12],[0,0],2],
+    ['g12-ch3-polynomial-intersections',0,[-3.5,3.5,-4.5,8],[2.75,-2],-2],
+    ['g12-ch3-higher-degree-equations',0,[-4,4,-16,22],[-2,0],-2],
+    ['g12-ch4-principal-inverse-branches',0,[-2,2,-2,2],[-1,-Math.PI/2],-1],
+    ['g12-ch5-circle-tangent-normal',0,[-4,4,-4,4],[0,3],90],
+    ['g12-ch7-secant-to-tangent',0,[-.5,2.5,-.5,5],[1,1],0],
+    ['g12-ch7-extrema-and-curve-sketching',0,[-2.5,2.5,-6,6],[-1,2],-1,true],
+    ['g12-ch8-partial-derivative-slices',0,[-2,2,-4,4],[1,-2],-2],
+    ['g12-ch9-signed-area-and-definite-integral',0,[-2,2,-2,2],[2,2],2],
+    ['g12-ch9-area-between-curves-and-volume',0,[-1,5,-3,3],[4,-2],-2,true],
+    ['g12-ch10-differential-equation-families',0,[-2,2,-3,6],[0,-2],-2],
+    ['g12-ch11-density-and-cumulative-probability',1,[-1,5,0,.6],[4,.25],4]
   ];
-  const known = await page.evaluate(() => window.InfinityContent?.lessons || []);
-  for (const [id,index,point,value] of cases) {
-    assert(known.some(lesson => lesson.id === id),id+' is a maintained route');
-    await page.goto(base+'/site/g12-preview/#concept/'+id);
-    const handle = page.locator('[data-nexus-parameter="'+index+'"]').first();
+  for (const [id,index,domain,target,value,additional] of cases) {
+    await page.goto(base+'/site/g12-preview/?lang='+lang+'#concept/'+id);
+    const scene = page.locator(additional ? '.infinity-spatial-details' : 'main');
+    if (additional) await scene.locator('summary').tap();
+    const handle = scene.locator('[data-nexus-parameter="'+index+'"]').first();
     await handle.scrollIntoViewIfNeeded();
-    const [start,end] = await handle.evaluate((node,[point,id]) => {
-      const [x0,x1,y0,y1] = ({
-        'g12-ch7-secant-to-tangent':[-.5,2.5,-.5,5],
-        'g12-ch10-differential-equation-families':[-2,2,-3,6],
-        'g12-ch5-circle-tangent-normal':[-4,4,-4,4],
-        'g12-ch11-density-and-cumulative-probability':[-1,5,0,.6]
-      })[id];
+    const [start,end] = await handle.evaluate((node,{domain,target}) => {
+      const [x0,x1,y0,y1] = domain;
+      const [x,y] = target;
+      const rect = node.getBoundingClientRect();
       const matrix = node.parentElement.querySelector('svg').getScreenCTM();
-      const transform = (x,y) => {
-        const p = new DOMPoint(x,y).matrixTransform(matrix);
-        return [p.x,p.y];
-      };
-      return [
-        [node.getBoundingClientRect().left+22,node.getBoundingClientRect().top+22],
-        transform(26+292*(point[0]-x0)/(x1-x0),22+292*(y1-point[1])/(y1-y0))
-      ];
-    },[point,id]);
+      const p = new DOMPoint(26+292*(x-x0)/(x1-x0),22+292*(y1-y)/(y1-y0)).matrixTransform(matrix);
+      return [[rect.left+rect.width/2,rect.top+rect.height/2],[p.x,p.y]];
+    },{domain,target});
     await touchDrag(page,start,end);
-    const range = page.locator('.study-workspace input[type=range]').nth(index);
-    assert.equal(Number(await range.inputValue()),value,id);
+    const range = scene.locator('.study-workspace input[type=range]').nth(index);
+    assert.equal(Number(await range.inputValue()),value,id+' '+lang);
+    assert.equal(await scene.locator('.katex-error').count(),0,id+' '+lang);
   }
 }
 
@@ -192,7 +191,7 @@ async function main() {
     const page = await context.newPage();
     await page.goto(app.base+'/site/g12-preview/');
     await page.waitForFunction(() => !!window.InfinityContent?.lessons);
-    await verifyInfinity(page,app.base);
+    for (const lang of ['en','ta']) await verifyInfinity(page,app.base,lang);
     await page.waitForFunction(() => !!navigator.serviceWorker.controller);
     await context.setOffline(true);
     await page.goto(app.base+'/site/g12-preview/#complex-lab-1');
@@ -213,7 +212,7 @@ async function main() {
     await card.waitFor();
     assert.equal(await card.getAttribute('data-stage'),'construct');
     await offline.close();
-    console.log('PASS NEXUS eight activities, four Infinity handle families, 320/360/390/412 CSS pixels, EN/TA and offline Class 12');
+    console.log('PASS NEXUS eight activities, 12 Infinity scenes, 320/360/390/412 CSS pixels, EN/TA and offline Class 12');
   } finally {
     await browser.close();
     await app.close();

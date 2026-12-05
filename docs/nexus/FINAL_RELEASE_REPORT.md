@@ -10,9 +10,9 @@ NEXUS implements eight plot-from-scratch activities across Classes 9, 10 and 12,
 | Indexed entries retaining their previous parameter interface | 190 |
 | Indexed fixed illustration and explanation entries retained | 338 |
 | Implemented NEXUS activities and scenes | 20 |
-| Independently exercised through the new staged browser test | 12 |
+| Independently exercised through staged browser tests | 20 |
 
-The browser count covers all eight new constructions and four representative INFINITY scene conversions. Remaining INFINITY conversions have model tests. The indexed counts use the stated inventory unit. Per-question dynamic items still need expansion, and 165 counted rows retain an unresolved individual construction decision.
+The staged browser count covers eight constructions and twelve INFINITY conversions. A separate Grade 9–10 protected-main audit observed 632 bilingual exercise routes across 316 unique question IDs and 310 bilingual concept routes. Those observations can reuse indexed assets and are reported separately. The concept audit recorded 371 heuristic diagram flags with zero boundary and horizontal clipping flags. Twenty-two historical exercise IDs from DiagramGuard's placement inventory were absent from current student records. The audits recorded zero page errors. Eligibility for 165 indexed source entries and discovery outside the audited figure surfaces remain open.
 
 ## Release status
 
