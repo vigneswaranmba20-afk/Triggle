@@ -90,11 +90,25 @@ function queueFormulaLayout(){
     }
   });
 }
-// The reader width is determined by the viewport, not its content height.
-// Watching the entire root creates a feedback path: rendering a lesson or
-// applying formula-scroll changes the observed height. WebKit can report
-// undelivered ResizeObserver notifications during rapid practice navigation.
-// Refresh only on inputs that can change equation widths or visibility.
+// Observe a fixed, size-contained viewport probe, never the reader subtree.
+// Formula padding, opening details and replacing a practice question cannot
+// resize this probe. The observer only queues a later frame; it does not
+// mutate the observed box. This also catches WebKit viewport changes that
+// settle after the window resize event.
+const formulaWidthProbe=document.createElement('div');
+formulaWidthProbe.setAttribute('aria-hidden','true');
+formulaWidthProbe.style.cssText='position:fixed;inset:0 0 auto;height:0;contain:strict;visibility:hidden;pointer-events:none;overflow:hidden';
+document.body.append(formulaWidthProbe);
+let formulaViewportWidth=-1;
+if(typeof ResizeObserver==='function'){
+  const viewportObserver=new ResizeObserver(entries=>{
+    const width=entries[0].contentRect.width;
+    if(width===formulaViewportWidth)return;
+    formulaViewportWidth=width;
+    queueFormulaLayout();
+  });
+  viewportObserver.observe(formulaWidthProbe);
+}
 window.addEventListener('resize',queueFormulaLayout,{passive:true});
 window.visualViewport?.addEventListener('resize',queueFormulaLayout,{passive:true});
 window.addEventListener('pageshow',queueFormulaLayout);
