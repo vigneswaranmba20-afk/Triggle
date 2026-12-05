@@ -681,7 +681,7 @@ async function main() {
         assert.match(await page.locator('#chapterOverviewTitle').innerText(),/பலவுள் தெரிவுப் பயிற்சி/);
         assert.equal(await page.locator('.hub-section-card').count(),0);
         await page.locator('.hub-back-menu').click();
-        assert.equal(await page.locator('.hub-section-card').count(),1);
+        assert.equal(await page.locator('.hub-section-card').count(),2);
         await noOverflow(page,'Tamil direct sections at '+width+'px');
       });
     }
