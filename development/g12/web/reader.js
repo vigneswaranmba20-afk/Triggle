@@ -90,11 +90,22 @@ function queueFormulaLayout(){
     }
   });
 }
-window.addEventListener('resize',queueFormulaLayout);
-new ResizeObserver(queueFormulaLayout).observe(root);
+// The reader width is determined by the viewport, not its content height.
+// Watching the entire root creates a feedback path: rendering a lesson or
+// applying formula-scroll changes the observed height. WebKit can report
+// undelivered ResizeObserver notifications during rapid practice navigation.
+// Refresh only on inputs that can change equation widths or visibility.
+window.addEventListener('resize',queueFormulaLayout,{passive:true});
+window.visualViewport?.addEventListener('resize',queueFormulaLayout,{passive:true});
+window.addEventListener('pageshow',queueFormulaLayout);
 document.fonts.ready.then(queueFormulaLayout);
 document.fonts.addEventListener('loadingdone',queueFormulaLayout);
 root.addEventListener('toggle',queueFormulaLayout,true);
+// Text scaling through document styles can change metrics without a resize.
+// Observe only these external settings, never the measured formula subtree.
+new MutationObserver(queueFormulaLayout).observe(document.documentElement,{
+  attributes:true,attributeFilter:['style','class','lang']
+});
 
 // Only concept rules use these presentation-only line breaks. Exercise math remains unchanged.
 // Preserve the original mathematical statements and keep independent identities on separate lines.
@@ -806,6 +817,7 @@ function complexGlossaryView(){
 
 function render(keepOpen=false){
   window.PrismLessons?.dispose();
+  queueFormulaLayout(); // Coalesced after synchronous route/language rendering.
   const id=special();root.dataset.route=id;delete root.dataset.study;root.replaceChildren();document.documentElement.lang=lang;document.body.lang=lang;
   document.querySelector('.skip').textContent=T('Skip to content','உள்ளடக்கத்திற்குச் செல்க');
   document.querySelector('.brand').setAttribute('aria-label',T('Samacheer Maths, Class 12 chapters','Samacheer Maths, 12 ஆம் வகுப்பு அத்தியாயங்கள்'));
