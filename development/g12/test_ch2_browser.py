@@ -51,6 +51,9 @@ def check_prism(page, ctx, url):
             assert panel.locator('video').count() == 0
             expect(page.locator('.concept-brief')).to_be_visible()
             expect(page.locator('.cx-svg')).to_be_visible()
+            lab = page.locator('[data-prism-explore]')
+            expect(lab).to_have_count(1)
+            assert lab.evaluate("e => Boolean(e.compareDocumentPosition(document.querySelector('.concept-brief')) & Node.DOCUMENT_POSITION_FOLLOWING)")
             panel.locator('.prism-primary').tap()
             video = panel.locator('video')
             expect(video).to_be_visible()
@@ -61,6 +64,15 @@ def check_prism(page, ctx, url):
             panel.locator('.prism-speed select').select_option('1.5')
             assert video.evaluate('v => v.playbackRate') == 1.5
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
+            video.evaluate("v => v.dispatchEvent(new Event('ended'))")
+            explore = panel.locator('.prism-explore')
+            expect(explore).to_be_visible()
+            expect(explore).to_contain_text('Lesson complete' if lang == 'en' else 'பாடம் முடிந்தது')
+            explore.tap()
+            expect(lab).to_be_focused()
+            if route == 'complex-lab-1':
+                expect(lab).to_have_attribute('data-nexus-mode', 'add')
+                expect(lab.locator('.cx-controls input')).to_have_count(2)
             panel.locator('.prism-close').tap()
             expect(panel.locator('video')).to_have_count(0)
             expect(panel.locator('.prism-primary')).to_have_attribute('aria-expanded', 'false')
@@ -70,6 +82,14 @@ def check_prism(page, ctx, url):
             expect(page.locator('main')).to_have_attribute('data-route', 'complex-lab-2')
             expect(page.locator('[data-prism]')).to_have_count(0)
             assert page.evaluate('window.oldPrismVideo.paused && !window.oldPrismVideo.getAttribute("src")')
+        page.goto(f'{url}?lang={lang}#chapter-2')
+        panel = page.locator('[data-prism="chapter-2"]')
+        panel.locator('summary').tap()
+        panel.locator('[data-lesson="003"]').tap()
+        panel.locator('.prism-explore').tap()
+        expect(page.locator('main')).to_have_attribute('data-route', 'complex-lab-1')
+        expect(page.locator('[data-prism-explore]')).to_be_focused()
+        expect(page.locator('[data-prism-explore]')).to_have_attribute('data-nexus-mode', 'plot')
         # Opening the stage with preload=none is allowed to issue metadata requests
         # on particular browsers, but the initial chapter entry must be inert.
         requests.clear()
@@ -229,6 +249,28 @@ def run(build, shots):
                     route = f'complex-lab-{scene}'
                     p.goto(f'{url}?lang={lang}#{route}')
                     expect(p.locator('main')).to_have_attribute('data-route', route)
+                    if scene == 1:
+                        lab = p.locator('[data-prism-explore]')
+                        expect(lab).to_have_attribute('data-nexus-mode', 'plot')
+                        expect(lab.locator('.cx-controls input')).to_have_count(2)
+                        lab.locator('[data-mode="rotate"]').tap()
+                        expect(lab.locator('.cx-controls input')).to_have_count(2)
+                        lab.locator('.cx-controls input').first.fill('3')
+                        lab.locator('.cx-controls input').last.fill('-1')
+                        assert 'iz = 1 + 3i' in lab.locator('.lab-output annotation').all_text_contents()
+                        lab.locator('[data-mode="add"]').tap()
+                        assert '= 4 + 2i' in lab.locator('.lab-output annotation').all_text_contents()
+                        expect(lab.locator('a[href="#g12-ch2-ex2.2-q2-i"]')).to_be_visible()
+                        lab.locator('[data-relation="minus"]').tap()
+                        assert '-iz = -1 - 3i' in lab.locator('.lab-output annotation').all_text_contents()
+                        assert '= 2 - 4i' in lab.locator('.lab-output annotation').all_text_contents()
+                        expect(lab.locator('a[href="#g12-ch2-ex2.2-q2-ii"]')).to_be_visible()
+                        expect(lab.locator('.cx-controls input')).to_have_count(2)
+                        lab.locator('.cx-controls input').first.fill('0')
+                        lab.locator('.cx-controls input').last.fill('0')
+                        assert '= 0' in lab.locator('.lab-output annotation').all_text_contents()
+                        lab.locator('[data-relation="free"]').tap()
+                        expect(lab.locator('.cx-controls input')).to_have_count(4)
                     if scene == 8:
                         p.locator('.cx-presets button').nth(1).tap()
                     for control, value in zip(p.locator('.cx-controls input').all(), values, strict=True):
@@ -238,8 +280,11 @@ def run(build, shots):
                         const [x, y, r] = ['cx', 'cy', 'r'].map(attr => Number(c.getAttribute(attr)));
                         return x-r >= 0 && x+r <= 280 && y-r >= 0 && y+r <= 280;
                     })'''), route
-                    if scene in (1, 8):
+                    if scene == 8:
                         expect(p.locator('.cx-presets button[aria-pressed="true"]')).to_have_count(0)
+                    if scene == 1:
+                        expect(p.locator('[data-mode="add"]')).to_have_attribute('aria-pressed', 'true')
+                        expect(p.locator('[data-relation="free"]')).to_have_attribute('aria-pressed', 'true')
                     check_layout(p)
 
                 p.goto(f'{url}?lang={lang}#complex-lab-5')
