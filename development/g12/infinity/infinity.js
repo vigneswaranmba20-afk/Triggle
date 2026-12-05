@@ -9,6 +9,8 @@ window.InfinityReview = (() => {
   const heldQuestions = new Set(textbookHolds);
   const storageKey = 'g12-infinity-practice-v1';
   const sessions = new Map();
+  const previousResults = new Map();
+  let viewingPrevious = null;
   const preferences = new Map();
   const allowedLimits = [5, 10, 15];
   const difficultyLabels = {
@@ -216,8 +218,14 @@ window.InfinityReview = (() => {
 
   function restore(key, items) {
     if (sessions.has(key)) return sessions.get(key);
+    const record = readSession(storageKey + ':' + key, items);
+    sessions.set(key, record);
+    return record;
+  }
+
+  function readSession(key, items) {
     try {
-      const record = JSON.parse(read(storageKey + ':' + key, 'null'));
+      const record = JSON.parse(read(key, 'null'));
       if (!record || !['learn', 'exam'].includes(record.mode) || !Array.isArray(record.ids) ||
           !record.ids.length || record.ids.length > items.size ||
           new Set(record.ids).size !== record.ids.length ||
@@ -234,9 +242,11 @@ window.InfinityReview = (() => {
       }
       // V1 records used a positional cursor and could interleave textbook items.
       // Preserve membership, selections and checks, then display in bank order.
+      const current = record.ids[record.index];
       const included = new Set(record.ids);
       record.ids = [...items.keys()].filter(id => included.has(id));
-      sessions.set(key, record);
+      record.index = record.ids.indexOf(current);
+      record.flags = Object.fromEntries(record.ids.filter(id => record.flags?.[id] === true).map(id => [id, true]));
       return record;
     } catch {
       return null;
@@ -244,7 +254,7 @@ window.InfinityReview = (() => {
   }
 
   function newSession(items, mode) {
-    return {mode, ids: items.map(item => item.id), index: 0, selected: {}, checked: {}, finished: false};
+    return {mode, ids: items.map(item => item.id), index: 0, selected: {}, checked: {}, flags: {}, finished: false};
   }
 
   function questionCount(count) {
@@ -317,7 +327,8 @@ window.InfinityReview = (() => {
 
   function refresh() {
     render();
-    const active = root.querySelector('.infinity-summary h2, .practice-progress h2') || root.querySelector('h1');
+    const active = root.querySelector('.infinity-summary h2, .practice-questions .practice-question-number') ||
+      root.querySelector('h1');
     if (active) {
       active.tabIndex = -1;
       active.focus();
@@ -390,14 +401,13 @@ window.InfinityReview = (() => {
 
   function questionView(item, index, state, onSelect, onCheck) {
     const choice = state.selected[item.id];
-    const difficulty = item.difficulty ? ' · ' + T(...difficultyLabels[item.difficulty]) : '';
-    const source = item.origin === 'textbook' ? T('Textbook', 'பாடநூல்') : T('Original practice', 'சுயமாக உருவாக்கிய பயிற்சி');
     const fieldset = el('fieldset', '', 'infinity-fieldset');
     const legend = el('legend', '', 'infinity-question');
-    const heading = el('span', T('Question ', 'வினா ') + (index + 1), 'practice-question-number');
+    const heading = el('span', state.finished ? T('Question ', 'வினா ') + (index + 1) :
+      T('Question ' + (index + 1) + ' of ' + state.ids.length, state.ids.length + ' வினாக்களில் வினா ' + (index + 1)),
+    'practice-question-number');
     heading.tabIndex = -1;
     legend.append(heading);
-    if (!state.finished) legend.append(el('span', source + difficulty, 'practice-question-meta'));
     fieldset.append(legend);
     const stem = el('div', '', 'practice-stem');
     stem.id = 'stem-' + item.id;
@@ -475,121 +485,354 @@ window.InfinityReview = (() => {
     return section;
   }
 
+  function practiceDialog(id, heading) {
+    const dialog = el('dialog', '', 'practice-dialog');
+    dialog.classList.add(id);
+    const label = el('h2', heading);
+    label.id = id + '-title';
+    dialog.setAttribute('aria-labelledby', label.id);
+    dialog.append(label);
+    return dialog;
+  }
+
+  function statusTotals(state) {
+    const total = state.ids.length;
+    const answered = state.ids.filter(id => state.selected[id]).length;
+    const flagged = state.ids.filter(id => state.flags[id]).length;
+    return {total, answered, unanswered: total - answered, flagged};
+  }
+
+  function countsList(entries, className) {
+    const list = el('dl', '', className);
+    for (const [label, value, tone, symbol] of entries) {
+      const row = el('div', '', tone);
+      const term = el('dt', label);
+      if (symbol) {
+        const icon = el('span', symbol, 'practice-state-icon');
+        icon.setAttribute('aria-hidden', 'true');
+        term.prepend(icon);
+      }
+      row.append(term, el('dd', String(value)));
+      list.append(row);
+    }
+    return list;
+  }
+
   function practicePage(state, byId, key) {
-    const updateSession = () => storeSession(key, state);
-    const finish = () => {
-      state.finished = true;
-      setAndRefresh(key, state);
-    };
-    const finishButton = () => button(T('Finish Practice', 'பயிற்சியை முடிக்க'), finish);
-    const jump = el('details', '', 'practice-jump');
-    jump.append(el('summary', T('Go to question', 'வினாவிற்குச் செல்ல')));
-    const jumpLinks = el('div', '', 'practice-jump-links');
-    jump.append(jumpLinks);
+    const saveSession = () => storeSession(key, state);
     const progress = el('p', '', 'infinity-counter');
     progress.setAttribute('role', 'status');
-    const meters = new Map();
+    const meter = el('progress', '', 'practice-meter');
+    meter.max = state.ids.length;
+    meter.setAttribute('aria-label', T('Answered questions', 'விடையளித்த வினாக்கள்'));
+
+    const navigator = practiceDialog('practice-jump', T('Go to question', 'வினாவிற்குச் செல்ல'));
+    const grid = el('div', '', 'practice-jump-links');
+    const close = button(T('Close navigator', 'வினா பட்டியலை மூடுக'), () => navigator.close());
+    navigator.append(grid, close);
+    const jump = button(T('Go to question', 'வினாவிற்குச் செல்ல'), () => {
+      populateNavigator();
+      navigator.showModal();
+      grid.children[state.index].focus();
+    });
+    jump.setAttribute('aria-haspopup', 'dialog');
+
+    const confirmation = practiceDialog('practice-confirmation',
+      state.mode === 'exam' ? T('End test?', 'தேர்வை முடிக்கலாமா?') : T('Finish practice?', 'பயிற்சியை முடிக்கலாமா?'));
+    const end = button(state.mode === 'exam' ? T('End Test', 'தேர்வை முடிக்க') : T('Finish Practice', 'பயிற்சியை முடிக்க'),
+      openConfirmation);
+    end.setAttribute('aria-haspopup', 'dialog');
+    const tools = el('div', '', 'practice-tools');
+    tools.append(jump, end);
     const bar = el('div', '', 'practice-progress');
-    const copy = el('div');
-    copy.append(el('h2', state.mode === 'learn' ? T('Learn', 'கற்றல்') : T('Exam', 'தேர்வு')), progress);
-    bar.append(copy, finishButton());
-    root.append(panel('', bar, jump));
+    bar.append(progress, tools);
+    const toolbar = panel('', bar, meter);
+    toolbar.classList.add('practice-toolbar');
+
+    const list = el('div', '', 'practice-questions');
+    const previous = button(T('← Previous', '← முந்தையது'), () => moveTo(state.index - 1));
+    const next = button(T('Next →', 'அடுத்தது →'), () => moveTo(state.index + 1));
+    const navigation = el('nav', '', 'practice-navigation');
+    navigation.setAttribute('aria-label', T('Question navigation', 'வினா வழிசெலுத்தல்'));
+    navigation.append(previous, next);
+    root.append(toolbar, list, navigation, navigator, confirmation);
+    showQuestion();
 
     function updateCount() {
-      const answered = state.ids.filter(id => state.selected[id]).length;
-      progress.textContent = T(answered + ' of ' + state.ids.length + ' answered',
-        state.ids.length + ' வினாக்களில் ' + answered + ' விடையளித்தவை');
+      const {answered, total} = statusTotals(state);
+      progress.textContent = T(answered + ' of ' + total + ' answered', total + ' வினாக்களில் ' + answered + ' விடையளித்தவை');
+      meter.value = answered;
     }
 
-    function selectAnswer(id, value) {
-      state.selected[id] = value;
-      updateSession();
-      meters.get(id)(true);
+    function showQuestion() {
+      const id = state.ids[state.index];
+      const question = questionView(byId.get(id), state.index, state, (itemId, value) => {
+        state.selected[itemId] = value;
+        saveSession();
+        updateCount();
+      }, state.mode === 'learn' ? itemId => {
+        state.checked[itemId] = true;
+        saveSession();
+      } : null);
+      const flag = button(T('Mark for review', 'மீள்பார்வைக்குக் குறிக்க'), () => {
+        if (state.flags[id]) delete state.flags[id];
+        else state.flags[id] = true;
+        updateFlag();
+        saveSession();
+      });
+      flag.classList.add('practice-flag');
+      const flagIcon = el('span');
+      flagIcon.setAttribute('aria-hidden', 'true');
+      flag.prepend(flagIcon);
+      function updateFlag() {
+        const marked = Boolean(state.flags[id]);
+        flag.setAttribute('aria-pressed', String(marked));
+        flagIcon.textContent = marked ? '⚑ ' : '⚐ ';
+      }
+      updateFlag();
+      question.append(flag);
+      list.replaceChildren(question);
+      previous.disabled = state.index === 0;
+      next.disabled = state.index === state.ids.length - 1;
       updateCount();
     }
 
-    function checkAnswer(id) {
-      state.checked[id] = true;
-      updateSession();
+    function moveTo(index) {
+      if (index < 0 || index >= state.ids.length) return;
+      state.index = index;
+      saveSession();
+      showQuestion();
+      const heading = list.querySelector('.practice-question-number');
+      heading.focus({preventScroll: true});
+      toolbar.scrollIntoView({block: 'start'});
     }
 
-    const list = el('div', '', 'practice-questions');
-    for (const [index, id] of state.ids.entries()) {
-      const question = questionView(byId.get(id), index, state, selectAnswer, state.mode === 'learn' ? checkAnswer : null);
-      const go = button(String(index + 1), () => {
-        const target = question.querySelector('.practice-question-number');
-        target.focus({preventScroll: true});
-        target.scrollIntoView({block: 'start'});
-      });
-      const setJumpState = answered => {
-        go.classList.toggle('is-answered', answered);
-        go.setAttribute('aria-label', T('Question ', 'வினா ') + (index + 1) + (answered
-          ? T(' · answered', ' · விடையளிக்கப்பட்டது') : ''));
-      };
-      meters.set(id, setJumpState);
-      setJumpState(Boolean(state.selected[id]));
-      jumpLinks.append(go);
-      list.append(question);
+    function populateNavigator() {
+      grid.replaceChildren(...state.ids.map((id, index) => {
+        const answered = Boolean(state.selected[id]);
+        const flagged = Boolean(state.flags[id]);
+        const current = index === state.index;
+        const pageNumber = String(index + 1);
+        const control = button(pageNumber, () => {
+          navigator.close();
+          moveTo(index);
+        });
+        if (current) control.setAttribute('aria-current', 'step');
+        control.classList.toggle('is-answered', answered);
+        control.classList.toggle('is-flagged', flagged);
+        const icon = el('span', (answered ? '✓' : '○') + (flagged ? ' ⚑' : ''), 'practice-jump-state');
+        icon.setAttribute('aria-hidden', 'true');
+        control.append(icon);
+        control.setAttribute('aria-label', T('Question ', 'வினா ') + pageNumber + ' · ' +
+          (answered ? T('answered', 'விடையளிக்கப்பட்டது') : T('unanswered', 'விடையளிக்கவில்லை')) +
+          (flagged ? T(' · marked for review', ' · மீள்பார்வைக்குக் குறிக்கப்பட்டது') : ''));
+        return control;
+      }));
     }
-    updateCount();
-    root.append(list, finishButton());
+
+    function openConfirmation() {
+      if (state.finished) return;
+      const {total, answered, unanswered, flagged} = statusTotals(state);
+      const counts = countsList([
+        [T('Total', 'மொத்தம்'), total],
+        [T('Answered', 'விடையளித்தவை'), answered],
+        [T('Unanswered', 'விடையளிக்காதவை'), unanswered],
+        [T('Marked for review', 'மீள்பார்வைக்குக் குறித்தவை'), flagged]
+      ], 'practice-confirmation-counts');
+      const message = el('p', !answered
+        ? T('You have not attempted any questions. Continue to try a question, or end this session without answering.',
+          'எந்த வினாவுக்கும் விடையளிக்கவில்லை. வினாக்களை முயலத் தொடரலாம் அல்லது விடையளிக்காமல் முடிக்கலாம்.')
+        : unanswered
+          ? T(unanswered === 1 ? '1 question is unanswered.' : unanswered + ' questions are unanswered.',
+            unanswered + ' வினாக்களுக்கு விடையளிக்கவில்லை.')
+          : T('All questions have been answered.', 'அனைத்து வினாக்களுக்கும் விடையளித்துள்ளீர்கள்.'));
+      message.id = 'practice-confirmation-message';
+      confirmation.setAttribute('aria-describedby', message.id);
+      const keepGoing = button(state.mode === 'exam' ? T('Continue Test', 'தேர்வைத் தொடர்க') :
+        T('Continue Practice', 'பயிற்சியைத் தொடர்க'), () => confirmation.close());
+      keepGoing.autofocus = true;
+      const submit = button(!answered ? T('End without answering', 'விடையளிக்காமல் முடிக்க') :
+        state.mode === 'exam' ? T('Submit Test', 'தேர்வைச் சமர்ப்பிக்க') :
+          T('Submit Practice', 'பயிற்சியைச் சமர்ப்பிக்க'), () => {
+        if (state.finished) return;
+        submit.disabled = true;
+        state.finished = true;
+        confirmation.close();
+        setAndRefresh(key, state);
+      });
+      submit.classList.add('practice-primary');
+      const actions = el('div', '', 'infinity-actions');
+      actions.append(keepGoing, submit);
+      confirmation.replaceChildren(confirmation.firstElementChild, counts, message, actions);
+      confirmation.showModal();
+      keepGoing.focus();
+    }
   }
 
-  function summary(state, byId, key) {
-    const {ids, selected} = state;
-    const answered = ids.filter(id => selected[id]).length;
-    const missed = ids.filter(id => selected[id] !== byId.get(id).correct);
-    const score = ids.length - missed.length;
-    const heading = T('Session results', 'பயிற்சி முடிவுகள்');
-    const section = panel(heading, el('p', T(
-      'Score ' + score + ' / ' + ids.length,
-      'மதிப்பெண் ' + score + ' / ' + ids.length
-    )), el('p', T(
-      score + ' correct · ' + (answered - score) + ' incorrect · ' + (ids.length - answered) + ' unanswered',
-      score + ' சரி · ' + (answered - score) + ' தவறு · ' + (ids.length - answered) + ' விடையளிக்காதவை'
-    )));
-    section.classList.add('infinity-summary');
-    const progress = new Map();
-    for (const id of ids) {
-      const item = byId.get(id);
-      const conceptId = item.concept ?? 'textbook';
-      if (!progress.has(conceptId)) progress.set(conceptId, {total: 0, correct: 0});
-      const record = progress.get(conceptId);
-      record.total++;
-      if (selected[id] === item.correct) record.correct++;
-    }
-    if (progress.size > 1) {
-      const areas = el('ul', '', 'infinity-review-list');
-      for (const [id, result] of progress) {
-        const row = el('li');
-        const target = byAnyConcept.get(id);
-        const label = result.correct + ' / ' + result.total + ' · ' +
-          (target?.title[lang] ?? T('Textbook questions', 'பாடநூல் வினாக்கள்'));
-        row.append(target ? link(label, conceptHash(id)) : el('span', label));
-        areas.append(row);
-      }
-      section.append(areas);
-    }
-    const actions = el('div', '', 'infinity-actions');
-    if (missed.length) actions.append(button(T('Retry missed questions', 'தவறிய வினாக்களை மீண்டும் முயல்க'), () =>
-      setAndRefresh(key, newSession(missed.map(id => byId.get(id)), state.mode))));
-    actions.append(button(T('Start new practice', 'புதிய பயிற்சியைத் தொடங்குக'), () => {
-      storeSession(key, null);
+  function rememberResult(key, state) {
+    previousResults.set(key, state);
+    save(storageKey + ':previous:' + key, JSON.stringify(state));
+  }
+
+  function openPrevious(key) {
+    return button(T('Previous results', 'முந்தைய பயிற்சி முடிவுகள்'), () => {
+      viewingPrevious = key;
       refresh();
-    }));
-    section.append(actions);
-    const list = el('ol', '', 'infinity-review-list');
-    ids.forEach((id, index) => {
-      const item = byId.get(id);
-      const node = el('li');
-      const detail = el('details');
-      detail.dataset.reviewId = id;
-      detail.append(el('summary', T('Question ', 'வினா ') + (index + 1) + ' · ' + answerState(item, selected[id])));
-      whenOpened(detail, () => detail.append(questionView(item, index, state)));
-      node.append(detail);
-      list.append(node);
     });
-    section.append(list);
+  }
+
+  function summary(state, byId, key, chapter, archived) {
+    const {ids, selected} = state;
+    const {answered, total, unanswered} = statusTotals(state);
+    const results = ids.map((id, index) => {
+      const item = byId.get(id);
+      const choice = selected[id];
+      return {item, index, choice, status: !choice ? 'unanswered' : choice === item.correct ? 'correct' : 'incorrect'};
+    });
+    const correct = results.filter(result => result.status === 'correct').length;
+    const incorrect = answered - correct;
+    const missed = results.filter(result => result.status !== 'correct').map(result => result.item);
+    const percent = (part, whole) => Math.round(100 * part / whole) + '%';
+    const score = correct + ' / ' + total;
+    const scoreText = T('Score ' + score, 'மதிப்பெண் ' + score);
+    const statusLabels = {
+      correct: T('Correct', 'சரி'),
+      incorrect: T('Incorrect', 'தவறு'),
+      unanswered: T('Unanswered', 'விடை இல்லை')
+    };
+    const section = panel(T('Session results', 'பயிற்சி முடிவுகள்'));
+    section.classList.add('infinity-summary');
+
+    const dashboard = el('div', '', 'practice-dashboard');
+    const ring = el('div', '', 'practice-score-ring');
+    ring.classList.toggle('is-empty', !answered);
+    ring.style.setProperty('--practice-score', percent(correct, total));
+    const face = el('div', '', 'practice-score-face');
+    const caption = el('span', scoreText, 'practice-score-caption');
+    if (answered) face.append(el('strong', percent(correct, total)));
+    else face.append(el('strong', score));
+    if (!answered) {
+      caption.classList.add('visually-hidden');
+      caption.textContent += ' (' + percent(correct, total) + ')';
+      face.firstElementChild.setAttribute('aria-hidden', 'true');
+    }
+    face.append(caption);
+    ring.append(face);
+    dashboard.append(ring, countsList([
+      [statusLabels.correct, correct, 'practice-correct', '✓'],
+      [statusLabels.incorrect, incorrect, 'practice-incorrect', '×'],
+      [statusLabels.unanswered, unanswered, 'practice-unanswered', '○']
+    ], 'practice-result-counts'));
+    const accuracy = T('Attempted accuracy', 'விடையளித்த வினாக்களின் துல்லியம்');
+    const attempted = answered
+      ? accuracy + ' · ' + correct + ' / ' + answered + ' (' + percent(correct, answered) + ')'
+      : accuracy + ' · ' + T('Not applicable', 'பொருந்தாது');
+    const feedbackText = !answered
+      ? T('No questions attempted. Start a new practice when you’re ready.',
+        'எந்த வினாவுக்கும் விடையளிக்கவில்லை. தயாரானதும் புதிய பயிற்சியைத் தொடங்கலாம்.')
+      : !missed.length
+        ? T('You answered every question correctly.', 'அனைத்து வினாக்களுக்கும் சரியாக விடையளித்துள்ளீர்கள்.')
+        : !incorrect
+          ? T('Every answer you gave was correct. Try the remaining questions when you’re ready.',
+            'அளித்த விடைகள் அனைத்தும் சரி. தயாரானதும் மீதமுள்ள வினாக்களை முயலுங்கள்.')
+          : T('Review your answers to see where to focus next.',
+            'அடுத்து எதில் கவனம் செலுத்த வேண்டும் என்பதை அறிய உங்கள் விடைகளை மீள்பாருங்கள்.');
+    section.append(dashboard, el('p', attempted, 'practice-accuracy'), el('p', feedbackText));
+
+    const actions = el('div', '', 'infinity-actions practice-result-actions');
+    if (archived) {
+      actions.append(button(T('Back to current practice', 'தற்போதைய பயிற்சிக்குத் திரும்புக'), () => {
+        viewingPrevious = null;
+        refresh();
+      }));
+    } else {
+      if (missed.length) {
+        const retry = button(T('Retry missed questions', 'தவறிய வினாக்களை மீண்டும் முயல்க'), () => {
+          rememberResult(key, state);
+          setAndRefresh(key, newSession(missed, state.mode));
+        });
+        retry.classList.add('practice-primary');
+        actions.append(retry);
+      }
+    }
+
+    const review = el('details', '', 'practice-review');
+    review.id = 'practice-answer-review';
+    review.hidden = true;
+    const reviewTitle = el('summary', T('Answer review', 'விடை மீள்பார்வை'));
+    review.append(reviewTitle);
+    const openReview = button(T('Review answers', 'விடைகளை மீள்பார்க்க'), () => {
+      review.hidden = false;
+      review.open = true;
+      reviewTitle.focus();
+    });
+    openReview.setAttribute('aria-controls', review.id);
+    if (!missed.length && !archived) openReview.classList.add('practice-primary');
+    actions.append(openReview);
+    if (!archived) {
+      actions.append(button(T('Start new practice', 'புதிய பயிற்சியைத் தொடங்குக'), () => {
+        rememberResult(key, state);
+        setAndRefresh(key, null);
+      }));
+    }
+    actions.append(link(T('Back to chapter', 'அத்தியாயத்திற்குத் திரும்புக'), 'chapter-' + chapter, 'link'));
+    section.append(actions);
+
+    const topics = el('details', '', 'practice-topics');
+    topics.append(el('summary', T('Topic-wise analysis', 'தலைப்புவாரிப் பகுப்பாய்வு')));
+    whenOpened(topics, () => {
+      const progress = new Map();
+      for (const {item, status} of results) {
+        const id = item.concept ?? 'textbook';
+        if (!progress.has(id)) progress.set(id, {correct: 0, incorrect: 0, unanswered: 0});
+        progress.get(id)[status]++;
+      }
+      const rows = el('dl', '', 'practice-topic-rows');
+      for (const [id, counts] of progress) {
+        const target = byAnyConcept.get(id);
+        const term = el('dt');
+        term.append(target ? link(target.title[lang], conceptHash(id)) :
+          document.createTextNode(T('Textbook questions', 'பாடநூல் வினாக்கள்')));
+        const countsText = counts.correct + ' ' + statusLabels.correct + ' · ' +
+          counts.incorrect + ' ' + statusLabels.incorrect + ' · ' + counts.unanswered + ' ' + statusLabels.unanswered;
+        const label = counts.correct + counts.incorrect ? countsText :
+          T('Not attempted', 'முயலவில்லை') + ' · ' + counts.unanswered + ' ' + statusLabels.unanswered;
+        const row = el('div');
+        row.append(term, el('dd', label));
+        rows.append(row);
+      }
+      topics.append(rows);
+    });
+    section.append(topics, review);
+
+    whenOpened(review, () => {
+      const list = el('div', '', 'practice-review-list');
+      const status = el('p', '', 'visually-hidden');
+      status.setAttribute('role', 'status');
+      const entries = results.map(({item, index, choice, status: result}) => {
+        const detail = el('details', '', 'practice-review-item practice-' + result);
+        detail.dataset.reviewId = item.id;
+        detail.dataset.result = result;
+        detail.append(el('summary', T('Question ', 'வினா ') + (index + 1) + ' · ' + answerState(item, choice)));
+        whenOpened(detail, () => detail.append(questionView(item, index, state)));
+        list.append(detail);
+        return detail;
+      });
+      const [label, filter] = select(T('Show answers', 'விடைகளைக் காண்க'), [
+        ['all', T('All', 'அனைத்தும்') + ' (' + total + ')'],
+        ['incorrect', statusLabels.incorrect + ' (' + incorrect + ')'],
+        ['unanswered', statusLabels.unanswered + ' (' + unanswered + ')'],
+        ['correct', statusLabels.correct + ' (' + correct + ')']
+      ], () => {
+        const visible = entries.filter(detail => {
+          detail.hidden = filter.value !== 'all' && detail.dataset.result !== filter.value;
+          return !detail.hidden;
+        }).length;
+        status.textContent = questionCount(visible);
+      });
+      label.classList.add('practice-review-filter');
+      review.append(label, status, list);
+    });
     root.append(section);
   }
 
@@ -615,19 +858,30 @@ window.InfinityReview = (() => {
     const heading = T('MCQ Practice', 'பலவுள் தெரிவுப் பயிற்சி');
     root.append(crumbs(chapter, targetConcept ? {label: targetConcept.title[lang], hash: conceptHash(targetConcept.id)} : null),
       el('h1', heading));
-    if (!targetConcept) root.append(el('p', title(chapter), 'concept-subtitle'));
     const state = restore(key, byId);
+    const previous = previousResults.get(key) ?? readSession(storageKey + ':previous:' + key, byId);
+    if (viewingPrevious === key && previous?.finished) {
+      summary(previous, byId, key, chapter, true);
+      return;
+    }
     if (!state) {
+      if (!targetConcept) root.append(el('p', title(chapter), 'concept-subtitle'));
       settings(chapter, targetConcept, items, key);
       if (!targetConcept) exceptions(all.exceptions);
     } else if (state.finished) {
-      summary(state, byId, key);
+      summary(state, byId, key, chapter, false);
     } else {
       practicePage(state, byId, key);
+    }
+    if (previous?.finished) {
+      const history = el('div', '', 'infinity-actions');
+      history.append(openPrevious(key));
+      root.append(history);
     }
   }
 
   function renderRoute(id) {
+    if (!id.startsWith('practice/')) viewingPrevious = null;
     if (id === 'labs' || id === 'complex-labs') {
       root.dataset.route = id;
       concepts(id === 'labs' ? 1 : 2);
