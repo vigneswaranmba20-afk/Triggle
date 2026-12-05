@@ -650,5 +650,89 @@
   "checkpoint_status_counts": {
     "FIXED": 22,
     "PASS": 8
+  },
+  "minimalism_extension": {
+    "baseline_commit": "95fa97366a8c1314e7b582e00abf97f4c474b799",
+    "starting_worktree": "clean",
+    "route_types_reviewed": 19,
+    "language_samples_per_build": 38,
+    "rendered_before_after_samples": 76,
+    "languages": [
+      "en",
+      "ta"
+    ],
+    "widths_px": [
+      320,
+      360,
+      390,
+      412,
+      430,
+      768,
+      1280
+    ],
+    "related_checkpoints": [
+      "ZEN-12",
+      "ZEN-17",
+      "ZEN-18",
+      "ZEN-19",
+      "ZEN-20",
+      "ZEN-21",
+      "ZEN-28",
+      "ZEN-29",
+      "ZEN-30"
+    ],
+    "defects_fixed_by_severity": {
+      "low": 5
+    },
+    "defects": [
+      {
+        "finding": "Visible search prompts",
+        "route": "Grades 9 and 10 directory and drawer",
+        "status": "FIXED"
+      },
+      {
+        "finding": "Duplicate fallback chapter jump copy",
+        "route": "Grades 9 and 10 fallback hub",
+        "status": "FIXED"
+      },
+      {
+        "finding": "Directory badge and card spacing",
+        "route": "Grades 9 and 10 directory",
+        "status": "FIXED"
+      },
+      {
+        "finding": "Empty Algebra quiz entry",
+        "route": "Grade 9 Chapter 3 hub and drawer",
+        "status": "FIXED"
+      },
+      {
+        "finding": "Incorrect quiz availability",
+        "route": "Grade 10 Chapters 2–7 hubs",
+        "status": "FIXED"
+      }
+    ],
+    "grade_10_quiz_counts_chapters_2_to_7": [
+      15,
+      14,
+      12,
+      12,
+      10,
+      9
+    ],
+    "grade_12_pack": {
+      "byte_identical_to_baseline": true,
+      "eligible_mcqs": 363,
+      "source_holds": 30,
+      "revision": "79dea909563507d3"
+    },
+    "visual_quality": {
+      "before": 6,
+      "after": 10,
+      "maximum": 10
+    },
+    "release": {
+      "status": "pending GitHub gates and production smoke",
+      "candidate_site_revision": "b35d51b1e3112d82"
+    }
   }
 }

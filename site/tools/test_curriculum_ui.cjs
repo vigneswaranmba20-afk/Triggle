@@ -454,6 +454,32 @@ async function main() {
       assert.match(await page.locator('.discover-class-header h1').innerText(),/வகுப்பு 10 கணிதம்/);
       await noOverflow(page,'Tamil class directory and switcher');
     });
+    await check('The fallback chapter jump retains a name and opens the chosen question',async()=>{
+      const page=await (await context(390)).newPage();
+      await page.route('**/assets/chapter-hub.js*',route=>route.fulfill({contentType:'application/javascript',body:''}));
+      await gotoWithControls(page,url+'/index.html?class=9&chapter=g9-ch1');
+      const jump=page.getByRole('combobox',{name:'Go directly to a concept, exercise or question'});
+      await jump.waitFor();
+      assert.equal(await page.locator('.chapter-fastnav > :not(select)').count(),0);
+      const option=jump.locator('option[value^="question:"]').first();
+      const target=await option.getAttribute('value');
+      await jump.selectOption(target);
+      await page.waitForURL(url=>url.searchParams.get('question')===target.slice(9));
+    });
+    await check('Chapter menus show only real quiz destinations and report their counts',async()=>{
+      const page=await visit(await context(390),'/index.html?class=9&chapter=g9-ch3');
+      const quiz=page.locator('.hub-section-card[data-hub-section="quizzes"]');
+      assert.equal(await quiz.count(),0,'Algebra checks already live in Concepts');
+      await page.keyboard.press('/');
+      assert.equal(await page.locator('.sidebar-chapter-sections [data-section="quizzes"]').count(),0);
+      await page.keyboard.press('Escape');
+      for(const [chapter,count] of [[2,15],[3,14],[4,12],[5,12],[6,10],[7,9]]){
+        await gotoWithControls(page,url+'/index.html?class=10&chapter=g10-ch'+chapter);
+        assert.match(await quiz.innerText(),new RegExp(count+' quick checks'));
+        await quiz.click();
+        assert.equal(await page.locator('.hub-quiz-question').count(),count);
+      }
+    });
     await check('Grade 9 chapter directory accurately advertises interactive lessons in both languages',async()=>{
       const page=await visit(await context(390),'/index.html?class=9&browse=chapters');
       const chapter1=page.locator('.discover-chapter-grid [data-chapter="g9-ch1"] .discover-chapter-meta');

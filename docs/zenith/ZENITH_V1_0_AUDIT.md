@@ -66,3 +66,32 @@ Each dimension is scored 0 for an unusable path, 1 for usable with verified fric
 - Grade 12 Chapter 1 hub in English and Tamil. [Before EN](screenshots/before-public-hub-en-390.png) · [After EN](screenshots/after-public-hub-en-390.png) · [Before TA](screenshots/before-public-hub-ta-390.png) · [After TA](screenshots/after-public-hub-ta-390.png)
 - Grade 12 practice feedback and results. [Before](screenshots/before-practice-en-390.png) · [After EN](screenshots/after-practice-en-390.png) · [After TA](screenshots/after-practice-ta-390.png) · [Results](screenshots/after-results-en-390.png)
 - Grade 9 and 10 concept references. [Grade 9 EN](screenshots/reference-g9-concept-en-390.png) · [Grade 9 TA](screenshots/reference-g9-concept-ta-390.png) · [Grade 10 EN](screenshots/reference-g10-concept-en-390.png) · [Grade 10 TA](screenshots/reference-g10-concept-ta-390.png)
+
+## Minimalism Intelligence extension
+
+The extension started from deployed ZENITH commit `95fa97366a8c1314e7b582e00abf97f4c474b799`. It revisited ZEN-12, ZEN-17 through ZEN-21, and ZEN-28 through ZEN-30. The original 30 checkpoint outcomes above describe the first release.
+
+At 390px, the review compared 19 representative routes in each language before and after the changes. It included Home, Grades 9 and 10 directories and chapter hubs, concept and exercise routes, Grade 12 directory, hub, concept index, workshop, exercise and MCQ routes, and Grades 10 and 12 public papers. The drawer and legacy chapter selector were also exercised. The review looked at visible search prompts, headings, instructions, navigation, badge treatment, card spacing and touch targets.
+
+| Finding and severity | Before and root cause | After and verification |
+|---|---|---|
+| Search prompts · Low | Grades 9 and 10 repeated the purpose of the magnifier in the chapter directory and in the drawer shared by chapter, concept and exercise pages. `discovery.js`, `site/index.html` and `app.js` set visible placeholders. | The fields retain the magnifier and bilingual accessible names. Directory filtering, question results, slash-to-open and Escape work. The keyboard shortcut hint appears only where a fine pointer is available. [Directory before](screenshots/minimalism-before-g9-directory-en-390.png) · [Directory after](screenshots/minimalism-after-g9-directory-en-390.png) · [Drawer before](screenshots/minimalism-before-g9-drawer-ta-390.png) · [Drawer after](screenshots/minimalism-after-g9-drawer-ta-390.png) |
+| Chapter jump copy · Low | The fallback chapter view in `app.js` put a “Jump within this chapter” label above the selector and a “Skip long scrolling” prompt below it. The modern hub already omitted this block. | The fallback shows the selector by itself with the same grouped destinations and an accessible name. A browser fixture with the chapter hub module unavailable verified direct question navigation. |
+| Directory density · Low | The Grades 9 and 10 directory styles gave the chapter count a filled badge and each row a 6rem minimum height even when its three lines fit in less space. | The count uses plain text and the minimum card height is 5rem. The symbol, count, chapter name and generous tap area remain available. [Grade 9 Tamil before](screenshots/minimalism-before-g9-directory-ta-390.png) · [Grade 9 Tamil after](screenshots/minimalism-after-g9-directory-ta-390.png) · [Grade 10 Tamil before](screenshots/minimalism-before-g10-directory-ta-390.png) · [Grade 10 Tamil after](screenshots/minimalism-after-g10-directory-ta-390.png) |
+| Algebra quiz entry · Low | Grade 9 Chapter 3 offered an empty standalone quiz destination from its chapter menu and the drawer. Its questions are inline concept checks. `chapter-hub.js` omitted the chapter from its inline-only list. | The empty entry is gone from both menus. The 10 concepts and 224 exercise questions still appear, and concept checks stay in their lessons. [Before](screenshots/minimalism-before-g9-algebra-en-390.png) · [After](screenshots/minimalism-after-g9-algebra-en-390.png) |
+| Quiz counts · Low | Grade 10 Chapters 2–7 said “More coming” beside working quizzes. `chapter-hub.js` forced these counts to zero. | Each card displays the number it actually opens. The browser test reconciled 15, 14, 12, 12, 10 and 9 checks in chapter order. [Before](screenshots/minimalism-before-g10-hub-en-390.png) · [After](screenshots/minimalism-after-g10-hub-en-390.png) |
+
+Grade 12 and the public paper catalogue had no equivalent visible search prompts. The chapter source-review note stays visible so students can see review progress. Concept positions, exam dates and modes, and Grade 12 practice controls convey information or provide a needed action. The review found no additional defect that required changes on those surfaces.
+
+### Rendered quality assessment
+
+Each criterion scores 0 when the route is unusable, 1 when it works with observed friction, and 2 when the visible UI and interaction meet the criterion on the sampled routes. This is a reviewer rubric.
+
+| Criterion | Before | After |
+|---|---:|---:|
+| Search is identifiable and usable without repeated visible prompts | 1 | 2 |
+| Navigation copy directly supports a choice | 1 | 2 |
+| Directory spacing supports scanning and comfortable touch | 1 | 2 |
+| Chapter cards lead to available learning and report accurate counts | 1 | 2 |
+| Grade 12 and public-paper controls retain clear purposes | 2 | 2 |
+| **Total** | **6 / 10** | **10 / 10** |

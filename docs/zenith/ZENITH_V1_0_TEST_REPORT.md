@@ -86,3 +86,16 @@ The physical-device Android WebView check remains unverified. The packaged brows
 - [Grade 12 Chapter 1 MCQ Practice](https://samacheermaths.in/site/g12-preview/#practice/1)
 - [Grade 12 Tamil secant lesson](https://samacheermaths.in/site/g12-preview/?lang=ta#concept/g12-ch7-secant-to-tangent)
 - [Grade 12 March 2026 public examination paper](https://samacheermaths.in/site/exam-papers/?class=12&mode=public&question=tn-dge-g12-2026-mar-maths-q32)
+
+## Minimalism Intelligence extension
+
+| Check | Result |
+|---|---|
+| Before and after route review | 19 routes in English and Tamil for each build, including Grade 12 and public papers. All 76 samples had zero document-level horizontal overflow at 390px. |
+| Curriculum browser suite | 58 scenarios passed, including fallback direct navigation, Grade 9 Algebra menu cleanup and rendered Grade 10 quiz count reconciliation. No uncaught errors or broken assets. |
+| Adapted Cloudflare release | Bilingual chapter and question search checks passed with the 34 mobile journeys, 34 offline exercise links, worker migration and installed app relaunch. |
+| Repository tests | `npm test` passed. The project-status ledger was regenerated for the updated HTML hash. |
+| Production configuration and content | PUBLIC/RELEASED build and Cloudflare adaptation passed. The complete generated Grade 12 directory matched the prior release byte for byte, including revision `79dea909563507d3`, all 363 eligible questions and 30 source-discrepancy holds. |
+| Deployment | Candidate verified locally. GitHub gates and fresh and cached production smoke pending at this revision. |
+
+The audit and screenshot pairs are recorded in the [Minimalism Intelligence extension](ZENITH_V1_0_AUDIT.md#minimalism-intelligence-extension). Physical Android WebView testing remains unverified.

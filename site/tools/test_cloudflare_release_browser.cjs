@@ -337,12 +337,42 @@ async function checkMatrix(base) {
         await page.locator('.discover-grade[data-grade="' + grade + '"]').tap();
         const cards = page.locator('.discover-chapter');
         assert.equal(await cards.count(), count);
+        const chapterSearch = page.getByRole('searchbox', {
+          name: lang === 'ta' ? 'அத்தியாயங்களைத் தேடுக' : 'Search chapters', exact: true
+        });
+        assert.equal(await chapterSearch.getAttribute('placeholder'), null);
+        assert.equal((await page.locator('.discover-search').innerText()).trim(), '');
+        assert(await page.locator('.discover-search-icon svg').isVisible());
+        await chapterSearch.fill(lang === 'ta' ? 'அத்தியாயம் 2' : 'Chapter 2');
+        const visibleCards = page.locator('.discover-chapter:visible');
+        assert.equal(await visibleCards.count(), 1);
+        assert.equal(await visibleCards.getAttribute('data-chapter'), 'g' + grade + '-ch2');
+        await chapterSearch.fill('No such chapter 123456');
+        assert.equal(await visibleCards.count(), 0);
+        assert(await page.locator('[data-filter-status]').isVisible());
+        await chapterSearch.clear();
+        assert.equal(await visibleCards.count(), count);
         for (let index = 1; index <= count; index++) {
           const chapter = 'g' + grade + '-ch' + index;
           await cards.and(page.locator('[data-chapter="' + chapter + '"]')).tap();
           await page.waitForURL(url => url.searchParams.get('chapter') === chapter);
           await checkShell(page, base, chapter, lang);
           await offlineReady(page);
+          if (index === 1) {
+            await page.keyboard.press('/');
+            const questionSearch = page.getByRole('searchbox', {
+              name: lang === 'ta' ? 'அத்தியாயங்களையும் வினாக்களையும் தேடுக' : 'Search chapters and questions',
+              exact: true
+            });
+            assert.equal(await questionSearch.getAttribute('placeholder'), null);
+            assert(await questionSearch.evaluate(input => document.activeElement === input));
+            assert.equal(await page.locator('.sidebar-search kbd').isVisible(), false, 'Touch layouts omit the keyboard legend');
+            await questionSearch.fill(lang === 'ta' ? 'பயிற்சி 1.1' : 'Exercise 1.1');
+            await page.locator('.sidebar-search-results [data-question-id]').first().waitFor();
+            await questionSearch.clear();
+            await page.keyboard.press('Escape');
+            assert.equal(await page.locator('body').evaluate(el => el.classList.contains('drawer-open')), false);
+          }
           await page.locator('[data-hub-section="concepts"]').tap();
           const panel = page.locator('#chapterOverview[data-hub-section="concepts"] #chapterSectionContent');
           await panel.locator('[data-nav] button').first().tap();
