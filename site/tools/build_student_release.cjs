@@ -361,6 +361,21 @@ function buildStudentRelease(out, {androidRelease} = {}) {
       assert(fs.existsSync(path.join(dest,'questions.json')),'Missing Grade 12 data');
     } finally { fs.rmSync(temporary,{recursive:true,force:true}); }
   }
+
+  // Only expose the Class 12 video pathway in a public web build with its reader
+  // present and released. Never add a broken link to locked or Android 9/10 builds.
+  if (buildG12Bundle && grade12Mode === 'PUBLIC') {
+    const prismPath = path.join(out, 'g12-preview', 'prism.js');
+    const library = path.join(out, 'video-lessons', 'index.html');
+    if (fs.existsSync(prismPath) && fs.existsSync(library) &&
+        /const RELEASED = true;/.test(fs.readFileSync(prismPath, 'utf8'))) {
+      const entry = fs.readFileSync(library, 'utf8');
+      const marker = '<section class="vl-filters" id="vlFilters"';
+      assert(entry.includes(marker), 'Missing video library insertion point');
+      fs.writeFileSync(library, entry.replace(marker,
+        '<a id="vlPrismCollection" class="spotlight-btn-secondary" href="../g12-preview/#chapter-2">Class 12 · Complex Numbers · 5 visual lessons →</a>\n  ' + marker));
+    }
+  }
   const html = androidRelease || grade12Mode === 'PUBLIC' ? read('index.html').replace(/<dialog id="g12ComingSoonDialog"[\s\S]*?<\/dialog>\s*/, '') : read('index.html');
   const files = [...html.matchAll(classicTag)].map(match => match[1]);
   assert(files.includes(mathFile) && files.includes(appFile) && files.includes('assets/visual-lessons.js'), 'Incomplete student script roster');

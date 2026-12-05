@@ -127,6 +127,11 @@
     }
 
     $('vlStatsBar').textContent = t.statVideos(videos.length);
+    const prism = $('vlPrismCollection');
+    if (prism) {
+      prism.textContent = lang === 'ta' ? 'வகுப்பு 12 · கலப்பு எண்கள் · 5 காட்சிப் பாடங்கள் →' : 'Class 12 · Complex Numbers · 5 visual lessons →';
+      prism.href = '../g12-preview/' + (lang === 'ta' ? '?lang=ta' : '?lang=en') + '#chapter-2';
+    }
   }
 
   function filteredVideos() {

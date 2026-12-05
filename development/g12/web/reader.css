@@ -403,3 +403,28 @@ body:lang(ta) .grid .link{font-size:.84rem}
 }
 .infinity-panel .formula-inline.formula-scroll {display:inline-block;vertical-align:middle}
 .formula-inline:focus-visible {outline:3px solid var(--text-navigation);outline-offset:2px}
+
+
+/* PRISM: a single optional visual lesson surface, scoped to Chapter 2. */
+.prism-lessons{display:grid;gap:.65rem;margin:.65rem 0 1rem;min-width:0}
+.prism-primary,.prism-lesson{box-sizing:border-box;display:flex;align-items:center;gap:.8rem;width:100%;min-height:48px;text-align:left;font:inherit;cursor:pointer}
+.prism-primary{padding:1rem;border:1px solid #35584f;border-radius:16px;background:#112320;color:#fff}
+.prism-primary .prism-meta{color:#c1d8ce}
+.prism-primary .prism-play{color:#a1f3c8}
+.prism-play{display:grid;place-items:center;flex:0 0 2.2rem;width:2.2rem;height:2.2rem;border-radius:50%;background:#244d42;color:#b6f4d2;font-size:1rem}
+.prism-copy{display:grid;gap:.2rem;flex:1;min-width:0;overflow-wrap:anywhere}
+.prism-meta{font-size:.82rem;font-weight:400;line-height:1.4;color:inherit;opacity:.9}
+.prism-path{border:1px solid #91a39a;border-radius:12px;padding:.75rem}
+.prism-summary{font-weight:700;cursor:pointer;min-height:44px;align-content:center;overflow-wrap:anywhere}
+.prism-summary>.prism-meta{display:block;margin:.2rem 0 0 1.1rem}
+.prism-list{display:grid;gap:.35rem;margin-top:.5rem}
+.prism-lesson{border:1px solid #91a39a;border-radius:10px;background:transparent;color:inherit;padding:.6rem}
+.prism-stage{min-width:0;border:1px solid #91a39a;border-radius:14px;padding:.75rem;display:grid;gap:.65rem}
+.prism-stage[hidden]{display:none}
+.prism-player-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem}
+.prism-player-head h3{font-size:1rem;margin:0;flex:1;min-width:0;overflow-wrap:anywhere}
+.prism-close,.prism-speed select{min-height:44px;padding:.4rem .65rem;font:inherit;color:inherit;background:transparent;border:1px solid #91a39a;border-radius:8px}
+.prism-video{display:block;width:100%;max-width:360px;max-height:65vh;aspect-ratio:9/16;object-fit:contain;background:#112320;border-radius:8px;margin:auto}
+.prism-speed{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+.prism-status:empty{display:none}
+.prism-lessons :focus-visible{outline:3px solid #268d70;outline-offset:3px}

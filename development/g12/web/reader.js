@@ -399,6 +399,7 @@ function chapterView(ch){
     ch===1?renderChapter1Block():ch===2?renderChapter2Block():renderExerciseChapter(ch)
   );
   window.InfinityReview?.chapterLinks(ch);
+  if(ch===2)window.PrismLessons?.mount(root,'chapter-2',lang);
 }
 
 function exercise(ex){
@@ -713,6 +714,7 @@ function complexLabs(index){
 
   const s=ComplexLabs.scenes[index];
   root.append(conceptHeading(2,'complex-lab-'+index,s.title[lang],s.subtitle[lang]));
+  window.PrismLessons?.mount(root,'complex-lab-'+index,lang);
 
   const brief=el('section','','card concept-brief');
   const briefGrid=el('div','','concept-brief-grid');
@@ -791,6 +793,7 @@ function complexGlossaryView(){
 }
 
 function render(keepOpen=false){
+  window.PrismLessons?.dispose();
   const id=special();root.dataset.route=id;delete root.dataset.study;root.replaceChildren();document.documentElement.lang=lang;document.body.lang=lang;
   document.querySelector('.skip').textContent=T('Skip to content','உள்ளடக்கத்திற்குச் செல்க');
   document.querySelector('.brand').setAttribute('aria-label',T('Samacheer Maths, Class 12 chapters','Samacheer Maths, 12 ஆம் வகுப்பு அத்தியாயங்கள்'));
