@@ -1,0 +1,13 @@
+# Accepted student contracts
+
+- **Zen Chapter** uses the Class 12 chapter-card pattern, compact context and two columns where space allows. Grade 9 and 10 listings have no chapter search box. The class selector remains available on each class listing. Dashboards use real Concepts, Practice and exercise counts, with only applicable destinations.
+- **Zen Index** shows ordered numbered concepts and stable links with class and chapter context. Grade 9 and 10 indexes omit the standalone class selector. The earlier generic expectation of listing search and a selector is superseded by PR #578.
+- **Zen Manuscript** keeps the authored rule, notation, intuition, reasoning, revision and practice links. Top/bottom navigation and first/last behavior depend on the reader. Spatial and Laboratory workspaces keep the same model state, controls, reset and readouts across expansion. Grade 12 truth assignments use localized radio groups. Continuous graph, geometry and calculus inputs remain sliders.
+- **Zen Matrix V2** offers supported Learn and Exam counts with applicable real eligible totals. Source holds remain excluded where required. Setup adapts to enlarged text and narrow phones.
+- **Zen Fold** has one active Grade 12 question, named answer states, Previous left and Next right, atlas and review flag. Learn feedback appears after Check. Exam feedback appears after submission. Grade 9 and 10 immediate quick checks retain their separate contract.
+- **Zen Pause** uses explicit confirmation and preserves answers, position, and flags on cancel. A deliberate zero-attempt finish needs explicit confirmation. Marking and attempting are independent.
+- **Zen Balance** counts correct, incorrect and unanswered separately. The score denominator is total questions. Attempted accuracy uses correct divided by attempts and reads N/A on zero attempts. Topic analysis starts collapsed. Preserve review, retry, new practice and chapter return.
+
+Use the accepted scoped ORIGAMI palette and existing official logo. Functional contrast, wrapping, keyboard operation, accessible names and visible selection have priority. Paper, color and layout score estimates remain unassessed in this baseline.
+
+Home leads to class selection, public exam papers, then a plain link to the secondary English video library. PR #544 removed the homepage player and its media dependencies. The Sentinel link uses the existing footer link treatment with no media request on home. Web Grade 12 remains public. Native Android retains its independent inclusion policy. [ORIGAMI coverage](../origami/ORIGAMI_V3_COVERAGE.md) · [Patch #578](https://github.com/vigneswaranmba20-afk/Triggle/pull/578) · [Homepage #544](https://github.com/vigneswaranmba20-afk/Triggle/pull/544)

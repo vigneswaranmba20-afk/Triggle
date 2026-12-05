@@ -1,0 +1,7 @@
+# Remediation log
+
+- **Wave A.** The existing independent model, spatial, Grade 12 content, AEGIS calculations and source-hold checks passed. Sentinel introduced no curriculum corrections. Canonical Grade 12 question data and INFINITY content match the verified base build. The Grade 9 and 10 source ledgers retain unresolved clarifications and their current protections.
+- **Wave B.** The first Class 12 matrix lesson in Tamil grew to 332 CSS px inside a 320px viewport at 200% text. Hiding the workshop link returned width to 320px. The link now allows long text to wrap. `4ceda800` adds containment and keyboard activation to the existing Grade 12 release suite. All nine sampled navigation profiles passed on the staged candidate.
+- **Wave C.** `9278d5f0` adds a localized home footer destination for the existing English video library, after exam papers. PR #544's removal of the homepage player and startup media remains in force. Existing tests check localized destination, deferred media requests and English-only playback.
+
+The engine adapter separated AF-01 stdout from KaTeX diagnostics, used the existing provenance-aware Project Status test, invoked the actual INFINITY Python executable, and passed the staged site to the curriculum-sync verifier. These setup failures were recorded and rerun individually. There was no threshold or required-check change. [Finding observations](PRIORITIZED_FINDINGS.json)

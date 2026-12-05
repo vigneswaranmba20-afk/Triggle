@@ -1,0 +1,7 @@
+# Maintenance backlog
+
+- **Grade 9 mensuration figure.** DiagramGuard flagged a possible contact between `84 cm²` and `A = 12 × 7` on `c9-7-7-practice-7` in the two locales. The tool reported zero horizontal clips or boundary flags. Review against the rendered figure before assigning a product defect. Other legacy SVG flags remain advisory until reproduced.
+- **Textbook reconciliation and translation.** Maintain the existing bilingual 2025 source holds and missing-reader records. Author or replace an item only after checking both prescribed page images and solving independently. The distinct 2026–27 print comparison, teacher sign-off and full Tamil editorial review remain open. [AEGIS exceptions](../aegis/SOURCE_EXCEPTION_REGISTER.json)
+- **Human accessibility and learning review.** Physical phone, TalkBack, VoiceOver and student/teacher pilot observations have separate evidence. The optional ORIGAMI pilot is ready for the owner to run. [Pilot](../origami/ORIGAMI_V3_PILOT_CHECKLIST.md)
+- **Project Status generator.** Use the current `test_project_status.cjs` provenance-aware gate. Record the legacy byte check's squash-sensitive metadata divergence when diagnosing locally. Preserve the stricter source projection comparison.
+- **Media.** Review captions/transcripts, Grade 12 legacy video eligibility and unpublished assets through TRACE. Preserve native Grade 9/10 inclusion and the existing Android release checklist for its subsequent workstream. [TRACE handoff](PROJECT_05_VIDEO_HANDOFF.md)

@@ -1,0 +1,19 @@
+{
+  "AF-01": {"decision":"EXTEND","overlaps":["EUCLID","Hint Intelligence","Student usability"],"integration":"Validate and import existing JSON; keep historical IDs"},
+  "AEGIS": {"decision":"REUSE","overlaps":["AF-01","TRACE Audit Accelerator","Exam Intelligence"],"integration":"Existing reader, source verification, mathematics and Tamil controls"},
+  "CHROMA": {"decision":"REUSE","overlaps":["ORIGAMI","Student usability"],"integration":"Existing browser shard"},
+  "DiagramGuard": {"decision":"EXTEND","overlaps":["CHROMA","EUCLID"],"integration":"Existing asset, concept and exercise JSON; preserve advisory flags"},
+  "EUCLID": {"decision":"REUSE","overlaps":["AF-01","ORIGAMI"],"integration":"Existing typography and Chrome/WebKit release checks"},
+  "Exam Intelligence / ExamGuard": {"decision":"REUSE","overlaps":["TRACE Audit Accelerator","AEGIS"],"integration":"Existing permissions ledger, math-only manifests and tests"},
+  "Hint Intelligence": {"decision":"EXTEND","overlaps":["AF-01","AEGIS"],"integration":"Import JSON with exact textbook denominator and reuse canonical reader filter"},
+  "INFINITY": {"decision":"REUSE","overlaps":["ZENITH","ORIGAMI"],"integration":"Existing scoped mathematical suites, archives and Grade 12 release browser"},
+  "Launchpad": {"decision":"REUSE","overlaps":["SpeedGuard","Smart CI"],"integration":"Verify existing signed-capable curriculum manifest in web staging; retain native inclusion"},
+  "ORIGAMI": {"decision":"REUSE","overlaps":["CHROMA","INFINITY","Student usability"],"integration":"Reuse live predecessor and extend existing regression for enlarged workshop link"},
+  "Project Status": {"decision":"REUSE","overlaps":["AEGIS","TRACE Audit Accelerator"],"integration":"Use maintained source-derived equality check; keep release provenance separate"},
+  "Smart CI / Browser Shards": {"decision":"REUSE","overlaps":["SpeedGuard","CHROMA","ORIGAMI","ZENITH"],"integration":"Keep existing risk tiers and mandatory status without an additional pipeline"},
+  "SpeedGuard": {"decision":"REUSE","overlaps":["Launchpad","Student usability"],"integration":"Existing budget and preflight assertions"},
+  "Student usability": {"decision":"EXTEND","overlaps":["ORIGAMI","CHROMA","EUCLID"],"integration":"One shared evidence record for the missing cross-grade navigation sample"},
+  "TRACE Audit Accelerator": {"decision":"REUSE","overlaps":["AEGIS","Exam Intelligence"],"integration":"Reconcile the existing source and English video catalog records"},
+  "ZENITH": {"decision":"REUSE","overlaps":["ORIGAMI","INFINITY"],"integration":"Preserve Grade 12 assessment contract and existing Grade 9/10 quick-check behavior"},
+  "Sentinel reporting": {"decision":"NEW","overlaps":[],"integration":"Private report with one inventory, a receipt per engine and a shared finding ledger"}
+}
