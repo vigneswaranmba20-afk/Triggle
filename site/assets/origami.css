@@ -236,9 +236,10 @@ body:has(main[data-study]), .workspace:has(.chapter-hub[data-study]) {
 .chapter-hub[data-study="concepts"] .g10ch4-studio .g10ch4-step-pill { display: none; }
 .chapter-hub[data-study="concepts"] .g10ch4-studio .g10ch4-proof-list {
   list-style: decimal;
-  padding-inline-start: 1.55rem;
+  padding-inline-start: 1rem;
 }
 .chapter-hub[data-study="concepts"] .g10ch4-studio .g10ch4-proof-step {
+  padding-inline: .2rem 0;
   background: transparent;
   border: 0;
   box-shadow: none;
