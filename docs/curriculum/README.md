@@ -43,6 +43,13 @@ The four existing ChatGPT tasks are `Triggle Grade 9 Bulk` (:00), `Triggle Grade
 
 Each future run follows: latest state → missing verified content → bulk solutions → independent verification → integration → tests → eligible merge/deploy → measured progress → next batch. Source access, execution environment and GitHub permissions must be checked in the actual scheduled run; saved prompts do not provision those capabilities. Report actual blockers and continue independently verifiable work. Do not make empty activity commits.
 
+## Antigravity launch curriculum handoff · 28 November 2026
+
+Antigravity reported the Grades 9–10 launch assignment complete on the curriculum branch at `a64d426cd75aca864d005327eb1d9a3745e65307`. The required GitHub quality gate passed at that head, including all four Chromium/WebKit shards. The curriculum pull request was open in draft and awaiting merge and deployment when this handoff was recorded. [Curriculum PR #497](https://github.com/vigneswaranmba20-afk/Triggle/pull/497) · [GitHub quality gate](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/46168623596)
+
+- Grade 9 adds Exercise 6.5 questions 5 and 6 and replaces eight English-only placeholders in the Tamil version of Exercise 5.2. Grade 10 adds Tamil coverage for all ten questions in Exercise 7.1, bringing the branch's Chapter 7 Mensuration coverage to 62 of 62 bilingual records. [Branch checkpoint](https://github.com/vigneswaranmba20-afk/Triggle/blob/a64d426cd75aca864d005327eb1d9a3745e65307/docs/curriculum/launch-completion-checkpoint.json)
+- The MathGuard handoff reports 27 records assessed. Ten were symbolically proven, 14 were exactly evaluated, two had numerical support, and one remained partial because of a textbook answer-key discrepancy. Tamil editorial sign-off and grade-wide textbook subpart reconciliation remain open. [MathGuard evidence and open items](https://github.com/vigneswaranmba20-afk/Triggle/blob/a64d426cd75aca864d005327eb1d9a3745e65307/docs/curriculum/launch-completion-checkpoint.json)
+
 ## First execution evidence
 
 `audit-2026-11-10.json` records the baseline runtime audit and preserved hashes. The pilot covers Grade 10 Chapter 2 Exercise 2.1 only; its completion does not establish Chapter 2's full denominator. Historical drafts for Grades 9, 11 and 12 remain subject to source, integration and mathematical reconciliation. No full bilingual chapter is certified by this workflow setup.
