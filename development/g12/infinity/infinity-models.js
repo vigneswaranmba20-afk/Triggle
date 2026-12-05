@@ -32,6 +32,415 @@ window.InfinityModels = (() => {
   }
 
   const scenes = {
+    motion: {
+      task:['Compare average speed over the next h seconds with instantaneous speed at t.',
+        'அடுத்த h விநாடிகளின் சராசரி வேகத்தை t-இல் உள்ள கணநேர வேகத்துடன் ஒப்பிடுக.'],
+      params:[variable('t',0,3,.5,1),variable('h',0,2,.25,1)],
+      model([t,h]) {
+        const position = x=>x*x;
+        const slope = 2*t+h;
+        const p=[t,position(t)], q=[t+h,position(t+h)];
+        return {
+          bounds:[0,5,0,25], horizontalLabel:'t',verticalLabel:'s',
+          lines:[line(samples(position,0,5)),line([p,q],'secondary'),
+            line([[Math.max(0,t-.5),position(t)+2*t*(Math.max(0,t-.5)-t)],[t+1,position(t)+2*t]],'guide')],
+          points:h ? [p,q] : [p],
+          equations:['s(t)=t^2,\\quad v(t)=2t='+2*t+'\\;\\mathrm{m/s}',
+            h ? '\\dfrac{s(t+h)-s(t)}{h}=2t+h='+slope+'\\;\\mathrm{m/s}'
+              : '\\lim_{h\\to0^+}\\dfrac{s(t+h)-s(t)}{h}=2t'],
+          state:['Position is measured in metres and time in seconds. For t ≥ 0 the motion is nondecreasing, so the slopes give speeds.',
+            'இடம் மீட்டரிலும் நேரம் விநாடியிலும் அளக்கப்படுகிறது. t ≥ 0-க்கு இயக்கம் குறையாததால் சாய்வுகள் வேகங்களைக் காட்டுகின்றன.']
+        };
+      }
+    },
+    curveShape: {
+      task:['Move through both stationary points and the inflection point. Predict the signs of the two derivatives.',
+        'இரு நிலைப்புள்ளிகள் மற்றும் வளைவு மாறும் புள்ளி வழியாக நகர்ந்து, இரு வகைக்கெழுக்களின் குறிகளை ஊகிக்கவும்.'],
+      params:[variable('x',-2,2,.25,.5)],
+      model([x]) {
+        const f = t=>t*t*t-3*t, first=3*x*x-3, second=6*x;
+        const relation = first===0 ? ['The tangent is horizontal. Compare slopes on each side.',
+          'தொடுகோடு கிடைமட்டம். இருபக்கச் சாய்வுகளையும் ஒப்பிடுக.']
+          : first>0 ? ['The function is increasing here.', 'இங்கு சார்பு வளர்கிறது.']
+            : ['The function is decreasing here.', 'இங்கு சார்பு குறைகிறது.'];
+        return {
+          bounds:[-2.5,2.5,-6,6],
+          lines:[line(samples(f,-2.5,2.5)),line([[x-.43,f(x)-.43*first],[x+.43,f(x)+.43*first]],'secondary')],
+          points:[[-1,2],[0,0],[1,-2],[x,f(x)]],
+          equations:['f(x)=x^3-3x,\\quad f^\\prime(x)='+first+',\\quad f^{\\prime\\prime}(x)='+second],
+          state: x===0 ? ['The concavity changes at zero. The slope here is not zero.',
+            'பூச்சியத்தில் வளைவுத் திசை மாறுகிறது. இங்கு சாய்வு பூச்சியம் அன்று.'] : relation
+        };
+      }
+    },
+    horizontalSlices: {
+      task:['Find the left and right boundaries by sliding the horizontal strip up to an intersection.',
+        'கிடைத் துண்டை வெட்டுப்புள்ளி வரை நகர்த்தி இடது, வலது எல்லைகளைக் காண்க.'],
+      params:[variable('y',-2,2,.25,1)],
+      model([y]) {
+        const branch = samples(x=>Math.sqrt(x),0,4);
+        const curve = branch.map(([x,v])=>[x,-v]);
+        return {
+          bounds:[-1,5,-3,3],
+          lines:[line(branch),line(curve),line([[4,-2],[4,2]],'secondary'),line([[y*y,y],[4,y]],'guide')],
+          polygons:[region([...branch,[4,-2],...curve.slice().reverse()])],
+          points:[[y*y,y],[4,y]],
+          equations:['x_{\\text{right}}-x_{\\text{left}}=4-y^2='+rounded(4-y*y),
+            'A=\\int_{-2}^2(4-y^2)\\,dy=\\dfrac{32}{3}'],
+          state:['Use dy because the strip is horizontal. Its width is zero at both intersection heights.',
+            'துண்டு கிடைமட்டம் என்பதால் dy பயன்படுத்துக. இரு வெட்டுப்புள்ளி உயரங்களிலும் அகலம் பூச்சியம்.']
+        };
+      }
+    },
+    gammaRecurrence: {
+      task:['Increase n and compare the two adjacent Gamma integrands. Predict the factor relating their total areas.',
+        'n-ஐ அதிகரித்து அடுத்தடுத்த இரு காமா தொகையீட்டு உருக்களை ஒப்பிடுக. மொத்தப் பரப்புகளை இணைக்கும் காரணியை ஊகிக்கவும்.'],
+      params:[variable('n',1,6,1,3)],
+      model([n]) {
+        const g = samples(t=>t**(n-1)*Math.exp(-t),0,12);
+        const next = samples(t=>t**n*Math.exp(-t),0,12);
+        const upper=Math.ceil(Math.max(...next.map(([,v])=>v)));
+        const gamma=Array.from({length:n-1},(_,i)=>i+1).reduce((a,b)=>a*b,1);
+        return {
+          bounds:[0,12,0,upper*1.12],yTicks:[0,.25,.5,.75,1].map(t=>rounded(t*upper)),
+          lines:[line(g),line(next,'secondary')],
+          equations:['\\Gamma('+n+')='+gamma+',\\quad \\Gamma('+(n+1)+')='+n*gamma,
+            '\\Gamma(n+1)=n\\Gamma(n),\\quad \\Gamma(1)=1'],
+          state:['Integration by parts multiplies the total area by n. The picture shows only the finite portion through x = 12.',
+            'பகுதித் தொகையீடு மொத்தப் பரப்பை n மடங்காக்குகிறது. படத்தில் x = 12 வரையிலான முடிவுறும் பகுதி மட்டும் காட்டப்பட்டுள்ளது.']
+        };
+      }
+    },
+    population: {
+      task:['Change the starting population and compare growth, decay and the zero equilibrium.',
+        'தொடக்க மக்கள்தொகையை மாற்றி வளர்ச்சி, சிதைவு, பூச்சியச் சமநிலை ஆகியவற்றை ஒப்பிடுக.'],
+      params:[param(['Initial population','தொடக்க மக்கள்தொகை'],0,100,20,60),
+        param(['Rate per year','ஆண்டுக்கான வீதம்'],-.5,.5,.25,.25)],
+      model([initial,k]) {
+        const f = t => initial*Math.exp(k*t);
+        const bounds=[0,4,0,Math.max(100,Math.ceil(f(4)/100)*100)];
+        const field=[];
+        for (const t of [0,.8,1.6,2.4,3.2,4]) for (const y of [0,.25,.5,.75,1].map(x=>x*bounds[3])) {
+          const slope=k*y, half=.18/Math.hypot(1,4*slope/bounds[3]);
+          field.push(line([[t-half,y-slope*half],[t+half,y+slope*half]],'guide'));
+        }
+        return {
+          bounds, horizontalLabel:'t',verticalLabel:'N',
+          yTicks:[0,.25,.5,.75,1].map(x=>rounded(x*bounds[3])),
+          lines:[...field,line(samples(f,0,4))],points:[[0,initial],[4,f(4)]],
+          equations:['\\dfrac{dN}{dt}=kN,\\quad k='+k,'N(0)='+initial+',\\quad N(4)\\approx '+rounded(f(4))],
+          state:initial===0 || k===0 ? ['The chosen solution is constant. Every marked slope on this solution is zero.',
+            'தேர்ந்த தீர்வு மாறிலி. இத்தீர்வின் குறிக்கப்பட்ட சாய்வுகள் அனைத்தும் பூச்சியம்.']
+            : ['t is time in years, N is the model population and k is the rate per year. The initial population selects one solution curve.',
+              't என்பது ஆண்டுகளில் நேரம், N என்பது மாதிரி மக்கள்தொகை, k என்பது ஆண்டுக்கான வீதம். தொடக்க மதிப்பு ஒரு தீர்வு வளைவைத் தேர்ந்தெடுக்கிறது.']
+        };
+      }
+    },
+    massExperiment: {
+      task:['Try two coins and two dice. Compare the observed proportions with the exact distribution.',
+        'இரு நாணயங்களையும் இரு பகடைகளையும் முயல்க. உற்றுநோக்கிய ஒப்பு நிகழ்வெண்ணைத் துல்லியப் பரவலுடன் ஒப்பிடுக.'],
+      params:[param(['Experiment (0 coins, 1 dice)','சோதனை (0 நாணயங்கள், 1 பகடைகள்)'],0,1,1,0),
+        param(['Number of trials','சோதனை எண்ணிக்கை'],25,200,25,100)],
+      model([dice,count]) {
+        const terms = dice ? 11 : 3;
+        const start = dice ? 2 : 0;
+        const probability = dice ? Array.from({length:11},(_,k)=>(6-Math.abs(k-5))/36) : [.25,.5,.25];
+        const counts = Array(terms).fill(0);
+        let seed = 16843009;
+        const roll = faces => {
+          seed=(Math.imul(1664525,seed)+1013904223)>>>0;
+          return Math.floor(seed/4294967296*faces);
+        };
+        for (let trial=0;trial<count;trial++) {
+          const sides=dice?6:2;
+          counts[roll(sides)+roll(sides)]++;
+        }
+        const bars=[];
+        const bar = (x,p,observed) => region([[x-.15,0],[x+.15,0],[x+.15,p],[x-.15,p]],observed);
+        probability.forEach((p,k)=>{
+          bars.push(bar(k+start-.17,p),bar(k+start+.17,counts[k]/count,true));
+        });
+        return {
+          bounds:[start-.65,start+terms-.35,0,Math.max(dice ? .25 : .6,...counts.map(v=>v/count))+.05],
+          xTicks:Array.from({length:terms},(_,i)=>start+i),horizontalLabel:'x',verticalLabel:'P',
+          polygons:bars, points:probability.map((p,i)=>[i+start,p]),
+          table:[['x','P(X=x)','n(x)','n(x)/n'],...probability.map((p,k)=>[k+start,rounded(p),counts[k],rounded(counts[k]/count)])],
+          equations:['\\sum_x P(X=x)=1,\\quad n='+count],
+          state:dice ? ['X is the sum of the two dice. Blue is theoretical and rose is observed in the seeded simulation.',
+            'X என்பது இரு பகடைகளின் கூடுதல். நீலம் கோட்பாட்டையும் இளஞ்சிவப்பு முன்விதை கொண்ட உருவகச் சோதனை முடிவையும் குறிக்கிறது.']
+            : ['X is the number of heads in two coin tosses. Blue is theoretical and rose is observed in the seeded simulation.',
+              'இரு நாணயச் சுண்டல்களில் தலை விழும் எண்ணிக்கை X. நீலம் கோட்பாட்டையும் இளஞ்சிவப்பு முன்விதை கொண்ட உருவகச் சோதனை முடிவையும் குறிக்கிறது.']
+        };
+      }
+    },
+    densityInterval: {
+      task:['Move either endpoint. Compare the shaded area with the rise in cumulative probability.',
+        'ஏதேனும் ஒரு முனையை நகர்த்துக. நிறமிட்ட பரப்பை திரள் நிகழ்தகவின் உயர்வுடன் ஒப்பிடுக.'],
+      params:[variable('a',0,2,.5,1),variable('b',2,4,.5,3)],
+      model([a,b]) {
+        return {
+          bounds:[-1,5,0,.6],verticalLabel:'f',
+          lines:[line([[-1,0],[0,0]]),line([[0,.25],[4,.25]]),line([[4,0],[5,0]])],
+          polygons:[region([[a,0],[a,.25],[b,.25],[b,0]])],
+          secondGraph:{bounds:[-1,5,0,1.1],verticalLabel:'F',
+            lines:[line([[-1,0],[0,0],[4,1],[5,1]],'secondary')],points:[[a,a/4],[b,b/4]]},
+          equations:['f(x)=\\tfrac14\\quad (0<x<4)',
+            'P(a\\le X\\le b)=F(b)-F(a)=\\dfrac{b-a}{4}='+rounded((b-a)/4)],
+          state:['The density f outside the interval from 0 to 4 is zero. Density gives probability after integration. The CDF is monotone and reaches one.',
+            '0 முதல் 4 வரை உள்ள இடைவெளிக்கு வெளியே அடர்த்தி f பூச்சியம். அடர்த்தியைத் தொகையிட்டால் நிகழ்தகவு கிடைக்கும். திரள் பரவல் சார்பு குறையாது, ஒன்றை அடையும்.']
+        };
+      }
+    },
+    probabilitySpread: {
+      task:['Shift the outcomes, then change the spacing. Predict which change affects the variance.',
+        'விளைவுகளை நகர்த்தி, பின்னர் இடைவெளியை மாற்றுக. எந்த மாற்றம் மாறுபாட்டைப் பாதிக்கும் என ஊகிக்கவும்.'],
+      params:[param(['Shift','இடப்பெயர்ச்சி'],-2,2,1,0),param(['Spacing','இடைவெளி'],0,2,.5,1)],
+      model([a,d]) {
+        const probability=d ? [[a,.25],[a+d,.5],[a+2*d,.25]] : [[a,1]];
+        const center = a+d;
+        const variance = d*d/2;
+        return {
+          bounds:[-3,7,0,1.1],horizontalLabel:'x',verticalLabel:'P',
+          points:probability,
+          polygons:probability.map(([x,p])=>region([[x-.17,0],[x-.17,p],[x+.17,p],[x+.17,0]])),
+          lines:[line([[center,0],[center,1.1]],'secondary guide')],
+          equations:['E[X]='+center+',\\quad \\operatorname{Var}(X)='+variance,
+            '\\sigma\\approx '+rounded(Math.sqrt(variance))],
+          state:d ? ['The dashed line marks the balance point. Shifting by a constant moves the mean and leaves the variance unchanged.',
+            'கோடிட்ட கோடு சமநிலைப் புள்ளியைக் காட்டுகிறது. மாறிலி அளவு நகர்த்துவது சராசரியை மாற்றும். மாறுபாடு மாறாது.']
+            : ['All three outcomes coincide, so probability one lies at a single point and the variance is zero.',
+              'மூன்று விளைவுகளும் ஒன்றாவதால் ஒரே புள்ளியில் நிகழ்தகவு ஒன்று, மாறுபாடு பூச்சியம்.']
+        };
+      }
+    },
+    cayley: {
+      task:['Compare addition and multiplication modulo m. Look for a row and column that copy the headings.',
+        'மட்டு m கூட்டலையும் பெருக்கலையும் ஒப்பிடுக. தலைப்புகளை அப்படியே தரும் நிரை, நிரலைக் காண்க.'],
+      params:[variable('m',2,6,1,5),
+        param(['Operation (0 add, 1 multiply)','செயலி (0 கூட்டல், 1 பெருக்கல்)'],0,1,1,0)],
+      model([m,multiply]) {
+        const values=Array.from({length:m},(_,i)=>i);
+        const operation=(a,b)=>(multiply?a*b:a+b)%m;
+        const identity=Number(Boolean(multiply));
+        const inverses=values.map(a=>values.find(b=>operation(a,b)===identity));
+        return {
+          table:[[multiply?'×':'⊕',...values],...values.map(a=>[a,...values.map(b=>operation(a,b))])],
+          rowHeaders:true,
+          equations:['e='+identity, 'a\\in\\mathbb{Z}_{'+m+'}'],
+          additionalTable:[['a',multiply ? 'a⁻¹' : '−a'],...values.map((a,i)=>[a,inverses[i]??'–'])],
+          state:multiply ? ['Every product stays in the set. The identity is 1. A dash means there is no multiplicative inverse. Multiplication modulo m is associative.',
+            'ஒவ்வொரு பெருக்கற்பலனும் கணத்தில் உள்ளது. சமனி 1. கோடு பெருக்கல் நேர்மாறு இல்லை என்பதைக் குறிக்கிறது. மட்டு m பெருக்கல் சேர்ப்புப் பண்புடையது.']
+            : ['Every sum stays in the set. The identity is 0 and every element has an additive inverse. Addition modulo m is associative.',
+              'ஒவ்வொரு கூடுதலும் கணத்தில் உள்ளது. சமனி 0. ஒவ்வொரு உறுப்புக்கும் கூட்டல் நேர்மாறு உண்டு. மட்டு m கூட்டல் சேர்ப்புப் பண்புடையது.']
+        };
+      }
+    },
+    booleanProduct: {
+      task:['Predict the upper-left entry when you change p. A Boolean product uses AND within each pair and OR to combine pairs.',
+        'p-ஐ மாற்றும்போது மேல் இடது உறுப்பு என்னவாகும் என ஊகிக்கவும். பூலியப் பெருக்கலில் ஒவ்வொரு சோடிக்கும் AND, சோடிகளை இணைக்க OR பயன்படுத்தப்படுகிறது.'],
+      params:[variable('p',0,1,1,0),variable('q',0,1,1,1),variable('r',0,1,1,1)],
+      model([p,q,r]) {
+        return {
+          equations:['A=\\begin{bmatrix}'+p+'&1\\\\0&'+q+'\\end{bmatrix},\\quad B=\\begin{bmatrix}1&0\\\\'+r+'&1\\end{bmatrix}',
+            'A\\odot B=\\begin{bmatrix}'+Number(Boolean(p||r))+'&1\\\\'+Number(Boolean(q&&r))+'&'+q+'\\end{bmatrix}'],
+          state:['The upper-left entry is (p AND 1) OR (1 AND r). Its result is p OR r and is always 0 or 1.',
+            'மேல் இடது உறுப்பு (p AND 1) OR (1 AND r). அதன் முடிவு p OR r. அது எப்போதும் 0 அல்லது 1.']
+        };
+      }
+    },
+    shiftedRoots: {
+      task:['Predict how the sum of three roots changes if every root shifts by the same amount.',
+        'மூன்று மூலங்களும் ஒரே அளவு நகர்ந்தால் அவற்றின் கூடுதல் எவ்வாறு மாறும் என ஊகிக்கவும்.'],
+      params:[param(['Root shift','மூலங்களின் இடப்பெயர்ச்சி'],-2,2,.5,1)],
+      model([shift]) {
+        const original = [-2,1,3];
+        const roots = original.map(root=>root+shift);
+        const polynomial = (x,list) => list.reduce((acc,root)=>acc*(x-root),1);
+        const [a,b,c] = roots;
+        return {
+          bounds:[-6,6,-12,12],
+          lines:[line(samples(x=>polynomial(x,original),-6,6),'secondary guide'),
+            line(samples(x=>polynomial(x,roots),-6,6))],
+          points:roots.map(x=>[x,0]),
+          equations:['(r_1,r_2,r_3)=(' + roots.join(',') + ')',
+            'r_1+r_2+r_3=' + (a+b+c) + ',\\quad r_1r_2+r_2r_3+r_3r_1=' + (a*b+b*c+c*a),
+            'r_1r_2r_3=' + a*b*c],
+          state:['To shift roots right by k, substitute x − k into the original polynomial. The sum increases by 3k.',
+            'மூலங்களை k அளவு வலப்புறம் நகர்த்த, தொடக்கப் பல்லுறுப்புக்கோவையில் x − k-ஐப் பிரதியிடுக. கூடுதல் 3k அளவு உயரும்.']
+        };
+      }
+    },
+    intersection: {
+      task:['Move the horizontal line through the vertex. Predict when two intersections become one.',
+        'கிடைக்கோட்டை உச்சி வழியாக நகர்த்தவும். இரு வெட்டுப்புள்ளிகள் எப்போது ஒன்றாகும் என ஊகிக்கவும்.'],
+      params:[param(['Horizontal line height','கிடைக்கோட்டின் உயரம்'],-4,4,.5,1)],
+      model([k]) {
+        const root = Math.sqrt(Math.max(0,k+2));
+        const points = k<-2 ? [] : k===-2 ? [[0,k]] : [[-root,k],[root,k]];
+        return {
+          bounds:[-3.5,3.5,-4.5,8],
+          lines:[line(samples(x=>x*x-2,-3.5,3.5)),line([[-3.5,k],[3.5,k]],'secondary')],
+          points,
+          equations:['y=x^2-2,\\quad y=' + k, 'x^2=' + (k+2)],
+          state:k<-2 ? ['There are no real intersections. The equation has a pair of non-real roots.',
+            'மெய் வெட்டுப்புள்ளிகள் இல்லை. சமன்பாட்டுக்கு மெய்யற்ற இரு மூலங்கள் உள்ளன.']
+            : k===-2 ? ['The line touches at a repeated root.','கோடு இரட்டை மூலத்தில் தொடுகிறது.']
+              : ['There are two intersections and two distinct real roots.','இரு வெட்டுப்புள்ளிகளும் இரு வெவ்வேறு மெய் மூலங்களும் உள்ளன.']
+        };
+      }
+    },
+    repeatedRoots: {
+      task:['Predict which roots touch the axis. Then move the fixed double root onto one of the other roots.',
+        'எந்த மூலங்கள் அச்சைத் தொடும் என ஊகிக்கவும். பின்னர் இரட்டை மூலத்தை மற்றொரு மூலத்துடன் ஒன்றாக்கவும்.'],
+      params:[variable('a',-2,2,.5,1),variable('b',-4,2,1,-1)],
+      model([a,b]) {
+        const roots = new Map([[a,2]]);
+        if (b < 0) {
+          for (const root of [-Math.sqrt(-b),Math.sqrt(-b)]) roots.set(root,(roots.get(root)??0)+1);
+        } else if (!b) roots.set(0,(roots.get(0)??0)+2);
+        const points = [...roots.keys()].sort((x,y)=>x-y).map(x=>[x,0]);
+        return {
+          bounds:[-4,4,-16,22],
+          lines:[line(samples(x=>(x-a)**2*(x*x+b),-4,4))],
+          points,
+          labels:points.map(point=>({point,text:'m='+roots.get(point[0])})),
+          equations:['f(x)=(x-a)^2(x^2+b),\\qquad a='+a+',\\quad b='+b],
+          state:b>0 ? ['The displayed root is double. The other two roots are non-real.',
+            'காட்டப்பட்ட மூலம் இரட்டை மூலம். மற்ற இரு மூலங்களும் மெய்யற்றவை.']
+            : ['Odd multiplicity crosses the axis. Even multiplicity touches it.',
+              'ஒற்றை மடங்குடைய மூலம் அச்சைக் கடக்கும். இரட்டைப்படை மடங்குடைய மூலம் அச்சைத் தொடும்.']
+        };
+      }
+    },
+    principalIdentity: {
+      task:['Predict where arcsin returns the input angle, and where it folds the angle back.',
+        'நேர்மாறு சைன் எங்கு அதே கோணத்தைத் தரும், எங்கு முதன்மை வரம்பிற்குள் மாற்றும் என ஊகிக்கவும்.'],
+      params:[param(['Input angle in degrees','பாகைகளில் உள்ளீட்டுக் கோணம்'],-180,180,15,120)],
+      model([degrees]) {
+        const fold = angle => angle<-90 ? -180-angle : angle>90 ? 180-angle : angle;
+        const answer = fold(degrees);
+        const graph = samples(fold,-180,180,48);
+        return {
+          bounds:[-200,200,-200,200], horizontalLabel:'θ°',verticalLabel:'α°',
+          secondGraph:{
+            bounds:[-1.4,1.4,-1.4,1.4],
+            lines:[line(Array.from({length:65},(_,i)=>[Math.cos(i*pi/32),Math.sin(i*pi/32)]),'guide'),
+              line([[0,0],[Math.cos(degrees*pi/180),Math.sin(degrees*pi/180)]],'secondary'),
+              line([[0,0],[Math.cos(answer*pi/180),Math.sin(answer*pi/180)]])],
+            points:[[Math.cos(degrees*pi/180),Math.sin(degrees*pi/180)],
+              [Math.cos(answer*pi/180),Math.sin(answer*pi/180)]]
+          },
+          xTicks:[-180,-90,0,90,180],yTicks:[-180,-90,0,90,180],
+          lines:[line([[-180,-180],[180,180]],'guide'),line(graph)],
+          points:[[degrees,answer]],
+          equations:['\\theta='+degrees+'^\\circ,\\quad \\arcsin(\\sin\\theta)='+answer+'^\\circ',
+            '\\arcsin(x)+\\arccos(x)=90^\\circ,\\quad -1\\le x\\le 1'],
+          state:answer===degrees ? ['The input already lies in the principal range.',
+            'உள்ளீடு ஏற்கெனவே முதன்மை வீச்சில் உள்ளது.']
+            : ['Arcsin returns the angle with the same sine in the interval −90° to 90°.',
+              'அதே சைன் மதிப்புடைய −90° முதல் 90° வரையிலான முதன்மைக் கோணத்தை நேர்மாறு சைன் தருகிறது.']
+        };
+      }
+    },
+    meanValue: {
+      task:['Predict when the chord is horizontal. Find the tangent with the same slope.',
+        'வெட்டுக்கோடு எப்போது கிடைமட்டமாகும் என ஊகிக்கவும். அதே சாய்வுள்ள தொடுகோட்டைக் காண்க.'],
+      params:[variable('a',-3,-1,.5,-2),variable('b',0,3,.5,3)],
+      model([a,b]) {
+        const f = x=>x*x;
+        const c = (a+b)/2;
+        const slope = a+b;
+        return {
+          bounds:[-3.5,3.5,-2,13],
+          lines:[line(samples(f,-3.5,3.5)),line([[a,f(a)],[b,f(b)]],'secondary'),
+            line([[c-1.4,f(c)-1.4*slope],[c+1.4,f(c)+1.4*slope]],'guide')],
+          points:[[a,f(a)],[b,f(b)],[c,f(c)]],
+          equations:['\\dfrac{f(b)-f(a)}{b-a}='+slope+',\\quad f^\\prime(c)=2c='+slope,
+            'c=\\dfrac{a+b}{2}='+c],
+          state:slope===0 ? ['The endpoint values agree. Rolle’s theorem gives a horizontal tangent.',
+            'முனை மதிப்புகள் சமம். ரோலின் தேற்றம் கிடைமட்டத் தொடுகோட்டைத் தருகிறது.']
+            : ['This polynomial is continuous on [a,b] and differentiable on (a,b). The chord and the tangent at c have the same slope.',
+              'இப்பல்லுறுப்புக்கோவை [a,b]-இல் தொடர்ச்சியானது, (a,b)-இல் வகையிடத்தக்கது. வெட்டுக்கோடும் c-இல் உள்ள தொடுகோடும் ஒரே சாய்வுடையவை.']
+        };
+      }
+    },
+    maclaurin: {
+      task:['Compare successive even-degree approximations near zero and further away.',
+        'பூச்சியத்திற்கு அருகிலும் தொலைவிலும் அடுத்தடுத்த இரட்டைப்படித் தோராயங்களை ஒப்பிடுக.'],
+      params:[param(['Polynomial degree','பல்லுறுப்புக்கோவையின் படி'],0,6,2,2),
+        param(['Evaluation point','மதிப்பிடும் புள்ளி'],-3,3,.25,1),
+        param(['Expansion centre','விரிவின் மையம்'],-1,1,.5,0)],
+      model([degree,x,center=0]) {
+        let factorial = 1;
+        const coefficients = Array.from({length:degree+1},(_,i)=>{
+          factorial *= Math.max(i,1);
+          return Math.cos(center+i*pi/2)/factorial;
+        });
+        const polynomial = t => coefficients.reduce((total,coeff,i)=>total+coeff*(t-center)**i,0);
+        const error = Math.cos(x)-polynomial(x);
+        const quotient = x ? .5*(Math.sin(x/2)/(x/2))**2 : null;
+        return {
+          bounds:[-3.25,3.25,-2,2],
+          lines:[line(samples(Math.cos,-3.25,3.25)),line(samples(polynomial,-3.25,3.25),'secondary')],
+          points:[[x,Math.cos(x)],[x,polynomial(x)]],
+          equations:['c='+center+',\\quad \\cos x-P_{'+degree+'}(x)\\approx '+rounded(error),
+            quotient===null ? '\\lim_{x\\to0}\\dfrac{1-\\cos x}{x^2}=\\tfrac12'
+              : '\\dfrac{1-\\cos x}{x^2}\\approx '+rounded(quotient)],
+          state:x===0 ? ['The quotient is undefined at zero. Its limit is one half.',
+            'பூச்சியத்தில் ஈவு வரையறுக்கப்படவில்லை. அதன் எல்லை பாதி.']
+            : ['The blue curve is cosine and the orange curve is its Taylor polynomial about c. When c is zero, this is the Maclaurin polynomial.',
+              'நீல வளைவு கொசைன். ஆரஞ்சு வளைவு c-ஐ மையமாகக் கொண்ட டெய்லர் பல்லுறுப்புக்கோவை. c பூச்சியமெனில் அது மெக்லாரின் பல்லுறுப்புக்கோவை.']
+        };
+      }
+    },
+    circleTangent: {
+      task: ['Predict the tangent direction when P reaches the rightmost point.',
+        'P வலக்கோடிப் புள்ளியை அடையும்போது தொடுகோட்டின் திசையை ஊகிக்கவும்.'],
+      params: [param(['Angle in degrees','பாகைகளில் கோணம்'],0,360,15,45),
+        param(['Radius','ஆரம்'],2,4,1,3)],
+      model([degrees,radius]) {
+        const theta = degrees*pi/180;
+        const n = [Math.cos(theta),Math.sin(theta)].map(value => Math.abs(value)<1e-12 ? 0 : value);
+        const p = n.map(value => radius*value);
+        const v = [-n[1],n[0]];
+        const pointAt = t => p.map((value,i)=>value+t*v[i]);
+        const limit = radius + 1;
+        const circle = Array.from({length:97},(_,i) => [
+          radius*Math.cos(i*pi/48),radius*Math.sin(i*pi/48)]);
+        return {
+          bounds:[-limit,limit,-limit,limit],
+          lines:[line(circle,'guide'),line([pointAt(-6),pointAt(6)]),
+            line([n.map(value=>-limit*value),n.map(value=>limit*value)],'secondary')],
+          points:[p], labels:[{point:p,text:'P'}],
+          equations:[
+            'P=(' + p.map(rounded).join(',') + '),\\quad r=' + radius,
+            'x_Px+y_Py=r^2,\\qquad (x_P,y_P)\\cdot(-y_P,x_P)=0'
+          ],
+          state:['The radius points along the normal. The tangent is perpendicular to that radius, even at an axis.',
+            'ஆரம் செங்குத்துக் கோட்டின் திசையில் உள்ளது. அச்சில் இருந்தாலும் தொடுகோடு அந்த ஆரத்திற்குச் செங்குத்தாகும்.']
+        };
+      }
+    },
+    improperPower: {
+      task: ['Grow the finite cutoff. Compare what happens when the exponent is below, equal to, or above one.',
+        'முடிவுறும் மேல் எல்லையை அதிகரிக்கவும். அடுக்கு ஒன்றைவிடக் குறைவு, சமம், அதிகம் ஆகிய நிலைகளை ஒப்பிடுக.'],
+      params: [variable('p',.5,2,.25,1),param(['Cutoff B','மேல் எல்லை B'],2,12,1,5)],
+      model([p,b]) {
+        const graph = samples(x=>x**(-p),1,12);
+        const shaded = samples(x=>x**(-p),1,b);
+        const accumulated = p===1 ? Math.log(b) : Math.expm1((1-p)*Math.log(b))/(1-p);
+        const limit = p>1 ? rounded(1/(p-1)) : '+\\infty';
+        return {
+          bounds:[0,12,0,1.25],
+          lines:[line(graph),line([[b,0],[b,b**(-p)]],'guide')],
+          polygons:[region([[1,0],...shaded,[b,0]])],
+          equations:['\\int_1^{'+ b + '}x^{-'+ p + '}\\,dx\\approx '+rounded(accumulated),
+            '\\int_1^\\infty x^{-'+p+'}\\,dx='+limit],
+          state:p>1 ? ['The bounded area tends to a finite limit.','பரப்பளவு முடிவுறும் எல்லையை அணுகுகிறது.']
+            : ['The area has no finite upper limit as B increases.','B அதிகரிக்கும்போது பரப்பளவுக்கு முடிவுறும் மேல் எல்லை இல்லை.']
+        };
+      }
+    },
     determinant: {
       task: ['Change the horizontal factor and predict which way the unit square faces. Watch what happens at zero.',
         'கிடைமட்டக் காரணியை மாற்றி, அலகுச் சதுரத்தின் திசையமைப்பை ஊகிக்கவும். பூச்சியத்தில் என்ன நடக்கிறது எனக் கவனிக்கவும்.'],
@@ -353,11 +762,11 @@ window.InfinityModels = (() => {
       }
     },
     cooling: {
-      task: ['Advance time t on Newton’s cooling model T(t) = 20 + 60 e^(−0.5t). Watch both the temperature and cooling rate approach the constant equilibrium T = 20.',
-        'நியூட்டனின் குளிர்தல் மாதிரி T(t) = 20 + 60 e^(−0.5t)-இல் நேரம் t-ஐ முன்னேற்றுக. வெப்பநிலையும் குளிர்தல் வீதமும் T = 20 என்ற மாறிலி சமநிலையை அணுகுவதைக் காண்க.'],
-      params: [variable('t', 0, 4, 0.5, 1)],
-      model([t]) {
-        const temp = 20 + 60 * Math.exp(-0.5 * t);
+      task: ['Compare initial temperatures above, at and below ambient. Advance t in minutes to watch the change.',
+        'சுற்றுப்புற வெப்பநிலையைவிட அதிகம், சமம், குறைவான தொடக்க வெப்பநிலைகளை ஒப்பிடுக. நிமிடங்களில் t-ஐ முன்னேற்றி மாற்றத்தைக் காண்க.'],
+      params: [variable('t', 0, 4, 0.5, 1),param(['Initial temperature (°C)','தொடக்க வெப்பநிலை (°C)'],0,80,20,80)],
+      model([t,initial=80]) {
+        const temp = 20 + (initial-20) * Math.exp(-0.5 * t);
         const rate = -0.5 * (temp - 20);
         return {
           bounds: [0, 4, 0, 90],
@@ -365,9 +774,9 @@ window.InfinityModels = (() => {
           horizontalLabel: 't',
           lines: [
             line([[0, 20], [4, 20]], 'secondary guide'),
-            line(samples(s => 20 + 60 * Math.exp(-0.5 * s), 0, 4))
+            line(samples(s => 20 + (initial-20) * Math.exp(-0.5 * s), 0, 4))
           ],
-          points: [[t, temp], [0, 80]],
+          points: [[t, temp], [0, initial]],
           equations: [
             'T(' + t + ')\\approx ' + rounded(temp),
             "T'(" + t + ')=-0.5(T-20)\\approx ' + rounded(rate)
@@ -405,6 +814,9 @@ window.InfinityModels = (() => {
       model([p,q]) {
         return {
           table: [['p','q','p → q','¬p ∨ q','p ↔ q'], [p,q,Number(!p || q),Number(!p || q),Number(p === q)]],
+          additionalTable:[['p','q','¬(p ∧ q)','¬p ∨ ¬q'],
+            ...[0,1].flatMap(a=>[0,1].map(b=>[a,b,Number(!(a && b)),Number(!a || !b)]))],
+          equations:['\\neg(p\\lor q)\\equiv\\neg p\\land\\neg q'],
           state: ['1 means true and 0 means false.', '1 என்பது மெய். 0 என்பது பொய்.']
         };
       }
@@ -426,7 +838,8 @@ window.InfinityModels = (() => {
       ...(polygon ? {} : {fill:'none','stroke-width':2.3,'stroke-linejoin':'round'})
     });
     const dx = x1 - x0 > 8 ? 2 : 1;
-    for (let x = Math.ceil(x0 / dx) * dx; x <= x1; x += dx) {
+    const ticks = (first,last,step) => Array.from({length:Math.floor((last-first)/step)+1}, (_,i) => first+i*step);
+    for (const x of model.xTicks ?? ticks(Math.ceil(x0/dx)*dx,x1,dx)) {
       inner.append(path([[x,y0],[x,y1]],x === 0 ? 'axis' : 'grid-line'));
       const label = svg('text',{x:xy([x,0])[0]+26,y:331,'text-anchor':'middle'});
       label.textContent=x;
@@ -434,7 +847,7 @@ window.InfinityModels = (() => {
     }
     const spanY = y1 - y0;
     const dy = spanY <= 2 ? .25 : (spanY > 40 ? 20 : (spanY > 8 ? 2 : 1));
-    for (let y = Math.ceil(y0/dy)*dy; y <= y1; y += dy) {
+    for (const y of model.yTicks ?? ticks(Math.ceil(y0/dy)*dy,y1,dy)) {
       inner.append(path([[x0,y],[x1,y]],y === 0 ? 'axis' : 'grid-line'));
       const label = svg('text',{x:22,y:xy([0,y])[1]+26,'text-anchor':'end'});
       label.textContent=y;
@@ -461,7 +874,7 @@ window.InfinityModels = (() => {
     return canvas;
   }
 
-  function table(rows, el) {
+  function table(rows, el, rowHeaders = false) {
     const result = el('table','','infinity-table');
     const head = el('thead'), body = el('tbody');
     const heading = el('tr');
@@ -473,7 +886,12 @@ window.InfinityModels = (() => {
     head.append(heading);
     for (const row of rows.slice(1)) {
       const tr = el('tr');
-      tr.append(...row.map(cell => el('td',String(cell))));
+      tr.append(...row.map((cell,i) => {
+        const isHeader = rowHeaders && i===0;
+        const entry = el(isHeader ? 'th' : 'td',String(cell));
+        if (isHeader) entry.scope = 'row';
+        return entry;
+      }));
       body.append(tr);
     }
     result.append(head,body);
@@ -515,15 +933,16 @@ window.InfinityModels = (() => {
       valuesByScene.set(id,values);
       values.forEach((value,i) => {outputs[i].textContent=String(value);});
       const model = scene.model(values);
-      visual.replaceChildren(...(model.bounds ? [graph(model)] : []));
+      visual.replaceChildren(...(model.bounds ? [graph(model)] : []), ...(model.secondGraph ? [graph(model.secondGraph)] : []));
       const blocks = (model.equations ?? []).map(tex => math(tex));
       if (model.state) blocks.unshift(el('p',T(...model.state)));
-      if (model.table) blocks.push(table(model.table,el));
+      if (model.table) blocks.push(table(model.table,el,model.rowHeaders));
+      if (model.additionalTable) blocks.push(table(model.additionalTable,el));
       reading.replaceChildren(...blocks);
     }
     container.append(el('p',scene.task[lang === 'ta' ? 1 : 0]),actions,visual,reading);
     draw();
   }
 
-  return {mount, scenes};
+  return {mount, graph, scenes};
 })();

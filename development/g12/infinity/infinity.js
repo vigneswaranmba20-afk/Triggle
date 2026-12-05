@@ -1,7 +1,8 @@
 'use strict';
 
 window.InfinityReview = (() => {
-  const {lessons, legacyConcepts = [], items: originalItems, textbookHolds, textbookMeta = {}, conceptChecks = {}} = window.InfinityContent;
+  const {lessons, legacyConcepts = [], items: originalItems, textbookHolds,
+    textbookMeta = {}, conceptChecks = {}, revision = {}} = window.InfinityContent;
   const byConcept = new Map(lessons.map(lesson => [lesson.id, lesson]));
   const byLegacy = new Map(legacyConcepts.map(entry => [entry.id, entry]));
   const byAnyConcept = new Map([...byConcept, ...byLegacy]);
@@ -13,6 +14,7 @@ window.InfinityReview = (() => {
   let viewingPrevious = null;
   const preferences = new Map();
   const allowedLimits = [5, 10, 15];
+  let spatialModule;
   const difficultyLabels = {
     foundation: ['Foundation', 'அடிப்படை'],
     standard: ['Standard', 'நடுத்தரம்'],
@@ -77,9 +79,12 @@ window.InfinityReview = (() => {
   function routeEnhance(id) {
     const target = id.startsWith('workshop/') ? 'lab-' + id.split('/')[1] : id;
     if (!byLegacy.has(target) || !assessedConcepts.has(target)) return;
+    const navigation = root.querySelector('.concept-nav-bottom');
+    if (!navigation) return;
     const actions = el('div', '', 'infinity-actions');
     actions.append(link(T('Practice concept MCQs', 'கருத்தின் பலவுள் தெரிவுப் பயிற்சி'), route(null, target), 'link next'));
-    root.querySelector('.concept-nav-bottom').before(actions);
+    if (revision[target]) navigation.before(revisionPanel(target));
+    navigation.before(actions);
   }
 
   function crumbs(chapter, intermediate) {
@@ -104,22 +109,114 @@ window.InfinityReview = (() => {
     if (chapter === 2) root.append(link(T('Complex number symbol guide', 'கலப்பெண் குறியீட்டு வழிகாட்டி'), 'complex-glossary', 'link workshop-cta'));
   }
 
+  function mountScene(container, id) {
+    const options = {el, math, T, lang};
+    if (!id.startsWith('spatial')) {
+      window.InfinityModels.mount(container, id, options);
+      return;
+    }
+    if (!spatialModule) {
+      spatialModule = new Promise((resolve, reject) => {
+        const script = el('script');
+        script.src = releaseAsset('infinity-spatial.js');
+        script.onload = () => resolve(window.InfinitySpatial);
+        script.onerror = () => {
+          script.remove();
+          spatialModule = null;
+          reject(new Error('Spatial model unavailable'));
+        };
+        document.head.append(script);
+      });
+    }
+    spatialModule.then(module => {
+      if (container.isConnected) module.mount(container, id, options);
+    }, () => {
+      if (!container.isConnected) return;
+      if (id === 'spatialProjection') window.InfinityModels.mount(container, 'projection', options);
+      else container.append(el('p', T(
+        'The interactive diagram is unavailable. Use the explanation and formulas below.',
+        'ஊடாடும் படம் கிடைக்கவில்லை. கீழுள்ள விளக்கத்தையும் சூத்திரங்களையும் பயன்படுத்துக.')));
+    });
+  }
+
+  function revisionPanel(id) {
+    const entry = revision[id];
+    const lesson = byConcept.get(id);
+    const notes = el('details', '', 'infinity-revision');
+    notes.append(el('summary', T('Quick revision', 'விரைவு மீள்பார்வை')));
+    whenOpened(notes, () => {
+      notes.append(...(entry.formulas ?? lesson.rules).map(rule => math(rule)));
+      const method = el('dl', '', 'infinity-revision-method');
+      for (const [label, body] of [
+        [T('Method', 'செய்முறை'), entry.method],
+        [T('Verify', 'சரிபார்க்க'), entry.verify],
+        [T('Common mistake', 'பொதுவான பிழை'), entry.caution ?? lesson?.caution]
+      ]) {
+        if (!body) continue;
+        const dd = el('dd');
+        dd.append(text(body));
+        method.append(el('dt', label), dd);
+      }
+      notes.append(method);
+      const practiceLinks = el('div', '', 'infinity-actions');
+      practiceLinks.append(
+        link(T('Exercise ', 'பயிற்சி ') + entry.exercise, 'ex-' + entry.exercise),
+        link(T('Practice concept MCQs', 'கருத்தின் பலவுள் தெரிவுப் பயிற்சி'), route(null, id))
+      );
+      notes.append(practiceLinks);
+      if (entry.history.length) {
+        const history = el('ul', '', 'infinity-exam-links');
+        for (const question of entry.history) {
+          const row = el('li');
+          const marks = question.marks + T(question.marks === 1 ? ' mark' : ' marks', ' மதிப்பெண்');
+          const anchor = el('a', question.year + ' · ' + T('Question ', 'வினா ') + question.number + ' · ' + marks, 'link');
+          const params = new URLSearchParams({
+            class: '12', mode: 'public', view: 'chapters', chapter: byAnyConcept.get(id).chapter,
+            question: question.id, answer: '1', lang
+          });
+          const origin = location.pathname.includes('/g12-preview/')
+            ? '../exam-papers/' : 'https://samacheermaths.in/site/exam-papers/';
+          anchor.href = origin + '?' + params;
+          row.append(anchor);
+          history.append(row);
+        }
+        notes.append(el('h3', T('Previous public examinations', 'முந்தைய பொதுத் தேர்வுகள்')), history);
+      }
+    });
+    return panel('', notes);
+  }
+
   function concept(lesson) {
     const {chapter} = lesson;
     root.append(
       conceptHeading(chapter, lesson.id, lesson.title[lang]),
-      panel('', text(lesson.intuition), ...lesson.rules.map(rule => math(rule)))
+      panel('', text(lesson.intuition))
     );
+    if (revision[lesson.id]) root.append(revisionPanel(lesson.id));
     if (lesson.scene && window.InfinityModels) {
       const exploration = panel(T('Explore', 'ஆராய்க'));
-      window.InfinityModels.mount(exploration, lesson.scene, {el, math, T, lang});
       root.append(exploration);
+      mountScene(exploration, lesson.scene);
     }
-    root.append(
-      panel(T('Why it works', 'ஏன் இவ்வாறு அமைகிறது?'), text(lesson.reasoning)),
-      panel(T('Apply the idea', 'கருத்தைப் பயன்படுத்துக'), text(lesson.application)),
-      panel(T('Avoid this mistake', 'இப்பிழையைத் தவிர்க்க'), text(lesson.caution))
-    );
+    if (lesson.extraScene) {
+      const detail = el('details', '', 'infinity-spatial-details');
+      const titles = {
+        motion: ['Explore position and speed', 'இடத்தையும் வேகத்தையும் ஆராய்க'],
+        curveShape: ['Explore the derivative signs', 'வகைக்கெழுக்களின் குறிகளை ஆராய்க'],
+        gammaRecurrence: ['Explore the Gamma recurrence', 'காமா மீள்வரு தொடர்பை ஆராய்க'],
+        horizontalSlices: ['Explore horizontal slices', 'கிடைத் துண்டுகளை ஆராய்க'],
+        spatialConic: ['Explore the double cone', 'இரட்டைக் கூம்பை ஆராய்க'],
+        spatialSurface: ['Explore the surface and tangent plane', 'பரப்பையும் தொடுதளத்தையும் ஆராய்க'],
+        population: ['Explore growth and decay', 'வளர்ச்சியையும் சிதைவையும் ஆராய்க'],
+        booleanProduct: ['Explore Boolean matrix multiplication', 'பூலிய அணி பெருக்கலை ஆராய்க']
+      };
+      const topic = T(...titles[lesson.extraScene]);
+      detail.append(el('summary', topic));
+      whenOpened(detail, () => mountScene(detail, lesson.extraScene));
+      root.append(panel('', detail));
+    }
+    root.append(panel(T('Why it works', 'ஏன் இவ்வாறு அமைகிறது?'), ...lesson.rules.map(rule => math(rule)),
+      text(lesson.reasoning)), panel(T('Apply the idea', 'கருத்தைப் பயன்படுத்துக'), text(lesson.application)));
     const actions = el('div', '', 'infinity-actions');
     if (assessedConcepts.has(lesson.id)) {
       actions.append(link(T('Practice concept MCQs', 'கருத்தின் பலவுள் தெரிவுப் பயிற்சி'), route(chapter, lesson.id), 'link next'));

@@ -62,6 +62,7 @@ VIETA = lesson(
      "«p(x)=x^2-5x+6» எனில் இரு மூலங்களோடும் 1-ஐக் கூட்டுவதற்கு «p(y-1)=(y-1)^2-5(y-1)+6=y^2-7y+12» என அமைக்கவும்; புதிய மூலங்கள் 3, 4. கூட்டுத் தொடர் மூலங்கள் கொண்ட «x^3-9x^2+23x-15=0»-க்கு «3a=9» என்பதால் «a=3» ஒரு மூலமாகி «(x-3)(x-1)(x-5)=0» என உடனே காரணிப்படுகிறது."),
     ("A reciprocal root exists only for a nonzero original root. Factor out any zero roots before reversing coefficients, and verify progression answers back in the original equation.",
      "பூச்சியமற்ற மூலத்திற்கே தலைகீழி உண்டு. கெழுக்களின் வரிசையைத் திருப்புவதற்கு முன் பூச்சிய மூலங்களுக்கான காரணியைப் பிரித்து, தொடர்வரிசைத் தீர்வுகளை மூலச் சமன்பாட்டில் சரிபார்க்கவும்."),
+    scene="shiftedRoots",
 )
 
 METHODS = lesson(
@@ -78,6 +79,7 @@ METHODS = lesson(
      r"«(x-1)(x-2)(x-3)(x-4)=24»-இல் «(x-1)(x-4)=x^2-5x+4», «(x-2)(x-3)=x^2-5x+6» என இணைத்து «u=x^2-5x» எனில் «(u+4)(u+6)=24» ஆகி «u=0» அல்லது «u=-10» கிடைக்கும்; மெய் மூலங்கள் «0,5» மற்றும் கலப்பு மூலங்கள் «\tfrac{5\pm i\sqrt{15}}{2}». «x^4-5x^2+4=0»-க்கு «u=x^2» எனில் «(u-1)(u-4)=0» ஆகி «-2,-1,1,2» ஆகிய நான்கு மெய் மூலங்கள் கிடைக்கின்றன."),
     ("A sign-change count is an upper bound (differing by an even integer), not always the exact count. In non-polynomial radical equations, squaring both sides can create extraneous roots—always substitute candidates back into the original equation.",
      "குறி மாற்றங்களின் எண்ணிக்கை ஓர் மேல் வரம்பு (இரட்டை எண் குறைவாக இருக்கலாம்); அது எப்போதும் துல்லிய எண்ணிக்கையல்ல. வர்க்கமூலச் சமன்பாடுகளில் இருபுறமும் வர்க்கமாக்கினால் புற மூலங்கள் உருவாகலாம்; எனவே கிடைத்த மதிப்புகளை மூலச் சமன்பாட்டில் கட்டாயம் சரிபார்க்கவும்."),
+    scene="repeatedRoots",
 )
 
 ARCSINE = lesson(
@@ -127,6 +129,7 @@ IDENTITIES = lesson(
      r"«A=B=\tan^{-1}2» என்க. இங்கு «xy=4>1», ஒவ்வொரு கோணமும் «\tfrac{\pi}{4}»-ஐவிடப் பெரியது. கூடுதல் «(\tfrac{\pi}{2},\pi)»-இல் அமையும். அதன் டேன்ஜென்ட் «-\tfrac{4}{3}». எனவே கூடுதல் «\pi+\tan^{-1}(-\tfrac{4}{3})»."),
     (r"If the tangent addition denominator «1-xy» is zero, do not divide. Evaluate the angle directly, for example «\tan^{-1}1+\tan^{-1}1=\tfrac{\pi}{2}».",
      r"டேன்ஜென்ட் கூட்டல் சூத்திரத்தின் பகுதி «1-xy» பூச்சியமெனில் வகுக்க வேண்டாம். «\tan^{-1}1+\tan^{-1}1=\tfrac{\pi}{2}» போல் கோணத்தை நேரடியாகக் காண்க."),
+    scene="principalIdentity",
 )
 
 INTERSECTIONS = lesson(
@@ -142,6 +145,7 @@ INTERSECTIONS = lesson(
      "ஆரம் 2 கொண்ட வட்டத்திற்கும் «y=1» கிடைக்கோட்டிற்கும் «x^2=3» இரு வெட்டுப்புள்ளிகளைத் தரும். கோட்டை «y=2» வரை உயர்த்தும்போது இரு மூலங்களும் பூச்சியத்தில் ஒன்றாகின்றன."),
     ("Non-real roots of the substituted equation do not give real points in the plane.",
      "பதிலிட்ட சமன்பாட்டின் மெய்யல்லாத மூலங்கள் தளத்தில் மெய் புள்ளிகளைத் தருவதில்லை."),
+    scene="intersection",
 )
 
 LESSONS = [DETERMINANT, ROTATION, ROOTS, VIETA, INTERSECTIONS, METHODS, ARCSINE, RECIPROCAL, IDENTITIES]

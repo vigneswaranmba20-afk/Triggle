@@ -13,7 +13,7 @@ def bilingual(en, ta):
 
 
 def lesson(chapter, slug, sections, exercise, title, intuition, rules, reasoning,
-           application, caution, *, scene=None):
+           application, caution, *, scene=None, extra_scene=None):
     return {
         "id": f"g12-ch{chapter}-{slug}",
         "chapter": chapter,
@@ -26,6 +26,7 @@ def lesson(chapter, slug, sections, exercise, title, intuition, rules, reasoning
         "application": bilingual(*application),
         "caution": bilingual(*caution),
         "scene": scene,
+        **({"extraScene": extra_scene} if extra_scene else {}),
     }
 
 
@@ -84,6 +85,7 @@ def textbook_holds(rows):
 
 
 def build_review(out, rows):
+    from .revision import revision_index
     from .textbook_mcq_meta import build_textbook_meta, concept_checks
 
     data = catalogue()
@@ -91,13 +93,14 @@ def build_review(out, rows):
     data["textbookHolds"] = list(holds)
     data["textbookMeta"] = build_textbook_meta(rows, holds)
     data["conceptChecks"] = concept_checks()
+    data["revision"] = revision_index(data, rows, data["textbookMeta"])
     # Stored as a versioned script so the existing offline worker precaches the
     # bank alongside the renderer. The standard build never copies these files.
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     (out / "infinity-content.js").write_text(
         f"window.InfinityContent = {payload};\n", encoding="utf-8"
     )
-    for filename in ("infinity.css", "infinity.js", "infinity-models.js"):
+    for filename in ("infinity.css", "infinity.js", "infinity-models.js", "infinity-spatial.js"):
         shutil.copyfile(HERE / filename, out / filename)
     path = out / "index.html"
     html = path.read_text(encoding="utf-8")

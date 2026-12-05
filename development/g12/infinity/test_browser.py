@@ -81,6 +81,7 @@ def check(url, screenshots, axe=None):
 
         def assert_bank(items):
             expected = [[item["id"], ["choice-" + item["id"]], item["options"]] for item in items]
+            expect(rows()).to_have_count(1)
             actual = page.evaluate("""() => {
                 const [back, next] = document.querySelectorAll('.practice-navigation button');
                 const items = [];

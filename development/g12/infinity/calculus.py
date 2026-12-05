@@ -17,6 +17,7 @@ SECANT = lesson(
     ("Set the interval length to zero only through a limit. At a corner such as «|x|» at zero, the two one-sided slopes disagree.",
      "எல்லை மூலமே இடைவெளி நீளத்தைப் பூச்சியத்திற்கு அணுகச் செய்ய வேண்டும். «|x|»-ன் பூச்சியப் புள்ளி போன்ற மூலையில் ஒருபுறச் சாய்வுகள் வேறுபடும்."),
     scene="secant",
+    extra_scene="motion",
 )
 
 MVT = lesson(
@@ -31,6 +32,7 @@ MVT = lesson(
      r"«[1,4]»-இல் «f(x)=x^2» எனில் இணைப்புக் கோட்டின் சாய்வு «\dfrac{16-1}{4-1}=5». «2c=5» எனத் தீர்த்தால் «c=\dfrac{5}{2}». இது இடைவெளியின் உட்புள்ளி."),
     ("For «|x|» on «[-1,1]» the chord slope is zero, but slopes away from the corner are −1 and 1. The theorem does not apply because differentiability fails at the corner.",
      "«[-1,1]»-இல் «|x|» சார்பின் இணைப்புக் கோட்டுச் சாய்வு பூச்சியம். மூலையைத் தவிர சாய்வுகள் −1, 1. மூலையில் வகையிட இயலாததால் தேற்றம் பொருந்தாது."),
+    scene="meanValue",
 )
 
 SERIES = lesson(
@@ -46,6 +48,7 @@ SERIES = lesson(
      r"«\dfrac{x-\sin x}{x^3}»-இல் நேரியல் உறுப்புகள் நீங்குகின்றன. தொகுதியில் எஞ்சும் முப்படி உறுப்பு «\dfrac{x^3}{6}». எனவே பூச்சியத்தில் எல்லை «\dfrac{1}{6}»."),
     ("Check the form before differentiating. A product 0 × infinity or a difference infinity − infinity must be rearranged into a suitable quotient first.",
      "வகையிடுவதற்கு முன் வடிவத்தைச் சரிபார்க்கவும். 0 × முடிவிலி அல்லது முடிவிலி − முடிவிலி வடிவை முதலில் பொருத்தமான விகிதமாக மாற்றுக."),
+    scene="maclaurin",
 )
 
 EXTREMA = lesson(
@@ -62,6 +65,7 @@ EXTREMA = lesson(
     ("At zero, «x^3» is stationary yet strictly increasing; «f''(c)=0» alone is inconclusive. Always reduce common factors before declaring a vertical asymptote, and verify that constrained optima satisfy the domain limits.",
      "பூச்சியத்தில் «x^3» நிலைப் புள்ளியாக இருந்தாலும் தொடர்ந்து ஏறுகிறது; «f''(c)=0» மட்டும் முடிவு தராது. செங்குத்துத் தொலைத்தொடுகோடு கூறும் முன் பொதுக் காரணிகளைச் சுருக்கி, கட்டுப்பட்ட உகமத் தீர்வுகள் சார்பக வரம்புகளுக்குள் உள்ளதா எனச் சரிபார்க்கவும்."),
     scene="asymptote",
+    extra_scene="curveShape",
 )
 
 DIFFERENTIAL = lesson(
@@ -94,6 +98,7 @@ PARTIALS = lesson(
     (r"Do not apply Euler’s theorem directly to a non-homogeneous composite like «\sin^{-1}f» before rewriting it as «f=\sin u». Also verify «F_y\ne 0» before dividing in implicit differentiation.",
      r"சமபடித்தானதாக இல்லாத «\sin^{-1}f» போன்ற சேர்ப்புச் சார்புக்கு நேரடியாக ஆய்லர் தேற்றத்தைப் பயன்படுத்தாமல் முதலில் «f=\sin u» என மாற்றி எழுதுக. மறைமுக வகையீட்டில் வகுப்பதற்கு முன் «F_y\ne 0» என்பதைச் சரிபார்க்கவும்."),
     scene="slice",
+    extra_scene="spatialSurface",
 )
 
 LIMITS_2D = lesson(
@@ -108,6 +113,7 @@ LIMITS_2D = lesson(
      r"«h(x,y)=\dfrac{x^2y}{x^2+y^2}»-ன் தனிமதிப்பு ஆதியைத் தவிர «|y|»-ஐவிட அதிகமில்லை. எல்லை பூச்சியம். ஆதியில் பூச்சியத்தை ஒதுக்கினால் h அங்கே தொடர்ச்சியாகும்."),
     ("Agreement on two axes, or even on every straight line, cannot by itself prove a two-variable limit along all curved paths.",
      "இரு அச்சுகளிலும், எல்லா நேர்கோடுகளிலும்கூட, ஒரே விடை வருவது மட்டும் எல்லா வளைந்த பாதைகளுக்கும் இருமாறி எல்லையை நிறுவாது."),
+    scene="spatialLimits",
 )
 
 SIGNED = lesson(
@@ -140,6 +146,8 @@ METHODS = lesson(
      r"«n=4»-க்கு சைன் குறைப்புச் சூத்திரம் «I_4=\dfrac{3}{4}\cdot\dfrac{1}{2}\cdot\dfrac{\pi}{2}=\dfrac{3\pi}{16}»-ஐத் தரும். «\Gamma(1)=1»-லிருந்து «\Gamma(4)=3\cdot 2\cdot 1=6». «\int_1^\infty\dfrac{dx}{x^2}=1» ஒருங்குகிறது («p=2>1»), ஆனால் «\int_1^\infty\dfrac{dx}{x}» விரிகிறது («p=1»)."),
     ("At an interior singularity both one-sided improper integrals must converge separately. A symmetric cancellation can produce a principal value even where the integral diverges.",
      "இடைவெளிக்குள் முடிவிலாத் தொடர்ச்சியின்மை இருந்தால் இரு ஒருபக்கத் தொகைகளும் தனித்தனியே ஒருங்க வேண்டும். சமச்சீர் நீக்கம் ஒருங்காத தொகைக்கும் முதன்மை மதிப்பைத் தரலாம்."),
+    scene="improperPower",
+    extra_scene="gammaRecurrence",
 )
 
 VOLUME = lesson(
@@ -155,6 +163,8 @@ VOLUME = lesson(
      r"கிடைத் துண்டு எடுத்துக்காட்டு: «y\in[-2,2]»-இல் «x=y^2» (இடது) மற்றும் «x=4» (வலது) இடைப்பகுதியின் பரப்பு வர்க்கமூலம் பிரிக்காமலே «\int_{-2}^2(4-y^2)\,dy=\dfrac{32}{3}». «[0,1]»-இல் «y=1», «y=x» இடைப்பகுதியை x-அச்சைச் சுற்றிச் சுழற்றினால் துளை வில்லைக் கனஅளவு «\pi\int_0^1(1-x^2)\,dx=\dfrac{2\pi}{3}»."),
     ("The washer cross-section uses a difference of squares «R^2-r^2», never «(R-r)^2». If two curves cross inside «[a,b]», integrating «f-g» without splitting subtracts the second region instead of adding it.",
      "துளை வில்லையின் குறுக்குவெட்டுப் பரப்புக்கு வர்க்கங்களின் வித்தியாசம் «R^2-r^2» தேவை; «(R-r)^2» அன்று. «[a,b]»-க்குள் இரு வளைவரைகள் வெட்டினால் பிரிக்காமல் «f-g»-ஐத் தொகையிடுவது இரண்டாம் பகுதியைக் கூட்டாமல் கழித்துவிடும்."),
+    scene="spatialVolume",
+    extra_scene="horizontalSlices",
 )
 
 ODE = lesson(
@@ -170,6 +180,7 @@ ODE = lesson(
     (r"A quotient involving derivatives must be simplified with care. For an equation such as «\sin(y')=x», degree is undefined in its non-polynomial derivative form.",
      r"வகைக்கெழுக்களைக் கொண்ட விகிதத்தைக் கவனமாகச் சுருக்க வேண்டும். «\sin(y')=x» போன்ற, வகைக்கெழுவில் பல்லுறுப்புக்கோவை அல்லாத சமன்பாட்டுக்குப் படி வரையறுக்கப்படவில்லை."),
     scene="ode",
+    extra_scene="population",
 )
 
 ODE_METHODS = lesson(
