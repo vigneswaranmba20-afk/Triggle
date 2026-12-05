@@ -731,13 +731,50 @@
       "maximum": 10
     },
     "release": {
-      "status": "pending GitHub gates and production smoke",
+      "status": "deployed and verified",
       "candidate_site_revision": "2f2e83702959e5d8",
-      "earlier_publication_hold": "First candidate publication cancelled before deployment to restore the desktop search landmark"
+      "earlier_publication_hold": "First candidate publication cancelled before deployment to restore the desktop search landmark",
+      "main_quality_attempts": 2,
+      "first_main_failure": "Two Grade 10 assertions involving responsive formula focus attributes. Pinned Chromium reproductions and identical hosted rerun passed.",
+      "first_pull_request": "https://github.com/vigneswaranmba20-afk/Triggle/pull/573",
+      "held_publication_run": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47485981183",
+      "deployed_commit": "758f25e4b07887c540605b602f26a8ff059732ab",
+      "tested_pr_head": "47ceeafdf319210e78408b24e2edd64dc80e9d7e",
+      "pull_request": "https://github.com/vigneswaranmba20-afk/Triggle/pull/574",
+      "pr_quality": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47486531273",
+      "pr_cloudflare_preflight": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47486531266",
+      "main_quality": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47488455464",
+      "production_publication": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47492363792",
+      "previous_site_revision": "056a30beb56a662a",
+      "fresh_smoke": "PASS, both languages and 30 matching assets",
+      "warm_smoke": "PASS, older worker and cache replaced, search and directories usable offline"
     },
     "desktop_search_landmarks": {
       "first_candidate": "FAIL axe landmark-unique at 1280px",
       "corrected_candidate": "PASS in Grades 9 and 10 in EN and TA"
+    },
+    "chapter_hub_sweep": {
+      "distinct_chapter_hubs": 29,
+      "languages": 2,
+      "before_after_samples": 116,
+      "status": "PASS"
+    },
+    "responsive_matrix": {
+      "browsers": [
+        "Chromium",
+        "WebKit"
+      ],
+      "browser_width_language_combinations": 28,
+      "grade_directory_and_chapter_drawer_status": "PASS",
+      "axe": "PASS scoped chapter search at 390px in both languages and grades"
+    },
+    "tests": {
+      "curriculum_browser_scenarios_passed": 58,
+      "unit": "PASS",
+      "local_browser_scripts_passed": 84,
+      "cloudflare_preflight": "PASS",
+      "full_github_browser_shards_passed_before_merge": 4,
+      "full_github_browser_shards_passed_on_main": 4
     }
   }
 }

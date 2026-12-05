@@ -95,3 +95,5 @@ Each criterion scores 0 when the route is unusable, 1 when it works with observe
 | Chapter cards lead to available learning and report accurate counts | 1 | 2 |
 | Grade 12 and public-paper controls retain clear purposes | 2 | 2 |
 | **Total** | **6 / 10** | **10 / 10** |
+
+All 29 chapter hubs were also compared before and after in both languages. The responsive checks covered both browsers at all seven project widths. The extension shipped in `758f25e4b07887c540605b602f26a8ff059732ab`, then passed fresh and previously cached production browser checks. [Test evidence](ZENITH_V1_0_TEST_REPORT.md#minimalism-intelligence-extension) · [Production publication](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47492363792)
