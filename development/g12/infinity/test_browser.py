@@ -487,7 +487,7 @@ def check(url, screenshots, axe=None):
         }""")
         prose_question = rows().filter(has=page.locator(".option-content .prose")).first
         prose_question.locator("input").first.check()
-        prose_page.get_by_role("button", name="Check answer").click()
+        page.get_by_role("button", name="Check answer").click()
         expect(prose_question.locator(".is-correct .prose").first).to_have_css("color", "rgb(47, 99, 60)")
         expect(prose_question.locator(".is-incorrect .prose").first).to_have_css("color", "rgb(167, 70, 60)")
 
