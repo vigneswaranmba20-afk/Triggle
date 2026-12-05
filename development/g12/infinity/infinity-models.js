@@ -843,7 +843,31 @@ window.InfinityModels = (() => {
     }
   };
 
-  function graph(model) {
+  // Each handle changes a single independent parameter. The model still determines
+  // every point, curve and formula, including constrained tangent and inverse points.
+  const direct = {
+    shiftedRoots: [{point: ([k]) => [k-2,0], value: ([x]) => x+2}],
+    intersection: [{point: ([k]) => [2.75,k], value: ([,y]) => y}],
+    repeatedRoots: [{point: ([a]) => [a,0], value: ([x]) => x}],
+    inverse: [{point: ([x]) => [x,Math.asin(x)], value: ([x]) => x}],
+    circleTangent: [{
+      point: (_, model) => model.points[0],
+      value: ([x,y]) => x || y ? (Math.atan2(y,x)*180/pi+360)%360 : null
+    }],
+    projection: [{point: ([x]) => [x,2], value: ([x]) => x}],
+    secant: [{point: ([h]) => [1+h,(1+h)**2], value: ([x]) => x-1}],
+    curveShape: [{point: ([x]) => [x,x*x*x-3*x], value: ([x]) => x}],
+    slice: [{point: ([y]) => [1,y], value: ([,y]) => y}],
+    signedArea: [{point: ([b]) => [b,b], value: ([x]) => x}],
+    horizontalSlices: [{point: ([y]) => [4,y], value: ([,y]) => y}],
+    ode: [{point: ([c]) => [0,c], value: ([,y]) => y}],
+    densityInterval: [
+      {point: ([a]) => [a,0], value: ([x]) => x},
+      {point: ([,b]) => [b,.25], value: ([x]) => x}
+    ]
+  };
+
+  function graph(model, handles = []) {
     const svg = (tag, attrs) => {
       const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
       for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
@@ -900,7 +924,19 @@ window.InfinityModels = (() => {
       : svg('text',{x:326,y:height+39});
     horizontal.textContent=model.horizontalLabel ?? (model.table ? 'k' : 'x');
     canvas.append(vertical,horizontal);
-    return canvas;
+    if (!handles.length) return canvas;
+    const wrapper = document.createElement('div');
+    wrapper.className = 'nexus-graph-wrap nexus-infinity-wrap';
+    wrapper.append(canvas);
+    for (const [index,point] of handles.entries()) {
+      const [x,y] = xy(point);
+      const center = {cx:x+26,cy:y+22};
+      canvas.append(svg('circle',{...center,r:8,class:'nexus-param-ring'}));
+      const hit = window.TriggleNexus.dragHandle(index);
+      window.TriggleNexus.positionHandle(hit,center.cx,center.cy,340,height+52);
+      wrapper.append(hit);
+    }
+    return wrapper;
   }
 
   function table(rows, el, rowHeaders = false) {
@@ -939,6 +975,21 @@ window.InfinityModels = (() => {
     const shortcuts = el('div', '', 'study-scene-presets');
     const presetButtons = [];
     const observation = el('p', '', 'study-scene-observation');
+    const handles = direct[id];
+    let currentModel;
+    if (handles) window.TriggleNexus.bindParameterDrag(visual, event => {
+      const matrix = visual.querySelector('.infinity-graph')?.getScreenCTM();
+      if (!matrix) return null;
+      const {x,y} = new DOMPoint(event.clientX,event.clientY).matrixTransform(matrix.inverse());
+      const [minX,maxX,minY,maxY] = currentModel.bounds;
+      return [minX + (x-26)/292*(maxX-minX), maxY - (y-22)/292*(maxY-minY)];
+    }, (index, point) => {
+      const coordinate = handles[index].value(point);
+      const value = window.TriggleNexus.stepped(coordinate,scene.params[index]);
+      if (value === null || value === inputs[index].read()) return;
+      inputs[index].write(value);
+      draw();
+    });
     const inputs = scene.params.map(({label,min,max,step,initial,choices}, i) => {
       const current = valuesByScene.get(id)?.[i] ?? initial;
       if (choices) {
@@ -999,8 +1050,9 @@ window.InfinityModels = (() => {
     function draw() {
       const values = inputs.map(input => input.read());
       valuesByScene.set(id,values);
-      const model = scene.model(values);
-      visual.replaceChildren(...(model.bounds ? [graph(model)] : []), ...(model.secondGraph ? [graph(model.secondGraph)] : []));
+      const model = currentModel = scene.model(values);
+      visual.replaceChildren(...(model.bounds ? [graph(model, handles?.map(handle => handle.point(values,model)))] : []),
+        ...(model.secondGraph ? [graph(model.secondGraph)] : []));
       if (model.metrics) {
         readings.replaceChildren(...model.metrics.map(([en, ta, value, unit, tamilUnit = unit]) => {
           const row = el('div');
@@ -1021,7 +1073,10 @@ window.InfinityModels = (() => {
     study.append(actions);
     if (scene.presets) study.append(shortcuts, observation);
     study.append(reading);
-    workspace.append(bar, el('p',T(...scene.task), 'study-scene-task'), visual, study);
+    workspace.append(bar, el('p',T(...scene.task), 'study-scene-task'));
+    if (handles) workspace.append(el('p', T('Drag a marked point or use the controls below.',
+      'குறிக்கப்பட்ட புள்ளியை இழுக்கவும் அல்லது கீழுள்ள கட்டுப்பாடுகளைப் பயன்படுத்தவும்.'), 'study-scene-task'));
+    workspace.append(visual, study);
     container.append(workspace);
     if (scene.presets) window.TriggleOrigami.expandWorkspace(workspace, T('Explore cooling', 'குளிர்தலை ஆராய்க'), lang === 'ta');
     draw();

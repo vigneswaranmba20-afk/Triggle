@@ -50,7 +50,9 @@ def check_prism(page, ctx, url):
             assert panel.locator('[data-lesson]').count() == 4
             assert panel.locator('video').count() == 0
             expect(page.locator('.concept-brief')).to_be_visible()
-            expect(page.locator('.cx-svg')).to_be_visible()
+            expect(page.locator('.nexus-plane')).to_be_visible()
+            if route == 'complex-lab-1':
+                expect(page.locator('.nexus-card')).to_have_attribute('data-stage', 'construct')
             lab = page.locator('[data-prism-explore]')
             expect(lab).to_have_count(1)
             assert lab.evaluate("e => Boolean(e.compareDocumentPosition(document.querySelector('.concept-brief')) & Node.DOCUMENT_POSITION_FOLLOWING)")
@@ -158,6 +160,8 @@ def run(build, shots):
                 for i in range(9):
                     p.evaluate('(i) => location.hash = "complex-lab-" + i', i)
                     p.wait_for_function('(id) => document.querySelector("main").dataset.route === id', arg=f'complex-lab-{i}')
+                    if i == 1:
+                        p.locator('.nexus-legacy summary').tap()
                     p.locator('.cx-svg').wait_for()
                     assert p.locator('.breadcrumb').is_visible()
                     assert p.locator('.concept-brief').is_visible()
@@ -252,6 +256,8 @@ def run(build, shots):
                     if scene == 1:
                         lab = p.locator('[data-prism-explore]')
                         expect(lab).to_have_attribute('data-nexus-mode', 'plot')
+                        expect(lab.locator('.nexus-card')).to_have_attribute('data-stage', 'construct')
+                        lab.locator('.nexus-legacy summary').tap()
                         expect(lab.locator('.cx-controls input')).to_have_count(2)
                         lab.locator('[data-mode="rotate"]').tap()
                         expect(lab.locator('.cx-controls input')).to_have_count(2)

@@ -427,6 +427,10 @@ function buildStudentRelease(out, {androidRelease} = {}) {
     // prepared records below in place of batches that only register questions.
     if (effect?.writesRecords && !/^data\/class-(?:9|10|11|12)\.js$/.test(file) &&
         effect.exports.every(key => !consumers.includes(key))) return;
+    if (file === 'assets/nexus-plane.js' || file === 'assets/nexus-activities.js') {
+      for (const chapter of ['g9-ch5','g9-ch6','g10-ch4','g10-ch5']) parts.get(chapter).push(slot+':function(){\n'+js.get(file)+'\n}');
+      return;
+    }
     if (file === 'assets/diagramguard-coordinate-plot.js') {
       for (const chapter of ['g9-ch4','g9-ch5','g9-ch6','g9-ch8','g10-ch3','g10-ch5']) parts.get(chapter).push(slot+':function(){\n'+js.get(file)+'\n}');
       return;

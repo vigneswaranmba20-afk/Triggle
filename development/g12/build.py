@@ -58,7 +58,8 @@ def build(out, *, infinity_review=False):
         shutil.copyfile(assets/'vendor/katex'/name,out/'vendor/katex'/name)
     for p in (assets/'vendor/katex/fonts').glob('*.woff2'):
         shutil.copyfile(p,out/'vendor/katex/fonts'/p.name)
-    for name in ['matrix-core.js','matrix-concepts.js','matrix-concepts.css']:
+    for name in ['matrix-core.js','matrix-concepts.js','matrix-concepts.css',
+                 'nexus-plane.js','nexus-activities.js','nexus-plane.css']:
         shutil.copyfile(assets/name,out/name)
     for size in [192,512]:
         shutil.copyfile(site/f'icons/icon-{size}-v2.png',out/f'icon-{size}.png')
