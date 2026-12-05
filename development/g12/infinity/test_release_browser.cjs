@@ -124,6 +124,21 @@ async function check(base, engine) {
         assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), index + ' at 200% text');
         await page.evaluate(() => { document.documentElement.style.removeProperty('font-size'); });
       }
+      await go('lab-0');
+      await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
+      await page.evaluate(() => document.fonts.ready);
+      const workshopLink = page.getByRole('link', {name: language === 'ta' ?
+        /ஊடாடும் பயிற்சிக்கூடத்தில்/ : /Open in interactive workshop/i});
+      await workshopLink.waitFor();
+      assert(await workshopLink.evaluate(link => {
+        const {clientWidth, scrollWidth} = document.documentElement;
+        return scrollWidth <= clientWidth + 1 && link.scrollWidth <= link.clientWidth + 1;
+      }), language + ' enlarged workshop navigation must fit at 320 CSS px');
+      await workshopLink.focus();
+      const workshopRoute = await workshopLink.getAttribute('href');
+      await workshopLink.press('Enter');
+      await page.waitForFunction(route => location.hash === route, workshopRoute);
+      await page.evaluate(() => { document.documentElement.style.removeProperty('font-size'); });
       await page.setViewportSize({width: 390, height: 844});
 
       const textbook = await page.evaluate(() => fetch('questions.json').then(response => response.json()));

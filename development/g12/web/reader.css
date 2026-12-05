@@ -218,7 +218,7 @@ main[data-route^="workshop/"] > .workshop-title{font-size:clamp(1.02rem,3.6vw,1.
 .link,button{font:inherit;font-weight:650;text-decoration:none;background:var(--surface-content);border:1px solid var(--bond-border);border-radius:10px;min-height:44px;padding:.52rem .82rem;display:inline-flex;align-items:center;justify-content:center}
 .link:hover,button:hover{background:var(--bond-tint);color:var(--text-navigation);border-color:var(--text-navigation)}
 .link:active,button:active{background:var(--bond-selection)}
-.link.workshop-cta{width:100%;justify-content:center;margin:.5rem 0 .25rem;background:var(--bond-selection);border-color:#DEC8C3;color:var(--text-navigation);font-weight:740}
+.link.workshop-cta{width:100%;justify-content:center;margin:.5rem 0 .25rem;background:var(--bond-selection);border-color:#DEC8C3;color:var(--text-navigation);font-weight:740;text-align:center;overflow-wrap:anywhere}
 .link.workshop-cta:hover{background:var(--bond-tint);border-color:var(--text-navigation);color:var(--text-navigation)}
 .link:focus-visible,.hub-tile:focus-visible,.concept-index-card:focus-visible,.home-icon:focus-visible,.formula:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--text-navigation);outline-offset:2px}
 .nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.45rem;margin:.6rem 0}

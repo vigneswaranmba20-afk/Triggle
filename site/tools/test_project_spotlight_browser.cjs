@@ -46,6 +46,12 @@ async function run() {
       assert.deepEqual(await page.locator('#discoveryView').evaluate(order), sections);
       assert.equal(await page.locator(showcase).count(), 0);
       assert.equal(requests.some(url => media.test(url) || /video-showcase|video-posters/.test(url)), false);
+      const videoLink = page.locator('#discoveryView .home-footer-links a[href^="./video-lessons/"]');
+      await videoLink.click();
+      await page.locator('#vlHeading').waitFor();
+      assert.equal(await page.locator('html').getAttribute('lang'), lang);
+      await page.goBack();
+      await page.locator('body:not(.ver-starting)').waitFor();
       const links = page.locator('.home-exam-entry');
       assert.equal(await links.count(), 2);
       await links.last().click();

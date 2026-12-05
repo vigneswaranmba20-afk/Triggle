@@ -1,0 +1,21 @@
+# Existing intelligence and ownership
+
+| Capability | Existing entry point and scope | Evidence and limitations |
+| --- | --- | --- |
+| AF-01 | `node site/tools/audit_af01.cjs --json --check` | Grade 9–10 static math, structure and chapter cards. JSON totals and historical inventory. KaTeX font warnings travel on stderr. Heuristic scores do not establish curriculum accuracy. |
+| Hint Intelligence | `node site/tools/audit_hint_intelligence.cjs --out PATH` | Grade 9–10 prepared textbook runtime in both languages. 1,618 hint records, using current resolver. Automated classifications and relevance proxies. |
+| DiagramGuard | `node site/tools/audit_diagramguard_{assets,concepts,exercises}.cjs` | Legacy SVGs, Grade 9–10 concept and question states. Playwright JSON. Asset overlap and label heuristics require review. The shard includes the separate `test_diagramguard_browser.cjs` assertions. |
+| AEGIS | `python3 site/tools/aegis/verify_math.py`, `node site/tools/aegis/check_tamil.cjs`, `node site/tools/aegis/build_ledger.cjs --check` | Source exceptions, focused independent mathematics, Tamil controls and reader records. The Tamil fixture control set is separate from editorial sign-off. Existing reader/figure scripts supply browser evidence. |
+| EUCLID | `development/g12/test_euclid_typography.py`, `development/g12/test_accessibility.py` and existing Grade 9–10 KaTeX/typography shards | Grade 12 renderer probes and Grade 9–10 notation checks. Audit math rendering at actual viewport and text size. |
+| CHROMA | `node site/tools/test_chroma_browser.cjs` | Theme and semantic color browser contracts. Included in the browser plan. Palette directions in `docs/PROJECT_CHROMA.md`. |
+| Student usability | `node site/tools/audit_g9_usability.cjs` | Grade 9 Chapters 1–2 student workflows, English and Tamil Chromium. Outputs `audit-output/g9`. Optional axe integration. Sentinel adds cross-grade navigation evidence using Playwright and the same public routes. |
+| ZENITH and INFINITY | `python3 development/g12/infinity/test_content.py`; `node development/g12/infinity/test_{models,spatial}.cjs`; `node development/g12/infinity/test_release_browser.cjs URL` | Bilingual Grade 12 original reader, labs and assessment. Smart CI executes Chromium and WebKit. Grade 9–10 concept quick checks use their existing reader. |
+| Exam Intelligence / ExamGuard | `node site/tools/test_exam_papers.cjs`; `docs/exam-intelligence/v3-1/test_v31_regression.py`; existing exam browser suites | Manifest, review/clearance, browser filters and math-only downloads. Manual permissions and solution sign-off remain governed by the source ledger. Historical exam algorithms under `docs/exam-intelligence/` remain evidence. |
+| TRACE Audit Accelerator | `npm run test:trace`, `npm run trace:reconcile` | Offline source and content evidence. This mission reads existing records and the video catalog. |
+| ORIGAMI | `docs/origami`, `site/tools/test_curriculum_ui.cjs`, Grade 12 release test and Cloudflare mobile suite | Seven surfaces and the updated Grade 9–10 chapter pattern. The latest patch PR and verified release are the design baseline. |
+| SpeedGuard | `node site/tools/test_speedguard.cjs` and `--browser` | Build and browser budgets in risk-tiered CI. Preserve published thresholds. |
+| Launchpad | `node site/tools/build_curriculum_sync.cjs --verify STAGED_SITE` | Manifest/cache integrity. Native allowlist remains independently configured in `site/assets/android-release-policy.js`. |
+| Smart CI / Browser Shards | `node site/tools/ci/risk-policy.cjs --self-test`, `node site/tools/run_browser_shard.cjs --plan-only` | `.github/workflows/smart-ci.yml` selects actual jobs. Full shards and security were green on the ORIGAMI merge. The branch rules require the `Triggle quality gate` check. |
+| Project Status | `node site/tools/test_project_status.cjs` | Validates exact source projections and requires valid provenance independently. The legacy `status:check` compares commit metadata byte for byte and reports staleness after a squash merge even with identical projection. |
+
+The report records current tool and input identity per receipt. See the coverage record for executed checks, inherited evidence, and gaps. [ORIGAMI merge checks](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47534492280)
