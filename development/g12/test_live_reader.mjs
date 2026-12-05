@@ -49,6 +49,10 @@ export async function checkPublicEntry(page, origin, lang) {
   const rows = await questions.json();
   assert(rows.some(q => q.id === 'g12-ch1-ex1.1-q1-i'));
   await page.locator('a[href="#chapter-1"]').click();
+  const chapter = page.locator('main[data-route="chapter-1"]');
+  const concepts = chapter.locator('a[href="#concepts-1"]');
+  await concepts.or(chapter.locator('a[href="#workshop"]')).first().waitFor();
+  if (await concepts.count()) await concepts.click();
   await page.locator('a[href="#workshop"]').click();
   await page.locator('main[data-route="workshop"]').waitFor();
   await page.goto(base + '?lang=' + lang + '#g12-ch1-ex1.1-q1-i');

@@ -71,7 +71,7 @@ async function main(){
    await go(2);await go(3);await p.goBack();assert.equal(await lab.locator('[data-index-view]').isVisible(),true,'Browser Back returns to the simple concept index');await lab.locator('[data-scene="2"]').click();assert.match(await lab.locator('.mc-scene-heading').innerText(),/Which action must Undo reverse first\?/,'Index reopens the correct mathematical question');
    await lab.locator('[data-index-toggle]').click();
    assert(await lab.locator('[data-index-view]').isVisible());
-   await p.locator('a[href="#labs"]').click();await p.locator('a[href="#chapter-1"].back').click();
+   await p.locator('a[href="#labs"]').click();await p.locator('.breadcrumb a[href="#chapter-1"]').click();
    await p.locator('a[href="#ex-1.8"]').waitFor();assert.equal(await p.locator('a[href^="#ex-1."]').count(),8);assert.equal(await p.locator('a[href^="#ex-2."]').count(),0);
    await p.locator('a[href="#ex-1.1"]').click();await p.locator('a[href="#g12-ch1-ex1.1-q1-i"]').click();
    await p.locator('.answer').waitFor();assert(await p.locator('.answer').isVisible());await p.locator('#language').click();

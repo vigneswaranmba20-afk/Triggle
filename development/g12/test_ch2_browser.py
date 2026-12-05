@@ -75,7 +75,9 @@ def run(build, shots):
 
                 p.evaluate('() => location.hash = "complex-labs"')
                 p.wait_for_function('() => document.querySelector("main").dataset.route === "complex-labs"')
-                assert p.locator('.concept-index-card').count() == 9
+                infinity = p.evaluate('window.InfinityContent?.lessons.filter(lesson => lesson.chapter === 2) ?? []')
+                expected = [f'#complex-lab-{i}' for i in range(9)] + ['#concept/' + lesson['id'] for lesson in infinity]
+                assert p.locator('.concept-index-card').evaluate_all('cards => cards.map(card => card.hash)') == expected
                 check_layout(p)
 
                 for i in range(9):

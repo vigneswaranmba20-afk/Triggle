@@ -4,12 +4,18 @@ const assert = require('node:assert/strict');
 const {chromium, webkit} = require('playwright');
 
 async function checkConceptCardWidth(page, route) {
-  const narrowCards = await page.locator('.concept-index-card').evaluateAll(cards => cards.filter(card => {
-    const {paddingLeft, paddingRight} = getComputedStyle(card);
-    const available = card.clientWidth - parseFloat(paddingLeft) - parseFloat(paddingRight);
-    return card.firstElementChild.getBoundingClientRect().width < available - 1;
+  const clippedCards = await page.locator('.concept-index-card').evaluateAll(cards => cards.filter(card => {
+    const copy = card.querySelector('.concept-copy');
+    const number = card.querySelector('.concept-num');
+    const arrow = card.querySelector('.concept-chev');
+    const cardBox = card.getBoundingClientRect();
+    const copyBox = copy.getBoundingClientRect();
+    return copyBox.width < card.clientWidth * .48 || copy.scrollWidth > copy.clientWidth + 1 ||
+      copyBox.left < number.getBoundingClientRect().right ||
+      copyBox.right > arrow.getBoundingClientRect().left ||
+      arrow.getBoundingClientRect().right > cardBox.right;
   }).map(card => card.hash));
-  assert.deepEqual(narrowCards, [], route + ' should give concept text the full card width');
+  assert.deepEqual(clippedCards, [], route + ' concept text must fit between number and chevron');
 }
 
 async function check(base, engine) {
@@ -106,31 +112,32 @@ async function check(base, engine) {
 
         await go(practiceRoute);
         const items = data.items.filter(item => item.concept === entry.id);
-        const verified = await page.evaluate(({items, correct, next}) => {
+        const verified = await page.evaluate(({items, correct}) => {
           const root = document.querySelector('main');
           root.querySelector('form button[type="submit"]').click();
+          const questions = [...root.querySelectorAll('.practice-questions [data-question-id]')];
           const reached = [];
-          for (const [index, item] of items.entries()) {
-            const choices = [...root.querySelectorAll('input[type="radio"]')];
-            if (choices.map(input => input.value).join('|') !== item.options.map(choice => choice.id).join('|')) {
-              throw Error('Unexpected choices for ' + item.id);
+          for (const item of items) {
+            const question = questions.find(node => node.dataset.questionId === item.id);
+            const choices = [...question.querySelectorAll('input[type="radio"]')];
+            if (choices.map(input => input.value).join('|') !== item.options.map(choice => choice.id).join('|') ||
+                choices.some(choice => choice.name !== 'choice-' + item.id)) {
+              throw Error('Unexpected choices or radio group for ' + item.id);
             }
             choices.find(input => input.value === item.correct).click();
-            root.querySelector('form button[type="submit"]').click();
-            const result = root.querySelector('.infinity-result');
-            if (result?.firstElementChild.textContent !== correct ||
-                !result.querySelector('details').lastElementChild.textContent.trim() ||
-                root.querySelector('.katex-error')) {
-              throw Error('Incorrect feedback or missing reasoning for ' + item.id);
-            }
-            reached.push(item.id);
-            if (index + 1 < items.length) {
-              [...root.querySelectorAll('button')].find(button => button.textContent === next).click();
-            }
+            question.querySelector('button').click();
+            const result = question.querySelector('.infinity-result');
+            const worked = result.querySelector('details');
+            worked.open = true;
+            reached.push({id: item.id, choice: question.querySelector('.is-correct .option-state').textContent});
           }
-          return reached;
-        }, {items, correct: language === 'en' ? 'Correct' : 'சரி', next: language === 'en' ? 'Next →' : 'அடுத்தது →'});
-        for (const id of verified) {
+          return {reached, correct};
+        }, {items, correct: language === 'en' ? 'Correct' : 'சரி'});
+        await page.waitForFunction(() => [...document.querySelectorAll('.infinity-result details[open]')]
+          .every(details => details.children.length > 1 && details.lastElementChild.textContent.trim()));
+        assert.equal(await page.locator('.katex-error').count(), 0, practiceRoute);
+        assert(verified.reached.every(entry => entry.choice === '✓' + verified.correct), practiceRoute);
+        for (const {id} of verified.reached) {
           assert(!checked.has(id), id);
           checked.add(id);
         }
@@ -138,16 +145,47 @@ async function check(base, engine) {
       assert.equal(scenes, 18);
       assert.equal(data.items.length, 143);
       assert.equal(checked.size, 143);
+      const textbook = await page.evaluate(() => fetch('questions.json').then(response => response.json()));
       const heldLinks = new Set();
+      const heldIds = new Set(data.textbookHolds);
       for (let chapter = 1; chapter <= 12; chapter++) {
-        await go('practice/' + chapter);
+        const practiceRoute = 'practice/' + chapter;
+        await go(practiceRoute);
         const links = await page.locator('main details .infinity-review-list a').evaluateAll(nodes => nodes.map(node => node.hash.slice(1)));
         for (const id of links) heldLinks.add(id);
+        assert.equal(await page.locator('form select').nth(1).inputValue(), 'all', practiceRoute);
+        const expected = [
+          ...data.items.filter(item => item.chapter === chapter).map(item =>
+            [item.id, item.options.map(option => option.id)]),
+          ...textbook.filter(item => item.chapter === chapter && item.options && !heldIds.has(item.id)).map(item =>
+            [item.id, item.options.map((_, index) => item.id + '-source-' + (index + 1))])
+        ];
+        await page.locator('form button[type="submit"]').click();
+        const rows = page.locator('.practice-questions .practice-question');
+        assert.equal(await rows.count(), expected.length, practiceRoute);
+        assert.deepEqual(await rows.evaluateAll(nodes => nodes.map(node => [
+          node.dataset.questionId, [...node.querySelectorAll('input')].map(input => input.value)
+        ])), expected, practiceRoute);
+        assert(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1), practiceRoute);
+        if (chapter === 1) {
+          await page.evaluate(() => localStorage.removeItem('g12-infinity-practice-v1:1'));
+          await page.reload();
+          await page.locator('form select').first().selectOption('exam');
+          await page.locator('form select').nth(1).selectOption('5');
+          await page.locator('form button[type="submit"]').click();
+          assert.equal(await rows.count(), 5);
+          for (const row of (await rows.all()).slice(0, 2)) await row.locator('input').first().check();
+          assert.equal(await rows.locator('input:checked').count(), 2, 'Each question has an independent radio group');
+          assert.equal(await page.locator('.practice-hint,.infinity-result,.option-state').count(), 0, 'Exam has no feedback before Finish');
+          await page.locator('.practice-progress button').click();
+          await page.locator('.infinity-summary').waitFor();
+          assert.equal(await page.locator('.infinity-summary details').count(), 5, 'Report includes unanswered questions');
+        }
       }
       assert.equal(data.textbookHolds.length, 30);
       assert.deepEqual(heldLinks, new Set(data.textbookHolds));
       assert.deepEqual(errors, []);
-      console.log(`PASS ${engine.name()} ${language} · ${base.origin} · 12 chapter concept indexes, 53 concept routes, 18 scenes, 143 MCQ answers and 30 held links`);
+      console.log(`PASS ${engine.name()} ${language} · ${base.origin} · 12 chapter concept indexes, 53 concept routes, 18 scenes, 143 MCQ answers, 12 full chapter banks, Exam and 30 held links`);
       await page.close();
     }
   } finally {

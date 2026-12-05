@@ -365,3 +365,41 @@ body:lang(ta) .grid .link{font-size:.84rem}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
 }
+
+.concept-heading-controls {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:.3rem .65rem;
+  margin-block:.25rem .6rem;
+}
+.concept-heading-controls .link {min-height:44px}
+.concept-heading .concept-counter {white-space:normal}
+.nav.concept-nav {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:stretch;
+  gap:.55rem;
+}
+.concept-nav > .link {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:48px;
+  min-width:0;
+  text-align:center;
+  white-space:normal;
+  overflow-wrap:anywhere;
+}
+.concept-nav > .next {margin-inline-start:0}
+.concept-nav > button:disabled {color:var(--text-secondary);background:var(--bond-tint);border-color:var(--bond-border);cursor:default}
+.workshop-journey :is(.sp2-detail-navigation,.mc-navigation,.mc-scene-kicker) {display:none}
+.formula.formula-scroll, .infinity-panel .formula-inline.formula-scroll {
+  max-width:100%;
+  padding-block:.28em;
+  overflow-x:auto;
+  overscroll-behavior-x:contain;
+}
+.infinity-panel .formula-inline.formula-scroll {display:inline-block;vertical-align:middle}
+.formula-inline:focus-visible {outline:3px solid var(--text-navigation);outline-offset:2px}

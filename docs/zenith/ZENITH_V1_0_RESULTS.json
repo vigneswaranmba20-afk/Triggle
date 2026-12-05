@@ -1,0 +1,612 @@
+{
+  "project": "ZENITH V1.0",
+  "product": "Samacheer Maths",
+  "organization": "VER labs",
+  "starting_commit": "cd23a74d7d7e40d35ba560238baa103324da6756",
+  "starting_worktree": "clean",
+  "branch": "codex/project-zenith-v1",
+  "release_configuration": {
+    "G12_ACCESS_MODE": "PUBLIC",
+    "G12_INFINITY_RELEASE": "RELEASED"
+  },
+  "checkpoints_executed": 30,
+  "checkpoints": [
+    {
+      "id": "ZEN-01",
+      "topic": "Continuous practice",
+      "grades": [
+        12
+      ],
+      "route": "All 12 chapter banks and 53 concept banks",
+      "observed": "Starting practice rendered four options for a single question. Chapter practice defaulted to 10.",
+      "expected": "Show every eligible question on a single page by default. Keep optional lengths 5, 10 and 15.",
+      "root_cause": "Infinity rendered only the saved cursor and capped sessions in infinity.js.",
+      "severity": "HIGH",
+      "before": "before-practice-en-390.png",
+      "after": "after-practice-en-390.png",
+      "test": "Full bank ID and option-order reconciliation, plus 5, 10 and 15-question sessions.",
+      "status": "FIXED",
+      "defect": "D1"
+    },
+    {
+      "id": "ZEN-02",
+      "topic": "Incorrect-answer style",
+      "grades": [
+        12
+      ],
+      "route": "Chapter 7 secant-to-tangent practice and Learn banks",
+      "observed": "The selected distractor kept the generic selected style and the feedback box used the same border for either outcome.",
+      "expected": "Show a red border, tinted surface, cross and label on the selected wrong answer.",
+      "root_cause": "questionView and feedback in infinity.js and generic borders in infinity.css.",
+      "severity": "HIGH",
+      "before": "before-practice-en-390.png",
+      "after": "after-practice-en-390.png",
+      "test": "One red distractor, two marked options total, exact red background and bilingual label.",
+      "status": "FIXED",
+      "defect": "D2"
+    },
+    {
+      "id": "ZEN-03",
+      "topic": "Correct-answer style",
+      "grades": [
+        12
+      ],
+      "route": "Chapter 7 secant-to-tangent practice and Learn banks",
+      "observed": "The correct option was not marked inside its original option row.",
+      "expected": "Show the correct option in green with a check and label, including after a wrong answer.",
+      "root_cause": "Outcome rendered outside options in infinity.js and infinity.css.",
+      "severity": "HIGH",
+      "before": "before-practice-en-390.png",
+      "after": "after-practice-ta-390.png",
+      "test": "One green option, exact green background, labels verified in EN and TA.",
+      "status": "FIXED",
+      "defect": "D2"
+    },
+    {
+      "id": "ZEN-04",
+      "topic": "MCQ Practice chapter card",
+      "grades": [
+        12
+      ],
+      "route": "Grade 12 #chapter-1 through #chapter-12",
+      "observed": "MCQ Practice was a small standalone link below the Concepts cards.",
+      "expected": "Give both study paths matched iconic cards above Exercises.",
+      "root_cause": "chapterLinks in infinity.js inserted separate navigation and styling.",
+      "severity": "MEDIUM",
+      "before": "before-hub-en-390.png",
+      "after": "after-hub-en-390.png",
+      "test": "Bounds, counts, above-Exercises order and clickable route for all 12 chapters.",
+      "status": "FIXED",
+      "defect": "D3"
+    },
+    {
+      "id": "ZEN-05",
+      "topic": "Study-path colour",
+      "grades": [
+        12
+      ],
+      "route": "Grade 12 #chapter-1 through #chapter-12",
+      "observed": "Study paths lacked equivalent surfaces and icon treatments.",
+      "expected": "Use a quiet sage book card and lavender checklist card with clear text.",
+      "root_cause": "Separate chapter card/button markup in infinity.js and infinity.css.",
+      "severity": "MEDIUM",
+      "before": "before-hub-ta-390.png",
+      "after": "after-hub-ta-390.png",
+      "test": "Card geometry and axe checks at 390px, both languages.",
+      "status": "FIXED",
+      "defect": "D3"
+    },
+    {
+      "id": "ZEN-06",
+      "topic": "Previous and Next alignment",
+      "grades": [
+        12
+      ],
+      "route": "All 53 Grade 12 concepts and 9 workshop scenes",
+      "observed": "Infinity rendered an extra All concepts control in its wrapping footer, while the labs and workshop each used their own rules.",
+      "expected": "Keep Previous and Next in two stable columns with matching targets.",
+      "root_cause": "Separate footer markup in infinity.js and reader.js and shared flex wrapping in reader.css.",
+      "severity": "MEDIUM",
+      "before": "before-lesson-ta-390.png",
+      "after": "after-lesson-ta-390.png",
+      "test": "Coordinate comparisons and ≥48px controls across the concept routes.",
+      "status": "FIXED",
+      "defect": "D4"
+    },
+    {
+      "id": "ZEN-07",
+      "topic": "Top All Concepts action",
+      "grades": [
+        12
+      ],
+      "route": "Grade 12 labs, workshop and Infinity lessons",
+      "observed": "Infinity placed All concepts in the footer and older lessons relied on breadcrumbs or workshop-only controls.",
+      "expected": "Place one clearly named concept-index action beside the position above the title.",
+      "root_cause": "Independent entry headers in reader.js, infinity.js and the workshop mount.",
+      "severity": "MEDIUM",
+      "before": "before-legacy-en-390.png",
+      "after": "after-legacy-en-390.png",
+      "test": "Top return action, correct hash and position verified in browser journeys.",
+      "status": "FIXED",
+      "defect": "D4"
+    },
+    {
+      "id": "ZEN-08",
+      "topic": "Formula height and overflow",
+      "grades": [
+        12
+      ],
+      "route": "Grade 12 practice, concepts and exercises 1.6, 2.9 and related routes",
+      "observed": "The Infinity overflow handler treated any vertical overflow as a scrollable equation. Narrow mathematical rows needed separate width and height checks.",
+      "expected": "Render complete glyphs and make only genuinely wide expressions horizontally focusable.",
+      "root_cause": "Vertical and horizontal dimensions were conflated in infinity.js. Formula layout is shared in reader.js and reader.css.",
+      "severity": "MEDIUM",
+      "before": "before-formula-en-390.png",
+      "after": "after-formula-en-390.png",
+      "test": "Rendered KaTeX, document width, formula dimensions, 200% text and tall-complex-expression checks.",
+      "status": "FIXED",
+      "defect": "D5"
+    },
+    {
+      "id": "ZEN-09",
+      "topic": "Legacy and Infinity order",
+      "grades": [
+        12
+      ],
+      "route": "Chapters 1–2, #labs, #complex-labs, #workshop",
+      "observed": "The last legacy lesson could return to its own index or open the symbol guide. Infinity Previous/Next traversed new lessons only.",
+      "expected": "Use the chapter index order and preserve direct links and workshop alternatives.",
+      "root_cause": "Lists and route construction were duplicated in reader.js and infinity.js.",
+      "severity": "MEDIUM",
+      "before": "before-index-en-390.png",
+      "after": "after-index-en-390.png",
+      "test": "All 53 chapter neighbors checked. Chapter 1 legacy-to-Infinity Back/Forward and workshop boundaries exercised.",
+      "status": "FIXED",
+      "defect": "D4"
+    },
+    {
+      "id": "ZEN-10",
+      "topic": "Finish Practice",
+      "grades": [
+        12
+      ],
+      "route": "All Grade 12 practice banks",
+      "observed": "Finish session hid the actual submission button in a disclosure.",
+      "expected": "Show Finish Practice by progress and at the end, with score and retry after submission.",
+      "root_cause": "questionView nested Submit answers under details in infinity.js.",
+      "severity": "MEDIUM",
+      "before": "before-practice-en-390.png",
+      "after": "after-results-en-390.png",
+      "test": "Learn and Exam results, incorrect and unanswered totals, retry membership and accessible target.",
+      "status": "FIXED",
+      "defect": "D6"
+    },
+    {
+      "id": "ZEN-11",
+      "topic": "Numbered concept index",
+      "grades": [
+        12
+      ],
+      "route": "All 12 concept indexes and the Chapter 1 and 2 aliases",
+      "observed": "Infinity cards omitted chapter-order numbers. Legacy indexes used a mix of padded numbers and textbook sections.",
+      "expected": "Use a consistent numeric marker, title and optional textbook locator.",
+      "root_cause": "Index rows rendered independently in infinity.js and reader.js.",
+      "severity": "MEDIUM",
+      "before": "before-index-ta-390.png",
+      "after": "after-index-ta-390.png",
+      "test": "Sequence, card copy and chevron bounds at 320px and 200% text.",
+      "status": "FIXED",
+      "defect": "D7"
+    },
+    {
+      "id": "ZEN-12",
+      "topic": "Action wording",
+      "grades": [
+        12
+      ],
+      "route": "Grade 12 Infinity lessons, legacy routes and practice",
+      "observed": "Try it did not identify practice, and the difference between Finish session and Submit answers was implicit.",
+      "expected": "Name the destination or effect of each action.",
+      "root_cause": "Lesson actions and practice strings in infinity.js.",
+      "severity": "LOW",
+      "before": "before-lesson-en-390.png",
+      "after": "after-settings-en-390.png",
+      "test": "Bilingual accessible names and links exercised in lesson and practice tests.",
+      "status": "FIXED",
+      "defect": "D8"
+    },
+    {
+      "id": "ZEN-13",
+      "topic": "Scroll, focus and DOM continuity",
+      "grades": [
+        12
+      ],
+      "route": "Grade 12 practice, Chapters 1 and 7",
+      "observed": "Checking an answer replaced main content and focused the result, removing the earlier element and closing disclosures.",
+      "expected": "Update the current question while keeping focus, position, other answer groups and expanded reasoning.",
+      "root_cause": "Check called setAndRefresh in infinity.js, which rebuilt the entire reader.",
+      "severity": "HIGH",
+      "before": "before-practice-en-390.png",
+      "after": "after-practice-en-390.png",
+      "test": "Same list DOM node and focused button, scroll delta ≤2px, prior reasoning kept open.",
+      "status": "FIXED",
+      "defect": "D9"
+    },
+    {
+      "id": "ZEN-14",
+      "topic": "English and Tamil wrapping",
+      "grades": [
+        9,
+        10,
+        12
+      ],
+      "route": "Grades 9–10 reference paths and Grade 12 hubs, index, navigation and practice",
+      "observed": "The different footer implementations could wrap long Tamil labels into a new row. The original two-path hub used dissimilar controls.",
+      "expected": "Keep readable wrapping and stable alignment in both languages.",
+      "root_cause": "Wrapping flex footers and unrelated hub layouts in reader.css and infinity.css.",
+      "severity": "MEDIUM",
+      "before": "before-lesson-ta-390.png",
+      "after": "after-lesson-ta-390.png",
+      "test": "Bilingual viewport matrix, 200% cards and reader, Grade 9 and 10 reference navigation.",
+      "status": "FIXED",
+      "defect": "D4"
+    },
+    {
+      "id": "ZEN-15",
+      "topic": "Home and breadcrumbs",
+      "grades": [
+        9,
+        10,
+        12
+      ],
+      "route": "Grade 12 home, hubs, concept indexes, exercises, and Grade 9–10 home",
+      "observed": "The Grade 12 wordmark returned to the chapter index but had no distinct accessible destination name. Concept breadcrumbs pointed to different indexes.",
+      "expected": "Name the site home and Class 12 chapter directory clearly. Keep a consistent chapter breadcrumb.",
+      "root_cause": "Generic brand accessible name and separately constructed breadcrumbs in reader.js.",
+      "severity": "LOW",
+      "before": "before-legacy-en-390.png",
+      "after": "after-legacy-en-390.png",
+      "test": "Accessible names, chapter return, home deep link and cross-surface navigation.",
+      "status": "FIXED",
+      "defect": "D10"
+    },
+    {
+      "id": "ZEN-16",
+      "topic": "Chapter icons",
+      "grades": [
+        9,
+        10,
+        12
+      ],
+      "route": "Grades 9–10 Chapter 1 references and 12 Grade 12 chapter hubs",
+      "observed": "Existing chapter marks were visible. Chapter 1 and 2 symbols matched their subjects. Generic equation marks were consistently used for the remaining chapter headings.",
+      "expected": "Keep consistent chapter branding and distinguish the two study actions with meaningful icons.",
+      "root_cause": "Shared reader hubTile and SVG icon conventions. No separate chapter-icon defect reproduced.",
+      "severity": "NONE",
+      "before": "before-hub-en-390.png",
+      "after": "after-hub-en-390.png",
+      "test": "Chapter icons, labels and action symbols reviewed in rendered browser.",
+      "status": "PASS",
+      "defect": null
+    },
+    {
+      "id": "ZEN-17",
+      "topic": "Typography and heading hierarchy",
+      "grades": [
+        12
+      ],
+      "route": "Grade 12 concept detail, index, workshop and practice",
+      "observed": "Workshop title and lesson title competed at different levels. The concept index and point in the journey were not consistently presented.",
+      "expected": "Use one main title and a secondary position and metadata hierarchy.",
+      "root_cause": "Workshop heading and reader title were independent in reader.js and reader.css.",
+      "severity": "MEDIUM",
+      "before": "before-workshop-en-390.png",
+      "after": "after-workshop-en-390.png",
+      "test": "One main H1 per route and bilingual workshop layout checked.",
+      "status": "FIXED",
+      "defect": "D7"
+    },
+    {
+      "id": "ZEN-18",
+      "topic": "Vertical space",
+      "grades": [
+        12
+      ],
+      "route": "All Grade 12 practice setup routes",
+      "observed": "The setup displayed five fields before the primary action, including three secondary filters.",
+      "expected": "Put mode and length first and disclose filters on demand.",
+      "root_cause": "settings appended all controls in the default form in infinity.js.",
+      "severity": "LOW",
+      "before": "before-settings-en-390.png",
+      "after": "after-settings-en-390.png",
+      "test": "Primary action is reachable on mobile. Source filters still produce the original textbook subset.",
+      "status": "FIXED",
+      "defect": "D11"
+    },
+    {
+      "id": "ZEN-19",
+      "topic": "Redundant copy and controls",
+      "grades": [
+        12
+      ],
+      "route": "Grade 12 chapter hubs, practice settings and workshop",
+      "observed": "Long mode options repeated feedback instructions, and workshop included a duplicate location and return row.",
+      "expected": "Use short Learn and Exam labels, one chapter concept return action and an explicit finish button.",
+      "root_cause": "Independent workshop and reader shells and verbose option text in infinity.js.",
+      "severity": "LOW",
+      "before": "before-settings-ta-390.png",
+      "after": "after-settings-ta-390.png",
+      "test": "Original modes and bilingual labels retained. Updated navigation checked for duplicate controls.",
+      "status": "FIXED",
+      "defect": "D11"
+    },
+    {
+      "id": "ZEN-20",
+      "topic": "Card and grid consistency",
+      "grades": [
+        12
+      ],
+      "route": "All Grade 12 chapter and concept index grids",
+      "observed": "The two study paths used different spacing and target sizes, and the two index systems had different card composition.",
+      "expected": "Align the cards and stack them with equal widths when enlarged text needs more room.",
+      "root_cause": "Standalone MCQ link in infinity.js and split card markup in reader.js.",
+      "severity": "MEDIUM",
+      "before": "before-hub-ta-390.png",
+      "after": "after-hub-ta-390.png",
+      "test": "Two-column positions at 320–1280px and equal-width stack at 200% text.",
+      "status": "FIXED",
+      "defect": "D3"
+    },
+    {
+      "id": "ZEN-21",
+      "topic": "Exercise and question navigation",
+      "grades": [
+        9,
+        10,
+        12
+      ],
+      "route": "17 Grade 9–10 chapters and Grade 12 exercise packs, including #ex-3.1 and #ex-12.3",
+      "observed": "Existing chapter to Exercises to question flow and question controls opened the intended records.",
+      "expected": "Preserve the direct question links, exercise breadcrumb and previous/next question behavior.",
+      "root_cause": "Existing development/g12/web/reader.js and site/assets/app.js exercise flow. No separate defect reproduced.",
+      "severity": "NONE",
+      "before": "before-formula-en-390.png",
+      "after": "after-formula-en-390.png",
+      "test": "34 bilingual staged grade-directory journeys and Grade 12 direct and neighboring question checks.",
+      "status": "PASS",
+      "defect": null
+    },
+    {
+      "id": "ZEN-22",
+      "topic": "Browser Back and Forward",
+      "grades": [
+        9,
+        10,
+        12
+      ],
+      "route": "Grade 9–10 chapter paths and Grade 12 lab-9, Infinity, workshop and practice deep links",
+      "observed": "Browser history worked within individual reader areas. The missing legacy-to-Infinity link prevented following that journey.",
+      "expected": "Preserve Back and Forward through the unified sequence and chapter history.",
+      "root_cause": "Native Grade 12 hash routes and Grade 9–10 popstate handler in site/assets/app.js.",
+      "severity": "NONE",
+      "before": "before-legacy-en-390.png",
+      "after": "after-legacy-en-390.png",
+      "test": "Chapter 1 cross-renderer Back/Forward, workshop history and production-build Grade 9/10 Back.",
+      "status": "PASS",
+      "defect": null
+    },
+    {
+      "id": "ZEN-23",
+      "topic": "Reload and saved sessions",
+      "grades": [
+        12
+      ],
+      "route": "Grade 12 Chapter 1 and Chapter 10 practice",
+      "observed": "Existing v1 sessions persisted, with validation capped at 15 IDs. That cap would discard a full-bank session.",
+      "expected": "Restore previous choices and checked answers and accept every eligible ID in full-bank sessions.",
+      "root_cause": "restore in infinity.js constrained state to the largest old preset.",
+      "severity": "HIGH",
+      "before": "Warm production profile saved an actual v1 checked session.",
+      "after": "Candidate restores the v1 shape and full-bank reload with the same per-question options.",
+      "test": "v1 migration fixture, live baseline profile capture, and full-bank reload after offline transition.",
+      "status": "FIXED",
+      "defect": "D1"
+    },
+    {
+      "id": "ZEN-24",
+      "topic": "Language and saved sessions",
+      "grades": [
+        12
+      ],
+      "route": "Grade 12 Chapter 1 Exam and Chapter 7 Learn",
+      "observed": "Existing selections survived a language switch. A full rerender did not model multiple open question details.",
+      "expected": "Keep choices, mode, checked states and active practice disclosures in both languages.",
+      "root_cause": "Shared storage plus language render in reader.js. Selection persistence existed at baseline.",
+      "severity": "NONE",
+      "before": "before-settings-ta-390.png",
+      "after": "after-practice-ta-390.png",
+      "test": "Two selections survive English/Tamil and reload. Expanded reasoning survives language changes.",
+      "status": "PASS",
+      "defect": null
+    },
+    {
+      "id": "ZEN-25",
+      "topic": "Concept boundaries",
+      "grades": [
+        12
+      ],
+      "route": "First, middle and last Grade 12 concepts in 12 chapters",
+      "observed": "First or last Infinity lessons dropped a control. The last legacy lesson could end on a secondary route.",
+      "expected": "Keep Previous in its left slot, disable it at the start, and put the index return at the right on the last lesson.",
+      "root_cause": "Per-renderer first/last routing in reader.js and infinity.js.",
+      "severity": "MEDIUM",
+      "before": "before-lesson-en-390.png",
+      "after": "after-lesson-en-390.png",
+      "test": "All sequence boundaries and 53 positions checked across the viewport and language matrix.",
+      "status": "FIXED",
+      "defect": "D4"
+    },
+    {
+      "id": "ZEN-26",
+      "topic": "Sticky header clearance",
+      "grades": [
+        9,
+        10,
+        12
+      ],
+      "route": "Grade 12 MCQ jump and Grade 9–10 student shell",
+      "observed": "Normal reading and legacy control clearance worked in sampled routes. MCQs previously lacked same-page jumps.",
+      "expected": "Keep the destination and active control below the sticky header.",
+      "root_cause": "Existing reader.css scroll padding and Grade 9/10 focus controls. Browser jump follows that viewport spacing.",
+      "severity": "NONE",
+      "before": "before-practice-en-390.png",
+      "after": "after-practice-en-390.png",
+      "test": "Keyboard jump target stays below header. Staged mobile header checks and workshop dock geometry.",
+      "status": "PASS",
+      "defect": null
+    },
+    {
+      "id": "ZEN-27",
+      "topic": "Diagrams and graphs",
+      "grades": [
+        9,
+        10,
+        12
+      ],
+      "route": "Grade 12 Chapters 2, 3 and 7 and Grade 9–10 coordinate diagrams",
+      "observed": "Representative source diagrams were legible and Infinity scenes responded to keyboard controls. One existing textbook MCQ figure belongs to a held item.",
+      "expected": "Keep diagram data, captions, labels and responsive scaling, including links to held questions.",
+      "root_cause": "Existing exercise figures and Infinity model renderer. The figure-bearing source hold is preserved.",
+      "severity": "NONE",
+      "before": "before-figure-ta-390.png",
+      "after": "after-figure-ta-390.png",
+      "test": "Accessible chart alt/caption, prompt and figure bounds, 18 unique interactive scene models and figure suites.",
+      "status": "PASS",
+      "defect": null
+    },
+    {
+      "id": "ZEN-28",
+      "topic": "Public exam paper journey",
+      "grades": [
+        10,
+        12
+      ],
+      "route": "Grades 10 and 12 public paper catalogue and Grade 12 March 2026 Q32",
+      "observed": "The bilingual public reader linked to Grade 12 study content and the source page correctly.",
+      "expected": "Preserve catalogue, deep link, source opening and offline migration.",
+      "root_cause": "Existing site/exam-papers components. No change needed.",
+      "severity": "NONE",
+      "before": "reference-g12-public-paper-en-390.png",
+      "after": "reference-g12-public-paper-ta-390.png",
+      "test": "Exam browser checks at eight widths and staged stale-cache migration.",
+      "status": "PASS",
+      "defect": null
+    },
+    {
+      "id": "ZEN-29",
+      "topic": "Keyboard and touch accessibility",
+      "grades": [
+        12
+      ],
+      "route": "Grade 12 practice, hubs, labs and workshop",
+      "observed": "Checking an answer removed the keyboard focus target and single-screen radio grouping did not extend to simultaneous questions.",
+      "expected": "Use independent accessible radio groups, persistent focus, readable status and 44–48px targets.",
+      "root_cause": "questionView in infinity.js replaced the DOM and used a single input name.",
+      "severity": "HIGH",
+      "before": "before-practice-en-390.png",
+      "after": "after-practice-en-390.png",
+      "test": "axe WCAG tags, keyboard activation and focus, option grouping and target bounds.",
+      "status": "FIXED",
+      "defect": "D9"
+    },
+    {
+      "id": "ZEN-30",
+      "topic": "PWA, WebView and release",
+      "grades": [
+        9,
+        10,
+        12
+      ],
+      "route": "Grade 12 public reader and existing Grade 9–10 packaged app",
+      "observed": "Baseline public reader installed a service worker and retained the active practice record. Android policy admits Grades 9–10.",
+      "expected": "Use versioned offline assets, keep Android policy and verify release SHA after publication.",
+      "root_cause": "Existing build.py, service-worker.template, Cloudflare mirror and Android inclusion policy.",
+      "severity": "NONE",
+      "before": "Live baseline worker f3a6a80154159eef and a real v1 practice record.",
+      "after": "Candidate build has a new asset revision. Native policy checks and browser WebView simulation completed.",
+      "test": "Service-worker revision and online/offline tests, Android policy and staged auth. Production deploy check awaits release.",
+      "status": "BLOCKED",
+      "defect": null
+    }
+  ],
+  "defects": {
+    "D1": "HIGH",
+    "D2": "HIGH",
+    "D3": "MEDIUM",
+    "D4": "MEDIUM",
+    "D5": "MEDIUM",
+    "D6": "MEDIUM",
+    "D7": "MEDIUM",
+    "D8": "LOW",
+    "D9": "HIGH",
+    "D10": "LOW",
+    "D11": "LOW"
+  },
+  "defects_by_severity": {
+    "HIGH": 3,
+    "MEDIUM": 5,
+    "LOW": 3
+  },
+  "viewport_widths_css_px": [
+    320,
+    360,
+    390,
+    412,
+    430,
+    768,
+    1280,
+    844
+  ],
+  "languages": [
+    "en",
+    "ta"
+  ],
+  "question_reconciliation": {
+    "original": 143,
+    "textbook": 250,
+    "held": 30,
+    "eligible": 363,
+    "eligible_by_chapter": [
+      47,
+      46,
+      15,
+      28,
+      31,
+      31,
+      28,
+      21,
+      30,
+      31,
+      29,
+      26
+    ]
+  },
+  "release": {
+    "production_status": "pending",
+    "live_baseline_asset_revision": "f3a6a80154159eef",
+    "url": "https://samacheermaths.in/site/g12-preview/",
+    "implementation_commit": "3083dd3a92312f257b4e66cd90dd13aa76fdd8fd",
+    "candidate_asset_revision": "79dea909563507d3",
+    "pull_request": "https://github.com/vigneswaranmba20-afk/Triggle/pull/572"
+  },
+  "routes_audited": {
+    "total": 1434,
+    "grade_12_reader": {
+      "core": 156,
+      "exercise_lists": 92,
+      "exercise_question_pages": 1096
+    },
+    "grades_9_and_10": 87,
+    "public_exam": 3
+  }
+}
