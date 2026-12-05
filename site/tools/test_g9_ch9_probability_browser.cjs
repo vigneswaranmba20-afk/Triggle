@@ -42,7 +42,7 @@ async function checkConcepts(browser, base) {
    const index = journey.locator('[data-index-view]');
    const lesson = page.locator('.probability-lesson');
    await index.waitFor({state: 'visible'});
-   assert.equal(await index.locator('button').count(), 5);
+   assert.equal(await index.locator('a.sp2-nav-button').count(), 5);
    assert.equal(await page.locator('.hub-back-menu').isVisible(), true);
    assert.equal(await page.locator('[data-adaptive-dock]').isVisible(), false);
    assert.equal(await page.getByRole('button', {name: /Worked Examples/}).count(), 0);
@@ -53,7 +53,7 @@ async function checkConcepts(browser, base) {
     for (let i = 0; i < 5; i++) {
      await page.goto(route);
      await page.locator(ta ? '#langTa' : '#langEn').click();
-     const item = index.locator('button').nth(i);
+     const item = index.locator('a.sp2-nav-button').nth(i);
      assert.equal(tamil.test(await item.innerText()), ta, 'Concept menu follows the language setting');
      await item.tap();
      await lesson.waitFor({state: 'visible'});
@@ -174,7 +174,7 @@ async function checkConcepts(browser, base) {
 
    await page.goto(route + '&concept=99');
    assert.equal(await index.isVisible(), true, 'Out-of-range route falls back to the index');
-   await index.locator('button').first().tap();
+   await index.locator('a.sp2-nav-button').first().tap();
    assert.equal(new URL(page.url()).searchParams.get('concept'), '0');
    assert.equal(await journey.locator('[data-footer-prev]').isDisabled(), true);
    await journey.locator('[data-top-next]').tap();
@@ -186,7 +186,7 @@ async function checkConcepts(browser, base) {
    await page.goBack();
    assert.match(await journey.locator('h4').innerText(), /^9\.1/);
    await journey.locator('[data-back-index]').tap();
-   await index.locator('button').last().tap();
+   await index.locator('a.sp2-nav-button').last().tap();
    await journey.locator('[data-footer-next]').tap();
    assert.equal(await index.isVisible(), true);
    assert.equal(new URL(page.url()).searchParams.has('concept'), false);
