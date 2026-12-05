@@ -5,6 +5,13 @@
   const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const typeset=s=>window.TriggleNotation?.render(s)||e(s);
   const displayMath=value=>window.TriggleNotation?.renderLatex?.(value.latex,{displayMode:true,fallback:value.fallback})||e(value.fallback);
+  function nexusMath(latex) {
+    const formula = document.createElement('div');
+    formula.innerHTML = displayMath({latex, fallback:latex});
+    window.TriggleNotation?.prepare(formula);
+    return formula;
+  }
+
   const texts={
     en:{
       concepts:'Concepts',examples:'Worked Examples',exercises:'Exercises',exerciseSingle:'Exercise',unitExercise:'Unit Exercise',quizzes:'Quizzes',activities:'Thinking Corner & Activities',
@@ -526,6 +533,17 @@
         const ids=[stage.exercise,...(stage.additionalExercises||[])];
         const related=ids.map(id=>chapterQuestions.find(question=>question.id===id)).filter(Boolean);
         window.TriggleG9ConceptLessons.mount(panel,stage,lang,related,onQuestion);
+        let construction;
+        if (window.TRIGGLE_COORDINATE_LESSONS?.includes(stage)) {
+          construction = {'5.4':'midpoint','5.5':'trisection'}[stage.section];
+        } else if (stage.section === '6.1' && window.TRIGGLE_TRIGONOMETRY_LESSONS?.includes(stage)) {
+          construction = 'rightTriangle';
+        }
+        if (construction) {
+          const workspace = document.createElement('div');
+          window.TriggleNexus.mount(workspace, window.TriggleNexusActivities[construction], lang, nexusMath);
+          panel.querySelector('.sp2-concept-heading').after(workspace);
+        }
       }else if(statistics){
         statistics.mount(panel,stage,i,lang,chapterQuestions,onQuestion);
       }else if(algebraPilot){
@@ -599,6 +617,13 @@
           '</div>';
         labEngine?.renderGlance?.(stage,panel.querySelector('[data-g10ch4-glance]'),lang);
         labEngine?.mount(stage,panel.querySelector('[data-g10ch4-visual]'),lang);
+        const construction = {'g10-ch5-inclination-slope':'slope','g10-ch4-similar-construction':'enlargement'}[stageId];
+        if (construction) {
+          const lab = panel.querySelector('[data-g10ch4-visual]');
+          const workspace = document.createElement('div');
+          window.TriggleNexus.mount(workspace, window.TriggleNexusActivities[construction], lang, nexusMath);
+          lab.before(workspace);
+        }
         if(stage.video)attachStageVideo(panel,stage,lang);
         const connectRow=panel.querySelector('[data-g10ch4-connect]');
         const linked=[stage.practiceId,stage.secondaryPracticeId,stage.tertiaryPracticeId]

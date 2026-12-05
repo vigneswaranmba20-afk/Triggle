@@ -244,8 +244,12 @@ const ComplexLabs = (() => {
           const b = makeChip(label, () => selectMode(mode, key));
           b.dataset.relation = key; choices.append(b); return [key, b];
         }));
+        const presets = text('details', '', 'nexus-legacy');
+        presets.append(text('summary', tr('Textbook presets and rotations', 'பாடநூல் எடுத்துக்காட்டுகளும் சுழற்சிகளும்')));
         task.append(taskCopy, exercise);
-        host.append(stages, choices, guide, ctrl, planeHost, mathHost, reset, task);
+        presets.append(stages, choices, guide, planeHost, ctrl, mathHost, reset, task);
+        const nexus = window.TriggleNexus.mount(host, window.TriggleNexusActivities.addition, lang, renderMath);
+        host.append(presets);
 
         function selectMode(next, nextRelation = relation) {
           if (!stageButtons.has(next)) return;
@@ -267,7 +271,10 @@ const ComplexLabs = (() => {
           draw();
         }
         host.addEventListener('prism-explore', e => {
-          if (e.detail?.mode) selectMode(e.detail.mode, e.detail.relation || 'plus');
+          if (!e.detail?.mode) return;
+          presets.open = true;
+          nexus.show('explore');
+          selectMode(e.detail.mode, e.detail.relation || 'plus');
         });
 
         function draw() {

@@ -762,6 +762,9 @@ function complexLabs(index){
     panel.append(el('h2',T('Try it yourself','நீங்களே முயல்க')));
     if(index===0)panel.append(el('p',T('Start at exponent 1. Move to 2, 3 and 4. Each step turns the arrow by 90°; after four turns it returns to 1.','அடுக்கு 1-ல் தொடங்குக. 2, 3, 4 என மாற்றுக. ஒவ்வொரு படியிலும் அம்பு 90° சுழலும்; நான்கு சுழற்சிகளுக்குப் பின் 1-க்குத் திரும்பும்.'),'nexus-guide'));
   }else panel.append(el('span',T('Interactive exploration','ஊடாடும் ஆய்வு'),'micro-label lab-prompt'));
+  const activity = index === 0 ? window.TriggleNexusActivities.rotation
+    : index === 3 ? window.TriggleNexusActivities.conjugate : null;
+  if (activity) window.TriggleNexus.mount(panel, activity, lang, math);
   s.mount(panel,lang,math);
   root.append(panel);
   if(guided){

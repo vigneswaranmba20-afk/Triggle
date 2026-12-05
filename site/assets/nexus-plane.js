@@ -33,6 +33,36 @@
     };
   }
 
+  // Bind to the persistent host so an existing renderer may replace its SVG during a drag.
+  function bindParameterDrag(host, fromEvent, onChange) {
+    let active;
+    function apply(event) {
+      if (active?.pointer !== event.pointerId) return;
+      const coordinate = fromEvent(event);
+      if (coordinate) onChange(active.handle, coordinate);
+    }
+    host.addEventListener('pointerdown', event => {
+      const handle = event.target.getAttribute?.('data-nexus-parameter');
+      if (handle == null || active || !event.isPrimary || event.button !== 0) return;
+      active = {handle:Number(handle), pointer:event.pointerId};
+      host.setPointerCapture(event.pointerId);
+    });
+    host.addEventListener('pointermove', apply);
+    host.addEventListener('pointerup', event => {
+      apply(event);
+      if (active?.pointer === event.pointerId) active = null;
+    });
+    for (const type of ['pointercancel','lostpointercapture']) host.addEventListener(type, event => {
+      if (active?.pointer === event.pointerId) active = null;
+    });
+  }
+
+  function stepped(value, {min,max,step}) {
+    if (!Number.isFinite(value)) return null;
+    const index = Math.round((Math.max(min,Math.min(max,value))-min)/step);
+    return Number((min+index*step).toFixed(10));
+  }
+
   function pointFromEvent(svg, event, fromGraph, limit) {
     const matrix = svg.getScreenCTM();
     if (!matrix) return null;
@@ -41,9 +71,23 @@
     return values.every(Number.isFinite) ? values.map(n => snap(n, limit)) : null;
   }
 
-  function plane(range, labels, title, unknown, onPlot, onMove) {
+  function dragHandle(index) {
+    const hit = node('span', '', 'nexus-hit');
+    hit.dataset.nexusParameter = index;
+    hit.setAttribute('aria-hidden','true');
+    return hit;
+  }
+
+  function positionHandle(hit, x, y, width, height) {
+    hit.style.left = (100*x/width)+'%';
+    hit.style.top = (100*y/height)+'%';
+  }
+
+  function plane(range, labels, title, vectors, onPlot, onMove) {
     const {toGraph, fromGraph, scale} = cartesian(range);
     const svg = svgNode('svg', {viewBox:'0 0 320 320', class:'nexus-plane', role:'img', 'aria-label':title});
+    const wrapper = node('div', '', 'nexus-graph-wrap');
+    wrapper.append(svg);
     const surface = svgNode('rect', {x:32, y:32, width:256, height:256, class:'nexus-surface'});
     svg.append(surface);
     function line(parent, x1, y1, x2, y2, cls) {
@@ -68,13 +112,19 @@
     label(300, 155, labels[0], 'nexus-axis-name');
     label(160, 22, labels[1], 'nexus-axis-name');
     const lines = Array.from({length:5}, () => line(svg,0,0,0,0,'nexus-edge'));
+    const arrowheads = vectors ? lines.slice(0,3).map(() => {
+      const head = svgNode('path',{class:'nexus-arrow'});
+      svg.append(head);
+      return head;
+    }) : [];
     const points = Array.from({length:3}, (_,i) => {
       const mark = svgNode('g', {class:'nexus-mark nexus-mark-'+i});
-      const hit = svgNode('circle', {r:30, class:'nexus-hit', 'data-handle':i});
+      const hit = dragHandle(i);
+      wrapper.append(hit);
       const dot = svgNode(i === 2 ? 'rect' : 'circle', i === 2
         ? {x:-4,y:-4,width:8,height:8,class:'nexus-dot'} : {r:i === 1 ? 5 : 7,class:'nexus-dot'});
       const text = svgNode('text', {class:'nexus-point-label'});
-      mark.append(hit, dot, text);
+      mark.append(dot, text);
       svg.append(mark);
       return {mark,hit,text};
     });
@@ -86,11 +136,10 @@
     let limit;
     let plotLimit;
     let locations = [];
-    surface.style.touchAction = 'manipulation';
 
-    svg.addEventListener('pointerdown', event => {
+    wrapper.addEventListener('pointerdown', event => {
       if (gesture || event.button !== 0 || !event.isPrimary) return;
-      let index = Number(event.target.dataset.handle);
+      let index = Number(event.target.dataset.nexusParameter);
       const start = pointFromEvent(svg, event, fromGraph, range);
       const graph = svg.getScreenCTM();
       if (!start || !graph) return;
@@ -104,18 +153,18 @@
         };
         index = locations.slice(0,editable).reduce((closest, point, i) =>
           distance(point) < distance(locations[closest]) ? i : closest, index);
-        svg.setPointerCapture(event.pointerId);
+        wrapper.setPointerCapture(event.pointerId);
       }
       gesture = {id:event.pointerId,index,x:event.clientX,y:event.clientY};
     });
 
-    svg.addEventListener('pointermove', event => {
+    wrapper.addEventListener('pointermove', event => {
       if (gesture?.id !== event.pointerId || !(gesture.index < editable)) return;
       const point = pointFromEvent(svg, event, fromGraph, limit);
       if (point) onMove(gesture.index, point);
     });
 
-    svg.addEventListener('pointerup', event => {
+    wrapper.addEventListener('pointerup', event => {
       if (gesture?.id !== event.pointerId) return;
       const current = gesture;
       gesture = null;
@@ -129,14 +178,14 @@
     });
 
     for (const eventName of ['pointercancel','lostpointercapture','pointerleave']) {
-      svg.addEventListener(eventName, event => {
+      wrapper.addEventListener(eventName, event => {
         if (gesture?.id === event.pointerId && (eventName !== 'pointerleave' || !(gesture.index < editable))) gesture = null;
       });
     }
 
     return {
-      svg, scale,
-      paint({marks, edges, names, movable, plotting, inputLimit, guess}) {
+      svg, wrapper, scale,
+      paint({marks, edges, names, movable, plotting, inputLimit, guess, derivedIndex}) {
         editable = movable;
         canPlot = plotting;
         limit = inputLimit;
@@ -145,22 +194,34 @@
         points.forEach(({mark,hit,text}, i) => {
           const point = marks[i];
           mark.setAttribute('visibility', point ? 'visible' : 'hidden');
-          hit.style.display = i < movable ? '' : 'none';
+          hit.hidden = i >= movable;
           if (!point) return;
           const [x,y] = toGraph(point);
+          positionHandle(hit,x,y,320,320);
           mark.setAttribute('transform', 'translate('+x+' '+y+')');
           text.setAttribute('x', i === 1 || x > 262 ? '-9' : '9');
           text.setAttribute('text-anchor', i === 1 || x > 262 ? 'end' : 'start');
-          text.setAttribute('y', i === 1 ? '17' : '-9');
-          text.textContent = names[i] || unknown;
+          text.setAttribute('y', i === 1 ? '17' : i === 2 ? '-23' : '-9');
+          text.textContent = names[i];
+          mark.classList.toggle('nexus-derived', i === derivedIndex);
         });
         lines.forEach((line,i) => {
           const edge = edges[i];
           line.setAttribute('visibility', edge ? 'visible' : 'hidden');
+          const head = arrowheads[i];
+          if (head) head.setAttribute('visibility','hidden');
           if (!edge) return;
           const [[x1,y1],[x2,y2]] = edge.slice(0,2).map(toGraph);
           for (const [key,value] of Object.entries({x1,y1,x2,y2})) line.setAttribute(key,value);
           line.classList.toggle('nexus-guide-edge', Boolean(edge[2]));
+          const length = Math.hypot(x2-x1,y2-y1);
+          if (!head || !length) return;
+          const ux = (x2-x1)/length;
+          const uy = (y2-y1)/length;
+          const bx = x2-11*ux;
+          const by = y2-11*uy;
+          head.setAttribute('d',`M ${bx+4*uy} ${by-4*ux} L ${x2} ${y2} L ${bx-4*uy} ${by+4*ux}`);
+          head.setAttribute('visibility','visible');
         });
         attempt.setAttribute('visibility', guess ? 'visible' : 'hidden');
         if (guess) {
@@ -172,11 +233,12 @@
     };
   }
 
-  function mount(host, activity, lang, renderMath, legacy = {}) {
+  function mount(host, activity, lang, renderMath) {
     const T = (en, ta) => tr(lang, en, ta);
     const L = copy => copy[lang === 'ta' ? 1 : 0];
     const {names, inputs, derive, range = 8, limit = 4, id} = activity;
     const target = [...inputs, derive(...inputs)];
+    const derivedIndex = inputs.length;
     const card = node('section', '', 'nexus-card');
     card.dataset.nexusActivity = id;
     card.setAttribute('aria-label', L(activity.title));
@@ -219,14 +281,21 @@
       redraw();
     });
     const actions = node('div', '', 'nexus-actions');
-    actions.append(hint, reveal, reset);
-    tools.append(construct, explore);
+    actions.append(hint, reveal);
+    tools.append(construct, explore, reset);
+    const progressKey = 'triggle:nexus:v1:'+id;
     let step = 0;
+    try {
+      const stored = Number(localStorage.getItem(progressKey));
+      if (Number.isInteger(stored) && stored >= 0 && stored <= target.length) step = stored;
+    } catch {
+      // Construction still works when browser storage is unavailable.
+    }
     let hintLevel = 0;
     let mode = 'construct';
     let state = inputs.map(point => [...point]);
     let guess;
-    const graph = plane(range, activity.axes || ['x','y'], L(activity.title), '?', submit, move);
+    const graph = plane(range, activity.axes || ['x','y'], L(activity.title), activity.vectors, submit, move);
     const controls = Array.from({length: inputs.length}, (_, i) => {
       const row = node('fieldset');
       row.append(node('legend'));
@@ -291,7 +360,7 @@
       if (mode !== 'explore' || !state[index] || samePoint(state[index],point) || !inDomain(point,limit)) return;
       state[index] = point;
       controls[index].fields.forEach((field, axis) => {
-        if (document.activeElement !== field) field.value = point[axis];
+        if (field.valueAsNumber !== point[axis]) field.value = point[axis];
       });
       paint();
     }
@@ -301,17 +370,22 @@
       const complete = step === target.length;
       const marks = exploring ? [...state,derive(...state)] : target.slice(0,step);
       const edges = activity.edges?.(marks) || [];
-      const description = marks.map((p,i) => names[i]+' '+pair(p)).join(' · ');
+      const description = marks.map((p,i) => names[i]+' '+(activity.describe?.(p,i) || pair(p))).join(' · ');
       graph.svg.setAttribute('aria-label', description ? L(activity.title)+' · '+description : L(activity.title));
-      graph.paint({marks, edges, names, movable:exploring ? inputs.length : 0, plotting:!exploring&&!complete, inputLimit:limit, guess});
+      graph.paint({marks, edges, names, movable:exploring ? inputs.length : 0, plotting:!exploring&&!complete, inputLimit:limit, guess, derivedIndex});
       output.hidden = !(complete || exploring);
       if (output.hidden) return;
       output.replaceChildren(node('p',description));
       if (complete && !exploring) output.append(node('p',L(activity.reason)));
+      const note = activity.exploreNote?.(marks);
+      if (note) output.append(node('p', L(note)));
       for (const formula of activity.formulas(marks)) output.append(renderMath(formula));
     }
 
     function redraw() {
+      try { localStorage.setItem(progressKey,String(step)); } catch {
+        // A private session can still use the current construction.
+      }
       const exploring = mode === 'explore';
       const complete = step === target.length;
       card.dataset.stage = exploring ? 'explore' : complete ? 'discover' : step === inputs.length ? 'predict' : 'construct';
@@ -334,16 +408,15 @@
         });
       });
       paint();
-      legacy.onMode?.(mode);
     }
 
-    card.append(title,tools,prompt,graph.svg,precision,actions,status,output);
+    card.append(title,tools,prompt,graph.wrapper,precision,actions,status,output);
     host.append(card);
     redraw();
     return {show};
   }
 
-  const api = Object.freeze({mount, cartesian, snap, inDomain, sum, midpoint, rotate, samePoint});
+  const api = Object.freeze({mount, cartesian, snap, inDomain, sum, midpoint, rotate, samePoint, bindParameterDrag, stepped, dragHandle, positionHandle});
   if (typeof module === 'object') module.exports = api;
   else root.TriggleNexus = api;
 })(globalThis);

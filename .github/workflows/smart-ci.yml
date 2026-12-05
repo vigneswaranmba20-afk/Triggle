@@ -400,6 +400,7 @@ jobs:
           python development/g12/test_workshop.py /tmp/samacheer-release/site/g12-preview /tmp/g12-screenshots
           python development/g12/test_home_entry.py /tmp/samacheer-release
           node site/tools/test_cloudflare_release_browser.cjs --local /tmp/samacheer-release
+          node site/tools/test_nexus_browser.cjs /tmp/samacheer-release
       - name: Verify all Grade 12 INFINITY routes and practice in both languages
         run: |
           set -euo pipefail
