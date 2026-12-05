@@ -2,11 +2,11 @@
 
 ## Release state
 
-The Grade 12 candidate uses the production `PUBLIC` access mode and `RELEASED` Infinity bundle. The live baseline browser loaded revision `f3a6a80154159eef` from `samacheermaths.in`. The cached profile contains a real checked v1 practice answer for the post-deployment upgrade check. The starting checkout was clean at `cd23a74d7d7e40d35ba560238baa103324da6756`. The implementation starts at commit `3083dd3a92312f257b4e66cd90dd13aa76fdd8fd`. The candidate asset revision is `79dea909563507d3`. Production verification awaits the repository quality gate and Cloudflare mirror. [Pull request #572](https://github.com/vigneswaranmba20-afk/Triggle/pull/572)
+The Grade 12 candidate uses the production `PUBLIC` access mode and `RELEASED` Infinity bundle. The live baseline browser loaded revision `f3a6a80154159eef` from `samacheermaths.in`. The cached profile contains a real checked v1 practice answer for the post-deployment upgrade check. The starting checkout was clean at `cd23a74d7d7e40d35ba560238baa103324da6756`. The implementation starts at commit `3083dd3a92312f257b4e66cd90dd13aa76fdd8fd`. The candidate asset revision is `79dea909563507d3`. Commit `95fa97366a8c1314e7b582e00abf97f4c474b799` deployed through the existing Cloudflare mirror. Its tree matches the tested PR head `dfbf8363323c5fa1f3ef31c48d1ac4c17ad3775e`. Fresh and previously cached production browsers verified asset revision `79dea909563507d3`. [Pull request #572](https://github.com/vigneswaranmba20-afk/Triggle/pull/572)
 
 ## Coverage
 
-The route count is **1,434 distinct locations** across the audited suites. It includes 1,344 Grade 12 reader routes (156 core, 92 exercise lists and 1,096 question pages), 87 Grade 9 and 10 journey routes (two grade directories and five surfaces per chapter), and three representative public exam routes. Language variants and repeat visits at different widths count once.
+The counted audit inventory contains **1,434 distinct locations**. It includes 1,344 Grade 12 reader routes (156 core, 92 exercise lists and 1,096 question pages), 87 Grade 9 and 10 journey routes (two grade directories and five surfaces per chapter), and three representative public exam routes. Language variants and repeat visits at different widths count once. Full regression jobs exercised additional routes. The separate CHROMA run recorded 842 bilingual route observations and 832 math views across all 17 Grade 9 and 10 chapters, with zero document overflows or JavaScript errors.
 
 | Scope | Coverage |
 |---|---|
@@ -22,7 +22,7 @@ The route count is **1,434 distinct locations** across the audited suites. It in
 
 ## Defects and reconciliation
 
-The audit tracks 11 underlying defects across the 30 checkpoints. Three were high severity, five medium and three low. The defects concern the continuous practice model, per-option feedback, different Grade 12 concept sequences, inconsistent card and index presentation, formula overflow, hidden submission, vague labels, focus loss and repeated controls. Additional entries record verified behavior and the release gate. [Checkpoint record](ZENITH_V1_0_AUDIT.md)
+The audit tracks 11 underlying defects across the 30 checkpoints. The 11 fixes cover three high-, five medium- and three low-severity defects. The defects concern the continuous practice model, per-option feedback, different Grade 12 concept sequences, inconsistent card and index presentation, formula overflow, hidden submission, vague labels, focus loss and repeated controls. Additional entries record verified behavior and the release gate. [Checkpoint record](ZENITH_V1_0_AUDIT.md)
 
 | Chapter | Original MCQs | Textbook MCQs | Held | Eligible on the chapter page |
 |---:|---:|---:|---:|---:|
@@ -66,10 +66,18 @@ Baseline and candidate have identical generated data bytes. The 1,096 exercise r
 | Adapted Cloudflare regression | Passed the 34 bilingual touch paths, exam cache migration, MathML, offline solutions and installed Chromium relaunch. |
 | Android native policy and packaged browser simulation | 12/12 static checks and 27/27 browser checks passed. |
 | `npm run test:g12-concepts` | Passed all seven widths, both languages, 200% text, offline, and 320 seeded matrix cases. |
-| `npm run test:browser` and repository quality gate | Full runs in progress. |
-| Production smoke | Pending publish. |
+| Full repository browser quality gate | All four required Chromium and WebKit shards passed before merge and on main. All 84 local browser scripts also passed across the initial run and a resumed run after installing the pinned Chromium shell. |
+| Production smoke | Fresh browser verified English and Tamil, Chapter 1 and its 47-question Exam bank, independent selections and matching bytes for nine assets. The cached browser migrated a real v1 checked answer and retained it after an offline reload. |
 
 During iteration, the legacy 200% text gate caught a layout change before commit. Preserving display overflow containment fixed it. The full-bank axe run also found textbook options whose KaTeX line boxes overflowed vertically by several pixels. Increasing the inner KaTeX display space fixed the short-fraction case without reducing font size. The language-switch regression caught in the locked and Chapter 1–12 exercise suites was corrected in the shared reader. The first GitHub Cloudflare preflight caught a timing assumption in its test after entering Chapter 1. The test now waits for the rendered chapter before selecting the route to the workshop. The Grade 12 integrity run then caught a second smoke test that still expected a direct Workshop link. The replacement follows the concept index, verifies all nine workshop scenes and returns through browser history before continuing to Exercise 1.1.
+
+## Production evidence
+
+The GitHub quality and publishing runs used the deployed commit. The Cloudflare mirror verified the asset bytes on both production hosts. Direct browser checks then confirmed the new service worker replaced the baseline worker and retained saved practice on samacheermaths.in. [PR quality](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47477759429) · [Main quality](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47479976277) · [Cloudflare publication](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47482375033)
+
+A fresh production Chromium session captured the Tamil Exam page after the release. [Production screenshot](screenshots/production-exam-ta-390.png)
+
+The physical-device Android WebView check remains unverified. The packaged browser simulation and inclusion policy checks passed. The 30 source-discrepancy holds retain their existing source handling.
 
 ## Representative routes
 
