@@ -20,16 +20,18 @@ def run(bundle,shots):
                 ctx=browser.new_context(viewport={'width':390,'height':844},has_touch=True,reduced_motion='reduce')
                 p=ctx.new_page();errors=[];p.on('pageerror',lambda e:errors.append(str(e)));p.goto(url+'#workshop');p.locator('[data-scene="0"]').wait_for()
                 if lang=='ta':p.locator('#language').click()
+                unified=p.evaluate('Boolean(window.InfinityReview)')
+                dock='.concept-nav-bottom' if unified else '[data-adaptive-dock]'
                 for i in range(9):
                     p.locator(f'[data-scene="{i}"]').click()
                     assert p.locator('.matrix-concepts select').count()==0,f'Native select found in workshop scene {i}'
-                    dock_pos=p.locator('[data-adaptive-dock]').evaluate('el=>getComputedStyle(el).position')
+                    dock_pos=p.locator(dock).evaluate('el=>getComputedStyle(el).position')
                     assert dock_pos=='static',f'Navigation dock must not float over content (got {dock_pos})'
-                    overlap=p.evaluate('''()=>{
+                    overlap=p.evaluate('''selector=>{
                         const s=document.querySelector('.mc-stage').getBoundingClientRect();
-                        const d=document.querySelector('[data-adaptive-dock]').getBoundingClientRect();
+                        const d=document.querySelector(selector).getBoundingClientRect();
                         return d.top < s.bottom - 1;
-                    }''')
+                    }''',dock)
                     assert not overlap,f'Navigation dock overlaps stage in scene {i}'
                     for group in p.locator('[data-controls] [data-control]').all():
                         chips=group.locator('.mc-chip')
@@ -55,7 +57,15 @@ def run(bundle,shots):
                     if i==0:
                         p.locator('[data-check-toggle]').click();p.locator('[data-visual]').scroll_into_view_if_needed()
                         p.screenshot(path=shots/f'{lang}-390-cofactor-workshop.png')
-                    check(p);p.locator('[data-index-toggle]').click()
+                    check(p)
+                    if unified:
+                        expect(p.locator('.concept-heading-controls a')).to_have_attribute('href','#concepts-1')
+                        expected_next='#workshop/'+str(i+1) if i<8 else '#lab-9'
+                        expect(p.locator(dock+' .next')).to_have_attribute('href',expected_next)
+                        p.locator('.concept-heading-controls a').click()
+                        p.locator('a[href="#workshop"]').click()
+                    else:
+                        p.locator('[data-index-toggle]').click()
                 p.goto(url+'#workshop/0')
                 cell=p.locator('[data-cell="0,0"]')
                 cell.focus()
