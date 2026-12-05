@@ -864,6 +864,7 @@ if(lockBtnInit)lockBtnInit.onclick=lockPreview;
 document.querySelector('.skip').onclick=event=>{event.preventDefault();root.focus();};
 language.onclick=()=>{
   const open=Boolean(document.querySelector('#deep')?.open);
+  const revisionOpen=Boolean(root.querySelector('.infinity-revision')?.open);
   const practice=root.dataset.route?.startsWith('practice/');
   const headerHeight=document.querySelector('body>header').offsetHeight;
   const anchor=practice?[...root.querySelectorAll('.practice-questions [data-question-id]')]
@@ -875,6 +876,8 @@ language.onclick=()=>{
   lang=T('ta','en');
   save('g12-preview-language',lang);
   render(open);
+  const revision=root.querySelector('.infinity-revision');
+  if(revisionOpen&&revision)revision.open=true;
   if(!practice)return;
   for(const [id,cls] of expanded){
     const detail=root.querySelector(`[data-question-id="${CSS.escape(id)}"] .${cls}`);

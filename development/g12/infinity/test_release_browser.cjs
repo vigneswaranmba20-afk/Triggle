@@ -59,7 +59,8 @@ async function check(base, engine) {
       const concepts = [...data.legacyConcepts, ...data.lessons];
       assert.equal(data.lessons.length, 34);
       assert.equal(data.legacyConcepts.length, 19);
-      assert.equal(new Set(data.lessons.filter(lesson => lesson.scene).map(lesson => lesson.scene)).size, 18);
+      assert.equal(new Set(data.lessons.filter(lesson => lesson.scene).map(lesson => lesson.scene)).size, 34);
+      assert.equal(data.lessons.filter(lesson => lesson.extraScene).length, 8);
       const routeFor = entry => entry.route || 'concept/' + entry.id;
       const conceptTitle = language === 'en' ? 'Concepts' : 'கருத்துகள்';
       for (let chapter = 1; chapter <= 12; chapter++) {
@@ -138,6 +139,19 @@ async function check(base, engine) {
       const checked = new Set();
       for (const entry of concepts) {
         await go(routeFor(entry));
+        const revision = page.locator('.infinity-revision');
+        assert.equal(await revision.count(), 1, entry.id);
+        assert(!await revision.evaluate(detail => detail.open), entry.id);
+        await revision.locator('summary').click();
+        await revision.locator('.infinity-revision-method').waitFor();
+        const materials = data.revision[entry.id];
+        assert.equal(await revision.locator('.infinity-actions a').first().getAttribute('href'),
+          '#ex-' + materials.exercise, entry.id);
+        const examLinks = await revision.locator('.infinity-exam-links a').evaluateAll(links =>
+          links.map(anchor => new URL(anchor.href).searchParams.get('question')));
+        assert.deepEqual(examLinks, materials.history.map(question => question.id), entry.id);
+        assert.equal(await revision.locator('.katex-error').count(), 0, entry.id);
+        await revision.locator('summary').click();
         if (entry.route?.startsWith('complex-lab-')) {
           assert(await page.locator(':is(.concept-rule,.lab-output) .formula').evaluateAll(nodes =>
             nodes.every(node => node.scrollHeight <= node.clientHeight)), entry.id + ' has a vertically scrolling equation');
@@ -146,7 +160,7 @@ async function check(base, engine) {
         assert(await page.locator('main a[href="#' + practiceRoute + '"]').count(), entry.id);
         if (entry.scene) {
           const sliders = page.getByRole('slider');
-          assert(await sliders.count(), entry.id);
+          await sliders.first().waitFor();
           for (const slider of await sliders.all()) {
             await slider.press('Home');
             const min = await slider.inputValue();
@@ -154,6 +168,18 @@ async function check(base, engine) {
             assert.notEqual(await slider.inputValue(), min, entry.id);
           }
           scenes++;
+        }
+        if (entry.extraScene) {
+          const additional = page.locator('.infinity-spatial-details');
+          await additional.locator('summary').click();
+          const sliders = additional.getByRole('slider');
+          await sliders.first().waitFor();
+          const control = sliders.last();
+          await control.press('Home');
+          const start = await control.inputValue();
+          await control.press('End');
+          assert.notEqual(await control.inputValue(), start, entry.extraScene);
+          assert.equal(await additional.locator('.katex-error').count(), 0, entry.extraScene);
         }
 
         await go(practiceRoute);
@@ -163,7 +189,7 @@ async function check(base, engine) {
           checked.add(id);
         }
       }
-      assert.equal(scenes, 18);
+      assert.equal(scenes, 34);
       assert.equal(data.items.length, 143);
       assert.equal(checked.size, 143);
       const heldLinks = new Set();
@@ -212,7 +238,7 @@ async function check(base, engine) {
       assert.equal(data.textbookHolds.length, 30);
       assert.deepEqual(heldLinks, new Set(data.textbookHolds));
       assert.deepEqual(errors, []);
-      console.log(`PASS ${engine.name()} ${language} · ${base.origin} · 12 chapter concept indexes, 53 concept routes, 18 scenes, 143 MCQ answers, 12 full chapter banks, Exam and 30 held links`);
+      console.log(`PASS ${engine.name()} ${language} · ${base.origin} · 12 chapter concept indexes, 53 concept routes, ${scenes} scenes, 143 MCQ answers, 12 full chapter banks, Exam and 30 held links`);
       await page.close();
     }
   } finally {

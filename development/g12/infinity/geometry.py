@@ -16,6 +16,7 @@ CONICS = lesson(
     ("Distance to the directrix is measured perpendicularly. Moving the vertex to «(h,k)» requires replacing both coordinates by «x-h» and «y-k».",
      "இயக்குவரைக்கான தொலைவைச் செங்குத்தாக அளக்க வேண்டும். உச்சியை «(h,k)» ஆக நகர்த்தினால் இரு ஆயத்தொலைகளுக்கும் «x-h», «y-k» என்று பதிலிட வேண்டும்."),
     scene="parabola",
+    extra_scene="spatialConic",
 )
 
 CIRCLE = lesson(
@@ -32,6 +33,7 @@ CIRCLE = lesson(
      "«x^2+y^2=25»-க்கு «(3,4)»-இல் தொடுகோடு «3(x-3)+4(y-4)=0», அதாவது «3x+4y=25». ஆதியிலிருந்து அதன் தொலைவு «25/5=5»."),
     ("Complete both squares when the centre is not obvious. A negative candidate for «r^2» gives no real circle and zero gives only a point.",
      "மையம் நேரடியாகத் தெரியாவிட்டால் இரு முழு வர்க்கங்களையும் அமைக்கவும். «r^2» குறையாக இருந்தால் மெய் வட்டம் இல்லை. அது பூச்சியமெனில் ஒரு புள்ளி மட்டும் கிடைக்கும்."),
+    scene="circleTangent",
 )
 
 AXES = lesson(
@@ -65,7 +67,7 @@ PROJECTION = lesson(
      r"«\mathbf u=(3,-2)», «\mathbf v=(0,2)» எனில் புள்ளிப் பெருக்கல் «-4», நீளத்தின் வர்க்கம் 4. வீழல் «-\mathbf v=(0,-2)». மீதமுள்ள «(3,0)», «\mathbf v»-க்குச் செங்குத்து."),
     ("The zero vector supplies no direction for projection. A dot product of zero means perpendicular directions only when both vectors are nonzero.",
      "பூச்சிய வெக்டருக்கு வீழல் காணத் திசை இல்லை. புள்ளிப் பெருக்கல் பூச்சியம் என்பது இரு வெக்டர்களும் பூச்சியமற்றபோது மட்டுமே செங்குத்துத் திசைகளைக் குறிக்கும்."),
-    scene="projection",
+    scene="spatialProjection",
 )
 
 PRODUCTS = lesson(
@@ -82,6 +84,7 @@ PRODUCTS = lesson(
      r"«2\mathbf i,3\mathbf j,-4\mathbf k» விளிம்புகளுக்கு குறியுடனான முப்பெருக்கல் «-24». இணைகரத் திண்மத்தின் கனஅளவு 24. அதே விளிம்புகளைக் கொண்ட நான்முகியின் கனஅளவு அதில் ஆறில் ஒன்று, 4."),
     ("Swapping two factors reverses the scalar triple product. Cross products are not associative, so keep the parentheses in a vector triple product.",
      "இரு காரணிகளை இடமாற்றினால் திசையிலி முப்பெருக்கலின் குறி மாறும். குறுக்குப் பெருக்கலுக்குச் சேர்ப்புப் பண்பு இல்லாததால் வெக்டர் முப்பெருக்கலின் அடைப்புகளைப் பேணுக."),
+    scene="spatialProducts",
 )
 
 PLANES = lesson(
@@ -98,6 +101,7 @@ PLANES = lesson(
      r"«z=2» தளத்தில் «(1,-3,5)» புள்ளியின் செங்குத்து அடி «(1,-3,2)», தொலைவு 3, பிம்பம் «(1,-3,-1)». «2x-y+2z=3» மற்றும் «2x-y+2z=12» இணைத் தளங்களுக்கு «|\mathbf n|=3» என்பதால் இடைப்பட்ட தொலைவு «|12-3|/3=3»."),
     (r"Let «\theta» be the angle between the line and plane and «\phi» the angle between the direction «\mathbf v» and normal «\mathbf n». Then «\sin\theta=|\cos\phi|». For parallel-plane distance, scale both equations to the same normal coefficients. If «\mathbf n\cdot\mathbf v=0», substitute a point on the line into the plane equation to check whether the line lies in the plane.",
      r"கோட்டுக்கும் தளத்துக்கும் இடையிலான கோணம் «\theta» எனவும், திசை வெக்டர் «\mathbf v»-க்கும் செங்குத்து வெக்டர் «\mathbf n»-க்கும் இடையிலான கோணம் «\phi» எனவும் கொள்க. அப்போது «\sin\theta=|\cos\phi|». இணைத் தளங்களின் தொலைவைக் காண அவற்றின் சமன்பாடுகளை ஒரே செங்குத்து வெக்டர் கிடைக்குமாறு மாற்றுக. «\mathbf n\cdot\mathbf v=0» எனில் கோட்டிலுள்ள ஒரு புள்ளியைத் தளச் சமன்பாட்டில் பிரதியிட்டுக் கோடு தளத்தில் உள்ளதா எனச் சரிபார்க்கவும்."),
+    scene="spatialLines",
 )
 
 LESSONS = [CIRCLE, CONICS, AXES, PROJECTION, PRODUCTS, PLANES]

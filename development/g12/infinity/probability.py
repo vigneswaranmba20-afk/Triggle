@@ -16,6 +16,7 @@ MASS = lesson(
      r"ஒன்றையொன்று சாராத இரு சமவாய்ப்பு நாணயச் சுண்டல்களில் தலைகளின் எண்ணிக்கை «0,1,2»-க்கு நிறைகள் «\tfrac{1}{4},\tfrac{1}{2},\tfrac{1}{4}». எனவே 0, 1 இரண்டும் சேர்ந்து «F(1)=\tfrac{3}{4}»."),
     ("Several outcomes can give the same number. In the two-toss case, HT and TH both contribute to mass at 1 and must both be counted.",
      "பல விளைவுகள் ஒரே எண்ணைத் தரலாம். இரு சுண்டல்களில் தலை–பூ, பூ–தலை இரண்டுமே 1 என்ற எண்ணுக்குப் பங்களிக்கின்றன. இரண்டையும் எண்ணுக."),
+    scene="massExperiment",
 )
 
 DENSITY = lesson(
@@ -31,6 +32,7 @@ DENSITY = lesson(
      r"PDF → CDF: «[0,1]»-இல் «f(x)=x», «(1,2]»-இல் «f(x)=2-x», பிற இடங்களில் 0 எனில் «[0,1]»-இல் «F(x)=\dfrac{x^2}{2}» («F(1)=\dfrac{1}{2}») மற்றும் «(1,2]»-இல் «F(x)=\dfrac{1}{2}+\int_1^x(2-t)\,dt=2x-\dfrac{x^2}{2}-1» («F(2)=1»). CDF → PDF: «x\ge 0»-க்கு «F(x)=1-e^{-2x}»-ஐ வகையிட்டால் «(0,\infty)»-இல் «f(x)=2e^{-2x}» மற்றும் «x<0»-இல் 0 கிடைக்கும்."),
     (r"A density value «f(x)» may exceed 1 (for instance «f(x)=2» on «[0,\tfrac{1}{2}]»). When building a piecewise CDF, never forget to add the accumulated constant «F(b)» from earlier pieces.",
      r"அடர்த்தி மதிப்பு «f(x)» 1-ஐவிட அதிகமாக இருக்கலாம் (எ.கா. «[0,\tfrac{1}{2}]»-இல் «f(x)=2»). துண்டுவாரித் திரள் பரவல் அமைக்கும்போது முந்தைய துண்டுகளின் திரண்ட மதிப்பு «F(b)»-ஐக் கூட்ட மறக்க வேண்டாம்."),
+    scene="densityInterval",
 )
 
 EXPECTATION = lesson(
@@ -46,6 +48,7 @@ EXPECTATION = lesson(
      "X ஆனது 0, 4 மதிப்புகளைத் தலா பாதி நிகழ்தகவுடன் பெற்றால் «E[X]=2», «E[X^2]=8». பரவற்படி 4. திட்ட விலக்கம் 2."),
     ("An expected value need not be a possible observation. Here X never equals its mean of 2.",
      "எதிர்பார்ப்பு ஒரு சாத்தியமான விளைவாகவே இருக்க வேண்டியதில்லை. இங்கு X அதன் சராசரி 2-ஐ எப்போதும் பெறாது."),
+    scene="probabilitySpread",
 )
 
 BINOMIAL = lesson(
@@ -76,6 +79,8 @@ OPERATIONS = lesson(
      r"«\mathbb Z_5»-இல் மட்டு 5 கூட்டலில் «3+4\equiv 2\pmod 5»; 0 சமனி (0-ஆம் நிரையும் நிரலும் «0,1,2,3,4»-ஐத் தரும்); «3+2\equiv 0» என்பதால் 3-ன் எதிருறுப்பு 2. «\mathbb Z_5\setminus\{0\}»-இல் மட்டு 5 பெருக்கலில் 1 சமனி; «2\cdot 3\equiv 1» என்பதால் 2, 3 ஒன்றிற்கொன்று பெருக்கல் எதிருறுப்புகள்."),
     (r"A symmetric table checks commutativity only—never associativity. Under multiplication modulo «m», zero never has a multiplicative inverse, and nonzero divisors of «m» lack inverses when «m» is composite.",
      r"சமச்சீர் அட்டவணை பரிமாற்றுப் பண்பை மட்டுமே காட்டும்—சேர்ப்புப் பண்பை அன்று. மட்டு «m» பெருக்கலில் பூச்சியத்திற்கு எதிருறுப்பு இல்லை; «m» பகு எண்ணாக இருந்தால் «m»-ன் காரணிகளுக்கும் பெருக்கல் எதிருறுப்பு இல்லை."),
+    scene="cayley",
+    extra_scene="booleanProduct",
 )
 
 LOGIC = lesson(

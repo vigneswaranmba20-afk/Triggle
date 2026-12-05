@@ -1,0 +1,3269 @@
+{
+  "baselineCommit": "1125f2bc8e8668fcbe03373720627e1dbad960ca",
+  "concepts": [
+    {
+      "id": "g12-ch1-determinant-area",
+      "chapter": 1,
+      "title": {
+        "en": "A determinant measures signed area",
+        "ta": "அணிக்கோவை குறியுடனான பரப்பளவை அளக்கிறது"
+      },
+      "route": "#concept/g12-ch1-determinant-area",
+      "textbookSections": [
+        {
+          "section": "1.2",
+          "pdf": {
+            "en": 10,
+            "ta": 10
+          },
+          "printed": {
+            "en": 2,
+            "ta": 2
+          }
+        }
+      ],
+      "baselineRepresentation": "determinant",
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "1.1",
+        "1.8"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "determinant",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "lab-0",
+      "chapter": 1,
+      "title": {
+        "en": "Rows, columns and cofactors",
+        "ta": "நிரைகள், நிரல்கள், இணைக்காரணிகள்"
+      },
+      "route": "#lab-0",
+      "textbookSections": [
+        {
+          "section": "1.2",
+          "pdf": {
+            "en": 10,
+            "ta": 10
+          },
+          "printed": {
+            "en": 2,
+            "ta": 2
+          }
+        }
+      ],
+      "baselineRepresentation": "legacy reader representation",
+      "baselineExplanation": "Legacy bilingual chapter lesson, with concept practice available",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "1.1",
+        "1.8"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "legacy reader representation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 10,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "lab-1",
+      "chapter": 1,
+      "title": {
+        "en": "Can an inverse undo a stretch?",
+        "ta": "நீட்சியை நேர்மாறு மீட்டெடுக்குமா?"
+      },
+      "route": "#lab-1",
+      "textbookSections": [
+        {
+          "section": "1.2",
+          "pdf": {
+            "en": 10,
+            "ta": 10
+          },
+          "printed": {
+            "en": 2,
+            "ta": 2
+          }
+        }
+      ],
+      "baselineRepresentation": "legacy reader representation",
+      "baselineExplanation": "Legacy bilingual chapter lesson, with concept practice available",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "1.1",
+        "1.8"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2025-mar-maths-q31"
+      ],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "legacy reader representation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 10,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "lab-2",
+      "chapter": 1,
+      "title": {
+        "en": "Order of multiplication",
+        "ta": "அணிப் பெருக்கலின் வரிசை"
+      },
+      "route": "#lab-2",
+      "textbookSections": [
+        {
+          "section": "1.2",
+          "pdf": {
+            "en": 10,
+            "ta": 10
+          },
+          "printed": {
+            "en": 2,
+            "ta": 2
+          }
+        }
+      ],
+      "baselineRepresentation": "legacy reader representation",
+      "baselineExplanation": "Legacy bilingual chapter lesson, with concept practice available",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "1.1",
+        "1.8"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "legacy reader representation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 10,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "lab-3",
+      "chapter": 1,
+      "title": {
+        "en": "Turn a point or its axes",
+        "ta": "புள்ளியைச் சுழற்றுவதா, அச்சுகளைச் சுழற்றுவதா?"
+      },
+      "route": "#lab-3",
+      "textbookSections": [
+        {
+          "section": "1.2",
+          "pdf": {
+            "en": 10,
+            "ta": 10
+          },
+          "printed": {
+            "en": 2,
+            "ta": 2
+          }
+        }
+      ],
+      "baselineRepresentation": "legacy reader representation",
+      "baselineExplanation": "Legacy bilingual chapter lesson, with concept practice available",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "1.1",
+        "1.8"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "legacy reader representation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 10,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "lab-4",
+      "chapter": 1,
+      "title": {
+        "en": "Encode and recover two letters",
+        "ta": "இரு எழுத்துகளைக் குறியாக்கி மீட்டல்"
+      },
+      "route": "#lab-4",
+      "textbookSections": [
+        {
+          "section": "1.2",
+          "pdf": {
+            "en": 10,
+            "ta": 10
+          },
+          "printed": {
+            "en": 2,
+            "ta": 2
+          }
+        }
+      ],
+      "baselineRepresentation": "legacy reader representation",
+      "baselineExplanation": "Legacy bilingual chapter lesson, with concept practice available",
+      "classification": "worked mathematical demonstration sufficient",
+      "rationale": "An encode-and-recover computation links the inverse to a concrete action.",
+      "exerciseNumbers": [
+        "1.1"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "legacy reader representation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 10,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "lab-5",
+      "chapter": 1,
+      "title": {
+        "en": "Elementary row operations",
+        "ta": "தொடக்கநிலை நிரைச் செயலிகள்"
+      },
+      "route": "#lab-5",
+      "textbookSections": [
+        {
+          "section": "1.3",
+          "pdf": {
+            "en": 24,
+            "ta": 25
+          },
+          "printed": {
+            "en": 16,
+            "ta": 17
+          }
+        }
+      ],
+      "baselineRepresentation": "legacy reader representation",
+      "baselineExplanation": "Legacy bilingual chapter lesson, with concept practice available",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "1.2"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "legacy reader representation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 10,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "lab-6",
+      "chapter": 1,
+      "title": {
+        "en": "Count independent rows",
+        "ta": "சார்பற்ற நிரைகளை எண்ணுதல்"
+      },
+      "route": "#lab-6",
+      "textbookSections": [
+        {
+          "section": "1.3",
+          "pdf": {
+            "en": 24,
+            "ta": 25
+          },
+          "printed": {
+            "en": 16,
+            "ta": 17
+          }
+        }
+      ],
+      "baselineRepresentation": "legacy reader representation",
+      "baselineExplanation": "Legacy bilingual chapter lesson, with concept practice available",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "1.2",
+        "1.8"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q31"
+      ],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "legacy reader representation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 10,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "lab-7",
+      "chapter": 1,
+      "title": {
+        "en": "One, none or infinitely many? (Linear systems)",
+        "ta": "ஒரு தீர்வா, தீர்வில்லையா, எண்ணற்ற தீர்வுகளா?"
+      },
+      "route": "#lab-7",
+      "textbookSections": [
+        {
+          "section": "1.5",
+          "pdf": {
+            "en": 46,
+            "ta": 49
+          },
+          "printed": {
+            "en": 38,
+            "ta": 41
+          }
+        }
+      ],
+      "baselineRepresentation": "legacy reader representation",
+      "baselineExplanation": "Legacy bilingual chapter lesson, with concept practice available",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "1.5",
+        "1.8"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q02",
+        "tn-dge-g12-2026-mar-maths-q41-a"
+      ],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "legacy reader representation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 10,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "lab-8",
+      "chapter": 1,
+      "title": {
+        "en": "When a parameter changes the rank",
+        "ta": "அளபுரு மாறும்போது தரம்"
+      },
+      "route": "#lab-8",
+      "textbookSections": [
+        {
+          "section": "1.5",
+          "pdf": {
+            "en": 46,
+            "ta": 49
+          },
+          "printed": {
+            "en": 38,
+            "ta": 41
+          }
+        }
+      ],
+      "baselineRepresentation": "legacy reader representation",
+      "baselineExplanation": "Legacy bilingual chapter lesson, with concept practice available",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "1.5",
+        "1.8"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "legacy reader representation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 10,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "lab-9",
+      "chapter": 1,
+      "title": {
+        "en": "Read matrix notation",
+        "ta": "அணிக் குறியீடுகளைப் படித்தல்"
+      },
+      "route": "#lab-9",
+      "textbookSections": [
+        {
+          "section": "1.5",
+          "pdf": {
+            "en": 46,
+            "ta": 49
+          },
+          "printed": {
+            "en": 38,
+            "ta": 41
+          }
+        }
+      ],
+      "baselineRepresentation": "legacy reader representation",
+      "baselineExplanation": "Legacy bilingual chapter lesson, with concept practice available",
+      "classification": "static visual representation sufficient",
+      "rationale": "Symbol legend and matrix layout make the access notation visible.",
+      "exerciseNumbers": [
+        "1.1"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "legacy reader representation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 10,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch2-complex-rotation",
+      "chapter": 2,
+      "title": {
+        "en": "Multiplication turns and scales",
+        "ta": "கலப்பெண் பெருக்கல் சுழற்சியும் அளவு மாற்றமும் செய்கிறது"
+      },
+      "route": "#concept/g12-ch2-complex-rotation",
+      "textbookSections": [
+        {
+          "section": "2.7",
+          "pdf": {
+            "en": 83,
+            "ta": 89
+          },
+          "printed": {
+            "en": 75,
+            "ta": 81
+          }
+        }
+      ],
+      "baselineRepresentation": "rotation",
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "2.8",
+        "2.9"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "rotation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "complex-lab-0",
+      "chapter": 2,
+      "title": {
+        "en": "Powers of i and 90° rotations",
+        "ta": "i-ன் அடுக்குகளும் 90° சுழற்சியும்"
+      },
+      "route": "#complex-lab-0",
+      "textbookSections": [
+        {
+          "section": "2.1",
+          "pdf": {
+            "en": 60,
+            "ta": 66
+          },
+          "printed": {
+            "en": 52,
+            "ta": 58
+          }
+        }
+      ],
+      "baselineRepresentation": "legacy reader representation",
+      "baselineExplanation": "Legacy bilingual chapter lesson, with concept practice available",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "2.1",
+        "2.9"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "legacy reader representation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 10,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "complex-lab-1",
+      "chapter": 2,
+      "title": {
+        "en": "Argand plane and vector addition",
+        "ta": "ஆர்கண்ட் தளமும் வெக்டர் கூட்டலும்"
+      },
+      "route": "#complex-lab-1",
+      "textbookSections": [
+        {
+          "section": "2.2",
+          "pdf": {
+            "en": 62,
+            "ta": 68
+          },
+          "printed": {
+            "en": 54,
+            "ta": 60
+          }
+        }
+      ],
+      "baselineRepresentation": "legacy reader representation",
+      "baselineExplanation": "Legacy bilingual chapter lesson, with concept practice available",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "2.2",
+        "2.9"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "legacy reader representation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 10,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "complex-lab-2",
+      "chapter": 2,
+      "title": {
+        "en": "Algebraic properties and inverses",
+        "ta": "இயற்கணிதப் பண்புகளும் நேர்மாறுகளும்"
+      },
+      "route": "#complex-lab-2",
+      "textbookSections": [
+        {
+          "section": "2.3",
+          "pdf": {
+            "en": 66,
+            "ta": 72
+          },
+          "printed": {
+            "en": 58,
+            "ta": 64
+          }
+        }
+      ],
+      "baselineRepresentation": "legacy reader representation",
+      "baselineExplanation": "Legacy bilingual chapter lesson, with concept practice available",
+      "classification": "worked mathematical demonstration sufficient",
+      "rationale": "A worked conjugate-based inverse and zero-domain restriction are central.",
+      "exerciseNumbers": [
+        "2.3",
+        "2.9"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "legacy reader representation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 10,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "complex-lab-3",
+      "chapter": 2,
+      "title": {
+        "en": "Conjugation as reflection",
+        "ta": "இணைக் கலப்பெண்ணும் பிரதிபலிப்பும்"
+      },
+      "route": "#complex-lab-3",
+      "textbookSections": [
+        {
+          "section": "2.4",
+          "pdf": {
+            "en": 68,
+            "ta": 74
+          },
+          "printed": {
+            "en": 60,
+            "ta": 66
+          }
+        }
+      ],
+      "baselineRepresentation": "legacy reader representation",
+      "baselineExplanation": "Legacy bilingual chapter lesson, with concept practice available",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "2.4",
+        "2.5",
+        "2.9"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q41-b"
+      ],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "legacy reader representation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 10,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "complex-lab-4",
+      "chapter": 2,
+      "title": {
+        "en": "Modulus and triangle inequality",
+        "ta": "மட்டு மதிப்பும் முக்கோண சமனிலியும்"
+      },
+      "route": "#complex-lab-4",
+      "textbookSections": [
+        {
+          "section": "2.5",
+          "pdf": {
+            "en": 74,
+            "ta": 80
+          },
+          "printed": {
+            "en": 66,
+            "ta": 72
+          }
+        }
+      ],
+      "baselineRepresentation": "legacy reader representation",
+      "baselineExplanation": "Legacy bilingual chapter lesson, with concept practice available",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "2.5",
+        "2.9"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2024-mar-maths-q04",
+        "tn-dge-g12-2024-mar-maths-q10"
+      ],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "legacy reader representation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "complex-lab-5",
+      "chapter": 2,
+      "title": {
+        "en": "Geometry and locus of complex numbers",
+        "ta": "கலப்பெண்களின் வடிவியலும் நியமப்பாதையும்"
+      },
+      "route": "#complex-lab-5",
+      "textbookSections": [
+        {
+          "section": "2.6",
+          "pdf": {
+            "en": 81,
+            "ta": 87
+          },
+          "printed": {
+            "en": 73,
+            "ta": 79
+          }
+        }
+      ],
+      "baselineRepresentation": "legacy reader representation",
+      "baselineExplanation": "Legacy bilingual chapter lesson, with concept practice available",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "2.6",
+        "2.9"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q03"
+      ],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "legacy reader representation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "complex-lab-6",
+      "chapter": 2,
+      "title": {
+        "en": "Polar form and principal argument",
+        "ta": "துருவ வடிவமும் முதன்மை வீச்சும்"
+      },
+      "route": "#complex-lab-6",
+      "textbookSections": [
+        {
+          "section": "2.7",
+          "pdf": {
+            "en": 83,
+            "ta": 89
+          },
+          "printed": {
+            "en": 75,
+            "ta": 81
+          }
+        }
+      ],
+      "baselineRepresentation": "legacy reader representation",
+      "baselineExplanation": "Legacy bilingual chapter lesson, with concept practice available",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "2.7",
+        "2.9"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2025-mar-maths-q22"
+      ],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "legacy reader representation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 10,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "complex-lab-7",
+      "chapter": 2,
+      "title": {
+        "en": "Multiplication as rotation and scaling",
+        "ta": "சுழற்சியும் அளவுமாற்றமும் ஆகப் பெருக்கல்"
+      },
+      "route": "#complex-lab-7",
+      "textbookSections": [
+        {
+          "section": "2.7",
+          "pdf": {
+            "en": 83,
+            "ta": 89
+          },
+          "printed": {
+            "en": 75,
+            "ta": 81
+          }
+        }
+      ],
+      "baselineRepresentation": "legacy reader representation",
+      "baselineExplanation": "Legacy bilingual chapter lesson, with concept practice available",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "2.8"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "legacy reader representation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 10,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "complex-lab-8",
+      "chapter": 2,
+      "title": {
+        "en": "De Moivre's theorem and nth roots on a circle",
+        "ta": "டி மாய்வர் தேற்றமும் வட்டத்தில் n-ஆம் படி மூலங்களும்"
+      },
+      "route": "#complex-lab-8",
+      "textbookSections": [
+        {
+          "section": "2.8",
+          "pdf": {
+            "en": 91,
+            "ta": 97
+          },
+          "printed": {
+            "en": 83,
+            "ta": 89
+          }
+        }
+      ],
+      "baselineRepresentation": "legacy reader representation",
+      "baselineExplanation": "Legacy bilingual chapter lesson, with concept practice available",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "2.8",
+        "2.9"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q04",
+        "tn-dge-g12-2025-mar-maths-q42-a"
+      ],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "legacy reader representation",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch3-polynomial-roots",
+      "chapter": 3,
+      "title": {
+        "en": "Read roots from factors and graphs",
+        "ta": "காரணிகளிலிருந்தும் வரைபடத்திலிருந்தும் மூலங்களை அறிதல்"
+      },
+      "route": "#concept/g12-ch3-polynomial-roots",
+      "textbookSections": [
+        {
+          "section": "3.2",
+          "pdf": {
+            "en": 107,
+            "ta": 113
+          },
+          "printed": {
+            "en": 99,
+            "ta": 105
+          }
+        },
+        {
+          "section": "3.4",
+          "pdf": {
+            "en": 115,
+            "ta": 123
+          },
+          "printed": {
+            "en": 107,
+            "ta": 115
+          }
+        }
+      ],
+      "baselineRepresentation": "roots",
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "3.1",
+        "3.7"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q23",
+        "tn-dge-g12-2025-mar-maths-q29",
+        "tn-dge-g12-2024-mar-maths-q20"
+      ],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "roots",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch3-vieta-transformations",
+      "chapter": 3,
+      "title": {
+        "en": "Build and transform equations using Vieta",
+        "ta": "வியட்டாவின் விதியால் சமன்பாடுகளை அமைத்தலும் உருமாற்றுதலும்"
+      },
+      "route": "#concept/g12-ch3-vieta-transformations",
+      "textbookSections": [
+        {
+          "section": "3.3",
+          "pdf": {
+            "en": 108,
+            "ta": 115
+          },
+          "printed": {
+            "en": 100,
+            "ta": 107
+          }
+        },
+        {
+          "section": "3.7",
+          "pdf": {
+            "en": 121,
+            "ta": 131
+          },
+          "printed": {
+            "en": 113,
+            "ta": 123
+          }
+        }
+      ],
+      "baselineRepresentation": null,
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "beneficial interaction",
+      "rationale": "Translate roots and compare the shifted polynomial with the original.",
+      "exerciseNumbers": [
+        "3.2",
+        "3.7"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "shiftedRoots",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 10,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch3-polynomial-intersections",
+      "chapter": 3,
+      "title": {
+        "en": "Count intersections using a polynomial",
+        "ta": "பல்லுறுப்புக்கோவையால் வெட்டுப்புள்ளிகளை எண்ணுதல்"
+      },
+      "route": "#concept/g12-ch3-polynomial-intersections",
+      "textbookSections": [
+        {
+          "section": "3.5",
+          "pdf": {
+            "en": 119,
+            "ta": 129
+          },
+          "printed": {
+            "en": 111,
+            "ta": 121
+          }
+        }
+      ],
+      "baselineRepresentation": null,
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "essential interaction",
+      "rationale": "Vary a horizontal line to expose tangency and real intersection counts.",
+      "exerciseNumbers": [
+        "3.2"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "intersection",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 10,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch3-higher-degree-equations",
+      "chapter": 3,
+      "title": {
+        "en": "Find and bound higher-degree roots",
+        "ta": "உயர்படிச் சமன்பாடுகளின் மூலங்களைக் கண்டறிதலும் வரம்பிடுதலும்"
+      },
+      "route": "#concept/g12-ch3-higher-degree-equations",
+      "textbookSections": [
+        {
+          "section": "3.6",
+          "pdf": {
+            "en": 120,
+            "ta": 130
+          },
+          "printed": {
+            "en": 112,
+            "ta": 122
+          }
+        },
+        {
+          "section": "3.7",
+          "pdf": {
+            "en": 121,
+            "ta": 131
+          },
+          "printed": {
+            "en": 113,
+            "ta": 123
+          }
+        },
+        {
+          "section": "3.8",
+          "pdf": {
+            "en": 126,
+            "ta": 137
+          },
+          "printed": {
+            "en": 118,
+            "ta": 129
+          }
+        },
+        {
+          "section": "3.9",
+          "pdf": {
+            "en": 132,
+            "ta": 143
+          },
+          "printed": {
+            "en": 124,
+            "ta": 135
+          }
+        }
+      ],
+      "baselineRepresentation": null,
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "beneficial interaction",
+      "rationale": "Compare repeated and simple real roots with non-real pairs.",
+      "exerciseNumbers": [
+        "3.5",
+        "3.6",
+        "3.7"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2025-mar-maths-q43-a"
+      ],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "repeatedRoots",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 10,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch4-principal-inverse-branches",
+      "chapter": 4,
+      "title": {
+        "en": "Choose one angle for each trigonometric value",
+        "ta": "ஒவ்வொரு முக்கோணவியல் மதிப்புக்கும் ஒரு கோணத்தைத் தேர்ந்தெடுத்தல்"
+      },
+      "route": "#concept/g12-ch4-principal-inverse-branches",
+      "textbookSections": [
+        {
+          "section": "4.2",
+          "pdf": {
+            "en": 138,
+            "ta": 151
+          },
+          "printed": {
+            "en": 130,
+            "ta": 143
+          }
+        },
+        {
+          "section": "4.3",
+          "pdf": {
+            "en": 141,
+            "ta": 154
+          },
+          "printed": {
+            "en": 133,
+            "ta": 146
+          }
+        },
+        {
+          "section": "4.4",
+          "pdf": {
+            "en": 146,
+            "ta": 160
+          },
+          "printed": {
+            "en": 138,
+            "ta": 152
+          }
+        },
+        {
+          "section": "4.5",
+          "pdf": {
+            "en": 151,
+            "ta": 165
+          },
+          "printed": {
+            "en": 143,
+            "ta": 157
+          }
+        },
+        {
+          "section": "4.9",
+          "pdf": {
+            "en": 161,
+            "ta": 176
+          },
+          "printed": {
+            "en": 153,
+            "ta": 168
+          }
+        }
+      ],
+      "baselineRepresentation": "inverse",
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "4.2",
+        "4.6"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2025-mar-maths-q08",
+        "tn-dge-g12-2025-mar-maths-q23"
+      ],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "inverse",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch4-reciprocal-trig-inverses",
+      "chapter": 4,
+      "title": {
+        "en": "Inverse cosecant, secant and cotangent",
+        "ta": "நேர்மாறு கொசீகண்ட், சீகண்ட், கோடேன்ஜென்ட்"
+      },
+      "route": "#concept/g12-ch4-reciprocal-trig-inverses",
+      "textbookSections": [
+        {
+          "section": "4.6",
+          "pdf": {
+            "en": 156,
+            "ta": 171
+          },
+          "printed": {
+            "en": 148,
+            "ta": 163
+          }
+        },
+        {
+          "section": "4.7",
+          "pdf": {
+            "en": 157,
+            "ta": 173
+          },
+          "printed": {
+            "en": 149,
+            "ta": 165
+          }
+        },
+        {
+          "section": "4.8",
+          "pdf": {
+            "en": 159,
+            "ta": 175
+          },
+          "printed": {
+            "en": 151,
+            "ta": 167
+          }
+        }
+      ],
+      "baselineRepresentation": "reciprocalTrig",
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "4.4",
+        "4.6"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "reciprocalTrig",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch4-inverse-trig-identities",
+      "chapter": 4,
+      "title": {
+        "en": "Check ranges before simplifying inverse identities",
+        "ta": "நேர்மாற்று முற்றொருமைகளைச் சுருக்கும் முன் வீச்சகத்தைச் சரிபார்த்தல்"
+      },
+      "route": "#concept/g12-ch4-inverse-trig-identities",
+      "textbookSections": [
+        {
+          "section": "4.10",
+          "pdf": {
+            "en": 163,
+            "ta": 179
+          },
+          "printed": {
+            "en": 155,
+            "ta": 171
+          }
+        }
+      ],
+      "baselineRepresentation": null,
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "essential interaction",
+      "rationale": "Compare an angle with the principal branch returned by inverse composition.",
+      "exerciseNumbers": [
+        "4.5",
+        "4.6"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q24",
+        "tn-dge-g12-2026-mar-maths-q33",
+        "tn-dge-g12-2025-mar-maths-q34"
+      ],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "principalIdentity",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 10,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch5-circle-tangent-normal",
+      "chapter": 5,
+      "title": {
+        "en": "Locate a circle and find its tangent",
+        "ta": "வட்டத்தையும் அதன் தொடுகோட்டையும் கண்டறிதல்"
+      },
+      "route": "#concept/g12-ch5-circle-tangent-normal",
+      "textbookSections": [
+        {
+          "section": "5.2",
+          "pdf": {
+            "en": 181,
+            "ta": 198
+          },
+          "printed": {
+            "en": 173,
+            "ta": 190
+          }
+        }
+      ],
+      "baselineRepresentation": null,
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "essential interaction",
+      "rationale": "Move the point of contact through axial cases and observe perpendicular lines.",
+      "exerciseNumbers": [
+        "5.1",
+        "5.2",
+        "5.6"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q25"
+      ],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "circleTangent",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 10,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch5-focus-and-directrix",
+      "chapter": 5,
+      "title": {
+        "en": "Build a conic by measuring distances",
+        "ta": "தொலைவுகளின் விகிதத்தால் கூம்பு வளைவரையை அமைத்தல்"
+      },
+      "route": "#concept/g12-ch5-focus-and-directrix",
+      "textbookSections": [
+        {
+          "section": "5.3",
+          "pdf": {
+            "en": 190,
+            "ta": 208
+          },
+          "printed": {
+            "en": 182,
+            "ta": 200
+          }
+        },
+        {
+          "section": "5.4",
+          "pdf": {
+            "en": 205,
+            "ta": 223
+          },
+          "printed": {
+            "en": 197,
+            "ta": 215
+          }
+        }
+      ],
+      "baselineRepresentation": "parabola",
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "essential interaction",
+      "rationale": "Connect a double-cone cross-section to the 2D conic and equal-distance rule.",
+      "exerciseNumbers": [
+        "5.3",
+        "5.5",
+        "5.6"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q46-b",
+        "tn-dge-g12-2025-mar-maths-q44-a",
+        "tn-dge-g12-2024-mar-maths-q44-a"
+      ],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "parabola",
+      "candidateSupplementalScene": "spatialConic",
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch5-ellipse-hyperbola-parameters",
+      "chapter": 5,
+      "title": {
+        "en": "Axes, tangents, normals and real-life conics",
+        "ta": "கூம்பு வளைவரைகளின் அச்சுகள், தொடுகோடுகள், செங்குத்துக்கோடுகள், பயன்பாடுகள்"
+      },
+      "route": "#concept/g12-ch5-ellipse-hyperbola-parameters",
+      "textbookSections": [
+        {
+          "section": "5.3",
+          "pdf": {
+            "en": 190,
+            "ta": 208
+          },
+          "printed": {
+            "en": 182,
+            "ta": 200
+          }
+        },
+        {
+          "section": "5.5",
+          "pdf": {
+            "en": 207,
+            "ta": 225
+          },
+          "printed": {
+            "en": 199,
+            "ta": 217
+          }
+        },
+        {
+          "section": "5.6",
+          "pdf": {
+            "en": 209,
+            "ta": 228
+          },
+          "printed": {
+            "en": 201,
+            "ta": 220
+          }
+        },
+        {
+          "section": "5.7",
+          "pdf": {
+            "en": 215,
+            "ta": 233
+          },
+          "printed": {
+            "en": 207,
+            "ta": 225
+          }
+        }
+      ],
+      "baselineRepresentation": "conicEccentricity",
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "beneficial interaction",
+      "rationale": "Reuse the eccentricity scene and relate the axes to the slicing model.",
+      "exerciseNumbers": [
+        "5.4",
+        "5.5",
+        "5.6"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q44-a",
+        "tn-dge-g12-2025-mar-maths-q18",
+        "tn-dge-g12-2024-mar-maths-q03"
+      ],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "conicEccentricity",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch6-vector-projection",
+      "chapter": 6,
+      "title": {
+        "en": "Use the dot product to read a projection",
+        "ta": "புள்ளிப் பெருக்கலால் வெக்டர் வீழலை அறிதல்"
+      },
+      "route": "#concept/g12-ch6-vector-projection",
+      "textbookSections": [
+        {
+          "section": "6.2",
+          "pdf": {
+            "en": 230,
+            "ta": 250
+          },
+          "printed": {
+            "en": 222,
+            "ta": 242
+          }
+        },
+        {
+          "section": "6.3",
+          "pdf": {
+            "en": 232,
+            "ta": 252
+          },
+          "printed": {
+            "en": 224,
+            "ta": 244
+          }
+        }
+      ],
+      "baselineRepresentation": "projection",
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "essential interaction",
+      "rationale": "Replace the horizontal 2D restriction with two spatial vectors and a perpendicular projection.",
+      "exerciseNumbers": [
+        "6.10",
+        "6.2"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "flagship",
+      "status": "implemented",
+      "candidatePrimaryScene": "spatialProjection",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch6-cross-and-triple-products",
+      "chapter": 6,
+      "title": {
+        "en": "Area, volume and order in vector products",
+        "ta": "வெக்டர் பெருக்கலில் பரப்பு, கனஅளவு, வரிசை"
+      },
+      "route": "#concept/g12-ch6-cross-and-triple-products",
+      "textbookSections": [
+        {
+          "section": "6.3",
+          "pdf": {
+            "en": 232,
+            "ta": 252
+          },
+          "printed": {
+            "en": 224,
+            "ta": 244
+          }
+        },
+        {
+          "section": "6.4",
+          "pdf": {
+            "en": 239,
+            "ta": 260
+          },
+          "printed": {
+            "en": 231,
+            "ta": 252
+          }
+        },
+        {
+          "section": "6.5",
+          "pdf": {
+            "en": 246,
+            "ta": 267
+          },
+          "printed": {
+            "en": 238,
+            "ta": 259
+          }
+        },
+        {
+          "section": "6.6",
+          "pdf": {
+            "en": 247,
+            "ta": 269
+          },
+          "printed": {
+            "en": 239,
+            "ta": 261
+          }
+        }
+      ],
+      "baselineRepresentation": null,
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "essential interaction",
+      "rationale": "Show oriented area, scalar triple product and vanishing volume in spatial coordinates.",
+      "exerciseNumbers": [
+        "6.10",
+        "6.4"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q08",
+        "tn-dge-g12-2025-mar-maths-q19",
+        "tn-dge-g12-2023-mar-maths-q06"
+      ],
+      "priority": "flagship",
+      "status": "implemented",
+      "candidatePrimaryScene": "spatialProducts",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 10,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch6-lines-planes-and-reflection",
+      "chapter": 6,
+      "title": {
+        "en": "Lines, skew distances, planes and reflection",
+        "ta": "கோடுகள், வெட்டாக்கோட்டுத் தொலைவு, தளங்கள், எதிரொளிப்பு"
+      },
+      "route": "#concept/g12-ch6-lines-planes-and-reflection",
+      "textbookSections": [
+        {
+          "section": "6.7",
+          "pdf": {
+            "en": 250,
+            "ta": 272
+          },
+          "printed": {
+            "en": 242,
+            "ta": 264
+          }
+        },
+        {
+          "section": "6.8",
+          "pdf": {
+            "en": 263,
+            "ta": 287
+          },
+          "printed": {
+            "en": 255,
+            "ta": 279
+          }
+        },
+        {
+          "section": "6.9",
+          "pdf": {
+            "en": 281,
+            "ta": 308
+          },
+          "printed": {
+            "en": 273,
+            "ta": 300
+          }
+        },
+        {
+          "section": "6.10",
+          "pdf": {
+            "en": 282,
+            "ta": 309
+          },
+          "printed": {
+            "en": 274,
+            "ta": 301
+          }
+        }
+      ],
+      "baselineRepresentation": null,
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "essential interaction",
+      "rationale": "Show perpendicular separation, intersections, projection and reflection in spatial coordinates.",
+      "exerciseNumbers": [
+        "6.10",
+        "6.4",
+        "6.6",
+        "6.7",
+        "6.8"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q09",
+        "tn-dge-g12-2026-mar-maths-q34",
+        "tn-dge-g12-2026-mar-maths-q47-b",
+        "tn-dge-g12-2023-mar-maths-q02",
+        "tn-dge-g12-2023-mar-maths-q26"
+      ],
+      "priority": "flagship",
+      "status": "implemented",
+      "candidatePrimaryScene": "spatialLines",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 10,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch7-secant-to-tangent",
+      "chapter": 7,
+      "title": {
+        "en": "From average rate to instantaneous rate",
+        "ta": "சராசரி வீதத்திலிருந்து கணநேர வீதத்திற்கு"
+      },
+      "route": "#concept/g12-ch7-secant-to-tangent",
+      "textbookSections": [
+        {
+          "section": "7.2",
+          "pdf": {
+            "en": 6,
+            "ta": 6
+          },
+          "printed": {
+            "en": 2,
+            "ta": 2
+          }
+        }
+      ],
+      "baselineRepresentation": "secant",
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "7.1",
+        "7.10"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q47-a",
+        "tn-dge-g12-2023-mar-maths-q12"
+      ],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "secant",
+      "candidateSupplementalScene": "motion",
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch7-mean-value-theorem",
+      "chapter": 7,
+      "title": {
+        "en": "When a tangent matches the average slope",
+        "ta": "தொடுகோட்டுச் சாய்வு சராசரிச் சாய்வுக்குச் சமமாகும் போது"
+      },
+      "route": "#concept/g12-ch7-mean-value-theorem",
+      "textbookSections": [
+        {
+          "section": "7.3",
+          "pdf": {
+            "en": 19,
+            "ta": 20
+          },
+          "printed": {
+            "en": 15,
+            "ta": 16
+          }
+        }
+      ],
+      "baselineRepresentation": null,
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "essential interaction",
+      "rationale": "Compare the chord with its parallel tangent and include a Rolle case.",
+      "exerciseNumbers": [
+        "7.10",
+        "7.3"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q11",
+        "tn-dge-g12-2024-mar-maths-q11"
+      ],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "meanValue",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 10,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch7-series-and-indeterminate-forms",
+      "chapter": 7,
+      "title": {
+        "en": "Use local expansions and limits carefully",
+        "ta": "தொடர் விரிவுகளையும் எல்லைகளையும் கவனமாகப் பயன்படுத்துதல்"
+      },
+      "route": "#concept/g12-ch7-series-and-indeterminate-forms",
+      "textbookSections": [
+        {
+          "section": "7.4",
+          "pdf": {
+            "en": 26,
+            "ta": 27
+          },
+          "printed": {
+            "en": 22,
+            "ta": 23
+          }
+        },
+        {
+          "section": "7.5",
+          "pdf": {
+            "en": 29,
+            "ta": 30
+          },
+          "printed": {
+            "en": 25,
+            "ta": 26
+          }
+        }
+      ],
+      "baselineRepresentation": null,
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "beneficial interaction",
+      "rationale": "Compare a function and successively higher-order polynomials near the center.",
+      "exerciseNumbers": [
+        "7.10",
+        "7.5"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2025-mar-maths-q39"
+      ],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "maclaurin",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 10,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch7-extrema-and-curve-sketching",
+      "chapter": 7,
+      "title": {
+        "en": "Extrema, asymptotes and complete curve sketching",
+        "ta": "உச்ச மதிப்புகள், தொலைத்தொடுகோடுகள், முழுமையான வளைவரை வரைதல்"
+      },
+      "route": "#concept/g12-ch7-extrema-and-curve-sketching",
+      "textbookSections": [
+        {
+          "section": "7.6",
+          "pdf": {
+            "en": 36,
+            "ta": 37
+          },
+          "printed": {
+            "en": 32,
+            "ta": 33
+          }
+        },
+        {
+          "section": "7.7",
+          "pdf": {
+            "en": 44,
+            "ta": 45
+          },
+          "printed": {
+            "en": 40,
+            "ta": 41
+          }
+        },
+        {
+          "section": "7.8",
+          "pdf": {
+            "en": 48,
+            "ta": 50
+          },
+          "printed": {
+            "en": 44,
+            "ta": 46
+          }
+        },
+        {
+          "section": "7.9",
+          "pdf": {
+            "en": 51,
+            "ta": 54
+          },
+          "printed": {
+            "en": 47,
+            "ta": 50
+          }
+        },
+        {
+          "section": "7.10",
+          "pdf": {
+            "en": 54,
+            "ta": 56
+          },
+          "printed": {
+            "en": 50,
+            "ta": 52
+          }
+        }
+      ],
+      "baselineRepresentation": "asymptote",
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "7.10",
+        "7.8"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q26",
+        "tn-dge-g12-2026-mar-maths-q43-b",
+        "tn-dge-g12-2025-mar-maths-q15",
+        "tn-dge-g12-2023-mar-maths-q09",
+        "tn-dge-g12-2022-may-maths-q09",
+        "tn-dge-g12-2022-may-maths-q15"
+      ],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "asymptote",
+      "candidateSupplementalScene": "curveShape",
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch8-differentials-and-linearization",
+      "chapter": 8,
+      "title": {
+        "en": "Linearization, tangent planes and approximation error",
+        "ta": "நேரியல் தோராயம், தொடுதளம், தோராயப் பிழை"
+      },
+      "route": "#concept/g12-ch8-differentials-and-linearization",
+      "textbookSections": [
+        {
+          "section": "8.2",
+          "pdf": {
+            "en": 64,
+            "ta": 67
+          },
+          "printed": {
+            "en": 60,
+            "ta": 63
+          }
+        },
+        {
+          "section": "8.6",
+          "pdf": {
+            "en": 84,
+            "ta": 87
+          },
+          "printed": {
+            "en": 80,
+            "ta": 83
+          }
+        }
+      ],
+      "baselineRepresentation": "tangentPlane",
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "essential interaction",
+      "rationale": "Tie signed approximation error to the surface and tangent plane.",
+      "exerciseNumbers": [
+        "8.1",
+        "8.8"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q12",
+        "tn-dge-g12-2026-mar-maths-q36"
+      ],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "tangentPlane",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch8-two-variable-limits",
+      "chapter": 8,
+      "title": {
+        "en": "Approach a point along more than one path",
+        "ta": "ஒரு புள்ளியைப் பல பாதைகளில் அணுகுதல்"
+      },
+      "route": "#concept/g12-ch8-two-variable-limits",
+      "textbookSections": [
+        {
+          "section": "8.4",
+          "pdf": {
+            "en": 74,
+            "ta": 78
+          },
+          "printed": {
+            "en": 70,
+            "ta": 74
+          }
+        }
+      ],
+      "baselineRepresentation": null,
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "essential interaction",
+      "rationale": "Compare distinct approach paths and keep the limit caveat visible.",
+      "exerciseNumbers": [
+        "8.3"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "spatialLimits",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 10,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch8-partial-derivative-slices",
+      "chapter": 8,
+      "title": {
+        "en": "Partial derivatives, multivariable chain rule and Euler’s theorem",
+        "ta": "பகுதி வகைக்கெழுக்கள், பலமாறிச் சங்கிலி விதி, ஆய்லர் தேற்றம்"
+      },
+      "route": "#concept/g12-ch8-partial-derivative-slices",
+      "textbookSections": [
+        {
+          "section": "8.3",
+          "pdf": {
+            "en": 72,
+            "ta": 75
+          },
+          "printed": {
+            "en": 68,
+            "ta": 71
+          }
+        },
+        {
+          "section": "8.5",
+          "pdf": {
+            "en": 78,
+            "ta": 81
+          },
+          "printed": {
+            "en": 74,
+            "ta": 77
+          }
+        },
+        {
+          "section": "8.6",
+          "pdf": {
+            "en": 84,
+            "ta": 87
+          },
+          "printed": {
+            "en": 80,
+            "ta": 83
+          }
+        }
+      ],
+      "baselineRepresentation": "slice",
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "essential interaction",
+      "rationale": "Link the two directional slices to the same point on a surface.",
+      "exerciseNumbers": [
+        "8.2",
+        "8.4",
+        "8.8"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2025-mar-maths-q36",
+        "tn-dge-g12-2022-may-maths-q25"
+      ],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "slice",
+      "candidateSupplementalScene": "spatialSurface",
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch9-rectangles-to-integral",
+      "chapter": 9,
+      "title": {
+        "en": "From rectangles to a definite integral",
+        "ta": "செவ்வகங்களிலிருந்து வரையறுத்தத் தொகைக்கு"
+      },
+      "route": "#concept/g12-ch9-rectangles-to-integral",
+      "textbookSections": [
+        {
+          "section": "9.2",
+          "pdf": {
+            "en": 96,
+            "ta": 100
+          },
+          "printed": {
+            "en": 92,
+            "ta": 96
+          }
+        }
+      ],
+      "baselineRepresentation": "riemann",
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "9.1"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "riemann",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch9-signed-area-and-definite-integral",
+      "chapter": 9,
+      "title": {
+        "en": "Separate signed accumulation from area",
+        "ta": "குறியுடனான திரட்சியையும் பரப்பளவையும் வேறுபடுத்துதல்"
+      },
+      "route": "#concept/g12-ch9-signed-area-and-definite-integral",
+      "textbookSections": [
+        {
+          "section": "9.2",
+          "pdf": {
+            "en": 96,
+            "ta": 100
+          },
+          "printed": {
+            "en": 92,
+            "ta": 96
+          }
+        },
+        {
+          "section": "9.3",
+          "pdf": {
+            "en": 102,
+            "ta": 106
+          },
+          "printed": {
+            "en": 98,
+            "ta": 102
+          }
+        },
+        {
+          "section": "9.8",
+          "pdf": {
+            "en": 126,
+            "ta": 131
+          },
+          "printed": {
+            "en": 122,
+            "ta": 127
+          }
+        }
+      ],
+      "baselineRepresentation": "signedArea",
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "9.10",
+        "9.6"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "signedArea",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch9-improper-reduction-gamma-integrals",
+      "chapter": 9,
+      "title": {
+        "en": "Reduction recurrences, gamma integrals and convergence",
+        "ta": "குறைப்புச் சூத்திரங்கள், காமா தொகைகள், ஒருங்கல் நிபந்தனைகள்"
+      },
+      "route": "#concept/g12-ch9-improper-reduction-gamma-integrals",
+      "textbookSections": [
+        {
+          "section": "9.4",
+          "pdf": {
+            "en": 117,
+            "ta": 122
+          },
+          "printed": {
+            "en": 113,
+            "ta": 118
+          }
+        },
+        {
+          "section": "9.5",
+          "pdf": {
+            "en": 119,
+            "ta": 124
+          },
+          "printed": {
+            "en": 115,
+            "ta": 120
+          }
+        },
+        {
+          "section": "9.6",
+          "pdf": {
+            "en": 121,
+            "ta": 126
+          },
+          "printed": {
+            "en": 117,
+            "ta": 122
+          }
+        },
+        {
+          "section": "9.7",
+          "pdf": {
+            "en": 124,
+            "ta": 129
+          },
+          "printed": {
+            "en": 120,
+            "ta": 125
+          }
+        }
+      ],
+      "baselineRepresentation": null,
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "beneficial interaction",
+      "rationale": "Compare finite cutoffs for a convergent and a divergent integral.",
+      "exerciseNumbers": [
+        "9.10",
+        "9.5"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "improperPower",
+      "candidateSupplementalScene": "gammaRecurrence",
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 10,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch9-area-between-curves-and-volume",
+      "chapter": 9,
+      "title": {
+        "en": "Vertical or horizontal slices for area and volume",
+        "ta": "பரப்பு மற்றும் கனஅளவுக்குச் செங்குத்து மற்றும் கிடைத் துண்டுகள்"
+      },
+      "route": "#concept/g12-ch9-area-between-curves-and-volume",
+      "textbookSections": [
+        {
+          "section": "9.8",
+          "pdf": {
+            "en": 126,
+            "ta": 131
+          },
+          "printed": {
+            "en": 122,
+            "ta": 127
+          }
+        },
+        {
+          "section": "9.9",
+          "pdf": {
+            "en": 139,
+            "ta": 145
+          },
+          "printed": {
+            "en": 135,
+            "ta": 141
+          }
+        }
+      ],
+      "baselineRepresentation": null,
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "essential interaction",
+      "rationale": "Relate shaded slices, cross-sectional area and solids of revolution.",
+      "exerciseNumbers": [
+        "9.10",
+        "9.9"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2025-mar-maths-q42-b",
+        "tn-dge-g12-2024-mar-maths-q01",
+        "tn-dge-g12-2023-mar-maths-q11"
+      ],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "spatialVolume",
+      "candidateSupplementalScene": "horizontalSlices",
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 10,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch10-differential-equation-families",
+      "chapter": 10,
+      "title": {
+        "en": "A differential equation describes a family",
+        "ta": "வகைக்கெழுச் சமன்பாடு வளைவரைக் குடும்பத்தை விளக்குகிறது"
+      },
+      "route": "#concept/g12-ch10-differential-equation-families",
+      "textbookSections": [
+        {
+          "section": "10.2",
+          "pdf": {
+            "en": 149,
+            "ta": 157
+          },
+          "printed": {
+            "en": 145,
+            "ta": 153
+          }
+        },
+        {
+          "section": "10.3",
+          "pdf": {
+            "en": 153,
+            "ta": 160
+          },
+          "printed": {
+            "en": 149,
+            "ta": 156
+          }
+        },
+        {
+          "section": "10.4",
+          "pdf": {
+            "en": 155,
+            "ta": 162
+          },
+          "printed": {
+            "en": 151,
+            "ta": 158
+          }
+        },
+        {
+          "section": "10.5",
+          "pdf": {
+            "en": 159,
+            "ta": 167
+          },
+          "printed": {
+            "en": 155,
+            "ta": 163
+          }
+        }
+      ],
+      "baselineRepresentation": "ode",
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "beneficial interaction",
+      "rationale": "Vary the initial condition in a family of curves and show the equilibrium.",
+      "exerciseNumbers": [
+        "10.4",
+        "10.9"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q17",
+        "tn-dge-g12-2025-mar-maths-q46-b",
+        "tn-dge-g12-2024-mar-maths-q07"
+      ],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "ode",
+      "candidateSupplementalScene": "population",
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch10-first-order-ode-methods",
+      "chapter": 10,
+      "title": {
+        "en": "First-order ODE methods, equilibria and applications",
+        "ta": "முதல் வரிசை வகைக்கெழுச் சமன்பாட்டு முறைகள், சமநிலைத் தீர்வுகள், பயன்பாடுகள்"
+      },
+      "route": "#concept/g12-ch10-first-order-ode-methods",
+      "textbookSections": [
+        {
+          "section": "10.6",
+          "pdf": {
+            "en": 162,
+            "ta": 170
+          },
+          "printed": {
+            "en": 158,
+            "ta": 166
+          }
+        },
+        {
+          "section": "10.7",
+          "pdf": {
+            "en": 170,
+            "ta": 179
+          },
+          "printed": {
+            "en": 166,
+            "ta": 175
+          }
+        },
+        {
+          "section": "10.8",
+          "pdf": {
+            "en": 174,
+            "ta": 183
+          },
+          "printed": {
+            "en": 170,
+            "ta": 179
+          }
+        }
+      ],
+      "baselineRepresentation": "cooling",
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "beneficial interaction",
+      "rationale": "Keep the cooling scene and compare temperatures below, at and above ambient.",
+      "exerciseNumbers": [
+        "10.7",
+        "10.9"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2025-mar-maths-q43-b",
+        "tn-dge-g12-2023-mar-maths-q04"
+      ],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "cooling",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch11-random-variables-and-mass",
+      "chapter": 11,
+      "title": {
+        "en": "Turn outcomes into a mass function",
+        "ta": "விளைவுகளை நிகழ்தகவு நிறைச் சார்பாக மாற்றுதல்"
+      },
+      "route": "#concept/g12-ch11-random-variables-and-mass",
+      "textbookSections": [
+        {
+          "section": "11.2",
+          "pdf": {
+            "en": 183,
+            "ta": 194
+          },
+          "printed": {
+            "en": 179,
+            "ta": 190
+          }
+        },
+        {
+          "section": "11.3",
+          "pdf": {
+            "en": 188,
+            "ta": 199
+          },
+          "printed": {
+            "en": 184,
+            "ta": 195
+          }
+        }
+      ],
+      "baselineRepresentation": null,
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "essential interaction",
+      "rationale": "Map outcomes to mass and compare seeded frequencies with probabilities.",
+      "exerciseNumbers": [
+        "11.2",
+        "11.6"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q46-a"
+      ],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "massExperiment",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 10,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch11-density-and-cumulative-probability",
+      "chapter": 11,
+      "title": {
+        "en": "Density, piecewise CDF conversion and interval probability",
+        "ta": "அடர்த்தி, துண்டுவாரித் திரள் பரவல் மாற்றம், இடைவெளி நிகழ்தகவு"
+      },
+      "route": "#concept/g12-ch11-density-and-cumulative-probability",
+      "textbookSections": [
+        {
+          "section": "11.4",
+          "pdf": {
+            "en": 199,
+            "ta": 210
+          },
+          "printed": {
+            "en": 195,
+            "ta": 206
+          }
+        }
+      ],
+      "baselineRepresentation": null,
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "essential interaction",
+      "rationale": "Link a shaded density interval with the corresponding CDF change.",
+      "exerciseNumbers": [
+        "11.3",
+        "11.6"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2025-mar-maths-q28"
+      ],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "densityInterval",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 10,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch11-expectation-and-variance",
+      "chapter": 11,
+      "title": {
+        "en": "Weighted centre and spread",
+        "ta": "எடையிட்ட மையமும் சிதறலும்"
+      },
+      "route": "#concept/g12-ch11-expectation-and-variance",
+      "textbookSections": [
+        {
+          "section": "11.5",
+          "pdf": {
+            "en": 207,
+            "ta": 219
+          },
+          "printed": {
+            "en": 203,
+            "ta": 215
+          }
+        }
+      ],
+      "baselineRepresentation": null,
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "beneficial interaction",
+      "rationale": "Shift or spread a distribution and display its mean and variance.",
+      "exerciseNumbers": [
+        "11.4",
+        "11.6"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q30"
+      ],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "probabilitySpread",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 10,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch11-bernoulli-and-binomial",
+      "chapter": 11,
+      "title": {
+        "en": "Bernoulli trials, binomial distribution and observed frequencies",
+        "ta": "பெர்னூலி முயற்சிகள், ஈருறுப்புப் பரவல், உற்றுநோக்கிய நிகழ்வெண்கள்"
+      },
+      "route": "#concept/g12-ch11-bernoulli-and-binomial",
+      "textbookSections": [
+        {
+          "section": "11.6",
+          "pdf": {
+            "en": 215,
+            "ta": 227
+          },
+          "printed": {
+            "en": 211,
+            "ta": 223
+          }
+        }
+      ],
+      "baselineRepresentation": "binomial",
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing mathematical representation supports the concept, with revision and examination links as the priority.",
+      "exerciseNumbers": [
+        "11.5",
+        "11.6"
+      ],
+      "verifiedHistoricalQuestionIds": [],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "binomial",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch12-binary-operations-and-modular-arithmetic",
+      "chapter": 12,
+      "title": {
+        "en": "Binary operations, Cayley tables and Boolean matrices",
+        "ta": "ஈருறுப்புச் செயலிகள், செயல் அட்டவணைகள், பூலியன் அணிகள்"
+      },
+      "route": "#concept/g12-ch12-binary-operations-and-modular-arithmetic",
+      "textbookSections": [
+        {
+          "section": "12.2",
+          "pdf": {
+            "en": 229,
+            "ta": 242
+          },
+          "printed": {
+            "en": 225,
+            "ta": 238
+          }
+        }
+      ],
+      "baselineRepresentation": null,
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "beneficial interaction",
+      "rationale": "Use a finite table to test identity, inverses and associativity.",
+      "exerciseNumbers": [
+        "12.1",
+        "12.3"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q39",
+        "tn-dge-g12-2025-mar-maths-q01",
+        "tn-dge-g12-2022-may-maths-q17"
+      ],
+      "priority": "chapter workstream",
+      "status": "implemented",
+      "candidatePrimaryScene": "cayley",
+      "candidateSupplementalScene": "booleanProduct",
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 20,
+          "examinationUsefulness": 20,
+          "visualizationEffectiveness": 10,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    },
+    {
+      "id": "g12-ch12-truth-tables-and-equivalence",
+      "chapter": 12,
+      "title": {
+        "en": "Connectives, truth tables, equivalence and duality",
+        "ta": "தர்க்க இணைப்புகள், மெய்மை அட்டவணைகள், சமானம், இருமை"
+      },
+      "route": "#concept/g12-ch12-truth-tables-and-equivalence",
+      "textbookSections": [
+        {
+          "section": "12.3",
+          "pdf": {
+            "en": 241,
+            "ta": 255
+          },
+          "printed": {
+            "en": 237,
+            "ta": 251
+          }
+        }
+      ],
+      "baselineRepresentation": "logic",
+      "baselineExplanation": "Bilingual intuition, rules, reasoning, application and caution",
+      "classification": "existing visualization already adequate",
+      "rationale": "The existing switches and complete truth table expose counterexamples.",
+      "exerciseNumbers": [
+        "12.2",
+        "12.3"
+      ],
+      "verifiedHistoricalQuestionIds": [
+        "tn-dge-g12-2026-mar-maths-q42-a"
+      ],
+      "priority": "existing",
+      "status": "implemented",
+      "candidatePrimaryScene": "logic",
+      "candidateSupplementalScene": null,
+      "recordedEvidenceCoverage": {
+        "before": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 15,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        },
+        "candidate": {
+          "mathematicalAccuracy": 25,
+          "studentUnderstandability": 25,
+          "examinationUsefulness": 25,
+          "visualizationEffectiveness": 15,
+          "mobileAccessibility": 10
+        }
+      }
+    }
+  ],
+  "scoringBasis": "Documented instructional evidence coverage; no student or teacher outcome measurement."
+}

@@ -89,7 +89,12 @@
 .infinity-scene-controls { display: grid; gap: .7rem; margin-block: .8rem; }
 .infinity-parameter input { width: 100%; margin: 0; accent-color: #204e86; }
 .infinity-table { border-collapse: collapse; margin-block: .5rem; }
-.infinity-table th, .infinity-table td { padding: .35rem .55rem; border: 1px solid #b8b0a6; text-align: center; }
+.infinity-table th, .infinity-table td {
+  padding: .35rem clamp(.15rem, 1vw, .55rem);
+  border: 1px solid #b8b0a6;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
 .infinity-review-list { display: grid; gap: .55rem; padding-inline-start: 1.3rem; }
 .infinity-review-list li { padding-block: .25rem; }
 
@@ -362,3 +367,56 @@ main[data-route^="practice/"] {
   white-space: nowrap;
   overflow: hidden;
 }
+
+.infinity-spatial-graph {
+  display: block;
+  width: 100%;
+  max-width: 34rem;
+  margin-inline: auto;
+  background: #f9f8f4;
+  border: 1px solid var(--bond-border);
+  border-radius: .7rem;
+  touch-action: none;
+  cursor: grab;
+}
+.infinity-spatial-graph:active { cursor: grabbing; }
+.spatial-line { stroke: var(--spatial-ink, #676672); stroke-width: 2; }
+.spatial-face { fill: var(--spatial-ink); opacity: .14; }
+.spatial-tip, .spatial-dot, .spatial-label { fill: var(--spatial-ink, #4e4d58); }
+.spatial-label { font: 650 13px system-ui, sans-serif; stroke: #f9f8f4; stroke-width: 2px; paint-order: stroke; }
+.infinity-spatial-graph .a { --spatial-ink: #214d82; }
+.infinity-spatial-graph .b { --spatial-ink: #9b4126; }
+.infinity-spatial-graph .c { --spatial-ink: #205c4a; }
+.infinity-spatial-graph .measure { --spatial-ink: #5b368d; }
+.spatial-line.measure { stroke-width: 3; stroke-dasharray: 5 3; }
+.spatial-line.guide { stroke-width: 1.3; opacity: .65; }
+.spatial-line:is(.axis-0, .axis-1, .axis-2) { stroke-width: 1.25; }
+.infinity-spatial-views, .infinity-spatial-camera {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin-block: .55rem;
+}
+.infinity-spatial-camera .infinity-parameter { flex: 1 1 10rem; }
+.infinity-spatial-views .link, .infinity-spatial-camera .link { min-inline-size: 0; overflow-wrap: anywhere; }
+.infinity-spatial-inputs { display: grid; gap: .45rem; margin-block: .65rem; }
+.infinity-spatial-inputs > label { display: grid; gap: .25rem; }
+.infinity-spatial-vector { border: 1px solid var(--bond-border); border-radius: .6rem; padding: 0 .65rem .25rem; }
+.infinity-spatial-vector summary { min-height: 44px; align-content: center; font-weight: 650; }
+.infinity-spatial-vector .infinity-parameter { margin-block: .4rem; }
+.infinity-spatial-inputs .infinity-parameter input, .infinity-spatial-camera input { min-height: 44px; }
+.infinity-spatial-values { padding: .55rem .65rem; border-inline-start: 3px solid #5b368d; background: #f5f2fc; }
+.infinity-spatial-details > summary { min-height: 44px; align-content: center; font-weight: 650; }
+.infinity-revision > summary { min-height: 44px; align-content: center; font-weight: 700; }
+.infinity-revision-method { display: grid; gap: .2rem; }
+.infinity-revision-method dt { font-weight: 700; }
+.infinity-revision-method dd { margin: 0 0 .35rem; }
+.infinity-exam-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  padding: 0;
+  list-style: none;
+}
+.infinity-exam-links .link { font-size: .89rem; white-space: normal; overflow-wrap: anywhere; }
