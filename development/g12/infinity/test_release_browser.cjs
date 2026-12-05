@@ -88,6 +88,52 @@ async function check(base, engine) {
       }
       await page.setViewportSize({width: 390, height: 844});
 
+      const textbook = await page.evaluate(() => fetch('questions.json').then(response => response.json()));
+      const heldIds = new Set(data.textbookHolds);
+      const bank = [
+        ...data.items.map(item => ({...item, choices: item.options.map(option => option.id)})),
+        ...textbook.filter(item => item.options && !heldIds.has(item.id)).map(item => ({
+          ...item, concept: data.textbookMeta[item.id]?.concept,
+          choices: item.options.map((_, index) => item.id + '-source-' + (index + 1)),
+          correct: null
+        }))
+      ];
+      const walkBank = (items, learn) => page.evaluate(async ({items, learn, correct}) => {
+        const root = document.querySelector('main');
+        root.querySelector('form button[type="submit"]').click();
+        const reached = [];
+        for (const [index, item] of items.entries()) {
+          const questions = root.querySelectorAll('.practice-questions [data-question-id]');
+          if (questions.length !== 1 || questions[0].dataset.questionId !== item.id) {
+            throw Error('Expected one active question: ' + item.id);
+          }
+          const choices = [...questions[0].querySelectorAll('input[type="radio"]')];
+          if (choices.map(input => input.value).join('|') !== item.choices.join('|') ||
+              choices.some(choice => choice.name !== 'choice-' + item.id)) {
+            throw Error('Unexpected choices or radio group for ' + item.id);
+          }
+          if (learn && item.correct) {
+            choices.find(input => input.value === item.correct).click();
+            questions[0].querySelector('button').click();
+            const worked = questions[0].querySelector('.infinity-result details');
+            worked.open = true;
+            await new Promise(resolve => worked.addEventListener('toggle', resolve, {once: true}));
+            if (!worked.lastElementChild.textContent.trim() || worked.children.length < 2 ||
+                questions[0].querySelector('.is-correct .option-state').textContent !== '✓' + correct) {
+              throw Error('Missing worked reasoning or correct feedback for ' + item.id);
+            }
+            reached.push(item.id);
+          }
+          const [previous, next] = root.querySelectorAll('.practice-navigation button');
+          if (previous.disabled !== (index === 0) || next.disabled !== (index === items.length - 1)) {
+            throw Error('Unexpected navigation boundary for ' + item.id);
+          }
+          if (questions[0].querySelector('.katex-error')) throw Error('Math rendering error for ' + item.id);
+          next.click();
+        }
+        return reached;
+      }, {items, learn, correct: language === 'en' ? 'Correct' : 'சரி'});
+
       let scenes = 0;
       const checked = new Set();
       for (const entry of concepts) {
@@ -111,33 +157,8 @@ async function check(base, engine) {
         }
 
         await go(practiceRoute);
-        const items = data.items.filter(item => item.concept === entry.id);
-        const verified = await page.evaluate(({items, correct}) => {
-          const root = document.querySelector('main');
-          root.querySelector('form button[type="submit"]').click();
-          const questions = [...root.querySelectorAll('.practice-questions [data-question-id]')];
-          const reached = [];
-          for (const item of items) {
-            const question = questions.find(node => node.dataset.questionId === item.id);
-            const choices = [...question.querySelectorAll('input[type="radio"]')];
-            if (choices.map(input => input.value).join('|') !== item.options.map(choice => choice.id).join('|') ||
-                choices.some(choice => choice.name !== 'choice-' + item.id)) {
-              throw Error('Unexpected choices or radio group for ' + item.id);
-            }
-            choices.find(input => input.value === item.correct).click();
-            question.querySelector('button').click();
-            const result = question.querySelector('.infinity-result');
-            const worked = result.querySelector('details');
-            worked.open = true;
-            reached.push({id: item.id, choice: question.querySelector('.is-correct .option-state').textContent});
-          }
-          return {reached, correct};
-        }, {items, correct: language === 'en' ? 'Correct' : 'சரி'});
-        await page.waitForFunction(() => [...document.querySelectorAll('.infinity-result details[open]')]
-          .every(details => details.children.length > 1 && details.lastElementChild.textContent.trim()));
-        assert.equal(await page.locator('.katex-error').count(), 0, practiceRoute);
-        assert(verified.reached.every(entry => entry.choice === '✓' + verified.correct), practiceRoute);
-        for (const {id} of verified.reached) {
+        const reached = await walkBank(bank.filter(item => item.concept === entry.id), true);
+        for (const id of reached) {
           assert(!checked.has(id), id);
           checked.add(id);
         }
@@ -145,27 +166,17 @@ async function check(base, engine) {
       assert.equal(scenes, 18);
       assert.equal(data.items.length, 143);
       assert.equal(checked.size, 143);
-      const textbook = await page.evaluate(() => fetch('questions.json').then(response => response.json()));
       const heldLinks = new Set();
-      const heldIds = new Set(data.textbookHolds);
       for (let chapter = 1; chapter <= 12; chapter++) {
         const practiceRoute = 'practice/' + chapter;
         await go(practiceRoute);
         const links = await page.locator('main details .infinity-review-list a').evaluateAll(nodes => nodes.map(node => node.hash.slice(1)));
         for (const id of links) heldLinks.add(id);
         assert.equal(await page.locator('form select').nth(1).inputValue(), 'all', practiceRoute);
-        const expected = [
-          ...data.items.filter(item => item.chapter === chapter).map(item =>
-            [item.id, item.options.map(option => option.id)]),
-          ...textbook.filter(item => item.chapter === chapter && item.options && !heldIds.has(item.id)).map(item =>
-            [item.id, item.options.map((_, index) => item.id + '-source-' + (index + 1))])
-        ];
-        await page.locator('form button[type="submit"]').click();
+        const expected = bank.filter(item => item.chapter === chapter);
+        await walkBank(expected, false);
         const rows = page.locator('.practice-questions .practice-question');
-        assert.equal(await rows.count(), expected.length, practiceRoute);
-        assert.deepEqual(await rows.evaluateAll(nodes => nodes.map(node => [
-          node.dataset.questionId, [...node.querySelectorAll('input')].map(input => input.value)
-        ])), expected, practiceRoute);
+        assert.equal(await rows.count(), 1, practiceRoute);
         assert(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1), practiceRoute);
         if (chapter === 1) {
           await page.evaluate(() => localStorage.removeItem('g12-infinity-practice-v1:1'));
@@ -173,14 +184,30 @@ async function check(base, engine) {
           await page.locator('form select').first().selectOption('exam');
           await page.locator('form select').nth(1).selectOption('5');
           await page.locator('form button[type="submit"]').click();
-          assert.equal(await rows.count(), 5);
-          for (const row of (await rows.all()).slice(0, 2)) await row.locator('input').first().check();
-          assert.equal(await rows.locator('input:checked').count(), 2, 'Each question has an independent radio group');
-          assert.equal(await page.locator('.practice-hint,.infinity-result,.option-state').count(), 0, 'Exam has no feedback before Finish');
-          await page.locator('.practice-progress button').click();
-          await page.locator('.infinity-summary').waitFor();
-          assert.equal(await page.locator('.infinity-summary details').count(), 5, 'Report includes unanswered questions');
+          const forbidden = '.practice-hint,.infinity-result,.option-state';
+          const first = rows.locator('input').first();
+          await first.check();
+          await page.locator('.practice-navigation button').last().click();
+          assert.equal(await rows.locator('input:checked').count(), 0, 'Radio choices do not carry between questions');
+          await rows.locator('input').first().check();
+          await page.locator('.practice-navigation button').first().click();
+          assert(await first.isChecked(), 'Original answer survives navigation');
+          assert.equal(await page.locator(forbidden).count(), 0, 'Exam has no feedback before submission');
         }
+        await page.locator('.practice-tools button').last().click();
+        assert(await page.locator('.practice-confirmation button').first().evaluate(control => control === document.activeElement));
+        await page.keyboard.press('Escape');
+        assert.equal(await page.locator('.infinity-summary').count(), 0, 'Escape cancels submission');
+        await page.locator('.practice-tools button').last().click();
+        await page.locator('.practice-confirmation .practice-primary').click();
+        await page.locator('.infinity-summary').waitFor();
+        assert.equal(await page.locator('.practice-topics[open]').count(), 0);
+        assert.equal(await page.locator('.practice-result-actions > *').count(), 4);
+        await page.locator('.practice-result-actions button').nth(1).click();
+        await page.locator('.practice-review-item').first().waitFor();
+        assert.equal(await page.locator('.practice-review-item').count(), chapter === 1 ? 5 : expected.length);
+        assert.equal(await page.locator('.practice-review-item[data-result="unanswered"]').count(),
+          chapter === 1 ? 3 : expected.length);
       }
       assert.equal(data.textbookHolds.length, 30);
       assert.deepEqual(heldLinks, new Set(data.textbookHolds));

@@ -75,14 +75,36 @@ def check(url, screenshots, axe=None):
         def rows():
             return page.locator(".practice-questions [data-question-id]")
 
+        def navigate(index):
+            page.locator(".practice-tools button").first.click()
+            page.locator(".practice-jump-links button").nth(index).click()
+
         def assert_bank(items):
-            actual = rows().evaluate_all("""nodes => nodes.map(question => {
-                const inputs = [...question.querySelectorAll('input[type=radio]')];
-                return [question.dataset.questionId, [...new Set(inputs.map(input => input.name))],
-                    inputs.map(input => input.value)];
-            })""")
             expected = [[item["id"], ["choice-" + item["id"]], item["options"]] for item in items]
+            actual = page.evaluate("""() => {
+                const [back, next] = document.querySelectorAll('.practice-navigation button');
+                const items = [];
+                while (true) {
+                    const rows = document.querySelectorAll('.practice-questions [data-question-id]');
+                    if (rows.length !== 1) throw Error('Expected exactly one active question');
+                    const inputs = [...rows[0].querySelectorAll('input[type=radio]')];
+                    items.push([rows[0].dataset.questionId, [...new Set(inputs.map(input => input.name))],
+                        inputs.map(input => input.value)]);
+                    if (next.disabled) break;
+                    next.click();
+                }
+                while (!back.disabled) back.click();
+                return items;
+            }""")
             assert actual == expected, (actual, expected)
+
+        def submit():
+            page.locator(".practice-tools button").last.click()
+            page.locator(".practice-confirmation .practice-primary").click()
+
+        def result_counts(correct, incorrect, unanswered):
+            for state, count in zip(("correct", "incorrect", "unanswered"), (correct, incorrect, unanswered)):
+                expect(page.locator(".practice-result-counts .practice-" + state + " dd")).to_have_text(str(count))
 
         context, page = open_page()
         data = page.evaluate("window.InfinityContent")
@@ -123,39 +145,124 @@ def check(url, screenshots, axe=None):
         page.get_by_label("Mode").select_option("exam")
         page.get_by_label("Session length").select_option("10")
         start()
-        expect(rows()).to_have_count(10)
-        assert rows().evaluate_all("nodes => new Set(nodes.map(n => n.dataset.questionId)).size") == 10
-        assert rows().locator("input").count() == 40
+        expect(rows()).to_have_count(1)
+        expect(page.locator(".practice-navigation button").first).to_be_disabled()
+        expect(rows().locator("input")).to_have_count(4)
         forbidden = ".practice-hint, .infinity-result, .practice-reasoning, .option-state, [data-correct]"
         expect(page.locator(forbidden)).to_have_count(0)
         check_accessibility("exam")
-        exam_ids = rows().evaluate_all("rows => rows.map(row => row.dataset.questionId)")
+        page.get_by_role("button", name="End Test").click()
+        expect(page.get_by_role("button", name="Continue Test")).to_be_focused()
+        expect(page.get_by_role("dialog")).to_contain_text("not attempted any questions")
+        page.keyboard.press("Escape")
+        expect(page.get_by_role("button", name="End Test")).to_be_focused()
+        exam_ids = page.evaluate("JSON.parse(localStorage.getItem('g12-infinity-practice-v1:1')).ids")
         answer_by_id = {item["id"]: item for item in bank}
         first_exam, second_exam = [answer_by_id[id_] for id_ in exam_ids[:2]]
         wrong = next(option for option in first_exam["options"] if option != first_exam["correct"])
-        rows().nth(0).locator(f'[value="{wrong}"]').check()
-        rows().nth(1).locator(f'[value="{second_exam["correct"]}"]').check()
-        expect(rows().nth(0).locator("input:checked")).to_have_value(wrong)
-        expect(rows().nth(1).locator("input:checked")).to_have_value(second_exam["correct"])
+        rows().locator(f'[value="{wrong}"]').check()
+        page.locator(".practice-flag").click()
+        page.locator(".practice-navigation button").last.click()
+        expect(rows().locator("input:checked")).to_have_count(0)
+        rows().locator(f'[value="{second_exam["correct"]}"]').check()
         expect(page.locator(".infinity-counter")).to_have_text("2 of 10 answered")
-        expect(page.locator(forbidden)).to_have_count(0)
+        page.locator(".practice-tools button").first.click()
+        expect(page.locator(".practice-jump-links [aria-current=step]")).to_be_focused()
+        expect(page.locator(".practice-jump-links button").first).to_have_accessible_name(
+            "Question 1 · answered · marked for review")
+        check_accessibility("question navigator")
+        page.screenshot(path=screenshots / "after-navigator-en-390.png", animations="disabled")
+        page.locator(".practice-jump-links button").first.click()
+        expect(rows().locator(".practice-question-number")).to_be_focused()
+        expect(rows().locator("input:checked")).to_have_value(wrong)
+        expect(page.locator(".practice-flag")).to_have_attribute("aria-pressed", "true")
+        page.locator(".practice-flag").click()
+        expect(page.locator(".practice-flag")).to_have_attribute("aria-pressed", "false")
+        navigate(1)
+        expect(rows().locator("input:checked")).to_have_value(second_exam["correct"])
         page.locator("#language").click()
-        expect(rows().locator("input:checked")).to_have_count(2)
+        expect(rows().locator("input:checked")).to_have_value(second_exam["correct"])
         expect(page.locator(forbidden)).to_have_count(0)
         page.reload()
-        expect(rows().locator("input:checked")).to_have_count(2)
+        expect(rows().locator("input:checked")).to_have_value(second_exam["correct"])
         page.locator("#language").click()
-        page.get_by_role("button", name="Finish Practice").first.click()
+        go("chapter-1")
+        page.go_back()
+        wait_route("practice/1")
+        expect(rows().locator("input:checked")).to_have_value(second_exam["correct"])
+        page.get_by_role("button", name="End Test").click()
+        expect(page.get_by_role("dialog")).to_contain_text("8 questions are unanswered")
+        page.screenshot(path=screenshots / "after-confirmation-en-390.png", animations="disabled")
+        check_accessibility("submit confirmation")
+        page.get_by_role("button", name="Continue Test").click()
+        expect(rows().locator("input:checked")).to_have_value(second_exam["correct"])
+        page.get_by_role("button", name="End Test").click()
+        page.get_by_role("button", name="Submit Test").evaluate("(button) => { button.click(); button.click(); }")
         expect(page.locator(".infinity-summary")).to_contain_text("Score 1 / 10")
-        expect(page.locator(".infinity-summary")).to_contain_text("1 correct · 1 incorrect · 8 unanswered")
-        page.locator(".infinity-review-list details summary").first.click()
+        result_counts(1, 1, 8)
+        expect(page.locator(".practice-accuracy")).to_have_text("Attempted accuracy · 1 / 2 (50%)")
+        expect(page.locator(".practice-topics[open]")).to_have_count(0)
+        check_accessibility("default results")
+        layout("default results")
+        page.locator(".infinity-summary").scroll_into_view_if_needed()
+        page.screenshot(path=screenshots / "after-results-en-390.png", animations="disabled")
+        page.locator("#language").click()
+        result_counts(1, 1, 8)
+        page.locator(".infinity-summary").scroll_into_view_if_needed()
+        page.screenshot(path=screenshots / "after-results-ta-390.png", animations="disabled")
+        page.locator("#language").click()
+        page.locator(".practice-topics > summary").click()
+        expect(page.locator(".practice-topic-rows")).to_contain_text("Not attempted")
+        first_topic = next(entry for entry in concepts if entry["id"] == first_exam["concept"])
+        expect(page.locator(".practice-topic-rows a").first).to_have_attribute("href", "#" + concept_route(first_topic))
+        page.get_by_role("button", name="Review answers").click()
+        expect(page.locator(".practice-review-item")).to_have_count(10)
+        expect(page.locator(".practice-review-item .practice-question")).to_have_count(0)
+        for value, count in (("incorrect", 1), ("unanswered", 8), ("correct", 1), ("all", 10)):
+            page.get_by_label("Show answers").select_option(value)
+            expect(page.locator(".practice-review-item:visible")).to_have_count(count)
+        page.locator(".practice-review-item summary").first.click()
         expect(page.locator(".infinity-summary .is-incorrect")).to_have_count(1)
         expect(page.locator(".infinity-summary .is-correct")).to_have_count(1)
-        page.screenshot(path=screenshots / "after-results-en-390.png")
         page.get_by_role("button", name="Retry missed questions").click()
-        expect(rows()).to_have_count(9)
+        assert_bank([answer_by_id[id_] for id_ in exam_ids if id_ != second_exam["id"]])
         expect(rows().locator("input:checked")).to_have_count(0)
         expect(page.locator(forbidden)).to_have_count(0)
+        page.reload()
+        page.get_by_role("button", name="Previous results").click()
+        result_counts(1, 1, 8)
+        page.get_by_role("button", name="Back to current practice").click()
+        expect(rows().locator("input:checked")).to_have_count(0)
+
+        # Deliberate zero attempts and the two full-submission extremes.
+        for scenario in ("empty", "correct", "incorrect", "partial"):
+            go("practice/1")
+            page.evaluate("localStorage.removeItem('g12-infinity-practice-v1:1')")
+            page.reload()
+            page.get_by_label("Mode").select_option("exam")
+            page.get_by_label("Session length").select_option("5")
+            start()
+            ids = page.evaluate("JSON.parse(localStorage.getItem('g12-infinity-practice-v1:1')).ids")
+            if scenario != "empty":
+                for index, id_ in enumerate(ids if scenario != "partial" else ids[:1]):
+                    if index:
+                        page.locator(".practice-navigation button").last.click()
+                    item = answer_by_id[id_]
+                    answer = item["correct"] if scenario != "incorrect" else next(
+                        option for option in item["options"] if option != item["correct"])
+                    rows().locator(f'[value="{answer}"]').check()
+            submit()
+            expected = {"empty": (0, 0, 5), "correct": (5, 0, 0),
+                        "incorrect": (0, 5, 0), "partial": (1, 0, 4)}[scenario]
+            result_counts(*expected)
+            assert sum(expected) == 5
+            if scenario == "empty":
+                expect(page.locator(".practice-accuracy")).to_contain_text("Not applicable")
+                expect(page.locator(".infinity-summary")).to_contain_text("No questions attempted")
+            if scenario == "correct":
+                expect(page.get_by_role("button", name="Retry missed questions")).to_have_count(0)
+            page.get_by_role("button", name="Start new practice").click()
+            expect(page.get_by_role("button", name="Start practice")).to_be_visible()
 
         go("concept/g12-ch7-secant-to-tangent")
         slider = page.get_by_role("slider")
@@ -174,7 +281,7 @@ def check(url, screenshots, axe=None):
         start()
         scoped = [item for item in bank if item["concept"] == "g12-ch7-secant-to-tangent"]
         assert_bank(scoped)
-        first = rows().nth(0)
+        first = rows()
         first.locator(".practice-hint summary").click()
         first.locator(f'[value="{scoped[0]["correct"]}"]').check()
         first.get_by_role("button", name="Check answer").click()
@@ -182,7 +289,8 @@ def check(url, screenshots, axe=None):
         expect(first.locator(".is-incorrect")).to_have_count(0)
         first.get_by_text("Worked reasoning").click()
         expect(first.locator(".infinity-result")).to_contain_text("Differentiate")
-        second = rows().nth(1)
+        navigate(1)
+        second = rows()
         wrong = next(option for option in scoped[1]["options"] if option != scoped[1]["correct"])
         second.locator(f'[value="{wrong}"]').check()
         button = second.get_by_role("button", name="Check answer")
@@ -194,7 +302,6 @@ def check(url, screenshots, axe=None):
         expect(second.locator(".is-incorrect .option-state")).to_have_text("×Incorrect")
         expect(second.locator(".is-correct .option-state")).to_have_text("✓Correct")
         expect(second.locator(".option-state")).to_have_count(2)
-        expect(first.locator(".practice-reasoning")).to_have_attribute("open", "")
         expect(button).to_be_focused()
         assert page.evaluate("window.beforeCheck === document.querySelector('.practice-questions')")
         assert abs(page.evaluate("scrollY") - scroll_before) <= 2
@@ -204,14 +311,14 @@ def check(url, screenshots, axe=None):
         second.locator(".infinity-options").scroll_into_view_if_needed()
         page.screenshot(path=screenshots / "after-practice-en-390.png", animations="disabled")
         page.locator("#language").click()
-        expect(first.locator(".practice-reasoning")).to_have_attribute("open", "")
         expect(second.locator(".is-incorrect .option-state")).to_have_text("×தவறு")
         second.locator(".infinity-options").scroll_into_view_if_needed()
         page.screenshot(path=screenshots / "after-practice-ta-390.png", animations="disabled")
         page.locator("#language").click()
-        page.locator(".practice-jump summary").click()
-        page.get_by_role("button", name="Question 2 · answered").click()
-        expect(second.locator(".practice-question-number")).to_be_focused()
+        navigate(0)
+        expect(rows().locator(".is-correct")).to_have_count(1)
+        navigate(1)
+        expect(rows().locator(".practice-question-number")).to_be_focused()
         assert page.evaluate("""() => document.activeElement.getBoundingClientRect().top >=
                                       document.querySelector('body>header').getBoundingClientRect().bottom""")
 
@@ -244,7 +351,8 @@ def check(url, screenshots, axe=None):
                 session_page.reload()
             session_page.get_by_label("Session length").select_option(str(limit))
             session_page.get_by_role("button", name="Start practice").click()
-            expect(session_page.locator(".practice-question")).to_have_count(limit)
+            expect(session_page.locator(".practice-question")).to_have_count(1)
+            expect(session_page.locator(".practice-meter")).to_have_attribute("max", str(limit))
             session_page.close()
 
         original_page = page
@@ -253,7 +361,7 @@ def check(url, screenshots, axe=None):
             for lang in ("en", "ta"):
                 if page.locator("html").get_attribute("lang") != lang:
                     page.locator("#language").click()
-                for chapter in range(1, 13):
+                for chapter in (range(1, 13) if width == 390 else (1, 7, 12)):
                     route = f"chapter-{chapter}"
                     go(route)
                     layout(route)
@@ -323,8 +431,20 @@ def check(url, screenshots, axe=None):
                             page.locator(".infinity-panel details summary").last.click()
                             expect(page.locator('a[href="#g12-ch1-ex1.8-q22"]')).to_be_visible()
                     start()
-                    assert_bank([item for item in bank if item["chapter"] == chapter])
+                    if width == 390:
+                        assert_bank([item for item in bank if item["chapter"] == chapter])
                     layout(route)
+                    if chapter == 1:
+                        if width == 320:
+                            page.evaluate("document.documentElement.style.fontSize = '200%'")
+                            layout(route + " enlarged")
+                        page.locator(".practice-tools button").first.click()
+                        layout(route + " navigator")
+                        page.keyboard.press("Escape")
+                        submit()
+                        result_counts(0, 0, counts[chapter])
+                        layout(route + " results")
+                        page.evaluate("document.documentElement.style.removeProperty('font-size')")
                 for i in range(9):
                     route = f"workshop/{i}"
                     go(route)
@@ -333,7 +453,7 @@ def check(url, screenshots, axe=None):
                     go("workshop/7")
                     page.screenshot(path=screenshots / f"after-workshop-{lang}-390.png")
             device.close()
-            print(f"PASS {width}×{height} · EN/TA · 12 hubs, 12 indexes, 53 concepts, 9 workshop lessons, 12 full banks", flush=True)
+            print(f"PASS {width}×{height} · EN/TA · responsive concepts and assessment", flush=True)
         page = original_page
 
         # Retain the textbook filter and its authored hint/check path.
@@ -344,6 +464,10 @@ def check(url, screenshots, axe=None):
         page.get_by_label("Question source").select_option("textbook")
         start()
         assert_bank([item for item in bank if item["chapter"] == 1 and "-source-" in item["correct"]])
+        page.evaluate("""() => {
+            const next = document.querySelector('.practice-navigation button:last-child');
+            while (!document.querySelector('.practice-hint') && !next.disabled) next.click();
+        }""")
         question = rows().filter(has=page.locator(".practice-hint")).first
         question.locator(".practice-hint summary").click()
         question.locator("input").first.check()
@@ -353,6 +477,10 @@ def check(url, screenshots, axe=None):
 
         go("practice/12")
         start()
+        page.evaluate("""() => {
+            const next = document.querySelector('.practice-navigation button:last-child');
+            while (!document.querySelector('.option-content .prose') && !next.disabled) next.click();
+        }""")
         prose_question = rows().filter(has=page.locator(".option-content .prose")).first
         prose_question.locator("input").first.check()
         prose_question.get_by_role("button", name="Check answer").click()

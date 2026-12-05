@@ -865,7 +865,6 @@ document.querySelector('.skip').onclick=event=>{event.preventDefault();root.focu
 language.onclick=()=>{
   const open=Boolean(document.querySelector('#deep')?.open);
   const practice=root.dataset.route?.startsWith('practice/');
-  const jumpOpen=practice&&root.querySelector('.practice-jump')?.open;
   const headerHeight=document.querySelector('body>header').offsetHeight;
   const anchor=practice?[...root.querySelectorAll('.practice-questions [data-question-id]')]
     .find(question=>question.getBoundingClientRect().bottom>headerHeight):null;
@@ -877,13 +876,13 @@ language.onclick=()=>{
   save('g12-preview-language',lang);
   render(open);
   if(!practice)return;
-  if(jumpOpen)root.querySelector('.practice-jump').open=true;
   for(const [id,cls] of expanded){
-    root.querySelector(`[data-question-id="${CSS.escape(id)}"] .${cls}`).open=true;
+    const detail=root.querySelector(`[data-question-id="${CSS.escape(id)}"] .${cls}`);
+    if(detail)detail.open=true;
   }
   if(questionId){
     const question=root.querySelector(`[data-question-id="${CSS.escape(questionId)}"]`);
-    window.scrollBy(0,question.getBoundingClientRect().top-top);
+    if(question)window.scrollBy(0,question.getBoundingClientRect().top-top);
   }
 };
 window.addEventListener('hashchange',()=>{render();root.focus({preventScroll:true});window.scrollTo(0,0);});
