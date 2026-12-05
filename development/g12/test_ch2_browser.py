@@ -22,6 +22,61 @@ def check_layout(page):
         assert node.evaluate('e => e.scrollWidth <= e.clientWidth + 1 || (e.scrollWidth > e.clientWidth && getComputedStyle(e).overflowX === "auto")')
 
 
+
+def check_prism(page, ctx, url):
+    """Validate the actual Grade 12 page, no preloading, exact source and cleanup."""
+    requests = []
+    host = 'https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch2/'
+    ctx.route(host + '**', lambda route: (requests.append(route.request.url), route.abort()))
+    for lang in ('en', 'ta'):
+        page.set_viewport_size({'width': 320, 'height': 740})
+        page.goto(f'{url}?lang={lang}#chapter-2')
+        expect(page.locator('main')).to_have_attribute('data-route', 'chapter-2')
+        panel = page.locator('[data-prism="chapter-2"]')
+        expect(panel).to_have_count(1)
+        assert panel.locator('details').get_attribute('open') is None
+        assert panel.locator('[data-lesson]').count() == 5
+        assert panel.locator('video').count() == 0
+        assert not requests, 'PRISM must not preload video'
+        panel.locator('summary').tap()
+        expect(panel.locator('[data-lesson="001"]')).to_be_visible()
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
+        for route, primary in (('complex-lab-0', '005'), ('complex-lab-1', '004')):
+            page.goto(f'{url}?lang={lang}#{route}')
+            expect(page.locator('main')).to_have_attribute('data-route', route)
+            panel = page.locator('[data-prism]')
+            expect(panel.locator('.prism-primary')).to_have_attribute('data-lesson', primary)
+            assert panel.locator('details').get_attribute('open') is None
+            assert panel.locator('[data-lesson]').count() == 4
+            assert panel.locator('video').count() == 0
+            expect(page.locator('.concept-brief')).to_be_visible()
+            expect(page.locator('.cx-svg')).to_be_visible()
+            panel.locator('.prism-primary').tap()
+            video = panel.locator('video')
+            expect(video).to_be_visible()
+            assert video.evaluate('v => v.controls && v.playsInline && v.paused && !v.autoplay && v.preload === "none"')
+            src = video.get_attribute('src')
+            assert src.startswith(host + 'prism-' + primary + '-')
+            assert len(src.rsplit('-', 1)[1].removesuffix('.mp4')) == 64
+            panel.locator('.prism-speed select').select_option('1.5')
+            assert video.evaluate('v => v.playbackRate') == 1.5
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
+            panel.locator('.prism-close').tap()
+            expect(panel.locator('video')).to_have_count(0)
+            expect(panel.locator('.prism-primary')).to_have_attribute('aria-expanded', 'false')
+            panel.locator('.prism-primary').tap()
+            page.evaluate('window.oldPrismVideo = document.querySelector(".prism-video")')
+            page.evaluate('location.hash = "complex-lab-2"')
+            expect(page.locator('main')).to_have_attribute('data-route', 'complex-lab-2')
+            expect(page.locator('[data-prism]')).to_have_count(0)
+            assert page.evaluate('window.oldPrismVideo.paused && !window.oldPrismVideo.getAttribute("src")')
+        # Opening the stage with preload=none is allowed to issue metadata requests
+        # on particular browsers, but the initial chapter entry must be inert.
+        requests.clear()
+    ctx.unroute(host + '**')
+    print('PASS PRISM: bilingual mobile chapter playlist, lesson mapping, native controls, explicit playback and route cleanup', flush=True)
+
+
 def run(build, shots):
     server = ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Silent, directory=str(build)))
     threading.Thread(target=server.serve_forever, daemon=True).start()
@@ -241,6 +296,8 @@ def run(build, shots):
             assert not errors, errors
             assert not external, external
             print('PASS Chapter 2 MCQ feedback, offline reload, zero external requests/errors', flush=True)
+            check_prism(p, ctx, url)
+            assert not errors, errors
             ctx.close()
             browser.close()
     finally:
