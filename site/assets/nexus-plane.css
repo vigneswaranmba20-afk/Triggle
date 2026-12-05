@@ -1,0 +1,52 @@
+.nexus-card {
+  color: #262623;
+  background: #faf8f4;
+  border: 1px solid #d5cfc5;
+  border-radius: 12px;
+  padding: clamp(.6rem, 3vw, 1rem);
+  min-width: 0;
+  margin-block: .75rem;
+}
+.nexus-card [hidden] { display: none !important; }
+.nexus-card .nexus-title { margin: 0 0 .4rem; }
+.nexus-card p { margin: .55rem 0; overflow-wrap: anywhere; }
+.nexus-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; }
+.nexus-card button, .nexus-precision summary {
+  min-height: 44px;
+  min-width: 44px;
+  max-width: 100%;
+  padding: .25rem .55rem;
+  border: 1px solid #8c8278;
+  border-radius: .45rem;
+  background: #fff;
+  color: #332921;
+  font: inherit;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.nexus-card button[aria-pressed="true"] { background: #6e2933; border-color: #6e2933; color: #fff; }
+.nexus-card :focus-visible { outline: 3px solid #006c60; outline-offset: 2px; }
+.nexus-plane { display: block; width: min(100%, 32rem); height: auto; margin-inline: auto; user-select: none; }
+.nexus-plane .nexus-surface { fill: #fffdfa; }
+.nexus-plane .nexus-grid { stroke: #ddd5c8; stroke-width: 1; pointer-events: none; }
+.nexus-plane .nexus-axis { stroke: #73675f; stroke-width: 1.5; pointer-events: none; }
+.nexus-plane text { fill: #3f332d; font-size: 13px; font-weight: 600; pointer-events: none; }
+.nexus-plane .nexus-edge { stroke: #675557; stroke-width: 2; pointer-events: none; }
+.nexus-plane .nexus-guide-edge { stroke-dasharray: 4 4; }
+.nexus-plane .nexus-mark { color: #6e2933; pointer-events: none; }
+.nexus-plane .nexus-mark-1 { color: #166353; }
+.nexus-plane .nexus-mark-2 { color: #403062; }
+.nexus-plane .nexus-dot { fill: currentColor; stroke: white; stroke-width: 1.5; }
+.nexus-plane .nexus-hit { fill: transparent; pointer-events: all; touch-action: none; cursor: grab; }
+.nexus-plane g[visibility="hidden"] .nexus-hit { pointer-events: none; }
+.nexus-plane .nexus-point-label { paint-order: stroke; stroke: #fffdfa; stroke-width: 3px; }
+.nexus-plane .nexus-attempt { fill: none; stroke: #a03033; stroke-width: 2; pointer-events: none; }
+.nexus-precision { margin-block: .45rem; }
+.nexus-precision summary { display: list-item; inline-size: fit-content; }
+.nexus-precision fieldset { border: 0; padding: .2rem 0; margin: 0 0 .35rem; min-inline-size: 0; }
+.nexus-precision label { display: inline-flex; flex-wrap: wrap; gap: .3rem; margin-inline-end: .55rem; align-items: center; }
+.nexus-precision input { width: 5em; min-height: 44px; font: inherit; }
+.nexus-result { min-width: 0; }
+.nexus-feedback:empty { margin: 0; }
+.nexus-legacy { margin-block-start: .75rem; }
+.nexus-legacy > summary { min-height: 44px; cursor: pointer; }

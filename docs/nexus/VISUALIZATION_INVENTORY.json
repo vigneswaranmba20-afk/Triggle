@@ -1,0 +1,3917 @@
+{
+  "baseCommit": "498af7b8e94e15045cb5855ced2fb37f8f76f5ff",
+  "unit": "Concept model or separately maintained reader SVG, shared by languages",
+  "status": "Source index. Grade 9/10 per-question figures and separate practice constructions still require route-level expansion. Some concept categories need browser confirmation.",
+  "entries": [
+    {
+      "grade": 9,
+      "chapter": 1,
+      "concept": "What makes a set?",
+      "identifier": "set",
+      "source": "site/data/set-language-path.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 1.1–1.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 1,
+      "concept": "Three ways to describe one set",
+      "identifier": "forms",
+      "source": "site/data/set-language-path.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 1.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 1,
+      "concept": "Types, subsets and cardinality",
+      "identifier": "types",
+      "source": "site/data/set-language-path.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 1.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 1,
+      "concept": "Union, intersection and complement",
+      "identifier": "operations",
+      "source": "site/data/set-language-path.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 1.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 1,
+      "concept": "Why set-operation rules work",
+      "identifier": "properties",
+      "source": "site/data/set-language-path.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 1.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 1,
+      "concept": "De Morgan: change OR into AND",
+      "identifier": "demorgan",
+      "source": "site/data/set-language-path.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 1.7",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 1,
+      "concept": "Counting without counting twice",
+      "identifier": "cardinality",
+      "source": "site/data/set-language-path.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 1.8",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 2,
+      "concept": "Rational numbers and number-line density",
+      "identifier": "real1",
+      "source": "site/data/real-numbers/g9-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.1–2.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 2,
+      "concept": "Irrational numbers and decimal expansions",
+      "identifier": "real2",
+      "source": "site/data/real-numbers/g9-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 2,
+      "concept": "Real-number line and successive magnification",
+      "identifier": "real3",
+      "source": "site/data/real-numbers/g9-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 2,
+      "concept": "Radicals and fractional indices",
+      "identifier": "real4",
+      "source": "site/data/real-numbers/g9-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 2,
+      "concept": "Surds and their operations",
+      "identifier": "real5",
+      "source": "site/data/real-numbers/g9-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 2,
+      "concept": "Rationalisation and conjugates",
+      "identifier": "real6",
+      "source": "site/data/real-numbers/g9-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.7",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 2,
+      "concept": "Scientific notation",
+      "identifier": "real7",
+      "source": "site/data/real-numbers/g9-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.8",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 2,
+      "concept": "Chapter review: exactness and common errors",
+      "identifier": "real8",
+      "source": "site/data/real-numbers/g9-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.1–2.8",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 3,
+      "concept": "Variables, constants, terms and coefficients",
+      "identifier": "g9-ch3-intro-expressions",
+      "source": "site/data/g9-algebra-chapter.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 3,
+      "concept": "Which expressions are polynomials?",
+      "identifier": "g9-ch3-what-is-polynomial",
+      "source": "site/data/g9-algebra-chapter.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 3,
+      "concept": "Degree, types, standard form and operations",
+      "identifier": "g9-ch3-degree-standard-form",
+      "source": "site/data/g9-algebra-chapter.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.2.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 3,
+      "concept": "Value, zeros and roots of a polynomial",
+      "identifier": "g9-ch3-zeros-roots",
+      "source": "site/data/g9-algebra-chapter.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.2.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 3,
+      "concept": "Remainder Theorem and Factor Theorem",
+      "identifier": "g9-ch3-remainder-factor",
+      "source": "site/data/g9-algebra-chapter.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 3,
+      "concept": "Algebraic Identities (squares, cubes & trinomials)",
+      "identifier": "g9-ch3-algebraic-identities",
+      "source": "site/data/g9-algebra-chapter.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 3,
+      "concept": "Factorisation (common factors, identities & trinomials)",
+      "identifier": "g9-ch3-factorisation",
+      "source": "site/data/g9-algebra-chapter.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 3,
+      "concept": "Division of polynomials & synthetic division",
+      "identifier": "g9-ch3-polynomial-division",
+      "source": "site/data/g9-algebra-chapter.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 3,
+      "concept": "Greatest Common Divisor (GCD) of polynomials",
+      "identifier": "g9-ch3-gcd",
+      "source": "site/data/g9-algebra-chapter.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.7",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 3,
+      "concept": "Linear equations in two variables & solving systems",
+      "identifier": "g9-ch3-linear-two-vars",
+      "source": "site/data/g9-algebra-chapter.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.8",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 4,
+      "concept": "Geometry starts with a question",
+      "identifier": "g9-ch4-concept-0",
+      "source": "site/data/g9-geometry-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 4.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 4,
+      "concept": "Angles, crossing lines and triangles",
+      "identifier": "g9-ch4-concept-1",
+      "source": "site/data/g9-geometry-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 4.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 4,
+      "concept": "Quadrilaterals and their diagonals",
+      "identifier": "g9-ch4-concept-2",
+      "source": "site/data/g9-geometry-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 4.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 4,
+      "concept": "Parts of a circle",
+      "identifier": "g9-ch4-concept-3",
+      "source": "site/data/g9-geometry-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 4.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 4,
+      "concept": "Chords, distances and angles",
+      "identifier": "g9-ch4-concept-4",
+      "source": "site/data/g9-geometry-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 4.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 4,
+      "concept": "Cyclic quadrilaterals",
+      "identifier": "g9-ch4-concept-5",
+      "source": "site/data/g9-geometry-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 4.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 4,
+      "concept": "Construct four triangle centres",
+      "identifier": "g9-ch4-concept-6",
+      "source": "site/data/g9-geometry-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 4.7",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 5,
+      "concept": "Mapping the plane",
+      "identifier": "g9-ch5-concept-0",
+      "source": "site/data/g9-coordinates-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 5.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 5,
+      "concept": "Setting up a coordinate system",
+      "identifier": "g9-ch5-concept-1",
+      "source": "site/data/g9-coordinates-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 5.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 5,
+      "concept": "Midpoint of a line segment",
+      "identifier": "g9-ch5-concept-2",
+      "source": "site/data/g9-coordinates-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 5.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 5,
+      "concept": "Trisecting a line segment",
+      "identifier": "g9-ch5-concept-3",
+      "source": "site/data/g9-coordinates-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 5.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 5,
+      "concept": "Section formula",
+      "identifier": "g9-ch5-concept-4",
+      "source": "site/data/g9-coordinates-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 5.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 5,
+      "concept": "Coordinates of the centroid",
+      "identifier": "g9-ch5-concept-5",
+      "source": "site/data/g9-coordinates-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 5.7",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 6,
+      "concept": "Introduction to trigonometric ratios",
+      "identifier": "g9-ch6-concept-0",
+      "source": "site/data/g9-trigonometry-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 6.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 6,
+      "concept": "Trigonometric ratios of special angles",
+      "identifier": "g9-ch6-concept-1",
+      "source": "site/data/g9-trigonometry-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 6.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 6,
+      "concept": "Complementary angle ratios",
+      "identifier": "g9-ch6-concept-2",
+      "source": "site/data/g9-trigonometry-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 6.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 6,
+      "concept": "Using printed trigonometric tables",
+      "identifier": "g9-ch6-concept-3",
+      "source": "site/data/g9-trigonometry-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 6.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 7,
+      "concept": "Heron’s formula: area from three sides",
+      "identifier": "g9-ch7-heron",
+      "source": "site/data/g9-mensuration-chapter.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 7.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 7,
+      "concept": "A quadrilateral is two triangles",
+      "identifier": "g9-ch7-quadrilateral",
+      "source": "site/data/g9-mensuration-chapter.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 7.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 7,
+      "concept": "Surface area: wrapping a box",
+      "identifier": "g9-ch7-surface",
+      "source": "site/data/g9-mensuration-chapter.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 7.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 7,
+      "concept": "Volume: filling a box with cubes",
+      "identifier": "g9-ch7-volume",
+      "source": "site/data/g9-mensuration-chapter.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 7.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 8,
+      "concept": "What data can tell us",
+      "identifier": "g9-stats-introduction",
+      "source": "site/data/g9-statistics-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 8,
+      "concept": "Collecting and organising data",
+      "identifier": "g9-stats-collection",
+      "source": "site/data/g9-statistics-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 8,
+      "concept": "Mean, median and mode",
+      "identifier": "g9-stats-centre",
+      "source": "site/data/g9-statistics-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 8,
+      "concept": "Arithmetic mean",
+      "identifier": "g9-stats-mean",
+      "source": "site/data/g9-statistics-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 8,
+      "concept": "Median",
+      "identifier": "g9-stats-median",
+      "source": "site/data/g9-statistics-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 8,
+      "concept": "Mode",
+      "identifier": "g9-stats-mode",
+      "source": "site/data/g9-statistics-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 9,
+      "concept": "Understanding probability",
+      "identifier": "probability-1",
+      "source": "site/data/g9-probability-chapter.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 9.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 9,
+      "concept": "Random experiments and sample spaces",
+      "identifier": "probability-2",
+      "source": "site/data/g9-probability-chapter.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 9.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 9,
+      "concept": "Classical probability",
+      "identifier": "probability-3",
+      "source": "site/data/g9-probability-chapter.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 9.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 9,
+      "concept": "Empirical probability and relative frequency",
+      "identifier": "probability-4",
+      "source": "site/data/g9-probability-chapter.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 9.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 9,
+      "chapter": 9,
+      "concept": "Sure, impossible, mutually exclusive and complementary events",
+      "identifier": "probability-5",
+      "source": "site/data/g9-probability-chapter.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 9.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 1,
+      "concept": "Introduction",
+      "identifier": "g10-ch1-section-1",
+      "source": "site/data/g10-relations-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 1.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 1,
+      "concept": "Ordered pair",
+      "identifier": "g10-ch1-section-2",
+      "source": "site/data/g10-relations-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 1.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 1,
+      "concept": "Cartesian product",
+      "identifier": "g10-ch1-section-3",
+      "source": "site/data/g10-relations-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 1.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 1,
+      "concept": "Relations",
+      "identifier": "g10-ch1-section-4",
+      "source": "site/data/g10-relations-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 1.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 1,
+      "concept": "Functions",
+      "identifier": "g10-ch1-section-5",
+      "source": "site/data/g10-relations-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 1.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 1,
+      "concept": "Representation of functions",
+      "identifier": "g10-ch1-section-6",
+      "source": "site/data/g10-relations-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 1.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 1,
+      "concept": "Types of functions",
+      "identifier": "g10-ch1-section-7",
+      "source": "site/data/g10-relations-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 1.7",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 1,
+      "concept": "Special cases of functions",
+      "identifier": "g10-ch1-section-8",
+      "source": "site/data/g10-relations-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 1.8",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 1,
+      "concept": "Composition of functions",
+      "identifier": "g10-ch1-section-9",
+      "source": "site/data/g10-relations-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 1.9",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 1,
+      "concept": "Graphs of linear, quadratic, cubic and reciprocal functions",
+      "identifier": "g10-ch1-section-10",
+      "source": "site/data/g10-relations-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 1.10",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 2,
+      "concept": "Division means groups and leftovers",
+      "identifier": "g10-ch2-division",
+      "source": "site/data/g10-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.1–2.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 2,
+      "concept": "Find the HCF without guessing",
+      "identifier": "g10-ch2-gcd",
+      "source": "site/data/g10-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 2,
+      "concept": "Why we work backwards",
+      "identifier": "g10-ch2-bezout",
+      "source": "site/data/g10-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 2,
+      "concept": "Prime factors are number fingerprints",
+      "identifier": "g10-ch2-primes",
+      "source": "site/data/g10-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 2,
+      "concept": "A clock is a number loop",
+      "identifier": "g10-ch2-modulo",
+      "source": "site/data/g10-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 2,
+      "concept": "Same remainder means congruent",
+      "identifier": "g10-ch2-congruence",
+      "source": "site/data/g10-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 2,
+      "concept": "A sequence is an ordered pattern",
+      "identifier": "g10-ch2-sequence",
+      "source": "site/data/g10-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 2,
+      "concept": "A rule can refer to earlier terms",
+      "identifier": "g10-ch2-recursive",
+      "source": "site/data/g10-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 2,
+      "concept": "Arithmetic progression: add the same difference",
+      "identifier": "g10-ch2-ap",
+      "source": "site/data/g10-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.7",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 2,
+      "concept": "Find any A.P. term without writing every term",
+      "identifier": "g10-ch2-ap-nth",
+      "source": "site/data/g10-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.7",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 2,
+      "concept": "An A.P. sum pairs the first and last terms",
+      "identifier": "g10-ch2-ap-sum",
+      "source": "site/data/g10-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.8",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 2,
+      "concept": "Geometric progression: multiply by the same ratio",
+      "identifier": "g10-ch2-gp",
+      "source": "site/data/g10-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.9",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 2,
+      "concept": "Geometric series: a shortcut for repeated growth",
+      "identifier": "g10-ch2-gp-sum",
+      "source": "site/data/g10-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.10",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 2,
+      "concept": "When an infinite sum can be finite",
+      "identifier": "g10-ch2-gp-infinite",
+      "source": "site/data/g10-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.10",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 2,
+      "concept": "Special series: numbers, squares or cubes?",
+      "identifier": "g10-ch2-special",
+      "source": "site/data/g10-ch2-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 2.11",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 3,
+      "concept": "Simultaneous linear equations in three variables",
+      "identifier": "g10-ch3-linear-3vars",
+      "source": "site/data/g10-ch3-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.1–3.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 3,
+      "concept": "Polynomial GCD by Euclid's division",
+      "identifier": "g10-ch3-poly-gcd",
+      "source": "site/data/g10-ch3-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.3.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 3,
+      "concept": "LCM of polynomials and LCM × GCD = f(x) × g(x)",
+      "identifier": "g10-ch3-poly-lcm-law",
+      "source": "site/data/g10-ch3-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.3.2–3.3.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 3,
+      "concept": "Rational expressions: factor to reduce & excluded values",
+      "identifier": "g10-ch3-rational-excluded",
+      "source": "site/data/g10-ch3-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.4.1–3.4.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 3,
+      "concept": "Operations on rational expressions (+, −, ×, ÷)",
+      "identifier": "g10-ch3-rational-ops",
+      "source": "site/data/g10-ch3-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.4.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 3,
+      "concept": "Square root of polynomials: factoring & division",
+      "identifier": "g10-ch3-poly-sqrt",
+      "source": "site/data/g10-ch3-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 3,
+      "concept": "Zeroes, roots, and forming a quadratic equation",
+      "identifier": "g10-ch3-quad-form",
+      "source": "site/data/g10-ch3-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.6.1–3.6.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 3,
+      "concept": "Solving quadratic equations: three methods",
+      "identifier": "g10-ch3-quad-solve",
+      "source": "site/data/g10-ch3-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.6.4–3.6.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 3,
+      "concept": "Nature of roots and the discriminant (Δ = b² − 4ac)",
+      "identifier": "g10-ch3-discriminant",
+      "source": "site/data/g10-ch3-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.6.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 3,
+      "concept": "Relation between roots and coefficients",
+      "identifier": "g10-ch3-roots-coeff",
+      "source": "site/data/g10-ch3-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.6.7",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 3,
+      "concept": "Graphs of direct and inverse variations",
+      "identifier": "g10-ch3-variations",
+      "source": "site/data/g10-ch3-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.7",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 3,
+      "concept": "Quadratic graphs: parabolas & solving by intersection",
+      "identifier": "g10-ch3-quad-graphs",
+      "source": "site/data/g10-ch3-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.8",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 3,
+      "concept": "Order, elements, types & transpose of a matrix",
+      "identifier": "g10-ch3-matrix-types",
+      "source": "site/data/g10-ch3-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.9.1–3.9.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 3,
+      "concept": "Operations on matrices (+, −, scalar & multiplication)",
+      "identifier": "g10-ch3-matrix-ops",
+      "source": "site/data/g10-ch3-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 3.9.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 4,
+      "concept": "Similarity vs congruence & scale factor",
+      "identifier": "g10-ch4-similarity-vs-congruence",
+      "source": "site/data/g10-ch4-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 4.1–4.2.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 4,
+      "concept": "Similarity criteria: AA, SAS, SSS (and why SSA fails)",
+      "identifier": "g10-ch4-similarity-criteria",
+      "source": "site/data/g10-ch4-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 4.2.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 4,
+      "concept": "Right-triangle altitude, perimeter & area-squared ratios",
+      "identifier": "g10-ch4-similarity-results",
+      "source": "site/data/g10-ch4-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 4.2.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 4,
+      "concept": "Constructing a similar triangle (scale factor m/n)",
+      "identifier": "g10-ch4-similar-construction",
+      "source": "site/data/g10-ch4-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 4.2.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 4,
+      "concept": "Basic Proportionality Theorem (Thales Theorem)",
+      "identifier": "g10-ch4-bpt-thales",
+      "source": "site/data/g10-ch4-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 4.3.1 · Theorem 1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 4,
+      "concept": "Converse of Basic Proportionality Theorem",
+      "identifier": "g10-ch4-converse-bpt",
+      "source": "site/data/g10-ch4-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 4.3.1 · Theorem 2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 4,
+      "concept": "Angle Bisector Theorem (Internal)",
+      "identifier": "g10-ch4-angle-bisector",
+      "source": "site/data/g10-ch4-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 4.3.1 · Theorem 3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 4,
+      "concept": "Converse of Angle Bisector Theorem & triangle validity",
+      "identifier": "g10-ch4-converse-abt",
+      "source": "site/data/g10-ch4-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 4.3.1 · Theorem 4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 4,
+      "concept": "Constructing a triangle from base, vertical angle & median / altitude / bisector",
+      "identifier": "g10-ch4-triangle-construction",
+      "source": "site/data/g10-ch4-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 4.3.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 4,
+      "concept": "Pythagoras Theorem (Baudhayana) & Converse",
+      "identifier": "g10-ch4-pythagoras",
+      "source": "site/data/g10-ch4-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 4.4 · Theorem 5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 4,
+      "concept": "Circles, Tangents & Alternate Segment Theorem",
+      "identifier": "g10-ch4-circles-tangents",
+      "source": "site/data/g10-ch4-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 4.5 · Theorem 6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 4,
+      "concept": "Concurrency Theorems: Ceva's & Menelaus's Theorems",
+      "identifier": "g10-ch4-concurrency",
+      "source": "site/data/g10-ch4-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 4.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 5,
+      "concept": "Distance, section, midpoint & centroid recall",
+      "identifier": "g10-ch5-distance-midpoint-centroid",
+      "source": "site/data/g10-ch5-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "B",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 5.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 5,
+      "concept": "Area of a triangle from coordinates",
+      "identifier": "g10-ch5-area-triangle",
+      "source": "site/data/g10-ch5-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "B",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 5.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 5,
+      "concept": "Collinearity of three points",
+      "identifier": "g10-ch5-collinearity",
+      "source": "site/data/g10-ch5-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "B",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 5.2.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 5,
+      "concept": "Area of a quadrilateral & vertex order",
+      "identifier": "g10-ch5-area-quadrilateral",
+      "source": "site/data/g10-ch5-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "B",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 5.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 5,
+      "concept": "Inclination of a line & slope m = tan θ",
+      "identifier": "g10-ch5-inclination-slope",
+      "source": "site/data/g10-ch5-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "B",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 5.4–5.4.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 5,
+      "concept": "Slopes of parallel & perpendicular lines",
+      "identifier": "g10-ch5-parallel-perpendicular-slopes",
+      "source": "site/data/g10-ch5-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 5.4.2–5.4.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 5,
+      "concept": "Equations of axes & lines parallel to axes",
+      "identifier": "g10-ch5-axes-and-parallel-lines",
+      "source": "site/data/g10-ch5-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 5.5.1–5.5.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 5,
+      "concept": "Slope-intercept form y = mx + c",
+      "identifier": "g10-ch5-slope-intercept-form",
+      "source": "site/data/g10-ch5-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 5.5.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 5,
+      "concept": "Point-slope & two-point forms",
+      "identifier": "g10-ch5-point-slope-and-two-point",
+      "source": "site/data/g10-ch5-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "B",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 5.5.5–5.5.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 5,
+      "concept": "Intercept form x/a + y/b = 1",
+      "identifier": "g10-ch5-intercept-form",
+      "source": "site/data/g10-ch5-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 5.5.7",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 5,
+      "concept": "General form ax + by + c = 0 (slope & intercepts)",
+      "identifier": "g10-ch5-general-form",
+      "source": "site/data/g10-ch5-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 5.6 & 5.6.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 5,
+      "concept": "Parallel & perpendicular lines in general form",
+      "identifier": "g10-ch5-parallel-perpendicular-general",
+      "source": "site/data/g10-ch5-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 5.6.1–5.6.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 6,
+      "concept": "Six trigonometric ratios in a right triangle",
+      "identifier": "g10-ch6-trig-ratios",
+      "source": "site/data/g10-ch6-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 6.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 6,
+      "concept": "Quotient and reciprocal links between the six ratios",
+      "identifier": "g10-ch6-quotient-reciprocal",
+      "source": "site/data/g10-ch6-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 6.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 6,
+      "concept": "Trigonometric ratios of complementary angles (90° − θ)",
+      "identifier": "g10-ch6-complementary-angles",
+      "source": "site/data/g10-ch6-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 6.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 6,
+      "concept": "Exact ratios for standard angles 0°, 30°, 45°, 60°, 90°",
+      "identifier": "g10-ch6-standard-angles",
+      "source": "site/data/g10-ch6-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 6.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 6,
+      "concept": "First fundamental identity: sin²θ + cos²θ = 1",
+      "identifier": "g10-ch6-identity-sin-cos",
+      "source": "site/data/g10-ch6-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 6.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 6,
+      "concept": "Secant-tangent and cosecant-cotangent Pythagorean identities",
+      "identifier": "g10-ch6-identity-sec-cosec",
+      "source": "site/data/g10-ch6-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 6.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 6,
+      "concept": "Toolkit for proving trigonometric identities",
+      "identifier": "g10-ch6-proving-identities",
+      "source": "site/data/g10-ch6-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 6.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 6,
+      "concept": "Line of sight, clinometer and angle of elevation",
+      "identifier": "g10-ch6-angle-elevation",
+      "source": "site/data/g10-ch6-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 6.3.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 6,
+      "concept": "Angle of depression and alternate interior angle equality",
+      "identifier": "g10-ch6-angle-depression",
+      "source": "site/data/g10-ch6-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 6.3.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 6,
+      "concept": "Two-triangle heights and combined elevation & depression",
+      "identifier": "g10-ch6-combined-elevation-depression",
+      "source": "site/data/g10-ch6-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 6.3.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 7,
+      "concept": "3D solids, surface area vs volume, and units",
+      "identifier": "g10-ch7-solids-and-units",
+      "source": "site/data/g10-ch7-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 7.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 7,
+      "concept": "Right circular & hollow cylinder surface area",
+      "identifier": "g10-ch7-cylinder-surface-area",
+      "source": "site/data/g10-ch7-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 7.2.1–7.2.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 7,
+      "concept": "Right circular cone: slant height and surface area",
+      "identifier": "g10-ch7-cone-slant-surface",
+      "source": "site/data/g10-ch7-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 7.2.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 7,
+      "concept": "Sphere, hemisphere, and hollow hemisphere surface area",
+      "identifier": "g10-ch7-sphere-hemisphere-surface",
+      "source": "site/data/g10-ch7-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 7.2.4–7.2.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 7,
+      "concept": "Frustum of a cone: slant height, surface area, and volume",
+      "identifier": "g10-ch7-frustum-surface-volume",
+      "source": "site/data/g10-ch7-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 7.2.7 & 7.3.8",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 7,
+      "concept": "Volumes of solid/hollow cylinders and cones, and scaling",
+      "identifier": "g10-ch7-volumes-cylinder-cone",
+      "source": "site/data/g10-ch7-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 7.3.1–7.3.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 7,
+      "concept": "Volumes of solid and hollow spheres and hemispheres",
+      "identifier": "g10-ch7-volumes-sphere-hemisphere",
+      "source": "site/data/g10-ch7-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 7.3.4–7.3.7",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 7,
+      "concept": "Combined solids: exposed surfaces vs total volume",
+      "identifier": "g10-ch7-combined-solids",
+      "source": "site/data/g10-ch7-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 7.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 7,
+      "concept": "Conversion of solids and flow with volume conservation",
+      "identifier": "g10-ch7-conversion-volume-conservation",
+      "source": "site/data/g10-ch7-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 7.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 8,
+      "concept": "Arithmetic mean and frequency",
+      "identifier": "g10-ch8-mean",
+      "source": "site/data/g10-ch8-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 8,
+      "concept": "Dispersion, range and coefficient of range",
+      "identifier": "g10-ch8-range",
+      "source": "site/data/g10-ch8-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.2–8.2.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 8,
+      "concept": "Deviations and squared deviations",
+      "identifier": "g10-ch8-deviations",
+      "source": "site/data/g10-ch8-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.2.2–8.2.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 8,
+      "concept": "Population variance",
+      "identifier": "g10-ch8-variance",
+      "source": "site/data/g10-ch8-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.2.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 8,
+      "concept": "Standard deviation and changes of scale",
+      "identifier": "g10-ch8-standard-deviation",
+      "source": "site/data/g10-ch8-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.2.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 8,
+      "concept": "Standard deviation methods for ungrouped data",
+      "identifier": "g10-ch8-ungrouped-methods",
+      "source": "site/data/g10-ch8-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.2.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 8,
+      "concept": "Standard deviation of frequency distributions",
+      "identifier": "g10-ch8-grouped-data",
+      "source": "site/data/g10-ch8-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.2.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 8,
+      "concept": "Coefficient of variation and consistency",
+      "identifier": "g10-ch8-coefficient-of-variation",
+      "source": "site/data/g10-ch8-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 8,
+      "concept": "Random experiments and sample spaces",
+      "identifier": "g10-ch8-sample-space",
+      "source": "site/data/g10-ch8-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 8,
+      "concept": "Tree diagrams and ordered outcomes",
+      "identifier": "g10-ch8-tree-diagrams",
+      "source": "site/data/g10-ch8-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.4.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 8,
+      "concept": "Events and their relationships",
+      "identifier": "g10-ch8-event-types",
+      "source": "site/data/g10-ch8-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.4.1–8.4.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 8,
+      "concept": "Probability of an event and its complement",
+      "identifier": "g10-ch8-probability",
+      "source": "site/data/g10-ch8-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.4.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 8,
+      "concept": "Union, intersection and “only”",
+      "identifier": "g10-ch8-event-algebra",
+      "source": "site/data/g10-ch8-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 8,
+      "concept": "Addition theorem for two events",
+      "identifier": "g10-ch8-addition-two",
+      "source": "site/data/g10-ch8-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 10,
+      "chapter": 8,
+      "concept": "Addition theorem for three events",
+      "identifier": "g10-ch8-addition-three",
+      "source": "site/data/g10-ch8-concepts.js",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing exploration pending individual conversion",
+      "mathematicalConstraints": "Preserve textbook scope of section 8.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Preserve the existing lesson and its exercise links"
+    },
+    {
+      "grade": 12,
+      "chapter": 1,
+      "concept": "A determinant measures signed area",
+      "identifier": "#concept/g12-ch1-determinant-area",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 1.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 1,
+      "concept": "Rows, columns and cofactors",
+      "identifier": "#lab-0",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 1.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 1,
+      "concept": "Can an inverse undo a stretch?",
+      "identifier": "#lab-1",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 1.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 1,
+      "concept": "Order of multiplication",
+      "identifier": "#lab-2",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 1.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 1,
+      "concept": "Turn a point or its axes",
+      "identifier": "#lab-3",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 1.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 1,
+      "concept": "Encode and recover two letters",
+      "identifier": "#lab-4",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 1.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "An encode-and-recover computation links the inverse to a concrete action."
+    },
+    {
+      "grade": 12,
+      "chapter": 1,
+      "concept": "Elementary row operations",
+      "identifier": "#lab-5",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 1.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 1,
+      "concept": "Count independent rows",
+      "identifier": "#lab-6",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 1.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 1,
+      "concept": "One, none or infinitely many? (Linear systems)",
+      "identifier": "#lab-7",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 1.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 1,
+      "concept": "When a parameter changes the rank",
+      "identifier": "#lab-8",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 1.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 1,
+      "concept": "Read matrix notation",
+      "identifier": "#lab-9",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 1.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Symbol legend and matrix layout make the access notation visible."
+    },
+    {
+      "grade": 12,
+      "chapter": 2,
+      "concept": "Multiplication turns and scales",
+      "identifier": "#concept/g12-ch2-complex-rotation",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 2.7",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 2,
+      "concept": "Powers of i and 90° rotations",
+      "identifier": "#complex-lab-0",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 2.1",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 2,
+      "concept": "Argand plane and vector addition",
+      "identifier": "#complex-lab-1",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 2.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 2,
+      "concept": "Algebraic properties and inverses",
+      "identifier": "#complex-lab-2",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 2.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A worked conjugate-based inverse and zero-domain restriction are central."
+    },
+    {
+      "grade": 12,
+      "chapter": 2,
+      "concept": "Conjugation as reflection",
+      "identifier": "#complex-lab-3",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 2.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 2,
+      "concept": "Modulus and triangle inequality",
+      "identifier": "#complex-lab-4",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 2.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 2,
+      "concept": "Geometry and locus of complex numbers",
+      "identifier": "#complex-lab-5",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 2.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 2,
+      "concept": "Polar form and principal argument",
+      "identifier": "#complex-lab-6",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 2.7",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 2,
+      "concept": "Multiplication as rotation and scaling",
+      "identifier": "#complex-lab-7",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 2.7",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 2,
+      "concept": "De Moivre's theorem and nth roots on a circle",
+      "identifier": "#complex-lab-8",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 2.8",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 3,
+      "concept": "Read roots from factors and graphs",
+      "identifier": "#concept/g12-ch3-polynomial-roots",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 3.2, 3.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 3,
+      "concept": "Build and transform equations using Vieta",
+      "identifier": "#concept/g12-ch3-vieta-transformations",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain existing explanation",
+      "mathematicalConstraints": "Preserve the model domain and source sections 3.3, 3.7",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Translate roots and compare the shifted polynomial with the original."
+    },
+    {
+      "grade": 12,
+      "chapter": 3,
+      "concept": "Count intersections using a polynomial",
+      "identifier": "#concept/g12-ch3-polynomial-intersections",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain existing explanation",
+      "mathematicalConstraints": "Preserve the model domain and source sections 3.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Vary a horizontal line to expose tangency and real intersection counts."
+    },
+    {
+      "grade": 12,
+      "chapter": 3,
+      "concept": "Find and bound higher-degree roots",
+      "identifier": "#concept/g12-ch3-higher-degree-equations",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain existing explanation",
+      "mathematicalConstraints": "Preserve the model domain and source sections 3.6, 3.7, 3.8, 3.9",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Compare repeated and simple real roots with non-real pairs."
+    },
+    {
+      "grade": 12,
+      "chapter": 4,
+      "concept": "Choose one angle for each trigonometric value",
+      "identifier": "#concept/g12-ch4-principal-inverse-branches",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 4.2, 4.3, 4.4, 4.5, 4.9",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 4,
+      "concept": "Inverse cosecant, secant and cotangent",
+      "identifier": "#concept/g12-ch4-reciprocal-trig-inverses",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 4.6, 4.7, 4.8",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 4,
+      "concept": "Check ranges before simplifying inverse identities",
+      "identifier": "#concept/g12-ch4-inverse-trig-identities",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain existing explanation",
+      "mathematicalConstraints": "Preserve the model domain and source sections 4.10",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Compare an angle with the principal branch returned by inverse composition."
+    },
+    {
+      "grade": 12,
+      "chapter": 5,
+      "concept": "Locate a circle and find its tangent",
+      "identifier": "#concept/g12-ch5-circle-tangent-normal",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain existing explanation",
+      "mathematicalConstraints": "Preserve the model domain and source sections 5.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Move the point of contact through axial cases and observe perpendicular lines."
+    },
+    {
+      "grade": 12,
+      "chapter": 5,
+      "concept": "Build a conic by measuring distances",
+      "identifier": "#concept/g12-ch5-focus-and-directrix",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 5.3, 5.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Connect a double-cone cross-section to the 2D conic and equal-distance rule."
+    },
+    {
+      "grade": 12,
+      "chapter": 5,
+      "concept": "Axes, tangents, normals and real-life conics",
+      "identifier": "#concept/g12-ch5-ellipse-hyperbola-parameters",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 5.3, 5.5, 5.6, 5.7",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Reuse the eccentricity scene and relate the axes to the slicing model."
+    },
+    {
+      "grade": 12,
+      "chapter": 6,
+      "concept": "Use the dot product to read a projection",
+      "identifier": "#concept/g12-ch6-vector-projection",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 6.2, 6.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Replace the horizontal 2D restriction with two spatial vectors and a perpendicular projection."
+    },
+    {
+      "grade": 12,
+      "chapter": 6,
+      "concept": "Area, volume and order in vector products",
+      "identifier": "#concept/g12-ch6-cross-and-triple-products",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain existing explanation",
+      "mathematicalConstraints": "Preserve the model domain and source sections 6.3, 6.4, 6.5, 6.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Show oriented area, scalar triple product and vanishing volume in spatial coordinates."
+    },
+    {
+      "grade": 12,
+      "chapter": 6,
+      "concept": "Lines, skew distances, planes and reflection",
+      "identifier": "#concept/g12-ch6-lines-planes-and-reflection",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain existing explanation",
+      "mathematicalConstraints": "Preserve the model domain and source sections 6.7, 6.8, 6.9, 6.10",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Show perpendicular separation, intersections, projection and reflection in spatial coordinates."
+    },
+    {
+      "grade": 12,
+      "chapter": 7,
+      "concept": "From average rate to instantaneous rate",
+      "identifier": "#concept/g12-ch7-secant-to-tangent",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 7.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 7,
+      "concept": "When a tangent matches the average slope",
+      "identifier": "#concept/g12-ch7-mean-value-theorem",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain existing explanation",
+      "mathematicalConstraints": "Preserve the model domain and source sections 7.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Compare the chord with its parallel tangent and include a Rolle case."
+    },
+    {
+      "grade": 12,
+      "chapter": 7,
+      "concept": "Use local expansions and limits carefully",
+      "identifier": "#concept/g12-ch7-series-and-indeterminate-forms",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain existing explanation",
+      "mathematicalConstraints": "Preserve the model domain and source sections 7.4, 7.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Compare a function and successively higher-order polynomials near the center."
+    },
+    {
+      "grade": 12,
+      "chapter": 7,
+      "concept": "Extrema, asymptotes and complete curve sketching",
+      "identifier": "#concept/g12-ch7-extrema-and-curve-sketching",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 7.6, 7.7, 7.8, 7.9, 7.10",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 8,
+      "concept": "Linearization, tangent planes and approximation error",
+      "identifier": "#concept/g12-ch8-differentials-and-linearization",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 8.2, 8.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Tie signed approximation error to the surface and tangent plane."
+    },
+    {
+      "grade": 12,
+      "chapter": 8,
+      "concept": "Approach a point along more than one path",
+      "identifier": "#concept/g12-ch8-two-variable-limits",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain existing explanation",
+      "mathematicalConstraints": "Preserve the model domain and source sections 8.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Compare distinct approach paths and keep the limit caveat visible."
+    },
+    {
+      "grade": 12,
+      "chapter": 8,
+      "concept": "Partial derivatives, multivariable chain rule and Euler’s theorem",
+      "identifier": "#concept/g12-ch8-partial-derivative-slices",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 8.3, 8.5, 8.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Link the two directional slices to the same point on a surface."
+    },
+    {
+      "grade": 12,
+      "chapter": 9,
+      "concept": "From rectangles to a definite integral",
+      "identifier": "#concept/g12-ch9-rectangles-to-integral",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 9.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 9,
+      "concept": "Separate signed accumulation from area",
+      "identifier": "#concept/g12-ch9-signed-area-and-definite-integral",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 9.2, 9.3, 9.8",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 9,
+      "concept": "Reduction recurrences, gamma integrals and convergence",
+      "identifier": "#concept/g12-ch9-improper-reduction-gamma-integrals",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain existing explanation",
+      "mathematicalConstraints": "Preserve the model domain and source sections 9.4, 9.5, 9.6, 9.7",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Compare finite cutoffs for a convergent and a divergent integral."
+    },
+    {
+      "grade": 12,
+      "chapter": 9,
+      "concept": "Vertical or horizontal slices for area and volume",
+      "identifier": "#concept/g12-ch9-area-between-curves-and-volume",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain existing explanation",
+      "mathematicalConstraints": "Preserve the model domain and source sections 9.8, 9.9",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Relate shaded slices, cross-sectional area and solids of revolution."
+    },
+    {
+      "grade": 12,
+      "chapter": 10,
+      "concept": "A differential equation describes a family",
+      "identifier": "#concept/g12-ch10-differential-equation-families",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 10.2, 10.3, 10.4, 10.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Vary the initial condition in a family of curves and show the equilibrium."
+    },
+    {
+      "grade": 12,
+      "chapter": 10,
+      "concept": "First-order ODE methods, equilibria and applications",
+      "identifier": "#concept/g12-ch10-first-order-ode-methods",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 10.6, 10.7, 10.8",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Keep the cooling scene and compare temperatures below, at and above ambient."
+    },
+    {
+      "grade": 12,
+      "chapter": 11,
+      "concept": "Turn outcomes into a mass function",
+      "identifier": "#concept/g12-ch11-random-variables-and-mass",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain existing explanation",
+      "mathematicalConstraints": "Preserve the model domain and source sections 11.2, 11.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Map outcomes to mass and compare seeded frequencies with probabilities."
+    },
+    {
+      "grade": 12,
+      "chapter": 11,
+      "concept": "Density, piecewise CDF conversion and interval probability",
+      "identifier": "#concept/g12-ch11-density-and-cumulative-probability",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain existing explanation",
+      "mathematicalConstraints": "Preserve the model domain and source sections 11.4",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Link a shaded density interval with the corresponding CDF change."
+    },
+    {
+      "grade": 12,
+      "chapter": 11,
+      "concept": "Weighted centre and spread",
+      "identifier": "#concept/g12-ch11-expectation-and-variance",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain existing explanation",
+      "mathematicalConstraints": "Preserve the model domain and source sections 11.5",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Shift or spread a distribution and display its mean and variance."
+    },
+    {
+      "grade": 12,
+      "chapter": 11,
+      "concept": "Bernoulli trials, binomial distribution and observed frequencies",
+      "identifier": "#concept/g12-ch11-bernoulli-and-binomial",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 11.6",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing mathematical representation supports the concept, with revision and examination links as the priority."
+    },
+    {
+      "grade": 12,
+      "chapter": 12,
+      "concept": "Binary operations, Cayley tables and Boolean matrices",
+      "identifier": "#concept/g12-ch12-binary-operations-and-modular-arithmetic",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain existing explanation",
+      "mathematicalConstraints": "Preserve the model domain and source sections 12.2",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "Use a finite table to test identity, inverses and associativity."
+    },
+    {
+      "grade": 12,
+      "chapter": 12,
+      "concept": "Connectives, truth tables, equivalence and duality",
+      "identifier": "#concept/g12-ch12-truth-tables-and-equivalence",
+      "source": "docs/infinity/v1-3/CONCEPT_LEARNING_MATRIX.json",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "C",
+      "proposedNexusInteraction": "Retain existing scene pending individual conversion",
+      "mathematicalConstraints": "Preserve the model domain and source sections 12.3",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "The existing switches and complete truth table expose counterexamples."
+    },
+    {
+      "grade": 12,
+      "chapter": 4,
+      "concept": "arccos-reference.svg",
+      "identifier": "arccos-reference.svg",
+      "source": "development/g12/web/arccos-reference.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 4,
+      "concept": "arcsin-reference.svg",
+      "identifier": "arcsin-reference.svg",
+      "source": "development/g12/web/arcsin-reference.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 4,
+      "concept": "arctan-reference.svg",
+      "identifier": "arctan-reference.svg",
+      "source": "development/g12/web/arctan-reference.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 9,
+      "concept": "area-circle-parabola.svg",
+      "identifier": "area-circle-parabola.svg",
+      "source": "development/g12/web/area-circle-parabola.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 9,
+      "concept": "area-square-parabolas.svg",
+      "identifier": "area-square-parabolas.svg",
+      "source": "development/g12/web/area-square-parabolas.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 9,
+      "concept": "area-tan-cot.svg",
+      "identifier": "area-tan-cot.svg",
+      "source": "development/g12/web/area-tan-cot.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 2,
+      "concept": "argand-area-triangle.svg",
+      "identifier": "argand-area-triangle.svg",
+      "source": "development/g12/web/argand-area-triangle.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 2,
+      "concept": "argand-z-minus-iz.svg",
+      "identifier": "argand-z-minus-iz.svg",
+      "source": "development/g12/web/argand-z-minus-iz.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 2,
+      "concept": "argand-z-plus-iz.svg",
+      "identifier": "argand-z-plus-iz.svg",
+      "source": "development/g12/web/argand-z-plus-iz.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 7,
+      "concept": "Beacon and the line of the shore",
+      "identifier": "beacon-related-rates.svg",
+      "source": "development/g12/web/beacon-related-rates.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 5,
+      "concept": "circle-tangent-normal.svg",
+      "identifier": "circle-tangent-normal.svg",
+      "source": "development/g12/web/circle-tangent-normal.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 7,
+      "concept": "Axial section of a cone and an upright inscribed cylinder",
+      "identifier": "cone-cylinder-optimization.svg",
+      "source": "development/g12/web/cone-cylinder-optimization.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 5,
+      "concept": "Hyperbolic cooling tower cross section",
+      "identifier": "cooling-tower-section.svg",
+      "source": "development/g12/web/cooling-tower-section.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 3,
+      "concept": "descartes-parabolas.svg",
+      "identifier": "descartes-parabolas.svg",
+      "source": "development/g12/web/descartes-parabolas.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 3,
+      "concept": "parabola-line.svg",
+      "identifier": "parabola-line.svg",
+      "source": "development/g12/web/parabola-line.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 7,
+      "concept": "Rectangle with its lower edge on the diameter of a semicircle",
+      "identifier": "semicircle-rectangle.svg",
+      "source": "development/g12/web/semicircle-rectangle.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 4,
+      "concept": "sine-one-period.svg",
+      "identifier": "sine-one-period.svg",
+      "source": "development/g12/web/sine-one-period.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 7,
+      "concept": "Coordinate graph",
+      "identifier": "sketch-cubic.svg",
+      "source": "development/g12/web/sketch-cubic.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 7,
+      "concept": "Coordinate graph",
+      "identifier": "sketch-logistic.svg",
+      "source": "development/g12/web/sketch-logistic.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 7,
+      "concept": "Coordinate graph",
+      "identifier": "sketch-radical.svg",
+      "source": "development/g12/web/sketch-radical.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 7,
+      "concept": "Coordinate graph",
+      "identifier": "sketch-rational.svg",
+      "source": "development/g12/web/sketch-rational.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 5,
+      "concept": "Parabolic suspension cable",
+      "identifier": "suspension-cable.svg",
+      "source": "development/g12/web/suspension-cable.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    },
+    {
+      "grade": 12,
+      "chapter": 9,
+      "concept": "volume-frustum.svg",
+      "identifier": "volume-frustum.svg",
+      "source": "development/g12/web/volume-frustum.svg",
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "existingInteraction": "D",
+      "proposedNexusInteraction": "Retain source-dependent illustration",
+      "mathematicalConstraints": "Preserve scale, labels and problem data",
+      "implementationStatus": "baseline",
+      "validationStatus": "source inspected",
+      "retentionReason": "A fixed question or explanation illustration belongs to its authored problem."
+    }
+  ]
+}
