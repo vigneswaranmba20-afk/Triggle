@@ -337,9 +337,9 @@ async function checkMatrix(base) {
         await page.locator('.discover-grade[data-grade="' + grade + '"]').tap();
         const cards = page.locator('.discover-chapter');
         assert.equal(await cards.count(), count);
-        const chapterSearch = page.getByRole('searchbox', {
-          name: lang === 'ta' ? 'அத்தியாயங்களைத் தேடுக' : 'Search chapters', exact: true
-        });
+        const chapterSearchName = lang === 'ta' ? 'அத்தியாயங்களைத் தேடுக' : 'Search chapters';
+        const chapterSearch = page.getByRole('search', {name: chapterSearchName, exact: true})
+          .getByRole('searchbox', {name: chapterSearchName, exact: true});
         assert.equal(await chapterSearch.getAttribute('placeholder'), null);
         assert.equal((await page.locator('.discover-search').innerText()).trim(), '');
         assert(await page.locator('.discover-search-icon svg').isVisible());

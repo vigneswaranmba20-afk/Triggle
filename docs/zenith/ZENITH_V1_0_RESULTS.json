@@ -732,7 +732,12 @@
     },
     "release": {
       "status": "pending GitHub gates and production smoke",
-      "candidate_site_revision": "b35d51b1e3112d82"
+      "candidate_site_revision": "2f2e83702959e5d8",
+      "earlier_publication_hold": "First candidate publication cancelled before deployment to restore the desktop search landmark"
+    },
+    "desktop_search_landmarks": {
+      "first_candidate": "FAIL axe landmark-unique at 1280px",
+      "corrected_candidate": "PASS in Grades 9 and 10 in EN and TA"
     }
   }
 }
