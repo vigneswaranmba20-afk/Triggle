@@ -91,6 +91,28 @@ async function check(base, engine) {
       };
 
       await go('home');
+      // A real KaTeX block must gain and lose its accessible scroll region
+      // when the viewport changes, without observing content height.
+      await page.setViewportSize({width: 320, height: 640});
+      await page.evaluate(() => {
+        const formula = math('\\begin{bmatrix}123&456&789&123&456&789&123&456\\\\456&789&123&456&789&123&456&789\\end{bmatrix}');
+        formula.id = 'resize-formula-probe';
+        document.querySelector('main').append(formula);
+      });
+      const waitForFormulaWidth = wide => page.waitForFunction(expected => {
+        const node = document.getElementById('resize-formula-probe');
+        return node && (node.scrollWidth > node.clientWidth + 1) === expected &&
+          node.classList.contains('formula-scroll') === expected &&
+          (expected ? node.tabIndex === 0 && node.getAttribute('role') === 'region' &&
+            Boolean(node.getAttribute('aria-label')) : !node.hasAttribute('tabindex') && !node.hasAttribute('role'));
+      }, wide);
+      await waitForFormulaWidth(true);
+      await page.setViewportSize({width: 1000, height: 844});
+      await waitForFormulaWidth(false);
+      await page.setViewportSize({width: 320, height: 640});
+      await waitForFormulaWidth(true);
+      await page.evaluate(() => document.getElementById('resize-formula-probe').remove());
+      await page.setViewportSize({width: 390, height: 844});
       const data = await page.evaluate(() => window.InfinityContent);
       assert(data, 'INFINITY content is unavailable at ' + base.href);
       const concepts = [...data.legacyConcepts, ...data.lessons];
