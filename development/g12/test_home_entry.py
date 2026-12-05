@@ -53,7 +53,6 @@ try:
             page.locator('a[href="#chapter-1"]').click()
             page.locator('a[href="#ex-1.1"]').wait_for()
             assert page.locator('.matrix-mark').is_visible()
-            assert page.locator('a[href="#workshop"]').is_visible()
             assert page.locator('html').evaluate("e=>getComputedStyle(e).getPropertyValue('--surface-page').trim()")=='#F7F6F2'
             assert page.locator('#site-home').is_visible()
             assert page.locator('#site-home svg').evaluate('e=>e.getBoundingClientRect().width')<=24
@@ -63,6 +62,18 @@ try:
             assert page.locator('html').get_attribute('data-release')
             page.screenshot(path='/tmp/g12-screenshots/chapter1-'+lang+'-360.png',full_page=True)
             assert page.locator('html').get_attribute('lang')==lang
+            concepts = page.locator('a[href="#concepts-1"]')
+            has_concept_index = concepts.count() > 0
+            if has_concept_index:
+                concepts.click()
+                expect(page.locator('main')).to_have_attribute('data-route', 'concepts-1')
+            page.locator('a[href="#workshop"]').click()
+            expect(page.locator('main[data-route="workshop"] [data-scene]')).to_have_count(9)
+            page.go_back()
+            if has_concept_index:
+                expect(page.locator('main')).to_have_attribute('data-route', 'concepts-1')
+                page.go_back()
+            expect(page.locator('main')).to_have_attribute('data-route', 'chapter-1')
             page.locator('a[href="#ex-1.1"]').click()
             expect(page.locator('main[data-route="ex-1.1"] .exercise-grid a')).to_have_count(19)
             assert page.locator('.exercise-grid').evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")>=2
@@ -82,4 +93,4 @@ try:
 finally:
     server.shutdown()
     server.server_close()
-print('PASS: Class 9/10 tiles preserved; configured Class 12 card (EN/TA) opens exercise 1.1 and verified solution.')
+print('PASS: Class 9/10 tiles preserved; configured Class 12 card (EN/TA) opens the matrix workshop, Exercise 1.1 and the verified solution.')
