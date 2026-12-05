@@ -41,7 +41,7 @@
     const back = document.createElement('button');
     back.type = 'button';
     back.className = 'study-top-previous';
-    back.textContent = ta ? '← முந்தைய கருத்து' : '← Previous concept';
+    back.textContent = ta ? '← முந்தையது' : '← Previous';
     back.onclick = previous;
     navigation.append(back, next);
     controls.append(navigation);
