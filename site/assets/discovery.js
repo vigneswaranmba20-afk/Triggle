@@ -194,7 +194,7 @@
         '<span class="discover-class-count">'+g.chapters.length+' '+escapeHtml(t.chapterCount)+'</span></header>'+
         '<div id="discover-class-options" class="discover-class-options" role="group" aria-label="'+escapeHtml(t.chooseClass)+'" hidden>'+
         visibleGrades.map(option=>'<button type="button" class="discover-class-option'+(option.grade===g.grade?' is-current':'')+'" data-grade="'+option.grade+'" aria-pressed="'+(option.grade===g.grade)+'">'+escapeHtml(t.class)+' '+option.grade+'</button>').join('')+'</div>'+
-        '<div class="discover-search" role="search">'+
+        '<div class="discover-search" role="search" aria-label="'+escapeHtml(t.find)+'">'+
         '<span class="discover-search-icon" aria-hidden="true">'+(window.TriggleGlyph?.icon('search')||'')+'</span>'+
         '<input id="discover-search" type="search" autocomplete="off" enterkeyhint="search" aria-label="'+escapeHtml(t.find)+'">'+
         '</div>'+

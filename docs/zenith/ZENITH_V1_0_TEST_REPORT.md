@@ -94,8 +94,9 @@ The physical-device Android WebView check remains unverified. The packaged brows
 | Before and after route review | 19 routes in English and Tamil for each build, including Grade 12 and public papers. All 76 samples had zero document-level horizontal overflow at 390px. |
 | Curriculum browser suite | 58 scenarios passed, including fallback direct navigation, Grade 9 Algebra menu cleanup and rendered Grade 10 quiz count reconciliation. No uncaught errors or broken assets. |
 | Adapted Cloudflare release | Bilingual chapter and question search checks passed with the 34 mobile journeys, 34 offline exercise links, worker migration and installed app relaunch. |
+| Desktop search landmarks | A full-page axe check caught two unnamed search landmarks on the first candidate at 1280px. The directory landmark now has its original localized accessible name. The follow-up check passed in both grades and languages. |
 | Repository tests | `npm test` passed. The project-status ledger was regenerated for the updated HTML hash. |
 | Production configuration and content | PUBLIC/RELEASED build and Cloudflare adaptation passed. The complete generated Grade 12 directory matched the prior release byte for byte, including revision `79dea909563507d3`, all 363 eligible questions and 30 source-discrepancy holds. |
-| Deployment | Candidate verified locally. GitHub gates and fresh and cached production smoke pending at this revision. |
+| Deployment | The first candidate passed its PR gates. Publication was held to restore the desktop search landmark. The corrected candidate is verified locally and awaits its own GitHub gates and live smoke. |
 
 The audit and screenshot pairs are recorded in the [Minimalism Intelligence extension](ZENITH_V1_0_AUDIT.md#minimalism-intelligence-extension). Physical Android WebView testing remains unverified.
