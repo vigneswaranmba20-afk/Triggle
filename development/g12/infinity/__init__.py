@@ -102,12 +102,14 @@ def build_review(out, rows):
     )
     for filename in ("infinity.css", "infinity.js", "infinity-models.js", "infinity-spatial.js"):
         shutil.copyfile(HERE / filename, out / filename)
+    for filename in ("origami.css", "origami.js", "ver-glyph.js"):
+        shutil.copyfile(REPO / "site" / "assets" / filename, out / filename)
     path = out / "index.html"
     html = path.read_text(encoding="utf-8")
-    html = html.replace("</head>", '<link rel="stylesheet" href="infinity.css"></head>', 1)
+    html = html.replace("</head>", '<link rel="stylesheet" href="origami.css"><link rel="stylesheet" href="infinity.css"></head>', 1)
     scripts = "".join(
         f'<script src="{name}.js"></script>'
-        for name in ("infinity-content", "infinity-models", "infinity")
+        for name in ("ver-glyph", "origami", "infinity-content", "infinity-models", "infinity")
     )
     hook = '<script src="reader.js"></script>'
     if html.count(hook) != 1:

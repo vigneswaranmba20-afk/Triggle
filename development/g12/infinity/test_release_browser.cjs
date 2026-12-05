@@ -115,7 +115,7 @@ async function check(base, engine) {
           }
           if (learn && item.correct) {
             choices.find(input => input.value === item.correct).click();
-            questions[0].querySelector('button').click();
+            root.querySelector('.practice-check').click();
             const worked = questions[0].querySelector('.infinity-result details');
             worked.open = true;
             await new Promise(resolve => worked.addEventListener('toggle', resolve, {once: true}));
@@ -125,7 +125,7 @@ async function check(base, engine) {
             }
             reached.push(item.id);
           }
-          const [previous, next] = root.querySelectorAll('.practice-navigation button');
+          const [previous, next] = root.querySelectorAll('.practice-navigation > button');
           if (previous.disabled !== (index === 0) || next.disabled !== (index === items.length - 1)) {
             throw Error('Unexpected navigation boundary for ' + item.id);
           }
@@ -136,9 +136,13 @@ async function check(base, engine) {
       }, {items, learn, correct: language === 'en' ? 'Correct' : 'சரி'});
 
       let scenes = 0;
+      let passages = 0;
+      let workedSteps = 0;
       const checked = new Set();
       for (const entry of concepts) {
         await go(routeFor(entry));
+        passages += await page.locator('.study-passage').count();
+        workedSteps += await page.locator('.study-worked-steps > li').count();
         const revision = page.locator('.infinity-revision');
         assert.equal(await revision.count(), 1, entry.id);
         assert(!await revision.evaluate(detail => detail.open), entry.id);
@@ -189,6 +193,8 @@ async function check(base, engine) {
           checked.add(id);
         }
       }
+      assert.equal(passages, 50, language + ' authored lesson passages');
+      assert.equal(workedSteps, 38, language + ' authored worked steps');
       assert.equal(scenes, 34);
       assert.equal(data.items.length, 143);
       assert.equal(checked.size, 143);
@@ -198,7 +204,7 @@ async function check(base, engine) {
         await go(practiceRoute);
         const links = await page.locator('main details .infinity-review-list a').evaluateAll(nodes => nodes.map(node => node.hash.slice(1)));
         for (const id of links) heldLinks.add(id);
-        assert.equal(await page.locator('form select').nth(1).inputValue(), 'all', practiceRoute);
+        assert.equal(await page.locator('.study-matrix input:checked').inputValue(), 'learn:all', practiceRoute);
         const expected = bank.filter(item => item.chapter === chapter);
         await walkBank(expected, false);
         const rows = page.locator('.practice-questions .practice-question');
@@ -207,8 +213,7 @@ async function check(base, engine) {
         if (chapter === 1) {
           await page.evaluate(() => localStorage.removeItem('g12-infinity-practice-v1:1'));
           await page.reload();
-          await page.locator('form select').first().selectOption('exam');
-          await page.locator('form select').nth(1).selectOption('5');
+          await page.locator('.study-matrix input[value="exam:5"]').check();
           await page.locator('form button[type="submit"]').click();
           const forbidden = '.practice-hint,.infinity-result,.option-state';
           const first = rows.locator('input').first();
@@ -220,15 +225,15 @@ async function check(base, engine) {
           assert(await first.isChecked(), 'Original answer survives navigation');
           assert.equal(await page.locator(forbidden).count(), 0, 'Exam has no feedback before submission');
         }
-        await page.locator('.practice-tools button').last().click();
+        await page.locator('.study-practice-top button').click();
         assert(await page.locator('.practice-confirmation button').first().evaluate(control => control === document.activeElement));
         await page.keyboard.press('Escape');
         assert.equal(await page.locator('.infinity-summary').count(), 0, 'Escape cancels submission');
-        await page.locator('.practice-tools button').last().click();
-        await page.locator('.practice-confirmation .practice-primary').click();
+        await page.locator('.study-practice-top button').click();
+        await page.locator('.practice-confirmation .infinity-actions button').last().click();
         await page.locator('.infinity-summary').waitFor();
         assert.equal(await page.locator('.practice-topics[open]').count(), 0);
-        assert.equal(await page.locator('.practice-result-actions > *').count(), 4);
+        assert.equal(await page.locator('.practice-result-actions > *').count(), chapter === 1 ? 4 : 3);
         await page.locator('.practice-result-actions button').nth(1).click();
         await page.locator('.practice-review-item').first().waitFor();
         assert.equal(await page.locator('.practice-review-item').count(), chapter === 1 ? 5 : expected.length);

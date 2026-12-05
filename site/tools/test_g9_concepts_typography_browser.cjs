@@ -14,7 +14,7 @@ for(const lang of ['en','ta'])for(const chapter of [1,2,9]){
  const nav=await page.locator('.sp2-nav [data-index]').count();
  if([1,2,9].includes(chapter)){
   assert.equal(nav,chapter===1?7:chapter===2?8:5,'All chapter concepts remain available on the index');
-  assert(await page.locator('.hub-header').evaluate(el=>el.classList.contains('hub-heading-a11y')&&el.getBoundingClientRect().width<=1&&el.getBoundingClientRect().height<=1),'Chapter title is screen-reader-only, not a visible repeated heading');
+  assert(await page.locator('.hub-header').isVisible(),'Index identifies the chapter and Concepts destination');
   assert.equal(await page.locator('.hub-back-menu').isVisible(),true,'One Back to chapter on the index');
   assert.equal(await page.locator('.sp2-progress:visible').count(),0,'No progress counter pushing down mathematics');
   assert.equal(await page.locator('.sp2-intro:visible').count(),0,'No promotional introductory copy');
@@ -73,9 +73,8 @@ for(const lang of ['en','ta'])for(const chapter of [1,2,9]){
   }
   await check(chapter+'/'+index+' '+lang+' '+width);
   if(chapter===2){
-   assert.equal(await page.locator('.sp2-explanation').evaluate(el=>el.open),false,'Real Numbers starts with the visual idea');
+   assert.equal(await page.locator('.sp2-explanation').evaluate(el=>el.open),true,'Real Numbers keeps its core explanation available on initial render');
    assert.equal(await page.locator('[data-demo]').count(),1,'One mathematical activity per idea');
-   await page.locator('.sp2-explanation summary').click();
    const beats=page.locator('.rnlab-foundation-tabs [data-foundation-step]');
    const expected=[3,5,3,3,5,3,4,3][index];
    assert.equal(await beats.count(),expected,'Real Numbers learning beats '+index+' '+lang+' '+width);
@@ -126,7 +125,7 @@ for(const lang of ['en','ta'])for(const chapter of [1,2,9]){
   }
   if(chapter===1){
    assert.equal(await page.locator('.sp2-explanation').count(),1,'Textbook meaning is available on demand');
-   assert.equal(await page.locator('.sp2-explanation').evaluate(el=>el.open),false,'Discover first, explain second');
+   assert.equal(await page.locator('.sp2-explanation').evaluate(el=>el.open),true,'Set Language keeps the explanation visible alongside the model');
    assert.equal(await page.locator('[data-demo]').count(),1,'Every idea retains its own interaction');
    if(index===0){
     assert.equal(await page.locator('.lc-membership .lc-scene').count(),1,'Visual set must be present');

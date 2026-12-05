@@ -22,7 +22,7 @@ async function checkTamil(page, index, lesson, result, width) {
  assert.equal(await lesson.getAttribute('lang'), 'ta');
  assert.equal(new URL(page.url()).searchParams.get('concept'), String(index));
  await page.locator('[data-back-index]').tap();
- const card = page.locator('[data-index-view] button').nth(index);
+ const card = page.locator('[data-index-view] a.sp2-nav-button').nth(index);
  assert.match(await card.innerText(), new RegExp(target.title));
  await card.tap();
  assert.match(await page.locator('[data-panel] h4').innerText(), new RegExp(target.title));
@@ -105,11 +105,11 @@ async function main() {
     const index = page.locator('[data-index-view]');
     const lesson = page.locator('.statistics-studio');
     const result = lesson.locator('[data-stats-result] p');
-    assert.equal(await index.locator('button').count(), 6);
+    assert.equal(await index.locator('a.sp2-nav-button').count(), 6);
     assert.equal(await page.locator('.hub-back-menu').isVisible(), true);
 
     for (let i = 0; i < 6; i++) {
-     await index.locator('button').nth(i).tap();
+     await index.locator('a.sp2-nav-button').nth(i).tap();
      await lesson.waitFor({state:'visible'});
      assert.equal(new URL(page.url()).searchParams.get('concept'), String(i));
      assert.equal(await page.locator('.hub-back-menu').isVisible(), false);
@@ -186,7 +186,7 @@ async function main() {
      await checkTamil(page, i, lesson, result, width);
      await page.locator('[data-back-index]').tap();
     }
-    await index.locator('button').nth(4).tap();
+    await index.locator('a.sp2-nav-button').nth(4).tap();
     await lesson.locator('[data-stats-format]').getByRole('button', {name:'Grouped classes'}).tap();
     await lesson.locator('[data-exercise-id="g9-ch8-ex8.2-q5"]').tap();
     await page.locator('#questionText').waitFor({state:'visible'});
@@ -202,7 +202,7 @@ async function main() {
     await page.locator('[data-footer-next]').tap();
     assert.equal(await index.isVisible(), true);
     await page.locator('#langTa').tap();
-    await index.locator('button').nth(4).tap();
+    await index.locator('a.sp2-nav-button').nth(4).tap();
     await page.locator('[data-footer-prev]').tap();
     assert.match(await page.locator('[data-panel] h4').innerText(), /கூட்டுச் சராசரி/);
     await page.locator('[data-footer-next]').tap();

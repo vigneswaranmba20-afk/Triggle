@@ -44,7 +44,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
     await check(0,25,5);
     await check(11,14,16);
     const explanation=page.locator('.sp2-explanation');
-    await explanation.locator('summary').click();
+    assert.equal(await explanation.evaluate(node=>node.open),true,'The core counting explanation starts open');
     const three=page.locator('.sp2-count-three-bridge');
     await three.waitFor({state:'visible'});
     assert.equal(await three.locator('.sp2-three-set-math').count(),1,'A dedicated three-set equation appears in Understand');

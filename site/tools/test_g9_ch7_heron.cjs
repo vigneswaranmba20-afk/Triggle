@@ -60,7 +60,7 @@ assert.equal(4*4*4,64,'volume transfer check');
 const hub=load('assets/chapter-hub.js'),html=load('index.html'),sw=load('service-worker.js');
 assert.match(hub,/case 'g9-ch7': return window\.TRIGGLE_MENSURATION_PATH\?\.stages/);
 assert.match(hub,/TriggleG9MensurationLabs\?\.mount\(stage,host,lang\)/);
-assert.match(hub,/mountStageJourney\(panel,stages,lang,initialIndex,onConcept,onQuestion,stageQuestions,true,statistics\)/,
+assert.match(hub,/mountStageJourney\(panel,stages,lang,initialIndex,onConcept,onQuestion,stageQuestions,true,statistics,routeKeys\)/,
   'The shared journey offers Mensuration top Next');
 for(const p of ['data/g9-mensuration-chapter.js','data/g9-mensuration-remaining.js','assets/g9-mensuration-remaining.js','assets/g9-mensuration-concepts.css']){
   assert.ok(html.includes(p),'missing HTML asset '+p);

@@ -73,8 +73,8 @@ async function main(){
        assert.equal(await page.locator('[data-detail-view]').isVisible(),false,'Lesson hidden until selection');
        assert.equal(await page.locator('[data-idea-picker]').count(),0,'No dropdown');
      }
-     await page.locator('#chapterOverview .sp2-journey [data-nav] button').first().waitFor({state:'visible'});
-     const count=await page.locator('#chapterOverview .sp2-journey [data-nav] button').count();
+     await page.locator('#chapterOverview .sp2-journey [data-nav] .sp2-nav-button').first().waitFor({state:'visible'});
+     const count=await page.locator('#chapterOverview .sp2-journey [data-nav] .sp2-nav-button').count();
      assert.equal(count,config.expected);
      return count+' stages';
     });
@@ -83,7 +83,7 @@ async function main(){
     const selectStage=async index=>{
       if(await lab.locator('[data-detail-view]').isVisible())
         await lab.locator('[data-back-index]').click();
-      await lab.locator('[data-nav] button').nth(index).click();
+      await lab.locator('[data-nav] .sp2-nav-button').nth(index).click();
     };
     await check(c,'Discoverable previous/next controls reach all concepts','navigation',async()=>{
       assert.equal(await lab.locator('[data-index-view]').isVisible(),true,'Index first, no duplicate navigation');
@@ -96,7 +96,7 @@ async function main(){
       await prev.click();assert.equal(new URL(page.url()).searchParams.get('concept'),'0','Previous navigates back');
       for(let n=1;n<config.expected;n++)await next.click();
       assert.ok((await next.innerText()).includes(lang==='ta'?'கருத்துகளுக்குத் திரும்பு':'Back to concepts'),'Final idea returns to index');
-      assert.equal(await lab.locator('[data-nav] button[aria-current="step"]').count(),1);
+      assert.equal(await lab.locator('[data-nav] .sp2-nav-button[aria-current="step"]').count(),1);
       await selectStage(0);
     });
     await check(c,'Demo and self-check are usable','learning',async()=>{

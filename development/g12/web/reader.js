@@ -504,6 +504,7 @@ function question(q,keepOpen=false){
 function conceptIndexCard(route,index,title,detail=''){
   const card=link('',route,'concept-index-card');
   const number=el('span',String(index+1),'concept-num');
+  number.setAttribute('aria-hidden','true');
   const copy=el('span','','concept-copy');
   copy.append(el('strong',title));
   if(detail)copy.append(el('small',detail));
@@ -548,6 +549,7 @@ function conceptNavigation(chapter,id,position='bottom',workshop=false){
 function conceptHeading(chapter,id,title,subtitle='',workshop=false){
   const entries=chapterConcepts(chapter);
   const position=entries.findIndex(entry=>entry.id===id)+1;
+  if(window.InfinityReview)root.dataset.study='manuscript';
   const header=el('header','','concept-heading');
   header.append(breadcrumb([
     {label:T('Class 12','வகுப்பு 12'),hash:'home'},
@@ -558,7 +560,7 @@ function conceptHeading(chapter,id,title,subtitle='',workshop=false){
     el('span',T(`Concept ${position} of ${entries.length}`,`${entries.length} கருத்துகளில் ${position}`),'concept-counter'));
   header.append(controls,el('h1',title));
   if(subtitle)header.append(el('p',subtitle,'concept-subtitle'));
-  if(entries[position])header.append(conceptNavigation(chapter,id,'top',workshop));
+  if(position)header.append(conceptNavigation(chapter,id,'top',workshop));
   return header;
 }
 
@@ -789,11 +791,11 @@ function complexGlossaryView(){
 }
 
 function render(keepOpen=false){
-  const id=special();root.dataset.route=id;root.replaceChildren();document.documentElement.lang=lang;document.body.lang=lang;
+  const id=special();root.dataset.route=id;delete root.dataset.study;root.replaceChildren();document.documentElement.lang=lang;document.body.lang=lang;
   document.querySelector('.skip').textContent=T('Skip to content','உள்ளடக்கத்திற்குச் செல்க');
-  document.querySelector('.brand').setAttribute('aria-label',T('Samacheer Maths, Class 12 chapters','சமச்சீர் கணிதம், 12 ஆம் வகுப்பு அத்தியாயங்கள்'));
+  document.querySelector('.brand').setAttribute('aria-label',T('Samacheer Maths, Class 12 chapters','Samacheer Maths, 12 ஆம் வகுப்பு அத்தியாயங்கள்'));
   const previewNote=document.getElementById('preview-note');if(previewNote)previewNote.textContent=T('Preview · Independent editorial review pending.','முன்னோட்டம் · ஆசிரியர் மதிப்பாய்வு நிலுவையில் உள்ளது.');const lockBtn=document.getElementById('lock-preview');if(lockBtn){const label=lockBtn.querySelector('span');if(label)label.textContent=T('Lock preview','முன்னோட்டத்தைப் பூட்டுக');lockBtn.setAttribute('aria-label',T('Lock preview and sign out','முன்னோட்டத்தைப் பூட்டி வெளியேறுக'));}language.textContent=T('தமிழ்','EN');language.lang=T('ta','en');const currentLanguage=document.getElementById('current-language');currentLanguage.textContent=T('EN','தமிழ்');currentLanguage.lang=lang;
-  language.setAttribute('aria-label',T('தமிழுக்கு மாற்று','Switch to English'));const siteHome=document.getElementById('site-home');if(siteHome){siteHome.setAttribute('aria-label',T('Home','முகப்பு'));siteHome.href=location.pathname.includes('/g12-preview/')?('../'+(lang==='ta'?'?lang=ta':'')):'#home';}
+  language.setAttribute('aria-label',T('தமிழுக்கு மாற்று','EN — Switch to English'));const siteHome=document.getElementById('site-home');if(siteHome){siteHome.setAttribute('aria-label',T('Home','முகப்பு'));siteHome.href=location.pathname.includes('/g12-preview/')?('../'+(lang==='ta'?'?lang=ta':'')):'#home';}
   const chapter=id.match(/^chapter-(\d+)$/);
   if(window.InfinityReview?.render(id))return;
   if(chapter&&questions.some(q=>chapterOf(q)===Number(chapter[1])))chapterView(Number(chapter[1]));

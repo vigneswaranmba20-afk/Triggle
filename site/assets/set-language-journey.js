@@ -73,7 +73,7 @@
     root.setAttribute('aria-label',t.select);
     root.innerHTML='<div class="sp2-index-view" data-index-view>'+
       '<p class="sp2-progress" role="status" aria-live="polite" data-progress></p>'+
-      '<div class="sp2-nav" role="group" aria-label="'+esc(t.select)+'" data-nav></div>'+
+      '<ol class="sp2-nav" role="list" aria-label="'+esc(t.select)+'" data-nav></ol>'+
       '<p class="sp2-private">'+esc(t.saved)+'</p></div>'+
       '<div class="sp2-detail-view" data-detail-view hidden>'+
       '<div class="sp2-detail-navigation">'+
@@ -86,6 +86,7 @@
     container.append(root);
     const nav=root.querySelector('[data-nav]'),panel=root.querySelector('[data-panel]');
     const indexView=root.querySelector('[data-index-view]'),detailView=root.querySelector('[data-detail-view]');
+    const updateTop=window.TriggleOrigami.lessonNavigation(root,lang==='ta',()=>show(active-1,true));
     function showIndex(focus=false,notify=true){
       active=-1;
       root.dataset.view='index';
@@ -94,18 +95,18 @@
       updateProgress();
       if(notify&&typeof onConcept==='function')onConcept(null,true);
       if(focus){
-        root.querySelector('[data-nav] button')?.focus({preventScroll:true});
+        nav.querySelector('.sp2-nav-button')?.focus({preventScroll:true});
         root.scrollIntoView({behavior:'auto',block:'start'});
       }
     }
     root.querySelector('[data-back-index]').addEventListener('click',()=>showIndex(true));
     function updateProgress(){
+      updateTop(active,book.stages.length);
       root.querySelector('[data-progress]').textContent=done.size+' / '+book.stages.length+' '+t.learned;
-      nav.querySelectorAll('button').forEach(button=>{
+      nav.querySelectorAll('.sp2-nav-button').forEach(button=>{
         const stage=book.stages[Number(button.dataset.index)];
         button.classList.toggle('sp2-done',done.has(stage.id));
         button.classList.toggle('sp2-current',active>=0&&Number(button.dataset.index)===active);
-        button.setAttribute('aria-pressed',String(active>=0&&Number(button.dataset.index)===active));
         button.setAttribute('aria-current',active>=0&&Number(button.dataset.index)===active?'step':'false');
         button.querySelector('.sp2-done-mark').textContent=done.has(stage.id)?'✓':'';
       });
@@ -118,11 +119,9 @@
        topNext.classList.toggle('is-return',active===book.stages.length-1);
     }
     book.stages.forEach((stage,i)=>{
-      const button=document.createElement('button');
-      button.type='button';button.dataset.index=String(i);button.className='sp2-nav-button';
+      const button=window.TriggleOrigami.conceptLink(i,()=>show(i,true));button.dataset.index=String(i);
       button.innerHTML='<span class="sp2-nav-number">'+(i+1)+'</span><span class="sp2-nav-name">'+esc(pick(stage.title,lang))+'</span><span class="sp2-done-mark" aria-hidden="true"></span>';
-      button.addEventListener('click',()=>show(i,true));
-      nav.append(button);
+      window.TriggleOrigami.appendConcept(nav,button);
     });
      root.querySelector('[data-footer-prev]').addEventListener('click',()=>show(active-1,true));
      for(const button of root.querySelectorAll('[data-footer-next], [data-top-next]'))button.addEventListener('click',()=>{
@@ -471,7 +470,7 @@
         '<div class="sp2-concept-heading" tabindex="-1">'+
          '<h4>'+esc((index+1)+'. '+pick(stage.title,lang))+'</h4></div>'+
         demoShell(demoTitle)+
-        '<details class="sp2-explanation"><summary>'+esc(t.understand)+'</summary>'+
+        '<details class="sp2-explanation" open><summary>'+esc(t.understand)+'</summary>'+
         '<div class="sp2-explanation-body">'+
         '<p class="sp2-idea">'+htmlMath(pick(stage.idea,lang))+'</p>'+
         '<p class="sp2-example">'+htmlMath(stage.visual==='venn'

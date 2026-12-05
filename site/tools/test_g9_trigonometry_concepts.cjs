@@ -104,9 +104,9 @@ async function checkBrowser() {
           await page.locator('button[data-hub-section="concepts"]').tap();
           const index = page.locator('[data-index-view]');
           const panel = page.locator('[data-panel]');
-          assert.equal(await index.locator('button').count(), 4);
+          assert.equal(await index.locator('a.sp2-nav-button').count(), 4);
           for (const [i, lesson] of lessons.entries()) {
-            await index.locator('button').nth(i).tap();
+            await index.locator('a.sp2-nav-button').nth(i).tap();
             assert.equal(new URL(page.url()).searchParams.get('concept'), String(i));
             assert.match(await panel.locator('h4').innerText(), new RegExp('^' + lesson.section.replace('.', '\\.') + ' '));
             const activity = panel.locator('.g9-investigation-activity');
@@ -169,7 +169,7 @@ async function checkBrowser() {
           await page.locator('.hub-back-menu').tap();
         }
         await page.locator('button[data-hub-section="concepts"]').tap();
-        await page.locator('[data-index-view] button').first().tap();
+        await page.locator('[data-index-view] a.sp2-nav-button').first().tap();
         await page.locator('#langEn').tap();
         assert.equal(new URL(page.url()).searchParams.get('concept'), '0');
         assert.match(await page.locator('.g9-investigation-diagram svg').getAttribute('aria-label'), /Selected angle A/);
