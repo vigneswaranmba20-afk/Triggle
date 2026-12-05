@@ -1,0 +1,221 @@
+{
+  "status": "partial release checkpoint",
+  "baseline": "498af7b8e94e15045cb5855ced2fb37f8f76f5ff",
+  "counts": {
+    "indexed": 562,
+    "eligible": 8,
+    "directConversions": 12,
+    "retainedParameter": 190,
+    "retainedStatic": 338,
+    "implemented": 20,
+    "independentlyBrowserValidated": 12,
+    "pendingEligibility": 165
+  },
+  "activities": [
+    {
+      "grade": 9,
+      "chapter": 5,
+      "identifier": "g9-ch5-concept-2",
+      "route": "?class=9&chapter=g9-ch5&section=concepts&concept=3",
+      "type": "construction and direct exploration",
+      "activity": "g9-midpoint",
+      "mathematicalConstraints": "Take the coordinate-wise mean. Explore permits half-unit results.",
+      "validation": "independent browser journey and model checks"
+    },
+    {
+      "grade": 9,
+      "chapter": 5,
+      "identifier": "g9-ch5-concept-3",
+      "route": "?class=9&chapter=g9-ch5&section=concepts&concept=4",
+      "type": "construction and direct exploration",
+      "activity": "g9-trisection",
+      "mathematicalConstraints": "Use A + (B − A)/3. Explore permits fractional results.",
+      "validation": "independent browser journey and model checks"
+    },
+    {
+      "grade": 9,
+      "chapter": 6,
+      "identifier": "g9-ch6-concept-0",
+      "route": "?class=9&chapter=g9-ch6&section=concepts&concept=0",
+      "type": "construction and direct exploration",
+      "activity": "g9-right-triangle",
+      "mathematicalConstraints": "Project horizontal and vertical legs. Suppress ratios if either leg collapses.",
+      "validation": "independent browser journey and model checks"
+    },
+    {
+      "grade": 10,
+      "chapter": 4,
+      "identifier": "g10-ch4-similar-construction",
+      "route": "?class=10&chapter=g10-ch4&section=concepts&concept=3",
+      "type": "construction and direct exploration",
+      "activity": "g10-enlargement",
+      "mathematicalConstraints": "The image is exactly twice the signed coordinates of the input.",
+      "validation": "independent browser journey and model checks"
+    },
+    {
+      "grade": 10,
+      "chapter": 5,
+      "identifier": "g10-ch5-inclination-slope",
+      "route": "?class=10&chapter=g10-ch5&section=concepts&concept=4",
+      "type": "construction and direct exploration",
+      "activity": "g10-slope",
+      "mathematicalConstraints": "Construct the rise-run corner, and guard vertical and coincident cases.",
+      "validation": "independent browser journey and model checks"
+    },
+    {
+      "grade": 12,
+      "chapter": 2,
+      "identifier": "#complex-lab-0",
+      "route": "/site/g12-preview/#complex-lab-0",
+      "type": "construction and direct exploration",
+      "activity": "g12-quarter-turn",
+      "mathematicalConstraints": "Map (x,y) to (−y,x), preserving modulus and equal axis scales.",
+      "validation": "independent browser journey and model checks"
+    },
+    {
+      "grade": 12,
+      "chapter": 2,
+      "identifier": "#complex-lab-1",
+      "route": "/site/g12-preview/#complex-lab-1",
+      "type": "construction and direct exploration",
+      "activity": "g12-argand-addition",
+      "mathematicalConstraints": "Derive the sum by component addition. Preserve PRISM and the z, iz and −iz dependencies.",
+      "validation": "independent browser journey and model checks"
+    },
+    {
+      "grade": 12,
+      "chapter": 2,
+      "identifier": "#complex-lab-3",
+      "route": "/site/g12-preview/#complex-lab-3",
+      "type": "construction and direct exploration",
+      "activity": "g12-conjugation",
+      "mathematicalConstraints": "Reflect across the real axis (x,y) → (x,−y).",
+      "validation": "independent browser journey and model checks"
+    },
+    {
+      "grade": 12,
+      "chapter": 3,
+      "identifier": "#concept/g12-ch3-vieta-transformations@shiftedRoots",
+      "route": "/site/g12-preview/#concept/g12-ch3-vieta-transformations",
+      "type": "direct conversion",
+      "activity": "shiftedRoots",
+      "mathematicalConstraints": "Use the authored parameter domains and model in shiftedRoots without changing derived mathematics.",
+      "validation": "model tests; individual pointer test pending"
+    },
+    {
+      "grade": 12,
+      "chapter": 3,
+      "identifier": "#concept/g12-ch3-polynomial-intersections@intersection",
+      "route": "/site/g12-preview/#concept/g12-ch3-polynomial-intersections",
+      "type": "direct conversion",
+      "activity": "intersection",
+      "mathematicalConstraints": "Use the authored parameter domains and model in intersection without changing derived mathematics.",
+      "validation": "model tests; individual pointer test pending"
+    },
+    {
+      "grade": 12,
+      "chapter": 3,
+      "identifier": "#concept/g12-ch3-higher-degree-equations@repeatedRoots",
+      "route": "/site/g12-preview/#concept/g12-ch3-higher-degree-equations",
+      "type": "direct conversion",
+      "activity": "repeatedRoots",
+      "mathematicalConstraints": "Use the authored parameter domains and model in repeatedRoots without changing derived mathematics.",
+      "validation": "model tests; individual pointer test pending"
+    },
+    {
+      "grade": 12,
+      "chapter": 4,
+      "identifier": "#concept/g12-ch4-principal-inverse-branches@inverse",
+      "route": "/site/g12-preview/#concept/g12-ch4-principal-inverse-branches",
+      "type": "direct conversion",
+      "activity": "inverse",
+      "mathematicalConstraints": "Use the authored parameter domains and model in inverse without changing derived mathematics.",
+      "validation": "model tests; individual pointer test pending"
+    },
+    {
+      "grade": 12,
+      "chapter": 5,
+      "identifier": "#concept/g12-ch5-circle-tangent-normal@circleTangent",
+      "route": "/site/g12-preview/#concept/g12-ch5-circle-tangent-normal",
+      "type": "direct conversion",
+      "activity": "circleTangent",
+      "mathematicalConstraints": "Use the authored parameter domains and model in circleTangent without changing derived mathematics.",
+      "validation": "independent browser journey and model checks"
+    },
+    {
+      "grade": 12,
+      "chapter": 7,
+      "identifier": "#concept/g12-ch7-secant-to-tangent@secant",
+      "route": "/site/g12-preview/#concept/g12-ch7-secant-to-tangent",
+      "type": "direct conversion",
+      "activity": "secant",
+      "mathematicalConstraints": "Use the authored parameter domains and model in secant without changing derived mathematics.",
+      "validation": "independent browser journey and model checks"
+    },
+    {
+      "grade": 12,
+      "chapter": 7,
+      "identifier": "#concept/g12-ch7-extrema-and-curve-sketching@curveShape",
+      "route": "/site/g12-preview/#concept/g12-ch7-extrema-and-curve-sketching",
+      "type": "direct conversion",
+      "activity": "curveShape",
+      "mathematicalConstraints": "Use the authored parameter domains and model in curveShape without changing derived mathematics.",
+      "validation": "model tests; individual pointer test pending"
+    },
+    {
+      "grade": 12,
+      "chapter": 8,
+      "identifier": "#concept/g12-ch8-partial-derivative-slices@slice",
+      "route": "/site/g12-preview/#concept/g12-ch8-partial-derivative-slices",
+      "type": "direct conversion",
+      "activity": "slice",
+      "mathematicalConstraints": "Use the authored parameter domains and model in slice without changing derived mathematics.",
+      "validation": "model tests; individual pointer test pending"
+    },
+    {
+      "grade": 12,
+      "chapter": 9,
+      "identifier": "#concept/g12-ch9-signed-area-and-definite-integral@signedArea",
+      "route": "/site/g12-preview/#concept/g12-ch9-signed-area-and-definite-integral",
+      "type": "direct conversion",
+      "activity": "signedArea",
+      "mathematicalConstraints": "Use the authored parameter domains and model in signedArea without changing derived mathematics.",
+      "validation": "model tests; individual pointer test pending"
+    },
+    {
+      "grade": 12,
+      "chapter": 9,
+      "identifier": "#concept/g12-ch9-area-between-curves-and-volume@horizontalSlices",
+      "route": "/site/g12-preview/#concept/g12-ch9-area-between-curves-and-volume",
+      "type": "direct conversion",
+      "activity": "horizontalSlices",
+      "mathematicalConstraints": "Use the authored parameter domains and model in horizontalSlices without changing derived mathematics.",
+      "validation": "model tests; individual pointer test pending"
+    },
+    {
+      "grade": 12,
+      "chapter": 10,
+      "identifier": "#concept/g12-ch10-differential-equation-families@ode",
+      "route": "/site/g12-preview/#concept/g12-ch10-differential-equation-families",
+      "type": "direct conversion",
+      "activity": "ode",
+      "mathematicalConstraints": "Use the authored parameter domains and model in ode without changing derived mathematics.",
+      "validation": "independent browser journey and model checks"
+    },
+    {
+      "grade": 12,
+      "chapter": 11,
+      "identifier": "#concept/g12-ch11-density-and-cumulative-probability@densityInterval",
+      "route": "/site/g12-preview/#concept/g12-ch11-density-and-cumulative-probability",
+      "type": "direct conversion",
+      "activity": "densityInterval",
+      "mathematicalConstraints": "Use the authored parameter domains and model in densityInterval without changing derived mathematics.",
+      "validation": "independent browser journey and model checks"
+    }
+  ],
+  "release": {
+    "merged": false,
+    "deployed": false,
+    "verifiedLive": false
+  }
+}
