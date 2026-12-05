@@ -124,7 +124,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
     await page.locator('.hub-back-menu').click();
     const conceptsCard=page.locator('.hub-section-card[data-hub-section="concepts"]');
     await conceptsCard.waitFor({state:'visible'});
-    assert(/14\s*available/i.test(await conceptsCard.innerText()),'Chapter 3 hub retains 14 interactive Concepts');
+    assert.equal(await conceptsCard.locator('.hub-section-count').innerText(),'14 concepts','Chapter 3 hub retains 14 interactive Concepts');
 
     // Tamil language toggle keeps KaTeX readable and error-free:
     await page.goto(app.base+'/index.html?class=10&question=c10-3-ex3-12-q7');

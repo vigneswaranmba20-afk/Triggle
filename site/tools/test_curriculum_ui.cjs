@@ -535,8 +535,7 @@ async function main() {
         'Previously stored practice must not be deleted from the data');
       assert.equal(await page.locator('#questionReturn').isVisible(),false,'No redundant question return row');
       await page.goBack();
-      assert.equal(new URL(page.url()).searchParams.get('section'),'exercises');
-      await page.goBack();
+      assert.equal(await page.locator('.hub-exercise-index').isVisible(),true,'Back returns to the dashboard exercise grid');
       assert.equal(new URL(page.url()).searchParams.get('chapter'),'g9-ch1');
       assert.equal(new URL(page.url()).searchParams.has('section'),false);
       await page.locator('#homeBtn').click();
