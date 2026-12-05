@@ -1,0 +1,113 @@
+{
+  "generatedAt": "2026-11-29T05:08:43.548Z",
+  "buildTimeMs": 6880,
+  "totalPages": 258,
+  "totalRawMB": 59.76,
+  "totalGzipMB": 4.09,
+  "rawKB": {
+    "min": 34.8,
+    "p50": 222.4,
+    "p90": 404.4,
+    "p95": 474.3,
+    "max": 615.5
+  },
+  "gzipKB": {
+    "min": 6.1,
+    "p50": 15.2,
+    "p90": 22.9,
+    "p95": 27.9,
+    "max": 40.9
+  },
+  "largest10Pages": [
+    {
+      "relPath": "ta/class-9/chapter-3-algebra/exercise-3-1/",
+      "grade": 9,
+      "exercise": "3.1",
+      "lang": "ta",
+      "questionCount": 34,
+      "rawKB": 615.5,
+      "gzipKB": 27.6
+    },
+    {
+      "relPath": "class-9/chapter-3-algebra/exercise-3-1/",
+      "grade": 9,
+      "exercise": "3.1",
+      "lang": "en",
+      "questionCount": 34,
+      "rawKB": 601.7,
+      "gzipKB": 28.6
+    },
+    {
+      "relPath": "ta/class-10/chapter-6-trigonometry/exercise-6-1/",
+      "grade": 10,
+      "exercise": "6.1",
+      "lang": "ta",
+      "questionCount": 19,
+      "rawKB": 591.6,
+      "gzipKB": 33.1
+    },
+    {
+      "relPath": "class-10/chapter-6-trigonometry/exercise-6-1/",
+      "grade": 10,
+      "exercise": "6.1",
+      "lang": "en",
+      "questionCount": 19,
+      "rawKB": 574,
+      "gzipKB": 30.5
+    },
+    {
+      "relPath": "ta/class-10/chapter-3-algebra/unit-exercise-3/",
+      "grade": 10,
+      "exercise": "3.unit",
+      "lang": "ta",
+      "questionCount": 23,
+      "rawKB": 551,
+      "gzipKB": 33.4
+    },
+    {
+      "relPath": "ta/class-10/chapter-8-statistics-and-probability/exercise-8-1/",
+      "grade": 10,
+      "exercise": "8.1",
+      "lang": "ta",
+      "questionCount": 16,
+      "rawKB": 546,
+      "gzipKB": 40.9
+    },
+    {
+      "relPath": "ta/class-10/chapter-5-coordinate-geometry/exercise-5-1/",
+      "grade": 10,
+      "exercise": "5.1",
+      "lang": "ta",
+      "questionCount": 18,
+      "rawKB": 533.7,
+      "gzipKB": 37.1
+    },
+    {
+      "relPath": "class-10/chapter-3-algebra/unit-exercise-3/",
+      "grade": 10,
+      "exercise": "3.unit",
+      "lang": "en",
+      "questionCount": 23,
+      "rawKB": 516.4,
+      "gzipKB": 30.6
+    },
+    {
+      "relPath": "class-10/chapter-8-statistics-and-probability/exercise-8-1/",
+      "grade": 10,
+      "exercise": "8.1",
+      "lang": "en",
+      "questionCount": 16,
+      "rawKB": 509.1,
+      "gzipKB": 36.7
+    },
+    {
+      "relPath": "class-10/chapter-5-coordinate-geometry/exercise-5-1/",
+      "grade": 10,
+      "exercise": "5.1",
+      "lang": "en",
+      "questionCount": 18,
+      "rawKB": 507.2,
+      "gzipKB": 35.7
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-11-29T05:08:43.548Z",
+  "blockingEngineeringDefectsCount": 0,
+  "blockingDefects": [],
+  "resolvedSinceV20Pilot": [
+    {
+      "id": "LH-RES-01",
+      "title": "Complete static dataTable rendering (all 44 items × 2 languages = 88 tables)",
+      "status": "RESOLVED",
+      "verification": "88/88 tables rendered with exact header/row counts, scope=\"col\"/\"row\", captions, KaTeX numeric cells, and keyboard-focusable horizontal scroll containers."
+    },
+    {
+      "id": "LH-RES-02",
+      "title": "Accessible MCQ option rendering (all 127 structured MCQs = 508 options per language)",
+      "status": "RESOLVED",
+      "verification": "1,016/1,016 bilingual options rendered inside semantic <ol class=\"mcq-options\"> lists without duplicate markers, plus preserved inline .g9-question-option formatting."
+    },
+    {
+      "id": "LH-RES-03",
+      "title": "Currency symbol (₹) and KaTeX metric warnings (16 raw warnings in c10-8-ex8-1-q5)",
+      "status": "RESOLVED",
+      "verification": "0 KaTeX strict errors, 0 strict warnings, 0 metric warnings across 11,480 KaTeX render calls while preserving authentic ₹ glyphs in HTML and MathML without mutating source data."
+    },
+    {
+      "id": "LH-RES-04",
+      "title": "Server-side inline SVG serialization for CoordinateFigures, DiagramGuard, and GeometryConstructions",
+      "status": "RESOLVED",
+      "verification": "310 figures per language (620 total) rendered with unique per-question SVG IDs and zero JS dependency."
+    }
+  ],
+  "nonBlockingAdvisories": [
+    {
+      "id": "LH-ADV-01",
+      "category": "Editorial Certification (Not an Engineering Defect)",
+      "severity": "Advisory / Release Governance",
+      "scope": "All 17 Grade 9 & 10 chapters (curriculum.js)",
+      "description": "curriculum.js marks review.state=\"unreviewed\" and terminology.ta=\"pending\" across all 17 chapters. Runtime-record completeness is 100%, but independent teacher textbook certification is required before full-curriculum publication.",
+      "mitigation": "Controlled Wave 1 rollout (Top 20 priority exercises = 40 pages) with Teacher Editorial Review Checklist sign-off prior to removing noindex."
+    },
+    {
+      "id": "LH-ADV-02",
+      "category": "Source Data Bilingual Granularity (Data Untouched per Restriction)",
+      "severity": "Advisory / Content",
+      "scope": "14 questions across 5 Tamil exercise pages",
+      "description": "14 runtime items store a single string-only answer containing English prose without a separate answerTa key (g9-ch1 Ex 1.3: 3, g10-ch3 Ex 3.6: 1, g10-ch3 Ex 3.11: 1, g10-ch3 Ex 3.12: 1, g10-ch3 Ex 3.13: 8). Per mandatory restriction (\"Do not rewrite existing mathematics or Tamil content\"), source data was left untouched and lang=\"en\" attributes were applied where English prose appears in Tamil pages for screen-reader accuracy.",
+      "mitigation": "Tracked in Teacher Editorial Review Checklist for future content batches; does not break rendering or accessibility."
+    },
+    {
+      "id": "LH-ADV-03",
+      "category": "Payload Weight on Largest Multi-Part Exercises",
+      "severity": "Low / Performance Watch",
+      "scope": "17 pages exceed 450 KB raw HTML (max 615.5 KB raw / 40.9 KB gzipped on ta/class-9/chapter-3-algebra/exercise-3-1/)",
+      "description": "Long multi-part exercises with dense KaTeX HTML+MathML trees (e.g., Grade 9 Ex 3.1, Grade 10 Ex 3.1/3.2) reach 450–616 KB uncompressed HTML, though Cloudflare Brotli/gzip compresses them to 30–41 KB on the wire.",
+      "mitigation": "Monitor Core Web Vitals (LCP/INP/CLS) in Wave 1; gzipped transfer stays <= 41 KB with zero blocking JS."
+    }
+  ]
+}
