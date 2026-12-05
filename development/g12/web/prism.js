@@ -1,10 +1,11 @@
 'use strict';
 /* PRISM Ascension v1: five owner-narrated, SHA-pinned Grade 12 lesson previews.
- * Keep RELEASED false until editorial approval and all exact R2 objects are verified.
+ * Release candidate: all five R2 object hashes verified, owner confirmed public 004 playback.
+ * Merge and deployment remain subject to the mandatory quality gate and focused browser checks.
  * Review explicitly with ?prism-preview=1. No change to the rest of the curriculum.
  */
 window.PrismLessons = (() => {
-  const RELEASED = false;
+  const RELEASED = true;
   const BASE = 'https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch2/';
   const rows = [
     ['001','Why do complex numbers exist?','1:43','e573211ac0ff4fbff57154e11cdf7ed46f88fbab272a986f50b8b503f7be322b'],
@@ -82,9 +83,7 @@ window.PrismLessons = (() => {
       };
       video.src=lesson.src;
       stage.scrollIntoView({block:'nearest',behavior:'auto'});
-      // A user activated Watch. Never autoplay on mount or route entry.
-      const playback=video.play();
-      if(playback&&typeof playback.catch==='function')playback.catch(()=>{});
+      // Opening a lesson shows native controls without autoplay. Playback requires Play.
     }
     function lessonButton(id,primary=false){
       const lesson=byId.get(id);
