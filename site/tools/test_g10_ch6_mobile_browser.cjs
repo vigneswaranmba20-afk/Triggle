@@ -25,7 +25,6 @@ const { loadRuntime } = require('./curriculum_bulk.cjs');
 
       await page.goto(`${app.base}/index.html?class=10&chapter=g10-ch6`, { waitUntil: 'load' });
       if (lang === 'ta') await page.locator('#langTa').click();
-      await page.locator('.hub-section-card[data-hub-section="exercises"]').click();
       await page.waitForSelector('.hub-exercise-link', { timeout: 5000 });
       const hubInfo = await page.evaluate(() => {
         const links = [...document.querySelectorAll('.hub-exercise-link')];

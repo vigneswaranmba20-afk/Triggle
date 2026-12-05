@@ -82,7 +82,7 @@ async function run(){
       assert.match(ch7Meta,/9 concepts/i);
 
       await page.locator('.discover-chapter[data-chapter="g10-ch7"]').click();
-      assert.match(await page.locator('.hub-section-card[data-hub-section="concepts"] .hub-section-count').innerText(),/9 available/i);
+      assert.match(await page.locator('.hub-section-card[data-hub-section="concepts"] .hub-section-count').innerText(),/9 concepts/i);
 
       await page.locator('.hub-section-card[data-hub-section="concepts"]').click();
       await page.locator('.sp2-index-view .sp2-nav-button').first().waitFor({state:'visible'});

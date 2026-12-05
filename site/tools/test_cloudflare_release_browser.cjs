@@ -337,21 +337,9 @@ async function checkMatrix(base) {
         await page.locator('.discover-grade[data-grade="' + grade + '"]').tap();
         const cards = page.locator('.discover-chapter');
         assert.equal(await cards.count(), count);
-        const chapterSearchName = lang === 'ta' ? 'அத்தியாயங்களைத் தேடுக' : 'Search chapters';
-        const chapterSearch = page.getByRole('search', {name: chapterSearchName, exact: true})
-          .getByRole('searchbox', {name: chapterSearchName, exact: true});
-        assert.equal(await chapterSearch.getAttribute('placeholder'), null);
-        assert.equal((await page.locator('.discover-search').innerText()).trim(), '');
-        assert(await page.locator('.discover-search-icon svg').isVisible());
-        await chapterSearch.fill(lang === 'ta' ? 'அத்தியாயம் 2' : 'Chapter 2');
-        const visibleCards = page.locator('.discover-chapter:visible');
-        assert.equal(await visibleCards.count(), 1);
-        assert.equal(await visibleCards.getAttribute('data-chapter'), 'g' + grade + '-ch2');
-        await chapterSearch.fill('No such chapter 123456');
-        assert.equal(await visibleCards.count(), 0);
-        assert(await page.locator('[data-filter-status]').isVisible());
-        await chapterSearch.clear();
-        assert.equal(await visibleCards.count(), count);
+        assert.equal(await page.locator('#discoveryView input[type="search"]').count(), 0, 'Directory has no search bar');
+        const columns = await page.locator('.discover-chapter-grid').evaluate(grid => getComputedStyle(grid).gridTemplateColumns);
+        assert.equal(columns.split(' ').length, 2, 'Mobile directory has two columns');
         for (let index = 1; index <= count; index++) {
           const chapter = 'g' + grade + '-ch' + index;
           await cards.and(page.locator('[data-chapter="' + chapter + '"]')).tap();
@@ -374,12 +362,12 @@ async function checkMatrix(base) {
             assert.equal(await page.locator('body').evaluate(el => el.classList.contains('drawer-open')), false);
           }
           await page.locator('[data-hub-section="concepts"]').tap();
+          assert.equal(await page.locator('#crumb button:visible').count(), 0, 'Concept list has no standalone class switcher');
           const panel = page.locator('#chapterOverview[data-hub-section="concepts"] #chapterSectionContent');
           await panel.locator('[data-nav] .sp2-nav-button').first().tap();
           assert((await panel.locator('[data-panel]').innerText()).trim(), chapter + ' concept detail');
           await panel.locator('[data-back-index]').tap();
           await page.locator('.hub-back-menu').tap();
-          await page.locator('[data-hub-section="exercises"]').tap();
           const exercise = page.locator('button.hub-exercise-link').first();
           await exercise.tap();
           const id = new URL(page.url()).searchParams.get('question');
@@ -387,8 +375,7 @@ async function checkMatrix(base) {
           await question(page, base, chapter, lang, id);
           compared.push({grade, chapter, lang, id});
           await page.goBack();
-          await page.locator('#chapterOverview[data-hub-section="exercises"]').waitFor();
-          await page.locator('.hub-back-menu').tap();
+          await page.locator('#chapterOverview[data-hub-section="overview"]').waitFor();
           await page.locator('.hub-back-class').tap();
           await cards.first().waitFor();
         }

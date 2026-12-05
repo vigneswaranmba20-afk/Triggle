@@ -66,7 +66,6 @@ async function checkQuestion(page, row, lang) {
       page.on('pageerror',error=>errors.push(error.message));
       for (const [id,rows] of sections) {
         await page.goto(site.base+'/index.html?class=10&chapter=g10-ch4');
-        await page.locator('.hub-section-card[data-hub-section="exercises"]').tap();
         await page.locator(`.hub-exercise-link[data-exercise="${id}"]`).tap();
         assert.ok(await page.locator('#questionTopPrevious').isDisabled());
         const subset=width===390 ? rows : rows.filter((row,i)=>[0,2,4,rows.length-1].includes(i));

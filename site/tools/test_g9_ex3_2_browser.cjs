@@ -51,7 +51,6 @@ async function checkGeometry(page, id) {
       page.on('pageerror', error => errors.push(error.message));
 
       await page.goto(app.base + '/index.html?class=9&chapter=g9-ch3');
-      await page.locator('.hub-section-card[data-hub-section="exercises"]').click();
       const link = page.locator('.hub-exercise-link[data-exercise="3.2"]');
       assert.equal(await link.count(), 1);
       await link.click();
