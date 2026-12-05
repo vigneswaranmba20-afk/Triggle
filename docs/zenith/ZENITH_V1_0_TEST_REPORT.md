@@ -2,9 +2,11 @@
 
 ## Release state
 
-The Grade 12 candidate uses the production `PUBLIC` access mode and `RELEASED` Infinity bundle. The live baseline browser loaded revision `f3a6a80154159eef` from `samacheermaths.in`. The cached profile contains a real checked v1 practice answer for the post-deployment upgrade check. The starting checkout was clean at `cd23a74d7d7e40d35ba560238baa103324da6756`. Production verification is pending the repository quality gate and Cloudflare mirror.
+The Grade 12 candidate uses the production `PUBLIC` access mode and `RELEASED` Infinity bundle. The live baseline browser loaded revision `f3a6a80154159eef` from `samacheermaths.in`. The cached profile contains a real checked v1 practice answer for the post-deployment upgrade check. The starting checkout was clean at `cd23a74d7d7e40d35ba560238baa103324da6756`. Implementation commit `3083dd3a92312f257b4e66cd90dd13aa76fdd8fd` produces candidate asset revision `03e043a8e70212fc`. Production verification awaits the repository quality gate and Cloudflare mirror. [Pull request #572](https://github.com/vigneswaranmba20-afk/Triggle/pull/572)
 
 ## Coverage
+
+The route count is **1,434 distinct locations** across the audited suites. It includes 1,344 Grade 12 reader routes (156 core, 92 exercise lists and 1,096 question pages), 87 Grade 9 and 10 journey routes (two grade directories and five surfaces per chapter), and three representative public exam routes. Language variants and repeat visits at different widths count once.
 
 | Scope | Coverage |
 |---|---|
@@ -56,6 +58,8 @@ Baseline and candidate have identical generated data bytes. The 1,096 exercise r
 |---|---|
 | `npm test` | Passed. |
 | Infinity symbolic content and model checks | Passed. |
+| Grade 12 route census | All 1,344 routes reached in both languages, including question answers and exercise-list entries. |
+| Chromium and WebKit release acceptance | Passed in both languages for 53 concept routes, 18 scenes, 143 original answers, all 12 chapter banks, Exam and 30 held links. |
 | Public, locked, logout, cache and worker security | Staged server and mobile browser checks passed. |
 | Adapted Cloudflare regression | Passed the 34 bilingual touch paths, exam cache migration, MathML, offline solutions and installed Chromium relaunch. |
 | Android native policy and packaged browser simulation | 12/12 static checks and 27/27 browser checks passed. |
@@ -63,7 +67,7 @@ Baseline and candidate have identical generated data bytes. The 1,096 exercise r
 | `npm run test:browser` and repository quality gate | Full runs in progress. |
 | Production smoke | Pending publish. |
 
-During iteration, the legacy 200% text gate caught a layout change before commit. Preserving display overflow containment fixed it. The full-bank axe run also found textbook options whose KaTeX line boxes overflowed vertically by several pixels. Increasing the inner KaTeX display space fixed the short-fraction case without reducing font size. The language-switch regression caught in the locked and Chapter 1–12 exercise suites was corrected in the shared reader.
+During iteration, the legacy 200% text gate caught a layout change before commit. Preserving display overflow containment fixed it. The full-bank axe run also found textbook options whose KaTeX line boxes overflowed vertically by several pixels. Increasing the inner KaTeX display space fixed the short-fraction case without reducing font size. The language-switch regression caught in the locked and Chapter 1–12 exercise suites was corrected in the shared reader. The first GitHub Cloudflare preflight caught a timing assumption in its test after entering Chapter 1. The test now waits for the rendered chapter before selecting the route to the workshop.
 
 ## Representative routes
 

@@ -594,6 +594,19 @@
   "release": {
     "production_status": "pending",
     "live_baseline_asset_revision": "f3a6a80154159eef",
-    "url": "https://samacheermaths.in/site/g12-preview/"
+    "url": "https://samacheermaths.in/site/g12-preview/",
+    "implementation_commit": "3083dd3a92312f257b4e66cd90dd13aa76fdd8fd",
+    "candidate_asset_revision": "03e043a8e70212fc",
+    "pull_request": "https://github.com/vigneswaranmba20-afk/Triggle/pull/572"
+  },
+  "routes_audited": {
+    "total": 1434,
+    "grade_12_reader": {
+      "core": 156,
+      "exercise_lists": 92,
+      "exercise_question_pages": 1096
+    },
+    "grades_9_and_10": 87,
+    "public_exam": 3
   }
 }
