@@ -51,7 +51,7 @@ export async function checkPublicEntry(page, origin, lang) {
   await page.locator('a[href="#chapter-1"]').click();
   const chapter = page.locator('main[data-route="chapter-1"]');
   const concepts = chapter.locator('a[href="#concepts-1"]');
-  await concepts.or(chapter.locator('a[href="#workshop"]')).waitFor();
+  await concepts.or(chapter.locator('a[href="#workshop"]')).first().waitFor();
   if (await concepts.count()) await concepts.click();
   await page.locator('a[href="#workshop"]').click();
   await page.locator('main[data-route="workshop"]').waitFor();

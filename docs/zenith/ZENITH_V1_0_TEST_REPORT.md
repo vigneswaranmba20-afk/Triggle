@@ -2,7 +2,7 @@
 
 ## Release state
 
-The Grade 12 candidate uses the production `PUBLIC` access mode and `RELEASED` Infinity bundle. The live baseline browser loaded revision `f3a6a80154159eef` from `samacheermaths.in`. The cached profile contains a real checked v1 practice answer for the post-deployment upgrade check. The starting checkout was clean at `cd23a74d7d7e40d35ba560238baa103324da6756`. Implementation commit `3083dd3a92312f257b4e66cd90dd13aa76fdd8fd` produces candidate asset revision `03e043a8e70212fc`. Production verification awaits the repository quality gate and Cloudflare mirror. [Pull request #572](https://github.com/vigneswaranmba20-afk/Triggle/pull/572)
+The Grade 12 candidate uses the production `PUBLIC` access mode and `RELEASED` Infinity bundle. The live baseline browser loaded revision `f3a6a80154159eef` from `samacheermaths.in`. The cached profile contains a real checked v1 practice answer for the post-deployment upgrade check. The starting checkout was clean at `cd23a74d7d7e40d35ba560238baa103324da6756`. The implementation starts at commit `3083dd3a92312f257b4e66cd90dd13aa76fdd8fd`. The candidate asset revision is `79dea909563507d3`. Production verification awaits the repository quality gate and Cloudflare mirror. [Pull request #572](https://github.com/vigneswaranmba20-afk/Triggle/pull/572)
 
 ## Coverage
 
@@ -18,7 +18,7 @@ The route count is **1,434 distinct locations** across the audited suites. It in
 | Widths | Chromium mobile and desktop at 320, 360, 390, 412, 430, 768 and 1280 CSS px, plus 844×390 landscape. Exam coverage additionally used 375px and 1440px. Grade 12 WebKit acceptance targets 390px and 320px at 200% text. |
 | Languages | English and Tamil. The checks include change of language with multiple selected answers and open worked reasoning, Tamil exercise displays, and 200% text layout. |
 | Android | Existing packaging and grade boundary checks plus a Chromium simulation of the packaged WebView bundle. A physical Android WebView was unavailable. The native release boundary excludes Grade 12 and the public exam module. |
-| Screenshots | Baseline and candidate mobile captures are in [screenshots](screenshots/). [Chapter 1 English before](screenshots/before-practice-ch1-en-390.png) · [Chapter 1 English after](screenshots/after-practice-ch1-en-390.png) · [Tamil 320px enlarged text](screenshots/after-hub-ta-320-200-percent.png) |
+| Screenshots | Baseline and candidate mobile captures are in [screenshots](screenshots/). [Chapter 1 English before](screenshots/before-practice-ch1-en-390.png) · [Chapter 1 English after](screenshots/after-practice-ch1-en-390.png) · [Tamil 320px enlarged text](screenshots/after-public-hub-ta-320-200-percent.png) |
 
 ## Defects and reconciliation
 
@@ -58,6 +58,8 @@ Baseline and candidate have identical generated data bytes. The 1,096 exercise r
 |---|---|
 | `npm test` | Passed. |
 | Infinity symbolic content and model checks | Passed. |
+| Chromium mobile and desktop matrix with axe | Passed in both languages at all listed widths and landscape. |
+| Real v1 practice and worker upgrade | Passed on a staged build. The selected and checked answer survived the cache revision and an offline reload. |
 | Grade 12 route census | All 1,344 routes reached in both languages, including question answers and exercise-list entries. |
 | Chromium and WebKit release acceptance | Passed in both languages for 53 concept routes, 18 scenes, 143 original answers, all 12 chapter banks, Exam and 30 held links. |
 | Public, locked, logout, cache and worker security | Staged server and mobile browser checks passed. |

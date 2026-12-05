@@ -63,6 +63,6 @@ Each dimension is scored 0 for an unusable path, 1 for usable with verified fric
 
 ## Visual evidence
 
-- Grade 12 Chapter 1 hub in English and Tamil. [Before EN](screenshots/before-hub-en-390.png) · [After EN](screenshots/after-hub-en-390.png) · [Before TA](screenshots/before-hub-ta-390.png) · [After TA](screenshots/after-hub-ta-390.png)
+- Grade 12 Chapter 1 hub in English and Tamil. [Before EN](screenshots/before-public-hub-en-390.png) · [After EN](screenshots/after-public-hub-en-390.png) · [Before TA](screenshots/before-public-hub-ta-390.png) · [After TA](screenshots/after-public-hub-ta-390.png)
 - Grade 12 practice feedback and results. [Before](screenshots/before-practice-en-390.png) · [After EN](screenshots/after-practice-en-390.png) · [After TA](screenshots/after-practice-ta-390.png) · [Results](screenshots/after-results-en-390.png)
 - Grade 9 and 10 concept references. [Grade 9 EN](screenshots/reference-g9-concept-en-390.png) · [Grade 9 TA](screenshots/reference-g9-concept-ta-390.png) · [Grade 10 EN](screenshots/reference-g10-concept-en-390.png) · [Grade 10 TA](screenshots/reference-g10-concept-ta-390.png)

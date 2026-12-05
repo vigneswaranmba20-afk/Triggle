@@ -179,7 +179,7 @@
   --answer-ink: var(--text-incorrect);
   --answer-surface: var(--surface-incorrect);
 }
-.infinity-option:is(.is-correct, .is-incorrect) :is(.formula-inline,.formula) { color: inherit; }
+.infinity-option:is(.is-correct, .is-incorrect) :is(.formula-inline, .formula, .prose, .display-punct) { color: inherit; }
 .option-state {
   grid-column: 3;
   display: flex;

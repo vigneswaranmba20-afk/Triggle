@@ -351,6 +351,14 @@ def check(url, screenshots, axe=None):
         expect(question.locator(".infinity-result")).to_be_visible()
         assert question.locator(".infinity-result").inner_text().strip()
 
+        go("practice/12")
+        start()
+        prose_question = rows().filter(has=page.locator(".option-content .prose")).first
+        prose_question.locator("input").first.check()
+        prose_question.get_by_role("button", name="Check answer").click()
+        expect(prose_question.locator(".is-correct .prose").first).to_have_css("color", "rgb(22, 99, 83)")
+        expect(prose_question.locator(".is-incorrect .prose").first).to_have_css("color", "rgb(180, 35, 24)")
+
         assert page.evaluate("navigator.serviceWorker.ready.then(reg => Boolean(reg.active))")
         context.set_offline(True)
         go("concept/g12-ch9-signed-area-and-definite-integral")
