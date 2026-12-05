@@ -496,7 +496,7 @@ async function main() {
       await page.locator('.discover-chapter-grid [data-chapter="g9-ch2"]').click();
       assert.equal(await page.locator('#chapterOverview').isVisible(),true,'Real Numbers chapter has section menu');
       await page.locator('.hub-section-card[data-hub-section="concepts"]').click();
-      assert.equal(await page.locator('.rnlab [data-nav] button').count(),8);
+      assert.equal(await page.locator('.rnlab [data-nav] .sp2-nav-button').count(),8);
       await noOverflow(page,'Tamil Real Numbers concepts from chapter directory');
     });
     await check('Chapter selection offers four choices including Thinking Corner & Activities',async()=>{
@@ -753,7 +753,7 @@ async function main() {
         'Original practice is never mixed into textbook Exercises');
       await page.locator('.hub-back-menu').click();
       await page.locator('.hub-section-card[data-hub-section="concepts"]').click();
-      assert.equal(await page.locator('.rnlab [data-nav] button').count(),8,'eight interactive Real Numbers concepts');
+      assert.equal(await page.locator('.rnlab [data-nav] .sp2-nav-button').count(),8,'eight interactive Real Numbers concepts');
       const lab=page.locator('.rnlab');
       assert.equal(await lab.locator('[data-index-view]').isVisible(),true,'Concepts opens at the idea index');
        assert.equal(await lab.locator('[data-detail-view]').isVisible(),false,'No premature lesson');
@@ -1084,7 +1084,7 @@ async function main() {
       await page.locator('.hub-section-card[data-hub-section="concepts"]').click();
       const journey=page.locator('.sp2-journey');
       await journey.waitFor({state:'visible'});
-      assert.equal(await journey.locator('[data-nav] button').count(),7);
+      assert.equal(await journey.locator('[data-nav] .sp2-nav-button').count(),7);
       assert.ok((await journey.locator('[data-progress]').innerText()).includes('0 / 7'));
       assert.equal(await journey.locator('[data-index-view]').isVisible(),true);
       await selectSetIdea(journey,0);

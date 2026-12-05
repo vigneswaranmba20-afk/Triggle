@@ -108,10 +108,21 @@ window.InfinitySpatial = (() => {
     const {faces = [], lines = [], points = []} = model;
     const radius = Math.max(4, ...faces.flatMap(face => face.vertices.map(norm)),
       ...lines.flatMap(line => [norm(line.from), norm(line.to)]), ...points.map(point => norm(point.at)));
-    const pixel = 103 * zoom / radius;
+    const extent = [
+      ...faces.flatMap(face => face.vertices),
+      ...lines.flatMap(line => [line.from, line.to]),
+      ...points.map(point => point.at),
+      ...axis.flatMap(v => [times(-.72 * radius, v), times(.72 * radius, v)])
+    ].map(p => viewPoint(p, camera));
+    const xs = extent.map(([x]) => x);
+    const ys = extent.map(([, y]) => y);
+    const left = Math.min(...xs), right = Math.max(...xs);
+    const bottom = Math.min(...ys), top = Math.max(...ys);
+    const fit = Math.min(300 / (right - left), 206 / (top - bottom));
+    const scale = fit * (.78 + (zoom - 1) * .38);
     const xy = p => {
       const [x, y] = viewPoint(p, camera);
-      return [170 + pixel*x, 122 - pixel*y];
+      return [170 + scale*(x - (left + right)/2), 122 - scale*(y - (bottom + top)/2)];
     };
     const segment = (from, to, tone, arrow = false) => {
       const [x1, y1] = xy(from), [x2, y2] = xy(to);
@@ -123,9 +134,19 @@ window.InfinitySpatial = (() => {
         svg.append(svgNode('polygon', {points: tip.map(p => p.join(',')).join(' '), class: 'spatial-tip ' + tone}));
       }
     };
+    const labels = [];
     const label = (p, caption, tone, dx = 5, dy = -5) => {
       const [x, y] = xy(p);
-      const node = svgNode('text', {x: x + dx, y: y + dy, class: 'spatial-label ' + tone});
+      const width = caption.length * 8;
+      const candidates = [[dx, dy], [-width - 4, dy], [5, 15], [-width - 4, 15], [8, -21]];
+      const positions = candidates.map(([ox, oy]) => [
+        Math.max(3, Math.min(337 - width, x + ox)),
+        Math.max(13, Math.min(241, y + oy))
+      ]);
+      const [left, baseline] = positions.find(([left, baseline]) => labels.every(([lx, ly, lw]) =>
+        Math.abs(baseline - ly) >= 15 || left >= lx + lw + 3 || lx >= left + width + 3)) ?? positions[0];
+      labels.push([left, baseline, width]);
+      const node = svgNode('text', {x: left, y: baseline, class: 'spatial-label ' + tone});
       node.textContent = caption;
       svg.append(node);
     };
@@ -138,7 +159,7 @@ window.InfinitySpatial = (() => {
     }
     axis.forEach((v, i) => {
       const tip = times(.72 * radius, v);
-      if (Math.hypot(...viewPoint(tip, camera)) * pixel < 2) return;
+      if (Math.hypot(...viewPoint(tip, camera)) * scale < 2) return;
       segment(times(-.72 * radius, v), tip, 'axis-' + i, true);
       label(tip, ['x', 'y', 'z'][i], 'axis-' + i);
     });
@@ -208,7 +229,13 @@ window.InfinitySpatial = (() => {
         'a, b இணையாக இருப்பதால் அல்லது அவற்றில் ஒன்று பூச்சியம் என்பதால் அடிப்பரப்பு மறைகிறது.')];
     if (!triple) messages.push(T('The three vectors are coplanar. They enclose zero volume.',
       'மூன்று வெக்டர்களும் ஒரே தளத்தில் உள்ளன. அவை அடைக்கும் கனஅளவு பூச்சியம்.'));
-    return {faces, lines, equations, messages};
+    const metrics = [
+      [T('Base area', 'அடிப்பரப்பு'), scalar(area)],
+      [T('Signed height', 'குறியுடனான உயரம்'), area ? scalar(triple / area) : T('Undefined', 'வரையறுக்கப்படவில்லை')],
+      [T('Signed triple product', 'குறியுடனான முப்பெருக்கல்'), scalar(triple)],
+      [T('Volume', 'கனஅளவு'), scalar(volume)]
+    ];
+    return {faces, lines, equations, messages, metrics, normal};
   }
 
   function lineSegment(center, direction, tone) {
@@ -502,7 +529,7 @@ window.InfinitySpatial = (() => {
     ['reflection', 'Projection and reflection', 'வீழலும் எதிரொளிப்பும்']
   ];
 
-  function mount(container, id, {el, math, T}) {
+  function mount(container, id, {el, math, T, lang}) {
     const vectorDefaults = defaults[id];
     const extra = advanced[id];
     const state = sceneState.get(id) ?? {
@@ -520,9 +547,15 @@ window.InfinitySpatial = (() => {
     const canvas = svgNode('svg', {class: 'infinity-spatial-graph', viewBox: '0 0 340 244',
       'aria-hidden': 'true', focusable: 'false'});
     const chart = el('div');
+    const workspace = el('div', '', 'study-workspace study-spatial');
+    const bar = el('div', '', 'study-workspace-actions');
+    const metrics = el('dl', '', 'study-scene-metrics');
     const status = el('div', '', 'infinity-spatial-values');
-    status.setAttribute('role', 'status');
-    status.setAttribute('aria-atomic', 'true');
+    const viewButtons = [];
+    const vectorSummaries = [];
+    const presets = el('div', '', 'study-scene-presets');
+    const presetButtons = [];
+    let presetAxis = -1;
     const inputs = el('div', '', 'infinity-spatial-inputs');
     const views = el('div', '', 'infinity-spatial-views');
     let picture;
@@ -557,7 +590,11 @@ window.InfinitySpatial = (() => {
         const group = el('details', '', 'infinity-spatial-vector');
         const letter = ['a','b','c'][index];
         group.open = index === 0;
-        group.append(el('summary', T('Vector ', 'வெக்டர் ') + letter));
+        const summary = el('summary', T('Vector ', 'வெக்டர் ') + letter);
+        const coordinatesLabel = el('span', '', 'study-vector-coordinates');
+        summary.append(coordinatesLabel);
+        vectorSummaries.push(coordinatesLabel);
+        group.append(summary);
         vector.forEach((_, i) => {
           const label = T(letter + ' component ' + ['x','y','z'][i], letter + ' கூறு ' + ['x','y','z'][i]);
           range(group, label, -3, 3, 1, () => state.vectors[index][i],
@@ -601,17 +638,34 @@ window.InfinitySpatial = (() => {
       node.type = 'button';
       node.onclick = click;
       parent.append(node);
+      return node;
+    }
+    if (id === 'spatialProducts') {
+      for (const [value, en, ta] of [
+        [-2, 'Below the base', 'அடித்தளத்திற்குக் கீழே'],
+        [0, 'Coplanar', 'ஒரே தளத்தில்'],
+        [2, 'Above the base', 'அடித்தளத்திற்கு மேலே']
+      ]) {
+        const control = button(presets, T(en, ta), () => {
+          if (presetAxis < 0) return;
+          state.vectors[2][presetAxis] = Math.sign(picture.normal[presetAxis]) * value;
+          readouts.forEach(update => update());
+          draw();
+        });
+        presetButtons.push([control, value]);
+      }
     }
     for (const [name, angles] of [
       [T('3D view', 'முப்பரிமாணக் காட்சி'), defaultCamera], [T('Top (xy)', 'மேற்பார்வை (xy)'), [0,90]],
       [T('Front (xz)', 'முன்பார்வை (xz)'), [0,0]], [T('Side (yz)', 'பக்கப்பார்வை (yz)'), [90,0]]
     ]) {
-      button(views, name, () => {state.camera = [...angles]; render();});
+      const view = button(views, name, () => {state.camera = [...angles]; render();});
+      viewButtons.push([view, angles]);
     }
     const cameraControls = el('div', '', 'infinity-spatial-camera');
     range(cameraControls, T('Zoom diagram', 'படத்தைப் பெரிதாக்குக'), .75, 1.5, .25,
       () => state.zoom, value => {state.zoom = value;}, render);
-    button(cameraControls, T('Reset', 'மீட்டமைக்க'), () => {
+    button(bar, T('Reset', 'மீட்டமைக்க'), () => {
       state.vectors = vectorDefaults?.map(vector => [...vector]);
       state.values = extra?.inputs.map(param => param[5]);
       Object.assign(state, {mode: 'lines', height: 2, slope: 1, camera: [...defaultCamera], zoom: 1});
@@ -639,6 +693,9 @@ window.InfinitySpatial = (() => {
     function render() {
       canvas.dataset.yaw = String(state.camera[0]);
       canvas.dataset.pitch = String(state.camera[1]);
+      for (const [view, angles] of viewButtons) {
+        view.setAttribute('aria-pressed', String(angles.every((angle, i) => state.camera[i] === angle)));
+      }
       drawGeometry(canvas, picture, state.camera, state.zoom);
     }
     function draw() {
@@ -646,11 +703,36 @@ window.InfinitySpatial = (() => {
         ? (id === 'spatialProjection' ? projectionPicture : productPicture)(state.vectors,T)
         : linesPicture(state.mode,state.height,state.slope,T);
       chart.replaceChildren(...(picture.chart ? [window.InfinityModels.graph(picture.chart)] : []));
+      if (presetButtons.length) {
+        const normal = picture.normal;
+        presetAxis = normal.filter(value => value !== 0).length === 1 ? normal.findIndex(value => value !== 0) : -1;
+        presets.hidden = presetAxis < 0;
+        for (const [control, value] of presetButtons) {
+          control.setAttribute('aria-pressed', String(presetAxis >= 0 &&
+            state.vectors[2][presetAxis] * Math.sign(normal[presetAxis]) === value));
+        }
+      }
+      vectorSummaries.forEach((summary, index) => {
+        summary.textContent = '(' + state.vectors[index].join(', ') + ')';
+      });
+      metrics.replaceChildren(...(picture.metrics ?? []).map(([label, value]) => {
+        const row = el('div');
+        row.append(el('dt', label), el('dd', value));
+        return row;
+      }));
       status.replaceChildren(...picture.messages.map(message => el('p', message)),
         ...picture.equations.map(eq => math(eq)));
       render();
     }
-    container.append(el('p', task), canvas, views, cameraControls, inputs, status, chart);
+    const visual = el('div', '', 'study-scene-visual');
+    visual.append(canvas);
+    const editor = el('div', '', 'study-scene-editor');
+    editor.append(views, cameraControls, metrics);
+    if (presetButtons.length) editor.append(presets);
+    editor.append(inputs, status, chart);
+    workspace.append(bar, el('p', task, 'study-scene-task'), visual, editor);
+    container.append(workspace);
+    window.TriggleOrigami.expandWorkspace(workspace, T('Explore the diagram', 'படத்தை ஆராய்க'), lang === 'ta');
     draw();
   }
 

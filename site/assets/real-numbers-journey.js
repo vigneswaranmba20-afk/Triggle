@@ -34,7 +34,7 @@ function mount(container,chapter,language,onBack,initialConcept=null,onConcept=n
  root.className='sp2-journey rnlab';root.dataset.view='index';
  root.setAttribute('aria-label',ta?'மெய்யெண்கள் கருத்துகள்':'Real Numbers concepts');
  root.innerHTML='<div class="sp2-index-view" data-index-view>'+
-   '<nav class="sp2-nav" data-nav role="group" aria-label="'+esc(ta?'ஒரு கருத்தைத் தேர்ந்தெடுக்கவும்':'Choose a concept')+'"></nav></div>'+
+   '<ol class="sp2-nav" data-nav role="list" aria-label="'+esc(ta?'ஒரு கருத்தைத் தேர்ந்தெடுக்கவும்':'Choose a concept')+'"></ol></div>'+
    '<div class="sp2-detail-view" data-detail-view hidden>'+
    '<div class="sp2-detail-navigation"><button type="button" class="sp2-back-index" data-back-index>← '+esc(backLabel)+'</button><button type="button" class="sp2-top-next" data-top-next></button></div>'+
    '<div class="sp2-panel" data-panel></div>'+
@@ -45,18 +45,19 @@ function mount(container,chapter,language,onBack,initialConcept=null,onConcept=n
  const nav=root.querySelector('[data-nav]'),panel=root.querySelector('[data-panel]');
  const indexView=root.querySelector('[data-index-view]'),detailView=root.querySelector('[data-detail-view]');
  let active=-1;
+ const updateTop=window.TriggleOrigami.lessonNavigation(root,ta,()=>show(active-1,true));
  path.stages.forEach((stage,i)=>{
-  const button=document.createElement('button');button.type='button';
-  button.className='sp2-nav-button';button.dataset.index=String(i);
+  const button=window.TriggleOrigami.conceptLink(i,()=>show(i,true));button.dataset.index=String(i);
   button.innerHTML='<span class="sp2-nav-number">'+(i+1)+'</span><span class="sp2-nav-name">'+esc(pick(stage.title,lang))+
    '</span><span class="sp2-done-mark" aria-hidden="true"></span>';
-  button.addEventListener('click',()=>show(i,true));nav.append(button);
+  window.TriggleOrigami.appendConcept(nav,button);
  });
  function update(){
-  nav.querySelectorAll('button').forEach((button,i)=>{
+  updateTop(active,path.stages.length);
+  nav.querySelectorAll('.sp2-nav-button').forEach((button,i)=>{
    const selected=active===i,complete=done.has(path.stages[i].id);
    button.classList.toggle('sp2-current',selected);button.classList.toggle('sp2-done',complete);
-   button.setAttribute('aria-pressed',String(selected));button.setAttribute('aria-current',selected?'step':'false');
+   button.setAttribute('aria-current',selected?'step':'false');
    button.querySelector('.sp2-done-mark').textContent=complete?'✓':'';
   });
   root.querySelector('[data-footer-prev]').disabled=active<=0;
@@ -70,7 +71,7 @@ function mount(container,chapter,language,onBack,initialConcept=null,onConcept=n
  function showIndex(focus=false,notify=true){
   active=-1;root.dataset.view='index';indexView.hidden=false;detailView.hidden=true;update();
   if(notify&&typeof onConcept==='function')onConcept(null,true);
-  if(focus){nav.querySelector('button')?.focus({preventScroll:true});root.scrollIntoView({behavior:'auto',block:'start'});}
+  if(focus){nav.querySelector('.sp2-nav-button')?.focus({preventScroll:true});root.scrollIntoView({behavior:'auto',block:'start'});}
  }
  root.querySelector('[data-back-index]').addEventListener('click',()=>showIndex(true));
  root.querySelector('[data-footer-prev]').addEventListener('click',()=>show(active-1,true));
@@ -310,7 +311,7 @@ function mount(container,chapter,language,onBack,initialConcept=null,onConcept=n
    '<div class="sp2-demo" data-demo><h5 class="sp2-demo-title">'+esc(t.explore)+'</h5>'+
    '<div class="sp2-demo-controls" data-demo-controls></div>'+
    '<div class="rnlab-visual" data-demo-visual></div><p class="sp2-demo-output" data-demo-output aria-live="polite"></p></div>'+
-   '<details class="sp2-explanation"><summary>'+esc(explanationLabel)+'</summary>'+
+   '<details class="sp2-explanation" open><summary>'+esc(explanationLabel)+'</summary>'+
    '<div class="sp2-explanation-body">'+
    '<p class="sp2-idea">'+notation(pick(stage.idea,lang))+'</p>'+
    '<p class="sp2-example">'+notation(pick(stage.example,lang))+'</p>'+
@@ -326,6 +327,7 @@ function mount(container,chapter,language,onBack,initialConcept=null,onConcept=n
    '<p data-feedback role="status" aria-live="polite"></p><div class="sp2-why" data-explanation hidden></div></div>'+
    (stage.pitfall?'<details class="rnlab-pitfall"><summary>'+esc(ta?'பொதுவாக ஏற்படும் தவறு':'Avoid this mistake')+
     '</summary><p>'+notation(pick(stage.pitfall,lang))+'</p></details>':'');
+  if(i!==4)panel.querySelector('[data-demo-output]').after(panel.querySelector('[data-demo-controls]'));
   const choices=panel.querySelector('[data-answers]'),feedback=panel.querySelector('[data-feedback]'),explanation=panel.querySelector('[data-explanation]');
   let wrongAttempts=0;
   stage.choices.forEach((opt,j)=>{

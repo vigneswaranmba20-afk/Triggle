@@ -20,7 +20,7 @@ const {server, launchOptions} = require('./dashboard_test_support.cjs');
       for (const language of ['en', 'ta']) {
         await page.goto(concepts);
         await page.locator(language === 'en' ? '#langEn' : '#langTa').click();
-        const total = await page.locator('[data-nav] button').count();
+        const total = await page.locator('[data-nav] .sp2-nav-button').count();
         assert.equal(total, 15);
         const chosen = width === 390 ? Array.from({length: total}, (_, i) => i) : [0, 4, 7, 8, 9, 12, 14];
         for (const index of chosen) {

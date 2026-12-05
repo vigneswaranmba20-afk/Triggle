@@ -375,7 +375,7 @@ async function checkMatrix(base) {
           }
           await page.locator('[data-hub-section="concepts"]').tap();
           const panel = page.locator('#chapterOverview[data-hub-section="concepts"] #chapterSectionContent');
-          await panel.locator('[data-nav] button').first().tap();
+          await panel.locator('[data-nav] .sp2-nav-button').first().tap();
           assert((await panel.locator('[data-panel]').innerText()).trim(), chapter + ' concept detail');
           await panel.locator('[data-back-index]').tap();
           await page.locator('.hub-back-menu').tap();

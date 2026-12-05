@@ -61,6 +61,7 @@ window.InfinityReview = (() => {
   }
 
   function chapterLinks(chapter) {
+    root.dataset.study = 'chapter';
     const section = root.querySelector('.chapter-block');
     const count = journey(chapter).length;
     const practiceCount = bank(chapter).items.length;
@@ -95,14 +96,30 @@ window.InfinityReview = (() => {
     ]);
   }
 
+  function chapterMotif(chapter, canonical = false) {
+    const mark = el('span', '', 'study-chapter-mark');
+    const glyph = window.TriggleGlyph;
+    mark.innerHTML = canonical ? glyph.origami : glyph.chapter('g12-ch' + chapter) || glyph.origami;
+    return mark;
+  }
+
   function concepts(chapter) {
     const heading = T('Concepts', 'கருத்துகள்');
-    root.append(crumbs(chapter), el('h1', heading), el('p', title(chapter), 'concept-subtitle'));
-    const list = el('nav', '', 'concept-index');
+    root.dataset.study = 'index';
+    const entries = journey(chapter);
+    const titleRow = el('div', '', 'study-index-title');
+    titleRow.append(el('h1', heading), chapterMotif(chapter));
+    const count = T(entries.length + ' concepts', entries.length + ' கருத்துகள்');
+    root.append(crumbs(chapter), titleRow, el('p', title(chapter), 'concept-subtitle'),
+      el('p', count, 'study-caption'));
+    const list = el('ol', '', 'concept-index');
     list.setAttribute('aria-label', heading);
-    for (const [index, entry] of journey(chapter).entries()) {
-      list.append(conceptIndexCard(entry.route, index, entry.title[lang],
+    list.setAttribute('role', 'list');
+    for (const [index, entry] of entries.entries()) {
+      const row = el('li');
+      row.append(conceptIndexCard(entry.route, index, entry.title[lang],
         entry.sections ? T('Textbook § ', 'பாடநூல் § ') + entry.sections.join(', ') : ''));
+      list.append(row);
     }
     root.append(list);
     if (chapter === 1) root.append(link(T('Interactive matrix workshop', 'ஊடாடும் அணிப் பயிற்சிக்கூடம்'), 'workshop', 'link workshop-cta'));
@@ -186,13 +203,83 @@ window.InfinityReview = (() => {
     return panel('', notes);
   }
 
+  // These boundaries identify exact bilingual passages in the authored
+  // lessons. The remaining lessons render their original content intact.
+  const lessonSections = {
+    'g12-ch6-cross-and-triple-products': {
+      reasoning: [
+        [['Scalar triple product', 'திசையிலி முப்பெருக்கல்']],
+        [['Vector triple product and Jacobi’s identity', 'வெக்டர் முப்பெருக்கலும் ஜக்கோபி முற்றொருமையும்'],
+          ['Expanding the vector triple product', 'வெக்டர் முப்பெருக்கலைக் கூறுகளால்']],
+        [['Lagrange’s identity', 'லாக்ராஞ்சி முற்றொருமை'],
+          ['For Lagrange’s identity', 'லாக்ராஞ்சி முற்றொருமைக்கு']]
+      ],
+      application: [
+        [['Volume from three edges', 'மூன்று விளிம்புகளிலிருந்து கனஅளவு'], null, [
+          [null, ['Given edges and signed product', 'கொடுக்கப்பட்ட விளிம்புகளும் குறியுடனான பெருக்கலும்']],
+          [['The parallelepiped volume', 'இணைகரத் திண்மத்தின் கனஅளவு'], ['Parallelepiped', 'இணைகரத் திண்மம்']],
+          [['A tetrahedron', 'அதே விளிம்புகளைக் கொண்ட நான்முகியின்'], ['Tetrahedron', 'நான்முகி']]
+        ]]
+      ]
+    },
+    'g12-ch10-first-order-ode-methods': {
+      reasoning: [
+        [['Separation of variables', 'மாறிகளைப் பிரித்தல்']],
+        [['Homogeneous equations', 'சமபடித்தான சமன்பாடுகள்'], ['For a homogeneous equation', "«y'=F("]],
+        [['Linear equations', 'நேரியல் சமன்பாடுகள்'], ['For linear equations', 'நேரியல் சமன்பாட்டில்']],
+        [['Modelling', 'மாதிரியாக்கம்'], ['In §10.8 modelling', '§10.8 பயன்பாடுகள்']]
+      ],
+      application: [
+        [['Newton’s law of cooling', 'நியூட்டனின் குளிர்தல் விதி'], null, [
+          [null, ['Given temperatures and rate constant', 'கொடுக்கப்பட்ட வெப்பநிலைகளும் வீத மாறிலியும்']],
+          [['follows «T(t)', 'வீதத்தில் «T(t)'], ['Solution', 'தீர்வு']],
+          [['approaching the equilibrium', 'எனக் குளிர்ந்து'], ['Equilibrium', 'சமநிலை']]
+        ]],
+        [['Tank mixture', 'தொட்டிக் கலவை'], ['Mixture example:', 'கலவை எடுத்துக்காட்டு:'], [
+          [null, ['Inflow and outflow', 'உள்வரவும் வெளியேற்றமும்']],
+          [['satisfies «x', "«x'+"], ['Differential equation', 'வகைக்கெழுச் சமன்பாடு']],
+          [['whose integrating factor', 'தொகையீட்டுக் காரணி'], ['Integrating factor and solution', 'தொகையீட்டுக் காரணியும் தீர்வும்']]
+        ]]
+      ]
+    }
+  };
+
+  function splitPassages(source, starts) {
+    const boundaries = [0, ...starts.map(start => source.indexOf(T(...start))), source.length];
+    if (boundaries.some((boundary, index) => index && boundary <= boundaries[index - 1])) return null;
+    return boundaries.slice(0, -1).map((start, index) => source.slice(start, boundaries[index + 1]).trim());
+  }
+
+  function lessonPassages(lesson, kind) {
+    const layout = lessonSections[lesson.id]?.[kind];
+    if (!layout) return [text(lesson[kind])];
+    const passages = splitPassages(lesson[kind][lang], layout.slice(1).map(([, start]) => start));
+    if (!passages) return [text(lesson[kind])];
+    return layout.map(([label, , steps], index) => {
+      const node = el('section', '', 'study-passage');
+      node.append(el('h3', T(...label)));
+      const excerpt = value => text({[lang]: value});
+      const paragraphs = steps && splitPassages(passages[index], steps.slice(1).map(([start]) => start));
+      if (paragraphs) {
+        const list = el('ol', '', 'study-worked-steps');
+        paragraphs.forEach((part, i) => {
+          const item = el('li');
+          item.append(el('h4', T(...steps[i][1])), excerpt(part));
+          list.append(item);
+        });
+        node.append(list);
+      } else node.append(excerpt(passages[index]));
+      return node;
+    });
+  }
+
   function concept(lesson) {
     const {chapter} = lesson;
-    root.append(
-      conceptHeading(chapter, lesson.id, lesson.title[lang]),
-      panel('', text(lesson.intuition))
-    );
-    if (revision[lesson.id]) root.append(revisionPanel(lesson.id));
+    const introduction = panel(T('Understand', 'புரிந்துகொள்க'), text(lesson.intuition));
+    const rules = panel(T('Mathematical rule', 'கணித விதி'), ...lesson.rules.map(rule => math(rule)));
+    rules.classList.add('study-rule');
+    root.append(conceptHeading(chapter, lesson.id, lesson.title[lang]), introduction);
+    if (lesson.rules.length) root.append(rules);
     if (lesson.scene && window.InfinityModels) {
       const exploration = panel(T('Explore', 'ஆராய்க'));
       root.append(exploration);
@@ -215,8 +302,9 @@ window.InfinityReview = (() => {
       whenOpened(detail, () => mountScene(detail, lesson.extraScene));
       root.append(panel('', detail));
     }
-    root.append(panel(T('Why it works', 'ஏன் இவ்வாறு அமைகிறது?'), ...lesson.rules.map(rule => math(rule)),
-      text(lesson.reasoning)), panel(T('Apply the idea', 'கருத்தைப் பயன்படுத்துக'), text(lesson.application)));
+    root.append(panel(T('Why it works', 'ஏன் இவ்வாறு அமைகிறது?'), ...lessonPassages(lesson, 'reasoning')),
+      panel(T('Apply the idea', 'கருத்தைப் பயன்படுத்துக'), ...lessonPassages(lesson, 'application')));
+    if (revision[lesson.id]) root.append(revisionPanel(lesson.id));
     const actions = el('div', '', 'infinity-actions');
     if (assessedConcepts.has(lesson.id)) {
       actions.append(link(T('Practice concept MCQs', 'கருத்தின் பலவுள் தெரிவுப் பயிற்சி'), route(chapter, lesson.id), 'link next'));
@@ -359,17 +447,16 @@ window.InfinityReview = (() => {
   }
 
   function settings(chapter, targetConcept, items, key) {
-    const form = el('form');
-    const controls = el('div', '', 'infinity-form');
+    const form = el('form', '', 'study-setup');
     const any = T('All', 'அனைத்தும்');
     const chapterConcepts = journey(chapter).filter(entry => assessedConcepts.has(entry.id));
-    const update = () => {
-      const size = eligible().length;
-      const count = limit.value === 'all' ? size : Math.min(size, Number(limit.value));
-      available.textContent = questionCount(count);
-      start.disabled = !size;
-      preferences.set(key, [origin, topic, difficulty, mode, limit].map(control => control.value));
-    };
+    const saved = preferences.get(key) ?? [];
+    const modes = [
+      ['learn', T('Learn', 'கற்றல்')], ['exam', T('Exam', 'தேர்வு')]
+    ];
+    let mode = modes.some(([value]) => value === saved[3]) ? saved[3] : 'learn';
+    let limit = saved[4] ?? 'all';
+    let starting = false;
     const [originLabel, origin] = select(T('Question source', 'வினா மூலம்'), [
       ['', any], ['original', T('Original practice', 'சுயமாக உருவாக்கிய பயிற்சி')], ['textbook', T('Textbook', 'பாடநூல்')]
     ], update);
@@ -379,29 +466,29 @@ window.InfinityReview = (() => {
     const [difficultyLabel, difficulty] = select(T('Difficulty', 'கடினநிலை'), [
       ['', any], ...Object.entries(difficultyLabels).map(([value, labels]) => [value, T(...labels)])
     ], update);
-    const [modeLabel, mode] = select(T('Mode', 'பயிற்சி முறை'), [
-      ['learn', T('Learn', 'கற்றல்')], ['exam', T('Exam', 'தேர்வு')]
-    ], update);
-    const [limitLabel, limit] = select(T('Session length', 'வினாக்களின் எண்ணிக்கை'), [
-      ['all', T('All questions', 'அனைத்து வினாக்கள்')], ...allowedLimits.map(n => [n, String(n)])
-    ], update);
-    [origin, topic, difficulty, mode, limit].forEach((control, i) => {
-      control.value = preferences.get(key)?.[i] ?? control.value;
+    const filterValues = [origin, topic, difficulty];
+    filterValues.forEach((control, i) => {
+      if ([...control.options].some(option => option.value === saved[i])) control.value = saved[i];
     });
     const available = el('p', '', 'infinity-counter');
-    available.setAttribute('role', 'status');
-    const start = el('button', T('Start practice', 'பயிற்சியைத் தொடங்குக'), 'link next');
+    const matrix = el('fieldset', '', 'study-matrix');
+    const visibleChoices = el('div', '', 'study-setup-fallback');
+    const selection = el('p', '', 'study-setup-selection');
+    selection.setAttribute('role', 'status');
+    const explanation = el('p', '', 'study-caption study-mode-description');
+    const start = el('button', '', 'link practice-primary study-start');
     start.type = 'submit';
-    const actions = el('div', '', 'infinity-actions');
-    actions.append(start);
-    controls.append(modeLabel, limitLabel);
     const filters = el('details', '', 'practice-filters');
-    filters.append(el('summary', T('Filter questions', 'வினாக்களை வடிகட்டுக')));
+    const filterHeading = el('summary', '', 'study-filter-heading');
     const filterControls = el('div', '', 'infinity-form');
     if (!targetConcept) filterControls.append(originLabel, topicLabel);
     filterControls.append(difficultyLabel);
-    filters.append(filterControls);
-    filters.open = Boolean(origin.value || topic.value || difficulty.value);
+    const reset = button(T('Reset filters', 'வடிகட்டிகளை மீட்டமைக்க'), () => {
+      filterValues.forEach(control => { control.value = ''; });
+      update();
+    });
+    filters.append(filterHeading, filterControls, reset);
+    filters.open = filterValues.some(control => control.value);
 
     function eligible() {
       return items.filter(item =>
@@ -410,16 +497,106 @@ window.InfinityReview = (() => {
         (!difficulty.value || item.difficulty === difficulty.value));
     }
 
-    form.append(controls, filters, available, actions);
+    function radio(name, value, caption, accessibleName, action) {
+      const label = el('label', '', 'study-choice');
+      const input = el('input');
+      input.type = 'radio';
+      input.name = name;
+      input.value = value;
+      input.setAttribute('aria-label', accessibleName);
+      input.onchange = action;
+      label.append(input, el('span', caption, 'study-choice-text'));
+      return label;
+    }
+
+    function selectionChanged() {
+      const size = eligible().length;
+      for (const input of form.querySelectorAll('.study-choice input')) {
+        input.checked = input.value === ({combination: mode + ':' + limit, mode, length: limit})[input.name];
+      }
+      const count = limit === 'all' ? size : Number(limit);
+      const modeName = modes.find(([value]) => value === mode)[1];
+      selection.textContent = size ? modeName + ' · ' + questionCount(count) :
+        T('No questions match these filters.', 'இந்த வடிகட்டிகளுக்குப் பொருந்தும் வினாக்கள் இல்லை.');
+      explanation.textContent = size ? mode === 'learn'
+        ? T('Feedback as you practise.', 'பயிற்சியின்போது பின்னூட்டம் கிடைக்கும்.')
+        : T('Review answers after submission.', 'சமர்ப்பித்த பின் விடைகளை மீள்பார்க்கலாம்.') : '';
+      start.textContent = (mode === 'learn' ? T('Start practice', 'பயிற்சியைத் தொடங்குக') :
+        T('Start exam', 'தேர்வைத் தொடங்குக')) + (size ? ' · ' + count : '');
+      start.disabled = !size;
+      preferences.set(key, [...filterValues.map(control => control.value), mode, limit]);
+    }
+
+    function fieldset(caption) {
+      const group = el('fieldset');
+      group.append(el('legend', caption));
+      return group;
+    }
+
+    function update() {
+      const size = eligible().length;
+      const lengths = size ? [...allowedLimits.filter(count => count < size).map(String), 'all'] : [];
+      if (!lengths.includes(limit)) limit = 'all';
+      const active = filterValues.filter(control => control.value).length;
+      filterHeading.textContent = T('Filters', 'வடிகட்டிகள்') + (active ? ' (' + active + ')' : '');
+      const filterIcon = el('span', '☷', 'study-filter-icon');
+      filterIcon.setAttribute('aria-hidden', 'true');
+      filterHeading.prepend(filterIcon);
+      reset.disabled = !active;
+      available.textContent = T(questionCount(size) + ' available', questionCount(size) + ' உள்ளன');
+      matrix.hidden = !size;
+      visibleChoices.hidden = !size;
+      const instruction = T('Choose a mode and question count', 'பயிற்சி முறையையும் வினா எண்ணிக்கையையும் தேர்க');
+      const grid = el('div', '', 'study-matrix-grid');
+      grid.style.setProperty('--study-columns', lengths.length);
+      const values = el('div', '', 'study-matrix-values');
+      const headings = el('div', '', 'study-matrix-headings');
+      for (const value of lengths) {
+        headings.append(el('span', value === 'all' ? any : value));
+      }
+      const labels = el('div', '', 'study-matrix-modes');
+      const modeOptions = fieldset(T('Mode', 'பயிற்சி முறை'));
+      const lengthOptions = fieldset(T('Question count', 'வினா எண்ணிக்கை'));
+      const changeMode = value => { mode = value; selectionChanged(); };
+      const changeLength = value => { limit = value; selectionChanged(); };
+      for (const [value, caption] of modes) {
+        labels.append(el('span', caption));
+        modeOptions.append(radio('mode', value, caption, caption, () => changeMode(value)));
+        for (const count of lengths) {
+          const availableCount = count === 'all' ? size : Number(count);
+          const label = caption + ' · ' + (count === 'all' ? any + ' · ' : '') + questionCount(availableCount);
+          values.append(radio('combination', value + ':' + count, String(availableCount), label, () => {
+            mode = value;
+            limit = count;
+            selectionChanged();
+          }));
+        }
+      }
+      for (const value of lengths) {
+        const caption = value === 'all' ? any + ' · ' + size : value;
+        lengthOptions.append(radio('length', value, caption, caption, () => changeLength(value)));
+      }
+      grid.append(headings, labels, values);
+      matrix.replaceChildren(el('legend', instruction, 'visually-hidden'), grid);
+      visibleChoices.replaceChildren(modeOptions, lengthOptions);
+      selectionChanged();
+    }
+
+    const heading = el('div', '', 'study-setup-intro');
+    heading.append(chapterMotif(chapter, true), available);
+    form.append(heading, matrix, visibleChoices, selection, explanation, filters, start);
     form.onsubmit = event => {
       event.preventDefault();
-      const selected = sessionItems(eligible(), limit.value);
+      if (starting || !form.isConnected) return;
+      const selected = sessionItems(eligible(), limit);
       if (!selected.length) return;
-      storeSession(key, newSession(selected, mode.value));
+      starting = true;
+      start.disabled = true;
+      storeSession(key, newSession(selected, mode));
       refresh();
     };
     update();
-    root.append(panel(null, form));
+    root.append(form);
   }
 
   function refresh() {
@@ -504,6 +681,7 @@ window.InfinityReview = (() => {
       T('Question ' + (index + 1) + ' of ' + state.ids.length, state.ids.length + ' வினாக்களில் வினா ' + (index + 1)),
     'practice-question-number');
     heading.tabIndex = -1;
+    if (!state.finished) legend.classList.add('visually-hidden');
     legend.append(heading);
     fieldset.append(legend);
     const stem = el('div', '', 'practice-stem');
@@ -528,6 +706,7 @@ window.InfinityReview = (() => {
       onCheck(item.id);
       reveal();
     });
+    if (check) check.classList.add('practice-check', 'practice-primary');
     item.options.forEach((option, i) => {
       const label = el('label', '', 'infinity-option');
       const radio = el('input');
@@ -563,7 +742,9 @@ window.InfinityReview = (() => {
     if (check) {
       if (item.hint) {
         const hint = el('details', '', 'practice-hint');
-        hint.append(el('summary', T('Hint', 'குறிப்பு')));
+        const label = el('summary', T('Hint', 'குறிப்பு'));
+        label.insertAdjacentHTML('afterbegin', window.TriggleGlyph.icon('hint'));
+        hint.append(label);
         whenOpened(hint, () => hint.append(text(item.hint)));
         section.append(hint);
       }
@@ -615,7 +796,7 @@ window.InfinityReview = (() => {
     return list;
   }
 
-  function practicePage(state, byId, key) {
+  function practicePage(state, byId, key, chapter) {
     const saveSession = () => storeSession(key, state);
     const progress = el('p', '', 'infinity-counter');
     progress.setAttribute('role', 'status');
@@ -623,11 +804,13 @@ window.InfinityReview = (() => {
     meter.max = state.ids.length;
     meter.setAttribute('aria-label', T('Answered questions', 'விடையளித்த வினாக்கள்'));
 
-    const navigator = practiceDialog('practice-jump', T('Go to question', 'வினாவிற்குச் செல்ல'));
+    const navigator = practiceDialog('practice-jump', T('Questions', 'வினாக்கள்'));
     const grid = el('div', '', 'practice-jump-links');
     const close = button(T('Close navigator', 'வினா பட்டியலை மூடுக'), () => navigator.close());
-    navigator.append(grid, close);
-    const jump = button(T('Go to question', 'வினாவிற்குச் செல்ல'), () => {
+    const legend = el('p', T('✓ Answered · ○ Unanswered · ⚑ Review later · outlined current question',
+      '✓ விடையளித்தவை · ○ விடையளிக்காதவை · ⚑ மீள்பார்வை · விளிம்புடன் தற்போதைய வினா'), 'study-caption');
+    navigator.append(legend, grid, close);
+    const jump = button(T('Questions', 'வினாக்கள்'), () => {
       populateNavigator();
       navigator.showModal();
       grid.children[state.index].focus();
@@ -636,14 +819,16 @@ window.InfinityReview = (() => {
 
     const confirmation = practiceDialog('practice-confirmation',
       state.mode === 'exam' ? T('End test?', 'தேர்வை முடிக்கலாமா?') : T('Finish practice?', 'பயிற்சியை முடிக்கலாமா?'));
-    const end = button(state.mode === 'exam' ? T('End Test', 'தேர்வை முடிக்க') : T('Finish Practice', 'பயிற்சியை முடிக்க'),
-      openConfirmation);
+    const end = button(T('Finish', 'முடிக்க'), openConfirmation);
     end.setAttribute('aria-haspopup', 'dialog');
+    const position = el('span', '', 'study-practice-position');
+    const header = el('div', '', 'study-practice-top');
+    header.append(position, chapterMotif(chapter), end);
     const tools = el('div', '', 'practice-tools');
-    tools.append(jump, end);
+    tools.append(jump);
     const bar = el('div', '', 'practice-progress');
     bar.append(progress, tools);
-    const toolbar = panel('', bar, meter);
+    const toolbar = panel('', header, meter, bar);
     toolbar.classList.add('practice-toolbar');
 
     const list = el('div', '', 'practice-questions');
@@ -651,7 +836,8 @@ window.InfinityReview = (() => {
     const next = button(T('Next →', 'அடுத்தது →'), () => moveTo(state.index + 1));
     const navigation = el('nav', '', 'practice-navigation');
     navigation.setAttribute('aria-label', T('Question navigation', 'வினா வழிசெலுத்தல்'));
-    navigation.append(previous, next);
+    const center = el('div', '', 'practice-rail-center');
+    navigation.append(previous, center, next);
     root.append(toolbar, list, navigation, navigator, confirmation);
     showQuestion();
 
@@ -671,7 +857,7 @@ window.InfinityReview = (() => {
         state.checked[itemId] = true;
         saveSession();
       } : null);
-      const flag = button(T('Mark for review', 'மீள்பார்வைக்குக் குறிக்க'), () => {
+      const flag = button(T('Review later', 'பின்னர் மீள்பார்க்க'), () => {
         if (state.flags[id]) delete state.flags[id];
         else state.flags[id] = true;
         updateFlag();
@@ -687,8 +873,16 @@ window.InfinityReview = (() => {
         flagIcon.textContent = marked ? '⚑ ' : '⚐ ';
       }
       updateFlag();
-      question.append(flag);
+      const actions = el('div', '', 'study-question-actions');
+      const hint = question.querySelector('.practice-hint');
+      if (hint) actions.append(hint);
+      actions.append(flag);
+      question.querySelector('fieldset').after(actions);
+      const check = question.querySelector('.practice-check');
+      center.replaceChildren(...(check ? [check] : []));
       list.replaceChildren(question);
+      position.textContent = String(state.index + 1).padStart(2, '0') + ' / ' + state.ids.length;
+      position.setAttribute('aria-hidden', 'true');
       previous.disabled = state.index === 0;
       next.disabled = state.index === state.ids.length - 1;
       updateCount();
@@ -731,11 +925,15 @@ window.InfinityReview = (() => {
       if (state.finished) return;
       const {total, answered, unanswered, flagged} = statusTotals(state);
       const counts = countsList([
-        [T('Total', 'மொத்தம்'), total],
         [T('Answered', 'விடையளித்தவை'), answered],
         [T('Unanswered', 'விடையளிக்காதவை'), unanswered],
-        [T('Marked for review', 'மீள்பார்வைக்குக் குறித்தவை'), flagged]
+        [T('Marked', 'குறித்தவை'), flagged]
       ], 'practice-confirmation-counts');
+      const context = el('p', T('Chapter ', 'அத்தியாயம் ') + chapter + ' · ' + questionCount(total), 'study-caption');
+      const emblem = el('div', '', 'study-pause-mark');
+      emblem.innerHTML = '<svg viewBox="0 0 36 36" aria-hidden="true" focusable="false">' +
+        '<path d="M8 6h20L8 30h20Z" fill="#DCE6D6" stroke="#374E3C" stroke-linejoin="round"/>' +
+        '<path d="M18 18l10 12H18Z" fill="#A2B69C"/></svg>';
       const message = el('p', !answered
         ? T('You have not attempted any questions. Continue to try a question, or end this session without answering.',
           'எந்த வினாவுக்கும் விடையளிக்கவில்லை. வினாக்களை முயலத் தொடரலாம் அல்லது விடையளிக்காமல் முடிக்கலாம்.')
@@ -747,7 +945,7 @@ window.InfinityReview = (() => {
       confirmation.setAttribute('aria-describedby', message.id);
       const keepGoing = button(state.mode === 'exam' ? T('Continue Test', 'தேர்வைத் தொடர்க') :
         T('Continue Practice', 'பயிற்சியைத் தொடர்க'), () => confirmation.close());
-      keepGoing.autofocus = true;
+      keepGoing.autofocus = Boolean(unanswered);
       const submit = button(!answered ? T('End without answering', 'விடையளிக்காமல் முடிக்க') :
         state.mode === 'exam' ? T('Submit Test', 'தேர்வைச் சமர்ப்பிக்க') :
           T('Submit Practice', 'பயிற்சியைச் சமர்ப்பிக்க'), () => {
@@ -757,12 +955,14 @@ window.InfinityReview = (() => {
         confirmation.close();
         setAndRefresh(key, state);
       });
-      submit.classList.add('practice-primary');
+      submit.autofocus = !unanswered;
+      const primary = unanswered ? keepGoing : submit;
+      primary.classList.add('practice-primary');
       const actions = el('div', '', 'infinity-actions');
-      actions.append(keepGoing, submit);
-      confirmation.replaceChildren(confirmation.firstElementChild, counts, message, actions);
+      actions.append(...(unanswered ? [keepGoing, submit] : [submit, keepGoing]));
+      confirmation.replaceChildren(confirmation.querySelector('h2'), emblem, context, counts, message, actions);
       confirmation.showModal();
-      keepGoing.focus();
+      primary.focus();
     }
   }
 
@@ -778,6 +978,29 @@ window.InfinityReview = (() => {
     });
   }
 
+  function scoreArcs(counts, total) {
+    const namespace = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(namespace, 'svg');
+    svg.setAttribute('viewBox', '0 0 120 120');
+    svg.setAttribute('aria-hidden', 'true');
+    svg.setAttribute('focusable', 'false');
+    let used = 0;
+    for (const [index, count] of counts.entries()) {
+      if (!count) continue;
+      const segment = document.createElementNS(namespace, 'circle');
+      segment.setAttribute('class', ['study-ring-correct', 'study-ring-incorrect', 'study-ring-unanswered'][index]);
+      const fraction = count * 100 / total;
+      const gap = count === total ? 0 : Math.min(.7, fraction / 3);
+      const attributes = {cx: 60, cy: 60, r: 52, pathLength: 100, fill: 'none',
+        'stroke-width': 8, 'stroke-dasharray': (fraction - gap) + ' ' + (100 - fraction + gap),
+        'stroke-dashoffset': -used, transform: 'rotate(-90 60 60)'};
+      for (const [name, value] of Object.entries(attributes)) segment.setAttribute(name, value);
+      svg.append(segment);
+      used += fraction;
+    }
+    return svg;
+  }
+
   function summary(state, byId, key, chapter, archived) {
     const {ids, selected} = state;
     const {answered, total, unanswered} = statusTotals(state);
@@ -789,9 +1012,8 @@ window.InfinityReview = (() => {
     const correct = results.filter(result => result.status === 'correct').length;
     const incorrect = answered - correct;
     const missed = results.filter(result => result.status !== 'correct').map(result => result.item);
-    const percent = (part, whole) => Math.round(100 * part / whole) + '%';
+    const percent = (part, whole) => Number((100 * part / whole).toFixed(1)) + '%';
     const score = correct + ' / ' + total;
-    const scoreText = T('Score ' + score, 'மதிப்பெண் ' + score);
     const statusLabels = {
       correct: T('Correct', 'சரி'),
       incorrect: T('Incorrect', 'தவறு'),
@@ -802,19 +1024,15 @@ window.InfinityReview = (() => {
 
     const dashboard = el('div', '', 'practice-dashboard');
     const ring = el('div', '', 'practice-score-ring');
-    ring.classList.toggle('is-empty', !answered);
-    ring.style.setProperty('--practice-score', percent(correct, total));
     const face = el('div', '', 'practice-score-face');
-    const caption = el('span', scoreText, 'practice-score-caption');
-    if (answered) face.append(el('strong', percent(correct, total)));
-    else face.append(el('strong', score));
-    if (!answered) {
-      caption.classList.add('visually-hidden');
-      caption.textContent += ' (' + percent(correct, total) + ')';
-      face.firstElementChild.setAttribute('aria-hidden', 'true');
-    }
-    face.append(caption);
-    ring.append(face);
+    const caption = el('span', T('Score ' + score, 'மதிப்பெண் ' + score), 'visually-hidden');
+    if (answered) {
+      const display = el('div', '', 'study-score-display');
+      display.setAttribute('aria-hidden', 'true');
+      display.append(el('strong', String(correct)), el('span', T('out of ' + total, total + ' இல்')));
+      face.append(display, caption);
+    } else face.append(el('strong', T('Not attempted', 'முயலவில்லை')));
+    ring.append(scoreArcs([correct, incorrect, unanswered], total), face);
     dashboard.append(ring, countsList([
       [statusLabels.correct, correct, 'practice-correct', '✓'],
       [statusLabels.incorrect, incorrect, 'practice-incorrect', '×'],
@@ -838,12 +1056,14 @@ window.InfinityReview = (() => {
 
     const actions = el('div', '', 'infinity-actions practice-result-actions');
     if (archived) {
-      actions.append(button(T('Back to current practice', 'தற்போதைய பயிற்சிக்குத் திரும்புக'), () => {
+      const back = button(T('Back to current practice', 'தற்போதைய பயிற்சிக்குத் திரும்புக'), () => {
         viewingPrevious = null;
         refresh();
-      }));
+      });
+      back.classList.add('practice-primary');
+      actions.append(back);
     } else {
-      if (missed.length) {
+      if (answered && missed.length) {
         const retry = button(T('Retry missed questions', 'தவறிய வினாக்களை மீண்டும் முயல்க'), () => {
           rememberResult(key, state);
           setAndRefresh(key, newSession(missed, state.mode));
@@ -864,13 +1084,16 @@ window.InfinityReview = (() => {
       reviewTitle.focus();
     });
     openReview.setAttribute('aria-controls', review.id);
-    if (!missed.length && !archived) openReview.classList.add('practice-primary');
     actions.append(openReview);
     if (!archived) {
-      actions.append(button(T('Start new practice', 'புதிய பயிற்சியைத் தொடங்குக'), () => {
+      const start = button(T('Start new practice', 'புதிய பயிற்சியைத் தொடங்குக'), () => {
         rememberResult(key, state);
         setAndRefresh(key, null);
-      }));
+      });
+      if (!answered || !missed.length) {
+        start.classList.add('practice-primary');
+        actions.prepend(start);
+      } else actions.append(start);
     }
     actions.append(link(T('Back to chapter', 'அத்தியாயத்திற்குத் திரும்புக'), 'chapter-' + chapter, 'link'));
     section.append(actions);
@@ -878,6 +1101,10 @@ window.InfinityReview = (() => {
     const topics = el('details', '', 'practice-topics');
     topics.append(el('summary', T('Topic-wise analysis', 'தலைப்புவாரிப் பகுப்பாய்வு')));
     whenOpened(topics, () => {
+      if (!answered) {
+        topics.append(el('p', T('No attempted questions to analyse.', 'பகுப்பாய்வு செய்ய முயன்ற வினாக்கள் இல்லை.')));
+        return;
+      }
       const progress = new Map();
       for (const {item, status} of results) {
         const id = item.concept ?? 'textbook';
@@ -936,7 +1163,10 @@ window.InfinityReview = (() => {
   function exceptions(items) {
     if (!items.length) return;
     const details = el('details');
-    details.append(el('summary', T('Textbook questions with a source discrepancy', 'மூலத்தில் முரண்பாடுள்ள பாடநூல் வினாக்கள்')));
+    details.className = 'study-source-notes';
+    details.append(el('summary', T(
+      items.length + ' textbook questions excluded due to source discrepancies',
+      'மூல முரண்பாட்டால் ' + items.length + ' பாடநூல் வினாக்கள் விலக்கப்பட்டுள்ளன')));
     const list = el('ul', '', 'infinity-review-list');
     for (const item of items) {
       const row = el('li');
@@ -944,7 +1174,7 @@ window.InfinityReview = (() => {
       list.append(row);
     }
     details.append(list);
-    root.append(panel('', details));
+    root.append(details);
   }
 
   function practice(chapter, targetConcept) {
@@ -953,9 +1183,14 @@ window.InfinityReview = (() => {
     const items = targetConcept ? all.items.filter(item => item.concept === targetConcept.id) : all.items;
     const byId = new Map(items.map(item => [item.id, item]));
     const heading = T('MCQ Practice', 'பலவுள் தெரிவுப் பயிற்சி');
-    root.append(crumbs(chapter, targetConcept ? {label: targetConcept.title[lang], hash: conceptHash(targetConcept.id)} : null),
-      el('h1', heading));
     const state = restore(key, byId);
+    const active = state && !state.finished && viewingPrevious !== key;
+    root.dataset.study = active ? 'fold' : state || viewingPrevious === key ? 'balance' : 'matrix';
+    const mode = active ? {label: T(state.mode === 'exam' ? 'Exam' : 'Learn',
+      state.mode === 'exam' ? 'தேர்வு' : 'கற்றல்')} : null;
+    root.append(crumbs(chapter, mode ?? (targetConcept ?
+      {label: targetConcept.title[lang], hash: conceptHash(targetConcept.id)} : null)), el('h1', heading));
+    if (active && targetConcept) root.append(link(targetConcept.title[lang], conceptHash(targetConcept.id), 'study-caption'));
     const previous = previousResults.get(key) ?? readSession(storageKey + ':previous:' + key, byId);
     if (viewingPrevious === key && previous?.finished) {
       summary(previous, byId, key, chapter, true);
@@ -963,15 +1198,19 @@ window.InfinityReview = (() => {
     }
     if (!state) {
       if (!targetConcept) root.append(el('p', title(chapter), 'concept-subtitle'));
+      const savedState = read(storageKey + ':' + key, 'null');
+      if (savedState !== 'null') root.append(el('p', T(
+        'The saved practice is unavailable. You can start a new session.',
+        'சேமித்த பயிற்சி கிடைக்கவில்லை. புதிய பயிற்சியைத் தொடங்கலாம்.'), 'study-caption'));
       settings(chapter, targetConcept, items, key);
       if (!targetConcept) exceptions(all.exceptions);
     } else if (state.finished) {
       summary(state, byId, key, chapter, false);
     } else {
-      practicePage(state, byId, key);
+      practicePage(state, byId, key, chapter);
     }
     if (previous?.finished) {
-      const history = el('div', '', 'infinity-actions');
+      const history = el('div', '', 'infinity-actions study-history');
       history.append(openPrevious(key));
       root.append(history);
     }

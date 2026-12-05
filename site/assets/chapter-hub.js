@@ -463,7 +463,7 @@
     }
   }
 
-  function mountStageJourney(container,stages,lang,initialConcept,onConcept,onQuestion=null,chapterQuestions=[],hasTopNext=false,statistics=null){
+  function mountStageJourney(container,stages,lang,initialConcept,onConcept,onQuestion=null,chapterQuestions=[],hasTopNext=false,statistics=null,routeKeys=null){
     const ta=lang==='ta',pick=value=>typeof value==='string'?value:(value?.[lang]||value?.en||'');
     const lessonMath=value=>displayMath({
       latex:ta&&value.latexTa?value.latexTa:value.latex,
@@ -475,8 +475,8 @@
     const nextLabel=ta?'அடுத்த கருத்து':'Next idea';
     const prevLabel=ta?'முந்தைய கருத்து':'Previous idea';
     const root=document.createElement('section');root.className='sp2-journey sp2-simple-journey';root.dataset.view='index';
-    root.innerHTML='<div class="sp2-index-view" data-index-view><nav class="sp2-nav" data-nav role="group" aria-label="'+
-      e(ta?'கருத்தைத் தேர்க':'Choose a concept')+'"></nav></div>'+
+    root.innerHTML='<div class="sp2-index-view" data-index-view><ol class="sp2-nav" data-nav role="list" aria-label="'+
+      e(ta?'கருத்தைத் தேர்க':'Choose a concept')+'"></ol></div>'+
       '<div class="sp2-detail-view" data-detail-view hidden>'+
       '<div class="sp2-detail-navigation"><button type="button" class="sp2-back-index" data-back-index>← '+e(back)+'</button>'+(hasTopNext?'<button type="button" class="sp2-top-next" data-top-next></button>':'')+'</div>'+
       '<div class="sp2-panel" data-panel></div>'+
@@ -490,13 +490,15 @@
     const nav=root.querySelector('[data-nav]'),panel=root.querySelector('[data-panel]');
     const indexView=root.querySelector('[data-index-view]'),detailView=root.querySelector('[data-detail-view]');
     let active=-1;
+    const updateTop = hasTopNext && window.TriggleOrigami.lessonNavigation(root,ta,()=>show(active-1,true));
     stages.forEach((stage,i)=>{
-      const button=document.createElement('button');button.type='button';button.className='sp2-nav-button';button.dataset.index=String(i);
+      const button=window.TriggleOrigami.conceptLink(routeKeys?.[i]??i,()=>show(i,true));button.dataset.index=String(i);
       button.innerHTML='<span class="sp2-nav-number">'+(i+1)+'</span><span class="sp2-nav-name">'+e(probability?pick(probabilityLessons[i].heading):pick(stage.title))+
-        '</span><span class="sp2-done-mark" aria-hidden="true"></span>';button.addEventListener('click',()=>show(i,true));nav.append(button);
+        '</span>';window.TriggleOrigami.appendConcept(nav,button);
     });
     function update(){
-      nav.querySelectorAll('button').forEach((button,i)=>{
+      if(updateTop)updateTop(active,stages.length);
+      nav.querySelectorAll('.sp2-nav-button').forEach((button,i)=>{
         button.classList.toggle('sp2-current',i===active);button.setAttribute('aria-current',i===active?'step':'false');
       });
       root.querySelector('[data-footer-prev]').disabled=active<=0;
@@ -508,7 +510,7 @@
     function showIndex(focus=false,notify=true){
       active=-1;root.dataset.view='index';indexView.hidden=false;detailView.hidden=true;update();
       if(notify)onConcept?.(null,true);
-      if(focus){nav.querySelector('button')?.focus({preventScroll:true});root.scrollIntoView({block:'start',behavior:'auto'});}
+      if(focus){nav.querySelector('.sp2-nav-button')?.focus({preventScroll:true});root.scrollIntoView({block:'start',behavior:'auto'});}
     }
     function show(i,focus=false,notify=true){
       if(i<0||i>=stages.length)return;active=i;root.dataset.view='lesson';indexView.hidden=true;detailView.hidden=false;
@@ -628,7 +630,7 @@
        (stage.visual&&!isG9Mensuration?'<div data-g10ch2-visual></div>':'')+
        '<div class="sp2-lesson-note" aria-label="'+e(ta?'கருத்து விளக்கம்':'Concept explanation')+'">'+
        '<p class="sp2-idea">'+typeset(pick(stage.idea))+'</p>'+
-       '<p class="sp2-example">'+typeset(pick(stage.example))+'</p>'+
+       (stage.example?'<h5 class="study-example-heading">'+e(ta?'கருத்தைப் பயன்படுத்துக':'Apply the idea')+'</h5><p class="sp2-example">'+typeset(pick(stage.example))+'</p>':'')+
        (stage.exampleMath?'<div class="sp2-example-math">'+lessonMath(stage.exampleMath)+'</div>':'')+
        '<small class="sp2-stage-reference">'+e(ta?'பாடநூல் பகுதி ':'Textbook section ')+e(stage.section||'')+(sourcePages?' · '+e(sourcePages):'')+'</small></div>'+
        deepDiveHtml+
@@ -701,6 +703,7 @@
           whyButton.setAttribute('aria-expanded',String(!response.hidden));
         };
       }
+      window.TriggleOrigami.legacyWorkspaces(panel,ta);
       window.TriggleNotation?.prepare?.(panel);
       update();
       if(focus){root.scrollIntoView({block:'start',behavior:'auto'});panel.querySelector('.sp2-concept-heading')?.focus({preventScroll:true});}
@@ -743,6 +746,10 @@
     root.classList.add('chapter-hub');
     root.dataset.grade=String(grade);
     root.dataset.hubSection=section||'overview';
+    if (grade===9||grade===10) {
+      if (!section||section==='concepts'||section==='quizzes') root.dataset.study=section||'chapter';
+      else delete root.dataset.study;
+    } else delete root.dataset.study;
     const mk=(label,fn,cls)=>{
       const b=document.createElement('button');b.type='button';b.className=cls;
       b.textContent=label;b.addEventListener('click',fn);return b;
@@ -761,14 +768,14 @@
     // Activities and quizzes open straight into the first question.
     // Keep the heading available to assistive tech without a redundant
     // multi-line visible introduction above the actual learning activity.
-    if(section==='activities'||section==='quizzes'||section==='concepts')heading.classList.add('hub-heading-a11y');
+    if(section==='activities'||section==='quizzes'||(section==='concepts'&&!root.dataset.study))heading.classList.add('hub-heading-a11y');
     // The Class switcher appears in the breadcrumb. Do not repeat Class
     // and the chapter name in multiple stacked headings on the hub.
     const chapterNumber=(lang==='ta'?'அத்தியாயம் ':'Chapter ')+chapter.number;
     heading.innerHTML='<p class="hub-eyebrow">'+e(chapterNumber+(section?' · '+text(chapter.title):''))+'</p>'+
       '<h2 id="chapterOverviewTitle">'+e(pageTitle)+'</h2>';
     const emblem=window.TriggleGlyph?.chapter(chapter.id);
-    if(emblem&&!section){
+    if(emblem&&(!section||section==='concepts'&&root.dataset.study)){
       heading.classList.add('ver-chapter-heading');
       heading.insertAdjacentHTML('afterbegin','<span class="ver-emblem">'+emblem+'</span>');
     }
@@ -829,14 +836,15 @@
         }else if(grade9Concepts||chapter.id==='g9-ch9'||chapter.id.startsWith('g10-')){
           let initialIndex=initialConcept;
           let onConcept=opts.onConcept;
+          let routeKeys;
           if(chapter.id==='g9-ch5'&&stages.length>1){
             // Keep the existing Distance Formula bookmark at concept=0.
-            const routeKeys=[1,2,0,3,4,5,6];
+            routeKeys=[1,2,0,3,4,5,6];
             initialIndex=routeKeys.indexOf(initialConcept);
             onConcept=(index,replace)=>opts.onConcept?.(routeKeys[index]??null,replace);
           }
           const stageQuestions=questions.filter(q=>!/^\s*Example\b/i.test(q.label?.en||''));
-          mountStageJourney(panel,stages,lang,initialIndex,onConcept,onQuestion,stageQuestions,true,statistics);
+          mountStageJourney(panel,stages,lang,initialIndex,onConcept,onQuestion,stageQuestions,true,statistics,routeKeys);
         }else{
           window.TriggleSetJourney?.mount(panel,chapter,lang,()=>onSection(null),initialConcept,opts.onConcept,{onQuestion,chapterQuestions:sets.exercises});
         }

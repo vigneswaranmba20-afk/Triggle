@@ -764,14 +764,29 @@ window.InfinityModels = (() => {
     cooling: {
       task: ['Compare initial temperatures above, at and below ambient. Advance t in minutes to watch the change.',
         'சுற்றுப்புற வெப்பநிலையைவிட அதிகம், சமம், குறைவான தொடக்க வெப்பநிலைகளை ஒப்பிடுக. நிமிடங்களில் t-ஐ முன்னேற்றி மாற்றத்தைக் காண்க.'],
-      params: [variable('t', 0, 4, 0.5, 1),param(['Initial temperature (°C)','தொடக்க வெப்பநிலை (°C)'],0,80,20,80)],
+      params: [param(['Time t (min)', 'நேரம் t (நிமி)'],0,4,.5,1),
+        param(['Initial temperature T₀ (°C)','தொடக்க வெப்பநிலை T₀ (°C)'],0,80,20,80)],
+      presets: [
+        ['Cooling', 'குளிர்தல்', 80],
+        ['Equilibrium', 'சமநிலை', 20],
+        ['Warming', 'வெப்பமடைதல்', 0]
+      ],
       model([t,initial=80]) {
         const temp = 20 + (initial-20) * Math.exp(-0.5 * t);
         const rate = -0.5 * (temp - 20);
         return {
           bounds: [0, 4, 0, 90],
-          verticalLabel: 'T',
-          horizontalLabel: 't',
+          verticalLabel: 'T (°C)',
+          horizontalLabel: 't (min)',
+          reference: {value: 20, label: 'Tₘ = 20°C'},
+          metrics: [
+            ['Current temperature', 'தற்போதைய வெப்பநிலை', temp, '°C'],
+            ['Rate of change', 'மாற்ற வீதம்', rate || 0, '°C/min', '°C/நிமி']
+          ],
+          observation: initial === 20 ?
+            ['The temperature stays at 20°C.', 'வெப்பநிலை 20°C ஆகவே உள்ளது.'] : initial > 20 ?
+            ['The temperature decreases towards 20°C.', 'வெப்பநிலை 20°C-ஐ நோக்கிக் குறைகிறது.'] :
+            ['The temperature increases towards 20°C.', 'வெப்பநிலை 20°C-ஐ நோக்கி அதிகரிக்கிறது.'],
           lines: [
             line([[0, 20], [4, 20]], 'secondary guide'),
             line(samples(s => 20 + (initial-20) * Math.exp(-0.5 * s), 0, 4))
@@ -829,10 +844,12 @@ window.InfinityModels = (() => {
       for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
       return node;
     };
-    const canvas = svg('svg', {class:'infinity-graph',viewBox:'0 0 340 344','aria-hidden':'true',focusable:'false'});
-    const inner = svg('svg', {x:26,y:22,width:292,height:292,viewBox:'0 0 292 292',overflow:'hidden'});
+    const height = model.reference ? 178 : 292;
+    const width = 292;
+    const canvas = svg('svg', {class:'infinity-graph',viewBox:'0 0 340 ' + (height + 52),'aria-hidden':'true',focusable:'false'});
+    const inner = svg('svg', {x:26,y:22,width,height,viewBox:'0 0 ' + width + ' ' + height,overflow:'hidden'});
     const [x0,x1,y0,y1] = model.bounds;
-    const xy = ([x,y]) => [(x-x0)/(x1-x0)*292,(y1-y)/(y1-y0)*292];
+    const xy = ([x,y]) => [(x-x0)/(x1-x0)*width,(y1-y)/(y1-y0)*height];
     const path = (points, kind, polygon = false) => svg(polygon ? 'polygon' : 'polyline', {
       class:kind, points:points.map(point => xy(point).join(',')).join(' '),
       ...(polygon ? {} : {fill:'none','stroke-width':2.3,'stroke-linejoin':'round'})
@@ -841,7 +858,7 @@ window.InfinityModels = (() => {
     const ticks = (first,last,step) => Array.from({length:Math.floor((last-first)/step)+1}, (_,i) => first+i*step);
     for (const x of model.xTicks ?? ticks(Math.ceil(x0/dx)*dx,x1,dx)) {
       inner.append(path([[x,y0],[x,y1]],x === 0 ? 'axis' : 'grid-line'));
-      const label = svg('text',{x:xy([x,0])[0]+26,y:331,'text-anchor':'middle'});
+      const label = svg('text',{x:xy([x,0])[0]+26,y:height+39,'text-anchor':'middle'});
       label.textContent=x;
       canvas.append(label);
     }
@@ -866,9 +883,16 @@ window.InfinityModels = (() => {
       inner.append(label);
     }
     canvas.prepend(inner);
+    if (model.reference) {
+      const reference = svg('text', {x:310, y:xy([0,model.reference.value])[1]+17, 'text-anchor':'end'});
+      reference.textContent = model.reference.label;
+      canvas.append(reference);
+    }
     const vertical = svg('text',{x:26,y:14});
     vertical.textContent=model.verticalLabel ?? 'y';
-    const horizontal = svg('text',{x:326,y:331});
+    const horizontal = model.reference
+      ? svg('text',{x:318,y:height+51,'text-anchor':'end'})
+      : svg('text',{x:326,y:height+39});
     horizontal.textContent=model.horizontalLabel ?? (model.table ? 'k' : 'x');
     canvas.append(vertical,horizontal);
     return canvas;
@@ -900,11 +924,15 @@ window.InfinityModels = (() => {
 
   function mount(container, id, {el,math,T,lang}) {
     const scene = scenes[id];
+    const workspace = el('div', '', 'study-workspace study-laboratory');
+    const bar = el('div', '', 'study-workspace-actions');
     const actions = el('div','','infinity-scene-controls');
-    const visual = el('div');
-    const reading = el('div');
-    reading.setAttribute('role','status');
-    reading.setAttribute('aria-atomic','true');
+    const visual = el('div', '', 'study-scene-visual');
+    const readings = el('dl', '', 'study-scene-metrics');
+    const reading = el('div', '', 'study-scene-reading');
+    const shortcuts = el('div', '', 'study-scene-presets');
+    const presetButtons = [];
+    const observation = el('p', '', 'study-scene-observation');
     const outputs = [];
     const inputs = scene.params.map(({label,min,max,step,initial}, i) => {
       const wrap = el('label','','infinity-parameter');
@@ -927,20 +955,46 @@ window.InfinityModels = (() => {
       inputs.forEach((input,i) => {input.value = scene.params[i].initial;});
       draw();
     };
-    actions.append(reset);
+    bar.append(reset);
+    for (const [en, ta, value] of scene.presets ?? []) {
+      const preset = el('button', T(en, ta), 'link');
+      preset.type = 'button';
+      preset.onclick = () => {
+        inputs[1].value = value;
+        draw();
+      };
+      presetButtons.push([preset, value]);
+      shortcuts.append(preset);
+    }
     function draw() {
       const values = inputs.map(input => input.valueAsNumber);
       valuesByScene.set(id,values);
       values.forEach((value,i) => {outputs[i].textContent=String(value);});
       const model = scene.model(values);
       visual.replaceChildren(...(model.bounds ? [graph(model)] : []), ...(model.secondGraph ? [graph(model.secondGraph)] : []));
+      if (model.metrics) {
+        readings.replaceChildren(...model.metrics.map(([en, ta, value, unit, tamilUnit = unit]) => {
+          const row = el('div');
+          row.append(el('dt', T(en, ta)), el('dd', value.toFixed(3) + ' ' + T(unit, tamilUnit)));
+          return row;
+        }));
+        observation.textContent = T(...model.observation);
+        for (const [preset, value] of presetButtons) preset.setAttribute('aria-pressed', String(values[1] === value));
+      }
       const blocks = (model.equations ?? []).map(tex => math(tex));
       if (model.state) blocks.unshift(el('p',T(...model.state)));
       if (model.table) blocks.push(table(model.table,el,model.rowHeaders));
       if (model.additionalTable) blocks.push(table(model.additionalTable,el));
       reading.replaceChildren(...blocks);
     }
-    container.append(el('p',scene.task[lang === 'ta' ? 1 : 0]),actions,visual,reading);
+    const study = el('div', '', 'study-scene-editor');
+    if (scene.presets) study.append(readings);
+    study.append(actions);
+    if (scene.presets) study.append(shortcuts, observation);
+    study.append(reading);
+    workspace.append(bar, el('p',T(...scene.task), 'study-scene-task'), visual, study);
+    container.append(workspace);
+    if (scene.presets) window.TriggleOrigami.expandWorkspace(workspace, T('Explore cooling', 'குளிர்தலை ஆராய்க'), lang === 'ta');
     draw();
   }
 

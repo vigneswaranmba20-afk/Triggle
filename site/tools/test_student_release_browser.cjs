@@ -65,8 +65,8 @@ async function verifyStatisticsDirectory(page,base,language) {
   await page.locator('[data-hub-section="concepts"]').click();
   await page.waitForURL(matches('section','concepts'));
   await ready(page);
-  await page.locator('[data-nav] button').first().waitFor();
-  assert.equal(await page.locator('[data-nav] button').count(),15);
+  await page.locator('[data-nav] .sp2-nav-button').first().waitFor();
+  assert.equal(await page.locator('[data-nav] .sp2-nav-button').count(),15);
   assert.equal(await page.evaluate(()=>typeof window.TriggleG10Ch8Labs?.mount),'function');
   assert.equal(await page.locator('html').getAttribute('lang'),language);
 }
