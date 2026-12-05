@@ -12,3 +12,9 @@
 - Compared chapter cards and concept destinations with the baseline for all 29 chapters in both languages. All 58 chapter/language comparisons preserved card counts, concept titles, teaching order and stable destinations.
 - Retested the active practice toolbar at 320px with 200% text in both languages. Document width remained 320px. The scoped axe run reported no violations in the tested Grade 12 spatial, expanded, cooling, setup, active, finish and results states or the selected Grade 9 and 10 pages.
 - The repository Grade 9 concept typography suite passed both languages at 320, 360, 393 and 430px. The paper/theme checks passed at 320, 390 and 430px. Grade 10 Relations passed its ten-lesson browser checks in both languages at 320, 390 and 412px.
+
+## Release candidate follow-up
+
+- The first CI attempt identified stale chapter navigation assertions and a required source-derived project status snapshot. The navigation checks now verify the ordered links and the separate Previous and Next controls. The snapshot was regenerated from the same curriculum inputs with the updated entry-point hash.
+- Explicit presentation boundaries across the Grade 12 catalogue preserve 50 authored passages and 38 worked steps in each language. Source-parity checks confirmed exact content and intact mathematical delimiters at every mapped boundary.
+- In a 390px Chromium lab sample with 4× CPU slowdown and 75 ms simulated latency, the initial candidate’s median setup LCP was 3.912 s versus 3.852 s on the baseline. Vector lesson LCP was 4.116 s versus 4.148 s, layout shift was 0.156 versus 0.231, and the slider redraw proxy was 77.7 ms versus 82.8 ms. These are three-run lab medians from the initial candidate. The spatial layout-shift proxy and the LCP proxy remain above the field reference targets.

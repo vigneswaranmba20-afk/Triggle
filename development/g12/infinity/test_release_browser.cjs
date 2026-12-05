@@ -136,9 +136,13 @@ async function check(base, engine) {
       }, {items, learn, correct: language === 'en' ? 'Correct' : 'சரி'});
 
       let scenes = 0;
+      let passages = 0;
+      let workedSteps = 0;
       const checked = new Set();
       for (const entry of concepts) {
         await go(routeFor(entry));
+        passages += await page.locator('.study-passage').count();
+        workedSteps += await page.locator('.study-worked-steps > li').count();
         const revision = page.locator('.infinity-revision');
         assert.equal(await revision.count(), 1, entry.id);
         assert(!await revision.evaluate(detail => detail.open), entry.id);
@@ -189,6 +193,8 @@ async function check(base, engine) {
           checked.add(id);
         }
       }
+      assert.equal(passages, 50, language + ' authored lesson passages');
+      assert.equal(workedSteps, 38, language + ' authored worked steps');
       assert.equal(scenes, 34);
       assert.equal(data.items.length, 143);
       assert.equal(checked.size, 143);

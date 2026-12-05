@@ -58,8 +58,8 @@ const OUT=path.resolve('screenshots/g9-neon-qa');
               assert.equal(metrics.footerPosition,'static',label+' footer remains in document flow');
               assert.equal(metrics.errors,0,label+' no math render errors');
               if(chapter==='g9-ch1'&&lang==='ta'&&width===320){
-                const bounds=await hub.locator('.g9-set-journey .sp2-detail-navigation').evaluate(el=>{
-                  const left=el.querySelector('.sp2-back-index').getBoundingClientRect();
+                const bounds=await hub.locator('.g9-set-journey .study-lesson-navigation').evaluate(el=>{
+                  const left=el.querySelector('.study-top-previous').getBoundingClientRect();
                   const right=el.querySelector('.sp2-top-next').getBoundingClientRect();
                   return {gap:right.left-left.right,leftRight:left.right,rightLeft:right.left};
                 });
@@ -78,8 +78,8 @@ const OUT=path.resolve('screenshots/g9-neon-qa');
                   label+' Complements must not split midword or shrink the touch target: '+JSON.stringify(wordSafe));
               }
               if(chapter==='g9-ch1'&&lang==='ta'&&width===390){
-                const top=await hub.locator('.g9-set-journey .sp2-detail-navigation').evaluate(el=>{
-                  const left=el.querySelector('.sp2-back-index').getBoundingClientRect();
+                const top=await hub.locator('.g9-set-journey .study-lesson-navigation').evaluate(el=>{
+                  const left=el.querySelector('.study-top-previous').getBoundingClientRect();
                   const right=el.querySelector('.sp2-top-next').getBoundingClientRect();
                   const outer=el.getBoundingClientRect();
                   return {leftRight:left.right,leftY:left.y,leftBottom:left.bottom,

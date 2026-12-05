@@ -244,6 +244,139 @@ window.InfinityReview = (() => {
     }
   };
 
+  // Multi-case applications use the existing names and exact passage starts.
+  // Single applications can stay concise or expose their authored steps.
+  const applicationSections = {
+    'g12-ch1-determinant-area': [
+      [['Reversed orientation', 'தலைகீழ் திசையமைப்பு']],
+      [['Singular transformation', 'நேர்மாற்றில்லா உருமாற்றம்'], ['For «a=0»', '«a=0» எனில்']]
+    ],
+    'g12-ch2-complex-rotation': [
+      [['Multiply by i', 'i-ஆல் பெருக்குதல்'], null, [
+        [null, ['First rotation', 'முதல் சுழற்சி']],
+        [['Multiplying again', 'மீண்டும் பெருக்கினால்'], ['Second rotation', 'இரண்டாம் சுழற்சி']],
+        [['Both points', 'இரு புள்ளிகளும்'], ['Distance from the origin', 'ஆதியிலிருந்து தொலைவு']]
+      ]]
+    ],
+    'g12-ch3-vieta-transformations': [
+      [['Shift both roots', 'இரு மூலங்களையும் நகர்த்துதல்']],
+      [['Roots in arithmetic progression', 'கூட்டுத் தொடர் மூலங்கள்'], ['For «x^3', 'கூட்டுத் தொடர் மூலங்கள் கொண்ட']]
+    ],
+    'g12-ch3-higher-degree-equations': [
+      [['Pair the factors', 'காரணிகளை இணைத்தல்']],
+      [['Substitute for the square', 'வர்க்கத்திற்குப் பதிலீடு'], ['For «x^4', '«x^4']]
+    ],
+    'g12-ch4-principal-inverse-branches': [
+      [['Endpoint values', 'முனை மதிப்புகள்']],
+      [['Choose the principal value', 'முதன்மை மதிப்பைத் தேர்ந்தெடுத்தல்'], ['For «', '«\\sin^{-1}(\\sin']]
+    ],
+    'g12-ch4-inverse-trig-identities': [
+      [['Sum of two inverse tangents', 'இரு நேர்மாறு டேன்ஜென்ட்களின் கூடுதல்'], null, [
+        [null, ['Determine the interval', 'இடைவெளியைக் கண்டறிதல்']],
+        [['Its tangent is', 'அதன் டேன்ஜென்ட்'], ['Recover the angle', 'கோணத்தைக் கண்டறிதல்']]
+      ]]
+    ],
+    'g12-ch5-circle-tangent-normal': [
+      [['Tangent to a circle', 'வட்டத்தின் தொடுகோடு'], null, [
+        [null, ['Equation of the tangent', 'தொடுகோட்டின் சமன்பாடு']],
+        [['Its distance', 'ஆதியிலிருந்து அதன் தொலைவு'], ['Distance from the origin', 'ஆதியிலிருந்து தொலைவு']]
+      ]]
+    ],
+    'g12-ch5-ellipse-hyperbola-parameters': [
+      [['Parabolic reflector', 'பரவளைய ஆடி']],
+      [['Elliptical whispering gallery', 'நீள்வட்ட எதிரொலி அரங்கு'], ['an elliptical whispering gallery', 'நீள்வட்ட எதிரொலி அரங்கில்']],
+      [['Hyperbolic mirror and conic profiles', 'அதிபரவளைய ஆடியும் கூம்பு வளைவரைகளும்'], ['a hyperbolic mirror', 'அதிபரவளைய ஆடி']]
+    ],
+    'g12-ch6-vector-projection': [
+      [['Projection onto a vector', 'வெக்டர் மீதான வீழல்'], null, [
+        [null, ['Dot product and squared length', 'புள்ளிப் பெருக்கலும் நீளத்தின் வர்க்கமும்']],
+        [['The projection is', 'வீழல் «'], ['Projection', 'வீழல்']],
+        [['The leftover', 'மீதமுள்ள'], ['Perpendicular component', 'செங்குத்துக் கூறு']]
+      ]]
+    ],
+    'g12-ch6-lines-planes-and-reflection': [
+      [['Foot and reflection in a plane', 'தளத்தில் செங்குத்து அடியும் பிம்பமும்']],
+      [['Distance between parallel planes', 'இணைத் தளங்களுக்கு இடைப்பட்ட தொலைவு'], ['For parallel planes', '«2x-y+2z=3»']]
+    ],
+    'g12-ch7-secant-to-tangent': [
+      [['Rate of change of a circle’s area', 'வட்டப் பரப்பின் மாற்ற வீதம்'], null, [
+        [null, ['Area and rate formula', 'பரப்பும் வீதச் சூத்திரமும்']],
+        [['At radius', 'ஆரம் 4 செ.மீ.'], ['Use the given radius and rate', 'கொடுத்த ஆரத்தையும் வீதத்தையும் பயன்படுத்துதல்']]
+      ]]
+    ],
+    'g12-ch7-mean-value-theorem': [
+      [['Apply the mean value theorem', 'சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்துதல்'], null, [
+        [null, ['Slope of the chord', 'இணைப்புக் கோட்டின் சாய்வு']],
+        [['Solve «2c=5»', '«2c=5»'], ['Find and check c', 'c-ஐக் கண்டறிந்து சரிபார்த்தல்']]
+      ]]
+    ],
+    'g12-ch7-extrema-and-curve-sketching': [
+      [['Asymptotes and local extrema', 'தொலைத்தொடுகோடுகளும் உள்ளூர் உகமங்களும்'], null, [
+        [null, ['Vertical asymptote', 'செங்குத்துத் தொலைத்தொடுகோடு']],
+        [['As «x', '«x\\to\\pm\\infty»'], ['Oblique asymptote', 'சாய்வுத் தொலைத்தொடுகோடு']],
+        [['Solving «', '«f\'('], ['Local maximum and minimum', 'உள்ளூர்ப் பெருமமும் சிறுமமும்']]
+      ]],
+      [['Extrema on a closed interval', 'மூடிய இடைவெளியில் உகமங்கள்'], ['For constrained optimization', '«[0,3]»']]
+    ],
+    'g12-ch8-differentials-and-linearization': [
+      [['Linearization of the square', 'வர்க்கச் சார்பின் நேரியலாக்கம்']],
+      [['Change in a rectangle’s area', 'செவ்வகப் பரப்பின் மாற்றம்'], ['For a rectangle', '«A=xy»']]
+    ],
+    'g12-ch8-partial-derivative-slices': [
+      [['Partial derivatives along a path', 'பாதையில் பகுதி வகைக்கெழுக்கள்']],
+      [['Homogeneous function', 'சமபடித்தான சார்பு'], ['For «u=', '«u=']]
+    ],
+    'g12-ch9-rectangles-to-integral': [
+      [['Two rectangles for the square function', 'வர்க்கச் சார்புக்கு இரு செவ்வகங்கள்'], null, [
+        [null, ['Widths and left heights', 'அகலங்களும் இடது உயரங்களும்']],
+        [['The left sum', 'இடது கூடுதல்'], ['Left sum', 'இடது கூடுதல்']],
+        [['Right heights', 'வலது உயரங்கள்'], ['Right sum', 'வலது கூடுதல்']],
+        [['The exact integral', 'துல்லியத் தொகை'], ['Compare with the integral', 'தொகையுடன் ஒப்பிடுதல்']]
+      ]]
+    ],
+    'g12-ch9-signed-area-and-definite-integral': [
+      [['Signed integral and geometric area', 'குறியுடனான தொகையும் வடிவியல் பரப்பும்'], null, [
+        [null, ['Signed pieces', 'குறியுடனான பகுதிகள்']],
+        [['They cancel', 'தொகையில் அவை'], ['Evaluate the integral', 'தொகையைக் காணுதல்']],
+        [['Add their magnitudes', 'தனிமதிப்புகளைக் கூட்டினால்'], ['Find the geometric area', 'வடிவியல் பரப்பைக் காணுதல்']]
+      ]]
+    ],
+    'g12-ch9-improper-reduction-gamma-integrals': [
+      [['Sine reduction', 'சைன் குறைப்பு']],
+      [['Gamma recurrence', 'காமா மீள்வரு தொடர்பு'], ['From «', '«\\Gamma(1)=1»']],
+      [['Improper integrals', 'தகா தொகையீடுகள்'], ['Meanwhile «', '«\\int_1^\\infty']]
+    ],
+    'g12-ch9-area-between-curves-and-volume': [
+      [['Area by horizontal slices', 'கிடைத் துண்டுகளால் பரப்பு']],
+      [['Washer volume', 'துளை வில்லைக் கனஅளவு'], ['Rotating «', '«[0,1]»']]
+    ],
+    'g12-ch10-differential-equation-families': [
+      [['Fit the initial condition', 'தொடக்க நிபந்தனையை நிறைவு செய்தல்'], null, [
+        [null, ['Differentiate the family', 'சமன்பாட்டுக் குடும்பத்தை வகையிடுதல்']],
+        [['If «y(0)=3»', '«y(0)=3»'], ['Use the initial condition', 'தொடக்க நிபந்தனையைப் பயன்படுத்துதல்']],
+        [['Substitution verifies', 'பதிலீட்டால்'], ['Verify by substitution', 'பதிலீட்டால் சரிபார்த்தல்']]
+      ]]
+    ],
+    'g12-ch11-density-and-cumulative-probability': [
+      [['PDF to CDF', 'PDF-இலிருந்து CDF']],
+      [['CDF to PDF', 'CDF-இலிருந்து PDF'], ['CDF → PDF:', 'CDF → PDF:']]
+    ],
+    'g12-ch11-expectation-and-variance': [
+      [['Mean and spread', 'சராசரியும் பரவலும்'], null, [
+        [null, ['Expected values and variance', 'எதிர்பார்ப்பு மதிப்புகளும் பரவற்படியும்']],
+        [['Its standard deviation', 'திட்ட விலக்கம்'], ['Standard deviation', 'திட்ட விலக்கம்']]
+      ]]
+    ],
+    'g12-ch12-binary-operations-and-modular-arithmetic': [
+      [['Addition modulo 5', 'மட்டு 5 கூட்டல்']],
+      [['Multiplication modulo 5', 'மட்டு 5 பெருக்கல்'], ['Under multiplication', '«\\mathbb Z_5\\setminus']]
+    ],
+    'g12-ch12-truth-tables-and-equivalence': [
+      [['Conditional, contrapositive and converse', 'நிபந்தனை, நேர்மாறு, மறுதலை']],
+      [['Duality', 'இருமைக் கொள்கை'], ['Duality turns', 'இருமைக் கொள்கை']]
+    ]
+  };
+
   function splitPassages(source, starts) {
     const boundaries = [0, ...starts.map(start => source.indexOf(T(...start))), source.length];
     if (boundaries.some((boundary, index) => index && boundary <= boundaries[index - 1])) return null;
@@ -251,7 +384,7 @@ window.InfinityReview = (() => {
   }
 
   function lessonPassages(lesson, kind) {
-    const layout = lessonSections[lesson.id]?.[kind];
+    const layout = lessonSections[lesson.id]?.[kind] ?? (kind === 'application' ? applicationSections[lesson.id] : null);
     if (!layout) return [text(lesson[kind])];
     const passages = splitPassages(lesson[kind][lang], layout.slice(1).map(([, start]) => start));
     if (!passages) return [text(lesson[kind])];

@@ -11,7 +11,6 @@ window.InfinityModels = (() => {
   const line = (points, kind = 'primary') => ({points, kind});
   const region = (points, negative = false) => ({points, kind: negative ? 'negative-region' : 'region'});
   const param = (label, min, max, step, initial) => ({label, min, max, step, initial});
-  const variable = (symbol, min, max, step, initial) => param([symbol, symbol], min, max, step, initial);
   const between = (p, q) => [p, q];
   const valuesByScene = new Map();
 
@@ -35,7 +34,7 @@ window.InfinityModels = (() => {
     motion: {
       task:['Compare average speed over the next h seconds with instantaneous speed at t.',
         'அடுத்த h விநாடிகளின் சராசரி வேகத்தை t-இல் உள்ள கணநேர வேகத்துடன் ஒப்பிடுக.'],
-      params:[variable('t',0,3,.5,1),variable('h',0,2,.25,1)],
+      params:[param(['Time t (s)', 'நேரம் t (வி)'],0,3,.5,1),param(['Time interval h (s)', 'நேர இடைவெளி h (வி)'],0,2,.25,1)],
       model([t,h]) {
         const position = x=>x*x;
         const slope = 2*t+h;
@@ -56,7 +55,7 @@ window.InfinityModels = (() => {
     curveShape: {
       task:['Move through both stationary points and the inflection point. Predict the signs of the two derivatives.',
         'இரு நிலைப்புள்ளிகள் மற்றும் வளைவு மாறும் புள்ளி வழியாக நகர்ந்து, இரு வகைக்கெழுக்களின் குறிகளை ஊகிக்கவும்.'],
-      params:[variable('x',-2,2,.25,.5)],
+      params:[param(['Horizontal position x', 'கிடை நிலை x'],-2,2,.25,.5)],
       model([x]) {
         const f = t=>t*t*t-3*t, first=3*x*x-3, second=6*x;
         const relation = first===0 ? ['The tangent is horizontal. Compare slopes on each side.',
@@ -76,7 +75,7 @@ window.InfinityModels = (() => {
     horizontalSlices: {
       task:['Find the left and right boundaries by sliding the horizontal strip up to an intersection.',
         'கிடைத் துண்டை வெட்டுப்புள்ளி வரை நகர்த்தி இடது, வலது எல்லைகளைக் காண்க.'],
-      params:[variable('y',-2,2,.25,1)],
+      params:[param(['Slice height y', 'துண்டின் உயரம் y'],-2,2,.25,1)],
       model([y]) {
         const branch = samples(x=>Math.sqrt(x),0,4);
         const curve = branch.map(([x,v])=>[x,-v]);
@@ -95,7 +94,7 @@ window.InfinityModels = (() => {
     gammaRecurrence: {
       task:['Increase n and compare the two adjacent Gamma integrands. Predict the factor relating their total areas.',
         'n-ஐ அதிகரித்து அடுத்தடுத்த இரு காமா தொகையீட்டு உருக்களை ஒப்பிடுக. மொத்தப் பரப்புகளை இணைக்கும் காரணியை ஊகிக்கவும்.'],
-      params:[variable('n',1,6,1,3)],
+      params:[param(['Gamma argument n', 'காமா சார்பின் உள்ளீடு n'],1,6,1,3)],
       model([n]) {
         const g = samples(t=>t**(n-1)*Math.exp(-t),0,12);
         const next = samples(t=>t**n*Math.exp(-t),0,12);
@@ -176,7 +175,7 @@ window.InfinityModels = (() => {
     densityInterval: {
       task:['Move either endpoint. Compare the shaded area with the rise in cumulative probability.',
         'ஏதேனும் ஒரு முனையை நகர்த்துக. நிறமிட்ட பரப்பை திரள் நிகழ்தகவின் உயர்வுடன் ஒப்பிடுக.'],
-      params:[variable('a',0,2,.5,1),variable('b',2,4,.5,3)],
+      params:[param(['Left endpoint a', 'இடது முனை a'],0,2,.5,1),param(['Right endpoint b', 'வலது முனை b'],2,4,.5,3)],
       model([a,b]) {
         return {
           bounds:[-1,5,0,.6],verticalLabel:'f',
@@ -216,7 +215,7 @@ window.InfinityModels = (() => {
     cayley: {
       task:['Compare addition and multiplication modulo m. Look for a row and column that copy the headings.',
         'மட்டு m கூட்டலையும் பெருக்கலையும் ஒப்பிடுக. தலைப்புகளை அப்படியே தரும் நிரை, நிரலைக் காண்க.'],
-      params:[variable('m',2,6,1,5),
+      params:[param(['Modulus m', 'மட்டு m'],2,6,1,5),
         param(['Operation (0 add, 1 multiply)','செயலி (0 கூட்டல், 1 பெருக்கல்)'],0,1,1,0)],
       model([m,multiply]) {
         const values=Array.from({length:m},(_,i)=>i);
@@ -238,7 +237,7 @@ window.InfinityModels = (() => {
     booleanProduct: {
       task:['Predict the upper-left entry when you change p. A Boolean product uses AND within each pair and OR to combine pairs.',
         'p-ஐ மாற்றும்போது மேல் இடது உறுப்பு என்னவாகும் என ஊகிக்கவும். பூலியப் பெருக்கலில் ஒவ்வொரு சோடிக்கும் AND, சோடிகளை இணைக்க OR பயன்படுத்தப்படுகிறது.'],
-      params:[variable('p',0,1,1,0),variable('q',0,1,1,1),variable('r',0,1,1,1)],
+      params:[param(['Matrix entry p', 'அணி உறுப்பு p'],0,1,1,0),param(['Matrix entry q', 'அணி உறுப்பு q'],0,1,1,1),param(['Matrix entry r', 'அணி உறுப்பு r'],0,1,1,1)],
       model([p,q,r]) {
         return {
           equations:['A=\\begin{bmatrix}'+p+'&1\\\\0&'+q+'\\end{bmatrix},\\quad B=\\begin{bmatrix}1&0\\\\'+r+'&1\\end{bmatrix}',
@@ -292,7 +291,7 @@ window.InfinityModels = (() => {
     repeatedRoots: {
       task:['Predict which roots touch the axis. Then move the fixed double root onto one of the other roots.',
         'எந்த மூலங்கள் அச்சைத் தொடும் என ஊகிக்கவும். பின்னர் இரட்டை மூலத்தை மற்றொரு மூலத்துடன் ஒன்றாக்கவும்.'],
-      params:[variable('a',-2,2,.5,1),variable('b',-4,2,1,-1)],
+      params:[param(['Double root a', 'இரட்டை மூலம் a'],-2,2,.5,1),param(['Constant b in x² + b', 'x² + b இல் மாறிலி b'],-4,2,1,-1)],
       model([a,b]) {
         const roots = new Map([[a,2]]);
         if (b < 0) {
@@ -345,7 +344,7 @@ window.InfinityModels = (() => {
     meanValue: {
       task:['Predict when the chord is horizontal. Find the tangent with the same slope.',
         'வெட்டுக்கோடு எப்போது கிடைமட்டமாகும் என ஊகிக்கவும். அதே சாய்வுள்ள தொடுகோட்டைக் காண்க.'],
-      params:[variable('a',-3,-1,.5,-2),variable('b',0,3,.5,3)],
+      params:[param(['Left endpoint a', 'இடது முனை a'],-3,-1,.5,-2),param(['Right endpoint b', 'வலது முனை b'],0,3,.5,3)],
       model([a,b]) {
         const f = x=>x*x;
         const c = (a+b)/2;
@@ -424,7 +423,7 @@ window.InfinityModels = (() => {
     improperPower: {
       task: ['Grow the finite cutoff. Compare what happens when the exponent is below, equal to, or above one.',
         'முடிவுறும் மேல் எல்லையை அதிகரிக்கவும். அடுக்கு ஒன்றைவிடக் குறைவு, சமம், அதிகம் ஆகிய நிலைகளை ஒப்பிடுக.'],
-      params: [variable('p',.5,2,.25,1),param(['Cutoff B','மேல் எல்லை B'],2,12,1,5)],
+      params: [param(['Exponent p', 'அடுக்கு p'],.5,2,.25,1),param(['Cutoff B','மேல் எல்லை B'],2,12,1,5)],
       model([p,b]) {
         const graph = samples(x=>x**(-p),1,12);
         const shaded = samples(x=>x**(-p),1,b);
@@ -444,7 +443,7 @@ window.InfinityModels = (() => {
     determinant: {
       task: ['Change the horizontal factor and predict which way the unit square faces. Watch what happens at zero.',
         'கிடைமட்டக் காரணியை மாற்றி, அலகுச் சதுரத்தின் திசையமைப்பை ஊகிக்கவும். பூச்சியத்தில் என்ன நடக்கிறது எனக் கவனிக்கவும்.'],
-      params: [variable('a', -2, 2, 0.5, 1)],
+      params: [param(['Horizontal factor a', 'கிடைமட்டக் காரணி a'], -2, 2, 0.5, 1)],
       model([a]) {
         const square = [[0, 0], [1, 0], [1, 1], [0, 1]];
         const shape = square.map(([x, y]) => [a*x + y/2, 2*y]);
@@ -462,7 +461,7 @@ window.InfinityModels = (() => {
     rotation: {
       task: ['Multiply the point 2 + i by successive powers of i. Predict its next quadrant.',
         '2 + i என்ற புள்ளியை i-ன் அடுத்தடுத்த அடுக்குகளால் பெருக்கவும். அது அடுத்து அமையும் காற்பகுதியை ஊகிக்கவும்.'],
-      params: [variable('k', 0, 4, 1, 0)],
+      params: [param(['Exponent k of i', 'i-ன் அடுக்கு k'], 0, 4, 1, 0)],
       model([k]) {
         const turns = [[2, 1], [-1, 2], [-2, -1], [1, -2]];
         const target = turns[k % 4];
@@ -479,7 +478,7 @@ window.InfinityModels = (() => {
     roots: {
       task: ['Set a negative, zero and positive k. Count where the graph meets the horizontal axis.',
         'k-க்கு குறை, பூச்சியம், மிகை மதிப்புகளை அமைக்கவும். வரைபடம் கிடை அச்சை எவ்விடங்களில் சந்திக்கிறது என எண்ணவும்.'],
-      params: [variable('k', -4, 4, 1, 0)],
+      params: [param(['Constant k in x² − k', 'x² − k இல் மாறிலி k'], -4, 4, 1, 0)],
       model([k]) {
         const points = k > 0 ? [[-Math.sqrt(k), 0], [Math.sqrt(k), 0]] : k === 0 ? [[0, 0]] : [];
         return {
@@ -496,7 +495,7 @@ window.InfinityModels = (() => {
     inverse: {
       task: ['Move x to either endpoint. Read the point on arcsine and its reflection on the restricted sine curve. Both axes use radians for angles.',
         'x-ஐ இரு முனைகளுக்கும் நகர்த்தவும். நேர்மாறு சைன் வளைவரையிலுள்ள புள்ளியையும் கட்டுப்படுத்திய சைன் வளைவரையில் அதன் எதிரொளிப்பையும் காண்க. கோண அலகு ரேடியன்.'],
-      params: [variable('x', -1, 1, 0.25, 0.5)],
+      params: [param(['Arcsine input x', 'நேர்மாறு சைன் உள்ளீடு x'], -1, 1, 0.25, 0.5)],
       model([x]) {
         const y = Math.asin(x);
         return {
@@ -512,7 +511,7 @@ window.InfinityModels = (() => {
     reciprocalTrig: {
       task: ['Move x across both valid branches of inverse secant (|x| ≥ 1). Watch the horizontal asymptote at π/2 and the forbidden gap (−1, 1).',
         'நேர்மாறு சீகண்டின் இரு செல்லுபடியாகும் கிளைகளிலும் (|x| ≥ 1) x-ஐ நகர்த்துக. π/2 கிடைத் தொலைத்தொடுகோட்டையும் விலக்கப்பட்ட இடைவெளி (−1, 1)-ஐயும் கவனிக்கவும்.'],
-      params: [variable('x', -4, 4, 0.5, 2)],
+      params: [param(['Inverse secant input x', 'நேர்மாறு சீகண்ட் உள்ளீடு x'], -4, 4, 0.5, 2)],
       model([x]) {
         const valid = Math.abs(x) >= 1;
         const y = valid ? Math.acos(1 / x) : null;
@@ -540,7 +539,7 @@ window.InfinityModels = (() => {
     parabola: {
       task: ['Move the chosen point up and down. Compare its distances to the focus and the directrix.',
         'தேர்ந்தெடுத்த புள்ளியை மேலும் கீழும் நகர்த்தவும். குவியத்திற்கும் இயக்குவரைக்கும் உள்ள தொலைவுகளை ஒப்பிடுக.'],
-      params: [variable('y', -3, 3, 0.5, 2)],
+      params: [param(['Vertical coordinate y', 'செங்குத்து ஆயத்தொலை y'], -3, 3, 0.5, 2)],
       model([y]) {
         const x = y*y/4;
         const point = [x, y];
@@ -560,7 +559,7 @@ window.InfinityModels = (() => {
     conicEccentricity: {
       task: ['Change eccentricity e across 1 with focus at the origin and directrix x = −2. Watch the curve switch from ellipse to parabola to hyperbola.',
         'குவியம் ஆதியிலும் இயக்குவரை x = −2-லும் இருக்க மையத்தொலைத் தகவு e-ஐ 1-ஐக் கடந்து மாற்றுக. வளைவரை நீள்வட்டம் → பரவளையம் → அதிபரவளையம் என மாறுவதைக் காண்க.'],
-      params: [variable('e', 0.5, 1.5, 0.25, 0.75)],
+      params: [param(['Eccentricity e', 'மையத்தொலைத் தகவு e'], 0.5, 1.5, 0.25, 0.75)],
       model([e]) {
         // Focus at (0,0), directrix x = -2: sqrt(x^2+y^2) = e|x+2|, polar r = 2e / (1 - e cos θ)
         const lines = [line([[-2, -4], [-2, 4]], 'secondary guide')];
@@ -610,7 +609,7 @@ window.InfinityModels = (() => {
     projection: {
       task: ['Slide the vector tip through the vertical axis. Predict when its projection onto the horizontal axis reverses direction.',
         'வெக்டரின் முனையை செங்குத்து அச்சைக் கடக்குமாறு நகர்த்துக. கிடை அச்சின் மீதான வீழல் எப்போது திசை மாறுகிறது என ஊகிக்கவும்.'],
-      params: [variable('x', -3, 3, 1, 2)],
+      params: [param(['Vector tip coordinate x', 'வெக்டர் முனையின் x ஆயத்தொலை'], -3, 3, 1, 2)],
       model([x]) {
         return {
           bounds: [-4, 4, -4, 4],
@@ -623,7 +622,7 @@ window.InfinityModels = (() => {
     secant: {
       task: ['Move h toward zero from both sides. Compare the secant slope with the tangent slope at x = 1.',
         'h-ஐ இருபுறமிருந்தும் பூச்சியத்தை நோக்கி நகர்த்துக. வெட்டுக்கோட்டின் சாய்வை x = 1-இல் தொடுகோட்டின் சாய்வுடன் ஒப்பிடுக.'],
-      params: [variable('h', -1, 1, .25, 1)],
+      params: [param(['Secant step h', 'வெட்டுக்கோட்டின் இடைவெளி h'], -1, 1, .25, 1)],
       model([h]) {
         const slope = 2+h;
         return {
@@ -640,7 +639,7 @@ window.InfinityModels = (() => {
     asymptote: {
       task: ['Move x away from 1 and watch f(x) = x + 1/(x − 1) hug its oblique asymptote y = x while blowing up near the vertical asymptote x = 1.',
         'x-ஐ 1-இலிருந்து நகர்த்தி f(x) = x + 1/(x − 1) ஆனது சாய்வுத் தொலைத்தொடுகோடு y = x-ஐ நெருங்குவதையும் செங்குத்துத் தொலைத்தொடுகோடு x = 1-க்கு அருகில் முடிவிலியை நோக்கிச் செல்வதையும் காண்க.'],
-      params: [variable('x', -3, 5, 0.5, 2)],
+      params: [param(['Horizontal position x', 'கிடை நிலை x'], -3, 5, 0.5, 2)],
       model([x]) {
         const defined = x !== 1;
         const y = defined ? x + 1 / (x - 1) : null;
@@ -667,7 +666,7 @@ window.InfinityModels = (() => {
     tangentPlane: {
       task: ['Vary the step dx around a = 2 on f(x) = x². Compare the linear tangent prediction dy with the exact change Δy and the curvature error (dx)².',
         'f(x) = x²-க்கு a = 2-இல் dx மாற்றத்தை மாற்றுக. தொடுகோட்டின் நேரியல் கணிப்பு dy-ஐ துல்லிய மாற்றம் Δy மற்றும் வளைவுப் பிழை (dx)² உடன் ஒப்பிடுக.'],
-      params: [variable('dx', -1, 1, 0.25, 0.5)],
+      params: [param(['Change in x (dx)', 'x-இன் மாற்றம் (dx)'], -1, 1, 0.25, 0.5)],
       model([dx]) {
         const x = 2 + dx;
         const exact = x * x;
@@ -696,7 +695,7 @@ window.InfinityModels = (() => {
     slice: {
       task: ['Hold y fixed and move between x-slices of z = xy. Compare the sign of each slice’s slope.',
         'y-ஐ மாறிலியாக வைத்து z = xy-ன் வெட்டுத் தளங்களைப் பார்க்கவும். ஒவ்வொரு வெட்டின் சாய்வுக் குறியையும் ஒப்பிடுக.'],
-      params: [variable('y', -2, 2, 1, 1)],
+      params: [param(['Fixed slice coordinate y', 'வெட்டுத் தளத்தின் மாறிலி y'], -2, 2, 1, 1)],
       model([y]) {
         return {
           bounds: [-2, 2, -4, 4],
@@ -710,7 +709,7 @@ window.InfinityModels = (() => {
     signedArea: {
       task: ['Move the right endpoint past zero. Count the negative and positive pieces separately.',
         'வலது முனையைப் பூச்சியத்தைக் கடக்குமாறு நகர்த்துக. கீழ்ப்புற, மேற்புறப் பகுதிகளைத் தனித்தனியே கணக்கிடுக.'],
-      params: [variable('b', -1, 2, .25, 1)],
+      params: [param(['Right endpoint b', 'வலது முனை b'], -1, 2, .25, 1)],
       model([b]) {
         const polygons = [];
         const below = Math.min(b,0);
@@ -730,7 +729,7 @@ window.InfinityModels = (() => {
     riemann: {
       task: ['Increase the number of equal strips. Watch where the left-endpoint rectangles leave gaps beneath the curve.',
         'சம அகலத் துண்டுகளின் எண்ணிக்கையை அதிகரிக்கவும். இடது முனைச் செவ்வகங்கள் வளைவரைக்குக் கீழே விட்டுச் செல்லும் இடைவெளிகளைக் கவனிக்கவும்.'],
-      params: [variable('n', 1, 12, 1, 4)],
+      params: [param(['Number of strips n', 'துண்டுகளின் எண்ணிக்கை n'], 1, 12, 1, 4)],
       model([n]) {
         const polygons = Array.from({length:n}, (_, i) => {
           const left = i/n, right = (i+1)/n, height = left*left;
@@ -750,7 +749,7 @@ window.InfinityModels = (() => {
     ode: {
       task: ['Change the initial value. All curves have the same slope at each fixed x. Which one passes through x = 0 at height C?',
         'தொடக்க மதிப்பை மாற்றுக. ஒவ்வொரு x மதிப்பிலும் வளைவரைகளின் சாய்வு ஒன்றே. x = 0-இல் C உயரத்தைக் கடப்பது எது?'],
-      params: [variable('C', -2, 2, 1, 1)],
+      params: [param(['Initial value C', 'தொடக்க மதிப்பு C'], -2, 2, 1, 1)],
       model([c]) {
         return {
           bounds: [-2,2,-3,6],
@@ -804,7 +803,7 @@ window.InfinityModels = (() => {
     binomial: {
       task: ['Change the success probability p. Compare exact theoretical probabilities P(X = k) with seeded observed relative frequencies from 100 simulated experiments.',
         'வெற்றிக்கான நிகழ்தகவு p-ஐ மாற்றுக. துல்லிய கோட்பாட்டு நிகழ்தகவு P(X = k)-ஐ 100 உருவகப்படுத்திய சோதனைகளின் உற்றுநோக்கிய ஒப்பு நிகழ்வெண்ணுடன் ஒப்பிடுக.'],
-      params: [variable('p', 0, 1, .25, .5)],
+      params: [param(['Success probability p', 'வெற்றி நிகழ்தகவு p'], 0, 1, .25, .5)],
       model([p]) {
         const probabilities = [1,3,3,1].map((choose,k) => choose * p**k * (1-p)**(3-k));
         const obsCounts = seededBinomialCounts(p, 100);
@@ -825,7 +824,7 @@ window.InfinityModels = (() => {
     logic: {
       task: ['Try all four truth assignments. Find the only assignment making the conditional false.',
         'நான்கு மெய்மை ஒதுக்கீடுகளையும் முயல்க. நிபந்தனைக் கூற்றைப் பொய்யாக்கும் ஒரே ஒதுக்கீட்டைக் கண்டறிக.'],
-      params: [variable('p (0 / 1)', 0, 1, 1, 1), variable('q (0 / 1)', 0, 1, 1, 0)],
+      params: [param(['Truth value p (0 / 1)', 'p-ன் மெய்மை மதிப்பு (0 / 1)'], 0, 1, 1, 1), param(['Truth value q (0 / 1)', 'q-ன் மெய்மை மதிப்பு (0 / 1)'], 0, 1, 1, 0)],
       model([p,q]) {
         return {
           table: [['p','q','p → q','¬p ∨ q','p ↔ q'], [p,q,Number(!p || q),Number(!p || q),Number(p === q)]],

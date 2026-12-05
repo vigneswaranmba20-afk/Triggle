@@ -11,6 +11,10 @@ const palette = {
   accent: 'rgb(110, 41, 51)', correct: 'rgb(22, 99, 83)', incorrect: 'rgb(180, 35, 24)',
   gold: 'rgb(183, 146, 83)', page: 'rgb(247, 246, 242)', paper: 'rgb(255, 255, 255)'
 };
+const studyPalette = {
+  primary: 'rgb(48, 62, 50)', secondary: 'rgb(92, 106, 93)', jadeCaption: 'rgb(82, 98, 79)', accent: 'rgb(55, 78, 60)',
+  correct: 'rgb(47, 99, 60)', incorrect: 'rgb(167, 70, 60)', paper: 'rgb(250, 249, 244)'
+};
 const viewports = [[320, 844], [360, 844], [390, 844], [412, 844], [430, 844], [768, 1024], [1280, 900], [667, 375]];
 const screenshots = [
   ['home-en', '', 'en'],
@@ -21,7 +25,7 @@ const screenshots = [
   ['quiz-ta', '?class=9&chapter=g9-ch1&section=quizzes', 'ta']
 ];
 
-function scan({ palette }) {
+function scan({ palette, studyPalette }) {
   const roles = [
     ['correct', '.math-answer, .final-answer-step .structured-equation, .final-answer-value'],
     ['primary', '#questionText, #questionTitle, .question-text, .step-equation, .structured-equation, .sp2-concept-heading, .sp2-nav-title, .hub-quiz-question h4, .hub-question-title, .discover-chapter strong, .chapter-hub h2, .discover-class-header h1'],
@@ -60,6 +64,7 @@ function scan({ palette }) {
     return result;
   }
   const allowed = new Set(Object.values(palette).filter(color => color !== palette.gold));
+  const studyAllowed = new Set(Object.values(studyPalette));
   // Algebra highlights min/max/sum separately and traces a matrix operand.
   // Probability marks favourable outcomes alongside their diagrams.
   const domainText = '.g10ch3-fg-row.is-result, .g10ch3-mat-static, .g10ch8-favourable';
@@ -88,14 +93,17 @@ function scan({ palette }) {
     const data = { color: css.color, background: bg.map(v => Math.round(v)).join(','), ratio: +ratio.toFixed(2), sample: node.textContent.trim().slice(0, 72) };
     const minimum = large ? 3 : 4.5;
     if (ratio < minimum) report('contrast', key, data);
-    if (!allowed.has(css.color) && !el.closest(domainText)) report('palette', key, data);
+    const isStudy = Boolean(el.closest('[data-study]'));
+    if (!allowed.has(css.color) && !(isStudy && studyAllowed.has(css.color)) && !el.closest(domainText)) report('palette', key, data);
     if (target) {
       const [role, match] = target;
       const roleKey = role + ':' + selector(match);
       if (!measured.has(roleKey)) measured.set(roleKey, new Set());
       measured.get(roleKey).add(css.color);
       reading.set(role, Math.min(reading.get(role) ?? Infinity, ratio));
-      if (css.color !== palette[role]) report('role', roleKey, data);
+      const studyRole = css.color === studyPalette[role] ||
+        role === 'secondary' && bg.join(',') === '220,230,214' && css.color === studyPalette.jadeCaption;
+      if (css.color !== palette[role] && !(isStudy && studyRole)) report('role', roleKey, data);
     }
   }
   const answerControls = '.hub-quiz-answers button, .sp2-answers button, .triggle-mcq-btn, .probability-answers button, .g9a-answer-options button, .why-step-transfer-choice, #quizAnswers button';
@@ -192,10 +200,11 @@ async function checkFeedback(page, add, lang) {
       const active = await options.evaluateAll(elements => elements.map(el => ({
         state: el.dataset.answerState, color: getComputedStyle(el).color, selected: el.getAttribute('aria-pressed') === 'true'
       })).filter(el => el.state || el.selected));
-      if (actual.color !== palette[state] || actual.state !== state || !actual.announced || !caption.trim() || (actual.icon === 'none' && !/^[✓✕✗]/.test(caption.trim()))) {
+      const expectedColor = name === 'chapter quiz' ? studyPalette[state] : palette[state];
+      if (actual.color !== expectedColor || actual.state !== state || !actual.announced || !caption.trim() || (actual.icon === 'none' && !/^[✓✕✗]/.test(caption.trim()))) {
         add({ kind: 'feedback', key: name + ' ' + state + ' message', color: actual.color, sample: caption }, route, lang);
       }
-      if (active.length !== 1 || active[0].color !== palette[state] || active[0].state !== state || !active[0].selected) {
+      if (active.length !== 1 || active[0].color !== expectedColor || active[0].state !== state || !active[0].selected) {
         add({ kind: 'feedback', key: name + ' ' + state + ' option', color: active[0]?.color }, route, lang);
       }
     }
@@ -239,7 +248,7 @@ async function checkPlayground(browser, base, add) {
       for (const tab of await page.getByRole('tab').all()) {
         await tab.click();
         await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
-        const view = await page.evaluate(scan, { palette });
+        const view = await page.evaluate(scan, { palette, studyPalette });
         const route = url + '#' + await tab.getAttribute('id');
         for (const issue of view.failures) add({ ...issue, key: 'Basics ' + issue.key }, route, lang);
       }
@@ -321,7 +330,7 @@ async function main() {
       await page.locator(lang === 'en' ? '#langEn' : '#langTa').click();
       const inspect = async (route, width) => {
         await navigate(page, route);
-        const summary = await page.evaluate(scan, { palette });
+        const summary = await page.evaluate(scan, { palette, studyPalette });
         totals.routes[lang]++;
         if (summary.overflow > 1) totals.overflow.push({ route, lang, width, pixels: summary.overflow });
         totals.mathViews += Number(summary.math > 0);

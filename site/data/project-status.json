@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "vigneswaranmba20-afk/Triggle",
-  "sourceCommit": "a96aae45717ef9ef3a18860c5041339389b43f53",
-  "updatedAt": "2026-12-05T00:23:48+05:30",
+  "sourceCommit": "01c292fc9b955fa4de4117a9aa4691755d1f0762",
+  "updatedAt": "2026-12-05T11:00:10Z",
   "inputHashes": {
     "docs/aegis/CURRICULUM_COMPLETION_LEDGER.json": "cb1807c4523884da77297a22e8669c297c9b2889e09a2895f7f33ba5240eed59",
     "docs/curriculum/audit-2026-11-10.json": "5103e989721ce2b66e5fff4360cb3ca953acee0ca9f7b0aaef52cad5e27b1fa5",
@@ -229,7 +229,7 @@
     "site/data/why-step-g9-ex3-2.js": "39cfd6e5f1706c837dcbf3db2b29ae591f4d1af74478ec4e67c1d8cc411d4060",
     "site/data/why-step-g9-frontier.js": "d598f9622e04022df11638a56ece19ad5136657d26f6f341356ddd7092ce6ce8",
     "site/data/why-step-g9.js": "7f16a53a2cca337a51795b5a1081bad57936cdd6f3fa256a4031fba5b9e47b49",
-    "site/index.html": "5171bc5471e362215283d1e2a104fa99d5bac37bcdf264ff1e34d3cabe836b84",
+    "site/index.html": "e7a948916932d229e809a60e80f7d2ec8dbc4197569db3832c6bd279b08532d3",
     "site/tools/test_g9_geometry_completion.cjs": "78ecce98f7563f86369bfd1d1980e7b52a9d78e5c308bf7ed4f4a8a9bc758893",
     "site/tools/test_grade10_ch1_complete.cjs": "9026856132e6ec58a013b4ced02d0c4b1106375ec8f1484f3a9775b697a70028"
   },

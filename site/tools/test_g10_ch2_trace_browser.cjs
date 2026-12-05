@@ -249,10 +249,11 @@ async function main(){
     assert.equal(await nav.count(),15,'15 textbook-ordered concepts '+language);
     assert.equal(await page.locator('.sp2-index-view').isVisible(),true,'Index-first default');
     assert.equal(await page.locator('.sp2-detail-view').isVisible(),false,'No lesson rendered before tapping');
-    assert.equal(await page.locator('.hub-header').evaluate(el=>el.classList.contains('hub-heading-a11y')),true,'No redundant heading');
+    assert(await page.locator('.hub-header').isVisible(),'Index retains its chapter and destination context');
     assert.equal(await page.locator('[data-adaptive-dock]:visible').count(),0,'No navigation clutter on index');
     await nav.first().click();
     assert.equal(await page.locator('.sp2-detail-view').isVisible(),true);
+    assert.equal(await page.locator('.hub-header').isVisible(),false,'The selected lesson shows its own heading');
     assert.equal(await page.locator('[data-g10ch2-visual] input[type=range]').count(),1);
     assert.equal(await page.locator('[data-math-error]').count(),0,'KaTeX does not silently fail');
     const group=page.locator('[data-g10ch2-visual] input[type=range]');

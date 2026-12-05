@@ -469,7 +469,7 @@ def check(url, screenshots, axe=None):
         start()
         assert_bank([item for item in bank if item["chapter"] == 1 and "-source-" in item["correct"]])
         page.evaluate("""() => {
-            const next = document.querySelector('.practice-navigation button:last-child');
+            const next = document.querySelector('.practice-navigation > button:last-child');
             while (!document.querySelector('.practice-hint') && !next.disabled) next.click();
         }""")
         question = rows().filter(has=page.locator(".practice-hint")).first
@@ -482,7 +482,7 @@ def check(url, screenshots, axe=None):
         go("practice/12")
         start()
         page.evaluate("""() => {
-            const next = document.querySelector('.practice-navigation button:last-child');
+            const next = document.querySelector('.practice-navigation > button:last-child');
             while (!document.querySelector('.option-content .prose') && !next.disabled) next.click();
         }""")
         prose_question = rows().filter(has=page.locator(".option-content .prose")).first

@@ -40,11 +40,11 @@
     navigation.setAttribute('aria-label', ta ? 'கருத்து வழிசெலுத்தல்' : 'Concept navigation');
     const back = document.createElement('button');
     back.type = 'button';
-    back.className = 'sp2-top-next';
+    back.className = 'study-top-previous';
     back.textContent = ta ? '← முந்தைய கருத்து' : '← Previous concept';
     back.onclick = previous;
     navigation.append(back, next);
-    controls.after(navigation);
+    controls.append(navigation);
     return (index, total) => {
       back.disabled = index <= 0;
       position.textContent = index < 0 ? '' : (index + 1) + ' / ' + total;
