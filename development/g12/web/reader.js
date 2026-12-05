@@ -90,11 +90,36 @@ function queueFormulaLayout(){
     }
   });
 }
-window.addEventListener('resize',queueFormulaLayout);
-new ResizeObserver(queueFormulaLayout).observe(root);
+// Observe a fixed, size-contained viewport probe, never the reader subtree.
+// Formula padding, opening details and replacing a practice question cannot
+// resize this probe. The observer only queues a later frame; it does not
+// mutate the observed box. This also catches WebKit viewport changes that
+// settle after the window resize event.
+const formulaWidthProbe=document.createElement('div');
+formulaWidthProbe.setAttribute('aria-hidden','true');
+formulaWidthProbe.style.cssText='position:fixed;inset:0 0 auto;height:0;contain:strict;visibility:hidden;pointer-events:none;overflow:hidden';
+document.body.append(formulaWidthProbe);
+let formulaViewportWidth=-1;
+if(typeof ResizeObserver==='function'){
+  const viewportObserver=new ResizeObserver(entries=>{
+    const width=entries[0].contentRect.width;
+    if(width===formulaViewportWidth)return;
+    formulaViewportWidth=width;
+    queueFormulaLayout();
+  });
+  viewportObserver.observe(formulaWidthProbe);
+}
+window.addEventListener('resize',queueFormulaLayout,{passive:true});
+window.visualViewport?.addEventListener('resize',queueFormulaLayout,{passive:true});
+window.addEventListener('pageshow',queueFormulaLayout);
 document.fonts.ready.then(queueFormulaLayout);
 document.fonts.addEventListener('loadingdone',queueFormulaLayout);
 root.addEventListener('toggle',queueFormulaLayout,true);
+// Text scaling through document styles can change metrics without a resize.
+// Observe only these external settings, never the measured formula subtree.
+new MutationObserver(queueFormulaLayout).observe(document.documentElement,{
+  attributes:true,attributeFilter:['style','class','lang']
+});
 
 // Only concept rules use these presentation-only line breaks. Exercise math remains unchanged.
 // Preserve the original mathematical statements and keep independent identities on separate lines.
@@ -714,7 +739,9 @@ function complexLabs(index){
 
   const s=ComplexLabs.scenes[index];
   root.append(conceptHeading(2,'complex-lab-'+index,s.title[lang],s.subtitle[lang]));
-  window.PrismLessons?.mount(root,'complex-lab-'+index,lang);
+  const route='complex-lab-'+index;
+  const guided=index===0||index===1;
+  window.PrismLessons?.mount(root,route,lang);
 
   const brief=el('section','','card concept-brief');
   const briefGrid=el('div','','concept-brief-grid');
@@ -724,13 +751,23 @@ function complexLabs(index){
   col2.append(el('span',T('Why it works','ஏன் செயல்படுகிறது?'),'micro-label'),el('p',s.why[lang]));
   briefGrid.append(col1,col2);
   brief.append(conceptRule(s.rule),briefGrid);
-  root.append(brief);
+  if(!guided)root.append(brief);
 
-  /* 4. Interactive SVG + KaTeX exploration (zero dropdowns) */
+  /* 4. Guided exploration, before the formal rule on PRISM lesson routes. */
   const panel=el('section','','card lab');
-  panel.append(el('span',T('Interactive exploration','ஊடாடும் ஆய்வு'),'micro-label lab-prompt'));
+  if(guided){
+    panel.dataset.prismExplore=route;
+    panel.tabIndex=-1;
+    panel.setAttribute('aria-label',T('Try it yourself','நீங்களே முயல்க'));
+    panel.append(el('h2',T('Try it yourself','நீங்களே முயல்க')));
+    if(index===0)panel.append(el('p',T('Start at exponent 1. Move to 2, 3 and 4. Each step turns the arrow by 90°; after four turns it returns to 1.','அடுக்கு 1-ல் தொடங்குக. 2, 3, 4 என மாற்றுக. ஒவ்வொரு படியிலும் அம்பு 90° சுழலும்; நான்கு சுழற்சிகளுக்குப் பின் 1-க்குத் திரும்பும்.'),'nexus-guide'));
+  }else panel.append(el('span',T('Interactive exploration','ஊடாடும் ஆய்வு'),'micro-label lab-prompt'));
   s.mount(panel,lang,math);
   root.append(panel);
+  if(guided){
+    root.append(brief);
+    window.PrismLessons?.continueExploration?.(panel,route);
+  }
 
   /* 5. Common mistake to avoid */
   if(s.mistake){
@@ -794,6 +831,7 @@ function complexGlossaryView(){
 
 function render(keepOpen=false){
   window.PrismLessons?.dispose();
+  queueFormulaLayout(); // Coalesced after synchronous route/language rendering.
   const id=special();root.dataset.route=id;delete root.dataset.study;root.replaceChildren();document.documentElement.lang=lang;document.body.lang=lang;
   document.querySelector('.skip').textContent=T('Skip to content','உள்ளடக்கத்திற்குச் செல்க');
   document.querySelector('.brand').setAttribute('aria-label',T('Samacheer Maths, Class 12 chapters','Samacheer Maths, 12 ஆம் வகுப்பு அத்தியாயங்கள்'));

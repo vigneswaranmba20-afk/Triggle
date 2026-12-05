@@ -91,6 +91,51 @@ async function check(base, engine) {
       };
 
       await go('home');
+      // A real KaTeX block must gain and lose its accessible scroll region
+      // when the viewport changes, without observing content height.
+      await page.setViewportSize({width: 320, height: 640});
+      await page.evaluate(() => {
+        const formula = math('\\begin{bmatrix}123&456&789&123&456&789&123&456\\\\456&789&123&456&789&123&456&789\\end{bmatrix}');
+        formula.id = 'resize-formula-probe';
+        document.querySelector('main').append(formula);
+      });
+      const waitForFormulaWidth = async (wide, width) => {
+        // Wait for the actual reader width, not merely the emulated viewport
+        // setting. WebKit can apply mobile viewport changes asynchronously.
+        try {
+          await page.waitForFunction(({expected, viewport}) => {
+            const node = document.getElementById('resize-formula-probe');
+            const reader = document.querySelector('main');
+            return node && reader &&
+              (viewport === 320 ? reader.clientWidth < 350 : reader.clientWidth > 650) &&
+              (node.scrollWidth > node.clientWidth + 1) === expected &&
+              node.classList.contains('formula-scroll') === expected &&
+              (expected ? node.tabIndex === 0 && node.getAttribute('role') === 'region' &&
+                Boolean(node.getAttribute('aria-label')) : !node.hasAttribute('tabindex') && !node.hasAttribute('role'));
+          }, {expected: wide, viewport: width});
+        } catch (error) {
+          const state = await page.evaluate(() => {
+            const node = document.getElementById('resize-formula-probe');
+            return {
+              viewport: innerWidth, visual: visualViewport?.width,
+              reader: document.querySelector('main').clientWidth,
+              formula: node.clientWidth, scroll: node.scrollWidth,
+              katex: node.querySelector('.katex-html')?.getBoundingClientRect().width,
+              className: node.className, role: node.getAttribute('role'),
+              tabindex: node.getAttribute('tabindex')
+            };
+          });
+          throw Error('Equation resize at ' + width + 'px (' + language + '): ' + JSON.stringify(state), {cause: error});
+        }
+      };
+      await page.evaluate(() => document.fonts.ready);
+      await waitForFormulaWidth(true, 320);
+      await page.setViewportSize({width: 1000, height: 844});
+      await waitForFormulaWidth(false, 1000);
+      await page.setViewportSize({width: 320, height: 640});
+      await waitForFormulaWidth(true, 320);
+      await page.evaluate(() => document.getElementById('resize-formula-probe').remove());
+      await page.setViewportSize({width: 390, height: 844});
       const data = await page.evaluate(() => window.InfinityContent);
       assert(data, 'INFINITY content is unavailable at ' + base.href);
       const concepts = [...data.legacyConcepts, ...data.lessons];

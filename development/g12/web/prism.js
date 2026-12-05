@@ -20,6 +20,26 @@ window.PrismLessons = (() => {
     'complex-lab-0': {primary:'005', extra:['001','002','003']},
     'complex-lab-1': {primary:'004', extra:['001','002','003']}
   });
+  // Each video leads to the interaction that illustrates its mathematical idea.
+  const next = {
+    '001': {route:'complex-lab-0',en:'Try the powers of i: watch the arrow cycle through four quarter-turns.',ta:'i-ன் அடுக்குகளை முயல்க: நான்கு கால் சுழற்சிகளைக் கவனிக்கவும்.'},
+    '002': {route:'complex-lab-1',mode:'plot',en:'Move the real and imaginary coordinates to see where a complex number lies.',ta:'கலப்பெண் எங்கே அமைகிறது என்பதைக் காண மெய் மற்றும் கற்பனை ஆயங்களை மாற்றுக.'},
+    '003': {route:'complex-lab-1',mode:'plot',en:'Recreate a point on the Argand plane. Change x or y and watch the arrow move.',ta:'ஆர்கண்ட் தளத்தில் ஒரு புள்ளியைக் குறிக்கவும். x அல்லது y மாறும்போது அம்பு நகர்வதைக் காண்க.'},
+    '004': {route:'complex-lab-1',mode:'add',en:'Recreate vector addition. Start with z and iz, or choose Any two numbers for independent vectors.',ta:'வெக்டர் கூட்டலை முயல்க. z, iz உடன் தொடங்குக அல்லது தனித்தனி வெக்டர்களுக்கு ஏதேனும் இரு எண்களைத் தேர்ந்தெடுக்கவும்.'},
+    '005': {route:'complex-lab-0',en:'Set the exponent to 1, 2, 3 and 4. See each 90° turn and the repeating pattern.',ta:'அடுக்கை 1, 2, 3, 4 என மாற்றுக. ஒவ்வொரு 90° சுழற்சியையும் மீளும் முறையையும் காண்க.'}
+  };
+  let pendingExplore = null;
+  function activate(panel, step){
+    if(!panel?.isConnected)return;
+    if(step.mode)panel.dispatchEvent(new CustomEvent('prism-explore',{detail:{mode:step.mode,relation:'plus'}}));
+    panel.focus({preventScroll:true});
+    panel.scrollIntoView({block:'start',behavior:'auto'});
+  }
+  function continueExploration(panel,route){
+    if(pendingExplore?.route!==route)return;
+    const step=pendingExplore;pendingExplore=null;
+    requestAnimationFrame(()=>activate(panel,step));
+  }
   let cleanup = null;
   function dispose(){if(cleanup){const fn=cleanup;cleanup=null;fn();}}
   function node(tag,cls='',value=''){
@@ -74,9 +94,23 @@ window.PrismLessons = (() => {
       }
       speed.addEventListener('change',()=>{video.playbackRate=Number(speed.value);});
       speedLabel.append(speed);
-      stage.append(head,video,speedLabel,error);
+      const step=next[lesson.id];
+      const bridge=node('div','prism-bridge');
+      bridge.append(node('p','nexus-guide',t(step.en,step.ta)));
+      const explore=node('button','lab-chip prism-explore',t('Try it yourself →','நீங்களே முயல்க →'));
+      explore.type='button';
+      explore.addEventListener('click',()=>{
+        video.pause();
+        if(step.route===route)activate(root.querySelector('[data-prism-explore]'),step);
+        else{pendingExplore=step;location.hash=step.route;}
+      });
+      const onEnded=()=>{explore.textContent=t('Lesson complete · Try it yourself →','பாடம் முடிந்தது · நீங்களே முயல்க →');};
+      video.addEventListener('ended',onEnded);
+      bridge.append(explore);
+      stage.append(head,video,speedLabel,error,bridge);
       cleanup=()=>{
         video.removeEventListener('error',onError);
+        video.removeEventListener('ended',onEnded);
         video.pause();
         video.removeAttribute('src');
         video.load();
@@ -117,5 +151,5 @@ window.PrismLessons = (() => {
       if(target)target.before(section);else root.append(section);
     }else root.append(section);
   }
-  return Object.freeze({mount,dispose});
+  return Object.freeze({mount,dispose,continueExploration});
 })();

@@ -200,43 +200,131 @@ const ComplexLabs = (() => {
         }
       },
       mount(host, lang, renderMath) {
-        let x1 = 2, y1 = 3, x2 = -3, y2 = 2;
-        const ctrl = document.createElement('div'); ctrl.className = 'cx-controls';
-        const presets = document.createElement('div'); presets.className = 'cx-presets';
+        let x = 2, y = 3, x2 = -3, y2 = 2;
+        let mode = 'plot', relation = 'plus';
+        const tr = (en, ta) => T(lang, en, ta);
+        const text = (tag, value, cls = '') => {
+          const n = document.createElement(tag);
+          n.textContent = value; n.className = cls; return n;
+        };
+        const stages = text('div', '', 'cx-presets nexus-stages');
+        stages.setAttribute('role', 'group'); stages.setAttribute('aria-label', tr('Exploration step', 'ஆய்வுப் படி'));
+        const choices = text('div', '', 'nexus-relation');
+        choices.setAttribute('role', 'group'); choices.setAttribute('aria-label', tr('Rotation or addition type', 'சுழற்சி அல்லது கூட்டல் வகை'));
+        const guide = text('p', '', 'nexus-guide');
+        const ctrl = text('div', '', 'cx-controls');
         const planeHost = document.createElement('div');
-        const mathHost = document.createElement('div'); mathHost.className = 'lab-output';
+        const mathHost = text('div', '', 'lab-output');
         mathHost.setAttribute('aria-live', 'polite');
-        const s1 = slider('x₁', -4, 4, 1, x1, v => { x1 = v; draw(); });
-        const s2 = slider('y₁', -4, 4, 1, y1, v => { y1 = v; draw(); });
-        const s3 = slider('x₂', -4, 4, 1, x2, v => { x2 = v; draw(); });
-        const s4 = slider('y₂', -4, 4, 1, y2, v => { y2 = v; draw(); });
-        const b1 = makeChip('z, iz, z+iz (Ex 2.2 Q2i)', () => {
-          x1 = 2; y1 = 3; x2 = -3; y2 = 2; s1.set(2); s2.set(3); s3.set(-3); s4.set(2);
+        const task = text('div', '', 'nexus-task');
+        const taskCopy = text('p', '', 'nexus-guide');
+        const exercise = text('a', '', 'link');
+        const reset = makeChip(tr('Reset example', 'எடுத்துக்காட்டை மீட்டமை'), () => {
+          x = 2; y = 3; x2 = -3; y2 = 2;
+          sx.set(x); sy.set(y); sx2.set(x2); sy2.set(y2); draw();
+        });
+        reset.removeAttribute('aria-pressed');
+        const sx = slider(tr('Real part x', 'மெய்ப்பகுதி x'), -4, 4, 1, x, v => { x = v; draw(); });
+        const sy = slider(tr('Imaginary part y', 'கற்பனைப் பகுதி y'), -4, 4, 1, y, v => { y = v; draw(); });
+        const sx2 = slider(tr('Second real part x₂', 'இரண்டாம் மெய்ப்பகுதி x₂'), -4, 4, 1, x2, v => { x2 = v; draw(); });
+        const sy2 = slider(tr('Second imaginary part y₂', 'இரண்டாம் கற்பனைப் பகுதி y₂'), -4, 4, 1, y2, v => { y2 = v; draw(); });
+        const stageButtons = new Map([
+          ['plot', tr('1. Plot', '1. குறிக்கவும்')],
+          ['rotate', tr('2. Rotate', '2. சுழற்றவும்')],
+          ['add', tr('3. Add', '3. கூட்டவும்')]
+        ].map(([key, label]) => {
+          const b = makeChip(label, () => selectMode(key));
+          b.dataset.mode = key; stages.append(b); return [key, b];
+        }));
+        const relationButtons = new Map([
+          ['plus', tr('Multiply by i', 'i-ஆல் பெருக்குக')],
+          ['minus', tr('Multiply by −i', '−i-ஆல் பெருக்குக')],
+          ['free', tr('Any two numbers', 'ஏதேனும் இரு எண்கள்')]
+        ].map(([key, label]) => {
+          const b = makeChip(label, () => selectMode(mode, key));
+          b.dataset.relation = key; choices.append(b); return [key, b];
+        }));
+        task.append(taskCopy, exercise);
+        host.append(stages, choices, guide, ctrl, planeHost, mathHost, reset, task);
+
+        function selectMode(next, nextRelation = relation) {
+          if (!stageButtons.has(next)) return;
+          mode = next;
+          relation = relationButtons.has(nextRelation) ? nextRelation : 'plus';
+          if (mode !== 'add' && relation === 'free') relation = 'plus';
+          host.dataset.nexusMode = mode;
+          host.dataset.nexusRelation = relation;
+          stageButtons.forEach((b, key) => b.setAttribute('aria-pressed', String(key === mode)));
+          relationButtons.forEach((b, key) => {
+            b.hidden = key === 'free' && mode !== 'add';
+            b.setAttribute('aria-pressed', String(key === relation));
+            if (key === 'plus' || key === 'minus') b.textContent = mode === 'add'
+              ? (key === 'plus' ? 'z + iz' : 'z − iz')
+              : (key === 'plus' ? tr('Multiply by i', 'i-ஆல் பெருக்குக') : tr('Multiply by −i', '−i-ஆல் பெருக்குக'));
+          });
+          choices.hidden = mode === 'plot';
+          ctrl.replaceChildren(sx.wrap, sy.wrap, ...(mode === 'add' && relation === 'free' ? [sx2.wrap, sy2.wrap] : []));
           draw();
-        }, true);
-        const b2 = makeChip('z, −iz, z−iz (Ex 2.2 Q2ii)', () => {
-          x1 = 2; y1 = 3; x2 = 3; y2 = -2; s1.set(2); s2.set(3); s3.set(3); s4.set(-2);
-          draw();
-        }, false);
-        presets.append(b1, b2);
-        ctrl.append(s1.wrap, s2.wrap, s3.wrap, s4.wrap);
-        host.append(presets, ctrl, planeHost, mathHost);
-        function draw() {
-          const sx = x1 + x2, sy = y1 + y2;
-          const pl = makePlane(Math.max(6, Math.abs(sx), Math.abs(sy)));
-          b1.setAttribute('aria-pressed', String(x1 === 2 && y1 === 3 && x2 === -3 && y2 === 2));
-          b2.setAttribute('aria-pressed', String(x1 === 2 && y1 === 3 && x2 === 3 && y2 === -2));
-          addVec(pl, 0, 0, x1, y1, COL.ink, 'z₁');
-          addVec(pl, 0, 0, x2, y2, COL.emerald, 'z₂');
-          addVec(pl, x1, y1, sx, sy, COL.muted, '', true);
-          addVec(pl, 0, 0, sx, sy, COL.maroon, 'z₁+z₂', false, 12);
-          planeHost.replaceChildren(pl.svg);
-          mathHost.replaceChildren(
-            renderMath(`z_1 = ${fmtC(x1, y1)},\\quad z_2 = ${fmtC(x2, y2)}`),
-            renderMath(`z_1 + z_2 = (${x1}+${x2}) + i(${y1}+${y2}) = ${fmtC(sx, sy)}`)
-          );
         }
-        draw();
+        host.addEventListener('prism-explore', e => {
+          if (e.detail?.mode) selectMode(e.detail.mode, e.detail.relation || 'plus');
+        });
+
+        function draw() {
+          const free = mode === 'add' && relation === 'free';
+          const negative = relation === 'minus';
+          const bx = free ? x2 : (negative ? y : -y);
+          const by = free ? y2 : (negative ? -x : x);
+          const sumX = x + bx, sumY = y + by;
+          const first = free ? 'z_1' : 'z';
+          const second = free ? 'z_2' : negative ? '-iz' : 'iz';
+          const sum = free ? 'z_1+z_2' : negative ? 'z-iz' : 'z+iz';
+          const pl = makePlane(Math.max(4, Math.abs(x), Math.abs(y), mode === 'plot' ? 0 : Math.abs(bx), mode === 'plot' ? 0 : Math.abs(by), mode === 'add' ? Math.abs(sumX) : 0, mode === 'add' ? Math.abs(sumY) : 0));
+          function vector(a, b, color, label, offset = -7) {
+            addVec(pl, 0, 0, a, b, color, label, false, offset);
+            if (a === 0 && b === 0) return;
+            const X = pl.toX(a), Y = pl.toY(b), dx = X-pl.toX(0), dy = Y-pl.toY(0);
+            const len = Math.hypot(dx, dy), ux = dx/len, uy = dy/len;
+            pl.svg.append(svgEl('path', { d: 'M '+(X-8*ux+4*uy)+' '+(Y-8*uy-4*ux)+' L '+X+' '+Y+' L '+(X-8*ux-4*uy)+' '+(Y-8*uy+4*ux), fill: 'none', stroke: color, 'stroke-width': 2 }));
+          }
+          const label1 = free ? 'z₁' : 'z';
+          const label2 = free ? 'z₂' : negative ? '−iz' : 'iz';
+          const labelSum = free ? 'z₁+z₂' : negative ? 'z−iz' : 'z+iz';
+          vector(x, y, COL.ink, label1);
+          const formulas = [renderMath(first+' = '+fmtC(x,y))];
+          if (mode !== 'plot') {
+            if (x !== 0 || y !== 0 || free && (bx !== 0 || by !== 0)) vector(bx, by, COL.emerald, label2, 14);
+            formulas.push(renderMath(second+' = '+fmtC(bx,by)));
+          }
+          if (mode === 'add') {
+            addVec(pl, x, y, sumX, sumY, COL.muted, '', true);
+            addVec(pl, bx, by, sumX, sumY, COL.muted, '', true);
+            if (sumX !== 0 || sumY !== 0) vector(sumX, sumY, COL.maroon, labelSum, 14);
+            formulas.push(renderMath(sum+' = ('+x+'+('+bx+')) + i('+y+'+('+by+'))'));
+            formulas.push(renderMath('= '+fmtC(sumX,sumY)));
+          }
+          if (mode === 'plot') {
+            guide.textContent = tr('Move x or y. The horizontal coordinate is the real part; the vertical coordinate is the imaginary part.', 'x அல்லது y-ஐ மாற்றுக. கிடைமட்ட ஆயம் மெய்ப்பகுதி; செங்குத்து ஆயம் கற்பனைப் பகுதி.');
+            formulas.push(renderMath('(\\operatorname{Re}(z),\\operatorname{Im}(z))=('+x+','+y+')'));
+          } else if (free) {
+            guide.textContent = tr('Move either number. Follow the dashed lines to the sum: add the real parts and then the imaginary parts.', 'இரு எண்களில் எதையேனும் மாற்றுக. கோடிட்ட கோடுகளைப் பின்பற்றி மெய்ப்பகுதிகளையும் கற்பனைப் பகுதிகளையும் தனித்தனியாகக் கூட்டுக.');
+          } else if (mode === 'rotate') {
+            guide.textContent = negative
+              ? tr('The green arrow is z turned 90° clockwise. Move x or y: the rotated number updates automatically.', 'பச்சை அம்பு z-இன் 90° கடிகாரத் திசைச் சுழற்சி. x அல்லது y மாறினால் சுழன்ற எண்ணும் தானாக மாறும்.')
+              : tr('The green arrow is z turned 90° anticlockwise. Move x or y: the rotated number updates automatically.', 'பச்சை அம்பு z-இன் 90° கடிகார எதிர்த்திசைச் சுழற்சி. x அல்லது y மாறினால் சுழன்ற எண்ணும் தானாக மாறும்.');
+          } else {
+            guide.textContent = tr('Add the original black arrow and the rotated green arrow. The maroon arrow is their sum. Only z needs sliders.', 'கருப்பு அம்பையும் சுழன்ற பச்சை அம்பையும் கூட்டுக. அரக்கு நிற அம்பு அவற்றின் கூடுதல். z-க்கு மட்டுமே நகர்த்திகள் தேவை.');
+          }
+          if (!free && mode !== 'plot' && x === 0 && y === 0) guide.textContent += tr(' At zero, all points coincide at the origin.', ' பூச்சியத்தில் அனைத்துப் புள்ளிகளும் ஆதியில் ஒன்றாகும்.');
+          task.hidden = mode !== 'add' || free;
+          taskCopy.textContent = tr('The textbook starts with z = 2 + 3i. Reset the example, then try plotting all three points on paper.', 'பாடநூலில் z = 2 + 3i. எடுத்துக்காட்டை மீட்டமைத்து மூன்று புள்ளிகளையும் தாளில் குறிக்க முயல்க.');
+          exercise.href = '#g12-ch2-ex2.2-q2-'+(negative ? 'ii' : 'i');
+          exercise.textContent = tr('Try Exercise 2.2 Q2'+(negative ? '(ii)' : '(i)'), 'பயிற்சி 2.2 வினா 2'+(negative ? '(ii)' : '(i)'));
+          pl.svg.setAttribute('aria-label', tr('Argand plane: ', 'ஆர்கண்ட் தளம்: ')+formulas.map(n=>n.querySelector('annotation')?.textContent || '').join('; '));
+          planeHost.replaceChildren(pl.svg);
+          mathHost.replaceChildren(...formulas);
+        }
+        selectMode('plot');
       }
     },
     {

@@ -428,3 +428,15 @@ body:lang(ta) .grid .link{font-size:.84rem}
 .prism-speed{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
 .prism-status:empty{display:none}
 .prism-lessons :focus-visible{outline:3px solid #268d70;outline-offset:3px}
+
+/* PRISM NEXUS: compact guided interactions on the two linked concept pages. */
+[data-prism-explore]{scroll-margin-top:7rem;outline-offset:3px}
+.nexus-stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.nexus-stages .lab-chip{min-width:0;padding:.4rem .25rem;overflow-wrap:anywhere}
+.nexus-relation{display:flex;flex-wrap:wrap;gap:.45rem;margin:.35rem 0 .65rem}
+.nexus-relation[hidden],.nexus-relation .lab-chip[hidden],.nexus-task[hidden]{display:none}
+.nexus-guide{font-size:.93rem;line-height:1.55;color:var(--text-primary);margin:.45rem 0 .65rem;overflow-wrap:anywhere}
+.nexus-task{margin-top:.65rem;padding-top:.5rem;border-top:1px solid var(--bond-tint)}
+.prism-bridge{margin-top:.6rem;border-top:1px solid var(--bond-border);padding-top:.55rem}
+.prism-explore{width:100%;background:var(--text-primary);color:#fff}
+.prism-explore:hover{background:var(--text-navigation);color:#fff}
