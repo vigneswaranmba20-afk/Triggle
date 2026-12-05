@@ -28,7 +28,6 @@ async function run(){
    for(const id of chapters){
     const grade=Number(id.match(/^g(\d+)/)[1]);
     await page.goto(base+'/index.html?class='+grade+'&chapter='+id);
-    await page.locator('.hub-section-card[data-hub-section="exercises"]').click();
     const expected=await page.evaluate(id=>{
      const ch=window.TRIGGLE_CURRICULUM.grades.flatMap(g=>g.chapters).find(c=>c.id===id);
      const grade=Number(id.match(/^g(\d+)/)[1]);
@@ -40,7 +39,7 @@ async function run(){
     },id);
     const url=new URL(page.url()).searchParams;
     assert.equal(url.get('chapter'),id,'Stay in selected chapter for index');
-    assert.equal(url.get('section'),'exercises','Exercises opens its list, not Q1');
+    assert.equal(url.has('section'),false,'Numbered exercises are on the chapter dashboard');
     assert.equal(url.has('question'),false,'No question route before choosing exercise');
     assert.equal(await page.locator('.hub-exercise-link').count(),expected.length,id+' exercise group count');
     assert.equal(await page.locator('.hub-question').count(),0,'Index is numbers only, not every question');
@@ -58,7 +57,7 @@ async function run(){
      assert.equal(await page.locator('.hub-exercise-link').count(),expected.length);
     }else{
      assert.equal(await page.locator('#lessonCard').isVisible(),false);
-     assert.match(await page.locator('#chapterSectionContent').innerText(),/coming soon|not available|are adding|சேர்க்கப்படுகின்றன|added|இன்னும்/i);
+     assert.equal(await page.locator('.hub-exercise-index').count(),0,'Hide the grid when no exercises exist');
     }
     const metrics=await page.evaluate(()=>({vw:innerWidth,sw:document.documentElement.scrollWidth}));
     assert(metrics.sw<=metrics.vw+1,'Horizontal overflow '+width+' '+id);

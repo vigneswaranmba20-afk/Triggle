@@ -42,7 +42,7 @@ async function verifyStatisticsDirectory(page,base,language) {
   await ready(page);
   await page.locator(language==='ta'?'#langTa':'#langEn').click();
   const card=page.locator('.discover-chapter[data-chapter="g10-ch8"]');
-  const meta=card.locator('.discover-chapter-meta.is-ready');
+  const meta=card.locator('.discover-chapter-meta');
   await meta.waitFor();
   assert.equal(await meta.textContent(),language==='ta'?'15 கருத்துகள்':'15 concepts');
   assert.equal(await page.locator('html').getAttribute('lang'),language);

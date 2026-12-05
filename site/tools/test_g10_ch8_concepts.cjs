@@ -92,11 +92,8 @@ for (const lang of ['en', 'ta']) {
     const card = root.innerHTML.match(/<a[^>]*href="[^"]*chapter=g10-ch8[^"]*"[^>]*data-chapter="g10-ch8"[\s\S]*?<\/a>/)?.[0];
     assert.ok(card, 'Statistics chapter card exists');
     const ready = hasData && hasViewer;
-    assert.equal(card.includes('is-ready'), ready);
-    const expected = lang === 'ta'
-      ? (ready ? '15 கருத்துகள்' : 'கருத்துப் பாடங்கள் விரைவில்')
-      : (ready ? '15 concepts' : 'Concepts coming soon');
-    assert.ok(card.includes(expected), lang + ' data=' + hasData + ' viewer=' + hasViewer);
+    assert.equal(card.includes('discover-chapter-meta'), ready);
+    if (ready) assert.ok(card.includes(lang === 'ta' ? '15 கருத்துகள்' : '15 concepts'));
     button.click();
     assert.deepEqual(opened, [10, 'g10-ch8']);
   }
@@ -116,8 +113,8 @@ for (const lang of ['en','ta']) {
     ctx.window.TriggleDiscovery.mount(root,{mode:'directory',grade:10,lang,curriculum:ctx.window.TRIGGLE_CURRICULUM,classes:{},openChapter:(grade,chapter)=>{opened=[grade,chapter.id];}});
     const card=root.innerHTML.match(/<a[^>]*href="[^"]*chapter=g10-ch8[^"]*"[^>]*data-chapter="g10-ch8"[\s\S]*?<\/a>/)?.[0];
     assert.ok(card);
-    assert.equal(card.includes('is-ready'),count>0);
-    assert.ok(card.includes(count ? (lang==='ta'?'15 கருத்துகள்':'15 concepts') : (lang==='ta'?'கருத்துப் பாடங்கள் விரைவில்':'Concepts coming soon')));
+    assert.equal(card.includes('discover-chapter-meta'),count>0);
+    if (count) assert.ok(card.includes(lang==='ta'?'15 கருத்துகள்':'15 concepts'));
     assert.equal(ctx.window.TriggleG10Ch8Labs,undefined);
     assert.equal(ctx.window.TRIGGLE_G10_CH8_PATH,undefined);
     button.click();

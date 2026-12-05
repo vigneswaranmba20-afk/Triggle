@@ -11,8 +11,11 @@ window.InfinityModels = (() => {
   const line = (points, kind = 'primary') => ({points, kind});
   const region = (points, negative = false) => ({points, kind: negative ? 'negative-region' : 'region'});
   const param = (label, min, max, step, initial) => ({label, min, max, step, initial});
+  const choice = (label, choices, initial) => ({label, choices, initial});
+  const truthValues = [['False · 0', 'பொய் · 0'], ['True · 1', 'மெய் · 1']];
   const between = (p, q) => [p, q];
   const valuesByScene = new Map();
+  let sceneInstance = 0;
 
   // Deterministic seeded PRNG (LCG) for reproducible Binomial observed frequencies (N = 100 trials)
   function seededBinomialCounts(p, nTrials = 100) {
@@ -138,7 +141,7 @@ window.InfinityModels = (() => {
     massExperiment: {
       task:['Try two coins and two dice. Compare the observed proportions with the exact distribution.',
         'இரு நாணயங்களையும் இரு பகடைகளையும் முயல்க. உற்றுநோக்கிய ஒப்பு நிகழ்வெண்ணைத் துல்லியப் பரவலுடன் ஒப்பிடுக.'],
-      params:[param(['Experiment (0 coins, 1 dice)','சோதனை (0 நாணயங்கள், 1 பகடைகள்)'],0,1,1,0),
+      params:[choice(['Experiment','சோதனை'], [['Coins','நாணயங்கள்'], ['Dice','பகடைகள்']], 0),
         param(['Number of trials','சோதனை எண்ணிக்கை'],25,200,25,100)],
       model([dice,count]) {
         const terms = dice ? 11 : 3;
@@ -216,7 +219,7 @@ window.InfinityModels = (() => {
       task:['Compare addition and multiplication modulo m. Look for a row and column that copy the headings.',
         'மட்டு m கூட்டலையும் பெருக்கலையும் ஒப்பிடுக. தலைப்புகளை அப்படியே தரும் நிரை, நிரலைக் காண்க.'],
       params:[param(['Modulus m', 'மட்டு m'],2,6,1,5),
-        param(['Operation (0 add, 1 multiply)','செயலி (0 கூட்டல், 1 பெருக்கல்)'],0,1,1,0)],
+        choice(['Operation','செயலி'], [['Add','கூட்டல்'], ['Multiply','பெருக்கல்']], 0)],
       model([m,multiply]) {
         const values=Array.from({length:m},(_,i)=>i);
         const operation=(a,b)=>(multiply?a*b:a+b)%m;
@@ -237,7 +240,9 @@ window.InfinityModels = (() => {
     booleanProduct: {
       task:['Predict the upper-left entry when you change p. A Boolean product uses AND within each pair and OR to combine pairs.',
         'p-ஐ மாற்றும்போது மேல் இடது உறுப்பு என்னவாகும் என ஊகிக்கவும். பூலியப் பெருக்கலில் ஒவ்வொரு சோடிக்கும் AND, சோடிகளை இணைக்க OR பயன்படுத்தப்படுகிறது.'],
-      params:[param(['Matrix entry p', 'அணி உறுப்பு p'],0,1,1,0),param(['Matrix entry q', 'அணி உறுப்பு q'],0,1,1,1),param(['Matrix entry r', 'அணி உறுப்பு r'],0,1,1,1)],
+      params:[choice(['Matrix entry p', 'அணி உறுப்பு p'], [['0'], ['1']], 0),
+        choice(['Matrix entry q', 'அணி உறுப்பு q'], [['0'], ['1']], 1),
+        choice(['Matrix entry r', 'அணி உறுப்பு r'], [['0'], ['1']], 1)],
       model([p,q,r]) {
         return {
           equations:['A=\\begin{bmatrix}'+p+'&1\\\\0&'+q+'\\end{bmatrix},\\quad B=\\begin{bmatrix}1&0\\\\'+r+'&1\\end{bmatrix}',
@@ -824,7 +829,8 @@ window.InfinityModels = (() => {
     logic: {
       task: ['Try all four truth assignments. Find the only assignment making the conditional false.',
         'நான்கு மெய்மை ஒதுக்கீடுகளையும் முயல்க. நிபந்தனைக் கூற்றைப் பொய்யாக்கும் ஒரே ஒதுக்கீட்டைக் கண்டறிக.'],
-      params: [param(['Truth value p (0 / 1)', 'p-ன் மெய்மை மதிப்பு (0 / 1)'], 0, 1, 1, 1), param(['Truth value q (0 / 1)', 'q-ன் மெய்மை மதிப்பு (0 / 1)'], 0, 1, 1, 0)],
+      params: [choice(['Truth value p', 'p-ன் மெய்மை மதிப்பு'], truthValues, 1),
+        choice(['Truth value q', 'q-ன் மெய்மை மதிப்பு'], truthValues, 0)],
       model([p,q]) {
         return {
           table: [['p','q','p → q','¬p ∨ q','p ↔ q'], [p,q,Number(!p || q),Number(!p || q),Number(p === q)]],
@@ -923,6 +929,7 @@ window.InfinityModels = (() => {
 
   function mount(container, id, {el,math,T,lang}) {
     const scene = scenes[id];
+    const instance = ++sceneInstance;
     const workspace = el('div', '', 'study-workspace study-laboratory');
     const bar = el('div', '', 'study-workspace-actions');
     const actions = el('div','','infinity-scene-controls');
@@ -932,26 +939,50 @@ window.InfinityModels = (() => {
     const shortcuts = el('div', '', 'study-scene-presets');
     const presetButtons = [];
     const observation = el('p', '', 'study-scene-observation');
-    const outputs = [];
-    const inputs = scene.params.map(({label,min,max,step,initial}, i) => {
+    const inputs = scene.params.map(({label,min,max,step,initial,choices}, i) => {
+      const current = valuesByScene.get(id)?.[i] ?? initial;
+      if (choices) {
+        const group = el('fieldset', '', 'infinity-options');
+        const segments = el('div', '', 'infinity-segments');
+        const radios = choices.map(([en, ta = en], value) => {
+          const segment = el('label');
+          const radio = el('input');
+          Object.assign(radio, {type:'radio', name:`infinity-${instance}-${i}`, value, checked:value === current});
+          radio.onchange = draw;
+          segment.append(radio, el('span', T(en, ta)));
+          segments.append(segment);
+          return radio;
+        });
+        group.append(el('legend', T(...label)), segments);
+        actions.append(group);
+        return {
+          read: () => radios.findIndex(radio => radio.checked),
+          write: value => { radios[value].checked = true; }
+        };
+      }
       const wrap = el('label','','infinity-parameter');
       const caption = el('span',T(...label));
       const value = el('span','','infinity-value');
       const range = el('input','','infinity-control');
       range.type = 'range';
-      Object.assign(range,{min,max,step,value:valuesByScene.get(id)?.[i] ?? initial});
+      Object.assign(range,{min,max,step,value:current});
       range.oninput = draw;
       range.setAttribute('aria-label',T(...label));
-      outputs.push(value);
       value.setAttribute('aria-hidden','true');
       wrap.append(caption,range,value);
       actions.append(wrap);
-      return range;
+      return {
+        read: () => {
+          value.textContent = range.value;
+          return range.valueAsNumber;
+        },
+        write: next => { range.value = next; }
+      };
     });
     const reset = el('button',T('Reset','மீட்டமைக்க'),'link infinity-control');
     reset.type='button';
     reset.onclick=() => {
-      inputs.forEach((input,i) => {input.value = scene.params[i].initial;});
+      inputs.forEach((input,i) => input.write(scene.params[i].initial));
       draw();
     };
     bar.append(reset);
@@ -959,16 +990,15 @@ window.InfinityModels = (() => {
       const preset = el('button', T(en, ta), 'link');
       preset.type = 'button';
       preset.onclick = () => {
-        inputs[1].value = value;
+        inputs[1].write(value);
         draw();
       };
       presetButtons.push([preset, value]);
       shortcuts.append(preset);
     }
     function draw() {
-      const values = inputs.map(input => input.valueAsNumber);
+      const values = inputs.map(input => input.read());
       valuesByScene.set(id,values);
-      values.forEach((value,i) => {outputs[i].textContent=String(value);});
       const model = scene.model(values);
       visual.replaceChildren(...(model.bounds ? [graph(model)] : []), ...(model.secondGraph ? [graph(model.secondGraph)] : []));
       if (model.metrics) {

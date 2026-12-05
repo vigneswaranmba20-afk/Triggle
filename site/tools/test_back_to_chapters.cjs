@@ -33,18 +33,17 @@ assert.match(hub,/back:'Back to chapter',classBack:'Back to all chapters'/,'Chap
 assert.match(js,/b\.onclick=\(\)=>openChapterSection\('exercises',exerciseIndex\)/,'Exercise breadcrumb opens the exercise index');
 assert.match(hubCss,/font-size:var\(--triggle-nav-font-size,16px\)/,'Chapter navigation uses the shared font size');
 assert.match(js,/if\(!chapterOverview\)\{choices\.push\(/,'Chapter overview breadcrumb must keep class-only navigation');
-assert.match(hub,/chapterNumber\+\(section\?/,'Chapter number is a compact identifier rather than a repeated heading');
+assert.match(hub,/current\.textContent=chapterNumber/,'Dashboard breadcrumb gives the current chapter number');
 assert.ok(!hub.includes("t.eyebrow+' · '+t.navigation+' · '+grade"),'Remove redundant chapter header metadata');
-assert.match(hub,/class="hub-section-count">('\+e\(countFor\(kind\)\)\+)/,'Each section card shows its own count');
-assert.ok(hub.indexOf('menu.append(grid);root.append(menu);')<hub.indexOf('metadata.textContent=stages.length'),
-  'Show section choices before small textbook review note');
+assert.match(hub,/class="hub-section-count".*e\(count\)/,'Each section card shows its own count');
+assert.match(hub,/root\.append\(exerciseHeading,index\)/,'Numbered exercises appear on the dashboard');
 assert.match(css,/body\.chapter-overview-active \.class-dock\{display:none!important\}/,'Floating class dock must not obscure hub cards');
 assert.match(css,/body\.chapter-overview-active \.app-shell\{height:100dvh!important/,'Chapter content fills viewport once grade dock is removed');
 assert.doesNotMatch(hub+hubCss,/hub-question-breakdown/,'Section counts appear once');
 const discover=read('site/assets/discovery.js'),discoverCss=read('site/assets/discovery.css');
 assert.match(discover,/class="discover-class-header"/,'Directory has one compact class heading');
 assert.match(discover,/class="discover-class-switch" data-switch-class/,'Class heading is an accessible class selector');
-assert.ok(discover.indexOf('id="discover-search"')<discover.indexOf('class="discover-directory-list"'),'Search precedes the chapter list');
+assert.doesNotMatch(discover,/id="discover-search"/,'Directory shows chapters without a search field');
 assert.doesNotMatch(discover,/discover-jump/,'The chapter list is the only chapter picker in the directory');
 assert.match(discover,/class="discover-class-options"/,'Class switcher expands inline, not over chapter cards');
 assert.ok(!discover.includes("body='<section class=\"discover-directory-head\">'"),'Oversized introductory class panel must be removed');

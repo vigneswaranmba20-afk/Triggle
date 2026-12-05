@@ -719,7 +719,9 @@
   }
   function mount(root,opts){
     if(!root||!opts?.chapter)return;
-    const {chapter,grade,lang,section,questions,sources,onSection,onQuestion,onClass,onHome,initialConcept,orderedExercises}=opts;
+    const {chapter,grade,lang,section,questions,sources,onSection,onQuestion,onClass,initialConcept,orderedExercises}=opts;
+    const ta=lang==='ta';
+    const sharedLayout=grade===9||grade===10;
     const t=texts[lang==='ta'?'ta':'en'];
     const chapterTypeset=s=>typeset(grade===9?(window.TriggleG9Math?.text(s)??s):s);
     const text=obj=>typeof obj==='string'?obj:(obj?.[lang]||obj?.en||'');
@@ -739,14 +741,49 @@
     const counts={concepts:stages.length,examples:sets.examples.length,exercises:sets.exercises.length,quizzes:inlineChecks||matrixConcepts?0:quizStages.length,activities:activityEntries.length};
     const symbols={concepts:'concept',exercises:'exercises',quizzes:'check',activities:'explore'};
     const available={concepts:stages.length>0,examples:counts.examples>0,exercises:counts.exercises>0,quizzes:counts.quizzes>0,activities:counts.activities>0};
-    const labelFor=kind=>({concepts:t.concepts,examples:t.examples,exercises:t.exercises,quizzes:t.quizzes,activities:t.activities})[kind];
+    const practice=sharedLayout?(ta?'பலவுள் தெரிவுப் பயிற்சி':'MCQ Practice'):t.quizzes;
+    const labelFor=kind=>({concepts:t.concepts,examples:t.examples,exercises:t.exercises,quizzes:practice,activities:t.activities})[kind];
     const countFor=kind=>available[kind]?
       counts[kind]+' '+(kind==='concepts'?t.available:kind==='examples'?t.worked:kind==='quizzes'?t.checks:t.questions):t.soon;
+    const chapterNumber=(ta?'அத்தியாயம் ':'Chapter ')+chapter.number;
+    const classLabel=ta?grade+' ஆம் வகுப்பு':'Class '+grade;
+    const exerciseItems=orderedExercises?.length?orderedExercises:sets.exercises;
+    function exerciseGrid(){
+      const buckets=new Map();
+      for(const item of exerciseItems){
+        const key=String(item.exercise||'').trim();
+        if(!key)continue;
+        if(!buckets.has(key))buckets.set(key,[]);
+        buckets.get(key).push(item);
+      }
+      const keys=[...buckets.keys()].sort((a,b)=>{
+        const unit=a.includes('unit'),unitB=b.includes('unit');
+        return unit!==unitB?(unit?1:-1):a.localeCompare(b,undefined,{numeric:true});
+      });
+      const index=document.createElement('nav');
+      index.className='hub-exercise-index';
+      index.setAttribute('aria-label',t.exercises);
+      for(const key of keys){
+        const items=buckets.get(key);
+        const unit=/^Unit Exercise\b/i.test(items[0].label?.en||'')||key.includes('unit');
+        const num=key.match(/\d+/)?.[0]||'';
+        const name=unit?(t.unitExercise+(num?' '+num:'')):(t.exerciseSingle+' '+key);
+        const button=document.createElement('button');
+        button.type='button';button.className='hub-exercise-link';button.dataset.exercise=key;
+        const label=document.createElement('strong');label.textContent=name;
+        const count=document.createElement('small');count.textContent=items.length+' '+(lang==='en'&&items.length===1?'question':t.questions);
+        const arrow=document.createElement('span');arrow.className='hub-exercise-arrow';arrow.textContent='›';arrow.setAttribute('aria-hidden','true');
+        button.append(label,count,arrow);
+        button.addEventListener('click',()=>onQuestion(items[0]));
+        index.append(button);
+      }
+      return index;
+    }
     root.replaceChildren();
     root.classList.add('chapter-hub');
     root.dataset.grade=String(grade);
     root.dataset.hubSection=section||'overview';
-    if (grade===9||grade===10) {
+    if (sharedLayout) {
       if (!section||section==='concepts'||section==='quizzes') root.dataset.study=section||'chapter';
       else delete root.dataset.study;
     } else delete root.dataset.study;
@@ -754,13 +791,16 @@
       const b=document.createElement('button');b.type='button';b.className=cls;
       b.textContent=label;b.addEventListener('click',fn);return b;
     };
-    // One clear hierarchy: section → chapter choices → all chapters.
-    // Home is provided once, globally, in the app header.
     const nav=document.createElement('nav');nav.className='hub-top-actions';
     nav.setAttribute('aria-label',t.navigation);
     nav.append(section
       ? mk('← '+t.back,()=>onSection(null),'hub-back-menu')
-      : mk('← '+t.classBack,onClass,'hub-back-class'));
+      : mk(sharedLayout?(ta?classLabel+' அத்தியாயங்கள்':classLabel+' chapters'):'← '+t.classBack,onClass,'hub-back-class'));
+    if(sharedLayout&&!section){
+      const separator=document.createElement('span');separator.textContent='›';separator.setAttribute('aria-hidden','true');
+      const current=document.createElement('span');current.textContent=chapterNumber;current.setAttribute('aria-current','page');
+      nav.append(separator,current);
+    }
     root.append(nav);
     const heading=document.createElement('header');heading.className='hub-header';
     const sectionTitle=section==='sources'?t.resources:labelFor(section);
@@ -769,11 +809,13 @@
     // Keep the heading available to assistive tech without a redundant
     // multi-line visible introduction above the actual learning activity.
     if(section==='activities'||section==='quizzes'||(section==='concepts'&&!root.dataset.study))heading.classList.add('hub-heading-a11y');
-    // The Class switcher appears in the breadcrumb. Do not repeat Class
-    // and the chapter name in multiple stacked headings on the hub.
-    const chapterNumber=(lang==='ta'?'அத்தியாயம் ':'Chapter ')+chapter.number;
-    heading.innerHTML='<p class="hub-eyebrow">'+e(chapterNumber+(section?' · '+text(chapter.title):''))+'</p>'+
-      '<h2 id="chapterOverviewTitle">'+e(pageTitle)+'</h2>';
+    const title='<h2 id="chapterOverviewTitle">'+e(pageTitle)+'</h2>';
+    if(sharedLayout&&section==='concepts'){
+      heading.innerHTML='<div class="hub-heading-copy"><p class="hub-eyebrow">'+e(classLabel+' · '+chapterNumber)+'</p>'+
+        '<p class="hub-concept-chapter">'+e(text(chapter.title))+'</p>'+title+'</div>';
+    }else{
+      heading.innerHTML=(sharedLayout&&!section?'':'<p class="hub-eyebrow">'+e(chapterNumber+(section?' · '+text(chapter.title):''))+'</p>')+title;
+    }
     const emblem=window.TriggleGlyph?.chapter(chapter.id);
     if(emblem&&(!section||section==='concepts'&&root.dataset.study)){
       heading.classList.add('ver-chapter-heading');
@@ -784,23 +826,42 @@
       const menu=document.createElement('nav');menu.className='hub-section-menu';
       menu.setAttribute('aria-label',t.navigation);
       const grid=document.createElement('div');grid.className='hub-section-grid';
-      kinds.forEach(kind=>{
+      const cards=sharedLayout?['concepts','quizzes'].filter(kind=>available[kind]):kinds;
+      cards.forEach(kind=>{
         const b=document.createElement('button');b.type='button';b.dataset.hubSection=kind;
         b.className='hub-section-card'+(available[kind]?'':' is-upcoming');
+        const count=sharedLayout&&kind==='concepts'
+          ? counts.concepts+' '+(ta?t.concepts:counts.concepts===1?'concept':'concepts')
+          : countFor(kind);
         b.innerHTML='<span class="hub-section-icon" aria-hidden="true">'+(window.TriggleGlyph?.icon(symbols[kind])||'')+'</span>'+
           '<strong>'+e(labelFor(kind))+'</strong>'+
-          '<span class="hub-section-count">'+e(countFor(kind))+'</span>'+
+          '<span class="hub-section-count">'+e(count)+'</span>'+
           '<span class="hub-section-arrow" aria-hidden="true">'+(window.TriggleGlyph?.icon('next')||'→')+'</span>';
         b.addEventListener('click',()=>onSection(kind));
         grid.append(b);
       });
-      menu.append(grid);root.append(menu);
-      // Keep honest editorial status visible, without pushing the section cards
-      // below a second introduction and a large callout.
-      const metadata=document.createElement('p');metadata.className='hub-stage-note';
-      metadata.textContent=stages.length>0&&available.exercises?t.learningStatus:t.sectionStatus;
-      root.append(metadata);
+      if(cards.length){menu.append(grid);root.append(menu);}
+      if(sharedLayout){
+        const index=exerciseGrid();
+        if(index.childElementCount){
+          const exerciseHeading=document.createElement('h3');
+          exerciseHeading.className='hub-exercise-heading';
+          const count=index.childElementCount;
+          exerciseHeading.textContent=t.exercises+' · '+count;
+          root.append(exerciseHeading,index);
+        }
+      }
+      if(!sharedLayout){
+        const metadata=document.createElement('p');metadata.className='hub-stage-note';
+        metadata.textContent=stages.length>0&&available.exercises?t.learningStatus:t.sectionStatus;
+        root.append(metadata);
+      }
       const footer=document.createElement('div');footer.className='hub-footer';
+      if(sharedLayout&&activityEntries.length){
+        const activities=mk(t.activities,()=>onSection('activities'),'hub-activity-link');
+        activities.dataset.hubSection='activities';
+        footer.append(activities);
+      }
       footer.append(mk(t.resources,()=>onSection('sources'),'hub-resource-link'));
       root.append(footer);
       return;
@@ -811,14 +872,6 @@
     function info(copy){
       const p=document.createElement('p');p.className='hub-info';p.textContent=copy;panel.append(p);
     }
-    const cardFor=item=>{
-      const b=document.createElement('button');b.type='button';b.className='hub-question';
-      b.dataset.questionId=item.id;
-      b.innerHTML='<span class="hub-question-label">'+e(text(item.label))+'</span>'+
-        '<span class="hub-question-title">'+e(text(item.title))+'</span>'+
-        '<span class="hub-question-arrow" aria-hidden="true">↗</span>';
-      b.addEventListener('click',()=>onQuestion(item));return b;
-    };
     if(section==='concepts'){
       if(stages.length){
         if(matrixConcepts){
@@ -858,41 +911,9 @@
       info(lang==='ta'?'இந்த அத்தியாயத்திற்கான செயல்பாடுகள் இன்னும் கிடைக்கவில்லை.':'Activities for this chapter are coming soon.');
     }
     if(section==='exercises'){
-      // One index of exercise numbers per chapter. No huge question catalog.
-      const selected=Array.isArray(orderedExercises)&&orderedExercises.length?orderedExercises:sets.exercises;
-      if(!selected.length){
-        info(t.noneExercises);
-      }else{
-        const buckets=new Map();
-        for(const item of selected){
-          const key=String(item.exercise||'').trim();
-          if(!key)continue;
-          if(!buckets.has(key))buckets.set(key,[]);
-          buckets.get(key).push(item);
-        }
-        const keys=[...buckets.keys()].sort((a,b)=>{
-          const unit=a.includes('unit'),unitB=b.includes('unit');
-          return unit!==unitB?(unit?1:-1):a.localeCompare(b,undefined,{numeric:true});
-        });
-        const index=document.createElement('nav');
-        index.className='hub-exercise-index';
-        index.setAttribute('aria-label',t.exercises);
-        for(const key of keys){
-          const items=buckets.get(key);
-          const unit=/^Unit Exercise\b/i.test(items[0].label?.en||'')||key.includes('unit');
-          const num=key.match(/\d+/)?.[0]||'';
-          const name=unit?(t.unitExercise+(num?' '+num:'')):(t.exerciseSingle+' '+key);
-          const button=document.createElement('button');
-          button.type='button';button.className='hub-exercise-link';button.dataset.exercise=key;
-          const label=document.createElement('strong');label.textContent=name;
-          const count=document.createElement('small');count.textContent=items.length+' '+(lang==='en'&&items.length===1?'question':t.questions);
-          const arrow=document.createElement('span');arrow.className='hub-exercise-arrow';arrow.textContent='›';arrow.setAttribute('aria-hidden','true');
-          button.append(label,count,arrow);
-          button.addEventListener('click',()=>onQuestion(items[0]));
-          index.append(button);
-        }
-        panel.append(index);
-      }
+      const index=exerciseGrid();
+      if(index.childElementCount)panel.append(index);
+      else info(t.noneExercises);
     }
     if(section==='quizzes'){
       if(!quizStages.length||inlineChecks){

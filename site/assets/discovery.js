@@ -8,10 +8,9 @@
       eyebrow:'WELCOME TO SAMACHEER MATHS',heading:'Maths should make sense.',
       desc:'Explore one idea, see why it works, and solve the next problem yourself. Mathematics for Classes 9–10, in English and Tamil.',
       start:'Start learning',discover:'Find a chapter',
-      find:'Search chapters',matches:count=>count===1?'1 matching chapter':count+' matching chapters',
       classes:'Choose your class',class:'Class',chapter:'Chapter',
       mapped:'Chapters mapped',questions:'Existing questions',
-      concepts:count=>count===1?'1 concept':count+' concepts',planned:'Concepts coming soon',
+      concepts:count=>count===1?'1 concept':count+' concepts',
       learn:'Understand one idea',explore:'Explore a visual',practice:'Try on paper',
       step1:'Short, clear explanations in your language.',
       step2:'Move a shape or number to understand the rule.',
@@ -31,10 +30,9 @@
       eyebrow:'சமச்சீர் கணிதத்திற்கு நல்வரவு',heading:'கணிதம் எளிதாகப் புரியட்டும்.',
       desc:'ஒரு கருத்தை ஆராய்ந்து, அது ஏன் சரி என்பதைப் புரிந்து, அடுத்த கணக்கை நீங்களே செய்யுங்கள். 9–10 வகுப்புகளுக்கான ஆங்கில, தமிழ்வழிக் கணிதம்.',
       start:'கற்கத் தொடங்கு',discover:'அத்தியாயத்தைத் தேடுக',
-      find:'அத்தியாயங்களைத் தேடுக',matches:count=>count===1?'1 அத்தியாயம் பொருந்துகிறது':count+' அத்தியாயங்கள் பொருந்துகின்றன',
       classes:'உங்கள் வகுப்பைத் தேர்ந்தெடுக்கவும்',class:'வகுப்பு',chapter:'அத்தியாயம்',
       mapped:'அத்தியாயங்கள் வரைபடமாக்கப்பட்டன',questions:'ஏற்கெனவே உள்ள வினாக்கள்',
-      concepts:count=>count===1?'1 கருத்து':count+' கருத்துகள்',planned:'கருத்துப் பாடங்கள் விரைவில்',
+      concepts:count=>count===1?'1 கருத்து':count+' கருத்துகள்',
       learn:'ஒரு கருத்தைப் புரிந்துகொள்',explore:'காட்சியில் ஆராய்க',practice:'தாளில் முயல்க',
       step1:'உங்கள் மொழியில் தெளிவான சிறு விளக்கங்கள்.',
       step2:'ஒரு படம் அல்லது எண்ணை மாற்றி விதியை அறிக.',
@@ -85,15 +83,15 @@
       return routeBase+'?'+parts.join('&');
     };
     function chapterCard(entry){
-      const c=entry.chapter,count=interactiveCount(c.id),available=count>0;
+      const c=entry.chapter,count=interactiveCount(c.id);
       const emblem=window.TriggleGlyph?.chapter(c.id);
       return '<a href="'+escapeHtml(routeHref({class:entry.grade,chapter:c.id}))+'" class="discover-chapter" data-chapter="'+escapeHtml(c.id)+'">'+
+        '<span class="chapter-hub-top">'+
         (emblem?'<span class="ver-emblem" aria-hidden="true">'+emblem+'</span>':'')+
+        '<span class="discover-card-arrow" aria-hidden="true">'+(window.TriggleGlyph?.icon('next')||'→')+'</span></span>'+
         '<span class="discover-chapter-number">'+escapeHtml(t.chapter)+' '+c.number+'</span>'+
         '<strong>'+escapeHtml(tr(c.title))+'</strong>'+
-        '<span class="discover-chapter-meta'+(available?' is-ready':'')+'">'+
-        escapeHtml(available?t.concepts(count):t.planned)+'</span>'+
-        '<span class="discover-card-arrow" aria-hidden="true">'+(window.TriggleGlyph?.icon('next')||'→')+'</span></a>';
+        (count?'<small class="discover-chapter-meta">'+escapeHtml(t.concepts(count))+'</small>':'')+'</a>';
     }
     function gradeCard(g){
       return `<a href="${escapeHtml(routeHref({class:g.grade}))}" data-grade="${g.grade}" class="discover-grade discover-grade-${g.grade}">
@@ -188,19 +186,14 @@
       </div>`;
     }else{
       const g=visibleGrades.find(x=>x.grade===grade)||visibleGrades[0];
-      body='<header class="discover-class-header">'+
+      body='<div data-study="directory"><header class="discover-class-header">'+
         '<h1><button type="button" class="discover-class-switch" data-switch-class aria-controls="discover-class-options" aria-expanded="false" aria-label="'+escapeHtml(t.class+' '+g.grade+' '+t.mathematics+' · '+t.chooseClass)+'">'+
         escapeHtml(t.class)+' '+g.grade+' '+escapeHtml(t.mathematics)+' <span aria-hidden="true">⌄</span></button></h1>'+
         '<span class="discover-class-count">'+g.chapters.length+' '+escapeHtml(t.chapterCount)+'</span></header>'+
         '<div id="discover-class-options" class="discover-class-options" role="group" aria-label="'+escapeHtml(t.chooseClass)+'" hidden>'+
         visibleGrades.map(option=>'<button type="button" class="discover-class-option'+(option.grade===g.grade?' is-current':'')+'" data-grade="'+option.grade+'" aria-pressed="'+(option.grade===g.grade)+'">'+escapeHtml(t.class)+' '+option.grade+'</button>').join('')+'</div>'+
-        '<div class="discover-search" role="search" aria-label="'+escapeHtml(t.find)+'">'+
-        '<span class="discover-search-icon" aria-hidden="true">'+(window.TriggleGlyph?.icon('search')||'')+'</span>'+
-        '<input id="discover-search" type="search" autocomplete="off" enterkeyhint="search" aria-label="'+escapeHtml(t.find)+'">'+
-        '</div>'+
-        '<p class="discover-filter-status discover-visually-hidden" data-filter-status role="status"></p>'+
         '<section class="discover-directory-list" aria-label="'+escapeHtml(t.allChapters)+'">'+
-        '<div class="discover-chapter-grid" data-chapter-grid>'+g.chapters.map(c=>chapterCard({grade:g.grade,chapter:c})).join('')+'</div></section>';
+        '<div class="discover-chapter-grid" data-chapter-grid>'+g.chapters.map(c=>chapterCard({grade:g.grade,chapter:c})).join('')+'</div></section></div>';
     }
     root.innerHTML=body;
     const switchClass=root.querySelector('[data-switch-class]');
@@ -234,25 +227,6 @@
       const entry=chapters.find(x=>x.chapter.id===id);
       if(entry)openChapter(entry.grade,entry.chapter);
     }));
-    const search=root.querySelector('#discover-search');
-    if(search){
-      const status=root.querySelector('[data-filter-status]');
-      const cards=[...root.querySelectorAll('[data-chapter-grid] [data-chapter]')].map(card=>{
-        const {title,number}=chapters.find(entry=>entry.chapter.id===card.dataset.chapter).chapter;
-        const terms=[title.en,title.ta,'Chapter '+number,'அத்தியாயம் '+number];
-        return {card,terms:terms.filter(Boolean).map(term=>term.normalize().toLocaleLowerCase())};
-      });
-      search.addEventListener('input',()=>{
-        const query=search.value.trim().normalize().toLocaleLowerCase();
-        let count=0;
-        for(const {card,terms} of cards){
-          card.hidden=!terms.some(term=>term.includes(query));
-          if(!card.hidden)count++;
-        }
-        status.classList.toggle('discover-visually-hidden',count>0);
-        status.textContent=!query?'':count?t.matches(count):t.empty;
-      });
-    }
   }
   window.TriggleDiscovery=Object.freeze({mount});
 })();

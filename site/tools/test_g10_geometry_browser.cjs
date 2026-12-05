@@ -65,7 +65,6 @@ async function checkLayout(page, id, width) {
       for (const exercise of ['4.1','4.2','4.3']) {
         const group = items.filter(item => item.exercise === exercise);
         await page.goto(app.base + '/index.html?class=10&chapter=g10-ch4');
-        await page.locator('.hub-section-card[data-hub-section="exercises"]').tap();
         await page.locator(`.hub-exercise-link[data-exercise="${exercise}"]`).tap();
         assert.ok(await page.locator('#questionTopPrevious').isDisabled());
         assert.ok(await page.locator('#previous').isDisabled());

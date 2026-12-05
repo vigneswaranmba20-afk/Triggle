@@ -57,14 +57,16 @@ async function main(){
      const h=await page.locator('#chapterOverviewTitle').innerText();
      assert.ok(lang==='ta'?/[\u0B80-\u0BFF]/.test(h):/[A-Za-z]/.test(h),h);return h;
     });
-    await check(c,'Four section choices','orientation',async()=>{
-     for(const key of ['concepts','exercises','quizzes','activities'])
+    await check(c,'Chapter study paths, exercises and activities','orientation',async()=>{
+     for(const key of ['concepts','quizzes'])
       assert.equal(await page.locator('.hub-section-card[data-hub-section="'+key+'"]').count(),1,key);
+     assert.equal(await page.locator('.hub-exercise-index').count(),1);
+     assert.equal(await page.locator('.hub-activity-link').count(),1);
     });
-    await check(c,'Readiness and question categories are clear','orientation',async()=>{
-     const exerciseCount=page.locator('[data-hub-section="exercises"] .hub-section-count');
-     assert.match((await exerciseCount.innerText()).trim(),lang==='ta'?/^\d+ வினாக்கள்$/:/^\d+ questions$/);
-     assert.ok(await page.locator('.hub-stage-note').isVisible(),'Textbook review status remains visible');
+    await check(c,'Exercise and question counts are clear','orientation',async()=>{
+     const tiles=page.locator('.hub-exercise-link');
+     assert.match(await page.locator('.hub-exercise-heading').innerText(),new RegExp(' · '+await tiles.count()+'$'));
+     assert.match(await tiles.first().locator('small').innerText(),lang==='ta'?/^\d+ வினாக்கள்$/:/^\d+ questions?$/);
     });
     await check(c,'Interactive lesson stages available','interactivity',async()=>{
      await page.locator('.hub-section-card[data-hub-section="concepts"]').click();
@@ -239,8 +241,8 @@ async function main(){
       assert.equal(await page.locator('.hub-panel .textbook-extra').count(),0,'Concepts should not append textbook activities');
       if(await lab.locator('[data-detail-view]').isVisible())await lab.locator('[data-back-index]').click();
       if(await page.locator('.hub-back-menu').count())await page.locator('.hub-back-menu').click();
-      assert.equal(await page.locator('.hub-section-card[data-hub-section="activities"]').count(),1);
-      await page.locator('.hub-section-card[data-hub-section="activities"]').click();
+      assert.equal(await page.locator('.hub-activity-link').count(),1);
+      await page.locator('.hub-activity-link').click();
       const cards=page.locator('.textbook-extra');
       assert.equal(await cards.count(),config.chapter==='g9-ch1'?18:6);
       const first=cards.first();

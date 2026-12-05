@@ -18,6 +18,43 @@ async function checkConceptCardWidth(page, route) {
   assert.deepEqual(clippedCards, [], route + ' concept text must fit between number and chevron');
 }
 
+const binaryControls = {logic: 2, booleanProduct: 3, massExperiment: 1, cayley: 1};
+async function checkInputs(workspace, scene, language, lastSliderOnly = false) {
+  await workspace.waitFor();
+  const segments = workspace.locator('.infinity-options');
+  const sliders = workspace.getByRole('slider');
+  assert.equal(await segments.count(), binaryControls[scene] ?? 0, scene);
+  if (scene === 'logic' || scene === 'booleanProduct') {
+    assert.equal(await sliders.count(), 0, scene);
+  } else {
+    assert(await sliders.count(), scene + ' has no slider');
+  }
+  for (const group of await segments.all()) {
+    const radios = group.getByRole('radio');
+    assert.equal(await radios.count(), 2, scene);
+    await radios.first().press('ArrowRight');
+    assert(await radios.last().isChecked(), scene);
+    await radios.last().press('ArrowLeft');
+    assert(await radios.first().isChecked(), scene);
+  }
+  if (scene === 'logic') {
+    const labels = language === 'ta' ? ['பொய் · 0', 'மெய் · 1'] : ['False · 0', 'True · 1'];
+    const result = workspace.locator('.study-scene-reading table').first().locator('tbody td');
+    for (const [p, q, conditional, equivalence] of [[0,0,1,1],[0,1,1,0],[1,0,0,0],[1,1,1,1]]) {
+      await segments.nth(0).getByText(labels[p], {exact: true}).tap();
+      await segments.nth(1).getByText(labels[q], {exact: true}).tap();
+      assert.deepEqual(await result.allTextContents(), [p,q,conditional,conditional,equivalence].map(String));
+    }
+  }
+  const controls = await sliders.all();
+  for (const slider of lastSliderOnly ? controls.slice(-1) : controls) {
+    await slider.press('Home');
+    const min = await slider.inputValue();
+    await slider.press('End');
+    assert.notEqual(await slider.inputValue(), min, scene);
+  }
+}
+
 async function check(base, engine) {
   const proxy = !['localhost', '127.0.0.1'].includes(base.hostname) && process.env.HTTPS_PROXY;
   const browser = await engine.launch({
@@ -163,26 +200,14 @@ async function check(base, engine) {
         const practiceRoute = 'practice/' + entry.id;
         assert(await page.locator('main a[href="#' + practiceRoute + '"]').count(), entry.id);
         if (entry.scene) {
-          const sliders = page.getByRole('slider');
-          await sliders.first().waitFor();
-          for (const slider of await sliders.all()) {
-            await slider.press('Home');
-            const min = await slider.inputValue();
-            await slider.press('End');
-            assert.notEqual(await slider.inputValue(), min, entry.id);
-          }
+          const workspace = page.locator('main > .infinity-panel > .study-workspace');
+          await checkInputs(workspace, entry.scene, language);
           scenes++;
         }
         if (entry.extraScene) {
           const additional = page.locator('.infinity-spatial-details');
           await additional.locator('summary').click();
-          const sliders = additional.getByRole('slider');
-          await sliders.first().waitFor();
-          const control = sliders.last();
-          await control.press('Home');
-          const start = await control.inputValue();
-          await control.press('End');
-          assert.notEqual(await control.inputValue(), start, entry.extraScene);
+          await checkInputs(additional.locator('.study-workspace'), entry.extraScene, language, true);
           assert.equal(await additional.locator('.katex-error').count(), 0, entry.extraScene);
         }
 
