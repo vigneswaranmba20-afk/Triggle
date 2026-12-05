@@ -802,6 +802,7 @@ Promise.all(['questions.json','glossary.json','ch2_glossary.json'].map(p=>fetch(
   if(!r.ok)throw Error(p);
   if(p==='questions.json'){
     const mode=(r.headers.get('X-G12-Access-Mode')||'').toUpperCase();
+    document.getElementById('preview-bar').hidden=mode==='PUBLIC';
     const lockBtn=document.getElementById('lock-preview');
     if(lockBtn){
       if(mode==='LOCKED')lockBtn.hidden=false;

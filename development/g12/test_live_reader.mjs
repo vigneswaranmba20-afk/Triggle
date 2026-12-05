@@ -42,6 +42,7 @@ export async function checkPublicEntry(page, origin, lang) {
   assert.equal(response.headers()['x-g12-access-mode'], 'PUBLIC');
   await page.locator('a[href="#chapter-1"]').waitFor();
   assert.equal(await page.locator('html').getAttribute('lang'), lang);
+  assert(await page.locator('#preview-bar').isHidden(), 'Public students should not see the preview banner');
   assert.equal(await page.locator('#unlockForm, #lock-preview:visible').count(), 0);
   const questions = await page.request.get(base + 'questions.json');
   assert.equal(questions.headers()['x-g12-access-mode'], 'PUBLIC');
@@ -55,6 +56,7 @@ export async function checkPublicEntry(page, origin, lang) {
   await page.reload();
   await page.locator('main[data-route="g12-ch1-ex1.1-q1-i"] .answer').waitFor();
   assert.equal(await page.locator('html').getAttribute('lang'), lang);
+  assert(await page.locator('#preview-bar').isHidden(), 'The preview banner should stay hidden after public reload');
   assert.equal(await page.locator('#lock-preview:visible, input[type=password]').count(), 0);
   assert(!(await page.context().cookies()).some(cookie => cookie.name === 'samacheer_g12_session'));
   await page.locator('#site-home').click();

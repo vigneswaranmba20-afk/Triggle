@@ -52,6 +52,7 @@ html[lang=ta] .lang-switch #current-language{order:2}
 
 /* Preview notice + Lock preview button */
 .preview-bar{display:flex;align-items:center;justify-content:space-between;gap:.55rem;flex-wrap:wrap;margin-top:.6rem}
+.preview-bar[hidden]{display:none}
 .preview-bar #preview-note{flex:1 1 12rem;margin:0;font-size:.73rem;line-height:1.45;padding:.45rem .65rem;border-left:2px solid var(--brand-gold);background:var(--bond-tint);border-radius:0 6px 6px 0;color:var(--text-secondary)}
 .lock-preview-btn{display:inline-flex;align-items:center;gap:.38rem;min-height:44px;padding:.35rem .72rem;border:1px solid var(--bond-border);border-radius:9px;background:var(--surface-content);color:var(--text-primary);font:inherit;font-size:.77rem;font-weight:700;white-space:nowrap;flex:0 0 auto;cursor:pointer}
 .lock-preview-btn[hidden]{display:none}
@@ -137,6 +138,7 @@ p{color:var(--text-explanation)}
   transition:border-color .16s ease,background-color .16s ease;
 }
 .concept-index-card:hover{background:#FCFBF8;border-color:var(--text-navigation)}
+.concept-index-card > :only-child{grid-column:1/-1;overflow-wrap:anywhere}
 .concept-num{
   display:grid;place-items:center;width:36px;height:36px;border-radius:10px;
   background:var(--text-primary);color:var(--brand-gold-light);
