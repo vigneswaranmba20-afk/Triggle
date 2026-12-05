@@ -714,7 +714,9 @@ function complexLabs(index){
 
   const s=ComplexLabs.scenes[index];
   root.append(conceptHeading(2,'complex-lab-'+index,s.title[lang],s.subtitle[lang]));
-  window.PrismLessons?.mount(root,'complex-lab-'+index,lang);
+  const route='complex-lab-'+index;
+  const guided=index===0||index===1;
+  window.PrismLessons?.mount(root,route,lang);
 
   const brief=el('section','','card concept-brief');
   const briefGrid=el('div','','concept-brief-grid');
@@ -724,13 +726,23 @@ function complexLabs(index){
   col2.append(el('span',T('Why it works','ஏன் செயல்படுகிறது?'),'micro-label'),el('p',s.why[lang]));
   briefGrid.append(col1,col2);
   brief.append(conceptRule(s.rule),briefGrid);
-  root.append(brief);
+  if(!guided)root.append(brief);
 
-  /* 4. Interactive SVG + KaTeX exploration (zero dropdowns) */
+  /* 4. Guided exploration, before the formal rule on PRISM lesson routes. */
   const panel=el('section','','card lab');
-  panel.append(el('span',T('Interactive exploration','ஊடாடும் ஆய்வு'),'micro-label lab-prompt'));
+  if(guided){
+    panel.dataset.prismExplore=route;
+    panel.tabIndex=-1;
+    panel.setAttribute('aria-label',T('Try it yourself','நீங்களே முயல்க'));
+    panel.append(el('h2',T('Try it yourself','நீங்களே முயல்க')));
+    if(index===0)panel.append(el('p',T('Start at exponent 1. Move to 2, 3 and 4. Each step turns the arrow by 90°; after four turns it returns to 1.','அடுக்கு 1-ல் தொடங்குக. 2, 3, 4 என மாற்றுக. ஒவ்வொரு படியிலும் அம்பு 90° சுழலும்; நான்கு சுழற்சிகளுக்குப் பின் 1-க்குத் திரும்பும்.'),'nexus-guide'));
+  }else panel.append(el('span',T('Interactive exploration','ஊடாடும் ஆய்வு'),'micro-label lab-prompt'));
   s.mount(panel,lang,math);
   root.append(panel);
+  if(guided){
+    root.append(brief);
+    window.PrismLessons?.continueExploration?.(panel,route);
+  }
 
   /* 5. Common mistake to avoid */
   if(s.mistake){
