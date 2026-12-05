@@ -444,7 +444,7 @@
     });
   }
 
-  const conceptChecksOnly=chapterId=>['g9-ch4','g9-ch6','g9-ch8','g10-ch1','g10-ch8'].includes(chapterId);
+  const conceptChecksOnly=chapterId=>['g9-ch3','g9-ch4','g9-ch6','g9-ch8','g10-ch1','g10-ch8'].includes(chapterId);
 
   function grade9Stages(chapterId){
     switch(chapterId){
@@ -729,12 +729,11 @@
     const activityEntries=window.TRIGGLE_TEXTBOOK_TASKS?.[chapter.id]||[];
     const chapterKinds=inlineChecks?baseKinds.filter(kind=>kind!=='quizzes'):baseKinds;
     const kinds=activityEntries.length?[...chapterKinds,'activities']:chapterKinds;
-    const quizInConcepts=inlineChecks||matrixConcepts||['g9-ch3','g10-ch2','g10-ch3','g10-ch4','g10-ch5','g10-ch6','g10-ch7'].includes(chapter.id);
     const quizStages=stages.filter(stage=>{
       const choices=(stage.quiz||stage).choices;
       return !(stage.activity?.options&&stage.check)&&Array.isArray(choices)&&choices.length>0;
     });
-    const counts={concepts:stages.length,examples:sets.examples.length,exercises:sets.exercises.length,quizzes:quizInConcepts?0:quizStages.length,activities:activityEntries.length};
+    const counts={concepts:stages.length,examples:sets.examples.length,exercises:sets.exercises.length,quizzes:inlineChecks||matrixConcepts?0:quizStages.length,activities:activityEntries.length};
     const symbols={concepts:'concept',exercises:'exercises',quizzes:'check',activities:'explore'};
     const available={concepts:stages.length>0,examples:counts.examples>0,exercises:counts.exercises>0,quizzes:counts.quizzes>0,activities:counts.activities>0};
     const labelFor=kind=>({concepts:t.concepts,examples:t.examples,exercises:t.exercises,quizzes:t.quizzes,activities:t.activities})[kind];

@@ -110,8 +110,7 @@ html[lang="ta"] .ver-loading [lang="en"] { display: none; }
   border-radius: var(--ver-radius);
   box-shadow: none;
 }
-.ver-glyph .sidebar .chapter-link small,
-.ver-glyph .sidebar .search-field input::placeholder {
+.ver-glyph .sidebar .chapter-link small {
   color: var(--ver-muted);
   opacity: 1;
 }
@@ -180,6 +179,10 @@ body.ver-glyph.g10-ch2-type { --g10-ch2-text: var(--ver-font); }
   align-content: center;
   min-block-size: 6rem;
   padding: var(--ver-space-3);
+}
+.ver-glyph .discover-directory-list .discover-chapter {
+  min-block-size: 5rem;
+  padding-block: var(--ver-space-2);
 }
 .ver-glyph .discover-chapter .ver-emblem { grid-column: 1; grid-row: 1 / span 3; align-self: center; }
 .ver-glyph .discover-chapter :is(.discover-chapter-number, strong, .discover-chapter-meta) {

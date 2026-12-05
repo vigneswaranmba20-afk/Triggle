@@ -26,7 +26,8 @@
       "after": "after-practice-en-390.png",
       "test": "Full bank ID and option-order reconciliation, plus 5, 10 and 15-question sessions.",
       "status": "FIXED",
-      "defect": "D1"
+      "defect": "D1",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-02",
@@ -43,7 +44,8 @@
       "after": "after-practice-en-390.png",
       "test": "One red distractor, two marked options total, exact red background and bilingual label.",
       "status": "FIXED",
-      "defect": "D2"
+      "defect": "D2",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-03",
@@ -60,7 +62,8 @@
       "after": "after-practice-ta-390.png",
       "test": "One green option, exact green background, labels verified in EN and TA.",
       "status": "FIXED",
-      "defect": "D2"
+      "defect": "D2",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-04",
@@ -77,7 +80,8 @@
       "after": "after-hub-en-390.png",
       "test": "Bounds, counts, above-Exercises order and clickable route for all 12 chapters.",
       "status": "FIXED",
-      "defect": "D3"
+      "defect": "D3",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-05",
@@ -94,7 +98,8 @@
       "after": "after-hub-ta-390.png",
       "test": "Card geometry and axe checks at 390px, both languages.",
       "status": "FIXED",
-      "defect": "D3"
+      "defect": "D3",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-06",
@@ -111,7 +116,8 @@
       "after": "after-lesson-ta-390.png",
       "test": "Coordinate comparisons and ≥48px controls across the concept routes.",
       "status": "FIXED",
-      "defect": "D4"
+      "defect": "D4",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-07",
@@ -128,7 +134,8 @@
       "after": "after-legacy-en-390.png",
       "test": "Top return action, correct hash and position verified in browser journeys.",
       "status": "FIXED",
-      "defect": "D4"
+      "defect": "D4",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-08",
@@ -145,7 +152,8 @@
       "after": "after-formula-en-390.png",
       "test": "Rendered KaTeX, document width, formula dimensions, 200% text and tall-complex-expression checks.",
       "status": "FIXED",
-      "defect": "D5"
+      "defect": "D5",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-09",
@@ -162,7 +170,8 @@
       "after": "after-index-en-390.png",
       "test": "All 53 chapter neighbors checked. Chapter 1 legacy-to-Infinity Back/Forward and workshop boundaries exercised.",
       "status": "FIXED",
-      "defect": "D4"
+      "defect": "D4",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-10",
@@ -179,7 +188,8 @@
       "after": "after-results-en-390.png",
       "test": "Learn and Exam results, incorrect and unanswered totals, retry membership and accessible target.",
       "status": "FIXED",
-      "defect": "D6"
+      "defect": "D6",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-11",
@@ -196,7 +206,8 @@
       "after": "after-index-ta-390.png",
       "test": "Sequence, card copy and chevron bounds at 320px and 200% text.",
       "status": "FIXED",
-      "defect": "D7"
+      "defect": "D7",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-12",
@@ -213,7 +224,8 @@
       "after": "after-settings-en-390.png",
       "test": "Bilingual accessible names and links exercised in lesson and practice tests.",
       "status": "FIXED",
-      "defect": "D8"
+      "defect": "D8",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-13",
@@ -230,7 +242,8 @@
       "after": "after-practice-en-390.png",
       "test": "Same list DOM node and focused button, scroll delta ≤2px, prior reasoning kept open.",
       "status": "FIXED",
-      "defect": "D9"
+      "defect": "D9",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-14",
@@ -249,7 +262,8 @@
       "after": "after-lesson-ta-390.png",
       "test": "Bilingual viewport matrix, 200% cards and reader, Grade 9 and 10 reference navigation.",
       "status": "FIXED",
-      "defect": "D4"
+      "defect": "D4",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-15",
@@ -268,7 +282,8 @@
       "after": "after-legacy-en-390.png",
       "test": "Accessible names, chapter return, home deep link and cross-surface navigation.",
       "status": "FIXED",
-      "defect": "D10"
+      "defect": "D10",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-16",
@@ -287,7 +302,8 @@
       "after": "after-hub-en-390.png",
       "test": "Chapter icons, labels and action symbols reviewed in rendered browser.",
       "status": "PASS",
-      "defect": null
+      "defect": null,
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-17",
@@ -304,7 +320,8 @@
       "after": "after-workshop-en-390.png",
       "test": "One main H1 per route and bilingual workshop layout checked.",
       "status": "FIXED",
-      "defect": "D7"
+      "defect": "D7",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-18",
@@ -321,7 +338,8 @@
       "after": "after-settings-en-390.png",
       "test": "Primary action is reachable on mobile. Source filters still produce the original textbook subset.",
       "status": "FIXED",
-      "defect": "D11"
+      "defect": "D11",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-19",
@@ -338,7 +356,8 @@
       "after": "after-settings-ta-390.png",
       "test": "Original modes and bilingual labels retained. Updated navigation checked for duplicate controls.",
       "status": "FIXED",
-      "defect": "D11"
+      "defect": "D11",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-20",
@@ -355,7 +374,8 @@
       "after": "after-hub-ta-390.png",
       "test": "Two-column positions at 320–1280px and equal-width stack at 200% text.",
       "status": "FIXED",
-      "defect": "D3"
+      "defect": "D3",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-21",
@@ -374,7 +394,8 @@
       "after": "after-formula-en-390.png",
       "test": "34 bilingual staged grade-directory journeys and Grade 12 direct and neighboring question checks.",
       "status": "PASS",
-      "defect": null
+      "defect": null,
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-22",
@@ -393,7 +414,8 @@
       "after": "after-legacy-en-390.png",
       "test": "Chapter 1 cross-renderer Back/Forward, workshop history and production-build Grade 9/10 Back.",
       "status": "PASS",
-      "defect": null
+      "defect": null,
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-23",
@@ -410,7 +432,8 @@
       "after": "Candidate restores the v1 shape and full-bank reload with the same per-question options.",
       "test": "v1 migration fixture, live baseline profile capture, and full-bank reload after offline transition.",
       "status": "FIXED",
-      "defect": "D1"
+      "defect": "D1",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-24",
@@ -427,7 +450,8 @@
       "after": "after-practice-ta-390.png",
       "test": "Two selections survive English/Tamil and reload. Expanded reasoning survives language changes.",
       "status": "PASS",
-      "defect": null
+      "defect": null,
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-25",
@@ -444,7 +468,8 @@
       "after": "after-lesson-en-390.png",
       "test": "All sequence boundaries and 53 positions checked across the viewport and language matrix.",
       "status": "FIXED",
-      "defect": "D4"
+      "defect": "D4",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-26",
@@ -463,7 +488,8 @@
       "after": "after-practice-en-390.png",
       "test": "Keyboard jump target stays below header. Staged mobile header checks and workshop dock geometry.",
       "status": "PASS",
-      "defect": null
+      "defect": null,
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-27",
@@ -482,7 +508,8 @@
       "after": "after-figure-ta-390.png",
       "test": "Accessible chart alt/caption, prompt and figure bounds, 18 unique interactive scene models and figure suites.",
       "status": "PASS",
-      "defect": null
+      "defect": null,
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-28",
@@ -500,7 +527,8 @@
       "after": "reference-g12-public-paper-ta-390.png",
       "test": "Exam browser checks at eight widths and staged stale-cache migration.",
       "status": "PASS",
-      "defect": null
+      "defect": null,
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-29",
@@ -517,7 +545,8 @@
       "after": "after-practice-en-390.png",
       "test": "axe WCAG tags, keyboard activation and focus, option grouping and target bounds.",
       "status": "FIXED",
-      "defect": "D9"
+      "defect": "D9",
+      "test_result": "PASS"
     },
     {
       "id": "ZEN-30",
@@ -533,10 +562,11 @@
       "root_cause": "Existing build.py, service-worker.template, Cloudflare mirror and Android inclusion policy.",
       "severity": "NONE",
       "before": "Live baseline worker f3a6a80154159eef and a real v1 practice record.",
-      "after": "Candidate build has a new asset revision. Native policy checks and browser WebView simulation completed.",
-      "test": "Service-worker revision and online/offline tests, Android policy and staged auth. Production deploy check awaits release.",
-      "status": "BLOCKED",
-      "defect": null
+      "after": "Production revision 79dea909563507d3 on 95fa97366a8c1314e7b582e00abf97f4c474b799. A previously cached production browser preserved the real v1 answer.",
+      "test": "Fresh and cached production profiles passed. Nine release assets matched, old worker cache was replaced and the checked answer survived offline. Android policy and browser simulation passed.",
+      "status": "PASS",
+      "defect": null,
+      "test_result": "PASS"
     }
   ],
   "defects": {
@@ -592,12 +622,20 @@
     ]
   },
   "release": {
-    "production_status": "pending",
+    "production_status": "deployed and verified",
     "live_baseline_asset_revision": "f3a6a80154159eef",
     "url": "https://samacheermaths.in/site/g12-preview/",
     "implementation_commit": "3083dd3a92312f257b4e66cd90dd13aa76fdd8fd",
     "candidate_asset_revision": "79dea909563507d3",
-    "pull_request": "https://github.com/vigneswaranmba20-afk/Triggle/pull/572"
+    "pull_request": "https://github.com/vigneswaranmba20-afk/Triggle/pull/572",
+    "tested_pr_head": "dfbf8363323c5fa1f3ef31c48d1ac4c17ad3775e",
+    "deployed_commit": "95fa97366a8c1314e7b582e00abf97f4c474b799",
+    "pr_quality_run": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47477759429",
+    "pr_cloudflare_preflight_run": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47477759430",
+    "main_quality_run": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47479976277",
+    "production_mirror_run": "https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/47482375033",
+    "fresh_smoke": "PASS, English/Tamil full-bank Exam and byte matches on 9 assets",
+    "warm_smoke": "PASS, cached version replaced, v1 answer survives language and offline reload"
   },
   "routes_audited": {
     "total": 1434,
@@ -608,5 +646,93 @@
     },
     "grades_9_and_10": 87,
     "public_exam": 3
+  },
+  "checkpoint_status_counts": {
+    "FIXED": 22,
+    "PASS": 8
+  },
+  "minimalism_extension": {
+    "baseline_commit": "95fa97366a8c1314e7b582e00abf97f4c474b799",
+    "starting_worktree": "clean",
+    "route_types_reviewed": 19,
+    "language_samples_per_build": 38,
+    "rendered_before_after_samples": 76,
+    "languages": [
+      "en",
+      "ta"
+    ],
+    "widths_px": [
+      320,
+      360,
+      390,
+      412,
+      430,
+      768,
+      1280
+    ],
+    "related_checkpoints": [
+      "ZEN-12",
+      "ZEN-17",
+      "ZEN-18",
+      "ZEN-19",
+      "ZEN-20",
+      "ZEN-21",
+      "ZEN-28",
+      "ZEN-29",
+      "ZEN-30"
+    ],
+    "defects_fixed_by_severity": {
+      "low": 5
+    },
+    "defects": [
+      {
+        "finding": "Visible search prompts",
+        "route": "Grades 9 and 10 directory and drawer",
+        "status": "FIXED"
+      },
+      {
+        "finding": "Duplicate fallback chapter jump copy",
+        "route": "Grades 9 and 10 fallback hub",
+        "status": "FIXED"
+      },
+      {
+        "finding": "Directory badge and card spacing",
+        "route": "Grades 9 and 10 directory",
+        "status": "FIXED"
+      },
+      {
+        "finding": "Empty Algebra quiz entry",
+        "route": "Grade 9 Chapter 3 hub and drawer",
+        "status": "FIXED"
+      },
+      {
+        "finding": "Incorrect quiz availability",
+        "route": "Grade 10 Chapters 2–7 hubs",
+        "status": "FIXED"
+      }
+    ],
+    "grade_10_quiz_counts_chapters_2_to_7": [
+      15,
+      14,
+      12,
+      12,
+      10,
+      9
+    ],
+    "grade_12_pack": {
+      "byte_identical_to_baseline": true,
+      "eligible_mcqs": 363,
+      "source_holds": 30,
+      "revision": "79dea909563507d3"
+    },
+    "visual_quality": {
+      "before": 6,
+      "after": 10,
+      "maximum": 10
+    },
+    "release": {
+      "status": "pending GitHub gates and production smoke",
+      "candidate_site_revision": "b35d51b1e3112d82"
+    }
   }
 }

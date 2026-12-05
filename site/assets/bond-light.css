@@ -173,7 +173,7 @@ body { background: var(--bond-ivory); color: var(--bond-graphite); }
 .welcome h1 { color: var(--bond-graphite); }
 .discover-class-switch, .discover-class-switch span,
 .discover-grade-copy b, .discover-chapter strong { color: var(--bond-graphite); }
-.discover-class-count, .discover-class-options {
+.discover-class-options {
   background: var(--bond-tint); border-color: var(--bond-border);
   color: var(--bond-muted);
 }
