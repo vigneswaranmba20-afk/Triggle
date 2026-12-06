@@ -50,6 +50,18 @@ def main(url, screenshots, live_media):
                         expect(page.locator("main video")).to_have_count(0)
                         buttons = page.locator("[data-lesson]")
                         assert buttons.count() == len(entry["videoIds"]), route
+                        if entry["videoIds"]:
+                            expect(page.locator(".prism-journey")).to_be_visible()
+                            assert all(button.is_visible() for button in buttons.all()), (width, lang, route)
+                            expect(page.locator(".prism-thumb")).to_have_count(len(entry["videoIds"]))
+                            assert buttons.evaluate_all("""cards => cards.every(card =>
+                                card.getBoundingClientRect().height >= 44 &&
+                                card.getBoundingClientRect().right <= innerWidth + 1)""")
+                        if identifier == "complex-lab-1" and width == 390:
+                            expect(page.locator(".prism-journey-stats")).to_contain_text("5:55")
+                            expect(page.locator(".prism-progress")).to_have_attribute("max", "3")
+                            expect(page.locator(".prism-path")).to_have_count(0)
+                            page.locator(".prism-journey").screenshot(path=str(screenshots / f"journey-{lang}-{width}.png"))
                         check = page.locator("main section").filter(has_text="Show the answer" if lang == "en" else "விடையைக் காண்க")
                         details = check.locator("details").first
                         assert details.count() and details.get_attribute("open") is None, route
@@ -123,7 +135,32 @@ def main(url, screenshots, live_media):
                             if formula.evaluate("(el)=>el.scrollWidth>el.clientWidth+1"):
                                 expect(formula).to_have_attribute("tabindex", "0")
                 page.reload()
+                if page.locator("html").get_attribute("lang") != "en":
+                    page.locator("#language").click()
+                page.evaluate("location.hash='complex-lab-1'")
+                expect(page.locator("main")).to_have_attribute("data-route", "complex-lab-1")
+                expect(page.locator(".prism-count")).to_have_text("0/3 completed")
+                first = page.locator('[data-lesson="002"]')
+                second = page.locator('[data-lesson="003"]')
+                first.click()
+                player = page.locator("main video")
+                # Synthetic completion checks UI and persistence without requiring a full-length video.
+                player.evaluate("(v)=>v.dispatchEvent(new Event('ended'))")
+                expect(page.locator(".prism-count")).to_have_text("1/3 completed")
+                expect(page.locator(".prism-progress")).to_have_js_property("value", 1)
+                expect(first.locator(".prism-step")).to_contain_text("Completed")
+                expect(second.locator(".prism-step")).to_contain_text("Up next")
+                expect(page.locator(".prism-next")).to_contain_text("The Argand plane")
+                expect(player).to_have_attribute("src", next(row["src"] for row in media if row["id"] == "002"))
+                page.locator(".prism-next").click()
+                expect(second).to_have_attribute("aria-expanded", "true")
+                assert player.evaluate("(v)=>v.paused && !v.autoplay")
+                page.locator(".prism-close").click()
+                expect(second).to_be_focused()
+                page.reload()
+                expect(page.locator(".prism-count")).to_have_text("1/3 completed")
                 page.locator("#language").click()
+                expect(page.locator(".prism-progress")).to_have_js_property("value", 1)
                 for video in media:
                     page.evaluate("(route)=>location.hash=route", video["lessonRoute"])
                     target = page.locator(f'[data-lesson="{video["id"]}"]')
