@@ -116,7 +116,10 @@ function createPlan(ctx, provenance, mode = 'web', options = {}) {
     id, setupClass: id === 'g12-preview' ? 'chromium-python' : 'tooling', seconds: null,
     tests: selected.filter(task => task.group === id).map(task => task.id),
   }));
-  const assigned = schedule(selected.filter(task => task.group === 'browser'), provenance.history);
+  // Two browser lanes fit under the measured Grade 12 preview critical path
+  // for this scope, so another copy of browser setup does not buy gate time.
+  const assigned = schedule(selected.filter(task => task.group === 'browser'), provenance.history,
+    strategy === targeted ? 2 : maxLanes);
   lanes.push(...assigned.lanes);
   return {
     version: 1, ...ctx, mode, digest,
@@ -150,6 +153,7 @@ function verifyPlan(plan, ctx, {forceFull = false} = {}) {
   if (plan.strategy === targeted) {
     assert(canTarget(ctx, plan.mode, plan.base, plan.fallback, plan.changes, forceFull), 'Targeted execution is ineligible');
     assert.equal(projection.tier, 'Express');
+    assert(plan.lanes.length <= fixed.length + 2, 'Too many targeted browser lanes');
     assert(Array.isArray(plan.changedDifficultyIds) && plan.changedDifficultyIds.length > 0 &&
       plan.changedDifficultyIds.every(id => typeof id === 'string' && questionId.test(id)) &&
       new Set(plan.changedDifficultyIds).size === plan.changedDifficultyIds.length, 'Missing or invalid difficulty proof');
@@ -226,6 +230,7 @@ function runLane(plan, checksum, laneId, target) {
   fs.mkdirSync(work, {recursive: true});
   const env = {
     ...process.env, GITHUB_SHA: plan.sha, HYPERDRIVE_WORK: work, TRIGGLE_REQUIRE_MIGRATION_HISTORY: '1',
+    HYPERDRIVE_G12_DIFFICULTY_IDS: JSON.stringify(plan.changedDifficultyIds),
     PAGES_STAGE: path.join(work, 'pages'),
     G12_STAGE: path.join(work, 'g12-release'),
     G12_SCREENSHOTS: path.join(work, 'g12-screenshots'),
