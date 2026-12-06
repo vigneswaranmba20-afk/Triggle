@@ -28,3 +28,9 @@
 For an owner preview, build to a directory outside the checkout and serve the Grade 12 output under `/site/g12-preview/`. Navigation, formulas, exercises and the text fallback were verified in the isolated reader. The 200% run found oversize equations in the conjugate, reciprocal and Descartes lessons. Authored line breaks resolved the overflow in both languages. [Reciprocal equation at 200% English](screenshots/reciprocal-en-200percent.png) · [Reciprocal equation at 200% Tamil](screenshots/reciprocal-ta-200percent.png)
 
 At 360 CSS px, with 150 ms latency, 1.6 Mbit/s download, 4× CPU slowdown and a cold cache, the first formula appeared after 21.82 s and 21.74 s in two Fusion samples. Comparable established-reader runs took 21.42 s and 21.76 s. This confirmed slow initial loads under those conditions in both builds. The tested student action and Playwright assertion took 0.24 s and 0.35 s, and no MP4 loaded before intent. These are local emulation samples. Screen reader and real-device review, full audio review, post-integration CI and live production verification remain release work.
+
+## Owner-approved production rollout
+
+The owner signed off on the Fusion release and requested deployment. Production now selects Fusion through `G12_PRISM_FUSION_RELEASE` and retains the released INFINITY reader. The release uses PR #589 and the existing GitHub quality gate and Cloudflare publication workflow. The other active draft branches remain separate and their overlapping changes will require reconciliation before they can land.
+
+The 2025 English and Tamil source comparison, chapter browser checks, and mapped video checks are recorded above. Owner release acceptance is distinct from an independent Tamil editorial review or a complete narration and accessibility audit.

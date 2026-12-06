@@ -56,6 +56,17 @@ python3 site/tools/adapt_cloudflare_release.py "$G12_STAGE"
 node --input-type=module --check < "$G12_STAGE"/_worker.js
 }
 
+fusion_browser() {
+  local legacy="$G12_STAGE/../g12-ch2-legacy"
+  python3 development/g12/build.py --infinity-review "$legacy"
+  cmp "$legacy/questions.json" "$G12_STAGE/site/g12-preview/questions.json"
+  python3 development/g12/test_ch2_browser.py "$legacy" "$G12_SCREENSHOTS"
+  if [[ -f "$G12_STAGE/site/g12-preview/prism-fusion-lessons.js" ]]; then
+    python3 development/g12/prism_fusion/test_math.py
+    python3 development/g12/prism_fusion/test_browser.py "$G12_STAGE/site/g12-preview" "$G12_SCREENSHOTS/fusion"
+  fi
+}
+
 trace_render() {
 if ! command -v ffmpeg >/dev/null || ! fc-list | grep -F 'DejaVu Sans' >/dev/null; then
   sudo apt-get update -qq
@@ -109,6 +120,7 @@ infinity_browser() {
 case "${1:-}" in
   trace-render) trace_render ;;
   g12-stage) stage_g12 ;;
+  fusion-chromium) fusion_browser ;;
   infinity-chromium) infinity_browser chromium ;;
   infinity-webkit) infinity_browser webkit ;;
   pages)

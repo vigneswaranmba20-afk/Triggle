@@ -2,6 +2,12 @@
 
 const assert = require('node:assert/strict');
 const {chromium, webkit} = require('playwright');
+const fusion = process.argv.includes('--fusion')
+  ? require('../../../docs/curriculum/grade-12/prism-fusion/coverage.json').concepts.map(entry => ({
+    ...entry, route: entry.id.startsWith('complex-lab-') ? entry.id : 'concept/' + entry.id
+  }))
+  : [];
+const fusionRoutes = new Set(fusion.map(entry => entry.route));
 
 async function checkConceptCardWidth(page, route) {
   const clippedCards = await page.locator('.concept-index-card').evaluateAll(cards => cards.filter(card => {
@@ -148,6 +154,7 @@ async function check(base, engine) {
       await page.evaluate(() => document.getElementById('resize-formula-probe').remove());
       await page.setViewportSize({width: 390, height: 844});
       const data = await page.evaluate(() => window.InfinityContent);
+      assert.equal(await page.evaluate(() => Boolean(window.PrismFusion)), fusion.length > 0, 'Fusion release mode');
       assert(data, 'INFINITY content is unavailable at ' + base.href);
       const concepts = [...data.legacyConcepts, ...data.lessons];
       assert.equal(data.lessons.length, 34);
@@ -167,7 +174,9 @@ async function check(base, engine) {
         await go(index);
         assert.equal(await page.locator('main h1').textContent(), conceptTitle, index);
         const links = await page.locator('.concept-index a').evaluateAll(nodes => nodes.map(node => node.hash.slice(1)));
-        assert.deepEqual(links, concepts.filter(entry => entry.chapter === chapter).map(routeFor), index);
+        const released = fusion.filter(entry => entry.chapter === chapter);
+        const expected = released.length ? released : concepts.filter(entry => entry.chapter === chapter);
+        assert.deepEqual(links, expected.map(routeFor), index);
         await checkConceptCardWidth(page, index);
       }
 
@@ -271,7 +280,7 @@ async function check(base, engine) {
         }
         const practiceRoute = 'practice/' + entry.id;
         assert(await page.locator('main a[href="#' + practiceRoute + '"]').count(), entry.id);
-        if (entry.scene) {
+        if (entry.scene && !fusionRoutes.has(routeFor(entry))) {
           const workspace = page.locator('main > .infinity-panel > .study-workspace');
           await checkInputs(workspace, entry.scene, language);
           scenes++;
@@ -290,9 +299,11 @@ async function check(base, engine) {
           checked.add(id);
         }
       }
-      assert.equal(passages, 50, language + ' authored lesson passages');
-      assert.equal(workedSteps, 38, language + ' authored worked steps');
-      assert.equal(scenes, 34);
+      if (!fusion.length) {
+        assert.equal(passages, 50, language + ' authored lesson passages');
+        assert.equal(workedSteps, 38, language + ' authored worked steps');
+      }
+      assert.equal(scenes, 34 - concepts.filter(entry => entry.scene && fusionRoutes.has(routeFor(entry))).length);
       assert.equal(data.items.length, 143);
       assert.equal(checked.size, 143);
       const heldLinks = new Set();
@@ -339,6 +350,13 @@ async function check(base, engine) {
       }
       assert.equal(data.textbookHolds.length, 30);
       assert.deepEqual(heldLinks, new Set(data.textbookHolds));
+      for (const {route, videoIds} of fusion) {
+        await go(route);
+        assert.deepEqual(await page.locator('main [data-lesson]').evaluateAll(nodes =>
+          nodes.map(node => node.dataset.lesson).sort()), [...videoIds].sort(), route);
+        assert(await page.locator('main .katex').count(), route);
+        assert.equal(await page.locator('main video').count(), 0, route);
+      }
       assert.deepEqual(errors, []);
       console.log(`PASS ${engine.name()} ${language} · ${base.origin} · 12 chapter concept indexes, 53 concept routes, ${scenes} scenes, 143 MCQ answers, 12 full chapter banks, Exam and 30 held links`);
       await page.close();

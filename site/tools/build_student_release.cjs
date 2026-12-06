@@ -363,7 +363,7 @@ function buildStudentRelease(out, {androidRelease} = {}) {
       const dest = path.join(out,'g12-preview');
       assert(!fs.existsSync(dest),'Use a fresh staging copy for Grade 12 preview');
       fs.cpSync(built,dest,{recursive:true});
-      for (const marker of ['.g12-preview', '.infinity-review']) fs.rmSync(path.join(dest,marker),{force:true});
+      for (const marker of ['.g12-preview', '.infinity-review', '.prism-fusion-review']) fs.rmSync(path.join(dest,marker),{force:true});
       assert(fs.existsSync(path.join(dest,'questions.json')),'Missing Grade 12 data');
     } finally { fs.rmSync(temporary,{recursive:true,force:true}); }
   }
@@ -378,8 +378,11 @@ function buildStudentRelease(out, {androidRelease} = {}) {
       const entry = fs.readFileSync(library, 'utf8');
       const marker = '<section class="vl-filters" id="vlFilters"';
       assert(entry.includes(marker), 'Missing video library insertion point');
+      const fusion = fs.existsSync(path.join(out, 'g12-preview', 'prism-fusion-lessons.js'));
+      const route = fusion ? 'concepts-2' : 'chapter-2';
+      const label = fusion ? 'Class 12 · Complex Numbers · Visual lessons' : 'Class 12 · Complex Numbers · 5 visual lessons';
       fs.writeFileSync(library, entry.replace(marker,
-        '<a id="vlPrismCollection" class="spotlight-btn-secondary" href="../g12-preview/#chapter-2">Class 12 · Complex Numbers · 5 visual lessons →</a>\n  ' + marker));
+        `<a id="vlPrismCollection" class="spotlight-btn-secondary" href="../g12-preview/#${route}">${label} →</a>\n  ` + marker));
     }
   }
   const html = androidRelease || grade12Mode === 'PUBLIC' ? read('index.html').replace(/<dialog id="g12ComingSoonDialog"[\s\S]*?<\/dialog>\s*/, '') : read('index.html');

@@ -1,8 +1,11 @@
-"""Exercise the chapter journeys against a served --prism-fusion-review build."""
+"""Exercise the chapter journeys against a Fusion build or live URL."""
 import argparse
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import json
 import os
 from pathlib import Path
+from threading import Thread
 
 from playwright.sync_api import expect, sync_playwright
 
@@ -164,4 +167,14 @@ if __name__ == "__main__":
     cli.add_argument("screenshots", type=Path)
     cli.add_argument("--live-media", action="store_true")
     args = cli.parse_args()
-    main(args.url, args.screenshots, args.live_media)
+    if args.url.startswith(("http://", "https://")):
+        main(args.url, args.screenshots, args.live_media)
+    else:
+        directory = Path(args.url).resolve(strict=True)
+        handler = partial(SimpleHTTPRequestHandler, directory=str(directory))
+        with ThreadingHTTPServer(("127.0.0.1", 0), handler) as server:
+            Thread(target=server.serve_forever, daemon=True).start()
+            try:
+                main(f"http://127.0.0.1:{server.server_port}/", args.screenshots, args.live_media)
+            finally:
+                server.shutdown()

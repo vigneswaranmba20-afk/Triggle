@@ -85,7 +85,6 @@ module.exports = {
   ],
   student: [
     'python development/g12/test_browser.py /tmp/samacheer-release/site/g12-preview /tmp/g12-screenshots',
-    'python development/g12/test_ch2_browser.py /tmp/samacheer-release/site/g12-preview /tmp/g12-screenshots',
     'python development/g12/test_ch3_browser.py /tmp/samacheer-release/site/g12-preview',
     'python development/g12/test_ch4_browser.py /tmp/samacheer-release/site/g12-preview',
     'python development/g12/test_ch5_browser.py /tmp/samacheer-release/site/g12-preview',

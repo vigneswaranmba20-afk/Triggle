@@ -26,11 +26,11 @@ def content():
     assert len({r['id'] for r in rows})==len(rows)
     return rows
 
-def production_infinity_enabled(config=HERE/'production.env'):
-    key = 'G12_INFINITY_RELEASE='
+def production_release_enabled(name, config=HERE/'production.env'):
+    key = name + '='
     values = [line[len(key):].strip() for line in config.read_text().splitlines() if line.startswith(key)]
     if len(values) != 1 or values[0] not in {'HOLD', 'RELEASED'}:
-        raise ValueError('Set G12_INFINITY_RELEASE to HOLD or RELEASED in production.env')
+        raise ValueError(f'Set {name} to HOLD or RELEASED in production.env')
     return values[0] == 'RELEASED'
 
 
@@ -118,5 +118,9 @@ if __name__=='__main__':
     mode.add_argument('--prism-fusion-review', action='store_true', help='Include the Chapters 2–3 Fusion review')
     mode.add_argument('--production', action='store_true', help='Use the versioned Grade 12 content release setting')
     args = parser.parse_args()
-    include_infinity = production_infinity_enabled() if args.production else args.infinity_review
-    print(f"Built Grade 12 reader; {build(args.output, infinity_review=include_infinity, prism_fusion_review=args.prism_fusion_review):,} bytes before service worker.")
+    include_infinity = production_release_enabled('G12_INFINITY_RELEASE') if args.production else args.infinity_review
+    include_fusion = production_release_enabled('G12_PRISM_FUSION_RELEASE') if args.production else args.prism_fusion_review
+    if args.production and include_fusion and not include_infinity:
+        parser.error('PRISM Fusion requires the INFINITY chapter reader in production')
+    size = build(args.output, infinity_review=include_infinity, prism_fusion_review=include_fusion)
+    print(f"Built Grade 12 reader; {size:,} bytes before service worker.")
