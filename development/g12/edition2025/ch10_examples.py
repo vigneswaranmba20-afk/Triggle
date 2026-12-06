@@ -100,16 +100,16 @@ def records():
            [b("Find the differential equation of the family of circles passing through the points «(a, 0)» and «(-a, 0)».",
               "«(a, 0)» மற்றும் «(-a, 0)» எனும் புள்ளிகள் வழியாகச் செல்லும் வட்டத் தொகுதியின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.")],
            [
-               b("Any circle through «(\\pm a, 0)» has centre «(0, b)» on the «y»-axis and radius «\\sqrt{a^2 + b^2}». Differentiate and eliminate «b».",
-                 "«(\\pm a, 0)» வழிச் செல்லும் வட்டத்தின் மையம் «y»-அச்சில் «(0, b)» ஆகவும் ஆரம் «\\sqrt{a^2 + b^2}» ஆகவும் இருக்கும். வகையிட்டு «b»-ஐ நீக்குக.",
-                 r"\begin{aligned} x^2 + (y - b)^2 &= a^2 + b^2 \\ 2x + 2(y - b)\dfrac{dy}{dx} &= 0 \implies b = y + \dfrac{x}{y^{\prime}} \end{aligned}"),
-               b("Substitute «b» back into the circle equation and clear denominators.",
-                 "«b» மதிப்பை வட்டச் சமன்பாட்டில் பிரதியிட்டுச் சுருக்குக.",
-                 r"x^2 + \left(-\dfrac{x}{y^{\prime}}\right)^2 = a^2 + \left(y + \dfrac{x}{y^{\prime}}\right)^2 \implies (x^2 - y^2 - a^2)\dfrac{dy}{dx} - 2xy = 0")
+               b("The perpendicular bisector of the two distinct points is the y-axis. Write the circle with centre «(0,b)», expand, and differentiate.",
+                 "கொடுக்கப்பட்ட வெவ்வேறு புள்ளிகளை இணைக்கும் கோட்டுத்துண்டின் மையக்குத்துக்கோடு y-அச்சு. மையம் «(0,b)» எனக் கொண்டு வட்டச் சமன்பாட்டை விரிவாக்கி வகையிடுக.",
+                 "\\begin{aligned} x^2+(y-b)^2 &= a^2+b^2 \\\\ x^2+y^2-a^2 &= 2by \\\\ x+yy^{\\prime} &= by^{\\prime} \\end{aligned}"),
+               b("Multiply the expanded equation by «y′» and the derivative equation by «2y». Their right sides agree.",
+                 "விரிவாக்கிய சமன்பாட்டை «y′»-ஆலும் வகையிட்ட சமன்பாட்டை «2y»-ஆலும் பெருக்குக. இவற்றின் வலப்பக்கங்கள் சமம்.",
+                 "(x^2+y^2-a^2)y^{\\prime}=2y(x+yy^{\\prime})")
            ],
            [
-               b("Expanding gives «x^2 + \\frac{x^2}{(y^{\\prime})^2} = a^2 + y^2 + \\frac{2xy}{y^{\\prime}} + \\frac{x^2}{(y^{\\prime})^2}», where «\\frac{x^2}{(y^{\\prime})^2}» cancels cleanly.",
-                 "விரிவுபடுத்தும்போது «\\frac{x^2}{(y^{\\prime})^2}» உறுப்பு இருபுறமும் நீங்கி எளிய முதல் வரிசைச் சமன்பாடு கிடைக்கிறது.")
+               b("Collect the terms containing «y′». This elimination also works at a horizontal tangent, where «y′=0».",
+                 "«y′» உள்ள உறுப்புகளை ஒன்றுசேர்க்க. கிடைமட்டத் தொடுகோட்டில் «y′=0» ஆனாலும் இந்நீக்கல் முறை பொருந்தும்.")
            ],
            b("Differential equation:", "வகைக்கெழுச் சமன்பாடு:", r"(x^2 - y^2 - a^2)\dfrac{dy}{dx} - 2xy = 0")),
 
@@ -126,7 +126,9 @@ def records():
                b("Assuming «x \\neq 0» and «y \\neq 0» (or writing «2x\\frac{dy}{dx} - y = 0»), the single parameter «a» is eliminated in one differentiation.",
                  "«2x\\frac{dy}{dx} - y = 0» எனவும் எழுதலாம்; ஒரு மாறிலி «a» ஒரு வகையிடலில் நீக்கப்படுகிறது.")
            ],
-           b("Differential equation:", "வகைக்கெழுச் சமன்பாடு:", r"\dfrac{dy}{dx} = \dfrac{y}{2x}")),
+           b("Differential equation on each differentiable branch",
+             "வகையிடத்தக்க ஒவ்வொரு கிளைக்குமான வகைக்கெழுச் சமன்பாடு",
+             "2x\\dfrac{dy}{dx}-y=0")),
 
         # Example 10.6
         ex(6,
@@ -244,7 +246,9 @@ def records():
                b("Checking back: differentiating «y^3 = 4(1 + x^3)» gives «3y^2 y^{\\prime} = 12x^2 \\implies y^{\\prime} = \\frac{4x^2}{y^2} = \\frac{x^2 y}{1+x^3}».",
                  "சரிபார்ப்பு: «y^3 = 4(1 + x^3)»-ஐ வகையிட «y^{\\prime} = \\frac{x^2 y}{1+x^3}» கிடைக்கிறது.")
            ],
-           b("Particular solution:", "சிறப்புத் தீர்வு:", r"y^3 = 4(1 + x^3)")),
+           b("The solution interval containing «x=1» is «x>-1».",
+             "«x=1» உள்ளடங்கிய தீர்வு இடைவெளி «x>-1».",
+             "y^3 = 4(1 + x^3)")),
 
         # Example 10.13
         ex(13,
@@ -335,10 +339,12 @@ def records():
                  r"\dfrac{2v}{v^2 - 1}\,dv = \dfrac{dx}{x} \implies \log|v^2 - 1| = \log|x| + \log C \implies \dfrac{y^2}{x^2} - 1 = kx \implies y^2 - x^2 = k x^3")
            ],
            [
-               b("Note that «v = \\pm 1» («y = \\pm x») corresponds to «k = 0» in «y^2 - x^2 = kx^3».",
-                 "«y = \\pm x» என்ற தீர்வுகள் «k = 0» எனும்போது «y^2 - x^2 = kx^3»-இல் அடங்கும்.")
+               b("The choices «v=1» and «v=-1» give the two lines at «k=0». The original differential form also vanishes along the vertical line «x=0», where x cannot be used as the independent variable.",
+                 "«v=1», «v=-1» எனில் «k=0»-க்குரிய இரு நேர்கோடுகள் கிடைக்கும். «x=0» என்ற செங்குத்துக் கோட்டிலும் மூல வகையீட்டு வடிவம் பூச்சியமாகிறது. அங்கு x-ஐச் சாரா மாறியாகப் பயன்படுத்த முடியாது.")
            ],
-           b("General solution:", "பொதுத் தீர்வு:", r"y^2 - x^2 = k x^3")),
+           b("The implicit family, together with the vertical solution «x=0», is",
+             "«x=0» என்ற செங்குத்துத் தீர்வுடன் உட்படு வடிவத் தீர்வுக் குடும்பம்",
+             "y^2 - x^2 = k x^3")),
 
         # Example 10.18
         ex(18,
@@ -355,10 +361,12 @@ def records():
                  "«x = 1, y = 0» எனில் «C = 1».")
            ],
            [
-               b("Checking «y + \\sqrt{x^2 + y^2} = x^2» at «x = 1, y = 0» gives «1 = 1», and solving for «y» yields «y = \\frac{x^2 - 1}{2}» for «x > 0».",
-                 "«y + \\sqrt{x^2 + y^2} = x^2» என்பதை «x > 0»-க்கு «y = \\frac{x^2 - 1}{2}» எனவும் எழுதலாம்.")
+               b("On «x>0» the relation gives «y=(x^2-1)/2». This polynomial extends through zero: «y^{\\prime}=x» and «\\sqrt{x^2+y^2}=(x^2+1)/2», so it satisfies the original equation for every real x.",
+                 "«x>0» எனில் இத்தொடர்பிலிருந்து «y=(x^2-1)/2» கிடைக்கும். இப்பல்லுறுப்புச் சார்பை பூச்சியம் வழியாகவும் நீட்டிக்கலாம். «y^{\\prime}=x», «\\sqrt{x^2+y^2}=(x^2+1)/2» என்பதால் அனைத்து மெய் x-க்கும் மூலச் சமன்பாடு பொருந்துகிறது.")
            ],
-           b("Particular solution:", "சிறப்புத் தீர்வு:", r"y + \sqrt{x^2 + y^2} = x^2")),
+           b("A particular solution satisfying «y(1)=0» is",
+             "«y(1)=0» என்ற நிபந்தனையை நிறைவு செய்யும் ஒரு சிறப்புத் தீர்வு",
+             "y=\\dfrac{x^2-1}{2}")),
 
         # Example 10.19
         ex(19,
@@ -376,8 +384,8 @@ def records():
                  r"\log\left|y^2 + 2xy + 2x^2\right| - 4\tan^{-1}\left(\dfrac{x + y}{x}\right) = k")
            ],
            [
-               b("Notice «v^2 + 2v + 2 = (v+1)^2 + 1 \\ge 1 > 0», so the denominator never vanishes.",
-                 "«v^2 + 2v + 2 = (v+1)^2 + 1 \\ge 1 > 0» என்பதால் பகுதி எப்போதும் பூச்சியமாகாது.")
+               b("The quadratic «(v+1)^2+1» is positive. On an arc crossing «x=0» away from the origin, use a continuous polar angle of the point «(x,x+y)» in place of the principal arctangent. Its tangent is «(x+y)/x» wherever «x\\ne0».",
+                 "«(v+1)^2+1» எப்போதும் மிகை. ஆதிப்புள்ளி தவிர வேறு இடத்தில் «x=0»-ஐக் கடக்கும் வில் ஒன்றில், முதன்மைத் தலைகீழ் டேன்ஜென்டுக்குப் பதிலாக «(x,x+y)» என்ற புள்ளியின் தொடர் துருவக் கோணத்தைப் பயன்படுத்தலாம். «x\\ne0» எனில் அதன் டேன்ஜென்ட் «(x+y)/x».")
            ],
            b("General solution:", "பொதுத் தீர்வு:", r"\log\left|y^2 + 2xy + 2x^2\right| - 4\tan^{-1}\left(\dfrac{x + y}{x}\right) = k")),
 
@@ -448,8 +456,8 @@ def records():
                  r"\begin{aligned} \mu &= \dfrac{1}{x\cos x},\qquad \frac{\mu'}{\mu}=\tan x-\frac1x \\ \dfrac{y}{x\cos x} &= \int (x\cos x)\dfrac{1}{x\cos x}\,dx + C = x + C \implies y = x^2\cos x + Cx\cos x \end{aligned}")
            ],
            [
-               b("Valid on intervals where «x \\neq 0» and «\\cos x \\neq 0».",
-                 "«x \\neq 0» மற்றும் «\\cos x \\neq 0» ஆகும் இடைவெளிகளில் இத்தீர்வு பொருந்தும்.")
+               b("The integrating factor needs «x\\ne0» and «\\cos x\\ne0». The final expression also satisfies the original undivided equation at «x=0», where it gives «y=0».",
+                 "தொகையீட்டுக் காரணிக்கு «x\\ne0», «\\cos x\\ne0» தேவை. இறுதிக் கோவை «x=0»-இல் «y=0» எனத் தருவதால் வகுக்கப்படாத மூலச் சமன்பாடு அங்கும் நிறைவடைகிறது.")
            ],
            b("General solution:", "பொதுத் தீர்வு:", r"y = x^2\cos x + Cx\cos x")),
 
@@ -484,8 +492,8 @@ def records():
                  r"\begin{aligned} y(1 + x^3)^2 &= \int (1 + x^2)(1 + x^3)\,dx + C = \int (1 + x^2 + x^3 + x^5)\,dx + C \\ &= x + \dfrac{x^3}{3} + \dfrac{x^4}{4} + \dfrac{x^6}{6} + C \end{aligned}")
            ],
            [
-               b("Both «y(1+x^3)^2 = x + \\frac{x^3}{3} + \\frac{x^4}{4} + \\frac{x^6}{6} + C» and its explicit form dividing by «(1+x^3)^2» are equivalent for «x \\neq -1».",
-                 "«x \\neq -1» எனும்போது «y(1+x^3)^2» வடிவமும் «(1+x^3)^2»-ஆல் வகுக்கப்பட்ட வடிவமும் சமானமானவை.")
+               b("At «x=-1» the original equation requires «6y=2». Only «C=11/12» cancels the double zero in the denominator. That solution extends through the point with «y(-1)=1/3».",
+                 "«x=-1» எனில் மூலச் சமன்பாடு «6y=2» எனக் கொடுக்கிறது. «C=11/12» எனில் மட்டுமே பகுதியின் இரட்டைப் பூச்சியம் நீங்கும். அத்தீர்வை «y(-1)=1/3» என அப்புள்ளி வழியாக நீட்டிக்கலாம்.")
            ],
            b("General solution:", "பொதுத் தீர்வு:",
              r"y(1 + x^3)^2 = x + \dfrac{x^3}{3} + \dfrac{x^4}{4} + \dfrac{x^6}{6} + C")),
