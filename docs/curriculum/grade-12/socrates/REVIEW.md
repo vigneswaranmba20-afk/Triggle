@@ -1,6 +1,6 @@
 # Project Socrates V1.0 Phase 01
 
-The review build replaces the lesson body on two existing Grade 12 routes. Each starts with a prediction, brings in notation when it solves a problem, and ends with original practice and a model answer. The existing public PRISM reader remains the baseline.
+Socrates replaces the lesson body on two existing Grade 12 routes. Each starts with a prediction, brings in notation when it solves a problem, and ends with original practice and a model answer. The prior public PRISM reader is the comparison baseline.
 
 | Chapter and route | What the learner does |
 | --- | --- |
@@ -56,13 +56,15 @@ python3 development/g12/build.py --socrates-review /tmp/socrates/site/g12-previe
 python3 -m http.server 3000 --directory /tmp/socrates
 ```
 
-Use a dedicated output directory. Normal builds exclude the pilot scripts, styles and service-worker entries. Save the released comparison using `--production` in a different directory. To stop previewing, serve the released build instead. If this branch ever needs to be reverted after a future approved integration, revert the Socrates implementation and evidence commits together and rebuild. The pilot writes only a route-scoped session-storage key for practice and disclosures.
+Use a dedicated output directory. The owner approved publication of the two Phase 01 lessons. The versioned `G12_SOCRATES_RELEASE=RELEASED` setting activates them in `--production` builds and requires the existing PRISM Fusion release. Use `--prism-fusion-review` in a separate directory to reproduce the prior lesson bodies. To roll back the public lessons, set `G12_SOCRATES_RELEASE=HOLD` and run the normal quality and deployment pipeline. The reader writes only a route-scoped session-storage key for practice and disclosures.
 
 | Changed paths | Purpose |
 | --- | --- |
 | `development/g12/build.py` | Explicit review build, with protection against overwriting the review with a standard build or vice versa. |
+| `development/g12/production.env` | Owner-approved production selection for the two lessons. |
 | `development/g12/web/reader.js` | One optional hook in the established PRISM renderer. Existing enhancement and navigation run after the pilot just as they do for PRISM. |
 | `development/g12/socrates/` | Two bilingual lessons, local graph and practice renderer, scoped CSS, focused browser evidence script. |
+| `development/g12/test_browser.py`, `site/tools/ci/tasks.sh`, `development/g12/test_live_reader.mjs` | Grade 12 checks for the released Socrates lesson bodies and the prior Fusion build, plus live navigation and bilingual smoke tests. |
 | `docs/curriculum/grade-12/socrates/` | Source and review evidence, screenshots and learner review sheets. |
 
 ### Integration history
@@ -86,7 +88,7 @@ The browser comparison used baseline `6d9434175e48538bf37bf9e4f21a009c0ac99d78` 
 | `python3 development/g12/build.py` with default, `--production` and `--socrates-review` outputs | Passed. Baseline, candidate production and pilot `questions.json` had identical SHA-256 `f2a6dcf393120531efa4c34efc04535c93cdc573a6b74c8e8bf7d76dfed7e577`. Candidate production excluded the pilot assets and precache entries. A separate Chromium run verified offline reopening and the two chart disclosures after the preview was cached. |
 | Existing Chapter 2, Chapter 3 and Fusion math/source tests | Passed `development/g12/test_ch2_math.py`, all six `development/g12/test_ch3_ex*.py` scripts, `development/g12/prism_fusion/test_math.py` and `node site/tools/test_exact_textbook_fidelity.cjs`. |
 | Existing Chapter 2, Chapter 3 and Fusion browser checks | Passed `development/g12/test_ch2_browser.py` on a standard build, `development/g12/test_ch3_browser.py` on the production-mode build and `development/g12/prism_fusion/test_browser.py` on the production-mode build. Fusion playback on these two routes is evidenced in the pilot run above. |
-| Risk-based release checks | `node --test site/tools/ci/hyperdrive.test.cjs` passed 8/8. The local Hyperdrive planner produced a Fortress plan with 384 tasks. Hosted PR conclusions appear on the draft pull request. No production run was requested. |
+| Risk-based release checks | `node --test site/tools/ci/hyperdrive.test.cjs` passed 8/8 for the review candidate. Hosted checks validate the exact release candidate and appear on the pull request. |
 
 [Chapter 2 openings, EN and TA](screenshots/complex-opening-comparison-320.png) · [Chapter 3 openings, EN and TA](screenshots/roots-opening-comparison-320.png)
 

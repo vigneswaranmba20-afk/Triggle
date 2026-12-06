@@ -1,11 +1,15 @@
 """Check the two Socrates routes against the released reader and collect review evidence."""
 import argparse
+from contextlib import contextmanager, ExitStack
+from functools import partial
 import hashlib
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import json
 import math
 import os
 from pathlib import Path
 import re
+from threading import Thread
 
 from playwright.sync_api import expect, sync_playwright
 
@@ -288,6 +292,31 @@ def verify(browser, url, output, live):
         context.close()
 
 
+class ReaderHandler(SimpleHTTPRequestHandler):
+    def translate_path(self, path):
+        return super().translate_path("/icon-192.png" if path == "/favicon.ico" else path)
+
+    def log_message(self, *_args):
+        pass
+
+
+@contextmanager
+def reader_url(source):
+    if source.startswith(("http://", "https://")):
+        yield source
+        return
+    directory = Path(source).resolve(strict=True)
+    handler = partial(ReaderHandler, directory=str(directory))
+    with ThreadingHTTPServer(("127.0.0.1", 0), handler) as server:
+        thread = Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        try:
+            yield f"http://127.0.0.1:{server.server_port}/"
+        finally:
+            server.shutdown()
+            thread.join()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("before")
@@ -296,10 +325,12 @@ def main():
     parser.add_argument("--live-media", action="store_true")
     args = parser.parse_args()
     args.screenshots.mkdir(parents=True, exist_ok=True)
-    with sync_playwright() as playwright:
+    with ExitStack() as stack, sync_playwright() as playwright:
+        before = stack.enter_context(reader_url(args.before))
+        after = stack.enter_context(reader_url(args.after))
         browser = playwright.chromium.launch(executable_path=os.environ.get("CHROMIUM_PATH") or None)
-        baseline_views(browser, args.before, args.screenshots)
-        verify(browser, args.after, args.screenshots, args.live_media)
+        baseline_views(browser, before, args.screenshots)
+        verify(browser, after, args.screenshots, args.live_media)
         browser.close()
     screenshots = sorted(args.screenshots.glob("*.png"))
     manifest = {photo.name: hashlib.sha256(photo.read_bytes()).hexdigest() for photo in screenshots}

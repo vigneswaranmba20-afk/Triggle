@@ -58,12 +58,24 @@ node --input-type=module --check < "$G12_STAGE"/_worker.js
 
 fusion_browser() {
   local legacy="$G12_STAGE/../g12-ch2-legacy"
+  local released="$G12_STAGE/site/g12-preview"
   python3 development/g12/build.py --infinity-review "$legacy"
-  cmp "$legacy/questions.json" "$G12_STAGE/site/g12-preview/questions.json"
+  cmp "$legacy/questions.json" "$released/questions.json"
   python3 development/g12/test_ch2_browser.py "$legacy" "$G12_SCREENSHOTS"
-  if [[ -f "$G12_STAGE/site/g12-preview/prism-fusion-lessons.js" ]]; then
+  local fusion="$released"
+  if grep -qx 'G12_SOCRATES_RELEASE=RELEASED' development/g12/production.env; then
+    test -s "$released/prism-fusion-lessons.js"
+    test -s "$released/socrates-reader.js"
+    fusion="$G12_STAGE/../g12-fusion-reference"
+    python3 development/g12/build.py --prism-fusion-review "$fusion"
+    python3 development/g12/socrates/test_math.py
+    python3 development/g12/socrates/test_browser.py "$fusion" "$released" "$G12_SCREENSHOTS/socrates"
+  else
+    test ! -e "$released/socrates-reader.js"
+  fi
+  if [[ -f "$released/prism-fusion-lessons.js" ]]; then
     python3 development/g12/prism_fusion/test_math.py
-    python3 development/g12/prism_fusion/test_browser.py "$G12_STAGE/site/g12-preview" "$G12_SCREENSHOTS/fusion"
+    python3 development/g12/prism_fusion/test_browser.py "$fusion" "$G12_SCREENSHOTS/fusion"
   fi
 }
 

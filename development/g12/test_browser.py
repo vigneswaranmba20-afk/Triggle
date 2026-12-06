@@ -95,13 +95,17 @@ def run(build,shots):
                 print('PASS all inline choices in ten modernized 6-part concepts (0 dropdowns)',lang,flush=True)
             # All 19 primary rules must fit fully in both languages, including narrow phones.
             fusion = p.evaluate('Boolean(window.PrismFusion)')
+            socrates = p.evaluate('Boolean(window.SocratesReview)')
             for w in [320,360,390,412,768]:
                 p.set_viewport_size({'width':w,'height':844})
                 for lang in ['en','ta']:
                     if p.locator('html').get_attribute('lang')!=lang:p.locator('#language').tap()
                     for rid in [*('lab-'+str(i) for i in range(10)),*('complex-lab-'+str(i) for i in range(9))]:
                         p.goto(url+'#'+rid);p.wait_for_function('(id)=>document.querySelector("main").dataset.route===id',arg=rid)
-                        if fusion and rid.startswith('complex-lab-'):
+                        if socrates and rid == 'complex-lab-0':
+                            rules = p.locator('.socrates-stage[data-stage="unit"] .formula')
+                            rules.first.wait_for()
+                        elif fusion and rid.startswith('complex-lab-'):
                             rules = p.locator('.fusion-concept-brief > .formula')
                             rules.first.wait_for()
                         else:
