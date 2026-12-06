@@ -250,7 +250,8 @@ def run(build, shots):
                     label = p.locator('.cx-svg text[data-cx-math-label]').first
                     expect(label.locator('tspan[baseline-shift="super"]')).to_have_text(str(exponent).replace('-', '−'))
                     assert '^' not in label.text_content() and '_' not in label.text_content()
-                    assert label.text_content().endswith(('1', 'i', '−1', '−i')[exponent % 4])
+                    expected = ('1', 'i', '−1', '−i')[exponent % 4]
+                    assert label.text_content() == f"i{str(exponent).replace('-', '−')} = {expected}"
                 p.goto(f'{url}?lang={lang}#complex-lab-8')
                 expect(p.locator('main')).to_have_attribute('data-route', 'complex-lab-8')
                 for preset in p.locator('.cx-presets button').all():
