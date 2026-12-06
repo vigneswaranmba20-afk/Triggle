@@ -131,8 +131,8 @@ def records():
                  r"\begin{aligned} |\vec{a}\times\vec{b}| = |\vec{b}\times\vec{c}| = |\vec{c}\times\vec{a}| &\implies ab\sin(\pi-C) = bc\sin(\pi-A) = ca\sin(\pi-B) \\ \dfrac{\sin C}{c} = \dfrac{\sin A}{a} = \dfrac{\sin B}{b} &\implies \dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C} \end{aligned}")
            ],
            [
-               b("Geometrically, «\\frac{1}{2}|\\vec{a}\\times\\vec{b}| = \\frac{1}{2}|\\vec{b}\\times\\vec{c}| = \\frac{1}{2}|\\vec{c}\\times\\vec{a}|» is simply the area of «\\triangle ABC» computed from each pair of sides.",
-                 "வடிவியல் ரீதியாக இம்மூன்று மதிப்புகளும் «\\triangle ABC»-ன் பரப்பளவின் இரு மடங்காகும்.")
+               b("Each cross-product magnitude is twice the area of the triangle. Its half gives the same area whichever two sides we choose.",
+                 "ஒவ்வொரு குறுக்குப் பெருக்கலின் எண்மதிப்பும் முக்கோணத்தின் பரப்பளவின் இரு மடங்கு. எந்த இரு பக்கங்களைத் தேர்ந்தாலும் அந்த எண்மதிப்பின் பாதியே பரப்பளவு.")
            ],
            b("Proved: «\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B} = \\dfrac{c}{\\sin C}».",
              "நிரூபிக்கப்பட்டது: «\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B} = \\dfrac{c}{\\sin C}»."),
@@ -154,8 +154,8 @@ def records():
                  r"\begin{aligned} \hat{b}\times\hat{a} &= |\hat{b}||\hat{a}|\sin(\alpha-\beta)\,\hat{k} = \sin(\alpha-\beta)\,\hat{k} \\ \hat{b}\times\hat{a} &= \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ \cos\beta & \sin\beta & 0 \\ \cos\alpha & \sin\alpha & 0 \end{vmatrix} = (\sin\alpha\cos\beta - \cos\alpha\sin\beta)\,\hat{k} \end{aligned}")
            ],
            [
-               b("Order of the cross product matters: since «\\hat{b}» is at angle «\\beta < \\alpha», rotating from «\\hat{b}» to «\\hat{a}» is counterclockwise, giving «+\\hat{k}» by the right-hand rule.",
-                 "வலக்கை விதிப்படி «\\hat{b}»-லிருந்து «\\hat{a}» நோக்கிய சுழற்சி இடஞ்சுழி என்பதால் «\\hat{b}\\times\\hat{a}» திசை «+\\hat{k}» ஆகும்.")
+               b("Use the directed angle from «\\hat b» to «\\hat a». The signed vertical component is «\\sin(\\alpha-\\beta)» for every angle, including a clockwise turn. This gives the identity without an ordering restriction.",
+                 "«\\hat b»-லிருந்து «\\hat a» வரையிலான திசையுள்ள கோணத்தைக் கொள்க. வலஞ்சுழிச் சுழற்சிக்கும் சேர்த்து, குறியுடன் கூடிய செங்குத்துக் கூறு «\\sin(\\alpha-\\beta)». எனவே இம்முற்றொருமை எல்லாக் கோணங்களுக்கும் பொருந்தும்.")
            ],
            b("Proved: «\\sin(\\alpha - \\beta) = \\sin\\alpha\\cos\\beta - \\cos\\alpha\\sin\\beta».",
              "நிரூபிக்கப்பட்டது: «\\sin(\\alpha - \\beta) = \\sin\\alpha\\cos\\beta - \\cos\\alpha\\sin\\beta»."),
@@ -203,8 +203,8 @@ def records():
                  r"\vec{a}\cdot\vec{c} - \vec{b}\cdot\vec{c} = 0 \implies \vec{c}\cdot(\vec{a} - \vec{b}) = 0 \implies \overrightarrow{OC} \perp \overrightarrow{AB}")
            ],
            [
-               b("Thus the line through «C» and «O» is perpendicular to «AB», meaning the third altitude «CF» also passes through «O» (the orthocentre).",
-                 "எனவே «C» வழியே «AB»-க்கு வரையப்படும் மூன்றாவது குத்துக்கோடும் «O» (செங்குத்து மையம்) வழியாகச் செல்கிறது.")
+               b("The dot product places «O» on the altitude from «C». If «O=C», the triangle is right-angled at «C» and all three altitudes already pass through that vertex.",
+                 "புள்ளிப் பெருக்கல் பூச்சியம் என்பதால் «O» ஆனது «C»-லிருந்து வரையும் குத்துக்கோட்டில் உள்ளது. «O=C» எனில் முக்கோணம் «C»-இல் செங்கோணம் உடையது. அப்போது மூன்று குத்துக்கோடுகளும் அந்த உச்சி வழியே செல்கின்றன.")
            ],
            b("Proved: the three altitudes of a triangle are concurrent.",
              "நிரூபிக்கப்பட்டது: முக்கோணத்தின் மூன்று குத்துக்கோடுகளும் ஒரு புள்ளி வழிச் செல்லும்."),
@@ -355,8 +355,8 @@ def records():
                  r"16 - 2m + 11 + 9m - 6 = 0 \implies 7m + 21 = 0 \implies m = -3")
            ],
            [
-               b("Check: with «m = -3», row 1 + row 3 = «(3, -4, 7)»... or direct determinant «2(11)+1(11)+3(-11)=0».",
-                 "சரிபார்ப்பு: «m = -3» எனில் «2(11) + 1(11) + 3(-11) = 0».")
+               b("Substituting «m=-3» gives the determinant «2(11)+11+3(-11)=0», as required for coplanarity.",
+                 "«m=-3» எனப் பிரதியிட அணிக்கோவையின் மதிப்பு «2(11)+11+3(-11)=0». எனவே வெக்டர்கள் ஒரே தளத்தில் அமைகின்றன.")
            ],
            b("The value is", "மதிப்பு", r"m = -3")),
 
@@ -456,8 +456,8 @@ def records():
                  r"(\vec{a}\times\vec{b})\times\vec{q} = (\vec{a}\cdot\vec{q})\vec{b} - (\vec{b}\cdot\vec{q})\vec{a} = [\vec{a},\vec{c},\vec{d}]\vec{b} - [\vec{b},\vec{c},\vec{d}]\vec{a}")
            ],
            [
-               b("This vector quadruple product identity expresses the intersection line direction of two planes spanned by «(\\vec{a},\\vec{b})» and «(\\vec{c},\\vec{d})» as a linear combination of either pair.",
-                 "இச்சமன்பாடு இரு தளங்களின் வெட்டுக்கோட்டுத் திசையை இரு தள வெக்டர்களின் நேரியல் சேர்க்கையாகத் தருகிறது.")
+               b("For distinct planes through the origin, the cross product of their normals gives the direction of their intersection. For parallel normals this cross product is zero, and both algebraic expansions still hold.",
+                 "ஆதிப்புள்ளி வழியே செல்லும் வெவ்வேறு இரு தளங்களின் செங்குத்து வெக்டர்களின் குறுக்குப் பெருக்கல் அவற்றின் வெட்டுக்கோட்டுத் திசையைத் தரும். செங்குத்து வெக்டர்கள் இணையாக இருந்தால் குறுக்குப் பெருக்கல் பூச்சியம். அப்போதும் இரு விரிவுகளும் பொருந்தும்.")
            ],
            b("Proved both expansions of «(\\vec{a}\\times\\vec{b})\\times(\\vec{c}\\times\\vec{d})».",
              "நிரூபிக்கப்பட்டது: «(\\vec{a}\\times\\vec{b})\\times(\\vec{c}\\times\\vec{d})»-ன் இரு விரிவுகளும் சமம்.")),
@@ -616,11 +616,11 @@ def records():
                  r"\vec{b}\cdot\vec{d} = 2(4) + 1(-4) + (-2)(2) = 8 - 4 - 4 = 0 \implies \cos\theta = 0 \implies \theta = \dfrac{\pi}{2}")
            ],
            [
-               b("Because «\\vec{b}\\cdot\\vec{d} = 0» with nonzero direction vectors, the lines are perpendicular (orthogonal).",
-                 "«\\vec{b}\\cdot\\vec{d} = 0» என்பதால் இக்கோடுகளுக்கு இடைப்பட்ட கோணம் «90^\\circ» (செங்குத்தானவை).")
+               b("The directions make a right angle. To check intersection, dot the displacement between base points with the cross product of the directions: «(-3,-1,3)\\cdot(-6,-12,-12)=-6\\ne0». The lines are skew.",
+                 "கோடுகளின் திசைகளுக்கு இடைப்பட்ட கோணம் செங்கோணம். கோடுகள் வெட்டுமா என அறிய, அவற்றிலுள்ள இரு புள்ளிகளுக்கிடையேயான இடப்பெயர்ச்சியையும் திசைகளின் குறுக்குப் பெருக்கலையும் புள்ளிப் பெருக்கல் செய்க. «(-3,-1,3)\\cdot(-6,-12,-12)=-6\\ne0». எனவே இவை ஒருதளத்தில் அமையாத கோடுகள்.")
            ],
-           b("The angle is «\\dfrac{\\pi}{2}» («90^\\circ»); the lines are perpendicular.",
-             "கோணம் «\\dfrac{\\pi}{2}» («90^\\circ»); கோடுகள் செங்குத்தானவை.")),
+           b("The directions are perpendicular, with angle «\\pi/2». The lines do not intersect.",
+             "திசைகள் செங்குத்தானவை. அவற்றுக்கு இடைப்பட்ட கோணம் «\\pi/2». இக்கோடுகள் வெட்டுவதில்லை.")),
 
         # Example 6.31
         ex(31,
@@ -632,11 +632,11 @@ def records():
                  r"\begin{aligned} \overrightarrow{AB} &= 2\hat{i} + 3\hat{j} + \hat{k},\qquad \overrightarrow{CD} = -2\hat{i} + \hat{j} + \hat{k} \\ \overrightarrow{AB}\cdot\overrightarrow{CD} &= 2(-2) + 3(1) + 1(1) = -4 + 3 + 1 = 0 \end{aligned}")
            ],
            [
-               b("Since «\\overrightarrow{AB}\\cdot\\overrightarrow{CD} = 0» and both vectors are nonzero, the two lines are perpendicular.",
-                 "«\\overrightarrow{AB}\\cdot\\overrightarrow{CD} = 0» என்பதால் இரு நேர்க்கோடுகளும் செங்குத்தானவை.")
+               b("The directions make a right angle. To check intersection, dot the displacement between base points with the cross product of the directions: «(4,-5,-10)\\cdot(2,-4,8)=-52\\ne0». The lines are skew.",
+                 "கோடுகளின் திசைகளுக்கு இடைப்பட்ட கோணம் செங்கோணம். கோடுகள் வெட்டுமா என அறிய, அவற்றிலுள்ள இரு புள்ளிகளுக்கிடையேயான இடப்பெயர்ச்சியையும் திசைகளின் குறுக்குப் பெருக்கலையும் புள்ளிப் பெருக்கல் செய்க. «(4,-5,-10)\\cdot(2,-4,8)=-52\\ne0». எனவே இவை ஒருதளத்தில் அமையாத கோடுகள்.")
            ],
-           b("Proved: «\\overrightarrow{AB}\\cdot\\overrightarrow{CD} = 0», so the lines are perpendicular.",
-             "நிரூபிக்கப்பட்டது: «\\overrightarrow{AB}\\cdot\\overrightarrow{CD} = 0» என்பதால் கோடுகள் செங்குத்தானவை.")),
+           b("The directions are perpendicular, with angle «\\pi/2». The lines do not intersect.",
+             "திசைகள் செங்குத்தானவை. அவற்றுக்கு இடைப்பட்ட கோணம் «\\pi/2». இக்கோடுகள் வெட்டுவதில்லை.")),
 
         # Example 6.32
         ex(32,
