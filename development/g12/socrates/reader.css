@@ -13,6 +13,11 @@
   padding: 0;
 }
 .socrates-stage .fusion-powers { padding-inline: 0; border: 0; }
+.socrates-stage .fusion-powers > button {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
 .socrates-stage summary {
   display: list-item;
   padding-block: .65rem;
@@ -31,7 +36,13 @@
 .socrates-graph .second { stroke: #9a4b22; stroke-dasharray: 6 4; }
 .socrates-graph .point { fill: #0b566a; stroke: white; stroke-width: 1; }
 .socrates-graph figcaption { margin-block-start: .4rem; }
-.socrates-field { display: grid; gap: .35rem; margin-block: .75rem; }
+.socrates-field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .35rem;
+  margin-block: .75rem;
+}
+.socrates-field label, .socrates-field legend { overflow-wrap: anywhere; }
 .socrates-field > label:not(.socrates-choice), .socrates-field legend { font-weight: 650; }
 fieldset.socrates-field { border: 0; padding: 0; min-width: 0; }
 .socrates-choice {
