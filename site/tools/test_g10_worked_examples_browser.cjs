@@ -228,6 +228,8 @@ async function main() {
           .filter(formula=>formula.clientWidth>0 && formula.scrollWidth>formula.clientWidth+2).length;
       });
       assert.equal(overflow,0,`Example 1.2 should wrap without scrolling at 320px in ${lang}`);
+      await page.evaluate(()=>{document.documentElement.style.fontSize='200%';});
+      await noOverflow(page,`Example 1.2 enlarged to 200% at 320px in ${lang}`);
     }
 
     // 4. Verify Grade 9 remains completely untouched (zero Worked Examples cards)
