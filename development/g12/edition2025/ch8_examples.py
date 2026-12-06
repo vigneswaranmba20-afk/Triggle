@@ -43,7 +43,7 @@ def records():
         # Example 8.1
         ex(1,
            [b("Find the linear approximation for «f(x) = \\sqrt{1+x}», «x \\ge -1», at «x_0 = 3». Use the linear approximation to estimate «f(3.2)».",
-              "«f(x) = \\sqrt{1+x}», «x \\ge -1» என்ற சார்பிற்கு «x_0 = 3»-இல் நேரியல் தோராயத்தைக் காண்க. அதைப் பயன்படுத்தி «f(3.2)»-ஐ மதிப்பிடுக.")],
+              "«f(x) = \\sqrt{1+x}», «x \\ge -1» என்ற சார்பிற்கு நேரியல் தோராய மதிப்பை «x_0 = 3» இல் காண்க. இதைப் பயன்படுத்தி «f(3.2)»-ஐ மதிப்பிடுக.")],
            [
                b("Evaluate «f(3)» and «f^{\\prime}(3)» at the base point «x_0 = 3».",
                  "அடிப்படைப் புள்ளி «x_0 = 3»-இல் «f(3)» மற்றும் «f^{\\prime}(3)» மதிப்புகளைக் காண்க.",
@@ -69,7 +69,7 @@ def records():
         # Example 8.2
         ex(2,
            [b("Use linear approximation to find an approximate value of «\\sqrt{9.2}» without using a calculator.",
-              "கணிப்பானைப் பயன்படுத்தாமல் நேரியல் தோராயம் மூலம் «\\sqrt{9.2}»-ன் தோராய மதிப்பைக் காண்க.")],
+              "நேரியல் தோராய மதிப்பீட்டு முறை மூலம் «\\sqrt{9.2}»-ன் தோராய மதிப்பைக் கணிப்பான் உதவியில்லாமல் காண்க.")],
            [
                b("Choose «f(x) = \\sqrt{x}» with nearby perfect square «x_0 = 9» and increment «\\Delta x = 0.2».",
                  "«f(x) = \\sqrt{x}» எனக் கொண்டு, அருகிலுள்ள முழு வர்க்கம் «x_0 = 9» மற்றும் «\\Delta x = 0.2» எனத் தேர்ந்தெடுக்க.",
@@ -87,7 +87,7 @@ def records():
         # Example 8.3
         ex(3,
            [b("Let us assume that the shape of a soap bubble is a sphere. Use linear approximation to approximate the increase in the surface area of a soap bubble as its radius increases from «5\\text{ cm}» to «5.2\\text{ cm}». Also, calculate the percentage error.",
-              "ஒரு சோப்புக் குமிழி கோள வடிவத்தில் உள்ளது எனக் கொள்க. அதன் ஆரம் «5\\text{ செ.மீ}»-லிருந்து «5.2\\text{ செ.மீ}» ஆக அதிகரிக்கும்போது புறப்பரப்பில் ஏற்படும் அதிகரிப்பை நேரியல் தோராயம் மூலம் காண்க. மேலும் சதவீதப் பிழையைக் கணக்கிடுக.")],
+              "ஒரு சோப்பு நுரையின் வடிவம் கோளமாக உள்ளது என எடுத்துக் கொள்வோம். ஆரம் 5 செமீ-இலிருந்து 5.2 செமீ-ஆக மாறும் போது ஏற்படும் வளைபரப்பின் தோராய அதிகரிப்பை நேரியல் தோராய மதிப்பு முறையில் காண்க. மேலும் அதன் சதவீதப் பிழையையும் காண்க.")],
            [
                b("Differentiate the sphere surface area «S(r) = 4\\pi r^2» and evaluate at «r = 5», «\\Delta r = 0.2».",
                  "கோளத்தின் புறப்பரப்பு «S(r) = 4\\pi r^2»-ஐ வகையிட்டு «r = 5», «\\Delta r = 0.2» எனப் பிரதியிடுக.",
@@ -106,7 +106,7 @@ def records():
         # Example 8.4
         ex(4,
            [b("A right circular cylinder has radius «r = 10\\text{ cm}» and height «h = 20\\text{ cm}». Suppose that the radius of the cylinder is increased from «10\\text{ cm}» to «10.1\\text{ cm}» and the height does not change. Estimate the change in the volume of the cylinder. Also, calculate the relative error and percentage error.",
-              "ஒரு நேர்வட்ட உருளையின் ஆரம் «r = 10\\text{ செ.மீ}» மற்றும் உயரம் «h = 20\\text{ செ.மீ}». உயரம் மாறாமல் ஆரம் «10\\text{ செ.மீ}»-லிருந்து «10.1\\text{ செ.மீ}» ஆக அதிகரித்தால் கன அளவில் ஏற்படும் மாற்றத்தை மதிப்பிடுக. மேலும் ஒப்பீட்டுப் பிழை மற்றும் சதவீதப் பிழையைக் காண்க.")],
+              "ஒரு நேர்வட்ட உருளையின் ஆரம் «r=10» செமீ மற்றும் உயரம் «h=20» செ.மீ. உருளையின் ஆரம் 10 செமீ இலிருந்து 10.1 செமீ-ஆக அதிகரிக்கின்றது என்க. மேலும் உயரம் மாறாமல் உள்ளது எனில் உருளையின் கன அளவில் ஏற்படும் மாற்றத்தைக் கணக்கிடுக. மேலும் அதன் சார்பிழை மற்றும் சதவீதப் பிழையையும் காண்க.")],
            [
                b("With constant height «h = 20», write «V(r) = \\pi r^2 h = 20\\pi r^2» and approximate «\\Delta V \\approx V^{\\prime}(10)(0.1)».",
                  "உயரம் «h = 20» மாறிலி என்பதால் «V(r) = 20\\pi r^2»; «\\Delta V \\approx V^{\\prime}(10)(0.1)» எனக் கணக்கிடுக.",
@@ -125,7 +125,7 @@ def records():
         # Example 8.5
         ex(5,
            [b("Let «f, g : (a, b) \\to \\mathbb{R}» be differentiable functions. Show that «d(fg) = f\\,dg + g\\,df».",
-              "«f, g : (a, b) \\to \\mathbb{R}» என்பன வகையிடத்தக்க சார்புகள் எனில் «d(fg) = f\\,dg + g\\,df» எனக் காட்டுக.")],
+              "«f, g : (a, b) \\to \\mathbb{R}» என்பன வகையிடத்தக்க சார்புகள் எனில் «d(fg) = f\\,dg + g\\,df» என நிறுவுக.")],
            [
                b("Let «h(x) = f(x)g(x)». Since «f» and «g» are differentiable on «(a, b)», «h» is differentiable and «dh = h^{\\prime}(x)\\,dx».",
                  "«h(x) = f(x)g(x)» என்க. «f, g» வகையிடத்தக்கவை என்பதால் «h»-உம் «(a, b)»-இல் வகையிடத்தக்கது; எனவே «dh = h^{\\prime}(x)\\,dx».",
@@ -140,7 +140,7 @@ def records():
         # Example 8.6
         ex(6,
            [b("Let «g(x) = x^2 + \\sin x». Calculate the differential «dg».",
-              "«g(x) = x^2 + \\sin x» எனில் வகையீடு «dg»-ஐக் கணக்கிடுக.")],
+              "«g(x) = x^2 + \\sin x» எனில் «dg»-ஐக் காண்க.")],
            [
                b("Differentiate «g(x)» with respect to «x» and multiply by «dx».",
                  "«g(x)»-ஐ «x» பொறுத்து வகையிட்டு «dx»-ஆல் பெருக்குக.",
@@ -155,7 +155,7 @@ def records():
         # Example 8.7
         ex(7,
            [b("If the radius of a sphere, with radius «10\\text{ cm}», has to decrease by «0.1\\text{ cm}», approximately how much will its volume decrease?",
-              "«10\\text{ செ.மீ}» ஆரமுள்ள ஒரு கோளத்தின் ஆரம் «0.1\\text{ செ.மீ}» குறைய வேண்டும் எனில், அதன் கன அளவு தோராயமாக எவ்வளவு குறையும்?")],
+              "10 செமீ ஆரம் உள்ள கோளத்தின் ஆரம் 0.1 செமீ குறைகின்றது எனில் அதன் கன அளவில் தோராயமாக எவ்வளவு குறையும்?")],
            [
                b("Use «V = \\dfrac{4}{3}\\pi r^3» and its differential «dV = 4\\pi r^2\\,dr» with «r = 10» and «dr = 9.9 - 10 = -0.1».",
                  "«V = \\dfrac{4}{3}\\pi r^3»-இன் வகையீடு «dV = 4\\pi r^2\\,dr»-இல் «r = 10», «dr = -0.1» எனப் பிரதியிடுக.",
@@ -170,7 +170,7 @@ def records():
         # Example 8.8
         ex(8,
            [b("Let «f(x, y) = \\dfrac{3x - 5y + 8}{x^2 + y^2 + 1}» for all «(x, y) \\in \\mathbb{R}^2». Show that «f» is continuous on «\\mathbb{R}^2».",
-              "அனைத்து «(x, y) \\in \\mathbb{R}^2»-க்கும் «f(x, y) = \\dfrac{3x - 5y + 8}{x^2 + y^2 + 1}» எனில் «f» ஆனது «\\mathbb{R}^2»-இல் தொடர்ச்சியானது எனக் காட்டுக.")],
+              "அனைத்து «(x, y) \\in \\mathbb{R}^2»-க்கும் «f(x, y) = \\dfrac{3x - 5y + 8}{x^2 + y^2 + 1}» எனில் «\\mathbb{R}^2» இல் «f» தொடர்ச்சியானது எனக் காட்டுக.")],
            [
                b("Take an arbitrary point «(a, b) \\in \\mathbb{R}^2». Since «a^2 + b^2 + 1 \\ge 1 \\neq 0», «f(a, b)» is defined.",
                  "ஏதேனும் ஒரு புள்ளி «(a, b) \\in \\mathbb{R}^2» என்க. «a^2 + b^2 + 1 \\ge 1 \\neq 0» என்பதால் «f(a, b)» வரையறுக்கப்படுகிறது.",
@@ -188,7 +188,7 @@ def records():
         # Example 8.9
         ex(9,
            [b("Consider «f(x, y) = \\dfrac{xy}{x^2 + y^2}» if «(x, y) \\neq (0, 0)» and «f(0, 0) = 0». Show that «f» is not continuous at «(0, 0)» and continuous at all other points of «\\mathbb{R}^2».",
-              "«(x, y) \\neq (0, 0)» எனில் «f(x, y) = \\dfrac{xy}{x^2 + y^2}» மற்றும் «f(0, 0) = 0» என்க. «f» ஆனது «(0, 0)»-இல் தொடர்ச்சியற்றது என்றும், «\\mathbb{R}^2»-ன் மற்ற அனைத்துப் புள்ளிகளிலும் தொடர்ச்சியானது என்றும் காட்டுக.")],
+              "«f(x, y) = \\dfrac{xy}{x^2 + y^2}», «(x, y) \\neq (0, 0)» மற்றும் «f(0, 0) = 0» என்ற சார்பை எடுத்துக் கொள்வோம். இந்தச் சார்பு «f», «(0, 0)»-ஐத் தவிர «\\mathbb{R}^2»-ன் மற்ற எல்லா புள்ளிகளிலும் தொடர்ச்சித்தன்மையுடையது என நிறுவுக.")],
            [
                b("For any «(a, b) \\neq (0, 0)», «a^2 + b^2 > 0», so by the quotient rule for limits, «\\lim_{(x,y)\\to(a,b)} f(x,y) = \\dfrac{ab}{a^2+b^2} = f(a,b)».",
                  "«(a, b) \\neq (0, 0)»-க்கு «a^2 + b^2 > 0» என்பதால் «\\lim_{(x,y)\\to(a,b)} f(x,y) = \\dfrac{ab}{a^2+b^2} = f(a,b)»; எனவே மற்ற புள்ளிகளில் தொடர்ச்சியானது."),
@@ -206,7 +206,7 @@ def records():
         # Example 8.10
         ex(10,
            [b("Consider «g(x, y) = \\dfrac{2x^2 y}{x^2 + y^2}» if «(x, y) \\neq (0, 0)» and «g(0, 0) = 0». Show that «g» is continuous on «\\mathbb{R}^2».",
-              "«(x, y) \\neq (0, 0)» எனில் «g(x, y) = \\dfrac{2x^2 y}{x^2 + y^2}» மற்றும் «g(0, 0) = 0» என்க. «g» ஆனது «\\mathbb{R}^2»-இல் தொடர்ச்சியானது எனக் காட்டுக.")],
+              "«g(x, y) = \\dfrac{2x^2 y}{x^2 + y^2}», «(x, y) \\neq (0, 0)» மற்றும் «g(0, 0) = 0» எனில் «\\mathbb{R}^2» இல் «g» தொடர்ச்சியானது என நிறுவுக.")],
            [
                b("For «(a, b) \\neq (0, 0)», the denominator «a^2 + b^2 > 0», so «g» is continuous by the quotient rule.",
                  "«(a, b) \\neq (0, 0)»-க்கு «a^2 + b^2 > 0» என்பதால் «g» தொடர்ச்சியானது."),
@@ -225,7 +225,7 @@ def records():
         # Example 8.11
         ex(11,
            [b("Let «f(x, y) = 0» if «xy \\neq 0» and «f(x, y) = 1» if «xy = 0». (i) Calculate «\\dfrac{\\partial f}{\\partial x}(0, 0),\\; \\dfrac{\\partial f}{\\partial y}(0, 0)». (ii) Show that «f» is not continuous at «(0, 0)».",
-              "«xy \\neq 0» எனில் «f(x, y) = 0» மற்றும் «xy = 0» எனில் «f(x, y) = 1» என்க. (i) «\\dfrac{\\partial f}{\\partial x}(0, 0),\\; \\dfrac{\\partial f}{\\partial y}(0, 0)» காண்க. (ii) «f» ஆனது «(0, 0)»-இல் தொடர்ச்சியற்றது எனக் காட்டுக.")],
+              "«xy \\neq 0» எனில் «f(x, y) = 0» மற்றும் «xy = 0» எனில் «f(x, y) = 1» என்க. (i) மதிப்பிடுக: «\\dfrac{\\partial f}{\\partial x}(0, 0),\\; \\dfrac{\\partial f}{\\partial y}(0, 0)». (ii) «(0, 0)» இல் «f» தொடர்ச்சியற்றது என நிறுவுக.")],
            [
                b("For (i), «f» equals 1 everywhere along both coordinate axes («y=0» and «x=0»), so use the limit definition of partial derivatives.",
                  "(i) இரு ஆய அச்சுகளிலும் («y=0», «x=0») «f» மதிப்பு 1 என்பதால் பகுதி வகைக்கெழு வரையறையைப் பயன்படுத்துக.",
@@ -244,7 +244,7 @@ def records():
         # Example 8.12
         ex(12,
            [b("Let «F(x, y) = x^3 y + y^2 x + 7» for all «(x, y) \\in \\mathbb{R}^2». Calculate «\\dfrac{\\partial F}{\\partial x}(-1, 3)» and «\\dfrac{\\partial F}{\\partial y}(-2, 1)».",
-              "அனைத்து «(x, y) \\in \\mathbb{R}^2»-க்கும் «F(x, y) = x^3 y + y^2 x + 7» எனில் «\\dfrac{\\partial F}{\\partial x}(-1, 3)» மற்றும் «\\dfrac{\\partial F}{\\partial y}(-2, 1)»-ஐக் கணக்கிடுக.")],
+              "அனைத்து «(x, y) \\in \\mathbb{R}^2»-க்கும் «F(x, y) = x^3 y + y^2 x + 7» எனில் «\\dfrac{\\partial F}{\\partial x}(-1, 3)» மற்றும் «\\dfrac{\\partial F}{\\partial y}(-2, 1)» ஆகியவற்றைக் காண்க.")],
            [
                b("Differentiate «F» with respect to «x» holding «y» constant, then evaluate at «(-1, 3)».",
                  "«y»-ஐ மாறிலியாகக் கொண்டு «x» பொறுத்து வகையிட்டு «(-1, 3)»-இல் மதிப்பிடுக.",
@@ -263,7 +263,7 @@ def records():
         # Example 8.13
         ex(13,
            [b("Let «f(x, y) = \\sin(xy^2) + e^{x^3 + 5y}» for all «(x, y) \\in \\mathbb{R}^2». Calculate «\\dfrac{\\partial f}{\\partial x}», «\\dfrac{\\partial f}{\\partial y}», «\\dfrac{\\partial^2 f}{\\partial y \\partial x}» and «\\dfrac{\\partial^2 f}{\\partial x \\partial y}».",
-              "அனைத்து «(x, y) \\in \\mathbb{R}^2»-க்கும் «f(x, y) = \\sin(xy^2) + e^{x^3 + 5y}» எனில் «\\dfrac{\\partial f}{\\partial x}», «\\dfrac{\\partial f}{\\partial y}», «\\dfrac{\\partial^2 f}{\\partial y \\partial x}» மற்றும் «\\dfrac{\\partial^2 f}{\\partial x \\partial y}»-ஐக் கணக்கிடுக.")],
+              "அனைத்து «(x, y) \\in \\mathbb{R}^2»-க்கும் «f(x, y) = \\sin(xy^2) + e^{x^3 + 5y}» எனில் «\\dfrac{\\partial f}{\\partial x}», «\\dfrac{\\partial f}{\\partial y}», «\\dfrac{\\partial^2 f}{\\partial y \\partial x}», «\\dfrac{\\partial^2 f}{\\partial x \\partial y}» ஆகியவற்றைக் காண்க.")],
            [
                b("Compute the first partial derivatives using the chain rule (holding the other variable constant).",
                  "மற்ற மாறியை மாறிலியாகக் கொண்டு சங்கிலி விதியால் முதல் வரிசைப் பகுதி வகைக்கெழுக்களைக் காண்க.",
@@ -282,7 +282,7 @@ def records():
         # Example 8.14
         ex(14,
            [b("Let «w(x, y) = xy + \\dfrac{e^y}{y^2 + 1}» for all «(x, y) \\in \\mathbb{R}^2». Calculate «\\dfrac{\\partial^2 w}{\\partial y \\partial x}» and «\\dfrac{\\partial^2 w}{\\partial x \\partial y}».",
-              "அனைத்து «(x, y) \\in \\mathbb{R}^2»-க்கும் «w(x, y) = xy + \\dfrac{e^y}{y^2 + 1}» எனில் «\\dfrac{\\partial^2 w}{\\partial y \\partial x}» மற்றும் «\\dfrac{\\partial^2 w}{\\partial x \\partial y}»-ஐக் கணக்கிடுக.")],
+              "அனைத்து «(x, y) \\in \\mathbb{R}^2»-க்கும் «w(x, y) = xy + \\dfrac{e^y}{y^2 + 1}» எனில் «\\dfrac{\\partial^2 w}{\\partial y \\partial x}» மற்றும் «\\dfrac{\\partial^2 w}{\\partial x \\partial y}» காண்க.")],
            [
                b("Differentiate with respect to «x» first (the term «e^y / (y^2 + 1)» is constant in «x»), then with respect to «y».",
                  "முதலில் «x» பொறுத்து வகையிட்டு, பின்னர் «y» பொறுத்து வகையிடுக.",
@@ -301,7 +301,7 @@ def records():
         # Example 8.15
         ex(15,
            [b("Let «u(x, y) = e^{-2y} \\cos(2x)» for all «(x, y) \\in \\mathbb{R}^2». Prove that «u» is a harmonic function in «\\mathbb{R}^2».",
-              "அனைத்து «(x, y) \\in \\mathbb{R}^2»-க்கும் «u(x, y) = e^{-2y} \\cos(2x)» எனில் «u» ஆனது «\\mathbb{R}^2»-இல் ஒரு இசைச் சார்பு என நிரூபிக்க.")],
+              "அனைத்து «(x, y) \\in \\mathbb{R}^2»-க்கும் «u(x, y) = e^{-2y} \\cos(2x)» எனில் «\\mathbb{R}^2» இல் «u» சீரானது என நிறுவுக.")],
            [
                b("Find «u_{xx}» by differentiating twice with respect to «x» (holding «y» constant).",
                  "«y»-ஐ மாறிலியாகக் கொண்டு «x» பொறுத்து இருமுறை வகையிட்டு «u_{xx}» காண்க.",
@@ -320,7 +320,7 @@ def records():
         # Example 8.16
         ex(16,
            [b("If «w(x, y, z) = x^2 y + y^2 z + z^2 x», «x, y, z \\in \\mathbb{R}», find the differential «dw».",
-              "«w(x, y, z) = x^2 y + y^2 z + z^2 x», «x, y, z \\in \\mathbb{R}» எனில் வகையீடு «dw»-ஐக் காண்க.")],
+              "«w(x, y, z) = x^2 y + y^2 z + z^2 x», «x, y, z \\in \\mathbb{R}», எனில் வகையீடு «dw» காண்க.")],
            [
                b("Compute the three partial derivatives «w_x», «w_y», and «w_z».",
                  "மூன்று பகுதி வகைக்கெழுக்கள் «w_x», «w_y», «w_z»-ஐக் காண்க.",
@@ -339,7 +339,7 @@ def records():
         # Example 8.17
         ex(17,
            [b("Let «U(x, y, z) = x^2 - xy + 3\\sin z», «x, y, z \\in \\mathbb{R}». Find the linear approximation for «U» at «(2, -1, 0)».",
-              "«U(x, y, z) = x^2 - xy + 3\\sin z», «x, y, z \\in \\mathbb{R}» எனில் «(2, -1, 0)»-இல் «U»-ன் நேரியல் தோராயத்தைக் காண்க.")],
+              "«U(x, y, z) = x^2 - xy + 3\\sin z», «x, y, z \\in \\mathbb{R}» எனில் «(2, -1, 0)» இல் «U» இன் நேரியல் தோராய மதிப்பு காண்க.")],
            [
                b("Evaluate «U» and its partial derivatives «U_x», «U_y», «U_z» at «(2, -1, 0)».",
                  "«(2, -1, 0)»-இல் «U» மற்றும் «U_x, U_y, U_z» மதிப்புகளைக் காண்க.",
@@ -379,7 +379,7 @@ def records():
         # Example 8.19
         ex(19,
            [b("Let «g(x, y) = x^2 - yx + \\sin(x+y)», «x(t) = e^{3t}», «y(t) = t^2», «t \\in \\mathbb{R}». Find «\\dfrac{dg}{dt}».",
-              "«g(x, y) = x^2 - yx + \\sin(x+y)», «x(t) = e^{3t}», «y(t) = t^2», «t \\in \\mathbb{R}» எனில் «\\dfrac{dg}{dt}» காண்க.")],
+              "«g(x, y) = x^2 - yx + \\sin(x+y)», «x(t) = e^{3t}», «y(t) = t^2», «t \\in \\mathbb{R}» எனில் «\\dfrac{dg}{dt}»-ஐக் காண்க.")],
            [
                b("Find the partial derivatives of «g» and the derivatives of «x(t)» and «y(t)».",
                  "«g»-ன் பகுதி வகைக்கெழுக்களையும் «x(t), y(t)» வகைக்கெழுக்களையும் காண்க.",
@@ -405,7 +405,7 @@ def records():
         # Example 8.20
         ex(20,
            [b("Let «g(x, y) = 2y + x^2», «x = 2r - s», «y = r^2 + 2s», «r, s \\in \\mathbb{R}». Find «\\dfrac{\\partial g}{\\partial r}», «\\dfrac{\\partial g}{\\partial s}».",
-              "«g(x, y) = 2y + x^2», «x = 2r - s», «y = r^2 + 2s», «r, s \\in \\mathbb{R}» எனில் «\\dfrac{\\partial g}{\\partial r}», «\\dfrac{\\partial g}{\\partial s}» காண்க.")],
+              "சார்பு «g(x, y) = 2y + x^2», «x = 2r - s», «y = r^2 + 2s», «r, s \\in \\mathbb{R}» எனில் «\\dfrac{\\partial g}{\\partial r}», «\\dfrac{\\partial g}{\\partial s}» ஆகியவற்றைக் காண்க.")],
            [
                b("Compute all first partial derivatives of «g(x,y)» and of «x(r,s), y(r,s)».",
                  "«g(x,y)» மற்றும் «x(r,s), y(r,s)»-ன் பகுதி வகைக்கெழுக்களைக் காண்க.",
@@ -431,7 +431,7 @@ def records():
         # Example 8.21
         ex(21,
            [b("Show that «F(x, y) = \\dfrac{x^2 + 5xy - 10y^2}{3x + 7y}» is a homogeneous function of degree 1.",
-              "«F(x, y) = \\dfrac{x^2 + 5xy - 10y^2}{3x + 7y}» என்பது படி 1 உடைய சமபடித்தான சார்பு எனக் காட்டுக.")],
+              "சார்பு «F(x, y) = \\dfrac{x^2 + 5xy - 10y^2}{3x + 7y}» படி 1 உடைய சமபடித்தான சார்பு எனக்காட்டுக.")],
            [
                b("Replace «x» by «\\lambda x» and «y» by «\\lambda y» (for «\\lambda \\neq 0» and «3x + 7y \\neq 0») and factor out powers of «\\lambda».",
                  "«x»-க்கு «\\lambda x» மற்றும் «y»-க்கு «\\lambda y» எனப் பிரதியிட்டு «\\lambda»-வின் அடுக்குகளை வெளியே எடுக்க.",
@@ -447,10 +447,10 @@ def records():
         # Example 8.22
         ex(22,
            [b("If «u = \\sin^{-1}\\!\\left(\\dfrac{x+y}{\\sqrt{x}+\\sqrt{y}}\\right)», show that «x\\dfrac{\\partial u}{\\partial x} + y\\dfrac{\\partial u}{\\partial y} = \\dfrac{1}{2}\\tan u».",
-              "«u = \\sin^{-1}\\!\\left(\\dfrac{x+y}{\\sqrt{x}+\\sqrt{y}}\\right)» எனில் «x\\dfrac{\\partial u}{\\partial x} + y\\dfrac{\\partial u}{\\partial y} = \\dfrac{1}{2}\\tan u» எனக் காட்டுக.")],
+              "«u = \\sin^{-1}\\!\\left(\\dfrac{x+y}{\\sqrt{x}+\\sqrt{y}}\\right)», எனில் «x\\dfrac{\\partial u}{\\partial x} + y\\dfrac{\\partial u}{\\partial y} = \\dfrac{1}{2}\\tan u» என நிறுவுக.")],
            [
-               b("Rewrite as «f(x, y) = \\sin u = \\dfrac{x+y}{\\sqrt{x}+\\sqrt{y}}» (for «x, y > 0») and check homogeneity of «f».",
-                 "«f(x, y) = \\sin u = \\dfrac{x+y}{\\sqrt{x}+\\sqrt{y}}» என எழுதி «f» சமபடித்தானதா எனச் சரிபார்க்க.",
+               b("Use «x,y>0» and «0<f(x,y)<1» so that the square roots and inverse sine are differentiable. Set «f(x,y)=\\sin u» and check how it scales.",
+                 "«x,y>0», «0<f(x,y)<1» என்ற பகுதியில் வர்க்கமூலங்களையும் தலைகீழ் சைன் சார்பையும் வகையிடலாம். «f(x,y)=\\sin u» என வைத்து, அளவு மாற்றத்தை ஆராய்க.",
                  r"f(\lambda x, \lambda y) = \dfrac{\lambda(x+y)}{\sqrt{\lambda}(\sqrt{x}+\sqrt{y})} = \lambda^{1/2} f(x, y)\qquad (\lambda > 0)"),
                b("Apply Euler's theorem to «f = \\sin u» of degree «p = \\tfrac{1}{2}».",
                  "படி «p = \\tfrac{1}{2}» உடைய «f = \\sin u»-க்கு ஆய்லரின் தேற்றத்தைப் பயன்படுத்துக.",

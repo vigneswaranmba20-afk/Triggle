@@ -2412,6 +2412,982 @@
         "en": "Evaluate: «\\int_0^1 x^3 (1 - x)^4\\,dx».",
         "ta": "மதிப்பிடுக: «\\int_0^1 x^3 (1 - x)^4\\,dx»."
       }
+    },
+    {
+      "id": "g12-ch8-example-8.1",
+      "volume": 2,
+      "pdfPage": {
+        "en": 65,
+        "ta": 68
+      },
+      "printedPage": {
+        "en": 61,
+        "ta": 64
+      },
+      "sourceText": {
+        "en": "Find the linear approximation for «f(x) = \\sqrt{1+x}», «x \\ge -1», at «x_0 = 3». Use the linear approximation to estimate «f(3.2)».",
+        "ta": "«f(x) = \\sqrt{1+x}», «x \\ge -1» என்ற சார்பிற்கு நேரியல் தோராய மதிப்பை «x_0 = 3» இல் காண்க. இதைப் பயன்படுத்தி «f(3.2)»-ஐ மதிப்பிடுக."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.2",
+      "volume": 2,
+      "pdfPage": {
+        "en": 66,
+        "ta": 69
+      },
+      "printedPage": {
+        "en": 62,
+        "ta": 65
+      },
+      "sourceText": {
+        "en": "Use linear approximation to find an approximate value of «\\sqrt{9.2}» without using a calculator.",
+        "ta": "நேரியல் தோராய மதிப்பீட்டு முறை மூலம் «\\sqrt{9.2}»-ன் தோராய மதிப்பைக் கணிப்பான் உதவியில்லாமல் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.3",
+      "volume": 2,
+      "pdfPage": {
+        "en": 67,
+        "ta": 70
+      },
+      "printedPage": {
+        "en": 63,
+        "ta": 66
+      },
+      "sourceText": {
+        "en": "Let us assume that the shape of a soap bubble is a sphere. Use linear approximation to approximate the increase in the surface area of a soap bubble as its radius increases from «5\\text{ cm}» to «5.2\\text{ cm}». Also, calculate the percentage error.",
+        "ta": "ஒரு சோப்பு நுரையின் வடிவம் கோளமாக உள்ளது என எடுத்துக் கொள்வோம். ஆரம் 5 செமீ-இலிருந்து 5.2 செமீ-ஆக மாறும் போது ஏற்படும் வளைபரப்பின் தோராய அதிகரிப்பை நேரியல் தோராய மதிப்பு முறையில் காண்க. மேலும் அதன் சதவீதப் பிழையையும் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.4",
+      "volume": 2,
+      "pdfPage": {
+        "en": 67,
+        "ta": 70
+      },
+      "printedPage": {
+        "en": 63,
+        "ta": 66
+      },
+      "sourceText": {
+        "en": "A right circular cylinder has radius «r = 10\\text{ cm}» and height «h = 20\\text{ cm}». Suppose that the radius of the cylinder is increased from «10\\text{ cm}» to «10.1\\text{ cm}» and the height does not change. Estimate the change in the volume of the cylinder. Also, calculate the relative error and percentage error.",
+        "ta": "ஒரு நேர்வட்ட உருளையின் ஆரம் «r=10» செமீ மற்றும் உயரம் «h=20» செ.மீ. உருளையின் ஆரம் 10 செமீ இலிருந்து 10.1 செமீ-ஆக அதிகரிக்கின்றது என்க. மேலும் உயரம் மாறாமல் உள்ளது எனில் உருளையின் கன அளவில் ஏற்படும் மாற்றத்தைக் கணக்கிடுக. மேலும் அதன் சார்பிழை மற்றும் சதவீதப் பிழையையும் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.5",
+      "volume": 2,
+      "pdfPage": {
+        "en": 71,
+        "ta": 74
+      },
+      "printedPage": {
+        "en": 67,
+        "ta": 70
+      },
+      "sourceText": {
+        "en": "Let «f, g : (a, b) \\to \\mathbb{R}» be differentiable functions. Show that «d(fg) = f\\,dg + g\\,df».",
+        "ta": "«f, g : (a, b) \\to \\mathbb{R}» என்பன வகையிடத்தக்க சார்புகள் எனில் «d(fg) = f\\,dg + g\\,df» என நிறுவுக."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.6",
+      "volume": 2,
+      "pdfPage": {
+        "en": 71,
+        "ta": 74
+      },
+      "printedPage": {
+        "en": 67,
+        "ta": 70
+      },
+      "sourceText": {
+        "en": "Let «g(x) = x^2 + \\sin x». Calculate the differential «dg».",
+        "ta": "«g(x) = x^2 + \\sin x» எனில் «dg»-ஐக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.7",
+      "volume": 2,
+      "pdfPage": {
+        "en": 71,
+        "ta": 74
+      },
+      "printedPage": {
+        "en": 67,
+        "ta": 70
+      },
+      "sourceText": {
+        "en": "If the radius of a sphere, with radius «10\\text{ cm}», has to decrease by «0.1\\text{ cm}», approximately how much will its volume decrease?",
+        "ta": "10 செமீ ஆரம் உள்ள கோளத்தின் ஆரம் 0.1 செமீ குறைகின்றது எனில் அதன் கன அளவில் தோராயமாக எவ்வளவு குறையும்?"
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.8",
+      "volume": 2,
+      "pdfPage": {
+        "en": 75,
+        "ta": 79
+      },
+      "printedPage": {
+        "en": 71,
+        "ta": 75
+      },
+      "sourceText": {
+        "en": "Let «f(x, y) = \\dfrac{3x - 5y + 8}{x^2 + y^2 + 1}» for all «(x, y) \\in \\mathbb{R}^2». Show that «f» is continuous on «\\mathbb{R}^2».",
+        "ta": "அனைத்து «(x, y) \\in \\mathbb{R}^2»-க்கும் «f(x, y) = \\dfrac{3x - 5y + 8}{x^2 + y^2 + 1}» எனில் «\\mathbb{R}^2» இல் «f» தொடர்ச்சியானது எனக் காட்டுக."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.9",
+      "volume": 2,
+      "pdfPage": {
+        "en": 76,
+        "ta": 80
+      },
+      "printedPage": {
+        "en": 72,
+        "ta": 76
+      },
+      "sourceText": {
+        "en": "Consider «f(x, y) = \\dfrac{xy}{x^2 + y^2}» if «(x, y) \\neq (0, 0)» and «f(0, 0) = 0». Show that «f» is not continuous at «(0, 0)» and continuous at all other points of «\\mathbb{R}^2».",
+        "ta": "«f(x, y) = \\dfrac{xy}{x^2 + y^2}», «(x, y) \\neq (0, 0)» மற்றும் «f(0, 0) = 0» என்ற சார்பை எடுத்துக் கொள்வோம். இந்தச் சார்பு «f», «(0, 0)»-ஐத் தவிர «\\mathbb{R}^2»-ன் மற்ற எல்லா புள்ளிகளிலும் தொடர்ச்சித்தன்மையுடையது என நிறுவுக."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.10",
+      "volume": 2,
+      "pdfPage": {
+        "en": 77,
+        "ta": 80
+      },
+      "printedPage": {
+        "en": 73,
+        "ta": 76
+      },
+      "sourceText": {
+        "en": "Consider «g(x, y) = \\dfrac{2x^2 y}{x^2 + y^2}» if «(x, y) \\neq (0, 0)» and «g(0, 0) = 0». Show that «g» is continuous on «\\mathbb{R}^2».",
+        "ta": "«g(x, y) = \\dfrac{2x^2 y}{x^2 + y^2}», «(x, y) \\neq (0, 0)» மற்றும் «g(0, 0) = 0» எனில் «\\mathbb{R}^2» இல் «g» தொடர்ச்சியானது என நிறுவுக."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.11",
+      "volume": 2,
+      "pdfPage": {
+        "en": 79,
+        "ta": 83
+      },
+      "printedPage": {
+        "en": 75,
+        "ta": 79
+      },
+      "sourceText": {
+        "en": "Let «f(x, y) = 0» if «xy \\neq 0» and «f(x, y) = 1» if «xy = 0». (i) Calculate «\\dfrac{\\partial f}{\\partial x}(0, 0),\\; \\dfrac{\\partial f}{\\partial y}(0, 0)». (ii) Show that «f» is not continuous at «(0, 0)».",
+        "ta": "«xy \\neq 0» எனில் «f(x, y) = 0» மற்றும் «xy = 0» எனில் «f(x, y) = 1» என்க. (i) மதிப்பிடுக: «\\dfrac{\\partial f}{\\partial x}(0, 0),\\; \\dfrac{\\partial f}{\\partial y}(0, 0)». (ii) «(0, 0)» இல் «f» தொடர்ச்சியற்றது என நிறுவுக."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.12",
+      "volume": 2,
+      "pdfPage": {
+        "en": 80,
+        "ta": 83
+      },
+      "printedPage": {
+        "en": 76,
+        "ta": 79
+      },
+      "sourceText": {
+        "en": "Let «F(x, y) = x^3 y + y^2 x + 7» for all «(x, y) \\in \\mathbb{R}^2». Calculate «\\dfrac{\\partial F}{\\partial x}(-1, 3)» and «\\dfrac{\\partial F}{\\partial y}(-2, 1)».",
+        "ta": "அனைத்து «(x, y) \\in \\mathbb{R}^2»-க்கும் «F(x, y) = x^3 y + y^2 x + 7» எனில் «\\dfrac{\\partial F}{\\partial x}(-1, 3)» மற்றும் «\\dfrac{\\partial F}{\\partial y}(-2, 1)» ஆகியவற்றைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.13",
+      "volume": 2,
+      "pdfPage": {
+        "en": 81,
+        "ta": 85
+      },
+      "printedPage": {
+        "en": 77,
+        "ta": 81
+      },
+      "sourceText": {
+        "en": "Let «f(x, y) = \\sin(xy^2) + e^{x^3 + 5y}» for all «(x, y) \\in \\mathbb{R}^2». Calculate «\\dfrac{\\partial f}{\\partial x}», «\\dfrac{\\partial f}{\\partial y}», «\\dfrac{\\partial^2 f}{\\partial y \\partial x}» and «\\dfrac{\\partial^2 f}{\\partial x \\partial y}».",
+        "ta": "அனைத்து «(x, y) \\in \\mathbb{R}^2»-க்கும் «f(x, y) = \\sin(xy^2) + e^{x^3 + 5y}» எனில் «\\dfrac{\\partial f}{\\partial x}», «\\dfrac{\\partial f}{\\partial y}», «\\dfrac{\\partial^2 f}{\\partial y \\partial x}», «\\dfrac{\\partial^2 f}{\\partial x \\partial y}» ஆகியவற்றைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.14",
+      "volume": 2,
+      "pdfPage": {
+        "en": 82,
+        "ta": 86
+      },
+      "printedPage": {
+        "en": 78,
+        "ta": 82
+      },
+      "sourceText": {
+        "en": "Let «w(x, y) = xy + \\dfrac{e^y}{y^2 + 1}» for all «(x, y) \\in \\mathbb{R}^2». Calculate «\\dfrac{\\partial^2 w}{\\partial y \\partial x}» and «\\dfrac{\\partial^2 w}{\\partial x \\partial y}».",
+        "ta": "அனைத்து «(x, y) \\in \\mathbb{R}^2»-க்கும் «w(x, y) = xy + \\dfrac{e^y}{y^2 + 1}» எனில் «\\dfrac{\\partial^2 w}{\\partial y \\partial x}» மற்றும் «\\dfrac{\\partial^2 w}{\\partial x \\partial y}» காண்க."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.15",
+      "volume": 2,
+      "pdfPage": {
+        "en": 83,
+        "ta": 86
+      },
+      "printedPage": {
+        "en": 79,
+        "ta": 82
+      },
+      "sourceText": {
+        "en": "Let «u(x, y) = e^{-2y} \\cos(2x)» for all «(x, y) \\in \\mathbb{R}^2». Prove that «u» is a harmonic function in «\\mathbb{R}^2».",
+        "ta": "அனைத்து «(x, y) \\in \\mathbb{R}^2»-க்கும் «u(x, y) = e^{-2y} \\cos(2x)» எனில் «\\mathbb{R}^2» இல் «u» சீரானது என நிறுவுக."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.16",
+      "volume": 2,
+      "pdfPage": {
+        "en": 85,
+        "ta": 89
+      },
+      "printedPage": {
+        "en": 81,
+        "ta": 85
+      },
+      "sourceText": {
+        "en": "If «w(x, y, z) = x^2 y + y^2 z + z^2 x», «x, y, z \\in \\mathbb{R}», find the differential «dw».",
+        "ta": "«w(x, y, z) = x^2 y + y^2 z + z^2 x», «x, y, z \\in \\mathbb{R}», எனில் வகையீடு «dw» காண்க."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.17",
+      "volume": 2,
+      "pdfPage": {
+        "en": 85,
+        "ta": 89
+      },
+      "printedPage": {
+        "en": 81,
+        "ta": 85
+      },
+      "sourceText": {
+        "en": "Let «U(x, y, z) = x^2 - xy + 3\\sin z», «x, y, z \\in \\mathbb{R}». Find the linear approximation for «U» at «(2, -1, 0)».",
+        "ta": "«U(x, y, z) = x^2 - xy + 3\\sin z», «x, y, z \\in \\mathbb{R}» எனில் «(2, -1, 0)» இல் «U» இன் நேரியல் தோராய மதிப்பு காண்க."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.19",
+      "volume": 2,
+      "pdfPage": {
+        "en": 87,
+        "ta": 90
+      },
+      "printedPage": {
+        "en": 83,
+        "ta": 86
+      },
+      "sourceText": {
+        "en": "Let «g(x, y) = x^2 - yx + \\sin(x+y)», «x(t) = e^{3t}», «y(t) = t^2», «t \\in \\mathbb{R}». Find «\\dfrac{dg}{dt}».",
+        "ta": "«g(x, y) = x^2 - yx + \\sin(x+y)», «x(t) = e^{3t}», «y(t) = t^2», «t \\in \\mathbb{R}» எனில் «\\dfrac{dg}{dt}»-ஐக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.20",
+      "volume": 2,
+      "pdfPage": {
+        "en": 87,
+        "ta": 91
+      },
+      "printedPage": {
+        "en": 83,
+        "ta": 87
+      },
+      "sourceText": {
+        "en": "Let «g(x, y) = 2y + x^2», «x = 2r - s», «y = r^2 + 2s», «r, s \\in \\mathbb{R}». Find «\\dfrac{\\partial g}{\\partial r}», «\\dfrac{\\partial g}{\\partial s}».",
+        "ta": "சார்பு «g(x, y) = 2y + x^2», «x = 2r - s», «y = r^2 + 2s», «r, s \\in \\mathbb{R}» எனில் «\\dfrac{\\partial g}{\\partial r}», «\\dfrac{\\partial g}{\\partial s}» ஆகியவற்றைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.21",
+      "volume": 2,
+      "pdfPage": {
+        "en": 89,
+        "ta": 93
+      },
+      "printedPage": {
+        "en": 85,
+        "ta": 89
+      },
+      "sourceText": {
+        "en": "Show that «F(x, y) = \\dfrac{x^2 + 5xy - 10y^2}{3x + 7y}» is a homogeneous function of degree 1.",
+        "ta": "சார்பு «F(x, y) = \\dfrac{x^2 + 5xy - 10y^2}{3x + 7y}» படி 1 உடைய சமபடித்தான சார்பு எனக்காட்டுக."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.22",
+      "volume": 2,
+      "pdfPage": {
+        "en": 89,
+        "ta": 93
+      },
+      "printedPage": {
+        "en": 85,
+        "ta": 89
+      },
+      "sourceText": {
+        "en": "If «u = \\sin^{-1}\\!\\left(\\dfrac{x+y}{\\sqrt{x}+\\sqrt{y}}\\right)», show that «x\\dfrac{\\partial u}{\\partial x} + y\\dfrac{\\partial u}{\\partial y} = \\dfrac{1}{2}\\tan u».",
+        "ta": "«u = \\sin^{-1}\\!\\left(\\dfrac{x+y}{\\sqrt{x}+\\sqrt{y}}\\right)», எனில் «x\\dfrac{\\partial u}{\\partial x} + y\\dfrac{\\partial u}{\\partial y} = \\dfrac{1}{2}\\tan u» என நிறுவுக."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.1",
+      "volume": 1,
+      "pdfPage": {
+        "en": 11,
+        "ta": 11
+      },
+      "printedPage": {
+        "en": 3,
+        "ta": 3
+      },
+      "sourceText": {
+        "en": "If «A = \\begin{bmatrix} 8 & -6 & 2 \\\\ -6 & 7 & -4 \\\\ 2 & -4 & 3 \\end{bmatrix}», verify that «A(\\operatorname{adj} A) = (\\operatorname{adj} A)A = |A|I_3».",
+        "ta": "«A = \\begin{bmatrix} 8 & -6 & 2 \\\\ -6 & 7 & -4 \\\\ 2 & -4 & 3 \\end{bmatrix}» எனில் «A(\\operatorname{adj} A) = (\\operatorname{adj} A)A = |A|I_3» என்பதைச் சரிபார்க்க."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.2",
+      "volume": 1,
+      "pdfPage": {
+        "en": 13,
+        "ta": 13
+      },
+      "printedPage": {
+        "en": 5,
+        "ta": 5
+      },
+      "sourceText": {
+        "en": "If «A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}» is non-singular, find «A^{-1}».",
+        "ta": "«A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}» என்ற பூச்சியமற்றக் கோவை அணிக்கு «A^{-1}» காண்க."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.3",
+      "volume": 1,
+      "pdfPage": {
+        "en": 13,
+        "ta": 13
+      },
+      "printedPage": {
+        "en": 5,
+        "ta": 5
+      },
+      "sourceText": {
+        "en": "Find the inverse of the matrix «\\begin{bmatrix} 2 & -1 & 3 \\\\ -5 & 3 & 1 \\\\ -3 & 2 & 3 \\end{bmatrix}».",
+        "ta": "«\\begin{bmatrix} 2 & -1 & 3 \\\\ -5 & 3 & 1 \\\\ -3 & 2 & 3 \\end{bmatrix}» என்ற அணியின் நேர்மாறு காண்க."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.4",
+      "volume": 1,
+      "pdfPage": {
+        "en": 17,
+        "ta": 17
+      },
+      "printedPage": {
+        "en": 9,
+        "ta": 9
+      },
+      "sourceText": {
+        "en": "If «A» is a non-singular matrix of odd order, prove that «|\\operatorname{adj} A|» is positive.",
+        "ta": "«A» என்பது ஒற்றை வரிசையுடைய பூச்சியமற்றக் கோவை அணி எனில் «|\\operatorname{adj} A|» என்பது மிகை என நிறுவுக."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.5",
+      "volume": 1,
+      "pdfPage": {
+        "en": 17,
+        "ta": 17
+      },
+      "printedPage": {
+        "en": 9,
+        "ta": 9
+      },
+      "sourceText": {
+        "en": "Find a matrix «A» if «\\operatorname{adj}(A) = \\begin{bmatrix} 7 & 7 & -7 \\\\ -1 & 11 & 7 \\\\ 11 & 5 & 7 \\end{bmatrix}».",
+        "ta": "«\\operatorname{adj}(A) = \\begin{bmatrix} 7 & 7 & -7 \\\\ -1 & 11 & 7 \\\\ 11 & 5 & 7 \\end{bmatrix}» எனில், «A»-ஐக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.6",
+      "volume": 1,
+      "pdfPage": {
+        "en": 17,
+        "ta": 18
+      },
+      "printedPage": {
+        "en": 9,
+        "ta": 10
+      },
+      "sourceText": {
+        "en": "If «\\operatorname{adj} A = \\begin{bmatrix} -1 & 2 & 2 \\\\ 1 & 1 & 2 \\\\ 2 & 2 & 1 \\end{bmatrix}», find «A^{-1}».",
+        "ta": "«\\operatorname{adj} A = \\begin{bmatrix} -1 & 2 & 2 \\\\ 1 & 1 & 2 \\\\ 2 & 2 & 1 \\end{bmatrix}», எனில் «A^{-1}»-ஐக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.7",
+      "volume": 1,
+      "pdfPage": {
+        "en": 18,
+        "ta": 18
+      },
+      "printedPage": {
+        "en": 10,
+        "ta": 10
+      },
+      "sourceText": {
+        "en": "If «A» is symmetric, prove that «\\operatorname{adj} A» is also symmetric.",
+        "ta": "«A» என்பது சமச்சீர் அணி எனில் «\\operatorname{adj} A» சமச்சீர் அணி என நிறுவுக."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.8",
+      "volume": 1,
+      "pdfPage": {
+        "en": 18,
+        "ta": 18
+      },
+      "printedPage": {
+        "en": 10,
+        "ta": 10
+      },
+      "sourceText": {
+        "en": "Verify the property «(A^T)^{-1} = (A^{-1})^T» with «A = \\begin{bmatrix} 2 & 9 \\\\ 1 & 7 \\end{bmatrix}».",
+        "ta": "«A = \\begin{bmatrix} 2 & 9 \\\\ 1 & 7 \\end{bmatrix}» எனில் «(A^T)^{-1} = (A^{-1})^T» என்ற பண்பை சரிபார்க்க."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.9",
+      "volume": 1,
+      "pdfPage": {
+        "en": 19,
+        "ta": 19
+      },
+      "printedPage": {
+        "en": 11,
+        "ta": 11
+      },
+      "sourceText": {
+        "en": "Verify «(AB)^{-1} = B^{-1}A^{-1}» with «A = \\begin{bmatrix} 0 & -3 \\\\ 1 & 4 \\end{bmatrix}», «B = \\begin{bmatrix} -2 & -3 \\\\ 0 & -1 \\end{bmatrix}».",
+        "ta": "«A = \\begin{bmatrix} 0 & -3 \\\\ 1 & 4 \\end{bmatrix}», «B = \\begin{bmatrix} -2 & -3 \\\\ 0 & -1 \\end{bmatrix}» எனக்கொண்டு «(AB)^{-1} = B^{-1}A^{-1}» என்பதைச் சரிபார்க்க."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.10",
+      "volume": 1,
+      "pdfPage": {
+        "en": 19,
+        "ta": 19
+      },
+      "printedPage": {
+        "en": 11,
+        "ta": 11
+      },
+      "sourceText": {
+        "en": "If «A = \\begin{bmatrix} 4 & 3 \\\\ 2 & 5 \\end{bmatrix}», find «x» and «y» such that «A^2 + xA + yI_2 = O_2». Hence, find «A^{-1}».",
+        "ta": "«A = \\begin{bmatrix} 4 & 3 \\\\ 2 & 5 \\end{bmatrix}» எனில், «A^2 + xA + yI_2 = O_2» எனுமாறு «x» மற்றும் «y»-ஐ காண்க. இதிலிருந்து «A^{-1}» காண்க."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.11",
+      "volume": 1,
+      "pdfPage": {
+        "en": 21,
+        "ta": 21
+      },
+      "printedPage": {
+        "en": 13,
+        "ta": 13
+      },
+      "sourceText": {
+        "en": "Prove that «\\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}» is orthogonal.",
+        "ta": "«\\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}» என்பது செங்குத்து அணி என நிறுவுக."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.12",
+      "volume": 1,
+      "pdfPage": {
+        "en": 21,
+        "ta": 21
+      },
+      "printedPage": {
+        "en": 13,
+        "ta": 13
+      },
+      "sourceText": {
+        "en": "If «A = \\frac{1}{7}\\begin{bmatrix} 6 & -3 & a \\\\ b & -2 & 6 \\\\ 2 & c & 3 \\end{bmatrix}» is orthogonal, find «a, b» and «c», and hence «A^{-1}».",
+        "ta": "«A = \\frac{1}{7}\\begin{bmatrix} 6 & -3 & a \\\\ b & -2 & 6 \\\\ 2 & c & 3 \\end{bmatrix}» என்பது செங்குத்து அணி எனில் «a, b» மற்றும் «c» களின் மதிப்பைக் காண்க. இதிலிருந்து «A^{-1}»-ஐக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.13",
+      "volume": 1,
+      "pdfPage": {
+        "en": 27,
+        "ta": 28
+      },
+      "printedPage": {
+        "en": 19,
+        "ta": 20
+      },
+      "sourceText": {
+        "en": "Reduce the matrix «\\begin{bmatrix} 3 & -1 & 2 \\\\ -6 & 2 & 4 \\\\ -3 & 1 & 2 \\end{bmatrix}» to a row-echelon form.",
+        "ta": "«\\begin{bmatrix} 3 & -1 & 2 \\\\ -6 & 2 & 4 \\\\ -3 & 1 & 2 \\end{bmatrix}» என்ற அணியை நிரை ஏறுபடி வடிவத்திற்கு மாற்றுக."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.14",
+      "volume": 1,
+      "pdfPage": {
+        "en": 27,
+        "ta": 28
+      },
+      "printedPage": {
+        "en": 19,
+        "ta": 20
+      },
+      "sourceText": {
+        "en": "Reduce the matrix «\\begin{bmatrix} 0 & 3 & 1 & 6 \\\\ -1 & 0 & 2 & 5 \\\\ 4 & 2 & 0 & 0 \\end{bmatrix}» to a row-echelon form.",
+        "ta": "«\\begin{bmatrix} 0 & 3 & 1 & 6 \\\\ -1 & 0 & 2 & 5 \\\\ 4 & 2 & 0 & 0 \\end{bmatrix}» என்ற அணியை நிரை-ஏறுபடி வடிவத்திற்கு மாற்றுக."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.15",
+      "volume": 1,
+      "pdfPage": {
+        "en": 28,
+        "ta": 29
+      },
+      "printedPage": {
+        "en": 20,
+        "ta": 21
+      },
+      "sourceText": {
+        "en": "Find the rank of each of the following matrices: (i) «\\begin{bmatrix} 3 & 2 & 5 \\\\ 1 & 1 & 2 \\\\ 3 & 3 & 6 \\end{bmatrix}» (ii) «\\begin{bmatrix} 4 & 3 & 1 & -2 \\\\ -3 & -1 & -2 & 4 \\\\ 6 & 7 & -1 & 2 \\end{bmatrix}».",
+        "ta": "பின்வரும் அணிகளுக்கு அணித்தரம் காண்க: (i) «\\begin{bmatrix} 3 & 2 & 5 \\\\ 1 & 1 & 2 \\\\ 3 & 3 & 6 \\end{bmatrix}» (ii) «\\begin{bmatrix} 4 & 3 & 1 & -2 \\\\ -3 & -1 & -2 & 4 \\\\ 6 & 7 & -1 & 2 \\end{bmatrix}»."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.16",
+      "volume": 1,
+      "pdfPage": {
+        "en": 29,
+        "ta": 30
+      },
+      "printedPage": {
+        "en": 21,
+        "ta": 22
+      },
+      "sourceText": {
+        "en": "Find the rank of the following matrices which are in row-echelon form: (i) «\\begin{bmatrix} 2 & 0 & -7 \\\\ 0 & 3 & 1 \\\\ 0 & 0 & 1 \\end{bmatrix}» (ii) «\\begin{bmatrix} -2 & 2 & -1 \\\\ 0 & 5 & 1 \\\\ 0 & 0 & 0 \\end{bmatrix}» (iii) «\\begin{bmatrix} 6 & 0 & -9 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}».",
+        "ta": "பின்வரும் ஏறுபடி வடிவத்திலுள்ள அணிகளுக்கு அணித்தரம் காண்க: (i) «\\begin{bmatrix} 2 & 0 & -7 \\\\ 0 & 3 & 1 \\\\ 0 & 0 & 1 \\end{bmatrix}» (ii) «\\begin{bmatrix} -2 & 2 & -1 \\\\ 0 & 5 & 1 \\\\ 0 & 0 & 0 \\end{bmatrix}» (iii) «\\begin{bmatrix} 6 & 0 & -9 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}»."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.17",
+      "volume": 1,
+      "pdfPage": {
+        "en": 30,
+        "ta": 31
+      },
+      "printedPage": {
+        "en": 22,
+        "ta": 23
+      },
+      "sourceText": {
+        "en": "Find the rank of the matrix «\\begin{bmatrix} 1 & 2 & 3 \\\\ 2 & 1 & 4 \\\\ 3 & 0 & 5 \\end{bmatrix}» by reducing it to a row-echelon form.",
+        "ta": "«\\begin{bmatrix} 1 & 2 & 3 \\\\ 2 & 1 & 4 \\\\ 3 & 0 & 5 \\end{bmatrix}» என்ற அணியை ஏறுபடி வடிவத்திற்கு மாற்றி அணித்தரம் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.18",
+      "volume": 1,
+      "pdfPage": {
+        "en": 30,
+        "ta": 32
+      },
+      "printedPage": {
+        "en": 22,
+        "ta": 24
+      },
+      "sourceText": {
+        "en": "Find the rank of the matrix «\\begin{bmatrix} 2 & -2 & 4 & 3 \\\\ -3 & 4 & -2 & -1 \\\\ 6 & 2 & -1 & 7 \\end{bmatrix}» by reducing it to an echelon form.",
+        "ta": "«\\begin{bmatrix} 2 & -2 & 4 & 3 \\\\ -3 & 4 & -2 & -1 \\\\ 6 & 2 & -1 & 7 \\end{bmatrix}» என்ற அணியை ஏறுபடி வடிவில் மாற்றி அணித்தரம் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.19",
+      "volume": 1,
+      "pdfPage": {
+        "en": 33,
+        "ta": 35
+      },
+      "printedPage": {
+        "en": 25,
+        "ta": 27
+      },
+      "sourceText": {
+        "en": "Show that the matrix «\\begin{bmatrix} 3 & 1 & 4 \\\\ 2 & 0 & -1 \\\\ 5 & 2 & 1 \\end{bmatrix}» is non-singular and reduce it to the identity matrix by elementary row transformations.",
+        "ta": "«\\begin{bmatrix} 3 & 1 & 4 \\\\ 2 & 0 & -1 \\\\ 5 & 2 & 1 \\end{bmatrix}» என்பது பூச்சியமற்ற அணிக்கோவை அணி எனக்காட்டுக மற்றும் இவ்வணியை தொடக்க நிலை உருமாற்றங்கள் மூலம் அலகு அணியாக மாற்றுக."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.20",
+      "volume": 1,
+      "pdfPage": {
+        "en": 34,
+        "ta": 36
+      },
+      "printedPage": {
+        "en": 26,
+        "ta": 28
+      },
+      "sourceText": {
+        "en": "Find the inverse of the non-singular matrix «A = \\begin{bmatrix} 0 & 5 \\\\ -1 & 6 \\end{bmatrix}», by Gauss-Jordan method.",
+        "ta": "«A = \\begin{bmatrix} 0 & 5 \\\\ -1 & 6 \\end{bmatrix}» என்ற பூச்சியமற்றக் கோவை அணிக்கு காஸ்-ஜோர்டன் நீக்கல் முறை மூலம் நேர்மாறு காண்க."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.21",
+      "volume": 1,
+      "pdfPage": {
+        "en": 34,
+        "ta": 37
+      },
+      "printedPage": {
+        "en": 26,
+        "ta": 29
+      },
+      "sourceText": {
+        "en": "Find the inverse of «A = \\begin{bmatrix} 2 & 1 & 1 \\\\ 3 & 2 & 1 \\\\ 2 & 1 & 2 \\end{bmatrix}» by Gauss-Jordan method.",
+        "ta": "«A = \\begin{bmatrix} 2 & 1 & 1 \\\\ 3 & 2 & 1 \\\\ 2 & 1 & 2 \\end{bmatrix}» என்ற அணிக்கு காஸ்-ஜோர்டன் நீக்கல் முறையை பயன்படுத்தி நேர்மாறு காண்க."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.22",
+      "volume": 1,
+      "pdfPage": {
+        "en": 39,
+        "ta": 42
+      },
+      "printedPage": {
+        "en": 31,
+        "ta": 34
+      },
+      "sourceText": {
+        "en": "Solve the following system of linear equations, using matrix inversion method: «5x + 2y = 3», «3x + 2y = 5».",
+        "ta": "பின்வரும் நேரியச் சமன்பாட்டுத் தொகுப்பை நேர்மாறு அணி காணல் முறையை பயன்படுத்தி தீர்க்க: «5x + 2y = 3», «3x + 2y = 5»."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.23",
+      "volume": 1,
+      "pdfPage": {
+        "en": 39,
+        "ta": 42
+      },
+      "printedPage": {
+        "en": 31,
+        "ta": 34
+      },
+      "sourceText": {
+        "en": "Solve the following system of equations, using matrix inversion method: «2x_1 + 3x_2 + 3x_3 = 5», «x_1 - 2x_2 + x_3 = -4», «3x_1 - x_2 - 2x_3 = 3».",
+        "ta": "பின்வரும் நேரியச் சமன்பாட்டுத் தொகுப்பை நேர்மாறு அணி காணல் முறையை பயன்படுத்தி தீர்க்க: «2x_1 + 3x_2 + 3x_3 = 5», «x_1 - 2x_2 + x_3 = -4», «3x_1 - x_2 - 2x_3 = 3»."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.24",
+      "volume": 1,
+      "pdfPage": {
+        "en": 40,
+        "ta": 43
+      },
+      "printedPage": {
+        "en": 32,
+        "ta": 35
+      },
+      "sourceText": {
+        "en": "If «A = \\begin{bmatrix} -4 & 4 & 4 \\\\ -7 & 1 & 3 \\\\ 5 & -3 & -1 \\end{bmatrix}» and «B = \\begin{bmatrix} 1 & -1 & 1 \\\\ 1 & -2 & -2 \\\\ 2 & 1 & 3 \\end{bmatrix}», find the products «AB» and «BA» and hence solve the system of equations «x - y + z = 4», «x - 2y - 2z = 9», «2x + y + 3z = 1».",
+        "ta": "«A = \\begin{bmatrix} -4 & 4 & 4 \\\\ -7 & 1 & 3 \\\\ 5 & -3 & -1 \\end{bmatrix}» மற்றும் «B = \\begin{bmatrix} 1 & -1 & 1 \\\\ 1 & -2 & -2 \\\\ 2 & 1 & 3 \\end{bmatrix}» எனில் பெருக்கற்பலன் «AB» மற்றும் «BA» காண்க. இதன் மூலம் «x - y + z = 4», «x - 2y - 2z = 9», «2x + y + 3z = 1» என்ற நேரியச் சமன்பாட்டுத் தொகுப்பைத் தீர்க்கவும்."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.25",
+      "volume": 1,
+      "pdfPage": {
+        "en": 42,
+        "ta": 45
+      },
+      "printedPage": {
+        "en": 34,
+        "ta": 37
+      },
+      "sourceText": {
+        "en": "Solve, by Cramer's rule, the system of equations «x_1 - x_2 = 3», «2x_1 + 3x_2 + 4x_3 = 17», «x_2 + 2x_3 = 7».",
+        "ta": "«x_1 - x_2 = 3», «2x_1 + 3x_2 + 4x_3 = 17», «x_2 + 2x_3 = 7» என்ற நேரியச் சமன்பாடுகளின் தொகுப்பைத் தீர்க்கவும்."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.26",
+      "volume": 1,
+      "pdfPage": {
+        "en": 42,
+        "ta": 46
+      },
+      "printedPage": {
+        "en": 34,
+        "ta": 38
+      },
+      "sourceText": {
+        "en": "In a T20 match, a team needed just 6 runs to win with 1 ball left to go in the last over. The last ball was bowled and the batsman at the crease hit it high up. The ball traversed along a path in a vertical plane and the equation of the path is «y = ax^2 + bx + c» with respect to a «xy»-coordinate system in the vertical plane and the ball traversed through the points «(10, 8), (20, 16), (40, 22)», can you conclude that the team won the match? Justify your answer. (All distances are measured in metres and the meeting point of the plane of the path with the farthest boundary line is «(70, 0)».)",
+        "ta": "T20 ஆட்டமொன்றில் கடைசி ஓவரில் 1 பந்து மட்டும் வீசப்பட வேண்டிய நிலையில் ஓர் அணியானது 6 ரன்கள் (ஓட்டங்கள்) பெற்றால் மட்டுமே வெற்றி பெறும் நிலையில் இருந்தது. கடைசி பந்து மட்டையருக்கு வீசப்பட்டது. அவர் அதனை மிக உயரம் செல்லுமாறு அடிக்கிறார். பந்தானது செங்குத்து தளத்தில் சென்ற பாதை அத்தளத்தில் «y = ax^2 + bx + c» என்ற சமன்பாட்டின்படி உள்ளது. பந்தானது «(10, 8), (20, 16), (40, 22)» என்ற புள்ளிகள் வழியாகச் செல்கிறது எனில் அவ்வணியானது ஆட்டத்தை வென்றதா என்பதை முடிவு செய்யலாமா? உனது விடையினை கிராமர் விதியைக் கொண்டு நியாயப்படுத்துக. (எல்லா தொலைவுகளும் மீட்டர் அளவில் உள்ளன. பந்து சென்ற பாதையின் தளமானது மிகத்தொலைவில் உள்ள எல்லைக் கோட்டினை «(70, 0)» என்ற புள்ளியில் சந்திக்கும்)"
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.27",
+      "volume": 1,
+      "pdfPage": {
+        "en": 44,
+        "ta": 48
+      },
+      "printedPage": {
+        "en": 36,
+        "ta": 40
+      },
+      "sourceText": {
+        "en": "Solve the following system of linear equations, by Gaussian elimination method: «4x + 3y + 6z = 25», «x + 5y + 7z = 13», «2x + 9y + z = 1».",
+        "ta": "பின்வரும் நேரியச் சமன்பாட்டுத் தொகுப்பை காஸ்ஸியன் நீக்கல் முறையில் தீர்க்க: «4x + 3y + 6z = 25», «x + 5y + 7z = 13», «2x + 9y + z = 1»."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.28",
+      "volume": 1,
+      "pdfPage": {
+        "en": 44,
+        "ta": 48
+      },
+      "printedPage": {
+        "en": 36,
+        "ta": 40
+      },
+      "sourceText": {
+        "en": "The upward speed «v(t)» of a rocket at time «t» is approximated by «v(t) = at^2 + bt + c», «0 \\le t \\le 100» where «a, b», and «c» are constants. It has been found that the speed at times «t = 3, t = 6», and «t = 9» seconds are respectively, 64, 133, and 208 miles per second respectively. Find the speed at time «t = 15» seconds. (Use Gaussian elimination method.)",
+        "ta": "«t» நேரத்தில் ஒரு ராக்கெட்டின் மேல் நோக்கிய வேகம் «v(t)» ஆனது, தோராயமாக «v(t) = at^2 + bt + c» என கொடுக்கப்பட்டுள்ளது. இங்கு «0 \\le t \\le 100» மற்றும் «a, b», «c» என்பன மாறிலிகள். ராக்கெட்டின் வேகம் «t = 3, t = 6», மற்றும் «t = 9» வினாடிகளில் முறையே 64, 133, மற்றும் 208 மைல்கள்/வினாடி எனில் «t = 15» வினாடியில் அதன் வேகத்தைக் காண்க. (காஸ்ஸியன் நீக்கல் முறையை பயன்படுத்துக)."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.29",
+      "volume": 1,
+      "pdfPage": {
+        "en": 46,
+        "ta": 50
+      },
+      "printedPage": {
+        "en": 38,
+        "ta": 42
+      },
+      "sourceText": {
+        "en": "Test for consistency of the following system of linear equations and if possible solve: «x + 2y - z = 3», «3x - y + 2z = 1», «x - 2y + 3z = 3», «x - y + z + 1 = 0».",
+        "ta": "பின்வரும் நேரியச் சமன்பாடுகளின் தொகுப்பானது ஒருங்கமைவு உடையதா என ஆராய்க. ஒருங்கமைவு உடையதாயின் அவற்றைத் தீர்க்க: «x + 2y - z = 3», «3x - y + 2z = 1», «x - 2y + 3z = 3», «x - y + z + 1 = 0»."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.30",
+      "volume": 1,
+      "pdfPage": {
+        "en": 47,
+        "ta": 51
+      },
+      "printedPage": {
+        "en": 39,
+        "ta": 43
+      },
+      "sourceText": {
+        "en": "Test for consistency of the following system of linear equations and if possible solve: «4x - 2y + 6z = 8», «x + y - 3z = -1», «15x - 3y + 9z = 21».",
+        "ta": "பின்வரும் நேரியச் சமன்பாடுகளின் தொகுப்பானது ஒருங்கமைவு உடையதா என ஆராய்க. ஒருங்கமைவு உடையதாயின் அவற்றைத் தீர்க்க: «4x - 2y + 6z = 8», «x + y - 3z = -1», «15x - 3y + 9z = 21»."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.31",
+      "volume": 1,
+      "pdfPage": {
+        "en": 48,
+        "ta": 52
+      },
+      "printedPage": {
+        "en": 40,
+        "ta": 44
+      },
+      "sourceText": {
+        "en": "Test for consistency of the following system of linear equations and if possible solve: «x - y + z = -9», «2x - 2y + 2z = -18», «3x - 3y + 3z + 27 = 0».",
+        "ta": "பின்வரும் நேரியச் சமன்பாடுகளின் தொகுதியின் ஒருங்கமைவினைச் சோதிக்கவும், மற்றும் இயலுமாயின் தீர்க்கவும். «x - y + z = -9», «2x - 2y + 2z = -18», «3x - 3y + 3z + 27 = 0»."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.32",
+      "volume": 1,
+      "pdfPage": {
+        "en": 48,
+        "ta": 53
+      },
+      "printedPage": {
+        "en": 40,
+        "ta": 45
+      },
+      "sourceText": {
+        "en": "Test the consistency of the following system of linear equations: «x - y + z = -9», «2x - y + z = 4», «3x - y + z = 6», «4x - y + 2z = 7».",
+        "ta": "பின்வரும் நேரியச் சமன்பாட்டுத் தொகுப்பானது ஒருங்கமைவு உடையதா என ஆராய்க. «x - y + z = -9», «2x - y + z = 4», «3x - y + z = 6», «4x - y + 2z = 7»."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.33",
+      "volume": 1,
+      "pdfPage": {
+        "en": 49,
+        "ta": 54
+      },
+      "printedPage": {
+        "en": 41,
+        "ta": 46
+      },
+      "sourceText": {
+        "en": "Find the condition on «a, b» and «c» so that the following system of linear equations has one parameter family of solutions: «x + y + z = a», «x + 2y + 3z = b», «3x + 5y + 7z = c».",
+        "ta": "«x + y + z = a», «x + 2y + 3z = b», «3x + 5y + 7z = c» என்ற நேரியச் சமன்பாடுகளின் தொகுப்பின் தீர்வுகள் ஒரு சாராமாறிக் குடும்பமாக இருப்பதற்கு «a, b» மற்றும் «c»-ல் உருவாகும் நிபந்தனையைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.34",
+      "volume": 1,
+      "pdfPage": {
+        "en": 49,
+        "ta": 54
+      },
+      "printedPage": {
+        "en": 41,
+        "ta": 46
+      },
+      "sourceText": {
+        "en": "Investigate for what values of «\\lambda» and «\\mu» the system of linear equations «x + 2y + z = 7», «x + y + \\lambda z = \\mu», «x + 3y - 5z = 5» has (i) no solution (ii) a unique solution (iii) an infinite number of solutions.",
+        "ta": "«\\lambda», «\\mu»-இன் எம்மதிப்புகளுக்கு «x + 2y + z = 7», «x + y + \\lambda z = \\mu», «x + 3y - 5z = 5» என்ற சமன்பாடுகள் (i) யாதொரு தீர்வும் பெற்றிராது (ii) ஒரே ஒரு தீர்வைப் பெற்றிருக்கும் (iii) எண்ணிக்கையற்ற தீர்வுகளைப் பெற்றிருக்கும் என்பதனை ஆராய்க."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.35",
+      "volume": 1,
+      "pdfPage": {
+        "en": 52,
+        "ta": 57
+      },
+      "printedPage": {
+        "en": 44,
+        "ta": 49
+      },
+      "sourceText": {
+        "en": "Solve the following system: «x + 2y + 3z = 0», «3x + 4y + 4z = 0», «7x + 10y + 12z = 0».",
+        "ta": "பின்வரும் சமன்பாட்டுத் தொகுப்பைத் தீர்க்கவும்: «x + 2y + 3z = 0», «3x + 4y + 4z = 0», «7x + 10y + 12z = 0»."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.36",
+      "volume": 1,
+      "pdfPage": {
+        "en": 52,
+        "ta": 57
+      },
+      "printedPage": {
+        "en": 44,
+        "ta": 49
+      },
+      "sourceText": {
+        "en": "Solve the system: «x + 3y - 2z = 0», «2x - y + 4z = 0», «x - 11y + 14z = 0».",
+        "ta": "«x + 3y - 2z = 0», «2x - y + 4z = 0», «x - 11y + 14z = 0» என்ற சமன்பாட்டுத் தொகுப்பைத் தீர்க்கவும்."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.37",
+      "volume": 1,
+      "pdfPage": {
+        "en": 53,
+        "ta": 58
+      },
+      "printedPage": {
+        "en": 45,
+        "ta": 50
+      },
+      "sourceText": {
+        "en": "Solve the system: «x + y - 2z = 0», «2x - 3y + z = 0», «3x - 7y + 10z = 0», «6x - 9y + 10z = 0».",
+        "ta": "பின்வரும் தொகுப்பைத் தீர்க்கவும்: «x + y - 2z = 0», «2x - 3y + z = 0», «3x - 7y + 10z = 0», «6x - 9y + 10z = 0»."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.38",
+      "volume": 1,
+      "pdfPage": {
+        "en": 53,
+        "ta": 58
+      },
+      "printedPage": {
+        "en": 45,
+        "ta": 50
+      },
+      "sourceText": {
+        "en": "Determine the values of «\\lambda» for which the following system of equations «(3\\lambda - 8)x + 3y + 3z = 0», «3x + (3\\lambda - 8)y + 3z = 0», «3x + 3y + (3\\lambda - 8)z = 0» has a non-trivial solution.",
+        "ta": "பின்வரும் தொகுப்பானது வெளிப்படையற்ற தீர்வு பெற்றிருக்குமாயின் «\\lambda»-ன் மதிப்பு காண்க. «(3\\lambda - 8)x + 3y + 3z = 0», «3x + (3\\lambda - 8)y + 3z = 0», «3x + 3y + (3\\lambda - 8)z = 0»."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.39",
+      "volume": 1,
+      "pdfPage": {
+        "en": 54,
+        "ta": 59
+      },
+      "printedPage": {
+        "en": 46,
+        "ta": 51
+      },
+      "sourceText": {
+        "en": "By using Gaussian elimination method, balance the chemical reaction equation: «C_5H_8 + O_2 \\to CO_2 + H_2O». (The above is the reaction that is taking place in the burning of organic compound called isoprene.)",
+        "ta": "காஸ்ஸியன் நீக்கல் முறையைப் பயன்படுத்தி பின்வரும் வேதியியல் எதிர்வினைச் சமன்பாட்டை சமநிலைப்படுத்துக: «C_5H_8 + O_2 \\to CO_2 + H_2O». (மேற்காணும் எதிர்வினையானது, ஐசோபிரீன் (Isoprene) என்ற கரிம வேதியியல் கூட்டுப் பொருளை எரிப்பதால் நிகழ்வதாகும்)."
+      }
+    },
+    {
+      "id": "g12-ch1-example-1.40",
+      "volume": 1,
+      "pdfPage": {
+        "en": 55,
+        "ta": 60
+      },
+      "printedPage": {
+        "en": 47,
+        "ta": 52
+      },
+      "sourceText": {
+        "en": "If the system of equations «px + by + cz = 0», «ax + qy + cz = 0», «ax + by + rz = 0» has a non-trivial solution and «p \\neq a, q \\neq b, r \\neq c», prove that «\\dfrac{p}{p-a} + \\dfrac{q}{q-b} + \\dfrac{r}{r-c} = 2».",
+        "ta": "«px + by + cz = 0», «ax + qy + cz = 0», «ax + by + rz = 0» என்ற சமன்பாடுகளின் தொகுப்பு வெளிப்படையற்றத் தீர்வு பெற்றுள்ளது மற்றும் «p \\neq a, q \\neq b, r \\neq c», எனில் «\\dfrac{p}{p-a} + \\dfrac{q}{q-b} + \\dfrac{r}{r-c} = 2» என நிறுவுக."
+      }
     }
   ]
 }

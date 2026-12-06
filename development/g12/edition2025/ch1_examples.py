@@ -61,7 +61,7 @@ def records():
         # Example 1.2
         ex(2,
            [b("If «A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}» is non-singular, find «A^{-1}».",
-              "«A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}» என்பது பூச்சியமற்ற கோவை அணி எனில் «A^{-1}» காண்க.")],
+              "«A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}» என்ற பூச்சியமற்றக் கோவை அணிக்கு «A^{-1}» காண்க.")],
            [
                b("Compute «\\operatorname{adj} A» by taking the transpose of the cofactor matrix of «A».",
                  "«A»-ன் இணைக்காரணி அணியின் நிரை நிரல் மாற்று அணி «\\operatorname{adj} A»-ஐக் காண்க.",
@@ -100,7 +100,7 @@ def records():
         # Example 1.4
         ex(4,
            [b("If «A» is a non-singular matrix of odd order, prove that «|\\operatorname{adj} A|» is positive.",
-              "«A» என்பது ஒற்றை வரிசையுடைய பூச்சியமற்ற கோவை அணி எனில் «|\\operatorname{adj} A|» மிகை என நிறுவுக.")],
+              "«A» என்பது ஒற்றை வரிசையுடைய பூச்சியமற்றக் கோவை அணி எனில் «|\\operatorname{adj} A|» என்பது மிகை என நிறுவுக.")],
            [
                b("Let «A» have odd order «n = 2m + 1» where «m \\in \\{0, 1, 2, \\dots\\}». Since «A» is non-singular, «|A| \\neq 0».",
                  "«A»-ன் வரிசை ஒற்றை எண் «n = 2m + 1» («m = 0, 1, 2, \\dots») என்க. «A» பூச்சியமற்ற கோவை அணி என்பதால் «|A| \\neq 0»."),
@@ -118,7 +118,7 @@ def records():
         # Example 1.5
         ex(5,
            [b("Find a matrix «A» if «\\operatorname{adj}(A) = \\begin{bmatrix} 7 & 7 & -7 \\\\ -1 & 11 & 7 \\\\ 11 & 5 & 7 \\end{bmatrix}».",
-              "«\\operatorname{adj}(A) = \\begin{bmatrix} 7 & 7 & -7 \\\\ -1 & 11 & 7 \\\\ 11 & 5 & 7 \\end{bmatrix}» எனில் «A»-ஐக் காண்க.")],
+              "«\\operatorname{adj}(A) = \\begin{bmatrix} 7 & 7 & -7 \\\\ -1 & 11 & 7 \\\\ 11 & 5 & 7 \\end{bmatrix}» எனில், «A»-ஐக் காண்க.")],
            [
                b("Compute «|\\operatorname{adj}(A)|» first.",
                  "முதலில் «|\\operatorname{adj}(A)|» மதிப்பைக் காண்க.",
@@ -136,7 +136,7 @@ def records():
         # Example 1.6
         ex(6,
            [b("If «\\operatorname{adj} A = \\begin{bmatrix} -1 & 2 & 2 \\\\ 1 & 1 & 2 \\\\ 2 & 2 & 1 \\end{bmatrix}», find «A^{-1}».",
-              "«\\operatorname{adj} A = \\begin{bmatrix} -1 & 2 & 2 \\\\ 1 & 1 & 2 \\\\ 2 & 2 & 1 \\end{bmatrix}» எனில் «A^{-1}»-ஐக் காண்க.")],
+              "«\\operatorname{adj} A = \\begin{bmatrix} -1 & 2 & 2 \\\\ 1 & 1 & 2 \\\\ 2 & 2 & 1 \\end{bmatrix}», எனில் «A^{-1}»-ஐக் காண்க.")],
            [
                b("Compute «|\\operatorname{adj} A|».",
                  "«|\\operatorname{adj} A|» மதிப்பைக் காண்க.",
@@ -154,7 +154,7 @@ def records():
         # Example 1.7
         ex(7,
            [b("If «A» is symmetric, prove that «\\operatorname{adj} A» is also symmetric.",
-              "«A» சமச்சீர் அணி எனில் «\\operatorname{adj} A»-ம் சமச்சீர் அணி என நிறுவுக.")],
+              "«A» என்பது சமச்சீர் அணி எனில் «\\operatorname{adj} A» சமச்சீர் அணி என நிறுவுக.")],
            [
                b("Since «A» is symmetric, «A^T = A».",
                  "«A» சமச்சீர் அணி என்பதால் «A^T = A» ஆகும்."),
@@ -174,7 +174,7 @@ def records():
         # Example 1.8
         ex(8,
            [b("Verify the property «(A^T)^{-1} = (A^{-1})^T» with «A = \\begin{bmatrix} 2 & 9 \\\\ 1 & 7 \\end{bmatrix}».",
-              "«A = \\begin{bmatrix} 2 & 9 \\\\ 1 & 7 \\end{bmatrix}» எனில் «(A^T)^{-1} = (A^{-1})^T» என்ற பண்பைச் சரிபார்க்க.")],
+              "«A = \\begin{bmatrix} 2 & 9 \\\\ 1 & 7 \\end{bmatrix}» எனில் «(A^T)^{-1} = (A^{-1})^T» என்ற பண்பை சரிபார்க்க.")],
            [
                b("Find «|A|» and «A^{-1}», then take its transpose «(A^{-1})^T».",
                  "«|A|» மற்றும் «A^{-1}» ஆகியவற்றைக் கண்டு, அதன் நிரை நிரல் மாற்று «(A^{-1})^T»-ஐப் பெறுக.",
@@ -194,7 +194,7 @@ def records():
         # Example 1.9
         ex(9,
            [b("Verify «(AB)^{-1} = B^{-1}A^{-1}» with «A = \\begin{bmatrix} 0 & -3 \\\\ 1 & 4 \\end{bmatrix}», «B = \\begin{bmatrix} -2 & -3 \\\\ 0 & -1 \\end{bmatrix}».",
-              "«A = \\begin{bmatrix} 0 & -3 \\\\ 1 & 4 \\end{bmatrix}», «B = \\begin{bmatrix} -2 & -3 \\\\ 0 & -1 \\end{bmatrix}» எனில் «(AB)^{-1} = B^{-1}A^{-1}» என்பதைச் சரிபார்க்க.")],
+              "«A = \\begin{bmatrix} 0 & -3 \\\\ 1 & 4 \\end{bmatrix}», «B = \\begin{bmatrix} -2 & -3 \\\\ 0 & -1 \\end{bmatrix}» எனக்கொண்டு «(AB)^{-1} = B^{-1}A^{-1}» என்பதைச் சரிபார்க்க.")],
            [
                b("Compute the product «AB» and then find «(AB)^{-1}».",
                  "«AB» பெருக்கலைக் கண்டு «(AB)^{-1}» காண்க.",
@@ -212,7 +212,7 @@ def records():
         # Example 1.10
         ex(10,
            [b("If «A = \\begin{bmatrix} 4 & 3 \\\\ 2 & 5 \\end{bmatrix}», find «x» and «y» such that «A^2 + xA + yI_2 = O_2». Hence, find «A^{-1}».",
-              "«A = \\begin{bmatrix} 4 & 3 \\\\ 2 & 5 \\end{bmatrix}» எனில் «A^2 + xA + yI_2 = O_2» ஆகுமாறு «x» மற்றும் «y» காண்க. இதன் மூலம் «A^{-1}» காண்க.")],
+              "«A = \\begin{bmatrix} 4 & 3 \\\\ 2 & 5 \\end{bmatrix}» எனில், «A^2 + xA + yI_2 = O_2» எனுமாறு «x» மற்றும் «y»-ஐ காண்க. இதிலிருந்து «A^{-1}» காண்க.")],
            [
                b("Compute «A^2» and substitute into «A^2 + xA + yI_2 = O_2».",
                  "«A^2»-ஐக் கண்டு «A^2 + xA + yI_2 = O_2» சமன்பாட்டில் பிரதியிடுக.",
@@ -233,7 +233,7 @@ def records():
         # Example 1.11
         ex(11,
            [b("Prove that «\\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}» is orthogonal.",
-              "«\\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}» ஒரு செங்குத்து அணி என நிறுவுக.")],
+              "«\\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}» என்பது செங்குத்து அணி என நிறுவுக.")],
            [
                b("Let «A = \\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}». Write its transpose «A^T».",
                  "«A»-ன் நிரை நிரல் மாற்று அணி «A^T»-ஐ எழுதுக.",
@@ -254,7 +254,7 @@ def records():
         # Example 1.12
         ex(12,
            [b("If «A = \\frac{1}{7}\\begin{bmatrix} 6 & -3 & a \\\\ b & -2 & 6 \\\\ 2 & c & 3 \\end{bmatrix}» is orthogonal, find «a, b» and «c», and hence «A^{-1}».",
-              "«A = \\frac{1}{7}\\begin{bmatrix} 6 & -3 & a \\\\ b & -2 & 6 \\\\ 2 & c & 3 \\end{bmatrix}» ஒரு செங்குத்து அணி எனில் «a, b, c» மதிப்புகளையும், அதன் மூலம் «A^{-1}»-ஐயும் காண்க.")],
+              "«A = \\frac{1}{7}\\begin{bmatrix} 6 & -3 & a \\\\ b & -2 & 6 \\\\ 2 & c & 3 \\end{bmatrix}» என்பது செங்குத்து அணி எனில் «a, b» மற்றும் «c» களின் மதிப்பைக் காண்க. இதிலிருந்து «A^{-1}»-ஐக் காண்க.")],
            [
                b("Since «A» is orthogonal, «AA^T = I_3», so «(7A)(7A)^T = 49I_3».",
                  "«A» செங்குத்து அணி என்பதால் «AA^T = I_3», எனவே «(7A)(7A)^T = 49I_3».",
@@ -275,7 +275,7 @@ def records():
         # Example 1.13
         ex(13,
            [b("Reduce the matrix «\\begin{bmatrix} 3 & -1 & 2 \\\\ -6 & 2 & 4 \\\\ -3 & 1 & 2 \\end{bmatrix}» to a row-echelon form.",
-              "«\\begin{bmatrix} 3 & -1 & 2 \\\\ -6 & 2 & 4 \\\\ -3 & 1 & 2 \\end{bmatrix}» என்ற அணியை நிரை-ஏறுபடி வடிவத்திற்கு மாற்றுக.")],
+              "«\\begin{bmatrix} 3 & -1 & 2 \\\\ -6 & 2 & 4 \\\\ -3 & 1 & 2 \\end{bmatrix}» என்ற அணியை நிரை ஏறுபடி வடிவத்திற்கு மாற்றுக.")],
            [
                b("Eliminate the entries below the first pivot «3» using «R_2 \\to R_2 + 2R_1» and «R_3 \\to R_3 + R_1».",
                  "முதல் முதன்மை உறுப்பு «3»-க்குக் கீழே உள்ள உறுப்புகளைப் பூச்சியமாக்க «R_2 \\to R_2 + 2R_1» மற்றும் «R_3 \\to R_3 + R_1» செய்க.",
@@ -311,7 +311,7 @@ def records():
         # Example 1.15
         ex(15,
            [b("Find the rank of each of the following matrices: (i) «\\begin{bmatrix} 3 & 2 & 5 \\\\ 1 & 1 & 2 \\\\ 3 & 3 & 6 \\end{bmatrix}» (ii) «\\begin{bmatrix} 4 & 3 & 1 & -2 \\\\ -3 & -1 & -2 & 4 \\\\ 6 & 7 & -1 & 2 \\end{bmatrix}».",
-              "பின்வரும் அணிகளின் தரத்தைக் காண்க: (i) «\\begin{bmatrix} 3 & 2 & 5 \\\\ 1 & 1 & 2 \\\\ 3 & 3 & 6 \\end{bmatrix}» (ii) «\\begin{bmatrix} 4 & 3 & 1 & -2 \\\\ -3 & -1 & -2 & 4 \\\\ 6 & 7 & -1 & 2 \\end{bmatrix}».")],
+              "பின்வரும் அணிகளுக்கு அணித்தரம் காண்க: (i) «\\begin{bmatrix} 3 & 2 & 5 \\\\ 1 & 1 & 2 \\\\ 3 & 3 & 6 \\end{bmatrix}» (ii) «\\begin{bmatrix} 4 & 3 & 1 & -2 \\\\ -3 & -1 & -2 & 4 \\\\ 6 & 7 & -1 & 2 \\end{bmatrix}».")],
            [
                b("(i) Check the single third-order minor «|A|» first, then a second-order minor.",
                  "(i) முதலில் மூன்றாம் வரிசைச் சிற்றணிக்கோவை «|A|»-ஐயும், பின்னர் இரண்டாம் வரிசைச் சிற்றணிக்கோவையையும் சோதிக்க.",
@@ -330,7 +330,7 @@ def records():
         # Example 1.16
         ex(16,
            [b("Find the rank of the following matrices which are in row-echelon form: (i) «\\begin{bmatrix} 2 & 0 & -7 \\\\ 0 & 3 & 1 \\\\ 0 & 0 & 1 \\end{bmatrix}» (ii) «\\begin{bmatrix} -2 & 2 & -1 \\\\ 0 & 5 & 1 \\\\ 0 & 0 & 0 \\end{bmatrix}» (iii) «\\begin{bmatrix} 6 & 0 & -9 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}».",
-              "ஏறுபடி வடிவத்திலுள்ள பின்வரும் அணிகளுக்கு அணித்தரம் காண்க: (i) «\\begin{bmatrix} 2 & 0 & -7 \\\\ 0 & 3 & 1 \\\\ 0 & 0 & 1 \\end{bmatrix}» (ii) «\\begin{bmatrix} -2 & 2 & -1 \\\\ 0 & 5 & 1 \\\\ 0 & 0 & 0 \\end{bmatrix}» (iii) «\\begin{bmatrix} 6 & 0 & -9 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}».")],
+              "பின்வரும் ஏறுபடி வடிவத்திலுள்ள அணிகளுக்கு அணித்தரம் காண்க: (i) «\\begin{bmatrix} 2 & 0 & -7 \\\\ 0 & 3 & 1 \\\\ 0 & 0 & 1 \\end{bmatrix}» (ii) «\\begin{bmatrix} -2 & 2 & -1 \\\\ 0 & 5 & 1 \\\\ 0 & 0 & 0 \\end{bmatrix}» (iii) «\\begin{bmatrix} 6 & 0 & -9 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}».")],
            [
                b("(i) All 3 rows are non-zero (and «|A| = 2 \\times 3 \\times 1 = 6 \\neq 0»), so «\\rho(A) = 3».",
                  "(i) மூன்று நிரைகளும் பூச்சியமற்றவை («|A| = 6 \\neq 0»), எனவே «\\rho(A) = 3»."),
@@ -349,7 +349,7 @@ def records():
         # Example 1.17
         ex(17,
            [b("Find the rank of the matrix «\\begin{bmatrix} 1 & 2 & 3 \\\\ 2 & 1 & 4 \\\\ 3 & 0 & 5 \\end{bmatrix}» by reducing it to a row-echelon form.",
-              "«\\begin{bmatrix} 1 & 2 & 3 \\\\ 2 & 1 & 4 \\\\ 3 & 0 & 5 \\end{bmatrix}» என்ற அணியை நிரை-ஏறுபடி வடிவத்திற்கு மாற்றி அணித்தரம் காண்க.")],
+              "«\\begin{bmatrix} 1 & 2 & 3 \\\\ 2 & 1 & 4 \\\\ 3 & 0 & 5 \\end{bmatrix}» என்ற அணியை ஏறுபடி வடிவத்திற்கு மாற்றி அணித்தரம் காண்க.")],
            [
                b("Apply «R_2 \\to R_2 - 2R_1» and «R_3 \\to R_3 - 3R_1», then «R_3 \\to R_3 - 2R_2».",
                  "«R_2 \\to R_2 - 2R_1», «R_3 \\to R_3 - 3R_1» மற்றும் «R_3 \\to R_3 - 2R_2» நிரைச் செயலிகளைப் பயன்படுத்துக.",
@@ -366,7 +366,7 @@ def records():
         # Example 1.18
         ex(18,
            [b("Find the rank of the matrix «\\begin{bmatrix} 2 & -2 & 4 & 3 \\\\ -3 & 4 & -2 & -1 \\\\ 6 & 2 & -1 & 7 \\end{bmatrix}» by reducing it to an echelon form.",
-              "«\\begin{bmatrix} 2 & -2 & 4 & 3 \\\\ -3 & 4 & -2 & -1 \\\\ 6 & 2 & -1 & 7 \\end{bmatrix}» என்ற அணியை ஏறுபடி வடிவத்திற்கு மாற்றி அணித்தரம் காண்க.")],
+              "«\\begin{bmatrix} 2 & -2 & 4 & 3 \\\\ -3 & 4 & -2 & -1 \\\\ 6 & 2 & -1 & 7 \\end{bmatrix}» என்ற அணியை ஏறுபடி வடிவில் மாற்றி அணித்தரம் காண்க.")],
            [
                b("Scale «R_2 \\to 2R_2» to avoid fractions, then eliminate the first-column entries below «2».",
                  "பின்னங்களைத் தவிர்க்க «R_2 \\to 2R_2» செய்து முதல் நிரலின் கீழுள்ள உறுப்புகளைப் பூச்சியமாக்குக.",
@@ -384,7 +384,7 @@ def records():
         # Example 1.19
         ex(19,
            [b("Show that the matrix «\\begin{bmatrix} 3 & 1 & 4 \\\\ 2 & 0 & -1 \\\\ 5 & 2 & 1 \\end{bmatrix}» is non-singular and reduce it to the identity matrix by elementary row transformations.",
-              "«\\begin{bmatrix} 3 & 1 & 4 \\\\ 2 & 0 & -1 \\\\ 5 & 2 & 1 \\end{bmatrix}» என்ற அணி பூச்சியமற்ற கோவை அணி எனக் காட்டி, அதனைத் தொடக்கநிலை நிரை உருமாற்றங்கள் மூலம் அலகு அணியாக மாற்றுக.")],
+              "«\\begin{bmatrix} 3 & 1 & 4 \\\\ 2 & 0 & -1 \\\\ 5 & 2 & 1 \\end{bmatrix}» என்பது பூச்சியமற்ற அணிக்கோவை அணி எனக்காட்டுக மற்றும் இவ்வணியை தொடக்க நிலை உருமாற்றங்கள் மூலம் அலகு அணியாக மாற்றுக.")],
            [
                b("Evaluate «|A|» to show «A» is non-singular.",
                  "«|A|» மதிப்பைக் கண்டு அணி பூச்சியமற்ற கோவை அணி எனக் காட்டுக.",
@@ -403,7 +403,7 @@ def records():
         # Example 1.20
         ex(20,
            [b("Find the inverse of the non-singular matrix «A = \\begin{bmatrix} 0 & 5 \\\\ -1 & 6 \\end{bmatrix}», by Gauss-Jordan method.",
-              "காஸ்-ஜோர்டான் முறையில் «A = \\begin{bmatrix} 0 & 5 \\\\ -1 & 6 \\end{bmatrix}» என்ற பூச்சியமற்ற கோவை அணியின் நேர்மாறு காண்க.")],
+              "«A = \\begin{bmatrix} 0 & 5 \\\\ -1 & 6 \\end{bmatrix}» என்ற பூச்சியமற்றக் கோவை அணிக்கு காஸ்-ஜோர்டன் நீக்கல் முறை மூலம் நேர்மாறு காண்க.")],
            [
                b("Form «[A \\mid I_2]» and swap «R_1 \\leftrightarrow R_2», then negate «R_1».",
                  "«[A \\mid I_2]» அமைத்து «R_1 \\leftrightarrow R_2» மற்றும் «R_1 \\to -R_1» செய்க.",
@@ -421,7 +421,7 @@ def records():
         # Example 1.21
         ex(21,
            [b("Find the inverse of «A = \\begin{bmatrix} 2 & 1 & 1 \\\\ 3 & 2 & 1 \\\\ 2 & 1 & 2 \\end{bmatrix}» by Gauss-Jordan method.",
-              "காஸ்-ஜோர்டான் முறையில் «A = \\begin{bmatrix} 2 & 1 & 1 \\\\ 3 & 2 & 1 \\\\ 2 & 1 & 2 \\end{bmatrix}» என்ற அணியின் நேர்மாறு காண்க.")],
+              "«A = \\begin{bmatrix} 2 & 1 & 1 \\\\ 3 & 2 & 1 \\\\ 2 & 1 & 2 \\end{bmatrix}» என்ற அணிக்கு காஸ்-ஜோர்டன் நீக்கல் முறையை பயன்படுத்தி நேர்மாறு காண்க.")],
            [
                b("Augment «A» with «I_3» and reduce column 1.",
                  "«[A \\mid I_3]» அமைத்து முதல் நிரலைச் சுருக்குக.",
@@ -439,7 +439,7 @@ def records():
         # Example 1.22
         ex(22,
            [b("Solve the following system of linear equations, using matrix inversion method: «5x + 2y = 3», «3x + 2y = 5».",
-              "அணி நேர்மாறல் முறையில் பின்வரும் நேரியச் சமன்பாடுகளின் தொகுப்பைத் தீர்க்க: «5x + 2y = 3», «3x + 2y = 5».")],
+              "பின்வரும் நேரியச் சமன்பாட்டுத் தொகுப்பை நேர்மாறு அணி காணல் முறையை பயன்படுத்தி தீர்க்க: «5x + 2y = 3», «3x + 2y = 5».")],
            [
                b("Write the system as «AX = B» and check «|A| \\neq 0».",
                  "சமன்பாடுகளை «AX = B» வடிவில் எழுதி «|A| \\neq 0» எனச் சரிபார்க்க.",
@@ -457,7 +457,7 @@ def records():
         # Example 1.23
         ex(23,
            [b("Solve the following system of equations, using matrix inversion method: «2x_1 + 3x_2 + 3x_3 = 5», «x_1 - 2x_2 + x_3 = -4», «3x_1 - x_2 - 2x_3 = 3».",
-              "அணி நேர்மாறல் முறையில் தீர்க்க: «2x_1 + 3x_2 + 3x_3 = 5», «x_1 - 2x_2 + x_3 = -4», «3x_1 - x_2 - 2x_3 = 3».")],
+              "பின்வரும் நேரியச் சமன்பாட்டுத் தொகுப்பை நேர்மாறு அணி காணல் முறையை பயன்படுத்தி தீர்க்க: «2x_1 + 3x_2 + 3x_3 = 5», «x_1 - 2x_2 + x_3 = -4», «3x_1 - x_2 - 2x_3 = 3».")],
            [
                b("Write «AX = B» and compute «|A|».",
                  "«AX = B» வடிவில் எழுதி «|A|» காண்க.",
@@ -475,7 +475,7 @@ def records():
         # Example 1.24
         ex(24,
            [b("If «A = \\begin{bmatrix} -4 & 4 & 4 \\\\ -7 & 1 & 3 \\\\ 5 & -3 & -1 \\end{bmatrix}» and «B = \\begin{bmatrix} 1 & -1 & 1 \\\\ 1 & -2 & -2 \\\\ 2 & 1 & 3 \\end{bmatrix}», find the products «AB» and «BA» and hence solve the system of equations «x - y + z = 4», «x - 2y - 2z = 9», «2x + y + 3z = 1».",
-              "«A = \\begin{bmatrix} -4 & 4 & 4 \\\\ -7 & 1 & 3 \\\\ 5 & -3 & -1 \\end{bmatrix}» மற்றும் «B = \\begin{bmatrix} 1 & -1 & 1 \\\\ 1 & -2 & -2 \\\\ 2 & 1 & 3 \\end{bmatrix}» எனில் «AB» மற்றும் «BA» காண்க; இதன் மூலம் «x - y + z = 4», «x - 2y - 2z = 9», «2x + y + 3z = 1» என்ற சமன்பாட்டுத் தொகுப்பைத் தீர்க்க.")],
+              "«A = \\begin{bmatrix} -4 & 4 & 4 \\\\ -7 & 1 & 3 \\\\ 5 & -3 & -1 \\end{bmatrix}» மற்றும் «B = \\begin{bmatrix} 1 & -1 & 1 \\\\ 1 & -2 & -2 \\\\ 2 & 1 & 3 \\end{bmatrix}» எனில் பெருக்கற்பலன் «AB» மற்றும் «BA» காண்க. இதன் மூலம் «x - y + z = 4», «x - 2y - 2z = 9», «2x + y + 3z = 1» என்ற நேரியச் சமன்பாட்டுத் தொகுப்பைத் தீர்க்கவும்.")],
            [
                b("Multiply «AB» and «BA» to find the scalar multiple of «I_3».",
                  "«AB» மற்றும் «BA» ஆகிய பெருக்கல்களைக் காண்க.",
@@ -493,7 +493,7 @@ def records():
         # Example 1.25
         ex(25,
            [b("Solve, by Cramer's rule, the system of equations «x_1 - x_2 = 3», «2x_1 + 3x_2 + 4x_3 = 17», «x_2 + 2x_3 = 7».",
-              "கிராமரின் விதியைப் பயன்படுத்தித் தீர்க்க: «x_1 - x_2 = 3», «2x_1 + 3x_2 + 4x_3 = 17», «x_2 + 2x_3 = 7».")],
+              "«x_1 - x_2 = 3», «2x_1 + 3x_2 + 4x_3 = 17», «x_2 + 2x_3 = 7» என்ற நேரியச் சமன்பாடுகளின் தொகுப்பைத் தீர்க்கவும்.")],
            [
                b("Evaluate the coefficient determinant «\\Delta» and the three column-replaced determinants «\\Delta_1, \\Delta_2, \\Delta_3».",
                  "«\\Delta, \\Delta_1, \\Delta_2, \\Delta_3» ஆகிய அணிக்கோவைகளைக் காண்க.",
@@ -511,7 +511,7 @@ def records():
         # Example 1.26
         ex(26,
            [b("In a T20 match, a team needed just 6 runs to win with 1 ball left to go in the last over. The last ball was bowled and the batsman at the crease hit it high up. The ball traversed along a path in a vertical plane and the equation of the path is «y = ax^2 + bx + c» with respect to a «xy»-coordinate system in the vertical plane and the ball traversed through the points «(10, 8), (20, 16), (40, 22)», can you conclude that the team won the match? Justify your answer. (All distances are measured in metres and the meeting point of the plane of the path with the farthest boundary line is «(70, 0)».)",
-              "ஒரு T20 ஆட்டத்தில் கடைசி ஓவரில் 1 பந்து மட்டுமே மீதமுள்ள நிலையில் ஒரு அணி வெற்றி பெற 6 ஓட்டங்கள் தேவைப்பட்டது. மட்டையாளர் உயரமாக அடித்த பந்து செங்குத்துத் தளத்தில் «y = ax^2 + bx + c» என்ற பாதையில் «(10, 8), (20, 16), (40, 22)» புள்ளிகள் வழியே சென்றால், அந்த அணி வெற்றி பெற்றதா? விடையை நியாயப்படுத்துக. (தூரங்கள் மீட்டரில்; எல்லைக் கோட்டுப் புள்ளி «(70, 0)».)")],
+              "T20 ஆட்டமொன்றில் கடைசி ஓவரில் 1 பந்து மட்டும் வீசப்பட வேண்டிய நிலையில் ஓர் அணியானது 6 ரன்கள் (ஓட்டங்கள்) பெற்றால் மட்டுமே வெற்றி பெறும் நிலையில் இருந்தது. கடைசி பந்து மட்டையருக்கு வீசப்பட்டது. அவர் அதனை மிக உயரம் செல்லுமாறு அடிக்கிறார். பந்தானது செங்குத்து தளத்தில் சென்ற பாதை அத்தளத்தில் «y = ax^2 + bx + c» என்ற சமன்பாட்டின்படி உள்ளது. பந்தானது «(10, 8), (20, 16), (40, 22)» என்ற புள்ளிகள் வழியாகச் செல்கிறது எனில் அவ்வணியானது ஆட்டத்தை வென்றதா என்பதை முடிவு செய்யலாமா? உனது விடையினை கிராமர் விதியைக் கொண்டு நியாயப்படுத்துக. (எல்லா தொலைவுகளும் மீட்டர் அளவில் உள்ளன. பந்து சென்ற பாதையின் தளமானது மிகத்தொலைவில் உள்ள எல்லைக் கோட்டினை «(70, 0)» என்ற புள்ளியில் சந்திக்கும்)")],
            [
                b("Substitute the three points into «y = ax^2 + bx + c» to form a linear system in «a, b, c».",
                  "மூன்று புள்ளிகளையும் «y = ax^2 + bx + c»-ல் பிரதியிட்டு «a, b, c»-க்கான சமன்பாடுகளைப் பெறுக.",
@@ -533,7 +533,7 @@ def records():
         # Example 1.27
         ex(27,
            [b("Solve the following system of linear equations, by Gaussian elimination method: «4x + 3y + 6z = 25», «x + 5y + 7z = 13», «2x + 9y + z = 1».",
-              "காஸ் நீக்கல் முறையில் தீர்க்க: «4x + 3y + 6z = 25», «x + 5y + 7z = 13», «2x + 9y + z = 1».")],
+              "பின்வரும் நேரியச் சமன்பாட்டுத் தொகுப்பை காஸ்ஸியன் நீக்கல் முறையில் தீர்க்க: «4x + 3y + 6z = 25», «x + 5y + 7z = 13», «2x + 9y + z = 1».")],
            [
                b("Write the augmented matrix «[A \\mid B]», swap «R_1 \\leftrightarrow R_2», and reduce to row-echelon form.",
                  "விரிவுபடுத்தப்பட்ட அணி «[A \\mid B]»-ஐ ஏறுபடி வடிவத்திற்கு மாற்றுக.",
@@ -551,7 +551,7 @@ def records():
         # Example 1.28
         ex(28,
            [b("The upward speed «v(t)» of a rocket at time «t» is approximated by «v(t) = at^2 + bt + c», «0 \\le t \\le 100» where «a, b», and «c» are constants. It has been found that the speed at times «t = 3, t = 6», and «t = 9» seconds are respectively, 64, 133, and 208 miles per second respectively. Find the speed at time «t = 15» seconds. (Use Gaussian elimination method.)",
-              "«t» நேரத்தில் ஒரு ராக்கெட்டின் மேல்நோக்கிய வேகம் «v(t) = at^2 + bt + c» («0 \\le t \\le 100») எனத் தோராயப்படுத்தப்படுகிறது. «t = 3, 6, 9» வினாடிகளில் வேகங்கள் முறையே 64, 133, 208 மைல்கள்/வினாடி எனில் «t = 15» வினாடியில் வேகம் காண்க. (காஸ் நீக்கல் முறை.)")],
+              "«t» நேரத்தில் ஒரு ராக்கெட்டின் மேல் நோக்கிய வேகம் «v(t)» ஆனது, தோராயமாக «v(t) = at^2 + bt + c» என கொடுக்கப்பட்டுள்ளது. இங்கு «0 \\le t \\le 100» மற்றும் «a, b», «c» என்பன மாறிலிகள். ராக்கெட்டின் வேகம் «t = 3, t = 6», மற்றும் «t = 9» வினாடிகளில் முறையே 64, 133, மற்றும் 208 மைல்கள்/வினாடி எனில் «t = 15» வினாடியில் அதன் வேகத்தைக் காண்க. (காஸ்ஸியன் நீக்கல் முறையை பயன்படுத்துக).")],
            [
                b("Form the three linear equations from «v(3)=64, v(6)=133, v(9)=208».",
                  "«v(3)=64, v(6)=133, v(9)=208» என்பதிலிருந்து சமன்பாட்டுத் தொகுப்பை அமைக்க.",
@@ -573,7 +573,7 @@ def records():
         # Example 1.29
         ex(29,
            [b("Test for consistency of the following system of linear equations and if possible solve: «x + 2y - z = 3», «3x - y + 2z = 1», «x - 2y + 3z = 3», «x - y + z + 1 = 0».",
-              "பின்வரும் நேரியச் சமன்பாடுகளின் தொகுப்பு ஒருங்கமைவு உடையதா எனச் சோதித்து, இயலுமாயின் தீர்க்க: «x + 2y - z = 3», «3x - y + 2z = 1», «x - 2y + 3z = 3», «x - y + z + 1 = 0».")],
+              "பின்வரும் நேரியச் சமன்பாடுகளின் தொகுப்பானது ஒருங்கமைவு உடையதா என ஆராய்க. ஒருங்கமைவு உடையதாயின் அவற்றைத் தீர்க்க: «x + 2y - z = 3», «3x - y + 2z = 1», «x - 2y + 3z = 3», «x - y + z + 1 = 0».")],
            [
                b("Write «[A \\mid B]» (with «x - y + z = -1») and reduce to row-echelon form.",
                  "«[A \\mid B]» எழுதி நிரை-ஏறுபடி வடிவத்திற்கு மாற்றுக.",
@@ -592,7 +592,7 @@ def records():
         # Example 1.30
         ex(30,
            [b("Test for consistency of the following system of linear equations and if possible solve: «4x - 2y + 6z = 8», «x + y - 3z = -1», «15x - 3y + 9z = 21».",
-              "ஒருங்கமைவுத் தன்மையைச் சோதித்து, இயலுமாயின் தீர்க்க: «4x - 2y + 6z = 8», «x + y - 3z = -1», «15x - 3y + 9z = 21».")],
+              "பின்வரும் நேரியச் சமன்பாடுகளின் தொகுப்பானது ஒருங்கமைவு உடையதா என ஆராய்க. ஒருங்கமைவு உடையதாயின் அவற்றைத் தீர்க்க: «4x - 2y + 6z = 8», «x + y - 3z = -1», «15x - 3y + 9z = 21».")],
            [
                b("Reduce «[A \\mid B]» to row-echelon form after swapping «R_1 \\leftrightarrow R_2».",
                  "«R_1 \\leftrightarrow R_2» செய்து «[A \\mid B]»-ஐ ஏறுபடி வடிவத்திற்கு மாற்றுக.",
@@ -610,7 +610,7 @@ def records():
         # Example 1.31
         ex(31,
            [b("Test for consistency of the following system of linear equations and if possible solve: «x - y + z = -9», «2x - 2y + 2z = -18», «3x - 3y + 3z + 27 = 0».",
-              "ஒருங்கமைவுத் தன்மையைச் சோதித்து, இயலுமாயின் தீர்க்க: «x - y + z = -9», «2x - 2y + 2z = -18», «3x - 3y + 3z + 27 = 0».")],
+              "பின்வரும் நேரியச் சமன்பாடுகளின் தொகுதியின் ஒருங்கமைவினைச் சோதிக்கவும், மற்றும் இயலுமாயின் தீர்க்கவும். «x - y + z = -9», «2x - 2y + 2z = -18», «3x - 3y + 3z + 27 = 0».")],
            [
                b("Reduce «[A \\mid B]» using «R_2 \\to R_2 - 2R_1» and «R_3 \\to R_3 - 3R_1».",
                  "«R_2 \\to R_2 - 2R_1» மற்றும் «R_3 \\to R_3 - 3R_1» மூலம் «[A \\mid B]»-ஐச் சுருக்குக.",
@@ -628,7 +628,7 @@ def records():
         # Example 1.32
         ex(32,
            [b("Test the consistency of the following system of linear equations: «x - y + z = -9», «2x - y + z = 4», «3x - y + z = 6», «4x - y + 2z = 7».",
-              "பின்வரும் நேரியச் சமன்பாடுகளின் தொகுப்பு ஒருங்கமைவு உடையதா எனச் சோதிக்க: «x - y + z = -9», «2x - y + z = 4», «3x - y + z = 6», «4x - y + 2z = 7».")],
+              "பின்வரும் நேரியச் சமன்பாட்டுத் தொகுப்பானது ஒருங்கமைவு உடையதா என ஆராய்க. «x - y + z = -9», «2x - y + z = 4», «3x - y + z = 6», «4x - y + 2z = 7».")],
            [
                b("Reduce the «4 \\times 4» augmented matrix «[A \\mid B]» to row-echelon form.",
                  "«[A \\mid B]»-ஐ நிரை-ஏறுபடி வடிவத்திற்கு மாற்றுக.",
@@ -646,7 +646,7 @@ def records():
         # Example 1.33
         ex(33,
            [b("Find the condition on «a, b» and «c» so that the following system of linear equations has one parameter family of solutions: «x + y + z = a», «x + 2y + 3z = b», «3x + 5y + 7z = c».",
-              "«x + y + z = a», «x + 2y + 3z = b», «3x + 5y + 7z = c» என்ற தொகுப்பு ஒரு-அளபுருத் தீர்வுத் தொகுதியைப் பெற «a, b, c»-க்கான நிபந்தனையைக் காண்க.")],
+              "«x + y + z = a», «x + 2y + 3z = b», «3x + 5y + 7z = c» என்ற நேரியச் சமன்பாடுகளின் தொகுப்பின் தீர்வுகள் ஒரு சாராமாறிக் குடும்பமாக இருப்பதற்கு «a, b» மற்றும் «c»-ல் உருவாகும் நிபந்தனையைக் காண்க.")],
            [
                b("Reduce «[A \\mid B]» to row-echelon form.",
                  "«[A \\mid B]»-ஐ ஏறுபடி வடிவத்திற்கு மாற்றுக.",
@@ -664,7 +664,7 @@ def records():
         # Example 1.34
         ex(34,
            [b("Investigate for what values of «\\lambda» and «\\mu» the system of linear equations «x + 2y + z = 7», «x + y + \\lambda z = \\mu», «x + 3y - 5z = 5» has (i) no solution (ii) a unique solution (iii) an infinite number of solutions.",
-              "«\\lambda» மற்றும் «\\mu»-ன் எம்மதிப்புகளுக்கு «x + 2y + z = 7», «x + y + \\lambda z = \\mu», «x + 3y - 5z = 5» என்ற தொகுப்பு (i) தீர்வு இல்லை (ii) ஒரேயொரு தீர்வு (iii) எண்ணற்ற தீர்வுகள் பெறும் என ஆராய்க.")],
+              "«\\lambda», «\\mu»-இன் எம்மதிப்புகளுக்கு «x + 2y + z = 7», «x + y + \\lambda z = \\mu», «x + 3y - 5z = 5» என்ற சமன்பாடுகள் (i) யாதொரு தீர்வும் பெற்றிராது (ii) ஒரே ஒரு தீர்வைப் பெற்றிருக்கும் (iii) எண்ணிக்கையற்ற தீர்வுகளைப் பெற்றிருக்கும் என்பதனை ஆராய்க.")],
            [
                b("Swap «R_2 \\leftrightarrow R_3» and reduce «[A \\mid B]» to row-echelon form.",
                  "«R_2 \\leftrightarrow R_3» செய்து «[A \\mid B]»-ஐ ஏறுபடி வடிவத்திற்கு மாற்றுக.",
@@ -683,7 +683,7 @@ def records():
         # Example 1.35
         ex(35,
            [b("Solve the following system: «x + 2y + 3z = 0», «3x + 4y + 4z = 0», «7x + 10y + 12z = 0».",
-              "பின்வரும் தொகுப்பைத் தீர்க்க: «x + 2y + 3z = 0», «3x + 4y + 4z = 0», «7x + 10y + 12z = 0».")],
+              "பின்வரும் சமன்பாட்டுத் தொகுப்பைத் தீர்க்கவும்: «x + 2y + 3z = 0», «3x + 4y + 4z = 0», «7x + 10y + 12z = 0».")],
            [
                b("Reduce the homogeneous augmented matrix «[A \\mid O]» to row-echelon form.",
                  "சமப்படித்தான அணி «[A \\mid O]»-ஐ ஏறுபடி வடிவத்திற்கு மாற்றுக.",
@@ -700,7 +700,7 @@ def records():
         # Example 1.36
         ex(36,
            [b("Solve the system: «x + 3y - 2z = 0», «2x - y + 4z = 0», «x - 11y + 14z = 0».",
-              "தீர்க்க: «x + 3y - 2z = 0», «2x - y + 4z = 0», «x - 11y + 14z = 0».")],
+              "«x + 3y - 2z = 0», «2x - y + 4z = 0», «x - 11y + 14z = 0» என்ற சமன்பாட்டுத் தொகுப்பைத் தீர்க்கவும்.")],
            [
                b("Reduce «[A \\mid O]» to row-echelon form.",
                  "«[A \\mid O]»-ஐ ஏறுபடி வடிவத்திற்கு மாற்றுக.",
@@ -718,7 +718,7 @@ def records():
         # Example 1.37
         ex(37,
            [b("Solve the system: «x + y - 2z = 0», «2x - 3y + z = 0», «3x - 7y + 10z = 0», «6x - 9y + 10z = 0».",
-              "தீர்க்க: «x + y - 2z = 0», «2x - 3y + z = 0», «3x - 7y + 10z = 0», «6x - 9y + 10z = 0».")],
+              "பின்வரும் தொகுப்பைத் தீர்க்கவும்: «x + y - 2z = 0», «2x - 3y + z = 0», «3x - 7y + 10z = 0», «6x - 9y + 10z = 0».")],
            [
                b("Reduce the «4 \\times 4» matrix «[A \\mid O]» to row-echelon form.",
                  "«[A \\mid O]»-ஐ ஏறுபடி வடிவத்திற்கு மாற்றுக.",
@@ -735,7 +735,7 @@ def records():
         # Example 1.38
         ex(38,
            [b("Determine the values of «\\lambda» for which the following system of equations «(3\\lambda - 8)x + 3y + 3z = 0», «3x + (3\\lambda - 8)y + 3z = 0», «3x + 3y + (3\\lambda - 8)z = 0» has a non-trivial solution.",
-              "«(3\\lambda - 8)x + 3y + 3z = 0», «3x + (3\\lambda - 8)y + 3z = 0», «3x + 3y + (3\\lambda - 8)z = 0» என்ற சமன்பாட்டுத் தொகுப்பிற்கு வெளிப்படையற்ற தீர்வு கிடைக்க «\\lambda»-ன் மதிப்புகளைக் காண்க.")],
+              "பின்வரும் தொகுப்பானது வெளிப்படையற்ற தீர்வு பெற்றிருக்குமாயின் «\\lambda»-ன் மதிப்பு காண்க. «(3\\lambda - 8)x + 3y + 3z = 0», «3x + (3\\lambda - 8)y + 3z = 0», «3x + 3y + (3\\lambda - 8)z = 0».")],
            [
                b("For a non-trivial solution, the determinant of the coefficient matrix must be zero.",
                  "வெளிப்படையற்ற தீர்வுக்குக் குணக அணியின் அணிக்கோவை பூச்சியமாக இருக்க வேண்டும்.",
@@ -753,7 +753,7 @@ def records():
         # Example 1.39
         ex(39,
            [b("By using Gaussian elimination method, balance the chemical reaction equation: «C_5H_8 + O_2 \\to CO_2 + H_2O». (The above is the reaction that is taking place in the burning of organic compound called isoprene.)",
-              "காஸ் நீக்கல் முறையைப் பயன்படுத்தி «C_5H_8 + O_2 \\to CO_2 + H_2O» என்ற வேதியியல் வினைச் சமன்பாட்டைச் சமப்படுத்துக. (ஐசோபிரின் எரிதல் வினை.)")],
+              "காஸ்ஸியன் நீக்கல் முறையைப் பயன்படுத்தி பின்வரும் வேதியியல் எதிர்வினைச் சமன்பாட்டை சமநிலைப்படுத்துக: «C_5H_8 + O_2 \\to CO_2 + H_2O». (மேற்காணும் எதிர்வினையானது, ஐசோபிரீன் (Isoprene) என்ற கரிம வேதியியல் கூட்டுப் பொருளை எரிப்பதால் நிகழ்வதாகும்).")],
            [
                b("Let «x_1 C_5H_8 + x_2 O_2 = x_3 CO_2 + x_4 H_2O» with positive integers «x_1, x_2, x_3, x_4». Equate C, H, and O atoms.",
                  "«x_1 C_5H_8 + x_2 O_2 = x_3 CO_2 + x_4 H_2O» எனக் கொண்டு C, H, O அணுக்களைச் சமப்படுத்துக.",
@@ -774,7 +774,7 @@ def records():
         # Example 1.40
         ex(40,
            [b("If the system of equations «px + by + cz = 0», «ax + qy + cz = 0», «ax + by + rz = 0» has a non-trivial solution and «p \\neq a, q \\neq b, r \\neq c», prove that «\\dfrac{p}{p-a} + \\dfrac{q}{q-b} + \\dfrac{r}{r-c} = 2».",
-              "«px + by + cz = 0», «ax + qy + cz = 0», «ax + by + rz = 0» என்ற சமன்பாட்டுத் தொகுப்பு வெளிப்படையற்ற தீர்வுடையது மற்றும் «p \\neq a, q \\neq b, r \\neq c» எனில், «\\dfrac{p}{p-a} + \\dfrac{q}{q-b} + \\dfrac{r}{r-c} = 2» என நிறுவுக.")],
+              "«px + by + cz = 0», «ax + qy + cz = 0», «ax + by + rz = 0» என்ற சமன்பாடுகளின் தொகுப்பு வெளிப்படையற்றத் தீர்வு பெற்றுள்ளது மற்றும் «p \\neq a, q \\neq b, r \\neq c», எனில் «\\dfrac{p}{p-a} + \\dfrac{q}{q-b} + \\dfrac{r}{r-c} = 2» என நிறுவுக.")],
            [
                b("Since the homogeneous system has a non-trivial solution, its coefficient determinant is zero. Apply «R_2 \\to R_2 - R_1» and «R_3 \\to R_3 - R_1».",
                  "வெளிப்படையற்ற தீர்வு உள்ளதால் அணிக்கோவை 0 ஆகும். «R_2 \\to R_2 - R_1» மற்றும் «R_3 \\to R_3 - R_1» செய்க.",
