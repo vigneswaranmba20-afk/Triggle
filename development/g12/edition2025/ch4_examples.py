@@ -280,19 +280,19 @@ def records():
                b("Let «\\alpha = \\cot^{-1}\\left(\\frac{1}{\\sqrt{x^2-1}}\\right)», so «\\cot\\alpha = \\frac{1}{\\sqrt{x^2-1}} > 0» and «\\alpha \\in (0, \\frac{\\pi}{2})» is acute.",
                  "«\\alpha = \\cot^{-1}\\left(\\frac{1}{\\sqrt{x^2-1}}\\right)» என்க; «\\alpha» குறுங்கோணம்."),
                b("Construct a right triangle with adjacent «1» and opposite «\\sqrt{x^2-1}» (for «x > 1», hypotenuse «x»).",
-                 "அடுத்துள்ள பக்கம் «1», எதிர்ப்பக்கம் «\\sqrt{x^2-1}» கொண்ட செங்கோண முக்கோணத்தில் கர்ணம் «x» ஆகும்.",
+                 "அடுத்துள்ள பக்கம் «1», எதிர்ப்பக்கம் «\\sqrt{x^2-1}» கொண்ட செங்கோண முக்கோணத்தில் கர்ணம் «|x|» ஆகும். «x > 1» எனில் இது «x» ஆகும்.",
                  r"\sec\alpha = \frac{x}{1} = x \implies \alpha = \sec^{-1} x \quad (x > 1)")
            ],
            [
                b("Note on sign for «x < -1»: For «x > 1», both sides lie in «(0, \\frac{\\pi}{2})» and are equal. For «x < -1», «\\cot^{-1}(1/\\sqrt{x^2-1}) \\in (0, \\frac{\\pi}{2})» whereas «\\sec^{-1} x \\in (\\frac{\\pi}{2}, \\pi)» (they satisfy «\\cot^{-1}(1/\\sqrt{x^2-1}) = \\pi - \\sec^{-1} x» if «x < -1»). The textbook derives the acute-angle case «x > 1».",
-                 "குறிப்பு: «x > 1» எனில் இரு பக்கமும் «(0, \\frac{\\pi}{2})»-ல் சமமாகும். «x < -1» எனில் «\\sec^{-1} x \\in (\\frac{\\pi}{2}, \\pi)» ஆகும்; பாடநூலில் குறுங்கோண நிலை («x > 1») நிரூபிக்கப்பட்டுள்ளது.")
+                 "குறிப்பு: «x > 1» எனில் இரு பக்கமும் «(0, \\frac{\\pi}{2})»-ல் சமமாகும். «x < -1» எனில் «\\sec^{-1} x \\in (\\frac{\\pi}{2}, \\pi)» ஆகும். இந்நிலையில் இடப்பக்கம் «\\pi - \\sec^{-1} x» ஆகும். பாடநூலின் சமன்பாடு «x > 1» எனில் மட்டுமே பொருந்தும்.")
            ],
            b("Shown for «x > 1»:", "நிறுவப்பட்டது («x > 1»):", r"\cot^{-1}\left(\frac{1}{\sqrt{x^2-1}}\right) = \sec^{-1} x"),
            figure=fig("ex4-15-triangle.svg",
                       "Right triangle with angle α, adjacent side 1, opposite side √(x²-1), and hypotenuse x.",
                       "கோணம் α, அடுத்துள்ள பக்கம் 1, எதிர்ப்பக்கம் √(x²-1), கர்ணம் x கொண்ட செங்கோண முக்கோணம்.",
-                      "Reference right triangle for cot α = 1/√(x²-1).",
-                      "cot α = 1/√(x²-1)-க்கான செங்கோண முக்கோணம்.")),
+                      "Reference right triangle for x > 1 and cot α = 1/√(x²-1).",
+                      "x > 1 எனில் cot α = 1/√(x²-1)-க்கான செங்கோண முக்கோணம்.")),
 
         # Example 4.16
         ex(16,
