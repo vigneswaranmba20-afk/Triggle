@@ -29,7 +29,7 @@ The heading and page reconciliation found zero missing or duplicate items. No wo
 | 1.20 | Give the real domain of the square-root composition, including both endpoints. |
 | 2.10, 2.12 | Include positive-integer solutions with a base of 1 and prove completeness for the remaining bases. State all positive divisors for the congruence and preserve the book’s narrower Euclidean-remainder case. |
 | 2.30, 2.45, 2.53 | Replace currency glyphs that triggered strict KaTeX fallback in four authored expressions. Keep the rupee symbol in accessible plain text. |
-| 3.5, 3.35, 3.42, 3.44 | Give the full family of simultaneous-equation solutions. Carry the absolute value and zero-coefficient cases through the parameterised equations. Account for both root label assignments. |
+| 3.5, 3.13, 3.15–3.19, 3.35, 3.42, 3.44 | Give the full family of simultaneous-equation solutions. Retain the original denominator exclusions after simplifying quotients and radicals. Carry the absolute value and zero-coefficient cases through the parameterised equations. Account for both root label assignments. |
 | 5.3, 5.16 | Take the absolute area and give both possible coordinates. Handle vertical sides in the midpoint proof before dividing by an x-coordinate difference. |
 | 6.5 | Show the absolute value from the principal square root and state the textbook’s acute-angle case. |
 | 7.22, 7.27, 8.7 | Retain intermediate precision and round the final result. Explain how the printed values arise. |

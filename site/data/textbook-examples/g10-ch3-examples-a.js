@@ -1025,8 +1025,8 @@
         }
       },
       {
-        "en": "Understand Deeply — You may cancel only common factors of the entire numerator and denominator, never individual added/subtracted terms (for instance, do not cancel x^2 in (x^2 - 16)/(x^2 + 8x + 16)).",
-        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — தொகுதி மற்றும் பகுதியின் முழுப் பொதுக் காரணிகளை மட்டுமே நீக்க வேண்டும்; கூட்டல் அல்லது கழித்தலில் உள்ள தனி உறுப்புகளை (உதா: x^2) ஒருபோதும் நேரடியாக நீக்கக் கூடாது.",
+        "en": "Understand Deeply — You may cancel only common factors of the entire numerator and denominator, never individual added/subtracted terms (for instance, do not cancel x^2 in (x^2 - 16)/(x^2 + 8x + 16)). A cancelled factor still excludes its zero from the original domain.",
+        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — தொகுதி மற்றும் பகுதியின் முழுப் பொதுக் காரணிகளை மட்டுமே நீக்க வேண்டும்; கூட்டல் அல்லது கழித்தலில் உள்ள தனி உறுப்புகளை (உதா: x^2) ஒருபோதும் நேரடியாக நீக்கக் கூடாது. நீக்கப்பட்ட காரணியின் பூச்சிய மதிப்பும் மூலக் கோவையின் சார்பகத்தில் இடம்பெறாது.",
         "eq": "Lowest form requires GCD(numerator, denominator) = 1",
         "math": {
           "latex": "\\operatorname{GCD}(1,\\, x+3) = 1,\\qquad \\operatorname{GCD}(x-4,\\, x+4) = 1",
@@ -1035,12 +1035,12 @@
         }
       }
     ],
-    "answer": "(i) 1/(x + 3)  (ii) (x - 4)/(x + 4)",
-    "answerTa": "(i) 1/(x + 3)  (ii) (x - 4)/(x + 4)",
+    "answer": "(i) 1/(x + 3)  (ii) (x - 4)/(x + 4) Conditions: (i) x ≠ −3, 3; (ii) x ≠ −4.",
+    "answerTa": "(i) 1/(x + 3)  (ii) (x - 4)/(x + 4) நிபந்தனைகள்: (i) x ≠ −3, 3; (ii) x ≠ −4.",
     "answerMath": {
-      "latex": "\\text{(i)}\\; \\dfrac{1}{x + 3},\\qquad \\text{(ii)}\\; \\dfrac{x - 4}{x + 4}",
+      "latex": "\\begin{aligned}\\text{(i)}\\quad &\\dfrac{1}{x+3},\\quad x\\ne -3,3\\\\ \\text{(ii)}\\quad &\\dfrac{x-4}{x+4},\\quad x\\ne -4\\end{aligned}",
       "display": true,
-      "fallback": "(i) 1/(x + 3)  (ii) (x - 4)/(x + 4)"
+      "fallback": "(i) 1/(x + 3)  (ii) (x - 4)/(x + 4) Conditions: (i) x ≠ −3, 3; (ii) x ≠ −4."
     },
     "difficulty": {
       "level": "easy",
@@ -1185,8 +1185,8 @@
         }
       },
       {
-        "en": "Understand Deeply — Cancelling common factors before expanding avoids high-degree polynomials and keeps the final answer automatically in lowest form.",
-        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — விரித்துப் பெருக்குவதற்கு முன்பே பொதுக் காரணிகளை நீக்குவதால் கணக்கீடு எளிதாகி விடை தானாகவே எளிய வடிவில் கிடைக்கும்.",
+        "en": "Understand Deeply — Cancelling common factors before expanding avoids high-degree polynomials and keeps the final answer automatically in lowest form. Use the original denominators to find the excluded values before cancelling.",
+        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — விரித்துப் பெருக்குவதற்கு முன்பே பொதுக் காரணிகளை நீக்குவதால் கணக்கீடு எளிதாகி விடை தானாகவே எளிய வடிவில் கிடைக்கும். காரணிகளை நீக்கும் முன் மூலப் பகுதிகளைப் பயன்படுத்தி விலக்கப்பட்ட மதிப்புகளைக் காண்க.",
         "eq": "(i) 3/(x^2 y); (ii) x^4(x + 1)/(a^4 b)",
         "math": {
           "latex": "\\text{(i)}\\; \\dfrac{3}{x^2 y},\\qquad \\text{(ii)}\\; \\dfrac{x^4(x + 1)}{a^4 b}",
@@ -1195,12 +1195,12 @@
         }
       }
     ],
-    "answer": "(i) 3/(x^2 y)  (ii) x^4(x + 1)/(a^4 b)",
-    "answerTa": "(i) 3/(x^2 y)  (ii) x^4(x + 1)/(a^4 b)",
+    "answer": "(i) 3/(x^2 y)  (ii) x^4(x + 1)/(a^4 b) Conditions: (i) x ≠ 0 and y ≠ 0; (ii) x ≠ 1, a ≠ 0 and b ≠ 0.",
+    "answerTa": "(i) 3/(x^2 y)  (ii) x^4(x + 1)/(a^4 b) நிபந்தனைகள்: (i) x ≠ 0, y ≠ 0; (ii) x ≠ 1, a ≠ 0, b ≠ 0.",
     "answerMath": {
-      "latex": "\\text{(i)}\\; \\dfrac{3}{x^2 y},\\qquad \\text{(ii)}\\; \\dfrac{x^4(x + 1)}{a^4 b}",
+      "latex": "\\begin{aligned}\\text{(i)}\\quad &\\dfrac{3}{x^2y},\\quad x\\ne0,\\ y\\ne0\\\\ \\text{(ii)}\\quad &\\dfrac{x^4(x+1)}{a^4b}\\\\ &x\\ne1,\\quad a\\ne0,\\quad b\\ne0\\end{aligned}",
       "display": true,
-      "fallback": "(i) 3/(x^2 y)  (ii) x^4(x + 1)/(a^4 b)"
+      "fallback": "(i) 3/(x^2 y)  (ii) x^4(x + 1)/(a^4 b) Conditions: (i) x ≠ 0 and y ≠ 0; (ii) x ≠ 1, a ≠ 0 and b ≠ 0."
     },
     "difficulty": {
       "level": "easy",
@@ -1265,8 +1265,8 @@
         }
       },
       {
-        "en": "Understand Deeply — In part (iii), two large factors (8x + 3) and (3x + 1) cancel across the diagonal once you invert the divisor, leaving a compact ratio of quadratics.",
-        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — பகுதி (iii)-இல் வகுத்தியைத் தலைகீழியாக்கியவுடன் (8x + 3) மற்றும் (3x + 1) ஆகிய இரு பெரிய காரணிகள் குறுக்காக நீங்கிச் சுருக்கமான விகிதமுறு கோவை கிடைக்கிறது.",
+        "en": "Understand Deeply — In part (iii), two large factors (8x + 3) and (3x + 1) cancel across the diagonal once you invert the divisor, leaving a compact ratio of quadratics. Before taking a reciprocal, check that both original fractions are defined and that the divisor is nonzero.",
+        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — பகுதி (iii)-இல் வகுத்தியைத் தலைகீழியாக்கியவுடன் (8x + 3) மற்றும் (3x + 1) ஆகிய இரு பெரிய காரணிகள் குறுக்காக நீங்கிச் சுருக்கமான விகிதமுறு கோவை கிடைக்கிறது. தலைகீழியை எடுக்கும் முன் இரு மூலப் பின்னங்களும் வரையறுக்கப்பட்டுள்ளனவா, வகுக்கும் பின்னம் பூச்சியமற்றதா எனச் சரிபார்க்கவும்.",
         "eq": "Cancelled factors in (iii): (8x + 3) and (3x + 1)",
         "math": {
           "latex": "\\dfrac{(2x - 1)(x - 4)}{(x - 1)(x + 1)} = \\dfrac{2x^2 - 9x + 4}{x^2 - 1}",
@@ -1275,12 +1275,12 @@
         }
       }
     ],
-    "answer": "(i) 6x^3 y^3  (ii) x + 4  (iii) (2x^2 - 9x + 4)/(x^2 - 1)",
-    "answerTa": "(i) 6x^3 y^3  (ii) x + 4  (iii) (2x^2 - 9x + 4)/(x^2 - 1)",
+    "answer": "(i) 6x^3 y^3  (ii) x + 4  (iii) (2x^2 - 9x + 4)/(x^2 - 1) Conditions: (i) x ≠ 0 and y ≠ 0; (ii) x ≠ −4, 4; (iii) x ≠ −1, −3/8, −1/3, 1, 4.",
+    "answerTa": "(i) 6x^3 y^3  (ii) x + 4  (iii) (2x^2 - 9x + 4)/(x^2 - 1) நிபந்தனைகள்: (i) x ≠ 0, y ≠ 0; (ii) x ≠ −4, 4; (iii) x ≠ −1, −3/8, −1/3, 1, 4.",
     "answerMath": {
-      "latex": "\\text{(i)}\\; 6x^3y^3,\\qquad \\text{(ii)}\\; x + 4,\\qquad \\text{(iii)}\\; \\dfrac{2x^2 - 9x + 4}{x^2 - 1}",
+      "latex": "\\begin{aligned}\\text{(i)}\\quad &6x^3y^3,\\quad x\\ne0,\\ y\\ne0\\\\ \\text{(ii)}\\quad &x+4,\\quad x\\ne-4,4\\\\ \\text{(iii)}\\quad &\\dfrac{2x^2-9x+4}{x^2-1}\\\\ &x\\notin\\{-1,-\\tfrac38,-\\tfrac13,1,4\\}\\end{aligned}",
       "display": true,
-      "fallback": "(i) 6x^3 y^3  (ii) x + 4  (iii) (2x^2 - 9x + 4)/(x^2 - 1)"
+      "fallback": "(i) 6x^3 y^3  (ii) x + 4  (iii) (2x^2 - 9x + 4)/(x^2 - 1) Conditions: (i) x ≠ 0 and y ≠ 0; (ii) x ≠ −4, 4; (iii) x ≠ −1, −3/8, −1/3, 1, 4."
     },
     "difficulty": {
       "level": "medium",
@@ -1345,8 +1345,8 @@
         }
       },
       {
-        "en": "Understand Deeply — Always check if the simplified numerator shares a factor with the denominator; stopping at (8x + 32)/(x^2 - 3x - 28) would leave the answer unreduced.",
-        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — கழித்த பிறகு கிடைக்கும் தொகுதியும் பகுதியும் பொதுக் காரணி கொண்டுள்ளதா என எப்போதும் சரிபார்க்க வேண்டும்; காரணி நீக்காவிட்டால் விடை எளிய வடிவில் இருக்காது.",
+        "en": "Understand Deeply — Always check if the simplified numerator shares a factor with the denominator; stopping at (8x + 32)/(x^2 - 3x - 28) would leave the answer unreduced. The original denominator is (x − 7)(x + 4), so x = −4 remains excluded after cancelling x + 4.",
+        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — கழித்த பிறகு கிடைக்கும் தொகுதியும் பகுதியும் பொதுக் காரணி கொண்டுள்ளதா என எப்போதும் சரிபார்க்க வேண்டும்; காரணி நீக்காவிட்டால் விடை எளிய வடிவில் இருக்காது. மூலப் பகுதி (x − 7)(x + 4). எனவே x + 4-ஐ நீக்கிய பிறகும் x = −4 விலக்கப்படும்.",
         "eq": "Reduced answer = 8/(x - 7) (for x != 7, -4)",
         "math": {
           "latex": "\\dfrac{8}{x - 7}",
@@ -1355,12 +1355,12 @@
         }
       }
     ],
-    "answer": "8/(x - 7)",
-    "answerTa": "8/(x - 7)",
+    "answer": "8/(x - 7) Conditions: x ≠ −4, 7.",
+    "answerTa": "8/(x - 7) நிபந்தனைகள்: x ≠ −4, 7.",
     "answerMath": {
-      "latex": "\\dfrac{8}{x - 7}",
+      "latex": "\\dfrac{8}{x-7},\\quad x\\ne-4,7",
       "display": true,
-      "fallback": "8/(x - 7)"
+      "fallback": "8/(x - 7) Conditions: x ≠ −4, 7."
     },
     "difficulty": {
       "level": "easy",
@@ -1425,8 +1425,8 @@
         }
       },
       {
-        "en": "Understand Deeply — Using the LCM of the factored denominators gives a degree-4 denominator instead of multiplying all three quadratics into degree 6, and reveals the final (x - 2) cancellation cleanly.",
-        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — காரணிப்படுத்திய பகுதிகளின் மீ.சி.ம-வைப் பயன்படுத்துவதால் படி 6-க்குப் பதிலாக படி 4 கொண்ட பகுதியே போதுமானதாகி, இறுதியில் (x - 2) காரணி எளிதாக நீங்குகிறது.",
+        "en": "Understand Deeply — Using the LCM of the factored denominators gives a degree-4 denominator instead of multiplying all three quadratics into degree 6, and reveals the final (x - 2) cancellation cleanly. The original denominators exclude 1, 2, 3 and 5. Cancelling the factor x − 2 keeps 2 excluded.",
+        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — காரணிப்படுத்திய பகுதிகளின் மீ.சி.ம-வைப் பயன்படுத்துவதால் படி 6-க்குப் பதிலாக படி 4 கொண்ட பகுதியே போதுமானதாகி, இறுதியில் (x - 2) காரணி எளிதாக நீங்குகிறது. மூலப் பகுதிகள் 1, 2, 3, 5 ஆகியவற்றை விலக்குகின்றன. x − 2 என்ற காரணியை நீக்கிய பிறகும் 2 விலக்கப்படும்.",
         "eq": "Simplified form = (x - 9) / ((x - 1)(x - 3)(x - 5))",
         "math": {
           "latex": "\\dfrac{x - 9}{(x - 1)(x - 3)(x - 5)}",
@@ -1435,12 +1435,12 @@
         }
       }
     ],
-    "answer": "(x - 9)/((x - 1)(x - 3)(x - 5))",
-    "answerTa": "(x - 9)/((x - 1)(x - 3)(x - 5))",
+    "answer": "(x - 9)/((x - 1)(x - 3)(x - 5)) Conditions: x ≠ 1, 2, 3, 5.",
+    "answerTa": "(x - 9)/((x - 1)(x - 3)(x - 5)) நிபந்தனைகள்: x ≠ 1, 2, 3, 5.",
     "answerMath": {
-      "latex": "\\dfrac{x - 9}{(x - 1)(x - 3)(x - 5)}",
+      "latex": "\\begin{aligned}&\\dfrac{x-9}{(x-1)(x-3)(x-5)}\\\\ &x\\notin\\{1,2,3,5\\}\\end{aligned}",
       "display": true,
-      "fallback": "(x - 9)/((x - 1)(x - 3)(x - 5))"
+      "fallback": "(x - 9)/((x - 1)(x - 3)(x - 5)) Conditions: x ≠ 1, 2, 3, 5."
     },
     "difficulty": {
       "level": "difficult",
@@ -1505,8 +1505,8 @@
         }
       },
       {
-        "en": "Understand Deeply — Because the principal square root is always non-negative while variables like h^7 can be negative, writing absolute value bars |...| ensures the answer is always non-negative.",
-        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — முதன்மை வர்க்கமூலம் எப்போதும் குறையற்றது; ஆனால் h^7 போன்ற உறுப்புகள் குறை மதிப்பு பெறக்கூடும் என்பதால் மட்டுக் குறியீடு |...| பயன்படுத்துவது அவசியம்.",
+        "en": "Understand Deeply — Because the principal square root is always non-negative while variables like h^7 can be negative, writing absolute value bars |...| ensures the answer is always non-negative. In part (ii), each of f, g and h must be nonzero for the original quotient to be defined.",
+        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — முதன்மை வர்க்கமூலம் எப்போதும் குறையற்றது; ஆனால் h^7 போன்ற உறுப்புகள் குறை மதிப்பு பெறக்கூடும் என்பதால் மட்டுக் குறியீடு |...| பயன்படுத்துவது அவசியம். (ii)-இல் மூலப் பின்னம் வரையறுக்கப்பட f, g, h ஆகிய ஒவ்வொன்றும் பூச்சியமற்றதாக இருக்க வேண்டும்.",
         "eq": "Principal square root is non-negative, hence |...| is required",
         "math": {
           "latex": "\\sqrt{u^2} = |u| \\ge 0",
@@ -1515,12 +1515,12 @@
         }
       }
     ],
-    "answer": "(i) 16|(x - a)^4 (x - b)^2 (x - c)^8 (x - d)^10|  (ii) (4/3)|(a^4 b^6 c^8)/(f^6 g^2 h^7)|",
-    "answerTa": "(i) 16|(x - a)^4 (x - b)^2 (x - c)^8 (x - d)^10|  (ii) (4/3)|(a^4 b^6 c^8)/(f^6 g^2 h^7)|",
+    "answer": "(i) 16|(x - a)^4 (x - b)^2 (x - c)^8 (x - d)^10|  (ii) (4/3)|(a^4 b^6 c^8)/(f^6 g^2 h^7)| Conditions: (ii) f ≠ 0, g ≠ 0 and h ≠ 0.",
+    "answerTa": "(i) 16|(x - a)^4 (x - b)^2 (x - c)^8 (x - d)^10|  (ii) (4/3)|(a^4 b^6 c^8)/(f^6 g^2 h^7)| நிபந்தனைகள்: (ii) f ≠ 0, g ≠ 0, h ≠ 0.",
     "answerMath": {
-      "latex": "\\begin{aligned} \\text{(i)}\\;& 16\\left|(x - a)^4(x - b)^2(x - c)^8(x - d)^{10}\\right| \\\\ \\text{(ii)}\\;& \\dfrac{4}{3}\\left|\\dfrac{a^4 b^6 c^8}{f^6 g^2 h^7}\\right| \\end{aligned}",
+      "latex": "\\begin{aligned}\\text{(i)}\\quad &16|(x-a)^4(x-b)^2|\\\\ &\\qquad{}\\cdot|(x-c)^8(x-d)^{10}|\\\\ \\text{(ii)}\\quad &\\dfrac43\\left|\\dfrac{a^4b^6c^8}{f^6g^2h^7}\\right|\\\\ &f\\ne0,\\quad g\\ne0,\\quad h\\ne0\\end{aligned}",
       "display": true,
-      "fallback": "(i) 16|(x - a)^4 (x - b)^2 (x - c)^8 (x - d)^10|  (ii) (4/3)|(a^4 b^6 c^8)/(f^6 g^2 h^7)|"
+      "fallback": "(i) 16|(x - a)^4 (x - b)^2 (x - c)^8 (x - d)^10|  (ii) (4/3)|(a^4 b^6 c^8)/(f^6 g^2 h^7)| Conditions: (ii) f ≠ 0, g ≠ 0 and h ≠ 0."
     },
     "difficulty": {
       "level": "easy",

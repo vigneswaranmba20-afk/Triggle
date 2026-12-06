@@ -174,6 +174,10 @@ assert.deepEqual(publishedPairs.sort(),factorPairs.sort());
 const moduli = Array.from({length:12},(_,i)=>i+1).filter(n=>(15-3)%n===0);
 assert.deepEqual(example(2,12).answer.split('.')[0].match(/\d+/g).map(Number),moduli);
 
+for (const [number,required] of [[13,'−3, 3'],[15,'x ≠ 1'],[16,'−3/8, −1/3'],[17,'−4, 7'],[18,'1, 2, 3, 5'],[19,'f ≠ 0']]) {
+  assert(example(3,number).answer.includes(required), `Example 3.${number} must retain original domain exclusions`);
+}
+
 const area = k => Math.abs((k+1)*(4-2)-(-2-2)*(7+1))/2;
 const publishedK = example(5,3).answer.match(/[−]?\d+/g).map(k=>Number(k.replace('−','-')));
 assert.deepEqual(publishedK.map(area),[22,22]);
