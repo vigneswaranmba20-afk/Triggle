@@ -32,8 +32,8 @@ def records():
     return [
         # Example 12.1
         ex(1,
-           [b("Examine the binary operation (closure property) of the following operation on the respective set (if it is not, make it binary): «a * b = a + 3ab - 5b^2;\\; \\forall a, b \\in \\mathbb{Z}».",
-              "பின்வரும் செயலி கொடுக்கப்பட்ட கணத்தின் மீது ஈருறுப்புச் செயலியா (அடைவுப் பண்பு) என ஆராய்க (இல்லையெனில் அதனை ஈருறுப்புச் செயலியாக்குக): «a * b = a + 3ab - 5b^2;\\; \\forall a, b \\in \\mathbb{Z}».")],
+           [b("Examine the binary operation (closure property) of the following operations on the respective sets (if it is not, make it binary): «a * b = a + 3ab - 5b^2;\\; \\forall a, b \\in \\mathbb{Z}»",
+              "கீழ்க்காணும் ஈருறுப்புச் செயலிகள், அதற்குரிய கணங்களில் அடைவுப் பண்பைப் பெற்றுள்ளதா என்பதைச் சோதிக்க. அவ்வாறில்லாதவற்றிற்கு ஈருறுப்புச் செயலியின் நிபந்தனையை நிறைவேற்றும் முறையைக் காண்க. «a * b = a + 3ab - 5b^2;\\; \\forall a, b \\in \\mathbb{Z}»")],
            [
                b("Since multiplication «\\times» is closed on «\\mathbb{Z}», for any «a, b \\in \\mathbb{Z}» both «ab» and «b^2» are integers.",
                  "«\\mathbb{Z}»-இல் பெருக்கல் «\\times» அடைவுப் பண்புடையது என்பதால், «a, b \\in \\mathbb{Z}» எனில் «ab» மற்றும் «b^2» முழு எண்களாகும்.",
@@ -50,8 +50,8 @@ def records():
 
         # Example 12.2
         ex(2,
-           [b("Verify the (i) closure property, (ii) commutative property, (iii) associative property, (iv) existence of identity and (v) existence of inverse for the arithmetic operation «+» on «\\mathbb{Z}».",
-              "«\\mathbb{Z}»-இன் மீது «+» என்ற எண்கணிதச் செயலிக்கு (i) அடைவுப் பண்பு, (ii) பரிமாற்றுப் பண்பு, (iii) சேர்ப்புப் பண்பு, (iv) சமனி உறுப்பு, (v) நேர்மாறு உறுப்பு ஆகியவற்றைச் சரிபார்க்க.")],
+           [b("Verify the (i) closure property, (ii) commutative property, (iii) associative property (iv) existence of identity and (v) existence of inverse for the arithmetic operation «+» on «\\mathbb{Z}».",
+              "«\\mathbb{Z}» என்ற கணத்தில் ‘«+»’ என்ற ஈருறுப்புச் செயலி கொண்டு (i) அடைவுப் பண்பு (ii) பரிமாற்றுப் பண்பு (iii) சேர்ப்புப் பண்பு (iv) சமனிப் பண்பு மற்றும் (v) எதிர்மறைப் பண்பு ஆகியவைகளைப் பெற்றுள்ளதா எனச் சரிபார்க்க.")],
            [
                b("Check closure, commutativity, and associativity for arbitrary «m, n, p \\in \\mathbb{Z}».",
                  "ஏதேனும் «m, n, p \\in \\mathbb{Z}»-க்கு அடைவு, பரிமாற்று மற்றும் சேர்ப்புப் பண்புகளைச் சரிபார்க்க.",
@@ -61,17 +61,17 @@ def records():
                  r"\begin{aligned} \text{(iv) Identity: } & m + e = e + m = m \implies e = 0 \in \mathbb{Z}. \\ \text{(v) Inverse: } & m + m^{\prime} = m^{\prime} + m = 0 \implies m^{\prime} = -m \in \mathbb{Z}. \end{aligned}")
            ],
            [
-               b("All five group axioms hold under usual addition on «\\mathbb{Z}», so «(\\mathbb{Z}, +)» is an abelian group with additive identity «0» and additive inverse «-m» for each «m \\in \\mathbb{Z}».",
+               b("All five requested properties hold under usual addition on «\\mathbb{Z}», so «(\\mathbb{Z}, +)» is an abelian group with additive identity «0» and additive inverse «-m» for each «m \\in \\mathbb{Z}».",
                  "சாதாரணக் கூட்டலின் கீழ் «\\mathbb{Z}» ஐந்து பண்புகளையும் நிறைவு செய்வதால் «(\\mathbb{Z}, +)» ஓர் ஏபல் குலமாகும்; சமனி «0», «m»-இன் நேர்மாறு «-m».")
            ],
            b("All five properties hold; identity is «0» and the inverse of «m» is «-m».",
              "ஐந்து பண்புகளும் நிறைவுறுகின்றன; சமனி உறுப்பு «0» மற்றும் «m»-இன் நேர்மாறு «-m».",
-             r"e = 0,\qquad m^{-1} = -m")),
+             r"e = 0,\qquad m^{\prime} = -m")),
 
         # Example 12.3
         ex(3,
-           [b("Verify the (i) closure property, (ii) commutative property, (iii) associative property, (iv) existence of identity and (v) existence of inverse for the arithmetic operation «-» on «\\mathbb{Z}».",
-              "«\\mathbb{Z}»-இன் மீது «-» என்ற எண்கணிதச் செயலிக்கு (i) அடைவுப் பண்பு, (ii) பரிமாற்றுப் பண்பு, (iii) சேர்ப்புப் பண்பு, (iv) சமனி உறுப்பு, (v) நேர்மாறு உறுப்பு ஆகியவற்றைச் சரிபார்க்க.")],
+           [b("Verify the (i) closure property, (ii) commutative property, (iii) associative property (iv) existence of identity and (v) existence of inverse for the arithmetic operation «-» on «\\mathbb{Z}».",
+              "«\\mathbb{Z}»-ன் மீது இயற்கணித செயலி ‘«-»’ ஆனது (i) அடைவுப் பண்பு (ii) பரிமாற்றுப் பண்பு (iii) சேர்ப்புப் பண்பு (iv) சமனிப் பண்பு மற்றும் (v) எதிர்மறைப் பண்பு ஆகியவைகளை கொண்டுள்ளதா எனச் சரிபார்க்க.")],
            [
                b("Check closure, and disprove commutativity and associativity using counterexamples.",
                  "அடைவுப் பண்பைச் சரிபார்த்து, எதிர் எடுத்துக்காட்டுகள் மூலம் பரிமாற்று மற்றும் சேர்ப்புப் பண்புகள் இல்லையெனக் காட்டுக.",
@@ -89,15 +89,15 @@ def records():
 
         # Example 12.4
         ex(4,
-           [b("Verify the (i) closure property, (ii) commutative property, (iii) associative property, (iv) existence of identity and (v) existence of inverse for the arithmetic operation «+» on «\\mathbb{Z}_e» = the set of all even integers.",
-              "அனைத்து இரட்டை முழு எண்களின் கணம் «\\mathbb{Z}_e»-இன் மீது «+» என்ற செயலிக்கு (i) அடைவு, (ii) பரிமாற்று, (iii) சேர்ப்பு, (iv) சமனி மற்றும் (v) நேர்மாறுப் பண்புகளைச் சரிபார்க்க.")],
+           [b("Verify the (i) closure property, (ii) commutative property, (iii) associative property (iv) existence of identity and (v) existence of inverse for the arithmetic operation «+» on «\\mathbb{Z}_e» = the set of all even integers.",
+              "«\\mathbb{Z}_e»-ன் மீது «+» என்ற ஈருறுப்புச் செயலி (i) அடைவுப் பண்பு (ii) பரிமாற்றுப் பண்பு (iii) சேர்ப்புப் பண்பு (iv) சமனிப் பண்பு மற்றும் (v) எதிர்மறைப் பண்பு ஆகியவைகளை பெற்றுள்ளதா எனச் சரிபார்க்க. இங்கு «\\mathbb{Z}_e» = அனைத்து இரட்டை முழுக்களின் கணம்.")],
            [
                b("Represent «\\mathbb{Z}_e = \\{2k \\mid k \\in \\mathbb{Z}\\}». Let «x = 2m, y = 2n, z = 2p» with «m, n, p \\in \\mathbb{Z}».",
                  "«\\mathbb{Z}_e = \\{2k \\mid k \\in \\mathbb{Z}\\}» என்க. «x = 2m, y = 2n, z = 2p» («m, n, p \\in \\mathbb{Z}») எனக் கொள்க.",
                  r"\begin{aligned} \text{(i) Closure: } & x + y = 2(m + n) \in \mathbb{Z}_e. \\ \text{(ii) Commutative: } & x + y = 2(m+n) = 2(n+m) = y + x. \\ \text{(iii) Associative: } & (x + y) + z = x + (y + z). \end{aligned}"),
                b("Find the identity and inverse in «\\mathbb{Z}_e».",
                  "«\\mathbb{Z}_e»-இல் சமனி மற்றும் நேர்மாறு உறுப்புகளைக் காண்க.",
-                 r"\begin{aligned} \text{(iv) Identity: } & 2k + 0 = 0 + 2k = 2k,\text{ and } 0 = 2(0) \in \mathbb{Z}_e \implies e = 0. \\ \text{(v) Inverse: } & 2k + (-2k) = 0,\text{ and } -2k = 2(-k) \in \mathbb{Z}_e \implies x^{-1} = -x. \end{aligned}")
+                 r"\begin{aligned} \text{(iv) Identity: } & 2k + 0 = 0 + 2k = 2k,\text{ and } 0 = 2(0) \in \mathbb{Z}_e \implies e = 0. \\ \text{(v) Inverse: } & 2k + (-2k) = 0,\text{ and } -2k = 2(-k) \in \mathbb{Z}_e \implies x^{\prime} = -x. \end{aligned}")
            ],
            [
                b("Since «0» is an even integer and the negative of any even integer is even, «(\\mathbb{Z}_e, +)» satisfies all five properties.",
@@ -105,12 +105,12 @@ def records():
            ],
            b("All five properties hold on «\\mathbb{Z}_e»; identity is «0» and the inverse of «x» is «-x».",
              "«\\mathbb{Z}_e»-இன் மீது ஐந்து பண்புகளும் நிறைவுறுகின்றன; சமனி «0», «x»-இன் நேர்மாறு «-x».",
-             r"e = 0,\qquad x^{-1} = -x")),
+             r"e = 0,\qquad x^{\prime} = -x")),
 
         # Example 12.5
         ex(5,
-           [b("Verify the (i) closure property, (ii) commutative property, (iii) associative property, (iv) existence of identity and (v) existence of inverse for the arithmetic operation «+» on «\\mathbb{Z}_o» = the set of all odd integers.",
-              "அனைத்து ஒற்றை முழு எண்களின் கணம் «\\mathbb{Z}_o»-இன் மீது «+» என்ற செயலிக்கு (i) அடைவு, (ii) பரிமாற்று, (iii) சேர்ப்பு, (iv) சமனி மற்றும் (v) நேர்மாறுப் பண்புகளைச் சரிபார்க்க.")],
+           [b("Verify the (i) closure property, (ii) commutative property, (iii) associative property (iv) existence of identity and (v) existence of inverse for the arithmetic operation «+» on «\\mathbb{Z}_o» = the set of all odd integers.",
+              "«\\mathbb{Z}_o» = அனைத்து ஒற்றை முழுக்களின் கணம் எனில் «\\mathbb{Z}_o»-ன் மீது இயற்கணித செயலி «+» ஆனது (i) அடைவுப் பண்பு (ii) பரிமாற்றுப் பண்பு (iii) சேர்ப்புப் பண்பு (iv) சமனிப் பண்பு மற்றும் (v) எதிர்மறைப் பண்பு ஆகியவற்றைப் பெற்றுள்ளதா எனச் சரிபார்க்க.")],
            [
                b("Let «x = 2m+1, y = 2n+1 \\in \\mathbb{Z}_o». Their sum is even, so it is not in «\\mathbb{Z}_o».",
                  "«x = 2m+1, y = 2n+1 \\in \\mathbb{Z}_o» எனில் அவற்றின் கூடுதல் இரட்டை எண்ணாகும்; எனவே «\\mathbb{Z}_o»-இல் இல்லை.",
@@ -127,8 +127,8 @@ def records():
 
         # Example 12.6
         ex(6,
-           [b("Verify (i) closure property, (ii) commutative property, and (iii) associative property of the operation «a * b = a^b;\\; \\forall a, b \\in \\mathbb{N}» (exponentiation property).",
-              "«a * b = a^b;\\; \\forall a, b \\in \\mathbb{N}» (அடுக்கேற்றப் பண்பு) என்ற செயலிக்கு (i) அடைவுப் பண்பு, (ii) பரிமாற்றுப் பண்பு, (iii) சேர்ப்புப் பண்பு ஆகியவற்றைச் சரிபார்க்க.")],
+           [b("Verify (i) closure property (ii) commutative property, and (iii) associative property of the following operation on the given set. «(a*b)=a^b;\\;\\forall a,b\\in\\mathbb{N}» (exponentiation property)",
+              "கொடுக்கப்பட்ட கணத்தின்மீது பின்வரும் செயலியானது (i) அடைவுப் பண்பு (ii) பரிமாற்றுப் பண்பு மற்றும் (iii) சேர்ப்புப் பண்பு ஆகியவைகளைக் கொண்டுள்ளதா எனச் சரிபார்க்க. «(a*b)=a^b;\\;\\forall a,b\\in\\mathbb{N}» (அடுக்குக்குறி பண்பு)")],
            [
                b("Check closure on «\\mathbb{N} = \\{1, 2, 3, \\dots\\}» and test commutativity with «a = 2, b = 3».",
                  "«\\mathbb{N}»-இல் அடைவுப் பண்பைச் சரிபார்த்து, «a = 2, b = 3» கொண்டு பரிமாற்றுப் பண்பைச் சோதிக்க.",
@@ -146,8 +146,8 @@ def records():
 
         # Example 12.7
         ex(7,
-           [b("Verify (i) closure property, (ii) commutative property, (iii) associative property, (iv) existence of identity, and (v) existence of inverse for the operation «m * n = m + n - mn;\\; m, n \\in \\mathbb{Z}».",
-              "«m * n = m + n - mn;\\; m, n \\in \\mathbb{Z}» என்ற செயலிக்கு (i) அடைவு, (ii) பரிமாற்று, (iii) சேர்ப்பு, (iv) சமனி மற்றும் (v) நேர்மாறுப் பண்புகளைச் சரிபார்க்க.")],
+           [b("Verify (i) closure property, (ii) commutative property, (iii) associative property, (iv) existence of identity, and (v) existence of inverse for following operation on the given set. «m * n = m + n - mn;\\; m, n \\in \\mathbb{Z}»",
+              "கொடுக்கப்பட்ட கணத்தின்மீது பின்வரும் செயலானது (i) அடைவுப் பண்பு (ii) பரிமாற்றுப் பண்பு (iii) சேர்ப்புப் பண்பு (iv) சமனிப் பண்பு மற்றும் (v) எதிர்மறைப் பண்பு ஆகியவைகளைப் பெற்றிருக்குமா எனச் சரிபார்க்க. «m * n = m + n - mn;\\; m, n \\in \\mathbb{Z}»")],
            [
                b("Check closure, commutativity, and associativity for «m, n, p \\in \\mathbb{Z}».",
                  "«m, n, p \\in \\mathbb{Z}»-க்கு அடைவு, பரிமாற்று மற்றும் சேர்ப்புப் பண்புகளைச் சரிபார்க்க.",
@@ -168,7 +168,7 @@ def records():
         # Example 12.8
         ex(8,
            [b("Let «A = \\begin{bmatrix} 0 & 1 \\\\ 1 & 1 \\end{bmatrix}», «B = \\begin{bmatrix} 1 & 1 \\\\ 0 & 1 \\end{bmatrix}» be any two boolean matrices of the same type. Find «A \\vee B» and «A \\wedge B».",
-              "«A = \\begin{bmatrix} 0 & 1 \\\\ 1 & 1 \\end{bmatrix}», «B = \\begin{bmatrix} 1 & 1 \\\\ 0 & 1 \\end{bmatrix}» என்பன ஒரே வகையான இரு பூலியன் அணிகள் எனில் «A \\vee B» மற்றும் «A \\wedge B» ஆகியவற்றைக் காண்க.")],
+              "«A = \\begin{bmatrix} 0 & 1 \\\\ 1 & 1 \\end{bmatrix}», «B = \\begin{bmatrix} 1 & 1 \\\\ 0 & 1 \\end{bmatrix}» ஆகிய இரண்டும் ஒரே வகையான பூலியன் அணிகள் எனில், «A \\vee B» மற்றும் «A \\wedge B» ஆகியவற்றைக் காண்க.")],
            [
                b("Apply entrywise join «a_{ij} \\vee b_{ij} = \\max\\{a_{ij}, b_{ij}\\}».",
                  "உறுப்புவாரியான சேர்ப்பு «a_{ij} \\vee b_{ij} = \\max\\{a_{ij}, b_{ij}\\}»-ஐப் பயன்படுத்துக.",
@@ -186,8 +186,8 @@ def records():
 
         # Example 12.9
         ex(9,
-           [b("Verify (i) closure property, (ii) commutative property, (iii) associative property, (iv) existence of identity, and (v) existence of inverse for the operation «+_5» on «\\mathbb{Z}_5» using the table corresponding to addition modulo 5.",
-              "«\\mathbb{Z}_5»-இன் மீது «+_5» (மட்டு 5 கூட்டல்) என்ற செயலிக்கு அட்டவணையைப் பயன்படுத்தி (i) அடைவு, (ii) பரிமாற்று, (iii) சேர்ப்பு, (iv) சமனி மற்றும் (v) நேர்மாறுப் பண்புகளைச் சரிபார்க்க.")],
+           [b("Verify (i) closure property, (ii) commutative property, (iii) associative property, (iv) existence of identity, and (v) existence of inverse for the operation «+_5» on «\\mathbb{Z}_5» using table corresponding to addition modulo 5.",
+              "கூட்டல் மட்டு 5 செயலி அட்டவணையைப் பயன்படுத்தி கணம் «\\mathbb{Z}_5»-ன் மீது «+_5» என்ற செயலிக்கு (i) அடைவுப் பண்பு (ii) பரிமாற்றுப் பண்பு (iii) சேர்ப்புப் பண்பு (iv) சமனிப் பண்பு மற்றும் (v) எதிர்மறைப் பண்பு ஆகியவைகளைச் சரிபார்க்க.")],
            [
                b("Construct the Cayley table for «+_5» on «\\mathbb{Z}_5 = \\{0, 1, 2, 3, 4\\}».",
                  "«\\mathbb{Z}_5 = \\{0, 1, 2, 3, 4\\}» மீது «+_5»-க்கான அட்டவணையை அமைக்க.",
@@ -206,7 +206,7 @@ def records():
         # Example 12.10
         ex(10,
            [b("Verify (i) closure property, (ii) commutative property, (iii) associative property, (iv) existence of identity, and (v) existence of inverse for the operation «\\times_{11}» on a subset «A = \\{1, 3, 4, 5, 9\\}» of the set of remainders «\\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10\\}».",
-              "மீதிகளின் கணம் «\\{0, 1, 2, \\dots, 10\\}»-இன் உட்கணமான «A = \\{1, 3, 4, 5, 9\\}»-இன் மீது «\\times_{11}» என்ற செயலிக்கு (i) அடைவு, (ii) பரிமாற்று, (iii) சேர்ப்பு, (iv) சமனி மற்றும் (v) நேர்மாறுப் பண்புகளைச் சரிபார்க்க.")],
+              "மட்டு 11 ஐப் பொருத்து எச்சத் தொகுதிகளின் கணம் «\\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10\\}»-இன் உட்கணம் «A = \\{1, 3, 4, 5, 9\\}»-ன் மீது «\\times_{11}» என்ற செயலிக்கு (i) அடைவுப் பண்பு (ii) பரிமாற்றுப் பண்பு (iii) சேர்ப்புப் பண்பு (iv) சமனிப் பண்பு மற்றும் (v) எதிர்மறைப் பண்பு ஆகியவைகளைச் சரிபார்க்க.")],
            [
                b("Construct the multiplication modulo 11 table on «A = \\{1, 3, 4, 5, 9\\}».",
                  "«A = \\{1, 3, 4, 5, 9\\}»-இன் மீது மட்டு 11 பெருக்கல் அட்டவணையை அமைக்க.",
@@ -224,8 +224,8 @@ def records():
 
         # Example 12.11
         ex(11,
-           [b("Identify the valid statements from the following sentences: (1) Mount Everest is the highest mountain of the world. (2) «3 + 4 = 8». (3) «7 + 5 > 10». (4) Give me that book. (5) «(10 - x) = 7». (6) How beautiful this flower is! (7) Where are you going? (8) Wish you all success. (9) This is the beginning of the end.",
-              "பின்வரும் வாக்கியங்களிலிருந்து சரியான கூற்றுகளை அடையாளம் காணவும். (1) உலகத்தில் மிக உயரமான சிகரம் எவரெஸ்ட் சிகரமாகும். (2) «3 + 4 = 8». (3) «7 + 5 > 10». (4) அந்தப் புத்தகத்தை எனக்குக் கொடு. (5) «x=3» என்றிருக்கும் போது «(10-x)=7». (6) இந்தப் பூ எவ்வளவு அழகாக இருக்கிறது! (7) நீ எங்கே செல்கிறாய்? (8) நீ வெற்றி பெற வாழ்த்துக்கள். (9) இது முடிவின் ஆரம்பம்.")],
+           [b("Identify the valid statements from the following sentences. (1) Mount Everest is the highest mountain of the world. (2) «3 + 4 = 8». (3) «7 + 5 > 10». (4) Give me that book. (5) «(10 - x) = 7». (6) How beautiful this flower is! (7) Where are you going? (8) Wish you all success. (9) This is the beginning of the end.",
+              "பின்வரும் வாக்கியங்களிலிருந்து சரியான கூற்றுகளை அடையாளம் காணவும். (1) உலகத்தில் மிக உயரமான சிகரம் எவரெஸ்ட் சிகரமாகும். (2) «3 + 4 = 8». (3) «7 + 5 > 10». (4) அந்தப் புத்தகத்தை எனக்கு கொடு. (5) «x=3» என்றிருக்கும் போது «(10-x)=7». (6) இந்த மலர் எவ்வளவு அழகாக இருக்கிறது! (7) நீ எங்கே செல்கின்றாய்? (8) நீ வெற்றி பெற வாழ்த்துக்கள். (9) இது முடிவின் ஆரம்பம்.")],
            [
                b("A statement has a definite truth value. (1) and (3) are true, and (2) is false. All three are statements.",
                  "கூற்றுக்கு உறுதியான மெய்மதிப்பு உண்டு. (1), (3) உண்மை. (2) பொய். எனவே இம்மூன்றும் கூற்றுகள்."),
@@ -242,11 +242,16 @@ def records():
         # Example 12.12
         ex(12,
            [b("Write the statements in words corresponding to «\\neg p», «p \\wedge q», «p \\vee q» and «q \\vee \\neg p», where «p» is ‘It is cold’ and «q» is ‘It is raining.’",
-              "«p» என்பது ‘குளிராக இருக்கிறது’, «q» என்பது ‘மழை பெய்கிறது’ என்ற கூற்றுகளுக்கு «\\neg p», «p \\wedge q», «p \\vee q» மற்றும் «q \\vee \\neg p» ஆகியவற்றிற்குரிய வாக்கியங்களை எழுதுக.")],
+              "«p» : ‘குளிராக இருக்கிறது’, «q» : ‘மழை பெய்கிறது’ என்ற கூற்றுகளுக்கு «\\neg p», «p \\wedge q», «p \\vee q» மற்றும் «q \\vee \\neg p» ஆகிய வார்த்தைகளுடன் கூடிய வாக்கியங்களை அமைக்க (எழுதுக).")],
            [
-               b("Translate each symbolic expression using the connectives not («\\neg»), and («\\wedge»), and or («\\vee»).",
-                 "இல்லை («\\neg»), மற்றும் («\\wedge»), அல்லது («\\vee») ஆகிய இணைப்புகளைப் பயன்படுத்தி ஒவ்வொரு குறியீட்டுக் கூற்றையும் வாக்கியமாக எழுதுக.",
-                 r"\begin{aligned} \text{(1) } \neg p &: \text{It is not cold.} \\ \text{(2) } p \wedge q &: \text{It is cold and raining.} \\ \text{(3) } p \vee q &: \text{It is cold or raining.} \\ \text{(4) } q \vee \neg p &: \text{It is raining or it is not cold.} \end{aligned}")
+               b("«\\neg p» negates “It is cold”, giving “It is not cold.”",
+                 "«\\neg p» என்பது “குளிராக இருக்கிறது” என்பதன் மறுப்பு. எனவே “குளிராக இல்லை.”"),
+               b("«p \\wedge q» requires both statements. It is cold and raining.",
+                 "«p \\wedge q» எனில் இரு கூற்றுகளும் மெய். குளிராக இருக்கிறது மற்றும் மழை பெய்கிறது."),
+               b("«p \\vee q» allows either statement or both. It is cold or raining.",
+                 "«p \\vee q» எனில் இரண்டில் ஒன்றோ இரண்டுமோ மெய். குளிராக இருக்கிறது அல்லது மழை பெய்கிறது."),
+               b("«q \\vee \\neg p» means “It is raining or it is not cold.”",
+                 "«q \\vee \\neg p» என்பதன் பொருள் “மழை பெய்கிறது அல்லது குளிராக இல்லை.”")
            ],
            [
                b("In «q \\vee \\neg p», the negation «\\neg» binds only to «p», not to «q».",
@@ -257,8 +262,8 @@ def records():
 
         # Example 12.13
         ex(13,
-           [b("How many rows are needed for following statement formulae? (i) «(p \\vee \\neg t) \\wedge (p \\vee \\neg s)» (ii) «((p \\wedge q) \\vee (\\neg r \\vee \\neg s)) \\wedge (\\neg t \\wedge v)».",
-              "பின்வரும் கூற்று அமைப்புகளுக்கு எத்தனை நிரைகள் தேவைப்படும்? (i) «(p \\vee \\neg t) \\wedge (p \\vee \\neg s)» (ii) «((p \\wedge q) \\vee (\\neg r \\vee \\neg s)) \\wedge (\\neg t \\wedge v)».")],
+           [b("How many rows are needed for following statement formulae? (i) «p \\vee \\neg t \\wedge (p \\vee \\neg s)» (ii) «((p \\wedge q) \\vee (\\neg r \\vee \\neg s)) \\wedge (\\neg t \\wedge v)»",
+              "பின்வரும் கூற்றின் வாய்ப்பாடுகளுக்கு எத்தனை நிரைகள் தேவைப்படும்? (i) «p \\vee \\neg t \\wedge (p \\vee \\neg s)» (ii) «((p \\wedge q) \\vee (\\neg r \\vee \\neg s)) \\wedge (\\neg t \\wedge v)»")],
            [
                b("A statement formula with «n» distinct propositional variables requires «2^n» rows in its truth table.",
                  "«n» வெவ்வேறான தனிக் கூற்று மாறிகளைக் கொண்ட கூற்று அமைப்பின் மெய்மை அட்டவணையில் «2^n» நிரைகள் இருக்கும்.",
@@ -272,8 +277,8 @@ def records():
 
         # Example 12.14
         ex(14,
-           [b("Consider «p \\to q»: If today is Monday, then «4 + 4 = 8». Find its truth value.",
-              "“இன்று திங்கள் எனில், பிறகு «4 + 4 = 8»” என்பதனை «p \\to q»-ஆகக் கருதுக. இதன் மெய்மதிப்பைக் காண்க.")],
+           [b("Consider «p \\to q»: If today is Monday, then «4 + 4 = 8».",
+              "இன்று திங்கள் எனில், பிறகு «4 + 4 = 8», என்பதனை «p \\to q»-ஆகக் கருதுக.")],
            [
                b("Identify the component statements «p»: Today is Monday, and «q»: «4 + 4 = 8».",
                  "உள்கூற்றுகளைக் குறிக்க: «p»: இன்று திங்கள் கிழமை; «q»: «4 + 4 = 8».",
@@ -289,8 +294,8 @@ def records():
 
         # Example 12.15
         ex(15,
-           [b("Write down the (i) conditional statement, (ii) converse statement, (iii) inverse statement, and (iv) contrapositive statement for the two statements «p» and «q» given below: «p»: The number of primes is infinite. «q»: Ooty is in Kerala.",
-              "கீழே கொடுக்கப்பட்டிருக்கும் இரண்டு கூற்றுகள் «p» மற்றும் «q»-க்கு (i) நிபந்தனைக் கூற்று, (ii) மறுதலைக் கூற்று, (iii) எதிர்மறைக் கூற்று, (iv) நேர்மாறுக் கூற்று ஆகியவற்றை எழுதுக: «p»: பகா எண்களின் எண்ணிக்கை முடிவில்லாதது. «q»: ஊட்டி கேரளாவில் உள்ளது.")],
+           [b("Write down the (i) conditional statement (ii) converse statement (iii) inverse statement, and (iv) contrapositive statement for the two statements «p» and «q» given below. «p»: The number of primes is infinite. «q»: Ooty is in Kerala.",
+              "கீழே கொடுக்கப்பட்டிருக்கும் இரண்டு கூற்றுகள் «p» மற்றும் «q»-க்கு பின்வருபவைகளை எழுதுக. (i) நிபந்தனைக் கூற்று (ii) மறுதலைக் கூற்று (iii) எதிர்மறைக் கூற்று (iv) நேர்மாறுக் கூற்று «p» : பகா எண்களின் எண்ணிக்கை முடிவில்லாதது «q»: ஊட்டி கேரளாவில் உள்ளது")],
            [
                b("Form the four conditional statements from «p» and «q».",
                  "«p» மற்றும் «q»-இலிருந்து நான்கு நிபந்தனைக் கூற்றுகளையும் அமைக்க.",
@@ -323,8 +328,8 @@ def records():
 
         # Example 12.17
         ex(17,
-           [b("Establish the equivalence property: «p \\to q \\equiv \\neg p \\vee q».",
-              "சமானப் பண்பை நிறுவுக: «p \\to q \\equiv \\neg p \\vee q».")],
+           [b("Establish the equivalence property: «p \\to q \\equiv \\neg p \\vee q»",
+              "«p \\to q \\equiv \\neg p \\vee q»-க்கு சமானமானவை பண்பை நிறுவுக.")],
            [
                b("Construct the truth table for «p \\to q» and «\\neg p \\vee q» and compare their columns.",
                  "«p \\to q» மற்றும் «\\neg p \\vee q» ஆகியவற்றிற்கான மெய்மை அட்டவணையை அமைத்து அவற்றின் நிரல்களை ஒப்பிடுக.",
@@ -340,8 +345,8 @@ def records():
 
         # Example 12.18
         ex(18,
-           [b("Establish the equivalence property connecting the bi-conditional with conditional: «p \\leftrightarrow q \\equiv (p \\to q) \\wedge (q \\to p)».",
-              "இரு நிபந்தனைக் கூற்றை நிபந்தனைக் கூற்றுடன் இணைக்கும் சமானப் பண்பை நிறுவுக: «p \\leftrightarrow q \\equiv (p \\to q) \\wedge (q \\to p)».")],
+           [b("Establish the equivalence property connecting the bi-conditional with conditional: «p \\leftrightarrow q \\equiv (p \\to q) \\wedge (q \\to p)»",
+              "இரு நிபந்தனைக் கூற்றை நிபந்தனைக் கூற்றுடன் இணைத்து «p \\leftrightarrow q \\equiv (p \\to q) \\wedge (q \\to p)» என்ற சமானமானவை பண்பை நிறுவிக்க.")],
            [
                b("Construct the truth table for «p \\leftrightarrow q» and «(p \\to q) \\wedge (q \\to p)».",
                  "«p \\leftrightarrow q» மற்றும் «(p \\to q) \\wedge (q \\to p)» ஆகியவற்றிற்கான மெய்மை அட்டவணையை அமைக்க.",
@@ -359,7 +364,7 @@ def records():
         # Example 12.19
         ex(19,
            [b("Using the equivalence property, show that «p \\leftrightarrow q \\equiv (p \\wedge q) \\vee (\\neg p \\wedge \\neg q)».",
-              "சமானப் பண்பைப் பயன்படுத்தி «p \\leftrightarrow q \\equiv (p \\wedge q) \\vee (\\neg p \\wedge \\neg q)» எனக் காட்டுக.")],
+              "சமானமானவை பண்புகளைப் பயன்படுத்தி «p \\leftrightarrow q \\equiv (p \\wedge q) \\vee (\\neg p \\wedge \\neg q)» எனக் காட்டுக.")],
            [
                b("Substitute «p \\to q \\equiv \\neg p \\vee q» and «q \\to p \\equiv \\neg q \\vee p» into «p \\leftrightarrow q \\equiv (p \\to q) \\wedge (q \\to p)».",
                  "«p \\leftrightarrow q \\equiv (p \\to q) \\wedge (q \\to p)» என்பதில் «p \\to q \\equiv \\neg p \\vee q» மற்றும் «q \\to p \\equiv \\neg q \\vee p» எனப் பிரதியிடுக.",

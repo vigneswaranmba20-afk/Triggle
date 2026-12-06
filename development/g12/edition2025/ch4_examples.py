@@ -42,7 +42,7 @@ def records():
         # Example 4.1
         ex(1,
            [b("Find the principal value of «\\sin^{-1}\\left(-\\dfrac{1}{2}\\right)» (in radians and degrees).",
-              "«\\sin^{-1}\\left(-\\dfrac{1}{2}\\right)»-ன் முதன்மை மதிப்பை ரேடியன் மற்றும் பாகையில் காண்க.")],
+              "ஆரையன் மற்றும் பாகைகளில் «\\sin^{-1}\\left(-\\dfrac{1}{2}\\right)»-ன் முதன்மை மதிப்பைக் காண்க.")],
            [
                b("Let «\\sin^{-1}\\left(-\\frac{1}{2}\\right) = y», so «\\sin y = -\\frac{1}{2}» with «y \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]».",
                  "«\\sin^{-1}\\left(-\\frac{1}{2}\\right) = y» என்க; «\\sin y = -\\frac{1}{2}» மற்றும் «y \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]».",
@@ -58,7 +58,7 @@ def records():
         # Example 4.2
         ex(2,
            [b("Find the principal value of «\\sin^{-1}(2)», if it exists.",
-              "«\\sin^{-1}(2)»-ன் முதன்மை மதிப்பு (உள்ளதெனில்) காண்க.")],
+              "«\\sin^{-1}(2)»-ன் முதன்மை மதிப்பு இருப்பின், அதனை கண்டறிக.")],
            [
                b("The domain of «y = \\sin^{-1} x» is «[-1, 1]». Since «2 \\notin [-1, 1]», «\\sin^{-1}(2)» does not exist.",
                  "«y = \\sin^{-1} x»-ன் சார்பகம் «[-1, 1]». «2 \\notin [-1, 1]» என்பதால் «\\sin^{-1}(2)» வரையறுக்கப்படவில்லை.")
@@ -72,7 +72,7 @@ def records():
         # Example 4.3
         ex(3,
            [b("Find the principal value of (i) «\\sin^{-1}\\left(\\dfrac{1}{\\sqrt{2}}\\right)» (ii) «\\sin^{-1}\\left(\\sin\\left(-\\dfrac{\\pi}{3}\\right)\\right)» (iii) «\\sin^{-1}\\left(\\sin\\left(\\dfrac{5\\pi}{6}\\right)\\right)».",
-              "முதன்மை மதிப்பு காண்க: (i) «\\sin^{-1}\\left(\\dfrac{1}{\\sqrt{2}}\\right)» (ii) «\\sin^{-1}\\left(\\sin\\left(-\\dfrac{\\pi}{3}\\right)\\right)» (iii) «\\sin^{-1}\\left(\\sin\\left(\\dfrac{5\\pi}{6}\\right)\\right)».")],
+              "முதன்மை மதிப்பைக்காண்க. (i) «\\sin^{-1}\\left(\\dfrac{1}{\\sqrt{2}}\\right)» (ii) «\\sin^{-1}\\left(\\sin\\left(-\\dfrac{\\pi}{3}\\right)\\right)» (iii) «\\sin^{-1}\\left(\\sin\\left(\\dfrac{5\\pi}{6}\\right)\\right)».")],
            [
                b("Use the principal range «\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]» of «\\sin^{-1}».",
                  "«\\sin^{-1}»-ன் முதன்மை வீச்சு «\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]»-ஐப் பயன்படுத்துக.",
@@ -87,8 +87,8 @@ def records():
 
         # Example 4.4
         ex(4,
-           [b("Find the domain of «\\sin^{-1}(2 - 3x^2)».",
-              "«\\sin^{-1}(2 - 3x^2)»-ன் சார்பகம் காண்க.")],
+           [b("Find the domain of «\\sin^{-1}(2 - 3x^2)»",
+              "«\\sin^{-1}(2 - 3x^2)»-ன் சார்பகத்தைக் காண்க.")],
            [
                b("The domain of «\\sin^{-1} u» is «-1 \\le u \\le 1», so require «-1 \\le 2 - 3x^2 \\le 1».",
                  "«\\sin^{-1} u»-ன் சார்பகம் «-1 \\le u \\le 1» என்பதால் «-1 \\le 2 - 3x^2 \\le 1».",
@@ -106,7 +106,7 @@ def records():
         # Example 4.5
         ex(5,
            [b("Find the principal value of «\\cos^{-1}\\left(\\dfrac{\\sqrt{3}}{2}\\right)».",
-              "«\\cos^{-1}\\left(\\dfrac{\\sqrt{3}}{2}\\right)»-ன் முதன்மை மதிப்பு காண்க.")],
+              "«\\cos^{-1}\\left(\\dfrac{\\sqrt{3}}{2}\\right)»-ன் முதன்மை மதிப்பைக் காண்க.")],
            [
                b("Let «\\cos^{-1}\\left(\\frac{\\sqrt{3}}{2}\\right) = y», so «\\cos y = \\frac{\\sqrt{3}}{2}» with «y \\in [0, \\pi]».",
                  "«\\cos^{-1}\\left(\\frac{\\sqrt{3}}{2}\\right) = y» என்க; «y \\in [0, \\pi]».",
@@ -120,8 +120,8 @@ def records():
 
         # Example 4.6
         ex(6,
-           [b("Find (i) «\\cos^{-1}\\left(-\\dfrac{1}{\\sqrt{2}}\\right)» (ii) «\\cos^{-1}\\left(\\cos\\left(-\\dfrac{\\pi}{3}\\right)\\right)» (iii) «\\cos^{-1}\\left(\\cos\\left(\\dfrac{7\\pi}{6}\\right)\\right)».",
-              "மதிப்பு காண்க: (i) «\\cos^{-1}\\left(-\\dfrac{1}{\\sqrt{2}}\\right)» (ii) «\\cos^{-1}\\left(\\cos\\left(-\\dfrac{\\pi}{3}\\right)\\right)» (iii) «\\cos^{-1}\\left(\\cos\\left(\\dfrac{7\\pi}{6}\\right)\\right)».")],
+           [b("Find (i) «\\cos^{-1}\\left(-\\dfrac{1}{\\sqrt{2}}\\right)» (ii) «\\cos^{-1}\\left(\\cos\\left(-\\dfrac{\\pi}{3}\\right)\\right)» (iii) «\\cos^{-1}\\left(\\cos\\left(\\dfrac{7\\pi}{6}\\right)\\right)»",
+              "மதிப்பு காண்க (i) «\\cos^{-1}\\left(-\\dfrac{1}{\\sqrt{2}}\\right)» (ii) «\\cos^{-1}\\left(\\cos\\left(-\\dfrac{\\pi}{3}\\right)\\right)» (iii) «\\cos^{-1}\\left(\\cos\\left(\\dfrac{7\\pi}{6}\\right)\\right)»")],
            [
                b("Use the principal range «[0, \\pi]» of «\\cos^{-1}».",
                  "«\\cos^{-1}»-ன் முதன்மை வீச்சு «[0, \\pi]»-ஐப் பயன்படுத்துக.",
@@ -155,7 +155,7 @@ def records():
         # Example 4.8
         ex(8,
            [b("Find the principal value of «\\tan^{-1}(\\sqrt{3})».",
-              "«\\tan^{-1}(\\sqrt{3})»-ன் முதன்மை மதிப்பு காண்க.")],
+              "முதன்மை மதிப்பு காண்க: «\\tan^{-1}(\\sqrt{3})».")],
            [
                b("Let «\\tan^{-1}(\\sqrt{3}) = y», so «\\tan y = \\sqrt{3}» with «y \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)».",
                  "«\\tan^{-1}(\\sqrt{3}) = y» என்க; «y \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)».",
@@ -169,8 +169,8 @@ def records():
 
         # Example 4.9
         ex(9,
-           [b("Find (i) «\\tan^{-1}(-\\sqrt{3})» (ii) «\\tan^{-1}\\left(\\tan\\dfrac{3\\pi}{5}\\right)» (iii) «\\tan(\\tan^{-1}(2019))».",
-              "மதிப்பு காண்க: (i) «\\tan^{-1}(-\\sqrt{3})» (ii) «\\tan^{-1}\\left(\\tan\\dfrac{3\\pi}{5}\\right)» (iii) «\\tan(\\tan^{-1}(2019))».")],
+           [b("Find (i) «\\tan^{-1}(-\\sqrt{3})» (ii) «\\tan^{-1}\\left(\\tan\\dfrac{3\\pi}{5}\\right)» (iii) «\\tan(\\tan^{-1}(2019))»",
+              "மதிப்பு காண்க (i) «\\tan^{-1}(-\\sqrt{3})» (ii) «\\tan^{-1}\\left(\\tan\\dfrac{3\\pi}{5}\\right)» (iii) «\\tan(\\tan^{-1}(2019))»")],
            [
                b("Use «\\tan^{-1} : \\mathbb{R} \\to \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)» and period «\\pi» of «\\tan».",
                  "«\\tan^{-1}»-ன் முதன்மை வீச்சு «\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)» மற்றும் «\\tan»-ன் கால அளவு «\\pi» பயன்படுத்துக.",
@@ -186,7 +186,7 @@ def records():
         # Example 4.10
         ex(10,
            [b("Find the value of «\\tan^{-1}(-1) + \\cos^{-1}\\left(\\dfrac{1}{2}\\right) + \\sin^{-1}\\left(-\\dfrac{1}{2}\\right)».",
-              "«\\tan^{-1}(-1) + \\cos^{-1}\\left(\\dfrac{1}{2}\\right) + \\sin^{-1}\\left(-\\dfrac{1}{2}\\right)»-ன் மதிப்பு காண்க.")],
+              "மதிப்பு காண்க «\\tan^{-1}(-1) + \\cos^{-1}\\left(\\dfrac{1}{2}\\right) + \\sin^{-1}\\left(-\\dfrac{1}{2}\\right)».")],
            [
                b("Evaluate each principal value separately within its principal branch.",
                  "ஒவ்வொரு முதன்மை மதிப்பையும் தனித்தனியே காண்க.",
@@ -204,7 +204,7 @@ def records():
         # Example 4.11
         ex(11,
            [b("Prove that «\\tan(\\sin^{-1} x) = \\dfrac{x}{\\sqrt{1 - x^2}}», «-1 < x < 1».",
-              "«-1 < x < 1» எனும்போது «\\tan(\\sin^{-1} x) = \\dfrac{x}{\\sqrt{1 - x^2}}» என நிறுவுக.")],
+              "நிரூபி «\\tan(\\sin^{-1} x) = \\dfrac{x}{\\sqrt{1 - x^2}}», «-1 < x < 1».")],
            [
                b("Let «\\theta = \\sin^{-1} x», so «\\sin\\theta = x» and «\\theta \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)» (since «|x| < 1»).",
                  "«\\theta = \\sin^{-1} x» என்க; «-1 < x < 1» என்பதால் «\\theta \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)»."),
@@ -221,7 +221,7 @@ def records():
         # Example 4.12
         ex(12,
            [b("Find the principal value of (i) «\\operatorname{cosec}^{-1}(-1)» (ii) «\\sec^{-1}(-2)».",
-              "முதன்மை மதிப்பு காண்க: (i) «\\operatorname{cosec}^{-1}(-1)» (ii) «\\sec^{-1}(-2)».")],
+              "முதன்மை மதிப்பு காண்க (i) «\\operatorname{cosec}^{-1}(-1)» (ii) «\\sec^{-1}(-2)»")],
            [
                b("(i) The principal range of «\\operatorname{cosec}^{-1}» is «\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right] \\setminus \\{0\\}». Since «\\operatorname{cosec}(-\\frac{\\pi}{2}) = -1», «\\operatorname{cosec}^{-1}(-1) = -\\frac{\\pi}{2}».",
                  "(i) «\\operatorname{cosec}^{-1}»-ன் முதன்மை வீச்சு «\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right] \\setminus \\{0\\}»; எனவே «\\operatorname{cosec}^{-1}(-1) = -\\frac{\\pi}{2}»."),
@@ -238,7 +238,7 @@ def records():
         # Example 4.13
         ex(13,
            [b("Find the value of «\\sec^{-1}\\left(-\\dfrac{2\\sqrt{3}}{3}\\right)».",
-              "«\\sec^{-1}\\left(-\\dfrac{2\\sqrt{3}}{3}\\right)»-ன் மதிப்பு காண்க.")],
+              "«\\sec^{-1}\\left(-\\dfrac{2\\sqrt{3}}{3}\\right)» ன் மதிப்பு காண்க.")],
            [
                b("Let «\\theta = \\sec^{-1}\\left(-\\frac{2\\sqrt{3}}{3}\\right)» with «\\theta \\in [0, \\pi] \\setminus \\{\\frac{\\pi}{2}\\}».",
                  "«\\theta = \\sec^{-1}\\left(-\\frac{2\\sqrt{3}}{3}\\right)» என்க; «\\theta \\in [0, \\pi] \\setminus \\{\\frac{\\pi}{2}\\}».",
@@ -253,7 +253,7 @@ def records():
         # Example 4.14
         ex(14,
            [b("If «\\cot^{-1}\\left(\\dfrac{1}{7}\\right) = \\theta», find the value of «\\cos\\theta».",
-              "«\\cot^{-1}\\left(\\dfrac{1}{7}\\right) = \\theta» எனில் «\\cos\\theta»-ன் மதிப்பு காண்க.")],
+              "«\\cot^{-1}\\left(\\dfrac{1}{7}\\right) = \\theta», எனில், «\\cos\\theta» மதிப்பு காண்க.")],
            [
                b("Since «\\cot^{-1} x \\in (0, \\pi)» and «\\cot\\theta = \\frac{1}{7} > 0», «\\theta» is acute («\\theta \\in (0, \\frac{\\pi}{2})») with «\\tan\\theta = 7».",
                  "«\\cot\\theta = \\frac{1}{7} > 0» என்பதால் «\\theta» குறுங்கோணம் மற்றும் «\\tan\\theta = 7»."),
@@ -275,7 +275,7 @@ def records():
         # Example 4.15
         ex(15,
            [b("Show that «\\cot^{-1}\\left(\\dfrac{1}{\\sqrt{x^2 - 1}}\\right) = \\sec^{-1} x», «|x| > 1».",
-              "«|x| > 1» எனும்போது «\\cot^{-1}\\left(\\dfrac{1}{\\sqrt{x^2 - 1}}\\right) = \\sec^{-1} x» எனக் காட்டுக.")],
+              "«\\cot^{-1}\\left(\\dfrac{1}{\\sqrt{x^2 - 1}}\\right) = \\sec^{-1} x», «|x| > 1». எனக் காட்டுக.")],
            [
                b("Let «\\alpha = \\cot^{-1}\\left(\\frac{1}{\\sqrt{x^2-1}}\\right)», so «\\cot\\alpha = \\frac{1}{\\sqrt{x^2-1}} > 0» and «\\alpha \\in (0, \\frac{\\pi}{2})» is acute.",
                  "«\\alpha = \\cot^{-1}\\left(\\frac{1}{\\sqrt{x^2-1}}\\right)» என்க; «\\alpha» குறுங்கோணம்."),
@@ -314,8 +314,8 @@ def records():
 
         # Example 4.17
         ex(17,
-           [b("Simplify (i) «\\cos^{-1}\\left(\\cos\\left(\\dfrac{13\\pi}{3}\\right)\\right)» (ii) «\\tan^{-1}\\left(\\tan\\left(\\dfrac{3\\pi}{4}\\right)\\right)» (iii) «\\sec^{-1}\\left(\\sec\\left(\\dfrac{5\\pi}{3}\\right)\\right)» (iv) «\\sin^{-1}[\\sin 10]».",
-              "சுருக்குக: (i) «\\cos^{-1}\\left(\\cos\\left(\\dfrac{13\\pi}{3}\\right)\\right)» (ii) «\\tan^{-1}\\left(\\tan\\left(\\dfrac{3\\pi}{4}\\right)\\right)» (iii) «\\sec^{-1}\\left(\\sec\\left(\\dfrac{5\\pi}{3}\\right)\\right)» (iv) «\\sin^{-1}[\\sin 10]».")],
+           [b("Simplify (i) «\\cos^{-1}\\left(\\cos\\left(\\dfrac{13\\pi}{3}\\right)\\right)» (ii) «\\tan^{-1}\\left(\\tan\\left(\\dfrac{3\\pi}{4}\\right)\\right)» (iii) «\\sec^{-1}\\left(\\sec\\left(\\dfrac{5\\pi}{3}\\right)\\right)» (iv) «\\sin^{-1}[\\sin 10]»",
+              "சுருக்குக (i) «\\cos^{-1}\\left(\\cos\\left(\\dfrac{13\\pi}{3}\\right)\\right)» (ii) «\\tan^{-1}\\left(\\tan\\left(\\dfrac{3\\pi}{4}\\right)\\right)» (iii) «\\sec^{-1}\\left(\\sec\\left(\\dfrac{5\\pi}{3}\\right)\\right)» (iv) «\\sin^{-1}[\\sin 10]»")],
            [
                b("Fold each angle into the principal range of its inverse function.",
                  "ஒவ்வொரு கோணத்தையும் முதன்மை வீச்சிற்குள் கொண்டுவருக.",
@@ -331,7 +331,7 @@ def records():
         # Example 4.18
         ex(18,
            [b("Find the value of (i) «\\sin\\left[\\dfrac{\\pi}{3} - \\sin^{-1}\\left(-\\dfrac{1}{2}\\right)\\right]» (ii) «\\cos\\left[\\dfrac{1}{2}\\cos^{-1}\\left(\\dfrac{1}{8}\\right)\\right]» (iii) «\\tan\\left[\\dfrac{1}{2}\\sin^{-1}\\left(\\dfrac{2a}{1+a^2}\\right) + \\dfrac{1}{2}\\cos^{-1}\\left(\\dfrac{1-a^2}{1+a^2}\\right)\\right]».",
-              "மதிப்பு காண்க: (i) «\\sin\\left[\\dfrac{\\pi}{3} - \\sin^{-1}\\left(-\\dfrac{1}{2}\\right)\\right]» (ii) «\\cos\\left[\\dfrac{1}{2}\\cos^{-1}\\left(\\dfrac{1}{8}\\right)\\right]» (iii) «\\tan\\left[\\dfrac{1}{2}\\sin^{-1}\\left(\\dfrac{2a}{1+a^2}\\right) + \\dfrac{1}{2}\\cos^{-1}\\left(\\dfrac{1-a^2}{1+a^2}\\right)\\right]».")],
+              "மதிப்பு காண்க (i) «\\sin\\left[\\dfrac{\\pi}{3} - \\sin^{-1}\\left(-\\dfrac{1}{2}\\right)\\right]» (ii) «\\cos\\left[\\dfrac{1}{2}\\cos^{-1}\\left(\\dfrac{1}{8}\\right)\\right]» (iii) «\\tan\\left[\\dfrac{1}{2}\\sin^{-1}\\left(\\dfrac{2a}{1+a^2}\\right) + \\dfrac{1}{2}\\cos^{-1}\\left(\\dfrac{1-a^2}{1+a^2}\\right)\\right]».")],
            [
                b("(i) Substitute «\\sin^{-1}(-\\frac{1}{2}) = -\\frac{\\pi}{6}».",
                  "(i) «\\sin^{-1}(-\\frac{1}{2}) = -\\frac{\\pi}{6}» எனப் பிரதியிடுக.",
@@ -354,8 +354,8 @@ def records():
 
         # Example 4.19
         ex(19,
-           [b("Prove that «\\tan(\\cos^{-1} x) = \\dfrac{\\sqrt{1 - x^2}}{x}» for «|x| < 1, x \\neq 0».",
-              "«|x| < 1, x \\neq 0» எனும்போது «\\tan(\\cos^{-1} x) = \\dfrac{\\sqrt{1 - x^2}}{x}» என நிறுவுக.")],
+           [b("Prove that «\\tan(\\cos^{-1} x) = \\dfrac{\\sqrt{1 - x^2}}{x}» for «|x| < 1, x \\neq 0»",
+              "நிரூபிக்க «\\tan(\\cos^{-1} x) = \\dfrac{\\sqrt{1 - x^2}}{x}». இங்கு «|x| < 1, x \\neq 0».")],
            [
                b("Let «\\theta = \\cos^{-1} x \\in (0, \\pi) \\setminus \\{\\frac{\\pi}{2}\\}», so «\\cos\\theta = x» and «\\sin\\theta > 0».",
                  "«\\theta = \\cos^{-1} x» என்க; «\\theta \\in (0, \\pi)» என்பதால் «\\sin\\theta > 0».",
@@ -369,8 +369,8 @@ def records():
 
         # Example 4.20
         ex(20,
-           [b("Evaluate «\\sin\\left[\\sin^{-1}\\left(\\dfrac{3}{5}\\right) + \\sec^{-1}\\left(\\dfrac{5}{4}\\right)\\right]».",
-              "மதிப்பு காண்க: «\\sin\\left[\\sin^{-1}\\left(\\dfrac{3}{5}\\right) + \\sec^{-1}\\left(\\dfrac{5}{4}\\right)\\right]».")],
+           [b("Evaluate «\\sin\\left[\\sin^{-1}\\left(\\dfrac{3}{5}\\right) + \\sec^{-1}\\left(\\dfrac{5}{4}\\right)\\right]»",
+              "மதிப்பிடுக «\\sin\\left[\\sin^{-1}\\left(\\dfrac{3}{5}\\right) + \\sec^{-1}\\left(\\dfrac{5}{4}\\right)\\right]»")],
            [
                b("Convert «\\sec^{-1}\\left(\\frac{5}{4}\\right)» to «\\sin^{-1}».",
                  "«\\sec^{-1}\\left(\\frac{5}{4}\\right)»-ஐ «\\sin^{-1}» வடிவிற்கு மாற்றுக.",
@@ -387,8 +387,8 @@ def records():
 
         # Example 4.21
         ex(21,
-           [b("Prove that (i) «\\tan^{-1}\\dfrac{1}{2} + \\tan^{-1}\\dfrac{1}{3} = \\dfrac{\\pi}{4}» (ii) «2\\tan^{-1}\\dfrac{1}{2} + \\tan^{-1}\\dfrac{1}{7} = \\tan^{-1}\\dfrac{31}{17}».",
-              "நிறுவுக: (i) «\\tan^{-1}\\dfrac{1}{2} + \\tan^{-1}\\dfrac{1}{3} = \\dfrac{\\pi}{4}» (ii) «2\\tan^{-1}\\dfrac{1}{2} + \\tan^{-1}\\dfrac{1}{7} = \\tan^{-1}\\dfrac{31}{17}».")],
+           [b("Prove that (i) «\\tan^{-1}\\dfrac{1}{2} + \\tan^{-1}\\dfrac{1}{3} = \\dfrac{\\pi}{4}» (ii) «2\\tan^{-1}\\dfrac{1}{2} + \\tan^{-1}\\dfrac{1}{7} = \\tan^{-1}\\dfrac{31}{17}»",
+              "நிரூபிக்க (i) «\\tan^{-1}\\dfrac{1}{2} + \\tan^{-1}\\dfrac{1}{3} = \\dfrac{\\pi}{4}» (ii) «2\\tan^{-1}\\dfrac{1}{2} + \\tan^{-1}\\dfrac{1}{7} = \\tan^{-1}\\dfrac{31}{17}»")],
            [
                b("(i) Since «\\frac{1}{2}\\cdot\\frac{1}{3} = \\frac{1}{6} < 1», apply «\\tan^{-1} x + \\tan^{-1} y = \\tan^{-1}\\dfrac{x+y}{1-xy}».",
                  "(i) «xy = \\frac{1}{6} < 1» என்பதால் «\\tan^{-1} x + \\tan^{-1} y» சூத்திரத்தைப் பயன்படுத்துக.",
@@ -406,8 +406,8 @@ def records():
 
         # Example 4.22
         ex(22,
-           [b("If «\\cos^{-1} x + \\cos^{-1} y + \\cos^{-1} z = \\pi» and «0 < x, y, z < 1», show that «x^2 + y^2 + z^2 + 2xyz = 1».",
-              "«\\cos^{-1} x + \\cos^{-1} y + \\cos^{-1} z = \\pi» மற்றும் «0 < x, y, z < 1» எனில் «x^2 + y^2 + z^2 + 2xyz = 1» எனக் காட்டுக.")],
+           [b("If «\\cos^{-1} x + \\cos^{-1} y + \\cos^{-1} z = \\pi» and «0 < x, y, z < 1», show that «x^2 + y^2 + z^2 + 2xyz = 1»",
+              "«\\cos^{-1} x + \\cos^{-1} y + \\cos^{-1} z = \\pi» மற்றும் «0 < x, y, z < 1», எனில் «x^2 + y^2 + z^2 + 2xyz = 1» எனக் காண்பி.")],
            [
                b("Let «\\alpha = \\cos^{-1} x» and «\\beta = \\cos^{-1} y», so «\\alpha + \\beta = \\pi - \\cos^{-1} z».",
                  "«\\alpha = \\cos^{-1} x», «\\beta = \\cos^{-1} y» எனக் கொண்டு «\\alpha + \\beta = \\pi - \\cos^{-1} z» எழுதுக."),
@@ -427,25 +427,28 @@ def records():
         # Example 4.23
         ex(23,
            [b("If «a_1, a_2, a_3, \\dots, a_n» is an arithmetic progression with common difference «d», prove that «\\tan\\left[\\tan^{-1}\\left(\\dfrac{d}{1+a_1 a_2}\\right) + \\tan^{-1}\\left(\\dfrac{d}{1+a_2 a_3}\\right) + \\dots + \\tan^{-1}\\left(\\dfrac{d}{1+a_n a_{n-1}}\\right)\\right] = \\dfrac{a_n - a_1}{1 + a_1 a_n}».",
-              "«a_1, a_2, a_3, \\dots, a_n» என்பது பொது வித்தியாசம் «d» கொண்ட கூட்டுத்தொடர் வரிசை எனில் «\\tan\\left[\\tan^{-1}\\left(\\dfrac{d}{1+a_1 a_2}\\right) + \\dots + \\tan^{-1}\\left(\\dfrac{d}{1+a_n a_{n-1}}\\right)\\right] = \\dfrac{a_n - a_1}{1 + a_1 a_n}» என நிறுவுக.")],
+              "«d»-ஐ பொது வித்தியாசமாகக் கொண்டு «a_1, a_2, a_3, \\dots, a_n» ஒரு கூட்டுத் தொடர் எனில், «\\tan\\left[\\tan^{-1}\\left(\\dfrac{d}{1+a_1 a_2}\\right) + \\tan^{-1}\\left(\\dfrac{d}{1+a_2 a_3}\\right) + \\dots + \\tan^{-1}\\left(\\dfrac{d}{1+a_n a_{n-1}}\\right)\\right] = \\dfrac{a_n - a_1}{1 + a_1 a_n}» என நிறுவு.")],
            [
-               b("Since «d = a_{k} - a_{k-1}», rewrite each term as a telescoping difference.",
-                 "«d = a_k - a_{k-1}» என்பதால் ஒவ்வொரு உறுப்பையும் வித்தியாசமாக எழுதுக.",
-                 r"\tan^{-1}\left(\frac{d}{1+a_{k-1}a_k}\right) = \tan^{-1}\left(\frac{a_k - a_{k-1}}{1+a_{k-1}a_k}\right) = \tan^{-1} a_k - \tan^{-1} a_{k-1}"),
-               b("Sum from «k = 2» to «n» so intermediate terms cancel, then take «\\tan».",
-                 "«k = 2» முதல் «n» வரை கூட்ட நடு உறுப்புகள் நீங்கும்; பின்னர் «\\tan» எடுக்க.",
-                 r"\sum_{k=2}^n (\tan^{-1} a_k - \tan^{-1} a_{k-1}) = \tan^{-1} a_n - \tan^{-1} a_1 \implies \tan(\tan^{-1} a_n - \tan^{-1} a_1) = \frac{a_n - a_1}{1 + a_1 a_n}")
+               b(r"Put «\theta_k=\tan^{-1}a_k». Consecutive terms differ by «d», so the tangent difference formula gives",
+                 r"«\theta_k=\tan^{-1}a_k» என்க. அடுத்தடுத்த உறுப்புகளின் வேறுபாடு «d». எனவே கோண வேறுபாட்டின் சூத்திரப்படி",
+                 r"\tan(\theta_k-\theta_{k-1})=\frac{a_k-a_{k-1}}{1+a_{k-1}a_k}=\frac{d}{1+a_{k-1}a_k}."),
+               b(r"Angles with the same tangent differ by an integer multiple of «\pi». Adding from «k=2» to «n» cancels the intermediate angles.",
+                 r"ஒரே தொடுமதிப்புள்ள இரு கோணங்களின் வேறுபாடு «\pi»-இன் முழு எண் மடங்கு. «k=2» முதல் «n» வரை கூட்டினால் இடையில் உள்ள கோணங்கள் நீங்கும்.",
+                 r"\sum_{k=2}^n\tan^{-1}\!\left(\frac{d}{1+a_{k-1}a_k}\right)=\theta_n-\theta_1+j\pi,\quad j\in\mathbb Z."),
+               b(r"Taking the tangent removes «j\pi». Apply the difference formula once more.",
+                 r"இருபுறமும் தொடுமதிப்பு எடுத்தால் «j\pi» நீங்கும். கோண வேறுபாட்டுச் சூத்திரத்தை மீண்டும் பயன்படுத்துக.",
+                 r"\tan(\theta_n-\theta_1+j\pi)=\frac{a_n-a_1}{1+a_na_1}.")
            ],
            [
-               b("Assuming «a_{k-1}a_k > -1» and «a_1 a_n \\neq -1», the telescoping sum and tangent difference formula hold cleanly.",
-                 "தொலைநோக்கித் தொடர் (telescoping sum) மூலம் முதல் மற்றும் கடைசி உறுப்புகள் மட்டுமே எஞ்சுகின்றன.")
+               b(r"The printed fractions require «1+a_{k-1}a_k\ne0» for every consecutive pair and «1+a_1a_n\ne0» at the endpoints.",
+                 r"கொடுக்கப்பட்ட பின்னங்கள் வரையறுக்கப்பட, அடுத்தடுத்த ஒவ்வொரு ஜோடிக்கும் «1+a_{k-1}a_k\ne0» மற்றும் முதல், கடைசி உறுப்புகளுக்கு «1+a_1a_n\ne0» தேவை.")
            ],
            b("Proved:", "நிறுவப்பட்டது:", r"\frac{a_n - a_1}{1 + a_1 a_n}")),
 
         # Example 4.24
         ex(24,
            [b("Solve «\\tan^{-1}\\left(\\dfrac{1-x}{1+x}\\right) = \\dfrac{1}{2}\\tan^{-1} x» for «x > 0».",
-              "«x > 0» எனும்போது «\\tan^{-1}\\left(\\dfrac{1-x}{1+x}\\right) = \\dfrac{1}{2}\\tan^{-1} x»-ஐத் தீர்க்க.")],
+              "தீர்க்க «\\tan^{-1}\\left(\\dfrac{1-x}{1+x}\\right) = \\dfrac{1}{2}\\tan^{-1} x», இங்கு «x > 0».")],
            [
                b("Since «x > 0», «\\tan^{-1}\\left(\\frac{1-x}{1+x}\\right) = \\tan^{-1} 1 - \\tan^{-1} x = \\frac{\\pi}{4} - \\tan^{-1} x».",
                  "«x > 0» என்பதால் «\\tan^{-1}\\left(\\frac{1-x}{1+x}\\right) = \\frac{\\pi}{4} - \\tan^{-1} x».",
@@ -462,8 +465,8 @@ def records():
 
         # Example 4.25
         ex(25,
-           [b("Solve «\\sin^{-1} x > \\cos^{-1} x».",
-              "தீர்க்க: «\\sin^{-1} x > \\cos^{-1} x».")],
+           [b("Solve «\\sin^{-1} x > \\cos^{-1} x»",
+              "தீர்க்க «\\sin^{-1} x > \\cos^{-1} x»")],
            [
                b("Note that «x \\in [-1, 1]». Add «\\sin^{-1} x» to both sides and use «\\sin^{-1} x + \\cos^{-1} x = \\frac{\\pi}{2}».",
                  "«x \\in [-1, 1]». இருபுறமும் «\\sin^{-1} x» கூட்டி «\\sin^{-1} x + \\cos^{-1} x = \\frac{\\pi}{2}» பயன்படுத்துக.",
@@ -480,7 +483,7 @@ def records():
         # Example 4.26
         ex(26,
            [b("Show that «\\cot(\\sin^{-1} x) = \\dfrac{\\sqrt{1 - x^2}}{x}», «-1 \\le x \\le 1» and «x \\neq 0».",
-              "«-1 \\le x \\le 1» மற்றும் «x \\neq 0» எனும்போது «\\cot(\\sin^{-1} x) = \\dfrac{\\sqrt{1 - x^2}}{x}» எனக் காட்டுக.")],
+              "«\\cot(\\sin^{-1} x) = \\dfrac{\\sqrt{1 - x^2}}{x}», «-1 \\le x \\le 1» மற்றும் «x \\neq 0» எனக் காண்பி.")],
            [
                b("Let «\\theta = \\sin^{-1} x». Since «x \\neq 0», «\\theta \\in \\left[-\\frac{\\pi}{2}, 0\\right) \\cup \\left(0, \\frac{\\pi}{2}\\right]».",
                  "«\\theta = \\sin^{-1} x» என்க; «x \\neq 0» என்பதால் «\\theta \\in \\left[-\\frac{\\pi}{2}, 0\\right) \\cup \\left(0, \\frac{\\pi}{2}\\right]»."),
@@ -497,7 +500,7 @@ def records():
         # Example 4.27
         ex(27,
            [b("Solve «\\tan^{-1} 2x + \\tan^{-1} 3x = \\dfrac{\\pi}{4}», if «6x^2 < 1».",
-              "«6x^2 < 1» எனும்போது «\\tan^{-1} 2x + \\tan^{-1} 3x = \\dfrac{\\pi}{4}»-ஐத் தீர்க்க.")],
+              "«6x^2 < 1» எனில், «\\tan^{-1} 2x + \\tan^{-1} 3x = \\dfrac{\\pi}{4}», ஐ தீர்க்க,")],
            [
                b("Since «(2x)(3x) = 6x^2 < 1», apply «\\tan^{-1} u + \\tan^{-1} v = \\tan^{-1}\\dfrac{u+v}{1-uv}».",
                  "«6x^2 < 1» என்பதால் «\\tan^{-1}» கூட்டல் சூத்திரத்தைப் பயன்படுத்துக.",
@@ -516,7 +519,7 @@ def records():
         # Example 4.28
         ex(28,
            [b("Solve «\\tan^{-1}\\left(\\dfrac{x-1}{x-2}\\right) + \\tan^{-1}\\left(\\dfrac{x+1}{x+2}\\right) = \\dfrac{\\pi}{4}».",
-              "தீர்க்க: «\\tan^{-1}\\left(\\dfrac{x-1}{x-2}\\right) + \\tan^{-1}\\left(\\dfrac{x+1}{x+2}\\right) = \\dfrac{\\pi}{4}».")],
+              "தீர்க்க «\\tan^{-1}\\left(\\dfrac{x-1}{x-2}\\right) + \\tan^{-1}\\left(\\dfrac{x+1}{x+2}\\right) = \\dfrac{\\pi}{4}».")],
            [
                b("Combine the two «\\tan^{-1}» terms and equate the tangent to «\\tan\\frac{\\pi}{4} = 1».",
                  "இரு «\\tan^{-1}» உறுப்புகளையும் இணைத்து «\\tan\\frac{\\pi}{4} = 1»-க்குச் சமப்படுத்துக.",
@@ -534,7 +537,7 @@ def records():
         # Example 4.29
         ex(29,
            [b("Solve «\\cos\\left(\\sin^{-1}\\left(\\dfrac{x}{\\sqrt{1+x^2}}\\right)\\right) = \\sin\\left\\{\\cot^{-1}\\left(\\dfrac{3}{4}\\right)\\right\\}».",
-              "தீர்க்க: «\\cos\\left(\\sin^{-1}\\left(\\dfrac{x}{\\sqrt{1+x^2}}\\right)\\right) = \\sin\\left\\{\\cot^{-1}\\left(\\dfrac{3}{4}\\right)\\right\\}».")],
+              "தீர்க்க «\\cos\\left(\\sin^{-1}\\left(\\dfrac{x}{\\sqrt{1+x^2}}\\right)\\right) = \\sin\\left\\{\\cot^{-1}\\left(\\dfrac{3}{4}\\right)\\right\\}».")],
            [
                b("Simplify the LHS using «\\cos(\\sin^{-1} u) = \\sqrt{1-u^2}».",
                  "இடது பக்கத்தை «\\cos(\\sin^{-1} u) = \\sqrt{1-u^2}» கொண்டு சுருக்குக.",

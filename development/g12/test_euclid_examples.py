@@ -23,6 +23,11 @@ def verify(bundle):
     x, t = sp.symbols('x t', real=True)
     assert sp.calculus.util.function_range((2 + sp.sin(x)) / 3, x, sp.S.Reals) == sp.Interval(sp.Rational(1, 3), 1)
     assert r'\mathbb{R}' in example('4.7')['answer']['en']
+    # The arithmetic progression -2, 2 crosses the principal arctangent branch.
+    delta = sp.atan(2) - sp.atan(-2)
+    assert delta > sp.pi/2 and sp.expand_trig(sp.tan(delta)) == -sp.Rational(4, 3)
+    steps = example('4.23')['deep'] + example('4.23')['quick']
+    assert any(r'j\pi' in line for step in steps for line in step['math'])
     assert sp.limit(sp.log(1 - x) / sp.cot(sp.pi * x), x, 1, dir='-') == 0
     assert all('«0»' in example('7.38')['answer'][lang] for lang in ('en', 'ta'))
     X, Y = sp.cos(t), sp.sin(t)

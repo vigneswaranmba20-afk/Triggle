@@ -524,6 +524,742 @@
         "en": "A semielliptical archway over a one-way road has a height of 3 m and a width of 12 m. The truck has a width of 3 m and a height of 2.7 m. Will the truck clear the opening of the archway? (Fig. 5.6)",
         "ta": "ஒருவழிப்பாதையில் உள்ள அரை நீள்வட்ட வளைவின் உயரம் 3 மீ மற்றும் அகலம் 12 மீ. ஒரு சரக்கு வாகனத்தின் அகலம் 3 மீ மற்றும் உயரம் 2.7 மீ எனில் இந்த வாகனம் வளைவின் வழி செல்ல முடியுமா? (படம் 5.6)"
       }
+    },
+    {
+      "id": "g12-ch12-example-12.1",
+      "volume": 2,
+      "pdfPage": {
+        "en": 231,
+        "ta": 244
+      },
+      "printedPage": {
+        "en": 227,
+        "ta": 240
+      },
+      "sourceText": {
+        "en": "Examine the binary operation (closure property) of the following operations on the respective sets (if it is not, make it binary): «a * b = a + 3ab - 5b^2;\\; \\forall a, b \\in \\mathbb{Z}»",
+        "ta": "கீழ்க்காணும் ஈருறுப்புச் செயலிகள், அதற்குரிய கணங்களில் அடைவுப் பண்பைப் பெற்றுள்ளதா என்பதைச் சோதிக்க. அவ்வாறில்லாதவற்றிற்கு ஈருறுப்புச் செயலியின் நிபந்தனையை நிறைவேற்றும் முறையைக் காண்க. «a * b = a + 3ab - 5b^2;\\; \\forall a, b \\in \\mathbb{Z}»"
+      }
+    },
+    {
+      "id": "g12-ch12-example-12.2",
+      "volume": 2,
+      "pdfPage": {
+        "en": 233,
+        "ta": 246
+      },
+      "printedPage": {
+        "en": 229,
+        "ta": 242
+      },
+      "sourceText": {
+        "en": "Verify the (i) closure property, (ii) commutative property, (iii) associative property (iv) existence of identity and (v) existence of inverse for the arithmetic operation «+» on «\\mathbb{Z}».",
+        "ta": "«\\mathbb{Z}» என்ற கணத்தில் ‘«+»’ என்ற ஈருறுப்புச் செயலி கொண்டு (i) அடைவுப் பண்பு (ii) பரிமாற்றுப் பண்பு (iii) சேர்ப்புப் பண்பு (iv) சமனிப் பண்பு மற்றும் (v) எதிர்மறைப் பண்பு ஆகியவைகளைப் பெற்றுள்ளதா எனச் சரிபார்க்க."
+      }
+    },
+    {
+      "id": "g12-ch12-example-12.3",
+      "volume": 2,
+      "pdfPage": {
+        "en": 233,
+        "ta": 247
+      },
+      "printedPage": {
+        "en": 229,
+        "ta": 243
+      },
+      "sourceText": {
+        "en": "Verify the (i) closure property, (ii) commutative property, (iii) associative property (iv) existence of identity and (v) existence of inverse for the arithmetic operation «-» on «\\mathbb{Z}».",
+        "ta": "«\\mathbb{Z}»-ன் மீது இயற்கணித செயலி ‘«-»’ ஆனது (i) அடைவுப் பண்பு (ii) பரிமாற்றுப் பண்பு (iii) சேர்ப்புப் பண்பு (iv) சமனிப் பண்பு மற்றும் (v) எதிர்மறைப் பண்பு ஆகியவைகளை கொண்டுள்ளதா எனச் சரிபார்க்க."
+      }
+    },
+    {
+      "id": "g12-ch12-example-12.4",
+      "volume": 2,
+      "pdfPage": {
+        "en": 233,
+        "ta": 247
+      },
+      "printedPage": {
+        "en": 229,
+        "ta": 243
+      },
+      "sourceText": {
+        "en": "Verify the (i) closure property, (ii) commutative property, (iii) associative property (iv) existence of identity and (v) existence of inverse for the arithmetic operation «+» on «\\mathbb{Z}_e» = the set of all even integers.",
+        "ta": "«\\mathbb{Z}_e»-ன் மீது «+» என்ற ஈருறுப்புச் செயலி (i) அடைவுப் பண்பு (ii) பரிமாற்றுப் பண்பு (iii) சேர்ப்புப் பண்பு (iv) சமனிப் பண்பு மற்றும் (v) எதிர்மறைப் பண்பு ஆகியவைகளை பெற்றுள்ளதா எனச் சரிபார்க்க. இங்கு «\\mathbb{Z}_e» = அனைத்து இரட்டை முழுக்களின் கணம்."
+      }
+    },
+    {
+      "id": "g12-ch12-example-12.5",
+      "volume": 2,
+      "pdfPage": {
+        "en": 234,
+        "ta": 248
+      },
+      "printedPage": {
+        "en": 230,
+        "ta": 244
+      },
+      "sourceText": {
+        "en": "Verify the (i) closure property, (ii) commutative property, (iii) associative property (iv) existence of identity and (v) existence of inverse for the arithmetic operation «+» on «\\mathbb{Z}_o» = the set of all odd integers.",
+        "ta": "«\\mathbb{Z}_o» = அனைத்து ஒற்றை முழுக்களின் கணம் எனில் «\\mathbb{Z}_o»-ன் மீது இயற்கணித செயலி «+» ஆனது (i) அடைவுப் பண்பு (ii) பரிமாற்றுப் பண்பு (iii) சேர்ப்புப் பண்பு (iv) சமனிப் பண்பு மற்றும் (v) எதிர்மறைப் பண்பு ஆகியவற்றைப் பெற்றுள்ளதா எனச் சரிபார்க்க."
+      }
+    },
+    {
+      "id": "g12-ch12-example-12.6",
+      "volume": 2,
+      "pdfPage": {
+        "en": 234,
+        "ta": 248
+      },
+      "printedPage": {
+        "en": 230,
+        "ta": 244
+      },
+      "sourceText": {
+        "en": "Verify (i) closure property (ii) commutative property, and (iii) associative property of the following operation on the given set. «(a*b)=a^b;\\;\\forall a,b\\in\\mathbb{N}» (exponentiation property)",
+        "ta": "கொடுக்கப்பட்ட கணத்தின்மீது பின்வரும் செயலியானது (i) அடைவுப் பண்பு (ii) பரிமாற்றுப் பண்பு மற்றும் (iii) சேர்ப்புப் பண்பு ஆகியவைகளைக் கொண்டுள்ளதா எனச் சரிபார்க்க. «(a*b)=a^b;\\;\\forall a,b\\in\\mathbb{N}» (அடுக்குக்குறி பண்பு)"
+      }
+    },
+    {
+      "id": "g12-ch12-example-12.7",
+      "volume": 2,
+      "pdfPage": {
+        "en": 235,
+        "ta": 248
+      },
+      "printedPage": {
+        "en": 231,
+        "ta": 244
+      },
+      "sourceText": {
+        "en": "Verify (i) closure property, (ii) commutative property, (iii) associative property, (iv) existence of identity, and (v) existence of inverse for following operation on the given set. «m * n = m + n - mn;\\; m, n \\in \\mathbb{Z}»",
+        "ta": "கொடுக்கப்பட்ட கணத்தின்மீது பின்வரும் செயலானது (i) அடைவுப் பண்பு (ii) பரிமாற்றுப் பண்பு (iii) சேர்ப்புப் பண்பு (iv) சமனிப் பண்பு மற்றும் (v) எதிர்மறைப் பண்பு ஆகியவைகளைப் பெற்றிருக்குமா எனச் சரிபார்க்க. «m * n = m + n - mn;\\; m, n \\in \\mathbb{Z}»"
+      }
+    },
+    {
+      "id": "g12-ch12-example-12.8",
+      "volume": 2,
+      "pdfPage": {
+        "en": 236,
+        "ta": 250
+      },
+      "printedPage": {
+        "en": 232,
+        "ta": 246
+      },
+      "sourceText": {
+        "en": "Let «A = \\begin{bmatrix} 0 & 1 \\\\ 1 & 1 \\end{bmatrix}», «B = \\begin{bmatrix} 1 & 1 \\\\ 0 & 1 \\end{bmatrix}» be any two boolean matrices of the same type. Find «A \\vee B» and «A \\wedge B».",
+        "ta": "«A = \\begin{bmatrix} 0 & 1 \\\\ 1 & 1 \\end{bmatrix}», «B = \\begin{bmatrix} 1 & 1 \\\\ 0 & 1 \\end{bmatrix}» ஆகிய இரண்டும் ஒரே வகையான பூலியன் அணிகள் எனில், «A \\vee B» மற்றும் «A \\wedge B» ஆகியவற்றைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch12-example-12.9",
+      "volume": 2,
+      "pdfPage": {
+        "en": 238,
+        "ta": 252
+      },
+      "printedPage": {
+        "en": 234,
+        "ta": 248
+      },
+      "sourceText": {
+        "en": "Verify (i) closure property, (ii) commutative property, (iii) associative property, (iv) existence of identity, and (v) existence of inverse for the operation «+_5» on «\\mathbb{Z}_5» using table corresponding to addition modulo 5.",
+        "ta": "கூட்டல் மட்டு 5 செயலி அட்டவணையைப் பயன்படுத்தி கணம் «\\mathbb{Z}_5»-ன் மீது «+_5» என்ற செயலிக்கு (i) அடைவுப் பண்பு (ii) பரிமாற்றுப் பண்பு (iii) சேர்ப்புப் பண்பு (iv) சமனிப் பண்பு மற்றும் (v) எதிர்மறைப் பண்பு ஆகியவைகளைச் சரிபார்க்க."
+      }
+    },
+    {
+      "id": "g12-ch12-example-12.10",
+      "volume": 2,
+      "pdfPage": {
+        "en": 238,
+        "ta": 253
+      },
+      "printedPage": {
+        "en": 234,
+        "ta": 249
+      },
+      "sourceText": {
+        "en": "Verify (i) closure property, (ii) commutative property, (iii) associative property, (iv) existence of identity, and (v) existence of inverse for the operation «\\times_{11}» on a subset «A = \\{1, 3, 4, 5, 9\\}» of the set of remainders «\\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10\\}».",
+        "ta": "மட்டு 11 ஐப் பொருத்து எச்சத் தொகுதிகளின் கணம் «\\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10\\}»-இன் உட்கணம் «A = \\{1, 3, 4, 5, 9\\}»-ன் மீது «\\times_{11}» என்ற செயலிக்கு (i) அடைவுப் பண்பு (ii) பரிமாற்றுப் பண்பு (iii) சேர்ப்புப் பண்பு (iv) சமனிப் பண்பு மற்றும் (v) எதிர்மறைப் பண்பு ஆகியவைகளைச் சரிபார்க்க."
+      }
+    },
+    {
+      "id": "g12-ch12-example-12.11",
+      "volume": 2,
+      "pdfPage": {
+        "en": 242,
+        "ta": 256
+      },
+      "printedPage": {
+        "en": 238,
+        "ta": 252
+      },
+      "sourceText": {
+        "en": "Identify the valid statements from the following sentences. (1) Mount Everest is the highest mountain of the world. (2) «3 + 4 = 8». (3) «7 + 5 > 10». (4) Give me that book. (5) «(10 - x) = 7». (6) How beautiful this flower is! (7) Where are you going? (8) Wish you all success. (9) This is the beginning of the end.",
+        "ta": "பின்வரும் வாக்கியங்களிலிருந்து சரியான கூற்றுகளை அடையாளம் காணவும். (1) உலகத்தில் மிக உயரமான சிகரம் எவரெஸ்ட் சிகரமாகும். (2) «3 + 4 = 8». (3) «7 + 5 > 10». (4) அந்தப் புத்தகத்தை எனக்கு கொடு. (5) «x=3» என்றிருக்கும் போது «(10-x)=7». (6) இந்த மலர் எவ்வளவு அழகாக இருக்கிறது! (7) நீ எங்கே செல்கின்றாய்? (8) நீ வெற்றி பெற வாழ்த்துக்கள். (9) இது முடிவின் ஆரம்பம்."
+      }
+    },
+    {
+      "id": "g12-ch12-example-12.12",
+      "volume": 2,
+      "pdfPage": {
+        "en": 244,
+        "ta": 259
+      },
+      "printedPage": {
+        "en": 240,
+        "ta": 255
+      },
+      "sourceText": {
+        "en": "Write the statements in words corresponding to «\\neg p», «p \\wedge q», «p \\vee q» and «q \\vee \\neg p», where «p» is ‘It is cold’ and «q» is ‘It is raining.’",
+        "ta": "«p» : ‘குளிராக இருக்கிறது’, «q» : ‘மழை பெய்கிறது’ என்ற கூற்றுகளுக்கு «\\neg p», «p \\wedge q», «p \\vee q» மற்றும் «q \\vee \\neg p» ஆகிய வார்த்தைகளுடன் கூடிய வாக்கியங்களை அமைக்க (எழுதுக)."
+      }
+    },
+    {
+      "id": "g12-ch12-example-12.13",
+      "volume": 2,
+      "pdfPage": {
+        "en": 244,
+        "ta": 259
+      },
+      "printedPage": {
+        "en": 240,
+        "ta": 255
+      },
+      "sourceText": {
+        "en": "How many rows are needed for following statement formulae? (i) «p \\vee \\neg t \\wedge (p \\vee \\neg s)» (ii) «((p \\wedge q) \\vee (\\neg r \\vee \\neg s)) \\wedge (\\neg t \\wedge v)»",
+        "ta": "பின்வரும் கூற்றின் வாய்ப்பாடுகளுக்கு எத்தனை நிரைகள் தேவைப்படும்? (i) «p \\vee \\neg t \\wedge (p \\vee \\neg s)» (ii) «((p \\wedge q) \\vee (\\neg r \\vee \\neg s)) \\wedge (\\neg t \\wedge v)»"
+      }
+    },
+    {
+      "id": "g12-ch12-example-12.14",
+      "volume": 2,
+      "pdfPage": {
+        "en": 244,
+        "ta": 260
+      },
+      "printedPage": {
+        "en": 240,
+        "ta": 256
+      },
+      "sourceText": {
+        "en": "Consider «p \\to q»: If today is Monday, then «4 + 4 = 8».",
+        "ta": "இன்று திங்கள் எனில், பிறகு «4 + 4 = 8», என்பதனை «p \\to q»-ஆகக் கருதுக."
+      }
+    },
+    {
+      "id": "g12-ch12-example-12.15",
+      "volume": 2,
+      "pdfPage": {
+        "en": 245,
+        "ta": 260
+      },
+      "printedPage": {
+        "en": 241,
+        "ta": 256
+      },
+      "sourceText": {
+        "en": "Write down the (i) conditional statement (ii) converse statement (iii) inverse statement, and (iv) contrapositive statement for the two statements «p» and «q» given below. «p»: The number of primes is infinite. «q»: Ooty is in Kerala.",
+        "ta": "கீழே கொடுக்கப்பட்டிருக்கும் இரண்டு கூற்றுகள் «p» மற்றும் «q»-க்கு பின்வருபவைகளை எழுதுக. (i) நிபந்தனைக் கூற்று (ii) மறுதலைக் கூற்று (iii) எதிர்மறைக் கூற்று (iv) நேர்மாறுக் கூற்று «p» : பகா எண்களின் எண்ணிக்கை முடிவில்லாதது «q»: ஊட்டி கேரளாவில் உள்ளது"
+      }
+    },
+    {
+      "id": "g12-ch12-example-12.17",
+      "volume": 2,
+      "pdfPage": {
+        "en": 251,
+        "ta": 267
+      },
+      "printedPage": {
+        "en": 247,
+        "ta": 263
+      },
+      "sourceText": {
+        "en": "Establish the equivalence property: «p \\to q \\equiv \\neg p \\vee q»",
+        "ta": "«p \\to q \\equiv \\neg p \\vee q»-க்கு சமானமானவை பண்பை நிறுவுக."
+      }
+    },
+    {
+      "id": "g12-ch12-example-12.18",
+      "volume": 2,
+      "pdfPage": {
+        "en": 251,
+        "ta": 268
+      },
+      "printedPage": {
+        "en": 247,
+        "ta": 264
+      },
+      "sourceText": {
+        "en": "Establish the equivalence property connecting the bi-conditional with conditional: «p \\leftrightarrow q \\equiv (p \\to q) \\wedge (q \\to p)»",
+        "ta": "இரு நிபந்தனைக் கூற்றை நிபந்தனைக் கூற்றுடன் இணைத்து «p \\leftrightarrow q \\equiv (p \\to q) \\wedge (q \\to p)» என்ற சமானமானவை பண்பை நிறுவிக்க."
+      }
+    },
+    {
+      "id": "g12-ch12-example-12.19",
+      "volume": 2,
+      "pdfPage": {
+        "en": 252,
+        "ta": 268
+      },
+      "printedPage": {
+        "en": 248,
+        "ta": 264
+      },
+      "sourceText": {
+        "en": "Using the equivalence property, show that «p \\leftrightarrow q \\equiv (p \\wedge q) \\vee (\\neg p \\wedge \\neg q)».",
+        "ta": "சமானமானவை பண்புகளைப் பயன்படுத்தி «p \\leftrightarrow q \\equiv (p \\wedge q) \\vee (\\neg p \\wedge \\neg q)» எனக் காட்டுக."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.1",
+      "volume": 1,
+      "pdfPage": {
+        "en": 144,
+        "ta": 158
+      },
+      "printedPage": {
+        "en": 136,
+        "ta": 150
+      },
+      "sourceText": {
+        "en": "Find the principal value of «\\sin^{-1}\\left(-\\dfrac{1}{2}\\right)» (in radians and degrees).",
+        "ta": "ஆரையன் மற்றும் பாகைகளில் «\\sin^{-1}\\left(-\\dfrac{1}{2}\\right)»-ன் முதன்மை மதிப்பைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.2",
+      "volume": 1,
+      "pdfPage": {
+        "en": 144,
+        "ta": 158
+      },
+      "printedPage": {
+        "en": 136,
+        "ta": 150
+      },
+      "sourceText": {
+        "en": "Find the principal value of «\\sin^{-1}(2)», if it exists.",
+        "ta": "«\\sin^{-1}(2)»-ன் முதன்மை மதிப்பு இருப்பின், அதனை கண்டறிக."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.3",
+      "volume": 1,
+      "pdfPage": {
+        "en": 144,
+        "ta": 158
+      },
+      "printedPage": {
+        "en": 136,
+        "ta": 150
+      },
+      "sourceText": {
+        "en": "Find the principal value of (i) «\\sin^{-1}\\left(\\dfrac{1}{\\sqrt{2}}\\right)» (ii) «\\sin^{-1}\\left(\\sin\\left(-\\dfrac{\\pi}{3}\\right)\\right)» (iii) «\\sin^{-1}\\left(\\sin\\left(\\dfrac{5\\pi}{6}\\right)\\right)».",
+        "ta": "முதன்மை மதிப்பைக்காண்க. (i) «\\sin^{-1}\\left(\\dfrac{1}{\\sqrt{2}}\\right)» (ii) «\\sin^{-1}\\left(\\sin\\left(-\\dfrac{\\pi}{3}\\right)\\right)» (iii) «\\sin^{-1}\\left(\\sin\\left(\\dfrac{5\\pi}{6}\\right)\\right)»."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.4",
+      "volume": 1,
+      "pdfPage": {
+        "en": 145,
+        "ta": 159
+      },
+      "printedPage": {
+        "en": 137,
+        "ta": 151
+      },
+      "sourceText": {
+        "en": "Find the domain of «\\sin^{-1}(2 - 3x^2)»",
+        "ta": "«\\sin^{-1}(2 - 3x^2)»-ன் சார்பகத்தைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.5",
+      "volume": 1,
+      "pdfPage": {
+        "en": 149,
+        "ta": 164
+      },
+      "printedPage": {
+        "en": 141,
+        "ta": 156
+      },
+      "sourceText": {
+        "en": "Find the principal value of «\\cos^{-1}\\left(\\dfrac{\\sqrt{3}}{2}\\right)».",
+        "ta": "«\\cos^{-1}\\left(\\dfrac{\\sqrt{3}}{2}\\right)»-ன் முதன்மை மதிப்பைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.6",
+      "volume": 1,
+      "pdfPage": {
+        "en": 150,
+        "ta": 164
+      },
+      "printedPage": {
+        "en": 142,
+        "ta": 156
+      },
+      "sourceText": {
+        "en": "Find (i) «\\cos^{-1}\\left(-\\dfrac{1}{\\sqrt{2}}\\right)» (ii) «\\cos^{-1}\\left(\\cos\\left(-\\dfrac{\\pi}{3}\\right)\\right)» (iii) «\\cos^{-1}\\left(\\cos\\left(\\dfrac{7\\pi}{6}\\right)\\right)»",
+        "ta": "மதிப்பு காண்க (i) «\\cos^{-1}\\left(-\\dfrac{1}{\\sqrt{2}}\\right)» (ii) «\\cos^{-1}\\left(\\cos\\left(-\\dfrac{\\pi}{3}\\right)\\right)» (iii) «\\cos^{-1}\\left(\\cos\\left(\\dfrac{7\\pi}{6}\\right)\\right)»"
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.8",
+      "volume": 1,
+      "pdfPage": {
+        "en": 154,
+        "ta": 169
+      },
+      "printedPage": {
+        "en": 146,
+        "ta": 161
+      },
+      "sourceText": {
+        "en": "Find the principal value of «\\tan^{-1}(\\sqrt{3})».",
+        "ta": "முதன்மை மதிப்பு காண்க: «\\tan^{-1}(\\sqrt{3})»."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.9",
+      "volume": 1,
+      "pdfPage": {
+        "en": 154,
+        "ta": 169
+      },
+      "printedPage": {
+        "en": 146,
+        "ta": 161
+      },
+      "sourceText": {
+        "en": "Find (i) «\\tan^{-1}(-\\sqrt{3})» (ii) «\\tan^{-1}\\left(\\tan\\dfrac{3\\pi}{5}\\right)» (iii) «\\tan(\\tan^{-1}(2019))»",
+        "ta": "மதிப்பு காண்க (i) «\\tan^{-1}(-\\sqrt{3})» (ii) «\\tan^{-1}\\left(\\tan\\dfrac{3\\pi}{5}\\right)» (iii) «\\tan(\\tan^{-1}(2019))»"
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.10",
+      "volume": 1,
+      "pdfPage": {
+        "en": 155,
+        "ta": 170
+      },
+      "printedPage": {
+        "en": 147,
+        "ta": 162
+      },
+      "sourceText": {
+        "en": "Find the value of «\\tan^{-1}(-1) + \\cos^{-1}\\left(\\dfrac{1}{2}\\right) + \\sin^{-1}\\left(-\\dfrac{1}{2}\\right)».",
+        "ta": "மதிப்பு காண்க «\\tan^{-1}(-1) + \\cos^{-1}\\left(\\dfrac{1}{2}\\right) + \\sin^{-1}\\left(-\\dfrac{1}{2}\\right)»."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.11",
+      "volume": 1,
+      "pdfPage": {
+        "en": 155,
+        "ta": 170
+      },
+      "printedPage": {
+        "en": 147,
+        "ta": 162
+      },
+      "sourceText": {
+        "en": "Prove that «\\tan(\\sin^{-1} x) = \\dfrac{x}{\\sqrt{1 - x^2}}», «-1 < x < 1».",
+        "ta": "நிரூபி «\\tan(\\sin^{-1} x) = \\dfrac{x}{\\sqrt{1 - x^2}}», «-1 < x < 1»."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.12",
+      "volume": 1,
+      "pdfPage": {
+        "en": 161,
+        "ta": 177
+      },
+      "printedPage": {
+        "en": 153,
+        "ta": 169
+      },
+      "sourceText": {
+        "en": "Find the principal value of (i) «\\operatorname{cosec}^{-1}(-1)» (ii) «\\sec^{-1}(-2)».",
+        "ta": "முதன்மை மதிப்பு காண்க (i) «\\operatorname{cosec}^{-1}(-1)» (ii) «\\sec^{-1}(-2)»"
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.13",
+      "volume": 1,
+      "pdfPage": {
+        "en": 162,
+        "ta": 177
+      },
+      "printedPage": {
+        "en": 154,
+        "ta": 169
+      },
+      "sourceText": {
+        "en": "Find the value of «\\sec^{-1}\\left(-\\dfrac{2\\sqrt{3}}{3}\\right)».",
+        "ta": "«\\sec^{-1}\\left(-\\dfrac{2\\sqrt{3}}{3}\\right)» ன் மதிப்பு காண்க."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.14",
+      "volume": 1,
+      "pdfPage": {
+        "en": 162,
+        "ta": 178
+      },
+      "printedPage": {
+        "en": 154,
+        "ta": 170
+      },
+      "sourceText": {
+        "en": "If «\\cot^{-1}\\left(\\dfrac{1}{7}\\right) = \\theta», find the value of «\\cos\\theta».",
+        "ta": "«\\cot^{-1}\\left(\\dfrac{1}{7}\\right) = \\theta», எனில், «\\cos\\theta» மதிப்பு காண்க."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.15",
+      "volume": 1,
+      "pdfPage": {
+        "en": 162,
+        "ta": 178
+      },
+      "printedPage": {
+        "en": 154,
+        "ta": 170
+      },
+      "sourceText": {
+        "en": "Show that «\\cot^{-1}\\left(\\dfrac{1}{\\sqrt{x^2 - 1}}\\right) = \\sec^{-1} x», «|x| > 1».",
+        "ta": "«\\cot^{-1}\\left(\\dfrac{1}{\\sqrt{x^2 - 1}}\\right) = \\sec^{-1} x», «|x| > 1». எனக் காட்டுக."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.16",
+      "volume": 1,
+      "pdfPage": {
+        "en": 168,
+        "ta": 185
+      },
+      "printedPage": {
+        "en": 160,
+        "ta": 177
+      },
+      "sourceText": {
+        "en": "Prove that «\\dfrac{\\pi}{2} \\le \\sin^{-1} x + 2\\cos^{-1} x \\le \\dfrac{3\\pi}{2}».",
+        "ta": "«\\dfrac{\\pi}{2} \\le \\sin^{-1} x + 2\\cos^{-1} x \\le \\dfrac{3\\pi}{2}» என நிறுவுக."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.17",
+      "volume": 1,
+      "pdfPage": {
+        "en": 168,
+        "ta": 185
+      },
+      "printedPage": {
+        "en": 160,
+        "ta": 177
+      },
+      "sourceText": {
+        "en": "Simplify (i) «\\cos^{-1}\\left(\\cos\\left(\\dfrac{13\\pi}{3}\\right)\\right)» (ii) «\\tan^{-1}\\left(\\tan\\left(\\dfrac{3\\pi}{4}\\right)\\right)» (iii) «\\sec^{-1}\\left(\\sec\\left(\\dfrac{5\\pi}{3}\\right)\\right)» (iv) «\\sin^{-1}[\\sin 10]»",
+        "ta": "சுருக்குக (i) «\\cos^{-1}\\left(\\cos\\left(\\dfrac{13\\pi}{3}\\right)\\right)» (ii) «\\tan^{-1}\\left(\\tan\\left(\\dfrac{3\\pi}{4}\\right)\\right)» (iii) «\\sec^{-1}\\left(\\sec\\left(\\dfrac{5\\pi}{3}\\right)\\right)» (iv) «\\sin^{-1}[\\sin 10]»"
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.18",
+      "volume": 1,
+      "pdfPage": {
+        "en": 169,
+        "ta": 186
+      },
+      "printedPage": {
+        "en": 161,
+        "ta": 178
+      },
+      "sourceText": {
+        "en": "Find the value of (i) «\\sin\\left[\\dfrac{\\pi}{3} - \\sin^{-1}\\left(-\\dfrac{1}{2}\\right)\\right]» (ii) «\\cos\\left[\\dfrac{1}{2}\\cos^{-1}\\left(\\dfrac{1}{8}\\right)\\right]» (iii) «\\tan\\left[\\dfrac{1}{2}\\sin^{-1}\\left(\\dfrac{2a}{1+a^2}\\right) + \\dfrac{1}{2}\\cos^{-1}\\left(\\dfrac{1-a^2}{1+a^2}\\right)\\right]».",
+        "ta": "மதிப்பு காண்க (i) «\\sin\\left[\\dfrac{\\pi}{3} - \\sin^{-1}\\left(-\\dfrac{1}{2}\\right)\\right]» (ii) «\\cos\\left[\\dfrac{1}{2}\\cos^{-1}\\left(\\dfrac{1}{8}\\right)\\right]» (iii) «\\tan\\left[\\dfrac{1}{2}\\sin^{-1}\\left(\\dfrac{2a}{1+a^2}\\right) + \\dfrac{1}{2}\\cos^{-1}\\left(\\dfrac{1-a^2}{1+a^2}\\right)\\right]»."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.19",
+      "volume": 1,
+      "pdfPage": {
+        "en": 170,
+        "ta": 187
+      },
+      "printedPage": {
+        "en": 162,
+        "ta": 179
+      },
+      "sourceText": {
+        "en": "Prove that «\\tan(\\cos^{-1} x) = \\dfrac{\\sqrt{1 - x^2}}{x}» for «|x| < 1, x \\neq 0»",
+        "ta": "நிரூபிக்க «\\tan(\\cos^{-1} x) = \\dfrac{\\sqrt{1 - x^2}}{x}». இங்கு «|x| < 1, x \\neq 0»."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.20",
+      "volume": 1,
+      "pdfPage": {
+        "en": 170,
+        "ta": 187
+      },
+      "printedPage": {
+        "en": 162,
+        "ta": 179
+      },
+      "sourceText": {
+        "en": "Evaluate «\\sin\\left[\\sin^{-1}\\left(\\dfrac{3}{5}\\right) + \\sec^{-1}\\left(\\dfrac{5}{4}\\right)\\right]»",
+        "ta": "மதிப்பிடுக «\\sin\\left[\\sin^{-1}\\left(\\dfrac{3}{5}\\right) + \\sec^{-1}\\left(\\dfrac{5}{4}\\right)\\right]»"
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.21",
+      "volume": 1,
+      "pdfPage": {
+        "en": 171,
+        "ta": 187
+      },
+      "printedPage": {
+        "en": 163,
+        "ta": 179
+      },
+      "sourceText": {
+        "en": "Prove that (i) «\\tan^{-1}\\dfrac{1}{2} + \\tan^{-1}\\dfrac{1}{3} = \\dfrac{\\pi}{4}» (ii) «2\\tan^{-1}\\dfrac{1}{2} + \\tan^{-1}\\dfrac{1}{7} = \\tan^{-1}\\dfrac{31}{17}»",
+        "ta": "நிரூபிக்க (i) «\\tan^{-1}\\dfrac{1}{2} + \\tan^{-1}\\dfrac{1}{3} = \\dfrac{\\pi}{4}» (ii) «2\\tan^{-1}\\dfrac{1}{2} + \\tan^{-1}\\dfrac{1}{7} = \\tan^{-1}\\dfrac{31}{17}»"
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.22",
+      "volume": 1,
+      "pdfPage": {
+        "en": 171,
+        "ta": 188
+      },
+      "printedPage": {
+        "en": 163,
+        "ta": 180
+      },
+      "sourceText": {
+        "en": "If «\\cos^{-1} x + \\cos^{-1} y + \\cos^{-1} z = \\pi» and «0 < x, y, z < 1», show that «x^2 + y^2 + z^2 + 2xyz = 1»",
+        "ta": "«\\cos^{-1} x + \\cos^{-1} y + \\cos^{-1} z = \\pi» மற்றும் «0 < x, y, z < 1», எனில் «x^2 + y^2 + z^2 + 2xyz = 1» எனக் காண்பி."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.23",
+      "volume": 1,
+      "pdfPage": {
+        "en": 171,
+        "ta": 188
+      },
+      "printedPage": {
+        "en": 163,
+        "ta": 180
+      },
+      "sourceText": {
+        "en": "If «a_1, a_2, a_3, \\dots, a_n» is an arithmetic progression with common difference «d», prove that «\\tan\\left[\\tan^{-1}\\left(\\dfrac{d}{1+a_1 a_2}\\right) + \\tan^{-1}\\left(\\dfrac{d}{1+a_2 a_3}\\right) + \\dots + \\tan^{-1}\\left(\\dfrac{d}{1+a_n a_{n-1}}\\right)\\right] = \\dfrac{a_n - a_1}{1 + a_1 a_n}».",
+        "ta": "«d»-ஐ பொது வித்தியாசமாகக் கொண்டு «a_1, a_2, a_3, \\dots, a_n» ஒரு கூட்டுத் தொடர் எனில், «\\tan\\left[\\tan^{-1}\\left(\\dfrac{d}{1+a_1 a_2}\\right) + \\tan^{-1}\\left(\\dfrac{d}{1+a_2 a_3}\\right) + \\dots + \\tan^{-1}\\left(\\dfrac{d}{1+a_n a_{n-1}}\\right)\\right] = \\dfrac{a_n - a_1}{1 + a_1 a_n}» என நிறுவு."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.24",
+      "volume": 1,
+      "pdfPage": {
+        "en": 172,
+        "ta": 189
+      },
+      "printedPage": {
+        "en": 164,
+        "ta": 181
+      },
+      "sourceText": {
+        "en": "Solve «\\tan^{-1}\\left(\\dfrac{1-x}{1+x}\\right) = \\dfrac{1}{2}\\tan^{-1} x» for «x > 0».",
+        "ta": "தீர்க்க «\\tan^{-1}\\left(\\dfrac{1-x}{1+x}\\right) = \\dfrac{1}{2}\\tan^{-1} x», இங்கு «x > 0»."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.25",
+      "volume": 1,
+      "pdfPage": {
+        "en": 172,
+        "ta": 189
+      },
+      "printedPage": {
+        "en": 164,
+        "ta": 181
+      },
+      "sourceText": {
+        "en": "Solve «\\sin^{-1} x > \\cos^{-1} x»",
+        "ta": "தீர்க்க «\\sin^{-1} x > \\cos^{-1} x»"
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.26",
+      "volume": 1,
+      "pdfPage": {
+        "en": 172,
+        "ta": 189
+      },
+      "printedPage": {
+        "en": 164,
+        "ta": 181
+      },
+      "sourceText": {
+        "en": "Show that «\\cot(\\sin^{-1} x) = \\dfrac{\\sqrt{1 - x^2}}{x}», «-1 \\le x \\le 1» and «x \\neq 0».",
+        "ta": "«\\cot(\\sin^{-1} x) = \\dfrac{\\sqrt{1 - x^2}}{x}», «-1 \\le x \\le 1» மற்றும் «x \\neq 0» எனக் காண்பி."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.27",
+      "volume": 1,
+      "pdfPage": {
+        "en": 173,
+        "ta": 190
+      },
+      "printedPage": {
+        "en": 165,
+        "ta": 182
+      },
+      "sourceText": {
+        "en": "Solve «\\tan^{-1} 2x + \\tan^{-1} 3x = \\dfrac{\\pi}{4}», if «6x^2 < 1».",
+        "ta": "«6x^2 < 1» எனில், «\\tan^{-1} 2x + \\tan^{-1} 3x = \\dfrac{\\pi}{4}», ஐ தீர்க்க,"
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.28",
+      "volume": 1,
+      "pdfPage": {
+        "en": 173,
+        "ta": 190
+      },
+      "printedPage": {
+        "en": 165,
+        "ta": 182
+      },
+      "sourceText": {
+        "en": "Solve «\\tan^{-1}\\left(\\dfrac{x-1}{x-2}\\right) + \\tan^{-1}\\left(\\dfrac{x+1}{x+2}\\right) = \\dfrac{\\pi}{4}».",
+        "ta": "தீர்க்க «\\tan^{-1}\\left(\\dfrac{x-1}{x-2}\\right) + \\tan^{-1}\\left(\\dfrac{x+1}{x+2}\\right) = \\dfrac{\\pi}{4}»."
+      }
+    },
+    {
+      "id": "g12-ch4-example-4.29",
+      "volume": 1,
+      "pdfPage": {
+        "en": 173,
+        "ta": 190
+      },
+      "printedPage": {
+        "en": 165,
+        "ta": 182
+      },
+      "sourceText": {
+        "en": "Solve «\\cos\\left(\\sin^{-1}\\left(\\dfrac{x}{\\sqrt{1+x^2}}\\right)\\right) = \\sin\\left\\{\\cot^{-1}\\left(\\dfrac{3}{4}\\right)\\right\\}».",
+        "ta": "தீர்க்க «\\cos\\left(\\sin^{-1}\\left(\\dfrac{x}{\\sqrt{1+x^2}}\\right)\\right) = \\sin\\left\\{\\cot^{-1}\\left(\\dfrac{3}{4}\\right)\\right\\}»."
+      }
     }
   ]
 }
