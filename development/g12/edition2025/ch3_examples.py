@@ -66,8 +66,8 @@ def records():
                  r"x^2 + \frac{3}{4}x + \frac{169}{4} = 0 \implies 4x^2 + 3x + 169 = 0")
            ],
            [
-               b("Notice that «\\alpha^2+\\beta^2 < 0» here because the original equation has complex conjugate roots («\\Delta = 49 - 104 < 0»).",
-                 "மூலங்கள் கலப்பெண்களாக இருப்பதால் «\\alpha^2 + \\beta^2» குறை எண்ணாக உள்ளது.")
+               b("The sum of the squares equals «49/4-13=-3/4». A negative value is possible here because the roots are non-real: «49-104<0».",
+                 "மூலங்களின் வர்க்கங்களின் கூடுதல் «49/4-13=-3/4». இங்கு «49-104<0» என்பதால் மூலங்கள் மெய்யெண்கள் அல்ல. எனவே இக்கூடுதல் குறை எண்ணாக இருக்கலாம்.")
            ],
            b("The required quadratic equation is", "தேவையான இருபடிச் சமன்பாடு", r"4x^2 + 3x + 169 = 0")),
 
@@ -262,8 +262,8 @@ def records():
                b("Compute the discriminant «\\Delta = b^2 - 4ac».",
                  "தன்மைக்காட்டி «\\Delta = b^2 - 4ac» காண்க.",
                  r"\Delta = (-2p)^2 - 4(1)(p^2 - q^2 + 2qr - r^2) = 4p^2 - 4p^2 + 4(q^2 - 2qr + r^2) = 4(q-r)^2 = [2(q-r)]^2"),
-               b("Since «p, q, r» are rational, «\\sqrt{\\Delta} = \\pm 2(q-r)» is rational, so the roots «p \\pm (q-r)» are rational.",
-                 "«p, q, r» விகிதமுறு என்பதால் «\\Delta» ஒரு முழு வர்க்கமாகும்; எனவே மூலங்கள் விகிதமுறு எண்கள்.")
+               b("The principal square root is «\\sqrt{\\Delta}=2|q-r|». The two signs in the quadratic formula give the rational roots «p+(q-r)» and «p-(q-r)».",
+                 "முதன்மை வர்க்கமூலம் «\\sqrt{\\Delta}=2|q-r|». இருபடிச் சூத்திரத்தில் இரு குறிகளையும் பயன்படுத்தினால் «p+(q-r)», «p-(q-r)» என்ற விகிதமுறு மூலங்கள் கிடைக்கின்றன.")
            ],
            [
                b("In fact, the quadratic factors directly as «[x - (p+q-r)][x - (p-q+r)] = 0».",
@@ -377,8 +377,8 @@ def records():
                  r"\left(-\frac{p}{3}\right)^3 + p\left(-\frac{p}{3}\right)^2 + q\left(-\frac{p}{3}\right) + r = 0 \implies 9pq = 2p^3 + 27r")
            ],
            [
-               b("Substituting the middle root «\\alpha = -p/3» directly into the cubic avoids computing «d».",
-                 "நடு மூலம் «\\alpha = -p/3»-ஐ நேரடியாகப் பிரதியிடுவது «d»-ஐக் காணும் தேவையைத் தவிர்க்கிறது.")
+               b("Conversely, this condition makes «-p/3» a root. The remaining pair sums to «-2p/3», so they lie at equal offsets from the middle root. If a real progression is required, its difference must satisfy «d^2=p^2/3-q\\ge0».",
+                 "மறுதலையாக, இந்நிபந்தனையில் «-p/3» ஒரு மூலம். மீதி இரு மூலங்களின் கூடுதல் «-2p/3» என்பதால் அவை நடு மூலத்திலிருந்து சம இடைவெளியில் அமையும். மெய் கூட்டுத் தொடர்வரிசைக்கு «d^2=p^2/3-q\\ge0» தேவை.")
            ],
            b("The required condition is", "தேவையான நிபந்தனை", r"9pq = 2p^3 + 27r")),
 
@@ -397,8 +397,8 @@ def records():
                  r"\left(-\frac{c}{b}\right)^3 = -\frac{d}{a} \implies ac^3 = db^3")
            ],
            [
-               b("Since «a, b, c, d \\neq 0», neither «\\Sigma_1» nor «b» is zero, so dividing «\\Sigma_2» by «\\Sigma_1» is valid.",
-                 "«a, b, c, d \\neq 0» என்பதால் «\\Sigma_1 \\neq 0» மற்றும் «b \\neq 0».")
+               b("Conversely, set «t=-c/b». The condition gives «at^3=-d», and «bt+c=0», so «t» is a root. The other two have product «t^2», which makes «t» their geometric middle term. For real roots their sum «-b/a-t» must also have square at least «4t^2».",
+                 "மறுதலையாக «t=-c/b» என்க. நிபந்தனையால் «at^3=-d». மேலும் «bt+c=0» என்பதால் «t» ஒரு மூலம். மற்ற இரு மூலங்களின் பெருக்கற்பலன் «t^2» என்பதால் «t» அவற்றின் நடு வடிவியல் உறுப்பு. மெய் மூலங்களுக்கு அவற்றின் கூடுதல் «-b/a-t»-இன் வர்க்கம் குறைந்தது «4t^2» ஆக வேண்டும்.")
            ],
            b("The required condition is", "தேவையான நிபந்தனை", r"ac^3 = db^3")),
 

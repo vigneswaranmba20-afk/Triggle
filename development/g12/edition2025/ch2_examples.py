@@ -350,9 +350,9 @@ def records():
            [
                b("Compute «|6-8i| = \\sqrt{6^2 + (-8)^2} = 10».",
                  "«|6-8i| = \\sqrt{6^2 + (-8)^2} = 10» காண்க."),
-               b("Apply «\\sqrt{a+ib} = \\pm\\left(\\sqrt{\\dfrac{|z|+a}{2}} + i\\dfrac{b}{|b|}\\sqrt{\\dfrac{|z|-a}{2}}\\right)» with «a=6, b=-8» (so «b/|b| = -1»).",
-                 "வர்க்கமூலச் சூத்திரத்தில் «a=6, b=-8» பிரதியிடுக.",
-                 r"\sqrt{6-8i} = \pm\left(\sqrt{\frac{10+6}{2}} - i\sqrt{\frac{10-6}{2}}\right) = \pm(\sqrt{8} - i\sqrt{2}) = \pm(2\sqrt{2} - i\sqrt{2})")
+               b("Write a root as «u+iv». Its square gives «u^2-v^2=6» and «2uv=-8». Its modulus gives «u^2+v^2=10». Adding and subtracting the first and last equations fixes the sizes of u and v; their signs must be opposite.",
+                 "ஒரு வர்க்கமூலத்தை «u+iv» என்க. வர்க்கப்படுத்தினால் «u^2-v^2=6», «2uv=-8». கலப்பு எண்ணின் மட்டிலிருந்து «u^2+v^2=10». முதல் மற்றும் கடைசிச் சமன்பாடுகளைக் கூட்டியும் கழித்தும் u, v ஆகியவற்றின் அளவுகளைப் பெறலாம். அவற்றின் குறிகள் எதிரெதிராக இருக்க வேண்டும்.",
+                 "u^2=8,\\quad v^2=2,\\quad u+iv=\\pm(2\\sqrt{2}-i\\sqrt{2})")
            ],
            [
                b("Check: «(2\\sqrt{2} - i\\sqrt{2})^2 = 8 - 2 - 2(4)i = 6 - 8i».",
@@ -375,8 +375,8 @@ def records():
                  "«AB = BC» மற்றும் «AB^2 + BC^2 = CA^2» என்பதால் «\\triangle ABC» இருசமபக்கச் செங்கோண முக்கோணமாகும்.")
            ],
            [
-               b("Multiplying «z» by «i» rotates the vector by «90^\\circ» counterclockwise without changing its length, so «O, z, z+iz, iz» always form a square.",
-                 "இங்கு கலப்பெண்கள் குறிக்கும் மூன்று புள்ளிகளே முக்கோணத்தின் உச்சிகள். «z»-ஐ «i»-ஆல் பெருக்குவது «90^\\circ» சுழற்சியைத் தருவதால் «O, z, z+iz, iz» எப்போதும் ஒரு சதுரத்தை அமைக்கும்.")
+               b("Multiplying a nonzero «z» by «i» rotates it through «90^\\circ» and preserves its length. Thus «O,z,z+iz,iz» form a square, and the triangle is half of it.",
+                 "பூச்சியமற்ற «z»-ஐ «i»-ஆல் பெருக்கும்போது அதன் நீளம் மாறாமல் «90^\\circ» சுழல்கிறது. எனவே «O,z,z+iz,iz» ஒரு சதுரத்தை உருவாக்குகின்றன. முக்கோணம் அதன் ஒரு பாதி.")
            ],
            b("Shown: «AB^2 = BC^2 = 13» and «CA^2 = 26», forming an isosceles right triangle.",
              "நிறுவப்பட்டது: «AB^2 = BC^2 = 13», «CA^2 = 26»; எனவே இருசமபக்கச் செங்கோண முக்கோணம்."),
@@ -494,9 +494,9 @@ def records():
            [b("Find the principal argument «\\operatorname{Arg} z», when «z = \\dfrac{-2}{1 + i\\sqrt{3}}».",
               "«z = \\dfrac{-2}{1 + i\\sqrt{3}}» எனில் முதன்மை வீச்சு «\\operatorname{Arg} z»-ஐ காண்க.")],
            [
-               b("Use the argument quotient rule «\\arg(z_1/z_2) = \\arg z_1 - \\arg z_2».",
-                 "«\\arg(z_1/z_2) = \\arg z_1 - \\arg z_2» விதியைப் பயன்படுத்துக.",
-                 r"\arg z = \arg(-2) - \arg(1+i\sqrt{3}) = \pi - \frac{\pi}{3} = \frac{2\pi}{3}"),
+               b("Subtract the denominator’s argument from the numerator’s. Arguments are measured modulo «2\\pi», so choose the representative in «(-\\pi,\\pi]».",
+                 "தொகுதியின் வீச்சிலிருந்து பகுதியின் வீச்சைக் கழிக்க. வீச்சுக் கோணங்கள் «2\\pi»-ன் மடங்குகளால் வேறுபடலாம். «(-\\pi,\\pi]» இடைவெளியில் உள்ள மதிப்பைத் தேர்ந்தெடுக்க.",
+                 "\\arg z = \\arg(-2) - \\arg(1+i\\sqrt{3}) = \\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3}"),
                b("Since «\\frac{2\\pi}{3} \\in (-\\pi, \\pi]», it is the principal argument «\\operatorname{Arg} z».",
                  "«\\frac{2\\pi}{3} \\in (-\\pi, \\pi]» என்பதால் இதுவே முதன்மை வீச்சு ஆகும்.")
            ],
@@ -537,7 +537,7 @@ def records():
                  r"\frac{1}{2}\left(\cos\left(\frac{9\pi}{4} - \left(-\frac{3\pi}{2}\right)\right) + i\sin\left(\frac{9\pi}{4} - \left(-\frac{3\pi}{2}\right)\right)\right) = \frac{1}{2}\left(\cos\frac{15\pi}{4} + i\sin\frac{15\pi}{4}\right)"),
                b("Reduce «\\frac{15\\pi}{4} = 4\\pi - \\frac{\\pi}{4}» and convert to rectangular form.",
                  "«\\frac{15\\pi}{4} = 4\\pi - \\frac{\\pi}{4}» எனச் சுருக்கிச் செவ்வக வடிவிற்கு மாற்றுக.",
-                 r"= \frac{1}{2}\left(\cos\frac{\pi}{4} - i\sin\frac{\\pi}{4}\right) = \frac{1}{2}\left(\frac{1}{\sqrt{2}} - \frac{i}{\sqrt{2}}\right) = \frac{\sqrt{2}}{4} - i\frac{\sqrt{2}}{4}")
+                 r"= \frac{1}{2}\left(\cos\frac{\pi}{4} - i\sin\frac{\pi}{4}\right) = \frac{1}{2}\left(\frac{1}{\sqrt{2}} - \frac{i}{\sqrt{2}}\right) = \frac{\sqrt{2}}{4} - i\frac{\sqrt{2}}{4}")
            ],
            [
                b("Rationalising «\\frac{1}{2\\sqrt{2}} = \\frac{\\sqrt{2}}{4}» puts the answer in standard form.",
@@ -553,9 +553,9 @@ def records():
                b("Rationalize «\\dfrac{z-1}{z+1}» by multiplying by the conjugate «(x+1)-iy».",
                  "«\\dfrac{z-1}{z+1}»-ஐ «(x+1)-iy»-ஆல் பெருக்கிச் சுருக்குக.",
                  r"\frac{z-1}{z+1} = \frac{[(x-1)+iy][(x+1)-iy]}{(x+1)^2+y^2} = \frac{(x^2+y^2-1) + i(2y)}{(x+1)^2+y^2}"),
-               b("Since the argument is «\\frac{\\pi}{2}», the real part is 0 (and the imaginary part «2y > 0»).",
-                 "வீச்சு «\\frac{\\pi}{2}» என்பதால் மெய் பகுதி 0 ஆகும் («2y > 0»).",
-                 r"\tan^{-1}\left(\frac{2y}{x^2+y^2-1}\right) = \frac{\pi}{2} \implies x^2 + y^2 - 1 = 0 \implies x^2 + y^2 = 1")
+               b("An argument of «\\pi/2» puts the quotient on the positive imaginary axis. Its denominator is positive wherever the quotient is defined. Set the real numerator to zero and keep the positive imaginary numerator.",
+                 "«\\pi/2» என்ற வீச்சுடைய எண் மிகைக் கற்பனை அச்சில் அமையும். ஈவு வரையறுக்கப்படும் இடங்களில் பகுதி மிகையாகும். ஆகவே மெய்ப்பகுதியின் தொகுதி பூச்சியம்; கற்பனைப் பகுதியின் தொகுதி மிகை.",
+                 "x^2+y^2-1=0,\\quad 2y>0\\quad\\Longrightarrow\\quad x^2+y^2=1,\\ y>0")
            ],
            [
                b("Geometrically, «\\arg\\left(\\frac{z-1}{z+1}\\right) = \\frac{\\pi}{2}» means the angle subtended by the diameter «[-1, 1]» at «z» is «90^\\circ» (upper semicircle «x^2+y^2=1, y>0»).",
@@ -627,7 +627,7 @@ def records():
                  r"(1+i)^{18} = (\sqrt{2})^{18}\left(\cos\frac{18\pi}{4} + i\sin\frac{18\pi}{4}\right) = 2^9\left(\cos\frac{\pi}{2} + i\sin\frac{\pi}{2}\right) = 512i"),
                b("(ii) Write «-\\sqrt{3}+3i» (Quadrant II) in polar form with «r = 2\\sqrt{3}» and «\\theta = \\frac{2\\pi}{3}».",
                  "(ii) «-\\sqrt{3}+3i» (II காற்பகுதி) துருவ வடிவம் «r = 2\\sqrt{3}, \\theta = \\frac{2\\pi}{3}» எழுதி 31-ஆம் அடுக்கைக் காண்க.",
-                 r"(-\sqrt{3}+3i)^{31} = (2\sqrt{3})^{31}\left(\cos\frac{62\pi}{3} + i\sin\frac{62\pi}{3}\right) = (2\sqrt{3})^{31}\left(\cos\frac{2\pi}{3} + i\sin\frac{2\pi}{3}\right) = (2\sqrt{3})^{31}\left(-\frac{1}{2} + i\frac{\\sqrt{3}}{2}\right)")
+                 r"(-\sqrt{3}+3i)^{31} = (2\sqrt{3})^{31}\left(\cos\frac{62\pi}{3} + i\sin\frac{62\pi}{3}\right) = (2\sqrt{3})^{31}\left(\cos\frac{2\pi}{3} + i\sin\frac{2\pi}{3}\right) = (2\sqrt{3})^{31}\left(-\frac{1}{2} + i\frac{\sqrt{3}}{2}\right)")
            ],
            [
                b("In (ii), «\\frac{62\\pi}{3} = 20\\pi + \\frac{2\\pi}{3}», so reducing modulo «2\\pi» immediately gives «\\frac{2\\pi}{3}».",

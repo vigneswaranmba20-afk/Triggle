@@ -316,9 +316,9 @@ def records():
                b("(i) Check the single third-order minor «|A|» first, then a second-order minor.",
                  "(i) முதலில் மூன்றாம் வரிசைச் சிற்றணிக்கோவை «|A|»-ஐயும், பின்னர் இரண்டாம் வரிசைச் சிற்றணிக்கோவையையும் சோதிக்க.",
                  r"|A| = 3(6-6) - 2(6-6) + 5(3-3) = 0 \implies \rho(A) < 3; \quad \begin{vmatrix} 3 & 2 \\ 1 & 1 \end{vmatrix} = 1 \neq 0 \implies \rho(A) = 2"),
-               b("(ii) The matrix has order «3 \\times 4», so «\\rho(A) \\le 3». All four third-order minors vanish, while the leading «2 \\times 2» minor is non-zero.",
-                 "(ii) «3 \\times 4» அணி என்பதால் «\\rho(A) \\le 3». நான்கு மூன்றாம் வரிசைச் சிற்றணிக்கோவைகளும் 0 ஆகும்; ஆனால் ஒரு இரண்டாம் வரிசைச் சிற்றணிக்கோவை பூச்சியமற்றது.",
-                 r"\begin{vmatrix} 4 & 3 \\ -3 & -1 \end{vmatrix} = -4 + 9 = 5 \neq 0 \implies \rho(A) = 2")
+               b("(ii) The third row is «3R_1+2R_2», so the rank is at most 2. The following minor shows that two rows are independent.",
+                 "(ii) மூன்றாம் நிரை «3R_1+2R_2» என்பதால் அணித்தரம் 2-ஐ விட அதிகமாகாது. கீழே உள்ள சிற்றணிக்கோவை இரு நிரைகள் சார்பற்றவை எனக் காட்டுகிறது.",
+                 "\\begin{vmatrix} 4 & 3 \\\\ -3 & -1 \\end{vmatrix} = -4 + 9 = 5 \\neq 0 \\implies \\rho(A) = 2")
            ],
            [
                b("By the minor method, «\\rho(A) = r» if there is at least one non-zero minor of order «r» and every minor of order «r+1» vanishes.",

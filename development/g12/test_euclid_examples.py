@@ -1,6 +1,7 @@
 """Check the assembled reader against independently transcribed textbook regressions."""
 import argparse
 import json
+import re
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
@@ -19,6 +20,14 @@ def verify(bundle):
         assert item['pages'] == record['printedPage'], item['id']
         for lang in ('en', 'ta'):
             assert item['prompt'][0][lang] == record['sourceText'][lang], (item['id'], lang)
+
+    for qid in expected:
+        item = items[qid]
+        for block in item['prompt'] + item['quick'] + item['deep'] + [item['answer']]:
+            formulas = block['math'] + re.findall('«([^»]+)»', block['en'] + block['ta'])
+            for formula in formulas:
+                # A row break inside a fraction argument can print the command name as letters.
+                assert not re.search(r'\{\\\\(?:pi|sqrt|frac|dfrac|theta|lambda)\b', formula), (qid, formula)
 
     def example(key):
         return items[f'g12-ch{key.split(".")[0]}-example-{key}']
