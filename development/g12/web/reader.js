@@ -856,7 +856,9 @@ function fusionConcept(lesson){
     return details;
   };
   root.append(conceptHeading(chapter,id,title[lang],T('Textbook § ','பாடநூல் § ')+sections.join(', ')));
-  root.append(section('',paragraph(opening),...rules.map(rule=>math(rule))));
+  const brief=section('',paragraph(opening),...rules.map(rule=>math(rule)));
+  brief.classList.add('fusion-concept-brief');
+  root.append(brief);
   window.PrismLessons?.mount(root,lesson.route,lang,window.PrismFusionMedia?.[lesson.route] ?? []);
   const application=section(T('Try it','முயன்று பார்க்கவும்'),paragraph(example));
   if(figure){
