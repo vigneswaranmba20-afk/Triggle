@@ -38,6 +38,17 @@ def verify(bundle):
     assert sp.trigsimp(primitive.diff(t) - t / sp.cos(t)**2) == 0
     assert sp.simplify(primitive.subs(t, sp.pi/4) - primitive.subs(t, 0) - (sp.pi/4-sp.log(2)/2)) == 0
     assert example('9.12')['answer']['math'] == [r'\dfrac{\pi}{4}-\dfrac{1}{2}\log 2']
+    # Scaling x = a(1+sin(t)) preserves the absolute Jacobian from the root.
+    moment = sp.integrate((1+sp.sin(t))**2*sp.cos(t)**2, (t, -sp.pi/2, sp.pi/2))
+    assert moment == 5*sp.pi/8 and 'a^3|a|' in example('9.40')['answer']['math'][0]
+    radius, distance = sp.symbols('a d', positive=True)
+    segment = radius**2*sp.acos(distance/radius) - distance*sp.sqrt(radius**2-distance**2)
+    assert sp.simplify(segment.diff(distance) + 2*sp.sqrt(radius**2-distance**2)) == 0
+    assert segment.subs(distance, radius) == 0 and segment.subs(distance, 0) == radius**2*sp.pi/2
+    assert all('d=|h|' in example('9.57')['answer'][lang] for lang in ('en', 'ta'))
+    mu = 1/(x*sp.cos(x))
+    assert sp.trigsimp(mu.diff(x)/mu - (sp.tan(x) - 1/x)) == 0
+    assert r"\frac{\mu'}{\mu}" in example('10.23')['quick'][1]['math'][0]
     partial_fractions = 2/(3*(2*x+1)) - 1/(3*(x+2))
     assert sp.cancel(partial_fractions - 1/(2*x**2+5*x+2)) == 0
     assert example('9.16')['deep'][0]['math'] == [

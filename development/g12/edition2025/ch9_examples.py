@@ -52,7 +52,7 @@ def records():
         # 9.1
         ex(1,
            [b("Estimate the value of «\\int_0^{0.5} x^2\\,dx» using the Riemann sums corresponding to 5 subintervals of equal width and applying (i) left-end rule, (ii) right-end rule, (iii) the mid-point rule.",
-              "«5» சம அகலப் பிரிவுகளுக்குரிய ரீமான் கூட்டுத்தொகைகளைப் பயன்படுத்தி (i) இடது-முனை விதி, (ii) வலது-முனை விதி, (iii) நடு-புள்ளி விதி மூலம் «\\int_0^{0.5} x^2\\,dx»-இன் மதிப்பைத் தோராயமாகக் காண்க.")],
+              "5 சம அளவு பகுதி இடைவெளிகளாகப் பிரித்து மற்றும் (i) இடது-முனை விதி (ii) வலது-முனை விதி (iii) நடு-முனை விதி ஆகியவற்றை ரீமன் கூட்டலில் பயன்படுத்தி «\\int_0^{0.5} x^2\\,dx»-ன் மதிப்பைக் கணக்கிடுக.")],
            [
                b("Partition «[0, 0.5]» into «n = 5» subintervals of width «\\Delta x = \\frac{0.5 - 0}{5} = 0.1» at «x = 0, 0.1, 0.2, 0.3, 0.4, 0.5».",
                  "«[0, 0.5]»-ஐ «\\Delta x = 0.1» அகலமுள்ள 5 சமப் பகுதி இடைவெளிகளாகப் பிரிக்க: «0, 0.1, 0.2, 0.3, 0.4, 0.5».",
@@ -310,7 +310,7 @@ def records():
         # 9.17
         ex(17,
            [b("Prove that «\\int_0^{\\pi/4} \\dfrac{\\sin 2x}{\\sin^4 x + \\cos^4 x}\\,dx = \\dfrac{\\pi}{4}».",
-              "நிறுவுக: «\\int_0^{\\pi/4} \\dfrac{\\sin 2x}{\\sin^4 x + \\cos^4 x}\\,dx = \\dfrac{\\pi}{4}».")],
+              "«\\int_0^{\\pi/4} \\dfrac{\\sin 2x}{\\sin^4 x + \\cos^4 x}\\,dx = \\dfrac{\\pi}{4}» என நிறுவுக.")],
            [
                b("Rewrite «\\sin^4 x + \\cos^4 x = 1 - \\frac{1}{2}\\sin^2 2x = \\frac{1 + \\cos^2 2x}{2}».",
                  "«\\sin^4 x + \\cos^4 x = \\frac{1 + \\cos^2 2x}{2}» என எழுதுக.",
@@ -359,7 +359,7 @@ def records():
         # 9.20
         ex(20,
            [b("Show that «\\int_0^{\\pi} g(\\sin x)\\,dx = 2\\int_0^{\\pi/2} g(\\sin x)\\,dx», where «g(\\sin x)» is a function of «\\sin x».",
-              "«g(\\sin x)» என்பது «\\sin x»-இன் சார்பு எனில் «\\int_0^{\\pi} g(\\sin x)\\,dx = 2\\int_0^{\\pi/2} g(\\sin x)\\,dx» எனக் காட்டுக.")],
+              "«\\int_0^{\\pi} g(\\sin x)\\,dx = 2\\int_0^{\\pi/2} g(\\sin x)\\,dx» என நிறுவுக. இங்கு «g(\\sin x)» என்பது «\\sin x»-ஐ கொண்ட சார்பு.")],
            [
                b("Use the property «\\int_0^{2a} f(x)\\,dx = 2\\int_0^a f(x)\\,dx» when «f(2a - x) = f(x)», with «2a = \\pi» and «f(x) = g(\\sin x)».",
                  "«f(2a - x) = f(x)» எனில் «\\int_0^{2a} f(x)\\,dx = 2\\int_0^a f(x)\\,dx» என்ற பண்பில் «2a = \\pi», «f(x) = g(\\sin x)» எனக் கொள்க.",
@@ -390,7 +390,7 @@ def records():
         # 9.22
         ex(22,
            [b("Show that «\\int_0^{2\\pi} g(\\cos x)\\,dx = 2\\int_0^{\\pi} g(\\cos x)\\,dx», where «g(\\cos x)» is a function of «\\cos x».",
-              "«g(\\cos x)» என்பது «\\cos x»-இன் சார்பு எனில் «\\int_0^{2\\pi} g(\\cos x)\\,dx = 2\\int_0^{\\pi} g(\\cos x)\\,dx» எனக் காட்டுக.")],
+              "«\\int_0^{2\\pi} g(\\cos x)\\,dx = 2\\int_0^{\\pi} g(\\cos x)\\,dx» எனக் காட்டுக. இங்கு «g(\\cos x)» என்பது «\\cos x»-ல் அமைந்த சார்பு.")],
            [
                b("Apply «\\int_0^{2a} f(x)\\,dx = 2\\int_0^a f(x)\\,dx» when «f(2a - x) = f(x)», with «2a = 2\\pi» and «f(x) = g(\\cos x)».",
                  "«2a = 2\\pi» மற்றும் «f(x) = g(\\cos x)» எனக் கொண்டு «f(2\\pi - x) = f(x)»-ஐச் சரிபார்க்க.",
@@ -405,8 +405,8 @@ def records():
 
         # 9.23
         ex(23,
-           [b("If «f(x) = f(a + x)», then show that «\\int_0^{2a} f(x)\\,dx = 2\\int_0^a f(x)\\,dx».",
-              "«f(x) = f(a + x)» எனில் «\\int_0^{2a} f(x)\\,dx = 2\\int_0^a f(x)\\,dx» எனக் காட்டுக.")],
+           [b("If «f(x) = f(a + x)», then «\\int_0^{2a} f(x)\\,dx = 2\\int_0^a f(x)\\,dx».",
+              "«f(x) = f(a + x)» எனில் «\\int_0^{2a} f(x)\\,dx = 2\\int_0^a f(x)\\,dx».")],
            [
                b("Split «\\int_0^{2a} f(x)\\,dx = \\int_0^a f(x)\\,dx + \\int_a^{2a} f(x)\\,dx» and substitute «x = a + u» in the second integral.",
                  "தொகையீட்டை «[0, a]» மற்றும் «[a, 2a]» எனப் பிரித்து இரண்டாவது தொகையீட்டில் «x = a + u» எனப் பிரதியிடுக.",
@@ -467,7 +467,7 @@ def records():
         # 9.27
         ex(27,
            [b("Prove that «\\int_0^{\\pi/4} \\log(1 + \\tan x)\\,dx = \\dfrac{\\pi}{8}\\log 2».",
-              "நிறுவுக: «\\int_0^{\\pi/4} \\log(1 + \\tan x)\\,dx = \\dfrac{\\pi}{8}\\log 2».")],
+              "«\\int_0^{\\pi/4} \\log(1 + \\tan x)\\,dx = \\dfrac{\\pi}{8}\\log 2».")],
            [
                b("Apply «\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx» with «a = \\frac{\\pi}{4}».",
                  "«a = \\frac{\\pi}{4}» கொண்டு «\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx» பண்பைப் பயன்படுத்துக.",
@@ -482,7 +482,7 @@ def records():
         # 9.28
         ex(28,
            [b("Show that «\\int_0^1 \\left(\\tan^{-1} x + \\tan^{-1}(1 - x)\\right)dx = \\dfrac{\\pi}{2} - \\log_e 2».",
-              "நிறுவுக: «\\int_0^1 \\left(\\tan^{-1} x + \\tan^{-1}(1 - x)\\right)dx = \\dfrac{\\pi}{2} - \\log_e 2».")],
+              "«\\int_0^1 \\left(\\tan^{-1} x + \\tan^{-1}(1 - x)\\right)dx = \\dfrac{\\pi}{2} - \\log_e 2» எனக்காட்டுக.")],
            [
                b("Use «\\int_0^1 \\tan^{-1}(1 - x)\\,dx = \\int_0^1 \\tan^{-1} x\\,dx» so «I = 2\\int_0^1 \\tan^{-1} x\\,dx».",
                  "«\\int_0^1 \\tan^{-1}(1 - x)\\,dx = \\int_0^1 \\tan^{-1} x\\,dx» என்பதால் «I = 2\\int_0^1 \\tan^{-1} x\\,dx».",
@@ -511,11 +511,11 @@ def records():
 
         # 9.30
         ex(30,
-           [b("Evaluate: «\\int_{-\\pi}^{\\pi} \\dfrac{\\cos^2 x}{1 + a^x}\\,dx» («a > 0»).",
-              "மதிப்பிடுக: «\\int_{-\\pi}^{\\pi} \\dfrac{\\cos^2 x}{1 + a^x}\\,dx» («a > 0»).")],
+           [b("Evaluate «\\int_{-\\pi}^{\\pi} \\dfrac{\\cos^2 x}{1 + a^x}\\,dx».",
+              "மதிப்பிடுக: «\\int_{-\\pi}^{\\pi} \\dfrac{\\cos^2 x}{1 + a^x}\\,dx».")],
            [
-               b("Apply «x \\mapsto -x» («a + b = 0») and add to the original integral.",
-                 "«x \\mapsto -x» பண்பைப் பயன்படுத்தி மூலத் தொகையீட்டுடன் கூட்டுக.",
+               b("For a real exponential assume «a>0». Apply «x \\mapsto -x» («a + b = 0») and add to the original integral.",
+                 "மெய்யெண் அடுக்குச் சார்புக்கு «a>0» எனக் கொள்க. «x \\mapsto -x» பண்பைப் பயன்படுத்தி மூலத் தொகையீட்டுடன் கூட்டுக.",
                  r"\begin{aligned} I &= \int_{-\pi}^{\pi} \dfrac{\cos^2 x}{1 + a^{-x}}\,dx = \int_{-\pi}^{\pi} \dfrac{a^x \cos^2 x}{a^x + 1}\,dx \\ 2I &= \int_{-\pi}^{\pi} \cos^2 x\,dx = 2\int_0^{\pi} \cos^2 x\,dx = 2\int_0^{\pi} \dfrac{1 + \cos 2x}{2}\,dx = \pi \implies I = \dfrac{\pi}{2} \end{aligned}")
            ],
            [
@@ -527,7 +527,7 @@ def records():
         # 9.31
         ex(31,
            [b("Evaluate «\\int_0^{\\pi} x^2 \\cos nx\\,dx», where «n» is a positive integer.",
-              "«n» ஒரு மிகை முழு எண் எனில் «\\int_0^{\\pi} x^2 \\cos nx\\,dx»-ஐ மதிப்பிடுக.")],
+              "மதிப்பிடுக: «\\int_0^{\\pi} x^2 \\cos nx\\,dx», «n» என்பது ஓர் மிகை முழுக்கள் ஆகும்.")],
            [
                b("Apply Bernoulli’s formula with «u = x^2» and «v = \\cos nx».",
                  "«u = x^2», «v = \\cos nx» எனக் கொண்டு பெர்னோலி சூத்திரத்தைப் பயன்படுத்துக.",
@@ -650,7 +650,7 @@ def records():
         # 9.39
         ex(39,
            [b("Find the values of the following: (i) «\\int_0^{\\pi/2} \\sin^4 x\\cos^6 x\\,dx», (ii) «\\int_0^{\\pi/2} \\sin^5 x\\cos^4 x\\,dx».",
-              "பின்வருவனவற்றின் மதிப்புகளைக் காண்க: (i) «\\int_0^{\\pi/2} \\sin^4 x\\cos^6 x\\,dx», (ii) «\\int_0^{\\pi/2} \\sin^5 x\\cos^4 x\\,dx».")],
+              "பின்வருவனவற்றின் மதிப்பைக் காண்க: (i) «\\int_0^{\\pi/2} \\sin^4 x\\cos^6 x\\,dx» (ii) «\\int_0^{\\pi/2} \\sin^5 x\\cos^4 x\\,dx».")],
            [
                b("Apply Reduction Formula III for «\\int_0^{\\pi/2} \\sin^m x\\cos^n x\\,dx».",
                  "«\\int_0^{\\pi/2} \\sin^m x\\cos^n x\\,dx»-க்கான குறைப்புச் சூத்திரம் III-ஐப் பயன்படுத்துக.",
@@ -667,18 +667,19 @@ def records():
            [b("Evaluate: «\\int_0^{2a} x^2 \\sqrt{2ax - x^2}\\,dx».",
               "மதிப்பிடுக: «\\int_0^{2a} x^2 \\sqrt{2ax - x^2}\\,dx».")],
            [
-               b("Put «x = 2a\\cos^2\\theta» («dx = -4a\\cos\\theta\\sin\\theta\\,d\\theta»), so «\\theta» goes from «\\frac{\\pi}{2}» to «0».",
-                 "«x = 2a\\cos^2\\theta» எனப் பிரதியிட «\\theta» எல்லைகள் «\\frac{\\pi}{2}» முதல் «0».",
+               b("For «a>0», put «x = 2a\\cos^2\\theta» («dx = -4a\\cos\\theta\\sin\\theta\\,d\\theta»), so «\\theta» goes from «\\frac{\\pi}{2}» to «0».",
+                 "«a>0» எனக் கொள்க. «x = 2a\\cos^2\\theta» எனப் பிரதியிட «\\theta» எல்லைகள் «\\frac{\\pi}{2}» முதல் «0».",
                  r"I = \int_0^{\pi/2} (4a^2\cos^4\theta)(2a\cos\theta\sin\theta)(4a\cos\theta\sin\theta)\,d\theta = 32a^4 \int_0^{\pi/2}\cos^6\theta\sin^2\theta\,d\theta"),
                b("Apply Reduction Formula III.",
                  "குறைப்புச் சூத்திரம் III-ஐப் பயன்படுத்துக.",
                  r"I = 32a^4 \cdot \dfrac{1\cdot 5\cdot 3\cdot 1}{8\cdot 6\cdot 4\cdot 2}\cdot\dfrac{\pi}{2} = \dfrac{5\pi a^4}{8}")
            ],
            [
-               b("Assuming «a > 0» so «\\sqrt{4a^2\\cos^2\\theta\\sin^2\\theta} = 2a\\cos\\theta\\sin\\theta» on «[0, \\pi/2]».",
-                 "«a > 0» எனில் «[0, \\pi/2]»-இல் «\\sqrt{2ax - x^2} = 2a\\cos\\theta\\sin\\theta».")
+               b("For a negative parameter put «a=-b» and «x=-u». The square root is unchanged, but the reversed direction changes the sign. At «a=0» the interval has length zero.",
+                 "«a<0» எனில் «a=-b», «x=-u» எனப் பிரதியிடுக. வர்க்கமூலத்தின் மதிப்பு மாறாது. தொகையீட்டின் திசை மாறுவதால் குறி மாறும். «a=0» எனில் எல்லைகள் சமம்.",
+                 r"I(-b)=-\int_0^{2b}u^2\sqrt{2bu-u^2}\,du=-I(b)\quad(b>0)")
            ],
-           b("Value:", "மதிப்பு:", r"\dfrac{5\pi a^4}{8}")),
+           b("Value for real «a»:", "மெய்யெண் «a»-க்கான மதிப்பு:", r"\dfrac{5\pi}{8}\,a^3|a|")),
 
         # 9.41
         ex(41,
@@ -713,7 +714,7 @@ def records():
         # 9.43
         ex(43,
            [b("Prove that «\\int_0^{\\infty} e^{-x} x^n\\,dx = n!», where «n» is a positive integer.",
-              "«n» ஒரு மிகை முழு எண் எனில் «\\int_0^{\\infty} e^{-x} x^n\\,dx = n!» என நிறுவுக.")],
+              "«n» ஓர் மிகை முழுக்கள் எனில் «\\int_0^{\\infty} e^{-x} x^n\\,dx = n!» என நிறுவுக.")],
            [
                b("Integrate by parts with «u = x^n» and «dv = e^{-x}\\,dx» to obtain the recurrence «I_n = n I_{n-1}».",
                  "«u = x^n», «dv = e^{-x}\\,dx» எனப் பகுதித் தொகையிடல் செய்ய «I_n = n I_{n-1}» கிடைக்கும்.",
@@ -731,25 +732,26 @@ def records():
         # 9.44
         ex(44,
            [b("Evaluate: «\\int_0^{\\infty} e^{-ax} x^n\\,dx», where «a > 0».",
-              "«a > 0» எனில் «\\int_0^{\\infty} e^{-ax} x^n\\,dx»-ஐ மதிப்பிடுக.")],
+              "மதிப்பிடுக: «\\int_0^{\\infty} e^{-ax} x^n\\,dx», «a > 0».")],
            [
-               b("Substitute «t = ax» («dt = a\\,dx», «t: 0 \\to \\infty»).",
-                 "«t = ax» («dt = a\\,dx», «t: 0 \\to \\infty») எனப் பிரதியிடுக.",
+               b("For a nonnegative integer «n», substitute «t = ax» («dt = a\\,dx», «t: 0 \\to \\infty»).",
+                 "«n» குறையற்ற முழு எண் எனில் «t = ax» («dt = a\\,dx», «t: 0 \\to \\infty») எனப் பிரதியிடுக.",
                  r"\int_0^{\infty} e^{-ax}x^n\,dx = \int_0^{\infty} e^{-t}\left(\dfrac{t}{a}\right)^n \dfrac{dt}{a} = \dfrac{1}{a^{n+1}}\int_0^{\infty} e^{-t}t^n\,dt = \dfrac{n!}{a^{n+1}}")
            ],
            [
-               b("Assuming «n» is a nonnegative integer (or «\\Gamma(n+1)/a^{n+1}» in general).",
-                 "«n» குறையற்ற முழு எண் எனின் மதிப்பு «\\frac{n!}{a^{n+1}}» ஆகும்.")
+               b("For real «n», the integral converges near zero exactly when «n>-1». The exponential ensures convergence at infinity. The substitution gives the gamma function.",
+                 "«n» மெய்யெண் எனில், சுழிக்கு அருகில் தொகையீடு ஒருங்க «n>-1» தேவை. முடிவிலியில் அடுக்குக்குறிச் சார்பு ஒருங்குதலை உறுதி செய்கிறது.",
+                 r"\int_0^\infty e^{-ax}x^n\,dx=\frac{\Gamma(n+1)}{a^{n+1}}\quad(n>-1)")
            ],
-           b("Value:", "மதிப்பு:", r"\dfrac{n!}{a^{n+1}}")),
+           b("For nonnegative integer «n»:", "குறையற்ற முழு எண் «n»-க்கு:", r"\dfrac{n!}{a^{n+1}}")),
 
         # 9.45
         ex(45,
            [b("Show that «\\Gamma(n) = 2\\int_0^{\\infty} e^{-x^2} x^{2n-1}\\,dx».",
-              "நிறுவுக: «\\Gamma(n) = 2\\int_0^{\\infty} e^{-x^2} x^{2n-1}\\,dx».")],
+              "«\\Gamma(n) = 2\\int_0^{\\infty} e^{-x^2} x^{2n-1}\\,dx» என நிறுவுக.")],
            [
-               b("Substitute «x = \\sqrt{u}» («dx = \\frac{1}{2\\sqrt{u}}\\,du», «u: 0 \\to \\infty»).",
-                 "«x = \\sqrt{u}» («dx = \\frac{1}{2\\sqrt{u}}\\,du», «u: 0 \\to \\infty») எனப் பிரதியிடுக.",
+               b("For «n>0», substitute «x = \\sqrt{u}» («dx = \\frac{1}{2\\sqrt{u}}\\,du», «u: 0 \\to \\infty»).",
+                 "«n>0» எனில் «x = \\sqrt{u}» («dx = \\frac{1}{2\\sqrt{u}}\\,du», «u: 0 \\to \\infty») எனப் பிரதியிடுக.",
                  r"2\int_0^{\infty} e^{-x^2}x^{2n-1}\,dx = 2\int_0^{\infty} e^{-u}(\sqrt{u})^{2n-1}\dfrac{du}{2\sqrt{u}} = \int_0^{\infty} e^{-u}u^{n-1}\,du = \Gamma(n)")
            ],
            [
@@ -762,7 +764,7 @@ def records():
         # 9.46
         ex(46,
            [b("Evaluate: «\\int_0^{\\infty} \\dfrac{x^n}{n^x}\\,dx», where «n» is a positive integer «\\ge 2».",
-              "«n \\ge 2» ஒரு மிகை முழு எண் எனில் «\\int_0^{\\infty} \\dfrac{x^n}{n^x}\\,dx»-ஐ மதிப்பிடுக.")],
+              "மதிப்பிடுக: «\\int_0^{\\infty} \\dfrac{x^n}{n^x}\\,dx», «n» என்பது மிகை முழு எண் «\\ge 2».")],
            [
                b("Write «n^{-x} = e^{-x\\log n}» and substitute «u = x\\log n» («dx = \\frac{du}{\\log n}»).",
                  "«n^{-x} = e^{-x\\log n}» என எழுதி «u = x\\log n» எனப் பிரதியிடுக.",
@@ -777,7 +779,7 @@ def records():
         # 9.47
         ex(47,
            [b("Find the area of the region bounded by the line «6x + 5y = 30», «x»-axis and the lines «x = -1» and «x = 3».",
-              "«6x + 5y = 30» என்ற கோடு, «x»-அச்சு மற்றும் «x = -1», «x = 3» ஆகிய கோடுகளால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
+              "«6x + 5y = 30», «x»-அச்சு, «x = -1» மற்றும் «x = 3» ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
            [
                b("On «[-1, 3]», «y = \\frac{30 - 6x}{5} \\ge 0» (since «x \\le 5»), so the region lies above the «x»-axis.",
                  "«[-1, 3]» இடைவெளியில் «y = \\frac{30 - 6x}{5} \\ge 0» என்பதால் அரங்கம் «x»-அச்சிற்கு மேலே உள்ளது.",
@@ -796,7 +798,7 @@ def records():
         # 9.48
         ex(48,
            [b("Find the area of the region bounded by the line «7x - 5y = 35», «x»-axis and the lines «x = -2» and «x = 3».",
-              "«7x - 5y = 35» என்ற கோடு, «x»-அச்சு மற்றும் «x = -2», «x = 3» ஆகிய கோடுகளால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
+              "«7x - 5y = 35», «x»-அச்சு மற்றும் கோடுகள் «x = -2» மற்றும் «x = 3» ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
            [
                b("On «[-2, 3]», «y = \\frac{7x - 35}{5} \\le 0», so the region lies below the «x»-axis and «A = \\int_{-2}^3 (-y)\\,dx».",
                  "«[-2, 3]»-இல் «y \\le 0» என்பதால் அரங்கம் «x»-அச்சிற்குக் கீழே உள்ளது; எனவே «A = \\int_{-2}^3 (-y)\\,dx».",
@@ -815,7 +817,7 @@ def records():
         # 9.49
         ex(49,
            [b("Find the area of the region bounded by the ellipse «\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1».",
-              "«\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1» என்ற நீள்வட்டத்தால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
+              "«\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1» என்ற நீள்வட்டத்தினால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
            [
                b("By symmetry about both axes, «A» is 4 times the first-quadrant area under «y = \\frac{b}{a}\\sqrt{a^2 - x^2}» on «[0, a]».",
                  "இரு அச்சுகளைப் பொறுத்தும் சமச்சீரானது என்பதால், முதல் காற்பகுதிப் பரப்பின் 4 மடங்கு மொத்தப் பரப்பாகும்.",
@@ -834,7 +836,7 @@ def records():
         # 9.50
         ex(50,
            [b("Find the area of the region bounded between the parabola «y^2 = 4ax» and its latus rectum.",
-              "«y^2 = 4ax» என்ற பரவளையத்திற்கும் அதன் செவ்வகலத்திற்கும் இடையே அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
+              "«y^2 = 4ax» என்ற பரவளையத்திற்கும் அதன் செவ்வகலத்திற்கும் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
            [
                b("The latus rectum «x = a» meets «y^2 = 4ax» at «(a, \\pm 2a)». By symmetry about the «x»-axis:",
                  "செவ்வகலம் «x = a» பரவளையத்தை «(a, \\pm 2a)»-இல் வெட்டுகிறது. «x»-அச்சைப் பொறுத்து சமச்சீரானது:",
@@ -852,7 +854,7 @@ def records():
         # 9.51
         ex(51,
            [b("Find the area of the region bounded by the «y»-axis and the parabola «x = 5 - 4y - y^2».",
-              "«y»-அச்சு மற்றும் «x = 5 - 4y - y^2» என்ற பரவளையத்தால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
+              "«x = 5 - 4y - y^2» என்ற பரவளையத்திற்கும் «y»-அச்சிற்கும் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
            [
                b("The parabola crosses the «y»-axis («x = 0») at «y^2 + 4y - 5 = 0 \\implies y = -5, 1» and lies in «x \\ge 0» between them.",
                  "பரவளையம் «y»-அச்சை «y = -5» மற்றும் «y = 1» ஆகிய புள்ளிகளில் வெட்டுகிறது.",
@@ -870,7 +872,7 @@ def records():
         # 9.52
         ex(52,
            [b("Find the area of the region bounded by «x»-axis, the sine curve «y = \\sin x», the lines «x = 0» and «x = 2\\pi».",
-              "«x»-அச்சு, சைன் வளைவரை «y = \\sin x», «x = 0» மற்றும் «x = 2\\pi» கோடுகளால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
+              "«y = \\sin x» என்ற வளைவரை, «x»-அச்சு, கோடுகள் «x = 0» மற்றும் «x = 2\\pi» ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
            [
                b("«\\sin x \\ge 0» on «[0, \\pi]» and «\\sin x \\le 0» on «[\\pi, 2\\pi]», so integrate «|\\sin x|».",
                  "«[0, \\pi]»-இல் «\\sin x \\ge 0» மற்றும் «[\\pi, 2\\pi]»-இல் «\\sin x \\le 0» என்பதால் «|\\sin x|»-ஐத் தொகையிடுக.",
@@ -906,7 +908,7 @@ def records():
         # 9.54
         ex(54,
            [b("Find the area of the region bounded between the parabolas «y^2 = 4x» and «x^2 = 4y».",
-              "«y^2 = 4x» மற்றும் «x^2 = 4y» ஆகிய பரவளையங்களுக்கு இடையே அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
+              "«y^2 = 4x» மற்றும் «x^2 = 4y» என்ற பரவளையங்களால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
            [
                b("Find intersections: «\\left(\\frac{x^2}{4}\\right)^2 = 4x \\implies x^4 = 64x \\implies x = 0, 4», giving «(0, 0)» and «(4, 4)».",
                  "வெட்டும் புள்ளிகள்: «(0, 0)» மற்றும் «(4, 4)».",
@@ -924,7 +926,7 @@ def records():
         # 9.55
         ex(55,
            [b("Find the area of the region bounded between the parabola «x^2 = y» and the curve «y = |x|».",
-              "«x^2 = y» என்ற பரவளையத்திற்கும் «y = |x|» என்ற வளைவரைக்கும் இடையே அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
+              "பரவளையம் «x^2 = y» மற்றும் வளைவரை «y = |x|» ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
            [
                b("The curves intersect at «(-1, 1)», «(0, 0)», and «(1, 1)». By symmetry about the «y»-axis, double the first-quadrant area.",
                  "வளைவரைகள் «(-1, 1), (0, 0), (1, 1)» ஆகிய புள்ளிகளில் வெட்டுகின்றன. «y»-அச்சுச் சமச்சீரால் முதல் காற்பகுதிப் பரப்பை இருமடங்காக்குக.",
@@ -942,7 +944,7 @@ def records():
         # 9.56
         ex(56,
            [b("Find the area of the region bounded by «y = \\cos x», «y = \\sin x», the lines «x = \\dfrac{\\pi}{4}» and «x = \\dfrac{5\\pi}{4}».",
-              "«y = \\cos x», «y = \\sin x», «x = \\dfrac{\\pi}{4}» மற்றும் «x = \\dfrac{5\\pi}{4}» ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
+              "«y = \\cos x» மற்றும் «y = \\sin x» என்ற வளைவரைகள் «x = \\dfrac{\\pi}{4}» மற்றும் «x = \\dfrac{5\\pi}{4}» என்ற கோடுகள் ஆகியவற்றுக்கு இடையே உள்ள அரங்கத்தின் பரப்பைக் காண்க.")],
            [
                b("On «[\\frac{\\pi}{4}, \\frac{5\\pi}{4}]», «\\sin x \\ge \\cos x».",
                  "«[\\frac{\\pi}{4}, \\frac{5\\pi}{4}]» இடைவெளியில் «\\sin x \\ge \\cos x» ஆகும்.",
@@ -959,18 +961,21 @@ def records():
 
         # 9.57
         ex(57,
-           [b("The region enclosed by the circle «x^2 + y^2 = a^2» is divided into two segments by the line «x = h» («0 < h < a»). Find the area of the smaller segment.",
-              "«x^2 + y^2 = a^2» என்ற வட்டத்தால் அடைபடும் அரங்கம் «x = h» («0 < h < a») என்ற கோட்டால் இரு துண்டுகளாகப் பிரிக்கப்படுகிறது எனில் சிறிய துண்டின் பரப்பைக் காண்க.")],
+           [b("The region enclosed by the circle «x^2 + y^2 = a^2» is divided into two segments by the line «x = h». Find the area of the smaller segment.",
+              "«x^2 + y^2 = a^2» என்ற வட்டத்தில் உள்ள அரங்கத்தின் பரப்பை «x = h» என்ற கோடு இரு பகுதிகளாக பிரிக்கின்றது எனில் சிறிய பகுதியின் பரப்பைக் காண்க.")],
            [
-               b("By symmetry about the «x»-axis, integrate «2\\sqrt{a^2 - x^2}» from «h» to «a».",
-                 "«x»-அச்சுச் சமச்சீரால் «h» முதல் «a» வரை «2\\sqrt{a^2 - x^2}»-ஐத் தொகையிடுக.",
-                 r"\begin{aligned} A &= 2\int_h^a \sqrt{a^2 - x^2}\,dx = \left[x\sqrt{a^2 - x^2} + a^2\sin^{-1}\dfrac{x}{a}\right]_h^a \\ &= \dfrac{\pi a^2}{2} - h\sqrt{a^2 - h^2} - a^2\sin^{-1}\dfrac{h}{a} = a^2\cos^{-1}\left(\dfrac{h}{a}\right) - h\sqrt{a^2 - h^2} \end{aligned}")
+               b("Let «d=|h|» be the distance of the chord from the centre. Reflect a chord on the left across the vertical axis. The smaller segment then runs from «x=d» to «x=a».",
+                 "நாணுக்கும் மையத்திற்கும் உள்ள தூரம் «d=|h|». நாண் இடப்புறம் இருந்தால் செங்குத்து அச்சில் எதிரொளிக்கவும். சிறிய பகுதி «x=d» முதல் «x=a» வரை அமையும்.",
+                 r"A=2\int_d^a\sqrt{a^2-x^2}\,dx"),
+               b("Evaluate the integral and use the complementary inverse-angle identity.",
+                 "தொகையீட்டைக் கணக்கிட்டு தலைகீழ் முக்கோணவியல் நிரப்புக் கோண முற்றொருமையைப் பயன்படுத்துக.",
+                 r"A=\left[x\sqrt{a^2-x^2}+a^2\sin^{-1}(x/a)\right]_d^a=a^2\cos^{-1}(d/a)-d\sqrt{a^2-d^2}")
            ],
            [
-               b("Geometrically, this equals sector area «a^2\\theta» minus triangle area «a^2\\sin\\theta\\cos\\theta» with «\\cos\\theta = \\frac{h}{a}».",
-                 "வடிவியலாக இது வட்டக்கோணப்பகுதிப் பரப்பு கழித்தல் முக்கோணப் பரப்பாகும்.")
+               b("A chord cuts two segments for «0\\le d<a». When «d=0» the two areas are equal. The formula gives the area of a semicircle.",
+                 "«0\\le d<a» எனில் நாண் வட்டத்தை இரு பகுதிகளாக்கும். «d=0» எனில் இரண்டும் சமம். சூத்திரம் அரைவட்டத்தின் பரப்பைத் தருகிறது.")
            ],
-           b("Area:", "பரப்பு:", r"a^2\cos^{-1}\left(\dfrac{h}{a}\right) - h\sqrt{a^2 - h^2}\text{ sq. units}"),
+           b("Area in square units, with «d=|h|»:", "«d=|h|» எனில் பரப்பு (சதுர அலகுகளில்):", r"a^2\cos^{-1}(d/a)-d\sqrt{a^2-d^2}"),
            figure=fig("ex9-57-segment.svg", "Smaller circular segment of x^2 + y^2 = a^2 to the right of x = h.",
                       "x^2 + y^2 = a^2 வட்டத்தில் x = h-க்கு வலப்புறமுள்ள சிறிய துண்டு.",
                       "Smaller circular segment cut by «x = h».", "«x = h» வெட்டும் சிறிய வட்டத் துண்டு.")),
@@ -978,7 +983,7 @@ def records():
         # 9.58
         ex(58,
            [b("Find the area of the region in the first quadrant bounded by the parabola «y^2 = 4x», the line «x + y = 3» and «y»-axis.",
-              "முதல் காற்பகுதியில் «y^2 = 4x» என்ற பரவளையம், «x + y = 3» என்ற கோடு மற்றும் «y»-அச்சு ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
+              "பரவளையம் «y^2 = 4x», கோடு «x + y = 3» மற்றும் «y»-அச்சு ஆகியவற்றால் முதல் கால் வட்டப் பகுதியில் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
            [
                b("Find the first-quadrant intersection of «y^2 = 4x» and «x + y = 3»: «(3 - y)^2 \\implies y^2 + 4y - 12 = 0 \\implies y = 2» (at «(1, 2)»).",
                  "முதல் காற்பகுதியில் வெட்டும் புள்ளி: «(1, 2)»; கோடு «y»-அச்சை «(0, 3)»-இல் வெட்டுகிறது.",
@@ -996,7 +1001,7 @@ def records():
         # 9.59
         ex(59,
            [b("Find, by integration, the area of the region bounded by the lines «5x - 2y = 15», «x + y + 4 = 0» and the «x»-axis.",
-              "தொகையிடல் மூலம் «5x - 2y = 15», «x + y + 4 = 0» என்ற கோடுகள் மற்றும் «x»-அச்சு ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
+              "கோடுகள் «5x - 2y = 15», «x + y + 4 = 0» மற்றும் «x»-அச்சு ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பை தொகையிடல் மூலம் காண்க.")],
            [
                b("Find vertices: «5x - 2y = 15» and «x + y + 4 = 0» meet at «(1, -5)»; their «x»-intercepts are «(3, 0)» and «(-4, 0)».",
                  "உச்சிகள்: «(1, -5)», «(3, 0)», «(-4, 0)».",
@@ -1014,7 +1019,7 @@ def records():
         # 9.60
         ex(60,
            [b("Using integration find the area of the region bounded by triangle «ABC», whose vertices «A», «B», and «C» are «(-1, 1)», «(3, 2)», and «(0, 5)» respectively.",
-              "தொகையிடலைப் பயன்படுத்தி «A(-1, 1)», «B(3, 2)», «C(0, 5)» ஆகியவற்றை உச்சிகளாகக் கொண்ட முக்கோணம் «ABC»-இன் பரப்பைக் காண்க.")],
+              "«(-1, 1)», «(3, 2)», «(0, 5)» என்பன «A», «B» மற்றும் «C»-யின் புள்ளிகள் எனில் முக்கோணம் «ABC»ஆல் அடைபடும் அரங்கத்தின் பரப்பைத் தொகையிடலைப் பயன்படுத்தி காண்க.")],
            [
                b("Find the equations of sides «AB», «BC», and «AC».",
                  "பக்கங்கள் «AB», «BC», «AC» ஆகியவற்றின் சமன்பாடுகளைக் காண்க.",
@@ -1035,7 +1040,7 @@ def records():
         # 9.61
         ex(61,
            [b("Using integration, find the area of the region which is bounded by «x»-axis, the tangent and normal to the circle «x^2 + y^2 = 4» drawn at «(1, \\sqrt{3})».",
-              "«x^2 + y^2 = 4» என்ற வட்டத்திற்கு «(1, \\sqrt{3})» என்ற புள்ளியில் வரையப்படும் தொடுகோடு, செங்கோடு மற்றும் «x»-அச்சு ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைத் தொகையிடல் மூலம் காண்க.")],
+              "«x^2 + y^2 = 4» என்ற வட்டத்தில் «(1, \\sqrt{3})» எனும் புள்ளியில் தொடுகோடு, செங்கோடு மற்றும் «x»-அச்சு ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பை தொகையிடலைப் பயன்படுத்தி காண்க.")],
            [
                b("Find tangent and normal at «(1, \\sqrt{3})»: tangent is «x + \\sqrt{3}y = 4» (meets «x»-axis at «(4, 0)») and normal is «y = \\sqrt{3}x» (passes through «(0, 0)»).",
                  "«(1, \\sqrt{3})»-இல் தொடுகோடு «x + \\sqrt{3}y = 4» («x»-அச்சு வெட்டு «(4, 0)») மற்றும் செங்கோடு «y = \\sqrt{3}x».",
@@ -1053,7 +1058,7 @@ def records():
         # 9.62
         ex(62,
            [b("Find the volume of a sphere of radius «a».",
-              "ஆரம் «a» கொண்ட கோளத்தின் கன அளவைக் காண்க.")],
+              "ஆரம் «a» உடைய கோளத்தின் கன அளவைக் காண்க.")],
            [
                b("Revolve the upper semicircle «y = \\sqrt{a^2 - x^2}», «-a \\le x \\le a», about the «x»-axis.",
                  "«-a \\le x \\le a» இடைவெளியில் «y = \\sqrt{a^2 - x^2}» என்ற மேல் அரைவட்டத்தை «x»-அச்சைப் பொறுத்துச் சுழற்றுக.",
@@ -1071,7 +1076,7 @@ def records():
         # 9.63
         ex(63,
            [b("Find the volume of a right-circular cone of base radius «r» and height «h».",
-              "அடி ஆரம் «r» மற்றும் உயரம் «h» கொண்ட நேர்வட்டக் கூம்பின் கன அளவைக் காண்க.")],
+              "ஆரம் «r» மற்றும் உயரம் «h» உடைய நேர்வட்டக் கூம்பின் கன அளவைக் காண்க.")],
            [
                b("Revolve the line «y = \\frac{r}{h}x» from «x = 0» to «x = h» about the «x»-axis.",
                  "«x = 0» முதல் «x = h» வரை «y = \\frac{r}{h}x» என்ற கோட்டை «x»-அச்சைப் பொறுத்துச் சுழற்றுக.",
@@ -1089,7 +1094,7 @@ def records():
         # 9.64
         ex(64,
            [b("Find the volume of the spherical cap of height «h» cut off from a sphere of radius «r».",
-              "ஆரம் «r» கொண்ட கோளத்திலிருந்து வெட்டப்பட்ட உயரம் «h» உடைய கோளத் தொப்பியின் கன அளவைக் காண்க.")],
+              "ஆரம் «r» மற்றும் உயரம் «h» உடைய கோள வடிவ தொப்பியின் கன அளவைக் காண்க.")],
            [
                b("Revolve «y = \\sqrt{r^2 - x^2}» from «x = r - h» to «x = r» about the «x»-axis.",
                  "«x = r - h» முதல் «x = r» வரை «y = \\sqrt{r^2 - x^2}»-ஐ «x»-அச்சைப் பொறுத்துச் சுழற்றுக.",
@@ -1107,7 +1112,7 @@ def records():
         # 9.65
         ex(65,
            [b("Find the volume of the solid formed by revolving the region bounded by the parabola «y = x^2», «x»-axis, ordinates «x = 0» and «x = 1» about the «x»-axis.",
-              "«y = x^2» என்ற பரவளையம், «x»-அச்சு, «x = 0» மற்றும் «x = 1» ஆகியவற்றால் அடைபடும் அரங்கத்தை «x»-அச்சைப் பொறுத்துச் சுழற்றுவதால் உருவாகும் திடப்பொருளின் கன அளவைக் காண்க.")],
+              "பரவளையம் «y = x^2», «x»-அச்சு, கோடுகள் «x = 0» மற்றும் «x = 1» ஆகியவற்றால் அடைபட்டுள்ள அரங்கத்தின் பரப்பை «x»-அச்சைப் பொருத்துச் சுழற்றினால் உருவாகும் திடப்பொருளின் கன அளவைக் காண்க.")],
            [
                b("Use the disk formula about the «x»-axis: «V = \\pi\\int_0^1 y^2\\,dx».",
                  "«x»-அச்சைப் பொறுத்த வட்டுச் சூத்திரம் «V = \\pi\\int_0^1 y^2\\,dx»-ஐப் பயன்படுத்துக.",
@@ -1125,7 +1130,7 @@ def records():
         # 9.66
         ex(66,
            [b("Find the volume of the solid formed by revolving the region bounded by the ellipse «\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1, a > b» about the major axis.",
-              "«\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1, a > b» என்ற நீள்வட்டத்தால் அடைபடும் அரங்கத்தை நெட்டச்சைப் பொறுத்துச் சுழற்றுவதால் உருவாகும் திடப்பொருளின் கன அளவைக் காண்க.")],
+              "«\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1, a > b» என்ற அடைபடும் அரங்கத்தின் பரப்பினை நெட்டச்சைப் பொருத்துச் சுழற்றினால் உருவாகும் திடப்பொருளின் கனஅளவைக் காண்க.")],
            [
                b("The major axis lies along the «x»-axis, with «y^2 = \\frac{b^2}{a^2}(a^2 - x^2)» on «[-a, a]».",
                  "நெட்டச்சு «x»-அச்சில் உள்ளது; «y^2 = \\frac{b^2}{a^2}(a^2 - x^2)».",
@@ -1143,7 +1148,7 @@ def records():
         # 9.67
         ex(67,
            [b("Find, by integration, the volume of the solid generated by revolving about «y»-axis the region bounded between the parabola «x = y^2 + 1», the «y»-axis, and the lines «y = 1» and «y = -1».",
-              "«x = y^2 + 1» என்ற பரவளையம், «y»-அச்சு மற்றும் «y = 1, y = -1» ஆகிய கோடுகளால் அடைபடும் அரங்கத்தை «y»-அச்சைப் பொறுத்துச் சுழற்றுவதால் உருவாகும் திடப்பொருளின் கன அளவைக் காண்க.")],
+              "பரவளையம் «x = y^2 + 1», «y»-அச்சு, மற்றும் கோடுகள் «y = 1» மற்றும் «y = -1» ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பை «y»-அச்சைப் பொருத்து சுழற்றுவதால் உருவாகும் திடப்பொருளின் கன அளவைத் தொகையிடலைப் பயன்படுத்தி காண்க.")],
            [
                b("Use the disk formula about the «y»-axis: «V = \\pi\\int_{-1}^1 x^2\\,dy».",
                  "«y»-அச்சைப் பொறுத்த சூத்திரம் «V = \\pi\\int_{-1}^1 x^2\\,dy»-ஐப் பயன்படுத்துக.",
@@ -1161,7 +1166,7 @@ def records():
         # 9.68
         ex(68,
            [b("Find, by integration, the volume of the solid generated by revolving about «y»-axis the region bounded between the curve «y = \\dfrac{3}{4}\\sqrt{x^2 - 16}», «x \\ge 4», the «y»-axis, and the lines «y = 1» and «y = 6».",
-              "«y = \\dfrac{3}{4}\\sqrt{x^2 - 16}» («x \\ge 4»), «y»-அச்சு மற்றும் «y = 1, y = 6» ஆகிய கோடுகளால் அடைபடும் அரங்கத்தை «y»-அச்சைப் பொறுத்துச் சுழற்றுவதால் உருவாகும் திடப்பொருளின் கன அளவைக் காண்க.")],
+              "வளைவரை «y = \\dfrac{3}{4}\\sqrt{x^2 - 16}», «x \\ge 4», «y»-அச்சு, மற்றும் கோடுகள் «y = 1» மற்றும் «y = 6» ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பை «y»-அச்சைப் பொருத்து சுழற்றுவதால் உருவாகும் திடப்பொருளின் கனஅளவை தொகையிடலைப் பயன்படுத்திக் காண்க.")],
            [
                b("Solve for «x^2»: «\\frac{x^2}{16} - \\frac{y^2}{9} = 1 \\implies x^2 = \\frac{16}{9}(9 + y^2)».",
                  "«x^2 = \\frac{16}{9}(9 + y^2)» என எழுதுக.",
@@ -1179,7 +1184,7 @@ def records():
         # 9.69
         ex(69,
            [b("Find, by integration, the volume of the solid generated by revolving about «y»-axis the region bounded by the curves «y = \\log x», «y = 0», «x = 0» and «y = 2».",
-              "«y = \\log x», «y = 0», «x = 0» மற்றும் «y = 2» ஆகியவற்றால் அடைபடும் அரங்கத்தை «y»-அச்சைப் பொறுத்துச் சுழற்றுவதால் உருவாகும் திடப்பொருளின் கன அளவைக் காண்க.")],
+              "வளைவரை «y = \\log x», «y = 0», «x = 0» மற்றும் «y = 2» ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பை «y»-அச்சைப் பொருத்து சுழற்றுவதால் உருவாகும் திடப்பொருளின் கனஅளவைத் தொகையிடலைப் பயன்படுத்திக் காண்க.")],
            [
                b("Express «x» in terms of «y»: «y = \\log x \\implies x = e^y», and revolve about the «y»-axis from «y = 0» to «y = 2».",
                  "«y = \\log x \\implies x = e^y» என எழுதி «y = 0» முதல் «y = 2» வரை «y»-அச்சைப் பொறுத்துச் சுழற்றுக.",

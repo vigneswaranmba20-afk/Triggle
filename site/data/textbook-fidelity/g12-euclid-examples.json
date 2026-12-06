@@ -1260,6 +1260,1158 @@
         "en": "Solve «\\cos\\left(\\sin^{-1}\\left(\\dfrac{x}{\\sqrt{1+x^2}}\\right)\\right) = \\sin\\left\\{\\cot^{-1}\\left(\\dfrac{3}{4}\\right)\\right\\}».",
         "ta": "தீர்க்க «\\cos\\left(\\sin^{-1}\\left(\\dfrac{x}{\\sqrt{1+x^2}}\\right)\\right) = \\sin\\left\\{\\cot^{-1}\\left(\\dfrac{3}{4}\\right)\\right\\}»."
       }
+    },
+    {
+      "id": "g12-ch10-example-10.1",
+      "volume": 2,
+      "pdfPage": {
+        "en": 151,
+        "ta": 159
+      },
+      "printedPage": {
+        "en": 147,
+        "ta": 155
+      },
+      "sourceText": {
+        "en": "Determine the order and degree (if exists) of the following differential equations: (i) «\\dfrac{dy}{dx} = x + y + 5», (ii) «\\left(\\dfrac{d^4 y}{dx^4}\\right)^3 + 4\\left(\\dfrac{dy}{dx}\\right)^7 + 6y = 5\\cos 3x», (iii) «\\dfrac{d^2 y}{dx^2} + 3\\left(\\dfrac{dy}{dx}\\right)^2 = x^2 \\log\\left(\\dfrac{d^2 y}{dx^2}\\right)», (iv) «3\\left(\\dfrac{d^2 y}{dx^2}\\right) = \\left[4 + \\left(\\dfrac{dy}{dx}\\right)^2\\right]^{\\frac{3}{2}}», (v) «dy + (xy - \\cos x)\\,dx = 0».",
+        "ta": "பின்வரும் வகைக்கெழுச் சமன்பாடுகளின் வரிசை மற்றும் படி (இருப்பின்) ஆகியவற்றைக் காண்க: (i) «\\dfrac{dy}{dx} = x + y + 5» (ii) «\\left(\\dfrac{d^4 y}{dx^4}\\right)^3 + 4\\left(\\dfrac{dy}{dx}\\right)^7 + 6y = 5\\cos 3x» (iii) «\\dfrac{d^2 y}{dx^2} + 3\\left(\\dfrac{dy}{dx}\\right)^2 = x^2 \\log\\left(\\dfrac{d^2 y}{dx^2}\\right)» (iv) «3\\left(\\dfrac{d^2 y}{dx^2}\\right) = \\left[4 + \\left(\\dfrac{dy}{dx}\\right)^2\\right]^{\\frac{3}{2}}» (v) «dy + (xy - \\cos x)\\,dx = 0»."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.2",
+      "volume": 2,
+      "pdfPage": {
+        "en": 156,
+        "ta": 164
+      },
+      "printedPage": {
+        "en": 152,
+        "ta": 160
+      },
+      "sourceText": {
+        "en": "Find the differential equation for the family of all straight lines passing through the origin.",
+        "ta": "ஆதி வழியாகச் செல்லும் நேர்க்கோடுகளின் தொகுதியின் வகைக்கெழுச் சமன்பாட்டைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.3",
+      "volume": 2,
+      "pdfPage": {
+        "en": 156,
+        "ta": 164
+      },
+      "printedPage": {
+        "en": 152,
+        "ta": 160
+      },
+      "sourceText": {
+        "en": "Form the differential equation by eliminating the arbitrary constants «A» and «B» from «y = A\\cos x + B\\sin x».",
+        "ta": "«y = A\\cos x + B\\sin x» எனும் சமன்பாட்டிலிருந்து «A», «B» எனும் மாறிலிகளை நீக்கி வகைக்கெழுச் சமன்பாட்டை உருவாக்குக."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.4",
+      "volume": 2,
+      "pdfPage": {
+        "en": 157,
+        "ta": 165
+      },
+      "printedPage": {
+        "en": 153,
+        "ta": 161
+      },
+      "sourceText": {
+        "en": "Find the differential equation of the family of circles passing through the points «(a, 0)» and «(-a, 0)».",
+        "ta": "«(a, 0)» மற்றும் «(-a, 0)» எனும் புள்ளிகள் வழியாகச் செல்லும் வட்டத் தொகுதியின் வகைக்கெழுச் சமன்பாட்டைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.5",
+      "volume": 2,
+      "pdfPage": {
+        "en": 157,
+        "ta": 165
+      },
+      "printedPage": {
+        "en": 153,
+        "ta": 161
+      },
+      "sourceText": {
+        "en": "Find the differential equation of the family of parabolas «y^2 = 4ax», where «a» is an arbitrary constant.",
+        "ta": "«y^2 = 4ax» எனும் பரவளையத் தொகுதியின் வகைக்கெழுச் சமன்பாட்டைக் காண்க. இங்கு «a» என்பது ஏதேனும் ஒரு மாறிலியாகும்."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.6",
+      "volume": 2,
+      "pdfPage": {
+        "en": 157,
+        "ta": 166
+      },
+      "printedPage": {
+        "en": 153,
+        "ta": 162
+      },
+      "sourceText": {
+        "en": "Find the differential equation of the family of all ellipses having foci on the «x»-axis and centre at the origin.",
+        "ta": "«x»-அச்சின் மீது குவியங்களையும் ஆதிப்புள்ளியில் மையத்தையும் கொண்ட நீள்வட்டக் குடும்பத்தின் வகைக்கெழுச் சமன்பாட்டைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.7",
+      "volume": 2,
+      "pdfPage": {
+        "en": 160,
+        "ta": 168
+      },
+      "printedPage": {
+        "en": 156,
+        "ta": 164
+      },
+      "sourceText": {
+        "en": "Show that «x^2 + y^2 = r^2», where «r» is a constant, is a solution of the differential equation «\\dfrac{dy}{dx} = -\\dfrac{x}{y}».",
+        "ta": "«\\dfrac{dy}{dx} = -\\dfrac{x}{y}» எனும் வகைக்கெழுச் சமன்பாட்டின் தீர்வு «x^2 + y^2 = r^2» என நிறுவுக. இங்கு «r» என்பது மாறிலியாகும்."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.8",
+      "volume": 2,
+      "pdfPage": {
+        "en": 160,
+        "ta": 168
+      },
+      "printedPage": {
+        "en": 156,
+        "ta": 164
+      },
+      "sourceText": {
+        "en": "Show that «y = mx + \\dfrac{7}{m}», «m \\neq 0», is a solution of the differential equation «xy^{\\prime} + \\dfrac{7}{y^{\\prime}} - y = 0».",
+        "ta": "«y = mx + \\dfrac{7}{m}», «m \\neq 0» என்பது «xy^{\\prime} + \\dfrac{7}{y^{\\prime}} - y = 0» எனும் வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக்காட்டுக."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.9",
+      "volume": 2,
+      "pdfPage": {
+        "en": 160,
+        "ta": 169
+      },
+      "printedPage": {
+        "en": 156,
+        "ta": 165
+      },
+      "sourceText": {
+        "en": "Show that «y = 2(x^2 - 1) + C e^{-x^2}» is a solution of the differential equation «\\dfrac{dy}{dx} + 2xy - 4x^3 = 0».",
+        "ta": "«y = 2(x^2 - 1) + C e^{-x^2}» என்பது «\\dfrac{dy}{dx} + 2xy - 4x^3 = 0» எனும் வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக்காட்டுக."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.10",
+      "volume": 2,
+      "pdfPage": {
+        "en": 161,
+        "ta": 169
+      },
+      "printedPage": {
+        "en": 157,
+        "ta": 165
+      },
+      "sourceText": {
+        "en": "Show that «y = a\\cos(\\log x) + b\\sin(\\log x)», «x > 0», is a solution of the differential equation «x^2 y^{\\prime\\prime} + xy^{\\prime} + y = 0».",
+        "ta": "«y = a\\cos(\\log x) + b\\sin(\\log x)», «x > 0» என்பது «x^2 y^{\\prime\\prime} + xy^{\\prime} + y = 0» எனும் வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக்காட்டுக."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.11",
+      "volume": 2,
+      "pdfPage": {
+        "en": 162,
+        "ta": 171
+      },
+      "printedPage": {
+        "en": 158,
+        "ta": 167
+      },
+      "sourceText": {
+        "en": "Solve «(1 + x^2)\\dfrac{dy}{dx} = 1 + y^2».",
+        "ta": "தீர்க்க «(1 + x^2)\\dfrac{dy}{dx} = 1 + y^2»."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.12",
+      "volume": 2,
+      "pdfPage": {
+        "en": 163,
+        "ta": 171
+      },
+      "printedPage": {
+        "en": 159,
+        "ta": 167
+      },
+      "sourceText": {
+        "en": "Find the particular solution of «(1 + x^3)\\,dy - x^2 y\\,dx = 0» satisfying the condition «y(1) = 2».",
+        "ta": "«y(1) = 2» எனும் நிபந்தனையை நிறைவு செய்யும் «(1 + x^3)\\,dy - x^2 y\\,dx = 0» எனும் வகைக்கெழுச் சமன்பாட்டின் குறிப்பிட்டத் தீர்வு காண்க."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.18",
+      "volume": 2,
+      "pdfPage": {
+        "en": 167,
+        "ta": 177
+      },
+      "printedPage": {
+        "en": 163,
+        "ta": 173
+      },
+      "sourceText": {
+        "en": "Solve «\\left(y + \\sqrt{x^2 + y^2}\\right)dx - x\\,dy = 0», «y(1) = 0».",
+        "ta": "தீர்க்க: «\\left(y + \\sqrt{x^2 + y^2}\\right)dx - x\\,dy = 0», «y(1) = 0»."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.27",
+      "volume": 2,
+      "pdfPage": {
+        "en": 174,
+        "ta": 184
+      },
+      "printedPage": {
+        "en": 170,
+        "ta": 180
+      },
+      "sourceText": {
+        "en": "The growth of a population is proportional to the number present. If the population of a colony doubles in 50 years, in how many years will the population become triple?",
+        "ta": "பொருளின் இருப்பின் பெருக்கமானது அதில் காணப்படும் பொருளின் இருப்பின் எண்ணிக்கையின் விகிதமாக அமைகின்றது. பொருளின் இருப்பு 50 ஆண்டுகளில் இரு மடங்காகிறது எனில், எத்தனை ஆண்டுகளில் பொருளின் இருப்பு மும்மடங்காகும்?"
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.28",
+      "volume": 2,
+      "pdfPage": {
+        "en": 175,
+        "ta": 185
+      },
+      "printedPage": {
+        "en": 171,
+        "ta": 181
+      },
+      "sourceText": {
+        "en": "A radioactive isotope has an initial mass «200\\text{ mg}», After two years it is decreased by «50\\text{ mg}». Find the expression for the amount of the isotope remaining at any time. What is its half-life? (half-life means the time taken for the radioactivity of a specified isotope to fall to half its original value).",
+        "ta": "ஆரம்பத்தில் ஒரு கதிரியக்க ஐசோடோப்பின் நிறை 200 மி.கி. ஆகும். 2 வருடங்களுக்குப் பின்னர் அதன் நிறை 50 மி.கி. குறைந்து உள்ளது. «t» நேரத்தில் மீதமுள்ள ஐசோடோப்பின் நிறைக்கான சமன்பாட்டைக் காண்க. அதன் அரை ஆயுட்காலம் எவ்வளவு? (ஒரு குறிப்பிட்ட கதிரியக்க ஐசோடோப்பின் ஆரம்ப அளவு பாதியாகக் குறைய ஆகும் கால அளவு அரை ஆயுட்காலம் எனப்படும்)."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.29",
+      "volume": 2,
+      "pdfPage": {
+        "en": 176,
+        "ta": 186
+      },
+      "printedPage": {
+        "en": 172,
+        "ta": 182
+      },
+      "sourceText": {
+        "en": "In a murder investigation, a corpse was found by a detective at exactly 8 p.m. Being alert, the detective also measured the body temperature and found it to be «70^\\circ\\text{F}». Two hours later, the detective measured the body temperature again and found it to be «60^\\circ\\text{F}». If the room temperature is «50^\\circ\\text{F}», and assuming that the body temperature of the person before death was «98.6^\\circ\\text{F}», at what time did the murder occur? «[\\log(2.43) = 0.88789;\\; \\log(0.5) = -0.69315]»",
+        "ta": "ஒரு துப்பறிவாளர் ஒரு கொலைக்கான புலன் விசாரணையின் போது, ஒருவரின் உயிரற்ற உடலை சரியாக பிற்பகல் 8 மணிக்கு காண்கிறார். முன்னெச்சரிக்கையாக துப்பறிவாளர் அவ்வுடலின் வெப்பநிலையை அளந்து «70^\\circ\\text{F}» எனக் குறித்துக் கொள்கிறார். 2 மணி நேரம் கழித்து அந்த உடலின் வெப்பநிலை «60^\\circ\\text{F}» ஆக இருப்பதைக் காண்கிறார். உடல் இருந்த அறையின் வெப்பநிலை «50^\\circ\\text{F}» ஆகும். மற்றும் இறப்பதற்கு முன்பு அந்நபரின் உடல் வெப்பநிலை «98.6^\\circ\\text{F}» எனில், அந்நபர் கொலை செய்யப்பட்ட நேரம் என்னவாக இருந்திருக்கும்? «[\\log(2.43) = 0.88789;\\; \\log(0.5) = -0.69315]»"
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.13",
+      "volume": 2,
+      "pdfPage": {
+        "en": 163,
+        "ta": 172
+      },
+      "printedPage": {
+        "en": 159,
+        "ta": 168
+      },
+      "sourceText": {
+        "en": "Solve «y^{\\prime} = \\sin^2(x - y + 1)».",
+        "ta": "தீர்க்க: «y^{\\prime} = \\sin^2(x - y + 1)»."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.14",
+      "volume": 2,
+      "pdfPage": {
+        "en": 164,
+        "ta": 172
+      },
+      "printedPage": {
+        "en": 160,
+        "ta": 168
+      },
+      "sourceText": {
+        "en": "Solve: «\\dfrac{dy}{dx} = \\sqrt{4x + 2y - 1}».",
+        "ta": "தீர்க்க: «\\dfrac{dy}{dx} = \\sqrt{4x + 2y - 1}»."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.15",
+      "volume": 2,
+      "pdfPage": {
+        "en": 164,
+        "ta": 173
+      },
+      "printedPage": {
+        "en": 160,
+        "ta": 169
+      },
+      "sourceText": {
+        "en": "Solve: «\\dfrac{dy}{dx} = \\dfrac{x - y + 5}{2(x - y) + 7}».",
+        "ta": "தீர்க்க: «\\dfrac{dy}{dx} = \\dfrac{x - y + 5}{2(x - y) + 7}»."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.16",
+      "volume": 2,
+      "pdfPage": {
+        "en": 165,
+        "ta": 174
+      },
+      "printedPage": {
+        "en": 161,
+        "ta": 170
+      },
+      "sourceText": {
+        "en": "Solve: «\\dfrac{dy}{dx} = (3x + y + 4)^2».",
+        "ta": "தீர்க்க: «\\dfrac{dy}{dx} = (3x + y + 4)^2»."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.17",
+      "volume": 2,
+      "pdfPage": {
+        "en": 167,
+        "ta": 176
+      },
+      "printedPage": {
+        "en": 163,
+        "ta": 172
+      },
+      "sourceText": {
+        "en": "Solve «(x^2 - 3y^2)\\,dx + 2xy\\,dy = 0».",
+        "ta": "தீர்க்க: «(x^2 - 3y^2)\\,dx + 2xy\\,dy = 0»."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.19",
+      "volume": 2,
+      "pdfPage": {
+        "en": 168,
+        "ta": 177
+      },
+      "printedPage": {
+        "en": 164,
+        "ta": 173
+      },
+      "sourceText": {
+        "en": "Solve «(2x + 3y)\\,dx + (y - x)\\,dy = 0».",
+        "ta": "தீர்வு காண்க: «(2x + 3y)\\,dx + (y - x)\\,dy = 0»."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.20",
+      "volume": 2,
+      "pdfPage": {
+        "en": 169,
+        "ta": 178
+      },
+      "printedPage": {
+        "en": 165,
+        "ta": 174
+      },
+      "sourceText": {
+        "en": "Solve «\\left(y^2 + x^2\\dfrac{dy}{dx}\\right) = xy\\dfrac{dy}{dx}».",
+        "ta": "தீர்வு காண்க: «\\left(y^2 + x^2\\dfrac{dy}{dx}\\right) = xy\\dfrac{dy}{dx}»."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.21",
+      "volume": 2,
+      "pdfPage": {
+        "en": 169,
+        "ta": 178
+      },
+      "printedPage": {
+        "en": 165,
+        "ta": 174
+      },
+      "sourceText": {
+        "en": "Solve «(1 + 2e^{x/y})\\,dx + 2e^{x/y}\\left(1 - \\dfrac{x}{y}\\right)dy = 0».",
+        "ta": "தீர்வு காண்க: «(1 + 2e^{x/y})\\,dx + 2e^{x/y}\\left(1 - \\dfrac{x}{y}\\right)dy = 0»."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.22",
+      "volume": 2,
+      "pdfPage": {
+        "en": 171,
+        "ta": 180
+      },
+      "printedPage": {
+        "en": 167,
+        "ta": 176
+      },
+      "sourceText": {
+        "en": "Solve «\\dfrac{dy}{dx} + 2y = e^{-x}».",
+        "ta": "தீர்வு காண்க: «\\dfrac{dy}{dx} + 2y = e^{-x}»."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.23",
+      "volume": 2,
+      "pdfPage": {
+        "en": 171,
+        "ta": 181
+      },
+      "printedPage": {
+        "en": 167,
+        "ta": 177
+      },
+      "sourceText": {
+        "en": "Solve «\\left[y(1 - x\\tan x) + x^2\\cos x\\right]dx - x\\,dy = 0».",
+        "ta": "தீர்வு காண்க: «\\left[y(1 - x\\tan x) + x^2\\cos x\\right]dx - x\\,dy = 0»."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.24",
+      "volume": 2,
+      "pdfPage": {
+        "en": 172,
+        "ta": 181
+      },
+      "printedPage": {
+        "en": 168,
+        "ta": 177
+      },
+      "sourceText": {
+        "en": "Solve: «\\dfrac{dy}{dx} + 2y\\cot x = 3x^2\\operatorname{cosec}^2 x».",
+        "ta": "தீர்வு காண்க: «\\dfrac{dy}{dx} + 2y\\cot x = 3x^2\\operatorname{cosec}^2 x»."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.25",
+      "volume": 2,
+      "pdfPage": {
+        "en": 172,
+        "ta": 182
+      },
+      "printedPage": {
+        "en": 168,
+        "ta": 178
+      },
+      "sourceText": {
+        "en": "Solve «(1 + x^3)\\dfrac{dy}{dx} + 6x^2 y = 1 + x^2».",
+        "ta": "தீர்வு காண்க: «(1 + x^3)\\dfrac{dy}{dx} + 6x^2 y = 1 + x^2»."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.26",
+      "volume": 2,
+      "pdfPage": {
+        "en": 173,
+        "ta": 182
+      },
+      "printedPage": {
+        "en": 169,
+        "ta": 178
+      },
+      "sourceText": {
+        "en": "Solve «y e^y\\,dx = (y^3 + 2x e^y)\\,dy».",
+        "ta": "தீர்வு காண்க: «y e^y\\,dx = (y^3 + 2x e^y)\\,dy»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.1",
+      "volume": 2,
+      "pdfPage": {
+        "en": 98,
+        "ta": 103
+      },
+      "printedPage": {
+        "en": 94,
+        "ta": 99
+      },
+      "sourceText": {
+        "en": "Estimate the value of «\\int_0^{0.5} x^2\\,dx» using the Riemann sums corresponding to 5 subintervals of equal width and applying (i) left-end rule, (ii) right-end rule, (iii) the mid-point rule.",
+        "ta": "5 சம அளவு பகுதி இடைவெளிகளாகப் பிரித்து மற்றும் (i) இடது-முனை விதி (ii) வலது-முனை விதி (iii) நடு-முனை விதி ஆகியவற்றை ரீமன் கூட்டலில் பயன்படுத்தி «\\int_0^{0.5} x^2\\,dx»-ன் மதிப்பைக் கணக்கிடுக."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.17",
+      "volume": 2,
+      "pdfPage": {
+        "en": 107,
+        "ta": 112
+      },
+      "printedPage": {
+        "en": 103,
+        "ta": 108
+      },
+      "sourceText": {
+        "en": "Prove that «\\int_0^{\\pi/4} \\dfrac{\\sin 2x}{\\sin^4 x + \\cos^4 x}\\,dx = \\dfrac{\\pi}{4}».",
+        "ta": "«\\int_0^{\\pi/4} \\dfrac{\\sin 2x}{\\sin^4 x + \\cos^4 x}\\,dx = \\dfrac{\\pi}{4}» என நிறுவுக."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.20",
+      "volume": 2,
+      "pdfPage": {
+        "en": 111,
+        "ta": 116
+      },
+      "printedPage": {
+        "en": 107,
+        "ta": 112
+      },
+      "sourceText": {
+        "en": "Show that «\\int_0^{\\pi} g(\\sin x)\\,dx = 2\\int_0^{\\pi/2} g(\\sin x)\\,dx», where «g(\\sin x)» is a function of «\\sin x».",
+        "ta": "«\\int_0^{\\pi} g(\\sin x)\\,dx = 2\\int_0^{\\pi/2} g(\\sin x)\\,dx» என நிறுவுக. இங்கு «g(\\sin x)» என்பது «\\sin x»-ஐ கொண்ட சார்பு."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.22",
+      "volume": 2,
+      "pdfPage": {
+        "en": 112,
+        "ta": 117
+      },
+      "printedPage": {
+        "en": 108,
+        "ta": 113
+      },
+      "sourceText": {
+        "en": "Show that «\\int_0^{2\\pi} g(\\cos x)\\,dx = 2\\int_0^{\\pi} g(\\cos x)\\,dx», where «g(\\cos x)» is a function of «\\cos x».",
+        "ta": "«\\int_0^{2\\pi} g(\\cos x)\\,dx = 2\\int_0^{\\pi} g(\\cos x)\\,dx» எனக் காட்டுக. இங்கு «g(\\cos x)» என்பது «\\cos x»-ல் அமைந்த சார்பு."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.23",
+      "volume": 2,
+      "pdfPage": {
+        "en": 113,
+        "ta": 118
+      },
+      "printedPage": {
+        "en": 109,
+        "ta": 114
+      },
+      "sourceText": {
+        "en": "If «f(x) = f(a + x)», then «\\int_0^{2a} f(x)\\,dx = 2\\int_0^a f(x)\\,dx».",
+        "ta": "«f(x) = f(a + x)» எனில் «\\int_0^{2a} f(x)\\,dx = 2\\int_0^a f(x)\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.27",
+      "volume": 2,
+      "pdfPage": {
+        "en": 114,
+        "ta": 119
+      },
+      "printedPage": {
+        "en": 110,
+        "ta": 115
+      },
+      "sourceText": {
+        "en": "Prove that «\\int_0^{\\pi/4} \\log(1 + \\tan x)\\,dx = \\dfrac{\\pi}{8}\\log 2».",
+        "ta": "«\\int_0^{\\pi/4} \\log(1 + \\tan x)\\,dx = \\dfrac{\\pi}{8}\\log 2»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.28",
+      "volume": 2,
+      "pdfPage": {
+        "en": 115,
+        "ta": 120
+      },
+      "printedPage": {
+        "en": 111,
+        "ta": 116
+      },
+      "sourceText": {
+        "en": "Show that «\\int_0^1 \\left(\\tan^{-1} x + \\tan^{-1}(1 - x)\\right)dx = \\dfrac{\\pi}{2} - \\log_e 2».",
+        "ta": "«\\int_0^1 \\left(\\tan^{-1} x + \\tan^{-1}(1 - x)\\right)dx = \\dfrac{\\pi}{2} - \\log_e 2» எனக்காட்டுக."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.31",
+      "volume": 2,
+      "pdfPage": {
+        "en": 118,
+        "ta": 123
+      },
+      "printedPage": {
+        "en": 114,
+        "ta": 119
+      },
+      "sourceText": {
+        "en": "Evaluate «\\int_0^{\\pi} x^2 \\cos nx\\,dx», where «n» is a positive integer.",
+        "ta": "மதிப்பிடுக: «\\int_0^{\\pi} x^2 \\cos nx\\,dx», «n» என்பது ஓர் மிகை முழுக்கள் ஆகும்."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.35",
+      "volume": 2,
+      "pdfPage": {
+        "en": 120,
+        "ta": 125
+      },
+      "printedPage": {
+        "en": 116,
+        "ta": 121
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_b^{\\infty} \\dfrac{1}{a^2 + x^2}\\,dx», «a > 0, b \\in \\mathbb{R}».",
+        "ta": "மதிப்பிடுக: «\\int_b^{\\infty} \\dfrac{1}{a^2 + x^2}\\,dx», «a > 0, b \\in \\mathbb{R}»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.39",
+      "volume": 2,
+      "pdfPage": {
+        "en": 122,
+        "ta": 127
+      },
+      "printedPage": {
+        "en": 118,
+        "ta": 123
+      },
+      "sourceText": {
+        "en": "Find the values of the following: (i) «\\int_0^{\\pi/2} \\sin^4 x\\cos^6 x\\,dx», (ii) «\\int_0^{\\pi/2} \\sin^5 x\\cos^4 x\\,dx».",
+        "ta": "பின்வருவனவற்றின் மதிப்பைக் காண்க: (i) «\\int_0^{\\pi/2} \\sin^4 x\\cos^6 x\\,dx» (ii) «\\int_0^{\\pi/2} \\sin^5 x\\cos^4 x\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.43",
+      "volume": 2,
+      "pdfPage": {
+        "en": 124,
+        "ta": 129
+      },
+      "printedPage": {
+        "en": 120,
+        "ta": 125
+      },
+      "sourceText": {
+        "en": "Prove that «\\int_0^{\\infty} e^{-x} x^n\\,dx = n!», where «n» is a positive integer.",
+        "ta": "«n» ஓர் மிகை முழுக்கள் எனில் «\\int_0^{\\infty} e^{-x} x^n\\,dx = n!» என நிறுவுக."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.44",
+      "volume": 2,
+      "pdfPage": {
+        "en": 125,
+        "ta": 130
+      },
+      "printedPage": {
+        "en": 121,
+        "ta": 126
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_0^{\\infty} e^{-ax} x^n\\,dx», where «a > 0».",
+        "ta": "மதிப்பிடுக: «\\int_0^{\\infty} e^{-ax} x^n\\,dx», «a > 0»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.45",
+      "volume": 2,
+      "pdfPage": {
+        "en": 125,
+        "ta": 130
+      },
+      "printedPage": {
+        "en": 121,
+        "ta": 126
+      },
+      "sourceText": {
+        "en": "Show that «\\Gamma(n) = 2\\int_0^{\\infty} e^{-x^2} x^{2n-1}\\,dx».",
+        "ta": "«\\Gamma(n) = 2\\int_0^{\\infty} e^{-x^2} x^{2n-1}\\,dx» என நிறுவுக."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.46",
+      "volume": 2,
+      "pdfPage": {
+        "en": 126,
+        "ta": 131
+      },
+      "printedPage": {
+        "en": 122,
+        "ta": 127
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_0^{\\infty} \\dfrac{x^n}{n^x}\\,dx», where «n» is a positive integer «\\ge 2».",
+        "ta": "மதிப்பிடுக: «\\int_0^{\\infty} \\dfrac{x^n}{n^x}\\,dx», «n» என்பது மிகை முழு எண் «\\ge 2»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.47",
+      "volume": 2,
+      "pdfPage": {
+        "en": 129,
+        "ta": 134
+      },
+      "printedPage": {
+        "en": 125,
+        "ta": 130
+      },
+      "sourceText": {
+        "en": "Find the area of the region bounded by the line «6x + 5y = 30», «x»-axis and the lines «x = -1» and «x = 3».",
+        "ta": "«6x + 5y = 30», «x»-அச்சு, «x = -1» மற்றும் «x = 3» ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.48",
+      "volume": 2,
+      "pdfPage": {
+        "en": 129,
+        "ta": 134
+      },
+      "printedPage": {
+        "en": 125,
+        "ta": 130
+      },
+      "sourceText": {
+        "en": "Find the area of the region bounded by the line «7x - 5y = 35», «x»-axis and the lines «x = -2» and «x = 3».",
+        "ta": "«7x - 5y = 35», «x»-அச்சு மற்றும் கோடுகள் «x = -2» மற்றும் «x = 3» ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.49",
+      "volume": 2,
+      "pdfPage": {
+        "en": 130,
+        "ta": 135
+      },
+      "printedPage": {
+        "en": 126,
+        "ta": 131
+      },
+      "sourceText": {
+        "en": "Find the area of the region bounded by the ellipse «\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1».",
+        "ta": "«\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1» என்ற நீள்வட்டத்தினால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.50",
+      "volume": 2,
+      "pdfPage": {
+        "en": 130,
+        "ta": 135
+      },
+      "printedPage": {
+        "en": 126,
+        "ta": 131
+      },
+      "sourceText": {
+        "en": "Find the area of the region bounded between the parabola «y^2 = 4ax» and its latus rectum.",
+        "ta": "«y^2 = 4ax» என்ற பரவளையத்திற்கும் அதன் செவ்வகலத்திற்கும் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.51",
+      "volume": 2,
+      "pdfPage": {
+        "en": 131,
+        "ta": 136
+      },
+      "printedPage": {
+        "en": 127,
+        "ta": 132
+      },
+      "sourceText": {
+        "en": "Find the area of the region bounded by the «y»-axis and the parabola «x = 5 - 4y - y^2».",
+        "ta": "«x = 5 - 4y - y^2» என்ற பரவளையத்திற்கும் «y»-அச்சிற்கும் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.52",
+      "volume": 2,
+      "pdfPage": {
+        "en": 131,
+        "ta": 137
+      },
+      "printedPage": {
+        "en": 127,
+        "ta": 133
+      },
+      "sourceText": {
+        "en": "Find the area of the region bounded by «x»-axis, the sine curve «y = \\sin x», the lines «x = 0» and «x = 2\\pi».",
+        "ta": "«y = \\sin x» என்ற வளைவரை, «x»-அச்சு, கோடுகள் «x = 0» மற்றும் «x = 2\\pi» ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.54",
+      "volume": 2,
+      "pdfPage": {
+        "en": 133,
+        "ta": 139
+      },
+      "printedPage": {
+        "en": 129,
+        "ta": 135
+      },
+      "sourceText": {
+        "en": "Find the area of the region bounded between the parabolas «y^2 = 4x» and «x^2 = 4y».",
+        "ta": "«y^2 = 4x» மற்றும் «x^2 = 4y» என்ற பரவளையங்களால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.55",
+      "volume": 2,
+      "pdfPage": {
+        "en": 134,
+        "ta": 139
+      },
+      "printedPage": {
+        "en": 130,
+        "ta": 135
+      },
+      "sourceText": {
+        "en": "Find the area of the region bounded between the parabola «x^2 = y» and the curve «y = |x|».",
+        "ta": "பரவளையம் «x^2 = y» மற்றும் வளைவரை «y = |x|» ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.56",
+      "volume": 2,
+      "pdfPage": {
+        "en": 134,
+        "ta": 140
+      },
+      "printedPage": {
+        "en": 130,
+        "ta": 136
+      },
+      "sourceText": {
+        "en": "Find the area of the region bounded by «y = \\cos x», «y = \\sin x», the lines «x = \\dfrac{\\pi}{4}» and «x = \\dfrac{5\\pi}{4}».",
+        "ta": "«y = \\cos x» மற்றும் «y = \\sin x» என்ற வளைவரைகள் «x = \\dfrac{\\pi}{4}» மற்றும் «x = \\dfrac{5\\pi}{4}» என்ற கோடுகள் ஆகியவற்றுக்கு இடையே உள்ள அரங்கத்தின் பரப்பைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.57",
+      "volume": 2,
+      "pdfPage": {
+        "en": 135,
+        "ta": 140
+      },
+      "printedPage": {
+        "en": 131,
+        "ta": 136
+      },
+      "sourceText": {
+        "en": "The region enclosed by the circle «x^2 + y^2 = a^2» is divided into two segments by the line «x = h». Find the area of the smaller segment.",
+        "ta": "«x^2 + y^2 = a^2» என்ற வட்டத்தில் உள்ள அரங்கத்தின் பரப்பை «x = h» என்ற கோடு இரு பகுதிகளாக பிரிக்கின்றது எனில் சிறிய பகுதியின் பரப்பைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.58",
+      "volume": 2,
+      "pdfPage": {
+        "en": 135,
+        "ta": 141
+      },
+      "printedPage": {
+        "en": 131,
+        "ta": 137
+      },
+      "sourceText": {
+        "en": "Find the area of the region in the first quadrant bounded by the parabola «y^2 = 4x», the line «x + y = 3» and «y»-axis.",
+        "ta": "பரவளையம் «y^2 = 4x», கோடு «x + y = 3» மற்றும் «y»-அச்சு ஆகியவற்றால் முதல் கால் வட்டப் பகுதியில் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.59",
+      "volume": 2,
+      "pdfPage": {
+        "en": 136,
+        "ta": 141
+      },
+      "printedPage": {
+        "en": 132,
+        "ta": 137
+      },
+      "sourceText": {
+        "en": "Find, by integration, the area of the region bounded by the lines «5x - 2y = 15», «x + y + 4 = 0» and the «x»-axis.",
+        "ta": "கோடுகள் «5x - 2y = 15», «x + y + 4 = 0» மற்றும் «x»-அச்சு ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பை தொகையிடல் மூலம் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.60",
+      "volume": 2,
+      "pdfPage": {
+        "en": 136,
+        "ta": 142
+      },
+      "printedPage": {
+        "en": 132,
+        "ta": 138
+      },
+      "sourceText": {
+        "en": "Using integration find the area of the region bounded by triangle «ABC», whose vertices «A», «B», and «C» are «(-1, 1)», «(3, 2)», and «(0, 5)» respectively.",
+        "ta": "«(-1, 1)», «(3, 2)», «(0, 5)» என்பன «A», «B» மற்றும் «C»-யின் புள்ளிகள் எனில் முக்கோணம் «ABC»ஆல் அடைபடும் அரங்கத்தின் பரப்பைத் தொகையிடலைப் பயன்படுத்தி காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.61",
+      "volume": 2,
+      "pdfPage": {
+        "en": 137,
+        "ta": 143
+      },
+      "printedPage": {
+        "en": 133,
+        "ta": 139
+      },
+      "sourceText": {
+        "en": "Using integration, find the area of the region which is bounded by «x»-axis, the tangent and normal to the circle «x^2 + y^2 = 4» drawn at «(1, \\sqrt{3})».",
+        "ta": "«x^2 + y^2 = 4» என்ற வட்டத்தில் «(1, \\sqrt{3})» எனும் புள்ளியில் தொடுகோடு, செங்கோடு மற்றும் «x»-அச்சு ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பை தொகையிடலைப் பயன்படுத்தி காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.62",
+      "volume": 2,
+      "pdfPage": {
+        "en": 140,
+        "ta": 147
+      },
+      "printedPage": {
+        "en": 136,
+        "ta": 143
+      },
+      "sourceText": {
+        "en": "Find the volume of a sphere of radius «a».",
+        "ta": "ஆரம் «a» உடைய கோளத்தின் கன அளவைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.63",
+      "volume": 2,
+      "pdfPage": {
+        "en": 140,
+        "ta": 147
+      },
+      "printedPage": {
+        "en": 136,
+        "ta": 143
+      },
+      "sourceText": {
+        "en": "Find the volume of a right-circular cone of base radius «r» and height «h».",
+        "ta": "ஆரம் «r» மற்றும் உயரம் «h» உடைய நேர்வட்டக் கூம்பின் கன அளவைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.64",
+      "volume": 2,
+      "pdfPage": {
+        "en": 141,
+        "ta": 147
+      },
+      "printedPage": {
+        "en": 137,
+        "ta": 143
+      },
+      "sourceText": {
+        "en": "Find the volume of the spherical cap of height «h» cut off from a sphere of radius «r».",
+        "ta": "ஆரம் «r» மற்றும் உயரம் «h» உடைய கோள வடிவ தொப்பியின் கன அளவைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.65",
+      "volume": 2,
+      "pdfPage": {
+        "en": 141,
+        "ta": 148
+      },
+      "printedPage": {
+        "en": 137,
+        "ta": 144
+      },
+      "sourceText": {
+        "en": "Find the volume of the solid formed by revolving the region bounded by the parabola «y = x^2», «x»-axis, ordinates «x = 0» and «x = 1» about the «x»-axis.",
+        "ta": "பரவளையம் «y = x^2», «x»-அச்சு, கோடுகள் «x = 0» மற்றும் «x = 1» ஆகியவற்றால் அடைபட்டுள்ள அரங்கத்தின் பரப்பை «x»-அச்சைப் பொருத்துச் சுழற்றினால் உருவாகும் திடப்பொருளின் கன அளவைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.66",
+      "volume": 2,
+      "pdfPage": {
+        "en": 141,
+        "ta": 148
+      },
+      "printedPage": {
+        "en": 137,
+        "ta": 144
+      },
+      "sourceText": {
+        "en": "Find the volume of the solid formed by revolving the region bounded by the ellipse «\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1, a > b» about the major axis.",
+        "ta": "«\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1, a > b» என்ற அடைபடும் அரங்கத்தின் பரப்பினை நெட்டச்சைப் பொருத்துச் சுழற்றினால் உருவாகும் திடப்பொருளின் கனஅளவைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.67",
+      "volume": 2,
+      "pdfPage": {
+        "en": 142,
+        "ta": 149
+      },
+      "printedPage": {
+        "en": 138,
+        "ta": 145
+      },
+      "sourceText": {
+        "en": "Find, by integration, the volume of the solid generated by revolving about «y»-axis the region bounded between the parabola «x = y^2 + 1», the «y»-axis, and the lines «y = 1» and «y = -1».",
+        "ta": "பரவளையம் «x = y^2 + 1», «y»-அச்சு, மற்றும் கோடுகள் «y = 1» மற்றும் «y = -1» ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பை «y»-அச்சைப் பொருத்து சுழற்றுவதால் உருவாகும் திடப்பொருளின் கன அளவைத் தொகையிடலைப் பயன்படுத்தி காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.68",
+      "volume": 2,
+      "pdfPage": {
+        "en": 142,
+        "ta": 149
+      },
+      "printedPage": {
+        "en": 138,
+        "ta": 145
+      },
+      "sourceText": {
+        "en": "Find, by integration, the volume of the solid generated by revolving about «y»-axis the region bounded between the curve «y = \\dfrac{3}{4}\\sqrt{x^2 - 16}», «x \\ge 4», the «y»-axis, and the lines «y = 1» and «y = 6».",
+        "ta": "வளைவரை «y = \\dfrac{3}{4}\\sqrt{x^2 - 16}», «x \\ge 4», «y»-அச்சு, மற்றும் கோடுகள் «y = 1» மற்றும் «y = 6» ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பை «y»-அச்சைப் பொருத்து சுழற்றுவதால் உருவாகும் திடப்பொருளின் கனஅளவை தொகையிடலைப் பயன்படுத்திக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.69",
+      "volume": 2,
+      "pdfPage": {
+        "en": 143,
+        "ta": 150
+      },
+      "printedPage": {
+        "en": 139,
+        "ta": 146
+      },
+      "sourceText": {
+        "en": "Find, by integration, the volume of the solid generated by revolving about «y»-axis the region bounded by the curves «y = \\log x», «y = 0», «x = 0» and «y = 2».",
+        "ta": "வளைவரை «y = \\log x», «y = 0», «x = 0» மற்றும் «y = 2» ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பை «y»-அச்சைப் பொருத்து சுழற்றுவதால் உருவாகும் திடப்பொருளின் கனஅளவைத் தொகையிடலைப் பயன்படுத்திக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.25",
+      "volume": 2,
+      "pdfPage": {
+        "en": 113,
+        "ta": 118
+      },
+      "printedPage": {
+        "en": 109,
+        "ta": 114
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_{-\\log 2}^{\\log 2} e^{-|x|}\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_{-\\log 2}^{\\log 2} e^{-|x|}\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.26",
+      "volume": 2,
+      "pdfPage": {
+        "en": 114,
+        "ta": 119
+      },
+      "printedPage": {
+        "en": 110,
+        "ta": 115
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_0^a \\dfrac{f(x)}{f(x) + f(a - x)}\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_0^a \\dfrac{f(x)}{f(x) + f(a - x)}\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.30",
+      "volume": 2,
+      "pdfPage": {
+        "en": 116,
+        "ta": 121
+      },
+      "printedPage": {
+        "en": 112,
+        "ta": 117
+      },
+      "sourceText": {
+        "en": "Evaluate «\\int_{-\\pi}^{\\pi} \\dfrac{\\cos^2 x}{1 + a^x}\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_{-\\pi}^{\\pi} \\dfrac{\\cos^2 x}{1 + a^x}\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.38",
+      "volume": 2,
+      "pdfPage": {
+        "en": 122,
+        "ta": 127
+      },
+      "printedPage": {
+        "en": 118,
+        "ta": 123
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_0^{\\pi/2} \\begin{vmatrix} \\cos^4 x & 7 \\\\ \\sin^5 x & 3 \\end{vmatrix} dx».",
+        "ta": "மதிப்பிடுக: «\\int_0^{\\pi/2} \\begin{vmatrix} \\cos^4 x & 7 \\\\ \\sin^5 x & 3 \\end{vmatrix} dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.40",
+      "volume": 2,
+      "pdfPage": {
+        "en": 123,
+        "ta": 128
+      },
+      "printedPage": {
+        "en": 119,
+        "ta": 124
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_0^{2a} x^2 \\sqrt{2ax - x^2}\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_0^{2a} x^2 \\sqrt{2ax - x^2}\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.41",
+      "volume": 2,
+      "pdfPage": {
+        "en": 123,
+        "ta": 128
+      },
+      "printedPage": {
+        "en": 119,
+        "ta": 124
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_0^1 x^5 (1 - x^2)^5\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_0^1 x^5 (1 - x^2)^5\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.42",
+      "volume": 2,
+      "pdfPage": {
+        "en": 124,
+        "ta": 129
+      },
+      "printedPage": {
+        "en": 120,
+        "ta": 125
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_0^1 x^3 (1 - x)^4\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_0^1 x^3 (1 - x)^4\\,dx»."
+      }
     }
   ]
 }

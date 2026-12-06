@@ -44,7 +44,7 @@ def records():
         # Example 10.1
         ex(1,
            [b("Determine the order and degree (if exists) of the following differential equations: (i) «\\dfrac{dy}{dx} = x + y + 5», (ii) «\\left(\\dfrac{d^4 y}{dx^4}\\right)^3 + 4\\left(\\dfrac{dy}{dx}\\right)^7 + 6y = 5\\cos 3x», (iii) «\\dfrac{d^2 y}{dx^2} + 3\\left(\\dfrac{dy}{dx}\\right)^2 = x^2 \\log\\left(\\dfrac{d^2 y}{dx^2}\\right)», (iv) «3\\left(\\dfrac{d^2 y}{dx^2}\\right) = \\left[4 + \\left(\\dfrac{dy}{dx}\\right)^2\\right]^{\\frac{3}{2}}», (v) «dy + (xy - \\cos x)\\,dx = 0».",
-              "பின்வரும் வகைக்கெழுச் சமன்பாடுகளின் வரிசை மற்றும் படி (இருப்பின்) ஆகியவற்றைத் தீர்மானிக்க: (i) «\\dfrac{dy}{dx} = x + y + 5», (ii) «\\left(\\dfrac{d^4 y}{dx^4}\\right)^3 + 4\\left(\\dfrac{dy}{dx}\\right)^7 + 6y = 5\\cos 3x», (iii) «\\dfrac{d^2 y}{dx^2} + 3\\left(\\dfrac{dy}{dx}\\right)^2 = x^2 \\log\\left(\\dfrac{d^2 y}{dx^2}\\right)», (iv) «3\\left(\\dfrac{d^2 y}{dx^2}\\right) = \\left[4 + \\left(\\dfrac{dy}{dx}\\right)^2\\right]^{\\frac{3}{2}}», (v) «dy + (xy - \\cos x)\\,dx = 0».")],
+              "பின்வரும் வகைக்கெழுச் சமன்பாடுகளின் வரிசை மற்றும் படி (இருப்பின்) ஆகியவற்றைக் காண்க: (i) «\\dfrac{dy}{dx} = x + y + 5» (ii) «\\left(\\dfrac{d^4 y}{dx^4}\\right)^3 + 4\\left(\\dfrac{dy}{dx}\\right)^7 + 6y = 5\\cos 3x» (iii) «\\dfrac{d^2 y}{dx^2} + 3\\left(\\dfrac{dy}{dx}\\right)^2 = x^2 \\log\\left(\\dfrac{d^2 y}{dx^2}\\right)» (iv) «3\\left(\\dfrac{d^2 y}{dx^2}\\right) = \\left[4 + \\left(\\dfrac{dy}{dx}\\right)^2\\right]^{\\frac{3}{2}}» (v) «dy + (xy - \\cos x)\\,dx = 0».")],
            [
                b("Identify the highest-order derivative in each equation; clear fractional powers on derivatives before reading the degree, and mark degree undefined when derivatives appear inside transcendental functions.",
                  "ஒவ்வொரு சமன்பாட்டிலும் உயர்ந்த வரிசை வகைக்கெழுவைக் கண்டறிக; பின்ன அடுக்குகளை நீக்கிய பின் படி காண்க, விஞ்சிய சார்புகளுக்குள் வகைக்கெழு வந்தால் படி வரையறுக்கப்படவில்லை.",
@@ -60,7 +60,7 @@ def records():
         # Example 10.2
         ex(2,
            [b("Find the differential equation for the family of all straight lines passing through the origin.",
-              "ஆதிப்புள்ளி வழியாகச் செல்லும் அனைத்து நேர்க்கோடுகளின் தொகுப்பின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.")],
+              "ஆதி வழியாகச் செல்லும் நேர்க்கோடுகளின் தொகுதியின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.")],
            [
                b("Write «y = mx» (where «m» is an arbitrary constant) and differentiate with respect to «x».",
                  "«y = mx» («m» ஒரு மாறிலி) என எழுதி «x»-ஐப் பொறுத்து வகையிடுக.",
@@ -83,7 +83,7 @@ def records():
         # Example 10.3
         ex(3,
            [b("Form the differential equation by eliminating the arbitrary constants «A» and «B» from «y = A\\cos x + B\\sin x».",
-              "«y = A\\cos x + B\\sin x»-லிருந்து «A» மற்றும் «B» ஆகிய மாறிலிகளை நீக்கி வகைக்கெழுச் சமன்பாட்டை உருவாக்குக.")],
+              "«y = A\\cos x + B\\sin x» எனும் சமன்பாட்டிலிருந்து «A», «B» எனும் மாறிலிகளை நீக்கி வகைக்கெழுச் சமன்பாட்டை உருவாக்குக.")],
            [
                b("Differentiate «y = A\\cos x + B\\sin x» twice with respect to «x».",
                  "«y = A\\cos x + B\\sin x»-ஐ «x»-ஐப் பொறுத்து இருமுறை வகையிடுக.",
@@ -98,7 +98,7 @@ def records():
         # Example 10.4
         ex(4,
            [b("Find the differential equation of the family of circles passing through the points «(a, 0)» and «(-a, 0)».",
-              "«(a, 0)» மற்றும் «(-a, 0)» என்ற புள்ளிகள் வழியாகச் செல்லும் வட்டங்களின் தொகுப்பிற்கான வகைக்கெழுச் சமன்பாட்டைக் காண்க.")],
+              "«(a, 0)» மற்றும் «(-a, 0)» எனும் புள்ளிகள் வழியாகச் செல்லும் வட்டத் தொகுதியின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.")],
            [
                b("Any circle through «(\\pm a, 0)» has centre «(0, b)» on the «y»-axis and radius «\\sqrt{a^2 + b^2}». Differentiate and eliminate «b».",
                  "«(\\pm a, 0)» வழிச் செல்லும் வட்டத்தின் மையம் «y»-அச்சில் «(0, b)» ஆகவும் ஆரம் «\\sqrt{a^2 + b^2}» ஆகவும் இருக்கும். வகையிட்டு «b»-ஐ நீக்குக.",
@@ -116,7 +116,7 @@ def records():
         # Example 10.5
         ex(5,
            [b("Find the differential equation of the family of parabolas «y^2 = 4ax», where «a» is an arbitrary constant.",
-              "«y^2 = 4ax» («a» ஒரு தன்னிச்சை மாறிலி) என்ற பரவளையங்களின் தொகுப்பிற்கான வகைக்கெழுச் சமன்பாட்டைக் காண்க.")],
+              "«y^2 = 4ax» எனும் பரவளையத் தொகுதியின் வகைக்கெழுச் சமன்பாட்டைக் காண்க. இங்கு «a» என்பது ஏதேனும் ஒரு மாறிலியாகும்.")],
            [
                b("Differentiate «y^2 = 4ax» with respect to «x» and eliminate «a».",
                  "«y^2 = 4ax»-ஐ «x»-ஐப் பொறுத்து வகையிட்டு «a»-ஐ நீக்குக.",
@@ -131,7 +131,7 @@ def records():
         # Example 10.6
         ex(6,
            [b("Find the differential equation of the family of all ellipses having foci on the «x»-axis and centre at the origin.",
-              "குவியங்கள் «x»-அச்சிலும் மையம் ஆதிப்புள்ளியிலும் கொண்ட அனைத்து நீள்வட்டங்களின் தொகுப்பிற்கான வகைக்கெழுச் சமன்பாட்டைக் காண்க.")],
+              "«x»-அச்சின் மீது குவியங்களையும் ஆதிப்புள்ளியில் மையத்தையும் கொண்ட நீள்வட்டக் குடும்பத்தின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.")],
            [
                b("Start from «\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1» («a > b») and differentiate twice.",
                  "«\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1» («a > b») சமன்பாட்டை இருமுறை வகையிடுக.",
@@ -149,7 +149,7 @@ def records():
         # Example 10.7
         ex(7,
            [b("Show that «x^2 + y^2 = r^2», where «r» is a constant, is a solution of the differential equation «\\dfrac{dy}{dx} = -\\dfrac{x}{y}».",
-              "«x^2 + y^2 = r^2» («r» ஒரு மாறிலி) என்பது «\\dfrac{dy}{dx} = -\\dfrac{x}{y}» என்ற வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக் காட்டுக.")],
+              "«\\dfrac{dy}{dx} = -\\dfrac{x}{y}» எனும் வகைக்கெழுச் சமன்பாட்டின் தீர்வு «x^2 + y^2 = r^2» என நிறுவுக. இங்கு «r» என்பது மாறிலியாகும்.")],
            [
                b("Differentiate «x^2 + y^2 = r^2» implicitly with respect to «x».",
                  "«x^2 + y^2 = r^2»-ஐ «x»-ஐப் பொறுத்து உட்படு வகையிடல் செய்க.",
@@ -165,7 +165,7 @@ def records():
         # Example 10.8
         ex(8,
            [b("Show that «y = mx + \\dfrac{7}{m}», «m \\neq 0», is a solution of the differential equation «xy^{\\prime} + \\dfrac{7}{y^{\\prime}} - y = 0».",
-              "«y = mx + \\dfrac{7}{m}», «m \\neq 0» என்பது «xy^{\\prime} + \\dfrac{7}{y^{\\prime}} - y = 0» என்ற வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக் காட்டுக.")],
+              "«y = mx + \\dfrac{7}{m}», «m \\neq 0» என்பது «xy^{\\prime} + \\dfrac{7}{y^{\\prime}} - y = 0» எனும் வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக்காட்டுக.")],
            [
                b("Differentiate «y = mx + \\dfrac{7}{m}» with respect to «x» to get «y^{\\prime} = m», then substitute «y» and «y^{\\prime}».",
                  "«y = mx + \\dfrac{7}{m}»-ஐ வகையிட்டு «y^{\\prime} = m» எனப் பெற்று, «y» மற்றும் «y^{\\prime}»-ஐப் பிரதியிடுக.",
@@ -181,7 +181,7 @@ def records():
         # Example 10.9
         ex(9,
            [b("Show that «y = 2(x^2 - 1) + C e^{-x^2}» is a solution of the differential equation «\\dfrac{dy}{dx} + 2xy - 4x^3 = 0».",
-              "«y = 2(x^2 - 1) + C e^{-x^2}» என்பது «\\dfrac{dy}{dx} + 2xy - 4x^3 = 0» என்ற வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக் காட்டுக.")],
+              "«y = 2(x^2 - 1) + C e^{-x^2}» என்பது «\\dfrac{dy}{dx} + 2xy - 4x^3 = 0» எனும் வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக்காட்டுக.")],
            [
                b("Differentiate «y» with respect to «x» and substitute «\\frac{dy}{dx}» and «y» into the left-hand side.",
                  "«y»-ஐ «x»-ஐப் பொறுத்து வகையிட்டு, «\\frac{dy}{dx}» மற்றும் «y»-ஐ இடப்பக்கத்தில் பிரதியிடுக.",
@@ -197,7 +197,7 @@ def records():
         # Example 10.10
         ex(10,
            [b("Show that «y = a\\cos(\\log x) + b\\sin(\\log x)», «x > 0», is a solution of the differential equation «x^2 y^{\\prime\\prime} + xy^{\\prime} + y = 0».",
-              "«y = a\\cos(\\log x) + b\\sin(\\log x)», «x > 0» என்பது «x^2 y^{\\prime\\prime} + xy^{\\prime} + y = 0» என்ற வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக் காட்டுக.")],
+              "«y = a\\cos(\\log x) + b\\sin(\\log x)», «x > 0» என்பது «x^2 y^{\\prime\\prime} + xy^{\\prime} + y = 0» எனும் வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக்காட்டுக.")],
            [
                b("Differentiate once and multiply by «x».",
                  "ஒருமுறை வகையிட்டு «x»-ஆல் பெருக்குக.",
@@ -216,7 +216,7 @@ def records():
         # Example 10.11
         ex(11,
            [b("Solve «(1 + x^2)\\dfrac{dy}{dx} = 1 + y^2».",
-              "தீர்க்க: «(1 + x^2)\\dfrac{dy}{dx} = 1 + y^2».")],
+              "தீர்க்க «(1 + x^2)\\dfrac{dy}{dx} = 1 + y^2».")],
            [
                b("Separate the variables and integrate both sides.",
                  "மாறிகளைப் பிரித்து இருபுறமும் தொகையிடுக.",
@@ -231,7 +231,7 @@ def records():
         # Example 10.12
         ex(12,
            [b("Find the particular solution of «(1 + x^3)\\,dy - x^2 y\\,dx = 0» satisfying the condition «y(1) = 2».",
-              "«y(1) = 2» என்ற நிபந்தனையை நிறைவு செய்யும் «(1 + x^3)\\,dy - x^2 y\\,dx = 0»-இன் சிறப்புத் தீர்வைக் காண்க.")],
+              "«y(1) = 2» எனும் நிபந்தனையை நிறைவு செய்யும் «(1 + x^3)\\,dy - x^2 y\\,dx = 0» எனும் வகைக்கெழுச் சமன்பாட்டின் குறிப்பிட்டத் தீர்வு காண்க.")],
            [
                b("Separate variables (for «y \\neq 0» and «x \\neq -1») and integrate.",
                  "மாறிகளைப் பிரித்துத் தொகையிடுக.",
@@ -363,7 +363,7 @@ def records():
         # Example 10.19
         ex(19,
            [b("Solve «(2x + 3y)\\,dx + (y - x)\\,dy = 0».",
-              "தீர்க்க: «(2x + 3y)\\,dx + (y - x)\\,dy = 0».")],
+              "தீர்வு காண்க: «(2x + 3y)\\,dx + (y - x)\\,dy = 0».")],
            [
                b("Write «\\dfrac{dy}{dx} = \\dfrac{2x + 3y}{x - y}» and substitute «y = vx».",
                  "«\\dfrac{dy}{dx} = \\dfrac{2x + 3y}{x - y}» என எழுதி «y = vx» பிரதியிடுக.",
@@ -384,7 +384,7 @@ def records():
         # Example 10.20
         ex(20,
            [b("Solve «\\left(y^2 + x^2\\dfrac{dy}{dx}\\right) = xy\\dfrac{dy}{dx}».",
-              "தீர்க்க: «y^2 + x^2\\dfrac{dy}{dx} = xy\\dfrac{dy}{dx}».")],
+              "தீர்வு காண்க: «\\left(y^2 + x^2\\dfrac{dy}{dx}\\right) = xy\\dfrac{dy}{dx}».")],
            [
                b("Rewrite as «\\dfrac{dy}{dx} = \\dfrac{y^2}{xy - x^2}» and substitute «y = vx».",
                  "«\\dfrac{dy}{dx} = \\dfrac{y^2}{xy - x^2}» என எழுதி «y = vx» பிரதியிடுக.",
@@ -402,25 +402,25 @@ def records():
         # Example 10.21
         ex(21,
            [b("Solve «(1 + 2e^{x/y})\\,dx + 2e^{x/y}\\left(1 - \\dfrac{x}{y}\\right)dy = 0».",
-              "தீர்க்க: «(1 + 2e^{x/y})\\,dx + 2e^{x/y}\\left(1 - \\dfrac{x}{y}\\right)dy = 0».")],
+              "தீர்வு காண்க: «(1 + 2e^{x/y})\\,dx + 2e^{x/y}\\left(1 - \\dfrac{x}{y}\\right)dy = 0».")],
            [
-               b("Since «x/y» appears, substitute «x = vy», so «\\dfrac{dx}{dy} = v + y\\dfrac{dv}{dy}».",
-                 "«x/y» உள்ளதால் «x = vy» எனப் பிரதியிட «\\dfrac{dx}{dy} = v + y\\dfrac{dv}{dy}».",
-                 r"\dfrac{dx}{dy} = \dfrac{2e^{x/y}(x/y - 1)}{1 + 2e^{x/y}} \implies y\dfrac{dv}{dy} = -\dfrac{v + 2e^v}{1 + 2e^v}"),
-               b("Separate variables, integrate, and replace «v = \\frac{x}{y}».",
-                 "மாறிகளைப் பிரித்துத் தொகையிட்டு «v = \\frac{x}{y}» எனப் பிரதியிடுக.",
-                 r"\dfrac{1 + 2e^v}{v + 2e^v}\,dv = -\dfrac{dy}{y} \implies \log\left|v + 2e^v\right| = -\log|y| + \log C \implies 2ye^{x/y} + x = k")
+               b("Since «y» is in the denominator, work where «y\\ne0». Use the product and chain rules to differentiate «2y e^{x/y}».",
+                 "பகுதியில் «y» இருப்பதால் «y\\ne0». பெருக்கல் விதியையும் சங்கிலி விதியையும் பயன்படுத்தி «2y e^{x/y}»-இன் வகையீட்டைக் காண்க.",
+                 r"d(2y e^{x/y})=2e^{x/y}\,dy+2ye^{x/y}\left(\frac{dx}{y}-\frac{x}{y^2}\,dy\right)"),
+               b("Collect the coefficients of «dx» and «dy». Adding «dx» gives exactly the left side of the question.",
+                 "«dx», «dy» ஆகியவற்றின் கெழுக்களைத் தொகுத்து «dx»-ஐக் கூட்டினால் வினாவின் இடப்பக்கம் கிடைக்கிறது.",
+                 r"d(x+2ye^{x/y})=(1+2e^{x/y})\,dx+2e^{x/y}(1-x/y)\,dy=0")
            ],
            [
-               b("Because «\\frac{d}{dv}(v + 2e^v) = 1 + 2e^v», the left-hand integral is immediately «\\log|v + 2e^v|».",
-                 "«\\frac{d}{dv}(v + 2e^v) = 1 + 2e^v» என்பதால் இடப்பக்கத் தொகையீடு உடனடியாக «\\log|v + 2e^v|» ஆகிறது.")
+               b("A quantity whose differential is zero stays constant along a solution curve. Its constant value may also be zero.",
+                 "தீர்வு வளைவில் ஒரு கோவையின் வகையீடு பூச்சியம் எனில் அதன் மதிப்பு மாறிலியாகும். அந்த மாறிலி பூச்சியமாகவும் இருக்கலாம்.")
            ],
            b("General solution:", "பொதுத் தீர்வு:", r"2ye^{x/y} + x = k")),
 
         # Example 10.22
         ex(22,
            [b("Solve «\\dfrac{dy}{dx} + 2y = e^{-x}».",
-              "தீர்க்க: «\\dfrac{dy}{dx} + 2y = e^{-x}».")],
+              "தீர்வு காண்க: «\\dfrac{dy}{dx} + 2y = e^{-x}».")],
            [
                b("This is linear in «y» with «P = 2» and «Q = e^{-x}». Find the integrating factor.",
                  "இது «y»-இல் நேரியல் சமன்பாடு; «P = 2», «Q = e^{-x}». தொகையீட்டுக் காரணி காண்க.",
@@ -438,14 +438,14 @@ def records():
         # Example 10.23
         ex(23,
            [b("Solve «\\left[y(1 - x\\tan x) + x^2\\cos x\\right]dx - x\\,dy = 0».",
-              "தீர்க்க: «\\left[y(1 - x\\tan x) + x^2\\cos x\\right]dx - x\\,dy = 0».")],
+              "தீர்வு காண்க: «\\left[y(1 - x\\tan x) + x^2\\cos x\\right]dx - x\\,dy = 0».")],
            [
                b("Divide by «x\\,dx» («x \\neq 0») to write in standard linear form «\\dfrac{dy}{dx} + Py = Q».",
                  "«x\\,dx»-ஆல் வகுத்து திட்ட நேரியல் வடிவம் «\\dfrac{dy}{dx} + Py = Q»-இல் எழுதுக.",
                  r"\dfrac{dy}{dx} + \left(\tan x - \dfrac{1}{x}\right)y = x\cos x"),
-               b("Compute the integrating factor and solve.",
-                 "தொகையீட்டுக் காரணியைக் கண்டு தீர்க்க.",
-                 r"\begin{aligned} \text{I.F.} &= e^{\int (\tan x - 1/x)\,dx} = e^{-\log\cos x - \log x} = \dfrac{1}{x\cos x} \\ \dfrac{y}{x\cos x} &= \int (x\cos x)\dfrac{1}{x\cos x}\,dx + C = x + C \implies y = x^2\cos x + Cx\cos x \end{aligned}")
+               b("Choose an integrating factor whose logarithmic derivative equals the coefficient of «y». Multiply the equation by it and integrate.",
+                 "«y»-இன் கெழுவே மடக்கை வகைக்கெழுவாக அமையும் ஒரு தொகையீட்டுக் காரணியைத் தேர்ந்து, அதனால் பெருக்கித் தொகையிடுக.",
+                 r"\begin{aligned} \mu &= \dfrac{1}{x\cos x},\qquad \frac{\mu'}{\mu}=\tan x-\frac1x \\ \dfrac{y}{x\cos x} &= \int (x\cos x)\dfrac{1}{x\cos x}\,dx + C = x + C \implies y = x^2\cos x + Cx\cos x \end{aligned}")
            ],
            [
                b("Valid on intervals where «x \\neq 0» and «\\cos x \\neq 0».",
@@ -456,7 +456,7 @@ def records():
         # Example 10.24
         ex(24,
            [b("Solve: «\\dfrac{dy}{dx} + 2y\\cot x = 3x^2\\operatorname{cosec}^2 x».",
-              "தீர்க்க: «\\dfrac{dy}{dx} + 2y\\cot x = 3x^2\\operatorname{cosec}^2 x».")],
+              "தீர்வு காண்க: «\\dfrac{dy}{dx} + 2y\\cot x = 3x^2\\operatorname{cosec}^2 x».")],
            [
                b("Identify «P = 2\\cot x», «Q = 3x^2\\operatorname{cosec}^2 x» and compute the integrating factor.",
                  "«P = 2\\cot x», «Q = 3x^2\\operatorname{cosec}^2 x» எனக் கொண்டு தொகையீட்டுக் காரணியைக் காண்க.",
@@ -474,7 +474,7 @@ def records():
         # Example 10.25
         ex(25,
            [b("Solve «(1 + x^3)\\dfrac{dy}{dx} + 6x^2 y = 1 + x^2».",
-              "தீர்க்க: «(1 + x^3)\\dfrac{dy}{dx} + 6x^2 y = 1 + x^2».")],
+              "தீர்வு காண்க: «(1 + x^3)\\dfrac{dy}{dx} + 6x^2 y = 1 + x^2».")],
            [
                b("Divide by «1 + x^3» («x \\neq -1») and compute the integrating factor.",
                  "«1 + x^3»-ஆல் வகுத்து தொகையீட்டுக் காரணியைக் காண்க.",
@@ -493,7 +493,7 @@ def records():
         # Example 10.26
         ex(26,
            [b("Solve «y e^y\\,dx = (y^3 + 2x e^y)\\,dy».",
-              "தீர்க்க: «y e^y\\,dx = (y^3 + 2x e^y)\\,dy».")],
+              "தீர்வு காண்க: «y e^y\\,dx = (y^3 + 2x e^y)\\,dy».")],
            [
                b("Rewrite as a linear differential equation in «x» with respect to «y» («y \\neq 0»): «\\dfrac{dx}{dy} - \\dfrac{2}{y}x = y^2 e^{-y}».",
                  "«y»-ஐப் பொறுத்து «x»-இல் நேரியல் சமன்பாடாக எழுதுக: «\\dfrac{dx}{dy} - \\dfrac{2}{y}x = y^2 e^{-y}».",
@@ -511,7 +511,7 @@ def records():
         # Example 10.27
         ex(27,
            [b("The growth of a population is proportional to the number present. If the population of a colony doubles in 50 years, in how many years will the population become triple?",
-              "ஒரு மக்கள்தொகையின் வளர்ச்சி அந்நேரத்தில் உள்ள மக்கள்தொகைக்கு நேர்விகிதத்தில் உள்ளது. அம்மக்கள்தொகை 50 ஆண்டுகளில் இருமடங்கானால், எத்தனை ஆண்டுகளில் மும்மடங்காகும்?")],
+              "பொருளின் இருப்பின் பெருக்கமானது அதில் காணப்படும் பொருளின் இருப்பின் எண்ணிக்கையின் விகிதமாக அமைகின்றது. பொருளின் இருப்பு 50 ஆண்டுகளில் இரு மடங்காகிறது எனில், எத்தனை ஆண்டுகளில் பொருளின் இருப்பு மும்மடங்காகும்?")],
            [
                b("Model «\\dfrac{dx}{dt} = kx» («k > 0») with «x(0) = x_0», giving «x(t) = x_0 e^{kt}».",
                  "«\\dfrac{dx}{dt} = kx» («k > 0») மற்றும் «x(0) = x_0» எனில் «x(t) = x_0 e^{kt}».",
@@ -528,8 +528,8 @@ def records():
 
         # Example 10.28
         ex(28,
-           [b("A radioactive isotope has an initial mass «200\\text{ mg}». After two years it is decreased by «50\\text{ mg}». Find the expression for the amount of the isotope remaining at any time. What is its half-life? (Half-life is the time taken for the radioactivity of a specified isotope to fall to half its original value.)",
-              "ஒரு கதிரியக்க ஐசோடோப்பின் ஆரம்ப நிறை «200\\text{ மி.கி}». 2 ஆண்டுகளுக்குப் பிறகு «50\\text{ மி.கி}» குறைந்துள்ளது. எந்தவொரு நேரத்திலும் எஞ்சியிருக்கும் ஐசோடோப்பின் அளவிற்கான சமன்பாட்டையும் அதன் அரை ஆயுட்காலத்தையும் காண்க. (ஒரு குறிப்பிட்ட கதிரியக்க ஐசோடோப்பின் ஆரம்ப அளவு பாதியாகக் குறைய ஆகும் கால அளவு அரை ஆயுட்காலம் எனப்படும்.)")],
+           [b("A radioactive isotope has an initial mass «200\\text{ mg}», After two years it is decreased by «50\\text{ mg}». Find the expression for the amount of the isotope remaining at any time. What is its half-life? (half-life means the time taken for the radioactivity of a specified isotope to fall to half its original value).",
+              "ஆரம்பத்தில் ஒரு கதிரியக்க ஐசோடோப்பின் நிறை 200 மி.கி. ஆகும். 2 வருடங்களுக்குப் பின்னர் அதன் நிறை 50 மி.கி. குறைந்து உள்ளது. «t» நேரத்தில் மீதமுள்ள ஐசோடோப்பின் நிறைக்கான சமன்பாட்டைக் காண்க. அதன் அரை ஆயுட்காலம் எவ்வளவு? (ஒரு குறிப்பிட்ட கதிரியக்க ஐசோடோப்பின் ஆரம்ப அளவு பாதியாகக் குறைய ஆகும் கால அளவு அரை ஆயுட்காலம் எனப்படும்).")],
            [
                b("Solve «\\dfrac{dA}{dt} = -kA» («k > 0») with «A(0) = 200» and «A(2) = 200 - 50 = 150».",
                  "«\\dfrac{dA}{dt} = -kA» («k > 0») என்பதில் «A(0) = 200», «A(2) = 150» எனப் பிரதியிடுக.",
@@ -548,7 +548,7 @@ def records():
         # Example 10.29
         ex(29,
            [b("In a murder investigation, a corpse was found by a detective at exactly 8 p.m. Being alert, the detective also measured the body temperature and found it to be «70^\\circ\\text{F}». Two hours later, the detective measured the body temperature again and found it to be «60^\\circ\\text{F}». If the room temperature is «50^\\circ\\text{F}», and assuming that the body temperature of the person before death was «98.6^\\circ\\text{F}», at what time did the murder occur? «[\\log(2.43) = 0.88789;\\; \\log(0.5) = -0.69315]»",
-              "ஒரு கொலை விசாரணையில் இரவு 8 மணிக்கு சடலம் கண்டெடுக்கப்பட்டு அதன் வெப்பநிலை «70^\\circ\\text{F}» என அளக்கப்பட்டது. இரு மணி நேரம் கழித்து அதன் வெப்பநிலை «60^\\circ\\text{F}» ஆக இருந்தது. அறையின் வெப்பநிலை «50^\\circ\\text{F}» மற்றும் இறப்பதற்கு முன் உடல் வெப்பநிலை «98.6^\\circ\\text{F}» எனில், கொலை எப்போது நிகழ்ந்தது? «[\\log(2.43) = 0.88789;\\; \\log(0.5) = -0.69315]»")],
+              "ஒரு துப்பறிவாளர் ஒரு கொலைக்கான புலன் விசாரணையின் போது, ஒருவரின் உயிரற்ற உடலை சரியாக பிற்பகல் 8 மணிக்கு காண்கிறார். முன்னெச்சரிக்கையாக துப்பறிவாளர் அவ்வுடலின் வெப்பநிலையை அளந்து «70^\\circ\\text{F}» எனக் குறித்துக் கொள்கிறார். 2 மணி நேரம் கழித்து அந்த உடலின் வெப்பநிலை «60^\\circ\\text{F}» ஆக இருப்பதைக் காண்கிறார். உடல் இருந்த அறையின் வெப்பநிலை «50^\\circ\\text{F}» ஆகும். மற்றும் இறப்பதற்கு முன்பு அந்நபரின் உடல் வெப்பநிலை «98.6^\\circ\\text{F}» எனில், அந்நபர் கொலை செய்யப்பட்ட நேரம் என்னவாக இருந்திருக்கும்? «[\\log(2.43) = 0.88789;\\; \\log(0.5) = -0.69315]»")],
            [
                b("Let «t = 0» at 8 p.m. By Newton’s law of cooling, «\\dfrac{dT}{dt} = k(T - 50)», giving «T(t) = 50 + C_1 e^{kt}».",
                  "இரவு 8 மணியை «t = 0» என்க. நியூட்டனின் குளிர்வு விதிப்படி «\\dfrac{dT}{dt} = k(T - 50)» என்பதால் «T(t) = 50 + C_1 e^{kt}».",
