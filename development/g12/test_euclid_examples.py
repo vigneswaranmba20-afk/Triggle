@@ -33,6 +33,11 @@ def verify(bundle):
     assert sp.trigsimp(primitive.diff(t) - t / sp.cos(t)**2) == 0
     assert sp.simplify(primitive.subs(t, sp.pi/4) - primitive.subs(t, 0) - (sp.pi/4-sp.log(2)/2)) == 0
     assert example('9.12')['answer']['math'] == [r'\dfrac{\pi}{4}-\dfrac{1}{2}\log 2']
+    partial_fractions = 2/(3*(2*x+1)) - 1/(3*(x+2))
+    assert sp.cancel(partial_fractions - 1/(2*x**2+5*x+2)) == 0
+    assert example('9.16')['deep'][0]['math'] == [
+        r'\frac{1}{(2u+1)(u+2)}=\frac{2}{3(2u+1)}-\frac{1}{3(u+2)}'
+    ]
     assert sp.integrate(sp.Abs(sp.cos(t)), (t, 0, sp.pi)) == 2
     graph = ET.parse(bundle / example('9.53')['figure']['src'])
     points = graph.find('{http://www.w3.org/2000/svg}polyline').get('points').split()

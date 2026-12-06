@@ -261,8 +261,8 @@ def records():
 
         # Example 5.13
         ex(13,
-           [b("A road bridge over an irrigation canal has two semi-circular vents each with a span of «20\\text{ m}» and supporting pillars of width «2\\text{ m}». Write the equations that represent the semi-circular vents. Use Fig. 5.16.",
-              "ஒரு பாசனக் கால்வாயின் மீதுள்ள சாலைப் பாலத்தில் தலா «20\\text{ மீ}» அகலமுள்ள இரு அரைவட்டப் போக்குகளும் «2\\text{ மீ}» அகலமுள்ள தாங்கு தூண்களும் உள்ளன. அரைவட்டப் போக்குகளைக் குறிக்கும் சமன்பாடுகளை எழுதுக. படம் 5.16-ஐப் பயன்படுத்துக.")],
+           [b("A road bridge over an irrigation canal has two semi-circular vents each with a span of 20 m and supporting pillars of width 2 m. Use Fig. 5.16 to write the equations that represent the semi-circular vents.",
+              "பாசன வாய்க்கால் மீது அமைந்த சாலையில் 20 மீ அகலமுடைய இரண்டு அரைவட்ட வளைவு நீர்வழிகள் அமைக்கப்பட்டன. அவற்றின் துணைத்தூண்களின் அகலம் 2 மீ. படம் 5.16-ஐப் பயன்படுத்தி அந்த வளைவுகளின் மாதிரிக்கான சமன்பாடுகளைக் காண்க.")],
            [
                b("Place the origin at the outer left edge of the first pillar along the water level («x»-axis). Each vent has radius «r = 10\\text{ m}».",
                  "முதல் தூணின் இடது வெளி விளிம்பை ஆதிப்புள்ளியாகவும் நீர்மட்டத்தை «x»-அச்சாகவும் கொள்க. ஒவ்வொரு போக்கின் ஆரமும் «r = 10\\text{ மீ}».",
@@ -617,8 +617,8 @@ def records():
 
         # Example 5.31
         ex(31,
-           [b("A semielliptical archway over a one-way road has a height of «3\\text{ m}» and a width of «12\\text{ m}». A truck has a width of «3\\text{ m}» and a height of «2.7\\text{ m}». Will the truck clear the opening of the archway? (Fig. 5.6 in the question. The accompanying arch is captioned Fig. 5.55.)",
-              "ஒரு வழிச் சாலையின் மீதுள்ள அரை நீள்வட்ட வளைவு «3\\text{ மீ}» உயரமும் «12\\text{ மீ}» அகலமும் கொண்டது. «3\\text{ மீ}» அகலமும் «2.7\\text{ மீ}» உயரமும் கொண்ட ஒரு சரக்கு வாகனம் இவ்வளைவின் வழியே செல்ல முடியுமா? (வினாவில் படம் 5.6 என்று உள்ளது. இவ்வளைவின் படத்தலைப்பு படம் 5.55.)")],
+           [b("A semielliptical archway over a one-way road has a height of 3 m and a width of 12 m. The truck has a width of 3 m and a height of 2.7 m. Will the truck clear the opening of the archway? (Fig. 5.6)",
+              "ஒருவழிப்பாதையில் உள்ள அரை நீள்வட்ட வளைவின் உயரம் 3 மீ மற்றும் அகலம் 12 மீ. ஒரு சரக்கு வாகனத்தின் அகலம் 3 மீ மற்றும் உயரம் 2.7 மீ எனில் இந்த வாகனம் வளைவின் வழி செல்ல முடியுமா? (படம் 5.6)")],
            [
                b("Place the centre of the roadway at «(0, 0)». Then «a = 6» and «b = 3», so the arch satisfies «\\dfrac{x^2}{36} + \\dfrac{y^2}{9} = 1» («y \\ge 0»).",
                  "சாலையின் நடுப்புள்ளியை «(0, 0)» என்க. «a = 6, b = 3» என்பதால் «\\dfrac{x^2}{36} + \\dfrac{y^2}{9} = 1».",

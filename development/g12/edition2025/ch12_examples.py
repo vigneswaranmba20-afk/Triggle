@@ -308,7 +308,7 @@ def records():
         # Example 12.16
         ex(16,
            [b("Construct the truth table for «(p \\bar{\\vee} q) \\wedge (p \\bar{\\vee} \\neg q)».",
-              "«(p \\bar{\\vee} q) \\wedge (p \\bar{\\vee} \\neg q)» என்ற கூற்றிற்கு மெய்மை அட்டவணை அமைக்க.")],
+              "«(p \\bar{\\vee} q) \\wedge (p \\bar{\\vee} \\neg q)»-ன் மெய்மை அட்டவணையைத் தருக.")],
            [
                b("Recall that exclusive OR «a \\bar{\\vee} b» is «T» when «a» and «b» have opposite truth values, and «F» when they agree. Let «r : (p \\bar{\\vee} q)» and «s : (p \\bar{\\vee} \\neg q)».",
                  "தனித்த அல்லது «a \\bar{\\vee} b» என்பது «a, b» வெவ்வேறு மெய்மதிப்புகளைப் பெறும்போது «T» எனவும், ஒரே மெய்மதிப்பைப் பெறும்போது «F» எனவும் அமையும். «r : (p \\bar{\\vee} q)», «s : (p \\bar{\\vee} \\neg q)» என்க.",

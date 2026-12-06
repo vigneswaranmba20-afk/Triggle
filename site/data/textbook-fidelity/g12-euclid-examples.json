@@ -476,6 +476,54 @@
         "en": "Evaluate «\\int_0^{\\pi/2} (\\sin^2 x + \\cos^4 x)\\,dx».",
         "ta": "மதிப்பிடுக: «\\int_0^{\\pi/2} (\\sin^2 x + \\cos^4 x)\\,dx»."
       }
+    },
+    {
+      "id": "g12-ch12-example-12.16",
+      "volume": 2,
+      "pdfPage": {
+        "en": 246,
+        "ta": 261
+      },
+      "printedPage": {
+        "en": 242,
+        "ta": 257
+      },
+      "sourceText": {
+        "en": "Construct the truth table for «(p \\bar{\\vee} q) \\wedge (p \\bar{\\vee} \\neg q)».",
+        "ta": "«(p \\bar{\\vee} q) \\wedge (p \\bar{\\vee} \\neg q)»-ன் மெய்மை அட்டவணையைத் தருக."
+      }
+    },
+    {
+      "id": "g12-ch10-example-10.30",
+      "volume": 2,
+      "pdfPage": {
+        "en": 177,
+        "ta": 187
+      },
+      "printedPage": {
+        "en": 173,
+        "ta": 183
+      },
+      "sourceText": {
+        "en": "A tank contains 1000 litres of water in which 100 grams of salt is dissolved. Brine (Brine is a high-concentration solution of salt (usually sodium chloride) in water) runs in a rate of 10 litres per minute, and each litre contains 5 grams of dissolved salt. The mixture of the tank is kept uniform by stirring. Brine runs out at 10 litres per minute. Find the amount of salt at any time «t».",
+        "ta": "ஒரு தொட்டியில் உள்ள 1000 லிட்டர் நீரில் 100 கிராம் உப்பு கரைந்துள்ளது. பிரைன் என்பது அடர்ந்த அடர்த்திக் கொண்ட உப்புக் கரைசலாகும். வழக்கமாக சோடியம் குளோரைடு கரைசலாகும். பிரைன் ஒரு நிமிடத்திற்கு 10 லிட்டர் வீதம் உட்புகுத்தப்படுகிறது. மேலும், ஒவ்வொரு லிட்டர் நீரிலும் 5 கிராம் உப்பு கரைந்துள்ளது. தொட்டியில் உள்ள நீரானது தொடர்ந்து கலக்கப்பட்டு சீராக வைக்கப்பட்டுள்ளது. பிரைன் ஒரு நிமிடத்திற்கு 10 லிட்டர் வீதம் வெளியேறுகிறது. «t» நேரத்தில் தொட்டியில் உள்ள உப்பின் அளவைக் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch5-example-5.31",
+      "volume": 1,
+      "pdfPage": {
+        "en": 216,
+        "ta": 235
+      },
+      "printedPage": {
+        "en": 208,
+        "ta": 227
+      },
+      "sourceText": {
+        "en": "A semielliptical archway over a one-way road has a height of 3 m and a width of 12 m. The truck has a width of 3 m and a height of 2.7 m. Will the truck clear the opening of the archway? (Fig. 5.6)",
+        "ta": "ஒருவழிப்பாதையில் உள்ள அரை நீள்வட்ட வளைவின் உயரம் 3 மீ மற்றும் அகலம் 12 மீ. ஒரு சரக்கு வாகனத்தின் அகலம் 3 மீ மற்றும் உயரம் 2.7 மீ எனில் இந்த வாகனம் வளைவின் வழி செல்ல முடியுமா? (படம் 5.6)"
+      }
     }
   ]
 }

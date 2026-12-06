@@ -566,8 +566,8 @@ def records():
 
         # Example 10.30
         ex(30,
-           [b("A tank contains 1000 litres of water in which 100 grams of salt is dissolved. Brine (a concentrated solution of salt, usually sodium chloride, in water) runs in at a rate of 10 litres per minute, and each litre contains 5 grams of dissolved salt. The mixture of the tank is kept uniform by stirring. Brine runs out at 10 litres per minute. Find the amount of salt at any time «t».",
-              "ஒரு தொட்டியில் 1000 லிட்டர் நீரில் 100 கிராம் உப்பு கரைந்துள்ளது. பிரைன் என்பது நீரில் உப்பு (பொதுவாக சோடியம் குளோரைடு) அதிகச் செறிவில் கரைந்துள்ள கரைசல். நிமிடத்திற்கு 10 லிட்டர் வீதம் உப்புக் கரைசல் (லிட்டருக்கு 5 கிராம் உப்பு) தொட்டிக்குள் பாய்கிறது. கலவை நன்கு கலக்கப்பட்டு நிமிடத்திற்கு 10 லிட்டர் வீதம் வெளியேறுகிறது எனில், எந்தவொரு நேரம் «t»-லும் தொட்டியில் உள்ள உப்பின் அளவைக் காண்க.")],
+           [b("A tank contains 1000 litres of water in which 100 grams of salt is dissolved. Brine (Brine is a high-concentration solution of salt (usually sodium chloride) in water) runs in a rate of 10 litres per minute, and each litre contains 5 grams of dissolved salt. The mixture of the tank is kept uniform by stirring. Brine runs out at 10 litres per minute. Find the amount of salt at any time «t».",
+              "ஒரு தொட்டியில் உள்ள 1000 லிட்டர் நீரில் 100 கிராம் உப்பு கரைந்துள்ளது. பிரைன் என்பது அடர்ந்த அடர்த்திக் கொண்ட உப்புக் கரைசலாகும். வழக்கமாக சோடியம் குளோரைடு கரைசலாகும். பிரைன் ஒரு நிமிடத்திற்கு 10 லிட்டர் வீதம் உட்புகுத்தப்படுகிறது. மேலும், ஒவ்வொரு லிட்டர் நீரிலும் 5 கிராம் உப்பு கரைந்துள்ளது. தொட்டியில் உள்ள நீரானது தொடர்ந்து கலக்கப்பட்டு சீராக வைக்கப்பட்டுள்ளது. பிரைன் ஒரு நிமிடத்திற்கு 10 லிட்டர் வீதம் வெளியேறுகிறது. «t» நேரத்தில் தொட்டியில் உள்ள உப்பின் அளவைக் காண்க.")],
            [
                b("Since inflow and outflow rates are both «10\\text{ L/min}», the volume stays constant at «1000\\text{ L}». Form the balance ODE for «x(t)» grams of salt.",
                  "உள்வரும் மற்றும் வெளியேறும் வீதங்கள் இரண்டும் «10\\text{ L/min}» என்பதால் கன அளவு «1000\\text{ L}» மாறாது. உப்பின் அளவு «x(t)»-க்கான சமன்பாட்டை எழுதுக.",

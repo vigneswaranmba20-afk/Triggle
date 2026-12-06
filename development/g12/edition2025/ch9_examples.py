@@ -301,8 +301,9 @@ def records():
                  r"\dfrac{1}{2}\cdot\dfrac{1}{2(3/4)}\left[\log\dfrac{u + 1/2}{u + 2}\right]_0^1 = \dfrac{1}{3}\left(\log\dfrac{1}{2} - \log\dfrac{1}{4}\right) = \dfrac{1}{3}\log 2")
            ],
            [
-               b("Alternatively, factoring «2u^2 + 5u + 2 = (2u + 1)(u + 2)» gives partial fractions «\\frac{2}{3}\\left(\\frac{1}{2u+1} - \\frac{1}{u+2}\\right)».",
-                 "«2u^2 + 5u + 2 = (2u+1)(u+2)» எனக் காரணிப்படுத்தியும் செய்யலாம்.")
+               b("Factor the denominator and split the fraction. The numerators satisfy «2(u+2)-(2u+1)=3».",
+                 "பகுதியைக் காரணிப்படுத்திப் பகுதி பின்னங்களாகப் பிரிக்க. தொகுதிகளைச் சேர்த்தால் «2(u+2)-(2u+1)=3».",
+                 r"\frac{1}{(2u+1)(u+2)}=\frac{2}{3(2u+1)}-\frac{1}{3(u+2)}")
            ],
            b("Proved: «\\dfrac{1}{3}\\log_e 2».", "நிரூபிக்கப்பட்டது: «\\dfrac{1}{3}\\log_e 2».")),
 
@@ -621,8 +622,8 @@ def records():
            [b(r"Evaluate «\int_0^{\pi/2} (\sin^2 x + \cos^4 x)\,dx».",
               r"மதிப்பிடுக: «\int_0^{\pi/2} (\sin^2 x + \cos^4 x)\,dx».")],
            [
-               b("Apply Wallis’s reduction formula «\\int_0^{\\pi/2} \\sin^n x\\,dx = \\int_0^{\\pi/2} \\cos^n x\\,dx» for even «n».",
-                 "இரட்டை «n»-க்கான குறைப்புச் சூத்திரத்தைப் பயன்படுத்துக.",
+               b(r"For the integral of either «\sin^n x» or «\cos^n x» on «[0,\pi/2]», use «I_n=\frac{n-1}{n}I_{n-2}» with «I_0=\pi/2».",
+                 r"«[0,\pi/2]»-இல் «\sin^n x» அல்லது «\cos^n x»-இன் தொகையீட்டிற்கு «I_n=\frac{n-1}{n}I_{n-2}», «I_0=\pi/2» என்ற குறைப்புச் சூத்திரத்தைப் பயன்படுத்துக.",
                  r"\int_0^{\pi/2}\sin^2 x\,dx + \int_0^{\pi/2}\cos^4 x\,dx = \dfrac{1}{2}\cdot\dfrac{\pi}{2} + \dfrac{3}{4}\cdot\dfrac{1}{2}\cdot\dfrac{\pi}{2} = \dfrac{\pi}{4} + \dfrac{3\pi}{16} = \dfrac{7\pi}{16}")
            ],
            [
