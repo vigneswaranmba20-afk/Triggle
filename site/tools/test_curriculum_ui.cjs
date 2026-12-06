@@ -241,7 +241,8 @@ async function main() {
         await page.keyboard.press('Enter');
         assert.equal(new URL(page.url()).searchParams.get('chapter'),'g10-ch3');
         assert.equal(await page.locator('#chapterOverviewTitle').innerText(),'Algebra');
-        assert.equal(await page.locator('.hub-section-card').count(),2);
+        assert.equal(await page.locator('.hub-section-card').count(),3);
+        assert.deepEqual(await page.locator('.hub-section-card').evaluateAll(nodes=>nodes.map(n=>n.dataset.hubSection)),['concepts','examples','quizzes']);
         await page.locator('.hub-resource-link').click();
         assert.equal(new URL(page.url()).searchParams.get('section'),'sources');
         assert.equal(await page.locator('.hub-source').count()>0,true);
@@ -941,20 +942,24 @@ async function main() {
       }
       await page.close();
     });
-    await check('No Worked Examples in active Grades 9–10, English/Tamil or old links',async()=>{
+    await check('Worked Examples excluded in Grade 9 and restored in Grade 10 (EN/TA)',async()=>{
       const page=await visit(await context(390),'/index.html?class=9&chapter=g9-ch1');
-      for(const [grade,chapter] of [[9,'g9-ch1'],[10,'g10-ch1']]){
-        await gotoWithControls(page,url+'/index.html?class='+grade+'&chapter='+chapter);
-        for(const language of ['en','ta']){
-          await page.locator(language==='en'?'#langEn':'#langTa').click();
-          assert.equal(await page.locator('[data-hub-section="examples"]').count(),0);
-          assert.equal(await page.locator('#exerciseList [data-section="examples"]').count(),0);
-        }
-        const residual=await page.evaluate(grade=>window.TRIGGLE_CLASSES[grade].items.filter(item=>
-          item.kind==='textbook-example'||/^\s*(?:Worked\s+)?Example\b/i.test(item.label?.en||'')||
-          /(?:^|[-_])examples?(?:[-_]|$)/i.test(item.id)).map(x=>x.id),grade);
-        assert.deepEqual(residual,[],'Worked examples excluded from Grade '+grade);
+      for(const language of ['en','ta']){
+        await page.locator(language==='en'?'#langEn':'#langTa').click();
+        assert.equal(await page.locator('[data-hub-section="examples"]').count(),0);
+        assert.equal(await page.locator('#exerciseList [data-section="examples"]').count(),0);
       }
+      const g9Residual=await page.evaluate(()=>window.TRIGGLE_CLASSES[9].items.filter(item=>
+        item.kind==='textbook-example'||/^\s*(?:Worked\s+)?Example\b/i.test(item.label?.en||'')||
+        /(?:^|[-_])examples?(?:[-_]|$)/i.test(item.id)).map(x=>x.id));
+      assert.deepEqual(g9Residual,[],'Worked examples excluded from Grade 9');
+      await gotoWithControls(page,url+'/index.html?class=10&chapter=g10-ch1');
+      for(const language of ['en','ta']){
+        await page.locator(language==='en'?'#langEn':'#langTa').click();
+        assert.equal(await page.locator('[data-hub-section="examples"]').count(),1);
+      }
+      const g10Examples=await page.evaluate(()=>window.TRIGGLE_CLASSES[10].items.filter(item=>item.kind==='textbook-example').length);
+      assert.equal(g10Examples,321,'All 321 Grade 10 worked examples loaded');
       await gotoWithControls(page,url+'/index.html?class=9&chapter=g9-ch2&section=examples');
       assert.equal(new URL(page.url()).searchParams.has('section'),false,'Old section links resolve to chapter');
       await gotoWithControls(page,url+'/index.html?class=9&question=c9-example-6-1');

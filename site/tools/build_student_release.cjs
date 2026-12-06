@@ -29,7 +29,7 @@ const lessonScripts = new Set([
 const classicTag = /<script(?: defer)? src="\.\/([^"?]+)(?:\?[^"<>]*)?"><\/script>/g;
 const cssTag = /<link rel="stylesheet" href="\.\/assets\/([^"/?]+)(?:\?[^"<>]*)?">/g;
 const grades = [9, 10];
-const catalogFields = ['id', 'classNum', 'chapter', 'exercise', 'kind', 'duplicateOf', 'topic', 'label', 'title'];
+const catalogFields = ['id', 'classNum', 'chapter', 'exercise', 'kind', 'duplicateOf', 'label'];
 const json = value => JSON.stringify(value).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
 const read = file => fs.readFileSync(path.join(source, file), 'utf8');
 const digest = input => crypto.createHash('sha256').update(input).digest('hex').slice(0, 16);
@@ -216,7 +216,12 @@ function bootSource(index) {
         if(!response.ok)throw Error('Search index '+response.status);
         return response.json();
       }).then(records=>{
-        for(const item of items)if(!Object.prototype.hasOwnProperty.call(item,'q'))item.q=records[item.id];
+        for(const item of items){
+          const rec=records[item.id];if(!rec)continue;
+          if(!Object.prototype.hasOwnProperty.call(item,'q'))item.q=rec.q??rec;
+          if(!Object.prototype.hasOwnProperty.call(item,'title')&&rec.title)item.title=rec.title;
+          if(!Object.prototype.hasOwnProperty.call(item,'topic')&&rec.topic)item.topic=rec.topic;
+        }
         searched.add(g);
       }).finally(()=>pending.delete(g)));
       return pending.get(g);
@@ -480,7 +485,7 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   const policyTag = androidRelease ? '<script src="'+writeAsset('android-policy','js',read('assets/android-release-policy.js'))+'"></script>\n' : '';
   const androidBridgeAsset = writeAsset('android-bridge','js',js.get(androidBridgeFile));
   const search = Object.fromEntries(grades.map(grade=>[grade,writeAsset('search-g'+grade,'json',json(
-    Object.fromEntries(classes[grade].items.map(item=>[item.id,item.q]))))]));
+    Object.fromEntries(classes[grade].items.map(item=>[item.id,{q:item.q,title:item.title,topic:item.topic}]))))]));
   const grade12ChapterCount = fullCurriculum.grades.find(row => row.grade === 12).chapters.length;
   const index = {ids,first,chapters:chapterKeys,conceptCounts:counts(window),packs,search,
     ...(!androidRelease && {grade12Preview,grade12Mode,grade12ChapterCount})};

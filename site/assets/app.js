@@ -35,12 +35,14 @@
    const lookup=chaptersByGrade.get(grade);
    return lookup?.legacy.get(item.id)||lookup?.numbers.get(String(item.chapter));
  };
+ const isG10WorkedExample=item=>Number(item?.classNum)===10&&(item?.kind==='textbook-example'||/^\s*Example\b/i.test(item?.label?.en||''));
  const itemsByChapter=new WeakMap();
  const chapterItems=chapter=>{
    if(!itemsByChapter.has(chapter)){
      const ids=new Set([...(chapter.legacyQuestionIds||[]),...(chapter.textbookQuestionIds||[])]);
      itemsByChapter.set(chapter,classes[grade].items.filter(item=>ids.has(item.id)||
-       (grade===10&&Number(chapter.number)===1&&String(item.chapter)==='1'&&item.kind==='textbook')));
+       (grade===10&&Number(chapter.number)===1&&String(item.chapter)==='1'&&item.kind==='textbook')||
+       (grade===10&&String(item.chapter)===String(chapter.number)&&item.kind==='textbook-example')));
    }
    return itemsByChapter.get(chapter);
  };
@@ -58,8 +60,9 @@
  let chapterOverview=url.searchParams.has('question')?null:chapterList().find(c=>c.id===url.searchParams.get('chapter'))||null;
  let homeView=!url.searchParams.has('class')&&!url.searchParams.has('question')&&!url.searchParams.has('chapter');
  let classIndex=!homeView&&!url.searchParams.has('question')&&!url.searchParams.has('chapter');
- const validSections=new Set(['concepts','exercises','quizzes','activities','sources']);
- let chapterSection=chapterOverview&&validSections.has(url.searchParams.get('section'))?url.searchParams.get('section'):null;
+ const validSections=new Set(['concepts','examples','exercises','quizzes','activities','sources']);
+ const requestedSection=url.searchParams.get('section');
+ let chapterSection=chapterOverview&&validSections.has(requestedSection)&&(requestedSection!=='examples'||grade===10)?requestedSection:null;
  let conceptIndex=chapterSection==='concepts'&&/^\d+$/.test(url.searchParams.get('concept')||'')?Number(url.searchParams.get('concept')):null;
  let questionOrigin=null;
  let drawerOpen=false;
@@ -117,9 +120,27 @@
    }
    return orderedExercises.get(chapter);
  };
+ const orderedExamples=new WeakMap();
+ const exampleNumber=item=>{
+   const m=String(item?.label?.en||item?.id||'').match(/(\d+)\.(\d+)/)||String(item?.id||'').match(/example-\d+-(\d+)/i);
+   return m?Number(m[m.length-1]):Number.MAX_SAFE_INTEGER;
+ };
+ const textbookExampleList=chapter=>{
+   if(!chapter||grade!==10)return [];
+   if(!orderedExamples.has(chapter)){
+     const items=chapterItems(chapter).filter(isG10WorkedExample);
+     orderedExamples.set(chapter,items.sort((a,b)=>exampleNumber(a)-exampleNumber(b)));
+   }
+   return orderedExamples.get(chapter);
+ };
  const catalogueId=item=>item.duplicateOf||item.id;
  const activeList=()=>{
-   const chapter=chapterForItem(current),exercises=textbookExerciseList(chapter);
+   const chapter=chapterForItem(current);
+   if(isG10WorkedExample(current)){
+     const examples=textbookExampleList(chapter);
+     if(examples.some(item=>item.id===catalogueId(current)))return examples;
+   }
+   const exercises=textbookExerciseList(chapter);
    if(exercises.some(item=>item.id===catalogueId(current))){
      // The selected exercise is a self-contained learning path in every grade.
      return exercises.filter(item=>item.exercise===current.exercise);
@@ -129,7 +150,7 @@
    return local.some(item=>item.id===current.id)?local:classes[grade].items;
  };
  const currentIndex=list=>list.findIndex(i=>i.id===catalogueId(current));
- const sectionForQuestion=item=>'exercises';
+ const sectionForQuestion=item=>isG10WorkedExample(item)?'examples':'exercises';
  const labelForGroup=(e)=>e.endsWith('.examples')?(lang==='ta'?'எடுத்துக்காட்டுகள்':'Worked examples'):(e.includes('practice')?ui('practice')+' '+e.split('.')[0]:(e.endsWith('.unit')?ui('unitExercise')+' '+e.split('.')[0]:(lang==='ta'?'பயிற்சி ':'Exercise ')+e));
  function updateUrl(replace=false){
   const u=new URL(location.href);
@@ -200,7 +221,7 @@
    $('chapterOverview').focus({preventScroll:true});
  }
  function openChapterSection(section,chapter=chapterOverview,concept=null){
-   if(!chapter||(!validSections.has(section)&&section!==null))return;
+   if(!chapter||(!validSections.has(section)&&section!==null)||(section==='examples'&&grade!==10))return;
    if(chapterRelease?.open(grade,{chapter:chapter.id,section,concept}))return;
    homeView=false;classIndex=false;chapterOverview=chapter;
    chapterSection=section;conceptIndex=Number.isInteger(concept)?concept:null;
@@ -236,8 +257,13 @@
        :(lang==='ta'?'தேர்வு':'Choose')+' '+c.text;
      if(c.type==='exercise'&&exerciseIndex){
        b.id='exerciseIndexLink';
-       b.title=c.text+' · '+(lang==='ta'?'பயிற்சிகளின் பட்டியல்':'Exercise list');
-       b.onclick=()=>openChapterSection('exercises',exerciseIndex);
+       if(isG10WorkedExample(current)){
+         b.title=c.text+' · '+(lang==='ta'?'எடுத்துக்காட்டுகளின் பட்டியல்':'Worked examples list');
+         b.onclick=()=>openChapterSection('examples',exerciseIndex);
+       }else{
+         b.title=c.text+' · '+(lang==='ta'?'பயிற்சிகளின் பட்டியல்':'Exercise list');
+         b.onclick=()=>openChapterSection('exercises',exerciseIndex);
+       }
      }else{
        b.setAttribute('aria-haspopup','dialog');
        b.setAttribute('aria-controls','pathDialog');
@@ -322,15 +348,17 @@
    if(sidebarView===view)return;
    const container=$('exerciseList');container.replaceChildren();
    const menuNames=lang==='ta'
-     ?{concepts:'கருத்துகள்',exercises:'பயிற்சிகள்',quizzes:'சிறு தேர்வுகள்',activities:'சிந்தனை மூலை, செயல்பாடுகள்'}
-     :{concepts:'Concepts',exercises:'Exercises',quizzes:'Quizzes',activities:'Thinking Corner & Activities'};
+     ?{concepts:'கருத்துகள்',examples:'தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்',exercises:'பயிற்சிகள்',quizzes:'சிறு தேர்வுகள்',activities:'சிந்தனை மூலை, செயல்பாடுகள்'}
+     :{concepts:'Concepts',examples:'Worked Examples',exercises:'Exercises',quizzes:'Quizzes',activities:'Thinking Corner & Activities'};
    const matches=item=>[item.label?.en,item.label?.ta,item.title?.en,item.title?.ta,item.q?.en,item.q?.ta,item.topic?.en,item.topic?.ta,item.exercise].join(' ').toLocaleLowerCase().includes(query);
    let visible=0;
    for(const chapter of chapterList()){
      const all=chapterItems(chapter);
      const visibleExercises=window.TriggleChapterHub?.textbookExercises?window.TriggleChapterHub.textbookExercises(all):all;
+     const visibleExamples=grade===10?textbookExampleList(chapter):[];
+     const searchable=grade===10?[...visibleExamples,...visibleExercises]:visibleExercises;
      const hit=!!query&&[chapter.title.en,chapter.title.ta,String(chapter.number)].join(' ').toLocaleLowerCase().includes(query);
-     const found=query&&!hit?visibleExercises.filter(matches):visibleExercises;
+     const found=query&&!hit?searchable.filter(matches):searchable;
      if(query&&!hit&&!found.length)continue;
      visible++;
      const section=document.createElement('section');section.className='curriculum-chapter';
@@ -361,7 +389,7 @@
      button.append(title,meta);button.onclick=()=>selectChapter(chapter);section.append(button);
      if(selected&&!query){
        const quick=document.createElement('div');quick.className='sidebar-chapter-sections';
-       const sections=['concepts','exercises'];
+       const sections=grade===10&&visibleExamples.length?['concepts','examples','exercises']:['concepts','exercises'];
        if(!window.TriggleChapterHub?.conceptChecksOnly?.(chapter.id))sections.push('quizzes');
        if(window.TRIGGLE_TEXTBOOK_TASKS?.[chapter.id]?.length)sections.push('activities');
        for(const key of sections){
@@ -374,7 +402,7 @@
        section.append(quick);
      }
      if(query){
-       const result=hit?visibleExercises:found;
+       const result=hit?searchable:found;
        const wrap=document.createElement('div');wrap.className='sidebar-search-results';
        for(const item of result.slice(0,40)){
          const b=document.createElement('button');b.type='button';b.className='exercise-question';
@@ -417,6 +445,7 @@
       onConcept:(index,replace)=>{conceptIndex=index;updateUrl(replace);},
       onSection:(key)=>openChapterSection(key,chapter),
       orderedExercises:textbookExerciseList(chapter),
+      orderedExamples:grade===10?textbookExampleList(chapter):[],
       onQuestion:selectLesson,onClass:()=>changeGrade(grade),onHome:goHome
     });
     return;
@@ -752,9 +781,10 @@
   const list=activeList();const n=currentIndex(list),position=n+1,chapter=chapterForItem(current)?.title||classes[grade].chapters[current.chapter]||current.topic;
    const questionChapter=chapterForItem(current);
    const isTextbookExercise=!!questionChapter&&textbookExerciseList(questionChapter).some(item=>item.id===catalogueId(current));
+   const isWorkedExample=isG10WorkedExample(current);
    document.body.classList.toggle('exercise-reading-scale',isTextbookExercise&&(grade===9||(grade===10&&String(typographyChapter)==='2')));
   $('classHeading').textContent=ui('class')+' '+grade;$('classEmblem').querySelector('span').textContent=grade;
-  renderBreadcrumb(chapter,isTextbookExercise?questionChapter:null);
+  renderBreadcrumb(chapter,(isTextbookExercise||isWorkedExample)?questionChapter:null);
   $('gradeTotal').textContent=list.length+' '+ui('lessons');
   const emblem=$('questionEmblem');
   const emblemChapter=questionChapter?.id||'';
@@ -823,7 +853,7 @@
       }else{$('questionText').innerHTML+=tableHtml;}
     }else{$('questionText').innerHTML+=tableHtml;}
   }
-  $('kindBadge').textContent=ui(current.kind==='practice'?'typePractice':'typeBook');
+  $('kindBadge').textContent=current.kind==='textbook-example'?(lang==='ta'?'தீர்க்கப்பட்ட எடுத்துக்காட்டு · 2025':'Worked Example · 2025'):ui(current.kind==='practice'?'typePractice':'typeBook');
   if(lang==='ta'&&!current.q?.ta)$('kindBadge').textContent+=' · தமிழ் மொழிபெயர்ப்பு நிலுவையில்';
   if(englishInTamilReader(tr(current.q)))$('questionText').lang='en';else $('questionText').removeAttribute('lang');
   const setPath = grade === 9 && current.setConcept && window.TRIGGLE_SET_PATH;
