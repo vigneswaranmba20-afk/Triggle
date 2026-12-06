@@ -15,11 +15,6 @@ window.InfinityReview = (() => {
   const preferences = new Map();
   const allowedLimits = [5, 10, 15];
   let spatialModule;
-  const difficultyLabels = {
-    foundation: ['Foundation', 'அடிப்படை'],
-    standard: ['Standard', 'நடுத்தரம்'],
-    challenge: ['Challenge', 'சவால்']
-  };
 
   function title(chapter) {
     if (chapter === 1) return T('Applications of Matrices and Determinants', 'அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்');
@@ -462,7 +457,7 @@ window.InfinityReview = (() => {
       chapter: chapterOf(question),
       origin: 'textbook',
       concept: meta.concept || null,
-      difficulty: meta.difficulty || null,
+      difficulty: question.difficulty || null,
       hint: meta.hint || null,
       stem: question.prompt,
       figure: question.figure?.placement === 'prompt' ? question.figure : null,
@@ -597,7 +592,7 @@ window.InfinityReview = (() => {
       ['', any], ...chapterConcepts.map(entry => [entry.id, entry.title[lang]])
     ], update);
     const [difficultyLabel, difficulty] = select(T('Difficulty', 'கடினநிலை'), [
-      ['', any], ...Object.entries(difficultyLabels).map(([value, labels]) => [value, T(...labels)])
+      ['', any], ...window.TriggleGrade12Question.levels.map(value => [value, window.TriggleGrade12Question.label(value, lang)])
     ], update);
     const filterValues = [origin, topic, difficulty];
     filterValues.forEach((control, i) => {
@@ -627,7 +622,7 @@ window.InfinityReview = (() => {
       return items.filter(item =>
         (!origin.value || (item.origin ?? 'original') === origin.value) &&
         (!topic.value || item.concept === topic.value) &&
-        (!difficulty.value || item.difficulty === difficulty.value));
+        (!difficulty.value || window.TriggleGrade12Question.level(item.difficulty) === difficulty.value));
     }
 
     function radio(name, value, caption, accessibleName, action) {
@@ -814,8 +809,12 @@ window.InfinityReview = (() => {
       T('Question ' + (index + 1) + ' of ' + state.ids.length, state.ids.length + ' வினாக்களில் வினா ' + (index + 1)),
     'practice-question-number');
     heading.tabIndex = -1;
-    if (!state.finished) legend.classList.add('visually-hidden');
-    legend.append(heading);
+    if (state.finished) {
+      legend.classList.add('visually-hidden');
+      legend.append(heading);
+    } else {
+      legend.append(window.TriggleGrade12Question.heading(item.chapter, heading, item.difficulty, lang));
+    }
     fieldset.append(legend);
     const stem = el('div', '', 'practice-stem');
     stem.id = 'stem-' + item.id;
@@ -1270,7 +1269,11 @@ window.InfinityReview = (() => {
         const detail = el('details', '', 'practice-review-item practice-' + result);
         detail.dataset.reviewId = item.id;
         detail.dataset.result = result;
-        detail.append(el('summary', T('Question ', 'வினா ') + (index + 1) + ' · ' + answerState(item, choice)));
+        const summary = el('summary');
+        const label = T('Question ', 'வினா ') + (index + 1);
+        summary.append(window.TriggleGrade12Question.heading(item.chapter, label, item.difficulty, lang),
+          ' · ' + answerState(item, choice));
+        detail.append(summary);
         whenOpened(detail, () => detail.append(questionView(item, index, state)));
         list.append(detail);
         return detail;
@@ -1303,7 +1306,9 @@ window.InfinityReview = (() => {
     const list = el('ul', '', 'infinity-review-list');
     for (const item of items) {
       const row = el('li');
-      row.append(link(T('Exercise ', 'பயிற்சி ') + item.exercise + ' · ' + T('Question ', 'வினா ') + item.key, item.id));
+      const questionLink = link('', item.id);
+      questionLink.append(textbookQuestionHeading(item), ' · ' + T('Exercise ', 'பயிற்சி ') + item.exercise);
+      row.append(questionLink);
       list.append(row);
     }
     details.append(list);

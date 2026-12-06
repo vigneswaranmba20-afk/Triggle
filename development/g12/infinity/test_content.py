@@ -10,6 +10,7 @@ import sympy as s
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from build import content
+from audit_spectrum import audit
 from infinity import catalogue
 
 x, y, h = s.symbols("x y h", real=True)
@@ -325,3 +326,5 @@ def validate():
 
 if __name__ == "__main__":
     validate()
+    report = audit()
+    print(f"PASS Spectrum question coverage, cross-bank difficulty parity and {len(report['review'])} recorded holds.")

@@ -78,11 +78,22 @@ async function check(base, engine) {
       });
       const url = new URL(base);
       url.searchParams.set('lang', language);
-      const go = async hash => {
-        url.hash = hash;
-        const response = await page.goto(url.href);
-        if (response) assert([200, 304].includes(response.status()), url.href + ' returned ' + response.status());
-        await page.waitForFunction(route => document.querySelector('main')?.dataset.route === route, hash);
+      const go = async (hash, direct = false) => {
+        if (direct) {
+          url.hash = hash;
+          const response = await page.goto(url.href);
+          if (response) assert([200, 304].includes(response.status()), url.href + ' returned ' + response.status());
+        } else {
+          // Match reader links after the initial load. The reader consumes the
+          // locale query on startup, so adding it again reloads the entire app.
+          await page.evaluate(route => { location.hash = route; }, hash);
+        }
+        try {
+          await page.waitForFunction(route => document.querySelector('main')?.dataset.route === route, hash);
+        } catch (error) {
+          const actual = await page.evaluate(() => document.querySelector('main')?.dataset.route);
+          throw Error(`Expected Grade 12 route ${hash} (${language}) at ${page.url()}, got ${actual}. Page errors: ${errors.join(', ')}`, {cause: error});
+        }
         await page.evaluate(() => document.fonts.ready);
         assert.equal(await page.locator('html').getAttribute('lang'), language, hash);
         assert.equal(await page.locator('main h1').count(), 1, hash);
@@ -90,7 +101,7 @@ async function check(base, engine) {
         assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), hash);
       };
 
-      await go('home');
+      await go('home', true);
       // A real KaTeX block must gain and lose its accessible scroll region
       // when the viewport changes, without observing content height.
       await page.setViewportSize({width: 320, height: 640});
@@ -237,7 +248,8 @@ async function check(base, engine) {
       let workedSteps = 0;
       const checked = new Set();
       for (const entry of concepts) {
-        await go(routeFor(entry));
+        // Also load both generations of concept routes directly from a URL.
+        await go(routeFor(entry), entry === data.legacyConcepts[0] || entry === data.lessons[0]);
         passages += await page.locator('.study-passage').count();
         workedSteps += await page.locator('.study-worked-steps > li').count();
         const revision = page.locator('.infinity-revision');
@@ -271,7 +283,7 @@ async function check(base, engine) {
           assert.equal(await additional.locator('.katex-error').count(), 0, entry.extraScene);
         }
 
-        await go(practiceRoute);
+        await go(practiceRoute, entry === data.lessons[0]);
         const reached = await walkBank(bank.filter(item => item.concept === entry.id), true);
         for (const id of reached) {
           assert(!checked.has(id), id);

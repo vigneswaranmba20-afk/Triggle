@@ -19,6 +19,15 @@ const working = { ...pilot.records, ...earlier.records };
 const pdfLinks = require('../exam-papers/pdf-links.js');
 const publicManifest = require('../exam-papers/g12/manifest.json');
 const widths = [320, 360, 390, 412, 768, 1280];
+const releaseLevels = {};
+const aliases = { easy: 'easy', moderate: 'medium', challenging: 'hard' };
+const overrides = JSON.parse(require('node:fs').readFileSync(path.join(source, exam, 'spectrum-levels.js'), 'utf8')
+  .split('Object.freeze(')[1].trim().slice(0, -2));
+for (const session of ['2026-mar', '2025-mar', '2024-mar', '2023-mar', '2022-may']) {
+  for (const row of require(`../exam-papers/g12/${session}.json`).index.questions) {
+    releaseLevels[row.id] = Object.hasOwn(overrides, row.id) ? overrides[row.id] : aliases[row.difficulty];
+  }
+}
 
 function route(base, values = {}) {
   return base + '?' + new URLSearchParams({ class: '12', mode: 'public', lang: 'en', ...values });
@@ -102,7 +111,9 @@ async function checkPublic(base, browser) {
     assert.equal(crypto.createHash('sha256').update(downloadedBytes).digest('hex'), localPaper.mathsOnlyPdf.sha256,
       'Class 12 download must be the verified Mathematics extract');
     assert.match(await page.locator('main').innerText(), /54 selectable questions · \d+ tasks · 54 worked answers/);
-    assert.equal(await page.locator('.ep-question-link .ep-difficulty').count(), 54, `${session}: difficulty tags on every question`);
+    assert.equal(await links.locator('.g12-question-icon').count(), 54, `${session}: chapter icons`);
+    assert.deepEqual(await links.evaluateAll(anchors => anchors.map(anchor =>
+      anchor.querySelector('.g12-difficulty')?.dataset.level ?? null)), paper.records.map(row => releaseLevels[row.id]));
     const previewTexts = await links.locator('.ep-preview').allInnerTexts();
     assert(previewTexts.every(txt => !/Read Question \d+ in the official paper/.test(txt)),
       `${session}: no PDF-only placeholder previews`);
@@ -182,7 +193,10 @@ async function checkPublic(base, browser) {
       await page.goto(route(base, { lang, question: id }));
       await page.locator('#epSolution').waitFor();
       assert.equal(await page.locator('.ep-lesson').getAttribute('data-question-id'), id);
-      assert.equal(await page.locator('.ep-lesson .ep-difficulty').count(), 1, `${id} difficulty badge`);
+      const badge = page.locator('#epHeading .g12-difficulty');
+      assert.equal(await page.locator('#epHeading .g12-question-icon').count(), 1, `${id} chapter icon`);
+      assert.equal(await badge.count(), Number(Boolean(releaseLevels[id])), `${id} difficulty badge`);
+      if (releaseLevels[id]) assert.equal(await badge.getAttribute('data-level'), releaseLevels[id]);
       assert.equal(await page.locator('.ep-question-text .ep-prompt').isVisible(), true, `${id} full question visible`);
       assert.equal(await page.locator('.ep-question-text [data-math-error]').count(), 0, `${id} question math error`);
       assert.equal(await page.locator('#epSolution').isVisible(), true, `${id} solution visible by default`);

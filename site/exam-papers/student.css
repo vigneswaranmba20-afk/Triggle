@@ -690,3 +690,6 @@
     transform: none;
   }
 }
+
+.ep-question-link > .g12-question-header { grid-column: 1; }
+.ep-question-link:has(> .g12-question-header) > .ep-icon { grid-row: 1 / span 3; }

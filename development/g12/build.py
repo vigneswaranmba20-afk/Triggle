@@ -48,6 +48,11 @@ def build(out, *, infinity_review=False):
     for p in (HERE/'web').iterdir():
         shutil.copyfile(p,out/p.name)
     rows=content()
+    from difficulty import textbook_difficulty
+    difficulty, _ = textbook_difficulty(rows)
+    for row in rows:
+        if row["id"] in difficulty:
+            row["difficulty"] = difficulty[row["id"]]
     if infinity_review:
         from infinity import build_review
         review_marker.touch()
@@ -58,7 +63,7 @@ def build(out, *, infinity_review=False):
         shutil.copyfile(assets/'vendor/katex'/name,out/'vendor/katex'/name)
     for p in (assets/'vendor/katex/fonts').glob('*.woff2'):
         shutil.copyfile(p,out/'vendor/katex/fonts'/p.name)
-    for name in ['matrix-core.js','matrix-concepts.js','matrix-concepts.css']:
+    for name in ['matrix-core.js','matrix-concepts.js','matrix-concepts.css','g12-question-header.js','g12-question-header.css']:
         shutil.copyfile(assets/name,out/name)
     for size in [192,512]:
         shutil.copyfile(site/f'icons/icon-{size}-v2.png',out/f'icon-{size}.png')
