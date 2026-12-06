@@ -354,8 +354,12 @@ const g9SetEvidence = new Map([
 ].map(row=>[row.id,row]));
 const sourceClarifications=new Map(require('../data/textbook-fidelity/aegis-2025-source-clarifications.json').items.map(row=>[row.id,row]));
 assert.equal(sourceClarifications.size,8);
-const approvedG9Ids=[...g9AlgebraRows.map(p=>p.id),...g9Fidelity.partIds,...g9Q2Fidelity.parts.map(p=>p.id),...g9Q5Q6Fidelity.parts.map(p=>p.id),...g9Batch1Fidelity.parts.map(p=>p.id),...g9Q7Q10Fidelity.parts.map(p=>p.id),...g9Ex32NewIds,...g9Ch3CompleteNewIds,...g9Ex64NewIds,...g9Ch5CompleteNewIds,...g9GeometryNewIds,...g9SetEvidence.keys()];
-assert.equal(approvedG9Ids.length,442);
+const euclidIxInventory = require('../../docs/curriculum/grade-9/euclid-ix-v1-inventory.json');
+const euclidIxExampleIds = euclidIxInventory.chapters.flatMap((chapter) => chapter.records.map(([num]) => `c9-${chapter.number}-example-${chapter.number}-${num}`));
+assert.equal(euclidIxExampleIds.length, 213, '213 Grade 9 worked examples in EUCLID IX inventory');
+const euclidIxExampleSet = new Set(euclidIxExampleIds);
+const approvedG9Ids=[...g9AlgebraRows.map(p=>p.id),...g9Fidelity.partIds,...g9Q2Fidelity.parts.map(p=>p.id),...g9Q5Q6Fidelity.parts.map(p=>p.id),...g9Batch1Fidelity.parts.map(p=>p.id),...g9Q7Q10Fidelity.parts.map(p=>p.id),...g9Ex32NewIds,...g9Ch3CompleteNewIds,...g9Ex64NewIds,...g9Ch5CompleteNewIds,...g9GeometryNewIds,...g9SetEvidence.keys(),...euclidIxExampleIds];
+assert.equal(approvedG9Ids.length,442+213);
 assert(!approvedG9Ids.some(id=>Object.hasOwn(preserved.sha256,id)));
 
 assert.deepEqual(approvedBatch.records.map(r=>r.id),approvedEx22);
@@ -688,7 +692,7 @@ for(const [grade,data] of Object.entries(classes)){
    const approvedG9=grade==='9'&&approvedG9Ids.includes(item.id);
    const approvedG10=grade==='10'&&approvedNewIds.includes(item.id);
    assert.ok(approvedG9||approvedG10,'No unapproved question '+item.id);
-   if(approvedG9){
+   if(approvedG9&&!euclidIxExampleSet.has(item.id)){
      if(g9Fidelity.partIds.includes(item.id)){
        const source=g9Candidates.rows.find(row=>row.id===item.id);
        assert.ok(source,'Missing original Grade 9 audited Q1 candidate '+item.id);
@@ -753,7 +757,7 @@ for(const [grade,data] of Object.entries(classes)){
        assert.equal(item.releaseStatus,'english-preview');
        assert(item.q.ta&&item.steps.every(step=>step.ta),'Tamil Exercise 1.2 prompt and explanations '+item.id);
      }
-   }else if (eurekaExampleSet.has(item.id)) {
+   }else if (eurekaExampleSet.has(item.id) || euclidIxExampleSet.has(item.id)) {
      assert.equal(item.kind, 'textbook-example', 'Worked example kind ' + item.id);
      assert.equal(item.edition, '2025', 'Worked example 2025 edition ' + item.id);
      assert.equal(item.translationReview, 'pending', 'Truthful Tamil review state ' + item.id);

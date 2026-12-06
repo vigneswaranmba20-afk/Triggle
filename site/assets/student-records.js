@@ -8,7 +8,11 @@
       /^\s*(?:Worked\s+)?Example\b/i.test(item?.label?.en || '');
     for (const grade of [9, 10, 11, 12]) {
       if (!Array.isArray(classes[grade]?.items)) throw Error('Missing data for class ' + grade);
-      if (grade !== 10) classes[grade].items = classes[grade].items.filter(item => !isWorkedExample(item));
+      if (grade === 9) {
+        classes[grade].items = classes[grade].items.filter(item => (item?.kind === 'textbook-example' && item?.edition === '2025') || !isWorkedExample(item));
+      } else if (grade !== 10) {
+        classes[grade].items = classes[grade].items.filter(item => !isWorkedExample(item));
+      }
     }
     scope.TriggleG10NumbersTamil?.(classes[10].items);
     scope.TriggleG10AlgebraTamil?.(classes[10].items);

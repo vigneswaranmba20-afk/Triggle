@@ -35,14 +35,14 @@
    const lookup=chaptersByGrade.get(grade);
    return lookup?.legacy.get(item.id)||lookup?.numbers.get(String(item.chapter));
  };
- const isG10WorkedExample=item=>Number(item?.classNum)===10&&(item?.kind==='textbook-example'||/^\s*Example\b/i.test(item?.label?.en||''));
+ const isG10WorkedExample=item=>(Number(item?.classNum)===9||Number(item?.classNum)===10)&&(item?.kind==='textbook-example'||(Number(item?.classNum)===10&&/^\s*Example\b/i.test(item?.label?.en||'')));
  const itemsByChapter=new WeakMap();
  const chapterItems=chapter=>{
    if(!itemsByChapter.has(chapter)){
      const ids=new Set([...(chapter.legacyQuestionIds||[]),...(chapter.textbookQuestionIds||[])]);
      itemsByChapter.set(chapter,classes[grade].items.filter(item=>ids.has(item.id)||
        (grade===10&&Number(chapter.number)===1&&String(item.chapter)==='1'&&item.kind==='textbook')||
-       (grade===10&&String(item.chapter)===String(chapter.number)&&item.kind==='textbook-example')));
+       ((grade===9||grade===10)&&String(item.chapter)===String(chapter.number)&&item.kind==='textbook-example')));
    }
    return itemsByChapter.get(chapter);
  };
@@ -62,7 +62,7 @@
  let classIndex=!homeView&&!url.searchParams.has('question')&&!url.searchParams.has('chapter');
  const validSections=new Set(['concepts','examples','exercises','quizzes','activities','sources']);
  const requestedSection=url.searchParams.get('section');
- let chapterSection=chapterOverview&&validSections.has(requestedSection)&&(requestedSection!=='examples'||grade===10)?requestedSection:null;
+ let chapterSection=chapterOverview&&validSections.has(requestedSection)&&(requestedSection!=='examples'||grade===9||grade===10)?requestedSection:null;
  let conceptIndex=chapterSection==='concepts'&&/^\d+$/.test(url.searchParams.get('concept')||'')?Number(url.searchParams.get('concept')):null;
  let questionOrigin=null;
  let drawerOpen=false;
@@ -126,7 +126,7 @@
    return m?Number(m[m.length-1]):Number.MAX_SAFE_INTEGER;
  };
  const textbookExampleList=chapter=>{
-   if(!chapter||grade!==10)return [];
+   if(!chapter||(grade!==9&&grade!==10))return [];
    if(!orderedExamples.has(chapter)){
      const items=chapterItems(chapter).filter(isG10WorkedExample);
      orderedExamples.set(chapter,items.sort((a,b)=>exampleNumber(a)-exampleNumber(b)));
@@ -221,7 +221,7 @@
    $('chapterOverview').focus({preventScroll:true});
  }
  function openChapterSection(section,chapter=chapterOverview,concept=null){
-   if(!chapter||(!validSections.has(section)&&section!==null)||(section==='examples'&&grade!==10))return;
+   if(!chapter||(!validSections.has(section)&&section!==null)||(section==='examples'&&grade!==9&&grade!==10))return;
    if(chapterRelease?.open(grade,{chapter:chapter.id,section,concept}))return;
    homeView=false;classIndex=false;chapterOverview=chapter;
    chapterSection=section;conceptIndex=Number.isInteger(concept)?concept:null;
@@ -355,8 +355,8 @@
    for(const chapter of chapterList()){
      const all=chapterItems(chapter);
      const visibleExercises=window.TriggleChapterHub?.textbookExercises?window.TriggleChapterHub.textbookExercises(all):all;
-     const visibleExamples=grade===10?textbookExampleList(chapter):[];
-     const searchable=grade===10?[...visibleExamples,...visibleExercises]:visibleExercises;
+     const visibleExamples=(grade===9||grade===10)?textbookExampleList(chapter):[];
+     const searchable=(grade===9||grade===10)?[...visibleExamples,...visibleExercises]:visibleExercises;
      const hit=!!query&&[chapter.title.en,chapter.title.ta,String(chapter.number)].join(' ').toLocaleLowerCase().includes(query);
      const found=query&&!hit?searchable.filter(matches):searchable;
      if(query&&!hit&&!found.length)continue;
@@ -389,7 +389,7 @@
      button.append(title,meta);button.onclick=()=>selectChapter(chapter);section.append(button);
      if(selected&&!query){
        const quick=document.createElement('div');quick.className='sidebar-chapter-sections';
-       const sections=grade===10&&visibleExamples.length?['concepts','examples','exercises']:['concepts','exercises'];
+       const sections=(grade===9||grade===10)&&visibleExamples.length?['concepts','examples','exercises']:['concepts','exercises'];
        if(!window.TriggleChapterHub?.conceptChecksOnly?.(chapter.id))sections.push('quizzes');
        if(window.TRIGGLE_TEXTBOOK_TASKS?.[chapter.id]?.length)sections.push('activities');
        for(const key of sections){
@@ -445,7 +445,7 @@
       onConcept:(index,replace)=>{conceptIndex=index;updateUrl(replace);},
       onSection:(key)=>openChapterSection(key,chapter),
       orderedExercises:textbookExerciseList(chapter),
-      orderedExamples:grade===10?textbookExampleList(chapter):[],
+      orderedExamples:(grade===9||grade===10)?textbookExampleList(chapter):[],
       onQuestion:selectLesson,onClass:()=>changeGrade(grade),onHome:goHome
     });
     return;
@@ -684,14 +684,14 @@
  };
  function isQuestionFigure(item){
   if(resolveFigureSpec(item))return !item.figureInSolution;
-  if(isG10WorkedExample(item))return !!window.TriggleG10WorkedExampleFigures?.supports(item);
+  if(isG10WorkedExample(item))return !!(window.TriggleG10WorkedExampleFigures?.supports(item)||window.TriggleG9WorkedExampleFigures?.supports(item));
   // The Figure button already opens a full Venn: no duplicate mini preview.
   if(window.TriggleSetVenn?.supports(item))return false;
   return !!(item.diagram && typeof item.diagram==='object' && /\b(diagram|figure|labelled|labeled)\b/i.test(item.q?.en||''));
  }
  function hasUsefulFigure(item){
   if(resolveFigureSpec(item))return true;
-  if(isG10WorkedExample(item))return !!window.TriggleG10WorkedExampleFigures?.supports(item);
+  if(isG10WorkedExample(item))return !!(window.TriggleG10WorkedExampleFigures?.supports(item)||window.TriggleG9WorkedExampleFigures?.supports(item));
   if(window.TriggleSetVenn?.supports(item))return true;
   const d=item.diagram;if(!d)return false;
   if(isQuestionFigure(item))return true;
@@ -725,6 +725,7 @@
    const figure=$('inlineFigure');const yes=isQuestionFigure(current);
    figure.hidden=!yes; if(!yes)return;
    const generated=window.TriggleG10WorkedExampleFigures?.render({item:current,lang})||
+    window.TriggleG9WorkedExampleFigures?.render({item:current,lang})||
     window.TriggleSetVenn?.render(current,lang)||window.TriggleSightlineExercises?.render({item:current,lang});
    const figSpec=resolveFigureSpec(current);
    const svg=figSpec?textbookFigureImage(current,66):(generated?.html??window.TriggleDraw.drawClassic({demo:current.diagram,ref:questionLabel(current),title:tr(current.title)}));
@@ -984,7 +985,8 @@
   const context={item:current,lang,renderText:tr};
   const figSpec=resolveFigureSpec(current);
   let graphic=figSpec?{html:textbookFigureImage(current,78),caption:figureCaption(current,figSpec)||ui('textbookFigure')}:
-   (window.TriggleG10WorkedExampleFigures?.render(context)||window.TriggleSetVenn?.render(current,lang)||
+   (window.TriggleG10WorkedExampleFigures?.render(context)||window.TriggleG9WorkedExampleFigures?.render(context)||
+    window.TriggleSetVenn?.render(current,lang)||
     window.TriggleSightlineExercises?.render(context)||window.TriggleConcept?.render(context));
   if(!graphic){let svg='';if(current.diagram&&typeof current.diagram==='object')svg=window.TriggleDraw.drawClassic({demo:current.diagram,ref:questionLabel(current),title:tr(current.title)});else svg=window.TriggleDraw.drawSimple(current.diagram||'identity');graphic={html:svg,caption:lang==='ta'?'படம் விளக்கத்திற்காக மட்டுமே; அளவுப்படி இல்லாமல் இருக்கலாம்.':'Original conceptual illustration; not necessarily drawn to scale.'}}
   mountFigure($('diagramContent'),graphic.html,current);

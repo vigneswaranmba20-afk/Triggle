@@ -54,7 +54,7 @@ async function checkGeometry(page, id) {
       const link = page.locator('.hub-exercise-link[data-exercise="3.2"]');
       assert.equal(await link.count(), 1);
       await link.click();
-      assert.equal(await page.locator('.hub-section-card[data-hub-section="examples"]').count(), 0);
+      assert.equal(await page.locator('.hub-section-card[data-hub-section="examples"]:visible').count(), 0);
       for (const [i, record] of batch.records.entries()) {
         assert.equal(new URL(page.url()).searchParams.get('question'), record.id);
         const card = page.locator('#lessonCard');
