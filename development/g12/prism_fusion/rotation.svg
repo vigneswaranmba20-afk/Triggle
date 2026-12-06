@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 225">
+  <title>A clockwise quarter-turn followed by doubling</title>
+  <desc>On equal scales, a clockwise quarter-turn sends (3, 2) to (2, −3). Moving twice as far along the same ray gives (4, −6).</desc>
+  <rect width="280" height="225" rx="12" fill="#f5faf8"/>
+  <g stroke="#536963" fill="none">
+    <path d="M20 65H248l-5-4m5 4-5 4M108 211V12l-4 5m4-5 4 5"/>
+  </g>
+  <path d="M108 65l54-36m-54 36 72 108" fill="none" stroke="#17684b" stroke-width="2"/>
+  <path d="M162 29A64.9 64.9 0 0 1 144 119m1-9-1 9 9-3" fill="none" stroke="#703c00" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <g fill="#142d25">
+    <circle cx="162" cy="29" r="4"/><circle cx="144" cy="119" r="4"/><circle cx="180" cy="173" r="4"/>
+    <g font-size="13" font-family="system-ui,sans-serif">
+      <text x="254" y="69">Re</text><text x="116" y="17">Im</text><text x="93" y="80">0</text>
+      <text x="170" y="30">(3, 2)</text><text x="156" y="120">(2, −3)</text><text x="189" y="178">(4, −6)</text>
+    </g>
+  </g>
+</svg>

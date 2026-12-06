@@ -440,3 +440,10 @@ body:lang(ta) .grid .link{font-size:.84rem}
 .prism-bridge{margin-top:.6rem;border-top:1px solid var(--bond-border);padding-top:.55rem}
 .prism-explore{width:100%;background:var(--text-primary);color:#fff}
 .prism-explore:hover{background:var(--text-navigation);color:#fff}
+
+/* Keep the review player at its intrinsic ratio even on short screens. */
+[data-fusion-media] .prism-video:not(:fullscreen){width:min(100%,360px,36.5625vh);height:auto;max-height:none}
+.fusion-diagram{margin:1rem auto 0;max-width:30rem}
+.fusion-diagram img{display:block;width:min(100%,280px);height:auto;margin:auto}
+.fusion-diagram figcaption{margin-top:.5rem;font-size:.9rem}
+.fusion-powers .lab-chip,.fusion-powers .cx-ctrl input,.fusion-powers > button{min-height:44px}
