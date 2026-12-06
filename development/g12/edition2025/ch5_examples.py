@@ -620,8 +620,8 @@ def records():
            [b("A semielliptical archway over a one-way road has a height of 3 m and a width of 12 m. The truck has a width of 3 m and a height of 2.7 m. Will the truck clear the opening of the archway? (Fig. 5.6)",
               "ஒருவழிப்பாதையில் உள்ள அரை நீள்வட்ட வளைவின் உயரம் 3 மீ மற்றும் அகலம் 12 மீ. ஒரு சரக்கு வாகனத்தின் அகலம் 3 மீ மற்றும் உயரம் 2.7 மீ எனில் இந்த வாகனம் வளைவின் வழி செல்ல முடியுமா? (படம் 5.6)")],
            [
-               b("Place the centre of the roadway at «(0, 0)». Then «a = 6» and «b = 3», so the arch satisfies «\\dfrac{x^2}{36} + \\dfrac{y^2}{9} = 1» («y \\ge 0»).",
-                 "சாலையின் நடுப்புள்ளியை «(0, 0)» என்க. «a = 6, b = 3» என்பதால் «\\dfrac{x^2}{36} + \\dfrac{y^2}{9} = 1».",
+               b("Centre the truck in the opening as shown, with the road midpoint at «(0, 0)». Then «a = 6» and «b = 3», so the arch satisfies «\\dfrac{x^2}{36} + \\dfrac{y^2}{9} = 1» («y \\ge 0»).",
+                 "படத்தில் உள்ளபடி வாகனத்தை வளைவின் நடுவில் வைத்து, சாலையின் நடுப்புள்ளியை «(0, 0)» என்க. «a = 6, b = 3» என்பதால் «\\dfrac{x^2}{36} + \\dfrac{y^2}{9} = 1».",
                  r"\text{At } x = 1.5 = \dfrac{3}{2}:\quad \dfrac{(3/2)^2}{36} + \dfrac{y^2}{9} = 1 \implies y^2 = 9\left(1 - \dfrac{1}{16}\right) = \dfrac{135}{16}"),
                b("Take the positive root and compare with the truck's height «2.7\\text{ m}».",
                  "நேர்ம வர்க்கமூலம் எடுத்து «2.7\\text{ மீ}» உடன் ஒப்பிடுக.",

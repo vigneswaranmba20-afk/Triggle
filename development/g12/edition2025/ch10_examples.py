@@ -574,7 +574,7 @@ def records():
                  r"\dfrac{dx}{dt} = (10 \times 5) - 10\left(\dfrac{x}{1000}\right) = 50 - 0.01x = -0.01(x - 5000)"),
                b("Separate variables, integrate, and apply «x(0) = 100».",
                  "மாறிகளைப் பிரித்துத் தொகையிட்டு «x(0) = 100»-ஐப் பயன்படுத்துக.",
-                 r"\begin{aligned} \dfrac{dx}{x - 5000} &= -0.01\,dt \implies \log|x - 5000| = -0.01t + \log C \\ x(t) &= 5000 + C e^{-0.01t} \\ x(0) = 100 &\implies 100 = 5000 + C \implies C = -4900 \\ x(t) &= 5000 - 4900 e^{-0.01t}\text{ grams} \end{aligned}")
+                 r"\begin{aligned} \dfrac{dx}{x - 5000} &= -0.01\,dt \implies \log|x - 5000| = -0.01t + K \\ x(t) &= 5000 + C e^{-0.01t},\quad C=\pm e^K \\ x(0) = 100 &\implies 100 = 5000 + C \implies C = -4900 \\ x(t) &= 5000 - 4900 e^{-0.01t}\text{ grams} \end{aligned}")
            ],
            [
                b("As «t \\to \\infty», «x(t) \\to 5000\\text{ g}», matching the steady-state concentration «5\\text{ g/L} \\times 1000\\text{ L}».",
