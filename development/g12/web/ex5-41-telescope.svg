@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220">
+  <rect width="260" height="220" fill="#ffffff" rx="8"/>
+  <line x1="130" y1="210" x2="130" y2="12" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+  <polyline points="37.6,188.3 44.2,190.0 50.8,191.7 57.4,193.2 64.0,194.5 70.6,195.7 77.2,196.9 83.8,197.8 90.4,198.7 97.0,199.4 103.6,200.0 110.2,200.4 116.8,200.7 123.4,200.9 130.0,201.0 136.6,200.9 143.2,200.7 149.8,200.4 156.4,200.0 163.0,199.4 169.6,198.7 176.2,197.8 182.8,196.9 189.4,195.7 196.0,194.5 202.6,193.2 209.2,191.7 215.8,190.0 222.4,188.3" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  <polyline points="76.0,3.9 81.4,10.3 86.8,16.4 92.2,22.3 97.6,27.6 103.0,32.5 108.4,36.7 113.8,40.2 119.2,42.8 124.6,44.5 130.0,45.0 135.4,44.5 140.8,42.8 146.2,40.2 151.6,36.7 157.0,32.5 162.4,27.6 167.8,22.3 173.2,16.4 178.6,10.3 184.0,3.9" fill="none" stroke="#9333ea" stroke-width="2.2"/>
+  <circle cx="130" cy="33" r="3" fill="#dc2626"/><text x="137" y="34" font-family="serif" font-size="10.5" fill="#dc2626">F₁(0, 6)</text>
+  <circle cx="130" cy="45" r="2.8" fill="#9333ea"/><text x="137" y="54" font-family="serif" font-size="10" fill="#9333ea">V₂(0, 5)</text>
+  <circle cx="130" cy="177" r="3" fill="#dc2626"/><text x="137" y="177" font-family="serif" font-size="10.5" fill="#dc2626">F₂(0, -6)</text>
+  <circle cx="130" cy="201" r="2.8" fill="#2563eb"/><text x="137" y="205" font-family="serif" font-size="10" fill="#2563eb">V₁(0, -8)</text>
+</svg>
