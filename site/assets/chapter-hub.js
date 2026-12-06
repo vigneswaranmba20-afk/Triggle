@@ -719,13 +719,14 @@
   }
   function mount(root,opts){
     if(!root||!opts?.chapter)return;
-    const {chapter,grade,lang,section,questions,sources,onSection,onQuestion,onClass,initialConcept,orderedExercises}=opts;
+    const {chapter,grade,lang,section,questions,sources,onSection,onQuestion,onClass,initialConcept,orderedExercises,orderedExamples}=opts;
     const ta=lang==='ta';
     const sharedLayout=grade===9||grade===10;
+    const showWorkedExamples=grade===10;
     const t=texts[lang==='ta'?'ta':'en'];
     const chapterTypeset=s=>typeset(grade===9?(window.TriggleG9Math?.text(s)??s):s);
     const text=obj=>typeof obj==='string'?obj:(obj?.[lang]||obj?.en||'');
-    const sets=categorized(questions); // Examples stay archived in source, outside student navigation.
+    const sets=categorized(questions); // Examples stay archived in Grades 9/11/12; restored for Grade 10.
     const matrixConcepts=chapter.id==='g12-ch1'&&lang==='en'&&window.TriggleMatrixConcepts;
     const grade9Concepts=grade9Stages(chapter.id);
     const statistics=chapter.id==='g9-ch8'&&window.TriggleStatisticsConcepts;
@@ -738,9 +739,10 @@
       const choices=(stage.quiz||stage).choices;
       return !(stage.activity?.options&&stage.check)&&Array.isArray(choices)&&choices.length>0;
     });
-    const counts={concepts:stages.length,examples:sets.examples.length,exercises:sets.exercises.length,quizzes:inlineChecks||matrixConcepts?0:quizStages.length,activities:activityEntries.length};
-    const symbols={concepts:'concept',exercises:'exercises',quizzes:'check',activities:'explore'};
-    const available={concepts:stages.length>0,examples:counts.examples>0,exercises:counts.exercises>0,quizzes:counts.quizzes>0,activities:counts.activities>0};
+    const exampleItems=showWorkedExamples?(orderedExamples?.length?orderedExamples:sets.examples):[];
+    const counts={concepts:stages.length,examples:exampleItems.length,exercises:sets.exercises.length,quizzes:inlineChecks||matrixConcepts?0:quizStages.length,activities:activityEntries.length};
+    const symbols={concepts:'concept',examples:'solution',exercises:'exercises',quizzes:'check',activities:'explore'};
+    const available={concepts:stages.length>0,examples:showWorkedExamples&&counts.examples>0,exercises:counts.exercises>0,quizzes:counts.quizzes>0,activities:counts.activities>0};
     const practice=sharedLayout?(ta?'பலவுள் தெரிவுப் பயிற்சி':'MCQ Practice'):t.quizzes;
     const labelFor=kind=>({concepts:t.concepts,examples:t.examples,exercises:t.exercises,quizzes:practice,activities:t.activities})[kind];
     const countFor=kind=>available[kind]?
@@ -823,11 +825,7 @@
     }
     root.append(heading);
     if(!section){
-      const menu=document.createElement('nav');menu.className='hub-section-menu';
-      menu.setAttribute('aria-label',t.navigation);
-      const grid=document.createElement('div');grid.className='hub-section-grid';
-      const cards=sharedLayout?['concepts','quizzes'].filter(kind=>available[kind]):kinds;
-      cards.forEach(kind=>{
+      const makeSectionCard=kind=>{
         const b=document.createElement('button');b.type='button';b.dataset.hubSection=kind;
         b.className='hub-section-card'+(available[kind]?'':' is-upcoming');
         const count=sharedLayout&&kind==='concepts'
@@ -838,8 +836,15 @@
           '<span class="hub-section-count">'+e(count)+'</span>'+
           '<span class="hub-section-arrow" aria-hidden="true">'+(window.TriggleGlyph?.icon('next')||'→')+'</span>';
         b.addEventListener('click',()=>onSection(kind));
-        grid.append(b);
-      });
+        return b;
+      };
+      const menu=document.createElement('nav');menu.className='hub-section-menu';
+      menu.setAttribute('aria-label',t.navigation);
+      const grid=document.createElement('div');grid.className='hub-section-grid';
+      const cards=sharedLayout
+        ?(showWorkedExamples?['concepts','examples'].filter(kind=>available[kind]):['concepts','quizzes'].filter(kind=>available[kind]))
+        :kinds;
+      cards.forEach(kind=>grid.append(makeSectionCard(kind)));
       if(cards.length){menu.append(grid);root.append(menu);}
       if(sharedLayout){
         const index=exerciseGrid();
@@ -849,6 +854,14 @@
           const count=index.childElementCount;
           exerciseHeading.textContent=t.exercises+' · '+count;
           root.append(exerciseHeading,index);
+        }
+        if(showWorkedExamples&&available.quizzes){
+          const practiceMenu=document.createElement('nav');practiceMenu.className='hub-section-menu';
+          practiceMenu.setAttribute('aria-label',practice);
+          const practiceGrid=document.createElement('div');practiceGrid.className='hub-section-grid';
+          practiceGrid.append(makeSectionCard('quizzes'));
+          practiceMenu.append(practiceGrid);
+          root.append(practiceMenu);
         }
       }
       if(!sharedLayout){
@@ -904,6 +917,29 @@
         // Textbook Thinking Corners and Activities are a separate chapter destination,
         // not a repeated appendix on the Concepts page.
       }else{info(t.noneConcept);}
+    }
+    if(section==='examples'&&showWorkedExamples){
+      if(!exampleItems.length){
+        info(t.noneWorked);
+      }else{
+        const group=document.createElement('div');group.className='hub-question-group';
+        const diffLabels=ta?{easy:'எளிது',medium:'நடுத்தரம்',difficult:'கடினம்'}:{easy:'Easy',medium:'Medium',difficult:'Difficult'};
+        for(const item of exampleItems){
+          const button=document.createElement('button');button.type='button';button.className='hub-question';
+          button.dataset.questionId=item.id;
+          const diff=window.TriggleDifficulty?.get?.(item);
+          const diffText=diff&&diffLabels[diff.level]?' · '+diffLabels[diff.level]:'';
+          const lbl=document.createElement('span');lbl.className='hub-question-label';
+          lbl.textContent=text(item.label)+diffText;
+          const ttl=document.createElement('span');ttl.className='hub-question-title';
+          ttl.textContent=text(item.title);
+          const arr=document.createElement('span');arr.className='hub-question-arrow';arr.textContent='›';arr.setAttribute('aria-hidden','true');
+          button.append(lbl,ttl,arr);
+          button.addEventListener('click',()=>onQuestion(item));
+          group.append(button);
+        }
+        panel.append(group);
+      }
     }
     if(section==='activities'&&activityEntries.length&&window.TriggleTextbookActivities){
       window.TriggleTextbookActivities.mount(panel,chapter,lang);
