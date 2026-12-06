@@ -17,6 +17,7 @@ on:
       - 'site/assets/discovery.js'
       - 'site/assets/home-studio.css'
       - '.github/workflows/deploy.yml'
+      - 'site/tools/ci/release-manifest.py'
   workflow_run:
     workflows: ["Triggle risk-based quality"]
     branches: [main]
@@ -103,35 +104,6 @@ jobs:
           github-token: ${{ github.token }}
           path: cf-artifact
 
-      - name: Extract and validate immutable static release
-        if: steps.freshness.outputs.deploy == 'true'
-        shell: bash
-        run: |
-          set -euo pipefail
-          python3 - <<'PY'
-          from pathlib import Path, PurePosixPath
-          import tarfile
-          out = Path("cf-release")
-          out.mkdir()
-          with tarfile.open("cf-artifact/artifact.tar", "r:") as archive:
-              entries = archive.getmembers()
-              for entry in entries:
-                  path = PurePosixPath(entry.name)
-                  assert not path.is_absolute() and ".." not in path.parts, entry.name
-                  assert entry.isfile() or entry.isdir(), entry.name
-                  if entry.isfile():
-                      assert entry.size <= 25 * 1024 * 1024, f"Pages file exceeds 25 MiB: {entry.name}"
-              assert sum(entry.isfile() for entry in entries) <= 20000, "Pages free-plan file count exceeded"
-              archive.extractall(out, filter="data")
-          for name in ("index.html", "site/index.html", "site/manifest.webmanifest",
-                       "site/service-worker.js", "site/dashboard/index.html",
-                       "site/teacher-review.html", "site/data/class-9.js", "site/assets/app.js"):
-              file = out / name
-              assert file.is_file() and file.stat().st_size > 0, name
-          assert list((out / "site/assets").glob("student-*.*.*")), "Optimized student packs absent"
-          print("PASS: verified static release extracted and within Pages limits")
-          PY
-
       - name: Check out trusted release tools only after freshness check
         if: steps.freshness.outputs.deploy == 'true'
         uses: actions/checkout@v4
@@ -139,6 +111,29 @@ jobs:
           ref: ${{ github.event.workflow_run.head_sha }}
           path: release-tools
           persist-credentials: false
+
+      - name: Download the matching verified Pages manifest
+        if: steps.freshness.outputs.deploy == 'true'
+        uses: actions/download-artifact@v4
+        with:
+          name: pages-manifest-${{ github.event.workflow_run.run_attempt }}
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+          path: cf-manifest
+
+      - name: Verify exact Pages bytes before creating the distinct Cloudflare target
+        if: steps.freshness.outputs.deploy == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git -C release-tools rev-parse HEAD)" = "$RELEASE_SHA"
+          python3 release-tools/site/tools/ci/release-manifest.py unpack cf-release \
+            cf-manifest/pages-manifest.json "$RELEASE_SHA" cf-artifact/artifact.tar
+          for name in index.html site/index.html site/manifest.webmanifest site/service-worker.js \
+                      site/dashboard/index.html site/teacher-review.html site/data/class-9.js site/assets/app.js; do
+            test -s "cf-release/$name"
+          done
+          compgen -G 'cf-release/site/assets/student-*.*.*' >/dev/null
 
       - name: Select access mode from the verified release
         if: steps.freshness.outputs.deploy == 'true'
@@ -199,6 +194,7 @@ jobs:
       - name: Sync Grade 12 runtime secrets and deploy verified release with worker
         if: steps.final_head.outputs.deploy == 'true'
         env:
+          GH_TOKEN: ${{ github.token }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID || secrets.R2_ACCOUNT_ID }}
           G12_ACCESS_CODE: ${{ secrets.G12_ACCESS_CODE }}
@@ -229,6 +225,7 @@ jobs:
           PY
           "$RUNNER_TEMP/triggle-cf-cli/node_modules/.bin/wrangler" pages secret bulk "$secrets_file" --project-name="$CF_PROJECT"
           rm -f "$secrets_file"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" = "$RELEASE_SHA"
           "$RUNNER_TEMP/triggle-cf-cli/node_modules/.bin/wrangler" pages deploy cf-release --project-name="$CF_PROJECT" --branch=main --commit-hash="$RELEASE_SHA" --commit-dirty=false
 
       - name: Verify deployed bytes and live Grade 12 server-side auth independently

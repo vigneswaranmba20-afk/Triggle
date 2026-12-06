@@ -1,0 +1,150 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+const {test} = require('node:test');
+const {tasks, digest, scriptCommands} = require('./registry.cjs');
+const {classify, diff, git, parseDiff} = require('./change-plan.cjs');
+const {createPlan, expectedJobs, selectBase, verifyEvidence, verifyPlan} = require('./hyperdrive.cjs');
+const {schedule, runner} = require('./schedule.cjs');
+
+const original = 'fbfd5ef162ddb82ae6a53ba9d4c821675ea19ba5';
+const sha = '1'.repeat(40);
+const ctx = {sha, runId: '42', attempt: 1, event: 'pull_request', repository: 'owner/repo'};
+const plan = createPlan(ctx, {baseline: null, reason: 'Missing trusted base', history: []});
+
+function edit(file, overrides = {}) {
+  return {status: 'M', paths: [file], fromMode: '100644', toMode: '100644', binary: false, ...overrides};
+}
+
+test('all source inventory occurs once, including standalone and dual-engine checks', () => {
+  assert.equal(new Set(tasks.map(task => task.id)).size, tasks.length);
+  const browser = tasks.filter(task => task.group === 'browser');
+  for (const command of [...scriptCommands('test:browser'), ...scriptCommands('test:webkit')]) {
+    assert.equal(browser.filter(task => task.command === command).length, 1, command);
+  }
+  for (const command of scriptCommands('test')) {
+    assert.equal(tasks.filter(task => task.group === 'core' && task.command === command).length, 1, command);
+  }
+  for (const command of scriptCommands('test:webkit')) {
+    assert.deepEqual(browser.find(task => task.command === command).engines, ['webkit']);
+  }
+  assert(browser.some(task => task.id === 'pages-staged'));
+  assert(tasks.some(task => task.command.includes('test_auth_security.mjs')));
+  assert(tasks.some(task => task.command.includes('infinity/test_content.py')));
+  assert.deepEqual(verifyPlan(plan, ctx), plan);
+});
+
+test('Git delimits binary data, unusual path names, mode changes, renames and deletions', () => {
+  const name = 'video name\nwith tabs\t.mp4';
+  const raw = ':100644 100644 a b R90\0old\0' + name + '\0' +
+    ':100644 000000 a 0 D\0deleted\0:100644 100755 a a M\0script\0';
+  const numstat = '-\t-\t\0old\0' + name + '\u00000\t1\tdeleted\u00000\t0\tscript\0';
+  const changes = parseDiff(Buffer.from(raw), Buffer.from(numstat));
+  assert.deepEqual(changes, [
+    edit('old', {status: 'R', paths: ['old', name], binary: true}),
+    edit('deleted', {status: 'D', toMode: '000000'}),
+    edit('script', {toMode: '100755'}),
+  ]);
+  assert.throws(() => parseDiff(Buffer.from(raw.slice(0, -1)), Buffer.from(numstat)));
+  assert.equal(classify(changes).tier, 'Fortress');
+});
+
+test('scope projections include dependencies, and unproven coverage fails closed', () => {
+  const rows = [
+    ['development/g12/edition2025/difficulty.json', 'Express'],
+    ['development/g12/web/reader.css', 'Precision'],
+    ['site/videos/approved-lesson.mp4', 'Fortress'],
+    ['site/data/video-lessons.json', 'Fortress'],
+    ['site/data/textbook-examples/g10-ch1.js', 'Fortress'],
+    ['site/data/textbook-exercises/g10-ch7-ex7-5.js', 'Fortress'],
+    ['development/g12/edition2025/worked-examples.json', 'Fortress'],
+    ['site/assets/g12-chapter-icon.svg', 'Fortress'],
+    ['site/assets/chapter-hub.css', 'Fortress'],
+    ['development/g12/web/reader.js', 'Fortress'],
+    ['development/g12/infinity/infinity.js', 'Fortress'],
+    ['site/exam-papers/index.html', 'Fortress'],
+    ['site/assets/graph-engine.js', 'Fortress'],
+    ['site/service-worker.js', 'Fortress'],
+    ['site/tools/student_service_worker.js', 'Fortress'],
+    ['site/tools/test_g10_ch7_ex75.cjs', 'Fortress'],
+    ['package-lock.json', 'Fortress'],
+    ['teacher-review/firestore.rules', 'Fortress'],
+    ['.github/workflows/smart-ci.yml', 'Fortress'],
+    ['unmapped-new-module', 'Fortress'],
+  ];
+  for (const [file, tier] of rows) assert.equal(classify([edit(file)]).tier, tier, file);
+  const difficulty = classify([edit(rows[0][0])]);
+  for (const task of tasks.filter(task => task.group === 'g12-preview' || task.id === 'pages-staged')) {
+    assert(difficulty.ids.includes(task.id), task.id);
+  }
+  assert.equal(classify([edit(rows[0][0]), edit(rows[1][0])]).tier, 'Precision');
+  assert.equal(classify([edit(rows[0][0]), edit(rows[2][0], {binary: true})]).ids.length, tasks.length);
+});
+
+test('replay Spectrum and distinguish a service-worker revision from a semantic edit', () => {
+  // CI needs a full clone for historical replays. Shallow local clones still run synthetic tests.
+  let parent;
+  try {
+    parent = git(['rev-parse', '--verify', original + '^1']).toString().trim();
+  } catch {
+    return;
+  }
+  const changes = diff(parent, original);
+  const result = classify(changes, parent, original);
+  assert.equal(result.tier, 'Fortress');
+  assert.equal(result.ids.length, tasks.length);
+  assert(result.reasons.some(reason => reason.includes('development/g12/web/reader.js')));
+  assert(result.reasons.some(reason => reason.includes('site/exam-papers/')));
+  assert(result.reasons.some(reason => reason.includes('site/tools/student_service_worker.js')));
+});
+
+test('invalid, missing and forced baselines cannot establish trust', () => {
+  const mustNotDiscover = () => assert.fail('An invalid push must not query history');
+  const push = {...ctx, event: 'push'};
+  assert.equal(selectBase(push, mustNotDiscover, {forced: true}).baseline, null);
+  assert.equal(selectBase(push, mustNotDiscover, {ref: 'refs/heads/main', after: sha, before: '0'.repeat(40), forced: false}).baseline, null);
+  assert.equal(selectBase(ctx, mustNotDiscover, {}).baseline, null);
+  const missing = createPlan(ctx, {baseline: {sha}, history: []}, 'web', () => {throw Error('Missing history');});
+  assert.equal(missing.base, null);
+  assert.equal(missing.projection.tier, 'Fortress');
+  assert.equal(createPlan({...ctx, event: 'workflow_dispatch'}, {history: []}, 'android').projection.tier, 'Release');
+});
+
+test('uncorroborated artifacts cannot alter inventory or omit setup', () => {
+  const browser = tasks.filter(task => task.group === 'browser');
+  const initial = schedule(browser);
+  const forged = {sha, runId: '42', attempt: 1, metrics: {version: 1, sha, digest, runId: '42', attempt: 1,
+    lanes: [{id: 'browser-0', setupClass: 'chromium', runner, setupMs: 1, results: [
+      {id: browser[0].id, outcome: 'passed', ms: 200},
+    ]}]}};
+  assert.deepEqual(initial, schedule(browser, [forged]));
+  assert.deepEqual(initial, schedule(browser));
+  assert(initial.lanes.length <= 4);
+  assert.equal(initial.lanes.flatMap(lane => lane.tests).length, browser.length);
+  const valid = structuredClone(forged);
+  valid.metrics.lanes = initial.lanes.map(lane => ({id: lane.id, setupClass: lane.setupClass, runner,
+    setupMs: 10000, results: lane.tests.map(id => ({id, outcome: 'passed', ms: 15000}))}));
+  assert.notDeepEqual(initial, schedule(browser, [valid]));
+});
+
+test('gate rejects skipped, failed, cancelled, incomplete, duplicate and stale evidence', () => {
+  const results = expectedJobs(plan);
+  const records = plan.lanes.map(lane => ({
+    version: 1, id: lane.id, sha, digest, runId: '42', attempt: 1,
+    planHash: 'hash', runner, setupClass: lane.setupClass, setupMs: 1, testMs: 2,
+    results: lane.tests.map(id => ({id, outcome: 'passed', ms: 1})),
+  }));
+  verifyEvidence(plan, 'hash', records, results);
+  for (const invalid of ['skipped', 'failure', 'cancelled', 'timed_out']) {
+    assert.throws(() => verifyEvidence(plan, 'hash', records, {...results, 'full-browser': invalid}));
+  }
+  assert.throws(() => verifyEvidence(plan, 'hash', records, {...results, 'android-audit': 'success'}));
+  assert.throws(() => verifyEvidence(plan, 'hash', records.slice(1), results));
+  assert.throws(() => verifyEvidence(plan, 'hash', [records[1], ...records.slice(1)], results));
+  for (const stale of [{attempt: 2}, {sha: '2'.repeat(40)}, {planHash: 'forged'}, {results: []}]) {
+    assert.throws(() => verifyEvidence(plan, 'hash', [{...records[0], ...stale}, ...records.slice(1)], results));
+  }
+  const incomplete = structuredClone(plan);
+  incomplete.lanes.at(-1).tests.pop();
+  assert.throws(() => verifyPlan(incomplete, ctx));
+});

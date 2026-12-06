@@ -239,12 +239,15 @@ async function navigateOffline(browser, base) {
 }
 
 (async () => {
-  const temp = await fs.mkdtemp(path.join(os.tmpdir(),'triggle-student-'));
+  const staged = process.argv[2];
+  const temp = staged ? null : await fs.mkdtemp(path.join(os.tmpdir(),'triggle-student-'));
   let source, generated, browser;
   try {
-    await fs.cp(site,temp,{recursive:true});
-    buildStudentRelease(temp);
-    [source, generated] = await Promise.all([server(),server(temp)]);
+    if (temp) {
+      await fs.cp(site,temp,{recursive:true});
+      buildStudentRelease(temp);
+    }
+    [source, generated] = await Promise.all([server(),server(staged || temp)]);
     browser = await chromium.launch(launchOptions());
     await compareChapters(browser,source.base,generated.base);
     await navigateOffline(browser,generated.base);
@@ -257,6 +260,6 @@ async function navigateOffline(browser, base) {
   } finally {
     await browser?.close();
     await Promise.all([source?.close(),generated?.close()]);
-    await fs.rm(temp,{recursive:true,force:true});
+    if (temp) await fs.rm(temp,{recursive:true,force:true});
   }
 })().catch(error=>{console.error(error);process.exitCode=1;});

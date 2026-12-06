@@ -1,0 +1,119 @@
+#!/usr/bin/env bash
+set -euo pipefail
+WORK="${HYPERDRIVE_WORK:-${RUNNER_TEMP:-/tmp}/triggle-hyperdrive}"
+mkdir -p "$WORK"
+
+stage_pages() {
+set -a
+source development/g12/production.env
+set +a
+mkdir -p "$PAGES_STAGE"/site "$PAGES_STAGE"/dashboard
+cp -a site/. "$PAGES_STAGE"/site/
+TRIGGLE_G12_HOME_CARD=1 node site/tools/build_student_release.cjs "$PAGES_STAGE"/site
+mkdir -p "$PAGES_STAGE"/site/g12-preview
+cat > "$PAGES_STAGE"/site/g12-preview/index.html <<'HTML'
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Class 12 · Samacheer Maths</title><meta http-equiv="refresh" content="0;url=https://samacheermaths.in/site/g12-preview/"><script>location.replace('https://samacheermaths.in/site/g12-preview/'+location.search+location.hash);</script></head><body><p>Class 12 is available only through <a href="https://samacheermaths.in/site/g12-preview/">samacheermaths.in</a>.</p></body></html>
+HTML
+cat > "$PAGES_STAGE"/site/g12-preview/sw.js <<'JS'
+'use strict';
+self.addEventListener('install',e=>e.waitUntil(self.skipWaiting()));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('samacheer-g12-preview-'))await caches.delete(k);await self.clients.claim();})()));
+self.addEventListener('fetch',()=>{});
+JS
+cp index.html teacher-review.html robots.txt "$PAGES_STAGE"/
+cp "$PAGES_STAGE"/site/sitemap.xml "$PAGES_STAGE"/sitemap.xml
+python3 - <<'PY'
+from pathlib import Path
+from os import environ
+p = Path(environ["PAGES_STAGE"]) / "index.html"
+t = p.read_text(encoding="utf-8")
+marker = '  <meta name="robots" content="noindex,follow" data-github-pages-mirror>\n'
+assert "</head>" in t and marker not in t
+p.write_text(t.replace("</head>", marker + "</head>", 1), encoding="utf-8")
+PY
+cp dashboard/index.html "$PAGES_STAGE"/dashboard/
+test -s "$PAGES_STAGE"/site/dashboard/index.html
+test -s "$PAGES_STAGE"/site/teacher-review.html
+test -s "$PAGES_STAGE"/site/g12-preview/index.html
+test -s "$PAGES_STAGE"/site/g12-preview/sw.js
+test ! -e "$PAGES_STAGE"/site/g12-preview/questions.json
+test ! -e "$PAGES_STAGE"/site/data/class-12.js
+test -s "$PAGES_STAGE"/robots.txt
+test -s "$PAGES_STAGE"/sitemap.xml
+}
+
+stage_g12() {
+mkdir -p "$G12_STAGE"/site "$G12_STAGE"/dashboard "$G12_SCREENSHOTS"
+cp -a site/. "$G12_STAGE"/site/
+TRIGGLE_G12_PREVIEW=1 node site/tools/build_student_release.cjs "$G12_STAGE"/site
+cp index.html teacher-review.html robots.txt "$G12_STAGE"/
+cp "$G12_STAGE"/site/sitemap.xml "$G12_STAGE"/sitemap.xml
+cp dashboard/index.html "$G12_STAGE"/dashboard/
+python3 site/tools/adapt_cloudflare_release.py "$G12_STAGE"
+node --input-type=module --check < "$G12_STAGE"/_worker.js
+}
+
+trace_render() {
+if ! command -v ffmpeg >/dev/null || ! fc-list | grep -F 'DejaVu Sans' >/dev/null; then
+  sudo apt-get update -qq
+  sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+fi
+python3 -m pip install --quiet -r site/video-factory/requirements.txt
+python3 site/tools/trace_video_factory.py render \
+  --mode demo --width 360 --height 640 --fps 8 \
+  --limit-beats 2 --output "$WORK/trace-video-ci" --cache "$WORK/trace-video-cache"
+python3 - "$WORK/trace-video-ci/result.json" <<'PYTHON'
+import json
+import sys
+from pathlib import Path
+result = json.loads(Path(sys.argv[1]).read_text())
+assert result['mode'] == 'demo' and result['publishable'] is False
+assert len(result['beats']) == 2 and result['durationSeconds'] > 5
+print('PASS TRACE smoke: real MP4 and AAC, full media provenance, nonpublishable demo')
+PYTHON
+}
+
+
+infinity_browser() {
+  local engine="$1" review="$WORK/infinity-review"
+  local -a args=()
+  if [[ "$engine" == webkit ]]; then
+    args+=(--webkit)
+  fi
+  python3 development/g12/build.py --infinity-review "$review"
+  if [[ "$engine" == chromium ]]; then
+    cmp "$review/questions.json" "$G12_STAGE/site/g12-preview/questions.json"
+  fi
+  # Port 0 lets the OS allocate a private port for each concurrently running lane.
+  python3 -u -m http.server 0 --bind 127.0.0.1 --directory "$review" > "$WORK/infinity-server.log" 2>&1 &
+  infinity_pid=$!
+  trap 'kill "$infinity_pid" 2>/dev/null || true' EXIT
+  local port=""
+  for ((attempt=0; attempt<30; attempt++)); do
+    port="$(sed -nE 's/^Serving HTTP on .* port ([0-9]+) .*/\1/p' "$WORK/infinity-server.log")"
+    if [[ "$port" =~ ^[0-9]+$ ]]; then
+      curl -fsS -o /dev/null "http://127.0.0.1:$port/"
+      node development/g12/infinity/test_release_browser.cjs "http://127.0.0.1:$port/" "${args[@]}"
+      return
+    fi
+    kill -0 "$infinity_pid"
+    sleep 0.2
+  done
+  cat "$WORK/infinity-server.log" >&2
+  return 1
+}
+
+case "${1:-}" in
+  trace-render) trace_render ;;
+  g12-stage) stage_g12 ;;
+  infinity-chromium) infinity_browser chromium ;;
+  infinity-webkit) infinity_browser webkit ;;
+  pages)
+    stage_pages
+    python3 site/tools/ci/release-manifest.py write "$PAGES_STAGE" "$WORK/pages-manifest.json" "$GITHUB_SHA"
+    node site/tools/test_student_release_browser.cjs "$PAGES_STAGE/site"
+    python3 site/tools/ci/release-manifest.py verify "$PAGES_STAGE" "$WORK/pages-manifest.json" "$GITHUB_SHA"
+    ;;
+  *) echo 'Unknown Hyperdrive task' >&2; exit 1 ;;
+esac

@@ -9,6 +9,14 @@ on:
       version_code:
         description: 'Android versionCode (defaults to the source version)'
         required: false
+  workflow_call:
+    inputs:
+      version_name:
+        type: string
+        required: false
+      version_code:
+        type: string
+        required: false
   pull_request:
     branches: [main]
     paths:
