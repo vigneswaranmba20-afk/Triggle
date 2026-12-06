@@ -1,18 +1,17 @@
-
 name: Publish Triggle from source
 
 on:
   workflow_call:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   actions: read
   id-token: write
 
 concurrency:
   group: triggle-pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   publish:
@@ -21,103 +20,39 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout repository
+      - name: Refuse non-production or superseded publication
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$GITHUB_EVENT_NAME" = push
+          test "$GITHUB_REF" = refs/heads/main
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" = "$GITHUB_SHA"
+
+      - name: Checkout validated release tools
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          persist-credentials: false
 
-      - name: Import the current website once
-        shell: bash
-        run: |
-          if [ ! -f site/index.html ]; then
-            mkdir -p site
-            unzip -q Triggle_v124_Complete_Website.zip -d site
-            python3 - <<'PY'
-          from pathlib import Path
-          p=Path('site/assets/app.js')
-          t=p.read_text(encoding='utf-8')
-          start=t.index('   let s=esc(str).replace(/')
-          end=t.index('\n   s=s.replace(/([²³⁴])',start)
-          patch=r'''   let s=esc(str);
-             s=s.replace(/\(\s*\[\[([^\]|]+)\|([^\]]+)\]\]\s*\)([²³⁴])/g,
-               (_m,n,d,p)=>stash('<math xmlns="http://www.w3.org/1998/Math/MathML" class="mathml-brackets"><mstyle displaystyle="true"><msup><mrow><mo stretchy="true">(</mo><mfrac><mtext>'+n+'</mtext><mtext>'+d+'</mtext></mfrac><mo stretchy="true">)</mo></mrow><mn>'+({'²':2,'³':3,'⁴':4}[p])+'</mn></msup></mstyle></math>'));
-             s=s.replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g,(_m,n,d)=>stash('<span class="frac"><span>'+esc(n)+'</span><span>'+esc(d)+'</span></span>'));'''
-          t=t[:start]+patch+t[end:]
-          p.write_text(t,encoding='utf-8')
-          css=Path('site/assets/app.css')
-          css.write_text(css.read_text(encoding='utf-8')+'\n.mathml-brackets{display:inline-block;vertical-align:middle;font-size:1.4em;white-space:nowrap;margin:0 .07em}\n',encoding='utf-8')
-          html=Path('site/index.html')
-          html.write_text(html.read_text(encoding='utf-8').replace('?v=127','?v=128').replace('v1.27','v1.28'),encoding='utf-8')
-          sw=Path('site/service-worker.js')
-          sw.write_text(sw.read_text(encoding='utf-8').replace('triggle-shell-v1.27','triggle-shell-v1.28'),encoding='utf-8')
-          PY
-            node --check site/assets/app.js
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -f site/
-            git commit -m "Store Triggle v1.28 as editable source"
-            git push origin "HEAD:${GITHUB_REF_NAME}"
-          fi
+      - name: Download validated Pages manifest
+        uses: actions/download-artifact@v4
+        with:
+          name: pages-manifest-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/pages-manifest
 
-      - name: Validate website files
-        shell: bash
+      - name: Download exact Pages artifact from this quality run
+        uses: actions/download-artifact@v4
+        with:
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/pages-artifact
+
+      - name: Verify target, source SHA and all staged Pages checksums
         run: |
-          test -s site/index.html
-          test -s site/grades.html
-          test -s site/playground.html
-          node --check site/assets/app.js
-          node site/tools/check_site.cjs
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 site/tools/ci/release-manifest.py unpack _pages \
+            "$RUNNER_TEMP/pages-manifest/pages-manifest.json" "$GITHUB_SHA" "$RUNNER_TEMP/pages-artifact/artifact.tar"
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-
-      # Legacy main-root Pages and the Actions artifact must expose identical URLs.
-      # Keep the maintained app at /site/ and publish only its public entry redirects.
-      # Never publish unprotected Grade 12 preview math content on static GitHub Pages.
-      - name: Stage the canonical Pages layout
-        run: |
-          set -a
-          source development/g12/production.env
-          set +a
-          mkdir -p _pages/site _pages/dashboard
-          cp -a site/. _pages/site/
-          TRIGGLE_G12_HOME_CARD=1 node site/tools/build_student_release.cjs _pages/site
-          mkdir -p _pages/site/g12-preview
-          cat > _pages/site/g12-preview/index.html <<'HTML'
-          <!doctype html>
-          <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Class 12 · Samacheer Maths</title><meta http-equiv="refresh" content="0;url=https://samacheermaths.in/site/g12-preview/"><script>location.replace('https://samacheermaths.in/site/g12-preview/'+location.search+location.hash);</script></head><body><p>Class 12 is available only through <a href="https://samacheermaths.in/site/g12-preview/">samacheermaths.in</a>.</p></body></html>
-          HTML
-          cat > _pages/site/g12-preview/sw.js <<'JS'
-          'use strict';
-          self.addEventListener('install',e=>e.waitUntil(self.skipWaiting()));
-          self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('samacheer-g12-preview-'))await caches.delete(k);await self.clients.claim();})()));
-          self.addEventListener('fetch',()=>{});
-          JS
-          cp index.html teacher-review.html robots.txt _pages/
-          cp _pages/site/sitemap.xml _pages/sitemap.xml
-          python3 - <<'PY'
-          from pathlib import Path
-          p = Path("_pages/index.html")
-          t = p.read_text(encoding="utf-8")
-          marker = '  <meta name="robots" content="noindex,follow" data-github-pages-mirror>\n'
-          assert "</head>" in t and marker not in t
-          p.write_text(t.replace("</head>", marker + "</head>", 1), encoding="utf-8")
-          PY
-          cp dashboard/index.html _pages/dashboard/
-          test -s _pages/site/dashboard/index.html
-          test -s _pages/site/teacher-review.html
-          test -s _pages/site/g12-preview/index.html
-          test -s _pages/site/g12-preview/sw.js
-          test ! -e _pages/site/g12-preview/questions.json
-          test ! -e _pages/site/data/class-12.js
-          test -s _pages/robots.txt
-          test -s _pages/sitemap.xml
-
-      - name: Upload website
-        uses: actions/upload-pages-artifact@v4
-        with:
-          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
-          path: _pages
 
       # Give the Actions artifact service and the Pages deployment lookup time
       # to converge. Run-attempt-specific names avoid collisions on job reruns.
@@ -145,6 +80,11 @@ jobs:
           done
           echo "::error::Pages artifact indexing did not settle to one stable item" >&2
           exit 1
+
+      - name: Recheck main after Pages artifact indexing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" = "$GITHUB_SHA"
 
       - name: Publish website
         id: deployment
@@ -181,28 +121,10 @@ jobs:
           for asset in _pages/site/assets/student-*.*.*; do
             files+=("${asset#_pages/site/}")
           done
-          for attempt in $(seq 1 18); do
-            matching=1
-            for file in "${files[@]}"; do
-              mkdir -p "/tmp/triggle-live/$(dirname "$file")"
-              if ! curl -fsSL --max-time 15 -H 'Cache-Control: no-cache' \
-                   "$BASE/$file?sha=$GITHUB_SHA" -o "/tmp/triggle-live/$file" ||
-                 ! cmp -s "_pages/site/$file" "/tmp/triggle-live/$file"; then
-                matching=0
-                echo "::notice::Pages asset mismatch on attempt $attempt: $file"
-                break
-              fi
-            done
-            if (( matching )); then
-              g12_status="$(curl -sS -o /dev/null -w '%{http_code}' --max-time 15 "$BASE/g12-preview/questions.json?sha=$GITHUB_SHA")"
-              if [[ "$g12_status" != "404" ]]; then
-                echo "::error::Unprotected Grade 12 questions.json unexpectedly reachable on GitHub Pages (HTTP $g12_status)" >&2
-                exit 1
-              fi
-              echo "PASS: Pages shell, chapter packs, service worker and Grade 12 mirror protection match validated commit $GITHUB_SHA"
-              exit 0
-            fi
-            sleep 10
-          done
-          echo "ERROR: Published Pages student assets never matched validated commit" >&2
-          exit 1
+          python3 site/tools/ci/verify-live.py "$BASE" _pages/site "$GITHUB_SHA" 18 "${files[@]}"
+          g12_status="$(curl -sS -o /dev/null -w '%{http_code}' --max-time 15 "$BASE/g12-preview/questions.json?sha=$GITHUB_SHA")"
+          if [[ "$g12_status" != "404" ]]; then
+            echo "::error::Unprotected Grade 12 questions.json unexpectedly reachable on GitHub Pages (HTTP $g12_status)" >&2
+            exit 1
+          fi
+          echo "PASS: Pages shell, chapter packs, service worker and Grade 12 mirror protection match validated commit $GITHUB_SHA"

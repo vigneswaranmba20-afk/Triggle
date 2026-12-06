@@ -1,0 +1,31 @@
+# Hyperdrive CI rollout
+
+The **Triggle quality gate** remains the required GitHub Actions check. It verifies the candidate revision, an immutable plan, every expected job conclusion, and test-by-test evidence for the current run attempt. A missing plan, unexpected skip or failed check blocks publishing. The Android build is explicitly inapplicable to ordinary web runs. Android release audits invoke the existing Android workflow and preserve signing, package inspection and artifact checksums.
+
+## Shadow execution
+
+The workflow records an Express, Precision, Fortress or Release projection and runs the complete web inventory during this rollout. The TRACE video factory demo also runs for factory changes and manual or unknown diffs. An explicit input mapping is required to project a narrowed scope. Grade 12 difficulty and reader style changes currently project all Grade 12 validation domains plus common smoke, integration and shared-consumer checks. Media, cross-grade changes and unproven mappings project Fortress. Treat every proposed exclusion as a review item until record-level checks and route coverage have been established. There is no result reuse across revisions or run attempts.
+
+The PR plan checks GitHub's actual candidate merge and resolves its merge base. The base must have a verified main publication for a narrowed projection. A push compares against a successful, applicable main revision with verified Pages and Cloudflare publication. A force push, unavailable history or unsupported diff falls back to the full inventory. Change entries include both sides of renames and the file modes. Unknown paths and mode changes receive full coverage.
+
+The registry derives the complete Chromium, WebKit and unit commands from `package.json`. It also inventories staged browser/offline checks, Firestore, and the Grade 12 math, exam, build, authentication, reader, offline and INFINITY domains. WebKit command variants have distinct IDs. The browser matrix uses bounded longest-processing-time scheduling with up to four runners and at most two WebKit lanes. Only performance data from successful main publication runs is eligible as history. Missing or invalid timing data uses the checked-in timings from published main run 47590511273 and conservative defaults for new tests.
+
+## Manual audit and reproduction
+
+Dispatch **Triggle risk-based quality** from Actions with **web** for a complete web audit, or **android** for the same web audit plus the existing Android build and WebView package acceptance. Both audits use the chosen ref and neither publishes to Pages or Cloudflare. Download the Android inspection and checksum artifacts and confirm the signing status before using the release AAB. Physical-device and Play Console release sign-off follow the existing Android release process.
+
+```bash
+gh workflow run smart-ci.yml --ref main -f audit=web
+gh workflow run smart-ci.yml --ref main -f audit=android
+node --test site/tools/ci/hyperdrive.test.cjs
+node site/tools/ci/hyperdrive.cjs plan /tmp/hyperdrive-plan.json web
+node site/tools/ci/hyperdrive.cjs run /tmp/hyperdrive-plan.json browser-0 /tmp/browser-0.json
+```
+
+The plan lists each lane's setup class. Install the same engines and pinned tool versions shown in `smart-ci.yml`. Each parallel local lane needs its own output directory and sufficient browser resources. Use **Re-run all jobs** for a hosted retry so the plan, evidence and release artifact share the new attempt. The existing browser shard command also remains available for manual reproduction.
+
+## Publication and rollback
+
+A successful push gate can publish the exact tested Pages tree. The release workflow verifies its target, revision and file hashes and checks the current main ref immediately before publishing within the serialized Pages workflow. The static Pages artifact contains only the Class 12 redirect and cleanup worker for the reader. Cloudflare consumes that same validated artifact, builds its distinct authenticated target with the versioned Grade 12 access policy and worker, and runs its existing live checks. PR artifacts cannot initiate production publication.
+
+If the new workflow must be reverted, revert the Hyperdrive change as a unit through a PR so the Pages producer, verifier and Cloudflare consumer change together. Keep the existing required check in the ruleset. Require full validation of the revert and confirm both production workflows against its source SHA. There is no scheduled audit. If the repository approves the cost of recurring audits, use a scheduled full web plan with the same required jobs and keep publication restricted to a successful main push.

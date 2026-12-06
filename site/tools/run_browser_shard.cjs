@@ -137,6 +137,7 @@ function plan(total){
   for(const lane of lanes)lane.sort((a,b)=>a.originalIndex-b.originalIndex);
   return {lanes,costs,tasks};
 }
+function run() {
 const dryRun=process.argv.includes('--plan-only');
 const count=dryRun?4:Number(process.env.BROWSER_SHARD_TOTAL);
 const index=dryRun?0:Number(process.env.BROWSER_SHARD_INDEX);
@@ -169,3 +170,8 @@ for(const task of lanes[index]){
 }
 if(executed!==lanes[index].length)throw Error('Incomplete browser shard');
 console.log('Browser shard '+index+' passed: '+executed+' complete tests; all '+tasks.length+' commands accounted for across '+count+' shards.');
+
+}
+
+if (require.main === module) run();
+module.exports = {commands, weights, plan};

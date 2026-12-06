@@ -1,0 +1,305 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const {createHash} = require('node:crypto');
+const {spawnSync} = require('node:child_process');
+const {tasks, byId, digest, root} = require('./registry.cjs');
+const {ancestor, classify, diff, git, resolveCommit, validSha} = require('./change-plan.cjs');
+const {discover, jobTimes} = require('./github-history.cjs');
+const {schedule, runner, maxLanes, validDuration} = require('./schedule.cjs');
+
+const fixed = ['core', 'security', 'g12-preview'];
+const render = 'bash site/tools/ci/tasks.sh trace-render';
+const traceInput = /^(\.github\/workflows\/trace-video-|site\/tools\/trace_video_|site\/video-factory\/)/;
+const browser = tasks.filter(task => task.group === 'browser');
+const hash = input => createHash('sha256').update(input).digest('hex');
+const json = file => JSON.parse(fs.readFileSync(file, 'utf8'));
+const write = (file, value) => fs.writeFileSync(file, JSON.stringify(value, null, 2) + '\n');
+
+function context(env = process.env) {
+  return {
+    sha: resolveCommit(env.GITHUB_SHA || git(['rev-parse', 'HEAD']).toString().trim()),
+    event: env.GITHUB_EVENT_NAME || 'local',
+    runId: env.GITHUB_RUN_ID || '0',
+    attempt: Number(env.GITHUB_RUN_ATTEMPT || 1),
+    repository: env.GITHUB_REPOSITORY || 'local',
+  };
+}
+
+function selectBase(ctx, discoverHistory, payload) {
+  if (ctx.event === 'workflow_dispatch' || ctx.event === 'local') {
+    return {baseline: null, history: [], reason: 'Manual full audit'};
+  }
+  if (ctx.event === 'pull_request') {
+    const pr = payload.pull_request;
+    const unavailable = {baseline: null, history: [], reason: 'Missing or inconsistent GitHub candidate merge'};
+    if (pr?.base?.ref !== 'main' || !validSha(pr.base.sha) || !validSha(pr.head?.sha)) return unavailable;
+    try {
+      const parents = git(['show', '-s', '--format=%P', ctx.sha]).toString().trim().split(' ');
+      if (parents.length !== 2 || parents[1] !== pr.head.sha || !ancestor(parents[0], pr.base.sha)) return unavailable;
+      const base = git(['merge-base', parents[0], parents[1]]).toString().trim();
+      return discoverHistory(ctx.sha, sha => sha === base, false);
+    } catch {
+      return unavailable;
+    }
+  }
+  if (ctx.event === 'push' && payload.ref === 'refs/heads/main' && payload.after === ctx.sha &&
+      payload.forced === false && ancestor(payload.before, ctx.sha)) {
+    // before is only a force-push/divergence sanity check. It grants no trust.
+    const published = discoverHistory(ctx.sha, sha => ancestor(sha, ctx.sha), true);
+    if (published.baseline && !ancestor(published.baseline.sha, payload.before)) {
+      return {...published, baseline: null, reason: 'Published base diverges from push history'};
+    }
+    return published;
+  }
+  return {baseline: null, history: [], reason: 'Unsupported, diverged or forced update'};
+}
+
+function needsRender(changes, fallback, event) {
+  return Boolean(fallback) || event === 'workflow_dispatch' || event === 'local' ||
+    changes.some(change => change.paths.some(file => traceInput.test(file)));
+}
+
+function createPlan(ctx, provenance, mode = 'web', diffChanges = diff) {
+  assert(['web', 'android'].includes(mode), 'Unknown audit type');
+  assert(mode !== 'android' || ctx.event === 'workflow_dispatch', 'Android audit requires a manual dispatch');
+  let base = provenance.baseline;
+  let fallback = provenance.reason;
+  let changes = [];
+  if (base) {
+    try {
+      changes = diffChanges(base.sha, ctx.sha);
+    } catch {
+      base = null;
+      fallback = 'Git could not produce a supported diff';
+    }
+  }
+  if (!base) fallback ||= 'Missing trusted base';
+  const projection = classify(changes, base?.sha, ctx.sha);
+  if (fallback) projection.reasons.unshift(fallback);
+  if (mode === 'android') projection.tier = 'Release';
+
+  const shouldRender = needsRender(changes, fallback, ctx.event);
+  const lanes = fixed.map(id => ({
+    id, setupClass: id === 'g12-preview' ? 'chromium-python' : 'tooling', seconds: null,
+    tests: tasks.filter(task => task.group === id && (task.id !== render || shouldRender)).map(task => task.id),
+  }));
+  const assigned = schedule(browser, provenance.history);
+  lanes.push(...assigned.lanes);
+  const projected = new Set(projection.ids);
+  return {
+    version: 1, ...ctx, mode, digest,
+    strategy: 'shadow', base, fallback, changes, projection,
+    lanes, render: shouldRender,
+    exclusions: tasks.filter(task => !projected.has(task.id) || (task.id === render && !shouldRender))
+      .map(task => ({id: task.id, reason: task.id === render ? 'No TRACE factory input changed' : 'Outside projected domains only'})),
+  };
+}
+
+function expectedJobs(plan) {
+  return {plan: 'success', core: 'success', security: 'success', 'g12-preview': 'success', 'full-browser': 'success',
+    'android-audit': plan.mode === 'android' ? 'success' : 'skipped'};
+}
+
+function verifyPlan(plan, ctx) {
+  assert.equal(plan.version, 1);
+  assert.equal(plan.digest, digest);
+  assert.equal(plan.strategy, 'shadow');
+  assert(['web', 'android'].includes(plan.mode));
+  assert(plan.mode !== 'android' || ctx.event === 'workflow_dispatch');
+  for (const [key, value] of Object.entries(ctx)) assert.equal(plan[key], value, 'Plan ' + key + ' mismatch');
+  assert(Array.isArray(plan.changes) && Array.isArray(plan.lanes));
+  assert(plan.lanes.length > fixed.length && plan.lanes.length <= fixed.length + maxLanes);
+  assert.equal(plan.render, needsRender(plan.changes, plan.fallback, plan.event));
+  assert(plan.base ? validSha(plan.base.sha) && !plan.fallback : typeof plan.fallback === 'string',
+    'Missing trusted base or fallback');
+  const projection = classify(plan.changes, plan.base?.sha, plan.sha);
+  if (plan.mode === 'android') projection.tier = 'Release';
+  if (plan.fallback) projection.reasons.unshift(plan.fallback);
+  assert.deepEqual(plan.projection, projection, 'Inconsistent shadow projection');
+  const expected = tasks.filter(task => task.id !== render || plan.render).map(task => task.id);
+  const actual = [];
+  for (const [index, lane] of plan.lanes.entries()) {
+    const isBrowser = index >= fixed.length;
+    assert.equal(lane.id, isBrowser ? 'browser-' + (index - fixed.length) : fixed[index]);
+    assert(Array.isArray(lane.tests) && lane.tests.length > 0);
+    assert(lane.tests.every(id => byId.has(id)), 'Unknown test ID');
+    if (isBrowser) {
+      assert(Number.isFinite(lane.seconds) && lane.seconds > 0);
+      assert.equal(lane.setupClass, lane.tests.some(id => byId.get(id).engines.includes('webkit')) ? 'webkit' : 'chromium');
+      assert(lane.tests.every(id => byId.get(id).group === 'browser'));
+    } else {
+      assert.equal(lane.setupClass, lane.id === 'g12-preview' ? 'chromium-python' : 'tooling');
+      assert.deepEqual(lane.tests, expected.filter(id => byId.get(id).group === lane.id));
+    }
+    actual.push(...lane.tests);
+  }
+  assert.deepEqual(actual.sort(), expected.sort(), 'Missing, extra or duplicate test assignment');
+  return plan;
+}
+
+function verifyEvidence(plan, planHash, evidence, results) {
+  assert.deepEqual(results, expectedJobs(plan), 'Missing, skipped or failed required job');
+  assert.equal(evidence.length, plan.lanes.length, 'Wrong number of lane records');
+  const byLane = new Map(evidence.map(record => [record.id, record]));
+  for (const lane of plan.lanes) {
+    const record = byLane.get(lane.id);
+    assert(record, 'Missing or duplicate lane evidence: ' + lane.id);
+    for (const key of ['sha', 'runId', 'attempt', 'digest']) assert.equal(record[key], plan[key], 'Stale lane ' + lane.id);
+    assert.equal(record.version, 1);
+    assert.equal(record.planHash, planHash, 'Evidence belongs to another plan');
+    assert.equal(record.runner, runner);
+    assert.equal(record.setupClass, lane.setupClass);
+    assert(validDuration(record.setupMs) && validDuration(record.testMs));
+    assert(Array.isArray(record.results) && record.results.every(result =>
+      result.outcome === 'passed' && validDuration(result.ms)), 'Invalid task result');
+    assert.deepEqual(record.results.map(result => result.id), lane.tests, 'Incomplete or duplicated lane: ' + lane.id);
+  }
+}
+
+function loadPlan(file, ctx) {
+  assert.equal(git(['rev-parse', 'HEAD']).toString().trim(), ctx.sha, 'Checkout is not the candidate');
+  const raw = fs.readFileSync(file);
+  const checksum = hash(raw);
+  if (process.env.GITHUB_ACTIONS === 'true' || process.env.EXPECTED_PLAN_HASH) {
+    assert.equal(checksum, process.env.EXPECTED_PLAN_HASH, 'Plan artifact integrity failure');
+  }
+  return {plan: verifyPlan(JSON.parse(raw), ctx), checksum};
+}
+
+function runLane(plan, checksum, laneId, target) {
+  const lane = plan.lanes.find(item => item.id === laneId);
+  assert(lane, 'No planned lane: ' + laneId);
+  const start = Date.now();
+  const setupStart = Number(process.env.LANE_STARTED_MS || start);
+  const work = path.join(path.dirname(path.resolve(target)), lane.id);
+  fs.mkdirSync(work, {recursive: true});
+  const env = {
+    ...process.env, GITHUB_SHA: plan.sha, HYPERDRIVE_WORK: work, TRIGGLE_REQUIRE_MIGRATION_HISTORY: '1',
+    PAGES_STAGE: path.join(work, 'pages'),
+    G12_STAGE: path.join(work, 'g12-release'),
+    G12_SCREENSHOTS: path.join(work, 'g12-screenshots'),
+  };
+  const record = {
+    version: 1, id: lane.id, sha: plan.sha, digest, runId: plan.runId, attempt: plan.attempt,
+    planHash: checksum, runner, setupClass: lane.setupClass,
+    setupMs: start - setupStart, testMs: 0, results: [],
+  };
+  for (const id of lane.tests) {
+    const task = byId.get(id);
+    console.log('\n=== ' + id + ' ===');
+    const taskStart = Date.now();
+    const options = {cwd: root, env, stdio: 'inherit'};
+    if (oldBrowserCommands.has(id)) options.timeout = 8 * 60 * 1000;
+    const result = spawnSync('bash', ['-euo', 'pipefail', '-c', task.command], options);
+    const outcome = result.error?.code === 'ETIMEDOUT' ? 'timed-out' :
+      result.status === 0 && !result.signal && !result.error ? 'passed' : 'failed';
+    const elapsed = Date.now() - taskStart;
+    record.results.push({id, outcome, ms: elapsed});
+    record.testMs = Date.now() - start;
+    write(target, record);
+    console.log(outcome.toUpperCase() + ' ' + id + ' in ' + (elapsed / 1000).toFixed(1) + 's');
+    if (outcome !== 'passed') {
+      throw Error('Required task ' + outcome + ': ' + id + ' (' + (result.error?.code || result.signal || result.status) + ')');
+    }
+  }
+}
+
+const oldBrowserCommands = new Set(require('../run_browser_shard.cjs').commands);
+
+function summary(lines) {
+  if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join('\n') + '\n');
+}
+
+function verifyAll(plan, checksum, evidenceDir, results, output) {
+  const entries = fs.readdirSync(evidenceDir);
+  const evidence = entries.map(entry => {
+    const filenames = fs.readdirSync(path.join(evidenceDir, entry));
+    assert.deepEqual(filenames, ['evidence.json'], 'Unexpected evidence files for ' + entry);
+    const record = json(path.join(evidenceDir, entry, 'evidence.json'));
+    assert.equal(entry, 'hyperdrive-evidence-' + plan.attempt + '-' + record.id);
+    return record;
+  });
+  verifyEvidence(plan, checksum, evidence, results);
+  let times;
+  try {
+    if (process.env.GH_TOKEN) times = jobTimes(plan.runId, plan.attempt);
+  } catch {
+    console.log('Actions job timing API unavailable; test and setup timings are recorded.');
+  }
+  const names = {core: 'Required tests for selected risk', security: 'Firestore security on major changes',
+    'g12-preview': 'Grade 12 published preview integrity'};
+  const rows = evidence.map(record => {
+    const name = names[record.id] || 'Full Chromium/WebKit regression - ' + record.id;
+    const started = times?.started[name];
+    const finished = times?.finished[name];
+    const queueMs = Number.isFinite(started) && Number.isFinite(times.readyAt) ? Math.max(0, started - times.readyAt) : null;
+    const jobMs = Number.isFinite(started) && Number.isFinite(finished) ? finished - started : null;
+    return {...record, queueMs, jobMs};
+  });
+  write(output, {version: 1, sha: plan.sha, attempt: plan.attempt, runId: plan.runId, digest, lanes: rows});
+  const seconds = ms => ms === null ? 'unavailable' : (ms / 1000).toFixed(1) + 's';
+  summary([
+    '### Hyperdrive quality gate',
+    '', 'All required jobs and ' + rows.reduce((sum, row) => sum + row.results.length, 0) + ' test results verified for `' + plan.sha + '`.',
+    '', '| Job | Tests | Planned setup + tests | Setup | Tests elapsed | After plan | Job duration |',
+    '| --- | ---: | ---: | ---: | ---: | ---: | ---: |',
+    ...rows.map(row => {
+      const planned = plan.lanes.find(lane => lane.id === row.id).seconds;
+      return '| ' + row.id + ' | ' + row.results.length + ' | ' + (planned ? planned.toFixed(1) + 's' : 'unavailable') +
+        ' | ' + [row.setupMs, row.testMs, row.queueMs, row.jobMs].map(seconds).join(' | ') + ' |';
+    }),
+    '', plan.event === 'push' ? 'Next step is the existing Pages publish workflow, followed by Cloudflare verification.' :
+      'Audit complete. This event does not publish.',
+  ]);
+  console.log('Passed Triggle quality gate for ' + plan.sha);
+}
+
+function main([action, file, argument, output]) {
+  const ctx = context();
+  if (action === 'plan') {
+    const event = process.env.GITHUB_EVENT_PATH ? json(process.env.GITHUB_EVENT_PATH) : {};
+    const provenance = selectBase(ctx, discover, event);
+    const plan = verifyPlan(createPlan(ctx, provenance, argument || 'web'), ctx);
+    write(file, plan);
+    const matrix = plan.lanes.filter(lane => lane.id.startsWith('browser-')).map(lane =>
+      ({id: lane.id, engine: lane.setupClass, pages: lane.tests.includes('pages-staged')}));
+    const execution = plan.lanes.reduce((count, lane) => count + lane.tests.length, 0);
+    console.log('Shadow ' + plan.projection.tier + ': ' + plan.projection.ids.length + '/' + tasks.length +
+      ' projected, ' + execution + ' executed. ' + plan.projection.reasons.join(' '));
+    if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT,
+      'matrix=' + JSON.stringify({include: matrix}) + '\nplan_hash=' + hash(fs.readFileSync(file)) +
+      '\nrelease=' + (plan.mode === 'android') + '\n');
+    const safe = value => String(value).replace(/[^\w .,/=-]/g, '?');
+    summary(['### Hyperdrive shadow plan', '', '- Candidate: `' + ctx.sha + '`',
+      '- Baseline: ' + (plan.base ? '`' + plan.base.sha + '` (run ' + plan.base.runId + ')' : 'Full audit'),
+      '- Projected tier: ' + plan.projection.tier,
+      '- Domains: ' + plan.projection.domains.join(', '),
+      '- Projected inventory: ' + plan.projection.ids.length + '/' + tasks.length + '; enforced inventory: ' + execution + '/' + tasks.length,
+      '- Reasons and exclusions are recorded in plan.json.',
+      ...plan.projection.reasons.slice(0, 15).map(reason => '  - ' + safe(reason)),
+      '- All required coverage runs during shadow planning.' ]);
+    return;
+  }
+  const {plan, checksum} = loadPlan(file, ctx);
+  if (action === 'run') runLane(plan, checksum, argument, output);
+  else if (action === 'verify') verifyAll(plan, checksum, argument, JSON.parse(process.env.CI_RESULTS), output);
+  else throw Error('Unknown Hyperdrive mode');
+}
+
+if (require.main === module) {
+  try {
+    main(process.argv.slice(2));
+  } catch (error) {
+    if (process.env.GITHUB_ACTIONS === 'true') {
+      console.error('::error::' + error.message.split('\n', 1)[0].replaceAll('%', '%25'));
+    } else {
+      console.error(error.message);
+    }
+    process.exitCode = 1;
+  }
+}
+
+module.exports = {context, createPlan, expectedJobs, selectBase, verifyEvidence, verifyPlan};
