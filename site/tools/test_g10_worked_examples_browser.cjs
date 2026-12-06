@@ -217,6 +217,19 @@ async function main() {
     assert(await page.locator('#stepsList .katex-mathml mfrac').count(), 'The switch must retain stacked fractions');
     assert.equal(await page.locator('#lessonCard .math-fallback').count(),0);
 
+    await page.setViewportSize({width:320,height:844});
+    for (const lang of ['en','ta']) {
+      await page.goto(`${base}/index.html?class=10&question=c10-1-example-1-2&lang=${lang}`,
+        {waitUntil:'domcontentloaded'});
+      await page.locator('#stepsList .katex-html').first().waitFor();
+      const overflow = await page.locator('#lessonCard').evaluate(async lesson => {
+        await document.fonts.ready;
+        return [...lesson.querySelectorAll('.structured-equation .triggle-tex,.final-answer-value .triggle-tex')]
+          .filter(formula=>formula.clientWidth>0 && formula.scrollWidth>formula.clientWidth+2).length;
+      });
+      assert.equal(overflow,0,`Example 1.2 should wrap without scrolling at 320px in ${lang}`);
+    }
+
     // 4. Verify Grade 9 remains completely untouched (zero Worked Examples cards)
     await page.goto(`${base}/index.html?class=9&chapter=g9-ch1&lang=en`, { waitUntil: 'networkidle' });
     assert.equal(await page.locator('[data-hub-section="examples"]').count(), 0, 'Grade 9 must remain untouched');

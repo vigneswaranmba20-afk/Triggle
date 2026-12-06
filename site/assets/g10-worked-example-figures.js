@@ -119,16 +119,17 @@
   }
 
   function similarConstruction(newDivisions, oldDivisions) {
+    const rayStep = [1.32,-.63];
     const vertices = {Q:[0,0],P:[2.8,4],R:[6,0],S:scaled([2.8,4],newDivisions/oldDivisions),
-      T:[6*newDivisions/oldDivisions,0],X:scaled([.74,-.63],Math.max(newDivisions,oldDivisions)+.8)};
+      T:[6*newDivisions/oldDivisions,0],X:scaled(rayStep,Math.max(newDivisions,oldDivisions)+.8)};
     const ticks = [];
-    const labels = [['Q',-10,6],['P',0,-12],['R',9,9],['S',-5,-13,'P′'],['T',9,11,'R′'],['X',10,8]];
+    const labels = [['Q',-10,6],['P',0,-12],['R',9,-13],['S',-5,-13,'P′'],['T',9,-13,'R′'],['X',10,8]];
     const subscripts = ['','₁','₂','₃','₄','₅','₆','₇'];
     for (let i=1; i<=Math.max(newDivisions,oldDivisions); i++) {
       const name = 'Q'+i;
-      vertices[name] = scaled([.74,-.63],i);
+      vertices[name] = scaled(rayStep,i);
       ticks.push([name,'Q']);
-      labels.push([name,i%2?-16:-8,i%2?6:20,'Q'+subscripts[i]]);
+      labels.push([name,i%2?6:-5,i%2?-17:17,'Q'+subscripts[i]]);
     }
     return {vertices,labels,ticks,edges:[['Q','P'],['P','R'],['Q','R'],['Q','S'],['S','T','marked'],['Q','T']],
       reference:[['Q','X'],['Q'+oldDivisions,'R'],['Q'+newDivisions,'T']]};
@@ -211,7 +212,7 @@
           vertices:{P:[-4,0],Q:[4,0],G:[0,0],O:[0,center17],R:[-offset17,height17],M:[-offset17,0]},
           edges:[['P','Q'],['P','R'],['Q','R']],reference:[['R','G'],['R','M'],['M','P'],['G','O']],
           labels:[['P',9,14],['Q',9,14],['G',2,14],['O',12,-2],['R',-15,-9],['M',-11,14]],
-          sides:[['R','G','5.8 cm',11,-16],['P','Q','8 cm',35,24]],
+          sides:[['R','G','5.8 cm',-22,-19],['P','Q','8 cm',35,24]],
           circles:[['O',radius17,true]], squares:[['M','R','P']], angles:[['R','P','Q','60°',24,[9,0]]]
         }]
       },
@@ -234,7 +235,7 @@
             A:add([0,lower19],scaled(director19,intersection19))},
           edges:[['B','C'],['A','B'],['A','C'],['A','D','marked']],reference:[['G','O'],['G','I'],['I','D']],
           labels:[['A',12,-12],['B',-10,14],['C',9,14],['D',7,16],['G',-9,14],['O',11,-4],['I',-3,13]],
-          sides:[['B','D','6 cm',-11,-19],['B','C','8 cm',-42,27]],
+          sides:[['B','D','6 cm',-11,-19],['B','C','8 cm',42,38]],
           circles:[['O',8/Math.sqrt(3),true]], angles:[['A','B','D','30°',24,[-5,-1]],['A','D','C','30°',32,[20,-12]]]
         }]
       }
@@ -268,8 +269,8 @@
           edges:[['G','H','marked'],['H','J','marked'],['G','O'],['O','I'],['I','J']],
           reference:[['H','U'],['O','N']],
           labels:[['G',-4,14],['O',-13,1],['H',-2,-13],['I',13,3],['J',10,-9],['N',0,-10]],
-          sides:[['G','H','250 km',17,0],['H','J','180 km',31,-30]],
-          angles:[['G','O','H','24°',21,[9,3]],['H','U','J','55°',26,[3,-8]]],
+          sides:[['G','H','250 km',17,0],['H','J','180 km',48,38]],
+          angles:[['G','O','H','24°',21,[9,3]],['H','U','J','55°',26,[3,-8]],['H','I','J','11°',34,[-6,21]]],
           squares:[['O','G','H'],['I','H','J']]
         }]
       },
@@ -590,7 +591,7 @@
         vertices:{A:[0,0],Q:[0,15],O:[10,0],B:[16,0],P:[16,-9]},
         edges:[['Q','A'],['A','B'],['B','P'],['Q','P','marked']],
         labels:[['A',-11,12],['Q',-8,-13],['O',-2,-14],['B',12,-13],['P',9,13]],
-        sides:[['A','O','10 cm',-7,16],['O','B','6 cm',-4,16],['B','P','9 cm',30,2]],
+        sides:[['A','O','10 cm',5,25],['O','B','6 cm',-6,-34],['B','P','9 cm',30,2]],
         squares:[['A','Q','O'],['B','O','P']]
       }]
     },

@@ -271,8 +271,8 @@
       n: 7,
       title: { en: 'Finding missing numbers in a prime factor tree', ta: 'பகா காரணி மரத்தில் விடுபட்ட எண்களைக் காணுதல்' },
       q: {
-        en: 'In the given factorisation tree (Fig. 2.3), m splits into 2 and an upper box; that box splits into 3 and n; n splits into 5 and a lower box; the lower box splits into 5 and 2. Find the numbers m and n.',
-        ta: 'கொடுக்கப்பட்ட காரணி பிரித்தலில் (படம் 2.3), m என்பது 2 மற்றும் மேல் பெட்டியாகவும், அந்தப் பெட்டி 3 மற்றும் n ஆகவும், n என்பது 5 மற்றும் கீழ் பெட்டியாகவும், கீழ் பெட்டி 5 மற்றும் 2 ஆகவும் பிரிகிறது. m மற்றும் n என்ற எண்களைக் காண்க.'
+        en: 'In the given factorisation, find the numbers m and n.',
+        ta: 'கொடுக்கப்பட்ட காரணி பிரித்தலில், m மற்றும் n என்ற எண்களைக் காண்க.'
       },
       steps: [
         step(

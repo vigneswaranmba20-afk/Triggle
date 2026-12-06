@@ -51,6 +51,12 @@
 #lessonCard .structured-equation .katex-html{
   white-space:nowrap;
 }
+#lessonCard.g10-worked-example-lesson :is(.structured-equation,.final-answer-value) .katex-html{
+  white-space:normal;
+}
+#lessonCard.g10-worked-example-lesson .katex-html .base{
+  white-space:nowrap;
+}
 #lessonCard .worked-step .step-reason{
   margin-bottom:.28em;
 }

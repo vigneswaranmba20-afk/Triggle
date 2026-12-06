@@ -505,8 +505,8 @@
         ta: 'குத்துக்கோடு சோதனை மூலம் சார்பு வரைபடங்களைத் தீர்மானித்தல்'
       },
       q: {
-        en: 'Using the vertical line test, determine which of the following curves represent a function: Fig. 1.18(a) a closed horizontal oval/loop cut by a vertical line at P and Q; Fig. 1.18(b) an upward-opening parabola cut at a single point P; Fig. 1.18(c) a leftward-opening curve cut at P and Q; Fig. 1.18(d) a triangular zigzag wave cut at a single point P.',
-        ta: 'குத்துக்கோடு சோதனையைப் பயன்படுத்திப் பின்வரும் வரைபடங்களில் எவை சார்பினைக் குறிக்கும் எனத் தீர்மானிக்கவும்: படம் 1.18(i) ஒரு குத்துக்கோடு P, Q ஆகிய இரு புள்ளிகளில் வெட்டும் மூடிய நீள்வட்ட வளைவரை; படம் 1.18(ii) ஒரே ஒரு புள்ளி P-இல் வெட்டும் மேல்நோக்கிய பரவளையம்; படம் 1.18(iii) P, Q இரு புள்ளிகளில் வெட்டும் இடதுநோக்கிய வளைவரை; படம் 1.18(iv) ஒரே ஒரு புள்ளி P-இல் வெட்டும் முக்கோண அலை வளைவரை.'
+        en: 'Using vertical line test, determine which of the following curves (Fig. 1.18(a), 1.18(b), 1.18(c), 1.18(d)) represent a function?',
+        ta: 'குத்துக்கோடு சோதனையைப் பயன்படுத்திப் பின்வரும் வரைபடங்களில் எவை சார்பினைக் குறிக்கும் எனத் தீர்மானிக்கவும். (படம் 1.18 (i), 1.18 (ii), 1.18 (iii), 1.18 (iv))'
       },
       difficulty: {
         level: 'easy',
@@ -605,8 +605,8 @@
         ta: 'கிடைமட்டக்கோடு சோதனை மூலம் ஒன்றுக்கொன்றான சார்புகளைக் காணுதல்'
       },
       q: {
-        en: 'Using the horizontal line test, determine which of the following functions are one-one: Fig. 1.35(a) a decreasing straight line cut by a horizontal line at one point P; Fig. 1.35(b) a U-shaped curve cut by a horizontal line at two points P and Q; Fig. 1.35(c) a strictly increasing S-shaped curve cut by a horizontal line at one point P.',
-        ta: 'கிடைமட்டக்கோடு சோதனையைப் பயன்படுத்தி, கீழ்க்காணும் சார்புகளில் எவை ஒன்றுக்கொன்றானவை எனக் காண்க: படம் 1.35(i) கிடைமட்டக்கோடு ஒரே புள்ளி P-இல் வெட்டும் குறையும் நேர்க்கோடு; படம் 1.35(ii) கிடைமட்டக்கோடு P, Q இரு புள்ளிகளில் வெட்டும் U-வடிவ வளைவரை; படம் 1.35(iii) கிடைமட்டக்கோடு ஒரே புள்ளி P-இல் வெட்டும் கூடும் S-வடிவ வளைவரை.'
+        en: 'Using horizontal line test (Fig. 1.35(a), 1.35(b), 1.35(c)), determine which of the following functions are one – one.',
+        ta: 'கிடைமட்டக்கோடு சோதனையைப் பயன்படுத்தி (படம் 1.35 (i), 1.35 (ii), 1.35 (iii)), கீழ்க்காணும் சார்புகளில் எவை ஒன்றுக்கொன்றானவை எனக் காண்க.'
       },
       difficulty: {
         level: 'easy',
@@ -620,13 +620,13 @@
           '\\text{Intersections with any horizontal line } \\le 1 \\iff \\text{One-one function}'
         ),
         step(
-          'Inspect Fig. 1.35(a) and Fig. 1.35(c): every horizontal line intersects each curve at only one point P. Thus distinct x-values always give distinct y-values, so both represent one-one functions.',
+          'Inspect Fig. 1.35(a) and Fig. 1.35(c): each horizontal line intersects either graph at most once. The illustrated test line hits each graph at P. Thus both represent one-one functions.',
           'படம் 1.35(i) மற்றும் படம் 1.35(iii)-ஐக் கவனிக்க: ஒரு கிடைமட்டக்கோடு இவ்விரு வளைவரைகளையும் அதிகபட்சமாக ஒரே ஒரு புள்ளி P-இல் மட்டுமே வெட்டுகிறது. எனவே இவை ஒன்றுக்கொன்றான சார்புகளைக் குறிக்கும்.',
           'Fig. 1.35(a) and Fig. 1.35(c): horizontal line cuts at 1 point (P) ⇒ One-one',
           '\\text{Fig. 1.35(a), (c): } 1 \\text{ intersection } (P) \\implies \\text{One-one function}'
         ),
         step(
-          'Inspect Fig. 1.35(b): a horizontal line intersects the U-shaped curve at two points P and Q, meaning two different inputs share the same output y. Hence it is not a one-one function.',
+          'Inspect Fig. 1.35(b): a horizontal line intersects the curve at two points P and Q, so two different inputs share the same output y. Hence the function is many-one.',
           'படம் 1.35(ii)-ஐக் கவனிக்க: ஒரு கிடைமட்டக்கோடு வளைவரையை P மற்றும் Q என இரு புள்ளிகளில் வெட்டுகிறது. இரு வெவ்வேறு x மதிப்புகளுக்கு ஒரே y மதிப்பு உள்ளதால் இது ஒன்றுக்கொன்றான சார்பு அல்ல.',
           'Fig. 1.35(b): horizontal line cuts at 2 points (P, Q) ⇒ Not one-one',
           '\\text{Fig. 1.35(b): } 2 \\text{ intersections } (P, Q) \\implies \\text{Not one-one}'

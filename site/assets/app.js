@@ -586,6 +586,7 @@
  function renderSteps(authored){
   lessonMathObserver?.disconnect();
   $('lessonCard').classList.toggle('twd-lesson',!!authored);
+  $('lessonCard').classList.toggle('g10-worked-example-lesson',isG10WorkedExample(current));
   $('questionText').classList.toggle('twd-question',!!authored);
   $('answerText').classList.toggle('twd-answer',!!authored);
   $('answerBox').hidden=true;

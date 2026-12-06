@@ -39,12 +39,17 @@
     }
     return panel(height,title,body);
   }
-  function functionTests(schematics,horizontal,title) {
+  function functionTests(schematics,horizontal,title,lang) {
+    const panelLabels = lang==='ta' ? ['(i)','(ii)','(iii)','(iv)'] : ['(a)','(b)','(c)','(d)'];
     return schematics.map(([curve,position,points],index)=>{
       const test = horizontal ? segment(58,position,302,position,dashed) : segment(position,32,position,181,dashed);
-      return panel(201,`${title} (${['i','ii','iii','iv'][index]})`,
-        text(35,20,`(${['i','ii','iii','iv'][index]})`)+arrow(48,111,312,111)+arrow(180,188,180,24)+
-        text(322,111,'x')+text(181,13,'y')+text(167,123,'O')+test+path(curve,`stroke="${accent}"`)+
+      const origin = horizontal && index===1 ? [194,95] : [167,123];
+      const panelLabel = panelLabels[index];
+      const hits = points.length===1 ? 'P' : lang==='ta' ? 'P, Q' : 'P and Q';
+      const description = lang==='ta' ? `${panelLabel} ${hits} வெட்டுப்புள்ளிகள்.` : `${panelLabel} intersects at ${hits}.`;
+      return panel(201,`${title} ${description}`,
+        text(35,20,panelLabel)+arrow(48,111,312,111)+arrow(180,188,180,24)+
+        text(322,111,'x')+text(181,13,'y')+text(...origin,'O')+test+path(curve,`stroke="${accent}"`)+
         points.map(([x,y,dx,dy],i)=>node(x,y)+text(x+dx,y+dy,'PQ'[i])).join(''));
     }).join('');
   }
@@ -161,10 +166,18 @@
   }
   function jewelBox(lang,title) {
     const cm=unit(lang,'cm');
-    return panel(199,title,path('M56 119 L105 88 H302 V149 L253 181 H56 Z',`fill="${fill}"`)+
-      path('M56 119 C56 78 91 56 105 88 L302 88 C288 56 253 78 253 119 Z',`fill="${fill}"`)+
-      path('M56 119 H253 L302 88 M253 119 V181')+dimension(56,187,253,187,0,-12,'30'+cm)+
-      dimension(43,119,43,181,-15,0,'10'+cm)+dimension(253,119,302,88,31,12,'15'+cm));
+    const crossSection = x => Array.from({length:49},(_,i)=>{
+      const t = i*Math.PI/48;
+      return [x-24.5*Math.cos(t),103.5+15.5*Math.cos(t)-30*Math.sin(t)];
+    });
+    const first = crossSection(80.5), last = crossSection(277.5);
+    const ridge = first.reduce((top,point,i)=>point[1]<first[top][1]?i:top,0);
+    const coordinates = points => points.map(point=>at(...point)).join(' L');
+    const roof = `M${coordinates(first.slice(0,ridge+1))} L${coordinates(last.slice(0,ridge+1).reverse())} Z`;
+    return panel(220,title,path('M56 119 L105 88 H302 V150 L253 181 H56 Z',`fill="${fill}"`)+
+      path(roof,`fill="${fill}"`)+path(`M${coordinates(last)} Z`,'fill="white"')+
+      path('M56 119 H253 L302 88 M253 119 V181')+dimension(56,195,253,195,0,13,'30'+cm)+
+      dimension(45,119,45,181,-10,0,'10'+cm)+dimension(253,119,302,88,29,14,'15'+cm));
   }
   function cubeCavity(title) {
     const cube = path('M100 72 L136 43 H260 V167 L224 196 H100 Z',`fill="${fill}"`)+
@@ -185,29 +198,29 @@
         .map((connections,index)=>relation([`X · R${['₁','₂','₃'][index]}`,'Y'],['−5',1,3,4],['a','b','c'],connections,title)).join('')],
     'c10-1-example-1-10': ['Schematic curves with a vertical test line. P and Q mark intersections.',
       'செங்குத்துச் சோதனைக் கோட்டுடன் கூடிய வரைவரைகள். P, Q வெட்டுப்புள்ளிகளைக் குறிக்கின்றன.',
-      (_,title)=>functionTests([
+      (lang,title)=>functionTests([
         ['M111 98 H228 A13 13 0 0 1 228 124 H111 A13 13 0 0 1 111 98 Z',213,[[213,98,9,-12],[213,124,9,12]]],
         ['M112 49 Q180 238 248 49',225,[[225,102.1,10,-10]]],
         ['M72 50 Q288 111 72 172',143,[[143,111-61*Math.sqrt(1-71/108),10,-10],
           [143,111+61*Math.sqrt(1-71/108),10,10]]],
         ['M50 87 L82 133 114 87 146 133 178 87 210 133 242 87 274 133 306 87',232,[[232,101.4,9,-12]]]
-      ],false,title)],
+      ],false,title,lang)],
     'c10-1-example-1-11': ['Part (i). Each element of A has one arrow. The element 14 in B receives no arrow.',
       'பகுதி (i). A-இன் ஒவ்வோர் உறுப்பிலிருந்தும் ஓர் அம்பு செல்கிறது. B-இல் 14 என்ற உறுப்புக்கு அம்பு வரவில்லை.',
       (_,title)=>relation(['A','B'],[1,2,3,4],[2,5,8,11,14],[[0,0],[1,1],[2,2],[3,3]],title)],
     'c10-1-example-1-12': ['Schematic graphs with a horizontal test line. P and Q mark intersections.',
       'கிடைமட்டச் சோதனைக் கோட்டுடன் கூடிய வரைபடங்கள். P, Q வெட்டுப்புள்ளிகளைக் குறிக்கின்றன.',
-      (_,title)=>functionTests([
+      (lang,title)=>functionTests([
         ['M131 44 L246 176',83,[[165,83,-13,-12]]],
         ['M86 120 C108 52 139 58 146 94 C154 111 159 123 167 128 C181 145 212 147 226 128 S255 95 271 79',
           128,[[167,128,-6,13],[226,128,6,13]]],
         ['M119 177 C125 121 153 119 180 106 C197 97 213 96 225 84 S244 67 248 43',84,[[225,84,8,-12]]]
-      ],true,title)],
+      ],true,title,lang)],
     'c10-1-example-1-13': ['Arrows join 1 to 4, 2 to 5, and 3 to 6. The element 7 has no incoming arrow.',
       'அம்புகள் 1-ஐ 4-உடனும், 2-ஐ 5-உடனும், 3-ஐ 6-உடனும் இணைக்கின்றன. 7-க்கு அம்பு வரவில்லை.',
       (_,title)=>relation(['A','B'],[1,2,3],[4,5,6,7],[[0,0],[1,1],[2,2]],title)],
-    'c10-2-example-2-7': ['Factor tree. The blank boxes are intermediate products.',
-      'காரணிப்படுத்தும் மரம். வெற்றுப் பெட்டிகள் இடைநிலைப் பெருக்கற்பலன்கள்.',(_,title)=>factorTree(title)],
+    'c10-2-example-2-7': ['Factor tree. The branches from m lead to 2 and the upper box. The upper box branches to 3 and n. The branches from n lead to 5 and the lower box. The lower box branches to 5 and 2.',
+      'காரணி மரம். m-இலிருந்து 2 மற்றும் மேல் பெட்டிக்குக் கிளைகள் செல்கின்றன. மேல் பெட்டியிலிருந்து 3 மற்றும் n-க்குக் கிளைகள் செல்கின்றன. n-இலிருந்து 5 மற்றும் கீழ் பெட்டிக்குக் கிளைகள் செல்கின்றன. கீழ் பெட்டியிலிருந்து 5 மற்றும் 2-க்குக் கிளைகள் செல்கின்றன.',(_,title)=>factorTree(title)],
     'c10-2-example-2-37': ['Equilateral mosaic. The small triangles are 1 foot on a side, and each outer side measures 12 feet.',
       'சமபக்க முக்கோண வடிவத் தளஅலங்காரம். சிறிய முக்கோணத்தின் பக்கம் 1 அடி. வெளிப்பக்கம் ஒவ்வொன்றும் 12 அடி.',mosaic],
     'c10-7-example-7-3': ['The roller is a cylinder 3 m long and 2.8 m in diameter.',

@@ -7,6 +7,7 @@ const vm = require('node:vm');
 const katex = require('../assets/vendor/katex/katex.min.js');
 const prepareStudentRecords = require('../assets/student-records.js');
 const inventory = require('../../docs/curriculum/grade-10/euclid-shield-v1-inventory.json');
+const fidelity = require('../data/textbook-fidelity/g10-worked-example-prompts.json');
 
 const siteDir = path.resolve(__dirname, '..');
 const html = fs.readFileSync(path.join(siteDir, 'index.html'), 'utf8');
@@ -66,6 +67,15 @@ for (const item of g10Examples) {
   }
 }
 assert(!figures.supports(examples.get('c10-4-example-4-8')), 'Example 4.8 has no textbook figure');
+for (const {id,sourceText,pdfPage,printedPage} of fidelity.imageCheckedPrompts) {
+  const item = examples.get(id);
+  assert(item && figures.supports(item), `${id} needs its source figure`);
+  for (const lang of ['en','ta']) {
+    assert.equal(fidelity.source[lang],inventory.sources[lang].driveId);
+    assert.equal(item.q[lang],sourceText[lang],`${id} ${lang} source wording`);
+    assert.match(item.reference,new RegExp(`${lang==='en'?'English':'Tamil'} printed p\\. ${printedPage[lang]} / PDF p\\. ${pdfPage[lang]}\\b`));
+  }
+}
 
 let katexCount = 0;
 const diffCounts = { easy: 0, medium: 0, difficult: 0 };
