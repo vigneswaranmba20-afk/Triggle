@@ -55,6 +55,7 @@ def run(build,shots):
             p.on('pageerror',lambda e:errors.append(str(e)))
             p.on('request',lambda r:external.append(r.url) if not r.url.startswith(url) else None)
             p.goto(url);p.locator('a[href="#chapter-1"]').tap();p.locator('a[href="#ex-1.6"]').tap()
+            expect(p.locator('main')).to_have_attribute('data-route', 'ex-1.6')
             entries = p.locator('.exercise-grid .link')
             assert entries.locator('.g12-question-icon[data-chapter="1"]').count() == entries.count()
             p.locator('a[href="#g12-ch1-ex1.6-q2-ii"]').tap()
@@ -102,11 +103,11 @@ def run(build,shots):
                         p.goto(url+'#'+rid);p.wait_for_function('(id)=>document.querySelector("main").dataset.route===id',arg=rid)
                         if fusion and rid.startswith('complex-lab-'):
                             rules = p.locator('.fusion-concept-brief > .formula')
+                            rules.first.wait_for()
                         else:
                             p.locator('.concept-rule').wait_for()
                             assert p.locator('.concept-brief > :first-child').get_attribute('class')=='concept-rule',rid
                             rules = p.locator('.concept-rule .formula')
-                        rules.first.wait_for()
                         p.evaluate('document.fonts.ready')
                         for formula in rules.all():
                             assert formula.evaluate('e=>e.scrollWidth<=e.clientWidth+1'),(w,lang,rid,formula.inner_text())
