@@ -38,7 +38,7 @@ for (const sec of ['3.1', '3.2', '3.3', '3.4', '3.5', '3.6', '3.7', '3.8']) {
 }
 
 // 2. All 15 exercises & exact inventory counts
-const ch3Items = grade.items.filter(it => String(it.chapter) === '3' && it.kind !== 'practice');
+const ch3Items = grade.items.filter(it => String(it.chapter) === '3' && it.kind !== 'practice' && it.kind !== 'textbook-example');
 const byEx = new Map();
 for (const it of ch3Items) {
   byEx.set(it.exercise, (byEx.get(it.exercise) || 0) + 1);
