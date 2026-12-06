@@ -103,15 +103,24 @@ def main(url, screenshots, live_media):
                 page.reload()
                 expect(page.locator("html")).to_have_attribute("lang", lang)
             if width == 390:
-                page.add_style_tag(content="html{font-size:200%}")
-                for route in ("complex-lab-6", "concept/g12-ch3-reciprocal-equations"):
-                    page.evaluate("(route)=>location.hash=route", route)
-                    expect(page.locator("main")).to_have_attribute("data-route", route)
-                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), route
-                    for formula in page.locator("main .formula:visible").all():
-                        if formula.evaluate("(el)=>el.scrollWidth>el.clientWidth+1"):
-                            expect(formula).to_have_attribute("tabindex", "0")
+                page.evaluate("document.documentElement.style.fontSize='200%'")
+                for lang in ("ta", "en"):
+                    if page.locator("html").get_attribute("lang") != lang:
+                        page.locator("#language").click()
+                    for entry in coverage:
+                        identifier = entry["id"]
+                        route = identifier if identifier.startswith("complex-lab-") else "concept/" + identifier
+                        page.evaluate("(route)=>location.hash=route", route)
+                        expect(page.locator("main")).to_have_attribute("data-route", route)
+                        page.locator("main details:not(.prism-path)").evaluate_all(
+                            "(elements)=>elements.forEach(element => {element.open = true})")
+                        page.evaluate("new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))")
+                        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (lang, route)
+                        for formula in page.locator("main .formula:visible").all():
+                            if formula.evaluate("(el)=>el.scrollWidth>el.clientWidth+1"):
+                                expect(formula).to_have_attribute("tabindex", "0")
                 page.reload()
+                page.locator("#language").click()
                 for video in media:
                     page.evaluate("(route)=>location.hash=route", video["lessonRoute"])
                     target = page.locator(f'[data-lesson="{video["id"]}"]')
