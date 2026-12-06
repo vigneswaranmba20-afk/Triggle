@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 175" width="320" height="175">
+  <rect width="320" height="175" fill="#ffffff" rx="8"/>
+  <path d="M 28 140 A 132 66 0 0 1 292 140" fill="#eff6ff" stroke="#2563eb" stroke-width="2.2"/>
+  <!-- Truck: x in [-1.5, 1.5] -> [127, 193], height 2.7 -> 59.4px -> y=80.6 -->
+  <rect x="127" y="80.6" width="66" height="59.4" fill="#fb923c" fill-opacity="0.7" stroke="#c2410c" stroke-width="1.5"/>
+  <line x1="15" y1="140" x2="305" y2="140" stroke="#334155" stroke-width="1.4"/>
+  <line x1="160" y1="155" x2="160" y2="45" stroke="#334155" stroke-width="1.2"/>
+  <text x="28" y="154" text-anchor="middle" font-family="serif" font-size="10.5" fill="#334155">(-6, 0)</text>
+  <text x="292" y="154" text-anchor="middle" font-family="serif" font-size="10.5" fill="#334155">(6, 0)</text>
+  <text x="166" y="66" font-family="serif" font-size="10.5" fill="#1d4ed8">(0, 3)</text>
+  <text x="160" y="114" text-anchor="middle" font-family="serif" font-size="10.5" fill="#7c2d12">3m × 2.7m</text>
+  <text x="225" y="72" font-family="serif" font-size="10.5" fill="#16a34a">y ≈ 2.90m &gt; 2.7m</text>
+</svg>
