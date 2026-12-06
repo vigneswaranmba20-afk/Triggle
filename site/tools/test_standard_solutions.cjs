@@ -318,7 +318,10 @@ const ch8PublishedById = new Map(ch8PublishedRows.map(row => [row.id, row]));
 assert.equal(ch8PublishedById.size, ch8PublishedRows.length);
 const ch8PublishedIds = [...ch8PublishedById.keys()];
 const finalAlgebra = ['a','b','c','d'].flatMap(letter => require('../../docs/curriculum/grade-10/batches/g10-ch3-final-'+letter+'.json').records);
-const approvedNewIds=[...approvedEx22,...traceIds,...modularIds,...sequenceIds,...ex25Ids,...ex26Ids,...ex27Ids,...ex28Ids,...ex29Ids,...recoveryIds,...statisticsIds,...followupIds,...statisticsEx82Ids,...ch8Ex83Ids,...ch8PublishedIds,...ex210UnitIds,...ex31Ids,...ex32Ids,...ex33Ids,...ex34Ids,...ex35Ids,...ex36Ids,...ex37Ids,...ex38Ids,...ex39Ids,...ex310Ids,...ex311Ids,...ex312Ids,...ex313Ids,...ex314Ids,...ex315Ids,...geometryNewIds,...geometryEx43NewIds,...geometryCompletionIds,...ch5Ex51NewIds,...ch5Ex52NewIds,...ch5Ex53NewIds,...ch5Ex54NewIds,...ch5Ex55NewIds,...ch5UnitNewIds,...ch6Ex61NewIds,...ch6Ex62NewIds,...ch6Ex63NewIds,...ch6Ex64NewIds,...ch6Ex65NewIds,...ch6UnitNewIds,...ch7PilotIds,...ch7BIds,...ch7Ex72Ids,...ch7Ex73Ids,...mensurationIds,...finalAlgebra.map(record=>record.id)];
+const eurekaChapterCounts = [[1,24],[2,58],[3,73],[4,34],[5,37],[6,33],[7,31],[8,31]];
+const eurekaExampleIds = eurekaChapterCounts.flatMap(([ch,total]) => Array.from({length:total}, (_,i) => `c10-${ch}-example-${ch}-${i+1}`));
+const eurekaExampleSet = new Set(eurekaExampleIds);
+const approvedNewIds=[...approvedEx22,...traceIds,...modularIds,...sequenceIds,...ex25Ids,...ex26Ids,...ex27Ids,...ex28Ids,...ex29Ids,...recoveryIds,...statisticsIds,...followupIds,...statisticsEx82Ids,...ch8Ex83Ids,...ch8PublishedIds,...ex210UnitIds,...ex31Ids,...ex32Ids,...ex33Ids,...ex34Ids,...ex35Ids,...ex36Ids,...ex37Ids,...ex38Ids,...ex39Ids,...ex310Ids,...ex311Ids,...ex312Ids,...ex313Ids,...ex314Ids,...ex315Ids,...geometryNewIds,...geometryEx43NewIds,...geometryCompletionIds,...ch5Ex51NewIds,...ch5Ex52NewIds,...ch5Ex53NewIds,...ch5Ex54NewIds,...ch5Ex55NewIds,...ch5UnitNewIds,...ch6Ex61NewIds,...ch6Ex62NewIds,...ch6Ex63NewIds,...ch6Ex64NewIds,...ch6Ex65NewIds,...ch6UnitNewIds,...ch7PilotIds,...ch7BIds,...ch7Ex72Ids,...ch7Ex73Ids,...mensurationIds,...finalAlgebra.map(record=>record.id),...eurekaExampleIds];
 const g9Fidelity=require('../data/textbook-fidelity/g9-ch1-ex1-2-q1.json');
 const g9Candidates=require('../../docs/curriculum/grade-9/candidates/g9-ch1-ex1-2-english-34.json');
 const g9Q2Fidelity=require('../data/textbook-fidelity/g9-ch1-ex1-2-q2.json');
@@ -750,6 +753,15 @@ for(const [grade,data] of Object.entries(classes)){
        assert.equal(item.releaseStatus,'english-preview');
        assert(item.q.ta&&item.steps.every(step=>step.ta),'Tamil Exercise 1.2 prompt and explanations '+item.id);
      }
+   }else if (eurekaExampleSet.has(item.id)) {
+     assert.equal(item.kind, 'textbook-example', 'Worked example kind ' + item.id);
+     assert.equal(item.edition, '2025', 'Worked example 2025 edition ' + item.id);
+     assert.equal(item.translationReview, 'pending', 'Truthful Tamil review state ' + item.id);
+     assert.ok(item.q?.en && item.q?.ta, 'Bilingual question ' + item.id);
+     assert.ok(item.answer && item.answerTa && item.answerMath?.latex, 'Bilingual answer & KaTeX ' + item.id);
+     assert.ok(item.steps.length >= 3 && item.steps.every(s => s.en && s.ta && s.math?.latex && s.math.fallback === s.eq), 'Bilingual KaTeX working ' + item.id);
+     assert.ok(item.steps[0].en.startsWith('Quick Solution Plan:') && item.steps[0].ta.startsWith('விரைவுத் தீர்வு:'), 'Quick Solution lead ' + item.id);
+     assert.ok(item.steps.some(s => s.en.includes('Understand Deeply')) && item.steps.some(s => s.ta.includes('ஆழமாகப் புரிந்துகொள்ளுங்கள்')), 'Understand Deeply ' + item.id);
    }else if (ch8PublishedById.has(item.id)) {
      const evidence = ch8PublishedById.get(item.id);
      assert.deepEqual({...item.q}, evidence.textbookPrompt, 'Chapter 8 checked prompt ' + item.id);
