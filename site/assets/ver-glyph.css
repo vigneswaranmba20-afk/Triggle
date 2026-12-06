@@ -745,7 +745,7 @@ body.ver-glyph.textbook-reader #lessonCard .worked-step .step-reason {
   width: 100%;
   margin: 0 0 var(--ver-space-1);
   padding: var(--ver-space-1) .125rem;
-  overflow: clip visible !important;
+  overflow: auto hidden !important;
   font-size: var(--ver-text-math) !important;
   color: var(--ver-ink);
   text-align: start;

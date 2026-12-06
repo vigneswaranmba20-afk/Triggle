@@ -581,7 +581,10 @@
   result.innerHTML=answer.innerHTML;
   body.append(title,result);li.append(number,body);steps.append(li);
  }
- const prepareLessonMath=()=>window.TriggleNotation?.prepare?.($('lessonCard'));
+ const prepareLessonMath=()=>{
+  const lesson=$('lessonCard');
+  if(!lesson.hidden)window.TriggleNotation?.prepare?.(lesson);
+ };
  const lessonMathObserver=typeof ResizeObserver==='function'?new ResizeObserver(prepareLessonMath):null;
  function renderSteps(authored){
   lessonMathObserver?.disconnect();
@@ -631,6 +634,7 @@
  function observeLessonMath(){
   // Keep wide expressions keyboard reachable as soon as the question changes.
   prepareLessonMath();
+  if(document.fonts?.status==='loading')document.fonts.ready.then(prepareLessonMath);
   if(lessonMathObserver){
    for(const block of $('lessonCard').querySelectorAll('.triggle-tex, .triggle-table-wrap')){
     if(block.closest('[hidden]'))continue;
@@ -646,9 +650,7 @@
    requestAnimationFrame(prepareLessonMath);
   }
  }
- document.fonts?.addEventListener('loadingdone',()=>{
-  if(!$('lessonCard').hidden)requestAnimationFrame(prepareLessonMath);
- });
+ document.fonts?.addEventListener('loadingdone',prepareLessonMath);
  const ch1SvgFigures={
   'c10-1-1-2-q4':{src:'./assets/grade10-ch1/ex1-2-q4.svg',alt:'Arrow diagrams and coordinate plots for Exercise 1.2 Q4',altTa:'பயிற்சி 1.2 வினா 4-க்கான அம்புக்குறிப் படங்கள் மற்றும் வரைபடங்கள்',caption:'Original arrow diagram and plot representing relations in Exercise 1.2 Q4.',captionTa:'பயிற்சி 1.2 வினா 4-இன் உறவுகளைக் குறிக்கும் அம்புக்குறிப் படம் மற்றும் வரைபடம்.'},
   'c10-1-1-2-q5':{src:'./assets/grade10-ch1/ex1-2-q5.svg',srcTa:'./assets/grade10-ch1/ex1-2-q5-ta.svg',alt:'Arrow diagram mapping salaries to employees in Exercise 1.2 Q5',altTa:'பயிற்சி 1.2 வினா 5-இல் ஊதியங்களைப் பணியாளர்களுடன் இணைக்கும் அம்புக்குறிப் படம்',caption:'Original arrow diagram showing the salary-to-employee relation in Exercise 1.2 Q5.',captionTa:'பயிற்சி 1.2 வினா 5-இல் ஊதியத்திற்கும் பணியாளர்களுக்கும் இடையிலான உறவைக் காட்டும் அம்புக்குறிப் படம்.'},
@@ -1050,7 +1052,7 @@
   if(e.key==='Escape'&&drawerOpen){closeDrawer();return}
   if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&e.target.tagName!=='INPUT'&&e.target.tagName!=='TEXTAREA'){e.preventDefault();openDrawer($('search'));return}
   if(drawerOpen&&e.key==='Tab'){const focusable=[...$('sidebar').querySelectorAll('button:not([disabled]),input:not([disabled]),a[href],summary')].filter(el=>el.getClientRects().length);if(focusable.length){const first=focusable[0],last=focusable.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}}
-  if(e.target.matches('input,textarea,select,button')||e.target.closest(':is(.triggle-tex,.triggle-table-wrap)[tabindex="0"]')||$('figureDialog').open||chapterOverview||drawerOpen||e.altKey||e.metaKey||e.ctrlKey)return;
+  if(e.target.matches('input,textarea,select,button')||e.target.closest('.triggle-tex,.triggle-table-wrap')||$('figureDialog').open||chapterOverview||drawerOpen||e.altKey||e.metaKey||e.ctrlKey)return;
   if(e.key==='ArrowRight'){e.preventDefault();navMove(1)}else if(e.key==='ArrowLeft'){e.preventDefault();navMove(-1)}
  });
  window.addEventListener('popstate',()=>{let p=new URL(location.href).searchParams;if(androidRelease?.isExcludedRoute(new URL(location.href))){history.replaceState(null,'',androidRelease.homeUrl(new URL(location.href),location.href));p=new URL(location.href).searchParams;}else if(restrictedRoute(p)){history.replaceState(null,'',location.pathname);p=new URL(location.href).searchParams;}const g=Number(p.get('class'));grade=publicGrade(g)&&classes[g]?g:9;current=classes[grade].items.find(x=>x.id===p.get('question'))||classes[grade].items.find(x=>x.id===lastByGrade[grade])||classes[grade].items[0];homeView=!p.has('class')&&!p.has('chapter')&&!p.has('question');classIndex=!homeView&&!p.has('chapter')&&!p.has('question');chapterOverview=p.has('question')?null:chapterList().find(c=>c.id===p.get('chapter'))||null;chapterSection=chapterOverview&&validSections.has(p.get('section'))?p.get('section'):null;conceptIndex=chapterSection==='concepts'&&/^\d+$/.test(p.get('concept')||'')?Number(p.get('concept')):null;$('search').value='';render();closeDrawer();resetScroll()});

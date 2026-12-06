@@ -31,7 +31,7 @@
     'x is time in minutes and y is distance in kilometres. Dashed guides mark (90, 75) and (360, 300).',
     'x என்பது நேரம் (நிமிடம்); y என்பது தொலைவு (கி.மீ). கோடிட்ட வழிகாட்டிகள் (90, 75), (360, 300) ஆகியவற்றைக் குறிக்கின்றன.'),
     '3-example-3-49': variation({points:points([[40,150],[50,120],[60,100],[75,80],[120,50],[30,200]]),
-      bounds:bounds(-8,134,-7,228),yToX:.48,gridStep:[10,25],axisTicks:{x:[20,40,60,80,100,120],y:[50,100,150,200]},
+      bounds:bounds(-8,134,-7,228),leftInsetRem:2.1,yToX:.48,gridStep:[10,25],axisTicks:{x:[20,40,60,80,100,120],y:[50,100,150,200]},
       reciprocals:[{id:'workers',product:6000,label:'xy = 6000',color:curve}],
       projectionSegments:[...projections([120,50]),...projections([30,200]).map(segment=>({...segment,id:segment.id+'-30'}))]},
     'x is the number of workers and y is the number of days. Dashed guides mark (120, 50) and (30, 200).',

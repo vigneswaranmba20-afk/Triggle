@@ -168,7 +168,9 @@ async function main() {
     for (const [ref, panels] of reviewedFigures) {
       const chapter = ref.split('-')[0];
       const route = `${base}/index.html?class=10&question=c10-${chapter}-example-${ref}`;
-      for (const [width, lang] of [[320,'en'],[412,'ta']]) {
+      const variants = [[320,'en'],[412,'ta']];
+      if (ref === '3-49') variants.push([320,'en','DejaVu Sans'],[320,'ta','DejaVu Sans']);
+      for (const [width, lang, diagramFont] of variants) {
         await page.setViewportSize({width,height:844});
         await page.goto(route + '&lang=' + lang, {waitUntil:'domcontentloaded'});
         const opener = page.locator('#inlineFigureOpen');
@@ -177,20 +179,28 @@ async function main() {
         assert.equal(await inline.count(), panels, `${ref} inline figure count`);
         if (lang === 'ta') assert.match(await inline.first().getAttribute('aria-label'), /[\u0B80-\u0BFF]/);
         await noOverflow(page, `Figure ${ref} at ${width}px`);
+        if (diagramFont) {
+          await page.evaluate(font => {
+            document.documentElement.style.fontSize = '200%';
+            document.querySelector('#diagramContent').style.setProperty('--ver-font', font);
+          }, diagramFont);
+        }
         await opener.click();
         const dialog = page.locator('#figureDialog');
         await dialog.waitFor({state:'visible'});
         const expanded = dialog.locator('svg[role="img"]');
         assert.equal(await expanded.count(), panels, `${ref} expanded figure count`);
+        await dialog.locator('svg.diagramguard-coordinate:not([data-dg-ready])').first().waitFor({state:'detached'});
         assert(await expanded.evaluateAll(svgs => svgs.every(svg => !/NaN|Infinity|undefined/.test(svg.outerHTML) &&
           svg.querySelectorAll('path,polygon,polyline,line,circle,ellipse,rect').length >= 3)),
           `${ref} needs finite, nonempty geometry`);
-        assert(await expanded.evaluateAll(svgs => svgs.every(svg => [...svg.querySelectorAll('text')].every(text => {
+        const clippedLabels = await expanded.evaluateAll(svgs => svgs.flatMap(svg => [...svg.querySelectorAll('text')].filter(text => {
           const bounds = text.getBBox();
           const view = svg.viewBox.baseVal;
-          return bounds.x >= view.x && bounds.y >= view.y &&
-            bounds.x+bounds.width <= view.x+view.width && bounds.y+bounds.height <= view.y+view.height;
-        }))), `${ref} labels must stay in the diagram at ${width}px`);
+          return bounds.x < view.x || bounds.y < view.y ||
+            bounds.x+bounds.width > view.x+view.width || bounds.y+bounds.height > view.y+view.height;
+        }).map(text => text.textContent)));
+        assert.deepEqual(clippedLabels, [], `${ref} labels must stay in the diagram at ${width}px (${lang}, ${diagramFont || 'default font'})`);
         if (screenshotDir && ['4-1','6-22'].includes(ref)) {
           await dialog.screenshot({path:path.join(screenshotDir, `euclid_figure_${ref}_${lang}_${width}.png`)});
         }

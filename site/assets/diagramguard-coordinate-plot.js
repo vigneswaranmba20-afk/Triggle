@@ -113,15 +113,16 @@
     const yMax = bounds?.yMax ?? ((axes ? Math.max(0,...ys) : Math.max(...ys))+(axes ? 1 : 0));
     const hasVerticalAxis=verticalAxis||xMin<0;
     const inset = rem*(projections ? 1.3 : 1.12);
+    const leftInset = config.leftInsetRem == null ? inset : rem*config.leftInsetRem;
     const verticalInset = rem*1.45;
     const bottomInset = rem*(config.bottomInset ?? 1.45);
     const verticalRatio = config.heightRatio ?? (projections || quadrants ? 1 : axes ? .72 : .88);
     const yToX = config.yToX ?? 1;
-    const scale = Math.min((width-2*inset)/(xMax-xMin),width*verticalRatio/((yMax-yMin)*yToX));
+    const scale = Math.min((width-leftInset-inset)/(xMax-xMin),width*verticalRatio/((yMax-yMin)*yToX));
     const edgeLabels = projections && scale<rem*1.18;
     const yScale = scale*yToX;
     const height = Math.ceil((yMax-yMin)*yScale+verticalInset+bottomInset);
-    const originX = (width-(xMax-xMin)*scale)/2-xMin*scale;
+    const originX = (width+leftInset-inset-(xMax-xMin)*scale)/2-xMin*scale;
     const originY = verticalInset+yMax*yScale;
     const toPlot = (x,y) => [originX+x*scale,originY-y*yScale];
     const windowBounds={xMin,xMax,yMin,yMax};
