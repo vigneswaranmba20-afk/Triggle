@@ -206,7 +206,7 @@ def records():
                  r"y^{\prime} = -\dfrac{a\sin(\log x)}{x} + \dfrac{b\cos(\log x)}{x} \implies xy^{\prime} = -a\sin(\log x) + b\cos(\log x)"),
                b("Differentiate again with respect to «x» and multiply by «x».",
                  "மீண்டும் «x»-ஐப் பொறுத்து வகையிட்டு «x»-ஆல் பெருக்குக.",
-                 r"xy^{\prime\prime} + y^{\prime} = -\dfrac{a\cos(\log x)}{x} - \dfrac{b\sin(\log x)}{x} \implies x^2 y^{\prime\\prime} + xy^{\prime} = -y \implies x^2 y^{\prime\\prime} + xy^{\prime} + y = 0")
+                 "xy^{\\prime\\prime} + y^{\\prime} = -\\dfrac{a\\cos(\\log x)}{x} - \\dfrac{b\\sin(\\log x)}{x} \\implies x^2 y^{\\prime\\prime} + xy^{\\prime} = -y \\implies x^2 y^{\\prime\\prime} + xy^{\\prime} + y = 0")
            ],
            [
                b("This is a Cauchy–Euler differential equation on «(0, \\infty)» where «\\log x» is defined.",

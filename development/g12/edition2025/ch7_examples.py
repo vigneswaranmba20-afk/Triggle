@@ -369,16 +369,17 @@ def records():
            [b("If the curves «ax^2 + by^2 = 1» and «cx^2 + dy^2 = 1» intersect each other orthogonally, then show that «\\dfrac{1}{a} - \\dfrac{1}{b} = \\dfrac{1}{c} - \\dfrac{1}{d}».",
               "«ax^2 + by^2 = 1» மற்றும் «cx^2 + dy^2 = 1» என்ற வளைவரைகள் ஒன்றை ஒன்று செங்குத்தாக வெட்டிக் கொண்டால் «\\dfrac{1}{a} - \\dfrac{1}{b} = \\dfrac{1}{c} - \\dfrac{1}{d}» என நிறுவுக.")],
            [
-               b("Let «(x_0, y_0)» be a point of intersection. Subtracting the equations gives «(a - c)x_0^2 + (b - d)y_0^2 = 0».",
-                 "வெட்டும் புள்ளி «(x_0, y_0)»-இல் இரு சமன்பாடுகளையும் கழிக்க «(a - c)x_0^2 + (b - d)y_0^2 = 0».",
-                 r"\begin{aligned} m_1 &= -\dfrac{a x_0}{b y_0},\qquad m_2 = -\dfrac{c x_0}{d y_0} \\ m_1 m_2 = -1 &\implies \dfrac{ac x_0^2}{bd y_0^2} = -1 \implies ac x_0^2 + bd y_0^2 = 0 \end{aligned}"),
-               b("Compare the ratios of «x_0^2» and «y_0^2» from both equations (assuming «a,b,c,d \\neq 0»):",
-                 "«x_0^2 / y_0^2» விகிதங்களைச் சமப்படுத்துக:",
-                 r"\dfrac{a - c}{ac} = \dfrac{b - d}{bd} \implies \dfrac{1}{c} - \dfrac{1}{a} = \dfrac{1}{d} - \dfrac{1}{b} \implies \dfrac{1}{a} - \dfrac{1}{b} = \dfrac{1}{c} - \dfrac{1}{d}")
+               b("At an intersection «(x_0,y_0)», subtract the curve equations. Perpendicular tangent lines also have perpendicular normals, so the dot product of the two gradients is zero.",
+                 "வெட்டுப்புள்ளி «(x_0,y_0)»-இல் வளைவரைகளின் சமன்பாடுகளைக் கழிக்க. தொடுகோடுகள் செங்குத்தானதால் அவற்றின் செங்குத்து வெக்டர்களும் ஒன்றுக்கொன்று செங்குத்தானவை. எனவே இரு சாய்வு வெக்டர்களின் புள்ளிப் பெருக்கல் பூச்சியம்.",
+                 "(a-c)x_0^2+(b-d)y_0^2=0",
+                 "(2ax_0,2by_0)\\cdot(2cx_0,2dy_0)=0\\implies acx_0^2+bdy_0^2=0"),
+               b("The origin satisfies neither curve equation. The two linear equations in «x_0^2,y_0^2» therefore have a nonzero solution and their determinant vanishes. Divide by «abcd\\ne0».",
+                 "ஆதிப்புள்ளி எந்த வளைவரையிலும் இல்லை. எனவே «x_0^2,y_0^2» இரண்டும் ஒரே நேரத்தில் பூச்சியமல்ல. இவ்விரு நேரியல் சமன்பாடுகளின் அணிக்கோவை பூச்சியம். «abcd\\ne0» என்பதால் அதனால் வகுக்க.",
+                 "(a-c)bd-(b-d)ac=0\\implies\\frac1c-\\frac1a=\\frac1d-\\frac1b")
            ],
            [
-               b("This characterizes confocal central conics: two conics with the same foci always intersect orthogonally.",
-                 "ஒரே குவியங்களைக் கொண்ட இரு கூம்பு வெட்டுகள் எப்போதும் செங்குத்தாக வெட்டிக்கொள்ளும்.")
+               b("Using normals also covers vertical tangents, where the slope of a tangent cannot be used.",
+                 "தொடுகோடு செங்குத்தாக இருந்தால் அதன் சாய்வு வரையறுக்கப்படாது. செங்குத்து வெக்டர்களைப் பயன்படுத்தும் இந்த முறை அப்போதும் பொருந்தும்.")
            ],
            b("Proved: «\\dfrac{1}{a} - \\dfrac{1}{b} = \\dfrac{1}{c} - \\dfrac{1}{d}».",
              "நிரூபிக்கப்பட்டது: «\\dfrac{1}{a} - \\dfrac{1}{b} = \\dfrac{1}{c} - \\dfrac{1}{d}».")),
@@ -535,8 +536,8 @@ def records():
                  r"f^{\prime}(c) = \dfrac{f(2) - f(0)}{2 - 0} = \dfrac{164 - 0}{2} = 82\text{ km/hr} > 80\text{ km/hr}")
            ],
            [
-               b("Because «f^{\\prime}(c) = 82\\text{ km/hr}» at some instant «c \\in (0, 2)», the truck definitely exceeded the «80\\text{ km/hr}» speed limit.",
-                 "ஏதோ ஒரு கணத்தில் சரக்குந்தின் வேகம் «82\\text{ கி.மீ/மணி} > 80\\text{ கி.மீ/மணி}» ஆக இருந்திருக்க வேண்டும்.")
+               b("The motion model takes distance as continuous during the journey and differentiable between the endpoints. At the instant supplied by the theorem the speed is «82» km/h, above the limit of «80» km/h.",
+                 "பயணத் தொலைவு பயணம் முழுவதும் தொடர்ச்சியானதாகவும் உள் இடைவெளியில் வகையிடத்தக்கதாகவும் எடுத்துக்கொள்கிறோம். தேற்றம் தரும் கணத்தில் வேகம் மணிக்கு «82» கி.மீ. இது மணிக்கு «80» கி.மீ. என்ற வரம்பை மீறுகிறது.")
            ],
            b("By MVT, the instantaneous speed reached «82\\text{ km/hr} > 80\\text{ km/hr}» at some time, justifying the ticket.",
              "சராசரி மதிப்புத் தேற்றப்படி ஏதோ ஒரு கணத்தில் வேகம் «82\\text{ கி.மீ/மணி}» இருந்ததால் அபராதம் நியாயமானது.")),
@@ -582,8 +583,8 @@ def records():
                  r"T^{\prime}(c) = \dfrac{T(22) - T(0)}{22 - 0} = \dfrac{100 - (-10)}{22} = \dfrac{110}{22} = 5^\circ\text{C/s}")
            ],
            [
-               b("MVT guarantees at least one instant «c \\in (0, 22)» where the instantaneous heating rate equals the average rate «5^\\circ\\text{C/s}».",
-                 "சராசரி மதிப்புத் தேற்றப்படி ஏதோ ஒரு கணத்தில் வெப்பநிலை மாறுபாட்டு வீதம் «5^\\circ\\text{C/வி}» ஆக இருக்கும்.")
+               b("Use the model in which temperature is continuous on «[0,22]» and differentiable on «(0,22)». The theorem guarantees an instant with this average heating rate.",
+                 "வெப்பநிலை «[0,22]»-இல் தொடர்ச்சியாகவும் «(0,22)»-இல் வகையிடத்தக்கதாகவும் உள்ள மாதிரியைக் கொள்க. சராசரி உயர்வு வீதமே கணப்பொழுது வீதமாக அமையும் ஒரு கணம் உண்டு.")
            ],
            b("Proved: «T^{\\prime}(c) = 5^\\circ\\text{C/s}» for some «c \\in (0, 22)».",
              "நிரூபிக்கப்பட்டது: ஏதோ ஒரு «c \\in (0, 22)»-க்கு «T^{\\prime}(c) = 5^\\circ\\text{C/வி}».")),
@@ -595,11 +596,11 @@ def records():
            [
                b("Compute «f(0), f^{\\prime}(0), f^{\\prime\\prime}(0), f^{\\prime\\prime\\prime}(0), f^{(4)}(0)» for «f(x) = \\log(1+x)».",
                  "«f(x) = \\log(1+x)»-க்கு «x = 0»-இல் வகைக்கெழுக்களைக் காண்க.",
-                 r"\begin{aligned} f(0) &= 0,\quad f^{\prime}(0) = 1,\quad f^{\prime\prime}(0) = -1,\quad f^{\prime\\prime\prime}(0) = 2,\quad f^{(4)}(0) = -6 \\ \log(1+x) &= x - \dfrac{x^2}{2} + \dfrac{x^3}{3} - \dfrac{x^4}{4} + \cdots \end{aligned}")
+                 "\\begin{aligned} f(0) &= 0,\\quad f^{\\prime}(0) = 1,\\quad f^{\\prime\\prime}(0) = -1,\\quad f^{\\prime\\prime\\prime}(0) = 2,\\quad f^{(4)}(0) = -6 \\\\ \\log(1+x) &= x - \\dfrac{x^2}{2} + \\dfrac{x^3}{3} - \\dfrac{x^4}{4} + \\cdots \\end{aligned}")
            ],
            [
-               b("In general, «f^{(n)}(0) = (-1)^{n-1}(n-1)!», so dividing by «n!» gives «(-1)^{n-1}\\dfrac{x^n}{n}».",
-                 "பொதுவாக «n»-ஆவது உறுப்பு «(-1)^{n-1}\\dfrac{x^n}{n}» ஆகும்.")
+               b("For «|x|<1», integrating the geometric series for «1/(1+x)» gives coefficient «(-1)^{n-1}/n» for «x^n». At «x=1», the integrated remainder has absolute value at most «\\int_0^1 t^N\\,dt=1/(N+1)», so the series still sums to «\\log 2».",
+                 "«|x|<1» எனில் «1/(1+x)»-ன் பெருக்குத் தொடரைத் தொகையிட «x^n»-ன் கெழு «(-1)^{n-1}/n». «x=1»-இல் முதல் «N» உறுப்புகளுக்குப் பின் மீதியின் தனிமதிப்பு «\\int_0^1 t^N\\,dt=1/(N+1)»-ஐ மிகாது. எனவே அங்கும் தொடரின் கூடுதல் «\\log 2».")
            ],
            b("Maclaurin series:", "மெக்லாரின் தொடர்:",
              r"\log(1 + x) = x - \dfrac{x^2}{2} + \dfrac{x^3}{3} - \dfrac{x^4}{4} + \cdots")),
@@ -617,8 +618,8 @@ def records():
                  r"\tan x = x + \dfrac{2}{3!}x^3 + \dfrac{16}{5!}x^5 + \cdots = x + \dfrac{x^3}{3} + \dfrac{2}{15}x^5 + \cdots")
            ],
            [
-               b("Because «\\tan(-x) = -\\tan x», all even-power coefficients are identically zero.",
-                 "«\\tan(-x) = -\\tan x» என்பதால் அனைத்து இரட்டை அடுக்குக் கெழுக்களும் பூச்சியமாகும்.")
+               b("To check the fifth-order term, write «T=x+Ax^3+Bx^5+\\cdots». Since «T=\\tan x» satisfies «T^\\prime=1+T^2», matching coefficients gives «3A=1» and «5B=2A», hence «B=2/15».",
+                 "ஐந்தாம் அடுக்கின் கெழுவைச் சரிபார்க்க «T=x+Ax^3+Bx^5+\\cdots» என்க. «T=\\tan x» என்பதால் «T^\\prime=1+T^2». கெழுக்களை ஒப்பிட «3A=1», «5B=2A». எனவே «B=2/15».")
            ],
            b("Maclaurin expansion:", "மெக்லாரின் விரிவு:",
              r"\tan x = x + \dfrac{x^3}{3} + \dfrac{2}{15}x^5 + \cdots")),
@@ -715,8 +716,8 @@ def records():
                  r"m^2 = n^2 \implies m = \pm n")
            ],
            [
-               b("Both «m = n» and «m = -n» satisfy the limit because «\\cos(-n\\theta) = \\cos(n\\theta)».",
-                 "«\\cos(-n\\theta) = \\cos(n\\theta)» என்பதால் «m = n» மற்றும் «m = -n» இரண்டும் பொருந்தும்.")
+               b("The given quotient requires «n\\ne0». For every such «n», either «m=n» or «m=-n» makes the numerator and denominator equal wherever the quotient is defined.",
+                 "கொடுக்கப்பட்ட விகிதம் வரையறுக்கப்பட «n\\ne0» தேவை. அப்போது «m=n» அல்லது «m=-n» எனில் விகிதம் வரையறுக்கப்படும் இடங்களில் தொகுதியும் பகுதியும் சமம்.")
            ],
            b("Proved: «m = \\pm n».", "நிரூபிக்கப்பட்டது: «m = \\pm n».")),
 
@@ -1188,8 +1189,8 @@ def records():
                  r"\text{Nearest: }\left(\dfrac{1}{\sqrt{2}}, \dfrac{1}{\sqrt{2}}\right)\; (\text{dist } \sqrt{2}-1),\qquad \text{Farthest: }\left(-\dfrac{1}{\sqrt{2}}, -\dfrac{1}{\sqrt{2}}\right)\; (\text{dist } \sqrt{2}+1)")
            ],
            [
-               b("Geometrically, the line through the centre «(0, 0)» and «(1, 1)» (namely «y = x») meets the unit circle at the nearest and farthest points.",
-                 "வடிவியல் ரீதியாக மையம் «(0, 0)» மற்றும் «(1, 1)» வழியே செல்லும் கோடு «y = x» வட்டத்தை வெட்டும் புள்ளிகளே இவை.")
+               b("On the whole circle «D=3-2(x+y)». Since «(x+y)^2\\le2(x^2+y^2)=2», the largest and smallest possible values of «x+y» are «\\pm\\sqrt2», attained when «x=y». This also checks the points with «y=0», omitted by implicit differentiation.",
+                 "வட்டம் முழுவதும் «D=3-2(x+y)». «(x+y)^2\\le2(x^2+y^2)=2» என்பதால் «x+y»-ன் அறுதி மதிப்புகள் «\\pm\\sqrt2»; இவை «x=y»-இல் கிடைக்கும். இம்முறை வகையிடலில் விடுபட்ட «y=0» புள்ளிகளையும் உள்ளடக்குகிறது.")
            ],
            b("Nearest and farthest points:", "மிக அருகிலுள்ள மற்றும் மிகத் தொலைவிலுள்ள புள்ளிகள்:",
              r"\text{Nearest: }\left(\dfrac{1}{\sqrt{2}}, \dfrac{1}{\sqrt{2}}\right),\qquad \text{Farthest: }\left(-\dfrac{1}{\sqrt{2}}, -\dfrac{1}{\sqrt{2}}\right)"),
@@ -1362,7 +1363,7 @@ def records():
                  "சார்பகம் «\\mathbb{R} \\setminus \\{1\\}»; வெட்டுப்புள்ளிகள் «(0, 0)» மற்றும் «(3, 0)».",
                  r"f^{\prime}(x) = \dfrac{x^2 - 2x + 3}{(x - 1)^2} > 0\;\; (\forall x \neq 1),\qquad f^{\prime\prime}(x) = -\dfrac{4}{(x - 1)^3}"),
                b("Strictly increasing on «(-\\infty, 1)» and «(1, \\infty)» (no local extrema); concave up on «(-\\infty, 1)», concave down on «(1, \\infty)»; vertical asymptote «x = 1» and slant asymptote «y = x - 2».",
-                 "எங்கும் திட்டமாக ஏறும் (அறுதி மதிப்புகள் இல்லை); செங்குத்துத் தொலைத்தொடுகோடு «x = 1», சாய்வுத் தொலைத்தொடுகோடு «y = x - 2».")
+                 "«(-\\infty,1)», «(1,\\infty)» ஆகிய இடைவெளிகள் ஒவ்வொன்றிலும் திட்டமாக ஏறுகிறது. இடஞ்சார்ந்த அறுதி மதிப்புகள் இல்லை. முதல் இடைவெளியில் மேல்நோக்கியும் இரண்டாவதில் கீழ்நோக்கியும் குழிவு. செங்குத்துத் தொலைத்தொடுகோடு «x=1», சாய்வுத் தொலைத்தொடுகோடு «y=x-2».")
            ],
            [
                b("Since «x^2 - 2x + 3 = (x-1)^2 + 2 > 0», «f^{\\prime}(x)» is strictly positive everywhere in the domain.",

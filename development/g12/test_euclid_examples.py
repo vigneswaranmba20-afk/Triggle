@@ -26,6 +26,7 @@ def verify(bundle):
         for block in item['prompt'] + item['quick'] + item['deep'] + [item['answer']]:
             formulas = block['math'] + re.findall('«([^»]+)»', block['en'] + block['ta'])
             for formula in formulas:
+                assert not re.search(r'(?<!\\)\\\\prime\b', formula), (qid, formula)
                 # A row break inside a fraction argument can print the command name as letters.
                 assert not re.search(r'\{\\\\(?:pi|sqrt|frac|dfrac|theta|lambda)\b', formula), (qid, formula)
 

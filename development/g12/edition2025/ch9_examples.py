@@ -990,9 +990,9 @@ def records():
            [b("Find the area of the region in the first quadrant bounded by the parabola «y^2 = 4x», the line «x + y = 3» and «y»-axis.",
               "பரவளையம் «y^2 = 4x», கோடு «x + y = 3» மற்றும் «y»-அச்சு ஆகியவற்றால் முதல் கால் வட்டப் பகுதியில் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
            [
-               b("Find the first-quadrant intersection of «y^2 = 4x» and «x + y = 3»: «(3 - y)^2 \\implies y^2 + 4y - 12 = 0 \\implies y = 2» (at «(1, 2)»).",
-                 "முதல் காற்பகுதியில் வெட்டும் புள்ளி: «(1, 2)»; கோடு «y»-அச்சை «(0, 3)»-இல் வெட்டுகிறது.",
-                 r"A = \int_0^2 \dfrac{y^2}{4}\,dy + \int_2^3 (3 - y)\,dy = \left[\dfrac{y^3}{12}\right]_0^2 + \left[3y - \dfrac{y^2}{2}\right]_2^3 = \dfrac{2}{3} + \dfrac{1}{2} = \dfrac{7}{6}")
+               b("Substitute «x=3-y» into «y^2=4x». Then «y^2+4y-12=(y-2)(y+6)=0». The first-quadrant intersection is «(1,2)». Horizontal strips end at the parabola up to «y=2», then at the line up to «y=3».",
+                 "«y^2=4x»-இல் «x=3-y» எனப் பிரதியிட «y^2+4y-12=(y-2)(y+6)=0». முதல் காற்பகுதி வெட்டுப்புள்ளி «(1,2)». கிடைமட்டப் பட்டையின் வலது எல்லை «y=2» வரை பரவளையமும், அங்கிருந்து «y=3» வரை நேர்க்கோடும் ஆகும்.",
+                 "A = \\int_0^2 \\dfrac{y^2}{4}\\,dy + \\int_2^3 (3 - y)\\,dy = \\left[\\dfrac{y^3}{12}\\right]_0^2 + \\left[3y - \\dfrac{y^2}{2}\\right]_2^3 = \\dfrac{2}{3} + \\dfrac{1}{2} = \\dfrac{7}{6}")
            ],
            [
                b("Checked with vertical strips: «\\int_0^1 (3 - x - 2\\sqrt{x})\\,dx = \\left[3x - \\frac{x^2}{2} - \\frac{4}{3}x^{3/2}\\right]_0^1 = 3 - \\frac{1}{2} - \\frac{4}{3} = \\frac{7}{6}».",
