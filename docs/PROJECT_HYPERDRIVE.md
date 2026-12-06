@@ -2,9 +2,13 @@
 
 The **Triggle quality gate** remains the required GitHub Actions check. It verifies the candidate revision, an immutable plan, every expected job conclusion, and test-by-test evidence for the current run attempt. A missing plan, unexpected skip or failed check blocks publishing. The Android build is explicitly inapplicable to ordinary web runs. Android release audits invoke the existing Android workflow and preserve signing, package inspection and artifact checksums.
 
-## Shadow execution
+## Targeted execution
 
-The workflow records an Express, Precision, Fortress or Release projection and runs the complete web inventory during this rollout. The TRACE video factory demo also runs for factory changes and manual or unknown diffs. An explicit input mapping is required to project a narrowed scope. Grade 12 difficulty and reader style changes currently project all Grade 12 validation domains plus common smoke, integration and shared-consumer checks. Media, cross-grade changes and unproven mappings project Fortress. Treat every proposed exclusion as a review item until record-level checks and route coverage have been established. There is no result reuse across revisions or run attempts.
+The workflow records an Express, Precision, Fortress or Release projection. The first targeted scope is a pull request or main push whose only change since a trusted published base is to existing Grade 12 difficulty labels in `development/g12/edition2025/difficulty.json`. The file must use its existing two-space JSON format and keep its question IDs and review entries. Labels must be `easy`, `medium` or `hard`. The quality gate independently recomputes the Git diff and checks the changed label IDs before accepting targeted evidence.
+
+The targeted plan keeps every Grade 12 preview check, including the whole-bank source and cross-bank difficulty audit in the INFINITY content test. It also runs shared, site-wide smoke and Firestore checks, the staged Pages browser test, and Grade 12 INFINITY in WebKit. The assignment's remaining projections, including Grade 12 reader styles, continue to run the full applicable inventory. Media, shared dependencies and unproven scopes use Fortress. The TRACE video factory demo runs for factory changes and manual or unknown diffs. There is no result reuse across revisions or run attempts.
+
+Set the repository Actions variable `HYPERDRIVE_FORCE_FULL` to `true` to restore full execution for new runs. Manual audits always run the full applicable inventory.
 
 The PR plan checks GitHub's actual candidate merge and resolves its merge base. The base must have a verified main publication for a narrowed projection. A push compares against a successful, applicable main revision with verified Pages and Cloudflare publication. A force push, unavailable history or unsupported diff falls back to the full inventory. Change entries include both sides of renames and the file modes. Unknown paths and mode changes receive full coverage.
 
