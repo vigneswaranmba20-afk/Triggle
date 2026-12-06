@@ -131,11 +131,12 @@ window.SocratesReview = (() => {
     result.setAttribute('role', 'status');
     const responses = state.answers ??= {values: [], checked: false};
     function feedback() {
-      const messages = fields.map(({field, control}) => {
-        if (!control.value.trim()) return T('Enter an answer for this field.', 'இந்த இடத்தில் விடையை உள்ளிடுங்கள்.');
-        const value = field.choices ? control.value : numberAnswer(control.value);
-        if (value === field.answer) return field.correct[lang];
-        return (field.mistakes?.[value] ?? field.hint)[lang];
+      const messages = fields.map(({field, value}) => {
+        const answer = value();
+        if (!answer.trim()) return T('Enter an answer for this field.', 'இந்த இடத்தில் விடையை உள்ளிடுங்கள்.');
+        const decoded = field.choices ? answer : numberAnswer(answer);
+        if (decoded === field.answer) return field.correct[lang];
+        return (field.mistakes?.[decoded] ?? field.hint)[lang];
       });
       const list = el('ul');
       for (const message of messages) list.append(el('li', message));
@@ -143,35 +144,50 @@ window.SocratesReview = (() => {
     }
     const fields = spec.fields.map((field, index) => {
       const id = 'socrates-answer-' + index;
-      const label = el('label', field.label[lang]);
-      label.htmlFor = id;
-      const control = el(field.choices ? 'select' : 'input');
-      control.id = id;
+      const row = el(field.choices ? 'fieldset' : 'div', '', 'socrates-field');
+      const controls = [];
       if (field.choices) {
-        const blank = el('option', T('Choose an answer', 'ஒரு விடையைத் தேர்ந்தெடுங்கள்'));
-        blank.value = '';
-        control.append(blank);
+        row.append(el('legend', field.label[lang]));
         for (const [value, title] of field.choices) {
-          const option = el('option', title[lang]);
-          option.value = value;
-          control.append(option);
+          const label = el('label', '', 'socrates-choice');
+          const radio = el('input');
+          radio.type = 'radio';
+          radio.name = id;
+          radio.value = value;
+          radio.checked = value === responses.values[index];
+          label.append(radio, el('span', title[lang]));
+          row.append(label);
+          controls.push(radio);
         }
       } else {
-        control.type = 'text';
-        control.autocomplete = 'off';
-        control.spellcheck = false;
+        const label = el('label', field.label[lang]);
+        label.htmlFor = id;
+        const input = el('input');
+        input.id = id;
+        input.type = 'text';
+        input.autocomplete = 'off';
+        input.spellcheck = false;
+        input.value = responses.values[index] ?? '';
+        row.append(label, input);
+        controls.push(input);
       }
-      control.value = responses.values[index] ?? '';
-      control.addEventListener('input', () => {
-        responses.values[index] = control.value;
+      const value = () => field.choices
+        ? controls.find(control => control.checked)?.value ?? ''
+        : controls[0].value;
+      const clear = () => {
+        for (const control of controls) {
+          if (field.choices) control.checked = false;
+          else control.value = '';
+        }
+      };
+      row.addEventListener('input', () => {
+        responses.values[index] = value();
         responses.checked = false;
         result.replaceChildren();
         save();
       });
-      const row = el('div', '', 'socrates-field');
-      row.append(label, control);
       form.append(row);
-      return {field, control};
+      return {field, value, clear, first: controls[0]};
     });
     const check = el('button', T('Check answers', 'விடைகளைச் சரிபார்க்கவும்'), 'link next');
     check.type = 'submit';
@@ -188,12 +204,12 @@ window.SocratesReview = (() => {
     });
     form.addEventListener('reset', event => {
       event.preventDefault();
-      for (const {control} of fields) control.value = '';
+      for (const field of fields) field.clear();
       responses.values = [];
       responses.checked = false;
       result.replaceChildren();
       save();
-      fields[0].control.focus();
+      fields[0].first.focus();
     });
     if (responses.checked) feedback();
     return form;

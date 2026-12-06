@@ -32,15 +32,28 @@
 .socrates-graph .point { fill: #0b566a; stroke: white; stroke-width: 1; }
 .socrates-graph figcaption { margin-block-start: .4rem; }
 .socrates-field { display: grid; gap: .35rem; margin-block: .75rem; }
-.socrates-field label { font-weight: 650; }
-.socrates-field input, .socrates-field select {
+.socrates-field > label:not(.socrates-choice), .socrates-field legend { font-weight: 650; }
+fieldset.socrates-field { border: 0; padding: 0; min-width: 0; }
+.socrates-choice {
+  display: flex;
+  align-items: center;
+  gap: .5em;
+  min-height: 44px;
+  padding: .3em .45em;
+  border: 1px solid var(--bond-border);
+  border-radius: .45rem;
+  cursor: pointer;
+}
+.socrates-choice span { min-width: 0; overflow-wrap: anywhere; }
+.socrates-choice input { width: 1em; height: 1em; flex: none; accent-color: var(--text-navigation); }
+.socrates-field input[type="text"] {
   font: inherit;
   width: min(100%, 22rem);
   min-height: 44px;
   padding: .35em .6em;
   border: 1px solid var(--muted, #596568);
   border-radius: .45rem;
-  background: var(--surface, white);
+  background: var(--surface-content, white);
   color: inherit;
 }
 .socrates-actions { display: flex; gap: .5rem; flex-wrap: wrap; }

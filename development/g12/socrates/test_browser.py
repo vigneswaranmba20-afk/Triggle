@@ -72,6 +72,12 @@ def check_width(page, context):
         })
     """)
     assert not clipping, (context, clipping)
+    assert page.locator(".socrates-choice").evaluate_all("""
+        labels => labels.every(label => {
+          const text = label.querySelector('span');
+          return text.scrollWidth <= text.clientWidth + 1 && label.getBoundingClientRect().height >= 44;
+        })
+    """), context
 
 
 def check_graphs(page, name):
@@ -139,20 +145,22 @@ def powers(page):
 
 def practice(page, name, lang):
     form = page.locator(".socrates-practice")
-    target = form.locator("input, select")
+    target = form.locator(".socrates-field")
     for values, check in zip(FORM_VALUES[name], ANSWERS[name][lang]):
         for i, value in enumerate(values):
             field = target.nth(i)
-            if field.evaluate("node => node.tagName") == "SELECT":
-                field.select_option(value)
+            if field.locator('input[type="radio"]').count():
+                radio = field.locator(f'input[value="{value}"]')
+                radio.focus()
+                page.keyboard.press("Space")
+                expect(radio).to_be_checked()
             else:
-                field.fill(value)
+                field.locator("input").fill(value)
         form.locator("button[type=submit]").focus()
         page.keyboard.press("Enter")
         expect(form.get_by_role("status")).to_contain_text(check)
-    assert form.locator("label").count() == target.count()
-    assert target.evaluate_all("nodes => nodes.every(n => n.labels.length === 1)")
-    assert form.locator("button, input, select").evaluate_all(
+    assert form.locator("input").evaluate_all("nodes => nodes.every(n => n.labels.length === 1)")
+    assert form.locator('button, input[type="text"], .socrates-choice').evaluate_all(
         "nodes => nodes.every(n => n.getBoundingClientRect().height >= 44)"
     )
 
