@@ -447,3 +447,32 @@ body:lang(ta) .grid .link{font-size:.84rem}
 .fusion-diagram img{display:block;width:min(100%,280px);height:auto;margin:auto}
 .fusion-diagram figcaption{margin-top:.5rem;font-size:.9rem}
 .fusion-powers .lab-chip,.fusion-powers .cx-ctrl input,.fusion-powers > button{min-height:44px}
+
+/* PRISM learning journey: scoped to mapped Fusion concept videos. */
+.prism-journey{gap:.5rem;margin:.85rem 0 1.1rem}
+.prism-journey-head{display:grid;gap:.35rem;min-width:0;margin-bottom:.2rem}
+.prism-journey .prism-journey-title{font-size:1.1rem;line-height:1.35;margin:0;color:var(--text-primary);overflow-wrap:anywhere}
+.prism-journey-stats{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.2rem .7rem;font-size:.8rem;line-height:1.45;color:var(--text-primary)}
+.prism-count{font-weight:600;overflow-wrap:anywhere}
+.prism-progress{display:block;appearance:none;width:100%;height:5px;border:0;border-radius:10px;background:#dce7dd;color:#317b56;overflow:hidden}
+.prism-progress::-webkit-progress-bar{background:#dce7dd;border-radius:10px}
+.prism-progress::-webkit-progress-value{background:#317b56;border-radius:10px}
+.prism-progress::-moz-progress-bar{background:#317b56;border-radius:10px}
+.prism-journey :is(.prism-primary,.prism-lesson){gap:.65rem;padding:.65rem;border-radius:14px;min-width:0;align-items:center}
+.prism-journey .prism-lesson{background:#fff;border-color:#b8c9bd;color:#233f34}
+.prism-journey .prism-primary{background:#112e29;border-color:#315b4c;color:#fff}
+.prism-thumb{display:block;flex:0 0 clamp(64px,21vw,100px);width:clamp(64px,21vw,100px);max-width:30%;min-width:0;line-height:0}
+.prism-thumb svg{display:block;width:100%;height:auto}
+.prism-journey .prism-copy{gap:.16rem;line-height:1.35;min-width:0}
+.prism-journey .prism-copy strong{font-size:1rem;line-height:1.35}
+.prism-step{font-size:.74rem;font-weight:700;line-height:1.4;color:#38684f}
+.prism-outcome{font-size:.82rem;line-height:1.4;color:#42604e}
+.prism-primary .prism-step{color:#a1f3c8}
+.prism-primary .prism-outcome{color:#d1e7db}
+.prism-journey .prism-meta{font-size:.76rem}
+.prism-journey [aria-expanded="true"]{outline:2px solid #328660;outline-offset:1px}
+.prism-journey .prism-next{min-height:44px;border:1px solid #35584f;border-radius:10px;background:#244d42;color:#fff;font:inherit;padding:.65rem;overflow-wrap:anywhere;white-space:normal;cursor:pointer}
+@media (prefers-reduced-motion:no-preference){
+  .prism-journey .prism-primary .prism-thumb{animation:prism-intro .65s ease-out 1}
+  @keyframes prism-intro{0%{transform:scale(.96);opacity:.85}100%{transform:scale(1);opacity:1}}
+}
