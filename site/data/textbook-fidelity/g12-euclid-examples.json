@@ -92,6 +92,390 @@
         "en": "Find the area of the region bounded by «x»-axis, the curve «y=|\\cos x|», the lines «x=0» and «x=\\pi».",
         "ta": "«y=|\\cos x|» என்ற வளைவரை «x»-அச்சு, கோடுகள் «x=0» மற்றும் «x=\\pi» ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க."
       }
+    },
+    {
+      "id": "g12-ch9-example-9.2",
+      "volume": 2,
+      "pdfPage": {
+        "en": 101,
+        "ta": 105
+      },
+      "printedPage": {
+        "en": 97,
+        "ta": 101
+      },
+      "sourceText": {
+        "en": "Evaluate «\\int_0^1 x\\,dx», as the limit of a sum.",
+        "ta": "கூட்டலின் எல்லையாக «\\int_0^1 x\\,dx»-ஐ மதிப்பிடுக."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.3",
+      "volume": 2,
+      "pdfPage": {
+        "en": 101,
+        "ta": 105
+      },
+      "printedPage": {
+        "en": 97,
+        "ta": 101
+      },
+      "sourceText": {
+        "en": "Evaluate «\\int_0^1 x^3\\,dx», as the limit of a sum.",
+        "ta": "கூட்டலின் எல்லையாக «\\int_0^1 x^3\\,dx»-ஐ மதிப்பிடுக."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.4",
+      "volume": 2,
+      "pdfPage": {
+        "en": 101,
+        "ta": 106
+      },
+      "printedPage": {
+        "en": 97,
+        "ta": 102
+      },
+      "sourceText": {
+        "en": "Evaluate «\\int_1^4 (2x^2 + 3)\\,dx», as the limit of a sum.",
+        "ta": "கூட்டலின் எல்லையாக «\\int_1^4 (2x^2 + 3)\\,dx»-ஐ மதிப்பிடுக."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.5",
+      "volume": 2,
+      "pdfPage": {
+        "en": 103,
+        "ta": 108
+      },
+      "printedPage": {
+        "en": 99,
+        "ta": 104
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_0^3 (3x^2 - 4x + 5)\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_0^3 (3x^2 - 4x + 5)\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.6",
+      "volume": 2,
+      "pdfPage": {
+        "en": 103,
+        "ta": 108
+      },
+      "printedPage": {
+        "en": 99,
+        "ta": 104
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_0^1 \\dfrac{2x + 7}{5x^2 + 9}\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_0^1 \\dfrac{2x + 7}{5x^2 + 9}\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.7",
+      "volume": 2,
+      "pdfPage": {
+        "en": 104,
+        "ta": 108
+      },
+      "printedPage": {
+        "en": 100,
+        "ta": 104
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_0^1 [2x]\\,dx» where «[\\cdot]» is the greatest integer function.",
+        "ta": "மதிப்பிடுக: «\\int_0^1 [2x]\\,dx», «[\\cdot]» என்பது மீப்பெரு முழுக்கள் சார்பு."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.8",
+      "volume": 2,
+      "pdfPage": {
+        "en": 104,
+        "ta": 108
+      },
+      "printedPage": {
+        "en": 100,
+        "ta": 104
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_0^{\\pi/3} \\dfrac{\\sec x\\tan x}{1 + \\sec^2 x}\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_0^{\\pi/3} \\dfrac{\\sec x\\tan x}{1 + \\sec^2 x}\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.9",
+      "volume": 2,
+      "pdfPage": {
+        "en": 104,
+        "ta": 109
+      },
+      "printedPage": {
+        "en": 100,
+        "ta": 105
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_0^9 \\dfrac{1}{x + \\sqrt{x}}\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_0^9 \\dfrac{1}{x + \\sqrt{x}}\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.10",
+      "volume": 2,
+      "pdfPage": {
+        "en": 104,
+        "ta": 109
+      },
+      "printedPage": {
+        "en": 100,
+        "ta": 105
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_1^2 \\dfrac{x}{(x+1)(x+2)}\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_1^2 \\dfrac{x}{(x+1)(x+2)}\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.11",
+      "volume": 2,
+      "pdfPage": {
+        "en": 105,
+        "ta": 109
+      },
+      "printedPage": {
+        "en": 101,
+        "ta": 105
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_0^{\\pi/2} \\dfrac{\\cos\\theta}{(1 + \\sin\\theta)(2 + \\sin\\theta)}\\,d\\theta».",
+        "ta": "மதிப்பிடுக: «\\int_0^{\\pi/2} \\dfrac{\\cos\\theta}{(1 + \\sin\\theta)(2 + \\sin\\theta)}\\,d\\theta»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.13",
+      "volume": 2,
+      "pdfPage": {
+        "en": 106,
+        "ta": 110
+      },
+      "printedPage": {
+        "en": 102,
+        "ta": 106
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_0^{\\pi/2} \\left(\\sqrt{\\tan x} + \\sqrt{\\cot x}\\right)dx».",
+        "ta": "மதிப்பிடுக: «\\int_0^{\\pi/2} \\left(\\sqrt{\\tan x} + \\sqrt{\\cot x}\\right)dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.14",
+      "volume": 2,
+      "pdfPage": {
+        "en": 106,
+        "ta": 111
+      },
+      "printedPage": {
+        "en": 102,
+        "ta": 107
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_0^{1.5} [x^2]\\,dx», where «[x]» is the greatest integer function.",
+        "ta": "மதிப்பிடுக: «\\int_0^{1.5} [x^2]\\,dx», இங்கு «[x]» என்பது மீப்பெரு முழுக்கள் சார்பு."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.15",
+      "volume": 2,
+      "pdfPage": {
+        "en": 106,
+        "ta": 111
+      },
+      "printedPage": {
+        "en": 102,
+        "ta": 107
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_{-4}^4 |x + 3|\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_{-4}^4 |x + 3|\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.16",
+      "volume": 2,
+      "pdfPage": {
+        "en": 107,
+        "ta": 112
+      },
+      "printedPage": {
+        "en": 103,
+        "ta": 108
+      },
+      "sourceText": {
+        "en": "Show that «\\int_0^{\\pi/2} \\dfrac{dx}{4 + 5\\sin x} = \\dfrac{1}{3}\\log_e 2».",
+        "ta": "«\\int_0^{\\pi/2} \\dfrac{dx}{4 + 5\\sin x} = \\dfrac{1}{3}\\log_e 2» எனக்காட்டுக."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.18",
+      "volume": 2,
+      "pdfPage": {
+        "en": 108,
+        "ta": 113
+      },
+      "printedPage": {
+        "en": 104,
+        "ta": 109
+      },
+      "sourceText": {
+        "en": "Prove that «\\int_0^{\\pi/4} \\dfrac{dx}{a^2\\sin^2 x + b^2\\cos^2 x} = \\dfrac{1}{ab}\\tan^{-1}\\left(\\dfrac{a}{b}\\right)», where «a,b>0».",
+        "ta": "«\\int_0^{\\pi/4} \\dfrac{dx}{a^2\\sin^2 x + b^2\\cos^2 x} = \\dfrac{1}{ab}\\tan^{-1}\\left(\\dfrac{a}{b}\\right)», இங்கு «a,b>0» என நிறுவுக."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.19",
+      "volume": 2,
+      "pdfPage": {
+        "en": 109,
+        "ta": 113
+      },
+      "printedPage": {
+        "en": 105,
+        "ta": 109
+      },
+      "sourceText": {
+        "en": "Evaluate «\\int_0^{\\pi/4} \\dfrac{1}{\\sin x + \\cos x}\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_0^{\\pi/4} \\dfrac{1}{\\sin x + \\cos x}\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.21",
+      "volume": 2,
+      "pdfPage": {
+        "en": 112,
+        "ta": 116
+      },
+      "printedPage": {
+        "en": 108,
+        "ta": 112
+      },
+      "sourceText": {
+        "en": "Evaluate «\\int_0^{\\pi} \\dfrac{x}{1 + \\sin x}\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_0^{\\pi} \\dfrac{x}{1 + \\sin x}\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.24",
+      "volume": 2,
+      "pdfPage": {
+        "en": 113,
+        "ta": 118
+      },
+      "printedPage": {
+        "en": 109,
+        "ta": 114
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_{-\\pi/2}^{\\pi/2} x\\cos x\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_{-\\pi/2}^{\\pi/2} x\\cos x\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.29",
+      "volume": 2,
+      "pdfPage": {
+        "en": 115,
+        "ta": 120
+      },
+      "printedPage": {
+        "en": 111,
+        "ta": 116
+      },
+      "sourceText": {
+        "en": "Evaluate «\\int_2^3 \\dfrac{\\sqrt{x}}{\\sqrt{5 - x} + \\sqrt{x}}\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_2^3 \\dfrac{\\sqrt{x}}{\\sqrt{5 - x} + \\sqrt{x}}\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.32",
+      "volume": 2,
+      "pdfPage": {
+        "en": 118,
+        "ta": 123
+      },
+      "printedPage": {
+        "en": 114,
+        "ta": 119
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_0^1 e^{-2x}(1 + x - 2x^3)\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_0^1 e^{-2x}(1 + x - 2x^3)\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.33",
+      "volume": 2,
+      "pdfPage": {
+        "en": 119,
+        "ta": 123
+      },
+      "printedPage": {
+        "en": 115,
+        "ta": 119
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_0^{2\\pi} x^2 \\sin nx\\,dx», where «n» is a positive integer.",
+        "ta": "மதிப்பிடுக: «\\int_0^{2\\pi} x^2 \\sin nx\\,dx», «n» என்பது ஓர் மிகை முழுக்கள் ஆகும்."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.34",
+      "volume": 2,
+      "pdfPage": {
+        "en": 119,
+        "ta": 124
+      },
+      "printedPage": {
+        "en": 115,
+        "ta": 120
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_{-1}^1 e^{-\\lambda x}(1 - x^2)\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_{-1}^1 e^{-\\lambda x}(1 - x^2)\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.36",
+      "volume": 2,
+      "pdfPage": {
+        "en": 120,
+        "ta": 125
+      },
+      "printedPage": {
+        "en": 116,
+        "ta": 121
+      },
+      "sourceText": {
+        "en": "Evaluate «\\int_0^{\\pi/2} \\dfrac{dx}{4\\sin^2 x + 5\\cos^2 x}».",
+        "ta": "மதிப்பிடுக: «\\int_0^{\\pi/2} \\dfrac{dx}{4\\sin^2 x + 5\\cos^2 x}»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.37",
+      "volume": 2,
+      "pdfPage": {
+        "en": 122,
+        "ta": 127
+      },
+      "printedPage": {
+        "en": 118,
+        "ta": 123
+      },
+      "sourceText": {
+        "en": "Evaluate «\\int_0^{\\pi/2} (\\sin^2 x + \\cos^4 x)\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_0^{\\pi/2} (\\sin^2 x + \\cos^4 x)\\,dx»."
+      }
     }
   ]
 }

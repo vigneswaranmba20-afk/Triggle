@@ -47,7 +47,7 @@ def verify(bundle):
     de = example('12.11')
     assert 'x=3' in de['prompt'][0]['ta'] and 'x=3' not in de['prompt'][0]['en']
     assert '(5)' in de['answer']['ta'] and '(5)' not in de['answer']['en']
-    print('PASS five bilingual page-image transcriptions, symbolic identities, probability counts, cosine geometry and source-language variant.')
+    print(f"PASS {len(source['records'])} bilingual page-image transcriptions, symbolic identities, probability counts, cosine geometry and source-language variant.")
 
 
 if __name__ == '__main__':

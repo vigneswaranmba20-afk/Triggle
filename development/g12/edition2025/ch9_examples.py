@@ -66,8 +66,8 @@ def records():
 
         # 9.2
         ex(2,
-           [b("Evaluate «\\int_0^1 x\\,dx» as the limit of a sum.",
-              "கூட்டலின் எல்லையாக «\\int_0^1 x\\,dx»-ஐ மதிப்பிடுக.")],
+           [b(r"Evaluate «\int_0^1 x\,dx», as the limit of a sum.",
+              r"கூட்டலின் எல்லையாக «\int_0^1 x\,dx»-ஐ மதிப்பிடுக.")],
            [
                b("Use «\\int_0^1 f(x)\\,dx = \\lim_{n\\to\\infty}\\frac{1}{n}\\sum_{r=1}^n f\\left(\\frac{r}{n}\\right)» with «f(x) = x».",
                  "«f(x) = x» கொண்டு «\\int_0^1 f(x)\\,dx = \\lim_{n\\to\\infty}\\frac{1}{n}\\sum_{r=1}^n f\\left(\\frac{r}{n}\\right)»-ஐப் பயன்படுத்துக.",
@@ -81,8 +81,8 @@ def records():
 
         # 9.3
         ex(3,
-           [b("Evaluate «\\int_0^1 x^3\\,dx» as the limit of a sum.",
-              "கூட்டலின் எல்லையாக «\\int_0^1 x^3\\,dx»-ஐ மதிப்பிடுக.")],
+           [b(r"Evaluate «\int_0^1 x^3\,dx», as the limit of a sum.",
+              r"கூட்டலின் எல்லையாக «\int_0^1 x^3\,dx»-ஐ மதிப்பிடுக.")],
            [
                b("Apply the right-endpoint Riemann sum with «f(x) = x^3» on «[0, 1]».",
                  "«[0, 1]»-இல் «f(x) = x^3»-க்கு ரீமான் கூட்டுத்தொகை எல்லையைப் பயன்படுத்துக.",
@@ -96,8 +96,8 @@ def records():
 
         # 9.4
         ex(4,
-           [b("Evaluate «\\int_1^4 (2x^2 + 3)\\,dx» as the limit of a sum.",
-              "கூட்டலின் எல்லையாக «\\int_1^4 (2x^2 + 3)\\,dx»-ஐ மதிப்பிடுக.")],
+           [b(r"Evaluate «\int_1^4 (2x^2 + 3)\,dx», as the limit of a sum.",
+              r"கூட்டலின் எல்லையாக «\int_1^4 (2x^2 + 3)\,dx»-ஐ மதிப்பிடுக.")],
            [
                b("With «a = 1, b = 4, b - a = 3», evaluate «f\\left(1 + \\frac{3r}{n}\\right) = 2\\left(1 + \\frac{3r}{n}\\right)^2 + 3 = 5 + \\frac{12r}{n} + \\frac{18r^2}{n^2}».",
                  "«a = 1, b = 4» எனில் «f\\left(1 + \\frac{3r}{n}\\right) = 5 + \\frac{12r}{n} + \\frac{18r^2}{n^2}».",
@@ -111,8 +111,8 @@ def records():
 
         # 9.5
         ex(5,
-           [b("Evaluate: «\\int_0^3 (3x^2 - 4x + 5)\\,dx».",
-              "மதிப்பிடுக: «\\int_0^3 (3x^2 - 4x + 5)\\,dx».")],
+           [b(r"Evaluate: «\int_0^3 (3x^2 - 4x + 5)\,dx».",
+              r"மதிப்பிடுக: «\int_0^3 (3x^2 - 4x + 5)\,dx».")],
            [
                b("Integrate term by term and evaluate from «0» to «3».",
                  "உறுப்புவாரியாகத் தொகையிட்டு «0» முதல் «3» வரை மதிப்பிடுக.",
@@ -126,8 +126,8 @@ def records():
 
         # 9.6
         ex(6,
-           [b("Evaluate: «\\int_0^1 \\dfrac{2x + 7}{5x^2 + 9}\\,dx».",
-              "மதிப்பிடுக: «\\int_0^1 \\dfrac{2x + 7}{5x^2 + 9}\\,dx».")],
+           [b(r"Evaluate: «\int_0^1 \dfrac{2x + 7}{5x^2 + 9}\,dx».",
+              r"மதிப்பிடுக: «\int_0^1 \dfrac{2x + 7}{5x^2 + 9}\,dx».")],
            [
                b("Split the numerator into «2x» and «7».",
                  "தொகுதியை «2x» மற்றும் «7» எனப் பிரிக்க.",
@@ -144,8 +144,8 @@ def records():
 
         # 9.7
         ex(7,
-           [b("Evaluate: «\\int_0^1 [2x]\\,dx», where «[\\cdot]» is the greatest integer function.",
-              "மதிப்பிடுக: «\\int_0^1 [2x]\\,dx», இங்கு «[\\cdot]» என்பது மீப்பெரு முழு எண் சார்பு ஆகும்.")],
+           [b(r"Evaluate: «\int_0^1 [2x]\,dx» where «[\cdot]» is the greatest integer function.",
+              r"மதிப்பிடுக: «\int_0^1 [2x]\,dx», «[\cdot]» என்பது மீப்பெரு முழுக்கள் சார்பு.")],
            [
                b("Split «[0, 1]» at «x = \\frac{1}{2}»: «[2x] = 0» for «0 \\le x < \\frac{1}{2}» and «[2x] = 1» for «\\frac{1}{2} \\le x < 1».",
                  "«[0, 1]»-ஐ «x = \\frac{1}{2}»-இல் பிரிக்க: «0 \\le x < \\frac{1}{2}»-க்கு «[2x] = 0», «\\frac{1}{2} \\le x < 1»-க்கு «[2x] = 1».",
@@ -159,8 +159,8 @@ def records():
 
         # 9.8
         ex(8,
-           [b("Evaluate: «\\int_0^{\\pi/3} \\dfrac{\\sec x\\tan x}{1 + \\sec^2 x}\\,dx».",
-              "மதிப்பிடுக: «\\int_0^{\\pi/3} \\dfrac{\\sec x\\tan x}{1 + \\sec^2 x}\\,dx».")],
+           [b(r"Evaluate: «\int_0^{\pi/3} \dfrac{\sec x\tan x}{1 + \sec^2 x}\,dx».",
+              r"மதிப்பிடுக: «\int_0^{\pi/3} \dfrac{\sec x\tan x}{1 + \sec^2 x}\,dx».")],
            [
                b("Put «u = \\sec x», so «du = \\sec x\\tan x\\,dx»; when «x = 0, u = 1» and when «x = \\frac{\\pi}{3}, u = 2».",
                  "«u = \\sec x» எனப் பிரதியிட «du = \\sec x\\tan x\\,dx»; எல்லைகள் «1» முதல் «2» வரை.",
@@ -174,8 +174,8 @@ def records():
 
         # 9.9
         ex(9,
-           [b("Evaluate: «\\int_0^9 \\dfrac{1}{x + \\sqrt{x}}\\,dx».",
-              "மதிப்பிடுக: «\\int_0^9 \\dfrac{1}{x + \\sqrt{x}}\\,dx».")],
+           [b(r"Evaluate: «\int_0^9 \dfrac{1}{x + \sqrt{x}}\,dx».",
+              r"மதிப்பிடுக: «\int_0^9 \dfrac{1}{x + \sqrt{x}}\,dx».")],
            [
                b("Substitute «\\sqrt{x} = u» («x = u^2, dx = 2u\\,du»), with limits «u = 0» to «u = 3».",
                  "«\\sqrt{x} = u» («x = u^2, dx = 2u\\,du») எனப் பிரதியிட எல்லைகள் «0» முதல் «3».",
@@ -189,8 +189,8 @@ def records():
 
         # 9.10
         ex(10,
-           [b("Evaluate: «\\int_1^2 \\dfrac{x}{(x+1)(x+2)}\\,dx».",
-              "மதிப்பிடுக: «\\int_1^2 \\dfrac{x}{(x+1)(x+2)}\\,dx».")],
+           [b(r"Evaluate: «\int_1^2 \dfrac{x}{(x+1)(x+2)}\,dx».",
+              r"மதிப்பிடுக: «\int_1^2 \dfrac{x}{(x+1)(x+2)}\,dx».")],
            [
                b("Use partial fractions «\\dfrac{x}{(x+1)(x+2)} = \\dfrac{-1}{x+1} + \\dfrac{2}{x+2}» and integrate.",
                  "பகுதி பின்னங்களாக்கித் தொகையிடுக: «\\dfrac{x}{(x+1)(x+2)} = \\dfrac{-1}{x+1} + \\dfrac{2}{x+2}».",
@@ -204,8 +204,8 @@ def records():
 
         # 9.11
         ex(11,
-           [b("Evaluate: «\\int_0^{\\pi/2} \\dfrac{\\cos\\theta}{(1 + \\sin\\theta)(2 + \\sin\\theta)}\\,d\\theta».",
-              "மதிப்பிடுக: «\\int_0^{\\pi/2} \\dfrac{\\cos\\theta}{(1 + \\sin\\theta)(2 + \\sin\\theta)}\\,d\\theta».")],
+           [b(r"Evaluate: «\int_0^{\pi/2} \dfrac{\cos\theta}{(1 + \sin\theta)(2 + \sin\theta)}\,d\theta».",
+              r"மதிப்பிடுக: «\int_0^{\pi/2} \dfrac{\cos\theta}{(1 + \sin\theta)(2 + \sin\theta)}\,d\theta».")],
            [
                b("Put «u = 1 + \\sin\\theta» («du = \\cos\\theta\\,d\\theta»), so «u» runs from «1» to «2».",
                  "«u = 1 + \\sin\\theta» எனப் பிரதியிட எல்லைகள் «1» முதல் «2».",
@@ -237,8 +237,8 @@ def records():
 
         # 9.13
         ex(13,
-           [b("Evaluate: «\\int_0^{\\pi/2} \\left(\\sqrt{\\tan x} + \\sqrt{\\cot x}\\right)dx».",
-              "மதிப்பிடுக: «\\int_0^{\\pi/2} \\left(\\sqrt{\\tan x} + \\sqrt{\\cot x}\\right)dx».")],
+           [b(r"Evaluate: «\int_0^{\pi/2} \left(\sqrt{\tan x} + \sqrt{\cot x}\right)dx».",
+              r"மதிப்பிடுக: «\int_0^{\pi/2} \left(\sqrt{\tan x} + \sqrt{\cot x}\right)dx».")],
            [
                b("Combine «\\sqrt{\\tan x} + \\sqrt{\\cot x} = \\dfrac{\\sin x + \\cos x}{\\sqrt{\\sin x\\cos x}} = \\sqrt{2}\\dfrac{\\sin x + \\cos x}{\\sqrt{1 - (\\sin x - \\cos x)^2}}».",
                  "«\\sqrt{\\tan x} + \\sqrt{\\cot x} = \\sqrt{2}\\dfrac{\\sin x + \\cos x}{\\sqrt{1 - (\\sin x - \\cos x)^2}}» என மாற்றுக.",
@@ -255,8 +255,8 @@ def records():
 
         # 9.14
         ex(14,
-           [b("Evaluate: «\\int_0^{1.5} [x^2]\\,dx», where «[x]» is the greatest integer function.",
-              "மதிப்பிடுக: «\\int_0^{1.5} [x^2]\\,dx», இங்கு «[x]» என்பது மீப்பெரு முழு எண் சார்பு.")],
+           [b(r"Evaluate: «\int_0^{1.5} [x^2]\,dx», where «[x]» is the greatest integer function.",
+              r"மதிப்பிடுக: «\int_0^{1.5} [x^2]\,dx», இங்கு «[x]» என்பது மீப்பெரு முழுக்கள் சார்பு.")],
            [
                b("Split «[0, 1.5]» where «x^2» crosses integers «1» and «2», i.e., at «x = 1» and «x = \\sqrt{2} \\approx 1.414».",
                  "«x^2» முழு எண்கள் «1, 2»-ஐக் கடக்கும் புள்ளிகள் «x = 1, \\sqrt{2}»-இல் இடைவெளியைப் பிரிக்க.",
@@ -272,8 +272,8 @@ def records():
 
         # 9.15
         ex(15,
-           [b("Evaluate: «\\int_{-4}^4 |x + 3|\\,dx».",
-              "மதிப்பிடுக: «\\int_{-4}^4 |x + 3|\\,dx».")],
+           [b(r"Evaluate: «\int_{-4}^4 |x + 3|\,dx».",
+              r"மதிப்பிடுக: «\int_{-4}^4 |x + 3|\,dx».")],
            [
                b("Split at «x = -3» where «x + 3 = 0».",
                  "«x + 3 = 0» ஆகும் «x = -3»-இல் தொகையீட்டைப் பிரிக்க.",
@@ -290,8 +290,8 @@ def records():
 
         # 9.16
         ex(16,
-           [b("Show that «\\int_0^{\\pi/2} \\dfrac{dx}{4 + 5\\sin x} = \\dfrac{1}{3}\\log_e 2».",
-              "நிறுவுக: «\\int_0^{\\pi/2} \\dfrac{dx}{4 + 5\\sin x} = \\dfrac{1}{3}\\log_e 2».")],
+           [b(r"Show that «\int_0^{\pi/2} \dfrac{dx}{4 + 5\sin x} = \dfrac{1}{3}\log_e 2».",
+              r"«\int_0^{\pi/2} \dfrac{dx}{4 + 5\sin x} = \dfrac{1}{3}\log_e 2» எனக்காட்டுக.")],
            [
                b("Substitute «u = \\tan\\frac{x}{2}», so «\\sin x = \\frac{2u}{1+u^2}» and «dx = \\frac{2\\,du}{1+u^2}» with «u: 0 \\to 1».",
                  "«u = \\tan\\frac{x}{2}» எனப் பிரதியிட «u» எல்லைகள் «0» முதல் «1».",
@@ -326,8 +326,8 @@ def records():
 
         # 9.18
         ex(18,
-           [b("Prove that «\\int_0^{\\pi/4} \\dfrac{dx}{a^2\\sin^2 x + b^2\\cos^2 x} = \\dfrac{1}{ab}\\tan^{-1}\\left(\\dfrac{a}{b}\\right)», where «a, b > 0».",
-              "«a, b > 0» எனில் «\\int_0^{\\pi/4} \\dfrac{dx}{a^2\\sin^2 x + b^2\\cos^2 x} = \\dfrac{1}{ab}\\tan^{-1}\\left(\\dfrac{a}{b}\\right)» என நிறுவுக.")],
+           [b(r"Prove that «\int_0^{\pi/4} \dfrac{dx}{a^2\sin^2 x + b^2\cos^2 x} = \dfrac{1}{ab}\tan^{-1}\left(\dfrac{a}{b}\right)», where «a,b>0».",
+              r"«\int_0^{\pi/4} \dfrac{dx}{a^2\sin^2 x + b^2\cos^2 x} = \dfrac{1}{ab}\tan^{-1}\left(\dfrac{a}{b}\right)», இங்கு «a,b>0» என நிறுவுக.")],
            [
                b("Divide numerator and denominator by «\\cos^2 x» and put «u = \\tan x» («du = \\sec^2 x\\,dx», «u: 0 \\to 1»).",
                  "தொகுதி, பகுதியை «\\cos^2 x»-ஆல் வகுத்து «u = \\tan x» எனப் பிரதியிடுக.",
@@ -342,8 +342,8 @@ def records():
 
         # 9.19
         ex(19,
-           [b("Evaluate: «\\int_0^{\\pi/4} \\dfrac{1}{\\sin x + \\cos x}\\,dx».",
-              "மதிப்பிடுக: «\\int_0^{\\pi/4} \\dfrac{1}{\\sin x + \\cos x}\\,dx».")],
+           [b(r"Evaluate «\int_0^{\pi/4} \dfrac{1}{\sin x + \cos x}\,dx».",
+              r"மதிப்பிடுக: «\int_0^{\pi/4} \dfrac{1}{\sin x + \cos x}\,dx».")],
            [
                b("Write «\\sin x + \\cos x = \\sqrt{2}\\cos\\left(\\frac{\\pi}{4} - x\\right)» and apply «\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx».",
                  "«\\sin x + \\cos x = \\sqrt{2}\\cos\\left(\\frac{\\pi}{4} - x\\right)» என எழுதி «\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx» பண்பைப் பயன்படுத்துக.",
@@ -373,8 +373,8 @@ def records():
 
         # 9.21
         ex(21,
-           [b("Evaluate: «\\int_0^{\\pi} \\dfrac{x}{1 + \\sin x}\\,dx».",
-              "மதிப்பிடுக: «\\int_0^{\\pi} \\dfrac{x}{1 + \\sin x}\\,dx».")],
+           [b(r"Evaluate «\int_0^{\pi} \dfrac{x}{1 + \sin x}\,dx».",
+              r"மதிப்பிடுக: «\int_0^{\pi} \dfrac{x}{1 + \sin x}\,dx».")],
            [
                b("Since «f(\\pi - x) = \\frac{1}{1+\\sin(\\pi-x)} = f(x)», use «\\int_0^a x f(x)\\,dx = \\frac{a}{2}\\int_0^a f(x)\\,dx» and Example 9.20.",
                  "«f(\\pi - x) = f(x)» என்பதால் «\\int_0^{\\pi} x f(x)\\,dx = \\frac{\\pi}{2}\\int_0^{\\pi} f(x)\\,dx = \\pi\\int_0^{\\pi/2} \\frac{dx}{1+\\sin x}».",
@@ -420,8 +420,8 @@ def records():
 
         # 9.24
         ex(24,
-           [b("Evaluate: «\\int_{-\\pi/2}^{\\pi/2} x\\cos x\\,dx».",
-              "மதிப்பிடுக: «\\int_{-\\pi/2}^{\\pi/2} x\\cos x\\,dx».")],
+           [b(r"Evaluate: «\int_{-\pi/2}^{\pi/2} x\cos x\,dx».",
+              r"மதிப்பிடுக: «\int_{-\pi/2}^{\pi/2} x\cos x\,dx».")],
            [
                b("Check parity of «f(x) = x\\cos x»: «f(-x) = (-x)\\cos(-x) = -x\\cos x = -f(x)», so «f» is odd.",
                  "«f(x) = x\\cos x» எனில் «f(-x) = -f(x)» என்பதால் இது ஒற்றைச் சார்பு.",
@@ -495,8 +495,8 @@ def records():
 
         # 9.29
         ex(29,
-           [b("Evaluate: «\\int_2^3 \\dfrac{\\sqrt{x}}{\\sqrt{5 - x} + \\sqrt{x}}\\,dx».",
-              "மதிப்பிடுக: «\\int_2^3 \\dfrac{\\sqrt{x}}{\\sqrt{5 - x} + \\sqrt{x}}\\,dx».")],
+           [b(r"Evaluate «\int_2^3 \dfrac{\sqrt{x}}{\sqrt{5 - x} + \sqrt{x}}\,dx».",
+              r"மதிப்பிடுக: «\int_2^3 \dfrac{\sqrt{x}}{\sqrt{5 - x} + \sqrt{x}}\,dx».")],
            [
                b("Apply «\\int_a^b f(x)\\,dx = \\int_a^b f(a + b - x)\\,dx» with «a + b = 5».",
                  "«a + b = 5» கொண்டு «\\int_a^b f(x)\\,dx = \\int_a^b f(a + b - x)\\,dx» பண்பைப் பயன்படுத்துக.",
@@ -540,8 +540,8 @@ def records():
 
         # 9.32
         ex(32,
-           [b("Evaluate: «\\int_0^1 e^{-2x}(1 + x - 2x^3)\\,dx».",
-              "மதிப்பிடுக: «\\int_0^1 e^{-2x}(1 + x - 2x^3)\\,dx».")],
+           [b(r"Evaluate: «\int_0^1 e^{-2x}(1 + x - 2x^3)\,dx».",
+              r"மதிப்பிடுக: «\int_0^1 e^{-2x}(1 + x - 2x^3)\,dx».")],
            [
                b("Apply Bernoulli’s formula with «u = 1 + x - 2x^3» and «v = e^{-2x}».",
                  "«u = 1 + x - 2x^3», «v = e^{-2x}» எனக் கொண்டு பெர்னோலி சூத்திரத்தைப் பயன்படுத்துக.",
@@ -558,8 +558,8 @@ def records():
 
         # 9.33
         ex(33,
-           [b("Evaluate: «\\int_0^{2\\pi} x^2 \\sin nx\\,dx», where «n» is a positive integer.",
-              "«n» ஒரு மிகை முழு எண் எனில் «\\int_0^{2\\pi} x^2 \\sin nx\\,dx»-ஐ மதிப்பிடுக.")],
+           [b(r"Evaluate: «\int_0^{2\pi} x^2 \sin nx\,dx», where «n» is a positive integer.",
+              r"மதிப்பிடுக: «\int_0^{2\pi} x^2 \sin nx\,dx», «n» என்பது ஓர் மிகை முழுக்கள் ஆகும்.")],
            [
                b("Apply Bernoulli’s formula with «u = x^2» and «v = \\sin nx».",
                  "«u = x^2», «v = \\sin nx» எனக் கொண்டு பெர்னோலி சூத்திரத்தைப் பயன்படுத்துக.",
@@ -573,8 +573,8 @@ def records():
 
         # 9.34
         ex(34,
-           [b("Evaluate: «\\int_{-1}^1 e^{-\\lambda x}(1 - x^2)\\,dx».",
-              "மதிப்பிடுக: «\\int_{-1}^1 e^{-\\lambda x}(1 - x^2)\\,dx».")],
+           [b(r"Evaluate: «\int_{-1}^1 e^{-\lambda x}(1 - x^2)\,dx».",
+              r"மதிப்பிடுக: «\int_{-1}^1 e^{-\lambda x}(1 - x^2)\,dx».")],
            [
                b("For «\\lambda \\neq 0», apply Bernoulli’s formula with «u = 1 - x^2» and «v = e^{-\\lambda x}».",
                  "«\\lambda \\neq 0» எனில் «u = 1 - x^2», «v = e^{-\\lambda x}» கொண்டு பெர்னோலி சூத்திரத்தைப் பயன்படுத்துக.",
@@ -603,8 +603,8 @@ def records():
 
         # 9.36
         ex(36,
-           [b("Evaluate: «\\int_0^{\\pi/2} \\dfrac{dx}{4\\sin^2 x + 5\\cos^2 x}».",
-              "மதிப்பிடுக: «\\int_0^{\\pi/2} \\dfrac{dx}{4\\sin^2 x + 5\\cos^2 x}».")],
+           [b(r"Evaluate «\int_0^{\pi/2} \dfrac{dx}{4\sin^2 x + 5\cos^2 x}».",
+              r"மதிப்பிடுக: «\int_0^{\pi/2} \dfrac{dx}{4\sin^2 x + 5\cos^2 x}».")],
            [
                b("Divide numerator and denominator by «\\cos^2 x» and substitute «u = \\tan x» («u: 0 \\to \\infty»).",
                  "தொகுதி, பகுதியை «\\cos^2 x»-ஆல் வகுத்து «u = \\tan x» («u: 0 \\to \\infty») எனப் பிரதியிடுக.",
@@ -618,8 +618,8 @@ def records():
 
         # 9.37
         ex(37,
-           [b("Evaluate: «\\int_0^{\\pi/2} (\\sin^2 x + \\cos^4 x)\\,dx».",
-              "மதிப்பிடுக: «\\int_0^{\\pi/2} (\\sin^2 x + \\cos^4 x)\\,dx».")],
+           [b(r"Evaluate «\int_0^{\pi/2} (\sin^2 x + \cos^4 x)\,dx».",
+              r"மதிப்பிடுக: «\int_0^{\pi/2} (\sin^2 x + \cos^4 x)\,dx».")],
            [
                b("Apply Wallis’s reduction formula «\\int_0^{\\pi/2} \\sin^n x\\,dx = \\int_0^{\\pi/2} \\cos^n x\\,dx» for even «n».",
                  "இரட்டை «n»-க்கான குறைப்புச் சூத்திரத்தைப் பயன்படுத்துக.",

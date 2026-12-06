@@ -134,8 +134,8 @@ def records():
 
         # Example 7.6
         ex(6,
-           [b("A particle moves along a horizontal line such that its position at any time «t \\ge 0» is given by «s(t) = t^3 - 6t^2 + 9t + 1», where «s» is measured in metres and «t» in seconds. (1) At what time is the particle at rest? (2) At what time does the particle change its direction? (3) Find the total distance travelled by the particle in the first «2» seconds.",
-              "ஒரு துகள் கிடைமட்டக் கோட்டில் «t \\ge 0» நேரத்தில் «s(t) = t^3 - 6t^2 + 9t + 1» என்ற விதிப்படி நகர்கிறது. (1) எப்போது துகள் ஓய்வு நிலையில் இருக்கும்? (2) எப்போது திசையை மாற்றும்? (3) முதல் «2» வினாடிகளில் துகள் கடந்த மொத்தத் தொலைவைக் காண்க.")],
+           [b("A particle moves along a horizontal line such that its position at any time «t \\ge 0» is given by «s(t) = t^3 - 6t^2 + 9t + 1», where «s» is measured in metres and «t» in seconds. (i) At what time is the particle at rest? (ii) At what time does the particle change its direction? (iii) Find the total distance travelled by the particle in the first «2» seconds.",
+              "ஒரு துகள் கிடைமட்டக் கோட்டில் «t \\ge 0» நேரத்தில் «s(t) = t^3 - 6t^2 + 9t + 1» என்ற விதிப்படி நகர்கிறது. (i) எப்போது துகள் ஓய்வு நிலையில் இருக்கும்? (ii) எப்போது திசையை மாற்றும்? (iii) முதல் «2» வினாடிகளில் துகள் கடந்த மொத்தத் தொலைவைக் காண்க.")],
            [
                b("Compute velocity «v(t) = s^{\\prime}(t)» and set «v(t) = 0».",
                  "திசைவேகம் «v(t) = s^{\\prime}(t) = 0» எனத் தீர்க்க.",
