@@ -722,11 +722,11 @@
     const {chapter,grade,lang,section,questions,sources,onSection,onQuestion,onClass,initialConcept,orderedExercises,orderedExamples}=opts;
     const ta=lang==='ta';
     const sharedLayout=grade===9||grade===10;
-    const showWorkedExamples=grade===10;
+    const showWorkedExamples=grade===9||grade===10;
     const t=texts[lang==='ta'?'ta':'en'];
     const chapterTypeset=s=>typeset(grade===9?(window.TriggleG9Math?.text(s)??s):s);
     const text=obj=>typeof obj==='string'?obj:(obj?.[lang]||obj?.en||'');
-    const sets=categorized(questions); // Examples stay archived in Grades 9/11/12; restored for Grade 10.
+    const sets=categorized(questions); // Examples stay archived in Grades 11/12; restored for Grades 9 and 10.
     const matrixConcepts=chapter.id==='g12-ch1'&&lang==='en'&&window.TriggleMatrixConcepts;
     const grade9Concepts=grade9Stages(chapter.id);
     const statistics=chapter.id==='g9-ch8'&&window.TriggleStatisticsConcepts;

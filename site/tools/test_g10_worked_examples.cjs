@@ -29,8 +29,8 @@ assert(difficulty?.entries, 'Missing problem-difficulty registry');
 
 const isExample = item => item?.kind === 'textbook-example' || /^\s*Example\b/i.test(item?.label?.en || '');
 
-// Verify Grades 9, 11, 12 remain strictly unaffected
-for (const g of [9, 11, 12]) {
+// Verify Grades 11, 12 remain strictly unaffected
+for (const g of [11, 12]) {
   const leaked = (classes[g]?.items || []).filter(isExample);
   assert.equal(leaked.length, 0, `Grade ${g} must not expose worked examples, found ${leaked.length}`);
 }
