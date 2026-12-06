@@ -7,8 +7,10 @@ stage_pages() {
 set -a
 source development/g12/production.env
 set +a
-mkdir -p "$PAGES_STAGE"/site "$PAGES_STAGE"/dashboard
-cp -a site/. "$PAGES_STAGE"/site/
+test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+git diff --exit-code HEAD --
+mkdir -p "$PAGES_STAGE"/dashboard
+git archive HEAD site | tar -xf - -C "$PAGES_STAGE"
 TRIGGLE_G12_HOME_CARD=1 node site/tools/build_student_release.cjs "$PAGES_STAGE"/site
 mkdir -p "$PAGES_STAGE"/site/g12-preview
 cat > "$PAGES_STAGE"/site/g12-preview/index.html <<'HTML'

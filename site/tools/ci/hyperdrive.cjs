@@ -177,7 +177,7 @@ function runLane(plan, checksum, laneId, target) {
   const work = path.join(path.dirname(path.resolve(target)), lane.id);
   fs.mkdirSync(work, {recursive: true});
   const env = {
-    ...process.env, GITHUB_SHA: plan.sha, HYPERDRIVE_WORK: work,
+    ...process.env, GITHUB_SHA: plan.sha, HYPERDRIVE_WORK: work, TRIGGLE_REQUIRE_MIGRATION_HISTORY: '1',
     PAGES_STAGE: path.join(work, 'pages'),
     G12_STAGE: path.join(work, 'g12-release'),
     G12_SCREENSHOTS: path.join(work, 'g12-screenshots'),
@@ -293,7 +293,11 @@ if (require.main === module) {
   try {
     main(process.argv.slice(2));
   } catch (error) {
-    console.error(error.message);
+    if (process.env.GITHUB_ACTIONS === 'true') {
+      console.error('::error::' + error.message.split('\n', 1)[0].replaceAll('%', '%25'));
+    } else {
+      console.error(error.message);
+    }
     process.exitCode = 1;
   }
 }

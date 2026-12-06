@@ -135,6 +135,9 @@ async function run() {
     hasLegacyCommit = false;
   }
   if (!hasLegacyCommit) {
+    if (process.env.TRIGGLE_REQUIRE_MIGRATION_HISTORY === '1') {
+      throw new Error(`Required historical release ${LEGACY_TRIGGLE_COMMIT} is missing`);
+    }
     console.log(`SKIP full git-history artifact build (${LEGACY_TRIGGLE_COMMIT} not in shallow clone)`);
     return;
   }

@@ -223,9 +223,9 @@ jobs:
           with open(sys.argv[1], "w", encoding="utf-8") as fh:
               json.dump(payload, fh)
           PY
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" = "$RELEASE_SHA"
           "$RUNNER_TEMP/triggle-cf-cli/node_modules/.bin/wrangler" pages secret bulk "$secrets_file" --project-name="$CF_PROJECT"
           rm -f "$secrets_file"
-          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" = "$RELEASE_SHA"
           "$RUNNER_TEMP/triggle-cf-cli/node_modules/.bin/wrangler" pages deploy cf-release --project-name="$CF_PROJECT" --branch=main --commit-hash="$RELEASE_SHA" --commit-dirty=false
 
       - name: Verify deployed bytes and live Grade 12 server-side auth independently
