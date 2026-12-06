@@ -48,7 +48,7 @@ async function main() {
 
   try {
     // 1. Verify learning sequence Concepts -> Worked Examples -> Exercises -> Practice across all 8 Grade 10 chapters
-    const ctx390 = await browser.newContext({ viewport: { width: 390, height: 844 } });
+    const ctx390 = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' });
     const page = await ctx390.newPage();
     const pageErrors = [];
     page.on('pageerror', err => pageErrors.push(err.message));
@@ -117,8 +117,9 @@ async function main() {
     assert.match(await page.locator('#questionHead').innerText(), /Example 3\.1/);
 
     // Test matrix example (Example 3.67) + Tamil toggle
-    await page.goto(`${base}/index.html?class=10&question=c10-3-example-3-67`, { waitUntil: 'networkidle' });
-    assert.ok((await page.locator('#stepsList .katex').count()) > 0, 'Matrix KaTeX must render');
+    await page.goto(`${base}/index.html?class=10&question=c10-3-example-3-67`, { waitUntil: 'domcontentloaded' });
+    await page.locator('#stepsList .katex').first().waitFor({ state: 'attached' });
+    assert.match(await page.locator('#questionHead').innerText(), /Example 3\.67/);
     assert.equal(await page.locator('#lessonCard .math-fallback').count(), 0, 'Matrix zero fallbacks');
     await noOverflow(page, 'Example 3.67 EN 390px');
     if (screenshotDir) {
@@ -150,11 +151,11 @@ async function main() {
 
     // 3. Test 320px and 412px mobile widths + desktop 1280px
     for (const width of [320, 412, 1280]) {
-      const c = await browser.newContext({ viewport: { width, height: 844 } });
+      const c = await browser.newContext({ viewport: { width, height: 844 }, serviceWorkers: 'block' });
       const p = await c.newPage();
       p.on('pageerror', err => pageErrors.push(err.message));
-      await p.goto(`${base}/index.html?class=10&question=c10-6-example-6-22`, { waitUntil: 'networkidle' });
-      assert.ok((await p.locator('#stepsList .katex').count()) > 0, `KaTeX at ${width}px`);
+      await p.goto(`${base}/index.html?class=10&question=c10-6-example-6-22`, { waitUntil: 'domcontentloaded' });
+      await p.locator('#stepsList .katex').first().waitFor({ state: 'attached' });
       assert.equal(await p.locator('#lessonCard .math-fallback').count(), 0, `No fallback at ${width}px`);
       await noOverflow(p, `Example 6.22 at ${width}px`);
       await c.close();
