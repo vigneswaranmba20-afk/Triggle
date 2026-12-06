@@ -297,8 +297,13 @@ def build(output, preview=False, check=False, clearance_path=None):
         return (qid in working) if preview else (qid in cleared_ids)
 
     questions = []
+    questions_by_paper = {}
     for paper in source["papers"]:
-        numbers = primary_chapters.get(str(paper["year"]))
+        if paper["id"] in questions_by_paper:
+            raise ValueError(f"Duplicate paper in source inventory: {paper['id']}")
+        paper_questions = questions_by_paper[paper["id"]] = []
+        supplementary = paper["id"].endswith("-supp-maths")
+        numbers = primary_chapters.get(paper["id"] if supplementary else str(paper["year"]))
         if numbers and len(numbers) != len(paper["records"]):
             raise ValueError(f"Chapter index length differs for {paper['id']}")
         for i, record in enumerate(paper["records"]):
@@ -317,6 +322,12 @@ def build(output, preview=False, check=False, clearance_path=None):
                    "pdfPages": record["pdfPages"], "marks": record["marks"], "taskCount": len(record["taskIds"]),
                    "requirement": record["requirement"],
                    "answerStatus": ans_status}
+            if supplementary:
+                if not key.startswith(paper["id"] + "-q"):
+                    raise ValueError(f"Wrong supplementary paper for {key}")
+                if not preview and key not in cleared_ids:
+                    raise ValueError(f"Supplementary answer awaits publication clearance: {key}")
+                row["paperId"] = paper["id"]
             qdata = transcribed.get(key)
             if qdata:
                 level = qdata["difficulty"]["level"]
@@ -344,6 +355,7 @@ def build(output, preview=False, check=False, clearance_path=None):
                 if len(mappings) > 1:
                     assert [m["examTaskId"] for m in mappings] == record["taskIds"]
                     row["textbookParts"] = [m["textbookQuestionId"] for m in mappings]
+            paper_questions.append(row)
             questions.append(row)
     assert set(matches) <= {row["id"] for row in questions}
 
@@ -404,7 +416,7 @@ def build(output, preview=False, check=False, clearance_path=None):
 
     projected = []
     for paper in manifest["papers"]:
-        rows = [q for q in questions if q["year"] == paper["year"]]
+        rows = questions_by_paper[paper["id"]]
         public_fields = ("id", "grade", "year", "session", "examination", "language", "pageRange",
                          "officialSource", "mathsOnlyPdf", "verification", "marks", "durationMinutes", "durationLabel")
         meta = paper_meta.get(paper["id"], {})
@@ -415,7 +427,7 @@ def build(output, preview=False, check=False, clearance_path=None):
         chapter.update(count(rows))
     for item in projected:
         session = item["id"].removeprefix("tn-dge-g12-").removesuffix("-maths")
-        write(output / f"{session}.json", pack([q for q in questions if q["year"] == item["year"]]), check)
+        write(output / f"{session}.json", pack(questions_by_paper[item["id"]]), check)
     for chapter in chapters:
         write(output / f"ch{chapter['id']}.json", pack([q for q in questions if q["chapter"] == chapter["id"]]), check)
     write(output / "manifest.json", {"papers": projected, "chapters": chapters, "draftPreview": preview}, check)

@@ -30,6 +30,7 @@ const examAssetPaths = new Set([
 const grade10ExamAssetPaths = new Set([
   './assets/ver-glyph.js', './assets/vendor/noto-sans-tamil/tamil.woff2',
 ].map(url));
+const supplementaryPack = /^(?:papers|g12)\/20[0-9]{2}-(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)-supp\.json$/;
 const grade10ExamPack = /^(?:(?:manifest|intelligence|questions|chapters\/(?:overview|[1-8])|papers\/202[2-6])\.json|(?:figures\/[a-z0-9-]+|tangent-construction)\.svg)$/;
 const grade12ExamPack = /^g12\/(?:(?:manifest|2022-may|202[3-6]-mar|ch(?:[1-9]|1[0-2]))\.json|[a-z0-9-]+\.svg)$/;
 
@@ -48,7 +49,9 @@ function isPublicExam(address) {
 function isExamPack(address) {
   const target = address.origin + address.pathname;
   if (!target.startsWith(examRoot)) return false;
-  return grade10ExamPack.test(target.slice(examRoot.length)) || grade12ExamPack.test(address.href.slice(examRoot.length));
+  const resource = target.slice(examRoot.length);
+  return supplementaryPack.test(resource) || grade10ExamPack.test(resource) ||
+    grade12ExamPack.test(address.href.slice(examRoot.length));
 }
 
 async function examResource(request, key) {

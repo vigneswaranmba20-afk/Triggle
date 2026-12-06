@@ -94,20 +94,40 @@ def verify_maths_downloads(exam_dir):
     expected_pdfs = set()
     for grade, manifest_name in ((10, "manifest.json"), (12, "g12/manifest.json")):
         exam_manifest = json.loads((exam_dir / manifest_name).read_text(encoding="utf-8"))
-        assert len(exam_manifest["papers"]) == 5, f"Incomplete Class {grade} PDF catalogue"
+        main_sessions = {"2022-may", "2023-mar", "2024-mar", "2025-mar", "2026-mar"}
         for paper in exam_manifest["papers"]:
             local = paper["mathsOnlyPdf"]
-            filename = f'tn-g{grade}-{paper["year"]}-{paper["session"]["code"].lower()}-maths.pdf'
+            code = paper["session"]["code"].lower()
+            session = f'{paper["year"]}-{code}'
+            paper_id = f"tn-dge-g{grade}-{session}-maths"
+            if code.endswith("-supp"):
+                assert re.fullmatch(r"20[0-9]{2}-(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)-supp", session)
+                assert paper["verification"]["status"] == "verified"
+                folder = "papers" if grade == 10 else "g12"
+                pack = json.loads((exam_dir / folder / f"{session}.json").read_text(encoding="utf-8"))
+                rows = pack["index"]["questions"]
+                ids = {row["id"] for row in rows}
+                assert len(ids) == len(rows) > 0
+                assert all(row["id"].startswith(paper_id + "-q") and row["paperId"] == paper_id for row in rows)
+                assert ids == set(pack["index"]["solutions"]) == set(pack["prompts"]), f"Incomplete practice: {paper_id}"
+            else:
+                assert session in main_sessions, f"Unexpected or duplicate Class {grade} main session: {session}"
+                main_sessions.remove(session)
+            filename = f"tn-g{grade}-{session}-maths.pdf"
             assert paper["grade"] == grade
+            assert paper["id"] == paper_id
+            assert filename not in expected_pdfs, f"Duplicate Mathematics PDF: {filename}"
             assert local["path"] == "./pdfs/" + filename
             assert local["unmodifiedOriginalPages"] is True
-            assert local["pageCount"] == paper["pageRange"]["count"]
+            pages = paper["pageRange"]
+            assert local["pageCount"] == pages["count"] == pages["end"] - pages["start"] + 1 > 0
             pdf = exam_dir / "pdfs" / filename
             data = pdf.read_bytes()
             assert data.startswith(b"%PDF-"), f"Invalid Mathematics PDF: {filename}"
             assert len(data) == local["fileSizeBytes"], f"PDF size mismatch: {filename}"
             assert hashlib.sha256(data).hexdigest() == local["sha256"], f"PDF hash mismatch: {filename}"
             expected_pdfs.add(filename)
+        assert not main_sessions, f"Incomplete Class {grade} PDF catalogue: {sorted(main_sessions)}"
     assert {p.name for p in (exam_dir / "pdfs").iterdir()} == expected_pdfs, "Unexpected file in Mathematics downloads"
 
 def prune_raw_g12_files(site):
@@ -162,12 +182,13 @@ def adapt(root):
     exam_references = (site / "exam-papers/textbook-references.js").read_text(encoding="utf-8")
     catalogue = json.loads((site / "exam-papers/intelligence.json").read_text())
     exam_papers = json.loads((site / "exam-papers/manifest.json").read_text())["papers"]
-    sessions = {p["year"]: p for p in exam_papers}
+    papers_by_id = {p["id"]: p for p in exam_papers}
+    main_by_year = {p["year"]: p for p in exam_papers if not p["session"]["code"].lower().endswith("-supp")}
     references = {}
     for row in sorted(catalogue["questions"], key=lambda r: -r["year"]):
         match = row.get("relationship", {})
         if match.get("kind") == "exact":
-            paper = sessions[row["year"]]
+            paper = papers_by_id[row["paperId"]] if "paperId" in row else main_by_year[row["year"]]
             references.setdefault(match["id"], {
                 "id": row["id"], "paper": f'{row["year"]}-{paper["session"]["code"].lower()}',
                 "marks": row["marks"], "session": paper["session"],

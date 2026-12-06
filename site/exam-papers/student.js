@@ -25,7 +25,17 @@ const chapterLimit = () => isGrade12() ? 12 : 8;
 const validChapter = id => /^(?:[1-9]|1[0-2])$/.test(id) && Number(id) <= chapterLimit();
 const examClass = () => isGrade12() ? t.class12 : t.class10;
 const G12_PROGRESS = 'triggle-exam-g12-progress-v1';
-const G12_QUESTION = /^tn-dge-g12-(20(?:22-may|2[3-6]-mar))-maths-q\d{2}(?:-[ab])?$/;
+const SUPPLEMENTARY_SESSION = '20[0-9]{2}-(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)-supp';
+const SUPPLEMENTARY_ROUTE = new RegExp(`^${SUPPLEMENTARY_SESSION}$`);
+const SUPPLEMENTARY_QUESTION = new RegExp(`^tn-dge-g(10|12)-(${SUPPLEMENTARY_SESSION})-maths-q[0-9]{2}(?:-[ab])?$`);
+const G12_MAIN_QUESTION = /^tn-dge-g12-(20(?:22-may|2[3-6]-mar))-maths-q\d{2}(?:-[ab])?$/;
+
+function questionSession(id, grade) {
+  const supplementary = SUPPLEMENTARY_QUESTION.exec(id);
+  if (supplementary?.[1] === grade) return supplementary[2];
+  return grade === '12' ? G12_MAIN_QUESTION.exec(id)?.[1]
+    : /^tn-g10-(20(?:2[2-6]))-q\d{2}[ab]?$/.exec(id)?.[1];
+}
 function updateFormulaAccess(target) {
   const needsScroll = target.clientWidth && target.scrollWidth > target.clientWidth + 1;
   if (isGrade12() && needsScroll && target.closest('.ep-preview')) {
@@ -193,6 +203,11 @@ function equation(formula, display = false) {
 }
 
 const paperId = paper => paper.id.replace(/^tn-dge-g(?:10|12)-/, '').replace(/-maths$/, '');
+const isSupplementary = paper => paper.session.code.toLowerCase().endsWith('-supp');
+const paperPackId = paper => isGrade12() || isSupplementary(paper) ? paperId(paper) : String(paper.year);
+const paperLabel = paper => isSupplementary(paper) ? `${paper.session[lang]} · ${t.supplementary}` : paper.session[lang];
+const sortPapers = papers => [...papers].sort((a, b) => b.year - a.year ||
+  Number(isSupplementary(a)) - Number(isSupplementary(b)));
 const officialQuestions = () => catalogue.practice?.index.questions || [];
 const contentFor = q => catalogue.practice?.prompts[q.id];
 const availability = new WeakMap();
@@ -211,7 +226,9 @@ function chapterTitle(chapter) {
   return curriculum?.chapters.find(record => Number(record.number) === chapter.id)?.title[lang] || chapter[lang];
 }
 const selectedChapter = id => catalogue.practice?.index.chapters.find(c => String(c.id) === String(id));
-const selectedPaper = id => catalogue.papers?.find(p => paperId(p) === String(id) || String(p.year) === String(id));
+const selectedPaper = id => catalogue.papers?.find(p =>
+  paperId(p) === String(id) || (!isSupplementary(p) && String(p.year) === String(id)));
+const questionPaper = q => selectedPaper(questionSession(q.id, route.grade));
 const paperState = paper => ({ paper: paperId(paper) });
 const chapterState = (chapter, filters = {}) => ({ view: 'chapters', chapter: chapter?.id, ...filters });
 const filters = () => ({ marks: route.marks, year: route.year, difficulty: route.difficulty });
@@ -221,7 +238,8 @@ const difficultyOf = q => Object.hasOwn(window.TriggleGrade12ExamLevels || {}, q
 const listState = chapter => chapterState(chapter, filters());
 const questionState = (q, paper, chapter) => ({ ...(chapter ? listState(chapter) : paperState(paper)), question: q.id });
 const pdfHref = (paper, page) => pdf.href(paper, page);
-const availableInPaper = paper => ordered(officialQuestions().filter(q => q.year === paper.year && hasWorked(q)));
+const inPaper = paper => officialQuestions().filter(q => questionPaper(q) === paper);
+const availableInPaper = paper => ordered(inPaper(paper).filter(hasWorked));
 const inChapter = chapter => officialQuestions().filter(q => q.chapter === chapter.id);
 const chapterResults = chapter => inChapter(chapter).filter(q =>
   (!route.year || String(q.year) === route.year) && (!route.marks || String(q.marks) === route.marks) &&
@@ -330,7 +348,7 @@ function pdfLink(paper, page, short = false) {
   const action = download ? link(short ? 'PDF' : label, pdfHref(paper), 'ep-text-link')
     : external(label, pdfHref(paper, page), 'ep-text-link');
   if (download) action.download = pdf.filename(paper);
-  action.setAttribute('aria-label', `${label} · ${paper.session[lang]}${download ? '' : ` (${t.newTab})`}`);
+  action.setAttribute('aria-label', `${label} · ${paperLabel(paper)}${download ? '' : ` (${t.newTab})`}`);
   return action;
 }
 
@@ -350,7 +368,7 @@ function resumeGrade12() {
     if (!saved?.startsWith('?')) return null;
     const url = new URL(saved, location.href);
     const state = readRoute(url);
-    if (state.grade !== '12' || state.mode !== 'public' || !G12_QUESTION.test(state.question)) return null;
+    if (state.grade !== '12' || state.mode !== 'public' || !selectedPaper(questionSession(state.question, state.grade))) return null;
     url.searchParams.set('lang', lang);
     return link(t.g12.resume, url.href, 'ep-text-link');
   } catch {
@@ -370,10 +388,11 @@ function paperCard(paper) {
   } else {
     heading.append(el('span', session, 'ep-card-year'));
   }
-  const summary = isGrade12() ? paper : resources.get('overview')?.papers?.[paper.year];
+  if (isSupplementary(paper)) heading.append(el('small', t.supplementary, 'ep-card-month'));
+  const summary = isGrade12() ? paper : resources.get('overview')?.papers?.[paperPackId(paper)];
   const practice = internal(summary?.worked === 0 ? t.paperView : t.paperPractise, paperState(paper),
     'ep-card-action ep-card-practise');
-  practice.setAttribute('aria-label', `${practice.textContent} · ${session}`);
+  practice.setAttribute('aria-label', `${practice.textContent} · ${paperLabel(paper)}`);
   const download = pdfLink(paper, null, true);
   download.className = 'ep-card-action ep-card-pdf';
   download.prepend(icon('download'));
@@ -428,7 +447,7 @@ function questionList(rows, chapter, paper) {
     const anchor = internal('', questionState(q, paper, chapter), 'ep-question-link');
     anchor.dataset.examId = q.id;
     const prompt = contentFor(q);
-    const session = (paper || selectedPaper(q.year)).session[lang];
+    const session = paperLabel(paper || questionPaper(q));
     const task = prompt?.[lang]
       ? prompt[lang].replace(/\{\{(\d+)\}\}/g, (_, offset) => prompt.notation[Number(offset)].fallback)
       : t.pdfTask(q.number);
@@ -462,9 +481,9 @@ function pdfLocators(questions, paper) {
   details.append(el('summary', paper ? t.paperIndex : t.chapterPdf), el('p', t.paperIndexNote));
   const list = el('ul', null, 'ep-locators');
   for (const q of questions) {
-    const sourcePaper = paper || selectedPaper(q.year);
+    const sourcePaper = paper || questionPaper(q);
     const item = el('li');
-    const name = paper ? t.question(q.number) : `${sourcePaper.session[lang]} · ${t.question(q.number)}`;
+    const name = paper ? t.question(q.number) : `${paperLabel(sourcePaper)} · ${t.question(q.number)}`;
     item.append(external(name, pdfHref(sourcePaper, q.pdfPage), 'ep-text-link'));
     list.append(item);
   }
@@ -475,7 +494,7 @@ function pdfLocators(questions, paper) {
 
 function paperPage(paper) {
   const grade12 = isGrade12();
-  const questions = grade12 ? ordered(officialQuestions()) : availableInPaper(paper);
+  const questions = grade12 ? ordered(inPaper(paper)) : availableInPaper(paper);
   const header = el('details', null, 'ep-details ep-paper-detail');
   header.append(el('summary', t.paperDetails), paperInfo(paper),
     el('p', `${t.marks(paper.marks)} · ${paper.durationLabel[lang]}`),
@@ -491,7 +510,7 @@ function paperPage(paper) {
   if (grade12) {
     const index = titled('section', t.questionIndex, el('p', t.g12.count(paper.total, paper.tasks, paper.worked), 'ep-muted'),
       questionList(questions, null, paper));
-    setPage(paper.session[lang], [header, index, el('p', t.difficultyDescription, 'ep-muted'), internal(t.allPapers, {}, 'ep-text-link', true)],
+    setPage(paperLabel(paper), [header, index, el('p', t.difficultyDescription, 'ep-muted'), internal(t.allPapers, {}, 'ep-text-link', true)],
       [[examClass()], [t.allPapers, {}]]);
     return;
   }
@@ -501,14 +520,14 @@ function paperPage(paper) {
       body.push(titled('section', t.questionIndex, el('p', t.results(questions.length), 'ep-muted'), questionList(questions, null, paper)));
     }
     else body.push(message(`${t.none}. ${t.paperOnly}`));
-    const others = ordered(officialQuestions().filter(q => q.year === paper.year && !hasWorked(q)));
+    const others = ordered(inPaper(paper).filter(q => !hasWorked(q)));
     if (others.length) body.push(pdfLocators(others, paper));
   } else {
     body.push(practiceLoading());
   }
   body.unshift(header);
   body.push(internal(t.allPapers, {}, 'ep-text-link', true));
-  setPage(paper.session[lang], body, [[examClass()], [t.allPapers, {}]]);
+  setPage(paperLabel(paper), body, [[examClass()], [t.allPapers, {}]]);
 }
 
 function chaptersPage() {
@@ -812,7 +831,7 @@ function solutionPanel(solution, correctOption) {
 function source(q, paper, review) {
   const grade12 = isGrade12();
   const info = el('details', null, 'ep-details ep-source');
-  const label = `${t.official} · ${paper.session[lang]} · ${t.pdfPage(pdf.pageNumber(paper, q.pdfPage))}`;
+  const label = `${t.official} · ${paperLabel(paper)} · ${t.pdfPage(pdf.pageNumber(paper, q.pdfPage))}`;
   info.append(el('summary', t.sourceDetails), external(label, pdfHref(paper, q.pdfPage), 'ep-text-link'));
   if (grade12 && Array.isArray(q.pdfPages)) {
     for (const page of q.pdfPages.slice(1)) info.append(external(t.pdfPage(pdf.pageNumber(paper, page)), pdfHref(paper, page), 'ep-text-link'));
@@ -859,7 +878,7 @@ function adjacentNav(group, q, chapter, paper) {
 }
 
 function grade10Question(lesson, q, paper, prompt, solution) {
-  lesson.append(questionMetadata(q, paper.session[lang], false));
+  lesson.append(questionMetadata(q, paperLabel(paper), false));
   if (q.requirement && q.requirement !== 'optional_within_part') {
     lesson.append(el('p', t.g12.requirement[q.requirement], 'ep-choice ep-muted'));
   }
@@ -896,7 +915,7 @@ function grade12Textbook(q, official) {
 
 function grade12Question(lesson, q, paper, prompt, solution) {
   saveGrade12Progress();
-  lesson.append(questionMetadata(q, paper.session[lang], false));
+  lesson.append(questionMetadata(q, paperLabel(paper), false));
   if (q.requirement && q.requirement !== 'optional_within_part') {
     lesson.append(el('p', t.g12.requirement[q.requirement], 'ep-choice ep-muted'));
   }
@@ -927,7 +946,7 @@ function questionPage(q, paper, chapter) {
   lesson.dataset.questionId = q.id;
   if (grade12) grade12Question(lesson, q, paper, prompt, solution);
   else grade10Question(lesson, q, paper, prompt, solution);
-  const group = chapter ? chapterResults(chapter) : grade12 ? ordered(officialQuestions()) : availableInPaper(paper);
+  const group = chapter ? chapterResults(chapter) : grade12 ? ordered(inPaper(paper)) : availableInPaper(paper);
   const body = [];
   const nav = adjacentNav(group, q, chapter, paper);
   if (nav) body.push(nav);
@@ -950,8 +969,8 @@ function originalPractice(item, chapter) {
   const references = titled('aside', t.relatedSources);
   for (const id of item.references) {
     const q = officialQuestions().find(row => row.id === id);
-    const paper = q && selectedPaper(q.year);
-    if (paper) references.append(external(`${paper.session[lang]} · ${t.question(q.number)}`,
+    const paper = q && questionPaper(q);
+    if (paper) references.append(external(`${paperLabel(paper)} · ${t.question(q.number)}`,
       pdfHref(paper, q.pdfPage), 'ep-text-link'));
   }
   setPage(item.title[lang], [internal(t.backChapter, chapterState(chapter), 'ep-text-link', true), lesson, references],
@@ -1001,8 +1020,9 @@ function render() {
   if (route.chapter && (!chapter || route.view !== 'chapters')) return invalid();
   if (route.question) {
     const q = officialQuestions().find(item => item.id === route.question);
-    if (q && (!paper || q.year === paper.year) && (!chapter || q.chapter === chapter.id)) {
-      return questionPage(q, selectedPaper(q.year), chapter);
+    const sourcePaper = q && questionPaper(q);
+    if (sourcePaper && (!paper || sourcePaper === paper) && (!chapter || q.chapter === chapter.id)) {
+      return questionPage(q, sourcePaper, chapter);
     }
     const extra = related().find(item => item.id === route.question && item.question[lang]);
     const extraChapter = extra && selectedChapter(practiceChapter(extra));
@@ -1022,18 +1042,19 @@ async function json(file) {
 function practiceKey() {
   if (isGrade12()) {
     if (route.chapter) return validChapter(route.chapter) ? 'g12/ch' + route.chapter : '';
-    const fromQuestion = G12_QUESTION.exec(route.question)?.[1];
+    const fromQuestion = questionSession(route.question, '12');
     const paper = selectedPaper(route.paper);
     const session = paper ? paperId(paper) : fromQuestion;
     return session ? 'g12/' + session : '';
   }
   if (/^[1-8]$/.test(route.chapter)) return 'chapter-' + route.chapter;
   if (route.paper) {
-    const year = /^(20(?:2[2-6]))(?:-(?:may|mar))?$/.exec(route.paper)?.[1];
-    if (year) return 'paper-' + year;
+    const session = SUPPLEMENTARY_ROUTE.test(route.paper) ? route.paper
+      : /^(20(?:2[2-6]))(?:-(?:may|mar))?$/.exec(route.paper)?.[1];
+    if (session) return 'paper-' + session;
   }
-  const questionYear = /^tn-g10-(20(?:2[2-6]))-q\d{2}[ab]?$/.exec(route.question)?.[1];
-  if (questionYear) return 'paper-' + questionYear;
+  const session = questionSession(route.question, '10');
+  if (session) return 'paper-' + session;
   return route.question ? 'practice' : 'overview';
 }
 
@@ -1045,6 +1066,7 @@ async function fetchResource(key) {
         throw new Error('Invalid Class 12 catalogue');
       }
       data.papers.forEach(paper => pdf.pages(paper));
+      data.papers = sortPapers(data.papers);
     } else if (!Array.isArray(data.index?.questions) || !data.index?.solutions || !data.prompts) {
       throw new Error('Invalid Class 12 question pack');
     }
@@ -1056,7 +1078,7 @@ async function fetchResource(key) {
     if (!papers.length) throw new Error('Empty paper catalogue');
     papers.forEach(paper => pdf.pages(paper));
     catalogue.preview = manifest.gradeAccess?.['12']?.previewPath;
-    return papers.sort((a, b) => b.year - a.year);
+    return sortPapers(papers);
   }
   if (key === 'overview') {
     const summary = await json('./chapters/overview.json');

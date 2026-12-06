@@ -11,6 +11,7 @@ const crypto = require('node:crypto');
 const { chromium } = require('playwright');
 const { launchOptions } = require('./dashboard_test_support.cjs');
 const pdfLinks = require('../exam-papers/pdf-links.js');
+const { checkSupplementarySession } = require('./exam_supplementary_test_support.cjs');
 
 const REPO = path.resolve(__dirname, '../..');
 const MIME = {
@@ -294,6 +295,7 @@ async function checkFilters(page, url, expected) {
       }
       const statusCount = count => manifest.papers.filter(p => count(index.questions.filter(q => q.year === p.year && published.has(q.id)).length)).length;
       const url = srv.origin + '/site/exam-papers/';
+      await checkSupplementarySession(browser, 10);
       const visibleFits = async (page, width) => {
         const measured = await page.evaluate(() => ({ layout: document.documentElement.clientWidth, scroll: document.documentElement.scrollWidth }));
         assert(measured.scroll <= page.viewportSize().width + 1,
