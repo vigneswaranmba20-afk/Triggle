@@ -82,7 +82,12 @@ async function check(base, engine) {
         url.hash = hash;
         const response = await page.goto(url.href);
         if (response) assert([200, 304].includes(response.status()), url.href + ' returned ' + response.status());
-        await page.waitForFunction(route => document.querySelector('main')?.dataset.route === route, hash);
+        try {
+          await page.waitForFunction(route => document.querySelector('main')?.dataset.route === route, hash);
+        } catch (error) {
+          const actual = await page.locator('main').getAttribute('data-route');
+          throw Error(`Expected Grade 12 route ${hash} (${language}) at ${page.url()}, got ${actual}. Page errors: ${errors.join(', ')}`, {cause: error});
+        }
         await page.evaluate(() => document.fonts.ready);
         assert.equal(await page.locator('html').getAttribute('lang'), language, hash);
         assert.equal(await page.locator('main h1').count(), 1, hash);
