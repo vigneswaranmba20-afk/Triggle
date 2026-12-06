@@ -104,7 +104,7 @@ def run(build, shots):
     shots.mkdir(parents=True, exist_ok=True)
     questions = json.loads((build / 'questions.json').read_text())
     chapters = {q['chapter'] for q in questions}
-    rows = [q for q in questions if q['chapter'] == 2]
+    rows = [q for q in questions if q['chapter'] == 2 and q.get('kind') != 'textbook-example']
     assert len(rows) == 112, len(rows)
     try:
         with sync_playwright() as pw:

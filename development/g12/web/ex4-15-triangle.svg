@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" role="img">
+
+  <rect width="240" height="160" fill="#fff"/>
+  <polygon points="40,130 180,130 180,30" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <polyline points="166,130 166,116 180,116" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <path d="M 68 130 A 28 28 0 0 0 62.8 113.7" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="72" y="123" font-size="13" fill="#1d4ed8">α</text>
+  <text x="105" y="148" font-size="13" fill="#1e293b">1</text>
+  <text x="188" y="86" font-size="13" fill="#1e293b">√(x²−1)</text>
+  <text x="86" y="72" font-size="13" fill="#1e293b">x</text>
+
+</svg>

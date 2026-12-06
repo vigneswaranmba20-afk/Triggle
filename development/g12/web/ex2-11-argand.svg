@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+
+  <rect width="320" height="200" fill="#fff"/>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="20" y1="60" x2="300" y2="60"/><line x1="20" y1="100" x2="300" y2="100"/>
+    <line x1="60" y1="20" x2="60" y2="175"/><line x1="100" y1="20" x2="100" y2="175"/>
+    <line x1="180" y1="20" x2="180" y2="175"/><line x1="220" y1="20" x2="220" y2="175"/><line x1="260" y1="20" x2="260" y2="175"/>
+  </g>
+  <line x1="20" y1="140" x2="300" y2="140" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="140" y1="20" x2="140" y2="175" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="292" y="133" font-size="12" fill="#1e293b">Re</text>
+  <text x="146" y="30" font-size="12" fill="#1e293b">Im</text>
+  <text x="128" y="154" font-size="11" fill="#475569">O</text>
+  <line x1="140" y1="140" x2="140" y2="100" stroke="#2563eb" stroke-width="2.2"/>
+  <line x1="140" y1="140" x2="60" y2="100" stroke="#dc2626" stroke-width="2.2"/>
+  <line x1="140" y1="140" x2="260" y2="140" stroke="#059669" stroke-width="2.4"/>
+  <circle cx="140" cy="100" r="3.5" fill="#2563eb"/>
+  <circle cx="60" cy="100" r="3.5" fill="#dc2626"/>
+  <circle cx="260" cy="140" r="4" fill="#059669"/>
+  <text x="146" y="96" font-size="12" fill="#1d4ed8">i (|z|=1)</text>
+  <text x="28" y="90" font-size="12" fill="#b91c1c">-2+i (|z|=√5)</text>
+  <text x="242" y="158" font-size="12" fill="#047857">3 (|z|=3)</text>
+
+</svg>

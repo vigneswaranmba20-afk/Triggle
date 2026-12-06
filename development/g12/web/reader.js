@@ -334,6 +334,10 @@ function exerciseTile(ex,count){
   return tile;
 }
 
+function exampleTile(ch,count){
+  return hubTile('examples-'+ch,BOOK_ICON,T('Worked Examples','தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்'),T(count+' examples',count+' எடுத்துக்காட்டுகள்'));
+}
+
 function renderChapter1Block(){
   const wrap=el('section','','chapter-block');
   const title=el('div','','chapter-title'),mark=el('span','','matrix-mark');mark.setAttribute('aria-hidden','true');
@@ -341,9 +345,11 @@ function renderChapter1Block(){
   title.append(mark,el('h1',T('Applications of Matrices and Determinants','அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்')));
   wrap.append(title);
   const sections=el('div','','section-links hub-tiles');
+  const exCount=questions.filter(q=>chapterOf(q)===1&&q.kind==='textbook-example').length;
   sections.append(
     hubTile('labs',BOOK_ICON,T('Concepts','கருத்துகள்'),T(Labs.length+' concepts',Labs.length+' கருத்துகள்')),
-    hubTile('workshop',LAB_ICON,T('Interactive workshop','ஊடாடும் பயிற்சிக்கூடம்'),T('9 labs','9 ஆய்வகங்கள்'))
+    hubTile('workshop',LAB_ICON,T('Interactive workshop','ஊடாடும் பயிற்சிக்கூடம்'),T('9 labs','9 ஆய்வகங்கள்')),
+    ...(exCount?[exampleTile(1,exCount)]:[])
   );
   wrap.append(sections,el('h2',T('Exercises','பயிற்சிகள்'),'section'));
   const g=grid();g.classList.add('chapter-grid');g.setAttribute('aria-label',T('Chapter 1 exercises','அத்தியாயம் 1 பயிற்சிகள்'));wrap.append(g);
@@ -361,9 +367,11 @@ function renderChapter2Block(){
   title.append(mark,el('h1',T('Complex Numbers','கலப்பு எண்கள்')));
   wrap.append(title);
   const sections=el('div','','section-links hub-tiles');
+  const exCount=questions.filter(q=>chapterOf(q)===2&&q.kind==='textbook-example').length;
   sections.append(
     hubTile('complex-labs',BOOK_ICON,T('Concepts & Visual Labs','கருத்துகளும் காட்சி ஆய்வகங்களும்'),T(ComplexLabs.scenes.length+' concepts',ComplexLabs.scenes.length+' கருத்துகள்')),
-    hubTile('complex-glossary',GUIDE_ICON,T('Symbol guide','குறியீட்டு வழிகாட்டி'),T(ch2Glossary.length+' symbols',ch2Glossary.length+' குறியீடுகள்'),T('Key formulas, Arg(z), cis θ & ω','முக்கிய குறியீடுகள், Arg(z), cis θ, ω'))
+    hubTile('complex-glossary',GUIDE_ICON,T('Symbol guide','குறியீட்டு வழிகாட்டி'),T(ch2Glossary.length+' symbols',ch2Glossary.length+' குறியீடுகள்'),T('Key formulas, Arg(z), cis θ & ω','முக்கிய குறியீடுகள், Arg(z), cis θ, ω')),
+    ...(exCount?[exampleTile(2,exCount)]:[])
   );
   wrap.append(sections,el('h2',T('Exercises','பயிற்சிகள்'),'section'));
   const g=grid();g.classList.add('chapter-grid');g.setAttribute('aria-label',T('Chapter 2 exercises','அத்தியாயம் 2 பயிற்சிகள்'));wrap.append(g);
@@ -379,9 +387,16 @@ function renderExerciseChapter(ch){
   const title=el('div','','chapter-title'),mark=el('span','','complex-mark');mark.setAttribute('aria-hidden','true');
   mark.innerHTML=EQUATION_ICON;
   title.append(mark,el('h1',chapterTitles[ch][lang]));
-  wrap.append(title,el('h2',T('Exercises','பயிற்சிகள்'),'section'));
+  wrap.append(title);
+  const exCount=questions.filter(q=>chapterOf(q)===ch&&q.kind==='textbook-example').length;
+  if(exCount){
+    const sections=el('div','','section-links hub-tiles');
+    sections.append(exampleTile(ch,exCount));
+    wrap.append(sections);
+  }
+  wrap.append(el('h2',T('Exercises','பயிற்சிகள்'),'section'));
   const g=grid();g.classList.add('chapter-grid');g.setAttribute('aria-label',T('Chapter exercises','அத்தியாயப் பயிற்சிகள்'));wrap.append(g);
-  const chapterQuestions=questions.filter(q=>chapterOf(q)===ch);
+  const chapterQuestions=questions.filter(q=>chapterOf(q)===ch&&q.kind!=='textbook-example');
   for(const ex of new Set(chapterQuestions.map(q=>q.exercise))){
     g.append(exerciseTile(ex,chapterQuestions.filter(q=>q.exercise===ex).length));
   }
@@ -446,14 +461,33 @@ function exercise(ex){
   }
 }
 
+function examplesView(ch){
+  const items=questions.filter(x=>chapterOf(x)===ch&&x.kind==='textbook-example'),heading=el('div','','exercise-heading');
+  heading.append(el('h1',T('Worked Examples','தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்')),el('p',T(items.length+' examples',items.length+' எடுத்துக்காட்டுகள்'),'exercise-count'));
+  root.append(
+    breadcrumb([
+      {label:T('Class 12','வகுப்பு 12'),hash:'home'},
+      {label:T('Chapter '+ch,'அத்தியாயம் '+ch),hash:'chapter-'+ch}
+    ]),
+    heading
+  );
+  const g=grid();g.classList.add('exercise-grid');g.setAttribute('aria-label',T('Worked examples','தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்'));root.append(g);
+  for (const q of items) {
+    const questionLink = link('', q.id);
+    questionLink.append(textbookQuestionHeading(q));
+    g.append(questionLink);
+  }
+}
+
 function textbookQuestionHeading(q) {
-  const number = T('Question ', 'வினா ') + partLabel(q.key);
+  const isEx = q.kind === 'textbook-example';
+  const number = (isEx ? T('Example ', 'எடுத்துக்காட்டு ') : T('Question ', 'வினா ')) + partLabel(q.key);
   return window.TriggleGrade12Question.heading(chapterOf(q), number, q.difficulty, lang);
 }
 
 function questionNav(q,top=false){
-  const ch=chapterOf(q);
-  const sameCh=questions.filter(x=>chapterOf(x)===ch);
+  const ch=chapterOf(q),isEx=q.kind==='textbook-example';
+  const sameCh=questions.filter(x=>chapterOf(x)===ch&&(x.kind==='textbook-example')===isEx);
   const idx=sameCh.indexOf(q),nav=el('nav','',top?'nav nav-top':'nav');nav.setAttribute('aria-label',top?T('Question navigation, top','வினா வழிசெலுத்தல், மேல்'):T('Question navigation, bottom','வினா வழிசெலுத்தல், கீழ்'));
   if(idx>0)nav.append(link(T('← Previous','← முந்தைய வினா'),sameCh[idx-1].id));
   if(idx+1<sameCh.length)nav.append(link(T('Next →','அடுத்த வினா →'),sameCh[idx+1].id,'link next'));
@@ -495,17 +529,19 @@ function answerOptions(q){
 }
 
 function question(q,keepOpen=false){
-  const ch=chapterOf(q);
+  const ch=chapterOf(q),isEx=q.kind==='textbook-example';
   const items = questions.filter(x => x.exercise === q.exercise);
   const heading = el('div', '', 'question-heading');
-  const title = el('h1', T('Question ', 'வினா ') + partLabel(q.key));
+  const title = el('h1', (isEx ? T('Example ', 'எடுத்துக்காட்டு ') : T('Question ', 'வினா ')) + partLabel(q.key));
   const metadata = window.TriggleGrade12Question.heading(ch, title, q.difficulty, lang, 'div');
   heading.append(metadata, el('p', (items.indexOf(q) + 1) + ' / ' + items.length, 'question-position'));
   root.append(
     breadcrumb([
       {label:T('Class 12','வகுப்பு 12'),hash:'home'},
       {label:T('Chapter '+ch,'அத்தியாயம் '+ch),hash:'chapter-'+ch},
-      {label:T('Exercise ','பயிற்சி ')+q.exercise,hash:'ex-'+q.exercise}
+      isEx
+        ? {label:T('Worked Examples','தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்'),hash:'examples-'+ch}
+        : {label:T('Exercise ','பயிற்சி ')+q.exercise,hash:'ex-'+q.exercise}
     ]),
     heading,
     questionNav(q,true)
@@ -918,8 +954,10 @@ function render(keepOpen=false){
     window.InfinityReview?.routeEnhance(id);
     return;
   }
+  const examplesRoute=id.match(/^examples-(\d+)$/);
   if(window.InfinityReview?.render(id))return;
   if(chapter&&questions.some(q=>chapterOf(q)===Number(chapter[1])))chapterView(Number(chapter[1]));
+  else if(examplesRoute&&questions.some(q=>chapterOf(q)===Number(examplesRoute[1])&&q.kind==='textbook-example'))examplesView(Number(examplesRoute[1]));
   else if(id.startsWith('ex-')&&questions.some(q=>q.exercise===id.slice(3)))exercise(id.slice(3));
   else if(id==='labs')labs(null);
   else if(/^lab-[0-9]$/.test(id))labs(Number(id.slice(4)));
