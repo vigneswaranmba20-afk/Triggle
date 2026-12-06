@@ -615,7 +615,7 @@ async function main() {
       assert.equal(await page.locator('.crumb-link:visible').count(),0);
       assert.equal(await page.locator('.hub-intro').count(),0);
       assert.equal(await page.getByRole('navigation',{name:'அத்தியாயப் பகுதிகள்'}).filter({has:page.locator('.hub-section-grid')}).count(),1);
-      assert.deepEqual(await page.locator('.hub-section-count').allTextContents(),['7 கருத்துகள்','7 சிறு வினாக்கள்']);
+      assert.deepEqual(await page.locator('.hub-section-count').allTextContents(),['7 கருத்துகள்','35 எடுத்துக்காட்டுகள்','7 சிறு வினாக்கள்']);
       assert.equal(await page.locator('.class-dock').isVisible(),false);
       await page.locator('.hub-exercise-link[data-exercise="1.1"]').click();
       assert.equal(new URL(page.url()).searchParams.get('question'),'g9-ch1-ex1.1-q1-i',
