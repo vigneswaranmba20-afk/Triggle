@@ -76,12 +76,16 @@ def main(url, screenshots, live_media):
                             exponent.focus()
                             page.keyboard.press("ArrowRight")
                             expect(exponent).to_have_value("4")
-                            expect(diagram.locator("text").last).to_have_text("i^4 = 1")
+                            label = diagram.locator("text[data-cx-math-label]")
+                            expect(label.locator('tspan[baseline-shift="super"]')).to_have_text("4")
+                            expect(label).to_have_text("i4 = 1")
                             pointer = diagram.locator("circle").last
                             expect(pointer).to_have_attribute("cx", "199")
                             expect(pointer).to_have_attribute("cy", "140")
                             page.keyboard.press("ArrowRight")
-                            expect(diagram.locator("text").last).to_have_text("i^5 = i")
+                            label = diagram.locator("text[data-cx-math-label]")
+                            expect(label.locator('tspan[baseline-shift="super"]')).to_have_text("5")
+                            expect(label).to_have_text("i5 = i")
                             expect(pointer).to_have_attribute("cx", "140")
                             expect(pointer).to_have_attribute("cy", "81")
                             preset = powers.locator(".lab-chip").first
@@ -90,7 +94,9 @@ def main(url, screenshots, live_media):
                             else:
                                 preset.click()
                             expect(exponent).to_have_value("-1")
-                            expect(diagram.locator("text").last).to_have_text("i^-1 = -i")
+                            label = diagram.locator("text[data-cx-math-label]")
+                            expect(label.locator('tspan[baseline-shift="super"]')).to_have_text("−1")
+                            expect(label).to_have_text("i−1 = −i")
                             expect(pointer).to_have_attribute("cy", "199")
                             assert any(r"-1 = 4(-1) + 3" in tex for tex in
                                        powers.locator(".lab-output annotation").all_text_contents())

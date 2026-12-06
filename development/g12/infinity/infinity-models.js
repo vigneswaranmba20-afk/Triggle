@@ -864,7 +864,7 @@ window.InfinityModels = (() => {
     for (const x of model.xTicks ?? ticks(Math.ceil(x0/dx)*dx,x1,dx)) {
       inner.append(path([[x,y0],[x,y1]],x === 0 ? 'axis' : 'grid-line'));
       const label = svg('text',{x:xy([x,0])[0]+26,y:height+39,'text-anchor':'middle'});
-      label.textContent=x;
+      label.textContent=String(x).replace(/-/g, '−');
       canvas.append(label);
     }
     const spanY = y1 - y0;
@@ -872,7 +872,7 @@ window.InfinityModels = (() => {
     for (const y of model.yTicks ?? ticks(Math.ceil(y0/dy)*dy,y1,dy)) {
       inner.append(path([[x0,y],[x1,y]],y === 0 ? 'axis' : 'grid-line'));
       const label = svg('text',{x:22,y:xy([0,y])[1]+26,'text-anchor':'end'});
-      label.textContent=y;
+      label.textContent=String(y).replace(/-/g, '−');
       canvas.append(label);
     }
     for (const polygon of model.polygons ?? []) inner.append(path(polygon.points,polygon.kind,true));
@@ -883,8 +883,15 @@ window.InfinityModels = (() => {
     }
     for (const {point,text} of model.labels ?? []) {
       const [x,y] = xy(point);
-      const label = svg('text',{x:x+7,y:y-7});
-      label.textContent=text;
+      // Keep point annotations within the clipped plot, including points on its edge.
+      const value = String(text).replace(/-/g, '−').replace(/=/g, ' = ');
+      const labelWidth = Math.min(width - 8, value.length * 8 + 4);
+      const label = svg('text', {
+        x:Math.max(4, Math.min(width - labelWidth - 4, x + 7)),
+        y:Math.max(14, Math.min(height - 5, y - 7)),
+        'font-family':'KaTeX_Main, Georgia, serif'
+      });
+      label.textContent=value;
       inner.append(label);
     }
     canvas.prepend(inner);

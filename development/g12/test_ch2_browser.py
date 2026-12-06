@@ -240,6 +240,27 @@ def run(build, shots):
 
             p.set_viewport_size({'width': 320, 'height': 740})
             for lang in ('en', 'ta'):
+                # Dynamic SVG labels must render genuine superscripts and subscripts,
+                # not raw programming syntax, in both languages.
+                p.goto(f'{url}?lang={lang}#complex-lab-0')
+                expect(p.locator('main')).to_have_attribute('data-route', 'complex-lab-0')
+                power = p.locator('.cx-controls input').first
+                for exponent in range(-8, 13):
+                    power.fill(str(exponent))
+                    label = p.locator('.cx-svg text[data-cx-math-label]').first
+                    expect(label.locator('tspan[baseline-shift="super"]')).to_have_text(str(exponent).replace('-', '−'))
+                    assert '^' not in label.text_content() and '_' not in label.text_content()
+                    expected = ('1', 'i', '−1', '−i')[exponent % 4]
+                    assert label.text_content() == f"i{str(exponent).replace('-', '−')} = {expected}"
+                p.goto(f'{url}?lang={lang}#complex-lab-8')
+                expect(p.locator('main')).to_have_attribute('data-route', 'complex-lab-8')
+                for preset in p.locator('.cx-presets button').all():
+                    preset.tap()
+                    labels = p.locator('.cx-svg text[data-cx-math-label]')
+                    assert labels.count() >= 2
+                    for index, label in enumerate(labels.all()):
+                        expect(label.locator('tspan[baseline-shift="sub"]')).to_have_text(str(index))
+                        assert '_' not in label.text_content()
                 for scene, values, expected_tex in (
                     (1, ('4', '4', '4', '4'), '8 + 8i'),
                     (2, ('-2', '2'), r'(-2)^2 + (2)^2'),
