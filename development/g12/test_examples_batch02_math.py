@@ -62,8 +62,16 @@ def verify_math():
     assert sp.expand(4*((x - 2)**2 + (y - 3)**2) - (x - 7)**2) == 3*x**2 + 4*y**2 - 2*x - 24*y + 3
     assert sp.expand(4*(x + 5)**2 + 36*(y - 4)**2 - 144) == 4*x**2 + 36*y**2 + 40*x - 288*y + 532
     assert sp.expand(11*(x - 2)**2 - 25*(y - 1)**2 - 275) == 11*x**2 - 25*y**2 - 44*x + 50*y - 256
-    assert 4*(1) + 2*(-3) + 1 == 3 or (2*(1) + (-3) + 1 == 0 and 1 - 2*(-3) - 7 == 0)
-    assert sp.simplify(100**2 + 800**2 / 80000 - (600 - 300)**2 / 10000) == 0 or (300**2 / 10000 - 800**2 / 80000) == 1
+    # 5.29: implicit derivative and the two lines through (1,-3).
+    parabola = x**2 + 6*x + 4*y + 5
+    point = {x: 1, y: -3}
+    assert parabola.subs(point) == 0
+    slope = (-diff(parabola, x) / diff(parabola, y)).subs(point)
+    assert slope == -2 and -1/slope == R(1, 2)
+    assert (2*x + y + 1).subs(point) == (x - 2*y - 7).subs(point) == 0
+    # 5.40: signed distance selects the upper branch; x=800 gives y=600.
+    assert sqrt(800**2 + 600**2) - 800 == 200
+    assert R((600 - 300)**2, 10000) - R(800**2, 80000) == 1
 
     # Chapter 6: Vectors, Lines & Planes
     a12, b12, c12 = M([1, -3, 5]), M([2, -1, 1]), M([0, 4, -5])

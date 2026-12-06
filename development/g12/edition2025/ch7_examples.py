@@ -2,18 +2,18 @@
 from content import block as b, pair as p
 
 INV = {
-    1: (2, 3), 2: (3, 4), 3: (4, 4), 4: (4, 5), 5: (4, 5), 6: (5, 5),
-    7: (6, 6), 8: (6, 7), 9: (7, 7), 10: (7, 8), 11: (10, 10), 12: (10, 11),
-    13: (10, 11), 14: (11, 12), 15: (12, 13), 16: (13, 13), 17: (13, 14), 18: (14, 15),
-    19: (15, 16), 20: (16, 17), 21: (16, 17), 22: (17, 18), 23: (17, 18), 24: (17, 18),
-    25: (19, 20), 26: (19, 20), 27: (19, 20), 28: (20, 21), 29: (20, 21), 30: (23, 24),
+    1: (2, 3), 2: (4, 4), 3: (4, 5), 4: (5, 5), 5: (5, 5), 6: (5, 6),
+    7: (6, 6), 8: (7, 7), 9: (7, 7), 10: (7, 8), 11: (10, 10), 12: (10, 10),
+    13: (10, 11), 14: (11, 12), 15: (12, 12), 16: (13, 13), 17: (13, 14), 18: (14, 14),
+    19: (15, 16), 20: (16, 17), 21: (16, 17), 22: (16, 18), 23: (17, 18), 24: (17, 18),
+    25: (19, 20), 26: (20, 21), 27: (20, 21), 28: (20, 21), 29: (21, 22), 30: (23, 24),
     31: (23, 24), 32: (24, 25), 33: (26, 27), 34: (26, 27), 35: (27, 28), 36: (27, 28),
     37: (27, 28), 38: (28, 29), 39: (28, 29), 40: (29, 30), 41: (29, 30), 42: (29, 30),
-    43: (30, 31), 44: (30, 31), 45: (31, 32), 46: (33, 34), 47: (33, 34), 48: (35, 36),
-    49: (35, 36), 50: (37, 38), 51: (37, 38), 52: (37, 38), 53: (38, 39), 54: (38, 39),
-    55: (38, 39), 56: (39, 40), 57: (41, 42), 58: (42, 43), 59: (43, 44), 60: (43, 44),
-    61: (44, 45), 62: (44, 45), 63: (45, 46), 64: (46, 47), 65: (46, 48), 66: (48, 49),
-    67: (49, 50), 68: (49, 51), 69: (50, 52), 70: (51, 52), 71: (51, 53), 72: (52, 54),
+    43: (30, 31), 44: (30, 31), 45: (31, 32), 46: (33, 34), 47: (34, 35), 48: (35, 36),
+    49: (35, 36), 50: (37, 38), 51: (37, 38), 52: (37, 38), 53: (37, 39), 54: (38, 39),
+    55: (38, 40), 56: (39, 40), 57: (41, 43), 58: (42, 43), 59: (43, 44), 60: (43, 44),
+    61: (44, 45), 62: (44, 46), 63: (45, 47), 64: (46, 48), 65: (46, 48), 66: (49, 51),
+    67: (49, 51), 68: (49, 52), 69: (50, 53), 70: (51, 53), 71: (51, 54), 72: (52, 55),
 }
 
 
@@ -168,7 +168,10 @@ def records():
                  "«dS/dt = \\dfrac{2}{r}\\dfrac{dV}{dt}» என்பதால் «\\pi» நீங்குகிறது.")
            ],
            b("Radius rate and surface area rate:", "ஆர மற்றும் புறப்பரப்பு மாறுபாட்டு வீதங்கள்:",
-             r"\dfrac{dr}{dt} = \dfrac{250}{49\pi}\text{ cm/s},\qquad \dfrac{dS}{dt} = \dfrac{2000}{7}\text{ cm}^2/\text{s}")),
+             r"\dfrac{dr}{dt} = \dfrac{250}{49\pi}\text{ cm/s},\qquad \dfrac{dS}{dt} = \dfrac{2000}{7}\text{ cm}^2/\text{s}"),
+           figure=fig("ex7-7-textbook.svg",
+                      "Radius of the expanding spherical balloon.", "விரிவடையும் கோள வடிவப் பலூனின் ஆரம்.",
+                      "Fig. 7.4. Radius of the expanding spherical balloon.", "படம் 7.4. விரிவடையும் கோள வடிவப் பலூனின் ஆரம்.")),
 
         # Example 7.8
         ex(8,
@@ -205,7 +208,10 @@ def records():
                b("Always eliminate «r» using the geometric constraint «2r = h» before differentiating.",
                  "வகையிடுவதற்கு முன் «2r = h» என்ற தொடர்பைப் பயன்படுத்தி «r»-ஐ நீக்க வேண்டும்.")
            ],
-           b("The height is increasing at", "உயரம் அதிகரிக்கும் வீதம்", r"\dfrac{6}{5\pi}\text{ m/min}")),
+           b("The height is increasing at", "உயரம் அதிகரிக்கும் வீதம்", r"\dfrac{6}{5\pi}\text{ m/min}"),
+           figure=fig("ex7-9-textbook.svg",
+                      "Height and base radius of the cone, with h = 2r.", "கூம்பின் உயரம் மற்றும் அடிப்பகுதியின் ஆரம். இங்கு h = 2r.",
+                      "Fig. 7.5. Height and base radius of the cone, with h = 2r.", "படம் 7.5. கூம்பின் உயரம் மற்றும் அடிப்பகுதியின் ஆரம். இங்கு h = 2r.")),
 
         # Example 7.10
         ex(10,
@@ -247,7 +253,10 @@ def records():
                  "சரிபார்ப்பு: «(1, 2)» புள்ளி வளைவரையின் மீது உள்ளது.")
            ],
            b("Tangent and normal equations:", "தொடுகோடு மற்றும் செங்கோட்டுச் சமன்பாடுகள்:",
-             r"\text{Tangent: } 5x - y - 3 = 0,\qquad \text{Normal: } x + 5y - 11 = 0")),
+             r"\text{Tangent: } 5x - y - 3 = 0,\qquad \text{Normal: } x + 5y - 11 = 0"),
+           figure=fig("ex7-11-textbook.svg",
+                      "Tangent and normal at (1, 2).", "(1, 2)-இல் தொடுகோடும் செங்கோடும்.",
+                      "Fig. 7.8. Tangent and normal at (1, 2).", "படம் 7.8. (1, 2)-இல் தொடுகோடும் செங்கோடும்.")),
 
         # Example 7.12
         ex(12,
@@ -284,7 +293,10 @@ def records():
                  "«\\sin 3t = 0» எனில் தொடுகோடு செங்குத்தாகவும் செங்கோடு கிடைமட்டமாகவும் இருக்கும்.")
            ],
            b("Tangent and normal equations at parameter «t»:", "துணையலகு «t»-இல் தொடுகோடு மற்றும் செங்கோடு:",
-             r"\text{Tangent: } x\cos 2t + y\sin 3t = 2\cos 3t\cos 2t + 3\sin 2t\sin 3t,\qquad \text{Normal: } x\sin 3t - y\cos 2t = \sin 6t - \dfrac{3}{2}\sin 4t")),
+             r"\text{Tangent: } x\cos 2t + y\sin 3t = 2\cos 3t\cos 2t + 3\sin 2t\sin 3t,\qquad \text{Normal: } x\sin 3t - y\cos 2t = \sin 6t - \dfrac{3}{2}\sin 4t"),
+           figure=fig("ex7-13-textbook.svg",
+                      "The parametrized Lissajous curve.", "துணையலகு வடிவிலான லிசாஜூ வளைவரை.",
+                      "Fig. 7.9. The parametrized Lissajous curve.", "படம் 7.9. துணையலகு வடிவிலான லிசாஜூ வளைவரை.")),
 
         # Example 7.14
         ex(14,
@@ -464,8 +476,8 @@ def records():
 
         # Example 7.23
         ex(23,
-           [b("Prove that between any two distinct real zeros of the polynomial «a_n x^n + a_{n-1} x^{n-1} + \\dots + a_1 x + a_0» there is a zero of the polynomial «n a_n x^{n-1} + (n-1)a_{n-1} x^{n-2} + \\dots + a_1».",
-              "«a_n x^n + a_{n-1} x^{n-1} + \\dots + a_1 x + a_0» என்ற பல்லுறுப்புக்கோவையின் ஏதேனும் இரு வெவ்வேறு மெய் பூச்சியமாக்கிகளுக்கு இடையே «n a_n x^{n-1} + (n-1)a_{n-1} x^{n-2} + \\dots + a_1»-ன் ஒரு பூச்சியமாக்கி இருக்கும் என நிரூபிக்க.")],
+           [b("Use Rolle’s theorem to prove that between any two distinct real zeros of the polynomial «a_n x^n + a_{n-1} x^{n-1} + \\dots + a_1 x + a_0» there is a zero of the polynomial «n a_n x^{n-1} + (n-1)a_{n-1} x^{n-2} + \\dots + a_1».",
+              "«a_n x^n + a_{n-1} x^{n-1} + \\dots + a_1 x + a_0» என்ற பல்லுறுப்புக்கோவையின் ஏதேனும் இரு வெவ்வேறு மெய் பூச்சியமாக்கிகளுக்கு இடையே «n a_n x^{n-1} + (n-1)a_{n-1} x^{n-2} + \\dots + a_1»-ன் ஒரு பூச்சியமாக்கி இருக்கும் என ரோலின் தேற்றத்தைப் பயன்படுத்தி நிரூபிக்க.")],
            [
                b("Let «P(x) = a_n x^n + \\dots + a_0» and let «\\alpha < \\beta» be two distinct real zeros so «P(\\alpha) = P(\\beta) = 0».",
                  "«P(x)»-ன் இரு வெவ்வேறு மெய் பூச்சியமாக்கிகள் «\\alpha < \\beta» என்க; «P(\\alpha) = P(\\beta) = 0».",
@@ -710,19 +722,18 @@ def records():
 
         # Example 7.38
         ex(38,
-           [b("Evaluate: «\\lim_{x\\to 1^-}\\bigl(\\log(1 - x)\\cot(\\pi x)\\bigr)».",
-              "மதிப்பிடுக: «\\lim_{x\\to 1^-}\\bigl(\\log(1 - x)\\cot(\\pi x)\\bigr)».")],
-           [
-               b("As «x \\to 1^-», «\\log(1-x) \\to -\\infty» and «\\cot(\\pi x) \\to -\\infty». Rewrite as «\\dfrac{\\log(1-x)}{\\tan(\\pi x)}» («\\dfrac{\\infty}{\\infty}» form) and apply L'Hôpital's rule.",
-                 "«\\infty \\cdot \\infty» வடிவம்? இல்லை, «\\cot(\\pi x) = 1/\\tan(\\pi x)» என மாற்றி «\\dfrac{-\\infty}{0}»... சரிபார்க்க: «x \\to 1^-» எனில் «\\tan(\\pi x) \\to 0», ஆகவே «\\dfrac{\\log(1-x)}{\\tan(\\pi x)}» என்பது «\\dfrac{-\\infty}{0}»! தவறு தவிர்க்க: «\\lim_{x\\to 1^-}\\log(1-x) = -\\infty» மற்றும் «\\lim_{x\\to 1^-}\\cot(\\pi x) = -\\infty» என்பதால் பெருக்கற்பலன் «+\\infty» ஆகும்! (பாடநூல் «\\frac{\\log(1-x)}{\\tan(\\pi x)}» என எழுதியிருந்தால் சரிபார்க்கவும்).",
-                 r"\lim_{x\to 1^-}\log(1-x) = -\infty,\qquad \lim_{x\to 1^-}\cot(\pi x) = -\infty \implies \lim_{x\to 1^-}\bigl(\log(1-x)\cot(\pi x)\bigr) = +\infty")
-           ],
-           [
-               b("Careful: «\\lim_{x\\to 1^-} \\log(1-x)\\cot(\\pi x)» is of the form «(-\\infty)\\cdot(-\\infty) = +\\infty», NOT an indeterminate form! (If the intended problem were «\\frac{\\log(1-x)}{\\cot(\\pi x)}» or «\\log(1-x)\\tan(\\pi x)», it would be «\\frac{\\infty}{\\infty}» or «\\infty \\cdot 0» giving «0».) Both the exact mathematical evaluation «+\\infty» and the form check are documented here.",
-                 "கவனிக்க: «x \\to 1^-» எனில் «\\log(1-x) \\to -\\infty» மற்றும் «\\cot(\\pi x) \\to -\\infty» என்பதால் இது தேறப்பெறா வடிவம் அல்ல; இதன் மதிப்பு «+\\infty» ஆகும்.")
-           ],
-           b("The limit is «+\\infty» (product of two «-\\infty» factors; not indeterminate).",
-             "எல்லை மதிப்பு «+\\infty» (தேறப்பெறா வடிவம் அல்ல).")),
+           [b(r"Evaluate: «\lim_{x\to1^-}\left(\dfrac{\log(1-x)}{\cot(\pi x)}\right)».",
+              r"மதிப்பிடுக: «\lim_{x\to1^-}\left(\dfrac{\log(1-x)}{\cot(\pi x)}\right)».")],
+           [b(r"As «x» approaches 1 from below, both numerator and denominator tend to «-\infty». Apply L’Hôpital’s rule.",
+              r"«x» இடப்புறமிருந்து 1-ஐ நெருங்கும்போது தொகுதியும் பகுதியும் «-\infty»-ஐ நெருங்கும். லோபிதாலின் விதியைப் பயன்படுத்துக.",
+              r"L=\lim_{x\to1^-}\dfrac{-1/(1-x)}{-\pi\csc^2(\pi x)}",
+              r"L=\lim_{x\to1^-}\dfrac{\sin^2(\pi x)}{\pi(1-x)}"),
+            b(r"The new quotient has form «0/0». Differentiating again gives a finite limit.",
+              r"புதிய விகிதம் «0/0» வடிவில் உள்ளது. விதியை மீண்டும் பயன்படுத்துக.",
+              r"L=\lim_{x\to1^-}-2\sin(\pi x)\cos(\pi x)=0")],
+           [b(r"The cotangent is in the denominator. Its magnitude grows faster than that of the logarithm as «x\to1^-».",
+              r"«\cot(\pi x)» பகுதியிலுள்ளது. «x\to1^-» எனும்போது அதன் தனிமதிப்பு மடக்கையின் தனிமதிப்பை விட வேகமாக வளர்கிறது.")],
+           b("The limit is «0».", "எல்லை மதிப்பு «0».")),
 
         # Example 7.39
         ex(39,
@@ -937,7 +948,10 @@ def records():
                  "«f^{\\prime}(0)» இல்லாவிட்டாலும் «x = 0» சார்பகத்தில் உள்ளதால் இடஞ்சார்ந்த சிறுமம் கிடைக்கிறது.")
            ],
            b("Strictly decreasing on «(-\\infty, 0)», strictly increasing on «(0, \\infty)»; local minimum «0» at «x = 0».",
-             "«(-\\infty, 0)»-இல் திட்டமாக இறங்கும், «(0, \\infty)»-இல் திட்டமாக ஏறும்; இடஞ்சார்ந்த சிறுமம் «0» («x = 0»).")),
+             "«(-\\infty, 0)»-இல் திட்டமாக இறங்கும், «(0, \\infty)»-இல் திட்டமாக ஏறும்; இடஞ்சார்ந்த சிறுமம் «0» («x = 0»)."),
+           figure=fig("ex7-51-textbook.svg",
+                      "Cusp and minimum at the origin.", "ஆதிப்புள்ளியில் கூர்முனையும் சிறுமமும்.",
+                      "Fig. 7.21. Cusp and minimum at the origin.", "படம் 7.21. ஆதிப்புள்ளியில் கூர்முனையும் சிறுமமும்.")),
 
         # Example 7.52
         ex(52,
@@ -1031,7 +1045,10 @@ def records():
                  "«x = -1»-இல் இடஞ்சார்ந்த சிறுமம் «-\\dfrac{1}{2}» மற்றும் «x = 1»-இல் இடஞ்சார்ந்த பெருமம் «\\dfrac{1}{2}».")
            ],
            b("Increasing on «(-1, 1)», decreasing on «(-\\infty, -1)» and «(1, \\infty)»; local min «-\\dfrac{1}{2}» at «-1», local max «\\dfrac{1}{2}» at «1».",
-             "«(-1, 1)»-இல் ஏறும், «(-\\infty, -1), (1, \\infty)»-இல் இறங்கும்; சிறுமம் «-\\dfrac{1}{2}» («-1»), பெருமம் «\\dfrac{1}{2}» («1»).")),
+             "«(-1, 1)»-இல் ஏறும், «(-\\infty, -1), (1, \\infty)»-இல் இறங்கும்; சிறுமம் «-\\dfrac{1}{2}» («-1»), பெருமம் «\\dfrac{1}{2}» («1»)."),
+           figure=fig("ex7-56-textbook.svg",
+                      "Minimum and maximum at x = −1 and x = 1.", "x = −1 மற்றும் x = 1-இல் சிறுமமும் பெருமமும்.",
+                      "Fig. 7.22. Minimum and maximum at x = −1 and x = 1.", "படம் 7.22. x = −1 மற்றும் x = 1-இல் சிறுமமும் பெருமமும்.")),
 
         # Example 7.57
         ex(57,
@@ -1050,7 +1067,10 @@ def records():
                  "«x = 1» மற்றும் «x = 3» ஆகிய இரு புள்ளிகளிலும் «f^{\\prime\\prime}» குறி மாறுவதால் வளைவு மாற்றப் புள்ளிகள் «(1, 0)» மற்றும் «(3, -16)».")
            ],
            b("Concave up on «(-\\infty, 1)» and «(3, \\infty)»; concave down on «(1, 3)»; inflection points «(1, 0)» and «(3, -16)».",
-             "«(-\\infty, 1), (3, \\infty)»-இல் மேல்நோக்கிக் குழிவு; «(1, 3)»-இல் கீழ்நோக்கிக் குழிவு; வளைவு மாற்றப் புள்ளிகள் «(1, 0), (3, -16)».")),
+             "«(-\\infty, 1), (3, \\infty)»-இல் மேல்நோக்கிக் குழிவு; «(1, 3)»-இல் கீழ்நோக்கிக் குழிவு; வளைவு மாற்றப் புள்ளிகள் «(1, 0), (3, -16)»."),
+           figure=fig("ex7-57-textbook.svg",
+                      "The second derivative changes sign at 1 and 3.", "இரண்டாம் வகைக்கெழு 1 மற்றும் 3-இல் குறி மாறுகிறது.",
+                      "Fig. 7.24. The second derivative changes sign at 1 and 3.", "படம் 7.24. இரண்டாம் வகைக்கெழு 1 மற்றும் 3-இல் குறி மாறுகிறது.")),
 
         # Example 7.58
         ex(58,
@@ -1066,7 +1086,10 @@ def records():
                  "«x = n\\pi»-இல் குறி மாறுவதால் «(n\\pi, 3)» வளைவு மாற்றப் புள்ளிகளாகும்.")
            ],
            b("Concave down on «(2n\\pi, (2n+1)\\pi)», concave up on «((2n+1)\\pi, (2n+2)\\pi)» («n \\in \\mathbb{Z}»).",
-             "«(2n\\pi, (2n+1)\\pi)»-இல் கீழ்நோக்கிக் குழிவு; «((2n+1)\\pi, (2n+2)\\pi)»-இல் மேல்நோக்கிக் குழிவு.")),
+             "«(2n\\pi, (2n+1)\\pi)»-இல் கீழ்நோக்கிக் குழிவு; «((2n+1)\\pi, (2n+2)\\pi)»-இல் மேல்நோக்கிக் குழிவு."),
+           figure=fig("ex7-58-textbook.svg",
+                      "The graph of y = 3 + sin x.", "y = 3 + sin x என்ற வளைவரை.",
+                      "Fig. 7.25. The graph of y = 3 + sin x.", "படம் 7.25. y = 3 + sin x என்ற வளைவரை.")),
 
         # Example 7.59
         ex(59,
@@ -1100,7 +1123,10 @@ def records():
                  "«f^{\\prime\\prime}(0) = 0» என்பதால் «0»-ன் இருபுறமும் «f^{\\prime}(x)» குறி மாற்றத்தைச் சோதிக்க வேண்டும்.")
            ],
            b("Local maximum «0» at «x = 0»; local minimum «-2» at «x = \\pm 1».",
-             "«x = 0»-இல் இடஞ்சார்ந்த பெருமம் «0»; «x = \\pm 1»-இல் இடஞ்சார்ந்த சிறுமம் «-2».")),
+             "«x = 0»-இல் இடஞ்சார்ந்த பெருமம் «0»; «x = \\pm 1»-இல் இடஞ்சார்ந்த சிறுமம் «-2»."),
+           figure=fig("ex7-60-textbook.svg",
+                      "Local minima at −1 and 1 and a local maximum at 0.", "−1 மற்றும் 1-இல் இடஞ்சார் சிறுமம், 0-இல் இடஞ்சார் பெருமம்.",
+                      "Fig. 7.26. Local minima at −1 and 1 and a local maximum at 0.", "படம் 7.26. −1 மற்றும் 1-இல் இடஞ்சார் சிறுமம், 0-இல் இடஞ்சார் பெருமம்.")),
 
         # Example 7.61
         ex(61,
@@ -1177,8 +1203,8 @@ def records():
            [b("A steel plant is capable of producing «x» tonnes per day of a low-grade steel and «y» tonnes per day of a high-grade steel, where «y = \\dfrac{40 - 5x}{10 - x}». If the fixed market price of low-grade steel is half that of high-grade steel, then what should be optimal productions in low-grade steel and high-grade steel in order to have maximum receipts?",
               "ஒரு எஃகு ஆலை நாளொன்றுக்கு «x» டன் தாழ் தர எஃகையும் «y = \\dfrac{40 - 5x}{10 - x}» டன் உயர் தர எஃகையும் உற்பத்தி செய்கிறது. தாழ் தர எஃகின் சந்தை விலை உயர் தர எஃகின் விலையில் பாதி எனில், அதிகபட்ச வருவாய் பெற உற்பத்தி செய்ய வேண்டிய அளவுகள் யாவை?")],
            [
-               b("Let prices be «p» and «2p» («p > 0»), and note the feasible domain «x \\ge 0, y \\ge 0 \\implies x \\in [0, 8]». Express total receipt «R(x) = px + 2py».",
-                 "விலைகள் «p, 2p» மற்றும் «x \\in [0, 8]» என்க. மொத்த வருவாய் «R(x) = px + 2py».",
+               b(r"Let the two prices be «p» and «2p», with «p>0». Nonnegative production requires «0\le x\le8» or «x>10». Start with the bounded interval.",
+                 r"ஒரு டன்னுக்கான விலைகள் «p,2p» என்க; «p>0». உற்பத்தி அளவுகள் குறையற்றவை எனில் «0\le x\le8» அல்லது «x>10». முதலில் வரம்புள்ள இடைவெளியைக் கருதுக.",
                  r"R(x) = p\left(x + \dfrac{80 - 10x}{10 - x}\right) = p\left(\dfrac{80 - x^2}{10 - x}\right)"),
                b("Differentiate «R(x)» and solve «R^{\\prime}(x) = 0» on «[0, 8]».",
                  "«R(x)»-ஐ வகையிட்டு «[0, 8]»-இல் «R^{\\prime}(x) = 0» காண்க.",
@@ -1188,11 +1214,12 @@ def records():
                  r"y = \dfrac{40 - 5(10 - 2\sqrt{5})}{10 - (10 - 2\sqrt{5})} = \dfrac{10\sqrt{5} - 10}{2\sqrt{5}} = 5 - \sqrt{5}")
            ],
            [
-               b("The other root «10 + 2\\sqrt{5} \\approx 14.47» is outside the feasible production range «[0, 8]» (where «y \\ge 0» requires «x \\le 8»).",
-                 "«10 + 2\\sqrt{5}» என்பது «[0, 8]» இடைவெளிக்கு வெளியே உள்ளதால் «x = 10 - 2\\sqrt{5}» மட்டுமே ஏற்புடையது.")
+               b(r"On «x>10», rewrite «y=5+10/(x-10)». As «x\to10^+», «y» and hence receipts grow without bound. The printed question gives no capacity restriction excluding this interval.",
+                 r"«x>10» எனில் «y=5+10/(x-10)». «x\to10^+» எனும்போது «y»-க்கும் வருவாய்க்கும் மேல் வரம்பில்லை. இந்த இடைவெளியை விலக்கும் உற்பத்தி வரம்பு வினாவில் தரப்படவில்லை.")
            ],
-           b("Optimal daily productions:", "உகந்த தினசரி உற்பத்தி அளவுகள்:",
-             r"x = 10 - 2\sqrt{5}\text{ tonnes (low-grade)},\qquad y = 5 - \sqrt{5}\text{ tonnes (high-grade)}")),
+           b(r"As stated there is no global maximum. On the textbook’s bounded production branch «0\le x\le8», the maximizing daily quantities in tonnes are",
+             r"கொடுக்கப்பட்ட நிபந்தனைகளில் மீப்பெரு வருவாய் இல்லை. «0\le x\le8» என்ற வரம்பில் மட்டும் அதிக வருவாய் தரும் தினசரி உற்பத்தி அளவுகள் (டன்னில்)",
+             r"x=10-2\sqrt5,\qquad y=5-\sqrt5")),
 
         # Example 7.65
         ex(65,
@@ -1226,7 +1253,10 @@ def records():
                  "ஆய அச்சுகள் «x = 0» மற்றும் «y = 0» ஆகியவை «xy = 1»-ன் தொலைத்தொடுகோடுகளாகும்.")
            ],
            b("Vertical asymptote «x = 0» and horizontal asymptote «y = 0».",
-             "செங்குத்துத் தொலைத்தொடுகோடு «x = 0» மற்றும் கிடைமட்டத் தொலைத்தொடுகோடு «y = 0».")),
+             "செங்குத்துத் தொலைத்தொடுகோடு «x = 0» மற்றும் கிடைமட்டத் தொலைத்தொடுகோடு «y = 0»."),
+           figure=fig("ex7-66-textbook.svg",
+                      "Both coordinate axes are asymptotes of the reciprocal curve.", "தலைகீழிச் சார்பின் அணுகுகோடுகள் இரு ஆய அச்சுகளாகும்.",
+                      "Fig. 7.32. Both coordinate axes are asymptotes of the reciprocal curve.", "படம் 7.32. தலைகீழிச் சார்பின் அணுகுகோடுகள் இரு ஆய அச்சுகளாகும்.")),
 
         # Example 7.67
         ex(67,
@@ -1243,7 +1273,10 @@ def records():
                b("Whenever numerator degree exceeds denominator degree by 1, the quotient of polynomial division gives the slant asymptote.",
                  "தொகுதியின் படி பகுதியின் படியைவிட 1 அதிகமாக இருக்கும்போது ஈவு சாய்வுத் தொலைத்தொடுகோட்டைத் தரும்.")
            ],
-           b("The slant asymptote is", "சாய்வுத் தொலைத்தொடுகோடு", r"y = x - 11")),
+           b("The slant asymptote is", "சாய்வுத் தொலைத்தொடுகோடு", r"y = x - 11"),
+           figure=fig("ex7-67-textbook.svg",
+                      "Vertical and oblique asymptotes of the rational function.", "விகிதமுறு சார்பின் செங்குத்து மற்றும் சாய்வு அணுகுகோடுகள்.",
+                      "Fig. 7.33. Vertical and oblique asymptotes of the rational function.", "படம் 7.33. விகிதமுறு சார்பின் செங்குத்து மற்றும் சாய்வு அணுகுகோடுகள்.")),
 
         # Example 7.68
         ex(68,
@@ -1262,7 +1295,10 @@ def records():
                  "«f(x)» இரட்டைச் சார்பு என்பதால் «x = \\pm 4» செங்குத்துத் தொலைத்தொடுகோடுகளும் «y = 2» கிடைமட்டத் தொலைத்தொடுகோடும் ஆகும்.")
            ],
            b("Vertical asymptotes «x = -4, x = 4»; horizontal asymptote «y = 2».",
-             "செங்குத்துத் தொலைத்தொடுகோடுகள் «x = -4, x = 4»; கிடைமட்டத் தொலைத்தொடுகோடு «y = 2».")),
+             "செங்குத்துத் தொலைத்தொடுகோடுகள் «x = -4, x = 4»; கிடைமட்டத் தொலைத்தொடுகோடு «y = 2»."),
+           figure=fig("ex7-68-textbook.svg",
+                      "Branches and asymptotes x = ±4 and y = 2.", "வளைவரைக் கிளைகளும் x = ±4, y = 2 என்ற அணுகுகோடுகளும்.",
+                      "Fig. 7.34. Branches and asymptotes x = ±4 and y = 2.", "படம் 7.34. வளைவரைக் கிளைகளும் x = ±4, y = 2 என்ற அணுகுகோடுகளும்.")),
 
         # Example 7.69
         ex(69,

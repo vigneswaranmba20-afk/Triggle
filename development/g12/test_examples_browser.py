@@ -16,7 +16,7 @@ def run(build: Path):
     threading.Thread(target=server.serve_forever, daemon=True).start()
     url = f'http://127.0.0.1:{server.server_port}/'
     questions = json.loads((build / 'questions.json').read_text(encoding='utf-8'))
-    examples = [q for q in questions if q.get('kind') == 'textbook-example']
+    examples = [q for q in questions if q.get('kind') == 'textbook-example' and q['chapter'] in (1, 2, 3, 4)]
     assert len(examples) == 136, len(examples)
 
     errors, missing = [], []

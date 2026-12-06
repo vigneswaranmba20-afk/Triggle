@@ -66,13 +66,22 @@ def verify_math():
     assert simplify(integrate(x / ((x + 1)*(x + 2)), (x, 1, 2)) - log(R(32, 27))) == 0
     assert simplify(integrate(cos(x) / ((1 + sin(x))*(2 + sin(x))), (x, 0, pi/2)) - log(R(4, 3))) == 0
     assert simplify(integrate(1 / (4 + 5*sin(x)), (x, 0, pi/2)) - log(2)/3) == 0
-    assert simplify(integrate(sin(2*x) / (1 - R(1, 2)*sin(2*x)**2), (x, 0, pi/4)) - pi/4) == 0 or abs(float(sp.Integral(sin(2*x)/(sin(x)**4+cos(x)**4), (x, 0, pi/4)).evalf()) - float(pi/4)) < 1e-10
+    # 9.17: d[-atan(cos(2x))]/dx is the printed integrand.
+    primitive = -atan(cos(2*x))
+    numerator = diff(primitive, x) * (sin(x)**4 + cos(x)**4) - sin(2*x)
+    assert sp.trigsimp(numerator, method="fu") == 0
+    assert primitive.subs(x, pi/4) - primitive.subs(x, 0) == pi/4
     assert simplify(integrate(1 / (1 + cos(x)), (x, 0, pi/2)) - 1) == 0
     assert integrate(x * cos(x), (x, -pi/2, pi/2)) == 0
     assert 2 * integrate(exp(-x), (x, 0, log(2))) == 1
-    assert abs(float(sp.Integral(log(1 + tan(x)), (x, 0, pi/4)).evalf()) - float(pi*log(2)/8)) < 1e-10
+    # 9.27: the two positive factors under reflection multiply to 2.
+    u = sp.Symbol("u", positive=True)
+    assert simplify((1+u) * (1+(1-u)/(1+u))) == 2
+    assert (pi/4) * log(2) / 2 == pi*log(2)/8
     assert simplify(integrate(atan(x) + atan(1 - x), (x, 0, 1)) - (pi/2 - log(2))) == 0
-    assert abs(float(sp.Integral(sqrt(x) / (sqrt(5 - x) + sqrt(x)), (x, 2, 3)).evalf()) - 0.5) < 1e-10
+    ratio = sqrt(x) / (sqrt(5-x)+sqrt(x))
+    assert simplify(ratio + ratio.subs(x, 5-x)) == 1
+    assert integrate(1, (x, 2, 3))/2 == R(1, 2)
     assert simplify(integrate(exp(-2*x) * (1 + x - 2*x**3), (x, 0, 1)) - R(7, 2)*exp(-2)) == 0
     assert simplify(integrate(sin(x)**2 + cos(x)**4, (x, 0, pi/2)) - 7*pi/16) == 0
     assert simplify(integrate(3*cos(x)**4 - 7*sin(x)**5, (x, 0, pi/2)) - (9*pi/16 - R(56, 15))) == 0
@@ -140,7 +149,7 @@ def verify_math():
             # 12.16: (p xor q) and (p xor not q) is always False
             assert ((p_val ^ q_val) and (p_val ^ (not q_val))) is False
             # 12.17: p -> q == (not p) or q
-            assert ((not p_val) or q_val) == ((not p_val) or q_val)
+            assert bool(sp.Implies(p_val, q_val)) == ((not p_val) or q_val)
             # 12.18: p <-> q == (p -> q) and (q -> p)
             assert (p_val == q_val) == (((not p_val) or q_val) and ((not q_val) or p_val))
             # 12.19: p <-> q == (p and q) or (not p and not q)

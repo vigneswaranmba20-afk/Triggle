@@ -110,20 +110,18 @@ def records():
            [b("Find the condition that the roots of cubic equation «x^3 + ax^2 + bx + c = 0» are in the ratio «p : q : r».",
               "«x^3 + ax^2 + bx + c = 0» என்ற முப்படிச் சமன்பாட்டின் மூலங்கள் «p : q : r» என்ற விகிதத்தில் அமைய நிபந்தனை காண்க.")],
            [
-               b("Let the roots be «p\\lambda, q\\lambda, r\\lambda» («p+q+r \\neq 0, pqr \\neq 0»).",
-                 "மூலங்களை «p\\lambda, q\\lambda, r\\lambda» என்க."),
-               b("Write Vieta's sum and product of roots.",
-                 "வியட்டாவின் சூத்திரங்களைப் பயன்படுத்துக.",
-                 r"\lambda(p+q+r) = -a \implies \lambda = -\frac{a}{p+q+r}; \qquad pqr\lambda^3 = -c \implies \lambda^3 = -\frac{c}{pqr}"),
-               b("Eliminate «\\lambda» by cubing the first relation.",
-                 "முதல் சமன்பாட்டைக் கனப்படுத்தி «\\lambda»-ஐ நீக்குக.",
-                 r"\left(-\frac{a}{p+q+r}\right)^3 = -\frac{c}{pqr} \implies pqra^3 = c(p+q+r)^3")
+               b(r"Write the roots as «kp,kq,kr». Multiplying the three linear factors and comparing coefficients gives all three conditions.",
+                 r"மூலங்களை «kp,kq,kr» என எழுதுக. மூன்று நேரியல் காரணிகளையும் பெருக்கிக் கெழுக்களை ஒப்பிடுக.",
+                 r"\begin{aligned}a&=-k(p+q+r),\\b&=k^2(pq+qr+rp),\\c&=-k^3pqr.\end{aligned}"),
+               b(r"Cube the first equality and use the last one. This gives the relation in the textbook without dividing by «p+q+r» or «pqr».",
+                 r"முதல் சமன்பாட்டை முப்படியாக்கிக் கடைசிச் சமன்பாட்டைப் பயன்படுத்துக. «p+q+r» அல்லது «pqr» ஆல் வகுக்கத் தேவையில்லை.",
+                 r"pqr\,a^3=c(p+q+r)^3")
            ],
-           [
-               b("Check: if «p=q=r=1», the condition gives «a^3 = 27c», which matches a triple root «(x+a/3)^3 = 0».",
-                 "சரிபார்ப்பு: «p=q=r=1» எனில் «a^3 = 27c» கிடைக்கிறது.")
-           ],
-           b("The required condition is", "தேவையான நிபந்தனை", r"pqra^3 = c(p+q+r)^3")),
+           [b(r"The last relation alone does not test «b». For a nonzero sum «s=p+q+r», substitute «k=-a/s» in the equation for «b» as well. If «s=0», retain the three coefficient equations directly.",
+              r"இறுதித் தொடர்பு «b»-ஐச் சரிபார்க்கவில்லை. «s=p+q+r\ne0» எனில் «k=-a/s» என்பதை «b»-க்கான சமன்பாட்டிலும் பிரதியிடுக. «s=0» எனில் மூன்று கெழுச் சமன்பாடுகளையும் நேரடியாகப் பயன்படுத்துக.")],
+           b(r"The ratio holds exactly when the three coefficient equations admit a common nonzero scale «k». In particular,",
+             r"மூன்று கெழுச் சமன்பாடுகளுக்கும் ஒரே பூச்சியமற்ற அளவுக்காரணி «k» இருந்தால் மட்டுமே குறிப்பிட்ட விகிதம் அமையும். குறிப்பாக,",
+             r"pqr\,a^3=c(p+q+r)^3")),
 
         # Example 3.6
         ex(6,

@@ -3,13 +3,13 @@ from content import block as b, pair as p
 
 INV = {
     1: (3, 3), 2: (5, 5), 3: (5, 5), 4: (9, 9), 5: (9, 9),
-    6: (9, 9), 7: (10, 10), 8: (10, 10), 9: (11, 11), 10: (11, 11),
-    11: (13, 13), 12: (13, 13), 13: (19, 19), 14: (19, 19), 15: (20, 20),
-    16: (21, 22), 17: (22, 23), 18: (22, 23), 19: (25, 26), 20: (26, 27),
-    21: (26, 27), 22: (31, 33), 23: (31, 33), 24: (32, 34), 25: (34, 36),
-    26: (34, 36), 27: (36, 38), 28: (36, 39), 29: (38, 41), 30: (39, 42),
-    31: (40, 43), 32: (40, 43), 33: (41, 44), 34: (41, 45), 35: (44, 48),
-    36: (44, 48), 37: (45, 49), 38: (45, 49), 39: (46, 50), 40: (47, 51),
+    6: (9, 10), 7: (10, 10), 8: (10, 10), 9: (11, 11), 10: (11, 11),
+    11: (13, 13), 12: (13, 13), 13: (19, 20), 14: (19, 20), 15: (20, 21),
+    16: (21, 22), 17: (22, 23), 18: (22, 24), 19: (25, 27), 20: (26, 28),
+    21: (26, 29), 22: (31, 34), 23: (31, 34), 24: (32, 35), 25: (34, 37),
+    26: (34, 38), 27: (36, 40), 28: (36, 40), 29: (38, 42), 30: (39, 43),
+    31: (40, 44), 32: (40, 45), 33: (41, 46), 34: (41, 46), 35: (44, 49),
+    36: (44, 49), 37: (45, 50), 38: (45, 50), 39: (46, 51), 40: (47, 52),
 }
 
 
@@ -43,9 +43,13 @@ def records():
                b("Find the cofactor matrix and take its transpose to obtain «\\operatorname{adj} A».",
                  "இணைக்காரணி அணியின் நிரை நிரல் மாற்று அணி «\\operatorname{adj} A»-ஐக் காண்க.",
                  r"\operatorname{adj} A = \begin{bmatrix} (21-16) & -(-18+8) & (24-14) \\ -(-18+8) & (24-4) & -(-32+12) \\ (24-14) & -(-32+12) & (56-36) \end{bmatrix}^T = \begin{bmatrix} 5 & 10 & 10 \\ 10 & 20 & 20 \\ 10 & 20 & 20 \end{bmatrix}"),
-               b("Multiply «A(\\operatorname{adj} A)» and «(\\operatorname{adj} A)A» and compare with «|A|I_3 = 0\\cdot I_3 = O_3».",
-                 "«A(\\operatorname{adj} A)» மற்றும் «(\\operatorname{adj} A)A» ஆகியவற்றைப் பெருக்கி «|A|I_3 = O_3» உடன் ஒப்பிடுக.",
-                 r"\begin{aligned} A(\operatorname{adj} A) &= \begin{bmatrix} 8 & -6 & 2 \\ -6 & 7 & -4 \\ 2 & -4 & 3 \end{bmatrix}\begin{bmatrix} 5 & 10 & 10 \\ 10 & 20 & 20 \\ 10 & 20 & 20 \end{bmatrix} = \begin{bmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{bmatrix} = 0I_3 = |A|I_3 \\ (\operatorname{adj} A)A &= \begin{bmatrix} 5 & 10 & 10 \\ 10 & 20 & 20 \\ 10 & 20 & 20 \end{bmatrix}\begin{bmatrix} 8 & -6 & 2 \\ -6 & 7 & -4 \\ 2 & -4 & 3 \end{bmatrix} = \begin{bmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ 0 & 0 & 0 \end{bmatrix} = 0I_3 = |A|I_3 \end{aligned}")
+               b("The columns of the adjoint are «5v,10v,10v», where «v=(1,2,2)^T». Multiply «A» by this one vector.",
+                 "«v=(1,2,2)^T» எனில் சேர்ப்பு அணியின் நிரல்கள் «5v,10v,10v». எனவே «Av»-ஐ மட்டும் கணக்கிடலாம்.",
+                 r"Av=\begin{bmatrix}8-12+4\\-6+14-8\\2-8+6\end{bmatrix}=\begin{bmatrix}0\\0\\0\end{bmatrix}"),
+               b("Every column of the product is zero. Both matrices are symmetric, so transposing gives the reverse product.",
+                 "பெருக்கல் அணியின் எல்லா நிரல்களும் பூச்சியம். இரண்டு அணிகளும் சமச்சீர் அணிகள் என்பதால் நிரைநிரல் மாற்றினால் எதிர்வரிசைப் பெருக்கல் கிடைக்கும்.",
+                 r"A(\operatorname{adj} A)=O_3,",
+                 r"(\operatorname{adj} A)A=(A\operatorname{adj} A)^T=O_3=|A|I_3")
            ],
            [
                b("Because «|A| = 0», «A» is a singular matrix, so «A(\\operatorname{adj} A) = (\\operatorname{adj} A)A = O_3». Even when «A» is singular, the fundamental identity «A(\\operatorname{adj} A) = (\\operatorname{adj} A)A = |A|I_n» always holds.",

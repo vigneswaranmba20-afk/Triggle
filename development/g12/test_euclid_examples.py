@@ -1,0 +1,56 @@
+"""Check the assembled reader against independently transcribed textbook regressions."""
+import argparse
+import json
+from pathlib import Path
+import xml.etree.ElementTree as ET
+
+import sympy as sp
+
+
+def verify(bundle):
+    here = Path(__file__).resolve().parents[2]
+    source = json.loads((here / 'site/data/textbook-fidelity/g12-euclid-examples.json').read_text())
+    items = {row['id']: row for row in json.loads((bundle / 'questions.json').read_text())}
+    for record in source['records']:
+        item = items[record['id']]
+        assert item['pages'] == record['printedPage'], item['id']
+        for lang in ('en', 'ta'):
+            assert item['prompt'][0][lang] == record['sourceText'][lang], (item['id'], lang)
+
+    def example(key):
+        return items[f'g12-ch{key.split(".")[0]}-example-{key}']
+
+    x, t = sp.symbols('x t', real=True)
+    assert sp.calculus.util.function_range((2 + sp.sin(x)) / 3, x, sp.S.Reals) == sp.Interval(sp.Rational(1, 3), 1)
+    assert r'\mathbb{R}' in example('4.7')['answer']['en']
+    assert sp.limit(sp.log(1 - x) / sp.cot(sp.pi * x), x, 1, dir='-') == 0
+    assert all('«0»' in example('7.38')['answer'][lang] for lang in ('en', 'ta'))
+    X, Y = sp.cos(t), sp.sin(t)
+    f = X**2 - 2*Y**2 + 2*X*Y
+    assert sp.simplify(f.diff(t) - ((2*X+2*Y)*X.diff(t) + (2*X-4*Y)*Y.diff(t))) == 0
+    # x = sin(t), so the integrand becomes t sec(t)^2 on [0, pi/4].
+    primitive = t * sp.tan(t) + sp.log(sp.cos(t))
+    assert sp.trigsimp(primitive.diff(t) - t / sp.cos(t)**2) == 0
+    assert sp.simplify(primitive.subs(t, sp.pi/4) - primitive.subs(t, 0) - (sp.pi/4-sp.log(2)/2)) == 0
+    assert example('9.12')['answer']['math'] == [r'\dfrac{\pi}{4}-\dfrac{1}{2}\log 2']
+    assert sp.integrate(sp.Abs(sp.cos(t)), (t, 0, sp.pi)) == 2
+    graph = ET.parse(bundle / example('9.53')['figure']['src'])
+    points = graph.find('{http://www.w3.org/2000/svg}polyline').get('points').split()
+    ordinates = [float(pair.split(',')[1]) for pair in points]
+    assert max(ordinates) == 100 and ordinates[0] == ordinates[-1] == 45
+    assert ordinates == sorted(ordinates[:11]) + sorted(ordinates[11:], reverse=True)
+    # Each coefficient of the square counts ordered face pairs with that score.
+    weights = sp.Poly((x+2*x**2+3*x**3)**2, x)
+    counts = [weights.nth(k) for k in range(2, 7)]
+    assert counts == [1, 4, 10, 12, 9]
+    assert sum(counts[1:4]) == 26 and sum(counts[2:]) == 31
+    de = example('12.11')
+    assert 'x=3' in de['prompt'][0]['ta'] and 'x=3' not in de['prompt'][0]['en']
+    assert '(5)' in de['answer']['ta'] and '(5)' not in de['answer']['en']
+    print('PASS five bilingual page-image transcriptions, symbolic identities, probability counts, cosine geometry and source-language variant.')
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('bundle', type=Path)
+    verify(parser.parse_args().bundle)

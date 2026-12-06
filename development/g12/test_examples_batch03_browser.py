@@ -4,54 +4,13 @@ from http.server import ThreadingHTTPServer
 import json
 import os
 from pathlib import Path
-import shutil
-import subprocess
 import sys
 import threading
 
 from playwright.sync_api import expect, sync_playwright
 from test_browser import Silent
 
-HERE = Path(__file__).resolve().parent
-REPO = HERE.parents[1]
-
-
-def build_isolated_preview(out: Path):
-    """Build an isolated Grade 12 preview in `out` combining main's base with Ch 9–12 examples and Batch 01's #examples-{ch} UI."""
-    if out.exists():
-        shutil.rmtree(out)
-    out.mkdir(parents=True, exist_ok=True)
-    subprocess.run([sys.executable, str(HERE / "build.py"), str(out)], check=True)
-
-    # Overlay Batch 01's #examples-{ch} reader.js & infinity.js interface in the isolated build only
-    for rel, target in (
-        ("development/g12/web/reader.js", "reader.js"),
-        ("development/g12/infinity/infinity.js", "infinity.js"),
-        ("development/g12/infinity/infinity.css", "infinity.css"),
-    ):
-        blob = subprocess.check_output(["git", "show", f"origin/feat/eureka-xii-batch-01:{rel}"], cwd=REPO)
-        (out / target).write_bytes(blob)
-
-    # Append Ch 9–12 examples and difficulty to questions.json in the isolated build
-    from edition2025 import ch9_examples, ch10_examples, ch11_examples, ch12_examples
-    ex_rows = (
-        ch9_examples.records()
-        + ch10_examples.records()
-        + ch11_examples.records()
-        + ch12_examples.records()
-    )
-    diff_data = json.loads((HERE / "edition2025/examples_batch03_difficulty.json").read_text(encoding="utf-8"))["levels"]
-    for r in ex_rows:
-        r["difficulty"] = diff_data[r["id"]]
-
-    q_path = out / "questions.json"
-    existing = json.loads(q_path.read_text(encoding="utf-8"))
-    existing.extend(ex_rows)
-    q_path.write_text(json.dumps(existing, ensure_ascii=False), encoding="utf-8")
-
-
 def run(build: Path):
-    build_isolated_preview(build)
     server = ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Silent, directory=str(build)))
     threading.Thread(target=server.serve_forever, daemon=True).start()
     url = f"http://127.0.0.1:{server.server_port}/"

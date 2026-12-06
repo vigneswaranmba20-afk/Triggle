@@ -1,0 +1,97 @@
+{
+  "grade": 12,
+  "edition": "2025 revised",
+  "note": "Checked against the printed page images. Inline delimiters and KaTeX express the printed mathematics. The separate solution identifies the theorem referenced by Example 8.18.",
+  "sources": {
+    "1": {
+      "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+      "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+    },
+    "2": {
+      "en": "1EpNZmRikhWY6zsYRMnAtC4N_K6S3iB34",
+      "ta": "1XdaQTr6BsERWUJNQr-yUsxr7bKnfMxtw"
+    }
+  },
+  "records": [
+    {
+      "id": "g12-ch4-example-4.7",
+      "volume": 1,
+      "pdfPage": {
+        "en": 150,
+        "ta": 164
+      },
+      "printedPage": {
+        "en": 142,
+        "ta": 156
+      },
+      "sourceText": {
+        "en": "Find the domain of «\\cos^{-1}\\left(\\dfrac{2+\\sin x}{3}\\right)».",
+        "ta": "«\\cos^{-1}\\left(\\dfrac{2+\\sin x}{3}\\right)»-ன் சார்பகம் காண்க."
+      }
+    },
+    {
+      "id": "g12-ch7-example-7.38",
+      "volume": 2,
+      "pdfPage": {
+        "en": 32,
+        "ta": 33
+      },
+      "printedPage": {
+        "en": 28,
+        "ta": 29
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\lim_{x\\to1^-}\\left(\\dfrac{\\log(1-x)}{\\cot(\\pi x)}\\right)».",
+        "ta": "மதிப்பிடுக: «\\lim_{x\\to1^-}\\left(\\dfrac{\\log(1-x)}{\\cot(\\pi x)}\\right)»."
+      }
+    },
+    {
+      "id": "g12-ch8-example-8.18",
+      "volume": 2,
+      "pdfPage": {
+        "en": 86,
+        "ta": 90
+      },
+      "printedPage": {
+        "en": 82,
+        "ta": 86
+      },
+      "sourceText": {
+        "en": "Verify the above theorem for «F(x,y)=x^2-2y^2+2xy» and «x(t)=\\cos t,y(t)=\\sin t,t\\in[0,2\\pi]».",
+        "ta": "«F(x,y)=x^2-2y^2+2xy» மற்றும் «x(t)=\\cos t,y(t)=\\sin t,t\\in[0,2\\pi]» என்ற சார்பிற்கு மேற்கண்ட தேற்றத்தைச் சரிபார்க்கவும்."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.12",
+      "volume": 2,
+      "pdfPage": {
+        "en": 105,
+        "ta": 110
+      },
+      "printedPage": {
+        "en": 101,
+        "ta": 106
+      },
+      "sourceText": {
+        "en": "Evaluate: «\\int_0^{\\frac{1}{\\sqrt{2}}}\\dfrac{\\sin^{-1}x}{(1-x^2)^{3/2}}\\,dx».",
+        "ta": "மதிப்பிடுக: «\\int_0^{\\frac{1}{\\sqrt{2}}}\\dfrac{\\sin^{-1}x}{(1-x^2)^{3/2}}\\,dx»."
+      }
+    },
+    {
+      "id": "g12-ch9-example-9.53",
+      "volume": 2,
+      "pdfPage": {
+        "en": 132,
+        "ta": 137
+      },
+      "printedPage": {
+        "en": 128,
+        "ta": 133
+      },
+      "sourceText": {
+        "en": "Find the area of the region bounded by «x»-axis, the curve «y=|\\cos x|», the lines «x=0» and «x=\\pi».",
+        "ta": "«y=|\\cos x|» என்ற வளைவரை «x»-அச்சு, கோடுகள் «x=0» மற்றும் «x=\\pi» ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க."
+      }
+    }
+  ]
+}

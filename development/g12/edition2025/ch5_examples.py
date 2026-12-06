@@ -161,7 +161,10 @@ def records():
                b("The perpendicular from the centre bisects the chord of length 6 into two segments of length 3, giving the «3\\text{-}4\\text{-}5» Pythagorean triple.",
                  "மையத்திலிருந்து நாணிற்கு வரையப்படும் செங்குத்துக்கோடும் நாணை 3 அலகுகளாக இருசமக்கூறிடும்.")
            ],
-           b("The general equation is", "பொதுச் சமன்பாடு", r"x^2 + y^2 - 4x - 2y - 20 = 0")),
+           b("The general equation is", "பொதுச் சமன்பாடு", r"x^2 + y^2 - 4x - 2y - 20 = 0"),
+           figure=fig("ex5-7-textbook.svg",
+                      "The radius, half-chord and perpendicular form a 3–4–5 triangle.", "ஆரம், அரைநாண், மையத்திலிருந்து வரையும் செங்குத்து ஆகியவை 3–4–5 முக்கோணத்தை உருவாக்குகின்றன.",
+                      "Fig. 5.11. The radius, half-chord and perpendicular form a 3–4–5 triangle.", "படம் 5.11. ஆரம், அரைநாண், மையத்திலிருந்து வரையும் செங்குத்து ஆகியவை 3–4–5 முக்கோணத்தை உருவாக்குகின்றன.")),
 
         # Example 5.8
         ex(8,
@@ -258,8 +261,8 @@ def records():
 
         # Example 5.13
         ex(13,
-           [b("A road bridge over an irrigation canal has two semi-circular vents each with a span of «20\\text{ m}» and supporting pillars of width «2\\text{ m}». Write the equations that represent the semi-circular vents.",
-              "ஒரு பாசனக் கால்வாயின் மீதுள்ள சாலைப் பாலத்தில் தலா «20\\text{ மீ}» அகலமுள்ள இரு அரைவட்டப் போக்குகளும் «2\\text{ மீ}» அகலமுள்ள தாங்கு தூண்களும் உள்ளன. அரைவட்டப் போக்குகளைக் குறிக்கும் சமன்பாடுகளை எழுதுக.")],
+           [b("A road bridge over an irrigation canal has two semi-circular vents each with a span of «20\\text{ m}» and supporting pillars of width «2\\text{ m}». Write the equations that represent the semi-circular vents. Use Fig. 5.16.",
+              "ஒரு பாசனக் கால்வாயின் மீதுள்ள சாலைப் பாலத்தில் தலா «20\\text{ மீ}» அகலமுள்ள இரு அரைவட்டப் போக்குகளும் «2\\text{ மீ}» அகலமுள்ள தாங்கு தூண்களும் உள்ளன. அரைவட்டப் போக்குகளைக் குறிக்கும் சமன்பாடுகளை எழுதுக. படம் 5.16-ஐப் பயன்படுத்துக.")],
            [
                b("Place the origin at the outer left edge of the first pillar along the water level («x»-axis). Each vent has radius «r = 10\\text{ m}».",
                  "முதல் தூணின் இடது வெளி விளிம்பை ஆதிப்புள்ளியாகவும் நீர்மட்டத்தை «x»-அச்சாகவும் கொள்க. ஒவ்வொரு போக்கின் ஆரமும் «r = 10\\text{ மீ}».",
@@ -331,7 +334,10 @@ def records():
                b("Since the focus lies to the left of the directrix, the parabola opens in the negative «x»-direction.",
                  "குவியம் இயக்குவரைக்கு இடப்புறம் உள்ளதால் பரவளையம் எதிர்க்குறி «x»-திசையில் திறந்திருக்கும்.")
            ],
-           b("The equation of the parabola is", "பரவளையத்தின் சமன்பாடு", r"y^2 = -4\sqrt{2}x")),
+           b("The equation of the parabola is", "பரவளையத்தின் சமன்பாடு", r"y^2 = -4\sqrt{2}x"),
+           figure=fig("ex5-16-textbook.svg",
+                      "Left-opening parabola with focus and directrix.", "இடப்புறம் திறக்கும் பரவளையத்தின் குவியமும் இயக்குவரையும்.",
+                      "Fig. 5.32. Left-opening parabola with focus and directrix.", "படம் 5.32. இடப்புறம் திறக்கும் பரவளையத்தின் குவியமும் இயக்குவரையும்.")),
 
         # Example 5.17
         ex(17,
@@ -346,7 +352,10 @@ def records():
                b("Check: at vertex «(5, -2)», «(-2)^2 + 4(-2) + 12(5) - 56 = 4 - 8 + 60 - 56 = 0».",
                  "சரிபார்ப்பு: «(5, -2)» புள்ளி சமன்பாட்டை நிறைவு செய்கிறது.")
            ],
-           b("The equation of the parabola is", "பரவளையத்தின் சமன்பாடு", r"y^2 + 4y + 12x - 56 = 0")),
+           b("The equation of the parabola is", "பரவளையத்தின் சமன்பாடு", r"y^2 + 4y + 12x - 56 = 0"),
+           figure=fig("ex5-17-textbook.svg",
+                      "Vertex, focus and horizontal axis of the parabola.", "பரவளையத்தின் முனை, குவியம் மற்றும் கிடைமட்ட அச்சு.",
+                      "Fig. 5.33. Vertex, focus and horizontal axis of the parabola.", "படம் 5.33. பரவளையத்தின் முனை, குவியம் மற்றும் கிடைமட்ட அச்சு.")),
 
         # Example 5.18
         ex(18,
@@ -364,7 +373,10 @@ def records():
                b("Because «(3, 6)» lies above «y = -2», «a > 0» and the parabola opens upward.",
                  "«(3, 6)» என்பது «y = -2»-க்கு மேலே உள்ளதால் பரவளையம் மேல்நோக்கித் திறந்திருக்கும்.")
            ],
-           b("The equation of the parabola is", "பரவளையத்தின் சமன்பாடு", r"x^2 + 2x - 2y - 3 = 0")),
+           b("The equation of the parabola is", "பரவளையத்தின் சமன்பாடு", r"x^2 + 2x - 2y - 3 = 0"),
+           figure=fig("ex5-18-textbook.svg",
+                      "The parabola with vertex (−1, −2) passes through (3, 6).", "முனை (−1, −2) கொண்ட பரவளையம் (3, 6) வழியே செல்கிறது.",
+                      "Fig. 5.34. The parabola with vertex (−1, −2) passes through (3, 6).", "படம் 5.34. முனை (−1, −2) கொண்ட பரவளையம் (3, 6) வழியே செல்கிறது.")),
 
         # Example 5.19
         ex(19,
@@ -405,7 +417,10 @@ def records():
                b("For an ellipse, «a» is always the semi-major axis («a > b» and «a > c»), satisfying «b^2 = a^2 - c^2».",
                  "நீள்வட்டத்தில் «a > b, a > c» மற்றும் «b^2 = a^2 - c^2» ஆகும்.")
            ],
-           b("The equation of the ellipse is", "நீள்வட்டத்தின் சமன்பாடு", r"\dfrac{x^2}{9} + \dfrac{y^2}{5} = 1")),
+           b("The equation of the ellipse is", "நீள்வட்டத்தின் சமன்பாடு", r"\dfrac{x^2}{9} + \dfrac{y^2}{5} = 1"),
+           figure=fig("ex5-20-textbook.svg",
+                      "Ellipse with foci at ±2 and vertices at ±3 on the x-axis.", "x-அச்சில் ±2-இல் குவியங்களும் ±3-இல் முனைகளும் கொண்ட நீள்வட்டம்.",
+                      "Fig. 5.36. Ellipse with foci at ±2 and vertices at ±3 on the x-axis.", "படம் 5.36. x-அச்சில் ±2-இல் குவியங்களும் ±3-இல் முனைகளும் கொண்ட நீள்வட்டம்.")),
 
         # Example 5.21
         ex(21,
@@ -533,8 +548,8 @@ def records():
 
         # Example 5.27
         ex(27,
-           [b("The orbit of Halley's Comet is an ellipse «36.18» astronomical units long and «9.12» astronomical units wide. Find its eccentricity.",
-              "ஹேலி வால் நட்சத்திரத்தின் சுற்றுப்பாதை «36.18» வானியல் அலகுகள் நீளமும் «9.12» வானியல் அலகுகள் அகலமும் கொண்ட நீள்வட்டமாகும். அதன் மையத்தொலைத்தகவைக் காண்க.")],
+           [b("The orbit of Halley’s Comet (Fig. 5.51) is an ellipse «36.18» astronomical units long and «9.12» astronomical units wide. Find its eccentricity.",
+              "ஹாலேயின் வால் நட்சத்திர சுற்றுப்பாதை (படம் 5.51) «36.18» வானியல் அலகுகள் நீளமும் «9.12» வானியல் அலகுகள் அகலமும் கொண்ட நீள்வட்டமாகும். அதன் மையத்தொலைத்தகவைக் காண்க.")],
            [
                b("The length and width equal «2a = 36.18» and «2b = 9.12», so «a = 18.09» and «b = 4.56».",
                  "நீளம் «2a = 36.18», அகலம் «2b = 9.12» என்பதால் «a = 18.09», «b = 4.56».",
@@ -544,7 +559,10 @@ def records():
                b("An eccentricity near «1» («e \\approx 0.97») means Halley's Comet follows a very elongated ellipse.",
                  "«e \\approx 0.97» என்பது «1»-க்கு மிக அருகில் உள்ளதால் சுற்றுப்பாதை மிகவும் நீளமான நீள்வட்டமாகும்.")
            ],
-           b("The eccentricity is approximately", "மையத்தொலைத்தகவு தோராயமாக", r"e \approx 0.97")),
+           b("The eccentricity is approximately", "மையத்தொலைத்தகவு தோராயமாக", r"e \approx 0.97"),
+           figure=fig("ex5-27-orbit.svg", "Elliptical orbit measuring 36.18 by 9.12 astronomical units, with the Sun at one focus.",
+                      "36.18 மற்றும் 9.12 வானியல் அலகுகளை அச்சு நீளங்களாகக் கொண்ட நீள்வட்டத்தின் ஒரு குவியத்தில் சூரியன் உள்ளது.",
+                      "Fig. 5.51 · Halley’s orbit", "படம் 5.51 · ஹாலேயின் சுற்றுப்பாதை", placement="prompt")),
 
         # Example 5.28
         ex(28,
@@ -599,8 +617,8 @@ def records():
 
         # Example 5.31
         ex(31,
-           [b("A semielliptical archway over a one-way road has a height of «3\\text{ m}» and a width of «12\\text{ m}». A truck has a width of «3\\text{ m}» and a height of «2.7\\text{ m}». Will the truck clear the opening of the archway?",
-              "ஒரு வழிச் சாலையின் மீதுள்ள அரை நீள்வட்ட வளைவு «3\\text{ மீ}» உயரமும் «12\\text{ மீ}» அகலமும் கொண்டது. «3\\text{ மீ}» அகலமும் «2.7\\text{ மீ}» உயரமும் கொண்ட ஒரு சரக்கு வாகனம் இவ்வளைவின் வழியே செல்ல முடியுமா?")],
+           [b("A semielliptical archway over a one-way road has a height of «3\\text{ m}» and a width of «12\\text{ m}». A truck has a width of «3\\text{ m}» and a height of «2.7\\text{ m}». Will the truck clear the opening of the archway? (Fig. 5.6 in the question. The accompanying arch is captioned Fig. 5.55.)",
+              "ஒரு வழிச் சாலையின் மீதுள்ள அரை நீள்வட்ட வளைவு «3\\text{ மீ}» உயரமும் «12\\text{ மீ}» அகலமும் கொண்டது. «3\\text{ மீ}» அகலமும் «2.7\\text{ மீ}» உயரமும் கொண்ட ஒரு சரக்கு வாகனம் இவ்வளைவின் வழியே செல்ல முடியுமா? (வினாவில் படம் 5.6 என்று உள்ளது. இவ்வளைவின் படத்தலைப்பு படம் 5.55.)")],
            [
                b("Place the centre of the roadway at «(0, 0)». Then «a = 6» and «b = 3», so the arch satisfies «\\dfrac{x^2}{36} + \\dfrac{y^2}{9} = 1» («y \\ge 0»).",
                  "சாலையின் நடுப்புள்ளியை «(0, 0)» என்க. «a = 6, b = 3» என்பதால் «\\dfrac{x^2}{36} + \\dfrac{y^2}{9} = 1».",
@@ -637,7 +655,10 @@ def records():
                  "நீள்வட்டத்தின் இரு குவியங்களுக்கு இடையேயான தொலைவு «2c» ஆகும்.")
            ],
            b("The distance between the Sun and the other focus is", "சூரியனுக்கும் மற்றொரு குவியத்திற்கும் இடையேயான தொலைவு",
-             r"57.5 \times 10^6\text{ km} \; (575 \times 10^5\text{ km})")),
+             r"57.5 \times 10^6\text{ km} \; (575 \times 10^5\text{ km})"),
+           figure=fig("ex5-32-textbook.svg",
+                      "The Sun lies at one focus of the elliptical orbit.", "புவியின் நீள்வட்டச் சுற்றுப்பாதையின் ஒரு குவியத்தில் சூரியன் உள்ளது.",
+                      "Fig. 5.56. The Sun lies at one focus of the elliptical orbit.", "படம் 5.56. புவியின் நீள்வட்டச் சுற்றுப்பாதையின் ஒரு குவியத்தில் சூரியன் உள்ளது.")),
 
         # Example 5.33
         ex(33,
@@ -677,7 +698,10 @@ def records():
                b("Since the parabola is symmetric about the «x»-axis, the full width is twice the positive «y»-coordinate.",
                  "«x»-அச்சைப் பொறுத்துச் சமச்சீராக உள்ளதால் முழு அகலம் «2y» ஆகும்.")
            ],
-           b("The width of the antenna is", "அலைவாங்கியின் அகலம்", r"4\sqrt{6}\text{ m}")),
+           b("The width of the antenna is", "அலைவாங்கியின் அகலம்", r"4\sqrt{6}\text{ m}"),
+           figure=fig("ex5-34-textbook.svg",
+                      "The antenna opening is measured across the line x = 3.", "ஆண்டெனாவின் அகலம் x = 3 என்ற கோட்டில் அளக்கப்படுகிறது.",
+                      "Fig. 5.58. The antenna opening is measured across the line x = 3.", "படம் 5.58. ஆண்டெனாவின் அகலம் x = 3 என்ற கோட்டில் அளக்கப்படுகிறது.")),
 
         # Example 5.35
         ex(35,
@@ -693,7 +717,10 @@ def records():
                  "முனை «(0, 0)» என்பதால் குவியம் «(0, 8)»; எனவே வெப்பக் குழாய் «8» அலகுகள் உயரத்தில் உள்ளது.")
            ],
            b("The heating tube is located «8» units above the vertex.",
-             "வெப்பக் குழாய் முனைக்கு «8» அலகுகள் உயரத்தில் வைக்கப்பட வேண்டும்.")),
+             "வெப்பக் குழாய் முனைக்கு «8» அலகுகள் உயரத்தில் வைக்கப்பட வேண்டும்."),
+           figure=fig("ex5-35-textbook.svg",
+                      "Parallel incoming rays reflect to the focus of the parabolic mirror.", "இணையாக விழும் கதிர்கள் பரவளைய ஆடியில் பிரதிபலித்துக் குவியத்தை அடைகின்றன.",
+                      "Fig. 5.59. Parallel incoming rays reflect to the focus of the parabolic mirror.", "படம் 5.59. இணையாக விழும் கதிர்கள் பரவளைய ஆடியில் பிரதிபலித்துக் குவியத்தை அடைகின்றன.")),
 
         # Example 5.36
         ex(36,
@@ -741,8 +768,8 @@ def records():
 
         # Example 5.38
         ex(38,
-           [b("A room «34\\text{ m}» long is constructed to be a whispering gallery. The room has an elliptical ceiling. If the maximum height of the ceiling is «8\\text{ m}», determine where the foci are located.",
-              "«34\\text{ மீ}» நீளமுள்ள ஒரு அறை எதிரொலிக் கூடமாகக் கட்டப்பட்டுள்ளது. அதன் கூரை நீள்வட்ட வடிவத்தில் உள்ளது. கூரையின் பெரும உயரம் «8\\text{ மீ}» எனில் குவியங்கள் எங்கு அமையும் எனக் காண்க.")],
+           [b("A room «34\\text{ m}» long is constructed to be a whispering gallery. The room has an elliptical ceiling, as shown in Fig. 5.64. If the maximum height of the ceiling is «8\\text{ m}», determine where the foci are located.",
+              "«34\\text{ மீ}» நீளமுள்ள ஒரு அறை எதிரொலிக் கூடமாகக் கட்டப்பட்டுள்ளது. அதன் கூரை படம் 5.64-ல் காட்டியபடி நீள்வட்ட வடிவத்தில் உள்ளது. கூரையின் பெரும உயரம் «8\\text{ மீ}» எனில் குவியங்கள் எங்கு அமையும் எனக் காண்க.")],
            [
                b("The length «2a = 34\\text{ m}» gives «a = 17\\text{ m}», and the ceiling height gives «b = 8\\text{ m}».",
                  "நீளம் «2a = 34\\text{ மீ} \\implies a = 17\\text{ மீ}» மற்றும் உயரம் «b = 8\\text{ மீ}».",
@@ -753,7 +780,11 @@ def records():
                  "«(8, 15, 17)» ஒரு பிதாகரஸ் மும்மை; எனவே இரு குவியங்களும் மையத்திலிருந்து இருபுறமும் «15\\text{ மீ}» தொலைவில் அமையும்.")
            ],
            b("The foci are located «15\\text{ m}» from the centre on either side along the major axis.",
-             "குவியங்கள் மையத்திலிருந்து இருபுறமும் நெட்டச்சின் வழியே «15\\text{ மீ}» தொலைவில் அமைந்துள்ளன.")),
+             "குவியங்கள் மையத்திலிருந்து இருபுறமும் நெட்டச்சின் வழியே «15\\text{ மீ}» தொலைவில் அமைந்துள்ளன."),
+           figure=fig("ex5-38-gallery.svg", "Cross-section of the semi-elliptical ceiling, with the two foci on the 34 m span and an 8 m central height.",
+                      "34 மீ அகலமுள்ள அரை நீள்வட்டக் கூரையின் நடு உயரம் 8 மீ. இரு குவியங்களும் அடிக்கோட்டில் உள்ளன.",
+                      "Fig. 5.64 · A sound ray from one focus reflects to the other.",
+                      "படம் 5.64 · ஒரு குவியத்திலிருந்து செல்லும் ஒலிக்கதிர் எதிரொலித்து மறு குவியத்தை அடைகிறது.", placement="prompt")),
 
         # Example 5.39
         ex(39,
@@ -769,7 +800,10 @@ def records():
                  "பாடநூல் மையத்திலிருந்து «20.5\\text{ செ.மீ}» எனக் கொடுக்கிறது; அருகிலுள்ள முழு சென்டிமீட்டருக்கு «20.49\\text{ செ.மீ} \\approx 20\\text{ செ.மீ}» ஆகும்.")
            ],
            b("About «20.5\\text{ cm}» from the centre of the ellipse (nearest centimetre: «20\\text{ cm}»).",
-             "நீள்வட்ட மையத்திலிருந்து சுமார் «20.5\\text{ செ.மீ}» தொலைவில் (அருகிலுள்ள முழு செ.மீ: «20\\text{ செ.மீ}»).")),
+             "நீள்வட்ட மையத்திலிருந்து சுமார் «20.5\\text{ செ.மீ}» தொலைவில் (அருகிலுள்ள முழு செ.மீ: «20\\text{ செ.மீ}»)."),
+           figure=fig("ex5-39-textbook.svg",
+                      "A reflected ray connects the two foci of the elliptical reflector.", "நீள்வட்டப் பிரதிபலிப்பானில் ஒரு குவியத்திலிருந்து புறப்படும் கதிர் பிரதிபலித்து மற்றொரு குவியத்தை அடைகிறது.",
+                      "Fig. 5.65. A reflected ray connects the two foci of the elliptical reflector.", "படம் 5.65. நீள்வட்டப் பிரதிபலிப்பானில் ஒரு குவியத்திலிருந்து புறப்படும் கதிர் பிரதிபலித்து மற்றொரு குவியத்தை அடைகிறது.")),
 
         # Example 5.40
         ex(40,
@@ -799,8 +833,8 @@ def records():
 
         # Example 5.41
         ex(41,
-           [b("Certain telescopes contain both a parabolic mirror and a hyperbolic mirror. In the telescope, the parabola and hyperbola share focus «F_1» which is «14\\text{ m}» above the vertex of the parabola. The hyperbola's second focus «F_2» is «2\\text{ m}» above the parabola's vertex. The vertex of the hyperbolic mirror is «1\\text{ m}» below «F_1». Position a coordinate system with the origin at the centre of the hyperbola and with the foci on the «y»-axis. Then find the equation of the hyperbola.",
-              "சில தொலைநோக்கிகளில் பரவளைய ஆடியும் அதிபரவளைய ஆடியும் உள்ளன. பரவளையமும் அதிபரவளையமும் பகிரும் குவியம் «F_1» பரவளைய முனைக்கு «14\\text{ மீ}» மேலே உள்ளது. அதிபரவளையத்தின் இரண்டாவது குவியம் «F_2» பரவளைய முனைக்கு «2\\text{ மீ}» மேலே உள்ளது. அதிபரவளைய ஆடியின் முனை «F_1»-க்கு «1\\text{ மீ}» கீழே உள்ளது. அதிபரவளையத்தின் மையத்தை ஆதிப்புள்ளியாகவும் குவியங்களை «y»-அச்சிலும் கொண்டு அதிபரவளையத்தின் சமன்பாட்டைக் காண்க.")],
+           [b("Certain telescopes contain both a parabolic mirror and a hyperbolic mirror. In the telescope shown in Fig. 5.68, the parabola and hyperbola share focus «F_1» which is «14\\text{ m}» above the vertex of the parabola. The hyperbola's second focus «F_2» is «2\\text{ m}» above the parabola's vertex. The vertex of the hyperbolic mirror is «1\\text{ m}» below «F_1». Position a coordinate system with the origin at the centre of the hyperbola and with the foci on the «y»-axis. Then find the equation of the hyperbola.",
+              "சில தொலைநோக்கிகளில் பரவளைய ஆடியும் அதிபரவளைய ஆடியும் உள்ளன. படம் 5.68-இல் பரவளையமும் அதிபரவளையமும் பகிரும் குவியம் «F_1» பரவளைய முனைக்கு «14\\text{ மீ}» மேலே உள்ளது. அதிபரவளையத்தின் இரண்டாவது குவியம் «F_2» பரவளைய முனைக்கு «2\\text{ மீ}» மேலே உள்ளது. அதிபரவளைய ஆடியின் முனை «F_1»-க்கு «1\\text{ மீ}» கீழே உள்ளது. அதிபரவளையத்தின் மையத்தை ஆதிப்புள்ளியாகவும் குவியங்களை «y»-அச்சிலும் கொண்டு அதிபரவளையத்தின் சமன்பாட்டைக் காண்க.")],
            [
                b("Find the distance between the two foci «F_1» and «F_2» to determine «c».",
                  "இரு குவியங்கள் «F_1, F_2» இடையேயான தொலைவிலிருந்து «c» காண்க.",

@@ -70,7 +70,8 @@ def records():
                b("One arbitrary constant «m» produces a first-order differential equation; geometrically «\\frac{dy}{dx} = \\frac{y}{x}» states that the slope at «(x, y)» equals the ray slope from the origin.",
                  "ஒரு தன்னிச்சை மாறிலி «m» உள்ளதால் முதல் வரிசை வகைக்கெழுச் சமன்பாடு கிடைக்கிறது.")
            ],
-           b("Differential equation:", "வகைக்கெழுச் சமன்பாடு:", r"y = x\dfrac{dy}{dx}"),
+           b("For a graph, «y = x\\dfrac{dy}{dx}». The differential form also covers the vertical line through the origin.",
+             "சார்பு வரைபடத்திற்கு «y = x\\dfrac{dy}{dx}». ஆதிப்புள்ளி வழியே செல்லும் செங்குத்துக் கோட்டிற்கும் பின்வரும் வகையீட்டு வடிவம் பொருந்தும்.", r"x\,dy-y\,dx=0"),
            figure=fig(
                "ex10-2-lines.svg",
                "Family of straight lines y = mx passing through the origin O.",
@@ -220,15 +221,12 @@ def records():
                b("Separate the variables and integrate both sides.",
                  "மாறிகளைப் பிரித்து இருபுறமும் தொகையிடுக.",
                  r"\dfrac{dy}{1 + y^2} = \dfrac{dx}{1 + x^2} \implies \tan^{-1} y = \tan^{-1} x + C"),
-               b("Combine the inverse tangents using «\\tan^{-1} y - \\tan^{-1} x = \\tan^{-1}\\left(\\dfrac{y-x}{1+xy}\\right)» and set «a = \\tan C».",
-                 "«\\tan^{-1} y - \\tan^{-1} x = \\tan^{-1}\\left(\\dfrac{y-x}{1+xy}\\right)» பயன்படுத்தி «a = \\tan C» என்க.",
-                 r"\tan^{-1}\left(\dfrac{y-x}{1+xy}\right) = C \implies \dfrac{y-x}{1+xy} = \tan C = a \implies y - x = a(1 + xy)")
+               b(r"The difference of the two principal angles is constant on each solution interval. Leaving the answer in this form also covers «y=-1/x» when «x\ne0».",
+                 r"ஒவ்வொரு தீர்வு இடைவெளியிலும் இரு முதன்மைக் கோணங்களின் வேறுபாடு மாறிலி. இவ்வடிவம் «x\ne0» எனில் «y=-1/x» என்ற தீர்வையும் உள்ளடக்குகிறது.")
            ],
-           [
-               b("Note that «1 + x^2 > 0» and «1 + y^2 > 0» everywhere, so no division-by-zero occurs when separating variables.",
-                 "«1 + x^2 > 0» மற்றும் «1 + y^2 > 0» என்பதால் மாறிகளைப் பிரிக்கும்போது பூச்சியத்தால் வகுத்தல் ஏற்படாது.")
-           ],
-           b("General solution:", "பொதுத் தீர்வு:", r"y - x = a(1 + xy)")),
+           [b(r"Taking tangents gives «y-x=a(1+xy)» when «\tan C» is finite. If «C=\pm\pi/2», the equivalent relation is «1+xy=0».",
+              r"«\tan C» வரையறுக்கப்பட்டால் «y-x=a(1+xy)» கிடைக்கும். «C=\pm\pi/2» எனில் «1+xy=0» கிடைக்கும்.")],
+           b("General solution", "பொதுத் தீர்வு", r"\tan^{-1} y-\tan^{-1}x=C")),
 
         # Example 10.12
         ex(12,
@@ -264,7 +262,7 @@ def records():
                b("Dividing by «\\cos^2 z» assumes «\\cos z \\neq 0»; the singular lines «x - y + 1 = (2k+1)\\frac{\\pi}{2}» satisfy «y^{\\prime} = 1 = \\sin^2(\\pm\\pi/2)» as well.",
                  "«\\cos^2 z = 0» ஆகும் கோடுகள் «x - y + 1 = (2k+1)\\frac{\\pi}{2}» ஆகியவையும் சமன்பாட்டை நிறைவு செய்யும் தனித் தீர்வுகளாகும்.")
            ],
-           b("General solution:", "பொதுத் தீர்வு:", r"\tan(x - y + 1) = x + C")),
+           b(r"The constant-angle solutions are «x-y+1=(k+1/2)\pi», «k\in\mathbb Z». All other solutions satisfy", r"«x-y+1=(k+1/2)\pi», «k\in\mathbb Z» என்பவை மாறாக் கோணத் தீர்வுகள். ஏனைய தீர்வுகள் பின்வரும் தொடர்பை நிறைவு செய்கின்றன", r"\tan(x - y + 1) = x + C")),
 
         # Example 10.14
         ex(14,
@@ -304,7 +302,7 @@ def records():
                b("Note «z = -2» («x - y = -2») is also a constant-«z» solution since «\\frac{dy}{dx} = \\frac{3}{3} = 1».",
                  "«x - y = -2» என்பதும் «\\frac{dy}{dx} = 1» நிறைவு செய்யும் ஒரு தனித் தீர்வாகும்.")
            ],
-           b("General solution:", "பொதுத் தீர்வு:", r"2(x - y) + 3\log|x - y + 2| = x + C")),
+           b(r"«y=x+2» is also a solution. For «x-y\ne-2» and «2(x-y)+7\ne0», the solutions satisfy", r"«y=x+2» என்பதும் ஒரு தீர்வு. «x-y\ne-2», «2(x-y)+7\ne0» எனில் தீர்வுகள் பின்வரும் தொடர்பை நிறைவு செய்கின்றன", r"2(x - y) + 3\log|x - y + 2| = x + C")),
 
         # Example 10.16
         ex(16,
@@ -508,7 +506,7 @@ def records():
                b("Switching the independent variable from «x» to «y» turns a non-linear ODE in «y(x)» into a simple linear ODE in «x(y)».",
                  "சாரா மாறியை «x»-இலிருந்து «y»-க்கு மாற்றுவதால் நேரியலற்ற சமன்பாடு எளிய நேரியல் சமன்பாடாக மாறுகிறது.")
            ],
-           b("General solution:", "பொதுத் தீர்வு:", r"x = -y^2 e^{-y} + C y^2")),
+           b(r"The original differential form also admits the line «y=0». For «y\ne0» the solution is", r"மூல வகைக்கெழுச் சமன்பாட்டிற்கு «y=0» என்ற நேர்கோடும் தீர்வாகும். «y\ne0» எனில் தீர்வு", r"x = -y^2 e^{-y} + C y^2")),
 
         # Example 10.27
         ex(27,
@@ -530,8 +528,8 @@ def records():
 
         # Example 10.28
         ex(28,
-           [b("A radioactive isotope has an initial mass «200\\text{ mg}». After two years it is decreased by «50\\text{ mg}». Find the expression for the amount of the isotope remaining at any time. What is its half-life?",
-              "ஒரு கதிரியக்க ஐசோடோப்பின் ஆரம்ப நிறை «200\\text{ மி.கி}». 2 ஆண்டுகளுக்குப் பிறகு «50\\text{ மி.கி}» குறைந்துள்ளது. எந்தவொரு நேரத்திலும் எஞ்சியிருக்கும் ஐசோடோப்பின் அளவிற்கான சமன்பாட்டையும் அதன் அரை ஆயுட்காலத்தையும் காண்க.")],
+           [b("A radioactive isotope has an initial mass «200\\text{ mg}». After two years it is decreased by «50\\text{ mg}». Find the expression for the amount of the isotope remaining at any time. What is its half-life? (Half-life is the time taken for the radioactivity of a specified isotope to fall to half its original value.)",
+              "ஒரு கதிரியக்க ஐசோடோப்பின் ஆரம்ப நிறை «200\\text{ மி.கி}». 2 ஆண்டுகளுக்குப் பிறகு «50\\text{ மி.கி}» குறைந்துள்ளது. எந்தவொரு நேரத்திலும் எஞ்சியிருக்கும் ஐசோடோப்பின் அளவிற்கான சமன்பாட்டையும் அதன் அரை ஆயுட்காலத்தையும் காண்க. (ஒரு குறிப்பிட்ட கதிரியக்க ஐசோடோப்பின் ஆரம்ப அளவு பாதியாகக் குறைய ஆகும் கால அளவு அரை ஆயுட்காலம் எனப்படும்.)")],
            [
                b("Solve «\\dfrac{dA}{dt} = -kA» («k > 0») with «A(0) = 200» and «A(2) = 200 - 50 = 150».",
                  "«\\dfrac{dA}{dt} = -kA» («k > 0») என்பதில் «A(0) = 200», «A(2) = 150» எனப் பிரதியிடுக.",
@@ -561,15 +559,15 @@ def records():
            ],
            [
                b("Since «t \\approx -2.56» hours is about 2 hours 34 minutes before 8:00 p.m., the murder occurred at approximately 5:26 p.m. (stated as about 5:30 p.m. in the textbook).",
-                 "«t \\approx -2.56» மணி என்பது இரவு 8 மணிக்கு சுமார் 2 மணி 34 நிமிடம் முன், அதாவது சுமார் மாலை 5:30 மணி ஆகும்.")
+                 "«t \\approx -2.56» மணி என்பது இரவு 8 மணிக்கு சுமார் 2 மணி 34 நிமிடம் முன், அதாவது சுமார் மாலை 5:26 மணி ஆகும்.")
            ],
-           b("At about 5:30 p.m. («t \\approx -2.56» hours before 8 p.m.).",
-             "சுமார் மாலை 5:30 மணிக்கு (இரவு 8 மணிக்கு «t \\approx -2.56» மணி நேரம் முன்).")),
+           b("At about 5:26 p.m. («t \\approx -2.56» hours before 8 p.m.).",
+             "சுமார் மாலை 5:26 மணிக்கு (இரவு 8 மணிக்கு «t \\approx -2.56» மணி நேரம் முன்).")),
 
         # Example 10.30
         ex(30,
-           [b("A tank contains 1000 litres of water in which 100 grams of salt is dissolved. Brine runs in at a rate of 10 litres per minute, and each litre contains 5 grams of dissolved salt. The mixture of the tank is kept uniform by stirring. Brine runs out at 10 litres per minute. Find the amount of salt at any time «t».",
-              "ஒரு தொட்டியில் 1000 லிட்டர் நீரில் 100 கிராம் உப்பு கரைந்துள்ளது. நிமிடத்திற்கு 10 லிட்டர் வீதம் உப்புக் கரைசல் (லிட்டருக்கு 5 கிராம் உப்பு) தொட்டிக்குள் பாய்கிறது. கலவை நன்கு கலக்கப்பட்டு நிமிடத்திற்கு 10 லிட்டர் வீதம் வெளியேறுகிறது எனில், எந்தவொரு நேரம் «t»-லும் தொட்டியில் உள்ள உப்பின் அளவைக் காண்க.")],
+           [b("A tank contains 1000 litres of water in which 100 grams of salt is dissolved. Brine (a concentrated solution of salt, usually sodium chloride, in water) runs in at a rate of 10 litres per minute, and each litre contains 5 grams of dissolved salt. The mixture of the tank is kept uniform by stirring. Brine runs out at 10 litres per minute. Find the amount of salt at any time «t».",
+              "ஒரு தொட்டியில் 1000 லிட்டர் நீரில் 100 கிராம் உப்பு கரைந்துள்ளது. பிரைன் என்பது நீரில் உப்பு (பொதுவாக சோடியம் குளோரைடு) அதிகச் செறிவில் கரைந்துள்ள கரைசல். நிமிடத்திற்கு 10 லிட்டர் வீதம் உப்புக் கரைசல் (லிட்டருக்கு 5 கிராம் உப்பு) தொட்டிக்குள் பாய்கிறது. கலவை நன்கு கலக்கப்பட்டு நிமிடத்திற்கு 10 லிட்டர் வீதம் வெளியேறுகிறது எனில், எந்தவொரு நேரம் «t»-லும் தொட்டியில் உள்ள உப்பின் அளவைக் காண்க.")],
            [
                b("Since inflow and outflow rates are both «10\\text{ L/min}», the volume stays constant at «1000\\text{ L}». Form the balance ODE for «x(t)» grams of salt.",
                  "உள்வரும் மற்றும் வெளியேறும் வீதங்கள் இரண்டும் «10\\text{ L/min}» என்பதால் கன அளவு «1000\\text{ L}» மாறாது. உப்பின் அளவு «x(t)»-க்கான சமன்பாட்டை எழுதுக.",

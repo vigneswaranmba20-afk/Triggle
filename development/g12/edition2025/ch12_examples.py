@@ -155,15 +155,15 @@ def records():
                b("Find the identity «e \\in \\mathbb{Z}» and test for an inverse «m^{\\prime} \\in \\mathbb{Z}».",
                  "சமனி «e \\in \\mathbb{Z}» மற்றும் நேர்மாறு «m^{\\prime} \\in \\mathbb{Z}» உள்ளதா என ஆராய்க.",
                  r"\begin{aligned} \text{(iv) } & m + e - me = m \implies e(1-m) = 0 \implies e = 0 \in \mathbb{Z}\;(\text{since } m * 0 = 0 * m = m). \\ \text{(v) } & m + m^{\prime} - mm^{\prime} = 0 \implies m^{\prime} = \dfrac{m}{m - 1}. \end{aligned}"),
-               b("For «m = 1», «m^{\\prime}» is undefined; for «m = 3», «m^{\\prime} = \\frac{3}{2} \\notin \\mathbb{Z}». Hence inverse does not exist in «\\mathbb{Z}».",
-                 "«m = 1» எனில் «m^{\\prime}» வரையறுக்கப்படவில்லை; «m = 3» எனில் «m^{\\prime} = \\frac{3}{2} \\notin \\mathbb{Z}». எனவே «\\mathbb{Z}»-இல் நேர்மாறு இல்லை.")
+               b("For «m = 1», «m^{\\prime}» is undefined; for «m = 3», «m^{\\prime} = \\frac{3}{2} \\notin \\mathbb{Z}». Thus the inverse property fails for the whole set.",
+                 "«m = 1» எனில் «m^{\\prime}» வரையறுக்கப்படவில்லை; «m = 3» எனில் «m^{\\prime} = \\frac{3}{2} \\notin \\mathbb{Z}». எனவே எல்லா முழு எண்களுக்கும் நேர்மாறு இருக்க வேண்டும் என்ற பண்பு நிறைவேறவில்லை.")
            ],
            [
                b("Notice «m * n = 1 - (1 - m)(1 - n)», which makes associativity immediate. Only «m = 0» (inverse «0») and «m = 2» (inverse «2») have inverses in «\\mathbb{Z}».",
                  "«m * n = 1 - (1 - m)(1 - n)» என எழுதினால் சேர்ப்புப் பண்பு உடனடியாகத் தெரியும். «\\mathbb{Z}»-இல் «m = 0» (நேர்மாறு «0») மற்றும் «m = 2» (நேர்மாறு «2») ஆகியவற்றிற்கு மட்டுமே நேர்மாறு உண்டு.")
            ],
-           b("Closed, commutative, associative, identity «e = 0»; inverse does not exist in «\\mathbb{Z}».",
-             "அடைவு, பரிமாற்று, சேர்ப்புப் பண்புகள் உண்டு; சமனி «e = 0»; «\\mathbb{Z}»-இல் நேர்மாறு இல்லை.")),
+           b("Closed, commutative, associative, identity «e = 0». Only «0» and «2» have inverses; each is its own inverse.",
+             "அடைவு, பரிமாற்று, சேர்ப்புப் பண்புகள் உண்டு; சமனி «e = 0». «0» மற்றும் «2» ஆகியவற்றிற்கு மட்டுமே நேர்மாறு உண்டு; ஒவ்வொன்றும் தனக்குத்தானே நேர்மாறு.")),
 
         # Example 12.8
         ex(8,
@@ -225,19 +225,19 @@ def records():
         # Example 12.11
         ex(11,
            [b("Identify the valid statements from the following sentences: (1) Mount Everest is the highest mountain of the world. (2) «3 + 4 = 8». (3) «7 + 5 > 10». (4) Give me that book. (5) «(10 - x) = 7». (6) How beautiful this flower is! (7) Where are you going? (8) Wish you all success. (9) This is the beginning of the end.",
-              "பின்வரும் வாக்கியங்களில் எவை கூற்றுகள் எனக் கண்டறிக: (1) எவரெஸ்ட் சிகரம் உலகின் மிக உயரமான சிகரமாகும். (2) «3 + 4 = 8». (3) «7 + 5 > 10». (4) அந்தப் புத்தகத்தை எனக்குக் கொடு. (5) «(10 - x) = 7». (6) இந்தப் பூ எவ்வளவு அழகாக இருக்கிறது! (7) நீ எங்கே செல்கிறாய்? (8) நீ வெற்றி பெற வாழ்த்துக்கள். (9) இது முடிவின் ஆரம்பம்.")],
+              "பின்வரும் வாக்கியங்களிலிருந்து சரியான கூற்றுகளை அடையாளம் காணவும். (1) உலகத்தில் மிக உயரமான சிகரம் எவரெஸ்ட் சிகரமாகும். (2) «3 + 4 = 8». (3) «7 + 5 > 10». (4) அந்தப் புத்தகத்தை எனக்குக் கொடு. (5) «x=3» என்றிருக்கும் போது «(10-x)=7». (6) இந்தப் பூ எவ்வளவு அழகாக இருக்கிறது! (7) நீ எங்கே செல்கிறாய்? (8) நீ வெற்றி பெற வாழ்த்துக்கள். (9) இது முடிவின் ஆரம்பம்.")],
            [
-               b("Classify sentences (1), (2), (3), and (5): (1) and (3) have truth value «T», (2) has truth value «F», and (5) is true for «x = 3» and false for «x \\neq 3» (textbook classifies (5) as a statement).",
-                 "(1), (2), (3) மற்றும் (5) ஆகியவற்றை வகைப்படுத்துக: (1) மற்றும் (3) மெய்மதிப்பு «T» உடையன; (2) மெய்மதிப்பு «F» உடையது; (5) என்பது «x = 3»-க்கு உண்மை மற்றும் «x \\neq 3»-க்கு பொய் எனப் பாடநூல் இதையும் கூற்றாகக் கருதுகிறது."),
-               b("Sentences (4), (6), (7), (8), and (9) are not statements: (4) is a command, (6) is an exclamatory sentence, (7) is a question, (8) expresses a wish, and (9) is a paradox.",
-                 "(4), (6), (7), (8), (9) ஆகியவை கூற்றுகள் அல்ல: (4) கட்டளை வாக்கியம், (6) உணர்ச்சி வாக்கியம், (7) வினா வாக்கியம், (8) வாழ்த்து வாக்கியம், (9) முரண்படு மெய் (paradox).")
+               b("A statement has a definite truth value. (1) and (3) are true, and (2) is false. All three are statements.",
+                 "கூற்றுக்கு உறுதியான மெய்மதிப்பு உண்டு. (1), (3) உண்மை. (2) பொய். எனவே இம்மூன்றும் கூற்றுகள்."),
+               b(r"In (5), «10-x=7» is true for «x=3» and false for «x=0». The English question leaves «x» free, so this is an open sentence.",
+                 r"(5)-ல் «x=3» என்ற நிபந்தனை கொடுக்கப்பட்டுள்ளது. «10-3=7» உண்மை என்பதால் இதுவும் ஒரு கூற்று."),
+               b("(4) is a command, (6) an exclamation, (7) a question and (8) a wish. In (9), the beginning and end have no specified referent, so the sentence has no determinate truth value here.",
+                 "(4) கட்டளை, (6) வியப்பு, (7) வினா, (8) வாழ்த்து. (9)-ல் எதன் ஆரம்பம், எதன் முடிவு என்பது குறிப்பிடப்படாததால் இங்கு உறுதியான மெய்மதிப்பைத் தீர்மானிக்க முடியாது.")
            ],
-           [
-               b("Note: Technically «10 - x = 7» is an open sentence until «x» is specified, but the TN textbook explicitly treats (5) as a statement alongside (1), (2), and (3).",
-                 "குறிப்பு: «x» குறிப்பிடப்படும் வரை «10 - x = 7» என்பது ஒரு திறந்த வாக்கியமாக இருந்தாலும், பாடநூல் (5)-ஐயும் (1), (2), (3) உடன் சேர்த்துக் கூற்றாகவே வகைப்படுத்துகிறது.")
-           ],
-           b("Valid statements: (1), (2), (3), and (5); not statements: (4), (6), (7), (8), and (9).",
-             "கூற்றுகள்: (1), (2), (3), (5); கூற்றுகள் அல்லாதவை: (4), (6), (7), (8), (9).")),
+           [b(r"The printed English solution also counts (5), although its question omits the condition «x=3» that appears in the Tamil question.",
+              r"ஆங்கிலப் பாடநூலின் வினாவில் «x=3» என்ற நிபந்தனை இல்லை. அங்கு (5) திறந்த வாக்கியம். தமிழ் வினாவில் இந்த நிபந்தனை இருப்பதால் விடை மாறுகிறது.")],
+           b("Statements as written: (1), (2) and (3).",
+             "கூற்றுகள்: (1), (2), (3), (5).")),
 
         # Example 12.12
         ex(12,

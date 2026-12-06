@@ -830,8 +830,8 @@
       "volume": 1,
       "enPrintedPage": 58,
       "enPdfPage": 66,
-      "taPrintedPage": 63,
-      "taPdfPage": 71,
+      "taPrintedPage": 64,
+      "taPdfPage": 72,
       "difficulty": "easy",
       "implementationStatus": "complete",
       "languageStatus": {
@@ -1278,9 +1278,10 @@
         "en": "complete",
         "ta": "authored_pending_editorial_review"
       },
-      "diagramStatus": "none_required",
+      "diagramStatus": "source-matched",
       "verificationStatus": "verified_math_and_browser",
-      "issues": []
+      "issues": [],
+      "diagramAsset": "ex2-24-textbook.svg"
     },
     {
       "id": "g12-ch2-example-2.25",

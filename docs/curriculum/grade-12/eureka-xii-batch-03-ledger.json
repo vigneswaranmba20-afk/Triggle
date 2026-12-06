@@ -256,7 +256,7 @@
       "diagramStatus": "not-required",
       "diagramAsset": null,
       "verificationStatus": "verified-math-and-browser",
-      "openIssue": "Printed upper limit 1/2 gives u=pi/6, while textbook solution uses u=pi/4 (corresponding to 1/sqrt(2)); both documented."
+      "openIssue": null
     },
     {
       "order": 13,
@@ -1117,7 +1117,7 @@
       "diagramStatus": "verified",
       "diagramAsset": "ex9-53-cosine.svg",
       "verificationStatus": "verified-math-and-browser",
-      "openIssue": "Stem says y = cos x while solution writes y = |cos x|; geometric area is 2 sq. units."
+      "openIssue": null
     },
     {
       "order": 54,
@@ -2094,8 +2094,8 @@
       "sourceVolume": 2,
       "enPrintedPage": 180,
       "enPdfPage": 184,
-      "taPrintedPage": 191,
-      "taPdfPage": 195,
+      "taPrintedPage": 192,
+      "taPdfPage": 196,
       "enSource": "Class_12_Mathematics_English_Volume_2_2025_Edition-www.tntextbooks.in.pdf",
       "taSource": "Class_12_Mathematics_Tamil_Volume_2_2025_Edition-www.tntextbooks.in.pdf",
       "implementationStatus": "complete",
@@ -2178,8 +2178,8 @@
       "sourceVolume": 2,
       "enPrintedPage": 185,
       "enPdfPage": 189,
-      "taPrintedPage": 195,
-      "taPdfPage": 199,
+      "taPrintedPage": 197,
+      "taPdfPage": 201,
       "enSource": "Class_12_Mathematics_English_Volume_2_2025_Edition-www.tntextbooks.in.pdf",
       "taSource": "Class_12_Mathematics_Tamil_Volume_2_2025_Edition-www.tntextbooks.in.pdf",
       "implementationStatus": "complete",
@@ -2199,8 +2199,8 @@
       "sourceVolume": 2,
       "enPrintedPage": 186,
       "enPdfPage": 190,
-      "taPrintedPage": 195,
-      "taPdfPage": 199,
+      "taPrintedPage": 198,
+      "taPdfPage": 202,
       "enSource": "Class_12_Mathematics_English_Volume_2_2025_Edition-www.tntextbooks.in.pdf",
       "taSource": "Class_12_Mathematics_Tamil_Volume_2_2025_Edition-www.tntextbooks.in.pdf",
       "implementationStatus": "complete",
@@ -2776,7 +2776,7 @@
       "diagramStatus": "not-required",
       "diagramAsset": null,
       "verificationStatus": "verified-math-and-browser",
-      "openIssue": "Subpart (5) (10-x)=7 is technically an open sentence, though the textbook classifies it as a statement; documented."
+      "openIssue": null
     },
     {
       "order": 133,

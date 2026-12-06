@@ -2,8 +2,8 @@
 from content import block as b, pair as p
 
 INV = {
-    1: (180, 191), 2: (181, 192), 3: (182, 193), 4: (183, 194), 5: (185, 195),
-    6: (186, 195), 7: (188, 200), 8: (189, 201), 9: (192, 203), 10: (193, 204),
+    1: (180, 192), 2: (181, 192), 3: (182, 193), 4: (183, 194), 5: (185, 197),
+    6: (186, 198), 7: (188, 200), 8: (189, 201), 9: (192, 203), 10: (193, 204),
     11: (196, 208), 12: (198, 209), 13: (199, 211), 14: (200, 212), 15: (201, 213),
     16: (207, 218), 17: (208, 220), 18: (209, 221), 19: (215, 227), 20: (215, 228),
     21: (216, 228), 22: (217, 229),
@@ -216,10 +216,10 @@ def records():
              "(i) நிறைச் சார்பு «1/36, 4/36, 10/36, 12/36, 9/36»; (ii) மேலே உள்ள «F(x)»; (iii) «\\frac{26}{36}» («\\frac{13}{18}»); (iv) «\\frac{31}{36}»."),
            figure=fig(
                "ex11-8-pmf.svg",
-               "PMF bar chart for the weighted 6-sided die rolled twice.",
+               "Marked die net with faces 1, 2, 2, 3, 3, 3 and the PMF for two independent throws.",
                "குறிக்கப்பட்ட ஆறு முகப் பகடையை இருமுறை உருட்டுவதற்கான நிகழ்தகவு நிறைச் சார்பு.",
-               "PMF of total score «X» in two throws of the marked die.",
-               "குறிக்கப்பட்ட பகடையின் இரு உருட்டல்களின் கூட்டுத்தொகை «X»-இன் நிகழ்தகவு நிறைச் சார்பு."
+               "Fig. 11.7, marked die net. The graph below gives the PMF of total score «X» in two throws of the marked die.",
+               "படம் 11.7, எண்கள் குறித்த பகடையின் வலை. கீழுள்ள வரைபடம் இரு உருட்டல்களின் கூட்டுத்தொகை «X»-இன் நிகழ்தகவு நிறைச் சார்பு."
            )),
 
         # Example 11.9
@@ -456,7 +456,7 @@ def records():
            [b("A multiple choice examination has ten questions, each question has four distractors with exactly one correct answer. Suppose a student answers by guessing and if «X» denotes the number of correct answers, find (i) binomial distribution, (ii) probability that the student will get seven correct answers, (iii) the probability of getting at least one correct answer.",
               "ஒரு பல்தேர்வுத் தேர்வில் 10 வினாக்கள் உள்ளன; ஒவ்வொரு வினாவிற்கும் 4 தேர்வுகளில் சரியாக ஒன்று மட்டும் சரியான விடை. ஒரு மாணவர் ஊகித்து விடையளிக்கிறார் எனில், சரியான விடைகளின் எண்ணிக்கை «X»-க்கு (i) ஈருறுப்புப் பரவல், (ii) 7 சரியான விடைகள் கிடைக்கும் நிகழ்தகவு, (iii) குறைந்தது ஒரு சரியான விடை கிடைக்கும் நிகழ்தகவு ஆகியவற்றைக் காண்க.")],
            [
-               b("With «n = 10» independent guesses, «p = \\frac{1}{4}» and «q = \\frac{3}{4}», write the binomial PMF.",
+               b("The printed solution counts four choices in total, one correct. With «n = 10» independent uniform guesses, «p = \\frac{1}{4}» and «q = \\frac{3}{4}», write the binomial PMF.",
                  "«n = 10» சார்பற்ற ஊகிப்புகளில் «p = \\frac{1}{4}», «q = \\frac{3}{4}» எனக் கொண்டு ஈருறுப்புப் பரவலை எழுதுக.",
                  r"X \sim B\left(10, \dfrac{1}{4}\right),\qquad f(x) = \binom{10}{x}\left(\dfrac{1}{4}\right)^x\left(\dfrac{3}{4}\right)^{10-x},\quad x = 0, 1, \dots, 10"),
                b("Evaluate (ii) «P(X = 7)» and (iii) «P(X \\ge 1) = 1 - P(X = 0)».",
@@ -464,8 +464,8 @@ def records():
                  r"\begin{aligned} \text{(ii) } P(X = 7) &= \binom{10}{7}\left(\dfrac{1}{4}\right)^7\left(\dfrac{3}{4}\right)^3 = 120\left(\dfrac{3^3}{4^{10}}\right) \\ \text{(iii) } P(X \ge 1) &= 1 - \binom{10}{0}\left(\dfrac{1}{4}\right)^0\left(\dfrac{3}{4}\right)^{10} = 1 - \left(\dfrac{3}{4}\right)^{10} \end{aligned}")
            ],
            [
-               b("Using the complement «1 - P(X = 0)» avoids summing ten separate binomial terms for «x = 1, \\dots, 10».",
-                 "«1 - P(X = 0)» என்ற நிரப்பு நிகழ்வைப் பயன்படுத்துவதால் 10 உறுப்புகளைத் தனித்தனியாகக் கூட்டத் தேவையில்லை.")
+               b("In standard assessment terminology, four distractors plus one correct answer would make five choices. Under that reading use «p=1/5» in the same binomial formula: «P(X=7)=120(1/5)^7(4/5)^3» and «P(X\\ge1)=1-(4/5)^{10}».",
+                 "பாடநூலின் கணக்கில் நான்கு விடைகளில் ஒன்று சரி. நான்கு தவறான விடைகளுடன் மேலும் ஒரு சரியான விடை எனக் கொண்டால் «p=1/5». அப்போது «P(X=7)=120(1/5)^7(4/5)^3» மற்றும் «P(X\\ge1)=1-(4/5)^{10}».")
            ],
            b("(i) «f(x) = \\binom{10}{x}\\left(\\frac{1}{4}\\right)^x\\left(\\frac{3}{4}\\right)^{10-x}»; (ii) «120\\left(\\frac{3^3}{4^{10}}\\right)»; (iii) «1 - \\left(\\frac{3}{4}\\right)^{10}».",
              "(i) «f(x) = \\binom{10}{x}\\left(\\frac{1}{4}\\right)^x\\left(\\frac{3}{4}\\right)^{10-x}»; (ii) «120\\left(\\frac{3^3}{4^{10}}\\right)»; (iii) «1 - \\left(\\frac{3}{4}\\right)^{10}».")),

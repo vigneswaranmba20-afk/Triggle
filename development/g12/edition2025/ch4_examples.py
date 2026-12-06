@@ -136,8 +136,8 @@ def records():
 
         # Example 4.7
         ex(7,
-           [b("Find the domain of «\\cos^{-1}\\left(\\dfrac{2 + \\sin x}{3}\\right)».",
-              "«\\cos^{-1}\\left(\\dfrac{2 + \\sin x}{3}\\right)»-ன் சார்பகம் காண்க.")],
+           [b(r"Find the domain of «\cos^{-1}\left(\dfrac{2+\sin x}{3}\right)».",
+              r"«\cos^{-1}\left(\dfrac{2+\sin x}{3}\right)»-ன் சார்பகம் காண்க.")],
            [
                b("The domain of «\\cos^{-1} u» is «-1 \\le u \\le 1», so require «-1 \\le \\dfrac{2+\\sin x}{3} \\le 1».",
                  "«\\cos^{-1} u»-ன் சார்பகம் «-1 \\le u \\le 1» என்பதால்:",
@@ -339,16 +339,18 @@ def records():
                b("(ii) Let «\\theta = \\cos^{-1}\\left(\\frac{1}{8}\\right) \\in [0, \\pi]», so «\\cos\\theta = \\frac{1}{8}» and «\\frac{\\theta}{2} \\in [0, \\frac{\\pi}{2}]» («\\cos\\frac{\\theta}{2} > 0»).",
                  "(ii) «\\theta = \\cos^{-1}\\left(\\frac{1}{8}\\right)» எனக் கொண்டு «2\\cos^2\\frac{\\theta}{2} - 1 = \\cos\\theta» பயன்படுத்துக.",
                  r"2\cos^2\frac{\theta}{2} - 1 = \frac{1}{8} \implies \cos^2\frac{\theta}{2} = \frac{9}{16} \implies \cos\frac{\theta}{2} = \frac{3}{4}"),
-               b("(iii) Let «a = \\tan\\theta» (for «0 \\le a < 1», «2\\theta \\in [0, \\frac{\\pi}{2})»).",
-                 "(iii) «a = \\tan\\theta» எனப் பிரதியிடுக.",
-                 r"\tan\left[\frac{1}{2}\sin^{-1}(\sin 2\theta) + \frac{1}{2}\cos^{-1}(\cos 2\theta)\right] = \tan[2\theta] = \frac{2\tan\theta}{1-\tan^2\theta} = \frac{2a}{1-a^2}")
+               b(r"(iii) Set «t=2\tan^{-1}a», so «-\pi<t<\pi». The two inputs are «\sin t» and «\cos t». The principal value of «\cos^{-1}(\cos t)» is «|t|».",
+                 r"(iii) «t=2\tan^{-1}a» என்க. எனவே «-\pi<t<\pi». இரு உள்ளீடுகளும் «\sin t», «\cos t» ஆகும். «\cos^{-1}(\cos t)=|t|»."),
+               b(r"For «-1\le a\le1», «\sin^{-1}(\sin t)=t». The angle inside the tangent is «(t+|t|)/2». It is zero for negative «a» and equals «t» for positive «a».",
+                 r"«-1\le a\le1» எனில் «\sin^{-1}(\sin t)=t». எனவே தொடுகோணச் சார்பின் கோணம் «(t+|t|)/2». «a» குறை எண் எனில் இது பூச்சியம்; மிகை எண் எனில் «t»."),
+               b(r"For «a>1» the principal sine angle is «\pi-t», giving a final angle of «\pi/2». For «a<-1» it is «-\pi-t», giving «-\pi/2-t».",
+                 r"«a>1» எனில் முதன்மைக் கோணம் «\pi-t» என்பதால் இறுதிக் கோணம் «\pi/2». «a<-1» எனில் முதன்மைக் கோணம் «-\pi-t» என்பதால் இறுதிக் கோணம் «-\pi/2-t».")
            ],
-           [
-               b("In (iii), the textbook derivation assumes «0 \\le a < 1» (so «2\\theta \\in [0, \\pi/2)» and both «\\sin^{-1}(\\sin 2\\theta)» and «\\cos^{-1}(\\cos 2\\theta)» equal «2\\theta»).",
-                 "(iii)-ல் «0 \\le a < 1» எனும்போது «\\sin^{-1}(\\sin 2\\theta) = \\cos^{-1}(\\cos 2\\theta) = 2\\theta» எனக் கிடைக்கிறது.")
-           ],
-           b("(i) «1», (ii) «\\dfrac{3}{4}», (iii) «\\dfrac{2a}{1 - a^2}».",
-             "(i) «1», (ii) «\\dfrac{3}{4}», (iii) «\\dfrac{2a}{1 - a^2}».")),
+           [b(r"Use «\tan t=2a/(1-a^2)» where defined. In the negative outer interval «\tan(-\pi/2-t)=\cot t». At «a=1», the tangent is undefined.",
+              r"வரையறுக்கப்படும் இடங்களில் «\tan t=2a/(1-a^2)». «a<-1» எனில் «\tan(-\pi/2-t)=\cot t». «a=1» எனில் தொடுகோணச் சார்பு வரையறுக்கப்படவில்லை.")],
+           b(r"(i) «1». (ii) «\dfrac{3}{4}». (iii) For «a\ge1» the expression is undefined. Otherwise its value is",
+             r"(i) «1». (ii) «\dfrac{3}{4}». (iii) «a\ge1» எனில் மதிப்பு வரையறுக்கப்படவில்லை. ஏனைய மதிப்புகளுக்கு விடை",
+             r"\begin{cases}\dfrac{1-a^2}{2a}, & a<-1,\\ 0, & -1\le a\le0,\\ \dfrac{2a}{1-a^2}, & 0<a<1.\end{cases}")),
 
         # Example 4.19
         ex(19,

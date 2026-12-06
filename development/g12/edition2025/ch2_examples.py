@@ -2,7 +2,7 @@
 from content import block as b, pair as p
 
 INV = {
-    1: (53, 59), 2: (58, 63), 3: (62, 68), 4: (63, 69), 5: (63, 69),
+    1: (53, 59), 2: (58, 64), 3: (62, 68), 4: (63, 69), 5: (63, 69),
     6: (63, 69), 7: (64, 70), 8: (64, 70), 9: (68, 74), 10: (68, 74),
     11: (69, 75), 12: (69, 75), 13: (69, 75), 14: (70, 76), 15: (70, 76),
     16: (71, 77), 17: (72, 78), 18: (73, 79), 19: (74, 80), 20: (74, 80),
@@ -504,7 +504,10 @@ def records():
                b("Check in rectangular form: «z = \\frac{-2(1-i\\sqrt{3})}{4} = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}», which lies in Quadrant II at angle «\\frac{2\\pi}{3}».",
                  "செவ்வக வடிவம் «-\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}» இரண்டாம் காற்பகுதியில் கோணம் «\\frac{2\\pi}{3}»-ல் உள்ளது.")
            ],
-           b("The principal argument is", "முதன்மை வீச்சு", r"\operatorname{Arg} z = \frac{2\pi}{3}")),
+           b("The principal argument is", "முதன்மை வீச்சு", r"\operatorname{Arg} z = \frac{2\pi}{3}"),
+           figure=fig("ex2-24-textbook.svg",
+                      "Principal argument on the Argand plane.", "ஆர்கண்ட் தளத்தில் முதன்மை வீச்சு.",
+                      "Fig. 2.40. Principal argument on the Argand plane.", "படம் 2.40. ஆர்கண்ட் தளத்தில் முதன்மை வீச்சு.")),
 
         # Example 2.25
         ex(25,
@@ -604,15 +607,15 @@ def records():
                b("Let «z = \\cos 2\\theta + i\\sin 2\\theta». Since «|z|=1», «\\overline{z} = \\frac{1}{z} = \\cos 2\\theta - i\\sin 2\\theta».",
                  "«z = \\cos 2\\theta + i\\sin 2\\theta» எனில் «\\overline{z} = \\frac{1}{z} = \\cos 2\\theta - i\\sin 2\\theta».",
                  r"\frac{1 + z}{1 + \frac{1}{z}} = \frac{(1+z)z}{z+1} = z"),
-               b("Raise «z» to the 30th power by De Moivre's theorem.",
-                 "டி மாய்வர் தேற்றப்படி «z^{30}» காண்க.",
+               b("Cancellation requires «z \\ne -1», or «\\theta \\ne \\pi/2+k\\pi» for integer «k». Raise «z» to the 30th power by De Moivre's theorem.",
+                 "சுருக்குவதற்கு «z \\ne -1» வேண்டும். அதாவது முழு எண் «k»-க்கு «\\theta \\ne \\pi/2+k\\pi». டி மாய்வர் தேற்றப்படி «z^{30}» காண்க.",
                  r"z^{30} = (\cos 2\theta + i\sin 2\theta)^{30} = \cos 60\theta + i\sin 60\theta")
            ],
            [
                b("Assuming «1 + z \\neq 0» (i.e., «2\\theta \\neq (2k+1)\\pi»), the cancellation «\\frac{1+z}{1+1/z} = z» is exact.",
                  "«1 + z \\neq 0» எனும்போது «\\frac{1+z}{1+1/z} = z» என எளிமையாகச் சுருக்கலாம்.")
            ],
-           b("The simplified expression is", "சுருக்கிய வடிவம்", r"\cos 60\theta + i\sin 60\theta")),
+           b("The simplified expression is", "சுருக்கிய வடிவம்", r"\cos 60\theta + i\sin 60\theta,\qquad \theta\notin\{\pi/2+k\pi:k\in\mathbb{Z}\}")),
 
         # Example 2.31
         ex(31,

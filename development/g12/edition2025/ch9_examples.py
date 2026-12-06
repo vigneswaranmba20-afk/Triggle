@@ -219,19 +219,21 @@ def records():
 
         # 9.12
         ex(12,
-           [b("Evaluate: «\\int_0^{1/2} \\dfrac{\\sin^{-1} x}{(1 - x^2)^{3/2}}\\,dx».",
-              "மதிப்பிடுக: «\\int_0^{1/2} \\dfrac{\\sin^{-1} x}{(1 - x^2)^{3/2}}\\,dx».")],
+           [b(r"Evaluate: «\int_0^{\frac{1}{\sqrt{2}}}\dfrac{\sin^{-1}x}{(1-x^2)^{3/2}}\,dx».",
+              r"மதிப்பிடுக: «\int_0^{\frac{1}{\sqrt{2}}}\dfrac{\sin^{-1}x}{(1-x^2)^{3/2}}\,dx».")],
            [
-               b("Put «u = \\sin^{-1} x» («x = \\sin u», «du = \\frac{dx}{\\sqrt{1-x^2}}»), with limits «0» to «\\frac{\\pi}{6}»? Wait: check «\\sin^{-1}(1/2) = \\frac{\\pi}{6}» vs textbook! Wait: in textbook «x = \\frac{1}{\\sqrt{2}}» or «\\frac{1}{2}»?",
-                 "«u = \\sin^{-1} x» எனப் பிரதியிடுக; எல்லைகள் «0» முதல் «\\frac{\\pi}{4}» (பாடநூலில் «\\frac{\\pi}{4} - \\frac{1}{2}\\log 2» எனத் தரப்பட்டுள்ளது; «x = 1/\\sqrt{2}» எனின் «\\pi/4» ஆகும்).",
-                 r"\int_0^{\pi/4} u\sec^2 u\,du = \left[u\tan u + \log|\cos u|\right]_0^{\pi/4} = \dfrac{\pi}{4} - \dfrac{1}{2}\log 2")
+               b(r"Put «x=\sin u». The new limits are «0» and «\pi/4». On this interval «\cos u>0».",
+                 r"«x=\sin u» என்க. புதிய எல்லைகள் «0» மற்றும் «\pi/4». இந்த இடைவெளியில் «\cos u>0».",
+                 r"dx=\cos u\,du,\qquad (1-x^2)^{3/2}=\cos^3 u",
+                 r"I=\int_0^{\pi/4}u\sec^2 u\,du"),
+               b(r"Integrate by parts. Differentiate «u» and integrate «\sec^2 u» to get «\tan u».",
+                 r"பகுதித் தொகையிடலில் «u»-ஐ வகையிடுக. «\sec^2 u»-ஐத் தொகையிட்டால் «\tan u» கிடைக்கும்.",
+                 r"I=\left[u\tan u+\log(\cos u)\right]_0^{\pi/4}",
+                 r"I=\dfrac{\pi}{4}+\log\dfrac{1}{\sqrt{2}}")
            ],
-           [
-               b("Textbook discrepancy note (EN p.101 / TA p.106): the printed upper limit «\\frac{1}{2}» gives «u = \\frac{\\pi}{6}» (value «\\frac{\\pi}{6\\sqrt{3}} + \\log\\frac{\\sqrt{3}}{2}»), whereas the textbook's solution uses «u = \\frac{\\pi}{4}» (corresponding to upper limit «\\frac{1}{\\sqrt{2}}») to obtain «\\frac{\\pi}{4} - \\frac{1}{2}\\log 2». Both are documented.",
-                 "பாடநூல் குறிப்பு (பக். 106): மேல் எல்லை «\\frac{1}{2}» எனின் «u = \\frac{\\pi}{6}» கிடைக்கும்; ஆனால் பாடநூல் தீர்வு «u = \\frac{\\pi}{4}» (அதாவது «\\frac{1}{\\sqrt{2}}» எல்லைக்குரியது) பயன்படுத்தி «\\frac{\\pi}{4} - \\frac{1}{2}\\log 2» எனக் காட்டுகிறது.")
-           ],
-           b("Textbook answer: «\\dfrac{\\pi}{4} - \\dfrac{1}{2}\\log 2» (for upper limit «1/2» literally, «\\dfrac{\\pi}{6\\sqrt{3}} + \\log\\dfrac{\\sqrt{3}}{2}»).",
-             "பாடநூல் விடை: «\\dfrac{\\pi}{4} - \\dfrac{1}{2}\\log 2» (மேல் எல்லை «1/2»-க்கு உண்மையான மதிப்பு «\\dfrac{\\pi}{6\\sqrt{3}} + \\log\\dfrac{\\sqrt{3}}{2}»).")),
+           [b(r"The logarithm has a plus sign because «\int\tan u\,du=-\log(\cos u)» on this interval. Both terms at the lower limit vanish.",
+              r"இங்கு «\int\tan u\,du=-\log(\cos u)» என்பதால் மடக்கை உறுப்புக்கு மிகைக் குறி வருகிறது. கீழ் எல்லையில் இரு உறுப்புகளின் மதிப்பும் பூச்சியம்.")],
+           b("Value", "மதிப்பு", r"\dfrac{\pi}{4}-\dfrac{1}{2}\log 2")),
 
         # 9.13
         ex(13,
@@ -582,7 +584,7 @@ def records():
                b("If «\\lambda = 0», the integral reduces directly to «\\int_{-1}^1 (1 - x^2)\\,dx = \\frac{4}{3}», which matches the limit as «\\lambda \\to 0».",
                  "«\\lambda = 0» எனில் மதிப்பு «\\int_{-1}^1 (1 - x^2)\\,dx = \\frac{4}{3}» ஆகும்.")
            ],
-           b("Value:", "மதிப்பு:", r"\dfrac{2}{\lambda^2}\left(e^{\lambda} + e^{-\lambda}\right) - \dfrac{2}{\lambda^3}\left(e^{\lambda} - e^{-\lambda}\right)")),
+           b(r"For «\lambda=0» the value is «4/3». For «\lambda\ne0» the value is", r"«\lambda=0» எனில் மதிப்பு «4/3». «\lambda\ne0» எனில் மதிப்பு", r"\dfrac{2}{\lambda^2}\left(e^{\lambda} + e^{-\lambda}\right) - \dfrac{2}{\lambda^3}\left(e^{\lambda} - e^{-\lambda}\right)")),
 
         # 9.35
         ex(35,
@@ -884,21 +886,21 @@ def records():
 
         # 9.53
         ex(53,
-           [b("Find the area of the region bounded by «x»-axis, the curve «y = |\\cos x|», the lines «x = 0» and «x = \\pi».",
-              "«x»-அச்சு, «y = |\\cos x|» வளைவரை, «x = 0» மற்றும் «x = \\pi» கோடுகளால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
+           [b(r"Find the area of the region bounded by «x»-axis, the curve «y=|\cos x|», the lines «x=0» and «x=\pi».",
+              r"«y=|\cos x|» என்ற வளைவரை «x»-அச்சு, கோடுகள் «x=0» மற்றும் «x=\pi» ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பைக் காண்க.")],
            [
                b("Split at «x = \\frac{\\pi}{2}» where «\\cos x» changes sign.",
                  "«\\cos x» குறி மாறும் «x = \\frac{\\pi}{2}»-இல் தொகையீட்டைப் பிரிக்க.",
                  r"A = \int_0^{\pi/2} \cos x\,dx + \int_{\pi/2}^{\pi} (-\cos x)\,dx = \left[\sin x\right]_0^{\pi/2} - \left[\sin x\right]_{\pi/2}^{\pi} = 1 - (-1) = 2")
            ],
            [
-               b("Notice the textbook states «y = \\cos x» in the stem and writes «y = |\\cos x|» in the solution; both give geometric area «2» sq. units between «y = \\cos x» and the «x»-axis on «[0, \\pi]».",
-                 "«[0, \\pi]»-இல் «y = \\cos x» மற்றும் «x»-அச்சுக்கு இடைப்பட்ட பரப்பு «2» ச. அலகுகள்.")
+               b("The absolute value reflects the negative part of cosine above the axis. The two regions in Fig. 9.22 have equal area.",
+                 "தனிமதிப்பால் கொசைன் வளைவரையின் எதிர்மறைப் பகுதி அச்சுக்கு மேலே பிரதிபலிக்கிறது. படம் 9.22-இல் இரு பகுதிகளின் பரப்புகளும் சமம்.")
            ],
            b("Area:", "மதிப்பு / பரப்பு:", r"2\text{ sq. units}"),
-           figure=fig("ex9-53-cosine.svg", "Cosine curve y = cos x on [0, pi] split at pi/2.",
-                      "[0, pi]-இல் pi/2-இல் பிரிக்கப்பட்ட y = cos x வளைவரை.",
-                      "Area bounded by «y = \\cos x» and «x»-axis on «[0, \\pi]».", "«[0, \\pi]»-இல் «y = \\cos x» மற்றும் «x»-அச்சு அடைக்கும் பரப்பு.")),
+           figure=fig("ex9-53-cosine.svg", "Absolute cosine curve y = |cos x| on [0, pi] split at pi/2.",
+                      "[0, pi]-இல் pi/2-இல் பிரிக்கப்பட்ட y = |cos x| வளைவரை.",
+                      "Area bounded by «y = |\\cos x|» and «x»-axis on «[0, \\pi]».", "«[0, \\pi]»-இல் «y = |\\cos x|» மற்றும் «x»-அச்சு அடைக்கும் பரப்பு.")),
 
         # 9.54
         ex(54,

@@ -395,13 +395,13 @@ body:lang(ta) .grid .link{font-size:.84rem}
 .concept-nav > .next {margin-inline-start:0}
 .concept-nav > button:disabled {color:var(--text-secondary);background:var(--bond-tint);border-color:var(--bond-border);cursor:default}
 .workshop-journey :is(.sp2-detail-navigation,.mc-navigation,.mc-scene-kicker) {display:none}
-.formula.formula-scroll, .infinity-panel .formula-inline.formula-scroll {
+.formula.formula-scroll, :is(.infinity-panel,main[data-route*="-example-"]) .formula-inline.formula-scroll {
   max-width:100%;
   padding-block:.28em;
   overflow-x:auto;
   overscroll-behavior-x:contain;
 }
-.infinity-panel .formula-inline.formula-scroll {display:inline-block;vertical-align:middle}
+:is(.infinity-panel,main[data-route*="-example-"]) .formula-inline.formula-scroll {display:inline-block;vertical-align:middle}
 .formula-inline:focus-visible {outline:3px solid var(--text-navigation);outline-offset:2px}
 
 
@@ -447,3 +447,8 @@ body:lang(ta) .grid .link{font-size:.84rem}
 .fusion-diagram img{display:block;width:min(100%,280px);height:auto;margin:auto}
 .fusion-diagram figcaption{margin-top:.5rem;font-size:.9rem}
 .fusion-powers .lab-chip,.fusion-powers .cx-ctrl input,.fusion-powers > button{min-height:44px}
+
+main[data-route*="-example-"] .question-figure img {aspect-ratio:auto}
+main[data-route*="-example-"] .formula .katex-display > .katex > .katex-html {white-space:normal}
+main[data-route*="-example-"] .math-unit,
+main[data-route*="-example-"] .math-unit :is(.formula-inline,.katex,.katex-html) {white-space:normal}

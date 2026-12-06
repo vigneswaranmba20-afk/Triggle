@@ -64,12 +64,12 @@ function queueFormulaLayout(){
   if(formulaFrame)return;
   formulaFrame=requestAnimationFrame(()=>{
     formulaFrame=0;
-    const formulas=root.querySelectorAll('.formula, .infinity-panel .formula-inline');
+    const formulas=root.querySelectorAll(root.dataset.route?.includes('-example-') ? '.formula, .formula-inline' : '.formula, .infinity-panel .formula-inline');
     const changes=[];
     for(const formula of formulas){
       if(!formula.getClientRects().length)continue;
       const block=formula.classList.contains('formula');
-      const width=block?formula.clientWidth:formula.closest('.prose,.option-content')?.clientWidth;
+      const width=block?formula.clientWidth:(formula.closest('.prose,.option-content') || formula.parentElement)?.clientWidth;
       if(!width)continue;
       const content=formula.querySelectorAll('.katex-html > .base, .katex-display > .katex > .katex-html');
       const wide=block?formula.scrollWidth>width+1:
@@ -424,7 +424,7 @@ function home(){
     chapterHubCard('02','chapter-2',COMPLEX_ICON,T('Complex Numbers','கலப்பு எண்கள்'),T(`Ex 2.1–2.9 · 112 items · ${complexConcepts} concepts`,`பயிற்சி 2.1–2.9 · 112 வினாக்கள் · ${complexConcepts} கருத்துகள்`))
   );
   for(const [ch,title] of Object.entries(chapterTitles)){
-    const count=questions.filter(q=>chapterOf(q)===Number(ch)).length;
+    const count=questions.filter(q=>chapterOf(q)===Number(ch)&&q.kind!=='textbook-example').length;
     if(count)chHub.append(chapterHubCard(ch.padStart(2,'0'),'chapter-'+ch,EQUATION_ICON,title[lang],countLabel(count)));
   }
   root.append(chHub);
@@ -489,8 +489,8 @@ function questionNav(q,top=false){
   const ch=chapterOf(q),isEx=q.kind==='textbook-example';
   const sameCh=questions.filter(x=>chapterOf(x)===ch&&(x.kind==='textbook-example')===isEx);
   const idx=sameCh.indexOf(q),nav=el('nav','',top?'nav nav-top':'nav');nav.setAttribute('aria-label',top?T('Question navigation, top','வினா வழிசெலுத்தல், மேல்'):T('Question navigation, bottom','வினா வழிசெலுத்தல், கீழ்'));
-  if(idx>0)nav.append(link(T('← Previous','← முந்தைய வினா'),sameCh[idx-1].id));
-  if(idx+1<sameCh.length)nav.append(link(T('Next →','அடுத்த வினா →'),sameCh[idx+1].id,'link next'));
+  if(idx>0)nav.append(link(T('← Previous',isEx?'← முந்தைய எடுத்துக்காட்டு':'← முந்தைய வினா'),sameCh[idx-1].id));
+  if(idx+1<sameCh.length)nav.append(link(T('Next →',isEx?'அடுத்த எடுத்துக்காட்டு →':'அடுத்த வினா →'),sameCh[idx+1].id,'link next'));
   return nav;
 }
 
@@ -981,7 +981,7 @@ function render(keepOpen=false){
     }
     Workshop.mount(root,{
       initialConcept:index,
-      availableExercises:[...new Set(questions.filter(q=>chapterOf(q)===1).map(q=>q.exercise))],
+      availableExercises:[...new Set(questions.filter(q=>chapterOf(q)===1&&q.kind!=='textbook-example').map(q=>q.exercise))],
       onExercises:()=>location.hash='chapter-1',
       onExercise:ex=>{location.hash=questions.find(q=>q.exercise===ex).id;},
       onConcept:(i,replace)=>{

@@ -9,8 +9,8 @@ from difficulty import textbook_difficulty
 
 
 def verify_schema_and_assets(rows):
-    examples = [r for r in rows if r.get("kind") == "textbook-example"]
     expected = {1: 40, 2: 36, 3: 31, 4: 29}
+    examples = [r for r in rows if r.get("kind") == "textbook-example" and r["chapter"] in expected]
     assert len(examples) == 136, f"Expected 136 examples, got {len(examples)}"
     by_id = {r["id"]: r for r in examples}
     assert len(by_id) == 136, "Duplicate example IDs"

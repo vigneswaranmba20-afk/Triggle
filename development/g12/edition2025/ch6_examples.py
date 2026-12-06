@@ -3,17 +3,17 @@ from content import block as b, pair as p
 
 INV = {
     1: (225, 245), 2: (225, 245), 3: (226, 246), 4: (226, 246), 5: (227, 247),
-    6: (227, 247), 7: (228, 248), 8: (228, 248), 9: (229, 250), 10: (230, 250),
-    11: (230, 251), 12: (235, 256), 13: (236, 257), 14: (236, 257), 15: (236, 257),
-    16: (236, 257), 17: (237, 258), 18: (237, 258), 19: (239, 260), 20: (240, 261),
-    21: (240, 261), 22: (241, 262), 23: (241, 263), 24: (245, 267), 25: (245, 267),
-    26: (246, 268), 27: (246, 268), 28: (246, 268), 29: (248, 270), 30: (248, 271),
-    31: (248, 271), 32: (249, 271), 33: (251, 273), 34: (252, 274), 35: (253, 275),
-    36: (254, 276), 37: (254, 277), 38: (258, 281), 39: (258, 281), 40: (258, 281),
-    41: (259, 282), 42: (260, 284), 43: (262, 286), 44: (262, 286), 45: (264, 288),
-    46: (265, 289), 47: (267, 291), 48: (268, 293), 49: (269, 294), 50: (270, 294),
-    51: (271, 295), 52: (271, 295), 53: (272, 297), 54: (273, 297), 55: (274, 298),
-    56: (275, 299),
+    6: (227, 247), 7: (228, 248), 8: (228, 249), 9: (229, 249), 10: (230, 250),
+    11: (230, 250), 12: (235, 256), 13: (236, 257), 14: (236, 257), 15: (236, 257),
+    16: (236, 257), 17: (237, 258), 18: (237, 258), 19: (240, 262), 20: (240, 262),
+    21: (240, 262), 22: (241, 262), 23: (241, 263), 24: (245, 267), 25: (245, 267),
+    26: (246, 268), 27: (246, 268), 28: (246, 269), 29: (248, 270), 30: (248, 271),
+    31: (248, 271), 32: (249, 272), 33: (250, 273), 34: (252, 276), 35: (253, 277),
+    36: (254, 277), 37: (254, 278), 38: (258, 282), 39: (258, 282), 40: (258, 283),
+    41: (259, 283), 42: (259, 283), 43: (262, 287), 44: (262, 288), 45: (264, 289),
+    46: (265, 291), 47: (267, 293), 48: (268, 294), 49: (269, 296), 50: (270, 296),
+    51: (271, 297), 52: (271, 297), 53: (272, 299), 54: (273, 299), 55: (274, 301),
+    56: (275, 302),
 }
 
 
@@ -169,8 +169,8 @@ def records():
 
         # Example 6.6
         ex(6,
-           [b("If «D» is the midpoint of the side «BC» of a triangle «ABC», show by vector method that «|\\overrightarrow{AB}|^2 + |\\overrightarrow{AC}|^2 = 2(|\\overrightarrow{AD}|^2 + |\\overrightarrow{BD}|^2)».",
-              "முக்கோணம் «ABC»-ன் பக்கம் «BC»-ன் நடுப்புள்ளி «D» எனில் வெக்டர் முறையில் «|\\overrightarrow{AB}|^2 + |\\overrightarrow{AC}|^2 = 2(|\\overrightarrow{AD}|^2 + |\\overrightarrow{BD}|^2)» எனக் காட்டுக.")],
+           [b("Apollonius’s theorem. If «D» is the midpoint of the side «BC» of a triangle «ABC», show by vector method that «|\\overrightarrow{AB}|^2 + |\\overrightarrow{AC}|^2 = 2(|\\overrightarrow{AD}|^2 + |\\overrightarrow{BD}|^2)».",
+              "அப்பலோனியஸ் தேற்றம். முக்கோணம் «ABC»-ன் பக்கம் «BC»-ன் நடுப்புள்ளி «D» எனில் வெக்டர் முறையில் «|\\overrightarrow{AB}|^2 + |\\overrightarrow{AC}|^2 = 2(|\\overrightarrow{AD}|^2 + |\\overrightarrow{BD}|^2)» எனக் காட்டுக.")],
            [
                b("Take «A» as origin with «\\overrightarrow{AB} = \\vec{b}» and «\\overrightarrow{AC} = \\vec{c}». Then «\\overrightarrow{AD} = \\dfrac{\\vec{b}+\\vec{c}}{2}» and «\\overrightarrow{BD} = \\dfrac{\\vec{c}-\\vec{b}}{2}».",
                  "«A»-வை ஆதியாகக் கொண்டு «\\overrightarrow{AB}=\\vec{b}, \\overrightarrow{AC}=\\vec{c}» என்க. «\\overrightarrow{AD}=\\dfrac{\\vec{b}+\\vec{c}}{2}», «\\overrightarrow{BD}=\\dfrac{\\vec{c}-\\vec{b}}{2}».",
@@ -289,7 +289,10 @@ def records():
                  "ஆயப் புள்ளி «A»-லிருந்து விசைச் செயல் கோட்டின் புள்ளி «O»-க்குச் செல்லும் வெக்டர் «\\vec{r} = \\overrightarrow{AO}» ஆகும்.")
            ],
            b("Magnitude and direction cosines of the torque:", "திருப்புத்திறனின் எண்மதிப்பும் திசைக் கொசைன்களும்:",
-             r"|\vec{t}| = \sqrt{5},\qquad \text{Direction cosines: } -\dfrac{1}{\sqrt{5}},\; 0,\; -\dfrac{2}{\sqrt{5}}")),
+             r"|\vec{t}| = \sqrt{5},\qquad \text{Direction cosines: } -\dfrac{1}{\sqrt{5}},\; 0,\; -\dfrac{2}{\sqrt{5}}"),
+           figure=fig("ex6-11-textbook.svg",
+                      "The position vector runs from A to the origin, where the force acts.", "விசை செயல்படும் ஆதிப்புள்ளிக்கு A-லிருந்து செல்லும் திசையன் நிலைத் திசையனாகும்.",
+                      "Fig. 6.16. The position vector runs from A to the origin, where the force acts.", "படம் 6.16. விசை செயல்படும் ஆதிப்புள்ளிக்கு A-லிருந்து செல்லும் திசையன் நிலைத் திசையனாகும்.")),
 
         # Example 6.12
         ex(12,
@@ -766,11 +769,12 @@ def records():
                  r"\begin{aligned} \hat{d} &= \dfrac{1}{7}(6\hat{i} + 2\hat{j} - 3\hat{k}) \\ \text{Vector form: } & \vec{r} \cdot \dfrac{1}{7}(6\hat{i} + 2\hat{j} - 3\hat{k}) = 12 \\ \text{Cartesian form: } & 6x + 2y - 3z = 84 \end{aligned}")
            ],
            [
-               b("Note that «(2, 3, 6)» is a Pythagorean quadruple: «6^2 + 2^2 + (-3)^2 = 49 = 7^2».",
-                 "«6^2 + 2^2 + (-3)^2 = 49 = 7^2» ஆகும்.")
+               b(r"The textbook chooses the side pointed to by the given vector. The distance is unsigned, so the parallel plane on the opposite side also qualifies.",
+                 r"பாடநூல் கொடுத்த திசையன் சுட்டும் பக்கத்திலுள்ள தளத்தைத் தேர்கிறது. தொலைவுக்கு குறி இல்லை. எனவே எதிர்ப்பக்க இணைத்தளமும் நிபந்தனையை நிறைவு செய்கிறது.",
+                 r"\dfrac{|6x+2y-3z|}{7}=12")
            ],
            b("Vector and Cartesian equations:", "வெக்டர் மற்றும் கார்ட்டீசியன் சமன்பாடுகள்:",
-             r"\vec{r}\cdot\dfrac{1}{7}(6\hat{i}+2\hat{j}-3\hat{k}) = 12,\qquad 6x + 2y - 3z = 84")),
+             r"\vec{r}\cdot\dfrac{1}{7}(6\hat{i}+2\hat{j}-3\hat{k}) = \pm12,\qquad 6x + 2y - 3z = \pm84")),
 
         # Example 6.39
         ex(39,
@@ -785,8 +789,8 @@ def records():
                b("Both «\\vec{r}\\cdot(3\\hat{i}-4\\hat{j}+3\\hat{k}) = -8» and «\\vec{r}\\cdot(-3\\hat{i}+4\\hat{j}-3\\hat{k}) = 8» represent the same plane; making the constant positive matches the textbook's standard convention.",
                  "வலது பக்க மாறிலியை நேர்மமாக (+8) மாற்றி எழுதுவது பாடநூலின் திட்ட வடிவ மரபாகும்.")
            ],
-           b("The vector equation in standard form is", "திட்ட வடிவ வெக்டர் சமன்பாடு",
-             r"\vec{r}\cdot(-3\hat{i} + 4\hat{j} - 3\hat{k}) = 8")),
+           b("Divide by the normal length «\\sqrt{34}» to write the unit-normal form.", "ஓரலகு செங்குத்துத் திசையனைப் பெற இருபுறமும் «\\sqrt{34}»-ஆல் வகுக்க.",
+             r"\vec{r}\cdot\dfrac{-3\hat{i}+4\hat{j}-3\hat{k}}{\sqrt{34}}=\dfrac{8}{\sqrt{34}}")),
 
         # Example 6.40
         ex(40,
@@ -831,10 +835,13 @@ def records():
            ],
            [
                b("Comparing with «\\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1» shows that the fixed point «\\left(\\dfrac{1}{k}, \\dfrac{1}{k}, \\dfrac{1}{k}\\right)» always satisfies the plane equation regardless of «a, b, c».",
-                 "«\\left(\\dfrac{1}{k}, \\dfrac{1}{k}, \\dfrac{1}{k}\\right)» என்ற நிலையான புள்ளி எப்போதும் தளச் சமன்பாட்டை நிறைவு செய்கிறது.")
+                 "«\\left(\\dfrac{1}{k}, \\dfrac{1}{k}, \\dfrac{1}{k}\\right)» என்ற நிலையான புள்ளி எப்போதும் தளச் சமன்பாட்டை நிறைவு செய்கிறது."),
+               b(r"If the constant is zero, a common point need not exist. For example, the following parallel planes both have reciprocal intercept sum zero.",
+                 r"மாறிலி பூச்சியம் எனில் எல்லாத் தளங்களும் ஒரு நிலையான புள்ளி வழியே செல்ல வேண்டியதில்லை. கீழுள்ள இணைத்தளங்கள் இரண்டிலும் தலைகீழிகளின் கூடுதல் பூச்சியம்.",
+                 r"x+y-2z=1,\qquad 2x+2y-4z=1")
            ],
-           b("Proved: the plane always passes through the fixed point «\\left(\\dfrac{1}{k}, \\dfrac{1}{k}, \\dfrac{1}{k}\\right)».",
-             "நிரூபிக்கப்பட்டது: தளம் எப்போதும் «\\left(\\dfrac{1}{k}, \\dfrac{1}{k}, \\dfrac{1}{k}\\right)» என்ற நிலையான புள்ளி வழிச் செல்லும்.")),
+           b(r"For «k\ne0» the fixed point is «(1/k,1/k,1/k)». For «k=0» the conclusion does not follow.",
+             r"«k\ne0» எனில் நிலையான புள்ளி «(1/k,1/k,1/k)». «k=0» எனில் இம்முடிவு பொதுவாகப் பொருந்தாது.")),
 
         # Example 6.43
         ex(43,

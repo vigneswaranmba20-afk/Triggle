@@ -94,14 +94,14 @@ def records():
                  r"\begin{aligned} S^{\prime}(r) &= 8\pi r \\ S(5.2) - S(5) &\approx S^{\prime}(5)(0.2) = 8\pi(5)(0.2) = 8\pi\text{ cm}^2 \end{aligned}"),
                b("Compute the exact change «\\Delta S = S(5.2) - S(5)» and then the percentage error.",
                  "துல்லிய மாற்றம் «\\Delta S = S(5.2) - S(5)» மற்றும் சதவீதப் பிழையைக் காண்க.",
-                 r"\begin{aligned} S(5.2) - S(5) &= 4\pi(5.2^2 - 5^2) = 108.16\pi - 100\pi = 8.16\pi\text{ cm}^2 \\ \text{Percentage error} &= \dfrac{|8.16\pi - 8\pi|}{8.16\pi} \times 100 = \dfrac{0.16}{8.16} \times 100 \approx 1.9607\% \end{aligned}")
+                 r"\begin{aligned} S(5.2) - S(5) &= 4\pi(5.2^2 - 5^2) = 108.16\pi - 100\pi = 8.16\pi\text{ cm}^2 \\ \text{Percentage error} &= \dfrac{|8.16\pi - 8\pi|}{8.16\pi} \times 100 = \dfrac{0.16}{8.16} \times 100 \approx 1.9608\% \end{aligned}")
            ],
            [
                b("Relative and percentage errors compare the discrepancy against the actual change «8.16\\pi», so «\\pi» cancels and the percentage error is dimensionless.",
                  "ஒப்பீட்டுப் பிழையும் சதவீதப் பிழையும் உண்மையான மாற்றம் «8.16\\pi» உடன் ஒப்பிடுவதால் «\\pi» நீங்கி அலகு இல்லாத மதிப்பு கிடைக்கிறது.")
            ],
            b("Approximate increase and percentage error:", "தோராய அதிகரிப்பும் சதவீதப் பிழையும்:",
-             r"\Delta S \approx 8\pi\text{ cm}^2,\qquad \text{Percentage error} \approx 1.9607\%")),
+             r"\Delta S \approx 8\pi\text{ cm}^2,\qquad \text{Percentage error} \approx 1.9608\%")),
 
         # Example 8.4
         ex(4,
@@ -356,9 +356,12 @@ def records():
 
         # Example 8.18
         ex(18,
-           [b("Verify the chain rule «\\dfrac{dF}{dt} = \\dfrac{\\partial F}{\\partial x}\\dfrac{dx}{dt} + \\dfrac{\\partial F}{\\partial y}\\dfrac{dy}{dt}» for «F(x, y) = x^2 - 2y^2 + 2xy» and «x(t) = \\cos t», «y(t) = \\sin t», «t \\in [0, 2\\pi]».",
-              "«F(x, y) = x^2 - 2y^2 + 2xy» மற்றும் «x(t) = \\cos t», «y(t) = \\sin t», «t \\in [0, 2\\pi]» ஆகியவற்றிற்குச் சங்கிலி விதி «\\dfrac{dF}{dt} = \\dfrac{\\partial F}{\\partial x}\\dfrac{dx}{dt} + \\dfrac{\\partial F}{\\partial y}\\dfrac{dy}{dt}»-ஐச் சரிபார்க்க.")],
+           [b(r"Verify the above theorem for «F(x,y)=x^2-2y^2+2xy» and «x(t)=\cos t,y(t)=\sin t,t\in[0,2\pi]».",
+              r"«F(x,y)=x^2-2y^2+2xy» மற்றும் «x(t)=\cos t,y(t)=\sin t,t\in[0,2\pi]» என்ற சார்பிற்கு மேற்கண்ட தேற்றத்தைச் சரிபார்க்கவும்.")],
            [
+               b(r"The theorem here is the chain rule for a function of two variables.",
+                 r"இங்கு குறிப்பிடப்படுவது இரு மாறிகளின் சார்புக்கான சங்கிலி விதி.",
+                 r"\dfrac{dF}{dt}=F_x\dfrac{dx}{dt}+F_y\dfrac{dy}{dt}"),
                b("Substitute «x(t) = \\cos t» and «y(t) = \\sin t» directly into «F» and differentiate with respect to «t».",
                  "«x(t) = \\cos t», «y(t) = \\sin t» என «F»-இல் நேரடியாகப் பிரதியிட்டு «t» பொறுத்து வகையிடுக.",
                  r"\begin{aligned} F(t) &= \cos^2 t - 2\sin^2 t + 2\cos t\sin t \\ \dfrac{dF}{dt} &= 2\cos t(-\sin t) - 4\sin t\cos t + 2(\cos^2 t - \sin^2 t) \\ &= -6\cos t\sin t + 2(\cos^2 t - \sin^2 t) \end{aligned}"),
