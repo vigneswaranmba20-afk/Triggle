@@ -118,6 +118,7 @@ function readRoute(url = location.href) {
     question: params.get('question') || (legacyPractice.includes(hash.slice(1)) ? hash.slice(1) : ''),
     marks: params.get('marks') || '',
     year: params.get('year') || '',
+    difficulty: params.get('class') === '12' ? params.get('difficulty') || '' : '',
     answerParam: params.get('answer'),
     answer: params.get('answer') === '1',
   };
@@ -134,14 +135,14 @@ const pathState = () => ({
   mode: route.mode,
   view: route.view === 'papers' ? '' : route.view,
   chapter: route.chapter, paper: route.paper, question: route.question,
-  marks: route.marks, year: route.year,
+  marks: route.marks, year: route.year, difficulty: route.difficulty,
   answer: isGrade12()
     ? (route.answerParam === '0' ? '0' : route.answerParam === '1' ? '1' : '')
     : (route.answer ? '1' : ''),
 });
 const routeKey = (url = location.href) => {
   const state = readRoute(url);
-  return JSON.stringify([state.grade, state.mode, state.view, state.chapter, state.paper, state.question, state.marks, state.year]);
+  return JSON.stringify([state.grade, state.mode, state.view, state.chapter, state.paper, state.question, state.marks, state.year, state.difficulty]);
 };
 
 function el(tag, value, cls) {
@@ -213,14 +214,18 @@ const selectedChapter = id => catalogue.practice?.index.chapters.find(c => Strin
 const selectedPaper = id => catalogue.papers?.find(p => paperId(p) === String(id) || String(p.year) === String(id));
 const paperState = paper => ({ paper: paperId(paper) });
 const chapterState = (chapter, filters = {}) => ({ view: 'chapters', chapter: chapter?.id, ...filters });
-const filters = () => ({ marks: route.marks, year: route.year });
+const filters = () => ({ marks: route.marks, year: route.year, difficulty: route.difficulty });
+const difficultyOf = q => Object.hasOwn(window.TriggleGrade12ExamLevels || {}, q.id)
+  ? window.TriggleGrade12ExamLevels[q.id]
+  : window.TriggleGrade12Question.level(q.difficulty);
 const listState = chapter => chapterState(chapter, filters());
 const questionState = (q, paper, chapter) => ({ ...(chapter ? listState(chapter) : paperState(paper)), question: q.id });
 const pdfHref = (paper, page) => pdf.href(paper, page);
 const availableInPaper = paper => ordered(officialQuestions().filter(q => q.year === paper.year && hasWorked(q)));
 const inChapter = chapter => officialQuestions().filter(q => q.chapter === chapter.id);
 const chapterResults = chapter => inChapter(chapter).filter(q =>
-  (!route.year || String(q.year) === route.year) && (!route.marks || String(q.marks) === route.marks))
+  (!route.year || String(q.year) === route.year) && (!route.marks || String(q.marks) === route.marks) &&
+  (!route.difficulty || difficultyOf(q) === route.difficulty))
   .sort((a, b) => a.marks - b.marks || b.year - a.year ||
     questionOrder.compare(a.number, b.number) || a.id.localeCompare(b.id));
 const options = () => lang === 'ta' ? ['அ', 'ஆ', 'இ', 'ஈ'] : ['a', 'b', 'c', 'd'];
@@ -394,16 +399,21 @@ function papersPage() {
   setPage(isGrade12() ? t.g12.heading : t.heading, body);
 }
 
+function grade12QuestionHeading(q) {
+  const number = el('span', t.question(q.number));
+  return window.TriggleGrade12Question.heading(q.chapter, number, difficultyOf(q), lang);
+}
+
 function questionMetadata(q, session, showNumber = true) {
   const metadata = el('span', null, 'ep-meta ep-muted');
   metadata.append(el('span', session));
-  if (showNumber) metadata.append(el('span', t.question(q.number)));
+  if (showNumber && !isGrade12()) metadata.append(el('span', t.question(q.number)));
   metadata.append(el('span', t.marks(q.marks)));
   if (isGrade12() && showNumber && (q.requirement === 'choose_one_alternative' || (q.requirement === 'compulsory' && q.marks > 1))) {
     metadata.append(el('span', t.g12.requirement[q.requirement]));
   }
   const level = q.difficulty;
-  if (level && Object.hasOwn(t.difficulty, level)) {
+  if (!isGrade12() && level && Object.hasOwn(t.difficulty, level)) {
     const tag = el('span', t.difficulty[level], `ep-difficulty ep-difficulty-${level}`);
     tag.setAttribute('aria-label', `${t.estimatedDifficulty} — ${tag.textContent}`);
     metadata.append(tag);
@@ -423,10 +433,12 @@ function questionList(rows, chapter, paper) {
       ? prompt[lang].replace(/\{\{(\d+)\}\}/g, (_, offset) => prompt.notation[Number(offset)].fallback)
       : t.pdfTask(q.number);
     const metadata = questionMetadata(q, session);
+    const header = isGrade12() ? grade12QuestionHeading(q) : null;
+    if (header) anchor.append(header);
     if (prompt?.[lang]) {
       const preview = el('span', task, 'ep-preview');
       if (prompt.notation?.length) preview.dataset.pendingPreview = '';
-      anchor.setAttribute('aria-label', [task, ...Array.from(metadata.children, node =>
+      anchor.setAttribute('aria-label', [task, ...(header ? [t.question(q.number), window.TriggleGrade12Question.label(difficultyOf(q), lang)].filter(Boolean) : []), ...Array.from(metadata.children, node =>
         node.getAttribute('aria-label') || node.textContent)].join(' · '));
       anchor.append(preview);
     } else if (isGrade12()) {
@@ -435,7 +447,7 @@ function questionList(rows, chapter, paper) {
         : t.pdfOnly;
       metadata.append(el('span', status));
       anchor.append(el('span', task, 'ep-preview'));
-      anchor.setAttribute('aria-label', [task, ...Array.from(metadata.children, node =>
+      anchor.setAttribute('aria-label', [task, ...(header ? [t.question(q.number), window.TriggleGrade12Question.label(difficultyOf(q), lang)].filter(Boolean) : []), ...Array.from(metadata.children, node =>
         node.getAttribute('aria-label') || node.textContent)].join(' · '));
     }
     anchor.append(metadata, icon('next'));
@@ -530,7 +542,7 @@ function chapterFilters(chapter, rows) {
   const values = [...new Set(inChapter(chapter).map(q => q.marks))].sort((a, b) => a - b);
   for (const mark of ['', ...values]) {
     const label = mark ? String(mark) : t.all;
-    const anchor = internal(label, chapterState(chapter, { year: route.year, marks: mark }), 'ep-filter-link');
+    const anchor = internal(label, chapterState(chapter, { ...filters(), marks: mark }), 'ep-filter-link');
     if (mark) anchor.setAttribute('aria-label', t.marks(mark));
     anchor.dataset.filterMarks = String(mark);
     if (String(mark) === route.marks) {
@@ -554,31 +566,53 @@ function chapterFilters(chapter, rows) {
   }
   year.value = route.year;
   year.addEventListener('change', () => {
-    navigate(internal('', chapterState(chapter, { marks: route.marks, year: year.value })), 'epYear');
+    navigate(internal('', chapterState(chapter, { ...filters(), year: year.value })), 'epYear');
   });
   const years = el('div', null, 'ep-year-filter');
   const selectShell = el('span', null, 'ep-year-select');
   selectShell.append(year);
   years.append(yearLabel, selectShell);
-  if (rows.length && (route.year || route.marks)) years.append(internal(t.clearFilters, chapterState(chapter), 'ep-text-link'));
   box.append(marks, years);
+  if (isGrade12()) {
+    const difficulty = el('select');
+    difficulty.id = 'epDifficulty';
+    const label = el('label', lang === 'ta' ? 'கடினநிலை' : 'Difficulty', 'ep-filter-label');
+    label.htmlFor = difficulty.id;
+    const header = window.TriggleGrade12Question;
+    difficulty.add(new Option(t.all, ''));
+    for (const level of header.levels) difficulty.add(new Option(header.label(level, lang), level));
+    difficulty.value = route.difficulty;
+    difficulty.addEventListener('change', () => {
+      navigate(internal('', chapterState(chapter, { ...filters(), difficulty: difficulty.value })), difficulty.id);
+    });
+    const shell = el('span', null, 'ep-year-select');
+    shell.append(difficulty);
+    const field = el('div', null, 'ep-year-filter');
+    field.append(label, shell);
+    box.append(field);
+  }
+  if (rows.length && (route.year || route.marks || route.difficulty)) {
+    const clear = internal(t.clearFilters, chapterState(chapter), 'ep-text-link');
+    if (isGrade12()) box.append(clear);
+    else years.append(clear);
+  }
   return box;
 }
 
 function chapterPage(chapter) {
   const rows = chapterResults(chapter);
-  const extra = route.year || route.marks ? [] : related().filter(item => practiceChapter(item) === chapter.id && item.question[lang]);
+  const extra = route.year || route.marks || route.difficulty ? [] : related().filter(item => practiceChapter(item) === chapter.id && item.question[lang]);
   const filters = chapterFilters(chapter, rows);
   const count = el('p', t.results(rows.length), 'ep-chapter-count');
   const body = [filters, count];
   if (isGrade12()) {
     const all = inChapter(chapter);
-    if (!route.year && !route.marks) count.textContent = t.g12.count(all.length, chapter.tasks, all.filter(hasWorked).length);
+    if (!route.year && !route.marks && !route.difficulty) count.textContent = t.g12.count(all.length, chapter.tasks, all.filter(hasWorked).length);
     body.splice(0, 2, count, el('p', t.g12.relatedBasis, 'ep-muted'), filters);
   }
   if (!rows.length) {
     const empty = message(t.empty);
-    if (route.year || route.marks) empty.append(internal(t.clearFilters, chapterState(chapter), 'ep-text-link'));
+    if (route.year || route.marks || route.difficulty) empty.append(internal(t.clearFilters, chapterState(chapter), 'ep-text-link'));
     body.push(empty);
   }
   for (const mark of new Set(rows.map(q => q.marks))) {
@@ -903,6 +937,7 @@ function questionPage(q, paper, chapter) {
   const crumbs = chapter ? [[examClass()], [t.allChapters, chapterState()], [t.returnList, listState(chapter)]]
     : [[examClass()], ...(grade12 ? [[t.allChapters, chapterState()]] : []), [t.backPaper, paperState(paper)]];
   setPage(t.question(q.number), body, crumbs);
+  if (grade12) $('epHeading').replaceChildren(grade12QuestionHeading(q));
 }
 
 function originalPractice(item, chapter) {

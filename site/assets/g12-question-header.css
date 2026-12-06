@@ -1,0 +1,48 @@
+.g12-question-header {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .2rem .45rem;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  vertical-align: middle;
+}
+
+.g12-question-icon {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  inline-size: 1.65rem;
+  block-size: 1.65rem;
+  border-radius: .48rem;
+  color: var(--chapter-ink, #475569);
+  background: var(--chapter-tint, #eef2f6);
+}
+
+.g12-question-icon svg { inline-size: 1.12rem; block-size: 1.12rem; }
+.g12-question-icon[data-chapter="1"] { --chapter-ink: #4c4695; --chapter-tint: #eeedf8; }
+.g12-question-icon[data-chapter="2"] { --chapter-ink: #235b94; --chapter-tint: #e8f1fb; }
+.g12-question-icon[data-chapter="3"] { --chapter-ink: #8a4a2e; --chapter-tint: #fbede3; }
+.g12-question-icon[data-chapter="4"] { --chapter-ink: #6a4193; --chapter-tint: #f3ebfa; }
+.g12-question-icon[data-chapter="5"] { --chapter-ink: #23656c; --chapter-tint: #e7f3f2; }
+.g12-question-icon[data-chapter="6"] { --chapter-ink: #864d0c; --chapter-tint: #f9efd9; }
+.g12-question-icon[data-chapter="7"] { --chapter-ink: #9a3e56; --chapter-tint: #faeaf0; }
+.g12-question-icon[data-chapter="8"] { --chapter-ink: #446b2c; --chapter-tint: #edf4e4; }
+.g12-question-icon[data-chapter="9"] { --chapter-ink: #2c7062; --chapter-tint: #e6f5ef; }
+.g12-question-icon[data-chapter="10"] { --chapter-ink: #325d80; --chapter-tint: #e8f0f7; }
+.g12-question-icon[data-chapter="11"] { --chapter-ink: #784b85; --chapter-tint: #f4edf6; }
+.g12-question-icon[data-chapter="12"] { --chapter-ink: #8a5350; --chapter-tint: #f8ecea; }
+
+.g12-difficulty {
+  display: inline-block;
+  border-radius: 999px;
+  padding: .12rem .45rem;
+  font-size: .75rem;
+  font-weight: 650;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+.g12-difficulty[data-level="easy"] { background: #e7f3e9; color: #285638; }
+.g12-difficulty[data-level="medium"] { background: #fff2d9; color: #6b4813; }
+.g12-difficulty[data-level="hard"] { background: #fae8e9; color: #862e3a; }

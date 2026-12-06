@@ -33,10 +33,14 @@ def run(build,shots):
             p.on('pageerror',lambda e:errors.append(str(e)))
             p.on('request',lambda r:external.append(r.url) if not r.url.startswith(url) else None)
             p.goto(url);p.locator('a[href="#chapter-1"]').tap();p.locator('a[href="#ex-1.6"]').tap()
+            entries = p.locator('.exercise-grid .link')
+            assert entries.locator('.g12-question-icon[data-chapter="1"]').count() == entries.count()
             p.locator('a[href="#g12-ch1-ex1.6-q2-ii"]').tap()
+            assert p.locator('.question-heading .g12-difficulty[data-level="hard"]').inner_text() == 'Hard'
             p.locator('summary').tap();assert p.locator('#deep').get_attribute('open') is not None
             p.locator('#language').tap();assert p.locator('#deep').get_attribute('open') is not None
             assert p.locator('html').get_attribute('lang')=='ta'
+            assert p.locator('.question-heading .g12-difficulty[data-level="hard"]').inner_text() == 'கடினம்'
             p.locator('#language').tap()
             # Render every record and its full workings. Collect errors inside the page to
             # capture orphaned math blocks and restore direct-link navigation on failure.

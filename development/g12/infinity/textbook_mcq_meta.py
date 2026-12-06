@@ -303,6 +303,46 @@ CHALLENGE_IDS = {
     "g12-ch12-ex12.3-q4", "g12-ch12-ex12.3-q6", "g12-ch12-ex12.3-q14", "g12-ch12-ex12.3-q18", "g12-ch12-ex12.3-q20",
 }
 
+STANDARD_IDS = {
+    "g12-ch1-ex1.8-q2", "g12-ch1-ex1.8-q4", "g12-ch1-ex1.8-q5", "g12-ch1-ex1.8-q7",
+    "g12-ch1-ex1.8-q8", "g12-ch1-ex1.8-q9", "g12-ch1-ex1.8-q13", "g12-ch1-ex1.8-q16",
+    "g12-ch1-ex1.8-q17", "g12-ch1-ex1.8-q20", "g12-ch1-ex1.8-q24",
+    "g12-ch2-ex2.9-q2", "g12-ch2-ex2.9-q3", "g12-ch2-ex2.9-q6", "g12-ch2-ex2.9-q7",
+    "g12-ch2-ex2.9-q10", "g12-ch2-ex2.9-q13", "g12-ch2-ex2.9-q14", "g12-ch2-ex2.9-q15",
+    "g12-ch2-ex2.9-q17", "g12-ch2-ex2.9-q19", "g12-ch2-ex2.9-q20", "g12-ch2-ex2.9-q21",
+    "g12-ch2-ex2.9-q24",
+    "g12-ch3-ex3.7-q4", "g12-ch3-ex3.7-q5", "g12-ch3-ex3.7-q6", "g12-ch3-ex3.7-q9",
+    "g12-ch4-ex4.6-q3", "g12-ch4-ex4.6-q4", "g12-ch4-ex4.6-q6", "g12-ch4-ex4.6-q8",
+    "g12-ch4-ex4.6-q9", "g12-ch4-ex4.6-q13", "g12-ch4-ex4.6-q14", "g12-ch4-ex4.6-q18",
+    "g12-ch4-ex4.6-q19",
+    "g12-ch5-ex5.6-q1", "g12-ch5-ex5.6-q2", "g12-ch5-ex5.6-q3", "g12-ch5-ex5.6-q4",
+    "g12-ch5-ex5.6-q9", "g12-ch5-ex5.6-q10", "g12-ch5-ex5.6-q11", "g12-ch5-ex5.6-q15",
+    "g12-ch5-ex5.6-q17", "g12-ch5-ex5.6-q19", "g12-ch5-ex5.6-q22", "g12-ch5-ex5.6-q24",
+    "g12-ch6-ex6.10-q5", "g12-ch6-ex6.10-q7", "g12-ch6-ex6.10-q8", "g12-ch6-ex6.10-q9",
+    "g12-ch6-ex6.10-q16", "g12-ch6-ex6.10-q17", "g12-ch6-ex6.10-q18", "g12-ch6-ex6.10-q22",
+    "g12-ch6-ex6.10-q23", "g12-ch6-ex6.10-q25",
+    "g12-ch7-ex7.10-q1", "g12-ch7-ex7.10-q6", "g12-ch7-ex7.10-q8", "g12-ch7-ex7.10-q9",
+    "g12-ch7-ex7.10-q11", "g12-ch7-ex7.10-q13", "g12-ch7-ex7.10-q16", "g12-ch7-ex7.10-q19",
+    "g12-ch8-ex8.8-q2", "g12-ch8-ex8.8-q4", "g12-ch8-ex8.8-q11", "g12-ch8-ex8.8-q14",
+    "g12-ch9-ex9.10-q4", "g12-ch9-ex9.10-q9", "g12-ch9-ex9.10-q10", "g12-ch9-ex9.10-q12",
+    "g12-ch9-ex9.10-q15", "g12-ch9-ex9.10-q17", "g12-ch9-ex9.10-q19",
+    "g12-ch10-ex10.9-q2", "g12-ch10-ex10.9-q5", "g12-ch10-ex10.9-q6", "g12-ch10-ex10.9-q8",
+    "g12-ch10-ex10.9-q13", "g12-ch10-ex10.9-q14", "g12-ch10-ex10.9-q15", "g12-ch10-ex10.9-q16",
+    "g12-ch10-ex10.9-q21", "g12-ch10-ex10.9-q25",
+    "g12-ch11-ex11.6-q1", "g12-ch11-ex11.6-q4", "g12-ch11-ex11.6-q6", "g12-ch11-ex11.6-q9",
+    "g12-ch11-ex11.6-q12", "g12-ch11-ex11.6-q14", "g12-ch11-ex11.6-q17", "g12-ch11-ex11.6-q20",
+    "g12-ch12-ex12.3-q5", "g12-ch12-ex12.3-q7", "g12-ch12-ex12.3-q8", "g12-ch12-ex12.3-q13",
+    "g12-ch12-ex12.3-q15", "g12-ch12-ex12.3-q16",
+}
+
+assert not (FOUNDATION_IDS & STANDARD_IDS or FOUNDATION_IDS & CHALLENGE_IDS or STANDARD_IDS & CHALLENGE_IDS)
+MCQ_DIFFICULTIES = {
+    **dict.fromkeys(FOUNDATION_IDS, "foundation"),
+    **dict.fromkeys(STANDARD_IDS, "standard"),
+    **dict.fromkeys(CHALLENGE_IDS, "challenge"),
+}
+assert MCQ_DIFFICULTIES.keys() == CONCEPT_MAP.keys()
+
 # Concept-specific diagnostic distractor checks for all 53 Grade 12 concepts (34 new + 19 legacy)
 CONCEPT_CHECKS = {
     # Chapter 1 (1 new + 10 legacy)
@@ -585,14 +625,9 @@ def build_textbook_meta(rows, holds):
         assert qid in CONCEPT_MAP, f"Missing concept tag for textbook MCQ {qid}"
         concept = CONCEPT_MAP[qid]
         assert concept in CONCEPT_CHECKS, f"Missing concept check for {concept}"
-        difficulty = (
-            "foundation" if qid in FOUNDATION_IDS
-            else "challenge" if qid in CHALLENGE_IDS
-            else "standard"
-        )
         meta[qid] = {
             "concept": concept,
-            "difficulty": difficulty,
+            "difficulty": MCQ_DIFFICULTIES[qid],
             "hint": _safe_hint(row, concept),
             "held": qid in holds,
             "holdReason": holds.get(qid),

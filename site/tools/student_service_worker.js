@@ -20,6 +20,8 @@ const examAssetPaths = new Set([
   './exam-papers/student.css', './exam-papers/student.js',
   './exam-papers/student-copy.js', './exam-papers/practice-availability.js',
   './exam-papers/pdf-links.js',
+  './assets/g12-question-header.css', './assets/g12-question-header.js',
+  './exam-papers/spectrum-levels.js',
   './assets/vendor/katex/katex.min.css', './assets/vendor/katex/katex.min.js',
   './assets/discovery.css', './assets/bond-light.css', './assets/ver-glyph.css',
   './assets/math-typesetting.css', './assets/math-notation.js', './data/curriculum.js',

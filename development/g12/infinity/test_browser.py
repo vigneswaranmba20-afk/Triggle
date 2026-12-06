@@ -147,6 +147,8 @@ def check(url, screenshots, axe=None):
         page.get_by_role("radio", name="Exam · 10 questions", exact=True).check()
         start()
         expect(rows()).to_have_count(1)
+        expect(rows().locator('.g12-question-icon[data-chapter="1"]')).to_have_count(1)
+        expect(rows().locator('.g12-difficulty')).to_be_visible()
         expect(page.locator(".practice-navigation button").first).to_be_disabled()
         expect(rows().locator("input")).to_have_count(4)
         forbidden = ".practice-hint, .infinity-result, .practice-reasoning, .option-state, [data-correct]"

@@ -439,7 +439,16 @@ function exercise(ex){
     heading
   );
   const g=grid();g.classList.add('exercise-grid');g.setAttribute('aria-label',T('Exercise questions','பயிற்சி வினாக்கள்'));root.append(g);
-  for(const q of items)g.append(link(T('Question ','வினா ')+partLabel(q.key),q.id));
+  for (const q of items) {
+    const questionLink = link('', q.id);
+    questionLink.append(textbookQuestionHeading(q));
+    g.append(questionLink);
+  }
+}
+
+function textbookQuestionHeading(q) {
+  const number = T('Question ', 'வினா ') + partLabel(q.key);
+  return window.TriggleGrade12Question.heading(chapterOf(q), number, q.difficulty, lang);
 }
 
 function questionNav(q,top=false){
@@ -487,7 +496,11 @@ function answerOptions(q){
 
 function question(q,keepOpen=false){
   const ch=chapterOf(q);
-  const items=questions.filter(x=>x.exercise===q.exercise),heading=el('div','','question-heading');heading.append(el('h1',T('Question ','வினா ')+partLabel(q.key)),el('p',(items.indexOf(q)+1)+' / '+items.length,'question-position'));
+  const items = questions.filter(x => x.exercise === q.exercise);
+  const heading = el('div', '', 'question-heading');
+  const title = el('h1', T('Question ', 'வினா ') + partLabel(q.key));
+  const metadata = window.TriggleGrade12Question.heading(ch, title, q.difficulty, lang, 'div');
+  heading.append(metadata, el('p', (items.indexOf(q) + 1) + ' / ' + items.length, 'question-position'));
   root.append(
     breadcrumb([
       {label:T('Class 12','வகுப்பு 12'),hash:'home'},
