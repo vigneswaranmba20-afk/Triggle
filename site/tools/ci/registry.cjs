@@ -5,6 +5,7 @@ const path = require('node:path');
 const {createHash} = require('node:crypto');
 const legacy = require('../run_browser_shard.cjs');
 const g12 = require('./g12-inventory.cjs');
+const baseline = require('./timing-baseline.json');
 const {scripts} = require('../../../package.json');
 
 const root = path.resolve(__dirname, '../../..');
@@ -64,16 +65,18 @@ for (const command of legacy.commands) {
   const file = path.basename(match[1]);
   const area = domain(command);
   const engines = dualEngine.has(file) ? ['chromium', 'webkit'] : ['chromium'];
-  add('browser', command, legacy.weights[file] ?? (dualEngine.has(file) ? 120 : 30),
+  const timed = baseline.seconds[match[1]];
+  const estimate = Number.isFinite(timed) && timed > 0 ? timed : legacy.weights[file];
+  add('browser', command, estimate ?? (dualEngine.has(file) ? 120 : 30),
     [area], gradeInputs[area], engines);
 }
 for (const command of scriptCommands('test:webkit')) {
   const area = domain(command);
-  add('browser', command, 85, [area], gradeInputs[area], ['webkit']);
+  add('browser', command, command.includes('test_g10_ch5_line_figures') ? 74 : 85, [area], gradeInputs[area], ['webkit']);
 }
 add('browser', 'node site/tools/test_g9_adaptive_dock_browser.cjs', 25, ['g9'], gradeInputs.g9, ['chromium']);
 add('browser', 'node site/tools/test_speedguard.cjs --browser', 18, ['smoke'], ['site/'], ['chromium']);
-add('browser', 'node site/tools/test_g12_matrix_concepts_browser.cjs', 30, ['g12-reader'], gradeInputs['g12-reader'], ['chromium']);
+add('browser', 'node site/tools/test_g12_matrix_concepts_browser.cjs', 62, ['g12-reader'], gradeInputs['g12-reader'], ['chromium']);
 add('browser', 'bash ' + taskScript + ' infinity-webkit', 40, ['g12-infinity'], ['development/g12/'], ['webkit']);
 add('browser', 'bash ' + taskScript + ' pages', 118, ['smoke', 'pages'], ['site/', 'development/g12/'], ['chromium'], 'pages-staged');
 add('security', 'npm run test:security', 45, ['security'], ['teacher-review/', 'site/tools/test_teacher_security.cjs']);

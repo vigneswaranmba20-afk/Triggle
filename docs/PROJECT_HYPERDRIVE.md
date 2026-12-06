@@ -8,7 +8,7 @@ The workflow records an Express, Precision, Fortress or Release projection and r
 
 The PR plan checks GitHub's actual candidate merge and resolves its merge base. The base must have a verified main publication for a narrowed projection. A push compares against a successful, applicable main revision with verified Pages and Cloudflare publication. A force push, unavailable history or unsupported diff falls back to the full inventory. Change entries include both sides of renames and the file modes. Unknown paths and mode changes receive full coverage.
 
-The registry derives the complete Chromium, WebKit and unit commands from `package.json`. It also inventories staged browser/offline checks, Firestore, and the Grade 12 math, exam, build, authentication, reader, offline and INFINITY domains. WebKit command variants have distinct IDs. The browser matrix uses bounded longest-processing-time scheduling with up to four runners and at most two WebKit lanes. Only performance data from successful main publication runs is eligible as history. Missing or invalid timing data uses conservative defaults.
+The registry derives the complete Chromium, WebKit and unit commands from `package.json`. It also inventories staged browser/offline checks, Firestore, and the Grade 12 math, exam, build, authentication, reader, offline and INFINITY domains. WebKit command variants have distinct IDs. The browser matrix uses bounded longest-processing-time scheduling with up to four runners and at most two WebKit lanes. Only performance data from successful main publication runs is eligible as history. Missing or invalid timing data uses the checked-in timings from published main run 47590511273 and conservative defaults for new tests.
 
 ## Manual audit and reproduction
 
