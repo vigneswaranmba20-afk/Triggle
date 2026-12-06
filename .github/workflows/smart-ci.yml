@@ -16,6 +16,9 @@ on:
 permissions:
   contents: read
 
+env:
+  HYPERDRIVE_FORCE_FULL: ${{ vars.HYPERDRIVE_FORCE_FULL }}
+
 concurrency:
   group: triggle-quality-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}-${{ inputs.audit || 'default' }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
@@ -31,6 +34,7 @@ jobs:
       matrix: ${{ steps.plan.outputs.matrix }}
       plan_hash: ${{ steps.plan.outputs.plan_hash }}
       release: ${{ steps.plan.outputs.release }}
+      targeted: ${{ steps.plan.outputs.targeted }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -268,6 +272,7 @@ jobs:
         run: test "$PLAN" = success
       - uses: actions/checkout@v4
         with:
+          fetch-depth: ${{ needs.plan.outputs.targeted == 'true' && '0' || '1' }}
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:

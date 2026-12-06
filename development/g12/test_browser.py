@@ -6,7 +6,7 @@ import json
 import os
 from pathlib import Path
 import threading
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 
 class Silent(SimpleHTTPRequestHandler):
     def log_message(self,*args):
@@ -17,6 +17,28 @@ def check(page):
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
     for node in page.locator('main .formula:visible').all():
         assert node.evaluate('e=>e.scrollWidth<=e.clientWidth+1 || (e.scrollWidth>e.clientWidth && getComputedStyle(e).overflowX==="auto")')
+
+
+def check_changed_difficulty(page, url):
+    changed = json.loads(os.environ.get('HYPERDRIVE_G12_DIFFICULTY_IDS', '[]'))
+    if not changed:
+        return
+    authored = json.loads((Path(__file__).parent / 'edition2025/difficulty.json').read_text())['levels']
+    names = {'easy': ('Easy', 'எளிது'), 'medium': ('Medium', 'நடுத்தரம்'),
+             'hard': ('Hard', 'கடினம்')}
+    badge = page.locator('.question-heading .g12-difficulty')
+    for index, lang in enumerate(('en', 'ta')):
+        if page.locator('html').get_attribute('lang') != lang:
+            page.locator('#language').tap()
+        for qid in changed:
+            page.goto(url + '#' + qid)
+            page.wait_for_function('(id)=>document.querySelector("main").dataset.route===id', arg=qid)
+            level = authored[qid]
+            expect(badge).to_have_attribute('data-level', level)
+            expect(badge).to_have_text(names[level][index])
+            expect(badge).to_be_visible()
+    print(f'PASS all {len(changed)} changed difficulty labels in English and Tamil', flush=True)
+
 
 def run(build,shots):
     server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Silent,directory=str(build)))
@@ -42,6 +64,7 @@ def run(build,shots):
             assert p.locator('html').get_attribute('lang')=='ta'
             assert p.locator('.question-heading .g12-difficulty[data-level="hard"]').inner_text() == 'கடினம்'
             p.locator('#language').tap()
+            check_changed_difficulty(p, url)
             # Render every record and its full workings. Collect errors inside the page to
             # capture orphaned math blocks and restore direct-link navigation on failure.
             for lang in ['en','ta']:

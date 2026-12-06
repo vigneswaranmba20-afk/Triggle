@@ -5,6 +5,9 @@ const {root, tasks} = require('./registry.cjs');
 
 const validSha = sha => typeof sha === 'string' && /^[a-f0-9]{40}$/.test(sha) && !/^0+$/.test(sha);
 const utf8 = new TextDecoder('utf-8', {fatal: true});
+const difficultyPath = 'development/g12/edition2025/difficulty.json';
+const difficultyLevels = new Set(['easy', 'medium', 'hard']);
+const questionId = /^g12-ch(?:[1-9]|1[0-2])-[a-z0-9.-]+$/;
 
 function git(args) {
   return execFileSync('git', args, {cwd: root, maxBuffer: 16 * 1024 * 1024, stdio: ['ignore', 'pipe', 'pipe']});
@@ -63,6 +66,49 @@ function diff(base, candidate) {
   return parseDiff(git(['diff', '--raw', ...args]), git(['diff', '--numstat', ...args]));
 }
 
+function isDifficultyEdit(changes) {
+  if (changes.length !== 1) return false;
+  const {status, paths, fromMode, toMode, binary} = changes[0];
+  return status === 'M' && paths.length === 1 && paths[0] === difficultyPath &&
+    fromMode === '100644' && toMode === '100644' && binary === false;
+}
+
+function difficultyDocument(text) {
+  const data = JSON.parse(text);
+  // Canonical encoding also rejects duplicate keys before JSON.parse can
+  // collapse them into a single decision.
+  if (JSON.stringify(data, null, 2) + '\n' !== text ||
+      !data || Object.keys(data).sort().join(',') !== 'levels,review') {
+    throw Error('Noncanonical difficulty document');
+  }
+  for (const values of [data.levels, data.review]) {
+    if (!values || Object.getPrototypeOf(values) !== Object.prototype ||
+        Object.keys(values).some(key => !questionId.test(key))) {
+      throw Error('Invalid difficulty record IDs');
+    }
+  }
+  if (Object.values(data.levels).some(value => !difficultyLevels.has(value)) ||
+      Object.values(data.review).some(value => typeof value !== 'string' || !value.trim())) {
+    throw Error('Invalid difficulty decisions');
+  }
+  return data;
+}
+
+function difficultyEdits(base, candidate, changes, blob = sha => utf8.decode(git(['show', sha + ':' + difficultyPath]))) {
+  if (!validSha(base) || !validSha(candidate) || !isDifficultyEdit(changes)) return [];
+  try {
+    const before = difficultyDocument(blob(base));
+    const after = difficultyDocument(blob(candidate));
+    const ids = Object.keys(before.levels).sort();
+    if (JSON.stringify(before.review) !== JSON.stringify(after.review) ||
+        ids.length !== Object.keys(after.levels).length ||
+        ids.some(id => !Object.hasOwn(after.levels, id))) return [];
+    return ids.filter(id => before.levels[id] !== after.levels[id]);
+  } catch {
+    return [];
+  }
+}
+
 function cacheRevisionOnly(file, base, candidate) {
   try {
     const replaceRevision = sha => utf8.decode(git(['show', sha + ':' + file]))
@@ -85,7 +131,7 @@ function classify(changes, base, candidate) {
       unresolved.add('Divergent file identity or mode: ' + file);
     }
 
-    if (file === 'development/g12/edition2025/difficulty.json' && !change.binary) {
+    if (file === difficultyPath && !change.binary) {
       reasons.add('Class 12 difficulty feeds the reader, exam filters and INFINITY. Keep all Class 12 domains.');
       domains.add('g12');
     } else if (file === 'development/g12/web/reader.css' && !change.binary) {
@@ -117,4 +163,4 @@ function classify(changes, base, candidate) {
   return {tier, domains: [...domains], reasons: [...reasons], ids: selection.map(task => task.id)};
 }
 
-module.exports = {ancestor, classify, diff, git, parseDiff, resolveCommit, validSha};
+module.exports = {ancestor, classify, diff, difficultyEdits, git, isDifficultyEdit, parseDiff, questionId, resolveCommit, validSha};

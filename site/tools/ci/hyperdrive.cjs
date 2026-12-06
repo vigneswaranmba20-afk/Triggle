@@ -6,14 +6,14 @@ const path = require('node:path');
 const {createHash} = require('node:crypto');
 const {spawnSync} = require('node:child_process');
 const {tasks, byId, digest, root} = require('./registry.cjs');
-const {ancestor, classify, diff, git, resolveCommit, validSha} = require('./change-plan.cjs');
+const {ancestor, classify, diff, difficultyEdits, git, isDifficultyEdit, questionId, resolveCommit, validSha} = require('./change-plan.cjs');
 const {discover, jobTimes} = require('./github-history.cjs');
 const {schedule, runner, maxLanes, validDuration} = require('./schedule.cjs');
 
 const fixed = ['core', 'security', 'g12-preview'];
 const render = 'bash site/tools/ci/tasks.sh trace-render';
 const traceInput = /^(\.github\/workflows\/trace-video-|site\/tools\/trace_video_|site\/video-factory\/)/;
-const browser = tasks.filter(task => task.group === 'browser');
+const targeted = 'grade-12-difficulty';
 const hash = input => createHash('sha256').update(input).digest('hex');
 const json = file => JSON.parse(fs.readFileSync(file, 'utf8'));
 const write = (file, value) => fs.writeFileSync(file, JSON.stringify(value, null, 2) + '\n');
@@ -62,7 +62,33 @@ function needsRender(changes, fallback, event) {
     changes.some(change => change.paths.some(file => traceInput.test(file)));
 }
 
-function createPlan(ctx, provenance, mode = 'web', diffChanges = diff) {
+function canTarget(ctx, mode, base, fallback, changes, forceFull) {
+  return !forceFull && mode === 'web' && ['pull_request', 'push'].includes(ctx.event) &&
+    Boolean(base) && !fallback && isDifficultyEdit(changes);
+}
+
+function selectedTasks(projection, strategy, shouldRender) {
+  const projected = new Set(projection.ids);
+  return tasks.filter(task =>
+    (strategy !== targeted || projected.has(task.id) || task.group === 'security') &&
+    (task.id !== render || shouldRender));
+}
+
+function exclusionsFor(selected, projection, strategy, shouldRender) {
+  const included = new Set(selected.map(task => task.id));
+  const projected = new Set(projection.ids);
+  return tasks.filter(task => {
+    if (strategy === targeted) return !included.has(task.id);
+    return !projected.has(task.id) || !included.has(task.id);
+  }).map(task => ({
+    id: task.id,
+    reason: task.id === render && !shouldRender ? 'No TRACE factory input changed' :
+      strategy === targeted ? 'Outside the audited Grade 12 difficulty scope' : 'Outside projected domains only',
+  }));
+}
+
+function createPlan(ctx, provenance, mode = 'web', options = {}) {
+  const {diffChanges = diff, readDifficulty, forceFull = false} = options;
   assert(['web', 'android'].includes(mode), 'Unknown audit type');
   assert(mode !== 'android' || ctx.event === 'workflow_dispatch', 'Android audit requires a manual dispatch');
   let base = provenance.baseline;
@@ -81,20 +107,25 @@ function createPlan(ctx, provenance, mode = 'web', diffChanges = diff) {
   if (fallback) projection.reasons.unshift(fallback);
   if (mode === 'android') projection.tier = 'Release';
 
+  const changedDifficultyIds = canTarget(ctx, mode, base, fallback, changes, forceFull) ?
+    difficultyEdits(base.sha, ctx.sha, changes, readDifficulty) : [];
+  const strategy = changedDifficultyIds.length ? targeted : 'shadow';
   const shouldRender = needsRender(changes, fallback, ctx.event);
+  const selected = selectedTasks(projection, strategy, shouldRender);
   const lanes = fixed.map(id => ({
     id, setupClass: id === 'g12-preview' ? 'chromium-python' : 'tooling', seconds: null,
-    tests: tasks.filter(task => task.group === id && (task.id !== render || shouldRender)).map(task => task.id),
+    tests: selected.filter(task => task.group === id).map(task => task.id),
   }));
-  const assigned = schedule(browser, provenance.history);
+  // Two browser lanes fit under the measured Grade 12 preview critical path
+  // for this scope, so another copy of browser setup does not buy gate time.
+  const assigned = schedule(selected.filter(task => task.group === 'browser'), provenance.history,
+    strategy === targeted ? 2 : maxLanes);
   lanes.push(...assigned.lanes);
-  const projected = new Set(projection.ids);
   return {
     version: 1, ...ctx, mode, digest,
-    strategy: 'shadow', base, fallback, changes, projection,
+    strategy, base, fallback, changes, projection, changedDifficultyIds,
     lanes, render: shouldRender,
-    exclusions: tasks.filter(task => !projected.has(task.id) || (task.id === render && !shouldRender))
-      .map(task => ({id: task.id, reason: task.id === render ? 'No TRACE factory input changed' : 'Outside projected domains only'})),
+    exclusions: exclusionsFor(selected, projection, strategy, shouldRender),
   };
 }
 
@@ -103,10 +134,10 @@ function expectedJobs(plan) {
     'android-audit': plan.mode === 'android' ? 'success' : 'skipped'};
 }
 
-function verifyPlan(plan, ctx) {
+function verifyPlan(plan, ctx, {forceFull = false} = {}) {
   assert.equal(plan.version, 1);
   assert.equal(plan.digest, digest);
-  assert.equal(plan.strategy, 'shadow');
+  assert(['shadow', targeted].includes(plan.strategy), 'Unknown execution strategy');
   assert(['web', 'android'].includes(plan.mode));
   assert(plan.mode !== 'android' || ctx.event === 'workflow_dispatch');
   for (const [key, value] of Object.entries(ctx)) assert.equal(plan[key], value, 'Plan ' + key + ' mismatch');
@@ -119,7 +150,19 @@ function verifyPlan(plan, ctx) {
   if (plan.mode === 'android') projection.tier = 'Release';
   if (plan.fallback) projection.reasons.unshift(plan.fallback);
   assert.deepEqual(plan.projection, projection, 'Inconsistent shadow projection');
-  const expected = tasks.filter(task => task.id !== render || plan.render).map(task => task.id);
+  if (plan.strategy === targeted) {
+    assert(canTarget(ctx, plan.mode, plan.base, plan.fallback, plan.changes, forceFull), 'Targeted execution is ineligible');
+    assert.equal(projection.tier, 'Express');
+    assert(plan.lanes.length <= fixed.length + 2, 'Too many targeted browser lanes');
+    assert(Array.isArray(plan.changedDifficultyIds) && plan.changedDifficultyIds.length > 0 &&
+      plan.changedDifficultyIds.every(id => typeof id === 'string' && questionId.test(id)) &&
+      new Set(plan.changedDifficultyIds).size === plan.changedDifficultyIds.length, 'Missing or invalid difficulty proof');
+  } else {
+    assert.deepEqual(plan.changedDifficultyIds, []);
+  }
+  const selected = selectedTasks(projection, plan.strategy, plan.render);
+  assert.deepEqual(plan.exclusions, exclusionsFor(selected, projection, plan.strategy, plan.render));
+  const expected = selected.map(task => task.id);
   const actual = [];
   for (const [index, lane] of plan.lanes.entries()) {
     const isBrowser = index >= fixed.length;
@@ -138,6 +181,15 @@ function verifyPlan(plan, ctx) {
   }
   assert.deepEqual(actual.sort(), expected.sort(), 'Missing, extra or duplicate test assignment');
   return plan;
+}
+
+function verifyTargetedDiff(plan, readDiff = diff, readDifficulty, isAncestor = ancestor) {
+  if (plan.strategy !== targeted) return;
+  assert(isAncestor(plan.base.sha, plan.sha), 'Targeted base is not an ancestor of the candidate');
+  const actual = readDiff(plan.base.sha, plan.sha);
+  assert.deepEqual(actual, plan.changes, 'Targeted plan differs from the candidate tree');
+  assert.deepEqual(difficultyEdits(plan.base.sha, plan.sha, actual, readDifficulty), plan.changedDifficultyIds,
+    'Difficulty proof differs from the candidate tree');
 }
 
 function verifyEvidence(plan, planHash, evidence, results) {
@@ -159,14 +211,14 @@ function verifyEvidence(plan, planHash, evidence, results) {
   }
 }
 
-function loadPlan(file, ctx) {
+function loadPlan(file, ctx, forceFull) {
   assert.equal(git(['rev-parse', 'HEAD']).toString().trim(), ctx.sha, 'Checkout is not the candidate');
   const raw = fs.readFileSync(file);
   const checksum = hash(raw);
   if (process.env.GITHUB_ACTIONS === 'true' || process.env.EXPECTED_PLAN_HASH) {
     assert.equal(checksum, process.env.EXPECTED_PLAN_HASH, 'Plan artifact integrity failure');
   }
-  return {plan: verifyPlan(JSON.parse(raw), ctx), checksum};
+  return {plan: verifyPlan(JSON.parse(raw), ctx, {forceFull}), checksum};
 }
 
 function runLane(plan, checksum, laneId, target) {
@@ -178,6 +230,7 @@ function runLane(plan, checksum, laneId, target) {
   fs.mkdirSync(work, {recursive: true});
   const env = {
     ...process.env, GITHUB_SHA: plan.sha, HYPERDRIVE_WORK: work, TRIGGLE_REQUIRE_MIGRATION_HISTORY: '1',
+    HYPERDRIVE_G12_DIFFICULTY_IDS: JSON.stringify(plan.changedDifficultyIds),
     PAGES_STAGE: path.join(work, 'pages'),
     G12_STAGE: path.join(work, 'g12-release'),
     G12_SCREENSHOTS: path.join(work, 'g12-screenshots'),
@@ -259,33 +312,40 @@ function verifyAll(plan, checksum, evidenceDir, results, output) {
 
 function main([action, file, argument, output]) {
   const ctx = context();
+  const forceFull = process.env.HYPERDRIVE_FORCE_FULL === 'true';
   if (action === 'plan') {
     const event = process.env.GITHUB_EVENT_PATH ? json(process.env.GITHUB_EVENT_PATH) : {};
     const provenance = selectBase(ctx, discover, event);
-    const plan = verifyPlan(createPlan(ctx, provenance, argument || 'web'), ctx);
+    const plan = verifyPlan(createPlan(ctx, provenance, argument || 'web', {forceFull}), ctx, {forceFull});
     write(file, plan);
     const matrix = plan.lanes.filter(lane => lane.id.startsWith('browser-')).map(lane =>
       ({id: lane.id, engine: lane.setupClass, pages: lane.tests.includes('pages-staged')}));
     const execution = plan.lanes.reduce((count, lane) => count + lane.tests.length, 0);
-    console.log('Shadow ' + plan.projection.tier + ': ' + plan.projection.ids.length + '/' + tasks.length +
+    console.log(plan.strategy + ' ' + plan.projection.tier + ': ' + plan.projection.ids.length + '/' + tasks.length +
       ' projected, ' + execution + ' executed. ' + plan.projection.reasons.join(' '));
     if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT,
       'matrix=' + JSON.stringify({include: matrix}) + '\nplan_hash=' + hash(fs.readFileSync(file)) +
-      '\nrelease=' + (plan.mode === 'android') + '\n');
+      '\nrelease=' + (plan.mode === 'android') + '\ntargeted=' + (plan.strategy === targeted) + '\n');
     const safe = value => String(value).replace(/[^\w .,/=-]/g, '?');
-    summary(['### Hyperdrive shadow plan', '', '- Candidate: `' + ctx.sha + '`',
+    summary(['### Hyperdrive execution plan', '', '- Candidate: `' + ctx.sha + '`',
       '- Baseline: ' + (plan.base ? '`' + plan.base.sha + '` (run ' + plan.base.runId + ')' : 'Full audit'),
       '- Projected tier: ' + plan.projection.tier,
       '- Domains: ' + plan.projection.domains.join(', '),
       '- Projected inventory: ' + plan.projection.ids.length + '/' + tasks.length + '; enforced inventory: ' + execution + '/' + tasks.length,
       '- Reasons and exclusions are recorded in plan.json.',
       ...plan.projection.reasons.slice(0, 15).map(reason => '  - ' + safe(reason)),
-      '- All required coverage runs during shadow planning.' ]);
+      ...(plan.strategy === targeted ? [
+        '- Targeted execution covers ' + plan.changedDifficultyIds.length + ' changed Grade 12 labels.',
+        '- All Grade 12, shared browser, security and Pages release checks are required.',
+      ] : ['- The full applicable inventory runs.']) ]);
     return;
   }
-  const {plan, checksum} = loadPlan(file, ctx);
+  const {plan, checksum} = loadPlan(file, ctx, forceFull);
   if (action === 'run') runLane(plan, checksum, argument, output);
-  else if (action === 'verify') verifyAll(plan, checksum, argument, JSON.parse(process.env.CI_RESULTS), output);
+  else if (action === 'verify') {
+    verifyTargetedDiff(plan);
+    verifyAll(plan, checksum, argument, JSON.parse(process.env.CI_RESULTS), output);
+  }
   else throw Error('Unknown Hyperdrive mode');
 }
 
@@ -302,4 +362,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = {context, createPlan, expectedJobs, selectBase, verifyEvidence, verifyPlan};
+module.exports = {context, createPlan, expectedJobs, selectBase, verifyEvidence, verifyPlan, verifyTargetedDiff};

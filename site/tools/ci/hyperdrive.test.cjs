@@ -4,7 +4,7 @@ const assert = require('node:assert/strict');
 const {test} = require('node:test');
 const {tasks, digest, scriptCommands} = require('./registry.cjs');
 const {classify, diff, git, parseDiff} = require('./change-plan.cjs');
-const {createPlan, expectedJobs, selectBase, verifyEvidence, verifyPlan} = require('./hyperdrive.cjs');
+const {createPlan, expectedJobs, selectBase, verifyEvidence, verifyPlan, verifyTargetedDiff} = require('./hyperdrive.cjs');
 const {schedule, runner} = require('./schedule.cjs');
 
 const original = 'fbfd5ef162ddb82ae6a53ba9d4c821675ea19ba5';
@@ -104,10 +104,68 @@ test('invalid, missing and forced baselines cannot establish trust', () => {
   assert.equal(selectBase(push, mustNotDiscover, {forced: true}).baseline, null);
   assert.equal(selectBase(push, mustNotDiscover, {ref: 'refs/heads/main', after: sha, before: '0'.repeat(40), forced: false}).baseline, null);
   assert.equal(selectBase(ctx, mustNotDiscover, {}).baseline, null);
-  const missing = createPlan(ctx, {baseline: {sha}, history: []}, 'web', () => {throw Error('Missing history');});
+  const missing = createPlan(ctx, {baseline: {sha}, history: []}, 'web',
+    {diffChanges: () => {throw Error('Missing history');}});
   assert.equal(missing.base, null);
   assert.equal(missing.projection.tier, 'Fortress');
   assert.equal(createPlan({...ctx, event: 'workflow_dispatch'}, {history: []}, 'android').projection.tier, 'Release');
+});
+
+test('only existing Grade 12 labels can use targeted execution on a verified diff', () => {
+  const path = 'development/g12/edition2025/difficulty.json';
+  const base = '2'.repeat(40);
+  const trusted = {baseline: {sha: base}, history: []};
+  const sample = {levels: {'g12-ch1-ex1.4-q1-i': 'easy'}, review: {}};
+  const changed = {levels: {'g12-ch1-ex1.4-q1-i': 'hard'}, review: {}};
+  const encode = value => JSON.stringify(value, null, 2) + '\n';
+  const readDifficulty = revision => encode(revision === base ? sample : changed);
+  const actual = [edit(path)];
+  const options = {diffChanges: () => actual, readDifficulty};
+  const pilot = createPlan(ctx, trusted, 'web', options);
+  assert.equal(pilot.strategy, 'grade-12-difficulty');
+  assert.deepEqual(pilot.changedDifficultyIds, ['g12-ch1-ex1.4-q1-i']);
+  assert.equal(verifyPlan(pilot, ctx), pilot);
+  verifyTargetedDiff(pilot, options.diffChanges, readDifficulty, () => true);
+  assert.throws(() => verifyTargetedDiff(pilot, () => [...actual, edit('unknown')], readDifficulty, () => true));
+  assert.throws(() => verifyTargetedDiff(pilot, options.diffChanges, readDifficulty, () => false));
+  assert.throws(() => verifyTargetedDiff({...pilot, changedDifficultyIds: ['g12-ch2-fake']},
+    options.diffChanges, readDifficulty, () => true));
+  assert.throws(() => verifyPlan(pilot, ctx, {forceFull: true}));
+  const executed = pilot.lanes.flatMap(lane => lane.tests);
+  const expected = tasks.filter(task => task.group === 'security' || pilot.projection.ids.includes(task.id));
+  assert.deepEqual([...executed].sort(), expected.map(task => task.id).sort());
+  assert(executed.includes('pages-staged'));
+  assert(pilot.lanes.some(lane => lane.setupClass === 'webkit'));
+  assert(executed.length < plan.lanes.flatMap(lane => lane.tests).length);
+  assert.deepEqual(expectedJobs(pilot), expectedJobs(plan));
+  const missingReleaseEvidence = structuredClone(pilot);
+  const pagesLane = missingReleaseEvidence.lanes.find(lane => lane.tests.includes('pages-staged'));
+  pagesLane.tests = pagesLane.tests.filter(id => id !== 'pages-staged');
+  assert.throws(() => verifyPlan(missingReleaseEvidence, ctx));
+  const docs = [
+    encode(sample),
+    encode({levels: {...changed.levels, 'g12-ch2-new': 'easy'}, review: {}}),
+    encode({levels: {}, review: {}}),
+    encode({levels: changed.levels, review: {'g12-ch2-held': 'new reason'}}),
+    encode({levels: {'g12-ch1-ex1.4-q1-i': 'invalid'}, review: {}}),
+    encode({...changed, extra: true}),
+    encode(changed).replace('"hard"', '"easy",\n    "g12-ch1-ex1.4-q1-i": "hard"'),
+    'invalid JSON',
+  ];
+  for (const data of docs) {
+    assert.equal(createPlan(ctx, trusted, 'web', {
+      ...options, readDifficulty: revision => revision === base ? encode(sample) : data,
+    }).strategy, 'shadow', data);
+  }
+  for (const changes of [[edit(path, {binary: true})], [edit(path, {toMode: '100755'})],
+    [edit(path, {status: 'A', fromMode: '000000'})], [...actual, edit('site/assets/app.js')],
+    [edit('development/g12/web/reader.css')]]) {
+    assert.equal(createPlan(ctx, trusted, 'web', {...options, diffChanges: () => changes}).strategy, 'shadow');
+  }
+  assert.equal(createPlan(ctx, {baseline: null, history: []}, 'web', options).strategy, 'shadow');
+  assert.equal(createPlan(ctx, trusted, 'web', {...options, forceFull: true}).strategy, 'shadow');
+  assert.equal(createPlan({...ctx, event: 'workflow_dispatch'}, trusted, 'web', options).strategy, 'shadow');
+  assert.equal(createPlan({...ctx, event: 'push'}, trusted, 'web', options).strategy, 'grade-12-difficulty');
 });
 
 test('uncorroborated artifacts cannot alter inventory or omit setup', () => {
