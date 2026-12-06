@@ -272,8 +272,8 @@ def records():
                  r"\begin{aligned} \text{Vent 1: } & (x - 12)^2 + y^2 = 10^2 \implies x^2 + y^2 - 24x + 44 = 0,\; y > 0 \\ \text{Vent 2: } & (x - 34)^2 + y^2 = 10^2 \implies x^2 + y^2 - 68x + 1056 = 0,\; y > 0 \end{aligned}")
            ],
            [
-               b("Restricting «y > 0» (or «y \\ge 0») ensures only the upper semi-circular arch above the canal is represented, not the full circle below water level.",
-                 "«y > 0» என்ற நிபந்தனை கால்வாய்க்கு மேலுள்ள அரைவட்ட வளைவை மட்டுமே குறிப்பதை உறுதி செய்கிறது.")
+               b("The points above water have «y>0». Include the two endpoints at water level by using «y\\ge 0» for the whole arch.",
+                 "நீர்மட்டத்திற்கு மேலுள்ள புள்ளிகளில் «y>0». நீர்மட்டத்திலுள்ள இரு முனைகளையும் சேர்த்து முழு அரைவட்டத்தை எழுத «y\\ge 0» என்க.")
            ],
            b("The equations of the two semi-circular vents are", "இரு அரைவட்டப் போக்குகளின் சமன்பாடுகள்",
              r"x^2 + y^2 - 24x + 44 = 0,\; y > 0 \quad\text{and}\quad x^2 + y^2 - 68x + 1056 = 0,\; y > 0"),
@@ -298,8 +298,8 @@ def records():
                  r"LL^{\prime} = 2a - (-2a) = 4a")
            ],
            [
-               b("Here «a > 0» is the focal distance from the vertex; in general, the latus rectum length of any parabola «y^2 = \\pm 4ax» or «x^2 = \\pm 4ay» is «4a».",
-                 "பொதுவாக «y^2 = \\pm 4ax» அல்லது «x^2 = \\pm 4ay» பரவளையத்தின் செவ்வகல நீளம் «4a» ஆகும்.")
+               b("With focal distance «a>0», each of the parabolas «y^2=\\pm4ax» and «x^2=\\pm4ay» has latus rectum length «4a».",
+                 "முனைக்கும் குவியத்திற்கும் இடையே உள்ள தொலைவு «a>0». «y^2=\\pm4ax» அல்லது «x^2=\\pm4ay» பரவளையத்தின் செவ்வகல நீளம் «4a».")
            ],
            b("The length of the latus rectum is", "செவ்வகல நீளம்", r"4a"),
            figure=fig("ex5-14-latus-rectum.svg",
@@ -589,8 +589,8 @@ def records():
                  r"\begin{aligned} \text{(1) } & 4x^2 + 16y^2 - 64 = 0 \quad (A=4, C=16,\; A \neq C,\; AC > 0) \implies \text{Ellipse} \\ \text{(2) } & x^2 + y^2 + 4x + y - 4 = 0 \quad (A = C = 1,\; r^2 > 0) \implies \text{Circle} \\ \text{(3) } & x^2 - x - 2y - 3 = 0 \quad (A=1, C=0) \implies \text{Parabola} \\ \text{(4) } & 4x^2 - 9y^2 - 16x + 18y - 29 = 0 \quad (AC = -36 < 0) \implies \text{Hyperbola} \end{aligned}")
            ],
            [
-               b("When «B = 0»: «A = C \\neq 0» (with positive «r^2») gives a circle, «AC > 0» with «A \\neq C» gives an ellipse, «AC = 0» (not both zero) gives a parabola, and «AC < 0» gives a hyperbola.",
-                 "«B = 0» எனில் «A=C» வட்டம், «AC>0 (A\\neq C)» நீள்வட்டம், «AC=0» பரவளையம், «AC<0» அதிபரவளையம்.")
+               b("For these real, nondegenerate conics, compare the quadratic coefficients. Equal nonzero coefficients give a circle, unequal coefficients with the same sign give an ellipse, a single squared variable gives a parabola, and opposite signs give a hyperbola.",
+                 "இங்குள்ள மெய்யான, சிதைவுறாத கூம்பு வெட்டுகளில் வர்க்க உறுப்புகளின் கெழுக்களை ஒப்பிடுக. இரண்டும் சமமாகவும் பூச்சியமின்றியும் இருந்தால் வட்டம். ஒரே குறியுள்ள சமமற்ற கெழுக்கள் நீள்வட்டத்தையும், ஒரே வர்க்க உறுப்பு பரவளையத்தையும், எதிர்க்குறிக் கெழுக்கள் அதிபரவளையத்தையும் தரும்.")
            ],
            b("(1) Ellipse, (2) Circle, (3) Parabola, (4) Hyperbola.",
              "(1) நீள்வட்டம், (2) வட்டம், (3) பரவளையம், (4) அதிபரவளையம்.")),
@@ -624,8 +624,8 @@ def records():
                  r"\begin{aligned} \text{Tangent: } & \dfrac{x\cos\frac{\pi}{4}}{4\sqrt{2}} + \dfrac{y\sin\frac{\pi}{4}}{2\sqrt{2}} = 1 \implies \dfrac{x}{8} + \dfrac{y}{4} = 1 \implies x + 2y - 8 = 0 \\ \text{Normal: } & \dfrac{4\sqrt{2}\,x}{\cos\frac{\pi}{4}} - \dfrac{2\sqrt{2}\,y}{\sin\frac{\pi}{4}} = 32 - 8 \implies 8x - 4y = 24 \implies 2x - y - 6 = 0 \end{aligned}")
            ],
            [
-               b("At «(4, 2)», «4 + 2(2) - 8 = 0» and «2(4) - 2 - 6 = 0», confirming both lines pass through «(4, 2)» and are perpendicular.",
-                 "«(4, 2)» புள்ளி இரு சமன்பாடுகளையும் நிறைவு செய்கிறது; மேலும் இரு கோடுகளும் செங்குத்தானவை.")
+               b("Both lines contain «(4,2)». Their slopes are «-1/2» and «2», whose product is «-1», so the lines are perpendicular.",
+                 "இரு கோடுகளும் «(4,2)» வழியே செல்கின்றன. அவற்றின் சாய்வுகள் «-1/2», «2». பெருக்கற்பலன் «-1» என்பதால் அவை செங்குத்தானவை.")
            ],
            b("Tangent and normal equations:", "தொடுகோடு மற்றும் செங்கோட்டுச் சமன்பாடுகள்:",
              r"\text{Tangent: } x + 2y - 8 = 0,\qquad \text{Normal: } 2x - y - 6 = 0")),
@@ -816,11 +816,11 @@ def records():
                  r"c^2 = a^2 - b^2 = 484 - 64 = 420 \implies c = \sqrt{420} \approx 20.49\text{ cm} \approx 20.5\text{ cm}")
            ],
            [
-               b("The textbook states «20.5\\text{ cm}» from the centre of the ellipse; rounded to the nearest centimetre as asked in the stem, «20.49\\text{ cm}» rounds to «20\\text{ cm}» from the centre (at «(11 \\pm 20.5, 0)»). Both «20.5\\text{ cm}» and nearest-centimetre «20\\text{ cm}» are noted here.",
-                 "பாடநூல் மையத்திலிருந்து «20.5\\text{ செ.மீ}» எனக் கொடுக்கிறது; அருகிலுள்ள முழு சென்டிமீட்டருக்கு «20.49\\text{ செ.மீ} \\approx 20\\text{ செ.மீ}» ஆகும்.")
+               b("The sound starts at one focus and reflects to the other. The foci are «(11\\pm\\sqrt{420},0)». The distance «\\sqrt{420}\\text{ cm}» rounds to «20\\text{ cm}» directly, or to «20.5\\text{ cm}» at one decimal place.",
+                 "ஒரு குவியத்திலிருந்து கிளம்பும் ஒலி எதிரொலித்து மற்றொரு குவியத்தை அடையும். குவியங்கள் «(11\\pm\\sqrt{420},0)». மையத்திலிருந்து உள்ள தொலைவு «\\sqrt{420}» செ.மீ. அருகிலுள்ள முழு எண்ணுக்கு «20» செ.மீ, ஒரு தசம இடத்திற்கு «20.5» செ.மீ.")
            ],
-           b("About «20.5\\text{ cm}» from the centre of the ellipse (nearest centimetre: «20\\text{ cm}»).",
-             "நீள்வட்ட மையத்திலிருந்து சுமார் «20.5\\text{ செ.மீ}» தொலைவில் (அருகிலுள்ள முழு செ.மீ: «20\\text{ செ.மீ}»)."),
+           b("Place the stone at the focus opposite the sound source, «20\\text{ cm}» from the centre to the nearest centimetre.",
+             "ஒலி மூலத்திற்கு எதிரேயுள்ள குவியத்தில் கல்லை வைக்க வேண்டும். மையத்திலிருந்து அதன் தொலைவு அருகிலுள்ள முழு சென்டிமீட்டருக்கு «20» செ.மீ."),
            figure=fig("ex5-39-textbook.svg",
                       "A reflected ray connects the two foci of the elliptical reflector.", "நீள்வட்டப் பிரதிபலிப்பானில் ஒரு குவியத்திலிருந்து புறப்படும் கதிர் பிரதிபலித்து மற்றொரு குவியத்தை அடைகிறது.",
                       "Fig. 5.65. A reflected ray connects the two foci of the elliptical reflector.", "படம் 5.65. நீள்வட்டப் பிரதிபலிப்பானில் ஒரு குவியத்திலிருந்து புறப்படும் கதிர் பிரதிபலித்து மற்றொரு குவியத்தை அடைகிறது.")),

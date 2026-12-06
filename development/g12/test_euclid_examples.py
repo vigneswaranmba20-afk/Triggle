@@ -32,6 +32,20 @@ def verify(bundle):
     def example(key):
         return items[f'g12-ch{key.split(".")[0]}-example-{key}']
 
+    # Verify the actual SVG altitude segments and the marked orthocentre.
+    triangle = ET.parse(bundle / example('6.7')['figure']['src']).getroot()
+    svg = '{http://www.w3.org/2000/svg}'
+    vertices = [sp.Point(*(sp.Rational(v) for v in point.split(',')))
+                for point in triangle.find(svg + 'polygon').attrib['points'].split()]
+    marker = triangle.find(svg + 'circle')
+    centre = sp.Point(*(sp.Rational(marker.get(key)) for key in ('cx', 'cy')))
+    for i, segment in enumerate(triangle.findall(svg + 'line')):
+        vertex = vertices[i]
+        opposite = sp.Line(vertices[(i + 1) % 3], vertices[(i + 2) % 3])
+        foot = sp.Point(*(sp.Rational(segment.get(key)) for key in ('x2', 'y2')))
+        assert foot.distance(opposite.projection(vertex)) < sp.Rational(1, 1000)
+        assert sp.Line(vertex, foot).distance(centre) < sp.Rational(1, 1000)
+
     x, t = sp.symbols('x t', real=True)
     assert sp.calculus.util.function_range((2 + sp.sin(x)) / 3, x, sp.S.Reals) == sp.Interval(sp.Rational(1, 3), 1)
     assert r'\mathbb{R}' in example('4.7')['answer']['en']
