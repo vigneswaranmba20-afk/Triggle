@@ -66,6 +66,7 @@
   }
 
   function drawGrid(svg, toPlot, bounds, step, labels=[...svg.querySelectorAll('text')].map(node=>node.getBBox())) {
+    const [xStep,yStep] = Array.isArray(step) ? step : [step,step];
     const [left,bottom] = toPlot(bounds.xMin,bounds.yMin);
     const [right,top] = toPlot(bounds.xMax,bounds.yMax);
     const group = shape('g',{'aria-hidden':'true','data-dg-reference-grid':'',stroke:grid,'stroke-width':'.8'});
@@ -84,9 +85,9 @@
         if (cursor >= end) break;
       }
     }
-    for (let x=Math.ceil(bounds.xMin/step)*step;x<=bounds.xMax;x+=step)
+    for (let x=Math.ceil(bounds.xMin/xStep)*xStep;x<=bounds.xMax;x+=xStep)
       if (x!==0 || bounds.xMin>0) gridLine(toPlot(x,0)[0],top,bottom,true);
-    for (let y=Math.ceil(bounds.yMin/step)*step;y<=bounds.yMax;y+=step)
+    for (let y=Math.ceil(bounds.yMin/yStep)*yStep;y<=bounds.yMax;y+=yStep)
       if (y!==0) gridLine(toPlot(0,y)[1],left,right,false);
     svg.prepend(group);
   }
@@ -112,15 +113,18 @@
     const yMax = bounds?.yMax ?? ((axes ? Math.max(0,...ys) : Math.max(...ys))+(axes ? 1 : 0));
     const hasVerticalAxis=verticalAxis||xMin<0;
     const inset = rem*(projections ? 1.3 : 1.12);
+    const leftInset = config.leftInsetRem == null ? inset : rem*config.leftInsetRem;
     const verticalInset = rem*1.45;
     const bottomInset = rem*(config.bottomInset ?? 1.45);
     const verticalRatio = config.heightRatio ?? (projections || quadrants ? 1 : axes ? .72 : .88);
-    const scale = Math.min((width-2*inset)/(xMax-xMin),width*verticalRatio/(yMax-yMin));
+    const yToX = config.yToX ?? 1;
+    const scale = Math.min((width-leftInset-inset)/(xMax-xMin),width*verticalRatio/((yMax-yMin)*yToX));
     const edgeLabels = projections && scale<rem*1.18;
-    const height = Math.ceil((yMax-yMin)*scale+verticalInset+bottomInset);
-    const originX = (width-(xMax-xMin)*scale)/2-xMin*scale;
-    const originY = verticalInset+yMax*scale;
-    const toPlot = (x,y) => [originX+x*scale,originY-y*scale];
+    const yScale = scale*yToX;
+    const height = Math.ceil((yMax-yMin)*yScale+verticalInset+bottomInset);
+    const originX = (width+leftInset-inset-(xMax-xMin)*scale)/2-xMin*scale;
+    const originY = verticalInset+yMax*yScale;
+    const toPlot = (x,y) => [originX+x*scale,originY-y*yScale];
     const windowBounds={xMin,xMax,yMin,yMax};
     const projected = Object.fromEntries(Object.entries(points).map(([id,[x,y]])=>[id,toPlot(x,y)]));
     svg.setAttribute('viewBox',`0 0 ${width} ${height}`);
@@ -185,6 +189,18 @@
       svg.append(shape('path',{d,stroke:color,'stroke-width':2.05,'fill':'none',
         'data-dg-obstacle':'curve-'+id,'data-dg-quadratic':id}));
     }
+    for (const {id,product,color=indigo} of config.reciprocals||[]) {
+      // Plots here represent positive quantities with positive constant product.
+      const start = Math.max(xMin,product/yMax);
+      const end = yMin>0 ? Math.min(xMax,product/yMin) : xMax;
+      if (start>=end) continue;
+      const points = Array.from({length:97},(_,index)=>{
+        const x=start*(end/start)**(index/96);
+        return toPlot(x,product/x).join(',');
+      });
+      svg.append(shape('polyline',{points:points.join(' '),stroke:color,fill:'none','stroke-width':2.05,
+        'data-dg-obstacle':'curve-'+id,'data-dg-reciprocal':id}));
+    }
     for (const {id,from,to,color=axis} of config.projectionSegments||[]) {
       svg.append(line(toPlot(...from),toPlot(...to),{stroke:color,'stroke-width':1.35,
         'stroke-dasharray':'4 3','data-dg-obstacle':'projection-'+id,'data-dg-projection':id}));
@@ -215,6 +231,17 @@
     for (const value of config.xAxisValues||[]) {
       placements.push({label:text('x-value-'+value,axis,'secondary',number(value)),anchor:toPlot(value,0),
         candidates:[.78,.99,1.19].map(offset=>[0,offset*rem])});
+    }
+    for (const [axisName,values] of Object.entries(config.axisTicks||{})) {
+      const horizontal = axisName==='x';
+      for (const [value,label=value] of values.map(tick=>[tick].flat())) {
+        const anchor = horizontal ? toPlot(value,0) : toPlot(0,value);
+        const [x,y] = anchor;
+        svg.append(line([x-Number(!horizontal)*3,y-Number(horizontal)*3],
+          [x+Number(!horizontal)*3,y+Number(horizontal)*3],{stroke:axis,'stroke-width':1}));
+        placements.push({label:text(axisName+'-tick-'+value,axis,'secondary',number(label)),anchor,
+          candidates:[.75,.95,1.15].map(offset=>horizontal?[0,offset*rem]:[-offset*rem,0])});
+      }
     }
     if (projections) drawProjections(svg,points,toPlot,{width,yMin,yMax},edgeLabels,rem,placements,secondaryTicks,walk);
     if (quadrants) {
@@ -440,7 +467,7 @@
         }
         figure.append(annotations);
       }
-      const equations=[...(plot.quadratics||[]),...(plot.analyticLines||[])].filter(equation=>equation.label);
+      const equations=[...(plot.quadratics||[]),...(plot.analyticLines||[]),...(plot.reciprocals||[])].filter(equation=>equation.label);
       if(equations.length) {
         const legend=document.createElement('span');
         legend.className='diagramguard-coordinate-legend';

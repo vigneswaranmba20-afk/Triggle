@@ -271,8 +271,8 @@
       n: 7,
       title: { en: 'Finding missing numbers in a prime factor tree', ta: 'பகா காரணி மரத்தில் விடுபட்ட எண்களைக் காணுதல்' },
       q: {
-        en: 'In the given factorisation tree (Fig. 2.3), m splits into 2 and an upper box; that box splits into 3 and n; n splits into 5 and a lower box; the lower box splits into 5 and 2. Find the numbers m and n.',
-        ta: 'கொடுக்கப்பட்ட காரணி பிரித்தலில் (படம் 2.3), m என்பது 2 மற்றும் மேல் பெட்டியாகவும், அந்தப் பெட்டி 3 மற்றும் n ஆகவும், n என்பது 5 மற்றும் கீழ் பெட்டியாகவும், கீழ் பெட்டி 5 மற்றும் 2 ஆகவும் பிரிகிறது. m மற்றும் n என்ற எண்களைக் காண்க.'
+        en: 'In the given factorisation, find the numbers m and n.',
+        ta: 'கொடுக்கப்பட்ட காரணி பிரித்தலில், m மற்றும் n என்ற எண்களைக் காண்க.'
       },
       steps: [
         step(
@@ -393,9 +393,9 @@
       },
       steps: [
         step(
-          'Quick Solution Plan: Write the unique prime factorisation of 800 and match the bases and exponents symmetrically with aᵇ × bᵃ.',
-          'விரைவுத் தீர்வு: 800-இன் தனித்த பகா காரணிப்படுத்தலை எழுதி, அதன் அடிமானங்களையும் அடுக்குகளையும் aᵇ × bᵃ உடன் சமச்சீராக ஒப்பிடுக.',
-          'Factorise 800 into primes and match with aᵇ × bᵃ',
+          'Quick Solution Plan: First check whether either base is 1. Then use the number of factors of 5 in the prime factorisation to constrain the smaller base.',
+          'விரைவுத் தீர்வு: முதலில் ஓர் அடிமானம் 1 எனக் கொண்டு சரிபார்க்கவும். பிறகு பகா காரணிப்படுத்தலில் உள்ள 5 என்ற காரணிகளின் எண்ணிக்கையைக் கொண்டு சிறிய அடிமானத்தைக் கண்டறிக.',
+          'Check the case where a base is 1, then factorise 800.',
           'a^b \\times b^a = 800'
         ),
         step(
@@ -405,21 +405,21 @@
           '800 = 2 \\times 2 \\times 2 \\times 2 \\times 2 \\times 5 \\times 5 = 2^5 \\times 5^2'
         ),
         step(
-          'Compare aᵇ × bᵃ = 2⁵ × 5². Because the expression is symmetric in a and b, either a = 2, b = 5 or a = 5, b = 2.',
-          'aᵇ × bᵃ = 2⁵ × 5² என ஒப்பிடும்போது, இச்சமன்பாடு a, b-இல் சமச்சீராக உள்ளதால் a = 2, b = 5 அல்லது a = 5, b = 2 என இரு தீர்வுகள் கிடைக்கும்.',
-          'aᵇ × bᵃ = 2⁵ × 5² ⇒ (a = 2, b = 5) or (a = 5, b = 2)',
-          '\\begin{aligned} a^b \\times b^a &= 2^5 \\times 5^2 \\\\ \\implies (a = 2,\\; b = 5) &\\quad\\text{or}\\quad (a = 5,\\; b = 2) \\end{aligned}'
+          'The equation is unchanged when a and b are exchanged, so first take a ≤ b. If a = 1, the equation becomes b = 800. If a ≥ 3, both exponents are at least 3. One base must have a factor of 5, which would give at least three factors of 5 in the product. As 800 has exactly two, the only remaining possibility is a = 2.',
+          'a மற்றும் b-ஐ மாற்றினாலும் சமன்பாடு மாறாது; முதலில் a ≤ b எனக் கொள்க. a = 1 எனில் b = 800. a ≥ 3 எனில் இரண்டு அடுக்குகளும் குறைந்தது 3. ஓர் அடிமானம் 5-இன் மடங்கு என்பதால் பெருக்கற்பலனில் குறைந்தது மூன்று 5 காரணிகள் வரும். 800-இல் இரண்டு 5 காரணிகள் மட்டுமே உள்ளதால் எஞ்சிய வாய்ப்பு a = 2.',
+          'a = 1 ⇒ b = 800. If a ≥ 3 and a ≤ b, then 5³ divides aᵇ × bᵃ, but 5³ does not divide 800.',
+          '\\begin{aligned}a=1&\\implies b=800\\\\ 3\\le a\\le b&\\implies 5^3\\mid a^b b^a,\\quad 5^3\\nmid 800\\end{aligned}'
         ),
         step(
-          'Understand Deeply — The Fundamental Theorem of Arithmetic guarantees that 2⁵ × 5² is the only prime factorisation of 800, and notice how the exponents 5 and 2 are literally the swapped prime bases 2 and 5 — making (2, 5) and (5, 2) the only positive integer solutions.',
-          'ஆழமாகப் புரிந்துகொள்ளுங்கள் — அடிப்படை எண் கணிதத் தேற்றத்தின்படி 800-இன் பகா காரணிப்படுத்தல் 2⁵ × 5² மட்டுமே. இங்கு அடிமானங்கள் 2, 5 ஆகியவையே மாறி அடுக்குகளாக 5, 2 என அமைந்திருப்பது தனிச்சிறப்பாகும்.',
-          '2⁵ × 5² = 32 × 25 = 800',
-          '2^5 \\times 5^2 = 32 \\times 25 = 800'
+          'Understand Deeply — If a = 2, the factor b² must supply the factors of 5, so b is a multiple of 5. The factor 2ᵇ gives b ≤ 5, since there are only five factors of 2 in 800. Hence b = 5. Both ordered pairs and their reversals satisfy the original equation. The textbook lists the solutions with both bases greater than 1.',
+          'ஆழமாகப் புரிந்துகொள்ளுங்கள் — a = 2 எனில் b²-இலிருந்தே 5 காரணிகள் வர வேண்டும். எனவே b என்பது 5-இன் மடங்கு. 800-இல் ஐந்து 2 காரணிகள் மட்டுமே உள்ளதால் 2ᵇ என்ற காரணி வழியாக b ≤ 5 எனக் கிடைக்கிறது. எனவே b = 5. இரு வரிசைச் சோடிகளும் அவற்றின் தலைகீழ் வரிசைகளும் சமன்பாட்டைப் பூர்த்தி செய்கின்றன. இரு அடிமானங்களும் 1-ஐ விடப் பெரிய தீர்வுகளைப் பாடநூல் தருகிறது.',
+          '2⁵ × 5² = 800 and 1⁸⁰⁰ × 800¹ = 800',
+          '2^5\\times5^2=800,\\qquad1^{800}\\times800^1=800'
         )
       ],
-      answer: 'a = 2, b = 5 (or) a = 5, b = 2',
-      answerTa: 'a = 2, b = 5 (அல்லது) a = 5, b = 2',
-      answerLatex: 'a = 2,\\; b = 5 \\quad \\text{or} \\quad a = 5,\\; b = 2',
+      answer: '(a, b) = (1, 800), (800, 1), (2, 5), or (5, 2)',
+      answerTa: '(a, b) = (1, 800), (800, 1), (2, 5) அல்லது (5, 2)',
+      answerLatex: '\\begin{aligned}(a,b)\\in\\{&(1,800),(800,1),\\\\ &(2,5),(5,2)\\}\\end{aligned}',
       difficulty: { level: 'easy', basis: 'Direct prime factorisation of 800 with symmetric exponent matching.' },
       reference: ref(45, 51, 46, 52)
     },
@@ -495,9 +495,9 @@
           '15 = 4 \\times 3 + 3 = 6 \\times 2 + 3 = 12 \\times 1 + 3'
         )
       ],
-      answer: 'd = 4, 6, 12',
-      answerTa: 'd = 4, 6, 12',
-      answerLatex: 'd = 4,\\; 6,\\; 12',
+      answer: 'd = 1, 2, 3, 4, 6, or 12. If 3 is required as the remainder, d = 4, 6, or 12.',
+      answerTa: 'd = 1, 2, 3, 4, 6 அல்லது 12. மீதி 3 என வேண்டுமெனில் d = 4, 6 அல்லது 12.',
+      answerLatex: '\\begin{aligned}d&\\in\\{1,2,3,4,6,12\\}\\\\ d&\\in\\{4,6,12\\}\\quad\\text{if the remainder is 3}.\\end{aligned}',
       difficulty: { level: 'easy', basis: 'Converts congruence to divisibility and filters divisors exceeding the remainder.' },
       reference: ref(49, 55, 50, 56)
     },

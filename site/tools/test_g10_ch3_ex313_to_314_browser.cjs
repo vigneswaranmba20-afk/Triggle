@@ -51,15 +51,16 @@ async function swipeUp(cdp,x,start,end){
     await page.goto(app.base+'/index.html?class=10&question='+id,{waitUntil:'domcontentloaded'});
     await page.locator('#stepsList .structured-equation .triggle-tex').first().waitFor({state:'visible'});
     await page.evaluate(()=>document.fonts.ready);
-    // Wait until fonts and layout settle; preserve required keyboard scrolling for wide maths.
-    await page.waitForFunction(() => [...document.querySelectorAll('#lessonCard .triggle-tex')]
-      .every(el => el.scrollWidth <= el.clientWidth + 1 || el.tabIndex === 0),
-      null, {timeout: 1800, polling: 'raf'});
-    const check=await page.evaluate(id=>{
+    // Capture dimensions and keyboard state together while font metrics settle.
+    const snapshot=await page.waitForFunction(id=>{
      const item=window.TRIGGLE_CLASSES?.[10]?.items.find(x=>x.id===id);
      const whole=document.querySelector('#lessonCard');
      const steps=[...whole.querySelectorAll('#stepsList .worked-step:not(.final-answer-step)')];
-     const formulas=[...whole.querySelectorAll('.triggle-tex')];
+     const formulas=[...whole.querySelectorAll('.triggle-tex')].map(el=>{
+      const glyph=el.querySelector('.katex-html');
+      return {width:el.clientWidth,scroll:el.scrollWidth,tab:el.tabIndex,visible:el.getBoundingClientRect().height,glyph:glyph?.getBoundingClientRect().height||0};
+     });
+     if(document.fonts.status==='loading'||formulas.some(f=>f.scroll>f.width+1&&f.tab!==0))return false;
      const reader=document.querySelector('.lesson-container');
      return {
       source:item?{question:item.q?.en,answer:item.answer}:null,
@@ -75,12 +76,11 @@ async function swipeUp(cdp,x,start,end){
       hasFinal:!!whole.querySelector('#answerText .katex'),
       stepsCount:steps.length,
       expectedSteps:item?.steps?.length||0,
-      formulas:formulas.map(el=>{
-       const glyph=el.querySelector('.katex-html');
-       return {width:el.clientWidth,scroll:el.scrollWidth,tab:el.tabIndex,visible:el.getBoundingClientRect().height,glyph:glyph?.getBoundingClientRect().height||0};
-      })
+      formulas
      };
-    },id);
+    },id,{timeout:1800,polling:'raf'});
+    const check=await snapshot.jsonValue();
+    await snapshot.dispose();
     assert(check.source&&check.source.question.includes(qToken),'Source question matches '+id);
     assert.equal(check.source.answer,ansToken,'Source answer matches '+id);
     assert(check.qText.trim().length>=10,'Question rendered '+id+' @'+width);
@@ -102,6 +102,22 @@ async function swipeUp(cdp,x,start,end){
    }
 
    if(width===393){
+    const wideQuestion='c10-3-ex3-13-q5';
+    await page.goto(app.base+'/index.html?class=10&question='+wideQuestion);
+    await page.evaluate(()=>document.fonts.ready);
+    await page.locator('#stepsList .triggle-tex[tabindex="0"]').first().waitFor({state:'visible'});
+    await page.locator('#lessonCard').focus();
+    for(let i=0;i<16;i++){
+     await page.keyboard.press('Tab');
+     if(await page.evaluate(()=>document.activeElement.matches('#stepsList .triggle-tex[tabindex="0"]')))break;
+    }
+    assert(await page.evaluate(()=>document.activeElement.matches('#stepsList .triggle-tex[tabindex="0"]')),
+      'Tab reaches a wide worked formula');
+    await page.keyboard.press('ArrowRight');
+    await page.waitForFunction(()=>document.activeElement.matches('#stepsList .triggle-tex')&&document.activeElement.scrollLeft>0);
+    await page.keyboard.press('ArrowLeft');
+    assert.equal(new URL(page.url()).searchParams.get('question'),wideQuestion,'Formula arrow keys preserve the current question');
+
     // Android touch swipe + final answer never covered by #questionNavDock:
     await page.goto(app.base+'/index.html?class=10&question=c10-3-ex3-14-q2-iii',{waitUntil:'domcontentloaded'});
     await page.locator('#stepsList .final-answer-step').waitFor({state:'visible'});
@@ -184,6 +200,6 @@ async function swipeUp(cdp,x,start,end){
    assert(/36/.test(offAns),'Offline SW serves Ex 3.14 Q6 answer');
    await swCtx.close();
   }
-  console.log('PASS Grade 10 Ch 3 Exercises 3.13–3.14 browser release: 23/23 tasks, 320/360/393/412/430px KaTeX, Android swipe scroll, exercise navigation, Tamil toggle, offline SW, and zero overflow.');
+  console.log('PASS Grade 10 Ch 3 Exercises 3.13–3.14 browser release: 23/23 tasks, 320/360/393/412/430px KaTeX, keyboard formula scrolling, Android swipe scroll, exercise navigation, Tamil toggle, offline SW, and zero overflow.');
  }finally{await browser.close();await app.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

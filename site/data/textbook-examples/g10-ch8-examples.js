@@ -112,27 +112,27 @@
       },
       steps: [
         step(
-          'Quick Solution Plan: For grouped continuous classes, take the upper limit of the highest class as L and the lower limit of the lowest class as S, then compute R = L − S.',
-          'விரைவுத் தீர்வு: தொடர் பிரிவு இடைவெளிகளில் உயர்ந்த பிரிவின் மேல் எல்லையை L எனவும் தாழ்ந்த பிரிவின் கீழ் எல்லையை S எனவும் எடுத்து, R = L − S எனக் கணக்கிடுக.',
-          'L = 28, S = 16',
-          String.raw`L = 28, \quad S = 16`
+          'Quick Solution Plan: Find the first and last intervals with students in them. The difference between their outer boundaries gives the range estimated from the grouped data.',
+          'விரைவுத் தீர்வு: மாணவர்கள் உள்ள முதல் மற்றும் இறுதி இடைவெளிகளைக் காண்க. அவற்றின் வெளி எல்லைகளின் வேறுபாடு தொகுக்கப்பட்ட தரவிலிருந்து பெறும் தோராய வீச்சு.',
+          'L = 28, S = 18',
+          String.raw`L = 28, \quad S = 18`
         ),
         step(
-          'Compute the range R = L − S using the textbook bounds L = 28 and S = 16.',
-          'பாடநூலின் எல்லைகளான L = 28 மற்றும் S = 16 ஆகியவற்றைக் கொண்டு வீச்சு R = L − S-ஐக் கணக்கிடுக.',
-          'R = 28 − 16 = 12 years',
-          String.raw`\begin{aligned} R &= L - S \\ &= 28 - 16 = 12\text{ years} \end{aligned}`
+          'The 16–18 interval has zero students, so the occupied intervals begin at 18 and extend to 28.',
+          '16–18 இடைவெளியில் மாணவர்கள் இல்லை. எனவே மாணவர்கள் உள்ள இடைவெளிகள் 18-இல் தொடங்கி 28 வரை உள்ளன.',
+          'R ≈ 28 − 18 = 10 years',
+          String.raw`R \approx L - S = 28 - 18 = 10\text{ years}`
         ),
         step(
-          'Understand Deeply — Notice that the first interval 16–18 has frequency 0. The textbook note immediately after this example remarks that when an initial class has zero frequency, the next class (18–20, giving S = 18 and R = 28 − 18 = 10 years) should be used; however, the printed 2025 solution evaluates R = 28 − 16 = 12 years.',
-          'ஆழமாகப் புரிந்துகொள்ளுங்கள் — முதல் இடைவெளி 16–18-இன் நிகழ்வெண் 0 என்பதைக் கவனிக்கவும். முதல் இடைவெளியின் நிகழ்வெண் பூச்சியம் எனில் அடுத்த இடைவெளியை (18–20, S = 18 ⇒ R = 10 வருடங்கள்) பயன்படுத்த வேண்டும் எனப் பாடநூல் குறிப்பு கூறுகிறது; எனினும் 2025 பாடநூல் தீர்வு R = 28 − 16 = 12 வருடங்கள் எனக் கணக்கிடுகிறது.',
-          'Printed solution: R = 28 − 16 = 12 years (ignoring zero-frequency class gives 28 − 18 = 10 years)',
-          String.raw`R = 28 - 16 = 12\text{ years}`
+          'Understand Deeply — The exact range needs the youngest and oldest ages, which the intervals do not give. The worked calculation printed in the textbook spans every listed class, giving 12 years. The note immediately after it instructs the reader to skip the empty first class, which gives the 10-year estimate.',
+          'ஆழமாகப் புரிந்துகொள்ளுங்கள் — துல்லியமான வீச்சுக்கு மிகக் குறைந்த, மிக அதிக வயதுகள் தேவை. இடைவெளிகளிலிருந்து அவற்றை அறிய முடியாது. பாடநூலில் அச்சிடப்பட்ட கணக்கீடு பட்டியலின் எல்லா வகுப்புகளையும் கொண்டு 12 வருடங்கள் எனத் தருகிறது. அதற்கடுத்த குறிப்பு மாணவர்கள் இல்லாத முதல் வகுப்பைத் தவிர்க்கச் சொல்கிறது; அதன்படி தோராய வீச்சு 10 வருடங்கள்.',
+          'All listed classes span 28 − 16 = 12 years. Occupied classes span 28 − 18 = 10 years.',
+          String.raw`\begin{aligned}\text{All classes} &:\ 28-16=12\text{ years}\\ \text{Occupied classes} &:\ 28-18=10\text{ years}\end{aligned}`
         )
       ],
-      answer: '12 years',
-      answerTa: '12 வருடங்கள்',
-      answerLatex: String.raw`R = 12\text{ years}`,
+      answer: 'Estimated range: 10 years from the occupied class boundaries.',
+      answerTa: 'மாணவர்கள் உள்ள வகுப்பு எல்லைகளிலிருந்து தோராய வீச்சு 10 வருடங்கள்.',
+      answerLatex: String.raw`R \approx 10\text{ years}`,
       difficulty: { level: 'easy', basis: 'Single subtraction of class boundaries from a grouped frequency table.' },
       reference: ref(304, 310, 312, 318)
     }),
@@ -329,19 +329,19 @@
         step(
           'Apply the step deviation formula σ = c × √(Σdᵢ² / n − (Σdᵢ / n)²).',
           'படி விலக்கச் சூத்திரம் σ = c × √(Σdᵢ² / n − (Σdᵢ / n)²)-ஐப் பயன்படுத்துக.',
-          'σ = 5 × √(44/8 − (4/8)²) = 5 × √(5.5 − 0.25) = 5 × √5.25 ≈ 5 × 2.29 = 11.45',
-          String.raw`\begin{aligned} \sigma &= c \sqrt{\dfrac{\sum d_i^2}{n} - \left(\dfrac{\sum d_i}{n}\right)^2} \\ &= 5 \sqrt{\dfrac{44}{8} - \left(\dfrac{4}{8}\right)^2} = 5\sqrt{\dfrac{11}{2} - \dfrac{1}{4}} \\ &= 5\sqrt{5.25} \approx 5 \times 2.29 = 11.45 \end{aligned}`
+          'σ = 5 × √(44/8 − (4/8)²) = 5 × √5.25 ≈ 11.46',
+          String.raw`\begin{aligned} \sigma &= c \sqrt{\dfrac{\sum d_i^2}{n} - \left(\dfrac{\sum d_i}{n}\right)^2} \\ &= 5 \sqrt{\dfrac{44}{8} - \left(\dfrac{4}{8}\right)^2} \\ &= 5\sqrt{5.25} \approx 11.46 \end{aligned}`
         ),
         step(
           'Understand Deeply — Dividing all deviations by c shrinks the spread by a factor of c, so multiplying back by c restores the exact standard deviation. Using unrounded √5.25 = 2.2913… gives 11.46, while the textbook rounds √5.25 to 2.29 first to get 11.45.',
           'ஆழமாகப் புரிந்துகொள்ளுங்கள் — விலகல்களை c-ஆல் வகுத்தால் பரவல் c மடங்கு குறையும்; இறுதியில் c-ஆல் பெருக்குவதால் சரியான திட்ட விலக்கம் மீளக் கிடைக்கும். முழுத் துல்லியத்தில் 5√5.25 ≈ 11.46 (பாடநூலில் 2.29 × 5 = 11.45 எனக் கொடுக்கப்பட்டுள்ளது).',
           'Exact: 5√5.25 = (5√21)/2 ≈ 11.456; textbook: 11.45',
-          String.raw`\sigma = 5\sqrt{5.25} = \dfrac{5\sqrt{21}}{2} \approx 11.45`
+          String.raw`\sigma = 5\sqrt{5.25} = \dfrac{5\sqrt{21}}{2} \approx 11.46`
         )
       ],
-      answer: '11.45 (approximately)',
-      answerTa: '11.45 (தோராயமாக)',
-      answerLatex: String.raw`\sigma \approx 11.45`,
+      answer: '11.46 (approximately)',
+      answerTa: '11.46 (தோராயமாக)',
+      answerLatex: String.raw`\sigma \approx 11.46`,
       difficulty: { level: 'medium', basis: 'Step deviation method requiring scaling by common factor c = 5.' },
       reference: ref(309, 315, 317, 323)
     }),

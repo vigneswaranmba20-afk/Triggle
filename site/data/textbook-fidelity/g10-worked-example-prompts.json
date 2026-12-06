@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "grade": 10,
+  "edition": "2025 revised",
+  "source": {
+    "en": "13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of",
+    "ta": "1BLAJHjMzbBuYesS2qL6NDEl7Tf3xmNBC"
+  },
+  "imageCheckedPrompts": [
+    {
+      "id": "c10-1-example-1-10",
+      "example": "1.10",
+      "printedPage": {"en": 15, "ta": 16},
+      "pdfPage": {"en": 21, "ta": 22},
+      "figures": {"en": "1.18(a), (b), (c), (d)", "ta": "1.18(i), (ii), (iii), (iv)"},
+      "sourceText": {
+        "en": "Using vertical line test, determine which of the following curves (Fig. 1.18(a), 1.18(b), 1.18(c), 1.18(d)) represent a function?",
+        "ta": "குத்துக்கோடு சோதனையைப் பயன்படுத்திப் பின்வரும் வரைபடங்களில் எவை சார்பினைக் குறிக்கும் எனத் தீர்மானிக்கவும். (படம் 1.18 (i), 1.18 (ii), 1.18 (iii), 1.18 (iv))"
+      }
+    },
+    {
+      "id": "c10-1-example-1-12",
+      "example": "1.12",
+      "printedPage": {"en": 20, "ta": 21},
+      "pdfPage": {"en": 26, "ta": 27},
+      "figures": {"en": "1.35(a), (b), (c)", "ta": "1.35(i), (ii), (iii)"},
+      "sourceText": {
+        "en": "Using horizontal line test (Fig. 1.35(a), 1.35(b), 1.35(c)), determine which of the following functions are one – one.",
+        "ta": "கிடைமட்டக்கோடு சோதனையைப் பயன்படுத்தி (படம் 1.35 (i), 1.35 (ii), 1.35 (iii)), கீழ்க்காணும் சார்புகளில் எவை ஒன்றுக்கொன்றானவை எனக் காண்க."
+      }
+    },
+    {
+      "id": "c10-2-example-2-7",
+      "example": "2.7",
+      "printedPage": {"en": 45, "ta": 45},
+      "pdfPage": {"en": 51, "ta": 51},
+      "figures": {"en": "2.3", "ta": "2.3"},
+      "sourceText": {
+        "en": "In the given factorisation, find the numbers m and n.",
+        "ta": "கொடுக்கப்பட்ட காரணி பிரித்தலில், m மற்றும் n என்ற எண்களைக் காண்க."
+      }
+    }
+  ]
+}

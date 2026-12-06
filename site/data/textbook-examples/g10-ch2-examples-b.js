@@ -94,7 +94,7 @@
       ],
       answer: '₹67, ₹69 and ₹71',
       answerTa: '₹67, ₹69 மற்றும் ₹71',
-      answerLatex: '\\text{₹}67,\\; \\text{₹}69 \\text{ and } \\text{₹}71',
+      answerLatex: '\\text{Rs. }67,\\; \\text{Rs. }69 \\text{ and } \\text{Rs. }71',
       difficulty: {
         level: 'easy',
         basis: 'Uses symmetric 3-term A.P. representation to isolate the middle term and common difference in two linear steps.'
@@ -842,12 +842,12 @@
           'Understand Deeply — Notice why the exponent is 5 (not 6): "in the 6th year" means at the start of the 6th year, i.e., after 5 years of 10% depreciation. Also, 5 × 10% = 50% simple reduction would give ₹20,000, whereas compound depreciation leaves ₹23,619.60 because each 10% reduction applies to a smaller base.',
           'ஆழமாகப் புரிந்துகொள்ளுங்கள் — 6-வது வருடத்தில் என்பது 5 ஆண்டுகள் முடிந்த நிலையே என்பதால் அடுக்கு 5 ஆகிறது. கூட்டுத் தேய்மானத்தில் ஒவ்வொரு ஆண்டும் குறைந்த மதிப்பின் மீது 10% கழிக்கப்படுவதால் மதிப்பு ₹20,000-ஐ விட அதிகமாக ₹23,619.60 என உள்ளது.',
           'Value in 6th year = ₹23,619.60',
-          't_6 = \\text{₹}23619.60'
+          't_6 = \\text{Rs. }23619.60'
         )
       ],
       answer: '₹23,619.60',
       answerTa: '₹23,619.60',
-      answerLatex: '\\text{₹}23619.60',
+      answerLatex: '\\text{Rs. }23619.60',
       difficulty: {
         level: 'medium',
         basis: 'Applies G.P. modelling to compound percentage depreciation and interprets 6th-year indexing carefully.'
@@ -1211,7 +1211,7 @@
       ],
       answer: '₹4000',
       answerTa: '₹4000',
-      answerLatex: '\\text{₹}4000',
+      answerLatex: '\\text{Rs. }4000',
       difficulty: {
         level: 'medium',
         basis: 'Models halving annual savings as a G.P. with r = 1/2 and solves for the initial term from S_6.'

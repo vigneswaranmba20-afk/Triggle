@@ -385,6 +385,24 @@ async function checkMatrix(base) {
     assert.equal(compared.length, 34);
     console.log('PASS 34 mobile touch paths from grade directory through chapter, Concepts, Exercises, solution and browser Back');
 
+    for (const [id,chapter,lang,geometry] of [
+      ['c10-1-example-1-11','g10-ch1','ta','[data-dg-point="D"]'],
+      ['c10-3-example-3-52','g10-ch3','en','[data-dg-quadratic="parabola"]'],
+      ['c10-4-example-4-1','g10-ch4','ta','svg.g10-worked-example-figure path']
+    ]) {
+      await page.goto(route(base,{class:10,question:id,lang}).href);
+      await question(page,base,chapter,lang,id);
+      await page.locator('#inlineFigureVisual').locator(geometry).first().waitFor({state:'attached'});
+      await page.locator('#inlineFigureOpen').tap();
+      const diagram = page.locator('#diagramContent');
+      await diagram.locator(geometry).first().waitFor({state:'attached'});
+      assert(!/NaN|Infinity|undefined/.test(await diagram.innerHTML()),id+' figure geometry is finite');
+      await page.locator('#closeDiagram').tap();
+      await offlineReady(page);
+      compared.push({grade:10,chapter,lang,id});
+    }
+    console.log('PASS packaged Grade 10 bilingual worked-example figures and chapter bundles');
+
     const math = {class:9, question:'g9-ch3-ex3.2-q1-i', lang:'ta'};
     await page.goto(route(base, math, 'index.html').href);
     await question(page, base, 'g9-ch3', 'ta', math.question);
@@ -423,7 +441,7 @@ async function checkMatrix(base) {
     await checkMath(reopened);
     assert.equal(await reopened.locator('#markDone').getAttribute('aria-pressed'), 'true');
     assert.deepEqual(errors, []);
-    console.log('PASS 34 offline exercise links, concept bookmark, KaTeX and installed Chromium app relaunch offline');
+    console.log(`PASS ${compared.length} offline question links, concept bookmark, KaTeX and installed Chromium app relaunch offline`);
   } finally {
     if (manifestId) await launch.send('PWA.uninstall', {manifestId}).catch(() => {});
     await context?.close();

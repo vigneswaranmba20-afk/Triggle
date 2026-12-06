@@ -385,22 +385,22 @@
         }
       },
       {
-        "en": "Understand Deeply — Arriving at the always-true identity 0 = 0 (with no contradiction) means the third equation is a linear combination of the first two: geometrically, the three planes intersect along a common straight line, giving infinitely many solutions.",
-        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — முரண்பாடு இன்றி 0 = 0 என்ற முற்றொருமை கிடைப்பது, மூன்றாவது சமன்பாடு முதல் இரு சமன்பாடுகளின் நேரிய சேர்க்கை என்பதைக் காட்டுகிறது; மூன்று தளங்களும் ஒரு பொது நேர்க்கோட்டில் சந்திப்பதால் எண்ணற்ற தீர்வுகள் உண்டு.",
-        "eq": "0 = 0 => system is consistent and dependent (infinitely many solutions)",
+        "en": "Understand Deeply — Choose any real number t for x. Equation (4) gives y = 3 − 2t. Substitute x and y into equation (2) to get z = 1 − 3t. The third equation is satisfied because it gives the same condition (5).",
+        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — x-க்கு t என்ற ஏதேனும் மெய்யெண்ணைத் தேர்ந்தெடுக்கவும். (4)-இல் y = 3 − 2t. x மற்றும் y-ஐ (2)-இல் பிரதியிட்டால் z = 1 − 3t. மூன்றாம் சமன்பாடும் அதே நிபந்தனையான (5)-ஐத் தருவதால் அது நிறைவடைகிறது.",
+        "eq": "x = t, y = 3 − 2t, z = −2 − t + (3 − 2t) = 1 − 3t",
         "math": {
-          "latex": "0 = 0 \\implies \\text{Infinitely many solutions}",
+          "latex": "\\begin{aligned} x&=t,\\quad y=3-2t\\\\ z&=-2-t+(3-2t)=1-3t\\end{aligned}",
           "display": true,
-          "fallback": "0 = 0 => system is consistent and dependent (infinitely many solutions)"
+          "fallback": "x = t, y = 3 − 2t, z = −2 − t + (3 − 2t) = 1 − 3t"
         }
       }
     ],
-    "answer": "The system has an infinite number of solutions",
-    "answerTa": "கொடுக்கப்பட்ட சமன்பாட்டுத் தொகுப்பிற்கு எண்ணற்ற தீர்வுகள் உண்டு",
+    "answer": "(x, y, z) = (t, 3 − 2t, 1 − 3t) for any real t.",
+    "answerTa": "எந்த மெய்யெண் t-க்கும் (x, y, z) = (t, 3 − 2t, 1 − 3t).",
     "answerMath": {
-      "latex": "\\text{Infinitely many solutions}",
+      "latex": "(x,y,z)=(t,3-2t,1-3t),\\quad t\\in\\mathbb{R}",
       "display": true,
-      "fallback": "The system has an infinite number of solutions"
+      "fallback": "(x, y, z) = (t, 3 − 2t, 1 − 3t) for any real t."
     },
     "difficulty": {
       "level": "medium",
@@ -1025,8 +1025,8 @@
         }
       },
       {
-        "en": "Understand Deeply — You may cancel only common factors of the entire numerator and denominator, never individual added/subtracted terms (for instance, do not cancel x^2 in (x^2 - 16)/(x^2 + 8x + 16)).",
-        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — தொகுதி மற்றும் பகுதியின் முழுப் பொதுக் காரணிகளை மட்டுமே நீக்க வேண்டும்; கூட்டல் அல்லது கழித்தலில் உள்ள தனி உறுப்புகளை (உதா: x^2) ஒருபோதும் நேரடியாக நீக்கக் கூடாது.",
+        "en": "Understand Deeply — You may cancel only common factors of the entire numerator and denominator, never individual added/subtracted terms (for instance, do not cancel x^2 in (x^2 - 16)/(x^2 + 8x + 16)). A cancelled factor still excludes its zero from the original domain.",
+        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — தொகுதி மற்றும் பகுதியின் முழுப் பொதுக் காரணிகளை மட்டுமே நீக்க வேண்டும்; கூட்டல் அல்லது கழித்தலில் உள்ள தனி உறுப்புகளை (உதா: x^2) ஒருபோதும் நேரடியாக நீக்கக் கூடாது. நீக்கப்பட்ட காரணியின் பூச்சிய மதிப்பும் மூலக் கோவையின் சார்பகத்தில் இடம்பெறாது.",
         "eq": "Lowest form requires GCD(numerator, denominator) = 1",
         "math": {
           "latex": "\\operatorname{GCD}(1,\\, x+3) = 1,\\qquad \\operatorname{GCD}(x-4,\\, x+4) = 1",
@@ -1035,12 +1035,12 @@
         }
       }
     ],
-    "answer": "(i) 1/(x + 3)  (ii) (x - 4)/(x + 4)",
-    "answerTa": "(i) 1/(x + 3)  (ii) (x - 4)/(x + 4)",
+    "answer": "(i) 1/(x + 3)  (ii) (x - 4)/(x + 4) Conditions: (i) x ≠ −3, 3; (ii) x ≠ −4.",
+    "answerTa": "(i) 1/(x + 3)  (ii) (x - 4)/(x + 4) நிபந்தனைகள்: (i) x ≠ −3, 3; (ii) x ≠ −4.",
     "answerMath": {
-      "latex": "\\text{(i)}\\; \\dfrac{1}{x + 3},\\qquad \\text{(ii)}\\; \\dfrac{x - 4}{x + 4}",
+      "latex": "\\begin{aligned}\\text{(i)}\\quad &\\dfrac{1}{x+3},\\quad x\\ne -3,3\\\\ \\text{(ii)}\\quad &\\dfrac{x-4}{x+4},\\quad x\\ne -4\\end{aligned}",
       "display": true,
-      "fallback": "(i) 1/(x + 3)  (ii) (x - 4)/(x + 4)"
+      "fallback": "(i) 1/(x + 3)  (ii) (x - 4)/(x + 4) Conditions: (i) x ≠ −3, 3; (ii) x ≠ −4."
     },
     "difficulty": {
       "level": "easy",
@@ -1185,8 +1185,8 @@
         }
       },
       {
-        "en": "Understand Deeply — Cancelling common factors before expanding avoids high-degree polynomials and keeps the final answer automatically in lowest form.",
-        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — விரித்துப் பெருக்குவதற்கு முன்பே பொதுக் காரணிகளை நீக்குவதால் கணக்கீடு எளிதாகி விடை தானாகவே எளிய வடிவில் கிடைக்கும்.",
+        "en": "Understand Deeply — Cancelling common factors before expanding avoids high-degree polynomials and keeps the final answer automatically in lowest form. Use the original denominators to find the excluded values before cancelling.",
+        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — விரித்துப் பெருக்குவதற்கு முன்பே பொதுக் காரணிகளை நீக்குவதால் கணக்கீடு எளிதாகி விடை தானாகவே எளிய வடிவில் கிடைக்கும். காரணிகளை நீக்கும் முன் மூலப் பகுதிகளைப் பயன்படுத்தி விலக்கப்பட்ட மதிப்புகளைக் காண்க.",
         "eq": "(i) 3/(x^2 y); (ii) x^4(x + 1)/(a^4 b)",
         "math": {
           "latex": "\\text{(i)}\\; \\dfrac{3}{x^2 y},\\qquad \\text{(ii)}\\; \\dfrac{x^4(x + 1)}{a^4 b}",
@@ -1195,12 +1195,12 @@
         }
       }
     ],
-    "answer": "(i) 3/(x^2 y)  (ii) x^4(x + 1)/(a^4 b)",
-    "answerTa": "(i) 3/(x^2 y)  (ii) x^4(x + 1)/(a^4 b)",
+    "answer": "(i) 3/(x^2 y)  (ii) x^4(x + 1)/(a^4 b) Conditions: (i) x ≠ 0 and y ≠ 0; (ii) x ≠ 1, a ≠ 0 and b ≠ 0.",
+    "answerTa": "(i) 3/(x^2 y)  (ii) x^4(x + 1)/(a^4 b) நிபந்தனைகள்: (i) x ≠ 0, y ≠ 0; (ii) x ≠ 1, a ≠ 0, b ≠ 0.",
     "answerMath": {
-      "latex": "\\text{(i)}\\; \\dfrac{3}{x^2 y},\\qquad \\text{(ii)}\\; \\dfrac{x^4(x + 1)}{a^4 b}",
+      "latex": "\\begin{aligned}\\text{(i)}\\quad &\\dfrac{3}{x^2y},\\quad x\\ne0,\\ y\\ne0\\\\ \\text{(ii)}\\quad &\\dfrac{x^4(x+1)}{a^4b}\\\\ &x\\ne1,\\quad a\\ne0,\\quad b\\ne0\\end{aligned}",
       "display": true,
-      "fallback": "(i) 3/(x^2 y)  (ii) x^4(x + 1)/(a^4 b)"
+      "fallback": "(i) 3/(x^2 y)  (ii) x^4(x + 1)/(a^4 b) Conditions: (i) x ≠ 0 and y ≠ 0; (ii) x ≠ 1, a ≠ 0 and b ≠ 0."
     },
     "difficulty": {
       "level": "easy",
@@ -1265,8 +1265,8 @@
         }
       },
       {
-        "en": "Understand Deeply — In part (iii), two large factors (8x + 3) and (3x + 1) cancel across the diagonal once you invert the divisor, leaving a compact ratio of quadratics.",
-        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — பகுதி (iii)-இல் வகுத்தியைத் தலைகீழியாக்கியவுடன் (8x + 3) மற்றும் (3x + 1) ஆகிய இரு பெரிய காரணிகள் குறுக்காக நீங்கிச் சுருக்கமான விகிதமுறு கோவை கிடைக்கிறது.",
+        "en": "Understand Deeply — In part (iii), two large factors (8x + 3) and (3x + 1) cancel across the diagonal once you invert the divisor, leaving a compact ratio of quadratics. Before taking a reciprocal, check that both original fractions are defined and that the divisor is nonzero.",
+        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — பகுதி (iii)-இல் வகுத்தியைத் தலைகீழியாக்கியவுடன் (8x + 3) மற்றும் (3x + 1) ஆகிய இரு பெரிய காரணிகள் குறுக்காக நீங்கிச் சுருக்கமான விகிதமுறு கோவை கிடைக்கிறது. தலைகீழியை எடுக்கும் முன் இரு மூலப் பின்னங்களும் வரையறுக்கப்பட்டுள்ளனவா, வகுக்கும் பின்னம் பூச்சியமற்றதா எனச் சரிபார்க்கவும்.",
         "eq": "Cancelled factors in (iii): (8x + 3) and (3x + 1)",
         "math": {
           "latex": "\\dfrac{(2x - 1)(x - 4)}{(x - 1)(x + 1)} = \\dfrac{2x^2 - 9x + 4}{x^2 - 1}",
@@ -1275,12 +1275,12 @@
         }
       }
     ],
-    "answer": "(i) 6x^3 y^3  (ii) x + 4  (iii) (2x^2 - 9x + 4)/(x^2 - 1)",
-    "answerTa": "(i) 6x^3 y^3  (ii) x + 4  (iii) (2x^2 - 9x + 4)/(x^2 - 1)",
+    "answer": "(i) 6x^3 y^3  (ii) x + 4  (iii) (2x^2 - 9x + 4)/(x^2 - 1) Conditions: (i) x ≠ 0 and y ≠ 0; (ii) x ≠ −4, 4; (iii) x ≠ −1, −3/8, −1/3, 1, 4.",
+    "answerTa": "(i) 6x^3 y^3  (ii) x + 4  (iii) (2x^2 - 9x + 4)/(x^2 - 1) நிபந்தனைகள்: (i) x ≠ 0, y ≠ 0; (ii) x ≠ −4, 4; (iii) x ≠ −1, −3/8, −1/3, 1, 4.",
     "answerMath": {
-      "latex": "\\text{(i)}\\; 6x^3y^3,\\qquad \\text{(ii)}\\; x + 4,\\qquad \\text{(iii)}\\; \\dfrac{2x^2 - 9x + 4}{x^2 - 1}",
+      "latex": "\\begin{aligned}\\text{(i)}\\quad &6x^3y^3,\\quad x\\ne0,\\ y\\ne0\\\\ \\text{(ii)}\\quad &x+4,\\quad x\\ne-4,4\\\\ \\text{(iii)}\\quad &\\dfrac{2x^2-9x+4}{x^2-1}\\\\ &x\\notin\\{-1,-\\tfrac38,-\\tfrac13,1,4\\}\\end{aligned}",
       "display": true,
-      "fallback": "(i) 6x^3 y^3  (ii) x + 4  (iii) (2x^2 - 9x + 4)/(x^2 - 1)"
+      "fallback": "(i) 6x^3 y^3  (ii) x + 4  (iii) (2x^2 - 9x + 4)/(x^2 - 1) Conditions: (i) x ≠ 0 and y ≠ 0; (ii) x ≠ −4, 4; (iii) x ≠ −1, −3/8, −1/3, 1, 4."
     },
     "difficulty": {
       "level": "medium",
@@ -1345,8 +1345,8 @@
         }
       },
       {
-        "en": "Understand Deeply — Always check if the simplified numerator shares a factor with the denominator; stopping at (8x + 32)/(x^2 - 3x - 28) would leave the answer unreduced.",
-        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — கழித்த பிறகு கிடைக்கும் தொகுதியும் பகுதியும் பொதுக் காரணி கொண்டுள்ளதா என எப்போதும் சரிபார்க்க வேண்டும்; காரணி நீக்காவிட்டால் விடை எளிய வடிவில் இருக்காது.",
+        "en": "Understand Deeply — Always check if the simplified numerator shares a factor with the denominator; stopping at (8x + 32)/(x^2 - 3x - 28) would leave the answer unreduced. The original denominator is (x − 7)(x + 4), so x = −4 remains excluded after cancelling x + 4.",
+        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — கழித்த பிறகு கிடைக்கும் தொகுதியும் பகுதியும் பொதுக் காரணி கொண்டுள்ளதா என எப்போதும் சரிபார்க்க வேண்டும்; காரணி நீக்காவிட்டால் விடை எளிய வடிவில் இருக்காது. மூலப் பகுதி (x − 7)(x + 4). எனவே x + 4-ஐ நீக்கிய பிறகும் x = −4 விலக்கப்படும்.",
         "eq": "Reduced answer = 8/(x - 7) (for x != 7, -4)",
         "math": {
           "latex": "\\dfrac{8}{x - 7}",
@@ -1355,12 +1355,12 @@
         }
       }
     ],
-    "answer": "8/(x - 7)",
-    "answerTa": "8/(x - 7)",
+    "answer": "8/(x - 7) Conditions: x ≠ −4, 7.",
+    "answerTa": "8/(x - 7) நிபந்தனைகள்: x ≠ −4, 7.",
     "answerMath": {
-      "latex": "\\dfrac{8}{x - 7}",
+      "latex": "\\dfrac{8}{x-7},\\quad x\\ne-4,7",
       "display": true,
-      "fallback": "8/(x - 7)"
+      "fallback": "8/(x - 7) Conditions: x ≠ −4, 7."
     },
     "difficulty": {
       "level": "easy",
@@ -1425,8 +1425,8 @@
         }
       },
       {
-        "en": "Understand Deeply — Using the LCM of the factored denominators gives a degree-4 denominator instead of multiplying all three quadratics into degree 6, and reveals the final (x - 2) cancellation cleanly.",
-        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — காரணிப்படுத்திய பகுதிகளின் மீ.சி.ம-வைப் பயன்படுத்துவதால் படி 6-க்குப் பதிலாக படி 4 கொண்ட பகுதியே போதுமானதாகி, இறுதியில் (x - 2) காரணி எளிதாக நீங்குகிறது.",
+        "en": "Understand Deeply — Using the LCM of the factored denominators gives a degree-4 denominator instead of multiplying all three quadratics into degree 6, and reveals the final (x - 2) cancellation cleanly. The original denominators exclude 1, 2, 3 and 5. Cancelling the factor x − 2 keeps 2 excluded.",
+        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — காரணிப்படுத்திய பகுதிகளின் மீ.சி.ம-வைப் பயன்படுத்துவதால் படி 6-க்குப் பதிலாக படி 4 கொண்ட பகுதியே போதுமானதாகி, இறுதியில் (x - 2) காரணி எளிதாக நீங்குகிறது. மூலப் பகுதிகள் 1, 2, 3, 5 ஆகியவற்றை விலக்குகின்றன. x − 2 என்ற காரணியை நீக்கிய பிறகும் 2 விலக்கப்படும்.",
         "eq": "Simplified form = (x - 9) / ((x - 1)(x - 3)(x - 5))",
         "math": {
           "latex": "\\dfrac{x - 9}{(x - 1)(x - 3)(x - 5)}",
@@ -1435,12 +1435,12 @@
         }
       }
     ],
-    "answer": "(x - 9)/((x - 1)(x - 3)(x - 5))",
-    "answerTa": "(x - 9)/((x - 1)(x - 3)(x - 5))",
+    "answer": "(x - 9)/((x - 1)(x - 3)(x - 5)) Conditions: x ≠ 1, 2, 3, 5.",
+    "answerTa": "(x - 9)/((x - 1)(x - 3)(x - 5)) நிபந்தனைகள்: x ≠ 1, 2, 3, 5.",
     "answerMath": {
-      "latex": "\\dfrac{x - 9}{(x - 1)(x - 3)(x - 5)}",
+      "latex": "\\begin{aligned}&\\dfrac{x-9}{(x-1)(x-3)(x-5)}\\\\ &x\\notin\\{1,2,3,5\\}\\end{aligned}",
       "display": true,
-      "fallback": "(x - 9)/((x - 1)(x - 3)(x - 5))"
+      "fallback": "(x - 9)/((x - 1)(x - 3)(x - 5)) Conditions: x ≠ 1, 2, 3, 5."
     },
     "difficulty": {
       "level": "difficult",
@@ -1505,8 +1505,8 @@
         }
       },
       {
-        "en": "Understand Deeply — Because the principal square root is always non-negative while variables like h^7 can be negative, writing absolute value bars |...| ensures the answer is always non-negative.",
-        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — முதன்மை வர்க்கமூலம் எப்போதும் குறையற்றது; ஆனால் h^7 போன்ற உறுப்புகள் குறை மதிப்பு பெறக்கூடும் என்பதால் மட்டுக் குறியீடு |...| பயன்படுத்துவது அவசியம்.",
+        "en": "Understand Deeply — Because the principal square root is always non-negative while variables like h^7 can be negative, writing absolute value bars |...| ensures the answer is always non-negative. In part (ii), each of f, g and h must be nonzero for the original quotient to be defined.",
+        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — முதன்மை வர்க்கமூலம் எப்போதும் குறையற்றது; ஆனால் h^7 போன்ற உறுப்புகள் குறை மதிப்பு பெறக்கூடும் என்பதால் மட்டுக் குறியீடு |...| பயன்படுத்துவது அவசியம். (ii)-இல் மூலப் பின்னம் வரையறுக்கப்பட f, g, h ஆகிய ஒவ்வொன்றும் பூச்சியமற்றதாக இருக்க வேண்டும்.",
         "eq": "Principal square root is non-negative, hence |...| is required",
         "math": {
           "latex": "\\sqrt{u^2} = |u| \\ge 0",
@@ -1515,12 +1515,12 @@
         }
       }
     ],
-    "answer": "(i) 16|(x - a)^4 (x - b)^2 (x - c)^8 (x - d)^10|  (ii) (4/3)|(a^4 b^6 c^8)/(f^6 g^2 h^7)|",
-    "answerTa": "(i) 16|(x - a)^4 (x - b)^2 (x - c)^8 (x - d)^10|  (ii) (4/3)|(a^4 b^6 c^8)/(f^6 g^2 h^7)|",
+    "answer": "(i) 16|(x - a)^4 (x - b)^2 (x - c)^8 (x - d)^10|  (ii) (4/3)|(a^4 b^6 c^8)/(f^6 g^2 h^7)| Conditions: (ii) f ≠ 0, g ≠ 0 and h ≠ 0.",
+    "answerTa": "(i) 16|(x - a)^4 (x - b)^2 (x - c)^8 (x - d)^10|  (ii) (4/3)|(a^4 b^6 c^8)/(f^6 g^2 h^7)| நிபந்தனைகள்: (ii) f ≠ 0, g ≠ 0, h ≠ 0.",
     "answerMath": {
-      "latex": "\\begin{aligned} \\text{(i)}\\;& 16\\left|(x - a)^4(x - b)^2(x - c)^8(x - d)^{10}\\right| \\\\ \\text{(ii)}\\;& \\dfrac{4}{3}\\left|\\dfrac{a^4 b^6 c^8}{f^6 g^2 h^7}\\right| \\end{aligned}",
+      "latex": "\\begin{aligned}\\text{(i)}\\quad &16|(x-a)^4(x-b)^2|\\\\ &\\qquad{}\\cdot|(x-c)^8(x-d)^{10}|\\\\ \\text{(ii)}\\quad &\\dfrac43\\left|\\dfrac{a^4b^6c^8}{f^6g^2h^7}\\right|\\\\ &f\\ne0,\\quad g\\ne0,\\quad h\\ne0\\end{aligned}",
       "display": true,
-      "fallback": "(i) 16|(x - a)^4 (x - b)^2 (x - c)^8 (x - d)^10|  (ii) (4/3)|(a^4 b^6 c^8)/(f^6 g^2 h^7)|"
+      "fallback": "(i) 16|(x - a)^4 (x - b)^2 (x - c)^8 (x - d)^10|  (ii) (4/3)|(a^4 b^6 c^8)/(f^6 g^2 h^7)| Conditions: (ii) f ≠ 0, g ≠ 0 and h ≠ 0."
     },
     "difficulty": {
       "level": "easy",
@@ -2745,61 +2745,84 @@
     },
     "steps": [
       {
-        "en": "Quick Solution Plan: Identify literal coefficients a = pq, b = -(p + q)^2, c = (p + q)^2, substitute into the quadratic formula, and factor (p + q)^2 out of the discriminant to reveal a perfect square.",
-        "ta": "விரைவுத் தீர்வு: a = pq, b = -(p + q)^2, c = (p + q)^2 என எடுத்து இருபடிச் சூத்திரத்தில் பிரதியிட்டு, தன்மைக்காட்டியிலிருந்து (p + q)^2-ஐப் பொதுவாக எடுத்து முழு வர்க்க வடிவாக்கித் தீர்க்கவும்.",
-        "eq": "a = pq, b = -(p + q)^2, c = (p + q)^2; x = (-b ± √(b^2 - 4ac)) / (2a)",
+        "en": "Quick Solution Plan: Apply the quadratic formula when pq is nonzero. If pq is zero, simplify the original equation before dividing.",
+        "ta": "விரைவுத் தீர்வு: pq பூச்சியமல்ல எனில் இருபடிச் சூத்திரத்தைப் பயன்படுத்தவும். pq பூச்சியம் எனில், வகுப்பதற்கு முன் கொடுக்கப்பட்ட சமன்பாட்டைச் சுருக்கவும்.",
+        "eq": "a = pq, b = -(p + q)^2, c = (p + q)^2",
         "math": {
-          "latex": "a = pq,\\quad b = -(p + q)^2,\\quad c = (p + q)^2",
+          "latex": "a=pq,\\qquad b=-(p+q)^2,\\qquad c=(p+q)^2",
           "display": true,
-          "fallback": "a = pq, b = -(p + q)^2, c = (p + q)^2; x = (-b ± √(b^2 - 4ac)) / (2a)"
+          "fallback": "a = pq, b = -(p + q)^2, c = (p + q)^2"
         }
       },
       {
-        "en": "Substitute a, b, c into the quadratic formula and simplify the discriminant using (p + q)^2 - 4pq = (p - q)^2.",
-        "ta": "a, b, c மதிப்புகளைச் சூத்திரத்தில் பிரதியிட்டு (p + q)^2 - 4pq = (p - q)^2 முற்றொருமையைப் பயன்படுத்தித் தன்மைக்காட்டியைச் சுருக்கவும்.",
-        "eq": "b^2 - 4ac = (p+q)^4 - 4pq(p+q)^2 = (p+q)^2[(p+q)^2 - 4pq] = (p+q)^2(p-q)^2",
+        "en": "When pq is nonzero, expand the discriminant and use the identity for the square of the difference.",
+        "ta": "pq பூச்சியமல்ல எனில், தன்மைக்காட்டியை விரித்து இரு எண்களின் வித்தியாசத்தின் வர்க்க முற்றொருமையைப் பயன்படுத்தவும்.",
+        "eq": "Δ = (p + q)^4 - 4pq(p + q)^2 = (p + q)^2[(p + q)^2 - 4pq] = (p + q)^2(p - q)^2",
         "math": {
-          "latex": "\\begin{aligned} x &= \\dfrac{-\\bigl[-(p+q)^2\\bigr] \\pm \\sqrt{\\bigl[-(p+q)^2\\bigr]^2 - 4(pq)(p+q)^2}}{2pq} \\\\ &= \\dfrac{(p+q)^2 \\pm \\sqrt{(p+q)^2\\bigl[(p+q)^2 - 4pq\\bigr]}}{2pq} \\\\ &= \\dfrac{(p+q)^2 \\pm \\sqrt{(p+q)^2(p-q)^2}}{2pq} \\\\ &= \\dfrac{(p+q)^2 \\pm (p+q)(p-q)}{2pq} \\end{aligned}",
+          "latex": "\\begin{aligned}\\Delta&=(p+q)^4-4pq(p+q)^2\\\\&=(p+q)^2\\bigl((p+q)^2-4pq\\bigr)\\\\&=(p+q)^2(p-q)^2\\end{aligned}",
           "display": true,
-          "fallback": "b^2 - 4ac = (p+q)^4 - 4pq(p+q)^2 = (p+q)^2[(p+q)^2 - 4pq] = (p+q)^2(p-q)^2"
+          "fallback": "Δ = (p + q)^4 - 4pq(p + q)^2 = (p + q)^2[(p + q)^2 - 4pq] = (p + q)^2(p - q)^2"
         }
       },
       {
-        "en": "Factor out (p + q) in the numerator and evaluate both the + and - cases.",
-        "ta": "தொகுதியில் (p + q)-ஐப் பொதுவாக எடுத்து + மற்றும் - ஆகிய இரு நிலைகளையும் சுருக்கவும்.",
-        "eq": "x = (p+q)[(p+q) ± (p-q)] / (2pq) => (p+q)(2p)/(2pq) = (p+q)/q or (p+q)(2q)/(2pq) = (p+q)/p",
+        "en": "The square root is the absolute value of the product. Taking both signs gives the same pair of numerators whether the product is positive or negative. Simplifying gives the two roots.",
+        "ta": "வர்க்க மூலமானது பெருக்கற்பலனின் தனி மதிப்பு. பெருக்கற்பலன் மிகையாகவோ குறையாகவோ இருந்தாலும், இரு குறிகளையும் எடுத்தால் அதே இரண்டு தொகுதிகள் கிடைக்கும். அவற்றைச் சுருக்கி இரு மூலங்களையும் பெறலாம்.",
+        "eq": "√Δ = |(p + q)(p - q)|; x = ((p + q)^2 ± |(p + q)(p - q)|)/(2pq); roots: (p + q)/q, (p + q)/p",
         "math": {
-          "latex": "\\begin{aligned} x &= \\dfrac{(p+q)\\bigl[(p+q) \\pm (p-q)\\bigr]}{2pq} \\\\ x &= \\dfrac{(p+q)(2p)}{2pq} = \\dfrac{p+q}{q} \\qquad \\text{or} \\qquad x = \\dfrac{(p+q)(2q)}{2pq} = \\dfrac{p+q}{p} \\end{aligned}",
+          "latex": "\\begin{aligned}\\sqrt{\\Delta}&=|(p+q)(p-q)|\\\\x&=\\dfrac{(p+q)^2\\pm|(p+q)(p-q)|}{2pq}\\\\x&=\\dfrac{p+q}{q},\\quad \\dfrac{p+q}{p}\\end{aligned}",
           "display": true,
-          "fallback": "x = (p+q)[(p+q) ± (p-q)] / (2pq) => (p+q)(2p)/(2pq) = (p+q)/q or (p+q)(2q)/(2pq) = (p+q)/p"
+          "fallback": "√Δ = |(p + q)(p - q)|; x = ((p + q)^2 ± |(p + q)(p - q)|)/(2pq); roots: (p + q)/q, (p + q)/p"
         }
       },
       {
-        "en": "Understand Deeply — Recognizing the key identity (p + q)^2 - 4pq = (p - q)^2 turns a seemingly intimidating quartic discriminant into a clean perfect square. You can also verify by Vieta: (p+q)/q · (p+q)/p = (p+q)^2/(pq) = c/a.",
-        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — (p + q)^2 - 4pq = (p - q)^2 என்ற முற்றொருமையை அடையாளம் காண்பதால் சிக்கலான தன்மைக்காட்டி எளிய முழு வர்க்கமாகிறது. சரிபார்ப்பு: ((p+q)/q)((p+q)/p) = (p+q)^2/(pq) = c/a.",
-        "eq": "Product check: ((p+q)/q) * ((p+q)/p) = (p+q)^2 / (pq) = c/a",
+        "en": "Understand Deeply — When pq is zero, the equation becomes (p + q)²(1 − x) = 0. If precisely one parameter is zero, x = 1. If both are zero, every real x satisfies the equation.",
+        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — pq பூச்சியம் எனில் சமன்பாடு (p + q)²(1 − x) = 0 ஆகும். p, q இவற்றுள் ஒன்று மட்டும் பூச்சியம் எனில் x = 1. இரண்டுமே பூச்சியம் எனில் அனைத்து மெய்யெண்களும் இச்சமன்பாட்டை நிறைவு செய்யும்.",
+        "eq": "pq = 0 ⇒ (p + q)^2(1 - x) = 0; x = 1 if p + q ≠ 0; x ∈ ℝ if p = q = 0",
         "math": {
-          "latex": "\\left(\\dfrac{p+q}{q}\\right)\\left(\\dfrac{p+q}{p}\\right) = \\dfrac{(p+q)^2}{pq} = \\dfrac{c}{a}\\;\\checkmark",
+          "latex": "\\begin{aligned}pq=0 &\\implies (p+q)^2(1-x)=0\\\\p+q\\ne0 &\\implies x=1\\\\p=q=0 &\\implies x\\in\\mathbb R\\end{aligned}",
           "display": true,
-          "fallback": "Product check: ((p+q)/q) * ((p+q)/p) = (p+q)^2 / (pq) = c/a"
+          "fallback": "pq = 0 ⇒ (p + q)^2(1 - x) = 0; x = 1 if p + q ≠ 0; x ∈ ℝ if p = q = 0"
         }
       }
     ],
-    "answer": "x = (p + q)/q, (p + q)/p",
-    "answerTa": "x = (p + q)/q, (p + q)/p",
+    "answer": "If pq ≠ 0: x = (p + q)/q or (p + q)/p. If pq = 0 and p + q ≠ 0: x = 1. If p = q = 0: all real x.",
+    "answerTa": "pq ≠ 0 எனில் x = (p + q)/q அல்லது (p + q)/p. pq = 0, p + q ≠ 0 எனில் x = 1. p = q = 0 எனில் x அனைத்து மெய்யெண்களையும் குறிக்கும்.",
     "answerMath": {
-      "latex": "x = \\dfrac{p + q}{q},\\; \\dfrac{p + q}{p}",
+      "latex": "\\begin{cases}x=\\dfrac{p+q}{q},\\ \\dfrac{p+q}{p} & pq\\ne0\\\\x=1 & pq=0,\\ p+q\\ne0\\\\x\\in\\mathbb R & p=q=0\\end{cases}",
       "display": true,
-      "fallback": "x = (p + q)/q, (p + q)/p"
+      "fallback": "If pq ≠ 0: x = (p + q)/q or (p + q)/p. If pq = 0 and p + q ≠ 0: x = 1. If p = q = 0: all real x.",
+      "ta": {
+        "latex": "\\begin{cases}x=\\dfrac{p+q}{q},\\ \\dfrac{p+q}{p} & pq\\ne0\\\\x=1 & pq=0,\\ p+q\\ne0\\\\x\\in\\mathbb R & p=q=0\\end{cases}",
+        "display": true,
+        "fallback": "pq ≠ 0 எனில் x = (p + q)/q அல்லது (p + q)/p. pq = 0, p + q ≠ 0 எனில் x = 1. p = q = 0 எனில் x அனைத்து மெய்யெண்களையும் குறிக்கும்."
+      }
     },
     "difficulty": {
       "level": "difficult",
       "basis": "Symbolic quadratic formula requiring discriminant factoring with the identity (p+q)^2 - 4pq = (p-q)^2."
     },
     "source": "https://drive.google.com/file/d/13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of/view",
-    "reference": "TN SCERT Standard Ten Mathematics, revised 2025, English printed p. 113 / PDF p. 119, Tamil printed p. 115 / PDF p. 121. Note: In the Tamil 2025 PDF (printed p. 115 / PDF p. 121), the example number 3.35 is omitted from extractable text after 'எடுத்துக்காட்டு' (rendered as outlines); numbering 3.35 is preserved.",
+    "reference": "TN SCERT Standard Ten Mathematics, revised 2025, English printed p. 113 / PDF p. 119, Tamil printed p. 115 / PDF p. 121.",
     "edition": "2025",
-    "translationReview": "pending"
+    "translationReview": "pending",
+    "questionMath": {
+      "en": [
+        "Solve",
+        {
+          "latex": "pqx^2-(p+q)^2x+(p+q)^2=0",
+          "display": true,
+          "fallback": "pqx^2 - (p + q)^2 x + (p + q)^2 = 0"
+        }
+      ],
+      "ta": [
+        "தீர்க்க:",
+        {
+          "latex": "pqx^2-(p+q)^2x+(p+q)^2=0",
+          "display": true,
+          "fallback": "pqx^2 - (p + q)^2 x + (p + q)^2 = 0"
+        }
+      ]
+    }
   },
   {
     "id": "c10-3-example-3-36",

@@ -48,7 +48,7 @@ async function main() {
 
   try {
     // 1. Verify learning sequence Concepts -> Worked Examples -> Exercises -> Practice across all 8 Grade 10 chapters
-    const ctx390 = await browser.newContext({ viewport: { width: 390, height: 844 } });
+    const ctx390 = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' });
     const page = await ctx390.newPage();
     const pageErrors = [];
     page.on('pageerror', err => pageErrors.push(err.message));
@@ -117,8 +117,9 @@ async function main() {
     assert.match(await page.locator('#questionHead').innerText(), /Example 3\.1/);
 
     // Test matrix example (Example 3.67) + Tamil toggle
-    await page.goto(`${base}/index.html?class=10&question=c10-3-example-3-67`, { waitUntil: 'networkidle' });
-    assert.ok((await page.locator('#stepsList .katex').count()) > 0, 'Matrix KaTeX must render');
+    await page.goto(`${base}/index.html?class=10&question=c10-3-example-3-67`, { waitUntil: 'domcontentloaded' });
+    await page.locator('#stepsList .katex').first().waitFor({ state: 'attached' });
+    assert.match(await page.locator('#questionHead').innerText(), /Example 3\.67/);
     assert.equal(await page.locator('#lessonCard .math-fallback').count(), 0, 'Matrix zero fallbacks');
     await noOverflow(page, 'Example 3.67 EN 390px');
     if (screenshotDir) {
@@ -150,14 +151,96 @@ async function main() {
 
     // 3. Test 320px and 412px mobile widths + desktop 1280px
     for (const width of [320, 412, 1280]) {
-      const c = await browser.newContext({ viewport: { width, height: 844 } });
+      const c = await browser.newContext({ viewport: { width, height: 844 }, serviceWorkers: 'block' });
       const p = await c.newPage();
       p.on('pageerror', err => pageErrors.push(err.message));
-      await p.goto(`${base}/index.html?class=10&question=c10-6-example-6-22`, { waitUntil: 'networkidle' });
-      assert.ok((await p.locator('#stepsList .katex').count()) > 0, `KaTeX at ${width}px`);
+      await p.goto(`${base}/index.html?class=10&question=c10-6-example-6-22`, { waitUntil: 'domcontentloaded' });
+      await p.locator('#stepsList .katex').first().waitFor({ state: 'attached' });
       assert.equal(await p.locator('#lessonCard .math-fallback').count(), 0, `No fallback at ${width}px`);
       await noOverflow(p, `Example 6.22 at ${width}px`);
       await c.close();
+    }
+
+    const reviewedFigures = [
+      ['1-11',2], ['2-37',1], ['3-49',1], ['3-52',1], ['4-1',2], ['4-2',2],
+      ['4-3',2], ['4-9',1], ['4-17',1], ['4-24',1], ['5-29',1], ['6-18',2],
+      ['6-22',1], ['6-24',1], ['6-28',1], ['6-33',1], ['7-18',1], ['8-24',1]
+    ];
+    for (const [ref, panels] of reviewedFigures) {
+      const chapter = ref.split('-')[0];
+      const route = `${base}/index.html?class=10&question=c10-${chapter}-example-${ref}`;
+      const variants = [[320,'en'],[412,'ta']];
+      if (ref === '3-49') variants.push([320,'en','DejaVu Sans'],[320,'ta','DejaVu Sans']);
+      for (const [width, lang, diagramFont] of variants) {
+        await page.setViewportSize({width,height:844});
+        await page.goto(route + '&lang=' + lang, {waitUntil:'domcontentloaded'});
+        const opener = page.locator('#inlineFigureOpen');
+        await opener.waitFor({state:'visible'});
+        const inline = page.locator('#inlineFigureVisual svg[role="img"]');
+        assert.equal(await inline.count(), panels, `${ref} inline figure count`);
+        if (lang === 'ta') assert.match(await inline.first().getAttribute('aria-label'), /[\u0B80-\u0BFF]/);
+        await noOverflow(page, `Figure ${ref} at ${width}px`);
+        if (diagramFont) {
+          await page.evaluate(font => {
+            document.documentElement.style.fontSize = '200%';
+            document.querySelector('#diagramContent').style.setProperty('--ver-font', font);
+          }, diagramFont);
+        }
+        await opener.click();
+        const dialog = page.locator('#figureDialog');
+        await dialog.waitFor({state:'visible'});
+        const expanded = dialog.locator('svg[role="img"]');
+        assert.equal(await expanded.count(), panels, `${ref} expanded figure count`);
+        await dialog.locator('svg.diagramguard-coordinate:not([data-dg-ready])').first().waitFor({state:'detached'});
+        assert(await expanded.evaluateAll(svgs => svgs.every(svg => !/NaN|Infinity|undefined/.test(svg.outerHTML) &&
+          svg.querySelectorAll('path,polygon,polyline,line,circle,ellipse,rect').length >= 3)),
+          `${ref} needs finite, nonempty geometry`);
+        const clippedLabels = await expanded.evaluateAll(svgs => svgs.flatMap(svg => [...svg.querySelectorAll('text')].filter(text => {
+          const bounds = text.getBBox();
+          const view = svg.viewBox.baseVal;
+          return bounds.x < view.x || bounds.y < view.y ||
+            bounds.x+bounds.width > view.x+view.width || bounds.y+bounds.height > view.y+view.height;
+        }).map(text => text.textContent)));
+        assert.deepEqual(clippedLabels, [], `${ref} labels must stay in the diagram at ${width}px (${lang}, ${diagramFont || 'default font'})`);
+        if (screenshotDir && ['4-1','6-22'].includes(ref)) {
+          await dialog.screenshot({path:path.join(screenshotDir, `euclid_figure_${ref}_${lang}_${width}.png`)});
+        }
+        await page.locator('#closeDiagram').click();
+        await dialog.waitFor({state:'hidden'});
+        assert(await opener.evaluate(button => button === document.activeElement), 'Figure close returns focus');
+      }
+    }
+
+    for (const [id, logo] of [
+      ['c10-2-example-2-30','67'],
+      ['c10-2-example-2-45','23619.60'],
+      ['c10-2-example-2-53','4000']
+    ]) {
+      await page.goto(`${base}/index.html?class=10&question=${id}&lang=en`, {waitUntil:'domcontentloaded'});
+      const currency = page.locator('#answerText .katex-mathml');
+      await currency.waitFor({state:'attached'});
+      assert((await currency.textContent()).includes(logo), id + ' amount must appear in MathML');
+      assert.equal(await page.locator('#lessonCard .math-fallback').count(), 0, id + ' must render in strict KaTeX');
+    }
+
+    await page.goto(`${base}/index.html?class=10&question=c10-3-example-3-35&lang=ta`, {waitUntil:'domcontentloaded'});
+    assert(await page.locator('#questionText .katex-mathml msup').count(), 'The prompt must show typeset powers');
+    assert(await page.locator('#stepsList .katex-mathml mfrac').count(), 'The switch must retain stacked fractions');
+    assert.equal(await page.locator('#lessonCard .math-fallback').count(),0);
+
+    await page.setViewportSize({width:320,height:844});
+    for (const lang of ['en','ta']) {
+      await page.goto(`${base}/index.html?class=10&question=c10-1-example-1-2&lang=${lang}`,
+        {waitUntil:'domcontentloaded'});
+      await page.locator('#stepsList .katex-html').first().waitFor();
+      const overflow = await page.locator('#lessonCard').evaluate(async lesson => {
+        await document.fonts.ready;
+        return [...lesson.querySelectorAll('.structured-equation .triggle-tex,.final-answer-value .triggle-tex')]
+          .filter(formula=>formula.clientWidth>0 && formula.scrollWidth>formula.clientWidth+2).length;
+      });
+      assert.equal(overflow,0,`Example 1.2 should wrap without scrolling at 320px in ${lang}`);
+      await page.evaluate(()=>{document.documentElement.style.fontSize='200%';});
+      await noOverflow(page,`Example 1.2 enlarged to 200% at 320px in ${lang}`);
     }
 
     // 4. Verify Grade 9 remains completely untouched (zero Worked Examples cards)
