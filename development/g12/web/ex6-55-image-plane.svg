@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 185" width="280" height="185">
+  <rect width="280" height="185" fill="#ffffff" rx="8"/>
+  <!-- Schematic plane -->
+  <polygon points="45,115 195,115 240,70 90,70" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+  <line x1="142" y1="22" x2="142" y2="162" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <circle cx="142" cy="22" r="3.2" fill="#dc2626"/>
+  <circle cx="142" cy="92" r="3" fill="#1d4ed8"/>
+  <circle cx="142" cy="162" r="3.2" fill="#16a34a"/>
+  <text x="150" y="26" font-family="serif" font-size="11.5" fill="#dc2626">P (1, 2, 3)</text>
+  <text x="150" y="96" font-family="serif" font-size="11.5" fill="#1d4ed8">M (midpoint)</text>
+  <text x="150" y="166" font-family="serif" font-size="11.5" fill="#16a34a">P′ (image)</text>
+  <text x="65" y="108" font-family="serif" font-size="11" fill="#2563eb">x + 2y + 4z = 38</text>
+</svg>

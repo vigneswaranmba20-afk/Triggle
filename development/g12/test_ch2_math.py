@@ -8,7 +8,7 @@ from build import content, HERE
 from edition2025.ch2_ex2_1_to_2_4 import EX22
 
 inv = json.loads((HERE / 'edition2025/ch2_inventory.json').read_text())
-ch2 = {r['id']: r for r in content() if r.get('chapter') == 2}
+ch2 = {r['id']: r for r in content() if r.get('chapter') == 2 and r.get('kind') != 'textbook-example'}
 passed = set()
 
 

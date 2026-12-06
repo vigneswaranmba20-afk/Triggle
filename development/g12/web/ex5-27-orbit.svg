@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 150">
+  <g fill="none" stroke-width="2">
+    <ellipse cx="161" cy="66" rx="140" ry="35.29" stroke="#245580"/>
+    <path d="M21 66H301 M161 30.71v70.58" stroke="#64748b" stroke-dasharray="4 4"/>
+    <path d="M21 112v9m0-4.5h280m0-4.5v9" stroke="#475569"/>
+  </g>
+  <circle cx="296.48" cy="66" r="3.5" fill="#ad5209"/>
+  <g fill="#172b41" font-family="sans-serif" font-size="14">
+    <text x="161" y="140" text-anchor="middle">36.18 AU</text>
+    <text x="168" y="55">9.12 AU</text>
+    <text x="297" y="53" text-anchor="middle">☉</text>
+  </g>
+</svg>

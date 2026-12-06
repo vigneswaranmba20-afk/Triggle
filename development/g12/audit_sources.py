@@ -87,7 +87,19 @@ def verify(source):
                 ch12_key = re.split(r'(?:Exercise|பயிற்சி)\s*12\.3', pages[ch12_key_page-1], flags=re.I)[1]
                 assert [int(choice) for choice in re.findall(r'\(([1-4])\)', ch12_key)[:20]] == EX123['printedAnswerKey']
             print(f'PASS {path.name}, {book["pdfPages"]} pages, SHA-256 and source exercise headings.')
-    rows = content()
+    all_rows = content()
+    assert len({q['id'] for q in all_rows}) == len(all_rows)
+    example_pages = {}
+    for batch in (1, 2, 3):
+        path = REPO / f'docs/curriculum/grade-12/eureka-xii-batch-{batch:02}-ledger.json'
+        register = json.loads(path.read_text())
+        for entry in register.get('records', register.get('items')):
+            assert entry['id'] not in example_pages, entry['id']
+            example_pages[entry['id']] = {lang: entry[lang+'PrintedPage'] for lang in ('en', 'ta')}
+    examples = [q for q in all_rows if q.get('kind') == 'textbook-example']
+    assert len(examples) == len(example_pages) == 467
+    assert {q['id']: q['pages'] for q in examples} == example_pages
+    rows = [q for q in all_rows if q.get('kind') != 'textbook-example']
     if printed_keys:
         assert printed_keys['en']==printed_keys['ta']
         mcqs=[q for q in rows if q['exercise']=='1.8']

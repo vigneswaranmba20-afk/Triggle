@@ -61,14 +61,19 @@ window.InfinityReview = (() => {
     const section = root.querySelector('.chapter-block');
     const count = journey(chapter).length;
     const practiceCount = bank(chapter).items.length;
+    const exampleCount = questions.filter(q => chapterOf(q) === chapter && q.kind === 'textbook-example').length;
     const paths = el('div', '', 'hub-tiles study-paths');
     const conceptsTile = hubTile('concepts-' + chapter, BOOK_ICON, T('Concepts', 'கருத்துகள்'),
       T(count + ' concepts', count + ' கருத்துகள்'));
+    const examplesTile = exampleCount ? hubTile('examples-' + chapter, BOOK_ICON,
+      T('Worked Examples', 'தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்'),
+      T(exampleCount + ' examples', exampleCount + ' எடுத்துக்காட்டுகள்')) : null;
     const practiceTile = hubTile(route(chapter), CHECKLIST_ICON, T('MCQ Practice', 'பலவுள் தெரிவுப் பயிற்சி'),
       questionCount(practiceCount));
     conceptsTile.classList.add('study-concepts');
+    if (examplesTile) examplesTile.classList.add('study-examples');
     practiceTile.classList.add('study-practice');
-    paths.append(conceptsTile, practiceTile);
+    paths.append(conceptsTile, ...(examplesTile ? [examplesTile] : []), practiceTile);
     section.querySelector('.section-links')?.remove();
     section.querySelector('h2.section').before(paths);
   }

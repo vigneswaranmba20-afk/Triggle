@@ -1,0 +1,2729 @@
+{
+  "batch": "EUREKA_XII_BATCH_01",
+  "totalExamples": 136,
+  "items": [
+    {
+      "id": "g12-ch1-example-1.1",
+      "chapter": 1,
+      "exampleNumber": "1.1",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 3,
+      "enPdfPage": 11,
+      "taPrintedPage": 3,
+      "taPdfPage": 11,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.2",
+      "chapter": 1,
+      "exampleNumber": "1.2",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 5,
+      "enPdfPage": 13,
+      "taPrintedPage": 5,
+      "taPdfPage": 13,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.3",
+      "chapter": 1,
+      "exampleNumber": "1.3",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 5,
+      "enPdfPage": 13,
+      "taPrintedPage": 5,
+      "taPdfPage": 13,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.4",
+      "chapter": 1,
+      "exampleNumber": "1.4",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 9,
+      "enPdfPage": 17,
+      "taPrintedPage": 9,
+      "taPdfPage": 17,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.5",
+      "chapter": 1,
+      "exampleNumber": "1.5",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 9,
+      "enPdfPage": 17,
+      "taPrintedPage": 9,
+      "taPdfPage": 17,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.6",
+      "chapter": 1,
+      "exampleNumber": "1.6",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 9,
+      "enPdfPage": 17,
+      "taPrintedPage": 10,
+      "taPdfPage": 18,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.7",
+      "chapter": 1,
+      "exampleNumber": "1.7",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 10,
+      "enPdfPage": 18,
+      "taPrintedPage": 10,
+      "taPdfPage": 18,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.8",
+      "chapter": 1,
+      "exampleNumber": "1.8",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 10,
+      "enPdfPage": 18,
+      "taPrintedPage": 10,
+      "taPdfPage": 18,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.9",
+      "chapter": 1,
+      "exampleNumber": "1.9",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 11,
+      "enPdfPage": 19,
+      "taPrintedPage": 11,
+      "taPdfPage": 19,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.10",
+      "chapter": 1,
+      "exampleNumber": "1.10",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 11,
+      "enPdfPage": 19,
+      "taPrintedPage": 11,
+      "taPdfPage": 19,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.11",
+      "chapter": 1,
+      "exampleNumber": "1.11",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 13,
+      "enPdfPage": 21,
+      "taPrintedPage": 13,
+      "taPdfPage": 21,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.12",
+      "chapter": 1,
+      "exampleNumber": "1.12",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 13,
+      "enPdfPage": 21,
+      "taPrintedPage": 13,
+      "taPdfPage": 21,
+      "difficulty": "hard",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.13",
+      "chapter": 1,
+      "exampleNumber": "1.13",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 19,
+      "enPdfPage": 27,
+      "taPrintedPage": 20,
+      "taPdfPage": 28,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.14",
+      "chapter": 1,
+      "exampleNumber": "1.14",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 19,
+      "enPdfPage": 27,
+      "taPrintedPage": 20,
+      "taPdfPage": 28,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.15",
+      "chapter": 1,
+      "exampleNumber": "1.15",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 20,
+      "enPdfPage": 28,
+      "taPrintedPage": 21,
+      "taPdfPage": 29,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.16",
+      "chapter": 1,
+      "exampleNumber": "1.16",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 21,
+      "enPdfPage": 29,
+      "taPrintedPage": 22,
+      "taPdfPage": 30,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.17",
+      "chapter": 1,
+      "exampleNumber": "1.17",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 22,
+      "enPdfPage": 30,
+      "taPrintedPage": 23,
+      "taPdfPage": 31,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.18",
+      "chapter": 1,
+      "exampleNumber": "1.18",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 22,
+      "enPdfPage": 30,
+      "taPrintedPage": 24,
+      "taPdfPage": 32,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.19",
+      "chapter": 1,
+      "exampleNumber": "1.19",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 25,
+      "enPdfPage": 33,
+      "taPrintedPage": 27,
+      "taPdfPage": 35,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.20",
+      "chapter": 1,
+      "exampleNumber": "1.20",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 26,
+      "enPdfPage": 34,
+      "taPrintedPage": 28,
+      "taPdfPage": 36,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.21",
+      "chapter": 1,
+      "exampleNumber": "1.21",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 26,
+      "enPdfPage": 34,
+      "taPrintedPage": 29,
+      "taPdfPage": 37,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.22",
+      "chapter": 1,
+      "exampleNumber": "1.22",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 31,
+      "enPdfPage": 39,
+      "taPrintedPage": 34,
+      "taPdfPage": 42,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.23",
+      "chapter": 1,
+      "exampleNumber": "1.23",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 31,
+      "enPdfPage": 39,
+      "taPrintedPage": 34,
+      "taPdfPage": 42,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.24",
+      "chapter": 1,
+      "exampleNumber": "1.24",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 32,
+      "enPdfPage": 40,
+      "taPrintedPage": 35,
+      "taPdfPage": 43,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.25",
+      "chapter": 1,
+      "exampleNumber": "1.25",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 34,
+      "enPdfPage": 42,
+      "taPrintedPage": 37,
+      "taPdfPage": 45,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.26",
+      "chapter": 1,
+      "exampleNumber": "1.26",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 34,
+      "enPdfPage": 42,
+      "taPrintedPage": 38,
+      "taPdfPage": 46,
+      "difficulty": "hard",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.27",
+      "chapter": 1,
+      "exampleNumber": "1.27",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 36,
+      "enPdfPage": 44,
+      "taPrintedPage": 40,
+      "taPdfPage": 48,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.28",
+      "chapter": 1,
+      "exampleNumber": "1.28",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 36,
+      "enPdfPage": 44,
+      "taPrintedPage": 40,
+      "taPdfPage": 48,
+      "difficulty": "hard",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.29",
+      "chapter": 1,
+      "exampleNumber": "1.29",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 38,
+      "enPdfPage": 46,
+      "taPrintedPage": 42,
+      "taPdfPage": 50,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.30",
+      "chapter": 1,
+      "exampleNumber": "1.30",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 39,
+      "enPdfPage": 47,
+      "taPrintedPage": 43,
+      "taPdfPage": 51,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.31",
+      "chapter": 1,
+      "exampleNumber": "1.31",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 40,
+      "enPdfPage": 48,
+      "taPrintedPage": 44,
+      "taPdfPage": 52,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.32",
+      "chapter": 1,
+      "exampleNumber": "1.32",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 40,
+      "enPdfPage": 48,
+      "taPrintedPage": 45,
+      "taPdfPage": 53,
+      "difficulty": "hard",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.33",
+      "chapter": 1,
+      "exampleNumber": "1.33",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 41,
+      "enPdfPage": 49,
+      "taPrintedPage": 46,
+      "taPdfPage": 54,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.34",
+      "chapter": 1,
+      "exampleNumber": "1.34",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 41,
+      "enPdfPage": 49,
+      "taPrintedPage": 46,
+      "taPdfPage": 54,
+      "difficulty": "hard",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.35",
+      "chapter": 1,
+      "exampleNumber": "1.35",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 44,
+      "enPdfPage": 52,
+      "taPrintedPage": 49,
+      "taPdfPage": 57,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.36",
+      "chapter": 1,
+      "exampleNumber": "1.36",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 44,
+      "enPdfPage": 52,
+      "taPrintedPage": 49,
+      "taPdfPage": 57,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.37",
+      "chapter": 1,
+      "exampleNumber": "1.37",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 45,
+      "enPdfPage": 53,
+      "taPrintedPage": 50,
+      "taPdfPage": 58,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.38",
+      "chapter": 1,
+      "exampleNumber": "1.38",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 45,
+      "enPdfPage": 53,
+      "taPrintedPage": 50,
+      "taPdfPage": 58,
+      "difficulty": "hard",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.39",
+      "chapter": 1,
+      "exampleNumber": "1.39",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 46,
+      "enPdfPage": 54,
+      "taPrintedPage": 51,
+      "taPdfPage": 59,
+      "difficulty": "hard",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch1-example-1.40",
+      "chapter": 1,
+      "exampleNumber": "1.40",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 47,
+      "enPdfPage": 55,
+      "taPrintedPage": 52,
+      "taPdfPage": 60,
+      "difficulty": "hard",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.1",
+      "chapter": 2,
+      "exampleNumber": "2.1",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 53,
+      "enPdfPage": 61,
+      "taPrintedPage": 59,
+      "taPdfPage": 67,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.2",
+      "chapter": 2,
+      "exampleNumber": "2.2",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 58,
+      "enPdfPage": 66,
+      "taPrintedPage": 64,
+      "taPdfPage": 72,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.3",
+      "chapter": 2,
+      "exampleNumber": "2.3",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 62,
+      "enPdfPage": 70,
+      "taPrintedPage": 68,
+      "taPdfPage": 76,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.4",
+      "chapter": 2,
+      "exampleNumber": "2.4",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 63,
+      "enPdfPage": 71,
+      "taPrintedPage": 69,
+      "taPdfPage": 77,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.5",
+      "chapter": 2,
+      "exampleNumber": "2.5",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 63,
+      "enPdfPage": 71,
+      "taPrintedPage": 69,
+      "taPdfPage": 77,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.6",
+      "chapter": 2,
+      "exampleNumber": "2.6",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 63,
+      "enPdfPage": 71,
+      "taPrintedPage": 69,
+      "taPdfPage": 77,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.7",
+      "chapter": 2,
+      "exampleNumber": "2.7",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 64,
+      "enPdfPage": 72,
+      "taPrintedPage": 70,
+      "taPdfPage": 78,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.8",
+      "chapter": 2,
+      "exampleNumber": "2.8",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 64,
+      "enPdfPage": 72,
+      "taPrintedPage": 70,
+      "taPdfPage": 78,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.9",
+      "chapter": 2,
+      "exampleNumber": "2.9",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 68,
+      "enPdfPage": 76,
+      "taPrintedPage": 74,
+      "taPdfPage": 82,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.10",
+      "chapter": 2,
+      "exampleNumber": "2.10",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 68,
+      "enPdfPage": 76,
+      "taPrintedPage": 74,
+      "taPdfPage": 82,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.11",
+      "chapter": 2,
+      "exampleNumber": "2.11",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 69,
+      "enPdfPage": 77,
+      "taPrintedPage": 75,
+      "taPdfPage": 83,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "ex2-11-argand.svg",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.12",
+      "chapter": 2,
+      "exampleNumber": "2.12",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 69,
+      "enPdfPage": 77,
+      "taPrintedPage": 75,
+      "taPdfPage": 83,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.13",
+      "chapter": 2,
+      "exampleNumber": "2.13",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 69,
+      "enPdfPage": 77,
+      "taPrintedPage": 75,
+      "taPdfPage": 83,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "ex2-13-circle-bounds.svg",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.14",
+      "chapter": 2,
+      "exampleNumber": "2.14",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 70,
+      "enPdfPage": 78,
+      "taPrintedPage": 76,
+      "taPdfPage": 84,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "ex2-14-equilateral.svg",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.15",
+      "chapter": 2,
+      "exampleNumber": "2.15",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 70,
+      "enPdfPage": 78,
+      "taPrintedPage": 76,
+      "taPdfPage": 84,
+      "difficulty": "hard",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.16",
+      "chapter": 2,
+      "exampleNumber": "2.16",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 71,
+      "enPdfPage": 79,
+      "taPrintedPage": 77,
+      "taPdfPage": 85,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.17",
+      "chapter": 2,
+      "exampleNumber": "2.17",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 72,
+      "enPdfPage": 80,
+      "taPrintedPage": 78,
+      "taPdfPage": 86,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.18",
+      "chapter": 2,
+      "exampleNumber": "2.18",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 73,
+      "enPdfPage": 81,
+      "taPrintedPage": 79,
+      "taPdfPage": 87,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "ex2-18-right-triangle.svg",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.19",
+      "chapter": 2,
+      "exampleNumber": "2.19",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 74,
+      "enPdfPage": 82,
+      "taPrintedPage": 80,
+      "taPdfPage": 88,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "ex2-19-circle.svg",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.20",
+      "chapter": 2,
+      "exampleNumber": "2.20",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 74,
+      "enPdfPage": 82,
+      "taPrintedPage": 80,
+      "taPdfPage": 88,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "ex2-20-interior-disk.svg",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.21",
+      "chapter": 2,
+      "exampleNumber": "2.21",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 74,
+      "enPdfPage": 82,
+      "taPrintedPage": 80,
+      "taPdfPage": 88,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.22",
+      "chapter": 2,
+      "exampleNumber": "2.22",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 78,
+      "enPdfPage": 86,
+      "taPrintedPage": 84,
+      "taPdfPage": 92,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "ex2-22-quadrants.svg",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.23",
+      "chapter": 2,
+      "exampleNumber": "2.23",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 79,
+      "enPdfPage": 87,
+      "taPrintedPage": 85,
+      "taPdfPage": 93,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.24",
+      "chapter": 2,
+      "exampleNumber": "2.24",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 80,
+      "enPdfPage": 88,
+      "taPrintedPage": 86,
+      "taPdfPage": 94,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "source-matched",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": [],
+      "diagramAsset": "ex2-24-textbook.svg"
+    },
+    {
+      "id": "g12-ch2-example-2.25",
+      "chapter": 2,
+      "exampleNumber": "2.25",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 81,
+      "enPdfPage": 89,
+      "taPrintedPage": 87,
+      "taPdfPage": 95,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.26",
+      "chapter": 2,
+      "exampleNumber": "2.26",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 82,
+      "enPdfPage": 90,
+      "taPrintedPage": 88,
+      "taPdfPage": 96,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.27",
+      "chapter": 2,
+      "exampleNumber": "2.27",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 82,
+      "enPdfPage": 90,
+      "taPrintedPage": 88,
+      "taPdfPage": 96,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.28",
+      "chapter": 2,
+      "exampleNumber": "2.28",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 84,
+      "enPdfPage": 92,
+      "taPrintedPage": 90,
+      "taPdfPage": 98,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.29",
+      "chapter": 2,
+      "exampleNumber": "2.29",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 84,
+      "enPdfPage": 92,
+      "taPrintedPage": 90,
+      "taPdfPage": 98,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.30",
+      "chapter": 2,
+      "exampleNumber": "2.30",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 84,
+      "enPdfPage": 92,
+      "taPrintedPage": 90,
+      "taPdfPage": 98,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.31",
+      "chapter": 2,
+      "exampleNumber": "2.31",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 85,
+      "enPdfPage": 93,
+      "taPrintedPage": 91,
+      "taPdfPage": 99,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.32",
+      "chapter": 2,
+      "exampleNumber": "2.32",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 89,
+      "enPdfPage": 97,
+      "taPrintedPage": 95,
+      "taPdfPage": 103,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "ex2-32-cube-roots.svg",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.33",
+      "chapter": 2,
+      "exampleNumber": "2.33",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 89,
+      "enPdfPage": 97,
+      "taPrintedPage": 95,
+      "taPdfPage": 103,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "ex2-33-fourth-roots.svg",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.34",
+      "chapter": 2,
+      "exampleNumber": "2.34",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 90,
+      "enPdfPage": 98,
+      "taPrintedPage": 96,
+      "taPdfPage": 104,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.35",
+      "chapter": 2,
+      "exampleNumber": "2.35",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 91,
+      "enPdfPage": 99,
+      "taPrintedPage": 97,
+      "taPdfPage": 105,
+      "difficulty": "hard",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch2-example-2.36",
+      "chapter": 2,
+      "exampleNumber": "2.36",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 91,
+      "enPdfPage": 99,
+      "taPrintedPage": 97,
+      "taPdfPage": 105,
+      "difficulty": "hard",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "ex2-36-rotated-triangle.svg",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.1",
+      "chapter": 3,
+      "exampleNumber": "3.1",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 101,
+      "enPdfPage": 109,
+      "taPrintedPage": 108,
+      "taPdfPage": 116,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.2",
+      "chapter": 3,
+      "exampleNumber": "3.2",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 101,
+      "enPdfPage": 109,
+      "taPrintedPage": 108,
+      "taPdfPage": 116,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.3",
+      "chapter": 3,
+      "exampleNumber": "3.3",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 104,
+      "enPdfPage": 112,
+      "taPrintedPage": 112,
+      "taPdfPage": 120,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.4",
+      "chapter": 3,
+      "exampleNumber": "3.4",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 105,
+      "enPdfPage": 113,
+      "taPrintedPage": 113,
+      "taPdfPage": 121,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.5",
+      "chapter": 3,
+      "exampleNumber": "3.5",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 105,
+      "enPdfPage": 113,
+      "taPrintedPage": 113,
+      "taPdfPage": 121,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.6",
+      "chapter": 3,
+      "exampleNumber": "3.6",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 105,
+      "enPdfPage": 113,
+      "taPrintedPage": 114,
+      "taPdfPage": 122,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.7",
+      "chapter": 3,
+      "exampleNumber": "3.7",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 106,
+      "enPdfPage": 114,
+      "taPrintedPage": 114,
+      "taPdfPage": 122,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.8",
+      "chapter": 3,
+      "exampleNumber": "3.8",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 108,
+      "enPdfPage": 116,
+      "taPrintedPage": 116,
+      "taPdfPage": 124,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.9",
+      "chapter": 3,
+      "exampleNumber": "3.9",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 110,
+      "enPdfPage": 118,
+      "taPrintedPage": 118,
+      "taPdfPage": 126,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.10",
+      "chapter": 3,
+      "exampleNumber": "3.10",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 110,
+      "enPdfPage": 118,
+      "taPrintedPage": 119,
+      "taPdfPage": 127,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.11",
+      "chapter": 3,
+      "exampleNumber": "3.11",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 111,
+      "enPdfPage": 119,
+      "taPrintedPage": 120,
+      "taPdfPage": 128,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.12",
+      "chapter": 3,
+      "exampleNumber": "3.12",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 111,
+      "enPdfPage": 119,
+      "taPrintedPage": 120,
+      "taPdfPage": 128,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.13",
+      "chapter": 3,
+      "exampleNumber": "3.13",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 111,
+      "enPdfPage": 119,
+      "taPrintedPage": 120,
+      "taPdfPage": 128,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.14",
+      "chapter": 3,
+      "exampleNumber": "3.14",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 111,
+      "enPdfPage": 119,
+      "taPrintedPage": 121,
+      "taPdfPage": 129,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.15",
+      "chapter": 3,
+      "exampleNumber": "3.15",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 114,
+      "enPdfPage": 122,
+      "taPrintedPage": 124,
+      "taPdfPage": 132,
+      "difficulty": "hard",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.16",
+      "chapter": 3,
+      "exampleNumber": "3.16",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 114,
+      "enPdfPage": 122,
+      "taPrintedPage": 125,
+      "taPdfPage": 133,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.17",
+      "chapter": 3,
+      "exampleNumber": "3.17",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 115,
+      "enPdfPage": 123,
+      "taPrintedPage": 125,
+      "taPdfPage": 133,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.18",
+      "chapter": 3,
+      "exampleNumber": "3.18",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 115,
+      "enPdfPage": 123,
+      "taPrintedPage": 126,
+      "taPdfPage": 134,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.19",
+      "chapter": 3,
+      "exampleNumber": "3.19",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 116,
+      "enPdfPage": 124,
+      "taPrintedPage": 126,
+      "taPdfPage": 134,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.20",
+      "chapter": 3,
+      "exampleNumber": "3.20",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 116,
+      "enPdfPage": 124,
+      "taPrintedPage": 126,
+      "taPdfPage": 134,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.21",
+      "chapter": 3,
+      "exampleNumber": "3.21",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 116,
+      "enPdfPage": 124,
+      "taPrintedPage": 127,
+      "taPdfPage": 135,
+      "difficulty": "hard",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.22",
+      "chapter": 3,
+      "exampleNumber": "3.22",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 117,
+      "enPdfPage": 125,
+      "taPrintedPage": 127,
+      "taPdfPage": 135,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.23",
+      "chapter": 3,
+      "exampleNumber": "3.23",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 117,
+      "enPdfPage": 125,
+      "taPrintedPage": 128,
+      "taPdfPage": 136,
+      "difficulty": "hard",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.24",
+      "chapter": 3,
+      "exampleNumber": "3.24",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 118,
+      "enPdfPage": 126,
+      "taPrintedPage": 128,
+      "taPdfPage": 136,
+      "difficulty": "hard",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.25",
+      "chapter": 3,
+      "exampleNumber": "3.25",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 119,
+      "enPdfPage": 127,
+      "taPrintedPage": 129,
+      "taPdfPage": 137,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.26",
+      "chapter": 3,
+      "exampleNumber": "3.26",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 119,
+      "enPdfPage": 127,
+      "taPrintedPage": 130,
+      "taPdfPage": 138,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.27",
+      "chapter": 3,
+      "exampleNumber": "3.27",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 122,
+      "enPdfPage": 130,
+      "taPrintedPage": 133,
+      "taPdfPage": 141,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.28",
+      "chapter": 3,
+      "exampleNumber": "3.28",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 122,
+      "enPdfPage": 130,
+      "taPrintedPage": 133,
+      "taPdfPage": 141,
+      "difficulty": "hard",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.29",
+      "chapter": 3,
+      "exampleNumber": "3.29",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 123,
+      "enPdfPage": 131,
+      "taPrintedPage": 134,
+      "taPdfPage": 142,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.30",
+      "chapter": 3,
+      "exampleNumber": "3.30",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 126,
+      "enPdfPage": 134,
+      "taPrintedPage": 138,
+      "taPdfPage": 146,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch3-example-3.31",
+      "chapter": 3,
+      "exampleNumber": "3.31",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 127,
+      "enPdfPage": 135,
+      "taPrintedPage": 138,
+      "taPdfPage": 146,
+      "difficulty": "hard",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.1",
+      "chapter": 4,
+      "exampleNumber": "4.1",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 136,
+      "enPdfPage": 144,
+      "taPrintedPage": 150,
+      "taPdfPage": 158,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.2",
+      "chapter": 4,
+      "exampleNumber": "4.2",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 136,
+      "enPdfPage": 144,
+      "taPrintedPage": 150,
+      "taPdfPage": 158,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.3",
+      "chapter": 4,
+      "exampleNumber": "4.3",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 136,
+      "enPdfPage": 144,
+      "taPrintedPage": 150,
+      "taPdfPage": 158,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.4",
+      "chapter": 4,
+      "exampleNumber": "4.4",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 137,
+      "enPdfPage": 145,
+      "taPrintedPage": 151,
+      "taPdfPage": 159,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.5",
+      "chapter": 4,
+      "exampleNumber": "4.5",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 141,
+      "enPdfPage": 149,
+      "taPrintedPage": 156,
+      "taPdfPage": 164,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.6",
+      "chapter": 4,
+      "exampleNumber": "4.6",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 142,
+      "enPdfPage": 150,
+      "taPrintedPage": 156,
+      "taPdfPage": 164,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.7",
+      "chapter": 4,
+      "exampleNumber": "4.7",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 142,
+      "enPdfPage": 150,
+      "taPrintedPage": 156,
+      "taPdfPage": 164,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": [
+        "Textbook error flagged: EN p.142/TA p.156 restricts -1<=sin x<=1 to [-pi/2,pi/2]; true domain is R."
+      ]
+    },
+    {
+      "id": "g12-ch4-example-4.8",
+      "chapter": 4,
+      "exampleNumber": "4.8",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 146,
+      "enPdfPage": 154,
+      "taPrintedPage": 161,
+      "taPdfPage": 169,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.9",
+      "chapter": 4,
+      "exampleNumber": "4.9",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 146,
+      "enPdfPage": 154,
+      "taPrintedPage": 161,
+      "taPdfPage": 169,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.10",
+      "chapter": 4,
+      "exampleNumber": "4.10",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 147,
+      "enPdfPage": 155,
+      "taPrintedPage": 162,
+      "taPdfPage": 170,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.11",
+      "chapter": 4,
+      "exampleNumber": "4.11",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 147,
+      "enPdfPage": 155,
+      "taPrintedPage": 162,
+      "taPdfPage": 170,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.12",
+      "chapter": 4,
+      "exampleNumber": "4.12",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 153,
+      "enPdfPage": 161,
+      "taPrintedPage": 169,
+      "taPdfPage": 177,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.13",
+      "chapter": 4,
+      "exampleNumber": "4.13",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 154,
+      "enPdfPage": 162,
+      "taPrintedPage": 169,
+      "taPdfPage": 177,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.14",
+      "chapter": 4,
+      "exampleNumber": "4.14",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 154,
+      "enPdfPage": 162,
+      "taPrintedPage": 170,
+      "taPdfPage": 178,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "ex4-14-triangle.svg",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.15",
+      "chapter": 4,
+      "exampleNumber": "4.15",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 154,
+      "enPdfPage": 162,
+      "taPrintedPage": 170,
+      "taPdfPage": 178,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "ex4-15-triangle.svg",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.16",
+      "chapter": 4,
+      "exampleNumber": "4.16",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 160,
+      "enPdfPage": 168,
+      "taPrintedPage": 177,
+      "taPdfPage": 185,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.17",
+      "chapter": 4,
+      "exampleNumber": "4.17",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 160,
+      "enPdfPage": 168,
+      "taPrintedPage": 177,
+      "taPdfPage": 185,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.18",
+      "chapter": 4,
+      "exampleNumber": "4.18",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 161,
+      "enPdfPage": 169,
+      "taPrintedPage": 178,
+      "taPdfPage": 186,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.19",
+      "chapter": 4,
+      "exampleNumber": "4.19",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 162,
+      "enPdfPage": 170,
+      "taPrintedPage": 179,
+      "taPdfPage": 187,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.20",
+      "chapter": 4,
+      "exampleNumber": "4.20",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 162,
+      "enPdfPage": 170,
+      "taPrintedPage": 179,
+      "taPdfPage": 187,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.21",
+      "chapter": 4,
+      "exampleNumber": "4.21",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 163,
+      "enPdfPage": 171,
+      "taPrintedPage": 179,
+      "taPdfPage": 187,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.22",
+      "chapter": 4,
+      "exampleNumber": "4.22",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 163,
+      "enPdfPage": 171,
+      "taPrintedPage": 180,
+      "taPdfPage": 188,
+      "difficulty": "hard",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.23",
+      "chapter": 4,
+      "exampleNumber": "4.23",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 163,
+      "enPdfPage": 171,
+      "taPrintedPage": 180,
+      "taPdfPage": 188,
+      "difficulty": "hard",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.24",
+      "chapter": 4,
+      "exampleNumber": "4.24",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 164,
+      "enPdfPage": 172,
+      "taPrintedPage": 181,
+      "taPdfPage": 189,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.25",
+      "chapter": 4,
+      "exampleNumber": "4.25",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 164,
+      "enPdfPage": 172,
+      "taPrintedPage": 181,
+      "taPdfPage": 189,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.26",
+      "chapter": 4,
+      "exampleNumber": "4.26",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 164,
+      "enPdfPage": 172,
+      "taPrintedPage": 181,
+      "taPdfPage": 189,
+      "difficulty": "easy",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.27",
+      "chapter": 4,
+      "exampleNumber": "4.27",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 165,
+      "enPdfPage": 173,
+      "taPrintedPage": 182,
+      "taPdfPage": 190,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.28",
+      "chapter": 4,
+      "exampleNumber": "4.28",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 165,
+      "enPdfPage": 173,
+      "taPrintedPage": 182,
+      "taPdfPage": 190,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "none_required",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    },
+    {
+      "id": "g12-ch4-example-4.29",
+      "chapter": 4,
+      "exampleNumber": "4.29",
+      "edition": "2025",
+      "volume": 1,
+      "enPrintedPage": 165,
+      "enPdfPage": 173,
+      "taPrintedPage": 182,
+      "taPdfPage": 190,
+      "difficulty": "medium",
+      "implementationStatus": "complete",
+      "languageStatus": {
+        "en": "complete",
+        "ta": "authored_pending_editorial_review"
+      },
+      "diagramStatus": "ex4-29-triangle.svg",
+      "verificationStatus": "verified_math_and_browser",
+      "issues": []
+    }
+  ]
+}

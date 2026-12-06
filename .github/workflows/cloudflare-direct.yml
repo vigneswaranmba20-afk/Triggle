@@ -331,7 +331,9 @@ jobs:
                   expected = (grade12 / "questions.json").read_bytes()
                   assert qbody == expected, f"{base} protected release questions differ from the validated artifact"
                   rows = json.loads(qbody.decode("utf-8"))
-                  assert len(rows) == 1096, f"{base} expected 1096 questions got {len(rows)}"
+                  examples = sum(row.get("kind") == "textbook-example" for row in rows)
+                  assert examples == 467, f"{base} expected 467 worked examples, got {examples}"
+                  assert len(rows) - examples == 1096, f"{base} expected 1096 exercises, got {len(rows) - examples}"
                   qlower = {k.lower(): v for k, v in qhdrs.items()}
                   assert "no-store" in qlower.get("cache-control", "").lower()
                   assert "noindex" in qlower.get("x-robots-tag", "").lower()

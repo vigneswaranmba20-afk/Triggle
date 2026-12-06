@@ -12,7 +12,7 @@ from edition2025.mcq import EX18
 from edition2025.systems import SYSTEMS
 from trace_exact_rows import reduced_rows
 
-records={q['id'][8:]:q for q in content() if q.get('chapter',1)==1}
+records={q['id'][8:]:q for q in content() if q.get('chapter',1)==1 and q.get('kind')!='textbook-example'}
 passed=set()
 def row(ex,key):
     return records[f'ex1.{ex}-q{key}']

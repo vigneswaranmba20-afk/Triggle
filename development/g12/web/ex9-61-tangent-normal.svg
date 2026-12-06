@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 190" width="265" height="190">
+  <rect width="265" height="190" fill="#ffffff" rx="8"/>
+  <!-- O=(85,120), scale 35px per unit: (1, sqrt(3))->(120, 59.4), (4,0)->(225, 120) -->
+  <polygon points="85,120 120,59.4 225,120" fill="#bfdbfe"/>
+  <circle cx="85" cy="120" r="70" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="10" y1="120" x2="250" y2="120" stroke="#475569" stroke-width="1.4"/>
+  <line x1="85" y1="185" x2="85" y2="15" stroke="#475569" stroke-width="1.4"/>
+  <line x1="85" y1="120" x2="140" y2="24.8" stroke="#16a34a" stroke-width="1.8"/>
+  <line x1="65" y1="27.6" x2="235" y2="125.8" stroke="#dc2626" stroke-width="1.8"/>
+  <circle cx="120" cy="59.4" r="3.2" fill="#1e293b"/>
+  <text x="124" y="52" font-family="serif" font-size="11" fill="#1e293b">(1, √3)</text>
+  <text x="218" y="136" font-family="serif" font-size="11" fill="#1e293b">(4, 0)</text>
+  <text x="73" y="133" font-family="serif" font-size="11" fill="#1e293b">O</text>
+</svg>

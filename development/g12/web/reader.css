@@ -395,13 +395,13 @@ body:lang(ta) .grid .link{font-size:.84rem}
 .concept-nav > .next {margin-inline-start:0}
 .concept-nav > button:disabled {color:var(--text-secondary);background:var(--bond-tint);border-color:var(--bond-border);cursor:default}
 .workshop-journey :is(.sp2-detail-navigation,.mc-navigation,.mc-scene-kicker) {display:none}
-.formula.formula-scroll, .infinity-panel .formula-inline.formula-scroll {
+.formula.formula-scroll, :is(.infinity-panel,main[data-route*="-example-"]) .formula-inline.formula-scroll {
   max-width:100%;
   padding-block:.28em;
   overflow-x:auto;
   overscroll-behavior-x:contain;
 }
-.infinity-panel .formula-inline.formula-scroll {display:inline-block;vertical-align:middle}
+:is(.infinity-panel,main[data-route*="-example-"]) .formula-inline.formula-scroll {display:inline-block;vertical-align:middle}
 .formula-inline:focus-visible {outline:3px solid var(--text-navigation);outline-offset:2px}
 
 
@@ -448,6 +448,11 @@ body:lang(ta) .grid .link{font-size:.84rem}
 .fusion-diagram figcaption{margin-top:.5rem;font-size:.9rem}
 .fusion-powers .lab-chip,.fusion-powers .cx-ctrl input,.fusion-powers > button{min-height:44px}
 
+main[data-route*="-example-"] .question-figure img {aspect-ratio:auto}
+main[data-route*="-example-"] .formula .katex-display > .katex > .katex-html {white-space:normal}
+main[data-route*="-example-"] .math-unit,
+main[data-route*="-example-"] .math-unit :is(.formula-inline,.katex,.katex-html) {white-space:normal}
+
 /* PRISM learning journey: scoped to mapped Fusion concept videos. */
 .prism-journey{gap:.5rem;margin:.85rem 0 1.1rem}
 .prism-journey-head{display:grid;gap:.35rem;min-width:0;margin-bottom:.2rem}
@@ -476,3 +481,10 @@ body:lang(ta) .grid .link{font-size:.84rem}
   .prism-journey .prism-primary .prism-thumb{animation:prism-intro .65s ease-out 1}
   @keyframes prism-intro{0%{transform:scale(.96);opacity:.85}100%{transform:scale(1);opacity:1}}
 }
+
+.example-figure-open{display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in}
+.example-figure-dialog[open]{display:flex;flex-direction:column;inset:0;box-sizing:border-box;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:1rem;background:#fff;color:#172334;overflow:auto}
+.example-figure-dialog button{align-self:flex-end;min-height:44px;padding:0 1rem}
+.example-figure-dialog figure{margin:auto;width:100%;text-align:center}
+.example-figure-dialog img{display:block;width:100%;max-width:52rem;height:auto;margin:0 auto}
+.example-figure-dialog figcaption{max-width:48rem;margin:0 auto}

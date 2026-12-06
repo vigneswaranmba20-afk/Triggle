@@ -308,7 +308,10 @@ async function runUnitAndSecurityChecks(worker) {
   assert.match(authedData.headers.get('X-Robots-Tag') || '', /noindex/i);
   assert.equal(authedData.headers.get('X-G12-Access-Mode'), 'LOCKED');
   const rows = await authedData.json();
-  assert.equal(rows.length, 1096);
+  const exampleCount = rows.filter(row => row.kind === 'textbook-example').length;
+  assert.equal(exampleCount, 467);
+  assert.equal(rows.length - exampleCount, 1096);
+  assert.equal(new Set(rows.map(row => row.id)).size, rows.length);
 
   // 8. Expired cookie (> 8 hours) is rejected.
   const expiredRes = await worker.handleRequest(

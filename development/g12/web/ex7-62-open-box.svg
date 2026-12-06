@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 205" width="220" height="205">
+  <rect width="220" height="205" fill="#ffffff" rx="8"/>
+  <rect x="35" y="20" width="150" height="150" fill="#fef08a" stroke="#ca8a04" stroke-width="1.6"/>
+  <!-- Corner cuts 28x28 -->
+  <rect x="35" y="20" width="28" height="28" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <rect x="157" y="20" width="28" height="28" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <rect x="35" y="142" width="28" height="28" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <rect x="157" y="142" width="28" height="28" fill="#fbcfe8" stroke="#db2777" stroke-width="1.2"/>
+  <rect x="63" y="48" width="94" height="94" fill="none" stroke="#475569" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <text x="49" y="38" text-anchor="middle" font-family="serif" font-size="11" fill="#be185d" font-style="italic">x</text>
+  <text x="171" y="38" text-anchor="middle" font-family="serif" font-size="11" fill="#be185d" font-style="italic">x</text>
+  <text x="110" y="99" text-anchor="middle" font-family="serif" font-size="12" fill="#1e293b">12 − 2x</text>
+  <text x="110" y="188" text-anchor="middle" font-family="serif" font-size="12" fill="#334155">12 units</text>
+</svg>
