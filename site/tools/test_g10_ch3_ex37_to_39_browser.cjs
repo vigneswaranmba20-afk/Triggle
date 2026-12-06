@@ -40,15 +40,17 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
     await page.goto(app.base+'/index.html?class=10&question='+id,{waitUntil:'load'});
     await page.locator('#stepsList .structured-equation .triggle-tex').first().waitFor({state:'visible'});
     await page.evaluate(()=>document.fonts.ready);
-    // The app updates scrollable math when layout and font observers settle.
-    await page.waitForFunction(() => [...document.querySelectorAll('#lessonCard .triggle-tex')].every(
-      formula => formula.scrollWidth <= formula.clientWidth + 1 || formula.tabIndex === 0
-    ), null, {timeout: 3000});
-    const check=await page.evaluate(id=>{
+    // Read the layout in the same poll that confirms the resize observer has
+    // made every wide formula focusable. A separate evaluation can see a new frame.
+    const layout=await page.waitForFunction(id=>{
      const item=window.TRIGGLE_CLASSES?.[10]?.items.find(x=>x.id===id);
      const whole=document.querySelector('#lessonCard');
      const steps=[...whole.querySelectorAll('#stepsList .worked-step:not(.final-answer-step)')];
-     const formulas=[...whole.querySelectorAll('.triggle-tex')];
+     const formulas=[...whole.querySelectorAll('.triggle-tex')].map(el=>{
+      const glyph=el.querySelector('.katex-html');
+      return {width:el.clientWidth,scroll:el.scrollWidth,tab:el.tabIndex,visible:el.getBoundingClientRect().height,glyph:glyph?.getBoundingClientRect().height||0};
+     });
+     if(!formulas.length||formulas.some(f=>f.scroll>f.width+1&&f.tab!==0))return false;
      return {
       source:item?{question:item.q?.en,answer:item.answer}:null,
       qText:document.querySelector('#questionText')?.innerText||'',
@@ -61,12 +63,11 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
       hasFinal:!!whole.querySelector('#answerText .katex'),
       stepsCount:steps.length,
       expectedSteps:item?.steps?.length||0,
-      formulas:formulas.map(el=>{
-       const glyph=el.querySelector('.katex-html');
-       return {width:el.clientWidth,scroll:el.scrollWidth,tab:el.tabIndex,visible:el.getBoundingClientRect().height,glyph:glyph?.getBoundingClientRect().height||0};
-      })
+      formulas
      };
-    },id);
+    },id,{timeout:3000});
+    const check=await layout.jsonValue();
+    await layout.dispose();
     assert(check.source&&check.source.question.includes(qToken),'Source question matches '+id);
     assert.equal(check.source.answer,ansToken,'Source answer matches '+id);
     assert(check.qText.trim().length>=10,'Question rendered '+id+' @'+width);
