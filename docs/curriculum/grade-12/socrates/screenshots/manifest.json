@@ -1,7 +1,7 @@
 {
   "beforeCommit": "6d9434175e48538bf37bf9e4f21a009c0ac99d78",
-  "afterImplementationCommit": "c50f7b009703f8ed156f628273a8782abe183f4d",
-  "afterBuildRevision": "8b9318e734f07f1d",
+  "afterImplementationCommit": "61a0b449f9f2d9f315f8f7c5e21b6529aad24068",
+  "afterBuildRevision": "f40cfa2c65a392d6",
   "browser": "Chromium 156.0.8078.79, headless, mobile and touch emulation",
   "routes": {
     "complex": "/site/g12-preview/#complex-lab-0",
@@ -27,7 +27,7 @@
     "after-complex-en-390-large-text.png": "202cb7349876a53e0122e04b1a02257642de5c60748ab938ddaeabee08dac609",
     "after-complex-en-390-opening.png": "194dd887b9c13d6a5a1a755a2fa895fef705c9d9e27f38bb08a0d7f64f75bd26",
     "after-complex-en-390-powers.png": "0768a9b0a5b7d654213af496b4d2fc5e0ea40816e3ac8d5dec907169f35a9fef",
-    "after-complex-en-390-practice.png": "1010514ef789c8aed825b332c1a1791627ca149fec71b2eeb37dff06bfcf7173",
+    "after-complex-en-390-practice.png": "78eb8e55d69131a25c29ce6be095e1417d194af5bed6cd7a3e22c62d8c756874",
     "after-complex-ta-320-argand.png": "adf7ca252e4828ec3339112dc01564b1b77bb14a5b9e7d63ceddbc1a5923cb50",
     "after-complex-ta-320-large-text.png": "11da67b9cd7cf1cd3e4d06f63c298eb35c0135eda475e15520a657eaea425949",
     "after-complex-ta-320-opening.png": "1e3de66762dbbcc467b86e5c673a66b1c6a24c6e3e623e4edb1cc33d1efd913a",
@@ -81,7 +81,7 @@
     "before-complex-ta-360-opening.png": "69c8ce477cf3d52ff00608f46dbc0d03de340160bb3eee7de776aef3450f1813",
     "before-complex-ta-390-core.png": "ab6c37c0655b06ed412ee88c4da4718cedbe40b77397205acd1f07fd463e8b7e",
     "before-complex-ta-390-opening.png": "5eed405365c783ff550a197fafa391409d7fbf4f85a514b2626c89e133ab4dd6",
-    "before-complex-ta-390-worked.png": "59627c0a4eb16344c9ec8b405b3761b9dcdb915d19a0fb71acaf23518ba0245d",
+    "before-complex-ta-390-worked.png": "847b4dc19047c7397764867db5d6f9f15ea2822b59da95c75553db73c6fe8007",
     "before-roots-en-320-core.png": "7c400603ea7c83da891b5093218429eaa71b685cbbef74cbe27604be5e2422c1",
     "before-roots-en-320-opening.png": "a193728510a4cc2dd77fb8335f4294536fcebca0bd6b493b04d19e0a2efab4f4",
     "before-roots-en-360-core.png": "149cea6df7329fcdec02bec4f237a46e4478f6b85eab6ba92070ec439c2461d2",
