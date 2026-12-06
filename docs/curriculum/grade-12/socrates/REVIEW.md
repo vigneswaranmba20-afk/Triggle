@@ -75,12 +75,12 @@ Each review sheet has two foundational questions, one visual reading, one miscon
 
 ## Validation evidence
 
-The browser comparison used baseline `6d9434175e48538bf37bf9e4f21a009c0ac99d78` and pilot implementation `8dd1740c51ccfe10fd89be6d42f6362b4e49b548`. Both route paths are recorded above. The evidence commit contains only documentation and screenshots. [Screenshot manifest](screenshots/manifest.json)
+The browser comparison used baseline `6d9434175e48538bf37bf9e4f21a009c0ac99d78` and pilot implementation `c50f7b009703f8ed156f628273a8782abe183f4d`. Both route paths are recorded above. The final evidence commit contains documentation and screenshots. [Screenshot manifest](screenshots/manifest.json)
 
 | Check | Actual result |
 | --- | --- |
 | `python3 development/g12/socrates/test_math.py` | Passed. Independent SymPy oracles for roots, signs, powers, remainder, both constant cases and the learner review. |
-| `CHROMIUM_PATH=/usr/bin/chromium python3 development/g12/socrates/test_browser.py BEFORE_URL AFTER_URL SCREENSHOTS --live-media` | Passed in Chromium 156. Both languages at 320, 360 and 390 CSS px at default and 200% text size. Keyboard entry and summaries, Unicode minus and Tamil digits, feedback and reset, language-state preservation, browser Back and Forward, graph bounds and coordinates, and KaTeX layout checks passed. There were no unexpected browser console or page errors. |
+| `CHROMIUM_PATH=/usr/bin/chromium python3 development/g12/socrates/test_browser.py BEFORE_URL AFTER_URL SCREENSHOTS --live-media` | Passed in Chromium 156. Both languages at 320, 360 and 390 CSS px at default and 200% text size. Keyboard entry, radio choices that reflow, keyboard summaries, Unicode minus and Tamil digits, feedback and reset, language-state preservation, browser Back and Forward, graph bounds and coordinates, and KaTeX layout checks passed. There were no unexpected browser console or page errors. |
 | Media in the same browser run | Both live R2 objects decoded frames and passed playback, pause, seek, fullscreen and close/focus restoration at 390 px. The deliberately aborted network request separately produced the existing localized error and learners could continue. No MP4 requests occurred before activation. |
 | `python3 development/g12/build.py` with default, `--production` and `--socrates-review` outputs | Passed. Baseline, candidate production and pilot `questions.json` had identical SHA-256 `f2a6dcf393120531efa4c34efc04535c93cdc573a6b74c8e8bf7d76dfed7e577`. Candidate production excluded the pilot assets and precache entries. A separate Chromium run verified offline reopening and the two chart disclosures after the preview was cached. |
 | Existing Chapter 2, Chapter 3 and Fusion math/source tests | Passed `development/g12/test_ch2_math.py`, all six `development/g12/test_ch3_ex*.py` scripts, `development/g12/prism_fusion/test_math.py` and `node site/tools/test_exact_textbook_fidelity.cjs`. |
@@ -89,6 +89,6 @@ The browser comparison used baseline `6d9434175e48538bf37bf9e4f21a009c0ac99d78` 
 
 [Chapter 2 openings, EN and TA](screenshots/complex-opening-comparison-320.png) · [Chapter 3 openings, EN and TA](screenshots/roots-opening-comparison-320.png)
 
-[Argand points, TA](screenshots/after-complex-ta-390-argand.png) · [Powers explorer, EN](screenshots/after-complex-en-390-powers.png) · [Odd and even roots, EN](screenshots/after-roots-en-390-parity.png) · [Cubic, TA](screenshots/after-roots-ta-390-cubic.png) · [Cubic at 200% text, TA](screenshots/after-roots-ta-390-large-text.png)
+[Argand points, TA](screenshots/after-complex-ta-390-argand.png) · [Powers explorer, EN](screenshots/after-complex-en-390-powers.png) · [Odd and even roots, EN](screenshots/after-roots-en-390-parity.png) · [Cubic, TA](screenshots/after-roots-ta-390-cubic.png) · [Cubic at 200% text, TA](screenshots/after-roots-ta-390-large-text.png) · [Practice choices and feedback, TA](screenshots/after-roots-ta-390-practice.png)
 
 The clips were sampled for visual alignment. Full narration and captions were outside these playback checks. Learner observations, screen-reader testing and physical-device testing are still open.
