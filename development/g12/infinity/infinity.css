@@ -423,6 +423,7 @@ main[data-route^="practice/"] {
 
 /* Chapter landing keeps the released tile structure. */
 main[data-study='chapter'] .study-concepts { --study-surface: var(--study-jade); }
+main[data-study='chapter'] .study-examples { --study-surface: var(--study-jade); }
 main[data-study='chapter'] .study-practice { --study-surface: var(--study-lavender); }
 main[data-study='chapter'] .study-paths .hub-tile,
 main[data-study='chapter'] .chapter-grid > a { border-color: var(--study-divider); }

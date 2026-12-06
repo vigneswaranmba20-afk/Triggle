@@ -45,7 +45,7 @@ def run(build,shots):
     threading.Thread(target=server.serve_forever,daemon=True).start()
     url=f'http://127.0.0.1:{server.server_port}/'
     shots.mkdir(parents=True,exist_ok=True)
-    rows=[r for r in json.loads((build/'questions.json').read_text()) if r.get('chapter',1)==1]
+    rows=[r for r in json.loads((build/'questions.json').read_text()) if r.get('chapter',1)==1 and r.get('kind')!='textbook-example']
     assert len(rows)==91,len(rows)
     try:
         with sync_playwright() as pw:
