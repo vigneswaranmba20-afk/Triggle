@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 190" width="310" height="190">
+  <rect width="310" height="190" fill="#ffffff" rx="8"/>
+  <line x1="40" y1="155" x2="290" y2="155" stroke="#475569" stroke-width="1.5"/>
+  <line x1="55" y1="165" x2="55" y2="20" stroke="#475569" stroke-width="1.5"/>
+  <text x="293" y="159" font-family="serif" font-size="12" fill="#334155" font-style="italic">x</text>
+  <text x="36" y="16" font-family="serif" font-size="12" fill="#334155" font-style="italic">f(x)</text>
+  <!-- 1/36->9, 4/36->35, 10/36->88, 12/36->105, 9/36->79 -->
+  <rect x="75" y="146" width="24" height="9" fill="#93c5fd" stroke="#2563eb" stroke-width="1.4"/>
+  <rect x="117" y="120" width="24" height="35" fill="#93c5fd" stroke="#2563eb" stroke-width="1.4"/>
+  <rect x="159" y="67" width="24" height="88" fill="#93c5fd" stroke="#2563eb" stroke-width="1.4"/>
+  <rect x="201" y="50" width="24" height="105" fill="#93c5fd" stroke="#2563eb" stroke-width="1.4"/>
+  <rect x="243" y="76" width="24" height="79" fill="#93c5fd" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="83" y="171" font-family="serif" font-size="12" fill="#1e293b">2</text>
+  <text x="125" y="171" font-family="serif" font-size="12" fill="#1e293b">3</text>
+  <text x="167" y="171" font-family="serif" font-size="12" fill="#1e293b">4</text>
+  <text x="209" y="171" font-family="serif" font-size="12" fill="#1e293b">5</text>
+  <text x="251" y="171" font-family="serif" font-size="12" fill="#1e293b">6</text>
+  <text x="74" y="140" font-family="serif" font-size="10" fill="#1e40af">1/36</text>
+  <text x="116" y="114" font-family="serif" font-size="10" fill="#1e40af">4/36</text>
+  <text x="156" y="61" font-family="serif" font-size="10" fill="#1e40af">10/36</text>
+  <text x="198" y="44" font-family="serif" font-size="10" fill="#1e40af">12/36</text>
+  <text x="243" y="70" font-family="serif" font-size="10" fill="#1e40af">9/36</text>
+</svg>
