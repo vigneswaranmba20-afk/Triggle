@@ -44,7 +44,7 @@ def records():
         # Example 2.1
         ex(1,
            [b("Simplify the following: (i) «i^7» (ii) «i^{1729}» (iii) «i^{-1924} + i^{2018}» (iv) «\\sum_{n=1}^{102} i^n» (v) «i\\, i^2\\, i^3 \\cdots i^{40}».",
-              "சுருக்குக: (i) «i^7» (ii) «i^{1729}» (iii) «i^{-1924} + i^{2018}» (iv) «\\sum_{n=1}^{102} i^n» (v) «i\\, i^2\\, i^3 \\cdots i^{40}».")],
+              "கீழ்க்காண்பவைகளை சுருக்குக. (i) «i^7» (ii) «i^{1729}» (iii) «i^{-1924} + i^{2018}» (iv) «\\sum_{n=1}^{102} i^n» (v) «i\\, i^2\\, i^3 \\cdots i^{40}».")],
            [
                b("Use «i^4 = 1» and divide each exponent by 4 to find the remainder.",
                  "«i^4 = 1» என்பதால் ஒவ்வொரு அடுக்கையும் 4-ஆல் வகுத்து மீதியைக் காண்க.",
@@ -63,7 +63,7 @@ def records():
         # Example 2.2
         ex(2,
            [b("Find the value of the real numbers «x» and «y», if the complex number «(2+i)x + (1-i)y + 2i - 3» and «x + (-1+2i)y + 1 + i» are equal.",
-              "«(2+i)x + (1-i)y + 2i - 3» மற்றும் «x + (-1+2i)y + 1 + i» ஆகிய கலப்பெண்கள் சமம் எனில் மெய் எண்கள் «x» மற்றும் «y»-ன் மதிப்புகளைக் காண்க.")],
+              "«(2+i)x + (1-i)y + 2i - 3» மற்றும் «x + (-1+2i)y + 1 + i» ஆகிய கலப்பெண்கள் சமம் எனில் «x» மற்றும் «y»-ன் மெய்மதிப்புகளைக் காண்க.")],
            [
                b("Group the real and imaginary parts of each complex number.",
                  "இரு கலப்பெண்களின் மெய் மற்றும் கற்பனைப் பகுதிகளைத் தனித்தனியே பிரிக்க.",
@@ -83,7 +83,7 @@ def records():
         # Example 2.3
         ex(3,
            [b("Write «\\dfrac{3+4i}{5-12i}» in the «x+iy» form, hence find its real and imaginary parts.",
-              "«\\dfrac{3+4i}{5-12i}»-ஐ «x+iy» வடிவில் எழுதி, அதன் மெய் மற்றும் கற்பனைப் பகுதிகளைக் காண்க.")],
+              "«\\dfrac{3+4i}{5-12i}»-ஐ «x+iy» வடிவில் எழுதுக. இதிலிருந்து மெய் மற்றும் கற்பனை பகுதிகளைக் காண்க.")],
            [
                b("Multiply numerator and denominator by the conjugate «5+12i» of the denominator.",
                  "பகுதியின் இணைக்கலப்பெண் «5+12i»-ஆல் தொகுதி மற்றும் பகுதியைப் பெருக்குக.",
@@ -99,7 +99,7 @@ def records():
         # Example 2.4
         ex(4,
            [b("Simplify «\\left(\\dfrac{1+i}{1-i}\\right)^3 - \\left(\\dfrac{1-i}{1+i}\\right)^3» into rectangular form.",
-              "«\\left(\\dfrac{1+i}{1-i}\\right)^3 - \\left(\\dfrac{1-i}{1+i}\\right)^3»-ஐச் செவ்வக வடிவில் சுருக்குக.")],
+              "«\\left(\\dfrac{1+i}{1-i}\\right)^3 - \\left(\\dfrac{1-i}{1+i}\\right)^3» ஐ செவ்வக வடிவில் சுருக்குக.")],
            [
                b("First simplify «\\dfrac{1+i}{1-i}» by multiplying by «1+i».",
                  "முதலில் «\\dfrac{1+i}{1-i}»-ஐ «1+i»-ஆல் பெருக்கிச் சுருக்குக.",
@@ -117,7 +117,7 @@ def records():
         # Example 2.5
         ex(5,
            [b("If «\\dfrac{z+3}{z-5i} = \\dfrac{1+4i}{2}», find the complex number «z» in the rectangular form.",
-              "«\\dfrac{z+3}{z-5i} = \\dfrac{1+4i}{2}» எனில், கலப்பெண் «z»-ஐச் செவ்வக வடிவில் காண்க.")],
+              "«\\dfrac{z+3}{z-5i} = \\dfrac{1+4i}{2}» எனில், கலப்பெண் «z»-ஐ செவ்வக வடிவில் காண்க.")],
            [
                b("Cross-multiply and collect terms containing «z» on one side.",
                  "குறுக்குப் பெருக்கல் செய்து «z» உறுப்புகளை ஒரு பக்கம் சேர்க்க.",
@@ -135,7 +135,7 @@ def records():
         # Example 2.6
         ex(6,
            [b("If «z_1 = 3 - 2i» and «z_2 = 6 + 4i», find «\\dfrac{z_1}{z_2}» in the rectangular form.",
-              "«z_1 = 3 - 2i» மற்றும் «z_2 = 6 + 4i» எனில் «\\dfrac{z_1}{z_2}»-ஐச் செவ்வக வடிவில் காண்க.")],
+              "«z_1 = 3 - 2i» மற்றும் «z_2 = 6 + 4i» எனில் «\\dfrac{z_1}{z_2}»-ஐ செவ்வக வடிவில் காண்க.")],
            [
                b("Multiply numerator and denominator by «\\overline{z_2} = 6 - 4i».",
                  "தொகுதி மற்றும் பகுதியை «\\overline{z_2} = 6 - 4i»-ஆல் பெருக்குக.",
@@ -150,7 +150,7 @@ def records():
         # Example 2.7
         ex(7,
            [b("Find «z^{-1}», if «z = (2+3i)(1-i)».",
-              "«z = (2+3i)(1-i)» எனில் «z^{-1}» காண்க.")],
+              "«z = (2+3i)(1-i)» எனில் «z^{-1}»-ஐக் காண்க.")],
            [
                b("First expand «z» into «x+iy» form.",
                  "முதலில் «z»-ஐச் செவ்வக வடிவில் எழுதுக.",
@@ -168,7 +168,7 @@ def records():
         # Example 2.8
         ex(8,
            [b("Show that (i) «(2+i\\sqrt{3})^{10} + (2-i\\sqrt{3})^{10}» is real and (ii) «\\left(\\dfrac{19+9i}{5-3i}\\right)^{15} - \\left(\\dfrac{8+i}{1+2i}\\right)^{15}» is purely imaginary.",
-              "(i) «(2+i\\sqrt{3})^{10} + (2-i\\sqrt{3})^{10}» ஒரு மெய் எண் எனவும், (ii) «\\left(\\dfrac{19+9i}{5-3i}\\right)^{15} - \\left(\\dfrac{8+i}{1+2i}\\right)^{15}» ஒரு முழுவதும் கற்பனை எண் எனவும் காட்டுக.")],
+              "நிறுவுக (i) «(2+i\\sqrt{3})^{10} + (2-i\\sqrt{3})^{10}» ஒரு மெய் எண் மற்றும் (ii) «\\left(\\dfrac{19+9i}{5-3i}\\right)^{15} - \\left(\\dfrac{8+i}{1+2i}\\right)^{15}» என்பது முழுவதும் கற்பனை எண்.")],
            [
                b("(i) Let «z = (2+i\\sqrt{3})^{10} + (2-i\\sqrt{3})^{10}». Take the conjugate using «\\overline{z_1+z_2} = \\overline{z_1}+\\overline{z_2}» and «\\overline{w^n} = (\\overline{w})^n».",
                  "(i) «z»-ன் இணைக்கலப்பெண் «\\overline{z}» காண்க.",
@@ -190,7 +190,7 @@ def records():
         # Example 2.9
         ex(9,
            [b("If «z_1 = 3+4i», «z_2 = 5-12i», and «z_3 = 6+8i», find «|z_1|, |z_2|, |z_3|, |z_1+z_2|, |z_2-z_3|», and «|z_1+z_3|».",
-              "«z_1 = 3+4i», «z_2 = 5-12i», மற்றும் «z_3 = 6+8i» எனில் «|z_1|, |z_2|, |z_3|, |z_1+z_2|, |z_2-z_3|», மற்றும் «|z_1+z_3|» ஆகியவற்றைக் காண்க.")],
+              "«z_1 = 3+4i», «z_2 = 5-12i», மற்றும் «z_3 = 6+8i» எனில் «|z_1|, |z_2|, |z_3|, |z_1+z_2|, |z_2-z_3|», மற்றும் «|z_1+z_3|» ஆகியவற்றின் மதிப்புகளைக் காண்க.")],
            [
                b("Compute each individual modulus using «|x+iy| = \\sqrt{x^2+y^2}».",
                  "«|x+iy| = \\sqrt{x^2+y^2}» சூத்திரத்தால் தனித்தனி மட்டு மதிப்புகளைக் காண்க.",
@@ -208,7 +208,7 @@ def records():
         # Example 2.10
         ex(10,
            [b("Find the following: (i) «\\left|\\dfrac{2+i}{-1+2i}\\right|» (ii) «\\left|\\overline{(1+i)}(2+3i)(4i-3)\\right|» (iii) «\\left|\\dfrac{i(2+i)^3}{(1+i)^2}\\right|».",
-              "மதிப்பு காண்க: (i) «\\left|\\dfrac{2+i}{-1+2i}\\right|» (ii) «\\left|\\overline{(1+i)}(2+3i)(4i-3)\\right|» (iii) «\\left|\\dfrac{i(2+i)^3}{(1+i)^2}\\right|».")],
+              "கீழ்க்காண்பவைகளின் மதிப்புகளைக் காண்க. (i) «\\left|\\dfrac{2+i}{-1+2i}\\right|» (ii) «\\left|\\overline{(1+i)}(2+3i)(4i-3)\\right|» (iii) «\\left|\\dfrac{i(2+i)^3}{(1+i)^2}\\right|».")],
            [
                b("Use «|z_1 z_2| = |z_1||z_2|», «|z_1/z_2| = |z_1|/|z_2|», and «|\\overline{z}| = |z|».",
                  "«|z_1 z_2| = |z_1||z_2|», «|z_1/z_2| = |z_1|/|z_2|», «|\\overline{z}| = |z|» பண்புகளைப் பயன்படுத்துக.",
@@ -224,7 +224,7 @@ def records():
         # Example 2.11
         ex(11,
            [b("Which one of the points «i», «-2+i», and «3» is farthest from the origin?",
-              "«i», «-2+i», மற்றும் «3» ஆகிய புள்ளிகளில் ஆதிப்புள்ளியிலிருந்து மிக அதிகத் தொலைவில் உள்ள புள்ளி எது?")],
+              "«i», «-2+i», மற்றும் «3» ஆகியவற்றில் எந்த கலப்பெண் ஆதியிலிருந்து அதிக தொலைவில் உள்ளது?")],
            [
                b("Compute the modulus (distance from the origin) of each point.",
                  "ஒவ்வொரு புள்ளிக்கும் ஆதிப்புள்ளியிலிருந்து உள்ள தொலைவைக் (மட்டு) காண்க.",
@@ -247,7 +247,7 @@ def records():
         # Example 2.12
         ex(12,
            [b("If «z_1, z_2», and «z_3» are complex numbers such that «|z_1|=|z_2|=|z_3|=|z_1+z_2+z_3|=1», find the value of «\\left|\\dfrac{1}{z_1}+\\dfrac{1}{z_2}+\\dfrac{1}{z_3}\\right|».",
-              "«|z_1|=|z_2|=|z_3|=|z_1+z_2+z_3|=1» எனுமாறு «z_1, z_2, z_3» கலப்பெண்கள் அமைந்தால் «\\left|\\dfrac{1}{z_1}+\\dfrac{1}{z_2}+\\dfrac{1}{z_3}\\right|»-ன் மதிப்பைக் காண்க.")],
+              "«z_1, z_2», மற்றும் «z_3» ஆகிய கலப்பெண்கள் «|z_1|=|z_2|=|z_3|=|z_1+z_2+z_3|=1» என்றவாறு இருந்தால், «\\left|\\dfrac{1}{z_1}+\\dfrac{1}{z_2}+\\dfrac{1}{z_3}\\right|»-ன் மதிப்பைக் காண்க.")],
            [
                b("Since «|z_k| = 1», we have «z_k\\overline{z_k} = 1 \\implies \\frac{1}{z_k} = \\overline{z_k}» for «k = 1, 2, 3».",
                  "«|z_k| = 1» என்பதால் «\\frac{1}{z_k} = \\overline{z_k}» ஆகும்.",
@@ -262,7 +262,7 @@ def records():
         # Example 2.13
         ex(13,
            [b("If «|z| = 2», show that «3 \\le |z + 3 + 4i| \\le 7».",
-              "«|z| = 2» எனில் «3 \\le |z + 3 + 4i| \\le 7» எனக் காட்டுக.")],
+              "«|z| = 2» எனில் «3 \\le |z + 3 + 4i| \\le 7» எனக்காட்டுக.")],
            [
                b("Apply the triangle inequality «|z_1+z_2| \\le |z_1|+|z_2|» and reverse triangle inequality «||z_1|-|z_2|| \\le |z_1+z_2|» with «z_1 = z» and «z_2 = 3+4i».",
                  "முக்கோணச் சமனிலிகளை «z_1 = z», «z_2 = 3+4i» கொண்டு பயன்படுத்துக.",
@@ -285,7 +285,7 @@ def records():
         # Example 2.14
         ex(14,
            [b("Show that the points «1», «\\dfrac{-1}{2} + i\\dfrac{\\sqrt{3}}{2}», and «\\dfrac{-1}{2} - i\\dfrac{\\sqrt{3}}{2}» are the vertices of an equilateral triangle.",
-              "«1», «\\dfrac{-1}{2} + i\\dfrac{\\sqrt{3}}{2}», மற்றும் «\\dfrac{-1}{2} - i\\dfrac{\\sqrt{3}}{2}» ஆகிய புள்ளிகள் ஒரு சமபக்க முக்கோணத்தின் உச்சிகள் எனக் காட்டுக.")],
+              "«1», «\\dfrac{-1}{2} + i\\dfrac{\\sqrt{3}}{2}», மற்றும் «\\dfrac{-1}{2} - i\\dfrac{\\sqrt{3}}{2}» என்ற புள்ளிகள் ஒரு சமபக்க முக்கோணத்தின் முனைப்புள்ளிகளாக அமையும் என நிறுவுக.")],
            [
                b("Let «z_1 = 1», «z_2 = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}», and «z_3 = -\\frac{1}{2} - i\\frac{\\sqrt{3}}{2}». Compute the three side lengths.",
                  "«z_1, z_2, z_3» எனக் கொண்டு முக்கோணத்தின் மூன்று பக்க நீளங்களையும் காண்க.",
@@ -306,7 +306,7 @@ def records():
         # Example 2.15
         ex(15,
            [b("Let «z_1, z_2», and «z_3» be complex numbers such that «|z_1|=|z_2|=|z_3|=r>0» and «z_1+z_2+z_3 \\neq 0». Prove that «\\left|\\dfrac{z_1 z_2 + z_2 z_3 + z_3 z_1}{z_1 + z_2 + z_3}\\right| = r».",
-              "«|z_1|=|z_2|=|z_3|=r>0» மற்றும் «z_1+z_2+z_3 \\neq 0» எனுமாறு «z_1, z_2, z_3» கலப்பெண்கள் அமைந்தால் «\\left|\\dfrac{z_1 z_2 + z_2 z_3 + z_3 z_1}{z_1 + z_2 + z_3}\\right| = r» என நிறுவுக.")],
+              "«z_1, z_2», மற்றும் «z_3» என்ற கலப்பெண்கள் «|z_1|=|z_2|=|z_3|=r>0» மற்றும் «z_1+z_2+z_3 \\neq 0» எனவும் இருந்தால் «\\left|\\dfrac{z_1 z_2 + z_2 z_3 + z_3 z_1}{z_1 + z_2 + z_3}\\right| = r» என நிறுவுக.")],
            [
                b("From «|z_k| = r», we have «z_k \\overline{z_k} = r^2 \\implies z_k = \\dfrac{r^2}{\\overline{z_k}}» for «k=1,2,3».",
                  "«|z_k| = r» என்பதால் «z_k = \\dfrac{r^2}{\\overline{z_k}}» ஆகும்.",
@@ -327,7 +327,7 @@ def records():
         # Example 2.16
         ex(16,
            [b("Show that the equation «z^2 = \\overline{z}» has four solutions.",
-              "«z^2 = \\overline{z}» என்ற சமன்பாட்டிற்கு நான்கு தீர்வுகள் உள்ளன எனக் காட்டுக.")],
+              "«z^2 = \\overline{z}» என்ற சமன்பாட்டிற்கு நான்கு மூலங்கள் இருக்கும் என நிறுவுக.")],
            [
                b("Take moduli on both sides of «z^2 = \\overline{z}».",
                  "இருபுறமும் மட்டு எடுக்க.",
@@ -363,7 +363,7 @@ def records():
         # Example 2.18
         ex(18,
            [b("Given the complex number «z = 3+2i», represent the complex numbers «z, iz», and «z+iz» in one Argand plane. Show that these complex numbers form the vertices of an isosceles right triangle.",
-              "«z = 3+2i» எனில் «z, iz», மற்றும் «z+iz» ஆகிய கலப்பெண்களை ஒரே ஆர்கண்ட் தளத்தில் குறித்து, அவை ஒரு இருசமபக்கச் செங்கோண முக்கோணத்தின் உச்சிகள் எனக் காட்டுக.")],
+              "«z = 3+2i» எனக்கொண்டு «z, iz», மற்றும் «z+iz» ஆகியவற்றை ஆர்கண்ட் தளத்தில் குறிக்க. இக்கலப்பெண்கள் ஓர் இரு சமபக்க செங்கோண முக்கோணத்தின் பக்கங்களாக அமையும் என நிறுவுக.")],
            [
                b("Compute «iz» and «z+iz».",
                  "«iz» மற்றும் «z+iz» ஆகியவற்றைக் காண்க.",
@@ -376,7 +376,7 @@ def records():
            ],
            [
                b("Multiplying «z» by «i» rotates the vector by «90^\\circ» counterclockwise without changing its length, so «O, z, z+iz, iz» always form a square.",
-                 "«z»-ஐ «i»-ஆல் பெருக்குவது «90^\\circ» சுழற்சியைத் தருவதால் «O, z, z+iz, iz» எப்போதும் ஒரு சதுரத்தை அமைக்கும்.")
+                 "இங்கு கலப்பெண்கள் குறிக்கும் மூன்று புள்ளிகளே முக்கோணத்தின் உச்சிகள். «z»-ஐ «i»-ஆல் பெருக்குவது «90^\\circ» சுழற்சியைத் தருவதால் «O, z, z+iz, iz» எப்போதும் ஒரு சதுரத்தை அமைக்கும்.")
            ],
            b("Shown: «AB^2 = BC^2 = 13» and «CA^2 = 26», forming an isosceles right triangle.",
              "நிறுவப்பட்டது: «AB^2 = BC^2 = 13», «CA^2 = 26»; எனவே இருசமபக்கச் செங்கோண முக்கோணம்."),
@@ -389,7 +389,7 @@ def records():
         # Example 2.19
         ex(19,
            [b("Show that «|3z - 5 + i| = 4» represents a circle, and find its centre and radius.",
-              "«|3z - 5 + i| = 4» என்பது ஒரு வட்டத்தைக் குறிக்கும் எனக் காட்டி, அதன் மையம் மற்றும் ஆரம் காண்க.")],
+              "«|3z - 5 + i| = 4» என்ற சமன்பாடு வட்டத்தைக் குறிக்கிறது எனக்காட்டுக. மேலும் இதன் மையம் மற்றும் ஆரத்தைக் காண்க.")],
            [
                b("Factor out 3 inside the modulus to write it in standard circle form «|z - z_0| = r».",
                  "மட்டுக்குள்ளிருந்து 3-ஐ வெளியே எடுத்து «|z - z_0| = r» திட்ட வடிவில் எழுதுக.",
@@ -412,7 +412,7 @@ def records():
         # Example 2.20
         ex(20,
            [b("Show that «|z + 2 - i| < 2» represents interior points of a circle. Find its centre and radius.",
-              "«|z + 2 - i| < 2» என்பது ஒரு வட்டத்தின் உட்புறப் புள்ளிகளைக் குறிக்கும் எனக் காட்டி, அதன் மையம் மற்றும் ஆரம் காண்க.")],
+              "«|z + 2 - i| < 2» என்பது ஒரு வட்டத்தின் உட்பகுதியில் உள்ள புள்ளிகளைக் குறிக்கும் என காட்டுக. அவ்வட்டத்தின் மையம் மற்றும் ஆரத்தைக் காண்க.")],
            [
                b("Rewrite «|z + 2 - i| < 2» as «|z - (-2 + i)| < 2».",
                  "«|z + 2 - i| < 2»-ஐ «|z - (-2 + i)| < 2» என எழுதுக."),
@@ -434,7 +434,7 @@ def records():
         # Example 2.21
         ex(21,
            [b("Obtain the Cartesian form of the locus of «z» in each of the following cases: (i) «|z| = |z - i|» (ii) «|2z - 3 - i| = 3».",
-              "பின்வரும் சமன்பாடுகளில் «z»-ன் நியமப்பாதையை கார்ட்டீசியன் வடிவில் காண்க: (i) «|z| = |z - i|» (ii) «|2z - 3 - i| = 3».")],
+              "பின்வரும் சமன்பாடுகளில் «z»-ன் நியமப்பாதையை கார்ட்டீசியன் வடிவில் காண்க. (i) «|z| = |z - i|» (ii) «|2z - 3 - i| = 3».")],
            [
                b("Substitute «z = x + iy» and square both sides in each part.",
                  "«z = x + iy» எனப் பிரதியிட்டு இருபுறமும் வர்க்கப்படுத்தவும்.",
@@ -450,7 +450,7 @@ def records():
         # Example 2.22
         ex(22,
            [b("Find the modulus and principal argument of the following complex numbers: (i) «\\sqrt{3} + i» (ii) «-\\sqrt{3} + i» (iii) «-\\sqrt{3} - i» (iv) «\\sqrt{3} - i».",
-              "பின்வரும் கலப்பெண்களின் மட்டு மற்றும் முதன்மை வீச்சு காண்க: (i) «\\sqrt{3} + i» (ii) «-\\sqrt{3} + i» (iii) «-\\sqrt{3} - i» (iv) «\\sqrt{3} - i».")],
+              "பின்வரும் கலப்பெண்களுக்கு மட்டு மற்றும் முதன்மை வீச்சு ஆகியவற்றைக் காண்க. (i) «\\sqrt{3} + i» (ii) «-\\sqrt{3} + i» (iii) «-\\sqrt{3} - i» (iv) «\\sqrt{3} - i».")],
            [
                b("All four numbers have modulus «r = \\sqrt{(\\pm\\sqrt{3})^2 + (\\pm 1)^2} = 2» and reference angle «\\alpha = \\tan^{-1}\\left|\\frac{y}{x}\\right| = \\tan^{-1}\\frac{1}{\\sqrt{3}} = \\frac{\\pi}{6}».",
                  "நான்கு எண்களுக்கும் மட்டு «r = 2» மற்றும் சார்புக் கோணம் «\\alpha = \\frac{\\pi}{6}» ஆகும்."),
@@ -473,7 +473,7 @@ def records():
         # Example 2.23
         ex(23,
            [b("Represent the complex number (i) «-1 - i» (ii) «1 + i\\sqrt{3}» in polar form.",
-              "(i) «-1 - i» (ii) «1 + i\\sqrt{3}» ஆகிய கலப்பெண்களைத் துருவ வடிவில் எழுதுக.")],
+              "(i) «-1 - i» (ii) «1 + i\\sqrt{3}» என்ற கலப்பெண்களை துருவ வடிவில் காண்க.")],
            [
                b("(i) For «-1-i» (Quadrant III): «r = \\sqrt{1+1} = \\sqrt{2}», «\\alpha = \\frac{\\pi}{4}», so «\\theta = \\frac{\\pi}{4} - \\pi = -\\frac{3\\pi}{4}».",
                  "(i) «-1-i» (III காற்பகுதி): «r = \\sqrt{2}», «\\theta = -\\frac{3\\pi}{4}».",
@@ -492,7 +492,7 @@ def records():
         # Example 2.24
         ex(24,
            [b("Find the principal argument «\\operatorname{Arg} z», when «z = \\dfrac{-2}{1 + i\\sqrt{3}}».",
-              "«z = \\dfrac{-2}{1 + i\\sqrt{3}}» எனில் முதன்மை வீச்சு «\\operatorname{Arg} z» காண்க.")],
+              "«z = \\dfrac{-2}{1 + i\\sqrt{3}}» எனில் முதன்மை வீச்சு «\\operatorname{Arg} z»-ஐ காண்க.")],
            [
                b("Use the argument quotient rule «\\arg(z_1/z_2) = \\arg z_1 - \\arg z_2».",
                  "«\\arg(z_1/z_2) = \\arg z_1 - \\arg z_2» விதியைப் பயன்படுத்துக.",
@@ -512,7 +512,7 @@ def records():
         # Example 2.25
         ex(25,
            [b("Find the product «\\dfrac{3}{2}\\left(\\cos\\dfrac{\\pi}{3} + i\\sin\\dfrac{\\pi}{3}\\right) \\cdot 6\\left(\\cos\\dfrac{5\\pi}{6} + i\\sin\\dfrac{5\\pi}{6}\\right)» in rectangular form.",
-              "«\\dfrac{3}{2}\\left(\\cos\\dfrac{\\pi}{3} + i\\sin\\dfrac{\\pi}{3}\\right) \\cdot 6\\left(\\cos\\dfrac{5\\pi}{6} + i\\sin\\dfrac{5\\pi}{6}\\right)»-ன் பெருக்கலைச் செவ்வக வடிவில் காண்க.")],
+              "«\\dfrac{3}{2}\\left(\\cos\\dfrac{\\pi}{3} + i\\sin\\dfrac{\\pi}{3}\\right) \\cdot 6\\left(\\cos\\dfrac{5\\pi}{6} + i\\sin\\dfrac{5\\pi}{6}\\right)» என்ற பெருக்கத்தின் மதிப்பினை செவ்வக வடிவில் காண்க.")],
            [
                b("Multiply moduli and add arguments.",
                  "மட்டுகளைப் பெருக்கி வீச்சுகளைக் கூட்டுக.",
@@ -530,7 +530,7 @@ def records():
         # Example 2.26
         ex(26,
            [b("Find the quotient «\\dfrac{2\\left(\\cos\\dfrac{9\\pi}{4} + i\\sin\\dfrac{9\\pi}{4}\\right)}{4\\left(\\cos\\left(\\dfrac{-3\\pi}{2}\\right) + i\\sin\\left(\\dfrac{-3\\pi}{2}\\right)\\right)}» in rectangular form.",
-              "«\\dfrac{2\\left(\\cos\\dfrac{9\\pi}{4} + i\\sin\\dfrac{9\\pi}{4}\\right)}{4\\left(\\cos\\left(\\dfrac{-3\\pi}{2}\\right) + i\\sin\\left(\\dfrac{-3\\pi}{2}\\right)\\right)}»-ன் வகுத்தலைச் செவ்வக வடிவில் காண்க.")],
+              "«\\dfrac{2\\left(\\cos\\dfrac{9\\pi}{4} + i\\sin\\dfrac{9\\pi}{4}\\right)}{4\\left(\\cos\\left(\\dfrac{-3\\pi}{2}\\right) + i\\sin\\left(\\dfrac{-3\\pi}{2}\\right)\\right)}» என்ற வகுத்தலின் மதிப்பினை செவ்வக வடிவில் காண்க.")],
            [
                b("Divide moduli and subtract arguments.",
                  "மட்டுகளை வகுத்து வீச்சுகளைக் கழிக்க.",
@@ -548,7 +548,7 @@ def records():
         # Example 2.27
         ex(27,
            [b("If «z = x + iy» and «\\arg\\left(\\dfrac{z-1}{z+1}\\right) = \\dfrac{\\pi}{2}», show that «x^2 + y^2 = 1».",
-              "«z = x + iy» மற்றும் «\\arg\\left(\\dfrac{z-1}{z+1}\\right) = \\dfrac{\\pi}{2}» எனில் «x^2 + y^2 = 1» எனக் காட்டுக.")],
+              "«z = x + iy» மற்றும் «\\arg\\left(\\dfrac{z-1}{z+1}\\right) = \\dfrac{\\pi}{2}» எனில், «x^2 + y^2 = 1» எனக்காட்டுக.")],
            [
                b("Rationalize «\\dfrac{z-1}{z+1}» by multiplying by the conjugate «(x+1)-iy».",
                  "«\\dfrac{z-1}{z+1}»-ஐ «(x+1)-iy»-ஆல் பெருக்கிச் சுருக்குக.",
@@ -566,7 +566,7 @@ def records():
         # Example 2.28
         ex(28,
            [b("If «z = (\\cos\\theta + i\\sin\\theta)», show that «z^n + \\dfrac{1}{z^n} = 2\\cos n\\theta» and «z^n - \\dfrac{1}{z^n} = 2i\\sin n\\theta».",
-              "«z = (\\cos\\theta + i\\sin\\theta)» எனில் «z^n + \\dfrac{1}{z^n} = 2\\cos n\\theta» மற்றும் «z^n - \\dfrac{1}{z^n} = 2i\\sin n\\theta» எனக் காட்டுக.")],
+              "«z = (\\cos\\theta + i\\sin\\theta)» எனில், «z^n + \\dfrac{1}{z^n} = 2\\cos n\\theta» மற்றும் «z^n - \\dfrac{1}{z^n} = 2i\\sin n\\theta» என நிறுவுக.")],
            [
                b("By De Moivre's theorem, «z^n = \\cos n\\theta + i\\sin n\\theta» and «\\dfrac{1}{z^n} = z^{-n} = \\cos n\\theta - i\\sin n\\theta».",
                  "டி மாய்வர் தேற்றப்படி «z^n = \\cos n\\theta + i\\sin n\\theta» மற்றும் «z^{-n} = \\cos n\\theta - i\\sin n\\theta»."),
@@ -584,7 +584,7 @@ def records():
         # Example 2.29
         ex(29,
            [b("Simplify «\\left(\\sin\\dfrac{\\pi}{6} + i\\cos\\dfrac{\\pi}{6}\\right)^{18}».",
-              "சுருக்குக: «\\left(\\sin\\dfrac{\\pi}{6} + i\\cos\\dfrac{\\pi}{6}\\right)^{18}».")],
+              "சுருக்குக «\\left(\\sin\\dfrac{\\pi}{6} + i\\cos\\dfrac{\\pi}{6}\\right)^{18}».")],
            [
                b("Factor out «i» so the base is in standard «\\cos\\theta + i\\sin\\theta» form.",
                  "«\\cos\\theta + i\\sin\\theta» வடிவிற்கு மாற்ற «i»-ஐ வெளியே எடுக்க.",
@@ -602,7 +602,7 @@ def records():
         # Example 2.30
         ex(30,
            [b("Simplify «\\left(\\dfrac{1 + \\cos 2\\theta + i\\sin 2\\theta}{1 + \\cos 2\\theta - i\\sin 2\\theta}\\right)^{30}».",
-              "சுருக்குக: «\\left(\\dfrac{1 + \\cos 2\\theta + i\\sin 2\\theta}{1 + \\cos 2\\theta - i\\sin 2\\theta}\\right)^{30}».")],
+              "சுருக்குக «\\left(\\dfrac{1 + \\cos 2\\theta + i\\sin 2\\theta}{1 + \\cos 2\\theta - i\\sin 2\\theta}\\right)^{30}».")],
            [
                b("Let «z = \\cos 2\\theta + i\\sin 2\\theta». Since «|z|=1», «\\overline{z} = \\frac{1}{z} = \\cos 2\\theta - i\\sin 2\\theta».",
                  "«z = \\cos 2\\theta + i\\sin 2\\theta» எனில் «\\overline{z} = \\frac{1}{z} = \\cos 2\\theta - i\\sin 2\\theta».",
@@ -620,7 +620,7 @@ def records():
         # Example 2.31
         ex(31,
            [b("Simplify (i) «(1 + i)^{18}» (ii) «(-\\sqrt{3} + 3i)^{31}».",
-              "சுருக்குக: (i) «(1 + i)^{18}» (ii) «(-\\sqrt{3} + 3i)^{31}».")],
+              "சுருக்குக (i) «(1 + i)^{18}» (ii) «(-\\sqrt{3} + 3i)^{31}».")],
            [
                b("(i) Write «1+i = \\sqrt{2}\\left(\\cos\\frac{\\pi}{4}+i\\sin\\frac{\\pi}{4}\\right)» and raise to the 18th power.",
                  "(i) «1+i»-ஐத் துருவ வடிவில் எழுதி 18-ஆம் அடுக்கைக் காண்க.",
@@ -639,7 +639,7 @@ def records():
         # Example 2.32
         ex(32,
            [b("Find the cube roots of unity.",
-              "ஒன்றின் முப்படி மூலங்களைக் காண்க.")],
+              "ஒன்றின் மூன்றாம் படிமூலங்களைக் காண்க.")],
            [
                b("Write «z^3 = 1 = \\cos(2k\\pi) + i\\sin(2k\\pi)» and take cube roots for «k = 0, 1, 2».",
                  "«z^3 = 1 = \\cos(2k\\pi) + i\\sin(2k\\pi)» என எழுதி «k = 0, 1, 2»-க்கு மூலங்களைக் காண்க.",
@@ -663,7 +663,7 @@ def records():
         # Example 2.33
         ex(33,
            [b("Find the fourth roots of unity.",
-              "ஒன்றின் நான்காம் படி மூலங்களைக் காண்க.")],
+              "ஒன்றின் நான்காம் படிமூலங்களைக் காண்க.")],
            [
                b("Write «z^4 = 1 = e^{i2k\\pi}» and take fourth roots for «k = 0, 1, 2, 3».",
                  "«z^4 = 1 = e^{i2k\\pi}» என எழுதி «k = 0, 1, 2, 3»-க்கு மூலங்களைக் காண்க.",
@@ -686,7 +686,7 @@ def records():
         # Example 2.34
         ex(34,
            [b("Solve the equation «z^3 + 8i = 0», where «z \\in \\mathbb{C}».",
-              "«z \\in \\mathbb{C}» எனும்போது «z^3 + 8i = 0» என்ற சமன்பாட்டைத் தீர்க்க.")],
+              "«z^3 + 8i = 0» என்ற சமன்பாட்டைத் தீர்க்க. இங்கு «z \\in \\mathbb{C}».")],
            [
                b("Rewrite as «z^3 = -8i = 8\\left(\\cos\\left(-\\frac{\\pi}{2}+2k\\pi\\right) + i\\sin\\left(-\\frac{\\pi}{2}+2k\\pi\\right)\\right)».",
                  "«z^3 = -8i»-ஐத் துருவ வடிவில் எழுதுக.",
@@ -704,7 +704,7 @@ def records():
         # Example 2.35
         ex(35,
            [b("Find all cube roots of «\\sqrt{3} + i».",
-              "«\\sqrt{3} + i»-ன் அனைத்து முப்படி மூலங்களையும் காண்க.")],
+              "«\\sqrt{3} + i»-ன் எல்லா மூன்றாம் படிமூலங்களையும் காண்க.")],
            [
                b("Write «\\sqrt{3} + i = 2\\left(\\cos\\frac{\\pi}{6} + i\\sin\\frac{\\pi}{6}\\right)».",
                  "«\\sqrt{3} + i»-ஐத் துருவ வடிவில் எழுதுக.",
@@ -723,7 +723,7 @@ def records():
         # Example 2.36
         ex(36,
            [b("Suppose «z_1, z_2», and «z_3» are the vertices of an equilateral triangle inscribed in the circle «|z| = 2». If «z_1 = 1 + i\\sqrt{3}», then find «z_2» and «z_3».",
-              "«|z| = 2» என்ற வட்டத்திற்குள் வரையப்பட்ட சமபக்க முக்கோணத்தின் உச்சிகள் «z_1, z_2, z_3» என்க. «z_1 = 1 + i\\sqrt{3}» எனில் «z_2» மற்றும் «z_3» காண்க.")],
+              "«z_1, z_2», மற்றும் «z_3» ஆகியவை «|z| = 2» என்ற வட்டத்தின் மீதமைந்த சமபக்க முக்கோணத்தின் உச்சிப்புள்ளிகள் என்க. மேலும் «z_1 = 1 + i\\sqrt{3}» எனில் «z_2» மற்றும் «z_3»-ஐக் காண்க.")],
            [
                b("Since the triangle is equilateral and inscribed in «|z|=2», rotating «z_1» counterclockwise by «\\frac{2\\pi}{3}» and «\\frac{4\\pi}{3}» gives «z_2» and «z_3».",
                  "சமபக்க முக்கோணத்தின் உச்சிகள் ஆதியில் «\\frac{2\\pi}{3}» கோணத்தைப் பிரிப்பதால், «z_1»-ஐ «\\frac{2\\pi}{3}» மற்றும் «\\frac{4\\pi}{3}» கோணங்களில் சுழற்ற «z_2, z_3» கிடைக்கும்.",

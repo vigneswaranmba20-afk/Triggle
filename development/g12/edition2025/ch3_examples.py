@@ -34,7 +34,7 @@ def records():
         # Example 3.1
         ex(1,
            [b("If «\\alpha» and «\\beta» are the roots of the quadratic equation «17x^2 + 43x - 73 = 0», construct a quadratic equation whose roots are «\\alpha + 2» and «\\beta + 2».",
-              "«17x^2 + 43x - 73 = 0» என்ற இருபடிச் சமன்பாட்டின் மூலங்கள் «\\alpha» மற்றும் «\\beta» எனில் «\\alpha + 2» மற்றும் «\\beta + 2» ஆகியவற்றை மூலங்களாகக் கொண்ட இருபடிச் சமன்பாட்டை உருவாக்குக.")],
+              "«17x^2 + 43x - 73 = 0» எனும் இருபடிச் சமன்பாட்டின் மூலங்கள், «\\alpha» மற்றும் «\\beta» எனில் «\\alpha + 2» மற்றும் «\\beta + 2» என்பவற்றை மூலங்களாகக் கொண்ட ஒரு இருபடிச் சமன்பாட்டை உருவாக்கவும்.")],
            [
                b("By Vieta's formulas, «\\alpha + \\beta = -\\dfrac{43}{17}» and «\\alpha\\beta = -\\dfrac{73}{17}».",
                  "வியட்டாவின் சூத்திரப்படி «\\alpha + \\beta = -\\dfrac{43}{17}» மற்றும் «\\alpha\\beta = -\\dfrac{73}{17}»."),
@@ -54,7 +54,7 @@ def records():
         # Example 3.2
         ex(2,
            [b("If «\\alpha» and «\\beta» are the roots of the quadratic equation «2x^2 - 7x + 13 = 0», construct a quadratic equation whose roots are «\\alpha^2» and «\\beta^2».",
-              "«2x^2 - 7x + 13 = 0» என்ற சமன்பாட்டின் மூலங்கள் «\\alpha» மற்றும் «\\beta» எனில் «\\alpha^2» மற்றும் «\\beta^2» ஆகியவற்றை மூலங்களாகக் கொண்ட இருபடிச் சமன்பாட்டை உருவாக்குக.")],
+              "«2x^2 - 7x + 13 = 0» எனும் இருபடிச் சமன்பாட்டின் மூலங்கள் «\\alpha» மற்றும் «\\beta» எனில் «\\alpha^2» மற்றும் «\\beta^2» ஆகியவற்றை மூலங்களாகக் கொண்ட ஒரு இருபடிச் சமன்பாட்டை உருவாக்கவும்.")],
            [
                b("From the given equation, «\\alpha + \\beta = \\dfrac{7}{2}» and «\\alpha\\beta = \\dfrac{13}{2}».",
                  "கொடுக்கப்பட்ட சமன்பாட்டிலிருந்து «\\alpha + \\beta = \\dfrac{7}{2}» மற்றும் «\\alpha\\beta = \\dfrac{13}{2}»."),
@@ -74,7 +74,7 @@ def records():
         # Example 3.3
         ex(3,
            [b("If «\\alpha, \\beta», and «\\gamma» are the roots of the equation «x^3 + px^2 + qx + r = 0», find the value of «\\sum \\dfrac{1}{\\beta\\gamma}» in terms of the coefficients.",
-              "«x^3 + px^2 + qx + r = 0» என்ற சமன்பாட்டின் மூலங்கள் «\\alpha, \\beta, \\gamma» எனில் «\\sum \\dfrac{1}{\\beta\\gamma}»-ன் மதிப்பைக் கெழுக்களின் வாயிலாகக் காண்க.")],
+              "«\\alpha, \\beta», «\\gamma» என்பவை «x^3 + px^2 + qx + r = 0» எனும் சமன்பாட்டின் மூலங்களாக இருந்தால், கெழுக்களின் அடிப்படையில் «\\sum \\dfrac{1}{\\beta\\gamma}»-ன் மதிப்பைக் காண்க.")],
            [
                b("By Vieta's formulas, «\\alpha + \\beta + \\gamma = -p» and «\\alpha\\beta\\gamma = -r» (assuming «r \\neq 0»).",
                  "வியட்டாவின் சூத்திரப்படி «\\alpha + \\beta + \\gamma = -p» மற்றும் «\\alpha\\beta\\gamma = -r» («r \\neq 0»)."),
@@ -91,7 +91,7 @@ def records():
         # Example 3.4
         ex(4,
            [b("Find the sum of the squares of the roots of «ax^4 + bx^3 + cx^2 + dx + e = 0», «a \\neq 0».",
-              "«ax^4 + bx^3 + cx^2 + dx + e = 0», «a \\neq 0» என்ற சமன்பாட்டின் மூலங்களின் வர்க்கங்களின் கூடுதல் காண்க.")],
+              "«ax^4 + bx^3 + cx^2 + dx + e = 0»-ன் மூலங்களின் வர்க்கங்களின் கூடுதல் காண்க. இங்கு «a \\neq 0» ஆகும்.")],
            [
                b("Let «\\alpha, \\beta, \\gamma, \\delta» be the roots. By Vieta's formulas, «\\Sigma_1 = -\\dfrac{b}{a}» and «\\Sigma_2 = \\dfrac{c}{a}».",
                  "மூலங்கள் «\\alpha, \\beta, \\gamma, \\delta» எனில் «\\Sigma_1 = -\\dfrac{b}{a}» மற்றும் «\\Sigma_2 = \\dfrac{c}{a}»."),
@@ -108,7 +108,7 @@ def records():
         # Example 3.5
         ex(5,
            [b("Find the condition that the roots of cubic equation «x^3 + ax^2 + bx + c = 0» are in the ratio «p : q : r».",
-              "«x^3 + ax^2 + bx + c = 0» என்ற முப்படிச் சமன்பாட்டின் மூலங்கள் «p : q : r» என்ற விகிதத்தில் அமைய நிபந்தனை காண்க.")],
+              "«x^3 + ax^2 + bx + c = 0» என்ற முப்படிச் சமன்பாட்டின் மூலங்கள் «p : q : r» எனும் விகிதத்தில் அமைய நிபந்தனையைக் காண்க.")],
            [
                b(r"Write the roots as «kp,kq,kr». Multiplying the three linear factors and comparing coefficients gives all three conditions.",
                  r"மூலங்களை «kp,kq,kr» என எழுதுக. மூன்று நேரியல் காரணிகளையும் பெருக்கிக் கெழுக்களை ஒப்பிடுக.",
@@ -126,7 +126,7 @@ def records():
         # Example 3.6
         ex(6,
            [b("Form the equation whose roots are the squares of the roots of the cubic equation «x^3 + ax^2 + bx + c = 0».",
-              "«x^3 + ax^2 + bx + c = 0» என்ற முப்படிச் சமன்பாட்டின் மூலங்களின் வர்க்கங்களை மூலங்களாகக் கொண்ட சமன்பாட்டை உருவாக்குக.")],
+              "«x^3 + ax^2 + bx + c = 0» எனும் முப்படிச் சமன்பாட்டின் மூலங்களின் வர்க்கங்களை மூலங்களாகக் கொண்ட ஒரு சமன்பாட்டை உருவாக்குக.")],
            [
                b("Let «\\alpha, \\beta, \\gamma» be the roots, so «\\Sigma_1 = -a, \\Sigma_2 = b, \\Sigma_3 = -c».",
                  "«\\alpha, \\beta, \\gamma» மூலங்கள் எனில் «\\Sigma_1 = -a, \\Sigma_2 = b, \\Sigma_3 = -c»."),
@@ -146,7 +146,7 @@ def records():
         # Example 3.7
         ex(7,
            [b("If «p» is real, discuss the nature of the roots of the equation «4x^2 + 4px + p + 2 = 0», in terms of «p».",
-              "«p» மெய் எண் எனில் «4x^2 + 4px + p + 2 = 0» என்ற சமன்பாட்டின் மூலங்களின் தன்மையை «p»-ன் மதிப்புகளின் அடிப்படையில் ஆராய்க.")],
+              "«p» என்பது ஒரு மெய்யெண் எனில், «4x^2 + 4px + p + 2 = 0» எனும் சமன்பாட்டின் மூலங்களின் தன்மையை «p»-ன் அடிப்படையில் ஆராய்க.")],
            [
                b("Compute and factor the discriminant «\\Delta = b^2 - 4ac».",
                  "தன்மைக்காட்டி «\\Delta = b^2 - 4ac»-ஐக் கண்டு காரணிப்படுத்துக.",
@@ -165,7 +165,7 @@ def records():
         # Example 3.8
         ex(8,
            [b("Find the monic polynomial equation of minimum degree with real coefficients having «2 - \\sqrt{3}i» as a root.",
-              "மெய் கெழுக்களைக் கொண்டதும் «2 - \\sqrt{3}i»-ஐ ஒரு மூலமாகக் கொண்டதுமான குறைந்தபட்சப் படியுடைய தலையொற்றைப் பல்லுறுப்புக்கோவைச் சமன்பாட்டைக் காண்க.")],
+              "«2 - \\sqrt{3}i»-ஐ மூலமாகக் கொண்ட குறைந்தபட்ச படியுடன் மெய்யெண் கெழுக்களுடைய தலையொற்றைப் பல்லுறுப்புக்கோவைச் சமன்பாட்டை காண்க.")],
            [
                b("Since coefficients are real, the complex conjugate «2 + \\sqrt{3}i» is also a root.",
                  "கெழுக்கள் மெய் என்பதால் இணைக்கலப்பெண் «2 + \\sqrt{3}i»-ம் ஒரு மூலமாகும்."),
@@ -185,7 +185,7 @@ def records():
         # Example 3.9
         ex(9,
            [b("Find a polynomial equation of minimum degree with rational coefficients, having «2 - \\sqrt{3}» as a root.",
-              "விகிதமுறு கெழுக்களைக் கொண்டதும் «2 - \\sqrt{3}»-ஐ ஒரு மூலமாகக் கொண்டதுமான குறைந்தபட்சப் படியுடைய பல்லுறுப்புக்கோவைச் சமன்பாட்டைக் காண்க.")],
+              "«2 - \\sqrt{3}»-ஐ மூலமாகக் கொண்ட குறைந்தபட்ச படியுடன் விகிதமுறு கெழுக்களுடைய பல்லுறுப்புக்கோவைச் சமன்பாட்டைக் காண்க.")],
            [
                b("Since coefficients are rational, the surd conjugate «2 + \\sqrt{3}» is also a root.",
                  "கெழுக்கள் விகிதமுறு என்பதால் «2 + \\sqrt{3}»-ம் ஒரு மூலமாகும்."),
@@ -204,7 +204,7 @@ def records():
         # Example 3.10
         ex(10,
            [b("Form a polynomial equation with integer coefficients with «\\sqrt{\\dfrac{\\sqrt{2}}{\\sqrt{3}}}» as a root.",
-              "«\\sqrt{\\dfrac{\\sqrt{2}}{\\sqrt{3}}}»-ஐ ஒரு மூலமாகக் கொண்ட முழு எண் கெழுக்களுடைய பல்லுறுப்புக்கோவைச் சமன்பாட்டை உருவாக்குக.")],
+              "«\\sqrt{\\dfrac{\\sqrt{2}}{\\sqrt{3}}}»-ஐ ஒரு மூலமாகவும் முழுக்களை கெழுக்களாகவும் கொண்ட ஒரு பல்லுறுப்புக்கோவைச் சமன்பாட்டைக் காண்க.")],
            [
                b("Pair «x - \\sqrt{\\frac{\\sqrt{2}}{\\sqrt{3}}}» with «x + \\sqrt{\\frac{\\sqrt{2}}{\\sqrt{3}}}» to remove the outer radical.",
                  "வெளி வர்க்கமூலத்தை நீக்க «x + \\sqrt{\\frac{\\sqrt{2}}{\\sqrt{3}}}» காரணியுடன் பெருக்குக.",
@@ -222,7 +222,7 @@ def records():
         # Example 3.11
         ex(11,
            [b("Show that the equation «2x^2 - 6x + 7 = 0» cannot be satisfied by any real values of «x».",
-              "«2x^2 - 6x + 7 = 0» என்ற சமன்பாட்டை எந்தவொரு மெய் «x» மதிப்பும் நிறைவு செய்யாது எனக் காட்டுக.")],
+              "«2x^2 - 6x + 7 = 0» என்ற சமன்பாட்டிற்கு «x»-ன் எந்த மெய்யெண் மதிப்பும் தீர்வைத் தராது எனக் காட்டுக.")],
            [
                b("Evaluate the discriminant «\\Delta = b^2 - 4ac».",
                  "தன்மைக்காட்டி «\\Delta = b^2 - 4ac» மதிப்பைக் காண்க.",
@@ -240,7 +240,7 @@ def records():
         # Example 3.12
         ex(12,
            [b("If «x^2 + 2(k+2)x + 9k = 0» has equal roots, find «k».",
-              "«x^2 + 2(k+2)x + 9k = 0» என்ற சமன்பாட்டின் மூலங்கள் சமம் எனில் «k» காண்க.")],
+              "«x^2 + 2(k+2)x + 9k = 0» எனும் சமன்பாட்டின் மூலங்கள் சமம் எனில், «k» மதிப்பு காண்க.")],
            [
                b("Set the discriminant «\\Delta = b^2 - 4ac = 0».",
                  "சம மூலங்களுக்குத் தன்மைக்காட்டி «\\Delta = 0» என அமைக்க.",
@@ -257,7 +257,7 @@ def records():
         # Example 3.13
         ex(13,
            [b("Show that, if «p, q, r» are rational, the roots of the equation «x^2 - 2px + p^2 - q^2 + 2qr - r^2 = 0» are rational.",
-              "«p, q, r» விகிதமுறு எண்கள் எனில் «x^2 - 2px + p^2 - q^2 + 2qr - r^2 = 0» என்ற சமன்பாட்டின் மூலங்கள் விகிதமுறு எண்கள் எனக் காட்டுக.")],
+              "«p, q, r» ஆகியவை விகிதமுறு எண்கள் எனில் «x^2 - 2px + p^2 - q^2 + 2qr - r^2 = 0» எனும் சமன்பாட்டின் மூலங்கள் விகிதமுறு எண்களாகும் எனக் காட்டுக.")],
            [
                b("Compute the discriminant «\\Delta = b^2 - 4ac».",
                  "தன்மைக்காட்டி «\\Delta = b^2 - 4ac» காண்க.",
@@ -275,7 +275,7 @@ def records():
         # Example 3.14
         ex(14,
            [b("Prove that a line cannot intersect a circle at more than two points.",
-              "ஒரு நேர்க்கோடு ஒரு வட்டத்தை இரண்டிற்கு மேற்பட்ட புள்ளிகளில் வெட்டாது என நிறுவுக.")],
+              "ஒரு வட்டத்தை ஒரு கோடு இரு புள்ளிகளுக்கு மேல் வெட்டாது என நிறுவுக.")],
            [
                b("Take the circle as «x^2 + y^2 = r^2» and the line as «y = mx + c».",
                  "வட்டத்தை «x^2 + y^2 = r^2» எனவும் கோட்டை «y = mx + c» எனவும் கொள்க."),
@@ -295,7 +295,7 @@ def records():
         # Example 3.15
         ex(15,
            [b("If «2 + i» and «3 - \\sqrt{2}» are roots of the equation «x^6 - 13x^5 + 62x^4 - 126x^3 + 65x^2 + 127x - 140 = 0», find all roots.",
-              "«x^6 - 13x^5 + 62x^4 - 126x^3 + 65x^2 + 127x - 140 = 0» என்ற சமன்பாட்டின் இரு மூலங்கள் «2 + i» மற்றும் «3 - \\sqrt{2}» எனில் அனைத்து மூலங்களையும் காண்க.")],
+              "«2 + i» மற்றும் «3 - \\sqrt{2}» ஆகியவை «x^6 - 13x^5 + 62x^4 - 126x^3 + 65x^2 + 127x - 140 = 0» எனும் சமன்பாட்டின் மூலங்கள் எனில் அனைத்து மூலங்களையும் காண்க.")],
            [
                b("Since coefficients are rational, the conjugates «2 - i» and «3 + \\sqrt{2}» are also roots.",
                  "கெழுக்கள் விகிதமுறு என்பதால் «2 - i» மற்றும் «3 + \\sqrt{2}» ஆகியவையும் மூலங்களாகும்."),
@@ -314,7 +314,7 @@ def records():
         # Example 3.16
         ex(16,
            [b("Solve the equation «x^4 - 9x^2 + 20 = 0».",
-              "தீர்க்க: «x^4 - 9x^2 + 20 = 0».")],
+              "«x^4 - 9x^2 + 20 = 0» எனும் சமன்பாட்டைத் தீர்க்க.")],
            [
                b("Substitute «y = x^2» to obtain a quadratic equation in «y».",
                  "«y = x^2» எனப் பிரதியிட்டு இருபடிச் சமன்பாடாக மாற்றுக.",
@@ -332,7 +332,7 @@ def records():
         # Example 3.17
         ex(17,
            [b("Solve the equation «x^3 - 3x^2 - 33x + 35 = 0».",
-              "தீர்க்க: «x^3 - 3x^2 - 33x + 35 = 0».")],
+              "«x^3 - 3x^2 - 33x + 35 = 0» என்ற சமன்பாட்டைத் தீர்க்க.")],
            [
                b("Sum of coefficients «1 - 3 - 33 + 35 = 0», so «x = 1» is a root and «(x-1)» is a factor.",
                  "கெழுக்களின் கூடுதல் «1 - 3 - 33 + 35 = 0» என்பதால் «x = 1» ஒரு மூலமாகும்."),
@@ -349,7 +349,7 @@ def records():
         # Example 3.18
         ex(18,
            [b("Solve the equation «2x^3 + 11x^2 - 9x - 18 = 0».",
-              "தீர்க்க: «2x^3 + 11x^2 - 9x - 18 = 0».")],
+              "«2x^3 + 11x^2 - 9x - 18 = 0» என்ற சமன்பாட்டைத் தீர்க்க.")],
            [
                b("Compare sum of odd-power coefficients «2 + (-9) = -7» and even-power coefficients «11 + (-18) = -7». Since they are equal, «x = -1» is a root.",
                  "ஒற்றை அடுக்கு கெழுக்களின் கூடுதல் «2 - 9 = -7», இரட்டை அடுக்கு கெழுக்களின் கூடுதல் «11 - 18 = -7» சமம் என்பதால் «x = -1» ஒரு மூலமாகும்."),
@@ -366,7 +366,7 @@ def records():
         # Example 3.19
         ex(19,
            [b("Obtain the condition that the roots of «x^3 + px^2 + qx + r = 0» are in A.P.",
-              "«x^3 + px^2 + qx + r = 0» என்ற சமன்பாட்டின் மூலங்கள் கூட்டுத்தொடர் வரிசையில் (A.P.) அமைய நிபந்தனை காண்க.")],
+              "«x^3 + px^2 + qx + r = 0»-ன் மூலங்கள் கூட்டுத் தொடர்முறையில் இருப்பதற்கான நிபந்தனையைப் பெறுக.")],
            [
                b("Let the roots in A.P. be «\\alpha - d, \\alpha, \\alpha + d».",
                  "மூலங்களை «\\alpha - d, \\alpha, \\alpha + d» என்க."),
@@ -385,7 +385,7 @@ def records():
         # Example 3.20
         ex(20,
            [b("Find the condition that the roots of «ax^3 + bx^2 + cx + d = 0» are in geometric progression. Assume «a, b, c, d \\neq 0».",
-              "«ax^3 + bx^2 + cx + d = 0» («a, b, c, d \\neq 0») என்ற சமன்பாட்டின் மூலங்கள் பெருக்குத்தொடர் வரிசையில் (G.P.) அமைய நிபந்தனை காண்க.")],
+              "«ax^3 + bx^2 + cx + d = 0» எனும் சமன்பாட்டின் மூலங்கள் பெருக்குத் தொடர்முறையில் இருப்பதற்கான நிபந்தனையைக் காண்க. இங்கு «a, b, c, d \\neq 0» எனக்கொள்க.")],
            [
                b("Let the roots in G.P. be «\\dfrac{\\alpha}{\\lambda}, \\alpha, \\alpha\\lambda».",
                  "மூலங்களை «\\dfrac{\\alpha}{\\lambda}, \\alpha, \\alpha\\lambda» என்க."),
@@ -405,7 +405,7 @@ def records():
         # Example 3.21
         ex(21,
            [b("If the roots of «x^3 + px^2 + qx + r = 0» are in H.P., prove that «9pqr = 27r^2 + 2q^3». Assume «p, q, r \\neq 0».",
-              "«x^3 + px^2 + qx + r = 0» («p, q, r \\neq 0») என்ற சமன்பாட்டின் மூலங்கள் இசைத்தொடர் வரிசையில் (H.P.) இருந்தால் «9pqr = 27r^2 + 2q^3» என நிறுவுக.")],
+              "«x^3 + px^2 + qx + r = 0»-ன் மூலங்கள் இசைத்தொடர் முறையில் உள்ளன எனில், «9pqr = 27r^2 + 2q^3» என நிரூபிக்க. இங்கு «p, q, r \\neq 0» என்க.")],
            [
                b("If the roots are in H.P., their reciprocals are in A.P. and satisfy the reciprocal-root equation formed by replacing «x» with «1/x».",
                  "மூலங்கள் H.P.-ல் இருந்தால் அவற்றின் தலைகீழிகள் A.P.-ல் இருக்கும்; «x \\to 1/x» என மாற்றப் புதிய சமன்பாடு கிடைக்கும்.",
@@ -423,7 +423,7 @@ def records():
         # Example 3.22
         ex(22,
            [b("It is known that the roots of the equation «x^3 - 6x^2 - 4x + 24 = 0» are in arithmetic progression. Find its roots.",
-              "«x^3 - 6x^2 - 4x + 24 = 0» என்ற சமன்பாட்டின் மூலங்கள் கூட்டுத்தொடர் வரிசையில் உள்ளன எனில் அதன் மூலங்களைக் காண்க.")],
+              "«x^3 - 6x^2 - 4x + 24 = 0» என்ற சமன்பாட்டின் மூலங்கள் கூட்டுத் தொடர் முறையாக உள்ளது என அறியப்படுகிறது. சமன்பாட்டின் மூலங்களைக் காண்க.")],
            [
                b("Let the roots be «a-d, a, a+d». Sum of roots gives «3a = 6 \\implies a = 2».",
                  "மூலங்களை «a-d, a, a+d» என்க. கூடுதல் «3a = 6 \\implies a = 2»."),
@@ -463,7 +463,7 @@ def records():
         # Example 3.24
         ex(24,
            [b("Solve the equation «(2x-3)(6x-1)(3x-2)(x-2) - 5 = 0».",
-              "தீர்க்க: «(2x-3)(6x-1)(3x-2)(x-2) - 5 = 0».")],
+              "«(2x-3)(6x-1)(3x-2)(x-2) - 5 = 0» எனும் சமன்பாட்டைத் தீர்க்க.")],
            [
                b("Group «(2x-3)(3x-2)» and «(6x-1)(x-2)» so both quadratics start with «6x^2 - 13x».",
                  "«6x^2 - 13x» பொதுவாக வருமாறு «(2x-3)(3x-2)» மற்றும் «(6x-1)(x-2)» என இணைக்க.",
@@ -484,7 +484,7 @@ def records():
         # Example 3.25
         ex(25,
            [b("Solve the equation «x^3 - 5x^2 - 4x + 20 = 0».",
-              "தீர்க்க: «x^3 - 5x^2 - 4x + 20 = 0».")],
+              "«x^3 - 5x^2 - 4x + 20 = 0» எனும் சமன்பாட்டைத் தீர்க்க.")],
            [
                b("Test integer divisors of 20: «P(2) = 8 - 20 - 8 + 20 = 0», so «x = 2» is a root.",
                  "«P(2) = 0» என்பதால் «x = 2» ஒரு மூலமாகும்."),
@@ -518,7 +518,7 @@ def records():
         # Example 3.27
         ex(27,
            [b("Solve the equation «7x^3 - 43x^2 = 43x - 7».",
-              "தீர்க்க: «7x^3 - 43x^2 = 43x - 7».")],
+              "«7x^3 - 43x^2 = 43x - 7» என்ற சமன்பாட்டைத் தீர்க்க.")],
            [
                b("Rewrite as «7x^3 - 43x^2 - 43x + 7 = 0». This is an odd-degree Type I reciprocal equation, so «x = -1» is a root.",
                  "«7x^3 - 43x^2 - 43x + 7 = 0» என்பது ஒற்றைப்படை முதல் வகைத் தலைகீழிச் சமன்பாடு; எனவே «x = -1» ஒரு மூலம்."),
@@ -535,7 +535,7 @@ def records():
         # Example 3.28
         ex(28,
            [b("Solve the following equation: «x^4 - 10x^3 + 26x^2 - 10x + 1 = 0».",
-              "தீர்க்க: «x^4 - 10x^3 + 26x^2 - 10x + 1 = 0».")],
+              "«x^4 - 10x^3 + 26x^2 - 10x + 1 = 0» என்ற சமன்பாட்டைத் தீர்க்க.")],
            [
                b("This is an even-degree Type I reciprocal equation. Since «x = 0» is not a root, divide by «x^2» and group.",
                  "இது இரட்டைப்படை முதல் வகைத் தலைகீழிச் சமன்பாடு. «x^2»-ஆல் வகுத்துத் தொகுக்க.",
@@ -556,7 +556,7 @@ def records():
         # Example 3.29
         ex(29,
            [b("Find solution, if any, of the equation «2\\cos^2 x - 9\\cos x + 4 = 0».",
-              "«2\\cos^2 x - 9\\cos x + 4 = 0» என்ற சமன்பாட்டிற்குத் தீர்வு உண்டா எனக் காண்க.")],
+              "«2\\cos^2 x - 9\\cos x + 4 = 0» எனும் சமன்பாட்டிற்குத் தீர்வு இருப்பின் காண்க.")],
            [
                b("Let «y = \\cos x». Solve «2y^2 - 9y + 4 = 0».",
                  "«y = \\cos x» எனக் கொண்டு «2y^2 - 9y + 4 = 0»-ஐத் தீர்க்க.",
@@ -574,7 +574,7 @@ def records():
         # Example 3.30
         ex(30,
            [b("Show that the polynomial «9x^9 + 2x^5 - x^4 - 7x^2 + 2» has at least six imaginary roots.",
-              "«9x^9 + 2x^5 - x^4 - 7x^2 + 2» என்ற பல்லுறுப்புக்கோவைக்குக் குறைந்தபட்சம் ஆறு கற்பனை மூலங்கள் உள்ளன எனக் காட்டுக.")],
+              "«9x^9 + 2x^5 - x^4 - 7x^2 + 2 = 0» எனும் பல்லுறுப்புக்கோவை சமன்பாட்டிற்கு குறைந்தபட்சம் ஆறு மெய்யற்ற கலப்பெண் மூலங்கள் இருக்கும் எனக் காட்டுக.")],
            [
                b("Count sign changes in «P(x) = 9x^9 + 2x^5 - x^4 - 7x^2 + 2» (signs: «+, +, -, -, +»): 2 sign changes, so at most 2 positive real roots.",
                  "«P(x)»-ன் குறிகள் «+, +, -, -, +» என்பதால் 2 குறி மாற்றங்கள்; அதிகபட்சம் 2 மிகை மெய் மூலங்கள்."),
@@ -593,7 +593,7 @@ def records():
         # Example 3.31
         ex(31,
            [b("Discuss the nature of the roots of the following polynomial equations: (i) «x^{2018} + 1947x^{1950} + 15x^8 + 26x^6 + 2019 = 0» (ii) «x^5 - 19x^4 + 2x^3 + 5x^2 + 11 = 0».",
-              "பின்வரும் பல்லுறுப்புக்கோவைச் சமன்பாடுகளின் மூலங்களின் தன்மையை ஆராய்க: (i) «x^{2018} + 1947x^{1950} + 15x^8 + 26x^6 + 2019 = 0» (ii) «x^5 - 19x^4 + 2x^3 + 5x^2 + 11 = 0».")],
+              "பின்வரும் பல்லுறுப்புக்கோவை சமன்பாடுகளின் மூலங்களின் தன்மை பற்றி ஆராய்க: (i) «x^{2018} + 1947x^{1950} + 15x^8 + 26x^6 + 2019 = 0» (ii) «x^5 - 19x^4 + 2x^3 + 5x^2 + 11 = 0».")],
            [
                b("(i) All powers are even and all coefficients are positive, so «P(x)» and «P(-x)» both have 0 sign changes and «P(0) = 2019 \\neq 0». Hence there are no real roots; all 2018 roots are imaginary.",
                  "(i) «P(x)» மற்றும் «P(-x)» ஆகிய இரண்டிலும் குறி மாற்றம் 0, மேலும் «P(0) \\neq 0». எனவே மெய் மூலங்கள் இல்லை; அனைத்து 2018 மூலங்களும் கற்பனை மூலங்கள்."),

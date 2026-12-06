@@ -42,8 +42,8 @@ def records():
     return [
         # Example 11.1
         ex(1,
-           [b("Suppose two coins are tossed once. If «X» denotes the number of tails, (i) write down the sample space, (ii) find the inverse image of 1, (iii) find the values of the random variable and number of elements in its inverse images.",
-              "இரு நாணயங்கள் ஒருமுறை சுண்டப்படுகின்றன. «X» என்பது பூக்களின் எண்ணிக்கையைக் குறித்தால், (i) கூறுவெளியை எழுதுக, (ii) 1-இன் நேர்மாறு பிம்பத்தைக் காண்க, (iii) சமவாய்ப்பு மாறியின் மதிப்புகள் மற்றும் அதன் நேர்மாறு பிம்பங்களில் உள்ள உறுப்புகளின் எண்ணிக்கையைக் காண்க.")],
+           [b("Suppose two coins are tossed once. If «X» denotes the number of tails, (i) write down the sample space (ii) find the inverse image of 1 (iii) the values of the random variable and number of elements in its inverse images.",
+              "இரு நாணயங்கள் ஒரு முறை சுண்டப்படுகின்றன. «X» என்பது பூக்களின் எண்ணிக்கையைக் குறித்தால், (i) கூறுவெளியை எழுதுக (ii) 1-ன் நேர்மாறு பிம்பத்தைக் காண்க (iii) சமவாய்ப்பு மாறியின் மதிப்புகள், மற்றும் நேர்மாறு பிம்பங்களில் உள்ள உறுப்புகளின் எண்ணிக்கையைக் காண்க.")],
            [
                b("List the sample space «S» and evaluate «X(\\omega)» (number of tails) for each outcome.",
                  "கூறுவெளி «S»-ஐ எழுதி, ஒவ்வொரு விளைவிற்கும் «X(\\omega)» (பூக்களின் எண்ணிக்கை) மதிப்பைக் காண்க.",
@@ -69,7 +69,7 @@ def records():
         # Example 11.2
         ex(2,
            [b("Suppose a pair of unbiased dice is rolled once. If «X» denotes the total score of two dice, write down (i) the sample space, (ii) the values taken by the random variable «X», (iii) the inverse image of 10, and (iv) the number of elements in inverse image of «X».",
-              "ஒரு சீரான பகடை இணை ஒருமுறை உருட்டப்படுகிறது. «X» என்பது இரு பகடைகளில் கிடைக்கும் கூட்டுத் தொகை எனில், (i) கூறுவெளி, (ii) சமவாய்ப்பு மாறி «X» எடுக்கும் மதிப்புகள், (iii) 10-இன் நேர்மாறு பிம்பம், (iv) «X»-இன் நேர்மாறு பிம்பங்களில் உள்ள உறுப்புகளின் எண்ணிக்கை ஆகியவற்றை எழுதுக.")],
+              "சீரான இரு பகடைகள் உருட்டப்படுவதாகக் கொள்வோம். «X» என்பது இரு பகடையில் கிடைக்கும் எண்களின் மொத்தக் கூட்டுத் தொகை எனில், (i) கூறுவெளி (ii) «X» எனும் சமவாய்ப்பு மாறி எடுக்கும் மதிப்புகள், (iii) 10-இன் நேர்மாறு பிம்பம், மற்றும் (iv) «X»-ன் நேர்மாறு பிம்பத்தில் உள்ள உறுப்புகளின் எண்ணிக்கை ஆகியவற்றைக் காண்க.")],
            [
                b("The sample space has «36» ordered pairs «(\\alpha, \\beta)» with «\\alpha, \\beta \\in \\{1, 2, 3, 4, 5, 6\\}», and «X(\\alpha, \\beta) = \\alpha + \\beta» ranges from «2» to «12».",
                  "கூறுவெளி «S = \\{1,\\dots,6\\} \\times \\{1,\\dots,6\\}» என்பது «36» வரிசை இணைகளைக் கொண்டுள்ளது; «X(\\alpha, \\beta) = \\alpha + \\beta» மதிப்புகள் «2» முதல் «12» வரை அமையும்.",
@@ -88,7 +88,7 @@ def records():
         # Example 11.3
         ex(3,
            [b("An urn contains 2 white balls and 3 red balls. A sample of 3 balls are chosen at random from the urn. If «X» denotes the number of red balls chosen, find the values taken by the random variable «X» and its number of inverse images.",
-              "ஒரு சாடியில் 2 வெள்ளை மற்றும் 3 சிவப்புப் பந்துகள் உள்ளன. சமவாய்ப்பு முறையில் 3 பந்துகள் தேர்ந்தெடுக்கப்படுகின்றன. தேர்ந்தெடுக்கப்படும் சிவப்புப் பந்துகளின் எண்ணிக்கை «X» எனில், «X» எடுக்கும் மதிப்புகளையும் அதன் நேர்மாறு பிம்பங்களின் எண்ணிக்கையையும் காண்க.")],
+              "ஒரு ஜாடியில் 2 வெள்ளை பந்துகள் மற்றும் 3 சிவப்பு பந்துகள் உள்ளன. சமவாய்ப்பு முறையில் 3 பந்துகள் ஜாடியிலிருந்து தேர்ந்தெடுக்கப்படுகின்றன. «X» என்பது தேர்ந்தெடுக்கும் சிவப்பு பந்துகளின் எண்ணிக்கையைக் குறிப்பிட்டால், சமவாய்ப்பு மாறி «X»-இன் மதிப்புகளையும் அதன் நேர்மாறு பிம்பங்களில் எண்ணிக்கையையும் காண்க.")],
            [
                b("Total ways to choose 3 balls from 5 is «\\binom{5}{3} = 10». Since only 2 white balls exist, at least 1 red ball must be chosen, so «X \\in \\{1, 2, 3\\}».",
                  "5 பந்துகளில் 3 பந்துகளைத் தேர்ந்தெடுக்கும் மொத்த வழிகள் «\\binom{5}{3} = 10». 2 வெள்ளைப் பந்துகள் மட்டுமே உள்ளதால் குறைந்தது 1 சிவப்புப் பந்து இருக்கும்; எனவே «X \\in \\{1, 2, 3\\}».",
@@ -111,7 +111,7 @@ def records():
         # Example 11.4
         ex(4,
            [b("Two balls are chosen randomly from an urn containing 6 white and 4 black balls. Suppose that we win ₹30 for each black ball selected and we lose ₹20 for each white ball selected. If «X» denotes the winning amount, find the values of «X» and number of points in its inverse images.",
-              "6 வெள்ளை மற்றும் 4 கருப்புப் பந்துகள் கொண்ட சாடியிலிருந்து இரு பந்துகள் சமவாய்ப்பு முறையில் எடுக்கப்படுகின்றன. ஒவ்வொரு கருப்புப் பந்திற்கும் ₹30 வெற்றியும் ஒவ்வொரு வெள்ளைப் பந்திற்கும் ₹20 இழப்பும் ஏற்படுகிறது. «X» என்பது வெல்லும் தொகை எனில், «X»-இன் மதிப்புகள் மற்றும் அதன் நேர்மாறு பிம்பப் புள்ளிகளின் எண்ணிக்கையைக் காண்க.")],
+              "6 வெள்ளை மற்றும் 4 கருப்பு பந்துகள் கொண்ட ஒரு ஜாடியிலிருந்து இரு பந்துகள் சமவாய்ப்பு முறையில் தேர்ந்தெடுக்கப்படுகின்றன. தேர்ந்தெடுக்கப்படும் ஒவ்வொரு கருப்பு பந்திற்கும் ₹30 வெல்வதாகவும் தேர்ந்தெடுக்கப்படும் ஒவ்வொரு வெள்ளை பந்திற்கும் ₹20 தோற்பதாகவும் கொள்க. வெல்லும் தொகையை «X» குறிப்பதாகக் கொண்டால், «X»-இன் மதிப்புகளையும் மற்றும் அதன் நேர்மாறு பிம்பங்களில் புள்ளிகளின் எண்ணிக்கையும் காண்க.")],
            [
                b("Determine «X» for each of the three possible compositions (2 black, 1 black & 1 white, 2 white) out of «\\binom{10}{2} = 45» pairs.",
                  "மொத்த «\\binom{10}{2} = 45» இணைகளில் மூன்று சாத்தியமான நிலைகளுக்கும் «X» மதிப்பைக் காண்க.",
@@ -126,8 +126,8 @@ def records():
 
         # Example 11.5
         ex(5,
-           [b("Two fair coins are tossed simultaneously (equivalent to a fair coin tossed twice). Find the probability mass function for number of heads occurred.",
-              "இரு சீரான நாணயங்கள் ஒரே நேரத்தில் சுண்டப்படுகின்றன. தலைகளின் எண்ணிக்கைக்கு நிகழ்தகவு நிறைச் சார்பைக் காண்க.")],
+           [b("Two fair coins are tossed simultaneously (equivalent to a fair coin is tossed twice). Find the probability mass function for number of heads occurred.",
+              "இரு சீரான நாணயங்கள் ஒரே சமயத்தில் சுண்டி விடப்படுகின்றன. (ஒரு சீரான நாணயம் இரு முறை சுண்டி விடப்படுவதற்கு சமமானதாகும்). கிடைத்த தலைகளின் எண்ணிக்கைக்கு நிகழ்தகவு நிறைச் சார்பு காண்க.")],
            [
                b("The sample space «S = \\{TT, TH, HT, HH\\}» has 4 equally likely outcomes. Let «X» be the number of heads, so «X \\in \\{0, 1, 2\\}».",
                  "கூறுவெளி «S = \\{TT, TH, HT, HH\\}» 4 சமவாய்ப்பு விளைவுகளைக் கொண்டுள்ளது. தலைகளின் எண்ணிக்கை «X \\in \\{0, 1, 2\\}» என்க.",
@@ -150,7 +150,7 @@ def records():
         # Example 11.6
         ex(6,
            [b("A pair of fair dice is rolled once. Find the probability mass function to get the number of fours.",
-              "ஒரு சீரான பகடை இணை ஒருமுறை உருட்டப்படுகிறது. கிடைக்கும் நான்குகளின் எண்ணிக்கைக்கு நிகழ்தகவு நிறைச் சார்பைக் காண்க.")],
+              "இரு சீரான பகடைகள் ஒரு முறை உருட்டப்படுகின்றன. கிடைத்த நான்குகளின் எண்ணிக்கைக்கான நிகழ்தகவு நிறைச் சார்பு காண்க.")],
            [
                b("Out of 36 outcomes «(i, j)», let «X» be the number of fours, taking values «0, 1, 2».",
                  "36 விளைவுகளில் நான்குகளின் எண்ணிக்கை «X» மதிப்புகள் «0, 1, 2» ஆகும்.",
@@ -172,8 +172,8 @@ def records():
 
         # Example 11.7
         ex(7,
-           [b("If the probability mass function «f(x)» of a random variable «X» is «f(1)=\\frac{1}{12}», «f(2)=\\frac{5}{12}», «f(3)=\\frac{5}{12}», «f(4)=\\frac{1}{12}», find (i) its cumulative distribution function, hence find (ii) «P(X \\le 3)» and (iii) «P(X \\ge 2)».",
-              "சமவாய்ப்பு மாறி «X»-இன் நிகழ்தகவு நிறைச் சார்பு «f(1)=\\frac{1}{12}», «f(2)=\\frac{5}{12}», «f(3)=\\frac{5}{12}», «f(4)=\\frac{1}{12}» எனில், (i) குவிவுப் பரவல் சார்பு «F(x)», (ii) «P(X \\le 3)», (iii) «P(X \\ge 2)» ஆகியவற்றைக் காண்க.")],
+           [b("If the probability mass function «f(x)» of a random variable «X» is «\\begin{array}{c|cccc}x & 1 & 2 & 3 & 4 \\\\ \\hline f(x) & \\frac{1}{12} & \\frac{5}{12} & \\frac{5}{12} & \\frac{1}{12}\\end{array}» find (i) its cumulative distribution function, hence find (ii) «P(X \\le 3)» and, (iii) «P(X \\ge 2)».",
+              "சமவாய்ப்பு மாறி «X»-இன் நிகழ்தகவு நிறை சார்பு «f(x)» என்பது «\\begin{array}{c|cccc}x & 1 & 2 & 3 & 4 \\\\ \\hline f(x) & \\frac{1}{12} & \\frac{5}{12} & \\frac{5}{12} & \\frac{1}{12}\\end{array}» எனில், (i) அதன் குவிவு பரவல் சார்பு காண்க. அதன் மூலமாக (ii) «P(X \\le 3)» மற்றும், (iii) «P(X \\ge 2)» ஆகியவற்றைக் காண்க.")],
            [
                b("Compute cumulative sums «F(x) = \\sum_{x_i \\le x} f(x_i)».",
                  "குவிவுக் கூட்டுத்தொகை «F(x) = \\sum_{x_i \\le x} f(x_i)»-ஐக் கணக்கிடுக.",
@@ -198,8 +198,8 @@ def records():
 
         # Example 11.8
         ex(8,
-           [b("A six-sided die is marked ‘1’ on one face, ‘2’ on two of its faces, and ‘3’ on remaining three faces. The die is rolled twice. If «X» denotes the total score in two throws, (i) find the probability mass function, (ii) find the cumulative distribution function, (iii) find «P(3 \\le X < 6)», (iv) find «P(X \\ge 4)».",
-              "ஓர் ஆறு முகப் பகடையின் ஒரு முகத்தில் ‘1’, இரு முகங்களில் ‘2’, மீதமுள்ள மூன்று முகங்களில் ‘3’ எனக் குறிக்கப்பட்டுள்ளது. பகடை இருமுறை உருட்டப்படுகிறது. «X» என்பது இரு உருட்டல்களின் கூட்டுத்தொகை எனில், (i) நிகழ்தகவு நிறைச் சார்பு, (ii) குவிவுப் பரவல் சார்பு, (iii) «P(3 \\le X < 6)», (iv) «P(X \\ge 4)» ஆகியவற்றைக் காண்க.")],
+           [b("A six sided die is marked ‘1’ on one face, ‘2’ on two of its faces, and ‘3’ on remaining three faces. The die is rolled twice. If «X» denotes the total score in two throws. (i) Find the probability mass function. (ii) Find the cumulative distribution function. (iii) Find «P(3 \\le X < 6)». (iv) Find «P(X \\ge 4)».",
+              "ஓர் ஆறு பக்க பகடையின் ஒரு பக்கத்தில் ‘1’ என குறிக்கப்படுகிறது. அதன் இரு பக்கங்களில் ‘2’ எனவும் மீதமுள்ள மூன்று பக்கங்களில் ‘3’ எனவும் குறிக்கப்படுகிறது. இரு முறை பகடை உருட்டப்படுகிறது. இருமுறை எறிதலின் மொத்தத் தொகையை «X» குறிக்கிறது எனில் (i) நிகழ்தகவு நிறை சார்பு காண்க. (ii) குவிவு பரவல் சார்பு காண்க. (iii) «P(3 \\le X < 6)» காண்க (iv) «P(X \\ge 4)» காண்க.")],
            [
                b("Count the 36 equally likely face pairs «(a, b)» with face multiplicities «(1:1,\\; 2:2,\\; 3:3)» to obtain the PMF for «X \\in \\{2, 3, 4, 5, 6\\}».",
                  "முக எண்ணிக்கைகள் «(1:1,\\; 2:2,\\; 3:3)» கொண்டு 36 சமவாய்ப்பு இணைகளில் «X \\in \\{2, 3, 4, 5, 6\\}»-க்கான நிகழ்தகவு நிறைச் சார்பைக் காண்க.",
@@ -224,8 +224,8 @@ def records():
 
         # Example 11.9
         ex(9,
-           [b("Find the probability mass function «f(x)» of the discrete random variable «X» whose cumulative distribution function «F(x)» is given by «F(x) = 0» for «x < -2», «0.25» for «-2 \\le x < -1», «0.60» for «-1 \\le x < 0», «0.90» for «0 \\le x < 1», and «1» for «1 \\le x < \\infty». Also find (i) «P(X < 0)» and (ii) «P(X \\ge -1)».",
-              "குவிவுப் பரவல் சார்பு «F(x)» («x < -2»-க்கு «0», «-2 \\le x < -1»-க்கு «0.25», «-1 \\le x < 0»-க்கு «0.60», «0 \\le x < 1»-க்கு «0.90», «1 \\le x < \\infty»-க்கு «1») கொண்ட தனித்த சமவாய்ப்பு மாறி «X»-இன் நிகழ்தகவு நிறைச் சார்பு «f(x)»-ஐக் காண்க. மேலும் (i) «P(X < 0)» மற்றும் (ii) «P(X \\ge -1)» காண்க.")],
+           [b("Find the probability mass function «f(x)» of the discrete random variable «X» whose cumulative distribution function «F(x)» is given by «F(x)=\\begin{cases}0&-\\infty<x<-2 \\\\ 0.25&-2\\le x<-1 \\\\ 0.60&-1\\le x<0 \\\\ 0.90&0\\le x<1 \\\\ 1&1\\le x<\\infty\\end{cases}». Also find (i) «P(X < 0)» and (ii) «P(X \\ge -1)».",
+              "கீழே கொடுக்கப்பட்டுள்ள குவிவு பரவல் சார்பு «F(x)»-இன் தனிநிலை சமவாய்ப்பு மாறி «X»-யின் நிகழ்தகவு நிறைசார்பினைக் காண்க. «F(x)=\\begin{cases}0&-\\infty<x<-2 \\\\ 0.25&-2\\le x<-1 \\\\ 0.60&-1\\le x<0 \\\\ 0.90&0\\le x<1 \\\\ 1&1\\le x<\\infty\\end{cases}» மேலும் (i) «P(X < 0)» மற்றும் (ii) «P(X \\ge -1)» காண்க.")],
            [
                b("Compute the jump «f(x_i) = F(x_i) - F(x_i^-)» at each jump point «x \\in \\{-2, -1, 0, 1\\}».",
                  "ஒவ்வொரு பாய்ச்சல் புள்ளி «x \\in \\{-2, -1, 0, 1\\}»-லும் «f(x_i) = F(x_i) - F(x_i^-)» எனக் காண்க.",
@@ -250,8 +250,8 @@ def records():
 
         # Example 11.10
         ex(10,
-           [b("A random variable «X» has the probability mass function: «x = 1, 2, 3, 4, 5, 6» with «f(x) = k, 2k, 6k, 5k, 6k, 10k» respectively. Find (i) «P(2 < X < 6)», (ii) «P(2 \\le X < 5)», (iii) «P(X \\le 4)», (iv) «P(3 < X)».",
-              "சமவாய்ப்பு மாறி «X»-இன் நிகழ்தகவு நிறைச் சார்பு «x = 1, 2, 3, 4, 5, 6»-க்கு முறையே «k, 2k, 6k, 5k, 6k, 10k» எனில், (i) «P(2 < X < 6)», (ii) «P(2 \\le X < 5)», (iii) «P(X \\le 4)», (iv) «P(3 < X)» ஆகியவற்றைக் காண்க.")],
+           [b("A random variable «X» has the following probability mass function. «\\begin{array}{c|cccccc}x & 1 & 2 & 3 & 4 & 5 & 6 \\\\ \\hline f(x) & k & 2k & 6k & 5k & 6k & 10k\\end{array}» Find (i) «P(2 < X < 6)» (ii) «P(2 \\le X < 5)» (iii) «P(X \\le 4)» (iv) «P(3 < X)».",
+              "ஒரு தனிநிலை சார்பு «X»-ன் நிகழ்தகவு நிறை சார்பானது «\\begin{array}{c|cccccc}x & 1 & 2 & 3 & 4 & 5 & 6 \\\\ \\hline f(x) & k & 2k & 6k & 5k & 6k & 10k\\end{array}» எனில், (i) «P(2 < X < 6)» (ii) «P(2 \\le X < 5)» (iii) «P(X \\le 4)» (iv) «P(3 < X)» என்பவற்றைக் காண்க.")],
            [
                b("Normalize «\\sum f(x) = 1» to determine «k».",
                  "«\\sum f(x) = 1» எனக் கொண்டு «k» மதிப்பைக் காண்க.",
@@ -269,8 +269,8 @@ def records():
 
         # Example 11.11
         ex(11,
-           [b("Find the constant «C» such that the function «f(x) = Cx^2» for «1 < x < 4» and «0» otherwise is a density function, and compute (i) «P(1.5 < X < 3.5)», (ii) «P(X \\le 2)», (iii) «P(3 < X)».",
-              "«1 < x < 4»-க்கு «f(x) = Cx^2» மற்றும் பிற மதிப்புகளுக்கு «0» என்பது ஒரு நிகழ்தகவு அடர்த்திச் சார்பு எனில் «C» மதிப்பைக் காண்க; மேலும் (i) «P(1.5 < X < 3.5)», (ii) «P(X \\le 2)», (iii) «P(3 < X)» ஆகியவற்றைக் கணக்கிடுக.")],
+           [b("Find the constant «C» such that the function «f(x)=\\begin{cases}Cx^2&1<x<4 \\\\ 0&\\text{otherwise}\\end{cases}» is a density function, and compute (i) «P(1.5 < X < 3.5)» (ii) «P(X \\le 2)» (iii) «P(3 < X)».",
+              "«f(x)=\\begin{cases}Cx^2&1<x<4 \\\\ 0&\\text{பிற மதிப்புகளுக்கு}\\end{cases}» எனும் சார்பு ஒரு அடர்த்தி சார்பு எனில் மாறிலி «C»-இன் மதிப்பு காண்க. மேலும் (i) «P(1.5 < X < 3.5)» (ii) «P(X \\le 2)» (iii) «P(3 < X)» ஆகியவற்றைக் காண்க.")],
            [
                b("Normalize «\\int_{-\\infty}^{\\infty} f(x)\\,dx = 1» to find «C».",
                  "«\\int_{-\\infty}^{\\infty} f(x)\\,dx = 1» எனக் கொண்டு «C»-ஐக் காண்க.",
@@ -295,8 +295,8 @@ def records():
 
         # Example 11.12
         ex(12,
-           [b("If «X» is the random variable with probability density function «f(x) = x - 1» for «1 \\le x < 2», «-x + 3» for «2 \\le x < 3», and «0» otherwise, find (i) the distribution function «F(x)», (ii) «P(1.5 \\le X \\le 2.5)».",
-              "சமவாய்ப்பு மாறி «X»-இன் நிகழ்தகவு அடர்த்திச் சார்பு «1 \\le x < 2»-க்கு «x - 1», «2 \\le x < 3»-க்கு «-x + 3», பிற இடங்களில் «0» எனில், (i) பரவல் சார்பு «F(x)», (ii) «P(1.5 \\le X \\le 2.5)» ஆகியவற்றைக் காண்க.")],
+           [b("If «X» is the random variable with probability density function «f(x)» given by, «f(x)=\\begin{cases}x-1&1\\le x<2 \\\\ -x+3&2\\le x<3 \\\\ 0&\\text{otherwise}\\end{cases}» find (i) the distribution function «F(x)» (ii) «P(1.5 \\le X \\le 2.5)».",
+              "«f(x)=\\begin{cases}x-1&1\\le x<2 \\\\ -x+3&2\\le x<3 \\\\ 0&\\text{பிற மதிப்புகளுக்கு}\\end{cases}» என்பது சமவாய்ப்பு மாறி «X»-இன் நிகழ்தகவு அடர்த்தி சார்பு «f(x)» எனில் (i) பரவல் சார்பு «F(x)» (ii) «P(1.5 \\le X \\le 2.5)» ஆகியவற்றைக் காண்க.")],
            [
                b("Integrate «F(x) = \\int_{-\\infty}^x f(u)\\,du» over the four regions «x < 1», «1 \\le x < 2», «2 \\le x < 3», and «x \\ge 3».",
                  "«F(x) = \\int_{-\\infty}^x f(u)\\,du»-ஐ «x < 1», «1 \\le x < 2», «2 \\le x < 3», «x \\ge 3» ஆகிய நான்கு பகுதிகளில் தொகையிடுக.",
@@ -320,8 +320,8 @@ def records():
 
         # Example 11.13
         ex(13,
-           [b("If «X» is the random variable with distribution function «F(x) = 0» for «x < 0», «x» for «0 \\le x < 1», and «1» for «1 \\le x», then find (i) the probability density function «f(x)», (ii) «P(0.2 \\le X \\le 0.7)».",
-              "பரவல் சார்பு «F(x) = 0» («x < 0»), «x» («0 \\le x < 1»), «1» («1 \\le x») கொண்ட சமவாய்ப்பு மாறி «X»-க்கு (i) நிகழ்தகவு அடர்த்திச் சார்பு «f(x)», (ii) «P(0.2 \\le X \\le 0.7)» ஆகியவற்றைக் காண்க.")],
+           [b("If «X» is the random variable with distribution function «F(x)» given by, «F(x)=\\begin{cases}0&x<0 \\\\ x&0\\le x<1 \\\\ 1&1\\le x\\end{cases}» then find (i) the probability density function «f(x)» (ii) «P(0.2 \\le X \\le 0.7)».",
+              "ஒரு சமவாய்ப்பு மாறி «X»-இன் பரவல் சார்பு, «F(x)=\\begin{cases}0&x<0 \\\\ x&0\\le x<1 \\\\ 1&1\\le x\\end{cases}» எனில் (i) நிகழ்தகவு அடர்த்தி சார்பு «f(x)» (ii) «P(0.2 \\le X \\le 0.7)» ஆகியவற்றைக் காண்க.")],
            [
                b("Differentiate «F(x)» at continuity points of «f(x)».",
                  "«f(x)» தொடர்ச்சியான புள்ளிகளில் «F(x)»-ஐ வகையிடுக.",
@@ -339,8 +339,8 @@ def records():
 
         # Example 11.14
         ex(14,
-           [b("The probability density function of random variable «X» is given by «f(x) = k» for «1 \\le x \\le 5» and «0» otherwise. Find (i) Distribution function, (ii) «P(X < 3)», (iii) «P(2 < X < 4)», (iv) «P(3 \\le X)».",
-              "சமவாய்ப்பு மாறி «X»-இன் நிகழ்தகவு அடர்த்திச் சார்பு «1 \\le x \\le 5»-க்கு «f(x) = k», பிற இடங்களில் «0» எனில், (i) பரவல் சார்பு, (ii) «P(X < 3)», (iii) «P(2 < X < 4)», (iv) «P(3 \\le X)» ஆகியவற்றைக் காண்க.")],
+           [b("The probability density function of random variable «X» is given by «f(x)=\\begin{cases}k&1\\le x\\le5 \\\\ 0&\\text{otherwise}\\end{cases}». Find (i) Distribution function (ii) «P(X < 3)» (iii) «P(2 < X < 4)» (iv) «P(3 \\le X)».",
+              "சமவாய்ப்பு மாறி «X»-ன் நிகழ்தகவு அடர்த்தி சார்பு «f(x)=\\begin{cases}k&1\\le x\\le5 \\\\ 0&\\text{பிற மதிப்புகளுக்கு}\\end{cases}» எனில் (i) பரவல் சார்பு (ii) «P(X < 3)» (iii) «P(2 < X < 4)» (iv) «P(3 \\le X)».")],
            [
                b("Find «k» from «\\int_1^5 k\\,dx = 1», then integrate to obtain «F(x)».",
                  "«\\int_1^5 k\\,dx = 1» மூலம் «k»-ஐக் கண்டு, தொகையிட்டு «F(x)»-ஐப் பெறுக.",
@@ -358,8 +358,8 @@ def records():
 
         # Example 11.15
         ex(15,
-           [b("Let «X» be a random variable denoting the life time of an electrical equipment having probability density function «f(x) = k e^{-2x}» for «x > 0» and «0» for «x \\le 0». Find (i) the value of «k», (ii) Distribution function, (iii) «P(X < 2)», (iv) calculate the probability that «X» is at least for four units of time, (v) «P(X = 3)».",
-              "ஒரு மின் சாதனத்தின் ஆயுட்காலம் «X»-இன் நிகழ்தகவு அடர்த்திச் சார்பு «x > 0»-க்கு «f(x) = k e^{-2x}», «x \\le 0»-க்கு «0» எனில், (i) «k»-இன் மதிப்பு, (ii) பரவல் சார்பு, (iii) «P(X < 2)», (iv) «X» குறைந்தது நான்கு அலகு நேரத்திற்கு இருக்கும் நிகழ்தகவு, (v) «P(X = 3)» ஆகியவற்றைக் காண்க.")],
+           [b("Let «X» be a random variable denoting the life time of an electrical equipment having probability density function «f(x)=\\begin{cases}ke^{-2x}&x>0 \\\\ 0&x\\le0\\end{cases}». Find (i) the value of «k» (ii) Distribution function (iii) «P(X < 2)» (iv) calculate the probability that «X» is at least for four unit of time (v) «P(X = 3)».",
+              "ஒரு மின்சாதனத்தின் ஆயுட்காலத்தைக் குறிக்கும் சமவாய்ப்பு மாறி «X»-ன் நிகழ்தகவு அடர்த்தி சார்பு «f(x)=\\begin{cases}ke^{-2x}&x>0 \\\\ 0&x\\le0\\end{cases}» ஆகும். (i) «k»-ன் மதிப்பு காண்க (ii) பரவல் சார்பு (iii) «P(X < 2)» (iv) «X»-ன் குறைந்தபட்சம் நான்கு நேர அலகுகளுக்கான நிகழ்தகவு காண்க (v) «P(X = 3)».")],
            [
                b("Normalize «\\int_0^{\\infty} k e^{-2x}\\,dx = 1» to get «k», then find «F(x)».",
                  "«\\int_0^{\\infty} k e^{-2x}\\,dx = 1» மூலம் «k»-ஐக் கண்டு «F(x)»-ஐப் பெறுக.",
@@ -377,8 +377,8 @@ def records():
 
         # Example 11.16
         ex(16,
-           [b("Suppose that «f(x)» represents a probability mass function: «x = 1, 2, 3, 4, 5, 6» with «f(x) = c^2, 2c^2, 3c^2, 4c^2, c, 2c» respectively. Find (i) the value of «c», (ii) Mean and variance.",
-              "«x = 1, 2, 3, 4, 5, 6»-க்கு «f(x) = c^2, 2c^2, 3c^2, 4c^2, c, 2c» என்பது ஒரு நிகழ்தகவு நிறைச் சார்பு எனில், (i) «c»-இன் மதிப்பு, (ii) சராசரி மற்றும் மாறுபாட்டு அளவை ஆகியவற்றைக் காண்க.")],
+           [b("Suppose that «f(x)» given below represents a probability mass function, «\\begin{array}{c|cccccc}x & 1 & 2 & 3 & 4 & 5 & 6 \\\\ \\hline f(x) & c^2 & 2c^2 & 3c^2 & 4c^2 & c & 2c\\end{array}». Find (i) the value of «c» (ii) Mean and variance.",
+              "கீழ்க்காணும் சார்பு ஒரு நிகழ்தகவு நிறை சார்பினைக் குறிக்கிறது என்க. «\\begin{array}{c|cccccc}x & 1 & 2 & 3 & 4 & 5 & 6 \\\\ \\hline f(x) & c^2 & 2c^2 & 3c^2 & 4c^2 & c & 2c\\end{array}» (i) «c»-ன் மதிப்பு (ii) சராசரி மற்றும் பரவற்படி காண்க.")],
            [
                b("Set «\\sum f(x) = 1» and solve the quadratic for «c > 0».",
                  "«\\sum f(x) = 1» எனக் கொண்டு «c > 0» மதிப்பைக் காண்க.",
@@ -397,7 +397,7 @@ def records():
         # Example 11.17
         ex(17,
            [b("Two balls are chosen randomly from an urn containing 8 white and 4 black balls. Suppose that we win ₹20 for each black ball selected and we lose ₹10 for each white ball selected. Find the expected winning amount and variance.",
-              "8 வெள்ளை மற்றும் 4 கருப்புப் பந்துகள் உள்ள சாடியிலிருந்து இரு பந்துகள் சமவாய்ப்பு முறையில் எடுக்கப்படுகின்றன. ஒவ்வொரு கருப்புப் பந்திற்கும் ₹20 வெற்றியும் ஒவ்வொரு வெள்ளைப் பந்திற்கும் ₹10 இழப்பும் ஏற்பட்டால், எதிர்பார்க்கப்படும் வெற்றித் தொகை மற்றும் மாறுபாட்டு அளவையைக் காண்க.")],
+              "8 வெள்ளை மற்றும் 4 கருப்பு பந்துகள் கொண்ட ஒரு கூடையிலிருந்து இரு பந்துகள் சமவாய்ப்பு முறையில் தேர்ந்தெடுக்கப்படுகின்றன. தேர்ந்தெடுக்கப்படும் ஒவ்வொரு கருப்பு பந்துக்கும் ₹20 வெல்லும் தொகையாகவும் தேர்ந்தெடுக்கப்படும் ஒவ்வொரு வெள்ளை பந்துக்கும் ₹10 தோற்கும் தொகையாகவும் கருதுக. எதிர்பார்க்கப்படும் வெல்லும் தொகை மற்றும் பரவற்படி காண்க.")],
            [
                b("Find the PMF of winning amount «X \\in \\{40, 10, -20\\}» out of «\\binom{12}{2} = 66» pairs.",
                  "மொத்த «\\binom{12}{2} = 66» இணைகளில் «X \\in \\{40, 10, -20\\}»-க்கான நிகழ்தகவு நிறைச் சார்பைக் காண்க.",
@@ -415,11 +415,11 @@ def records():
 
         # Example 11.18
         ex(18,
-           [b("Find the mean and variance of a random variable «X», whose probability density function is «f(x) = \\lambda e^{-\\lambda x}» for «x \\ge 0» and «0» otherwise (with «\\lambda > 0»).",
-              "«x \\ge 0»-க்கு «f(x) = \\lambda e^{-\\lambda x}» மற்றும் பிற இடங்களில் «0» («\\lambda > 0») என்ற நிகழ்தகவு அடர்த்திச் சார்பைக் கொண்ட சமவாய்ப்பு மாறி «X»-இன் சராசரி மற்றும் மாறுபாட்டு அளவையைக் காண்க.")],
+           [b("Find the mean and variance of a random variable «X», whose probability density function is «f(x)=\\begin{cases}\\lambda e^{-\\lambda x}&x\\ge0 \\\\ 0&\\text{otherwise}\\end{cases}».",
+              "«f(x)=\\begin{cases}\\lambda e^{-\\lambda x}&x\\ge0 \\\\ 0&\\text{பிற மதிப்புகளுக்கு}\\end{cases}» எனும் நிகழ்தகவு அடர்த்தி சார்பு உள்ள ஒரு சமவாய்ப்பு மாறி «X»-க்கு சராசரி மற்றும் பரவற்படி காண்க.")],
            [
-               b("Compute «E(X) = \\int_0^{\\infty} x \\lambda e^{-\\lambda x}\\,dx» using the Gamma integral «\\int_0^{\\infty} x^n e^{-a x}\\,dx = \\frac{n!}{a^{n+1}}».",
-                 "காமாத் தொகையிடல் «\\int_0^{\\infty} x^n e^{-a x}\\,dx = \\frac{n!}{a^{n+1}}» பயன்படுத்தி «E(X)»-ஐக் காண்க.",
+               b("A probability density of this form requires «λ>0». Compute «E(X) = \\int_0^{\\infty} x \\lambda e^{-\\lambda x}\\,dx» using the Gamma integral «\\int_0^{\\infty} x^n e^{-a x}\\,dx = \\frac{n!}{a^{n+1}}».",
+                 "இச்சார்பு நிகழ்தகவு அடர்த்தியாக அமைய «λ>0» தேவை. காமாத் தொகையிடல் «\\int_0^{\\infty} x^n e^{-a x}\\,dx = \\frac{n!}{a^{n+1}}» பயன்படுத்தி «E(X)»-ஐக் காண்க.",
                  r"E(X) = \lambda \int_0^{\infty} x e^{-\lambda x}\,dx = \lambda \cdot \dfrac{1!}{\lambda^2} = \dfrac{1}{\lambda}"),
                b("Compute «E(X^2)» and «\\text{Var}(X) = E(X^2) - (E(X))^2».",
                  "«E(X^2)» மற்றும் «\\text{Var}(X) = E(X^2) - (E(X))^2»-ஐக் கணக்கிடுக.",
@@ -435,7 +435,7 @@ def records():
         # Example 11.19
         ex(19,
            [b("Find the binomial distribution for each of the following: (i) Five fair coins are tossed once and «X» denotes the number of heads. (ii) A fair die is rolled 10 times and «X» denotes the number of times 4 appeared.",
-              "பின்வருவனவற்றிற்கு ஈருறுப்புப் பரவலைக் காண்க: (i) ஐந்து சீரான நாணயங்கள் ஒருமுறை சுண்டப்படும்போது «X» என்பது தலைகளின் எண்ணிக்கை. (ii) ஒரு சீரான பகடை 10 முறை உருட்டப்படும்போது «X» என்பது 4 விழும் எண்ணிக்கை.")],
+              "பின்வருவனவற்றிற்கு ஈருறுப்பு பரவல் காணவும். (i) ஐந்து சீரான நாணயங்கள் ஒரு முறை சுண்டப்படுகின்றன மற்றும் தலைகளின் எண்ணிக்கையை «X» குறிக்கிறது என்க. (ii) ஒரு சீரான பகடை 10 முறை உருட்டப்படுகிறது மற்றும் எண் 4 தோன்றுவதின் எண்ணிக்கையை «X» குறிக்கிறது என்க.")],
            [
                b("For (i), «n = 5» independent fair-coin tosses have «p = \\frac{1}{2}» and «q = 1 - p = \\frac{1}{2}».",
                  "(i)-இல் «n = 5» சார்பற்ற சுண்டல்களில் «p = \\frac{1}{2}», «q = \\frac{1}{2}».",
@@ -454,7 +454,7 @@ def records():
         # Example 11.20
         ex(20,
            [b("A multiple choice examination has ten questions, each question has four distractors with exactly one correct answer. Suppose a student answers by guessing and if «X» denotes the number of correct answers, find (i) binomial distribution, (ii) probability that the student will get seven correct answers, (iii) the probability of getting at least one correct answer.",
-              "ஒரு பல்தேர்வுத் தேர்வில் 10 வினாக்கள் உள்ளன; ஒவ்வொரு வினாவிற்கும் 4 தேர்வுகளில் சரியாக ஒன்று மட்டும் சரியான விடை. ஒரு மாணவர் ஊகித்து விடையளிக்கிறார் எனில், சரியான விடைகளின் எண்ணிக்கை «X»-க்கு (i) ஈருறுப்புப் பரவல், (ii) 7 சரியான விடைகள் கிடைக்கும் நிகழ்தகவு, (iii) குறைந்தது ஒரு சரியான விடை கிடைக்கும் நிகழ்தகவு ஆகியவற்றைக் காண்க.")],
+              "பத்து வினாக்கள் கொண்ட ஒரு பலவாய்ப்புத் தேர்வில், ஒவ்வொரு வினாவிற்கும் நான்கு கவனச் சிதறல் விடைகளில் ஒன்று சரியான விடையாகும். ஊகத்தின் அடிப்படையில் ஒரு மாணவர் விடையளிக்கிறார் என்க. சரியான விடைகளின் எண்ணிக்கையை «X» குறிக்கிறது எனில், (i) ஈருறுப்பு பரவல் (ii) மாணவர் ஏழு சரியான விடைகள் அளிப்பதற்கான நிகழ்தகவு (iii) குறைந்தபட்சம் ஒரு விடை சரியானதாக இருக்க நிகழ்தகவு ஆகியவற்றைக் காண்க.")],
            [
                b("The printed solution counts four choices in total, one correct. With «n = 10» independent uniform guesses, «p = \\frac{1}{4}» and «q = \\frac{3}{4}», write the binomial PMF.",
                  "«n = 10» சார்பற்ற ஊகிப்புகளில் «p = \\frac{1}{4}», «q = \\frac{3}{4}» எனக் கொண்டு ஈருறுப்புப் பரவலை எழுதுக.",
@@ -473,7 +473,7 @@ def records():
         # Example 11.21
         ex(21,
            [b("The mean and variance of a binomial variate «X» are respectively 2 and 1.5. Find (i) «P(X = 0)», (ii) «P(X = 1)», (iii) «P(X \\ge 1)».",
-              "ஓர் ஈருறுப்பு மாறி «X»-இன் சராசரி மற்றும் மாறுபாட்டு அளவை முறையே 2 மற்றும் 1.5 எனில், (i) «P(X = 0)», (ii) «P(X = 1)», (iii) «P(X \\ge 1)» ஆகியவற்றைக் காண்க.")],
+              "ஓர் ஈருறுப்பு மாறி «X» யின் சராசரி மற்றும் பரவற்படி முறையே 2 மற்றும் 1.5 ஆகும். காண்க (i) «P(X = 0)» (ii) «P(X = 1)» (iii) «P(X \\ge 1)» ஆகியவற்றைக் காண்க.")],
            [
                b("Recover «q, p, n» from «np = 2» and «npq = 1.5».",
                  "«np = 2» மற்றும் «npq = 1.5» ஆகியவற்றிலிருந்து «q, p, n» மதிப்புகளைக் காண்க.",
@@ -492,7 +492,7 @@ def records():
         # Example 11.22
         ex(22,
            [b("On the average, 20% of the products manufactured by ABC Company are found to be defective. If we select 6 of these products at random and «X» denotes the number of defective products, find the probability that (i) two products are defective, (ii) at most one product is defective, (iii) at least two products are defective.",
-              "ABC நிறுவனம் தயாரிக்கும் பொருட்களில் சராசரியாக 20% குறைபாடுடையவை. சமவாய்ப்பு முறையில் 6 பொருட்கள் தேர்ந்தெடுக்கப்பட்டால், குறைபாடுடைய பொருட்களின் எண்ணிக்கை «X»-க்கு (i) இரு பொருட்கள் குறைபாடுடையதாக இருக்க, (ii) அதிகபட்சம் ஒரு பொருள் குறைபாடுடையதாக இருக்க, (iii) குறைந்தபட்சம் இரு பொருட்கள் குறைபாடுடையதாக இருக்க நிகழ்தகவு காண்க.")],
+              "ABC குழுமம் தயாரிக்கும் பொருட்களில் சராசரியாக, 20% பொருட்கள் குறைபாடுள்ளவை எனக் கண்டறியப்பட்டது. சமவாய்ப்பு முறையில் இதிலிருந்து 6 பொருட்கள் தேர்ந்தெடுக்கப்படுகிறது. மேலும் குறைபாடுள்ள பொருட்களின் எண்ணிக்கையை «X» குறித்தால் (i) இரு பொருட்கள் குறைபாடுள்ளவை (ii) அதிகபட்சம் ஒரு பொருள் குறைபாடுள்ளது (iii) குறைந்தபட்சம் இரு பொருட்கள் குறைபாடுள்ளவை. ஆகியவற்றிற்கான நிகழ்தகவு காண்க.")],
            [
                b("With «n = 6», «p = \\frac{20}{100} = \\frac{1}{5}», and «q = \\frac{4}{5}», we have «X \\sim B(6, \\frac{1}{5})».",
                  "«n = 6», «p = \\frac{20}{100} = \\frac{1}{5}», «q = \\frac{4}{5}» எனில் «X \\sim B(6, \\frac{1}{5})».",
