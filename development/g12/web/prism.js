@@ -28,6 +28,48 @@ window.PrismLessons = (() => {
     '004': {route:'complex-lab-1',mode:'add',en:'Recreate vector addition. Start with z and iz, or choose Any two numbers for independent vectors.',ta:'வெக்டர் கூட்டலை முயல்க. z, iz உடன் தொடங்குக அல்லது தனித்தனி வெக்டர்களுக்கு ஏதேனும் இரு எண்களைத் தேர்ந்தெடுக்கவும்.'},
     '005': {route:'complex-lab-0',en:'Set the exponent to 1, 2, 3 and 4. See each 90° turn and the repeating pattern.',ta:'அடுக்கை 1, 2, 3, 4 என மாற்றுக. ஒவ்வொரு 90° சுழற்சியையும் மீளும் முறையையும் காண்க.'}
   };
+  // Original, lightweight concept illustrations, not video frames. No MP4 preview requests.
+  const visuals = {
+    '001':['x² = −1','<path d="M14 45H82M48 40V24"/><circle cx="48" cy="45" r="4"/>','See why real numbers are not enough.','மெய்யெண்கள் மட்டும் ஏன் போதாது எனக் காண்க.'],
+    '002':['3 + 2i','<path d="M24 36V44H43V36M53 36V44H74V36"/><circle cx="34" cy="51" r="2"/><circle cx="64" cy="51" r="2"/>','Understand what a complex number means.','கலப்பெண்ணின் பொருளைப் புரிந்துகொள்க.'],
+    '003':['(3, 2)','<path d="M10 53H86M28 9V65M28 53L67 27M67 27V53M28 27H67"/><circle cx="67" cy="27" r="3" fill="#a8eed0"/>','See complex numbers on a graph.','கலப்பெண்களை வரைபடத்தில் காண்க.'],
+    '004':['z₁ + z₂','<path d="M12 58L42 35L75 16M12 58L75 16M37 35H42V40M69 17L75 16L74 23"/>','Understand addition through movement.','நகர்வின் மூலம் கூட்டலைப் புரிந்துகொள்க.'],
+    '005':['i² = −1','<circle cx="47" cy="39" r="22"/><path d="M20 39H74M47 12V66"/>','See how multiplying by i turns a point.','i ஆல் பெருக்கும்போது புள்ளி சுழல்வதைக் காண்க.'],
+    '006':['z ↔ z̄','<path d="M12 36H85M28 8V64M28 36L63 16M28 36L63 56"/><path d="M63 16V56" stroke-dasharray="3 3"/>','See conjugates as mirror images.','இணைக் கலப்பெண்களைப் பிரதிபலிப்பாகக் காண்க.'],
+    '007':['|z|','<path d="M15 57H75V16ZM68 57V50H75"/>','Connect modulus with distance.','மட்டுக்கும் தொலைவுக்கும் உள்ள தொடர்பைக் காண்க.'],
+    '008':['|z − a| = r','<circle cx="45" cy="40" r="22"/><path d="M45 40L63 27"/>','Connect equations with shapes.','சமன்பாடுகளையும் வடிவங்களையும் தொடர்புபடுத்துக.'],
+    '009':['r, θ','<path d="M10 57H85M25 64V9M25 57L70 22M43 57A18 18 0 0 0 39 46"/>','Connect coordinates, distance and angle.','ஆயங்கள், தொலைவு, கோணம் ஆகியவற்றைத் தொடர்புபடுத்துக.'],
+    '010':['zⁿ','<circle cx="48" cy="38" r="23"/><path d="M48 38L71 38M48 38L37 18M48 38L37 58"/>','See how powers change angles.','அடுக்குகள் கோணங்களை மாற்றுவதைக் காண்க.'],
+    '011':['z³ = 1','<circle cx="48" cy="38" r="23"/><path d="M71 38L36.5 18.1L36.5 57.9Z"/>','Locate roots on the complex plane.','கலப்பெண் தளத்தில் மூலங்களைக் காண்க.'],
+    '012':['x² + 1','<path d="M12 58H85M48 11V64M22 15Q48 77 74 15"/>','Understand why some roots are non-real.','சில மூலங்கள் ஏன் மெய்யல்ல எனப் புரிந்துகொள்க.'],
+    '013':['eⁱᶿ','<circle cx="47" cy="38" r="24"/><path d="M18 38H76M47 9V67M47 38L64 21"/>','Connect rotation and exponential form.','சுழற்சியையும் அடுக்குக்குறி வடிவத்தையும் தொடர்புபடுத்துக.'],
+    '014':['y = 0','<path d="M10 47H86M20 10V64M25 12Q48 75 79 12"/>','Connect equations with their graphs.','சமன்பாடுகளையும் வரைபடங்களையும் தொடர்புபடுத்துக.'],
+    '015':['α + β','<path d="M16 47H80M29 41V53M66 41V53"/><circle cx="29" cy="47" r="3"/><circle cx="66" cy="47" r="3"/>','See how roots relate to coefficients.','மூலங்களுக்கும் கெழுக்களுக்கும் உள்ள தொடர்பைக் காண்க.'],
+    '016':['a ± bi','<path d="M12 36H85M30 10V62M63 16V56"/><circle cx="63" cy="16" r="4"/><circle cx="63" cy="56" r="4"/>','Recognize conjugate root pairs.','இணை மூலங்களை அறிக.'],
+    '017':['x → x + k','<path d="M12 48H85M27 43V53M64 43V53M32 35H59L54 30M59 35L54 40"/>','See how changes move the roots.','மாற்றங்கள் மூலங்களை நகர்த்துவதைக் காண்க.'],
+    '018':['r ↔ 1/r','<path d="M12 47H86M30 43V51M48 43V51M67 43V51M30 35Q48 12 67 35"/>','Recognize symmetry between roots.','மூலங்களுக்கு இடையிலான சமச்சீர்மையைக் காண்க.'],
+    '019':['+  −  +','<path d="M20 44H76M32 40V48M64 40V48"/>','Use coefficient signs to reason about roots.','கெழுக்களின் குறிகளைக் கொண்டு மூலங்களைப் பற்றி அறிக.']
+  };
+  const completed = new Set();
+  const completionKey = lesson => 'prism-finished-v1:' + lesson.id + ':' + lesson.src;
+  const visualFor = id => Object.prototype.hasOwnProperty.call(visuals,id)?visuals[id]:null;
+  function finished(lesson){
+    const key=completionKey(lesson);
+    try{return completed.has(key)||localStorage.getItem(key)==='1';}catch{return completed.has(key);}
+  }
+  function markFinished(lesson){
+    const key=completionKey(lesson);
+    completed.add(key);
+    try{localStorage.setItem(key,'1');}catch{/* Playback works without storage. */}
+  }
+  function thumbnail(lesson){
+    const box=node('span','prism-thumb');
+    box.setAttribute('aria-hidden','true');
+    // Only fixed artwork enters the template; future IDs get a neutral play tile.
+    const art=visualFor(lesson.id)||['',''];
+    box.innerHTML='<svg viewBox="0 0 96 72" focusable="false" aria-hidden="true"><rect width="96" height="72" rx="10" fill="#244d42"/><g stroke="#9bdab9" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">'+art[1]+'</g><text x="8" y="13" font-size="10" font-weight="600" fill="#f0fff7">'+art[0]+'</text><circle cx="80" cy="56" r="11" fill="#d4f5e3"/><path d="M77 50L77 62L85 56Z" fill="#153c31"/></svg>';
+    return box;
+  }
   let pendingExplore = null;
   function activate(panel, step){
     if(!panel?.isConnected)return;
@@ -65,6 +107,40 @@ window.PrismLessons = (() => {
     const stage=node('div','prism-stage');
     stage.hidden=true;
     let currentButton=null;
+    const journeyIds=[config.primary,...config.extra].filter(Boolean);
+    const journeyButtons=new Map();
+    let countLabel=null,progress=null;
+    function refreshProgress(){
+      if(!isFusion)return;
+      const done=journeyIds.filter(id=>finished(lookup.get(id))).length;
+      if(countLabel)countLabel.textContent=t(done+'/'+journeyIds.length+' completed',journeyIds.length+' இல் '+done+' முடிந்தது');
+      if(progress)progress.value=done;
+      const recommended=journeyIds.find(id=>!finished(lookup.get(id)));
+      journeyIds.forEach((id,index)=>{
+        const label=journeyButtons.get(id)?.querySelector('.prism-step');
+        if(!label)return;
+        const prefix=journeyIds.length>1?String(index+1).padStart(2,'0')+' · ':'';
+        label.textContent=prefix+(finished(lookup.get(id))?t('✓ Completed','✓ முடிந்தது'):id===recommended?(index===0?t('Start here','இங்கே தொடங்குக'):t('Up next','அடுத்து')):t('Watch','பார்க்கவும்'));
+      });
+    }
+    function journeyHeader(){
+      const header=node('div','prism-journey-head');
+      header.append(node('h2','prism-journey-title',t('Learn through visuals','காட்சிகள் மூலம் கற்போம்')));
+      const stats=node('div','prism-journey-stats');
+      const seconds=journeyIds.reduce((sum,id)=>{
+        const [m,s]=lookup.get(id).duration.split(':').map(Number);return sum+m*60+s;
+      },0);
+      const time=Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
+      stats.append(node('span','',journeyIds.length+' '+t(journeyIds.length===1?'video':'short videos',journeyIds.length===1?'காணொளி':'குறுங்காணொளிகள்')+' · '+time));
+      countLabel=node('span','prism-count');
+      countLabel.setAttribute('role','status');
+      stats.append(countLabel);
+      progress=node('progress','prism-progress');
+      progress.max=journeyIds.length;progress.value=0;
+      progress.setAttribute('aria-label',t('Visual lesson completion','காட்சிப் பாட நிறைவு'));
+      header.append(stats,progress);
+      return header;
+    }
     function stop(){
       dispose();
       stage.replaceChildren();
@@ -101,6 +177,18 @@ window.PrismLessons = (() => {
       speed.addEventListener('change',()=>{video.playbackRate=Number(speed.value);});
       speedLabel.append(speed);
       stage.append(head,video,speedLabel,error);
+      if(isFusion){
+        video.addEventListener('ended',()=>{
+          if(!stage.isConnected||currentButton!==button)return;
+          markFinished(lesson);refreshProgress();
+          const upcoming=journeyIds.slice(journeyIds.indexOf(lesson.id)+1).find(id=>!finished(lookup.get(id)));
+          if(!upcoming||stage.querySelector('.prism-next'))return;
+          const nextButton=node('button','prism-next',t('Watch next: ','அடுத்த காணொளி: ')+lookup.get(upcoming).title+' →');
+          nextButton.type='button';
+          nextButton.addEventListener('click',()=>{const target=journeyButtons.get(upcoming);if(target?.isConnected){target.focus({preventScroll:true});open(lookup.get(upcoming),target);}});
+          stage.append(nextButton);
+        });
+      }
       const step=isFusion ? null : next[lesson.id];
       if(step)stage.append(exploration(step,video));
       cleanup=()=>{
@@ -134,16 +222,28 @@ window.PrismLessons = (() => {
       button.setAttribute('aria-expanded','false');
       const play=node('span','prism-play','▶');play.setAttribute('aria-hidden','true');
       const copy=node('span','prism-copy');
-      if(primary)copy.append(node('strong','',t('Watch visual lesson','காட்சிப் பாடத்தைப் பார்க்கவும்')));
-      const label=node(primary?'span':'strong','',lesson.title);label.lang='en';
+      if(isFusion)copy.append(node('span','prism-step'));
+      else if(primary)copy.append(node('strong','',t('Watch visual lesson','காட்சிப் பாடத்தைப் பார்க்கவும்')));
+      const label=node(isFusion||!primary?'strong':'span','',lesson.title);label.lang='en';
       copy.append(label);
+      const art=visualFor(id);
+      if(isFusion&&art)copy.append(node('span','prism-outcome',t(art[2],art[3])));
       const meta=node('span','prism-meta',lesson.duration+' · '+t('English','ஆங்கிலம்'));
-      copy.append(meta);button.append(play,copy);
+      copy.append(meta);
+      button.append(isFusion?thumbnail(lesson):play,copy);
+      if(isFusion)journeyButtons.set(id,button);
       button.addEventListener('click',()=>open(lesson,button));
       return button;
     }
-    if(config.primary)section.append(lessonButton(config.primary,true));
-    if(config.extra.length)section.append(lessonList());
+    if(isFusion){
+      section.classList.add('prism-journey');
+      section.append(journeyHeader());
+      journeyIds.forEach((id,index)=>section.append(lessonButton(id,index===0)));
+      refreshProgress();
+    }else{
+      if(config.primary)section.append(lessonButton(config.primary,true));
+      if(config.extra.length)section.append(lessonList());
+    }
     section.append(stage);
     if(route==='chapter-2'){
       const target=root.querySelector('.chapter-block h2.section');
