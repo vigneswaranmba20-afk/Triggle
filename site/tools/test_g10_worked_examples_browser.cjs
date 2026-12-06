@@ -160,6 +160,63 @@ async function main() {
       await c.close();
     }
 
+    const reviewedFigures = [
+      ['1-11',2], ['2-37',1], ['3-49',1], ['3-52',1], ['4-1',2], ['4-2',2],
+      ['4-3',2], ['4-9',1], ['4-17',1], ['4-24',1], ['5-29',1], ['6-18',2],
+      ['6-22',1], ['6-24',1], ['6-28',1], ['6-33',1], ['7-18',1], ['8-24',1]
+    ];
+    for (const [ref, panels] of reviewedFigures) {
+      const chapter = ref.split('-')[0];
+      const route = `${base}/index.html?class=10&question=c10-${chapter}-example-${ref}`;
+      for (const [width, lang] of [[320,'en'],[412,'ta']]) {
+        await page.setViewportSize({width,height:844});
+        await page.goto(route + '&lang=' + lang, {waitUntil:'domcontentloaded'});
+        const opener = page.locator('#inlineFigureOpen');
+        await opener.waitFor({state:'visible'});
+        const inline = page.locator('#inlineFigureVisual svg[role="img"]');
+        assert.equal(await inline.count(), panels, `${ref} inline figure count`);
+        if (lang === 'ta') assert.match(await inline.first().getAttribute('aria-label'), /[\u0B80-\u0BFF]/);
+        await noOverflow(page, `Figure ${ref} at ${width}px`);
+        await opener.click();
+        const dialog = page.locator('#figureDialog');
+        await dialog.waitFor({state:'visible'});
+        const expanded = dialog.locator('svg[role="img"]');
+        assert.equal(await expanded.count(), panels, `${ref} expanded figure count`);
+        assert(await expanded.evaluateAll(svgs => svgs.every(svg => !/NaN|Infinity|undefined/.test(svg.outerHTML) &&
+          svg.querySelectorAll('path,polygon,polyline,line,circle,ellipse,rect').length >= 3)),
+          `${ref} needs finite, nonempty geometry`);
+        assert(await expanded.evaluateAll(svgs => svgs.every(svg => [...svg.querySelectorAll('text')].every(text => {
+          const bounds = text.getBBox();
+          const view = svg.viewBox.baseVal;
+          return bounds.x >= view.x && bounds.y >= view.y &&
+            bounds.x+bounds.width <= view.x+view.width && bounds.y+bounds.height <= view.y+view.height;
+        }))), `${ref} labels must stay in the diagram at ${width}px`);
+        if (screenshotDir && ['4-1','6-22'].includes(ref)) {
+          await dialog.screenshot({path:path.join(screenshotDir, `euclid_figure_${ref}_${lang}_${width}.png`)});
+        }
+        await page.locator('#closeDiagram').click();
+        await dialog.waitFor({state:'hidden'});
+        assert(await opener.evaluate(button => button === document.activeElement), 'Figure close returns focus');
+      }
+    }
+
+    for (const [id, logo] of [
+      ['c10-2-example-2-30','67'],
+      ['c10-2-example-2-45','23619.60'],
+      ['c10-2-example-2-53','4000']
+    ]) {
+      await page.goto(`${base}/index.html?class=10&question=${id}&lang=en`, {waitUntil:'domcontentloaded'});
+      const currency = page.locator('#answerText .katex-mathml');
+      await currency.waitFor({state:'attached'});
+      assert((await currency.textContent()).includes(logo), id + ' amount must appear in MathML');
+      assert.equal(await page.locator('#lessonCard .math-fallback').count(), 0, id + ' must render in strict KaTeX');
+    }
+
+    await page.goto(`${base}/index.html?class=10&question=c10-3-example-3-35&lang=ta`, {waitUntil:'domcontentloaded'});
+    assert(await page.locator('#questionText .katex-mathml msup').count(), 'The prompt must show typeset powers');
+    assert(await page.locator('#stepsList .katex-mathml mfrac').count(), 'The switch must retain stacked fractions');
+    assert.equal(await page.locator('#lessonCard .math-fallback').count(),0);
+
     // 4. Verify Grade 9 remains completely untouched (zero Worked Examples cards)
     await page.goto(`${base}/index.html?class=9&chapter=g9-ch1&lang=en`, { waitUntil: 'networkidle' });
     assert.equal(await page.locator('[data-hub-section="examples"]').count(), 0, 'Grade 9 must remain untouched');

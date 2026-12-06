@@ -1026,15 +1026,15 @@
           '\\begin{aligned} f(x) &= \\sqrt{2x^2 - 5x + 3} = \\sqrt{f_2(x)} \\\\ &= f_1\\bigl(f_2(x)\\bigr) = (f_1 \\circ f_2)(x) \\end{aligned}'
         ),
         step(
-          'Understand Deeply — Decomposing a function into inner and outer layers is not unique (for example, f₂(x) = 2x² − 5x and f₁(x) = √(x + 3) also work), and this skill becomes essential in higher classes for the chain rule in calculus.',
-          'ஆழமாகப் புரிந்துகொள்ளுங்கள் — ஒரு சார்பை இரு சார்புகளின் சேர்ப்பாகப் பிரிப்பது ஒரே வழியில் மட்டும் இருக்க வேண்டியதில்லை (உதாரணமாக f₂(x) = 2x² − 5x, f₁(x) = √(x + 3) என்பதும் பொருந்தும்); இத்திறன் மேல் வகுப்பு நுண்கணிதத்தில் மிகவும் பயனுள்ளதாகும்.',
-          'f(x) = (f₁ ∘ f₂)(x) where f₁(x) = √x, f₂(x) = 2x² − 5x + 3',
-          'f = f_1 \\circ f_2, \\quad f_1(x) = \\sqrt{x}, \\quad f_2(x) = 2x^2 - 5x + 3'
+          'Understand Deeply — A real square root needs a nonnegative input. The two factors below have the same sign, or one is zero, when x ≤ 1 or x ≥ 3/2. These are the inputs for the composition.',
+          'ஆழமாகப் புரிந்துகொள்ளுங்கள் — மெய்யெண் வர்க்கமூலத்தின் உள்ளீடு எதிர்மமற்றதாக இருக்க வேண்டும். x ≤ 1 அல்லது x ≥ 3/2 எனில் கீழேயுள்ள இரு காரணிகளும் ஒரே குறியுடையவை அல்லது ஒரு காரணி பூச்சியம். இவையே சேர்ப்புச் சார்பின் உள்ளீடுகள்.',
+          '2x² − 5x + 3 = (x − 1)(2x − 3) ≥ 0 when x ≤ 1 or x ≥ 3/2',
+          '\\begin{aligned}2x^2-5x+3&=(x-1)(2x-3)\\\\ (x-1)(2x-3)&\\ge 0\\quad\\text{if } x\\le 1\\text{ or } x\\ge\\tfrac{3}{2}\\end{aligned}'
         )
       ],
-      answer: 'f(x) = (f₁ ∘ f₂)(x) where f₁(x) = √x and f₂(x) = 2x² − 5x + 3.',
-      answerTa: 'f₁(x) = √x மற்றும் f₂(x) = 2x² − 5x + 3 எனில் f(x) = (f₁ ∘ f₂)(x).',
-      answerLatex: 'f(x) = (f_1 \\circ f_2)(x) \\quad \\text{where } f_1(x) = \\sqrt{x}, \\; f_2(x) = 2x^2 - 5x + 3'
+      answer: 'f = f₁ ∘ f₂, where f₁(t) = √t and f₂(x) = 2x² − 5x + 3. Domain of f: x ≤ 1 or x ≥ 3/2.',
+      answerTa: 'f₁(t) = √t மற்றும் f₂(x) = 2x² − 5x + 3 எனில் f = f₁ ∘ f₂. f-இன் சார்பகம்: x ≤ 1 அல்லது x ≥ 3/2.',
+      answerLatex: '\\begin{aligned}f&=f_1\\circ f_2\\\\ f_1(t)&=\\sqrt{t},\\quad f_2(x)=2x^2-5x+3\\\\ x&\\in(-\\infty,1]\\cup[\\tfrac32,\\infty)\\end{aligned}'
     },
 
     // Example 1.21

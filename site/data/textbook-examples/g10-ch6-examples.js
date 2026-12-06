@@ -365,18 +365,18 @@
         }
       },
       {
-        "en": "Simplify the denominator using 1 − cos²θ = sin²θ and take the square root of numerator and denominator (for acute θ, 1 + cos θ > 0 and sin θ > 0).",
-        "ta": "பகுதியில் 1 − cos²θ = sin²θ எனப் பிரதியிட்டு தொகுதி மற்றும் பகுதியின் வர்க்கமூலம் எடுக்கவும்.",
-        "eq": "LHS = √((1 + cos θ)² / (1 − cos²θ)) = (1 + cos θ) / √(sin²θ) = (1 + cos θ) / sin θ",
+        "en": "Simplify the denominator using 1 − cos²θ = sin²θ. Taking its square root gives |sin θ|. For acute θ, sin θ is positive and the absolute value equals sin θ.",
+        "ta": "பகுதியில் 1 − cos²θ = sin²θ எனப் பிரதியிடுக. அதன் வர்க்கமூலம் |sin θ|. θ குறுங்கோணம் எனில் sin θ மிகை; எனவே தனிமதிப்பு sin θ-க்குச் சமம்.",
+        "eq": "LHS = √((1 + cos θ)² / sin²θ) = (1 + cos θ) / |sin θ|",
         "math": {
-          "latex": "\\begin{aligned}\\text{LHS} &= \\sqrt{\\dfrac{(1 + \\cos\\theta)^2}{1 - \\cos^2\\theta}} \\\\ &= \\dfrac{1 + \\cos\\theta}{\\sqrt{\\sin^2\\theta}} = \\dfrac{1 + \\cos\\theta}{\\sin\\theta}\\end{aligned}",
+          "latex": "\\begin{aligned}\\text{LHS} &= \\sqrt{\\dfrac{(1+\\cos\\theta)^2}{\\sin^2\\theta}}\\\\ &=\\dfrac{1+\\cos\\theta}{|\\sin\\theta|}\\end{aligned}",
           "display": true,
-          "fallback": "LHS = √((1 + cos θ)² / (1 − cos²θ)) = (1 + cos θ) / √(sin²θ) = (1 + cos θ) / sin θ"
+          "fallback": "LHS = √((1 + cos θ)² / sin²θ) = (1 + cos θ) / |sin θ|"
         }
       },
       {
-        "en": "Split the fraction into two terms to get cosec θ + cot θ.",
-        "ta": "பின்னத்தை இரு உறுப்புகளாகப் பிரித்தால் cosec θ + cot θ கிடைக்கும்.",
+        "en": "For the acute-angle case, write |sin θ| = sin θ and split the fraction into two terms.",
+        "ta": "குறுங்கோணத்திற்கு |sin θ| = sin θ என எழுதி பின்னத்தை இரு உறுப்புகளாகப் பிரிக்கவும்.",
         "eq": "LHS = 1/sin θ + cos θ/sin θ = cosec θ + cot θ = RHS",
         "math": {
           "latex": "\\text{LHS} = \\dfrac{1}{\\sin\\theta} + \\dfrac{\\cos\\theta}{\\sin\\theta} = \\operatorname{cosec}\\theta + \\cot\\theta = \\text{RHS}",
@@ -385,22 +385,22 @@
         }
       },
       {
-        "en": "Understand Deeply — Multiplying by the conjugate of the denominator under a radical simultaneously makes the numerator a square (1 + cos θ)² and converts the denominator to sin²θ, clearing the square root cleanly.",
-        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — வர்க்கமூலத்திற்குள் பகுதியின் இணைக் கோவையால் பெருக்குவதால் தொகுதி (1 + cos θ)² எனவும் பகுதி sin²θ எனவும் முழு வர்க்கங்களாகி வர்க்கமூலம் எளிதாக நீங்குகிறது.",
-        "eq": "√((1 + cos θ)/(1 − cos θ)) = (1 + cos θ)/sin θ = cosec θ + cot θ",
+        "en": "Understand Deeply — The principal square root is nonnegative. For an angle with sin θ < 0, the absolute value must stay. The general right-hand side is |cosec θ + cot θ| whenever sin θ ≠ 0.",
+        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — முதன்மை வர்க்கமூலம் எதிர்மமற்றது. sin θ < 0 எனில் தனிமதிப்பை வைத்திருக்க வேண்டும். sin θ ≠ 0 எனில் பொதுவான வலப்பக்கம் |cosec θ + cot θ| ஆகும்.",
+        "eq": "√((1 + cos θ)/(1 − cos θ)) = |cosec θ + cot θ| for sin θ ≠ 0",
         "math": {
-          "latex": "\\sqrt{\\dfrac{1 + \\cos\\theta}{1 - \\cos\\theta}} = \\dfrac{1 + \\cos\\theta}{\\sin\\theta} = \\operatorname{cosec}\\theta + \\cot\\theta",
+          "latex": "\\sqrt{\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}}=|\\operatorname{cosec}\\theta+\\cot\\theta|,\\quad\\sin\\theta\\ne 0",
           "display": true,
-          "fallback": "√((1 + cos θ)/(1 − cos θ)) = (1 + cos θ)/sin θ = cosec θ + cot θ"
+          "fallback": "√((1 + cos θ)/(1 − cos θ)) = |cosec θ + cot θ| for sin θ ≠ 0"
         }
       }
     ],
-    "answer": "Proved: √((1 + cos θ) / (1 − cos θ)) = cosec θ + cot θ",
-    "answerTa": "நிரூபிக்கப்பட்டது: √((1 + cos θ) / (1 − cos θ)) = cosec θ + cot θ",
+    "answer": "For acute θ, √((1 + cos θ) / (1 − cos θ)) = cosec θ + cot θ.",
+    "answerTa": "θ குறுங்கோணம் எனில் √((1 + cos θ) / (1 − cos θ)) = cosec θ + cot θ.",
     "answerMath": {
-      "latex": "\\sqrt{\\dfrac{1 + \\cos\\theta}{1 - \\cos\\theta}} = \\operatorname{cosec}\\theta + \\cot\\theta",
+      "latex": "\\begin{aligned}\\sqrt{\\dfrac{1+\\cos\\theta}{1-\\cos\\theta}}&=\\operatorname{cosec}\\theta+\\cot\\theta\\\\ &\\quad (0^\\circ<\\theta<90^\\circ)\\end{aligned}",
       "display": true,
-      "fallback": "Proved: √((1 + cos θ) / (1 − cos θ)) = cosec θ + cot θ"
+      "fallback": "For acute θ, √((1 + cos θ) / (1 − cos θ)) = cosec θ + cot θ."
     },
     "difficulty": {
       "level": "easy",

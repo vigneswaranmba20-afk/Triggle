@@ -385,22 +385,22 @@
         }
       },
       {
-        "en": "Understand Deeply — Arriving at the always-true identity 0 = 0 (with no contradiction) means the third equation is a linear combination of the first two: geometrically, the three planes intersect along a common straight line, giving infinitely many solutions.",
-        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — முரண்பாடு இன்றி 0 = 0 என்ற முற்றொருமை கிடைப்பது, மூன்றாவது சமன்பாடு முதல் இரு சமன்பாடுகளின் நேரிய சேர்க்கை என்பதைக் காட்டுகிறது; மூன்று தளங்களும் ஒரு பொது நேர்க்கோட்டில் சந்திப்பதால் எண்ணற்ற தீர்வுகள் உண்டு.",
-        "eq": "0 = 0 => system is consistent and dependent (infinitely many solutions)",
+        "en": "Understand Deeply — Choose any real number t for x. Equation (4) gives y = 3 − 2t. Substitute x and y into equation (2) to get z = 1 − 3t. The third equation is satisfied because it gives the same condition (5).",
+        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — x-க்கு t என்ற ஏதேனும் மெய்யெண்ணைத் தேர்ந்தெடுக்கவும். (4)-இல் y = 3 − 2t. x மற்றும் y-ஐ (2)-இல் பிரதியிட்டால் z = 1 − 3t. மூன்றாம் சமன்பாடும் அதே நிபந்தனையான (5)-ஐத் தருவதால் அது நிறைவடைகிறது.",
+        "eq": "x = t, y = 3 − 2t, z = −2 − t + (3 − 2t) = 1 − 3t",
         "math": {
-          "latex": "0 = 0 \\implies \\text{Infinitely many solutions}",
+          "latex": "\\begin{aligned} x&=t,\\quad y=3-2t\\\\ z&=-2-t+(3-2t)=1-3t\\end{aligned}",
           "display": true,
-          "fallback": "0 = 0 => system is consistent and dependent (infinitely many solutions)"
+          "fallback": "x = t, y = 3 − 2t, z = −2 − t + (3 − 2t) = 1 − 3t"
         }
       }
     ],
-    "answer": "The system has an infinite number of solutions",
-    "answerTa": "கொடுக்கப்பட்ட சமன்பாட்டுத் தொகுப்பிற்கு எண்ணற்ற தீர்வுகள் உண்டு",
+    "answer": "(x, y, z) = (t, 3 − 2t, 1 − 3t) for any real t.",
+    "answerTa": "எந்த மெய்யெண் t-க்கும் (x, y, z) = (t, 3 − 2t, 1 − 3t).",
     "answerMath": {
-      "latex": "\\text{Infinitely many solutions}",
+      "latex": "(x,y,z)=(t,3-2t,1-3t),\\quad t\\in\\mathbb{R}",
       "display": true,
-      "fallback": "The system has an infinite number of solutions"
+      "fallback": "(x, y, z) = (t, 3 − 2t, 1 − 3t) for any real t."
     },
     "difficulty": {
       "level": "medium",
@@ -2745,61 +2745,84 @@
     },
     "steps": [
       {
-        "en": "Quick Solution Plan: Identify literal coefficients a = pq, b = -(p + q)^2, c = (p + q)^2, substitute into the quadratic formula, and factor (p + q)^2 out of the discriminant to reveal a perfect square.",
-        "ta": "விரைவுத் தீர்வு: a = pq, b = -(p + q)^2, c = (p + q)^2 என எடுத்து இருபடிச் சூத்திரத்தில் பிரதியிட்டு, தன்மைக்காட்டியிலிருந்து (p + q)^2-ஐப் பொதுவாக எடுத்து முழு வர்க்க வடிவாக்கித் தீர்க்கவும்.",
-        "eq": "a = pq, b = -(p + q)^2, c = (p + q)^2; x = (-b ± √(b^2 - 4ac)) / (2a)",
+        "en": "Quick Solution Plan: Apply the quadratic formula when pq is nonzero. If pq is zero, simplify the original equation before dividing.",
+        "ta": "விரைவுத் தீர்வு: pq பூச்சியமல்ல எனில் இருபடிச் சூத்திரத்தைப் பயன்படுத்தவும். pq பூச்சியம் எனில், வகுப்பதற்கு முன் கொடுக்கப்பட்ட சமன்பாட்டைச் சுருக்கவும்.",
+        "eq": "a = pq, b = -(p + q)^2, c = (p + q)^2",
         "math": {
-          "latex": "a = pq,\\quad b = -(p + q)^2,\\quad c = (p + q)^2",
+          "latex": "a=pq,\\qquad b=-(p+q)^2,\\qquad c=(p+q)^2",
           "display": true,
-          "fallback": "a = pq, b = -(p + q)^2, c = (p + q)^2; x = (-b ± √(b^2 - 4ac)) / (2a)"
+          "fallback": "a = pq, b = -(p + q)^2, c = (p + q)^2"
         }
       },
       {
-        "en": "Substitute a, b, c into the quadratic formula and simplify the discriminant using (p + q)^2 - 4pq = (p - q)^2.",
-        "ta": "a, b, c மதிப்புகளைச் சூத்திரத்தில் பிரதியிட்டு (p + q)^2 - 4pq = (p - q)^2 முற்றொருமையைப் பயன்படுத்தித் தன்மைக்காட்டியைச் சுருக்கவும்.",
-        "eq": "b^2 - 4ac = (p+q)^4 - 4pq(p+q)^2 = (p+q)^2[(p+q)^2 - 4pq] = (p+q)^2(p-q)^2",
+        "en": "When pq is nonzero, expand the discriminant and use the identity for the square of the difference.",
+        "ta": "pq பூச்சியமல்ல எனில், தன்மைக்காட்டியை விரித்து இரு எண்களின் வித்தியாசத்தின் வர்க்க முற்றொருமையைப் பயன்படுத்தவும்.",
+        "eq": "Δ = (p + q)^4 - 4pq(p + q)^2 = (p + q)^2[(p + q)^2 - 4pq] = (p + q)^2(p - q)^2",
         "math": {
-          "latex": "\\begin{aligned} x &= \\dfrac{-\\bigl[-(p+q)^2\\bigr] \\pm \\sqrt{\\bigl[-(p+q)^2\\bigr]^2 - 4(pq)(p+q)^2}}{2pq} \\\\ &= \\dfrac{(p+q)^2 \\pm \\sqrt{(p+q)^2\\bigl[(p+q)^2 - 4pq\\bigr]}}{2pq} \\\\ &= \\dfrac{(p+q)^2 \\pm \\sqrt{(p+q)^2(p-q)^2}}{2pq} \\\\ &= \\dfrac{(p+q)^2 \\pm (p+q)(p-q)}{2pq} \\end{aligned}",
+          "latex": "\\begin{aligned}\\Delta&=(p+q)^4-4pq(p+q)^2\\\\&=(p+q)^2\\bigl((p+q)^2-4pq\\bigr)\\\\&=(p+q)^2(p-q)^2\\end{aligned}",
           "display": true,
-          "fallback": "b^2 - 4ac = (p+q)^4 - 4pq(p+q)^2 = (p+q)^2[(p+q)^2 - 4pq] = (p+q)^2(p-q)^2"
+          "fallback": "Δ = (p + q)^4 - 4pq(p + q)^2 = (p + q)^2[(p + q)^2 - 4pq] = (p + q)^2(p - q)^2"
         }
       },
       {
-        "en": "Factor out (p + q) in the numerator and evaluate both the + and - cases.",
-        "ta": "தொகுதியில் (p + q)-ஐப் பொதுவாக எடுத்து + மற்றும் - ஆகிய இரு நிலைகளையும் சுருக்கவும்.",
-        "eq": "x = (p+q)[(p+q) ± (p-q)] / (2pq) => (p+q)(2p)/(2pq) = (p+q)/q or (p+q)(2q)/(2pq) = (p+q)/p",
+        "en": "The square root is the absolute value of the product. Taking both signs gives the same pair of numerators whether the product is positive or negative. Simplifying gives the two roots.",
+        "ta": "வர்க்க மூலமானது பெருக்கற்பலனின் தனி மதிப்பு. பெருக்கற்பலன் மிகையாகவோ குறையாகவோ இருந்தாலும், இரு குறிகளையும் எடுத்தால் அதே இரண்டு தொகுதிகள் கிடைக்கும். அவற்றைச் சுருக்கி இரு மூலங்களையும் பெறலாம்.",
+        "eq": "√Δ = |(p + q)(p - q)|; x = ((p + q)^2 ± |(p + q)(p - q)|)/(2pq); roots: (p + q)/q, (p + q)/p",
         "math": {
-          "latex": "\\begin{aligned} x &= \\dfrac{(p+q)\\bigl[(p+q) \\pm (p-q)\\bigr]}{2pq} \\\\ x &= \\dfrac{(p+q)(2p)}{2pq} = \\dfrac{p+q}{q} \\qquad \\text{or} \\qquad x = \\dfrac{(p+q)(2q)}{2pq} = \\dfrac{p+q}{p} \\end{aligned}",
+          "latex": "\\begin{aligned}\\sqrt{\\Delta}&=|(p+q)(p-q)|\\\\x&=\\dfrac{(p+q)^2\\pm|(p+q)(p-q)|}{2pq}\\\\x&=\\dfrac{p+q}{q},\\quad \\dfrac{p+q}{p}\\end{aligned}",
           "display": true,
-          "fallback": "x = (p+q)[(p+q) ± (p-q)] / (2pq) => (p+q)(2p)/(2pq) = (p+q)/q or (p+q)(2q)/(2pq) = (p+q)/p"
+          "fallback": "√Δ = |(p + q)(p - q)|; x = ((p + q)^2 ± |(p + q)(p - q)|)/(2pq); roots: (p + q)/q, (p + q)/p"
         }
       },
       {
-        "en": "Understand Deeply — Recognizing the key identity (p + q)^2 - 4pq = (p - q)^2 turns a seemingly intimidating quartic discriminant into a clean perfect square. You can also verify by Vieta: (p+q)/q · (p+q)/p = (p+q)^2/(pq) = c/a.",
-        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — (p + q)^2 - 4pq = (p - q)^2 என்ற முற்றொருமையை அடையாளம் காண்பதால் சிக்கலான தன்மைக்காட்டி எளிய முழு வர்க்கமாகிறது. சரிபார்ப்பு: ((p+q)/q)((p+q)/p) = (p+q)^2/(pq) = c/a.",
-        "eq": "Product check: ((p+q)/q) * ((p+q)/p) = (p+q)^2 / (pq) = c/a",
+        "en": "Understand Deeply — When pq is zero, the equation becomes (p + q)²(1 − x) = 0. If precisely one parameter is zero, x = 1. If both are zero, every real x satisfies the equation.",
+        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — pq பூச்சியம் எனில் சமன்பாடு (p + q)²(1 − x) = 0 ஆகும். p, q இவற்றுள் ஒன்று மட்டும் பூச்சியம் எனில் x = 1. இரண்டுமே பூச்சியம் எனில் அனைத்து மெய்யெண்களும் இச்சமன்பாட்டை நிறைவு செய்யும்.",
+        "eq": "pq = 0 ⇒ (p + q)^2(1 - x) = 0; x = 1 if p + q ≠ 0; x ∈ ℝ if p = q = 0",
         "math": {
-          "latex": "\\left(\\dfrac{p+q}{q}\\right)\\left(\\dfrac{p+q}{p}\\right) = \\dfrac{(p+q)^2}{pq} = \\dfrac{c}{a}\\;\\checkmark",
+          "latex": "\\begin{aligned}pq=0 &\\implies (p+q)^2(1-x)=0\\\\p+q\\ne0 &\\implies x=1\\\\p=q=0 &\\implies x\\in\\mathbb R\\end{aligned}",
           "display": true,
-          "fallback": "Product check: ((p+q)/q) * ((p+q)/p) = (p+q)^2 / (pq) = c/a"
+          "fallback": "pq = 0 ⇒ (p + q)^2(1 - x) = 0; x = 1 if p + q ≠ 0; x ∈ ℝ if p = q = 0"
         }
       }
     ],
-    "answer": "x = (p + q)/q, (p + q)/p",
-    "answerTa": "x = (p + q)/q, (p + q)/p",
+    "answer": "If pq ≠ 0: x = (p + q)/q or (p + q)/p. If pq = 0 and p + q ≠ 0: x = 1. If p = q = 0: all real x.",
+    "answerTa": "pq ≠ 0 எனில் x = (p + q)/q அல்லது (p + q)/p. pq = 0, p + q ≠ 0 எனில் x = 1. p = q = 0 எனில் x அனைத்து மெய்யெண்களையும் குறிக்கும்.",
     "answerMath": {
-      "latex": "x = \\dfrac{p + q}{q},\\; \\dfrac{p + q}{p}",
+      "latex": "\\begin{cases}x=\\dfrac{p+q}{q},\\ \\dfrac{p+q}{p} & pq\\ne0\\\\x=1 & pq=0,\\ p+q\\ne0\\\\x\\in\\mathbb R & p=q=0\\end{cases}",
       "display": true,
-      "fallback": "x = (p + q)/q, (p + q)/p"
+      "fallback": "If pq ≠ 0: x = (p + q)/q or (p + q)/p. If pq = 0 and p + q ≠ 0: x = 1. If p = q = 0: all real x.",
+      "ta": {
+        "latex": "\\begin{cases}x=\\dfrac{p+q}{q},\\ \\dfrac{p+q}{p} & pq\\ne0\\\\x=1 & pq=0,\\ p+q\\ne0\\\\x\\in\\mathbb R & p=q=0\\end{cases}",
+        "display": true,
+        "fallback": "pq ≠ 0 எனில் x = (p + q)/q அல்லது (p + q)/p. pq = 0, p + q ≠ 0 எனில் x = 1. p = q = 0 எனில் x அனைத்து மெய்யெண்களையும் குறிக்கும்."
+      }
     },
     "difficulty": {
       "level": "difficult",
       "basis": "Symbolic quadratic formula requiring discriminant factoring with the identity (p+q)^2 - 4pq = (p-q)^2."
     },
     "source": "https://drive.google.com/file/d/13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of/view",
-    "reference": "TN SCERT Standard Ten Mathematics, revised 2025, English printed p. 113 / PDF p. 119, Tamil printed p. 115 / PDF p. 121. Note: In the Tamil 2025 PDF (printed p. 115 / PDF p. 121), the example number 3.35 is omitted from extractable text after 'எடுத்துக்காட்டு' (rendered as outlines); numbering 3.35 is preserved.",
+    "reference": "TN SCERT Standard Ten Mathematics, revised 2025, English printed p. 113 / PDF p. 119, Tamil printed p. 115 / PDF p. 121.",
     "edition": "2025",
-    "translationReview": "pending"
+    "translationReview": "pending",
+    "questionMath": {
+      "en": [
+        "Solve",
+        {
+          "latex": "pqx^2-(p+q)^2x+(p+q)^2=0",
+          "display": true,
+          "fallback": "pqx^2 - (p + q)^2 x + (p + q)^2 = 0"
+        }
+      ],
+      "ta": [
+        "தீர்க்க:",
+        {
+          "latex": "pqx^2-(p+q)^2x+(p+q)^2=0",
+          "display": true,
+          "fallback": "pqx^2 - (p + q)^2 x + (p + q)^2 = 0"
+        }
+      ]
+    }
   },
   {
     "id": "c10-3-example-3-36",

@@ -375,8 +375,8 @@
           }
         },
         {
-          "en": "Analyze the sign of Δ = −4(ps − qr)²: since (ps − qr)² ≥ 0 for real numbers, Δ < 0 whenever ps ≠ qr (no real roots), and Δ = 0 when ps = qr (real and equal roots).",
-          "ta": "மெய் எண்களுக்கு (ps − qr)² ≥ 0 என்பதால், ps ≠ qr எனில் Δ < 0 (மெய் மூலங்கள் இல்லை) என்றும், ps = qr எனில் Δ = 0 (மெய் மற்றும் சம மூலங்கள்) என்றும் நிரூபிக்கப்படுகிறது.",
+          "en": "When p² + q² > 0 this is a quadratic. If ps ≠ qr, then Δ < 0 and there are no real roots. If ps = qr, then Δ = 0 and the two roots coincide.",
+          "ta": "p² + q² > 0 எனில் இது இருபடிச் சமன்பாடு. ps ≠ qr எனில் Δ < 0; மெய் மூலங்கள் இல்லை. ps = qr எனில் Δ = 0; இரண்டு மூலங்களும் சமம்.",
           "eq": "If ps != qr, (ps - qr)^2 > 0 => Delta < 0 (no real roots); if ps = qr, Delta = 0 (real and equal roots)",
           "math": {
             "latex": "\\begin{aligned} ps \\neq qr &\\implies (ps - qr)^2 > 0 \\implies \\Delta = -4(ps - qr)^2 < 0 \\; (\\text{no real roots}) \\\\ ps = qr &\\implies \\Delta = -4(0)^2 = 0 \\; (\\text{real and equal roots}) \\end{aligned}",
@@ -385,8 +385,8 @@
           }
         },
         {
-          "en": "Understand Deeply — Notice that the left-hand side can be rewritten as the sum of two squares: (px + r)² + (qx + s)² = 0. Two squares sum to zero only when both px + r = 0 and qx + s = 0 simultaneously, which forces −r/p = −s/q, i.e. ps = qr!",
-          "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — கொடுக்கப்பட்ட சமன்பாட்டின் இடது பக்கத்தை (px + r)² + (qx + s)² = 0 என இரு வர்க்கங்களின் கூடுதலாக எழுதலாம். இரு வர்க்கங்களின் கூடுதல் 0 ஆக வேண்டுமானால் px + r = 0 மற்றும் qx + s = 0 ஒரே சமயத்தில் பூச்சியமாக வேண்டும்; அதாவது ps = qr ஆக இருக்க வேண்டும்.",
+          "en": "Understand Deeply — The left side is a sum of squares. It vanishes only if px + r and qx + s both vanish. Multiply the first equation by q and the second by p to get qr = ps without dividing by either coefficient. If p = q = 0, the equation is r² + s² = 0, so every real x works when r = s = 0 and otherwise none works.",
+          "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — இடப்பக்கம் இரு வர்க்கங்களின் கூடுதல். px + r, qx + s இரண்டும் பூச்சியமானால் மட்டுமே அது பூச்சியம். முதல் சமன்பாட்டை q-ஆலும் இரண்டாவதை p-ஆலும் பெருக்கினால் வகுத்தலின்றி qr = ps கிடைக்கும். p = q = 0 எனில் சமன்பாடு r² + s² = 0. r = s = 0 எனில் எல்லா மெய்யெண்களும் தீர்வுகள்; இல்லையெனில் தீர்வு இல்லை.",
           "eq": "x^2(p^2 + q^2) + 2x(pr + qs) + (r^2 + s^2) = (px + r)^2 + (qx + s)^2 = 0",
           "math": {
             "latex": "x^2(p^2 + q^2) + 2x(pr + qs) + (r^2 + s^2) = (px + r)^2 + (qx + s)^2 = 0",
@@ -395,12 +395,12 @@
           }
         }
       ],
-      "answer": "Proved: Δ = -4(ps - qr)^2 < 0 (no real roots when ps != qr), and Δ = 0 (real and equal roots when ps = qr)",
-      "answerTa": "நிரூபிக்கப்பட்டது: Δ = -4(ps - qr)^2 < 0 (ps ≠ qr எனில் மெய் மூலங்கள் இல்லை), மற்றும் ps = qr எனில் Δ = 0 (மெய் மற்றும் சம மூலங்கள்)",
+      "answer": "For p² + q² > 0, the roots are real and equal if ps = qr. Otherwise there are no real roots.",
+      "answerTa": "p² + q² > 0 எனில், ps = qr ஆகும்போது மெய் மற்றும் சம மூலங்கள் உள்ளன. மற்றபடி மெய் மூலங்கள் இல்லை.",
       "answerMath": {
-        "latex": "\\Delta = -4(ps - qr)^2 \\implies \\begin{cases} \\Delta < 0 & (ps \\neq qr:\\text{ no real roots}) \\\\ \\Delta = 0 & (ps = qr:\\text{ real and equal roots}) \\end{cases}",
+        "latex": "\\begin{aligned}p^2+q^2&>0,\\quad\\Delta=-4(ps-qr)^2\\\\ ps\\ne qr&\\implies\\Delta<0\\\\ ps=qr&\\implies\\Delta=0\\end{aligned}",
         "display": true,
-        "fallback": "Proved: Δ = -4(ps - qr)^2 < 0 (no real roots when ps != qr), and Δ = 0 (real and equal roots when ps = qr)"
+        "fallback": "For p² + q² > 0, the roots are real and equal if ps = qr. Otherwise there are no real roots."
       },
       "difficulty": {
         "level": "difficult",
@@ -545,8 +545,8 @@
           }
         },
         {
-          "en": "Understand Deeply — Here x² + 7x + 10 = (x + 2)(x + 5) = 0 actually has integer roots α = −2 and β = −5, which lets us independently verify every single identity—even though Vieta's method works just as cleanly when roots are irrational.",
-          "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — இச்சமன்பாட்டின் மூலங்கள் α = −2, β = −5 என எளிதாகத் தெரிவதால் ஒவ்வொரு விடையையும் நேரடியாகச் சரிபார்க்கலாம்; ஆனால் மூலங்கள் விகிதமுறா எண்களாக இருந்தாலும் வியெட்டா முறை இதேபோல் துல்லியமாகப் பயன்படும்.",
+          "en": "Understand Deeply — Factoring gives roots −2 and −5. The textbook takes α = −2 and β = −5. If the labels are reversed, the two differences in (i) and (iii) change sign. The other four expressions have the same value in either order.",
+          "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — காரணிப்படுத்தினால் −2, −5 ஆகிய மூலங்கள் கிடைக்கும். பாடநூல் α = −2, β = −5 என எடுக்கிறது. பெயர்களை மாற்றினால் (i), (iii) ஆகிய இரு வேறுபாடுகளின் குறி மாறும். மற்ற நான்கு கோவைகளின் மதிப்புகள் மாறாது.",
           "eq": "alpha = -2, beta = -5 => alpha - beta = 3, (-2)^2 + (-5)^2 = 29, (-2)^3 - (-5)^3 = -8 + 125 = 117",
           "math": {
             "latex": "\\alpha = -2, \\; \\beta = -5 \\implies \\alpha - \\beta = 3, \\; (-2)^2 + (-5)^2 = 29, \\; (-2)^3 - (-5)^3 = 117\\;\\checkmark",
@@ -555,12 +555,12 @@
           }
         }
       ],
-      "answer": "(i) 3, (ii) 29, (iii) 117, (iv) 641, (v) 29/10, (vi) -133/10",
-      "answerTa": "(i) 3, (ii) 29, (iii) 117, (iv) 641, (v) 29/10, (vi) -133/10",
+      "answer": "(i) ±3, (ii) 29, (iii) ±117 with the sign in (i), (iv) 641, (v) 29/10, (vi) −133/10.",
+      "answerTa": "(i) ±3, (ii) 29, (iii) (i)-இல் உள்ள அதே குறியுடன் ±117, (iv) 641, (v) 29/10, (vi) −133/10.",
       "answerMath": {
-        "latex": "\\text{(i) } 3, \\quad \\text{(ii) } 29, \\quad \\text{(iii) } 117, \\quad \\text{(iv) } 641, \\quad \\text{(v) } \\dfrac{29}{10}, \\quad \\text{(vi) } -\\dfrac{133}{10}",
+        "latex": "\\begin{aligned}&\\text{(i) }\\pm3,\\quad\\text{(ii) }29,\\quad\\text{(iii) }\\pm117\\\\ &\\text{(iv) }641,\\quad\\text{(v) }\\tfrac{29}{10},\\quad\\text{(vi) }-\\tfrac{133}{10}\\end{aligned}",
         "display": true,
-        "fallback": "(i) 3, (ii) 29, (iii) 117, (iv) 641, (v) 29/10, (vi) -133/10"
+        "fallback": "(i) ±3, (ii) 29, (iii) ±117 with the sign in (i), (iv) 641, (v) 29/10, (vi) −133/10."
       },
       "difficulty": {
         "level": "medium",

@@ -681,12 +681,14 @@
  };
  function isQuestionFigure(item){
   if(resolveFigureSpec(item))return !item.figureInSolution;
+  if(isG10WorkedExample(item))return !!window.TriggleG10WorkedExampleFigures?.supports(item);
   // The Figure button already opens a full Venn: no duplicate mini preview.
   if(window.TriggleSetVenn?.supports(item))return false;
   return !!(item.diagram && typeof item.diagram==='object' && /\b(diagram|figure|labelled|labeled)\b/i.test(item.q?.en||''));
  }
  function hasUsefulFigure(item){
   if(resolveFigureSpec(item))return true;
+  if(isG10WorkedExample(item))return !!window.TriggleG10WorkedExampleFigures?.supports(item);
   if(window.TriggleSetVenn?.supports(item))return true;
   const d=item.diagram;if(!d)return false;
   if(isQuestionFigure(item))return true;
@@ -702,7 +704,10 @@
   return '<img src="'+esc(encodeURI(spec?.src||''))+'" alt="'+esc(alt)+'" style="display:block;max-width:100%;max-height:'+maxHeight+'vh;width:auto;height:auto;margin:auto;object-fit:contain">';
  }
  function mountFigure(container,markup,item){
-  if(window.TriggleCoordinateFigures?.mount(container,item.id,figureOverride(item)?.description||tr(item.figureAlt),lang))return;
+  if(window.TriggleCoordinateFigures?.mount(container,item.id,figureOverride(item)?.description||tr(item.figureAlt),lang)){
+   if(markup&&isG10WorkedExample(item))container.insertAdjacentHTML('afterbegin',markup);
+   return;
+  }
   if(item.id==='c10-4-ex4-3-q4'&&window.TriggleG10DiagramGuard){
    window.TriggleG10DiagramGuard.rectangle(container,figureOverride(item)?.description||tr(item.figureAlt));
   }else{
@@ -716,9 +721,10 @@
    renderedFigureLanguage=lang;
    const figure=$('inlineFigure');const yes=isQuestionFigure(current);
    figure.hidden=!yes; if(!yes)return;
-   const generated=window.TriggleSetVenn?.render(current,lang)||window.TriggleSightlineExercises?.render({item:current,lang});
+   const generated=window.TriggleG10WorkedExampleFigures?.render({item:current,lang})||
+    window.TriggleSetVenn?.render(current,lang)||window.TriggleSightlineExercises?.render({item:current,lang});
    const figSpec=resolveFigureSpec(current);
-   const svg=figSpec?textbookFigureImage(current,66):(generated?.html||window.TriggleDraw.drawClassic({demo:current.diagram,ref:questionLabel(current),title:tr(current.title)}));
+   const svg=figSpec?textbookFigureImage(current,66):(generated?.html??window.TriggleDraw.drawClassic({demo:current.diagram,ref:questionLabel(current),title:tr(current.title)}));
    mountFigure($('inlineFigureVisual'),svg,current);
    localizeInlineSvg($('inlineFigureVisual'),current);
    const d=current.diagram;
@@ -975,7 +981,8 @@
   const context={item:current,lang,renderText:tr};
   const figSpec=resolveFigureSpec(current);
   let graphic=figSpec?{html:textbookFigureImage(current,78),caption:figureCaption(current,figSpec)||ui('textbookFigure')}:
-   (window.TriggleSetVenn?.render(current,lang)||window.TriggleSightlineExercises?.render(context)||window.TriggleConcept?.render(context));
+   (window.TriggleG10WorkedExampleFigures?.render(context)||window.TriggleSetVenn?.render(current,lang)||
+    window.TriggleSightlineExercises?.render(context)||window.TriggleConcept?.render(context));
   if(!graphic){let svg='';if(current.diagram&&typeof current.diagram==='object')svg=window.TriggleDraw.drawClassic({demo:current.diagram,ref:questionLabel(current),title:tr(current.title)});else svg=window.TriggleDraw.drawSimple(current.diagram||'identity');graphic={html:svg,caption:lang==='ta'?'படம் விளக்கத்திற்காக மட்டுமே; அளவுப்படி இல்லாமல் இருக்கலாம்.':'Original conceptual illustration; not necessarily drawn to scale.'}}
   mountFigure($('diagramContent'),graphic.html,current);
   if(current.geometryConstruction) {

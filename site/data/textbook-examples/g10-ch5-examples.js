@@ -195,52 +195,52 @@
     },
     "steps": [
       {
-        "en": "Quick Solution Plan: Substitute the vertices taken in counter-clockwise order into the triangle area formula, equate to 22, and solve the linear equation for k.",
-        "ta": "விரைவுத் தீர்வு: வரிசையாகக் கொடுக்கப்பட்ட முனைப் புள்ளிகளை முக்கோணப் பரப்பு சூத்திரத்தில் பிரதியிட்டு 22-க்குச் சமப்படுத்தி k-இன் மதிப்பைக் காண்க.",
-        "eq": "(1/2)[(x1*y2 + x2*y3 + x3*y1) - (x2*y1 + x3*y2 + x1*y3)] = 22",
+        "en": "Quick Solution Plan: Substitute the vertices into the triangle area formula. Use the absolute value because the area is positive for either orientation.",
+        "ta": "விரைவுத் தீர்வு: முனைப் புள்ளிகளை முக்கோணப் பரப்புச் சூத்திரத்தில் பிரதியிடுக. இரு திசைகளிலும் பரப்பு மிகையாக இருப்பதால் தனிமதிப்பைப் பயன்படுத்துக.",
+        "eq": "(1/2)|(x1 y2 + x2 y3 + x3 y1) − (x2 y1 + x3 y2 + x1 y3)| = 22",
         "math": {
-          "latex": "\\dfrac{1}{2}\\Big[(x_1 y_2 + x_2 y_3 + x_3 y_1) - (x_2 y_1 + x_3 y_2 + x_1 y_3)\\Big] = 22",
+          "latex": "\\dfrac12\\big|(x_1y_2+x_2y_3+x_3y_1)-(x_2y_1+x_3y_2+x_1y_3)\\big|=22",
           "display": true,
-          "fallback": "(1/2)[(x1*y2 + x2*y3 + x3*y1) - (x2*y1 + x3*y2 + x1*y3)] = 22"
+          "fallback": "(1/2)|(x1 y2 + x2 y3 + x3 y1) − (x2 y1 + x3 y2 + x1 y3)| = 22"
         }
       },
       {
         "en": "Plug in A(-1, 2), B(k, -2), and C(7, 4) and expand both sums carefully.",
         "ta": "A(-1, 2), B(k, -2), C(7, 4) ஆகியவற்றைப் பிரதியிட்டு இரு கோவைகளையும் விரிவுபடுத்துக.",
-        "eq": "(1/2)[(2 + 4k + 14) - (2k - 14 - 4)] = 22",
+        "eq": "(1/2)|(2 + 4k + 14) − (2k − 14 − 4)| = 22",
         "math": {
-          "latex": "\\begin{aligned} \\dfrac{1}{2}\\Big[\\big((-1)(-2) + (k)(4) + (7)(2)\\big) - \\big((k)(2) + (7)(-2) + (-1)(4)\\big)\\Big] &= 22 \\\\ \\dfrac{1}{2}\\big[(2 + 4k + 14) - (2k - 14 - 4)\\big] &= 22 \\end{aligned}",
+          "latex": "\\dfrac12\\big|(2+4k+14)-(2k-14-4)\\big|=22",
           "display": true,
-          "fallback": "(1/2)[(2 + 4k + 14) - (2k - 14 - 4)] = 22"
+          "fallback": "(1/2)|(2 + 4k + 14) − (2k − 14 − 4)| = 22"
         }
       },
       {
-        "en": "Simplify inside the brackets, multiply both sides by 2, and solve for k.",
-        "ta": "அடைப்புக்குறிக்குள் உள்ள உறுப்புகளைச் சுருக்கி, இருபுறமும் 2-ஆல் பெருக்கி k-க்குத் தீர்வு காண்க.",
-        "eq": "(1/2)(2k + 34) = 22 => 2k + 34 = 44 => 2k = 10 => k = 5",
+        "en": "Simplifying and multiplying by 2 gives an absolute value of 44. Solve for both possible signs.",
+        "ta": "சுருக்கி 2-ஆல் பெருக்கினால் தனிமதிப்பு 44. சாத்தியமான இரு குறிகளுக்கும் தீர்வு காண்க.",
+        "eq": "|2k + 34| = 44 ⇒ 2k + 34 = 44 or −44 ⇒ k = 5 or −39",
         "math": {
-          "latex": "\\begin{aligned} \\dfrac{1}{2}\\big[(4k + 16) - (2k - 18)\\big] &= 22 \\\\ 2k + 34 &= 44 \\\\ 2k &= 10 \\implies k = 5 \\end{aligned}",
+          "latex": "\\begin{aligned}|2k+34|&=44\\\\ 2k+34&=44\\quad\\text{or}\\quad2k+34=-44\\\\ k&=5\\quad\\text{or}\\quad k=-39\\end{aligned}",
           "display": true,
-          "fallback": "(1/2)(2k + 34) = 22 => 2k + 34 = 44 => 2k = 10 => k = 5"
+          "fallback": "|2k + 34| = 44 ⇒ 2k + 34 = 44 or −44 ⇒ k = 5 or −39"
         }
       },
       {
-        "en": "Understand Deeply — Why 'taken in order' gives a unique k: Saying the vertices are taken in counter-clockwise order fixes the sign of the determinant as +22 (giving k = 5). Without fixed orientation, the signed area could also be -22, which would place B on the opposite side of line AC.",
-        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — 'வரிசையாக' என்பதன் முக்கியத்துவம்: முனைகள் கடிகார எதிர் திசையில் வரிசையாக எடுக்கப்பட்டுள்ளதால் பரப்பின் குறி +22 என உறுதியாகிறது (k = 5). வரிசை குறிப்பிடப்படாவிட்டால் -22 என்ற சாத்தியமும் ஏற்பட்டு B புள்ளி AC கோட்டின் மறுபுறம் அமைய வாய்ப்புண்டு.",
-        "eq": "Check at k = 5: (1/2)(2(5) + 34) = 44/2 = 22",
+        "en": "Understand Deeply — Both triangles have area 22. For k = 5 the order A, B, C is counterclockwise, as in the textbook solution. For k = −39 it is clockwise. The question gives the sequence of vertices but leaves the direction unspecified.",
+        "ta": "ஆழமாகப் புரிந்துகொள்ளுங்கள் — இரு முக்கோணங்களின் பரப்பும் 22. பாடநூல் தீர்வைப் போல் k = 5 எனில் A, B, C கடிகார எதிர்த்திசையில் அமையும். k = −39 எனில் அது கடிகாரத் திசையில் அமையும். கேள்வியில் முனைகளின் வரிசை கொடுக்கப்பட்டுள்ளது; திசை குறிப்பிடப்படவில்லை.",
+        "eq": "k = 5 gives |44|/2 = 22. k = −39 gives |−44|/2 = 22.",
         "math": {
-          "latex": "\\text{Check at } k = 5: \\quad \\dfrac{1}{2}\\big(2(5) + 34\\big) = \\dfrac{44}{2} = 22",
+          "latex": "\\begin{aligned}k=5&:\\quad\\tfrac12|44|=22\\\\ k=-39&:\\quad\\tfrac12|-44|=22\\end{aligned}",
           "display": true,
-          "fallback": "Check at k = 5: (1/2)(2(5) + 34) = 44/2 = 22"
+          "fallback": "k = 5 gives |44|/2 = 22. k = −39 gives |−44|/2 = 22."
         }
       }
     ],
-    "answer": "k = 5",
-    "answerTa": "k = 5",
+    "answer": "k = 5 (counterclockwise) or k = −39 (clockwise).",
+    "answerTa": "k = 5 (கடிகார எதிர்த்திசை) அல்லது k = −39 (கடிகாரத் திசை).",
     "answerMath": {
-      "latex": "k = 5",
+      "latex": "k = 5 \\quad\\text{or}\\quad k=-39",
       "display": true,
-      "fallback": "k = 5"
+      "fallback": "k = 5 (counterclockwise) or k = −39 (clockwise)."
     },
     "difficulty": {
       "level": "easy",
@@ -1275,13 +1275,13 @@
         }
       },
       {
-        "en": "Compare the slopes of ST and QR: the terms a and b cancel, leaving identical slopes, so ST is parallel to QR.",
-        "ta": "ST மற்றும் QR-இன் சாய்வுகளை ஒப்பிடுக: a, b உறுப்புகள் நீங்கி இரு சாய்வுகளும் சமமாகின்றன; எனவே ST || QR.",
-        "eq": "Slope(ST) = ((b+f)/2 - (b+d)/2) / ((a+e)/2 - (a+c)/2) = (f - d)/(e - c) = Slope(QR) => ST || QR",
+        "en": "If e ≠ c, compare the slopes of ST and QR. Their horizontal and vertical differences are in the same ratio, so the slopes are equal. If e = c, both segments are vertical and therefore parallel.",
+        "ta": "e ≠ c எனில் ST மற்றும் QR-இன் சாய்வுகளை ஒப்பிடுக. கிடைமட்ட, செங்குத்து வேறுபாடுகள் ஒரே விகிதத்தில் இருப்பதால் சாய்வுகள் சமம். e = c எனில் இரு துண்டுகளும் செங்குத்தானவை; எனவே அவை இணையானவை.",
+        "eq": "If e ≠ c, slope(ST) = [(f − d)/2] / [(e − c)/2] = slope(QR). If e = c, both segments are vertical.",
         "math": {
-          "latex": "\\begin{aligned} m_{ST} &= \\dfrac{\\dfrac{b + f}{2} - \\dfrac{b + d}{2}}{\\dfrac{a + e}{2} - \\dfrac{a + c}{2}} = \\dfrac{\\dfrac{f - d}{2}}{\\dfrac{e - c}{2}} = \\dfrac{f - d}{e - c} \\\\ m_{QR} &= \\dfrac{f - d}{e - c} \\implies m_{ST} = m_{QR} \\implies ST \\parallel QR \\end{aligned}",
+          "latex": "\\begin{aligned} m_{ST}&=\\dfrac{(f-d)/2}{(e-c)/2}=\\dfrac{f-d}{e-c}=m_{QR} \\quad (e\\ne c)\\\\ e=c&\\implies x_T-x_S=x_R-x_Q=0\\end{aligned}",
           "display": true,
-          "fallback": "Slope(ST) = ((b+f)/2 - (b+d)/2) / ((a+e)/2 - (a+c)/2) = (f - d)/(e - c) = Slope(QR) => ST || QR"
+          "fallback": "If e ≠ c, slope(ST) = [(f − d)/2] / [(e − c)/2] = slope(QR). If e = c, both segments are vertical."
         }
       },
       {

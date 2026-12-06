@@ -897,27 +897,27 @@
           '\\begin{aligned} r &= \\dfrac{14}{2} = 7\\text{ cm}, \\quad w = 1\\text{ mm} = \\dfrac{1}{10}\\text{ cm} = 0.1\\text{ cm} \\\\ R &= 7 + 0.1 = 7.1\\text{ cm} \\end{aligned}'
         ),
         mkStep(
-          'Compute the volume of brass in the hollow sphere using V = (4/3)π(R³ − r³) (rounding 7.1³ = 357.911 to 357.91 as in the textbook).',
-          'V = (4/3)π(R³ − r³) சூத்திரத்தால் பித்தளையின் கன அளவைக் காண்க (பாடநூலின்படி 7.1³ ≈ 357.91).',
-          'V = (4/3) × (22/7) × (7.1³ − 7³) ≈ (88/21) × (357.91 − 343) = (88/21) × 14.91 = 62.48 cm³',
-          '\\begin{aligned} V &= \\dfrac{4}{3}\\pi(R^3 - r^3) \\\\ &= \\dfrac{4}{3} \\times \\dfrac{22}{7} \\times (7.1^3 - 7^3) \\\\ &\\approx \\dfrac{88}{21} \\times (357.91 - 343) = \\dfrac{88}{21} \\times 14.91 = 62.48\\text{ cm}^3 \\end{aligned}'
+          'Compute the volume of brass using V = (4/3)π(R³ − r³). Keep the intermediate precision using the textbook value π ≈ 22/7.',
+          'V = (4/3)π(R³ − r³) சூத்திரத்தால் பித்தளையின் கன அளவைக் காண்க. பாடநூலின் π ≈ 22/7 மதிப்பைப் பயன்படுத்தி இடைநிலைக் கணக்கில் துல்லியத்தைப் பேணுக.',
+          'V ≈ (88/21)(357.911 − 343) = (88/21) × 14.911 cm³',
+          '\\begin{aligned} V &= \\dfrac43\\pi(R^3-r^3) \\\\ &\\approx \\dfrac{88}{21}(357.911-343)=\\dfrac{88}{21}\\times14.911\\text{ cm}^3\\end{aligned}'
         ),
         mkStep(
           'Multiply the volume by the density of brass (17.3 g/cm³) to find the total mass.',
           'கன அளவை பித்தளையின் அடர்த்தியால் (17.3 கிராம்/க.செ.மீ) பெருக்கி மொத்த நிறையைக் காண்க.',
-          'Mass = density × volume = 17.3 × 62.48 = 1080.904 ≈ 1080.90 g',
-          '\\text{Mass} = 17.3 \\times 62.48 = 1080.904 \\approx 1080.90\\text{ g}'
+          'Mass ≈ 17.3 × (88/21) × 14.911 = 1080.97649… g ≈ 1080.98 g',
+          '\\begin{aligned}m &\\approx 17.3\\times\\dfrac{88}{21}\\times14.911\\text{ g}\\\\ &=1080.97649\\ldots\\text{ g}\\approx1080.98\\text{ g}\\end{aligned}'
         ),
         mkStep(
-          'Understand Deeply — Unit consistency is critical here: 1 mm = 0.1 cm (not 1 cm). Notice also why the textbook rounds 7.1³ = 357.911 to 357.91: 14.91 / 21 = 0.71 cleanly, yielding 62.48 cm³ and 1080.90 g (keeping full precision gives 62.484 cm³ and 1080.98 g).',
-          'ஆழமாகப் புரிந்துகொள்ளுங்கள் — 1 மி.மீ = 0.1 செ.மீ என அலகு மாற்றுவது மிக முக்கியம். பாடநூலில் 7.1³ = 357.911 என்பதை 357.91 என முழுமையாக்குவதால் 14.91/21 = 0.71 என எளிதாக வகுபட்டு 62.48 க.செ.மீ மற்றும் 1080.90 கிராம் கிடைக்கிறது.',
-          '14.91 / 21 = 0.71; 88 × 0.71 = 62.48 cm³',
-          '\\dfrac{14.91}{21} = 0.71, \\quad 88 \\times 0.71 = 62.48\\text{ cm}^3'
+          'Understand Deeply — Converting the wall thickness to 0.1 cm makes it consistent with the radius and the density. The textbook rounds 7.1³ to 357.91 before finding the mass, which gives 1080.90 g. Using 357.911 and rounding the final mass gives 1080.98 g.',
+          'ஆழமாகப் புரிந்துகொள்ளுங்கள் — தடிமனை 0.1 செ.மீ என மாற்றினால் ஆரமும் அடர்த்தியும் ஒரே அலகு முறையில் இருக்கும். பாடநூல் 7.1³-ஐ முதலில் 357.91 எனத் தோராயப்படுத்துவதால் 1080.90 கிராம் கிடைக்கிறது. 357.911-ஐப் பயன்படுத்தி நிறையை இறுதியில் தோராயப்படுத்தினால் 1080.98 கிராம் கிடைக்கும்.',
+          '7.1³ = 357.911. Round the final mass to 1080.98 g.',
+          '7.1^3=357.911,\\qquad m\\approx1080.98\\text{ g}'
         )
       ],
-      answer: '1080.90 g',
-      answerTa: '1080.90 கிராம்',
-      answerLatex: '1080.90\\text{ g}',
+      answer: '1080.98 g using π ≈ 22/7',
+      answerTa: 'π ≈ 22/7 கொண்டு 1080.98 கிராம்',
+      answerLatex: 'm\\approx1080.98\\text{ g}',
       difficulty: { level: 'difficult', basis: 'Combines mm-to-cm conversion, cubic difference for hollow sphere volume, and density-mass calculation.' },
       enP: 288, enPdf: 294, taP: 296, taPdf: 302
     }),
@@ -1112,19 +1112,19 @@
         mkStep(
           'Substitute π = 22/7 to compute the numerical value.',
           'π = 22/7 எனப் பிரதியிட்டு எண் மதிப்பைக் கணக்கிடுக.',
-          'Outer surface area = (22/7) × 324 = 7128/7 ≈ 1018.28 cm²',
-          '\\text{Outer surface area} = \\dfrac{22}{7} \\times 324 = \\dfrac{7128}{7} \\approx 1018.28\\text{ cm}^2'
+          'Outer surface area = (22/7) × 324 = 7128/7 ≈ 1018.29 cm²',
+          '\\text{Outer surface area} = \\dfrac{22}{7} \\times 324 = \\dfrac{7128}{7} \\approx 1018.29\\text{ cm}^2'
         ),
         mkStep(
-          'Understand Deeply — A funnel is open at both the wide top and the narrow bottom spout, so neither circular end is included in the outer surface area. Note also that 7128/7 = 1018.2857…, which the textbook records as 1018.28 cm² (truncated to two decimal places).',
-          'ஆழமாகப் புரிந்துகொள்ளுங்கள் — புனலின் மேல் மற்றும் கீழ் இரு முனைகளும் திறந்திருப்பதால் வட்டப் பரப்புகள் சேர்க்கப்படாது; இரு வளைபரப்புகளின் கூடுதல் மட்டுமே வெளிப்புறப் பரப்பாகும். (7128/7 = 1018.2857…, பாடநூலில் 1018.28 ச.செ.மீ எனக் கொடுக்கப்பட்டுள்ளது.)',
+          'Understand Deeply — A funnel is open at both ends, so its outer area is the sum of the curved areas. The textbook truncates 1018.2857… to 1018.28 cm². Rounding to two decimal places gives 1018.29 cm².',
+          'ஆழமாகப் புரிந்துகொள்ளுங்கள் — புனலின் இரு முனைகளும் திறந்திருப்பதால், வெளிப்புறப் பரப்பு இரு வளைபரப்புகளின் கூடுதல். பாடநூல் 1018.2857… என்பதை 1018.28 ச.செ.மீ எனத் துண்டித்துள்ளது. இரு தசம இடங்களுக்குத் தோராயப்படுத்தினால் 1018.29 ச.செ.மீ கிடைக்கும்.',
           'Open ends excluded; 7128 / 7 = 1018.2857... (textbook: 1018.28 cm²)',
           '\\dfrac{7128}{7} = 1018.2857\\ldots \\text{ cm}^2 \\; (\\text{textbook: } 1018.28\\text{ cm}^2)'
         )
       ],
-      answer: '1018.28 cm²',
-      answerTa: '1018.28 ச.செ.மீ',
-      answerLatex: '\\dfrac{7128}{7}\\text{ cm}^2 \\approx 1018.28\\text{ cm}^2',
+      answer: '1018.29 cm²',
+      answerTa: '1018.29 ச.செ.மீ',
+      answerLatex: '\\dfrac{7128}{7}\\text{ cm}^2 \\approx 1018.29\\text{ cm}^2',
       difficulty: { level: 'difficult', basis: 'Composite frustum-and-cylinder outer surface area requiring height split and slant height calculation.' },
       enP: 292, enPdf: 298, taP: 301, taPdf: 307
     }),
