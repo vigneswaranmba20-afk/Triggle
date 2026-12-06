@@ -81,6 +81,18 @@ def run(build: Path):
                         expect(img).to_be_visible()
                         page.wait_for_function('document.querySelector(".question-figure img")?.naturalWidth > 0')
                         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), f'Figure overflow on {q["id"]} ({lang})'
+                        if q['key'] == '2.11':
+                            trigger = page.locator('.example-figure-open')
+                            trigger.tap()
+                            expect(page.locator('dialog[open] img')).to_be_visible()
+                            page.go_back()
+                            expect(page.locator('dialog')).to_have_count(0)
+                            expect(trigger).to_be_focused()
+                            expect(page.locator('main')).to_have_attribute('data-route', q['id'])
+                            page.go_forward()
+                            expect(page.locator('dialog[open]')).to_be_visible()
+                            page.keyboard.press('Escape')
+                            expect(page.locator('dialog')).to_have_count(0)
             ctx.close()
             browser.close()
     finally:

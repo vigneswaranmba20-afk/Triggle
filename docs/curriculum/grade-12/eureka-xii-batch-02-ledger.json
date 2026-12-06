@@ -4,7 +4,7 @@
   "baselineMainCommit": "c6731bb3ba3f7fb86e5093358c4430af55f8aabd",
   "branch": "feat/eureka-xii-batch-02",
   "totalExamples": 191,
-  "totalFigures": 56,
+  "totalFigures": 60,
   "records": [
     {
       "order": 1,
@@ -295,8 +295,8 @@
       "implementationStatus": "complete",
       "sharedIntegrationStatus": "pending-batch-01-merge",
       "languageStatus": "bilingual-authored-ta-editorial-pending",
-      "diagramStatus": "not-required",
-      "diagramAsset": null,
+      "diagramStatus": "source-matched",
+      "diagramAsset": "ex5-14-latus-rectum.svg",
       "verificationStatus": "verified-math-and-browser",
       "openIssue": null
     },
@@ -316,8 +316,8 @@
       "implementationStatus": "complete",
       "sharedIntegrationStatus": "pending-batch-01-merge",
       "languageStatus": "bilingual-authored-ta-editorial-pending",
-      "diagramStatus": "not-required",
-      "diagramAsset": null,
+      "diagramStatus": "source-matched",
+      "diagramAsset": "ex5-15-latus-rectum.svg",
       "verificationStatus": "verified-math-and-browser",
       "openIssue": null
     },
@@ -547,8 +547,8 @@
       "implementationStatus": "complete",
       "sharedIntegrationStatus": "pending-batch-01-merge",
       "languageStatus": "bilingual-authored-ta-editorial-pending",
-      "diagramStatus": "not-required",
-      "diagramAsset": null,
+      "diagramStatus": "source-matched",
+      "diagramAsset": "ex5-26-hyperbola.svg",
       "verificationStatus": "verified-math-and-browser",
       "openIssue": null
     },
@@ -757,8 +757,8 @@
       "implementationStatus": "complete",
       "sharedIntegrationStatus": "pending-batch-01-merge",
       "languageStatus": "bilingual-authored-ta-editorial-pending",
-      "diagramStatus": "not-required",
-      "diagramAsset": null,
+      "diagramStatus": "source-matched",
+      "diagramAsset": "ex5-36-reflector.svg",
       "verificationStatus": "verified-math-and-browser",
       "openIssue": null
     },

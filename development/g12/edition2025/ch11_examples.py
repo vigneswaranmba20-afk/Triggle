@@ -214,13 +214,11 @@ def records():
            ],
            b("(i) PMF «1/36, 4/36, 10/36, 12/36, 9/36»; (ii) «F(x)» above; (iii) «\\frac{26}{36}» («\\frac{13}{18}»); (iv) «\\frac{31}{36}».",
              "(i) நிறைச் சார்பு «1/36, 4/36, 10/36, 12/36, 9/36»; (ii) மேலே உள்ள «F(x)»; (iii) «\\frac{26}{36}» («\\frac{13}{18}»); (iv) «\\frac{31}{36}»."),
-           figure=fig(
-               "ex11-8-pmf.svg",
-               "Marked die net with faces 1, 2, 2, 3, 3, 3 and the PMF for two independent throws.",
-               "குறிக்கப்பட்ட ஆறு முகப் பகடையை இருமுறை உருட்டுவதற்கான நிகழ்தகவு நிறைச் சார்பு.",
-               "Fig. 11.7, marked die net. The graph below gives the PMF of total score «X» in two throws of the marked die.",
-               "படம் 11.7, எண்கள் குறித்த பகடையின் வலை. கீழுள்ள வரைபடம் இரு உருட்டல்களின் கூட்டுத்தொகை «X»-இன் நிகழ்தகவு நிறைச் சார்பு."
-           )),
+           figure=fig("ex11-8-pmf.svg",
+                      "The marked die, probability masses and their cumulative sums for two throws.",
+                      "குறியிட்ட பகடை, இரு உருட்டல்களின் கூட்டுத்தொகைக்கான நிகழ்தகவு நிறைகள் மற்றும் அவற்றின் திரண்ட தொகைகள்.",
+                      "Fig. 11.7–11.9. The marked die, probability masses and their cumulative sums for two throws.",
+                      "படம் 11.7–11.9. குறியிட்ட பகடை, இரு உருட்டல்களின் கூட்டுத்தொகைக்கான நிகழ்தகவு நிறைகள் மற்றும் அவற்றின் திரண்ட தொகைகள்.")),
 
         # Example 11.9
         ex(9,
@@ -240,13 +238,11 @@ def records():
            ],
            b("PMF: «f(-2)=0.25, f(-1)=0.35, f(0)=0.30, f(1)=0.10»; (i) «0.60»; (ii) «0.75».",
              "நிகழ்தகவு நிறைச் சார்பு: «f(-2)=0.25, f(-1)=0.35, f(0)=0.30, f(1)=0.10»; (i) «0.60»; (ii) «0.75»."),
-           figure=fig(
-               "ex11-9-cdf.svg",
-               "Step function CDF F(x) with jumps at -2, -1, 0, and 1.",
-               "-2, -1, 0, 1 ஆகிய புள்ளிகளில் பாய்ச்சல்கள் கொண்ட F(x) படிநிலை வரைபடம்.",
-               "CDF «F(x)» with jump heights giving «f(x)».",
-               "பாய்ச்சல் உயரங்கள் «f(x)»-ஐத் தரும் குவிவுப் பரவல் சார்பு «F(x)»."
-           )),
+           figure=fig("ex11-9-cdf.svg",
+                      "Each probability mass is the size of the jump in the cumulative distribution at that value.",
+                      "ஒவ்வொரு மதிப்பிலும் திரண்ட பரவல் சார்பின் தாவல் அளவே அங்குள்ள நிகழ்தகவு நிறை.",
+                      "Fig. 11.10. Each probability mass is the size of the jump in the cumulative distribution at that value.",
+                      "படம் 11.10. ஒவ்வொரு மதிப்பிலும் திரண்ட பரவல் சார்பின் தாவல் அளவே அங்குள்ள நிகழ்தகவு நிறை.")),
 
         # Example 11.10
         ex(10,
@@ -285,13 +281,11 @@ def records():
            ],
            b("«C = \\frac{1}{21}»; (i) «\\frac{79}{126}»; (ii) «\\frac{7}{63}» («\\frac{1}{9}»); (iii) «\\frac{37}{63}».",
              "«C = \\frac{1}{21}»; (i) «\\frac{79}{126}»; (ii) «\\frac{7}{63}» («\\frac{1}{9}»); (iii) «\\frac{37}{63}»."),
-           figure=fig(
-               "ex11-11-pdf.svg",
-               "Graph of f(x) = x^2 / 21 on [1, 4] with shaded area between 1.5 and 3.5.",
-               "[1, 4]-இல் f(x) = x^2 / 21 வளைவரையும் 1.5 மற்றும் 3.5-க்கு இடைப்பட்ட நிழலிட்ட பரப்பும்.",
-               "PDF «f(x) = x^2/21» on «[1, 4]» showing «P(1.5 < X < 3.5)».",
-               "«[1, 4]»-இல் அடர்த்திச் சார்பு «f(x) = x^2/21» மற்றும் «P(1.5 < X < 3.5)»."
-           )),
+           figure=fig("ex11-11-pdf.svg",
+                      "The density integrates to one. The shaded intervals give the three requested probabilities.",
+                      "அடர்த்திச் சார்பின் மொத்தத் தொகையீடு ஒன்று. நிழலிட்ட இடைவெளிகள் கேட்கப்பட்ட மூன்று நிகழ்தகவுகளைக் காட்டுகின்றன.",
+                      "Fig. 11.12–11.15. The density integrates to one. The shaded intervals give the three requested probabilities.",
+                      "படம் 11.12–11.15. அடர்த்திச் சார்பின் மொத்தத் தொகையீடு ஒன்று. நிழலிட்ட இடைவெளிகள் கேட்கப்பட்ட மூன்று நிகழ்தகவுகளைக் காட்டுகின்றன.")),
 
         # Example 11.12
         ex(12,
@@ -310,22 +304,20 @@ def records():
                  "முக்கோண வடிவ அடர்த்திச் சார்பின் அடிப்பக்கம் «2», உயரம் «1» என்பதால் மொத்தப் பரப்பு «1»; «F(x)» என்பது «x = 1, 2, 3»-இல் தொடர்ச்சியானது.")
            ],
            b("(i) Piecewise «F(x)» above; (ii) «0.75».", "(i) மேலே உள்ள «F(x)»; (ii) «0.75»."),
-           figure=fig(
-               "ex11-12-pdf-cdf.svg",
-               "Triangular probability density function f(x) on [1, 3] peaking at (2, 1).",
-               "[1, 3]-இல் (2, 1) உச்சம் கொண்ட முக்கோண நிகழ்தகவு அடர்த்திச் சார்பு f(x).",
-               "Triangular PDF «f(x)» on «[1, 3]».",
-               "«[1, 3]»-இல் முக்கோண அடர்த்திச் சார்பு «f(x)»."
-           )),
+           figure=fig("ex11-12-pdf-cdf.svg",
+                      "The triangular density and its cumulative distribution. The cumulative probability rises from zero at 1 to one at 3.",
+                      "முக்கோண அடர்த்திச் சார்பும் அதன் திரண்ட பரவல் சார்பும். திரண்ட நிகழ்தகவு 1-இல் பூச்சியத்திலிருந்து 3-இல் ஒன்று வரை உயர்கிறது.",
+                      "Fig. 11.16–11.17. The triangular density and its cumulative distribution. The cumulative probability rises from zero at 1 to one at 3.",
+                      "படம் 11.16–11.17. முக்கோண அடர்த்திச் சார்பும் அதன் திரண்ட பரவல் சார்பும். திரண்ட நிகழ்தகவு 1-இல் பூச்சியத்திலிருந்து 3-இல் ஒன்று வரை உயர்கிறது.")),
 
         # Example 11.13
         ex(13,
            [b("If «X» is the random variable with distribution function «F(x)» given by, «F(x)=\\begin{cases}0&x<0 \\\\ x&0\\le x<1 \\\\ 1&1\\le x\\end{cases}» then find (i) the probability density function «f(x)» (ii) «P(0.2 \\le X \\le 0.7)».",
               "ஒரு சமவாய்ப்பு மாறி «X»-இன் பரவல் சார்பு, «F(x)=\\begin{cases}0&x<0 \\\\ x&0\\le x<1 \\\\ 1&1\\le x\\end{cases}» எனில் (i) நிகழ்தகவு அடர்த்தி சார்பு «f(x)» (ii) «P(0.2 \\le X \\le 0.7)» ஆகியவற்றைக் காண்க.")],
            [
-               b("Differentiate «F(x)» at continuity points of «f(x)».",
-                 "«f(x)» தொடர்ச்சியான புள்ளிகளில் «F(x)»-ஐ வகையிடுக.",
-                 r"f(x) = F^{\prime}(x) = \begin{cases} 1, & 0 \le x < 1 \\ 0, & \text{otherwise} \end{cases}"),
+               b("Between the two corners, the slope of «F» is 1. Outside this interval the slope is 0. At the corners choose the endpoint values shown below.",
+                 "இரு மூலைப் புள்ளிகளுக்கு இடையில் «F»-இன் சாய்வு 1. வெளியே சாய்வு 0. மூலைப் புள்ளிகளில் கீழே காட்டியபடி அடர்த்தியின் மதிப்புகளைத் தேர்ந்தெடுக்கலாம்.",
+                 r"f(x) = \begin{cases} 1, & 0 \le x < 1 \\ 0, & \text{otherwise} \end{cases}"),
                b("Compute «P(0.2 \\le X \\le 0.7)» using either «F» or «f».",
                  "«F» அல்லது «f»-ஐப் பயன்படுத்தி «P(0.2 \\le X \\le 0.7)»-ஐக் காண்க.",
                  r"P(0.2 \le X \le 0.7) = F(0.7) - F(0.2) = 0.7 - 0.2 = 0.5")
@@ -418,8 +410,8 @@ def records():
            [b("Find the mean and variance of a random variable «X», whose probability density function is «f(x)=\\begin{cases}\\lambda e^{-\\lambda x}&x\\ge0 \\\\ 0&\\text{otherwise}\\end{cases}».",
               "«f(x)=\\begin{cases}\\lambda e^{-\\lambda x}&x\\ge0 \\\\ 0&\\text{பிற மதிப்புகளுக்கு}\\end{cases}» எனும் நிகழ்தகவு அடர்த்தி சார்பு உள்ள ஒரு சமவாய்ப்பு மாறி «X»-க்கு சராசரி மற்றும் பரவற்படி காண்க.")],
            [
-               b("A probability density of this form requires «λ>0». Compute «E(X) = \\int_0^{\\infty} x \\lambda e^{-\\lambda x}\\,dx» using the Gamma integral «\\int_0^{\\infty} x^n e^{-a x}\\,dx = \\frac{n!}{a^{n+1}}».",
-                 "இச்சார்பு நிகழ்தகவு அடர்த்தியாக அமைய «λ>0» தேவை. காமாத் தொகையிடல் «\\int_0^{\\infty} x^n e^{-a x}\\,dx = \\frac{n!}{a^{n+1}}» பயன்படுத்தி «E(X)»-ஐக் காண்க.",
+               b("A probability density of this form requires «\\lambda>0». Compute «E(X) = \\int_0^{\\infty} x \\lambda e^{-\\lambda x}\\,dx» using the Gamma integral «\\int_0^{\\infty} x^n e^{-a x}\\,dx = \\frac{n!}{a^{n+1}}».",
+                 "இச்சார்பு நிகழ்தகவு அடர்த்தியாக அமைய «\\lambda>0» தேவை. காமாத் தொகையிடல் «\\int_0^{\\infty} x^n e^{-a x}\\,dx = \\frac{n!}{a^{n+1}}» பயன்படுத்தி «E(X)»-ஐக் காண்க.",
                  r"E(X) = \lambda \int_0^{\infty} x e^{-\lambda x}\,dx = \lambda \cdot \dfrac{1!}{\lambda^2} = \dfrac{1}{\lambda}"),
                b("Compute «E(X^2)» and «\\text{Var}(X) = E(X^2) - (E(X))^2».",
                  "«E(X^2)» மற்றும் «\\text{Var}(X) = E(X^2) - (E(X))^2»-ஐக் கணக்கிடுக.",

@@ -481,3 +481,10 @@ main[data-route*="-example-"] .math-unit :is(.formula-inline,.katex,.katex-html)
   .prism-journey .prism-primary .prism-thumb{animation:prism-intro .65s ease-out 1}
   @keyframes prism-intro{0%{transform:scale(.96);opacity:.85}100%{transform:scale(1);opacity:1}}
 }
+
+.example-figure-open{display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in}
+.example-figure-dialog[open]{display:flex;flex-direction:column;inset:0;box-sizing:border-box;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:1rem;background:#fff;color:#172334;overflow:auto}
+.example-figure-dialog button{align-self:flex-end;min-height:44px;padding:0 1rem}
+.example-figure-dialog figure{margin:auto;width:100%;text-align:center}
+.example-figure-dialog img{display:block;width:100%;max-width:52rem;height:auto;margin:0 auto}
+.example-figure-dialog figcaption{max-width:48rem;margin:0 auto}

@@ -828,10 +828,11 @@ def records():
                  "«b = a» எனில் வட்டத்தின் பரப்பு «\\pi a^2» கிடைக்கிறது.")
            ],
            b("Area:", "பரப்பு:", r"\pi a b\text{ sq. units}"),
-           figure=fig("ex9-49-ellipse.svg", "Ellipse x^2/a^2 + y^2/b^2 = 1 with vertical strip in the first quadrant.",
-                      "முதல் காற்பகுதியில் செங்குத்துப் பட்டையுடன் நீள்வட்டம் x^2/a^2 + y^2/b^2 = 1.",
-                      "Symmetric ellipse «\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1».",
-                      "சமச்சீர் நீள்வட்டம் «\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1».")),
+           figure=fig("ex9-49-ellipse.svg",
+                      "Vertical and horizontal strips give the same first-quadrant area.",
+                      "செங்குத்து மற்றும் கிடைமட்டப் பட்டைகள் முதல் காற்பகுதியின் ஒரே பரப்பளவைத் தருகின்றன.",
+                      "Fig. 9.16–9.17. Vertical and horizontal strips give the same first-quadrant area.",
+                      "படம் 9.16–9.17. செங்குத்து மற்றும் கிடைமட்டப் பட்டைகள் முதல் காற்பகுதியின் ஒரே பரப்பளவைத் தருகின்றன.")),
 
         # 9.50
         ex(50,
@@ -847,9 +848,11 @@ def records():
                  "இது «a \\times 4a» செவ்வகப் பரப்பில் «\\frac{2}{3}» பங்கு ஆகும்.")
            ],
            b("Area:", "பரப்பு:", r"\dfrac{8a^2}{3}\text{ sq. units}"),
-           figure=fig("ex9-50-parabola.svg", "Parabola y^2 = 4ax bounded by its latus rectum x = a.",
-                      "பரவளையம் y^2 = 4ax மற்றும் அதன் செவ்வகலம் x = a அடைக்கும் பரப்பு.",
-                      "Region between «y^2 = 4ax» and «x = a».", "«y^2 = 4ax» மற்றும் «x = a» அடைக்கும் பரப்பு.")),
+           figure=fig("ex9-50-parabola.svg",
+                      "The latus rectum bounds the region on the right. A horizontal strip runs from the parabola to the chord.",
+                      "வலப்புற எல்லை செவ்வியக்கலம். கிடைமட்டப் பட்டை பரவளையத்திலிருந்து நாண் வரை நீள்கிறது.",
+                      "Fig. 9.18–9.19. The latus rectum bounds the region on the right. A horizontal strip runs from the parabola to the chord.",
+                      "படம் 9.18–9.19. வலப்புற எல்லை செவ்வியக்கலம். கிடைமட்டப் பட்டை பரவளையத்திலிருந்து நாண் வரை நீள்கிறது.")),
 
         # 9.51
         ex(51,
@@ -919,9 +922,11 @@ def records():
                  "கிடைமட்டப் பட்டைகள் மூலமும் «\\frac{16}{3}» ச. அலகுகள் கிடைக்கிறது.")
            ],
            b("Area:", "பரப்பு:", r"\dfrac{16}{3}\text{ sq. units}"),
-           figure=fig("ex9-54-parabolas.svg", "Region bounded between y^2 = 4x and x^2 = 4y from (0,0) to (4,4).",
-                      "(0,0) முதல் (4,4) வரை y^2 = 4x மற்றும் x^2 = 4y இடையே உள்ள பரப்பு.",
-                      "Region between «y^2 = 4x» and «x^2 = 4y».", "«y^2 = 4x» மற்றும் «x^2 = 4y» இடைப்பட்ட பரப்பு.")),
+           figure=fig("ex9-54-parabolas.svg",
+                      "The parabolas enclose the same region in both views. At height y the strip runs from x = y²/4 to x = 2√y.",
+                      "இரு படங்களிலும் பரவளையங்கள் ஒரே பகுதியை அடைக்கின்றன. y உயரத்திலுள்ள பட்டை x = y²/4 முதல் x = 2√y வரை நீள்கிறது.",
+                      "Fig. 9.25–9.26. The parabolas enclose the same region in both views. At height y the strip runs from x = y²/4 to x = 2√y.",
+                      "படம் 9.25–9.26. இரு படங்களிலும் பரவளையங்கள் ஒரே பகுதியை அடைக்கின்றன. y உயரத்திலுள்ள பட்டை x = y²/4 முதல் x = 2√y வரை நீள்கிறது.")),
 
         # 9.55
         ex(55,

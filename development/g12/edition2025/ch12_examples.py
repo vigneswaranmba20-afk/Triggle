@@ -194,7 +194,7 @@ def records():
                  r"\begin{array}{c|ccccc} +_5 & 0 & 1 & 2 & 3 & 4 \\\hline 0 & 0 & 1 & 2 & 3 & 4 \\ 1 & 1 & 2 & 3 & 4 & 0 \\ 2 & 2 & 3 & 4 & 0 & 1 \\ 3 & 3 & 4 & 0 & 1 & 2 \\ 4 & 4 & 0 & 1 & 2 & 3 \end{array}"),
                b("Read closure, commutativity, identity, and inverses from the table, and check associativity.",
                  "அட்டவணையிலிருந்து அடைவு, பரிமாற்று, சமனி, நேர்மாறுப் பண்புகளைப் படித்து, சேர்ப்புப் பண்பைச் சரிபார்க்க.",
-                 r"\begin{aligned} \text{(i) Closure: } & \text{Every entry belongs to } \mathbb{Z}_5. \\ \text{(ii) Commutative: } & \text{Table is symmetric about the main diagonal.} \\ \text{(iii) Associative: } & (a +_5 b) +_5 c \equiv a + b + c \equiv a +_5 (b +_5 c) \pmod{5}. \\ \text{(iv) Identity: } & \text{Row and column of } 0 \text{ match the headers} \implies e = 0. \\ \text{(v) Inverses: } & 0^{-1}=0,\; 1^{-1}=4,\; 2^{-1}=3,\; 3^{-1}=2,\; 4^{-1}=1. \end{aligned}")
+                 r"\begin{aligned} \text{(i) Closure: } & \text{Every entry belongs to } \mathbb{Z}_5. \\ \text{(ii) Commutative: } & \text{Table is symmetric about the main diagonal.} \\ \text{(iii) Associative: } & (a +_5 b) +_5 c \equiv a + b + c \equiv a +_5 (b +_5 c) \pmod{5}. \\ \text{(iv) Identity: } & \text{Row and column of } 0 \text{ match the headers} \implies e = 0. \\ \text{(v) Inverses: } & 0+_5 0=0,\; 1+_5 4=0,\; 2+_5 3=0. \end{aligned}")
            ],
            [
                b("For example, «(2 +_5 3) +_5 4 = 0 +_5 4 = 4» and «2 +_5 (3 +_5 4) = 2 +_5 2 = 4». Modular addition inherits associativity from integer addition.",

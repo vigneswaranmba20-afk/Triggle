@@ -113,14 +113,14 @@ def records():
                  r"\begin{aligned} V^{\prime}(r) &= 40\pi r \\ V(10.1) - V(10) &\approx 40\pi(10)(0.1) = 40\pi\text{ cm}^3 \end{aligned}"),
                b("Find the exact change «V(10.1) - V(10)», relative error, and percentage error.",
                  "துல்லிய மாற்றம் «V(10.1) - V(10)», ஒப்பீட்டுப் பிழை மற்றும் சதவீதப் பிழையைக் காண்க.",
-                 r"\begin{aligned} V(10.1) - V(10) &= 20\pi(10.1^2 - 10^2) = 2040.2\pi - 2000\pi = 40.2\pi\text{ cm}^3 \\ \text{Relative error} &= \dfrac{|40.2\pi - 40\pi|}{40.2\pi} = \dfrac{0.2}{40.2} = \dfrac{1}{201} \approx 0.00497 \\ \text{Percentage error} &= \dfrac{1}{201} \times 100 \approx 0.497\% \end{aligned}")
+                 r"\begin{aligned} V(10.1) - V(10) &= 20\pi(10.1^2 - 10^2) = 2040.2\pi - 2000\pi = 40.2\pi\text{ cm}^3 \\ \text{Relative error} &= \dfrac{|40.2\pi - 40\pi|}{40.2\pi} = \dfrac{0.2}{40.2} = \dfrac{1}{201} \approx 0.00498 \\ \text{Percentage error} &= \dfrac{1}{201} \times 100 \approx 0.498\% \end{aligned}")
            ],
            [
                b("Notice in the textbook's first line «dV/dt» is a typographical slip for «dV/dr»; the differentiation is with respect to «r» with «h = 20» held constant.",
                  "பாடநூலின் முதல் வரியில் «dV/dt» என்பது «dV/dr»-க்கான அச்சுப் பிழையாகும்; இங்கு «h = 20» மாறிலியாகக் கொண்டு «r» பொறுத்து வகையிடப்படுகிறது.")
            ],
            b("Estimated change, relative error, and percentage error:", "தோராய மாற்றம், ஒப்பீட்டுப் பிழை, சதவீதப் பிழை:",
-             r"\Delta V \approx 40\pi\text{ cm}^3,\quad \text{Relative error} = \dfrac{1}{201} \approx 0.00497,\quad \text{Percentage error} \approx 0.497\%")),
+             r"\Delta V \approx 40\pi\text{ cm}^3,\quad \text{Relative error} = \dfrac{1}{201} \approx 0.00498,\quad \text{Percentage error} \approx 0.498\%")),
 
         # Example 8.5
         ex(5,
@@ -217,8 +217,8 @@ def records():
                  "«(x, y) \\to (0, 0)» எனில் «|x| \\to 0»; எனவே «\\lim_{(x,y)\\to(0,0)} g(x,y) = 0 = g(0,0)».")
            ],
            [
-               b("Unlike Example 8.9, the numerator here has total degree 3 versus degree 2 in the denominator, which forces the limit to 0 along all paths simultaneously.",
-                 "எடுத்துக்காட்டு 8.9-ஐப் போல் அல்லாமல், இங்கு தொகுதியின் படி 3, பகுதியின் படி 2 என்பதால் அனைத்துப் பாதைகளிலும் எல்லை 0 ஆகிறது.")
+               b("The bound «|g(x,y)| \\le |x|» holds in every direction. As the point approaches the origin, the bound tends to zero.",
+                 "எந்தப் பாதையில் அணுகினாலும் «|g(x,y)| \\le |x|» என்ற வரம்பு பொருந்தும். ஆதிப்புள்ளியை நெருங்கும்போது இந்த வரம்பு பூச்சியத்தை நெருங்குகிறது.")
            ],
            b("Proved: «g» is continuous on «\\mathbb{R}^2».", "நிரூபிக்கப்பட்டது: «g» ஆனது «\\mathbb{R}^2»-இல் தொடர்ச்சியானது.")),
 

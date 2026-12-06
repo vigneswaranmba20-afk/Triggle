@@ -1030,7 +1030,7 @@
       "implementationStatus": "complete",
       "sharedIntegrationStatus": "pending-batch-01-and-02-merge",
       "languageStatus": "bilingual-authored-ta-editorial-pending",
-      "diagramStatus": "verified",
+      "diagramStatus": "source-matched",
       "diagramAsset": "ex9-49-ellipse.svg",
       "verificationStatus": "verified-math-and-browser",
       "openIssue": null
@@ -1051,7 +1051,7 @@
       "implementationStatus": "complete",
       "sharedIntegrationStatus": "pending-batch-01-and-02-merge",
       "languageStatus": "bilingual-authored-ta-editorial-pending",
-      "diagramStatus": "verified",
+      "diagramStatus": "source-matched",
       "diagramAsset": "ex9-50-parabola.svg",
       "verificationStatus": "verified-math-and-browser",
       "openIssue": null
@@ -1135,7 +1135,7 @@
       "implementationStatus": "complete",
       "sharedIntegrationStatus": "pending-batch-01-and-02-merge",
       "languageStatus": "bilingual-authored-ta-editorial-pending",
-      "diagramStatus": "verified",
+      "diagramStatus": "source-matched",
       "diagramAsset": "ex9-54-parabolas.svg",
       "verificationStatus": "verified-math-and-browser",
       "openIssue": null
@@ -2248,7 +2248,7 @@
       "implementationStatus": "complete",
       "sharedIntegrationStatus": "pending-batch-01-and-02-merge",
       "languageStatus": "bilingual-authored-ta-editorial-pending",
-      "diagramStatus": "verified",
+      "diagramStatus": "source-matched",
       "diagramAsset": "ex11-8-pmf.svg",
       "verificationStatus": "verified-math-and-browser",
       "openIssue": null
@@ -2269,7 +2269,7 @@
       "implementationStatus": "complete",
       "sharedIntegrationStatus": "pending-batch-01-and-02-merge",
       "languageStatus": "bilingual-authored-ta-editorial-pending",
-      "diagramStatus": "verified",
+      "diagramStatus": "source-matched",
       "diagramAsset": "ex11-9-cdf.svg",
       "verificationStatus": "verified-math-and-browser",
       "openIssue": null
@@ -2311,7 +2311,7 @@
       "implementationStatus": "complete",
       "sharedIntegrationStatus": "pending-batch-01-and-02-merge",
       "languageStatus": "bilingual-authored-ta-editorial-pending",
-      "diagramStatus": "verified",
+      "diagramStatus": "source-matched",
       "diagramAsset": "ex11-11-pdf.svg",
       "verificationStatus": "verified-math-and-browser",
       "openIssue": null
@@ -2332,7 +2332,7 @@
       "implementationStatus": "complete",
       "sharedIntegrationStatus": "pending-batch-01-and-02-merge",
       "languageStatus": "bilingual-authored-ta-editorial-pending",
-      "diagramStatus": "verified",
+      "diagramStatus": "source-matched",
       "diagramAsset": "ex11-12-pdf-cdf.svg",
       "verificationStatus": "verified-math-and-browser",
       "openIssue": null

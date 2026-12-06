@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190" width="260" height="190">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 359" width="260" height="359">
   <rect width="260" height="190" fill="#ffffff" rx="8"/>
   <polygon points="60.0,95.0 62.5,79.2 65.0,72.6 67.5,67.6 70.0,63.4 72.5,59.6 75.0,56.3 77.5,53.2 80.0,50.3 82.5,47.6 85.0,45.0 85.0,145.0 82.5,142.4 80.0,139.7 77.5,136.8 75.0,133.7 72.5,130.4 70.0,126.6 67.5,122.4 65.0,117.4 62.5,110.8 60.0,95.0" fill="#bfdbfe"/>
   <line x1="30" y1="95" x2="240" y2="95" stroke="#475569" stroke-width="1.4"/>
@@ -8,4 +8,240 @@
   <text x="89" y="42" font-family="serif" font-size="11" fill="#dc2626">(a, 2a)</text>
   <text x="89" y="152" font-family="serif" font-size="11" fill="#dc2626">(a, −2a)</text>
   <text x="155" y="38" font-family="serif" font-size="11.5" fill="#1e40af" font-style="italic">y² = 4ax</text>
+
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" x="0" y="190" width="260" height="169" viewBox="0 0 288 187.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="panel190-figure_1">
+  <g id="panel190-patch_1">
+   <path d="M 0 187.2
+L 288 187.2
+L 288 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="panel190-axes_1">
+   <g id="panel190-patch_2">
+    <path d="M 46.08 151.632
+L 276.48 151.632
+L 276.48 9.36
+L 46.08 9.36
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="panel190-FillBetweenPolyCollection_1">
+    <defs>
+     <path id="panel190-m2374861e11" d="M 211.272453 -102.677434
+L 106.306415 -102.677434
+L 106.62183 -102.899589
+L 106.938486 -103.121745
+L 107.256383 -103.3439
+L 107.57552 -103.566055
+L 107.895898 -103.788211
+L 108.217516 -104.010366
+L 108.540374 -104.232522
+L 108.864474 -104.454677
+L 109.189814 -104.676832
+L 109.516394 -104.898988
+L 109.844215 -105.121143
+L 110.173277 -105.343298
+L 110.503579 -105.565454
+L 110.835122 -105.787609
+L 111.167905 -106.009764
+L 111.501929 -106.23192
+L 111.837194 -106.454075
+L 112.173699 -106.676231
+L 112.511444 -106.898386
+L 112.850431 -107.120541
+L 113.190657 -107.342697
+L 113.532125 -107.564852
+L 113.874833 -107.787007
+L 114.218781 -108.009163
+L 114.56397 -108.231318
+L 114.9104 -108.453474
+L 115.25807 -108.675629
+L 115.606981 -108.897784
+L 115.957132 -109.11994
+L 211.272453 -109.11994
+L 211.272453 -109.11994
+L 211.272453 -108.897784
+L 211.272453 -108.675629
+L 211.272453 -108.453474
+L 211.272453 -108.231318
+L 211.272453 -108.009163
+L 211.272453 -107.787007
+L 211.272453 -107.564852
+L 211.272453 -107.342697
+L 211.272453 -107.120541
+L 211.272453 -106.898386
+L 211.272453 -106.676231
+L 211.272453 -106.454075
+L 211.272453 -106.23192
+L 211.272453 -106.009764
+L 211.272453 -105.787609
+L 211.272453 -105.565454
+L 211.272453 -105.343298
+L 211.272453 -105.121143
+L 211.272453 -104.898988
+L 211.272453 -104.676832
+L 211.272453 -104.454677
+L 211.272453 -104.232522
+L 211.272453 -104.010366
+L 211.272453 -103.788211
+L 211.272453 -103.566055
+L 211.272453 -103.3439
+L 211.272453 -103.121745
+L 211.272453 -102.899589
+L 211.272453 -102.677434
+z
+" style="stroke: #92bdf1"/>
+    </defs>
+    <g clip-path="url(#panel190-pc2e16397d8)">
+     <use xlink:href="#panel190-m2374861e11" x="0" y="187.2" style="fill: #92bdf1; stroke: #92bdf1"/>
+    </g>
+   </g>
+   <g id="panel190-matplotlib.axis_1">
+    <g id="panel190-xtick_1">
+     <g id="panel190-line2d_1">
+      <defs>
+       <path id="panel190-mbe1de478ca" d="M 0 0
+L 0 3.5
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#panel190-mbe1de478ca" x="66.366792" y="151.632" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="panel190-text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="66.366792" y="166.230438" transform="rotate(-0 66.366792 166.230438)">0</text>
+     </g>
+    </g>
+    <g id="panel190-xtick_2">
+     <g id="panel190-line2d_2">
+      <g>
+       <use xlink:href="#panel190-mbe1de478ca" x="211.272453" y="151.632" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="panel190-text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="211.272453" y="166.230438" transform="rotate(-0 211.272453 166.230438)">a</text>
+     </g>
+    </g>
+    <g id="panel190-text_3">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="161.28" y="176.668406" transform="rotate(-0 161.28 176.668406)">x</text>
+    </g>
+   </g>
+   <g id="panel190-matplotlib.axis_2">
+    <g id="panel190-ytick_1">
+     <g id="panel190-line2d_3">
+      <defs>
+       <path id="panel190-m0346c1422b" d="M 0 0
+L -3.5 0
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#panel190-m0346c1422b" x="46.08" y="140.894491" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="panel190-text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="39.08" y="144.693709" transform="rotate(-0 39.08 144.693709)">0</text>
+     </g>
+    </g>
+    <g id="panel190-ytick_2">
+     <g id="panel190-line2d_4">
+      <g>
+       <use xlink:href="#panel190-m0346c1422b" x="46.08" y="33.519396" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="panel190-text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="39.08" y="37.318615" transform="rotate(-0 39.08 37.318615)">2a</text>
+     </g>
+    </g>
+   </g>
+   <g id="panel190-line2d_5">
+    <path d="M 66.366792 151.632
+L 66.366792 9.36
+" clip-path="url(#panel190-pc2e16397d8)" style="fill: none; stroke: #586270; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="panel190-line2d_6">
+    <path d="M 46.08 140.894491
+L 276.48 140.894491
+" clip-path="url(#panel190-pc2e16397d8)" style="fill: none; stroke: #586270; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="panel190-line2d_7">
+    <path d="M 66.366792 140.894491
+L 66.452221 138.287361
+L 66.708507 135.680232
+L 67.13565 133.073103
+L 67.73365 130.465974
+L 68.796762 126.989802
+L 70.163619 123.51363
+L 71.834223 120.037458
+L 73.808573 116.561286
+L 76.086669 113.085114
+L 78.668511 109.608941
+L 81.5541 106.132769
+L 84.743434 102.656597
+L 88.236515 99.180425
+L 92.033342 95.704253
+L 96.133915 92.228081
+L 100.538234 88.751909
+L 105.246299 85.275737
+L 111.558523 80.930522
+L 118.345351 76.585306
+L 125.606783 72.240091
+L 133.342817 67.894876
+L 141.553455 63.549661
+L 150.238696 59.204446
+L 159.398541 54.859231
+L 169.032989 50.514015
+L 179.14204 46.1688
+L 191.899378 40.954542
+L 205.340145 35.740284
+L 219.464341 30.526026
+L 234.271966 25.311768
+L 249.763019 20.097509
+L 249.763019 20.097509
+" clip-path="url(#panel190-pc2e16397d8)" style="fill: none; stroke: #245b9c; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="panel190-line2d_8">
+    <path d="M 211.272453 140.894491
+L 211.272453 17.413132
+" clip-path="url(#panel190-pc2e16397d8)" style="fill: none; stroke: #a0374f; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="panel190-patch_3">
+    <path d="M 46.08 151.632
+L 46.08 9.36
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="panel190-patch_4">
+    <path d="M 46.08 151.632
+L 276.48 151.632
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="panel190-text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="148.963019" y="72.17443" transform="rotate(-0 148.963019 72.17443)">Δy</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="panel190-pc2e16397d8">
+   <rect x="46.08" y="9.36" width="230.4" height="142.272"/>
+  </clipPath>
+ </defs>
+</svg>
 </svg>

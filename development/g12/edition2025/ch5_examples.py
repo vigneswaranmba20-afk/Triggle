@@ -301,7 +301,12 @@ def records():
                b("Here «a > 0» is the focal distance from the vertex; in general, the latus rectum length of any parabola «y^2 = \\pm 4ax» or «x^2 = \\pm 4ay» is «4a».",
                  "பொதுவாக «y^2 = \\pm 4ax» அல்லது «x^2 = \\pm 4ay» பரவளையத்தின் செவ்வகல நீளம் «4a» ஆகும்.")
            ],
-           b("The length of the latus rectum is", "செவ்வகல நீளம்", r"4a")),
+           b("The length of the latus rectum is", "செவ்வகல நீளம்", r"4a"),
+           figure=fig("ex5-14-latus-rectum.svg",
+                      "The chord through the focus joins (a, −2a) to (a, 2a).",
+                      "குவியம் வழிச் செல்லும் நாண் (a, −2a), (a, 2a) ஆகிய புள்ளிகளை இணைக்கிறது.",
+                      "Fig. 5.18. The chord through the focus joins (a, −2a) to (a, 2a).",
+                      "படம் 5.18. குவியம் வழிச் செல்லும் நாண் (a, −2a), (a, 2a) ஆகிய புள்ளிகளை இணைக்கிறது.")),
 
         # Example 5.15
         ex(15,
@@ -319,7 +324,12 @@ def records():
                b("If «b > a» (major axis along «y»-axis), the roles of «a» and «b» swap and the latus rectum has length «\\dfrac{2a^2}{b}».",
                  "«b > a» எனில் செவ்வகல நீளம் «\\dfrac{2a^2}{b}» ஆகும்.")
            ],
-           b("Twice the square of the shorter semiaxis divided by the longer semiaxis:", "சிறிய அரை அச்சின் வர்க்கத்தின் இரு மடங்கைப் பெரிய அரை அச்சால் வகுக்க, செவ்வகல நீளம்:", r"\dfrac{2\min(a,b)^2}{\max(a,b)}")),
+           b("Twice the square of the shorter semiaxis divided by the longer semiaxis:", "சிறிய அரை அச்சின் வர்க்கத்தின் இரு மடங்கைப் பெரிய அரை அச்சால் வகுக்க, செவ்வகல நீளம்:", r"\dfrac{2\min(a,b)^2}{\max(a,b)}"),
+           figure=fig("ex5-15-latus-rectum.svg",
+                      "For a horizontal major axis, the vertical chord through the focus has length 2b²/a.",
+                      "கிடைமட்டப் பேரச்சுக்கு, குவியம் வழிச் செல்லும் செங்குத்து நாணின் நீளம் 2b²/a.",
+                      "Fig. 5.23. For a horizontal major axis, the vertical chord through the focus has length 2b²/a.",
+                      "படம் 5.23. கிடைமட்டப் பேரச்சுக்கு, குவியம் வழிச் செல்லும் செங்குத்து நாணின் நீளம் 2b²/a.")),
 
         # Example 5.16
         ex(16,
@@ -544,7 +554,12 @@ def records():
                  "«-25(y^2 - 2y)»-இல் «+1» சேர்க்கும்போது இடப்புறம் «-25» சேர்வதால் வலப்புறமும் «-25» சேர்க்க வேண்டும்.")
            ],
            b("Centre, foci, and eccentricity:", "மையம், குவியங்கள் மற்றும் மையத்தொலைத்தகவு:",
-             r"\text{Centre }(2,1);\quad \text{Foci }(8,1),(-4,1);\quad e = \dfrac{6}{5}")),
+             r"\text{Centre }(2,1);\quad \text{Foci }(8,1),(-4,1);\quad e = \dfrac{6}{5}"),
+           figure=fig("ex5-26-hyperbola.svg",
+                      "The foci (−4, 1) and (8, 1) lie six units from the centre (2, 1).",
+                      "குவியங்கள் (−4, 1), (8, 1) ஆகியவை மையம் (2, 1)-இலிருந்து ஆறு அலகுகள் தொலைவில் உள்ளன.",
+                      "Fig. 5.39. The foci (−4, 1) and (8, 1) lie six units from the centre (2, 1).",
+                      "படம் 5.39. குவியங்கள் (−4, 1), (8, 1) ஆகியவை மையம் (2, 1)-இலிருந்து ஆறு அலகுகள் தொலைவில் உள்ளன.")),
 
         # Example 5.27
         ex(27,
@@ -739,7 +754,12 @@ def records():
                  "மின்விளக்கைக் குவியத்தில் வைப்பதால் எதிரொளிக்கப்படும் கதிர்கள் அனைத்தும் அச்சுக்கு இணையாகச் சென்று அதிகபட்சத் தொலைவை அடையும்.")
            ],
            b("(1) Equation and (2) bulb distance:", "(1) சமன்பாடு மற்றும் (2) மின்விளக்குத் தொலைவு:",
-             r"\text{(1) } y^2 = \dfrac{40}{3}x,\qquad \text{(2) } \dfrac{10}{3}\text{ cm from the vertex}")),
+             r"\text{(1) } y^2 = \dfrac{40}{3}x,\qquad \text{(2) } \dfrac{10}{3}\text{ cm from the vertex}"),
+           figure=fig("ex5-36-reflector.svg",
+                      "Light from the focus reflects in parallel rays. The rim is 40 cm wide and 30 cm from the vertex.",
+                      "குவியத்திலிருந்து வரும் ஒளி இணையான கதிர்களாக எதிரொளிக்கிறது. விளிம்பின் அகலம் 40 செ.மீ., முனையிலிருந்து அதன் தொலைவு 30 செ.மீ.",
+                      "Fig. 5.60. Light from the focus reflects in parallel rays. The rim is 40 cm wide and 30 cm from the vertex.",
+                      "படம் 5.60. குவியத்திலிருந்து வரும் ஒளி இணையான கதிர்களாக எதிரொளிக்கிறது. விளிம்பின் அகலம் 40 செ.மீ., முனையிலிருந்து அதன் தொலைவு 30 செ.மீ.")),
 
         # Example 5.37
         ex(37,
