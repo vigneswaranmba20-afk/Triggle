@@ -914,7 +914,7 @@ function render(keepOpen=false){
   const chapter=id.match(/^chapter-(\d+)$/);
   const fusion=window.PrismFusion?.find(id);
   if(fusion){
-    fusionConcept(fusion);
+    if(!window.SocratesReview?.render(fusion))fusionConcept(fusion);
     window.InfinityReview?.routeEnhance(id);
     return;
   }

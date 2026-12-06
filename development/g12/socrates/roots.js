@@ -1,0 +1,181 @@
+'use strict';
+
+window.SocratesRoots = ({p, tex}) => ({
+  title: p('Roots, factors and multiplicity', 'மூலங்கள், காரணிகள், மடங்கெண்'),
+  lead: p('A rule takes in a number and subtracts three. Which input makes the output zero?',
+    'ஓர் எண்ணை எடுத்துக்கொண்டு அதிலிருந்து மூன்றைக் கழிக்கிறோம். எந்த எண்ணில் தொடங்கினால் பூச்சியம் கிடைக்கும்?'),
+  stages: [
+    {
+      id: 'root',
+      body: [
+        p(tex`Call this rule «P». It is an example of a polynomial rule. Here «x» is the input and «P(x)» is the output. The parentheses contain the input. The equals sign says the output has the value on the right.`,
+          tex`இந்த விதிக்கு «P» என்று பெயரிடுவோம். இது ஒரு பல்லுறுப்புக்கோவை விதிக்கு எடுத்துக்காட்டு. இங்கு «x» உள்ளீடு. «P(x)» அதன் வெளியீடு. அடைப்புக்குறிக்குள் உள்ளீடு எழுதப்படுகிறது. சமக்குறிக்கு வலப்புறம் வெளியீட்டின் மதிப்பு உள்ளது.`),
+        p(tex`«P(x)=x-3»`, tex`«P(x)=x-3»`),
+        p('Try the inputs 2, 3 and 4. For each one, subtract 3.',
+          '2, 3, 4 ஆகியவற்றை உள்ளீடாக முயலுங்கள். ஒவ்வொன்றிலிருந்தும் 3-ஐக் கழியுங்கள்.'),
+      ],
+      reveal: {
+        label: p('Check the outputs and see the line', 'வெளியீடுகளைச் சரிபார்த்து நேர்க்கோட்டைக் காண்க'),
+        body: [
+          p(tex`«\begin{aligned}2-3&=-1\\ 3-3&=0\\ 4-3&=1\end{aligned}»`,
+            tex`«\begin{aligned}2-3&=-1\\ 3-3&=0\\ 4-3&=1\end{aligned}»`),
+          p(tex`The input 3 makes the output zero. We call 3 a zero of the polynomial and a root of the equation «P(x)=0». To draw the graph, use the input «x» for the horizontal coordinate and call the vertical output «y». The equation of the line is «y=x-3».`,
+            tex`உள்ளீடு 3 வெளியீட்டைப் பூச்சியமாக்குகிறது. எனவே 3 பல்லுறுப்புக்கோவையின் பூச்சியமாக்கி. அது «P(x)=0» என்ற சமன்பாட்டின் மூலம். வரைபடத்தில் கிடை ஆயம் உள்ளீடு «x». செங்குத்து ஆயமான வெளியீட்டை «y» என்று அழைப்போம். நேர்க்கோட்டின் சமன்பாடு «y=x-3».`),
+        ],
+        diagram: ['line', p(
+          tex`Each plotted point is an input-output pair. The points «(2,-1)», «(3,0)» and «(4,1)» lie on the line. At «(3,0)» the line meets the horizontal axis. That point is the x-intercept.`,
+          tex`ஒவ்வொரு புள்ளியும் ஓர் உள்ளீடு–வெளியீடு சோடி. «(2,-1)», «(3,0)», «(4,1)» நேர்க்கோட்டில் உள்ளன. «(3,0)»-இல் கோடு கிடை அச்சைச் சந்திக்கிறது. அதுவே x-அச்சு வெட்டுப்புள்ளி.`)],
+      },
+      end: [p('A real graph uses real inputs and outputs, so its x-intercepts show only real roots. A polynomial can also have non-real complex roots, which do not appear as intercepts on that graph.',
+        'மெய் வரைபடத்தில் உள்ளீடும் வெளியீடும் மெய்யெண்கள். எனவே x-அச்சு வெட்டுப்புள்ளிகள் மெய் மூலங்களை மட்டுமே காட்டும். பல்லுறுப்புக்கோவைக்கு மெய்யற்ற கலப்பெண் மூலங்களும் இருக்கலாம். அவை இந்த வரைபடத்தில் அச்சு வெட்டுப்புள்ளிகளாகத் தோன்றாது.')],
+    },
+    {
+      id: 'factors',
+      title: p('A root gives a factor', 'மூலத்திற்கும் காரணிக்கும் உள்ள தொடர்பு'),
+      body: [
+        p(tex`Take a new polynomial rule. Each expression in parentheses below is a factor, meaning one of the expressions multiplied to make the whole polynomial. To expand, multiply each term of the first factor by each term of the second. The small 2 means to multiply «x» by itself.`,
+          tex`புதிய பல்லுறுப்புக்கோவை விதி ஒன்றை எடுத்துக்கொள்வோம். கீழே அடைப்புக்குறிகளுக்குள் உள்ள ஒவ்வொரு கோவையும் ஒரு காரணி. காரணிகளைப் பெருக்கினால் முழுப் பல்லுறுப்புக்கோவை கிடைக்கும். விரிக்கும்போது முதல் காரணியின் ஒவ்வொரு உறுப்பையும் இரண்டாம் காரணியின் ஒவ்வொரு உறுப்பாலும் பெருக்குங்கள். சிறிய 2 என்பது «x»-ஐ அதே «x»-ஆல் பெருக்குவதைக் குறிக்கிறது.`),
+        p(tex`«\begin{gathered}(x-2)(x+1)=\\x^2+x-2x-2\\=x^2-x-2\end{gathered}»`,
+          tex`«\begin{gathered}(x-2)(x+1)=\\x^2+x-2x-2\\=x^2-x-2\end{gathered}»`),
+        p(tex`In the last line we combined «x-2x» into «-x». The expanded polynomial is built from a constant and constant multiples of whole-number powers of «x». For finding roots the product is easier. If either factor is zero, the product is zero. If both are nonzero, their product is nonzero. This is the zero-product property, for real or complex numbers.`,
+          tex`கடைசி வரியில் «x-2x»-ஐ «-x» என்று சுருக்கினோம். விரித்த கோவையில் ஒரு மாறிலியும், «x»-ன் முழு எண் அடுக்குகளை மாறிலியால் பெருக்கிய உறுப்புகளும் உள்ளன. மூலங்களைக் காண பெருக்கல் வடிவம் எளிது. ஒரு காரணி பூச்சியமானாலும் பெருக்கற்பலன் பூச்சியம். இரண்டுமே பூச்சியமற்றவை என்றால் பெருக்கற்பலனும் பூச்சியமற்றது. மெய்யெண்களுக்கும் கலப்பெண்களுக்கும் இது பொருந்தும்.`),
+        p(tex`With input 2, the first factor vanishes because «2-2=0».`,
+          tex`உள்ளீடு 2 எனில் «2-2=0» என்பதால் முதல் காரணி பூச்சியம்.`),
+        p(tex`«\begin{aligned}P(2)&=0\cdot3\\&=0\end{aligned}»`,
+          tex`«\begin{aligned}P(2)&=0\cdot3\\&=0\end{aligned}»`),
+        p(tex`With input −1, the second factor vanishes because «-1+1=0».`,
+          tex`உள்ளீடு −1 எனில் «-1+1=0» என்பதால் இரண்டாம் காரணி பூச்சியம்.`),
+        p(tex`«\begin{aligned}P(-1)&=-3\cdot0\\&=0\end{aligned}»`,
+          tex`«\begin{aligned}P(-1)&=-3\cdot0\\&=0\end{aligned}»`),
+        p(tex`Now call a candidate input «r». The factor theorem says that «r» is a root of «P(x)=0» if and only if «x-r» is a factor of «P(x)». “If and only if” means both directions work. A factor gives a root, and a root gives a factor. Being a factor means dividing exactly with zero remainder and a polynomial quotient.`,
+          tex`இப்போது சோதிக்க வேண்டிய உள்ளீட்டை «r» என்போம். காரணித் தேற்றத்தின்படி, «r» என்பது «P(x)=0»-ன் மூலம் ஆவதற்கும், «x-r» என்பது «P(x)»-ன் காரணி ஆவதற்கும் ஒரே நிபந்தனைதான். இரு திசைகளிலும் கூற்று பொருந்தும். காரணி இருந்தால் மூலம் கிடைக்கும். மூலம் இருந்தால் காரணி கிடைக்கும். ஒரு காரணியால் வகுக்கும்போது பல்லுறுப்புக்கோவை ஈவாகவும் பூச்சியம் மீதியாகவும் கிடைக்கும்.`),
+      ],
+      reveal: {
+        label: p('Why does the theorem work both ways?', 'தேற்றம் ஏன் இரு திசைகளிலும் பொருந்துகிறது?'),
+        body: [
+          p(tex`Divide «P(x)» by the linear expression «x-r». Call the polynomial quotient (the result of division) «Q(x)» and the constant remainder «c». The remainder is constant because division cancels powers of «x» one by one until only a constant may be left.`,
+            tex`«P(x)»-ஐ «x-r» என்ற முதல் படிக் கோவையால் வகுப்போம். வகுத்துக் கிடைக்கும் பல்லுறுப்புக்கோவை ஈவை «Q(x)» என்றும் மாறிலி மீதியை «c» என்றும் அழைப்போம். வகுக்கும்போது «x»-ன் அடுக்குள்ள உறுப்புகள் ஒவ்வொன்றாக நீங்கும். இறுதியில் ஒரு மாறிலி மட்டுமே மீதியாக இருக்கலாம்.`),
+          p(tex`«\begin{gathered}P(x)=\\(x-r)Q(x)+c\end{gathered}»`, tex`«\begin{gathered}P(x)=\\(x-r)Q(x)+c\end{gathered}»`),
+          p(tex`Use «r» as the input. The product is zero, so «P(r)=c». A zero output makes the remainder zero. Conversely, a zero remainder makes the output at «r» zero. This holds for real or complex coefficients and inputs, using complex arithmetic if needed.`,
+            tex`«r»-ஐ உள்ளீடாக இடுங்கள். பெருக்கற்பலன் பூச்சியமாவதால் «P(r)=c». வெளியீடு பூச்சியம் என்றால் மீதி பூச்சியம். மாறாக மீதி பூச்சியம் என்றால் «r»-இல் வெளியீடு பூச்சியம். கெழுக்களும் உள்ளீடுகளும் மெய்யெண்களாகவோ கலப்பெண்களாகவோ இருக்கலாம். தேவைக்கேற்ப கலப்பெண் கணக்கைப் பயன்படுத்தலாம்.`),
+        ],
+      },
+    },
+    {
+      id: 'video',
+      body: [p('Optional video. Compare a real graph with two x-intercepts to one that stays above the axis. The second equation still has roots in the complex plane.',
+        'விருப்பக் காணொளி. x-அச்சை இரு இடங்களில் சந்திக்கும் மெய் வரைபடத்தையும் அச்சுக்கு மேலேயே இருக்கும் மெய் வரைபடத்தையும் ஒப்பிடுங்கள். இரண்டாவது சமன்பாட்டிற்குக் கலப்புத் தளத்தில் மூலங்கள் உள்ளன.')],
+      video: true,
+    },
+    {
+      id: 'parity',
+      title: p('Why some roots touch and others cross', 'சில மூலங்களில் தொடுவதும் சிலவற்றில் கடப்பதும் ஏன்?'),
+      body: [
+        p(tex`Multiplicity means the number of copies of the same factor. For a nonzero polynomial, count copies of «x-r» until the remaining polynomial gives a nonzero output at «r». For example, «y=x» has one copy of «x» and «y=x^2» has two. Both have the real root zero.`,
+          tex`ஒரே காரணி எத்தனை முறை வருகிறது என்பதே மடங்கெண். பூச்சியப் பல்லுறுப்புக்கோவை அல்லாத ஒன்றில், மீதமுள்ள கோவையின் மதிப்பு «r»-இல் பூச்சியமில்லாமல் ஆகும் வரை «x-r» காரணியைப் பிரித்தெடுத்து எண்ணுங்கள். «y=x»-இல் «x» காரணி ஒருமுறை வருகிறது. «y=x^2»-இல் இருமுறை வருகிறது. இரண்டிலும் பூச்சியம் ஒரு மெய் மூலம்.`),
+        p('Try the inputs −1 and 1 for both rules. Which rule changes sign on the two sides of zero?',
+          'இரு விதிகளுக்கும் −1, 1 ஆகிய உள்ளீடுகளை முயலுங்கள். எந்த விதியின் வெளியீட்டுக் குறி பூச்சியத்தின் இருபுறமும் மாறுகிறது?'),
+      ],
+      reveal: {
+        label: p('Compare the two graphs', 'இரு வரைபடங்களையும் ஒப்பிடுக'),
+        diagram: ['parity', p(
+          tex`Solid line, «y=x». At −1 the output is −1 and at 1 it is 1, so it crosses. Dashed curve, «y=x^2». The output is 1 at both inputs. It touches the axis at «(0,0)» from above.`,
+          tex`தொடர்கோடு «y=x». உள்ளீடு −1 எனில் வெளியீடு −1. உள்ளீடு 1 எனில் வெளியீடு 1. எனவே கோடு அச்சைக் கடக்கிறது. இடைவெளிக் கோடு «y=x^2». இரு உள்ளீடுகளுக்கும் வெளியீடு 1. அது «(0,0)»-இல் அச்சை மேலிருந்து தொடுகிறது.`)],
+      },
+      end: [
+        p(tex`For a real root «r» of a nonzero polynomial with real coefficients, the factor «x-r» is negative just to the left and positive just to the right. An odd number of copies gives opposite signs. An even number gives the same positive sign on both sides. The remaining factor is nonzero at «r» and its values vary continuously, so its sign stays the same close enough to «r».`,
+          tex`மெய்க் கெழுக்களுள்ள, பூச்சியப் பல்லுறுப்புக்கோவை அல்லாத ஒன்றின் மெய் மூலம் «r» எனக் கொள்வோம். «x-r» என்பது «r»-க்கு அருகில் இடப்புறம் குறை, வலப்புறம் மிகை. ஒற்றைப்படை எண்ணிக்கையில் காரணிகள் இருந்தால் இருபுறமும் குறிகள் வேறுபடும். இரட்டைப்படை எண்ணிக்கையில் இருந்தால் இருபுறமும் மிகையாக இருக்கும். மீதமுள்ள காரணியின் மதிப்பு «r»-இல் பூச்சியமல்ல. அதன் மதிப்புகள் தொடர்ச்சியாக மாறுவதால் «r»-க்கு மிக அருகில் அதன் குறி மாறாது.`),
+        p('The whole graph crosses at odd multiplicity and touches at even multiplicity. It can touch from below or from above. An odd crossing can flatten as it crosses. For example, cubing means multiplying three copies of the input, and the graph of the cubing rule flattens as it crosses at zero.',
+          'மடங்கெண் ஒற்றைப்படை என்றால் முழு வரைபடம் அச்சைக் கடக்கும். இரட்டைப்படை என்றால் அச்சைத் தொடும். அது கீழிருந்தோ மேலிருந்தோ தொடலாம். ஒற்றைப்படை மடங்கெண்ணில் அச்சைக் கடக்கும் இடத்தில் வரைபடம் தட்டையாகவும் இருக்கலாம். எடுத்துக்காட்டாக, உள்ளீட்டை மூன்று முறை காரணியாகக் கொண்ட முப்படி வரைபடம் பூச்சியத்தைக் கடக்கும் இடத்தில் தட்டையாகிறது.'),
+      ],
+    },
+    {
+      id: 'worked',
+      title: p('Read a factored cubic', 'காரணிகளாக உள்ள முப்படிக் கோவையைப் படித்தல்'),
+      body: [
+        p(tex`A cubic has highest power three after expansion. This one has two copies of «x+1» and one of «x-3». Predict how the graph meets the axis at each root.`,
+          tex`முப்படிக் கோவையை விரித்தால் மிக உயர்ந்த அடுக்கு மூன்று. இதில் «x+1» இருமுறையும் «x-3» ஒருமுறையும் வருகின்றன. ஒவ்வொரு மூலத்திலும் வரைபடம் அச்சை எப்படிச் சந்திக்கும் எனக் கணியுங்கள்.`),
+        p(tex`«\begin{gathered}P(x)=\\(x+1)^2(x-3)\end{gathered}»`, tex`«\begin{gathered}P(x)=\\(x+1)^2(x-3)\end{gathered}»`),
+      ],
+      reveal: {
+        label: p('Check the signs and graph', 'குறிகளையும் வரைபடத்தையும் சரிபார்க்கவும்'),
+        body: [
+          p(tex`Set «x+1» to zero. This gives −1, with multiplicity 2 because the other factor is −4 there.`,
+            tex`«x+1»-ஐப் பூச்சியமாக்கினால் −1 கிடைக்கும். அங்கு மற்ற காரணியின் மதிப்பு −4 என்பதால் −1-ன் மடங்கெண் 2.`),
+          p(tex`On either side of −1 the squared factor is positive and «x-3» stays negative nearby. For instance, «P(-2)=-5» and «P(0)=-3». The graph touches from below.`,
+            tex`−1-ன் இருபுறமும் வர்க்கக் காரணி மிகை. அருகில் «x-3» குறையாகவே இருக்கிறது. எடுத்துக்காட்டாக «P(-2)=-5», «P(0)=-3». ஆகவே வரைபடம் கீழிருந்து அச்சைத் தொடுகிறது.`),
+          p(tex`Set «x-3» to zero. This gives 3, with multiplicity 1 because the squared factor is 16 there.`,
+            tex`«x-3»-ஐப் பூச்சியமாக்கினால் 3 கிடைக்கும். அங்கு வர்க்கக் காரணியின் மதிப்பு 16 என்பதால் 3-ன் மடங்கெண் 1.`),
+          p(tex`Near 3 the squared factor stays positive. The other factor changes from negative to positive. For example, «P(2)=-9» while «P(3.5)=10.125». The graph crosses from below to above.`,
+            tex`3-க்கு அருகில் வர்க்கக் காரணி மிகையாகவே இருக்கிறது. மற்ற காரணி குறையிலிருந்து மிகையாக மாறுகிறது. எடுத்துக்காட்டாக «P(2)=-9», «P(3.5)=10.125». வரைபடம் கீழிருந்து மேலே கடக்கிறது.`),
+        ],
+        diagram: ['cubic', p(
+          tex`The graph touches from below at «(-1,0)» and crosses upward at «(3,0)». The vertical axis is marked in steps of 5 and the horizontal axis in steps of 1.`,
+          tex`வரைபடம் «(-1,0)»-இல் கீழிருந்து அச்சைத் தொடுகிறது. «(3,0)»-இல் கீழிருந்து மேலே கடக்கிறது. செங்குத்து அச்சில் 5 அலகுகளுக்கு ஒருமுறையும் கிடை அச்சில் ஓர் அலகுக்கு ஒருமுறையும் அளவு குறிக்கப்பட்டுள்ளது.`)],
+      },
+      end: [p('There are two distinct roots, meaning two different values. Counting with multiplicity gives three. In general, the degree is the highest power with a nonzero coefficient. The fundamental theorem of algebra gives exactly as many complex roots as the degree for a polynomial of positive degree, counting each root with its multiplicity. A nonzero constant has no roots. The zero polynomial vanishes for every input and has no finite multiplicity at a root.',
+        'இங்கு இரு வெவ்வேறு மூலங்கள் உள்ளன. மடங்கெண்ணுடன் எண்ணினால் மூன்று. பொதுவாக, பூச்சியமற்ற கெழுவைக் கொண்ட மிக உயர்ந்த அடுக்கே படி. அடிப்படை இயற்கணிதத் தேற்றத்தின்படி, மிகைப் படியுள்ள பல்லுறுப்புக்கோவையின் கலப்பெண் மூலங்களை மடங்கெண்ணுடன் எண்ணினால் அவற்றின் எண்ணிக்கை அதன் படிக்குச் சமம். பூச்சியமற்ற மாறிலிக்கு மூலம் கிடையாது. பூச்சியப் பல்லுறுப்புக்கோவை எல்லா உள்ளீடுகளிலும் பூச்சியமாகும். அதன் மூலங்களுக்குக் குறிப்பிட்ட மடங்கெண் இல்லை.')],
+    },
+    {
+      id: 'practice',
+      title: p('Try the repeated factor', 'மீண்டும் வரும் காரணியைப் பயன்படுத்துங்கள்'),
+      body: [p(tex`Original practice. For «(x+2)^2(x-1)», use the repeated factor «x+2» to find its root and multiplicity. Predict what the graph does there.`,
+        tex`இந்தப் பாடத்திற்காக உருவாக்கிய பயிற்சி. «(x+2)^2(x-1)»-இல் மீண்டும் வரும் «x+2» காரணியைப் பயன்படுத்தி அதன் மூலம், மடங்கெண் ஆகியவற்றைக் காணுங்கள். அந்த இடத்தில் வரைபடம் என்ன செய்யும் எனக் கணியுங்கள்.`)],
+      practice: {
+        fields: [
+          {label: p('Root from the repeated factor', 'மீண்டும் வரும் காரணியிலிருந்து கிடைக்கும் மூலம்'), answer: -2,
+            correct: p('Adding 2 to −2 gives zero, so −2 is the root.', '−2 உடன் 2-ஐக் கூட்டினால் பூச்சியம். எனவே −2 தான் மூலம்.'),
+            mistakes: {2: p('Adding 2 to 2 gives 4. Use the value that makes the sum zero.', '2 உடன் 2-ஐக் கூட்டினால் 4. கூட்டல் பூச்சியமாகும் மதிப்பை எழுதுங்கள்.')},
+            hint: p('Set x plus 2 equal to zero and subtract 2 from both sides.', 'x உடன் 2-ஐக் கூட்டியது பூச்சியத்திற்குச் சமம். இருபுறமும் 2-ஐக் கழியுங்கள்.')},
+          {label: p('Multiplicity at that root', 'அந்த மூலத்தின் மடங்கெண்'), answer: 2,
+            correct: p('There are two copies of the repeated factor.', 'அந்தக் காரணி இரண்டு முறை வருகிறது.'),
+            mistakes: {3: p('Three is the degree. Count only copies of the factor that vanishes at this root.', 'மூன்று என்பது படி. இந்த மூலத்தில் பூச்சியமாகும் காரணியை மட்டும் எண்ணுங்கள்.')},
+            hint: p('Read the exponent on the full repeated factor.', 'அடைப்புக்குறிக்குள் உள்ள முழுக் காரணியின் அடுக்கைப் படியுங்கள்.')},
+          {label: p('What the graph does there', 'அங்கு வரைபடத்தின் போக்கு'), answer: 'touch-below',
+            choices: [
+              ['cross', p('Crosses', 'கடக்கும்')],
+              ['touch-above', p('Touches from above', 'மேலிருந்து தொடும்')],
+              ['touch-below', p('Touches from below', 'கீழிருந்து தொடும்')],
+            ],
+            correct: p('It touches from below. The squared factor is positive on both sides and the other factor is negative nearby.',
+              'அது கீழிருந்து தொடும். வர்க்கக் காரணி இருபுறமும் மிகை. அருகில் மற்ற காரணி குறை.'),
+            mistakes: {
+              cross: p('Two copies give the same sign on both sides. Follow the sign of the other factor.',
+                'இரண்டு பிரதிகள் இருப்பதால் இருபுறமும் ஒரே குறி. மற்ற காரணியின் குறியைப் பாருங்கள்.'),
+              'touch-above': p('It does touch. Near −2, subtracting 1 from the input gives a negative output for the other factor.',
+                'அச்சைத் தொடுவது சரி. −2-க்கு அருகில் உள்ளீட்டிலிருந்து 1-ஐக் கழித்தால் மற்ற காரணியின் மதிப்பு குறையாகும்.'),
+            },
+            hint: p('Check whether the output changes sign and whether it is above or below the axis.',
+              'வெளியீட்டுக் குறி மாறுகிறதா, அச்சுக்கு மேலே உள்ளதா கீழே உள்ளதா என்று பாருங்கள்.')},
+        ],
+      },
+      reveal: {
+        label: p('Show the worked answer', 'செய்முறையுடன் விடையைக் காண்க'),
+        body: [p(tex`The repeated root is −2 because «-2+2=0». The two copies give multiplicity 2. Near −2 the factor «x-1» is negative. The graph touches from below. The other root is 1, where the graph crosses from below to above.`,
+          tex`«-2+2=0» என்பதால் மீண்டும் வரும் மூலம் −2. இரண்டு பிரதிகள் இருப்பதால் மடங்கெண் 2. −2-க்கு அருகில் «x-1» குறை. வரைபடம் கீழிருந்து அச்சைத் தொடுகிறது. மற்ற மூலம் 1. அங்கு வரைபடம் கீழிருந்து மேலே கடக்கிறது.`)],
+      },
+    },
+    {
+      id: 'transfer',
+      title: p('Exam-style transfer', 'தேர்வு முறையில் ஒரு புதிய கணக்கு'),
+      body: [
+        p('Original practice. For this polynomial, name the linear factors and give each root and its multiplicity. Explain whether the graph touches or crosses at each root, and on which side of the axis it lies nearby.',
+          'இந்தப் பாடத்திற்காக உருவாக்கிய பயிற்சி. இந்தப் பல்லுறுப்புக்கோவையின் முதல் படிக் காரணிகளையும், ஒவ்வொரு மூலத்தையும் அதன் மடங்கெண்ணையும் எழுதுங்கள். ஒவ்வொரு மூலத்திலும் வரைபடம் அச்சைத் தொடுகிறதா அல்லது கடக்கிறதா? மூலத்தின் அருகில் அச்சுக்கு எந்தப் பக்கம் அமைகிறது? காரணம் கூறுங்கள்.'),
+        p(tex`«\begin{gathered}P(x)=\\(x-2)^3(x+1)^2\end{gathered}»`, tex`«\begin{gathered}P(x)=\\(x-2)^3(x+1)^2\end{gathered}»`),
+      ],
+      reveal: {
+        label: p('Show the model answer', 'மாதிரி விடையைக் காண்க'),
+        body: [
+          p(tex`The factor «x-2» vanishes at 2 and occurs three times. Its sign changes from negative to positive there, and its cube keeps that sign. The squared factor is positive near 2. Therefore the graph crosses from below to above at «(2,0)».`,
+            tex`«x-2» காரணி 2-இல் பூச்சியம். அது மூன்று முறை வருகிறது. அங்கு அதன் குறி குறையிலிருந்து மிகையாக மாறுகிறது. அதன் முப்படியும் அதே குறியைக் கொண்டிருக்கும். 2-க்கு அருகில் வர்க்கக் காரணி மிகை. எனவே வரைபடம் «(2,0)»-இல் கீழிருந்து மேலே அச்சைக் கடக்கிறது.`),
+          p(tex`The factor «x+1» vanishes at −1 and occurs twice. Its square is positive on both sides. The cubed factor is negative near −1. Therefore the graph touches the axis from below at «(-1,0)».`,
+            tex`«x+1» காரணி −1-இல் பூச்சியம். அது இரண்டு முறை வருகிறது. அதன் வர்க்கம் இருபுறமும் மிகை. −1-க்கு அருகில் முப்படிக் காரணி குறை. எனவே வரைபடம் «(-1,0)»-இல் கீழிருந்து அச்சைத் தொடுகிறது.`),
+          p('Count two distinct roots or five with multiplicity. A plus sign in a factor can give a negative root. Even multiplicity alone does not tell you which side of the axis the graph lies on.',
+            'வெவ்வேறு மூலங்கள் இரண்டு. மடங்கெண்ணுடன் எண்ணினால் ஐந்து. ஒரு காரணியில் கூட்டல் குறி இருந்தாலும் அதன் மூலம் குறை எண்ணாக இருக்கலாம். மடங்கெண் இரட்டைப்படை என்பதை மட்டும் வைத்து வரைபடம் அச்சுக்கு எந்தப் பக்கம் அமையும் என்று சொல்ல முடியாது.'),
+        ],
+      },
+      end: [p('For revision, set each factor to zero, count its copies, then check the sign of the remaining factor near each root.',
+        'மீள்பார்வைக்கு, ஒவ்வொரு காரணியையும் பூச்சியமாக்குங்கள். அது எத்தனை முறை வருகிறது என எண்ணுங்கள். பிறகு ஒவ்வொரு மூலத்தின் அருகிலும் மீதமுள்ள காரணியின் குறியைச் சரிபாருங்கள்.')],
+    },
+  ],
+});

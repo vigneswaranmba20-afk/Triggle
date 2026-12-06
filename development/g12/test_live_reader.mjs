@@ -67,6 +67,31 @@ export async function checkPublicEntry(page, origin, lang) {
   await page.locator('.discover-home-classes').waitFor();
 }
 
+async function checkSocratesRoutes(page, origin) {
+  const routes = [
+    {route: 'complex-lab-0', stage: 'plane', graph: 'argand', clip: '001'},
+    {route: 'concept/g12-ch3-polynomial-roots', stage: 'worked', graph: 'cubic', clip: '014'},
+  ];
+  for (const {route, stage, graph, clip} of routes) {
+    const url = new URL('/site/g12-preview/?lang=en#' + route, origin);
+    assert.equal((await page.goto(url.href)).status(), 200);
+    const lesson = page.locator('main .socrates-path');
+    await lesson.waitFor();
+    assert.equal(await page.locator('main').getAttribute('data-route'), route);
+    assert.equal(await lesson.locator('[data-lesson]').getAttribute('data-lesson'), clip);
+    assert.equal(await lesson.locator('video').count(), 0);
+    await lesson.locator(`[data-stage="${stage}"] summary`).tap();
+    await lesson.locator(`[data-graph="${graph}"]`).waitFor();
+    assert(await lesson.locator('.katex').count());
+    assert.equal(await lesson.locator('.katex-error').count(), 0);
+    await page.locator('#language').tap();
+    assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
+    await lesson.locator(`[data-graph="${graph}"]`).waitFor();
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+  }
+  console.log(`PASS both released Socrates concept routes in English and Tamil on ${origin}`);
+}
+
 async function verifyLive() {
   const code = process.env.G12_ACCESS_CODE;
   const mode = (process.env.G12_ACCESS_MODE || 'LOCKED').trim().toUpperCase();
@@ -94,6 +119,7 @@ async function verifyLive() {
             await checkPublicEntry(page, origin, lang);
           }
           await checkFinalStudyRoutes(page, origin);
+          if (process.env.G12_SOCRATES_RELEASE === 'RELEASED') await checkSocratesRoutes(page, origin);
           assert.deepEqual(errors, []);
           console.log(`PASS anonymous bilingual reader, deep links, study routes and return home on ${origin}`);
           continue;
@@ -105,6 +131,7 @@ async function verifyLive() {
         }).catch(() => null);
         assert.equal(login?.status(), 200, 'Protected reader login request failed');
         await checkFinalStudyRoutes(page, origin);
+        if (process.env.G12_SOCRATES_RELEASE === 'RELEASED') await checkSocratesRoutes(page, origin);
         await page.locator('#lock-preview').tap();
         await page.locator('#unlockForm').waitFor();
         assert.equal((await context.request.get(origin + '/site/g12-preview/questions.json')).status(), 401);

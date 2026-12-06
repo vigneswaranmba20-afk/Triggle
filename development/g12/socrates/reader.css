@@ -1,0 +1,73 @@
+.socrates-heading .concept-heading-controls { margin-block-end: .25rem; }
+.socrates-heading h1 { margin-block: .3em .25em; overflow-wrap: anywhere; }
+.socrates-path { min-width: 0; }
+.socrates-path > .step { margin-block: 0 1rem; }
+.socrates-stage { margin-block: 0 .85rem; }
+.socrates-stage h2 { margin-block: 0 .5em; overflow-wrap: anywhere; }
+.socrates-path .prose { overflow-wrap: anywhere; }
+.socrates-stage details {
+  margin-block: .6rem;
+  border: 0;
+  border-block-start: 1px solid var(--bond-border);
+  border-radius: 0;
+  padding: 0;
+}
+.socrates-stage .fusion-powers { padding-inline: 0; border: 0; }
+.socrates-stage .fusion-powers > button {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.socrates-stage summary {
+  display: list-item;
+  padding-block: .65rem;
+  min-height: 44px;
+  font-weight: 650;
+  cursor: pointer;
+}
+.socrates-stage :focus-visible { outline: 3px solid #268d70; outline-offset: 3px; }
+.socrates-graph { margin: .7rem 0; }
+.socrates-graph > svg { display: block; max-width: 21rem; width: 100%; margin-inline: auto; }
+.socrates-graph text { font-size: 14px; fill: var(--text-primary, #182b32); }
+.socrates-graph .gridline { stroke: currentColor; opacity: .17; stroke-width: 1; }
+.socrates-graph .axis { stroke: currentColor; stroke-width: 1.4; }
+.socrates-graph .projection { stroke: #147690; stroke-width: 1.7; stroke-dasharray: 4 3; }
+.socrates-graph .curve { fill: none; stroke: #147690; stroke-width: 2.6; }
+.socrates-graph .second { stroke: #9a4b22; stroke-dasharray: 6 4; }
+.socrates-graph .point { fill: #0b566a; stroke: white; stroke-width: 1; }
+.socrates-graph figcaption { margin-block-start: .4rem; }
+.socrates-field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .35rem;
+  margin-block: .75rem;
+}
+.socrates-field label, .socrates-field legend { overflow-wrap: anywhere; }
+.socrates-field > label:not(.socrates-choice), .socrates-field legend { font-weight: 650; }
+fieldset.socrates-field { border: 0; padding: 0; min-width: 0; }
+.socrates-choice {
+  display: flex;
+  align-items: center;
+  gap: .5em;
+  min-height: 44px;
+  padding: .3em .45em;
+  border: 1px solid var(--bond-border);
+  border-radius: .45rem;
+  cursor: pointer;
+}
+.socrates-choice span { min-width: 0; overflow-wrap: anywhere; }
+.socrates-choice input { width: 1em; height: 1em; flex: none; accent-color: var(--text-navigation); }
+.socrates-field input[type="text"] {
+  font: inherit;
+  width: min(100%, 22rem);
+  min-height: 44px;
+  padding: .35em .6em;
+  border: 1px solid var(--muted, #596568);
+  border-radius: .45rem;
+  background: var(--surface-content, white);
+  color: inherit;
+}
+.socrates-actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+.socrates-actions button { min-height: 44px; max-width: 100%; overflow-wrap: anywhere; }
+.socrates-result ul { margin: .65rem 0; padding-inline-start: 1.25em; }
+.socrates-stage .prism-lessons { margin-block-end: 0; }
