@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220">
+  <title>Circle centred at (2, −1), radius 3</title>
+  <desc>The equal-scale real and imaginary axes meet at the origin. A horizontal segment goes from (2, −1) to (5, −1), a distance of 3.</desc>
+  <rect width="280" height="220" rx="12" fill="#f5faf8"/>
+  <g stroke="#536963" fill="none">
+    <path d="M18 90H256l-5-4m5 4-5 4M100 202V18l-4 5m4-5 4 5"/>
+  </g>
+  <circle cx="148" cy="114" r="72" fill="none" stroke="#17684b" stroke-width="2"/>
+  <path d="M148 114h72" stroke="#17684b" stroke-width="2" stroke-dasharray="6 3"/>
+  <g fill="#142d25">
+    <circle cx="148" cy="114" r="4"/><circle cx="220" cy="114" r="4"/>
+    <g font-size="13" font-family="system-ui,sans-serif">
+      <text x="260" y="94">Re</text><text x="108" y="22">Im</text><text x="86" y="106">0</text>
+      <text x="125" y="138">(2, −1)</text><text x="198" y="138">(5, −1)</text><text x="179" y="108">3</text>
+    </g>
+  </g>
+</svg>

@@ -48,13 +48,19 @@ window.PrismLessons = (() => {
     if(value)n.textContent=value;
     return n;
   }
-  function mount(root,route,lang='en'){
-    const config=routes[route];
+  function mount(root,route,lang='en',fusionLessons=null){
+    const isFusion=Array.isArray(fusionLessons);
+    if(isFusion && !fusionLessons.length)return;
+    const config=isFusion
+      ? {primary:fusionLessons[0].id,extra:fusionLessons.slice(1).map(lesson=>lesson.id)}
+      : routes[route];
+    const lookup=isFusion ? new Map(fusionLessons.map(lesson=>[lesson.id,lesson])) : byId;
     if(!config||(!RELEASED&&new URLSearchParams(location.search).get('prism-preview')!=='1'))return;
     if(root.querySelector('[data-prism]'))return;
     const t=(en,ta)=>lang==='ta'?ta:en;
     const section=node('section','prism-lessons');
     section.dataset.prism=route;
+    if(isFusion)section.dataset.fusionMedia='';
     section.setAttribute('aria-label',t('Visual lessons','காட்சி வழிப் பாடங்கள்'));
     const stage=node('div','prism-stage');
     stage.hidden=true;
@@ -94,7 +100,18 @@ window.PrismLessons = (() => {
       }
       speed.addEventListener('change',()=>{video.playbackRate=Number(speed.value);});
       speedLabel.append(speed);
-      const step=next[lesson.id];
+      stage.append(head,video,speedLabel,error);
+      const step=isFusion ? null : next[lesson.id];
+      if(step)stage.append(exploration(step,video));
+      cleanup=()=>{
+        video.pause();
+        video.removeAttribute('src');
+        video.load();
+      };
+      video.src=lesson.src;
+      stage.scrollIntoView({block:'nearest',behavior:'auto'});
+    }
+    function exploration(step,video){
       const bridge=node('div','prism-bridge');
       bridge.append(node('p','nexus-guide',t(step.en,step.ta)));
       const explore=node('button','lab-chip prism-explore',t('Try it yourself →','நீங்களே முயல்க →'));
@@ -107,20 +124,10 @@ window.PrismLessons = (() => {
       const onEnded=()=>{explore.textContent=t('Lesson complete · Try it yourself →','பாடம் முடிந்தது · நீங்களே முயல்க →');};
       video.addEventListener('ended',onEnded);
       bridge.append(explore);
-      stage.append(head,video,speedLabel,error,bridge);
-      cleanup=()=>{
-        video.removeEventListener('error',onError);
-        video.removeEventListener('ended',onEnded);
-        video.pause();
-        video.removeAttribute('src');
-        video.load();
-      };
-      video.src=lesson.src;
-      stage.scrollIntoView({block:'nearest',behavior:'auto'});
-      // Opening a lesson shows native controls without autoplay. Playback requires Play.
+      return bridge;
     }
     function lessonButton(id,primary=false){
-      const lesson=byId.get(id);
+      const lesson=lookup.get(id);
       const button=node('button',primary?'prism-primary':'prism-lesson');
       button.type='button';
       button.dataset.lesson=id;
@@ -136,20 +143,25 @@ window.PrismLessons = (() => {
       return button;
     }
     if(config.primary)section.append(lessonButton(config.primary,true));
-    const details=node('details','prism-path');
-    const heading=node('summary','prism-summary',config.primary
-      ?t('New to complex numbers?','கலப்பு எண்களுக்குப் புதியவரா?')
-      :t('Watch visual lessons','காட்சிப் பாடங்களைப் பார்க்கவும்'));
-    const count=node('span','prism-meta',config.extra.length+' '+t('lessons','பாடங்கள்')+' · '+(config.primary?'5:13':'10:24'));
-    heading.append(count);
-    const list=node('div','prism-list');
-    for(const id of config.extra)list.append(lessonButton(id));
-    details.append(heading,list);
-    section.append(details,stage);
+    if(config.extra.length)section.append(lessonList());
+    section.append(stage);
     if(route==='chapter-2'){
       const target=root.querySelector('.chapter-block h2.section');
       if(target)target.before(section);else root.append(section);
     }else root.append(section);
+    function lessonList(){
+      const details=node('details','prism-path');
+      const title=isFusion ? t('More videos','மேலும் காணொளிகள்') : config.primary
+        ?t('New to complex numbers?','கலப்பு எண்களுக்குப் புதியவரா?')
+        :t('Watch visual lessons','காட்சிப் பாடங்களைப் பார்க்கவும்');
+      const heading=node('summary','prism-summary',title);
+      const duration=isFusion ? '' : ' · '+(config.primary?'5:13':'10:24');
+      heading.append(node('span','prism-meta',config.extra.length+' '+t('lessons','பாடங்கள்')+duration));
+      const list=node('div','prism-list');
+      for(const id of config.extra)list.append(lessonButton(id));
+      details.append(heading,list);
+      return details;
+    }
   }
   return Object.freeze({mount,dispose,continueExploration});
 })();

@@ -1,0 +1,49 @@
+"""Independent exact arithmetic for the Fusion worked examples and sign/domain boundaries."""
+import sympy as sp
+
+
+x, y, t = sp.symbols("x y t")
+i = sp.I
+
+
+def sign_changes(poly):
+    signs = [sp.sign(coefficient) for coefficient in sp.Poly(poly, x).all_coeffs() if coefficient]
+    return sum(left != right for left, right in zip(signs, signs[1:]))
+
+
+assert (i ** 23, i ** 24, i ** 30) == (-i, 1, -1)
+assert {sp.expand((x**2 + 6*x + 13).subs(x, -3 + k*2*i)) for k in (-1, 1)} == {0}
+assert (-2+3*i)+(4-i) == 2+2*i
+assert sp.expand((2-3*i)*(1+2*i)) == 8+i
+assert sp.expand(((-1+7*i)/5)*(2-i)) == 1+3*i
+assert abs(12+5*i) == 13
+assert sp.expand((2+3*i)**2) == -5+12*i
+assert abs((5-i)-(2-i)) == 3
+assert sp.arg(-2-2*sp.sqrt(3)*i) == -2*sp.pi/3
+assert sp.arg(-4*i) == -sp.pi/2 and sp.arg(-3) == sp.pi
+assert sp.arg(0) is sp.nan
+for power in range(-8, 13):
+    quotient, remainder = divmod(power, 4)
+    assert i**power == (i**4)**quotient * i**remainder
+    assert sum(i**(power + offset) for offset in range(4)) == 0
+assert (3*i)*(2*i) == -6
+assert sp.expand((3+2*i)*(-2*i)) == 4-6*i
+angles = [sp.pi/6, 5*sp.pi/6, 3*sp.pi/2]
+roots = [2*(sp.cos(angle)+i*sp.sin(angle)) for angle in angles]
+assert len(set(roots)) == 3 and {sp.expand(root**3) for root in roots} == {8*i}
+assert sp.roots((x+1)**2*(x-3)) == {-1: 2, 3: 1}
+assert sp.expand((x+4)*(x-7)) == x**2-3*x-28
+assert sp.expand((x+1-4*i)*(x+1+4*i)) == x**2+2*x+17
+assert {u*u+3*3 for u in (-4, 4)} == {25}
+assert sp.factor(2*x**3-5*x**2+4*x-1) == (x-1)**2*(2*x-1)
+assert sp.expand((y-4)**2+(y-4)-6) == y*y-7*y+6
+q = x**4-7*x**3+13*x*x-7*x+1
+assert sp.expand(q/x**2) == sp.expand((t*t-7*t+11).subs(t,x+1/x))
+assert all(root > 2 for root in sp.solve(t*t-7*t+11,t))
+assert sp.solve(sp.sqrt(2*x+3)-x, x) == [3]
+p = x**3-3*x**2-6*x+8
+assert (sign_changes(p), sign_changes(p.subs(x,-x))) == (2,1)
+assert sp.factor(p) == (x-4)*(x-1)*(x+2)
+assert (sign_changes(x**3-4*x), sign_changes((-x)**3+4*x)) == (1,1)
+
+print("PASS: 21 Fusion lessons' representative calculations, roots, signs and domain boundaries")

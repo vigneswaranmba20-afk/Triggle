@@ -26,15 +26,15 @@ def content():
     assert len({r['id'] for r in rows})==len(rows)
     return rows
 
-def production_infinity_enabled(config=HERE/'production.env'):
-    key = 'G12_INFINITY_RELEASE='
+def production_release_enabled(name, config=HERE/'production.env'):
+    key = name + '='
     values = [line[len(key):].strip() for line in config.read_text().splitlines() if line.startswith(key)]
     if len(values) != 1 or values[0] not in {'HOLD', 'RELEASED'}:
-        raise ValueError('Set G12_INFINITY_RELEASE to HOLD or RELEASED in production.env')
+        raise ValueError(f'Set {name} to HOLD or RELEASED in production.env')
     return values[0] == 'RELEASED'
 
 
-def build(out, *, infinity_review=False):
+def build(out, *, infinity_review=False, prism_fusion_review=False):
     out=out.resolve()
     if REPO==out or REPO in out.parents:
         raise ValueError("Use a separate build directory outside the checkout")
@@ -42,8 +42,11 @@ def build(out, *, infinity_review=False):
     if any(out.iterdir()) and not (out/'.g12-preview').is_file():
         raise ValueError("Choose an empty directory for the first build")
     (out/'.g12-preview').touch()
+    fusion_marker = out / '.prism-fusion-review'
+    if fusion_marker.exists() and not prism_fusion_review:
+        raise ValueError('Use a separate output directory for the standard Grade 12 build')
     review_marker = out / '.infinity-review'
-    if review_marker.exists() and not infinity_review:
+    if review_marker.exists() and not (infinity_review or prism_fusion_review):
         raise ValueError('Use a separate output directory for the standard Grade 12 build')
     for p in (HERE/'web').iterdir():
         shutil.copyfile(p,out/p.name)
@@ -53,10 +56,20 @@ def build(out, *, infinity_review=False):
     for row in rows:
         if row["id"] in difficulty:
             row["difficulty"] = difficulty[row["id"]]
-    if infinity_review:
+    if infinity_review or prism_fusion_review:
         from infinity import build_review
         review_marker.touch()
         build_review(out, rows)
+    if prism_fusion_review:
+        fusion_marker.touch()
+        names = ('lessons.js', 'media.js')
+        for asset in (HERE/'prism_fusion').iterdir():
+            if asset.suffix in {'.js', '.svg'}:
+                shutil.copyfile(asset, out/('prism-fusion-' + asset.name))
+        entry = out/'index.html'
+        html = entry.read_text(encoding='utf-8')
+        scripts = ''.join(f'<script src="prism-fusion-{name}"></script>' for name in names)
+        entry.write_text(html.replace('<script src="reader.js">', scripts + '<script src="reader.js">', 1), encoding='utf-8')
     site=REPO/'site'; assets=site/'assets'
     (out/'vendor/katex/fonts').mkdir(parents=True,exist_ok=True)
     for name in ['katex.min.css','katex.min.js','LICENSE']:
@@ -102,7 +115,12 @@ if __name__=='__main__':
     parser.add_argument('output',type=Path)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--infinity-review', action='store_true', help='Include Project Infinity in an isolated review build')
+    mode.add_argument('--prism-fusion-review', action='store_true', help='Include the Chapters 2–3 Fusion review')
     mode.add_argument('--production', action='store_true', help='Use the versioned Grade 12 content release setting')
     args = parser.parse_args()
-    include_infinity = production_infinity_enabled() if args.production else args.infinity_review
-    print(f"Built Grade 12 reader; {build(args.output, infinity_review=include_infinity):,} bytes before service worker.")
+    include_infinity = production_release_enabled('G12_INFINITY_RELEASE') if args.production else args.infinity_review
+    include_fusion = production_release_enabled('G12_PRISM_FUSION_RELEASE') if args.production else args.prism_fusion_review
+    if args.production and include_fusion and not include_infinity:
+        parser.error('PRISM Fusion requires the INFINITY chapter reader in production')
+    size = build(args.output, infinity_review=include_infinity, prism_fusion_review=include_fusion)
+    print(f"Built Grade 12 reader; {size:,} bytes before service worker.")

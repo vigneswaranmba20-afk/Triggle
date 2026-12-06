@@ -1,0 +1,266 @@
+[
+  {
+    "conceptId": "complex-lab-0",
+    "candidate": "Powers of i",
+    "staticComparison": "One step of the keyboard or touch control compares consecutive rotations and their remainders; a fixed frame cannot show both together.",
+    "projectedTotal": 9.0,
+    "actual": {
+      "math": 2.5,
+      "pedagogy": 1.75,
+      "interaction": 1.5,
+      "mobile": 1.25,
+      "exam": 1.0,
+      "accessibilityAndBilingual": 0.75,
+      "performance": 0.5
+    },
+    "rawTotal": 9.25,
+    "veto": "passed for review build",
+    "disposition": "accepted-preview",
+    "evidence": [
+      "test_math.py: all 21 integer exponent states and four-term sums",
+      "test_browser.py: both interfaces, 320/360/390/1280 CSS px, key/touch interaction, coordinates and reset",
+      "screenshots/powers-*-*.png"
+    ],
+    "limitations": [
+      "Fresh self-review with automated evidence. The SVG uses compact Re/Im labels and the English graphic accessible name; equivalent directions and math are available in English and Tamil."
+    ]
+  },
+  {
+    "conceptId": "complex-lab-1",
+    "candidate": "Argand and vector addition",
+    "staticComparison": "A worked coordinate displacement covers the current goal while linked NEXUS work is in review.",
+    "projectedTotal": null,
+    "actual": null,
+    "rawTotal": null,
+    "veto": "not evaluated for interactive release",
+    "disposition": "static-explanation",
+    "evidence": [],
+    "limitations": [
+      "No interactive score asserted."
+    ]
+  },
+  {
+    "conceptId": "complex-lab-2",
+    "candidate": "Algebra and inverses",
+    "staticComparison": "Rectangular expansion makes all four product terms visible.",
+    "projectedTotal": null,
+    "actual": null,
+    "rawTotal": null,
+    "veto": "not evaluated for interactive release",
+    "disposition": "static-explanation",
+    "evidence": [],
+    "limitations": [
+      "No interactive score asserted."
+    ]
+  },
+  {
+    "conceptId": "complex-lab-3",
+    "candidate": "Conjugation",
+    "staticComparison": "The sign change and real denominator can be verified directly through expansion.",
+    "projectedTotal": null,
+    "actual": null,
+    "rawTotal": null,
+    "veto": "not evaluated for interactive release",
+    "disposition": "static-explanation",
+    "evidence": [],
+    "limitations": [
+      "No interactive score asserted."
+    ]
+  },
+  {
+    "conceptId": "complex-lab-4",
+    "candidate": "Modulus and triangle bounds",
+    "staticComparison": "The derivation and exact 5–12–13 triangle demonstrate both bounds.",
+    "projectedTotal": null,
+    "actual": null,
+    "rawTotal": null,
+    "veto": "not evaluated for interactive release",
+    "disposition": "static-explanation",
+    "evidence": [],
+    "limitations": [
+      "No interactive score asserted."
+    ]
+  },
+  {
+    "conceptId": "complex-lab-5",
+    "candidate": "Locus",
+    "staticComparison": "A fixed centre, radius and checked boundary point are sufficient for the first lesson; the multi-mode explorer needs a separate full review.",
+    "projectedTotal": null,
+    "actual": null,
+    "rawTotal": null,
+    "veto": "not evaluated for interactive release",
+    "disposition": "static-figure",
+    "evidence": [],
+    "limitations": [
+      "No interactive score asserted."
+    ]
+  },
+  {
+    "conceptId": "complex-lab-6",
+    "candidate": "Polar form",
+    "staticComparison": "The text covers the origin, axes, reference angle and branch. The explorer remains deferred until domain states and layout have dedicated review.",
+    "projectedTotal": null,
+    "actual": null,
+    "rawTotal": null,
+    "veto": "not evaluated for interactive release",
+    "disposition": "static-explanation",
+    "evidence": [],
+    "limitations": [
+      "No interactive score asserted."
+    ]
+  },
+  {
+    "conceptId": "complex-lab-7",
+    "candidate": "Polar products and quotients",
+    "staticComparison": "The quotient example makes the divisor angle and nonzero condition explicit.",
+    "projectedTotal": null,
+    "actual": null,
+    "rawTotal": null,
+    "veto": "not evaluated for interactive release",
+    "disposition": "static-explanation",
+    "evidence": [],
+    "limitations": [
+      "No interactive score asserted."
+    ]
+  },
+  {
+    "conceptId": "g12-ch2-complex-rotation",
+    "candidate": "Infinity rotation",
+    "staticComparison": "A quarter-turn and scale factor are shown in one exact figure. The overlapping Infinity/NEXUS control work is still in review.",
+    "projectedTotal": null,
+    "actual": null,
+    "rawTotal": null,
+    "veto": "not evaluated for interactive release",
+    "disposition": "static-figure",
+    "evidence": [],
+    "limitations": [
+      "No interactive score asserted."
+    ]
+  },
+  {
+    "conceptId": "complex-lab-8",
+    "candidate": "De Moivre and roots",
+    "staticComparison": "The exact angle list and power verification teach completeness; original multi-mode controls remain deferred.",
+    "projectedTotal": null,
+    "actual": null,
+    "rawTotal": null,
+    "veto": "not evaluated for interactive release",
+    "disposition": "static-explanation",
+    "evidence": [],
+    "limitations": [
+      "No interactive score asserted."
+    ]
+  },
+  {
+    "conceptId": "g12-ch3-polynomial-roots",
+    "candidate": "Roots and multiplicity",
+    "staticComparison": "The factored example traces the sign on both sides of each root. The existing root control needs separate graph-to-factor and phone verification.",
+    "projectedTotal": null,
+    "actual": null,
+    "rawTotal": null,
+    "veto": "not evaluated for interactive release",
+    "disposition": "static-explanation",
+    "evidence": [],
+    "limitations": [
+      "No interactive score asserted."
+    ]
+  },
+  {
+    "conceptId": "g12-ch3-vieta-transformations",
+    "candidate": "Shifted roots",
+    "staticComparison": "The shift now has its own lesson and explicit inverse-substitution check.",
+    "projectedTotal": null,
+    "actual": null,
+    "rawTotal": null,
+    "veto": "not evaluated for interactive release",
+    "disposition": "static-explanation",
+    "evidence": [],
+    "limitations": [
+      "No interactive score asserted."
+    ]
+  },
+  {
+    "conceptId": "g12-ch3-polynomial-intersections",
+    "candidate": "Circle-line intersections",
+    "staticComparison": "Exact ordered pairs and a tangent edge case cover the first lesson.",
+    "projectedTotal": null,
+    "actual": null,
+    "rawTotal": null,
+    "veto": "not evaluated for interactive release",
+    "disposition": "static-explanation",
+    "evidence": [],
+    "limitations": [
+      "No interactive score asserted."
+    ]
+  },
+  {
+    "conceptId": "g12-ch3-higher-degree-equations",
+    "candidate": "Higher-degree methods",
+    "staticComparison": "Methods are selected from exact coefficient and factor clues without a continuous control.",
+    "projectedTotal": null,
+    "actual": null,
+    "rawTotal": null,
+    "veto": "not evaluated for interactive release",
+    "disposition": "static-explanation",
+    "evidence": [],
+    "limitations": [
+      "No interactive score asserted."
+    ]
+  },
+  {
+    "conceptId": "g12-ch3-conjugate-roots",
+    "candidate": "Conjugate root mirror",
+    "staticComparison": "The static reflection shows both exact points and preserves the real-coefficient condition.",
+    "projectedTotal": null,
+    "actual": null,
+    "rawTotal": null,
+    "veto": "not evaluated for interactive release",
+    "disposition": "static-figure",
+    "evidence": [],
+    "limitations": [
+      "No interactive score asserted."
+    ]
+  },
+  {
+    "conceptId": "g12-ch3-transform-roots",
+    "candidate": "Polynomial translation",
+    "staticComparison": "Inverse substitution and the verified film cover the signed shift.",
+    "projectedTotal": null,
+    "actual": null,
+    "rawTotal": null,
+    "veto": "not evaluated for interactive release",
+    "disposition": "static-explanation",
+    "evidence": [],
+    "limitations": [
+      "No interactive score asserted."
+    ]
+  },
+  {
+    "conceptId": "g12-ch3-reciprocal-equations",
+    "candidate": "Reciprocal symmetry",
+    "staticComparison": "Grouping coefficients and verifying both quadratic pairs already gives the required reasoning.",
+    "projectedTotal": null,
+    "actual": null,
+    "rawTotal": null,
+    "veto": "not evaluated for interactive release",
+    "disposition": "static-explanation",
+    "evidence": [],
+    "limitations": [
+      "No interactive score asserted."
+    ]
+  },
+  {
+    "conceptId": "g12-ch3-descartes-signs",
+    "candidate": "Descartes sign changes",
+    "staticComparison": "Exact sign lists and the independently checked factorization distinguish possible from actual counts.",
+    "projectedTotal": null,
+    "actual": null,
+    "rawTotal": null,
+    "veto": "not evaluated for interactive release",
+    "disposition": "static-explanation",
+    "evidence": [],
+    "limitations": [
+      "No interactive score asserted."
+    ]
+  }
+]

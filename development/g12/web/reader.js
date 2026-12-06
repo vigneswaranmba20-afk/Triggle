@@ -424,7 +424,7 @@ function chapterView(ch){
     ch===1?renderChapter1Block():ch===2?renderChapter2Block():renderExerciseChapter(ch)
   );
   window.InfinityReview?.chapterLinks(ch);
-  if(ch===2)window.PrismLessons?.mount(root,'chapter-2',lang);
+  if(ch===2&&!window.PrismFusion)window.PrismLessons?.mount(root,'chapter-2',lang);
 }
 
 function exercise(ex){
@@ -822,6 +822,67 @@ function complexLabs(index){
   root.append(conceptNavigation(2,'complex-lab-'+index));
 }
 
+function fusionPowers(){
+  const box=el('section','','card lab fusion-powers');
+  const scene=el('div');
+  const reset=el('button',T('Reset exponent','அடுக்கை மீட்டமைக்கவும்'),'link');
+  reset.type='button';
+  const mount=()=>{
+    scene.replaceChildren();
+    ComplexLabs.scenes[0].mount(scene,lang,math);
+  };
+  reset.onclick=mount;
+  mount();
+  box.append(el('h2',T('Predict the next quarter-turn','அடுத்த கால் சுற்றைக் கணிக்கவும்')),
+    el('p',T('Start at exponent 3. Predict where the arrow will end at 4, then at 5. Change the exponent to check each prediction.',
+      'அடுக்கு 3-இல் தொடங்குக. 4-இலும் பின்னர் 5-இலும் அம்பின் முனை எங்கு அமையும் எனக் கணிக்கவும். அடுக்கை மாற்றிக் கணிப்பைச் சரிபார்க்கவும்.')),
+    scene,reset,
+    el('p',T('Compare the arrow with the remainder: 0 points right, 1 up, 2 left and 3 down. Try −1 to see why the remainder must still be between 0 and 3.',
+      'அம்பின் திசையை மீதியுடன் ஒப்பிடுக. 0 வலம், 1 மேல், 2 இடம், 3 கீழ். −1-ஐ முயன்று மீதி ஏன் 0 முதல் 3 வரை இருக்க வேண்டும் என்பதைக் காண்க.')));
+  return box;
+}
+
+function fusionConcept(lesson){
+  const {chapter,id,sections,title,opening,rules,reason,example,exam,check,answer,figure}=lesson;
+  const section=(heading,...children)=>{
+    const box=el('section','','card infinity-panel');
+    if(heading)box.append(el('h2',heading));
+    box.append(...children);
+    return box;
+  };
+  const disclosure=(label,content)=>{
+    const details=el('details');
+    details.append(el('summary',label),paragraph(content));
+    return details;
+  };
+  root.append(conceptHeading(chapter,id,title[lang],T('Textbook § ','பாடநூல் § ')+sections.join(', ')));
+  const brief=section('',paragraph(opening),...rules.map(rule=>math(rule)));
+  brief.classList.add('fusion-concept-brief');
+  root.append(brief);
+  window.PrismLessons?.mount(root,lesson.route,lang,window.PrismFusionMedia?.[lesson.route] ?? []);
+  const application=section(T('Try it','முயன்று பார்க்கவும்'),paragraph(example));
+  if(figure){
+    const [asset,description]=figure;
+    const diagram=el('figure','','fusion-diagram');
+    const image=el('img');
+    image.src='prism-fusion-'+asset+'.svg';
+    image.alt='';
+    image.width=280;
+    image.height=asset==='rotation'?225:220;
+    diagram.append(image,el('figcaption',description[lang]));
+    application.append(diagram);
+  }
+  if(id==='complex-lab-0')root.append(fusionPowers());
+  root.append(
+    section('',disclosure(T('Why it works','ஏன் இவ்வாறு அமைகிறது?'),reason)),
+    application,
+    section(T('Exam ready','தேர்வுக்குத் தயாராகுக'),paragraph(exam)),
+    section(T('Check yourself','புரிதலைச் சரிபார்க்கவும்'),paragraph(check),
+      disclosure(T('Show the answer','விடையைக் காண்க'),answer)),
+    conceptNavigation(chapter,id)
+  );
+}
+
 function complexGlossaryView(){
   root.append(
     breadcrumb([
@@ -851,6 +912,12 @@ function render(keepOpen=false){
   const previewNote=document.getElementById('preview-note');if(previewNote)previewNote.textContent=T('Preview · Independent editorial review pending.','முன்னோட்டம் · ஆசிரியர் மதிப்பாய்வு நிலுவையில் உள்ளது.');const lockBtn=document.getElementById('lock-preview');if(lockBtn){const label=lockBtn.querySelector('span');if(label)label.textContent=T('Lock preview','முன்னோட்டத்தைப் பூட்டுக');lockBtn.setAttribute('aria-label',T('Lock preview and sign out','முன்னோட்டத்தைப் பூட்டி வெளியேறுக'));}language.textContent=T('தமிழ்','EN');language.lang=T('ta','en');const currentLanguage=document.getElementById('current-language');currentLanguage.textContent=T('EN','தமிழ்');currentLanguage.lang=lang;
   language.setAttribute('aria-label',T('தமிழுக்கு மாற்று','EN — Switch to English'));const siteHome=document.getElementById('site-home');if(siteHome){siteHome.setAttribute('aria-label',T('Home','முகப்பு'));siteHome.href=location.pathname.includes('/g12-preview/')?('../'+(lang==='ta'?'?lang=ta':'')):'#home';}
   const chapter=id.match(/^chapter-(\d+)$/);
+  const fusion=window.PrismFusion?.find(id);
+  if(fusion){
+    fusionConcept(fusion);
+    window.InfinityReview?.routeEnhance(id);
+    return;
+  }
   if(window.InfinityReview?.render(id))return;
   if(chapter&&questions.some(q=>chapterOf(q)===Number(chapter[1])))chapterView(Number(chapter[1]));
   else if(id.startsWith('ex-')&&questions.some(q=>q.exercise===id.slice(3)))exercise(id.slice(3));

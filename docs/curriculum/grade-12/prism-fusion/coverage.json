@@ -1,0 +1,779 @@
+{
+  "baseline": "c6731bb3ba3f7fb86e5093358c4430af55f8aabd",
+  "sources": {
+    "en": {
+      "revision": "SCERT 2025 revised",
+      "driveId": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+      "sha256": "d930d0c7d4ca52ebdbceeeca3e2f11e372b0874024f69691b63a639d067feb3a",
+      "printedToPdfOffset": 8
+    },
+    "ta": {
+      "revision": "SCERT 2025 revised",
+      "driveId": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c",
+      "sha256": "2aed3006325727da9cb9be4eaadb76d89586b71677200652c8c95b4ad66845e8",
+      "printedToPdfOffset": 8
+    }
+  },
+  "chapterPrintedRanges": {
+    "2": {
+      "en": "52–96",
+      "ta": "58–102"
+    },
+    "3": {
+      "en": "97–128",
+      "ta": "103–141"
+    }
+  },
+  "concepts": [
+    {
+      "chapter": 2,
+      "id": "complex-lab-0",
+      "section": "2.1",
+      "sectionStartPrintedPage": {
+        "en": 52,
+        "ta": 58
+      },
+      "baseline": {
+        "en": "existing",
+        "ta": "existing"
+      },
+      "objective": "Reduce powers of i by the remainder modulo four",
+      "prerequisite": "Real arithmetic and coordinate geometry",
+      "examSkill": "Reduce powers of i by the remainder modulo four",
+      "videoIds": [
+        "001"
+      ],
+      "diagram": "powers-of-i",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 60,
+        "ta": 66
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 2,
+      "id": "g12-ch2-non-real-quadratics",
+      "section": "2.1",
+      "sectionStartPrintedPage": {
+        "en": 52,
+        "ta": 58
+      },
+      "baseline": {
+        "en": "new-route",
+        "ta": "new-route"
+      },
+      "objective": "Solve a real quadratic with non-real roots",
+      "prerequisite": "Completing the square and i² = −1",
+      "examSkill": "Verify both roots in the squared equation",
+      "diagram": "static reasoning or worked derivation",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "videoIds": [
+        "012"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 60,
+        "ta": 66
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 2,
+      "id": "complex-lab-1",
+      "section": "2.2",
+      "sectionStartPrintedPage": {
+        "en": 54,
+        "ta": 60
+      },
+      "baseline": {
+        "en": "existing",
+        "ta": "existing"
+      },
+      "objective": "Read components, plot, add and subtract",
+      "prerequisite": "Real arithmetic and coordinate geometry",
+      "examSkill": "Read components, plot, add and subtract",
+      "videoIds": [
+        "002",
+        "003",
+        "004"
+      ],
+      "diagram": "static reasoning or worked derivation",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 62,
+        "ta": 68
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 2,
+      "id": "complex-lab-2",
+      "section": "2.3",
+      "sectionStartPrintedPage": {
+        "en": 58,
+        "ta": 64
+      },
+      "baseline": {
+        "en": "existing",
+        "ta": "existing"
+      },
+      "objective": "Multiply using i² = −1 and distinguish the two identities",
+      "prerequisite": "Real arithmetic and coordinate geometry",
+      "examSkill": "Multiply using i² = −1 and distinguish the two identities",
+      "videoIds": [],
+      "diagram": "static reasoning or worked derivation",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 66,
+        "ta": 72
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 2,
+      "id": "complex-lab-3",
+      "section": "2.4",
+      "sectionStartPrintedPage": {
+        "en": 60,
+        "ta": 66
+      },
+      "baseline": {
+        "en": "existing",
+        "ta": "existing"
+      },
+      "objective": "Use conjugation to divide and recover parts",
+      "prerequisite": "Real arithmetic and coordinate geometry",
+      "examSkill": "Use conjugation to divide and recover parts",
+      "videoIds": [
+        "006"
+      ],
+      "diagram": "static reasoning or worked derivation",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 68,
+        "ta": 74
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 2,
+      "id": "complex-lab-4",
+      "section": "2.5.1",
+      "sectionStartPrintedPage": {
+        "en": 66,
+        "ta": 72
+      },
+      "baseline": {
+        "en": "existing",
+        "ta": "existing"
+      },
+      "objective": "Use modulus and upper and lower triangle bounds",
+      "prerequisite": "Real arithmetic and coordinate geometry",
+      "examSkill": "Use modulus and upper and lower triangle bounds",
+      "videoIds": [
+        "007"
+      ],
+      "diagram": "static reasoning or worked derivation",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 74,
+        "ta": 80
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 2,
+      "id": "g12-ch2-square-roots",
+      "section": "2.5.2",
+      "sectionStartPrintedPage": {
+        "en": 71,
+        "ta": 77
+      },
+      "baseline": {
+        "en": "new-route",
+        "ta": "new-route"
+      },
+      "objective": "Recover both square roots by comparing real and imaginary parts",
+      "prerequisite": "Real arithmetic and coordinate geometry",
+      "examSkill": "Recover both square roots by comparing real and imaginary parts",
+      "videoIds": [],
+      "diagram": "static reasoning or worked derivation",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 79,
+        "ta": 85
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 2,
+      "id": "complex-lab-5",
+      "section": "2.6",
+      "sectionStartPrintedPage": {
+        "en": 73,
+        "ta": 79
+      },
+      "baseline": {
+        "en": "existing",
+        "ta": "existing"
+      },
+      "objective": "Read circles, regions and equidistance loci",
+      "prerequisite": "Real arithmetic and coordinate geometry",
+      "examSkill": "Read circles, regions and equidistance loci",
+      "videoIds": [
+        "008"
+      ],
+      "diagram": "locus.svg",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 81,
+        "ta": 87
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 2,
+      "id": "complex-lab-6",
+      "section": "2.7.1",
+      "sectionStartPrintedPage": {
+        "en": 75,
+        "ta": 81
+      },
+      "baseline": {
+        "en": "existing",
+        "ta": "existing"
+      },
+      "objective": "Find a principal argument using the quadrant and axes",
+      "prerequisite": "Real arithmetic and coordinate geometry",
+      "examSkill": "Find a principal argument using the quadrant and axes",
+      "videoIds": [
+        "009"
+      ],
+      "diagram": "static reasoning or worked derivation",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 83,
+        "ta": 89
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 2,
+      "id": "complex-lab-7",
+      "section": "2.7.2",
+      "sectionStartPrintedPage": {
+        "en": 77,
+        "ta": 83
+      },
+      "baseline": {
+        "en": "existing",
+        "ta": "existing"
+      },
+      "objective": "Multiply and divide in polar and Euler form",
+      "prerequisite": "Real arithmetic and coordinate geometry",
+      "examSkill": "Multiply and divide in polar and Euler form",
+      "videoIds": [
+        "013"
+      ],
+      "diagram": "static reasoning or worked derivation",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 85,
+        "ta": 91
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 2,
+      "id": "g12-ch2-complex-rotation",
+      "section": "2.7",
+      "sectionStartPrintedPage": {
+        "en": 75,
+        "ta": 81
+      },
+      "baseline": {
+        "en": "existing",
+        "ta": "existing"
+      },
+      "objective": "Predict a rotation and scaling geometrically",
+      "prerequisite": "Real arithmetic and coordinate geometry",
+      "examSkill": "Predict a rotation and scaling geometrically",
+      "videoIds": [
+        "005"
+      ],
+      "diagram": "rotation.svg",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 83,
+        "ta": 89
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 2,
+      "id": "complex-lab-8",
+      "section": "2.8",
+      "sectionStartPrintedPage": {
+        "en": 83,
+        "ta": 89
+      },
+      "baseline": {
+        "en": "existing",
+        "ta": "existing"
+      },
+      "objective": "Use De Moivre and list all distinct nonzero roots",
+      "prerequisite": "Real arithmetic and coordinate geometry",
+      "examSkill": "Use De Moivre and list all distinct nonzero roots",
+      "videoIds": [
+        "010",
+        "011"
+      ],
+      "diagram": "static reasoning or worked derivation",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 91,
+        "ta": 97
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 3,
+      "id": "g12-ch3-polynomial-roots",
+      "section": "3.1–3.2",
+      "sectionStartPrintedPage": {
+        "en": 97,
+        "ta": 103
+      },
+      "baseline": {
+        "en": "existing",
+        "ta": "existing"
+      },
+      "objective": "Use factors, degree, multiplicity and the quadratic discriminant",
+      "prerequisite": "Polynomial arithmetic and the factor theorem",
+      "examSkill": "Use factors, degree, multiplicity and the quadratic discriminant",
+      "videoIds": [
+        "014"
+      ],
+      "diagram": "static reasoning or worked derivation",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 105,
+        "ta": 111
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 3,
+      "id": "g12-ch3-vieta-transformations",
+      "section": "3.3",
+      "sectionStartPrintedPage": {
+        "en": 100,
+        "ta": 107
+      },
+      "baseline": {
+        "en": "existing",
+        "ta": "existing"
+      },
+      "objective": "Use Vieta and construct a polynomial from its roots",
+      "prerequisite": "Polynomial arithmetic and the factor theorem",
+      "examSkill": "Use Vieta and construct a polynomial from its roots",
+      "videoIds": [
+        "015"
+      ],
+      "diagram": "static reasoning or worked derivation",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 108,
+        "ta": 115
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 3,
+      "id": "g12-ch3-conjugate-roots",
+      "section": "3.4",
+      "sectionStartPrintedPage": {
+        "en": 107,
+        "ta": 115
+      },
+      "baseline": {
+        "en": "new-route",
+        "ta": "new-route"
+      },
+      "objective": "Derive complex and quadratic-surd pairing with the correct coefficient assumptions",
+      "prerequisite": "Polynomial arithmetic and the factor theorem",
+      "examSkill": "Derive complex and quadratic-surd pairing with the correct coefficient assumptions",
+      "videoIds": [
+        "016"
+      ],
+      "diagram": "conjugates.svg",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 115,
+        "ta": 123
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 3,
+      "id": "g12-ch3-polynomial-intersections",
+      "section": "3.5",
+      "sectionStartPrintedPage": {
+        "en": 111,
+        "ta": 121
+      },
+      "baseline": {
+        "en": "existing",
+        "ta": "existing"
+      },
+      "objective": "Count real intersections by substitution",
+      "prerequisite": "Polynomial arithmetic and the factor theorem",
+      "examSkill": "Count real intersections by substitution",
+      "videoIds": [],
+      "diagram": "static reasoning or worked derivation",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 119,
+        "ta": 129
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 3,
+      "id": "g12-ch3-higher-degree-equations",
+      "section": "3.6–3.8",
+      "sectionStartPrintedPage": {
+        "en": 112,
+        "ta": 122
+      },
+      "baseline": {
+        "en": "existing",
+        "ta": "existing"
+      },
+      "objective": "Exploit coefficient sums, progressions, even or paired factors and verify candidate roots",
+      "prerequisite": "Polynomial arithmetic and the factor theorem",
+      "examSkill": "Exploit coefficient sums, progressions, even or paired factors and verify candidate roots",
+      "videoIds": [],
+      "diagram": "static reasoning or worked derivation",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 120,
+        "ta": 130
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 3,
+      "id": "g12-ch3-transform-roots",
+      "section": "3.3, 3.8.2",
+      "sectionStartPrintedPage": {
+        "en": 100,
+        "ta": 107
+      },
+      "baseline": {
+        "en": "new-route",
+        "ta": "new-route"
+      },
+      "objective": "Use inverse substitution to shift, scale or invert roots",
+      "prerequisite": "Polynomial arithmetic and the factor theorem",
+      "examSkill": "Use inverse substitution to shift, scale or invert roots",
+      "videoIds": [
+        "017"
+      ],
+      "diagram": "static reasoning or worked derivation",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 108,
+        "ta": 115
+      },
+      "sourceNote": "Supplemental bridge from factor formation and reciprocal roots to the PRISM 017 shift and scale methods. Section starts point to 3.3.",
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 3,
+      "id": "g12-ch3-reciprocal-equations",
+      "section": "3.8.2",
+      "sectionStartPrintedPage": {
+        "en": 120,
+        "ta": 131
+      },
+      "baseline": {
+        "en": "new-route",
+        "ta": "new-route"
+      },
+      "objective": "Reduce reciprocal polynomials and check reciprocal pairs",
+      "prerequisite": "Polynomial arithmetic and the factor theorem",
+      "examSkill": "Reduce reciprocal polynomials and check reciprocal pairs",
+      "videoIds": [
+        "018"
+      ],
+      "diagram": "static reasoning or worked derivation",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 128,
+        "ta": 139
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 3,
+      "id": "g12-ch3-nonpolynomial-equations",
+      "section": "3.8.3",
+      "sectionStartPrintedPage": {
+        "en": 123,
+        "ta": 134
+      },
+      "baseline": {
+        "en": "new-route",
+        "ta": "new-route"
+      },
+      "objective": "Check constraints after squaring or clearing denominators",
+      "prerequisite": "Real square root and factorization",
+      "examSkill": "Reject extraneous candidates",
+      "videoIds": [],
+      "diagram": "static reasoning or worked derivation",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 131,
+        "ta": 142
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 3,
+      "id": "g12-ch3-descartes-signs",
+      "section": "3.9",
+      "sectionStartPrintedPage": {
+        "en": 124,
+        "ta": 135
+      },
+      "baseline": {
+        "en": "new-route",
+        "ta": "new-route"
+      },
+      "objective": "Find possible positive and negative root counts",
+      "prerequisite": "Polynomial arithmetic and the factor theorem",
+      "examSkill": "Find possible positive and negative root counts",
+      "videoIds": [
+        "019"
+      ],
+      "diagram": "static reasoning or worked derivation",
+      "remaining": [
+        "Independent Tamil editorial review",
+        "2026–27 printing equivalence unconfirmed"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "sectionStartPdfPage": {
+        "en": 132,
+        "ta": 143
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py"
+      ]
+    }
+  ]
+}

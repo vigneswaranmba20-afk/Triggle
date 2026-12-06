@@ -148,7 +148,7 @@ jobs:
           python3 release-tools/development/g12/build.py --production "$g12_tmp/reader"
           cp -a "$g12_tmp/reader" cf-release/site/g12-preview
           rm -rf "$g12_tmp"
-          rm -f cf-release/site/g12-preview/{.g12-preview,.infinity-review}
+          rm -f cf-release/site/g12-preview/{.g12-preview,.infinity-review,.prism-fusion-review}
           test -s cf-release/site/g12-preview/index.html
           test -s cf-release/site/g12-preview/questions.json
           python3 release-tools/site/tools/adapt_cloudflare_release.py cf-release
@@ -269,6 +269,8 @@ jobs:
           mode = (os.environ.get("G12_ACCESS_MODE") or "LOCKED").strip().upper()
           infinity_released = os.environ["G12_INFINITY_RELEASE"] == "RELEASED"
           infinity_assets = ("infinity-content.js", "infinity-models.js", "infinity.js", "infinity.css")
+          fusion_released = os.environ["G12_PRISM_FUSION_RELEASE"] == "RELEASED"
+          fusion_assets = ("prism-fusion-lessons.js", "prism-fusion-media.js")
           grade12 = Path("cf-release/site/g12-preview")
           code = os.environ.get("G12_ACCESS_CODE", "")
           bases = ["https://triggle-direct.pages.dev", "https://samacheermaths.in"]
@@ -289,10 +291,10 @@ jobs:
                   st, hdrs, body = req(f"{base}/site/g12-preview/questions.json")
                   assert st == 200 and body == Path("cf-release/site/g12-preview/questions.json").read_bytes()
                   assert {k.lower(): v for k, v in hdrs.items()}.get("x-g12-access-mode") == "PUBLIC"
-                  if infinity_released:
-                      for asset in infinity_assets:
-                          st, _, body = req(f"{base}/site/g12-preview/{asset}")
-                          assert st == 200 and body == (grade12 / asset).read_bytes(), f"{base} {asset}"
+                  released_assets = (infinity_assets if infinity_released else ()) + (fusion_assets if fusion_released else ())
+                  for asset in released_assets:
+                      st, _, body = req(f"{base}/site/g12-preview/{asset}")
+                      assert st == 200 and body == (grade12 / asset).read_bytes(), f"{base} {asset}"
               else:
                   st, hdrs, body = req(f"{base}/site/g12-preview/")
                   assert st == 401, f"{base} gate expected 401 got {st}"
@@ -306,6 +308,8 @@ jobs:
                                       "reader.js", "workshop.js", "complex-labs.js")
                   if infinity_released:
                       protected_assets += infinity_assets
+                  if fusion_released:
+                      protected_assets += fusion_assets
                   for protected in protected_assets:
                       pst, _, _ = req(f"{base}/site/g12-preview/{protected}")
                       assert pst == 401, f"{base} {protected} expected 401 got {pst}"
@@ -361,7 +365,10 @@ jobs:
       - name: Verify public INFINITY chapter concepts on samacheermaths.in
         if: steps.final_head.outputs.deploy == 'true' && env.G12_INFINITY_RELEASE == 'RELEASED' && env.G12_ACCESS_MODE == 'PUBLIC'
         working-directory: release-tools
-        run: node development/g12/infinity/test_release_browser.cjs https://samacheermaths.in/site/g12-preview/
+        run: |
+          args=()
+          if [[ "$G12_PRISM_FUSION_RELEASE" == RELEASED ]]; then args+=(--fusion); fi
+          node development/g12/infinity/test_release_browser.cjs https://samacheermaths.in/site/g12-preview/ "${args[@]}"
 
       - name: Verify live Cloudflare mobile, bilingual and offline behavior
         if: steps.final_head.outputs.deploy == 'true'
