@@ -74,8 +74,10 @@ def verify_math():
     assert R((600 - 300)**2, 10000) - R(800**2, 80000) == 1
 
     # Chapter 6: Vectors, Lines & Planes
-    a12, b12, c12 = M([1, -3, 5]), M([2, -1, 1]), M([0, 4, -5])
-    assert a12.dot(b12.cross(c12)) == 11
+    a12, b12, c12 = M([-3, -1, 5]), M([1, -2, 1]), M([0, 4, -5])
+    assert a12.dot(b12.cross(c12)) == -3
+    item = ch6_examples.records()[11]
+    assert item["key"] == "6.12" and item["answer"]["math"] == ["-3"]
     assert abs(M([2, -3, 4]).dot(M([1, 2, -1]).cross(M([3, -1, 2])))) == 7
     assert sp.solve(M([2, -1, 3]).dot(M([3, 2, 1]).cross(M([1, sp.Symbol("m"), 4]))), sp.Symbol("m")) == [-3]
     a22, b22, c22 = M([-2, 3, -2]), M([3, -1, 3]), M([2, -5, 1])

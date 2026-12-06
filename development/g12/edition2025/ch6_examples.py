@@ -47,8 +47,8 @@ def records():
     return [
         # Example 6.1
         ex(1,
-           [b("With usual notations, in any triangle «ABC», prove by vector method: (i) «a^2 = b^2 + c^2 - 2bc\\cos A» (ii) «b^2 = c^2 + a^2 - 2ca\\cos B» (iii) «c^2 = a^2 + b^2 - 2ab\\cos C».",
-              "வழக்கமான குறியீடுகளுடன், எந்த ஒரு முக்கோணம் «ABC»-லும் வெக்டர் முறையில் நிரூபிக்க: (i) «a^2 = b^2 + c^2 - 2bc\\cos A» (ii) «b^2 = c^2 + a^2 - 2ca\\cos B» (iii) «c^2 = a^2 + b^2 - 2ab\\cos C».")],
+           [b("(Cosine formulae) With usual notations, in any triangle «ABC», prove the following by vector method. (i) «a^2 = b^2 + c^2 - 2bc\\cos A» (ii) «b^2 = c^2 + a^2 - 2ca\\cos B» (iii) «c^2 = a^2 + b^2 - 2ab\\cos C».",
+              "(கொசைன் சூத்திரம்) (Cosine formulae) வழக்கமான குறியீடுகளுடன், முக்கோணம் «ABC»-ல், வெக்டர்களைப் பயன்படுத்தி பின்வருவனவற்றை நிறுவுக. (i) «a^2 = b^2 + c^2 - 2bc\\cos A» (ii) «b^2 = c^2 + a^2 - 2ca\\cos B» (iii) «c^2 = a^2 + b^2 - 2ab\\cos C».")],
            [
                b("Let «\\overrightarrow{BC} = \\vec{a}», «\\overrightarrow{CA} = \\vec{b}», «\\overrightarrow{AB} = \\vec{c}» so «\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}». Isolate «\\vec{a} = -(\\vec{b} + \\vec{c})» and take the dot product with itself.",
                  "«\\overrightarrow{BC} = \\vec{a}, \\overrightarrow{CA} = \\vec{b}, \\overrightarrow{AB} = \\vec{c}» என்க; «\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}». «\\vec{a} = -(\\vec{b}+\\vec{c})»-ஐத் தன்னுடன் புள்ளிப் பெருக்கல் செய்க.",
@@ -72,8 +72,8 @@ def records():
 
         # Example 6.2
         ex(2,
-           [b("With usual notations, in any triangle «ABC», prove by vector method: (i) «a = b\\cos C + c\\cos B» (ii) «b = c\\cos A + a\\cos C» (iii) «c = a\\cos B + b\\cos A».",
-              "வழக்கமான குறியீடுகளுடன், எந்த ஒரு முக்கோணம் «ABC»-லும் வெக்டர் முறையில் நிரூபிக்க: (i) «a = b\\cos C + c\\cos B» (ii) «b = c\\cos A + a\\cos C» (iii) «c = a\\cos B + b\\cos A».")],
+           [b("With usual notations, in any triangle «ABC», prove the following by vector method. (i) «a = b\\cos C + c\\cos B» (ii) «b = c\\cos A + a\\cos C» (iii) «c = a\\cos B + b\\cos A».",
+              "வழக்கமான குறியீடுகளுடன், முக்கோணம் «ABC»-ல், வெக்டர்களைப் பயன்படுத்தி பின்வருவனவற்றை நிறுவுக. (i) «a = b\\cos C + c\\cos B» (ii) «b = c\\cos A + a\\cos C» (iii) «c = a\\cos B + b\\cos A».")],
            [
                b("From «\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}», write «\\vec{a} = -\\vec{b} - \\vec{c}» and take the dot product with «\\vec{a}».",
                  "«\\vec{a} = -\\vec{b} - \\vec{c}»-ஐ «\\vec{a}» உடன் புள்ளிப் பெருக்கல் செய்க.",
@@ -98,7 +98,7 @@ def records():
         # Example 6.3
         ex(3,
            [b("By vector method, prove that «\\cos(\\alpha + \\beta) = \\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta».",
-              "வெக்டர் முறையில் «\\cos(\\alpha + \\beta) = \\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta» என நிரூபிக்க.")],
+              "வெக்டர் முறையில், «\\cos(\\alpha + \\beta) = \\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta» என நிறுவுக.")],
            [
                b("Take unit vectors «\\hat{a} = \\cos\\alpha\\,\\hat{i} - \\sin\\alpha\\,\\hat{j}» (angle «\\alpha» below the «+x»-axis) and «\\hat{b} = \\cos\\beta\\,\\hat{i} + \\sin\\beta\\,\\hat{j}» (angle «\\beta» above the «+x»-axis).",
                  "அலகு வெக்டர்கள் «\\hat{a} = \\cos\\alpha\\,\\hat{i} - \\sin\\alpha\\,\\hat{j}» மற்றும் «\\hat{b} = \\cos\\beta\\,\\hat{i} + \\sin\\beta\\,\\hat{j}» என்க.",
@@ -121,7 +121,7 @@ def records():
         # Example 6.4
         ex(4,
            [b("With usual notations, in any triangle «ABC», prove by vector method that «\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B} = \\dfrac{c}{\\sin C}».",
-              "வழக்கமான குறியீடுகளுடன், எந்த ஒரு முக்கோணம் «ABC»-லும் வெக்டர் முறையில் «\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B} = \\dfrac{c}{\\sin C}» என நிரூபிக்க.")],
+              "வழக்கமான குறியீடுகளுடன், முக்கோணம் «ABC»-ல் வெக்டர்களைப் பயன்படுத்தி «\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B} = \\dfrac{c}{\\sin C}» என நிறுவுக.")],
            [
                b("From «\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}», take cross products with «\\vec{a}» and with «\\vec{b}».",
                  "«\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}»-ஐ «\\vec{a}» மற்றும் «\\vec{b}» உடன் குறுக்குப் பெருக்கல் செய்க.",
@@ -147,7 +147,7 @@ def records():
         # Example 6.5
         ex(5,
            [b("Prove by vector method that «\\sin(\\alpha - \\beta) = \\sin\\alpha\\cos\\beta - \\cos\\alpha\\sin\\beta».",
-              "வெக்டர் முறையில் «\\sin(\\alpha - \\beta) = \\sin\\alpha\\cos\\beta - \\cos\\alpha\\sin\\beta» என நிரூபிக்க.")],
+              "வெக்டர் முறையில் «\\sin(\\alpha - \\beta) = \\sin\\alpha\\cos\\beta - \\cos\\alpha\\sin\\beta» என நிறுவுக.")],
            [
                b("Take unit vectors «\\hat{a} = \\cos\\alpha\\,\\hat{i} + \\sin\\alpha\\,\\hat{j}» and «\\hat{b} = \\cos\\beta\\,\\hat{i} + \\sin\\beta\\,\\hat{j}» in the «xy»-plane («\\alpha > \\beta»).",
                  "«\\hat{a} = \\cos\\alpha\\,\\hat{i} + \\sin\\alpha\\,\\hat{j}» மற்றும் «\\hat{b} = \\cos\\beta\\,\\hat{i} + \\sin\\beta\\,\\hat{j}» என்க.",
@@ -170,7 +170,7 @@ def records():
         # Example 6.6
         ex(6,
            [b("Apollonius’s theorem. If «D» is the midpoint of the side «BC» of a triangle «ABC», show by vector method that «|\\overrightarrow{AB}|^2 + |\\overrightarrow{AC}|^2 = 2(|\\overrightarrow{AD}|^2 + |\\overrightarrow{BD}|^2)».",
-              "அப்பலோனியஸ் தேற்றம். முக்கோணம் «ABC»-ன் பக்கம் «BC»-ன் நடுப்புள்ளி «D» எனில் வெக்டர் முறையில் «|\\overrightarrow{AB}|^2 + |\\overrightarrow{AC}|^2 = 2(|\\overrightarrow{AD}|^2 + |\\overrightarrow{BD}|^2)» எனக் காட்டுக.")],
+              "(அபோலோனியஸ் தேற்றம்) (Apollonius’s theorem) முக்கோணம் «ABC»-ல், «BC» என்ற பக்கத்தின் நடுப்புள்ளி «D» எனில், «|\\overrightarrow{AB}|^2 + |\\overrightarrow{AC}|^2 = 2(|\\overrightarrow{AD}|^2 + |\\overrightarrow{BD}|^2)» என வெக்டர் முறையில் நிரூபிக்க.")],
            [
                b("Take «A» as origin with «\\overrightarrow{AB} = \\vec{b}» and «\\overrightarrow{AC} = \\vec{c}». Then «\\overrightarrow{AD} = \\dfrac{\\vec{b}+\\vec{c}}{2}» and «\\overrightarrow{BD} = \\dfrac{\\vec{c}-\\vec{b}}{2}».",
                  "«A»-வை ஆதியாகக் கொண்டு «\\overrightarrow{AB}=\\vec{b}, \\overrightarrow{AC}=\\vec{c}» என்க. «\\overrightarrow{AD}=\\dfrac{\\vec{b}+\\vec{c}}{2}», «\\overrightarrow{BD}=\\dfrac{\\vec{c}-\\vec{b}}{2}».",
@@ -193,7 +193,7 @@ def records():
         # Example 6.7
         ex(7,
            [b("Prove by vector method that the perpendiculars (altitudes) from the vertices to the opposite sides of a triangle are concurrent.",
-              "ஒரு முக்கோணத்தின் உச்சிகளிலிருந்து எதிர்ப்பக்கங்களுக்கு வரையப்படும் செங்குத்துக்கோடுகள் (குத்துக்கோடுகள்) ஒரு புள்ளி வழிச் செல்லும் என வெக்டர் முறையில் நிரூபிக்க.")],
+              "ஒரு முக்கோணத்தின் உச்சிகளிலிருந்து அவற்றிற்கு எதிரேயுள்ள பக்கங்களுக்கு வரையப்படும் செங்குத்துக் கோடுகள் ஒரு புள்ளியில் சந்திக்கும் என நிறுவுக.")],
            [
                b("Let altitudes «AD» and «BE» intersect at «O». Take «O» as origin with «\\overrightarrow{OA} = \\vec{a}», «\\overrightarrow{OB} = \\vec{b}», «\\overrightarrow{OC} = \\vec{c}».",
                  "குத்துக்கோடுகள் «AD, BE» வெட்டும் புள்ளி «O»-வை ஆதியாகக் கொள்க. «\\overrightarrow{OA}=\\vec{a}, \\overrightarrow{OB}=\\vec{b}, \\overrightarrow{OC}=\\vec{c}».",
@@ -219,7 +219,7 @@ def records():
         # Example 6.8
         ex(8,
            [b("In triangle «ABC», the points «D, E, F» are the midpoints of the sides «BC, CA, AB» respectively. Using vector method, show that the area of «\\triangle DEF» is equal to «\\dfrac{1}{4}(\\text{area of } \\triangle ABC)».",
-              "முக்கோணம் «ABC»-ன் பக்கங்கள் «BC, CA, AB»-ன் நடுப்புள்ளிகள் முறையே «D, E, F» எனில், «\\triangle DEF»-ன் பரப்பளவு «\\dfrac{1}{4}(\\triangle ABC\\text{-ன் பரப்பளவு})» என வெக்டர் முறையில் காட்டுக.")],
+              "முக்கோணம் «ABC»-ல், «BC,CA» மற்றும் «AB» என்ற பக்கங்களின் மையப்புள்ளிகள் முறையே «D, E, F» எனில், «\\triangle DEF»-ன் பரப்பு = «\\frac14» («\\triangle ABC»-ன் பரப்பு) என வெக்டர் முறையில் நிறுவுக.")],
            [
                b("Take «A» as origin. Then «\\overrightarrow{AD} = \\dfrac{\\overrightarrow{AB}+\\overrightarrow{AC}}{2}», «\\overrightarrow{AE} = \\dfrac{\\overrightarrow{AC}}{2}», and «\\overrightarrow{AF} = \\dfrac{\\overrightarrow{AB}}{2}».",
                  "«A»-வை ஆதியாகக் கொண்டு «D, E, F» நிலை வெக்டர்களை எழுதுக.",
@@ -245,7 +245,7 @@ def records():
         # Example 6.9
         ex(9,
            [b("A particle acted upon by constant forces «2\\hat{i} + 5\\hat{j} + 6\\hat{k}» and «-\\hat{i} - 2\\hat{j} - \\hat{k}» is displaced from the point «(4, -3, -2)» to the point «(6, 1, -3)». Find the total work done by the forces.",
-              "«2\\hat{i} + 5\\hat{j} + 6\\hat{k}» மற்றும் «-\\hat{i} - 2\\hat{j} - \\hat{k}» ஆகிய மாறா விசைகள் ஒரு துகளின் மீது செயல்பட்டு அத்துகளை «(4, -3, -2)»-லிருந்து «(6, 1, -3)»-க்கு நகர்த்துகின்றன எனில் விசைகளால் செய்யப்பட்ட மொத்த வேலையைக் காண்க.")],
+              "ஒரு துகள் «(4, -3, -2)» என்ற புள்ளியிலிருந்து «(6, 1, -3)» என்ற புள்ளிக்கு «2\\hat{i} + 5\\hat{j} + 6\\hat{k}» மற்றும் «-\\hat{i} - 2\\hat{j} - \\hat{k}» என்ற மாறாத விசைகளின் செயல்பாட்டினால் நகர்த்தப்பட்டால், அவ்விசைகள் செய்த மொத்த வேலையைக் காண்க.")],
            [
                b("Find the resultant force «\\vec{F}» and displacement vector «\\vec{d} = \\overrightarrow{OB} - \\overrightarrow{OA}», then compute «w = \\vec{F} \\cdot \\vec{d}».",
                  "தொகுபயன் விசை «\\vec{F}» மற்றும் இடப்பெயர்ச்சி «\\vec{d} = \\overrightarrow{OB} - \\overrightarrow{OA}» கண்டு «w = \\vec{F}\\cdot\\vec{d}» காண்க.",
@@ -260,7 +260,7 @@ def records():
         # Example 6.10
         ex(10,
            [b("A particle is acted upon by the forces «3\\hat{i} - 2\\hat{j} + 2\\hat{k}» and «2\\hat{i} + \\hat{j} - \\hat{k}» and is displaced from the point «(1, 3, -1)» to the point «(4, -1, \\lambda)». If the work done by the forces is «16» units, find the value of «\\lambda».",
-              "«3\\hat{i} - 2\\hat{j} + 2\\hat{k}» மற்றும் «2\\hat{i} + \\hat{j} - \\hat{k}» ஆகிய விசைகள் ஒரு துகளின் மீது செயல்பட்டு «(1, 3, -1)»-லிருந்து «(4, -1, \\lambda)»-க்கு நகர்த்துகின்றன. செய்யப்பட்ட வேலை «16» அலகுகள் எனில் «\\lambda»-வின் மதிப்பைக் காண்க.")],
+              "ஒரு துகள் «(1, 3, -1)» என்ற புள்ளியிலிருந்து «(4, -1, \\lambda)» என்ற புள்ளிக்கு «3\\hat{i} - 2\\hat{j} + 2\\hat{k}» மற்றும் «2\\hat{i} + \\hat{j} - \\hat{k}» என்ற விசைகளின் செயல்பாட்டினால் நகர்த்தப்படுகிறது. அவ்விசைகள் செய்த வேலை «16» அலகுகள் எனில், «\\lambda»-ன் மதிப்பைக் காண்க.")],
            [
                b("Compute the resultant force «\\vec{F}» and displacement «\\vec{d}», then solve «\\vec{F}\\cdot\\vec{d} = 16».",
                  "தொகுபயன் விசை «\\vec{F}» மற்றும் இடப்பெயர்ச்சி «\\vec{d}» கண்டு «\\vec{F}\\cdot\\vec{d} = 16»-ஐத் தீர்க்க.",
@@ -275,7 +275,7 @@ def records():
         # Example 6.11
         ex(11,
            [b("Find the magnitude and the direction cosines of the torque about the point «(2, 0, -1)» of a force «2\\hat{i} + \\hat{j} - \\hat{k}», whose line of action passes through the origin.",
-              "ஆதிப்புள்ளி வழியே செயல்படும் «2\\hat{i} + \\hat{j} - \\hat{k}» என்ற விசையின் «(2, 0, -1)» என்ற புள்ளியைப் பொறுத்த திருப்புத்திறனின் எண்மதிப்பையும் திசைக் கொசைன்களையும் காண்க.")],
+              "«2\\hat{i} + \\hat{j} - \\hat{k}» என்னும் விசை ஆதிப்புள்ளி வழியாகச் செயல்படுகிறது எனில், «(2, 0, -1)» என்ற புள்ளியைப் பொறுத்து அவ்விசையின் திருப்புவிசையின் எண்ணளவு மற்றும் திசைக் கொசைன்களைக் காண்க.")],
            [
                b("Let «A = (2, 0, -1)». The position vector from «A» to the origin «O» is «\\vec{r} = \\overrightarrow{AO} = -2\\hat{i} + \\hat{k}».",
                  "«A = (2, 0, -1)» எனில் «\\vec{r} = \\overrightarrow{AO} = -2\\hat{i} + \\hat{k}».",
@@ -296,23 +296,23 @@ def records():
 
         # Example 6.12
         ex(12,
-           [b("If «\\vec{a} = \\hat{i} - 3\\hat{j} + 5\\hat{k}», «\\vec{b} = 2\\hat{i} - \\hat{j} + \\hat{k}», «\\vec{c} = 4\\hat{j} - 5\\hat{k}», find «\\vec{a}\\cdot(\\vec{b}\\times\\vec{c})».",
-              "«\\vec{a} = \\hat{i} - 3\\hat{j} + 5\\hat{k}», «\\vec{b} = 2\\hat{i} - \\hat{j} + \\hat{k}», «\\vec{c} = 4\\hat{j} - 5\\hat{k}» எனில் «\\vec{a}\\cdot(\\vec{b}\\times\\vec{c})» காண்க.")],
+           [b("If «\\vec a=-3\\hat i-\\hat j+5\\hat k», «\\vec b=\\hat i-2\\hat j+\\hat k», «\\vec{c} = 4\\hat{j} - 5\\hat{k}», find «\\vec{a}\\cdot(\\vec{b}\\times\\vec{c})».",
+              "«\\vec a=-3\\hat i-\\hat j+5\\hat k», «\\vec b=\\hat i-2\\hat j+\\hat k», «\\vec{c} = 4\\hat{j} - 5\\hat{k}», எனில், «\\vec{a}\\cdot(\\vec{b}\\times\\vec{c})»-ஐக் காண்க.")],
            [
                b("Evaluate the scalar triple product as a «3 \\times 3» determinant.",
                  "திசையிலி முப்பெருக்கலை «3 \\times 3» அணிக்கோவையாக மதிப்பிடுக.",
-                 r"\vec{a}\cdot(\vec{b}\times\vec{c}) = \begin{vmatrix} 1 & -3 & 5 \\ 2 & -1 & 1 \\ 0 & 4 & -5 \end{vmatrix} = 1(5 - 4) + 3(-10 - 0) + 5(8 - 0) = 1 - 30 + 40 = 11")
+                 r"\vec{a}\cdot(\vec{b}\times\vec{c}) = \begin{vmatrix} -3 & -1 & 5 \\ 1 & -2 & 1 \\ 0 & 4 & -5 \end{vmatrix} = -3(10-4) + (-5-0) + 5(4-0) = -18-5+20 = -3")
            ],
            [
                b("Note the zero «\\hat{i}»-component in «\\vec{c} = 0\\hat{i} + 4\\hat{j} - 5\\hat{k}».",
                  "«\\vec{c}»-இல் «\\hat{i}» கூறு பூச்சியம் என்பதைக் கவனிக்கவும்.")
            ],
-           b("The scalar triple product is", "திசையிலி முப்பெருக்கலின் மதிப்பு", r"11")),
+           b("The scalar triple product is", "திசையிலி முப்பெருக்கலின் மதிப்பு", r"-3")),
 
         # Example 6.13
         ex(13,
            [b("Find the volume of the parallelepiped whose coterminus edges are given by the vectors «2\\hat{i} - 3\\hat{j} + 4\\hat{k}», «\\hat{i} + 2\\hat{j} - \\hat{k}» and «3\\hat{i} - \\hat{j} + 2\\hat{k}».",
-              "«2\\hat{i} - 3\\hat{j} + 4\\hat{k}», «\\hat{i} + 2\\hat{j} - \\hat{k}» மற்றும் «3\\hat{i} - \\hat{j} + 2\\hat{k}» ஆகியவற்றை ஒரு புள்ளியில் சந்திக்கும் விளிம்புகளாகக் கொண்ட இணைகரத் திண்மத்தின் கன அளவைக் காண்க.")],
+              "«2\\hat{i} - 3\\hat{j} + 4\\hat{k}», «\\hat{i} + 2\\hat{j} - \\hat{k}» மற்றும் «3\\hat{i} - \\hat{j} + 2\\hat{k}» என்ற வெக்டர்களை ஒரு முனையில் சந்திக்கும் விளிம்புகளாகக் கொண்ட இணைகரத் திண்மத்தின் கனஅளவினைக் காண்க.")],
            [
                b("Compute the absolute value of the scalar triple product «|[\\vec{a}, \\vec{b}, \\vec{c}]|».",
                  "திசையிலி முப்பெருக்கலின் தனிமதிப்பு «|[\\vec{a}, \\vec{b}, \\vec{c}]|»-ஐக் காண்க.",
@@ -329,7 +329,7 @@ def records():
         # Example 6.14
         ex(14,
            [b("Show that the vectors «\\hat{i} + 2\\hat{j} - 3\\hat{k}», «2\\hat{i} - \\hat{j} + 2\\hat{k}» and «3\\hat{i} + \\hat{j} - \\hat{k}» are coplanar.",
-              "«\\hat{i} + 2\\hat{j} - 3\\hat{k}», «2\\hat{i} - \\hat{j} + 2\\hat{k}» மற்றும் «3\\hat{i} + \\hat{j} - \\hat{k}» ஆகிய வெக்டர்கள் ஒரு தள வெக்டர்கள் எனக் காட்டுக.")],
+              "«\\hat{i} + 2\\hat{j} - 3\\hat{k}», «2\\hat{i} - \\hat{j} + 2\\hat{k}» மற்றும் «3\\hat{i} + \\hat{j} - \\hat{k}» ஆகிய வெக்டர்கள் ஒரு தள வெக்டர்களாகும் என நிரூபிக்க.")],
            [
                b("Evaluate the scalar triple product determinant.",
                  "திசையிலி முப்பெருக்கல் அணிக்கோவையை மதிப்பிடுக.",
@@ -345,7 +345,7 @@ def records():
         # Example 6.15
         ex(15,
            [b("If «2\\hat{i} - \\hat{j} + 3\\hat{k}», «3\\hat{i} + 2\\hat{j} + \\hat{k}», «\\hat{i} + m\\hat{j} + 4\\hat{k}» are coplanar, find the value of «m».",
-              "«2\\hat{i} - \\hat{j} + 3\\hat{k}», «3\\hat{i} + 2\\hat{j} + \\hat{k}», «\\hat{i} + m\\hat{j} + 4\\hat{k}» ஆகிய வெக்டர்கள் ஒரு தள வெக்டர்கள் எனில் «m»-ன் மதிப்பைக் காண்க.")],
+              "«2\\hat{i} - \\hat{j} + 3\\hat{k}», «3\\hat{i} + 2\\hat{j} + \\hat{k}», «\\hat{i} + m\\hat{j} + 4\\hat{k}» என்ற வெக்டர்கள் ஒரு தள வெக்டர்கள் எனில், «m»-ன் மதிப்புக் காண்க.")],
            [
                b("Set the scalar triple product determinant to zero and solve for «m».",
                  "திசையிலி முப்பெருக்கல் அணிக்கோவையைப் பூச்சியத்திற்குச் சமப்படுத்தி «m» காண்க.",
@@ -363,7 +363,7 @@ def records():
         # Example 6.16
         ex(16,
            [b("Show that the four points «(6, -7, 0)», «(16, -19, -4)», «(0, 3, -6)», «(2, -5, 10)» lie on a same plane.",
-              "«(6, -7, 0)», «(16, -19, -4)», «(0, 3, -6)», «(2, -5, 10)» ஆகிய நான்கு புள்ளிகளும் ஒரே தளத்தில் அமையும் எனக் காட்டுக.")],
+              "«(6, -7, 0)», «(16, -19, -4)», «(0, 3, -6)», «(2, -5, 10)» என்ற நான்கு புள்ளிகளும் ஒரே தளத்தில் அமையும் என நிறுவுக.")],
            [
                b("Form three edge vectors from «A(6, -7, 0)» to «B, C, D».",
                  "«A(6, -7, 0)»-லிருந்து «B, C, D»-க்கு மூன்று வெக்டர்களை உருவாக்குக.",
@@ -382,7 +382,7 @@ def records():
         # Example 6.17
         ex(17,
            [b("If the vectors «\\vec{a}, \\vec{b}, \\vec{c}» are coplanar, then prove that the vectors «\\vec{a}+\\vec{b}, \\vec{b}+\\vec{c}, \\vec{c}+\\vec{a}» are also coplanar.",
-              "«\\vec{a}, \\vec{b}, \\vec{c}» ஆகிய வெக்டர்கள் ஒரு தள வெக்டர்கள் எனில் «\\vec{a}+\\vec{b}, \\vec{b}+\\vec{c}, \\vec{c}+\\vec{a}» ஆகியவையும் ஒரு தள வெக்டர்கள் என நிரூபிக்க.")],
+              "«\\vec{a}, \\vec{b}, \\vec{c}» என்ற வெக்டர்கள் ஒரு தள வெக்டர்கள் எனில், «\\vec{a}+\\vec{b}, \\vec{b}+\\vec{c}, \\vec{c}+\\vec{a}» என்ற வெக்டர்களும் ஒரு தள வெக்டர்களாகும் என நிறுவுக.")],
            [
                b("Expand «[\\vec{a}+\\vec{b}, \\vec{b}+\\vec{c}, \\vec{c}+\\vec{a}]» using linearity and cyclic properties of the scalar triple product.",
                  "திசையிலி முப்பெருக்கலின் பண்புகளைப் பயன்படுத்தி «[\\vec{a}+\\vec{b}, \\vec{b}+\\vec{c}, \\vec{c}+\\vec{a}]»-ஐ விரிக்க.",
@@ -414,7 +414,7 @@ def records():
         # Example 6.19
         ex(19,
            [b("Prove that «[\\vec{a}\\times\\vec{b},\\; \\vec{b}\\times\\vec{c},\\; \\vec{c}\\times\\vec{a}] = [\\vec{a}, \\vec{b}, \\vec{c}]^2».",
-              "«[\\vec{a}\\times\\vec{b},\\; \\vec{b}\\times\\vec{c},\\; \\vec{c}\\times\\vec{a}] = [\\vec{a}, \\vec{b}, \\vec{c}]^2» என நிரூபிக்க.")],
+              "«[\\vec{a}\\times\\vec{b},\\; \\vec{b}\\times\\vec{c},\\; \\vec{c}\\times\\vec{a}] = [\\vec{a}, \\vec{b}, \\vec{c}]^2» என நிறுவுக.")],
            [
                b("Let «\\vec{d} = \\vec{b}\\times\\vec{c}» and apply the vector triple product identity «\\vec{d}\\times(\\vec{c}\\times\\vec{a}) = (\\vec{d}\\cdot\\vec{a})\\vec{c} - (\\vec{d}\\cdot\\vec{c})\\vec{a}».",
                  "«\\vec{d} = \\vec{b}\\times\\vec{c}» என்க; வெக்டர் முப்பெருக்கல் விதியைப் பயன்படுத்துக.",
@@ -430,7 +430,7 @@ def records():
         # Example 6.20
         ex(20,
            [b("Prove that «(\\vec{a}\\cdot(\\vec{b}\\times\\vec{c}))\\vec{a} = (\\vec{a}\\times\\vec{b})\\times(\\vec{a}\\times\\vec{c})».",
-              "«(\\vec{a}\\cdot(\\vec{b}\\times\\vec{c}))\\vec{a} = (\\vec{a}\\times\\vec{b})\\times(\\vec{a}\\times\\vec{c})» என நிரூபிக்க.")],
+              "«(\\vec{a}\\cdot(\\vec{b}\\times\\vec{c}))\\vec{a} = (\\vec{a}\\times\\vec{b})\\times(\\vec{a}\\times\\vec{c})» என நிறுவுக.")],
            [
                b("Set «\\vec{d} = \\vec{a}\\times\\vec{b}» and expand «\\vec{d}\\times(\\vec{a}\\times\\vec{c})» using the vector triple product.",
                  "«\\vec{d} = \\vec{a}\\times\\vec{b}» எனக் கொண்டு வெக்டர் முப்பெருக்கல் விதியைப் பயன்படுத்துக.",
@@ -445,8 +445,8 @@ def records():
 
         # Example 6.21
         ex(21,
-           [b("For any four vectors «\\vec{a}, \\vec{b}, \\vec{c}, \\vec{d}», prove that «(\\vec{a}\\times\\vec{b})\\times(\\vec{c}\\times\\vec{d}) = [\\vec{a},\\vec{b},\\vec{d}]\\vec{c} - [\\vec{a},\\vec{b},\\vec{c}]\\vec{d} = [\\vec{a},\\vec{c},\\vec{d}]\\vec{b} - [\\vec{b},\\vec{c},\\vec{d}]\\vec{a}».",
-              "எந்த நான்கு வெக்டர்கள் «\\vec{a}, \\vec{b}, \\vec{c}, \\vec{d}»-க்கும் «(\\vec{a}\\times\\vec{b})\\times(\\vec{c}\\times\\vec{d}) = [\\vec{a},\\vec{b},\\vec{d}]\\vec{c} - [\\vec{a},\\vec{b},\\vec{c}]\\vec{d} = [\\vec{a},\\vec{c},\\vec{d}]\\vec{b} - [\\vec{b},\\vec{c},\\vec{d}]\\vec{a}» என நிரூபிக்க.")],
+           [b("For any four vectors «\\vec{a}, \\vec{b}, \\vec{c}, \\vec{d}», we have «(\\vec{a}\\times\\vec{b})\\times(\\vec{c}\\times\\vec{d}) = [\\vec{a},\\vec{b},\\vec{d}]\\vec{c} - [\\vec{a},\\vec{b},\\vec{c}]\\vec{d} = [\\vec{a},\\vec{c},\\vec{d}]\\vec{b} - [\\vec{b},\\vec{c},\\vec{d}]\\vec{a}».",
+              "«\\vec{a}, \\vec{b}, \\vec{c}, \\vec{d}» என்பன ஏதேனும் நான்கு வெக்டர்கள் எனில், «(\\vec{a}\\times\\vec{b})\\times(\\vec{c}\\times\\vec{d}) = [\\vec{a},\\vec{b},\\vec{d}]\\vec{c} - [\\vec{a},\\vec{b},\\vec{c}]\\vec{d} = [\\vec{a},\\vec{c},\\vec{d}]\\vec{b} - [\\vec{b},\\vec{c},\\vec{d}]\\vec{a}».")],
            [
                b("First let «\\vec{p} = \\vec{a}\\times\\vec{b}» and expand «\\vec{p}\\times(\\vec{c}\\times\\vec{d})»:",
                  "முதலில் «\\vec{p} = \\vec{a}\\times\\vec{b}» எனக் கொண்டு «\\vec{p}\\times(\\vec{c}\\times\\vec{d})»-ஐ விரிக்க:",
@@ -465,7 +465,7 @@ def records():
         # Example 6.22
         ex(22,
            [b("If «\\vec{a} = -2\\hat{i} + 3\\hat{j} - 2\\hat{k}», «\\vec{b} = 3\\hat{i} - \\hat{j} + 3\\hat{k}», «\\vec{c} = 2\\hat{i} - 5\\hat{j} + \\hat{k}», find «(\\vec{a}\\times\\vec{b})\\times\\vec{c}» and «\\vec{a}\\times(\\vec{b}\\times\\vec{c})». State whether they are equal.",
-              "«\\vec{a} = -2\\hat{i} + 3\\hat{j} - 2\\hat{k}», «\\vec{b} = 3\\hat{i} - \\hat{j} + 3\\hat{k}», «\\vec{c} = 2\\hat{i} - 5\\hat{j} + \\hat{k}» எனில் «(\\vec{a}\\times\\vec{b})\\times\\vec{c}» மற்றும் «\\vec{a}\\times(\\vec{b}\\times\\vec{c})» ஆகியவற்றைக் கண்டு அவை சமமா எனக் கூறுக.")],
+              "«\\vec{a} = -2\\hat{i} + 3\\hat{j} - 2\\hat{k}», «\\vec{b} = 3\\hat{i} - \\hat{j} + 3\\hat{k}», «\\vec{c} = 2\\hat{i} - 5\\hat{j} + \\hat{k}» எனில், «(\\vec{a}\\times\\vec{b})\\times\\vec{c}» மற்றும் «\\vec{a}\\times(\\vec{b}\\times\\vec{c})» ஆகியவற்றைக் காண்க. மேலும், அவை சமமாகுமா எனக் காண்க.")],
            [
                b("Compute «(\\vec{a}\\times\\vec{b})\\times\\vec{c} = (\\vec{a}\\cdot\\vec{c})\\vec{b} - (\\vec{b}\\cdot\\vec{c})\\vec{a}».",
                  "«(\\vec{a}\\times\\vec{b})\\times\\vec{c} = (\\vec{a}\\cdot\\vec{c})\\vec{b} - (\\vec{b}\\cdot\\vec{c})\\vec{a}»-ஐக் கணக்கிடுக.",
@@ -484,7 +484,7 @@ def records():
         # Example 6.23
         ex(23,
            [b("If «\\vec{a} = \\hat{i} - \\hat{j}», «\\vec{b} = \\hat{i} - \\hat{j} - 4\\hat{k}», «\\vec{c} = 3\\hat{j} - \\hat{k}» and «\\vec{d} = 2\\hat{i} + 5\\hat{j} + \\hat{k}», verify that (i) «(\\vec{a}\\times\\vec{b})\\times(\\vec{c}\\times\\vec{d}) = [\\vec{a},\\vec{b},\\vec{d}]\\vec{c} - [\\vec{a},\\vec{b},\\vec{c}]\\vec{d}» and (ii) «(\\vec{a}\\times\\vec{b})\\times(\\vec{c}\\times\\vec{d}) = [\\vec{a},\\vec{c},\\vec{d}]\\vec{b} - [\\vec{b},\\vec{c},\\vec{d}]\\vec{a}».",
-              "«\\vec{a} = \\hat{i} - \\hat{j}», «\\vec{b} = \\hat{i} - \\hat{j} - 4\\hat{k}», «\\vec{c} = 3\\hat{j} - \\hat{k}», «\\vec{d} = 2\\hat{i} + 5\\hat{j} + \\hat{k}» எனில் (i) மற்றும் (ii) வெக்டர் நாற்பெருக்கல் முற்றொருமைகளைச் சரிபார்க்க.")],
+              "«\\vec{a} = \\hat{i} - \\hat{j}», «\\vec{b} = \\hat{i} - \\hat{j} - 4\\hat{k}», «\\vec{c} = 3\\hat{j} - \\hat{k}» மற்றும் «\\vec{d} = 2\\hat{i} + 5\\hat{j} + \\hat{k}» எனில் (i) «(\\vec{a}\\times\\vec{b})\\times(\\vec{c}\\times\\vec{d}) = [\\vec{a},\\vec{b},\\vec{d}]\\vec{c} - [\\vec{a},\\vec{b},\\vec{c}]\\vec{d}» (ii) «(\\vec{a}\\times\\vec{b})\\times(\\vec{c}\\times\\vec{d}) = [\\vec{a},\\vec{c},\\vec{d}]\\vec{b} - [\\vec{b},\\vec{c},\\vec{d}]\\vec{a}».")],
            [
                b("First compute «\\vec{a}\\times\\vec{b}», «\\vec{c}\\times\\vec{d}», and their cross product (LHS).",
                  "முதலில் «\\vec{a}\\times\\vec{b}», «\\vec{c}\\times\\vec{d}» மற்றும் அவற்றின் குறுக்குப் பெருக்கலைக் (LHS) காண்க.",
@@ -503,7 +503,7 @@ def records():
         # Example 6.24
         ex(24,
            [b("A straight line passes through the point «(1, 2, -3)» and is parallel to «4\\hat{i} + 5\\hat{j} - 7\\hat{k}». Find (i) vector equation in parametric form (ii) vector equation in non-parametric form (iii) Cartesian equations of the straight line.",
-              "«(1, 2, -3)» என்ற புள்ளி வழிச் செல்வதும் «4\\hat{i} + 5\\hat{j} - 7\\hat{k}» என்ற வெக்டருக்கு இணையானதுமான நேர்க்கோட்டின் (i) துணையலகு வெக்டர் சமன்பாடு (ii) துணையலகு அல்லாத வெக்டர் சமன்பாடு (iii) கார்ட்டீசியன் சமன்பாடுகள் ஆகியவற்றைக் காண்க.")],
+              "ஒரு நேர்க்கோடு «(1, 2, -3)» என்ற புள்ளி வழியாகச் செல்கிறது மற்றும் «4\\hat{i} + 5\\hat{j} - 7\\hat{k}» என்ற வெக்டருக்கு இணையாக உள்ளது எனில், அக்கோட்டின் (i) துணை அலகு வெக்டர் சமன்பாடு (ii) துணை அலகு அல்லாத வெக்டர் சமன்பாடு (iii) கார்டீசியன் சமன்பாடுகளைக் காண்க.")],
            [
                b("Set «\\vec{a} = \\hat{i} + 2\\hat{j} - 3\\hat{k}» and «\\vec{b} = 4\\hat{i} + 5\\hat{j} - 7\\hat{k}».",
                  "«\\vec{a} = \\hat{i} + 2\\hat{j} - 3\\hat{k}», «\\vec{b} = 4\\hat{i} + 5\\hat{j} - 7\\hat{k}» என்க.",
@@ -519,7 +519,7 @@ def records():
         # Example 6.25
         ex(25,
            [b("The vector equation in parametric form of a line is «\\vec{r} = (3\\hat{i} - 2\\hat{j} + 6\\hat{k}) + t(2\\hat{i} - \\hat{j} + 3\\hat{k})». Find (i) the direction cosines of the straight line (ii) vector equation in non-parametric form of the line (iii) Cartesian equations of the line.",
-              "ஒரு நேர்க்கோட்டின் துணையலகு வெக்டர் சமன்பாடு «\\vec{r} = (3\\hat{i} - 2\\hat{j} + 6\\hat{k}) + t(2\\hat{i} - \\hat{j} + 3\\hat{k})» எனில் (i) நேர்க்கோட்டின் திசைக் கொசைன்கள் (ii) துணையலகு அல்லாத வெக்டர் சமன்பாடு (iii) கார்ட்டீசியன் சமன்பாடுகள் காண்க.")],
+              "ஒரு நேர்க்கோட்டின் துணை அலகு வெக்டர் சமன்பாடு «\\vec{r} = (3\\hat{i} - 2\\hat{j} + 6\\hat{k}) + t(2\\hat{i} - \\hat{j} + 3\\hat{k})» எனில், அக்கோட்டின் (i) திசைக்கொசைன்கள் (ii) துணை அலகு அல்லாத வெக்டர் சமன்பாடு (iii) கார்டீசியன் சமன்பாடுகள் ஆகியவற்றைக் காண்க.")],
            [
                b("Read «\\vec{a} = 3\\hat{i} - 2\\hat{j} + 6\\hat{k}» and direction vector «\\vec{b} = 2\\hat{i} - \\hat{j} + 3\\hat{k}» with «|\\vec{b}| = \\sqrt{4+1+9} = \\sqrt{14}».",
                  "«\\vec{a} = 3\\hat{i} - 2\\hat{j} + 6\\hat{k}», «\\vec{b} = 2\\hat{i} - \\hat{j} + 3\\hat{k}», «|\\vec{b}| = \\sqrt{14}».",
@@ -535,7 +535,7 @@ def records():
         # Example 6.26
         ex(26,
            [b("Find the vector equation in parametric form and Cartesian equations of the line passing through «(-4, 2, -3)» and parallel to the line «\\dfrac{-x - 2}{4} = \\dfrac{y + 3}{-2} = \\dfrac{2z - 6}{3}».",
-              "«(-4, 2, -3)» என்ற புள்ளி வழிச் செல்வதும் «\\dfrac{-x - 2}{4} = \\dfrac{y + 3}{-2} = \\dfrac{2z - 6}{3}» என்ற கோட்டிற்கு இணையானதுமான நேர்க்கோட்டின் துணையலகு வெக்டர் மற்றும் கார்ட்டீசியன் சமன்பாடுகளைக் காண்க.")],
+              "«(-4, 2, -3)» என்ற புள்ளி வழிச் செல்வதும் «\\dfrac{-x - 2}{4} = \\dfrac{y + 3}{-2} = \\dfrac{2z - 6}{3}» என்ற கோட்டிற்கு இணையானதுமான கோட்டின் துணை அலகு வடிவ வெக்டர் சமன்பாடு மற்றும் கார்டீசியன் சமன்பாடுகளைக் காண்க.")],
            [
                b("Rewrite the given line in standard symmetric form with unit coefficients on «x, y, z»:",
                  "கொடுக்கப்பட்ட கோட்டைத் திட்ட சமச்சீர் வடிவத்திற்கு மாற்றுக:",
@@ -554,7 +554,7 @@ def records():
         # Example 6.27
         ex(27,
            [b("Find the vector equation in parametric form and Cartesian equations of a straight line passing through the points «(-5, 7, -4)» and «(13, -5, 2)». Find the point where the straight line crosses the «xy»-plane.",
-              "«(-5, 7, -4)» மற்றும் «(13, -5, 2)» ஆகிய புள்ளிகள் வழிச் செல்லும் நேர்க்கோட்டின் துணையலகு வெக்டர் சமன்பாடு மற்றும் கார்ட்டீசியன் சமன்பாடுகளைக் காண்க. அக்கோடு «xy»-தளத்தை வெட்டும் புள்ளியைக் காண்க.")],
+              "«(-5, 7, -4)» மற்றும் «(13, -5, 2)» என்ற புள்ளிகள் வழியாகச் செல்லும் நேர்க்கோட்டின் துணை அலகு வெக்டர் சமன்பாடு மற்றும் கார்டீசியன் சமன்பாடுகளைக் காண்க. மேலும், இந்த நேர்க்கோடு «xy»-தளத்தை வெட்டும் புள்ளியைக் காண்க.")],
            [
                b("Find the direction ratios «(13-(-5), -5-7, 2-(-4)) = (18, -12, 6) \\propto (3, -2, 1)».",
                  "திசை விகிதங்கள் «(18, -12, 6) \\propto (3, -2, 1)».",
@@ -592,7 +592,7 @@ def records():
         # Example 6.29
         ex(29,
            [b("Find the acute angle between the lines «\\vec{r} = (\\hat{i} + 2\\hat{j} + 4\\hat{k}) + t(2\\hat{i} + 2\\hat{j} + \\hat{k})» and the straight line passing through the points «(5, 1, 4)» and «(9, 2, 12)».",
-              "«\\vec{r} = (\\hat{i} + 2\\hat{j} + 4\\hat{k}) + t(2\\hat{i} + 2\\hat{j} + \\hat{k})» என்ற கோட்டிற்கும் «(5, 1, 4)» மற்றும் «(9, 2, 12)» என்ற புள்ளிகள் வழிச் செல்லும் கோட்டிற்கும் இடைப்பட்ட குறுங்கோணத்தைக் காண்க.")],
+              "«\\vec{r} = (\\hat{i} + 2\\hat{j} + 4\\hat{k}) + t(2\\hat{i} + 2\\hat{j} + \\hat{k})» என்ற கோட்டிற்கும் «(5, 1, 4)» மற்றும் «(9, 2, 12)» என்ற புள்ளிகளை இணைக்கும் கோட்டிற்கும் இடைப்பட்ட கோணம் காண்க.")],
            [
                b("Extract the two direction vectors «\\vec{b} = 2\\hat{i} + 2\\hat{j} + \\hat{k}» and «\\vec{d} = (9-5)\\hat{i} + (2-1)\\hat{j} + (12-4)\\hat{k} = 4\\hat{i} + \\hat{j} + 8\\hat{k}».",
                  "இரு கோடுகளின் திசை வெக்டர்கள் «\\vec{b} = 2\\hat{i}+2\\hat{j}+\\hat{k}» மற்றும் «\\vec{d} = 4\\hat{i}+\\hat{j}+8\\hat{k}».",
@@ -609,7 +609,7 @@ def records():
         # Example 6.30
         ex(30,
            [b("Find the acute angle between the straight lines «\\dfrac{x - 4}{2} = \\dfrac{y}{1} = \\dfrac{z + 1}{-2}» and «\\dfrac{x - 1}{4} = \\dfrac{y + 1}{-4} = \\dfrac{z - 2}{2}» and state whether they are parallel or perpendicular.",
-              "«\\dfrac{x - 4}{2} = \\dfrac{y}{1} = \\dfrac{z + 1}{-2}» மற்றும் «\\dfrac{x - 1}{4} = \\dfrac{y + 1}{-4} = \\dfrac{z - 2}{2}» என்ற கோடுகளுக்கு இடைப்பட்ட குறுங்கோணத்தைக் கண்டு, அவை இணையானவையா அல்லது செங்குத்தானவையா எனக் கூறுக.")],
+              "«\\dfrac{x - 4}{2} = \\dfrac{y}{1} = \\dfrac{z + 1}{-2}» மற்றும் «\\dfrac{x - 1}{4} = \\dfrac{y + 1}{-4} = \\dfrac{z - 2}{2}» என்ற இரு நேர்க்கோடுகளுக்கு இடைப்பட்ட குறுங்கோணம் காண்க. இவ்விரு கோடுகளும் இணையானவையா அல்லது செங்குத்தானவையா எனக்காண்க.")],
            [
                b("Compute the dot product of the direction vectors «\\vec{b} = 2\\hat{i} + \\hat{j} - 2\\hat{k}» and «\\vec{d} = 4\\hat{i} - 4\\hat{j} + 2\\hat{k}».",
                  "திசை வெக்டர்கள் «\\vec{b} = 2\\hat{i}+\\hat{j}-2\\hat{k}» மற்றும் «\\vec{d} = 4\\hat{i}-4\\hat{j}+2\\hat{k}»-ன் புள்ளிப் பெருக்கலைக் காண்க.",
@@ -625,7 +625,7 @@ def records():
         # Example 6.31
         ex(31,
            [b("Show that the straight line passing through the points «A(6, 7, 5)» and «B(8, 10, 6)» is perpendicular to the straight line passing through the points «C(10, 2, -5)» and «D(8, 3, -4)».",
-              "«A(6, 7, 5)» மற்றும் «B(8, 10, 6)» வழியாகச் செல்லும் நேர்க்கோடு, «C(10, 2, -5)» மற்றும் «D(8, 3, -4)» வழியாகச் செல்லும் நேர்க்கோட்டிற்குச் செங்குத்தானது எனக் காட்டுக.")],
+              "«A(6, 7, 5)» மற்றும் «B(8, 10, 6)» என்ற புள்ளிகள் வழியாகச் செல்லும் நேர்க்கோடானது «C(10, 2, -5)» மற்றும் «D(8, 3, -4)» என்ற புள்ளிகள் வழியாகச் செல்லும் நேர்க்கோட்டிற்குச் செங்குத்தானது என நிறுவுக.")],
            [
                b("Find the direction vectors «\\overrightarrow{AB}» and «\\overrightarrow{CD}» and take their dot product.",
                  "திசை வெக்டர்கள் «\\overrightarrow{AB}» மற்றும் «\\overrightarrow{CD}»-ன் புள்ளிப் பெருக்கலைக் காண்க.",
@@ -641,7 +641,7 @@ def records():
         # Example 6.32
         ex(32,
            [b("Show that the lines «\\dfrac{x - 1}{4} = \\dfrac{2 - y}{6} = \\dfrac{z - 4}{12}» and «\\dfrac{x - 3}{-2} = \\dfrac{y - 3}{3} = \\dfrac{5 - z}{6}» are parallel.",
-              "«\\dfrac{x - 1}{4} = \\dfrac{2 - y}{6} = \\dfrac{z - 4}{12}» மற்றும் «\\dfrac{x - 3}{-2} = \\dfrac{y - 3}{3} = \\dfrac{5 - z}{6}» ஆகிய கோடுகள் இணையானவை எனக் காட்டுக.")],
+              "«\\dfrac{x - 1}{4} = \\dfrac{2 - y}{6} = \\dfrac{z - 4}{12}» மற்றும் «\\dfrac{x - 3}{-2} = \\dfrac{y - 3}{3} = \\dfrac{5 - z}{6}» என்ற கோடுகள் இணையானவை என நிறுவுக.")],
            [
                b("Rewrite both lines in standard symmetric form to read the true direction vectors.",
                  "இரு கோடுகளையும் திட்ட வடிவத்திற்கு மாற்றி திசை வெக்டர்களைக் காண்க.",
@@ -659,7 +659,7 @@ def records():
         # Example 6.33
         ex(33,
            [b("Find the point of intersection of the lines «\\dfrac{x - 1}{2} = \\dfrac{y - 2}{3} = \\dfrac{z - 3}{4}» and «\\dfrac{x - 4}{5} = \\dfrac{y - 1}{2} = z».",
-              "«\\dfrac{x - 1}{2} = \\dfrac{y - 2}{3} = \\dfrac{z - 3}{4}» மற்றும் «\\dfrac{x - 4}{5} = \\dfrac{y - 1}{2} = z» ஆகிய கோடுகள் வெட்டும் புள்ளியைக் காண்க.")],
+              "«\\dfrac{x - 1}{2} = \\dfrac{y - 2}{3} = \\dfrac{z - 3}{4}» மற்றும் «\\dfrac{x - 4}{5} = \\dfrac{y - 1}{2} = z» என்ற கோடுகள் வெட்டும் புள்ளியைக் காண்க.")],
            [
                b("Write general points on the two lines using parameters «s» and «t» and equate coordinates.",
                  "«s, t» துணையலகுகள் மூலம் இரு கோடுகளின் பொதுப் புள்ளிகளைச் சமப்படுத்துக.",
@@ -677,7 +677,7 @@ def records():
         # Example 6.34
         ex(34,
            [b("Find the parametric form of vector equation of a straight line passing through the point of intersection of the straight lines «\\vec{r} = (\\hat{i} + 3\\hat{j} - \\hat{k}) + t(2\\hat{i} + 3\\hat{j} + 2\\hat{k})» and «\\dfrac{x - 2}{1} = \\dfrac{y - 4}{2} = \\dfrac{z + 3}{4}», and perpendicular to both straight lines.",
-              "«\\vec{r} = (\\hat{i} + 3\\hat{j} - \\hat{k}) + t(2\\hat{i} + 3\\hat{j} + 2\\hat{k})» மற்றும் «\\dfrac{x - 2}{1} = \\dfrac{y - 4}{2} = \\dfrac{z + 3}{4}» ஆகிய கோடுகள் வெட்டும் புள்ளி வழிச் செல்வதும் இவ்விரு கோடுகளுக்கும் செங்குத்தானதுமான நேர்க்கோட்டின் துணையலகு வெக்டர் சமன்பாட்டைக் காண்க.")],
+              "«\\vec{r} = (\\hat{i} + 3\\hat{j} - \\hat{k}) + t(2\\hat{i} + 3\\hat{j} + 2\\hat{k})» மற்றும் «\\dfrac{x - 2}{1} = \\dfrac{y - 4}{2} = \\dfrac{z + 3}{4}» என்ற கோடுகள் வெட்டிக்கொள்ளும் புள்ளி வழியாகச் செல்வதும், மற்றும் இவ்விருகோடுகளுக்கும் செங்குத்தானதுமான நேர்க்கோட்டின் துணை அலகு வெக்டர் சமன்பாட்டைக் காண்க.")],
            [
                b("Equate general points «(2s+1, 3s+3, 2s-1) = (t+2, 2t+4, 4t-3)» to find the intersection point.",
                  "பொதுப் புள்ளிகளைச் சமப்படுத்தி வெட்டும் புள்ளியைக் காண்க.",
@@ -699,7 +699,7 @@ def records():
         # Example 6.35
         ex(35,
            [b("Determine whether the pair of straight lines «\\vec{r} = (2\\hat{i} + 6\\hat{j} + 3\\hat{k}) + t(2\\hat{i} + 3\\hat{j} + 4\\hat{k})» and «\\vec{r} = (2\\hat{j} - 3\\hat{k}) + s(\\hat{i} + 2\\hat{j} + 3\\hat{k})» are parallel. Find the shortest distance between them.",
-              "«\\vec{r} = (2\\hat{i} + 6\\hat{j} + 3\\hat{k}) + t(2\\hat{i} + 3\\hat{j} + 4\\hat{k})» மற்றும் «\\vec{r} = (2\\hat{j} - 3\\hat{k}) + s(\\hat{i} + 2\\hat{j} + 3\\hat{k})» ஆகிய கோடுகள் இணையானவையா எனத் தீர்மானித்து, அவற்றிற்கு இடையேயான மீச்சிறு தொலைவைக் காண்க.")],
+              "«\\vec{r} = (2\\hat{i} + 6\\hat{j} + 3\\hat{k}) + t(2\\hat{i} + 3\\hat{j} + 4\\hat{k})», «\\vec{r} = (2\\hat{j} - 3\\hat{k}) + s(\\hat{i} + 2\\hat{j} + 3\\hat{k})» என்ற ஒரு ஜோடி நேர்க்கோடுகள் இணைக்கோடுகளாகுமா எனக்காண்க. மேலும், அக்கோடுகளுக்கு இடைப்பட்ட மீச்சிறு தூரம் காண்க.")],
            [
                b("Since «\\vec{b} = 2\\hat{i}+3\\hat{j}+4\\hat{k}» is not a scalar multiple of «\\vec{d} = \\hat{i}+2\\hat{j}+3\\hat{k}», the lines are not parallel.",
                  "«\\vec{b}» என்பது «\\vec{d}»-ன் திசையிலி மடங்கு அல்ல என்பதால் கோடுகள் இணையானவை அல்ல.",
@@ -718,7 +718,7 @@ def records():
         # Example 6.36
         ex(36,
            [b("Find the shortest distance between the two given straight lines «\\vec{r} = (2\\hat{i} + 3\\hat{j} + 4\\hat{k}) + t(-2\\hat{i} + \\hat{j} - 2\\hat{k})» and «\\dfrac{x - 3}{2} = \\dfrac{y}{-1} = \\dfrac{z + 2}{2}».",
-              "«\\vec{r} = (2\\hat{i} + 3\\hat{j} + 4\\hat{k}) + t(-2\\hat{i} + \\hat{j} - 2\\hat{k})» மற்றும் «\\dfrac{x - 3}{2} = \\dfrac{y}{-1} = \\dfrac{z + 2}{2}» ஆகிய இரு நேர்க்கோடுகளுக்கு இடையேயான மீச்சிறு தொலைவைக் காண்க.")],
+              "«\\vec{r} = (2\\hat{i} + 3\\hat{j} + 4\\hat{k}) + t(-2\\hat{i} + \\hat{j} - 2\\hat{k})» மற்றும் «\\dfrac{x - 3}{2} = \\dfrac{y}{-1} = \\dfrac{z + 2}{2}» என்ற கோடுகளுக்கு இடைப்பட்ட மீச்சிறு தூரம் காண்க.")],
            [
                b("Read «\\vec{a} = 2\\hat{i}+3\\hat{j}+4\\hat{k}», «\\vec{b} = -2\\hat{i}+\\hat{j}-2\\hat{k}», «\\vec{c} = 3\\hat{i}-2\\hat{k}», «\\vec{d} = 2\\hat{i}-\\hat{j}+2\\hat{k} = -\\vec{b}». Since «\\vec{b} \\parallel \\vec{d}», the lines are parallel.",
                  "«\\vec{d} = -\\vec{b}» என்பதால் இரு கோடுகளும் இணையானவை.",
@@ -736,7 +736,7 @@ def records():
         # Example 6.37
         ex(37,
            [b("Find the coordinates of the foot of the perpendicular drawn from the point «(-1, 2, 3)» to the straight line «\\vec{r} = (\\hat{i} - 4\\hat{j} + 3\\hat{k}) + t(2\\hat{i} + 3\\hat{j} + \\hat{k})». Also, find the shortest distance from the given point to the straight line.",
-              "«(-1, 2, 3)» என்ற புள்ளியிலிருந்து «\\vec{r} = (\\hat{i} - 4\\hat{j} + 3\\hat{k}) + t(2\\hat{i} + 3\\hat{j} + \\hat{k})» என்ற நேர்க்கோட்டிற்கு வரையப்படும் செங்குத்தின் அடிப்புள்ளியின் ஆயத்தொலைவுகளையும், புள்ளியிலிருந்து கோட்டிற்கு உள்ள மீச்சிறு தொலைவையும் காண்க.")],
+              "«(-1, 2, 3)» என்ற புள்ளியிலிருந்து «\\vec{r} = (\\hat{i} - 4\\hat{j} + 3\\hat{k}) + t(2\\hat{i} + 3\\hat{j} + \\hat{k})» என்ற நேர்க்கோட்டிற்கு வரையப்படும் செங்குத்தின் அடியின் அச்சுத்தூரங்களைக் காண்க. மேலும், கொடுக்கப்பட்ட புள்ளியிலிருந்து நேர்க்கோட்டிற்கு உள்ள மீச்சிறு தூரத்தைக் காண்க.")],
            [
                b("Let «D = (-1, 2, 3)» and let «F = (2t+1,\\; 3t-4,\\; t+3)» be the foot of the perpendicular on the line. Set «\\vec{b}\\cdot\\overrightarrow{DF} = 0».",
                  "கோட்டின் மீதான புள்ளி «F = (2t+1, 3t-4, t+3)» என்க. «\\vec{b}\\cdot\\overrightarrow{DF} = 0» எனத் தீர்க்க.",
@@ -762,7 +762,7 @@ def records():
         # Example 6.38
         ex(38,
            [b("Find the vector and Cartesian form of the equations of a plane which is at a distance of «12» units from the origin and perpendicular to «6\\hat{i} + 2\\hat{j} - 3\\hat{k}».",
-              "ஆதிப்புள்ளியிலிருந்து «12» அலகுகள் தொலைவிலும் «6\\hat{i} + 2\\hat{j} - 3\\hat{k}» என்ற வெக்டருக்குச் செங்குத்தாகவும் உள்ள தளத்தின் வெக்டர் மற்றும் கார்ட்டீசியன் சமன்பாடுகளைக் காண்க.")],
+              "ஆதியில் இருந்து «12» அலகுகள் தூரத்தில் இருப்பதும் «6\\hat{i} + 2\\hat{j} - 3\\hat{k}» என்ற வெக்டருக்குச் செங்குத்தானதாகவும் உள்ள தளத்தின் வெக்டர் மற்றும் கார்டீசியன் சமன்பாடுகளைக் காண்க.")],
            [
                b("Normalize «\\vec{d} = 6\\hat{i} + 2\\hat{j} - 3\\hat{k}» («|\\vec{d}| = 7») to get the unit normal «\\hat{d}», then use «\\vec{r}\\cdot\\hat{d} = p» with «p = 12».",
                  "«\\hat{d} = \\dfrac{\\vec{d}}{|\\vec{d}|}» கண்டு «\\vec{r}\\cdot\\hat{d} = 12»-இல் பிரதியிடுக.",
@@ -779,7 +779,7 @@ def records():
         # Example 6.39
         ex(39,
            [b("If the Cartesian equation of a plane is «3x - 4y + 3z = -8», find the vector equation of the plane in the standard form.",
-              "ஒரு தளத்தின் கார்ட்டீசியன் சமன்பாடு «3x - 4y + 3z = -8» எனில் அத்தளத்தின் திட்ட வடிவ வெக்டர் சமன்பாட்டைக் காண்க.")],
+              "ஒரு தளத்தின் கார்டீசியன் சமன்பாடு «3x - 4y + 3z = -8» எனில், தளத்தின் வெக்டர் சமன்பாட்டை திட்ட வடிவில் காண்க.")],
            [
                b("Write «\\vec{r} = x\\hat{i} + y\\hat{j} + z\\hat{k}» and make the right-hand constant positive («+8»). ",
                  "«\\vec{r} = x\\hat{i} + y\\hat{j} + z\\hat{k}» எனக் கொண்டு வலது பக்கத்தை நேர்மமாக்குக.",
@@ -795,7 +795,7 @@ def records():
         # Example 6.40
         ex(40,
            [b("Find the direction cosines of the normal to the plane and length of the perpendicular from the origin to the plane «\\vec{r}\\cdot(3\\hat{i} - 4\\hat{j} + 12\\hat{k}) = 5».",
-              "«\\vec{r}\\cdot(3\\hat{i} - 4\\hat{j} + 12\\hat{k}) = 5» என்ற தளத்தின் செங்குத்தின் திசைக் கொசைன்களையும் ஆதிப்புள்ளியிலிருந்து தளத்திற்கு உள்ள செங்குத்துத் தொலைவையும் காண்க.")],
+              "«\\vec{r}\\cdot(3\\hat{i} - 4\\hat{j} + 12\\hat{k}) = 5» என்ற தளத்தின் செங்குத்தின் திசைக் கொசைன்கள் மற்றும் ஆதியிலிருந்து தளத்திற்கு வரையப்படும் செங்குத்தின் நீளம் ஆகியவற்றைக் காண்க.")],
            [
                b("Divide the equation by «|3\\hat{i} - 4\\hat{j} + 12\\hat{k}| = \\sqrt{9 + 16 + 144} = 13» to put it in normal form «\\vec{r}\\cdot\\hat{d} = p».",
                  "«|3\\hat{i} - 4\\hat{j} + 12\\hat{k}| = 13»-ஆல் வகுத்துச் செங்குத்து வடிவம் «\\vec{r}\\cdot\\hat{d} = p»-க்கு மாற்றுக.",
@@ -811,7 +811,7 @@ def records():
         # Example 6.41
         ex(41,
            [b("Find the vector and Cartesian equations of the plane passing through the point with position vector «4\\hat{i} + 2\\hat{j} - 3\\hat{k}» and normal to the vector «2\\hat{i} - \\hat{j} + \\hat{k}».",
-              "«4\\hat{i} + 2\\hat{j} - 3\\hat{k}» என்ற நிலை வெக்டரைக் கொண்ட புள்ளி வழிச் செல்வதும் «2\\hat{i} - \\hat{j} + \\hat{k}» என்ற வெக்டருக்குச் செங்குத்தானதுமான தளத்தின் வெக்டர் மற்றும் கார்ட்டீசியன் சமன்பாடுகளைக் காண்க.")],
+              "«4\\hat{i} + 2\\hat{j} - 3\\hat{k}» என்ற வெக்டரை நிலைவெக்டராகக் கொண்ட புள்ளி வழிச் செல்வதும் «2\\hat{i} - \\hat{j} + \\hat{k}» என்ற வெக்டருக்குச் செங்குத்தானதுமான தளத்தின் வெக்டர் மற்றும் கார்டீசியன் சமன்பாடுகளைக் காண்க.")],
            [
                b("Use «(\\vec{r} - \\vec{a})\\cdot\\vec{n} = 0» or «\\vec{r}\\cdot\\vec{n} = \\vec{a}\\cdot\\vec{n}» with «\\vec{a} = 4\\hat{i}+2\\hat{j}-3\\hat{k}» and «\\vec{n} = 2\\hat{i}-\\hat{j}+\\hat{k}».",
                  "«\\vec{r}\\cdot\\vec{n} = \\vec{a}\\cdot\\vec{n}» சூத்திரத்தைப் பயன்படுத்துக.",
@@ -827,7 +827,7 @@ def records():
         # Example 6.42
         ex(42,
            [b("A variable plane moves in such a way that the sum of the reciprocals of its intercepts on the coordinate axes is a constant. Show that the plane passes through a fixed point.",
-              "ஒரு மாறும் தளம் ஆய அச்சுகளில் ஏற்படுத்தும் வெட்டுத்துண்டுகளின் தலைகீழிகளின் கூடுதல் ஒரு மாறிலியாகுமாறு நகர்கிறது எனில், அத்தளம் ஒரு நிலையான புள்ளி வழியாகச் செல்லும் எனக் காட்டுக.")],
+              "ஒரு நகரும் தளம் ஆய அச்சுக்களில் ஏற்படுத்தும் வெட்டுத் துண்டுகளின் தலைகீழிகளின் கூடுதல் ஒரு மாறிலியாக இருக்குமாறு நகர்கிறது எனில், அத்தளமானது ஒரு நிலைத்த புள்ளி வழியாகச் செல்கிறது எனக்காட்டுக.")],
            [
                b("Write the plane in intercept form «\\dfrac{x}{a} + \\dfrac{y}{b} + \\dfrac{z}{c} = 1» and express the given condition «\\dfrac{1}{a} + \\dfrac{1}{b} + \\dfrac{1}{c} = k» (constant, «k \\neq 0»).",
                  "வெட்டுத்துண்டு வடிவம் «\\dfrac{x}{a}+\\dfrac{y}{b}+\\dfrac{z}{c}=1» மற்றும் நிபந்தனை «\\dfrac{1}{a}+\\dfrac{1}{b}+\\dfrac{1}{c}=k» («k \\neq 0») என்க.",
@@ -846,7 +846,7 @@ def records():
         # Example 6.43
         ex(43,
            [b("Find the non-parametric form of vector equation, and Cartesian equation of the plane passing through the point «(0, 1, -5)» and parallel to the straight lines «\\vec{r} = (\\hat{i} + 2\\hat{j} - 4\\hat{k}) + s(2\\hat{i} + 3\\hat{j} + 6\\hat{k})» and «\\vec{r} = (\\hat{i} - 3\\hat{j} + 5\\hat{k}) + t(\\hat{i} + \\hat{j} - \\hat{k})».",
-              "«(0, 1, -5)» என்ற புள்ளி வழிச் செல்வதும் «\\vec{r} = (\\hat{i} + 2\\hat{j} - 4\\hat{k}) + s(2\\hat{i} + 3\\hat{j} + 6\\hat{k})» மற்றும் «\\vec{r} = (\\hat{i} - 3\\hat{j} + 5\\hat{k}) + t(\\hat{i} + \\hat{j} - \\hat{k})» ஆகிய கோடுகளுக்கு இணையானதுமான தளத்தின் துணையலகு அல்லாத வெக்டர் மற்றும் கார்ட்டீசியன் சமன்பாடுகளைக் காண்க.")],
+              "«(0, 1, -5)» என்ற புள்ளி வழிச் செல்லும் «\\vec{r} = (\\hat{i} + 2\\hat{j} - 4\\hat{k}) + s(2\\hat{i} + 3\\hat{j} + 6\\hat{k})» மற்றும் «\\vec{r} = (\\hat{i} - 3\\hat{j} + 5\\hat{k}) + t(\\hat{i} + \\hat{j} - \\hat{k})» என்ற கோடுகளுக்கு இணையாக உள்ளதுமான தளத்தின் துணை அலகு அல்லாத வெக்டர் சமன்பாடு மற்றும் கார்டீசியன் சமன்பாடுகளைக் காண்க.")],
            [
                b("Compute a normal vector «\\vec{b}\\times\\vec{c}» using the two parallel direction vectors «\\vec{b} = 2\\hat{i}+3\\hat{j}+6\\hat{k}» and «\\vec{c} = \\hat{i}+\\hat{j}-\\hat{k}».",
                  "இரு திசை வெக்டர்களின் குறுக்குப் பெருக்கல் மூலம் செங்குத்து வெக்டர் «\\vec{b}\\times\\vec{c}» காண்க.",
@@ -865,7 +865,7 @@ def records():
         # Example 6.44
         ex(44,
            [b("Find the vector parametric, vector non-parametric and Cartesian form of the equation of the plane passing through the points «(-1, 2, 0)», «(2, 2, -1)» and parallel to the straight line «\\dfrac{x - 1}{1} = \\dfrac{2y + 1}{2} = \\dfrac{z + 1}{-1}».",
-              "«(-1, 2, 0)», «(2, 2, -1)» ஆகிய புள்ளிகள் வழிச் செல்வதும் «\\dfrac{x - 1}{1} = \\dfrac{2y + 1}{2} = \\dfrac{z + 1}{-1}» என்ற நேர்க்கோட்டிற்கு இணையானதுமான தளத்தின் துணையலகு வெக்டர், துணையலகு அல்லாத வெக்டர் மற்றும் கார்ட்டீசியன் சமன்பாடுகளைக் காண்க.")],
+              "«(-1, 2, 0)», «(2, 2, -1)» என்ற புள்ளிகள் வழியாகச் செல்வதும் «\\dfrac{x - 1}{1} = \\dfrac{2y + 1}{2} = \\dfrac{z + 1}{-1}» என்ற கோட்டிற்கு இணையாகவும் உள்ள தளத்தின் துணை அலகு வெக்டர் சமன்பாடு, துணை அலகு அல்லாத வெக்டர் சமன்பாடு மற்றும் கார்டீசியன் சமன்பாடுகளைக் காண்க.")],
            [
                b("Rewrite the line as «\\dfrac{x-1}{1} = \\dfrac{y+1/2}{1} = \\dfrac{z+1}{-1}», so «\\vec{c} = \\hat{i}+\\hat{j}-\\hat{k}». Let «\\vec{a} = -\\hat{i}+2\\hat{j}» and «\\vec{b} = 2\\hat{i}+2\\hat{j}-\\hat{k}».",
                  "கோட்டின் திசை வெக்டர் «\\vec{c} = \\hat{i}+\\hat{j}-\\hat{k}», புள்ளிகள் «\\vec{a} = -\\hat{i}+2\\hat{j}», «\\vec{b} = 2\\hat{i}+2\\hat{j}-\\hat{k}».",
@@ -884,7 +884,7 @@ def records():
         # Example 6.45
         ex(45,
            [b("Verify whether the line «\\dfrac{x - 3}{-4} = \\dfrac{y - 4}{-7} = \\dfrac{z + 3}{12}» lies in the plane «5x - y + z = 8».",
-              "«\\dfrac{x - 3}{-4} = \\dfrac{y - 4}{-7} = \\dfrac{z + 3}{12}» என்ற கோடு «5x - y + z = 8» என்ற தளத்தில் உள்ளதா எனச் சரிபார்க்க.")],
+              "«\\dfrac{x - 3}{-4} = \\dfrac{y - 4}{-7} = \\dfrac{z + 3}{12}» என்ற கோடு «5x - y + z = 8» என்ற தளத்தில் அமையுமா எனச்சரிபார்க்க.")],
            [
                b("Check both conditions: (1) the point «(3, 4, -3)» lies on the plane, and (2) the line direction «(-4, -7, 12)» is perpendicular to the plane normal «(5, -1, 1)».",
                  "இரு நிபந்தனைகளைச் சரிபார்க்க: (1) «(3, 4, -3)» தளத்தில் உள்ளதா (2) «(-4, -7, 12) \\cdot (5, -1, 1) = 0» ஆகிறதா.",
@@ -899,7 +899,7 @@ def records():
         # Example 6.46
         ex(46,
            [b("Show that the lines «\\vec{r} = (-\\hat{i} - 3\\hat{j} - 5\\hat{k}) + s(3\\hat{i} + 5\\hat{j} + 7\\hat{k})» and «\\vec{r} = (2\\hat{i} + 4\\hat{j} + 6\\hat{k}) + t(\\hat{i} + 4\\hat{j} + 7\\hat{k})» are coplanar. Also, find the non-parametric form of vector equation of the plane containing these lines.",
-              "«\\vec{r} = (-\\hat{i} - 3\\hat{j} - 5\\hat{k}) + s(3\\hat{i} + 5\\hat{j} + 7\\hat{k})» மற்றும் «\\vec{r} = (2\\hat{i} + 4\\hat{j} + 6\\hat{k}) + t(\\hat{i} + 4\\hat{j} + 7\\hat{k})» ஆகிய கோடுகள் ஒரு தளக் கோடுகள் எனக் காட்டுக. மேலும் இக்கோடுகளைக் கொண்ட தளத்தின் துணையலகு அல்லாத வெக்டர் சமன்பாட்டைக் காண்க.")],
+              "«\\vec{r} = (-\\hat{i} - 3\\hat{j} - 5\\hat{k}) + s(3\\hat{i} + 5\\hat{j} + 7\\hat{k})» மற்றும் «\\vec{r} = (2\\hat{i} + 4\\hat{j} + 6\\hat{k}) + t(\\hat{i} + 4\\hat{j} + 7\\hat{k})» ஆகிய கோடுகள் ஒரே தளத்தில் அமையும் எனக்காட்டுக. மேலும், இக்கோடுகளைத் தன்னகத்தே கொண்டுள்ள தளத்தின் துணை அலகு அல்லாத வெக்டர் சமன்பாட்டைக் காண்க.")],
            [
                b("Compute «\\vec{b}\\times\\vec{d}» and «\\vec{c} - \\vec{a}», then verify «(\\vec{c}-\\vec{a})\\cdot(\\vec{b}\\times\\vec{d}) = 0».",
                  "«\\vec{b}\\times\\vec{d}» மற்றும் «\\vec{c}-\\vec{a}» கண்டு «(\\vec{c}-\\vec{a})\\cdot(\\vec{b}\\times\\vec{d}) = 0» எனச் சரிபார்க்க.",
@@ -933,7 +933,7 @@ def records():
         # Example 6.48
         ex(48,
            [b("Find the angle between the straight line «\\vec{r} = (2\\hat{i} + 3\\hat{j} + \\hat{k}) + t(\\hat{i} - \\hat{j} + \\hat{k})» and the plane «2x - y + z = 5».",
-              "«\\vec{r} = (2\\hat{i} + 3\\hat{j} + \\hat{k}) + t(\\hat{i} - \\hat{j} + \\hat{k})» என்ற நேர்க்கோட்டிற்கும் «2x - y + z = 5» என்ற தளத்திற்கும் இடைப்பட்ட கோணத்தைக் காண்க.")],
+              "«\\vec{r} = (2\\hat{i} + 3\\hat{j} + \\hat{k}) + t(\\hat{i} - \\hat{j} + \\hat{k})» என்ற கோட்டிற்கும் «2x - y + z = 5» என்ற தளத்திற்கும் இடைப்பட்ட கோணம் காண்க.")],
            [
                b("Use «\\sin\\theta = \\dfrac{|\\vec{b}\\cdot\\vec{n}|}{|\\vec{b}||\\vec{n}|}» with «\\vec{b} = \\hat{i}-\\hat{j}+\\hat{k}» and «\\vec{n} = 2\\hat{i}-\\hat{j}+\\hat{k}».",
                  "«\\sin\\theta = \\dfrac{|\\vec{b}\\cdot\\vec{n}|}{|\\vec{b}||\\vec{n}|}» சூத்திரத்தைப் பயன்படுத்துக.",
@@ -948,7 +948,7 @@ def records():
         # Example 6.49
         ex(49,
            [b("Find the distance of a point «(2, 5, -3)» from the plane «\\vec{r}\\cdot(6\\hat{i} - 3\\hat{j} + 2\\hat{k}) = 5».",
-              "«(2, 5, -3)» என்ற புள்ளியிலிருந்து «\\vec{r}\\cdot(6\\hat{i} - 3\\hat{j} + 2\\hat{k}) = 5» என்ற தளத்திற்கு உள்ள தொலைவைக் காண்க.")],
+              "«(2, 5, -3)» என்ற புள்ளியிலிருந்து «\\vec{r}\\cdot(6\\hat{i} - 3\\hat{j} + 2\\hat{k}) = 5» என்ற தளத்திற்குள்ள தொலைவுக் காண்க.")],
            [
                b("Apply «\\delta = \\dfrac{|\\vec{u}\\cdot\\vec{n} - p|}{|\\vec{n}|}» with «\\vec{u} = 2\\hat{i}+5\\hat{j}-3\\hat{k}», «\\vec{n} = 6\\hat{i}-3\\hat{j}+2\\hat{k}», and «p = 5».",
                  "«\\delta = \\dfrac{|\\vec{u}\\cdot\\vec{n} - p|}{|\\vec{n}|}» சூத்திரத்தைப் பயன்படுத்துக.",
@@ -963,7 +963,7 @@ def records():
         # Example 6.50
         ex(50,
            [b("Find the distance of the point «(5, -5, -10)» from the point of intersection of a straight line passing through the points «A(4, 1, 2)» and «B(7, 5, 4)» with the plane «x - y + z = 5».",
-              "«A(4, 1, 2)» மற்றும் «B(7, 5, 4)» என்ற புள்ளிகள் வழிச் செல்லும் நேர்க்கோடு «x - y + z = 5» என்ற தளத்தை வெட்டும் புள்ளிக்கும் «(5, -5, -10)» என்ற புள்ளிக்கும் இடையேயான தொலைவைக் காண்க.")],
+              "«A(4, 1, 2)» மற்றும் «B(7, 5, 4)» ஆகிய புள்ளிகள் வழியாகச் செல்லும் நேர்க்கோடும், «x - y + z = 5» என்ற தளமும் வெட்டிக் கொள்ளும் புள்ளிக்கும் «(5, -5, -10)» என்ற புள்ளிக்கும் உள்ள தொலைவைக் காண்க.")],
            [
                b("Write the line through «A(4, 1, 2)» and «B(7, 5, 4)» in parametric form and substitute into «x - y + z = 5».",
                  "«AB» கோட்டின் துணையலகு புள்ளியைத் தளச் சமன்பாட்டில் பிரதியிடுக.",
@@ -981,7 +981,7 @@ def records():
         # Example 6.51
         ex(51,
            [b("Find the distance between the parallel planes «x + 2y - 2z + 1 = 0» and «2x + 4y - 4z + 5 = 0».",
-              "«x + 2y - 2z + 1 = 0» மற்றும் «2x + 4y - 4z + 5 = 0» ஆகிய இணைத் தளங்களுக்கு இடையேயான தொலைவைக் காண்க.")],
+              "«x + 2y - 2z + 1 = 0» மற்றும் «2x + 4y - 4z + 5 = 0» ஆகிய இரண்டு இணையான தளங்களுக்கு இடைப்பட்ட தொலைவு காண்க.")],
            [
                b("Scale the first plane by «2» (or divide the second by «2») so both share identical «(a, b, c)» coefficients.",
                  "இரு தளங்களின் «x, y, z» கெழுக்களைச் சமமாக்குக.",
@@ -1000,7 +1000,7 @@ def records():
         # Example 6.52
         ex(52,
            [b("Find the distance between the planes «\\vec{r}\\cdot(2\\hat{i} - \\hat{j} - 2\\hat{k}) = 6» and «\\vec{r}\\cdot(6\\hat{i} - 3\\hat{j} - 6\\hat{k}) = 27».",
-              "«\\vec{r}\\cdot(2\\hat{i} - \\hat{j} - 2\\hat{k}) = 6» மற்றும் «\\vec{r}\\cdot(6\\hat{i} - 3\\hat{j} - 6\\hat{k}) = 27» ஆகிய தளங்களுக்கு இடையேயான தொலைவைக் காண்க.")],
+              "«\\vec{r}\\cdot(2\\hat{i} - \\hat{j} - 2\\hat{k}) = 6» மற்றும் «\\vec{r}\\cdot(6\\hat{i} - 3\\hat{j} - 6\\hat{k}) = 27» என்ற தளங்களுக்கு இடைப்பட்ட தொலைவு காண்க.")],
            [
                b("Divide the second plane by «3» so both have normal «2\\hat{i} - \\hat{j} - 2\\hat{k}»:",
                  "இரண்டாவது தளத்தை «3»-ஆல் வகுக்க:",
@@ -1018,7 +1018,7 @@ def records():
         # Example 6.53
         ex(53,
            [b("Find the equation of the plane passing through the intersection of the planes «\\vec{r}\\cdot(\\hat{i} + \\hat{j} + \\hat{k}) + 1 = 0» and «\\vec{r}\\cdot(2\\hat{i} - 3\\hat{j} + 5\\hat{k}) = 2» and the point «(-1, 2, 1)».",
-              "«\\vec{r}\\cdot(\\hat{i} + \\hat{j} + \\hat{k}) + 1 = 0» மற்றும் «\\vec{r}\\cdot(2\\hat{i} - 3\\hat{j} + 5\\hat{k}) = 2» ஆகிய தளங்களின் வெட்டுக்கோட்டின் வழியேச் செல்வதும் «(-1, 2, 1)» என்ற புள்ளி வழிச் செல்வதுமான தளத்தின் சமன்பாட்டைக் காண்க.")],
+              "«\\vec{r}\\cdot(\\hat{i} + \\hat{j} + \\hat{k}) + 1 = 0» மற்றும் «\\vec{r}\\cdot(2\\hat{i} - 3\\hat{j} + 5\\hat{k}) = 2» என்ற தளங்களின் வெட்டுக்கோடு வழியாகவும் «(-1, 2, 1)» என்ற புள்ளி வழியாகவும் செல்லும் தளத்தின் சமன்பாடு காண்க.")],
            [
                b("Write the family of planes «(x + y + z + 1) + \\lambda(2x - 3y + 5z - 2) = 0» and substitute «(-1, 2, 1)».",
                  "வெட்டுக்கோட்டின் வழிச் செல்லும் தளங்களின் தொகுதியில் «(-1, 2, 1)»-ஐப் பிரதியிடுக.",
@@ -1037,7 +1037,7 @@ def records():
         # Example 6.54
         ex(54,
            [b("Find the equation of the plane passing through the intersection of the planes «2x + 3y - z + 7 = 0» and «x + y - 2z + 5 = 0» and perpendicular to the plane «x + y - 3z - 5 = 0».",
-              "«2x + 3y - z + 7 = 0» மற்றும் «x + y - 2z + 5 = 0» ஆகிய தளங்களின் வெட்டுக்கோட்டின் வழியேச் செல்வதும் «x + y - 3z - 5 = 0» என்ற தளத்திற்குச் செங்குத்தானதுமான தளத்தின் சமன்பாட்டைக் காண்க.")],
+              "«2x + 3y - z + 7 = 0» மற்றும் «x + y - 2z + 5 = 0» என்ற தளங்களின் வெட்டுக்கோடு வழிச்செல்வதும் «x + y - 3z - 5 = 0» என்ற தளத்திற்குச் செங்குத்தானதுமான தளத்தின் சமன்பாட்டைக் காண்க.")],
            [
                b("Form the plane family «(2x + 3y - z + 7) + \\lambda(x + y - 2z + 5) = 0», whose normal is «(2+\\lambda)\\hat{i} + (3+\\lambda)\\hat{j} + (-1-2\\lambda)\\hat{k}».",
                  "தளங்களின் தொகுதி «(2+\\lambda)x + (3+\\lambda)y + (-1-2\\lambda)z + (7+5\\lambda) = 0» என்க.",
@@ -1055,7 +1055,7 @@ def records():
         # Example 6.55
         ex(55,
            [b("Find the image of the point whose position vector is «\\hat{i} + 2\\hat{j} + 3\\hat{k}» in the plane «\\vec{r}\\cdot(\\hat{i} + 2\\hat{j} + 4\\hat{k}) = 38».",
-              "«\\vec{r}\\cdot(\\hat{i} + 2\\hat{j} + 4\\hat{k}) = 38» என்ற தளத்தில் «\\hat{i} + 2\\hat{j} + 3\\hat{k}» என்ற நிலை வெக்டரைக் கொண்ட புள்ளியின் பிம்பத்தைக் காண்க.")],
+              "«\\hat{i} + 2\\hat{j} + 3\\hat{k}» என்ற நிலை வெக்டரைக் கொண்ட புள்ளியின் பிம்பப் புள்ளியை «\\vec{r}\\cdot(\\hat{i} + 2\\hat{j} + 4\\hat{k}) = 38» என்ற தளத்தில் காண்க.")],
            [
                b("Apply the reflection formula «\\vec{v} = \\vec{u} + \\dfrac{2[p - (\\vec{u}\\cdot\\vec{n})]}{|\\vec{n}|^2}\\vec{n}» with «\\vec{u} = \\hat{i}+2\\hat{j}+3\\hat{k}», «\\vec{n} = \\hat{i}+2\\hat{j}+4\\hat{k}», «p = 38».",
                  "பிம்பச் சூத்திரம் «\\vec{v} = \\vec{u} + \\dfrac{2[p - (\\vec{u}\\cdot\\vec{n})]}{|\\vec{n}|^2}\\vec{n}»-ஐப் பயன்படுத்துக.",
@@ -1078,7 +1078,7 @@ def records():
         # Example 6.56
         ex(56,
            [b("Find the coordinates of the point where the straight line «\\vec{r} = (2\\hat{i} - \\hat{j} + 2\\hat{k}) + t(3\\hat{i} + 4\\hat{j} + 2\\hat{k})» intersects the plane «x - y + z - 5 = 0».",
-              "«\\vec{r} = (2\\hat{i} - \\hat{j} + 2\\hat{k}) + t(3\\hat{i} + 4\\hat{j} + 2\\hat{k})» என்ற நேர்க்கோடு «x - y + z - 5 = 0» என்ற தளத்தை வெட்டும் புள்ளியின் ஆயத்தொலைவுகளைக் காண்க.")],
+              "«\\vec{r} = (2\\hat{i} - \\hat{j} + 2\\hat{k}) + t(3\\hat{i} + 4\\hat{j} + 2\\hat{k})» என்ற கோடு «x - y + z - 5 = 0» என்ற தளத்தை சந்திக்கும் புள்ளியின் ஆய அச்சுத் தூரங்களைக் காண்க.")],
            [
                b("Substitute the general point «(3t + 2,\\; 4t - 1,\\; 2t + 2)» on the line into the plane «x - y + z - 5 = 0».",
                  "கோட்டின் மீதான பொதுப் புள்ளி «(3t+2, 4t-1, 2t+2)»-ஐத் தளச் சமன்பாட்டில் பிரதியிடுக.",

@@ -50,7 +50,7 @@ def records():
         # Example 7.1
         ex(1,
            [b("For the function «f(x) = x^2», «x \\in [0, 2]», compute the average rate of change in the subintervals «[0, 0.5]», «[0.5, 1]», «[1, 1.5]», «[1.5, 2]» and the instantaneous rate of change at the points «x = 0.5, 1, 1.5, 2».",
-              "«f(x) = x^2», «x \\in [0, 2]» என்ற சார்பிற்கு «[0, 0.5], [0.5, 1], [1, 1.5], [1.5, 2]» ஆகிய உள் இடைவெளிகளில் சராசரி மாறுபாட்டு வீதத்தையும், «x = 0.5, 1, 1.5, 2» ஆகிய புள்ளிகளில் கணப்பொழுது மாறுபாட்டு வீதத்தையும் காண்க.")],
+              "«f(x) = x^2», «x \\in [0, 2]» எனும் சார்பிற்கு «[0, 0.5]», «[0.5, 1]», «[1, 1.5]», «[1.5, 2]» என்ற உள் இடைவெளிகளில் சராசரி மாறுபாட்டு வீதத்தையும் மற்றும் «x = 0.5, 1, 1.5, 2» புள்ளிகளில் ஏற்படும் கணப்பொழுது மாறுபாட்டு வீதங்களையும் காண்க.")],
            [
                b("Compute the average rate of change «\\dfrac{f(b)-f(a)}{b-a}» on each subinterval of length «0.5».",
                  "«0.5» நீளமுள்ள ஒவ்வொரு உள் இடைவெளியிலும் சராசரி மாறுபாட்டு வீதம் «\\dfrac{f(b)-f(a)}{b-a}» காண்க.",
@@ -69,7 +69,7 @@ def records():
         # Example 7.2
         ex(2,
            [b("The temperature «T» in Celsius in a long rod of length «10\\text{ m}», insulated at both ends, is a function of length «x» given by «T = x(10 - x)». Prove that the rate of change of temperature at the midpoint of the rod is zero.",
-              "இரு முனைகளும் காப்பிடப்பட்ட «10\\text{ மீ}» நீளமுள்ள ஒரு கம்பியின் வெப்பநிலை «T» (செல்சியஸில்) நீளம் «x»-ஐப் பொறுத்து «T = x(10 - x)» எனத் தரப்பட்டுள்ளது. கம்பியின் நடுப்புள்ளியில் வெப்பநிலை மாறுபாட்டு வீதம் பூச்சியம் என நிரூபிக்க.")],
+              "இருமுனைகளிலும் காப்பிடப்பட்ட 10 மீ நீளமுள்ள ஒரு கம்பியின் வெப்பநிலை செல்சியசில் நீளம் «x» சார்பாக «T = x(10 - x)» எனத் தரப்படுகிறது. கம்பியின் மையப்புள்ளியில் வெப்பநிலை மாறுபாட்டு வீதம் பூச்சியம் என்பதை நிரூபிக்க.")],
            [
                b("Differentiate «T(x) = 10x - x^2» with respect to «x» and evaluate at the midpoint «x = 5\\text{ m}».",
                  "«T(x) = 10x - x^2»-ஐ «x» பொறுத்து வகையிட்டு நடுப்புள்ளி «x = 5\\text{ மீ}»-இல் மதிப்பிடுக.",
@@ -84,7 +84,7 @@ def records():
         # Example 7.3
         ex(3,
            [b("A person learnt «100» words for an English test. The number of words the person remembers in «t» days after learning is given by «W(t) = 100 \\times (1 - 0.1t)^2», «0 \\le t \\le 10». What is the rate at which the person forgets the words «2» days after learning?",
-              "ஒருவர் ஆங்கிலத் தேர்வுக்காக «100» சொற்களைக் கற்கிறார். «t» நாட்களுக்குப் பிறகு அவர் நினைவில் வைத்திருக்கும் சொற்களின் எண்ணிக்கை «W(t) = 100(1 - 0.1t)^2», «0 \\le t \\le 10» ஆகும். கற்ற «2» நாட்களுக்குப் பிறகு அவர் சொற்களை மறக்கும் வீதம் என்ன?")],
+              "ஒரு ஆங்கிலத்தேர்விற்கு ஒருவர் «100» சொற்களைக் கற்கிறார். கற்றபின், «t» நாட்களுக்குப் பிறகு அவர் நினைவிலிருக்கும் சொற்களின் எண்ணிக்கை «W(t) = 100 \\times (1 - 0.1t)^2», «0 \\le t \\le 10» ஆகும். கற்றபின், «2» நாட்களுக்குப் பிறகு அவர் சொற்களை மறப்பதன் வீதம் என்ன?")],
            [
                b("Differentiate «W(t)» with respect to «t» using the chain rule and evaluate at «t = 2».",
                  "சங்கிலி விதியால் «W(t)»-ஐ வகையிட்டு «t = 2»-இல் மதிப்பிடுக.",
@@ -100,7 +100,7 @@ def records():
         # Example 7.4
         ex(4,
            [b("The distance travelled by a moving particle in time «t» is given by «s(t) = \\dfrac{t^3}{3} - t^2 + 3». Find the time when the velocity and acceleration are zero.",
-              "நேரம் «t»-இல் நகரும் துகளின் தொலைவு «s(t) = \\dfrac{t^3}{3} - t^2 + 3» எனில் திசைவேகமும் முடுக்கமும் பூச்சியமாகும் நேரத்தைக் காண்க.")],
+              "«s(t) = \\dfrac{t^3}{3} - t^2 + 3» எனுமாறு ஒரு துகள் நகரும் தூரம் அமைகின்றது. எந்தெந்த நேரங்களில் அதன் திசைவேகமும் முடுக்கமும் பூச்சிய மதிப்பை அடையும்?")],
            [
                b("Differentiate «s(t)» once to get velocity «v(t)», and again to get acceleration «a(t)», then set each to zero.",
                  "«s(t)»-ஐ ஒருமுறை வகையிட்டு திசைவேகம் «v(t)»-உம், இருமுறை வகையிட்டு முடுக்கம் «a(t)»-உம் கண்டு பூச்சியத்திற்குச் சமப்படுத்துக.",
@@ -116,7 +116,7 @@ def records():
         # Example 7.5
         ex(5,
            [b("A particle is fired straight up from the ground to reach a height of «s» feet in «t» seconds, where «s(t) = 128t - 16t^2». (i) Compute the maximum height of the particle reached. (ii) What is the velocity when the particle hits the ground?",
-              "தரையிலிருந்து செங்குத்தாக மேல்நோக்கி எறியப்படும் ஒரு துகள் «t» வினாடிகளில் அடையும் உயரம் «s(t) = 128t - 16t^2» அடி ஆகும். (i) துகள் அடையும் பெரும உயரத்தைக் காண்க. (ii) துகள் தரையைத் தொடும்போது அதன் திசைவேகம் என்ன?")],
+              "தரையிலிருந்து மேல்நோக்கி சுடப்படும் ஒரு துகள் «s» அடி உயரத்தை «t» வினாடிகளில் சென்று அடைகிறது. இங்கு «s(t) = 128t - 16t^2». (i) துகள் அடையும் அதிகபட்ச உயரத்தைக் கணக்கிடுக. (ii) தரையைத் தொடும்போது அதன் திசைவேகம் என்ன?")],
            [
                b("For (i), maximum height occurs when velocity «v(t) = s^{\\prime}(t) = 0».",
                  "(i) பெரும உயரத்தில் திசைவேகம் «v(t) = s^{\\prime}(t) = 0».",
@@ -135,7 +135,7 @@ def records():
         # Example 7.6
         ex(6,
            [b("A particle moves along a horizontal line such that its position at any time «t \\ge 0» is given by «s(t) = t^3 - 6t^2 + 9t + 1», where «s» is measured in metres and «t» in seconds. (i) At what time is the particle at rest? (ii) At what time does the particle change its direction? (iii) Find the total distance travelled by the particle in the first «2» seconds.",
-              "ஒரு துகள் கிடைமட்டக் கோட்டில் «t \\ge 0» நேரத்தில் «s(t) = t^3 - 6t^2 + 9t + 1» என்ற விதிப்படி நகர்கிறது. (i) எப்போது துகள் ஓய்வு நிலையில் இருக்கும்? (ii) எப்போது திசையை மாற்றும்? (iii) முதல் «2» வினாடிகளில் துகள் கடந்த மொத்தத் தொலைவைக் காண்க.")],
+              "«t \\ge 0» எனும் எந்நேரத்திலும் ஒரு துகளின் நிலை «s(t) = t^3 - 6t^2 + 9t + 1» எனும்படி கிடைமட்டக் கோட்டில் ஒரு துகள் நகர்கிறது. இங்கு «s» என்பது மீட்டரிலும் «t» வினாடிகளிலும் கணக்கிடப்படுகிறது. (i) துகள் ஓய்வடையும் போது நேரம் என்ன? (ii) துகள் திசை மாறும்போது நேரம் என்ன? (iii) முதல் இரு வினாடிகளில் துகள் பயணிக்கும் மொத்த தூரம் எவ்வளவு?")],
            [
                b("Compute velocity «v(t) = s^{\\prime}(t)» and set «v(t) = 0».",
                  "திசைவேகம் «v(t) = s^{\\prime}(t) = 0» எனத் தீர்க்க.",
@@ -154,7 +154,7 @@ def records():
         # Example 7.7
         ex(7,
            [b("If we blow air into a balloon of spherical shape at a rate of «1000\\text{ cm}^3/\\text{s}», at what rate does the radius of the balloon change when the radius is «7\\text{ cm}»? Also compute the rate at which the surface area changes.",
-              "கோள வடிவப் பலூனில் வினாடிக்கு «1000\\text{ செ.மீ}^3» என்ற வீதத்தில் காற்றை ஊதினால், ஆரம் «7\\text{ செ.மீ}» ஆக இருக்கும்போது ஆரத்தின் மாறுபாட்டு வீதம் என்ன? மேலும் புறப்பரப்பு மாறுபாட்டு வீதத்தைக் காண்க.")],
+              "கோள வடிவில் உள்ள ஒரு ஊதுபையில் காற்றினை வினாடிக்கு 1000 செமீ³ எனும் வீதத்தில் நாம் ஊதினால் ஆரம் 7 செமீ எனும்போது ஊதுபையின் ஆரத்தின் மாறுபாட்டு வீதம் என்ன? மேலும் மேற்பரப்பு மாறுபாட்டு வீதத்தையும் கணக்கிடுக.")],
            [
                b("Differentiate «V = \\dfrac{4}{3}\\pi r^3» with respect to «t» and solve for «\\dfrac{dr}{dt}» at «r = 7».",
                  "«V = \\dfrac{4}{3}\\pi r^3»-ஐ «t» பொறுத்து வகையிட்டு «r = 7»-இல் «\\dfrac{dr}{dt}» காண்க.",
@@ -176,7 +176,7 @@ def records():
         # Example 7.8
         ex(8,
            [b("The price of a product is related to the number of units available (supply) by the equation «Px + 3P - 16x = 234», where «P» is the price of the product per unit in Rupees and «x» is the number of units. Find the rate at which the price is changing with respect to time when «90» units are available and the supply is increasing at a rate of «15» units/week.",
-              "ஒரு பொருளின் விலை «P» (ரூபாயில்) மற்றும் கிடைக்கும் அலகுகளின் எண்ணிக்கை «x» ஆகியவை «Px + 3P - 16x = 234» எனத் தொடர்புபடுத்தப்பட்டுள்ளன. «90» அலகுகள் இருக்கும்போது அளிப்பு வாரத்திற்கு «15» அலகுகள் என்ற வீதத்தில் அதிகரித்தால், விலை மாறும் வீதத்தைக் காண்க.")],
+              "ஒரு பொருளின் விலை அதன் சரக்கு இருப்பைக் கொண்டு «Px + 3P - 16x = 234» எனும் சமன்பாட்டால் குறிக்கப்படுகிறது. இங்கு «P» என்பது பொருளின் விலை (ரூபாயில்) மற்றும் «x» என்பது அலகுகளின் எண்ணிக்கையைக் குறிக்கும். «90» அலகுகள் இருப்பு இருக்கும்போது, வாரத்திற்கு 15 அலகுகள் வீதம் சரக்கு அதிகரிக்கிறது எனில் காலத்தைப் பொறுத்து விலையின் மாறுபாட்டு வீதத்தைக் காண்க.")],
            [
                b("First find «P» when «x = 90».",
                  "முதலில் «x = 90» எனும்போது «P» காண்க.",
@@ -195,7 +195,7 @@ def records():
         # Example 7.9
         ex(9,
            [b("Salt is poured from a conveyer belt at a rate of «30\\text{ m}^3/\\text{min}» forming a conical pile with a circular base whose height and diameter of base are always equal. How fast is the height of the pile increasing when the pile is «10\\text{ m}» high?",
-              "ஒரு கூம்பு வடிவ உப்புக் குவியலின் உயரமும் அடிவிட்டமும் எப்போதும் சமமாக உள்ளவாறு நிமிடத்திற்கு «30\\text{ மீ}^3» என்ற வீதத்தில் உப்பு கொட்டப்படுகிறது. குவியலின் உயரம் «10\\text{ மீ}» ஆக இருக்கும்போது உயரம் எவ்வளவு வேகத்தில் அதிகரிக்கிறது?")],
+              "கொணரிப்பட்டையிலிருந்து நிமிடத்திற்கு 30 கன மீட்டர் வீதத்தில் கொட்டப்படும் உப்பு வட்ட வடிவ அடிமானம் கொண்ட கூம்பு வடிவம் பெறுகிறது. மேலும் கூம்பின் உயரமும் அடிமானத்தின் விட்டமும் சமமாக உள்ளது. 10 மீட்டர் உயரம் எனும்போது கூம்பின் உயரம் எவ்வேகத்தில் அதிகரிக்கும்?")],
            [
                b("Since diameter «2r = h», we have «r = \\dfrac{h}{2}». Express volume «V» purely in terms of «h».",
                  "அடிவிட்டம் «2r = h \\implies r = \\dfrac{h}{2}» என «V»-ஐ «h»-ல் எழுதுக.",
@@ -215,8 +215,8 @@ def records():
 
         # Example 7.10
         ex(10,
-           [b("A road running north to south crosses a road going east to west at the point «P». Car «A» is driving north along the first road, and car «B» is driving east along the second road. At a particular time car «A» is «10\\text{ km}» to the north of «P» and traveling at «80\\text{ km/hr}», while car «B» is «15\\text{ km}» to the east of «P» and traveling at «100\\text{ km/hr}». How fast is the distance between the two cars changing?",
-              "வடக்கு-தெற்காகச் செல்லும் சாலையும் கிழக்கு-மேற்காகச் செல்லும் சாலையும் «P»-இல் வெட்டுகின்றன. கார் «A» வடக்கு நோக்கியும் கார் «B» கிழக்கு நோக்கியும் செல்கின்றன. ஒரு கணத்தில் கார் «A» «P»-க்கு வடக்கே «10\\text{ கி.மீ}» தொலைவில் «80\\text{ கி.மீ/மணி}» வேகத்திலும், கார் «B» «P»-க்குக் கிழக்கே «15\\text{ கி.மீ}» தொலைவில் «100\\text{ கி.மீ/மணி}» வேகத்திலும் சென்றால் இரு கார்களுக்கும் இடையேயான தொலைவு மாறும் வீதம் என்ன?")],
+           [b("(Two variable related rate problem) A road running north to south crosses a road going east to west at the point «P». Car «A» is driving north along the first road, and car «B» is driving east along the second road. At a particular time car «A» is «10\\text{ km}» to the north of «P» and traveling at «80\\text{ km/hr}», while car «B» is «15\\text{ km}» to the east of «P» and traveling at «100\\text{ km/hr}». How fast is the distance between the two cars changing?",
+              "(இருமாறி சார்ந்த வீதக் கணக்கு) வடக்கிலிருந்து தெற்கே செல்லும் பாதையும் கிழக்கிலிருந்து மேற்கே செல்லும் பாதையும் «P» எனும் புள்ளியில் வெட்டுகிறது. வடக்கு நோக்கிச் செல்லும் மகிழுந்து «A» முதல் பாதை வழியாகச் செல்கிறது. கிழக்கு நோக்கிச் செல்லும் மகிழுந்து «B» இரண்டாவது பாதை வழியாகச் செல்கிறது. குறிப்பிட்ட நேரத்தில் மகிழுந்து «A» ஆனது «P»-க்கு வடக்கே 10 கிலோமீட்டர்கள் தொலைவில் மணிக்கு 80 கி.மீ வேகத்தில் செல்கிறது. அதே சமயத்தில் மகிழுந்து «B» ஆனது «P»-க்கு கிழக்கே 15 கிலோமீட்டர் தொலைவில் மணிக்கு 100 கி.மீ வேகத்தில் செல்கிறது. இரு மகிழுந்துகளுக்கிடையே உள்ள தூரம் எவ்வேகத்தில் மாறுகிறது?")],
            [
                b("Relate distances «a(t)», «b(t)», and «c(t)» by Pythagoras' theorem and differentiate with respect to «t».",
                  "பிதாகரஸ் தேற்றம் «c^2 = a^2 + b^2»-ஐ «t» பொறுத்து வகையிடுக.",
@@ -261,7 +261,7 @@ def records():
         # Example 7.12
         ex(12,
            [b("Find the points on the curve «y = x^3 - 3x^2 + x - 2» at which the tangent is parallel to the line «y = x».",
-              "«y = x^3 - 3x^2 + x - 2» என்ற வளைவரையின் மீதுள்ள எந்தப் புள்ளிகளில் தொடுகோடு «y = x» என்ற கோட்டிற்கு இணையாக இருக்கும்?")],
+              "«y = x^3 - 3x^2 + x - 2» என்ற வளைவரைக்கு, எந்தெந்த புள்ளிகளில் வரையப்படும் தொடுகோடு «y = x» என்ற கோட்டிற்கு இணையாக இருக்கும்?")],
            [
                b("Set «\\dfrac{dy}{dx} = 1» (the slope of «y = x») and solve for «x».",
                  "«\\dfrac{dy}{dx} = 1» என வைத்து «x» காண்க.",
@@ -279,7 +279,7 @@ def records():
         # Example 7.13
         ex(13,
            [b("Find the equation of the tangent and normal at any point to the Lissajous curve given by «x = 2\\cos 3t» and «y = 3\\sin 2t», «t \\in \\mathbb{R}».",
-              "«x = 2\\cos 3t» மற்றும் «y = 3\\sin 2t», «t \\in \\mathbb{R}» என்ற லிசாஜஸ் வளைவரையின் மீதுள்ள ஏதேனும் ஒரு புள்ளியில் தொடுகோடு மற்றும் செங்கோட்டின் சமன்பாடுகளைக் காண்க.")],
+              "«x = 2\\cos 3t» மற்றும் «y = 3\\sin 2t», «t \\in \\mathbb{R}» என்ற லிசஜோஸ் வளைவரையின் மீதுள்ள ஏதேனும் ஒரு புள்ளியில் தொடுகோடு மற்றும் செங்கோட்டின் சமன்பாடுகளைக் காண்க.")],
            [
                b("Compute the parametric derivative «\\dfrac{dy}{dx} = \\dfrac{dy/dt}{dx/dt}» (when «\\sin 3t \\neq 0»).",
                  "துணையலகு வகைக்கெழு «\\dfrac{dy}{dx} = \\dfrac{dy/dt}{dx/dt}» காண்க.",
@@ -301,7 +301,7 @@ def records():
         # Example 7.14
         ex(14,
            [b("Find the angle between «y = x^2» and «y = (x - 3)^2».",
-              "«y = x^2» மற்றும் «y = (x - 3)^2» ஆகிய வளைவரைகளுக்கு இடைப்பட்ட கோணத்தைக் காண்க.")],
+              "«y = x^2» மற்றும் «y = (x - 3)^2» என்ற வளைவரைகளுக்கு இடைப்பட்ட கோணத்தைக் காண்க.")],
            [
                b("Find the point of intersection by solving «x^2 = (x - 3)^2».",
                  "«x^2 = (x - 3)^2»-ஐத் தீர்த்து வெட்டும் புள்ளியைக் காண்க.",
@@ -326,7 +326,7 @@ def records():
         # Example 7.15
         ex(15,
            [b("Find the angle between the curves «y = x^2» and «x = y^2» at their points of intersection «(0, 0)» and «(1, 1)».",
-              "«y = x^2» மற்றும் «x = y^2» ஆகிய வளைவரைகளுக்கு இடைப்பட்ட கோணத்தை அவற்றின் வெட்டும் புள்ளிகளான «(0, 0)» மற்றும் «(1, 1)»-இல் காண்க.")],
+              "«y = x^2» மற்றும் «x = y^2» என்ற வளைவரைகளுக்கு இடைப்பட்ட கோணத்தினை «(0, 0)» மற்றும் «(1, 1)» என்ற வெட்டும் புள்ளிகளில் காண்க.")],
            [
                b("At «(0, 0)», «y = x^2» has horizontal tangent («x»-axis) and «x = y^2» has vertical tangent («y»-axis), so they are orthogonal.",
                  "«(0, 0)»-இல் ஒரு வளைவரையின் தொடுகோடு «x»-அச்சும் மற்றொன்றின் தொடுகோடு «y»-அச்சும் என்பதால் கோணம் «\\dfrac{\\pi}{2}».",
@@ -352,7 +352,7 @@ def records():
         # Example 7.16
         ex(16,
            [b("Find the angle of intersection of the curve «y = \\sin x» with the positive «x»-axis.",
-              "«y = \\sin x» என்ற வளைவரை நேர்ம «x»-அச்சை வெட்டும் கோணத்தைக் காண்க.")],
+              "«y = \\sin x» என்ற வளைவரைக்கும் மிகை «x»-அச்சிற்கும் இடைப்பட்ட கோணம் காண்க.")],
            [
                b("The curve «y = \\sin x» meets the positive «x»-axis at «x = n\\pi» («n \\in \\mathbb{N}»). Compute «y^{\\prime}(n\\pi) = \\cos(n\\pi) = (-1)^n».",
                  "«y = \\sin x» நேர்ம «x»-அச்சை «x = n\\pi» («n \\in \\mathbb{N}»)-இல் வெட்டுகிறது; சாய்வு «\\cos(n\\pi) = (-1)^n».",
@@ -367,7 +367,7 @@ def records():
         # Example 7.17
         ex(17,
            [b("If the curves «ax^2 + by^2 = 1» and «cx^2 + dy^2 = 1» intersect each other orthogonally, then show that «\\dfrac{1}{a} - \\dfrac{1}{b} = \\dfrac{1}{c} - \\dfrac{1}{d}».",
-              "«ax^2 + by^2 = 1» மற்றும் «cx^2 + dy^2 = 1» ஆகிய வளைவரைகள் செங்குத்தாக வெட்டிக்கொள்கின்றன எனில் «\\dfrac{1}{a} - \\dfrac{1}{b} = \\dfrac{1}{c} - \\dfrac{1}{d}» எனக் காட்டுக.")],
+              "«ax^2 + by^2 = 1» மற்றும் «cx^2 + dy^2 = 1» என்ற வளைவரைகள் ஒன்றை ஒன்று செங்குத்தாக வெட்டிக் கொண்டால் «\\dfrac{1}{a} - \\dfrac{1}{b} = \\dfrac{1}{c} - \\dfrac{1}{d}» என நிறுவுக.")],
            [
                b("Let «(x_0, y_0)» be a point of intersection. Subtracting the equations gives «(a - c)x_0^2 + (b - d)y_0^2 = 0».",
                  "வெட்டும் புள்ளி «(x_0, y_0)»-இல் இரு சமன்பாடுகளையும் கழிக்க «(a - c)x_0^2 + (b - d)y_0^2 = 0».",
@@ -386,7 +386,7 @@ def records():
         # Example 7.18
         ex(18,
            [b("Prove that the ellipse «x^2 + 4y^2 = 8» and the hyperbola «x^2 - 2y^2 = 4» intersect orthogonally.",
-              "«x^2 + 4y^2 = 8» என்ற நீள்வட்டமும் «x^2 - 2y^2 = 4» என்ற அதிபரவளையமும் செங்குத்தாக வெட்டிக்கொள்ளும் என நிரூபிக்க.")],
+              "«x^2 + 4y^2 = 8» என்ற நீள்வட்டமும் «x^2 - 2y^2 = 4» என்ற அதிபரவளையமும் செங்குத்தாக வெட்டிக் கொள்ளும் என நிறுவுக.")],
            [
                b("Solve the two equations simultaneously to find the intersection points.",
                  "இரு சமன்பாடுகளையும் தீர்த்து வெட்டும் புள்ளிகளைக் காண்க.",
@@ -405,7 +405,7 @@ def records():
         # Example 7.19
         ex(19,
            [b("Compute the value of «c» satisfied by Rolle's theorem for the function «f(x) = x^2(1 - x)^2», «x \\in [0, 1]».",
-              "«f(x) = x^2(1 - x)^2», «x \\in [0, 1]» என்ற சார்பிற்கு ரோலின் தேற்றத்தை நிறைவு செய்யும் «c»-ன் மதிப்பைக் காண்க.")],
+              "«f(x) = x^2(1 - x)^2», «x \\in [0, 1]» என்ற சார்பிற்கு ரோலின் தேற்றத்தை நிறைவு செய்யும் «c»-ன் மதிப்பைக் கணக்கிடுக.")],
            [
                b("«f» is a polynomial, so it is continuous on «[0, 1]» and differentiable on «(0, 1)», with «f(0) = 0 = f(1)».",
                  "«f» பல்லுறுப்புக்கோவை என்பதால் «[0, 1]»-இல் தொடர்ச்சியானது, «(0, 1)»-இல் வகையிடத்தக்கது மற்றும் «f(0)=f(1)=0».",
@@ -423,7 +423,7 @@ def records():
         # Example 7.20
         ex(20,
            [b("Find the value in the interval «\\left(\\dfrac{1}{2}, 2\\right)» satisfied by Rolle's theorem for the function «f(x) = x + \\dfrac{1}{x}», «x \\in \\left[\\dfrac{1}{2}, 2\\right]».",
-              "«f(x) = x + \\dfrac{1}{x}», «x \\in \\left[\\dfrac{1}{2}, 2\\right]» என்ற சார்பிற்கு «\\left(\\dfrac{1}{2}, 2\\right)» இடைவெளியில் ரோலின் தேற்றத்தை நிறைவு செய்யும் மதிப்பைக் காண்க.")],
+              "«f(x) = x + \\dfrac{1}{x}», «x \\in \\left[\\dfrac{1}{2}, 2\\right]» என்ற சார்பிற்கு «\\left(\\dfrac{1}{2}, 2\\right)» என்ற இடைவெளியில் ரோலின் தேற்றத்தை நிறைவுச் செய்யும் மதிப்பை காண்க.")],
            [
                b("Verify «f\\!\\left(\\dfrac{1}{2}\\right) = \\dfrac{5}{2} = f(2)» and continuity/differentiability on «\\left[\\dfrac{1}{2}, 2\\right]» (away from «0»).",
                  "«f(1/2) = 5/2 = f(2)» மற்றும் «0» இடைவெளியில் இல்லாததால் தொடர்ச்சியும் வகையிடத்தக்கத் தன்மையும் சரிபார்க்கப்படுகின்றன.",
@@ -441,7 +441,7 @@ def records():
         # Example 7.21
         ex(21,
            [b("Compute the value of «c» satisfied by Rolle's theorem for the function «f(x) = \\log\\!\\left(\\dfrac{x^2 + 6}{5x}\\right)» in the interval «[2, 3]».",
-              "«[2, 3]» என்ற இடைவெளியில் «f(x) = \\log\\!\\left(\\dfrac{x^2 + 6}{5x}\\right)» என்ற சார்பிற்கு ரோலின் தேற்றத்தை நிறைவு செய்யும் «c»-ன் மதிப்பைக் காண்க.")],
+              "«f(x) = \\log\\!\\left(\\dfrac{x^2 + 6}{5x}\\right)» என்ற சார்பிற்கு «[2, 3]» என்ற இடைவெளியில் ரோலின் தேற்றத்தை நிறைவு செய்யும் «c»-ன் மதிப்பைக் கணக்கிடுக.")],
            [
                b("Check endpoints: «f(2) = \\log\\!\\left(\\dfrac{10}{10}\\right) = 0» and «f(3) = \\log\\!\\left(\\dfrac{15}{15}\\right) = 0».",
                  "«f(2) = \\log 1 = 0 = f(3)».",
@@ -459,7 +459,7 @@ def records():
         # Example 7.22
         ex(22,
            [b("Without actually solving, show that the equation «x^4 + 2x^3 - 2 = 0» has only one real root in the interval «(0, 1)».",
-              "தீர்க்காமலேயே «x^4 + 2x^3 - 2 = 0» என்ற சமன்பாட்டிற்கு «(0, 1)» இடைவெளியில் ஒரே ஒரு மெய் மூலம் மட்டுமே உள்ளது எனக் காட்டுக.")],
+              "«x^4 + 2x^3 - 2 = 0» என்ற சமன்பாட்டைத் தீர்க்காமல் «(0, 1)» என்ற இடைவெளியில் ஒரே ஒரு தீர்வுதான் இருக்கும் எனக்காட்டு.")],
            [
                b("Let «f(x) = x^4 + 2x^3 - 2». Since «f(0) = -2 < 0» and «f(1) = 1 > 0», by the Intermediate Value Theorem there is at least one root in «(0, 1)».",
                  "«f(0) = -2 < 0, f(1) = 1 > 0» என்பதால் இடைமதிப்புத் தேற்றப்படி «(0, 1)»-இல் குறைந்தது ஒரு மூலம் உள்ளது.",
@@ -476,8 +476,8 @@ def records():
 
         # Example 7.23
         ex(23,
-           [b("Use Rolle’s theorem to prove that between any two distinct real zeros of the polynomial «a_n x^n + a_{n-1} x^{n-1} + \\dots + a_1 x + a_0» there is a zero of the polynomial «n a_n x^{n-1} + (n-1)a_{n-1} x^{n-2} + \\dots + a_1».",
-              "«a_n x^n + a_{n-1} x^{n-1} + \\dots + a_1 x + a_0» என்ற பல்லுறுப்புக்கோவையின் ஏதேனும் இரு வெவ்வேறு மெய் பூச்சியமாக்கிகளுக்கு இடையே «n a_n x^{n-1} + (n-1)a_{n-1} x^{n-2} + \\dots + a_1»-ன் ஒரு பூச்சியமாக்கி இருக்கும் என ரோலின் தேற்றத்தைப் பயன்படுத்தி நிரூபிக்க.")],
+           [b("Prove that between any two distinct real zeros of the polynomial «a_n x^n + a_{n-1} x^{n-1} + \\dots + a_1 x + a_0» there is a zero of the polynomial «n a_n x^{n-1} + (n-1)a_{n-1} x^{n-2} + \\dots + a_1» using the Rolle’s theorem.",
+              "ரோலின் தேற்றப்படி «a_n x^n + a_{n-1} x^{n-1} + \\dots + a_1 x + a_0» என்ற பல்லுறுப்புக் கோவையின் இரு வேறு மெய் பூச்சியமாக்கிகளுக்கு இடையில் «n a_n x^{n-1} + (n-1)a_{n-1} x^{n-2} + \\dots + a_1» என்ற பல்லுறுப்புக் கோவையின் ஒரு பூச்சியமாக்கி அமையும் என நிறுவுக.")],
            [
                b("Let «P(x) = a_n x^n + \\dots + a_0» and let «\\alpha < \\beta» be two distinct real zeros so «P(\\alpha) = P(\\beta) = 0».",
                  "«P(x)»-ன் இரு வெவ்வேறு மெய் பூச்சியமாக்கிகள் «\\alpha < \\beta» என்க; «P(\\alpha) = P(\\beta) = 0».",
@@ -495,7 +495,7 @@ def records():
         # Example 7.24
         ex(24,
            [b("Prove that there is a zero of the polynomial «2x^3 - 9x^2 - 11x + 12» in the interval «(2, 7)» given that «2» and «7» are the zeros of the polynomial «x^4 - 6x^3 - 11x^2 + 24x + 28».",
-              "«x^4 - 6x^3 - 11x^2 + 24x + 28» என்ற பல்லுறுப்புக்கோவையின் பூச்சியமாக்கிகள் «2» மற்றும் «7» எனில் «(2, 7)» இடைவெளியில் «2x^3 - 9x^2 - 11x + 12» என்ற பல்லுறுப்புக்கோவைக்கு ஒரு பூச்சியமாக்கி உள்ளது என நிரூபிக்க.")],
+              "«x^4 - 6x^3 - 11x^2 + 24x + 28» என்ற பல்லுறுப்புக் கோவையின் பூச்சியமாக்கிகள் «2» மற்றும் «7» எனில், «2x^3 - 9x^2 - 11x + 12» என்ற பல்லுறுப்புக் கோவையின் ஒரு பூச்சியம் «(2, 7)» என்ற இடைவெளியில் அமையும் என நிறுவுக.")],
            [
                b("Let «P(x) = x^4 - 6x^3 - 11x^2 + 24x + 28». We are given «P(2) = P(7) = 0».",
                  "«P(x) = x^4 - 6x^3 - 11x^2 + 24x + 28» எனக் கொள்க; «P(2) = P(7) = 0».",
@@ -513,7 +513,7 @@ def records():
         # Example 7.25
         ex(25,
            [b("Find the values in the interval «(1, 2)» of the Mean Value Theorem satisfied by the function «f(x) = x - x^2» for «1 \\le x \\le 2».",
-              "«1 \\le x \\le 2» எனும்போது «f(x) = x - x^2» என்ற சார்பிற்கு «(1, 2)» இடைவெளியில் சராசரி மதிப்புத் தேற்றத்தை நிறைவு செய்யும் மதிப்புகளைக் காண்க.")],
+              "«f(x) = x - x^2», «1 \\le x \\le 2» என்ற சார்பிற்கு «(1, 2)» என்ற இடைவெளியில் சராசரி மதிப்புத் தேற்றத்தை நிறைவு செய்யும் மதிப்பினைக் காண்க.")],
            [
                b("Compute the average slope «\\dfrac{f(2) - f(1)}{2 - 1}» and equate it to «f^{\\prime}(c)».",
                  "«f^{\\prime}(c) = \\dfrac{f(2) - f(1)}{2 - 1}» எனச் சமப்படுத்தி «c» காண்க.",
@@ -527,8 +527,8 @@ def records():
 
         # Example 7.26
         ex(26,
-           [b("A truck travels on a toll road with a speed limit of «80\\text{ km/hr}». The truck completes a «164\\text{ km}» journey in «2» hours. At the end of the toll road the trucker is issued with a speeding ticket. Justify this using the Mean Value Theorem.",
-              "«80\\text{ கி.மீ/மணி}» வேக வரம்பு கொண்ட சுங்கச்சாலையில் ஒரு சரக்குந்து «164\\text{ கி.மீ}» பயணத்தை «2» மணி நேரத்தில் முடிக்கிறது. சுங்கச்சாலையின் முடிவில் ஓட்டுநருக்கு அதிவேக அபராதச் சீட்டு வழங்கப்படுகிறது. இதைச் சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்தி நியாயப்படுத்துக.")],
+           [b("A truck travels on a toll road with a speed limit of «80\\text{ km/hr}». The truck completes a «164\\text{ km}» journey in «2» hours. At the end of the toll road the trucker is issued with a speed violation notice. Justify this using the Mean Value Theorem.",
+              "ஒரு சுமை ஊர்தி சுங்கச் சாவடி சாலையில் மணிக்கு 80 கி.மீ வேகத்தில் செல்கிறது. அந்த சுமை ஊர்தி 2 மணி நேரத்தில் 164 கி.மீ பயணத்தை நிறைவு செய்கிறது. சுங்கச் சாவடி சாலை முடிவில் வேகக் கட்டுப்பாட்டை மீறியதற்கான அத்தாட்சிச் சீட்டு ஓட்டுநருக்கு வழங்கப்படுகின்றது. அவர் வேகக் கட்டுப்பாட்டை மீறியதை சராசரி மதிப்புத் தேற்றத்தின் துணை கொண்டு நியாயப்படுத்துக.")],
            [
                b("Let «f(t)» be the distance travelled in «t» hours on «[0, 2]». By the Mean Value Theorem, there exists «c \\in (0, 2)» such that:",
                  "«[0, 2]»-இல் கடந்த தொலைவு «f(t)» எனில் சராசரி மதிப்புத் தேற்றப்படி:",
@@ -544,7 +544,7 @@ def records():
         # Example 7.27
         ex(27,
            [b("Suppose «f(x)» is a differentiable function for all «x» with «f^{\\prime}(x) \\le 29» and «f(2) = 17». What is the maximum value of «f(7)»?",
-              "அனைத்து «x»-க்கும் வகையிடத்தக்க சார்பு «f(x)» ஆனது «f^{\\prime}(x) \\le 29» மற்றும் «f(2) = 17»-ஐ நிறைவு செய்கிறது எனில் «f(7)»-ன் பெரும மதிப்பு என்ன?")],
+              "«f(x)» என்ற வகையிடத்தக்க சார்பு «f^{\\prime}(x) \\le 29» மற்றும் «f(2) = 17» என்றவாறு உள்ளது எனில், «f(7)»-ன் அதிகபட்ச மதிப்பினைக் காண்க.")],
            [
                b("Apply the Mean Value Theorem to «f» on «[2, 7]»:",
                  "«[2, 7]»-இல் சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்துக:",
@@ -559,7 +559,7 @@ def records():
         # Example 7.28
         ex(28,
            [b("Prove that «|\\sin\\alpha - \\sin\\beta| \\le |\\alpha - \\beta|», «\\alpha, \\beta \\in \\mathbb{R}» using the Mean Value Theorem.",
-              "சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்தி «|\\sin\\alpha - \\sin\\beta| \\le |\\alpha - \\beta|», «\\alpha, \\beta \\in \\mathbb{R}» என நிரூபிக்க.")],
+              "சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்தி, «|\\sin\\alpha - \\sin\\beta| \\le |\\alpha - \\beta|», «\\alpha, \\beta \\in \\mathbb{R}» என நிறுவுக.")],
            [
                b("If «\\alpha = \\beta», both sides are «0». Otherwise assume «\\alpha < \\beta» and apply MVT to «f(x) = \\sin x» on «[\\alpha, \\beta]».",
                  "«\\alpha \\neq \\beta» எனில் «f(x) = \\sin x»-க்கு சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்துக.",
@@ -575,7 +575,7 @@ def records():
         # Example 7.29
         ex(29,
            [b("A thermometer was taken from a freezer and placed in boiling water. It took «22» seconds for the thermometer to rise from «-10^\\circ\\text{C}» to «100^\\circ\\text{C}». Show that the rate of change of temperature at some time «t» is «5^\\circ\\text{C/s}».",
-              "குளிர்பதனப் பெட்டியிலிருந்து எடுக்கப்பட்ட ஒரு வெப்பநிலைமானி கொதிக்கும் நீரில் வைக்கப்படுகிறது. வெப்பநிலை «-10^\\circ\\text{C}»-லிருந்து «100^\\circ\\text{C}» ஆக உயர «22» வினாடிகள் ஆகின்றன. ஏதோ ஒரு நேரம் «t»-இல் வெப்பநிலை மாறுபாட்டு வீதம் «5^\\circ\\text{C/வி}» எனக் காட்டுக.")],
+              "ஒரு உறைவிப்பானில் இருந்து ஒரு வெப்ப நிலைமானி எடுக்கப்பட்டு கொதிக்கும் நீரில் வைக்கப்பட்டது. «-10^\\circ\\text{C}»-லிருந்து «100^\\circ\\text{C}»-க்கு உயர்ந்த வெப்பநிலைமானிக்கு 22 வினாடிகள் ஆகிறது. ஏதேனும் ஒரு நேரம் «t»-யில் வெப்பநிலை மாறுபாட்டு வீதம் 5°C/வினாடி ஆக இருக்கும் எனக்காட்டுக.")],
            [
                b("Let «T(t)» be the temperature at time «t \\in [0, 22]». Apply the Mean Value Theorem on «[0, 22]».",
                  "«[0, 22]»-இல் வெப்பநிலை «T(t)»-க்கு சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்துக.",
@@ -591,7 +591,7 @@ def records():
         # Example 7.30
         ex(30,
            [b("Expand «\\log(1 + x)» as a Maclaurin's series up to «4» non-zero terms for «-1 < x \\le 1».",
-              "«-1 < x \\le 1»-க்கு «\\log(1 + x)»-ஐ மெக்லாரின் தொடராக முதல் «4» பூச்சியமற்ற உறுப்புகள் வரை விரிவாக்குக.")],
+              "«\\log(1 + x)»-ன் மெக்லாரனின் விரிவை «-1 < x \\le 1»-ல் நான்கு பூச்சியமற்ற உறுப்புகள் வரை காண்க.")],
            [
                b("Compute «f(0), f^{\\prime}(0), f^{\\prime\\prime}(0), f^{\\prime\\prime\\prime}(0), f^{(4)}(0)» for «f(x) = \\log(1+x)».",
                  "«f(x) = \\log(1+x)»-க்கு «x = 0»-இல் வகைக்கெழுக்களைக் காண்க.",
@@ -607,7 +607,7 @@ def records():
         # Example 7.31
         ex(31,
            [b("Expand «\\tan x» in ascending powers of «x» up to «5^{\\text{th}}» power for «-\\dfrac{\\pi}{2} < x < \\dfrac{\\pi}{2}».",
-              "«-\\dfrac{\\pi}{2} < x < \\dfrac{\\pi}{2}»-க்கு «\\tan x»-ஐ «x»-ன் ஏறுபடி அடுக்குகளில் «5»-ஆம் அடுக்கு வரை விரிவாக்குக.")],
+              "«\\tan x»-ன் விரிவை «-\\dfrac{\\pi}{2} < x < \\dfrac{\\pi}{2}»-ல் «x»-ன் அடுக்குகளாக 5-ஆவது அடுக்குவரை காண்க.")],
            [
                b("Compute odd derivatives at «x = 0» (even derivatives vanish since «\\tan x» is odd).",
                  "«\\tan x» ஒற்றைச் சார்பு என்பதால் ஒற்றை வகைக்கெழுக்களை «x = 0»-இல் காண்க.",
@@ -626,7 +626,7 @@ def records():
         # Example 7.32
         ex(32,
            [b("Write the Taylor's series expansion of «\\dfrac{1}{x}» about «x = 2» by finding the first three non-zero terms.",
-              "«x = 2»-ஐப் பொறுத்து «\\dfrac{1}{x}»-ன் டெய்லர் தொடர் விரிவின் முதல் மூன்று பூச்சியமற்ற உறுப்புகளைக் காண்க.")],
+              "«\\dfrac{1}{x}»-ன் டெய்லர் தொடரின் விரிவை «x = 2»-ல் முதல் மூன்று பூச்சியமற்ற உறுப்புகள் வரை காண்க.")],
            [
                b("Evaluate «f(x) = x^{-1}» and its derivatives at «x = 2».",
                  "«f(x) = x^{-1}» மற்றும் அதன் வகைக்கெழுக்களை «x = 2»-இல் மதிப்பிடுக.",
@@ -645,7 +645,7 @@ def records():
         # Example 7.33
         ex(33,
            [b("Evaluate: «\\lim_{x\\to 1}\\left(\\dfrac{x^2 - 3x + 2}{x^2 - 4x + 3}\\right)».",
-              "மதிப்பிடுக: «\\lim_{x\\to 1}\\left(\\dfrac{x^2 - 3x + 2}{x^2 - 4x + 3}\\right)».")],
+              "கணக்கிடுக: «\\lim_{x\\to 1}\\left(\\dfrac{x^2 - 3x + 2}{x^2 - 4x + 3}\\right)».")],
            [
                b("Direct substitution gives «\\dfrac{0}{0}». Apply L'Hôpital's rule (or factor «x - 1»).",
                  "«\\dfrac{0}{0}» தேறப்பெறா வடிவம் என்பதால் லோபிதாலின் விதியைப் பயன்படுத்துக.",
@@ -660,7 +660,7 @@ def records():
         # Example 7.34
         ex(34,
            [b("Compute the limit «\\lim_{x\\to a}\\left(\\dfrac{x^n - a^n}{x - a}\\right)».",
-              "எல்லை மதிப்பைக் காண்க: «\\lim_{x\\to a}\\left(\\dfrac{x^n - a^n}{x - a}\\right)».")],
+              "கணக்கிடுக: «\\lim_{x\\to a}\\left(\\dfrac{x^n - a^n}{x - a}\\right)».")],
            [
                b("This is «\\dfrac{0}{0}» form as «x \\to a». Apply L'Hôpital's rule.",
                  "«\\dfrac{0}{0}» வடிவம் என்பதால் லோபிதாலின் விதியைப் பயன்படுத்துக.",
@@ -675,7 +675,7 @@ def records():
         # Example 7.35
         ex(35,
            [b("Evaluate the limit «\\lim_{x\\to 0}\\left(\\dfrac{\\sin mx}{x}\\right)».",
-              "எல்லை மதிப்பைக் காண்க: «\\lim_{x\\to 0}\\left(\\dfrac{\\sin mx}{x}\\right)».")],
+              "மதிப்பு காண்க: «\\lim_{x\\to 0}\\left(\\dfrac{\\sin mx}{x}\\right)».")],
            [
                b("Since direct substitution gives «\\dfrac{0}{0}», apply L'Hôpital's rule.",
                  "«\\dfrac{0}{0}» வடிவம் என்பதால் லோபிதாலின் விதியைப் பயன்படுத்துக.",
@@ -690,7 +690,7 @@ def records():
         # Example 7.36
         ex(36,
            [b("Evaluate the limit «\\lim_{x\\to 0}\\left(\\dfrac{\\sin x}{x^2}\\right)».",
-              "எல்லை மதிப்பைக் காண்க: «\\lim_{x\\to 0}\\left(\\dfrac{\\sin x}{x^2}\\right)».")],
+              "மதிப்பு காண்க: «\\lim_{x\\to 0}\\left(\\dfrac{\\sin x}{x^2}\\right)».")],
            [
                b("Apply L'Hôpital's rule once on the «\\dfrac{0}{0}» form and check one-sided limits.",
                  "«\\dfrac{0}{0}» வடிவத்திற்கு லோபிதாலின் விதியைப் பயன்படுத்தி இருபக்க எல்லைகளையும் சோதிக்க.",
@@ -704,8 +704,8 @@ def records():
 
         # Example 7.37
         ex(37,
-           [b("If «\\lim_{\\theta\\to 0}\\left(\\dfrac{1 - \\cos m\\theta}{1 - \\cos n\\theta}\\right) = 1», then prove that «m = \\pm n» («n \\neq 0»).",
-              "«\\lim_{\\theta\\to 0}\\left(\\dfrac{1 - \\cos m\\theta}{1 - \\cos n\\theta}\\right) = 1» எனில் «m = \\pm n» («n \\neq 0») என நிரூபிக்க.")],
+           [b("If «\\lim_{\\theta\\to 0}\\left(\\dfrac{1 - \\cos m\\theta}{1 - \\cos n\\theta}\\right) = 1», then prove that «m = \\pm n».",
+              "«\\lim_{\\theta\\to 0}\\left(\\dfrac{1 - \\cos m\\theta}{1 - \\cos n\\theta}\\right) = 1» எனில், «m = \\pm n» என நிறுவுக.")],
            [
                b("Apply L'Hôpital's rule twice to the «\\dfrac{0}{0}» form.",
                  "«\\dfrac{0}{0}» வடிவத்திற்கு இருமுறை லோபிதாலின் விதியைப் பயன்படுத்துக.",
@@ -798,7 +798,7 @@ def records():
         # Example 7.43
         ex(43,
            [b("Using L'Hôpital's Rule, prove that «\\lim_{x\\to 0^+}(1 + x)^{1/x} = e».",
-              "லோபிதாலின் விதியைப் பயன்படுத்தி «\\lim_{x\\to 0^+}(1 + x)^{1/x} = e» என நிரூபிக்க.")],
+              "லோபிதாலின் விதியை பயன்படுத்தி, «\\lim_{x\\to 0^+}(1 + x)^{1/x} = e» என நிறுவுக.")],
            [
                b("Let «y = (1 + x)^{1/x}» (which has «1^\\infty» form) and take natural logarithms.",
                  "«y = (1 + x)^{1/x}» எனக் கொண்டு மடக்கை எடுக்க.",
@@ -847,7 +847,7 @@ def records():
         # Example 7.46
         ex(46,
            [b("Prove that the function «f(x) = x^2 + 2» is strictly increasing in the interval «(2, 7)» and strictly decreasing in the interval «(-2, 0)».",
-              "«f(x) = x^2 + 2» என்ற சார்பு «(2, 7)» இடைவெளியில் திட்டமாக ஏறும் சார்பு என்றும் «(-2, 0)» இடைவெளியில் திட்டமாக இறங்கும் சார்பு என்றும் நிரூபிக்க.")],
+              "«f(x) = x^2 + 2» என்ற சார்பு «(2, 7)» என்ற இடைவெளியில் திட்டமாக ஏறும் எனவும், «(-2, 0)» என்ற இடைவெளியில் திட்டமாக இறங்கும் எனவும் கொள்க.")],
            [
                b("Compute «f^{\\prime}(x) = 2x» and check its sign on each interval.",
                  "«f^{\\prime}(x) = 2x»-ன் குறியை ஒவ்வொரு இடைவெளியிலும் சோதிக்க.",
@@ -863,7 +863,7 @@ def records():
         # Example 7.47
         ex(47,
            [b("Prove that the function «f(x) = x^2 - 2x - 3» is strictly increasing in «(2, \\infty)».",
-              "«f(x) = x^2 - 2x - 3» என்ற சார்பு «(2, \\infty)»-இல் திட்டமாக ஏறும் சார்பு என நிரூபிக்க.")],
+              "«f(x) = x^2 - 2x - 3» என்ற சார்பு «(2, \\infty)» என்ற இடைவெளியில் திட்டமாக ஏறும் என நிறுவுக.")],
            [
                b("Differentiate «f(x)» and check the sign of «f^{\\prime}(x)» for «x > 2».",
                  "«f(x)»-ஐ வகையிட்டு «x > 2»-க்கு «f^{\\prime}(x)» குறியைச் சோதிக்க.",
@@ -879,7 +879,7 @@ def records():
         # Example 7.48
         ex(48,
            [b("Find the absolute maximum and absolute minimum values of the function «f(x) = 2x^3 + 3x^2 - 12x» on «[-3, 2]».",
-              "«[-3, 2]» என்ற இடைவெளியில் «f(x) = 2x^3 + 3x^2 - 12x» என்ற சார்பின் மீப்பெரு பெரும மற்றும் மீச்சிறு சிறும மதிப்புகளைக் காண்க.")],
+              "«f(x) = 2x^3 + 3x^2 - 12x» என்ற சார்பிற்கு «[-3, 2]» என்ற இடைவெளியில் மீப்பெரு பெரும மற்றும் மீச்சிறு சிறும மதிப்புகளைக் காண்க.")],
            [
                b("Find critical numbers in «(-3, 2)» by setting «f^{\\prime}(x) = 0».",
                  "«f^{\\prime}(x) = 0» என வைத்து நிலை எண்களைக் காண்க.",
@@ -898,7 +898,7 @@ def records():
         # Example 7.49
         ex(49,
            [b("Find the absolute extrema of the function «f(x) = 3\\cos x» on the closed interval «[0, 2\\pi]».",
-              "«[0, 2\\pi]» என்ற மூடிய இடைவெளியில் «f(x) = 3\\cos x» என்ற சார்பின் மீப்பெரு மற்றும் மீச்சிறு அறுதி மதிப்புகளைக் காண்க.")],
+              "«f(x) = 3\\cos x» என்ற சார்பிற்கு «[0, 2\\pi]» என்ற இடைவெளியில் மீப்பெரு பெரும மற்றும் மீச்சிறு சிறும மதிப்புகளைக் காண்க.")],
            [
                b("Find critical points in «(0, 2\\pi)» from «f^{\\prime}(x) = -3\\sin x = 0».",
                  "«f^{\\prime}(x) = -3\\sin x = 0» மூலம் நிலைப் புள்ளியைக் காண்க.",
@@ -917,7 +917,7 @@ def records():
         # Example 7.50
         ex(50,
            [b("Find the intervals of monotonicity and hence find the local extrema for the function «f(x) = x^2 - 4x + 4».",
-              "«f(x) = x^2 - 4x + 4» என்ற சார்பின் ஓரியல்பு இடைவெளிகளையும் அதன் மூலம் இடஞ்சார்ந்த அறுதி மதிப்புகளையும் காண்க.")],
+              "«f(x) = x^2 - 4x + 4» என்ற சார்பிற்கு ஓரியல்பு இடைவெளிகளைக் கணக்கிட்டு அதிலிருந்து இடம் சார்ந்த அறுதி மதிப்புகளைக் காண்க.")],
            [
                b("Find the critical point from «f^{\\prime}(x) = 2x - 4 = 0 \\implies x = 2».",
                  "«f^{\\prime}(x) = 2x - 4 = 0 \\implies x = 2».",
@@ -935,7 +935,7 @@ def records():
         # Example 7.51
         ex(51,
            [b("Find the intervals of monotonicity and hence find the local extrema for the function «f(x) = x^{2/3}».",
-              "«f(x) = x^{2/3}» என்ற சார்பின் ஓரியல்பு இடைவெளிகளையும் அதன் மூலம் இடஞ்சார்ந்த அறுதி மதிப்புகளையும் காண்க.")],
+              "«f(x) = x^{2/3}» என்ற சார்பிற்கு ஓரியல்பு இடைவெளிகளைக் கணக்கிட்டு அதிலிருந்து இடம் சார்ந்த அறுதி மதிப்புகளைக் காண்க.")],
            [
                b("Differentiate «f(x) = x^{2/3}»: «f^{\\prime}(x) = \\dfrac{2}{3}x^{-1/3} = \\dfrac{2}{3x^{1/3}}», which is undefined at «x = 0» (critical number).",
                  "«f^{\\prime}(x) = \\dfrac{2}{3x^{1/3}}»; «x = 0»-இல் வரையறுக்கப்படாததால் «x = 0» ஒரு நிலை எண்.",
@@ -956,7 +956,7 @@ def records():
         # Example 7.52
         ex(52,
            [b("Prove that the function «f(x) = x - \\sin x» is increasing on the real line. Also discuss for the existence of local extrema.",
-              "«f(x) = x - \\sin x» என்ற சார்பு மெய்யெண் கோட்டில் ஏறும் சார்பு என நிரூபிக்க. மேலும் இடஞ்சார்ந்த அறுதி மதிப்புகளின் இருப்பை ஆராய்க.")],
+              "«f(x) = x - \\sin x» என்ற சார்பு மெய் எண் கோட்டில் ஏறும் என நிறுவுக. மேலும் அதன் இடஞ்சார்ந்த அறுதி மதிப்புகளை ஆராய்க.")],
            [
                b("Compute «f^{\\prime}(x) = 1 - \\cos x».",
                  "«f^{\\prime}(x) = 1 - \\cos x» காண்க.",
@@ -974,7 +974,7 @@ def records():
         # Example 7.53
         ex(53,
            [b("Discuss the monotonicity and local extrema of the function «f(x) = \\log(1 + x) - \\dfrac{x}{1 + x}», «x > -1».",
-              "«f(x) = \\log(1 + x) - \\dfrac{x}{1 + x}», «x > -1» என்ற சார்பின் ஓரியல்புத் தன்மையையும் இடஞ்சார்ந்த அறுதி மதிப்புகளையும் ஆராய்க.")],
+              "«f(x) = \\log(1 + x) - \\dfrac{x}{1 + x}», «x > -1» என்ற சார்பின் ஓரியல்புத் தன்மை மற்றும் இடஞ்சார்ந்த அறுதி மதிப்புகளை காண்க.")],
            [
                b("Differentiate for «x > -1»:",
                  "«x > -1»-க்கு வகையிடுக:",
@@ -993,7 +993,7 @@ def records():
         # Example 7.54
         ex(54,
            [b("Find the intervals of monotonicity and local extrema of the function «f(x) = x\\log x + 3x».",
-              "«f(x) = x\\log x + 3x» என்ற சார்பின் ஓரியல்பு இடைவெளிகள் மற்றும் இடஞ்சார்ந்த அறுதி மதிப்புகளைக் காண்க.")],
+              "«f(x) = x\\log x + 3x» என்ற சார்பிற்கு ஓரியல்பு இடைவெளிகள் மற்றும் அதிலிருந்து இடஞ்சார்ந்த அறுதி மதிப்புகளைக் காண்க.")],
            [
                b("Note the domain is «(0, \\infty)». Differentiate and find the critical number.",
                  "சார்பகம் «(0, \\infty)». வகையிட்டு நிலை எண்ணைக் காண்க.",
@@ -1015,7 +1015,7 @@ def records():
         # Example 7.55
         ex(55,
            [b("Find the intervals of monotonicity and local extrema of the function «f(x) = \\dfrac{1}{1 + x^2}».",
-              "«f(x) = \\dfrac{1}{1 + x^2}» என்ற சார்பின் ஓரியல்பு இடைவெளிகள் மற்றும் இடஞ்சார்ந்த அறுதி மதிப்புகளைக் காண்க.")],
+              "«f(x) = \\dfrac{1}{1 + x^2}» என்ற சார்பிற்கு ஓரியல்பு இடைவெளிகளைக் கணக்கிட்டு இதிலிருந்து இடஞ்சார்ந்த அறுதி மதிப்புகளைக் காண்க.")],
            [
                b("Differentiate: «f^{\\prime}(x) = \\dfrac{-2x}{(1 + x^2)^2} = 0 \\implies x = 0».",
                  "«f^{\\prime}(x) = \\dfrac{-2x}{(1 + x^2)^2} = 0 \\implies x = 0».",
@@ -1031,7 +1031,7 @@ def records():
         # Example 7.56
         ex(56,
            [b("Find the intervals of monotonicity and local extrema of the function «f(x) = \\dfrac{x}{1 + x^2}».",
-              "«f(x) = \\dfrac{x}{1 + x^2}» என்ற சார்பின் ஓரியல்பு இடைவெளிகள் மற்றும் இடஞ்சார்ந்த அறுதி மதிப்புகளைக் காண்க.")],
+              "«f(x) = \\dfrac{x}{1 + x^2}» என்ற சார்பிற்கு ஓரியல்பு இடைவெளிகளைக் கணக்கிட்டு இதிலிருந்து இடஞ்சார்ந்த அறுதி மதிப்புகளைக் காண்க.")],
            [
                b("Differentiate by the quotient rule and set «f^{\\prime}(x) = 0».",
                  "வகுத்தல் விதியால் வகையிட்டு «f^{\\prime}(x) = 0» காண்க.",
@@ -1053,7 +1053,7 @@ def records():
         # Example 7.57
         ex(57,
            [b("Determine the intervals of concavity of the curve «f(x) = (x - 1)^3(x - 5)», «x \\in \\mathbb{R}», and points of inflection if any.",
-              "«f(x) = (x - 1)^3(x - 5)», «x \\in \\mathbb{R}» என்ற வளைவரையின் குழிவு இடைவெளிகளையும் வளைவு மாற்றப் புள்ளிகளையும் (உள்ளதெனில்) காண்க.")],
+              "«f(x) = (x - 1)^3(x - 5)», «x \\in \\mathbb{R}» என்ற வளைவரையின் குழிவு இடைவெளிகளைக் காண்க மேலும் ஏதேனும் வளைவு மாற்றுப்புள்ளிகள் இருப்பின் அவற்றைக் காண்க.")],
            [
                b("Compute «f^{\\prime}(x)» and «f^{\\prime\\prime}(x)» and factor «f^{\\prime\\prime}(x)».",
                  "«f^{\\prime}(x)» மற்றும் «f^{\\prime\\prime}(x)» கண்டு காரணிப்படுத்துக.",
@@ -1093,18 +1093,21 @@ def records():
 
         # Example 7.59
         ex(59,
-           [b("Find the local extremum of the function «f(x) = x^4 + 32».",
-              "«f(x) = x^4 + 32» என்ற சார்பின் இடஞ்சார்ந்த அறுதி மதிப்பைக் காண்க.")],
+           [b("Find the local extremum of the function «f(x)=x^4+32x».",
+              "«f(x)=x^4+32x» என்ற சார்பின் இடஞ்சார்ந்த அறுதி மதிப்புகளைக் காண்க.")],
            [
-               b("Solve «f^{\\prime}(x) = 4x^3 = 0 \\implies x = 0». Since «f^{\\prime\\prime}(0) = 12(0)^2 = 0», the second derivative test is inconclusive; use the first derivative sign test.",
-                 "«f^{\\prime}(x) = 4x^3 = 0 \\implies x = 0». «f^{\\prime\\prime}(0) = 0» என்பதால் முதல் வகைக்கெழு சோதனையைப் பயன்படுத்துக.",
-                 r"x < 0 \implies f^{\prime}(x) < 0;\qquad x > 0 \implies f^{\prime}(x) > 0")
+               b("At a stationary point the first derivative is zero. Solve for the real value of «x».",
+                 "நிலைத்த புள்ளியில் முதல் வகைக்கெழு பூச்சியம். அதிலிருந்து «x»-ன் மெய்மதிப்பைக் காண்க.",
+                 r"f'(x)=4x^3+32=0\implies x^3=-8\implies x=-2"),
+               b("Use the second derivative to classify the point, then evaluate the original function there.",
+                 "இரண்டாம் வகைக்கெழு மூலம் புள்ளியின் தன்மையைத் தீர்மானித்து, அங்கு மூலச் சார்பின் மதிப்பைக் காண்க.",
+                 r"f''(x)=12x^2,\quad f''(-2)=48>0,\qquad f(-2)=16-64=-48")
            ],
            [
-               b("Since «f^{\\prime}» changes from «-» to «+» at «x = 0», «f(0) = 32» is a local (and global) minimum.",
-                 "«x = 0»-இல் «f^{\\prime}» குறி «-»-லிருந்து «+» ஆக மாறுவதால் இடஞ்சார்ந்த சிறுமம் «f(0) = 32».")
+               b("The derivative is negative before «x=-2» and positive afterwards. This is the only extremum.",
+                 "«x=-2»-க்கு முன் முதல் வகைக்கெழு குறை மதிப்பையும் அதன் பின் மிகை மதிப்பையும் பெறுகிறது. எனவே இதுவே ஒரே அறுதி மதிப்பு.")
            ],
-           b("Local minimum «32» at «x = 0».", "«x = 0»-இல் இடஞ்சார்ந்த சிறுமம் «32».")),
+           b("Local minimum «-48» at «x=-2».", "இடஞ்சார்ந்த சிறுமம் «x=-2»-இல் «-48».")),
 
         # Example 7.60
         ex(60,
@@ -1131,7 +1134,7 @@ def records():
         # Example 7.61
         ex(61,
            [b("Find the local maximum and minimum of the function «x^2 y^2» on the line «x + y = 10».",
-              "«x + y = 10» என்ற கோட்டின் மீது «x^2 y^2» என்ற சார்பின் இடஞ்சார்ந்த பெருமம் மற்றும் சிறுமத்தைக் காண்க.")],
+              "«x^2 y^2»-ன் இடஞ்சார்ந்த பெரும மற்றும் சிறும மதிப்புகளை «x + y = 10» என்ற கோட்டின் மீது காண்க.")],
            [
                b("Substitute «y = 10 - x» to write «f(x) = x^2(10 - x)^2 = x^4 - 20x^3 + 100x^2».",
                  "«y = 10 - x» எனப் பிரதியிட்டு «f(x) = x^2(10 - x)^2» என்க.",
@@ -1149,8 +1152,8 @@ def records():
 
         # Example 7.62
         ex(62,
-           [b("We have a «12» unit square piece of thin material and want to make an open box by cutting small squares from the corners of our material and folding the sides up. Which cut produces the box of maximum volume?",
-              "«12» அலகுகள் பக்க அளவு கொண்ட ஒரு சதுரத் தாளின் நான்கு மூலைகளிலிருந்தும் சிறிய சதுரங்களை வெட்டி, பக்கங்களை மடித்து ஒரு திறந்த பெட்டி செய்யப்படுகிறது. எந்த வெட்டு அளவு பெரும கன அளவு கொண்ட பெட்டியைத் தரும்?")],
+           [b("We have a «12» unit square piece of thin material and want to make an open box by cutting small squares from the corners of our material and folding the sides up. The question is, which cut produces the box of maximum volume?",
+              "நம்மிடம் 12 அலகு பக்க அளவுடைய மெல்லிய சதுர தகடு உள்ளது மற்றும் வெளிப்புறத்தின் மூலைகளிலிருந்து சிறிய சதுரங்களை வெட்டி பக்கங்களை மடிப்பதன் மூலம் திறந்த பெட்டியை உருவாக்க விரும்புகிறோம். கேள்வி என்னவென்றால், எந்த வெட்டு அதிகபட்ச கன அளவை உருவாக்கும்?")],
            [
                b("If each corner square has side «x \\in (0, 6)», the box has base «(12 - 2x) \\times (12 - 2x)» and height «x».",
                  "வெட்டப்படும் சதுரத்தின் பக்கம் «x \\in (0, 6)» எனில் கன அளவு «V(x) = x(12 - 2x)^2».",
@@ -1175,7 +1178,7 @@ def records():
         # Example 7.63
         ex(63,
            [b("Find the points on the unit circle «x^2 + y^2 = 1» nearest and farthest from «(1, 1)».",
-              "«x^2 + y^2 = 1» என்ற அலகு வட்டத்தின் மீது «(1, 1)»-க்கு மிக அருகிலுள்ள மற்றும் மிகத் தொலைவிலுள்ள புள்ளிகளைக் காண்க.")],
+              "«(1, 1)» என்ற புள்ளியில் இருந்து, ஓரலகு வட்டம் «x^2 + y^2 = 1»-ன் மீதுள்ள எப்புள்ளி மிக அருகாமையிலும், எப்புள்ளி மிக அதிகத் தொலைவிலும் இருக்கும்?")],
            [
                b("Minimize/maximize squared distance «D = (x - 1)^2 + (y - 1)^2» subject to «x^2 + y^2 = 1» (so «\\dfrac{dy}{dx} = -\\dfrac{x}{y}» for «y \\neq 0»).",
                  "«x^2 + y^2 = 1» நிபந்தனைக்குட்பட்டு «D = (x-1)^2 + (y-1)^2»-ஐ உகந்ததாக்குக.",
@@ -1201,7 +1204,7 @@ def records():
         # Example 7.64
         ex(64,
            [b("A steel plant is capable of producing «x» tonnes per day of a low-grade steel and «y» tonnes per day of a high-grade steel, where «y = \\dfrac{40 - 5x}{10 - x}». If the fixed market price of low-grade steel is half that of high-grade steel, then what should be optimal productions in low-grade steel and high-grade steel in order to have maximum receipts?",
-              "ஒரு எஃகு ஆலை நாளொன்றுக்கு «x» டன் தாழ் தர எஃகையும் «y = \\dfrac{40 - 5x}{10 - x}» டன் உயர் தர எஃகையும் உற்பத்தி செய்கிறது. தாழ் தர எஃகின் சந்தை விலை உயர் தர எஃகின் விலையில் பாதி எனில், அதிகபட்ச வருவாய் பெற உற்பத்தி செய்ய வேண்டிய அளவுகள் யாவை?")],
+              "ஒரு எஃகு ஆலை ஒரு நாளைக்கு குறைந்த தர எஃகு «x» டன்னும் மற்றும் உயர்தர எஃகு «y» டன்னும் உற்பத்தி செய்யும் திறன் கொண்டது. இங்கு «y = \\dfrac{40 - 5x}{10 - x}». குறைந்த தர எஃகின் சந்தை விலை உயர்தர எஃகின் சந்தை விலையில் பாதி என்றால், அதிக பண வரவைப் பெறுவதற்கு குறைந்த தர எஃகு மற்றும் உயர்தர எஃகு ஆகியவற்றின் உகந்த உற்பத்திகள் என்னவாக இருக்க வேண்டும்?")],
            [
                b(r"Let the two prices be «p» and «2p», with «p>0». Nonnegative production requires «0\le x\le8» or «x>10». Start with the bounded interval.",
                  r"ஒரு டன்னுக்கான விலைகள் «p,2p» என்க; «p>0». உற்பத்தி அளவுகள் குறையற்றவை எனில் «0\le x\le8» அல்லது «x>10». முதலில் வரம்புள்ள இடைவெளியைக் கருதுக.",
@@ -1224,7 +1227,7 @@ def records():
         # Example 7.65
         ex(65,
            [b("Prove that among all the rectangles of the given area, square has the least perimeter.",
-              "கொடுக்கப்பட்ட பரப்பளவு கொண்ட அனைத்துச் செவ்வகங்களிலும் சதுரமே மிகக் குறைந்த சுற்றளவைக் கொண்டிருக்கும் என நிரூபிக்க.")],
+              "கொடுக்கப்பட்ட பரப்புடைய செவ்வகங்களுள் சதுரம் மட்டுமே குறைந்த சுற்றளவைக் கொண்டு இருக்கும் என நிறுவுக.")],
            [
                b("Let sides be «x, y > 0» with fixed area «xy = k > 0». Minimize perimeter «P(x) = 2\\left(x + \\dfrac{k}{x}\\right)» on «(0, \\infty)».",
                  "பரப்பு «xy = k > 0» எனில் சுற்றளவு «P(x) = 2\\left(x + \\dfrac{k}{x}\\right)»-ஐச் சிறுமமாக்குக.",
@@ -1242,7 +1245,7 @@ def records():
         # Example 7.66
         ex(66,
            [b("Find the asymptotes of the function «f(x) = \\dfrac{1}{x}».",
-              "«f(x) = \\dfrac{1}{x}» என்ற சார்பின் தொலைத்தொடுகோடுகளைக் காண்க.")],
+              "«f(x) = \\dfrac{1}{x}» என்ற சார்பின் தொலைத் தொடுகோடுகளைக் காண்க.")],
            [
                b("Check limits as «x \\to 0^\\pm» for vertical asymptotes and as «x \\to \\pm\\infty» for horizontal asymptotes.",
                  "«x \\to 0^\\pm» மற்றும் «x \\to \\pm\\infty» எல்லைகளைக் காண்க.",
@@ -1261,7 +1264,7 @@ def records():
         # Example 7.67
         ex(67,
            [b("Find the slant (oblique) asymptote for the function «f(x) = \\dfrac{x^2 - 6x + 7}{x + 5}».",
-              "«f(x) = \\dfrac{x^2 - 6x + 7}{x + 5}» என்ற சார்பின் சாய்வுத் தொலைத்தொடுகோட்டைக் காண்க.")],
+              "«f(x) = \\dfrac{x^2 - 6x + 7}{x + 5}» என்ற சார்பிற்கு சாய்ந்த தொலைத் தொடுகோட்டினைக் காண்க.")],
            [
                b("Divide «x^2 - 6x + 7» by «x + 5» using polynomial long division.",
                  "«x^2 - 6x + 7»-ஐ «x + 5»-ஆல் வகுக்க.",
@@ -1281,7 +1284,7 @@ def records():
         # Example 7.68
         ex(68,
            [b("Find the asymptotes of the curve «f(x) = \\dfrac{2x^2 - 8}{x^2 - 16}».",
-              "«f(x) = \\dfrac{2x^2 - 8}{x^2 - 16}» என்ற வளைவரையின் தொலைத்தொடுகோடுகளைக் காண்க.")],
+              "«f(x) = \\dfrac{2x^2 - 8}{x^2 - 16}» என்ற வளைவரையின் தொலைத் தொடுகோடுகளைக் காண்க.")],
            [
                b("Set denominator «x^2 - 16 = 0» (numerator «2x^2 - 8 \\neq 0» at «x = \\pm 4») for vertical asymptotes.",
                  "பகுதி «x^2 - 16 = 0» மூலம் செங்குத்துத் தொலைத்தொடுகோடுகளைக் காண்க.",
@@ -1378,7 +1381,7 @@ def records():
         # Example 7.72
         ex(72,
            [b("Sketch the graph of the function «y = \\dfrac{3x}{x^2 - 1}».",
-              "«y = \\dfrac{3x}{x^2 - 1}» என்ற சார்பின் வரைபடத்தை வரைக.")],
+              "«y = \\dfrac{3x}{x^2 - 1}» என்ற வளைவரையை எழுதுக.")],
            [
                b("Domain is «\\mathbb{R} \\setminus \\{-1, 1\\}»; odd function (symmetric about origin) with intercept «(0, 0)».",
                  "சார்பகம் «\\mathbb{R} \\setminus \\{-1, 1\\}»; ஆதிப்புள்ளியைப் பொறுத்துச் சமச்சீர்; வெட்டுப்புள்ளி «(0, 0)».",

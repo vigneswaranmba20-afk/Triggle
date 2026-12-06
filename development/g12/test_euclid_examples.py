@@ -11,6 +11,9 @@ def verify(bundle):
     here = Path(__file__).resolve().parents[2]
     source = json.loads((here / 'site/data/textbook-fidelity/g12-euclid-examples.json').read_text())
     items = {row['id']: row for row in json.loads((bundle / 'questions.json').read_text())}
+    expected = {item['id'] for item in items.values() if item.get('kind') == 'textbook-example'}
+    ids = [record['id'] for record in source['records']]
+    assert len(ids) == len(set(ids)) and set(ids) == expected, 'Incomplete or duplicate source transcriptions'
     for record in source['records']:
         item = items[record['id']]
         assert item['pages'] == record['printedPage'], item['id']
@@ -23,6 +26,12 @@ def verify(bundle):
     x, t = sp.symbols('x t', real=True)
     assert sp.calculus.util.function_range((2 + sp.sin(x)) / 3, x, sp.S.Reals) == sp.Interval(sp.Rational(1, 3), 1)
     assert r'\mathbb{R}' in example('4.7')['answer']['en']
+    f = x**4 + 32*x
+    assert sp.solveset(f.diff(x), x, sp.S.Reals) == {-2}
+    assert f.diff(x, 2).subs(x, -2) == 48 and f.subs(x, -2) == -48
+    for lang in ('en', 'ta'):
+        assert '32x' in example('7.59')['prompt'][0][lang]
+        assert '-48' in example('7.59')['answer'][lang]
     # The arithmetic progression -2, 2 crosses the principal arctangent branch.
     delta = sp.atan(2) - sp.atan(-2)
     assert delta > sp.pi/2 and sp.expand_trig(sp.tan(delta)) == -sp.Rational(4, 3)

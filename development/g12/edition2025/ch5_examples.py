@@ -45,7 +45,7 @@ def records():
         # Example 5.1
         ex(1,
            [b("Find the general equation of a circle with centre «(-3, -4)» and radius «3» units.",
-              "மையம் «(-3, -4)» மற்றும் ஆரம் «3» அலகுகள் கொண்ட வட்டத்தின் பொதுச் சமன்பாட்டைக் காண்க.")],
+              "மையம் «(-3, -4)» மற்றும் ஆரம் «3» அலகுகள் கொண்ட வட்டத்தின் பொதுவடிவச் சமன்பாடு காண்க.")],
            [
                b("Substitute «(h, k) = (-3, -4)» and «r = 3» into «(x - h)^2 + (y - k)^2 = r^2» and expand.",
                  "«(x - h)^2 + (y - k)^2 = r^2»-இல் «(h, k) = (-3, -4)», «r = 3» எனப் பிரதியிட்டு விரிக்க.",
@@ -60,7 +60,7 @@ def records():
         # Example 5.2
         ex(2,
            [b("Find the equation of the circle described on the chord «3x + y + 5 = 0» of the circle «x^2 + y^2 = 16» as diameter.",
-              "«x^2 + y^2 = 16» என்ற வட்டத்தின் நாண் «3x + y + 5 = 0»-ஐ விட்டமாகக் கொண்ட வட்டத்தின் சமன்பாட்டைக் காண்க.")],
+              "«x^2 + y^2 = 16» என்ற வட்டத்தின் நாண் «3x + y + 5 = 0»-ஐ விட்டமாகக் கொண்ட வட்டத்தின் சமன்பாடு காண்க.")],
            [
                b("Any circle passing through the intersection of «x^2 + y^2 - 16 = 0» and «3x + y + 5 = 0» has the form «x^2 + y^2 - 16 + \\lambda(3x + y + 5) = 0».",
                  "இரு வடிவங்களின் வெட்டுப்புள்ளிகள் வழிச் செல்லும் வட்டம் «x^2 + y^2 - 16 + \\lambda(3x + y + 5) = 0» வடிவில் அமையும்.",
@@ -81,7 +81,7 @@ def records():
         # Example 5.3
         ex(3,
            [b("Determine whether «x + y - 1 = 0» is the equation of a diameter of the circle «x^2 + y^2 - 6x + 4y + c = 0» for all possible values of «c».",
-              "«c»-ன் எல்லா சாத்தியமான மதிப்புகளுக்கும் «x + y - 1 = 0» என்பது «x^2 + y^2 - 6x + 4y + c = 0» என்ற வட்டத்தின் விட்டத்தின் சமன்பாடாகுமா எனத் தீர்மானிக்க.")],
+              "«x^2 + y^2 - 6x + 4y + c = 0» என்ற வட்டத்திற்கு «c»-ன் எல்லா மதிப்புகளுக்கும் «x + y - 1 = 0» என்ற நேர்க்கோடு விட்டமாக அமையுமா எனத் தீர்மானிக்க.")],
            [
                b("Read the centre of «x^2 + y^2 - 6x + 4y + c = 0» using «(-g, -f)».",
                  "«x^2 + y^2 - 6x + 4y + c = 0»-ன் மையம் «(-g, -f)»-ஐக் காண்க.",
@@ -100,7 +100,7 @@ def records():
         # Example 5.4
         ex(4,
            [b("Find the general equation of the circle whose diameter is the line segment joining the points «(-4, -2)» and «(1, 1)».",
-              "«(-4, -2)» மற்றும் «(1, 1)» ஆகிய புள்ளிகளை இணைக்கும் கோட்டுத்துண்டை விட்டமாகக் கொண்ட வட்டத்தின் பொதுச் சமன்பாட்டைக் காண்க.")],
+              "«(-4, -2)» மற்றும் «(1, 1)» என்ற புள்ளிகளை விட்டத்தின் முனைகளாகக் கொண்ட வட்டத்தின் பொதுச் சமன்பாடு காண்க.")],
            [
                b("Apply the diameter form «(x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0».",
                  "விட்ட வடிவச் சமன்பாடு «(x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0»-ஐப் பயன்படுத்துக.",
@@ -130,7 +130,7 @@ def records():
         # Example 5.6
         ex(6,
            [b("The line «3x + 4y - 12 = 0» meets the coordinate axes at «A» and «B». Find the equation of the circle drawn on «AB» as diameter.",
-              "«3x + 4y - 12 = 0» என்ற கோடு ஆய அச்சுகளை «A» மற்றும் «B»-இல் வெட்டுகிறது. «AB»-ஐ விட்டமாகக் கொண்டு வரையப்படும் வட்டத்தின் சமன்பாட்டைக் காண்க.")],
+              "«3x + 4y - 12 = 0» என்ற நேர்க்கோடு ஆய அச்சுகளை «A» மற்றும் «B» என்ற புள்ளிகளில் சந்திக்கின்றது. கோட்டுத்துண்டு «AB»-ஐ விட்டமாகக் கொண்ட வட்டத்தின் சமன்பாடு காண்க.")],
            [
                b("Find the intercepts «A» (set «y = 0») and «B» (set «x = 0»).",
                  "«y = 0» என «A»-வையும் «x = 0» என «B»-யையும் காண்க.",
@@ -147,8 +147,8 @@ def records():
 
         # Example 5.7
         ex(7,
-           [b("A line «3x + 4y + 10 = 0» cuts a chord of length «6» units on a circle with centre «(2, 1)». Find the equation of the circle in general form.",
-              "மையம் «(2, 1)» கொண்ட ஒரு வட்டத்தின் மீது «3x + 4y + 10 = 0» என்ற கோடு «6» அலகுகள் நீளமுள்ள நாணை வெட்டுகிறது எனில் வட்டத்தின் பொதுச் சமன்பாட்டைக் காண்க.")],
+           [b("A line «3x + 4y + 10 = 0» cuts a chord of length «6» units on a circle with centre of the circle «(2, 1)». Find the equation of the circle in general form.",
+              "ஒரு நேர்க்கோடு «3x + 4y + 10 = 0», மையம் «(2, 1)» உள்ள ஒரு வட்டத்தில் «6» அலகுகள் நீளமுள்ள ஒரு நாணை வெட்டுகின்றது. அந்த வட்டத்தின் பொதுச் சமன்பாடு காண்க.")],
            [
                b("Find the perpendicular distance «d» from the centre «(2, 1)» to «3x + 4y + 10 = 0».",
                  "மையம் «(2, 1)»-லிருந்து «3x + 4y + 10 = 0»-க்கு உள்ள செங்குத்துத் தொலைவு «d» காண்க.",
@@ -169,7 +169,7 @@ def records():
         # Example 5.8
         ex(8,
            [b("A circle of radius «3» units touches both the axes. Find the equations of all possible circles formed in the general form.",
-              "ஆரம் «3» அலகுகள் கொண்டு இரு ஆய அச்சுகளையும் தொடும் அனைத்து சாத்தியமான வட்டங்களின் பொதுச் சமன்பாடுகளைக் காண்க.")],
+              "ஆரம் «3» அலகுகள் கொண்ட ஒரு வட்டம் ஆய அச்சுகளைத் தொட்டுச் செல்கின்றவாறு உருவாகும் அனைத்து வட்டங்களின் பொதுச் சமன்பாடுகளையும் காண்க.")],
            [
                b("Since each circle has radius «3» and touches both axes, its centre is «(\\pm 3, \\pm 3)» in one of the four quadrants.",
                  "ஆரம் «3» கொண்டு இரு அச்சுகளையும் தொடுவதால் மையம் நான்கு காற்பகுதிகளில் «(\\pm 3, \\pm 3)» ஆக இருக்கும்.",
@@ -191,7 +191,7 @@ def records():
         # Example 5.9
         ex(9,
            [b("Find the centre and radius of the circle «3x^2 + (a + 1)y^2 + 6x - 9y + a + 4 = 0».",
-              "«3x^2 + (a + 1)y^2 + 6x - 9y + a + 4 = 0» என்ற வட்டத்தின் மையம் மற்றும் ஆரத்தைக் காண்க.")],
+              "ஒரு வட்டத்தின் சமன்பாடு «3x^2 + (a + 1)y^2 + 6x - 9y + a + 4 = 0» எனில் அதன் மையம், ஆரம் காண்க.")],
            [
                b("For a circle, the coefficients of «x^2» and «y^2» must be equal, which determines «a».",
                  "வட்டச் சமன்பாட்டில் «x^2» மற்றும் «y^2»-ன் கெழுக்கள் சமம் என்பதால் «a»-வைக் காண்க.",
@@ -210,7 +210,7 @@ def records():
         # Example 5.10
         ex(10,
            [b("Find the equation of the circle passing through the points «(1, 1)», «(2, -1)», and «(3, 2)».",
-              "«(1, 1)», «(2, -1)», மற்றும் «(3, 2)» ஆகிய புள்ளிகள் வழிச் செல்லும் வட்டத்தின் சமன்பாட்டைக் காண்க.")],
+              "«(1, 1)», «(2, -1)», மற்றும் «(3, 2)» என்ற மூன்று புள்ளிகள் வழிச்செல்லும் வட்டத்தின் சமன்பாடு காண்க.")],
            [
                b("Substitute the three points into «x^2 + y^2 + 2gx + 2fy + c = 0» to form a linear system in «g, f, c».",
                  "மூன்று புள்ளிகளையும் «x^2 + y^2 + 2gx + 2fy + c = 0»-இல் பிரதியிட்டு சமன்பாடுகளை அமைக்க.",
@@ -231,7 +231,7 @@ def records():
         # Example 5.11
         ex(11,
            [b("Find the equations of the tangent and normal to the circle «x^2 + y^2 = 25» at «P(-3, 4)».",
-              "«x^2 + y^2 = 25» என்ற வட்டத்திற்கு «P(-3, 4)»-இல் தொடுகோடு மற்றும் செங்கோட்டின் சமன்பாடுகளைக் காண்க.")],
+              "«x^2 + y^2 = 25» என்ற வட்டத்திற்கு «P(-3, 4)»-இல் தொடுகோடு மற்றும் செங்கோட்டுச் சமன்பாடுகளைக் காண்க.")],
            [
                b("Verify «(-3)^2 + 4^2 = 25» so «P» lies on the circle. Apply «xx_1 + yy_1 = a^2» for the tangent and «xy_1 - yx_1 = 0» for the normal.",
                  "«(-3)^2 + 4^2 = 25» என்பதால் «P» வட்டத்தின் மீது உள்ளது. தொடுகோடு «xx_1 + yy_1 = a^2» மற்றும் செங்கோடு «xy_1 - yx_1 = 0» சூத்திரங்களைப் பயன்படுத்துக.",
@@ -247,7 +247,7 @@ def records():
         # Example 5.12
         ex(12,
            [b("If «y = 4x + c» is a tangent to the circle «x^2 + y^2 = 9», find «c».",
-              "«x^2 + y^2 = 9» என்ற வட்டத்திற்கு «y = 4x + c» ஒரு தொடுகோடு எனில் «c»-ஐக் காண்க.")],
+              "«y = 4x + c» என்ற நேர்க்கோடு «x^2 + y^2 = 9» என்ற வட்டத்தின் தொடுகோடு எனில் «c»-ன் மதிப்புக் காண்க.")],
            [
                b("Apply the tangency condition «c^2 = a^2(1 + m^2)» with «a^2 = 9» and «m = 4».",
                  "தொடுகோட்டு நிபந்தனை «c^2 = a^2(1 + m^2)»-இல் «a^2 = 9», «m = 4» எனப் பிரதியிடுக.",
@@ -288,7 +288,7 @@ def records():
         # Example 5.14
         ex(14,
            [b("Find the length of the latus rectum of the parabola «y^2 = 4ax».",
-              "«y^2 = 4ax» என்ற பரவளையத்தின் செவ்வகல நீளத்தைக் காண்க.")],
+              "பரவளையம் «y^2 = 4ax»-ன் செவ்வகல நீளம் காண்க.")],
            [
                b("The latus rectum is the focal chord perpendicular to the axis of symmetry, passing through the focus «(a, 0)».",
                  "செவ்வகலம் என்பது குவியம் «(a, 0)» வழியாகச் சென்று சமச்சீர் அச்சுக்குச் செங்குத்தாக உள்ள நாண் ஆகும்.",
@@ -305,11 +305,11 @@ def records():
 
         # Example 5.15
         ex(15,
-           [b("Find the length of the latus rectum of the ellipse «\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1» («a > b»).",
-              "«\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1» («a > b») என்ற நீள்வட்டத்தின் செவ்வகல நீளத்தைக் காண்க.")],
+           [b("Find the length of Latus rectum of the ellipse «\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1».",
+              "நீள்வட்டம் «\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1»-ன் செவ்வகல நீளம் காண்க.")],
            [
-               b("Substitute «x = ae» (the focus lies at «(ae, 0)» with «b^2 = a^2(1 - e^2)») into the ellipse equation.",
-                 "குவியம் «(ae, 0)»-இல் «x = ae» என நீள்வட்டச் சமன்பாட்டில் பிரதியிடுக.",
+               b("For a horizontal major axis, substitute «x = ae» (the focus lies at «(ae, 0)» with «b^2 = a^2(1 - e^2)») into the ellipse equation.",
+                 "நெட்டச்சு கிடைமட்டமாக இருந்தால், குவியம் «(ae, 0)»-இல் «x = ae» என நீள்வட்டச் சமன்பாட்டில் பிரதியிடுக.",
                  r"\dfrac{a^2 e^2}{a^2} + \dfrac{y^2}{b^2} = 1 \implies \dfrac{y^2}{b^2} = 1 - e^2 = \dfrac{b^2}{a^2} \implies y = \pm\dfrac{b^2}{a}"),
                b("The latus rectum joins «\\left(ae, \\dfrac{b^2}{a}\\right)» and «\\left(ae, -\\dfrac{b^2}{a}\\right)», giving total length «\\dfrac{2b^2}{a}».",
                  "செவ்வகல நீளம் இரு முனைகளுக்கும் இடையேயான தொலைவு «\\dfrac{2b^2}{a}» ஆகும்.",
@@ -319,12 +319,12 @@ def records():
                b("If «b > a» (major axis along «y»-axis), the roles of «a» and «b» swap and the latus rectum has length «\\dfrac{2a^2}{b}».",
                  "«b > a» எனில் செவ்வகல நீளம் «\\dfrac{2a^2}{b}» ஆகும்.")
            ],
-           b("The length of the latus rectum is", "செவ்வகல நீளம்", r"\dfrac{2b^2}{a}")),
+           b("Twice the square of the shorter semiaxis divided by the longer semiaxis:", "சிறிய அரை அச்சின் வர்க்கத்தின் இரு மடங்கைப் பெரிய அரை அச்சால் வகுக்க, செவ்வகல நீளம்:", r"\dfrac{2\min(a,b)^2}{\max(a,b)}")),
 
         # Example 5.16
         ex(16,
            [b("Find the equation of the parabola with focus «(-\\sqrt{2}, 0)» and directrix «x = \\sqrt{2}».",
-              "குவியம் «(-\\sqrt{2}, 0)» மற்றும் இயக்குவரை «x = \\sqrt{2}» கொண்ட பரவளையத்தின் சமன்பாட்டைக் காண்க.")],
+              "குவியம் «(-\\sqrt{2}, 0)» மற்றும் இயக்குவரை «x = \\sqrt{2}» உடைய பரவளையத்தின் சமன்பாடு காண்க.")],
            [
                b("The vertex is the midpoint between focus «(-\\sqrt{2}, 0)» and directrix foot «(\\sqrt{2}, 0)», so vertex is «(0, 0)» and the parabola opens left with «a = \\sqrt{2}».",
                  "முனை «(0, 0)», «a = \\sqrt{2}» மற்றும் பரவளையம் இடப்புறம் திறந்திருக்கும்.",
@@ -342,7 +342,7 @@ def records():
         # Example 5.17
         ex(17,
            [b("Find the equation of the parabola whose vertex is «(5, -2)» and focus is «(2, -2)».",
-              "முனை «(5, -2)» மற்றும் குவியம் «(2, -2)» கொண்ட பரவளையத்தின் சமன்பாட்டைக் காண்க.")],
+              "முனை «(5, -2)» மற்றும் குவியம் «(2, -2)» உடைய பரவளையத்தின் சமன்பாடு காண்க.")],
            [
                b("Both points share «y = -2», and the focus «(2, -2)» is «3» units to the left of vertex «(5, -2)», so the parabola opens left with «a = 3».",
                  "இரு புள்ளிகளுக்கும் «y = -2» சமம்; குவியம் முனைக்கு இடப்புறம் «3» அலகுகள் தொலைவில் உள்ளதால் «a = 3», இடப்புறம் திறந்த பரவளையம்.",
@@ -360,7 +360,7 @@ def records():
         # Example 5.18
         ex(18,
            [b("Find the equation of the parabola with vertex «(-1, -2)», axis parallel to «y»-axis and passing through «(3, 6)».",
-              "முனை «(-1, -2)», அச்சு «y»-அச்சுக்கு இணையாகவும் «(3, 6)» வழிச் செல்வதுமான பரவளையத்தின் சமன்பாட்டைக் காண்க.")],
+              "முனை «(-1, -2)», அச்சு «y»-அச்சுக்கு இணை மற்றும் «(3, 6)» வழிச்செல்லும் பரவளையத்தின் சமன்பாடு காண்க.")],
            [
                b("An axis parallel to the «y»-axis with vertex «(-1, -2)» gives «(x + 1)^2 = 4a(y + 2)». Substitute «(3, 6)» to find «a».",
                  "சமன்பாடு «(x + 1)^2 = 4a(y + 2)». இதில் «(3, 6)»-ஐப் பிரதியிட்டு «a» காண்க.",
@@ -407,7 +407,7 @@ def records():
         # Example 5.20
         ex(20,
            [b("Find the equation of the ellipse with foci «(\\pm 2, 0)» and vertices «(\\pm 3, 0)».",
-              "குவியங்கள் «(\\pm 2, 0)» மற்றும் முனைகள் «(\\pm 3, 0)» கொண்ட நீள்வட்டத்தின் சமன்பாட்டைக் காண்க.")],
+              "குவியங்கள் «(\\pm 2, 0)», மற்றும் முனைகள் «(\\pm 3, 0)» உடைய நீள்வட்டத்தின் சமன்பாடு காண்க.")],
            [
                b("The centre is «(0, 0)» and the major axis lies along the «x»-axis with «a = 3» and «c = 2».",
                  "மையம் «(0, 0)», நெட்டச்சு «x»-அச்சு; «a = 3», «c = 2».",
@@ -425,7 +425,7 @@ def records():
         # Example 5.21
         ex(21,
            [b("Find the equation of the ellipse whose eccentricity is «\\dfrac{1}{2}», one of the foci is «(2, 3)» and a directrix is «x = 7». Also find the length of the major and minor axes of the ellipse.",
-              "மையத்தொலைத்தகவு «\\dfrac{1}{2}», ஒரு குவியம் «(2, 3)» மற்றும் ஒரு இயக்குவரை «x = 7» கொண்ட நீள்வட்டத்தின் சமன்பாட்டைக் காண்க. மேலும் அதன் நெட்டச்சு மற்றும் குற்றச்சின் நீளங்களைக் காண்க.")],
+              "மையத்தொலைத்தகவு «\\dfrac{1}{2}», குவியங்களில் ஒன்று «(2, 3)» மற்றும் ஒரு இயக்குவரை «x = 7» உடைய நீள்வட்டத்தின் சமன்பாடு காண்க. மேலும் நெட்டச்சு, குற்றச்சு நீளங்களைக் காண்க.")],
            [
                b("Use the focus-directrix definition «SP = e \\cdot PM» for a point «P(x, y)» on the ellipse.",
                  "நீள்வட்டத்தின் மீதான புள்ளி «P(x, y)»-க்கு «SP = e \\cdot PM» வரையறையைப் பயன்படுத்துக.",
@@ -444,7 +444,7 @@ def records():
         # Example 5.22
         ex(22,
            [b("Find the foci, vertices and length of major and minor axis of the conic «4x^2 + 36y^2 + 40x - 288y + 532 = 0».",
-              "«4x^2 + 36y^2 + 40x - 288y + 532 = 0» என்ற கூம்பு வெட்டின் குவியங்கள், முனைகள், நெட்டச்சு மற்றும் குற்றச்சின் நீளங்களைக் காண்க.")],
+              "«4x^2 + 36y^2 + 40x - 288y + 532 = 0» என்ற கூம்பு வளைவின் குவியங்கள், முனைகள் மற்றும் அதன் நெட்டச்சு, குற்றச்சு நீளங்களைக் காண்க.")],
            [
                b("Complete the squares in «x» and «y» and divide by «144».",
                  "«x» மற்றும் «y»-ல் முழு வர்க்கமாக்கி «144»-ஆல் வகுக்க.",
@@ -463,7 +463,7 @@ def records():
         # Example 5.23
         ex(23,
            [b("For the ellipse «4x^2 + y^2 + 24x - 2y + 21 = 0», find the centre, vertices, and the foci. Also prove that the length of latus rectum is «2».",
-              "«4x^2 + y^2 + 24x - 2y + 21 = 0» என்ற நீள்வட்டத்தின் மையம், முனைகள், குவியங்கள் ஆகியவற்றைக் காண்க. மேலும் செவ்வகல நீளம் «2» என நிரூபிக்க.")],
+              "«4x^2 + y^2 + 24x - 2y + 21 = 0» என்ற நீள்வட்டத்தின் மையம், முனைகள் மற்றும் குவியங்கள் காண்க. மேலும் செவ்வகல நீளம் «2» என நிறுவுக.")],
            [
                b("Complete the squares in «x» and «y» and divide by «16».",
                  "«x, y»-இல் முழு வர்க்கமாக்கி «16»-ஆல் வகுக்க.",
@@ -489,7 +489,7 @@ def records():
         # Example 5.24
         ex(24,
            [b("Find the equation of the hyperbola with vertices «(0, \\pm 4)» and foci «(0, \\pm 6)».",
-              "முனைகள் «(0, \\pm 4)» மற்றும் குவியங்கள் «(0, \\pm 6)» கொண்ட அதிபரவளையத்தின் சமன்பாட்டைக் காண்க.")],
+              "முனைகள் «(0, \\pm 4)» மற்றும் குவியங்கள் «(0, \\pm 6)» உள்ள அதிபரவளையத்தின் சமன்பாடு காண்க.")],
            [
                b("Both vertices and foci lie on the «y»-axis symmetric about «(0, 0)», so the transverse axis is the «y»-axis with «a = 4», «c = 6».",
                  "குறுக்கச்சு «y»-அச்சு; «a = 4», «c = 6».",
@@ -511,7 +511,7 @@ def records():
         # Example 5.25
         ex(25,
            [b("Find the vertices and foci for the hyperbola «9x^2 - 16y^2 = 144».",
-              "«9x^2 - 16y^2 = 144» என்ற அதிபரவளையத்தின் முனைகள் மற்றும் குவியங்களைக் காண்க.")],
+              "«9x^2 - 16y^2 = 144» என்ற அதிபரவளையத்தின் முனைகள், குவியங்கள் காண்க.")],
            [
                b("Divide by «144» to get standard form «\\dfrac{x^2}{16} - \\dfrac{y^2}{9} = 1».",
                  "«144»-ஆல் வகுத்து திட்ட வடிவத்திற்கு மாற்றுக.",
@@ -530,7 +530,7 @@ def records():
         # Example 5.26
         ex(26,
            [b("Find the centre, foci, and eccentricity of the hyperbola «11x^2 - 25y^2 - 44x + 50y - 256 = 0».",
-              "«11x^2 - 25y^2 - 44x + 50y - 256 = 0» என்ற அதிபரவளையத்தின் மையம், குவியங்கள் மற்றும் மையத்தொலைத்தகவைக் காண்க.")],
+              "«11x^2 - 25y^2 - 44x + 50y - 256 = 0» என்ற அதிபரவளையத்தின் மையம், குவியங்கள் மற்றும் மையத் தொலைத்தகவு காண்க.")],
            [
                b("Complete the squares in «x» and «y» and divide by «275».",
                  "«x, y»-இல் முழு வர்க்கமாக்கி «275»-ஆல் வகுக்க.",
@@ -549,7 +549,7 @@ def records():
         # Example 5.27
         ex(27,
            [b("The orbit of Halley’s Comet (Fig. 5.51) is an ellipse «36.18» astronomical units long and «9.12» astronomical units wide. Find its eccentricity.",
-              "ஹாலேயின் வால் நட்சத்திர சுற்றுப்பாதை (படம் 5.51) «36.18» வானியல் அலகுகள் நீளமும் «9.12» வானியல் அலகுகள் அகலமும் கொண்ட நீள்வட்டமாகும். அதன் மையத்தொலைத்தகவைக் காண்க.")],
+              "ஹாலேயின் வால் நட்சத்திர சுற்றுப்பாதை, (படம் 5.51) «36.18» விண்வெளி அலகு நீளமும் «9.12» விண்வெளி அலகுகள் அகலமும் கொண்ட நீள்வட்டம். அந்த நீள்வட்டத்தின் மையத்தொலைத்தகவு காண்க.")],
            [
                b("The length and width equal «2a = 36.18» and «2b = 9.12», so «a = 18.09» and «b = 4.56».",
                  "நீளம் «2a = 36.18», அகலம் «2b = 9.12» என்பதால் «a = 18.09», «b = 4.56».",
@@ -567,7 +567,7 @@ def records():
         # Example 5.28
         ex(28,
            [b("Identify the type of the conic for the following equations: (1) «16y^2 = -4x^2 + 64» (2) «x^2 + y^2 = -4x - y + 4» (3) «x^2 - 2y = x + 3» (4) «4x^2 - 9y^2 - 16x + 18y - 29 = 0».",
-              "கீழ்க்காணும் சமன்பாடுகள் குறிக்கும் கூம்பு வெட்டுகளின் வகையைக் கண்டறிக: (1) «16y^2 = -4x^2 + 64» (2) «x^2 + y^2 = -4x - y + 4» (3) «x^2 - 2y = x + 3» (4) «4x^2 - 9y^2 - 16x + 18y - 29 = 0».")],
+              "பின்வரும் சமன்பாடுகளிலிருந்து கூம்பு வளைவின் வகையைக் கண்டறிக: (1) «16y^2 = -4x^2 + 64» (2) «x^2 + y^2 = -4x - y + 4» (3) «x^2 - 2y = x + 3» (4) «4x^2 - 9y^2 - 16x + 18y - 29 = 0».")],
            [
                b("Rewrite each in the form «Ax^2 + Cy^2 + Dx + Ey + F = 0» (here «B = 0») and compare «A» and «C».",
                  "ஒவ்வொன்றையும் «Ax^2 + Cy^2 + Dx + Ey + F = 0» வடிவில் எழுதி «A, C» குறிகளை ஒப்பிடுக.",
@@ -583,7 +583,7 @@ def records():
         # Example 5.29
         ex(29,
            [b("Find the equations of tangent and normal to the parabola «x^2 + 6x + 4y + 5 = 0» at «(1, -3)».",
-              "«x^2 + 6x + 4y + 5 = 0» என்ற பரவளையத்திற்கு «(1, -3)»-இல் தொடுகோடு மற்றும் செங்கோட்டின் சமன்பாடுகளைக் காண்க.")],
+              "«x^2 + 6x + 4y + 5 = 0» என்ற பரவளையத்திற்கு «(1, -3)» என்ற புள்ளியில் தொடுகோடு மற்றும் செங்கோட்டுச் சமன்பாடுகளைக் காண்க.")],
            [
                b("Complete the square to get «(x + 3)^2 = -4(y - 1)». Using «X = x + 3», «Y = y - 1», we have «X^2 = -4Y» and «(X_1, Y_1) = (4, -4)».",
                  "முழு வர்க்கமாக்கி «(x + 3)^2 = -4(y - 1)» பெறவும். «X = x + 3, Y = y - 1» எனில் «(X_1, Y_1) = (4, -4)».",
@@ -602,7 +602,7 @@ def records():
         # Example 5.30
         ex(30,
            [b("Find the equations of tangent and normal to the ellipse «x^2 + 4y^2 = 32» when «\\theta = \\dfrac{\\pi}{4}».",
-              "«x^2 + 4y^2 = 32» என்ற நீள்வட்டத்திற்கு «\\theta = \\dfrac{\\pi}{4}» எனும்போது தொடுகோடு மற்றும் செங்கோட்டின் சமன்பாடுகளைக் காண்க.")],
+              "«x^2 + 4y^2 = 32» என்ற நீள்வட்டத்திற்கு «\\theta = \\dfrac{\\pi}{4}» எனும்போது தொடுகோடு மற்றும் செங்கோட்டுச் சமன்பாடுகளைக் காண்க.")],
            [
                b("Rewrite as «\\dfrac{x^2}{32} + \\dfrac{y^2}{8} = 1», so «a = 4\\sqrt{2}» and «b = 2\\sqrt{2}». At «\\theta = \\dfrac{\\pi}{4}», the point is «(a\\cos\\theta, b\\sin\\theta) = (4, 2)».",
                  "«\\dfrac{x^2}{32} + \\dfrac{y^2}{8} = 1» என்பதால் «a = 4\\sqrt{2}, b = 2\\sqrt{2}»; «\\theta = \\dfrac{\\pi}{4}»-இல் புள்ளி «(4, 2)».",
@@ -644,7 +644,7 @@ def records():
         # Example 5.32
         ex(32,
            [b("The maximum and minimum distances of the Earth from the Sun respectively are «152 \\times 10^6\\text{ km}» and «94.5 \\times 10^6\\text{ km}». The Sun is at one focus of the elliptical orbit. Find the distance from the Sun to the other focus.",
-              "சூரியனிலிருந்து பூமியின் அதிகபட்ச மற்றும் குறைந்தபட்சத் தொலைவுகள் முறையே «152 \\times 10^6\\text{ கி.மீ}» மற்றும் «94.5 \\times 10^6\\text{ கி.மீ}». நீள்வட்டப் பாதையின் ஒரு குவியத்தில் சூரியன் உள்ளது எனில் சூரியனிலிருந்து மற்றொரு குவியத்திற்கு உள்ள தொலைவைக் காண்க.")],
+              "சூரியனிலிருந்து பூமியின் அதிகபட்சம் மற்றும் குறைந்தபட்ச தூரங்கள் முறையே «152\\times10^6» கி.மீ மற்றும் «94.5\\times10^6» கி.மீ. நீள்வட்டப் பாதையின் ஒரு குவியத்தில் சூரியன் உள்ளது. சூரியனுக்கும் மற்றொரு குவியத்திற்குமான தூரம் காண்க.")],
            [
                b("With semi-major axis «a» and focal distance «c» from the centre, the aphelion is «a + c» and perihelion is «a - c».",
                  "பெருமத் தொலைவு «a + c» மற்றும் சிறுமத் தொலைவு «a - c» ஆகும்.",
@@ -663,7 +663,7 @@ def records():
         # Example 5.33
         ex(33,
            [b("A concrete bridge is designed as a parabolic arch. The road over the bridge is «40\\text{ m}» long and the maximum height of the arch is «15\\text{ m}». Write the equation of the parabolic arch.",
-              "ஒரு கான்கிரீட் பாலம் பரவளைய வளைவாக வடிவமைக்கப்பட்டுள்ளது. பாலத்தின் மேலுள்ள சாலையின் நீளம் «40\\text{ மீ}» மற்றும் வளைவின் பெரும உயரம் «15\\text{ மீ}» எனில் பரவளைய வளைவின் சமன்பாட்டை எழுதுக.")],
+              "ஒரு கான்கிரீட் பாலம் பரவளைய வடிவில் உள்ளது. சாலையின்மேல் உள்ள பாலத்தின் நீளம் 40 மீ மற்றும் அதன் அதிகபட்ச உயரம் 15 மீ எனில் அந்தப் பரவளைய வளைவின் சமன்பாடு காண்க.")],
            [
                b("Take the highest point (vertex) as «(0, 0)» with the parabola opening downward: «x^2 = -4ay». The base endpoints are «(\\pm 20, -15)».",
                  "உச்சியை முனை «(0, 0)» ஆகவும் கீழ்நோக்கித் திறந்த பரவளையம் «x^2 = -4ay» எனவும் கொள்க. அடிப்புள்ளிகள் «(\\pm 20, -15)».",
@@ -685,7 +685,7 @@ def records():
         # Example 5.34
         ex(34,
            [b("A parabolic communication antenna has a focus at «2\\text{ m}» distance from the vertex of the antenna. Find the width of the antenna «3\\text{ m}» from the vertex.",
-              "ஒரு பரவளையத் தொலைத்தொடர்பு அலைவாங்கியின் குவியம் அதன் முனையிலிருந்து «2\\text{ மீ}» தொலைவில் உள்ளது. முனையிலிருந்து «3\\text{ மீ}» தொலைவில் அலைவாங்கியின் அகலத்தைக் காண்க.")],
+              "ஒரு பரவளையத் தொலைத்தொடர்பு அலைவாங்கியின் குவியம் அதன் முனையிலிருந்து 2 மீ தூரத்தில் உள்ளது. முனையிலிருந்து 3 மீ தூரத்தில் அலைவாங்கியின் அகலம் காண்க.")],
            [
                b("Model the cross-section as «y^2 = 4ax» with «a = 2», giving «y^2 = 8x».",
                  "குறுக்குவெட்டுப் பரவளையம் «y^2 = 4ax»-இல் «a = 2» எனப் பிரதியிட «y^2 = 8x».",
@@ -706,7 +706,7 @@ def records():
         # Example 5.35
         ex(35,
            [b("The equation «y = \\dfrac{1}{32}x^2» models cross sections of parabolic mirrors that are used for solar energy. There is a heating tube located at the focus of each parabola; how high is this tube located above the vertex of the parabola?",
-              "சூரிய ஆற்றலுக்குப் பயன்படும் பரவளைய ஆடிகளின் குறுக்குவெட்டு «y = \\dfrac{1}{32}x^2» என்ற சமன்பாட்டால் குறிக்கப்படுகிறது. ஒவ்வொரு பரவளையத்தின் குவியத்திலும் ஒரு வெப்பக் குழாய் பொருத்தப்பட்டுள்ளது; இக்குழாய் பரவளைய முனைக்கு எவ்வளவு உயரத்தில் உள்ளது?")],
+              "«y = \\dfrac{1}{32}x^2» என்ற சமன்பாடு சூரிய ஆற்றலுக்குப் பயன்படுத்தப்படும் பரவளைய கண்ணாடிகளின் மாதிரியைக் குறிக்கின்றது. பரவளையத்தின் குவியத்தில் வெப்பமூட்டும் குழாய் உள்ளது. இந்தக் குழாய் பரவளையத்தின் முனையிலிருந்து எவ்வளவு உயரத்தில் உள்ளது?")],
            [
                b("Rewrite «y = \\dfrac{1}{32}x^2» in standard form «x^2 = 4ay».",
                  "சமன்பாட்டைத் திட்ட வடிவம் «x^2 = 4ay»-க்கு மாற்றுக.",
@@ -725,7 +725,7 @@ def records():
         # Example 5.36
         ex(36,
            [b("A search light has a parabolic reflector (has a cross section that forms a 'bowl'). The parabolic bowl is «40\\text{ cm}» wide from rim to rim and «30\\text{ cm}» deep. The bulb is located at the focus. (1) What is the equation of the parabola used for reflector? (2) How far from the vertex is the bulb to be placed so that the maximum distance covered?",
-              "ஒரு தேடுவிளக்கின் பரவளையப் பிரதிபலிப்பான் «40\\text{ செ.மீ}» விளிம்பு அகலமும் «30\\text{ செ.மீ}» ஆழமும் கொண்டது. மின்விளக்கு குவியத்தில் பொருத்தப்பட்டுள்ளது. (1) பிரதிபலிப்பானின் பரவளையச் சமன்பாடு யாது? (2) அதிகபட்சத் தொலைவு ஒளி பெற மின்விளக்கு முனையிலிருந்து எவ்வளவு தொலைவில் வைக்கப்பட வேண்டும்?")],
+              "ஒரு தேடும் விளக்கு பரவளைய பிரதிபலிப்பான் கொண்டது. (குறுக்கு வெட்டு ஒரு கிண்ண வடிவம்). பரவளைய கிண்ணத்தின் விளிம்புகளுக்கு இடையே உள்ள அகலம் 40 செ.மீ மற்றும் ஆழம் 30 செ.மீ. குமிழ் குவியத்தில் பொருத்தப்பட்டுள்ளது. (1) பிரதிபலிப்புக்குப் பயன்படுத்தப்படும் பரவளையத்தின் சமன்பாடு என்ன? (2) ஒளி அதிகபட்சம் தூரம் தெரிவதற்கு குமிழ் பரவளையத்தின் முனையிலிருந்து எவ்வளவு தூரத்தில் பொருத்தப்பட வேண்டும்?")],
            [
                b("Place the vertex at «(0, 0)» opening right: «y^2 = 4ax». At depth «30\\text{ cm}» and half-width «20\\text{ cm}», the point «(30, 20)» lies on the parabola.",
                  "முனை «(0, 0)», வலப்புறம் திறந்தது: «y^2 = 4ax». «(30, 20)» புள்ளியைப் பிரதியிடுக.",
@@ -744,7 +744,7 @@ def records():
         # Example 5.37
         ex(37,
            [b("An equation of the elliptical part of an optical lens system is «\\dfrac{x^2}{16} + \\dfrac{y^2}{9} = 1». The parabolic part of the system has a focus in common with the right focus of the ellipse. The vertex of the parabola is at the origin and the parabola opens to the right. Determine the equation of the parabola.",
-              "ஒரு ஒளியியல் வில்லை அமைப்பின் நீள்வட்டப் பகுதியின் சமன்பாடு «\\dfrac{x^2}{16} + \\dfrac{y^2}{9} = 1». இவ்வமைப்பின் பரவளையப் பகுதியின் குவியம் நீள்வட்டத்தின் வலது குவியத்துடன் ஒன்றியுள்ளது. பரவளையத்தின் முனை ஆதிப்புள்ளியிலும் வலப்புறம் திறந்தும் உள்ளதெனில் பரவளையத்தின் சமன்பாட்டைக் காண்க.")],
+              "ஓர் ஒளியியல் கண்ணாடி அமைப்பின் நீள்வட்டப் பகுதிச் சமன்பாடு «\\dfrac{x^2}{16} + \\dfrac{y^2}{9} = 1». அந்த அமைப்பின் பரவளையப் பகுதியின் குவியம் நீள்வட்டப்பகுதியின் வலப்பக்க குவியத்தில் உள்ளது. பரவளையத்தின் முனை ஆதிப்புள்ளியிலும், பரவளையம் வலப்பக்கம் திறப்புடையதாகவும் உள்ளது. இந்த பரவளையத்தின் சமன்பாட்டைத் தீர்மானிக்கவும்.")],
            [
                b("Find the right focus of the ellipse «\\dfrac{x^2}{16} + \\dfrac{y^2}{9} = 1».",
                  "நீள்வட்டத்தின் வலது குவியத்தைக் காண்க.",
@@ -769,7 +769,7 @@ def records():
         # Example 5.38
         ex(38,
            [b("A room «34\\text{ m}» long is constructed to be a whispering gallery. The room has an elliptical ceiling, as shown in Fig. 5.64. If the maximum height of the ceiling is «8\\text{ m}», determine where the foci are located.",
-              "«34\\text{ மீ}» நீளமுள்ள ஒரு அறை எதிரொலிக் கூடமாகக் கட்டப்பட்டுள்ளது. அதன் கூரை படம் 5.64-ல் காட்டியபடி நீள்வட்ட வடிவத்தில் உள்ளது. கூரையின் பெரும உயரம் «8\\text{ மீ}» எனில் குவியங்கள் எங்கு அமையும் எனக் காண்க.")],
+              "34 மீ நீளமுள்ள ஓர் அறை பிரதிபலிப்புக் கூரையாக கட்டப்பட்டுள்ளது. அந்த அறையின் கூரை நீள்வட்ட வடிவமாக படம் 5.64-ல் இருப்பது போல் உள்ளது. அந்தக் கூரையின் அதிகபட்ச உயரம் 8 மீ எனில், அதன் குவியங்கள் எங்கே அமையும் என்பதைத் தீர்மானிக்கவும்.")],
            [
                b("The length «2a = 34\\text{ m}» gives «a = 17\\text{ m}», and the ceiling height gives «b = 8\\text{ m}».",
                  "நீளம் «2a = 34\\text{ மீ} \\implies a = 17\\text{ மீ}» மற்றும் உயரம் «b = 8\\text{ மீ}».",
@@ -789,7 +789,7 @@ def records():
         # Example 5.39
         ex(39,
            [b("If the equation of the ellipse is «\\dfrac{(x - 11)^2}{484} + \\dfrac{y^2}{64} = 1» («x» and «y» are measured in centimetres), where to the nearest centimetre, should the patient's kidney stone be placed so that the reflected sound hits the kidney stone?",
-              "«\\dfrac{(x - 11)^2}{484} + \\dfrac{y^2}{64} = 1» («x, y» செ.மீ-இல்) என்ற நீள்வட்டத்தில் எதிரொளிக்கப்படும் ஒலி அலை சிறுநீரகக் கல்லைத் தாக்க, நோயாளியின் சிறுநீரகக் கல் அருகிலுள்ள முழு சென்டிமீட்டரில் எங்கு வைக்கப்பட வேண்டும்?")],
+              "நீள்வட்டத்தின் சமன்பாடு «\\dfrac{(x - 11)^2}{484} + \\dfrac{y^2}{64} = 1» («x» மற்றும் «y»-ன் மதிப்புகள் செ.மீ-இல் அளக்கப்படுகின்றது) நோயாளியின் சிறுநீரகக் கல் மீது அதிர்வலைகள் படுமாறு நோயாளி எந்த இடத்தில் இருக்க வேண்டும் எனக் காண்க.")],
            [
                b("Read «a^2 = 484» and «b^2 = 64» from the ellipse equation and compute «c».",
                  "நீள்வட்டச் சமன்பாட்டிலிருந்து «a^2 = 484, b^2 = 64» என எடுத்து «c» காண்க.",
@@ -808,7 +808,7 @@ def records():
         # Example 5.40
         ex(40,
            [b("Two coast guard stations are located «600\\text{ km}» apart at points «A(0, 0)» and «B(0, 600)». A distress signal from a ship at «P» is received at slightly different times by two stations. It is determined that the ship is «200\\text{ km}» farther from station «A» than it is from station «B». Determine the equation of the hyperbola that passes through the location of the ship.",
-              "«A(0, 0)» மற்றும் «B(0, 600)» ஆகிய புள்ளிகளில் «600\\text{ கி.மீ}» இடைவெளியில் இரு கடலோரக் காவல் நிலையங்கள் உள்ளன. «P»-இல் உள்ள கப்பலிலிருந்து வரும் அபாய சமிக்ஞை இரு நிலையங்களிலும் சிறிது நேர இடைவெளியில் பெறப்படுகிறது. கப்பல் «B»-ஐவிட «A»-லிருந்து «200\\text{ கி.மீ}» அதிக தொலைவில் உள்ளது எனில் கப்பலின் இருப்பிடம் வழிச் செல்லும் அதிபரவளையத்தின் சமன்பாட்டைக் காண்க.")],
+              "இரு கடலோர காவல்படைத் தளங்கள் 600 கி.மீ. தொலைவில் «A(0, 0)» மற்றும் «B(0, 600)» என்ற புள்ளிகளில் அமைந்துள்ளன. «P» என்ற புள்ளியில் உள்ள கப்பலிலிருந்து ஆபத்திற்கான சமிக்கைகள் இரு தளங்களிலும் சிறிதளவு மாறுபட்ட நேரங்களில் பெறப்படுகின்றன. அவற்றிலிருந்து கப்பல், தளம் «B» யை விட தளம் «A»-க்கு 200 கி.மீ. அதிக தூரத்தில் உள்ளதாக தீர்மானிக்கப்படுகின்றது. எனவே அந்தக் கப்பல் இருக்கும் இடம் வழியாகச் செல்லும் அதிபரவளையத்தின் சமன்பாடு காண்க.")],
            [
                b("The foci are «A(0, 0)» and «B(0, 600)», so the centre is «(0, 300)» with «2c = 600 \\implies c = 300» and vertical transverse axis.",
                  "குவியங்கள் «A(0, 0)» மற்றும் «B(0, 600)» என்பதால் மையம் «(0, 300)», «c = 300».",
@@ -834,7 +834,7 @@ def records():
         # Example 5.41
         ex(41,
            [b("Certain telescopes contain both a parabolic mirror and a hyperbolic mirror. In the telescope shown in Fig. 5.68, the parabola and hyperbola share focus «F_1» which is «14\\text{ m}» above the vertex of the parabola. The hyperbola's second focus «F_2» is «2\\text{ m}» above the parabola's vertex. The vertex of the hyperbolic mirror is «1\\text{ m}» below «F_1». Position a coordinate system with the origin at the centre of the hyperbola and with the foci on the «y»-axis. Then find the equation of the hyperbola.",
-              "சில தொலைநோக்கிகளில் பரவளைய ஆடியும் அதிபரவளைய ஆடியும் உள்ளன. படம் 5.68-இல் பரவளையமும் அதிபரவளையமும் பகிரும் குவியம் «F_1» பரவளைய முனைக்கு «14\\text{ மீ}» மேலே உள்ளது. அதிபரவளையத்தின் இரண்டாவது குவியம் «F_2» பரவளைய முனைக்கு «2\\text{ மீ}» மேலே உள்ளது. அதிபரவளைய ஆடியின் முனை «F_1»-க்கு «1\\text{ மீ}» கீழே உள்ளது. அதிபரவளையத்தின் மையத்தை ஆதிப்புள்ளியாகவும் குவியங்களை «y»-அச்சிலும் கொண்டு அதிபரவளையத்தின் சமன்பாட்டைக் காண்க.")],
+              "ஒரு குறிப்பிட்ட தொலைநோக்கியில் பரவளைய பிரதிபலிப்பான் மற்றும் அதிபரவளைய பிரதிபலிப்பான் இரண்டும் உள்ளது. படம் 5.68-இல் உள்ள தொலைநோக்கியில் பரவளையத்தின் முனையிலிருந்து 14 மீ உயரத்தில் உள்ள «F_1» என்ற அதிபரவளையத்தின் ஒரு குவியம் பரவளையத்தின் குவியமாகவும் உள்ளது. அதிபரவளையத்தின் இரண்டாவது குவியம் «F_2» பரவளையத்தின் முனையிலிருந்து 2 மீ உயரத்தில் உள்ளது. அதிபரவளையத்தின் முனை «F_1»-க்கு 1 மீ கீழே உள்ளது. அதிபரவளையத்தின் மையத்தை ஆதியாகவும் குவியங்களை «y»-அச்சிலும் கொண்ட அதிபரவளையத்தின் சமன்பாடு காண்க.")],
            [
                b("Find the distance between the two foci «F_1» and «F_2» to determine «c».",
                  "இரு குவியங்கள் «F_1, F_2» இடையேயான தொலைவிலிருந்து «c» காண்க.",
