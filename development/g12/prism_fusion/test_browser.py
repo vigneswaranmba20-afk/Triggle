@@ -17,7 +17,7 @@ def main(url, screenshots, live_media):
     screenshots.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as pw:
         browser = pw.chromium.launch(
-            executable_path=os.environ.get("CHROMIUM_PATH"), args=["--no-sandbox"]
+            executable_path=os.environ.get("CHROMIUM_PATH") or None, args=["--no-sandbox"]
         )
         for width in (320, 360, 390, 1280):
             context = browser.new_context(
