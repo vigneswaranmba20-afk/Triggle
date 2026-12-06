@@ -54,6 +54,57 @@ const ComplexLabs = (() => {
     return { svg, toX, toY, size, pad, span };
   }
 
+  // Native SVG mathematical glyphs, including dynamic powers and indices.
+  // Avoid HTML overlays/foreignObject so labels stay offline-friendly and scalable.
+  function mathLabel(node, source) {
+    const sup = '⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺';
+    const sub = '₀₁₂₃₄₅₆₇₈₉₋₊';
+    const plain = '0123456789−+';
+    const input = source.replace(/-/g, '−');
+    node.setAttribute('data-cx-math-label', source);
+    node.setAttribute('font-family', 'KaTeX_Main, Georgia, serif');
+    node.setAttribute('aria-label', source);
+    const tokens = input.match(/\^[−+]?\d+|_[−+]?\d+|[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+|[₀₁₂₃₄₅₆₇₈₉₋₊]+|[a-zA-Z]\u0304?|./gu) || [];
+    for (const token of tokens) {
+      const exponent = token[0] === '^' || sup.includes(token[0]);
+      const index = token[0] === '_' || sub.includes(token[0]);
+      const attrs = {};
+      let value = token;
+      if (exponent || index) {
+        attrs['baseline-shift'] = exponent ? 'super' : 'sub';
+        attrs['font-size'] = '72%';
+        value = token[0] === '^' || token[0] === '_' ? token.slice(1) :
+          Array.from(token, ch => plain[(exponent ? sup : sub).indexOf(ch)]).join('');
+      } else if (/^[a-zA-Z]/.test(token)) {
+        attrs['font-family'] = 'KaTeX_Math, Georgia, serif';
+        attrs['font-style'] = 'italic';
+      }
+      const span = svgEl('tspan', attrs);
+      span.textContent = value;
+      node.append(span);
+    }
+  }
+
+  function positionLabel(plane, x, y, label, dy) {
+    // Reserve the full label footprint, not just its starting point.
+    // This also keeps long values inside the SVG near the plot edges.
+    const width = Math.min(plane.size - 10, Array.from(label.replace(/[\^_]/g, '')).length * 8 + 6);
+    const bounds = plane.labelBounds || (plane.labelBounds = []);
+    const clamp = (v, min, max) => Math.max(min, Math.min(max, v));
+    const preferred = x >= plane.size / 2 ? 7 : -width - 7;
+    const opposite = preferred === 7 ? -width - 7 : 7;
+    const offsets = [[preferred,dy],[opposite,dy],[preferred,20],[opposite,20],[preferred,-23],[opposite,-23]];
+    const candidates = offsets.map(([dx, offset]) => [
+      clamp(x + dx, 5, plane.size - 5 - width),
+      clamp(y + offset, 18, plane.size - 8)
+    ]);
+    const [left, baseline] = candidates.find(([lx, ly]) =>
+      bounds.every(([bx, by, bw]) => Math.abs(ly - by) >= 18 || lx >= bx + bw + 3 || bx >= lx + width + 3)
+    ) || candidates[0];
+    bounds.push([left, baseline, width]);
+    return [left, baseline];
+  }
+
   function addVec(plane, x1, y1, x2, y2, color, label, dashed = false, dy = -7) {
     const { svg, toX, toY } = plane;
     const X1 = toX(x1), Y1 = toY(y1), X2 = toX(x2), Y2 = toY(y2);
@@ -63,13 +114,13 @@ const ComplexLabs = (() => {
     }));
     svg.append(svgEl('circle', { cx: X2, cy: Y2, r: 4.2, fill: color }));
     if (label) {
-      const lx = Math.max(18, Math.min(262, X2 + (x2 >= 0 ? 6 : -6)));
-      const ly = Math.max(14, Math.min(270, Y2 + dy));
+      const [lx, ly] = positionLabel(plane, X2, Y2, label, dy);
       const t = svgEl('text', {
-        x: lx, y: ly, fill: color, 'font-size': 11, 'font-weight': 700,
-        'text-anchor': x2 >= 0 ? 'start' : 'end'
+        x: lx, y: ly, fill: color, 'font-size': 13,
+        'text-anchor': 'start', 'paint-order': 'stroke fill',
+        stroke: COL.bg, 'stroke-width': 2, 'stroke-linejoin': 'round'
       });
-      t.textContent = label;
+      mathLabel(t, label);
       svg.append(t);
     }
   }
