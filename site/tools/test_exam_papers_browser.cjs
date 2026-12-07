@@ -284,13 +284,28 @@ async function checkChapterPayloads(page, url) {
 
         // Real list/reader/back sequence with language, disclosure and reload.
         await page.getByRole('link', { name: /^Practise ·/ }).first().click();
+        // Keep ECHO pending through the first interaction to exercise slow networks.
+        let releaseIndex;
+        if (width === 390) {
+          const gate = new Promise(resolve => { releaseIndex = resolve; });
+          await page.route('**/exam-papers/echo-index.js', async request => {
+            await gate;
+            await request.continue();
+          }, { times: 1 });
+        }
         await page.locator('[data-exam-id="tn-g10-2026-q01"]').click();
+        await page.locator('[data-question-id="tn-g10-2026-q01"]').waitFor();
         assert.equal(await page.locator('#epSolution').isVisible(), false);
         assert.equal(await page.locator('.ep-options li').count(), 4);
         const hint = page.locator('.ep-hint');
         await hint.locator('summary').press('Enter');
         assert.equal(await hint.locator('p').innerText(), prompts['tn-g10-2026-q01'].hint.en);
         assert.equal(await page.locator('#epSolution').isVisible(), false, 'Hint leaves solution hidden');
+        if (releaseIndex) {
+          releaseIndex();
+          await page.locator('.ep-echo-links a').first().waitFor();
+          assert.equal(await hint.locator('p').isVisible(), true, 'Loading textbook links preserves the open hint');
+        }
         await hint.locator('summary').press('Space');
         const progress = await page.evaluate(() => localStorage.getItem('triggle.learned.v119'));
         await page.getByRole('button', { name: 'Show solution' }).press('Enter');

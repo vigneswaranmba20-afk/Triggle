@@ -1,6 +1,6 @@
 # Project ECHO v1.2 implementation report
 
-**Full-scope release blocked.** The ECHO branch connects 94 textbook items to 102 exam-question routes. Its index contains 98 exact links and six variants across 11 verified sittings. Both grades now land on Past Papers. The current public catalogue has one Grade 10 supplementary question pack and zero Grade 12 supplementary question packs. Seven additional Grade 12 comparisons are ready for the July 2026 pack in PR #603. They stay out of the index until the canonical catalogue contains their verified paper and answer routes.
+**Verified coverage for this release.** The ECHO branch connects 94 textbook items to 102 exam-question routes. Its index contains 98 exact links and six variants across 11 verified sittings. Both grades now land on Past Papers. The current public catalogue has one Grade 10 supplementary question pack and zero Grade 12 supplementary question packs. Seven additional Grade 12 comparisons are ready for the July 2026 pack in PR #603. They stay out of the index until the canonical catalogue contains their verified paper and answer routes.
 
 ## Source boundary
 
@@ -102,4 +102,4 @@ At 390 × 844, local Chromium recorded the first animation frame containing a pa
 
 ## Release handoff
 
-Branch `feature/echo-v1-2` started at `c43aaf8f3dcd67442ebafdef26b16ee4bfcb52bb`. Source and UI changes are confined to ECHO and exam navigation, the student release and service-worker wiring, the Grade 12 reader integration, tests, and the required generated status hash. Other assignments are active. PR #603 overlaps the exam reader and tests, and PR #604 works on the Grade 12 reader. Merge sequentially, retain the PDF-only protections, regenerate against the resulting manifests and rerun gates. No merge or deployment was performed. Full-scope release requires verified supplementary answer-route coverage and review of any proposed additional tags against original sources.
+Branch `feature/echo-v1-2` started at `c43aaf8f3dcd67442ebafdef26b16ee4bfcb52bb`. Source and UI changes are confined to ECHO and exam navigation, the student release and service-worker wiring, the Grade 12 reader integration, tests, and the required generated status hash. Other assignments are active. PR #603 overlaps the exam reader and tests, and PR #604 works on the Grade 12 reader. Merge sequentially, retain the PDF-only protections, regenerate against the resulting manifests and rerun gates. The requested production release covers the 104 links in the current canonical catalogue. Full supplementary coverage still requires verified answer routes and review of additional tags against original sources. GitHub records the merge, deployment and production verification for this revision.

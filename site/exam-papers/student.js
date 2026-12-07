@@ -768,11 +768,17 @@ function grade12Question(lesson, q, paper, prompt, solution) {
   } else if (prompt?.[lang]) {
     lesson.append(el('p', q.answerStatus === 'editorial_hold' ? t.g12.onHold : t.g12.noWorking));
   }
+}
+
+function appendTextbookLinks(lesson, q, paper, grade12) {
+  if (!window.TriggleEcho || !lesson.isConnected) return;
   const reviewed = window.TriggleEchoIndex?.byQuestion[q.id] || [];
-  if (q.textbook && (q.textbookParts || [q.textbook]).every(id =>
+  if (grade12 && q.textbook && (q.textbookParts || [q.textbook]).every(id =>
     reviewed.some(([key, kind]) => key === id && kind === 'EXACT'))) {
     lesson.append(grade12Textbook(q, pdfLink(paper, q.pdfPage)));
   }
+  const backlinks = window.TriggleEcho.backlinks(q, grade12 ? 12 : 10, lang);
+  if (backlinks) lesson.append(backlinks);
 }
 
 function questionPage(q, paper) {
@@ -783,8 +789,6 @@ function questionPage(q, paper) {
   lesson.dataset.questionId = q.id;
   if (grade12) grade12Question(lesson, q, paper, prompt, solution);
   else grade10Question(lesson, q, paper, prompt, solution);
-  const backlinks = window.TriggleEcho?.backlinks(q, grade12 ? 12 : 10, lang);
-  if (backlinks) lesson.append(backlinks);
   const group = grade12 ? ordered(inPaper(paper)) : availableInPaper(paper);
   const body = [];
   const nav = adjacentNav(group, q, paper);
@@ -795,6 +799,8 @@ function questionPage(q, paper) {
   const crumbs = [[examClass()], [t.allPapers, {}], [t.backPaper, paperState(paper)]];
   setPage(t.question(q.number), body, crumbs);
   if (grade12) $('epHeading').replaceChildren(grade12QuestionHeading(q));
+  if (window.TriggleEcho) appendTextbookLinks(lesson, q, paper, grade12);
+  else loadEcho().then(() => appendTextbookLinks(lesson, q, paper, grade12));
 }
 
 function practiceLoading() {
@@ -946,8 +952,7 @@ async function load() {
   if (route.grade === '10' && !resources.has(key)) required.push(key);
   slow = false;
   const jobs = required.map(requestResource);
-  if (route.question && (route.grade === '10' || isGrade12()) && !window.TriggleEcho) jobs.push(loadEcho());
-  if (!route.question || !catalogue.practice || window.TriggleEcho) render();
+  render();
   if (!jobs.length) return;
   const timer = setTimeout(() => {
     if (sequence === loadSequence) {
