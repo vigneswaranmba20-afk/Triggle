@@ -164,6 +164,8 @@
   padding:10px;margin:0 0 14px;background:#f8f5fd;
   border:1px solid #dfd5ed;border-radius:13px;
 }
+/* The public web directory has three supported classes; keep native/locked layouts unchanged. */
+.discover-class-options:has([data-g12-directory]){grid-template-columns:repeat(3,minmax(0,1fr))}
 .discover-class-option{
   min-height:48px;padding:8px 5px;
   border:1px solid #ddd3eb;border-radius:10px;
