@@ -33,7 +33,7 @@ def main(url, screenshots, live_media):
                 if lang == "ta":
                     page.locator("#language").click()
                 expect(page.locator("html")).to_have_attribute("lang", lang)
-                for chapter in (2, 3):
+                for chapter in (2, 3, 4):
                     page.locator(f'a[href="#chapter-{chapter}"]').first.click()
                     page.locator(f'a[href="#concepts-{chapter}"]').click()
                     entries = [row for row in coverage if row["chapter"] == chapter]
@@ -68,6 +68,26 @@ def main(url, screenshots, live_media):
                         details.locator("summary").focus()
                         page.keyboard.press("Enter")
                         expect(details).to_have_attribute("open", "")
+                        if chapter == 4:
+                            explorer = page.locator(".fusion-ch4-explorer")
+                            expect(explorer).to_be_visible()
+                            assert explorer.locator("svg.infinity-graph").count() >= 1, route
+                            assert explorer.locator("input[type=range]").count() == 1, route
+                            range_input = explorer.locator("input[type=range]")
+                            range_input.focus()
+                            page.keyboard.press("Home")
+                            assert range_input.input_value() == range_input.get_attribute("min"), route
+                            page.keyboard.press("End")
+                            assert range_input.input_value() == range_input.get_attribute("max"), route
+                            explorer.locator("button").first.click()
+                            assert explorer.locator(".katex-error").count() == 0, route
+                            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (width, lang, route)
+                            if identifier == "g12-ch4-reciprocal-trig-inverses":
+                                for index_radio in range(3):
+                                    explorer.locator("input[type=radio]").nth(index_radio).check()
+                                    assert explorer.locator(".katex-error").count() == 0, route
+                            if width in (320, 390):
+                                explorer.screenshot(path=str(screenshots / f"{identifier}-{lang}-{width}.png"))
                         if identifier == "complex-lab-0":
                             powers = page.locator(".fusion-powers")
                             exponent = powers.locator("input[type=range]")
