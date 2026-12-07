@@ -92,6 +92,7 @@ function supportScope(file) {
   // These viewers capture their chapter's data as the script initializes.
   if (file.startsWith('assets/')) {
     if (/^g10-worked-example-(?:figures|visuals)\.js$/.test(name)) return 'g10';
+    if (/^g9-worked-example-figures\.js$/.test(name)) return 'g9';
     if (/^real-numbers-(?:journey|foundations)\.js$/.test(name)) return 'g9-ch2';
     if (name === 'set-language-journey.js') return 'g9-ch1';
     if (!/^g(?:9|10)-(?:ch\d|algebra|geometry|mensuration|statistics|probability)/.test(name) &&
@@ -437,11 +438,15 @@ function buildStudentRelease(out, {androidRelease} = {}) {
     if (effect?.writesRecords && !/^data\/class-(?:9|10|11|12)\.js$/.test(file) &&
         effect.exports.every(key => !consumers.includes(key))) return;
     if (file === 'assets/diagramguard-coordinate-plot.js') {
-      for (const chapter of ['g9-ch4','g9-ch5','g9-ch6','g9-ch8','g10-ch1','g10-ch3','g10-ch5']) parts.get(chapter).push(slot+':function(){\n'+js.get(file)+'\n}');
+      for (const chapter of ['g9-ch3','g9-ch4','g9-ch5','g9-ch6','g9-ch8','g10-ch1','g10-ch3','g10-ch5']) parts.get(chapter).push(slot+':function(){\n'+js.get(file)+'\n}');
       return;
     }
     if (file === 'assets/g10-worked-example-plots.js') {
       for (const chapter of ['g10-ch1','g10-ch3','g10-ch5']) parts.get(chapter).push(slot+':function(){\n'+js.get(file)+'\n}');
+      return;
+    }
+    if (file === 'assets/g9-worked-example-plots.js') {
+      for (const chapter of ['g9-ch3','g9-ch5']) parts.get(chapter).push(slot+':function(){\n'+js.get(file)+'\n}');
       return;
     }
     if (file === 'assets/g9-angle-exercise-figures.js') {
