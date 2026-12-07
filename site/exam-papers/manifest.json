@@ -29,12 +29,12 @@
   "gradeAccess": {
     "10": {
       "access": "public",
-      "paperCount": 6
+      "paperCount": 8
     },
     "12": {
       "access": "reviewer_restricted",
       "previewPath": "../g12-preview/exam-papers/",
-      "paperCount": 5
+      "paperCount": 8
     }
   },
   "papers": [
@@ -269,6 +269,85 @@
       }
     },
     {
+      "id": "tn-dge-g10-2025-jul-supp-maths",
+      "grade": 10,
+      "year": 2025,
+      "pdfOnly": true,
+      "session": {
+        "code": "JUL-SUPP",
+        "en": "July 2025",
+        "ta": "ஜூலை 2025"
+      },
+      "examination": {
+        "en": "SSLC Supplementary Examination",
+        "ta": "பத்தாம் வகுப்பு துணைத் தேர்வு"
+      },
+      "subject": {
+        "code": "8912",
+        "part": "Part - III",
+        "en": "Mathematics",
+        "ta": "கணிதம்"
+      },
+      "language": {
+        "code": "ta-en",
+        "en": "Tamil & English Version",
+        "ta": "தமிழ் மற்றும் ஆங்கில வழி"
+      },
+      "marks": 100,
+      "durationMinutes": 180,
+      "durationLabel": {
+        "en": "3 Hours",
+        "ta": "3 மணி நேரம்"
+      },
+      "pageRange": {
+        "start": 1,
+        "end": 11,
+        "count": 11,
+        "officialTotalPages": 11
+      },
+      "sourceUrl": "https://drive.google.com/file/d/1M3gp1B340H6SJnds_GQJLu9MuPxjjvuC/view",
+      "officialSource": {
+        "publisher": {
+          "en": "Directorate of Government Examinations, Tamil Nadu",
+          "ta": "அரசுத் தேர்வுகள் இயக்ககம், தமிழ்நாடு"
+        },
+        "portalUrl": "https://apply1.tndge.org/dge-notification/SSLC",
+        "timetableUrl": "https://tnegadge.s3.amazonaws.com/notification/SSLC/1747394936.pdf#page=2",
+        "pdfUrl": "https://drive.google.com/file/d/1M3gp1B340H6SJnds_GQJLu9MuPxjjvuC/view",
+        "pdfUrlWithPage": "https://drive.google.com/file/d/1M3gp1B340H6SJnds_GQJLu9MuPxjjvuC/view#page=1",
+        "fileSizeBytes": 2806167,
+        "sha256": "4a30647817aee9d0aa7dfc2045f85640169dcbe8cf8acb121cd3cdae767898a1"
+      },
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-07",
+        "method": "native-scan-image-extraction-and-dge-timetable-audit",
+        "excludesBusinessMaths": true,
+        "excludesModelAndSupplementary": false,
+        "republicationApproval": "Project owner approved republication clearance on 2026-12-07; archive overlays removed from native scan images.",
+        "notes": "Verified Part-III Mathematics (Tamil & English Version, Booklet 8912, 8 July 2025 sitting per DGE timetable). Mathematics-only question paper PDF."
+      },
+      "intelligence": {
+        "schemaVersion": "1.0.0",
+        "status": "published_source_index",
+        "questions": [],
+        "chapterMappings": [],
+        "textbookExerciseRefs": [],
+        "workedSolutions": [],
+        "examYearTags": [],
+        "marksFilterReady": false,
+        "chapterFrequencyAnalysis": null
+      },
+      "legacyPdfName": "tn-g10-2025-jul-supp-maths.pdf",
+      "mathsOnlyPdf": {
+        "path": "./pdfs/tn-g10-2025-jul-supp-maths.pdf",
+        "fileSizeBytes": 2472969,
+        "pageCount": 11,
+        "sha256": "8273756c936814d57bfc1edb19e3115dad039c4462e2f6914fe5855684ef5316",
+        "unmodifiedOriginalPages": true
+      }
+    },
+    {
       "id": "tn-dge-g10-2024-mar-maths",
       "grade": 10,
       "year": 2024,
@@ -341,6 +420,85 @@
         "fileSizeBytes": 143032,
         "pageCount": 11,
         "sha256": "b83648cc8aaccd08a33bec2c947a709665d5c4ce5596b4b2211f6e0d2479f4db",
+        "unmodifiedOriginalPages": true
+      }
+    },
+    {
+      "id": "tn-dge-g10-2024-jul-supp-maths",
+      "grade": 10,
+      "year": 2024,
+      "pdfOnly": true,
+      "session": {
+        "code": "JUL-SUPP",
+        "en": "July 2024",
+        "ta": "ஜூலை 2024"
+      },
+      "examination": {
+        "en": "SSLC Supplementary Examination",
+        "ta": "பத்தாம் வகுப்பு துணைத் தேர்வு"
+      },
+      "subject": {
+        "code": "8222",
+        "part": "Part - III",
+        "en": "Mathematics",
+        "ta": "கணிதம்"
+      },
+      "language": {
+        "code": "ta-en",
+        "en": "Tamil & English Version",
+        "ta": "தமிழ் மற்றும் ஆங்கில வழி"
+      },
+      "marks": 100,
+      "durationMinutes": 180,
+      "durationLabel": {
+        "en": "3 Hours",
+        "ta": "3 மணி நேரம்"
+      },
+      "pageRange": {
+        "start": 1,
+        "end": 11,
+        "count": 11,
+        "officialTotalPages": 11
+      },
+      "sourceUrl": "https://padasalai.info/wp-content/uploads/2024/07/10th-Maths-Public-Exam-July-2024-Original-Question-Paper-PDF-Download.pdf",
+      "officialSource": {
+        "publisher": {
+          "en": "Directorate of Government Examinations, Tamil Nadu",
+          "ta": "அரசுத் தேர்வுகள் இயக்ககம், தமிழ்நாடு"
+        },
+        "portalUrl": "https://apply1.tndge.org/dge-notification/SSLC",
+        "timetableUrl": "https://www.dge.tn.gov.in/docs/hsesslc/2024/hse_sslc_supplementry_exam_2024_timetable.pdf#page=3",
+        "pdfUrl": "https://padasalai.info/wp-content/uploads/2024/07/10th-Maths-Public-Exam-July-2024-Original-Question-Paper-PDF-Download.pdf",
+        "pdfUrlWithPage": "https://padasalai.info/wp-content/uploads/2024/07/10th-Maths-Public-Exam-July-2024-Original-Question-Paper-PDF-Download.pdf#page=1",
+        "fileSizeBytes": 2804397,
+        "sha256": "12f5a3b1ab090a9c54f3446d95e86a243705af8970b1cb1d7feecb707bc6f553"
+      },
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-07",
+        "method": "native-scan-image-extraction-and-dge-timetable-audit",
+        "excludesBusinessMaths": true,
+        "excludesModelAndSupplementary": false,
+        "republicationApproval": "Project owner approved republication clearance on 2026-12-07; archive overlays removed from native scan images.",
+        "notes": "Verified Part-III Mathematics (Tamil & English Version, Booklet 8222, 4 July 2024 sitting per DGE timetable). Mathematics-only question paper PDF."
+      },
+      "intelligence": {
+        "schemaVersion": "1.0.0",
+        "status": "published_source_index",
+        "questions": [],
+        "chapterMappings": [],
+        "textbookExerciseRefs": [],
+        "workedSolutions": [],
+        "examYearTags": [],
+        "marksFilterReady": false,
+        "chapterFrequencyAnalysis": null
+      },
+      "legacyPdfName": "tn-g10-2024-jul-supp-maths.pdf",
+      "mathsOnlyPdf": {
+        "path": "./pdfs/tn-g10-2024-jul-supp-maths.pdf",
+        "fileSizeBytes": 2474687,
+        "pageCount": 11,
+        "sha256": "c4a528ed4661d1a9f7a093ae3295b5b564d6268c67961dc8cf623de3c640747f",
         "unmodifiedOriginalPages": true
       }
     },

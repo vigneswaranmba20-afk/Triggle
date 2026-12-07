@@ -246,6 +246,25 @@ FIGURES = {
             "en": "An axial cross-section of a right circular cone of radius a and height b contains an inscribed cylinder of radius R and height h, giving similar triangles with R/a = (b − h)/b.",
             "ta": "ஆரம் a, உயரம் b உடைய நேர் வட்டக் கூம்பின் அச்சுக் குறுக்குவெட்டில் ஆரம் R, உயரம் h உடைய உள்ளமைந்த உருளை காட்டப்பட்டுள்ளது; ஒத்த முக்கோணங்களால் R/a = (b − h)/b.",
         }),
+    "tn-dge-g12-2026-jul-supp-maths-q42-b": (
+        "parabolas-area.svg", lambda: '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 265" role="img">
+<title>Area bounded between y² = 4x and x² = 4y</title>
+<rect width="380" height="265" rx="10" fill="#fff"/>
+<path d="M58 224C92 150 154 90 250 48C210 138 148 192 58 224Z" fill="#e0eef7"/>
+<path d="M30 224H350m-6-4 6 4-6 4M58 248V18m-4 6 4-6 4 6" fill="none" stroke="#53647c" stroke-width="1.4"/>
+<polyline points="''' + " ".join(f"{58+48*x:.1f},{224-44*(2*(x**0.5)):.1f}" for x in (j/20 for j in range(95))) + '''" fill="none" stroke="#145b98" stroke-width="2.8"/>
+<polyline points="''' + " ".join(f"{58+48*x:.1f},{224-44*(x*x/4):.1f}" for x in (j/20 for j in range(95))) + '''" fill="none" stroke="#955022" stroke-width="2.8"/>
+<circle cx="58" cy="224" r="3.8" fill="#213249"/>
+<circle cx="250" cy="48" r="3.8" fill="#213249"/>
+<g fill="#213249" font-family="system-ui, sans-serif" font-size="14">
+<text x="354" y="229">x</text><text x="66" y="24">y</text>
+<text x="34" y="242">(0, 0)</text><text x="258" y="52">(4, 4)</text>
+<text x="275" y="102">y² = 4x</text><text x="198" y="196">x² = 4y</text>
+</g></svg>
+''', {
+            "en": "The shaded lens-shaped region lies between y² = 4x above and x² = 4y below from (0, 0) to (4, 4).",
+            "ta": "நிறமிட்ட அரங்கம் (0, 0) முதல் (4, 4) வரை மேலே y² = 4x மற்றும் கீழே x² = 4y வளைவரைகளுக்கு இடையே உள்ளது.",
+        }),
 }
 
 
@@ -276,6 +295,9 @@ def build(output, preview=False, check=False, clearance_path=None):
     manifest = read(ROOT / "development/g12/exam-papers/manifest.json")
     working = read(HERE / "MARCH_2026_WORKING.json")["records"]
     working.update(read(HERE / "EARLIER_PAPERS_WORKING.json")["records"])
+    supp_working = HERE / "SUPPLEMENTARY_PAPERS_WORKING.json"
+    if supp_working.exists():
+        working.update(read(supp_working)["records"])
     transcribed, paper_meta = load_transcribed_questions()
     primary_chapters = read(HERE / "CHAPTER_INDEX.json")["papers"]
     clearance_file = clearance_path or CLEARANCE_FILE
@@ -416,9 +438,19 @@ def build(output, preview=False, check=False, clearance_path=None):
 
     projected = []
     for paper in manifest["papers"]:
-        rows = questions_by_paper[paper["id"]]
         public_fields = ("id", "grade", "year", "session", "examination", "language", "pageRange",
                          "officialSource", "mathsOnlyPdf", "verification", "marks", "durationMinutes", "durationLabel")
+        if paper.get("pdfOnly"):
+            projected.append({
+                **{key: paper[key] for key in public_fields},
+                "paperCode": paper["subject"]["code"],
+                "pdfOnly": True,
+                "total": 0,
+                "tasks": 0,
+                "worked": 0,
+            })
+            continue
+        rows = questions_by_paper[paper["id"]]
         meta = paper_meta.get(paper["id"], {})
         extra = {k: v for k, v in meta.items() if v}
         projected.append({**{key: paper[key] for key in public_fields}, **extra, **count(rows)})
@@ -427,7 +459,10 @@ def build(output, preview=False, check=False, clearance_path=None):
         chapter.update(count(rows))
     for item in projected:
         session = item["id"].removeprefix("tn-dge-g12-").removesuffix("-maths")
-        write(output / f"{session}.json", pack(questions_by_paper[item["id"]]), check)
+        if item.get("pdfOnly"):
+            write(output / f"{session}.json", {**pack([]), "pdfOnly": True}, check)
+        else:
+            write(output / f"{session}.json", pack(questions_by_paper[item["id"]]), check)
     for chapter in chapters:
         write(output / f"ch{chapter['id']}.json", pack([q for q in questions if q["chapter"] == chapter["id"]]), check)
     write(output / "manifest.json", {"papers": projected, "chapters": chapters, "draftPreview": preview}, check)

@@ -2,15 +2,7 @@
   "version": "1.2",
   "edition": "2025-revised",
   "duplicateDecisionsRemoved": 0,
-  "heldForPaperRoute": [
-    "tn-dge-g12-2026-jul-supp-maths-q02",
-    "tn-dge-g12-2026-jul-supp-maths-q04",
-    "tn-dge-g12-2026-jul-supp-maths-q42-b",
-    "tn-dge-g12-2026-jul-supp-maths-q45-a",
-    "tn-dge-g12-2026-jul-supp-maths-q46-b",
-    "tn-dge-g12-2026-jul-supp-maths-q45-b",
-    "tn-dge-g12-2026-jul-supp-maths-q43-b"
-  ],
+  "heldForPaperRoute": [],
   "papers": [
     {
       "paper": "tn-dge-g10-2022-may-maths",
@@ -121,6 +113,62 @@
       "answerRoutes": 46
     },
     {
+      "paper": "tn-dge-g10-2024-jul-supp-maths",
+      "grade": 10,
+      "subject": "Mathematics",
+      "sitting": "tn-dge-g10-2024-jul-supp",
+      "session": {
+        "code": "JUL-SUPP",
+        "en": "July 2024",
+        "ta": "ஜூலை 2024"
+      },
+      "year": 2024,
+      "examType": "supplementary",
+      "language": {
+        "code": "ta-en",
+        "en": "Tamil & English Version",
+        "ta": "தமிழ் மற்றும் ஆங்கில வழி"
+      },
+      "paperCode": "8222",
+      "series": null,
+      "original": {
+        "publisher": {
+          "en": "Directorate of Government Examinations, Tamil Nadu",
+          "ta": "அரசுத் தேர்வுகள் இயக்ககம், தமிழ்நாடு"
+        },
+        "portalUrl": "https://apply1.tndge.org/dge-notification/SSLC",
+        "timetableUrl": "https://www.dge.tn.gov.in/docs/hsesslc/2024/hse_sslc_supplementry_exam_2024_timetable.pdf#page=3",
+        "pdfUrl": "https://padasalai.info/wp-content/uploads/2024/07/10th-Maths-Public-Exam-July-2024-Original-Question-Paper-PDF-Download.pdf",
+        "pdfUrlWithPage": "https://padasalai.info/wp-content/uploads/2024/07/10th-Maths-Public-Exam-July-2024-Original-Question-Paper-PDF-Download.pdf#page=1",
+        "fileSizeBytes": 2804397,
+        "sha256": "12f5a3b1ab090a9c54f3446d95e86a243705af8970b1cb1d7feecb707bc6f553"
+      },
+      "crop": {
+        "path": "./pdfs/tn-g10-2024-jul-supp-maths.pdf",
+        "fileSizeBytes": 2474687,
+        "pageCount": 11,
+        "sha256": "c4a528ed4661d1a9f7a093ae3295b5b564d6268c67961dc8cf623de3c640747f",
+        "unmodifiedOriginalPages": true
+      },
+      "originalPageRange": {
+        "start": 1,
+        "end": 11,
+        "count": 11,
+        "officialTotalPages": 11
+      },
+      "sourceVerification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-07",
+        "method": "native-scan-image-extraction-and-dge-timetable-audit",
+        "excludesBusinessMaths": true,
+        "excludesModelAndSupplementary": false,
+        "republicationApproval": "Project owner approved republication clearance on 2026-12-07; archive overlays removed from native scan images.",
+        "notes": "Verified Part-III Mathematics (Tamil & English Version, Booklet 8222, 4 July 2024 sitting per DGE timetable). Mathematics-only question paper PDF."
+      },
+      "questionRecords": 0,
+      "answerRoutes": 0
+    },
+    {
       "paper": "tn-dge-g10-2024-mar-maths",
       "grade": 10,
       "subject": "Mathematics",
@@ -173,6 +221,62 @@
       },
       "questionRecords": 46,
       "answerRoutes": 46
+    },
+    {
+      "paper": "tn-dge-g10-2025-jul-supp-maths",
+      "grade": 10,
+      "subject": "Mathematics",
+      "sitting": "tn-dge-g10-2025-jul-supp",
+      "session": {
+        "code": "JUL-SUPP",
+        "en": "July 2025",
+        "ta": "ஜூலை 2025"
+      },
+      "year": 2025,
+      "examType": "supplementary",
+      "language": {
+        "code": "ta-en",
+        "en": "Tamil & English Version",
+        "ta": "தமிழ் மற்றும் ஆங்கில வழி"
+      },
+      "paperCode": "8912",
+      "series": null,
+      "original": {
+        "publisher": {
+          "en": "Directorate of Government Examinations, Tamil Nadu",
+          "ta": "அரசுத் தேர்வுகள் இயக்ககம், தமிழ்நாடு"
+        },
+        "portalUrl": "https://apply1.tndge.org/dge-notification/SSLC",
+        "timetableUrl": "https://tnegadge.s3.amazonaws.com/notification/SSLC/1747394936.pdf#page=2",
+        "pdfUrl": "https://drive.google.com/file/d/1M3gp1B340H6SJnds_GQJLu9MuPxjjvuC/view",
+        "pdfUrlWithPage": "https://drive.google.com/file/d/1M3gp1B340H6SJnds_GQJLu9MuPxjjvuC/view#page=1",
+        "fileSizeBytes": 2806167,
+        "sha256": "4a30647817aee9d0aa7dfc2045f85640169dcbe8cf8acb121cd3cdae767898a1"
+      },
+      "crop": {
+        "path": "./pdfs/tn-g10-2025-jul-supp-maths.pdf",
+        "fileSizeBytes": 2472969,
+        "pageCount": 11,
+        "sha256": "8273756c936814d57bfc1edb19e3115dad039c4462e2f6914fe5855684ef5316",
+        "unmodifiedOriginalPages": true
+      },
+      "originalPageRange": {
+        "start": 1,
+        "end": 11,
+        "count": 11,
+        "officialTotalPages": 11
+      },
+      "sourceVerification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-07",
+        "method": "native-scan-image-extraction-and-dge-timetable-audit",
+        "excludesBusinessMaths": true,
+        "excludesModelAndSupplementary": false,
+        "republicationApproval": "Project owner approved republication clearance on 2026-12-07; archive overlays removed from native scan images.",
+        "notes": "Verified Part-III Mathematics (Tamil & English Version, Booklet 8912, 8 July 2025 sitting per DGE timetable). Mathematics-only question paper PDF."
+      },
+      "questionRecords": 0,
+      "answerRoutes": 0
     },
     {
       "paper": "tn-dge-g10-2025-mar-maths",
@@ -447,6 +551,62 @@
       "answerRoutes": 54
     },
     {
+      "paper": "tn-dge-g12-2024-jul-supp-maths",
+      "grade": 12,
+      "subject": "Mathematics",
+      "sitting": "tn-dge-g12-2024-jul-supp",
+      "session": {
+        "code": "JUL-SUPP",
+        "en": "July 2024",
+        "ta": "ஜூலை 2024"
+      },
+      "year": 2024,
+      "examType": "supplementary",
+      "language": {
+        "code": "ta-en",
+        "en": "Tamil & English Version",
+        "ta": "தமிழ் மற்றும் ஆங்கில வழி"
+      },
+      "paperCode": "7912",
+      "series": null,
+      "original": {
+        "publisher": {
+          "en": "Directorate of Government Examinations, Tamil Nadu",
+          "ta": "அரசுத் தேர்வுகள் இயக்ககம், தமிழ்நாடு"
+        },
+        "portalUrl": "https://apply1.tndge.org/dge-notification/HRSEC",
+        "timetableUrl": "https://tnegadge.s3.amazonaws.com/notification/HRSEC/1715147974.pdf",
+        "pdfUrl": "https://padasalai.info/wp-content/uploads/2024/07/12th-Maths-Public-Exam-June-2024-Original-Question-Paper-PDF-Download.pdf",
+        "pdfUrlWithPage": "https://padasalai.info/wp-content/uploads/2024/07/12th-Maths-Public-Exam-June-2024-Original-Question-Paper-PDF-Download.pdf#page=1",
+        "fileSizeBytes": 2128234,
+        "sha256": "fda36d136ec53d5a2d2a7994afba5ee07a3f2bea903f3fd42bbc02dbdc2b3074"
+      },
+      "crop": {
+        "path": "./pdfs/tn-g12-2024-jul-supp-maths.pdf",
+        "fileSizeBytes": 2113551,
+        "pageCount": 12,
+        "sha256": "e1cdc301277bee6aeccdb462c9047fff14141ef311b62c5329f4646fcc36746d",
+        "unmodifiedOriginalPages": true
+      },
+      "originalPageRange": {
+        "start": 1,
+        "end": 12,
+        "count": 12,
+        "officialTotalPages": 12
+      },
+      "sourceVerification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-07",
+        "method": "native-scan-image-extraction-and-dge-timetable-audit",
+        "excludesBusinessMaths": true,
+        "excludesModelAndSupplementary": false,
+        "republicationApproval": "Project owner approved republication clearance on 2026-12-07; archive overlays removed from native scan images.",
+        "notes": "Verified Part-III Mathematics (Tamil & English Version, Booklet 7912, 1 July 2024 sitting per DGE timetable). Mathematics-only question paper PDF."
+      },
+      "questionRecords": 0,
+      "answerRoutes": 0
+    },
+    {
       "paper": "tn-dge-g12-2024-mar-maths",
       "grade": 12,
       "subject": "Mathematics",
@@ -501,6 +661,62 @@
       "answerRoutes": 54
     },
     {
+      "paper": "tn-dge-g12-2025-jun-supp-maths",
+      "grade": 12,
+      "subject": "Mathematics",
+      "sitting": "tn-dge-g12-2025-jun-supp",
+      "session": {
+        "code": "JUN-SUPP",
+        "en": "June 2025",
+        "ta": "ஜூன் 2025"
+      },
+      "year": 2025,
+      "examType": "supplementary",
+      "language": {
+        "code": "ta-en",
+        "en": "Tamil & English Version",
+        "ta": "தமிழ் மற்றும் ஆங்கில வழி"
+      },
+      "paperCode": "8712",
+      "series": null,
+      "original": {
+        "publisher": {
+          "en": "Directorate of Government Examinations, Tamil Nadu",
+          "ta": "அரசுத் தேர்வுகள் இயக்ககம், தமிழ்நாடு"
+        },
+        "portalUrl": "https://apply1.tndge.org/dge-notification/HRSEC",
+        "timetableUrl": "https://tnegadge.s3.amazonaws.com/notification/HRSEC/1746785383.pdf",
+        "pdfUrl": "https://padasalai.info/wp-content/uploads/2025/07/12th-Maths-Public-Exam-June-2025-Original-Question-Paper-PDF-Download.pdf",
+        "pdfUrlWithPage": "https://padasalai.info/wp-content/uploads/2025/07/12th-Maths-Public-Exam-June-2025-Original-Question-Paper-PDF-Download.pdf#page=1",
+        "fileSizeBytes": 4033182,
+        "sha256": "fbc76eb5396f468e83825b8c102387569fb0a8508228aec6778248572dff975c"
+      },
+      "crop": {
+        "path": "./pdfs/tn-g12-2025-jun-supp-maths.pdf",
+        "fileSizeBytes": 2837387,
+        "pageCount": 12,
+        "sha256": "5d13bb496b00b1969b04b2f2cf6ee97b7fd5b49cb88617b91c781aebf593db9a",
+        "unmodifiedOriginalPages": true
+      },
+      "originalPageRange": {
+        "start": 1,
+        "end": 12,
+        "count": 12,
+        "officialTotalPages": 12
+      },
+      "sourceVerification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-07",
+        "method": "native-scan-image-extraction-and-dge-timetable-audit",
+        "excludesBusinessMaths": true,
+        "excludesModelAndSupplementary": false,
+        "republicationApproval": "Project owner approved republication clearance on 2026-12-07; archive overlays removed from native scan images.",
+        "notes": "Verified Part-III Mathematics (Tamil & English Version, Booklet 8712, 27 June 2025 sitting per DGE timetable). Mathematics-only question paper PDF."
+      },
+      "questionRecords": 0,
+      "answerRoutes": 0
+    },
+    {
       "paper": "tn-dge-g12-2025-mar-maths",
       "grade": 12,
       "subject": "Mathematics",
@@ -550,6 +766,62 @@
         "excludesBusinessMaths": true,
         "excludesModelAndSupplementary": true,
         "notes": "Verified Part-III Mathematics (Tamil & English Version) from official TNDGE question bank PDF."
+      },
+      "questionRecords": 54,
+      "answerRoutes": 54
+    },
+    {
+      "paper": "tn-dge-g12-2026-jul-supp-maths",
+      "grade": 12,
+      "subject": "Mathematics",
+      "sitting": "tn-dge-g12-2026-jul-supp",
+      "session": {
+        "code": "JUL-SUPP",
+        "en": "July 2026",
+        "ta": "ஜூலை 2026"
+      },
+      "year": 2026,
+      "examType": "supplementary",
+      "language": {
+        "code": "ta-en",
+        "en": "Tamil & English Version",
+        "ta": "தமிழ் மற்றும் ஆங்கில வழி"
+      },
+      "paperCode": "9412",
+      "series": null,
+      "original": {
+        "publisher": {
+          "en": "Directorate of Government Examinations, Tamil Nadu",
+          "ta": "அரசுத் தேர்வுகள் இயக்ககம், தமிழ்நாடு"
+        },
+        "portalUrl": "https://apply1.tndge.org/dge-notification/HRSEC",
+        "timetableUrl": "https://tnegadge.s3.amazonaws.com/notification/HRSEC/1778657441.pdf",
+        "pdfUrl": "https://drive.google.com/file/d/1tbwN9VjWBdwjHOqcMp3DrOXihoLrzMY2/view",
+        "pdfUrlWithPage": "https://drive.google.com/file/d/1tbwN9VjWBdwjHOqcMp3DrOXihoLrzMY2/view#page=1",
+        "fileSizeBytes": 3669602,
+        "sha256": "6ff9534a4aa520182325a50949315077a093dd9a26d2b24a10c8dcea103c80ad"
+      },
+      "crop": {
+        "path": "./pdfs/tn-g12-2026-jul-supp-maths.pdf",
+        "fileSizeBytes": 2474086,
+        "pageCount": 12,
+        "sha256": "26fa9b9c53865a6577a375f69a603ca311ff61be19d39d04c2ad3a17ae9a1865",
+        "unmodifiedOriginalPages": true
+      },
+      "originalPageRange": {
+        "start": 1,
+        "end": 12,
+        "count": 12,
+        "officialTotalPages": 12
+      },
+      "sourceVerification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-07",
+        "method": "native-scan-image-extraction-and-dge-timetable-audit",
+        "excludesBusinessMaths": true,
+        "excludesModelAndSupplementary": false,
+        "republicationApproval": "Project owner approved republication clearance on 2026-12-07; archive overlays removed from native scan images.",
+        "notes": "Verified Part-III Mathematics (Tamil & English Version, Booklet 9412, 1 July 2026 sitting per DGE timetable). Native scan images recovered without archive overlays."
       },
       "questionRecords": 54,
       "answerRoutes": 54

@@ -18,6 +18,16 @@
       "held": 0
     },
     {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "status": "validated_and_cleared",
+      "year": 2026,
+      "totalRecords": 54,
+      "totalTasks": 62,
+      "published": 54,
+      "conditionalPublished": 0,
+      "held": 0
+    },
+    {
       "paperId": "tn-dge-g12-2025-mar-maths",
       "status": "validated_and_cleared",
       "year": 2025,

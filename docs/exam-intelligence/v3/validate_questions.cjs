@@ -8,9 +8,11 @@ const REPO = path.resolve(__dirname, '../../..');
 const V3 = path.join(REPO, 'docs/exam-intelligence/v3');
 const katex = require(path.join(REPO, 'site/assets/vendor/katex/katex.min.js'));
 const inventory = require(path.join(V3, 'EXAM_SOURCE_INVENTORY.json'));
+const suppWorkingFile = path.join(V3, 'SUPPLEMENTARY_PAPERS_WORKING.json');
 const working = {
   ...require(path.join(V3, 'MARCH_2026_WORKING.json')).records,
   ...require(path.join(V3, 'EARLIER_PAPERS_WORKING.json')).records,
+  ...(fs.existsSync(suppWorkingFile) ? require(suppWorkingFile).records : {}),
 };
 
 const OPT_EN_RE = /Option\s*\(([a-d])\)/i;
@@ -158,8 +160,10 @@ function validateSessionFile(filePath) {
 const args = process.argv.slice(2);
 const files = args.length
   ? args.map(a => path.resolve(a))
-  : ['2026-mar', '2025-mar', '2024-mar', '2023-mar', '2022-may']
-      .map(s => path.join(V3, 'questions', `${s}.json`));
+  : fs.readdirSync(path.join(V3, 'questions'))
+      .filter(name => name.endsWith('.json'))
+      .sort()
+      .map(name => path.join(V3, 'questions', name));
 
 for (const f of files) {
   validateSessionFile(f);

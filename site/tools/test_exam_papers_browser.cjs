@@ -217,7 +217,8 @@ async function checkChapterPayloads(page, url) {
           }
         }
       }
-      const statusCount = count => manifest.papers.filter(p => count(index.questions.filter(q => q.year === p.year && published.has(q.id)).length)).length;
+      const statusCount = count => manifest.papers.filter(p => count(index.questions.filter(q =>
+        (q.paperId ? q.paperId === p.id : (!p.id.endsWith('-supp-maths') && q.year === p.year)) && published.has(q.id)).length)).length;
       const url = srv.origin + '/site/exam-papers/';
       await checkSupplementarySession(browser, 10);
       const visibleFits = async (page, width) => {
@@ -409,6 +410,14 @@ async function checkChapterPayloads(page, url) {
             for (const paper of manifest.papers) {
               const route = paper.id.slice('tn-dge-g10-'.length, -'-maths'.length);
               await page.goto(url + '?' + new URLSearchParams({lang:locale, paper:route}));
+              if (paper.pdfOnly) {
+                const downloadLink = page.locator('.ep-paper-detail a[download]');
+                await downloadLink.waitFor();
+                assert.equal(await downloadLink.getAttribute('href'), pdfLinks.href(paper));
+                assert.equal(await downloadLink.getAttribute('download'), pdfLinks.filename(paper));
+                await page.locator('.ep-message').waitFor();
+                continue;
+              }
               await page.locator('.ep-question-link').first().waitFor();
               actual.push(...await page.locator('.ep-question-link').evaluateAll(rows => rows.map(r => r.dataset.examId)));
             }
@@ -478,7 +487,7 @@ async function checkChapterPayloads(page, url) {
           assert.equal(await page.locator('.ep-card').count(), 0, 'A locked site must keep its reviewer gate');
           await page.goto(url + '?class=12&mode=public&lang=ta');
           await page.locator('.ep-card').first().waitFor();
-          assert.equal(await page.locator('.ep-card').count(), 5, 'Explicit public links can open the published catalogue');
+          assert.equal(await page.locator('.ep-card').count(), publicG12.papers.length, 'Explicit public links can open the published catalogue');
 
           // Requests to Grade 12 are blocked before the reviewer authenticates.
           for (const asset of ['', 'manifest.json', 'pdfs/tn-g12-2026-mar-maths.pdf']) {
@@ -496,7 +505,7 @@ async function checkChapterPayloads(page, url) {
           assert.equal(unlockRes.status(), 200, 'Reviewer unlock failed');
           await page.goto(srv.origin + '/site/g12-preview/exam-papers/');
           await page.locator('.ep-card').first().waitFor();
-          assert.deepEqual(await page.locator('.ep-card').evaluateAll(els => els.map(e => Number(e.dataset.year))), [2026, 2025, 2024, 2023, 2022]);
+          assert.deepEqual(await page.locator('.ep-card').evaluateAll(els => els.map(e => Number(e.dataset.year))), publicG12.papers.map(p => p.year));
           const g12PdfAuth = await ctx.request.get(srv.origin + '/site/g12-preview/exam-papers/pdfs/tn-g12-2026-mar-maths.pdf');
           assert.equal(g12PdfAuth.status(), 200);
           assert.equal(g12PdfAuth.headers()['x-frame-options'], 'SAMEORIGIN');

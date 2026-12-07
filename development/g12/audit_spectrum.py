@@ -33,13 +33,16 @@ def fingerprint(prompt):
 
 
 def exam_records(textbook, textbook_reviews):
-    papers = [json.loads(path.read_text(encoding="utf-8")) for path in sorted(PAPERS.glob("20??-???.json"))]
+    papers = [json.loads(path.read_text(encoding="utf-8")) for path in sorted(PAPERS.glob("20??-*.json"))]
     source_metadata = json.loads((EXAM_SOURCE / "DIFFICULTY_METADATA.json").read_text(encoding="utf-8"))
     exceptions = {}
-    for path in ("EARLIER_PAPERS_WORKING.json", "MARCH_2026_WORKING.json"):
+    for path in ("EARLIER_PAPERS_WORKING.json", "MARCH_2026_WORKING.json", "SUPPLEMENTARY_PAPERS_WORKING.json"):
+        file = EXAM_SOURCE / path
+        if not file.exists():
+            continue
         exceptions.update({
             qid: row["sourceException"]
-            for qid, row in json.loads((EXAM_SOURCE / path).read_text(encoding="utf-8"))["records"].items()
+            for qid, row in json.loads(file.read_text(encoding="utf-8"))["records"].items()
             if row.get("sourceException")
         })
     rows = {}

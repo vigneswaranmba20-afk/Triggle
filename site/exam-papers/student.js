@@ -369,8 +369,8 @@ function paperCard(paper) {
   const actions = el('div', null, 'ep-card-actions');
   actions.append(practice, download);
   card.append(heading, actions);
-  if (Number.isInteger(summary?.worked) && summary.worked < summary.total) {
-    card.append(el('p', summary.worked ? t.partial : t.none, 'ep-card-status'));
+  if (paper.pdfOnly || summary?.pdfOnly || (Number.isInteger(summary?.worked) && summary.worked < summary.total)) {
+    card.append(el('p', summary?.worked ? t.partial : t.none, 'ep-card-status'));
   }
   return card;
 }
@@ -463,6 +463,7 @@ function paperPage(paper) {
   const grade12 = isGrade12();
   const questions = grade12 ? ordered(inPaper(paper)) : availableInPaper(paper);
   const header = el('details', null, 'ep-details ep-paper-detail');
+  if (paper.pdfOnly) header.open = true;
   header.append(el('summary', t.paperDetails), paperInfo(paper),
     el('p', `${t.marks(paper.marks)} · ${paper.durationLabel[lang]}`),
     el('p', grade12 ? t.g12.structure : t.g10Structure));
@@ -475,6 +476,11 @@ function paperPage(paper) {
   }
   header.append(el('p', t.attribution, 'ep-muted'));
   if (grade12) {
+    if (paper.pdfOnly || !questions.length) {
+      setPage(paperLabel(paper), [header, message(`${t.none}. ${t.paperOnly}`), internal(t.allPapers, {}, 'ep-text-link', true)],
+        [[examClass()], [t.allPapers, {}]]);
+      return;
+    }
     const index = titled('section', t.questionIndex, el('p', t.g12.count(paper.total, paper.tasks, paper.worked), 'ep-muted'),
       questionList(questions, paper));
     setPage(paperLabel(paper), [header, index, el('p', t.difficultyDescription, 'ep-muted'), internal(t.allPapers, {}, 'ep-text-link', true)],
@@ -912,7 +918,7 @@ async function fetchResource(key) {
   }
   const data = await json(`./papers/${key.slice('paper-'.length)}.json`);
   const { index, prompts } = data;
-  if (!Array.isArray(index?.questions) || !index.questions.length || index.chapters?.length !== 8 ||
+  if (!Array.isArray(index?.questions) || (!data.pdfOnly && !index.questions.length) || index.chapters?.length !== 8 ||
       !Array.isArray(index.practice) || !index.solutions || !prompts) throw new Error('Invalid question catalogue');
   return data;
 }
