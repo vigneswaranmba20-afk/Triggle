@@ -607,6 +607,71 @@ window.InfinityModels = (() => {
         };
       }
     },
+    // PRISM Chapter 5: equal-axis bounds are intentional (no stretched circles/conics).
+    prismCircleStandard: {
+      task: ['Change the centre, radius and angle. Watch P stay exactly r units from C.',
+        'மையம், ஆரம், கோணத்தை மாற்றுக. P எப்போதும் C-இலிருந்து r அலகுகளில் இருப்பதைக் காண்க.'],
+      params: [param(['Centre h','மையம் h'],-3,3,1,2),param(['Centre k','மையம் k'],-3,3,1,-1),
+        param(['Radius r','ஆரம் r'],1,5,1,3),param(['Angle (degrees)','கோணம் (பாகை)'],0,360,15,45)],
+      model([h,k,r,degrees]) {
+        const theta=degrees*pi/180;
+        const p=[h+r*Math.cos(theta),k+r*Math.sin(theta)], c=[h,k], q=[p[0],k];
+        const bracket=(symbol,value)=>'('+symbol+(value<0?'+'+Math.abs(value):value>0?'-'+value:'')+')^2';
+        const circle=Array.from({length:121},(_,i)=>[h+r*Math.cos(i*pi/60),k+r*Math.sin(i*pi/60)]);
+        return {bounds:[-9,9,-9,9],
+          lines:[line(circle),line([c,p],'secondary'),line([c,q,p],'secondary guide')],
+          points:[c,p],labels:[{point:c,text:'C'},{point:p,text:'P'}],
+          equations:[bracket('x',h)+'+'+bracket('y',k)+'='+r*r,
+            'C=('+h+','+k+'),\\quad CP=r='+r,
+            '(x_P-h)^2+(y_P-k)^2='+r*r],
+          state:['The triangle and the radius obey Pythagoras at every position.','ஒவ்வொரு நிலையிலும் முக்கோணமும் ஆரமும் பிதாகரஸ் தேற்றத்தை நிறைவு செய்கின்றன.']};
+      }
+    },
+    prismCircleGeneral: {
+      task: ['Change g, f and c. Make the squared radius positive, zero and negative.',
+        'g, f, c-ஐ மாற்றுக. ஆரத்தின் வர்க்கம் மிகை, பூச்சியம், குறை ஆகிய நிலைகளை உருவாக்குக.'],
+      params:[param(['g','g'],-3,3,1,-3),param(['f','f'],-3,3,1,2),param(['Constant c','மாறிலி c'],-12,18,1,-12)],
+      model([g,f,c]) {
+        const h=-g,k=-f,s=g*g+f*f-c;
+        const bracket=(symbol,value)=>'('+symbol+(value<0?'+'+Math.abs(value):value>0?'-'+value:'')+')^2';
+        const term=(coef,symbol)=>coef===0?'':(coef>0?'+':'-')+Math.abs(coef)+symbol;
+        const r=s>0?Math.sqrt(s):0;
+        const center=[h,k], p=[h+r,k];
+        return {bounds:[-10,10,-10,10],
+          lines:s>0?[line(Array.from({length:121},(_,i)=>[h+r*Math.cos(i*pi/60),k+r*Math.sin(i*pi/60)])),line([center,p],'secondary')]:[],
+          points:s>0?[center,p]:s===0?[center]:[],
+          labels:s>0?[{point:center,text:'C'},{point:p,text:'P'}]:s===0?[{point:center,text:'C'}]:[],
+          equations:['x^2+y^2'+term(2*g,'x')+term(2*f,'y')+term(c,'')+'=0',
+            bracket('x',h)+'+'+bracket('y',k)+'='+s,
+            'g^2+f^2-c='+s,
+            s>0?'C=('+h+','+k+'),\\quad r=\\sqrt{'+s+'}':s===0?'C=('+h+','+k+')':'\\text{No real point}'],
+          state:s>0?['Positive squared radius: real circle.','ஆரத்தின் வர்க்கம் மிகை: மெய் வட்டம்.']:
+            s===0?['Zero squared radius: a single point.','ஆரத்தின் வர்க்கம் பூச்சியம்: ஒரே புள்ளி.']:
+            ['Negative squared radius: no real points.','ஆரத்தின் வர்க்கம் குறை: மெய்ப் புள்ளிகள் இல்லை.']};
+      }
+    },
+    prismParabola: {
+      task: ['Change a, then move P along the curve. Compare PF and PQ and see the latus rectum change.',
+        'a-ஐ மாற்றி, P-ஐ வளைவரையில் நகர்த்துக. PF, PQ-ஐ ஒப்பிட்டு குவியநாணின் மாற்றத்தைக் காண்க.'],
+      params:[param(['Focal distance a','குவியத் தொலைவு a'],1,5,1,3),
+        param(['Vertical coordinate y','செங்குத்து ஆயத்தொலை y'],-6,6,.5,4)],
+      model([a,y]) {
+        const x=y*y/(4*a), p=[x,y], focus=[a,0], foot=[-a,y], vertex=[0,0];
+        const lr1=[a,2*a],lr2=[a,-2*a],limit=12;
+        const curveEnd=Math.min(limit,Math.sqrt(4*a*limit));
+        const curve=samples(t=>t*t/(4*a),-curveEnd,curveEnd).map(([t,x])=>[x,t]);
+        const labels=[{point:focus,text:'F'},{point:vertex,text:'V'}];
+        if(y!==0)labels.push({point:p,text:'P'});
+        labels.push({point:foot,text:'Q'});
+        return {bounds:[-limit,limit,-limit,limit],lines:[line([[-a,-limit],[-a,limit]],'secondary guide'),
+          line(curve),line([focus,p],'secondary'),line([foot,p],'secondary guide'),line([lr1,lr2],'guide')],
+          points:[focus,vertex,p,foot,lr1,lr2],labels,
+          equations:['y^2='+4*a+'x,\\quad x_{\\text{directrix}}=-'+a,
+            'PF=PQ='+rounded(x+a),'F=('+a+',0),\\quad L_1L_2='+4*a],
+          state:['Both measured distances agree. The latus rectum crosses the focus at right angles to the x-axis.',
+            'இரு தொலைவுகளும் சமம். குவியநாண் x-அச்சுக்குச் செங்குத்தாகக் குவியம் வழியே செல்கிறது.']};
+      }
+    },
     parabola: {
       task: ['Move the chosen point up and down. Compare its distances to the focus and the directrix.',
         'தேர்ந்தெடுத்த புள்ளியை மேலும் கீழும் நகர்த்தவும். குவியத்திற்கும் இயக்குவரைக்கும் உள்ள தொலைவுகளை ஒப்பிடுக.'],

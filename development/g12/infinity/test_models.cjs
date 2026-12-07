@@ -375,3 +375,22 @@ for (let degrees=-180;degrees<=180;degrees+=15) {
   assert(Math.abs(angle)<=90);
 }
 console.log('PASS PRISM V3 all inverse-graph slider positions, reciprocal modes, exact endpoints and angle folding');
+
+// PRISM Chapter 5: exhaustive supported slider states.
+for(let h=-3;h<=3;h++) for(let k=-3;k<=3;k++) for(let r=1;r<=5;r++) for(let a=0;a<=360;a+=15){
+  const m=scenes.prismCircleStandard.model([h,k,r,a]);
+  const [x,y]=m.points[1]; near((x-h)**2+(y-k)**2,r*r);
+  for(const [u,v] of m.lines[0].points)near((u-h)**2+(v-k)**2,r*r);
+}
+for(let g=-3;g<=3;g++) for(let f=-3;f<=3;f++) for(let c=-12;c<=18;c++){
+  const m=scenes.prismCircleGeneral.model([g,f,c]),s=g*g+f*f-c;
+  assert.equal(m.points.length,s>0?2:s===0?1:0);
+  if(s>0)for(const [x,y] of m.lines[0].points)near(x*x+y*y+2*g*x+2*f*y+c,0);
+}
+for(let a=1;a<=5;a++)for(let y=-6;y<=6;y+=.5){
+  const m=scenes.prismParabola.model([a,y]), [focus,vertex,p,q,l1,l2]=m.points;
+  near(Math.hypot(p[0]-focus[0],p[1]-focus[1]),Math.hypot(p[0]-q[0],p[1]-q[1]));
+  near(p[1]**2,4*a*p[0]); near(Math.hypot(l1[0]-l2[0],l1[1]-l2[1]),4*a);
+  for(const [x,y] of m.lines[1].points)near(y*y,4*a*x);
+}
+console.log('PASS PRISM Chapter 5 circle and parabola slider geometry, degenerate cases and focus/directrix distances');

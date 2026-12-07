@@ -73,3 +73,14 @@ for a in [-2,-1,0,1,2]:
                 expected += sp.sign(a)*sp.pi
         assert abs(float(total-expected)) < 1e-12, (a,b)
 print("PASS: Chapter 4 principal values, reciprocal ranges and positive/negative tangent-sum branches")
+
+# Chapter 5: examples and degenerate circles, plus focus/directrix and latus rectum.
+assert sp.expand((x-2)**2+(y+1)**2-25).subs({x:7,y:-1}) == 0
+assert sp.expand((x-3)**2+(y+2)**2-25-(x*x+y*y-6*x+4*y-12)) == 0
+assert sp.expand((x+2)**2+(y-3)**2-16-(x*x+y*y+4*x-6*y-3)) == 0
+a = sp.symbols("a", positive=True)
+assert sp.expand((x+a)**2-((x-a)**2+y*y)) == 4*a*x-y*y
+assert sp.sqrt((3-3)**2+6**2) == abs(3+3)
+assert sp.sqrt((5-5)**2+10**2) == abs(5+5)
+assert 2*3-(-2*3)==12 and 2*5-(-2*5)==20
+print("PASS: PRISM Chapter 5 exact equations, examples and focus/directrix derivation")
