@@ -238,9 +238,10 @@ async function checkPublic(base, browser) {
       assert.equal(await page.locator('#epSolution li').count(), record.steps.length);
       assert.equal(await page.locator('#epSolution [data-math-error]').count(), 0, id);
       assert.equal(await page.locator('.ep-final p').textContent(), record.answer[lang]);
-      await page.waitForFunction(() => Boolean(window.TriggleEcho));
       const textbookRoute = page.locator('.ep-lesson .ep-textbook-route');
       const mappings = textbookMatches[id]?.mappings;
+      await page.waitForFunction(() => Boolean(window.TriggleEchoIndex));
+      if (mappings) await textbookRoute.waitFor({ state: 'attached' });
       assert.equal(await textbookRoute.count(), Number(Boolean(mappings)), `${id} textbook route`);
       if (mappings) {
         assert.deepEqual(await textbookRoute.locator('a.ep-primary').evaluateAll(links => links.map(link => link.getAttribute('href'))),
