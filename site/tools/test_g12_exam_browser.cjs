@@ -17,6 +17,7 @@ const pilot = require('../../docs/exam-intelligence/v3/MARCH_2026_WORKING.json')
 const earlier = require('../../docs/exam-intelligence/v3/EARLIER_PAPERS_WORKING.json');
 const working = { ...pilot.records, ...earlier.records };
 const pdfLinks = require('../exam-papers/pdf-links.js');
+const { checkSupplementarySession } = require('./exam_supplementary_test_support.cjs');
 const publicManifest = require('../exam-papers/g12/manifest.json');
 const widths = [320, 360, 390, 412, 768, 1280];
 const releaseLevels = {};
@@ -330,6 +331,7 @@ async function checkHeldSafeguard(base, browser) {
       { cwd: repo });
     heldServer = await server(tmp);
     browser = await chromium.launch({ ...launchOptions(), ...(process.env.CHROMIUM_PATH ? {} : { channel: 'chromium' }) });
+    await checkSupplementarySession(browser, 12);
     await checkPublic(publicServer.base + '/' + exam, browser);
     await checkHeldSafeguard(heldServer.base + '/' + exam, browser);
     console.log(`PASS five public Grade 12 papers, ${Object.keys(textbookMatches).length} bilingual textbook links, 12 chapters, cleared public maths (${Object.keys(working).length} × 2), 7 original figures, 6 widths at 200%, clearance hold guard, filters, progress and retry`);

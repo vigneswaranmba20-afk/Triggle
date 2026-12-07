@@ -8,9 +8,10 @@
 
   function asset(paper) {
     const pdf = paper?.mathsOnlyPdf;
-    const match = /^\.\/pdfs\/tn-g(10|12)-(20\d{2})-(mar|may)-maths\.pdf$/.exec(pdf?.path || '');
+    const match = /^\.\/pdfs\/tn-g(10|12)-(20\d{2})-(mar|may|(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)-supp)-maths\.pdf$/.exec(pdf?.path || '');
     if (!match || Number(match[1]) !== paper.grade || Number(match[2]) !== paper.year ||
-        match[3] !== paper.session.code.toLowerCase() ||
+        match[3] !== paper.session?.code?.toLowerCase() ||
+        paper.id !== `tn-dge-g${match[1]}-${match[2]}-${match[3]}-maths` ||
         !Number.isInteger(pdf.pageCount) || pdf.pageCount < 1 ||
         pdf.pageCount !== paper.pageRange.count ||
         pdf.pageCount !== paper.pageRange.end - paper.pageRange.start + 1 ||

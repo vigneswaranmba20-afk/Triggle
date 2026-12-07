@@ -1,6 +1,7 @@
 'use strict';
 window.TriggleExamCopy = {
   en: {
+    supplementary: 'Supplementary',
     g10Structure: 'Part I: all 14 one-mark questions. Parts II and III: answer any ten in each part, including Q28 and Q42 respectively. Part IV: choose one alternative for Q43 and one for Q44.',
     difficulty: { easy: 'Easy', moderate: 'Moderate', challenging: 'Challenging' },
     estimatedDifficulty: 'Estimated difficulty',
@@ -81,6 +82,7 @@ window.TriggleExamCopy = {
     noMedium: 'This question is unavailable in English. Read the original in the official PDF.',
   },
   ta: {
+    supplementary: 'துணைத்தேர்வு',
     g10Structure: 'பகுதி I: 14 ஒரு மதிப்பெண் வினாக்களுக்கும் விடையளிக்கவும். பகுதிகள் II, III: முறையே வினா 28, 42 உட்பட தலா பத்து வினாக்களுக்கு விடையளிக்கவும். பகுதி IV: வினா 43, 44 இரண்டிலும் தலா ஒரு மாற்று வினாவைத் தேர்ந்தெடுக்கவும்.',
     difficulty: { easy: 'எளிது', moderate: 'நடுத்தரம்', challenging: 'சவாலானது' },
     estimatedDifficulty: 'மதிப்பிடப்பட்ட சிரம நிலை',

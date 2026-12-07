@@ -83,7 +83,8 @@ def main():
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
     canonical = json.loads(CANONICAL.read_text(encoding="utf-8"))["records"]
-    papers = {p["year"]: p for p in json.loads((PUBLIC / "manifest.json").read_text())["papers"]}
+    manifest_papers = json.loads((PUBLIC / "manifest.json").read_text())["papers"]
+    papers = {p["year"]: p for p in manifest_papers if not p["id"].endswith("-supp-maths")}
     review = json.loads((HERE / "reviewed-content.json").read_text(encoding="utf-8"))
     if args.sources:
         official_pages(papers, args.sources)
@@ -183,11 +184,18 @@ def main():
         ids = {q["id"] for q in group}
         overview.append(dict(chapter, total=len(ids), worked=len(ids.intersection(contract["available"]))))
         payloads[f"chapters/{num}.json"] = pack(group, [r for r in review["practice"] if r["references"][0] in ids])
+    questions_by_paper = {}
+    for row in questions:
+        paper_id = row["paperId"] if "paperId" in row else papers[row["year"]]["id"]
+        questions_by_paper.setdefault(paper_id, []).append(row)
     paper_counts = {}
-    for year in PAGE_GROUPS:
-        group = [q for q in questions if q["year"] == year]
-        payloads[f"papers/{year}.json"] = pack(group, [])
-        paper_counts[year] = {"total": len(group), "worked": sum(q["id"] in contract["available"] for q in group)}
+    for paper in sorted(manifest_papers, key=lambda row: row["year"]):
+        paper_id = paper["id"]
+        group = questions_by_paper[paper_id]
+        key = (paper_id.removeprefix("tn-dge-g10-").removesuffix("-maths")
+               if paper_id.endswith("-supp-maths") else paper["year"])
+        payloads[f"papers/{key}.json"] = pack(group, [])
+        paper_counts[key] = {"total": len(group), "worked": sum(q["id"] in contract["available"] for q in group)}
     payloads["chapters/overview.json"] = dict(chapters=overview, papers=paper_counts)
     for name, data in payloads.items():
         rendered = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
