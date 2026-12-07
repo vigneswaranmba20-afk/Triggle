@@ -33,7 +33,7 @@
     // Example 7.1
     {
       n: 1,
-      ref: makeRef(250, 256, 264, 270),
+      ref: makeRef(249, 255, 263, 269),
       title: { en: 'Area of a Triangular Field and Cost of Levelling (Heron’s Formula)', ta: 'முக்கோண வயலின் பரப்பளவு மற்றும் சமப்படுத்தும் செலவு (ஹெரான் சூத்திரம்)' },
       q: {
         en: 'The lengths of sides of a triangular field are 28 m, 15 m and 41 m. Calculate the area of the field. Find the cost of levelling the field at the rate of ₹ 20 per m².',
@@ -74,7 +74,7 @@
     // Example 7.2
     {
       n: 2,
-      ref: makeRef(251, 257, 265, 271),
+      ref: makeRef(250, 256, 264, 270),
       title: { en: 'Comparing Areas of Triangular Plots with Equal Perimeter', ta: 'சம சுற்றளவு கொண்ட முக்கோண மனைகளின் பரப்பளவுகளை ஒப்பிடுதல்' },
       q: {
         en: 'Three different triangular plots are available for sale in a locality. Each plot has a perimeter of 120 m. The side lengths are: Right-angled (30 m, 40 m, 50 m), Acute-angled (35 m, 40 m, 45 m), Equilateral (40 m, 40 m, 40 m). Help the buyer to decide which among these will be more spacious.',
@@ -83,7 +83,7 @@
       diagram: { kind: 'mensuration', example: '7.2' },
       dataTable: {
         headers: ['Shape of plot', 'Perimeter', 'Length of sides'],
-        headersTa: ['மனையின் வடிவம்', 'சுற்றளவு', 'பக்கங்களின் நீளம்'],
+        ta: { headers: ["மனையின் வடிவம்", "சுற்றளவு", "பக்கங்களின் நீளம்"], rows: [["செங்கோண முக்கோணம்", "120 மீ", "30 மீ, 40 மீ, 50 மீ"], ["குறுங்கோண முக்கோணம்", "120 மீ", "35 மீ, 40 மீ, 45 மீ"], ["சமபக்க முக்கோணம்", "120 மீ", "40 மீ, 40 மீ, 40 மீ"]] },
         rows: [
           ['Right angled triangle', '120 m', '30 m, 40 m, 50 m'],
           ['Acute angled triangle', '120 m', '35 m, 40 m, 45 m'],
@@ -125,7 +125,7 @@
     // Example 7.3
     {
       n: 3,
-      ref: makeRef(251, 257, 266, 272),
+      ref: makeRef(252, 258, 266, 272),
       title: { en: 'Area of a Rhombus Field Using Heron’s Formula', ta: 'சாய்சதுர வயலின் பரப்பளவு (ஹெரான் சூத்திரம்)' },
       q: {
         en: 'A farmer has a field in the shape of a rhombus. The perimeter of the field is 400 m and one of its diagonals is 120 m. He wants to divide the field into two equal parts to grow two different types of vegetables. Find the area of the field.',
@@ -167,7 +167,7 @@
     // Example 7.4
     {
       n: 4,
-      ref: makeRef(254, 260, 268, 274),
+      ref: makeRef(254, 260, 269, 275),
       title: { en: 'TSA and LSA of a Cuboid', ta: 'கனசெவ்வகத்தின் மொத்தப் புறப்பரப்பு மற்றும் பக்கப் புறப்பரப்பு' },
       q: {
         en: 'Find the TSA and LSA of a cuboid whose length, breadth and height are 7.5 m, 3 m and 5 m respectively.',
@@ -209,7 +209,7 @@
     // Example 7.5
     {
       n: 5,
-      ref: makeRef(254, 260, 269, 275),
+      ref: makeRef(255, 261, 269, 275),
       title: { en: 'Cost of Renovating Floor and Four Walls of a Hall', ta: 'கூடத்தின் தரை மற்றும் நான்கு சுவர்களைப் புதுப்பிக்க ஆகும் செலவு' },
       q: {
         en: 'The length, breadth and height of a hall are 25 m, 15 m and 5 m respectively. Find the cost of renovating its floor and four walls at the rate of ₹80 per m².',
@@ -250,7 +250,7 @@
     // Example 7.6
     {
       n: 6,
-      ref: makeRef(255, 261, 270, 276),
+      ref: makeRef(256, 262, 271, 277),
       title: { en: 'TSA and LSA of a Cube', ta: 'கனசதுரத்தின் மொத்தப் புறப்பரப்பு மற்றும் பக்கப் புறப்பரப்பு' },
       q: {
         en: 'Find the Total Surface Area and Lateral Surface Area of the cube, whose side is 5 cm.',
@@ -286,7 +286,7 @@
     // Example 7.7
     {
       n: 7,
-      ref: makeRef(256, 262, 270, 276),
+      ref: makeRef(256, 262, 271, 277),
       title: { en: 'Finding LSA of a Cube from Its TSA', ta: 'கனசதுரத்தின் TSA-இலிருந்து LSA காணுதல்' },
       q: {
         en: 'A cube has the Total Surface Area of 486 cm². Find its lateral surface area.',
@@ -363,7 +363,7 @@
     // Example 7.9
     {
       n: 9,
-      ref: makeRef(259, 265, 273, 279),
+      ref: makeRef(259, 265, 274, 280),
       title: { en: 'Volume of 10 Cuboids with Unit Conversion', ta: 'அலகு மாற்றத்துடன் 10 கனசெவ்வகங்களின் கனஅளவு' },
       q: {
         en: 'The length, breadth and height of a cuboid is 120 mm, 10 cm and 8 cm respectively. Find the volume of 10 such cuboids.',
@@ -439,7 +439,7 @@
     // Example 7.11
     {
       n: 11,
-      ref: makeRef(260, 266, 274, 280),
+      ref: makeRef(260, 266, 275, 281),
       title: { en: 'Capacity of a Fish Tank in Litres', ta: 'மீன் தொட்டியின் கொள்ளளவை லிட்டரில் காணுதல்' },
       q: {
         en: 'The dimensions of a fish tank are 3.8 m × 2.5 m × 1.6 m. How many litres of water can it hold?',
@@ -483,33 +483,33 @@
       difficulty: { level: 'easy', basis: 'Converting 1 m = 100 cm and dividing carton volume by box volume.' },
       steps: [
         step(
-          'Quick Solution Plan: Convert 1 m = 100 cm, then divide the carton volume by one sweet box volume, cancelling common factors before multiplying.',
-          'விரைவுத் தீர்வு: 1 மீ = 100 செ.மீ என மாற்றி, அட்டைப்பெட்டியின் கனஅளவை ஒரு இனிப்புப் பெட்டியின் கனஅளவால் வகுக்கவும்.',
-          'Number of boxes = (100 × 88 × 63) / (22 × 18 × 10)',
-          '\\text{Number of boxes} = \\dfrac{100 \\times 88 \\times 63}{22 \\times 18 \\times 10}'
+          'Quick Solution Plan: Convert 1 m = 100 cm, then divide the carton volume by one sweet box volume to get the textbook’s capacity by volume.',
+          'விரைவுத் தீர்வு: 1 மீ = 100 செ.மீ என மாற்றி, அட்டைப்பெட்டியின் கனஅளவை ஒரு இனிப்புப் பெட்டியின் கனஅளவால் வகுத்து, கனஅளவின் அடிப்படையிலான கொள்ளளவைக் காண்க.',
+          'Volume ratio = (100 × 88 × 63) / (22 × 18 × 10)',
+          '\\text{Volume ratio} = \\dfrac{100 \\times 88 \\times 63}{22 \\times 18 \\times 10}'
         ),
         step(
-          'Cancel cleanly: 100/10 = 10, 88/22 = 4, and 63/18 = 7/2.',
-          'சுருக்க: 100/10 = 10, 88/22 = 4, 63/18 = 7/2.',
-          '10 × 4 × (7/2) = 140 boxes',
+          'Cancel the common factors to obtain the volume ratio. Let N be the number of boxes packed with their faces parallel to the carton walls.',
+          'பொதுக் காரணிகளை நீக்கிக் கனஅளவுகளின் விகிதத்தைக் காண்க. அட்டைப்பெட்டியின் பக்கங்களுக்கு இணையாக அடுக்கப்படும் பெட்டிகளின் எண்ணிக்கை N என்க.',
+          '10 × 4 × (7/2) = 140',
           '\\dfrac{100 \\times 88 \\times 63}{22 \\times 18 \\times 10} = 10 \\times 4 \\times \\dfrac{7}{2} = 140'
         ),
         step(
-          'Understand Deeply — Keeping numerator and denominator factored lets us cancel 88/22 = 4 and 63/18 = 3.5 directly without computing 554,400 ÷ 3,960.',
-          'ஆழமாகப் புரிந்துகொள்ளுங்கள் — பெருக்காமல் வகுத்தலிலேயே சுருக்குவதால் 140 என மிக எளிதாக விடை கிடைக்கிறது.',
-          '140 boxes',
-          '140\\text{ boxes}'
+          'Understand Deeply — The volume ratio gives an upper bound. To fit 140 boxes, they would have to fill the entire carton. If the boxes are aligned with the carton walls, a line from the bottom to the top through the boxes crosses lengths of 10, 18 or 22 cm. These even lengths cannot add up to the carton height of 63 cm.',
+          'ஆழமாகப் புரிந்துகொள்ளுங்கள் — கனஅளவுகளின் விகிதம் அதிகபட்ச வரம்பைத் தருகிறது. 140 பெட்டிகள் பொருந்தினால் அவை முழு அட்டைப்பெட்டியையும் நிரப்ப வேண்டும். பெட்டிகளை அட்டைப்பெட்டியின் பக்கங்களுக்கு இணையாக அடுக்கினால், அடியிலிருந்து மேல் வரை செல்லும் ஒரு கோடு 10, 18 அல்லது 22 செ.மீ நீளமுள்ள பகுதிகளைக் கடக்கும். இந்த இரட்டை எண்களின் கூட்டுத்தொகை 63 செ.மீ ஆக முடியாது.',
+          '63 is odd; 10, 18 and 22 are even.',
+          '63=2\\cdot31+1'
         )
       ],
-      answer: '140 sweet boxes',
-      answerTa: '140 இனிப்புப் பெட்டிகள்',
-      answerLatex: '140'
+      answer: 'The textbook’s volume ratio is 140. In a wall-aligned arrangement, fewer than 140 boxes fit.',
+      answerTa: 'பாடநூலில் கொடுக்கப்பட்ட கனஅளவுகளின் விகிதம் 140. பக்கங்களுக்கு இணையாக அடுக்கும்போது 140-ஐ விடக் குறைவான பெட்டிகளே பொருந்தும்.',
+      answerLatex: 'N<140'
     },
 
     // Example 7.13
     {
       n: 13,
-      ref: makeRef(261, 267, 275, 281),
+      ref: makeRef(261, 267, 276, 282),
       title: { en: 'Volume of a Cube of Side 10 cm', ta: '10 செ.மீ பக்க அளவு கொண்ட கனசதுரத்தின் கனஅளவு' },
       q: {
         en: 'Find the volume of a cube whose side is 10 cm.',
@@ -545,7 +545,7 @@
     // Example 7.14
     {
       n: 14,
-      ref: makeRef(261, 267, 275, 281),
+      ref: makeRef(261, 267, 276, 282),
       title: { en: 'Side Length of a Cubical Tank Holding 64,000 Litres', ta: '64,000 லிட்டர் கொள்ளளவு கொண்ட கனசதுரத் தொட்டியின் பக்க அளவு' },
       q: {
         en: 'A cubical tank can hold 64,000 litres of water. Find the length of its side in metres.',
@@ -580,7 +580,7 @@
     // Example 7.15
     {
       n: 15,
-      ref: makeRef(261, 267, 276, 282),
+      ref: makeRef(261, 267, 277, 283),
       title: { en: 'Melting a Metallic Cube into a Cuboid', ta: 'உலோகக் கனசதுரத்தை உருக்கி கனசெவ்வகமாக மாற்றுதல்' },
       q: {
         en: 'The side of a metallic cube is 12 cm. It is melted and formed into a cuboid whose length and breadth are 18 cm and 16 cm respectively. Find the height of the cuboid.',

@@ -33,7 +33,7 @@
     // Example 9.1
     {
       n: 1,
-      ref: makeRef(295, 301, 311, 317),
+      ref: makeRef(297, 303, 314, 320),
       title: { en: 'Probability of Rolling a Number Greater Than 4', ta: 'பகடையில் 4-ஐ விடப் பெரிய எண் கிடைப்பதற்கான நிகழ்தகவு' },
       q: {
         en: 'When a dice is rolled, find the probability to get the number which is greater than 4.',
@@ -68,7 +68,7 @@
     // Example 9.2
     {
       n: 2,
-      ref: makeRef(297, 303, 313, 319),
+      ref: makeRef(297, 303, 314, 320),
       title: { en: 'Relative Frequencies of Office Commute Modes', ta: 'அலுவலகப் பணியாளர்களின் பயண முறைகளின் ஒப்புமை நிகழ்வெண்கள்' },
       q: {
         en: 'In an office, where 42 staff members work, 7 staff members use cars, 20 staff members use two-wheelers and the remaining 15 staff members use cycles. Find the relative frequencies.',
@@ -111,7 +111,7 @@
       },
       dataTable: {
         headers: ['Match', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10'],
-        headersTa: ['போட்டி', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10'],
+        ta: { headers: ["போட்டி", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"], rows: [["அணி I", 200, 122, 111, 88, 156, 184, 99, 199, 121, 156], ["அணி II", 143, 123, 156, 92, 164, 72, 100, 201, 98, 157]] },
         rows: [
           ['Team I', 200, 122, 111, 88, 156, 184, 99, 199, 121, 156],
           ['Team II', 143, 123, 156, 92, 164, 72, 100, 201, 98, 157]
@@ -146,11 +146,15 @@
     // Example 9.4
     {
       n: 4,
-      ref: makeRef(300, 306, 316, 322),
+      ref: makeRef(300, 306, 317, 323),
       title: { en: 'Complementary Event: Probability It Will Not Rain', ta: 'நிரப்பு நிகழ்ச்சி: மழை பெய்யாமல் இருப்பதற்கான நிகழ்தகவு' },
       q: {
         en: 'The probability that it will rain tomorrow is 91/100. What is the probability that it will not rain tomorrow?',
         ta: 'நாளை மழை பெய்வதற்கான நிகழ்தகவு 91/100 எனில், மழை பெய்யாமல் இருப்பதற்கான நிகழ்தகவு என்ன?'
+      },
+      questionMath: {
+        en: ['The probability that it will rain tomorrow is ', { latex: '\\frac{91}{100}', fallback: '91/100' }, '. What is the probability that it will not rain tomorrow?'],
+        ta: ['நாளை மழை பெய்வதற்கான நிகழ்தகவு ', { latex: '\\frac{91}{100}', fallback: '91/100' }, ' எனில், மழை பெய்யாமல் இருப்பதற்கான நிகழ்தகவு என்ன?']
       },
       difficulty: { level: 'easy', basis: 'Using P(E′) = 1 − P(E).' },
       steps: [
@@ -181,7 +185,7 @@
     // Example 9.5
     {
       n: 5,
-      ref: makeRef(301, 307, 317, 323),
+      ref: makeRef(301, 307, 318, 324),
       title: { en: 'Probability of Centum Scorers in Mathematics and Not in Science', ta: 'கணிதத்தில் முழு மதிப்பெண் மற்றும் அறிவியலில் முழு மதிப்பெண் அல்லாத நிகழ்தகவு' },
       q: {
         en: 'In a recent year, of the 1184 centum scorers in various subjects in tenth standard public exams, 233 were in mathematics, 125 in social science and 106 in science. If one of the students is selected at random, find the probability of that selected student (i) is a centum scorer in Mathematics (ii) is not a centum scorer in Science.',

@@ -33,7 +33,7 @@
     // Example 5.1
     {
       n: 1,
-      ref: makeRef(189, 195, 201, 207),
+      ref: makeRef(191, 197, 203, 209),
       title: { en: 'Identifying Quadrants of Given Points', ta: 'கொடுக்கப்பட்ட புள்ளிகளின் கால்பகுதியைக் கண்டறிதல்' },
       q: {
         en: 'In which quadrant do the following points lie? (a) (3, −8) (b) (−1, −3) (c) (2, 5) (d) (−7, 3).',
@@ -104,7 +104,7 @@
     // Example 5.3
     {
       n: 3,
-      ref: makeRef(191, 197, 203, 209),
+      ref: makeRef(192, 198, 205, 211),
       title: { en: 'Plotting Vertices and Identifying a Rectangle', ta: 'புள்ளிகளைக் குறித்து உருவாகும் வடிவத்தைக் கண்டறிதல்' },
       q: {
         en: 'Plot the following points A(2, 1.5), B(−2, 1.5), C(−2, −1.5), D(2, −1.5) in the Cartesian plane. Discuss the type of the diagram by joining all the points taken in order.',
@@ -140,7 +140,7 @@
     // Example 5.4
     {
       n: 4,
-      ref: makeRef(198, 204, 210, 216),
+      ref: makeRef(198, 204, 212, 218),
       title: { en: 'Distance Between (−4, 3) and (2, −3)', ta: '(−4, 3) மற்றும் (2, −3) புள்ளிகளுக்கு இடைப்பட்ட தொலைவு' },
       q: {
         en: 'Find the distance between the points (−4, 3) and (2, −3).',
@@ -175,7 +175,7 @@
     // Example 5.5
     {
       n: 5,
-      ref: makeRef(198, 204, 211, 217),
+      ref: makeRef(198, 204, 212, 218),
       title: { en: 'Collinearity Using Distance Formula', ta: 'தொலைவுச் சூத்திரம் மூலம் ஒரே நேர்க்கோட்டில் அமையும் புள்ளிகள்' },
       q: {
         en: 'Show that the points A(3, 1), B(6, 4) and C(8, 6) lie on a straight line.',
@@ -210,7 +210,7 @@
     // Example 5.6
     {
       n: 6,
-      ref: makeRef(199, 205, 211, 217),
+      ref: makeRef(199, 205, 212, 218),
       title: { en: 'Verifying a Right-Angled Triangle', ta: 'செங்கோண முக்கோணத்தின் முனைகள் எனக் காட்டுதல்' },
       q: {
         en: 'Show that the points A(7, 10), B(−2, 5), C(3, −4) are the vertices of a right-angled triangle.',
@@ -251,7 +251,7 @@
     // Example 5.7
     {
       n: 7,
-      ref: makeRef(199, 205, 212, 218),
+      ref: makeRef(200, 206, 213, 219),
       title: { en: 'Verifying Vertices of a Parallelogram', ta: 'இணைகரத்தின் முனைகள் எனக் காட்டுதல்' },
       q: {
         en: 'Show that the points A(−4, −3), B(3, 1), C(3, 6), D(−4, 2) taken in that order form the vertices of a parallelogram.',
@@ -286,7 +286,7 @@
     // Example 5.8
     {
       n: 8,
-      ref: makeRef(200, 206, 212, 218),
+      ref: makeRef(200, 206, 213, 219),
       title: { en: 'Distance from (7, 3) to a Point on the x-Axis', ta: '(7, 3)-க்கும் x-அச்சின் மீதுள்ள புள்ளிக்கும் இடைப்பட்ட தொலைவு' },
       q: {
         en: 'Calculate the distance between the points A(7, 3) and B which lies on the x-axis whose abscissa is 11.',
@@ -321,7 +321,7 @@
     // Example 5.9
     {
       n: 9,
-      ref: makeRef(200, 206, 213, 219),
+      ref: makeRef(201, 207, 214, 220),
       title: { en: 'Finding Unknown Coordinate from Equal Distances PQ = QR', ta: 'PQ = QR எனில் தெரியாத ஆயத்தொலை a காணுதல்' },
       q: {
         en: 'Find the value of ‘a’ such that PQ = QR where P, Q, and R are the points whose coordinates are (6, −1), (1, 3) and (a, 8) respectively.',
@@ -356,7 +356,7 @@
     // Example 5.10
     {
       n: 10,
-      ref: makeRef(201, 207, 213, 219),
+      ref: makeRef(201, 207, 214, 220),
       title: { en: 'Point on Positive x-Axis Dividing AB in Ratio 1 : 2', ta: 'AB-ஐ 1 : 2 என்ற விகிதத்தில் பிரிக்கும் x-அச்சுப் புள்ளி' },
       q: {
         en: 'Let A(2, 2), B(8, −4) be two given points in a plane. If a point P lies on the X-axis (in positive side), and divides AB in the ratio 1 : 2, then find the coordinates of P.',
@@ -391,7 +391,7 @@
     // Example 5.11
     {
       n: 11,
-      ref: makeRef(202, 208, 214, 220),
+      ref: makeRef(202, 208, 215, 221),
       title: { en: 'Showing (4, 3) is the Centre of a Circle', ta: '(4, 3) ஒரு வட்டத்தின் மையம் எனக் காட்டுதல்' },
       q: {
         en: 'Show that (4, 3) is the centre of the circle passing through the points (9, 3), (7, −1), (−1, 3). Also find its radius.',
@@ -426,7 +426,7 @@
     // Example 5.12
     {
       n: 12,
-      ref: makeRef(205, 211, 218, 224),
+      ref: makeRef(205, 211, 219, 225),
       title: { en: 'Finding One Endpoint of a Diameter from Centre and Other End', ta: 'வட்ட மையம் மற்றும் விட்டத்தின் ஒரு முனையிலிருந்து மறு முனை காணுதல்' },
       q: {
         en: 'The point (3, −4) is the centre of a circle. If AB is a diameter of the circle and B is (5, −6), find the coordinates of A.',
@@ -461,7 +461,7 @@
     // Example 5.13
     {
       n: 13,
-      ref: makeRef(206, 212, 218, 224),
+      ref: makeRef(206, 212, 219, 225),
       title: { en: 'Finding Missing Coordinates in a Parallelogram', ta: 'இணைகரத்தின் முனைகளில் தெரியாத x, y காணுதல்' },
       q: {
         en: 'If (x, 3), (6, y), (8, 2) and (9, 4) are the vertices of a parallelogram taken in order, then find the value of x and y.',
@@ -497,7 +497,7 @@
     // Example 5.14
     {
       n: 14,
-      ref: makeRef(206, 212, 219, 225),
+      ref: makeRef(206, 212, 220, 226),
       title: { en: 'Dividing a Line Segment into Four Equal Parts', ta: 'ஒரு கோட்டுத்துண்டை நான்கு சமபாகங்களாகப் பிரிக்கும் புள்ளிகள்' },
       q: {
         en: 'Find the points which divide the line segment joining A(−11, 4) and B(9, 8) into four equal parts.',
@@ -539,7 +539,7 @@
     // Example 5.15
     {
       n: 15,
-      ref: makeRef(207, 213, 220, 226),
+      ref: makeRef(207, 213, 221, 227),
       title: { en: 'Finding Vertices of a Triangle from Its Midpoints', ta: 'பக்கங்களின் நடுப்புள்ளிகளிலிருந்து முக்கோணத்தின் முனைகள் காணுதல்' },
       q: {
         en: 'The mid-points of the sides of a triangle are (5, 1), (3, −5) and (−5, −1). Find the coordinates of the vertices of the triangle.',
@@ -580,7 +580,7 @@
     // Example 5.16
     {
       n: 16,
-      ref: makeRef(210, 216, 222, 228),
+      ref: makeRef(210, 216, 224, 230),
       title: { en: 'Points of Trisection of a Line Segment', ta: 'கோட்டுத்துண்டின் முப்பிரிவுப் புள்ளிகள்' },
       q: {
         en: 'Find the points of trisection of the line segment joining (−2, −1) and (4, 8).',
@@ -615,7 +615,7 @@
     // Example 5.17
     {
       n: 17,
-      ref: makeRef(212, 218, 224, 230),
+      ref: makeRef(212, 218, 226, 232),
       title: { en: 'Section Formula: Internal Division in Ratio 3 : 2', ta: 'பிரிவுச் சூத்திரம்: 3 : 2 விகிதத்தில் உட்பிரிவு' },
       q: {
         en: 'Find the coordinates of the point which divides the line segment joining the points (3, 5) and (8, −10) internally in the ratio 3 : 2.',
@@ -651,7 +651,7 @@
     // Example 5.18
     {
       n: 18,
-      ref: makeRef(212, 218, 225, 231),
+      ref: makeRef(213, 219, 227, 233),
       title: { en: 'Finding the Ratio of Internal Division', ta: 'உட்புறமாகப் பிரிக்கும் விகிதம் காணுதல்' },
       q: {
         en: 'In what ratio does the point P(−2, 4) divide the line segment joining the points A(−3, 6) and B(1, −2) internally?',
@@ -687,7 +687,7 @@
     // Example 5.19
     {
       n: 19,
-      ref: makeRef(213, 219, 226, 232),
+      ref: makeRef(213, 219, 227, 233),
       title: { en: 'Finding Endpoint B from Section Point P and Ratio 1 : 6', ta: 'பிரிவுப் புள்ளி மற்றும் விகிதம் கொண்டு B-இன் ஆயத்தொலை காணுதல்' },
       q: {
         en: 'What are the coordinates of B if point P(−2, 3) divides the line segment joining A(−3, 5) and B internally in the ratio 1 : 6?',
@@ -722,7 +722,7 @@
     // Example 5.20
     {
       n: 20,
-      ref: makeRef(216, 222, 229, 235),
+      ref: makeRef(216, 222, 230, 236),
       title: { en: 'Centroid of a Triangle', ta: 'முக்கோணத்தின் நடுக்கோட்டு மையம் காணுதல்' },
       q: {
         en: 'Find the centroid of the triangle whose vertices are A(6, −1), B(8, 3) and C(10, −5).',
@@ -758,7 +758,7 @@
     // Example 5.21
     {
       n: 21,
-      ref: makeRef(217, 223, 229, 235),
+      ref: makeRef(217, 223, 231, 237),
       title: { en: 'Finding Third Vertex of a Triangle from Centroid', ta: 'நடுக்கோட்டு மையத்திலிருந்து மூன்றாவது முனை காணுதல்' },
       q: {
         en: 'If the centroid of a triangle is at (−2, 1) and two of its vertices are (1, −6) and (−5, 2), then find the third vertex of the triangle.',

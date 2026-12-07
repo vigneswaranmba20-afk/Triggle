@@ -33,7 +33,7 @@
     // Example 3.1
     {
       n: 1,
-      ref: makeRef(84, 90, 89, 95),
+      ref: makeRef(83, 89, 89, 95),
       title: { en: 'Degree of Each Term and Degree of a Polynomial', ta: 'உறுப்புகளின் படி மற்றும் பல்லுறுப்புக்கோவையின் படி' },
       q: {
         en: 'Find the degree of each term for the following polynomial and also find the degree of the polynomial: 6ab⁸ + 5a²b³c² − 7ab + 4b²c + 2.',
@@ -72,7 +72,7 @@
     // Example 3.2
     {
       n: 2,
-      ref: makeRef(84, 90, 90, 96),
+      ref: makeRef(84, 90, 91, 97),
       title: { en: 'Classifying Polynomials by Number of Terms', ta: 'உறுப்புகளின் எண்ணிக்கையின் அடிப்படையில் வகைப்படுத்துதல்' },
       q: {
         en: 'Classify the following polynomials based on number of terms: (i) 5t³ + 6t + 8t² (ii) y − 7 (iii) (2/3)r⁴ (iv) 6y⁵ + 3y − 7 (v) 8m² + 7m².',
@@ -107,7 +107,7 @@
     // Example 3.3
     {
       n: 3,
-      ref: makeRef(84, 90, 90, 96),
+      ref: makeRef(84, 90, 91, 97),
       title: { en: 'Classifying Polynomials by Degree', ta: 'படியின் அடிப்படையில் பல்லுறுப்புக்கோவைகளை வகைப்படுத்துதல்' },
       q: {
         en: 'Classify the following polynomials based on their degree: (i) 3√4 z + 7 (ii) z³ − z² + 3 (iii) 7 (iv) y² − √8.',
@@ -142,7 +142,7 @@
     // Example 3.4
     {
       n: 4,
-      ref: makeRef(87, 93, 93, 99),
+      ref: makeRef(85, 91, 92, 98),
       title: { en: 'Addition of Two Polynomials', ta: 'இரு பல்லுறுப்புக்கோவைகளின் கூட்டல்' },
       q: {
         en: 'If p(x) = 4x² − 3x + 2x³ + 5 and q(x) = x² + 2x + 4, then find p(x) + q(x).',
@@ -177,7 +177,7 @@
     // Example 3.5
     {
       n: 5,
-      ref: makeRef(88, 94, 94, 100),
+      ref: makeRef(86, 92, 93, 99),
       title: { en: 'Subtraction of Two Polynomials', ta: 'இரு பல்லுறுப்புக்கோவைகளின் கழித்தல்' },
       q: {
         en: 'If p(x) = 4x² − 3x + 2x³ + 5 and q(x) = x² + 2x + 4, then find p(x) − q(x).',
@@ -212,7 +212,7 @@
     // Example 3.6
     {
       n: 6,
-      ref: makeRef(89, 95, 95, 101),
+      ref: makeRef(86, 92, 93, 99),
       title: { en: 'Multiplying a Binomial by a Trinomial', ta: 'ஈருறுப்புக்கோவையை மூவுறுப்புக்கோவையால் பெருக்குதல்' },
       q: {
         en: 'Find the product of (4x − 5) and (2x² + 3x − 6).',
@@ -247,7 +247,7 @@
     // Example 3.7
     {
       n: 7,
-      ref: makeRef(91, 97, 97, 103),
+      ref: makeRef(90, 96, 97, 103),
       title: { en: 'Evaluating a Polynomial and Finding Its Zeros', ta: 'பல்லுறுப்புக்கோவையின் மதிப்பு மற்றும் பூஜ்ஜியங்கள் காணுதல்' },
       q: {
         en: 'If f(x) = x² − 4x + 3, then find the values of f(1), f(−1), f(2), f(3). Also find the zeros of the polynomial f(x).',
@@ -282,7 +282,7 @@
     // Example 3.8
     {
       n: 8,
-      ref: makeRef(92, 98, 98, 104),
+      ref: makeRef(90, 96, 98, 104),
       title: { en: 'Finding Zeros of Linear Polynomials', ta: 'ஒருபடிப் பல்லுறுப்புக்கோவைகளின் பூஜ்ஜியங்கள் காணுதல்' },
       q: {
         en: 'Find the zeros of the following polynomials: (i) f(x) = 2x + 1 (ii) f(x) = 3x − 5.',
@@ -323,7 +323,7 @@
     // Example 3.9
     {
       n: 9,
-      ref: makeRef(92, 98, 98, 104),
+      ref: makeRef(91, 97, 98, 104),
       title: { en: 'Finding Roots of Linear Polynomial Equations', ta: 'ஒருபடிப் பல்லுறுப்புக்கோவைச் சமன்பாடுகளின் மூலங்கள்' },
       q: {
         en: 'Find the roots of the following polynomial equations: (i) 5x − 3 = 0 (ii) −7 − 4x = 0.',
@@ -358,7 +358,7 @@
     // Example 3.10
     {
       n: 10,
-      ref: makeRef(93, 99, 99, 105),
+      ref: makeRef(91, 97, 98, 104),
       title: { en: 'Checking Zeros of x² − 9', ta: 'x² − 9-இன் பூஜ்ஜியங்களைச் சரிபார்த்தல்' },
       q: {
         en: 'Check whether −3 and 3 are zeros of the polynomial x² − 9.',
@@ -393,7 +393,7 @@
     // Example 3.11
     {
       n: 11,
-      ref: makeRef(96, 102, 102, 108),
+      ref: makeRef(93, 99, 100, 106),
       title: { en: 'Remainder Theorem Applications', ta: 'மீதித் தேற்றப் பயன்பாடுகள்' },
       q: {
         en: '1. Find the remainder when f(x) = x³ + 3x² + 3x + 1 is divided by x + 1. 2. Check whether f(x) = x³ − x + 1 is a multiple of g(x) = 2 − 3x.',
@@ -434,7 +434,7 @@
     // Example 3.12
     {
       n: 12,
-      ref: makeRef(96, 102, 102, 108),
+      ref: makeRef(94, 100, 101, 107),
       title: { en: 'Divisibility by x² − 3x + 2 Without Division', ta: 'வகுத்தல் இன்றி x² − 3x + 2-ஆல் வகுபடுதலை நிறுவுதல்' },
       q: {
         en: 'Without actual division, prove that f(x) = 2x⁴ − 6x³ + 3x² + 3x − 2 is exactly divisible by x² − 3x + 2.',
@@ -475,7 +475,7 @@
     // Example 3.13
     {
       n: 13,
-      ref: makeRef(97, 103, 103, 109),
+      ref: makeRef(95, 101, 103, 109),
       title: { en: 'Factor Theorem: Showing (x + 2) is a Factor', ta: 'காரணித் தேற்றம்: (x + 2) ஒரு காரணி எனக் காட்டுதல்' },
       q: {
         en: 'Show that (x + 2) is a factor of x³ − 4x² − 2x + 20.',
@@ -510,7 +510,7 @@
     // Example 3.14
     {
       n: 14,
-      ref: makeRef(97, 103, 103, 109),
+      ref: makeRef(95, 101, 103, 109),
       title: { en: 'Factor Theorem with Linear Divisor (3x − 2)', ta: '(3x − 2) ஒரு காரணியா எனச் சரிபார்த்தல்' },
       q: {
         en: 'Is (3x − 2) a factor of 3x³ + x² − 20x + 12?',
@@ -545,7 +545,7 @@
     // Example 3.15
     {
       n: 15,
-      ref: makeRef(97, 103, 103, 109),
+      ref: makeRef(96, 102, 104, 110),
       title: { en: 'Finding Unknown Coefficient m Using Factor Theorem', ta: 'காரணித் தேற்றம் மூலம் m-இன் மதிப்பு காணுதல்' },
       q: {
         en: 'Find the value of m, if (x − 2) is a factor of the polynomial 2x³ − 6x² + mx + 4.',
@@ -580,7 +580,7 @@
     // Example 3.16
     {
       n: 16,
-      ref: makeRef(97, 103, 104, 110),
+      ref: makeRef(97, 103, 105, 111),
       title: { en: 'Expanding Using Standard Quadratic Identities', ta: 'இயற்கணித முற்றொருமைகளைப் பயன்படுத்தி விரித்தல்' },
       q: {
         en: 'Expand the following using identities: (i) (3x + 4y)² (ii) (2a − 3b)² (iii) (5x + 4y)(5x − 4y) (iv) (m + 5)(m − 8).',
@@ -621,7 +621,7 @@
     // Example 3.17
     {
       n: 17,
-      ref: makeRef(98, 104, 105, 111),
+      ref: makeRef(98, 104, 106, 112),
       title: { en: 'Expanding (a − b + c)²', ta: '(a − b + c)²-ஐ விரித்தெழுதுதல்' },
       q: {
         en: 'Expand (a − b + c)².',
@@ -656,7 +656,7 @@
     // Example 3.18
     {
       n: 18,
-      ref: makeRef(98, 104, 105, 111),
+      ref: makeRef(98, 104, 106, 112),
       title: { en: 'Expanding (2x + 3y + 4z)²', ta: '(2x + 3y + 4z)²-ஐ விரித்தெழுதுதல்' },
       q: {
         en: 'Expand (2x + 3y + 4z)².',
@@ -691,7 +691,7 @@
     // Example 3.19
     {
       n: 19,
-      ref: makeRef(98, 104, 105, 111),
+      ref: makeRef(99, 105, 107, 113),
       title: { en: 'Area of a Square with Side 3m + 2n − 4l', ta: '3m + 2n − 4l பக்க அளவு கொண்ட சதுரத்தின் பரப்பளவு' },
       q: {
         en: 'Find the area of square whose side length is 3m + 2n − 4l.',
@@ -726,7 +726,7 @@
     // Example 3.20
     {
       n: 20,
-      ref: makeRef(99, 105, 106, 112),
+      ref: makeRef(99, 105, 107, 113),
       title: { en: 'Expanding Triple Products (x + a)(x + b)(x + c)', ta: '(x + a)(x + b)(x + c) பெருக்கலை விரித்தெழுதுதல்' },
       q: {
         en: 'Expand the following: (i) (x + 5)(x + 6)(x + 4) (ii) (3x − 1)(3x + 2)(3x − 4).',
@@ -767,7 +767,7 @@
     // Example 3.21
     {
       n: 21,
-      ref: makeRef(100, 106, 107, 113),
+      ref: makeRef(100, 106, 108, 114),
       title: { en: 'Expanding (5a − 3b)³', ta: '(5a − 3b)³-ஐ விரித்தெழுதுதல்' },
       q: {
         en: 'Expand (5a − 3b)³.',
@@ -802,7 +802,7 @@
     // Example 3.22
     {
       n: 22,
-      ref: makeRef(100, 106, 107, 113),
+      ref: makeRef(100, 106, 109, 115),
       title: { en: 'Product Using a³ + b³ + c³ − 3abc Identity', ta: 'a³ + b³ + c³ − 3abc முற்றொருமை மூலம் பெருக்கல்' },
       q: {
         en: 'Find the product of (2x + 3y + 4z)(4x² + 9y² + 16z² − 6xy − 12yz − 8zx).',
@@ -837,7 +837,7 @@
     // Example 3.23
     {
       n: 23,
-      ref: makeRef(101, 107, 108, 114),
+      ref: makeRef(101, 107, 109, 115),
       title: { en: 'Evaluating 10³ − 15³ + 5³ Without Cubing', ta: 'கனப்படுத்தாமல் 10³ − 15³ + 5³ மதிப்பு காணுதல்' },
       q: {
         en: 'Evaluate 10³ − 15³ + 5³.',
@@ -872,7 +872,7 @@
     // Example 3.24
     {
       n: 24,
-      ref: makeRef(102, 108, 109, 115),
+      ref: makeRef(102, 108, 111, 117),
       title: { en: 'Factorisation by Common Factor and Grouping', ta: 'பொதுக் காரணி மற்றும் குழுக்களாகப் பிரித்துக் காரணிப்படுத்துதல்' },
       q: {
         en: 'Factorise the following: (i) am + bm + cm (ii) a³ − a²b (iii) 5a − 10b − 4bc + 2ac (iv) x + y − xy − 1.',
@@ -919,7 +919,7 @@
     // Example 3.25
     {
       n: 25,
-      ref: makeRef(103, 109, 110, 116),
+      ref: makeRef(103, 109, 112, 118),
       title: { en: 'Factorisation Using Quadratic Identities', ta: 'இருபடி முற்றொருமைகள் மூலம் காரணிப்படுத்துதல்' },
       q: {
         en: 'Factorise the following: (i) 9x² + 12xy + 4y² (ii) 25a² − 10a + 1 (iii) 36m² − 49n² (iv) x³ − x (v) x⁴ − 16 (vi) x² + 4y² + 9z² − 4xy + 12yz − 6xz.',
@@ -966,7 +966,7 @@
     // Example 3.26
     {
       n: 26,
-      ref: makeRef(104, 110, 111, 117),
+      ref: makeRef(104, 110, 112, 118),
       title: { en: 'Factorisation Using Cubic Identities', ta: 'முப்படி முற்றொருமைகள் மூலம் காரணிப்படுத்துதல்' },
       q: {
         en: 'Factorise the following: (i) 27x³ + 125y³ (ii) 216m³ − 343n³ (iii) 2x⁴ − 16xy³ (iv) 8x³ + 27y³ + 64z³ − 72xyz.',
@@ -1013,7 +1013,7 @@
     // Example 3.27
     {
       n: 27,
-      ref: makeRef(105, 111, 112, 118),
+      ref: makeRef(105, 111, 114, 120),
       title: { en: 'Factorising 2x² + 15x + 27 by Splitting the Middle Term', ta: 'நடு உறுப்பைப் பிரித்து 2x² + 15x + 27-ஐக் காரணிப்படுத்துதல்' },
       q: {
         en: 'Factorise 2x² + 15x + 27.',
@@ -1048,7 +1048,7 @@
     // Example 3.28
     {
       n: 28,
-      ref: makeRef(106, 112, 113, 119),
+      ref: makeRef(106, 112, 114, 120),
       title: { en: 'Factorising 2x² − 15x + 27', ta: '2x² − 15x + 27-ஐக் காரணிப்படுத்துதல்' },
       q: {
         en: 'Factorise 2x² − 15x + 27.',
@@ -1083,7 +1083,7 @@
     // Example 3.29
     {
       n: 29,
-      ref: makeRef(106, 112, 113, 119),
+      ref: makeRef(106, 112, 115, 121),
       title: { en: 'Factorising 2x² + 15x − 27', ta: '2x² + 15x − 27-ஐக் காரணிப்படுத்துதல்' },
       q: {
         en: 'Factorise 2x² + 15x − 27.',
