@@ -33,7 +33,7 @@
     // Example 3.30
     {
       n: 30,
-      ref: makeRef(106, 112, 113, 119),
+      ref: makeRef(106, 112, 115, 121),
       title: { en: 'Factorising 2x² − 15x − 27', ta: '2x² − 15x − 27-ஐக் காரணிப்படுத்துதல்' },
       q: { en: 'Factorise 2x² − 15x − 27.', ta: '2x² − 15x − 27-ஐக் காரணிப்படுத்துக.' },
       difficulty: { level: 'easy', basis: 'Splitting middle term with product −54 and sum −15 (factors 3 and −18).' },
@@ -65,7 +65,7 @@
     // Example 3.31
     {
       n: 31,
-      ref: makeRef(107, 113, 114, 120),
+      ref: makeRef(107, 113, 115, 121),
       title: { en: 'Factorising by Substitution: (x + y)² + 9(x + y) + 20', ta: 'பிரதியிடல் முறையில் (x + y)² + 9(x + y) + 20-ஐக் காரணிப்படுத்துதல்' },
       q: { en: 'Factorise (x + y)² + 9(x + y) + 20.', ta: '(x + y)² + 9(x + y) + 20-ஐக் காரணிப்படுத்துக.' },
       difficulty: { level: 'easy', basis: 'Substituting p = x + y to factor p² + 9p + 20.' },
@@ -97,7 +97,7 @@
     // Example 3.32
     {
       n: 32,
-      ref: makeRef(108, 114, 115, 121),
+      ref: makeRef(108, 114, 117, 123),
       title: { en: 'Dividing a Polynomial by a Monomial', ta: 'பல்லுறுப்புக்கோவையை ஓருறுப்புக்கோவையால் வகுத்தல்' },
       q: { en: 'Divide 4x³ − 6x² + 8x by x, where x ≠ 0.', ta: '4x³ − 6x² + 8x-ஐ x-ஆல் வகுக்கவும் (இங்கு x ≠ 0).' },
       difficulty: { level: 'easy', basis: 'Dividing each term by x separately.' },
@@ -129,7 +129,7 @@
     // Example 3.33
     {
       n: 33,
-      ref: makeRef(108, 114, 115, 121),
+      ref: makeRef(108, 114, 117, 123),
       title: { en: 'Polynomial Long Division by a Linear Binomial', ta: 'ஒருபடி ஈருறுப்புக்கோவையால் நீள் வகுத்தல்' },
       q: { en: 'Find the quotient and the remainder when (5x² − 7x + 2) ÷ (x − 1).', ta: '(5x² − 7x + 2) ÷ (x − 1) எனும்போது ஈவு மற்றும் மீதி காண்க.' },
       difficulty: { level: 'easy', basis: 'Two-step polynomial long division.' },
@@ -161,7 +161,7 @@
     // Example 3.34
     {
       n: 34,
-      ref: makeRef(109, 115, 116, 122),
+      ref: makeRef(109, 115, 118, 124),
       title: { en: 'Polynomial Long Division with Non-Zero Remainders', ta: 'பூஜ்ஜியமற்ற மீதி தரும் பல்லுறுப்புக்கோவை நீள் வகுத்தல்' },
       q: {
         en: 'Find quotient and the remainder when f(x) is divided by g(x): (i) f(x) = 8x³ − 6x² + 15x − 7, g(x) = 2x + 1 (ii) f(x) = x⁴ − 3x³ + 5x² − 7, g(x) = x² + x + 1.',
@@ -202,7 +202,7 @@
     // Example 3.35
     {
       n: 35,
-      ref: makeRef(110, 116, 117, 123),
+      ref: makeRef(109, 115, 118, 124),
       title: { en: 'Synthetic Division by (x + 3)', ta: '(x + 3)-ஆல் தொகுமுறை வகுத்தல்' },
       q: {
         en: 'Find the quotient and remainder when p(x) = 3x³ − 2x² + 7x − 5 is divided by d(x) = x + 3 using synthetic division.',
@@ -237,7 +237,7 @@
     // Example 3.36
     {
       n: 36,
-      ref: makeRef(111, 117, 118, 124),
+      ref: makeRef(110, 116, 119, 125),
       title: { en: 'Synthetic Division by (3x + 1)', ta: '(3x + 1)-ஆல் தொகுமுறை வகுத்தல்' },
       q: {
         en: 'Find the quotient and remainder when (3x³ − 4x² − 5) is divided by (3x + 1) using synthetic division.',
@@ -278,7 +278,7 @@
     // Example 3.37
     {
       n: 37,
-      ref: makeRef(112, 118, 119, 125),
+      ref: makeRef(111, 117, 120, 126),
       title: { en: 'Finding Unknown Quotient Coefficients via Synthetic Division', ta: 'தொகுமுறை வகுத்தல் மூலம் ஈவின் கெழுக்கள் காணுதல்' },
       q: {
         en: 'If the quotient on dividing x⁴ + 10x³ + 35x² + 50x + 29 by (x + 4) is x³ − ax² + bx + 6, then find the value of a, b and also remainder.',
@@ -319,7 +319,7 @@
     // Example 3.38
     {
       n: 38,
-      ref: makeRef(112, 118, 119, 125),
+      ref: makeRef(112, 118, 121, 127),
       title: { en: 'Factor Tests for (x − 1) and (x + 1)', ta: '(x − 1) மற்றும் (x + 1) காரணிகளா என நிறுவுதல்' },
       q: {
         en: '(i) Prove that (x − 1) is a factor of x³ − 7x² + 13x − 7. (ii) Prove that (x + 1) is a factor of x³ + 7x² + 13x + 7.',
@@ -360,7 +360,7 @@
     // Example 3.39
     {
       n: 39,
-      ref: makeRef(112, 118, 119, 125),
+      ref: makeRef(112, 118, 121, 127),
       title: { en: 'Factorising a Cubic Polynomial x³ + 13x² + 32x + 20', ta: 'x³ + 13x² + 32x + 20 என்ற முப்படிப் பல்லுறுப்புக்கோவையைக் காரணிப்படுத்துதல்' },
       q: { en: 'Factorise x³ + 13x² + 32x + 20 into linear factors.', ta: 'x³ + 13x² + 32x + 20-ஐ ஒருபடிக் காரணிகளாகக் காரணிப்படுத்துக.' },
       difficulty: { level: 'medium', basis: 'Finding first root −1, reducing to quadratic via synthetic division, and factoring.' },
@@ -398,7 +398,7 @@
     // Example 3.40
     {
       n: 40,
-      ref: makeRef(113, 119, 120, 126),
+      ref: makeRef(113, 119, 122, 128),
       title: { en: 'Factorising x³ − 5x² − 2x + 24', ta: 'x³ − 5x² − 2x + 24-ஐக் காரணிப்படுத்துதல்' },
       q: { en: 'Factorise x³ − 5x² − 2x + 24.', ta: 'x³ − 5x² − 2x + 24-ஐக் காரணிப்படுத்துக.' },
       difficulty: { level: 'medium', basis: 'Trial-and-error root search among divisors of 24, then synthetic division.' },
@@ -436,7 +436,7 @@
     // Example 3.41
     {
       n: 41,
-      ref: makeRef(114, 120, 121, 127),
+      ref: makeRef(114, 120, 124, 130),
       title: { en: 'Finding GCD of Algebraic Expressions', ta: 'இயற்கணிதக் கோவைகளின் மீ.பொ.வ (GCD) காணுதல்' },
       q: {
         en: 'Find GCD of the following: (i) 16x³y², 24xy³z (ii) (y³ + 1) and (y² − 1) (iii) 2x² − 18 and x² − 2x − 3 (iv) (a − b)², (b − c)³, (c − a)⁴.',
@@ -477,7 +477,7 @@
     // Example 3.42
     {
       n: 42,
-      ref: makeRef(117, 123, 124, 130),
+      ref: makeRef(117, 123, 126, 132),
       title: { en: 'Drawing Graphs of Linear Equations', ta: 'நேரிய சமன்பாடுகளின் வரைபடம் வரைதல்' },
       q: { en: 'Draw the graph for the following: (i) y = 3x − 1 (ii) y = (2/3)x + 3.',
         ta: 'பின்வருவனவற்றிற்கு வரைபடம் வரைக: (i) y = 3x − 1 (ii) y = (2/3)x + 3.' },
@@ -517,7 +517,7 @@
     // Example 3.43
     {
       n: 43,
-      ref: makeRef(120, 126, 128, 134),
+      ref: makeRef(120, 126, 129, 135),
       title: { en: 'Checking a Solution of Simultaneous Equations', ta: 'ஒருங்கமை சமன்பாடுகளின் தீர்வைச் சரிபார்த்தல்' },
       q: {
         en: 'Check whether (5, −1) is a solution of the simultaneous equations x − 2y = 7 and 2x + 3y = 7.',
@@ -552,7 +552,7 @@
     // Example 3.44
     {
       n: 44,
-      ref: makeRef(121, 127, 129, 135),
+      ref: makeRef(121, 127, 130, 136),
       title: { en: 'Graphical Solution: Intersecting Lines', ta: 'வரைபட முறைத் தீர்வு: வெட்டும் கோடுகள்' },
       q: {
         en: 'Use graphical method to solve the following system of equations: x + y = 5; 2x − y = 4.',
@@ -594,7 +594,7 @@
     // Example 3.45
     {
       n: 45,
-      ref: makeRef(122, 128, 130, 136),
+      ref: makeRef(122, 128, 131, 137),
       title: { en: 'Graphical Solution: Parallel Lines (No Solution)', ta: 'வரைபட முறைத் தீர்வு: இணை கோடுகள் (தீர்வு இல்லை)' },
       q: {
         en: 'Use graphical method to solve the following system of equations: 3x + 2y = 6; 6x + 4y = 8.',
@@ -630,7 +630,7 @@
     // Example 3.46
     {
       n: 46,
-      ref: makeRef(122, 128, 130, 136),
+      ref: makeRef(122, 128, 131, 137),
       title: { en: 'Graphical Solution: Coincident Lines (Infinitely Many Solutions)', ta: 'வரைபட முறைத் தீர்வு: ஒன்றின் மீது ஒன்று பொருந்தும் கோடுகள்' },
       q: {
         en: 'Use graphical method to solve the following system of equations: y = 2x + 1; −4x + 2y = 2.',
@@ -666,7 +666,7 @@
     // Example 3.47
     {
       n: 47,
-      ref: makeRef(123, 129, 131, 137),
+      ref: makeRef(123, 129, 132, 138),
       title: { en: 'Rectangle Dimensions by Graphical Method', ta: 'வரைபட முறையில் செவ்வகத்தின் பரிமாணங்கள் காணுதல்' },
       q: {
         en: 'The perimeter of a rectangle is 36 metres and the length is 2 metres more than three times the width. Find the dimension of rectangle by using the method of graph.',
@@ -702,7 +702,7 @@
     // Example 3.48
     {
       n: 48,
-      ref: makeRef(125, 131, 133, 139),
+      ref: makeRef(125, 131, 135, 141),
       title: { en: 'Solving Linear System by Substitution Method', ta: 'பிரதியிடல் முறையில் நேரிய சமன்பாடுகளைத் தீர்த்தல்' },
       q: {
         en: 'Solve the system of linear equations x + 3y = 16 and 2x − y = 4 by substitution method.',
@@ -743,7 +743,7 @@
     // Example 3.49
     {
       n: 49,
-      ref: makeRef(125, 131, 134, 140),
+      ref: makeRef(125, 131, 135, 141),
       title: { en: 'Two-Digit Number Problem by Substitution', ta: 'இரு இலக்க எண் கணக்கு (பிரதியிடல் முறை)' },
       q: {
         en: 'The sum of the digits of a given two-digit number is 5. If the digits are reversed, the new number is reduced by 27. Find the given number.',
@@ -778,7 +778,7 @@
     // Example 3.50
     {
       n: 50,
-      ref: makeRef(127, 133, 135, 141),
+      ref: makeRef(127, 133, 137, 143),
       title: { en: 'Solving Linear System by Elimination Method', ta: 'நீக்கல் முறையில் நேரிய சமன்பாடுகளைத் தீர்த்தல்' },
       q: {
         en: 'Given 4a + 3b = 65 and a + 2b = 35, solve by elimination method.',
@@ -813,7 +813,7 @@
     // Example 3.51
     {
       n: 51,
-      ref: makeRef(127, 133, 136, 142),
+      ref: makeRef(127, 133, 137, 143),
       title: { en: 'Solving Equations Reducible to Linear Form', ta: 'நேரிய வடிவிற்கு மாற்றத்தக்க சமன்பாடுகளைத் தீர்த்தல்' },
       q: {
         en: 'Solve for x and y: 8x − 3y = 5xy, 6x − 5y = −2xy by the method of elimination.',
@@ -854,7 +854,7 @@
     // Example 3.52
     {
       n: 52,
-      ref: makeRef(129, 135, 137, 143),
+      ref: makeRef(129, 135, 139, 145),
       title: { en: 'Solving by Cross-Multiplication Method', ta: 'குறுக்குப் பெருக்கல் முறையில் தீர்த்தல்' },
       q: {
         en: 'Solve 3x − 4y = 10 and 4x + 3y = 5 by the method of cross multiplication.',
@@ -889,7 +889,7 @@
     // Example 3.53
     {
       n: 53,
-      ref: makeRef(129, 135, 138, 144),
+      ref: makeRef(130, 136, 140, 146),
       title: { en: 'Cross-Multiplication Yielding y = 0', ta: 'குறுக்குப் பெருக்கல் முறை (y = 0)' },
       q: {
         en: 'Solve by cross multiplication method: 3x + 5y = 21; −7x − 6y = −49.',
@@ -924,7 +924,7 @@
     // Example 3.54
     {
       n: 54,
-      ref: makeRef(131, 137, 140, 146),
+      ref: makeRef(131, 137, 141, 147),
       title: { en: 'Consistency and Number of Solutions via Ratios', ta: 'கெழு விகிதங்கள் மூலம் ஒருங்கமைவு மற்றும் தீர்வுகளின் எண்ணிக்கை' },
       q: {
         en: 'Check whether the following system of equation is consistent or inconsistent and say how many solutions we can have if it is consistent: (i) 2x − 4y = 7, x − 3y = −2 (ii) 4x + y = 3, 8x + 2y = 6 (iii) 4x + 7 = 2y, 2x + 9 = y.',
@@ -971,7 +971,7 @@
     // Example 3.55
     {
       n: 55,
-      ref: makeRef(131, 137, 141, 147),
+      ref: makeRef(132, 138, 142, 148),
       title: { en: 'Condition for Unique Solution: Finding k', ta: 'ஒரே ஒரு தீர்வுக்கான நிபந்தனை: k காணுதல்' },
       q: {
         en: 'Check the value of k for which the given system of equations kx + 2y = 3; 2x − 3y = 1 has a unique solution.',
@@ -1006,7 +1006,7 @@
     // Example 3.56
     {
       n: 56,
-      ref: makeRef(132, 138, 141, 147),
+      ref: makeRef(132, 138, 142, 148),
       title: { en: 'Condition for Infinitely Many Solutions: Finding k', ta: 'எண்ணற்ற தீர்வுகளுக்கான நிபந்தனை: k காணுதல்' },
       q: {
         en: 'Find the value of k, for the following system of equation has infinitely many solutions: 2x − 3y = 7; (k + 2)x − (2k + 1)y = 3(2k − 1).',
@@ -1047,7 +1047,7 @@
     // Example 3.57
     {
       n: 57,
-      ref: makeRef(132, 138, 141, 147),
+      ref: makeRef(132, 138, 143, 149),
       title: { en: 'Condition for No Solution: Finding k', ta: 'தீர்வு இல்லாமைக்கான நிபந்தனை: k காணுதல்' },
       q: {
         en: 'Find the value of k for which the system of linear equations 8x + 5y = 9; kx + 10y = 15 has no solution.',

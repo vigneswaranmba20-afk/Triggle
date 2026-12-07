@@ -33,7 +33,7 @@
     // Example 7.1
     {
       n: 1,
-      ref: makeRef(250, 256, 264, 270),
+      ref: makeRef(249, 255, 263, 269),
       title: { en: 'Area of a Triangular Field and Cost of Levelling (Heron’s Formula)', ta: 'முக்கோண வயலின் பரப்பளவு மற்றும் சமப்படுத்தும் செலவு (ஹெரான் சூத்திரம்)' },
       q: {
         en: 'The lengths of sides of a triangular field are 28 m, 15 m and 41 m. Calculate the area of the field. Find the cost of levelling the field at the rate of ₹ 20 per m².',
@@ -74,7 +74,7 @@
     // Example 7.2
     {
       n: 2,
-      ref: makeRef(251, 257, 265, 271),
+      ref: makeRef(250, 256, 264, 270),
       title: { en: 'Comparing Areas of Triangular Plots with Equal Perimeter', ta: 'சம சுற்றளவு கொண்ட முக்கோண மனைகளின் பரப்பளவுகளை ஒப்பிடுதல்' },
       q: {
         en: 'Three different triangular plots are available for sale in a locality. Each plot has a perimeter of 120 m. The side lengths are: Right-angled (30 m, 40 m, 50 m), Acute-angled (35 m, 40 m, 45 m), Equilateral (40 m, 40 m, 40 m). Help the buyer to decide which among these will be more spacious.',
@@ -83,7 +83,7 @@
       diagram: { kind: 'mensuration', example: '7.2' },
       dataTable: {
         headers: ['Shape of plot', 'Perimeter', 'Length of sides'],
-        headersTa: ['மனையின் வடிவம்', 'சுற்றளவு', 'பக்கங்களின் நீளம்'],
+        ta: { headers: ["மனையின் வடிவம்", "சுற்றளவு", "பக்கங்களின் நீளம்"], rows: [["செங்கோண முக்கோணம்", "120 மீ", "30 மீ, 40 மீ, 50 மீ"], ["குறுங்கோண முக்கோணம்", "120 மீ", "35 மீ, 40 மீ, 45 மீ"], ["சமபக்க முக்கோணம்", "120 மீ", "40 மீ, 40 மீ, 40 மீ"]] },
         rows: [
           ['Right angled triangle', '120 m', '30 m, 40 m, 50 m'],
           ['Acute angled triangle', '120 m', '35 m, 40 m, 45 m'],
@@ -93,8 +93,8 @@
       difficulty: { level: 'medium', basis: 'Applying Heron’s formula to three triangles with s = 60 m and comparing areas.' },
       steps: [
         step(
-          'Quick Solution Plan: All three plots have perimeter 120 m, so s = 60 m for each. Compute all three areas using Heron’s formula and compare.',
-          'விரைவுத் தீர்வு: மூன்று மனைகளுக்கும் சுற்றளவு 120 மீ என்பதால் அரைச் சுற்றளவு s = 60 மீ. ஹெரான் சூத்திரம் மூலம் மூன்று பரப்பளவுகளையும் கண்டு ஒப்பிடுக.',
+          'Quick Solution Plan: All three plots have perimeter 120 m, so s = 60 m for each. Call the areas of the right-angled, acute-angled, and equilateral plots A₁, A₂, and A₃, respectively. Apply Heron’s formula.',
+          'விரைவுத் தீர்வு: மூன்று மனைகளுக்கும் சுற்றளவு 120 மீ என்பதால் அரைச் சுற்றளவு s = 60 மீ. செங்கோண, குறுங்கோண, சமபக்க மனைகளின் பரப்பளவுகளை முறையே A₁, A₂, A₃ எனக் கொள்க. ஹெரான் சூத்திரத்தைப் பயன்படுத்துக.',
           's = 120/2 = 60 m for all three plots',
           's = \\dfrac{120}{2} = 60\\text{ m}'
         ),
@@ -102,13 +102,13 @@
           'Right-angled plot (30, 40, 50): Area = √(60 × 30 × 20 × 10) = 600 m². Acute-angled plot (35, 40, 45): Area = √(60 × 25 × 20 × 15) = 300√5 ≈ 670.82 m².',
           'செங்கோண மனை: 600 ச.மீ. குறுங்கோண மனை: 300√5 ≈ 670.82 ச.மீ.',
           'Right = 600 m², Acute = 300√5 ≈ 670.82 m²',
-          '\\begin{aligned} A_{\\text{right}} &= \\sqrt{60 \\times 30 \\times 20 \\times 10} = 600\\text{ m}^2 \\\\ A_{\\text{acute}} &= \\sqrt{60 \\times 25 \\times 20 \\times 15} = 300\\sqrt{5} \\approx 670.82\\text{ m}^2 \\end{aligned}'
+          '\\begin{aligned} A_1 &= \\sqrt{60\\times30\\times20\\times10} \\\\ &= 600\\,\\mathrm{m}^2 \\\\[.3em] A_2 &= \\sqrt{60\\times25\\times20\\times15} \\\\ &= 300\\sqrt5\\,\\mathrm{m}^2 \\\\ &\\approx 670.82\\,\\mathrm{m}^2\\end{aligned}'
         ),
         step(
           'Equilateral plot (40, 40, 40): Area = √(60 × 20 × 20 × 20) = 400√3 ≈ 692.82 m².',
           'சமபக்க மனை: 400√3 ≈ 692.82 ச.மீ.',
           'Equilateral = 400√3 ≈ 692.82 m²',
-          'A_{\\text{equilateral}} = \\sqrt{60 \\times 20 \\times 20 \\times 20} = 400\\sqrt{3} \\approx 692.82\\text{ m}^2'
+          '\\begin{aligned} A_3 &= \\sqrt{60\\times20\\times20\\times20} \\\\ &= 400\\sqrt3\\,\\mathrm{m}^2 \\\\ &\\approx 692.82\\,\\mathrm{m}^2\\end{aligned}'
         ),
         step(
           'Understand Deeply — Among all triangles of a given fixed perimeter, the equilateral triangle always encloses the maximum area!',
@@ -119,13 +119,13 @@
       ],
       answer: 'The equilateral triangular plot (40 m, 40 m, 40 m) with area 400√3 ≈ 692.82 m² is the most spacious.',
       answerTa: 'சமபக்க முக்கோண மனை (40 மீ, 40 மீ, 40 மீ) பரப்பளவு 400√3 ≈ 692.82 ச.மீ கொண்டு அதிக இடவசதி உடையதாகும்.',
-      answerLatex: '\\text{Equilateral plot: } 400\\sqrt{3} \\approx 692.82\\text{ m}^2 \\text{ (most spacious)}'
+      answerLatex: '\\begin{aligned} A_3 &= 400\\sqrt3\\,\\mathrm{m}^2 \\\\ &\\approx 692.82\\,\\mathrm{m}^2 \\\\ A_3 &> A_2 > A_1\\end{aligned}'
     },
 
     // Example 7.3
     {
       n: 3,
-      ref: makeRef(251, 257, 266, 272),
+      ref: makeRef(252, 258, 266, 272),
       title: { en: 'Area of a Rhombus Field Using Heron’s Formula', ta: 'சாய்சதுர வயலின் பரப்பளவு (ஹெரான் சூத்திரம்)' },
       q: {
         en: 'A farmer has a field in the shape of a rhombus. The perimeter of the field is 400 m and one of its diagonals is 120 m. He wants to divide the field into two equal parts to grow two different types of vegetables. Find the area of the field.',
@@ -138,13 +138,13 @@
           'Quick Solution Plan: Divide perimeter 400 m by 4 to get side 100 m. Diagonal AC = 120 m splits the rhombus into two congruent triangles of sides 100, 100, 120 m.',
           'விரைவுத் தீர்வு: சுற்றளவு 400 மீ என்பதால் ஒரு பக்கம் = 100 மீ. மூலைவிட்டம் 120 மீ சாய்சதுரத்தை 100, 100, 120 மீ பக்கங்கள் கொண்ட இரு சர்வசம முக்கோணங்களாகப் பிரிக்கிறது.',
           'Side = 400/4 = 100 m; s = (100 + 100 + 120)/2 = 160 m',
-          '\\text{Side} = \\dfrac{400}{4} = 100\\text{ m}, \\qquad s = \\dfrac{100 + 100 + 120}{2} = 160\\text{ m}'
+          '\\begin{aligned} AB &= \\dfrac{400}{4}\\,\\mathrm{m}=100\\,\\mathrm{m} \\\\ s &= \\dfrac{100+100+120}{2}\\,\\mathrm{m} \\\\ &= 160\\,\\mathrm{m}\\end{aligned}'
         ),
         step(
-          'Find Area(△ABC) = √(160 × 60 × 60 × 40) = 60 × 80 = 4,800 m².',
-          '△ABC-இன் பரப்பளவு = √(160 × 60 × 60 × 40) = 4,800 ச.மீ.',
+          'Use Heron’s formula for the area [ABC] of triangle ABC.',
+          'முக்கோணம் ABC-இன் பரப்பளவு [ABC] ஐக் காண ஹெரான் சூத்திரத்தைப் பயன்படுத்துக.',
           'Area(△ABC) = 4800 m²',
-          '\\text{Area}(\\triangle ABC) = \\sqrt{160 \\times 60 \\times 60 \\times 40} = 60 \\times 80 = 4800\\text{ m}^2'
+          '\\begin{aligned} [ABC] &= \\sqrt{160\\times60\\times60\\times40}\\,\\mathrm{m}^2 \\\\ &= 60\\times80\\,\\mathrm{m}^2 \\\\ &= 4800\\,\\mathrm{m}^2\\end{aligned}'
         ),
         step(
           'Double the triangle area to get the total area of the rhombus field: 2 × 4,800 = 9,600 m².',
@@ -167,7 +167,7 @@
     // Example 7.4
     {
       n: 4,
-      ref: makeRef(254, 260, 268, 274),
+      ref: makeRef(254, 260, 269, 275),
       title: { en: 'TSA and LSA of a Cuboid', ta: 'கனசெவ்வகத்தின் மொத்தப் புறப்பரப்பு மற்றும் பக்கப் புறப்பரப்பு' },
       q: {
         en: 'Find the TSA and LSA of a cuboid whose length, breadth and height are 7.5 m, 3 m and 5 m respectively.',
@@ -209,7 +209,7 @@
     // Example 7.5
     {
       n: 5,
-      ref: makeRef(254, 260, 269, 275),
+      ref: makeRef(255, 261, 269, 275),
       title: { en: 'Cost of Renovating Floor and Four Walls of a Hall', ta: 'கூடத்தின் தரை மற்றும் நான்கு சுவர்களைப் புதுப்பிக்க ஆகும் செலவு' },
       q: {
         en: 'The length, breadth and height of a hall are 25 m, 15 m and 5 m respectively. Find the cost of renovating its floor and four walls at the rate of ₹80 per m².',
@@ -250,7 +250,7 @@
     // Example 7.6
     {
       n: 6,
-      ref: makeRef(255, 261, 270, 276),
+      ref: makeRef(256, 262, 271, 277),
       title: { en: 'TSA and LSA of a Cube', ta: 'கனசதுரத்தின் மொத்தப் புறப்பரப்பு மற்றும் பக்கப் புறப்பரப்பு' },
       q: {
         en: 'Find the Total Surface Area and Lateral Surface Area of the cube, whose side is 5 cm.',
@@ -286,7 +286,7 @@
     // Example 7.7
     {
       n: 7,
-      ref: makeRef(256, 262, 270, 276),
+      ref: makeRef(256, 262, 271, 277),
       title: { en: 'Finding LSA of a Cube from Its TSA', ta: 'கனசதுரத்தின் TSA-இலிருந்து LSA காணுதல்' },
       q: {
         en: 'A cube has the Total Surface Area of 486 cm². Find its lateral surface area.',
@@ -363,7 +363,7 @@
     // Example 7.9
     {
       n: 9,
-      ref: makeRef(259, 265, 273, 279),
+      ref: makeRef(259, 265, 274, 280),
       title: { en: 'Volume of 10 Cuboids with Unit Conversion', ta: 'அலகு மாற்றத்துடன் 10 கனசெவ்வகங்களின் கனஅளவு' },
       q: {
         en: 'The length, breadth and height of a cuboid is 120 mm, 10 cm and 8 cm respectively. Find the volume of 10 such cuboids.',
@@ -439,7 +439,7 @@
     // Example 7.11
     {
       n: 11,
-      ref: makeRef(260, 266, 274, 280),
+      ref: makeRef(260, 266, 275, 281),
       title: { en: 'Capacity of a Fish Tank in Litres', ta: 'மீன் தொட்டியின் கொள்ளளவை லிட்டரில் காணுதல்' },
       q: {
         en: 'The dimensions of a fish tank are 3.8 m × 2.5 m × 1.6 m. How many litres of water can it hold?',
@@ -483,33 +483,33 @@
       difficulty: { level: 'easy', basis: 'Converting 1 m = 100 cm and dividing carton volume by box volume.' },
       steps: [
         step(
-          'Quick Solution Plan: Convert 1 m = 100 cm, then divide the carton volume by one sweet box volume, cancelling common factors before multiplying.',
-          'விரைவுத் தீர்வு: 1 மீ = 100 செ.மீ என மாற்றி, அட்டைப்பெட்டியின் கனஅளவை ஒரு இனிப்புப் பெட்டியின் கனஅளவால் வகுக்கவும்.',
-          'Number of boxes = (100 × 88 × 63) / (22 × 18 × 10)',
-          '\\text{Number of boxes} = \\dfrac{100 \\times 88 \\times 63}{22 \\times 18 \\times 10}'
+          'Quick Solution Plan: Convert 1 m = 100 cm, then divide the carton volume by one sweet box volume to get the textbook’s capacity by volume.',
+          'விரைவுத் தீர்வு: 1 மீ = 100 செ.மீ என மாற்றி, அட்டைப்பெட்டியின் கனஅளவை ஒரு இனிப்புப் பெட்டியின் கனஅளவால் வகுத்து, கனஅளவின் அடிப்படையிலான கொள்ளளவைக் காண்க.',
+          'Volume ratio = (100 × 88 × 63) / (22 × 18 × 10)',
+          '\\text{Volume ratio} = \\dfrac{100 \\times 88 \\times 63}{22 \\times 18 \\times 10}'
         ),
         step(
-          'Cancel cleanly: 100/10 = 10, 88/22 = 4, and 63/18 = 7/2.',
-          'சுருக்க: 100/10 = 10, 88/22 = 4, 63/18 = 7/2.',
-          '10 × 4 × (7/2) = 140 boxes',
+          'Cancel the common factors to obtain the volume ratio. Let N be the number of boxes packed with their faces parallel to the carton walls.',
+          'பொதுக் காரணிகளை நீக்கிக் கனஅளவுகளின் விகிதத்தைக் காண்க. அட்டைப்பெட்டியின் பக்கங்களுக்கு இணையாக அடுக்கப்படும் பெட்டிகளின் எண்ணிக்கை N என்க.',
+          '10 × 4 × (7/2) = 140',
           '\\dfrac{100 \\times 88 \\times 63}{22 \\times 18 \\times 10} = 10 \\times 4 \\times \\dfrac{7}{2} = 140'
         ),
         step(
-          'Understand Deeply — Keeping numerator and denominator factored lets us cancel 88/22 = 4 and 63/18 = 3.5 directly without computing 554,400 ÷ 3,960.',
-          'ஆழமாகப் புரிந்துகொள்ளுங்கள் — பெருக்காமல் வகுத்தலிலேயே சுருக்குவதால் 140 என மிக எளிதாக விடை கிடைக்கிறது.',
-          '140 boxes',
-          '140\\text{ boxes}'
+          'Understand Deeply — The volume ratio gives an upper bound. To fit 140 boxes, they would have to fill the entire carton. If the boxes are aligned with the carton walls, a line from the bottom to the top through the boxes crosses lengths of 10, 18 or 22 cm. These even lengths cannot add up to the carton height of 63 cm.',
+          'ஆழமாகப் புரிந்துகொள்ளுங்கள் — கனஅளவுகளின் விகிதம் அதிகபட்ச வரம்பைத் தருகிறது. 140 பெட்டிகள் பொருந்தினால் அவை முழு அட்டைப்பெட்டியையும் நிரப்ப வேண்டும். பெட்டிகளை அட்டைப்பெட்டியின் பக்கங்களுக்கு இணையாக அடுக்கினால், அடியிலிருந்து மேல் வரை செல்லும் ஒரு கோடு 10, 18 அல்லது 22 செ.மீ நீளமுள்ள பகுதிகளைக் கடக்கும். இந்த இரட்டை எண்களின் கூட்டுத்தொகை 63 செ.மீ ஆக முடியாது.',
+          '63 is odd; 10, 18 and 22 are even.',
+          '63=2\\cdot31+1'
         )
       ],
-      answer: '140 sweet boxes',
-      answerTa: '140 இனிப்புப் பெட்டிகள்',
-      answerLatex: '140'
+      answer: 'The textbook’s volume ratio is 140. In a wall-aligned arrangement, fewer than 140 boxes fit.',
+      answerTa: 'பாடநூலில் கொடுக்கப்பட்ட கனஅளவுகளின் விகிதம் 140. பக்கங்களுக்கு இணையாக அடுக்கும்போது 140-ஐ விடக் குறைவான பெட்டிகளே பொருந்தும்.',
+      answerLatex: 'N<140'
     },
 
     // Example 7.13
     {
       n: 13,
-      ref: makeRef(261, 267, 275, 281),
+      ref: makeRef(261, 267, 276, 282),
       title: { en: 'Volume of a Cube of Side 10 cm', ta: '10 செ.மீ பக்க அளவு கொண்ட கனசதுரத்தின் கனஅளவு' },
       q: {
         en: 'Find the volume of a cube whose side is 10 cm.',
@@ -545,7 +545,7 @@
     // Example 7.14
     {
       n: 14,
-      ref: makeRef(261, 267, 275, 281),
+      ref: makeRef(261, 267, 276, 282),
       title: { en: 'Side Length of a Cubical Tank Holding 64,000 Litres', ta: '64,000 லிட்டர் கொள்ளளவு கொண்ட கனசதுரத் தொட்டியின் பக்க அளவு' },
       q: {
         en: 'A cubical tank can hold 64,000 litres of water. Find the length of its side in metres.',
@@ -580,7 +580,7 @@
     // Example 7.15
     {
       n: 15,
-      ref: makeRef(261, 267, 276, 282),
+      ref: makeRef(261, 267, 277, 283),
       title: { en: 'Melting a Metallic Cube into a Cuboid', ta: 'உலோகக் கனசதுரத்தை உருக்கி கனசெவ்வகமாக மாற்றுதல்' },
       q: {
         en: 'The side of a metallic cube is 12 cm. It is melted and formed into a cuboid whose length and breadth are 18 cm and 16 cm respectively. Find the height of the cuboid.',

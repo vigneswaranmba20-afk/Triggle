@@ -35,7 +35,8 @@
    const lookup=chaptersByGrade.get(grade);
    return lookup?.legacy.get(item.id)||lookup?.numbers.get(String(item.chapter));
  };
- const isG10WorkedExample=item=>(Number(item?.classNum)===9||Number(item?.classNum)===10)&&(item?.kind==='textbook-example'||(Number(item?.classNum)===10&&/^\s*Example\b/i.test(item?.label?.en||'')));
+ const isGrade9Example=item=>Number(item?.classNum)===9&&item?.kind==='textbook-example';
+ const isWorkedExample=item=>(Number(item?.classNum)===9||Number(item?.classNum)===10)&&(item?.kind==='textbook-example'||(Number(item?.classNum)===10&&/^\s*Example\b/i.test(item?.label?.en||'')));
  const itemsByChapter=new WeakMap();
  const chapterItems=chapter=>{
    if(!itemsByChapter.has(chapter)){
@@ -128,7 +129,7 @@
  const textbookExampleList=chapter=>{
    if(!chapter||(grade!==9&&grade!==10))return [];
    if(!orderedExamples.has(chapter)){
-     const items=chapterItems(chapter).filter(isG10WorkedExample);
+     const items=chapterItems(chapter).filter(isWorkedExample);
      orderedExamples.set(chapter,items.sort((a,b)=>exampleNumber(a)-exampleNumber(b)));
    }
    return orderedExamples.get(chapter);
@@ -136,7 +137,7 @@
  const catalogueId=item=>item.duplicateOf||item.id;
  const activeList=()=>{
    const chapter=chapterForItem(current);
-   if(isG10WorkedExample(current)){
+   if(isWorkedExample(current)){
      const examples=textbookExampleList(chapter);
      if(examples.some(item=>item.id===catalogueId(current)))return examples;
    }
@@ -150,7 +151,7 @@
    return local.some(item=>item.id===current.id)?local:classes[grade].items;
  };
  const currentIndex=list=>list.findIndex(i=>i.id===catalogueId(current));
- const sectionForQuestion=item=>isG10WorkedExample(item)?'examples':'exercises';
+ const sectionForQuestion=item=>isWorkedExample(item)?'examples':'exercises';
  const labelForGroup=(e)=>e.endsWith('.examples')?(lang==='ta'?'எடுத்துக்காட்டுகள்':'Worked examples'):(e.includes('practice')?ui('practice')+' '+e.split('.')[0]:(e.endsWith('.unit')?ui('unitExercise')+' '+e.split('.')[0]:(lang==='ta'?'பயிற்சி ':'Exercise ')+e));
  function updateUrl(replace=false){
   const u=new URL(location.href);
@@ -257,7 +258,7 @@
        :(lang==='ta'?'தேர்வு':'Choose')+' '+c.text;
      if(c.type==='exercise'&&exerciseIndex){
        b.id='exerciseIndexLink';
-       if(isG10WorkedExample(current)){
+       if(isWorkedExample(current)){
          b.title=c.text+' · '+(lang==='ta'?'எடுத்துக்காட்டுகளின் பட்டியல்':'Worked examples list');
          b.onclick=()=>openChapterSection('examples',exerciseIndex);
        }else{
@@ -585,14 +586,34 @@
   const lesson=$('lessonCard');
   if(!lesson.hidden)window.TriggleNotation?.prepare?.(lesson);
  };
+ $('workedExampleDeep').addEventListener('toggle',prepareLessonMath);
  const lessonMathObserver=typeof ResizeObserver==='function'?new ResizeObserver(prepareLessonMath):null;
  function renderSteps(authored){
   lessonMathObserver?.disconnect();
   $('lessonCard').classList.toggle('twd-lesson',!!authored);
-  $('lessonCard').classList.toggle('g10-worked-example-lesson',isG10WorkedExample(current));
+  $('lessonCard').classList.toggle('g10-worked-example-lesson',isWorkedExample(current));
   $('questionText').classList.toggle('twd-question',!!authored);
   $('answerText').classList.toggle('twd-answer',!!authored);
   $('answerBox').hidden=true;
+  const grade9Example=isGrade9Example(current);
+  const deep=$('workedExampleDeep');
+  const detailRows=$('workedExampleDeepSteps');
+  deep.hidden=!grade9Example;
+  detailRows.replaceChildren();
+  if(grade9Example&&deep.dataset.example!==current.id){
+   deep.dataset.example=current.id;
+   deep.open=false;
+  }
+  const solutionHeading=$('solutionHeading');
+  solutionHeading.textContent=grade9Example?(lang==='ta'?'சுருக்கமான தீர்வு':'Quick Solution'):ui('stepByStep');
+  if(grade9Example){
+   solutionHeading.setAttribute('role','heading');
+   solutionHeading.setAttribute('aria-level','2');
+  }else{
+   solutionHeading.removeAttribute('role');
+   solutionHeading.removeAttribute('aria-level');
+  }
+  $('stepCount').hidden=grade9Example;
   if(authored){
    // Each subquestion already has its worked answer in sequence. Do not duplicate it.
    $('stepsList').innerHTML=authored.steps;
@@ -614,7 +635,15 @@
    formula.innerHTML=math(teacherBridge.math);
    intro.append(title,p,formula);rows.append(intro);
   }
-  all.forEach((s,i)=>rows.append(buildStep(s,i)));
+  if(!grade9Example)all.forEach((s,i)=>rows.append(buildStep(s,i)));
+  else all.forEach((step,index)=>{
+   const deepStep=step.en.startsWith('Understand Deeply');
+   const learnerStep={...step,
+    en:step.en.replace(/^(?:Quick Solution Plan:|Understand Deeply [—–-])\s*/, ''),
+    ta:step.ta.replace(/^(?:விரைவுத் தீர்வு:|ஆழமாகப் புரிந்துகொள்ளுங்கள் [—–-])\s*/, '')
+   };
+   (deepStep?detailRows:rows).append(buildStep(learnerStep,index));
+  });
   const localizedAnswer=tr(lang==='ta'&&current.answerTa?current.answerTa:current.answer)||'';const parts=String(localizedAnswer).split(/\s+;\s+/);
   const grade9Answer=grade9Presentation(current)?.answerMath;
   const possibleAnswerMath=(grade===9&&current.answerMath?.[lang])||
@@ -626,7 +655,7 @@
   $('answerText').classList.toggle('answer-grid',canGrid);
   $('answerText').classList.toggle('answer-grid-many',canGrid&&parts.length>=4);
   $('answerText').innerHTML=answerMath?workedMath(answerMath):(canGrid?parts.map(v=>'<span class="answer-part">'+workedMath(v)+'</span>').join(''):workedMath(localizedAnswer));
-  appendFinalStep(rows);
+  if(grade9Example)$('answerBox').hidden=false;else appendFinalStep(rows);
   $('stepsList').replaceChildren(rows);
   $('stepCount').textContent=lang==='ta'?all.length+' படிகள்':all.length+' steps';
   $('lessonCard').classList.toggle('many-steps',all.length>3);
@@ -684,14 +713,14 @@
  };
  function isQuestionFigure(item){
   if(resolveFigureSpec(item))return !item.figureInSolution;
-  if(isG10WorkedExample(item))return !!(window.TriggleG10WorkedExampleFigures?.supports(item)||window.TriggleG9WorkedExampleFigures?.supports(item));
+  if(isWorkedExample(item))return !!(window.TriggleG10WorkedExampleFigures?.supports(item)||window.TriggleG9WorkedExampleFigures?.supports(item));
   // The Figure button already opens a full Venn: no duplicate mini preview.
   if(window.TriggleSetVenn?.supports(item))return false;
   return !!(item.diagram && typeof item.diagram==='object' && /\b(diagram|figure|labelled|labeled)\b/i.test(item.q?.en||''));
  }
  function hasUsefulFigure(item){
   if(resolveFigureSpec(item))return true;
-  if(isG10WorkedExample(item))return !!(window.TriggleG10WorkedExampleFigures?.supports(item)||window.TriggleG9WorkedExampleFigures?.supports(item));
+  if(isWorkedExample(item))return !!(window.TriggleG10WorkedExampleFigures?.supports(item)||window.TriggleG9WorkedExampleFigures?.supports(item));
   if(window.TriggleSetVenn?.supports(item))return true;
   const d=item.diagram;if(!d)return false;
   if(isQuestionFigure(item))return true;
@@ -708,7 +737,7 @@
  }
  function mountFigure(container,markup,item){
   if(window.TriggleCoordinateFigures?.mount(container,item.id,figureOverride(item)?.description||tr(item.figureAlt),lang)){
-   if(markup&&isG10WorkedExample(item))container.insertAdjacentHTML('afterbegin',markup);
+   if(markup&&isWorkedExample(item))container.insertAdjacentHTML('afterbegin',markup);
    return;
   }
   if(item.id==='c10-4-ex4-3-q4'&&window.TriggleG10DiagramGuard){
@@ -772,6 +801,9 @@
    $('allChaptersReturn').hidden=true; // Chapters remain accessible through the existing breadcrumb/menu.
    $('questionNavDock').hidden=!showingQuestion;
    document.body.classList.toggle('textbook-reader',showingQuestion);
+   const grade9Example=showingQuestion&&isGrade9Example(current);
+   document.body.classList.toggle('g9-example-reader',grade9Example);
+   $('quickSolutionAction').hidden=grade9Example;
    const discovering=homeView||classIndex;
    document.body.classList.toggle('discovery-active',discovering);
    document.body.classList.toggle('home-active',homeView);
@@ -791,10 +823,10 @@
   const list=activeList();const n=currentIndex(list),position=n+1,chapter=chapterForItem(current)?.title||classes[grade].chapters[current.chapter]||current.topic;
    const questionChapter=chapterForItem(current);
    const isTextbookExercise=!!questionChapter&&textbookExerciseList(questionChapter).some(item=>item.id===catalogueId(current));
-   const isWorkedExample=isG10WorkedExample(current);
+   const workedExample=isWorkedExample(current);
    document.body.classList.toggle('exercise-reading-scale',isTextbookExercise&&(grade===9||(grade===10&&String(typographyChapter)==='2')));
   $('classHeading').textContent=ui('class')+' '+grade;$('classEmblem').querySelector('span').textContent=grade;
-  renderBreadcrumb(chapter,(isTextbookExercise||isWorkedExample)?questionChapter:null);
+  renderBreadcrumb(chapter,(isTextbookExercise||workedExample)?questionChapter:null);
   $('gradeTotal').textContent=list.length+' '+ui('lessons');
   const emblem=$('questionEmblem');
   const emblemChapter=questionChapter?.id||'';
@@ -805,7 +837,8 @@
   const label=questionLabel(current);
   const group=labelForGroup(current.exercise);
   $('questionHead').textContent=label.startsWith(group+' · ')?label.slice(group.length+3):label;
-  $('questionPickerLabel').textContent=lang==='ta'?'வினாக்கள்':'Questions';
+  $('questionPickerLabel').textContent=grade9Example?(lang==='ta'?'எடுத்துக்காட்டுகள்':'Examples'):(lang==='ta'?'வினாக்கள்':'Questions');
+  $('workedExampleDeepLabel').textContent=lang==='ta'?'விரிவாகப் புரிந்துகொள்க':'Understand Deeply';
   $('itemPosition').textContent=position+' / '+list.length;
   $('questionPicker').setAttribute('aria-label',$('questionPickerLabel').textContent+' '+$('itemPosition').textContent);
   $('questionTrack').firstElementChild.style.inlineSize=(position/list.length*100)+'%';
@@ -914,8 +947,9 @@
   $('pageStatus').textContent=position+' '+ui('of')+' '+list.length;$('pageFill').style.width=(position/list.length*100)+'%';
   $('previous').disabled=n===0;$('next').disabled=n===list.length-1;
   const geometryExercise=isGeometryExercise(current)&&isTextbookExercise;
-  $('questionTopNav').hidden=!geometryExercise;
-  $('questionTopNav').setAttribute('aria-label',ui('navigateQuestions'));
+  $('questionTopNav').hidden=!geometryExercise&&!grade9Example;
+  $('questionTopNav').setAttribute('aria-label',grade9Example?(lang==='ta'?'எடுத்துக்காட்டு வழிசெலுத்தல், மேல்':'Example navigation, top'):ui('navigateQuestions'));
+  $('questionNavDock').setAttribute('aria-label',grade9Example?(lang==='ta'?'எடுத்துக்காட்டு வழிசெலுத்தல், கீழ்':'Example navigation, bottom'):ui('navigateQuestions'));
   $('questionTopPrevious').disabled=$('previous').disabled;
   $('questionTopNext').disabled=$('next').disabled;
   for(const [id,label] of [['questionTopPrevious',ui('previous')],['questionTopNext',ui('nextQuestion')]]){

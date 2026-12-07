@@ -33,7 +33,7 @@
     // Example 2.1
     {
       n: 1,
-      ref: makeRef(43, 49, 45, 51),
+      ref: makeRef(44, 50, 46, 52),
       title: {
         en: 'Finding Rational Numbers Between Two Fractions',
         ta: 'இரு விகிதமுறு எண்களுக்கு இடையே விகிதமுறு எண்கள் காணுதல்'
@@ -84,7 +84,7 @@
     // Example 2.2
     {
       n: 2,
-      ref: makeRef(45, 51, 47, 53),
+      ref: makeRef(47, 53, 50, 56),
       title: {
         en: 'Converting Rational Numbers to Recurring Decimals',
         ta: 'விகிதமுறு எண்களைச் சுழல் தசம வடிவில் எழுதுதல்'
@@ -135,7 +135,7 @@
     // Example 2.3
     {
       n: 3,
-      ref: makeRef(48, 54, 50, 56),
+      ref: makeRef(48, 54, 51, 57),
       title: {
         en: 'Using 1/3 = 0.3̅ to Express 1/27 and 59/27 as Decimals',
         ta: '1/3 = 0.3̅-ஐப் பயன்படுத்தி 1/27 மற்றும் 59/27-ஐத் தசம வடிவில் எழுதுதல்'
@@ -186,7 +186,7 @@
     // Example 2.4
     {
       n: 4,
-      ref: makeRef(48, 54, 51, 57),
+      ref: makeRef(49, 55, 52, 58),
       title: {
         en: 'Converting Terminating Decimals to p/q Form',
         ta: 'முடிவுறு தசம எண்களை p/q வடிவில் மாற்றுதல்'
@@ -239,7 +239,7 @@
     // Example 2.5
     {
       n: 5,
-      ref: makeRef(49, 55, 52, 58),
+      ref: makeRef(50, 56, 53, 59),
       title: {
         en: 'Converting Recurring Decimals to p/q Form',
         ta: 'சுழல் தசம எண்களை p/q வடிவில் மாற்றுதல்'
@@ -394,7 +394,7 @@
     // Example 2.8
     {
       n: 8,
-      ref: makeRef(53, 59, 56, 62),
+      ref: makeRef(52, 58, 56, 62),
       title: {
         en: 'Decimal Expansion of √3 by Long Division',
         ta: 'நீள் வகுத்தல் முறையில் √3-இன் தசம விரிவு'
@@ -498,7 +498,7 @@
     // Example 2.10
     {
       n: 10,
-      ref: makeRef(53, 59, 57, 63),
+      ref: makeRef(53, 59, 56, 62),
       title: {
         en: 'Finding Three Irrational Numbers Between 0.12 and 0.13',
         ta: '0.12 மற்றும் 0.13-க்கு இடையே மூன்று விகிதமுறா எண்கள் காணுதல்'
@@ -687,7 +687,7 @@
     // Example 2.14
     {
       n: 14,
-      ref: makeRef(56, 62, 59, 65),
+      ref: makeRef(56, 62, 60, 66),
       title: {
         en: 'Representing 4.863 on the Number Line (Successive Magnification)',
         ta: 'தொடர் உருப்பெருக்க முறையில் எண்கோட்டில் 4.863-ஐக் குறித்தல்'
@@ -735,7 +735,7 @@
     // Example 2.15
     {
       n: 15,
-      ref: makeRef(56, 62, 60, 66),
+      ref: makeRef(56, 62, 61, 67),
       title: {
         en: 'Representing 3.4̅5̅ up to 4 Decimal Places on the Number Line',
         ta: 'எண்கோட்டில் 3.4̅5̅-ஐ 4 தசம இடங்களுக்குக் குறித்தல்'
@@ -783,7 +783,7 @@
     // Example 2.16
     {
       n: 16,
-      ref: makeRef(60, 66, 64, 70),
+      ref: makeRef(59, 65, 63, 69),
       title: {
         en: 'Expressing Numbers in the Form 2ⁿ',
         ta: 'எண்களை 2ⁿ வடிவில் எழுதுதல்'
@@ -834,7 +834,7 @@
     // Example 2.17
     {
       n: 17,
-      ref: makeRef(61, 67, 65, 71),
+      ref: makeRef(59, 65, 64, 70),
       title: {
         en: 'Evaluating Fractional and Negative Exponents',
         ta: 'பின்ன மற்றும் எதிர் அடுக்குகளின் மதிப்பு காணுதல்'
@@ -930,7 +930,7 @@
     // Example 2.19
     {
       n: 19,
-      ref: makeRef(63, 69, 67, 73),
+      ref: makeRef(62, 68, 67, 73),
       title: {
         en: 'Simplest Form of Surds and Comparing ³√7 and ⁴√5',
         ta: 'முறுடுகளின் எளிய வடிவம் மற்றும் ³√7, ⁴√5 ஒப்பீடு'
@@ -981,7 +981,7 @@
     // Example 2.20
     {
       n: 20,
-      ref: makeRef(63, 69, 67, 73),
+      ref: makeRef(63, 69, 68, 74),
       title: {
         en: 'Arranging Surds in Ascending Order',
         ta: 'முறுடுகளை ஏறுவரிசையில் எழுதுதல்'
@@ -1032,7 +1032,7 @@
     // Example 2.21
     {
       n: 21,
-      ref: makeRef(63, 69, 68, 74),
+      ref: makeRef(63, 69, 69, 75),
       title: {
         en: 'Order, Radicand, and Coefficient of Simplified Surds',
         ta: 'எளிய வடிவ முறுடுகளின் வரிசை, அடிமானம் மற்றும் கெழு'
@@ -1083,7 +1083,7 @@
     // Example 2.22
     {
       n: 22,
-      ref: makeRef(64, 70, 69, 75),
+      ref: makeRef(65, 71, 70, 76),
       title: {
         en: 'Adding and Subtracting Like Surds',
         ta: 'ஒத்த முறுடுகளைக் கூட்டுதல் மற்றும் கழித்தல்'
@@ -1130,7 +1130,7 @@
     // Example 2.23
     {
       n: 23,
-      ref: makeRef(64, 70, 69, 75),
+      ref: makeRef(65, 71, 70, 76),
       title: {
         en: 'Simplifying Sums of Surds by Reducing to Like Surds',
         ta: 'ஒத்த முறுடுகளாக மாற்றிச் சுருக்குதல்'
@@ -1181,7 +1181,7 @@
     // Example 2.24
     {
       n: 24,
-      ref: makeRef(65, 71, 70, 76),
+      ref: makeRef(66, 72, 71, 77),
       title: {
         en: 'Multiplying Cube-Root Surds',
         ta: 'முப்படி முறுடுகளைப் பெருக்குதல்'

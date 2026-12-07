@@ -33,7 +33,7 @@
     // Example 8.1
     {
       n: 1,
-      ref: makeRef(273, 279, 287, 293),
+      ref: makeRef(273, 279, 289, 295),
       title: { en: 'Mean of Grouped Data by Direct Method', ta: 'நேரடி முறையில் தொகுக்கப்பட்ட தரவின் சராசரி' },
       q: {
         en: 'The following data gives the number of residents in an area based on their age. Find the average age of the residents.',
@@ -41,7 +41,7 @@
       },
       dataTable: {
         headers: ['Age', '0–10', '10–20', '20–30', '30–40', '40–50', '50–60'],
-        headersTa: ['வயது', '0–10', '10–20', '20–30', '30–40', '40–50', '50–60'],
+        ta: { headers: ["வயது", "0–10", "10–20", "20–30", "30–40", "40–50", "50–60"], rows: [["குடியிருப்போர் எண்ணிக்கை (f)", 2, 6, 9, 7, 4, 2]] },
         rows: [['Number of Residents (f)', 2, 6, 9, 7, 4, 2]]
       },
       difficulty: { level: 'easy', basis: 'Computing class midvalues x, products fx, and ∑fx / ∑f.' },
@@ -79,7 +79,7 @@
     // Example 8.2
     {
       n: 2,
-      ref: makeRef(274, 280, 289, 295),
+      ref: makeRef(274, 280, 290, 296),
       title: { en: 'Mean by Assumed Mean Method', ta: 'ஊகச் சராசரி முறையில் சராசரி காணுதல்' },
       q: {
         en: 'Find the mean for the following frequency table using the Assumed Mean Method.',
@@ -87,7 +87,7 @@
       },
       dataTable: {
         headers: ['Class Interval', '100–120', '120–140', '140–160', '160–180', '180–200', '200–220', '220–240'],
-        headersTa: ['பிரிவு இடைவெளி', '100–120', '120–140', '140–160', '160–180', '180–200', '200–220', '220–240'],
+        ta: { headers: ["பிரிவு இடைவெளி", "100–120", "120–140", "140–160", "160–180", "180–200", "200–220", "220–240"], rows: [["நிகழ்வெண்", 10, 8, 4, 4, 3, 1, 2]] },
         rows: [['Frequency', 10, 8, 4, 4, 3, 1, 2]]
       },
       difficulty: { level: 'medium', basis: 'Computing deviations d = x − 170 and applying A + ∑fd / ∑f.' },
@@ -125,7 +125,7 @@
     // Example 8.3
     {
       n: 3,
-      ref: makeRef(275, 281, 290, 296),
+      ref: makeRef(275, 281, 291, 297),
       title: { en: 'Mean by Step Deviation Method', ta: 'படி விலக்க முறையில் சராசரி காணுதல்' },
       q: {
         en: 'Find the mean of the following distribution using Step Deviation Method.',
@@ -133,7 +133,7 @@
       },
       dataTable: {
         headers: ['Class Interval', '0–8', '8–16', '16–24', '24–32', '32–40', '40–48'],
-        headersTa: ['பிரிவு இடைவெளி', '0–8', '8–16', '16–24', '24–32', '32–40', '40–48'],
+        ta: { headers: ["பிரிவு இடைவெளி", "0–8", "8–16", "16–24", "24–32", "32–40", "40–48"], rows: [["நிகழ்வெண் (f)", 10, 20, 14, 16, 18, 22]] },
         rows: [['Frequency (f)', 10, 20, 14, 16, 18, 22]]
       },
       difficulty: { level: 'medium', basis: 'Using d = (x − 28)/8 and computing A + (∑fd / ∑f) × c.' },
@@ -171,7 +171,7 @@
     // Example 8.4
     {
       n: 4,
-      ref: makeRef(277, 283, 291, 297),
+      ref: makeRef(276, 282, 292, 298),
       title: { en: 'Sum of Deviations from the Arithmetic Mean', ta: 'கூட்டுச் சராசரியிலிருந்து விலக்கங்களின் கூடுதல்' },
       q: {
         en: 'Find the sum of the deviations from the arithmetic mean for the following observations: 21, 30, 22, 16, 24, 28, 18, 17.',
@@ -206,7 +206,7 @@
     // Example 8.5
     {
       n: 5,
-      ref: makeRef(277, 283, 291, 297),
+      ref: makeRef(276, 282, 292, 298),
       title: { en: 'Effect of Adding a Constant to Each Observation on the Mean', ta: 'ஒவ்வொரு மதிப்புடனும் 4-ஐக் கூட்டும்போது புதிய சராசரி' },
       q: {
         en: 'The arithmetic mean of 6 values is 45 and if each value is increased by 4, then find the arithmetic mean of new set of values.',
@@ -241,7 +241,7 @@
     // Example 8.6
     {
       n: 6,
-      ref: makeRef(277, 283, 292, 298),
+      ref: makeRef(276, 282, 292, 298),
       title: { en: 'Effect of Dividing Each Observation by 3 on the Mean', ta: 'ஒவ்வொரு மதிப்பையும் 3-ஆல் வகுக்கும்போது புதிய சராசரி' },
       q: {
         en: 'If the arithmetic mean of 7 values is 30 and if each value is divided by 3, then find the arithmetic mean of new set of values.',
@@ -276,7 +276,7 @@
     // Example 8.7
     {
       n: 7,
-      ref: makeRef(278, 284, 293, 299),
+      ref: makeRef(277, 283, 293, 299),
       title: { en: 'Correcting a Misread Entry in the Mean', ta: 'தவறாகப் படிக்கப்பட்ட மதிப்பைச் சரிசெய்து சரியான சராசரி காணுதல்' },
       q: {
         en: 'The average mark of 25 students was found to be 78.4. Later on, it was found that score of 96 was misread as 69. Find the correct mean of the marks.',
@@ -311,7 +311,7 @@
     // Example 8.8
     {
       n: 8,
-      ref: makeRef(279, 285, 294, 300),
+      ref: makeRef(279, 285, 296, 302),
       title: { en: 'Median of Odd Number of Ungrouped Observations', ta: 'ஒற்றை எண்ணிக்கைத் தரவுகளின் இடைநிலை அளவு' },
       q: {
         en: 'The following are scores obtained by 11 players in a cricket match: 7, 21, 45, 12, 56, 35, 25, 0, 58, 66, 29. Find the median score.',
@@ -346,7 +346,7 @@
     // Example 8.9
     {
       n: 9,
-      ref: makeRef(280, 286, 294, 300),
+      ref: makeRef(280, 286, 296, 302),
       title: { en: 'Median of Even Number of Ungrouped Observations', ta: 'இரட்டை எண்ணிக்கைத் தரவுகளின் இடைநிலை அளவு' },
       q: {
         en: 'For the following ungrouped data 10, 17, 16, 21, 13, 18, 12, 10, 19, 22, find the median.',
@@ -381,7 +381,7 @@
     // Example 8.10
     {
       n: 10,
-      ref: makeRef(280, 286, 295, 301),
+      ref: makeRef(280, 286, 296, 302),
       title: { en: 'Comparing Achievement in Two Subjects Using Medians', ta: 'இடைநிலை அளவுகள் மூலம் இரு பாடங்களின் அடைவு நிலையை ஒப்பிடுதல்' },
       q: {
         en: 'The table represents the marks obtained by 12 students in Mathematics and Science. Indicate in which subject the level of achievement is higher.',
@@ -389,7 +389,7 @@
       },
       dataTable: {
         headers: ['Subject', 'Marks'],
-        headersTa: ['பாடம்', 'மதிப்பெண்கள்'],
+        ta: { headers: ["பாடம்", "மதிப்பெண்கள்"], rows: [["கணிதம்", "52, 55, 32, 30, 60, 44, 28, 25, 50, 75, 33, 62"], ["அறிவியல்", "54, 42, 48, 49, 27, 25, 24, 19, 28, 58, 42, 69"]] },
         rows: [
           ['Mathematics', '52, 55, 32, 30, 60, 44, 28, 25, 50, 75, 33, 62'],
           ['Science', '54, 42, 48, 49, 27, 25, 24, 19, 28, 58, 42, 69']
@@ -424,7 +424,7 @@
     // Example 8.11
     {
       n: 11,
-      ref: makeRef(281, 287, 295, 301),
+      ref: makeRef(281, 287, 297, 303),
       title: { en: 'Median of an Ungrouped Frequency Distribution', ta: 'தொகுக்கப்படாத நிகழ்வெண் பரவலின் இடைநிலை அளவு' },
       q: {
         en: 'Calculate the median for the following data: Heights (cm) 160, 150, 152, 161, 156, 154, 155 with frequencies 12, 8, 4, 4, 3, 3, 7 respectively.',
@@ -432,7 +432,7 @@
       },
       dataTable: {
         headers: ['Height (cm)', '150', '152', '154', '155', '156', '160', '161'],
-        headersTa: ['உயரம் (செ.மீ)', '150', '152', '154', '155', '156', '160', '161'],
+        ta: { headers: ["உயரம் (செ.மீ)", "150", "152", "154", "155", "156", "160", "161"], rows: [["மாணவர்களின் எண்ணிக்கை", 8, 4, 3, 7, 3, 12, 4]] },
         rows: [['No. of Students', 8, 4, 3, 7, 3, 12, 4]]
       },
       difficulty: { level: 'easy', basis: 'Sorting heights, forming cumulative frequency, and locating the 21st item.' },
@@ -464,7 +464,7 @@
     // Example 8.12
     {
       n: 12,
-      ref: makeRef(282, 288, 297, 303),
+      ref: makeRef(282, 288, 299, 305),
       title: { en: 'Median of Grouped Data (Weekly Expenditure)', ta: 'தொகுக்கப்பட்ட தரவின் இடைநிலை அளவு (வாராந்திரச் செலவு)' },
       q: {
         en: 'The following table gives the weekly expenditure of 200 families. Find the median of the weekly expenditure.',
@@ -472,7 +472,7 @@
       },
       dataTable: {
         headers: ['Weekly expenditure (₹)', '0–1000', '1000–2000', '2000–3000', '3000–4000', '4000–5000'],
-        headersTa: ['வாரச் செலவு (₹)', '0–1000', '1000–2000', '2000–3000', '3000–4000', '4000–5000'],
+        ta: { headers: ["வாரச் செலவு (₹)", "0–1000", "1000–2000", "2000–3000", "3000–4000", "4000–5000"], rows: [["குடும்பங்கள் (f)", 28, 46, 54, 42, 30]] },
         rows: [['Families (f)', 28, 46, 54, 42, 30]]
       },
       difficulty: { level: 'medium', basis: 'Locating median class 2000–3000 and applying l + ((N/2 − m)/f) × c.' },
@@ -504,7 +504,7 @@
     // Example 8.13
     {
       n: 13,
-      ref: makeRef(283, 289, 297, 303),
+      ref: makeRef(283, 289, 300, 306),
       title: { en: 'Finding Missing Frequency x from Given Median', ta: 'கொடுக்கப்பட்ட இடைநிலையிலிருந்து விடுபட்ட நிகழ்வெண் x காணுதல்' },
       q: {
         en: 'The Median of the following data is 24. Find the value of x.',
@@ -512,7 +512,7 @@
       },
       dataTable: {
         headers: ['Class Interval', '0–10', '10–20', '20–30', '30–40', '40–50'],
-        headersTa: ['பிரிவு இடைவெளி', '0–10', '10–20', '20–30', '30–40', '40–50'],
+        ta: { headers: ["பிரிவு இடைவெளி", "0–10", "10–20", "20–30", "30–40", "40–50"], rows: [["நிகழ்வெண் (f)", 6, 24, "x", 16, 9]] },
         rows: [['Frequency (f)', 6, 24, 'x', 16, 9]]
       },
       difficulty: { level: 'medium', basis: 'Using median = 24 to identify class 20–30 and solving for x.' },
@@ -544,7 +544,7 @@
     // Example 8.14
     {
       n: 14,
-      ref: makeRef(284, 290, 299, 305),
+      ref: makeRef(285, 291, 302, 308),
       title: { en: 'Mode of Ungrouped Wages Data', ta: 'தொகுக்கப்படாத கூலித் தரவின் முகடு' },
       q: {
         en: 'In a rice mill, seven labours are receiving the daily wages of ₹500, ₹600, ₹600, ₹800, ₹800, ₹800 and ₹1000, find the modal wage.',
@@ -579,7 +579,7 @@
     // Example 8.15
     {
       n: 15,
-      ref: makeRef(284, 290, 299, 305),
+      ref: makeRef(285, 291, 302, 308),
       title: { en: 'Trimodal Distribution (Multiple Modes)', ta: 'மும்முகடுப் பரவல் (பல முகடுகள்)' },
       q: {
         en: 'Find the mode for the set of values 17, 18, 20, 20, 21, 21, 22, 22.',
@@ -614,7 +614,7 @@
     // Example 8.16
     {
       n: 16,
-      ref: makeRef(285, 291, 300, 306),
+      ref: makeRef(285, 291, 303, 309),
       title: { en: 'Mode of an Ungrouped Frequency Distribution', ta: 'தொகுக்கப்படாத நிகழ்வெண் பரவலின் முகடு' },
       q: {
         en: 'A set of numbers consists of five 4’s, four 5’s, nine 6’s, and six 9’s. What is the mode?',
@@ -622,7 +622,7 @@
       },
       dataTable: {
         headers: ['Size of item', '4', '5', '6', '9'],
-        headersTa: ['மதிப்பு', '4', '5', '6', '9'],
+        ta: { headers: ["மதிப்பு", "4", "5", "6", "9"], rows: [["நிகழ்வெண்", 5, 4, 9, 6]] },
         rows: [['Frequency', 5, 4, 9, 6]]
       },
       difficulty: { level: 'easy', basis: 'Selecting the value 6 with maximum frequency 9.' },
@@ -654,7 +654,7 @@
     // Example 8.17
     {
       n: 17,
-      ref: makeRef(286, 292, 301, 307),
+      ref: makeRef(286, 292, 303, 309),
       title: { en: 'Mode of Grouped Data with Discontinuous Class Intervals', ta: 'தொடர்ச்சியற்ற பிரிவு இடைவெளிகளின் முகடு காணுதல்' },
       q: {
         en: 'Find the mode for the following data.',
@@ -662,7 +662,7 @@
       },
       dataTable: {
         headers: ['Marks', '1–5', '6–10', '11–15', '16–20', '21–25'],
-        headersTa: ['மதிப்பெண்கள்', '1–5', '6–10', '11–15', '16–20', '21–25'],
+        ta: { headers: ["மதிப்பெண்கள்", "1–5", "6–10", "11–15", "16–20", "21–25"], rows: [["மாணவர்களின் எண்ணிக்கை", 7, 10, 16, 32, 24]] },
         rows: [['No. of students', 7, 10, 16, 32, 24]]
       },
       difficulty: { level: 'medium', basis: 'Converting to continuous intervals (15.5–20.5) and applying the grouped mode formula.' },
@@ -694,36 +694,36 @@
     // Example 8.18
     {
       n: 18,
-      ref: makeRef(287, 293, 302, 308),
+      ref: makeRef(287, 293, 304, 310),
       title: { en: 'Finding Median Using the Empirical Relation', ta: 'அனுபவத் தொடர்பு மூலம் இடைநிலை காணுதல்' },
       q: {
         en: 'In a distribution, the mean and mode are 66 and 60 respectively. Calculate the median.',
         ta: 'ஒரு பரவலின் சராசரி மற்றும் முகடு முறையே 66 மற்றும் 60 எனில், இடைநிலை அளவைக் காண்க.'
       },
-      difficulty: { level: 'easy', basis: 'Using Mode = 3 Median − 2 Mean.' },
+      difficulty: { level: 'easy', basis: 'Estimating the median with the textbook’s empirical relationship.' },
       steps: [
         step(
-          'Quick Solution Plan: Substitute Mean = 66 and Mode = 60 into the empirical relation Mode = 3 Median − 2 Mean.',
-          'விரைவுத் தீர்வு: முகடு = 3 இடைநிலை − 2 சராசரி என்ற தொடர்பில் சராசரி = 66, முகடு = 60 எனப் பிரதியிடுக.',
-          'Mode = 3 Median − 2 Mean',
-          '\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean}'
+          'Quick Solution Plan: Substitute Mean = 66 and Mode = 60 into the empirical relationship for a nearly symmetric distribution.',
+          'விரைவுத் தீர்வு: ஏறத்தாழச் சமச்சீரான பரவலுக்கான அனுபவத் தொடர்பில் சராசரி = 66, முகடு = 60 எனப் பிரதியிடுக.',
+          'Mode ≈ 3 Median − 2 Mean',
+          '\\text{Mode} \\approx 3\\,\\text{Median} - 2\\,\\text{Mean}'
         ),
         step(
-          'Solve 60 = 3 Median − 2(66): 3 Median = 60 + 132 = 192 ⇒ Median = 192 / 3 = 64.',
-          '60 = 3 இடைநிலை − 132 ⇒ 3 இடைநிலை = 192 ⇒ இடைநிலை = 64.',
-          'Median = 192 / 3 = 64',
-          '60 = 3\\,\\text{Median} - 2(66) \\implies 3\\,\\text{Median} = 60 + 132 = 192 \\implies \\text{Median} = \\dfrac{192}{3} = 64'
+          'Write M for the median. Add twice the mean to the mode and divide by three.',
+          'இடைநிலையை M என்க. முகட்டுடன் சராசரியின் இருமடங்கைக் கூட்டி மூன்றால் வகுக்கவும்.',
+          'Median ≈ 192 / 3 = 64',
+          '\\begin{aligned} 3M &\\approx 60+2(66)=192 \\\\ M &\\approx \\dfrac{192}{3}=64 \\end{aligned}'
         ),
         step(
-          'Understand Deeply — Notice the median (64) lies between mode (60) and mean (66), twice as close to the mean as to the mode.',
-          'ஆழமாகப் புரிந்துகொள்ளுங்கள் — இடைநிலை (64) எப்போதும் முகடு (60) மற்றும் சராசரி (66) ஆகியவற்றிற்கு இடையிலேயே அமையும்.',
-          '64',
-          '64'
+          'Understand Deeply — For this estimate, the median is two units below the mean and four units above the mode. The empirical relationship is approximate, so an exact median would require the data.',
+          'ஆழமாகப் புரிந்துகொள்ளுங்கள் — இந்த மதிப்பீட்டில் இடைநிலை சராசரியை விட 2 குறைவு, முகட்டை விட 4 அதிகம். அனுபவத் தொடர்பு தோராயமானது. துல்லியமான இடைநிலைக்குத் தரவுகள் தேவை.',
+          'M ≈ 64',
+          'M \\approx 64'
         )
       ],
-      answer: '64',
-      answerTa: '64',
-      answerLatex: '64'
+      answer: 'Median ≈ 64',
+      answerTa: 'இடைநிலை ≈ 64',
+      answerLatex: 'M \\approx 64'
     }
   ];
 
