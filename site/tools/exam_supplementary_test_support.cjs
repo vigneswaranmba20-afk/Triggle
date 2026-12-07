@@ -135,7 +135,8 @@ async function checkSupplementarySession(browser, grade) {
           assert.equal(digest(await fs.readFile(await saved.path())), paper.mathsOnlyPdf.sha256);
           assert.notEqual(paper.mathsOnlyPdf.sha256, mainPaper.mathsOnlyPdf.sha256);
         }
-        await card.locator('.ep-card-practise').click();
+        assert.equal(await card.locator('a:not([download])').count(), 0, 'Supplementary cards offer only PDF downloads');
+        await page.goto(route({ lang, paper: session }));
         await page.locator(`.ep-question-link[data-exam-id="${id}"]`).click();
         await metadata.waitFor();
         assert.equal(await metadata.textContent(), annotation(lang));
@@ -172,7 +173,9 @@ async function checkSupplementarySession(browser, grade) {
     assert.equal(await metadata.textContent(), annotation('ta'));
     if (grade12) {
       await page.goto(route({ lang: 'ta' }));
-      await page.getByRole('link', { name: /கடைசியாகப் பார்த்த வினாவைத் தொடரவும்/ }).click();
+      await page.locator('.ep-card').first().waitFor();
+      assert.equal(await page.getByRole('link', { name: /கடைசியாகப் பார்த்த வினாவைத் தொடரவும்/ }).count(), 0);
+      await page.goto(route({ lang: 'ta', question: id }));
       assert.equal(await metadata.textContent(), annotation('ta'));
       assert.equal(new URL(page.url()).searchParams.get('question'), id);
     }
