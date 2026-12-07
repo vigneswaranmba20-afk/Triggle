@@ -5,7 +5,8 @@ window.InfinityModels = (() => {
   const rounded = x => Number(x.toFixed(4));
   const samples = (fn, start, end, n = 96) =>
     Array.from({length: n + 1}, (_, i) => {
-      const x = start + (end - start) * i / n;
+      // Preserve exact endpoints; arithmetic interpolation can drift past an inverse-function domain.
+      const x = i === 0 ? start : i === n ? end : start + (end - start) * i / n;
       return [x, fn(x)];
     });
   const line = (points, kind = 'primary') => ({points, kind});
