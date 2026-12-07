@@ -77,7 +77,7 @@ async function checkPublic(base, browser) {
   assert.deepEqual(await page.locator('.ep-card').evaluateAll(cards => cards.map(card => Number(card.dataset.year))),
     publicManifest.papers.map(paper => paper.year));
   assert.deepEqual(loaded, ['/exam-papers/g12/manifest.json'], 'Do not load paper or chapter packs on the landing page');
-  assert.equal(await page.locator('.ep-card .ep-card-practise').count(), publicManifest.papers.length, 'Paper cards use Practise as primary CTA');
+  assert.equal(await page.locator('.ep-card a:not([download])').count(), 0, 'PDF is the only paper-card action');
   assert.equal(await page.locator('.ep-card a[download]').count(), publicManifest.papers.length, 'Paper cards offer Mathematics-only PDF downloads');
 
   const questionBundles = {};
@@ -147,7 +147,7 @@ async function checkPublic(base, browser) {
   }
 
   // Verify Grade 10-style reading flow: complete question -> default-visible worked answer -> clear final answer,
-  // collapsed-by-default hint, honest AI-validated note, collapse/expand toggle, textbook link, language switch, filters and resume
+  // collapsed-by-default hint, honest AI-validated note, collapse/expand toggle, textbook link, language switch, filters and no resume action
   await page.goto(route(base, { paper: '2026-mar' }));
   await page.locator('.ep-question-link').first().waitFor();
   const exact = page.locator('[data-exam-id="tn-dge-g12-2026-mar-maths-q32"]');
@@ -173,7 +173,13 @@ async function checkPublic(base, browser) {
   await exact.waitFor();
   assert.equal(new URL(page.url()).searchParams.get('paper'), '2026-mar');
   await page.goto(route(base, { lang: 'ta' }));
-  await page.getByRole('link', { name: 'கடைசியாகப் பார்த்த வினாவைத் தொடரவும்' }).click();
+  await page.locator('.ep-card').first().waitFor();
+  assert.equal(await page.getByRole('link', { name: 'கடைசியாகப் பார்த்த வினாவைத் தொடரவும்' }).count(), 0);
+  assert.equal(await page.locator('.ep-card a:not([download])').count(), 0);
+  await page.goto(route(base, { lang: 'en' }));
+  await page.locator('.ep-card').first().waitFor();
+  assert.equal(await page.getByRole('link', { name: 'Resume last question' }).count(), 0);
+  await page.goto(route(base, { lang: 'ta', question: 'tn-dge-g12-2026-mar-maths-q32' }));
   await page.locator('[data-question-id="tn-dge-g12-2026-mar-maths-q32"]').waitFor();
   await page.goto(route(base, { chapter: '13', view: 'chapters' }));
   await page.locator('.ep-card').first().waitFor();
@@ -305,7 +311,7 @@ async function checkPublic(base, browser) {
     failed = true;
     return request.abort();
   });
-  await page.locator('.ep-card [href*="paper=2022-may"]').click();
+  await page.goto(route(base, { paper: '2022-may' }));
   await page.getByRole('button', { name: 'Try again' }).click();
   await page.locator('.ep-question-link').first().waitFor();
   assert.deepEqual(errors, []);

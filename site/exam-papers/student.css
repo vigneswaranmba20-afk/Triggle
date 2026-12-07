@@ -480,7 +480,7 @@
   text-decoration: none;
 }
 
-.ep-student.ep-editorial .ep-card-practise { background: var(--editorial-accent); color: var(--editorial-white); }
+.ep-editorial .ep-paper-grid .ep-card-actions { justify-content: flex-end; }
 .ep-card-status { flex-basis: 100%; color: var(--editorial-muted); font-size: .8125rem; }
 .ep-editorial .ep-footer { border-color: var(--editorial-border); color: var(--editorial-muted); font-size: .8125rem; }
 
@@ -499,7 +499,6 @@
   .ep-student.ep-editorial :is(.ep-home, .ep-card-pdf, .lang-switch button:not(.active)):hover {
     background: var(--editorial-tint);
   }
-  .ep-student.ep-editorial .ep-card-practise:hover { background: var(--editorial-deep); }
 }
 
 .ep-student.ep-editorial :is(.ep-home, .ep-card-action, .appbar .lang-switch button):active {
