@@ -916,8 +916,11 @@ window.InfinityModels = (() => {
     };
     const height = model.reference ? 178 : 292;
     const width = 292;
-    const canvas = svg('svg', {class:'infinity-graph',viewBox:'0 0 340 ' + (height + 52),'aria-hidden':'true',focusable:'false'});
-    const inner = svg('svg', {x:26,y:22,width,height,viewBox:'0 0 ' + width + ' ' + height,overflow:'hidden'});
+    // Give exact radian tick labels room without changing the plot's aspect ratio.
+    const extra = model.yTickLabels ? 18 : 0;
+    const leftMargin = 26 + extra;
+    const canvas = svg('svg', {class:'infinity-graph',viewBox:'0 0 ' + (340 + extra) + ' ' + (height + 52),'aria-hidden':'true',focusable:'false'});
+    const inner = svg('svg', {x:leftMargin,y:22,width,height,viewBox:'0 0 ' + width + ' ' + height,overflow:'hidden'});
     const [x0,x1,y0,y1] = model.bounds;
     const xy = ([x,y]) => [(x-x0)/(x1-x0)*width,(y1-y)/(y1-y0)*height];
     const path = (points, kind, polygon = false) => svg(polygon ? 'polygon' : 'polyline', {
@@ -928,7 +931,7 @@ window.InfinityModels = (() => {
     const ticks = (first,last,step) => Array.from({length:Math.floor((last-first)/step)+1}, (_,i) => first+i*step);
     for (const [index,x] of (model.xTicks ?? ticks(Math.ceil(x0/dx)*dx,x1,dx)).entries()) {
       inner.append(path([[x,y0],[x,y1]],x === 0 ? 'axis' : 'grid-line'));
-      const label = svg('text',{x:xy([x,0])[0]+26,y:height+39,'text-anchor':'middle'});
+      const label = svg('text',{x:xy([x,0])[0]+leftMargin,y:height+39,'text-anchor':'middle'});
       label.textContent=model.xTickLabels?.[index] ?? String(x).replace(/-/g, '−');
       canvas.append(label);
     }
@@ -936,7 +939,7 @@ window.InfinityModels = (() => {
     const dy = spanY <= 2 ? .25 : (spanY > 40 ? 20 : (spanY > 8 ? 2 : 1));
     for (const [index,y] of (model.yTicks ?? ticks(Math.ceil(y0/dy)*dy,y1,dy)).entries()) {
       inner.append(path([[x0,y],[x1,y]],y === 0 ? 'axis' : 'grid-line'));
-      const label = svg('text',{x:22,y:xy([0,y])[1]+26,'text-anchor':'end'});
+      const label = svg('text',{x:leftMargin-4,y:xy([0,y])[1]+26,'text-anchor':'end'});
       label.textContent=model.yTickLabels?.[index] ?? String(y).replace(/-/g, '−');
       canvas.append(label);
     }
@@ -965,11 +968,11 @@ window.InfinityModels = (() => {
       reference.textContent = model.reference.label;
       canvas.append(reference);
     }
-    const vertical = svg('text',{x:26,y:14});
+    const vertical = svg('text',{x:leftMargin,y:14});
     vertical.textContent=model.verticalLabel ?? 'y';
     const horizontal = model.reference
       ? svg('text',{x:318,y:height+51,'text-anchor':'end'})
-      : svg('text',{x:326,y:height+39});
+      : svg('text',{x:326+extra,y:height+39});
     horizontal.textContent=model.horizontalLabel ?? (model.table ? 'k' : 'x');
     canvas.append(vertical,horizontal);
     return canvas;
