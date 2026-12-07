@@ -2428,5 +2428,491 @@
       "paperId": "tn-dge-g12-2026-mar-maths",
       "pdfPage": 93
     }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q01": {
+    "level": "easy",
+    "rationale": "Use |adj(adj A)| = |A|^((n-1)^2).",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 2
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q02": {
+    "level": "easy",
+    "rationale": "Use cube roots of unity ω^3 = 1 and 1 + ω + ω^2 = 0.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 2
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q03": {
+    "level": "moderate",
+    "rationale": "Factor out x and require the quadratic discriminant k^2 − 36 ≥ 0.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 2
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q04": {
+    "level": "moderate",
+    "rationale": "Solve −1 ≤ x^2 − 3 ≤ 1 for x.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 2
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q05": {
+    "level": "moderate",
+    "rationale": "Equate distance between centres to sum of radii.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 2
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q06": {
+    "level": "easy",
+    "rationale": "Use l^2 + m^2 + n^2 = 1 for direction cosines.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 3
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q07": {
+    "level": "moderate",
+    "rationale": "Differentiate x^2 e^(−2x) and evaluate at x = 1.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 3
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q08": {
+    "level": "easy",
+    "rationale": "Differentiate x/(x + 1) to find df.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 3
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q09": {
+    "level": "moderate",
+    "rationale": "Split odd and even parts on [−π/4, π/4].",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 3
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q10": {
+    "level": "easy",
+    "rationale": "Integrate −1/√(1 − x²) directly.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 4
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q11": {
+    "level": "easy",
+    "rationale": "Use |adj(AB)| = |A||B| for 2×2 matrices.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 4
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q12": {
+    "level": "moderate",
+    "rationale": "Simplify to rectangular form and find the Quadrant II argument.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 4
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q13": {
+    "level": "moderate",
+    "rationale": "Combine over a common denominator and apply L'Hôpital's rule.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 4
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q14": {
+    "level": "easy",
+    "rationale": "Integrate 1/(4 + x²) and equate (1/2)arctan(a/2) = π/8.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 5
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q15": {
+    "level": "easy",
+    "rationale": "Identify the false statement about biconditional tautologies.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 5
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q16": {
+    "level": "easy",
+    "rationale": "Set the scalar triple product determinant to zero.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 5
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q17": {
+    "level": "easy",
+    "rationale": "Express heads minus tails as i − (n − i) = 2i − n.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 5
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q18": {
+    "level": "easy",
+    "rationale": "Recognize that log(f(x)) is undefined for f(x) < 0 in R.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 6
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q19": {
+    "level": "moderate",
+    "rationale": "Use E(X) = p and Var(X) = pq for a Bernoulli trial.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 6
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q20": {
+    "level": "moderate",
+    "rationale": "Identify the differential equation with order 1 and degree 1.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 6
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q21": {
+    "level": "easy",
+    "rationale": "Compute A · A^T and verify it equals I_2.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 7
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q22": {
+    "level": "easy",
+    "rationale": "Simplify (1+i)/(1−i) = i and (1−i)/(1+i) = −i before cubing.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 7
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q23": {
+    "level": "moderate",
+    "rationale": "Use Descartes' rule of signs on even powers with positive coefficients.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 7
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q24": {
+    "level": "easy",
+    "rationale": "Evaluate the principal value of cosec⁻¹(−1) in [−π/2, π/2] \\ {0}.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 7
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q25": {
+    "level": "easy",
+    "rationale": "Substitute x = −a into y² = −4ax and find the chord length.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 7
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q26": {
+    "level": "easy",
+    "rationale": "Note discontinuity at x = 0 inside [−1, 1].",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 7
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q27": {
+    "level": "moderate",
+    "rationale": "Compare exact change ΔA with differential dA = 2πr dr.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 7
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q28": {
+    "level": "moderate",
+    "rationale": "Apply ∫_a^b f(x) dx = ∫_a^b f(a + b − x) dx.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 8
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q29": {
+    "level": "easy",
+    "rationale": "Separate variables and integrate.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 8
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q30": {
+    "level": "moderate",
+    "rationale": "Integrate k e^(−|x|) over (−∞, ∞) and set equal to 1.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 8
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q31": {
+    "level": "moderate",
+    "rationale": "Compute Δ, Δ_x, Δ_y for Cramer's rule.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 8
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q32": {
+    "level": "moderate",
+    "rationale": "Expand |z_1 + z_2|² using conjugates.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 8
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q33": {
+    "level": "moderate",
+    "rationale": "Analyze the sign of the discriminant k² − 8k.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 8
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q34": {
+    "level": "moderate",
+    "rationale": "Split the integral at x = −3.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 8
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q35": {
+    "level": "challenging",
+    "rationale": "Apply vector triple product to [a × b, b × c, c × a].",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 9
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q36": {
+    "level": "moderate",
+    "rationale": "Find critical points in [−3, 2] and compare with endpoints.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 9
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q37": {
+    "level": "moderate",
+    "rationale": "Apply the multivariable chain rule du/dt.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 9
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q38": {
+    "level": "easy",
+    "rationale": "Write the binomial PMF for n = 5, p = 1/2.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 9
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q39": {
+    "level": "easy",
+    "rationale": "Construct the 4-row truth table for De Morgan's law.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 9
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q40": {
+    "level": "moderate",
+    "rationale": "Use cos(2θ) = 1 − 2 sin²θ.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 9
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q41-a": {
+    "level": "moderate",
+    "rationale": "Construct the 5×5 Cayley table for +_5 on Z_5 and verify all 5 properties.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 9
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q41-b": {
+    "level": "challenging",
+    "rationale": "Minimize L = x + 2y subject to xy = 180000.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 10
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q42-a": {
+    "level": "challenging",
+    "rationale": "Express arg((z − i)/(z + 2)) = π/4 in Cartesian coordinates.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 10
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q42-b": {
+    "level": "moderate",
+    "rationale": "Find intersections (0, 0) and (4, 4) and integrate (2√x − x²/4).",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 10
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q43-a": {
+    "level": "challenging",
+    "rationale": "Convert to standard form, evaluate point at θ = π/3, and find tangent & normal.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 10
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q43-b": {
+    "level": "moderate",
+    "rationale": "Express V = (2/3)πr³ using h = 2r and differentiate with respect to t.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 10
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q44-a": {
+    "level": "challenging",
+    "rationale": "Factor x⁴ + 3x³ − 3x − 1 = (x² − 1)(x² + 3x + 1).",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 10
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q44-b": {
+    "level": "moderate",
+    "rationale": "Solve dP/dt = kP with P(5) = 3P₀ to find P(10).",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 11
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q45-a": {
+    "level": "challenging",
+    "rationale": "Derive (x/0.9)² + (y/0.3)² = 1 and compute e.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 11
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q45-b": {
+    "level": "moderate",
+    "rationale": "Find k = 1/4 on [1, 5], then compute F(x) and the three probabilities.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 11
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q46-a": {
+    "level": "challenging",
+    "rationale": "Take cross product of unit vectors at angles α and β.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 11
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q46-b": {
+    "level": "challenging",
+    "rationale": "Rewrite as a first-order linear ODE and use an integrating factor.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 11
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q47-a": {
+    "level": "challenging",
+    "rationale": "Take cross product of direction vectors for the normal, then form plane equations.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 12
+    }
+  },
+  "tn-dge-g12-2026-jul-supp-maths-q47-b": {
+    "level": "moderate",
+    "rationale": "Compute Δ = λ − 8 to separate trivial and non-trivial solutions.",
+    "reviewStatus": "ai_practice_estimate",
+    "source": {
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "pdfPage": 12
+    }
   }
 }

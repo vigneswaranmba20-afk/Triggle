@@ -35,6 +35,9 @@ const cases = [
     ['March 2026 · Public Exam · Q47A · 5 Marks', 'மார்ச் 2026 · பொதுத் தேர்வு · வி. 47A · 5 மதிப்பெண்கள்'],
   ] },
   { grade: 12, id: 'g12-ch7-example-7.11', rows: [] },
+  { grade: 12, id: 'g12-ch2-ex2.9-q21', rows: [
+    ['July 2026 · Supplementary · Q2 · 1 Mark', 'ஜூலை 2026 · துணைத் தேர்வு · வி. 2 · 1 மதிப்பெண்'],
+  ] },
   { grade: 10, id: 'tn-g10-2026-q01', paper: '2026-mar', rows: [
     ['March 2026 · Public Exam · Q1 · 1 Mark', 'மார்ச் 2026 · பொதுத் தேர்வு · வி. 1 · 1 மதிப்பெண்'],
   ] },
@@ -43,6 +46,9 @@ const cases = [
   ] },
   { grade: 12, id: 'tn-dge-g12-2023-mar-maths-q39', paper: '2023-mar', rows: [
     ['March 2023 · Public Exam · Q39 · 3 Marks', 'மார்ச் 2023 · பொதுத் தேர்வு · வி. 39 · 3 மதிப்பெண்கள்'],
+  ] },
+  { grade: 12, id: 'tn-dge-g12-2026-jul-supp-maths-q02', paper: '2026-jul-supp', rows: [
+    ['July 2026 · Supplementary · Q2 · 1 Mark', 'ஜூலை 2026 · துணைத் தேர்வு · வி. 2 · 1 மதிப்பெண்'],
   ] },
 ];
 
