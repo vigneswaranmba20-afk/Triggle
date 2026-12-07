@@ -29,7 +29,7 @@
   "gradeAccess": {
     "10": {
       "access": "public",
-      "paperCount": 5
+      "paperCount": 6
     },
     "12": {
       "access": "reviewer_restricted",
@@ -111,6 +111,84 @@
         "fileSizeBytes": 145925,
         "pageCount": 11,
         "sha256": "5227c64d3b71f5e412c07495863f2efc779590774876746bee0644ab89d7a399",
+        "unmodifiedOriginalPages": true
+      }
+    },
+    {
+      "id": "tn-dge-g10-2026-jul-supp-maths",
+      "grade": 10,
+      "year": 2026,
+      "session": {
+        "code": "JUL-SUPP",
+        "en": "July 2026",
+        "ta": "ஜூலை 2026"
+      },
+      "examination": {
+        "en": "SSLC Supplementary Examination",
+        "ta": "பத்தாம் வகுப்பு துணைத் தேர்வு"
+      },
+      "subject": {
+        "code": "9612",
+        "part": "Part - III",
+        "en": "Mathematics",
+        "ta": "கணிதம்"
+      },
+      "language": {
+        "code": "ta-en",
+        "en": "Tamil & English Version",
+        "ta": "தமிழ் மற்றும் ஆங்கில வழி"
+      },
+      "marks": 100,
+      "durationMinutes": 180,
+      "durationLabel": {
+        "en": "3 Hours",
+        "ta": "3 மணி நேரம்"
+      },
+      "pageRange": {
+        "start": 1,
+        "end": 11,
+        "count": 11,
+        "officialTotalPages": 11
+      },
+      "sourceUrl": "https://drive.google.com/file/d/17v-4LI2YDn3KPzgzEClWC8-ATWBX4yGO/view",
+      "officialSource": {
+        "publisher": {
+          "en": "Directorate of Government Examinations, Tamil Nadu",
+          "ta": "அரசுத் தேர்வுகள் இயக்ககம், தமிழ்நாடு"
+        },
+        "portalUrl": "https://apply1.tndge.org/dge-notification/SSLC",
+        "timetableUrl": "https://tnegadge.s3.amazonaws.com/notification/SSLC/1779370372.pdf",
+        "pdfUrl": "https://drive.google.com/file/d/17v-4LI2YDn3KPzgzEClWC8-ATWBX4yGO/view",
+        "pdfUrlWithPage": "https://drive.google.com/file/d/17v-4LI2YDn3KPzgzEClWC8-ATWBX4yGO/view#page=1",
+        "fileSizeBytes": 1961862,
+        "sha256": "e9b70f2835a97c9c6b69f822abcdcca98f4f62762154ff90926a0cc2244aad5d"
+      },
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-07",
+        "method": "native-scan-image-extraction-and-dge-timetable-audit",
+        "excludesBusinessMaths": true,
+        "excludesModelAndSupplementary": false,
+        "republicationApproval": "Project owner approved republication clearance on 2026-12-07; archive overlays removed from native scan images.",
+        "notes": "Verified Part-III Mathematics (Tamil & English Version, Booklet 9612, 10 July 2026 sitting per DGE timetable). Native scan images recovered without archive overlays."
+      },
+      "intelligence": {
+        "schemaVersion": "1.0.0",
+        "status": "published_source_index",
+        "questions": [],
+        "chapterMappings": [],
+        "textbookExerciseRefs": [],
+        "workedSolutions": [],
+        "examYearTags": [],
+        "marksFilterReady": false,
+        "chapterFrequencyAnalysis": null
+      },
+      "legacyPdfName": "tn-g10-2026-jul-supp-maths.pdf",
+      "mathsOnlyPdf": {
+        "path": "./pdfs/tn-g10-2026-jul-supp-maths.pdf",
+        "fileSizeBytes": 790395,
+        "pageCount": 11,
+        "sha256": "27e3d86633a0c0959d704dc6155ecab0a9455e616b2881341e82e07f527324e1",
         "unmodifiedOriginalPages": true
       }
     },

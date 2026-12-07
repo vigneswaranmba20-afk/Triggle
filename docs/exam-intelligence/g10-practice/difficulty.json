@@ -2068,5 +2068,419 @@
       "paperId": "tn-dge-g10-2026-mar-maths",
       "pdfPage": 87
     }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q01": {
+    "level": "easy",
+    "rationale": "Use the relation count formula 2^(n(A)n(B)) = 1024.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 2
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q02": {
+    "level": "easy",
+    "rationale": "Substitute g(x) = 1/(3x) directly into f(x) = 2x^2.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 2
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q03": {
+    "level": "easy",
+    "rationale": "Apply the two-term recurrence relation three times.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 2
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q04": {
+    "level": "moderate",
+    "rationale": "Equate 6*t_6 and 7*t_7 to deduce a + 12d = 0.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 2
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q05": {
+    "level": "easy",
+    "rationale": "Rewrite b - a as -(a - b) and factor a^2 - b^2.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 3
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q06": {
+    "level": "easy",
+    "rationale": "Subtract the constant matrix and divide entries by 2.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 3
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q07": {
+    "level": "easy",
+    "rationale": "Recall the standard tangent count from an exterior point.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 3
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q08": {
+    "level": "easy",
+    "rationale": "Apply the two-point slope formula and solve for a.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 3
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q09": {
+    "level": "easy",
+    "rationale": "Identify the line parallel to the y-axis at distance 10.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 4
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q10": {
+    "level": "easy",
+    "rationale": "Eliminate theta using sec^2(theta) - tan^2(theta) = 1.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 4
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q11": {
+    "level": "moderate",
+    "rationale": "Equate hemisphere volume and total surface area, then double the radius.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 4
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q12": {
+    "level": "moderate",
+    "rationale": "Substitute r = h/3 into the total surface area of a cylinder.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 5
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q13": {
+    "level": "easy",
+    "rationale": "Recall the sum of deviations from the arithmetic mean.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 5
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q14": {
+    "level": "easy",
+    "rationale": "Count units digits less than 7 out of 0 to 9.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 5
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q15": {
+    "level": "easy",
+    "rationale": "Read first coordinates for B and second coordinates for A from B x A.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 6
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q16": {
+    "level": "moderate",
+    "rationale": "Evaluate g(f(a)) = 1 and solve the resulting quadratic.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 6
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q17": {
+    "level": "easy",
+    "rationale": "Substitute n = 6 and n = 13 into the nth term formula.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 6
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q18": {
+    "level": "moderate",
+    "rationale": "Count the odd terms up to 55 and square the count.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 6
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q19": {
+    "level": "easy",
+    "rationale": "Form x^2 - (sum)x + (product) = 0.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 6
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q20": {
+    "level": "easy",
+    "rationale": "Invert the divisor, factor x^2 - 16, and cancel common factors.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 6
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q21": {
+    "level": "moderate",
+    "rationale": "Compute the 2x2 matrix product A^2 and compare with I.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 7
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q22": {
+    "level": "moderate",
+    "rationale": "Use the ratio of areas of similar triangles equals the square of corresponding sides.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 7
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q23": {
+    "level": "moderate",
+    "rationale": "Apply the shoelace area formula to the three vertices.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 7
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q24": {
+    "level": "easy",
+    "rationale": "Rearrange 8x - 7y + 6 = 0 into y = mx + c.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 7
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q25": {
+    "level": "easy",
+    "rationale": "Compute 2*pi*r*h using r = 14 cm and h = 20 cm.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 7
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q26": {
+    "level": "easy",
+    "rationale": "Compute (sigma / mean) * 100%.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 7
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q27": {
+    "level": "moderate",
+    "rationale": "List the 7 possible pairs of extra days in a leap year.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 7
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q28": {
+    "level": "moderate",
+    "rationale": "Apply 1 + tan^2(theta) = sec^2(theta) and 1 + cot^2(theta) = csc^2(theta).",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 7
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q29": {
+    "level": "moderate",
+    "rationale": "List sets A, B, C, then compute both sides of the distributive law.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 8
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q30": {
+    "level": "moderate",
+    "rationale": "Evaluate images, solve for pre-images, and classify one-one and into.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 8
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q31": {
+    "level": "moderate",
+    "rationale": "Represent three A.P. terms as a - d, a, a + d and solve two conditions.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 8
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q32": {
+    "level": "moderate",
+    "rationale": "Find the number of terms in the G.P. and apply the finite sum formula.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 8
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q33": {
+    "level": "challenging",
+    "rationale": "Arrange the quartic polynomial in descending powers and extract its square root by long division.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 9
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q34": {
+    "level": "moderate",
+    "rationale": "Add and subtract the two matrix equations to isolate X and Y.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 9
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q35": {
+    "level": "challenging",
+    "rationale": "State Pythagoras theorem and prove it using similar right triangles.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 9
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q36": {
+    "level": "moderate",
+    "rationale": "Find the midpoint of BC and form the two-point line equation through A.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 9
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q37": {
+    "level": "challenging",
+    "rationale": "Model two right triangles with angles 60 deg and 30 deg and subtract horizontal distances.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 9
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q38": {
+    "level": "moderate",
+    "rationale": "Find the base radius from circumference 484 cm, then compute cone volume.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 9
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q39": {
+    "level": "moderate",
+    "rationale": "Combine the volume of a cylinder and two hemispheres.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 10
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q40": {
+    "level": "challenging",
+    "rationale": "Derive the mean and variance of 1, 2, ..., n using sum formulas.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 10
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q41": {
+    "level": "moderate",
+    "rationale": "Enumerate the 8 outcomes of three coin tosses and compute four event probabilities.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 10
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q42": {
+    "level": "moderate",
+    "rationale": "Find the x- and y-intercepts of 7x + 16y - 56 = 0 and compute triangle area.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 10
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q43-a": {
+    "level": "challenging",
+    "rationale": "Construct triangle PQR using the circumcircle arc for 35 deg and median arc 6 cm.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 10
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q43-b": {
+    "level": "challenging",
+    "rationale": "Bisect OP = 7.2 cm and draw tangents from P to the circle of radius 3.6 cm.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 11
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q44-a": {
+    "level": "challenging",
+    "rationale": "Tabulate and plot y = x^2 + 3x - 4 and read its x-intercepts.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 11
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q44-b": {
+    "level": "moderate",
+    "rationale": "Plot y = 0.5x for Marked Price vs Discount and read the two requested values.",
+    "reviewStatus": "codex_estimate",
+    "source": {
+      "paperId": "tn-dge-g10-2026-jul-supp-maths",
+      "pdfPage": 11
+    }
   }
 }

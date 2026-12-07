@@ -60,8 +60,15 @@ function validateManifest(manifestPath, baseDir, expectedGrade, expectedYears) {
     assert.equal(p.durationMinutes, 180);
     assert.equal(p.verification.status, 'verified');
     assert.equal(p.verification.excludesBusinessMaths, true);
-    assert.equal(p.verification.excludesModelAndSupplementary, true);
-    assert(p.sourceUrl.startsWith('https://tnegadge.s3'), 'Official TNDGE S3 URL required');
+    const isSupp = p.session.code.endsWith('-SUPP');
+    assert.equal(p.verification.excludesModelAndSupplementary, !isSupp);
+    if (isSupp) {
+      assert(p.verification.republicationApproval, 'Supplementary paper requires recorded owner approval');
+      assert(p.sourceUrl.startsWith('https://drive.google.com/'), 'Verified archive scan URL required');
+      assert(p.officialSource.timetableUrl && p.officialSource.timetableUrl.startsWith('https://'), 'DGE timetable URL required');
+    } else {
+      assert(p.sourceUrl.startsWith('https://tnegadge.s3'), 'Official TNDGE S3 URL required');
+    }
     assert(p.officialSource.pdfUrlWithPage.endsWith('#page=' + p.pageRange.start));
     assert.equal(p.pageRange.count, p.pageRange.end - p.pageRange.start + 1);
     assert(p.pageRange.count >= 10 && p.pageRange.count <= 20);
@@ -81,7 +88,7 @@ function validateManifest(manifestPath, baseDir, expectedGrade, expectedYears) {
   return data;
 }
 
-const g10 = validateManifest(path.join(G10_DIR, 'manifest.json'), G10_DIR, 10, [2026, 2025, 2024, 2023, 2022]);
+const g10 = validateManifest(path.join(G10_DIR, 'manifest.json'), G10_DIR, 10, [2026, 2026, 2025, 2024, 2023, 2022]);
 const g12 = validateManifest(path.join(G12_DIR, 'manifest.json'), G12_DIR, 12, [2026, 2025, 2024, 2023, 2022]);
 
 const publicG12 = JSON.parse(fs.readFileSync(path.join(G10_DIR, 'g12/manifest.json'), 'utf8'));
@@ -102,17 +109,22 @@ assert.deepEqual(fs.readdirSync(path.join(G10_DIR, 'pdfs')).sort(), expectedPdfs
   'Public downloads must contain exactly the ten verified Mathematics extracts');
 const index = JSON.parse(fs.readFileSync(path.join(G10_DIR, 'intelligence.json'), 'utf8'));
 assert.equal(index.version, '1.1');
-assert.equal(index.questions.length, 230);
-assert.equal(new Set(index.questions.map(q => q.id)).size, 230);
-for (const year of [2022, 2023, 2024, 2025, 2026]) {
-  const paper = g10.papers.find(p => p.year === year);
-  const questions = index.questions.filter(q => q.year === year);
-  assert.equal(questions.length, 46);
+assert.equal(index.questions.length, 46 * g10.papers.length);
+assert.equal(new Set(index.questions.map(q => q.id)).size, 46 * g10.papers.length);
+const paperKey = paper => paper.id.endsWith('-supp-maths')
+  ? paper.id.replace(/^tn-dge-g10-/, '').replace(/-maths$/, '')
+  : String(paper.year);
+const mainByYear = Object.fromEntries(g10.papers.filter(p => !p.id.endsWith('-supp-maths')).map(p => [p.year, p]));
+for (const paper of g10.papers) {
+  const isSupp = paper.id.endsWith('-supp-maths');
+  const questions = index.questions.filter(q => (q.paperId || mainByYear[q.year].id) === paper.id);
+  assert.equal(questions.length, 46, paper.id);
   for (const q of questions) {
     assert(q.pdfPage >= paper.pageRange.start && q.pdfPage <= paper.pageRange.end);
     assert.equal(pdfLinks.pageNumber(paper, q.pdfPage), q.pdfPage - paper.pageRange.start + 1);
-    assert.match(q.id, /^tn-g10-20\d{2}-q\d{2}[ab]?$/);
+    assert.match(q.id, isSupp ? /^tn-dge-g10-20\d{2}-[a-z]{3}-supp-maths-q\d{2}(?:-[ab])?$/ : /^tn-g10-20\d{2}-q\d{2}[ab]?$/);
     const expectedKeys = ['id', 'year', 'number', 'marks', 'chapter', 'pdfPage', 'difficulty', 'requirement'];
+    if (q.paperId) expectedKeys.push('paperId');
     if (q.relationship) expectedKeys.push('relationship');
     if (q.requiredFigure) expectedKeys.push('requiredFigure');
     if (q.requiredTable) expectedKeys.push('requiredTable');
@@ -162,11 +174,12 @@ for (const row of index.questions) {
   }
 }
 const overview = require(path.join(G10_DIR, 'chapters/overview.json'));
-for (const { year } of g10.papers) {
-  const pack = require(path.join(G10_DIR, 'papers', year + '.json'));
-  const rows = index.questions.filter(q => q.year === year);
+for (const paper of g10.papers) {
+  const key = paperKey(paper);
+  const pack = require(path.join(G10_DIR, 'papers', key + '.json'));
+  const rows = index.questions.filter(q => (q.paperId || mainByYear[q.year].id) === paper.id);
   assert.deepEqual(pack.index.questions, rows);
-  assert.deepEqual(overview.papers[year], { total: rows.length, worked: Object.keys(pack.index.solutions).length });
+  assert.deepEqual(overview.papers[key], { total: rows.length, worked: Object.keys(pack.index.solutions).length });
   for (const { id } of rows) {
     assert.deepEqual(pack.index.solutions[id], index.solutions[id]);
     assert.deepEqual(pack.prompts[id], prompts[id]);

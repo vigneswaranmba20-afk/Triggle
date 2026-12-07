@@ -1851,6 +1851,829 @@
       "ta": "வரையப்படும் கோவையிலிருந்து தீர்க்க வேண்டிய இருபடிக் கோவையைக் கழிக்கவும். தேவையான மூலங்களில் பரவளையத்தை எந்தக் கிடைமட்டக் கோடு வெட்டும்?"
     }
   },
+  "tn-dge-g10-2026-jul-supp-maths-q01": {
+    "en": "If there are 1024 relations from a set {{0}} to a set {{1}}, then the number of elements in {{1}} is :",
+    "ta": "{{0}} -லிருந்து {{1}} என்ற கணத்திற்கு 1024 உறவுகள் உள்ளது எனில் {{1}} -ல் உள்ள உறுப்புகளின் எண்ணிக்கை :",
+    "notation": [
+      {
+        "latex": "A=\\{1,2,3,4,5\\}",
+        "fallback": "A = {1, 2, 3, 4, 5}"
+      },
+      {
+        "latex": "B",
+        "fallback": "B"
+      }
+    ],
+    "options": [
+      "3",
+      "2",
+      "4",
+      "8"
+    ],
+    "correctOption": 1,
+    "hint": {
+      "en": "Count the elements of A, then write 1024 as a power of 2.",
+      "ta": "கணம் A-இல் உள்ள உறுப்புகளை எண்ணி, 1024-ஐ 2-இன் அடுக்காக எழுதுக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q02": {
+    "en": "If {{0}} and {{1}} then {{2}} is :",
+    "ta": "{{0}} மற்றும் {{1}} எனில் {{2}} ஆனது :",
+    "notation": [
+      {
+        "latex": "f(x)=2x^2",
+        "fallback": "f(x) = 2x^2"
+      },
+      {
+        "latex": "g(x)=\\dfrac{1}{3x}",
+        "fallback": "g(x) = 1/(3x)"
+      },
+      {
+        "latex": "(f\\circ g)(x)",
+        "fallback": "(f∘g)(x)"
+      }
+    ],
+    "options": [
+      {
+        "latex": "\\dfrac{3}{2x^2}",
+        "fallback": "3/(2x^2)"
+      },
+      {
+        "latex": "\\dfrac{2}{3x^2}",
+        "fallback": "2/(3x^2)"
+      },
+      {
+        "latex": "\\dfrac{2}{9x^2}",
+        "fallback": "2/(9x^2)"
+      },
+      {
+        "latex": "\\dfrac{1}{6x^2}",
+        "fallback": "1/(6x^2)"
+      }
+    ],
+    "correctOption": 2,
+    "hint": {
+      "en": "Replace x in f(x) with g(x) = 1/(3x).",
+      "ta": "f(x)-இல் உள்ள x-க்கு பதிலாக g(x) = 1/(3x)-ஐப் பிரதியிடுக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q03": {
+    "en": "Given {{0}}, {{1}} and {{2}} then {{3}} is :",
+    "ta": "{{0}}, {{1}} மற்றும் {{2}} எனக் கொடுக்கப்படின் {{3}} ஆனது :",
+    "notation": [
+      {
+        "latex": "F_1=1",
+        "fallback": "F_1 = 1"
+      },
+      {
+        "latex": "F_2=3",
+        "fallback": "F_2 = 3"
+      },
+      {
+        "latex": "F_n=F_{n-1}+F_{n-2}",
+        "fallback": "F_n = F_{n-1} + F_{n-2}"
+      },
+      {
+        "latex": "F_5",
+        "fallback": "F_5"
+      }
+    ],
+    "options": [
+      "3",
+      "5",
+      "8",
+      "11"
+    ],
+    "correctOption": 3,
+    "hint": {
+      "en": "Compute F_3, then F_4, then F_5 by adding the previous two terms.",
+      "ta": "முந்தைய இரு உறுப்புகளைக் கூட்டி F_3, F_4, F_5 ஆகியவற்றை வரிசையாகக் காண்க."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q04": {
+    "en": "If 6 times {{0}} term of an A.P. is equal to 7 times the {{1}} term, then the {{2}} term of the A.P. is :",
+    "ta": "ஒரு கூட்டுத் தொடர் வரிசையின் 6-வது உறுப்பின் 6 மடங்கும் 7-வது உறுப்பின் 7 மடங்கும் சமம் எனில், அக்கூட்டுத் தொடரின் 13-வது உறுப்பு :",
+    "notation": [
+      {
+        "latex": "6^{\\text{th}}",
+        "fallback": "6th"
+      },
+      {
+        "latex": "7^{\\text{th}}",
+        "fallback": "7th"
+      },
+      {
+        "latex": "13^{\\text{th}}",
+        "fallback": "13th"
+      }
+    ],
+    "options": [
+      "0",
+      "6",
+      "7",
+      "13"
+    ],
+    "correctOption": 0,
+    "hint": {
+      "en": "Express t_6 and t_7 in terms of a and d, then simplify.",
+      "ta": "t_6 மற்றும் t_7 ஆகியவற்றை a, d வடிவில் எழுதிச் சுருக்குக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q05": {
+    "en": "{{0}} is equal to :",
+    "ta": "{{0}} -க்குச் சமமானது :",
+    "notation": [
+      {
+        "latex": "\\dfrac{a^2}{a-b}+\\dfrac{b^2}{b-a}",
+        "fallback": "a^2/(a−b) + b^2/(b−a)"
+      }
+    ],
+    "options": [
+      {
+        "latex": "\\dfrac{a^2+b^2}{a-b}",
+        "fallback": "(a^2+b^2)/(a−b)"
+      },
+      {
+        "latex": "a^2-b^2",
+        "fallback": "a^2 − b^2"
+      },
+      {
+        "latex": "a+b",
+        "fallback": "a + b"
+      },
+      {
+        "latex": "a-b",
+        "fallback": "a − b"
+      }
+    ],
+    "correctOption": 2,
+    "hint": {
+      "en": "Rewrite b − a as −(a − b) to obtain a common denominator.",
+      "ta": "பொதுப் பகுதி பெற b − a என்பதை −(a − b) என மாற்றி எழுதுக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q06": {
+    "en": "Find the matrix X if {{0}}",
+    "ta": "{{0}} எனில், X என்ற அணியைக் காண்க.",
+    "notation": [
+      {
+        "latex": "2X+\\begin{pmatrix}1&3\\\\5&7\\end{pmatrix}=\\begin{pmatrix}5&7\\\\9&5\\end{pmatrix}",
+        "fallback": "2X + [[1,3],[5,7]] = [[5,7],[9,5]]"
+      }
+    ],
+    "options": [
+      {
+        "latex": "\\begin{pmatrix}-2&-2\\\\2&-1\\end{pmatrix}",
+        "fallback": "[[-2,-2],[2,-1]]"
+      },
+      {
+        "latex": "\\begin{pmatrix}2&2\\\\2&-1\\end{pmatrix}",
+        "fallback": "[[2,2],[2,-1]]"
+      },
+      {
+        "latex": "\\begin{pmatrix}1&2\\\\2&2\\end{pmatrix}",
+        "fallback": "[[1,2],[2,2]]"
+      },
+      {
+        "latex": "\\begin{pmatrix}2&1\\\\2&2\\end{pmatrix}",
+        "fallback": "[[2,1],[2,2]]"
+      }
+    ],
+    "correctOption": 1,
+    "hint": {
+      "en": "Subtract the known matrix from the right-hand side, then divide every entry by 2.",
+      "ta": "வலதுபுற அணியிலிருந்து இடதுபுற அணியைக் கழித்து, பின்னர் 2-ஆல் வகுக்கவும்."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q07": {
+    "en": "How many tangents can be drawn to the circle from an exterior point ?",
+    "ta": "வட்டத்தின் வெளிப்புறப் புள்ளியிலிருந்து வட்டத்திற்கு எத்தனை தொடுகோடுகள் வரையலாம் ?",
+    "notation": [],
+    "options": [
+      "One",
+      "Two",
+      "Infinite",
+      "Zero"
+    ],
+    "correctOption": 1,
+    "hint": {
+      "en": "Recall the standard theorem on tangents from an external point to a circle.",
+      "ta": "வெளிப்புறப் புள்ளியிலிருந்து வட்டத்திற்கு வரையப்படும் தொடுகோடுகள் தேற்றத்தை நினைவுகூர்க."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q08": {
+    "en": "The slope of the line joining (12, 3) and (4, a) is {{0}}. The value of ‘a’ is :",
+    "ta": "(12, 3) மற்றும் (4, a) என்ற புள்ளிகளை இணைக்கும் கோட்டின் சாய்வு {{0}} எனில் ‘a’ -யின் மதிப்பு :",
+    "notation": [
+      {
+        "latex": "\\dfrac{1}{8}",
+        "fallback": "1/8"
+      }
+    ],
+    "options": [
+      "1",
+      "4",
+      "−5",
+      "2"
+    ],
+    "correctOption": 3,
+    "hint": {
+      "en": "Use m = (y_2 − y_1)/(x_2 − x_1).",
+      "ta": "m = (y_2 − y_1)/(x_2 − x_1) என்ற சூத்திரத்தைப் பயன்படுத்துக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q09": {
+    "en": "A man walks near a wall, such that the distance between him and the wall is 10 units. Consider the wall to be the Y axis. The path travelled by the man is :",
+    "ta": "ஒரு சுவரின் அருகே நடந்து சென்று கொண்டிருக்கும் ஒரு நபருக்கும் சுவருக்கும் இடையே உள்ள தூரம் 10 அலகுகள். சுவரை Y அச்சாகக் கருதினால், அந்த நபர் செல்லும் பாதை என்பது :",
+    "notation": [],
+    "options": [
+      {
+        "latex": "x=10",
+        "fallback": "x = 10"
+      },
+      {
+        "latex": "y=10",
+        "fallback": "y = 10"
+      },
+      {
+        "latex": "x=0",
+        "fallback": "x = 0"
+      },
+      {
+        "latex": "y=0",
+        "fallback": "y = 0"
+      }
+    ],
+    "correctOption": 0,
+    "hint": {
+      "en": "The Y-axis is the line x = 0. A line parallel to it at distance 10 has constant x-coordinate.",
+      "ta": "Y-அச்சு என்பது x = 0 ஆகும். அதிலிருந்து 10 அலகு தொலைவில் உள்ள இணைக்கோட்டில் x-ஆயம் மாறாது."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q10": {
+    "en": "If {{0}} and {{1}} then :",
+    "ta": "{{0}} மற்றும் {{1}} எனில் :",
+    "notation": [
+      {
+        "latex": "x=a\\tan\\theta",
+        "fallback": "x = a tan θ"
+      },
+      {
+        "latex": "y=b\\sec\\theta",
+        "fallback": "y = b sec θ"
+      }
+    ],
+    "options": [
+      {
+        "latex": "\\dfrac{y^2}{b^2}-\\dfrac{x^2}{a^2}=1",
+        "fallback": "y^2/b^2 − x^2/a^2 = 1"
+      },
+      {
+        "latex": "\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1",
+        "fallback": "x^2/a^2 − y^2/b^2 = 1"
+      },
+      {
+        "latex": "\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1",
+        "fallback": "x^2/a^2 + y^2/b^2 = 1"
+      },
+      {
+        "latex": "\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=0",
+        "fallback": "x^2/a^2 − y^2/b^2 = 0"
+      }
+    ],
+    "correctOption": 0,
+    "hint": {
+      "en": "Express tan θ and sec θ in terms of x and y, then use sec^2 θ − tan^2 θ = 1.",
+      "ta": "tan θ மற்றும் sec θ-வை x, y வடிவில் எழுதி sec^2 θ − tan^2 θ = 1 முற்றொருமையைப் பயன்படுத்துக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q11": {
+    "en": "If the volume of solid hemisphere is numerically equal to its total surface area then the diameter is :",
+    "ta": "ஒரு திண்ம அரைக்கோளத்தின் கன அளவு மற்றும் மொத்தப் புறப்பரப்பு எண்ணளவில் சமம் எனில் விட்டம் :",
+    "notation": [],
+    "options": [
+      {
+        "latex": "\\dfrac{9}{2}\\text{ units}",
+        "fallback": "9/2 units"
+      },
+      "9 units",
+      {
+        "latex": "3\\pi\\text{ units}",
+        "fallback": "3π units"
+      },
+      {
+        "latex": "\\dfrac{3}{2}\\text{ units}",
+        "fallback": "3/2 units"
+      }
+    ],
+    "correctOption": 1,
+    "hint": {
+      "en": "Equate (2/3)πr^3 and 3πr^2 to find r, then double r for the diameter.",
+      "ta": "(2/3)πr^3 மற்றும் 3πr^2 ஆகியவற்றைச் சமப்படுத்தி r காண்க; விட்டம் 2r ஆகும்."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q12": {
+    "en": "The total surface area of a cylinder whose radius is {{0}} of its height is :",
+    "ta": "ஓர் உருளையின் ஆரம் அதன் உயரத்தில் மூன்றில் ஒரு பங்கு எனில், அதன் மொத்தப் புறப்பரப்பு :",
+    "notation": [
+      {
+        "latex": "\\dfrac{1}{3}",
+        "fallback": "1/3"
+      }
+    ],
+    "options": [
+      {
+        "latex": "\\dfrac{9\\pi h^2}{8}\\text{ sq. units}",
+        "fallback": "9πh^2/8 sq. units"
+      },
+      {
+        "latex": "24\\pi h^2\\text{ sq. units}",
+        "fallback": "24πh^2 sq. units"
+      },
+      {
+        "latex": "\\dfrac{8\\pi h^2}{9}\\text{ sq. units}",
+        "fallback": "8πh^2/9 sq. units"
+      },
+      {
+        "latex": "\\dfrac{56\\pi h^2}{9}\\text{ sq. units}",
+        "fallback": "56πh^2/9 sq. units"
+      }
+    ],
+    "correctOption": 2,
+    "hint": {
+      "en": "Substitute r = h/3 into TSA = 2πr(h + r).",
+      "ta": "TSA = 2πr(h + r) என்ற சூத்திரத்தில் r = h/3 எனப் பிரதியிடுக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q13": {
+    "en": "The sum of all deviations of the data from its mean is :",
+    "ta": "சராசரியிலிருந்து கிடைக்கப் பெற்ற தரவுப் புள்ளிகளுடைய விலக்கங்களின் கூடுதலானது _______.",
+    "notation": [],
+    "options": [
+      "Always positive",
+      "Always negative",
+      "Zero",
+      "Non-zero integer"
+    ],
+    "correctOption": 2,
+    "hint": {
+      "en": "Remember the algebraic property Σ(x_i − x̄) = Σx_i − n·x̄.",
+      "ta": "Σ(x_i − x̄) = Σx_i − n·x̄ என்ற பண்பை நினைவுகூர்க."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q14": {
+    "en": "A page is selected at random from a book. The probability that the digit at units place of the page number chosen is less than 7 is :",
+    "ta": "ஒரு புத்தகத்திலிருந்து சமவாய்ப்பு முறையில் ஒரு பக்கம் தேர்ந்தெடுக்கப்படுகிறது. அந்தப் பக்க எண்ணின் ஒன்றாம் இடமதிப்பானது 7-ஐ விடக் குறைவாக இருப்பதற்கான நிகழ்தகவானது :",
+    "notation": [],
+    "options": [
+      {
+        "latex": "\\dfrac{3}{10}",
+        "fallback": "3/10"
+      },
+      {
+        "latex": "\\dfrac{7}{10}",
+        "fallback": "7/10"
+      },
+      {
+        "latex": "\\dfrac{3}{9}",
+        "fallback": "3/9"
+      },
+      {
+        "latex": "\\dfrac{7}{9}",
+        "fallback": "7/9"
+      }
+    ],
+    "correctOption": 1,
+    "hint": {
+      "en": "List all 10 possible units digits 0 through 9, and count those strictly less than 7.",
+      "ta": "0 முதல் 9 வரையிலான 10 ஒன்றாம் இலக்கங்களில் 7-ஐ விடக் குறைவானவற்றை எண்ணுக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q15": {
+    "en": "If {{0}} find A and B.",
+    "ta": "{{0}} எனில், A மற்றும் B ஆகியவற்றைக் காண்க.",
+    "notation": [
+      {
+        "latex": "B\\times A=\\{(-2,3),(-2,4),(0,3),(0,4),(3,3),(3,4)\\}",
+        "fallback": "B × A = {(-2,3), (-2,4), (0,3), (0,4), (3,3), (3,4)}"
+      }
+    ],
+    "hint": {
+      "en": "In B × A, the first coordinates form B and the second coordinates form A.",
+      "ta": "B × A-இல் முதல் உறுப்புகள் B கணத்தையும் இரண்டாவது உறுப்புகள் A கணத்தையும் தரும்."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q16": {
+    "en": "If {{0}}, {{1}} find a, if {{2}}",
+    "ta": "{{0}}, {{1}} மற்றும் {{2}} எனில், a-ஐக் காண்க.",
+    "notation": [
+      {
+        "latex": "f(x)=x^2-1",
+        "fallback": "f(x) = x^2 − 1"
+      },
+      {
+        "latex": "g(x)=x-2",
+        "fallback": "g(x) = x − 2"
+      },
+      {
+        "latex": "(g\\circ f)(a)=1",
+        "fallback": "(g∘f)(a) = 1"
+      }
+    ],
+    "hint": {
+      "en": "First compute g(f(a)), then equate it to 1.",
+      "ta": "முதலில் g(f(a)) மதிப்பைக் கண்டு 1-க்குச் சமப்படுத்தவும்."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q17": {
+    "en": "Find the terms {{0}} and {{1}} of the sequence whose {{2}} term is given by {{3}}",
+    "ta": "ஒரு தொடர்வரிசையின் n-வது உறுப்பு {{3}} எனில் {{0}} மற்றும் {{1}}-ஐக் காண்க.",
+    "notation": [
+      {
+        "latex": "a_6",
+        "fallback": "a_6"
+      },
+      {
+        "latex": "a_{13}",
+        "fallback": "a_13"
+      },
+      {
+        "latex": "n^{\\text{th}}",
+        "fallback": "nth"
+      },
+      {
+        "latex": "a_n=\\dfrac{5n}{n+2}",
+        "fallback": "a_n = 5n/(n+2)"
+      }
+    ],
+    "hint": {
+      "en": "Substitute n = 6 and n = 13 directly into the formula for a_n.",
+      "ta": "a_n சூத்திரத்தில் n = 6 மற்றும் n = 13 என நேரடியாகப் பிரதியிடவும்."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q18": {
+    "en": "Find the sum of {{0}}",
+    "ta": "கூடுதல் காண்க. {{0}}",
+    "notation": [
+      {
+        "latex": "1+3+5+\\dots+55",
+        "fallback": "1 + 3 + 5 + ... + 55"
+      }
+    ],
+    "hint": {
+      "en": "Find the number of odd terms n from 1 to 55, then use the sum of the first n odd numbers n^2.",
+      "ta": "1 முதல் 55 வரையிலான ஒற்றை எண்களின் எண்ணிக்கை n-ஐக் கண்டு, கூடுதல் n^2 என்பதைப் பயன்படுத்துக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q19": {
+    "en": "Determine the quadratic equation, whose sum and product of the roots are −9, 20 respectively.",
+    "ta": "மூலங்களின் கூடுதல் மற்றும் பெருக்கற்பலன் முறையே −9, 20 எனில் இருபடிச் சமன்பாட்டைக் காண்க.",
+    "notation": [],
+    "hint": {
+      "en": "Use the standard form x^2 − (sum of roots)x + (product of roots) = 0.",
+      "ta": "x^2 − (மூலங்களின் கூடுதல்)x + (மூலங்களின் பெருக்கற்பலன்) = 0 என்ற வடிவைப் பயன்படுத்துக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q20": {
+    "en": "Simplify {{0}}",
+    "ta": "சுருக்குக. {{0}}",
+    "notation": [
+      {
+        "latex": "\\dfrac{x^2-16}{x+4}\\div\\dfrac{x-4}{x+4}",
+        "fallback": "(x^2 − 16)/(x + 4) ÷ (x − 4)/(x + 4)"
+      }
+    ],
+    "hint": {
+      "en": "Multiply by the reciprocal of the second fraction and factor x^2 − 16 = (x − 4)(x + 4).",
+      "ta": "இரண்டாம் பின்னத்தின் தலைகீழியால் பெருக்கி x^2 − 16 = (x − 4)(x + 4) எனக் காரணிப்படுத்துக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q21": {
+    "en": "Verify that {{0}} when {{1}}",
+    "ta": "{{1}} எனில், {{0}} என்பதைச் சரிபார்க்க.",
+    "notation": [
+      {
+        "latex": "A^2=I",
+        "fallback": "A^2 = I"
+      },
+      {
+        "latex": "A=\\begin{pmatrix}5&-4\\\\6&-5\\end{pmatrix}",
+        "fallback": "A = [[5, −4], [6, −5]]"
+      }
+    ],
+    "hint": {
+      "en": "Compute the matrix product A · A row by column.",
+      "ta": "A · A என்ற அணிப் பெருக்கலை நிறை-நிரல் முறையில் கணக்கிடுக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q22": {
+    "en": "If ΔABC is similar to ΔDEF such that BC = 3 cm, EF = 4 cm and area of {{0}}, find the area of ΔDEF.",
+    "ta": "ΔABC ஆனது ΔDEF-க்கு வடிவொத்தவை. மேலும் BC = 3 செ.மீ, EF = 4 செ.மீ மற்றும் ΔABC-யின் பரப்பு = {{1}} எனில், ΔDEF-யின் பரப்பைக் காண்க.",
+    "notation": [
+      {
+        "latex": "\\Delta ABC=54\\text{ cm}^2",
+        "fallback": "ΔABC = 54 cm^2"
+      },
+      {
+        "latex": "54\\text{ செ.மீ}^2",
+        "fallback": "54 cm^2"
+      }
+    ],
+    "hint": {
+      "en": "For similar triangles, the ratio of areas equals the square of the ratio of corresponding sides.",
+      "ta": "வடிவொத்த முக்கோணங்களின் பரப்புகளின் விகிதம் ஒத்த பக்கங்களின் வர்க்கங்களின் விகிதத்திற்குச் சமம்."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q23": {
+    "en": "Find the area of the triangle whose vertices are (−3, 5), (5, 6) and (5, −2).",
+    "ta": "(−3, 5), (5, 6) மற்றும் (5, −2) ஆகியவற்றை முனைகளாகக் கொண்ட முக்கோணத்தின் பரப்பைக் காண்க.",
+    "notation": [],
+    "hint": {
+      "en": "Use the coordinate area formula 1/2 |(x_1 y_2 + x_2 y_3 + x_3 y_1) − (x_2 y_1 + x_3 y_2 + x_1 y_3)|.",
+      "ta": "1/2 |(x_1 y_2 + x_2 y_3 + x_3 y_1) − (x_2 y_1 + x_3 y_2 + x_1 y_3)| என்ற சூத்திரத்தைப் பயன்படுத்துக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q24": {
+    "en": "Calculate the slope and y intercept of the straight line {{0}}",
+    "ta": "{{0}} என்ற நேர்க்கோட்டின் சாய்வு மற்றும் y வெட்டுத்துண்டு ஆகியவற்றைக் கணக்கிடுக.",
+    "notation": [
+      {
+        "latex": "8x-7y+6=0",
+        "fallback": "8x − 7y + 6 = 0"
+      }
+    ],
+    "hint": {
+      "en": "Rewrite the equation in slope-intercept form y = mx + c.",
+      "ta": "சமன்பாட்டை y = mx + c என்ற சாய்வு-வெட்டுத்துண்டு வடிவில் எழுதுக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q25": {
+    "en": "A cylindrical drum has a height of 20 cm and base radius of 14 cm. Find its curved surface area.",
+    "ta": "ஓர் உருளை வடிவப் பீப்பாயின் உயரம் 20 செ.மீ மற்றும் அடிப்புற ஆரம் 14 செ.மீ எனில் அதன் வளைபரப்பு காண்க.",
+    "notation": [],
+    "hint": {
+      "en": "Use CSA of a cylinder = 2πrh with π = 22/7.",
+      "ta": "உருளையின் வளைபரப்பு = 2πrh (π = 22/7) என்ற சூத்திரத்தைப் பயன்படுத்துக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q26": {
+    "en": "The standard deviation and mean of a data are 6.5 and 12.5 respectively. Find the coefficient of variation.",
+    "ta": "ஒரு தரவின் திட்ட விலக்கம் மற்றும் சராசரி ஆகியன முறையே 6.5 மற்றும் 12.5 எனில் மாறுபாட்டுக் கெழுவைக் காண்க.",
+    "notation": [],
+    "hint": {
+      "en": "Use C.V. = (σ / x̄) × 100%.",
+      "ta": "மாறுபாட்டுக் கெழு C.V. = (σ / x̄) × 100% என்ற சூத்திரத்தைப் பயன்படுத்துக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q27": {
+    "en": "What is the probability that a leap year selected at random will contain 53 Saturdays ?",
+    "ta": "ஒரு நெட்டாண்டில் (leap year) 53 சனிக்கிழமைகள் கிடைப்பதற்கான நிகழ்தகவு என்ன ?",
+    "notation": [],
+    "hint": {
+      "en": "A leap year has 366 days = 52 full weeks plus 2 consecutive extra days. List the 7 pairs.",
+      "ta": "ஒரு நெட்டாண்டில் 366 நாட்கள் = 52 வாரங்கள் + 2 கூடுதல் நாட்கள் உள்ளன. அந்த 7 ஜோடிகளை எழுதுக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q28": {
+    "en": "Prove that {{0}}",
+    "ta": "{{0}} என்பதை நிரூபிக்கவும்.",
+    "notation": [
+      {
+        "latex": "\\sqrt{\\dfrac{1+\\tan^2\\theta}{1+\\cot^2\\theta}}=\\tan\\theta",
+        "fallback": "√((1 + tan^2 θ)/(1 + cot^2 θ)) = tan θ"
+      }
+    ],
+    "hint": {
+      "en": "Replace 1 + tan^2 θ with sec^2 θ and 1 + cot^2 θ with cosec^2 θ.",
+      "ta": "1 + tan^2 θ = sec^2 θ மற்றும் 1 + cot^2 θ = cosec^2 θ என மாற்றி எழுதுக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q29": {
+    "en": "Let {{0}}, {{1}} and {{2}}. Verify that {{3}}",
+    "ta": "{{0}}, {{1}} மற்றும் {{2}} எனில், {{3}} என்பதைச் சரிபார்க்க.",
+    "notation": [
+      {
+        "latex": "A=\\{x\\in W\\mid x<2\\}",
+        "fallback": "A = {x ∈ W | x < 2}"
+      },
+      {
+        "latex": "B=\\{x\\in \\mathbb{N}\\mid 1<x\\le 4\\}",
+        "fallback": "B = {x ∈ N | 1 < x ≤ 4}"
+      },
+      {
+        "latex": "C=\\{3,5\\}",
+        "fallback": "C = {3, 5}"
+      },
+      {
+        "latex": "A\\times(B\\cup C)=(A\\times B)\\cup(A\\times C)",
+        "fallback": "A × (B ∪ C) = (A × B) ∪ (A × C)"
+      }
+    ],
+    "hint": {
+      "en": "First write A, B, and C in roster form (W starts at 0, N starts at 1).",
+      "ta": "முதலில் A, B, C கணங்களைப் பட்டியல் முறையில் எழுதுக (W என்பது 0-இல் தொடங்கும், N என்பது 1-இல் தொடங்கும்)."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q30": {
+    "en": "Let f be a function {{0}} be defined by {{1}} (i) Find the images of 1, 2, 3. (ii) Find the pre-images of 29, 53. (iii) Identify the type of function.",
+    "ta": "{{0}} என்ற சார்பானது {{1}} என வரையறுக்கப்பட்டால் : (i) 1, 2, 3-யின் நிழல் உருக்களைக் காண்க. (ii) 29 மற்றும் 53-யின் முன் உருக்களைக் காண்க. (iii) சார்பின் வகையைக் காண்க.",
+    "notation": [
+      {
+        "latex": "f:\\mathbb{N}\\to\\mathbb{N}",
+        "fallback": "f : N → N"
+      },
+      {
+        "latex": "f(x)=3x+2,\\;x\\in\\mathbb{N}",
+        "fallback": "f(x) = 3x + 2, x ∈ N"
+      }
+    ],
+    "hint": {
+      "en": "Substitute x = 1, 2, 3 for images; solve 3x + 2 = 29 and 3x + 2 = 53 for pre-images; check distinctness and range.",
+      "ta": "நிழல் உருக்களுக்கு x = 1, 2, 3 எனப் பிரதியிடுக; முன் உருக்களுக்கு 3x + 2 = 29, 53 எனத் தீர்க்கவும்."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q31": {
+    "en": "A mother divides ₹ 207 into three parts such that the amounts are in A.P. and gives it to her three children. The product of the two least amounts that the children had is ₹ 4,623. Find the amount received by each child.",
+    "ta": "ஒரு தாய் தன்னிடம் உள்ள ₹ 207-ஐ கூட்டுத் தொடர் வரிசையில் அமையும் மூன்று பாகங்களாகப் பிரித்து தனது மூன்று குழந்தைகளுக்கும் கொடுக்க விரும்பினார். அவற்றில் இரு சிறிய தொகைகளின் பெருக்கற்பலன் ₹ 4,623 ஆகும். ஒவ்வொரு குழந்தையும் பெறும் தொகையினைக் காண்க.",
+    "notation": [],
+    "hint": {
+      "en": "Let the three amounts in A.P. be a − d, a, a + d (with d > 0). Use their sum 207 to find a first.",
+      "ta": "மூன்று தொகைகளை a − d, a, a + d (d > 0) எனக் கொள்க. கூடுதல் 207-லிருந்து முதலில் a காண்க."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q32": {
+    "en": "Find the sum of the Geometric series. {{0}}",
+    "ta": "{{0}} என்ற பெருக்குத் தொடரின் கூடுதல் காண்க.",
+    "notation": [
+      {
+        "latex": "3+6+12+\\dots+1536",
+        "fallback": "3 + 6 + 12 + ... + 1536"
+      }
+    ],
+    "hint": {
+      "en": "Identify a = 3 and r = 2, find n from a·r^(n−1) = 1536, then use S_n = a(r^n − 1)/(r − 1).",
+      "ta": "a = 3, r = 2 எனக் கொண்டு a·r^(n−1) = 1536-லிருந்து n காண்க; பின்னர் S_n சூத்திரத்தைப் பயன்படுத்துக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q33": {
+    "en": "Find the square root of the polynomial {{0}} by division method.",
+    "ta": "வகுத்தல் முறையில் பல்லுறுப்புக் கோவையின் வர்க்கமூலம் காண்க. {{0}}",
+    "notation": [
+      {
+        "latex": "37x^2-28x^3+4x^4+42x+9",
+        "fallback": "37x^2 − 28x^3 + 4x^4 + 42x + 9"
+      }
+    ],
+    "hint": {
+      "en": "First arrange the polynomial in descending powers of x: 4x^4 − 28x^3 + 37x^2 + 42x + 9.",
+      "ta": "முதலில் பல்லுறுப்புக் கோவையை x-இன் இறங்கு வரிசையில் 4x^4 − 28x^3 + 37x^2 + 42x + 9 என எழுதுக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q34": {
+    "en": "Find the matrix X and Y if {{0}} and {{1}}",
+    "ta": "{{0}} மற்றும் {{1}} எனில் X மற்றும் Y ஆகிய அணிகளைக் காண்க.",
+    "notation": [
+      {
+        "latex": "X+Y=\\begin{bmatrix}7&0\\\\3&5\\end{bmatrix}",
+        "fallback": "X + Y = [[7, 0], [3, 5]]"
+      },
+      {
+        "latex": "X-Y=\\begin{bmatrix}3&0\\\\0&4\\end{bmatrix}",
+        "fallback": "X − Y = [[3, 0], [0, 4]]"
+      }
+    ],
+    "hint": {
+      "en": "Add the two matrix equations to eliminate Y and find X, then subtract to find Y.",
+      "ta": "இரு அணிச் சமன்பாடுகளையும் கூட்டி X-ஐயும், கழித்து Y-ஐயும் காண்க."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q35": {
+    "en": "State and prove Pythagoras theorem.",
+    "ta": "பிதாகரஸ் தேற்றத்தை எழுதி நிரூபி.",
+    "notation": [],
+    "hint": {
+      "en": "Draw altitude BD perpendicular to hypotenuse AC in right triangle ABC (∠B = 90°), then compare ΔADB and ΔBDC with ΔABC.",
+      "ta": "செங்கோண முக்கோணம் ABC-இல் (∠B = 90°) கர்ணம் AC-க்கு செங்குத்தாக BD வரைந்து வடிவொத்த முக்கோணங்களை ஒப்பிடுக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q36": {
+    "en": "If the vertices of a ΔABC are A(6, 2), B(−5, −1) and C(1, 9) then find the equation of median through A.",
+    "ta": "A(6, 2), B(−5, −1) மற்றும் C(1, 9)-ஐ முனைகளாகக் கொண்ட ΔABC-யின் முனை A-யிலிருந்து வரையப்படும் நடுக்கோட்டின் சமன்பாடு காண்க.",
+    "notation": [],
+    "hint": {
+      "en": "First find the midpoint D of BC, then write the two-point equation of line AD.",
+      "ta": "முதலில் BC-இன் நடுப்புள்ளி D-ஐக் கண்டு, பின்னர் AD கோட்டின் சமன்பாட்டை எழுதுக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q37": {
+    "en": "An aeroplane at an altitude of 1800 m finds that two boats are sailing towards it in the same direction. The angles of depression of the boats as observed from the aeroplane are 60° and 30° respectively. Find the distance between the two boats. {{0}}",
+    "ta": "1800 மீ உயரத்தில் பறக்கும் ஒரு விமானத்திலிருந்து ஒரே திசையில் விமானத்தை நோக்கிச் செல்லும் இரு படகுகள் பார்க்கப்படுகிறது. விமானத்திலிருந்து இரு படகுகளை முறையே 60° மற்றும் 30° இறக்கக் கோணங்களில் உற்று நோக்கினால், இரண்டு படகுகளுக்கும் இடைப்பட்டத் தொலைவைக் காண்க. {{0}}",
+    "notation": [
+      {
+        "latex": "(\\sqrt{3}=1.732)",
+        "fallback": "(√3 = 1.732)"
+      }
+    ],
+    "hint": {
+      "en": "Draw right triangles ABC and ABD with AB = 1800 m and angles of elevation 60° at C and 30° at D.",
+      "ta": "AB = 1800 மீ எனக் கொண்டு 60° (C) மற்றும் 30° (D) செங்கோண முக்கோணங்களை அமைக்கவும்."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q38": {
+    "en": "If the circumference of a conical wooden piece is 484 cm then find its volume when its height is 105 cm.",
+    "ta": "484 செ.மீ சுற்றளவுள்ள ஒரு மரக்கூம்பின் உயரம் 105 செ.மீ எனில், கூம்பின் கனஅளவைக் காண்க.",
+    "notation": [],
+    "hint": {
+      "en": "First find the radius r from 2πr = 484, then compute V = (1/3)πr^2h.",
+      "ta": "முதலில் 2πr = 484-லிருந்து ஆரம் r-ஐக் கண்டு, பின்னர் V = (1/3)πr^2h கணக்கிடுக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q39": {
+    "en": "A capsule is in the shape of a cylinder with two hemisphere stuck to each of its ends. If the length of the entire capsule is 12 mm and the diameter of the capsule is 3 mm, how much volume of medicine can it hold ?",
+    "ta": "ஒரு மருந்து குப்பி, ஓர் உருளையின் இருபுறமும் அரைக்கோளம் இணைந்த வடிவில் உள்ளது. குப்பியின் மொத்த நீளம் 12 மி.மீ மற்றும் விட்டம் 3 மி.மீ எனில், அதில் அடைக்கப்படும் மருந்தின் கனஅளவைக் காண்க.",
+    "notation": [],
+    "hint": {
+      "en": "Radius r = 3/2 = 1.5 mm, and cylindrical length h = 12 − 2(1.5) = 9 mm. Add the cylinder and one full sphere of radius r.",
+      "ta": "ஆரம் r = 1.5 மி.மீ, உருளை நீளம் h = 12 − 3 = 9 மி.மீ. உருளை + ஒரு முழு கோளத்தின் கன அளவைக் கூட்டுக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q40": {
+    "en": "Find the mean and variance of the first ‘n’ natural numbers.",
+    "ta": "முதல் ‘n’ இயல் எண்களின் சராசரி மற்றும் விலக்கவர்க்க சராசரிகளைக் காண்க.",
+    "notation": [],
+    "hint": {
+      "en": "Use Σi = n(n + 1)/2 and Σi^2 = n(n + 1)(2n + 1)/6 in σ^2 = (Σx^2)/n − (x̄)^2.",
+      "ta": "σ^2 = (Σx^2)/n − (x̄)^2 சூத்திரத்தில் Σi = n(n+1)/2 மற்றும் Σi^2 = n(n+1)(2n+1)/6 ஆகியவற்றைப் பயன்படுத்துக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q41": {
+    "en": "Three fair coins are tossed together. Find the probability of getting : (i) all heads (ii) at least one tail (iii) at most one head (iv) at most two tails.",
+    "ta": "மூன்று சீரான நாணயங்கள் முறையாக ஒரே நேரத்தில் சுண்டப்படுகின்றன. (i) அனைத்தும் தலையாகக் கிடைக்க (ii) குறைந்தபட்சம் ஒரு பூ கிடைக்க (iii) அதிகபட்சம் ஒரு தலை கிடைக்க (iv) அதிகபட்சம் இரண்டு பூக்கள் கிடைக்க ஆகியவற்றிற்கான நிகழ்தகவுகளைக் காண்க.",
+    "notation": [],
+    "hint": {
+      "en": "List all 8 outcomes in S = {HHH, HHT, HTH, THH, HTT, THT, TTH, TTT} and count each event.",
+      "ta": "S = {HHH, HHT, HTH, THH, HTT, THT, TTH, TTT} என்ற 8 விளைவுகளையும் எழுதி ஒவ்வொரு நிகழ்ச்சிக்கும் எண்ணுக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q42": {
+    "en": "A straight line {{0}} meets the X and Y axis at A and B respectively. Find the area of ΔOAB where O is the origin.",
+    "ta": "{{0}} என்ற நேர்க்கோடு X மற்றும் Y அச்சுகளை முறையே A மற்றும் B ஆகிய புள்ளிகளில் சந்திக்கிறது. O என்பது ஆதிப்புள்ளி எனில், ΔOAB-யின் பரப்பைக் காண்க.",
+    "notation": [
+      {
+        "latex": "7x+16y-56=0",
+        "fallback": "7x + 16y − 56 = 0"
+      }
+    ],
+    "hint": {
+      "en": "Find the x-intercept (set y = 0) and y-intercept (set x = 0), then compute (1/2) × OA × OB.",
+      "ta": "y = 0 எனப் பிரதியிட்டு x-வெட்டுத்துண்டையும், x = 0 எனப் பிரதியிட்டு y-வெட்டுத்துண்டையும் கண்டு (1/2) × OA × OB காண்க."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q43-a": {
+    "en": "Construct a ΔPQR where the base PQ = 4.5 cm, ∠R = 35° and the median RG from R to PQ is 6 cm.",
+    "ta": "PQ = 4.5 செ.மீ, ∠R = 35° மற்றும் உச்சி R-லிருந்து வரையப்பட்ட நடுக்கோட்டின் நீளம் RG = 6 செ.மீ என அமையுமாறு ΔPQR வரைக.",
+    "notation": [],
+    "hint": {
+      "en": "Construct ∠QPE = 35° below PQ, draw PF ⊥ PE, intersect with the perpendicular bisector of PQ at O, draw circle(O, OP), then cut an arc of radius 6 cm from midpoint G.",
+      "ta": "PQ-க்குக் கீழ் ∠QPE = 35° வரைந்து, PF ⊥ PE மற்றும் PQ-இன் மையக்குத்துக்கோடு வெட்டும் புள்ளி O-வை மையமாகக் கொண்டு வட்டம் வரைந்து, நடுப்புள்ளி G-லிருந்து 6 செ.மீ ஆரம் வெட்டுக."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q43-b": {
+    "en": "Draw a tangent to the circle from the point P having radius 3.6 cm, and centre at O, point P is at a distance 7.2 cm from the centre.",
+    "ta": "O-வை மையமாகக் கொண்ட 3.6 செ.மீ ஆரமுள்ள வட்டம் வரைக. வட்டத்தின் மையத்திலிருந்து 7.2 செ.மீ தொலைவிலுள்ள P என்ற புள்ளியைக் குறித்து அப்புள்ளியிலிருந்து வட்டத்திற்குத் தொடுகோடுகள் வரைக.",
+    "notation": [],
+    "hint": {
+      "en": "Bisect OP = 7.2 cm at M, draw a circle with centre M and radius MO = 3.6 cm to cut the first circle at A and B.",
+      "ta": "OP = 7.2 செ.மீ கோட்டுத்துண்டின் நடுப்புள்ளி M-ஐக் கண்டு, M-ஐ மையமாகக் கொண்டு வட்டம் வரைந்து A, B புள்ளிகளைக் காண்க."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q44-a": {
+    "en": "Draw the graph of {{0}} and hence use it to solve {{1}}",
+    "ta": "{{0}}-யின் வரைபடம் வரைந்து, அதனைப் பயன்படுத்தி {{1}} என்ற சமன்பாட்டைத் தீர்க்கவும்.",
+    "notation": [
+      {
+        "latex": "y=x^2+3x-4",
+        "fallback": "y = x^2 + 3x − 4"
+      },
+      {
+        "latex": "x^2+3x-4=0",
+        "fallback": "x^2 + 3x − 4 = 0"
+      }
+    ],
+    "hint": {
+      "en": "Tabulate y = x^2 + 3x − 4 for x from −5 to 2, plot the parabola, and read the x-intercepts.",
+      "ta": "x = −5 முதல் 2 வரை y = x^2 + 3x − 4 மதிப்புகளை அட்டவணைப்படுத்தி பரவளையம் வரைந்து x-வெட்டுப்புள்ளிகளைக் காண்க."
+    }
+  },
+  "tn-dge-g10-2026-jul-supp-maths-q44-b": {
+    "en": "A garment shop announces a flat 50% discount on every purchase of items for their customers. Draw the graph for the relation between the Marked price and the Discount. Hence find : (i) the marked price when a customer gets a discount of ₹ 3,250 (from graph). (ii) the discount when the marked price is ₹ 2,500.",
+    "ta": "ஒரு துணிக்கடையானது தனது வாடிக்கையாளர்களுக்கு வாங்கும் ஒவ்வொரு பொருளின் மீதும் 50% தள்ளுபடியை அறிவிக்கிறது. குறித்த விலைக்கும் தள்ளுபடிக்குமான வரைபடம் வரைக. மேலும், (i) வரைபடத்திலிருந்து, ஒரு வாடிக்கையாளர் ₹ 3,250-ஐ தள்ளுபடியாகப் பெற்றால், குறித்த விலையைக் காண்க. (ii) குறித்த விலையானது ₹ 2,500 எனில், தள்ளுபடியைக் காண்க.",
+    "notation": [],
+    "hint": {
+      "en": "Let x be the Marked price and y be the Discount. Since discount is 50%, y = 0.5x (direct variation).",
+      "ta": "குறித்த விலை x மற்றும் தள்ளுபடி y எனக் கொள்க. 50% தள்ளுபடி என்பதால் y = 0.5x (நேர் மாறுபாடு)."
+    }
+  },
   "tn-g10-2024-q05": {
     "en": "Which of the following should be added to make {{0}} a perfect square?",
     "ta": "{{0}}-ஐ முழு வர்க்கமாக மாற்ற பின்வருவனவற்றுள் எதைக் கூட்ட வேண்டும்?",

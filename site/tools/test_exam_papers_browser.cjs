@@ -93,17 +93,18 @@ async function startServer(root, worker, envConfig) {
 function expectedExamRecords() {
   const historical = require('../../docs/exam-intelligence/v0-6/canonical-exam-dataset-g10-v0-6.json');
   const earlier = require('../../docs/exam-intelligence/g10-practice/2022-23/inventory.json');
-  const records = [...earlier.questions, ...historical.records.map(row => ({
+  const supp = require('../../docs/exam-intelligence/g10-practice/2026-jul-supp/inventory.json');
+  const records = [...earlier.questions, ...supp.questions, ...historical.records.map(row => ({
     id: row.exam_question_id, chapter: row.chapter, year: row.examination_year,
     marks: row.marks, number: row.question_number, pdfPage: row.source_pdf_page,
   }))];
-  assert.equal(new Set(records.map(q => q.id)).size, 230);
+  assert.equal(new Set(records.map(q => q.id)).size, 276);
   return records;
 }
 
 function chapterOrder(a, b) {
   return a.marks - b.marks || b.year - a.year ||
-    a.number.localeCompare(b.number, 'en', { numeric: true });
+    a.number.localeCompare(b.number, 'en', { numeric: true }) || a.id.localeCompare(b.id);
 }
 
 async function checkHome(page, locale) {
@@ -199,7 +200,7 @@ async function checkFilters(page, url, expected) {
   await page.goto(url + '?' + new URLSearchParams({ lang:'en', view:'chapters', chapter }));
   const markLink = page.locator('a[href*="marks=5"]:not([data-exam-id])').first();
   await markLink.press('Enter');
-  let cards = page.locator('[data-exam-id^="tn-g10-"]');
+  let cards = page.locator('[data-exam-id^="tn-g10-"], [data-exam-id^="tn-dge-g10-"]');
   const displayedIds = () => cards.evaluateAll(els => els.map(el => el.dataset.examId));
   assert.deepEqual(await displayedIds(), five.map(q => q.id));
   assert(Number((await cards.first().boundingBox()).y) < 800, 'First question preview visible on phone');
@@ -321,7 +322,7 @@ async function checkFilters(page, url, expected) {
         assert.equal(await page.getByText('Worked answers for every question', { exact: true }).count(), 0);
         assert.equal(pdfRequests.length, 0, 'Mathematics PDFs must load only on demand');
         assert.deepEqual(await page.locator('.ep-card').evaluateAll(cards => cards.map(card => Number(card.dataset.year))),
-          [2026, 2025, 2024, 2023, 2022]);
+          manifest.papers.map(paper => paper.year));
         assert.deepEqual(await page.locator('.ep-card a[download]').evaluateAll(links => links.map(link => link.href)),
           manifest.papers.map(paper => new URL(pdfLinks.href(paper), url).href));
         assert.deepEqual(await page.locator('.ep-card a[download]').evaluateAll(links => links.map(link => link.download)),
@@ -395,8 +396,9 @@ async function checkFilters(page, url, expected) {
             await page.goto(url + '?' + new URLSearchParams({ lang: locale, question: q.id, answer: '1' }));
             const source = page.locator('.ep-source a').first();
             await source.waitFor({ state: 'attached' });
+            const paper = manifest.papers.find(p => q.paperId ? p.id === q.paperId : (p.year === q.year && !p.id.endsWith('-supp-maths')));
             assert.equal(await source.getAttribute('href'),
-              pdfLinks.href(manifest.papers.find(paper => paper.year === q.year), q.pdfPage));
+              pdfLinks.href(paper, q.pdfPage));
             assert.equal(await page.locator('article[data-question-id]').getAttribute('data-question-id'), q.id);
             await checkHome(page, locale);
             if (!published.has(q.id)) {
@@ -414,7 +416,7 @@ async function checkFilters(page, url, expected) {
               authored.steps.filter(step => step.math).length + Number(Boolean(authored.answer.latex)));
             assert.equal(await page.locator('[data-math-error]').count(), 0);
             assert.equal(await page.locator('.ep-source a').first().getAttribute('href'),
-              pdfLinks.href(manifest.papers.find(paper => paper.year === q.year), q.pdfPage));
+              pdfLinks.href(paper, q.pdfPage));
             await renderedQuestion(page, prompts[q.id], index.solutions[q.id], locale);
             for (const [selector, data] of [['.ep-question-text', prompts[q.id]], ['#epSolution', index.solutions[q.id]]]) {
               const frame = page.locator(selector);
@@ -480,7 +482,7 @@ async function checkFilters(page, url, expected) {
             const actual = [];
             for (let chapter = 1; chapter <= 8; chapter++) {
               await page.goto(url + '?' + new URLSearchParams({ lang: locale, view: 'chapters', chapter }));
-              const cards = page.locator('[data-exam-id^="tn-g10-"]');
+              const cards = page.locator('[data-exam-id^="tn-g10-"], [data-exam-id^="tn-dge-g10-"]');
               await cards.first().waitFor();
               await checkHome(page, locale);
               const ids = await cards.evaluateAll(els => els.map(el => el.dataset.examId));
@@ -614,11 +616,11 @@ async function checkFilters(page, url, expected) {
       failPractice = true;
       await page.reload();
       await page.getByRole('alert').filter({ hasText: 'Practice questions could not load' }).waitFor();
-      assert.equal(await page.locator('.ep-card a[download]').count(), 5);
+      assert.equal(await page.locator('.ep-card a[download]').count(), manifest.papers.length);
       failPractice = false;
       await page.getByRole('button', { name: 'Try again' }).click();
       await page.getByRole('alert').filter({ hasText: 'Practice questions could not load' }).waitFor({ state: 'hidden' });
-      assert.equal(await page.locator('.ep-card a[download]').count(), 5, 'Retry restores the overview and keeps every download available');
+      assert.equal(await page.locator('.ep-card a[download]').count(), manifest.papers.length, 'Retry restores the overview and keeps every download available');
 
       let failPaper = true;
       await page.route('**/exam-papers/papers/2026.json', route => failPaper ? route.abort() : route.continue());

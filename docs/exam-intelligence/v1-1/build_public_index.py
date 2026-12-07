@@ -121,6 +121,15 @@ def main():
             row["requiredFigure"] = figure
         if old.get("sourceTableRequired") or row["id"] == "tn-g10-2025-q26":
             row["requiredTable"] = "question"
+    supp_papers = {p["id"]: p for p in manifest_papers if p["id"].endswith("-supp-maths")}
+    for inv_path in sorted(PRACTICE.glob("*-supp/inventory.json")):
+        for row in json.loads(inv_path.read_text(encoding="utf-8"))["questions"]:
+            paper = supp_papers[row["paperId"]]
+            assert paper["pageRange"]["start"] <= row["pdfPage"] <= paper["pageRange"]["end"], row["id"]
+            item = {k: row[k] for k in ("id", "paperId", "year", "number", "marks", "chapter", "pdfPage")}
+            if row.get("requiredFigure"):
+                item["requiredFigure"] = row["requiredFigure"]
+            questions.append(item)
     by_id = {row["id"]: row for row in questions}
     for path in sorted(PRACTICE.glob("*/relationships.json")):
         for eid, match in json.loads(path.read_text()).items():
@@ -128,15 +137,17 @@ def main():
             assert all(match["evidence"][k] > 0 for k in ("englishPdfPage", "tamilPdfPage"))
             by_id[eid]["relationship"] = {k: v for k, v in match.items() if k != "evidence"}
     expected = [str(i) for i in range(1, 43)] + ["43(a)", "43(b)", "44(a)", "44(b)"]
-    for year in PAGE_GROUPS:
-        assert {r["number"] for r in questions if r["year"] == year} == set(expected)
-    assert len(by_id) == len(questions) == 230
+    for paper in manifest_papers:
+        pid = paper["id"]
+        assert {r["number"] for r in questions if (r.get("paperId") or papers[r["year"]]["id"]) == pid} == set(expected), pid
+    assert len(by_id) == len(questions) == 46 * len(manifest_papers)
     difficulty = json.loads((PRACTICE / "difficulty.json").read_text(encoding="utf-8"))
     assert set(difficulty) == set(by_id)
     for row in questions:
         rating = difficulty[row["id"]]
         assert rating["level"] in {"easy", "moderate", "challenging"} and rating["rationale"].strip()
-        assert rating["source"] == {"paperId": papers[row["year"]]["id"], "pdfPage": row["pdfPage"]}
+        expected_paper_id = row.get("paperId") or papers[row["year"]]["id"]
+        assert rating["source"] == {"paperId": expected_paper_id, "pdfPage": row["pdfPage"]}
         row["difficulty"] = rating["level"]
         number = int(re.match(r"\d+", row["number"])[0])
         row["requirement"] = ("choose_one_alternative" if number > 42 else "compulsory"

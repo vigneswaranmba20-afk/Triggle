@@ -26,7 +26,8 @@ async function checkSupplementarySession(browser, grade) {
   const session = '2026-jul-supp';
   const paperId = `tn-dge-g${grade}-${session}-maths`;
   const filename = `tn-g${grade}-${session}-maths.pdf`;
-  const paper = {
+  const alreadyPublished = manifest.papers.find(p => p.id === paperId);
+  const paper = alreadyPublished || {
     ...mainPaper,
     id: paperId,
     session: { code: 'JUL-SUPP', en: 'July 2026', ta: 'ஜூலை 2026' },
@@ -39,30 +40,19 @@ async function checkSupplementarySession(browser, grade) {
   const original = main.index.questions[0];
   const originalId = original.id;
   const id = paperId + '-q01';
-  const question = {
+  const suppPack = alreadyPublished ? await readJson(grade12 ? `g12/${session}.json` : `papers/${session}.json`) : null;
+  const question = alreadyPublished ? suppPack.index.questions.find(q => q.id === id) : {
     ...original,
     id,
     paperId,
     pdfPage: paper.pageRange.start,
     pdfPages: [paper.pageRange.start],
   };
-  const prompt = main.prompts[originalId];
-  const solution = main.index.solutions[originalId];
+  const prompt = alreadyPublished ? suppPack.prompts[id] : main.prompts[originalId];
+  const solution = alreadyPublished ? suppPack.index.solutions[id] : main.index.solutions[originalId];
   assert(prompt && solution, 'Fixture requires a published worked question');
-  const supplement = {
-    index: {
-      ...main.index,
-      questions: [question],
-      solutions: { [id]: solution },
-    },
-    prompts: { [id]: prompt },
-  };
   const chapter = question.chapter;
   const chapterPath = grade12 ? `g12/ch${chapter}.json` : `chapters/${chapter}.json`;
-  const practice = await readJson(chapterPath);
-  practice.index.questions.push(question);
-  practice.index.solutions[id] = solution;
-  practice.prompts[id] = prompt;
 
   const temp = await fs.mkdtemp(path.join(os.tmpdir(), 'triggle-exam-supp-'));
   const examDir = path.join(temp, 'exam-papers');
@@ -80,18 +70,32 @@ async function checkSupplementarySession(browser, grade) {
     const overviewPath = grade12 ? manifestPath : 'chapters/overview.json';
     const overview = grade12 ? manifest : await readJson(overviewPath);
     const chapterSummary = overview.chapters.find(row => row.id === chapter);
-    for (const field of ['total', 'tasks', 'worked']) {
-      if (Number.isInteger(chapterSummary[field])) chapterSummary[field]++;
+    if (!alreadyPublished) {
+      const supplement = {
+        index: {
+          ...main.index,
+          questions: [question],
+          solutions: { [id]: solution },
+        },
+        prompts: { [id]: prompt },
+      };
+      const practice = await readJson(chapterPath);
+      practice.index.questions.push(question);
+      practice.index.solutions[id] = solution;
+      practice.prompts[id] = prompt;
+      for (const field of ['total', 'tasks', 'worked']) {
+        if (Number.isInteger(chapterSummary[field])) chapterSummary[field]++;
+      }
+      // Put the supplementary first in the input to test ordering and legacy year resolution.
+      await writeJson(manifestPath, { ...manifest, papers: [paper, ...manifest.papers] });
+      if (!grade12) {
+        overview.papers[session] = { total: 1, worked: 1 };
+        await writeJson(overviewPath, overview);
+      }
+      await writeJson(grade12 ? `g12/${session}.json` : `papers/${session}.json`, supplement);
+      await writeJson(chapterPath, practice);
+      await fs.writeFile(path.join(examDir, paper.mathsOnlyPdf.path), bytes);
     }
-    // Put the supplementary first in the input to test ordering and legacy year resolution.
-    await writeJson(manifestPath, { ...manifest, papers: [paper, ...manifest.papers] });
-    if (!grade12) {
-      overview.papers[session] = { total: 1, worked: 1 };
-      await writeJson(overviewPath, overview);
-    }
-    await writeJson(grade12 ? `g12/${session}.json` : `papers/${session}.json`, supplement);
-    await writeJson(chapterPath, practice);
-    await fs.writeFile(path.join(examDir, paper.mathsOnlyPdf.path), bytes);
     execFileSync('python3', ['-c', [
       'import sys',
       'from pathlib import Path',
@@ -130,7 +134,8 @@ async function checkSupplementarySession(browser, grade) {
         assert((await lesson.textContent()).includes(label));
         if (!grade12) await page.locator('#epReveal').click();
         await page.locator('#epSolution').waitFor();
-        const linkedPdf = page.locator(`a[href$="${filename}#page=1"]`);
+        const expectedPage = question.pdfPage - paper.pageRange.start + 1;
+        const linkedPdf = page.locator(`a[href$="${filename}#page=${expectedPage}"]`);
         assert(await linkedPdf.count() > 0);
       }
     }
