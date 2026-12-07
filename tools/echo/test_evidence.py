@@ -1,5 +1,6 @@
 """Regression tests for the reviewed evidence boundary and internal locators."""
 import copy
+import csv
 import json
 from urllib.parse import parse_qs, urlsplit
 import unittest
@@ -85,6 +86,40 @@ class EvidenceTests(unittest.TestCase):
                 self.assertNotIn((question, row.get('task', question), item), exact)
         reviewed = {question for question, _, _ in exact} | {row['question'] for row in review}
         self.assertFalse({question for question in self.questions if '-supp-' in question} - reviewed)
+
+    def test_march_review_accounts_for_every_route(self):
+        routes = {key: q for key, q in self.questions.items()
+                  if self.papers[q['paperId']]['session']['code'] == 'MAR'}
+        with (OUT/'march-review.csv').open(newline='') as file:
+            review = list(csv.DictReader(file))
+        self.assertEqual(len(review), 400)
+        self.assertEqual({row['route'] for row in review}, set(routes))
+        published = outputs()
+        matches = [json.loads(line) for line in published[OUT/'matches.jsonl'].splitlines()]
+        exact = {key: [edge for edge in matches if edge['question'] == key and edge['classification'] == 'EXACT']
+                 for key in routes}
+        for row in review:
+            route = routes[row['route']]
+            edges = exact[route['id']]
+            self.assertEqual(row['officialPdfPages'], ' '.join(map(str, route.get('pdfPages', [route['pdfPage']]))))
+            self.assertEqual(int(row['verifiedTags']), len(edges))
+            self.assertEqual(int(row['newTags']), sum(edge['method'] == 'march-bilingual-page-comparison' for edge in edges))
+            self.assertEqual(row['status'], 'matched' if edges else 'withheld' if row['note'] else 'no-verified-match')
+
+    def test_march_part_identity_and_plain_text_index(self):
+        args = self.inputs('tn-dge-g12-2026-mar-maths-q39')
+        edge = verified(*args)
+        self.assertEqual(edge['bookPart'], 'i')
+        self.assertEqual(edge['task'], 'tn-dge-g12-2026-mar-maths-q39-i')
+        for changes in ({'task': edge['question'] + '-vi'}, {'bookPart': 'vi'},
+                        {'task': edge['question'] + '-ii'}, {'bookPart': 'iii'}, {'class': 'VARIANT'}):
+            with self.subTest(changes=changes), self.assertRaises(ValueError):
+                verified({**args[0], **changes}, *args[1:])
+        index_text = next(body for path, body in outputs().items() if path.name == 'echo-index.js')
+        index = json.loads(index_text.removeprefix('window.TriggleEchoIndex=').removesuffix(';\n'))
+        self.assertNotIn(edge['question'], index['byQuestion'])
+        self.assertEqual([row[4] for row in index['byItem'][edge['item']] if row[0] == edge['question']],
+                         ['i', 'ii', 'iii'])
 
     def test_changed_evidence_requires_review(self):
         for field,value in [('paperId','another-set'),('number','20'),('chapter',6),('pdfPage',1),
