@@ -47,3 +47,29 @@ assert sp.factor(p) == (x-4)*(x-1)*(x+2)
 assert (sign_changes(x**3-4*x), sign_changes((-x)**3+4*x)) == (1,1)
 
 print("PASS: 21 Fusion lessons' representative calculations, roots, signs and domain boundaries")
+
+
+# Chapter 4 exact principal values and identity branches.
+assert sp.asin(-sp.Rational(1,2)) == -sp.pi/6
+assert sp.asin(1) == sp.pi/2
+assert sp.acos(-sp.sqrt(3)/2) == 5*sp.pi/6
+assert sp.acos(-1) == sp.pi
+assert sp.atan(-sp.sqrt(3)) == -sp.pi/3
+assert sp.acos(-sp.Rational(1,2)) == 2*sp.pi/3
+assert sp.pi/2-sp.atan(-1) == 3*sp.pi/4
+assert sp.asin(sp.sin(5*sp.pi/6)) == sp.pi/6
+assert sp.atan(sp.tan(3*sp.pi/4)) == -sp.pi/4
+assert sp.asin(-1)+sp.acos(-1) == sp.pi/2
+assert sp.simplify((sp.Rational(1,2)+sp.Rational(1,3))/(1-sp.Rational(1,6))) == 1
+for a in [-2,-1,0,1,2]:
+    for b in [-2,-1,0,1,2]:
+        total = sp.atan(a)+sp.atan(b)
+        product = a*b
+        if product == 1:
+            expected = sp.sign(a)*sp.pi/2
+        else:
+            expected = sp.atan(sp.Rational(a+b,1-product))
+            if product > 1:
+                expected += sp.sign(a)*sp.pi
+        assert abs(float(total-expected)) < 1e-12, (a,b)
+print("PASS: Chapter 4 principal values, reciprocal ranges and positive/negative tangent-sum branches")

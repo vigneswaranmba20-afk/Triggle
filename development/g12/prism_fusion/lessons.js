@@ -277,6 +277,281 @@ window.PrismFusion = (() => {
     pair(tex`For «x^3-4x», count the possible positive, negative and zero roots.`, tex`«x^3-4x»-க்கு மிகை, குறை, பூச்சிய மூலங்களின் எண்ணிக்கையைக் காண்க.`),
     pair(tex`One of each. Both sign lists change once after zeros are skipped. «x(x^2-4)» has exactly one factor «x».`, tex`ஒவ்வொன்றும் ஒன்று. பூச்சியக் கெழுக்களைத் தவிர்த்தால் இரு பட்டியல்களிலும் ஒருமுறை குறி மாறுகிறது. «x(x^2-4)»-இல் «x» காரணி ஒருமுறை உள்ளது.`));
 
+  // Chapter 4: retain three established routes and add three focused lessons.
+  lessons.push(...[
+    {
+      "chapter": 4,
+      "route": "concept/g12-ch4-principal-inverse-branches",
+      "id": "g12-ch4-principal-inverse-branches",
+      "sections": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "title": {
+        "en": "Reverse sine: one value, one angle",
+        "ta": "நேர்மாறு சைன்: ஒரு மதிப்பு, ஒரு கோணம்"
+      },
+      "opening": {
+        "en": "Sine takes an angle and gives a number. Inverse sine reverses the journey: from a number to an angle. Many angles share the same sine, so we select one interval on which sine takes each value only once. The resulting angle is the principal value.",
+        "ta": "சைன் ஒரு கோணத்திலிருந்து ஓர் எண்ணைத் தருகிறது. நேர்மாறு சைன் எண்ணிலிருந்து கோணத்தைக் காண்கிறது. பல கோணங்களுக்கு ஒரே சைன் மதிப்பு வருவதால், ஒவ்வொரு மதிப்பையும் ஒருமுறை மட்டும் எடுக்கும் ஓர் இடைவெளியைத் தேர்ந்தெடுக்கிறோம். கிடைக்கும் கோணம் முதன்மை மதிப்பு."
+      },
+      "rules": [
+        "\\sin^{-1}x:\\ [-1,1]\\to[-\\tfrac{\\pi}{2},\\tfrac{\\pi}{2}]",
+        "\\sin(\\sin^{-1}x)=x,\\quad |x|\\le1",
+        "\\sin^{-1}(-x)=-\\sin^{-1}x"
+      ],
+      "reason": {
+        "en": "Domain means allowed inputs; range means possible outputs. Sine repeats every «2\\pi», so the unrestricted graph has no unique inverse. On «[-\\pi/2,\\pi/2]» it rises from −1 to 1. Swapping input and output reflects that branch across «y=x». Angles are in radians: «\\pi/2=90^\\circ». The superscript −1 means inverse function here, not the reciprocal «1/\\sin x».",
+        "ta": "சார்பகம் என்பது அனுமதிக்கப்பட்ட உள்ளீடுகள்; வீச்சகம் என்பது கிடைக்கக்கூடிய வெளியீடுகள். சைன் «2\\pi» இடைவெளியில் மீண்டும் வருவதால் முழு வரைபடத்திற்குத் தனித்த நேர்மாறு கிடையாது. «[-\\pi/2,\\pi/2]»-இல் −1 முதல் 1 வரை ஏறுகிறது. உள்ளீடு, வெளியீட்டை மாற்றினால் இக்கிளை «y=x» கோட்டைப் பொறுத்து எதிரொளிக்கிறது. «\\pi/2=90^\\circ». இங்கு −1 என்பது நேர்மாறு; «1/\\sin x» என்ற தலைகீழி அன்று."
+      },
+      "example": {
+        "en": "Find «\\sin^{-1}(-\\tfrac12)». Since «\\sin(\\pi/6)=1/2» and sine is odd, «\\sin(-\\pi/6)=-1/2». The angle «-\\pi/6» is in the principal interval, so it is the answer.",
+        "ta": "«\\sin^{-1}(-\\tfrac12)»-ஐக் காண்க. «\\sin(\\pi/6)=1/2», சைன் ஒற்றைச் சார்பு என்பதால் «\\sin(-\\pi/6)=-1/2». «-\\pi/6» முதன்மை இடைவெளிக்குள் இருப்பதால் அதுவே விடை."
+      },
+      "exam": {
+        "en": "Check the input first: «\\sin^{-1}2» has no real value. Write the principal interval before choosing the angle. Sine, cosine, secant and cosecant repeat every «2\\pi»; tangent and cotangent repeat every «\\pi».",
+        "ta": "முதலில் உள்ளீட்டைச் சரிபார்க்கவும்: «\\sin^{-1}2»-க்கு மெய் மதிப்பு இல்லை. கோணத்தைத் தேர்ந்தெடுக்கும் முன் முதன்மை இடைவெளியை எழுதுக. சைன், கொசைன், சீகண்ட், கொசீகண்ட் ஆவர்த்தனம் «2\\pi»; டேன்ஜென்ட், கோடேன்ஜென்ட் ஆவர்த்தனம் «\\pi»."
+      },
+      "check": {
+        "en": "Which is «\\sin^{-1}(1)»? A: «0». B: «\\pi/2». C: «\\pi». D: «3\\pi/2».",
+        "ta": "«\\sin^{-1}(1)» எது? A: «0». B: «\\pi/2». C: «\\pi». D: «3\\pi/2»."
+      },
+      "answer": {
+        "en": "B. «\\pi/2» is in the principal interval and «\\sin(\\pi/2)=1».",
+        "ta": "B. «\\pi/2» முதன்மை இடைவெளியில் உள்ளது; «\\sin(\\pi/2)=1»."
+      },
+      "scene": "inverse",
+      "exercise": "4.1"
+    },
+    {
+      "chapter": 4,
+      "route": "concept/g12-ch4-inverse-cosine",
+      "id": "g12-ch4-inverse-cosine",
+      "sections": [
+        "4.4"
+      ],
+      "title": {
+        "en": "Inverse cosine: from value to angle",
+        "ta": "நேர்மாறு கொசைன்: மதிப்பிலிருந்து கோணம்"
+      },
+      "opening": {
+        "en": "Cosine measures the horizontal coordinate on the unit circle. A negative cosine gives a principal angle between «\\pi/2» and «\\pi». Inverse cosine never returns a negative angle.",
+        "ta": "அலகு வட்டத்தில் கொசைன் கிடை ஆயத்தைக் குறிக்கிறது. கொசைன் குறை எனில் முதன்மைக் கோணம் «\\pi/2»-க்கும் «\\pi»-க்கும் இடையில் இருக்கும். நேர்மாறு கொசைன் குறைக் கோணத்தைத் தராது."
+      },
+      "rules": [
+        "\\cos^{-1}x:\\ [-1,1]\\to[0,\\pi]",
+        "\\cos^{-1}(-x)=\\pi-\\cos^{-1}x",
+        "\\cos^{-1}0=\\tfrac{\\pi}{2}"
+      ],
+      "reason": {
+        "en": "On «[0,\\pi]», cosine decreases from 1 to −1 without repeating a value. Reflect this branch across «y=x». The inverse graph decreases from «(-1,\\pi)» through «(0,\\pi/2)» to «(1,0)». Both endpoints are included.",
+        "ta": "«[0,\\pi]»-இல் கொசைன் ஒரே மதிப்பை மீண்டும் எடுக்காமல் 1 முதல் −1 வரை இறங்குகிறது. இக்கிளையை «y=x» கோட்டைப் பொறுத்து எதிரொளிக்கவும். நேர்மாறு வரைபடம் «(-1,\\pi)»-இலிருந்து «(0,\\pi/2)» வழியாக «(1,0)» வரை இறங்குகிறது. இரு முனைகளும் சேர்க்கப்பட்டுள்ளன."
+      },
+      "example": {
+        "en": "Find «\\cos^{-1}(-\\sqrt3/2)». Since «\\cos(\\pi/6)=\\sqrt3/2», use the supplementary angle «\\pi-\\pi/6=5\\pi/6». Its cosine is negative and it lies in «[0,\\pi]».",
+        "ta": "«\\cos^{-1}(-\\sqrt3/2)»-ஐக் காண்க. «\\cos(\\pi/6)=\\sqrt3/2» என்பதால் «\\pi-\\pi/6=5\\pi/6»-ஐ எடுத்துக்கொள்க. அதன் கொசைன் குறை; அது «[0,\\pi]»-இல் உள்ளது."
+      },
+      "exam": {
+        "en": "For negative cosine, choose a quadrant-II angle (or the endpoint π). Never assume «\\cos^{-1}(-x)=-\\cos^{-1}x».",
+        "ta": "குறைக் கொசைனுக்கு இரண்டாம் கால்பகுதிக் கோணத்தை (அல்லது π முனையை) தேர்ந்தெடுக்கவும். «\\cos^{-1}(-x)=-\\cos^{-1}x» எனக் கருத வேண்டாம்."
+      },
+      "check": {
+        "en": "What is «\\cos^{-1}(-1)»? A: «0». B: «-\\pi». C: «\\pi». D: «\\pi/2».",
+        "ta": "«\\cos^{-1}(-1)» எது? A: «0». B: «-\\pi». C: «\\pi». D: «\\pi/2»."
+      },
+      "answer": {
+        "en": "C. «\\cos\\pi=-1» and «\\pi» is in the principal range.",
+        "ta": "C. «\\cos\\pi=-1»; «\\pi» முதன்மை வீச்சகத்தில் உள்ளது."
+      },
+      "scene": "prismInverseCosine",
+      "practiceConcept": "g12-ch4-principal-inverse-branches",
+      "exercise": "4.2"
+    },
+    {
+      "chapter": 4,
+      "route": "concept/g12-ch4-inverse-tangent",
+      "id": "g12-ch4-inverse-tangent",
+      "sections": [
+        "4.5"
+      ],
+      "title": {
+        "en": "Inverse tangent: every real input",
+        "ta": "நேர்மாறு டேன்ஜென்ட்: அனைத்து மெய் உள்ளீடுகள்"
+      },
+      "opening": {
+        "en": "Tangent is the slope associated with an angle: «\\tan\\theta=\\sin\\theta/\\cos\\theta» when cosine is nonzero. Inverse tangent asks which principal angle gives that slope. Even a huge slope gives an angle smaller than «\\pi/2».",
+        "ta": "கொசைன் பூச்சியமல்லாதபோது «\\tan\\theta=\\sin\\theta/\\cos\\theta» என்பது கோணத்தின் சாய்வு. அந்தச் சாய்வைத் தரும் முதன்மைக் கோணத்தை நேர்மாறு டேன்ஜென்ட் காண்கிறது. மிகப் பெரிய சாய்வுக்கும் «\\pi/2»-ஐ விடச் சிறிய கோணமே கிடைக்கும்."
+      },
+      "rules": [
+        "\\tan^{-1}:\\mathbb R\\to(-\\tfrac{\\pi}{2},\\tfrac{\\pi}{2})",
+        "\\tan^{-1}(-x)=-\\tan^{-1}x",
+        "\\tan^{-1}1=\\tfrac{\\pi}{4}"
+      ],
+      "reason": {
+        "en": "On «(-\\pi/2,\\pi/2)», tangent increases continuously through all real values. The inverse curve crosses the origin and approaches «y=\\pm\\pi/2» without touching either horizontal asymptote. The endpoints are excluded because cosine is zero there.",
+        "ta": "«(-\\pi/2,\\pi/2)»-இல் டேன்ஜென்ட் அனைத்து மெய் மதிப்புகளையும் எடுத்து ஏறுகிறது. நேர்மாறு வளைவரை ஆதிப்புள்ளி வழியாகச் சென்று «y=\\pm\\pi/2» கிடைத் தொலைத்தொடுகோடுகளைத் தொடாமல் அணுகுகிறது. முனைகளில் கொசைன் பூச்சியமாதலால் அவை விலக்கப்படுகின்றன."
+      },
+      "example": {
+        "en": "Find «\\tan^{-1}(-\\sqrt3)». Since «\\tan(\\pi/3)=\\sqrt3» and tangent is odd, «\\tan(-\\pi/3)=-\\sqrt3». The angle «-\\pi/3» lies inside the principal interval.",
+        "ta": "«\\tan^{-1}(-\\sqrt3)»-ஐக் காண்க. «\\tan(\\pi/3)=\\sqrt3», டேன்ஜென்ட் ஒற்றைச் சார்பு என்பதால் «\\tan(-\\pi/3)=-\\sqrt3». «-\\pi/3» முதன்மை இடைவெளிக்குள் உள்ளது."
+      },
+      "exam": {
+        "en": "Every real input is allowed, but neither «-\\pi/2» nor «\\pi/2» is an output. Parentheses exclude endpoints; square brackets include them.",
+        "ta": "அனைத்து மெய் உள்ளீடுகளும் அனுமதிக்கப்படும்; ஆனால் «-\\pi/2», «\\pi/2» இரண்டும் வெளியீடுகளல்ல. வட்ட அடைப்புக்குறி முனைகளை விலக்கும்; சதுர அடைப்புக்குறி சேர்க்கும்."
+      },
+      "check": {
+        "en": "What is the range of «\\tan^{-1}x»? A: «[0,\\pi]». B: «[-\\pi/2,\\pi/2]». C: «(-\\pi/2,\\pi/2)». D: «\\mathbb R».",
+        "ta": "«\\tan^{-1}x»-ன் வீச்சகம் எது? A: «[0,\\pi]». B: «[-\\pi/2,\\pi/2]». C: «(-\\pi/2,\\pi/2)». D: «\\mathbb R»."
+      },
+      "answer": {
+        "en": "C. Tangent is undefined at both endpoints.",
+        "ta": "C. இரு முனைகளிலும் டேன்ஜென்ட் வரையறுக்கப்படவில்லை."
+      },
+      "scene": "prismInverseTangent",
+      "practiceConcept": "g12-ch4-principal-inverse-branches",
+      "exercise": "4.3"
+    },
+    {
+      "chapter": 4,
+      "route": "concept/g12-ch4-reciprocal-trig-inverses",
+      "id": "g12-ch4-reciprocal-trig-inverses",
+      "sections": [
+        "4.6",
+        "4.7",
+        "4.8"
+      ],
+      "title": {
+        "en": "Three more inverses: cosecant, secant and cotangent",
+        "ta": "மேலும் மூன்று நேர்மாறுகள்: கொசீகண்ட், சீகண்ட், கோடேன்ஜென்ட்"
+      },
+      "opening": {
+        "en": "Cosecant, secant and cotangent come from reciprocals of sine, cosine and tangent where defined. Their inverse functions return angles. First check whether the given trigonometric value is possible.",
+        "ta": "வரையறுக்கப்பட்ட இடங்களில் சைன், கொசைன், டேன்ஜென்ட் ஆகியவற்றின் தலைகீழிகள் கொசீகண்ட், சீகண்ட், கோடேன்ஜென்ட். அவற்றின் நேர்மாறுகள் கோணங்களைத் தரும். கொடுக்கப்பட்ட மதிப்பு சாத்தியமா என முதலில் சரிபார்க்கவும்."
+      },
+      "rules": [
+        "\\csc^{-1}x=\\sin^{-1}(1/x),\\quad |x|\\ge1",
+        "\\csc^{-1}x\\in[-\\pi/2,\\pi/2]\\setminus\\{0\\}",
+        "\\sec^{-1}x=\\cos^{-1}(1/x),\\quad |x|\\ge1",
+        "\\sec^{-1}x\\in[0,\\pi]\\setminus\\{\\pi/2\\}",
+        "\\cot^{-1}:\\mathbb R\\to(0,\\pi)",
+        "\\cot^{-1}x=\\pi/2-\\tan^{-1}x"
+      ],
+      "reason": {
+        "en": "Since «|\\sin\\theta|\\le1» and «|\\cos\\theta|\\le1», their nonzero reciprocals have magnitude at least 1. Inverse cosecant and secant therefore have domain «(-\\infty,-1]\\cup[1,\\infty)». Inverse cosecant never returns 0; inverse secant never returns «\\pi/2». Cotangent decreases through all real values on «(0,\\pi)» and is zero at «\\pi/2».",
+        "ta": "«|\\sin\\theta|\\le1», «|\\cos\\theta|\\le1» என்பதால் பூச்சியமற்ற மதிப்புகளின் தலைகீழிகளின் தனிமதிப்பு குறைந்தது 1. நேர்மாறு கொசீகண்ட், சீகண்டின் சார்பகம் «(-\\infty,-1]\\cup[1,\\infty)». நேர்மாறு கொசீகண்ட் 0-ஐத் தராது; நேர்மாறு சீகண்ட் «\\pi/2»-ஐத் தராது. கோடேன்ஜென்ட் «(0,\\pi)»-இல் அனைத்து மெய் மதிப்புகளையும் எடுத்து இறங்குகிறது; «\\pi/2»-இல் பூச்சியம்."
+      },
+      "example": {
+        "en": "«\\sec^{-1}(-2)=\\cos^{-1}(-1/2)=2\\pi/3». Also «\\cot^{-1}(-1)=\\pi/2-\\tan^{-1}(-1)=3\\pi/4». Both angles obey their principal ranges.",
+        "ta": "«\\sec^{-1}(-2)=\\cos^{-1}(-1/2)=2\\pi/3». மேலும் «\\cot^{-1}(-1)=\\pi/2-\\tan^{-1}(-1)=3\\pi/4». இரு கோணங்களும் அவற்றின் முதன்மை வீச்சகங்களுக்குள் உள்ளன."
+      },
+      "exam": {
+        "en": "Inverse cotangent accepts zero: «\\cot^{-1}0=\\pi/2». Do not use «\\tan^{-1}(1/x)» blindly for negative or zero inputs. Inverse secant and cosecant are undefined for «|x|<1».",
+        "ta": "நேர்மாறு கோடேன்ஜென்ட் பூச்சியத்தை ஏற்கும்: «\\cot^{-1}0=\\pi/2». குறை அல்லது பூச்சிய உள்ளீடுகளுக்கு «\\tan^{-1}(1/x)»-ஐ அப்படியே பயன்படுத்த வேண்டாம். «|x|<1» எனில் நேர்மாறு சீகண்ட், கொசீகண்ட் வரையறுக்கப்படவில்லை."
+      },
+      "check": {
+        "en": "What is «\\cot^{-1}(-1)»? A: «-\\pi/4». B: «\\pi/4». C: «3\\pi/4». D: «\\pi».",
+        "ta": "«\\cot^{-1}(-1)» எது? A: «-\\pi/4». B: «\\pi/4». C: «3\\pi/4». D: «\\pi»."
+      },
+      "answer": {
+        "en": "C. «\\cot(3\\pi/4)=-1» and «3\\pi/4\\in(0,\\pi)».",
+        "ta": "C. «\\cot(3\\pi/4)=-1»; «3\\pi/4\\in(0,\\pi)»."
+      },
+      "scene": "prismReciprocalInverses",
+      "exercise": "4.4"
+    },
+    {
+      "chapter": 4,
+      "route": "concept/g12-ch4-angle-folding",
+      "id": "g12-ch4-angle-folding",
+      "sections": [
+        "4.9"
+      ],
+      "title": {
+        "en": "Angle folding: find the principal value",
+        "ta": "கோண மடிப்பு: முதன்மை மதிப்பைக் காண்க"
+      },
+      "opening": {
+        "en": "An inverse function returns the chosen principal angle, not necessarily the angle supplied originally. Outside the chosen interval, find the angle inside it with the same trigonometric value.",
+        "ta": "நேர்மாறு சார்பு முதலில் கொடுத்த கோணத்தையே எப்போதும் தருவதில்லை; தேர்ந்தெடுக்கப்பட்ட முதன்மைக் கோணத்தையே தரும். முதன்மை இடைவெளிக்கு வெளியே உள்ள கோணத்திற்கு அதே முக்கோணவியல் மதிப்புடைய உள்கோணத்தைக் காண வேண்டும்."
+      },
+      "rules": [
+        "\\sin^{-1}(\\sin\\theta)=\\theta",
+        "\\text{only if }-\\pi/2\\le\\theta\\le\\pi/2",
+        "\\cos^{-1}(\\cos\\theta)=\\theta,\\quad 0\\le\\theta\\le\\pi",
+        "\\tan^{-1}(\\tan\\theta)=\\theta,\\quad |\\theta|<\\pi/2"
+      ],
+      "reason": {
+        "en": "Use periodicity to reduce the angle, then choose the angle in the appropriate principal range with the same sine, cosine or tangent. Exclude angles where tangent is undefined. Since «\\sin(\\pi-\\theta)=\\sin\\theta», a quadrant-II angle can fold into quadrant I.",
+        "ta": "ஆவர்த்தனத்தால் கோணத்தைக் குறைத்து, அதே சைன், கொசைன் அல்லது டேன்ஜென்ட் மதிப்புடைய முதன்மைக் கோணத்தைத் தேர்ந்தெடுக்கவும். டேன்ஜென்ட் வரையறுக்கப்படாத கோணங்களை விலக்கவும். «\\sin(\\pi-\\theta)=\\sin\\theta» என்பதால் இரண்டாம் கால்பகுதிக் கோணத்தை முதல் கால்பகுதிக்கு மாற்றலாம்."
+      },
+      "example": {
+        "en": "Evaluate «\\sin^{-1}(\\sin(5\\pi/6))». Sine is «1/2». The angle «\\pi/6» lies in «[-\\pi/2,\\pi/2]» and has sine «1/2». The result is «\\pi/6», not «5\\pi/6».",
+        "ta": "«\\sin^{-1}(\\sin(5\\pi/6))»-ஐ மதிப்பிடுக. சைன் மதிப்பு «1/2». «\\pi/6» என்பது «[-\\pi/2,\\pi/2]»-இல் உள்ளது; அதன் சைன் «1/2». எனவே விடை «\\pi/6»; «5\\pi/6» அன்று."
+      },
+      "exam": {
+        "en": "Write the principal range, find the equivalent angle inside it, and verify the trigonometric value. Never cancel the inverse symbol automatically.",
+        "ta": "முதன்மை வீச்சகத்தை எழுதுக; அதற்குள் சம மதிப்புடைய கோணத்தைக் காண்க; முக்கோணவியல் மதிப்பு பொருந்துகிறதா எனச் சரிபார்க்கவும். நேர்மாறை தானாக நீக்க வேண்டாம்."
+      },
+      "check": {
+        "en": "Find «\\tan^{-1}(\\tan(3\\pi/4))». A: «3\\pi/4». B: «-\\pi/4». C: «\\pi/4». D: «0».",
+        "ta": "«\\tan^{-1}(\\tan(3\\pi/4))»-ஐக் காண்க. A: «3\\pi/4». B: «-\\pi/4». C: «\\pi/4». D: «0»."
+      },
+      "answer": {
+        "en": "B. Subtract «\\pi» to get «-\\pi/4», in the tangent principal range.",
+        "ta": "B. «\\pi»-ஐக் கழித்தால் «-\\pi/4» கிடைக்கும்; அது டேன்ஜென்ட்டின் முதன்மை வீச்சகத்தில் உள்ளது."
+      },
+      "scene": "principalIdentity",
+      "practiceConcept": "g12-ch4-principal-inverse-branches",
+      "exercise": "4.4"
+    },
+    {
+      "chapter": 4,
+      "route": "concept/g12-ch4-inverse-trig-identities",
+      "id": "g12-ch4-inverse-trig-identities",
+      "sections": [
+        "4.10"
+      ],
+      "title": {
+        "en": "Inverse identities: check the branch before simplifying",
+        "ta": "நேர்மாறு முற்றொருமைகள்: சுருக்கும் முன் கிளையைச் சரிபார்க்கவும்"
+      },
+      "opening": {
+        "en": "Identities connect inverse functions. A trigonometric equation identifies the sine, cosine or tangent of an angle; the principal range identifies the angle itself. This matters when adding two inverse tangents.",
+        "ta": "முற்றொருமைகள் நேர்மாறு சார்புகளைத் தொடர்புபடுத்துகின்றன. முக்கோணவியல் சமன்பாடு கோணத்தின் சைன், கொசைன் அல்லது டேன்ஜென்ட்டைத் தரும்; முதன்மை வீச்சகம் சரியான கோணத்தைத் தெரிவு செய்கிறது. இரு நேர்மாறு டேன்ஜென்ட்களைக் கூட்டும்போது இது முக்கியம்."
+      },
+      "rules": [
+        "\\sin^{-1}x+\\cos^{-1}x=\\tfrac{\\pi}{2}",
+        "-1\\le x\\le1",
+        "\\tan^{-1}x+\\cot^{-1}x=\\tfrac{\\pi}{2}",
+        "\\sec^{-1}x+\\csc^{-1}x=\\tfrac{\\pi}{2},\\quad |x|\\ge1",
+        "\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}"
+      ],
+      "reason": {
+        "en": "Let «A=\\sin^{-1}x». Then «\\cos(\\pi/2-A)=x» and «\\pi/2-A\\in[0,\\pi]». Thus «\\cos^{-1}x=\\pi/2-A». For «A=\\tan^{-1}x», «B=\\tan^{-1}y», the direct inverse-tangent sum formula works if «xy<1». For «xy>1», add «\\pi» if both inputs are positive and subtract «\\pi» if both are negative. If «xy=1», the sum is «\\pi/2» for positive inputs and «-\\pi/2» for negative inputs. For subtraction replace «y» by «-y».",
+        "ta": "«A=\\sin^{-1}x» என்க. «\\cos(\\pi/2-A)=x», «\\pi/2-A\\in[0,\\pi]». எனவே «\\cos^{-1}x=\\pi/2-A». «A=\\tan^{-1}x», «B=\\tan^{-1}y» எனில் «xy<1»-க்கு நேரடிக் கூட்டல் சூத்திரம் பொருந்தும். «xy>1»-க்கு இரு உள்ளீடுகளும் மிகை எனில் «\\pi» கூட்டவும்; குறை எனில் «\\pi» கழிக்கவும். «xy=1»-க்கு மிகை உள்ளீடுகளின் கூடுதல் «\\pi/2», குறை உள்ளீடுகளின் கூடுதல் «-\\pi/2». கழித்தலுக்கு «y»-க்குப் பதிலாக «-y»-ஐப் பயன்படுத்துக."
+      },
+      "example": {
+        "en": "Find «\\tan^{-1}(1/2)+\\tan^{-1}(1/3)». The product is «1/6<1», so use the direct formula. The tangent of the sum is «(1/2+1/3)/(1-1/6)=1». The positive sum is less than «\\pi/2», so it equals «\\pi/4».",
+        "ta": "«\\tan^{-1}(1/2)+\\tan^{-1}(1/3)»-ஐக் காண்க. பெருக்கல் «1/6<1» என்பதால் நேரடிச் சூத்திரத்தைப் பயன்படுத்துக. கூடுதலின் டேன்ஜென்ட் «(1/2+1/3)/(1-1/6)=1». மிகைக் கூடுதல் «\\pi/2»-ஐ விடக் குறைவு; எனவே «\\pi/4»."
+      },
+      "exam": {
+        "en": "Calculate «xy» first. If «1-xy=0», do not divide. For «\\tan^{-1}2+\\tan^{-1}2», the sum lies between «\\pi/2» and «\\pi», so it equals «\\pi+\\tan^{-1}(-4/3)».",
+        "ta": "முதலில் «xy»-ஐக் கணக்கிடுக. «1-xy=0» எனில் வகுக்க வேண்டாம். «\\tan^{-1}2+\\tan^{-1}2»-ன் கூடுதல் «\\pi/2»-க்கும் «\\pi»-க்கும் இடையே உள்ளது; எனவே «\\pi+\\tan^{-1}(-4/3)»."
+      },
+      "check": {
+        "en": "Find «\\sin^{-1}(-1)+\\cos^{-1}(-1)». A: «-\\pi/2». B: «0». C: «\\pi/2». D: «\\pi».",
+        "ta": "«\\sin^{-1}(-1)+\\cos^{-1}(-1)»-ஐக் காண்க. A: «-\\pi/2». B: «0». C: «\\pi/2». D: «\\pi»."
+      },
+      "answer": {
+        "en": "C. «-\\pi/2+\\pi=\\pi/2». The identity also works at endpoints.",
+        "ta": "C. «-\\pi/2+\\pi=\\pi/2». முனைகளிலும் முற்றொருமை பொருந்தும்."
+      },
+      "scene": "prismInverseComplement",
+      "exercise": "4.5"
+    }
+  ]);
+
   const figures = {
     'complex-lab-5': ['locus', pair(
       'The circle is centred at (2, −1). The segment from the centre to (5, −1) is 3 units long.',

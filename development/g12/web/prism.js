@@ -48,7 +48,13 @@ window.PrismLessons = (() => {
     '016':['a ± bi','<path d="M12 36H85M30 10V62M63 16V56"/><circle cx="63" cy="16" r="4"/><circle cx="63" cy="56" r="4"/>','Recognize conjugate root pairs.','இணை மூலங்களை அறிக.'],
     '017':['x → x + k','<path d="M12 48H85M27 43V53M64 43V53M32 35H59L54 30M59 35L54 40"/>','See how changes move the roots.','மாற்றங்கள் மூலங்களை நகர்த்துவதைக் காண்க.'],
     '018':['r ↔ 1/r','<path d="M12 47H86M30 43V51M48 43V51M67 43V51M30 35Q48 12 67 35"/>','Recognize symmetry between roots.','மூலங்களுக்கு இடையிலான சமச்சீர்மையைக் காண்க.'],
-    '019':['+  −  +','<path d="M20 44H76M32 40V48M64 40V48"/>','Use coefficient signs to reason about roots.','கெழுக்களின் குறிகளைக் கொண்டு மூலங்களைப் பற்றி அறிக.']
+    '019':['+  −  +','<path d="M20 44H76M32 40V48M64 40V48"/>','Use coefficient signs to reason about roots.','கெழுக்களின் குறிகளைக் கொண்டு மூலங்களைப் பற்றி அறிக.'],
+    '020':["sin⁻¹ x","<path d=\"M10 40H84M47 18V65M24 61Q47 40 70 19\"/>","Reverse a sine value to its principal angle.","சைன் மதிப்பிலிருந்து முதன்மைக் கோணத்தைக் காண்க."],
+    '021':["cos⁻¹ x","<path d=\"M12 58H85M45 20V62M20 20Q43 39 75 58\"/>","Choose the correct cosine branch.","சரியான கொசைன் கிளையைத் தேர்ந்தெடுக்கவும்."],
+    '022':["tan⁻¹ x","<path d=\"M10 26H86M10 58H86\" stroke-dasharray=\"3 3\"/><path d=\"M10 54C38 54 42 30 86 30\"/>","Understand open endpoints and asymptotes.","திறந்த முனைகளையும் தொலைத்தொடுகோடுகளையும் அறிக."],
+    '023':["sec⁻¹ x","<path d=\"M10 42H86\" stroke-dasharray=\"3 3\"/><path d=\"M10 36Q29 30 33 18M61 66Q66 49 86 47\"/>","Compare the three reciprocal inverse functions.","மூன்று தலைகீழி நேர்மாறுகளை ஒப்பிடுக."],
+    '024':["θ → α","<circle cx=\"46\" cy=\"41\" r=\"22\"/><path d=\"M18 41H74M46 15V67M46 41L26 30M46 41L66 30\"/>","Fold an angle into its principal range.","கோணத்தை முதன்மை வீச்சகத்திற்கு மாற்றுக."],
+    '025':["A + B","<path d=\"M17 58H73M17 58V18M17 58L57 30M36 58A19 19 0 0 0 31 44\"/>","Check the angle range before applying identities.","முற்றொருமைக்கு முன் கோண வீச்சகத்தைச் சரிபார்க்கவும்."]
   };
   const completed = new Set();
   const completionKey = lesson => 'prism-finished-v1:' + lesson.id + ':' + lesson.src;

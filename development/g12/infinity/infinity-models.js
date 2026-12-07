@@ -5,7 +5,8 @@ window.InfinityModels = (() => {
   const rounded = x => Number(x.toFixed(4));
   const samples = (fn, start, end, n = 96) =>
     Array.from({length: n + 1}, (_, i) => {
-      const x = start + (end - start) * i / n;
+      // Preserve exact endpoints; arithmetic interpolation can drift past an inverse-function domain.
+      const x = i === 0 ? start : i === n ? end : start + (end - start) * i / n;
       return [x, fn(x)];
     });
   const line = (points, kind = 'primary') => ({points, kind});
@@ -505,12 +506,77 @@ window.InfinityModels = (() => {
         const y = Math.asin(x);
         return {
           bounds: [-2, 2, -2, 2],
+          xTicks:[-pi/2,-1,0,1,pi/2],yTicks:[-pi/2,-1,0,1,pi/2],
+          xTickLabels:['−π/2','−1','0','1','π/2'],yTickLabels:['−π/2','−1','0','1','π/2'],
           lines: [line([[-2, -2], [2, 2]], 'secondary guide'),
             line(samples(t => Math.sin(t), -pi/2, pi/2), 'secondary'),
             line(samples(t => Math.asin(t), -1, 1))],
           points: [[x, y], [y, x]],
           equations: ['\\sin^{-1}(' + x + ')\\approx ' + rounded(y)]
         };
+      }
+    },
+
+    prismInverseCosine: {
+      task:['Predict the angle when x changes from positive to negative. Compare the inverse curve with the reflected restricted cosine curve.',
+        'x மிகையிலிருந்து குறையாக மாறும்போது கோணத்தைக் கணிக்கவும். நேர்மாறு வளைவரையைக் கட்டுப்படுத்தப்பட்ட கொசைன் வளைவரையின் எதிரொளிப்புடன் ஒப்பிடுக.'],
+      params:[param(['Cosine value x','கொசைன் மதிப்பு x'],-1,1,.25,-.5)],
+      model([x]){
+        const y=Math.acos(x);
+        return {bounds:[-1.2,3.3,-1.2,3.3],xTicks:[-1,0,1,pi/2,pi],yTicks:[-1,0,1,pi/2,pi],
+          xTickLabels:['−1','0','1','π/2','π'],yTickLabels:['−1','0','1','π/2','π'],
+          lines:[line([[-1.2,-1.2],[3.3,3.3]],'secondary guide'),line(samples(Math.cos,0,pi),'secondary'),line(samples(Math.acos,-1,1)),line([[x,0],[x,y]],'guide')],
+          points:[[x,y],[y,x]],equations:['\\cos^{-1}('+x+')\\approx '+rounded(y)],
+          state:x<0?['A negative cosine gives an angle greater than π/2.','குறைக் கொசைன் மதிப்பு π/2-ஐ விடப் பெரிய கோணத்தைத் தரும்.']:['A nonnegative cosine gives an angle from 0 to π/2.','குறையற்ற கொசைன் மதிப்பு 0 முதல் π/2 வரை கோணத்தைத் தரும்.']};
+      }
+    },
+    prismInverseTangent: {
+      task:['Move x away from zero in both directions. Observe that the angle approaches but never reaches either horizontal asymptote.',
+        'x-ஐ பூச்சியத்திலிருந்து இரு திசைகளிலும் நகர்த்துக. கோணம் இரு கிடைத் தொலைத்தொடுகோடுகளையும் அணுகினாலும் அடைவதில்லை என்பதைக் கவனிக்கவும்.'],
+      params:[param(['Tangent value x','டேன்ஜென்ட் மதிப்பு x'],-8,8,.5,1)],
+      model([x]){
+        const y=Math.atan(x);
+        return {bounds:[-8.5,8.5,-2,2],xTicks:[-8,-4,0,4,8],yTicks:[-pi/2,0,pi/2],yTickLabels:['−π/2','0','π/2'],
+          lines:[line([[-8.5,-pi/2],[8.5,-pi/2]],'secondary guide'),line([[-8.5,pi/2],[8.5,pi/2]],'secondary guide'),
+            line(samples(Math.atan,-8.5,8.5,160)),line([[x,0],[x,y]],'guide')],
+          points:[[x,y]],equations:['\\tan^{-1}('+x+')\\approx '+rounded(y),' -\\tfrac{\\pi}{2}<y<\\tfrac{\\pi}{2}'],
+          state:['The input can be any real number; the angle remains strictly between the dashed lines.','உள்ளீடு எந்த மெய்யெண்ணாகவும் இருக்கலாம்; கோணம் கோடிட்ட இரு கோடுகளுக்கு இடையிலேயே இருக்கும்.']};
+      }
+    },
+    prismReciprocalInverses: {
+      task:['Choose an inverse function, then try −1, 0 and 1. Notice which inputs are forbidden and which output angles are excluded.',
+        'நேர்மாறு சார்பைத் தேர்ந்தெடுத்து −1, 0, 1 ஆகியவற்றை முயல்க. விலக்கப்படும் உள்ளீடுகள் மற்றும் வெளியீட்டுக் கோணங்களைக் கவனிக்கவும்.'],
+      params:[choice(['Inverse function','நேர்மாறு சார்பு'],[['Cosecant','கொசீகண்ட்'],['Secant','சீகண்ட்'],['Cotangent','கோடேன்ஜென்ட்']],1),
+        param(['Input x','உள்ளீடு x'],-4,4,.5,2)],
+      model([mode,x]){
+        const fn=[v=>Math.asin(1/v),v=>Math.acos(1/v),v=>pi/2-Math.atan(v)][mode];
+        const name=['\\csc','\\sec','\\cot'][mode];
+        const valid=mode===2||Math.abs(x)>=1;
+        const y=valid?fn(x):null;
+        const asymptotes=mode===0?[0]:mode===1?[pi/2]:[0,pi];
+        const curves=mode===2?[line(samples(fn,-4.2,4.2,120))]:[line(samples(fn,-4.2,-1)),line(samples(fn,1,4.2))];
+        return {bounds:[-4.2,4.2,-1.8,3.4],xTicks:[-4,-2,-1,0,1,2,4],
+          yTicks:[-pi/2,0,pi/2,pi],yTickLabels:['−π/2','0','π/2','π'],
+          lines:[...asymptotes.map(a=>line([[-4.2,a],[4.2,a]],'secondary guide')),...curves,...(valid?[line([[x,0],[x,y]],'guide')]:[])],
+          points:[...(mode===2?[]:[[-1,fn(-1)],[1,fn(1)]]),...(valid?[[x,y]]:[])],
+          equations:valid?[name+'^{-1}('+x+')\\approx '+rounded(y)]:['|x|<1\\implies\\text{undefined}'],
+          state:valid?['Read the principal angle on the graph. A dashed horizontal line is never reached by the selected inverse.','வரைபடத்தில் முதன்மைக் கோணத்தைப் படிக்கவும். தேர்ந்தெடுத்த நேர்மாறு கிடைக் கோடிட்ட கோட்டை அடைவதில்லை.']:
+            ['This input is forbidden: secant and cosecant have magnitude at least 1.','இவ்வுள்ளீடு விலக்கப்பட்டுள்ளது: சீகண்ட் மற்றும் கொசீகண்டின் தனிமதிப்பு குறைந்தது 1.']};
+      }
+    },
+    prismInverseComplement: {
+      task:['Change x. The two coloured segments change length and direction, but the sum of their signed angles remains π/2.',
+        'x-ஐ மாற்றவும். இரு கோட்டுத்துண்டுகளின் நீளமும் திசையும் மாறினாலும் குறியுடனான கோணங்களின் கூடுதல் π/2 ஆகவே இருக்கும்.'],
+      params:[param(['Common input x','பொது உள்ளீடு x'],-1,1,.25,.5)],
+      model([x]){
+        const a=Math.asin(x),b=Math.acos(x);
+        return {bounds:[-1.1,1.1,-1.8,3.4],xTicks:[-1,0,1],yTicks:[-pi/2,0,pi/2,pi],yTickLabels:['−π/2','0','π/2','π'],
+          lines:[line(samples(Math.asin,-1,1)),line(samples(Math.acos,-1,1),'secondary'),
+            line([[x,0],[x,a]],'primary'),line([[x,a],[x,a+b]],'secondary guide')],
+          points:[[x,a],[x,b],[x,a+b]],
+          equations:['\\sin^{-1}('+x+')\\approx '+rounded(a),'\\cos^{-1}('+x+')\\approx '+rounded(b),
+            '\\sin^{-1}x+\\cos^{-1}x=\\tfrac{\\pi}{2}'],
+          state:['The inverse angles are complementary, including x = −1 and x = 1.','x = −1, x = 1 ஆகிய முனைகளிலும் நேர்மாறுக் கோணங்களின் கூடுதல் π/2.']};
       }
     },
     reciprocalTrig: {
@@ -851,8 +917,11 @@ window.InfinityModels = (() => {
     };
     const height = model.reference ? 178 : 292;
     const width = 292;
-    const canvas = svg('svg', {class:'infinity-graph',viewBox:'0 0 340 ' + (height + 52),'aria-hidden':'true',focusable:'false'});
-    const inner = svg('svg', {x:26,y:22,width,height,viewBox:'0 0 ' + width + ' ' + height,overflow:'hidden'});
+    // Give exact radian tick labels room without changing the plot's aspect ratio.
+    const extra = model.yTickLabels ? 18 : 0;
+    const leftMargin = 26 + extra;
+    const canvas = svg('svg', {class:'infinity-graph',viewBox:'0 0 ' + (340 + extra) + ' ' + (height + 52),'aria-hidden':'true',focusable:'false'});
+    const inner = svg('svg', {x:leftMargin,y:22,width,height,viewBox:'0 0 ' + width + ' ' + height,overflow:'hidden'});
     const [x0,x1,y0,y1] = model.bounds;
     const xy = ([x,y]) => [(x-x0)/(x1-x0)*width,(y1-y)/(y1-y0)*height];
     const path = (points, kind, polygon = false) => svg(polygon ? 'polygon' : 'polyline', {
@@ -861,18 +930,18 @@ window.InfinityModels = (() => {
     });
     const dx = x1 - x0 > 8 ? 2 : 1;
     const ticks = (first,last,step) => Array.from({length:Math.floor((last-first)/step)+1}, (_,i) => first+i*step);
-    for (const x of model.xTicks ?? ticks(Math.ceil(x0/dx)*dx,x1,dx)) {
+    for (const [index,x] of (model.xTicks ?? ticks(Math.ceil(x0/dx)*dx,x1,dx)).entries()) {
       inner.append(path([[x,y0],[x,y1]],x === 0 ? 'axis' : 'grid-line'));
-      const label = svg('text',{x:xy([x,0])[0]+26,y:height+39,'text-anchor':'middle'});
-      label.textContent=String(x).replace(/-/g, '−');
+      const label = svg('text',{x:xy([x,0])[0]+leftMargin,y:height+39,'text-anchor':'middle'});
+      label.textContent=model.xTickLabels?.[index] ?? String(x).replace(/-/g, '−');
       canvas.append(label);
     }
     const spanY = y1 - y0;
     const dy = spanY <= 2 ? .25 : (spanY > 40 ? 20 : (spanY > 8 ? 2 : 1));
-    for (const y of model.yTicks ?? ticks(Math.ceil(y0/dy)*dy,y1,dy)) {
+    for (const [index,y] of (model.yTicks ?? ticks(Math.ceil(y0/dy)*dy,y1,dy)).entries()) {
       inner.append(path([[x0,y],[x1,y]],y === 0 ? 'axis' : 'grid-line'));
-      const label = svg('text',{x:22,y:xy([0,y])[1]+26,'text-anchor':'end'});
-      label.textContent=String(y).replace(/-/g, '−');
+      const label = svg('text',{x:leftMargin-4,y:xy([0,y])[1]+26,'text-anchor':'end'});
+      label.textContent=model.yTickLabels?.[index] ?? String(y).replace(/-/g, '−');
       canvas.append(label);
     }
     for (const polygon of model.polygons ?? []) inner.append(path(polygon.points,polygon.kind,true));
@@ -900,11 +969,11 @@ window.InfinityModels = (() => {
       reference.textContent = model.reference.label;
       canvas.append(reference);
     }
-    const vertical = svg('text',{x:26,y:14});
+    const vertical = svg('text',{x:leftMargin,y:14});
     vertical.textContent=model.verticalLabel ?? 'y';
     const horizontal = model.reference
       ? svg('text',{x:318,y:height+51,'text-anchor':'end'})
-      : svg('text',{x:326,y:height+39});
+      : svg('text',{x:326+extra,y:height+39});
     horizontal.textContent=model.horizontalLabel ?? (model.table ? 'k' : 'x');
     canvas.append(vertical,horizontal);
     return canvas;

@@ -50,7 +50,7 @@ window.InfinityReview = (() => {
   }
 
   function journey(chapter) {
-    if ((chapter === 2 || chapter === 3) && window.PrismFusion) return window.PrismFusion.journey(chapter);
+    if (window.PrismFusion?.journey(chapter).length) return window.PrismFusion.journey(chapter);
     return [...legacyConcepts, ...lessons].filter(entry => entry.chapter === chapter).map(entry => ({
       ...entry, route: conceptHash(entry.id)
     }));
@@ -82,16 +82,19 @@ window.InfinityReview = (() => {
     const target = id.startsWith('workshop/') ? 'lab-' + id.split('/')[1] : id;
     const fusion = window.PrismFusion?.find(id);
     if (!byLegacy.has(target) && !fusion) return;
-    const lesson = byConcept.get(fusion?.id);
-    if (!assessedConcepts.has(target) && !assessedConcepts.has(fusion?.id) && !lesson) return;
+    const lesson = byConcept.get(fusion?.practiceConcept ?? fusion?.id);
+    if (!assessedConcepts.has(target) && !assessedConcepts.has(fusion?.practiceConcept ?? fusion?.id) && !lesson) return;
     const navigation = root.querySelector('.concept-nav-bottom');
     if (!navigation) return;
     const actions = el('div', '', 'infinity-actions');
-    const conceptId = fusion?.id ?? target;
+    const conceptId = fusion?.practiceConcept ?? fusion?.id ?? target;
     if (assessedConcepts.has(conceptId)) {
       actions.append(link(T('Practice concept MCQs', 'கருத்தின் பலவுள் தெரிவுப் பயிற்சி'), route(null, conceptId), 'link next'));
     }
-    if (lesson) actions.append(link(T('Open Exercise ', 'பயிற்சியைத் திறக்க ') + lesson.exercise, 'ex-' + lesson.exercise));
+    if (lesson) {
+      const exercise = fusion?.exercise ?? lesson.exercise;
+      actions.append(link(T('Open Exercise ', 'பயிற்சியைத் திறக்க ') + exercise, 'ex-' + exercise));
+    }
     if (revision[conceptId]) navigation.before(revisionPanel(conceptId));
     navigation.before(actions);
   }

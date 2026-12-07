@@ -146,5 +146,53 @@ window.PrismFusionMedia = Object.freeze({
       "duration": "2:08",
       "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch3/PRISM_019_Descartes_Rule_of_Signs_Portrait.mp4"
     }
+  ],
+  "concept/g12-ch4-principal-inverse-branches": [
+    {
+      "id": "020",
+      "title": "The Mystery of Inverse Trigonometry",
+      "duration": "2:41",
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch4/PRISM_020_The_Mystery_of_Inverse_Trigonometry_Portrait.mp4"
+    }
+  ],
+  "concept/g12-ch4-inverse-cosine": [
+    {
+      "id": "021",
+      "title": "The Secret of Inverse Cosine",
+      "duration": "2:31",
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch4/PRISM_021_The_Secret_of_Inverse_Cosine_Portrait.mp4"
+    }
+  ],
+  "concept/g12-ch4-inverse-tangent": [
+    {
+      "id": "022",
+      "title": "The Infinite World of Inverse Tangent",
+      "duration": "2:46",
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch4/PRISM_022_The_Infinite_World_of_Inverse_Tangent_Portrait.mp4"
+    }
+  ],
+  "concept/g12-ch4-reciprocal-trig-inverses": [
+    {
+      "id": "023",
+      "title": "The Three Hidden Inverse Functions",
+      "duration": "3:41",
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch4/PRISM_023_The_Three_Hidden_Inverse_Functions_Portrait.mp4"
+    }
+  ],
+  "concept/g12-ch4-angle-folding": [
+    {
+      "id": "024",
+      "title": "The Art of Angle Folding",
+      "duration": "3:44",
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch4/PRISM_024_The_Art_of_Angle_Folding_Portrait.mp4"
+    }
+  ],
+  "concept/g12-ch4-inverse-trig-identities": [
+    {
+      "id": "025",
+      "title": "The Hidden Symphony of Inverse Trigonometric Identities",
+      "duration": "4:22",
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch4/PRISM_025_The_Hidden_Symphony_of_Inverse_Trigonometric_Identities_Portrait.mp4"
+    }
   ]
 });
