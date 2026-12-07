@@ -1,76 +1,61 @@
-// Build details from the reviewed per-item index. Links keep standard browser history.
+// Share exam metadata between the textbook and past-paper readers.
 (() => {
   'use strict';
-  const index = window.TriggleEchoIndex;
+  const months = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
   const el = (tag, text) => {
     const node = document.createElement(tag);
     if (text !== undefined) node.textContent = text;
     return node;
   };
 
-  function render(id, grade, lang, examPath) {
-    const rows = index.byItem[id];
-    if (!rows) return null;
+  function renderOccurrences(occurrences, lang) {
     const ta = lang === 'ta';
     const group = el('div');
-    group.id = 'textbookExamReference';
-    group.className = 'echo-reference';
-    for (const kind of ['EXACT', 'VARIANT']) {
-      const matches = rows.filter(row => row[2] === kind);
-      if (!matches.length) continue;
-      const details = el('details');
-      const preference = 'triggle-echo-open/' + id + '/' + lang + '/' + kind;
-      try { details.open = sessionStorage.getItem(preference) === '1'; } catch {}
-      details.addEventListener('toggle', () => {
-        if (!details.isConnected) return;
-        try {
-          if (details.open) sessionStorage.setItem(preference, '1');
-          else sessionStorage.removeItem(preference);
-        } catch {}
-      });
-      const sittings = new Map();
-      for (const [,slug] of matches) {
-        const [sitting,,,type] = index.sessions[grade + '/' + slug];
-        sittings.set(sitting,type);
-      }
-      const count = sittings.size;
-      const label = kind === 'EXACT' ? (ta ? 'தேர்வுகளில் கேட்கப்பட்டது' : 'Asked in exams') :
-        (ta ? 'இதேபோன்ற தேர்வு வினாக்கள்' : 'Similar exam questions');
-      const frequent = kind === 'EXACT' && count >= index.frequent;
-      details.append(el('summary', label + ' · ' + count + (frequent ?
-        (ta ? ' · அடிக்கடி கேட்கப்பட்டது' : ' · Frequently asked') : '')));
-      const publicExam = ta ? 'பொதுத் தேர்வு' : 'Public exam';
-      const supplement = ta ? 'துணைத் தேர்வு' : 'Supplementary';
-      const regular = [...sittings.values()].filter(type => type === 'regular').length;
-      details.append(el('p', publicExam + ' · ' + regular + ' / ' + supplement + ' · ' + (count - regular)));
-      const list = el('ul');
-      for (const [question,slug,,number,part,marks] of matches) {
-        const [,en,tamil,type] = index.sessions[grade + '/' + slug];
-        const query = new URLSearchParams({lang});
-        if (grade === 12) { query.set('class','12'); query.set('mode','public'); }
-        query.set('paper',slug);
-        query.set('question',question);
-        query.set('answer','1');
-        const action = el('a', [
-          ta ? tamil : en, type === 'regular' ? publicExam : supplement,
-          (ta ? 'வி. ' : 'Q') + number + (part ? ' (' + part + ')' : ''),
-          marks + (ta ? ' மதிப்பெண்' : (marks === 1 ? ' mark' : ' marks')) +
-            (part ? (ta ? ' (முழு வினா)' : ' (whole question)') : '')
-        ].join(' · '));
-        action.href = examPath + '?' + query;
-        const li = el('li');
-        li.append(action);
-        list.append(li);
-      }
-      details.append(list);
-      group.append(details);
+    group.className = 'exam-metadata';
+    for (const { date, type, number, marks } of occurrences) {
+      const examType = type === 'regular' ? (ta ? 'பொதுத் தேர்வு' : 'Public Exam')
+        : type === 'supplementary' ? (ta ? 'துணைத் தேர்வு' : 'Supplementary') : '';
+      if (typeof date !== 'string' || !date.trim() || !examType ||
+          typeof number !== 'string' || !number.trim() || !Number.isInteger(marks) || marks < 1) continue;
+      const question = (ta ? 'வி. ' : 'Q') + number.trim();
+      const markLabel = ta ? (marks === 1 ? 'மதிப்பெண்' : 'மதிப்பெண்கள்') : (marks === 1 ? 'Mark' : 'Marks');
+      group.append(el('div', [date.trim(), examType, question, `${marks} ${markLabel}`].join(' · ')));
     }
-    return group;
+    return group.childElementCount ? group : null;
+  }
+
+  function render(id, grade, lang) {
+    const index = window.TriggleEchoIndex;
+    const occurrences = new Map();
+    for (const [, slug, kind, number, , marks] of index?.byItem?.[id] || []) {
+      // Variants are reviewed similar questions. Only exact matches establish an appearance.
+      if (kind !== 'EXACT') continue;
+      const session = index.sessions?.[`${grade}/${slug}`];
+      const calendar = /^(\d{4})-([a-z]{3})(?:-|$)/.exec(slug);
+      const month = calendar ? months.indexOf(calendar[2]) : -1;
+      if (!session || month < 0 || typeof number !== 'string' || !number.trim() ||
+          !Number.isInteger(marks) || marks < 1) continue;
+      const [, en, ta, type] = session;
+      // The paper and printed number identify an occurrence. The task subpart does not carry separate marks.
+      occurrences.set(`${slug}/${number.trim()}`, { date: lang === 'ta' ? ta : en, type, number, marks,
+        month: Number(calendar[1]) * 12 + month });
+    }
+    return renderOccurrences([...occurrences.values()].sort((a, b) => b.month - a.month), lang);
+  }
+
+  function renderPaper(question, paper, lang) {
+    const session = paper.session;
+    const code = typeof session?.code === 'string' ? session.code.toLowerCase() : '';
+    if (!months.includes(code.replace(/-supp$/, ''))) return null;
+    return renderOccurrences([{
+      date: session[lang], type: code.endsWith('-supp') ? 'supplementary' : 'regular',
+      number: question.number, marks: question.marks
+    }], lang);
   }
 
   function backlinks(q, grade, lang) {
     const retained = new Set(q.textbookParts || [q.textbook]);
-    const rows = (index.byQuestion[q.id] || []).filter(row => !retained.has(row[0]));
+    const rows = (window.TriggleEchoIndex?.byQuestion[q.id] || []).filter(row => !retained.has(row[0]));
     if (!rows.length) return null;
     const ta = lang === 'ta';
     const section = el('section');
@@ -89,5 +74,5 @@
     }
     return section;
   }
-  window.TriggleEcho = {render,backlinks};
+  window.TriggleEcho = {render, renderPaper, backlinks};
 })();

@@ -705,9 +705,9 @@ function question(q,keepOpen=false){
     questionNav(q,true)
   );
   const prompt=el('article','','card prompt');prompt.append(...q.prompt.map(paragraph));root.append(prompt);
-  const echo = window.TriggleEcho.render(q.id, 12, lang, '../exam-papers/');
-  if(echo)root.append(echo);
   if(q.options)root.append(...answerOptions(q));
+  const examMetadata = window.TriggleEcho.render(q.id, 12, lang);
+  if(examMetadata)root.append(examMetadata);
   const quick=section(T('Quick Solution','சுருக்கமான தீர்வு'),q.quick,'card quick');
   root.append(quick,answerSection(q.answer));
   const d=el('details');let remembered=false;try{remembered=sessionStorage.getItem('g12-open-'+q.id)==='true';}catch{}

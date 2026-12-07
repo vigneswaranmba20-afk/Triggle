@@ -1,5 +1,15 @@
-.echo-reference { flex-basis:100%; min-width:0; margin-block:.35rem; font:inherit; font-size:.88rem; line-height:1.55; overflow-wrap:anywhere; }
-.echo-reference summary { cursor:pointer; width:fit-content; padding-block:.3rem; font-weight:600; }
-.echo-reference p,.echo-reference ul { margin:.25rem 0; }
-.echo-reference ul { padding-inline-start:1.25rem; }
-.echo-reference a { display:inline-block; padding-block:.35rem; text-decoration:underline; }
+.exam-metadata {
+  min-inline-size: 0;
+  margin-block: .25rem .5rem;
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: clamp(.75rem, .7rem + .22vw, .875rem);
+  font-weight: 550;
+  line-height: 1.5;
+  letter-spacing: .015em;
+  overflow-wrap: anywhere;
+}
+.exam-metadata > div { text-wrap: pretty; }
+.exam-metadata > div + div { margin-block-start: .125rem; }
+.ver-glyph.textbook-reader #lessonCard > .exam-metadata { order: 3; margin-block-start: 0; }
+.ep-student .ep-lesson > .exam-metadata { margin-block-start: .35rem; }

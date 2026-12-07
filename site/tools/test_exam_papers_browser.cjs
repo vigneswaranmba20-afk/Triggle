@@ -471,16 +471,19 @@ async function checkChapterPayloads(page, url) {
           }
           await page.goto(srv.origin + '/site/?class=10&question=c10-1-1-6-q8&lang=en');
           await page.locator('body:not(.ver-starting)').waitFor();
-          await page.locator('#textbookExamReference summary').first().click();
-          const reference = page.locator('#textbookExamReference a[href*="tn-g10-2026-q01"]');
-          await reference.click();
+          const reference = page.locator('.exam-metadata');
+          await reference.waitFor();
+          assert.equal(await reference.innerText(), 'March 2026 · Public Exam · Q1 · 1 Mark');
+          assert.equal(await reference.locator('a, button, summary').count(), 0);
+          await page.goto(url + '?paper=2026-mar&question=tn-g10-2026-q01&answer=1&lang=en');
           await page.locator('.ep-prompt').waitFor();
           assert.equal(new URL(page.url()).searchParams.get('question'), 'tn-g10-2026-q01');
           await page.getByRole('link', { name: /Exact textbook match/ }).click();
           assert.equal(new URL(page.url()).searchParams.get('question'), 'c10-1-1-6-q8');
           await page.goto(srv.origin + '/site/?class=10&question=c10-1-1-5-q8&lang=en');
           await page.locator('body:not(.ver-starting)').waitFor();
-          assert.equal(await page.locator('#textbookExamReference').count(), 0, 'A partial match must never get an exact exam label');
+          await page.waitForFunction(() => window.TriggleEcho);
+          assert.equal(await page.locator('.exam-metadata').count(), 0, 'A partial match must never get an exact exam label');
           await page.goto(url);
           await page.locator('#epTabG12').click();
           await page.locator('#epG12LockedTitle').waitFor();

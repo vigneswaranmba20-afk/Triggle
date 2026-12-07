@@ -72,10 +72,10 @@
 (() => {
   let current, loading;
   function show() {
-    document.getElementById('textbookExamReference')?.remove();
+    document.querySelector('#lessonCard > .exam-metadata')?.remove();
     if (Number(current?.grade) !== 10 || !current.item) return;
-    const result = window.TriggleEcho.render(current.item.id, 10, current.lang, './exam-papers/');
-    if (result) document.querySelector('.ver-question-meta')?.append(result);
+    const result = window.TriggleEcho.render(current.item.id, 10, current.lang);
+    if (result) document.getElementById('questionText').after(result);
   }
   function script(name) {
     return new Promise((resolve, reject) => {
@@ -91,8 +91,8 @@
     if (window.TriggleEcho) return show();
     if (Number(current?.grade) !== 10 || !current.item || loading) return;
     const css = document.createElement('link');
-    css.rel = 'stylesheet'; css.href = './exam-papers/echo.css'; document.head.append(css);
-    loading = script('echo-index.js').then(() => script('textbook-references.js')).then(show)
+    css.rel = 'stylesheet'; css.href = './exam-papers/echo.css?v=2'; document.head.append(css);
+    loading = script('echo-index.js').then(() => script('textbook-references.js?v=2')).then(show)
       .catch(() => { loading = null; css.remove(); });
   });
 })();
