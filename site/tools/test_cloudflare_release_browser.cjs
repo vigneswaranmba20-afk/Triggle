@@ -143,7 +143,7 @@ async function checkMigration(browser, local) {
     assert.deepEqual(shell, {redirected:false, url:base.href});
     assert(await page.evaluate(async key => {
       const saved = await (await caches.open(key)).match('./exam-papers/g12/manifest.json');
-      return (await saved.json()).papers.length === 5;
+      return (await saved.json()).papers.length === 6;
     }, keys[0]), 'Refresh a previously visited Grade 12 pack during worker migration');
     const exam = route(base, {
       class: 12, mode: 'public', lang: 'ta', question: 'tn-dge-g12-2026-mar-maths-q32',

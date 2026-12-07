@@ -32,8 +32,9 @@ def test_clearance_safeguard():
         out_dir = tmp_path / "g12"
         cl_file.write_text(json.dumps(ledger, ensure_ascii=False), encoding="utf-8")
         papers, chapters = build_catalogue(out_dir, preview=False, check=False, clearance_path=cl_file)
-        assert sum(p["worked"] for p in papers) == 268
-        assert sum(c["worked"] for c in chapters) == 268
+        expected_total = len(ledger["records"]) - 2
+        assert sum(p["worked"] for p in papers) == expected_total
+        assert sum(c["worked"] for c in chapters) == expected_total
         pack26 = json.loads((out_dir / "2026-mar.json").read_text(encoding="utf-8"))
         assert tampered_id not in pack26["index"]["solutions"]
         assert tampered_id not in pack26["prompts"]
@@ -48,8 +49,10 @@ def test_clearance_safeguard():
 def test_tamil_and_semantic_regressions():
     m26 = json.loads((V3 / "MARCH_2026_WORKING.json").read_text(encoding="utf-8"))["records"]
     ear = json.loads((V3 / "EARLIER_PAPERS_WORKING.json").read_text(encoding="utf-8"))["records"]
-    working = {**m26, **ear}
-    assert len(working) == 270
+    supp_path = V3 / "SUPPLEMENTARY_PAPERS_WORKING.json"
+    supp = json.loads(supp_path.read_text(encoding="utf-8"))["records"] if supp_path.exists() else {}
+    working = {**m26, **ear, **supp}
+    assert len(working) == 324
 
     banned_tamil = [
         "மூலவகைக்கெழு", "அளவெண்", "தொகையம்", "சமனிலை", "சமனிலி",
@@ -128,9 +131,9 @@ def test_independent_math_and_diagrams():
     assert crit == [bp / 3]
     assert sp.simplify(V.subs(h, bp / 3) / (sp.pi * ap**2 * bp / 3)) == sp.Rational(4, 9)
 
-    # Validate all 7 published SVGs are well-formed XML with accessible titles
+    # Validate all published SVGs are well-formed XML with accessible titles
     svg_files = sorted({fname for fname, _, _ in FIGURES.values()})
-    assert len(svg_files) == 7
+    assert len(svg_files) == 8
     for fname in svg_files:
         path = PUBLIC / fname
         assert path.is_file(), f"Missing published SVG figure: {path}"
@@ -144,8 +147,8 @@ def test_independent_math_and_diagrams():
 def test_public_release_compliance():
     manifest = json.loads((PUBLIC / "manifest.json").read_text(encoding="utf-8"))
     assert manifest["draftPreview"] is False
-    assert sum(p["worked"] for p in manifest["papers"]) == 270
-    assert sum(c["worked"] for c in manifest["chapters"]) == 270
+    assert sum(p["worked"] for p in manifest["papers"]) == 324
+    assert sum(c["worked"] for c in manifest["chapters"]) == 324
     # Zero PDF files in public g12 directory
     assert not list(PUBLIC.glob("*.pdf"))
     # Verify transparent AI vs human review distinction in public packs
@@ -165,7 +168,7 @@ def test_transcribed_questions_and_difficulty():
 
     subprocess.run(["node", str(V3 / "validate_questions.cjs")], check=True, cwd=str(ROOT))
     diff_meta = json.loads((V3 / "DIFFICULTY_METADATA.json").read_text(encoding="utf-8"))
-    assert len(diff_meta) == 270
+    assert len(diff_meta) == 324
     drive_manifest = json.loads((V3 / "DRIVE_SOURCE_MANIFEST.json").read_text(encoding="utf-8"))
     rec = drive_manifest["markStructureReconciliation"]
     obtainable = (
@@ -175,7 +178,9 @@ def test_transcribed_questions_and_difficulty():
         + rec["partIV"]["obtainableMarks"]
     )
     assert obtainable == 90, f"Obtainable marks must equal 90, got {obtainable}"
-    for session in ("2026-mar", "2025-mar", "2024-mar", "2023-mar", "2022-may"):
+    manifest = json.loads((PUBLIC / "manifest.json").read_text(encoding="utf-8"))
+    for paper in manifest["papers"]:
+        session = paper["id"].removeprefix("tn-dge-g12-").removesuffix("-maths")
         pack = json.loads((PUBLIC / f"{session}.json").read_text(encoding="utf-8"))
         assert len(pack["index"]["questions"]) == 54, session
         for row in pack["index"]["questions"]:

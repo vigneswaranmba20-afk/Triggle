@@ -562,7 +562,7 @@ async function checkFilters(page, url, expected) {
           assert.equal(await page.locator('.ep-card').count(), 0, 'A locked site must keep its reviewer gate');
           await page.goto(url + '?class=12&mode=public&lang=ta');
           await page.locator('.ep-card').first().waitFor();
-          assert.equal(await page.locator('.ep-card').count(), 5, 'Explicit public links can open the published catalogue');
+          assert.equal(await page.locator('.ep-card').count(), publicG12.papers.length, 'Explicit public links can open the published catalogue');
 
           // Requests to Grade 12 are blocked before the reviewer authenticates.
           for (const asset of ['', 'manifest.json', 'pdfs/tn-g12-2026-mar-maths.pdf']) {

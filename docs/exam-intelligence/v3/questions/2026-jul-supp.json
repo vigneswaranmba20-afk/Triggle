@@ -628,7 +628,7 @@
       "ta": "{{0}} என்பது செங்குத்து அணி என நிறுவுக.",
       "notation": [
         {
-          "latex": "\\begin{bmatrix}\\cos\\theta&-\\sin\\theta\\\\\\sin\\theta&\\cos\\theta\\end{bmatrix}",
+          "latex": "\\begin{bmatrix}\\cos\\theta&-\\sin\\theta\\\\sin\\theta&\\cos\\theta\\end{bmatrix}",
           "fallback": "[[cos θ, −sin θ], [sin θ, cos θ]]"
         }
       ],
@@ -1118,7 +1118,7 @@
       "ta": "சமவாய்ப்பு மாறி X-ன் நிகழ்தகவு அடர்த்தி சார்பு {{0}} எனில் (i) பரவல் சார்பு (ii) {{1}} (iii) {{2}} (iv) {{3}} ஆகியவற்றை காண்க.",
       "notation": [
         {
-          "latex": "f(x)=\\begin{cases}k,&1\\le x\\le 5\\\\0,&\\text{otherwise}\\end{cases}",
+          "latex": "f(x)=\\begin{cases}k,&1\\le x\\le 5\\\\0,&x\\notin[1,5]\\end{cases}",
           "fallback": "f(x) = k (1 ≤ x ≤ 5), 0 otherwise"
         },
         {

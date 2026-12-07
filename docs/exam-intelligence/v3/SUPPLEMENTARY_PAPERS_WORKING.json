@@ -299,7 +299,7 @@
       "answer": {
         "en": "Option (d).",
         "ta": "விடை (ஈ).",
-        "math": "\\text{Option (d)}"
+        "math": "p\\leftrightarrow q\not\\equiv T"
       }
     },
     "tn-dge-g12-2026-jul-supp-maths-q16": {
@@ -359,7 +359,7 @@
       "answer": {
         "en": "Option (d).",
         "ta": "விடை (ஈ).",
-        "math": "\\text{Option (d)}"
+        "math": "p\\leftrightarrow q\not\\equiv T"
       }
     },
     "tn-dge-g12-2026-jul-supp-maths-q19": {
@@ -399,7 +399,7 @@
       "answer": {
         "en": "Option (c).",
         "ta": "விடை (இ).",
-        "math": "\\text{Option (c)}"
+        "math": "\\sqrt{\\cos x}(dx-dy)-\\sqrt{\\sin x}(dx+dy)=0"
       }
     },
     "tn-dge-g12-2026-jul-supp-maths-q21": {
@@ -453,13 +453,13 @@
         {
           "en": "Since every term has an even exponent and a positive coefficient, neither P(x) nor P(−x) has any sign change, and P(0) = 2019 ≠ 0.",
           "ta": "அனைத்து உறுப்புகளும் இரட்டை அடுக்கு மற்றும் மிகைக் கெழு கொண்டவை; எனவே P(x), P(−x) இரண்டிலும் குறி மாற்றம் இல்லை.",
-          "math": "\\text{Positive roots}=0,\\;\\text{Negative roots}=0,\\;0\\text{ is not a root}\\implies 2018\\text{ non-real complex roots}"
+          "math": "P(x)>0,\\;P(-x)>0\\;\\forall x\\in\\mathbb{R}\\implies n_{\\mathbb{R}}=0"
         }
       ],
       "answer": {
         "en": "All 2018 roots are imaginary (non-real complex).",
         "ta": "அனைத்து 2018 மூலங்களும் மெய்யற்ற கலப்பெண் மூலங்கள் ஆகும்.",
-        "math": "\\text{2018 non-real complex roots}"
+        "math": "n_{\\mathbb{C}\\setminus\\mathbb{R}}=2018"
       }
     },
     "tn-dge-g12-2026-jul-supp-maths-q24": {
@@ -493,7 +493,7 @@
         {
           "en": "Find the endpoints of the latus rectum at x = −a.",
           "ta": "x = −a எனும்போது y² = 4a² ⇒ y = ±2a.",
-          "math": "x=-a\\implies y^2=4a^2\\implies y=\\pm 2a\\implies \\text{Length}=2a-(-2a)=4a"
+          "math": "x=-a\\implies y^2=4a^2\\implies y=\\pm 2a\\implies L=2a-(-2a)=4a"
         }
       ],
       "answer": {
@@ -513,13 +513,13 @@
         {
           "en": "At x = 0 ∈ [−1, 1], f(x) is undefined and has an infinite discontinuity.",
           "ta": "x = 0 ∈ [−1, 1] புள்ளியில் f(x) வரையறுக்கப்படவில்லை; எனவே தொடர்ச்சியற்றது.",
-          "math": "\\lim_{x\\to 0}\\left|\\dfrac{1}{x}\\right|=\\infty\\implies f\\text{ is not continuous on }[-1,1]"
+          "math": "\\lim_{x\\to 0}\\left|\\dfrac{1}{x}\\right|=\\infty,\\quad 0\\in[-1,1]"
         }
       ],
       "answer": {
         "en": "Rolle's theorem is not applicable because f is not continuous at x = 0 ∈ [−1, 1].",
         "ta": "x = 0 ∈ [−1, 1] புள்ளியில் சார்பு தொடர்ச்சியற்றதாக இருப்பதால் ரோலின் தேற்றத்தைப் பயன்படுத்த முடியாது.",
-        "math": "\\text{Not continuous at }x=0\\in[-1,1]"
+        "math": "x=0\\in[-1,1]\notin\\operatorname{dom}(f)"
       }
     },
     "tn-dge-g12-2026-jul-supp-maths-q27": {
@@ -533,13 +533,13 @@
         {
           "en": "Compute ΔA and dA, then take |ΔA − dA|.",
           "ta": "ΔA மற்றும் dA கணக்கிட்டு |ΔA − dA| காண்க.",
-          "math": "\\begin{aligned}\\Delta A&=\\pi(12.65^2-12.5^2)=3.7725\\pi\\text{ cm}^2\\\\dA&=2\\pi(12.5)(0.15)=3.75\\pi\\text{ cm}^2\\\\|\\Delta A-dA|&=0.0225\\pi\\text{ cm}^2\\end{aligned}"
+          "math": "\\begin{aligned}\\Delta A&=\\pi(12.65^2-12.5^2)=3.7725\\pi\\,\\mathrm{cm}^2\\\\dA&=2\\pi(12.5)(0.15)=3.75\\pi\\,\\mathrm{cm}^2\\\\|\\Delta A-dA|&=0.0225\\pi\\,\\mathrm{cm}^2\\end{aligned}"
         }
       ],
       "answer": {
         "en": "0.0225π cm².",
         "ta": "0.0225π செ.மீ².",
-        "math": "0.0225\\pi\\text{ cm}^2"
+        "math": "0.0225\\pi\\,\\mathrm{cm}^2"
       }
     },
     "tn-dge-g12-2026-jul-supp-maths-q28": {
@@ -668,7 +668,7 @@
         {
           "en": "Classify all three cases.",
           "ta": "மூன்று நிலைகளையும் வகைப்படுத்துக.",
-          "math": "\\begin{cases}\\Delta<0\\;(0<k<8):&\\text{non-real complex}\\\\\\Delta=0\\;(k=0\\text{ or }k=8):&\\text{real and equal}\\\\\\Delta>0\\;(k<0\\text{ or }k>8):&\\text{real and distinct}\\end{cases}"
+          "math": "\\begin{cases}\\Delta<0\\;(0<k<8):&n_{\\mathbb{R}}=0\\\\Delta=0\\;(k=0,\\;k=8):&x_1=x_2\\in\\mathbb{R}\\\\Delta>0\\;(k<0,\\;k>8):&x_1\ne x_2\\in\\mathbb{R}\\end{cases}"
         }
       ],
       "answer": {
@@ -803,7 +803,7 @@
         {
           "en": "Compare the columns ¬(p ∧ q) and ¬p ∨ ¬q across all 4 rows.",
           "ta": "4 நிரைகளிலும் ¬(p ∧ q) மற்றும் ¬p ∨ ¬q நிரல்கள் சமமாக உள்ளன.",
-          "math": "\\begin{array}{cc|cc|c}p&q&p\\wedge q&\\neg(p\\wedge q)&\\neg p\\vee\\neg q\\\\\\hline T&T&T&F&F\\\\T&F&F&T&T\\\\F&T&F&T&T\\\\F&F&F&T&T\\end{array}"
+          "math": "\\begin{array}{cc|cc|c}p&q&p\\wedge q&\\neg(p\\wedge q)&\\neg p\\vee\\neg q\\\\hline T&T&T&F&F\\\\T&F&F&T&T\\\\F&T&F&T&T\\\\F&F&F&T&T\\end{array}"
         }
       ],
       "answer": {
@@ -843,18 +843,18 @@
         {
           "en": "Construct the Cayley table for (Z_5, +_5): every entry lies in Z_5 (closure), the table is symmetric about the main diagonal (commutative), and addition mod 5 is associative.",
           "ta": "கெய்லி அட்டவணையில் அனைத்து உறுப்புகளும் Z_5-இல் உள்ளன (அடைவு), அட்டவணை மூலைவிட்டத்திற்குச் சமச்சீர் (பரிமாற்று), மற்றும் கூட்டல் மட்டு 5 சேர்ப்புப் பண்பு உடையது.",
-          "math": "\\begin{array}{c|ccccc}+_5&0&1&2&3&4\\\\\\hline0&0&1&2&3&4\\\\1&1&2&3&4&0\\\\2&2&3&4&0&1\\\\3&3&4&0&1&2\\\\4&4&0&1&2&3\\end{array}"
+          "math": "\\begin{array}{c|ccccc}+_5&0&1&2&3&4\\\\\\hline 0&0&1&2&3&4\\\\1&1&2&3&4&0\\\\2&2&3&4&0&1\\\\3&3&4&0&1&2\\\\4&4&0&1&2&3\\end{array}"
         },
         {
           "en": "Identity is 0; inverses of 0, 1, 2, 3, 4 are 0, 4, 3, 2, 1 respectively.",
           "ta": "சமனி உறுப்பு 0; 0, 1, 2, 3, 4 ஆகியவற்றின் எதிர்மறைகள் முறையே 0, 4, 3, 2, 1 ஆகும்.",
-          "math": "e=0,\\quad (-a)\\bmod 5=5-a\\text{ for }a\\ne 0"
+          "math": "e=0,\\quad (-a)\\bmod 5=5-a,\\;a\ne 0"
         }
       ],
       "answer": {
         "en": "All five properties hold on (Z_5, +_5).",
         "ta": "ஐந்து பண்புகளும் (Z_5, +_5)-இல் நிறைவு பெறுகின்றன.",
-        "math": "\\text{All 5 group properties verified}"
+        "math": "(\\mathbb{Z}_5,+_5)"
       }
     },
     "tn-dge-g12-2026-jul-supp-maths-q41-b": {
@@ -868,18 +868,18 @@
         {
           "en": "Express L in terms of y: L(y) = 180000/y + 2y, and set L'(y) = 0.",
           "ta": "L(y) = 180000/y + 2y என எழுதி L'(y) = 0 தீர்க்கவும்.",
-          "math": "L'(y)=-\\dfrac{180000}{y^2}+2=0\\Rightarrow y^2=90000\\Rightarrow y=300\\text{ m},\\;x=600\\text{ m}"
+          "math": "L'(y)=-\\dfrac{180000}{y^2}+2=0\\Rightarrow y^2=90000\\Rightarrow y=300\\,\\mathrm{m},\\;x=600\\,\\mathrm{m}"
         },
         {
           "en": "Confirm L''(300) > 0 and compute minimum L.",
           "ta": "L''(300) > 0 என உறுதிப்படுத்தி சிறும வேலி நீளம் காண்க.",
-          "math": "L_{\\min}=600+2(300)=1200\\text{ m}"
+          "math": "L_{\\min}=600+2(300)=1200\\,\\mathrm{m}"
         }
       ],
       "answer": {
         "en": "1200 m.",
         "ta": "1200 மீட்டர்.",
-        "math": "1200\\text{ m}"
+        "math": "1200\\,\\mathrm{m}"
       }
     },
     "tn-dge-g12-2026-jul-supp-maths-q42-a": {
@@ -923,13 +923,13 @@
         {
           "en": "Integrate upper curve 2√x minus lower curve x²/4 from 0 to 4.",
           "ta": "0 முதல் 4 வரை (2√x − x²/4)-ஐத் தொகையிடவும்.",
-          "math": "A=\\int_0^4\\left(2\\sqrt{x}-\\dfrac{x^2}{4}\\right)dx=\\left[\\dfrac{4}{3}x^{3/2}-\\dfrac{x^3}{12}\\right]_0^4=\\dfrac{32}{3}-\\dfrac{16}{3}=\\dfrac{16}{3}\\text{ sq. units}"
+          "math": "A=\\int_0^4\\left(2\\sqrt{x}-\\dfrac{x^2}{4}\\right)dx=\\left[\\dfrac{4}{3}x^{3/2}-\\dfrac{x^3}{12}\\right]_0^4=\\dfrac{32}{3}-\\dfrac{16}{3}=\\dfrac{16}{3}"
         }
       ],
       "answer": {
         "en": "16/3 sq. units.",
         "ta": "16/3 சதுர அலகுகள்.",
-        "math": "\\dfrac{16}{3}\\text{ sq. units}"
+        "math": "\\dfrac{16}{3}"
       }
     },
     "tn-dge-g12-2026-jul-supp-maths-q43-a": {
@@ -948,7 +948,7 @@
         {
           "en": "Write the tangent and normal equations.",
           "ta": "தொடுகோடு மற்றும் செங்கோட்டுச் சமன்பாடுகளை எழுதுக.",
-          "math": "\\begin{aligned}\\text{Tangent: }&\\dfrac{x(3/2)}{9}+\\dfrac{y(3)}{12}=1\\Rightarrow 2x+3y-12=0\\\\\\text{Normal: }&y-3=\\dfrac{3}{2}\\left(x-\\dfrac{3}{2}\\right)\\Rightarrow 6x-4y+3=0\\end{aligned}"
+          "math": "\\begin{aligned}&\\dfrac{x(3/2)}{9}+\\dfrac{y(3)}{12}=1\\Rightarrow 2x+3y-12=0\\\\&y-3=\\dfrac{3}{2}\\left(x-\\dfrac{3}{2}\\right)\\Rightarrow 6x-4y+3=0\\end{aligned}"
         }
       ],
       "answer": {
@@ -973,13 +973,13 @@
         {
           "en": "Substitute dV/dt = 50 and r = 5.",
           "ta": "dV/dt = 50, r = 5 எனப் பிரதியிடவும்.",
-          "math": "50=2\\pi(25)\\dfrac{dr}{dt}\\implies \\dfrac{dr}{dt}=\\dfrac{1}{\\pi}\\text{ m/min}"
+          "math": "50=2\\pi(25)\\dfrac{dr}{dt}\\implies \\dfrac{dr}{dt}=\\dfrac{1}{\\pi}\\;\\mathrm{m}/\\mathrm{min}"
         }
       ],
       "answer": {
         "en": "1/π m/min.",
         "ta": "1/π மீ/நிமிடம்.",
-        "math": "\\dfrac{1}{\\pi}\\text{ m/min}"
+        "math": "\\dfrac{1}{\\pi}\\;\\mathrm{m}/\\mathrm{min}"
       }
     },
     "tn-dge-g12-2026-jul-supp-maths-q44-a": {
@@ -1093,7 +1093,7 @@
         {
           "en": "Express b̂ × â using the angle (α − β) between them and using components.",
           "ta": "இடைப்பட்ட கோணம் (α − β) மற்றும் கூறுகள் வழியாக b̂ × â-ஐக் கணக்கிடுக.",
-          "math": "\\begin{aligned}\\hat{b}\\times\\hat{a}&=\\sin(\\alpha-\\beta)\\hat{k}\\\\\\hat{b}\\times\\hat{a}&=(\\cos\\beta\\sin\\alpha-\\sin\\beta\\cos\\alpha)\\hat{k}\\end{aligned}"
+          "math": "\\begin{aligned}\\hat{b}\\times\\hat{a}&=\\sin(\\alpha-\\beta)\\hat{k}\\\\hat{b}\\times\\hat{a}&=(\\cos\\beta\\sin\\alpha-\\sin\\beta\\cos\\alpha)\\hat{k}\\end{aligned}"
         }
       ],
       "answer": {
@@ -1113,7 +1113,7 @@
         {
           "en": "Rewrite in standard linear form and compute the integrating factor.",
           "ta": "நேரிய வடிவில் எழுதித் தொகையீட்டுக் காரணி காண்க.",
-          "math": "\\dfrac{dy}{dx}-\\left(\\dfrac{1}{x}-\\tan x\\right)y=x\\cos x,\\quad \\text{I.F.}=e^{-\\ln x-\\ln|\\cos x|}=\\dfrac{1}{x\\cos x}"
+          "math": "\\dfrac{dy}{dx}-\\left(\\dfrac{1}{x}-\\tan x\\right)y=x\\cos x,\\quad \\mu(x)=e^{-\\ln x-\\ln|\\cos x|}=\\dfrac{1}{x\\cos x}"
         },
         {
           "en": "Multiply by I.F. and integrate.",
@@ -1168,7 +1168,7 @@
         {
           "en": "Classify trivial and non-trivial cases.",
           "ta": "இரு நிலைகளையும் எழுதுக.",
-          "math": "\\text{(i) Trivial: }\\lambda\\ne 8,\\quad \\text{(ii) Non-trivial: }\\lambda=8"
+          "math": "\\text{(i) }\\lambda\\ne 8,\\quad \\text{(ii) }\\lambda=8"
         }
       ],
       "answer": {
