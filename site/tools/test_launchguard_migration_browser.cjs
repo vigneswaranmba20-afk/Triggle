@@ -46,6 +46,14 @@ async function createMultiReleaseServer(legacyRoot, currentRoot) {
   const v1 = JSON.parse(newWorker.match(/^const release = (.+);$/m)[1]);
 
   const v2 = makeVersionedVariant(newHtml, newWorker, v1.version, '2222222222222222');
+  // Delay the first activation request and nearby duplicates. The tabs must
+  // continue coordinating after the original dialog-close and idle events.
+  const activation = 'event.waitUntil(self.skipWaiting());';
+  assert(v2.worker.includes(activation));
+  v2.worker = v2.worker.replace(activation, `
+    self.testActivationReadyAt ??= Date.now() + 1500;
+    if (Date.now() >= self.testActivationReadyAt) ${activation}
+  `);
   const v3 = makeVersionedVariant(newHtml, newWorker, v1.version, '3333333333333333');
   const v4 = makeVersionedVariant(newHtml, newWorker, v1.version, '4444444444444444');
   const broken = makeVersionedVariant(newHtml, newWorker, v1.version, 'bbbbbbbbbbbbbbbb');

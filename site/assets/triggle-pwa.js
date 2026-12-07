@@ -273,6 +273,8 @@
   let lastUpdateCheck = 0;
   let lastInteractionAt = 0;
   let idleTimer;
+  let activationRetry;
+  let coordinatingActivation = false;
   let registrationPromise;
   const tabId = (typeof crypto === 'object' && typeof crypto.randomUUID === 'function')
     ? crypto.randomUUID()
@@ -301,29 +303,39 @@
   }
 
   async function tryCoordinateActivation() {
-    if (isBusy()) {
-      notifyPeerState();
-      return;
-    }
-    let reg;
+    if (coordinatingActivation) return;
+    coordinatingActivation = true;
     try {
-      reg = await worker.getRegistration('./service-worker.js');
-    } catch {
-      return;
-    }
-    if (!reg?.waiting) return;
-    if (channel) {
-      peerBusy.clear();
-      try {
-        channel.postMessage({type: 'ping', tabId});
-      } catch {}
-      await new Promise(resolve => setTimeout(resolve, 120));
-      if (isBusy()) return;
-      for (const busy of peerBusy.values()) {
-        if (busy) return;
+      const reg = await worker.getRegistration('./service-worker.js');
+      const waiting = reg?.waiting;
+      if (!waiting) return;
+      // A peer may report busy while it is closing a dialog or finishing its
+      // interaction cooldown. Recheck until the waiting worker can take over.
+      if (!activationRetry) {
+        activationRetry = setTimeout(() => {
+          activationRetry = undefined;
+          tryCoordinateActivation();
+        }, 1000);
       }
+      if (isBusy()) {
+        notifyPeerState();
+        return;
+      }
+      if (channel) {
+        peerBusy.clear();
+        channel.postMessage({type: 'ping', tabId});
+        await new Promise(resolve => setTimeout(resolve, 120));
+        if (isBusy()) return;
+        for (const busy of peerBusy.values()) {
+          if (busy) return;
+        }
+      }
+      if (reg.waiting === waiting) waiting.postMessage({type: 'triggle-skip-waiting'});
+    } catch {
+      // The worker or channel can disappear during a navigation.
+    } finally {
+      coordinatingActivation = false;
     }
-    reg.waiting?.postMessage({type: 'triggle-skip-waiting'});
   }
 
   function markInteraction() {
