@@ -393,20 +393,24 @@ function grade12QuestionHeading(q) {
   return window.TriggleGrade12Question.heading(q.chapter, number, difficultyOf(q), lang);
 }
 
-function questionMetadata(q, session, showNumber = true) {
+function questionDifficulty(q) {
+  const level = q.difficulty;
+  if (isGrade12() || !level || !Object.hasOwn(t.difficulty, level)) return null;
+  const tag = el('span', t.difficulty[level], `ep-difficulty ep-difficulty-${level}`);
+  tag.setAttribute('aria-label', `${t.estimatedDifficulty} — ${tag.textContent}`);
+  return tag;
+}
+
+function questionMetadata(q, session) {
   const metadata = el('span', null, 'ep-meta ep-muted');
   metadata.append(el('span', session));
-  if (showNumber && !isGrade12()) metadata.append(el('span', t.question(q.number)));
+  if (!isGrade12()) metadata.append(el('span', t.question(q.number)));
   metadata.append(el('span', t.marks(q.marks)));
-  if (isGrade12() && showNumber && (q.requirement === 'choose_one_alternative' || (q.requirement === 'compulsory' && q.marks > 1))) {
+  if (isGrade12() && (q.requirement === 'choose_one_alternative' || (q.requirement === 'compulsory' && q.marks > 1))) {
     metadata.append(el('span', t.g12.requirement[q.requirement]));
   }
-  const level = q.difficulty;
-  if (!isGrade12() && level && Object.hasOwn(t.difficulty, level)) {
-    const tag = el('span', t.difficulty[level], `ep-difficulty ep-difficulty-${level}`);
-    tag.setAttribute('aria-label', `${t.estimatedDifficulty} — ${tag.textContent}`);
-    metadata.append(tag);
-  }
+  const difficulty = questionDifficulty(q);
+  if (difficulty) metadata.append(difficulty);
   return metadata;
 }
 
@@ -711,12 +715,19 @@ function adjacentNav(group, q, paper) {
 }
 
 function grade10Question(lesson, q, paper, prompt, solution) {
-  lesson.append(questionMetadata(q, paperLabel(paper), false));
+  const difficulty = questionDifficulty(q);
+  if (difficulty) {
+    const metadata = el('div', null, 'ep-meta ep-muted');
+    metadata.append(difficulty);
+    lesson.append(metadata);
+  }
   if (q.requirement && q.requirement !== 'optional_within_part') {
     lesson.append(el('p', t.g12.requirement[q.requirement], 'ep-choice ep-muted'));
   }
   if (prompt?.[lang]) lesson.append(renderPrompt(prompt));
   else lesson.append(el('p', t.statementUnavailable), pdfLink(paper, q.pdfPage));
+  const examMetadata = window.TriggleEcho.renderPaper(q, paper, lang);
+  if (examMetadata) lesson.append(examMetadata);
   if (prompt?.hint?.[lang]) {
     const hint = el('details', null, 'ep-details ep-hint');
     hint.append(el('summary', t.hint), el('p', prompt.hint[lang]));
@@ -748,7 +759,6 @@ function grade12Textbook(q, official) {
 
 function grade12Question(lesson, q, paper, prompt, solution) {
   saveGrade12Progress();
-  lesson.append(questionMetadata(q, paperLabel(paper), false));
   if (q.requirement && q.requirement !== 'optional_within_part') {
     lesson.append(el('p', t.g12.requirement[q.requirement], 'ep-choice ep-muted'));
   }
@@ -758,6 +768,8 @@ function grade12Question(lesson, q, paper, prompt, solution) {
   } else {
     lesson.append(el('p', !solution && q.answerStatus === 'editorial_hold' ? t.g12.onHold : t.statementUnavailable), official);
   }
+  const examMetadata = window.TriggleEcho.renderPaper(q, paper, lang);
+  if (examMetadata) lesson.append(examMetadata);
   if (prompt?.hint?.[lang]) {
     const hint = el('details', null, 'ep-details ep-hint');
     hint.append(el('summary', t.hint), el('p', prompt.hint[lang]));
@@ -771,8 +783,8 @@ function grade12Question(lesson, q, paper, prompt, solution) {
 }
 
 function appendTextbookLinks(lesson, q, paper, grade12) {
-  if (!window.TriggleEcho || !lesson.isConnected) return;
-  const reviewed = window.TriggleEchoIndex?.byQuestion[q.id] || [];
+  if (!window.TriggleEchoIndex || !lesson.isConnected) return;
+  const reviewed = window.TriggleEchoIndex.byQuestion[q.id] || [];
   if (grade12 && q.textbook && (q.textbookParts || [q.textbook]).every(id =>
     reviewed.some(([key, kind]) => key === id && kind === 'EXACT'))) {
     lesson.append(grade12Textbook(q, pdfLink(paper, q.pdfPage)));
@@ -799,7 +811,7 @@ function questionPage(q, paper) {
   const crumbs = [[examClass()], [t.allPapers, {}], [t.backPaper, paperState(paper)]];
   setPage(t.question(q.number), body, crumbs);
   if (grade12) $('epHeading').replaceChildren(grade12QuestionHeading(q));
-  if (window.TriggleEcho) appendTextbookLinks(lesson, q, paper, grade12);
+  if (window.TriggleEchoIndex) appendTextbookLinks(lesson, q, paper, grade12);
   else loadEcho().then(() => appendTextbookLinks(lesson, q, paper, grade12));
 }
 
@@ -930,7 +942,7 @@ function requestResource(key) {
 let echoLoading;
 function loadEcho() {
   if (!echoLoading) {
-    echoLoading = import('./echo-index.js').then(() => import('./textbook-references.js'))
+    echoLoading = import('./echo-index.js')
       .catch(() => { echoLoading = null; });
   }
   return echoLoading;

@@ -51,6 +51,13 @@ async function checkSupplementarySession(browser, grade) {
   const prompt = alreadyPublished ? suppPack.prompts[id] : main.prompts[originalId];
   const solution = alreadyPublished ? suppPack.index.solutions[id] : main.index.solutions[originalId];
   assert(prompt && solution, 'Fixture requires a published worked question');
+  const annotation = lang => {
+    const tamil = lang === 'ta';
+    const marks = question.marks;
+    const unit = tamil ? (marks === 1 ? 'மதிப்பெண்' : 'மதிப்பெண்கள்') : (marks === 1 ? 'Mark' : 'Marks');
+    return [paper.session[lang], tamil ? 'துணைத் தேர்வு' : 'Supplementary',
+      (tamil ? 'வி. ' : 'Q') + question.number, marks + ' ' + unit].join(' · ');
+  };
   const chapter = question.chapter;
   const chapterPath = grade12 ? `g12/ch${chapter}.json` : `chapters/${chapter}.json`;
 
@@ -59,6 +66,7 @@ async function checkSupplementarySession(browser, grade) {
   let web;
   const context = await browser.newContext({ acceptDownloads: true, serviceWorkers: 'block' });
   const page = await context.newPage();
+  const metadata = page.locator('.ep-lesson > .exam-metadata');
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
   const writeJson = (file, value) => fs.writeFile(path.join(examDir, file), JSON.stringify(value));
@@ -129,9 +137,8 @@ async function checkSupplementarySession(browser, grade) {
         }
         await card.locator('.ep-card-practise').click();
         await page.locator(`.ep-question-link[data-exam-id="${id}"]`).click();
-        const lesson = page.locator('.ep-lesson');
-        await lesson.waitFor();
-        assert((await lesson.textContent()).includes(label));
+        await metadata.waitFor();
+        assert.equal(await metadata.textContent(), annotation(lang));
         if (!grade12) await page.locator('#epReveal').click();
         await page.locator('#epSolution').waitFor();
         const expectedPage = question.pdfPage - paper.pageRange.start + 1;
@@ -149,7 +156,7 @@ async function checkSupplementarySession(browser, grade) {
 
     await page.goto(route({ lang: 'en', question: id, answer: '1' }));
     await page.locator('#epSolution').waitFor();
-    assert.match(await page.locator('.ep-lesson').innerText(), /July 2026 · Supplementary/);
+    assert.equal(await metadata.textContent(), annotation('en'));
     await page.goto(route({ lang: 'en', view: 'chapters' }));
     await page.locator('.ep-card').first().waitFor();
     assert.equal(await page.locator('.discover-chapter, #epPathways').count(), 0);
@@ -162,11 +169,11 @@ async function checkSupplementarySession(browser, grade) {
     await page.goForward();
     await page.locator('.ep-lesson').waitFor();
     await page.locator('#epLangTa').click();
-    await page.locator('.ep-lesson').getByText(/துணைத்தேர்வு/).first().waitFor();
+    assert.equal(await metadata.textContent(), annotation('ta'));
     if (grade12) {
       await page.goto(route({ lang: 'ta' }));
       await page.getByRole('link', { name: /கடைசியாகப் பார்த்த வினாவைத் தொடரவும்/ }).click();
-      await page.locator('.ep-lesson').getByText(/துணைத்தேர்வு/).first().waitFor();
+      assert.equal(await metadata.textContent(), annotation('ta'));
       assert.equal(new URL(page.url()).searchParams.get('question'), id);
     }
     assert.deepEqual(errors, []);
