@@ -42,6 +42,13 @@ def supplementary_fingerprint(q, p, b, sources, task):
                    q.get('figureEvidence'), q.get('orGroup'), q.get('requirement')])
 
 
+def printed_tasks(q):
+    parts = q['prompt'].get('parts', [])
+    roman = ('i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii')
+    labels = roman[:len(parts)] if parts else re.findall(r'\(([iv]+)\)', q['prompt']['en'])
+    return {q['id'], *(f"{q['id']}-{label}" for label in labels)}
+
+
 def bilingual_sources(b, register):
     vol = None if b['grade'] == 10 else (1 if b['chapter'] <= 6 else 2)
     sources = {r['medium']: r for r in register if (r['grade'],r['volume'])==(b['grade'],vol)}
@@ -57,8 +64,9 @@ def verified(decision, q, p, b, register, ledger):
     supplementary = p['session']['code'].endswith('-SUPP')
     source_only = supplementary and p.get('pdfOnly') and q.get('sourceStatus') == 'verified'
     method = decision['method']
+    march_review = method == 'march-bilingual-page-comparison'
     require(kind in ('EXACT','VARIANT') and why and (q['solved'] or source_only), qid)
-    require(q['grade']==b['grade']==p['grade'] and q['chapter']==b['chapter'], (qid,key,'chapter'))
+    require(q['grade']==b['grade']==p['grade'] and (march_review or q['chapter']==b['chapter']), (qid,key,'chapter'))
     require(p['id']==q['paperId'] and q['id']==qid and p['year']==q['year'], qid)
     require(q['prompt'].get('en') and (q['prompt'].get('ta') or source_only), qid)
     sources = bilingual_sources(b, register)
@@ -80,11 +88,15 @@ def verified(decision, q, p, b, register, ledger):
                 and task==mapping.get('examTaskId',qid), qid)
     elif method == 'supplementary-bilingual-page-comparison':
         require(supplementary and kind == 'EXACT', qid)
-        if task != qid:
-            roman = ('i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii')
-            parts = q['prompt'].get('parts', [])
-            labels = roman[:len(parts)] if parts else re.findall(r'\(([iv]+)\)', q['prompt']['en'])
-            require(task in [f'{qid}-{label}' for label in labels], (qid, task))
+        require(task in printed_tasks(q), (qid, task))
+    elif march_review:
+        require(p['session']['code'] == 'MAR' and kind == 'EXACT' and q['solved'], qid)
+        require(task in printed_tasks(q), (qid, task))
+        mapping = {'task': task}
+        if 'bookPart' in decision:
+            part = decision['bookPart']
+            require(part in re.findall(r'\(([iv]+)\)', b['prompt']['en']), (key, part))
+            mapping['bookPart'] = part
     else:
         require(method=='bilingual-page-comparison' and task==qid and q['solved'], qid)
     expected = (supplementary_fingerprint(q, p, b, sources, task) if method == 'supplementary-bilingual-page-comparison'
@@ -103,6 +115,8 @@ def verified(decision, q, p, b, register, ledger):
                 original=dict(url=p['officialSource']['pdfUrl'],sha256=p['officialSource']['sha256'],pages=q.get('pdfPages',[q['pdfPage']])))
     if q['solved']:
         edge['solution'] = '/site/exam-papers/?'+g12+f'paper={slug}&question={qid}&answer=1'
+    if march_review and 'bookPart' in mapping:
+        edge['bookPart'] = mapping['bookPart']
     edge['comparison'] = why
     return edge
 
@@ -136,8 +150,11 @@ def outputs():
     forward, reverse, sessions = defaultdict(list),defaultdict(list),{}
     for e in edges:
         part=e['task'].removeprefix(e['question']).lstrip('-')
-        forward[e['item']].append([e['question'],e['slug'],e['classification'],e['number'],part,e['marks']])
-        if 'solution' in e:
+        row = [e['question'],e['slug'],e['classification'],e['number'],part,e['marks']]
+        if 'bookPart' in e:
+            row.append(e['bookPart'])
+        forward[e['item']].append(row)
+        if 'solution' in e and e['method'] != 'march-bilingual-page-comparison':
             reverse[e['question']].append([e['item'],e['classification'],e['exercise'],e['label'],part])
         sessions[f"{e['grade']}/{e['slug']}"]=[e['sitting'],e['session']['en'],e['session']['ta'],e['examType']]
     index=dict(version=VERSION,frequent=FREQUENT_SITTINGS,byItem=forward,byQuestion=reverse,sessions=sessions)

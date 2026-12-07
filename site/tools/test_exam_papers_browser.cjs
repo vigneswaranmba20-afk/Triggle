@@ -487,8 +487,14 @@ async function checkChapterPayloads(page, url) {
           assert.equal(new URL(page.url()).searchParams.get('question'), 'c10-1-1-6-q8');
           await page.goto(srv.origin + '/site/?class=10&question=c10-1-1-5-q8&lang=en');
           await page.locator('body:not(.ver-starting)').waitFor();
+          await page.locator('.exam-metadata').waitFor();
+          assert.deepEqual(await page.locator('.exam-metadata > div').allTextContents(), [
+            'March 2026 · Public Exam · Q30 · 5 Marks · Textbook part (i)',
+          ]);
+          await page.goto(srv.origin + '/site/?class=10&question=c10-1-ex1-1-q2&lang=en');
+          await page.locator('body:not(.ver-starting)').waitFor();
           await page.waitForFunction(() => window.TriggleEcho);
-          assert.equal(await page.locator('.exam-metadata').count(), 0, 'A partial match must never get an exact exam label');
+          assert.equal(await page.locator('.exam-metadata').count(), 0, 'An unsplit partial match must never get an exam tag');
           await page.goto(url);
           await page.locator('#epTabG12').click();
           await page.locator('#epG12LockedTitle').waitFor();

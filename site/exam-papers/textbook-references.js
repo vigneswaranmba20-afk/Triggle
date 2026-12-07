@@ -12,14 +12,20 @@
     const ta = lang === 'ta';
     const group = el('div');
     group.className = 'exam-metadata';
-    for (const { date, type, number, marks } of occurrences) {
+    for (const { date, type, number, marks, bookParts } of occurrences) {
       const examType = type === 'regular' ? (ta ? 'பொதுத் தேர்வு' : 'Public Exam')
         : type === 'supplementary' ? (ta ? 'துணைத் தேர்வு' : 'Supplementary') : '';
       if (typeof date !== 'string' || !date.trim() || !examType ||
           typeof number !== 'string' || !number.trim() || !Number.isInteger(marks) || marks < 1) continue;
       const question = (ta ? 'வி. ' : 'Q') + number.trim();
       const markLabel = ta ? (marks === 1 ? 'மதிப்பெண்' : 'மதிப்பெண்கள்') : (marks === 1 ? 'Mark' : 'Marks');
-      group.append(el('div', [date.trim(), examType, question, `${marks} ${markLabel}`].join(' · ')));
+      const fields = [date.trim(), examType, question, `${marks} ${markLabel}`];
+      if (bookParts?.length) {
+        const partLabel = bookParts.length === 1 ? (ta ? 'பாடநூல் பகுதி' : 'Textbook part')
+          : (ta ? 'பாடநூல் பகுதிகள்' : 'Textbook parts');
+        fields.push(partLabel + ' ' + bookParts.map(part => `(${part})`).join(', '));
+      }
+      group.append(el('div', fields.join(' · ')));
     }
     return group.childElementCount ? group : null;
   }
@@ -27,7 +33,7 @@
   function render(id, grade, lang) {
     const index = window.TriggleEchoIndex;
     const occurrences = new Map();
-    for (const [, slug, kind, number, , marks] of index?.byItem?.[id] || []) {
+    for (const [, slug, kind, number, , marks, bookPart] of index?.byItem?.[id] || []) {
       // Variants are reviewed similar questions. Only exact matches establish an appearance.
       if (kind !== 'EXACT') continue;
       const session = index.sessions?.[`${grade}/${slug}`];
@@ -37,8 +43,12 @@
           !Number.isInteger(marks) || marks < 1) continue;
       const [sitting, en, ta, type] = session;
       // Alternate scans of a sitting and subparts of one question share the printed marks.
-      occurrences.set(`${sitting}/${number.trim()}`, { date: lang === 'ta' ? ta : en, type, number, marks,
-        month: Number(calendar[1]) * 12 + month });
+      const key = `${sitting}/${number.trim()}`;
+      const previous = occurrences.get(key);
+      const wholeItem = !bookPart || previous?.wholeItem;
+      const bookParts = wholeItem ? [] : [...new Set([...(previous?.bookParts || []), bookPart])];
+      occurrences.set(key, { date: lang === 'ta' ? ta : en, type, number, marks,
+        month: Number(calendar[1]) * 12 + month, wholeItem, bookParts });
     }
     return renderOccurrences([...occurrences.values()].sort((a, b) => b.month - a.month), lang);
   }
