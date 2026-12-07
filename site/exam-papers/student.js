@@ -332,20 +332,6 @@ function saveGrade12Progress() {
   try { localStorage.setItem(G12_PROGRESS, href(pathState())); } catch { /* URL remains shareable. */ }
 }
 
-function resumeGrade12() {
-  try {
-    const saved = localStorage.getItem(G12_PROGRESS);
-    if (!saved?.startsWith('?')) return null;
-    const url = new URL(saved, location.href);
-    const state = readRoute(url);
-    if (state.grade !== '12' || state.mode !== 'public' || !selectedPaper(questionSession(state.question, state.grade))) return null;
-    url.searchParams.set('lang', lang);
-    return link(t.g12.resume, url.href, 'ep-text-link');
-  } catch {
-    return null;
-  }
-}
-
 function paperCard(paper) {
   const card = el('li', null, 'ep-card');
   card.dataset.year = paper.year;
@@ -360,14 +346,11 @@ function paperCard(paper) {
   }
   if (isSupplementary(paper)) heading.append(el('small', t.supplementary, 'ep-card-month'));
   const summary = isGrade12() ? paper : resources.get('overview')?.papers?.[paperPackId(paper)];
-  const practice = internal(summary?.worked === 0 ? t.paperView : t.paperPractise, paperState(paper),
-    'ep-card-action ep-card-practise');
-  practice.setAttribute('aria-label', `${practice.textContent} · ${paperLabel(paper)}`);
   const download = pdfLink(paper, null, true);
   download.className = 'ep-card-action ep-card-pdf';
   download.prepend(icon('download'));
   const actions = el('div', null, 'ep-card-actions');
-  actions.append(practice, download);
+  actions.append(download);
   card.append(heading, actions);
   if (paper.pdfOnly || summary?.pdfOnly || (Number.isInteger(summary?.worked) && summary.worked < summary.total)) {
     card.append(el('p', summary?.worked ? t.partial : t.none, 'ep-card-status'));
@@ -381,10 +364,6 @@ function papersPage() {
   grid.append(...catalogue.papers.map(paperCard));
   const body = [grid, archiveLink()];
   if (catalogue.failed.has('overview')) body.unshift(practiceLoading());
-  if (isGrade12()) {
-    const resume = resumeGrade12();
-    if (resume) body.unshift(resume);
-  }
   setPage(isGrade12() ? t.g12.heading : t.heading, body);
 }
 
