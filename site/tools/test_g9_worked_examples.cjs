@@ -170,6 +170,10 @@ for (const chapter of inventory.chapters) {
     assert.ok(item.answer && item.answerTa, `Bilingual answer for ${id}`);
     assert.equal(item.answerMath?.fallback, item.answer, `answerMath fallback mismatch for ${id}`);
     katexCount += renderLatexStrict(item.answerMath, `${id} answerMath`);
+    if (item.answerMath.ta) {
+      assert.equal(item.answerMath.ta.fallback, item.answerTa, `Tamil answer fallback mismatch for ${id}`);
+      katexCount += renderLatexStrict(item.answerMath.ta, `${id} answerMath.ta`);
+    }
 
     if (item.dataTable) {
       const { headers, rows, ta } = item.dataTable;

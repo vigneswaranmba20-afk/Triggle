@@ -110,9 +110,16 @@
       ref: makeRef(84, 90, 91, 97),
       title: { en: 'Classifying Polynomials by Degree', ta: 'படியின் அடிப்படையில் பல்லுறுப்புக்கோவைகளை வகைப்படுத்துதல்' },
       q: {
-        en: 'Classify the following polynomials based on their degree: (i) 3√4 z + 7 (ii) z³ − z² + 3 (iii) 7 (iv) y² − √8.',
-        ta: 'படியின் அடிப்படையில் வகைப்படுத்துக: (i) 3√4 z + 7 (ii) z³ − z² + 3 (iii) 7 (iv) y² − √8.'
+        en: 'Classify the following polynomials based on their degree: (i) ³√4 z + 7 (ii) z³ − z² + 3 (iii) √7 (iv) y² − √8.',
+        ta: 'கீழ்க்காணும் பல்லுறுப்புக் கோவைகளை அவற்றின் படிகளின் அடிப்படையில் வகைப்படுத்துக: (i) ³√4 z + 7 (ii) z³ − z² + 3 (iii) √7 (iv) y² − √8.'
       },
+      questionMath: (() => {
+        const terms = { latex: '\\begin{aligned}\\text{(i)}\\quad &\\sqrt[3]{4}\\,z+7 \\\\ \\text{(ii)}\\quad &z^3-z^2+3 \\\\ \\text{(iii)}\\quad &\\sqrt{7} \\\\ \\text{(iv)}\\quad &y^2-\\sqrt8\\end{aligned}', display: true, fallback: '(i) ³√4 z + 7 (ii) z³ − z² + 3 (iii) √7 (iv) y² − √8' };
+        return {
+          en: ['Classify the following polynomials based on their degree.', terms],
+          ta: ['கீழ்க்காணும் பல்லுறுப்புக் கோவைகளை அவற்றின் படிகளின் அடிப்படையில் வகைப்படுத்துக.', terms]
+        };
+      })(),
       difficulty: { level: 'easy', basis: 'Identifying degree 0 (constant), 1 (linear), 2 (quadratic), 3 (cubic).' },
       steps: [
         step(
@@ -122,10 +129,10 @@
           '0:\\text{ Constant},\\ 1:\\text{ Linear},\\ 2:\\text{ Quadratic},\\ 3:\\text{ Cubic}'
         ),
         step(
-          'Identify each degree: (i) z¹ gives degree 1 (Linear); (ii) z³ gives degree 3 (Cubic); (iii) 7 = 7x⁰ gives degree 0 (Constant); (iv) y² gives degree 2 (Quadratic).',
-          '(i) படி 1 (ஒருபடி), (ii) படி 3 (முப்படி), (iii) படி 0 (மாறிலி), (iv) படி 2 (இருபடி).',
+          'Identify each degree: (i) z¹ gives degree 1 (Linear); (ii) z³ gives degree 3 (Cubic); (iii) √7 is a nonzero constant, so its degree is 0; (iv) y² gives degree 2 (Quadratic).',
+          '(i) படி 1 (ஒருபடி), (ii) படி 3 (முப்படி), (iii) √7 பூச்சியமற்ற மாறிலி என்பதால் படி 0, (iv) படி 2 (இருபடி).',
           '(i) Linear (1), (ii) Cubic (3), (iii) Constant (0), (iv) Quadratic (2)',
-          '\\begin{aligned} \\text{(i) } &\\text{degree } 1 \\implies \\text{Linear} & \\text{(ii) } &\\text{degree } 3 \\implies \\text{Cubic} \\\\ \\text{(iii) } &\\text{degree } 0 \\implies \\text{Constant} & \\text{(iv) } &\\text{degree } 2 \\implies \\text{Quadratic} \\end{aligned}'
+          '\\begin{aligned} \\deg(\\sqrt[3]4\\,z+7)&=1 \\\\ \\deg(z^3-z^2+3)&=3 \\\\ \\deg(\\sqrt7)&=0 \\\\ \\deg(y^2-\\sqrt8)&=2\\end{aligned}'
         ),
         step(
           'Understand Deeply — Irrational coefficients like ³√4 or √8 do not affect the degree; only the exponents on the variable matter.',
@@ -136,7 +143,8 @@
       ],
       answer: '(i) Linear; (ii) Cubic; (iii) Constant; (iv) Quadratic.',
       answerTa: '(i) ஒருபடி; (ii) முப்படி; (iii) மாறிலி; (iv) இருபடி.',
-      answerLatex: '\\text{(i) Linear, (ii) Cubic, (iii) Constant, (iv) Quadratic}'
+      answerLatex: '\\begin{aligned}\\text{(i)}\\;&\\text{Linear} \\\\ \\text{(ii)}\\;&\\text{Cubic} \\\\ \\text{(iii)}\\;&\\text{Constant} \\\\ \\text{(iv)}\\;&\\text{Quadratic}\\end{aligned}',
+      answerLatexTa: '\\begin{aligned}\\text{(i)}\\;&\\text{ஒருபடி} \\\\ \\text{(ii)}\\;&\\text{முப்படி} \\\\ \\text{(iii)}\\;&\\text{மாறிலி} \\\\ \\text{(iv)}\\;&\\text{இருபடி}\\end{aligned}'
     },
 
     // Example 3.4
@@ -1147,6 +1155,7 @@
       difficulty: ex.difficulty
     };
     if (ex.questionMath) out.questionMath = ex.questionMath;
+    if (ex.answerLatexTa) out.answerMath.ta = { latex: ex.answerLatexTa, display: true, fallback: ex.answerTa };
     if (ex.diagram) out.diagram = ex.diagram;
     return out;
   });
