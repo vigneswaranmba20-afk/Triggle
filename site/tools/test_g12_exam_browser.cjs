@@ -50,16 +50,11 @@ async function checkPublic(base, browser) {
     if (request.url().includes('/g12/')) loaded.push(new URL(request.url()).pathname);
   });
   await page.goto(base + '?class=12&lang=ta&view=chapters&chapter=3&marks=3&year=2026');
-  await page.locator('.ep-question-link').first().waitFor();
-  assert.equal(await page.locator('#epHeading .ep-chapter-label').innerText(), 'பாடம் 3');
-  assert.match(await page.title(), /^பாடம் 3/);
-  const canonical = new URL(page.url());
-  assert.deepEqual(Object.fromEntries(canonical.searchParams),
-    {class:'12', lang:'ta', view:'chapters', chapter:'3', marks:'3', year:'2026', mode:'public'});
+  await page.locator('.ep-card').first().waitFor();
+  assert.deepEqual(Object.fromEntries(new URL(page.url()).searchParams), {lang:'ta',class:'12',mode:'public'});
+  assert.equal(await page.locator('#epPathways,.discover-chapter').count(), 0);
   await page.reload();
-  await page.locator('.ep-question-link').first().waitFor();
-  assert.equal(await page.locator('#epYear').inputValue(), '2026');
-  assert.equal(await page.locator('.ep-filter-link[aria-current]').getAttribute('data-filter-marks'), '3');
+  await page.locator('.ep-card').first().waitFor();
   await page.goto(base + '?lang=en');
   await page.locator('.ep-card').first().waitFor();
   assert.equal(await page.locator('#epHeading').innerText(), '10th Public Exam Papers');
@@ -132,7 +127,7 @@ async function checkPublic(base, browser) {
 
   // Verify Grade 10-style reading flow: complete question -> default-visible worked answer -> clear final answer,
   // collapsed-by-default hint, honest AI-validated note, collapse/expand toggle, textbook link, language switch, filters and resume
-  await page.goto(route(base, { view: 'chapters', chapter: '3', marks: '3', year: '2026' }));
+  await page.goto(route(base, { paper: '2026-mar' }));
   await page.locator('.ep-question-link').first().waitFor();
   const exact = page.locator('[data-exam-id="tn-dge-g12-2026-mar-maths-q32"]');
   await exact.click();
@@ -155,13 +150,12 @@ async function checkPublic(base, browser) {
   assert.match(await page.locator('.ep-lesson').innerText(), /செயற்கை நுண்ணறிவு சரிபார்ப்பு முடிந்தது/);
   await page.locator('#epCrumbs a').last().click();
   await exact.waitFor();
-  assert.equal(new URL(page.url()).searchParams.get('year'), '2026');
-  assert.equal(new URL(page.url()).searchParams.get('marks'), '3');
+  assert.equal(new URL(page.url()).searchParams.get('paper'), '2026-mar');
   await page.goto(route(base, { lang: 'ta' }));
   await page.getByRole('link', { name: 'கடைசியாகப் பார்த்த வினாவைத் தொடரவும்' }).click();
   await page.locator('[data-question-id="tn-dge-g12-2026-mar-maths-q32"]').waitFor();
   await page.goto(route(base, { chapter: '13', view: 'chapters' }));
-  await page.getByText('This examination link is unavailable.').first().waitFor();
+  await page.locator('.ep-card').first().waitFor();
 
   // Verify conditional qualification banner on a conditional source-exception record
   await page.goto(route(base, { lang: 'en', question: 'tn-dge-g12-2024-mar-maths-q31' }));
@@ -173,8 +167,8 @@ async function checkPublic(base, browser) {
     await page.setViewportSize({ width, height: 850 });
     for (const lang of ['en', 'ta']) {
       await page.goto(route(base, { lang, view: 'chapters' }));
-      await page.locator('.discover-chapter').first().waitFor();
-      assert.equal(await page.locator('.discover-chapter').count(), 12);
+      await page.locator('.ep-card').first().waitFor();
+      assert.equal(await page.locator('.discover-chapter, #epPathways').count(), 0);
       await fits(page, `chapters ${lang} ${width}`);
       await page.goto(route(base, { lang, question: 'tn-dge-g12-2026-mar-maths-q41-a' }));
       await page.locator('#epSolution .katex').first().waitFor();
@@ -215,6 +209,7 @@ async function checkPublic(base, browser) {
       assert.equal(await page.locator('#epSolution li').count(), record.steps.length);
       assert.equal(await page.locator('#epSolution [data-math-error]').count(), 0, id);
       assert.equal(await page.locator('.ep-final p').textContent(), record.answer[lang]);
+      await page.waitForFunction(() => Boolean(window.TriggleEcho));
       const textbookRoute = page.locator('.ep-lesson .ep-textbook-route');
       const mappings = textbookMatches[id]?.mappings;
       assert.equal(await textbookRoute.count(), Number(Boolean(mappings)), `${id} textbook route`);
@@ -284,13 +279,12 @@ async function checkPublic(base, browser) {
   await page.goto(route(base));
   await page.locator('.ep-card').first().waitFor();
   let failed = false;
-  await page.route('**/g12/ch11.json', request => {
+  await page.route('**/g12/2022-may.json', request => {
     if (failed) return request.continue();
     failed = true;
     return request.abort();
   });
-  await page.getByRole('link', { name: 'Practise by Chapter' }).click();
-  await page.locator('[data-exam-id="chapter-11"]').click();
+  await page.locator('.ep-card [href*="paper=2022-may"]').click();
   await page.getByRole('button', { name: 'Try again' }).click();
   await page.locator('.ep-question-link').first().waitFor();
   assert.deepEqual(errors, []);
@@ -334,7 +328,7 @@ async function checkHeldSafeguard(base, browser) {
     await checkSupplementarySession(browser, 12);
     await checkPublic(publicServer.base + '/' + exam, browser);
     await checkHeldSafeguard(heldServer.base + '/' + exam, browser);
-    console.log(`PASS five public Grade 12 papers, ${Object.keys(textbookMatches).length} bilingual textbook links, 12 chapters, cleared public maths (${Object.keys(working).length} × 2), 7 original figures, 6 widths at 200%, clearance hold guard, filters, progress and retry`);
+    console.log(`PASS five public Grade 12 papers, ${Object.keys(textbookMatches).length} bilingual textbook links, legacy grade routing, cleared public maths (${Object.keys(working).length} × 2), 7 original figures, 6 widths at 200%, clearance hold guard, filters, progress and retry`);
   } finally {
     if (browser) await browser.close();
     if (heldServer) await heldServer.close();

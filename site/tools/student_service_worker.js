@@ -19,7 +19,8 @@ const examRoot = url('./exam-papers/');
 const examAssetPaths = new Set([
   './exam-papers/student.css', './exam-papers/student.js',
   './exam-papers/student-copy.js', './exam-papers/practice-availability.js',
-  './exam-papers/pdf-links.js',
+  './exam-papers/pdf-links.js', './exam-papers/echo-index.js',
+  './exam-papers/textbook-references.js', './exam-papers/echo.css',
   './assets/g12-question-header.css', './assets/g12-question-header.js',
   './exam-papers/spectrum-levels.js',
   './assets/vendor/katex/katex.min.css', './assets/vendor/katex/katex.min.js',
@@ -27,6 +28,7 @@ const examAssetPaths = new Set([
   './assets/math-typesetting.css', './assets/math-notation.js', './data/curriculum.js',
   './icons/icon-80.png',
 ].map(url));
+const echoAssets = new Set(['echo-index.js','textbook-references.js','echo.css'].map(name => examRoot + name));
 const grade10ExamAssetPaths = new Set([
   './assets/ver-glyph.js', './assets/vendor/noto-sans-tamil/tamil.woff2',
 ].map(url));
@@ -269,6 +271,7 @@ self.addEventListener('fetch', event => {
       const client = await self.clients.get(event.clientId);
       if (client) {
         const view = new URL(client.url);
+        if (echoAssets.has(asset) && [scope,shell].includes(view.origin + view.pathname)) return examResource(request,asset);
         if (isGrade10Exam(view) || (examAssetPaths.has(asset) && isPublicExam(view))) return examResource(request, asset);
       }
       if (!key) return fetch(request);

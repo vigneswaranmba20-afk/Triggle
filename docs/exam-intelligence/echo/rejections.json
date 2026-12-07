@@ -1,0 +1,22 @@
+[
+  {
+    "question": "tn-dge-g10-2026-jul-supp-maths-q20",
+    "item": "c10-3-example-3-16",
+    "reason": "Only division (ii) coincides. No separate addressable textbook item, so withhold the whole example."
+  },
+  {
+    "question": "tn-dge-g10-2026-jul-supp-maths-q11",
+    "item": "c10-7-example-7-10",
+    "reason": "The example gives base area. The exam equates volume with total surface area and asks for diameter."
+  },
+  {
+    "question": "tn-dge-g10-2026-jul-supp-maths-q04",
+    "item": "c10-2-ex2-5-q12",
+    "reason": "Different term indices, different equality and different answer target."
+  },
+  {
+    "question": "tn-dge-g10-2026-jul-supp-maths-q05",
+    "item": "c10-6-ex6-5-q9",
+    "reason": "The trigonometric expression, hypotheses and target differ."
+  }
+]

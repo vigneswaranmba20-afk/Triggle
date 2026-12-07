@@ -1,0 +1,5 @@
+.echo-reference { flex-basis:100%; min-width:0; margin-block:.35rem; font:inherit; font-size:.88rem; line-height:1.55; overflow-wrap:anywhere; }
+.echo-reference summary { cursor:pointer; width:fit-content; padding-block:.3rem; font-weight:600; }
+.echo-reference p,.echo-reference ul { margin:.25rem 0; }
+.echo-reference ul { padding-inline-start:1.25rem; }
+.echo-reference a { display:inline-block; padding-block:.35rem; text-decoration:underline; }
