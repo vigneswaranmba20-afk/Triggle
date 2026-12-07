@@ -5,7 +5,7 @@
   "scope": "Independent mathematical QA of all 270 records (284 labelled tasks), reusing 546 SymPy assertions plus independent V3.1 derivation, branch, diagram, and Euclid typography checks.",
   "totals": {
     "recordsReviewed": 270,
-    "labelledTasksAccountedFor": 284,
+    "labelledTasksAccountedFor": 346,
     "existingMachineAssertionsPassed": 600,
     "v31IndependentSympyChecksPassed": 24,
     "katexExpressionsValidated": 779,

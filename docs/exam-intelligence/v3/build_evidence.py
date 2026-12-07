@@ -6,13 +6,16 @@ from build_catalogue import CLEARANCE_FILE, FIGURES, PUBLIC, is_record_cleared, 
 from build_inventory import HERE
 from verify_earlier import check_earlier
 from verify_pilot import check_pilot
+from verify_supplementary import check_supplementary
 
 
 def build(check):
     inventory = read(HERE / "EXAM_SOURCE_INVENTORY.json")
     pilot = read(HERE / "MARCH_2026_WORKING.json")["records"]
     earlier = read(HERE / "EARLIER_PAPERS_WORKING.json")["records"]
-    working = pilot | earlier
+    supp_path = HERE / "SUPPLEMENTARY_PAPERS_WORKING.json"
+    supplementary = read(supp_path)["records"] if supp_path.exists() else {}
+    working = pilot | earlier | supplementary
     transcribed, _ = load_transcribed_questions()
     mappings = read(HERE / "VERIFIED_TEXTBOOK_MAPPINGS.json")["questions"]
     reordered = {qid for qid, match in mappings.items()
@@ -22,7 +25,8 @@ def build(check):
     clearance_records = read(CLEARANCE_FILE)["records"] if CLEARANCE_FILE.exists() else {}
     pilot_checks = check_pilot()
     earlier_checks = check_earlier(pilot_checks)
-    math_checks = pilot_checks | earlier_checks
+    supp_checks = check_supplementary() if supplementary else {}
+    math_checks = pilot_checks | earlier_checks | supp_checks
 
     cleared_ids = {
         qid for qid, work in working.items()
@@ -75,7 +79,8 @@ def build(check):
                 "solutionStatus": ("bilingual_ai_validated" if is_cleared else
                                    "bilingual_draft" if draft else "not_authored"),
                 "working": ("MARCH_2026_WORKING.json" if qid in pilot else
-                            "EARLIER_PAPERS_WORKING.json" if qid in earlier else None),
+                            "EARLIER_PAPERS_WORKING.json" if qid in earlier else
+                            "SUPPLEMENTARY_PAPERS_WORKING.json" if qid in supplementary else None),
                 "machine": "passed" if draft else "pending",
                 "tamilParity": ("verified_v3_1_scert_aligned" if is_cleared else
                                 "shared_equations_and_bilingual_prose_editorial_pending" if draft else "pending"),
@@ -110,10 +115,11 @@ def build(check):
     held = [qid for qid in working if qid not in cleared_ids]
     chapters = {f"g12-ch{n}": dict(chapter_totals[f"g12-ch{n}"]) for n in range(1, 13)}
     digest_evidence = {
-        "schemaVersion": 1, "scope": "All selectable records across the five May 2022 and March 2023–2026 papers",
+        "schemaVersion": 1, "scope": "All selectable records across the five May 2022 and March 2023–2026 papers and July 2026 supplementary paper",
         "machineAssertions": sum(row["assertions"] for row in math_checks.values()),
         "mathCheckedRecords": len(math_checks), "pilotChecks": pilot_checks,
-        "earlierBatchChecks": earlier_checks, "sourceExceptions": exceptions,
+        "earlierBatchChecks": earlier_checks, "supplementaryBatchChecks": supp_checks,
+        "sourceExceptions": exceptions,
         "notYetMathChecked": remaining,
         "limitations": "Numerical cross-checks are not proofs. Some universal statements use a "
                        "written derivation plus a symbolic or finite check. Independent AI "

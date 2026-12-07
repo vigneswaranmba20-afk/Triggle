@@ -4,9 +4,9 @@
   "countingRule": "A/B alternatives are separate selectable records. MCQ distractors share one task. Printed subparts are counted individually. Unlabelled compound instructions share a task ID.",
   "sourcePolicy": "Publisher URLs and locators only. No redistribution permission established.",
   "totals": {
-    "printedNumbers": 235,
-    "selectableRecords": 270,
-    "atomicTasks": 284
+    "printedNumbers": 282,
+    "selectableRecords": 324,
+    "atomicTasks": 346
   },
   "papers": [
     {
