@@ -367,19 +367,32 @@
 
     // Chapter 7 Mensuration
     if (id === 'c9-7-example-7-2') {
-      const title = ta ? 'சம சுற்றளவு கொண்ட மூன்று முக்கோண மனைகள்' : 'Three triangular plots of perimeter 120 m';
-      const tri = (pts, labels) => `<polygon points="${pts}" fill="${shade}" stroke="${edge}"/>` + labels.map(([x, y, t]) => txt(x, y, t)).join('');
-      let body = tri('24,126 104,126 104,46', [[64, 140, '30'], [118, 86, '40'], [54, 78, '50']]) +
-        tri('140,126 226,126 176,48', [[183, 140, '35'], [148, 82, '40'], [212, 82, '45']]) +
-        tri('254,126 336,126 295,55', [[295, 140, '40'], [264, 86, '40'], [326, 86, '40']]);
-      return { html: svgWrap(164, title, body), caption: title };
+      const title = ta ? '120 மீ சுற்றளவு கொண்ட மூன்று முக்கோண மனைகள். பக்கங்களின் நீளம் மீட்டரில்.'
+        : 'Three triangular plots of perimeter 120 m. Side lengths in metres.';
+      const scale = 2;
+      const baseY = 116;
+      const plot = (center, base, left, right) => {
+        // Recover the apex by intersecting circles of radii left and right.
+        const run = (base ** 2 + left ** 2 - right ** 2) / (2 * base);
+        const height = Math.sqrt(left ** 2 - run ** 2);
+        const a = [center - scale * base / 2, baseY];
+        const b = [center + scale * base / 2, baseY];
+        const c = [a[0] + scale * run, baseY - scale * height];
+        return polygon([a, b, c]) + at(midpoint(a, b), 0, 17, base)
+          + at(midpoint(a, c), -12, 1, left) + at(midpoint(b, c), 12, -5, right);
+      };
+      const body = plot(62, 40, 30, 50) + plot(180, 40, 35, 45) + plot(298, 40, 40, 40);
+      return { html: svgWrap(152, title, body), caption: title };
     }
     if (id === 'c9-7-example-7-3') {
-      const title = ta ? 'சாய்சதுர வயல் (பக்கம் 100 மீ, மூலைவிட்டம் 120 மீ)' : 'Rhombus field (side 100 m, diagonal 120 m)';
-      let body = `<polygon points="180,32 292,102 180,172 68,102" fill="${shade}" stroke="${edge}"/>` +
-        line(68, 102, 292, 102, `stroke="${accent}"`) +
-        txt(180, 90, ta ? '120 மீ' : '120 m') + txt(110, 56, ta ? '100 மீ' : '100 m') + txt(250, 56, ta ? '100 மீ' : '100 m');
-      return { html: svgWrap(192, title, body), caption: title };
+      const title = ta ? 'சாய்சதுர வயல் ABCD' : 'Rhombus field ABCD';
+      const unit = ta ? ' மீ' : ' m';
+      // The bisected diagonals make a 60–80–100 right triangle at each corner.
+      const a = [114, 109], b = [180, 197], c = [246, 109], d = [180, 21];
+      const body = polygon([a, b, c, d]) + segment(a, c, `stroke="${accent}"`)
+        + at(a, -15, 0, 'A') + at(b, 0, 14, 'B') + at(c, 15, 0, 'C') + at(d, 0, -13, 'D')
+        + at(midpoint(a, c), 0, -13, '120' + unit) + at(midpoint(a, b), -26, 5, '100' + unit);
+      return { html: svgWrap(227, title, body), caption: title };
     }
     if (/^c9-7-example-7-(?:4|6|8|12|13)$/.test(id)) {
       const carton = id === 'c9-7-example-7-12';

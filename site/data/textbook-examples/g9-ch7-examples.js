@@ -93,8 +93,8 @@
       difficulty: { level: 'medium', basis: 'Applying Heron’s formula to three triangles with s = 60 m and comparing areas.' },
       steps: [
         step(
-          'Quick Solution Plan: All three plots have perimeter 120 m, so s = 60 m for each. Compute all three areas using Heron’s formula and compare.',
-          'விரைவுத் தீர்வு: மூன்று மனைகளுக்கும் சுற்றளவு 120 மீ என்பதால் அரைச் சுற்றளவு s = 60 மீ. ஹெரான் சூத்திரம் மூலம் மூன்று பரப்பளவுகளையும் கண்டு ஒப்பிடுக.',
+          'Quick Solution Plan: All three plots have perimeter 120 m, so s = 60 m for each. Call the areas of the right-angled, acute-angled, and equilateral plots A₁, A₂, and A₃, respectively. Apply Heron’s formula.',
+          'விரைவுத் தீர்வு: மூன்று மனைகளுக்கும் சுற்றளவு 120 மீ என்பதால் அரைச் சுற்றளவு s = 60 மீ. செங்கோண, குறுங்கோண, சமபக்க மனைகளின் பரப்பளவுகளை முறையே A₁, A₂, A₃ எனக் கொள்க. ஹெரான் சூத்திரத்தைப் பயன்படுத்துக.',
           's = 120/2 = 60 m for all three plots',
           's = \\dfrac{120}{2} = 60\\text{ m}'
         ),
@@ -102,13 +102,13 @@
           'Right-angled plot (30, 40, 50): Area = √(60 × 30 × 20 × 10) = 600 m². Acute-angled plot (35, 40, 45): Area = √(60 × 25 × 20 × 15) = 300√5 ≈ 670.82 m².',
           'செங்கோண மனை: 600 ச.மீ. குறுங்கோண மனை: 300√5 ≈ 670.82 ச.மீ.',
           'Right = 600 m², Acute = 300√5 ≈ 670.82 m²',
-          '\\begin{aligned} A_{\\text{right}} &= \\sqrt{60 \\times 30 \\times 20 \\times 10} = 600\\text{ m}^2 \\\\ A_{\\text{acute}} &= \\sqrt{60 \\times 25 \\times 20 \\times 15} = 300\\sqrt{5} \\approx 670.82\\text{ m}^2 \\end{aligned}'
+          '\\begin{aligned} A_1 &= \\sqrt{60\\times30\\times20\\times10} \\\\ &= 600\\,\\mathrm{m}^2 \\\\[.3em] A_2 &= \\sqrt{60\\times25\\times20\\times15} \\\\ &= 300\\sqrt5\\,\\mathrm{m}^2 \\\\ &\\approx 670.82\\,\\mathrm{m}^2\\end{aligned}'
         ),
         step(
           'Equilateral plot (40, 40, 40): Area = √(60 × 20 × 20 × 20) = 400√3 ≈ 692.82 m².',
           'சமபக்க மனை: 400√3 ≈ 692.82 ச.மீ.',
           'Equilateral = 400√3 ≈ 692.82 m²',
-          'A_{\\text{equilateral}} = \\sqrt{60 \\times 20 \\times 20 \\times 20} = 400\\sqrt{3} \\approx 692.82\\text{ m}^2'
+          '\\begin{aligned} A_3 &= \\sqrt{60\\times20\\times20\\times20} \\\\ &= 400\\sqrt3\\,\\mathrm{m}^2 \\\\ &\\approx 692.82\\,\\mathrm{m}^2\\end{aligned}'
         ),
         step(
           'Understand Deeply — Among all triangles of a given fixed perimeter, the equilateral triangle always encloses the maximum area!',
@@ -119,7 +119,7 @@
       ],
       answer: 'The equilateral triangular plot (40 m, 40 m, 40 m) with area 400√3 ≈ 692.82 m² is the most spacious.',
       answerTa: 'சமபக்க முக்கோண மனை (40 மீ, 40 மீ, 40 மீ) பரப்பளவு 400√3 ≈ 692.82 ச.மீ கொண்டு அதிக இடவசதி உடையதாகும்.',
-      answerLatex: '\\text{Equilateral plot: } 400\\sqrt{3} \\approx 692.82\\text{ m}^2 \\text{ (most spacious)}'
+      answerLatex: '\\begin{aligned} A_3 &= 400\\sqrt3\\,\\mathrm{m}^2 \\\\ &\\approx 692.82\\,\\mathrm{m}^2 \\\\ A_3 &> A_2 > A_1\\end{aligned}'
     },
 
     // Example 7.3
@@ -138,13 +138,13 @@
           'Quick Solution Plan: Divide perimeter 400 m by 4 to get side 100 m. Diagonal AC = 120 m splits the rhombus into two congruent triangles of sides 100, 100, 120 m.',
           'விரைவுத் தீர்வு: சுற்றளவு 400 மீ என்பதால் ஒரு பக்கம் = 100 மீ. மூலைவிட்டம் 120 மீ சாய்சதுரத்தை 100, 100, 120 மீ பக்கங்கள் கொண்ட இரு சர்வசம முக்கோணங்களாகப் பிரிக்கிறது.',
           'Side = 400/4 = 100 m; s = (100 + 100 + 120)/2 = 160 m',
-          '\\text{Side} = \\dfrac{400}{4} = 100\\text{ m}, \\qquad s = \\dfrac{100 + 100 + 120}{2} = 160\\text{ m}'
+          '\\begin{aligned} AB &= \\dfrac{400}{4}\\,\\mathrm{m}=100\\,\\mathrm{m} \\\\ s &= \\dfrac{100+100+120}{2}\\,\\mathrm{m} \\\\ &= 160\\,\\mathrm{m}\\end{aligned}'
         ),
         step(
-          'Find Area(△ABC) = √(160 × 60 × 60 × 40) = 60 × 80 = 4,800 m².',
-          '△ABC-இன் பரப்பளவு = √(160 × 60 × 60 × 40) = 4,800 ச.மீ.',
+          'Use Heron’s formula for the area [ABC] of triangle ABC.',
+          'முக்கோணம் ABC-இன் பரப்பளவு [ABC] ஐக் காண ஹெரான் சூத்திரத்தைப் பயன்படுத்துக.',
           'Area(△ABC) = 4800 m²',
-          '\\text{Area}(\\triangle ABC) = \\sqrt{160 \\times 60 \\times 60 \\times 40} = 60 \\times 80 = 4800\\text{ m}^2'
+          '\\begin{aligned} [ABC] &= \\sqrt{160\\times60\\times60\\times40}\\,\\mathrm{m}^2 \\\\ &= 60\\times80\\,\\mathrm{m}^2 \\\\ &= 4800\\,\\mathrm{m}^2\\end{aligned}'
         ),
         step(
           'Double the triangle area to get the total area of the rhombus field: 2 × 4,800 = 9,600 m².',

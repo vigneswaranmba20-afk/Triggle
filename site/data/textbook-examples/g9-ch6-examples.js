@@ -162,16 +162,16 @@
       difficulty: { level: 'medium', basis: 'Finding sin θ = 12/13 and cos θ = 5/13 and simplifying the rational expression.' },
       steps: [
         step(
-          'Quick Solution Plan: From sec θ = 13/5, take Hypotenuse = 13 and Adjacent = 5, find Opposite = √(13² − 5²) = 12, then substitute sin θ = 12/13 and cos θ = 5/13 into the LHS.',
-          'விரைவுத் தீர்வு: sec θ = 13/5 என்பதால் கர்ணம் = 13, அடுத்துள்ள பக்கம் = 5; எதிர்ப் பக்கம் = 12 எனக் கண்டு sin θ = 12/13, cos θ = 5/13 ஆகியவற்றை இடப்பக்கத்தில் பிரதியிடுக.',
+          'Quick Solution Plan: The textbook uses θ as an acute angle in a right triangle. Choose a hypotenuse of 13 and an adjacent side of 5. Use Pythagoras to find the opposite side and substitute the resulting ratios.',
+          'விரைவுத் தீர்வு: பாடநூலில் θ ஒரு செங்கோண முக்கோணத்தின் குறுங்கோணம். கர்ணத்தின் நீளம் 13 எனவும் அடுத்துள்ள பக்கத்தின் நீளம் 5 எனவும் கொள்க. பித்தகோரஸ் தேற்றத்தால் எதிர்ப்பக்கத்தைக் கண்டு, விகிதங்களை இடப்பக்கத்தில் பிரதியிடுக.',
           'sin θ = 12/13, cos θ = 5/13',
-          '\\text{Opp} = \\sqrt{13^2 - 5^2} = 12 \\implies \\sin\\theta = \\dfrac{12}{13}, \\quad \\cos\\theta = \\dfrac{5}{13}'
+          '\\begin{aligned} AC &= \\sqrt{13^2-5^2}=12 \\\\ \\sin\\theta &= \\dfrac{12}{13},\\quad \\cos\\theta = \\dfrac{5}{13} \\end{aligned}'
         ),
         step(
-          'Substitute into LHS and simplify: (24 − 15)/13 ÷ (48 − 45)/13 = 9/3 = 3.',
-          'இடப்பக்கத்தில் பிரதியிட்டுச் சுருக்க: (24 − 15)/13 ÷ (48 − 45)/13 = 9/3 = 3.',
+          'Multiply both the numerator and denominator by 13. The denominator becomes 3, so the division is defined.',
+          'தொகுதியையும் பகுதியையும் 13 ஆல் பெருக்குக. பகுதி 3 ஆகும். எனவே வகுத்தல் வரையறுக்கப்பட்டுள்ளது.',
           'LHS = (9/13) / (3/13) = 9/3 = 3 = RHS',
-          '\\text{LHS} = \\dfrac{2\\left(\\dfrac{12}{13}\\right) - 3\\left(\\dfrac{5}{13}\\right)}{4\\left(\\dfrac{12}{13}\\right) - 9\\left(\\dfrac{5}{13}\\right)} = \\dfrac{\\dfrac{24 - 15}{13}}{\\dfrac{48 - 45}{13}} = \\dfrac{9}{3} = 3 = \\text{RHS}'
+          '\\begin{aligned} \\dfrac{2\\sin\\theta-3\\cos\\theta}{4\\sin\\theta-9\\cos\\theta} &= \\dfrac{2(12)-3(5)}{4(12)-9(5)} \\\\ &= \\dfrac{24-15}{48-45} \\\\ &= \\dfrac{9}{3}=3 \\end{aligned}'
         ),
         step(
           'Understand Deeply — Notice the common denominator 13 cancels immediately between numerator and denominator.',
