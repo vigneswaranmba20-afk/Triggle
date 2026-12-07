@@ -504,11 +504,14 @@ function buildStudentRelease(out, {androidRelease} = {}) {
     ...(!androidRelease && {grade12Preview,grade12Mode,grade12ChapterCount})};
   const boot = bootSource(index);
   new vm.Script(boot,{filename:'student bootstrap'});
+  const examRevision = name => digest(read('exam-papers/' + name));
   let stylesInserted = false;
   let scriptsInserted = false;
   const staged = staticHome(html, curriculum, js.get('assets/discovery.js'), js.get('assets/ver-glyph.js'),
     {grade12Preview,grade12Mode,grade12ChapterCount,androidRelease})
-    .replace(/<script data-echo-web>[\s\S]*?<\/script>/, tag => androidRelease ? '' : tag)
+    .replace(/<script data-echo-web>[\s\S]*?<\/script>/, tag => androidRelease ? '' : tag.replace(
+      /(echo-index\.js|textbook-references\.js)(?:\?v=\w+)?/g,
+      (_url, name) => name + '?v=' + examRevision(name)))
     .replace(cssTag,()=>{if(stylesInserted)return '';stylesInserted=true;return '<link rel="stylesheet" href="'+style+'">';})
     .replace(classicTag,(_tag,file)=>{
       if(file===pwaFile)return '<script defer src="'+pwa+'"></script>';
@@ -535,7 +538,9 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   const worker = fs.readFileSync(workerFile,'utf8');
   const webVersion = require('../../package.json').version;
   const versioned = androidRelease ? staged : staged.replace('<html lang="en">', '<html lang="en" data-web-version="'+webVersion+'">');
-  const stamp = digest(versioned+assets.join('')+worker+[...stylesAndIcons,...media].map(file=>digest(
+  const examAssets = androidRelease ? '' : ['index.html', 'student.js', 'student.css', 'student-copy.js']
+    .map(examRevision).join('');
+  const stamp = digest(versioned+assets.join('')+worker+examAssets+[...stylesAndIcons,...media].map(file=>digest(
     fs.readFileSync(path.join(source,file.split('?')[0])))).join(''));
   fs.writeFileSync(path.join(out,'index.html'),versioned.replace('<html lang="en"','<html lang="en" data-student-release="'+stamp+'"'));
   const workerConfig = {version:stamp, shell, immutable:[...assets,...stylesAndIcons], media, chapters:chapterAssets, fonts, ids};

@@ -82,14 +82,56 @@ def exams():
                            for n in q.get('pdfPages', [q['pdfPage']])), key
                 questions[key] = dict(q, grade=grade, paperId=p['id'], prompt=pack['prompts'].get(key,{}),
                                       solved=key in available if grade==10 else key in pack['index']['solutions'])
+            if p.get('pdfOnly') and supp:
+                assert not pack['index']['questions'] and not pack['index']['solutions'], p['id']
+                for q in supplementary_questions(p):
+                    assert q['id'] not in questions, q['id']
+                    questions[q['id']] = q
     return papers, questions
+
+
+def supplementary_questions(paper):
+    """Read internal source records for a PDF-only paper with no worked answers."""
+    grade = paper['grade']
+    paper_id = paper['id']
+    source = DOC / 'echo/supplementary' / (paper_id + '.jsonl')
+    if not source.is_file():
+        return []
+    sections = ((14, 1), (28, 2), (42, 5), (44, 8)) if grade == 10 else ((20, 1), (30, 2), (40, 3), (47, 5))
+    compulsory = (28, 42) if grade == 10 else (30, 40)
+    expected = [str(n) for n in range(1, sections[2][0] + 1)] + [
+        str(n) + branch for n in range(sections[2][0] + 1, sections[3][0] + 1) for branch in 'AB']
+    rows = [json.loads(line) for line in source.read_text().splitlines()]
+    assert [q['number'] for q in rows] == expected, paper_id
+    for q in rows:
+        printed = q['number']
+        number = int(printed.rstrip('AB'))
+        branch = printed[-1].lower() if printed[-1] in 'AB' else ''
+        section, marks = next((i + 1, marks) for i, (last, marks) in enumerate(sections) if number <= last)
+        assert q['id'] == f'{paper_id}-q{number:02d}' + ('-' + branch if branch else ''), q['id']
+        assert q['marks'] == marks and q['section'] == ('I', 'II', 'III', 'IV')[section - 1], q['id']
+        assert q.get('orGroup') == (str(number) if branch else None), q['id']
+        assert q['requirement'] == ('choose_one_alternative' if branch else
+                                    'compulsory' if marks == 1 or number in compulsory else 'optional'), q['id']
+        pages = q['pdfPages']
+        assert pages and pages == sorted(set(pages)) and all(
+            paper['pageRange']['start'] <= page <= paper['pageRange']['end'] for page in pages), q['id']
+        assert 1 <= q['chapter'] <= (8 if grade == 10 else 12) and q['prompt']['en'].strip(), q['id']
+        if marks == 1:
+            assert len(q['prompt'].get('options', [])) == 4, q['id']
+        assert q['sourceStatus'] in ('verified', 'unresolved'), q['id']
+        assert (q['sourceStatus'] == 'unresolved') == bool(q.get('sourceIssue')), q['id']
+        assert bool(q.get('requiredFigure')) == bool(q.get('figureEvidence')), q['id']
+        assert not {'solved', 'solution', 'answerStatus'} & q.keys(), q['id']
+        q.update(grade=grade, year=paper['year'], paperId=paper_id, pdfPage=pages[0], solved=False)
+    return rows
 
 
 def prompt_text(prompt, lang='en'):
     text = prompt.get(lang, '')
     for i, formula in enumerate(prompt.get('notation', [])):
         text = text.replace('{{'+str(i)+'}}',formula['fallback'])
-    return text
+    return ' '.join([text, *prompt.get('parts', [])]) if lang == 'en' else text
 
 
 def features(text):

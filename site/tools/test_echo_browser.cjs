@@ -25,7 +25,23 @@ const cases = [
   { grade: 10, id: 'c10-2-ex2-9-q1-vii', rows: [] },
   { grade: 10, id: 'c10-1-ex1-1-q2', rows: [] },
   { grade: 12, id: 'g12-ch2-example-2.7', rows: [
+    ['July 2024 · Supplementary · Q21 · 2 Marks', 'ஜூலை 2024 · துணைத் தேர்வு · வி. 21 · 2 மதிப்பெண்கள்'],
     ['March 2023 · Public Exam · Q39 · 3 Marks', 'மார்ச் 2023 · பொதுத் தேர்வு · வி. 39 · 3 மதிப்பெண்கள்'],
+  ] },
+  { grade: 10, id: 'c10-8-example-8-19', capture: true, rows: [
+    ['July 2025 · Supplementary · Q41 · 5 Marks', 'ஜூலை 2025 · துணைத் தேர்வு · வி. 41 · 5 மதிப்பெண்கள்'],
+    ['July 2024 · Supplementary · Q41 · 5 Marks', 'ஜூலை 2024 · துணைத் தேர்வு · வி. 41 · 5 மதிப்பெண்கள்'],
+  ] },
+  { grade: 12, id: 'g12-ch9-example-9.29', capture: true, rows: [
+    ['July 2026 · Supplementary · Q28 · 2 Marks', 'ஜூலை 2026 · துணைத் தேர்வு · வி. 28 · 2 மதிப்பெண்கள்'],
+    ['June 2025 · Supplementary · Q38 · 3 Marks', 'ஜூன் 2025 · துணைத் தேர்வு · வி. 38 · 3 மதிப்பெண்கள்'],
+    ['July 2024 · Supplementary · Q46A · 5 Marks', 'ஜூலை 2024 · துணைத் தேர்வு · வி. 46A · 5 மதிப்பெண்கள்'],
+  ] },
+  { grade: 10, id: 'c10-3-ex3-15-q4-ii', rows: [
+    ['July 2024 · Supplementary · Q44A · 8 Marks', 'ஜூலை 2024 · துணைத் தேர்வு · வி. 44A · 8 மதிப்பெண்கள்'],
+  ] },
+  { grade: 12, id: 'g12-ch1-ex1.3-q1-ii', rows: [
+    ['June 2025 · Supplementary · Q31 · 3 Marks', 'ஜூன் 2025 · துணைத் தேர்வு · வி. 31 · 3 மதிப்பெண்கள்'],
   ] },
   { grade: 12, id: 'g12-ch3-ex3.7-q4', rows: [
     ['March 2024 · Public Exam · Q16 · 1 Mark', 'மார்ச் 2024 · பொதுத் தேர்வு · வி. 16 · 1 மதிப்பெண்'],
@@ -130,7 +146,6 @@ async function checkDuplicateAndIncompleteRows(page) {
       'July 2026 · Supplementary · Q27 · 2 Marks',
       'March 2026 · Public Exam · Q27 · 2 Marks',
       'March 2026 · Public Exam · Q28 · 2 Marks',
-      'March 2026 · Public Exam · Q27 · 2 Marks',
     ],
     missing: true, wrapped: true, fits: true,
   });
@@ -144,7 +159,7 @@ async function checkViewport(browser, base, width, lang) {
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     for (const test of cases) {
-      const { grade, id, paper } = test;
+      const { grade, id, paper, capture } = test;
       const prompt = paper ? '.ep-question-text' : grade === 12 ? '.prompt' : '#questionText';
       const solution = paper ? '#epSolution' : grade === 12 ? '.quick' : '#stepsRegion';
       await page.goto(base + route(test, lang));
@@ -157,6 +172,12 @@ async function checkViewport(browser, base, width, lang) {
         await page.waitForFunction(() => window.TriggleEcho && !document.body.classList.contains('ver-starting'));
       }
       await checkAnnotation(page, prompt, solution, test.rows.map(row => row[lang === 'ta' ? 1 : 0]), id + ' / ' + width + ' / ' + lang);
+      assert.equal(await page.locator('.katex-error').count(), 0, id);
+      if (capture && width === 390 && process.env.ECHO_SCREENSHOTS) {
+        await fs.mkdir(process.env.ECHO_SCREENSHOTS, { recursive: true });
+        await page.locator('.exam-metadata').scrollIntoViewIfNeeded();
+        await page.screenshot({ path: path.join(process.env.ECHO_SCREENSHOTS, `g${grade}-${lang}.png`) });
+      }
       if (id === 'g12-ch2-example-2.7') {
         assert(await page.locator('.quick .katex').count(), 'Grade 12 worked mathematics remains typeset');
         assert(await page.locator('#deep').count(), 'Grade 12 detailed solution is available');

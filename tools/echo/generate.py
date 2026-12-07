@@ -37,6 +37,11 @@ def fingerprint(q, p, b, sources, mapping=None):
                    {l: s['sha256'] for l, s in sources.items()}, mapping])
 
 
+def supplementary_fingerprint(q, p, b, sources, task):
+    return digest([fingerprint(q, p, b, sources), task, q.get('sourceStatus'),
+                   q.get('figureEvidence'), q.get('orGroup'), q.get('requirement')])
+
+
 def bilingual_sources(b, register):
     vol = None if b['grade'] == 10 else (1 if b['chapter'] <= 6 else 2)
     sources = {r['medium']: r for r in register if (r['grade'],r['volume'])==(b['grade'],vol)}
@@ -49,13 +54,16 @@ def bilingual_sources(b, register):
 def verified(decision, q, p, b, register, ledger):
     qid, key, task, why = (decision[n] for n in ('question','item','task','comparison'))
     kind = decision['class']
-    require(kind in ('EXACT','VARIANT') and why and q['solved'], qid)
+    supplementary = p['session']['code'].endswith('-SUPP')
+    source_only = supplementary and p.get('pdfOnly') and q.get('sourceStatus') == 'verified'
+    method = decision['method']
+    require(kind in ('EXACT','VARIANT') and why and (q['solved'] or source_only), qid)
     require(q['grade']==b['grade']==p['grade'] and q['chapter']==b['chapter'], (qid,key,'chapter'))
     require(p['id']==q['paperId'] and q['id']==qid and p['year']==q['year'], qid)
-    require(q['prompt'].get('en') and q['prompt'].get('ta'), qid)
+    require(q['prompt'].get('en') and (q['prompt'].get('ta') or source_only), qid)
     sources = bilingual_sources(b, register)
     mapping = None
-    if decision['method']=='v3-bilingual-source-review':
+    if method=='v3-bilingual-source-review':
         record = ledger[qid]
         mapping = next(m for m in record['mappings'] if m['textbookQuestionId']==key)
         src = record['officialSource']
@@ -70,22 +78,33 @@ def verified(decision, q, p, b, register, ledger):
         require(mapping['relation'] in {'same_question_reordered_options','exact_textbook_question'}
                 and kind=='EXACT' and key in q.get('textbookParts',[q.get('textbook')])
                 and task==mapping.get('examTaskId',qid), qid)
+    elif method == 'supplementary-bilingual-page-comparison':
+        require(supplementary and kind == 'EXACT', qid)
+        if task != qid:
+            roman = ('i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii')
+            parts = q['prompt'].get('parts', [])
+            labels = roman[:len(parts)] if parts else re.findall(r'\(([iv]+)\)', q['prompt']['en'])
+            require(task in [f'{qid}-{label}' for label in labels], (qid, task))
     else:
-        require(decision['method']=='bilingual-page-comparison' and task==qid, qid)
-    require(decision['fingerprint']==fingerprint(q,p,b,sources,mapping),
+        require(method=='bilingual-page-comparison' and task==qid and q['solved'], qid)
+    expected = (supplementary_fingerprint(q, p, b, sources, task) if method == 'supplementary-bilingual-page-comparison'
+                else fingerprint(q, p, b, sources, mapping))
+    require(decision['fingerprint']==expected,
             f'{qid} / {key}: reviewed inputs changed; compare original pages again')
     slug = p['id'].removeprefix(f"tn-dge-g{p['grade']}-").removesuffix('-maths')
     g12 = 'class=12&mode=public&' if p['grade']==12 else ''
-    return dict(version=VERSION, status='verified', classification=kind, method=decision['method'],
+    edge = dict(version=VERSION, status='verified', classification=kind, method=method,
                 grade=b['grade'], syllabus=EDITION, chapter=b['chapter'], kind=b['kind'], exercise=b['exercise'],
                 item=key, label=b['label'], books={l:dict(sha256=r['sha256'],pages=b['pages'][l]) for l,r in sources.items()},
                 paper=p['id'], sitting=sitting(p), year=p['year'], session=p['session'], slug=slug,
-                examType='supplementary' if p['session']['code'].endswith('-SUPP') else 'regular',
+                examType='supplementary' if supplementary else 'regular',
                 question=qid, task=task, number=q['number'], marks=q['marks'],
                 section={1:'I',2:'II',3:'III',5:'III' if b['grade']==10 else 'IV',8:'IV'}[q['marks']],
-                original=dict(url=p['officialSource']['pdfUrl'],sha256=p['officialSource']['sha256'],pages=q.get('pdfPages',[q['pdfPage']])),
-                solution='/site/exam-papers/?'+g12+f'paper={slug}&question={qid}&answer=1',
-                comparison=why)
+                original=dict(url=p['officialSource']['pdfUrl'],sha256=p['officialSource']['sha256'],pages=q.get('pdfPages',[q['pdfPage']])))
+    if q['solved']:
+        edge['solution'] = '/site/exam-papers/?'+g12+f'paper={slug}&question={qid}&answer=1'
+    edge['comparison'] = why
+    return edge
 
 
 def outputs():
@@ -118,7 +137,8 @@ def outputs():
     for e in edges:
         part=e['task'].removeprefix(e['question']).lstrip('-')
         forward[e['item']].append([e['question'],e['slug'],e['classification'],e['number'],part,e['marks']])
-        reverse[e['question']].append([e['item'],e['classification'],e['exercise'],e['label'],part])
+        if 'solution' in e:
+            reverse[e['question']].append([e['item'],e['classification'],e['exercise'],e['label'],part])
         sessions[f"{e['grade']}/{e['slug']}"]=[e['sitting'],e['session']['en'],e['session']['ta'],e['examType']]
     index=dict(version=VERSION,frequent=FREQUENT_SITTINGS,byItem=forward,byQuestion=reverse,sessions=sessions)
     js='window.TriggleEchoIndex='+json.dumps(index,ensure_ascii=False,sort_keys=True,separators=(',',':'))+';\n'

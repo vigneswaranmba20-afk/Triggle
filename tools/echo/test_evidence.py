@@ -5,7 +5,7 @@ from urllib.parse import parse_qs, urlsplit
 import unittest
 
 from catalogue import books, exams, features, read
-from generate import BOOKS, LEDGER, OUT, bilingual_sources, sitting, verified
+from generate import BOOKS, LEDGER, OUT, bilingual_sources, outputs, sitting, verified
 
 
 class EvidenceTests(unittest.TestCase):
@@ -26,12 +26,65 @@ class EvidenceTests(unittest.TestCase):
         for d in self.decisions:
             q=self.questions[d['question']]
             e=verified(d,q,self.papers[q['paperId']],self.items[d['item']],self.register,self.ledger)
+            self.assertTrue(e['books']['en']['pages'] and e['books']['ta']['pages'] and e['original']['pages'])
+            if not q['solved']:
+                self.assertNotIn('solution', e)
+                self.assertEqual(e['classification'], 'EXACT')
+                continue
             route=parse_qs(urlsplit(e['solution']).query)
             self.assertEqual(route['question'],[q['id']])
             self.assertEqual(route['paper'],[e['slug']])
             self.assertEqual(route['answer'],['1'])
             self.assertEqual(route.get('class',['10']),[str(q['grade'])])
-            self.assertTrue(e['books']['ta']['pages'] and e['original']['pages'])
+
+    def test_pdf_only_supplementary_sessions(self):
+        generated = outputs()
+        sources = json.loads(generated[OUT/'sources.json'])['papers']
+        expected = {(10, 2024): ('JUL-SUPP', 46), (10, 2025): ('JUL-SUPP', 46),
+                    (12, 2024): ('JUL-SUPP', 54), (12, 2025): ('JUN-SUPP', 54)}
+        index_text = next(text for path, text in generated.items() if path.name == 'echo-index.js')
+        index = json.loads(index_text.removeprefix('window.TriggleEchoIndex=').removesuffix(';\n'))
+        evidence = [json.loads(line) for line in generated[OUT/'matches.jsonl'].splitlines()]
+        for source in sources:
+            key = source['grade'], source['year']
+            if source['examType'] != 'supplementary' or key not in expected:
+                continue
+            with self.subTest(paper=source['paper']):
+                code, count = expected.pop(key)
+                self.assertEqual((source['session']['code'], source['questionRecords'], source['answerRoutes']),
+                                 (code, count, 0))
+                paper_edges = [edge for edge in evidence if edge['paper'] == source['paper']]
+                self.assertTrue(paper_edges)
+                for edge in paper_edges:
+                    self.assertNotIn('solution', edge)
+                    self.assertNotIn(edge['question'], index['byQuestion'])
+                    self.assertTrue(any(row[0] == edge['question'] and row[2] == 'EXACT'
+                                        for row in index['byItem'][edge['item']]))
+        self.assertFalse(expected)
+
+    def test_unverified_supplementary_evidence_stays_out(self):
+        for changes in ({'sourceStatus': 'unresolved'}, {'marks': 3}, {'pdfPages': [3]},
+                        {'grade': 12}, {'figureEvidence': 'different diagram'}):
+            args = self.inputs('tn-dge-g10-2024-jul-supp-maths-q01')
+            args[1].update(changes)
+            with self.subTest(changes=changes), self.assertRaises(ValueError):
+                verified(*args)
+
+    def test_supplementary_review_covers_every_question(self):
+        exact = {(row['question'], row['task'], row['item']) for row in self.decisions +
+                 read(OUT/'pending-papers.json') if row['class'] == 'EXACT'}
+        review = [json.loads(line) for line in (OUT/'supplementary/review.jsonl').read_text().splitlines()]
+        for row in review:
+            question = row['question']
+            self.assertIn(question, self.questions)
+            self.assertIn(row['classification'], {'VARIANT', 'PARTIAL', 'UNRESOLVED', 'NO_MATCH'})
+            self.assertTrue(row['basis'])
+            if 'item' in row:
+                item = row['item']
+                self.assertEqual(self.items[item]['grade'], self.questions[question]['grade'])
+                self.assertNotIn((question, row.get('task', question), item), exact)
+        reviewed = {question for question, _, _ in exact} | {row['question'] for row in review}
+        self.assertFalse({question for question in self.questions if '-supp-' in question} - reviewed)
 
     def test_changed_evidence_requires_review(self):
         for field,value in [('paperId','another-set'),('number','20'),('chapter',6),('pdfPage',1),
