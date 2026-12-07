@@ -105,6 +105,27 @@
     'Rectangle ABCD formed by A(2, 1.5), B(−2, 1.5), C(−2, −1.5), and D(2, −1.5).',
     'A(2, 1.5), B(−2, 1.5), C(−2, −1.5), D(2, −1.5) ஆகியவற்றால் உருவாகும் செவ்வகம் ABCD.'),
 
+    '5-example-5-13': chart({
+      points: { A: [7, 3], B: [6, 1], C: [8, 2], D: [9, 4] },
+      axes: false,
+      key: true,
+      bounds: bounds(5, 10, 0, 5),
+      outlines: [['ABCD', lineA, 0.1]],
+      guides: ['AC', 'BD']
+    },
+    'Parallelogram ABCD with A(7, 3), B(6, 1), C(8, 2), D(9, 4). The diagonals share midpoint (7.5, 2.5).',
+    'A(7, 3), B(6, 1), C(8, 2), D(9, 4) முனைகள் கொண்ட இணைகரம் ABCD. இரு மூலைவிட்டங்களின் நடுப்புள்ளி (7.5, 2.5).'),
+
+    '5-example-5-14': chart({
+      points: { A: [-11, 4], P: [-6, 5], Q: [-1, 6], R: [4, 7], B: [9, 8] },
+      axes: false,
+      key: true,
+      bounds: bounds(-13, 11, 1, 11),
+      segments: ['AB']
+    },
+    'P(−6, 5), Q(−1, 6) and R(4, 7) divide the segment from A(−11, 4) to B(9, 8) into four equal lengths.',
+    'P(−6, 5), Q(−1, 6), R(4, 7) ஆகியவை A(−11, 4) முதல் B(9, 8) வரையிலான கோட்டுத்துண்டை நான்கு சம பாகங்களாகப் பிரிக்கின்றன.'),
+
     '5-example-5-17': chart({
       points: { A: [3, 5], P: [6, -4], B: [8, -10] },
       key: true,
@@ -126,7 +147,19 @@
       outlines: [['AB', '#305387', 0]]
     },
     'Point P(−2, 4) divides segment AB joining A(−3, 6) and B(1, −2) internally in ratio 1 : 3.',
-    'A(−3, 6) மற்றும் B(1, −2)-ஐ இணைக்கும் கோட்டுத்துண்டை P(−2, 4) 1 : 3 விகிதத்தில் உட்பிரிவு செய்கிறது.')
+    'A(−3, 6) மற்றும் B(1, −2)-ஐ இணைக்கும் கோட்டுத்துண்டை P(−2, 4) 1 : 3 விகிதத்தில் உட்பிரிவு செய்கிறது.'),
+
+    '5-example-5-20': chart({
+      points: { A: [6, -1], B: [8, 3], C: [10, -5], G: [8, -1] },
+      constructionPoints: { M: [9, -1], N: [8, -3], P: [7, 1] },
+      axes: false,
+      key: true,
+      bounds: bounds(4, 12, -6, 4),
+      outlines: [['ABC', lineA, 0.1]],
+      guides: ['AM', 'BN', 'CP']
+    },
+    'The medians of the triangle A(6, −1), B(8, 3), C(10, −5) meet at G(8, −1).',
+    'A(6, −1), B(8, 3), C(10, −5) முக்கோணத்தின் நடுக்கோடுகள் G(8, −1)-இல் சந்திக்கின்றன.')
   };
 
   window.TriggleCoordinateFigures?.register('c9-', graphs);

@@ -97,16 +97,25 @@ function startServer() {
       { id: 'c9-2-example-2-15', expectSvg: false },
       { id: 'c9-3-example-3-44', expectSvg: true },
       { id: 'c9-4-example-4-6', expectSvg: true },
+      { id: 'c9-4-example-4-7', expectSvg: true },
       { id: 'c9-5-example-5-17', expectSvg: true },
       { id: 'c9-6-example-6-1', expectSvg: true },
       { id: 'c9-7-example-7-4', expectSvg: true },
       { id: 'c9-7-example-7-5', expectSvg: false },
+      { id: 'c9-7-example-7-12', expectSvg: true },
       { id: 'c9-8-example-8-12', expectSvg: false },
       { id: 'c9-9-example-9-3', expectSvg: false },
     ];
 
     for (const sample of samples) {
       await page.goto(`${baseUrl}/index.html?class=9&question=${sample.id}`, { waitUntil: 'domcontentloaded' });
+      await page.locator('#answerBox').waitFor({ state: 'visible' });
+      assert.equal(await page.locator('#solutionHeading').textContent(), 'Quick Solution');
+      assert.equal(await page.locator('#workedExampleDeep').getAttribute('open'), null);
+      await page.locator('#workedExampleDeepLabel').click();
+      assert.ok(await page.locator('#workedExampleDeepSteps .worked-step').first().isVisible());
+      assert.ok(await page.locator('#questionTopNav').isVisible());
+      assert.ok(await page.locator('#questionNavDock').isVisible());
       const enCheck = await page.evaluate(() => {
         const katexCount = document.querySelectorAll('.katex').length;
         const fallbackCount = document.querySelectorAll('.math-fallback').length;
@@ -120,6 +129,14 @@ function startServer() {
       assert.ok(enCheck.qText.length > 10 && enCheck.ansText.length > 0, `${sample.id} EN question & answer`);
       if (sample.expectSvg) {
         assert.ok(enCheck.svgCount >= 1, `${sample.id} should render SVG figure/plot`);
+        if (sample.id === 'c9-4-example-4-7') {
+          assert.equal(enCheck.svgCount, 4, 'Example 4.7 has four distinct source figures');
+        }
+        await page.locator('#inlineFigureOpen').click();
+        await page.locator('#figureDialog').waitFor({ state: 'visible' });
+        await page.keyboard.press('Escape');
+        await page.locator('#figureDialog').waitFor({ state: 'hidden' });
+        assert.equal(await page.locator('#inlineFigureOpen').evaluate(button => document.activeElement === button), true);
       }
 
       // Toggle to Tamil
@@ -132,6 +149,8 @@ function startServer() {
         const hasTamil = /[\u0B80-\u0BFF]/.test(qText);
         return { katexCount, fallbackCount, hasTamil };
       });
+      assert.equal(await page.locator('#solutionHeading').textContent(), 'சுருக்கமான தீர்வு');
+      assert.equal(await page.locator('#workedExampleDeep').getAttribute('open'), '');
       assert.ok(taCheck.hasTamil, `${sample.id} TA should display Tamil text`);
       assert.ok(taCheck.katexCount >= 2, `${sample.id} TA should render KaTeX`);
       assert.equal(taCheck.fallbackCount, 0, `${sample.id} TA should have 0 .math-fallback`);
@@ -141,18 +160,22 @@ function startServer() {
 
     // 3. Verify Next / Previous navigation within Worked Examples
     await page.goto(`${baseUrl}/index.html?class=9&question=c9-1-example-1-1`, { waitUntil: 'domcontentloaded' });
-    await page.click('#next');
+    await page.click('#questionTopNext');
     await page.waitForTimeout(100);
     assert.ok(page.url().includes('c9-1-example-1-2'), `Next should navigate to c9-1-example-1-2, got ${page.url()}`);
     await page.click('#previous');
     await page.waitForTimeout(100);
     assert.ok(page.url().includes('c9-1-example-1-1'), `Prev should navigate back to c9-1-example-1-1, got ${page.url()}`);
+    await page.locator('#exerciseIndexLink').click();
+    await page.waitForURL(url => url.searchParams.get('section') === 'examples');
+    assert.equal(await page.locator('#chapterOverview .hub-question').count(), EXPECTED_COUNTS[1]);
 
     // 4. Verify zero horizontal page overflow across 320, 360, 390, 412px mobile viewports
-    for (const width of [320, 360, 390, 412]) {
-      await page.setViewportSize({ width, height: 844 });
-      for (const id of ['c9-1-example-1-25', 'c9-3-example-3-44', 'c9-7-example-7-5', 'c9-8-example-8-12']) {
+    for (const [width, height] of [[320, 568], [360, 800], [390, 844], [412, 915]]) {
+      await page.setViewportSize({ width, height });
+      for (const id of ['c9-1-example-1-25', 'c9-2-example-2-6', 'c9-3-example-3-44', 'c9-7-example-7-5', 'c9-8-example-8-12']) {
         await page.goto(`${baseUrl}/index.html?class=9&question=${id}`, { waitUntil: 'domcontentloaded' });
+        await page.locator('#workedExampleDeepLabel').click();
         const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
         assert.ok(overflow <= 1, `Horizontal overflow at ${width}px on ${id}: ${overflow}px`);
       }

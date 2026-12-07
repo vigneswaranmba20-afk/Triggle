@@ -981,3 +981,75 @@ body.ver-glyph.textbook-reader #questionNavDock #questionJump {
 .ver-glyph :is([role=status], [aria-live]):not(.triggle-mcq-feedback)[data-answer-state="incorrect"]::before {
   content: "✕ " / "";
 }
+
+/* Grade 9 example readers use the exercise reader's prompt, working, answer
+   and explanation hierarchy while retaining the main app's controls. */
+.ver-glyph #solutionHeading {
+  margin: 0;
+  font: inherit;
+  color: var(--text-primary);
+}
+.ver-glyph.g9-example-reader #lessonCard > #questionText {
+  border-inline-start: 3px solid var(--ver-gold);
+}
+.ver-glyph.g9-example-reader #lessonCard > :is(#answerBox, #workedExampleDeep) {
+  min-inline-size: 0;
+  padding: clamp(.72rem, 2.3vw, 1.05rem);
+  border: 1px solid var(--ver-divider);
+  border-radius: 14px;
+  margin-block: .5rem 0;
+}
+.ver-glyph.g9-example-reader #lessonCard > #answerBox:not([hidden]) {
+  display: block !important;
+  order: 8 !important;
+  background: var(--surface-correct, #f1faf5);
+  color: var(--text-correct, #245f47);
+  border-inline-start: 3px solid currentColor;
+}
+.ver-glyph.g9-example-reader #finalAnswerHeading {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  margin: 0;
+  font-size: 1rem;
+  color: inherit;
+}
+.ver-glyph.g9-example-reader #lessonCard > #workedExampleDeep {
+  order: 9;
+  background: var(--surface-content);
+  padding-block: 0;
+}
+.ver-glyph.g9-example-reader #workedExampleDeep > summary {
+  align-content: center;
+  min-block-size: 44px;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--text-navigation);
+}
+.ver-glyph.g9-example-reader #workedExampleDeep .step-circle {
+  display: none;
+}
+.ver-glyph.g9-example-reader #workedExampleDeep .worked-step {
+  display: block;
+}
+.ver-glyph.g9-example-reader #lessonCard > .lesson-bottom {
+  order: 10;
+}
+.ver-glyph.g9-example-reader #workedExampleDeepSteps {
+  grid-template-columns: minmax(0, 1fr);
+}
+.ver-glyph.g9-example-reader #lessonCard #workedExampleDeepSteps .triggle-tex-display {
+  inline-size: 100%;
+  max-inline-size: 100%;
+  margin-inline-start: 0 !important;
+}
+.ver-glyph.g9-example-reader :is(#inlineFigureVisual, #diagramContent):has(> .diagram-wrap + .diagram-wrap) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  justify-items: center;
+}
+.ver-glyph.textbook-reader.g9-example-reader #questionNavDock:not([hidden]) {
+  position: static !important;
+  margin-block-start: .5rem;
+}

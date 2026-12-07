@@ -33,7 +33,7 @@
     // Example 4.1
     {
       n: 1,
-      ref: makeRef(155, 161, 165, 171),
+      ref: makeRef(155, 161, 167, 173),
       title: { en: 'Angle Between Bisectors of Consecutive Angles in a Parallelogram', ta: 'இணைகரத்தின் அடுத்துள்ள கோணங்களின் இருசமவெட்டிகளுக்கு இடைப்பட்ட கோணம்' },
       q: {
         en: 'In a parallelogram ABCD, the bisectors of the consecutive angles ∠A and ∠B intersect at P. Show that ∠APB = 90°.',
@@ -69,7 +69,7 @@
     // Example 4.2
     {
       n: 2,
-      ref: makeRef(156, 162, 166, 172),
+      ref: makeRef(156, 162, 167, 173),
       title: { en: 'Proving APCQ is a Parallelogram from Midpoints', ta: 'நடுப்புள்ளிகளைக் கொண்டு APCQ ஓர் இணைகரம் என நிறுவுதல்' },
       q: {
         en: 'In the figure, ABCD is a parallelogram, P and Q are the mid-points of sides AB and DC respectively. Show that APCQ is a parallelogram.',
@@ -105,7 +105,7 @@
     // Example 4.3
     {
       n: 3,
-      ref: makeRef(156, 162, 166, 172),
+      ref: makeRef(156, 162, 168, 174),
       title: { en: 'Showing a Parallelogram is a Rhombus', ta: 'இணைகரம் ஒரு சாய்சதுரம் எனக் காட்டுதல்' },
       q: {
         en: 'ABCD is a parallelogram such that ∠BAD = 120° and AC bisects ∠BAD. Show that ABCD is a rhombus.',
@@ -141,7 +141,7 @@
     // Example 4.4
     {
       n: 4,
-      ref: makeRef(157, 163, 167, 173),
+      ref: makeRef(157, 163, 168, 174),
       title: { en: 'Proving APCQ is a Parallelogram via Diagonals', ta: 'மூலைவிட்டங்கள் மூலம் APCQ ஓர் இணைகரம் என நிறுவுதல்' },
       q: {
         en: 'In a parallelogram ABCD, P and Q are the points on line DB such that PD = BQ. Show that APCQ is a parallelogram.',
@@ -177,7 +177,7 @@
     // Example 4.5
     {
       n: 5,
-      ref: makeRef(163, 169, 173, 179),
+      ref: makeRef(163, 169, 174, 180),
       title: { en: 'Length of a Chord from Radius and Distance', ta: 'ஆரம் மற்றும் மையத்திலிருந்து தொலைவு கொண்டு நாணின் நீளம் காணுதல்' },
       q: {
         en: 'Find the length of a chord which is at a distance of 2√11 cm from the centre of a circle of radius 12 cm.',
@@ -219,7 +219,7 @@
     // Example 4.6
     {
       n: 6,
-      ref: makeRef(163, 169, 174, 180),
+      ref: makeRef(163, 169, 175, 181),
       title: { en: 'Chord in Concentric Circles: Proving AB − CD = 2AC', ta: 'பொதுமைய வட்டங்களில் AB − CD = 2AC என நிறுவுதல்' },
       q: {
         en: 'In the concentric circles, chord AB of the outer circle cuts the inner circle at C and D as shown in the diagram. Prove that AB − CD = 2AC.',
@@ -255,7 +255,7 @@
     // Example 4.7
     {
       n: 7,
-      ref: makeRef(167, 173, 178, 184),
+      ref: makeRef(167, 173, 179, 185),
       title: { en: 'Central Angle and Inscribed Angle in Circles', ta: 'வட்ட மையக் கோணம் மற்றும் பரிதிக் கோணம்' },
       q: {
         en: 'Find the value of x° in the following figures: (i) ∠PQR = 50°, ∠POR = x° (ii) Reflex ∠MOL = 260°, ∠MNL = x° (iii) Diameter XY, ∠YXZ = 63°, ∠XYZ = x° (iv) Radii OA = OB = OC, ∠OAC = 20°, ∠OBC = 35°, ∠ACB = x°.',
@@ -274,7 +274,7 @@
           '(i) ∠POR = 2∠PQR ⇒ x° = 2 × 50° = 100°. (ii) ∠MNL = (1/2) Reflex ∠MOL ⇒ x° = (1/2) × 260° = 130°.',
           '(i) x° = 2 × 50° = 100°. (ii) x° = (1/2) × 260° = 130°.',
           '(i) x° = 100°; (ii) x° = 130°',
-          '\\text{(i) } x^{\\circ} = 2 \\times 50^{\\circ} = 100^{\\circ}, \\qquad \\text{(ii) } x^{\\circ} = \\dfrac{1}{2} \\times 260^{\\circ} = 130^{\\circ}'
+          '\\begin{aligned}\\text{(i) } x^{\\circ} &= 2 \\times 50^{\\circ} = 100^{\\circ} \\\\ \\text{(ii) } x^{\\circ} &= \\dfrac{1}{2} \\times 260^{\\circ} = 130^{\\circ} \\end{aligned}'
         ),
         step(
           '(iii) XY is a diameter ⇒ ∠XZY = 90°. In △XYZ, x° + 63° + 90° = 180° ⇒ x° = 27°.',
@@ -297,7 +297,7 @@
       ],
       answer: '(i) 100°; (ii) 130°; (iii) 27°; (iv) 55°.',
       answerTa: '(i) 100°; (ii) 130°; (iii) 27°; (iv) 55°.',
-      answerLatex: '\\text{(i) } 100^{\\circ},\\quad \\text{(ii) } 130^{\\circ},\\quad \\text{(iii) } 27^{\\circ},\\quad \\text{(iv) } 55^{\\circ}'
+      answerLatex: '\\begin{aligned} &\\text{(i)}\\quad 100^{\\circ} & &\\text{(ii)}\\quad 130^{\\circ} \\\\ &\\text{(iii)}\\quad 27^{\\circ} & &\\text{(iv)}\\quad 55^{\\circ} \\end{aligned}'
     },
 
     // Example 4.8
@@ -375,7 +375,7 @@
     // Example 4.10
     {
       n: 10,
-      ref: makeRef(171, 177, 182, 188),
+      ref: makeRef(171, 177, 183, 189),
       title: { en: 'Angles in a Cyclic Quadrilateral PQRS', ta: 'வட்ட நாற்கரம் PQRS-இன் கோணங்கள்' },
       q: {
         en: 'If PQRS is a cyclic quadrilateral in which ∠PSR = 70° and ∠QPR = 40°, then find ∠PRQ.',
@@ -411,7 +411,7 @@
     // Example 4.11
     {
       n: 11,
-      ref: makeRef(172, 178, 183, 189),
+      ref: makeRef(172, 178, 184, 190),
       title: { en: 'Exterior Angle Property of a Cyclic Quadrilateral', ta: 'வட்ட நாற்கரத்தின் வெளிக்கோணப் பண்பு' },
       q: {
         en: 'In the figure given, find the value of x° and y°.',
@@ -447,7 +447,7 @@
     // Example 4.12
     {
       n: 12,
-      ref: makeRef(174, 180, 185, 191),
+      ref: makeRef(175, 181, 186, 192),
       title: { en: 'Constructing the Centroid of △PQR', ta: '△PQR-இன் நடுக்கோட்டு மையம் அமைத்தல்' },
       q: {
         en: 'Construct the centroid of △PQR whose sides are PQ = 8 cm, QR = 6 cm, RP = 7 cm.',
@@ -489,7 +489,7 @@
     // Example 4.13
     {
       n: 13,
-      ref: makeRef(176, 182, 187, 193),
+      ref: makeRef(176, 182, 188, 194),
       title: { en: 'Constructing the Orthocentre of △PQR', ta: '△PQR-இன் செங்கோட்டு மையம் அமைத்தல்' },
       q: {
         en: 'Construct △PQR whose sides are PQ = 6 cm, ∠Q = 60° and QR = 7 cm and locate its Orthocentre.',
@@ -525,7 +525,7 @@
     // Example 4.14
     {
       n: 14,
-      ref: makeRef(177, 183, 189, 195),
+      ref: makeRef(178, 184, 190, 196),
       title: { en: 'Constructing Circumcentre and Circumcircle of △ABC', ta: '△ABC-இன் சுற்றுவட்ட மையம் மற்றும் சுற்றுவட்டம் வரைதல்' },
       q: {
         en: 'Construct the circumcentre of △ABC with AB = 5 cm, ∠A = 60° and ∠B = 80°. Also draw the circumcircle and find the circumradius of △ABC.',

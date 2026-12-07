@@ -29,6 +29,9 @@
   const makeRef = (enP, enPdf, taP, taPdf) =>
     `TN SCERT Standard Nine Mathematics, revised 2025, English printed p. ${enP} / PDF p. ${enPdf}, Tamil printed p. ${taP} / PDF p. ${taPdf}.`;
 
+  const formula = (latex, fallback, display = true) => ({ latex, fallback, display });
+  const promptWithParts = (en, ta, ...parts) => ({ en: [en, ...parts], ta: [ta, ...parts] });
+
   const examples = [
     // Example 6.1
     {
@@ -111,6 +114,10 @@
         en: 'If tan A = 2/3, then find all the other trigonometric ratios.',
         ta: 'tan A = 2/3 எனில், மற்ற அனைத்து முக்கோணவியல் விகிதங்களையும் காண்க.'
       },
+      questionMath: {
+        en: ['If ', formula("\\tan A=\\frac{2}{3}", "tan A = 2/3", false), ', then find all the other trigonometric ratios.'],
+        ta: [formula("\\tan A=\\frac{2}{3}", "tan A = 2/3", false), ' எனில், மற்ற அனைத்து முக்கோணவியல் விகிதங்களையும் காண்க.']
+      },
       diagram: { kind: 'triangle', example: '6.3' },
       difficulty: { level: 'easy', basis: 'Using Opposite = 2, Adjacent = 3 to find Hypotenuse = √13.' },
       steps: [
@@ -147,20 +154,24 @@
         en: 'If sec θ = 13/5, then show that (2 sin θ − 3 cos θ) / (4 sin θ − 9 cos θ) = 3.',
         ta: 'sec θ = 13/5 எனில், (2 sin θ − 3 cos θ) / (4 sin θ − 9 cos θ) = 3 எனக் காட்டுக.'
       },
+      questionMath: {
+        en: ['If ', formula("\\sec\\theta=\\frac{13}{5}", "sec θ = 13/5", false), ', then show that ', formula("\\dfrac{2\\sin\\theta-3\\cos\\theta}{4\\sin\\theta-9\\cos\\theta}=3", "(2 sin θ − 3 cos θ) / (4 sin θ − 9 cos θ) = 3"), '.'],
+        ta: [formula("\\sec\\theta=\\frac{13}{5}", "sec θ = 13/5", false), ' எனில், ', formula("\\dfrac{2\\sin\\theta-3\\cos\\theta}{4\\sin\\theta-9\\cos\\theta}=3", "(2 sin θ − 3 cos θ) / (4 sin θ − 9 cos θ) = 3"), ' எனக் காட்டுக.']
+      },
       diagram: { kind: 'triangle', example: '6.4' },
       difficulty: { level: 'medium', basis: 'Finding sin θ = 12/13 and cos θ = 5/13 and simplifying the rational expression.' },
       steps: [
         step(
-          'Quick Solution Plan: From sec θ = 13/5, take Hypotenuse = 13 and Adjacent = 5, find Opposite = √(13² − 5²) = 12, then substitute sin θ = 12/13 and cos θ = 5/13 into the LHS.',
-          'விரைவுத் தீர்வு: sec θ = 13/5 என்பதால் கர்ணம் = 13, அடுத்துள்ள பக்கம் = 5; எதிர்ப் பக்கம் = 12 எனக் கண்டு sin θ = 12/13, cos θ = 5/13 ஆகியவற்றை இடப்பக்கத்தில் பிரதியிடுக.',
+          'Quick Solution Plan: The textbook uses θ as an acute angle in a right triangle. Choose a hypotenuse of 13 and an adjacent side of 5. Use Pythagoras to find the opposite side and substitute the resulting ratios.',
+          'விரைவுத் தீர்வு: பாடநூலில் θ ஒரு செங்கோண முக்கோணத்தின் குறுங்கோணம். கர்ணத்தின் நீளம் 13 எனவும் அடுத்துள்ள பக்கத்தின் நீளம் 5 எனவும் கொள்க. பித்தகோரஸ் தேற்றத்தால் எதிர்ப்பக்கத்தைக் கண்டு, விகிதங்களை இடப்பக்கத்தில் பிரதியிடுக.',
           'sin θ = 12/13, cos θ = 5/13',
-          '\\text{Opp} = \\sqrt{13^2 - 5^2} = 12 \\implies \\sin\\theta = \\dfrac{12}{13}, \\quad \\cos\\theta = \\dfrac{5}{13}'
+          '\\begin{aligned} AC &= \\sqrt{13^2-5^2}=12 \\\\ \\sin\\theta &= \\dfrac{12}{13},\\quad \\cos\\theta = \\dfrac{5}{13} \\end{aligned}'
         ),
         step(
-          'Substitute into LHS and simplify: (24 − 15)/13 ÷ (48 − 45)/13 = 9/3 = 3.',
-          'இடப்பக்கத்தில் பிரதியிட்டுச் சுருக்க: (24 − 15)/13 ÷ (48 − 45)/13 = 9/3 = 3.',
+          'Multiply both the numerator and denominator by 13. The denominator becomes 3, so the division is defined.',
+          'தொகுதியையும் பகுதியையும் 13 ஆல் பெருக்குக. பகுதி 3 ஆகும். எனவே வகுத்தல் வரையறுக்கப்பட்டுள்ளது.',
           'LHS = (9/13) / (3/13) = 9/3 = 3 = RHS',
-          '\\text{LHS} = \\dfrac{2\\left(\\dfrac{12}{13}\\right) - 3\\left(\\dfrac{5}{13}\\right)}{4\\left(\\dfrac{12}{13}\\right) - 9\\left(\\dfrac{5}{13}\\right)} = \\dfrac{\\dfrac{24 - 15}{13}}{\\dfrac{48 - 45}{13}} = \\dfrac{9}{3} = 3 = \\text{RHS}'
+          '\\begin{aligned} \\dfrac{2\\sin\\theta-3\\cos\\theta}{4\\sin\\theta-9\\cos\\theta} &= \\dfrac{2(12)-3(5)}{4(12)-9(5)} \\\\ &= \\dfrac{24-15}{48-45} \\\\ &= \\dfrac{9}{3}=3 \\end{aligned}'
         ),
         step(
           'Understand Deeply — Notice the common denominator 13 cancels immediately between numerator and denominator.',
@@ -183,6 +194,12 @@
         en: 'Evaluate: (i) sin 30° + cos 30° (ii) tan 60° · cot 60° (iii) (tan 45° + tan 30°) / tan 60° (iv) sin² 45° + cos² 45°.',
         ta: 'மதிப்பு காண்க: (i) sin 30° + cos 30° (ii) tan 60° · cot 60° (iii) (tan 45° + tan 30°) / tan 60° (iv) sin² 45° + cos² 45°.'
       },
+      questionMath: promptWithParts("Evaluate:", "மதிப்பு காண்க:",
+        formula("\\text{(i)}\\quad\\sin 30^\\circ+\\cos 30^\\circ", "(i) sin 30° + cos 30°"),
+        formula("\\text{(ii)}\\quad\\tan 60^\\circ\\cdot\\cot 60^\\circ", "(ii) tan 60° · cot 60°"),
+        formula("\\text{(iii)}\\quad\\dfrac{\\tan 45^\\circ+\\tan 30^\\circ}{\\tan 60^\\circ}", "(iii) (tan 45° + tan 30°) / tan 60°"),
+        formula("\\text{(iv)}\\quad\\sin^2 45^\\circ+\\cos^2 45^\\circ", "(iv) sin² 45° + cos² 45°.")
+      ),
       difficulty: { level: 'easy', basis: 'Substituting exact trigonometric values for 30°, 45°, 60°.' },
       steps: [
         step(
@@ -224,6 +241,10 @@
         en: 'Find the values of the following: (i) (cos 0° + sin 45° + sin 30°)(sin 90° − cos 45° + cos 60°) (ii) tan² 60° − 2 tan² 45° − cot² 30° + 2 sin² 30° + (3/4) cosec² 45°.',
         ta: 'மதிப்பு காண்க: (i) (cos 0° + sin 45° + sin 30°)(sin 90° − cos 45° + cos 60°) (ii) tan² 60° − 2 tan² 45° − cot² 30° + 2 sin² 30° + (3/4) cosec² 45°.'
       },
+      questionMath: promptWithParts("Find the values of the following:", "மதிப்பு காண்க:",
+        formula("\\begin{aligned}&\\text{(i)}\\quad(\\cos 0^\\circ+\\sin 45^\\circ+\\sin 30^\\circ)\\\\&\\qquad\\times(\\sin 90^\\circ-\\cos 45^\\circ+\\cos 60^\\circ)\\end{aligned}", "(i) (cos 0° + sin 45° + sin 30°)(sin 90° − cos 45° + cos 60°)"),
+        formula("\\begin{aligned}&\\text{(ii)}\\quad\\tan^2 60^\\circ-2\\tan^2 45^\\circ-\\cot^2 30^\\circ\\\\&\\qquad+2\\sin^2 30^\\circ+\\tfrac34\\operatorname{cosec}^2 45^\\circ\\end{aligned}", "(ii) tan² 60° − 2 tan² 45° − cot² 30° + 2 sin² 30° + (3/4) cosec² 45°.")
+      ),
       difficulty: { level: 'medium', basis: 'Substituting exact values for 0°, 30°, 45°, 60°, 90° and simplifying.' },
       steps: [
         step(
@@ -259,7 +280,7 @@
     // Example 6.7
     {
       n: 7,
-      ref: makeRef(233, 239, 248, 254),
+      ref: makeRef(233, 239, 247, 253),
       title: { en: 'Expressing Ratios in Terms of Complementary Angles', ta: 'நிரப்புக் கோணங்களின் விகிதங்களாக எழுதுதல்' },
       q: {
         en: 'Express (i) sin 74° in terms of cosine (ii) tan 12° in terms of cotangent (iii) cosec 39° in terms of secant.',
@@ -300,10 +321,10 @@
         en: 'Evaluate: (i) sin 49° / cos 41° (ii) sec 63° / cosec 27°.',
         ta: 'மதிப்பு காண்க: (i) sin 49° / cos 41° (ii) sec 63° / cosec 27°.'
       },
-      questionMath: {
-        en: { latex: '\\text{(i) }\\dfrac{\\sin 49^{\\circ}}{\\cos 41^{\\circ}} \\qquad \\text{(ii) }\\dfrac{\\sec 63^{\\circ}}{\\operatorname{cosec} 27^{\\circ}}', display: true, fallback: '(i) sin 49° / cos 41°  (ii) sec 63° / cosec 27°' },
-        ta: { latex: '\\text{(i) }\\dfrac{\\sin 49^{\\circ}}{\\cos 41^{\\circ}} \\qquad \\text{(ii) }\\dfrac{\\sec 63^{\\circ}}{\\operatorname{cosec} 27^{\\circ}}', display: true, fallback: '(i) sin 49° / cos 41°  (ii) sec 63° / cosec 27°' }
-      },
+      questionMath: promptWithParts("Evaluate:", "மதிப்பு காண்க:",
+        formula("\\text{(i)}\\quad\\dfrac{\\sin 49^\\circ}{\\cos 41^\\circ}", "(i) sin 49° / cos 41°"),
+        formula("\\text{(ii)}\\quad\\dfrac{\\sec 63^\\circ}{\\operatorname{cosec}27^\\circ}", "(ii) sec 63° / cosec 27°.")
+      ),
       difficulty: { level: 'easy', basis: 'Converting numerator to match denominator using 90° − θ.' },
       steps: [
         step(
@@ -333,12 +354,16 @@
     // Example 6.9
     {
       n: 9,
-      ref: makeRef(234, 240, 249, 255),
+      ref: makeRef(234, 240, 248, 254),
       title: { en: 'Products and Sums of Complementary Angles', ta: 'நிரப்புக் கோணங்களின் பெருக்கல் மற்றும் கூட்டல் மதிப்புகள்' },
       q: {
         en: 'Find the values of: (i) tan 7° tan 23° tan 60° tan 67° tan 83° (ii) cos 35° / sin 55° + sin 12° / cos 78° − cos 18° / sin 72°.',
         ta: 'மதிப்பு காண்க: (i) tan 7° tan 23° tan 60° tan 67° tan 83° (ii) cos 35° / sin 55° + sin 12° / cos 78° − cos 18° / sin 72°.'
       },
+      questionMath: promptWithParts("Find the values of:", "மதிப்பு காண்க:",
+        formula("\\begin{aligned}&\\text{(i)}\\quad\\tan 7^\\circ\\tan 23^\\circ\\tan 60^\\circ\\\\&\\qquad\\times\\tan 67^\\circ\\tan 83^\\circ\\end{aligned}", "(i) tan 7° tan 23° tan 60° tan 67° tan 83°"),
+        formula("\\text{(ii)}\\quad\\dfrac{\\cos 35^\\circ}{\\sin 55^\\circ}+\\dfrac{\\sin 12^\\circ}{\\cos 78^\\circ}-\\dfrac{\\cos 18^\\circ}{\\sin 72^\\circ}", "(ii) cos 35° / sin 55° + sin 12° / cos 78° − cos 18° / sin 72°.")
+      ),
       difficulty: { level: 'medium', basis: 'Pairing complementary angles (7°&83°, 23°&67°) and simplifying.' },
       steps: [
         step(
@@ -395,8 +420,8 @@
           '\\begin{aligned} \\text{(i) } 90^{\\circ} - A &= 34^{\\circ} \\implies A = 56^{\\circ} \\\\ \\text{(ii) } 90^{\\circ} - B &= 47^{\\circ} \\implies B = 43^{\\circ} \\end{aligned}'
         ),
         step(
-          'Understand Deeply — Check: 56° + 34° = 90° and 43° + 47° = 90°.',
-          'ஆழமாகப் புரிந்துகொள்ளுங்கள் — சரிபார்ப்பு: 56° + 34° = 90° மற்றும் 43° + 47° = 90°.',
+          'Understand Deeply — The textbook uses acute angles here. On that interval each ratio has only one angle for a given value. Check that 56° + 34° = 90° and 43° + 47° = 90°.',
+          'ஆழமாகப் புரிந்துகொள்ளுங்கள் — இங்கு பாடநூல் குறுங்கோணங்களைக் கருதுகிறது. அந்த இடைவெளியில் ஒரு விகித மதிப்பிற்கு ஒரே ஒரு கோணம் உண்டு. 56° + 34° = 90° மற்றும் 43° + 47° = 90° எனச் சரிபார்க்கவும்.',
           'A = 56°, B = 43°',
           'A = 56^{\\circ}, \\qquad B = 43^{\\circ}'
         )
@@ -417,7 +442,7 @@
       },
       dataTable: {
         headers: ['Angle', '30′ (0.5°)', 'Mean Diff 4′'],
-        headersTa: ['கோணம்', '30′ (0.5°)', 'பொது வித்தியாசம் 4′'],
+        ta: { headers: ["கோணம்", "30′ (0.5°)", "பொது வித்தியாசம் 4′"] },
         rows: [['64°', '0.9026', '5']]
       },
       difficulty: { level: 'easy', basis: 'Reading sin 64°30′ and adding mean difference for 4′.' },
@@ -449,7 +474,7 @@
     // Example 6.12
     {
       n: 12,
-      ref: makeRef(236, 242, 250, 256),
+      ref: makeRef(236, 242, 251, 257),
       title: { en: 'Reading cos 19°59′ from Trigonometric Tables', ta: 'முக்கோணவியல் அட்டவணையிலிருந்து cos 19°59′ காணுதல்' },
       q: {
         en: 'Find the value of cos 19°59′.',
@@ -457,7 +482,7 @@
       },
       dataTable: {
         headers: ['Angle', '54′ (0.9°)', 'Mean Diff 5′'],
-        headersTa: ['கோணம்', '54′ (0.9°)', 'பொது வித்தியாசம் 5′'],
+        ta: { headers: ["கோணம்", "54′ (0.9°)", "பொது வித்தியாசம் 5′"] },
         rows: [['19°', '0.9403', '5']]
       },
       difficulty: { level: 'easy', basis: 'Reading cos 19°54′ and subtracting mean difference for 5′.' },
@@ -497,7 +522,7 @@
       },
       dataTable: {
         headers: ['Angle', '12′ (0.2°)', 'Mean Diff 1′'],
-        headersTa: ['கோணம்', '12′ (0.2°)', 'பொது வித்தியாசம் 1′'],
+        ta: { headers: ["கோணம்", "12′ (0.2°)", "பொது வித்தியாசம் 1′"] },
         rows: [['70°', '2.7776', '26']]
       },
       difficulty: { level: 'easy', basis: 'Reading tan 70°12′ and adding mean difference for 1′.' },

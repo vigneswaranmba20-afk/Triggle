@@ -12,8 +12,8 @@
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
   })[c]);
 
-  const svgWrap = (height, title, body) =>
-    `<div class="diagram-wrap"><svg class="g10-worked-example-figure" viewBox="0 0 360 ${height}" role="img" aria-label="${esc(title)}" xmlns="http://www.w3.org/2000/svg">` +
+  const svgWrap = (height, title, body, viewBox = `0 0 360 ${height}`) =>
+    `<div class="diagram-wrap"><svg class="g10-worked-example-figure" viewBox="${viewBox}" role="img" aria-label="${esc(title)}" xmlns="http://www.w3.org/2000/svg">` +
     `<title>${esc(title)}</title><g fill="none" stroke="${edge}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${body}</g>` +
     `<style>.g10-worked-example-figure text{fill:${ink};stroke:#fff;stroke-width:3.5;paint-order:stroke;font:600 14px system-ui,sans-serif;text-anchor:middle;dominant-baseline:central}</style></svg></div>`;
 
@@ -85,16 +85,159 @@
 
   function rightTriangleFig(title, lang, { A, B, C, hyp, opp, adj, thetaAt, angleLabel = 'θ' }) {
     const u = (s) => lang === 'ta' ? s.replace('cm', 'செ.மீ') : s;
-    let body = `<polygon points="72,166 268,166 268,42" fill="rgba(53,78,148,0.06)" stroke="${edge}"/>`;
-    body += `<polyline points="252,166 252,150 268,150" stroke="${ink}"/>`;
-    body += txt(58, 172, A) + txt(280, 172, B) + txt(278, 34, C);
+    const adjacent = parseFloat(adj) || (angleLabel === '48°30′' ? 5 * Math.cos(degrees(48.5)) : 1);
+    const opposite = parseFloat(opp) || (angleLabel === '48°30′' ? 5 * Math.sin(degrees(48.5)) : 1);
+    const scale = Math.min(195 / adjacent, 119 / opposite);
+    const a = [72, 160], b = [a[0] + adjacent * scale, a[1]], c = [b[0], b[1] - opposite * scale];
+    let body = polygon([a,b,c]) + `<path d="M${b[0]-12},160v-12h12" stroke="${ink}"/>`;
+    body += at(a,-12,10,A) + at(b,12,10,B) + at(c,8,-11,C);
     if (thetaAt === 'A') {
-      body += `<path d="M104,166 A32,32 0 0,0 99,149" stroke="${accent}"/>` + txt(124, 152, angleLabel);
+      const angle = Math.atan2(opposite, adjacent) * 180 / Math.PI;
+      const end = offset(a,26,angle);
+      body += `<path d="M98,160 A26,26 0 0,0 ${end.join(',')}" stroke="${accent}"/>`;
+      body += txt(...offset(a,angleLabel.length > 2 ? 61 : 42,angle/2),angleLabel);
     }
-    if (adj) body += txt(170, 184, u(adj));
-    if (opp) body += txt(302, 104, u(opp));
-    if (hyp) body += txt(154, 92, u(hyp));
+    if (adj) body += at(midpoint(a,b),0,20,u(adj));
+    if (opp) body += at(midpoint(b,c),28,0,u(opp));
+    if (hyp) body += at(midpoint(a,c),-18,-12,u(hyp));
     return svgWrap(204, title, body);
+  }
+
+  const polygon = (points, fill = shade) => `<polygon points="${points.join(' ')}" fill="${fill}"/>`;
+  const segment = (a, b, attrs) => line(...a, ...b, attrs);
+  const midpoint = (a, b) => a.map((x, i) => (x + b[i]) / 2);
+  const degrees = n => n * Math.PI / 180;
+  const offset = ([x, y], r, angle) => [x + r * Math.cos(degrees(angle)), y - r * Math.sin(degrees(angle))];
+  const at = (point, dx, dy, label) => txt(point[0] + dx, point[1] + dy, label);
+  const construction = `stroke="${accent}" stroke-dasharray="5 4"`;
+
+  function angleCircle(pointsByAngle, edges, annotations) {
+    const origin = [180, 106];
+    const points = { O: origin };
+    let body = circle(...origin, 73);
+    for (const [label, angle] of Object.entries(pointsByAngle)) {
+      points[label] = offset(origin, 73, angle);
+      if (!label.startsWith('_')) body += txt(...offset(origin, 87, angle), label);
+    }
+    for (const [from, to] of edges) body += segment(points[from], points[to]);
+    for (const [x, y, label] of annotations) body += txt(x, y, label);
+    return body;
+  }
+
+  function geometryFigure(n, ta) {
+    const title = ta ? `வடிவியல் படம் 4.${n}` : `Geometry diagram 4.${n}`;
+    const unit = value => value + (ta ? ' செ.மீ' : ' cm');
+    let body;
+    if (n <= 4) {
+      const a = [70, 154], b = [252, 154], d = [130, 154 - 60 * Math.sqrt(3)], c = [312, d[1]];
+      const vertices = n === 4 ? [d,c,b,a] : [a,b,c,d];
+      const [A,B,C,D] = vertices;
+      body = polygon(vertices, 'none');
+      body += at(A,-12,12,'A') + at(B,12,12,'B') + at(C,12,-12,'C') + at(D,-12,-12,'D');
+      if (n === 1) {
+        const p = offset(a, (b[0]-a[0]) * Math.cos(degrees(30)), 30);
+        body += segment(a,p) + segment(b,p) + at(p,0,-15,'P');
+      }
+      if (n === 2) {
+        const p = midpoint(a,b), q = midpoint(d,c);
+        body += polygon([a,p,c,q]) + at(p,0,13,'P') + at(q,0,-13,'Q');
+      }
+      if (n === 3) {
+        // The horizontal base and the 60° ray from A meet at C.
+        const A = [124,154], B = [244,154], C = [184,154-60*Math.sqrt(3)], D = [64,C[1]];
+        body = polygon([A,B,C,D]) + segment(A,C);
+        body += at(A,-12,13,'A')+at(B,12,13,'B')+at(C,12,-12,'C')+at(D,-12,-12,'D');
+        body += at(A,-23,-38,'60°')+at(A,35,-11,'60°');
+      }
+      if (n === 4) {
+        const p = D.map((x,i)=>x+(x-B[i])*.15);
+        const q = B.map((x,i)=>x+(x-D[i])*.15);
+        const o = midpoint(A,C);
+        body += polygon([A,p,C,q], 'none') + segment(p,q) + segment(A,C,construction);
+        body += at(p,-5,12,'P') + at(q,5,-12,'Q') + at(o,0,-14,'O');
+      }
+      return svgWrap(196,title,body);
+    }
+    if (n === 5 || n === 6) {
+      const o=[180,99], radius=72, distance=n===5 ? 12*Math.sqrt(11) : 29;
+      const y=o[1]+distance, half=Math.sqrt(radius**2-distance**2);
+      const a=[o[0]-half,y], b=[o[0]+half,y];
+      body=circle(...o,radius)+segment(a,b)+line(o[0],o[1],o[0],y,construction);
+      body+=at(o,0,-12,'O')+at(a,-11,12,'A')+at(b,11,12,'B');
+      body+=`<path d="M180,${y-9}h-9v9"/>`;
+      if(n===5){
+        body+=segment(o,a)+txt(180,y+14,'C')+txt(141,106,unit('12'))+txt(230,119,unit('2√11'));
+      }else{
+        const inner=49, inside=Math.sqrt(inner**2-distance**2);
+        body+=circle(...o,inner)+txt(180-inside,y+14,'C')+txt(180+inside,y+14,'D')+txt(180,y+14,'M');
+      }
+      return svgWrap(194,title,body);
+    }
+    if (n === 7) {
+      return [
+        [{P:195,Q:66,R:295},[['P','Q'],['Q','R'],['P','O'],['R','O']],[[176,94,'O'],[201,64,'50°'],[182,134,'x°']]],
+        [{M:220,N:270,L:320},[['M','N'],['N','L'],['M','O'],['L','O']],[[180,92,'O'],[180,66,'260°'],[180,148,'x°']]],
+        [{X:143,Y:323,Z:89},[['X','Y'],['Y','Z'],['Z','X']],[[178,119,'O'],[142,76,'63°'],[218,132,'x°']]],
+        [{A:140,B:250,C:0},[['A','C'],['B','C'],['A','O'],['B','O'],['C','O']],[[169,99,'O'],[144,71,'20°'],[167,146,'35°'],[230,94,'x°']]]
+      ].map(([points,edges,labels], i)=> svgWrap(205,`${title} (${i+1})`,
+        txt(94,26,`(${i+1})`)+angleCircle(points,edges,labels),'82 4 196 204')).join('');
+    }
+    if (n === 8) body=angleCircle({A:180,B:352,C:240},
+      [['A','B'],['C','B'],['A','O'],['C','O']],[[188,94,'O'],[230,118,'30°']]);
+    if (n === 9) body=angleCircle({P:90,Q:228,R:312},
+      [['P','Q'],['P','R'],['Q','R'],['Q','O'],['R','O']],[[180,94,'O'],[150,151,'48°']]);
+    if (n === 10) body=angleCircle({P:250,Q:310,R:30,S:150},
+      [['P','Q'],['Q','R'],['R','S'],['S','P'],['P','R']],[[140,93,'70°'],[170,153,'40°']]);
+    if (n === 11) {
+      // Rotate the source's label-free exterior-angle quadrilateral to keep both
+      // side extensions entirely within the figure.
+      const origin=[180,106], a=offset(origin,73,160), b=offset(origin,73,20);
+      const c=offset(origin,73,-40), d=offset(origin,73,-100);
+      const extend=(p,q)=>p.map((x,i)=>x+.25*(x-q[i]));
+      body=circle(...origin,73)+polygon([a,b,c,d],'none')+segment(a,c)+
+        segment(b,extend(b,a))+segment(c,extend(c,b))+
+        txt(276,62,'100°')+txt(254,172,'60°')+txt(121,91,'x°')+txt(137,111,'30°')+txt(177,155,'y°');
+    }
+    if (n <= 11) return svgWrap(205,title,body);
+
+    const size = n===12 ? 8 : n===14 ? 5 : 6;
+    const scale = n===14 ? 19 : 24;
+    const A=[180-size*scale/2,n===14 ? 173 : 184], B=[A[0]+size*scale,A[1]];
+    let C, center;
+    if(n===12){
+      const x=(7**2+8**2-6**2)/16;
+      C=[A[0]+scale*x,A[1]-scale*Math.sqrt(7**2-x**2)];
+      const m=midpoint(A,B), t=midpoint(B,C);
+      center=A.map((x,i)=>(x+B[i]+C[i])/3);
+      body=segment(C,m,construction)+segment(A,t,construction)+at(m,0,13,'M')+at(t,12,0,'N');
+      body+=at(A,0,14,'P')+at(B,0,14,'Q')+at(C,0,-12,'R')+at(center,12,0,'G');
+      body+=at(midpoint(A,B),0,32,unit('8'))+at(midpoint(B,C),37,-13,unit('6'))+at(midpoint(A,C),-28,-6,unit('7'));
+    }else if(n===13){
+      C=offset(B,7*scale,120);
+      const foot=[C[0],A[1]];
+      const point=offset(B,size*scale/2,120);
+      center=[C[0],A[1]-(C[0]-A[0])/Math.sqrt(3)];
+      body=segment(C,foot,construction)+segment(A,point,construction);
+      body+=at(A,0,14,'P')+at(B,0,14,'Q')+at(C,0,-12,'R')+at(center,12,0,'H');
+      body+=at(midpoint(A,B),0,17,unit('6'))+at(midpoint(B,C),28,0,unit('7'))+at(B,-22,-12,'60°');
+    }else if(n===14){
+      const radius=size*scale/(2*Math.sin(degrees(40)));
+      center=[180,A[1]-Math.sqrt(radius**2-(size*scale/2)**2)];
+      C=offset(A,size*scale*Math.sin(degrees(80))/Math.sin(degrees(40)),60);
+      body=circle(...center,radius)+segment(center,midpoint(A,C),construction)+segment(center,midpoint(B,C),construction);
+      body+=at(center,10,0,'S')+at(A,-11,13,'A')+at(B,11,13,'B')+at(C,8,-11,'C');
+      body+=at(midpoint(A,B),0,18,unit('5'))+at(A,16,-9,'60°')+at(B,-15,-13,'80°');
+    }else{
+      const length=size*Math.cos(degrees(65))+Math.sqrt(7**2-(size*Math.sin(degrees(65)))**2);
+      C=offset(B,length*scale,115);
+      const perimeter=length+7+size;
+      center=A.map((x,i)=>(length*x+7*B[i]+size*C[i])/perimeter);
+      body=circle(...center,A[1]-center[1])+segment(A,center,construction)+segment(B,center,construction);
+      body+=at(center,11,-10,'I')+at(A,-9,13,'A')+at(B,9,13,'B')+at(C,0,-13,'C');
+      body+=at(midpoint(A,B),0,17,unit('6'))+at(midpoint(A,C),-30,-6,unit('7'))+at(B,-20,-12,'65°');
+    }
+    body=polygon([A,B,C],'none')+body+circle(...center,2.5,`fill="${accent}"`);
+    return svgWrap(229,title,body);
   }
 
   function render({ item, lang }) {
@@ -168,85 +311,51 @@
     // Chapter 2 Number lines & √9.3 construction
     if (id === 'c9-2-example-2-13') {
       const title = ta ? 'எண்கோட்டில் √9.3 வரைதல்' : 'Geometric construction of √9.3 on a number line';
-      let body = line(28, 146, 336, 146, `stroke="${ink}"`);
-      body += '<path d="M52,146 A108,108 0 0,1 268,146" stroke="' + edge + '"/>';
-      body += line(246, 146, 246, 80, `stroke="${accent}"`) + '<path d="M246,80 A66,66 0 0,1 312,146" stroke-dasharray="5 4" stroke="' + accent + '"/>';
-      body += txt(52, 164, 'A') + txt(160, 164, 'O') + txt(246, 164, 'B (0)') + txt(268, 164, 'C (1)') + txt(314, 164, 'E (√9.3)') + txt(246, 66, 'D');
-      body += txt(150, 134, ta ? '9.3 செ.மீ' : '9.3 cm') + txt(218, 110, '√9.3');
-      return { html: svgWrap(186, title, body), caption: title };
+      const y = 143, a = 33, scale = 22;
+      const b = a + 9.3 * scale, c = b + scale, o = (a + c) / 2;
+      const radius = (c - a) / 2, h = Math.sqrt(9.3) * scale, e = b + h;
+      const cm = ta ? ' செ.மீ' : ' cm';
+      let body = line(19, y, 337, y, `stroke="${ink}"`);
+      body += `<path d="M${a},${y} A${radius},${radius} 0 0,1 ${c},${y}"/>`;
+      body += line(b, y, b, y-h, `stroke="${accent}"`);
+      body += `<path d="M${b},${y-h} A${h},${h} 0 0,1 ${e},${y}" ${construction}/>`;
+      body += txt(a, y+15, 'A') + txt(o, y+15, 'O') + txt(b-4, y+15, 'B (0)');
+      body += txt(c, y+35, 'C (1)') + txt(e, y+15, 'E (√9.3)') + txt(b, y-h-13, 'D');
+      body += txt(o-4, y-15, '9.3'+cm) + txt((b+c)/2+15, y-18, '1'+cm);
+      return { html: svgWrap(194, title, body), caption: title };
     }
     if (id === 'c9-2-example-2-14' || id === 'c9-2-example-2-15') {
       const is14 = id === 'c9-2-example-2-14';
       const title = ta ? 'தொடர் உருப்பெருக்க எண்கோடு' : 'Successive magnification number line';
+      // Each row divides its interval into ten equal parts. Label only the
+      // endpoints and the selected subinterval so the labels fit on phones.
       const stages = is14
-        ? [['4', '4.8', '4.9', '5'], ['4.80', '4.86', '4.87', '4.90'], ['4.860', '4.863', '4.865', '4.870']]
-        : [['3', '3.4', '3.5', '4'], ['3.40', '3.45', '3.46', '3.50'], ['3.4540', '3.4545', '3.4547', '3.4550']];
+        ? [[4,0,8,9], [4.8,1,6,7], [4.86,2,3]]
+        : [[3,0,4,5], [3.4,1,5,6], [3.45,2,4,5], [3.454,3,5]];
       let body = '';
-      stages.forEach((row, idx) => {
-        const y = 36 + idx * 54;
-        body += line(36, y, 324, y, `stroke="${edge}"`);
-        [36, 160, 224, 324].forEach((x, j) => {
-          body += line(x, y - 6, x, y + 6, `stroke="${j === 1 && idx === 2 ? accent : ink}"`);
-          body += txt(x, y + 18, row[j]);
-        });
+      stages.forEach(([start, decimals, ...selection], idx) => {
+        const y = 33 + idx * 62;
+        const x = tick => 36 + 28.8 * tick;
+        body += line(x(0), y, x(10), y);
+        if (selection.length === 2) body += line(x(selection[0]),y,x(selection[1]),y,`stroke="${accent}" stroke-width="4"`);
+        for (let tick = 0; tick <= 10; tick++) {
+          const selected = selection.includes(tick);
+          body += line(x(tick), y-5, x(tick), y+5, `stroke="${selected ? accent : ink}"`);
+          if (tick === 0 || tick === 10 || selected) {
+            const value = (start + tick * 10 ** (-decimals-1)).toFixed(decimals+1);
+            const labelY = selected && (tick === selection[1] || tick >= 8) ? y-17 : y+19;
+            body += txt(x(tick),labelY,value);
+          }
+        }
       });
-      return { html: svgWrap(180, title, body), caption: title };
+      return { html: svgWrap(stages.length * 62, title, body), caption: title };
     }
 
-    // Chapter 4 Geometry & Constructions
-    if (id.startsWith('c9-4-example-4-')) {
-      const n = Number(id.split('-').pop());
-      const title = ta ? `வடிவியல் படம் 4.${n}` : `Geometry diagram 4.${n}`;
-      if (n <= 4) {
-        let body = `<polygon points="88,48 296,48 256,156 48,156" fill="${shade}" stroke="${edge}"/>`;
-        body += txt(76, 36, 'A') + txt(308, 36, 'B') + txt(266, 170, 'C') + txt(38, 170, 'D');
-        if (n === 1) body += line(88, 48, 180, 108, `stroke="${accent}"`) + line(296, 48, 180, 108, `stroke="${accent}"`) + txt(180, 122, 'P (90°)');
-        if (n === 2) body += line(192, 48, 152, 156, `stroke="${accent}"`) + line(88, 48, 256, 156) + txt(192, 34, 'P') + txt(152, 170, 'Q');
-        if (n === 3) body += line(88, 48, 256, 156, `stroke="${accent}"`) + txt(106, 70, '60°');
-        if (n === 4) body += line(88, 48, 256, 156) + line(296, 48, 48, 156) + txt(172, 102, 'O') + txt(110, 130, 'P') + txt(234, 74, 'Q');
-        return { html: svgWrap(192, title, body), caption: title };
-      }
-      if (n >= 5 && n <= 11) {
-        let body = circle(180, 104, 68, `stroke="${edge}"`) + circle(180, 104, 2.5, `fill="${ink}"`) + txt(180, 92, 'O');
-        if (n === 5) body += line(122, 140, 238, 140, `stroke="${accent}"`) + line(180, 104, 180, 140) + line(180, 104, 122, 140) + txt(112, 146, 'A') + txt(248, 146, 'B') + txt(180, 154, 'C') + txt(140, 114, '12');
-        else if (n === 6) body += circle(180, 104, 42, `stroke="${accent}"`) + line(122, 132, 238, 132) + line(180, 104, 180, 132, 'stroke-dasharray="4 3"') + txt(112, 136, 'A') + txt(146, 144, 'C') + txt(180, 144, 'M') + txt(214, 144, 'D') + txt(248, 136, 'B');
-        else if (n >= 7 && n <= 9) body += line(180, 104, 124, 142) + line(180, 104, 236, 142) + line(180, 36, 124, 142, `stroke="${accent}"`) + line(180, 36, 236, 142, `stroke="${accent}"`) + txt(180, 24, n === 9 ? 'P' : 'B/Q') + txt(114, 148, n === 9 ? 'Q' : 'A') + txt(246, 148, n === 9 ? 'R' : 'C');
-        else body += `<polygon points="124,64 236,64 244,138 118,144" fill="${shade}" stroke="${accent}"/>` + txt(114, 54, 'P') + txt(246, 54, 'Q') + txt(254, 144, 'R') + txt(108, 148, 'S');
-        return { html: svgWrap(200, title, body), caption: title };
-      }
-      // Constructions 4.12–4.15
-      let body = `<polygon points="72,162 288,162 196,42" fill="${shade}" stroke="${edge}"/>`;
-      const labels = n <= 13 ? ['P', 'Q', 'R'] : ['A', 'B', 'C'];
-      body += txt(58, 168, labels[0]) + txt(302, 168, labels[1]) + txt(196, 28, labels[2]);
-      if (n === 12) body += line(72, 162, 242, 102, `stroke="${accent}"`) + line(196, 42, 180, 162, `stroke="${accent}"`) + circle(185, 122, 3.5, `fill="${accent}"`) + txt(198, 126, 'G');
-      if (n === 13) body += line(196, 42, 196, 162, `stroke="${accent}"`) + line(72, 162, 232, 90, `stroke="${accent}"`) + circle(196, 106, 3.5, `fill="${accent}"`) + txt(210, 106, 'H');
-      if (n === 14) body += circle(180, 114, 108, `stroke="${accent}" stroke-dasharray="5 4"`) + circle(180, 114, 3.5, `fill="${accent}"`) + txt(194, 114, 'S');
-      if (n === 15) body += circle(186, 124, 38, `stroke="${accent}"`) + circle(186, 124, 3.5, `fill="${accent}"`) + txt(198, 122, 'I');
-      return { html: svgWrap(210, title, body), caption: title };
-    }
-
-    // Chapter 5 geometry diagrams (5.13, 5.14, 5.20)
-    if (id === 'c9-5-example-5-13') {
-      const title = ta ? 'இணைகரம் ABCD மூலைவிட்டங்கள்' : 'Parallelogram ABCD with vertices';
-      let body = `<polygon points="96,46 284,46 244,146 56,146" fill="${shade}" stroke="${edge}"/>` +
-        line(96, 46, 244, 146, 'stroke-dasharray="4 3"') + line(284, 46, 56, 146, 'stroke-dasharray="4 3"') +
-        txt(82, 32, 'A(x, 3)') + txt(298, 32, 'B(6, y)') + txt(258, 162, 'C(8, 2)') + txt(44, 162, 'D(9, 4)');
-      return { html: svgWrap(184, title, body), caption: title };
-    }
-    if (id === 'c9-5-example-5-14') {
-      const title = ta ? 'AB-ஐ நான்கு சமபாகங்களாகப் பிரிக்கும் புள்ளிகள்' : 'Four equal parts of segment AB';
-      let body = line(40, 82, 320, 82, `stroke="${edge}"`);
-      [['A(−11,4)', 40], ['P(−6,5)', 110], ['Q(−1,6)', 180], ['R(4,7)', 250], ['B(9,8)', 320]].forEach(([lbl, x], i) => {
-        body += circle(x, 82, 3.5, `fill="${i === 0 || i === 4 ? edge : accent}"`) + txt(x, i % 2 ? 58 : 106, lbl);
-      });
-      return { html: svgWrap(140, title, body), caption: title };
-    }
-    if (id === 'c9-5-example-5-20') {
-      const title = ta ? 'முக்கோணம் ABC-இன் நடுக்கோட்டு மையம் G(8, −1)' : 'Centroid G(8, −1) of triangle ABC';
-      let body = `<polygon points="78,150 282,150 196,42" fill="${shade}" stroke="${edge}"/>` +
-        circle(185, 114, 3.5, `fill="${accent}"`) + txt(198, 114, 'G(8, −1)') +
-        txt(62, 164, 'A(6, −1)') + txt(296, 164, 'B(8, 3)') + txt(196, 26, 'C(10, −5)');
-      return { html: svgWrap(184, title, body), caption: title };
+    const geometryExample = /^c9-4-example-4-([1-9]|1[0-5])$/.exec(id);
+    if (geometryExample) {
+      const n = Number(geometryExample[1]);
+      const caption = ta ? `வடிவியல் படம் 4.${n}` : `Geometry diagram 4.${n}`;
+      return { html: geometryFigure(n, ta), caption };
     }
 
     // Chapter 6 Trigonometry triangles
@@ -258,30 +367,49 @@
 
     // Chapter 7 Mensuration
     if (id === 'c9-7-example-7-2') {
-      const title = ta ? 'சம சுற்றளவு கொண்ட மூன்று முக்கோண மனைகள்' : 'Three triangular plots of perimeter 120 m';
-      const tri = (pts, labels) => `<polygon points="${pts}" fill="${shade}" stroke="${edge}"/>` + labels.map(([x, y, t]) => txt(x, y, t)).join('');
-      let body = tri('24,126 104,126 104,46', [[64, 140, '30'], [118, 86, '40'], [54, 78, '50']]) +
-        tri('140,126 226,126 176,48', [[183, 140, '35'], [148, 82, '40'], [212, 82, '45']]) +
-        tri('254,126 336,126 295,55', [[295, 140, '40'], [264, 86, '40'], [326, 86, '40']]);
-      return { html: svgWrap(164, title, body), caption: title };
+      const title = ta ? '120 மீ சுற்றளவு கொண்ட மூன்று முக்கோண மனைகள். பக்கங்களின் நீளம் மீட்டரில்.'
+        : 'Three triangular plots of perimeter 120 m. Side lengths in metres.';
+      const scale = 2;
+      const baseY = 116;
+      const plot = (center, base, left, right) => {
+        // Recover the apex by intersecting circles of radii left and right.
+        const run = (base ** 2 + left ** 2 - right ** 2) / (2 * base);
+        const height = Math.sqrt(left ** 2 - run ** 2);
+        const a = [center - scale * base / 2, baseY];
+        const b = [center + scale * base / 2, baseY];
+        const c = [a[0] + scale * run, baseY - scale * height];
+        return polygon([a, b, c]) + at(midpoint(a, b), 0, 17, base)
+          + at(midpoint(a, c), -12, 1, left) + at(midpoint(b, c), 12, -5, right);
+      };
+      const body = plot(62, 40, 30, 50) + plot(180, 40, 35, 45) + plot(298, 40, 40, 40);
+      return { html: svgWrap(152, title, body), caption: title };
     }
     if (id === 'c9-7-example-7-3') {
-      const title = ta ? 'சாய்சதுர வயல் (பக்கம் 100 மீ, மூலைவிட்டம் 120 மீ)' : 'Rhombus field (side 100 m, diagonal 120 m)';
-      let body = `<polygon points="180,32 292,102 180,172 68,102" fill="${shade}" stroke="${edge}"/>` +
-        line(68, 102, 292, 102, `stroke="${accent}"`) +
-        txt(180, 90, ta ? '120 மீ' : '120 m') + txt(110, 56, ta ? '100 மீ' : '100 m') + txt(250, 56, ta ? '100 மீ' : '100 m');
-      return { html: svgWrap(192, title, body), caption: title };
+      const title = ta ? 'சாய்சதுர வயல் ABCD' : 'Rhombus field ABCD';
+      const unit = ta ? ' மீ' : ' m';
+      // The bisected diagonals make a 60–80–100 right triangle at each corner.
+      const a = [114, 109], b = [180, 197], c = [246, 109], d = [180, 21];
+      const body = polygon([a, b, c, d]) + segment(a, c, `stroke="${accent}"`)
+        + at(a, -15, 0, 'A') + at(b, 0, 14, 'B') + at(c, 15, 0, 'C') + at(d, 0, -13, 'D')
+        + at(midpoint(a, c), 0, -13, '120' + unit) + at(midpoint(a, b), -26, 5, '100' + unit);
+      return { html: svgWrap(239, title, body, '0 -12 360 239'), caption: title };
     }
-    if (id === 'c9-7-example-7-4' || id === 'c9-7-example-7-6' || id === 'c9-7-example-7-8' || id === 'c9-7-example-7-13') {
-      const title = ta ? 'கனசதுரம் / கனசெவ்வகப் படம்' : 'Cuboid / Cube diagram';
+    if (/^c9-7-example-7-(?:4|6|8|12|13)$/.test(id)) {
+      const carton = id === 'c9-7-example-7-12';
+      const title = carton
+        ? (ta ? 'அட்டைப்பெட்டியின் அளவுகள்' : 'Dimensions of the carton')
+        : (ta ? 'கனசதுரம் / கனசெவ்வகப் படம்' : 'Cuboid / Cube diagram');
       let body = rect(88, 68, 148, 92, `fill="${shade}" stroke="${edge}"`) +
         `<polyline points="88,68 128,36 276,36 276,128 236,160" stroke="${edge}"/>` +
         line(236, 68, 276, 36, `stroke="${edge}"`);
       if (id === 'c9-7-example-7-4') body += txt(162, 174, ta ? '7.5 மீ' : '7.5 m') + txt(268, 152, ta ? '3 மீ' : '3 m') + txt(68, 114, ta ? '5 மீ' : '5 m');
       if (id === 'c9-7-example-7-6') body += txt(162, 174, ta ? '5 செ.மீ' : '5 cm') + txt(68, 114, ta ? '5 செ.மீ' : '5 cm');
       if (id === 'c9-7-example-7-8') body += line(162, 68, 162, 160, 'stroke-dasharray="4 3"') + txt(125, 174, '7') + txt(199, 174, '7') + txt(68, 114, '7');
+      if (carton) body += txt(162, 174, ta ? '1 மீ' : '1 m') +
+        txt(280, 153, ta ? '88 செ.மீ' : '88 cm') + txt(49, 114, ta ? '63 செ.மீ' : '63 cm');
       if (id === 'c9-7-example-7-13') body += txt(162, 174, ta ? '10 செ.மீ' : '10 cm') + txt(64, 114, ta ? '10 செ.மீ' : '10 cm');
-      return { html: svgWrap(194, title, body), caption: title };
+      const scaleNote = ta ? 'அளவுப்படி வரையப்படவில்லை.' : 'Diagram not drawn to scale.';
+      return { html: svgWrap(194, title, body), caption: title + ' · ' + scaleNote };
     }
 
     const plot = window.TriggleG9WorkedExamplePlots?.get(item?.id);

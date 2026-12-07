@@ -120,7 +120,6 @@
         <div id="questionTrack" class="ver-question-track" aria-hidden="true"><span></span></div>
         <div class="ver-question-meta"><span id="difficultyIndicator" class="difficulty-indicator" hidden></span><span id="solutionReview" class="solution-review" hidden>Solution review pending</span></div>
         <div id="questionText" class="question-text" tabindex="0">Loading a step-by-step explanation.</div>
-        <div class="answer-box" id="answerBox" hidden><div><span class="answer-sparkle" aria-hidden="true">✧</span><b data-i18n="finalAnswer">Final answer</b></div><div id="answerText" class="math-answer"></div></div>
         <figure class="inline-figure" id="inlineFigure" hidden><button type="button" id="inlineFigureOpen" class="inline-figure-open" aria-label="Enlarge diagram" aria-haspopup="dialog" aria-controls="figureDialog" aria-describedby="inlineFigureVisual inlineFigureCaption"><span class="inline-figure-visual" id="inlineFigureVisual"></span><span class="inline-figure-action" data-i18n="expandFigure">Enlarge diagram</span></button><figcaption id="inlineFigureCaption">Diagram reconstructed from the measurements stated in the question.</figcaption></figure>
         
         <div class="ver-question-tools">
@@ -129,8 +128,10 @@
           <button type="button" id="chapter8QuestionConcept" class="g10ch8-concept-link" hidden><span data-ver-icon="concept" aria-hidden="true"></span><span></span></button>
           <button type="button" id="figureBtn" class="figure-button" aria-haspopup="dialog" aria-controls="figureDialog" hidden><span data-ver-icon="figure" aria-hidden="true"></span><span data-i18n="diagram">Figure</span></button>
         </div>
-        <div class="steps-region" id="stepsRegion" role="region" tabindex="0" aria-label="Solution"><div id="quickSteps" aria-label="Solution"><div class="lesson-divider"><span data-i18n="stepByStep">Solution</span><span class="step-count" id="stepCount">All steps</span></div>
+        <div class="steps-region" id="stepsRegion" role="region" tabindex="0" aria-label="Solution"><div id="quickSteps" aria-label="Solution"><div class="lesson-divider"><span id="solutionHeading" data-i18n="stepByStep">Solution</span><span class="step-count" id="stepCount">All steps</span></div>
         <ol class="steps" id="stepsList" aria-label="Worked solution"></ol></div></div>
+        <section class="answer-box" id="answerBox" aria-labelledby="finalAnswerHeading" hidden><h2 id="finalAnswerHeading"><span class="answer-sparkle" aria-hidden="true">✓</span><span data-i18n="finalAnswer">Final answer</span></h2><div id="answerText" class="math-answer"></div></section>
+        <details id="workedExampleDeep" hidden><summary id="workedExampleDeepLabel">Understand Deeply</summary><ol class="steps" id="workedExampleDeepSteps"></ol></details>
         
         <div id="visualLessonAction" class="vl-launch" hidden>
           <button type="button" id="visualLessonBtn" class="vl-launch-button" aria-haspopup="dialog" aria-controls="visualLessonDialog"><span aria-hidden="true">▶</span> <span id="visualLessonBtnLabel">Check out the video explanation</span></button>

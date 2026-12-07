@@ -127,7 +127,7 @@
     // Example 1.3
     {
       n: 3,
-      ref: makeRef(7, 13, 7, 13),
+      ref: makeRef(7, 13, 8, 14),
       title: {
         en: 'Cardinal Number of a Finite Set',
         ta: 'முடிவுறு கணத்தின் ஆதி எண்'
@@ -439,7 +439,7 @@
     // Example 1.10
     {
       n: 10,
-      ref: makeRef(13, 19, 14, 20),
+      ref: makeRef(13, 19, 15, 21),
       title: {
         en: 'Complement of a Set',
         ta: 'கணத்தின் நிரப்பி'
@@ -480,7 +480,7 @@
     // Example 1.11
     {
       n: 11,
-      ref: makeRef(14, 20, 15, 21),
+      ref: makeRef(14, 20, 16, 22),
       title: {
         en: 'Union of Two Sets via Venn Diagram',
         ta: 'வென்படம் மூலம் இரு கணங்களின் சேர்ப்பு'
@@ -522,7 +522,7 @@
     // Example 1.12
     {
       n: 12,
-      ref: makeRef(15, 21, 16, 22),
+      ref: makeRef(15, 21, 17, 23),
       title: {
         en: 'Intersection of Sets Given in Set-Builder Form',
         ta: 'கணக்கட்டமைப்பு முறையிலுள்ள கணங்களின் வெட்டு'
@@ -569,7 +569,7 @@
     // Example 1.13
     {
       n: 13,
-      ref: makeRef(15, 21, 16, 22),
+      ref: makeRef(15, 21, 17, 23),
       title: {
         en: 'Intersection with the Empty Set',
         ta: 'வெற்றுக் கணத்துடன் வெட்டு'
@@ -610,7 +610,7 @@
     // Example 1.14
     {
       n: 14,
-      ref: makeRef(16, 22, 17, 23),
+      ref: makeRef(16, 22, 18, 24),
       title: {
         en: 'Difference of Two Sets A − B and B − A',
         ta: 'இரு கணங்களின் வித்தியாசம் A − B மற்றும் B − A'
@@ -657,7 +657,7 @@
     // Example 1.15
     {
       n: 15,
-      ref: makeRef(16, 22, 17, 23),
+      ref: makeRef(16, 22, 19, 25),
       title: {
         en: 'Symmetric Difference A Δ B',
         ta: 'கணங்களின் சமச்சீர் வித்தியாசம் A Δ B'
@@ -704,7 +704,7 @@
     // Example 1.16
     {
       n: 16,
-      ref: makeRef(17, 23, 18, 24),
+      ref: makeRef(17, 23, 19, 25),
       title: {
         en: 'Representing A Δ B through Venn Diagrams',
         ta: 'வென்படம் மூலம் A Δ B-ஐக் குறித்தல்'
@@ -746,7 +746,7 @@
     // Example 1.17
     {
       n: 17,
-      ref: makeRef(17, 23, 18, 24),
+      ref: makeRef(17, 23, 19, 25),
       title: {
         en: 'Reading Set Operations from a Venn Diagram',
         ta: 'வென்படத்திலிருந்து கணச் செயல்களின் உறுப்புகளை எழுதுதல்'
@@ -794,7 +794,7 @@
     // Example 1.18
     {
       n: 18,
-      ref: makeRef(17, 23, 18, 24),
+      ref: makeRef(17, 23, 20, 26),
       title: {
         en: 'Shading Complement Regions in Venn Diagrams',
         ta: 'வென்படங்களில் நிரப்பிக் கணங்களை நிழலிடுதல்'
@@ -895,7 +895,7 @@
     // Example 1.20
     {
       n: 20,
-      ref: makeRef(21, 27, 23, 29),
+      ref: makeRef(21, 27, 24, 30),
       title: {
         en: 'Associative Property of Intersection of Sets',
         ta: 'கணங்களின் வெட்டின் சேர்ப்புப் பண்பு'
@@ -1662,7 +1662,7 @@
       diagram: { kind: 'venn', example: '1.35' },
       dataTable: {
         headers: ['Magazine', 'Do not subscribe', 'Subscribe'],
-        headersTa: ['இதழ்', 'வாங்காதவர்கள்', 'வாங்குபவர்கள்'],
+        ta: { headers: ["இதழ்", "வாங்காதவர்கள்", "வாங்குபவர்கள்"] },
         rows: [
           ['A', 75, 125],
           ['B', 100, 100],
