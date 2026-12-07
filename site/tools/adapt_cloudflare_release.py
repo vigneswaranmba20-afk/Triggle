@@ -177,29 +177,6 @@ def adapt(root):
     head = head.replace(LEGACY + "index.html", PRIMARY).replace(LEGACY, PRIMARY)
     head = head.replace("location.replace('./index.html')", "location.replace('./')")
     body = body.replace('href="./index.html', 'href="./')
-    # Exam references belong to the public website. The shared Android shell
-    # and sync assets build independently of this Cloudflare adaptation.
-    exam_references = (site / "exam-papers/textbook-references.js").read_text(encoding="utf-8")
-    catalogue = json.loads((site / "exam-papers/intelligence.json").read_text())
-    exam_papers = json.loads((site / "exam-papers/manifest.json").read_text())["papers"]
-    papers_by_id = {p["id"]: p for p in exam_papers}
-    main_by_year = {p["year"]: p for p in exam_papers if not p["session"]["code"].lower().endswith("-supp")}
-    references = {}
-    for row in sorted(catalogue["questions"], key=lambda r: -r["year"]):
-        match = row.get("relationship", {})
-        if match.get("kind") == "exact":
-            paper = papers_by_id[row["paperId"]] if "paperId" in row else main_by_year[row["year"]]
-            references.setdefault(match["id"], {
-                "id": row["id"], "paper": f'{row["year"]}-{paper["session"]["code"].lower()}',
-                "marks": row["marks"], "session": paper["session"],
-            })
-    token = "/* VERIFIED_EXAM_REFERENCES */ {}"
-    assert exam_references.count(token) == 1
-    exam_references = exam_references.replace(token, json.dumps(references, ensure_ascii=False, separators=(",", ":")))
-    assert "</script" not in exam_references.lower()
-    author = '<meta name="author"'
-    assert author in head
-    head = head.replace(author, f"<script>\n{exam_references}</script>\n{author}", 1)
     assert "./site/index.html" in root_html
     root_html = root_html.replace(MIRROR_META + "\n", "").replace(MIRROR_META, "")
     root_html = root_html.replace("./site/index.html", "./site/")

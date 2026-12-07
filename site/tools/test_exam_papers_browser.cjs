@@ -102,11 +102,6 @@ function expectedExamRecords() {
   return records;
 }
 
-function chapterOrder(a, b) {
-  return a.marks - b.marks || b.year - a.year ||
-    a.number.localeCompare(b.number, 'en', { numeric: true }) || a.id.localeCompare(b.id);
-}
-
 async function checkHome(page, locale) {
   const label = page.locator('#epHomeLabel');
   assert.equal(await label.isVisible(), true, 'Visible Home label on ' + page.url());
@@ -171,81 +166,9 @@ async function checkChapterPayloads(page, url) {
   assert((await requested()).includes('/site/exam-papers/papers/2026.json'));
   assert((await requested()).every(asset => !allData.includes(asset) && !/\/papers\/202[2-5]\.json$/.test(asset)));
   await page.goto(url + '?lang=en&view=chapters');
-  await page.locator('.discover-chapter').first().waitFor();
-  const overview = await requested();
-  assert(overview.includes('/site/exam-papers/chapters/overview.json'));
-  assert(!overview.some(url => allData.includes(url) || /\/chapters\/\d+\.json$/.test(url)),
-    'Chapter overview must not fetch question bodies');
-  await page.locator('[data-exam-id="chapter-1"]').click();
-  const examples = ['tn-g10-2026-q01', 'tn-g10-2025-q01'];
-  const accessibleNames = [];
-  for (const id of examples) {
-    const card = page.locator('a[data-exam-id="' + id + '"]');
-    await card.waitFor();
-    const name = await card.getAttribute('aria-label');
-    assert(name.includes('Question 1') && name.includes(id.split('-')[2]), 'Exam number and session in card name');
-    accessibleNames.push(name);
-  }
-  assert.notEqual(accessibleNames[0], accessibleNames[1], 'Distinct task previews for repeated paper numbers');
-  const chapter = await requested();
-  assert(chapter.includes('/site/exam-papers/chapters/1.json'));
-  assert(!chapter.some(url => allData.includes(url) || /\/chapters\/[2-8]\.json$/.test(url)),
-    'Only the selected chapter body should be requested');
-}
-
-async function checkFilters(page, url, expected) {
-  const chapter = expected.find(q => q.marks === 5).chapter;
-  const inChapter = expected.filter(q => q.chapter === chapter);
-  const five = inChapter.filter(q => q.marks === 5).sort(chapterOrder);
-  await page.goto(url + '?' + new URLSearchParams({ lang:'en', view:'chapters', chapter }));
-  const markLink = page.locator('a[href*="marks=5"]:not([data-exam-id])').first();
-  await markLink.press('Enter');
-  let cards = page.locator('[data-exam-id^="tn-g10-"], [data-exam-id^="tn-dge-g10-"]');
-  const displayedIds = () => cards.evaluateAll(els => els.map(el => el.dataset.examId));
-  assert.deepEqual(await displayedIds(), five.map(q => q.id));
-  assert(Number((await cards.first().boundingBox()).y) < 800, 'First question preview visible on phone');
-  const select = page.locator('#epYear');
-  const chosenYear = five.find(q => five.filter(row => row.year === q.year).length >= 2)?.year;
-  assert(chosenYear, 'Expected two 5-mark questions to test filtered adjacency');
-  await select.selectOption(String(chosenYear));
-  const filtered = five.filter(q => q.year === chosenYear);
-  assert.deepEqual(await displayedIds(), filtered.map(q => q.id));
-  const chosen = cards.nth(1);
-  await chosen.scrollIntoViewIfNeeded();
-  const offset = await page.evaluate(() => scrollY);
-  await chosen.press('Enter');
-  const requested = () => new URL(page.url()).searchParams;
-  assert.equal(requested().get('marks'), '5');
-  assert.equal(requested().get('year'), String(chosenYear));
-  assert.equal(requested().get('question'), filtered[1].id);
-  const previous = page.locator('[rel="prev"]');
-  assert.equal(await previous.count(), 2, 'Previous at top and bottom');
-  for (const url of await previous.evaluateAll(els => els.map(el => el.href))) {
-    const p = new URL(url).searchParams;
-    assert.equal(p.get('marks'), '5');
-    assert.equal(p.get('year'), String(chosenYear));
-    assert.equal(p.get('question'), filtered[0].id);
-    assert.equal(p.has('answer'), false);
-  }
-  await previous.first().click();
-  assert.equal(requested().get('question'), filtered[0].id);
-  await page.goBack();
-  assert.equal(requested().get('question'), filtered[1].id);
-  await page.goBack();
-  await page.waitForFunction(id => document.activeElement?.dataset.examId === id, filtered[1].id);
-  assert.deepEqual(await displayedIds(), filtered.map(q => q.id));
-  assert(Math.abs(offset - await page.evaluate(() => scrollY)) <= 2, 'Restore the same scroll position');
-  await page.getByRole('link', {name:'Clear filters', exact:true}).click();
-  assert.deepEqual(await displayedIds(), inChapter.sort(chapterOrder).map(q => q.id));
-
-  // All five offered sessions currently contain every marks band offered by
-  // this chapter. A bookmarked year outside the catalogue exercises no results.
-  const missingYear = Math.min(...expected.map(q => q.year)) - 1;
-  await page.goto(url + '?' + new URLSearchParams({lang:'en',view:'chapters',chapter,marks:5,year:missingYear}));
-  await page.getByRole('link', {name:'Clear filters', exact:true}).first().waitFor();
-  assert.equal(await cards.count(), 0);
-  await page.getByRole('link', {name:'Clear filters', exact:true}).first().press('Enter');
-  assert.equal(await cards.count(), inChapter.length);
+  await page.locator('.ep-card').first().waitFor();
+  assert(!new URL(page.url()).searchParams.has('view'));
+  assert(!(await requested()).some(asset => allData.includes(asset) || /\/chapters\/\d+/.test(asset)));
 }
 
 (async () => {
@@ -458,47 +381,25 @@ async function checkFilters(page, url, expected) {
           }
 
           for (const item of index.practice) {
-            await page.goto(url + '?' + new URLSearchParams({ lang: locale, view: 'chapters', question: item.id, answer: '1' }));
-            await page.locator('#epSolution').waitFor();
-            assert.equal(await page.locator('.katex').count(), 5);
-            assert.equal(await page.locator('[data-math-error]').count(), 0);
-            if (item.figure) {
-              await page.locator('.ep-figure summary').click();
-              const graphic = page.locator('.ep-figure img');
-              assert.match(await graphic.getAttribute('alt'), locale === 'ta' ? /வட்டங்கள்/ : /Circles/);
-              await graphic.evaluate(img => img.decode());
-              assert.equal(await graphic.isVisible(), true);
-            }
-            await visibleFits(page, width);
+            await page.goto(url + '?' + new URLSearchParams({ lang: locale, view: 'chapters', question: item.id }));
+            await page.locator('.ep-card').first().waitFor();
+            assert.equal(new URL(page.url()).searchParams.get('question'), null);
           }
+          assert.equal(await page.locator('#epPathways, .discover-chapter').count(), 0);
         }
 
         if (width === 390) {
-          await page.goto(url + '?lang=en');
-          await page.getByRole('link', { name: 'Practise by Chapter' }).click();
-          await page.locator('.discover-chapter').first().waitFor();
-          assert.equal(await page.locator('.discover-chapter').count(), 8);
           for (const locale of ['en', 'ta']) {
             const actual = [];
-            for (let chapter = 1; chapter <= 8; chapter++) {
-              await page.goto(url + '?' + new URLSearchParams({ lang: locale, view: 'chapters', chapter }));
-              const cards = page.locator('[data-exam-id^="tn-g10-"], [data-exam-id^="tn-dge-g10-"]');
-              await cards.first().waitFor();
-              await checkHome(page, locale);
-              const ids = await cards.evaluateAll(els => els.map(el => el.dataset.examId));
-              assert.deepEqual(ids, expected.filter(q => q.chapter === chapter).sort(chapterOrder).map(q => q.id));
-              actual.push(...ids);
+            for (const paper of manifest.papers) {
+              const route = paper.id.slice('tn-dge-g10-'.length, -'-maths'.length);
+              await page.goto(url + '?' + new URLSearchParams({lang:locale, paper:route}));
+              await page.locator('.ep-question-link').first().waitFor();
+              actual.push(...await page.locator('.ep-question-link').evaluateAll(rows => rows.map(r => r.dataset.examId)));
             }
-            assert.deepEqual(actual.sort(), expectedIds, 'All source IDs reachable from chapter lists in ' + locale);
+            assert.deepEqual(actual.sort(), [...published].sort(), 'Every worked ID is reachable by paper');
           }
-          await page.goto(url + '?lang=en&view=chapters&chapter=1');
-          await page.getByRole('link', { name: 'All chapters', exact: true }).first().click();
-          await page.locator('.discover-chapter').first().waitFor();
-          assert.equal(await page.locator('.discover-chapter').count(), 8);
-          assert.equal(new URL(page.url()).searchParams.has('chapter'), false);
-          await checkHome(page, 'en');
           await checkChapterPayloads(page, url);
-          await checkFilters(page, url, expected);
           await page.goto(url + '?lang=ta&paper=2025-mar&question=bad');
           await page.locator('#epContent a').first().click();
           await page.locator('.ep-card').first().waitFor();
@@ -546,12 +447,12 @@ async function checkFilters(page, url, expected) {
           }
           await page.goto(srv.origin + '/site/?class=10&question=c10-1-1-6-q8&lang=en');
           await page.locator('body:not(.ver-starting)').waitFor();
-          const reference = page.getByRole('link', { name: 'Asked in March 2026 · 1 mark' });
+          await page.locator('#textbookExamReference summary').first().click();
+          const reference = page.locator('#textbookExamReference a[href*="tn-g10-2026-q01"]');
           await reference.click();
           await page.locator('.ep-prompt').waitFor();
           assert.equal(new URL(page.url()).searchParams.get('question'), 'tn-g10-2026-q01');
-          await page.locator('.ep-source summary').click();
-          await page.getByRole('link', { name: 'Open textbook question' }).click();
+          await page.getByRole('link', { name: /Exact textbook match/ }).click();
           assert.equal(new URL(page.url()).searchParams.get('question'), 'c10-1-1-6-q8');
           await page.goto(srv.origin + '/site/?class=10&question=c10-1-1-5-q8&lang=en');
           await page.locator('body:not(.ver-starting)').waitFor();
@@ -642,20 +543,13 @@ async function checkFilters(page, url, expected) {
             formula.scrollWidth <= formula.clientWidth + 1 || formula.tabIndex === 0));
         }
       }
-      // A partial fetch failure in a bookmarked chapter retains the actual language and filters.
-      let failChapter = true;
-      await page.route(/\/chapters\/1\.json(?:\?|$)/, route => failChapter ? route.abort() : route.continue());
-      await page.goto(url + '?lang=ta&view=chapters&chapter=1&marks=5');
-      await page.getByRole('alert').waitFor();
-      assert.equal(await page.locator('[data-exam-id]').count(), 0);
-      failChapter = false;
-      await page.getByRole('button', {name:'மீண்டும் முயலவும்'}).click();
-      await page.locator('[data-exam-id^="tn-g10-"]').first().waitFor();
+      await page.goto(url + '?lang=ta&view=chapters&chapter=1&marks=5&question=tn-g10-2026-q01');
+      await page.locator('[data-question-id="tn-g10-2026-q01"]').waitFor();
+      assert.equal(new URL(page.url()).searchParams.get('paper'), '2026-mar');
+      assert.equal(new URL(page.url()).searchParams.get('chapter'), null);
       assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
-      assert.equal(new URL(page.url()).searchParams.get('marks'), '5');
-      assert.equal(new URL(page.url()).searchParams.get('chapter'), '1');
       await recovery.close();
-      console.log('PASS Grade 10 examination reader, all source IDs and languages, chapter filters, 8 viewports, 200% text, recovery, reference links and Grade 12 access');
+      console.log('PASS Grade 10 examination reader, all source IDs and languages, legacy bookmarks, 8 viewports, 200% text, recovery, reference links and Grade 12 access');
     } finally {
       await browser.close();
       await srv.close();

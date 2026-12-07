@@ -705,6 +705,8 @@ function question(q,keepOpen=false){
     questionNav(q,true)
   );
   const prompt=el('article','','card prompt');prompt.append(...q.prompt.map(paragraph));root.append(prompt);
+  const echo = window.TriggleEcho.render(q.id, 12, lang, '../exam-papers/');
+  if(echo)root.append(echo);
   if(q.options)root.append(...answerOptions(q));
   const quick=section(T('Quick Solution','சுருக்கமான தீர்வு'),q.quick,'card quick');
   root.append(quick,answerSection(q.answer));

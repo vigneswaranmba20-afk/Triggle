@@ -181,6 +181,21 @@ async function checkMigration(browser, local) {
     await checkShell(page, base, 'g10-ch6', 'ta');
     assert.equal(new URL(page.url()).hash, '#reopen');
     await page.locator('#chapterSectionContent [data-detail-view]:not([hidden])').waitFor();
+    await context.setOffline(false);
+    const example = route(base,{class:10,question:'c10-5-example-5-1',lang:'ta'});
+    const worked = '[data-question-id="tn-dge-g10-2026-jul-supp-maths-q23"] #epSolution:not([hidden])';
+    const appearance = page.locator('#textbookExamReference a[href*="jul-supp-maths-q23"]');
+    await page.goto(example.href);
+    await page.locator('#textbookExamReference summary').click();
+    await appearance.click();
+    await page.locator(worked).waitFor();
+    await page.goBack();
+    await appearance.waitFor();
+    await context.setOffline(true);
+    await page.reload();
+    await appearance.click();
+    await page.locator(worked).waitFor();
+    assert.equal(await page.locator('html').getAttribute('lang'),'ta');
     console.log('PASS stale-worker migration, retained Grade 10 access, refreshed Grade 12 catalogue, and bilingual exam reload offline');
   } finally {
     await context.close();
