@@ -89,6 +89,8 @@ The 390 px captures show the modified textbook routes and the PDF-only overviews
 
 The ECHO browser suite exercises both languages at 320, 360, 375, 390, 412, 768 and 1440 CSS pixels. It verifies text-only tags, chronological ordering, occurrence deduplication, source-only historical tags, readability, placement, and retained regular tags. The examination browser tests check both PDF libraries and their preserved worked-answer routes. The Grade 10 staging build incorporates the ECHO resources into its release revision. The Class 12 build already hashes these resources into its reader revision.
 
+Local validation passed the full unit and curriculum suite, both examination browser suites, the Cloudflare release-format checks, all 69 native scan-page checks, and the Grade 10 and Grade 12 PWA migration checks. A separate Chromium run opened every tagged item in both languages on the staged build. All 472 visits across 236 items rendered the expected text with zero JavaScript errors or failed examination asset responses.
+
 ## Release record
 
 The screenshots are local browser evidence. The production deployment record follows the protected pull request, the main-branch GitHub quality run and its Cloudflare Pages mirror. [Pull request #608](https://github.com/vigneswaranmba20-afk/Triggle/pull/608)

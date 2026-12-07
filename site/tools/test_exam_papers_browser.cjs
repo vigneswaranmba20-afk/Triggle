@@ -362,6 +362,9 @@ async function checkChapterPayloads(page, url) {
                 const figure = frame.locator('.ep-figure');
                 if (!(await figure.evaluate(el => el.open))) await figure.locator('summary').press('Enter');
                 const graphic = figure.locator('img');
+                await graphic.scrollIntoViewIfNeeded();
+                const image = await graphic.elementHandle();
+                await page.waitForFunction(img => img.complete && img.naturalWidth > 0, image);
                 await graphic.evaluate(img => img.decode());
                 assert.equal(await graphic.isVisible(), true);
                 assert.equal(await graphic.getAttribute('alt'), (data.figure.alt || data.figure.description)[locale]);
