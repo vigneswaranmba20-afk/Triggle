@@ -112,7 +112,7 @@ async function checkSupplementarySession(browser, grade) {
       for (const [lang, label] of [['en', 'Supplementary'], ['ta', 'துணைத்தேர்வு']]) {
         await page.goto(route({ lang }));
         const cards = page.locator('.ep-card');
-        const card = cards.filter({ hasText: label });
+        const card = page.locator('.ep-card[data-year="2026"]').filter({ hasText: label });
         await card.waitFor();
         assert.equal(await cards.nth(1).textContent(), await card.textContent());
         assert.equal(await cards.first().getAttribute('data-year'), '2026');

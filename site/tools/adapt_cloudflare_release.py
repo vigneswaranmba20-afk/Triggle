@@ -106,10 +106,16 @@ def verify_maths_downloads(exam_dir):
                 folder = "papers" if grade == 10 else "g12"
                 pack = json.loads((exam_dir / folder / f"{session}.json").read_text(encoding="utf-8"))
                 rows = pack["index"]["questions"]
-                ids = {row["id"] for row in rows}
-                assert len(ids) == len(rows) > 0
-                assert all(row["id"].startswith(paper_id + "-q") and row["paperId"] == paper_id for row in rows)
-                assert ids == set(pack["index"]["solutions"]) == set(pack["prompts"]), f"Incomplete practice: {paper_id}"
+                if paper.get("pdfOnly"):
+                    assert pack.get("pdfOnly") is True, f"Expected pdfOnly flag in pack: {paper_id}"
+                    assert rows == [] and pack["index"]["solutions"] == {} and pack["prompts"] == {}, (
+                        f"pdfOnly pack must not carry partial practice: {paper_id}"
+                    )
+                else:
+                    ids = {row["id"] for row in rows}
+                    assert len(ids) == len(rows) > 0
+                    assert all(row["id"].startswith(paper_id + "-q") and row["paperId"] == paper_id for row in rows)
+                    assert ids == set(pack["index"]["solutions"]) == set(pack["prompts"]), f"Incomplete practice: {paper_id}"
             else:
                 assert session in main_sessions, f"Unexpected or duplicate Class {grade} main session: {session}"
                 main_sessions.remove(session)

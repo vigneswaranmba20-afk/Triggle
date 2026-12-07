@@ -438,9 +438,19 @@ def build(output, preview=False, check=False, clearance_path=None):
 
     projected = []
     for paper in manifest["papers"]:
-        rows = questions_by_paper[paper["id"]]
         public_fields = ("id", "grade", "year", "session", "examination", "language", "pageRange",
                          "officialSource", "mathsOnlyPdf", "verification", "marks", "durationMinutes", "durationLabel")
+        if paper.get("pdfOnly"):
+            projected.append({
+                **{key: paper[key] for key in public_fields},
+                "paperCode": paper["subject"]["code"],
+                "pdfOnly": True,
+                "total": 0,
+                "tasks": 0,
+                "worked": 0,
+            })
+            continue
+        rows = questions_by_paper[paper["id"]]
         meta = paper_meta.get(paper["id"], {})
         extra = {k: v for k, v in meta.items() if v}
         projected.append({**{key: paper[key] for key in public_fields}, **extra, **count(rows)})
@@ -449,7 +459,10 @@ def build(output, preview=False, check=False, clearance_path=None):
         chapter.update(count(rows))
     for item in projected:
         session = item["id"].removeprefix("tn-dge-g12-").removesuffix("-maths")
-        write(output / f"{session}.json", pack(questions_by_paper[item["id"]]), check)
+        if item.get("pdfOnly"):
+            write(output / f"{session}.json", {**pack([]), "pdfOnly": True}, check)
+        else:
+            write(output / f"{session}.json", pack(questions_by_paper[item["id"]]), check)
     for chapter in chapters:
         write(output / f"ch{chapter['id']}.json", pack([q for q in questions if q["chapter"] == chapter["id"]]), check)
     write(output / "manifest.json", {"papers": projected, "chapters": chapters, "draftPreview": preview}, check)

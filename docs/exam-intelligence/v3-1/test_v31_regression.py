@@ -182,6 +182,9 @@ def test_transcribed_questions_and_difficulty():
     for paper in manifest["papers"]:
         session = paper["id"].removeprefix("tn-dge-g12-").removesuffix("-maths")
         pack = json.loads((PUBLIC / f"{session}.json").read_text(encoding="utf-8"))
+        if paper.get("pdfOnly"):
+            assert pack.get("pdfOnly") is True and pack["index"]["questions"] == [], session
+            continue
         assert len(pack["index"]["questions"]) == 54, session
         for row in pack["index"]["questions"]:
             assert row.get("difficulty") in {"easy", "moderate", "challenging"}, row["id"]

@@ -137,10 +137,11 @@ def main():
             assert all(match["evidence"][k] > 0 for k in ("englishPdfPage", "tamilPdfPage"))
             by_id[eid]["relationship"] = {k: v for k, v in match.items() if k != "evidence"}
     expected = [str(i) for i in range(1, 43)] + ["43(a)", "43(b)", "44(a)", "44(b)"]
-    for paper in manifest_papers:
+    indexed_papers = [paper for paper in manifest_papers if not paper.get("pdfOnly")]
+    for paper in indexed_papers:
         pid = paper["id"]
         assert {r["number"] for r in questions if (r.get("paperId") or papers[r["year"]]["id"]) == pid} == set(expected), pid
-    assert len(by_id) == len(questions) == 46 * len(manifest_papers)
+    assert len(by_id) == len(questions) == 46 * len(indexed_papers)
     difficulty = json.loads((PRACTICE / "difficulty.json").read_text(encoding="utf-8"))
     assert set(difficulty) == set(by_id)
     for row in questions:
@@ -202,9 +203,13 @@ def main():
     paper_counts = {}
     for paper in sorted(manifest_papers, key=lambda row: row["year"]):
         paper_id = paper["id"]
-        group = questions_by_paper[paper_id]
         key = (paper_id.removeprefix("tn-dge-g10-").removesuffix("-maths")
                if paper_id.endswith("-supp-maths") else paper["year"])
+        if paper.get("pdfOnly"):
+            payloads[f"papers/{key}.json"] = {**pack([], []), "pdfOnly": True}
+            paper_counts[key] = {"total": 0, "worked": 0, "pdfOnly": True}
+            continue
+        group = questions_by_paper[paper_id]
         payloads[f"papers/{key}.json"] = pack(group, [])
         paper_counts[key] = {"total": len(group), "worked": sum(q["id"] in contract["available"] for q in group)}
     payloads["chapters/overview.json"] = dict(chapters=overview, papers=paper_counts)

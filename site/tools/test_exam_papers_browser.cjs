@@ -294,7 +294,8 @@ async function checkFilters(page, url, expected) {
           }
         }
       }
-      const statusCount = count => manifest.papers.filter(p => count(index.questions.filter(q => q.year === p.year && published.has(q.id)).length)).length;
+      const statusCount = count => manifest.papers.filter(p => count(index.questions.filter(q =>
+        (q.paperId ? q.paperId === p.id : (!p.id.endsWith('-supp-maths') && q.year === p.year)) && published.has(q.id)).length)).length;
       const url = srv.origin + '/site/exam-papers/';
       await checkSupplementarySession(browser, 10);
       const visibleFits = async (page, width) => {

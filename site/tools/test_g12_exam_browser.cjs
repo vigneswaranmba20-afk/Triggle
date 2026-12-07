@@ -87,8 +87,25 @@ async function checkPublic(base, browser) {
 
   const questionBundles = {};
   for (const paper of publicManifest.papers) {
+    if (paper.pdfOnly) continue;
     const session = paper.id.replace(/^tn-dge-g12-/, '').replace(/-maths$/, '');
     Object.assign(questionBundles, require(`../../docs/exam-intelligence/v3/questions/${session}.json`).questions);
+  }
+
+  for (const localPaper of publicManifest.papers.filter(p => p.pdfOnly)) {
+    const session = localPaper.id.replace(/^tn-dge-g12-/, '').replace(/-maths$/, '');
+    await page.goto(route(base, { paper: session }));
+    const downloadLink = page.locator('.ep-paper-detail a[download]');
+    await downloadLink.waitFor();
+    assert.equal(await downloadLink.getAttribute('href'), pdfLinks.href(localPaper));
+    assert.equal(await downloadLink.getAttribute('download'), pdfLinks.filename(localPaper));
+    const downloadReady = page.waitForEvent('download');
+    await downloadLink.click();
+    const download = await downloadReady;
+    const downloadedBytes = await fs.readFile(await download.path());
+    assert.equal(downloadedBytes.length, localPaper.mathsOnlyPdf.fileSizeBytes);
+    assert.equal(crypto.createHash('sha256').update(downloadedBytes).digest('hex'), localPaper.mathsOnlyPdf.sha256);
+    assert.match(await page.locator('main').innerText(), /Answers not yet available/);
   }
 
   for (const paper of inventory.papers) {

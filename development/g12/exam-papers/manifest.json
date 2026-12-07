@@ -29,11 +29,12 @@
   "gradeAccess": {
     "10": {
       "access": "public",
-      "publicPath": "../../exam-papers/"
+      "publicPath": "../../exam-papers/",
+      "paperCount": 8
     },
     "12": {
       "access": "reviewer_restricted",
-      "paperCount": 6
+      "paperCount": 8
     }
   },
   "papers": [
@@ -265,6 +266,84 @@
       }
     },
     {
+      "id": "tn-dge-g12-2025-jun-supp-maths",
+      "grade": 12,
+      "year": 2025,
+      "pdfOnly": true,
+      "session": {
+        "code": "JUN-SUPP",
+        "en": "June 2025",
+        "ta": "ஜூன் 2025"
+      },
+      "examination": {
+        "en": "Higher Secondary Second Year (+2) Supplementary Examination",
+        "ta": "மேல்நிலை இரண்டாம் ஆண்டு (+2) துணைத் தேர்வு"
+      },
+      "subject": {
+        "code": "8712",
+        "part": "Part - III",
+        "en": "Mathematics",
+        "ta": "கணிதம்"
+      },
+      "language": {
+        "code": "ta-en",
+        "en": "Tamil & English Version",
+        "ta": "தமிழ் மற்றும் ஆங்கில வழி"
+      },
+      "marks": 90,
+      "durationMinutes": 180,
+      "durationLabel": {
+        "en": "3 Hours",
+        "ta": "3 மணி நேரம்"
+      },
+      "pageRange": {
+        "start": 1,
+        "end": 12,
+        "count": 12,
+        "officialTotalPages": 12
+      },
+      "sourceUrl": "https://padasalai.info/wp-content/uploads/2025/07/12th-Maths-Public-Exam-June-2025-Original-Question-Paper-PDF-Download.pdf",
+      "officialSource": {
+        "publisher": {
+          "en": "Directorate of Government Examinations, Tamil Nadu",
+          "ta": "அரசுத் தேர்வுகள் இயக்ககம், தமிழ்நாடு"
+        },
+        "portalUrl": "https://apply1.tndge.org/dge-notification/HRSEC",
+        "timetableUrl": "https://tnegadge.s3.amazonaws.com/notification/HRSEC/1746785383.pdf",
+        "pdfUrl": "https://padasalai.info/wp-content/uploads/2025/07/12th-Maths-Public-Exam-June-2025-Original-Question-Paper-PDF-Download.pdf",
+        "pdfUrlWithPage": "https://padasalai.info/wp-content/uploads/2025/07/12th-Maths-Public-Exam-June-2025-Original-Question-Paper-PDF-Download.pdf#page=1",
+        "fileSizeBytes": 4033182,
+        "sha256": "fbc76eb5396f468e83825b8c102387569fb0a8508228aec6778248572dff975c"
+      },
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-07",
+        "method": "native-scan-image-extraction-and-dge-timetable-audit",
+        "excludesBusinessMaths": true,
+        "excludesModelAndSupplementary": false,
+        "republicationApproval": "Project owner approved republication clearance on 2026-12-07; archive overlays removed from native scan images.",
+        "notes": "Verified Part-III Mathematics (Tamil & English Version, Booklet 8712, 27 June 2025 sitting per DGE timetable). Mathematics-only question paper PDF."
+      },
+      "intelligence": {
+        "schemaVersion": "1.0.0",
+        "status": "reserved_for_v1_1",
+        "questions": [],
+        "chapterMappings": [],
+        "textbookExerciseRefs": [],
+        "workedSolutions": [],
+        "examYearTags": [],
+        "marksFilterReady": false,
+        "chapterFrequencyAnalysis": null
+      },
+      "mathsOnlyPdf": {
+        "path": "./pdfs/tn-g12-2025-jun-supp-maths.pdf",
+        "fileSizeBytes": 2837387,
+        "pageCount": 12,
+        "sha256": "5d13bb496b00b1969b04b2f2cf6ee97b7fd5b49cb88617b91c781aebf593db9a",
+        "unmodifiedOriginalPages": true
+      }
+    },
+    {
       "id": "tn-dge-g12-2024-mar-maths",
       "grade": 12,
       "year": 2024,
@@ -337,6 +416,84 @@
         "examYearTags": [],
         "marksFilterReady": false,
         "chapterFrequencyAnalysis": null
+      }
+    },
+    {
+      "id": "tn-dge-g12-2024-jul-supp-maths",
+      "grade": 12,
+      "year": 2024,
+      "pdfOnly": true,
+      "session": {
+        "code": "JUL-SUPP",
+        "en": "July 2024",
+        "ta": "ஜூலை 2024"
+      },
+      "examination": {
+        "en": "Higher Secondary Second Year (+2) Supplementary Examination",
+        "ta": "மேல்நிலை இரண்டாம் ஆண்டு (+2) துணைத் தேர்வு"
+      },
+      "subject": {
+        "code": "7912",
+        "part": "Part - III",
+        "en": "Mathematics",
+        "ta": "கணிதம்"
+      },
+      "language": {
+        "code": "ta-en",
+        "en": "Tamil & English Version",
+        "ta": "தமிழ் மற்றும் ஆங்கில வழி"
+      },
+      "marks": 90,
+      "durationMinutes": 180,
+      "durationLabel": {
+        "en": "3 Hours",
+        "ta": "3 மணி நேரம்"
+      },
+      "pageRange": {
+        "start": 1,
+        "end": 12,
+        "count": 12,
+        "officialTotalPages": 12
+      },
+      "sourceUrl": "https://padasalai.info/wp-content/uploads/2024/07/12th-Maths-Public-Exam-June-2024-Original-Question-Paper-PDF-Download.pdf",
+      "officialSource": {
+        "publisher": {
+          "en": "Directorate of Government Examinations, Tamil Nadu",
+          "ta": "அரசுத் தேர்வுகள் இயக்ககம், தமிழ்நாடு"
+        },
+        "portalUrl": "https://apply1.tndge.org/dge-notification/HRSEC",
+        "timetableUrl": "https://tnegadge.s3.amazonaws.com/notification/HRSEC/1715147974.pdf",
+        "pdfUrl": "https://padasalai.info/wp-content/uploads/2024/07/12th-Maths-Public-Exam-June-2024-Original-Question-Paper-PDF-Download.pdf",
+        "pdfUrlWithPage": "https://padasalai.info/wp-content/uploads/2024/07/12th-Maths-Public-Exam-June-2024-Original-Question-Paper-PDF-Download.pdf#page=1",
+        "fileSizeBytes": 2128234,
+        "sha256": "fda36d136ec53d5a2d2a7994afba5ee07a3f2bea903f3fd42bbc02dbdc2b3074"
+      },
+      "verification": {
+        "status": "verified",
+        "verifiedAt": "2026-12-07",
+        "method": "native-scan-image-extraction-and-dge-timetable-audit",
+        "excludesBusinessMaths": true,
+        "excludesModelAndSupplementary": false,
+        "republicationApproval": "Project owner approved republication clearance on 2026-12-07; archive overlays removed from native scan images.",
+        "notes": "Verified Part-III Mathematics (Tamil & English Version, Booklet 7912, 1 July 2024 sitting per DGE timetable). Mathematics-only question paper PDF."
+      },
+      "intelligence": {
+        "schemaVersion": "1.0.0",
+        "status": "reserved_for_v1_1",
+        "questions": [],
+        "chapterMappings": [],
+        "textbookExerciseRefs": [],
+        "workedSolutions": [],
+        "examYearTags": [],
+        "marksFilterReady": false,
+        "chapterFrequencyAnalysis": null
+      },
+      "mathsOnlyPdf": {
+        "path": "./pdfs/tn-g12-2024-jul-supp-maths.pdf",
+        "fileSizeBytes": 2113551,
+        "pageCount": 12,
+        "sha256": "e1cdc301277bee6aeccdb462c9047fff14141ef311b62c5329f4646fcc36746d",
+        "unmodifiedOriginalPages": true
       }
     },
     {
