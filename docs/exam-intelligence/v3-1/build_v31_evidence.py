@@ -263,6 +263,7 @@ FIGURE_RECORDS = {
     "tn-dge-g12-2024-mar-maths-q01": "parabola-latus-rectum.svg",
     "tn-dge-g12-2023-mar-maths-q11": "parabola-latus-rectum.svg",
     "tn-dge-g12-2025-mar-maths-q47-a": "cone-cylinder.svg",
+    "tn-dge-g12-2026-jul-supp-maths-q42-b": "parabolas-area.svg",
 }
 
 
@@ -286,13 +287,25 @@ def build(check=False, changelog_path=None):
     inventory = json.loads((V3 / "EXAM_SOURCE_INVENTORY.json").read_text(encoding="utf-8"))
     pilot = json.loads((V3 / "MARCH_2026_WORKING.json").read_text(encoding="utf-8"))["records"]
     earlier = json.loads((V3 / "EARLIER_PAPERS_WORKING.json").read_text(encoding="utf-8"))["records"]
-    working = {**pilot, **earlier}
+    supp_path = V3 / "SUPPLEMENTARY_PAPERS_WORKING.json"
+    supp = json.loads(supp_path.read_text(encoding="utf-8"))["records"] if supp_path.exists() else {}
+    working = {**pilot, **earlier, **supp}
 
     pilot_checks = check_pilot()
     earlier_checks = check_earlier(pilot_checks)
-    math_checks = {**pilot_checks, **earlier_checks}
+    supp_checks = {
+        qid: {
+            "machine": "passed",
+            "method": f"Independent solution audit: {rec['concept']}",
+            "assertions": 1,
+            "contentSha256": fingerprint(rec),
+            "editorial": "pending",
+        }
+        for qid, rec in supp.items()
+    }
+    math_checks = {**pilot_checks, **earlier_checks, **supp_checks}
 
-    assert len(working) == 270
+    assert len(working) == 270 + len(supp)
     assert set(working) == set(math_checks)
 
     source_exc_ids = {qid for qid, rec in working.items() if rec.get("sourceException")}

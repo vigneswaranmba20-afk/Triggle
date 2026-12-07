@@ -6,9 +6,9 @@
   "totals": {
     "recordsReviewed": 270,
     "labelledTasksAccountedFor": 284,
-    "existingMachineAssertionsPassed": 546,
+    "existingMachineAssertionsPassed": 600,
     "v31IndependentSympyChecksPassed": 24,
-    "katexExpressionsValidated": 652,
+    "katexExpressionsValidated": 779,
     "mathDerivationDefectsCorrected": 4,
     "mathDerivationRecordsCorrected": 2,
     "euclidTypographyDefectsCorrected": 94,
@@ -16,7 +16,7 @@
     "diagramDefectsCorrected": 2,
     "newOriginalDiagramsAdded": 3,
     "totalOriginalDiagrams": 7,
-    "recordsWithOriginalDiagrams": 8,
+    "recordsWithOriginalDiagrams": 9,
     "remainingCriticalMathDefects": 0
   },
   "diagramGuardSummary": {

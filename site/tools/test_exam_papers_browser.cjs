@@ -580,7 +580,7 @@ async function checkFilters(page, url, expected) {
           assert.equal(unlockRes.status(), 200, 'Reviewer unlock failed');
           await page.goto(srv.origin + '/site/g12-preview/exam-papers/');
           await page.locator('.ep-card').first().waitFor();
-          assert.deepEqual(await page.locator('.ep-card').evaluateAll(els => els.map(e => Number(e.dataset.year))), [2026, 2025, 2024, 2023, 2022]);
+          assert.deepEqual(await page.locator('.ep-card').evaluateAll(els => els.map(e => Number(e.dataset.year))), publicG12.papers.map(p => p.year));
           const g12PdfAuth = await ctx.request.get(srv.origin + '/site/g12-preview/exam-papers/pdfs/tn-g12-2026-mar-maths.pdf');
           assert.equal(g12PdfAuth.status(), 200);
           assert.equal(g12PdfAuth.headers()['x-frame-options'], 'SAMEORIGIN');
