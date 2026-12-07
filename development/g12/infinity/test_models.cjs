@@ -338,3 +338,40 @@ for (let center=-1;center<=1;center+=.5) for(const degree of [0,2,4,6]) {
   }
 }
 console.log('PASS motion limits, derivative slopes, horizontal widths, Gamma integrands and Taylor centres');
+
+
+// PRISM Chapter 4: all slider positions and all three reciprocal modes.
+for (let x=-1;x<=1;x+=.25) {
+  const cosine=scenes.prismInverseCosine.model([x]);
+  near(Math.cos(cosine.points[0][1]),x);
+  points(cosine.points[1],[cosine.points[0][1],x]);
+  const complement=scenes.prismInverseComplement.model([x]);
+  near(complement.points[0][1]+complement.points[1][1],Math.PI/2);
+}
+for (let x=-8;x<=8;x+=.5) {
+  const m=scenes.prismInverseTangent.model([x]);
+  near(Math.tan(m.points[0][1]),x);
+  assert(Math.abs(m.points[0][1])<Math.PI/2);
+}
+for (let mode=0;mode<3;mode++) for (let x=-4;x<=4;x+=.5) {
+  const m=scenes.prismReciprocalInverses.model([mode,x]);
+  assert(m.lines.every(line=>line.points.every(point=>point.every(Number.isFinite))), [mode,x]);
+  if (mode!==2 && Math.abs(x)<1) {
+    assert.equal(m.points.length,2);
+    assert(m.equations[0].includes('undefined'));
+    continue;
+  }
+  const [input,theta]=m.points.at(-1);
+  near(input,x);
+  near(mode===0?1/Math.sin(theta):mode===1?1/Math.cos(theta):Math.cos(theta)/Math.sin(theta),x);
+  if (mode===0) assert(Math.abs(theta)<=Math.PI/2 && theta!==0);
+  if (mode===1) assert(theta>=0 && theta<=Math.PI && theta!==Math.PI/2);
+  if (mode===2) assert(theta>0 && theta<Math.PI);
+}
+for (let degrees=-180;degrees<=180;degrees+=15) {
+  const m=scenes.principalIdentity.model([degrees]);
+  const angle=m.points[0][1];
+  near(Math.sin(degrees*Math.PI/180),Math.sin(angle*Math.PI/180));
+  assert(Math.abs(angle)<=90);
+}
+console.log('PASS PRISM V3 all inverse-graph slider positions, reciprocal modes, exact endpoints and angle folding');
