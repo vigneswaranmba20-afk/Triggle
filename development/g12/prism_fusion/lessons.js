@@ -322,7 +322,7 @@ window.PrismFusion = (() => {
         "ta": "B. «\\pi/2» முதன்மை இடைவெளியில் உள்ளது; «\\sin(\\pi/2)=1»."
       },
       "scene": "inverse",
-      "exercise": "4.2"
+      "exercise": "4.1"
     },
     {
       "chapter": 4,
@@ -366,7 +366,7 @@ window.PrismFusion = (() => {
       },
       "scene": "prismInverseCosine",
       "practiceConcept": "g12-ch4-principal-inverse-branches",
-      "exercise": "4.3"
+      "exercise": "4.2"
     },
     {
       "chapter": 4,
