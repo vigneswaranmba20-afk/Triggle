@@ -472,7 +472,10 @@ async function checkChapterPayloads(page, url) {
           await page.locator('body:not(.ver-starting)').waitFor();
           const reference = page.locator('.exam-metadata');
           await reference.waitFor();
-          assert.equal(await reference.innerText(), 'March 2026 · Public Exam · Q1 · 1 Mark');
+          assert.deepEqual(await reference.locator(':scope > div').allTextContents(), [
+            'March 2026 · Public Exam · Q1 · 1 Mark',
+            'July 2024 · Supplementary · Q2 · 1 Mark',
+          ]);
           assert.equal(await reference.locator('a, button, summary').count(), 0);
           await page.goto(url + '?paper=2026-mar&question=tn-g10-2026-q01&answer=1&lang=en');
           await page.locator('.ep-prompt').waitFor();
