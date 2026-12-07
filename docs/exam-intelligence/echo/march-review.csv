@@ -1,4 +1,4 @@
-grade,year,printedQuestion,route,officialPdfPages,status,verifiedTags,newTags,note
+grade,year,printedQuestion,route,officialPdfPages,status,verifiedPairs,newPairs,note
 10,2023,1,tn-g10-2023-q01,18,matched,1,1,
 10,2023,2,tn-g10-2023-q02,18,withheld,0,0,Exercise 1.6 Q7 asks for nonempty relations. This exam includes the empty relation.
 10,2023,3,tn-g10-2023-q03,18,matched,1,1,

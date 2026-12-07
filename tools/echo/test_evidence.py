@@ -102,8 +102,8 @@ class EvidenceTests(unittest.TestCase):
             route = routes[row['route']]
             edges = exact[route['id']]
             self.assertEqual(row['officialPdfPages'], ' '.join(map(str, route.get('pdfPages', [route['pdfPage']]))))
-            self.assertEqual(int(row['verifiedTags']), len(edges))
-            self.assertEqual(int(row['newTags']), sum(edge['method'] == 'march-bilingual-page-comparison' for edge in edges))
+            self.assertEqual(int(row['verifiedPairs']), len(edges))
+            self.assertEqual(int(row['newPairs']), sum(edge['method'] == 'march-bilingual-page-comparison' for edge in edges))
             self.assertEqual(row['status'], 'matched' if edges else 'withheld' if row['note'] else 'no-verified-match')
 
     def test_march_part_identity_and_plain_text_index(self):
