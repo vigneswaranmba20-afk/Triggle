@@ -14,7 +14,7 @@ The audit covers the 400 Grade 10 and Grade 12 Mathematics routes in the eight M
 | 12 | 2026 | 54 | 44 | 27 |
 | **Total** | | **400** | **326** | **269** |
 
-The 269 new item–task pairs produce 267 new visible tags. Three independently printed properties in Grade 12 March 2026 Q39 refer to one worked example, so the reader shows the exam occurrence once. The previous 252 exact supplementary tags and all previous match records were retained. Tags use the existing English and Tamil exam metadata and the marks printed for the parent question or OR alternative. [Match ledger](matches.jsonl)
+The 269 new item–task pairs produce 267 new visible tags. Three independently printed properties in Grade 12 March 2026 Q39 refer to one worked example, so the reader shows one tag naming the three textbook parts. Tags keep the existing English and Tamil presentation and show the marks printed for the parent question or OR alternative. A tag on a compound textbook item names the matched part. All 252 exact supplementary tags and all previous match records were retained. [Match ledger](matches.jsonl)
 
 The English and Tamil 2025 revised editions were acquired independently from Drive. All six files match the edition register by SHA-256, page count and 2025 imprint. The eight official exam originals also match their registered SHA-256 values. All 96 Mathematics download pages render identically to the corresponding pages in the originals. [Edition register](../../reference-library/2025-user-textbook-manifest.json) · [Exam source register](sources.json)
 

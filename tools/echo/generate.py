@@ -150,7 +150,10 @@ def outputs():
     forward, reverse, sessions = defaultdict(list),defaultdict(list),{}
     for e in edges:
         part=e['task'].removeprefix(e['question']).lstrip('-')
-        forward[e['item']].append([e['question'],e['slug'],e['classification'],e['number'],part,e['marks']])
+        row = [e['question'],e['slug'],e['classification'],e['number'],part,e['marks']]
+        if 'bookPart' in e:
+            row.append(e['bookPart'])
+        forward[e['item']].append(row)
         if 'solution' in e and e['method'] != 'march-bilingual-page-comparison':
             reverse[e['question']].append([e['item'],e['classification'],e['exercise'],e['label'],part])
         sessions[f"{e['grade']}/{e['slug']}"]=[e['sitting'],e['session']['en'],e['session']['ta'],e['examType']]

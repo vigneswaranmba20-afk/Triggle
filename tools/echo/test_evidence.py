@@ -118,8 +118,8 @@ class EvidenceTests(unittest.TestCase):
         index_text = next(body for path, body in outputs().items() if path.name == 'echo-index.js')
         index = json.loads(index_text.removeprefix('window.TriggleEchoIndex=').removesuffix(';\n'))
         self.assertNotIn(edge['question'], index['byQuestion'])
-        self.assertEqual([row[4] for row in index['byItem'][edge['item']] if row[0] == edge['question']],
-                         ['i', 'ii', 'iii'])
+        self.assertEqual([(row[4], row[6]) for row in index['byItem'][edge['item']] if row[0] == edge['question']],
+                         [('i', 'i'), ('ii', 'iii'), ('iii', 'iv')])
 
     def test_changed_evidence_requires_review(self):
         for field,value in [('paperId','another-set'),('number','20'),('chapter',6),('pdfPage',1),

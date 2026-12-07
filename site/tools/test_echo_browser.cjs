@@ -25,6 +25,9 @@ const cases = [
   { grade: 10, id: 'c10-3-ex3-16-q7', rows: [
     ['March 2024 · Public Exam · Q44(a) · 8 Marks', 'மார்ச் 2024 · பொதுத் தேர்வு · வி. 44(a) · 8 மதிப்பெண்கள்'],
   ] },
+  { grade: 10, id: 'c10-1-1-5-q8', rows: [
+    ['March 2026 · Public Exam · Q30 · 5 Marks · Textbook part (i)', 'மார்ச் 2026 · பொதுத் தேர்வு · வி. 30 · 5 மதிப்பெண்கள் · பாடநூல் பகுதி (i)'],
+  ] },
   { grade: 10, id: 'c10-2-ex2-9-q1-vii', rows: [] },
   { grade: 10, id: 'c10-1-ex1-1-q2', rows: [] },
   { grade: 12, id: 'g12-ch2-example-2.7', rows: [
@@ -58,7 +61,8 @@ const cases = [
     ['March 2025 · Public Exam · Q9 · 1 Mark', 'மார்ச் 2025 · பொதுத் தேர்வு · வி. 9 · 1 மதிப்பெண்'],
   ] },
   { grade: 12, id: 'g12-ch12-example-12.7', rows: [
-    ['March 2026 · Public Exam · Q39 · 3 Marks', 'மார்ச் 2026 · பொதுத் தேர்வு · வி. 39 · 3 மதிப்பெண்கள்'],
+    ['March 2026 · Public Exam · Q39 · 3 Marks · Textbook parts (i), (iii), (iv)',
+      'மார்ச் 2026 · பொதுத் தேர்வு · வி. 39 · 3 மதிப்பெண்கள் · பாடநூல் பகுதிகள் (i), (iii), (iv)'],
   ] },
   { grade: 12, id: 'g12-ch2-ex2.9-q21', rows: [
     ['July 2026 · Supplementary · Q2 · 1 Mark', 'ஜூலை 2026 · துணைத் தேர்வு · வி. 2 · 1 மதிப்பெண்'],
