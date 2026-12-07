@@ -84,7 +84,8 @@ def main(url, screenshots, live_media):
                             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (width, lang, route)
                             if identifier == "g12-ch4-reciprocal-trig-inverses":
                                 for index_radio in range(3):
-                                    explorer.locator("input[type=radio]").nth(index_radio).check()
+                                    explorer.locator(".infinity-segments label").nth(index_radio).click()
+                                    expect(explorer.locator("input[type=radio]").nth(index_radio)).to_be_checked()
                                     assert explorer.locator(".katex-error").count() == 0, route
                             if width in (320, 390):
                                 explorer.screenshot(path=str(screenshots / f"{identifier}-{lang}-{width}.png"))
