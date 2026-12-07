@@ -488,3 +488,16 @@ main[data-route*="-example-"] .math-unit :is(.formula-inline,.katex,.katex-html)
 .example-figure-dialog figure{margin:auto;width:100%;text-align:center}
 .example-figure-dialog img{display:block;width:100%;max-width:52rem;height:auto;margin:0 auto}
 .example-figure-dialog figcaption{max-width:48rem;margin:0 auto}
+
+/* Public Class 12 directory: shared Grade 9/10 class-switch treatment. */
+.g12-directory-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:7px 13px;margin:0 0 14px;padding:1px 0 0}
+.g12-directory-header h1{margin:0;min-width:0;color:var(--text-navigation);font-size:clamp(21px,5.5vw,29px);font-weight:800;line-height:1.25}
+.g12-class-switch{display:inline-flex;align-items:center;gap:7px;min-height:48px;max-width:100%;padding:6px 6px 6px 0;border:0;border-radius:9px;background:transparent;color:inherit;font:inherit;line-height:inherit;text-align:start;cursor:pointer}
+.g12-class-switch span{font-size:17px;color:var(--text-primary);font-weight:800}
+.g12-directory-count{flex:0 0 auto;color:var(--text-secondary);font-size:12px;font-weight:650}
+.g12-class-options[hidden]{display:none!important}
+.g12-class-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;padding:10px;margin:0 0 14px;background:var(--bond-tint);border:1px solid var(--bond-border);border-radius:13px}
+.g12-class-option{min-width:0;min-height:48px;padding:8px 5px;border:1px solid var(--bond-border);border-radius:10px;background:var(--surface-content);color:var(--text-primary);font:inherit;font-size:.85rem;font-weight:770;overflow-wrap:anywhere;cursor:pointer}
+.g12-class-option.is-current{background:var(--text-primary);color:#fff;border-color:var(--text-primary)}
+.g12-class-switch:focus-visible,.g12-class-option:focus-visible{outline:3px solid var(--text-navigation);outline-offset:2px}
+@media(max-width:355px){.g12-directory-header{gap:3px 9px}.g12-directory-count{font-size:10.5px}.g12-class-switch{min-height:46px}}

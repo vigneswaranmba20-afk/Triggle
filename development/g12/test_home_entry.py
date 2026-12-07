@@ -52,6 +52,21 @@ try:
                 f'#chapter-{chapter}' for chapter in chapters
             ]
             assert page.locator('.chapter-block').count()==0
+            if os.environ.get('G12_ACCESS_MODE')=='PUBLIC':
+                for grade in (9,10):
+                    toggle=page.locator('.g12-class-switch')
+                    toggle.click()
+                    expect(page.locator('.g12-class-option')).to_have_count(3)
+                    expect(page.locator('.g12-class-option[data-grade="12"]')).to_have_attribute('aria-pressed','true')
+                    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
+                    page.locator(f'.g12-class-option[data-grade="{grade}"]').click()
+                    page.locator('.discover-class-switch').wait_for()
+                    page.locator('.discover-class-switch').click()
+                    expect(page.locator('.discover-class-option')).to_have_count(3)
+                    assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
+                    page.locator('[data-g12-directory]').click()
+                    page.locator('a[href="#chapter-1"]').wait_for()
+                    expect(page.locator('html')).to_have_attribute('lang',lang)
             page.locator('a[href="#chapter-1"]').click()
             page.locator('a[href="#ex-1.1"]').wait_for()
             assert page.locator('.matrix-mark').is_visible()

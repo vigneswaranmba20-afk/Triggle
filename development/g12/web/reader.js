@@ -544,7 +544,41 @@ function chapterHubCard(num,hash,iconSvg,titleText,metaText){
 }
 
 function home(){
-  root.append(el('h1',T('Class 12 Mathematics','12 ஆம் வகுப்புக் கணிதம்')));
+  const heading=el('h1',T('Class 12 Mathematics','12 ஆம் வகுப்புக் கணிதம்'));
+  // The maintained public reader lives next to the Grade 9/10 application.
+  // Standalone review builds must not navigate to an unrelated parent site.
+  if(location.pathname.includes('/g12-preview/')){
+    const header=el('div','','g12-directory-header');
+    const toggle=el('button','','g12-class-switch');
+    toggle.type='button';
+    toggle.setAttribute('aria-controls','g12-class-options');
+    toggle.setAttribute('aria-expanded','false');
+    toggle.setAttribute('aria-label',T('Class 12 Mathematics · Change class','12 ஆம் வகுப்புக் கணிதம் · வகுப்பை மாற்றுக'));
+    const arrow=el('span','⌄');arrow.setAttribute('aria-hidden','true');
+    toggle.append(document.createTextNode(T('Class 12 Mathematics','12 ஆம் வகுப்புக் கணிதம்')+' '),arrow);
+    heading.replaceChildren(toggle);
+    const chapterCount=2+Object.keys(chapterTitles).filter(ch=>questions.some(q=>chapterOf(q)===Number(ch)&&q.kind!=='textbook-example')).length;
+    header.append(heading,el('span',T(chapterCount+' chapters',chapterCount+' அத்தியாயங்கள்'),'g12-directory-count'));
+    const options=el('div','','g12-class-options');
+    options.id='g12-class-options';options.hidden=true;options.setAttribute('role','group');
+    options.setAttribute('aria-label',T('Change class','வகுப்பை மாற்றுக'));
+    for(const grade of [9,10,12]){
+      const option=el('button',T('Class ','வகுப்பு ')+grade,'g12-class-option'+(grade===12?' is-current':''));
+      option.type='button';option.dataset.grade=String(grade);
+      option.setAttribute('aria-pressed',String(grade===12));
+      option.onclick=()=>{
+        if(grade===12){closeOptions();toggle.focus();return;}
+        location.href='../?class='+grade+'&lang='+encodeURIComponent(lang);
+      };
+      options.append(option);
+    }
+    function closeOptions(){options.hidden=true;toggle.setAttribute('aria-expanded','false');}
+    toggle.onclick=()=>{options.hidden=!options.hidden;toggle.setAttribute('aria-expanded',String(!options.hidden));};
+    for(const target of [toggle,options])target.addEventListener('keydown',event=>{
+      if(event.key==='Escape'&&!options.hidden){event.preventDefault();closeOptions();toggle.focus();}
+    });
+    root.append(header,options);
+  }else root.append(heading);
   const chHub=el('nav','','chapter-hub-grid');
   chHub.setAttribute('aria-label',T('Chapters','அத்தியாயங்கள்'));
   const matrixConcepts=chapterConcepts(1).length,complexConcepts=chapterConcepts(2).length;
@@ -554,7 +588,11 @@ function home(){
   );
   for(const [ch,title] of Object.entries(chapterTitles)){
     const count=questions.filter(q=>chapterOf(q)===Number(ch)&&q.kind!=='textbook-example').length;
-    if(count)chHub.append(chapterHubCard(ch.padStart(2,'0'),'chapter-'+ch,EQUATION_ICON,title[lang],countLabel(count)));
+    if(count){
+      const concepts=window.InfinityReview?chapterConcepts(Number(ch)).length:0;
+      const meta=concepts?countLabel(count)+' · '+T(concepts+(concepts===1?' concept':' concepts'),concepts+(concepts===1?' கருத்து':' கருத்துகள்')):countLabel(count);
+      chHub.append(chapterHubCard(ch.padStart(2,'0'),'chapter-'+ch,EQUATION_ICON,title[lang],meta));
+    }
   }
   root.append(chHub);
 }
