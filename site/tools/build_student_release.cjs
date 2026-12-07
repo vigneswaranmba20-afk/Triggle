@@ -508,6 +508,7 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   let scriptsInserted = false;
   const staged = staticHome(html, curriculum, js.get('assets/discovery.js'), js.get('assets/ver-glyph.js'),
     {grade12Preview,grade12Mode,grade12ChapterCount,androidRelease})
+    .replace(/<script data-echo-web>[\s\S]*?<\/script>/, tag => androidRelease ? '' : tag)
     .replace(cssTag,()=>{if(stylesInserted)return '';stylesInserted=true;return '<link rel="stylesheet" href="'+style+'">';})
     .replace(classicTag,(_tag,file)=>{
       if(file===pwaFile)return '<script defer src="'+pwa+'"></script>';

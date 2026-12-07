@@ -68,6 +68,35 @@
 <link rel="stylesheet" href="./assets/triggle-pwa.css?v=2&study-ui=20261203">
 <link rel="stylesheet" href="./assets/android-native.css?v=2">
 <link rel="stylesheet" href="./assets/origami.css?v=2">
+<script data-echo-web>
+(() => {
+  let current, loading;
+  function show() {
+    document.getElementById('textbookExamReference')?.remove();
+    if (Number(current?.grade) !== 10 || !current.item) return;
+    const result = window.TriggleEcho.render(current.item.id, 10, current.lang, './exam-papers/');
+    if (result) document.querySelector('.ver-question-meta')?.append(result);
+  }
+  function script(name) {
+    return new Promise((resolve, reject) => {
+      const tag = document.createElement('script');
+      tag.onload = resolve;
+      tag.onerror = () => { tag.remove(); reject(); };
+      tag.src = './exam-papers/' + name;
+      document.head.append(tag);
+    });
+  }
+  window.addEventListener('triggle:lessonchange', ({detail}) => {
+    current = detail;
+    if (window.TriggleEcho) return show();
+    if (Number(current?.grade) !== 10 || !current.item || loading) return;
+    const css = document.createElement('link');
+    css.rel = 'stylesheet'; css.href = './exam-papers/echo.css'; document.head.append(css);
+    loading = script('echo-index.js').then(() => script('textbook-references.js')).then(show)
+      .catch(() => { loading = null; css.remove(); });
+  });
+})();
+</script>
 </head>
 <body class="ver-glyph ver-starting">
 <section id="triggleUnavailable" class="triggle-unavailable" aria-label="Samacheer Maths" hidden>

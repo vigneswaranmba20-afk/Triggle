@@ -1,0 +1,142 @@
+[
+  {
+    "question": "tn-dge-g12-2026-jul-supp-maths-q02",
+    "item": "g12-ch2-ex2.9-q21",
+    "task": "tn-dge-g12-2026-jul-supp-maths-q02",
+    "class": "EXACT",
+    "method": "bilingual-page-comparison",
+    "comparison": "The two roots of x²+x+1=0, the exponent 2020 on each root, and all four numerical choices agree.",
+    "fingerprint": "ab9e43553ac6eb1603a1ba7aa535dbf59251a94d5f779b6dc723b05876119cc3",
+    "paper": "tn-dge-g12-2026-jul-supp-maths",
+    "originalPage": 2,
+    "bookPages": {
+      "en": [
+        102
+      ],
+      "ta": [
+        108
+      ]
+    },
+    "originalSha256": "6ff9534a4aa520182325a50949315077a093dd9a26d2b24a10c8dcea103c80ad"
+  },
+  {
+    "question": "tn-dge-g12-2026-jul-supp-maths-q04",
+    "item": "g12-ch4-ex4.6-q11",
+    "task": "tn-dge-g12-2026-jul-supp-maths-q04",
+    "class": "EXACT",
+    "method": "bilingual-page-comparison",
+    "comparison": "Both ask for the real domain of arcsin(x²−3), with the same four signed interval choices.",
+    "fingerprint": "2b03f4b1d300b53b8611240441011725b35e1bd208899b764692a0d0e7311478",
+    "paper": "tn-dge-g12-2026-jul-supp-maths",
+    "originalPage": 2,
+    "bookPages": {
+      "en": [
+        175
+      ],
+      "ta": [
+        193
+      ]
+    },
+    "originalSha256": "6ff9534a4aa520182325a50949315077a093dd9a26d2b24a10c8dcea103c80ad"
+  },
+  {
+    "question": "tn-dge-g12-2026-jul-supp-maths-q42-b",
+    "item": "g12-ch9-example-9.54",
+    "task": "tn-dge-g12-2026-jul-supp-maths-q42-b",
+    "class": "EXACT",
+    "method": "bilingual-page-comparison",
+    "comparison": "Identical enclosed region between y²=4x and x²=4y and area request. The book illustrates the region in its working.",
+    "fingerprint": "bf37cdd35520350dba3d21c461fdd6b53fcd5ad5b75a89a2a7f3b601673dd466",
+    "paper": "tn-dge-g12-2026-jul-supp-maths",
+    "originalPage": 10,
+    "bookPages": {
+      "en": [
+        133
+      ],
+      "ta": [
+        139
+      ]
+    },
+    "originalSha256": "6ff9534a4aa520182325a50949315077a093dd9a26d2b24a10c8dcea103c80ad"
+  },
+  {
+    "question": "tn-dge-g12-2026-jul-supp-maths-q45-a",
+    "item": "g12-ch5-ex5.5-q7",
+    "task": "tn-dge-g12-2026-jul-supp-maths-q45-a",
+    "class": "EXACT",
+    "method": "bilingual-page-comparison",
+    "comparison": "The rod is 1.2 m long, the point 0.3 m from the end touching the x-axis. Both request the eccentricity of its elliptical locus.",
+    "fingerprint": "70ba3d27123f0adbc5d5b25e13e828cb3c51678cd9cdb1a77470b01cecf1089d",
+    "paper": "tn-dge-g12-2026-jul-supp-maths",
+    "originalPage": 11,
+    "bookPages": {
+      "en": [
+        223
+      ],
+      "ta": [
+        242
+      ]
+    },
+    "originalSha256": "6ff9534a4aa520182325a50949315077a093dd9a26d2b24a10c8dcea103c80ad"
+  },
+  {
+    "question": "tn-dge-g12-2026-jul-supp-maths-q46-b",
+    "item": "g12-ch10-example-10.23",
+    "task": "tn-dge-g12-2026-jul-supp-maths-q46-b",
+    "class": "EXACT",
+    "method": "bilingual-page-comparison",
+    "comparison": "Both ask to solve [y(1−x tan x)+x² cos x]dx−x dy=0 with no initial condition.",
+    "fingerprint": "b7e79a511accb32643cf6844690661a1d674d8c709097595baa3bced668828f7",
+    "paper": "tn-dge-g12-2026-jul-supp-maths",
+    "originalPage": 11,
+    "bookPages": {
+      "en": [
+        171
+      ],
+      "ta": [
+        181
+      ]
+    },
+    "originalSha256": "6ff9534a4aa520182325a50949315077a093dd9a26d2b24a10c8dcea103c80ad"
+  },
+  {
+    "question": "tn-dge-g12-2026-jul-supp-maths-q45-b",
+    "item": "g12-ch11-example-11.14",
+    "task": "tn-dge-g12-2026-jul-supp-maths-q45-b",
+    "class": "EXACT",
+    "method": "bilingual-page-comparison",
+    "comparison": "Same uniform density on [1,5], zero elsewhere, distribution function and three probability targets with matching strict and inclusive endpoints.",
+    "fingerprint": "5230af55b2819b285ac7a9feeb0d82fd5c705f4f95d513f05e240b288eb34336",
+    "paper": "tn-dge-g12-2026-jul-supp-maths",
+    "originalPage": 11,
+    "bookPages": {
+      "en": [
+        204
+      ],
+      "ta": [
+        216
+      ]
+    },
+    "originalSha256": "6ff9534a4aa520182325a50949315077a093dd9a26d2b24a10c8dcea103c80ad"
+  },
+  {
+    "question": "tn-dge-g12-2026-jul-supp-maths-q43-b",
+    "item": "g12-ch7-example-7.9",
+    "task": "tn-dge-g12-2026-jul-supp-maths-q43-b",
+    "class": "VARIANT",
+    "method": "bilingual-page-comparison",
+    "comparison": "Same conical pile with h=2r. The paper asks for dr/dt at r=5 with input 50 m³/min. The example asks for dh/dt at h=10 with input 30 m³/min.",
+    "fingerprint": "54797f93fcbfdaba0c8a6bccc9a61d5662fc6cc0b5dca72a8da1b9a59299aae0",
+    "paper": "tn-dge-g12-2026-jul-supp-maths",
+    "originalPage": 10,
+    "bookPages": {
+      "en": [
+        11
+      ],
+      "ta": [
+        11
+      ]
+    },
+    "originalSha256": "6ff9534a4aa520182325a50949315077a093dd9a26d2b24a10c8dcea103c80ad"
+  }
+]

@@ -151,20 +151,16 @@ async function checkSupplementarySession(browser, grade) {
     await page.locator('#epSolution').waitFor();
     assert.match(await page.locator('.ep-lesson').innerText(), /July 2026 · Supplementary/);
     await page.goto(route({ lang: 'en', view: 'chapters' }));
-    const chapterCard = page.locator(`.discover-chapter[data-exam-id="chapter-${chapter}"]`);
-    await chapterCard.waitFor();
-    assert.equal(await chapterCard.locator('.discover-chapter-meta').innerText(), `${chapterSummary.total} questions`);
-
-    await page.goto(route({ lang: 'en', view: 'chapters', chapter, year: '2026', marks: question.marks }));
-    const chapterLink = page.locator(`.ep-question-link[data-exam-id="${id}"]`);
-    await chapterLink.waitFor();
-    assert.equal(await page.locator(`.ep-question-link[data-exam-id="${originalId}"]`).count(), 1);
-    assert.match(await chapterLink.getAttribute('aria-label'), /July 2026 · Supplementary/);
-    await chapterLink.click();
+    await page.locator('.ep-card').first().waitFor();
+    assert.equal(await page.locator('.discover-chapter, #epPathways').count(), 0);
+    await page.goto(route({ lang: 'en', view: 'chapters', chapter, question: id, answer:'1' }));
     await page.locator('.ep-lesson').waitFor();
+    assert.equal(new URL(page.url()).searchParams.get('question'), id);
+    assert.equal(new URL(page.url()).searchParams.get('paper'), '2026-jul-supp');
     await page.goBack();
-    await chapterLink.waitFor();
-    await chapterLink.click();
+    await page.locator('.ep-card').first().waitFor();
+    await page.goForward();
+    await page.locator('.ep-lesson').waitFor();
     await page.locator('#epLangTa').click();
     await page.locator('.ep-lesson').getByText(/துணைத்தேர்வு/).first().waitFor();
     if (grade12) {
