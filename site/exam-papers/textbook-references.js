@@ -35,9 +35,9 @@
       const month = calendar ? months.indexOf(calendar[2]) : -1;
       if (!session || month < 0 || typeof number !== 'string' || !number.trim() ||
           !Number.isInteger(marks) || marks < 1) continue;
-      const [, en, ta, type] = session;
-      // The paper and printed number identify an occurrence. The task subpart does not carry separate marks.
-      occurrences.set(`${slug}/${number.trim()}`, { date: lang === 'ta' ? ta : en, type, number, marks,
+      const [sitting, en, ta, type] = session;
+      // Alternate scans of a sitting and subparts of one question share the printed marks.
+      occurrences.set(`${sitting}/${number.trim()}`, { date: lang === 'ta' ? ta : en, type, number, marks,
         month: Number(calendar[1]) * 12 + month });
     }
     return renderOccurrences([...occurrences.values()].sort((a, b) => b.month - a.month), lang);

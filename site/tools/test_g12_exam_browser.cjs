@@ -79,6 +79,7 @@ async function checkPublic(base, browser) {
   assert.deepEqual(loaded, ['/exam-papers/g12/manifest.json'], 'Do not load paper or chapter packs on the landing page');
   assert.equal(await page.locator('.ep-card a:not([download])').count(), 0, 'PDF is the only paper-card action');
   assert.equal(await page.locator('.ep-card a[download]').count(), publicManifest.papers.length, 'Paper cards offer Mathematics-only PDF downloads');
+  assert.equal(await page.locator('.ep-card > :not(h2, .ep-card-actions)').count(), 0);
 
   const questionBundles = {};
   for (const paper of publicManifest.papers) {
@@ -176,6 +177,7 @@ async function checkPublic(base, browser) {
   await page.locator('.ep-card').first().waitFor();
   assert.equal(await page.getByRole('link', { name: 'கடைசியாகப் பார்த்த வினாவைத் தொடரவும்' }).count(), 0);
   assert.equal(await page.locator('.ep-card a:not([download])').count(), 0);
+  assert.equal(await page.locator('.ep-card > :not(h2, .ep-card-actions)').count(), 0);
   await page.goto(route(base, { lang: 'en' }));
   await page.locator('.ep-card').first().waitFor();
   assert.equal(await page.getByRole('link', { name: 'Resume last question' }).count(), 0);

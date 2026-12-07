@@ -160,7 +160,7 @@ async function checkChapterPayloads(page, url) {
   const allData = ['/site/exam-papers/intelligence.json', '/site/exam-papers/questions.json'];
   await page.goto(url + '?lang=en');
   await page.locator('.ep-card').first().waitFor();
-  assert.deepEqual((await requested()).sort(), ['/site/exam-papers/chapters/overview.json', '/site/exam-papers/manifest.json']);
+  assert.deepEqual(await requested(), ['/site/exam-papers/manifest.json']);
   await page.goto(url + '?lang=en&paper=2026');
   await page.locator('.ep-question-link').first().waitFor();
   assert((await requested()).includes('/site/exam-papers/papers/2026.json'));
@@ -217,8 +217,6 @@ async function checkChapterPayloads(page, url) {
           }
         }
       }
-      const statusCount = count => manifest.papers.filter(p => count(index.questions.filter(q =>
-        (q.paperId ? q.paperId === p.id : (!p.id.endsWith('-supp-maths') && q.year === p.year)) && published.has(q.id)).length)).length;
       const url = srv.origin + '/site/exam-papers/';
       await checkSupplementarySession(browser, 10);
       const visibleFits = async (page, width) => {
@@ -251,8 +249,7 @@ async function checkChapterPayloads(page, url) {
           manifest.papers.map(paper => new URL(pdfLinks.href(paper), url).href));
         assert.deepEqual(await page.locator('.ep-card a[download]').evaluateAll(links => links.map(link => link.download)),
           manifest.papers.map(pdfLinks.filename));
-        assert.equal(await page.getByText('Partial worked answers', { exact: true }).count(), statusCount(n => n > 0 && n < 46));
-        assert.equal(await page.getByText('Answers not yet available', { exact: true }).count(), statusCount(n => n === 0));
+        assert.equal(await page.locator('.ep-card > :not(h2, .ep-card-actions)').count(), 0);
         await visibleFits(page, width);
         assert.equal(await page.locator('.ep-card-actions a').evaluateAll(links => links.every(a => a.getBoundingClientRect().height >= 44)), true);
         if (width === 390 && process.env.EXAM_DOWNLOAD_SCREENSHOTS) {
@@ -265,6 +262,7 @@ async function checkChapterPayloads(page, url) {
         assert.match(await page.locator('#epHeading').innerText(), /பொதுத் தேர்வு/);
         assert.match(await page.locator('.ep-card').first().innerText(), /மார்ச்\s+2026/);
         assert.equal(await page.locator('.ep-card a:not([download])').count(), 0);
+        assert.equal(await page.locator('.ep-card > :not(h2, .ep-card-actions)').count(), 0);
         await visibleFits(page, width);
         if (width === 320) {
           const enlarged = await page.addStyleTag({ content: 'html { font-size: 200%; }' });
@@ -364,6 +362,9 @@ async function checkChapterPayloads(page, url) {
                 const figure = frame.locator('.ep-figure');
                 if (!(await figure.evaluate(el => el.open))) await figure.locator('summary').press('Enter');
                 const graphic = figure.locator('img');
+                await graphic.scrollIntoViewIfNeeded();
+                const image = await graphic.elementHandle();
+                await page.waitForFunction(img => img.complete && img.naturalWidth > 0, image);
                 await graphic.evaluate(img => img.decode());
                 assert.equal(await graphic.isVisible(), true);
                 assert.equal(await graphic.getAttribute('alt'), (data.figure.alt || data.figure.description)[locale]);
@@ -474,7 +475,10 @@ async function checkChapterPayloads(page, url) {
           await page.locator('body:not(.ver-starting)').waitFor();
           const reference = page.locator('.exam-metadata');
           await reference.waitFor();
-          assert.equal(await reference.innerText(), 'March 2026 · Public Exam · Q1 · 1 Mark');
+          assert.deepEqual(await reference.locator(':scope > div').allTextContents(), [
+            'March 2026 · Public Exam · Q1 · 1 Mark',
+            'July 2024 · Supplementary · Q2 · 1 Mark',
+          ]);
           assert.equal(await reference.locator('a, button, summary').count(), 0);
           await page.goto(url + '?paper=2026-mar&question=tn-g10-2026-q01&answer=1&lang=en');
           await page.locator('.ep-prompt').waitFor();
@@ -523,7 +527,6 @@ async function checkChapterPayloads(page, url) {
       const recovery = await browser.newContext({ viewport: { width: 320, height: 760 } });
       const page = await recovery.newPage();
       let failManifest = true;
-      let failPractice = false;
       let finishSlowRequest;
       const slowRequest = new Promise(resolve => { finishSlowRequest = resolve; });
       await page.route(/\/exam-papers\/manifest\.json(?:\?|$)/, async route => {
@@ -540,16 +543,6 @@ async function checkChapterPayloads(page, url) {
       failManifest = false;
       await page.getByRole('button', { name: 'Try again' }).click();
       await page.locator('.ep-card').first().waitFor();
-
-      await page.route(/\/exam-papers\/chapters\/overview\.json(?:\?|$)/, route => failPractice ? route.abort() : route.continue());
-      failPractice = true;
-      await page.reload();
-      await page.getByRole('alert').filter({ hasText: 'Practice questions could not load' }).waitFor();
-      assert.equal(await page.locator('.ep-card a[download]').count(), manifest.papers.length);
-      failPractice = false;
-      await page.getByRole('button', { name: 'Try again' }).click();
-      await page.getByRole('alert').filter({ hasText: 'Practice questions could not load' }).waitFor({ state: 'hidden' });
-      assert.equal(await page.locator('.ep-card a[download]').count(), manifest.papers.length, 'Retry restores the overview and keeps every download available');
 
       let failPaper = true;
       await page.route('**/exam-papers/papers/2026.json', route => failPaper ? route.abort() : route.continue());

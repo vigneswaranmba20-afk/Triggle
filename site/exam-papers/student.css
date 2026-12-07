@@ -481,7 +481,6 @@
 }
 
 .ep-editorial .ep-paper-grid .ep-card-actions { justify-content: flex-end; }
-.ep-card-status { flex-basis: 100%; color: var(--editorial-muted); font-size: .8125rem; }
 .ep-editorial .ep-footer { border-color: var(--editorial-border); color: var(--editorial-muted); font-size: .8125rem; }
 
 .ep-student.ep-editorial :is(#epSkip, #epContent > a, .ep-footer a) {

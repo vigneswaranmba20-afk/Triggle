@@ -165,7 +165,7 @@
         "republicationApproval": "Project owner approved republication clearance on 2026-12-07; archive overlays removed from native scan images.",
         "notes": "Verified Part-III Mathematics (Tamil & English Version, Booklet 8222, 4 July 2024 sitting per DGE timetable). Mathematics-only question paper PDF."
       },
-      "questionRecords": 0,
+      "questionRecords": 46,
       "answerRoutes": 0
     },
     {
@@ -275,7 +275,7 @@
         "republicationApproval": "Project owner approved republication clearance on 2026-12-07; archive overlays removed from native scan images.",
         "notes": "Verified Part-III Mathematics (Tamil & English Version, Booklet 8912, 8 July 2025 sitting per DGE timetable). Mathematics-only question paper PDF."
       },
-      "questionRecords": 0,
+      "questionRecords": 46,
       "answerRoutes": 0
     },
     {
@@ -603,7 +603,7 @@
         "republicationApproval": "Project owner approved republication clearance on 2026-12-07; archive overlays removed from native scan images.",
         "notes": "Verified Part-III Mathematics (Tamil & English Version, Booklet 7912, 1 July 2024 sitting per DGE timetable). Mathematics-only question paper PDF."
       },
-      "questionRecords": 0,
+      "questionRecords": 54,
       "answerRoutes": 0
     },
     {
@@ -689,7 +689,7 @@
         "pdfUrl": "https://padasalai.info/wp-content/uploads/2025/07/12th-Maths-Public-Exam-June-2025-Original-Question-Paper-PDF-Download.pdf",
         "pdfUrlWithPage": "https://padasalai.info/wp-content/uploads/2025/07/12th-Maths-Public-Exam-June-2025-Original-Question-Paper-PDF-Download.pdf#page=1",
         "fileSizeBytes": 4033182,
-        "sha256": "fbc76eb5396f468e83825b8c102387569fb0a8508228aec6778248572dff975c"
+        "sha256": "fbc76eb5396f468e83825b8c102387569fb0a8508228aec6778248572dff795c"
       },
       "crop": {
         "path": "./pdfs/tn-g12-2025-jun-supp-maths.pdf",
@@ -713,7 +713,7 @@
         "republicationApproval": "Project owner approved republication clearance on 2026-12-07; archive overlays removed from native scan images.",
         "notes": "Verified Part-III Mathematics (Tamil & English Version, Booklet 8712, 27 June 2025 sitting per DGE timetable). Mathematics-only question paper PDF."
       },
-      "questionRecords": 0,
+      "questionRecords": 54,
       "answerRoutes": 0
     },
     {

@@ -350,16 +350,12 @@ function paperCard(paper) {
     heading.append(el('span', session, 'ep-card-year'));
   }
   if (isSupplementary(paper)) heading.append(el('small', t.supplementary, 'ep-card-month'));
-  const summary = isGrade12() ? paper : resources.get('overview')?.papers?.[paperPackId(paper)];
   const download = pdfLink(paper, null, true);
   download.className = 'ep-card-action ep-card-pdf';
   download.prepend(icon('download'));
   const actions = el('div', null, 'ep-card-actions');
   actions.append(download);
   card.append(heading, actions);
-  if (paper.pdfOnly || summary?.pdfOnly || (Number.isInteger(summary?.worked) && summary.worked < summary.total)) {
-    card.append(el('p', summary?.worked ? t.partial : t.none, 'ep-card-status'));
-  }
   return card;
 }
 
@@ -367,9 +363,7 @@ function papersPage() {
   const grid = el('ul', null, 'ep-paper-grid');
   grid.setAttribute('role', 'list');
   grid.append(...catalogue.papers.map(paperCard));
-  const body = [grid, archiveLink()];
-  if (catalogue.failed.has('overview')) body.unshift(practiceLoading());
-  setPage(isGrade12() ? t.g12.heading : t.heading, body);
+  setPage(isGrade12() ? t.g12.heading : t.heading, [grid, archiveLink()]);
 }
 
 function grade12QuestionHeading(q) {
@@ -846,7 +840,7 @@ function render() {
   const paper = route.paper && selectedPaper(route.paper);
   if (route.paper && !paper) return invalid();
   if ((route.question || (isGrade12() && paper)) && !catalogue.practice) {
-    return practiceKey() && practiceKey() !== 'overview' ? setPage(t.heading, [practiceLoading(), archiveLink()]) : invalid();
+    return practiceKey() ? setPage(t.heading, [practiceLoading(), archiveLink()]) : invalid();
   }
   if (route.question) {
     const q = officialQuestions().find(item => item.id === route.question);
@@ -877,7 +871,7 @@ function practiceKey() {
   }
   const session = questionSession(route.question, '10');
   if (session) return 'paper-' + session;
-  return 'overview';
+  return '';
 }
 
 async function fetchResource(key) {
@@ -902,16 +896,6 @@ async function fetchResource(key) {
     catalogue.preview = manifest.gradeAccess?.['12']?.previewPath;
     return sortPapers(papers);
   }
-  if (key === 'overview') {
-    const summary = await json('./chapters/overview.json');
-    const chapters = summary.chapters;
-    if (!Array.isArray(chapters) || chapters.length !== 8 || new Set(chapters.map(c => c.id)).size !== 8 ||
-      chapters.some(c => !Number.isInteger(c.id) || c.id < 1 || c.id > 8 || !c.en || !c.ta ||
-        !Number.isInteger(c.worked) || !Number.isInteger(c.total) || c.worked < 0 || c.worked > c.total)) {
-      throw new Error('Invalid chapter overview');
-    }
-    return summary;
-  }
   const data = await json(`./papers/${key.slice('paper-'.length)}.json`);
   const { index, prompts } = data;
   if (!Array.isArray(index?.questions) || (!data.pdfOnly && !index.questions.length) || index.chapters?.length !== 8 ||
@@ -932,7 +916,7 @@ function requestResource(key) {
 let echoLoading;
 function loadEcho() {
   if (!echoLoading) {
-    echoLoading = import('./echo-index.js')
+    echoLoading = import('./echo-index.js?v=2')
       .catch(() => { echoLoading = null; });
   }
   return echoLoading;
@@ -951,7 +935,7 @@ async function load() {
     }
     if (catalogue.papers && key && !resources.has(key)) required.push(key);
   } else if (!resources.has('papers')) required.push('papers');
-  if (route.grade === '10' && !resources.has(key)) required.push(key);
+  if (route.grade === '10' && key && !resources.has(key)) required.push(key);
   slow = false;
   const jobs = required.map(requestResource);
   render();

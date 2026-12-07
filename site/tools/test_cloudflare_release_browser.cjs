@@ -112,6 +112,7 @@ async function checkMigration(browser, local) {
     await page.evaluate(async () => {
       const cache = await caches.open('triggle-lightspeed-previous');
       await cache.put('./exam-papers/g12/manifest.json', new Response('outdated catalogue'));
+      await cache.put('./exam-papers/echo-index.js', new Response('outdated exam appearances'));
     });
     const failed = await context.newPage();
     await assert.rejects(failed.goto(route(base, {class:10, chapter:'g10-ch6'}).href), /net::ERR_FAILED/);
@@ -145,6 +146,23 @@ async function checkMigration(browser, local) {
       const saved = await (await caches.open(key)).match('./exam-papers/g12/manifest.json');
       return (await saved.json()).papers.length === 8;
     }, keys[0]), 'Refresh a previously visited Grade 12 pack during worker migration');
+    assert(await page.evaluate(async key => {
+      const saved = await (await caches.open(key)).match('./exam-papers/echo-index.js');
+      return (await saved.text()).includes('tn-dge-g10-2024-jul-supp-maths-q41');
+    }, keys[0]), 'Refresh the previously cached exam appearance index during worker migration');
+    const lesson = route(base, { class: 10, lang: 'ta', question: 'c10-8-example-8-19' });
+    await page.goto(lesson.href);
+    const tags = page.locator('.exam-metadata > div');
+    await tags.first().waitFor();
+    const expectedTags = ['ஜூலை 2025 · துணைத் தேர்வு · வி. 41 · 5 மதிப்பெண்கள்',
+      'ஜூலை 2024 · துணைத் தேர்வு · வி. 41 · 5 மதிப்பெண்கள்'];
+    assert.deepEqual(await tags.allTextContents(), expectedTags);
+    await page.waitForFunction(() => document.documentElement.dataset.offlineReady === 'true');
+    await context.setOffline(true);
+    await page.reload();
+    await tags.first().waitFor();
+    assert.deepEqual(await tags.allTextContents(), expectedTags);
+    await context.setOffline(false);
     const exam = route(base, {
       class: 12, mode: 'public', lang: 'ta', question: 'tn-dge-g12-2026-mar-maths-q32',
     }, 'exam-papers/');
