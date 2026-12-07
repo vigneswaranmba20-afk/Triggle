@@ -1,6 +1,6 @@
 # PROJECT EUCLID IX — SHIELD V2.0
 
-**Status** — Release candidate. Full textbook fidelity and mathematical verification are open, and production deployment is pending.
+**Status** — Draft release candidate. Full textbook fidelity and mathematical verification are open, and production deployment is pending. [Draft PR #602](https://github.com/vigneswaranmba20-afk/Triggle/pull/602)
 
 ## Scope and source reconciliation
 
@@ -37,9 +37,9 @@ The figure registry includes 44 generated SVG routes and 12 coordinate-plot rout
 ## Validation and release record
 
 - Static verification checks all 213 records, both source page locators, unique IDs, 1,037 strict KaTeX expressions, 15 bilingual table structures, 44 SVG registrations, 12 coordinate registrations, explicit difficulty metadata and source offline assets.
-- Chromium rendered all 426 staged routes in English and Tamil at 320 × 568. The audit checked page width, math errors and raw command leakage, figure label bounds, the Quick Solution, the answer, the disclosure and navigation. Some long expressions still require their own keyboard-accessible scroll region.
-- Representative views cover 320 × 568, 360 × 800, 390 × 844, 412 × 915, 768 × 1024 and 1280 × 900 in both languages. The mobile checks include figure enlargement, Escape and focus restoration. A 200% root-font check supplements the normal viewport tests. Physical Android and low-bandwidth performance measurements remain open.
-- The Cloudflare student release builder and adaptation completed locally. Staged browser smoke verified Grade 12 access, cross-chapter navigation and offline links. Release gating requires the complete source review and the repository’s mandatory checks before any merge.
-- Production baseline routes checked are listed below. The candidate has no production deployment or live verification. Merge commit and release artifact identity are pending.
+- Chromium rendered all 426 staged routes in English and Tamil at 320 × 568. The audit checked page width, raw notation, figure label bounds, answers, disclosures and navigation. The sweep detected zero page overflow, KaTeX fallbacks, raw command leakage or browser exceptions. Local formula scrolling was required on 276 route and language combinations. Example 4.7’s last three label margins were corrected and retested separately in both languages.
+- Representative views cover 320 × 568, 360 × 800, 390 × 844, 412 × 915, 768 × 1024 and 1280 × 900 in both languages. The mobile checks include figure enlargement, Escape and focus restoration. The representative 200% root-font checks at 320 CSS px passed after wrapping the Tamil disclosure heading. The last geometry figure correction was checked separately at the same scale. Physical Android and low-bandwidth performance measurements remain open. The local gzip sizes were 160 kB for the shared Grade 9 bundle and 206 kB, 97 kB and 134 kB for chapter bundles 3, 4 and 5 respectively.
+- The Cloudflare student release builder and adaptation completed locally. Staged browser smoke verified Grade 12 access, cross-chapter navigation and offline links. The packaged reader also matched the authored records and question markup on 34 chapter and language views. The VER Glyph regression passed 108 bilingual viewport cases. The first PR check run failed the Firestore lane’s plan validation with “Inconsistent shadow projection”. A cache-name-only change was removed after tracing the mismatch to classification of that change in a shallow checkout. The packaged release generates its own versioned worker. GitHub must rerun the mandatory checks before merge.
+- The implementation commit is `c9b27fa1592cdfc0d61288987f7c995596fa0168`. Production baseline routes checked are listed below. The candidate has no production deployment or live verification. The merge commit and production artifact identity are pending.
 
 [Grade 9 geometry baseline](https://samacheermaths.in/site/?class=9&question=c9-4-example-4-6&lang=en) · [Grade 12 reference](https://samacheermaths.in/site/g12-preview/?lang=en#g12-ch3-ex3.5-q6)
