@@ -392,7 +392,7 @@
       const body = polygon([a, b, c, d]) + segment(a, c, `stroke="${accent}"`)
         + at(a, -15, 0, 'A') + at(b, 0, 14, 'B') + at(c, 15, 0, 'C') + at(d, 0, -13, 'D')
         + at(midpoint(a, c), 0, -13, '120' + unit) + at(midpoint(a, b), -26, 5, '100' + unit);
-      return { html: svgWrap(227, title, body), caption: title };
+      return { html: svgWrap(239, title, body, '0 -12 360 239'), caption: title };
     }
     if (/^c9-7-example-7-(?:4|6|8|12|13)$/.test(id)) {
       const carton = id === 'c9-7-example-7-12';
