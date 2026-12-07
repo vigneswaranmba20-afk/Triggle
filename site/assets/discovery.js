@@ -106,6 +106,8 @@
       (typeof document !== 'undefined' && (document.documentElement.hasAttribute('data-android-bundled') || document.documentElement.classList.contains('android-native'))) ||
       (typeof window !== 'undefined' && window.Capacitor && typeof window.Capacitor.isNativePlatform === 'function' && window.Capacitor.isNativePlatform())
     );
+    const showGrade12Directory = isPublic && !isAndroidApp && Boolean(opts.grade12Preview || window.TriggleStudentRelease?.grade12Preview);
+    const grade12DirectoryHref = './g12-preview/?lang=' + encodeURIComponent(lang) + '#home';
     function grade12Card(){
       if(androidRelease)return '';
       const enabled=opts.grade12Preview||window.TriggleStudentRelease?.grade12Preview;
@@ -186,7 +188,8 @@
         escapeHtml(t.class)+' '+g.grade+' '+escapeHtml(t.mathematics)+' <span aria-hidden="true">⌄</span></button></h1>'+
         '<span class="discover-class-count">'+g.chapters.length+' '+escapeHtml(t.chapterCount)+'</span></header>'+
         '<div id="discover-class-options" class="discover-class-options" role="group" aria-label="'+escapeHtml(t.chooseClass)+'" hidden>'+
-        visibleGrades.map(option=>'<button type="button" class="discover-class-option'+(option.grade===g.grade?' is-current':'')+'" data-grade="'+option.grade+'" aria-pressed="'+(option.grade===g.grade)+'">'+escapeHtml(t.class)+' '+option.grade+'</button>').join('')+'</div>'+
+        visibleGrades.map(option=>'<button type="button" class="discover-class-option'+(option.grade===g.grade?' is-current':'')+'" data-grade="'+option.grade+'" aria-pressed="'+(option.grade===g.grade)+'">'+escapeHtml(t.class)+' '+option.grade+'</button>').join('')+
+        (showGrade12Directory?'<button type="button" class="discover-class-option" data-g12-directory aria-pressed="false">'+escapeHtml(t.class)+' 12</button>':'')+'</div>'+
         '<section class="discover-directory-list" aria-label="'+escapeHtml(t.allChapters)+'">'+
         '<div class="discover-chapter-grid" data-chapter-grid>'+g.chapters.map(c=>chapterCard({grade:g.grade,chapter:c})).join('')+'</div></section></div>';
     }
@@ -215,6 +218,7 @@
       if(btn.tagName==='A'){if(!plainClick(e))return;e.preventDefault();}
       openGrade(Number(btn.dataset.grade));
     }));
+    root.querySelector('[data-g12-directory]')?.addEventListener('click',()=>{location.href=grade12DirectoryHref;});
     root.querySelectorAll('[data-home]').forEach(btn=>btn.addEventListener('click',goHome));
     root.querySelectorAll('[data-chapter]').forEach(btn=>btn.addEventListener('click',e=>{
       if(btn.tagName==='A'){if(!plainClick(e))return;e.preventDefault();}
