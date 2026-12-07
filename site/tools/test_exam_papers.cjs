@@ -89,7 +89,7 @@ function validateManifest(manifestPath, baseDir, expectedGrade, expectedYears) {
 }
 
 const g10 = validateManifest(path.join(G10_DIR, 'manifest.json'), G10_DIR, 10, [2026, 2026, 2025, 2024, 2023, 2022]);
-const g12 = validateManifest(path.join(G12_DIR, 'manifest.json'), G12_DIR, 12, [2026, 2025, 2024, 2023, 2022]);
+const g12 = validateManifest(path.join(G12_DIR, 'manifest.json'), G12_DIR, 12, [2026, 2026, 2025, 2024, 2023, 2022]);
 
 const publicG12 = JSON.parse(fs.readFileSync(path.join(G10_DIR, 'g12/manifest.json'), 'utf8'));
 assert.deepEqual(publicG12.papers.map(p => p.id), g12.papers.map(p => p.id));

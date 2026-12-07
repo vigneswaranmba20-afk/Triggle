@@ -1049,6 +1049,960 @@
       ]
     },
     {
+      "id": "tn-dge-g12-2026-jul-supp-maths",
+      "grade": 12,
+      "year": 2026,
+      "session": {
+        "code": "JUL-SUPP",
+        "en": "July 2026",
+        "ta": "ஜூலை 2026"
+      },
+      "language": {
+        "code": "ta-en",
+        "en": "Tamil & English Version",
+        "ta": "தமிழ் மற்றும் ஆங்கில வழி"
+      },
+      "subject": {
+        "code": "9412",
+        "part": "Part - III",
+        "en": "Mathematics",
+        "ta": "கணிதம்"
+      },
+      "marks": 90,
+      "durationMinutes": 180,
+      "pageRange": {
+        "start": 1,
+        "end": 12,
+        "count": 12,
+        "officialTotalPages": 12
+      },
+      "totals": {
+        "printedNumbers": 47,
+        "selectableRecords": 54,
+        "atomicTasks": 62
+      },
+      "records": [
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q01",
+          "printedNumber": 1,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            2
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q01"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q02",
+          "printedNumber": 2,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            2
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q02"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q03",
+          "printedNumber": 3,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            2
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q03"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q04",
+          "printedNumber": 4,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            2
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q04"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q05",
+          "printedNumber": 5,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            2
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q05"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q06",
+          "printedNumber": 6,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            3
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q06"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q07",
+          "printedNumber": 7,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            3
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q07"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q08",
+          "printedNumber": 8,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            3
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q08"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q09",
+          "printedNumber": 9,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            3
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q09"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q10",
+          "printedNumber": 10,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            4
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q10"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q11",
+          "printedNumber": 11,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            4
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q11"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q12",
+          "printedNumber": 12,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            4
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q12"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q13",
+          "printedNumber": 13,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            4
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q13"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q14",
+          "printedNumber": 14,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            5
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q14"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q15",
+          "printedNumber": 15,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            5
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q15"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q16",
+          "printedNumber": 16,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            5
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q16"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q17",
+          "printedNumber": 17,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            5
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q17"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q18",
+          "printedNumber": 18,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            6
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q18"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q19",
+          "printedNumber": 19,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            6
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q19"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q20",
+          "printedNumber": 20,
+          "alternative": null,
+          "part": "I",
+          "marks": 1,
+          "requirement": "compulsory",
+          "answerChoices": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "pdfPages": [
+            6
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q20"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q21",
+          "printedNumber": 21,
+          "alternative": null,
+          "part": "II",
+          "marks": 2,
+          "requirement": "optional_within_part",
+          "answerChoices": [],
+          "pdfPages": [
+            7
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q21"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q22",
+          "printedNumber": 22,
+          "alternative": null,
+          "part": "II",
+          "marks": 2,
+          "requirement": "optional_within_part",
+          "answerChoices": [],
+          "pdfPages": [
+            7
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q22"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q23",
+          "printedNumber": 23,
+          "alternative": null,
+          "part": "II",
+          "marks": 2,
+          "requirement": "optional_within_part",
+          "answerChoices": [],
+          "pdfPages": [
+            7
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q23"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q24",
+          "printedNumber": 24,
+          "alternative": null,
+          "part": "II",
+          "marks": 2,
+          "requirement": "optional_within_part",
+          "answerChoices": [],
+          "pdfPages": [
+            7
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q24"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q25",
+          "printedNumber": 25,
+          "alternative": null,
+          "part": "II",
+          "marks": 2,
+          "requirement": "optional_within_part",
+          "answerChoices": [],
+          "pdfPages": [
+            7
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q25"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q26",
+          "printedNumber": 26,
+          "alternative": null,
+          "part": "II",
+          "marks": 2,
+          "requirement": "optional_within_part",
+          "answerChoices": [],
+          "pdfPages": [
+            7
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q26"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q27",
+          "printedNumber": 27,
+          "alternative": null,
+          "part": "II",
+          "marks": 2,
+          "requirement": "optional_within_part",
+          "answerChoices": [],
+          "pdfPages": [
+            7
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q27"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q28",
+          "printedNumber": 28,
+          "alternative": null,
+          "part": "II",
+          "marks": 2,
+          "requirement": "optional_within_part",
+          "answerChoices": [],
+          "pdfPages": [
+            8
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q28"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q29",
+          "printedNumber": 29,
+          "alternative": null,
+          "part": "II",
+          "marks": 2,
+          "requirement": "optional_within_part",
+          "answerChoices": [],
+          "pdfPages": [
+            8
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q29"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q30",
+          "printedNumber": 30,
+          "alternative": null,
+          "part": "II",
+          "marks": 2,
+          "requirement": "compulsory",
+          "answerChoices": [],
+          "pdfPages": [
+            8
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q30"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q31",
+          "printedNumber": 31,
+          "alternative": null,
+          "part": "III",
+          "marks": 3,
+          "requirement": "optional_within_part",
+          "answerChoices": [],
+          "pdfPages": [
+            8
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q31"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q32",
+          "printedNumber": 32,
+          "alternative": null,
+          "part": "III",
+          "marks": 3,
+          "requirement": "optional_within_part",
+          "answerChoices": [],
+          "pdfPages": [
+            8
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q32"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q33",
+          "printedNumber": 33,
+          "alternative": null,
+          "part": "III",
+          "marks": 3,
+          "requirement": "optional_within_part",
+          "answerChoices": [],
+          "pdfPages": [
+            8
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q33"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q34",
+          "printedNumber": 34,
+          "alternative": null,
+          "part": "III",
+          "marks": 3,
+          "requirement": "optional_within_part",
+          "answerChoices": [],
+          "pdfPages": [
+            8
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q34"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q35",
+          "printedNumber": 35,
+          "alternative": null,
+          "part": "III",
+          "marks": 3,
+          "requirement": "optional_within_part",
+          "answerChoices": [],
+          "pdfPages": [
+            9
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q35"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q36",
+          "printedNumber": 36,
+          "alternative": null,
+          "part": "III",
+          "marks": 3,
+          "requirement": "optional_within_part",
+          "answerChoices": [],
+          "pdfPages": [
+            9
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q36"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q37",
+          "printedNumber": 37,
+          "alternative": null,
+          "part": "III",
+          "marks": 3,
+          "requirement": "optional_within_part",
+          "answerChoices": [],
+          "pdfPages": [
+            9
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q37"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q38",
+          "printedNumber": 38,
+          "alternative": null,
+          "part": "III",
+          "marks": 3,
+          "requirement": "optional_within_part",
+          "answerChoices": [],
+          "pdfPages": [
+            9
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q38"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q39",
+          "printedNumber": 39,
+          "alternative": null,
+          "part": "III",
+          "marks": 3,
+          "requirement": "optional_within_part",
+          "answerChoices": [],
+          "pdfPages": [
+            9
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q39"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q40",
+          "printedNumber": 40,
+          "alternative": null,
+          "part": "III",
+          "marks": 3,
+          "requirement": "compulsory",
+          "answerChoices": [],
+          "pdfPages": [
+            9
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q40"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q41-a",
+          "printedNumber": 41,
+          "alternative": "a",
+          "part": "IV",
+          "marks": 5,
+          "requirement": "choose_one_alternative",
+          "answerChoices": [],
+          "pdfPages": [
+            9
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q41-a-i",
+            "tn-dge-g12-2026-jul-supp-maths-q41-a-ii",
+            "tn-dge-g12-2026-jul-supp-maths-q41-a-iii",
+            "tn-dge-g12-2026-jul-supp-maths-q41-a-iv",
+            "tn-dge-g12-2026-jul-supp-maths-q41-a-v"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q41-b",
+          "printedNumber": 41,
+          "alternative": "b",
+          "part": "IV",
+          "marks": 5,
+          "requirement": "choose_one_alternative",
+          "answerChoices": [],
+          "pdfPages": [
+            10
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q41-b"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q42-a",
+          "printedNumber": 42,
+          "alternative": "a",
+          "part": "IV",
+          "marks": 5,
+          "requirement": "choose_one_alternative",
+          "answerChoices": [],
+          "pdfPages": [
+            10
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q42-a"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q42-b",
+          "printedNumber": 42,
+          "alternative": "b",
+          "part": "IV",
+          "marks": 5,
+          "requirement": "choose_one_alternative",
+          "answerChoices": [],
+          "pdfPages": [
+            10
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q42-b"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q43-a",
+          "printedNumber": 43,
+          "alternative": "a",
+          "part": "IV",
+          "marks": 5,
+          "requirement": "choose_one_alternative",
+          "answerChoices": [],
+          "pdfPages": [
+            10
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q43-a"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q43-b",
+          "printedNumber": 43,
+          "alternative": "b",
+          "part": "IV",
+          "marks": 5,
+          "requirement": "choose_one_alternative",
+          "answerChoices": [],
+          "pdfPages": [
+            10
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q43-b"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q44-a",
+          "printedNumber": 44,
+          "alternative": "a",
+          "part": "IV",
+          "marks": 5,
+          "requirement": "choose_one_alternative",
+          "answerChoices": [],
+          "pdfPages": [
+            10
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q44-a"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q44-b",
+          "printedNumber": 44,
+          "alternative": "b",
+          "part": "IV",
+          "marks": 5,
+          "requirement": "choose_one_alternative",
+          "answerChoices": [],
+          "pdfPages": [
+            11
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q44-b"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q45-a",
+          "printedNumber": 45,
+          "alternative": "a",
+          "part": "IV",
+          "marks": 5,
+          "requirement": "choose_one_alternative",
+          "answerChoices": [],
+          "pdfPages": [
+            11
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q45-a"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q45-b",
+          "printedNumber": 45,
+          "alternative": "b",
+          "part": "IV",
+          "marks": 5,
+          "requirement": "choose_one_alternative",
+          "answerChoices": [],
+          "pdfPages": [
+            11
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q45-b-i",
+            "tn-dge-g12-2026-jul-supp-maths-q45-b-ii",
+            "tn-dge-g12-2026-jul-supp-maths-q45-b-iii",
+            "tn-dge-g12-2026-jul-supp-maths-q45-b-iv"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q46-a",
+          "printedNumber": 46,
+          "alternative": "a",
+          "part": "IV",
+          "marks": 5,
+          "requirement": "choose_one_alternative",
+          "answerChoices": [],
+          "pdfPages": [
+            11
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q46-a"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q46-b",
+          "printedNumber": 46,
+          "alternative": "b",
+          "part": "IV",
+          "marks": 5,
+          "requirement": "choose_one_alternative",
+          "answerChoices": [],
+          "pdfPages": [
+            11
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q46-b"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q47-a",
+          "printedNumber": 47,
+          "alternative": "a",
+          "part": "IV",
+          "marks": 5,
+          "requirement": "choose_one_alternative",
+          "answerChoices": [],
+          "pdfPages": [
+            12
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q47-a"
+          ]
+        },
+        {
+          "id": "tn-dge-g12-2026-jul-supp-maths-q47-b",
+          "printedNumber": 47,
+          "alternative": "b",
+          "part": "IV",
+          "marks": 5,
+          "requirement": "choose_one_alternative",
+          "answerChoices": [],
+          "pdfPages": [
+            12
+          ],
+          "taskIds": [
+            "tn-dge-g12-2026-jul-supp-maths-q47-b-i",
+            "tn-dge-g12-2026-jul-supp-maths-q47-b-ii"
+          ]
+        }
+      ]
+    },
+    {
       "id": "tn-dge-g12-2025-mar-maths",
       "grade": 12,
       "year": 2025,

@@ -1,0 +1,1181 @@
+{
+  "schemaVersion": 1,
+  "status": "cleared_supplementary",
+  "records": {
+    "tn-dge-g12-2026-jul-supp-maths-q01": {
+      "chapterId": "g12-ch1",
+      "concept": "Determinant of adjugate of adjugate",
+      "hint": {
+        "en": "For an n × n non-singular matrix A, |adj(adj A)| = |A|^((n − 1)^2).",
+        "ta": "n × n பூச்சியமற்றக் கோவை அணி A-க்கு |adj(adj A)| = |A|^((n − 1)^2) ஆகும்."
+      },
+      "steps": [
+        {
+          "en": "Equate the exponent (n − 1)^2 to 9 and solve for n > 0.",
+          "ta": "அடுக்கு (n − 1)^2 = 9 எனச் சமப்படுத்தி n காண்க.",
+          "math": "(n-1)^2=9\\Rightarrow n-1=3\\Rightarrow n=4"
+        }
+      ],
+      "answer": {
+        "en": "Option (b).",
+        "ta": "விடை (ஆ).",
+        "math": "n=4"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q02": {
+      "chapterId": "g12-ch2",
+      "concept": "Cube roots of unity",
+      "hint": {
+        "en": "The roots of x^2 + x + 1 = 0 are the non-real cube roots of unity ω and ω^2. Reduce 2020 modulo 3.",
+        "ta": "x^2 + x + 1 = 0-இன் மூலங்கள் ω மற்றும் ω^2 ஆகும். 2020-ஐ 3-ஆல் வகுத்து மீதி காண்க."
+      },
+      "steps": [
+        {
+          "en": "Since 2020 = 3(673) + 1, ω^2020 = ω and ω^4040 = ω^2.",
+          "ta": "2020 = 3(673) + 1 என்பதால் ω^2020 = ω மற்றும் ω^4040 = ω^2.",
+          "math": "\\alpha^{2020}+\\beta^{2020}=\\omega^{2020}+\\omega^{4040}=\\omega+\\omega^2=-1"
+        }
+      ],
+      "answer": {
+        "en": "Option (b).",
+        "ta": "விடை (ஆ).",
+        "math": "-1"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q03": {
+      "chapterId": "g12-ch3",
+      "concept": "Real zeros of a cubic polynomial",
+      "hint": {
+        "en": "Factor out x: x(x^2 − kx + 9) = 0. One root is 0; the quadratic factor has real roots when its discriminant is ≥ 0.",
+        "ta": "x(x^2 − kx + 9) = 0 எனக் காரணிப்படுத்தி, இருபடி காரணியின் தன்மைக்காட்டி ≥ 0 எனக் கொள்க."
+      },
+      "steps": [
+        {
+          "en": "Check the discriminant of x^2 − kx + 9.",
+          "ta": "x^2 − kx + 9-இன் தன்மைக்காட்டியைச் சரிபார்க்கவும்.",
+          "math": "\\Delta=(-k)^2-4(1)(9)\\ge 0\\Rightarrow k^2\\ge 36\\Rightarrow |k|\\ge 6"
+        }
+      ],
+      "answer": {
+        "en": "Option (d).",
+        "ta": "விடை (ஈ).",
+        "math": "|k|\\ge 6"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q04": {
+      "chapterId": "g12-ch4",
+      "concept": "Domain of inverse sine",
+      "hint": {
+        "en": "The argument of sin⁻¹ must lie in [−1, 1].",
+        "ta": "sin⁻¹ சார்பின் உள்ளீடு [−1, 1]-இல் இருக்க வேண்டும்."
+      },
+      "steps": [
+        {
+          "en": "Solve −1 ≤ x^2 − 3 ≤ 1.",
+          "ta": "−1 ≤ x^2 − 3 ≤ 1 எனத் தீர்க்கவும்.",
+          "math": "-1\\le x^2-3\\le 1\\Rightarrow 2\\le x^2\\le 4\\Rightarrow x\\in[-2,-\\sqrt{2}]\\cup[\\sqrt{2},2]"
+        }
+      ],
+      "answer": {
+        "en": "Option (c).",
+        "ta": "விடை (இ).",
+        "math": "[-2,-\\sqrt{2}]\\cup[\\sqrt{2},2]"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q05": {
+      "chapterId": "g12-ch5",
+      "concept": "External tangency of two circles",
+      "hint": {
+        "en": "Since T passes through (0, 0) with centre (0, y), its radius is |y|. Set distance between (1, 1) and (0, y) equal to 1 + |y|.",
+        "ta": "T வட்டம் (0, 0) வழிச் செல்வதால் ஆரம் |y|. மையங்களுக்கு இடைப்பட்ட தொலைவு = 1 + |y| எனச் சமப்படுத்துக."
+      },
+      "steps": [
+        {
+          "en": "Square both sides of √(1 + (y − 1)^2) = 1 + y (for y > 0).",
+          "ta": "√(1 + (y − 1)^2) = 1 + y (y > 0) என இருபுறமும் வர்க்கப்படுத்தவும்.",
+          "math": "1+(y-1)^2=(1+y)^2\\Rightarrow 2-2y+y^2=1+2y+y^2\\Rightarrow 4y=1\\Rightarrow y=\\dfrac{1}{4}"
+        }
+      ],
+      "answer": {
+        "en": "Option (d).",
+        "ta": "விடை (ஈ).",
+        "math": "\\dfrac{1}{4}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q06": {
+      "chapterId": "g12-ch6",
+      "concept": "Direction cosines identity",
+      "hint": {
+        "en": "The sum of squares of direction cosines of any line equals 1.",
+        "ta": "ஒரு கோட்டின் திசைக்கொசைன்களின் வர்க்கங்களின் கூடுதல் 1 ஆகும்."
+      },
+      "steps": [
+        {
+          "en": "Apply l^2 + m^2 + n^2 = 1.",
+          "ta": "l^2 + m^2 + n^2 = 1-ஐப் பயன்படுத்துக.",
+          "math": "\\dfrac{1}{c^2}+\\dfrac{1}{c^2}+\\dfrac{1}{c^2}=1\\Rightarrow c^2=3\\Rightarrow c=\\pm\\sqrt{3}"
+        }
+      ],
+      "answer": {
+        "en": "Option (b).",
+        "ta": "விடை (ஆ).",
+        "math": "c=\\pm\\sqrt{3}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q07": {
+      "chapterId": "g12-ch7",
+      "concept": "Extrema via first derivative",
+      "hint": {
+        "en": "Set f'(x) = 0 to find the critical point x > 0.",
+        "ta": "f'(x) = 0 எனக் கொண்டு x > 0 நிலைப் புள்ளியைக் காண்க."
+      },
+      "steps": [
+        {
+          "en": "Compute f'(x) = 2x e^(−2x)(1 − x) = 0, giving x = 1.",
+          "ta": "f'(x) = 2x e^(−2x)(1 − x) = 0 என்பதால் x = 1.",
+          "math": "f(1)=1^2 e^{-2}=\\dfrac{1}{e^2}"
+        }
+      ],
+      "answer": {
+        "en": "Option (c).",
+        "ta": "விடை (இ).",
+        "math": "\\dfrac{1}{e^2}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q08": {
+      "chapterId": "g12-ch8",
+      "concept": "Differential of a rational function",
+      "hint": {
+        "en": "Rewrite x/(x + 1) = 1 − 1/(x + 1) and differentiate.",
+        "ta": "x/(x + 1) = 1 − 1/(x + 1) என மாற்றி வகையிடுக."
+      },
+      "steps": [
+        {
+          "en": "Compute df = f'(x) dx.",
+          "ta": "df = f'(x) dx கணக்கிடுக.",
+          "math": "f'(x)=\\dfrac{(x+1)(1)-x(1)}{(x+1)^2}=\\dfrac{1}{(x+1)^2}\\Rightarrow df=\\dfrac{1}{(x+1)^2}\\,dx"
+        }
+      ],
+      "answer": {
+        "en": "Option (b).",
+        "ta": "விடை (ஆ).",
+        "math": "\\dfrac{1}{(x+1)^2}\\,dx"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q09": {
+      "chapterId": "g12-ch9",
+      "concept": "Definite integral of odd and even functions",
+      "hint": {
+        "en": "All odd-power terms divided by cos²x are odd functions on [−π/4, π/4], so their integrals vanish.",
+        "ta": "[−π/4, π/4] இடைவெளியில் ஒற்றைப்படை சார்புகளின் தொகையீடு பூச்சியம் ஆகும்."
+      },
+      "steps": [
+        {
+          "en": "Only 1/cos²x = sec²x remains, which is even.",
+          "ta": "இரட்டைப்படை பகுதி sec²x மட்டுமே எஞ்சும்.",
+          "math": "\\int_{-\\pi/4}^{\\pi/4}\\sec^2 x\\,dx=2\\int_0^{\\pi/4}\\sec^2 x\\,dx=2[\\tan x]_0^{\\pi/4}=2"
+        }
+      ],
+      "answer": {
+        "en": "Option (c).",
+        "ta": "விடை (இ).",
+        "math": "2"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q10": {
+      "chapterId": "g12-ch10",
+      "concept": "Variable separable ODE",
+      "hint": {
+        "en": "Separate dy and dx, then integrate 1/√(1 − x²).",
+        "ta": "மாறிகளைப் பிரித்து 1/√(1 − x²)-ஐத் தொகையிடுக."
+      },
+      "steps": [
+        {
+          "en": "Integrate both sides.",
+          "ta": "இருபுறமும் தொகையிடவும்.",
+          "math": "\\int dy+\\int\\dfrac{dx}{\\sqrt{1-x^2}}=c\\Rightarrow y+\\sin^{-1}x=c"
+        }
+      ],
+      "answer": {
+        "en": "Option (a).",
+        "ta": "விடை (அ).",
+        "math": "y+\\sin^{-1}x=c"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q11": {
+      "chapterId": "g12-ch1",
+      "concept": "Determinant of adjugate of a product",
+      "hint": {
+        "en": "For a 2×2 matrix M, |adj(M)| = |M|. Also |AB| = |A||B|.",
+        "ta": "2×2 அணிக்கு |adj(AB)| = |AB| = |A||B| ஆகும்."
+      },
+      "steps": [
+        {
+          "en": "Compute |A| and |B| and multiply.",
+          "ta": "|A| மற்றும் |B| மதிப்புகளைக் கண்டு பெருக்கவும்.",
+          "math": "|A|=10,\\;|B|=-8\\Rightarrow |\\operatorname{adj}(AB)|=|A||B|=-80"
+        }
+      ],
+      "answer": {
+        "en": "Option (b).",
+        "ta": "விடை (ஆ).",
+        "math": "-80"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q12": {
+      "chapterId": "g12-ch2",
+      "concept": "Principal argument of a quotient",
+      "hint": {
+        "en": "Multiply numerator and denominator by 1 − i√3, then locate the quadrant.",
+        "ta": "1 − i√3-ஆல் தொகுதி, பகுதியைப் பெருக்கி காற்பகுதியைக் காண்க."
+      },
+      "steps": [
+        {
+          "en": "Simplify the quotient to (−5/2) + i(5√3/2) in Quadrant II.",
+          "ta": "சுருக்கினால் இரண்டாம் காற்பகுதி எண் (−5/2) + i(5√3/2) கிடைக்கும்.",
+          "math": "\\dfrac{-10(1-i\\sqrt{3})}{4}=5\\left(-\\dfrac{1}{2}+i\\dfrac{\\sqrt{3}}{2}\\right)\\Rightarrow \\theta=\\pi-\\dfrac{\\pi}{3}=\\dfrac{2\\pi}{3}"
+        }
+      ],
+      "answer": {
+        "en": "Option (c).",
+        "ta": "விடை (இ).",
+        "math": "\\dfrac{2\\pi}{3}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q13": {
+      "chapterId": "g12-ch7",
+      "concept": "Indeterminate form ∞ − ∞",
+      "hint": {
+        "en": "Rewrite cot x − 1/x as (x cos x − sin x)/(x sin x) and apply L'Hôpital's rule twice.",
+        "ta": "cot x − 1/x = (x cos x − sin x)/(x sin x) என எழுதி லோபிதாலின் விதியைப் பயன்படுத்துக."
+      },
+      "steps": [
+        {
+          "en": "Apply L'Hôpital's rule to the 0/0 form.",
+          "ta": "0/0 வடிவத்திற்கு லோபிதாலின் விதியைப் பயன்படுத்தவும்.",
+          "math": "\\lim_{x\\to 0}\\dfrac{x\\cos x-\\sin x}{x\\sin x}=\\lim_{x\\to 0}\\dfrac{-x\\sin x}{\\sin x+x\\cos x}=\\lim_{x\\to 0}\\dfrac{-x}{1+x\\cot x}=0"
+        }
+      ],
+      "answer": {
+        "en": "Option (a).",
+        "ta": "விடை (அ).",
+        "math": "0"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q14": {
+      "chapterId": "g12-ch9",
+      "concept": "Standard arctangent definite integral",
+      "hint": {
+        "en": "Use ∫ 1/(a² + x²) dx = (1/a) tan⁻¹(x/a).",
+        "ta": "∫ 1/(a² + x²) dx = (1/a) tan⁻¹(x/a) என்ற சூத்திரத்தைப் பயன்படுத்துக."
+      },
+      "steps": [
+        {
+          "en": "Evaluate the integral and solve for a.",
+          "ta": "தொகையிட்டு a-ஐக் காண்க.",
+          "math": "\\dfrac{1}{2}\\tan^{-1}\\left(\\dfrac{a}{2}\\right)=\\dfrac{\\pi}{8}\\Rightarrow \\tan^{-1}\\left(\\dfrac{a}{2}\\right)=\\dfrac{\\pi}{4}\\Rightarrow a=2"
+        }
+      ],
+      "answer": {
+        "en": "Option (d).",
+        "ta": "விடை (ஈ).",
+        "math": "2"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q15": {
+      "chapterId": "g12-ch12",
+      "concept": "Tautology, contradiction, and negation",
+      "hint": {
+        "en": "A biconditional p ↔ q is true only when p and q have the same truth value, not for arbitrary p and q.",
+        "ta": "p மற்றும் q வெவ்வேறு மெய்மதிப்புகள் கொண்டால் p ↔ q தவறாகும்; எனவே அது எப்போதும் மெய்மமாகாது."
+      },
+      "steps": [
+        {
+          "en": "Check each statement: (a), (b), (c) are standard definitions; (d) fails whenever p and q differ in truth value.",
+          "ta": "(a), (b), (c) சரியானவை; (d) என்பது p, q மெய்மதிப்புகள் மாறுபடும்போது தவறாகும்.",
+          "math": "p=T,\\;q=F\\implies (p\\leftrightarrow q)=F"
+        }
+      ],
+      "answer": {
+        "en": "Option (d).",
+        "ta": "விடை (ஈ).",
+        "math": "\\text{Option (d)}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q16": {
+      "chapterId": "g12-ch6",
+      "concept": "Coplanarity via scalar triple product",
+      "hint": {
+        "en": "Three vectors are coplanar iff their scalar triple product [a, b, c] = 0.",
+        "ta": "மூன்று வெக்டர்கள் ஒரு தளத்தில் அமைய [a, b, c] = 0 ஆக இருக்க வேண்டும்."
+      },
+      "steps": [
+        {
+          "en": "Expand the 3×3 determinant and solve for m.",
+          "ta": "3×3 அணிக்கோவையை விரித்து m காண்க.",
+          "math": "\\begin{vmatrix}1&-3&4\\\\2&-1&3\\\\m&2&1\\end{vmatrix}=-7+3(2-3m)+4(4+m)=15-5m=0\\Rightarrow m=3"
+        }
+      ],
+      "answer": {
+        "en": "Option (c).",
+        "ta": "விடை (இ).",
+        "math": "m=3"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q17": {
+      "chapterId": "g12-ch11",
+      "concept": "Random variable for coin-toss difference",
+      "hint": {
+        "en": "If there are i heads in n tosses, there are n − i tails.",
+        "ta": "n சுண்டல்களில் i தலைகள் கிடைத்தால், பூக்களின் எண்ணிக்கை n − i ஆகும்."
+      },
+      "steps": [
+        {
+          "en": "Compute X = i − (n − i).",
+          "ta": "X = i − (n − i) எனக் கணக்கிடுக.",
+          "math": "X=i-(n-i)=2i-n,\\quad i=0,1,2,\\dots,n"
+        }
+      ],
+      "answer": {
+        "en": "Option (b).",
+        "ta": "விடை (ஆ).",
+        "math": "2i-n,\\;i=0,1,2,\\dots,n"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q18": {
+      "chapterId": "g12-ch8",
+      "concept": "Domain of logarithmic differential",
+      "hint": {
+        "en": "The real logarithm log(f(x)) is only defined when f(x) > 0.",
+        "ta": "மெய் மடக்கை log(f(x)) என்பது f(x) > 0 ஆகும்போது மட்டுமே வரையறுக்கப்படும்."
+      },
+      "steps": [
+        {
+          "en": "Option (d) assumes f(x) < 0, where log(f(x)) is not a real-valued function.",
+          "ta": "(ஈ)-இல் f(x) < 0 என்பதால் log(f(x)) மெய்மதிப்புச் சார்பாக இருக்காது.",
+          "math": "f(x)<0\\implies \\log(f(x))\\notin\\mathbb{R}"
+        }
+      ],
+      "answer": {
+        "en": "Option (d).",
+        "ta": "விடை (ஈ).",
+        "math": "\\text{Option (d)}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q19": {
+      "chapterId": "g12-ch11",
+      "concept": "Bernoulli distribution mean and variance",
+      "hint": {
+        "en": "Let p = P(X = 1) and q = P(X = 0) = 1 − p. Then E(X) = p and Var(X) = pq.",
+        "ta": "p = P(X = 1), q = P(X = 0) = 1 − p எனக் கொள்க. E(X) = p, Var(X) = pq ஆகும்."
+      },
+      "steps": [
+        {
+          "en": "Substitute into E(X) = 3 Var(X).",
+          "ta": "E(X) = 3 Var(X)-இல் பிரதியிடுக.",
+          "math": "p=3pq\\Rightarrow q=\\dfrac{1}{3}\\Rightarrow P(X=0)=\\dfrac{1}{3}"
+        }
+      ],
+      "answer": {
+        "en": "Option (d).",
+        "ta": "விடை (ஈ).",
+        "math": "\\dfrac{1}{3}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q20": {
+      "chapterId": "g12-ch10",
+      "concept": "Order and degree of a differential equation",
+      "hint": {
+        "en": "Degree is the highest power of the highest-order derivative after clearing radicals and fractions in derivatives.",
+        "ta": "வகைக்கெழுக்களில் உள்ள பின்னம் மற்றும் வர்க்கமூலங்களை நீக்கிய பின், உயர்வரிசை வகைக்கெழுவின் அடுக்கே படி ஆகும்."
+      },
+      "steps": [
+        {
+          "en": "In (c), √cos x (dx − dy) − √sin x (dx + dy) = 0 is linear in dy/dx, so order = 1 and degree = 1.",
+          "ta": "(இ)-இல் dy/dx-இன் அடுக்கு 1 என்பதால் வரிசை 1, படி 1 ஆகும்.",
+          "math": "(\\sqrt{\\cos x}+\\sqrt{\\sin x})\\dfrac{dy}{dx}=\\sqrt{\\cos x}-\\sqrt{\\sin x}"
+        }
+      ],
+      "answer": {
+        "en": "Option (c).",
+        "ta": "விடை (இ).",
+        "math": "\\text{Option (c)}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q21": {
+      "chapterId": "g12-ch1",
+      "concept": "Orthogonal matrix verification",
+      "hint": {
+        "en": "A square matrix A is orthogonal iff A A^T = I.",
+        "ta": "ஒரு சதுர அணி A செங்குத்து அணியாக இருக்க A A^T = I என நிறுவ வேண்டும்."
+      },
+      "steps": [
+        {
+          "en": "Multiply A by its transpose A^T.",
+          "ta": "A-ஐ அதன் நிரை நிரல் மாற்று அணி A^T-உடன் பெருக்கவும்.",
+          "math": "A A^T=\\begin{bmatrix}\\cos\\theta&-\\sin\\theta\\\\\\sin\\theta&\\cos\\theta\\end{bmatrix}\\begin{bmatrix}\\cos\\theta&\\sin\\theta\\\\-\\sin\\theta&\\cos\\theta\\end{bmatrix}=\\begin{bmatrix}\\cos^2\\theta+\\sin^2\\theta&0\\\\0&\\sin^2\\theta+\\cos^2\\theta\\end{bmatrix}=I_2"
+        }
+      ],
+      "answer": {
+        "en": "Proved: A A^T = I_2, so A is orthogonal.",
+        "ta": "நிரூபிக்கப்பட்டது: A A^T = I_2 என்பதால் A ஒரு செங்குத்து அணி.",
+        "math": "A A^T=I_2"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q22": {
+      "chapterId": "g12-ch2",
+      "concept": "Powers of i in rectangular form",
+      "hint": {
+        "en": "Rationalize (1 + i)/(1 − i) first; it simplifies to i.",
+        "ta": "முதலில் (1 + i)/(1 − i) = i எனச் சுருக்கிப் பின்னர் கனப்படுத்துக."
+      },
+      "steps": [
+        {
+          "en": "Evaluate (1+i)/(1−i) = i and (1−i)/(1+i) = −i, then cube and subtract.",
+          "ta": "(1+i)/(1−i) = i மற்றும் (1−i)/(1+i) = −i எனப் பிரதியிட்டுக் கணக்கிடுக.",
+          "math": "i^3-(-i)^3=-i-i=-2i"
+        }
+      ],
+      "answer": {
+        "en": "−2i.",
+        "ta": "−2i.",
+        "math": "-2i"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q23": {
+      "chapterId": "g12-ch3",
+      "concept": "Descartes' rule of signs",
+      "hint": {
+        "en": "Check sign changes in P(x) and P(−x). Notice all exponents are even.",
+        "ta": "P(x) மற்றும் P(−x) ஆகியவற்றில் குறி மாற்றங்களை எண்ணுக; அனைத்து அடுக்குகளும் இரட்டைப்படை."
+      },
+      "steps": [
+        {
+          "en": "Since every term has an even exponent and a positive coefficient, neither P(x) nor P(−x) has any sign change, and P(0) = 2019 ≠ 0.",
+          "ta": "அனைத்து உறுப்புகளும் இரட்டை அடுக்கு மற்றும் மிகைக் கெழு கொண்டவை; எனவே P(x), P(−x) இரண்டிலும் குறி மாற்றம் இல்லை.",
+          "math": "\\text{Positive roots}=0,\\;\\text{Negative roots}=0,\\;0\\text{ is not a root}\\implies 2018\\text{ non-real complex roots}"
+        }
+      ],
+      "answer": {
+        "en": "All 2018 roots are imaginary (non-real complex).",
+        "ta": "அனைத்து 2018 மூலங்களும் மெய்யற்ற கலப்பெண் மூலங்கள் ஆகும்.",
+        "math": "\\text{2018 non-real complex roots}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q24": {
+      "chapterId": "g12-ch4",
+      "concept": "Principal value of cosec⁻¹",
+      "hint": {
+        "en": "Recall that cosec(−π/2) = −1 and −π/2 lies in the principal range [−π/2, π/2] \\ {0}.",
+        "ta": "cosec(−π/2) = −1 மற்றும் −π/2 என்பது முதன்மை வீச்சில் உள்ளது."
+      },
+      "steps": [
+        {
+          "en": "Use the oddness cosec⁻¹(−x) = −cosec⁻¹(x).",
+          "ta": "cosec⁻¹(−1) = −cosec⁻¹(1) எனக் காண்க.",
+          "math": "\\operatorname{cosec}^{-1}(-1)=-\\dfrac{\\pi}{2}"
+        }
+      ],
+      "answer": {
+        "en": "−π/2.",
+        "ta": "−π/2.",
+        "math": "-\\dfrac{\\pi}{2}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q25": {
+      "chapterId": "g12-ch5",
+      "concept": "Latus rectum of a parabola",
+      "hint": {
+        "en": "The focus of y² = −4ax is (−a, 0). Substitute x = −a into the parabola equation.",
+        "ta": "y² = −4ax-இன் குவியம் (−a, 0) ஆகும். x = −a எனப் பிரதியிட்டு முனைப் புள்ளிகளைக் காண்க."
+      },
+      "steps": [
+        {
+          "en": "Find the endpoints of the latus rectum at x = −a.",
+          "ta": "x = −a எனும்போது y² = 4a² ⇒ y = ±2a.",
+          "math": "x=-a\\implies y^2=4a^2\\implies y=\\pm 2a\\implies \\text{Length}=2a-(-2a)=4a"
+        }
+      ],
+      "answer": {
+        "en": "Proved: length of latus rectum = 4a.",
+        "ta": "நிரூபிக்கப்பட்டது: செவ்வகல நீளம் = 4a.",
+        "math": "4a"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q26": {
+      "chapterId": "g12-ch7",
+      "concept": "Hypotheses of Rolle's theorem",
+      "hint": {
+        "en": "Check continuity of f(x) = |1/x| at x = 0 ∈ [−1, 1].",
+        "ta": "x = 0 ∈ [−1, 1] புள்ளியில் f(x) = |1/x| தொடர்ச்சியாக உள்ளதா எனச் சரிபார்க்கவும்."
+      },
+      "steps": [
+        {
+          "en": "At x = 0 ∈ [−1, 1], f(x) is undefined and has an infinite discontinuity.",
+          "ta": "x = 0 ∈ [−1, 1] புள்ளியில் f(x) வரையறுக்கப்படவில்லை; எனவே தொடர்ச்சியற்றது.",
+          "math": "\\lim_{x\\to 0}\\left|\\dfrac{1}{x}\\right|=\\infty\\implies f\\text{ is not continuous on }[-1,1]"
+        }
+      ],
+      "answer": {
+        "en": "Rolle's theorem is not applicable because f is not continuous at x = 0 ∈ [−1, 1].",
+        "ta": "x = 0 ∈ [−1, 1] புள்ளியில் சார்பு தொடர்ச்சியற்றதாக இருப்பதால் ரோலின் தேற்றத்தைப் பயன்படுத்த முடியாது.",
+        "math": "\\text{Not continuous at }x=0\\in[-1,1]"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q27": {
+      "chapterId": "g12-ch8",
+      "concept": "Absolute error using differentials",
+      "hint": {
+        "en": "Compute actual change ΔA = π(12.65² − 12.5²) and approximate change dA = 2πr dr with r = 12.5, dr = 0.15.",
+        "ta": "உண்மை மாற்றம் ΔA = π(12.65² − 12.5²) மற்றும் தோராய மாற்றம் dA = 2πr dr ஆகியவற்றின் வேறுபாட்டைக் காண்க."
+      },
+      "steps": [
+        {
+          "en": "Compute ΔA and dA, then take |ΔA − dA|.",
+          "ta": "ΔA மற்றும் dA கணக்கிட்டு |ΔA − dA| காண்க.",
+          "math": "\\begin{aligned}\\Delta A&=\\pi(12.65^2-12.5^2)=3.7725\\pi\\text{ cm}^2\\\\dA&=2\\pi(12.5)(0.15)=3.75\\pi\\text{ cm}^2\\\\|\\Delta A-dA|&=0.0225\\pi\\text{ cm}^2\\end{aligned}"
+        }
+      ],
+      "answer": {
+        "en": "0.0225π cm².",
+        "ta": "0.0225π செ.மீ².",
+        "math": "0.0225\\pi\\text{ cm}^2"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q28": {
+      "chapterId": "g12-ch9",
+      "concept": "King's property of definite integrals",
+      "hint": {
+        "en": "Replace x with 2 + 3 − x = 5 − x and add the two integrals.",
+        "ta": "x-க்கு பதிலாக 5 − x எனப் பிரதியிட்டு இரு தொகையீடுகளையும் கூட்டுக."
+      },
+      "steps": [
+        {
+          "en": "Add I and the transformed integral.",
+          "ta": "I மற்றும் x → 5 − x மாற்றிய தொகையீட்டைக் கூட்டவும்.",
+          "math": "2I=\\int_2^3\\dfrac{\\sqrt{x}+\\sqrt{5-x}}{\\sqrt{5-x}+\\sqrt{x}}\\,dx=\\int_2^3 1\\,dx=1\\implies I=\\dfrac{1}{2}"
+        }
+      ],
+      "answer": {
+        "en": "1/2.",
+        "ta": "1/2.",
+        "math": "\\dfrac{1}{2}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q29": {
+      "chapterId": "g12-ch10",
+      "concept": "Variable separable ODE",
+      "hint": {
+        "en": "Bring 1 + y² to the dy side and 1 + x² to the dx side.",
+        "ta": "1 + y²-ஐ dy பக்கமும் 1 + x²-ஐ dx பக்கமும் கொண்டு செல்க."
+      },
+      "steps": [
+        {
+          "en": "Integrate both sides.",
+          "ta": "இருபுறமும் தொகையிடவும்.",
+          "math": "\\int\\dfrac{dy}{1+y^2}=\\int\\dfrac{dx}{1+x^2}\\Rightarrow \\tan^{-1}y=\\tan^{-1}x+c"
+        }
+      ],
+      "answer": {
+        "en": "tan⁻¹ y = tan⁻¹ x + c.",
+        "ta": "tan⁻¹ y = tan⁻¹ x + c.",
+        "math": "\\tan^{-1}y=\\tan^{-1}x+c"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q30": {
+      "chapterId": "g12-ch11",
+      "concept": "Normalization of a PDF",
+      "hint": {
+        "en": "Since e^(−|x|) is even, ∫_{−∞}^{∞} k e^(−|x|) dx = 2k ∫_0^∞ e^(−x) dx = 1.",
+        "ta": "e^(−|x|) இரட்டைப்படை சார்பு என்பதால் 2k ∫_0^∞ e^(−x) dx = 1 எனச் சமப்படுத்துக."
+      },
+      "steps": [
+        {
+          "en": "Evaluate the improper integral and solve for k.",
+          "ta": "முறையற்றத் தொகையீட்டைக் கணக்கிட்டு k காண்க.",
+          "math": "2k\\int_0^\\infty e^{-x}\\,dx=2k[-e^{-x}]_0^\\infty=2k(1)=1\\Rightarrow k=\\dfrac{1}{2}"
+        }
+      ],
+      "answer": {
+        "en": "k = 1/2.",
+        "ta": "k = 1/2.",
+        "math": "k=\\dfrac{1}{2}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q31": {
+      "chapterId": "g12-ch1",
+      "concept": "Cramer's rule for 2×2 system",
+      "hint": {
+        "en": "Rewrite as 5x − 2y = −16 and x + 3y = 7 before forming Δ, Δ_x, Δ_y.",
+        "ta": "சமன்பாடுகளை 5x − 2y = −16 மற்றும் x + 3y = 7 என மாற்றி எழுதி Δ, Δ_x, Δ_y காண்க."
+      },
+      "steps": [
+        {
+          "en": "Compute the three determinants.",
+          "ta": "மூன்று அணிக்கோவைகளையும் கணக்கிடுக.",
+          "math": "\\Delta=\\begin{vmatrix}5&-2\\\\1&3\\end{vmatrix}=17,\\;\\Delta_x=\\begin{vmatrix}-16&-2\\\\7&3\\end{vmatrix}=-34,\\;\\Delta_y=\\begin{vmatrix}5&-16\\\\1&7\\end{vmatrix}=51"
+        },
+        {
+          "en": "Divide by Δ.",
+          "ta": "Δ-ஆல் வகுத்து x, y காண்க.",
+          "math": "x=\\dfrac{-34}{17}=-2,\\quad y=\\dfrac{51}{17}=3"
+        }
+      ],
+      "answer": {
+        "en": "x = −2, y = 3.",
+        "ta": "x = −2, y = 3.",
+        "math": "x=-2,\\;y=3"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q32": {
+      "chapterId": "g12-ch2",
+      "concept": "Triangle inequality for complex numbers",
+      "hint": {
+        "en": "Expand |z_1 + z_2|² = (z_1 + z_2)(z̄_1 + z̄_2) and use Re(z) ≤ |z|.",
+        "ta": "|z_1 + z_2|² = (z_1 + z_2)(z̄_1 + z̄_2) என விரித்து Re(z) ≤ |z| என்பதைப் பயன்படுத்துக."
+      },
+      "steps": [
+        {
+          "en": "Expand |z_1 + z_2|² and bound the real part.",
+          "ta": "|z_1 + z_2|²-ஐ விரித்து மெய்ப்பகுதியை வரம்பிடுக.",
+          "math": "\\begin{aligned}|z_1+z_2|^2&=(z_1+z_2)(\\bar{z}_1+\\bar{z}_2)=|z_1|^2+2\\operatorname{Re}(z_1\\bar{z}_2)+|z_2|^2\\\\&\\le |z_1|^2+2|z_1||z_2|+|z_2|^2=(|z_1|+|z_2|)^2\\end{aligned}"
+        },
+        {
+          "en": "Take non-negative square roots.",
+          "ta": "வர்க்கமூலம் எடுக்கவும்.",
+          "math": "|z_1+z_2|\\le |z_1|+|z_2|"
+        }
+      ],
+      "answer": {
+        "en": "Proved: |z_1 + z_2| ≤ |z_1| + |z_2|.",
+        "ta": "நிரூபிக்கப்பட்டது: |z_1 + z_2| ≤ |z_1| + |z_2|.",
+        "math": "|z_1+z_2|\\le |z_1|+|z_2|"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q33": {
+      "chapterId": "g12-ch3",
+      "concept": "Discriminant analysis",
+      "hint": {
+        "en": "Compute Δ = k² − 8k = k(k − 8) and test intervals around k = 0 and k = 8.",
+        "ta": "தன்மைக்காட்டி Δ = k² − 8k = k(k − 8)-இன் குறியை k = 0, 8 புள்ளிகளைச் சுற்றி ஆராய்க."
+      },
+      "steps": [
+        {
+          "en": "Factor the discriminant Δ = k(k − 8).",
+          "ta": "தன்மைக்காட்டி Δ = k(k − 8)-ஐக் காரணிப்படுத்துக.",
+          "math": "\\Delta=k^2-4(2)(k)=k(k-8)"
+        },
+        {
+          "en": "Classify all three cases.",
+          "ta": "மூன்று நிலைகளையும் வகைப்படுத்துக.",
+          "math": "\\begin{cases}\\Delta<0\\;(0<k<8):&\\text{non-real complex}\\\\\\Delta=0\\;(k=0\\text{ or }k=8):&\\text{real and equal}\\\\\\Delta>0\\;(k<0\\text{ or }k>8):&\\text{real and distinct}\\end{cases}"
+        }
+      ],
+      "answer": {
+        "en": "Non-real for 0 < k < 8; real & equal for k = 0, 8; real & distinct for k < 0 or k > 8.",
+        "ta": "0 < k < 8 எனில் மெய்யற்ற கலப்பெண்; k = 0, 8 எனில் மெய் மற்றும் சமம்; k < 0 அல்லது k > 8 எனில் மெய் மற்றும் வெவ்வேறானவை.",
+        "math": "\\Delta=k(k-8)"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q34": {
+      "chapterId": "g12-ch9",
+      "concept": "Definite integral of absolute value",
+      "hint": {
+        "en": "Split [−4, 4] at x = −3 where x + 3 changes sign.",
+        "ta": "x + 3 குறி மாறும் x = −3 புள்ளியில் [−4, 4] இடைவெளியைப் பிரிக்கவும்."
+      },
+      "steps": [
+        {
+          "en": "Integrate −(x + 3) on [−4, −3] and (x + 3) on [−3, 4].",
+          "ta": "[−4, −3]-இல் −(x + 3) மற்றும் [−3, 4]-இல் (x + 3) எனத் தொகையிடுக.",
+          "math": "\\int_{-4}^{-3}-(x+3)\\,dx+\\int_{-3}^4(x+3)\\,dx=\\left[-\\dfrac{(x+3)^2}{2}\\right]_{-4}^{-3}+\\left[\\dfrac{(x+3)^2}{2}\\right]_{-3}^4=\\dfrac{1}{2}+\\dfrac{49}{2}=25"
+        }
+      ],
+      "answer": {
+        "en": "25.",
+        "ta": "25.",
+        "math": "25"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q35": {
+      "chapterId": "g12-ch6",
+      "concept": "Scalar triple product of cross products",
+      "hint": {
+        "en": "Let u = a × b, then expand u × (b × c) = (u · c)b − (u · b)c.",
+        "ta": "u = a × b எனக் கொண்டு u × (b × c) = (u · c)b − (u · b)c என விரிவுபடுத்துக."
+      },
+      "steps": [
+        {
+          "en": "Expand (a × b) × (b × c).",
+          "ta": "(a × b) × (b × c)-ஐ விரிவுபடுத்துக.",
+          "math": "((\\vec{a}\\times\\vec{b})\\times(\\vec{b}\\times\\vec{c}))=[\\vec{a},\\vec{b},\\vec{c}]\\vec{b}-0"
+        },
+        {
+          "en": "Take dot product with c × a.",
+          "ta": "c × a உடன் புள்ளிப் பெருக்கல் செய்க.",
+          "math": "([\\vec{a},\\vec{b},\\vec{c}]\\vec{b})\\cdot(\\vec{c}\\times\\vec{a})=[\\vec{a},\\vec{b},\\vec{c}][\\vec{b},\\vec{c},\\vec{a}]=[\\vec{a},\\vec{b},\\vec{c}]^2"
+        }
+      ],
+      "answer": {
+        "en": "Proved.",
+        "ta": "நிரூபிக்கப்பட்டது.",
+        "math": "[\\vec{a},\\vec{b},\\vec{c}]^2"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q36": {
+      "chapterId": "g12-ch7",
+      "concept": "Absolute extrema on a closed interval",
+      "hint": {
+        "en": "Solve f'(x) = 0, keep critical points in (−3, 2), and evaluate f at −3, −2, 1, 2.",
+        "ta": "f'(x) = 0 தீர்த்து, (−3, 2)-இல் உள்ள நிலைப் புள்ளிகள் மற்றும் எல்லைப் புள்ளிகளில் f மதிப்பைக் காண்க."
+      },
+      "steps": [
+        {
+          "en": "Find critical points.",
+          "ta": "நிலைப் புள்ளிகளைக் காண்க.",
+          "math": "f'(x)=6x^2+6x-12=6(x+2)(x-1)=0\\Rightarrow x=-2,\\;1"
+        },
+        {
+          "en": "Evaluate f at x = −3, −2, 1, 2.",
+          "ta": "x = −3, −2, 1, 2-இல் f மதிப்பு காண்க.",
+          "math": "f(-3)=-9,\\;f(-2)=20,\\;f(1)=-7,\\;f(2)=4"
+        }
+      ],
+      "answer": {
+        "en": "Absolute maximum = 20 (at x = −2), absolute minimum = −9 (at x = −3).",
+        "ta": "மீப்பெரு பெருமம் = 20 (x = −2), மீச்சிறு சிறுமம் = −9 (x = −3).",
+        "math": "\\max=20,\\;\\min=-9"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q37": {
+      "chapterId": "g12-ch8",
+      "concept": "Multivariable chain rule",
+      "hint": {
+        "en": "Compute du/dt = (∂u/∂x)(dx/dt) + (∂u/∂y)(dy/dt) + (∂u/∂z)(dz/dt).",
+        "ta": "du/dt = (∂u/∂x)(dx/dt) + (∂u/∂y)(dy/dt) + (∂u/∂z)(dz/dt) சூத்திரத்தைப் பயன்படுத்துக."
+      },
+      "steps": [
+        {
+          "en": "Differentiate u partially and x, y, z with respect to t.",
+          "ta": "பகுதி வகைக்கெழுக்கள் மற்றும் t பொறுத்த வகைக்கெழுக்களைக் காண்க.",
+          "math": "\\dfrac{du}{dt}=y^2z^3\\cos t+2xyz^3(-\\sin t)+3xy^2z^2(2e^{2t})"
+        },
+        {
+          "en": "Substitute x, y, z in terms of t (or keep factored form).",
+          "ta": "t வடிவில் பிரதியிட்டுச் சுருக்கவும்.",
+          "math": "\\dfrac{du}{dt}=(1+e^{2t})^2\\cos t\\big[(1+e^{2t})(\\cos^2 t-2\\sin^2 t)+6\\sin t\\cos t\\,e^{2t}\\big]"
+        }
+      ],
+      "answer": {
+        "en": "du/dt = y²z³ cos t − 2xyz³ sin t + 6xy²z² e^(2t).",
+        "ta": "du/dt = y²z³ cos t − 2xyz³ sin t + 6xy²z² e^(2t).",
+        "math": "y^2z^3\\cos t-2xyz^3\\sin t+6xy^2z^2e^{2t}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q38": {
+      "chapterId": "g12-ch11",
+      "concept": "Binomial distribution PMF",
+      "hint": {
+        "en": "Here n = 5, p = 1/2, q = 1/2. Write P(X = x) = C(5, x) p^x q^(5 − x).",
+        "ta": "n = 5, p = 1/2, q = 1/2 எனக் கொண்டு P(X = x) = C(5, x) p^x q^(5 − x) எழுதுக."
+      },
+      "steps": [
+        {
+          "en": "Substitute n = 5, p = 1/2, q = 1/2.",
+          "ta": "n = 5, p = 1/2, q = 1/2 எனப் பிரதியிடவும்.",
+          "math": "P(X=x)=\\binom{5}{x}\\left(\\dfrac{1}{2}\\right)^x\\left(\\dfrac{1}{2}\\right)^{5-x}=\\dfrac{\\binom{5}{x}}{32},\\quad x=0,1,2,3,4,5"
+        }
+      ],
+      "answer": {
+        "en": "P(X = x) = C(5, x)/32 for x = 0, 1, 2, 3, 4, 5.",
+        "ta": "P(X = x) = C(5, x)/32, x = 0, 1, 2, 3, 4, 5.",
+        "math": "P(X=x)=\\binom{5}{x}\\left(\\dfrac{1}{2}\\right)^5,\\;x=0,\\dots,5"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q39": {
+      "chapterId": "g12-ch12",
+      "concept": "De Morgan's equivalence via truth table",
+      "hint": {
+        "en": "Evaluate ¬(p ∧ q) and ¬p ∨ ¬q for all four truth-value combinations (T,T), (T,F), (F,T), (F,F).",
+        "ta": "(T,T), (T,F), (F,T), (F,F) ஆகிய நான்கு நிலைகளுக்கும் இரு பக்கங்களின் மெய்மதிப்புகளை ஒப்பிடுக."
+      },
+      "steps": [
+        {
+          "en": "Compare the columns ¬(p ∧ q) and ¬p ∨ ¬q across all 4 rows.",
+          "ta": "4 நிரைகளிலும் ¬(p ∧ q) மற்றும் ¬p ∨ ¬q நிரல்கள் சமமாக உள்ளன.",
+          "math": "\\begin{array}{cc|cc|c}p&q&p\\wedge q&\\neg(p\\wedge q)&\\neg p\\vee\\neg q\\\\\\hline T&T&T&F&F\\\\T&F&F&T&T\\\\F&T&F&T&T\\\\F&F&F&T&T\\end{array}"
+        }
+      ],
+      "answer": {
+        "en": "Proved: ¬(p ∧ q) ≡ ¬p ∨ ¬q.",
+        "ta": "நிரூபிக்கப்பட்டது: ¬(p ∧ q) ≡ ¬p ∨ ¬q.",
+        "math": "\\neg(p\\wedge q)\\equiv\\neg p\\vee\\neg q"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q40": {
+      "chapterId": "g12-ch4",
+      "concept": "Trigonometric equation with inverse sine",
+      "hint": {
+        "en": "Let θ = sin⁻¹ x, so sin θ = x and cos(2θ) = 1 − 2 sin²θ.",
+        "ta": "θ = sin⁻¹ x எனக் கொண்டால் cos(2θ) = 1 − 2x² ஆகும்."
+      },
+      "steps": [
+        {
+          "en": "Solve 1 − 2x² = 1/9 with x > 0.",
+          "ta": "1 − 2x² = 1/9 என்பதை x > 0 எனத் தீர்க்கவும்.",
+          "math": "1-2x^2=\\dfrac{1}{9}\\Rightarrow 2x^2=\\dfrac{8}{9}\\Rightarrow x^2=\\dfrac{4}{9}\\Rightarrow x=\\dfrac{2}{3}"
+        }
+      ],
+      "answer": {
+        "en": "x = 2/3.",
+        "ta": "x = 2/3.",
+        "math": "x=\\dfrac{2}{3}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q41-a": {
+      "chapterId": "g12-ch12",
+      "concept": "Modular addition group (Z_5, +_5)",
+      "hint": {
+        "en": "Write the 5×5 addition modulo 5 table for {0, 1, 2, 3, 4}.",
+        "ta": "{0, 1, 2, 3, 4} மீது கூட்டல் மட்டு 5 அட்டவணையை அமைத்து 5 பண்புகளையும் சரிபார்க்கவும்."
+      },
+      "steps": [
+        {
+          "en": "Construct the Cayley table for (Z_5, +_5): every entry lies in Z_5 (closure), the table is symmetric about the main diagonal (commutative), and addition mod 5 is associative.",
+          "ta": "கெய்லி அட்டவணையில் அனைத்து உறுப்புகளும் Z_5-இல் உள்ளன (அடைவு), அட்டவணை மூலைவிட்டத்திற்குச் சமச்சீர் (பரிமாற்று), மற்றும் கூட்டல் மட்டு 5 சேர்ப்புப் பண்பு உடையது.",
+          "math": "\\begin{array}{c|ccccc}+_5&0&1&2&3&4\\\\\\hline0&0&1&2&3&4\\\\1&1&2&3&4&0\\\\2&2&3&4&0&1\\\\3&3&4&0&1&2\\\\4&4&0&1&2&3\\end{array}"
+        },
+        {
+          "en": "Identity is 0; inverses of 0, 1, 2, 3, 4 are 0, 4, 3, 2, 1 respectively.",
+          "ta": "சமனி உறுப்பு 0; 0, 1, 2, 3, 4 ஆகியவற்றின் எதிர்மறைகள் முறையே 0, 4, 3, 2, 1 ஆகும்.",
+          "math": "e=0,\\quad (-a)\\bmod 5=5-a\\text{ for }a\\ne 0"
+        }
+      ],
+      "answer": {
+        "en": "All five properties hold on (Z_5, +_5).",
+        "ta": "ஐந்து பண்புகளும் (Z_5, +_5)-இல் நிறைவு பெறுகின்றன.",
+        "math": "\\text{All 5 group properties verified}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q41-b": {
+      "chapterId": "g12-ch7",
+      "concept": "Optimization of perimeter with one open side",
+      "hint": {
+        "en": "Let x be the side parallel to the river and y the two perpendicular sides. Minimize L = x + 2y with xy = 180000.",
+        "ta": "ஆற்றங்கரை பக்கம் x, மற்ற இரு பக்கங்கள் y எனக் கொண்டு xy = 180000 நிபந்தனையில் L = x + 2y-ஐச் சிறுமமாக்குக."
+      },
+      "steps": [
+        {
+          "en": "Express L in terms of y: L(y) = 180000/y + 2y, and set L'(y) = 0.",
+          "ta": "L(y) = 180000/y + 2y என எழுதி L'(y) = 0 தீர்க்கவும்.",
+          "math": "L'(y)=-\\dfrac{180000}{y^2}+2=0\\Rightarrow y^2=90000\\Rightarrow y=300\\text{ m},\\;x=600\\text{ m}"
+        },
+        {
+          "en": "Confirm L''(300) > 0 and compute minimum L.",
+          "ta": "L''(300) > 0 என உறுதிப்படுத்தி சிறும வேலி நீளம் காண்க.",
+          "math": "L_{\\min}=600+2(300)=1200\\text{ m}"
+        }
+      ],
+      "answer": {
+        "en": "1200 m.",
+        "ta": "1200 மீட்டர்.",
+        "math": "1200\\text{ m}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q42-a": {
+      "chapterId": "g12-ch2",
+      "concept": "Locus from complex argument",
+      "hint": {
+        "en": "Write (z − i)/(z + 2) = (x + i(y − 1))/((x + 2) + iy), multiply by the conjugate of the denominator, and equate Re = Im (> 0).",
+        "ta": "(z − i)/(z + 2)-ஐ a + ib வடிவில் எழுதி, கோணம் π/4 என்பதால் a = b (> 0) எனச் சமப்படுத்துக."
+      },
+      "steps": [
+        {
+          "en": "Compute the real and imaginary parts of (z − i)/(z + 2).",
+          "ta": "(z − i)/(z + 2)-இன் மெய் மற்றும் கற்பனைப் பகுதிகளைக் காண்க.",
+          "math": "\\dfrac{(x+i(y-1))((x+2)-iy)}{(x+2)^2+y^2}=\\dfrac{(x^2+2x+y^2-y)+i(2y-x-2)}{(x+2)^2+y^2}"
+        },
+        {
+          "en": "Since arg = π/4, Im = Re (and both > 0).",
+          "ta": "வீச்சு π/4 என்பதால் மெய் = கற்பனை எனச் சமப்படுத்திச் சுருக்கவும்.",
+          "math": "x^2+2x+y^2-y=2y-x-2\\Rightarrow x^2+y^2+3x-3y+2=0"
+        }
+      ],
+      "answer": {
+        "en": "Proved: x² + y² + 3x − 3y + 2 = 0.",
+        "ta": "நிரூபிக்கப்பட்டது: x² + y² + 3x − 3y + 2 = 0.",
+        "math": "x^2+y^2+3x-3y+2=0"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q42-b": {
+      "chapterId": "g12-ch9",
+      "concept": "Area between two parabolas",
+      "hint": {
+        "en": "Solve y² = 4x and x² = 4y simultaneously to get x = 0 and x = 4.",
+        "ta": "y² = 4x மற்றும் x² = 4y சந்திப்புப் புள்ளிகள் x = 0, x = 4 ஆகியவற்றைக் கண்டு தொகையிடுக."
+      },
+      "steps": [
+        {
+          "en": "Find the points of intersection (0, 0) and (4, 4).",
+          "ta": "சந்திப்புப் புள்ளிகள் (0, 0) மற்றும் (4, 4) காண்க.",
+          "math": "\\left(\\dfrac{x^2}{4}\\right)^2=4x\\Rightarrow x^4-64x=0\\Rightarrow x=0,\\;4"
+        },
+        {
+          "en": "Integrate upper curve 2√x minus lower curve x²/4 from 0 to 4.",
+          "ta": "0 முதல் 4 வரை (2√x − x²/4)-ஐத் தொகையிடவும்.",
+          "math": "A=\\int_0^4\\left(2\\sqrt{x}-\\dfrac{x^2}{4}\\right)dx=\\left[\\dfrac{4}{3}x^{3/2}-\\dfrac{x^3}{12}\\right]_0^4=\\dfrac{32}{3}-\\dfrac{16}{3}=\\dfrac{16}{3}\\text{ sq. units}"
+        }
+      ],
+      "answer": {
+        "en": "16/3 sq. units.",
+        "ta": "16/3 சதுர அலகுகள்.",
+        "math": "\\dfrac{16}{3}\\text{ sq. units}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q43-a": {
+      "chapterId": "g12-ch5",
+      "concept": "Tangent and normal to an ellipse",
+      "hint": {
+        "en": "Divide by 108 to get x²/9 + y²/12 = 1 (a = 3, b = 2√3). Evaluate (a cos θ, b sin θ) at θ = π/3.",
+        "ta": "108-ஆல் வகுத்து x²/9 + y²/12 = 1 பெற்று, θ = π/3 புள்ளி (3/2, 3)-இல் தொடுகோடு, செங்கோடு காண்க."
+      },
+      "steps": [
+        {
+          "en": "Find the point of contact at θ = π/3.",
+          "ta": "θ = π/3-இல் தொடும் புள்ளியைக் காண்க.",
+          "math": "\\dfrac{x^2}{9}+\\dfrac{y^2}{12}=1,\\quad (x_1,y_1)=\\left(3\\cos\\dfrac{\\pi}{3},\\;2\\sqrt{3}\\sin\\dfrac{\\pi}{3}\\right)=\\left(\\dfrac{3}{2},\\;3\\right)"
+        },
+        {
+          "en": "Write the tangent and normal equations.",
+          "ta": "தொடுகோடு மற்றும் செங்கோட்டுச் சமன்பாடுகளை எழுதுக.",
+          "math": "\\begin{aligned}\\text{Tangent: }&\\dfrac{x(3/2)}{9}+\\dfrac{y(3)}{12}=1\\Rightarrow 2x+3y-12=0\\\\\\text{Normal: }&y-3=\\dfrac{3}{2}\\left(x-\\dfrac{3}{2}\\right)\\Rightarrow 6x-4y+3=0\\end{aligned}"
+        }
+      ],
+      "answer": {
+        "en": "Tangent: 2x + 3y − 12 = 0; Normal: 6x − 4y + 3 = 0.",
+        "ta": "தொடுகோடு: 2x + 3y − 12 = 0; செங்கோடு: 6x − 4y + 3 = 0.",
+        "math": "2x+3y-12=0,\\;6x-4y+3=0"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q43-b": {
+      "chapterId": "g12-ch7",
+      "concept": "Related rates on a conical pile",
+      "hint": {
+        "en": "Since r = h/2, h = 2r. Substitute into V = (1/3)πr²h before differentiating.",
+        "ta": "r = h/2 ⇒ h = 2r என்பதை V = (1/3)πr²h-இல் பிரதியிட்டு t பொறுத்து வகையிடுக."
+      },
+      "steps": [
+        {
+          "en": "Write V in terms of r and differentiate.",
+          "ta": "V-ஐ r வடிவில் எழுதி வகையிடவும்.",
+          "math": "V=\\dfrac{1}{3}\\pi r^2(2r)=\\dfrac{2}{3}\\pi r^3\\implies \\dfrac{dV}{dt}=2\\pi r^2\\dfrac{dr}{dt}"
+        },
+        {
+          "en": "Substitute dV/dt = 50 and r = 5.",
+          "ta": "dV/dt = 50, r = 5 எனப் பிரதியிடவும்.",
+          "math": "50=2\\pi(25)\\dfrac{dr}{dt}\\implies \\dfrac{dr}{dt}=\\dfrac{1}{\\pi}\\text{ m/min}"
+        }
+      ],
+      "answer": {
+        "en": "1/π m/min.",
+        "ta": "1/π மீ/நிமிடம்.",
+        "math": "\\dfrac{1}{\\pi}\\text{ m/min}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q44-a": {
+      "chapterId": "g12-ch3",
+      "concept": "Type-II even-degree reciprocal equation",
+      "hint": {
+        "en": "Notice x = 1 and x = −1 are roots (or group (x⁴ − 1) + 3x(x² − 1) = 0).",
+        "ta": "(x⁴ − 1) + 3x(x² − 1) = 0 எனக் குழுவாக்கி (x² − 1)-ஐப் பொதுக் காரணியாக எடுக்கவும்."
+      },
+      "steps": [
+        {
+          "en": "Factor out (x² − 1).",
+          "ta": "(x² − 1)-ஐப் பொதுக் காரணியாக எடுத்துக் காரணிப்படுத்துக.",
+          "math": "(x^4-1)+3x(x^2-1)=(x^2-1)(x^2+3x+1)=0"
+        },
+        {
+          "en": "Solve both quadratic factors.",
+          "ta": "இருபடி காரணிகளைத் தீர்க்கவும்.",
+          "math": "x=\\pm 1,\\quad x=\\dfrac{-3\\pm\\sqrt{5}}{2}"
+        }
+      ],
+      "answer": {
+        "en": "x = 1, −1, (−3 + √5)/2, (−3 − √5)/2.",
+        "ta": "x = 1, −1, (−3 + √5)/2, (−3 − √5)/2.",
+        "math": "\\left\\{1,\\;-1,\\;\\dfrac{-3+\\sqrt{5}}{2},\\;\\dfrac{-3-\\sqrt{5}}{2}\\right\\}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q44-b": {
+      "chapterId": "g12-ch10",
+      "concept": "Exponential growth differential equation",
+      "hint": {
+        "en": "Solve dP/dt = kP to get P(t) = P₀ e^(kt), then use e^(5k) = 3.",
+        "ta": "dP/dt = kP ⇒ P(t) = P₀ e^(kt) எனக் கொண்டு e^(5k) = 3-ஐப் பயன்படுத்துக."
+      },
+      "steps": [
+        {
+          "en": "Solve the ODE and apply P(0) = P₀, P(5) = 3P₀.",
+          "ta": "வகைக்கெழுச் சமன்பாட்டைத் தீர்த்து நிபந்தனைகளைப் பயன்படுத்துக.",
+          "math": "P(t)=P_0e^{kt},\\quad P(5)=P_0e^{5k}=3P_0\\Rightarrow e^{5k}=3"
+        },
+        {
+          "en": "Evaluate P(10).",
+          "ta": "t = 10 எனும்போது P(10) காண்க.",
+          "math": "P(10)=P_0e^{10k}=P_0(e^{5k})^2=9P_0"
+        }
+      ],
+      "answer": {
+        "en": "9 times the initial number of bacteria.",
+        "ta": "ஆரம்ப பாக்டீரியா எண்ணிக்கையின் 9 மடங்கு.",
+        "math": "9P_0"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q45-a": {
+      "chapterId": "g12-ch5",
+      "concept": "Locus of a point on a sliding rod",
+      "hint": {
+        "en": "If the rod makes angle θ with the x-axis, x = 0.9 cos θ and y = 0.3 sin θ.",
+        "ta": "தடி x-அச்சுடன் θ கோணம் செய்தால் x = 0.9 cos θ மற்றும் y = 0.3 sin θ ஆகும்."
+      },
+      "steps": [
+        {
+          "en": "Use similar triangles for P(x, y) at distance 0.3 m from the x-axis end (and 0.9 m from the y-axis end).",
+          "ta": "x-அச்சு முனையிலிருந்து 0.3 மீ (y-அச்சு முனையிலிருந்து 0.9 மீ) தொலைவில் P(x, y) உள்ளது.",
+          "math": "\\cos\\theta=\\dfrac{x}{0.9},\\;\\sin\\theta=\\dfrac{y}{0.3}\\implies \\dfrac{x^2}{(0.9)^2}+\\dfrac{y^2}{(0.3)^2}=1"
+        },
+        {
+          "en": "Compute eccentricity e with a = 0.9 and b = 0.3.",
+          "ta": "a = 0.9, b = 0.3 எனக் கொண்டு மையத் தொலைத்தகவு e காண்க.",
+          "math": "e=\\sqrt{1-\\dfrac{b^2}{a^2}}=\\sqrt{1-\\dfrac{0.09}{0.81}}=\\sqrt{\\dfrac{8}{9}}=\\dfrac{2\\sqrt{2}}{3}"
+        }
+      ],
+      "answer": {
+        "en": "Locus is x²/(0.9)² + y²/(0.3)² = 1; eccentricity e = 2√2/3.",
+        "ta": "நியமப்பாதை x²/(0.9)² + y²/(0.3)² = 1; மையத் தொலைத்தகவு e = 2√2/3.",
+        "math": "e=\\dfrac{2\\sqrt{2}}{3}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q45-b": {
+      "chapterId": "g12-ch11",
+      "concept": "Uniform continuous distribution on [1, 5]",
+      "hint": {
+        "en": "First find k from ∫_1^5 k dx = 1, then integrate f(t) from −∞ to x for F(x).",
+        "ta": "முதலில் ∫_1^5 k dx = 1-லிருந்து k = 1/4 கண்டு, பின்னர் F(x) மற்றும் நிகழ்தகவுகளைக் காண்க."
+      },
+      "steps": [
+        {
+          "en": "Find k and the cumulative distribution function F(x).",
+          "ta": "k மதிப்பு மற்றும் பரவல் சார்பு F(x) காண்க.",
+          "math": "\\int_1^5 k\\,dx=4k=1\\Rightarrow k=\\dfrac{1}{4},\\quad F(x)=\\begin{cases}0,&x<1\\\\\\dfrac{x-1}{4},&1\\le x\\le 5\\\\1,&x>5\\end{cases}"
+        },
+        {
+          "en": "Compute the three probabilities.",
+          "ta": "மூன்று நிகழ்தகவுகளையும் காண்க.",
+          "math": "P(X<3)=\\dfrac{3-1}{4}=\\dfrac{1}{2},\\;P(2<X<4)=\\dfrac{4-2}{4}=\\dfrac{1}{2},\\;P(3\\le X)=\\dfrac{5-3}{4}=\\dfrac{1}{2}"
+        }
+      ],
+      "answer": {
+        "en": "(i) F(x) = (x−1)/4 on [1,5]; (ii) 1/2; (iii) 1/2; (iv) 1/2.",
+        "ta": "(i) F(x) = (x−1)/4 [1,5]-இல்; (ii) 1/2; (iii) 1/2; (iv) 1/2.",
+        "math": "\\text{(i) }\\dfrac{x-1}{4}\\;(1\\le x\\le 5),\\;\\text{(ii) }\\dfrac{1}{2},\\;\\text{(iii) }\\dfrac{1}{2},\\;\\text{(iv) }\\dfrac{1}{2}"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q46-a": {
+      "chapterId": "g12-ch6",
+      "concept": "Vector proof of sin(α − β)",
+      "hint": {
+        "en": "Let â = cos α î + sin α ĵ and b̂ = cos β î + sin β ĵ, and compare b̂ × â in two ways.",
+        "ta": "â = cos α î + sin α ĵ, b̂ = cos β î + sin β ĵ எனக் கொண்டு b̂ × â-ஐ இரு வழிகளில் கணக்கிடுக."
+      },
+      "steps": [
+        {
+          "en": "Express b̂ × â using the angle (α − β) between them and using components.",
+          "ta": "இடைப்பட்ட கோணம் (α − β) மற்றும் கூறுகள் வழியாக b̂ × â-ஐக் கணக்கிடுக.",
+          "math": "\\begin{aligned}\\hat{b}\\times\\hat{a}&=\\sin(\\alpha-\\beta)\\hat{k}\\\\\\hat{b}\\times\\hat{a}&=(\\cos\\beta\\sin\\alpha-\\sin\\beta\\cos\\alpha)\\hat{k}\\end{aligned}"
+        }
+      ],
+      "answer": {
+        "en": "Proved: sin(α − β) = sin α cos β − cos α sin β.",
+        "ta": "நிரூபிக்கப்பட்டது: sin(α − β) = sin α cos β − cos α sin β.",
+        "math": "\\sin(\\alpha-\\beta)=\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q46-b": {
+      "chapterId": "g12-ch10",
+      "concept": "First-order linear ODE",
+      "hint": {
+        "en": "Divide by x dx to put in standard form dy/dx + P(x)y = Q(x).",
+        "ta": "x dx-ஆல் வகுத்து dy/dx + P(x)y = Q(x) என்ற நேரிய வடிவில் எழுதுக."
+      },
+      "steps": [
+        {
+          "en": "Rewrite in standard linear form and compute the integrating factor.",
+          "ta": "நேரிய வடிவில் எழுதித் தொகையீட்டுக் காரணி காண்க.",
+          "math": "\\dfrac{dy}{dx}-\\left(\\dfrac{1}{x}-\\tan x\\right)y=x\\cos x,\\quad \\text{I.F.}=e^{-\\ln x-\\ln|\\cos x|}=\\dfrac{1}{x\\cos x}"
+        },
+        {
+          "en": "Multiply by I.F. and integrate.",
+          "ta": "தொகையீட்டுக் காரணியால் பெருக்கித் தொகையிடுக.",
+          "math": "\\dfrac{y}{x\\cos x}=\\int 1\\,dx=x+c\\implies y=(x+c)x\\cos x"
+        }
+      ],
+      "answer": {
+        "en": "y = (x + c) x cos x.",
+        "ta": "y = (x + c) x cos x.",
+        "math": "y=(x+c)x\\cos x"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q47-a": {
+      "chapterId": "g12-ch6",
+      "concept": "Plane through a point parallel to two lines",
+      "hint": {
+        "en": "The normal vector is n = b_1 × b_2 where b_1 = (2, 3, 1) and b_2 = (2, −5, −3).",
+        "ta": "தளத்தின் செங்குத்து வெக்டர் n = b_1 × b_2 ஆகும்."
+      },
+      "steps": [
+        {
+          "en": "Compute the normal vector b_1 × b_2.",
+          "ta": "செங்குத்து வெக்டர் b_1 × b_2 காண்க.",
+          "math": "\\vec{b}_1\\times\\vec{b}_2=\\begin{vmatrix}\\hat{i}&\\hat{j}&\\hat{k}\\\\2&3&1\\\\2&-5&-3\\end{vmatrix}=-4\\hat{i}+8\\hat{j}-16\\hat{k}\\parallel \\hat{i}-2\\hat{j}+4\\hat{k}"
+        },
+        {
+          "en": "Write non-parametric vector and Cartesian equations using a = (2, 3, 6).",
+          "ta": "வெக்டர் மற்றும் கார்டீசியன் சமன்பாடுகளை எழுதுக.",
+          "math": "\\vec{r}\\cdot(\\hat{i}-2\\hat{j}+4\\hat{k})=2-6+24=20,\\quad x-2y+4z=20"
+        }
+      ],
+      "answer": {
+        "en": "Vector: r·(î − 2ĵ + 4k̂) = 20; Cartesian: x − 2y + 4z = 20.",
+        "ta": "வெக்டர்: r·(î − 2ĵ + 4k̂) = 20; கார்டீசியன்: x − 2y + 4z = 20.",
+        "math": "x-2y+4z=20"
+      }
+    },
+    "tn-dge-g12-2026-jul-supp-maths-q47-b": {
+      "chapterId": "g12-ch1",
+      "concept": "Homogeneous linear system determinant",
+      "hint": {
+        "en": "A homogeneous 3×3 system has a trivial solution iff Δ ≠ 0 and a non-trivial solution iff Δ = 0.",
+        "ta": "ஒருபடித்தான தொகுப்பிற்கு Δ ≠ 0 எனில் வெளிப்படைத் தீர்வும், Δ = 0 எனில் வெளிப்படையற்ற தீர்வும் கிடைக்கும்."
+      },
+      "steps": [
+        {
+          "en": "Compute the coefficient determinant Δ.",
+          "ta": "கெழு அணிக்கோவை Δ காண்க.",
+          "math": "\\Delta=\\begin{vmatrix}1&1&3\\\\4&3&\\lambda\\\\2&1&2\\end{vmatrix}=1(6-\\lambda)-1(8-2\\lambda)+3(4-6)=\\lambda-8"
+        },
+        {
+          "en": "Classify trivial and non-trivial cases.",
+          "ta": "இரு நிலைகளையும் எழுதுக.",
+          "math": "\\text{(i) Trivial: }\\lambda\\ne 8,\\quad \\text{(ii) Non-trivial: }\\lambda=8"
+        }
+      ],
+      "answer": {
+        "en": "(i) Trivial solution for λ ≠ 8; (ii) non-trivial solution for λ = 8.",
+        "ta": "(i) λ ≠ 8 எனில் வெளிப்படைத் தீர்வு; (ii) λ = 8 எனில் வெளிப்படையற்ற தீர்வு.",
+        "math": "\\text{(i) }\\lambda\\ne 8,\\;\\text{(ii) }\\lambda=8"
+      }
+    }
+  }
+}

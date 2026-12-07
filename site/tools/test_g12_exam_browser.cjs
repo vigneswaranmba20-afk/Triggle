@@ -15,7 +15,9 @@ const inventory = require('../../docs/exam-intelligence/v3/EXAM_SOURCE_INVENTORY
 const textbookMatches = require('../../docs/exam-intelligence/v3/VERIFIED_TEXTBOOK_MAPPINGS.json').questions;
 const pilot = require('../../docs/exam-intelligence/v3/MARCH_2026_WORKING.json');
 const earlier = require('../../docs/exam-intelligence/v3/EARLIER_PAPERS_WORKING.json');
-const working = { ...pilot.records, ...earlier.records };
+const suppWorkingPath = path.join(repo, 'docs/exam-intelligence/v3/SUPPLEMENTARY_PAPERS_WORKING.json');
+const suppWorking = require('node:fs').existsSync(suppWorkingPath) ? require(suppWorkingPath).records : {};
+const working = { ...pilot.records, ...earlier.records, ...suppWorking };
 const pdfLinks = require('../exam-papers/pdf-links.js');
 const { checkSupplementarySession } = require('./exam_supplementary_test_support.cjs');
 const publicManifest = require('../exam-papers/g12/manifest.json');
@@ -24,7 +26,8 @@ const releaseLevels = {};
 const aliases = { easy: 'easy', moderate: 'medium', challenging: 'hard' };
 const overrides = JSON.parse(require('node:fs').readFileSync(path.join(source, exam, 'spectrum-levels.js'), 'utf8')
   .split('Object.freeze(')[1].trim().slice(0, -2));
-for (const session of ['2026-mar', '2025-mar', '2024-mar', '2023-mar', '2022-may']) {
+for (const paper of publicManifest.papers) {
+  const session = paper.id.replace(/^tn-dge-g12-/, '').replace(/-maths$/, '');
   for (const row of require(`../exam-papers/g12/${session}.json`).index.questions) {
     releaseLevels[row.id] = Object.hasOwn(overrides, row.id) ? overrides[row.id] : aliases[row.difficulty];
   }
@@ -77,13 +80,14 @@ async function checkPublic(base, browser) {
   await page.goto(route(base));
   await page.locator('.ep-card').first().waitFor();
   assert.deepEqual(await page.locator('.ep-card').evaluateAll(cards => cards.map(card => Number(card.dataset.year))),
-    [2026, 2025, 2024, 2023, 2022]);
+    publicManifest.papers.map(paper => paper.year));
   assert.deepEqual(loaded, ['/exam-papers/g12/manifest.json'], 'Do not load paper or chapter packs on the landing page');
-  assert.equal(await page.locator('.ep-card .ep-card-practise').count(), 5, 'Paper cards use Practise as primary CTA');
-  assert.equal(await page.locator('.ep-card a[download]').count(), 5, 'Paper cards offer Mathematics-only PDF downloads');
+  assert.equal(await page.locator('.ep-card .ep-card-practise').count(), publicManifest.papers.length, 'Paper cards use Practise as primary CTA');
+  assert.equal(await page.locator('.ep-card a[download]').count(), publicManifest.papers.length, 'Paper cards offer Mathematics-only PDF downloads');
 
   const questionBundles = {};
-  for (const session of ['2026-mar', '2025-mar', '2024-mar', '2023-mar', '2022-may']) {
+  for (const paper of publicManifest.papers) {
+    const session = paper.id.replace(/^tn-dge-g12-/, '').replace(/-maths$/, '');
     Object.assign(questionBundles, require(`../../docs/exam-intelligence/v3/questions/${session}.json`).questions);
   }
 
