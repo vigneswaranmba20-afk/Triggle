@@ -22,6 +22,10 @@
     "3": {
       "en": "97–128",
       "ta": "103–141"
+    },
+    "4": {
+      "en": "129–end of chapter",
+      "ta": "142–end of chapter"
     }
   },
   "concepts": [
@@ -773,6 +777,384 @@
       "tests": [
         "test_math.py",
         "test_browser.py"
+      ]
+    },
+    {
+      "chapter": 4,
+      "id": "g12-ch4-principal-inverse-branches",
+      "section": "4.1 4.2 4.3",
+      "sections": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "sectionStartPrintedPage": {
+        "en": 129,
+        "ta": 142
+      },
+      "sectionStartPdfPage": {
+        "en": 137,
+        "ta": 150
+      },
+      "sectionAnchors": [
+        {
+          "section": "4.1",
+          "printed": {
+            "en": 129,
+            "ta": 142
+          },
+          "pdf": {
+            "en": 137,
+            "ta": 150
+          }
+        },
+        {
+          "section": "4.2",
+          "printed": {
+            "en": 130,
+            "ta": 143
+          },
+          "pdf": {
+            "en": 138,
+            "ta": 151
+          }
+        },
+        {
+          "section": "4.3",
+          "printed": {
+            "en": 133,
+            "ta": 146
+          },
+          "pdf": {
+            "en": 141,
+            "ta": 154
+          }
+        }
+      ],
+      "baseline": {
+        "en": "existing",
+        "ta": "existing"
+      },
+      "objective": "Reverse sine using its one-to-one branch",
+      "prerequisite": "Basic trigonometric ratios and radian angles",
+      "examSkill": "Reverse sine using its one-to-one branch",
+      "videoIds": [
+        "020"
+      ],
+      "diagram": "inverse",
+      "remaining": [
+        "Direct source-page reconciliation against both SCERT PDFs",
+        "Independent Tamil editorial review",
+        "Public video playback and full audio alignment",
+        "Mobile and CI validation"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py",
+        "../infinity/test_models.cjs"
+      ]
+    },
+    {
+      "chapter": 4,
+      "id": "g12-ch4-inverse-cosine",
+      "section": "4.4",
+      "sections": [
+        "4.4"
+      ],
+      "sectionStartPrintedPage": {
+        "en": 138,
+        "ta": 152
+      },
+      "sectionStartPdfPage": {
+        "en": 146,
+        "ta": 160
+      },
+      "sectionAnchors": [
+        {
+          "section": "4.4",
+          "printed": {
+            "en": 138,
+            "ta": 152
+          },
+          "pdf": {
+            "en": 146,
+            "ta": 160
+          }
+        }
+      ],
+      "baseline": {
+        "en": "new-route",
+        "ta": "new-route"
+      },
+      "objective": "Find principal cosine angles including negative inputs",
+      "prerequisite": "Basic trigonometric ratios and radian angles",
+      "examSkill": "Find principal cosine angles including negative inputs",
+      "videoIds": [
+        "021"
+      ],
+      "diagram": "prismInverseCosine",
+      "remaining": [
+        "Direct source-page reconciliation against both SCERT PDFs",
+        "Independent Tamil editorial review",
+        "Public video playback and full audio alignment",
+        "Mobile and CI validation"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py",
+        "../infinity/test_models.cjs"
+      ]
+    },
+    {
+      "chapter": 4,
+      "id": "g12-ch4-inverse-tangent",
+      "section": "4.5",
+      "sections": [
+        "4.5"
+      ],
+      "sectionStartPrintedPage": {
+        "en": 143,
+        "ta": 157
+      },
+      "sectionStartPdfPage": {
+        "en": 151,
+        "ta": 165
+      },
+      "sectionAnchors": [
+        {
+          "section": "4.5",
+          "printed": {
+            "en": 143,
+            "ta": 157
+          },
+          "pdf": {
+            "en": 151,
+            "ta": 165
+          }
+        }
+      ],
+      "baseline": {
+        "en": "new-route",
+        "ta": "new-route"
+      },
+      "objective": "Recognize open principal endpoints and all-real domain",
+      "prerequisite": "Basic trigonometric ratios and radian angles",
+      "examSkill": "Recognize open principal endpoints and all-real domain",
+      "videoIds": [
+        "022"
+      ],
+      "diagram": "prismInverseTangent",
+      "remaining": [
+        "Direct source-page reconciliation against both SCERT PDFs",
+        "Independent Tamil editorial review",
+        "Public video playback and full audio alignment",
+        "Mobile and CI validation"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py",
+        "../infinity/test_models.cjs"
+      ]
+    },
+    {
+      "chapter": 4,
+      "id": "g12-ch4-reciprocal-trig-inverses",
+      "section": "4.6 4.7 4.8",
+      "sections": [
+        "4.6",
+        "4.7",
+        "4.8"
+      ],
+      "sectionStartPrintedPage": {
+        "en": 148,
+        "ta": 163
+      },
+      "sectionStartPdfPage": {
+        "en": 156,
+        "ta": 171
+      },
+      "sectionAnchors": [
+        {
+          "section": "4.6",
+          "printed": {
+            "en": 148,
+            "ta": 163
+          },
+          "pdf": {
+            "en": 156,
+            "ta": 171
+          }
+        },
+        {
+          "section": "4.7",
+          "printed": {
+            "en": 149,
+            "ta": 165
+          },
+          "pdf": {
+            "en": 157,
+            "ta": 173
+          }
+        },
+        {
+          "section": "4.8",
+          "printed": {
+            "en": 151,
+            "ta": 167
+          },
+          "pdf": {
+            "en": 159,
+            "ta": 175
+          }
+        }
+      ],
+      "baseline": {
+        "en": "existing",
+        "ta": "existing"
+      },
+      "objective": "Compare reciprocal inverse domains and excluded angles",
+      "prerequisite": "Basic trigonometric ratios and radian angles",
+      "examSkill": "Compare reciprocal inverse domains and excluded angles",
+      "videoIds": [
+        "023"
+      ],
+      "diagram": "prismReciprocalInverses",
+      "remaining": [
+        "Direct source-page reconciliation against both SCERT PDFs",
+        "Independent Tamil editorial review",
+        "Public video playback and full audio alignment",
+        "Mobile and CI validation"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py",
+        "../infinity/test_models.cjs"
+      ]
+    },
+    {
+      "chapter": 4,
+      "id": "g12-ch4-angle-folding",
+      "section": "4.9",
+      "sections": [
+        "4.9"
+      ],
+      "sectionStartPrintedPage": {
+        "en": 153,
+        "ta": 168
+      },
+      "sectionStartPdfPage": {
+        "en": 161,
+        "ta": 176
+      },
+      "sectionAnchors": [
+        {
+          "section": "4.9",
+          "printed": {
+            "en": 153,
+            "ta": 168
+          },
+          "pdf": {
+            "en": 161,
+            "ta": 176
+          }
+        }
+      ],
+      "baseline": {
+        "en": "new-route",
+        "ta": "new-route"
+      },
+      "objective": "Return an equivalent angle in the principal interval",
+      "prerequisite": "Basic trigonometric ratios and radian angles",
+      "examSkill": "Return an equivalent angle in the principal interval",
+      "videoIds": [
+        "024"
+      ],
+      "diagram": "principalIdentity",
+      "remaining": [
+        "Direct source-page reconciliation against both SCERT PDFs",
+        "Independent Tamil editorial review",
+        "Public video playback and full audio alignment",
+        "Mobile and CI validation"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py",
+        "../infinity/test_models.cjs"
+      ]
+    },
+    {
+      "chapter": 4,
+      "id": "g12-ch4-inverse-trig-identities",
+      "section": "4.10",
+      "sections": [
+        "4.10"
+      ],
+      "sectionStartPrintedPage": {
+        "en": 155,
+        "ta": 171
+      },
+      "sectionStartPdfPage": {
+        "en": 163,
+        "ta": 179
+      },
+      "sectionAnchors": [
+        {
+          "section": "4.10",
+          "printed": {
+            "en": 155,
+            "ta": 171
+          },
+          "pdf": {
+            "en": 163,
+            "ta": 179
+          }
+        }
+      ],
+      "baseline": {
+        "en": "existing",
+        "ta": "existing"
+      },
+      "objective": "Apply identities with branch and denominator checks",
+      "prerequisite": "Basic trigonometric ratios and radian angles",
+      "examSkill": "Apply identities with branch and denominator checks",
+      "videoIds": [
+        "025"
+      ],
+      "diagram": "prismInverseComplement",
+      "remaining": [
+        "Direct source-page reconciliation against both SCERT PDFs",
+        "Independent Tamil editorial review",
+        "Public video playback and full audio alignment",
+        "Mobile and CI validation"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py",
+        "../infinity/test_models.cjs"
       ]
     }
   ]
