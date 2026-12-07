@@ -151,7 +151,12 @@ const pathState = () => ({
 });
 const routeKey = (url = location.href) => {
   const state = readRoute(url);
-  return JSON.stringify([state.grade, state.mode, state.view, state.chapter, state.paper, state.question, state.marks, state.year, state.difficulty]);
+  // Legacy year-only URLs and canonical session URLs refer to the same main paper.
+  // Keep their history identity equal so returning to a question list restores focus.
+  const papers = state.grade === '12' ? resources.get('g12/manifest')?.papers : resources.get('papers');
+  const mainPaper = papers?.find(paper => !isSupplementary(paper) && String(paper.year) === state.paper);
+  const session = mainPaper ? paperId(mainPaper) : state.paper;
+  return JSON.stringify([state.grade, state.mode, state.view, state.chapter, session, state.question, state.marks, state.year, state.difficulty]);
 };
 
 function el(tag, value, cls) {
