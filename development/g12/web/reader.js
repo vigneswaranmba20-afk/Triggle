@@ -1078,6 +1078,12 @@ function fusionConcept(lesson){
     application.append(diagram);
   }
   if(id==='complex-lab-0')root.append(fusionPowers());
+  if(lesson.scene && window.InfinityModels?.scenes[lesson.scene]){
+    const explorer=section(T('Explore the graph','வரைபடத்தை ஆராய்க'));
+    explorer.classList.add('fusion-ch4-explorer');
+    window.InfinityModels.mount(explorer,lesson.scene,{el,math,T,lang});
+    root.append(explorer);
+  }
   root.append(
     section('',disclosure(T('Why it works','ஏன் இவ்வாறு அமைகிறது?'),reason)),
     application,
