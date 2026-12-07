@@ -1,7 +1,7 @@
 .exam-metadata {
   min-inline-size: 0;
   margin-block: .25rem .5rem;
-  color: #5d6259;
+  color: var(--text-secondary);
   font-family: inherit;
   font-size: clamp(.75rem, .7rem + .22vw, .875rem);
   font-weight: 550;
