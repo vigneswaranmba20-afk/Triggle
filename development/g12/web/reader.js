@@ -724,6 +724,100 @@ window.addEventListener('popstate', () => {
   }
 });
 
+
+// One-question SOCRATES pilot: March 2025 DGE Mathematics key p.6 Q44(b).
+const vectorProofPilotId='g12-ch6-ex6.1-q9';
+let vectorProofMode='exam';
+function vectorProofDiagram(interactive){
+  const figure=el('figure','','vp-figure');
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('viewBox','0 0 320 220');svg.setAttribute('role','img');
+  svg.setAttribute('aria-label',T('Two unit vectors OA and OB making angles alpha and beta from the x-axis, with perpendicular projections L and M.','x அச்சுடன் ஆல்பா, பீட்டா கோணங்களை உருவாக்கும் OA, OB அலகு வெக்டர்கள்; L, M செங்குத்து வீழல்கள்.'));
+  figure.append(svg,el('figcaption',T('OA = OB = 1. The diagram illustrates one configuration.','OA = OB = 1. படம் ஒரு அமைப்பை விளக்குகிறது.')));
+  const controls=el('div','','vp-controls'),result=el('div','','vp-check');
+  let alpha=65,beta=25;
+  const rad=d=>d*Math.PI/180,point=(d,r)=>[50+r*Math.cos(rad(d)),177-r*Math.sin(rad(d))];
+  const node=(tag,attrs,value='')=>{const n=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));if(value)n.textContent=value;svg.append(n);return n;};
+  function draw(){
+    svg.replaceChildren();
+    const line=(x1,y1,x2,y2,stroke,extra={})=>node('line',{x1,y1,x2,y2,stroke,'stroke-width':1.5,...extra});
+    const label=(x,y,value,fill='#181B20',extra={})=>node('text',{x,y,fill,'font-size':14,'font-weight':650,...extra},value);
+    line(25,177,300,177,'#525B62');line(50,200,50,18,'#525B62');
+    label(304,172,'x');label(37,15,'y');label(33,194,'O');
+    const arc=(start,end,r,color)=>{const [x1,y1]=point(start,r),[x2,y2]=point(end,r);node('path',{d:`M ${x1} ${y1} A ${r} ${r} 0 0 0 ${x2} ${y2}`,fill:'none',stroke:color,'stroke-width':1.6});};
+    const vector=(angle,color,tip,foot)=>{const [x,y]=point(angle,145);line(50,177,x,y,color,{'stroke-width':2.5});const bx=x-10*Math.cos(rad(angle)),by=y+10*Math.sin(rad(angle)),sx=4*Math.sin(rad(angle)),sy=4*Math.cos(rad(angle));node('polygon',{points:`${x},${y} ${bx+sx},${by+sy} ${bx-sx},${by-sy}`,fill:color});line(x,y,x,177,'#929895',{'stroke-dasharray':'4 4'});node('path',{d:`M ${x-7} 177 v -7 h 7`,stroke:'#929895',fill:'none'});label(x+(tip==='B'?9:-4),y-9,tip,color);label(x,195,foot,color,{'text-anchor':'middle'});};
+    vector(alpha,'#936324','A','L');vector(beta,'#166353','B','M');
+    arc(0,beta,50,'#166353');arc(0,alpha,28,'#936324');arc(beta,alpha,94,'#792D40');
+    const [px,py]=point(alpha/2,39);label(px-6,py-3,'α','#936324');
+    const [qx,qy]=point(beta/2,64);label(qx,qy-3,'β','#166353');
+    const [dx,dy]=point((alpha+beta)/2,114);label(dx,dy,'α − β','#792D40',{'text-anchor':'middle','font-size':13});
+    if(interactive){
+      const lhs=Math.cos(rad(alpha-beta)),rhs=Math.cos(rad(alpha))*Math.cos(rad(beta))+Math.sin(rad(alpha))*Math.sin(rad(beta));
+      result.replaceChildren(el('p',T('Angle difference: ','கோண வித்தியாசம்: ')+(alpha-beta)+'°'),
+        math(String.raw`\cos(`+(alpha-beta)+String.raw`^\circ)\approx `+lhs.toFixed(4)),
+        math(String.raw`\cos\alpha\cos\beta+\sin\alpha\sin\beta`),math(String.raw`\approx `+rhs.toFixed(4)),
+        el('p',T('Both values agree. This is a check, not the proof.','இரு மதிப்புகளும் சமம். இது ஒரு சரிபார்ப்பு; நிரூபணம் அல்ல.')));
+      result.dataset.lhs=String(lhs);result.dataset.rhs=String(rhs);
+    }
+  }
+  if(interactive){
+    for(const [key,min,max,value] of [['alpha',50,80,alpha],['beta',10,35,beta]]){
+      const label=el('label','','vp-slider-label'),valueText=el('span',String(value)+'°'),input=el('input');
+      label.append(el('span',key==='alpha'?T('Angle α','கோணம் α'):T('Angle β','கோணம் β')),valueText);
+      input.type='range';input.min=String(min);input.max=String(max);input.step='5';input.value=String(value);input.dataset.angle=key;
+      input.setAttribute('aria-label',key==='alpha'?T('Angle alpha','கோணம் ஆல்பா'):T('Angle beta','கோணம் பீட்டா'));label.append(input);controls.append(label);
+      input.oninput=()=>{if(key==='alpha')alpha=Number(input.value);else beta=Number(input.value);valueText.textContent=input.value+'°';draw();};
+    }
+    figure.append(controls);
+  }
+  draw();return {figure,result};
+}
+function vectorProofPilot(q){
+  const wrap=el('div','','vp-pilot'),toggle=el('div','','vp-toggle'),panel=el('section','','card quick vp-panel');
+  toggle.setAttribute('role','group');toggle.setAttribute('aria-label',T('Solution mode','தீர்வு முறை'));panel.id='vp-solution';
+  const buttons=['exam','detailed'].map(mode=>{const b=el('button',mode==='exam'?T('Exam Mode','தேர்வு முறை'):T('Detailed Mode','விரிவான முறை'));b.type='button';b.dataset.mode=mode;b.setAttribute('aria-controls',panel.id);b.onclick=()=>{vectorProofMode=mode;show();};toggle.append(b);return b;});
+  const B=(en,ta,...formulas)=>paragraph({en,ta,math:formulas});
+  const f={
+    a:String.raw`\hat a=\cos\alpha\,\hat i+\sin\alpha\,\hat j`,
+    b:String.raw`\hat b=\cos\beta\,\hat i+\sin\beta\,\hat j`,
+    unit:String.raw`|\hat a|=|\hat b|=1`,
+    angle:String.raw`\hat a\cdot\hat b=|\hat a||\hat b|\cos\theta`,
+    angleOne:String.raw`\hat a\cdot\hat b=\cos(\alpha-\beta)`,
+    comp:String.raw`\begin{aligned}\hat a\cdot\hat b&=\cos\alpha\cos\beta\\&\quad+\sin\alpha\sin\beta\end{aligned}`,
+    identity:String.raw`\begin{aligned}\cos(\alpha-\beta)&=\cos\alpha\cos\beta\\&\quad+\sin\alpha\sin\beta\end{aligned}`
+  };
+  const stage=(en,ta,mark,...children)=>{const block=el('section','','vp-stage'),head=el('div','','vp-stage-heading');head.append(el('h3',T(en,ta)));if(mark){const tag=el('span',T('1 mark','1 மதிப்பெண்'),'vp-mark');tag.dataset.marks='1';head.append(tag);}block.append(head,...children);panel.append(block);};
+  function show(){
+    for(const b of buttons)b.setAttribute('aria-pressed',String(b.dataset.mode===vectorProofMode));
+    panel.dataset.mode=vectorProofMode;panel.replaceChildren();
+    const exam=vectorProofMode==='exam',{figure,result}=vectorProofDiagram(!exam);
+    if(exam){
+      const title=el('div','','vp-exam-heading');title.append(el('h2',T('Exam-ready proof','தேர்வுக்கான நிரூபணம்')),el('span',T('5 marks','5 மதிப்பெண்கள்'),'vp-total'));panel.append(title);
+      stage('1. Draw the diagram','1. படம் வரைக',true,B('Let OA and OB represent unit vectors at angles α and β to the positive x-axis.','OA, OB என்பன நேர்ம x அச்சுடன் முறையே α, β கோணங்களை உருவாக்கும் அலகு வெக்டர்கள் என்க.'),figure);
+      stage('2. Write the unit vectors','2. அலகு வெக்டர்களை எழுதுக',true,B('Using the coordinate unit vectors:','ஆய அலகு வெக்டர்களைப் பயன்படுத்தி:',f.a,f.b,f.unit));
+      stage('3. Dot product by angle','3. கோணம் மூலம் திசையிலிப் பெருக்கல்',true,B('The cosine of the smaller angle θ between them equals cos(α − β).','இரு வெக்டர்களுக்கு இடைப்பட்ட சிறிய கோணம் θ-வின் கொசைன் cos(α − β)-க்குச் சமம்.',f.angle,f.angleOne));
+      stage('4. Dot product by components','4. கூறுகள் மூலம் திசையிலிப் பெருக்கல்',true,B('Multiply corresponding components and add.','ஒத்த கூறுகளைப் பெருக்கிக் கூட்டுக.',f.comp));
+      stage('5. Equate both results','5. இரு முடிவுகளையும் சமப்படுத்துக',true,B('Both expressions give the same scalar product. Hence proved.','இரு கோவைகளும் ஒரே திசையிலிப் பெருக்கலைக் குறிக்கின்றன. எனவே நிறுவப்பட்டது.',f.identity));
+      const note=el('aside','','vp-key-note');note.append(el('p',T('March 2025 · Q44(b) · key page 6. Five one-mark stages. Rigorous equivalent solutions can also receive full credit.','மார்ச் 2025 · வினா 44(ஆ) · விடைக்குறிப்பு பக்கம் 6. ஐந்து நிலைகளுக்கு தலா ஒரு மதிப்பெண். சமமான சரியான முறைகளுக்கும் முழு மதிப்பெண் வழங்கலாம்.')));
+      const source=el('a',T('View published marking key','வெளியிடப்பட்ட விடைக்குறிப்பு'));source.href='https://padasalai.info/wp-content/uploads/2025/04/12th-Mathematics-EM-Official-Answer-Key-to-Public-Exam-March-2025-Question-Paper-English-Medium-PDF-Download.pdf#page=6';source.target='_blank';source.rel='noopener noreferrer';note.append(source);panel.append(note);
+    }else{
+      panel.append(el('h2',T('Understand the proof','நிரூபணத்தைப் புரிந்துகொள்க')));
+      stage('1. Understand the problem','1. வினாவைப் புரிந்துகொள்க',false,B('The left side uses the difference of two angles. The right side uses their individual sine and cosine values. The dot product connects angles with vector components.','இடப்பக்கம் இரு கோணங்களின் வித்தியாசத்தையும், வலப்பக்கம் அவற்றின் தனித்தனி சைன், கொசைன் மதிப்புகளையும் கொண்டுள்ளது. திசையிலிப் பெருக்கல் கோணத்தையும் வெக்டரின் கூறுகளையும் இணைக்கிறது.'));
+      stage('2. Plan and visualise','2. திட்டமிட்டு படத்தைப் புரிந்துகொள்க',false,B('Choose unit vectors so their lengths simplify to 1 in the dot product. Both start at O. Draw perpendiculars AL and BM. Move the angles to see their difference.','திசையிலிப் பெருக்கலில் நீளம் ஒன்றாக அமைய அலகு வெக்டர்களைத் தேர்வு செய்க. இரண்டும் O-வில் தொடங்குகின்றன. AL, BM செங்குத்துகளை வரைக. கோணங்களை மாற்றி வித்தியாசத்தைக் காண்க.'),figure);
+      stage('3. Derive the components','3. கூறுகளைக் கண்டறிக',false,
+        B('In the illustrated right triangle OLA, the hypotenuse OA equals 1. Cosine gives the horizontal component; sine gives the vertical component.','படத்திலுள்ள செங்கோண முக்கோணம் OLA-இல் கர்ணம் OA = 1. கொசைன் கிடைமட்டக் கூறையும் சைன் செங்குத்துக் கூறையும் தருகின்றன.',String.raw`\cos\alpha=\dfrac{OL}{OA}`,String.raw`OL=\cos\alpha`,String.raw`\sin\alpha=\dfrac{LA}{OA}`,String.raw`LA=\sin\alpha`),
+        B('Likewise for triangle OMB. On the unit circle, the same signed coordinates apply in every quadrant. The symbols i-hat and j-hat are unit vectors along the positive axes.','அதேபோல் OMB-க்கும் காணலாம். அலகு வட்டத்தில் குறியுடன் கூடிய ஆயங்கள் எல்லாக் காற்பகுதிகளுக்கும் பொருந்தும். i, j என்பன நேர்ம ஆய அச்சுகளின் அலகு வெக்டர்கள்.',f.a,f.b),
+        B('Check the length using the Pythagorean identity. Both lengths are one.','பித்தகோரஸ் முற்றொருமையைப் பயன்படுத்தி நீளத்தைச் சரிபார்க்க. இரு நீளங்களும் ஒன்று.',String.raw`|\hat a|=\sqrt{\cos^2\alpha+\sin^2\alpha}=1`,f.unit));
+      stage('4. Carry out the plan','4. திட்டத்தைச் செயல்படுத்துக',false,
+        B('First use the dot product formula involving the angle. In the diagram θ = α − β. For arbitrary real angles the cosine of the smaller angle equals the cosine of the oriented difference, because cosine is even and periodic.','முதலில் கோணத்தைக் கொண்டு திசையிலிப் பெருக்கலைக் காண்க. படத்தில் θ = α − β. கொசைன் இரட்டைப்படை மற்றும் காலமுறைச் சார்பாக இருப்பதால் எந்த மெய்க் கோணங்களுக்கும் சிறிய கோணத்தின் கொசைன் திசையுள்ள வித்தியாசத்தின் கொசைனுக்குச் சமம்.',f.angle,String.raw`\hat a\cdot\hat b=1\cdot1\cdot\cos(\alpha-\beta)`,f.angleOne),
+        B('Next use coordinates. Multiply corresponding components and add. The cross terms vanish because the axes are perpendicular.','அடுத்து ஆயங்களைக் கொண்டு காண்க. ஒத்த கூறுகளைப் பெருக்கிக் கூட்டுக. அச்சுகள் செங்குத்தானதால் கலப்பு உறுப்புகள் பூச்சியமாகும்.',String.raw`\hat i\cdot\hat i=\hat j\cdot\hat j=1`,String.raw`\hat i\cdot\hat j=\hat j\cdot\hat i=0`,f.comp),
+        B('Equate the two expressions for the same dot product. This proves the identity.','ஒரே திசையிலிப் பெருக்கலுக்கான இரு கோவைகளையும் சமப்படுத்துக. முற்றொருமை நிறுவப்படும்.',f.identity));
+      stage('5. Look back and verify','5. மீண்டும் பார்த்துச் சரிபார்க்க',false,B('Check the chosen angles. The symbolic argument proves the identity; numerical agreement is only a check.','தேர்ந்தெடுத்த கோணங்களைச் சரிபார்க்க. குறியீட்டு நிரூபணம் முற்றொருமையை நிறுவுகிறது; எண் மதிப்புகளின் சமத்துவம் ஒரு சரிபார்ப்பு மட்டுமே.'),result,B('Try replacing β with −β. What cosine sum identity follows?','β-க்கு பதிலாக −β என எடுத்தால் எந்தக் கொசைன் கூட்டல் முற்றொருமை கிடைக்கும்?'));
+    }
+    queueFormulaLayout();
+  }
+  wrap.append(toggle,panel);root.append(wrap,answerSection(q.answer));show();
+}
 function question(q,keepOpen=false){
   const ch=chapterOf(q),isEx=q.kind==='textbook-example';
   const items = questions.filter(x => x.exercise === q.exercise);
@@ -746,6 +840,13 @@ function question(q,keepOpen=false){
   if(q.options)root.append(...answerOptions(q));
   const examMetadata = window.TriggleEcho.render(q.id, 12, lang);
   if(examMetadata)root.append(examMetadata);
+  if(q.id===vectorProofPilotId){
+    vectorProofPilot(q);
+    const printedPage=q.pages[lang],volume=q.volume??1,pdfPage=printedPage+(q.pdfOffset??8);
+    const sourceLabel=T('2025 edition · English volume '+volume+' · p. ','2025 பதிப்பு · தமிழ் தொகுதி '+volume+' · ப. ');
+    root.append(questionNav(q),el('p',sourceLabel+printedPage+' · PDF '+pdfPage,'meta'));
+    return;
+  }
   const quick=section(T('Quick Solution','சுருக்கமான தீர்வு'),q.quick,'card quick');
   root.append(quick,answerSection(q.answer));
   const d=el('details');let remembered=false;try{remembered=sessionStorage.getItem('g12-open-'+q.id)==='true';}catch{}
@@ -1264,7 +1365,7 @@ language.onclick=()=>{
     if(question)window.scrollBy(0,question.getBoundingClientRect().top-top);
   }
 };
-window.addEventListener('hashchange',()=>{render();root.focus({preventScroll:true});window.scrollTo(0,0);});
+window.addEventListener('hashchange',()=>{vectorProofMode='exam';render();root.focus({preventScroll:true});window.scrollTo(0,0);});
 Promise.all(['questions.json','glossary.json','ch2_glossary.json'].map(p=>fetch(releaseAsset(p),{credentials:'same-origin'}).then(r=>{
   if(r.status===401){location.reload();return new Promise(()=>{});}
   if(!r.ok)throw Error(p);
