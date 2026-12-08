@@ -3025,8 +3025,8 @@ window.SocratesGrade12 = {
   },
   "g12-ch6-ex6.10-q1": {
     "diagram": null,
-    "planEn": "The scalar triple product is a determinant, which measures signed volume. Two parallel vectors cannot span a three-dimensional volume. In a determinant, two proportional rows force the value to vanish.",
-    "planTa": "திசையிலி முப்பெருக்கல் என்பது குறியுள்ள கன அளவைக் கொடுக்கும் அணிக்கோவை. இரு இணை வெக்டர்களால் முப்பரிமாணக் கன அளவை உருவாக்க முடியாது. அணிக்கோவையில் இரு நிரைகள் விகிதத்தில் இருந்தால் அதன் மதிப்பு பூச்சியம்.",
+    "planEn": "The scalar triple product is a determinant, which measures signed volume. Two parallel vectors cannot span a three-dimensional volume. In a determinant, two proportional rows force the value to vanish. If either vector is zero, the triple product is zero directly.",
+    "planTa": "திசையிலி முப்பெருக்கல் என்பது குறியுள்ள கன அளவைக் கொடுக்கும் அணிக்கோவை. இரு இணை வெக்டர்களால் முப்பரிமாணக் கன அளவை உருவாக்க முடியாது. அணிக்கோவையில் இரு நிரைகள் விகிதத்தில் இருந்தால் அதன் மதிப்பு பூச்சியம். இரு வெக்டர்களில் ஒன்று பூச்சியமானாலும் முப்பெருக்கல் நேரடியாகப் பூச்சியமாகும்.",
     "checkEn": "Changing the position of the parallel vectors in the determinant cannot make the volume nonzero. Hence choice 4.",
     "checkTa": "அணிக்கோவையில் இணை வெக்டர்களின் வரிசையை மாற்றினாலும் கன அளவு பூச்சியமாகவே இருக்கும். எனவே தேர்வு 4.",
     "steps": [
@@ -3035,7 +3035,7 @@ window.SocratesGrade12 = {
         "en": "Use proportional determinant rows.",
         "ta": "விகித நிரைகளின் பண்பைப் பயன்படுத்துக.",
         "math": [
-          "\\mathbf b=k\\mathbf a",
+          "\\mathbf a\\times\\mathbf b=\\mathbf0",
           "[\\mathbf a,\\mathbf c,\\mathbf b]=0"
         ]
       }
@@ -3081,8 +3081,9 @@ window.SocratesGrade12 = {
         "en": "Distinguish signed triple product from volume.",
         "ta": "குறியுள்ள முப்பெருக்கலையும் கன அளவையும் வேறுபடுத்துக.",
         "math": [
-          "\\begin{aligned}|[\\mathbf a,\\mathbf b,\\mathbf c]|&=|\\mathbf a||\\mathbf b||\\mathbf c|\\end{aligned}",
-          "\\begin{aligned}[\\mathbf a,\\mathbf b,\\mathbf c]&=\\pm|\\mathbf a||\\mathbf b||\\mathbf c|\\end{aligned}"
+          "D=[\\mathbf a,\\mathbf b,\\mathbf c]",
+          "|D|=|\\mathbf a||\\mathbf b||\\mathbf c|",
+          "D=\\pm|\\mathbf a||\\mathbf b||\\mathbf c|"
         ]
       }
     ]
@@ -3099,10 +3100,11 @@ window.SocratesGrade12 = {
         "en": "Apply the vector triple-product identity.",
         "ta": "வெக்டர் முப்பெருக்கல் முற்றொருமையைப் பயன்படுத்துக.",
         "math": [
-          "\\mathbf a\\times(\\mathbf b\\times\\mathbf c)",
-          "=(\\mathbf a\\cdot\\mathbf c)\\mathbf b",
-          "\\quad-(\\mathbf a\\cdot\\mathbf b)\\mathbf c",
-          "=\\pm\\mathbf b"
+          "\\mathbf v=\\mathbf a\\times(\\mathbf b\\times\\mathbf c)",
+          "\\begin{aligned}\\mathbf v&=(\\mathbf a\\cdot\\mathbf c)\\mathbf b\\\\&\\quad-(\\mathbf a\\cdot\\mathbf b)\\mathbf c\\end{aligned}",
+          "\\mathbf a\\cdot\\mathbf b=0",
+          "\\mathbf a\\cdot\\mathbf c=\\pm1",
+          "\\mathbf v=\\pm\\mathbf b"
         ]
       }
     ]
@@ -3185,11 +3187,10 @@ window.SocratesGrade12 = {
         "en": "Expand and compare coefficients.",
         "ta": "விரித்துக் கெழுக்களை ஒப்பிடுக.",
         "math": [
-          "(\\mathbf a\\times\\mathbf b)\\times\\mathbf c",
-          "=(\\mathbf a\\cdot\\mathbf c)\\mathbf b",
-          "\\quad-(\\mathbf b\\cdot\\mathbf c)\\mathbf a",
-          "=\\mathbf b-\\mathbf a",
-          "\\lambda=-1,\\quad\\mu=1",
+          "\\mathbf v=(\\mathbf a\\times\\mathbf b)\\times\\mathbf c",
+          "\\begin{aligned}\\mathbf v&=(\\mathbf a\\cdot\\mathbf c)\\mathbf b\\\\&\\quad-(\\mathbf b\\cdot\\mathbf c)\\mathbf a\\\\&=\\mathbf b-\\mathbf a\\end{aligned}",
+          "\\lambda=-1",
+          "\\mu=1",
           "\\lambda+\\mu=0"
         ]
       }
@@ -3213,7 +3214,10 @@ window.SocratesGrade12 = {
         "ta": "இணைக்காரணி அணிக்கோவைப் பண்பையும் வெளி வர்க்கத்தையும் பயன்படுத்துக.",
         "math": [
           "D=[\\mathbf a,\\mathbf b,\\mathbf c]=3",
-          "\\begin{aligned}&[\\mathbf a\\times\\mathbf b,\\ \\mathbf b\\times\\mathbf c,\\\\&\\qquad\\mathbf c\\times\\mathbf a]=D^2=9\\end{aligned}",
+          "\\mathbf u=\\mathbf a\\times\\mathbf b",
+          "\\mathbf v=\\mathbf b\\times\\mathbf c",
+          "\\mathbf w=\\mathbf c\\times\\mathbf a",
+          "[\\mathbf u,\\mathbf v,\\mathbf w]=D^2=9",
           "9^2=81"
         ]
       }
@@ -3231,9 +3235,8 @@ window.SocratesGrade12 = {
         "en": "Compare the third-vector coefficient.",
         "ta": "மூன்றாம் வெக்டரின் கெழுவை ஒப்பிடுக.",
         "math": [
-          "\\mathbf a\\times(\\mathbf b\\times\\mathbf c)",
-          "=(\\mathbf a\\cdot\\mathbf c)\\mathbf b",
-          "\\quad-(\\mathbf a\\cdot\\mathbf b)\\mathbf c",
+          "\\mathbf v=\\mathbf a\\times(\\mathbf b\\times\\mathbf c)",
+          "\\begin{aligned}\\mathbf v&=(\\mathbf a\\cdot\\mathbf c)\\mathbf b\\\\&\\quad-(\\mathbf a\\cdot\\mathbf b)\\mathbf c\\end{aligned}",
           "-\\mathbf a\\cdot\\mathbf b=\\dfrac1{\\sqrt2}",
           "\\cos\\theta=-\\dfrac1{\\sqrt2}",
           "\\theta=\\dfrac{3\\pi}{4}"
@@ -3452,8 +3455,7 @@ window.SocratesGrade12 = {
         "math": [
           "x+2y+3z+\\dfrac72=0",
           "d=\\dfrac{|7-\\dfrac72|}{\\sqrt{14}}",
-          "d=\\dfrac7{2\\sqrt{14}}",
-          "=\\dfrac{\\sqrt7}{2\\sqrt2}"
+          "d=\\dfrac7{2\\sqrt{14}}=\\dfrac{\\sqrt7}{2\\sqrt2}"
         ]
       }
     ]
@@ -3534,7 +3536,8 @@ window.SocratesGrade12 = {
         "ta": "விகிதச் செங்குத்துக் கூறுகளை ஒப்பிடுக.",
         "math": [
           "(4,1,-\\mu)=2(2,-\\lambda,1)",
-          "1=-2\\lambda,\\quad-\\mu=2",
+          "1=-2\\lambda",
+          "-\\mu=2",
           "\\lambda=-\\dfrac12,\\quad\\mu=-2"
         ]
       }
