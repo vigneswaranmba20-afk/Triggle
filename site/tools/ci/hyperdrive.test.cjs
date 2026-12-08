@@ -213,9 +213,18 @@ test('SOCRATES canonical data-only eligibility and fail-closed release evidence'
   const path = require('node:path');
   const {root} = require('./registry.cjs');
   const {dataPath, dataDocument, groups, exercisesFor} = require('./socrates-scope.cjs');
-  const originalText = fs.readFileSync(path.join(root,dataPath),'utf8');
-  const originalData = dataDocument(originalText);
+  const currentText = fs.readFileSync(path.join(root,dataPath),'utf8');
+  const currentData = dataDocument(currentText);
   const encode = value => 'window.SocratesCh6 = ' + JSON.stringify(value,null,2) + ';\n';
+  // Pin eligibility to real textbook route IDs, not synthetic numeric ranges.
+  for (const [exercise,ids] of Object.entries(groups)) {
+    const source = JSON.parse(fs.readFileSync(path.join(root,'site/data/textbook-fidelity','g12-ch6-ex'+exercise.replace('.','-')+'-2025.json'),'utf8'));
+    const expected = Object.keys(source.questions).filter(key=>exercise!=='6.1'||key!=='9').map(key=>exercise+'-q'+key).sort();
+    assert.deepEqual([...ids].sort(),expected,'Textbook route scope mismatch: '+exercise);
+  }
+  // Reproduce the original 6.1–6.3 baseline even after new exercises are authored.
+  const originalData = Object.fromEntries(Object.entries(currentData).filter(([id])=>!/^6\.[45]-q/.test(id)));
+  const originalText = encode(originalData);
   const base = '2'.repeat(40);
   const trusted = {baseline:{sha:base},history:[]};
   const edited = structuredClone(originalData);
@@ -271,6 +280,14 @@ test('SOCRATES canonical data-only eligibility and fail-closed release evidence'
   const expanded=createPlan(ctx,trusted,'web',{...opts,readSocrates: revision=>revision===base?originalText:encode(next)});
   assert.equal(expanded.strategy,'grade-12-socrates');
   assert.deepEqual(exercisesFor(expanded.changedSocratesIds),['6.1','6.4']);
+  const realAdded=Object.keys(currentData).filter(id=>!Object.hasOwn(originalData,id)).sort();
+  if(realAdded.length){
+    const realExpansion=createPlan(ctx,trusted,'web',{...opts,readSocrates: revision=>revision===base?originalText:currentText});
+    assert.equal(realExpansion.strategy,'grade-12-socrates');
+    assert.deepEqual(realExpansion.changedSocratesIds,realAdded);
+    verifyTargetedDiff(realExpansion,opts.diffChanges,undefined,()=>true,revision=>revision===base?originalText:currentText);
+    for(const id of ['6.4-q5-i','6.4-q5-ii','6.4-q5-iii']) assert(realExpansion.changedSocratesIds.includes(id));
+  }
   for (const changes of [[edit(dataPath,{binary:true})],[edit(dataPath,{toMode:'100755'})],
     [edit(dataPath,{status:'A',fromMode:'000000'})],[...actual,edit('development/g12/web/reader.js')],
     [...actual,edit('.github/workflows/smart-ci.yml')]]) {
