@@ -1,5 +1,6 @@
 """Exercises 3.1–3.7 source-to-reader, mobile navigation and offline checks."""
 import functools
+import json
 from http.server import ThreadingHTTPServer
 import os
 from pathlib import Path
@@ -17,6 +18,11 @@ from edition2025.ch3_ex3_5 import SOURCE as EX35
 from edition2025.ch3_ex3_6 import SOURCE as EX36
 from edition2025.ch3_ex3_7 import SOURCE as EX37
 from test_browser import Silent
+
+_DATA_PREFIX = 'window.SocratesCh6 = '
+_raw = (Path(__file__).resolve().parent / 'web' / 'socrates-ch6-data.js').read_text(encoding='utf-8')
+assert _raw.startswith(_DATA_PREFIX) and _raw.endswith(';\n')
+SOCRATES_DATA = json.loads(_raw[len(_DATA_PREFIX):-2])
 
 
 def run(build):
@@ -139,25 +145,34 @@ def check_source(page, source, lang, width, overflows):
             expect(page.locator('.vp-panel')).to_have_attribute('data-mode', 'exam')
             expect(page.locator('.vp-mark')).to_have_count(5)
             expect(page.locator('#deep')).to_have_count(0)
-        elif source['chapter'] == 6 and source['exercise'] in {'6.1','6.2','6.3'}:
+        elif source['chapter'] == 6 and qid.removeprefix('g12-ch6-ex') in SOCRATES_DATA:
             toggle = page.locator('.vp-toggle')
             panel = page.locator('.vp-panel')
             expect(toggle).to_be_visible()
             expect(panel).to_have_attribute('data-mode', 'exam')
+            item = SOCRATES_DATA[qid.removeprefix('g12-ch6-ex')]
             total = int(panel.get_attribute('data-total'))
-            assert total in (2, 3, 5), (qid,total)
-            assert sum(int(m.get_attribute('data-marks')) for m in panel.locator('.vp-mark').all()) == total
+            marks = [int(m.get_attribute('data-marks')) for m in panel.locator('.vp-mark').all()]
+            assert total in (2, 3, 5) and marks == [s['m'] for s in item['steps']] and sum(marks) == total, (qid,total,marks)
+            for number, (stage, step) in enumerate(zip(panel.locator('.vp-stage').all(), item['steps'], strict=True), 1):
+                expect(stage.locator('h3')).to_have_text(f"{number}. {step[lang]}")
+                expect(stage.locator('.formula')).to_have_count(len(step['math']))
             if qid == 'g12-ch6-ex6.3-q3':
                 assert [int(m.get_attribute('data-marks')) for m in panel.locator('.vp-mark').all()] == [2,1]
                 assert panel.locator('.vp-key-note a').get_attribute('href').endswith('#page=4')
-            elif qid in {'g12-ch6-ex6.1-q10','g12-ch6-ex6.2-q3'}:
-                assert total == (5 if qid.endswith('q10') else 2)
+            elif item.get('historical'):
+                assert total == item['historical']['marks']
                 expect(panel.locator('.vp-key-note a')).to_have_count(0)
+                expect(panel.locator('.vp-key-note')).to_contain_text('suggested study guide' if lang == 'en' else 'கற்றல் வழிகாட்டி')
+            else:
+                expect(panel.locator('.vp-total')).to_contain_text('Suggested:' if lang == 'en' else 'பரிந்துரை:')
             expect(panel.locator('.katex-error')).to_have_count(0)
             toggle.locator('[data-mode="detailed"]').tap()
             expect(panel).to_have_attribute('data-mode','detailed')
             expect(panel.locator('.vp-mark')).to_have_count(0)
             expect(panel.locator('.vp-stage').first).to_be_visible()
+            expect(panel.locator('.vp-stage').first).to_contain_text(item['planEn' if lang == 'en' else 'planTa'])
+            expect(panel.locator('.vp-stage').last).to_contain_text(item['checkEn' if lang == 'en' else 'checkTa'])
             expect(panel.locator('.katex-error')).to_have_count(0)
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (qid,lang,width)
             for formula in panel.locator('.formula:visible').all():
