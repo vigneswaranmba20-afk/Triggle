@@ -1213,3 +1213,113 @@ window.SocratesCh6 = {
     ]
   }
 };
+
+function socratesCh6Diagram(kind){
+  if(!kind)return null;
+  const figure=el('figure','','vp-figure sc6-figure');
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 320 220');svg.setAttribute('role','img');figure.append(svg);
+  const ink='#3D4546',gold='#936324',jade='#166353',wine='#792D40';
+  const node=(tag,attrs={},value='')=>{const n=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));if(value)n.textContent=value;svg.append(n);return n;};
+  const line=(a,b,color=ink,dash=false,width=1.8)=>node('line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],stroke:color,'stroke-width':width,...(dash?{'stroke-dasharray':'5 4'}:{})});
+  const poly=(ps,color=ink,fill='none')=>node('polygon',{points:ps.map(p=>p.join(',')).join(' '),stroke:color,'stroke-width':1.7,fill});
+  const text=(p,s,color=ink)=>node('text',{x:p[0],y:p[1],fill:color,'font-size':15,'font-weight':650,'text-anchor':'middle'},s);
+  const point=(p,name,offset=[0,-10])=>{node('circle',{cx:p[0],cy:p[1],r:2.7,fill:ink});if(name)text([p[0]+offset[0],p[1]+offset[1]],name);};
+  const vector=(a,b,c=gold)=>{line(a,b,c,false,2.6);const d=Math.hypot(b[0]-a[0],b[1]-a[1]),u=[(b[0]-a[0])/d,(b[1]-a[1])/d];poly([b,[b[0]-10*u[0]+4*u[1],b[1]-10*u[1]-4*u[0]],[b[0]-10*u[0]-4*u[1],b[1]-10*u[1]+4*u[0]]],c,c);};
+  const right=(p)=>node('path',{d:`M ${p[0]-9} ${p[1]} v -9 h 9`,stroke:jade,'stroke-width':1.5,fill:'none'});
+  let capEn='',capTa='';
+  if(kind==='chord'){
+    const O=[160,100],A=[88,154],B=[232,154],M=[160,154];
+    node('circle',{cx:160,cy:100,r:90,stroke:ink,fill:'none','stroke-width':1.6});
+    vector(O,A,gold);vector(O,B,gold);line(A,B,ink);line(O,M,jade,true,2.2);right(M);
+    point(O,'O',[0,-11]);point(A,'A',[-13,15]);point(B,'B',[13,15]);point(M,'M',[0,19]);
+    capEn='Equal radii OA and OB; M is the midpoint of the non-diameter chord AB.';
+    capTa='OA, OB சம ஆரங்கள்; M விட்டமல்லாத நாண் AB-ன் நடுப்புள்ளி.';
+  }else if(kind==='isosceles'){
+    const A=[160,30],B=[55,172],C=[265,172],M=[160,172];poly([A,B,C]);vector(A,B,gold);vector(A,C,gold);line(A,M,jade,true,2.1);right(M);
+    point(A,'A',[0,-10]);point(B,'B',[-12,17]);point(C,'C',[12,17]);point(M,'M',[0,20]);line([99,94],[110,103],ink);line([210,103],[221,94],ink);
+    capEn='AB = AC; M is the midpoint of BC.';capTa='AB = AC; M என்பது BC-ன் நடுப்புள்ளி.';
+  }else if(kind==='semicircle'){
+    const A=[65,137],B=[255,137],O=[160,137],P=[160,42];node('path',{d:'M 65 137 A 95 95 0 0 1 255 137',stroke:ink,fill:'none','stroke-width':1.8});line(A,B);line(O,P,jade,true);vector(P,A,gold);vector(P,B,gold);
+    node('path',{d:'M 151 51 L 160 60 L 169 51',stroke:jade,fill:'none','stroke-width':1.5});point(A,'A',[-11,20]);point(B,'B',[11,20]);point(O,'O',[0,20]);point(P,'P',[0,-11]);
+    capEn='AB is a diameter and P lies on the semicircle.';capTa='AB விட்டம்; P அரைவட்டத்தில் உள்ளது.';
+  }else if(kind==='rhombus'){
+    const A=[40,110],B=[160,35],C=[280,110],D=[160,185],M=[160,110];poly([A,B,C,D]);vector(A,B,gold);vector(A,D,gold);line(A,C,jade);line(B,D,wine);right(M);
+    for(const [p,n,o] of [[A,'A',[-13,0]],[B,'B',[0,-11]],[C,'C',[13,0]],[D,'D',[0,20]],[M,'M',[13,18]]])point(p,n,o);
+    capEn='The diagonals AC and BD meet at the common midpoint M.';capTa='மூலைவிட்டங்கள் AC, BD பொது நடுப்புள்ளி M-இல் சந்திக்கின்றன.';
+  }else if(kind==='quadrilateral'){
+    const A=[40,171],B=[95,39],C=[247,55],D=[280,176];poly([A,B,C],gold,'#EFE4CE');poly([A,C,D],jade,'#E4F0E9');line(A,C,gold,false,2.4);line(B,D,wine,false,2.4);
+    for(const [p,n,o] of [[A,'A',[-12,16]],[B,'B',[0,-11]],[C,'C',[9,-12]],[D,'D',[10,18]]])point(p,n,o);
+    capEn='AC divides the illustrated convex quadrilateral into two triangles. BD is the other diagonal.';capTa='AC காட்டப்பட்ட குவிவான நாற்கரத்தை இரு முக்கோணங்களாகப் பிரிக்கிறது. BD மற்ற மூலைவிட்டம்.';
+  }else if(kind==='parallel'){
+    const O=[40,166],B=[190,166],V=[82,55],W=[140,55],D=[232,55],E=[290,55];line([25,55],[305,55],ink,true);line([25,166],[305,166],ink,true);poly([O,B,D,V],gold,'#F5ECDC');poly([O,B,E,W],jade,'none');vector(O,B,ink);vector(O,V,gold);vector(O,W,jade);
+    point(O,'O',[-9,18]);point(B,'B',[0,18]);point(V,'V',[0,-12]);point(W,'W',[0,-12]);text([114,184],'u');text([51,107],'v',gold);text([103,116],'w',jade);
+    capEn='Both parallelograms have the same base and the same perpendicular height.';capTa='இரு இணைகரங்களுக்கும் ஒரே அடிப்பக்கமும் ஒரே செங்குத்து உயரமும் உள்ளன.';
+  }else if(kind==='centroid'){
+    const A=[40,175],B=[280,175],C=[145,35],G=[155,128.333];poly([A,B,G],gold,'#F2E8D6');poly([B,C,G],jade,'#E5F1E9');poly([C,A,G],wine,'#F4E8E8');point(A,'A',[-11,19]);point(B,'B',[11,19]);point(C,'C',[0,-12]);point(G,'G',[0,-11]);capEn='G is the centroid; the three shaded triangles fill ABC.';capTa='G நடுக்கோட்டு மையம்; மூன்று நிறமிட்ட முக்கோணங்களும் ABC-யை நிரப்புகின்றன.';
+  }else if(kind==='sinesum'){
+    const O=[78,110],u=[180,110-102*Math.tan(Math.PI/4)],v=[218,110+140*Math.tan(Math.PI/6)];
+    // Use equal-length projected rays: one at 45°, the other at -30°.
+    const a=[78+115*Math.cos(Math.PI/4),110-115*Math.sin(Math.PI/4)],b=[78+115*Math.cos(Math.PI/6),110+115*Math.sin(Math.PI/6)];
+    line([25,110],[300,110]);line([78,205],[78,12]);vector(O,a,gold);vector(O,b,jade);
+    node('path',{d:'M 113 110 A 35 35 0 0 0 102.75 85.25',fill:'none',stroke:gold,'stroke-width':1.5});node('path',{d:'M 113 110 A 35 35 0 0 1 108.31 127.5',fill:'none',stroke:jade,'stroke-width':1.5});
+    node('path',{d:'M 155.94 155 A 90 90 0 0 0 141.64 46.36',fill:'none',stroke:wine,'stroke-width':1.5});
+    text([119,88],'α',gold);text([125,140],'β',jade);text([207,93],'α + β',wine);point(O,'O',[-13,17]);point(a,'u',[10,-10]);point(b,'v',[10,17]);text([305,105],'x');text([65,15],'y');
+    capEn='Unit vectors at angles α and −β. The directed turn from v to u is α + β.';capTa='α, −β கோணங்களில் அலகு வெக்டர்கள். v-இலிருந்து u-விற்கான திசையுள்ள சுழற்சி α + β.';
+  }else if(kind==='solid'){
+    const O=[45,174],B=[180,174],C=[95,125],BC=[230,125],A=[79,78],AB=[214,78],AC=[129,29],ABC=[264,29];poly([O,B,BC,C],jade,'#E4F0E9');poly([A,AB,ABC,AC],ink,'#F3EFE7');for(const [p,q] of [[O,A],[B,AB],[C,AC],[BC,ABC]])line(p,q,ink,true);vector(O,A,gold);vector(O,B,jade);vector(O,C,wine);text([56,120],'a',gold);text([112,193],'b',jade);text([59,143],'c',wine);point(O,'O',[-10,18]);capEn='Schematic parallelepiped: a, b and c meet at O. The shaded face is the base spanned by b and c.';capTa='இணைகரத் திண்ம வரைபடம்: a,b,c ஆகியவை O-வில் சந்திக்கின்றன. நிறமிட்ட முகம் b,c உருவாக்கும் அடிப்பரப்பு.';
+  }else if(kind==='normal'||kind==='normals'){
+    poly([[38,155],[222,155],[282,93],[98,93]],ink,'#E4F0E9');
+    const O=[155,132];vector(O,[240,128],gold);vector(O,[205,101],wine);vector(O,[155,30],jade);
+    point(O,'O',[-12,17]);text([251,134],'a',gold);text([217,96],'b',wine);
+    if(kind==='normals'){vector(O,[97,146],gold);vector(O,[112,102],wine);vector(O,[155,194],jade);text([83,152],'c',gold);text([103,97],'d',wine);text([175,34],'n',jade);text([182,194],'−n',jade);capEn='Both inner cross products lie on the same normal line; they are parallel, antiparallel or zero.';capTa='இரு உள் வெக்டர் பெருக்கல்களும் ஒரே செங்குத்துக் கோட்டில் அமையும்; இணை, எதிர் இணை அல்லது பூச்சியம்.';}else{text([172,32],'c',jade);capEn='The unit normal c is perpendicular to the plane spanned by a and b. Schematic, not to scale.';capTa='அலகு செங்குத்து வெக்டர் c, a,b அமைக்கும் தளத்திற்குச் செங்குத்து. அளவுகோலுக்கான படம் அல்ல.';}
+  }else return null;
+  svg.setAttribute('aria-label',T(capEn,capTa));figure.append(el('figcaption',T(capEn,capTa)));return figure;
+}
+function renderSocratesCh6(q,prompt){
+  const item=window.SocratesCh6[q.id.replace(/^g12-ch6-ex/,'')];
+  if(!item)return false;
+  const wrap=el('div','','vp-pilot sc6-pilot'),toggle=el('div','','vp-toggle'),panel=el('section','','card quick vp-panel');
+  toggle.setAttribute('role','group');toggle.setAttribute('aria-label',T('Solution mode','தீர்வு முறை'));panel.id='vp-solution';
+  const total=item.steps.reduce((sum,s)=>sum+s.m,0);
+  const controls=['exam','detailed'].map(mode=>{const b=el('button',mode==='exam'?T('Exam Mode','தேர்வு முறை'):T('Detailed Mode','விரிவான முறை'));b.type='button';b.dataset.mode=mode;b.setAttribute('aria-controls',panel.id);b.onclick=()=>{vectorProofMode=mode;show();};toggle.append(b);return b;});
+  const originalFigure=()=>{const f=el('figure','','question-figure');const img=el('img');img.src=releaseAsset(q.figure.src);img.alt=q.figure.alt[lang];const cap=el('figcaption');cap.append(paragraph(q.figure.caption));f.append(img,cap);return f;};
+  if(q.figure?.placement==='prompt')prompt.append(originalFigure());
+  const para=(en,ta)=>paragraph({en,ta,math:[]});
+  function stage(name,step,number,exam,figure){
+    const block=el('section','','vp-stage');const head=el('div','','vp-stage-heading');const title=el('h3',number+'. '+name);head.append(title);
+    if(exam){const mark=el('span',T(step.m+' '+(step.m===1?'mark':'marks'),step.m+' '+(step.m===1?'மதிப்பெண்':'மதிப்பெண்கள்')),'vp-mark');mark.dataset.marks=String(step.m);head.append(mark);}
+    block.append(head);if(figure)block.append(figure);for(const tex of step.math)block.append(math(tex));panel.append(block);
+  }
+  function show(){
+    controls.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===vectorProofMode)));
+    panel.replaceChildren();panel.dataset.mode=vectorProofMode;panel.dataset.total=String(total);
+    const exam=vectorProofMode==='exam';
+    const heading=el('div','','vp-exam-heading');heading.append(el('h2',exam?T('Exam-ready solution','தேர்வுக்கான தீர்வு'):T('Understand the solution','தீர்வைப் புரிந்துகொள்க')));
+    if(exam)heading.append(el('span',T((item.key||item.historical?'':'Suggested: ')+total+' marks',(item.key||item.historical?'':'பரிந்துரை: ')+total+' மதிப்பெண்கள்'),'vp-total'));
+    panel.append(heading);
+    if(!exam){
+      const plan=el('section','','vp-stage');plan.append(el('h3',T('Understand and plan','புரிந்து திட்டமிடுக')),para(item.planEn,item.planTa));const fig=socratesCh6Diagram(item.diagram);if(fig)plan.append(fig);panel.append(plan);
+      const carry=el('h3',T('Work through the solution','தீர்வைச் செயல்படுத்துக'));carry.className='sc6-work-heading';panel.append(carry);
+    }
+    item.steps.forEach((s,i)=>stage(s[lang]||s.en,s,i+1,exam,exam&&i===0&&q.exercise==='6.1'?socratesCh6Diagram(item.diagram):null));
+    if(q.figure&&q.figure.placement!=='prompt'&&(!exam||q.figure.placement==='quick'))panel.append(originalFigure());
+    if(!exam){
+      const reason=el('section','','vp-stage');reason.append(el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?')),...q.deep.map(paragraph));panel.append(reason);
+      const check=el('section','','vp-stage');check.append(el('h3',T('Look back and verify','மீண்டும் பார்த்துச் சரிபார்க்க')),para(item.checkEn,item.checkTa));panel.append(check);
+    }else{
+      const note=el('aside','','vp-key-note');
+      if(item.key){
+        note.append(el('p',T('Published March 2024 marking scheme · Q33 · page 4. Equivalent rigorous solutions may receive full credit.','வெளியிடப்பட்ட மார்ச் 2024 மதிப்பீட்டு வழிகாட்டி · வினா 33 · பக்கம் 4. சமமான சரியான முறைகளுக்கும் முழு மதிப்பெண் வழங்கலாம்.')));
+        const a=el('a',T('View published marking key','வெளியிடப்பட்ட விடைக்குறிப்பு'));a.href=item.key.url;a.target='_blank';a.rel='noopener noreferrer';note.append(a);
+      }else if(item.historical){
+        note.append(el('p',T(item.historical.session+' · '+item.historical.question+' · '+total+' marks in the exam. Step allocation is a suggested study guide, not a verified official key.','முந்தைய தேர்வில் '+total+' மதிப்பெண்கள். மேலுள்ள படிநிலை ஒதுக்கீடு பரிந்துரைக்கப்பட்ட கற்றல் வழிகாட்டி; சரிபார்க்கப்பட்ட அதிகாரப்பூர்வ விடைக்குறிப்பு அல்ல.')));
+      }else{
+        note.append(el('p',T('Suggested practice marks and step allocation, not an official marking scheme or prediction.','பரிந்துரைக்கப்பட்ட பயிற்சி மதிப்பெண்களும் படிநிலை ஒதுக்கீடும்; அதிகாரப்பூர்வ மதிப்பீட்டு வழிகாட்டியோ கணிப்போ அல்ல.')));
+      }
+      if(/-q(?:1|4)-(?:i|ii)$/.test(q.id)&&q.exercise==='6.3')note.append(el('p',T('Practice allocation for this subpart only; the combined printed question may have different total marks.','இந்த உட்பிரிவுக்கான பயிற்சி ஒதுக்கீடு மட்டும்; முழு அச்சு வினாவிற்கு வேறு மொத்த மதிப்பெண்கள் இருக்கலாம்.')));
+      panel.append(note);
+    }
+    queueFormulaLayout();
+  }
+  wrap.append(toggle,panel);root.append(wrap,answerSection(q.answer));show();return true;
+}
