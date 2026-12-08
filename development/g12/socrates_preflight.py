@@ -70,6 +70,7 @@ def math_checks(ids, registry):
 
 def check_route(page, row, item, language, width):
     from playwright.sync_api import expect
+    from test_ch3_browser import assert_socrates_paragraph
 
     rid = row["id"]
     page.evaluate("(id) => location.hash = id", rid)
@@ -120,8 +121,8 @@ def check_route(page, row, item, language, width):
             toggle.locator('[data-mode="detailed"]').tap()
             expect(panel).to_have_attribute("data-mode", "detailed")
             expect(panel.locator(".vp-mark")).to_have_count(0)
-            expect(panel.locator(".vp-stage").first).to_contain_text(item["planEn" if language == "en" else "planTa"])
-            expect(panel.locator(".vp-stage").last).to_contain_text(item["checkEn" if language == "en" else "checkTa"])
+            assert_socrates_paragraph(page, panel.locator(".vp-stage").first, item["planEn" if language == "en" else "planTa"])
+            assert_socrates_paragraph(page, panel.locator(".vp-stage").last, item["checkEn" if language == "en" else "checkTa"])
             if row.get("figure"):
                 disclosure = page.locator(".solution-figure")
                 if disclosure.count():
