@@ -291,7 +291,7 @@ jobs:
                   st, hdrs, body = req(f"{base}/site/g12-preview/questions.json")
                   assert st == 200 and body == Path("cf-release/site/g12-preview/questions.json").read_bytes()
                   assert {k.lower(): v for k, v in hdrs.items()}.get("x-g12-access-mode") == "PUBLIC"
-                  released_assets = (infinity_assets if infinity_released else ()) + (fusion_assets if fusion_released else ())
+                  released_assets = (infinity_assets if infinity_released else ()) + (fusion_assets if fusion_released else ()) + ("socrates-ch6-data.js", "socrates-ch6.js")
                   for asset in released_assets:
                       st, _, body = req(f"{base}/site/g12-preview/{asset}")
                       assert st == 200 and body == (grade12 / asset).read_bytes(), f"{base} {asset}"
@@ -305,7 +305,7 @@ jobs:
                   assert "noindex" in lower.get("x-robots-tag", "").lower(), f"{base} missing X-Robots-Tag"
                   assert "no-store" in lower.get("cache-control", "").lower(), f"{base} missing no-store"
                   protected_assets = ("questions.json", "glossary.json", "ch2_glossary.json",
-                                      "reader.js", "workshop.js", "complex-labs.js")
+                                      "reader.js", "workshop.js", "complex-labs.js", "socrates-ch6-data.js", "socrates-ch6.js")
                   if infinity_released:
                       protected_assets += infinity_assets
                   if fusion_released:
@@ -330,6 +330,9 @@ jobs:
                   assert qst == 200, f"{base} authenticated questions.json expected 200 got {qst}"
                   expected = (grade12 / "questions.json").read_bytes()
                   assert qbody == expected, f"{base} protected release questions differ from the validated artifact"
+                  for asset in ("socrates-ch6-data.js", "socrates-ch6.js"):
+                      ast, _, abody = req(f"{base}/site/g12-preview/{asset}", opener=opener)
+                      assert ast == 200 and abody == (grade12 / asset).read_bytes(), f"{base} {asset}"
                   rows = json.loads(qbody.decode("utf-8"))
                   examples = sum(row.get("kind") == "textbook-example" for row in rows)
                   assert examples == 467, f"{base} expected 467 worked examples, got {examples}"
