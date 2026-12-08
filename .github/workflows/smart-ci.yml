@@ -35,6 +35,7 @@ jobs:
       plan_hash: ${{ steps.plan.outputs.plan_hash }}
       release: ${{ steps.plan.outputs.release }}
       targeted: ${{ steps.plan.outputs.targeted }}
+      socrates: ${{ steps.plan.outputs.socrates }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -42,6 +43,8 @@ jobs:
           persist-credentials: false
       - name: Verify planner, registry and fail-closed gate
         run: node --test site/tools/ci/hyperdrive.test.cjs
+      - name: Fail early on Grade 12 syntax errors
+        run: python3 development/g12/socrates_preflight.py --syntax-only
       - id: plan
         name: Resolve verified baseline and plan complete validation
         env:
@@ -112,6 +115,7 @@ jobs:
           path: ${{ runner.temp }}
       - run: npm ci
       - name: Install only required headless browsers
+        if: ${{ !matrix.pagesOnly }}
         env:
           ENGINE: ${{ matrix.engine }}
         shell: bash
