@@ -323,8 +323,8 @@ window.SocratesGrade12 = {
   },
   "g12-ch6-ex6.1-q10": {
     "diagram": "sinesum",
-    "planEn": "For a sine identity use a cross product rather than a dot product. The order is from direction «-\\beta» to direction α, giving a signed turn of «\\alpha+\\beta». A unit vector at angle t has components «(\\cos t,\\sin t)».",
-    "planTa": "சைன் முற்றொருமைக்கு திசையிலிப் பெருக்கலுக்குப் பதிலாக வெக்டர் பெருக்கலைப் பயன்படுத்துக. «-\\beta» திசையிலிருந்து α திசைக்கு சுழற்சி «\\alpha+\\beta». t கோண அலகு வெக்டரின் கூறுகள் «(\\cos t,\\sin t)».",
+    "planEn": "For a sine identity use a cross product rather than a dot product. The order is from direction «-\\beta» to direction «\\alpha», giving a signed turn of «\\alpha+\\beta». A unit vector at angle t has components «(\\cos t,\\sin t)».",
+    "planTa": "சைன் முற்றொருமைக்கு திசையிலிப் பெருக்கலுக்குப் பதிலாக வெக்டர் பெருக்கலைப் பயன்படுத்துக. «-\\beta» திசையிலிருந்து «\\alpha» திசைக்கு சுழற்சி «\\alpha+\\beta». t கோண அலகு வெக்டரின் கூறுகள் «(\\cos t,\\sin t)».",
     "checkEn": "At «\\beta=0» the identity reduces to «\\sin\\alpha=\\sin\\alpha». The signed cross-product component proves it generally, not just for the illustrated angles.",
     "checkTa": "«\\beta=0» எனில் «\\sin\\alpha=\\sin\\alpha» எனக் கிடைக்கும். குறியுடன் கூடிய வெக்டர் பெருக்கல் கூறு எல்லாக் கோணங்களுக்கும் நிரூபிக்கிறது.",
     "steps": [
@@ -577,8 +577,8 @@ window.SocratesGrade12 = {
     "diagram": "solid",
     "planEn": "A parallelepiped is a solid with parallelogram faces. The cross product of two edges is perpendicular to their face; dotting with the remaining edge multiplies base area by signed height. Physical volume is nonnegative.",
     "planTa": "இணைகரத் திண்மத்தின் முகங்கள் இணைகரங்கள். இரு விளிம்புகளின் வெக்டர் பெருக்கல் அவற்றின் முகத்திற்குச் செங்குத்து. மீதமுள்ள விளிம்புடன் திசையிலிப் பெருக்கல் அடிப்பரப்பையும் குறியுள்ள உயரத்தையும் பெருக்குகிறது. கன அளவு எதிர்மமல்ல.",
-    "checkEn": "The same determinant with the order of two edges reversed gives −720, but the volume stays 720.",
-    "checkTa": "இரு விளிம்புகளின் வரிசையை மாற்றினால் அணிக்கோவை −720; கன அளவு 720-ஆகவே இருக்கும்.",
+    "checkEn": "The same determinant with the order of two edges reversed gives «-720», but the volume stays 720.",
+    "checkTa": "இரு விளிம்புகளின் வரிசையை மாற்றினால் அணிக்கோவை «-720»; கன அளவு 720-ஆகவே இருக்கும்.",
     "steps": [
       {
         "m": 1,
@@ -679,7 +679,7 @@ window.SocratesGrade12 = {
   "g12-ch6-ex6.2-q5": {
     "diagram": "solid",
     "planEn": "Think of the solid as base area times perpendicular height. The cross product «\\mathbf b\\times\\mathbf c» gives the base area after taking its length; dotting it with a gives the signed volume. Divide positive volume by base area to isolate height.",
-    "planTa": "திண்மத்தின் கன அளவு அடிப்பரப்பு × செங்குத்து உயரம். «\\mathbf b\\times\\mathbf c»-ன் எண்ணளவு அடிப்பரப்பு; அதனுடன் a-ன் திசையிலிப் பெருக்கல் குறியுள்ள கன அளவு. மிகை கன அளவை அடிப்பரப்பால் வகுத்து உயரத்தைக் காண்க.",
+    "planTa": "திண்மத்தின் கன அளவு அடிப்பரப்பையும் செங்குத்து உயரத்தையும் பெருக்கிய மதிப்பு. «\\mathbf b\\times\\mathbf c»-ன் எண்ணளவு அடிப்பரப்பு; அதனுடன் a-ன் திசையிலிப் பெருக்கல் குறியுள்ள கன அளவு. மிகை கன அளவை அடிப்பரப்பால் வகுத்து உயரத்தைக் காண்க.",
     "checkEn": "The result multiplied by «10\\sqrt3» gives 12 cubic units, as expected.",
     "checkTa": "முடிவை «10\\sqrt3»-ஆல் பெருக்கினால் 12 கன அலகுகள் கிடைக்கும்.",
     "steps": [
@@ -1180,8 +1180,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "The triple product expansion produces coefficients of b and c. The two directions are nonparallel, so if a linear combination of them is zero each coefficient must be zero. The dot product of unit vectors equals the cosine of their included angle.",
     "planTa": "முப்பெருக்கல் விரிவாக்கம் b,c-ன் கெழுக்களைத் தருகிறது. அவை இணை அல்லாததால் அவற்றின் நேரியல் சேர்ப்பு பூச்சியம் எனில் ஒவ்வொரு கெழுவும் பூச்சியம். அலகு வெக்டர்களின் திசையிலிப் பெருக்கல் அவற்றுக்கிடைப்பட்ட கோணத்தின் கொசைன்.",
-    "checkEn": "An included angle lies between 0 and π. In that interval cosine equals «\\dfrac12» only at «\\dfrac{\\pi}{3}» («60^\\circ»).",
-    "checkTa": "இடைப்பட்ட கோணம் 0 முதல் π வரை இருக்கும். இந்த இடைவெளியில் «\\dfrac{\\pi}{3}» («60^\\circ»)-இல் மட்டுமே கொசைன் «\\dfrac12».",
+    "checkEn": "An included angle lies between 0 and «\\pi». In that interval cosine equals «\\dfrac12» only at «\\dfrac{\\pi}{3}» («60^\\circ»).",
+    "checkTa": "இடைப்பட்ட கோணம் 0 முதல் «\\pi» வரை இருக்கும். இந்த இடைவெளியில் «\\dfrac{\\pi}{3}» («60^\\circ»)-இல் மட்டுமே கொசைன் «\\dfrac12».",
     "steps": [
       {
         "m": 1,
@@ -1285,8 +1285,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "The line goes through two known points, so subtract the first from the second to find its direction. A point on the line has coordinates depending on one parameter t. On the xz plane the missing coordinate y is zero; on the yz plane the missing coordinate x is zero. Solve each condition separately, then put the resulting parameter into all three coordinates.",
     "planTa": "இரு புள்ளிகள் வழியாகக் கோடு செல்கிறது. இரண்டாம் புள்ளியிலிருந்து முதலாம் புள்ளியைக் கழித்துத் திசையைக் காண்க. கோட்டின் ஒரு புள்ளியின் ஆயங்கள் t என்ற ஒரே துணையலகைப் பொறுத்தவை. xz தளத்தில் «y=0»; yz தளத்தில் «x=0». ஒவ்வொரு நிபந்தனையையும் தனித்தனியே தீர்த்து கிடைக்கும் துணையலகை மூன்று ஆயங்களிலும் பிரதியிடுக.",
-    "checkEn": "The first intersection has «y=0» and the second has «x=0». Substituting their coordinates into «\\begin{gathered}\\dfrac{x-6}{2}=\\dfrac{y-7}{-3}\\\\=\\dfrac{z-4}{5}\\end{gathered}» gives «\\dfrac73» and −3 respectively.",
-    "checkTa": "முதல் சந்திப்பில் «y=0»; இரண்டாம் சந்திப்பில் «x=0». அவற்றின் ஆயங்களை «\\begin{gathered}\\dfrac{x-6}{2}=\\dfrac{y-7}{-3}\\\\=\\dfrac{z-4}{5}\\end{gathered}»-ல் பிரதியிட்டால் முறையே «\\dfrac73», −3 கிடைக்கும்.",
+    "checkEn": "The first intersection has «y=0» and the second has «x=0». Substituting their coordinates into «\\begin{gathered}\\dfrac{x-6}{2}=\\dfrac{y-7}{-3}\\\\=\\dfrac{z-4}{5}\\end{gathered}» gives «\\dfrac73» and «-3» respectively.",
+    "checkTa": "முதல் சந்திப்பில் «y=0»; இரண்டாம் சந்திப்பில் «x=0». அவற்றின் ஆயங்களை «\\begin{gathered}\\dfrac{x-6}{2}=\\dfrac{y-7}{-3}\\\\=\\dfrac{z-4}{5}\\end{gathered}»-ல் பிரதியிட்டால் முறையே «\\dfrac73», «-3» கிடைக்கும்.",
     "steps": [
       {
         "m": 1,
@@ -1379,8 +1379,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "Only the two direction vectors affect the angle between lines. A line can be traced in either direction, so we use the absolute dot product to obtain the smaller angle, from «0^\\circ» to «90^\\circ». If one direction is the negative of the other, the lines are parallel. There is no strictly acute angle in that case. The suggested marks apply only to this subpart.",
     "planTa": "கோடுகளுக்கு இடையிலான கோணத்தை அவற்றின் திசை வெக்டர்கள் மட்டுமே நிர்ணயிக்கின்றன. ஒரு கோட்டில் இரு திசைகளிலும் செல்லலாம்; «0^\\circ» முதல் «90^\\circ» வரையிலான சிறிய கோணத்திற்கு திசையிலிப் பெருக்கலின் தனிமதிப்பைப் பயன்படுத்துக. ஒரு திசை மற்றொன்றின் எதிர்மம் எனில் கோடுகள் இணையானவை; இங்கு குறுங்கோணம் இல்லை. பரிந்துரைத்த மதிப்பெண்கள் இந்த உட்பிரிவிற்கு மட்டும்.",
-    "checkEn": "The directions are opposite, not perpendicular. Their dot product is −9; their lengths are both 3. The absolute cosine is 1.",
-    "checkTa": "திசைகள் எதிர்த்திசையானவை; செங்குத்தானவை அல்ல. திசையிலிப் பெருக்கல் −9; இரு நீளங்களும் 3. கொசைனின் தனிமதிப்பு 1.",
+    "checkEn": "The directions are opposite, not perpendicular. Their dot product is «-9»; their lengths are both 3. The absolute cosine is 1.",
+    "checkTa": "திசைகள் எதிர்த்திசையானவை; செங்குத்தானவை அல்ல. திசையிலிப் பெருக்கல் «-9»; இரு நீளங்களும் 3. கொசைனின் தனிமதிப்பு 1.",
     "steps": [
       {
         "m": 1,
@@ -1470,7 +1470,7 @@ window.SocratesGrade12 = {
   "g12-ch6-ex6.4-q6": {
     "diagram": null,
     "planEn": "The middle letter in «\\angle ABC» is B, the vertex. Both vectors must begin at B, so use BA and BC. Subtract the coordinates of B from A and from C. Their dot product equals the product of the lengths times the cosine of the included angle. A zero dot product of nonzero vectors proves a right angle.",
-    "planTa": "«\\angle ABC»-ல் நடு எழுத்து B என்பது கோணத்தின் முனை. இரு வெக்டர்களும் B-இல் தொடங்க வேண்டும்; BA, BC பயன்படுத்துக. A மற்றும் C-ன் ஆயங்களிலிருந்து B-ன் ஆயங்களைக் கழிக்க. அவற்றின் திசையிலிப் பெருக்கல் நீளங்களின் பெருக்கல் × இடைப்பட்ட கோணத்தின் கொசைன். பூச்சியமற்ற வெக்டர்களின் திசையிலிப் பெருக்கல் பூச்சியம் எனில் செங்கோணம்.",
+    "planTa": "«\\angle ABC»-ல் நடு எழுத்து B என்பது கோணத்தின் முனை. இரு வெக்டர்களும் B-இல் தொடங்க வேண்டும்; BA, BC பயன்படுத்துக. A மற்றும் C-ன் ஆயங்களிலிருந்து B-ன் ஆயங்களைக் கழிக்க. அவற்றின் திசையிலிப் பெருக்கல் நீளங்களின் பெருக்கற்பலனையும் இடைப்பட்ட கோணத்தின் கொசைனையும் பெருக்கிய மதிப்பு. பூச்சியமற்ற வெக்டர்களின் திசையிலிப் பெருக்கல் பூச்சியம் எனில் செங்கோணம்.",
     "checkEn": "BA and BC each have length 3. Their dot product is zero, so «\\cos\\theta=0» and «\\theta=90^\\circ».",
     "checkTa": "BA, BC இரண்டின் நீளமும் 3. அவற்றின் திசையிலிப் பெருக்கல் பூச்சியம்; எனவே «\\cos\\theta=0», «\\theta=90^\\circ».",
     "steps": [
@@ -1534,8 +1534,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "Set the ratios in each line to a separate parameter. The first equation gives «y=2-5t» and «z=1+t». The second gives «y=2ms-\\dfrac12» and «z=1+3s». For perpendicular directions, the dot product must be zero. In three dimensions, perpendicular directions alone do not guarantee that two lines intersect: they may be skew. We retain this mathematical distinction.",
     "planTa": "ஒவ்வொரு கோட்டின் விகிதங்களையும் தனித்துணையலகிற்குச் சமமாக்குக. முதலில் «y=2-5t», «z=1+t» கிடைக்கும். இரண்டாவதில் «y=2ms-\\dfrac12», «z=1+3s». திசைகள் செங்குத்து எனில் திசையிலிப் பெருக்கல் பூச்சியம். முப்பரிமாண வெளியில் திசைகள் செங்குத்தாக இருந்தாலும் கோடுகள் சந்திக்காமல் இருக்கலாம்; அவை ஒரு தளம் அமையாத கோடுகளாக இருக்கலாம்.",
-    "checkEn": "At «m=1» the x and z coordinates agree only at «t=-\\dfrac34» and «s=-\\dfrac14». The y coordinates are «\\dfrac{23}{4}» and −1, so the lines do not meet. The expected direction-orthogonality answer is «m=1»; intersecting perpendicular lines are impossible here.",
-    "checkTa": "«m=1» எனில் x,z ஆயங்கள் «t=-\\dfrac34», «s=-\\dfrac14»-இல் மட்டுமே சமம். y ஆயங்கள் «\\dfrac{23}{4}», −1 என்பதால் கோடுகள் சந்திக்காது. திசைகளின் செங்குத்து நிபந்தனைக்கான விடை «m=1»; சந்தித்துச் செங்குத்தாகும் கோடுகள் இங்கு இல்லை.",
+    "checkEn": "At «m=1» the x and z coordinates agree only at «t=-\\dfrac34» and «s=-\\dfrac14». The y coordinates are «\\dfrac{23}{4}» and «-1», so the lines do not meet. The expected direction-orthogonality answer is «m=1»; intersecting perpendicular lines are impossible here.",
+    "checkTa": "«m=1» எனில் x,z ஆயங்கள் «t=-\\dfrac34», «s=-\\dfrac14»-இல் மட்டுமே சமம். y ஆயங்கள் «\\dfrac{23}{4}», «-1» என்பதால் கோடுகள் சந்திக்காது. திசைகளின் செங்குத்து நிபந்தனைக்கான விடை «m=1»; சந்தித்துச் செங்குத்தாகும் கோடுகள் இங்கு இல்லை.",
     "steps": [
       {
         "m": 1,
@@ -1572,8 +1572,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "Collinear points lie on one straight line. Choose A as the common starting point and calculate AB and AC by subtracting coordinates. If one nonzero vector is a scalar multiple of the other, both point along the same line, even if their directions are opposite. The sign of the multiplier tells us on which side of A the points lie.",
     "planTa": "ஒரு கோட்டமைப் புள்ளிகள் ஒரே நேர்க்கோட்டில் அமையும். A-வை பொதுத் தொடக்கப்புள்ளியாகக் கொண்டு ஆயங்களைக் கழித்து AB, AC வெக்டர்களைக் காண்க. ஒரு பூச்சியமற்ற வெக்டர் மற்றொன்றின் மடங்கு எனில் எதிர்த்திசையாக இருந்தாலும் இரண்டும் ஒரே கோட்டில் அமையும். மடங்கின் குறி A-வின் எந்தப் பக்கத்தில் புள்ளி உள்ளது என்பதைக் காட்டுகிறது.",
-    "checkEn": "«\\overrightarrow{AC}=-2\\overrightarrow{AB}» means C lies on the opposite side of A from B and is twice as far away. All three coordinate ratios give the same factor −2.",
-    "checkTa": "«\\overrightarrow{AC}=-2\\overrightarrow{AB}» என்பதால் C, B-க்கு எதிர்ப்பக்கத்தில் A-இலிருந்து இரு மடங்கு தொலைவில் உள்ளது. மூன்று ஆய விகிதங்களும் ஒரே மடங்கு −2-ஐத் தருகின்றன.",
+    "checkEn": "«\\overrightarrow{AC}=-2\\overrightarrow{AB}» means C lies on the opposite side of A from B and is twice as far away. All three coordinate ratios give the same factor «-2».",
+    "checkTa": "«\\overrightarrow{AC}=-2\\overrightarrow{AB}» என்பதால் C, B-க்கு எதிர்ப்பக்கத்தில் A-இலிருந்து இரு மடங்கு தொலைவில் உள்ளது. மூன்று ஆய விகிதங்களும் ஒரே மடங்கு «-2»-ஐத் தருகின்றன.",
     "steps": [
       {
         "m": 1,
@@ -1822,7 +1822,7 @@ window.SocratesGrade12 = {
   "g12-ch6-ex6.5-q6": {
     "diagram": null,
     "planEn": "A parallel line through a new point has the same direction vector as the original line. To find the shortest distance, draw a connector from the new point to any point on the original line. Together with the common direction it forms a parallelogram. The cross-product magnitude is its area, equal to base length times perpendicular height. Dividing by the direction length gives the required height.",
-    "planTa": "புதிய புள்ளி வழியாகச் செல்லும் இணைகோட்டின் திசை வெக்டர் கொடுத்த கோட்டின் திசையே. மீச்சிறு தொலைவிற்கு புதிய புள்ளியிலிருந்து கொடுத்த கோட்டின் ஒரு புள்ளியை இணைக்க. இணைப்பு வெக்டரும் பொது திசையும் இணைகரத்தை உருவாக்குகின்றன. வெக்டர் பெருக்கலின் எண்ணளவு அதன் பரப்பு, அதாவது அடிப்பக்க நீளம் × செங்குத்து உயரம். திசை நீளத்தால் வகுத்தால் உயரம் கிடைக்கும்.",
+    "planTa": "புதிய புள்ளி வழியாகச் செல்லும் இணைகோட்டின் திசை வெக்டர் கொடுத்த கோட்டின் திசையே. மீச்சிறு தொலைவிற்கு புதிய புள்ளியிலிருந்து கொடுத்த கோட்டின் ஒரு புள்ளியை இணைக்க. இணைப்பு வெக்டரும் பொது திசையும் இணைகரத்தை உருவாக்குகின்றன. வெக்டர் பெருக்கலின் எண்ணளவு அதன் பரப்பு, அதாவது அடிப்பக்க நீளத்தையும் செங்குத்து உயரத்தையும் பெருக்கிய மதிப்பு. திசை நீளத்தால் வகுத்தால் உயரம் கிடைக்கும்.",
     "checkEn": "The cross product «(-3,-5,-7)» has magnitude «\\sqrt{83}». Its dot product with the common direction «(1,-2,1)» is «-3+10-7=0», confirming perpendicularity. The distance is «\\dfrac{\\sqrt{83}}{\\sqrt6}».",
     "checkTa": "«(-3,-5,-7)» என்ற வெக்டர் பெருக்கலின் எண்ணளவு «\\sqrt{83}». பொதுத் திசை «(1,-2,1)» உடனான திசையிலிப் பெருக்கல் «-3+10-7=0»; செங்குத்து உறுதியாகிறது. தொலைவு «\\dfrac{\\sqrt{83}}{\\sqrt6}».",
     "steps": [
@@ -1926,10 +1926,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch6-ex6.6-q1": {
     "diagram": null,
-    "planEn": "Direction ratios 3, −4, 5 tell us the direction of a normal to the plane, but not its length. Divide this normal by its magnitude to get a unit normal. The dot product of a position vector with a unit normal is its signed projection along that normal. Every point on the plane has the same projection. The textbook takes the normal to point from the origin towards the plane.",
-    "planTa": "3, −4, 5 என்ற திசை விகிதங்கள் தளத்தின் செங்குத்துத் திசையைக் குறிக்கின்றன; அதன் நீளத்தைக் குறிக்கவில்லை. செங்குத்து வெக்டரை அதன் எண்ணளவால் வகுத்து அலகு செங்குத்து வெக்டரைப் பெறுக. நிலை வெக்டருக்கும் அலகு செங்குத்து வெக்டருக்கும் இடையிலான திசையிலிப் பெருக்கல் அந்தத் திசையில் குறியுடன் கூடிய வீழலைத் தரும். தளத்தின் எல்லாப் புள்ளிகளுக்கும் இவ்வீழல் ஒன்றே. பாடநூலில் செங்குத்துத் திசை ஆதியிலிருந்து தளத்தை நோக்கியதாகக் கொள்ளப்படுகிறது.",
-    "checkEn": "The unit normal has squared length «\\dfrac{9+16+25}{50}=1». The perpendicular foot is 7 times the unit normal, so its distance from the origin is 7. If the direction is merely a normal and the side is not fixed, the opposite signed projection −7 gives another plane at the same distance.",
-    "checkTa": "அலகு செங்குத்து வெக்டரின் நீள வர்க்கம் «\\dfrac{9+16+25}{50}=1». செங்குத்தின் அடியின் நிலை வெக்டர் அலகு செங்குத்து வெக்டரின் 7 மடங்கு; அதன் தொலைவு 7. தளம் எந்தப் பக்கத்தில் உள்ளது என்று குறிப்பிடாமல் ஒரு செங்குத்துத் திசையை மட்டும் கொடுத்தால் −7 என்ற வீழலும் அதே தொலைவிலுள்ள மற்றொரு தளத்தைத் தரும்.",
+    "planEn": "Direction ratios 3, «-4», 5 tell us the direction of a normal to the plane, but not its length. Divide this normal by its magnitude to get a unit normal. The dot product of a position vector with a unit normal is its signed projection along that normal. Every point on the plane has the same projection. The textbook takes the normal to point from the origin towards the plane.",
+    "planTa": "3, «-4», 5 என்ற திசை விகிதங்கள் தளத்தின் செங்குத்துத் திசையைக் குறிக்கின்றன; அதன் நீளத்தைக் குறிக்கவில்லை. செங்குத்து வெக்டரை அதன் எண்ணளவால் வகுத்து அலகு செங்குத்து வெக்டரைப் பெறுக. நிலை வெக்டருக்கும் அலகு செங்குத்து வெக்டருக்கும் இடையிலான திசையிலிப் பெருக்கல் அந்தத் திசையில் குறியுடன் கூடிய வீழலைத் தரும். தளத்தின் எல்லாப் புள்ளிகளுக்கும் இவ்வீழல் ஒன்றே. பாடநூலில் செங்குத்துத் திசை ஆதியிலிருந்து தளத்தை நோக்கியதாகக் கொள்ளப்படுகிறது.",
+    "checkEn": "The unit normal has squared length «\\dfrac{9+16+25}{50}=1». The perpendicular foot is 7 times the unit normal, so its distance from the origin is 7. If the direction is merely a normal and the side is not fixed, the opposite signed projection «-7» gives another plane at the same distance.",
+    "checkTa": "அலகு செங்குத்து வெக்டரின் நீள வர்க்கம் «\\dfrac{9+16+25}{50}=1». செங்குத்தின் அடியின் நிலை வெக்டர் அலகு செங்குத்து வெக்டரின் 7 மடங்கு; அதன் தொலைவு 7. தளம் எந்தப் பக்கத்தில் உள்ளது என்று குறிப்பிடாமல் ஒரு செங்குத்துத் திசையை மட்டும் கொடுத்தால் «-7» என்ற வீழலும் அதே தொலைவிலுள்ள மற்றொரு தளத்தைத் தரும்.",
     "steps": [
       {
         "m": 1,
@@ -2254,8 +2254,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "Use «P=(2,2,1)» as the base point. The vector from P to the other point lies within the plane. A direction parallel to the given line lies in the plane's direction space too. Moving independently along both vectors with parameters s and t describes every point of the plane because the vectors are not parallel. Their cross product gives the normal needed for the Cartesian equation. Either direction can be reversed without changing the plane.",
     "planTa": "«P=(2,2,1)»-ஐ அடிப்புள்ளியாகக் கொள்க. P-லிருந்து மற்ற புள்ளிக்கான வெக்டர் தளத்தில் அமைகிறது. கொடுத்த கோட்டிற்கு இணையான திசையும் தளத் திசையாகும். இவ்விரு வெக்டர்களும் இணை அல்லாததால் s,t என்ற தனித்துணையலகுகள் வழியாக நகர்ந்து தளத்தின் எல்லாப் புள்ளிகளையும் பெறலாம். கார்டீசியன் சமன்பாட்டிற்கான செங்குத்து வெக்டரை அவற்றின் வெக்டர் பெருக்கலால் காண்க. எந்தத் திசையைத் திருப்பினாலும் தளம் மாறாது.",
-    "checkEn": "The parametric form gives the two required points when «(s,t)=(0,0)» and «(1,0)». Its normal gives zero dot product with both directions. Substituting the base point into «12x-11y-16z» gives −14.",
-    "checkTa": "«(s,t)=(0,0)», «(1,0)» எனில் துணையலகு வடிவம் கொடுத்த இரு புள்ளிகளையும் தருகிறது. செங்குத்து வெக்டருடன் இரு திசைகளின் திசையிலிப் பெருக்கல்களும் பூச்சியம். அடிப்புள்ளியை «12x-11y-16z»-ல் பிரதியிட்டால் −14 கிடைக்கும்.",
+    "checkEn": "The parametric form gives the two required points when «(s,t)=(0,0)» and «(1,0)». Its normal gives zero dot product with both directions. Substituting the base point into «12x-11y-16z» gives «-14».",
+    "checkTa": "«(s,t)=(0,0)», «(1,0)» எனில் துணையலகு வடிவம் கொடுத்த இரு புள்ளிகளையும் தருகிறது. செங்குத்து வெக்டருடன் இரு திசைகளின் திசையிலிப் பெருக்கல்களும் பூச்சியம். அடிப்புள்ளியை «12x-11y-16z»-ல் பிரதியிட்டால் «-14» கிடைக்கும்.",
     "steps": [
       {
         "m": 1,
