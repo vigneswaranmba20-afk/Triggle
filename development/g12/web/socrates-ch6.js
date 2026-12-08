@@ -169,7 +169,7 @@ window.SocratesCh6 = {
     ]
   },
   "6.1-q5": {
-    "diagram": "parallelogram",
+    "diagram": null,
     "planEn": "The diagonal lengths are given equal, not the sides. Squaring the lengths removes square roots and reveals the dot product of adjacent sides. One right angle is enough for a parallelogram to be a rectangle.",
     "planTa": "மூலைவிட்டங்களின் நீளமே சமம்; பக்கங்கள் அல்ல. நீளங்களை வர்க்கப்படுத்தினால் அடுத்தடுத்த பக்கங்களின் திசையிலிப் பெருக்கல் கிடைக்கும். இணைகரத்தில் ஒரு செங்கோணம் இருந்தாலே அது செவ்வகம்.",
     "checkEn": "The equality of squared diagonals forces u·v=0, so the adjacent sides meet at 90°.",
@@ -188,7 +188,8 @@ window.SocratesCh6 = {
         "en": "Expand both squares.",
         "ta": "இரு வர்க்கங்களையும் விரிக்க.",
         "math": [
-          "\\begin{aligned}|\\mathbf u|^2+2\\mathbf u\\cdot\\mathbf v+|\\mathbf v|^2&=|\\mathbf u|^2\\\\&\\quad-2\\mathbf u\\cdot\\mathbf v+|\\mathbf v|^2\\end{aligned}"
+          "|\\mathbf u+\\mathbf v|^2=|\\mathbf u|^2+2\\mathbf u\\cdot\\mathbf v+|\\mathbf v|^2",
+          "|\\mathbf u-\\mathbf v|^2=|\\mathbf u|^2-2\\mathbf u\\cdot\\mathbf v+|\\mathbf v|^2"
         ]
       },
       {
@@ -367,7 +368,12 @@ window.SocratesCh6 = {
           "\\begin{aligned}\\sin(\\alpha+\\beta)&=\\sin\\alpha\\cos\\beta\\\\&\\quad+\\cos\\alpha\\sin\\beta\\end{aligned}"
         ]
       }
-    ]
+    ],
+    "historical": {
+      "session": "June 2025",
+      "question": "43A",
+      "marks": 5
+    }
   },
   "6.1-q11": {
     "diagram": null,
@@ -628,7 +634,12 @@ window.SocratesCh6 = {
           "80-2\\lambda=-90\\Rightarrow\\lambda=85"
         ]
       }
-    ]
+    ],
+    "historical": {
+      "session": "July 2024",
+      "question": "30",
+      "marks": 2
+    }
   },
   "6.2-q4": {
     "diagram": "solid",
@@ -956,36 +967,35 @@ window.SocratesCh6 = {
   },
   "6.3-q3": {
     "diagram": null,
-    "planEn": "A scalar triple product is the determinant of three vector rows. If one row is a linear combination of the others, the determinant is zero. Notice the difference vectors form a closed triangle when placed head to tail.",
-    "planTa": "திசையிலி முப்பெருக்கல் மூன்று வெக்டர் நிரைகளின் அணிக்கோவை. ஒரு நிரை மற்றவற்றின் நேரியல் சேர்ப்பு எனில் அணிக்கோவை பூச்சியம். வித்தியாச வெக்டர்களைத் தலை-வால் முறையில் வைத்தால் மூடிய முக்கோணம் உருவாகும்.",
+    "planEn": "A scalar triple product is the determinant of three vector rows. If one row is a linear combination of the others, the determinant is zero. Notice the difference vectors form a closed triangle when placed head to tail. In the determinant approach, the coefficient rows show how the new vectors are assembled from a,b,c. Each column sums to zero, so the determinant vanishes.",
+    "planTa": "திசையிலி முப்பெருக்கல் மூன்று வெக்டர் நிரைகளின் அணிக்கோவை. ஒரு நிரை மற்றவற்றின் நேரியல் சேர்ப்பு எனில் அணிக்கோவை பூச்சியம். வித்தியாச வெக்டர்களைத் தலை-வால் முறையில் வைத்தால் மூடிய முக்கோணம் உருவாகும். அணிக்கோவை முறையில் புதிய வெக்டர்கள் a,b,c-லிருந்து அமைவதை கெழு நிரைகள் காட்டுகின்றன. ஒவ்வொரு நிரல் கூட்டுத்தொகையும் பூச்சியம்; எனவே அணிக்கோவை பூச்சியம்.",
     "checkEn": "The cancellation holds for any vectors a,b,c, not just particular coordinates.",
     "checkTa": "இந்த நீக்கம் எந்த a,b,c வெக்டர்களுக்கும் பொருந்தும்; குறிப்பிட்ட ஆயங்களுக்கு மட்டும் அல்ல.",
     "steps": [
       {
-        "m": 1,
-        "en": "Add the three difference vectors.",
-        "ta": "மூன்று வித்தியாச வெக்டர்களைக் கூட்டுக.",
+        "m": 2,
+        "en": "Use the determinant property for linear combinations of three vectors.",
+        "ta": "மூன்று வெக்டர்களின் நேரியல் சேர்ப்பிற்கான அணிக்கோவைப் பண்பைப் பயன்படுத்துக.",
         "math": [
-          "\\begin{aligned}&(\\mathbf a-\\mathbf b)+(\\mathbf b-\\mathbf c)\\\\&\\quad+(\\mathbf c-\\mathbf a)=\\mathbf 0\\end{aligned}"
+          "\\begin{aligned}&[\\mathbf a-\\mathbf b,\\mathbf b-\\mathbf c,\\mathbf c-\\mathbf a]\\\\&=\\begin{vmatrix}1&-1&0\\\\0&1&-1\\\\-1&0&1\\end{vmatrix}[\\mathbf a,\\mathbf b,\\mathbf c]\\end{aligned}",
+          "\\begin{vmatrix}1&-1&0\\\\0&1&-1\\\\-1&0&1\\end{vmatrix}=1-1=0"
         ]
       },
       {
         "m": 1,
-        "en": "Express the third as a linear combination of the first two.",
-        "ta": "மூன்றாவதை முதல் இரண்டின் நேரியல் சேர்ப்பாக எழுதுக.",
-        "math": [
-          "\\mathbf c-\\mathbf a=-[(\\mathbf a-\\mathbf b)+(\\mathbf b-\\mathbf c)]"
-        ]
-      },
-      {
-        "m": 1,
-        "en": "The vectors are linearly dependent; their scalar triple product is zero.",
-        "ta": "வெக்டர்கள் நேரியல் சார்புள்ளவை; திசையிலி முப்பெருக்கல் பூச்சியம்.",
+        "en": "Substitute the determinant value; hence the identity holds.",
+        "ta": "அணிக்கோவை மதிப்பைப் பிரதியிடுக; முற்றொருமை நிறுவப்பட்டது.",
         "math": [
           "[\\mathbf a-\\mathbf b,\\mathbf b-\\mathbf c,\\mathbf c-\\mathbf a]=0"
         ]
       }
-    ]
+    ],
+    "key": {
+      "session": "March 2024",
+      "question": "33",
+      "page": 4,
+      "url": "https://padasalai.info/wp-content/uploads/2024/04/12th-Maths-Public-Exam-March-2024-Official-Answer-key-English-Medium-PDF-Download.pdf#page=4"
+    }
   },
   "6.3-q4-i": {
     "diagram": null,
@@ -1097,7 +1107,7 @@ window.SocratesCh6 = {
     ]
   },
   "6.3-q6": {
-    "diagram": "normal",
+    "diagram": "normals",
     "planEn": "Both pairs of vectors lie in the same plane. A nonzero cross product points perpendicular to the plane, so both cross products must point along the same normal line. A cross product of parallel or antiparallel vectors is zero.",
     "planTa": "இரு சோடி வெக்டர்களும் ஒரே தளத்தில் உள்ளன. பூச்சியமற்ற வெக்டர் பெருக்கல் தளத்திற்குச் செங்குத்தாக அமையும். எனவே இரு வெக்டர் பெருக்கல்களும் ஒரே செங்குத்துக் கோட்டில் அமையும். இணை அல்லது எதிர் இணை வெக்டர்களின் பெருக்கல் பூச்சியம்.",
     "checkEn": "If either inner cross product is already zero, the outer cross product is zero too. The proof covers that case.",
