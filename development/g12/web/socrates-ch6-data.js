@@ -1,8 +1,8 @@
 window.SocratesCh6 = {
   "6.1-q1": {
     "diagram": "chord",
-    "planEn": "Position vectors measure from the same origin. A midpoint is the average of its endpoints; a vector between two points is destination minus starting point. To prove perpendicularity we need a zero dot product, not equal lengths.",
-    "planTa": "நிலை வெக்டர்கள் ஒரே ஆதியிலிருந்து அளவிடப்படுகின்றன. நடுப்புள்ளியின் நிலை வெக்டர் இரு முனைகளின் சராசரி; இரு புள்ளிகளுக்கு இடையிலான வெக்டர் இறுதி நிலையிலிருந்து தொடக்க நிலையைக் கழிப்பதாகும். செங்குத்தை நிறுவ திசையிலிப் பெருக்கல் பூச்சியம் எனக் காட்ட வேண்டும்.",
+    "planEn": "Position vectors measure from the same origin. A midpoint is the average of its endpoints; a vector between two points is destination minus starting point. To prove perpendicularity we need a zero dot product, not equal lengths. For nonzero vectors, a zero dot product means that the cosine of the angle between them is zero.",
+    "planTa": "நிலை வெக்டர்கள் ஒரே ஆதியிலிருந்து அளவிடப்படுகின்றன. நடுப்புள்ளியின் நிலை வெக்டர் இரு முனைகளின் சராசரி; இரு புள்ளிகளுக்கு இடையிலான வெக்டர் இறுதி நிலையிலிருந்து தொடக்க நிலையைக் கழிப்பதாகும். செங்குத்தை நிறுவ திசையிலிப் பெருக்கல் பூச்சியம் எனக் காட்ட வேண்டும். பூச்சியமற்ற வெக்டர்களின் திசையிலிப் பெருக்கல் பூச்சியம் எனில் அவற்றுக்கிடைப்பட்ட கோணத்தின் கொசைன் பூச்சியம்.",
     "checkEn": "The equal squared radii cancel. If AB is a diameter, M=O, so the line OM is not defined; the proof concerns a non-diameter chord.",
     "checkTa": "இரு ஆரங்களின் வர்க்கங்களும் சமம். AB விட்டமாக இருந்தால் M=O என்பதால் OM கோடு தனித்ததாக அமையாது; விட்டமல்லாத நாணிற்கான நிரூபணம் இது.",
     "steps": [
@@ -549,8 +549,8 @@ window.SocratesCh6 = {
   },
   "6.2-q1": {
     "diagram": null,
-    "planEn": "A scalar triple product first produces a vector from a cross product, then a number from the dot product. Multiply the second and third vectors in the written order; then multiply corresponding coordinates with the first vector.",
-    "planTa": "திசையிலி முப்பெருக்கலில் முதலில் வெக்டர் பெருக்கலால் வெக்டரும் பின்னர் திசையிலிப் பெருக்கலால் எண்ணும் கிடைக்கும். இரண்டாம், மூன்றாம் வெக்டர்களை கொடுத்த வரிசையில் பெருக்கி முதலாம் வெக்டரின் ஒத்த கூறுகளுடன் பெருக்குக.",
+    "planEn": "A scalar triple product first produces a vector from a cross product, then a number from the dot product. Multiply the second and third vectors in the written order; then multiply corresponding coordinates with the first vector. The brackets tell you to calculate b cross c before taking the dot product with a.",
+    "planTa": "திசையிலி முப்பெருக்கலில் முதலில் வெக்டர் பெருக்கலால் வெக்டரும் பின்னர் திசையிலிப் பெருக்கலால் எண்ணும் கிடைக்கும். இரண்டாம், மூன்றாம் வெக்டர்களை கொடுத்த வரிசையில் பெருக்கி முதலாம் வெக்டரின் ஒத்த கூறுகளுடன் பெருக்குக. அடைப்புக்குறிகள் முதலில் b, c ஆகியவற்றின் வெக்டர் பெருக்கலையும் பின்னர் a உடன் திசையிலிப் பெருக்கலையும் காண வேண்டும் எனக் காட்டுகின்றன.",
     "checkEn": "The dot product of (1,−2,3) and (5,−8,1) is 5+16+3=24. The two negative signs in the middle product cancel.",
     "checkTa": "(1,−2,3), (5,−8,1) ஆகியவற்றின் திசையிலிப் பெருக்கல் 5+16+3=24. நடுப்பெருக்கலில் இரு எதிர்க்குறிகள் நீங்குகின்றன.",
     "steps": [
