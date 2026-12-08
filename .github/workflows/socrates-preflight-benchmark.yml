@@ -1,4 +1,4 @@
-name: SOCRATES Express real-diff rehearsal (non-release)
+name: SOCRATES Batch 02 focused preflight (non-release)
 on:
   push:
     branches: [feat/hyperdrive-socrates-preflight]
@@ -6,66 +6,31 @@ on:
 permissions:
   contents: read
 jobs:
-  rehearsal:
+  benchmark:
     runs-on: ubuntu-24.04
     timeout-minutes: 12
-    env:
-      CANDIDATE_SHA: '3e399b4388bbd5b5b5c3e3f1c561c512ce70638c'
-      BASE_SHA: '99238caf6893fe08f636f89ec11bae3a66f8d8f8'
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: '3e399b4388bbd5b5b5c3e3f1c561c512ce70638c'
+          ref: '1e3b4b50382e6c53939115242fac7968c5f05077'
           fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-          cache: npm
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Verify exact real-diff Express selection using simulated trust
+      - name: Verify scope against actual textbook and candidate
         run: |
           node --test site/tools/ci/hyperdrive.test.cjs
-          node <<'NODE'
-          const assert=require('node:assert/strict');
-          const fs=require('node:fs');
-          const path=require('node:path');
-          const {execFileSync}=require('node:child_process');
-          const {createPlan,verifyPlan,verifyTargetedDiff}=require('./site/tools/ci/hyperdrive.cjs');
-          const ctx={sha:process.env.CANDIDATE_SHA,event:'push',runId:process.env.GITHUB_RUN_ID,attempt:Number(process.env.GITHUB_RUN_ATTEMPT),repository:process.env.GITHUB_REPOSITORY};
-          assert.equal(execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),ctx.sha);
-          // Trust is explicitly synthetic. The integration commit is still being
-          // published. This rehearsal has no gate or publication authority.
-          const plan=verifyPlan(createPlan(ctx,{baseline:{sha:process.env.BASE_SHA,runId:'simulation',attempt:1},history:[]}),ctx);
-          verifyTargetedDiff(plan);
-          assert.equal(plan.strategy,'grade-12-socrates');
-          assert.deepEqual(plan.changedSocratesIds,['6.1-q1','6.2-q1']);
-          fs.writeFileSync(path.join(process.env.RUNNER_TEMP,'express-rehearsal.json'),JSON.stringify(plan,null,2)+'\n');
-          console.log('PASS real git diff: '+plan.strategy);
-          console.log('Changed IDs: '+plan.changedSocratesIds.join(', '));
-          console.log('Selected tasks: '+JSON.stringify(plan.lanes.map(l=>({id:l.id,tests:l.tests}))));
-          console.log('REHEARSAL ONLY: trust simulated; no release authorization.');
-          NODE
-      - name: Install mandatory Grade 12 lane dependencies
+          python development/g12/socrates_preflight.py --syntax-only
+      - name: Install pinned test dependencies
         run: |
           python -m pip install sympy==1.14.0 playwright==1.56.0
-          python -m playwright install --with-deps chromium
-          npm ci
-          node site/tools/ci/check-playwright.cjs
-      - name: Run exact selected Grade 12 lane on the isolated candidate
-        run: |
-          set -euo pipefail
-          plan="$RUNNER_TEMP/express-rehearsal.json"
-          EXPECTED_PLAN_HASH="$(sha256sum "$plan" | cut -d' ' -f1)" GITHUB_SHA="$CANDIDATE_SHA" \
-            node site/tools/ci/hyperdrive.cjs run "$plan" g12-preview "$RUNNER_TEMP/express-rehearsal-evidence.json"
-      - name: Save rehearsal timing and plan
+          python -m playwright install --with-deps --only-shell chromium
+      - name: Measure all 18 bilingual question routes
+        run: python development/g12/socrates_preflight.py --exercise 6.4 --exercise 6.5 --workers 3
+      - name: Explain benchmark boundary
         if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: express-rehearsal-only
-          path: |
-            ${{ runner.temp }}/express-rehearsal.json
-            ${{ runner.temp }}/express-rehearsal-evidence.json
-          if-no-files-found: warn
+        run: echo "Focused non-release rehearsal only. PR 614 must pass Fortress due to scope and test changes." >> "$GITHUB_STEP_SUMMARY"
