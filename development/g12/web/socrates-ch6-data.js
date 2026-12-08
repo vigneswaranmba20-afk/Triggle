@@ -2731,8 +2731,10 @@ window.SocratesGrade12 = {
         "en": "Write the plane family and evaluate the expressions at the point.",
         "ta": "தளத் தொகுதியை எழுதி புள்ளியில் கோவைகளின் மதிப்புகளைக் காண்க.",
         "math": [
-          "F_1=x+2y+3z-2,\\quad F_2=x-y+z-3",
-          "F_1(3,1,-1)=0,\\quad F_2(3,1,-1)=-2",
+          "F_1=x+2y+3z-2",
+          "F_2=x-y+z-3",
+          "F_1(3,1,-1)=0",
+          "F_2(3,1,-1)=-2",
           "F_1+\\lambda F_2=0"
         ]
       },
@@ -2743,7 +2745,7 @@ window.SocratesGrade12 = {
         "math": [
           "\\mathbf n=(1+\\lambda,2-\\lambda,3+\\lambda)",
           "|\\mathbf n|^2=3\\lambda^2+4\\lambda+14",
-          "\\dfrac{|-2\\lambda|}{\\sqrt{3\\lambda^2+4\\lambda+14}}=\\dfrac2{\\sqrt3}"
+          "\\begin{aligned}d&=\\dfrac{|-2\\lambda|}{\\sqrt{3\\lambda^2+4\\lambda+14}}\\\\&=\\dfrac2{\\sqrt3}\\end{aligned}"
         ]
       },
       {
@@ -2752,7 +2754,7 @@ window.SocratesGrade12 = {
         "ta": "வர்க்கப்படுத்திக் கிடைக்கும் சமன்பாட்டைத் தீர்க்க.",
         "math": [
           "\\dfrac{4\\lambda^2}{3\\lambda^2+4\\lambda+14}=\\dfrac43",
-          "12\\lambda^2=12\\lambda^2+16\\lambda+56",
+          "\\begin{aligned}12\\lambda^2&=12\\lambda^2+16\\lambda+56\\\\0&=16\\lambda+56\\end{aligned}",
           "\\lambda=-\\dfrac72"
         ]
       },
@@ -2788,7 +2790,8 @@ window.SocratesGrade12 = {
         "en": "Read the line direction and plane normal.",
         "ta": "கோட்டுத் திசையையும் தளச் செங்குத்தையும் எழுதுக.",
         "math": [
-          "\\mathbf d=(1,2,-2),\\quad\\mathbf n=(6,3,2)"
+          "\\mathbf d=(1,2,-2)",
+          "\\mathbf n=(6,3,2)"
         ]
       },
       {
@@ -2797,7 +2800,8 @@ window.SocratesGrade12 = {
         "ta": "திசையிலிப் பெருக்கலையும் எண்ணளவுகளையும் காண்க.",
         "math": [
           "\\mathbf d\\cdot\\mathbf n=6+6-4=8",
-          "|\\mathbf d|=3,\\quad|\\mathbf n|=7"
+          "|\\mathbf d|=3",
+          "|\\mathbf n|=7"
         ]
       },
       {
@@ -2805,7 +2809,7 @@ window.SocratesGrade12 = {
         "en": "Apply the line-to-plane angle formula.",
         "ta": "கோடு–தளக் கோணச் சூத்திரத்தைப் பயன்படுத்துக.",
         "math": [
-          "\\sin\\theta=\\dfrac{|\\mathbf d\\cdot\\mathbf n|}{|\\mathbf d||\\mathbf n|}=\\dfrac8{21}",
+          "\\begin{aligned}\\sin\\theta&=\\dfrac{|\\mathbf d\\cdot\\mathbf n|}{|\\mathbf d||\\mathbf n|}\\\\&=\\dfrac8{21}\\end{aligned}",
           "\\theta=\\sin^{-1}\\left(\\dfrac8{21}\\right)"
         ]
       }
@@ -2823,7 +2827,8 @@ window.SocratesGrade12 = {
         "en": "Read the two normal vectors.",
         "ta": "இரு செங்குத்து வெக்டர்களையும் காண்க.",
         "math": [
-          "\\mathbf n_1=(1,1,-2),\\quad\\mathbf n_2=(2,-2,1)"
+          "\\mathbf n_1=(1,1,-2)",
+          "\\mathbf n_2=(2,-2,1)"
         ]
       },
       {
@@ -2832,7 +2837,8 @@ window.SocratesGrade12 = {
         "ta": "திசையிலிப் பெருக்கலையும் எண்ணளவுகளையும் காண்க.",
         "math": [
           "\\mathbf n_1\\cdot\\mathbf n_2=2-2-2=-2",
-          "|\\mathbf n_1|=\\sqrt6,\\quad|\\mathbf n_2|=3"
+          "|\\mathbf n_1|=\\sqrt6",
+          "|\\mathbf n_2|=3"
         ]
       },
       {
@@ -2947,9 +2953,11 @@ window.SocratesGrade12 = {
         "en": "Find the direction, normal and their products.",
         "ta": "திசை, செங்குத்து மற்றும் அவற்றின் பெருக்கல்களைக் காண்க.",
         "math": [
-          "\\mathbf d=(1,2,1),\\quad\\mathbf n=(2,-1,2)",
+          "\\mathbf d=(1,2,1)",
+          "\\mathbf n=(2,-1,2)",
           "\\mathbf d\\cdot\\mathbf n=2-2+2=2",
-          "|\\mathbf d|=\\sqrt6,\\quad|\\mathbf n|=3"
+          "|\\mathbf d|=\\sqrt6",
+          "|\\mathbf n|=3"
         ]
       },
       {
@@ -2975,7 +2983,8 @@ window.SocratesGrade12 = {
         "en": "Identify the plane normal and original point.",
         "ta": "தளச் செங்குத்தையும் கொடுத்த புள்ளியையும் எழுதுக.",
         "math": [
-          "\\mathbf n=(1,2,3),\\quad P=(4,3,2)"
+          "\\mathbf n=(1,2,3)",
+          "P=(4,3,2)"
         ]
       },
       {
