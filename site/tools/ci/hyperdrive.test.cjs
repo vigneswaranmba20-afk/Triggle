@@ -258,35 +258,51 @@ test('SOCRATES universal route registry and fail-closed data-only eligibility', 
     if(exact)value.historical=exact;
     return value;
   }
-  // Rehearse a complete unconverted exercise from every chapter, and an
-  // example. These synthetic rows are test fixtures, never release content.
+  // Synthetic before/after documents must not depend on real authoring progress.
+  // Rehearse additions even after every exercise and example has been converted.
+  // Existing records retain their exact metadata (including the reviewed key).
+  const without=(source,ids)=>Object.fromEntries(Object.entries(source).filter(([rid])=>!ids.includes(rid)));
+  const addition=(ids)=>{
+    const before=without(originalData,ids);
+    const after=structuredClone(before);
+    for(const rid of ids)after[rid]=structuredClone(originalData[rid]??fixture(rid));
+    const readAddition=rev=>rev===base?encode(before):encode(after);
+    const additionPlan=createPlan(ctx,trusted,'web',{...opts,readSocrates:readAddition});
+    assert.equal(additionPlan.strategy,'grade-12-socrates',ids.join(','));
+    assert.deepEqual(additionPlan.changedSocratesIds,[...ids].sort());
+    verifyTargetedDiff(additionPlan,opts.diffChanges,undefined,()=>true,readAddition);
+    // The reverse change is a deletion, which must still fail closed.
+    assert.equal(createPlan(ctx,trusted,'web',{...opts,readSocrates:rev=>rev===base?encode(after):encode(before)}).strategy,'shadow');
+  };
   for(let chapter=1;chapter<=12;chapter++){
-    const group=Object.keys(groups).find(g=>!g.startsWith('examples-')&&
-      records[groups[g][0]].chapter===chapter&&groups[g].length<=MAX_CHANGED&&groups[g].every(k=>!Object.hasOwn(originalData,k)));
-    assert(group,'No unconverted exercise group in chapter '+chapter);
-    const next=structuredClone(originalData);
-    for(const rid of groups[group])next[rid]=fixture(rid);
-    const testPlan=createPlan(ctx,trusted,'web',{...opts,readSocrates:rev=>rev===base?originalText:encode(next)});
-    assert.equal(testPlan.strategy,'grade-12-socrates',group);
-    assert.deepEqual(testPlan.changedSocratesIds,[...groups[group]].sort());
-    verifyTargetedDiff(testPlan,opts.diffChanges,undefined,()=>true,rev=>rev===base?originalText:encode(next));
+    const candidates=Object.keys(groups).filter(g=>!g.startsWith('examples-')&&
+      records[groups[g][0]].chapter===chapter&&groups[g].length<=MAX_CHANGED);
+    assert(candidates.length,'No eligible exercise group in chapter '+chapter);
+    // Exercise both completed and not-yet-completed groups when present.
+    const completed=candidates.find(g=>groups[g].every(k=>Object.hasOwn(originalData,k)));
+    const unconverted=candidates.find(g=>groups[g].every(k=>!Object.hasOwn(originalData,k)));
+    for(const group of new Set([completed,unconverted].filter(Boolean)))addition(groups[group]);
   }
-  const example=validKeys.values();
-  const exampleId=Array.from(example).find(k=>records[k].example&&!Object.hasOwn(originalData,k));
-  const examplePlan=createPlan(ctx,trusted,'web',{...opts,readSocrates:rev=>rev===base?originalText:encode({...originalData,[exampleId]:fixture(exampleId)})});
-  assert.equal(examplePlan.strategy,'grade-12-socrates');
-  assert.deepEqual(examplePlan.changedSocratesIds,[exampleId]);
-  const mcqGroup=Object.keys(groups).find(g=>groups[g].every(k=>records[k].mcq&&!Object.hasOwn(originalData,k))&&groups[g].length<=MAX_CHANGED);
-  assert(mcqGroup);
-  const mcqData={...originalData};
-  for(const rid of groups[mcqGroup])mcqData[rid]=fixture(rid);
-  assert.equal(createPlan(ctx,trusted,'web',{...opts,readSocrates:rev=>rev===base?originalText:encode(mcqData)}).strategy,'grade-12-socrates');
-  const partialGroup=Object.keys(groups).find(g=>!g.startsWith('examples-')&&groups[g].length>1&&groups[g].every(k=>!Object.hasOwn(originalData,k)));
+  const examples=Array.from(validKeys).filter(k=>records[k].example);
+  assert(examples.length);
+  const exampleIds=[examples.find(k=>Object.hasOwn(originalData,k)),examples.find(k=>!Object.hasOwn(originalData,k))].filter(Boolean);
+  for(const exampleId of exampleIds)addition([exampleId]);
+  const mcqGroups=Object.keys(groups).filter(g=>groups[g].every(k=>records[k].mcq)&&groups[g].length<=MAX_CHANGED);
+  assert(mcqGroups.length);
+  const completedMcq=mcqGroups.find(g=>groups[g].every(k=>Object.hasOwn(originalData,k)));
+  const unconvertedMcq=mcqGroups.find(g=>groups[g].every(k=>!Object.hasOwn(originalData,k)));
+  for(const group of new Set([completedMcq,unconvertedMcq].filter(Boolean)))addition(groups[group]);
+  // A synthetic empty group lets the partial-addition rejection remain testable
+  // even after every real exercise group has been released.
+  const partialGroup=Object.keys(groups).find(g=>!g.startsWith('examples-')&&groups[g].length>1&&groups[g].length<=MAX_CHANGED);
+  assert(partialGroup);
   const partial=groups[partialGroup][0];
+  const partialBase=without(originalData,groups[partialGroup]);
+  const partialCandidate={...partialBase,[partial]:originalData[partial]??fixture(partial)};
+  assert.equal(createPlan(ctx,trusted,'web',{...opts,readSocrates:rev=>rev===base?encode(partialBase):encode(partialCandidate)}).strategy,'shadow');
   const rejected=[
     originalText,encode(edited)+'alert(1);',
     encode({...edited,'g12-ch6-ex6.4-q99':edited[id]}),
-    encode({...edited,[partial]:fixture(partial)}),
     encode(Object.fromEntries(Object.entries(edited).filter(([k])=>k!==id))),
     encode({...edited,[id]:{...edited[id],planTa:''}}),
     encode({...edited,[id]:{...edited[id],diagram:'unreviewed-diagram'}}),
