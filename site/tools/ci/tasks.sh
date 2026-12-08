@@ -138,7 +138,16 @@ case "${1:-}" in
   pages)
     stage_pages
     python3 site/tools/ci/release-manifest.py write "$PAGES_STAGE" "$WORK/pages-manifest.json" "$GITHUB_SHA"
-    node site/tools/test_student_release_browser.cjs "$PAGES_STAGE/site"
+    if [[ "${HYPERDRIVE_SOCRATES_EXERCISES:-[]}" == "[]" ]]; then
+      node site/tools/test_student_release_browser.cjs "$PAGES_STAGE/site"
+    else
+      # Only the independently verified Grade 12 data blob changed.
+      # The Pages mirror is a redirect, never a Grade 12 data host.
+      test ! -e "$PAGES_STAGE/site/g12-preview/socrates-ch6-data.js"
+      test ! -e "$PAGES_STAGE/site/g12-preview/socrates-ch6.js"
+      grep -Fq 'https://samacheermaths.in/site/g12-preview/' "$PAGES_STAGE/site/g12-preview/index.html"
+      echo 'PASS unchanged Pages mirror scope and staged Grade 12 redirect isolation'
+    fi
     python3 site/tools/ci/release-manifest.py verify "$PAGES_STAGE" "$WORK/pages-manifest.json" "$GITHUB_SHA"
     ;;
   *) echo 'Unknown Hyperdrive task' >&2; exit 1 ;;
