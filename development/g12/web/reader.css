@@ -528,3 +528,12 @@ main[data-route*="-example-"] .math-unit :is(.formula-inline,.katex,.katex-html)
 .vp-key-note p,.vp-key-note a{font-size:.79rem;line-height:1.5}
 .vp-key-note a{color:var(--text-navigation);overflow-wrap:anywhere}
 @media(max-width:355px){.vp-panel{padding:.65rem}.vp-stage-heading h3{font-size:.92rem}.vp-stage .formula{font-size:.92rem}.vp-mark{font-size:.72rem}}
+
+/* SOCRATES expansion preserves the approved segmented toggle. */
+.sc6-pilot .vp-stage-heading h3{font-size:.96rem;line-height:1.5;font-weight:700;overflow-wrap:anywhere}
+.sc6-pilot .vp-stage h3{margin:0 0 .35rem}
+.sc6-pilot .sc6-work-heading{font-size:1.03rem;margin:.75rem 0 .25rem}
+.sc6-pilot .vp-stage .formula{margin:.25rem 0;max-width:100%;font-size:clamp(.90rem,3.75vw,1.12rem)}
+.sc6-pilot .vp-mark{white-space:nowrap}
+.sc6-pilot .vp-total{max-width:100%;white-space:normal}
+.sc6-figure svg{max-width:380px}
