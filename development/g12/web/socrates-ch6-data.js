@@ -1923,5 +1923,585 @@ window.SocratesGrade12 = {
         ]
       }
     ]
+  },
+  "g12-ch6-ex6.6-q1": {
+    "diagram": null,
+    "planEn": "Direction ratios 3, −4, 5 tell us the direction of a normal to the plane, but not its length. Divide this normal by its magnitude to get a unit normal. The dot product of a position vector with a unit normal is its signed projection along that normal. Every point on the plane has the same projection. The textbook takes the normal to point from the origin towards the plane.",
+    "planTa": "3, −4, 5 என்ற திசை விகிதங்கள் தளத்தின் செங்குத்துத் திசையைக் குறிக்கின்றன; அதன் நீளத்தைக் குறிக்கவில்லை. செங்குத்து வெக்டரை அதன் எண்ணளவால் வகுத்து அலகு செங்குத்து வெக்டரைப் பெறுக. நிலை வெக்டருக்கும் அலகு செங்குத்து வெக்டருக்கும் இடையிலான திசையிலிப் பெருக்கல் அந்தத் திசையில் குறியுடன் கூடிய வீழலைத் தரும். தளத்தின் எல்லாப் புள்ளிகளுக்கும் இவ்வீழல் ஒன்றே. பாடநூலில் செங்குத்துத் திசை ஆதியிலிருந்து தளத்தை நோக்கியதாகக் கொள்ளப்படுகிறது.",
+    "checkEn": "The unit normal has squared length (9+16+25)/50=1. The perpendicular foot is 7 times the unit normal, so its distance from the origin is 7. If the direction is merely a normal and the side is not fixed, the opposite signed projection −7 gives another plane at the same distance.",
+    "checkTa": "அலகு செங்குத்து வெக்டரின் நீள வர்க்கம் (9+16+25)/50=1. செங்குத்தின் அடியின் நிலை வெக்டர் அலகு செங்குத்து வெக்டரின் 7 மடங்கு; அதன் தொலைவு 7. தளம் எந்தப் பக்கத்தில் உள்ளது என்று குறிப்பிடாமல் ஒரு செங்குத்துத் திசையை மட்டும் கொடுத்தால் −7 என்ற வீழலும் அதே தொலைவிலுள்ள மற்றொரு தளத்தைத் தரும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the magnitude and unit normal.",
+        "ta": "செங்குத்து வெக்டரின் எண்ணளவையும் அலகு வெக்டரையும் காண்க.",
+        "math": [
+          "\\mathbf n=(3,-4,5)",
+          "|\\mathbf n|=\\sqrt{9+16+25}=5\\sqrt2",
+          "\\hat{\\mathbf n}=\\dfrac{(3,-4,5)}{5\\sqrt2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the normal form of the plane at distance 7.",
+        "ta": "7 அலகுகள் தொலைவிலுள்ள தளத்தின் செங்குத்து வடிவத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\mathbf r\\cdot\\hat{\\mathbf n}=7",
+          "\\mathbf r\\cdot\\dfrac{(3,-4,5)}{5\\sqrt2}=7"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "March 2023",
+      "question": "26",
+      "marks": 2
+    }
+  },
+  "g12-ch6-ex6.6-q2": {
+    "diagram": null,
+    "planEn": "The coefficients of x, y and z in a Cartesian plane equation form a normal vector. Its magnitude is the square root of the sum of their squares. Dividing the vector by this magnitude produces a unit normal; its components are the direction cosines. Divide both sides of the original plane equation by the same magnitude. The right-hand side of this unit-normal equation is the signed projection of every point on the plane, and its absolute value is the perpendicular distance from the origin.",
+    "planTa": "தளத்தின் கார்டீசியன் சமன்பாட்டில் x,y,z-ன் கெழுக்கள் செங்குத்து வெக்டரின் கூறுகளாகும். அவற்றின் வர்க்கக் கூட்டுத்தொகையின் வர்க்கமூலமே எண்ணளவு. வெக்டரை இந்த எண்ணளவால் வகுத்தால் அலகு செங்குத்து வெக்டர் கிடைக்கும்; அதன் கூறுகளே திசைக்கொசைன்கள். கொடுத்த சமன்பாட்டின் இரு பக்கங்களையும் அதே எண்ணளவால் வகுக்க. அலகுச் செங்குத்து வடிவத்தின் வலப்பக்கம் தளத்தின் ஒவ்வொரு புள்ளியின் குறியுள்ள வீழலாகும்; அதன் தனிமதிப்பே ஆதியிலிருந்து செங்குத்துத் தொலைவு.",
+    "checkEn": "The squared direction cosines add to (144+9+16)/169=1. The point 5 times the unit normal satisfies the original equation, and its distance from the origin is 5.",
+    "checkTa": "திசைக்கொசைன்களின் வர்க்கக் கூட்டுத்தொகை (144+9+16)/169=1. அலகு செங்குத்து வெக்டரின் 5 மடங்காகிய புள்ளி கொடுத்த சமன்பாட்டை நிறைவு செய்கிறது; ஆதியிலிருந்து அதன் தொலைவு 5.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read the normal from the coefficients.",
+        "ta": "கெழுக்களிலிருந்து செங்குத்து வெக்டரைப் பெறுக.",
+        "math": [
+          "\\mathbf n=(12,3,-4)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate its magnitude.",
+        "ta": "அதன் எண்ணளவைக் காண்க.",
+        "math": [
+          "|\\mathbf n|=\\sqrt{12^2+3^2+(-4)^2}=13"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the direction cosines.",
+        "ta": "திசைக்கொசைன்களைக் காண்க.",
+        "math": [
+          "(l,m,n)=\\left(\\dfrac{12}{13},\\dfrac3{13},-\\dfrac4{13}\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the non-parametric vector equation in unit-normal form.",
+        "ta": "துணையலகற்ற வெக்டர் சமன்பாட்டை அலகு செங்குத்து வடிவில் எழுதுக.",
+        "math": [
+          "\\mathbf r\\cdot\\dfrac{(12,3,-4)}{13}=\\dfrac{65}{13}=5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Take the absolute value to obtain the distance.",
+        "ta": "தனிமதிப்பைக் கொண்டு தொலைவைக் காண்க.",
+        "math": [
+          "d=\\dfrac{|65|}{13}=5"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.6-q3": {
+    "diagram": null,
+    "planEn": "The plane contains a fixed point P with position vector p. If r is any position vector on the plane, the displacement r−p lies within the plane and is perpendicular to the given normal n. Their dot product is therefore zero. Rearranging gives a constant on the right; expand the dot product in coordinates to obtain the Cartesian equation.",
+    "planTa": "தளத்தில் p என்ற நிலை வெக்டரைக் கொண்ட நிலைப்புள்ளி P உள்ளது. தளத்தின் ஏதேனும் புள்ளியின் நிலை வெக்டர் r எனில் r−p என்ற இடப்பெயர்ச்சி தளத்தில் அமைந்து கொடுத்த செங்குத்து வெக்டர் n-க்குச் செங்குத்தாகும். எனவே அவற்றின் திசையிலிப் பெருக்கல் பூச்சியம். சமன்பாட்டை மாற்றி மாறிலியை வலப்பக்கத்தில் பெறுக; திசையிலிப் பெருக்கலை ஆய வடிவில் விரித்தால் கார்டீசியன் சமன்பாடு கிடைக்கும்.",
+    "checkEn": "Substitute P=(2,6,3): 2+18+15=35. The plane passes through the required point and its coefficient vector (1,3,5) is the required normal.",
+    "checkTa": "P=(2,6,3)-ஐப் பிரதியிட்டால் 2+18+15=35. தளம் கொடுத்த புள்ளி வழியாகச் செல்கிறது; அதன் கெழு வெக்டர் (1,3,5) கொடுத்த செங்குத்து வெக்டரே.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Identify the point and the given normal.",
+        "ta": "கொடுத்த புள்ளியின் நிலை வெக்டரையும் செங்குத்து வெக்டரையும் எழுதுக.",
+        "math": [
+          "\\mathbf p=(2,6,3),\\quad\\mathbf n=(1,3,5)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the point-normal equation and find the constant.",
+        "ta": "புள்ளி–செங்குத்து வடிவைப் பயன்படுத்தி மாறிலியைக் காண்க.",
+        "math": [
+          "(\\mathbf r-\\mathbf p)\\cdot\\mathbf n=0",
+          "\\mathbf p\\cdot\\mathbf n=2+18+15=35"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write both forms of the equation.",
+        "ta": "இரு வடிவச் சமன்பாடுகளையும் எழுதுக.",
+        "math": [
+          "\\mathbf r\\cdot(1,3,5)=35",
+          "x+3y+5z=35"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "July 2024",
+      "question": "36",
+      "marks": 3
+    }
+  },
+  "g12-ch6-ex6.6-q4": {
+    "diagram": null,
+    "planEn": "Equal angles with the positive coordinate axes mean equal direction cosines, so all three components of the normal are equal. Call the common component k. Its magnitude is given as 3√3, and the English question specifies acute angles, making k positive. Any nonzero multiple of a normal gives the same plane direction. Use the simpler normal (1,1,1) with the given point.",
+    "planTa": "நேர்ம ஆய அச்சுகளுடன் சம கோணங்கள் ஏற்படுவதால் திசைக்கொசைன்கள் சமம்; செங்குத்து வெக்டரின் மூன்று கூறுகளும் சமம். பொதுக் கூறு k என்க. எண்ணளவு 3√3 எனக் கொடுக்கப்பட்டுள்ளது; ஆங்கில வினாவில் குறுங்கோணங்கள் என்பதால் k நேர்மம். செங்குத்து வெக்டரின் பூச்சியமற்ற எந்த மடங்கும் அதே தளத் திசையைத் தரும். எளிய செங்குத்து வெக்டர் (1,1,1)-ஐயும் கொடுத்த புள்ளியையும் பயன்படுத்துக.",
+    "checkEn": "The vector (3,3,3) has magnitude 3√3 and its direction cosines are all 1/√3. The point (−1,1,2) gives −1+1+2=2. The Tamil prompt also allows the opposite normal; it produces the same plane equation.",
+    "checkTa": "(3,3,3) என்ற வெக்டரின் எண்ணளவு 3√3; அதன் மூன்று திசைக்கொசைன்களும் 1/√3. (−1,1,2)-ஐப் பிரதியிட்டால் −1+1+2=2. தமிழ் வினாவின்படி எதிர்த்திசைச் செங்குத்தையும் கொள்ளலாம்; அதுவும் அதே தளச் சமன்பாட்டைத் தரும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Represent the equal components and use the given magnitude.",
+        "ta": "சம கூறுகளை எழுதிக் கொடுத்த எண்ணளவைப் பயன்படுத்துக.",
+        "math": [
+          "\\mathbf n=(k,k,k)",
+          "|\\mathbf n|=\\sqrt{3k^2}=3\\sqrt3",
+          "|k|=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Take the positive normal and simplify its direction.",
+        "ta": "நேர்ம செங்குத்தை எடுத்து அதன் திசையை எளிமைப்படுத்துக.",
+        "math": [
+          "\\mathbf n=(3,3,3)\\parallel(1,1,1)",
+          "(-1,1,2)\\cdot(1,1,1)=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the vector and Cartesian equations.",
+        "ta": "வெக்டர் மற்றும் கார்டீசியன் சமன்பாடுகளை எழுதுக.",
+        "math": [
+          "\\mathbf r\\cdot(1,1,1)=2",
+          "x+y+z=2"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.6-q5": {
+    "diagram": null,
+    "planEn": "An intercept is the signed coordinate where the plane meets an axis. A point on the x-axis has y=z=0; similarly, a point on the y-axis has x=z=0, and a point on the z-axis has x=y=0. Set the other two coordinates to zero one at a time and solve the remaining equation. A negative intercept lies on the negative side of that axis and must not be made positive.",
+    "planTa": "வெட்டுத்துண்டு என்பது தளம் ஓர் அச்சை வெட்டும் புள்ளியின் குறியுடன் கூடிய ஆயமாகும். x அச்சில் y=z=0; y அச்சில் x=z=0; z அச்சில் x=y=0. ஒவ்வோர் அச்சுக்கும் மற்ற இரு ஆயங்களைப் பூச்சியமாக்கி மீதமுள்ள சமன்பாட்டைத் தீர்க்க. எதிர்ம வெட்டுத்துண்டு அந்த அச்சின் எதிர்மப் பகுதியில் அமைவதால் அதன் குறியை மாற்ற வேண்டாம்.",
+    "checkEn": "Substitute the intercept points (2,0,0), (0,3,0) and (0,0,−4). Each gives 12 on the left of the plane equation. The intercept form is x/2+y/3−z/4=1.",
+    "checkTa": "வெட்டுப்புள்ளிகள் (2,0,0), (0,3,0), (0,0,−4) ஆகியவற்றைப் பிரதியிடுக. ஒவ்வொன்றும் தளச் சமன்பாட்டின் இடப்பக்கத்தில் 12-ஐத் தருகிறது. வெட்டுத்துண்டு வடிவம் x/2+y/3−z/4=1.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Expand the vector equation and set y=z=0.",
+        "ta": "வெக்டர் சமன்பாட்டை விரித்து y=z=0 என்க.",
+        "math": [
+          "6x+4y-3z=12",
+          "6x=12\\Rightarrow x=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set x=z=0 to find the y-intercept.",
+        "ta": "x=z=0 என வைத்து y வெட்டுத்துண்டைக் காண்க.",
+        "math": [
+          "4y=12\\Rightarrow y=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set x=y=0 and keep the negative z-intercept.",
+        "ta": "x=y=0 என வைத்து எதிர்ம z வெட்டுத்துண்டைக் காண்க.",
+        "math": [
+          "-3z=12\\Rightarrow z=-4",
+          "(a,b,c)=(2,3,-4)"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.6-q6": {
+    "diagram": null,
+    "planEn": "The plane meets the three coordinate axes at A, B and C. Name their signed intercepts a, b and c. Because each point lies on an axis, two of its coordinates are zero. The centroid of a triangle is the average of its three vertex position vectors; hence its coordinates are a/3, b/3 and c/3. Compare this with the given centroid, then use the plane's intercept equation. The intercepts are nonzero for a genuine triangle with three distinct axis intersections.",
+    "planTa": "தளம் மூன்று ஆய அச்சுகளையும் A,B,C என்ற புள்ளிகளில் வெட்டுகிறது. அவற்றின் குறியுள்ள வெட்டுத்துண்டுகள் a,b,c என்க. ஒவ்வொரு புள்ளியும் ஓர் அச்சில் அமைவதால் அதன் மற்ற இரு ஆயங்கள் பூச்சியம். முக்கோணத்தின் நடுக்கோட்டு மையம் மூன்று முனைகளின் நிலை வெக்டர்களின் சராசரி; அதன் ஆயங்கள் a/3,b/3,c/3. கொடுத்த மைய ஆயங்களுடன் ஒப்பிட்டுத் தளத்தின் வெட்டுத்துண்டு வடிவைப் பயன்படுத்துக. மூன்று தனித்த அச்சுச் சந்திப்புகளால் அமையும் முக்கோணத்திற்கு வெட்டுத்துண்டுகள் பூச்சியமற்றவை.",
+    "checkEn": "The three vertices are (3u,0,0), (0,3v,0), (0,0,3w). Substituting any one into x/u+y/v+z/w gives 3. Their centroid is exactly (u,v,w).",
+    "checkTa": "மூன்று முனைகள் (3u,0,0), (0,3v,0), (0,0,3w). ஏதேனும் ஒன்றை x/u+y/v+z/w-ல் பிரதியிட்டால் 3 கிடைக்கும். அவற்றின் நடுக்கோட்டு மையம் (u,v,w) ஆகும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Name the axis intercepts and write the triangle vertices.",
+        "ta": "அச்சு வெட்டுத்துண்டுகளுக்குப் பெயரிட்டு முக்கோண முனைகளை எழுதுக.",
+        "math": [
+          "A=(a,0,0),\\quad B=(0,b,0)",
+          "C=(0,0,c)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the centroid formula.",
+        "ta": "நடுக்கோட்டு மையச் சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "(u,v,w)=\\left(\\dfrac a3,\\dfrac b3,\\dfrac c3\\right)",
+          "a=3u,\\quad b=3v,\\quad c=3w"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute into the intercept form and simplify.",
+        "ta": "வெட்டுத்துண்டு வடிவில் பிரதியிட்டு எளிமைப்படுத்துக.",
+        "math": [
+          "\\dfrac xa+\\dfrac yb+\\dfrac zc=1",
+          "\\dfrac{x}{3u}+\\dfrac{y}{3v}+\\dfrac{z}{3w}=1",
+          "\\dfrac xu+\\dfrac yv+\\dfrac zw=3"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.7-q1": {
+    "diagram": null,
+    "planEn": "The required plane is parallel to two lines. Read the direction ratios of both lines from their Cartesian denominators. These directions are independent, so their cross product is a nonzero vector perpendicular to both and is a normal to the required plane. Simplify its components by a common nonzero factor. Finally, use the point through which the plane passes to find the equation's constant.",
+    "planTa": "தேவையான தளம் இரு கோடுகளுக்கு இணையாக உள்ளது. அவற்றின் கார்டீசியன் விகிதங்களின் பகுதிகளிலிருந்து திசை விகிதங்களைப் பெறுக. இரு திசைகளும் சார்பற்றவை என்பதால் அவற்றின் வெக்டர் பெருக்கல் பூச்சியமற்றதாகவும் இரண்டிற்கும் செங்குத்தாகவும் அமையும்; அதுவே தேவையான தளத்தின் செங்குத்து வெக்டர். பொதுவான பூச்சியமற்ற காரணியால் கூறுகளை எளிமைப்படுத்துக. தளம் செல்லும் புள்ளியைக் கொண்டு சமன்பாட்டின் மாறிலியைக் காண்க.",
+    "checkEn": "The normal (1,−2,4) gives dot products 2−6+4=0 and 2+10−12=0 with the line directions. At (2,3,6), the Cartesian left side equals 2−6+24=20. Both requirements hold.",
+    "checkTa": "(1,−2,4) என்ற செங்குத்து வெக்டரின் இரு கோட்டுத் திசைகளுடனான திசையிலிப் பெருக்கல்கள் 2−6+4=0 மற்றும் 2+10−12=0. (2,3,6)-ல் கார்டீசியன் இடப்பக்கம் 2−6+24=20. இரு நிபந்தனைகளும் நிறைவேறுகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Extract both direction vectors and the given point.",
+        "ta": "இரு திசை வெக்டர்களையும் கொடுத்த புள்ளியையும் எழுதுக.",
+        "math": [
+          "\\mathbf u=(2,3,1),\\quad\\mathbf v=(2,-5,-3)",
+          "\\mathbf p=(2,3,6)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the cross product.",
+        "ta": "வெக்டர் பெருக்கலைக் காண்க.",
+        "math": [
+          "\\mathbf u\\times\\mathbf v=(-9+5,2+6,-10-6)",
+          "=(-4,8,-16)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Choose the simplified normal.",
+        "ta": "எளிமையான செங்குத்து வெக்டரைத் தேர்வு செய்க.",
+        "math": [
+          "\\mathbf n=(1,-2,4)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the point-normal equation to find the constant.",
+        "ta": "புள்ளி–செங்குத்து வடிவில் மாறிலியைக் காண்க.",
+        "math": [
+          "\\mathbf r\\cdot\\mathbf n=\\mathbf p\\cdot\\mathbf n",
+          "\\mathbf p\\cdot\\mathbf n=2-6+24=20"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the non-parametric vector and Cartesian equations.",
+        "ta": "துணையலகற்ற வெக்டர் மற்றும் கார்டீசியன் சமன்பாடுகளை எழுதுக.",
+        "math": [
+          "\\mathbf r\\cdot(1,-2,4)=20",
+          "x-2y+4z=20"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "July 2026",
+      "question": "47A",
+      "marks": 5
+    }
+  },
+  "g12-ch6-ex6.7-q2": {
+    "diagram": null,
+    "planEn": "Because the plane contains two given points P and Q, their connecting vector lies in the required plane. Two planes are perpendicular when their normal vectors are perpendicular. The given plane has normal (2,6,6). The required normal must be perpendicular both to PQ and to this given normal. The cross product enforces both conditions at once. Use either point to fix the constant.",
+    "planTa": "தேவையான தளம் கொடுத்த P,Q என்ற இரு புள்ளிகளைக் கொண்டிருப்பதால் அவற்றை இணைக்கும் வெக்டர் தளத்தில் அமைந்துள்ளது. இரு தளங்கள் செங்குத்தாக இருந்தால் அவற்றின் செங்குத்து வெக்டர்கள் ஒன்றுக்கொன்று செங்குத்தாகும். கொடுத்த தளத்தின் செங்குத்து வெக்டர் (2,6,6). தேவையான செங்குத்து வெக்டர் PQ-க்கும் கொடுத்த செங்குத்து வெக்டருக்கும் செங்குத்தாக வேண்டும். வெக்டர் பெருக்கல் இவ்விரு நிபந்தனைகளையும் நிறைவு செய்கிறது. ஏதேனும் ஒரு புள்ளியைக் கொண்டு மாறிலியைக் காண்க.",
+    "checkEn": "At P the left side is 6+8−5=9, and at Q it is 27+12−30=9. The dot product of the normals is 6+24−30=0, so the planes are perpendicular.",
+    "checkTa": "P-ல் இடப்பக்கம் 6+8−5=9; Q-ல் 27+12−30=9. செங்குத்து வெக்டர்களின் திசையிலிப் பெருக்கல் 6+24−30=0; எனவே தளங்கள் ஒன்றுக்கொன்று செங்குத்தானவை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Form the connecting direction and read the given normal.",
+        "ta": "இணைப்பு வெக்டரையும் கொடுத்த செங்குத்து வெக்டரையும் காண்க.",
+        "math": [
+          "\\mathbf u=(9-2,3-2,6-1)=(7,1,5)",
+          "\\mathbf v=(2,6,6)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the cross product and simplify.",
+        "ta": "வெக்டர் பெருக்கலைக் கண்டு எளிமைப்படுத்துக.",
+        "math": [
+          "\\mathbf u\\times\\mathbf v=(-24,-32,40)",
+          "\\mathbf n=(3,4,-5)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the constant using either given point and write both equations.",
+        "ta": "கொடுத்த புள்ளிகளில் ஒன்றைக் கொண்டு மாறிலியைக் கண்டு இரு சமன்பாடுகளையும் எழுதுக.",
+        "math": [
+          "\\mathbf n\\cdot(2,2,1)=6+8-5=9",
+          "\\mathbf r\\cdot(3,4,-5)=9",
+          "3x+4y-5z=9"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.7-q3": {
+    "diagram": null,
+    "planEn": "Use P=(2,2,1) as the base point. The vector from P to the other point lies within the plane. A direction parallel to the given line lies in the plane's direction space too. Moving independently along both vectors with parameters s and t describes every point of the plane because the vectors are not parallel. Their cross product gives the normal needed for the Cartesian equation. Either direction can be reversed without changing the plane.",
+    "planTa": "P=(2,2,1)-ஐ அடிப்புள்ளியாகக் கொள்க. P-லிருந்து மற்ற புள்ளிக்கான வெக்டர் தளத்தில் அமைகிறது. கொடுத்த கோட்டிற்கு இணையான திசையும் தளத் திசையாகும். இவ்விரு வெக்டர்களும் இணை அல்லாததால் s,t என்ற தனித்துணையலகுகள் வழியாக நகர்ந்து தளத்தின் எல்லாப் புள்ளிகளையும் பெறலாம். கார்டீசியன் சமன்பாட்டிற்கான செங்குத்து வெக்டரை அவற்றின் வெக்டர் பெருக்கலால் காண்க. எந்தத் திசையைத் திருப்பினாலும் தளம் மாறாது.",
+    "checkEn": "The parametric form gives the two required points when (s,t)=(0,0) and (1,0). Its normal gives zero dot product with both directions. Substituting the base point into 12x−11y−16z gives −14.",
+    "checkTa": "(s,t)=(0,0), (1,0) எனில் துணையலகு வடிவம் கொடுத்த இரு புள்ளிகளையும் தருகிறது. செங்குத்து வெக்டருடன் இரு திசைகளின் திசையிலிப் பெருக்கல்களும் பூச்சியம். அடிப்புள்ளியை 12x−11y−16z-ல் பிரதியிட்டால் −14 கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Choose the base point and the first in-plane direction.",
+        "ta": "அடிப்புள்ளியையும் முதல் தளத் திசையையும் காண்க.",
+        "math": [
+          "\\mathbf p=(2,2,1)",
+          "\\mathbf u=(1-2,-2-2,3-1)=(-1,-4,2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the given line's points in a convenient order.",
+        "ta": "கொடுத்த கோட்டின் புள்ளிகளை வசதியான வரிசையில் கழிக்க.",
+        "math": [
+          "\\mathbf v=(2-(-1),1-5,-3-(-8))",
+          "=(3,-4,5)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the two-parameter vector equation.",
+        "ta": "இரு துணையலகு வெக்டர் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "\\begin{aligned}\\mathbf r&=(2,2,1)+s(-1,-4,2)\\\\&\\quad+t(3,-4,5)\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the normal from the cross product.",
+        "ta": "வெக்டர் பெருக்கலால் செங்குத்து வெக்டரைக் காண்க.",
+        "math": [
+          "\\mathbf u\\times\\mathbf v=(-12,11,16)",
+          "\\mathbf n=(12,-11,-16)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the constant and obtain the Cartesian equation.",
+        "ta": "மாறிலியைக் கண்டு கார்டீசியன் சமன்பாட்டைப் பெறுக.",
+        "math": [
+          "\\mathbf n\\cdot\\mathbf p=24-22-16=-14",
+          "12x-11y-16z=-14"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.7-q4": {
+    "diagram": null,
+    "planEn": "This question combines two geometric conditions. Since the required plane is perpendicular to the given plane, their normals have zero dot product. Since it is parallel to the given line, the new normal is also perpendicular to that line's direction. Take the cross product of the given plane's normal and the line direction to satisfy both conditions. Use the required point to find the constant.",
+    "planTa": "இவ்வினா இரு வடிவியல் நிபந்தனைகளை இணைக்கிறது. தேவையான தளம் கொடுத்த தளத்திற்குச் செங்குத்தாக இருப்பதால் அவற்றின் செங்குத்து வெக்டர்களின் திசையிலிப் பெருக்கல் பூச்சியம். அது கொடுத்த கோட்டிற்கு இணையாக இருப்பதால் புதிய செங்குத்து வெக்டர் அக்கோட்டின் திசைக்கும் செங்குத்து. கொடுத்த தளத்தின் செங்குத்து வெக்டரையும் கோட்டின் திசையையும் வெக்டர் பெருக்கல் செய்து இரு நிபந்தனைகளையும் நிறைவு செய்க. கொடுத்த புள்ளியால் மாறிலியைக் காண்க.",
+    "checkEn": "(1,10,7) dotted with (1,2,−3) gives 1+20−21=0; dotted with (3,−1,1) gives 3−10+7=0. The given point satisfies 1−20+28=9.",
+    "checkTa": "(1,10,7) மற்றும் (1,2,−3) ஆகியவற்றின் திசையிலிப் பெருக்கல் 1+20−21=0; (3,−1,1) உடன் 3−10+7=0. கொடுத்த புள்ளி 1−20+28=9 என்பதை நிறைவு செய்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read the normal of the given plane.",
+        "ta": "கொடுத்த தளத்தின் செங்குத்து வெக்டரைப் பெறுக.",
+        "math": [
+          "\\mathbf u=(1,2,-3)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Read the line direction from the denominators.",
+        "ta": "பகுதிகளிலிருந்து கோட்டுத் திசையைப் பெறுக.",
+        "math": [
+          "\\mathbf v=(3,-1,1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Take their cross product and choose a simplified normal.",
+        "ta": "இவற்றின் வெக்டர் பெருக்கலைக் கண்டு எளிய செங்குத்தைத் தேர்வு செய்க.",
+        "math": [
+          "\\mathbf u\\times\\mathbf v=(-1,-10,-7)",
+          "\\mathbf n=(1,10,7)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the point (1,−2,4) to calculate the constant.",
+        "ta": "(1,−2,4) என்ற புள்ளியால் மாறிலியைக் காண்க.",
+        "math": [
+          "\\mathbf p\\cdot\\mathbf n=1-20+28=9"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write both required equations.",
+        "ta": "தேவையான இரு சமன்பாடுகளையும் எழுதுக.",
+        "math": [
+          "\\mathbf r\\cdot(1,10,7)=9",
+          "x+10y+7z=9"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "March 2026",
+      "question": "47B",
+      "marks": 5
+    }
+  },
+  "g12-ch6-ex6.7-q5": {
+    "diagram": null,
+    "planEn": "A plane that contains a line must contain its base point and allow motion along its direction. The required plane is perpendicular to the given plane, so the given plane's normal can serve as a second direction within the required plane. These two independent directions and the line's base point give the parametric form. Take their cross product for the new normal, and dot the base point with it to obtain the constant.",
+    "planTa": "ஒரு கோட்டை உள்ளடக்கிய தளம் அக்கோட்டின் அடிப்புள்ளியைக் கொண்டிருந்து அதன் திசையில் நகர்வதை அனுமதிக்க வேண்டும். தேவையான தளம் கொடுத்த தளத்திற்குச் செங்குத்தாக இருப்பதால் கொடுத்த தளத்தின் செங்குத்து வெக்டரைத் தேவையான தளத்தின் இரண்டாம் திசையாகப் பயன்படுத்தலாம். இவ்விரு சார்பற்ற திசைகளும் கோட்டின் அடிப்புள்ளியும் துணையலகு வடிவைத் தருகின்றன. வெக்டர் பெருக்கலால் புதிய செங்குத்தைக் கண்டு அடிப்புள்ளியுடன் திசையிலிப் பெருக்கல் செய்து மாறிலியைப் பெறுக.",
+    "checkEn": "Setting the second parameter t to zero gives exactly the original line, so the entire line is contained in the plane. The new normal dotted with the original plane's normal is 9−4−5=0. Substitution of (1,−1,3) gives 9+2−15=−4.",
+    "checkTa": "இரண்டாம் துணையலகு t=0 எனில் கொடுத்த கோடு முழுமையாகக் கிடைக்கும்; எனவே கோடு தளத்தில் உள்ளது. புதிய செங்குத்து வெக்டருக்கும் கொடுத்த தளத்தின் செங்குத்து வெக்டருக்கும் இடையிலான திசையிலிப் பெருக்கல் 9−4−5=0. (1,−1,3)-ஐப் பிரதியிட்டால் 9+2−15=−4 கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read the base point and direction of the contained line.",
+        "ta": "உள்ளடங்கிய கோட்டின் அடிப்புள்ளியையும் திசையையும் எழுதுக.",
+        "math": [
+          "\\mathbf p=(1,-1,3),\\quad\\mathbf u=(2,-1,4)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the given plane's normal as the second direction.",
+        "ta": "கொடுத்த தளத்தின் செங்குத்தை இரண்டாம் திசையாகப் பயன்படுத்துக.",
+        "math": [
+          "\\mathbf v=(1,2,1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the parametric vector equation of the plane.",
+        "ta": "தளத்தின் துணையலகு வெக்டர் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "\\begin{aligned}\\mathbf r&=(1,-1,3)+s(2,-1,4)\\\\&\\quad+t(1,2,1)\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute and simplify the new normal.",
+        "ta": "புதிய செங்குத்து வெக்டரைக் கண்டு எளிமைப்படுத்துக.",
+        "math": [
+          "\\mathbf u\\times\\mathbf v=(-9,2,5)",
+          "\\mathbf n=(9,-2,-5)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the constant and write the Cartesian equation.",
+        "ta": "மாறிலியைக் கண்டு கார்டீசியன் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "\\mathbf p\\cdot\\mathbf n=9+2-15=-4",
+          "9x-2y-5z=-4"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "March 2023",
+      "question": "45A",
+      "marks": 5
+    }
+  },
+  "g12-ch6-ex6.7-q6": {
+    "diagram": null,
+    "planEn": "Three noncollinear points determine a unique plane. Choose the first as base point P; subtract its position vector from the other two to get two nonparallel in-plane directions. Any point of the plane is reached by independent multiples of these directions. Their cross product is perpendicular to the whole plane. Scale the cross product to simpler integer components, use the base point for the constant, and write the vector and Cartesian forms.",
+    "planTa": "ஒரே கோட்டில் அமையாத மூன்று புள்ளிகள் ஒரே ஒரு தளத்தை நிர்ணயிக்கின்றன. முதற்புள்ளியை P என்ற அடிப்புள்ளியாகக் கொண்டு மற்ற இரு புள்ளிகளின் நிலை வெக்டர்களிலிருந்து அதைக் கழிக்க; இரு இணை அல்லாத தளத் திசைகள் கிடைக்கும். அவற்றின் தனித்தனி மடங்குகள் மூலம் தளத்தின் எந்தப் புள்ளியையும் அடையலாம். அவற்றின் வெக்டர் பெருக்கல் முழுத் தளத்திற்கும் செங்குத்து. எளிய முழு எண் கூறுகள் அமைய அளவுமாற்றி அடிப்புள்ளியால் மாறிலியைக் கண்டு வெக்டர், கார்டீசியன் வடிவங்களை எழுதுக.",
+    "checkEn": "All three given points give 16 in 2x+3y+4z: 6+18−8=16; −2−6+24=16; 12+12−8=16. The nonzero cross product confirms that the directions are independent and the plane is unique.",
+    "checkTa": "கொடுத்த மூன்று புள்ளிகளும் 2x+3y+4z-ல் 16-ஐத் தருகின்றன: 6+18−8=16; −2−6+24=16; 12+12−8=16. பூச்சியமற்ற வெக்டர் பெருக்கல் திசைகள் சார்பற்றவை என்பதையும் தளம் தனித்தது என்பதையும் உறுதி செய்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find two directions from the first point.",
+        "ta": "முதற்புள்ளியிலிருந்து இரு திசைகளைக் காண்க.",
+        "math": [
+          "\\mathbf p=(3,6,-2)",
+          "\\mathbf u=(-4,-8,8),\\quad\\mathbf v=(3,-2,0)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the parametric equation using both directions.",
+        "ta": "இரு திசைகளையும் கொண்டு துணையலகு சமன்பாட்டை எழுதுக.",
+        "math": [
+          "\\begin{aligned}\\mathbf r&=(3,6,-2)+s(-4,-8,8)\\\\&\\quad+t(3,-2,0)\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute and simplify the cross product.",
+        "ta": "வெக்டர் பெருக்கலைக் கண்டு எளிமைப்படுத்துக.",
+        "math": [
+          "\\mathbf u\\times\\mathbf v=(16,24,32)",
+          "\\mathbf n=(2,3,4)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the normal dot product and write the non-parametric vector equation.",
+        "ta": "செங்குத்துடன் திசையிலிப் பெருக்கலைக் கண்டு துணையலகற்ற வெக்டர் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "\\mathbf p\\cdot\\mathbf n=6+18-8=16",
+          "\\mathbf r\\cdot(2,3,4)=16"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Expand into Cartesian form.",
+        "ta": "கார்டீசியன் வடிவில் விரித்தெழுதுக.",
+        "math": [
+          "2x+3y+4z=16"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.7-q7": {
+    "diagram": null,
+    "planEn": "In the parametric plane equation, the constant vector gives a base point and the coefficients of s and t are two in-plane directions. Cross those two directions to get a nonzero normal. Taking the dot product of the entire parametric expression with that normal makes both parameter terms vanish. The remaining constant is the dot product of the base point and normal.",
+    "planTa": "துணையலகுத் தளச் சமன்பாட்டின் மாறாத வெக்டர் அடிப்புள்ளியைக் கொடுக்கிறது; s,t-ன் கெழுக்கள் இரு தளத் திசைகள். அவற்றை வெக்டர் பெருக்கல் செய்து பூச்சியமற்ற செங்குத்தைப் பெறுக. முழு துணையலகு வெக்டரையும் அந்தச் செங்குத்துடன் திசையிலிப் பெருக்கல் செய்தால் இரு துணையலகு உறுப்புகளும் பூச்சியமாகும். மீதமுள்ள மாறிலி அடிப்புள்ளிக்கும் செங்குத்திற்கும் இடையிலான திசையிலிப் பெருக்கல்.",
+    "checkEn": "The dot products of (3,5,−7) with (−1,2,1) and (−5,−4,−5) are −3+10−7=0 and −15−20+35=0. The base point (6,−1,1) gives 18−5−7=6.",
+    "checkTa": "(3,5,−7) உடன் (−1,2,1), (−5,−4,−5) ஆகியவற்றின் திசையிலிப் பெருக்கல்கள் −3+10−7=0 மற்றும் −15−20+35=0. அடிப்புள்ளி (6,−1,1) 18−5−7=6-ஐத் தருகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read the base point and both in-plane directions.",
+        "ta": "அடிப்புள்ளியையும் இரு தளத் திசைகளையும் பெறுக.",
+        "math": [
+          "\\mathbf p=(6,-1,1)",
+          "\\mathbf u=(-1,2,1),\\quad\\mathbf v=(-5,-4,-5)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Cross the directions and simplify the normal.",
+        "ta": "திசைகளை வெக்டர் பெருக்கல் செய்து செங்குத்தை எளிமைப்படுத்துக.",
+        "math": [
+          "\\mathbf u\\times\\mathbf v=(-6,-10,14)",
+          "\\mathbf n=(3,5,-7)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the constant and write both required equations.",
+        "ta": "மாறிலியைக் கண்டு தேவையான இரு சமன்பாடுகளையும் எழுதுக.",
+        "math": [
+          "\\mathbf p\\cdot\\mathbf n=18-5-7=6",
+          "\\mathbf r\\cdot(3,5,-7)=6",
+          "3x+5y-7z=6"
+        ]
+      }
+    ]
   }
 };
