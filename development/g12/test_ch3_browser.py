@@ -139,6 +139,33 @@ def check_source(page, source, lang, width, overflows):
             expect(page.locator('.vp-panel')).to_have_attribute('data-mode', 'exam')
             expect(page.locator('.vp-mark')).to_have_count(5)
             expect(page.locator('#deep')).to_have_count(0)
+        elif source['chapter'] == 6 and source['exercise'] in {'6.1','6.2','6.3'}:
+            toggle = page.locator('.vp-toggle')
+            panel = page.locator('.vp-panel')
+            expect(toggle).to_be_visible()
+            expect(panel).to_have_attribute('data-mode', 'exam')
+            total = int(panel.get_attribute('data-total'))
+            assert total in (2, 3, 5), (qid,total)
+            assert sum(int(m.get_attribute('data-marks')) for m in panel.locator('.vp-mark').all()) == total
+            if qid == 'g12-ch6-ex6.3-q3':
+                assert [int(m.get_attribute('data-marks')) for m in panel.locator('.vp-mark').all()] == [2,1]
+                assert panel.locator('.vp-key-note a').get_attribute('href').endswith('#page=4')
+            elif qid in {'g12-ch6-ex6.1-q10','g12-ch6-ex6.2-q3'}:
+                assert total == (5 if qid.endswith('q10') else 2)
+                expect(panel.locator('.vp-key-note a')).to_have_count(0)
+            expect(panel.locator('.katex-error')).to_have_count(0)
+            toggle.locator('[data-mode="detailed"]').tap()
+            expect(panel).to_have_attribute('data-mode','detailed')
+            expect(panel.locator('.vp-mark')).to_have_count(0)
+            expect(panel.locator('.vp-stage').first).to_be_visible()
+            expect(panel.locator('.katex-error')).to_have_count(0)
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (qid,lang,width)
+            for formula in panel.locator('.formula:visible').all():
+                if not formula.evaluate('e => e.scrollWidth <= e.clientWidth + 1'):
+                    overflows.append((width, lang, qid, formula.locator('annotation').text_content()))
+            toggle.locator('[data-mode="exam"]').tap()
+            expect(panel).to_have_attribute('data-mode','exam')
+            expect(page.locator('#deep')).to_have_count(0)
         else:
             expect(page.locator('.vp-toggle')).to_have_count(0)
             if page.locator('#deep').get_attribute('open') is None:
