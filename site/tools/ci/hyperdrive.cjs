@@ -14,6 +14,10 @@ const fixed = ['core', 'security', 'g12-preview'];
 const render = 'bash site/tools/ci/tasks.sh trace-render';
 const traceInput = /^(\.github\/workflows\/trace-video-|site\/tools\/trace_video_|site\/video-factory\/)/;
 const targeted = 'grade-12-difficulty';
+const socrates = 'grade-12-socrates';
+const {dataPath, validKeys, isSocratesEdit, socratesEdits, exercisesFor} = require('./socrates-scope.cjs');
+const readSocratesBlob = sha => git(['show', sha + ':' + dataPath]).toString('utf8');
+const isTargeted = strategy => strategy === targeted || strategy === socrates;
 const hash = input => createHash('sha256').update(input).digest('hex');
 const json = file => JSON.parse(fs.readFileSync(file, 'utf8'));
 const write = (file, value) => fs.writeFileSync(file, JSON.stringify(value, null, 2) + '\n');
@@ -40,7 +44,7 @@ function selectBase(ctx, discoverHistory, payload) {
       const parents = git(['show', '-s', '--format=%P', ctx.sha]).toString().trim().split(' ');
       if (parents.length !== 2 || parents[1] !== pr.head.sha || !ancestor(parents[0], pr.base.sha)) return unavailable;
       const base = git(['merge-base', parents[0], parents[1]]).toString().trim();
-      return discoverHistory(ctx.sha, sha => sha === base, false);
+      return discoverHistory(ctx.sha, sha => sha === base, true);
     } catch {
       return unavailable;
     }
@@ -67,7 +71,20 @@ function canTarget(ctx, mode, base, fallback, changes, forceFull) {
     Boolean(base) && !fallback && isDifficultyEdit(changes);
 }
 
+function canSocrates(ctx, mode, base, fallback, changes, forceFull) {
+  return !forceFull && mode === 'web' && ['pull_request', 'push'].includes(ctx.event) && Boolean(base) && !fallback && isSocratesEdit(changes);
+}
+
 function selectedTasks(projection, strategy, shouldRender) {
+  if (strategy === socrates) {
+    // Keep security and exact Pages release artifacts. The canonical data file is
+    // absent from GitHub Pages and only consumed by the Grade 12 reader.
+    const ids = new Set(['node site/tools/validate_curriculum.cjs', 'node site/tools/check_site.cjs',
+      'g12-staged', 'socrates-preflight', 'node development/g12/test_auth_security.mjs "$G12_STAGE"', 'pages-staged']);
+    const selected = tasks.filter(task => ids.has(task.id) || task.group === 'security');
+    assert([...ids].every(id => selected.some(task => task.id === id)), 'Incomplete SOCRATES task inventory');
+    return selected;
+  }
   const projected = new Set(projection.ids);
   return tasks.filter(task =>
     (strategy !== targeted || projected.has(task.id) || task.group === 'security') &&
@@ -78,17 +95,18 @@ function exclusionsFor(selected, projection, strategy, shouldRender) {
   const included = new Set(selected.map(task => task.id));
   const projected = new Set(projection.ids);
   return tasks.filter(task => {
-    if (strategy === targeted) return !included.has(task.id);
+    if (isTargeted(strategy)) return !included.has(task.id);
     return !projected.has(task.id) || !included.has(task.id);
   }).map(task => ({
     id: task.id,
     reason: task.id === render && !shouldRender ? 'No TRACE factory input changed' :
-      strategy === targeted ? 'Outside the audited Grade 12 difficulty scope' : 'Outside projected domains only',
+      strategy === targeted ? 'Outside the audited Grade 12 difficulty scope' :
+      strategy === socrates ? 'Outside the audited SOCRATES data scope; unchanged from verified publication' : 'Outside projected domains only',
   }));
 }
 
 function createPlan(ctx, provenance, mode = 'web', options = {}) {
-  const {diffChanges = diff, readDifficulty, forceFull = false} = options;
+  const {diffChanges = diff, readDifficulty, readSocrates = readSocratesBlob, forceFull = false} = options;
   assert(['web', 'android'].includes(mode), 'Unknown audit type');
   assert(mode !== 'android' || ctx.event === 'workflow_dispatch', 'Android audit requires a manual dispatch');
   let base = provenance.baseline;
@@ -109,7 +127,9 @@ function createPlan(ctx, provenance, mode = 'web', options = {}) {
 
   const changedDifficultyIds = canTarget(ctx, mode, base, fallback, changes, forceFull) ?
     difficultyEdits(base.sha, ctx.sha, changes, readDifficulty) : [];
-  const strategy = changedDifficultyIds.length ? targeted : 'shadow';
+  const changedSocratesIds = canSocrates(ctx, mode, base, fallback, changes, forceFull) ?
+    socratesEdits(base.sha, ctx.sha, changes, readSocrates) : [];
+  const strategy = changedDifficultyIds.length ? targeted : changedSocratesIds.length ? socrates : 'shadow';
   const shouldRender = needsRender(changes, fallback, ctx.event);
   const selected = selectedTasks(projection, strategy, shouldRender);
   const lanes = fixed.map(id => ({
@@ -119,11 +139,11 @@ function createPlan(ctx, provenance, mode = 'web', options = {}) {
   // Two browser lanes fit under the measured Grade 12 preview critical path
   // for this scope, so another copy of browser setup does not buy gate time.
   const assigned = schedule(selected.filter(task => task.group === 'browser'), provenance.history,
-    strategy === targeted ? 2 : maxLanes);
+    isTargeted(strategy) ? 2 : maxLanes);
   lanes.push(...assigned.lanes);
   return {
     version: 1, ...ctx, mode, digest,
-    strategy, base, fallback, changes, projection, changedDifficultyIds,
+    strategy, base, fallback, changes, projection, changedDifficultyIds, changedSocratesIds,
     lanes, render: shouldRender,
     exclusions: exclusionsFor(selected, projection, strategy, shouldRender),
   };
@@ -137,7 +157,7 @@ function expectedJobs(plan) {
 function verifyPlan(plan, ctx, {forceFull = false} = {}) {
   assert.equal(plan.version, 1);
   assert.equal(plan.digest, digest);
-  assert(['shadow', targeted].includes(plan.strategy), 'Unknown execution strategy');
+  assert(['shadow', targeted, socrates].includes(plan.strategy), 'Unknown execution strategy');
   assert(['web', 'android'].includes(plan.mode));
   assert(plan.mode !== 'android' || ctx.event === 'workflow_dispatch');
   for (const [key, value] of Object.entries(ctx)) assert.equal(plan[key], value, 'Plan ' + key + ' mismatch');
@@ -160,6 +180,14 @@ function verifyPlan(plan, ctx, {forceFull = false} = {}) {
   } else {
     assert.deepEqual(plan.changedDifficultyIds, []);
   }
+  if (plan.strategy === socrates) {
+    assert(canSocrates(ctx, plan.mode, plan.base, plan.fallback, plan.changes, forceFull), 'SOCRATES execution is ineligible');
+    assert.equal(projection.tier, 'Express');
+    assert.equal(plan.lanes.length, fixed.length + 1, 'Unexpected SOCRATES lane count');
+    assert(Array.isArray(plan.changedSocratesIds) && plan.changedSocratesIds.length > 0 &&
+      plan.changedSocratesIds.every(id => validKeys.has(id)) &&
+      new Set(plan.changedSocratesIds).size === plan.changedSocratesIds.length, 'Invalid SOCRATES proof');
+  } else assert.deepEqual(plan.changedSocratesIds, []);
   const selected = selectedTasks(projection, plan.strategy, plan.render);
   assert.deepEqual(plan.exclusions, exclusionsFor(selected, projection, plan.strategy, plan.render));
   const expected = selected.map(task => task.id);
@@ -183,13 +211,15 @@ function verifyPlan(plan, ctx, {forceFull = false} = {}) {
   return plan;
 }
 
-function verifyTargetedDiff(plan, readDiff = diff, readDifficulty, isAncestor = ancestor) {
-  if (plan.strategy !== targeted) return;
+function verifyTargetedDiff(plan, readDiff = diff, readDifficulty, isAncestor = ancestor, readSocrates = readSocratesBlob) {
+  if (!isTargeted(plan.strategy)) return;
   assert(isAncestor(plan.base.sha, plan.sha), 'Targeted base is not an ancestor of the candidate');
   const actual = readDiff(plan.base.sha, plan.sha);
   assert.deepEqual(actual, plan.changes, 'Targeted plan differs from the candidate tree');
-  assert.deepEqual(difficultyEdits(plan.base.sha, plan.sha, actual, readDifficulty), plan.changedDifficultyIds,
+  if (plan.strategy === targeted) assert.deepEqual(difficultyEdits(plan.base.sha, plan.sha, actual, readDifficulty), plan.changedDifficultyIds,
     'Difficulty proof differs from the candidate tree');
+  else assert.deepEqual(socratesEdits(plan.base.sha, plan.sha, actual, readSocrates), plan.changedSocratesIds,
+    'SOCRATES proof differs from the candidate tree');
 }
 
 function verifyEvidence(plan, planHash, evidence, results) {
@@ -231,6 +261,7 @@ function runLane(plan, checksum, laneId, target) {
   const env = {
     ...process.env, GITHUB_SHA: plan.sha, HYPERDRIVE_WORK: work, TRIGGLE_REQUIRE_MIGRATION_HISTORY: '1',
     HYPERDRIVE_G12_DIFFICULTY_IDS: JSON.stringify(plan.changedDifficultyIds),
+    HYPERDRIVE_SOCRATES_EXERCISES: JSON.stringify(exercisesFor(plan.changedSocratesIds)),
     PAGES_STAGE: path.join(work, 'pages'),
     G12_STAGE: path.join(work, 'g12-release'),
     G12_SCREENSHOTS: path.join(work, 'g12-screenshots'),
@@ -319,13 +350,13 @@ function main([action, file, argument, output]) {
     const plan = verifyPlan(createPlan(ctx, provenance, argument || 'web', {forceFull}), ctx, {forceFull});
     write(file, plan);
     const matrix = plan.lanes.filter(lane => lane.id.startsWith('browser-')).map(lane =>
-      ({id: lane.id, engine: lane.setupClass, pages: lane.tests.includes('pages-staged')}));
+      ({id: lane.id, engine: lane.setupClass, pages: lane.tests.includes('pages-staged'), pagesOnly: plan.strategy === socrates}));
     const execution = plan.lanes.reduce((count, lane) => count + lane.tests.length, 0);
     console.log(plan.strategy + ' ' + plan.projection.tier + ': ' + plan.projection.ids.length + '/' + tasks.length +
       ' projected, ' + execution + ' executed. ' + plan.projection.reasons.join(' '));
     if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT,
       'matrix=' + JSON.stringify({include: matrix}) + '\nplan_hash=' + hash(fs.readFileSync(file)) +
-      '\nrelease=' + (plan.mode === 'android') + '\ntargeted=' + (plan.strategy === targeted) + '\n');
+      '\nrelease=' + (plan.mode === 'android') + '\ntargeted=' + isTargeted(plan.strategy) + '\nsocrates=' + (plan.strategy === socrates) + '\n');
     const safe = value => String(value).replace(/[^\w .,/=-]/g, '?');
     summary(['### Hyperdrive execution plan', '', '- Candidate: `' + ctx.sha + '`',
       '- Baseline: ' + (plan.base ? '`' + plan.base.sha + '` (run ' + plan.base.runId + ')' : 'Full audit'),
@@ -337,6 +368,9 @@ function main([action, file, argument, output]) {
       ...(plan.strategy === targeted ? [
         '- Targeted execution covers ' + plan.changedDifficultyIds.length + ' changed Grade 12 labels.',
         '- All Grade 12, shared browser, security and Pages release checks are required.',
+      ] : plan.strategy === socrates ? [
+        '- Verified data-only SOCRATES scope: ' + exercisesFor(plan.changedSocratesIds).join(', '),
+        '- Scope includes all affected exercise routes, both languages, three widths, offline reload, security and exact Pages staging.',
       ] : ['- The full applicable inventory runs.']) ]);
     return;
   }
