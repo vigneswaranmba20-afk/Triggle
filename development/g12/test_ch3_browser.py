@@ -102,8 +102,47 @@ def check_source(page, source, lang, width, overflows):
         qid = f"g12-ch{source['chapter']}-ex{source['exercise']}-q{key}"
         page.evaluate('(id) => location.hash = id', qid)
         expect(page.locator('main')).to_have_attribute('data-route', qid)
-        if page.locator('#deep').get_attribute('open') is None:
-            page.locator('#deep summary').tap()
+        if qid == 'g12-ch6-ex6.1-q9':
+            toggle = page.locator('.vp-toggle')
+            exam = toggle.locator('[data-mode="exam"]')
+            detailed = toggle.locator('[data-mode="detailed"]')
+            expect(toggle).to_be_visible()
+            expect(exam).to_have_attribute('aria-pressed', 'true')
+            expect(page.locator('.vp-panel')).to_have_attribute('data-mode', 'exam')
+            expect(page.locator('.vp-mark')).to_have_count(5)
+            assert sum(int(m.get_attribute('data-marks')) for m in page.locator('.vp-mark').all()) == 5
+            expect(page.locator('.vp-figure svg')).to_be_visible()
+            expect(page.locator('.vp-panel input[type="range"]')).to_have_count(0)
+            assert page.locator('.vp-key-note a').get_attribute('href').endswith('#page=6')
+            expect(page.locator('.vp-panel .katex-error')).to_have_count(0)
+            for formula in page.locator('.vp-panel .formula').all():
+                assert formula.evaluate('e => e.scrollWidth <= e.clientWidth + 1'), (lang, width, formula.inner_text())
+            detailed.tap()
+            expect(detailed).to_have_attribute('aria-pressed', 'true')
+            expect(page.locator('.vp-panel')).to_have_attribute('data-mode', 'detailed')
+            expect(page.locator('.vp-mark')).to_have_count(0)
+            expect(page.locator('.vp-panel input[type="range"]')).to_have_count(2)
+            slider = page.locator('[data-angle="alpha"]')
+            slider.evaluate("e => { e.value = '80'; e.dispatchEvent(new Event('input', {bubbles:true})); }")
+            values = page.locator('.vp-check').evaluate("e => [Number(e.dataset.lhs), Number(e.dataset.rhs)]")
+            assert abs(values[0] - values[1]) < 1e-12
+            assert abs(values[0] - __import__('math').cos(__import__('math').radians(55))) < 1e-12
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
+            for formula in page.locator('.vp-panel .formula').all():
+                assert formula.evaluate('e => e.scrollWidth <= e.clientWidth + 1'), (lang, width, formula.inner_text())
+            page.locator('#language').tap()
+            expect(page.locator('.vp-panel')).to_have_attribute('data-mode', 'detailed')
+            page.locator('#language').tap()
+            expect(page.locator('.vp-panel')).to_have_attribute('data-mode', 'detailed')
+            exam.tap()
+            expect(exam).to_have_attribute('aria-pressed', 'true')
+            expect(page.locator('.vp-panel')).to_have_attribute('data-mode', 'exam')
+            expect(page.locator('.vp-mark')).to_have_count(5)
+            expect(page.locator('#deep')).to_have_count(0)
+        else:
+            expect(page.locator('.vp-toggle')).to_have_count(0)
+            if page.locator('#deep').get_attribute('open') is None:
+                page.locator('#deep summary').tap()
         expect(page.locator('.quick')).to_be_visible()
         expect(page.locator('.answer')).to_be_visible()
         expect(page.locator('.quick .katex')).not_to_have_count(0)

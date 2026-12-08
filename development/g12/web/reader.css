@@ -501,3 +501,30 @@ main[data-route*="-example-"] .math-unit :is(.formula-inline,.katex,.katex-html)
 .g12-class-option.is-current{background:var(--text-primary);color:#fff;border-color:var(--text-primary)}
 .g12-class-switch:focus-visible,.g12-class-option:focus-visible{outline:3px solid var(--text-navigation);outline-offset:2px}
 @media(max-width:355px){.g12-directory-header{gap:3px 9px}.g12-directory-count{font-size:10.5px}.g12-class-switch{min-height:46px}}
+
+
+/* SOCRATES: exclusively the Class 12 vector-proof pilot. */
+.vp-pilot{min-width:0;margin:.8rem 0}
+.vp-toggle{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.3rem;padding:.3rem;border:1px solid var(--bond-border);border-radius:13px;background:var(--bond-tint);margin-bottom:.7rem}
+.vp-toggle button{font:inherit;font-weight:750;font-size:.88rem;line-height:1.35;min-height:46px;min-width:0;overflow-wrap:anywhere;background:transparent;border:1px solid transparent;border-radius:9px;color:var(--text-primary);cursor:pointer;padding:.45rem .35rem}
+.vp-toggle button[aria-pressed=true]{background:var(--text-primary);color:white;border-color:var(--text-primary)}
+.vp-panel{margin:0}
+.vp-exam-heading,.vp-stage-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+.vp-exam-heading{align-items:center;padding-bottom:.3rem}
+.vp-exam-heading h2,.vp-stage-heading h3{margin:0;min-width:0;flex:1;overflow-wrap:anywhere}
+.vp-stage-heading h3{font-size:1rem;line-height:1.4;color:var(--text-primary)}
+.vp-mark,.vp-total{display:inline-block;flex:none;border-radius:6px;background:var(--bond-tint);color:var(--text-navigation);font-size:.78rem;font-weight:750;padding:.22rem .45rem;line-height:1.4}
+.vp-stage{padding:.8rem 0;border-top:1px solid var(--bond-border);min-width:0}
+.vp-stage .step{margin:.55rem 0}
+.vp-stage .formula{font-size:clamp(.94rem,3.9vw,1.13rem)}
+.vp-figure{margin:.65rem 0;background:#f8f7f2;border:1px solid var(--bond-border);padding:.55rem;border-radius:10px;min-width:0}
+.vp-figure svg{width:100%;height:auto;display:block;max-width:460px;margin-inline:auto}
+.vp-figure figcaption{font-size:.78rem;color:var(--text-secondary);line-height:1.5;text-align:center}
+.vp-controls{display:grid;gap:.6rem;padding:.6rem .25rem 0}
+.vp-slider-label{display:grid;grid-template-columns:1fr auto;gap:.3rem .5rem;font-size:.85rem;font-weight:700;min-width:0}
+.vp-slider-label input{grid-column:1/-1;width:100%;min-width:0;margin:0;accent-color:#166353;height:32px}
+.vp-check{border:1px solid var(--bond-border);border-radius:9px;background:var(--surface-correct);padding:.65rem;margin:.5rem 0}
+.vp-key-note{border-top:1px solid var(--bond-border);padding:.65rem 0 .1rem;color:var(--text-secondary)}
+.vp-key-note p,.vp-key-note a{font-size:.79rem;line-height:1.5}
+.vp-key-note a{color:var(--text-navigation);overflow-wrap:anywhere}
+@media(max-width:355px){.vp-panel{padding:.65rem}.vp-stage-heading h3{font-size:.92rem}.vp-stage .formula{font-size:.92rem}.vp-mark{font-size:.72rem}}
