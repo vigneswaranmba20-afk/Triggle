@@ -3892,8 +3892,7 @@ window.SocratesGrade12 = {
         "ta": "கூட்டி மூன்று கோடுகளின் சந்திப்பை நிறுவுக.",
         "math": [
           "\\mathbf c\\cdot(\\mathbf a-\\mathbf b)=0",
-          "\\overrightarrow{OC}\\cdot\\overrightarrow{BA}=0",
-          "O\\text{ lies on all three altitudes}"
+          "\\overrightarrow{OC}\\cdot\\overrightarrow{BA}=0"
         ]
       }
     ]
@@ -3912,7 +3911,9 @@ window.SocratesGrade12 = {
         "math": [
           "\\mathbf b=\\overrightarrow{AB}",
           "\\mathbf c=\\overrightarrow{AC}",
-          "\\overrightarrow{AD}=\\dfrac{\\mathbf b+\\mathbf c}{2}"
+          "\\overrightarrow{AD}=\\dfrac{\\mathbf b+\\mathbf c}{2}",
+          "\\overrightarrow{AE}=\\dfrac{\\mathbf c}{2}",
+          "\\overrightarrow{AF}=\\dfrac{\\mathbf b}{2}"
         ]
       },
       {
@@ -4210,7 +4211,8 @@ window.SocratesGrade12 = {
         "en": "Expand by linearity and discard repeated vectors.",
         "ta": "நேரியல் பண்பால் விரித்துத் திரும்பும் வெக்டர்களை நீக்குக.",
         "math": [
-          "\\begin{aligned}[\\mathbf u,\\mathbf v,\\mathbf w]&=[\\mathbf a,\\mathbf b,\\mathbf c]\\\\&\\quad+[\\mathbf b,\\mathbf c,\\mathbf a]\\end{aligned}"
+          "D=[\\mathbf u,\\mathbf v,\\mathbf w]",
+          "\\begin{aligned}D&=[\\mathbf a,\\mathbf b,\\mathbf c]\\\\&\\quad+[\\mathbf b,\\mathbf c,\\mathbf a]\\end{aligned}"
         ]
       },
       {
@@ -4290,8 +4292,8 @@ window.SocratesGrade12 = {
         "en": "Expand the cross product of the last two.",
         "ta": "இறுதி இரண்டின் வெக்டர் பெருக்கலை விரிக்க.",
         "math": [
-          "\\begin{aligned}\\mathbf v\\times\\mathbf w&=(\\mathbf v\\cdot\\mathbf a)\\mathbf c\\\\&\\quad-(\\mathbf v\\cdot\\mathbf c)\\mathbf a\\end{aligned}",
-          "\\mathbf v\\times\\mathbf w=D\\mathbf c"
+          "\\mathbf v\\times\\mathbf w=\\mathbf R",
+          "\\begin{aligned}\\mathbf R&=(\\mathbf v\\cdot\\mathbf a)\\mathbf c\\\\&\\quad-(\\mathbf v\\cdot\\mathbf c)\\mathbf a\\\\&=D\\mathbf c\\end{aligned}"
         ]
       },
       {
@@ -4331,7 +4333,8 @@ window.SocratesGrade12 = {
         "en": "Apply the vector triple-product identity.",
         "ta": "வெக்டர் முப்பெருக்கல் முற்றொருமையைப் பயன்படுத்துக.",
         "math": [
-          "\\begin{aligned}\\mathbf u\\times(\\mathbf a\\times\\mathbf c)&=(\\mathbf u\\cdot\\mathbf c)\\mathbf a\\\\&\\quad-(\\mathbf u\\cdot\\mathbf a)\\mathbf c\\end{aligned}"
+          "\\mathbf R=\\mathbf u\\times(\\mathbf a\\times\\mathbf c)",
+          "\\begin{aligned}\\mathbf R&=(\\mathbf u\\cdot\\mathbf c)\\mathbf a\\\\&\\quad-(\\mathbf u\\cdot\\mathbf a)\\mathbf c\\end{aligned}"
         ]
       },
       {
@@ -4359,7 +4362,8 @@ window.SocratesGrade12 = {
         "ta": "இரு உள் பெருக்கல்களையும் பெயரிடுக.",
         "math": [
           "\\mathbf p=\\mathbf a\\times\\mathbf b",
-          "\\mathbf q=\\mathbf c\\times\\mathbf d"
+          "\\mathbf q=\\mathbf c\\times\\mathbf d",
+          "\\mathbf R=\\mathbf p\\times\\mathbf q"
         ]
       },
       {
@@ -4367,7 +4371,7 @@ window.SocratesGrade12 = {
         "en": "Expand using the first intermediate vector.",
         "ta": "முதல் இடைநிலை வெக்டரால் விரிக்க.",
         "math": [
-          "\\begin{aligned}\\mathbf p\\times\\mathbf q&=(\\mathbf p\\cdot\\mathbf d)\\mathbf c\\\\&\\quad-(\\mathbf p\\cdot\\mathbf c)\\mathbf d\\end{aligned}"
+          "\\begin{aligned}\\mathbf R&=(\\mathbf p\\cdot\\mathbf d)\\mathbf c\\\\&\\quad-(\\mathbf p\\cdot\\mathbf c)\\mathbf d\\end{aligned}"
         ]
       },
       {
@@ -4375,7 +4379,7 @@ window.SocratesGrade12 = {
         "en": "Convert coefficients to scalar triple products.",
         "ta": "கெழுக்களைத் திசையிலி முப்பெருக்கல்களாக மாற்றுக.",
         "math": [
-          "\\begin{aligned}\\mathbf p\\times\\mathbf q&=[\\mathbf a,\\mathbf b,\\mathbf d]\\mathbf c\\\\&\\quad-[\\mathbf a,\\mathbf b,\\mathbf c]\\mathbf d\\end{aligned}"
+          "\\begin{aligned}\\mathbf R&=[\\mathbf a,\\mathbf b,\\mathbf d]\\mathbf c\\\\&\\quad-[\\mathbf a,\\mathbf b,\\mathbf c]\\mathbf d\\end{aligned}"
         ]
       },
       {
@@ -4383,8 +4387,8 @@ window.SocratesGrade12 = {
         "en": "Expand using the other intermediate vector.",
         "ta": "மற்ற இடைநிலை வெக்டரால் விரிக்க.",
         "math": [
-          "\\begin{aligned}\\mathbf p\\times\\mathbf q&=(\\mathbf a\\cdot\\mathbf q)\\mathbf b\\\\&\\quad-(\\mathbf b\\cdot\\mathbf q)\\mathbf a\\end{aligned}",
-          "\\begin{aligned}\\mathbf p\\times\\mathbf q&=[\\mathbf a,\\mathbf c,\\mathbf d]\\mathbf b\\\\&\\quad-[\\mathbf b,\\mathbf c,\\mathbf d]\\mathbf a\\end{aligned}"
+          "\\begin{aligned}\\mathbf R&=(\\mathbf a\\cdot\\mathbf q)\\mathbf b\\\\&\\quad-(\\mathbf b\\cdot\\mathbf q)\\mathbf a\\end{aligned}",
+          "\\begin{aligned}\\mathbf R&=[\\mathbf a,\\mathbf c,\\mathbf d]\\mathbf b\\\\&\\quad-[\\mathbf b,\\mathbf c,\\mathbf d]\\mathbf a\\end{aligned}"
         ]
       }
     ]
@@ -4768,7 +4772,8 @@ window.SocratesGrade12 = {
         "math": [
           "\\mathbf w=(4,-5,-10)",
           "\\mathbf n=(2,-4,8)",
-          "\\mathbf w\\cdot\\mathbf n=8+20-80=-52\\ne0"
+          "\\mathbf w\\cdot\\mathbf n=8+20-80",
+          "=-52\\ne0"
         ]
       }
     ]
@@ -5050,7 +5055,8 @@ window.SocratesGrade12 = {
         "ta": "கார்டீசியன் வடிவையும் எதிர்ப்பக்கத்தையும் எழுதுக.",
         "math": [
           "6x+2y-3z=84",
-          "6x+2y-3z=-84\\quad\\text{(other side)}"
+          "\\mathbf r\\cdot\\dfrac{\\mathbf n}{7}=\\pm12",
+          "6x+2y-3z=\\pm84"
         ]
       }
     ]
