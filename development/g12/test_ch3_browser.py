@@ -109,7 +109,7 @@ def assert_socrates_paragraph(page, stage, raw):
     expect(step).to_have_count(1)
     parts = re.split(r'«([^»]+)»', raw)
     prose = ''.join(parts[::2])
-    assert not re.search(r'[«»√²³₀₁₂₃₄₅₆₇₈₉^=]|(?<=[0-9A-Za-z)])\s*/\s*(?=[0-9A-Za-z(√])', prose), (
+    assert not re.search(r'[«»√²³₀₁₂₃₄₅₆₇₈₉^=×·αβθπ°]|−\d|(?<=[0-9A-Za-z)])\s*/\s*(?=[0-9A-Za-z(√])', prose), (
         'Unrendered mathematical notation in explanation', raw)
     actual_prose = step.evaluate(
         """el => {
