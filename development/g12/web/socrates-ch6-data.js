@@ -4663,5 +4663,1063 @@ window.SocratesGrade12 = {
       "question": "34",
       "marks": 3
     }
+  },
+  "g12-ch6-example-6.29": {
+    "diagram": null,
+    "planEn": "The angle between lines depends on their direction vectors, not their positions. Extract the first direction from its parameter coefficient and obtain the second by subtracting the given points. Divide the absolute dot product by the product of their lengths.",
+    "planTa": "கோடுகளுக்கு இடையிலான கோணம் அவற்றின் திசை வெக்டர்களைச் சார்ந்தது; இடங்களைச் சார்ந்ததல்ல. முதல் திசையைத் துணையலகின் கெழுவிலிருந்தும் இரண்டாம் திசையைப் புள்ளிகளின் வேறுபாட்டிலிருந்தும் காண்க. திசையிலிப் பெருக்கலின் தனிமதிப்பை நீளங்களின் பெருக்கலால் வகுக்க.",
+    "checkEn": "The cosine «\\dfrac23» is positive and less than one, so the required angle is acute. Reversing either direction changes the dot-product sign but not its absolute value.",
+    "checkTa": "கொசைன் «\\dfrac23» நேர்மமாகவும் ஒன்றைவிடக் குறைவாகவும் உள்ளது; எனவே கேட்ட கோணம் குறுங்கோணம். ஏதேனும் ஒரு திசையைத் திருப்பினால் திசையிலிப் பெருக்கலின் குறி மாறும்; தனிமதிப்பு மாறாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find both direction vectors.",
+        "ta": "இரு திசை வெக்டர்களையும் காண்க.",
+        "math": [
+          "\\mathbf u=(2,2,1)",
+          "\\mathbf v=(4,1,8)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the dot product and lengths.",
+        "ta": "திசையிலிப் பெருக்கலையும் நீளங்களையும் கணக்கிடுக.",
+        "math": [
+          "\\mathbf u\\cdot\\mathbf v=8+2+8=18",
+          "|\\mathbf u|=3,\\quad|\\mathbf v|=9"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the acute angle.",
+        "ta": "குறுங்கோணத்தைக் காண்க.",
+        "math": [
+          "\\cos\\theta=\\dfrac{18}{3\\cdot9}=\\dfrac23",
+          "\\theta=\\cos^{-1}\\left(\\dfrac23\\right)"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.30": {
+    "diagram": null,
+    "planEn": "Read the denominators as direction ratios. A zero dot product gives orthogonal directions. In three dimensions that alone does not prove that the lines meet; also test their coplanarity with the connector and cross product.",
+    "planTa": "பகுதிகளைத் திசை விகிதங்களாகப் படிக்க. பூச்சியத் திசையிலிப் பெருக்கல் செங்குத்துத் திசைகளைத் தரும். முப்பரிமாண வெளியில் அது மட்டும் கோடுகள் சந்திப்பதை நிறுவாது; இணைப்பு வெக்டரையும் வெக்டர் பெருக்கலையும் கொண்டு ஒருதளப் பண்பையும் சோதிக்க.",
+    "checkEn": "The direction angle is «90^\\circ». The nonzero scalar triple product shows that the lines are skew, not intersecting perpendicular lines. Thus no strictly acute angle exists here.",
+    "checkTa": "திசைக் கோணம் «90^\\circ». பூச்சியமற்ற திசையிலி முப்பெருக்கலால் கோடுகள் ஒரே தளத்தில் அமையாதவை; சந்திக்கும் செங்குத்துக் கோடுகள் அல்ல. எனவே இங்கு குறுங்கோணம் இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Extract the two directions.",
+        "ta": "இரு திசைகளையும் காண்க.",
+        "math": [
+          "\\mathbf u=(2,1,-2)",
+          "\\mathbf v=(4,-4,2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate their angle.",
+        "ta": "அவற்றின் கோணத்தைக் காண்க.",
+        "math": [
+          "\\mathbf u\\cdot\\mathbf v=8-4-4=0",
+          "\\theta=\\dfrac{\\pi}{2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check whether the lines intersect.",
+        "ta": "கோடுகள் சந்திக்கின்றனவா எனச் சோதிக்க.",
+        "math": [
+          "\\mathbf w=(-3,-1,3)",
+          "\\mathbf u\\times\\mathbf v=(-6,-12,-12)",
+          "\\mathbf w\\cdot(\\mathbf u\\times\\mathbf v)=-6\\ne0"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.31": {
+    "diagram": null,
+    "planEn": "Use the difference of the two endpoints to obtain each direction. Orthogonality is determined by their dot product, but a pair of spatial lines may have orthogonal directions without meeting. Use a scalar triple product to distinguish these cases.",
+    "planTa": "ஒவ்வொரு திசைக்கும் இரு முனைப்புள்ளிகளின் வேறுபாட்டைக் காண்க. திசையிலிப் பெருக்கல் செங்குத்துத் தன்மையைத் தீர்மானிக்கிறது; ஆனால் வெளிக் கோடுகள் சந்திக்காமலேயே செங்குத்துத் திசைகளைக் கொண்டிருக்கலாம். இவ்விரு நிலைகளை வேறுபடுத்தத் திசையிலி முப்பெருக்கலைப் பயன்படுத்துக.",
+    "checkEn": "The textbook direction-perpendicularity result is correct. The connector triple product is «-52», so the lines themselves are skew.",
+    "checkTa": "பாடநூலின் திசைச் செங்குத்து முடிவு சரியானது. இணைப்பு முப்பெருக்கல் «-52» என்பதால் கோடுகள் ஒரே தளத்தில் அமையாதவை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find both line directions.",
+        "ta": "இரு கோட்டுத் திசைகளையும் காண்க.",
+        "math": [
+          "\\overrightarrow{AB}=(2,3,1)",
+          "\\overrightarrow{CD}=(-2,1,1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Prove direction orthogonality.",
+        "ta": "திசைச் செங்குத்தை நிறுவுக.",
+        "math": [
+          "\\overrightarrow{AB}\\cdot\\overrightarrow{CD}=-4+3+1=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check the spatial intersection condition.",
+        "ta": "வெளிச் சந்திப்பு நிபந்தனையைச் சோதிக்க.",
+        "math": [
+          "\\mathbf w=(4,-5,-10)",
+          "\\mathbf n=(2,-4,8)",
+          "\\mathbf w\\cdot\\mathbf n=8+20-80=-52\\ne0"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.32": {
+    "diagram": null,
+    "planEn": "First rewrite each coordinate numerator with positive unit coefficient. When a coordinate has the opposite sign, move that negative sign into its denominator. Compare the resulting direction vectors for proportionality.",
+    "planTa": "முதலில் ஒவ்வோர் ஆயத் தொகுதியிலும் ஆயத்தின் கெழு நேர்ம ஒன்றாக இருக்குமாறு எழுதுக. ஓர் ஆயத்தின் குறி எதிராக இருந்தால் அக்குறியைப் பகுதிக்கு மாற்றுக. கிடைத்த திசை வெக்டர்கள் விகிதத்தில் உள்ளனவா என ஒப்பிடுக.",
+    "checkEn": "Each component of the first direction is «-2» times the corresponding second component. A negative multiplier reverses direction but preserves parallelism.",
+    "checkTa": "முதல் திசையின் ஒவ்வொரு கூறும் இரண்டாம் திசையின் உரிய கூறின் «-2» மடங்கு. எதிர்ம மடங்கு திசையைத் திருப்பினாலும் இணைத்தன்மை மாறாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Normalize the first symmetric equation.",
+        "ta": "முதல் சமச்சீர் சமன்பாட்டை இயல்பாக்குக.",
+        "math": [
+          "\\dfrac{x-1}{4}=\\dfrac{y-2}{-6}=\\dfrac{z-4}{12}",
+          "\\mathbf u=(4,-6,12)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Normalize the second symmetric equation.",
+        "ta": "இரண்டாம் சமச்சீர் சமன்பாட்டை இயல்பாக்குக.",
+        "math": [
+          "\\dfrac{x-3}{-2}=\\dfrac{y-3}{3}=\\dfrac{z-5}{-6}",
+          "\\mathbf v=(-2,3,-6)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compare the directions.",
+        "ta": "திசைகளை ஒப்பிடுக.",
+        "math": [
+          "\\mathbf u=-2\\mathbf v",
+          "\\mathbf u\\parallel\\mathbf v"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.33": {
+    "diagram": null,
+    "planEn": "Write a point on each line using its own parameter. Equality of all three coordinates is required for an intersection. Solve the first two equations, then substitute the two parameter values into the third before claiming the lines meet.",
+    "planTa": "ஒவ்வொரு கோட்டிலும் ஒரு புள்ளியைத் தனித் துணையலகால் எழுதுக. சந்திப்பிற்கு மூன்று ஆயங்களும் சமமாக வேண்டும். முதல் இரு சமன்பாடுகளைத் தீர்த்து, கோடுகள் சந்திக்கின்றன என முடிவு செய்வதற்கு முன் இரு துணையலகு மதிப்புகளையும் மூன்றாம் சமன்பாட்டில் பிரதியிடுக.",
+    "checkEn": "Both parameter values are «-1». The third equation gives «4(-1)-(-1)=-3». Both lines therefore give the identical point.",
+    "checkTa": "இரு துணையலகு மதிப்புகளும் «-1». மூன்றாம் சமன்பாடு «4(-1)-(-1)=-3» என நிறைவு பெறுகிறது. எனவே இரு கோடுகளும் ஒரே புள்ளியைக் கொடுக்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the two parametric points.",
+        "ta": "இரு துணையலகுப் புள்ளிகளை எழுதுக.",
+        "math": [
+          "P=(1+2s,2+3s,3+4s)",
+          "Q=(4+5t,1+2t,t)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Equate the coordinates and solve.",
+        "ta": "ஆயங்களைச் சமப்படுத்தித் தீர்க்க.",
+        "math": [
+          "2s-5t=3",
+          "3s-2t=-1",
+          "s=t=-1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Verify the third coordinate and find the point.",
+        "ta": "மூன்றாம் ஆயத்தைச் சரிபார்த்துப் புள்ளியைக் காண்க.",
+        "math": [
+          "4s-t=-3",
+          "P=Q=(-1,-1,-1)"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.34": {
+    "diagram": null,
+    "planEn": "Find the common point of the two original lines first. A direction perpendicular to both nonparallel directions is their cross product. Combine that direction with the verified intersection point to obtain the new line.",
+    "planTa": "முதலில் தொடக்க இரு கோடுகளின் பொதுப் புள்ளியைக் காண்க. இணை அல்லாத இரு திசைகளுக்கும் செங்குத்தான திசை அவற்றின் வெக்டர் பெருக்கல். சரிபார்க்கப்பட்ட சந்திப்புப் புள்ளியுடன் அந்தத் திசையை இணைத்துப் புதிய கோட்டைப் பெறுக.",
+    "checkEn": "At «s=t=1», both original lines pass through «(3,6,1)». The new direction has dot products «16-18+2=0» and «8-12+4=0» with the original directions.",
+    "checkTa": "«s=t=1» எனில் தொடக்க இரு கோடுகளும் «(3,6,1)» வழிச் செல்கின்றன. புதிய திசையின் தொடக்கத் திசைகளுடனான திசையிலிப் பெருக்கல்கள் «16-18+2=0», «8-12+4=0».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the two parametric points.",
+        "ta": "இரு துணையலகுப் புள்ளிகளை எழுதுக.",
+        "math": [
+          "P=(1+2s,3+3s,-1+2s)",
+          "Q=(2+t,4+2t,-3+4t)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve for the common point.",
+        "ta": "பொதுப் புள்ளிக்காகத் தீர்க்க.",
+        "math": [
+          "2s-t=1",
+          "3s-2t=1",
+          "s=t=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Verify the intersection.",
+        "ta": "சந்திப்பைச் சரிபார்க்க.",
+        "math": [
+          "-1+2s=-3+4t=1",
+          "P=Q=(3,6,1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the common perpendicular direction.",
+        "ta": "பொதுச் செங்குத்துத் திசையைக் காண்க.",
+        "math": [
+          "\\mathbf u=(2,3,2)",
+          "\\mathbf v=(1,2,4)",
+          "\\mathbf u\\times\\mathbf v=(8,-6,1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the required vector equation.",
+        "ta": "கேட்ட வெக்டர் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "\\mathbf r=(3,6,1)+m(8,-6,1)"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.35": {
+    "diagram": null,
+    "planEn": "Compare the two line directions first. If their cross product is nonzero, use the magnitude of the connector's projection onto that common normal to obtain the shortest distance. A zero distance in this case means the lines intersect.",
+    "planTa": "முதலில் இரு கோட்டுத் திசைகளை ஒப்பிடுக. அவற்றின் வெக்டர் பெருக்கல் பூச்சியமல்ல எனில் பொதுச் செங்குத்தில் இணைப்பு வெக்டரின் வீழலின் எண்ணளவு மீச்சிறு தொலைவு. இந்நிலையில் பூச்சியத் தொலைவு கோடுகள் சந்திப்பதைக் குறிக்கிறது.",
+    "checkEn": "The second line reaches «(2,6,3)» when its parameter is two. This is the first line's base point, confirming zero distance.",
+    "checkTa": "இரண்டாம் கோட்டின் துணையலகு இரண்டு எனில் «(2,6,3)» கிடைக்கிறது. இது முதல் கோட்டின் அடிப்புள்ளி; பூச்சியத் தொலைவு உறுதியாகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the directions and cross product.",
+        "ta": "திசைகளையும் வெக்டர் பெருக்கலையும் காண்க.",
+        "math": [
+          "\\mathbf u=(2,3,4)",
+          "\\mathbf v=(1,2,3)",
+          "\\mathbf n=\\mathbf u\\times\\mathbf v=(1,-2,1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the connector and its projection numerator.",
+        "ta": "இணைப்பு வெக்டரையும் வீழல் தொகுதியையும் காண்க.",
+        "math": [
+          "\\mathbf w=(-2,-4,-6)",
+          "\\mathbf w\\cdot\\mathbf n=-2+8-6=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the shortest distance.",
+        "ta": "மீச்சிறு தொலைவைக் கணக்கிடுக.",
+        "math": [
+          "d=\\dfrac{|\\mathbf w\\cdot\\mathbf n|}{|\\mathbf n|}",
+          "d=\\dfrac0{\\sqrt6}=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.36": {
+    "diagram": null,
+    "planEn": "The given directions are opposite, so the lines are parallel. Take a connector between their base points. Its cross-product magnitude with a common direction equals the direction length times perpendicular separation. Divide by the direction length.",
+    "planTa": "கொடுத்த திசைகள் எதிரெதிரானவை; எனவே கோடுகள் இணையானவை. அடிப்புள்ளிகளுக்கு இடையே இணைப்பு வெக்டரை எடுக்க. பொதுத் திசையுடன் அதன் வெக்டர் பெருக்கலின் எண்ணளவு திசை நீளத்தையும் செங்குத்துத் தொலைவையும் பெருக்கியது. திசை நீளத்தால் வகுக்க.",
+    "checkEn": "The connector cross product is perpendicular to «(-2,1,-2)» since «-24+14+10=0». The skew-line formula would divide by zero here, so the parallel formula is essential.",
+    "checkTa": "இணைப்பு வெக்டரின் பெருக்கல் «(-2,1,-2)»-க்குச் செங்குத்து; ஏனெனில் «-24+14+10=0». ஒரே தளத்தில் அமையாத கோடுகளுக்கான சூத்திரத்தில் இங்கு பூச்சியத்தால் வகுக்க நேரிடும்; எனவே இணைகோட்டுச் சூத்திரம் தேவை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Establish the common direction and connector.",
+        "ta": "பொதுத் திசையையும் இணைப்பையும் காண்க.",
+        "math": [
+          "\\mathbf u=(-2,1,-2)",
+          "\\mathbf v=-\\mathbf u",
+          "\\mathbf w=(1,-3,-6)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the cross product.",
+        "ta": "வெக்டர் பெருக்கலைக் கணக்கிடுக.",
+        "math": [
+          "\\mathbf w\\times\\mathbf u=(12,14,-5)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide the cross-product magnitude by the direction length.",
+        "ta": "வெக்டர் பெருக்கல் எண்ணளவைத் திசை நீளத்தால் வகுக்க.",
+        "math": [
+          "d=\\dfrac{\\sqrt{144+196+25}}{\\sqrt{4+1+4}}",
+          "d=\\dfrac{\\sqrt{365}}3"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.37": {
+    "diagram": null,
+    "planEn": "The foot lies on the line, so express it with the line parameter. Its connector from the given point must be perpendicular to the line direction. The zero dot product gives the parameter. Then find the connector length.",
+    "planTa": "செங்குத்தின் அடி கோட்டில் இருப்பதால் அதை கோட்டுத் துணையலகால் எழுதுக. கொடுத்த புள்ளியிலிருந்து அடிக்கான இணைப்பு கோட்டுத் திசைக்குச் செங்குத்தாக வேண்டும். பூச்சியத் திசையிலிப் பெருக்கல் துணையலகைக் கொடுக்கும். பின்னர் இணைப்பின் நீளத்தைக் காண்க.",
+    "checkEn": "The displacement «(4,-3,1)» is perpendicular to the direction because «8-9+1=0». The foot also satisfies the original line equation.",
+    "checkTa": "இடப்பெயர்ச்சி «(4,-3,1)» திசைக்குச் செங்குத்து; ஏனெனில் «8-9+1=0». அடிப்புள்ளி தொடக்கக் கோட்டுச் சமன்பாட்டையும் நிறைவு செய்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the unknown foot.",
+        "ta": "தெரியாத அடிப்புள்ளியை எழுதுக.",
+        "math": [
+          "F=(1+2t,-4+3t,3+t)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the connector and direction.",
+        "ta": "இணைப்பு வெக்டரையும் திசையையும் எழுதுக.",
+        "math": [
+          "\\overrightarrow{DF}=(2+2t,-6+3t,t)",
+          "\\mathbf u=(2,3,1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Impose perpendicularity.",
+        "ta": "செங்குத்து நிபந்தனையை அமைக்க.",
+        "math": [
+          "2(2+2t)+3(-6+3t)+t=0",
+          "14t-14=0",
+          "t=1"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Find the foot and distance.",
+        "ta": "அடியையும் தொலைவையும் காண்க.",
+        "math": [
+          "F=(3,-1,4)",
+          "DF=\\sqrt{16+9+1}=\\sqrt{26}"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.38": {
+    "diagram": null,
+    "planEn": "The given vector is a plane normal, not necessarily a unit normal. Normalize it first. In the normal form the right side is the signed projection along that unit normal. The textbook takes the plane on the indicated side; without a side condition the opposite plane also satisfies the unsigned distance.",
+    "planTa": "கொடுத்த வெக்டர் தளச் செங்குத்து; அலகு வெக்டராக இருக்க வேண்டியதில்லை. முதலில் அதை அலகு வெக்டராக மாற்றுக. செங்குத்து வடிவில் வலப்பக்கம் அலகுச் செங்குத்துத் திசையிலான குறியுள்ள வீழல். பாடநூல் சுட்டிய பக்கத்துத் தளத்தை எடுக்கிறது; பக்க நிபந்தனை இல்லையெனில் எதிர்ப்பக்கத் தளமும் குறியற்ற தொலைவை நிறைவு செய்கிறது.",
+    "checkEn": "For either plane the origin distance is «\\dfrac{|84|}{7}=12». The positive constant is the textbook choice.",
+    "checkTa": "இரு தளங்களுக்கும் ஆதியிலிருந்து தொலைவு «\\dfrac{|84|}{7}=12». நேர்ம மாறிலியே பாடநூலின் தேர்வு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the normal length.",
+        "ta": "செங்குத்தின் நீளத்தைக் காண்க.",
+        "math": [
+          "\\mathbf n=(6,2,-3)",
+          "|\\mathbf n|=\\sqrt{36+4+9}=7"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the unit-normal vector equation.",
+        "ta": "அலகுச் செங்குத்து வெக்டர் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "\\mathbf r\\cdot\\dfrac{\\mathbf n}{7}=12",
+          "\\mathbf r\\cdot\\mathbf n=84"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the Cartesian form and note the other side.",
+        "ta": "கார்டீசியன் வடிவையும் எதிர்ப்பக்கத்தையும் எழுதுக.",
+        "math": [
+          "6x+2y-3z=84",
+          "6x+2y-3z=-84\\quad\\text{(other side)}"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.39": {
+    "diagram": null,
+    "planEn": "The standard normal form uses a unit normal directed toward the plane and a nonnegative distance. Multiply the whole Cartesian equation by negative one to make its constant positive, then divide by the normal magnitude.",
+    "planTa": "செங்குத்தின் நிலையான வடிவில் தளத்தை நோக்கிய அலகுச் செங்குத்தும் எதிர்மமற்ற தொலைவும் பயன்படும். மாறிலியை நேர்மமாக்க முழுக் கார்டீசியன் சமன்பாட்டையும் எதிர்ம ஒன்றால் பெருக்கி பின்னர் செங்குத்தின் எண்ணளவால் வகுக்க.",
+    "checkEn": "The squared unit-normal components sum to «\\dfrac{9+16+9}{34}=1». Multiplying the normalized equation by its denominator recovers the original plane up to sign.",
+    "checkTa": "அலகுச் செங்குத்துக் கூறுகளின் வர்க்கக் கூட்டுத்தொகை «\\dfrac{9+16+9}{34}=1». இயல்பாக்கிய சமன்பாட்டைப் பகுதியால் பெருக்கினால் குறி மாற்றத்துடன் தொடக்கத் தளம் கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Make the constant positive.",
+        "ta": "மாறிலியை நேர்மமாக்குக.",
+        "math": [
+          "-3x+4y-3z=8",
+          "\\mathbf n=(-3,4,-3)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the normal magnitude.",
+        "ta": "செங்குத்தின் எண்ணளவைக் கணக்கிடுக.",
+        "math": [
+          "|\\mathbf n|=\\sqrt{9+16+9}=\\sqrt{34}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the standard vector form.",
+        "ta": "நிலையான வெக்டர் வடிவை எழுதுக.",
+        "math": [
+          "\\mathbf r\\cdot\\dfrac{(-3,4,-3)}{\\sqrt{34}}",
+          "=\\dfrac8{\\sqrt{34}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.40": {
+    "diagram": null,
+    "planEn": "Read the normal vector from the vector plane equation. Divide both sides by its length. The components of the resulting unit normal are direction cosines, and the positive constant is the perpendicular distance from the origin.",
+    "planTa": "வெக்டர் தளச் சமன்பாட்டிலிருந்து செங்குத்து வெக்டரைப் படிக்க. இரு பக்கங்களையும் அதன் நீளத்தால் வகுக்க. கிடைத்த அலகுச் செங்குத்தின் கூறுகள் திசைக்கொசைன்கள்; நேர்ம மாறிலி ஆதியிலிருந்து செங்குத்துத் தொலைவு.",
+    "checkEn": "The direction cosines satisfy «\\dfrac{9+16+144}{169}=1». The plane's constant is positive, so the distance is the positive normalized constant.",
+    "checkTa": "திசைக்கொசைன்கள் «\\dfrac{9+16+144}{169}=1» என்பதை நிறைவு செய்கின்றன. தள மாறிலி நேர்மம்; எனவே இயல்பாக்கிய நேர்ம மாறிலியே தொலைவு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the normal length.",
+        "ta": "செங்குத்தின் நீளத்தைக் காண்க.",
+        "math": [
+          "\\mathbf n=(3,-4,12)",
+          "|\\mathbf n|=13"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Normalize the plane and read the values.",
+        "ta": "தளத்தை இயல்பாக்கி மதிப்புகளைப் படிக்க.",
+        "math": [
+          "\\hat n=\\left(\\dfrac3{13},-\\dfrac4{13},\\dfrac{12}{13}\\right)",
+          "\\mathbf r\\cdot\\hat n=\\dfrac5{13}",
+          "d=\\dfrac5{13}"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.41": {
+    "diagram": null,
+    "planEn": "A plane through a point with a specified normal contains all positions whose displacement from that point is perpendicular to the normal. Set their dot product to zero, expand, and calculate the constant from the given point.",
+    "planTa": "கொடுத்த செங்குத்துடன் ஒரு புள்ளி வழிச் செல்லும் தளத்தில் அப்புள்ளியிலிருந்து இடப்பெயர்ச்சி செங்குத்துத் திசைக்குச் செங்குத்தாக இருக்கும். திசையிலிப் பெருக்கலைப் பூச்சியமாக்கி விரித்து கொடுத்த புள்ளியிலிருந்து மாறிலியைக் காண்க.",
+    "checkEn": "Substituting «(4,2,-3)» into the Cartesian expression gives «8-2-3=3». The coordinate coefficients reproduce the specified normal.",
+    "checkTa": "கார்டீசியன் கோவையில் «(4,2,-3)» எனப் பிரதியிட்டால் «8-2-3=3». ஆயக்கெழுக்கள் கொடுத்த செங்குத்தையே தருகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the point and normal.",
+        "ta": "புள்ளியையும் செங்குத்தையும் எழுதுக.",
+        "math": [
+          "\\mathbf p=(4,2,-3)",
+          "\\mathbf n=(2,-1,1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the plane constant.",
+        "ta": "தள மாறிலியைக் கணக்கிடுக.",
+        "math": [
+          "\\mathbf p\\cdot\\mathbf n=8-2-3=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write both equations.",
+        "ta": "இரு சமன்பாடுகளையும் எழுதுக.",
+        "math": [
+          "\\mathbf r\\cdot(2,-1,1)=3",
+          "2x-y+z=3"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.42": {
+    "diagram": null,
+    "planEn": "Use the intercept form of a plane. The reciprocals of the three intercepts have a fixed sum. If that sum is nonzero, choose a point with three equal coordinates so that its substitution multiplies the reciprocal sum by one common factor.",
+    "planTa": "தளத்தின் வெட்டுத்துண்டு வடிவைப் பயன்படுத்துக. மூன்று வெட்டுத்துண்டுகளின் தலைகீழிகளின் கூட்டுத்தொகை மாறிலி. அது பூச்சியமல்ல எனில் மூன்று ஆயங்களும் சமமான புள்ளியைத் தேர்க; அதன் பிரதியீடு தலைகீழிகளின் கூட்டுத்தொகையை ஒரே காரணியால் பெருக்கும்.",
+    "checkEn": "The fixed point is independent of the individual intercepts. For «k=0», the conclusion is not guaranteed: «x+y-2z=1» and «2x+2y-4z=1» have reciprocal sums zero but no common point.",
+    "checkTa": "நிலையான புள்ளி தனித்தனி வெட்டுத்துண்டுகளைச் சார்ந்ததல்ல. «k=0» எனில் முடிவு உறுதியல்ல: «x+y-2z=1», «2x+2y-4z=1» ஆகிய தளங்களின் தலைகீழிக் கூட்டுத்தொகை பூச்சியம்; பொதுப் புள்ளி இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the intercept form.",
+        "ta": "வெட்டுத்துண்டு வடிவை எழுதுக.",
+        "math": [
+          "\\dfrac xa+\\dfrac yb+\\dfrac zc=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the given reciprocal sum.",
+        "ta": "கொடுத்த தலைகீழிக் கூட்டுத்தொகையைப் பயன்படுத்துக.",
+        "math": [
+          "\\dfrac1a+\\dfrac1b+\\dfrac1c=k",
+          "k\\ne0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the common-coordinate point.",
+        "ta": "சம ஆயங்கள் கொண்ட புள்ளியைப் பிரதியிடுக.",
+        "math": [
+          "P=\\left(\\dfrac1k,\\dfrac1k,\\dfrac1k\\right)",
+          "\\dfrac1k\\left(\\dfrac1a+\\dfrac1b+\\dfrac1c\\right)=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.43": {
+    "diagram": null,
+    "planEn": "The required plane must admit both specified line directions, so its normal must be perpendicular to both. Their cross product gives such a normal. The directions are independent, so this fixes the orientation. The given point then fixes the plane constant.",
+    "planTa": "கேட்ட தளம் கொடுத்த இரு கோட்டுத் திசைகளையும் கொண்டிருக்க வேண்டும்; எனவே அதன் செங்குத்து இரண்டிற்கும் செங்குத்தாக வேண்டும். அவற்றின் வெக்டர் பெருக்கல் அத்தகைய செங்குத்தைக் கொடுக்கும். திசைகள் சார்பற்றவை; எனவே தளத் திசை நிர்ணயிக்கப்படுகிறது. கொடுத்த புள்ளி தள மாறிலியை நிர்ணயிக்கிறது.",
+    "checkEn": "The normal has dot products «-18+24-6=0» and «-9+8+1=0» with the given directions. The Cartesian equation also gives zero at «(0,1,-5)».",
+    "checkTa": "செங்குத்தின் கொடுத்த திசைகளுடனான திசையிலிப் பெருக்கல்கள் «-18+24-6=0», «-9+8+1=0». கார்டீசியன் சமன்பாடும் «(0,1,-5)» இல் பூச்சியம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Extract the two directions.",
+        "ta": "இரு திசைகளையும் காண்க.",
+        "math": [
+          "\\mathbf u=(2,3,6)",
+          "\\mathbf v=(1,1,-1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find their cross product.",
+        "ta": "அவற்றின் வெக்டர் பெருக்கலைக் காண்க.",
+        "math": [
+          "\\mathbf n=\\mathbf u\\times\\mathbf v",
+          "\\mathbf n=(-9,8,-1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the plane constant.",
+        "ta": "தள மாறிலியைக் கணக்கிடுக.",
+        "math": [
+          "\\mathbf p=(0,1,-5)",
+          "\\mathbf p\\cdot\\mathbf n=8+5=13"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the non-parametric vector equation.",
+        "ta": "துணையலகில்லா வெக்டர் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "\\mathbf r\\cdot(-9,8,-1)=13"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the Cartesian equation.",
+        "ta": "கார்டீசியன் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "9x-8y+z+13=0"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "March 2025",
+      "question": "46A",
+      "marks": 5
+    }
+  },
+  "g12-ch6-example-6.44": {
+    "diagram": null,
+    "planEn": "Use the displacement between the two given points as one in-plane direction. Obtain the second from the line by solving its ratios for coordinates; the doubled middle numerator must be handled correctly. Cross these independent directions to get the plane normal.",
+    "planTa": "கொடுத்த இரு புள்ளிகளுக்கு இடையிலான இடப்பெயர்ச்சியைத் தளத்தின் ஒரு திசையாகக் கொள்க. கோட்டின் விகிதங்களை ஆயங்களுக்கு தீர்த்து இரண்டாம் திசையைக் காண்க; நடுத் தொகுதியில் உள்ள இரு மடங்கைக் கவனிக்க. சார்பற்ற இரு திசைகளின் வெக்டர் பெருக்கலால் தளச் செங்குத்தைக் காண்க.",
+    "checkEn": "The two original points give «-1+4=3» and «2+4-3=3». Both in-plane directions have zero dot product with the normal.",
+    "checkTa": "தொடக்க இரு புள்ளிகளும் «-1+4=3», «2+4-3=3» எனத் தருகின்றன. இரு தளத் திசைகளும் செங்குத்துடன் பூச்சியத் திசையிலிப் பெருக்கலைக் கொண்டவை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the first in-plane direction.",
+        "ta": "முதல் தளத் திசையைக் காண்க.",
+        "math": [
+          "\\mathbf p=(-1,2,0)",
+          "\\mathbf u=(2,2,-1)-\\mathbf p",
+          "\\mathbf u=(3,0,-1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Extract the line direction.",
+        "ta": "கோட்டுத் திசையைக் காண்க.",
+        "math": [
+          "x=1+t",
+          "y=t-\\dfrac12",
+          "z=-1-t",
+          "\\mathbf v=(1,1,-1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the parametric plane.",
+        "ta": "துணையலகுத் தள வடிவை எழுதுக.",
+        "math": [
+          "\\mathbf r=\\mathbf p+s\\mathbf u+t\\mathbf v"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the plane normal.",
+        "ta": "தளச் செங்குத்தைக் காண்க.",
+        "math": [
+          "\\mathbf n=\\mathbf u\\times\\mathbf v=(1,2,3)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the constant and other forms.",
+        "ta": "மாறிலியையும் பிற வடிவங்களையும் காண்க.",
+        "math": [
+          "\\mathbf p\\cdot\\mathbf n=-1+4=3",
+          "\\mathbf r\\cdot(1,2,3)=3",
+          "x+2y+3z=3"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.45": {
+    "diagram": null,
+    "planEn": "A line is contained in a plane only when its base point lies on the plane and its direction is perpendicular to the plane normal. Test both conditions, rather than concluding from point substitution alone.",
+    "planTa": "ஒரு கோடு தளத்தில் முழுவதும் அமைய அதன் அடிப்புள்ளி தளத்தில் இருக்க வேண்டும்; அதன் திசை தளச் செங்குத்துக்குச் செங்குத்தாக வேண்டும். புள்ளிப் பிரதியீட்டால் மட்டும் முடிவு செய்யாமல் இரு நிபந்தனைகளையும் சோதிக்க.",
+    "checkEn": "The base point is on the plane, but the nonzero direction dot product makes every nonzero parameter move away from it. Thus the line intersects the plane at just that point.",
+    "checkTa": "அடிப்புள்ளி தளத்தில் உள்ளது; ஆனால் பூச்சியமற்ற திசையிலிப் பெருக்கலால் பூச்சியமற்ற ஒவ்வொரு துணையலகிலும் கோடு தளத்தை விட்டு நகரும். எனவே அப்புள்ளியில் மட்டும் கோடு தளத்தைச் சந்திக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Test the base point.",
+        "ta": "அடிப்புள்ளியைச் சோதிக்க.",
+        "math": [
+          "P=(3,4,-3)",
+          "5(3)-4-3=8"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Test the direction against the normal.",
+        "ta": "செங்குத்துடன் திசையைச் சோதிக்க.",
+        "math": [
+          "\\mathbf d=(-4,-7,12)",
+          "\\mathbf n=(5,-1,1)",
+          "\\mathbf d\\cdot\\mathbf n=-20+7+12=-1\\ne0"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.46": {
+    "diagram": null,
+    "planEn": "Compute the cross product of the two line directions. For nonparallel lines this is a nonzero common normal. The connector must be perpendicular to that normal for coplanarity. Once verified, use either base point to find the plane equation.",
+    "planTa": "இரு கோட்டுத் திசைகளின் வெக்டர் பெருக்கலைக் காண்க. இணை அல்லாத கோடுகளுக்கு இது பூச்சியமற்ற பொதுச் செங்குத்து. ஒருதளப் பண்பிற்கு இணைப்பு அதற்குச் செங்குத்தாக வேண்டும். அதைச் சரிபார்த்த பின் ஏதேனும் ஓர் அடிப்புள்ளியால் தளச் சமன்பாட்டைக் காண்க.",
+    "checkEn": "The two base points satisfy «-1+6-5=0» and «2-8+6=0». Both directions are perpendicular to the simplified normal, so every point on both lines belongs to the plane.",
+    "checkTa": "இரு அடிப்புள்ளிகளும் «-1+6-5=0», «2-8+6=0» என்பதை நிறைவு செய்கின்றன. இரு திசைகளும் எளிமைப்படுத்திய செங்குத்துக்குச் செங்குத்தாக இருப்பதால் இரு கோடுகளின் எல்லாப் புள்ளிகளும் தளத்தில் உள்ளன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the line directions and connector.",
+        "ta": "கோட்டுத் திசைகளையும் இணைப்பையும் காண்க.",
+        "math": [
+          "\\mathbf u=(3,5,7)",
+          "\\mathbf v=(1,4,7)",
+          "\\mathbf w=(3,7,11)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find a simplified normal and prove coplanarity.",
+        "ta": "எளிய செங்குத்தைக் கண்டு ஒருதளப் பண்பை நிறுவுக.",
+        "math": [
+          "\\mathbf u\\times\\mathbf v=(7,-14,7)",
+          "\\mathbf n=(1,-2,1)",
+          "\\mathbf w\\cdot\\mathbf n=3-14+11=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the containing plane.",
+        "ta": "கோடுகளைக் கொண்ட தளத்தை எழுதுக.",
+        "math": [
+          "\\mathbf p=(-1,-3,-5)",
+          "\\mathbf p\\cdot\\mathbf n=0",
+          "\\mathbf r\\cdot(1,-2,1)=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.47": {
+    "diagram": null,
+    "planEn": "A plane's orientation is determined by its normal. Read both normals, then use the absolute normalized dot product. The constants on the right sides do not change the angle between planes.",
+    "planTa": "தளத்தின் திசை அதன் செங்குத்தால் நிர்ணயிக்கப்படுகிறது. இரு செங்குத்துகளையும் படித்து நீளங்களால் வகுக்கப்பட்ட திசையிலிப் பெருக்கலின் தனிமதிப்பைப் பயன்படுத்துக. வலப்பக்க மாறிலிகள் தளங்களுக்கு இடையிலான கோணத்தை மாற்றாது.",
+    "checkEn": "The normalized dot product is «\\dfrac{\\sqrt2}{3}», between zero and one. Reversing either normal leaves the smaller angle unchanged.",
+    "checkTa": "இயல்பாக்கிய திசையிலிப் பெருக்கல் «\\dfrac{\\sqrt2}{3}» என்பது பூச்சியத்திற்கும் ஒன்றிற்கும் இடையில் உள்ளது. ஏதேனும் ஒரு செங்குத்தைத் திருப்பினாலும் சிறிய கோணம் மாறாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read the normals.",
+        "ta": "செங்குத்துகளைப் படிக்க.",
+        "math": [
+          "\\mathbf n_1=(2,2,2)",
+          "\\mathbf n_2=(4,-2,2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the dot product and magnitudes.",
+        "ta": "திசையிலிப் பெருக்கலையும் எண்ணளவுகளையும் காண்க.",
+        "math": [
+          "\\mathbf n_1\\cdot\\mathbf n_2=8-4+4=8",
+          "|\\mathbf n_1|=\\sqrt{12}",
+          "|\\mathbf n_2|=\\sqrt{24}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the acute angle.",
+        "ta": "குறுங்கோணத்தைக் கணக்கிடுக.",
+        "math": [
+          "\\cos\\theta=\\dfrac8{\\sqrt{12}\\sqrt{24}}",
+          "\\cos\\theta=\\dfrac{\\sqrt2}{3}",
+          "\\theta=\\cos^{-1}\\left(\\dfrac{\\sqrt2}{3}\\right)"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.48": {
+    "diagram": null,
+    "planEn": "The line-to-plane angle is complementary to the smaller angle between the line direction and the plane normal. Hence the absolute normalized dot product gives the sine of the requested angle, not its cosine.",
+    "planTa": "கோட்டிற்கும் தளத்திற்கும் இடையிலான கோணம் கோட்டுத் திசைக்கும் தளச் செங்குத்திற்கும் இடையிலான சிறிய கோணத்தின் நிரப்புக் கோணம். ஆகவே நீளங்களால் வகுக்கப்பட்ட திசையிலிப் பெருக்கலின் தனிமதிப்பு கேட்ட கோணத்தின் சைன்; கொசைன் அல்ல.",
+    "checkEn": "The sine «\\dfrac{2\\sqrt2}{3}» is less than one. Thus the line is neither parallel nor perpendicular to the plane.",
+    "checkTa": "சைன் «\\dfrac{2\\sqrt2}{3}» ஒன்றைவிடக் குறைவு. எனவே கோடு தளத்திற்கு இணையாகவும் செங்குத்தாகவும் இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the direction and normal.",
+        "ta": "திசையையும் செங்குத்தையும் காண்க.",
+        "math": [
+          "\\mathbf d=(1,-1,1)",
+          "\\mathbf n=(2,-1,1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the dot product and lengths.",
+        "ta": "திசையிலிப் பெருக்கலையும் நீளங்களையும் கணக்கிடுக.",
+        "math": [
+          "\\mathbf d\\cdot\\mathbf n=2+1+1=4",
+          "|\\mathbf d|=\\sqrt3",
+          "|\\mathbf n|=\\sqrt6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the line-to-plane sine formula.",
+        "ta": "கோடு–தள சைன் சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\sin\\theta=\\dfrac4{\\sqrt3\\sqrt6}",
+          "\\sin\\theta=\\dfrac{2\\sqrt2}{3}",
+          "\\theta=\\sin^{-1}\\left(\\dfrac{2\\sqrt2}{3}\\right)"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.49": {
+    "diagram": null,
+    "planEn": "Substitute the given point into the plane expression after moving the constant to the left. Its absolute residual is proportional to perpendicular displacement. Divide by the length of the normal to obtain the actual distance.",
+    "planTa": "மாறிலியை இடப்பக்கம் கொண்டுவந்த பின் கொடுத்த புள்ளியைத் தளக் கோவையில் பிரதியிடுக. மீதத்தின் தனிமதிப்பு செங்குத்து இடப்பெயர்ச்சிக்கு விகிதமானது. உண்மையான தொலைவைக் காண செங்குத்தின் நீளத்தால் வகுக்க.",
+    "checkEn": "The signed residual is «-14» and the normal length is seven. Distance uses the absolute value, giving two units.",
+    "checkTa": "குறியுள்ள மீதம் «-14»; செங்குத்தின் நீளம் ஏழு. தொலைவிற்கு தனிமதிப்பு எடுத்தால் இரண்டு அலகுகள் கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Evaluate the plane residual.",
+        "ta": "தளக் கோவையின் மீதத்தைக் கணக்கிடுக.",
+        "math": [
+          "F=6x-3y+2z-5",
+          "F(2,5,-3)=12-15-6-5=-14"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide by the normal length.",
+        "ta": "செங்குத்து நீளத்தால் வகுக்க.",
+        "math": [
+          "|\\mathbf n|=\\sqrt{36+9+4}=7",
+          "d=\\dfrac{|-14|}{7}=2"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.50": {
+    "diagram": null,
+    "planEn": "The distance requested is between a given point and the intersection of a line with a plane, not the direct point-to-plane distance. Find the line through the two endpoints, solve for its plane intersection, and then use the ordinary three-dimensional distance formula.",
+    "planTa": "கேட்ட தொலைவு கொடுத்த புள்ளிக்கும் கோடு–தளச் சந்திப்பிற்கும் இடையிலானது; நேரடிப் புள்ளி–தளத் தொலைவு அல்ல. இரு முனைப்புள்ளிகள் வழியிலான கோட்டைக் கண்டு தளச் சந்திப்பிற்காகத் தீர்த்து பின்னர் முப்பரிமாணத் தொலைவுச் சூத்திரத்தைப் பயன்படுத்துக.",
+    "checkEn": "The starting point already satisfies «4-1+2=5». Its displacement from the given point has squared length «1+36+144=181».",
+    "checkTa": "தொடக்கப் புள்ளி ஏற்கெனவே «4-1+2=5» என்பதை நிறைவு செய்கிறது. கொடுத்த புள்ளியிலிருந்து அதன் இடப்பெயர்ச்சியின் நீள வர்க்கம் «1+36+144=181».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the direction and parametric point.",
+        "ta": "திசையையும் துணையலகுப் புள்ளியையும் காண்க.",
+        "math": [
+          "\\mathbf u=(3,4,2)",
+          "P=(4+3t,1+4t,2+2t)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the intersection with the plane.",
+        "ta": "தளத்துடனான சந்திப்பைக் காண்க.",
+        "math": [
+          "4+3t-(1+4t)+2+2t=5",
+          "t=0",
+          "P=(4,1,2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the requested point-to-point distance.",
+        "ta": "கேட்ட இரு புள்ளித் தொலைவைக் கணக்கிடுக.",
+        "math": [
+          "\\mathbf w=(-1,6,12)",
+          "d=\\sqrt{1+36+144}=\\sqrt{181}"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.51": {
+    "diagram": null,
+    "planEn": "Parallel-plane distance requires identical normal coefficients. Divide the entire second equation by two, including its constant. Then subtract the normalized constants, take the absolute value and divide by the common normal length.",
+    "planTa": "இணைத் தளத் தொலைவிற்கு ஒரே செங்குத்துக் கெழுக்கள் தேவை. இரண்டாம் சமன்பாட்டின் மாறிலி உட்பட முழுவதையும் இரண்டால் வகுக்க. பின்னர் இயல்பாக்கிய மாறிலிகளின் வித்தியாசத்தின் தனிமதிப்பைப் பொதுச் செங்குத்து நீளத்தால் வகுக்க.",
+    "checkEn": "The common normal length is three and the constant difference is «\\dfrac32». Their quotient is half a unit. Scaling both equations by the same nonzero factor does not alter the distance.",
+    "checkTa": "பொதுச் செங்குத்தின் நீளம் மூன்று; மாறிலிகளின் வித்தியாசம் «\\dfrac32». அவற்றின் விகிதம் அரை அலகு. இரு சமன்பாடுகளையும் ஒரே பூச்சியமற்ற காரணியால் பெருக்கினாலும் தொலைவு மாறாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Make the two normals identical.",
+        "ta": "இரு செங்குத்துகளையும் ஒன்றாக்குக.",
+        "math": [
+          "x+2y-2z+1=0",
+          "x+2y-2z+\\dfrac52=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the parallel-plane distance formula.",
+        "ta": "இணைத் தளத் தொலைவுச் சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "|\\mathbf n|=\\sqrt{1+4+4}=3",
+          "d=\\dfrac{|1-\\dfrac52|}{3}",
+          "d=\\dfrac12"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.52": {
+    "diagram": null,
+    "planEn": "The second normal is three times the first. Divide the entire second equation by three to obtain the same normal. The difference of the right-hand constants, divided by the common normal length, gives the distance.",
+    "planTa": "இரண்டாம் செங்குத்து முதலாமதன் மூன்று மடங்கு. ஒரே செங்குத்தைப் பெற இரண்டாம் சமன்பாட்டின் முழுவதையும் மூன்றால் வகுக்க. வலப்பக்க மாறிலிகளின் வித்தியாசத்தைப் பொதுச் செங்குத்தின் நீளத்தால் வகுத்தால் தொலைவு கிடைக்கும்.",
+    "checkEn": "The normalized constants are six and nine. Their difference is three, exactly the length of the common normal, so the separation is one unit.",
+    "checkTa": "இயல்பாக்கிய மாறிலிகள் ஆறு மற்றும் ஒன்பது. அவற்றின் வித்தியாசம் மூன்று; பொதுச் செங்குத்தின் நீளமும் மூன்று. எனவே தொலைவு ஓர் அலகு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Normalize both plane equations.",
+        "ta": "இரு தளச் சமன்பாடுகளையும் இயல்பாக்குக.",
+        "math": [
+          "2x-y-2z=6",
+          "2x-y-2z=9"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the separation.",
+        "ta": "இடைத்தொலைவைக் கணக்கிடுக.",
+        "math": [
+          "|\\mathbf n|=\\sqrt{4+1+4}=3",
+          "d=\\dfrac{|9-6|}{3}=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.53": {
+    "diagram": null,
+    "planEn": "Every point of the common intersection line satisfies both zero-form plane equations. Any nontrivial linear combination of them also vanishes there. Evaluate both expressions at the extra point to determine the required combination.",
+    "planTa": "பொது வெட்டுக்கோட்டின் ஒவ்வொரு புள்ளியும் இரு பூச்சிய வடிவத் தளச் சமன்பாடுகளையும் நிறைவு செய்யும். அவற்றின் பூச்சியமற்ற நேரியல் சேர்ப்பும் அங்கு பூச்சியமாகும். கூடுதல் புள்ளியில் இரு கோவைகளையும் கணக்கிட்டுத் தேவையான சேர்ப்பைக் காண்க.",
+    "checkEn": "At «(-1,2,1)» the final expression is «-11-8+20-1=0». On the original intersection both component expressions vanish, so their linear combination vanishes as well.",
+    "checkTa": "«(-1,2,1)» இல் இறுதிக் கோவை «-11-8+20-1=0». தொடக்கச் சந்திப்பில் இரு கோவைகளும் பூச்சியம்; எனவே நேரியல் சேர்ப்பும் பூச்சியம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Define the two zero-form expressions.",
+        "ta": "இரு பூச்சிய வடிவக் கோவைகளை வரையறுக்க.",
+        "math": [
+          "F_1=x+y+z+1",
+          "F_2=2x-3y+5z-2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate at the extra point and choose the combination.",
+        "ta": "கூடுதல் புள்ளியில் கணக்கிட்டுச் சேர்ப்பைத் தேர்க.",
+        "math": [
+          "F_1(-1,2,1)=3",
+          "F_2(-1,2,1)=-5",
+          "3-5\\lambda=0",
+          "\\lambda=\\dfrac35"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Clear the denominator and expand.",
+        "ta": "பகுதியை நீக்கி விரிக்க.",
+        "math": [
+          "5F_1+3F_2=0",
+          "11x-4y+20z-1=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.54": {
+    "diagram": null,
+    "planEn": "Use the family of planes through the common intersection line. The required member must have a normal perpendicular to the normal of the third plane. Taking the dot product of these normals gives a linear equation for the parameter.",
+    "planTa": "பொது வெட்டுக்கோடு வழிச் செல்லும் தளத் தொகுதியைப் பயன்படுத்துக. கேட்ட உறுப்பின் செங்குத்து மூன்றாம் தளச் செங்குத்திற்குச் செங்குத்தாக வேண்டும். இரு செங்குத்துகளின் திசையிலிப் பெருக்கல் துணையலகிற்கான நேரியல் சமன்பாட்டைக் கொடுக்கும்.",
+    "checkEn": "The resulting normal «(1,2,1)» has dot product «1+2-3=0» with «(1,1,-3)». The chosen plane is the difference of the two original zero-form expressions.",
+    "checkTa": "கிடைத்த செங்குத்து «(1,2,1)», «(1,1,-3)» உடன் «1+2-3=0» என்ற திசையிலிப் பெருக்கலைக் கொண்டது. தேர்ந்தெடுத்த தளம் தொடக்க இரு பூச்சிய வடிவக் கோவைகளின் வித்தியாசம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Define the family and its normal.",
+        "ta": "தளத் தொகுதியையும் அதன் செங்குத்தையும் வரையறுக்க.",
+        "math": [
+          "F_1=2x+3y-z+7",
+          "F_2=x+y-2z+5",
+          "F_1+\\lambda F_2=0",
+          "\\mathbf n=(2+\\lambda,3+\\lambda,-1-2\\lambda)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Make the normals perpendicular.",
+        "ta": "செங்குத்துகளை ஒன்றுக்கொன்று செங்குத்தாக்குக.",
+        "math": [
+          "\\mathbf n\\cdot(1,1,-3)=0",
+          "8+8\\lambda=0",
+          "\\lambda=-1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute and simplify.",
+        "ta": "பிரதியிட்டு எளிமைப்படுத்துக.",
+        "math": [
+          "F_1-F_2=0",
+          "x+2y+z+2=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.55": {
+    "diagram": null,
+    "planEn": "A reflected point lies on the perpendicular through the original point. The foot is the midpoint of the original point and its image. Find the signed displacement along the normal that reaches the plane; doubling that displacement reaches the image.",
+    "planTa": "பிரதிபலிப்புப் புள்ளி தொடக்கப் புள்ளி வழியிலான செங்குத்தில் உள்ளது. செங்குத்தின் அடி தொடக்கப் புள்ளிக்கும் பிம்பத்திற்கும் நடுப்புள்ளி. தளத்தை அடையச் செங்குத்துத் திசையிலான குறியுள்ள இடப்பெயர்ச்சியைக் காண்க; அதன் இரு மடங்கு பிம்பத்தை அடையும்.",
+    "checkEn": "The midpoint «(2,4,7)» satisfies «2+8+28=38». The connector from original to image is twice the normal, so it is perpendicular to the plane.",
+    "checkTa": "நடுப்புள்ளி «(2,4,7)», «2+8+28=38» என்பதை நிறைவு செய்கிறது. தொடக்கத்திலிருந்து பிம்பத்திற்கான இணைப்பு செங்குத்தின் இரு மடங்கு; ஆகவே தளத்திற்குச் செங்குத்து.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the point and normal.",
+        "ta": "புள்ளியையும் செங்குத்தையும் எழுதுக.",
+        "math": [
+          "\\mathbf p=(1,2,3)",
+          "\\mathbf n=(1,2,4)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the projection data.",
+        "ta": "வீழலுக்கான மதிப்புகளைக் காண்க.",
+        "math": [
+          "\\mathbf p\\cdot\\mathbf n=17",
+          "|\\mathbf n|^2=21"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the foot using the plane condition.",
+        "ta": "தள நிபந்தனையால் அடியைக் காண்க.",
+        "math": [
+          "H=\\mathbf p+t\\mathbf n",
+          "17+21t=38",
+          "t=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Reflect across the midpoint.",
+        "ta": "நடுப்புள்ளி வழியாகப் பிரதிபலிக்க.",
+        "math": [
+          "\\mathbf q=2H-\\mathbf p",
+          "\\mathbf q=\\mathbf p+2\\mathbf n"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the image position vector.",
+        "ta": "பிம்பத்தின் நிலை வெக்டரை எழுதுக.",
+        "math": [
+          "\\mathbf q=(3,6,11)",
+          "\\mathbf q=3\\hat i+6\\hat j+11\\hat k"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-example-6.56": {
+    "diagram": null,
+    "planEn": "An intersection point must satisfy the parametric line and the plane equation. Substitute the coordinates of the line into the plane equation, solve the parameter and substitute it back into the line.",
+    "planTa": "சந்திப்புப் புள்ளி துணையலகுக் கோட்டையும் தளச் சமன்பாட்டையும் நிறைவு செய்ய வேண்டும். கோட்டின் ஆயங்களைத் தளத்தில் பிரதியிட்டு துணையலகைத் தீர்த்து மீண்டும் கோட்டில் பிரதியிடுக.",
+    "checkEn": "The point «(2,-1,2)» gives «2+1+2-5=0». The direction has a nonzero dot product with the plane normal, so the intersection is unique.",
+    "checkTa": "புள்ளி «(2,-1,2)» என்பது «2+1+2-5=0» என்பதை நிறைவு செய்கிறது. திசையின் தளச் செங்குத்துடனான திசையிலிப் பெருக்கல் பூச்சியமல்ல; ஆகவே சந்திப்பு தனித்தது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the parametric point and substitute.",
+        "ta": "துணையலகுப் புள்ளியை எழுதி பிரதியிடுக.",
+        "math": [
+          "P=(2+3t,-1+4t,2+2t)",
+          "2+3t-(-1+4t)+2+2t-5=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve and recover the intersection.",
+        "ta": "தீர்த்துச் சந்திப்புப் புள்ளியைக் காண்க.",
+        "math": [
+          "t=0",
+          "P=(2,-1,2)"
+        ]
+      }
+    ]
   }
 };
