@@ -1,4 +1,4 @@
-name: SOCRATES Batch 02 focused preflight (non-release)
+name: HYPERDRIVE Grade 12 universal registry rehearsal (non-release)
 on:
   push:
     branches: [feat/hyperdrive-socrates-preflight]
@@ -8,11 +8,11 @@ permissions:
 jobs:
   benchmark:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: '1e3b4b50382e6c53939115242fac7968c5f05077'
+          ref: 'bc526ea31809cfec619efda38b6a8056b9473b13'
           fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-node@v4
@@ -21,16 +21,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Verify scope against actual textbook and candidate
+      - name: Verify all canonical IDs and targeted plan evidence
         run: |
-          node --test site/tools/ci/hyperdrive.test.cjs
           python development/g12/socrates_preflight.py --syntax-only
-      - name: Install pinned test dependencies
+          node --test site/tools/ci/hyperdrive.test.cjs
+      - name: Install pinned browser and mathematical dependencies
         run: |
           python -m pip install sympy==1.14.0 playwright==1.56.0
           python -m playwright install --with-deps --only-shell chromium
-      - name: Measure all 18 bilingual question routes
-        run: python development/g12/socrates_preflight.py --exercise 6.4 --exercise 6.5 --workers 3
-      - name: Explain benchmark boundary
+      - name: Validate all existing SOCRATES content in the generalized reader
+        run: python development/g12/socrates_preflight.py --workers 3
+      - name: Record scope
         if: always()
-        run: echo "Focused non-release rehearsal only. PR 614 must pass Fortress due to scope and test changes." >> "$GITHUB_STEP_SUMMARY"
+        run: echo "Non-release rehearsal of the isolated grade-wide registry candidate. No publishing authority." >> "$GITHUB_STEP_SUMMARY"
