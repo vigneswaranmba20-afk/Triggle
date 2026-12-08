@@ -408,8 +408,8 @@ window.SocratesCh6 = {
     "diagram": null,
     "planEn": "A direction vector is not automatically the force. In general use F=magnitude × direction/length. Here both direction lengths happen to equal the stated magnitudes, so the force vectors are exactly the given direction vectors.",
     "planTa": "திசை வெக்டர் எப்போதும் விசை அல்ல. பொதுவாக விசை = எண்ணளவு × திசை வெக்டர் / நீளம். இங்கு திசை வெக்டர்களின் நீளங்களும் கொடுத்த எண்ணளவுகளும் சமம்; ஆகவே அவையே விசைகள்.",
-    "checkEn": "The displacement is (2,4,−1). The separate work values are 13 and 56, which sum to 69.",
-    "checkTa": "இடப்பெயர்ச்சி (2,4,−1). தனித்தனி வேலை மதிப்புகள் 13, 56; கூட்டுத்தொகை 69.",
+    "checkEn": "The displacement is (2,4,−1). The separate work values are 17 and 52, which sum to 69.",
+    "checkTa": "இடப்பெயர்ச்சி (2,4,−1). தனித்தனி வேலை மதிப்புகள் 17, 52; கூட்டுத்தொகை 69.",
     "steps": [
       {
         "m": 1,
@@ -538,6 +538,666 @@ window.SocratesCh6 = {
         "ta": "தொகுபயன் திருப்புவிசையை வெக்டராக எழுதுக.",
         "math": [
           "\\boldsymbol\\tau=-96\\hat i+115\\hat j+15\\hat k"
+        ]
+      }
+    ]
+  },
+  "6.2-q1": {
+    "diagram": null,
+    "planEn": "A scalar triple product first produces a vector from a cross product, then a number from the dot product. Multiply the second and third vectors in the written order; then multiply corresponding coordinates with the first vector.",
+    "planTa": "திசையிலி முப்பெருக்கலில் முதலில் வெக்டர் பெருக்கலால் வெக்டரும் பின்னர் திசையிலிப் பெருக்கலால் எண்ணும் கிடைக்கும். இரண்டாம், மூன்றாம் வெக்டர்களை கொடுத்த வரிசையில் பெருக்கி முதலாம் வெக்டரின் ஒத்த கூறுகளுடன் பெருக்குக.",
+    "checkEn": "The dot product of (1,−2,3) and (5,−8,1) is 5+16+3=24. The two negative signs in the middle product cancel.",
+    "checkTa": "(1,−2,3), (5,−8,1) ஆகியவற்றின் திசையிலிப் பெருக்கல் 5+16+3=24. நடுப்பெருக்கலில் இரு எதிர்க்குறிகள் நீங்குகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the inner cross product.",
+        "ta": "உள் வெக்டர் பெருக்கலைக் காண்க.",
+        "math": [
+          "\\mathbf b\\times\\mathbf c=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\2&1&-2\\\\3&2&1\\end{vmatrix}",
+          "=(5,-8,1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Take the dot product with a.",
+        "ta": "a உடன் திசையிலிப் பெருக்கலைக் காண்க.",
+        "math": [
+          "\\mathbf a\\cdot(\\mathbf b\\times\\mathbf c)=5+16+3=24"
+        ]
+      }
+    ]
+  },
+  "6.2-q2": {
+    "diagram": "solid",
+    "planEn": "A parallelepiped is a solid with parallelogram faces. The cross product of two edges is perpendicular to their face; dotting with the remaining edge multiplies base area by signed height. Physical volume is nonnegative.",
+    "planTa": "இணைகரத் திண்மத்தின் முகங்கள் இணைகரங்கள். இரு விளிம்புகளின் வெக்டர் பெருக்கல் அவற்றின் முகத்திற்குச் செங்குத்து. மீதமுள்ள விளிம்புடன் திசையிலிப் பெருக்கல் அடிப்பரப்பையும் குறியுள்ள உயரத்தையும் பெருக்குகிறது. கன அளவு எதிர்மமல்ல.",
+    "checkEn": "The same determinant with the order of two edges reversed gives −720, but the volume stays 720.",
+    "checkTa": "இரு விளிம்புகளின் வரிசையை மாற்றினால் அணிக்கோவை −720; கன அளவு 720-ஆகவே இருக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the magnitude of the scalar triple product as volume.",
+        "ta": "திசையிலி முப்பெருக்கலின் எண்ணளவை கன அளவாக எடுக்க.",
+        "math": [
+          "V=|\\mathbf a\\cdot(\\mathbf b\\times\\mathbf c)|"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the base-edge cross product.",
+        "ta": "அடிப்பக்க விளிம்புகளின் வெக்டர் பெருக்கலைக் காண்க.",
+        "math": [
+          "\\mathbf b\\times\\mathbf c=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\14&-10&-6\\\\2&4&-2\\end{vmatrix}",
+          "=(44,16,76)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Take the dot product and magnitude.",
+        "ta": "திசையிலிப் பெருக்கலின் எண்ணளவைக் காண்க.",
+        "math": [
+          "V=|-264+224+760|=720"
+        ]
+      }
+    ]
+  },
+  "6.2-q3": {
+    "diagram": "solid",
+    "planEn": "The number λ changes the second component of the first edge. The volume condition is an absolute-value equation, not a signed equation. First compute the cross product of the other two edges, then solve both signs.",
+    "planTa": "λ முதல் விளிம்பின் இரண்டாம் கூறை மாற்றுகிறது. கன அளவுக்கான நிபந்தனை தனிமதிப்புச் சமன்பாடு; குறியுள்ள சமன்பாடு அல்ல. மற்ற இரு விளிம்புகளின் வெக்டர் பெருக்கலைக் கண்டு இரு குறிகளுக்கும் தீர்க்க.",
+    "checkEn": "Substitution gives 80−2(−5)=90 and 80−2(85)=−90; both absolute values are 90.",
+    "checkTa": "பிரதியிட்டால் 80−2(−5)=90, 80−2(85)=−90; இரண்டின் தனிமதிப்பும் 90.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the triple product volume formula and substitute.",
+        "ta": "முப்பெருக்கல் கன அளவுச் சூத்திரத்தில் பிரதியிடுக.",
+        "math": [
+          "\\mathbf b\\times\\mathbf c=(17,-2,13)",
+          "V=|7(17)-2\\lambda-3(13)|",
+          "|80-2\\lambda|=90"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve both sign cases, since both give positive volume 90.",
+        "ta": "இரு குறிகளுக்கும் தீர்க்க; இரண்டும் 90 கன அளவைத் தரும்.",
+        "math": [
+          "80-2\\lambda=90\\Rightarrow\\lambda=-5",
+          "80-2\\lambda=-90\\Rightarrow\\lambda=85"
+        ]
+      }
+    ]
+  },
+  "6.2-q4": {
+    "diagram": "solid",
+    "planEn": "Let D be the signed scalar triple product. Cyclic reordering preserves D, while a term with the same vector twice vanishes. The stated volume fixes |D|, not necessarily D itself.",
+    "planTa": "D குறியுள்ள திசையிலி முப்பெருக்கல் என்க. சுழற்சி வரிசைமாற்றம் D-ஐ மாற்றாது; ஒரே வெக்டர் இருமுறை வந்த உறுப்பு பூச்சியம். கொடுத்த கன அளவு |D|-ஐ மட்டும் நிர்ணயிக்கிறது.",
+    "checkEn": "Both D=4 and D=−4 are consistent with the given volume. Do not discard the negative orientation without an extra assumption.",
+    "checkTa": "D=4, D=−4 இரண்டும் கொடுத்த கன அளவுக்கு பொருந்தும். கூடுதல் நிபந்தனையின்றி எதிர்த்திசையைத் தவிர்க்கக் கூடாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Set D=[a,b,c]; expand the first term using distributivity.",
+        "ta": "D=[a,b,c] என்க; முதல் உறுப்பைப் பங்கீட்டுப் பண்பால் விரிக்க.",
+        "math": [
+          "(\\mathbf a+\\mathbf b)\\cdot(\\mathbf b\\times\\mathbf c)",
+          "=D+0=D"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Cyclically reorder the other two terms; each also equals D.",
+        "ta": "மற்ற இரு உறுப்புகளின் சுழற்சி வரிசையைப் பயன்படுத்துக; ஒவ்வொன்றும் D.",
+        "math": [
+          "(\\mathbf b+\\mathbf c)\\cdot(\\mathbf c\\times\\mathbf a)=D",
+          "(\\mathbf c+\\mathbf a)\\cdot(\\mathbf a\\times\\mathbf b)=D"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Sum the terms and use the stated volume.",
+        "ta": "உறுப்புகளைக் கூட்டி கொடுத்த கன அளவைப் பயன்படுத்துக.",
+        "math": [
+          "|D|=4",
+          "D+D+D=3D=\\pm12"
+        ]
+      }
+    ]
+  },
+  "6.2-q5": {
+    "diagram": "solid",
+    "planEn": "Think of the solid as base area times perpendicular height. The cross product b×c gives the base area after taking its length; dotting it with a gives the signed volume. Divide positive volume by base area to isolate height.",
+    "planTa": "திண்மத்தின் கன அளவு அடிப்பரப்பு × செங்குத்து உயரம். b×c-ன் எண்ணளவு அடிப்பரப்பு; அதனுடன் a-ன் திசையிலிப் பெருக்கல் குறியுள்ள கன அளவு. மிகை கன அளவை அடிப்பரப்பால் வகுத்து உயரத்தைக் காண்க.",
+    "checkEn": "The result multiplied by 10√3 gives 12 cubic units, as expected.",
+    "checkTa": "முடிவை 10√3-ஆல் பெருக்கினால் 12 கன அலகுகள் கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the cross product of the two base edges.",
+        "ta": "அடிப்பக்க இரு விளிம்புகளின் வெக்டர் பெருக்கலைக் காண்க.",
+        "math": [
+          "\\mathbf b\\times\\mathbf c=(14,2,10)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find its magnitude (base area).",
+        "ta": "அதன் எண்ணளவைக் காண்க (அடிப்பரப்பு).",
+        "math": [
+          "A=\\sqrt{196+4+100}=10\\sqrt3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the volume and divide by the area.",
+        "ta": "கன அளவைக் கண்டு அடிப்பரப்பால் வகுக்க.",
+        "math": [
+          "V=|-28+10+30|=12",
+          "h=\\dfrac{12}{10\\sqrt3}=\\dfrac{2\\sqrt3}{5}"
+        ]
+      }
+    ]
+  },
+  "6.2-q6": {
+    "diagram": null,
+    "planEn": "Coplanar vectors can all lie in one plane through their common origin. If the third is a linear combination of the first two, it cannot leave that plane; no determinant calculation is necessary.",
+    "planTa": "ஒரு தள வெக்டர்கள் பொதுவான ஆதியின் வழியாகச் செல்லும் ஒரே தளத்தில் அமையலாம். மூன்றாவது வெக்டர் முதல் இரண்டின் நேரியல் சேர்ப்பாக இருந்தால் அந்தத் தளத்தை விட்டு விலகாது; அணிக்கோவை கணக்கீடு தேவையில்லை.",
+    "checkEn": "Alternatively the determinant with the third row equal to the sum of the first two is zero.",
+    "checkTa": "மாற்றாக மூன்றாம் நிரை முதல் இரு நிரைகளின் கூட்டுத்தொகையாக உள்ள அணிக்கோவையின் மதிப்பு பூச்சியம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Add the first two vectors.",
+        "ta": "முதல் இரு வெக்டர்களைக் கூட்டுக.",
+        "math": [
+          "(2,3,1)+(1,-2,2)=(3,1,3)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The third is their sum, so all three are coplanar.",
+        "ta": "மூன்றாவது அவற்றின் கூட்டுத்தொகை; எனவே மூன்றும் ஒரு தள வெக்டர்கள்.",
+        "math": []
+      }
+    ]
+  },
+  "6.2-q7": {
+    "diagram": null,
+    "planEn": "Only the third component is unknown. Three vectors are coplanar when their scalar triple product is zero. Use the given first and second components of c, leaving c₃ as a variable.",
+    "planTa": "மூன்றாம் கூறு மட்டுமே தெரியாதது. மூன்று வெக்டர்களின் திசையிலி முப்பெருக்கல் பூச்சியம் எனில் அவை ஒரு தள வெக்டர்கள். c-ன் முதல் இரு கூறுகளைப் பிரதியிட்டு c₃-ஐ மாறியாக வைக்க.",
+    "checkEn": "With c₃=2, c=(1,2,2)=2a−b, so it really lies in the plane of a and b.",
+    "checkTa": "c₃=2 எனில் c=(1,2,2)=2a−b; ஆகவே அது a,b அமைக்கும் தளத்தில் உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute c=(1,2,c₃) and compute the triple product.",
+        "ta": "c=(1,2,c₃) எனப் பிரதியிட்டு முப்பெருக்கலைக் காண்க.",
+        "math": [
+          "\\mathbf b\\times\\mathbf c=(0,-c_3,2)",
+          "[\\mathbf a,\\mathbf b,\\mathbf c]=2-c_3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set it to zero and solve.",
+        "ta": "பூச்சியத்திற்குச் சமப்படுத்தித் தீர்க்க.",
+        "math": [
+          "2-c_3=0\\Rightarrow c_3=2"
+        ]
+      }
+    ]
+  },
+  "6.2-q8": {
+    "diagram": null,
+    "planEn": "The statement says the result does not depend on x or y. This means we must simplify symbolically and show all variable terms cancel; testing one pair alone is not a proof.",
+    "planTa": "முடிவு x,y-ஐச் சாராது என்பது கூற்று. எனவே குறியீடுகளுடன் எளிமைப்படுத்தி மாறி உறுப்புகள் அனைத்தும் நீங்குவதைக் காட்ட வேண்டும்; ஒரு மதிப்பைச் சோதிப்பது நிரூபணம் அல்ல.",
+    "checkEn": "As a numerical check, choose x=0,y=0: the triple product is still 1. The algebra established the result for all real pairs.",
+    "checkTa": "எண் சரிபார்ப்பிற்கு x=0,y=0 என்க: முப்பெருக்கல் 1. இயற்கணிதம் எல்லா மெய் மதிப்புகளுக்கும் நிறுவுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the cyclic form of the triple product.",
+        "ta": "முப்பெருக்கலின் சுழற்சி வடிவத்தைப் பயன்படுத்துக.",
+        "math": [
+          "[\\mathbf a,\\mathbf b,\\mathbf c]=(\\mathbf a\\times\\mathbf b)\\cdot\\mathbf c"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the first cross product.",
+        "ta": "முதல் வெக்டர் பெருக்கலைக் காண்க.",
+        "math": [
+          "\\mathbf a\\times\\mathbf b=(1,-x-(1-x),1)",
+          "=(1,-1,1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Dot with c and cancel the variables.",
+        "ta": "c உடன் திசையிலிப் பெருக்கல் செய்து மாறிகளை நீக்குக.",
+        "math": [
+          "[\\mathbf a,\\mathbf b,\\mathbf c]=y-x+1+x-y=1"
+        ]
+      }
+    ]
+  },
+  "6.2-q9": {
+    "diagram": null,
+    "planEn": "Coplanarity requires a zero determinant. Expanding the determinant proves c²=ab. For a geometric mean we usually take nonnegative quantities and the nonnegative square root; that assumption matters.",
+    "planTa": "ஒரு தளத்தில் அமைவதற்கு அணிக்கோவை பூச்சியமாக வேண்டும். விரிவாக்கத்தால் c²=ab கிடைக்கும். பெருக்குச் சராசரிக்கு பொதுவாக எதிர்மமற்ற மதிப்புகளையும் எதிர்மமற்ற வர்க்கமூலத்தையும் எடுக்க வேண்டும்; இந்நிபந்தனை முக்கியம்.",
+    "checkEn": "For a=b=1, both c=1 and c=−1 satisfy c²=ab. Thus positivity is needed to identify the usual geometric mean uniquely.",
+    "checkTa": "a=b=1 எனில் c=1, c=−1 இரண்டும் c²=ab-ஐ நிறைவு செய்கின்றன. வழக்கமான பெருக்குச் சராசரியைத் தனித்ததாகக் காண எதிர்மமற்ற நிபந்தனை தேவை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the coplanarity determinant.",
+        "ta": "ஒரு தள நிபந்தனைக்கான அணிக்கோவையை எழுதுக.",
+        "math": [
+          "\\begin{vmatrix}a&a&c\\\\1&0&1\\\\c&c&b\\end{vmatrix}=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Expand along the first row and simplify.",
+        "ta": "முதல் நிரையின் வழியாக விரித்து எளிமைப்படுத்துக.",
+        "math": [
+          "-ac-a(b-c)+c^2=0",
+          "c^2-ab=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the geometric-mean result under the usual nonnegative assumptions.",
+        "ta": "வழக்கமான எதிர்மமற்ற நிபந்தனைகளுடன் பெருக்குச் சராசரியை எழுதுக.",
+        "math": [
+          "c^2=ab",
+          "c=\\sqrt{ab}\\quad(a,b,c\\ge0)"
+        ]
+      }
+    ]
+  },
+  "6.2-q10": {
+    "diagram": "normal",
+    "planEn": "The cross product a×b is perpendicular to the plane containing a and b. Since c is a unit normal, their dot product has magnitude equal to the cross-product length. The sine of 30° is 1/2; squaring removes the possible sign.",
+    "planTa": "a×b என்பது a,b அமைக்கும் தளத்திற்குச் செங்குத்து. c அலகு செங்குத்து வெக்டரானதால் திசையிலிப் பெருக்கலின் எண்ணளவு வெக்டர் பெருக்கலின் நீளமே. 30°-ன் சைன் 1/2; வர்க்கப்படுத்தினால் குறி நீங்கும்.",
+    "checkEn": "If c points in the opposite normal direction the triple product changes sign, but its square stays unchanged.",
+    "checkTa": "c எதிர் செங்குத்துத் திசையில் இருந்தால் முப்பெருக்கலின் குறி மாறும்; அதன் வர்க்கம் மாறாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use cyclic order and the unit normal.",
+        "ta": "சுழற்சி வரிசையையும் அலகு செங்குத்து வெக்டரையும் பயன்படுத்துக.",
+        "math": [
+          "[\\mathbf a,\\mathbf b,\\mathbf c]=(\\mathbf a\\times\\mathbf b)\\cdot\\mathbf c",
+          "|[\\mathbf a,\\mathbf b,\\mathbf c]|=|\\mathbf a\\times\\mathbf b|"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the given angle to find the cross-product magnitude.",
+        "ta": "கொடுத்த கோணத்தைப் பயன்படுத்தி வெக்டர் பெருக்கலின் எண்ணளவைக் காண்க.",
+        "math": [
+          "|\\mathbf a\\times\\mathbf b|=|\\mathbf a||\\mathbf b|\\sin\\dfrac\\pi6",
+          "=\\dfrac12|\\mathbf a||\\mathbf b|"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Square both sides to prove the required identity.",
+        "ta": "இரு பக்கங்களையும் வர்க்கப்படுத்தி முற்றொருமையை நிறுவுக.",
+        "math": [
+          "[\\mathbf a,\\mathbf b,\\mathbf c]^2=\\dfrac14|\\mathbf a|^2|\\mathbf b|^2"
+        ]
+      }
+    ]
+  },
+  "6.3-q1-i": {
+    "diagram": null,
+    "planEn": "Read the brackets first: (a×b)×c requires finding a×b before crossing with c. The inner result is a new vector, not a scalar. Use the determinant rule for both crosses.",
+    "planTa": "அடைப்புக்குறிகளை முதலில் படிக்க. (a×b)×c-க்கு a×b-ஐ முதலில் காண வேண்டும். உள் முடிவு புதிய வெக்டர்; திசையிலி அல்ல. இரு பெருக்கல்களுக்கும் அணிக்கோவை விதியைப் பயன்படுத்துக.",
+    "checkEn": "The resulting vector is perpendicular to both (1,8,5) and (3,2,1); dot products are zero.",
+    "checkTa": "முடிவு (1,8,5), (3,2,1) இரண்டிற்கும் செங்குத்து; திசையிலிப் பெருக்கல்கள் பூச்சியம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Evaluate a×b.",
+        "ta": "a×b-ஐக் காண்க.",
+        "math": [
+          "\\mathbf a\\times\\mathbf b=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&-2&3\\\\2&1&-2\\end{vmatrix}",
+          "=(4-3,6+2,1+4)=(1,8,5)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Cross that result with c, in that order.",
+        "ta": "அம்முடிவை c உடன் அதே வரிசையில் வெக்டர் பெருக்கல் செய்க.",
+        "math": [
+          "(1,8,5)\\times(3,2,1)",
+          "=(8-10,15-1,2-24)",
+          "=(-2,14,-22)"
+        ]
+      }
+    ]
+  },
+  "6.3-q1-ii": {
+    "diagram": null,
+    "planEn": "Here the brackets enclose b×c, so compute those two first. Place their result on the right of the outer cross product. Cross products are not associative: changing brackets can change the answer.",
+    "planTa": "இங்கு b×c அடைப்புக்குறிக்குள் உள்ளது; அவற்றை முதலில் பெருக்குக. அதன் முடிவை வெளிப் பெருக்கலின் வலப்பக்கம் வைக்க. வெக்டர் பெருக்கல் சேர்ப்புப் பண்புடையதல்ல; அடைப்புக்குறி மாறினால் விடை மாறலாம்.",
+    "checkEn": "Compare with part (i): (22,14,2) differs from (−2,14,−22), demonstrating the importance of brackets.",
+    "checkTa": "(i)-உடன் ஒப்பிடுக: (22,14,2), (−2,14,−22) வேறுபடுகின்றன; அடைப்புக்குறிகள் முக்கியம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Evaluate b×c first.",
+        "ta": "முதலில் b×c-ஐக் காண்க.",
+        "math": [
+          "\\mathbf b\\times\\mathbf c=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\2&1&-2\\\\3&2&1\\end{vmatrix}",
+          "=(5,-8,1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Cross a with this result.",
+        "ta": "a-வை இந்த முடிவுடன் வெக்டர் பெருக்கல் செய்க.",
+        "math": [
+          "(1,-2,3)\\times(5,-8,1)",
+          "=(-2+24,15-1,-8+10)",
+          "=(22,14,2)"
+        ]
+      }
+    ]
+  },
+  "6.3-q2": {
+    "diagram": null,
+    "planEn": "The vector triple product expansion changes a nested cross product into ordinary dot products and vector multiples. Apply it once using each coordinate unit vector. Their three projections together make the original vector.",
+    "planTa": "வெக்டர் முப்பெருக்கல் விரிவாக்கம் அடுக்கப்பட்ட வெக்டர் பெருக்கலை திசையிலிப் பெருக்கல்களாகவும் வெக்டர் மடங்குகளாகவும் மாற்றும். ஒவ்வொரு ஆய அலகு வெக்டருக்கும் பயன்படுத்துக. மூன்று வீழல்களின் கூட்டுத்தொகை மூல வெக்டர்.",
+    "checkEn": "For a=(1,2,3), the three terms are (0,2,3), (1,0,3), (1,2,0); their sum is (2,4,6)=2a.",
+    "checkTa": "a=(1,2,3) எனில் மூன்று உறுப்புகள் (0,2,3),(1,0,3),(1,2,0); கூட்டுத்தொகை (2,4,6)=2a.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the triple product expansion with a coordinate unit vector e.",
+        "ta": "ஆய அலகு வெக்டர் e-க்கு முப்பெருக்கல் விரிவாக்கத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\mathbf e\\times(\\mathbf a\\times\\mathbf e)",
+          "=(\\mathbf e\\cdot\\mathbf e)\\mathbf a-(\\mathbf e\\cdot\\mathbf a)\\mathbf e",
+          "=\\mathbf a-(\\mathbf a\\cdot\\mathbf e)\\mathbf e"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Write the three terms for i, j and k.",
+        "ta": "i,j,k-க்கான மூன்று உறுப்புகளை எழுதுக.",
+        "math": [
+          "\\hat i\\times(\\mathbf a\\times\\hat i)=\\mathbf a-a_x\\hat i",
+          "\\hat j\\times(\\mathbf a\\times\\hat j)=\\mathbf a-a_y\\hat j",
+          "\\hat k\\times(\\mathbf a\\times\\hat k)=\\mathbf a-a_z\\hat k"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the three expressions.",
+        "ta": "மூன்று கோவைகளையும் கூட்டுக.",
+        "math": [
+          "3\\mathbf a-(a_x\\hat i+a_y\\hat j+a_z\\hat k)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The expression in brackets is a itself.",
+        "ta": "அடைப்பிலுள்ள கோவை a-வே ஆகும்.",
+        "math": [
+          "3\\mathbf a-\\mathbf a=2\\mathbf a"
+        ]
+      }
+    ]
+  },
+  "6.3-q3": {
+    "diagram": null,
+    "planEn": "A scalar triple product is the determinant of three vector rows. If one row is a linear combination of the others, the determinant is zero. Notice the difference vectors form a closed triangle when placed head to tail.",
+    "planTa": "திசையிலி முப்பெருக்கல் மூன்று வெக்டர் நிரைகளின் அணிக்கோவை. ஒரு நிரை மற்றவற்றின் நேரியல் சேர்ப்பு எனில் அணிக்கோவை பூச்சியம். வித்தியாச வெக்டர்களைத் தலை-வால் முறையில் வைத்தால் மூடிய முக்கோணம் உருவாகும்.",
+    "checkEn": "The cancellation holds for any vectors a,b,c, not just particular coordinates.",
+    "checkTa": "இந்த நீக்கம் எந்த a,b,c வெக்டர்களுக்கும் பொருந்தும்; குறிப்பிட்ட ஆயங்களுக்கு மட்டும் அல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Add the three difference vectors.",
+        "ta": "மூன்று வித்தியாச வெக்டர்களைக் கூட்டுக.",
+        "math": [
+          "\\begin{aligned}&(\\mathbf a-\\mathbf b)+(\\mathbf b-\\mathbf c)\\\\&\\quad+(\\mathbf c-\\mathbf a)=\\mathbf 0\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Express the third as a linear combination of the first two.",
+        "ta": "மூன்றாவதை முதல் இரண்டின் நேரியல் சேர்ப்பாக எழுதுக.",
+        "math": [
+          "\\mathbf c-\\mathbf a=-[(\\mathbf a-\\mathbf b)+(\\mathbf b-\\mathbf c)]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The vectors are linearly dependent; their scalar triple product is zero.",
+        "ta": "வெக்டர்கள் நேரியல் சார்புள்ளவை; திசையிலி முப்பெருக்கல் பூச்சியம்.",
+        "math": [
+          "[\\mathbf a-\\mathbf b,\\mathbf b-\\mathbf c,\\mathbf c-\\mathbf a]=0"
+        ]
+      }
+    ]
+  },
+  "6.3-q4-i": {
+    "diagram": null,
+    "planEn": "Verification means evaluate the two sides separately and show that all three components match. Use the cross product for the left, and the two scalar products to scale the vectors on the right.",
+    "planTa": "சரிபார்த்தல் என்பது இரு பக்கங்களையும் தனித்தனியே கணக்கிட்டு மூன்று கூறுகளும் சமம் எனக் காட்டுவது. இடப்பக்கத்திற்கு வெக்டர் பெருக்கல்; வலப்பக்கத்தில் இரு திசையிலிப் பெருக்கல்கள் வெக்டர்களின் மடங்குகளாகும்.",
+    "checkEn": "Both sides equal (−19,−34,−29). Equality in all three coordinates is required, not just equal lengths.",
+    "checkTa": "இரு பக்கங்களும் (−19,−34,−29). நீளம் மட்டும் சமமாக இல்லாமல் மூன்று ஆயங்களும் சமமாக வேண்டும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Calculate the left-hand side.",
+        "ta": "இடப்பக்கத்தைக் கணக்கிடுக.",
+        "math": [
+          "\\mathbf a\\times\\mathbf b=(11,-7,1)",
+          "(11,-7,1)\\times(-1,-2,3)",
+          "=(-19,-34,-29)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the scalar products for the right-hand side.",
+        "ta": "வலப்பக்கத்திற்கான திசையிலிப் பெருக்கல்களைக் காண்க.",
+        "math": [
+          "\\mathbf a\\cdot\\mathbf c=-2-6-3=-11",
+          "\\mathbf b\\cdot\\mathbf c=-3-10+6=-7"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute and compare the two vectors.",
+        "ta": "பிரதியிட்டு இரு வெக்டர்களையும் ஒப்பிடுக.",
+        "math": [
+          "-11(3,5,2)+7(2,3,-1)",
+          "=(-19,-34,-29)"
+        ]
+      }
+    ]
+  },
+  "6.3-q4-ii": {
+    "diagram": null,
+    "planEn": "The outer cross product is now a×(b×c). To verify, compute b×c first and cross a with the result. In the expansion the scalar a·b multiplies c with a minus sign.",
+    "planTa": "இப்போது வெளி வெக்டர் பெருக்கல் a×(b×c). சரிபார்க்க b×c-ஐ முதலில் கண்டு a-வை அம்முடிவுடன் பெருக்குக. விரிவாக்கத்தில் a·b, c-ஐ எதிர்க்குறியுடன் பெருக்குகிறது.",
+    "checkEn": "Both computations give (−14,−17,−79). Compare with part (i) to see how the different brackets affect the result.",
+    "checkTa": "இரு கணக்கீடுகளும் (−14,−17,−79). அடைப்புக்குறியின் விளைவைக் காண (i)-உடன் ஒப்பிடுக.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Calculate the left side in bracket order.",
+        "ta": "அடைப்புக்குறி வரிசையில் இடப்பக்கத்தைக் கணக்கிடுக.",
+        "math": [
+          "\\mathbf b\\times\\mathbf c=(19,-11,-1)",
+          "(2,3,-1)\\times(19,-11,-1)",
+          "=(-14,-17,-79)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find both scalar products.",
+        "ta": "இரு திசையிலிப் பெருக்கல்களைக் காண்க.",
+        "math": [
+          "\\mathbf a\\cdot\\mathbf c=-11",
+          "\\mathbf a\\cdot\\mathbf b=6+15-2=19"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the right side; it matches the left.",
+        "ta": "வலப்பக்கத்தைக் கணக்கிடுக; அது இடப்பக்கத்துடன் சமம்.",
+        "math": [
+          "-11(3,5,2)-19(-1,-2,3)",
+          "=(-14,-17,-79)"
+        ]
+      }
+    ]
+  },
+  "6.3-q5": {
+    "diagram": null,
+    "planEn": "The parentheses tell us to find two cross products. The outer dot product produces a scalar, not a vector. Each coordinate product carries its own sign, and a negative scalar is allowed.",
+    "planTa": "அடைப்புக்குறிகள் இரு வெக்டர் பெருக்கல்களைக் காணச் சொல்கின்றன. வெளித் திசையிலிப் பெருக்கலால் எண்ணே கிடைக்கும்; வெக்டர் அல்ல. ஒவ்வொரு கூறுப் பெருக்கலுக்கும் குறி உண்டு; எதிர்ம எண்ணும் வரலாம்.",
+    "checkEn": "Lagrange's identity gives the same scalar: |a|²(b·c)−(a·b)(a·c)=14(−3)−8(4)=−74.",
+    "checkTa": "லாக்ராஞ்சியின் முற்றொருமையும் அதே மதிப்பைத் தரும்: |a|²(b·c)−(a·b)(a·c)=14(−3)−8(4)=−74.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Compute a×b.",
+        "ta": "a×b-ஐக் காண்க.",
+        "math": [
+          "\\mathbf a\\times\\mathbf b=(-12+2,1+8,4+3)",
+          "=(-10,9,7)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute a×c.",
+        "ta": "a×c-ஐக் காண்க.",
+        "math": [
+          "\\mathbf a\\times\\mathbf c=(3+1,-1-2,2-3)",
+          "=(4,-3,-1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply corresponding components and add.",
+        "ta": "ஒத்த கூறுகளைப் பெருக்கிக் கூட்டுக.",
+        "math": [
+          "(-10)(4)+9(-3)+7(-1)=-74"
+        ]
+      }
+    ]
+  },
+  "6.3-q6": {
+    "diagram": "normal",
+    "planEn": "Both pairs of vectors lie in the same plane. A nonzero cross product points perpendicular to the plane, so both cross products must point along the same normal line. A cross product of parallel or antiparallel vectors is zero.",
+    "planTa": "இரு சோடி வெக்டர்களும் ஒரே தளத்தில் உள்ளன. பூச்சியமற்ற வெக்டர் பெருக்கல் தளத்திற்குச் செங்குத்தாக அமையும். எனவே இரு வெக்டர் பெருக்கல்களும் ஒரே செங்குத்துக் கோட்டில் அமையும். இணை அல்லது எதிர் இணை வெக்டர்களின் பெருக்கல் பூச்சியம்.",
+    "checkEn": "If either inner cross product is already zero, the outer cross product is zero too. The proof covers that case.",
+    "checkTa": "உள் வெக்டர் பெருக்கல்களில் ஒன்று ஏற்கனவே பூச்சியம் எனில் வெளிப் பெருக்கலும் பூச்சியம். அந்த நிலையையும் நிரூபணம் உள்ளடக்குகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Choose a unit normal n to the plane.",
+        "ta": "தளத்திற்கு அலகு செங்குத்து வெக்டர் n-ஐ எடுக்க.",
+        "math": [
+          "\\mathbf a\\times\\mathbf b=\\lambda\\mathbf n",
+          "\\mathbf c\\times\\mathbf d=\\mu\\mathbf n"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Cross these multiples of the same vector.",
+        "ta": "ஒரே வெக்டரின் இம்மடங்குகளை வெக்டர் பெருக்கல் செய்க.",
+        "math": [
+          "(\\mathbf a\\times\\mathbf b)\\times(\\mathbf c\\times\\mathbf d)",
+          "=\\lambda\\mu(\\mathbf n\\times\\mathbf n)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The cross product of a vector with itself is zero.",
+        "ta": "ஒரு வெக்டரின் தன்னுடனான வெக்டர் பெருக்கல் பூச்சியம்.",
+        "math": [
+          "=\\mathbf0"
+        ]
+      }
+    ]
+  },
+  "6.3-q7": {
+    "diagram": null,
+    "planEn": "The right side asks for coefficients of a linear combination. The triple product identity already expresses the result as multiples of b and c. Since the three given vectors are independent, these coefficients are unique.",
+    "planTa": "வலப்பக்கம் நேரியல் சேர்ப்பின் கெழுக்களைக் கேட்கிறது. முப்பெருக்கல் முற்றொருமை முடிவை b,c-ன் மடங்குகளாகத் தருகிறது. மூன்று வெக்டர்களும் நேரியல் சார்பற்றவை என்பதால் கெழுக்கள் தனித்தவை.",
+    "checkEn": "The determinant of the three component rows is 20, so coefficient comparison is justified.",
+    "checkTa": "மூன்று கூறு நிரைகளின் அணிக்கோவை 20; எனவே கெழுக்களை ஒப்பிடுவது செல்லும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the vector triple product formula.",
+        "ta": "வெக்டர் முப்பெருக்கல் சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\mathbf a\\times(\\mathbf b\\times\\mathbf c)",
+          "=(\\mathbf a\\cdot\\mathbf c)\\mathbf b-(\\mathbf a\\cdot\\mathbf b)\\mathbf c"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate both dot products.",
+        "ta": "இரு திசையிலிப் பெருக்கல்களைக் காண்க.",
+        "math": [
+          "\\mathbf a\\cdot\\mathbf c=3+4+3=10",
+          "\\mathbf a\\cdot\\mathbf b=2-2+3=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compare independent vector coefficients.",
+        "ta": "சார்பற்ற வெக்டர்களின் கெழுக்களை ஒப்பிடுக.",
+        "math": [
+          "0\\mathbf a+10\\mathbf b-3\\mathbf c",
+          "l=0,\\quad m=10,\\quad n=-3"
+        ]
+      }
+    ]
+  },
+  "6.3-q8": {
+    "diagram": null,
+    "planEn": "The triple product expansion produces coefficients of b and c. The two directions are nonparallel, so if a linear combination of them is zero each coefficient must be zero. The dot product of unit vectors equals the cosine of their included angle.",
+    "planTa": "முப்பெருக்கல் விரிவாக்கம் b,c-ன் கெழுக்களைத் தருகிறது. அவை இணை அல்லாததால் அவற்றின் நேரியல் சேர்ப்பு பூச்சியம் எனில் ஒவ்வொரு கெழுவும் பூச்சியம். அலகு வெக்டர்களின் திசையிலிப் பெருக்கல் அவற்றுக்கிடைப்பட்ட கோணத்தின் கொசைன்.",
+    "checkEn": "An included angle lies between 0 and π. In that interval cosine equals 1/2 only at π/3 (60°).",
+    "checkTa": "இடைப்பட்ட கோணம் 0 முதல் π வரை இருக்கும். இந்த இடைவெளியில் π/3 (60°)-இல் மட்டுமே கொசைன் 1/2.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Expand the given vector triple product.",
+        "ta": "கொடுத்த வெக்டர் முப்பெருக்கலை விரிக்க.",
+        "math": [
+          "\\begin{aligned}\\hat a\\times(\\hat b\\times\\hat c)&=(\\hat a\\cdot\\hat c)\\hat b\\\\&\\quad-(\\hat a\\cdot\\hat b)\\hat c\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the given right-hand side; use independence of b and c.",
+        "ta": "கொடுத்த வலப்பக்கத்தைக் கழிக்க; b,c-ன் சார்பற்ற தன்மையைப் பயன்படுத்துக.",
+        "math": [
+          "\\begin{aligned}&(\\hat a\\cdot\\hat c-\\dfrac12)\\hat b\\\\&\\quad-(\\hat a\\cdot\\hat b)\\hat c=\\mathbf0\\end{aligned}",
+          "\\hat a\\cdot\\hat c=\\dfrac12,\\quad\\hat a\\cdot\\hat b=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Both vectors are unit vectors, so solve for their included angle.",
+        "ta": "இரண்டும் அலகு வெக்டர்கள்; இடைப்பட்ட கோணத்தைத் தீர்க்க.",
+        "math": [
+          "\\cos\\theta=\\dfrac12",
+          "\\theta=\\dfrac\\pi3=60^\\circ"
         ]
       }
     ]
