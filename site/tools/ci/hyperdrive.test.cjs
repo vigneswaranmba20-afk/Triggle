@@ -208,87 +208,95 @@ test('gate rejects skipped, failed, cancelled, incomplete, duplicate and stale e
 });
 
 
-test('SOCRATES canonical data-only eligibility and fail-closed release evidence', () => {
-  const fs = require('node:fs');
-  const path = require('node:path');
-  const {root} = require('./registry.cjs');
-  const {dataPath, dataDocument, groups, exercisesFor} = require('./socrates-scope.cjs');
-  const currentText = fs.readFileSync(path.join(root,dataPath),'utf8');
-  const currentData = dataDocument(currentText);
-  const encode = value => 'window.SocratesCh6 = ' + JSON.stringify(value,null,2) + ';\n';
-  // Pin eligibility to real textbook route IDs, not synthetic numeric ranges.
-  for (const [exercise,ids] of Object.entries(groups)) {
-    const source = JSON.parse(fs.readFileSync(path.join(root,'site/data/textbook-fidelity','g12-ch6-ex'+exercise.replace('.','-')+'-2025.json'),'utf8'));
-    const expected = Object.keys(source.questions).filter(key=>exercise!=='6.1'||key!=='9').map(key=>exercise+'-q'+key).sort();
-    assert.deepEqual([...ids].sort(),expected,'Textbook route scope mismatch: '+exercise);
-  }
-  // Reproduce the original 6.1–6.3 baseline even after new exercises are authored.
-  const originalData = Object.fromEntries(Object.entries(currentData).filter(([id])=>!/^6\.[45]-q/.test(id)));
-  const originalText = encode(originalData);
-  const base = '2'.repeat(40);
-  const trusted = {baseline:{sha:base},history:[]};
-  const edited = structuredClone(originalData);
-  edited['6.1-q1'].planEn += ' Test revision.';
-  const actual = [edit(dataPath)];
-  const read = revision => revision === base ? originalText : encode(edited);
-  const opts = {diffChanges:()=>actual,readSocrates:read};
-  const pilot = createPlan(ctx,trusted,'web',opts);
+test('SOCRATES universal route registry and fail-closed data-only eligibility', () => {
+  const fs=require('node:fs');
+  const path=require('node:path');
+  const {root}=require('./registry.cjs');
+  const {dataPath,dataDocument,groups,exercisesFor,records,validKeys,MAX_CHANGED}=require('./socrates-scope.cjs');
+  const originalText=fs.readFileSync(path.join(root,dataPath),'utf8');
+  const originalData=dataDocument(originalText);
+  const encode=value=>'window.SocratesGrade12 = '+JSON.stringify(value,null,2)+';\n';
+  assert.equal(Object.keys(records).length,1563);
+  assert.equal(validKeys.size,1562);
+  assert.equal(Object.values(records).filter(r=>r.example).length,467);
+  assert.deepEqual([...new Set(Object.values(records).map(r=>r.chapter))].sort((a,b)=>a-b),Array.from({length:12},(_,i)=>i+1));
+  assert.deepEqual([...groups['6.4']].sort(),['1','2','3','4','5-i','5-ii','5-iii','6','7','8','9'].map(k=>'g12-ch6-ex6.4-q'+k).sort());
+  const id='g12-ch6-ex6.1-q1', base='2'.repeat(40);
+  const trusted={baseline:{sha:base},history:[]};
+  const edited=structuredClone(originalData);
+  edited[id].planEn+=' Test revision.';
+  const actual=[edit(dataPath)];
+  const read=revision=>revision===base?originalText:encode(edited);
+  const opts={diffChanges:()=>actual,readSocrates:read};
+  const pilot=createPlan(ctx,trusted,'web',opts);
   assert.equal(pilot.strategy,'grade-12-socrates');
-  assert.deepEqual(pilot.changedSocratesIds,['6.1-q1']);
+  assert.deepEqual(pilot.changedSocratesIds,[id]);
   assert.deepEqual(exercisesFor(pilot.changedSocratesIds),['6.1']);
   assert.deepEqual(verifyPlan(pilot,ctx),pilot);
   verifyTargetedDiff(pilot,opts.diffChanges,undefined,()=>true,read);
   assert.throws(()=>verifyTargetedDiff(pilot,opts.diffChanges,undefined,()=>false,read));
-  assert.throws(()=>verifyTargetedDiff({...pilot,changedSocratesIds:['6.2-q1']},opts.diffChanges,undefined,()=>true,read));
+  assert.throws(()=>verifyTargetedDiff({...pilot,changedSocratesIds:['g12-ch6-ex6.2-q1']},opts.diffChanges,undefined,()=>true,read));
   assert.throws(()=>verifyTargetedDiff(pilot,()=>[...actual,edit('development/g12/web/reader.js')],undefined,()=>true,read));
   assert.throws(()=>verifyPlan(pilot,ctx,{forceFull:true}));
-  const executed = pilot.lanes.flatMap(lane=>lane.tests);
-  for (const required of ['socrates-preflight','g12-staged','pages-staged',
+  const executed=pilot.lanes.flatMap(lane=>lane.tests);
+  for(const required of ['socrates-preflight','g12-staged','pages-staged',
     'node development/g12/test_auth_security.mjs "$G12_STAGE"','npm run test:security']) assert(executed.includes(required),required);
-  assert(executed.length < plan.lanes.flatMap(lane=>lane.tests).length);
+  assert(executed.length<plan.lanes.flatMap(lane=>lane.tests).length);
   assert.deepEqual(expectedJobs(pilot),expectedJobs(plan));
-  const missing = structuredClone(pilot);
-  missing.lanes.find(lane=>lane.id==='g12-preview').tests = missing.lanes.find(lane=>lane.id==='g12-preview').tests.filter(id=>id!=='socrates-preflight');
+  const missing=structuredClone(pilot);
+  const lane=missing.lanes.find(l=>l.id==='g12-preview');
+  lane.tests=lane.tests.filter(x=>x!=='socrates-preflight');
   assert.throws(()=>verifyPlan(missing,ctx));
-  const changedScope = structuredClone(pilot);
-  changedScope.changedSocratesIds = ['6.9-q1'];
-  assert.throws(()=>verifyPlan(changedScope,ctx));
+  assert.throws(()=>verifyPlan({...pilot,changedSocratesIds:['g12-ch6-ex6.4-q99']},ctx));
 
-  const rejected = [
-    originalText,
-    encode(edited)+'alert(1);',
-    encode({...edited,'6.9-q1':edited['6.1-q1']}),
-    encode({...edited,'6.4-q1':edited['6.1-q1']}), // partial exercise
-    encode(Object.fromEntries(Object.entries(edited).filter(([id])=>id!=='6.2-q1'))),
-    encode({...edited,'6.1-q1':{...edited['6.1-q1'],planTa:''}}),
-    encode({...edited,'6.1-q1':{...edited['6.1-q1'],diagram:'new-unreviewed-diagram'}}),
-    encode({...edited,'6.1-q1':{...edited['6.1-q1'],historical:{session:'invented',question:'99',marks:5}}}),
-    encode({...edited,'6.1-q10':{...edited['6.1-q10'],historical:{session:'June 2025',question:'43B',marks:5}}}),
-    encode({...edited,'6.3-q3':{...edited['6.3-q3'],key:{...edited['6.3-q3'].key,url:'https://example.invalid/'}}}),
-    encode(edited).replace('"6.1-q1": {','"6.1-q1": {},\n  "6.1-q1": {'),
+  function fixture(rid){
+    const r=records[rid];
+    const exact=r.exact.find(e=>!r.mcq||e.marks===1);
+    const mark=exact?.marks??(r.mcq?1:3);
+    const value={diagram:null,planEn:'Test fixture only',planTa:'சோதனை',checkEn:'Test fixture only',checkTa:'சோதனை',
+      steps:[{m:mark,en:'Test fixture',ta:'சோதனை',math:['1+1=2']}]};
+    if(exact)value.historical=exact;
+    return value;
+  }
+  // Rehearse a complete unconverted exercise from every chapter, and an
+  // example. These synthetic rows are test fixtures, never release content.
+  for(let chapter=1;chapter<=12;chapter++){
+    const group=Object.keys(groups).find(g=>!g.startsWith('examples-')&&
+      records[groups[g][0]].chapter===chapter&&groups[g].length<=MAX_CHANGED&&groups[g].every(k=>!Object.hasOwn(originalData,k)));
+    assert(group,'No unconverted exercise group in chapter '+chapter);
+    const next=structuredClone(originalData);
+    for(const rid of groups[group])next[rid]=fixture(rid);
+    const testPlan=createPlan(ctx,trusted,'web',{...opts,readSocrates:rev=>rev===base?originalText:encode(next)});
+    assert.equal(testPlan.strategy,'grade-12-socrates',group);
+    assert.deepEqual(testPlan.changedSocratesIds,[...groups[group]].sort());
+    verifyTargetedDiff(testPlan,opts.diffChanges,undefined,()=>true,rev=>rev===base?originalText:encode(next));
+  }
+  const example=validKeys.values();
+  const exampleId=Array.from(example).find(k=>records[k].example&&!Object.hasOwn(originalData,k));
+  const examplePlan=createPlan(ctx,trusted,'web',{...opts,readSocrates:rev=>rev===base?originalText:encode({...originalData,[exampleId]:fixture(exampleId)})});
+  assert.equal(examplePlan.strategy,'grade-12-socrates');
+  assert.deepEqual(examplePlan.changedSocratesIds,[exampleId]);
+  const mcqGroup=Object.keys(groups).find(g=>groups[g].every(k=>records[k].mcq&&!Object.hasOwn(originalData,k))&&groups[g].length<=MAX_CHANGED);
+  assert(mcqGroup);
+  const mcqData={...originalData};
+  for(const rid of groups[mcqGroup])mcqData[rid]=fixture(rid);
+  assert.equal(createPlan(ctx,trusted,'web',{...opts,readSocrates:rev=>rev===base?originalText:encode(mcqData)}).strategy,'grade-12-socrates');
+  const partialGroup=Object.keys(groups).find(g=>!g.startsWith('examples-')&&groups[g].length>1&&groups[g].every(k=>!Object.hasOwn(originalData,k)));
+  const partial=groups[partialGroup][0];
+  const rejected=[
+    originalText,encode(edited)+'alert(1);',
+    encode({...edited,'g12-ch6-ex6.4-q99':edited[id]}),
+    encode({...edited,[partial]:fixture(partial)}),
+    encode(Object.fromEntries(Object.entries(edited).filter(([k])=>k!==id))),
+    encode({...edited,[id]:{...edited[id],planTa:''}}),
+    encode({...edited,[id]:{...edited[id],diagram:'unreviewed-diagram'}}),
+    encode({...edited,[id]:{...edited[id],historical:{session:'invented',question:'99',marks:5}}}),
+    encode({...edited,'g12-ch6-ex6.1-q10':{...edited['g12-ch6-ex6.1-q10'],historical:{session:'June 2025',question:'43B',marks:5}}}),
+    encode({...edited,'g12-ch6-ex6.3-q3':{...edited['g12-ch6-ex6.3-q3'],key:{...edited['g12-ch6-ex6.3-q3'].key,url:'https://example.invalid/'}}}),
+    encode(edited).replace('"'+id+'": {','"'+id+'": {},\n  "'+id+'": {'),
   ];
-  for (const value of rejected) assert.equal(createPlan(ctx,trusted,'web',{
-    ...opts,readSocrates: revision=>revision===base?originalText:value,
-  }).strategy,'shadow');
-  // A fully supplied next exercise, with the known historical metadata, is eligible.
-  const next=structuredClone(edited);
-  for (const id of groups['6.4']) {
-    next[id]={...structuredClone(edited['6.2-q1']),steps:[{m:3,en:'Test only',ta:'சோதனை',math:['1+1=2']}]};
-    if(id==='6.4-q3') next[id].historical={session:'March 2026',question:'34',marks:3};
-    if(id==='6.4-q9') next[id].historical={session:'June 2025',question:'36',marks:3};
-  }
-  const expanded=createPlan(ctx,trusted,'web',{...opts,readSocrates: revision=>revision===base?originalText:encode(next)});
-  assert.equal(expanded.strategy,'grade-12-socrates');
-  assert.deepEqual(exercisesFor(expanded.changedSocratesIds),['6.1','6.4']);
-  const realAdded=Object.keys(currentData).filter(id=>!Object.hasOwn(originalData,id)).sort();
-  if(realAdded.length){
-    const realExpansion=createPlan(ctx,trusted,'web',{...opts,readSocrates: revision=>revision===base?originalText:currentText});
-    assert.equal(realExpansion.strategy,'grade-12-socrates');
-    assert.deepEqual(realExpansion.changedSocratesIds,realAdded);
-    verifyTargetedDiff(realExpansion,opts.diffChanges,undefined,()=>true,revision=>revision===base?originalText:currentText);
-    for(const id of ['6.4-q5-i','6.4-q5-ii','6.4-q5-iii']) assert(realExpansion.changedSocratesIds.includes(id));
-  }
-  for (const changes of [[edit(dataPath,{binary:true})],[edit(dataPath,{toMode:'100755'})],
+  for(const value of rejected)assert.equal(createPlan(ctx,trusted,'web',{...opts,readSocrates:rev=>rev===base?originalText:value}).strategy,'shadow');
+  for(const changes of [[edit(dataPath,{binary:true})],[edit(dataPath,{toMode:'100755'})],
     [edit(dataPath,{status:'A',fromMode:'000000'})],[...actual,edit('development/g12/web/reader.js')],
     [...actual,edit('.github/workflows/smart-ci.yml')]]) {
     assert.equal(createPlan(ctx,trusted,'web',{...opts,diffChanges:()=>changes}).strategy,'shadow');
