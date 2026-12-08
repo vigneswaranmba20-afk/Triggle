@@ -3022,5 +3022,542 @@ window.SocratesGrade12 = {
         ]
       }
     ]
+  },
+  "g12-ch6-ex6.10-q1": {
+    "diagram": null,
+    "planEn": "The scalar triple product is a determinant, which measures signed volume. Two parallel vectors cannot span a three-dimensional volume. In a determinant, two proportional rows force the value to vanish.",
+    "planTa": "திசையிலி முப்பெருக்கல் என்பது குறியுள்ள கன அளவைக் கொடுக்கும் அணிக்கோவை. இரு இணை வெக்டர்களால் முப்பரிமாணக் கன அளவை உருவாக்க முடியாது. அணிக்கோவையில் இரு நிரைகள் விகிதத்தில் இருந்தால் அதன் மதிப்பு பூச்சியம்.",
+    "checkEn": "Changing the position of the parallel vectors in the determinant cannot make the volume nonzero. Hence choice 4.",
+    "checkTa": "அணிக்கோவையில் இணை வெக்டர்களின் வரிசையை மாற்றினாலும் கன அளவு பூச்சியமாகவே இருக்கும். எனவே தேர்வு 4.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use proportional determinant rows.",
+        "ta": "விகித நிரைகளின் பண்பைப் பயன்படுத்துக.",
+        "math": [
+          "\\mathbf b=k\\mathbf a",
+          "[\\mathbf a,\\mathbf c,\\mathbf b]=0"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "March 2023",
+      "question": "6",
+      "marks": 1
+    }
+  },
+  "g12-ch6-ex6.10-q2": {
+    "diagram": null,
+    "planEn": "A vector in the plane spanned by two vectors is a linear combination of those vectors. The three vectors therefore cannot form a solid of nonzero volume.",
+    "planTa": "இரு வெக்டர்கள் அமைக்கும் தளத்தில் உள்ள வெக்டர் அவற்றின் நேரியல் சேர்ப்பாகும். ஆகவே மூன்று வெக்டர்களும் பூச்சியமற்ற கன அளவுள்ள திண்மத்தை அமைக்க முடியாது.",
+    "checkEn": "Expanding the determinant by linearity produces two terms, each with a repeated vector. Both vanish, confirming choice 3.",
+    "checkTa": "அணிக்கோவையின் நேரியல் பண்பின்படி விரித்தால் ஒவ்வொன்றிலும் ஒரு வெக்டர் மீண்டும் வரும் இரு உறுப்புகள் கிடைக்கும். இரண்டும் பூச்சியம்; தேர்வு 3 சரி.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Express the dependent vector and use coplanarity.",
+        "ta": "சார்புள்ள வெக்டரை எழுதி ஒருதளப் பண்பைப் பயன்படுத்துக.",
+        "math": [
+          "\\boldsymbol\\alpha=u\\boldsymbol\\beta+v\\boldsymbol\\gamma",
+          "[\\boldsymbol\\alpha,\\boldsymbol\\beta,\\boldsymbol\\gamma]=0"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "March 2026",
+      "question": "8",
+      "marks": 1
+    }
+  },
+  "g12-ch6-ex6.10-q3": {
+    "diagram": null,
+    "planEn": "Zero pairwise dot products mean that nonzero vectors are mutually perpendicular. Their rectangular box has volume equal to the product of their lengths, but the ordered triple product has an orientation sign. The question does not specify that sign.",
+    "planTa": "சோடித் திசையிலிப் பெருக்கல்கள் பூச்சியம் எனில் பூச்சியமற்ற வெக்டர்கள் ஒன்றுக்கொன்று செங்குத்தானவை. அவை அமைக்கும் செவ்வகத் திண்மத்தின் கன அளவு நீளங்களின் பெருக்கற்பலன்; ஆனால் வரிசையுள்ள முப்பெருக்கலுக்குத் திசைக் குறியும் உண்டு. வினாவில் அந்தக் குறி குறிப்பிடப்படவில்லை.",
+    "checkEn": "For example, «[\\hat i,\\hat j,\\hat k]=1» but «[\\hat i,\\hat k,\\hat j]=-1». Both satisfy the conditions. Printed choice 1 assumes positive orientation; no single choice is guaranteed by the stated conditions.",
+    "checkTa": "எடுத்துக்காட்டாக «[\\hat i,\\hat j,\\hat k]=1» ஆனால் «[\\hat i,\\hat k,\\hat j]=-1». இரண்டும் நிபந்தனைகளை நிறைவு செய்கின்றன. அச்சிட்ட தேர்வு 1 நேர்மத் திசை வரிசையைக் கருதுகிறது; கொடுத்த நிபந்தனைகளால் ஒரு தனித் தேர்வை உறுதிசெய்ய முடியாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Distinguish signed triple product from volume.",
+        "ta": "குறியுள்ள முப்பெருக்கலையும் கன அளவையும் வேறுபடுத்துக.",
+        "math": [
+          "\\begin{aligned}|[\\mathbf a,\\mathbf b,\\mathbf c]|&=|\\mathbf a||\\mathbf b||\\mathbf c|\\end{aligned}",
+          "\\begin{aligned}[\\mathbf a,\\mathbf b,\\mathbf c]&=\\pm|\\mathbf a||\\mathbf b||\\mathbf c|\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.10-q4": {
+    "diagram": null,
+    "planEn": "Expand the vector triple product using the dot products. Perpendicularity makes one term vanish. Parallel unit vectors can point in the same direction or in opposite directions, so the remaining dot product may have either sign.",
+    "planTa": "திசையிலிப் பெருக்கல்களைப் பயன்படுத்தி வெக்டர் முப்பெருக்கலை விரிக்க. செங்குத்து நிபந்தனையால் ஓர் உறுப்பு நீங்கும். இணை அலகு வெக்டர்கள் ஒரே திசையிலோ எதிர்த்திசையிலோ அமையலாம்; மீதமுள்ள திசையிலிப் பெருக்கலுக்கு இரு குறிகளும் சாத்தியம்.",
+    "checkEn": "When «\\mathbf c=\\mathbf a», choice 2 follows. When «\\mathbf c=-\\mathbf a», the result is «-\\mathbf b». Both are allowed by the wording, so no single choice is guaranteed.",
+    "checkTa": "«\\mathbf c=\\mathbf a» எனில் தேர்வு 2 கிடைக்கும். «\\mathbf c=-\\mathbf a» எனில் விடை «-\\mathbf b». வினாவின் நிபந்தனை இரண்டையும் அனுமதிப்பதால் ஒரு தனித் தேர்வை உறுதிசெய்ய முடியாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the vector triple-product identity.",
+        "ta": "வெக்டர் முப்பெருக்கல் முற்றொருமையைப் பயன்படுத்துக.",
+        "math": [
+          "\\mathbf a\\times(\\mathbf b\\times\\mathbf c)",
+          "=(\\mathbf a\\cdot\\mathbf c)\\mathbf b",
+          "\\quad-(\\mathbf a\\cdot\\mathbf b)\\mathbf c",
+          "=\\pm\\mathbf b"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.10-q5": {
+    "diagram": null,
+    "planEn": "Cyclic reordering of three vectors preserves their scalar triple product; interchanging two reverses its sign. Convert each numerator and denominator to that common product before adding.",
+    "planTa": "மூன்று வெக்டர்களின் சுழற்சி வரிசை மாற்றம் திசையிலி முப்பெருக்கலின் குறியை மாற்றாது; இரண்டை இடமாற்றினால் குறி மாறும். கூட்டுவதற்கு முன் ஒவ்வொரு தொகுதியையும் பகுதியையும் பொதுவான முப்பெருக்கலாக மாற்றுக.",
+    "checkEn": "The first two fractions each equal one. The third equals negative one because its denominator reverses the order. Their sum is one, choice 1.",
+    "checkTa": "முதல் இரு பின்னங்களும் ஒன்று. மூன்றாம் பின்னத்தின் பகுதியில் வரிசை மாறுவதால் அதன் மதிப்பு எதிர்ம ஒன்று. கூட்டுத்தொகை ஒன்று; தேர்வு 1.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use cyclic order and one sign reversal.",
+        "ta": "சுழற்சி வரிசையையும் ஒரு குறி மாற்றத்தையும் பயன்படுத்துக.",
+        "math": [
+          "\\dfrac11+\\dfrac11+\\dfrac1{-1}=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.10-q6": {
+    "diagram": null,
+    "planEn": "Volume equals base area times perpendicular height. The first two edges lie in the horizontal coordinate plane. Their cross product gives the oriented base area, and the dot product with the third edge gives signed volume.",
+    "planTa": "கன அளவு என்பது அடிப்பரப்பையும் செங்குத்து உயரத்தையும் பெருக்கிய மதிப்பு. முதல் இரு விளிம்புகள் கிடைமட்ட ஆயத்தளத்தில் உள்ளன. அவற்றின் வெக்டர் பெருக்கல் திசையுள்ள அடிப்பரப்பையும் மூன்றாம் விளிம்புடனான திசையிலிப் பெருக்கல் குறியுள்ள கன அளவையும் தருகிறது.",
+    "checkEn": "The base area is one and the height is «\\pi». Thus the volume is «\\pi» cubic units, choice 3.",
+    "checkTa": "அடிப்பரப்பு ஒன்று; உயரம் «\\pi». ஆகவே கன அளவு «\\pi» கன அலகுகள்; தேர்வு 3.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the base cross product and signed volume.",
+        "ta": "அடிப்பக்க வெக்டர் பெருக்கலையும் குறியுள்ள கன அளவையும் காண்க.",
+        "math": [
+          "(1,1,0)\\times(1,2,0)=(0,0,1)",
+          "V=|(0,0,1)\\cdot(1,1,\\pi)|",
+          "V=\\pi"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "March 2025",
+      "question": "19",
+      "marks": 1
+    }
+  },
+  "g12-ch6-ex6.10-q7": {
+    "diagram": null,
+    "planEn": "Use cyclic order to rewrite the given triple product as the dot product of the cross product with itself. For two unit vectors its magnitude is the sine of the included angle.",
+    "planTa": "சுழற்சி வரிசையைப் பயன்படுத்தி கொடுத்த முப்பெருக்கலை வெக்டர் பெருக்கலின் தன்னுடனான திசையிலிப் பெருக்கலாக எழுதுக. இரு அலகு வெக்டர்களுக்கு அதன் எண்ணளவு இடைப்பட்ட கோணத்தின் சைன்.",
+    "checkEn": "Both «\\theta=\\dfrac{\\pi}{6}» and «\\theta=\\dfrac{5\\pi}{6}» satisfy the equation. Only the first appears in the choices, so select choice 1; the supplementary angle is also mathematically possible.",
+    "checkTa": "«\\theta=\\dfrac{\\pi}{6}», «\\theta=\\dfrac{5\\pi}{6}» ஆகிய இரண்டும் சமன்பாட்டை நிறைவு செய்கின்றன. முதலாவது மட்டுமே தேர்வுகளில் உள்ளது; எனவே தேர்வு 1. மிகைநிரப்புக் கோணமும் கணிதப்படி சாத்தியம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Convert the triple product to squared sine.",
+        "ta": "முப்பெருக்கலை சைன் வர்க்கமாக மாற்றுக.",
+        "math": [
+          "[\\mathbf a,\\mathbf b,\\mathbf a\\times\\mathbf b]",
+          "=|\\mathbf a\\times\\mathbf b|^2",
+          "\\sin^2\\theta=\\dfrac14",
+          "\\theta=\\dfrac{\\pi}{6},\\ \\dfrac{5\\pi}{6}"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "June 2025",
+      "question": "8",
+      "marks": 1
+    }
+  },
+  "g12-ch6-ex6.10-q8": {
+    "diagram": null,
+    "planEn": "Expand the left-associated vector triple product, not the right-associated one. Its two scalar coefficients can be calculated directly from the given coordinates. The two vectors on the right are independent, so their coefficients can be compared.",
+    "planTa": "இடப்புற அடைப்புக்குறியுடைய வெக்டர் முப்பெருக்கலை விரிக்க; வலப்புற அடைப்புக்குறியுடையதை அல்ல. இரு திசையிலிக் கெழுக்களையும் கொடுத்த ஆயங்களிலிருந்து கணக்கிடலாம். வலப்பக்க இரு வெக்டர்களும் சார்பற்றவை; அவற்றின் கெழுக்களை ஒப்பிடலாம்.",
+    "checkEn": "The third component distinguishes the two independent vectors. Comparing coefficients gives opposite unit values, whose sum is zero, choice 1.",
+    "checkTa": "மூன்றாம் கூறால் இரு சார்பற்ற வெக்டர்களும் வேறுபடுகின்றன. கெழுக்களை ஒப்பிட்டால் எதிரெதிர் அலகு மதிப்புகள் கிடைக்கின்றன; அவற்றின் கூட்டுத்தொகை பூச்சியம், தேர்வு 1.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Expand and compare coefficients.",
+        "ta": "விரித்துக் கெழுக்களை ஒப்பிடுக.",
+        "math": [
+          "(\\mathbf a\\times\\mathbf b)\\times\\mathbf c",
+          "=(\\mathbf a\\cdot\\mathbf c)\\mathbf b",
+          "\\quad-(\\mathbf b\\cdot\\mathbf c)\\mathbf a",
+          "=\\mathbf b-\\mathbf a",
+          "\\lambda=-1,\\quad\\mu=1",
+          "\\lambda+\\mu=0"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "July 2024",
+      "question": "9",
+      "marks": 1
+    }
+  },
+  "g12-ch6-ex6.10-q9": {
+    "diagram": null,
+    "planEn": "The determinant of the three cyclic cross products is the square of the original scalar triple product. This follows from the determinant of the cofactor matrix of the three component rows; cyclic permutation preserves its sign. The question then squares this new determinant.",
+    "planTa": "மூன்று சுழற்சி வெக்டர் பெருக்கல்களின் அணிக்கோவை தொடக்கத் திசையிலி முப்பெருக்கலின் வர்க்கம். இது மூன்று கூறு நிரைகளின் இணைக்காரணி அணியின் அணிக்கோவைப் பண்பிலிருந்து கிடைக்கிறது; சுழற்சி வரிசையால் குறி மாறாது. வினாவில் புதிய அணிக்கோவை மீண்டும் வர்க்கப்படுத்தப்படுகிறது.",
+    "checkEn": "Do not stop at nine: the outer square is part of the question. The value is eighty-one, choice 1.",
+    "checkTa": "ஒன்பதுடன் நிறுத்த வேண்டாம்; வெளிப்புற வர்க்கமும் வினாவின் பகுதியாகும். மதிப்பு எண்பத்தொன்று; தேர்வு 1.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the cofactor determinant identity twice in effect.",
+        "ta": "இணைக்காரணி அணிக்கோவைப் பண்பையும் வெளி வர்க்கத்தையும் பயன்படுத்துக.",
+        "math": [
+          "D=[\\mathbf a,\\mathbf b,\\mathbf c]=3",
+          "\\begin{aligned}&[\\mathbf a\\times\\mathbf b,\\ \\mathbf b\\times\\mathbf c,\\\\&\\qquad\\mathbf c\\times\\mathbf a]=D^2=9\\end{aligned}",
+          "9^2=81"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.10-q10": {
+    "diagram": null,
+    "planEn": "Expand the vector triple product into multiples of the second and third vectors. They are independent because the three vectors are noncoplanar. Match their coefficients; the negative sign on the third vector is essential.",
+    "planTa": "வெக்டர் முப்பெருக்கலை இரண்டாம், மூன்றாம் வெக்டர்களின் மடங்குகளாக விரிக்க. மூன்று வெக்டர்களும் ஒரே தளத்தில் அமையாததால் அவ்விரண்டும் சார்பற்றவை. கெழுக்களை ஒப்பிடுக; மூன்றாம் வெக்டரின் எதிர்க்குறி முக்கியம்.",
+    "checkEn": "The cosine between the first two unit vectors is negative. The included angle is obtuse, not acute, and equals «\\dfrac{3\\pi}{4}». Select choice 2.",
+    "checkTa": "முதல் இரு அலகு வெக்டர்களுக்கு இடையிலான கொசைன் எதிர்மம். இடைப்பட்ட கோணம் குறுங்கோணமல்ல, விரிகோணம்; அது «\\dfrac{3\\pi}{4}». தேர்வு 2.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Compare the third-vector coefficient.",
+        "ta": "மூன்றாம் வெக்டரின் கெழுவை ஒப்பிடுக.",
+        "math": [
+          "\\mathbf a\\times(\\mathbf b\\times\\mathbf c)",
+          "=(\\mathbf a\\cdot\\mathbf c)\\mathbf b",
+          "\\quad-(\\mathbf a\\cdot\\mathbf b)\\mathbf c",
+          "-\\mathbf a\\cdot\\mathbf b=\\dfrac1{\\sqrt2}",
+          "\\cos\\theta=-\\dfrac1{\\sqrt2}",
+          "\\theta=\\dfrac{3\\pi}{4}"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.10-q11": {
+    "diagram": null,
+    "planEn": "Treat the first three cross products as a new set of edges, named «\\mathbf u,\\mathbf v,\\mathbf w». Their parallelepiped has volume eight. The determinant of the cyclic cross products of these new edges is the square of their original determinant.",
+    "planTa": "முதல் மூன்று வெக்டர் பெருக்கல்களை «\\mathbf u,\\mathbf v,\\mathbf w» என்ற புதிய விளிம்புகளாகக் கொள்க. அவை அமைக்கும் இணைகரத் திண்மத்தின் கன அளவு எட்டு. இப்புதிய விளிம்புகளின் சுழற்சி வெக்டர் பெருக்கல்களின் அணிக்கோவை அவற்றின் தொடக்க அணிக்கோவையின் வர்க்கம்.",
+    "checkEn": "Volume uses the absolute value of a determinant. Even if the first signed determinant is negative, its square is positive. The new volume is sixty-four cubic units, choice 3.",
+    "checkTa": "கன அளவிற்கு அணிக்கோவையின் தனிமதிப்பைப் பயன்படுத்துகிறோம். முதல் குறியுள்ள அணிக்கோவை எதிர்மமாக இருந்தாலும் அதன் வர்க்கம் நேர்மம். புதிய கன அளவு அறுபத்து நான்கு கன அலகுகள்; தேர்வு 3.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the cyclic cross-product volume identity.",
+        "ta": "சுழற்சி வெக்டர் பெருக்கலின் கன அளவுப் பண்பைப் பயன்படுத்துக.",
+        "math": [
+          "|[\\mathbf u,\\mathbf v,\\mathbf w]|=8",
+          "V_{\\rm new}=|[\\mathbf u,\\mathbf v,\\mathbf w]|^2",
+          "V_{\\rm new}=64"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.10-q12": {
+    "diagram": null,
+    "planEn": "Each plane has a nonzero normal obtained by crossing its two spanning vectors. The given equation says that the cross product of these normals is zero. Hence the normals are parallel, whether they point together or oppositely.",
+    "planTa": "ஒவ்வொரு தளத்திற்கும் அதை அமைக்கும் இரு வெக்டர்களின் பெருக்கலால் பூச்சியமற்ற செங்குத்து வெக்டர் கிடைக்கும். கொடுத்த சமன்பாடு அந்தச் செங்குத்துகளின் வெக்டர் பெருக்கல் பூச்சியம் என்கிறது. ஆகவே அவை ஒரே திசையிலோ எதிர்த்திசையிலோ இணையாக உள்ளன.",
+    "checkEn": "Opposite normals still describe parallel plane orientations. Their smaller angle is «0^\\circ», not a right angle. Select choice 1.",
+    "checkTa": "எதிர்த்திசைச் செங்குத்துகளும் இணைத் தளங்களையே குறிக்கும். தளங்களுக்கு இடையிலான சிறிய கோணம் «0^\\circ»; செங்கோணமல்ல. தேர்வு 1.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Recognize parallel plane normals.",
+        "ta": "இணையான தளச் செங்குத்துகளை அடையாளம் காண்க.",
+        "math": [
+          "\\mathbf n_1=\\mathbf a\\times\\mathbf b",
+          "\\mathbf n_2=\\mathbf c\\times\\mathbf d",
+          "\\mathbf n_1\\times\\mathbf n_2=\\mathbf0",
+          "\\theta=0^\\circ"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.10-q13": {
+    "diagram": null,
+    "planEn": "Expand both orders of the vector triple product separately. One vector term is common to both expressions and cancels. The remaining equality expresses one vector as a scalar multiple of the other, since the given dot products are nonzero.",
+    "planTa": "வெக்டர் முப்பெருக்கலின் இரு வரிசைகளையும் தனித்தனியே விரிக்க. பொதுவான வெக்டர் உறுப்பு இரு பக்கங்களிலும் நீங்கும். கொடுத்த திசையிலிப் பெருக்கல்கள் பூச்சியமற்றவை என்பதால் மீதமுள்ள சமத்துவம் ஒரு வெக்டரை மற்றொன்றின் மடங்காகக் காட்டுகிறது.",
+    "checkEn": "A nonzero scalar multiple may reverse direction but still gives parallel vectors. Select choice 2.",
+    "checkTa": "பூச்சியமற்ற மடங்கு திசையைத் திருப்பலாம்; இருப்பினும் வெக்டர்கள் இணையானவையே. தேர்வு 2.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Expand both orders and cancel the common term.",
+        "ta": "இரு வரிசைகளையும் விரித்துப் பொது உறுப்பை நீக்குக.",
+        "math": [
+          "(\\mathbf a\\cdot\\mathbf b)\\mathbf c",
+          "=(\\mathbf b\\cdot\\mathbf c)\\mathbf a",
+          "\\mathbf c=\\dfrac{\\mathbf b\\cdot\\mathbf c}{\\mathbf a\\cdot\\mathbf b}\\mathbf a",
+          "\\mathbf a\\parallel\\mathbf c"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.10-q14": {
+    "diagram": null,
+    "planEn": "The desired vector must lie in the plane of the second and third vectors, so it must be perpendicular to their cross product. It must also be perpendicular to the first vector. Cross the first vector with the plane normal to satisfy both conditions at once.",
+    "planTa": "தேவையான வெக்டர் இரண்டாம், மூன்றாம் வெக்டர்கள் அமைக்கும் தளத்தில் இருக்க வேண்டும்; எனவே அவற்றின் வெக்டர் பெருக்கலுக்குச் செங்குத்தாக வேண்டும். அது முதல் வெக்டருக்கும் செங்குத்தாக வேண்டும். இரு நிபந்தனைகளையும் நிறைவு செய்ய முதல் வெக்டரையும் தளச் செங்குத்தையும் வெக்டர் பெருக்கல் செய்க.",
+    "checkEn": "The result has dot product «-34-63+97=0» with the first vector, and «-391+294+97=0» with the normal. Hence it lies in the plane and is perpendicular to the required vector. Select choice 4.",
+    "checkTa": "முடிவுக்கும் முதல் வெக்டருக்கும் திசையிலிப் பெருக்கல் «-34-63+97=0»; செங்குத்துடன் «-391+294+97=0». எனவே அது தளத்தில் அமைந்து கேட்ட வெக்டருக்குச் செங்குத்தாக உள்ளது. தேர்வு 4.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the normal, then the required cross product.",
+        "ta": "செங்குத்தையும் தேவையான வெக்டர் பெருக்கலையும் காண்க.",
+        "math": [
+          "\\mathbf b\\times\\mathbf c=(23,-14,-1)",
+          "\\mathbf a\\times(\\mathbf b\\times\\mathbf c)",
+          "=(-17,-21,-97)"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "June 2025",
+      "question": "9",
+      "marks": 1
+    }
+  },
+  "g12-ch6-ex6.10-q15": {
+    "diagram": null,
+    "planEn": "The constant third coordinate of the first line gives zero as its third direction component. In the second line, solve each ratio for its coordinate using a common parameter. The coefficient of that parameter in the middle coordinate is three halves, not three.",
+    "planTa": "முதல் கோட்டின் மூன்றாம் ஆயம் மாறாததால் அதன் மூன்றாம் திசைக் கூறு பூச்சியம். இரண்டாம் கோட்டில் ஒவ்வொரு விகிதத்தையும் பொதுத் துணையலகால் தீர்த்து ஆயங்களைத் தனிமைப்படுத்துக. நடு ஆயத்தில் துணையலகின் கெழு மூன்று அரை; மூன்று அல்ல.",
+    "checkEn": "The nonzero directions have zero dot product, so the angle between them is «\\dfrac{\\pi}{2}». The fixed coordinate affects the line position, not this angle. Select choice 4.",
+    "checkTa": "பூச்சியமற்ற திசைகளின் திசையிலிப் பெருக்கல் பூச்சியம்; எனவே அவற்றுக்கு இடையிலான கோணம் «\\dfrac{\\pi}{2}». மாறாத ஆயம் கோட்டின் இடத்தை மாற்றும்; கோணத்தை மாற்றாது. தேர்வு 4.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read both directions and compute their dot product.",
+        "ta": "இரு திசைகளையும் கண்டு திசையிலிப் பெருக்கல் செய்க.",
+        "math": [
+          "\\mathbf u=(3,-2,0)",
+          "\\mathbf v=\\left(1,\\dfrac32,2\\right)",
+          "\\mathbf u\\cdot\\mathbf v=3-3=0",
+          "\\theta=\\dfrac{\\pi}{2}"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "March 2025",
+      "question": "14",
+      "marks": 1
+    }
+  },
+  "g12-ch6-ex6.10-q16": {
+    "diagram": null,
+    "planEn": "A line lies entirely in a plane when two conditions hold: its base point satisfies the plane equation, and its direction is perpendicular to the plane normal. Use the direction condition first because it contains only the first unknown.",
+    "planTa": "ஒரு கோடு முழுவதும் தளத்தில் அமைய இரு நிபந்தனைகள் தேவை: அதன் அடிப்புள்ளி தளச் சமன்பாட்டை நிறைவு செய்ய வேண்டும்; அதன் திசை தளச் செங்குத்துக்குச் செங்குத்தாக வேண்டும். முதல் தெரியாத மதிப்பு மட்டும் உள்ள திசை நிபந்தனையை முதலில் பயன்படுத்துக.",
+    "checkEn": "With «\\alpha=-6» and «\\beta=7», the normal is «(1,3,6)». Its dot product with the direction is zero, and the base point «(2,1,-2)» gives «2+3-12+7=0». Choice 2.",
+    "checkTa": "«\\alpha=-6», «\\beta=7» எனில் செங்குத்து «(1,3,6)». திசையுடனான திசையிலிப் பெருக்கல் பூச்சியம்; அடிப்புள்ளி «(2,1,-2)» என்பது «2+3-12+7=0» என்பதை நிறைவு செய்கிறது. தேர்வு 2.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the direction and base-point conditions.",
+        "ta": "திசை, அடிப்புள்ளி நிபந்தனைகளைப் பயன்படுத்துக.",
+        "math": [
+          "(3,-5,2)\\cdot(1,3,-\\alpha)=0",
+          "3-15-2\\alpha=0",
+          "\\alpha=-6",
+          "5+2\\alpha+\\beta=0",
+          "\\beta=7"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.10-q17": {
+    "diagram": null,
+    "planEn": "The plane normal is perpendicular to the plane. The smaller angle between the line and plane is complementary to the smaller angle between the line direction and normal. Therefore use sine, rather than cosine, of the required angle.",
+    "planTa": "தளச் செங்குத்து தளத்திற்குச் செங்குத்தானது. கோட்டிற்கும் தளத்திற்கும் இடைப்பட்ட சிறிய கோணம், கோட்டுத் திசைக்கும் செங்குத்திற்கும் இடைப்பட்ட சிறிய கோணத்தின் நிரப்புக் கோணம். எனவே கேட்ட கோணத்தின் கொசைனுக்குப் பதிலாக சைனைப் பயன்படுத்துக.",
+    "checkEn": "The absolute normalized dot product is «\\dfrac1{\\sqrt2}», which is the sine of «45^\\circ». Choice 3.",
+    "checkTa": "நீளங்களால் வகுக்கப்பட்ட திசையிலிப் பெருக்கலின் தனிமதிப்பு «\\dfrac1{\\sqrt2}»; அது «45^\\circ» கோணத்தின் சைன். தேர்வு 3.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the line direction and plane normal.",
+        "ta": "கோட்டுத் திசையையும் தளச் செங்குத்தையும் பயன்படுத்துக.",
+        "math": [
+          "\\mathbf d=(2,1,-2)",
+          "\\mathbf n=(1,1,0)",
+          "\\sin\\theta=\\dfrac3{3\\sqrt2}",
+          "\\theta=45^\\circ"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "March 2024",
+      "question": "14",
+      "marks": 1
+    }
+  },
+  "g12-ch6-ex6.10-q18": {
+    "diagram": null,
+    "planEn": "At the intersection the line coordinates must satisfy the plane equation. Write the line coordinates in terms of one parameter, substitute them into the plane, and solve the resulting linear equation.",
+    "planTa": "சந்திப்புப் புள்ளியில் கோட்டின் ஆயங்கள் தளச் சமன்பாட்டை நிறைவு செய்ய வேண்டும். கோட்டின் ஆயங்களை ஒரே துணையலகில் எழுதி தளத்தில் பிரதியிட்டு கிடைக்கும் நேரியல் சமன்பாட்டைத் தீர்க்க.",
+    "checkEn": "The point «(5,-1,1)» gives «5-1-1=3» in the plane equation and corresponds to parameter one on the line. Both conditions hold, choice 4.",
+    "checkTa": "«(5,-1,1)» என்ற புள்ளி தளச் சமன்பாட்டில் «5-1-1=3» என்பதைத் தருகிறது; கோட்டின் துணையலகு ஒன்றுக்கும் பொருந்துகிறது. இரு நிபந்தனைகளும் நிறைவு; தேர்வு 4.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute the parametric line into the plane.",
+        "ta": "துணையலகுக் கோட்டைத் தளத்தில் பிரதியிடுக.",
+        "math": [
+          "(x,y,z)=(6-t,-1,-3+4t)",
+          "(6-t)-1-(-3+4t)=3",
+          "8-5t=3\\Rightarrow t=1",
+          "(x,y,z)=(5,-1,1)"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.10-q19": {
+    "diagram": null,
+    "planEn": "The distance from the origin to a plane in zero form is the absolute constant divided by the magnitude of the normal vector. At the origin every coordinate term vanishes.",
+    "planTa": "பூச்சிய வடிவிலுள்ள தளத்திலிருந்து ஆதிக்கான தொலைவு மாறிலியின் தனிமதிப்பைச் செங்குத்து வெக்டரின் எண்ணளவால் வகுத்த மதிப்பு. ஆதியில் அனைத்து ஆய உறுப்புகளும் பூச்சியம்.",
+    "checkEn": "The constant has magnitude seven and the normal also has magnitude seven. Their ratio is one unit, choice 2.",
+    "checkTa": "மாறிலியின் எண்ணளவும் செங்குத்தின் எண்ணளவும் ஏழு. அவற்றின் விகிதம் ஓர் அலகு; தேர்வு 2.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the origin-to-plane distance formula.",
+        "ta": "ஆதி–தளத் தொலைவுச் சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "d=\\dfrac{|7|}{\\sqrt{3^2+(-6)^2+2^2}}",
+          "d=\\dfrac77=1"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "July 2024",
+      "question": "18",
+      "marks": 1
+    }
+  },
+  "g12-ch6-ex6.10-q20": {
+    "diagram": null,
+    "planEn": "Before subtracting plane constants, make the coordinate coefficients identical. Divide the entire second equation by two, including its constant. Then divide the absolute difference of the constants by the magnitude of the common normal.",
+    "planTa": "தள மாறிலிகளைக் கழிப்பதற்கு முன் ஆயக்கெழுக்களை ஒன்றாக்குக. இரண்டாம் சமன்பாட்டின் மாறிலி உட்பட முழுவதையும் இரண்டால் வகுக்க. பின்னர் மாறிலிகளின் வித்தியாசத்தின் தனிமதிப்பைப் பொதுச் செங்குத்தின் எண்ணளவால் வகுக்க.",
+    "checkEn": "The constant difference is «\\dfrac72» and the normal length is «\\sqrt{14}». Simplifying the quotient gives the first listed choice; simply subtracting the original constants would be wrong.",
+    "checkTa": "மாறிலிகளின் வித்தியாசம் «\\dfrac72»; செங்குத்தின் நீளம் «\\sqrt{14}». வகுத்த மதிப்பை எளிமைப்படுத்தினால் முதல் தேர்வு கிடைக்கும். தொடக்க மாறிலிகளை நேரடியாகக் கழிப்பது தவறு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Normalize the second equation and compute separation.",
+        "ta": "இரண்டாம் சமன்பாட்டை இயல்பாக்கித் தொலைவைக் காண்க.",
+        "math": [
+          "x+2y+3z+\\dfrac72=0",
+          "d=\\dfrac{|7-\\dfrac72|}{\\sqrt{14}}",
+          "d=\\dfrac7{2\\sqrt{14}}",
+          "=\\dfrac{\\sqrt7}{2\\sqrt2}"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.10-q21": {
+    "diagram": null,
+    "planEn": "Direction cosines are components of a unit vector. The sum of the squares of the three components must be one. Substitute the given identical direction cosines and solve for their common denominator.",
+    "planTa": "திசைக்கொசைன்கள் அலகு வெக்டரின் கூறுகள். மூன்று கூறுகளின் வர்க்கக் கூட்டுத்தொகை ஒன்றாக இருக்க வேண்டும். கொடுத்த சம திசைக்கொசைன்களைப் பிரதியிட்டுப் பொதுப் பகுதியைக் காண்க.",
+    "checkEn": "Both signs of «c» produce unit direction vectors; the directions are opposite but both are valid. Select choice 2.",
+    "checkTa": "«c»-ன் இரு குறிகளும் அலகுத் திசை வெக்டர்களைக் கொடுக்கும்; திசைகள் எதிரெதிரானவை, இரண்டும் பொருந்தும். தேர்வு 2.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the unit direction identity.",
+        "ta": "அலகுத் திசை முற்றொருமையைப் பயன்படுத்துக.",
+        "math": [
+          "\\dfrac1{c^2}+\\dfrac1{c^2}+\\dfrac1{c^2}=1",
+          "c^2=3",
+          "c=\\pm\\sqrt3"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "July 2026",
+      "question": "6",
+      "marks": 1
+    }
+  },
+  "g12-ch6-ex6.10-q22": {
+    "diagram": null,
+    "planEn": "The direction vector has no first component, so every point of the line has the same first coordinate. This immediately eliminates options containing a different first coordinate. Use two simple parameter values to confirm the remaining pair.",
+    "planTa": "திசை வெக்டரின் முதல் கூறு பூச்சியம்; எனவே கோட்டின் எல்லாப் புள்ளிகளுக்கும் முதல் ஆயம் ஒன்றே. வேறு முதல் ஆயமுள்ள தேர்வுகளை உடனே நீக்கலாம். மீதமுள்ள புள்ளிச் சோடியை இரு எளிய துணையலகுகளால் உறுதிசெய்க.",
+    "checkEn": "Both points have first coordinate one. Their other coordinates correspond to parameter values zero and one, respectively. Choice 3.",
+    "checkTa": "இரு புள்ளிகளுக்கும் முதல் ஆயம் ஒன்று. மற்ற ஆயங்கள் முறையே பூச்சியம், ஒன்று என்ற துணையலகுகளுக்குப் பொருந்துகின்றன. தேர்வு 3.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the coordinates and test two parameters.",
+        "ta": "ஆயங்களை எழுதி இரு துணையலகுகளைப் பிரதியிடுக.",
+        "math": [
+          "(x,y,z)=(1,-2+6t,-1-t)",
+          "t=0:\\ (1,-2,-1)",
+          "t=1:\\ (1,4,-2)"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.10-q23": {
+    "diagram": null,
+    "planEn": "First find the distance of the point from the origin using its three coordinates. The stated distance to the plane is twice that value. Use the point-to-plane formula, then solve both signs of the absolute-value equation.",
+    "planTa": "முதலில் மூன்று ஆயங்களைப் பயன்படுத்திப் புள்ளியிலிருந்து ஆதிக்கான தொலைவைக் காண்க. தளத்திற்கான தொலைவு அதன் இரு மடங்கு எனக் கொடுக்கப்பட்டுள்ளது. புள்ளி–தளத் தொலைவுச் சூத்திரத்தைப் பயன்படுத்தி தனிமதிப்புச் சமன்பாட்டின் இரு குறிகளையும் தீர்க்க.",
+    "checkEn": "For «k=3» or «k=-9», the numerator has absolute value six. Both therefore give plane distance «2\\sqrt3». Select choice 4.",
+    "checkTa": "«k=3» அல்லது «k=-9» எனில் தொகுதியின் தனிமதிப்பு ஆறு. இரண்டிலும் தளத் தொலைவு «2\\sqrt3». தேர்வு 4.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Set the plane distance to twice the origin distance.",
+        "ta": "தளத் தொலைவை ஆதி தொலைவின் இரு மடங்காக அமைக்க.",
+        "math": [
+          "OP=\\sqrt{1+1+1}=\\sqrt3",
+          "\\dfrac{|3+k|}{\\sqrt3}=2\\sqrt3",
+          "|3+k|=6",
+          "k=3,\\ -9"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.10-q24": {
+    "diagram": null,
+    "planEn": "Parallel planes have proportional normals. The first coordinate tells us that the second normal is twice the first. Compare the second and third coordinates using that multiplier, keeping the negative signs attached to the parameters.",
+    "planTa": "இணைத் தளங்களின் செங்குத்து வெக்டர்கள் விகிதத்தில் அமையும். முதல் ஆயத்திலிருந்து இரண்டாம் செங்குத்து முதலாமதன் இரு மடங்கு என அறியலாம். துணையலகுகளின் எதிர்க்குறிகளைப் பாதுகாத்து இரண்டாம், மூன்றாம் ஆயங்களை அந்த மடங்குடன் ஒப்பிடுக.",
+    "checkEn": "The normals become «(2,\\dfrac12,1)» and «(4,1,2)», exactly proportional. The constants are not in the same ratio, so the planes are distinct. Choice 3.",
+    "checkTa": "செங்குத்துகள் «(2,\\dfrac12,1)», «(4,1,2)» ஆகின்றன; அவை துல்லியமான விகிதத்தில் உள்ளன. மாறிலிகள் அதே விகிதத்தில் இல்லை; எனவே தளங்கள் வெவ்வேறானவை. தேர்வு 3.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Compare proportional normal components.",
+        "ta": "விகிதச் செங்குத்துக் கூறுகளை ஒப்பிடுக.",
+        "math": [
+          "(4,1,-\\mu)=2(2,-\\lambda,1)",
+          "1=-2\\lambda,\\quad-\\mu=2",
+          "\\lambda=-\\dfrac12,\\quad\\mu=-2"
+        ]
+      }
+    ]
+  },
+  "g12-ch6-ex6.10-q25": {
+    "diagram": null,
+    "planEn": "Use the origin-to-plane distance formula with the given constant and normal. Both sides of the distance equation are positive, so squaring is valid. The problem explicitly requires the positive parameter, so reject the negative root.",
+    "planTa": "கொடுத்த மாறிலியையும் செங்குத்தையும் பயன்படுத்தி ஆதி–தளத் தொலைவுச் சூத்திரத்தை அமைக்க. தொலைவுச் சமன்பாட்டின் இரு பக்கங்களும் நேர்மம்; வர்க்கப்படுத்தலாம். வினாவில் துணையலகு நேர்மம் எனக் குறிப்பிடுவதால் எதிர்ம மூலத்தை நீக்குக.",
+    "checkEn": "Substituting «\\lambda=2\\sqrt3» gives squared normal length «4+9+12=25». The distance is therefore «\\dfrac15», as required. Select choice 1.",
+    "checkTa": "«\\lambda=2\\sqrt3» எனப் பிரதியிட்டால் செங்குத்து நீள வர்க்கம் «4+9+12=25». எனவே தொலைவு கேட்டபடி «\\dfrac15». தேர்வு 1.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the distance formula and keep the positive root.",
+        "ta": "தொலைவுச் சூத்திரத்தைப் பயன்படுத்தி நேர்ம மூலத்தை எடுக்க.",
+        "math": [
+          "\\dfrac1{\\sqrt{4+9+\\lambda^2}}=\\dfrac15",
+          "13+\\lambda^2=25",
+          "\\lambda^2=12",
+          "\\lambda=2\\sqrt3"
+        ]
+      }
+    ]
   }
 };
