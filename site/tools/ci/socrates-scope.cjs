@@ -1,38 +1,39 @@
 'use strict';
 
-// Only a canonical, non-executable question data document can qualify.
-// All other paths, metadata or unsupported questions fail closed to Fortress.
+// Only canonical data-only updates may use Express. The same versioned release
+// bank defines every route; there are no handwritten exercise-ID ranges.
 const assert = require('node:assert/strict');
+const path = require('node:path');
+const {execFileSync} = require('node:child_process');
+const root = path.resolve(__dirname,'../../..');
 const dataPath = 'development/g12/web/socrates-ch6-data.js';
-const prefix = 'window.SocratesCh6 = ';
+const prefix = 'window.SocratesGrade12 = ';
 const suffix = ';\n';
-const range = n => Array.from({length:n}, (_,i)=>String(i+1));
-const keysByExercise = {
-  '6.1': range(14).filter(n=>n!=='9'),
-  '6.2': range(10),
-  '6.3': ['1-i','1-ii','2','3','4-i','4-ii','5','6','7','8'],
-  '6.4': ['1','2','3','4','5-i','5-ii','5-iii','6','7','8','9'],
-  '6.5': range(7),
-};
-const groups = Object.fromEntries(Object.entries(keysByExercise).map(([ex,keys])=>[ex,keys.map(k=>ex+'-q'+k)]));
-const validKeys = new Set(Object.values(groups).flat());
+const pilot = 'g12-ch6-ex6.1-q9';
+const MAX_CHANGED = 80;
+const records = JSON.parse(execFileSync('python3',
+  ['development/g12/socrates_inventory.py'],
+  {cwd:root,encoding:'utf8',maxBuffer:8*1024*1024,timeout:30000}));
+const validKeys = new Set(Object.keys(records).filter(id=>id!==pilot));
+const groups = {};
+for (const id of validKeys) {
+  const r=records[id];
+  const group=r.example?'examples-'+r.chapter:r.exercise;
+  (groups[group] ||= []).push(id);
+}
 const diagramKinds = new Set([null,'chord','isosceles','semicircle','rhombus','quadrilateral','parallel','centroid','sinesum','solid','normal','normals']);
-const historical = {
-  '6.1-q10': {session:'June 2025',question:'43A',marks:5},
-  '6.2-q3': {session:'July 2024',question:'30',marks:2},
-  '6.4-q3': {session:'March 2026',question:'34',marks:3},
-  '6.4-q9': {session:'June 2025',question:'36',marks:3},
-};
+const knownKeyId = 'g12-ch6-ex6.3-q3';
 const knownKey = {session:'March 2024',question:'33',page:4,url:'https://padasalai.info/wp-content/uploads/2024/04/12th-Maths-Public-Exam-March-2024-Official-Answer-key-English-Medium-PDF-Download.pdf#page=4'};
 const same = (a,b) => JSON.stringify(a) === JSON.stringify(b);
 const obj = x => x && Object.getPrototypeOf(x) === Object.prototype;
 const str = x => typeof x === 'string' && x.trim().length > 0 && x.length <= 12000;
 function dataDocument(text) {
-  assert(typeof text === 'string' && text.length <= 350000 && text.startsWith(prefix) && text.endsWith(suffix));
+  assert(typeof text === 'string' && Buffer.byteLength(text) <= 12*1024*1024 && text.startsWith(prefix) && text.endsWith(suffix));
   const data = JSON.parse(text.slice(prefix.length,-suffix.length));
   assert(obj(data) && prefix + JSON.stringify(data,null,2) + suffix === text, 'Noncanonical SOCRATES data (or duplicate keys)');
   for (const [id,row] of Object.entries(data)) {
-    assert(validKeys.has(id) && obj(row), 'Unknown question: '+id);
+    assert(validKeys.has(id) && obj(row), 'Unknown or dedicated-pilot route: '+id);
+    const evidence=records[id];
     assert(Object.keys(row).every(k=>['diagram','planEn','planTa','checkEn','checkTa','steps','historical','key'].includes(k)));
     assert(diagramKinds.has(row.diagram));
     for (const field of ['planEn','planTa','checkEn','checkTa']) assert(str(row[field]));
@@ -44,19 +45,28 @@ function dataDocument(text) {
       assert(str(step.en) && str(step.ta) && Array.isArray(step.math) && step.math.length <= 12 && step.math.every(str));
       total+=step.m;
     }
-    assert([2,3,5].includes(total));
-    // Published marking provenance is never inferred from authored data.
-    if (historical[id]) {
-      assert(same(row.historical,historical[id]) && total===historical[id].marks && !Object.hasOwn(row,'key'));
-    } else if (id==='6.3-q3') {
+    assert([1,2,3,5].includes(total));
+    if (evidence.mcq) assert(total===1, 'MCQ practice mark must be one: '+id);
+    if (id===knownKeyId) {
       assert(same(row.key,knownKey) && same(row.steps.map(s=>s.m),[2,1]) && !Object.hasOwn(row,'historical'));
     } else {
-      assert(!Object.hasOwn(row,'historical') && !Object.hasOwn(row,'key'));
+      assert(!Object.hasOwn(row,'key'), 'New official key requires independent provenance review');
+      const whole=evidence.exact.filter(e=>!evidence.mcq||e.marks===1);
+      if (whole.length) {
+        assert(whole.some(e=>same(e,row.historical)) && row.historical.marks===total,
+          'Historical total must match a whole-question ECHO exact match: '+id);
+      } else {
+        assert(!Object.hasOwn(row,'historical'), 'No whole-question exact exam match: '+id);
+        assert(evidence.mcq||[2,3,5].includes(total), 'Unsupported suggested marks: '+id);
+      }
     }
   }
-  for (const [exercise,keys] of Object.entries(groups)) {
-    const count=keys.filter(k=>Object.hasOwn(data,k)).length;
-    assert(count===keys.length || (['6.4','6.5'].includes(exercise) && count===0), 'Incomplete exercise '+exercise);
+  // All previously released exercise groups remain complete. New exercises
+  // must be submitted in full; examples may be authored in smaller batches.
+  for (const [group,ids] of Object.entries(groups)) {
+    if(group.startsWith('examples-')) continue;
+    const count=ids.filter(id=>Object.hasOwn(data,id)).length;
+    assert(count===0 || count===ids.length, 'Incomplete exercise '+group);
   }
   return data;
 }
@@ -70,10 +80,14 @@ function socratesEdits(base,candidate,changes,read) {
     const before=dataDocument(read(base)), after=dataDocument(read(candidate));
     if (Object.keys(before).some(id=>!Object.hasOwn(after,id))) return [];
     const changed=Object.keys(after).filter(id=>!same(before[id],after[id])).sort();
-    return changed;
+    return changed.length<=MAX_CHANGED?changed:[];
   } catch {
     return [];
   }
 }
-const exercisesFor = ids => [...new Set(ids.map(id=>id.split('-q')[0]))].sort();
-module.exports = {dataPath,dataDocument,isSocratesEdit,socratesEdits,exercisesFor,validKeys,groups};
+const exercisesFor = ids => [...new Set(ids.map(id=>{
+  assert(validKeys.has(id), 'Unknown scoped route '+id);
+  const r=records[id];
+  return r.example?'examples-'+r.chapter:r.exercise;
+}))].sort();
+module.exports = {dataPath,dataDocument,isSocratesEdit,socratesEdits,exercisesFor,validKeys,groups,records,MAX_CHANGED};

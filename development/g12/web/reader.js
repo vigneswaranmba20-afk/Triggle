@@ -840,9 +840,9 @@ function question(q,keepOpen=false){
   if(q.options)root.append(...answerOptions(q));
   const examMetadata = window.TriggleEcho.render(q.id, 12, lang);
   if(examMetadata)root.append(examMetadata);
-  if(q.id===vectorProofPilotId || (q.id.startsWith('g12-ch6-ex') && window.SocratesCh6?.[q.id.replace(/^g12-ch6-ex/,'')])){
+  if(q.id===vectorProofPilotId || window.SocratesGrade12?.[q.id]){
     if(q.id===vectorProofPilotId)vectorProofPilot(q);
-    else renderSocratesCh6(q,prompt);
+    else renderSocratesQuestion(q,prompt);
     const printedPage=q.pages[lang],volume=q.volume??1,pdfPage=printedPage+(q.pdfOffset??8);
     const sourceLabel=T('2025 edition · English volume '+volume+' · p. ','2025 பதிப்பு · தமிழ் தொகுதி '+volume+' · ப. ');
     root.append(questionNav(q),el('p',sourceLabel+printedPage+' · PDF '+pdfPage,'meta'));
