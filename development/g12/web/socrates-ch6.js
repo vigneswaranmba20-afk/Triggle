@@ -60,14 +60,33 @@ function socratesCh6Diagram(kind){
   }else return null;
   svg.setAttribute('aria-label',T(capEn,capTa));figure.append(el('figcaption',T(capEn,capTa)));return figure;
 }
-function renderSocratesCh6(q,prompt){
-  const item=window.SocratesCh6[q.id.replace(/^g12-ch6-ex/,'')];
+function renderSocratesQuestion(q,prompt){
+  const item=window.SocratesGrade12?.[q.id];
   if(!item)return false;
   const wrap=el('div','','vp-pilot sc6-pilot'),toggle=el('div','','vp-toggle'),panel=el('section','','card quick vp-panel');
   toggle.setAttribute('role','group');toggle.setAttribute('aria-label',T('Solution mode','தீர்வு முறை'));panel.id='vp-solution';
   const total=item.steps.reduce((sum,s)=>sum+s.m,0);
   const controls=['exam','detailed'].map(mode=>{const b=el('button',mode==='exam'?T('Exam Mode','தேர்வு முறை'):T('Detailed Mode','விரிவான முறை'));b.type='button';b.dataset.mode=mode;b.setAttribute('aria-controls',panel.id);b.onclick=()=>{vectorProofMode=mode;show();};toggle.append(b);return b;});
-  const originalFigure=()=>{const f=el('figure','','question-figure');const img=el('img');img.src=releaseAsset(q.figure.src);img.alt=q.figure.alt[lang];const cap=el('figcaption');cap.append(paragraph(q.figure.caption));f.append(img,cap);return f;};
+  const originalFigure=()=>{
+    const f=el('figure','','question-figure'),img=el('img');
+    img.src=releaseAsset(q.figure.src);img.alt=q.figure.alt[lang];
+    const cap=el('figcaption');cap.append(paragraph(q.figure.caption));
+    if(q.kind==='textbook-example' && typeof HTMLDialogElement!=='undefined' && HTMLDialogElement.prototype.showModal){
+      const open=el('button','','example-figure-open');open.type='button';
+      open.setAttribute('aria-label',T('Enlarge figure','படத்தைப் பெரிதாக்கு'));
+      open.setAttribute('aria-haspopup','dialog');open.append(img);
+      open.onclick=()=>openExampleFigure(open);f.append(open,cap);
+      if(history.state?.exampleFigure===q.id)queueMicrotask(()=>{if(open.isConnected)openExampleFigure(open,false);});
+    }else f.append(img,cap);
+    return f;
+  };
+  const placedFigure=()=>{
+    const f=originalFigure();
+    if(q.figure.placement!=='quick')return f;
+    const disclosure=el('details','','solution-figure');
+    disclosure.append(el('summary',T('Figure','படம்')),f);
+    return disclosure;
+  };
   if(q.figure?.placement==='prompt')prompt.append(originalFigure());
   const para=(en,ta)=>paragraph({en,ta,math:[]});
   function stage(name,step,number,exam,figure){
@@ -80,14 +99,14 @@ function renderSocratesCh6(q,prompt){
     panel.replaceChildren();panel.dataset.mode=vectorProofMode;panel.dataset.total=String(total);
     const exam=vectorProofMode==='exam';
     const heading=el('div','','vp-exam-heading');heading.append(el('h2',exam?T('Exam-ready solution','தேர்வுக்கான தீர்வு'):T('Understand the solution','தீர்வைப் புரிந்துகொள்க')));
-    if(exam)heading.append(el('span',T((item.key||item.historical?'':'Suggested: ')+total+' marks',(item.key||item.historical?'':'பரிந்துரை: ')+total+' மதிப்பெண்கள்'),'vp-total'));
+    if(exam)heading.append(el('span',T((item.key||item.historical?'':'Suggested: ')+total+(total===1?' mark':' marks'),(item.key||item.historical?'':'பரிந்துரை: ')+total+(total===1?' மதிப்பெண்':' மதிப்பெண்கள்')),'vp-total'));
     panel.append(heading);
     if(!exam){
       const plan=el('section','','vp-stage');plan.append(el('h3',T('Understand and plan','புரிந்து திட்டமிடுக')),para(item.planEn,item.planTa));const fig=socratesCh6Diagram(item.diagram);if(fig)plan.append(fig);panel.append(plan);
       const carry=el('h3',T('Work through the solution','தீர்வைச் செயல்படுத்துக'));carry.className='sc6-work-heading';panel.append(carry);
     }
     item.steps.forEach((s,i)=>stage(s[lang]||s.en,s,i+1,exam,exam&&i===0&&q.exercise==='6.1'?socratesCh6Diagram(item.diagram):null));
-    if(q.figure&&q.figure.placement!=='prompt'&&(!exam||q.figure.placement==='quick'))panel.append(originalFigure());
+    if(q.figure&&q.figure.placement!=='prompt'&&(!exam||q.figure.placement==='quick'))panel.append(placedFigure());
     if(!exam){
       const reason=el('section','','vp-stage');reason.append(el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?')),...q.deep.map(paragraph));panel.append(reason);
       const check=el('section','','vp-stage');check.append(el('h3',T('Look back and verify','மீண்டும் பார்த்துச் சரிபார்க்க')),para(item.checkEn,item.checkTa));panel.append(check);
@@ -101,7 +120,7 @@ function renderSocratesCh6(q,prompt){
       }else{
         note.append(el('p',T('Suggested practice marks and step allocation, not an official marking scheme or prediction.','பரிந்துரைக்கப்பட்ட பயிற்சி மதிப்பெண்களும் படிநிலை ஒதுக்கீடும்; அதிகாரப்பூர்வ மதிப்பீட்டு வழிகாட்டியோ கணிப்போ அல்ல.')));
       }
-      if(/-q(?:1|4)-(?:i|ii)$/.test(q.id)&&q.exercise==='6.3')note.append(el('p',T('Practice allocation for this subpart only; the combined printed question may have different total marks.','இந்த உட்பிரிவுக்கான பயிற்சி ஒதுக்கீடு மட்டும்; முழு அச்சு வினாவிற்கு வேறு மொத்த மதிப்பெண்கள் இருக்கலாம்.')));
+      if(/-q\d+-[a-z0-9-]+$/.test(q.id))note.append(el('p',T('Practice allocation for this subpart only; the combined printed question may have different total marks.','இந்த உட்பிரிவுக்கான பயிற்சி ஒதுக்கீடு மட்டும்; முழு அச்சு வினாவிற்கு வேறு மொத்த மதிப்பெண்கள் இருக்கலாம்.')));
       panel.append(note);
     }
     queueFormulaLayout();
