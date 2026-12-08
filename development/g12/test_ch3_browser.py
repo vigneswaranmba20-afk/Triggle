@@ -139,6 +139,112 @@ def check_source(page, source, lang, width, overflows):
             expect(page.locator('.vp-panel')).to_have_attribute('data-mode', 'exam')
             expect(page.locator('.vp-mark')).to_have_count(5)
             expect(page.locator('#deep')).to_have_count(0)
+        elif source['chapter'] == 6 and source['exercise'] in {'6.1','6.2','6.3'}:
+            toggle = page.locator('.vp-toggle')
+            panel = page.locator('.vp-panel')
+            expect(toggle).to_be_visible()
+            expect(panel).to_have_attribute('data-mode', 'exam')
+            total = int(panel.get_attribute('data-total'))
+            assert total in (2, 3, 5), (qid,total)
+            assert sum(int(m.get_attribute('data-marks')) for m in panel.locator('.vp-mark').all()) == total
+            if qid == 'g12-ch6-ex6.3-q3':
+                assert [int(m.get_attribute('data-marks')) for m in panel.locator('.vp-mark').all()] == [2,1]
+                expect(panel.locator('.vp-key-note a')).to_have_attribute('href', re.compile(r'#page=4
+                page.locator('#deep summary').tap()
+        expect(page.locator('.quick')).to_be_visible()
+        expect(page.locator('.answer')).to_be_visible()
+        expect(page.locator('.quick .katex')).not_to_have_count(0)
+        expect(page.locator('.katex-error')).to_have_count(0)
+        for step, block in zip(page.locator('.prompt > .step').all(), evidence['prompt'], strict=True):
+            parts = re.split(r'«([^»]+)»', block[lang])
+            actual_prose = step.evaluate(
+                """el => {
+                    const c = el.cloneNode(true);
+                    c.querySelectorAll('.katex').forEach(k => k.remove());
+                    return c.textContent.replace(/\\s+/g, '');
+                }"""
+            )
+            assert actual_prose == re.sub(r'\s+', '', ''.join(parts[::2])), (qid, lang, actual_prose)
+            assert step.locator('annotation[encoding="application/x-tex"]').all_text_contents() == parts[1::2] + block['math']
+        if evidence.get('options'):
+            for option, source_option in zip(page.locator('.options .step').all(), evidence['options'], strict=True):
+                parts = re.split(r'«([^»]+)»', source_option[lang])
+                actual_prose = option.evaluate(
+                    """el => {
+                        const c = el.cloneNode(true);
+                        c.querySelectorAll('.katex').forEach(k => k.remove());
+                        return c.textContent.replace(/\\s+/g, '');
+                    }"""
+                )
+                assert actual_prose == re.sub(r'\s+', '', ''.join(parts[::2])), (qid, lang, actual_prose)
+                assert option.locator('annotation').all_text_contents() == parts[1::2] + source_option['math']
+            choices = page.locator('.options button')
+            if source['exercise'] == '3.7' and (key == '8' or (key == '9' and lang == 'ta')):
+                expect(page.locator('.options button:disabled')).to_have_count(4)
+            if (source['exercise'] == '5.6' and key == '6') or (source['exercise'] == '6.10' and key in {'3','4'}):
+                expect(page.locator('.options button:disabled')).to_have_count(4)
+            if source['exercise'] == '5.6' and key == '14':
+                choices.nth(2).tap()
+                expect(choices.nth(2)).to_have_class('good')
+            if source['exercise'] == '4.6' and key == '10':
+                for index in (0, 3):
+                    choices.nth(index).tap()
+                    expect(choices.nth(index)).to_have_class('good')
+            if (source['exercise'], key) in {('9.10', '20'), ('11.6', '10')}:
+                expect(page.locator('.options button:disabled')).to_have_count(4)
+            if source['exercise'] == '12.3' and key == '7':
+                choices.nth(2).tap()
+                expect(choices.nth(2)).to_have_class('good')
+            if source['exercise'] == '7.10':
+                if key == '11':
+                    for index in ((2,) if lang == 'en' else (0, 1, 3)):
+                        choices.nth(index).tap()
+                        expect(choices.nth(index)).to_have_class('good')
+                if key == '15' or (key == '18' and lang == 'ta'):
+                    expect(page.locator('.options button:disabled')).to_have_count(4)
+            if source['exercise'] == '3.7' and key == '1':
+                choices.nth(3).tap()
+                expect(choices.nth(3)).to_have_class('good')
+        if qid in ('g12-ch4-ex4.5-q2-i', 'g12-ch4-ex4.5-q2-ii', 'g12-ch4-ex4.5-q2-iii'):
+            diagram = page.locator('.question-figure img')
+            expect(diagram).to_be_visible()
+            page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
+            assert diagram.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
+            assert '|u|' in diagram.get_attribute('alt')
+        if qid == 'g12-ch3-ex3.6-q2':
+            diagram = page.locator('.question-figure img')
+            expect(diagram).to_be_visible()
+            assert '(2.5, 9.75)' in diagram.get_attribute('alt')
+            assert diagram.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
+            expect(page.locator('.question-figure figcaption')).to_contain_text(
+                'vertical scales' if lang == 'en' else 'செங்குத்து அளவுகோல்கள்',
+            )
+        expect(page.locator('main .meta')).to_contain_text(f"PDF {evidence[lang + 'Page'] + source['pdfOffset']}")
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (width, lang, qid)
+        for formula in page.locator('main .formula:visible').all():
+            if not formula.evaluate('e => e.scrollWidth <= e.clientWidth + 1'):
+                overflows.append((width, lang, qid, formula.locator('annotation').text_content()))
+
+
+if __name__ == '__main__':
+    run(Path(sys.argv[1]).resolve())
+))
+            elif qid in {'g12-ch6-ex6.1-q10','g12-ch6-ex6.2-q3'}:
+                assert total == (5 if qid.endswith('q10') else 2)
+                expect(panel.locator('.vp-key-note a')).to_have_count(0)
+            expect(panel.locator('.katex-error')).to_have_count(0)
+            toggle.locator('[data-mode="detailed"]').tap()
+            expect(panel).to_have_attribute('data-mode','detailed')
+            expect(panel.locator('.vp-mark')).to_have_count(0)
+            expect(panel.locator('.vp-stage').first).to_be_visible()
+            expect(panel.locator('.katex-error')).to_have_count(0)
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (qid,lang,width)
+            for formula in panel.locator('.formula:visible').all():
+                if not formula.evaluate('e => e.scrollWidth <= e.clientWidth + 1'):
+                    overflows.append((width, lang, qid, formula.locator('annotation').text_content()))
+            toggle.locator('[data-mode="exam"]').tap()
+            expect(panel).to_have_attribute('data-mode','exam')
+            expect(page.locator('#deep')).to_have_count(0)
         else:
             expect(page.locator('.vp-toggle')).to_have_count(0)
             if page.locator('#deep').get_attribute('open') is None:
