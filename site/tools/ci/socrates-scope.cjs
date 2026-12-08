@@ -11,7 +11,7 @@ const keysByExercise = {
   '6.1': range(14).filter(n=>n!=='9'),
   '6.2': range(10),
   '6.3': ['1-i','1-ii','2','3','4-i','4-ii','5','6','7','8'],
-  '6.4': range(11),
+  '6.4': ['1','2','3','4','5-i','5-ii','5-iii','6','7','8','9'],
   '6.5': range(7),
 };
 const groups = Object.fromEntries(Object.entries(keysByExercise).map(([ex,keys])=>[ex,keys.map(k=>ex+'-q'+k)]));

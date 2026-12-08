@@ -1210,5 +1210,718 @@ window.SocratesCh6 = {
         ]
       }
     ]
+  },
+  "6.4-q1": {
+    "diagram": null,
+    "planEn": "A straight line is determined by one fixed point and one nonzero direction. The position vector r represents any point on the line. Subtract the fixed position p from r to get the displacement. Its cross product with the given direction is zero exactly when the displacement is parallel to that direction. This removes the parameter and gives the non-parametric equation.",
+    "planTa": "ஒரு நிலைப்புள்ளியும் பூச்சியமற்ற திசை வெக்டரும் ஒரு நேர்க்கோட்டை நிர்ணயிக்கின்றன. r என்பது கோட்டின் ஏதேனும் புள்ளியின் நிலை வெக்டர். அதிலிருந்து நிலைப்புள்ளியின் வெக்டர் p-ஐக் கழித்தால் இடப்பெயர்ச்சி கிடைக்கும். அது கொடுத்த திசைக்கு இணை எனில் அவற்றின் வெக்டர் பெருக்கல் பூச்சியம். இதனால் துணையலகற்ற சமன்பாடு கிடைக்கும்.",
+    "checkEn": "At x=4, y=3, z=−7 all three ratios are zero. Increasing the parameter by one gives (6,−3,0), whose displacement from the fixed point is (2,−6,7).",
+    "checkTa": "x=4, y=3, z=−7 எனில் மூன்று விகிதங்களும் பூச்சியம். துணையலகை ஒன்று அதிகரித்தால் (6,−3,0) கிடைக்கும்; அதன் இடப்பெயர்ச்சி (2,−6,7).",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Identify the fixed position vector and direction vector.",
+        "ta": "நிலை வெக்டரையும் திசை வெக்டரையும் எழுதுக.",
+        "math": [
+          "\\mathbf p=(4,3,-7)",
+          "\\mathbf d=(2,-6,7)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the non-parametric vector equation.",
+        "ta": "துணையலகற்ற வெக்டர் சமன்பாட்டைப் பயன்படுத்துக.",
+        "math": [
+          "(\\mathbf r-\\mathbf p)\\times\\mathbf d=\\mathbf0",
+          "(\\mathbf r-(4,3,-7))\\times(2,-6,7)=\\mathbf0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide the coordinate differences by the respective direction components.",
+        "ta": "ஆய வித்தியாசங்களை அந்தந்த திசைக் கூறுகளால் வகுக்க.",
+        "math": [
+          "\\dfrac{x-4}{2}=\\dfrac{y-3}{-6}=\\dfrac{z+7}{7}"
+        ]
+      }
+    ]
+  },
+  "6.4-q2": {
+    "diagram": null,
+    "planEn": "Parallel lines share a direction, but need not pass through the same point. Set the three ratios of the original line equal to t, then isolate x, y and z. Notice that 8−z=6t means z=8−6t; the direction's third component is negative. Keep that direction and replace the point by (−2,3,4).",
+    "planTa": "இணைகோடுகள் ஒரே திசையைக் கொண்டிருக்கும்; ஒரே புள்ளி வழியாகச் செல்ல வேண்டியதில்லை. கொடுத்த கோட்டின் மூன்று விகிதங்களையும் t-க்கு சமமாக்கி x,y,z-ஐ தனிமைப்படுத்துக. 8−z=6t என்பதால் z=8−6t; மூன்றாம் திசைக் கூறு எதிர்மம். அதே திசையை வைத்துக்கொண்டு (−2,3,4) என்ற புள்ளியைப் பயன்படுத்துக.",
+    "checkEn": "With s=0 the new line passes through (−2,3,4). Its direction vector is identical to that of the given line. Reversing all three direction signs together also gives the same line.",
+    "checkTa": "s=0 எனில் புதிய கோடு (−2,3,4) வழியாகச் செல்கிறது. அதன் திசை கொடுத்த கோட்டின் திசையே. மூன்று திசைக் குறிகளையும் ஒன்றாக மாற்றினாலும் அதே கோடு கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Set the given ratios equal to t and read the direction.",
+        "ta": "கொடுத்த விகிதங்களை t-க்கு சமமாக்கித் திசையைக் காண்க.",
+        "math": [
+          "x=1-4t,\\quad y=-3+5t",
+          "z=8-6t",
+          "\\mathbf d=(-4,5,-6)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the new fixed point in the parametric equation.",
+        "ta": "புதிய நிலைப்புள்ளியைக் கொண்டு துணையலகு சமன்பாட்டை எழுதுக.",
+        "math": [
+          "\\mathbf r=(-2,3,4)+s(-4,5,-6)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Eliminate the parameter to get Cartesian equations.",
+        "ta": "துணையலகை நீக்கி கார்டீசியன் சமன்பாடுகளைப் பெறுக.",
+        "math": [
+          "\\dfrac{x+2}{-4}=\\dfrac{y-3}{5}=\\dfrac{z-4}{-6}"
+        ]
+      }
+    ]
+  },
+  "6.4-q3": {
+    "diagram": null,
+    "planEn": "The line goes through two known points, so subtract the first from the second to find its direction. A point on the line has coordinates depending on one parameter t. On the xz plane the missing coordinate y is zero; on the yz plane the missing coordinate x is zero. Solve each condition separately, then put the resulting parameter into all three coordinates.",
+    "planTa": "இரு புள்ளிகள் வழியாகக் கோடு செல்கிறது. இரண்டாம் புள்ளியிலிருந்து முதலாம் புள்ளியைக் கழித்துத் திசையைக் காண்க. கோட்டின் ஒரு புள்ளியின் ஆயங்கள் t என்ற ஒரே துணையலகைப் பொறுத்தவை. xz தளத்தில் y=0; yz தளத்தில் x=0. ஒவ்வொரு நிபந்தனையையும் தனித்தனியே தீர்த்து கிடைக்கும் துணையலகை மூன்று ஆயங்களிலும் பிரதியிடுக.",
+    "checkEn": "The first intersection has y=0 and the second has x=0. Substituting their coordinates into (x−6)/2=(y−7)/(−3)=(z−4)/5 gives 7/3 and −3 respectively.",
+    "checkTa": "முதல் சந்திப்பில் y=0; இரண்டாம் சந்திப்பில் x=0. அவற்றின் ஆயங்களை (x−6)/2=(y−7)/(−3)=(z−4)/5-ல் பிரதியிட்டால் முறையே 7/3, −3 கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the direction and write the line equation.",
+        "ta": "திசையைக் கண்டு கோட்டின் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "\\mathbf d=(8-6,4-7,9-4)=(2,-3,5)",
+          "x=6+2t,\\quad y=7-3t",
+          "z=4+5t"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For the xz plane, set y=0 and substitute.",
+        "ta": "xz தளத்திற்கு y=0 என வைத்து பிரதியிடுக.",
+        "math": [
+          "7-3t=0\\Rightarrow t=\\dfrac73",
+          "x=6+\\dfrac{14}{3}=\\dfrac{32}{3}",
+          "z=4+\\dfrac{35}{3}=\\dfrac{47}{3}",
+          "P=\\left(\\dfrac{32}{3},0,\\dfrac{47}{3}\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For the yz plane, set x=0 and substitute.",
+        "ta": "yz தளத்திற்கு x=0 என வைத்து பிரதியிடுக.",
+        "math": [
+          "6+2t=0\\Rightarrow t=-3",
+          "y=7+9=16,\\quad z=4-15=-11",
+          "Q=(0,16,-11)"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "March 2026",
+      "question": "34",
+      "marks": 3
+    }
+  },
+  "6.4-q4": {
+    "diagram": null,
+    "planEn": "Direction cosines are the cosines of the angles a line's chosen direction makes with the positive coordinate axes. First find the displacement vector from the first point to the second. Its length is the square root of the sum of squared components. Dividing every component by this length produces a unit vector; its components are the three direction cosines. Use the unscaled direction for the equations of the line.",
+    "planTa": "திசைக்கொசைன்கள் என்பது கோட்டின் தேர்ந்த திசை நேர்ம ஆய அச்சுகளுடன் அமைக்கும் கோணங்களின் கொசைன்கள். முதற்புள்ளியிலிருந்து இரண்டாம் புள்ளிக்கான இடப்பெயர்ச்சியைக் காண்க. கூறுகளின் வர்க்கக் கூட்டுத்தொகையின் வர்க்கமூலம் அதன் நீளம். ஒவ்வொரு கூறையும் நீளத்தால் வகுத்தால் அலகு வெக்டர் கிடைக்கும்; அதன் மூன்று கூறுகளே திசைக்கொசைன்கள். கோட்டுச் சமன்பாட்டிற்கு தொடக்கத் திசை வெக்டரைப் பயன்படுத்துக.",
+    "checkEn": "The squared direction cosines sum to (4+9+36)/49=1. The vector equation gives the two stated points at t=0 and t=1. The opposite direction has all three cosines negated.",
+    "checkTa": "திசைக்கொசைன்களின் வர்க்கக் கூட்டுத்தொகை (4+9+36)/49=1. t=0, t=1 எனில் கொடுத்த இரு புள்ளிகளும் கிடைக்கும். எதிர்த்திசையில் மூன்று திசைக்கொசைன்களின் குறிகளும் மாறும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Subtract the first point from the second.",
+        "ta": "இரண்டாம் புள்ளியிலிருந்து முதற்புள்ளியைக் கழிக்க.",
+        "math": [
+          "\\mathbf d=(7-5,9-6,13-7)=(2,3,6)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the magnitude.",
+        "ta": "எண்ணளவைக் காண்க.",
+        "math": [
+          "|\\mathbf d|=\\sqrt{2^2+3^2+6^2}=7"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Normalize to obtain direction cosines.",
+        "ta": "அலகு வெக்டராக்கித் திசைக்கொசைன்களைக் காண்க.",
+        "math": [
+          "(l,m,n)=\\left(\\dfrac27,\\dfrac37,\\dfrac67\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the parametric vector equation.",
+        "ta": "துணையலகு வெக்டர் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "\\mathbf r=(5,6,7)+t(2,3,6)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the equivalent Cartesian equations.",
+        "ta": "சமமான கார்டீசியன் சமன்பாடுகளை எழுதுக.",
+        "math": [
+          "\\dfrac{x-5}{2}=\\dfrac{y-6}{3}=\\dfrac{z-7}{6}"
+        ]
+      }
+    ]
+  },
+  "6.4-q5-i": {
+    "diagram": null,
+    "planEn": "Only the two direction vectors affect the angle between lines. A line can be traced in either direction, so we use the absolute dot product to obtain the smaller angle, from 0° to 90°. If one direction is the negative of the other, the lines are parallel. There is no strictly acute angle in that case. The suggested marks apply only to this subpart.",
+    "planTa": "கோடுகளுக்கு இடையிலான கோணத்தை அவற்றின் திசை வெக்டர்கள் மட்டுமே நிர்ணயிக்கின்றன. ஒரு கோட்டில் இரு திசைகளிலும் செல்லலாம்; 0° முதல் 90° வரையிலான சிறிய கோணத்திற்கு திசையிலிப் பெருக்கலின் தனிமதிப்பைப் பயன்படுத்துக. ஒரு திசை மற்றொன்றின் எதிர்மம் எனில் கோடுகள் இணையானவை; இங்கு குறுங்கோணம் இல்லை. பரிந்துரைத்த மதிப்பெண்கள் இந்த உட்பிரிவிற்கு மட்டும்.",
+    "checkEn": "The directions are opposite, not perpendicular. Their dot product is −9; their lengths are both 3. The absolute cosine is 1.",
+    "checkTa": "திசைகள் எதிர்த்திசையானவை; செங்குத்தானவை அல்ல. திசையிலிப் பெருக்கல் −9; இரு நீளங்களும் 3. கொசைனின் தனிமதிப்பு 1.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read the parameter coefficients as the directions.",
+        "ta": "துணையலகுக் கெழுக்களிலிருந்து திசைகளைப் பெறுக.",
+        "math": [
+          "\\mathbf u=(1,2,-2)",
+          "\\mathbf v=(-1,-2,2)=-\\mathbf u"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the smaller angle between unoriented lines.",
+        "ta": "கோடுகளுக்கு இடையிலான சிறிய கோணத்தைக் காண்க.",
+        "math": [
+          "\\cos\\theta=\\dfrac{|{-9}|}{3\\cdot3}=1",
+          "\\theta=0^\\circ"
+        ]
+      }
+    ]
+  },
+  "6.4-q5-ii": {
+    "diagram": null,
+    "planEn": "The denominators of the first line's coordinate ratios are its direction components. The coefficients of t in the second line provide its direction. To calculate the smaller angle between the two lines, use the absolute dot product divided by both vector lengths. Position vectors do not affect this angle. The suggested marks apply only to this subpart.",
+    "planTa": "முதலாம் கோட்டின் ஆய விகிதப் பகுதிகள் அதன் திசைக் கூறுகள். இரண்டாம் கோட்டின் t-ன் கெழுக்கள் அதன் திசையைக் கொடுக்கின்றன. சிறிய கோணத்திற்கு திசையிலிப் பெருக்கலின் தனிமதிப்பை இரு வெக்டர் நீளங்களின் பெருக்கலால் வகுக்க. நிலை வெக்டர்கள் கோணத்தை மாற்றாது. பரிந்துரைத்த மதிப்பெண்கள் இந்த உட்பிரிவிற்கு மட்டும்.",
+    "checkEn": "The computed cosine √3/2 is between zero and one and corresponds to 30°. The result remains 30° if either direction is reversed.",
+    "checkTa": "கிடைத்த கொசைன் √3/2 என்பது பூச்சியத்திற்கும் ஒன்றிற்கும் இடையில் உள்ளது; அது 30°-க்கு உரியது. ஒரு திசையை மாற்றினாலும் முடிவு 30°.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Identify the two direction vectors.",
+        "ta": "இரு திசை வெக்டர்களைக் காண்க.",
+        "math": [
+          "\\mathbf u=(3,4,5)",
+          "\\mathbf v=(2,1,1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the dot product and both lengths.",
+        "ta": "திசையிலிப் பெருக்கலையும் இரு நீளங்களையும் காண்க.",
+        "math": [
+          "\\mathbf u\\cdot\\mathbf v=6+4+5=15",
+          "|\\mathbf u|=\\sqrt{50},\\quad|\\mathbf v|=\\sqrt6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute into the angle formula.",
+        "ta": "கோணச் சூத்திரத்தில் பிரதியிடுக.",
+        "math": [
+          "\\cos\\theta=\\dfrac{15}{\\sqrt{50}\\sqrt6}=\\dfrac{\\sqrt3}{2}",
+          "\\theta=\\dfrac\\pi6=30^\\circ"
+        ]
+      }
+    ]
+  },
+  "6.4-q5-iii": {
+    "diagram": null,
+    "planEn": "The coefficients multiplying x, y and z are not the direction ratios themselves. If 2x=3y=−z=t, then x=t/2, y=t/3 and z=−t. Scale the resulting fractions by a common nonzero factor. Do the same for the other line, then test the dot product. The question says acute angle, but the actual angle is a right angle. The suggested marks apply only to this subpart.",
+    "planTa": "x,y,z-ஐப் பெருக்கும் கெழுக்கள் நேரடியாகத் திசை விகிதங்கள் அல்ல. 2x=3y=−z=t எனில் x=t/2, y=t/3, z=−t. பின்னக் கூறுகளைப் பொதுவான பூச்சியமற்ற எண்ணால் பெருக்குக. மற்ற கோட்டிற்கும் அவ்வாறே செய்து திசையிலிப் பெருக்கலைக் காண்க. வினாவில் குறுங்கோணம் கேட்டாலும் உண்மையில் செங்கோணம் கிடைக்கும். பரிந்துரைத்த மதிப்பெண்கள் இந்த உட்பிரிவிற்கு மட்டும்.",
+    "checkEn": "Both equations include the origin, and the nonzero directions have dot product zero. Thus the lines really intersect at a right angle.",
+    "checkTa": "இரு கோடுகளும் ஆதி வழியாகச் செல்கின்றன. பூச்சியமற்ற திசைகளின் திசையிலிப் பெருக்கல் பூச்சியம்; எனவே அவை செங்கோணத்தில் சந்திக்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read and scale the direction ratios from both equalities.",
+        "ta": "இரு சமனிகளிலிருந்து திசை விகிதங்களைக் கண்டு அளவுமாற்றுக.",
+        "math": [
+          "\\mathbf u\\propto\\left(\\dfrac12,\\dfrac13,-1\\right)",
+          "\\mathbf u=(3,2,-6)",
+          "\\mathbf v\\propto\\left(\\dfrac16,-1,-\\dfrac14\\right)",
+          "\\mathbf v=(2,-12,-3)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the dot product and conclude.",
+        "ta": "திசையிலிப் பெருக்கலைக் கண்டு முடிவை எழுதுக.",
+        "math": [
+          "\\mathbf u\\cdot\\mathbf v=6-24+18=0",
+          "\\theta=\\dfrac\\pi2=90^\\circ"
+        ]
+      }
+    ]
+  },
+  "6.4-q6": {
+    "diagram": null,
+    "planEn": "The middle letter in ∠ABC is B, the vertex. Both vectors must begin at B, so use BA and BC. Subtract the coordinates of B from A and from C. Their dot product equals the product of the lengths times the cosine of the included angle. A zero dot product of nonzero vectors proves a right angle.",
+    "planTa": "∠ABC-ல் நடு எழுத்து B என்பது கோணத்தின் முனை. இரு வெக்டர்களும் B-இல் தொடங்க வேண்டும்; BA, BC பயன்படுத்துக. A மற்றும் C-ன் ஆயங்களிலிருந்து B-ன் ஆயங்களைக் கழிக்க. அவற்றின் திசையிலிப் பெருக்கல் நீளங்களின் பெருக்கல் × இடைப்பட்ட கோணத்தின் கொசைன். பூச்சியமற்ற வெக்டர்களின் திசையிலிப் பெருக்கல் பூச்சியம் எனில் செங்கோணம்.",
+    "checkEn": "BA and BC each have length 3. Their dot product is zero, so cos θ=0 and θ=90°.",
+    "checkTa": "BA, BC இரண்டின் நீளமும் 3. அவற்றின் திசையிலிப் பெருக்கல் பூச்சியம்; எனவே cos θ=0, θ=90°.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Form both vectors from vertex B.",
+        "ta": "B என்ற முனையிலிருந்து இரு வெக்டர்களைக் காண்க.",
+        "math": [
+          "\\overrightarrow{BA}=(1,2,-2)",
+          "\\overrightarrow{BC}=(-2,2,1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Take the dot product and obtain the angle.",
+        "ta": "திசையிலிப் பெருக்கலால் கோணத்தைக் காண்க.",
+        "math": [
+          "\\overrightarrow{BA}\\cdot\\overrightarrow{BC}=-2+4-2=0",
+          "\\angle ABC=90^\\circ"
+        ]
+      }
+    ]
+  },
+  "6.4-q7": {
+    "diagram": null,
+    "planEn": "Two lines are parallel if their nonzero direction vectors are proportional. Subtract the endpoints of each line to get those directions. The same scalar multiplier must work for all three components. The y components are 3 and 1, so we know the multiplier without dividing by unknown components. Use the x and z components to solve the two unknowns.",
+    "planTa": "பூச்சியமற்ற திசை வெக்டர்கள் விகிதத்தில் இருந்தால் இரு கோடுகளும் இணையானவை. ஒவ்வொரு கோட்டின் முனைப்புள்ளிகளின் ஆயங்களைக் கழித்துத் திசைகளைக் காண்க. மூன்று கூறுகளுக்கும் ஒரே மடங்கு பொருந்த வேண்டும். y கூறுகள் 3 மற்றும் 1 என்பதால் தெரியாத கூறுகளால் வகுக்காமல் மடங்கைக் காணலாம். x,z கூறுகளிலிருந்து இரு தெரியாத மதிப்புகளைக் காண்க.",
+    "checkEn": "At a=18, b=2/3, the first direction is (15,3,−5) and the second is (5,1,−5/3); the first is exactly three times the second.",
+    "checkTa": "a=18, b=2/3 எனில் முதல் திசை (15,3,−5), இரண்டாவது (5,1,−5/3); முதலாவது இரண்டாமதன் மூன்று மடங்கு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Subtract endpoints to obtain direction vectors.",
+        "ta": "முனைப்புள்ளிகளைக் கழித்துத் திசை வெக்டர்களைக் காண்க.",
+        "math": [
+          "\\mathbf u=(a-3,3,-5)",
+          "\\mathbf v=(5,1,-b-1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the second components to find the common factor.",
+        "ta": "இரண்டாம் கூறுகளிலிருந்து பொது மடங்கைக் காண்க.",
+        "math": [
+          "\\mathbf u=k\\mathbf v,\\quad 3=k(1)",
+          "k=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Equate the first and third components and solve.",
+        "ta": "முதல் மற்றும் மூன்றாம் கூறுகளைச் சமப்படுத்தித் தீர்க்க.",
+        "math": [
+          "a-3=3(5)\\Rightarrow a=18",
+          "-5=3(-b-1)\\Rightarrow b=\\dfrac23"
+        ]
+      }
+    ]
+  },
+  "6.4-q8": {
+    "diagram": null,
+    "planEn": "Set the ratios in each line to a separate parameter. The first equation gives y=2−5t and z=1+t. The second gives y=2ms−1/2 and z=1+3s. For perpendicular directions, the dot product must be zero. In three dimensions, perpendicular directions alone do not guarantee that two lines intersect: they may be skew. We retain this mathematical distinction.",
+    "planTa": "ஒவ்வொரு கோட்டின் விகிதங்களையும் தனித்துணையலகிற்குச் சமமாக்குக. முதலில் y=2−5t, z=1+t கிடைக்கும். இரண்டாவதில் y=2ms−1/2, z=1+3s. திசைகள் செங்குத்து எனில் திசையிலிப் பெருக்கல் பூச்சியம். முப்பரிமாண வெளியில் திசைகள் செங்குத்தாக இருந்தாலும் கோடுகள் சந்திக்காமல் இருக்கலாம்; அவை ஒரு தளம் அமையாத கோடுகளாக இருக்கலாம்.",
+    "checkEn": "At m=1 the x and z coordinates agree only at t=−3/4 and s=−1/4. The y coordinates are 23/4 and −1, so the lines do not meet. The expected direction-orthogonality answer is m=1; intersecting perpendicular lines are impossible here.",
+    "checkTa": "m=1 எனில் x,z ஆயங்கள் t=−3/4, s=−1/4-இல் மட்டுமே சமம். y ஆயங்கள் 23/4, −1 என்பதால் கோடுகள் சந்திக்காது. திசைகளின் செங்குத்து நிபந்தனைக்கான விடை m=1; சந்தித்துச் செங்குத்தாகும் கோடுகள் இங்கு இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Convert both ratios to parametric coordinates.",
+        "ta": "இரு விகிதங்களையும் துணையலகு ஆயங்களாக மாற்றுக.",
+        "math": [
+          "x=5+(5m+2)t,\\quad y=2-5t",
+          "z=1+t",
+          "x=s,\\quad y=2ms-\\dfrac12",
+          "z=1+3s"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Read directions and set their dot product equal to zero.",
+        "ta": "திசைகளைக் கண்டு திசையிலிப் பெருக்கலை பூச்சியமாக்குக.",
+        "math": [
+          "\\mathbf u=(5m+2,-5,1)",
+          "\\mathbf v=(1,2m,3)",
+          "\\mathbf u\\cdot\\mathbf v=5m+2-10m+3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve for orthogonal directions.",
+        "ta": "செங்குத்துத் திசைகளுக்குத் தீர்க்க.",
+        "math": [
+          "5-5m=0\\Rightarrow m=1"
+        ]
+      }
+    ]
+  },
+  "6.4-q9": {
+    "diagram": null,
+    "planEn": "Collinear points lie on one straight line. Choose A as the common starting point and calculate AB and AC by subtracting coordinates. If one nonzero vector is a scalar multiple of the other, both point along the same line, even if their directions are opposite. The sign of the multiplier tells us on which side of A the points lie.",
+    "planTa": "ஒரு கோட்டமைப் புள்ளிகள் ஒரே நேர்க்கோட்டில் அமையும். A-வை பொதுத் தொடக்கப்புள்ளியாகக் கொண்டு ஆயங்களைக் கழித்து AB, AC வெக்டர்களைக் காண்க. ஒரு பூச்சியமற்ற வெக்டர் மற்றொன்றின் மடங்கு எனில் எதிர்த்திசையாக இருந்தாலும் இரண்டும் ஒரே கோட்டில் அமையும். மடங்கின் குறி A-வின் எந்தப் பக்கத்தில் புள்ளி உள்ளது என்பதைக் காட்டுகிறது.",
+    "checkEn": "AC=−2AB means C lies on the opposite side of A from B and is twice as far away. All three coordinate ratios give the same factor −2.",
+    "checkTa": "AC=−2AB என்பதால் C, B-க்கு எதிர்ப்பக்கத்தில் A-இலிருந்து இரு மடங்கு தொலைவில் உள்ளது. மூன்று ஆய விகிதங்களும் ஒரே மடங்கு −2-ஐத் தருகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find AB by subtracting the coordinates of A from B.",
+        "ta": "B-ன் ஆயங்களிலிருந்து A-ன் ஆயங்களைக் கழித்து AB-ஐக் காண்க.",
+        "math": [
+          "\\overrightarrow{AB}=(-1-2,4-3,5-4)",
+          "\\overrightarrow{AB}=(-3,1,1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find AC using the same starting point.",
+        "ta": "அதே தொடக்கப்புள்ளியிலிருந்து AC-ஐக் காண்க.",
+        "math": [
+          "\\overrightarrow{AC}=(8-2,1-3,2-4)",
+          "\\overrightarrow{AC}=(6,-2,-2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compare the vectors and conclude collinearity.",
+        "ta": "வெக்டர்களை ஒப்பிட்டு ஒரே கோட்டில் அமைவதை நிறுவுக.",
+        "math": [
+          "\\overrightarrow{AC}=-2\\overrightarrow{AB}"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "June 2025",
+      "question": "36",
+      "marks": 3
+    }
+  },
+  "6.5-q1": {
+    "diagram": null,
+    "planEn": "We need a direction perpendicular to two given directions, and a line through (5,2,8). The cross product of two nonparallel vectors gives a vector perpendicular to both. Scaling it by any nonzero number does not change its line direction. Use that direction and the required point. In 3D orthogonal directions do not automatically imply that the lines meet.",
+    "planTa": "கொடுத்த இரு திசைகளுக்கும் செங்குத்தான திசையும் (5,2,8) வழியாகச் செல்லும் கோடும் தேவை. இணை அல்லாத இரு வெக்டர்களின் வெக்டர் பெருக்கல் இரண்டிற்கும் செங்குத்தானது. பூச்சியமற்ற எண்ணால் அளவுமாற்றினாலும் கோட்டின் திசை மாறாது. அந்தத் திசையையும் கேட்கப்பட்ட புள்ளியையும் பயன்படுத்துக. வெளியில் செங்குத்துத் திசைகள் கோடுகள் சந்திப்பதை உறுதி செய்யாது.",
+    "checkEn": "The direction (2,1,−2) has dot products 4−2−2=0 and 2+2−4=0 with the given directions. It passes through the required point. The canonical solution also checks that it intersects neither given line; orthogonality is directional here.",
+    "checkTa": "(2,1,−2) என்ற திசையின் கொடுத்த திசைகளுடனான திசையிலிப் பெருக்கல்கள் 4−2−2=0, 2+2−4=0. கோடு கேட்ட புள்ளி வழியாகச் செல்கிறது. கொடுத்த இரு கோடுகளையும் இது சந்திக்காது; இங்கு செங்குத்து என்பது திசை சார்ந்தது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Extract the two given direction vectors.",
+        "ta": "கொடுத்த இரு திசை வெக்டர்களைக் காண்க.",
+        "math": [
+          "\\mathbf u=(2,-2,1)",
+          "\\mathbf v=(1,2,2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute their cross product and simplify the direction.",
+        "ta": "வெக்டர் பெருக்கலைக் கண்டு திசையை எளிமைப்படுத்துக.",
+        "math": [
+          "\\mathbf u\\times\\mathbf v=(-4-2,1-4,4+2)",
+          "=(-6,-3,6)",
+          "\\mathbf d=(2,1,-2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the parametric vector equation through the point.",
+        "ta": "கொடுத்த புள்ளி வழியான துணையலகு வெக்டர் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "\\mathbf r=(5,2,8)+t(2,1,-2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Obtain the Cartesian equations.",
+        "ta": "கார்டீசியன் சமன்பாடுகளைப் பெறுக.",
+        "math": [
+          "\\dfrac{x-5}{2}=y-2=\\dfrac{z-8}{-2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check the new direction is orthogonal to both directions.",
+        "ta": "புதிய திசை இரு திசைகளுக்கும் செங்குத்து எனச் சரிபார்க்க.",
+        "math": [
+          "\\mathbf d\\cdot\\mathbf u=4-2-2=0",
+          "\\mathbf d\\cdot\\mathbf v=2+2-4=0"
+        ]
+      }
+    ]
+  },
+  "6.5-q2": {
+    "diagram": null,
+    "planEn": "Skew lines are nonparallel lines that do not intersect. Pick a point on each line, p and q, and call their directions u and v. The cross product n=u×v is perpendicular to both directions. If (q−p)·n is nonzero, the connector cannot lie in the plane spanned by the two directions; the lines are skew. The shortest distance is the magnitude of the connector's projection onto the unit normal.",
+    "planTa": "ஒரு தளம் அமையாத கோடுகள் இணையாகவும் இருக்காது, சந்திக்கவும் செய்யாது. இரு கோடுகளிலும் p,q என்ற புள்ளிகளைத் தேர்ந்து அவற்றின் திசைகளை u,v என்க. n=u×v இரு திசைகளுக்கும் செங்குத்தானது. (q−p)·n பூச்சியமல்ல எனில் இணைப்பு வெக்டர் இரு திசைகள் அமைக்கும் தளத்தில் இல்லை; கோடுகள் ஒரு தளம் அமையாதவை. அலகு செங்குத்து வெக்டரின் திசையில் இணைப்பு வெக்டரின் வீழலின் எண்ணளவே மீச்சிறு தொலைவு.",
+    "checkEn": "The numerator is |−7|=7 and the normal length is √5. Changing the order of the lines reverses the signed projection but leaves the distance unchanged.",
+    "checkTa": "தொகுதி |−7|=7; செங்குத்து வெக்டரின் நீளம் √5. கோடுகளின் வரிசையை மாற்றினால் வீழலின் குறி மாறும்; தொலைவு மாறாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read the points and directions; find the normal.",
+        "ta": "புள்ளிகளையும் திசைகளையும் கண்டு செங்குத்து வெக்டரைக் காண்க.",
+        "math": [
+          "\\mathbf p=(6,1,2),\\quad\\mathbf q=(3,2,-2)",
+          "\\mathbf u=(1,2,-3),\\quad\\mathbf v=(2,4,-5)",
+          "\\mathbf n=\\mathbf u\\times\\mathbf v=(2,-1,0)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Test the connector's scalar product with the normal.",
+        "ta": "இணைப்பு வெக்டரின் செங்குத்து வெக்டருடனான திசையிலிப் பெருக்கலைக் காண்க.",
+        "math": [
+          "\\mathbf w=\\mathbf q-\\mathbf p=(-3,1,-4)",
+          "\\mathbf w\\cdot\\mathbf n=-6-1=-7\\ne0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The lines are skew; calculate their shortest distance.",
+        "ta": "கோடுகள் ஒரு தளம் அமையாதவை; மீச்சிறு தொலைவைக் காண்க.",
+        "math": [
+          "D=\\dfrac{|\\mathbf w\\cdot\\mathbf n|}{|\\mathbf n|}",
+          "D=\\dfrac7{\\sqrt{2^2+(-1)^2}}=\\dfrac7{\\sqrt5}"
+        ]
+      }
+    ]
+  },
+  "6.5-q3": {
+    "diagram": null,
+    "planEn": "Intersecting lines share a point, so all three coordinates must agree for some pair of parameters. Use s for the first line and t for the second. The x and z equations contain no m, so solve them first. Then use the y equality to determine m. A solution of just two equations is not enough to prove a 3D intersection.",
+    "planTa": "சந்திக்கும் கோடுகளுக்கு ஒரு பொதுப்புள்ளி உண்டு. எனவே ஏதேனும் இரு துணையலகு மதிப்புகளில் மூன்று ஆயங்களும் சமமாக வேண்டும். முதல் கோட்டிற்கு s, இரண்டாவதற்கு t என்க. x,z சமன்பாடுகளில் m இல்லை; முதலில் அவற்றைத் தீர்க்க. பின்னர் y சமத்துவத்தால் m-ஐக் காண்க. இரு சமன்பாடுகள் மட்டும் முப்பரிமாணச் சந்திப்பை நிரூபிக்காது.",
+    "checkEn": "With s=−3/2, t=−5 and m=9/2, both lines give the same point (−2,−11/2,−5). Thus all three coordinates agree.",
+    "checkTa": "s=−3/2, t=−5, m=9/2 எனில் இரு கோடுகளும் (−2,−11/2,−5) என்ற ஒரே புள்ளியைக் கொடுக்கின்றன. எனவே மூன்று ஆயங்களும் சமம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write independent parametric coordinates.",
+        "ta": "தனித்தனி துணையலகு ஆயங்களை எழுதுக.",
+        "math": [
+          "L_1:(1+2s,-1+3s,1+4s)",
+          "L_2:(3+t,m+2t,t)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Equate x and z and solve for s and t.",
+        "ta": "x,z ஆயங்களைச் சமப்படுத்தி s,t-ஐத் தீர்க்க.",
+        "math": [
+          "1+2s=3+t,\\quad t=1+4s",
+          "1+2s=4+4s",
+          "s=-\\dfrac32,\\quad t=-5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Equate y coordinates to determine m.",
+        "ta": "y ஆயங்களைச் சமப்படுத்தி m-ஐக் காண்க.",
+        "math": [
+          "-1+3s=m+2t",
+          "-\\dfrac{11}{2}=m-10",
+          "m=\\dfrac92"
+        ]
+      }
+    ]
+  },
+  "6.5-q4": {
+    "diagram": null,
+    "planEn": "Some Cartesian line equations specify a fixed coordinate separately because the direction component is zero. The first line has z=1 and the second has y=2. Write each line using its own parameter. Equate the fixed-coordinate equations first, then verify the remaining x coordinates; that final check proves intersection rather than merely suggesting it.",
+    "planTa": "சில கார்டீசியன் கோட்டுச் சமன்பாடுகளில் ஒரு திசைக் கூறு பூச்சியமாக இருப்பதால் அந்த ஆயம் தனியே நிலையாகக் கொடுக்கப்படும். முதலாம் கோட்டில் z=1; இரண்டாம் கோட்டில் y=2. ஒவ்வொரு கோட்டையும் தனித்துணையலகில் எழுதுக. நிலையான ஆயங்களின் சமன்பாடுகளை முதலில் சமப்படுத்தி, பின்னர் x ஆயங்களைச் சரிபார்க்க. அச்சரிபார்ப்பு சந்திப்பை உறுதி செய்கிறது.",
+    "checkEn": "The values s=1 and t=0 give x=6, y=2, z=1 on both lines. This point satisfies both original sets of equations.",
+    "checkTa": "s=1, t=0 எனில் இரு கோடுகளிலும் x=6, y=2, z=1. இப்புள்ளி கொடுத்த இரு சமன்பாட்டுத் தொகுப்புகளையும் நிறைவு செய்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Convert each line to parametric coordinates.",
+        "ta": "ஒவ்வொரு கோட்டையும் துணையலகு ஆயங்களாக மாற்றுக.",
+        "math": [
+          "L_1:(3+3s,3-s,1)",
+          "L_2:(6+2t,2,1+3t)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Equate z and y to find both parameters.",
+        "ta": "z,y ஆயங்களைச் சமப்படுத்தி இரு துணையலகுகளையும் காண்க.",
+        "math": [
+          "1=1+3t\\Rightarrow t=0",
+          "3-s=2\\Rightarrow s=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Verify the x coordinates and state the intersection.",
+        "ta": "x ஆயங்களைச் சரிபார்த்து சந்திப்புப் புள்ளியை எழுதுக.",
+        "math": [
+          "3+3(1)=6+2(0)=6",
+          "P=(6,2,1)"
+        ]
+      }
+    ]
+  },
+  "6.5-q5": {
+    "diagram": null,
+    "planEn": "The lines are given as chains of equalities. Set each chain equal to its own parameter, isolate the coordinates and read the fixed point and direction. Multiply fractional direction components by a common factor to simplify arithmetic. Use the cross product and the connector's scalar projection to establish skewness and find the distance.",
+    "planTa": "கோடுகள் தொடர் சமனிகளாகக் கொடுக்கப்பட்டுள்ளன. ஒவ்வொரு தொடரையும் தனித்துணையலகிற்கு சமப்படுத்தி ஆயங்களைத் தனிமைப்படுத்துக. நிலைப்புள்ளியையும் திசையையும் காண்க. பின்னத் திசைக் கூறுகளைப் பொதுக் காரணியால் பெருக்கி எளிமைப்படுத்துக. வெக்டர் பெருக்கலையும் இணைப்பு வெக்டரின் திசையிலி வீழலையும் கொண்டு கோடுகள் ஒரு தளம் அமையாதவை என நிறுவித் தொலைவைக் காண்க.",
+    "checkEn": "The vector (2,−3,6) is perpendicular to both directions and has length 7. Its dot product with (1,−2,1) is 14. The projection length is therefore 2, independent of the scale used for the normal.",
+    "checkTa": "(2,−3,6) இரு திசைகளுக்கும் செங்குத்தானது; நீளம் 7. (1,−2,1) உடனான திசையிலிப் பெருக்கல் 14. எனவே வீழல் நீளம் 2; செங்குத்து வெக்டரின் அளவுமாற்றத்தைப் பொறுத்ததல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Obtain base points and integer direction vectors.",
+        "ta": "அடிப்புள்ளிகளையும் முழுஎண் கூறுகள் கொண்ட திசை வெக்டர்களையும் காண்க.",
+        "math": [
+          "L_1:\\left(-1+s,\\dfrac{s}{2},-\\dfrac{s}{12}\\right)",
+          "L_2:\\left(t,t-2,1+\\dfrac{t}{6}\\right)",
+          "\\mathbf p=(-1,0,0),\\quad\\mathbf q=(0,-2,1)",
+          "\\mathbf u=(12,6,-1),\\quad\\mathbf v=(6,6,1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute and simplify the cross product.",
+        "ta": "வெக்டர் பெருக்கலைக் கண்டு எளிமைப்படுத்துக.",
+        "math": [
+          "\\mathbf u\\times\\mathbf v=(12,-18,36)",
+          "\\mathbf n=(2,-3,6)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check skewness using the triple product.",
+        "ta": "திசையிலி முப்பெருக்கலால் கோடுகள் ஒரு தளம் அமையாதவை என நிறுவுக.",
+        "math": [
+          "\\mathbf w=\\mathbf q-\\mathbf p=(1,-2,1)",
+          "\\mathbf w\\cdot\\mathbf n=2+6+6=14\\ne0"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Find the normal length and the shortest distance.",
+        "ta": "செங்குத்து வெக்டரின் நீளத்தையும் மீச்சிறு தொலைவையும் காண்க.",
+        "math": [
+          "|\\mathbf n|=\\sqrt{4+9+36}=7",
+          "D=\\dfrac{|\\mathbf w\\cdot\\mathbf n|}{|\\mathbf n|}=\\dfrac{14}{7}=2"
+        ]
+      }
+    ]
+  },
+  "6.5-q6": {
+    "diagram": null,
+    "planEn": "A parallel line through a new point has the same direction vector as the original line. To find the shortest distance, draw a connector from the new point to any point on the original line. Together with the common direction it forms a parallelogram. The cross-product magnitude is its area, equal to base length times perpendicular height. Dividing by the direction length gives the required height.",
+    "planTa": "புதிய புள்ளி வழியாகச் செல்லும் இணைகோட்டின் திசை வெக்டர் கொடுத்த கோட்டின் திசையே. மீச்சிறு தொலைவிற்கு புதிய புள்ளியிலிருந்து கொடுத்த கோட்டின் ஒரு புள்ளியை இணைக்க. இணைப்பு வெக்டரும் பொது திசையும் இணைகரத்தை உருவாக்குகின்றன. வெக்டர் பெருக்கலின் எண்ணளவு அதன் பரப்பு, அதாவது அடிப்பக்க நீளம் × செங்குத்து உயரம். திசை நீளத்தால் வகுத்தால் உயரம் கிடைக்கும்.",
+    "checkEn": "The cross product (−3,−5,−7) has magnitude √83. Its dot product with the common direction (1,−2,1) is −3+10−7=0, confirming perpendicularity. The distance is √83/√6.",
+    "checkTa": "(−3,−5,−7) என்ற வெக்டர் பெருக்கலின் எண்ணளவு √83. பொதுத் திசை (1,−2,1) உடனான திசையிலிப் பெருக்கல் −3+10−7=0; செங்குத்து உறுதியாகிறது. தொலைவு √83/√6.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read the original point and common direction.",
+        "ta": "தொடக்கப் புள்ளியையும் பொது திசையையும் காண்க.",
+        "math": [
+          "\\mathbf p=(2,3,-1),\\quad\\mathbf d=(1,-2,1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the parallel line through the new point.",
+        "ta": "புதிய புள்ளி வழியான இணைகோட்டுச் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "\\mathbf q=(-1,2,1)",
+          "\\mathbf r=(-1,2,1)+s(1,-2,1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find a connector and cross it with the common direction.",
+        "ta": "இணைப்பு வெக்டரைக் கண்டு பொதுத் திசையுடன் வெக்டர் பெருக்கல் செய்க.",
+        "math": [
+          "\\mathbf w=\\mathbf p-\\mathbf q=(3,1,-2)",
+          "\\mathbf w\\times\\mathbf d=(-3,-5,-7)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the cross-product and direction lengths.",
+        "ta": "வெக்டர் பெருக்கல் மற்றும் திசை வெக்டரின் நீளங்களைக் காண்க.",
+        "math": [
+          "|\\mathbf w\\times\\mathbf d|=\\sqrt{9+25+49}=\\sqrt{83}",
+          "|\\mathbf d|=\\sqrt{1+4+1}=\\sqrt6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide the area by the base length.",
+        "ta": "பரப்பை அடிப்பக்க நீளத்தால் வகுக்க.",
+        "math": [
+          "D=\\dfrac{|\\mathbf w\\times\\mathbf d|}{|\\mathbf d|}=\\dfrac{\\sqrt{83}}{\\sqrt6}"
+        ]
+      }
+    ]
+  },
+  "6.5-q7": {
+    "diagram": null,
+    "planEn": "The foot H is an unknown point on the given line. Therefore write its coordinates using a parameter t rather than treating three coordinates as independent unknowns. The segment PH is perpendicular to the given line, so its dot product with that line's direction is zero. Solving this one equation gives H. Then the perpendicular line passes through P and H, so use PH as its direction.",
+    "planTa": "செங்குத்தின் அடி H கொடுத்த கோட்டின் மீது உள்ள தெரியாத புள்ளி. எனவே மூன்று ஆயங்களைத் தனித்தனி தெரியாத மதிப்புகளாகக் கொள்ளாமல் t என்ற துணையலகில் எழுதுக. PH கோட்டுத்துண்டு கொடுத்த கோட்டிற்குச் செங்குத்து; அதன் திசை வெக்டருடனான திசையிலிப் பெருக்கல் பூச்சியம். இந்த ஒரு சமன்பாட்டைத் தீர்த்தால் H கிடைக்கும். செங்குத்துக் கோடு P,H வழியாகச் செல்வதால் PH-ஐத் திசையாகப் பயன்படுத்துக.",
+    "checkEn": "Substituting H=(1,6,0) into the given ratios gives 1 in every case. Also PH=(−4,2,−2), and PH·(2,3,−1)=−8+6+2=0. Both the incidence and perpendicularity conditions hold.",
+    "checkTa": "H=(1,6,0)-ஐக் கொடுத்த விகிதங்களில் பிரதியிட்டால் மூன்றிலும் 1 கிடைக்கும். மேலும் PH=(−4,2,−2), PH·(2,3,−1)=−8+6+2=0. கோட்டில் அமைதலும் செங்குத்து நிபந்தனையும் நிறைவேறுகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write a general point H on the given line.",
+        "ta": "கொடுத்த கோட்டில் பொதுப்புள்ளி H-ஐ எழுதுக.",
+        "math": [
+          "P=(5,4,2),\\quad\\mathbf d=(2,3,-1)",
+          "H=(-1+2t,3+3t,1-t)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract P from H to obtain PH.",
+        "ta": "H-இலிருந்து P-ஐக் கழித்து PH-ஐக் காண்க.",
+        "math": [
+          "\\overrightarrow{PH}=(2t-6,3t-1,-t-1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the perpendicularity condition.",
+        "ta": "செங்குத்து நிபந்தனையைப் பயன்படுத்துக.",
+        "math": [
+          "\\overrightarrow{PH}\\cdot\\mathbf d=0",
+          "2(2t-6)+3(3t-1)+(-1)(-t-1)=0",
+          "14t-14=0\\Rightarrow t=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute to find the foot and perpendicular direction.",
+        "ta": "பிரதியிட்டு செங்குத்தின் அடியையும் திசையையும் காண்க.",
+        "math": [
+          "H=(1,6,0)",
+          "\\overrightarrow{PH}=(-4,2,-2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the equation of the perpendicular through P.",
+        "ta": "P வழியான செங்குத்துக் கோட்டுச் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "\\dfrac{x-5}{-4}=\\dfrac{y-4}{2}=\\dfrac{z-2}{-2}"
+        ]
+      }
+    ]
   }
 };
