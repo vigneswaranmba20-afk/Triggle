@@ -188,8 +188,8 @@ window.SocratesCh6 = {
         "en": "Expand both squares.",
         "ta": "இரு வர்க்கங்களையும் விரிக்க.",
         "math": [
-          "|\\mathbf u+\\mathbf v|^2=|\\mathbf u|^2+2\\mathbf u\\cdot\\mathbf v+|\\mathbf v|^2",
-          "|\\mathbf u-\\mathbf v|^2=|\\mathbf u|^2-2\\mathbf u\\cdot\\mathbf v+|\\mathbf v|^2"
+          "\\begin{aligned}|\\mathbf u+\\mathbf v|^2&=|\\mathbf u|^2+|\\mathbf v|^2\\\\&\\quad+2\\mathbf u\\cdot\\mathbf v\\end{aligned}",
+          "\\begin{aligned}|\\mathbf u-\\mathbf v|^2&=|\\mathbf u|^2+|\\mathbf v|^2\\\\&\\quad-2\\mathbf u\\cdot\\mathbf v\\end{aligned}"
         ]
       },
       {
@@ -414,7 +414,7 @@ window.SocratesCh6 = {
     "diagram": null,
     "planEn": "A direction vector is not automatically the force. In general use F=magnitude × direction/length. Here both direction lengths happen to equal the stated magnitudes, so the force vectors are exactly the given direction vectors.",
     "planTa": "திசை வெக்டர் எப்போதும் விசை அல்ல. பொதுவாக விசை = எண்ணளவு × திசை வெக்டர் / நீளம். இங்கு திசை வெக்டர்களின் நீளங்களும் கொடுத்த எண்ணளவுகளும் சமம்; ஆகவே அவையே விசைகள்.",
-    "checkEn": "The displacement is (2,4,−1). The separate work values are 17 and 52, which sum to 69.",
+    "checkEn": "The displacement is (2,4,−1). The two forces do 17 and 52 units of work respectively; together they do 69.",
     "checkTa": "இடப்பெயர்ச்சி (2,4,−1). தனித்தனி வேலை மதிப்புகள் 17, 52; கூட்டுத்தொகை 69.",
     "steps": [
       {
@@ -518,7 +518,7 @@ window.SocratesCh6 = {
         "en": "Add the forces.",
         "ta": "விசைகளைக் கூட்டுக.",
         "math": [
-          "\\mathbf F=(-3+4+4,6-10+7,-3+12)=(5,3,9)"
+          "\\begin{aligned}\\mathbf F&=(-3+4+4,6-10+7,-3+12)\\\\&=(5,3,9)\\end{aligned}"
         ]
       },
       {
@@ -526,7 +526,7 @@ window.SocratesCh6 = {
         "en": "Find the position difference.",
         "ta": "நிலை வித்தியாசத்தைக் காண்க.",
         "math": [
-          "\\mathbf r=(8-18,-6-3,-4+9)=(-10,-9,5)"
+          "\\begin{aligned}\\mathbf r&=(8-18,-6-3,-4+9)\\\\&=(-10,-9,5)\\end{aligned}"
         ]
       },
       {
