@@ -103,6 +103,27 @@ def run(build):
     print('PASS all 55 Chapter 3 routes in EN/TA at 320/390/412px, exact source rendering, diagram, navigation and offline reload.')
 
 
+def assert_socrates_paragraph(page, stage, raw):
+    """Verify authored prose and every math span independently, not literal markup."""
+    step = stage.locator(':scope > .step')
+    expect(step).to_have_count(1)
+    parts = re.split(r'«([^»]+)»', raw)
+    prose = ''.join(parts[::2])
+    assert not re.search(r'[«»√²³₀₁₂₃₄₅₆₇₈₉^=]|(?<=[0-9A-Za-z)])\s*/\s*(?=[0-9A-Za-z(√])', prose), (
+        'Unrendered mathematical notation in explanation', raw)
+    actual_prose = step.evaluate(
+        """el => {
+            const c = el.cloneNode(true);
+            c.querySelectorAll('.katex').forEach(k => k.remove());
+            return c.textContent.replace(/\\s+/g, '');
+        }"""
+    )
+    assert actual_prose == re.sub(r'\s+', '', prose), (actual_prose, prose)
+    expected_tex = page.evaluate('(forms)=>forms.map(localizeTex)', parts[1::2])
+    assert step.locator('annotation[encoding="application/x-tex"]').all_text_contents() == expected_tex, raw
+    expect(step.locator('.katex-error')).to_have_count(0)
+
+
 def check_source(page, source, lang, width, overflows):
     for key, evidence in source['questions'].items():
         qid = f"g12-ch{source['chapter']}-ex{source['exercise']}-q{key}"
@@ -171,8 +192,8 @@ def check_source(page, source, lang, width, overflows):
             expect(panel).to_have_attribute('data-mode','detailed')
             expect(panel.locator('.vp-mark')).to_have_count(0)
             expect(panel.locator('.vp-stage').first).to_be_visible()
-            expect(panel.locator('.vp-stage').first).to_contain_text(item['planEn' if lang == 'en' else 'planTa'])
-            expect(panel.locator('.vp-stage').last).to_contain_text(item['checkEn' if lang == 'en' else 'checkTa'])
+            assert_socrates_paragraph(page, panel.locator('.vp-stage').first, item['planEn' if lang == 'en' else 'planTa'])
+            assert_socrates_paragraph(page, panel.locator('.vp-stage').last, item['checkEn' if lang == 'en' else 'checkTa'])
             expect(panel.locator('.katex-error')).to_have_count(0)
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (qid,lang,width)
             for formula in panel.locator('.formula:visible').all():
