@@ -1,5 +1,5 @@
-window.SocratesCh6 = {
-  "6.1-q1": {
+window.SocratesGrade12 = {
+  "g12-ch6-ex6.1-q1": {
     "diagram": "chord",
     "planEn": "Position vectors measure from the same origin. A midpoint is the average of its endpoints; a vector between two points is destination minus starting point. To prove perpendicularity we need a zero dot product, not equal lengths.",
     "planTa": "நிலை வெக்டர்கள் ஒரே ஆதியிலிருந்து அளவிடப்படுகின்றன. நடுப்புள்ளியின் நிலை வெக்டர் இரு முனைகளின் சராசரி; இரு புள்ளிகளுக்கு இடையிலான வெக்டர் இறுதி நிலையிலிருந்து தொடக்க நிலையைக் கழிப்பதாகும். செங்குத்தை நிறுவ திசையிலிப் பெருக்கல் பூச்சியம் எனக் காட்ட வேண்டும்.",
@@ -41,7 +41,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.1-q2": {
+  "g12-ch6-ex6.1-q2": {
     "diagram": "isosceles",
     "planEn": "A median ends at the midpoint of the opposite side. Choose A as the origin because both equal sides start there. Averaging their vectors finds the median; subtracting them finds the base.",
     "planTa": "நடுக்கோடு எதிர்ப்பக்கத்தின் நடுப்புள்ளியில் முடியும். இரு சம பக்கங்களும் A-வில் தொடங்குவதால் A-வை ஆதியாகக் கொள்க. சராசரி நடுக்கோட்டையும் வித்தியாசம் அடிப்பக்கத்தையும் தரும்.",
@@ -83,7 +83,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.1-q3": {
+  "g12-ch6-ex6.1-q3": {
     "diagram": "semicircle",
     "planEn": "The angle to prove is at P, so both vectors must start at P. Opposite endpoints of a diameter have opposite position vectors. All three points are the same distance from the centre.",
     "planTa": "நிறுவ வேண்டிய கோணம் P-இல் உள்ளது; இரு வெக்டர்களும் P-இல் தொடங்க வேண்டும். விட்டத்தின் எதிரெதிர் முனைகளின் நிலை வெக்டர்கள் எதிர்த்திசையுடையவை. மூன்று புள்ளிகளும் மையத்திலிருந்து சம தொலைவில் உள்ளன.",
@@ -126,7 +126,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.1-q4": {
+  "g12-ch6-ex6.1-q4": {
     "diagram": "rhombus",
     "planEn": "A rhombus is a parallelogram with equal sides. Two separate facts must be proved: the diagonals have a common midpoint, and they meet at 90°. Do not stop after showing the dot product is zero.",
     "planTa": "சாய்சதுரம் சமபக்க இணைகரம். மூலைவிட்டங்களின் நடுப்புள்ளி ஒன்றே என்பதையும் அவை செங்குத்து என்பதையும் தனித்தனியே நிறுவ வேண்டும்.",
@@ -167,7 +167,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.1-q5": {
+  "g12-ch6-ex6.1-q5": {
     "diagram": null,
     "planEn": "The diagonal lengths are given equal, not the sides. Squaring the lengths removes square roots and reveals the dot product of adjacent sides. One right angle is enough for a parallelogram to be a rectangle.",
     "planTa": "மூலைவிட்டங்களின் நீளமே சமம்; பக்கங்கள் அல்ல. நீளங்களை வர்க்கப்படுத்தினால் அடுத்தடுத்த பக்கங்களின் திசையிலிப் பெருக்கல் கிடைக்கும். இணைகரத்தில் ஒரு செங்கோணம் இருந்தாலே அது செவ்வகம்.",
@@ -202,7 +202,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.1-q6": {
+  "g12-ch6-ex6.1-q6": {
     "diagram": "quadrilateral",
     "planEn": "The cross product of two side vectors gives an oriented area: its magnitude is the parallelogram area, so a triangle contributes half. Split along AC and add the oriented triangle areas before taking the magnitude.",
     "planTa": "இரு பக்க வெக்டர்களின் வெக்டர் பெருக்கலின் எண்ணளவு இணைகரப் பரப்பாகும். முக்கோணம் அதன் பாதி. AC வழியாகப் பிரித்து திசையுள்ள பரப்புகளை முதலில் கூட்டி பின்னர் எண்ணளவு காண்க.",
@@ -245,7 +245,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.1-q7": {
+  "g12-ch6-ex6.1-q7": {
     "diagram": "parallel",
     "planEn": "A cross product measures the part of the side perpendicular to the base. Sliding a vertex along a line parallel to the base changes only the parallel part, so the height does not change.",
     "planTa": "வெக்டர் பெருக்கல் அடிப்பக்கத்திற்குச் செங்குத்தான கூறை அளவிடுகிறது. அடிப்பக்கத்திற்கு இணையான கோட்டில் முனையை நகர்த்தினால் இணைக் கூறு மட்டும் மாறும்; உயரம் மாறாது.",
@@ -278,7 +278,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.1-q8": {
+  "g12-ch6-ex6.1-q8": {
     "diagram": "centroid",
     "planEn": "The centroid G is the average of the three vertex positions. Choosing A as origin makes its position zero. To compare areas, use the same base AB in both triangles.",
     "planTa": "நடுக்கோட்டு மையம் G என்பது மூன்று முனைகளின் நிலை வெக்டர்களின் சராசரி. A ஆதியானால் அதன் நிலை பூச்சியம். பரப்புகளை ஒப்பிட இரு முக்கோணங்களுக்கும் AB-ஐப் பொதுவாக எடுக்க.",
@@ -321,7 +321,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.1-q10": {
+  "g12-ch6-ex6.1-q10": {
     "diagram": "sinesum",
     "planEn": "For a sine identity use a cross product rather than a dot product. The order is from direction −β to direction α, giving a signed turn of α+β. A unit vector at angle t has components (cos t, sin t).",
     "planTa": "சைன் முற்றொருமைக்கு திசையிலிப் பெருக்கலுக்குப் பதிலாக வெக்டர் பெருக்கலைப் பயன்படுத்துக. −β திசையிலிருந்து α திசைக்கு சுழற்சி α+β. t கோண அலகு வெக்டரின் கூறுகள் (cos t, sin t).",
@@ -374,7 +374,7 @@ window.SocratesCh6 = {
       "marks": 5
     }
   },
-  "6.1-q11": {
+  "g12-ch6-ex6.1-q11": {
     "diagram": null,
     "planEn": "Work is force multiplied by displacement in the force direction. The dot product does exactly that. Displacement is final point minus initial point; add the two forces component by component before multiplying.",
     "planTa": "வேலை என்பது விசையின் திசையிலுள்ள இடப்பெயர்ச்சியுடன் விசையின் பெருக்கல். திசையிலிப் பெருக்கல் இதைக் கணக்கிடுகிறது. இறுதிப் புள்ளியிலிருந்து தொடக்கப் புள்ளியைக் கழித்து இரு விசைகளின் கூறுகளைக் கூட்டுக.",
@@ -409,7 +409,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.1-q12": {
+  "g12-ch6-ex6.1-q12": {
     "diagram": null,
     "planEn": "A direction vector is not automatically the force. In general use F=magnitude × direction/length. Here both direction lengths happen to equal the stated magnitudes, so the force vectors are exactly the given direction vectors.",
     "planTa": "திசை வெக்டர் எப்போதும் விசை அல்ல. பொதுவாக விசை = எண்ணளவு × திசை வெக்டர் / நீளம். இங்கு திசை வெக்டர்களின் நீளங்களும் கொடுத்த எண்ணளவுகளும் சமம்; ஆகவே அவையே விசைகள்.",
@@ -454,7 +454,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.1-q13": {
+  "g12-ch6-ex6.1-q13": {
     "diagram": null,
     "planEn": "Torque measures the turning effect of a force about a reference point. The position difference r must point from that reference to the force's point of action. Torque is r×F, not F×r. Direction cosines are the components of the unit torque vector.",
     "planTa": "திருப்புவிசை என்பது குறிப்புப் புள்ளியைப் பொறுத்த விசையின் சுழற்றும் விளைவு. r குறிப்புப் புள்ளியிலிருந்து விசை செயல்படும் புள்ளியை நோக்க வேண்டும். திருப்புவிசை r×F; F×r அல்ல. திசைக்கொசைன்கள் அலகு திருப்புவிசை வெக்டரின் கூறுகள்.",
@@ -505,7 +505,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.1-q14": {
+  "g12-ch6-ex6.1-q14": {
     "diagram": null,
     "planEn": "Forces at one point share the same position difference. Cross product distributes over addition, so first add the three forces, then calculate a single torque. Keep the middle component's sign correct.",
     "planTa": "ஒரே புள்ளியில் செயல்படும் விசைகளுக்கு ஒரே நிலை வித்தியாசம். வெக்டர் பெருக்கல் பங்கீட்டுப் பண்புடையது; முதலில் மூன்று விசைகளைக் கூட்டி பின்னர் ஒரே திருப்புவிசையைக் காண்க. நடுக் கூறின் குறியைக் கவனிக்க.",
@@ -547,7 +547,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.2-q1": {
+  "g12-ch6-ex6.2-q1": {
     "diagram": null,
     "planEn": "A scalar triple product first produces a vector from a cross product, then a number from the dot product. Multiply the second and third vectors in the written order; then multiply corresponding coordinates with the first vector.",
     "planTa": "திசையிலி முப்பெருக்கலில் முதலில் வெக்டர் பெருக்கலால் வெக்டரும் பின்னர் திசையிலிப் பெருக்கலால் எண்ணும் கிடைக்கும். இரண்டாம், மூன்றாம் வெக்டர்களை கொடுத்த வரிசையில் பெருக்கி முதலாம் வெக்டரின் ஒத்த கூறுகளுடன் பெருக்குக.",
@@ -573,7 +573,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.2-q2": {
+  "g12-ch6-ex6.2-q2": {
     "diagram": "solid",
     "planEn": "A parallelepiped is a solid with parallelogram faces. The cross product of two edges is perpendicular to their face; dotting with the remaining edge multiplies base area by signed height. Physical volume is nonnegative.",
     "planTa": "இணைகரத் திண்மத்தின் முகங்கள் இணைகரங்கள். இரு விளிம்புகளின் வெக்டர் பெருக்கல் அவற்றின் முகத்திற்குச் செங்குத்து. மீதமுள்ள விளிம்புடன் திசையிலிப் பெருக்கல் அடிப்பரப்பையும் குறியுள்ள உயரத்தையும் பெருக்குகிறது. கன அளவு எதிர்மமல்ல.",
@@ -607,7 +607,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.2-q3": {
+  "g12-ch6-ex6.2-q3": {
     "diagram": "solid",
     "planEn": "The number λ changes the second component of the first edge. The volume condition is an absolute-value equation, not a signed equation. First compute the cross product of the other two edges, then solve both signs.",
     "planTa": "λ முதல் விளிம்பின் இரண்டாம் கூறை மாற்றுகிறது. கன அளவுக்கான நிபந்தனை தனிமதிப்புச் சமன்பாடு; குறியுள்ள சமன்பாடு அல்ல. மற்ற இரு விளிம்புகளின் வெக்டர் பெருக்கலைக் கண்டு இரு குறிகளுக்கும் தீர்க்க.",
@@ -640,7 +640,7 @@ window.SocratesCh6 = {
       "marks": 2
     }
   },
-  "6.2-q4": {
+  "g12-ch6-ex6.2-q4": {
     "diagram": "solid",
     "planEn": "Let D be the signed scalar triple product. Cyclic reordering preserves D, while a term with the same vector twice vanishes. The stated volume fixes |D|, not necessarily D itself.",
     "planTa": "D குறியுள்ள திசையிலி முப்பெருக்கல் என்க. சுழற்சி வரிசைமாற்றம் D-ஐ மாற்றாது; ஒரே வெக்டர் இருமுறை வந்த உறுப்பு பூச்சியம். கொடுத்த கன அளவு |D|-ஐ மட்டும் நிர்ணயிக்கிறது.",
@@ -676,7 +676,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.2-q5": {
+  "g12-ch6-ex6.2-q5": {
     "diagram": "solid",
     "planEn": "Think of the solid as base area times perpendicular height. The cross product b×c gives the base area after taking its length; dotting it with a gives the signed volume. Divide positive volume by base area to isolate height.",
     "planTa": "திண்மத்தின் கன அளவு அடிப்பரப்பு × செங்குத்து உயரம். b×c-ன் எண்ணளவு அடிப்பரப்பு; அதனுடன் a-ன் திசையிலிப் பெருக்கல் குறியுள்ள கன அளவு. மிகை கன அளவை அடிப்பரப்பால் வகுத்து உயரத்தைக் காண்க.",
@@ -710,7 +710,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.2-q6": {
+  "g12-ch6-ex6.2-q6": {
     "diagram": null,
     "planEn": "Coplanar vectors can all lie in one plane through their common origin. If the third is a linear combination of the first two, it cannot leave that plane; no determinant calculation is necessary.",
     "planTa": "ஒரு தள வெக்டர்கள் பொதுவான ஆதியின் வழியாகச் செல்லும் ஒரே தளத்தில் அமையலாம். மூன்றாவது வெக்டர் முதல் இரண்டின் நேரியல் சேர்ப்பாக இருந்தால் அந்தத் தளத்தை விட்டு விலகாது; அணிக்கோவை கணக்கீடு தேவையில்லை.",
@@ -733,7 +733,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.2-q7": {
+  "g12-ch6-ex6.2-q7": {
     "diagram": null,
     "planEn": "Only the third component is unknown. Three vectors are coplanar when their scalar triple product is zero. Use the given first and second components of c, leaving c₃ as a variable.",
     "planTa": "மூன்றாம் கூறு மட்டுமே தெரியாதது. மூன்று வெக்டர்களின் திசையிலி முப்பெருக்கல் பூச்சியம் எனில் அவை ஒரு தள வெக்டர்கள். c-ன் முதல் இரு கூறுகளைப் பிரதியிட்டு c₃-ஐ மாறியாக வைக்க.",
@@ -759,7 +759,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.2-q8": {
+  "g12-ch6-ex6.2-q8": {
     "diagram": null,
     "planEn": "The statement says the result does not depend on x or y. This means we must simplify symbolically and show all variable terms cancel; testing one pair alone is not a proof.",
     "planTa": "முடிவு x,y-ஐச் சாராது என்பது கூற்று. எனவே குறியீடுகளுடன் எளிமைப்படுத்தி மாறி உறுப்புகள் அனைத்தும் நீங்குவதைக் காட்ட வேண்டும்; ஒரு மதிப்பைச் சோதிப்பது நிரூபணம் அல்ல.",
@@ -793,7 +793,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.2-q9": {
+  "g12-ch6-ex6.2-q9": {
     "diagram": null,
     "planEn": "Coplanarity requires a zero determinant. Expanding the determinant proves c²=ab. For a geometric mean we usually take nonnegative quantities and the nonnegative square root; that assumption matters.",
     "planTa": "ஒரு தளத்தில் அமைவதற்கு அணிக்கோவை பூச்சியமாக வேண்டும். விரிவாக்கத்தால் c²=ab கிடைக்கும். பெருக்குச் சராசரிக்கு பொதுவாக எதிர்மமற்ற மதிப்புகளையும் எதிர்மமற்ற வர்க்கமூலத்தையும் எடுக்க வேண்டும்; இந்நிபந்தனை முக்கியம்.",
@@ -828,7 +828,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.2-q10": {
+  "g12-ch6-ex6.2-q10": {
     "diagram": "normal",
     "planEn": "The cross product a×b is perpendicular to the plane containing a and b. Since c is a unit normal, their dot product has magnitude equal to the cross-product length. The sine of 30° is 1/2; squaring removes the possible sign.",
     "planTa": "a×b என்பது a,b அமைக்கும் தளத்திற்குச் செங்குத்து. c அலகு செங்குத்து வெக்டரானதால் திசையிலிப் பெருக்கலின் எண்ணளவு வெக்டர் பெருக்கலின் நீளமே. 30°-ன் சைன் 1/2; வர்க்கப்படுத்தினால் குறி நீங்கும்.",
@@ -863,7 +863,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.3-q1-i": {
+  "g12-ch6-ex6.3-q1-i": {
     "diagram": null,
     "planEn": "Read the brackets first: (a×b)×c requires finding a×b before crossing with c. The inner result is a new vector, not a scalar. Use the determinant rule for both crosses.",
     "planTa": "அடைப்புக்குறிகளை முதலில் படிக்க. (a×b)×c-க்கு a×b-ஐ முதலில் காண வேண்டும். உள் முடிவு புதிய வெக்டர்; திசையிலி அல்ல. இரு பெருக்கல்களுக்கும் அணிக்கோவை விதியைப் பயன்படுத்துக.",
@@ -891,7 +891,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.3-q1-ii": {
+  "g12-ch6-ex6.3-q1-ii": {
     "diagram": null,
     "planEn": "Here the brackets enclose b×c, so compute those two first. Place their result on the right of the outer cross product. Cross products are not associative: changing brackets can change the answer.",
     "planTa": "இங்கு b×c அடைப்புக்குறிக்குள் உள்ளது; அவற்றை முதலில் பெருக்குக. அதன் முடிவை வெளிப் பெருக்கலின் வலப்பக்கம் வைக்க. வெக்டர் பெருக்கல் சேர்ப்புப் பண்புடையதல்ல; அடைப்புக்குறி மாறினால் விடை மாறலாம்.",
@@ -919,7 +919,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.3-q2": {
+  "g12-ch6-ex6.3-q2": {
     "diagram": null,
     "planEn": "The vector triple product expansion changes a nested cross product into ordinary dot products and vector multiples. Apply it once using each coordinate unit vector. Their three projections together make the original vector.",
     "planTa": "வெக்டர் முப்பெருக்கல் விரிவாக்கம் அடுக்கப்பட்ட வெக்டர் பெருக்கலை திசையிலிப் பெருக்கல்களாகவும் வெக்டர் மடங்குகளாகவும் மாற்றும். ஒவ்வொரு ஆய அலகு வெக்டருக்கும் பயன்படுத்துக. மூன்று வீழல்களின் கூட்டுத்தொகை மூல வெக்டர்.",
@@ -964,7 +964,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.3-q3": {
+  "g12-ch6-ex6.3-q3": {
     "diagram": null,
     "planEn": "A scalar triple product is the determinant of three vector rows. If one row is a linear combination of the others, the determinant is zero. Notice the difference vectors form a closed triangle when placed head to tail. In the determinant approach, the coefficient rows show how the new vectors are assembled from a,b,c. Each column sums to zero, so the determinant vanishes.",
     "planTa": "திசையிலி முப்பெருக்கல் மூன்று வெக்டர் நிரைகளின் அணிக்கோவை. ஒரு நிரை மற்றவற்றின் நேரியல் சேர்ப்பு எனில் அணிக்கோவை பூச்சியம். வித்தியாச வெக்டர்களைத் தலை-வால் முறையில் வைத்தால் மூடிய முக்கோணம் உருவாகும். அணிக்கோவை முறையில் புதிய வெக்டர்கள் a,b,c-லிருந்து அமைவதை கெழு நிரைகள் காட்டுகின்றன. ஒவ்வொரு நிரல் கூட்டுத்தொகையும் பூச்சியம்; எனவே அணிக்கோவை பூச்சியம்.",
@@ -996,7 +996,7 @@ window.SocratesCh6 = {
       "url": "https://padasalai.info/wp-content/uploads/2024/04/12th-Maths-Public-Exam-March-2024-Official-Answer-key-English-Medium-PDF-Download.pdf#page=4"
     }
   },
-  "6.3-q4-i": {
+  "g12-ch6-ex6.3-q4-i": {
     "diagram": null,
     "planEn": "Verification means evaluate the two sides separately and show that all three components match. Use the cross product for the left, and the two scalar products to scale the vectors on the right.",
     "planTa": "சரிபார்த்தல் என்பது இரு பக்கங்களையும் தனித்தனியே கணக்கிட்டு மூன்று கூறுகளும் சமம் எனக் காட்டுவது. இடப்பக்கத்திற்கு வெக்டர் பெருக்கல்; வலப்பக்கத்தில் இரு திசையிலிப் பெருக்கல்கள் வெக்டர்களின் மடங்குகளாகும்.",
@@ -1033,7 +1033,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.3-q4-ii": {
+  "g12-ch6-ex6.3-q4-ii": {
     "diagram": null,
     "planEn": "The outer cross product is now a×(b×c). To verify, compute b×c first and cross a with the result. In the expansion the scalar a·b multiplies c with a minus sign.",
     "planTa": "இப்போது வெளி வெக்டர் பெருக்கல் a×(b×c). சரிபார்க்க b×c-ஐ முதலில் கண்டு a-வை அம்முடிவுடன் பெருக்குக. விரிவாக்கத்தில் a·b, c-ஐ எதிர்க்குறியுடன் பெருக்குகிறது.",
@@ -1070,7 +1070,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.3-q5": {
+  "g12-ch6-ex6.3-q5": {
     "diagram": null,
     "planEn": "The parentheses tell us to find two cross products. The outer dot product produces a scalar, not a vector. Each coordinate product carries its own sign, and a negative scalar is allowed.",
     "planTa": "அடைப்புக்குறிகள் இரு வெக்டர் பெருக்கல்களைக் காணச் சொல்கின்றன. வெளித் திசையிலிப் பெருக்கலால் எண்ணே கிடைக்கும்; வெக்டர் அல்ல. ஒவ்வொரு கூறுப் பெருக்கலுக்கும் குறி உண்டு; எதிர்ம எண்ணும் வரலாம்.",
@@ -1105,7 +1105,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.3-q6": {
+  "g12-ch6-ex6.3-q6": {
     "diagram": "normals",
     "planEn": "Both pairs of vectors lie in the same plane. A nonzero cross product points perpendicular to the plane, so both cross products must point along the same normal line. A cross product of parallel or antiparallel vectors is zero.",
     "planTa": "இரு சோடி வெக்டர்களும் ஒரே தளத்தில் உள்ளன. பூச்சியமற்ற வெக்டர் பெருக்கல் தளத்திற்குச் செங்குத்தாக அமையும். எனவே இரு வெக்டர் பெருக்கல்களும் ஒரே செங்குத்துக் கோட்டில் அமையும். இணை அல்லது எதிர் இணை வெக்டர்களின் பெருக்கல் பூச்சியம்.",
@@ -1140,7 +1140,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.3-q7": {
+  "g12-ch6-ex6.3-q7": {
     "diagram": null,
     "planEn": "The right side asks for coefficients of a linear combination. The triple product identity already expresses the result as multiples of b and c. Since the three given vectors are independent, these coefficients are unique.",
     "planTa": "வலப்பக்கம் நேரியல் சேர்ப்பின் கெழுக்களைக் கேட்கிறது. முப்பெருக்கல் முற்றொருமை முடிவை b,c-ன் மடங்குகளாகத் தருகிறது. மூன்று வெக்டர்களும் நேரியல் சார்பற்றவை என்பதால் கெழுக்கள் தனித்தவை.",
@@ -1176,7 +1176,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.3-q8": {
+  "g12-ch6-ex6.3-q8": {
     "diagram": null,
     "planEn": "The triple product expansion produces coefficients of b and c. The two directions are nonparallel, so if a linear combination of them is zero each coefficient must be zero. The dot product of unit vectors equals the cosine of their included angle.",
     "planTa": "முப்பெருக்கல் விரிவாக்கம் b,c-ன் கெழுக்களைத் தருகிறது. அவை இணை அல்லாததால் அவற்றின் நேரியல் சேர்ப்பு பூச்சியம் எனில் ஒவ்வொரு கெழுவும் பூச்சியம். அலகு வெக்டர்களின் திசையிலிப் பெருக்கல் அவற்றுக்கிடைப்பட்ட கோணத்தின் கொசைன்.",
@@ -1211,7 +1211,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.4-q1": {
+  "g12-ch6-ex6.4-q1": {
     "diagram": null,
     "planEn": "A straight line is determined by one fixed point and one nonzero direction. The position vector r represents any point on the line. Subtract the fixed position p from r to get the displacement. Its cross product with the given direction is zero exactly when the displacement is parallel to that direction. This removes the parameter and gives the non-parametric equation.",
     "planTa": "ஒரு நிலைப்புள்ளியும் பூச்சியமற்ற திசை வெக்டரும் ஒரு நேர்க்கோட்டை நிர்ணயிக்கின்றன. r என்பது கோட்டின் ஏதேனும் புள்ளியின் நிலை வெக்டர். அதிலிருந்து நிலைப்புள்ளியின் வெக்டர் p-ஐக் கழித்தால் இடப்பெயர்ச்சி கிடைக்கும். அது கொடுத்த திசைக்கு இணை எனில் அவற்றின் வெக்டர் பெருக்கல் பூச்சியம். இதனால் துணையலகற்ற சமன்பாடு கிடைக்கும்.",
@@ -1246,7 +1246,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.4-q2": {
+  "g12-ch6-ex6.4-q2": {
     "diagram": null,
     "planEn": "Parallel lines share a direction, but need not pass through the same point. Set the three ratios of the original line equal to t, then isolate x, y and z. Notice that 8−z=6t means z=8−6t; the direction's third component is negative. Keep that direction and replace the point by (−2,3,4).",
     "planTa": "இணைகோடுகள் ஒரே திசையைக் கொண்டிருக்கும்; ஒரே புள்ளி வழியாகச் செல்ல வேண்டியதில்லை. கொடுத்த கோட்டின் மூன்று விகிதங்களையும் t-க்கு சமமாக்கி x,y,z-ஐ தனிமைப்படுத்துக. 8−z=6t என்பதால் z=8−6t; மூன்றாம் திசைக் கூறு எதிர்மம். அதே திசையை வைத்துக்கொண்டு (−2,3,4) என்ற புள்ளியைப் பயன்படுத்துக.",
@@ -1281,7 +1281,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.4-q3": {
+  "g12-ch6-ex6.4-q3": {
     "diagram": null,
     "planEn": "The line goes through two known points, so subtract the first from the second to find its direction. A point on the line has coordinates depending on one parameter t. On the xz plane the missing coordinate y is zero; on the yz plane the missing coordinate x is zero. Solve each condition separately, then put the resulting parameter into all three coordinates.",
     "planTa": "இரு புள்ளிகள் வழியாகக் கோடு செல்கிறது. இரண்டாம் புள்ளியிலிருந்து முதலாம் புள்ளியைக் கழித்துத் திசையைக் காண்க. கோட்டின் ஒரு புள்ளியின் ஆயங்கள் t என்ற ஒரே துணையலகைப் பொறுத்தவை. xz தளத்தில் y=0; yz தளத்தில் x=0. ஒவ்வொரு நிபந்தனையையும் தனித்தனியே தீர்த்து கிடைக்கும் துணையலகை மூன்று ஆயங்களிலும் பிரதியிடுக.",
@@ -1326,7 +1326,7 @@ window.SocratesCh6 = {
       "marks": 3
     }
   },
-  "6.4-q4": {
+  "g12-ch6-ex6.4-q4": {
     "diagram": null,
     "planEn": "Direction cosines are the cosines of the angles a line's chosen direction makes with the positive coordinate axes. First find the displacement vector from the first point to the second. Its length is the square root of the sum of squared components. Dividing every component by this length produces a unit vector; its components are the three direction cosines. Use the unscaled direction for the equations of the line.",
     "planTa": "திசைக்கொசைன்கள் என்பது கோட்டின் தேர்ந்த திசை நேர்ம ஆய அச்சுகளுடன் அமைக்கும் கோணங்களின் கொசைன்கள். முதற்புள்ளியிலிருந்து இரண்டாம் புள்ளிக்கான இடப்பெயர்ச்சியைக் காண்க. கூறுகளின் வர்க்கக் கூட்டுத்தொகையின் வர்க்கமூலம் அதன் நீளம். ஒவ்வொரு கூறையும் நீளத்தால் வகுத்தால் அலகு வெக்டர் கிடைக்கும்; அதன் மூன்று கூறுகளே திசைக்கொசைன்கள். கோட்டுச் சமன்பாட்டிற்கு தொடக்கத் திசை வெக்டரைப் பயன்படுத்துக.",
@@ -1375,7 +1375,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.4-q5-i": {
+  "g12-ch6-ex6.4-q5-i": {
     "diagram": null,
     "planEn": "Only the two direction vectors affect the angle between lines. A line can be traced in either direction, so we use the absolute dot product to obtain the smaller angle, from 0° to 90°. If one direction is the negative of the other, the lines are parallel. There is no strictly acute angle in that case. The suggested marks apply only to this subpart.",
     "planTa": "கோடுகளுக்கு இடையிலான கோணத்தை அவற்றின் திசை வெக்டர்கள் மட்டுமே நிர்ணயிக்கின்றன. ஒரு கோட்டில் இரு திசைகளிலும் செல்லலாம்; 0° முதல் 90° வரையிலான சிறிய கோணத்திற்கு திசையிலிப் பெருக்கலின் தனிமதிப்பைப் பயன்படுத்துக. ஒரு திசை மற்றொன்றின் எதிர்மம் எனில் கோடுகள் இணையானவை; இங்கு குறுங்கோணம் இல்லை. பரிந்துரைத்த மதிப்பெண்கள் இந்த உட்பிரிவிற்கு மட்டும்.",
@@ -1402,7 +1402,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.4-q5-ii": {
+  "g12-ch6-ex6.4-q5-ii": {
     "diagram": null,
     "planEn": "The denominators of the first line's coordinate ratios are its direction components. The coefficients of t in the second line provide its direction. To calculate the smaller angle between the two lines, use the absolute dot product divided by both vector lengths. Position vectors do not affect this angle. The suggested marks apply only to this subpart.",
     "planTa": "முதலாம் கோட்டின் ஆய விகிதப் பகுதிகள் அதன் திசைக் கூறுகள். இரண்டாம் கோட்டின் t-ன் கெழுக்கள் அதன் திசையைக் கொடுக்கின்றன. சிறிய கோணத்திற்கு திசையிலிப் பெருக்கலின் தனிமதிப்பை இரு வெக்டர் நீளங்களின் பெருக்கலால் வகுக்க. நிலை வெக்டர்கள் கோணத்தை மாற்றாது. பரிந்துரைத்த மதிப்பெண்கள் இந்த உட்பிரிவிற்கு மட்டும்.",
@@ -1438,7 +1438,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.4-q5-iii": {
+  "g12-ch6-ex6.4-q5-iii": {
     "diagram": null,
     "planEn": "The coefficients multiplying x, y and z are not the direction ratios themselves. If 2x=3y=−z=t, then x=t/2, y=t/3 and z=−t. Scale the resulting fractions by a common nonzero factor. Do the same for the other line, then test the dot product. The question says acute angle, but the actual angle is a right angle. The suggested marks apply only to this subpart.",
     "planTa": "x,y,z-ஐப் பெருக்கும் கெழுக்கள் நேரடியாகத் திசை விகிதங்கள் அல்ல. 2x=3y=−z=t எனில் x=t/2, y=t/3, z=−t. பின்னக் கூறுகளைப் பொதுவான பூச்சியமற்ற எண்ணால் பெருக்குக. மற்ற கோட்டிற்கும் அவ்வாறே செய்து திசையிலிப் பெருக்கலைக் காண்க. வினாவில் குறுங்கோணம் கேட்டாலும் உண்மையில் செங்கோணம் கிடைக்கும். பரிந்துரைத்த மதிப்பெண்கள் இந்த உட்பிரிவிற்கு மட்டும்.",
@@ -1467,7 +1467,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.4-q6": {
+  "g12-ch6-ex6.4-q6": {
     "diagram": null,
     "planEn": "The middle letter in ∠ABC is B, the vertex. Both vectors must begin at B, so use BA and BC. Subtract the coordinates of B from A and from C. Their dot product equals the product of the lengths times the cosine of the included angle. A zero dot product of nonzero vectors proves a right angle.",
     "planTa": "∠ABC-ல் நடு எழுத்து B என்பது கோணத்தின் முனை. இரு வெக்டர்களும் B-இல் தொடங்க வேண்டும்; BA, BC பயன்படுத்துக. A மற்றும் C-ன் ஆயங்களிலிருந்து B-ன் ஆயங்களைக் கழிக்க. அவற்றின் திசையிலிப் பெருக்கல் நீளங்களின் பெருக்கல் × இடைப்பட்ட கோணத்தின் கொசைன். பூச்சியமற்ற வெக்டர்களின் திசையிலிப் பெருக்கல் பூச்சியம் எனில் செங்கோணம்.",
@@ -1494,7 +1494,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.4-q7": {
+  "g12-ch6-ex6.4-q7": {
     "diagram": null,
     "planEn": "Two lines are parallel if their nonzero direction vectors are proportional. Subtract the endpoints of each line to get those directions. The same scalar multiplier must work for all three components. The y components are 3 and 1, so we know the multiplier without dividing by unknown components. Use the x and z components to solve the two unknowns.",
     "planTa": "பூச்சியமற்ற திசை வெக்டர்கள் விகிதத்தில் இருந்தால் இரு கோடுகளும் இணையானவை. ஒவ்வொரு கோட்டின் முனைப்புள்ளிகளின் ஆயங்களைக் கழித்துத் திசைகளைக் காண்க. மூன்று கூறுகளுக்கும் ஒரே மடங்கு பொருந்த வேண்டும். y கூறுகள் 3 மற்றும் 1 என்பதால் தெரியாத கூறுகளால் வகுக்காமல் மடங்கைக் காணலாம். x,z கூறுகளிலிருந்து இரு தெரியாத மதிப்புகளைக் காண்க.",
@@ -1530,7 +1530,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.4-q8": {
+  "g12-ch6-ex6.4-q8": {
     "diagram": null,
     "planEn": "Set the ratios in each line to a separate parameter. The first equation gives y=2−5t and z=1+t. The second gives y=2ms−1/2 and z=1+3s. For perpendicular directions, the dot product must be zero. In three dimensions, perpendicular directions alone do not guarantee that two lines intersect: they may be skew. We retain this mathematical distinction.",
     "planTa": "ஒவ்வொரு கோட்டின் விகிதங்களையும் தனித்துணையலகிற்குச் சமமாக்குக. முதலில் y=2−5t, z=1+t கிடைக்கும். இரண்டாவதில் y=2ms−1/2, z=1+3s. திசைகள் செங்குத்து எனில் திசையிலிப் பெருக்கல் பூச்சியம். முப்பரிமாண வெளியில் திசைகள் செங்குத்தாக இருந்தாலும் கோடுகள் சந்திக்காமல் இருக்கலாம்; அவை ஒரு தளம் அமையாத கோடுகளாக இருக்கலாம்.",
@@ -1568,7 +1568,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.4-q9": {
+  "g12-ch6-ex6.4-q9": {
     "diagram": null,
     "planEn": "Collinear points lie on one straight line. Choose A as the common starting point and calculate AB and AC by subtracting coordinates. If one nonzero vector is a scalar multiple of the other, both point along the same line, even if their directions are opposite. The sign of the multiplier tells us on which side of A the points lie.",
     "planTa": "ஒரு கோட்டமைப் புள்ளிகள் ஒரே நேர்க்கோட்டில் அமையும். A-வை பொதுத் தொடக்கப்புள்ளியாகக் கொண்டு ஆயங்களைக் கழித்து AB, AC வெக்டர்களைக் காண்க. ஒரு பூச்சியமற்ற வெக்டர் மற்றொன்றின் மடங்கு எனில் எதிர்த்திசையாக இருந்தாலும் இரண்டும் ஒரே கோட்டில் அமையும். மடங்கின் குறி A-வின் எந்தப் பக்கத்தில் புள்ளி உள்ளது என்பதைக் காட்டுகிறது.",
@@ -1608,7 +1608,7 @@ window.SocratesCh6 = {
       "marks": 3
     }
   },
-  "6.5-q1": {
+  "g12-ch6-ex6.5-q1": {
     "diagram": null,
     "planEn": "We need a direction perpendicular to two given directions, and a line through (5,2,8). The cross product of two nonparallel vectors gives a vector perpendicular to both. Scaling it by any nonzero number does not change its line direction. Use that direction and the required point. In 3D orthogonal directions do not automatically imply that the lines meet.",
     "planTa": "கொடுத்த இரு திசைகளுக்கும் செங்குத்தான திசையும் (5,2,8) வழியாகச் செல்லும் கோடும் தேவை. இணை அல்லாத இரு வெக்டர்களின் வெக்டர் பெருக்கல் இரண்டிற்கும் செங்குத்தானது. பூச்சியமற்ற எண்ணால் அளவுமாற்றினாலும் கோட்டின் திசை மாறாது. அந்தத் திசையையும் கேட்கப்பட்ட புள்ளியையும் பயன்படுத்துக. வெளியில் செங்குத்துத் திசைகள் கோடுகள் சந்திப்பதை உறுதி செய்யாது.",
@@ -1661,7 +1661,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.5-q2": {
+  "g12-ch6-ex6.5-q2": {
     "diagram": null,
     "planEn": "Skew lines are nonparallel lines that do not intersect. Pick a point on each line, p and q, and call their directions u and v. The cross product n=u×v is perpendicular to both directions. If (q−p)·n is nonzero, the connector cannot lie in the plane spanned by the two directions; the lines are skew. The shortest distance is the magnitude of the connector's projection onto the unit normal.",
     "planTa": "ஒரு தளம் அமையாத கோடுகள் இணையாகவும் இருக்காது, சந்திக்கவும் செய்யாது. இரு கோடுகளிலும் p,q என்ற புள்ளிகளைத் தேர்ந்து அவற்றின் திசைகளை u,v என்க. n=u×v இரு திசைகளுக்கும் செங்குத்தானது. (q−p)·n பூச்சியமல்ல எனில் இணைப்பு வெக்டர் இரு திசைகள் அமைக்கும் தளத்தில் இல்லை; கோடுகள் ஒரு தளம் அமையாதவை. அலகு செங்குத்து வெக்டரின் திசையில் இணைப்பு வெக்டரின் வீழலின் எண்ணளவே மீச்சிறு தொலைவு.",
@@ -1698,7 +1698,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.5-q3": {
+  "g12-ch6-ex6.5-q3": {
     "diagram": null,
     "planEn": "Intersecting lines share a point, so all three coordinates must agree for some pair of parameters. Use s for the first line and t for the second. The x and z equations contain no m, so solve them first. Then use the y equality to determine m. A solution of just two equations is not enough to prove a 3D intersection.",
     "planTa": "சந்திக்கும் கோடுகளுக்கு ஒரு பொதுப்புள்ளி உண்டு. எனவே ஏதேனும் இரு துணையலகு மதிப்புகளில் மூன்று ஆயங்களும் சமமாக வேண்டும். முதல் கோட்டிற்கு s, இரண்டாவதற்கு t என்க. x,z சமன்பாடுகளில் m இல்லை; முதலில் அவற்றைத் தீர்க்க. பின்னர் y சமத்துவத்தால் m-ஐக் காண்க. இரு சமன்பாடுகள் மட்டும் முப்பரிமாணச் சந்திப்பை நிரூபிக்காது.",
@@ -1736,7 +1736,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.5-q4": {
+  "g12-ch6-ex6.5-q4": {
     "diagram": null,
     "planEn": "Some Cartesian line equations specify a fixed coordinate separately because the direction component is zero. The first line has z=1 and the second has y=2. Write each line using its own parameter. Equate the fixed-coordinate equations first, then verify the remaining x coordinates; that final check proves intersection rather than merely suggesting it.",
     "planTa": "சில கார்டீசியன் கோட்டுச் சமன்பாடுகளில் ஒரு திசைக் கூறு பூச்சியமாக இருப்பதால் அந்த ஆயம் தனியே நிலையாகக் கொடுக்கப்படும். முதலாம் கோட்டில் z=1; இரண்டாம் கோட்டில் y=2. ஒவ்வொரு கோட்டையும் தனித்துணையலகில் எழுதுக. நிலையான ஆயங்களின் சமன்பாடுகளை முதலில் சமப்படுத்தி, பின்னர் x ஆயங்களைச் சரிபார்க்க. அச்சரிபார்ப்பு சந்திப்பை உறுதி செய்கிறது.",
@@ -1772,7 +1772,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.5-q5": {
+  "g12-ch6-ex6.5-q5": {
     "diagram": null,
     "planEn": "The lines are given as chains of equalities. Set each chain equal to its own parameter, isolate the coordinates and read the fixed point and direction. Multiply fractional direction components by a common factor to simplify arithmetic. Use the cross product and the connector's scalar projection to establish skewness and find the distance.",
     "planTa": "கோடுகள் தொடர் சமனிகளாகக் கொடுக்கப்பட்டுள்ளன. ஒவ்வொரு தொடரையும் தனித்துணையலகிற்கு சமப்படுத்தி ஆயங்களைத் தனிமைப்படுத்துக. நிலைப்புள்ளியையும் திசையையும் காண்க. பின்னத் திசைக் கூறுகளைப் பொதுக் காரணியால் பெருக்கி எளிமைப்படுத்துக. வெக்டர் பெருக்கலையும் இணைப்பு வெக்டரின் திசையிலி வீழலையும் கொண்டு கோடுகள் ஒரு தளம் அமையாதவை என நிறுவித் தொலைவைக் காண்க.",
@@ -1819,7 +1819,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.5-q6": {
+  "g12-ch6-ex6.5-q6": {
     "diagram": null,
     "planEn": "A parallel line through a new point has the same direction vector as the original line. To find the shortest distance, draw a connector from the new point to any point on the original line. Together with the common direction it forms a parallelogram. The cross-product magnitude is its area, equal to base length times perpendicular height. Dividing by the direction length gives the required height.",
     "planTa": "புதிய புள்ளி வழியாகச் செல்லும் இணைகோட்டின் திசை வெக்டர் கொடுத்த கோட்டின் திசையே. மீச்சிறு தொலைவிற்கு புதிய புள்ளியிலிருந்து கொடுத்த கோட்டின் ஒரு புள்ளியை இணைக்க. இணைப்பு வெக்டரும் பொது திசையும் இணைகரத்தை உருவாக்குகின்றன. வெக்டர் பெருக்கலின் எண்ணளவு அதன் பரப்பு, அதாவது அடிப்பக்க நீளம் × செங்குத்து உயரம். திசை நீளத்தால் வகுத்தால் உயரம் கிடைக்கும்.",
@@ -1871,7 +1871,7 @@ window.SocratesCh6 = {
       }
     ]
   },
-  "6.5-q7": {
+  "g12-ch6-ex6.5-q7": {
     "diagram": null,
     "planEn": "The foot H is an unknown point on the given line. Therefore write its coordinates using a parameter t rather than treating three coordinates as independent unknowns. The segment PH is perpendicular to the given line, so its dot product with that line's direction is zero. Solving this one equation gives H. Then the perpendicular line passes through P and H, so use PH as its direction.",
     "planTa": "செங்குத்தின் அடி H கொடுத்த கோட்டின் மீது உள்ள தெரியாத புள்ளி. எனவே மூன்று ஆயங்களைத் தனித்தனி தெரியாத மதிப்புகளாகக் கொள்ளாமல் t என்ற துணையலகில் எழுதுக. PH கோட்டுத்துண்டு கொடுத்த கோட்டிற்குச் செங்குத்து; அதன் திசை வெக்டருடனான திசையிலிப் பெருக்கல் பூச்சியம். இந்த ஒரு சமன்பாட்டைத் தீர்த்தால் H கிடைக்கும். செங்குத்துக் கோடு P,H வழியாகச் செல்வதால் PH-ஐத் திசையாகப் பயன்படுத்துக.",
