@@ -15,7 +15,7 @@ const render = 'bash site/tools/ci/tasks.sh trace-render';
 const traceInput = /^(\.github\/workflows\/trace-video-|site\/tools\/trace_video_|site\/video-factory\/)/;
 const targeted = 'grade-12-difficulty';
 const socrates = 'grade-12-socrates';
-const {dataPath, validKeys, isSocratesEdit, socratesEdits, exercisesFor} = require('./socrates-scope.cjs');
+const {dataPath, validKeys, isSocratesEdit, socratesEdits, exercisesFor, MAX_CHANGED} = require('./socrates-scope.cjs');
 const readSocratesBlob = sha => git(['show', sha + ':' + dataPath]).toString('utf8');
 const isTargeted = strategy => strategy === targeted || strategy === socrates;
 const hash = input => createHash('sha256').update(input).digest('hex');
@@ -184,7 +184,7 @@ function verifyPlan(plan, ctx, {forceFull = false} = {}) {
     assert(canSocrates(ctx, plan.mode, plan.base, plan.fallback, plan.changes, forceFull), 'SOCRATES execution is ineligible');
     assert.equal(projection.tier, 'Express');
     assert.equal(plan.lanes.length, fixed.length + 1, 'Unexpected SOCRATES lane count');
-    assert(Array.isArray(plan.changedSocratesIds) && plan.changedSocratesIds.length > 0 &&
+    assert(Array.isArray(plan.changedSocratesIds) && plan.changedSocratesIds.length > 0 && plan.changedSocratesIds.length <= MAX_CHANGED &&
       plan.changedSocratesIds.every(id => validKeys.has(id)) &&
       new Set(plan.changedSocratesIds).size === plan.changedSocratesIds.length, 'Invalid SOCRATES proof');
   } else assert.deepEqual(plan.changedSocratesIds, []);
@@ -262,6 +262,7 @@ function runLane(plan, checksum, laneId, target) {
     ...process.env, GITHUB_SHA: plan.sha, HYPERDRIVE_WORK: work, TRIGGLE_REQUIRE_MIGRATION_HISTORY: '1',
     HYPERDRIVE_G12_DIFFICULTY_IDS: JSON.stringify(plan.changedDifficultyIds),
     HYPERDRIVE_SOCRATES_EXERCISES: JSON.stringify(exercisesFor(plan.changedSocratesIds)),
+    HYPERDRIVE_SOCRATES_IDS: JSON.stringify(plan.changedSocratesIds),
     PAGES_STAGE: path.join(work, 'pages'),
     G12_STAGE: path.join(work, 'g12-release'),
     G12_SCREENSHOTS: path.join(work, 'g12-screenshots'),
@@ -369,7 +370,7 @@ function main([action, file, argument, output]) {
         '- Targeted execution covers ' + plan.changedDifficultyIds.length + ' changed Grade 12 labels.',
         '- All Grade 12, shared browser, security and Pages release checks are required.',
       ] : plan.strategy === socrates ? [
-        '- Verified data-only SOCRATES scope: ' + exercisesFor(plan.changedSocratesIds).join(', '),
+        '- Verified data-only SOCRATES scope: ' + exercisesFor(plan.changedSocratesIds).join(', ') + ' (' + plan.changedSocratesIds.length + ' routes)',
         '- Scope includes all affected exercise routes, both languages, three widths, offline reload, security and exact Pages staging.',
       ] : ['- The full applicable inventory runs.']) ]);
     return;
