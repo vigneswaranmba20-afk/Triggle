@@ -6538,5 +6538,411 @@ window.SocratesGrade12 = {
         ]
       }
     ]
+  },
+  "g12-ch7-example-7.19": {
+    "diagram": null,
+    "planEn": "Rolle's theorem guarantees a horizontal tangent inside the interval when continuity, differentiability and equal endpoint values hold. Differentiate the product and reject roots at the endpoints.",
+    "planTa": "தொடர்ச்சி, வகையிடத்தக்க தன்மை, முனை மதிப்புகள் சமம் ஆகியவை நிறைவேறினால் உள் இடைவெளியில் கிடைமட்டத் தொடுகோடு இருப்பதை ரோலின் தேற்றம் உறுதி செய்கிறது. பெருக்கலை வகையிட்டு முனைத் தீர்வுகளை நீக்குக.",
+    "checkEn": "The derivative is zero at 0, 1/2 and 1. Only 1/2 lies strictly between 0 and 1.",
+    "checkTa": "வகைக்கெழு 0, 1/2, 1 ஆகியவற்றில் பூச்சியம். இவற்றில் 1/2 மட்டுமே 0, 1 இடையே உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The polynomial is continuous on the closed interval and differentiable on the open interval. Check its equal endpoint values.",
+        "ta": "பல்லுறுப்புக் கோவை மூடிய இடைவெளியில் தொடர்ச்சியானது; திறந்த இடைவெளியில் வகையிடத்தக்கது. முனை மதிப்புகள் சமம் எனச் சரிபார்க்க.",
+        "math": [
+          "f(0)=0=f(1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate using the product rule and factor.",
+        "ta": "பெருக்கல் விதியால் வகையிட்டுக் காரணிப்படுத்துக.",
+        "math": [
+          "f'(x)=2x(1-x)^2-2x^2(1-x)",
+          "=2x(1-x)(1-2x)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve the zero-derivative equation and select the interior root.",
+        "ta": "வகைக்கெழு பூச்சியம் என்ற சமன்பாட்டைத் தீர்த்து உள் மூலத்தைத் தேர்க.",
+        "math": [
+          "f'(c)=0\\implies c=0,\\dfrac12,1",
+          "c=\\dfrac12\\in(0,1)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.20": {
+    "diagram": null,
+    "planEn": "The only singularity of this rational function is at zero, outside the given interval. Verify equal endpoint values before applying Rolle's theorem.",
+    "planTa": "இவ்விகிதமுறு சார்பு பூச்சியத்தில் மட்டும் வரையறுக்கப்படவில்லை; அது கொடுக்கப்பட்ட இடைவெளிக்கு வெளியே உள்ளது. ரோலின் தேற்றத்திற்கு முன் முனை மதிப்புகளைச் சரிபார்க்க.",
+    "checkEn": "Both +1 and −1 solve the derivative equation, but −1 is outside the specified interval.",
+    "checkTa": "+1, −1 இரண்டும் வகைக்கெழுச் சமன்பாட்டின் தீர்வுகள்; ஆனால் −1 கொடுக்கப்பட்ட இடைவெளிக்கு வெளியே உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The function is continuous and differentiable on the required intervals because x is positive. Check the endpoints.",
+        "ta": "x மிகை என்பதால் தேவையான இடைவெளிகளில் சார்பு தொடர்ச்சியும் வகையிடத்தக்க தன்மையும் கொண்டது. முனைகளைச் சரிபார்க்க.",
+        "math": [
+          "f\\left(\\dfrac12\\right)=\\dfrac12+2=\\dfrac52",
+          "f(2)=2+\\dfrac12=\\dfrac52"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use Rolle's theorem and differentiate.",
+        "ta": "ரோலின் தேற்றத்தைப் பயன்படுத்தி வகையிடுக.",
+        "math": [
+          "f'(c)=1-\\dfrac1{c^2}=0",
+          "c^2=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Choose the solution strictly within the open interval.",
+        "ta": "திறந்த இடைவெளிக்குள் உள்ள தீர்வைத் தேர்ந்தெடுக்க.",
+        "math": [
+          "c=\\pm1",
+          "c=1\\in\\left(\\dfrac12,2\\right)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.21": {
+    "diagram": null,
+    "planEn": "The logarithm is defined throughout the positive interval, so the smoothness conditions hold. Use logarithm properties to differentiate and then choose the root in the open interval.",
+    "planTa": "மிகை இடைவெளி முழுவதும் மடக்கை வரையறுக்கப்படுகிறது; எனவே தொடர்ச்சியும் வகையிடத்தக்க தன்மையும் உள்ளன. மடக்கைப் பண்புகளால் வகையிட்டு திறந்த இடைவெளிக்குரிய மூலத்தைத் தேர்க.",
+    "checkEn": "The positive square root lies strictly between 2 and 3, because 4<6<9. The negative square root is outside.",
+    "checkTa": "4<6<9 என்பதால் மிகை வர்க்கமூலம் 2, 3 இடையே உள்ளது. குறை வர்க்கமூலம் வெளியே உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Verify the endpoint values and the theorem conditions.",
+        "ta": "முனை மதிப்புகளையும் தேற்ற நிபந்தனைகளையும் சரிபார்க்க.",
+        "math": [
+          "f(2)=\\log\\dfrac{10}{10}=0",
+          "f(3)=\\log\\dfrac{15}{15}=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Separate the logarithm and differentiate.",
+        "ta": "மடக்கையைப் பிரித்து வகையிடுக.",
+        "math": [
+          "f(x)=\\log(x^2+6)-\\log(5x)",
+          "f'(x)=\\dfrac{2x}{x^2+6}-\\dfrac1x",
+          "=\\dfrac{x^2-6}{x(x^2+6)}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve the numerator equation for an interior point.",
+        "ta": "தொகுதியைப் பூச்சியமாக்கி உள் புள்ளியைத் தீர்க்க.",
+        "math": [
+          "c^2-6=0\\implies c=\\pm\\sqrt6",
+          "c=\\sqrt6\\in(2,3)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.22": {
+    "diagram": null,
+    "planEn": "Prove two separate claims: existence from the intermediate value theorem and uniqueness from Rolle's theorem. Do not attempt to solve the quartic explicitly.",
+    "planTa": "இரு கூற்றுகளை நிறுவுக: இடைமதிப்புத் தேற்றத்தால் மூலம் இருப்பதையும் ரோலின் தேற்றத்தால் அது தனித்தது என்பதையும். நான்காம் படிச் சமன்பாட்டை நேரடியாகத் தீர்க்க வேண்டாம்.",
+    "checkEn": "A continuous function with opposite endpoint signs has at least one zero. A strictly positive derivative on the open interval prevents two distinct zeros.",
+    "checkTa": "முனைகளில் எதிரெதிர்க் குறியுடைய தொடர்ச்சிச் சார்பிற்கு குறைந்தது ஒரு பூச்சியம் உண்டு. திறந்த இடைவெளியில் மிகை வகைக்கெழு இரு வேறு பூச்சியங்கள் இருப்பதைத் தடுக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Define the polynomial; it is continuous on [0,1] and differentiable on (0,1).",
+        "ta": "பல்லுறுப்புக் கோவையை வரையறுக்க; அது [0,1]-இல் தொடர்ச்சியும் (0,1)-இல் வகையிடத்தக்க தன்மையும் கொண்டது.",
+        "math": [
+          "f(x)=x^4+2x^3-2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the endpoints and use the intermediate value theorem for existence.",
+        "ta": "முனை மதிப்புகளைக் கண்டு மூலம் இருப்பதற்கு இடைமதிப்புத் தேற்றத்தைப் பயன்படுத்துக.",
+        "math": [
+          "f(0)=-2<0,\\quad f(1)=1>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate and note the sign throughout the open interval.",
+        "ta": "வகையிட்டு திறந்த இடைவெளி முழுவதும் குறியைக் கவனிக்க.",
+        "math": [
+          "f'(x)=4x^3+6x^2",
+          "=2x^2(2x+3)>0,\\quad 0<x<1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "If two distinct roots existed, Rolle's theorem would produce a zero derivative between them.",
+        "ta": "இரு வேறு மூலங்கள் இருந்தால் அவற்றுக்கிடையே வகைக்கெழு பூச்சியம் என ரோலின் தேற்றம் கூறும்.",
+        "math": [
+          "f(a)=f(b)=0,\\quad 0<a<b<1",
+          "\\exists c\\in(a,b):f'(c)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "This contradicts the positive derivative. Therefore exactly one real root exists in the interval.",
+        "ta": "இது மிகை வகைக்கெழுக்கு முரண்படும். ஆகவே இடைவெளியில் ஒரே ஒரு மெய் மூலம் உள்ளது.",
+        "math": []
+      }
+    ]
+  },
+  "g12-ch7-example-7.23": {
+    "diagram": null,
+    "planEn": "Recognize the second polynomial as the derivative of the first. Apply Rolle's theorem to the interval bounded by any two distinct real zeros of the first polynomial.",
+    "planTa": "இரண்டாம் பல்லுறுப்புக் கோவை முதலாவதன் வகைக்கெழு என்பதை அறிக. முதல் கோவையின் இரு வேறு மெய் பூச்சியங்களை முனைகளாகக் கொண்டு ரோலின் தேற்றத்தைப் பயன்படுத்துக.",
+    "checkEn": "The existence conclusion is for at least one derivative zero strictly between the two original zeros; it need not be their midpoint.",
+    "checkTa": "இரு மூலப் பூச்சியங்களுக்கு இடையே குறைந்தது ஒரு வகைக்கெழுப் பூச்சியம் உண்டு. அது அவற்றின் நடுப்புள்ளியாக இருக்க வேண்டியதில்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let P be the first polynomial, and choose any two distinct real zeros.",
+        "ta": "முதல் பல்லுறுப்புக் கோவை P என்க; ஏதேனும் இரு வேறு மெய் பூச்சியங்களைத் தேர்ந்தெடுக்க.",
+        "math": [
+          "P(x)=a_nx^n+\\cdots+a_1x+a_0",
+          "\\alpha<\\beta,\\quad P(\\alpha)=P(\\beta)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "As a polynomial, P satisfies the continuity and differentiability hypotheses. Apply Rolle's theorem.",
+        "ta": "பல்லுறுப்புக் கோவை என்பதால் P தொடர்ச்சி மற்றும் வகையிடத்தக்க நிபந்தனைகளை நிறைவேற்றுகிறது. ரோலின் தேற்றத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\exists c\\in(\\alpha,\\beta):P'(c)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the polynomial to identify the required zero.",
+        "ta": "பல்லுறுப்புக் கோவையை வகையிட்டு தேவையான பூச்சியமாக்கியை அடையாளம் காண்க.",
+        "math": [
+          "\\begin{aligned}P'(x)&=na_nx^{n-1}\\\\&\\quad+(n-1)a_{n-1}x^{n-2}\\\\&\\quad+\\cdots+a_1\\end{aligned}",
+          "P'(c)=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.24": {
+    "diagram": null,
+    "planEn": "The given cubic equals one-half of the derivative of the quartic. Because the quartic has equal zero endpoint values, Rolle's theorem supplies a zero of its derivative between 2 and 7.",
+    "planTa": "கொடுக்கப்பட்ட முப்படிக் கோவை நான்காம் படிக் கோவையின் வகைக்கெழுவின் பாதி. முனை மதிப்புகள் பூச்சியமாக சமம் என்பதால் 2, 7 இடையே வகைக்கெழுப் பூச்சியம் இருப்பதை ரோலின் தேற்றம் உறுதிப்படுத்துகிறது.",
+    "checkEn": "As an independent existence check, the cubic has values −30 and 180 at 2 and 7. Its continuity also guarantees a zero between them.",
+    "checkTa": "தனி சரிபார்ப்பு: முப்படிக் கோவையின் மதிப்புகள் 2-இல் −30, 7-இல் 180. அதன் தொடர்ச்சியாலும் இடையில் ஒரு பூச்சியம் உறுதி செய்யப்படுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Define P and note its given endpoint zeros. Polynomial smoothness satisfies Rolle's conditions.",
+        "ta": "P-ஐ வரையறுத்துக் கொடுக்கப்பட்ட முனைப் பூச்சியங்களைக் கவனிக்க. பல்லுறுப்புக் கோவை ரோலின் நிபந்தனைகளை நிறைவேற்றுகிறது.",
+        "math": [
+          "P(x)=x^4-6x^3-11x^2+24x+28",
+          "P(2)=P(7)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate and factor out 2.",
+        "ta": "வகையிட்டு 2-ஐப் பொதுக்காரணியாக வெளியே எடுக்க.",
+        "math": [
+          "P'(x)=4x^3-18x^2-22x+24",
+          "=2(2x^3-9x^2-11x+12)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply Rolle's theorem and divide by 2 to obtain the required cubic zero.",
+        "ta": "ரோலின் தேற்றத்தைப் பயன்படுத்தி 2-ஆல் வகுத்து தேவையான முப்படிப் பூச்சியத்தைப் பெறுக.",
+        "math": [
+          "\\exists c\\in(2,7):P'(c)=0",
+          "2c^3-9c^2-11c+12=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.25": {
+    "diagram": null,
+    "planEn": "The mean value theorem makes the tangent slope equal the average slope between the endpoints. Since the function is a polynomial, continuity and differentiability are automatic.",
+    "planTa": "சராசரி மதிப்புத் தேற்றப்படி தொடுகோட்டின் சாய்வு இரு முனைகளுக்கிடையிலான சராசரி சாய்விற்குச் சமம். பல்லுறுப்புக் கோவை என்பதால் தொடர்ச்சியும் வகையிடத்தக்க தன்மையும் உள்ளன.",
+    "checkEn": "Substitution gives f'(3/2)=−2, the same as the secant slope. The selected point is strictly inside (1,2).",
+    "checkTa": "பிரதியிட f'(3/2)=−2 கிடைக்கிறது; இது வெட்டுக்கோட்டின் சாய்விற்குச் சமம். புள்ளி (1,2) உள்ளே உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Verify the conditions and evaluate the endpoints.",
+        "ta": "நிபந்தனைகளைச் சரிபார்த்து முனை மதிப்புகளைக் காண்க.",
+        "math": [
+          "f(1)=1-1=0",
+          "f(2)=2-4=-2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the mean slope and differentiate the function.",
+        "ta": "சராசரி சாய்வைக் கணக்கிட்டுச் சார்பை வகையிடுக.",
+        "math": [
+          "\\dfrac{f(2)-f(1)}{2-1}=-2",
+          "f'(x)=1-2x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Equate the derivative to the mean slope and solve.",
+        "ta": "வகைக்கெழுவை சராசரி சாய்விற்குச் சமப்படுத்தித் தீர்க்க.",
+        "math": [
+          "1-2c=-2",
+          "c=\\dfrac32\\in(1,2)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.26": {
+    "diagram": null,
+    "planEn": "Model the distance travelled as a continuous function of time, differentiable during the journey. The mean value theorem guarantees an instant at which the instantaneous speed equals the average speed.",
+    "planTa": "பயணத் தொலைவு நேரத்தின் தொடர்ச்சிச் சார்பாகவும் பயணத்தின் உள் நேரங்களில் வகையிடத்தக்கதாகவும் கொள்க. சராசரி மதிப்புத் தேற்றப்படி கணப்பொழுது வேகம் சராசரி வேகத்திற்குச் சமமாகும் ஒரு கணம் உண்டு.",
+    "checkEn": "Even without knowing the truck's entire speed history, a differentiable journey with this total distance and time must include a speed above 80 km/h.",
+    "checkTa": "முழு வேக வரலாறு தெரியாவிட்டாலும், இத்தொலைவு மற்றும் நேரத்தைக் கொண்ட வகையிடத்தக்க பயணத்தில் மணிக்கு 80 கி.மீ.க்கு மேல் ஒரு வேகம் கட்டாயம் உண்டு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let s(t) be distance in kilometres after t hours; specify its endpoint values.",
+        "ta": "t மணி நேரத்தில் கடந்த தொலைவு s(t) கி.மீ. என்க; முனை மதிப்புகளை எழுதுக.",
+        "math": [
+          "s(0)=0,\\quad s(2)=164"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the mean value theorem to find an instantaneous speed.",
+        "ta": "கணப்பொழுது வேகத்தைக் காண சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\exists c\\in(0,2):s'(c)=\\dfrac{s(2)-s(0)}{2-0}",
+          "s'(c)=82\\ \\text{km/h}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compare the result with the stated limit and justify the notice.",
+        "ta": "முடிவைக் கொடுக்கப்பட்ட வேக வரம்புடன் ஒப்பிட்டு அறிவிப்பை நியாயப்படுத்துக.",
+        "math": [
+          "82>80"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.27": {
+    "diagram": null,
+    "planEn": "The upper bound on the derivative limits the growth of the function between 2 and 7. Apply the mean value theorem to obtain an upper bound and then show that some function actually attains it.",
+    "planTa": "வகைக்கெழுவின் மேல்வரம்பு 2 முதல் 7 வரை சார்பின் வளர்ச்சியைக் கட்டுப்படுத்துகிறது. சராசரி மதிப்புத் தேற்றத்தால் மேல்வரம்பைப் பெற்று, ஒரு சார்பு அதை அடைவதை நிறுவுக.",
+    "checkEn": "The linear function «f(x)=29x-41» obeys f(2)=17 and f'(x)=29 everywhere, and achieves the bound at 7.",
+    "checkTa": "«f(x)=29x-41» என்ற நேரியல் சார்பு f(2)=17, f'(x)=29 ஆகியவற்றை நிறைவு செய்து 7-இல் மேல்வரம்பை அடைகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the mean value theorem on [2,7]. Differentiability gives the required continuity.",
+        "ta": "[2,7]-இல் சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்துக; வகையிடத்தக்க தன்மையால் தொடர்ச்சியும் உள்ளது.",
+        "math": [
+          "\\exists c\\in(2,7):\\dfrac{f(7)-f(2)}5=f'(c)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the derivative bound and the known value at 2.",
+        "ta": "வகைக்கெழு மேல்வரம்பையும் 2-இல் தெரிந்த மதிப்பையும் பயன்படுத்துக.",
+        "math": [
+          "\\dfrac{f(7)-17}{5}\\le29",
+          "f(7)\\le17+145=162"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Demonstrate that equality is possible, establishing the maximum.",
+        "ta": "சமன் நிலை சாத்தியம் எனக் காட்டி பெரும மதிப்பை நிறுவுக.",
+        "math": [
+          "f(x)=29x-41",
+          "f(7)=203-41=162"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.28": {
+    "diagram": null,
+    "planEn": "If the two arguments are equal the result is immediate. Otherwise order them and apply the mean value theorem to sine on the interval between them. The absolute value of cosine is at most one.",
+    "planTa": "இரு கோணங்களும் சமமெனில் முடிவு உடனே கிடைக்கும். இல்லாவிட்டால் அவற்றை வரிசைப்படுத்தி இடைப்பட்ட இடைவெளியில் சைன் சார்பிற்கு சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்துக. கொசைனின் தனிமதிப்பு அதிகபட்சம் ஒன்று.",
+    "checkEn": "The final inequality is symmetric in the two arguments, so reversing their order does not affect it. Equality is automatic when the arguments coincide.",
+    "checkTa": "இறுதிச் சமனிலி இரு கோணங்களிலும் சமச்சீரானது. அவற்றின் வரிசையை மாற்றினாலும் முடிவு மாறாது. அவை சமமெனில் சமன் நிலை உடனே கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "If the arguments are equal, both sides are zero; otherwise assume the first is smaller.",
+        "ta": "கோணங்கள் சமமெனில் இரு பக்கங்களும் பூச்சியம்; இல்லாவிட்டால் முதல் கோணம் சிறியது என்க.",
+        "math": [
+          "\\alpha=\\beta\\implies 0\\le0",
+          "\\alpha<\\beta"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Sine is continuous and differentiable. Apply the mean value theorem.",
+        "ta": "சைன் தொடர்ச்சியும் வகையிடத்தக்க தன்மையும் கொண்டது. சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\exists c\\in(\\alpha,\\beta):",
+          "\\dfrac{\\sin\\beta-\\sin\\alpha}{\\beta-\\alpha}=\\cos c"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Take absolute values and use the cosine bound.",
+        "ta": "தனிமதிப்புகளை எடுத்து கொசைனின் வரம்பைப் பயன்படுத்துக.",
+        "math": [
+          "|\\sin\\beta-\\sin\\alpha|",
+          "=|\\cos c|\\,|\\beta-\\alpha|",
+          "\\le|\\beta-\\alpha|"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.29": {
+    "diagram": null,
+    "planEn": "Treat the measured temperature as continuous throughout the 22 seconds and differentiable between the endpoints. By the mean value theorem, some instantaneous heating rate equals the average heating rate.",
+    "planTa": "22 வினாடிகளிலும் அளவிடப்பட்ட வெப்பநிலை தொடர்ச்சியாகவும் உள் இடைவெளியில் வகையிடத்தக்கதாகவும் கொள்க. சராசரி மதிப்புத் தேற்றத்தால் ஒரு கணத்தின் வெப்ப உயர்வு வீதம் சராசரி வீதத்திற்குச் சமம்.",
+    "checkEn": "The total increase is 110 degrees over 22 seconds, yielding 5 degrees per second. The theorem guarantees existence of a time, not its exact value.",
+    "checkTa": "22 வினாடிகளில் மொத்த உயர்வு 110 பாகை; எனவே வினாடிக்கு 5 பாகை. தேற்றம் ஒரு நேரம் இருப்பதை உறுதி செய்கிறது; அதன் துல்லிய மதிப்பை அல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let T(t) be the temperature and write the initial and final values.",
+        "ta": "வெப்பநிலை T(t) என்க; தொடக்க மற்றும் இறுதி மதிப்புகளை எழுதுக.",
+        "math": [
+          "T(0)=-10^\\circ\\text{C}",
+          "T(22)=100^\\circ\\text{C}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the mean value theorem on the time interval.",
+        "ta": "நேர இடைவெளியில் சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\exists c\\in(0,22):",
+          "T'(c)=\\dfrac{T(22)-T(0)}{22}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate and conclude the required instantaneous rate occurs.",
+        "ta": "மதிப்பிட்டு தேவையான கணப்பொழுது வீதம் நிகழ்வதை நிறுவுக.",
+        "math": [
+          "T'(c)=\\dfrac{100-(-10)}{22}",
+          "=5^\\circ\\text{C/s}"
+        ]
+      }
+    ]
   }
 };
