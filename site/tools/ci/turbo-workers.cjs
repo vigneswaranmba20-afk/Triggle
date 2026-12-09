@@ -6,7 +6,9 @@ function workerCount(env=process.env,cpu=os.availableParallelism(),bytes=os.tota
 function partitions(rows,count) {
   assert([1,2].includes(count),'Unsupported worker count');
   assert(Array.isArray(rows)&&rows.length>0,'Missing notation fixtures');
-  const ids=rows.map(row=>row.id);
+  // Curriculum is loaded in a separate node:vm realm. Array.from creates a
+  // local array without changing fixture identity or order.
+  const ids=Array.from(rows,row=>row.id);
   assert(ids.every(id=>typeof id==='string'&&id.length>0),'Invalid fixture identity');
   assert.equal(new Set(ids).size,ids.length,'Duplicate notation fixture');
   const groups=Array.from({length:Math.min(count,rows.length)},()=>[]);

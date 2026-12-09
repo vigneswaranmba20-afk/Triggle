@@ -42,3 +42,14 @@ test('TURBO partitions every notation fixture exactly once and gates concurrency
   assert.equal(workerCount({HYPERDRIVE_TURBO_WORKERS:'2'},4,1024),1);
   assert.equal(workerCount({HYPERDRIVE_TURBO_WORKERS:'2'},4,mem),2);
 });
+
+test('TURBO accepts the actual cross-realm curriculum array shape',()=>{
+  const vm=require('node:vm');
+  const fixtures=vm.runInNewContext("Array.from({length:127},(_,i)=>({id:'q'+i}))");
+  for(const capacity of [1,2]){
+    const groups=partitions(fixtures,capacity);
+    assert.deepEqual(groups.flat().map(row=>row.id).sort(),Array.from(fixtures,row=>row.id).sort());
+    assert.equal(groups.flat().length,fixtures.length);
+    assert(groups.flat().every(row=>fixtures.includes(row)));
+  }
+});
