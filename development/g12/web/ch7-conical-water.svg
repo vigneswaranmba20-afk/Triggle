@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" role="img" aria-labelledby="title">
+  <title id="title">Axial section of the tank showing the similar water triangle and full cone.</title>
+  <rect width="400" height="264" rx="12" fill="#fcfefd"/>
+  <g font-family="system-ui,sans-serif" font-size="16" font-weight="600" fill="#20354a">
+    <path d="M104 42L200 218L296 42Z" fill="none" stroke="#20354a" stroke-width="3"/><path d="M136 101L200 218L264 101Z" fill="#14837526" stroke="#148375" stroke-width="3"/><line x1="200.00" y1="42.00" x2="200.00" y2="218.00" stroke="#20354a" stroke-width="1" stroke-dasharray="5 5"/><line x1="200.00" y1="42.00" x2="296.00" y2="42.00" stroke="#9a6117" stroke-width="2"/><line x1="200.00" y1="101.00" x2="264.00" y2="101.00" stroke="#8d3654" stroke-width="2"/><line x1="320.00" y1="42.00" x2="320.00" y2="218.00" stroke="#9a6117" stroke-width="2"/><line x1="83.00" y1="101.00" x2="83.00" y2="218.00" stroke="#8d3654" stroke-width="2"/><text x="247.0" y="34.0" text-anchor="middle" fill="#9a6117">5 m</text><text x="339.0" y="139.0" text-anchor="middle" fill="#9a6117">12 m</text><text x="58.0" y="167.0" text-anchor="middle" fill="#8d3654">h</text><text x="228.0" y="93.0" text-anchor="middle" fill="#8d3654">r</text>
+  </g>
+</svg>

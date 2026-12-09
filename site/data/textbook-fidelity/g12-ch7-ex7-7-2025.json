@@ -21,7 +21,19 @@
             "f(x)=x(x-4)^3"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-7-q1-i-graph.svg",
+        "alt": {
+          "en": "Use the marked points to compare the curve’s turns or changes in concavity.",
+          "ta": "வளைவரையின் திருப்பங்களை அல்லது குழிவு மாற்றங்களைக் குறித்த புள்ளிகளில் ஒப்பிடுக."
+        },
+        "caption": {
+          "en": "Use the marked points to compare the curve’s turns or changes in concavity.",
+          "ta": "வளைவரையின் திருப்பங்களை அல்லது குழிவு மாற்றங்களைக் குறித்த புள்ளிகளில் ஒப்பிடுக.",
+          "math": []
+        }
+      }
     },
     "1-ii": {
       "enPage": 44,
@@ -35,7 +47,19 @@
             "0<x<2\\pi"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-7-q1-ii-graph.svg",
+        "alt": {
+          "en": "Use the marked points to compare the curve’s turns or changes in concavity.",
+          "ta": "வளைவரையின் திருப்பங்களை அல்லது குழிவு மாற்றங்களைக் குறித்த புள்ளிகளில் ஒப்பிடுக."
+        },
+        "caption": {
+          "en": "Use the marked points to compare the curve’s turns or changes in concavity.",
+          "ta": "வளைவரையின் திருப்பங்களை அல்லது குழிவு மாற்றங்களைக் குறித்த புள்ளிகளில் ஒப்பிடுக.",
+          "math": []
+        }
+      }
     },
     "1-iii": {
       "enPage": 44,
@@ -48,7 +72,19 @@
             "f(x)=\\dfrac12(e^x-e^{-x})"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-7-q1-iii-graph.svg",
+        "alt": {
+          "en": "Use the marked points to compare the curve’s turns or changes in concavity.",
+          "ta": "வளைவரையின் திருப்பங்களை அல்லது குழிவு மாற்றங்களைக் குறித்த புள்ளிகளில் ஒப்பிடுக."
+        },
+        "caption": {
+          "en": "Use the marked points to compare the curve’s turns or changes in concavity.",
+          "ta": "வளைவரையின் திருப்பங்களை அல்லது குழிவு மாற்றங்களைக் குறித்த புள்ளிகளில் ஒப்பிடுக.",
+          "math": []
+        }
+      }
     },
     "2-i": {
       "enPage": 44,
@@ -61,7 +97,19 @@
             "f(x)=-3x^5+5x^3"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-7-q2-i-graph.svg",
+        "alt": {
+          "en": "Use the marked points to compare the curve’s turns or changes in concavity.",
+          "ta": "வளைவரையின் திருப்பங்களை அல்லது குழிவு மாற்றங்களைக் குறித்த புள்ளிகளில் ஒப்பிடுக."
+        },
+        "caption": {
+          "en": "Use the marked points to compare the curve’s turns or changes in concavity.",
+          "ta": "வளைவரையின் திருப்பங்களை அல்லது குழிவு மாற்றங்களைக் குறித்த புள்ளிகளில் ஒப்பிடுக.",
+          "math": []
+        }
+      }
     },
     "2-ii": {
       "enPage": 44,
@@ -74,7 +122,19 @@
             "f(x)=x\\log x"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-7-q2-ii-graph.svg",
+        "alt": {
+          "en": "Use the marked points to compare the curve’s turns or changes in concavity.",
+          "ta": "வளைவரையின் திருப்பங்களை அல்லது குழிவு மாற்றங்களைக் குறித்த புள்ளிகளில் ஒப்பிடுக."
+        },
+        "caption": {
+          "en": "Use the marked points to compare the curve’s turns or changes in concavity.",
+          "ta": "வளைவரையின் திருப்பங்களை அல்லது குழிவு மாற்றங்களைக் குறித்த புள்ளிகளில் ஒப்பிடுக.",
+          "math": []
+        }
+      }
     },
     "2-iii": {
       "enPage": 44,
@@ -87,7 +147,19 @@
             "f(x)=x^2e^{-2x}"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-7-q2-iii-graph.svg",
+        "alt": {
+          "en": "Use the marked points to compare the curve’s turns or changes in concavity.",
+          "ta": "வளைவரையின் திருப்பங்களை அல்லது குழிவு மாற்றங்களைக் குறித்த புள்ளிகளில் ஒப்பிடுக."
+        },
+        "caption": {
+          "en": "Use the marked points to compare the curve’s turns or changes in concavity.",
+          "ta": "வளைவரையின் திருப்பங்களை அல்லது குழிவு மாற்றங்களைக் குறித்த புள்ளிகளில் ஒப்பிடுக.",
+          "math": []
+        }
+      }
     },
     "3": {
       "enPage": 44,
@@ -100,7 +172,19 @@
             "f(x)=4x^3+3x^2-6x+1"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-7-q3-graph.svg",
+        "alt": {
+          "en": "Use the marked points to compare the curve’s turns or changes in concavity.",
+          "ta": "வளைவரையின் திருப்பங்களை அல்லது குழிவு மாற்றங்களைக் குறித்த புள்ளிகளில் ஒப்பிடுக."
+        },
+        "caption": {
+          "en": "Use the marked points to compare the curve’s turns or changes in concavity.",
+          "ta": "வளைவரையின் திருப்பங்களை அல்லது குழிவு மாற்றங்களைக் குறித்த புள்ளிகளில் ஒப்பிடுக.",
+          "math": []
+        }
+      }
     }
   }
 }

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" role="img" aria-labelledby="title">
+  <title id="title">A cylinder with radius r and height h subject to their fixed sum.</title>
+  <rect width="400" height="264" rx="12" fill="#fcfefd"/>
+  <g font-family="system-ui,sans-serif" font-size="16" font-weight="600" fill="#20354a">
+    <path d="M121 67v118a79 25 0 0 0 158 0V67" fill="#14837514" stroke="#148375" stroke-width="3"/><ellipse cx="200" cy="67" rx="79" ry="25" fill="#fcfefd" stroke="#148375" stroke-width="3"/><line x1="200.00" y1="67.00" x2="279.00" y2="67.00" stroke="#8d3654" stroke-width="2"/><line x1="306.00" y1="67.00" x2="306.00" y2="185.00" stroke="#9a6117" stroke-width="2"/><text x="235.0" y="59.0" text-anchor="middle" fill="#8d3654">r</text><text x="324.0" y="131.0" text-anchor="middle" fill="#9a6117">h</text>
+  </g>
+</svg>

@@ -52,7 +52,21 @@
           "ta": "ஒரு செவ்வகத் தோட்டத்திற்கு 40 மீட்டர் கம்பி வேலி அமைக்கப்படுகிறது. தோட்டத்தின் மீப்பெரு பரப்பைக் காண்க.",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-garden.svg",
+        "alt": {
+          "en": "All four sides of the rectangular garden use fencing.",
+          "ta": "செவ்வகத் தோட்டத்தின் நான்கு பக்கங்களிலும் வேலி உள்ளது."
+        },
+        "caption": {
+          "en": "All four sides of the rectangular garden use fencing.",
+          "ta": "செவ்வகத் தோட்டத்தின் நான்கு பக்கங்களிலும் வேலி உள்ளது.",
+          "math": [
+            "2x+2y=40"
+          ]
+        }
+      }
     },
     "5": {
       "enPage": 47,
@@ -63,7 +77,21 @@
           "ta": "ஒரு செவ்வகப் பக்கத்தில் 24 சதுர செ.மீ. அளவிற்கு அச்சிடப்படுகிறது. மேல், கீழ் ஓரங்கள் ஒவ்வொன்றும் 1.5 செ.மீ. மற்ற இரு ஓரங்கள் ஒவ்வொன்றும் 1 செ.மீ. காகிதத்தின் குறைந்த பரப்பிற்கான பக்கப் பரிமாணங்களைக் காண்க.",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-print-margins.svg",
+        "alt": {
+          "en": "The shaded printed area is inside the rectangular sheet and its margins.",
+          "ta": "நிறமிட்ட அச்சுப் பகுதி செவ்வகத் தாளிலும் அதன் ஓரங்களுக்குள்ளும் உள்ளது."
+        },
+        "caption": {
+          "en": "The shaded printed area is inside the rectangular sheet and its margins.",
+          "ta": "நிறமிட்ட அச்சுப் பகுதி செவ்வகத் தாளிலும் அதன் ஓரங்களுக்குள்ளும் உள்ளது.",
+          "math": [
+            "A=(x+2)\\left(\\dfrac{24}{x}+3\\right)"
+          ]
+        }
+      }
     },
     "6": {
       "enPage": 47,
@@ -74,7 +102,21 @@
           "ta": "ஆற்றை ஒட்டிய செவ்வக மேய்ச்சல் நிலத்தின் பரப்பு 1,80,000 சதுர மீட்டர். ஆற்றை ஒட்டிய பக்கத்தில் வேலி தேவையில்லை. தேவைப்படும் வேலிக் கம்பியின் குறைந்தபட்ச நீளத்தைக் காண்க.",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-pasture-river.svg",
+        "alt": {
+          "en": "Only the three jade edges need fencing. The fourth edge follows the river.",
+          "ta": "மூன்று பச்சை ஓரங்களுக்கு மட்டும் வேலி தேவை. நான்காவது ஓரம் ஆற்றை ஒட்டிச் செல்கிறது."
+        },
+        "caption": {
+          "en": "Only the three jade edges need fencing. The fourth edge follows the river.",
+          "ta": "மூன்று பச்சை ஓரங்களுக்கு மட்டும் வேலி தேவை. நான்காவது ஓரம் ஆற்றை ஒட்டிச் செல்கிறது.",
+          "math": [
+            "xy=180000,\\quad L=2x+y"
+          ]
+        }
+      }
     },
     "7": {
       "enPage": 47,
@@ -85,7 +127,21 @@
           "ta": "10 செ.மீ. ஆரமுள்ள வட்டத்தில் உள்ளமையும் மீப்பெரு பரப்புடைய செவ்வகத்தின் பரிமாணங்களைக் காண்க.",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-inscribed-rectangle.svg",
+        "alt": {
+          "en": "A rectangle inscribed in a circle has its diagonal equal to the diameter.",
+          "ta": "வட்டத்திற்குள் அமையும் செவ்வகத்தின் மூலைவிட்டம் வட்டத்தின் விட்டத்திற்குச் சமம்."
+        },
+        "caption": {
+          "en": "A rectangle inscribed in a circle has its diagonal equal to the diameter.",
+          "ta": "வட்டத்திற்குள் அமையும் செவ்வகத்தின் மூலைவிட்டம் வட்டத்தின் விட்டத்திற்குச் சமம்.",
+          "math": [
+            "x^2+y^2=400"
+          ]
+        }
+      }
     },
     "8": {
       "enPage": 47,
@@ -96,7 +152,21 @@
           "ta": "கொடுக்கப்பட்ட சுற்றளவுள்ள செவ்வகங்களுள் சதுரம் மீப்பெரு பரப்பைக் கொண்டிருக்கும் என நிறுவுக.",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-fixed-perimeter.svg",
+        "alt": {
+          "en": "The four sides of the rectangle have fixed total length.",
+          "ta": "செவ்வகத்தின் நான்கு பக்கங்களின் மொத்த நீளம் மாறாது."
+        },
+        "caption": {
+          "en": "The four sides of the rectangle have fixed total length.",
+          "ta": "செவ்வகத்தின் நான்கு பக்கங்களின் மொத்த நீளம் மாறாது.",
+          "math": [
+            "2x+2y=P"
+          ]
+        }
+      }
     },
     "9": {
       "enPage": 47,
@@ -118,7 +188,21 @@
           "ta": "சதுர அடித்தளமும் 108 சதுர செ.மீ. வெளிப்புறப் பரப்பும் கொண்ட திறந்த பெட்டிக்கு மீப்பெரு கன அளவைக் கொடுக்கும் பரிமாணங்களைக் காண்க.",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-open-square-box.svg",
+        "alt": {
+          "en": "An open square box has one square base and four side faces.",
+          "ta": "திறந்த சதுரப் பெட்டிக்கு ஒரு சதுர அடியும் நான்கு பக்க முகங்களும் உள்ளன."
+        },
+        "caption": {
+          "en": "An open square box has one square base and four side faces.",
+          "ta": "திறந்த சதுரப் பெட்டிக்கு ஒரு சதுர அடியும் நான்கு பக்க முகங்களும் உள்ளன.",
+          "math": [
+            "x^2+4xh=108"
+          ]
+        }
+      }
     },
     "11": {
       "enPage": 47,
@@ -130,7 +214,21 @@
           "math": []
         }
       ],
-      "sourceDiscrepancy": "A positive-radius positive-height cylinder has no attained minimum. The limit 0 is attained only if degenerate endpoint cases are admitted."
+      "sourceDiscrepancy": "A positive-radius positive-height cylinder has no attained minimum. The limit 0 is attained only if degenerate endpoint cases are admitted.",
+      "figure": {
+        "src": "ch7-cylinder-constraint.svg",
+        "alt": {
+          "en": "A cylinder with radius r and height h subject to their fixed sum.",
+          "ta": "ஆரம் r, உயரம் h கொண்ட உருளை. அவற்றின் கூடுதல் மாறாதது."
+        },
+        "caption": {
+          "en": "A cylinder with radius r and height h subject to their fixed sum.",
+          "ta": "ஆரம் r, உயரம் h கொண்ட உருளை. அவற்றின் கூடுதல் மாறாதது.",
+          "math": [
+            "r+h=6"
+          ]
+        }
+      }
     },
     "12": {
       "enPage": 47,

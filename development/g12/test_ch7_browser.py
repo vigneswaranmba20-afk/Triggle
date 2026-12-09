@@ -1,4 +1,4 @@
-"""Verify first derivatives and related rates in the Grade 12 reader on mobile."""
+"""Verify Chapter 7 source fidelity, navigation and SOCRATES figures on mobile."""
 import functools
 from http.server import ThreadingHTTPServer
 import os
@@ -18,7 +18,26 @@ from edition2025.ch7_ex7_7 import SOURCE as EX77
 from edition2025.ch7_ex7_8 import SOURCE as EX78
 from edition2025.ch7_ex7_9 import SOURCE as EX79
 from edition2025.ch7_ex7_10 import SOURCE as EX710
+from socrates_preflight import check_fullscreen
 from test_ch3_browser import Silent, check_source
+
+
+def check_figure(page, qid, filename, translated, lang):
+    page.evaluate('(id) => location.hash = id',qid)
+    expect(page.locator('main')).to_have_attribute('data-route',qid)
+    for mode in ('exam','detailed'):
+        page.locator(f'.vp-toggle [data-mode="{mode}"]').tap()
+        panel=page.locator(f'.vp-panel[data-mode="{mode}"]')
+        figure=panel.locator('.socrates-figure')
+        expect(figure).to_have_count(1)
+        diagram=figure.locator('img')
+        expect(diagram).to_be_visible()
+        assert diagram.evaluate('img => img.decode().then(() => img.naturalWidth > 0)')
+        assert diagram.evaluate('img => img.getBoundingClientRect().right <= innerWidth')
+        assert filename in diagram.get_attribute('src')
+        assert (translated in diagram.get_attribute('alt'))==(lang=='ta')
+        check_fullscreen(page,figure)
+    page.locator('.vp-toggle [data-mode="exam"]').tap()
 
 
 def run(build):
@@ -42,16 +61,7 @@ def run(build):
                         page.locator('#language').tap()
                     check_source(page,EX71,lang,width,overflows)
                     expect(page.locator('main .meta')).to_contain_text('volume 2' if lang=='en' else 'தொகுதி 2')
-                    qid='g12-ch7-ex7.1-q7'
-                    page.evaluate('(id) => location.hash = id',qid)
-                    expect(page.locator('main')).to_have_attribute('data-route',qid)
-                    if page.locator('#deep').get_attribute('open') is None:
-                        page.locator('#deep summary').tap()
-                    diagram=page.locator('.question-figure img')
-                    expect(diagram).to_be_visible()
-                    page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
-                    assert diagram.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
-                    assert ('கி.மீ.' in diagram.get_attribute('alt'))==(lang=='ta')
+                    check_figure(page,'g12-ch7-ex7.1-q7','beacon-related-rates.svg','கி.மீ.',lang)
                 for source,count in ((EX72,14),(EX73,17),(EX74,9),(EX75,12),(EX76,9),(EX77,7),(EX78,12),(EX79,9),(EX710,20)):
                     page.locator('.breadcrumb a[href="#chapter-7"]').tap()
                     page.locator(f'a[href="#ex-{source["exercise"]}"]').tap()
@@ -69,17 +79,7 @@ def run(build):
                         ('7.9','2-iii','sketch-rational','கிளைகள்'),
                         ('7.9','2-iv','sketch-logistic','வளைவரை'),
                     ):
-                        qid=f'g12-ch7-ex{exercise}-q{key}'
-                        page.evaluate('(id) => location.hash = id',qid)
-                        expect(page.locator('main')).to_have_attribute('data-route',qid)
-                        if page.locator('#deep').get_attribute('open') is None:
-                            page.locator('#deep summary').tap()
-                        figure=page.locator('.question-figure img')
-                        expect(figure).to_be_visible()
-                        page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
-                        assert figure.evaluate('e => e.getBoundingClientRect().right <= innerWidth')
-                        assert filename in figure.get_attribute('src')
-                        assert (translated in figure.get_attribute('alt'))==(lang=='ta')
+                        check_figure(page,f'g12-ch7-ex{exercise}-q{key}',filename,translated,lang)
                     page.locator('#language').tap()
                 context.close()
             browser.close()
@@ -88,7 +88,7 @@ def run(build):
         server.server_close()
     assert not overflows,overflows
     assert not errors,errors
-    print('PASS all 125 Exercises 7.1–7.10 routes and seven diagrams in EN/TA at 320/390/412px.')
+    print('PASS all 125 Exercises 7.1–7.10 source-to-reader routes and seven refined diagrams in EN/TA at 320/390/412px.')
 
 
 if __name__=='__main__':

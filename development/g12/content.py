@@ -49,6 +49,8 @@ def textbook_item(source, key, quick, deep, answer, **extra):
     chapter, exercise = source['chapter'], source['exercise']
     row = source['questions'][key]
     provenance = {'volume': source['volume'], 'pdfOffset': source['pdfOffset']} if source['volume'] != 1 else {}
+    if 'figure' in row:
+        extra.setdefault('figure', row['figure'])
     return dict(
         id=f'g12-ch{chapter}-ex{exercise}-q{key}', chapter=chapter, exercise=exercise, key=key,
         pages=pair(row['enPage'], row['taPage']), prompt=row['prompt'],

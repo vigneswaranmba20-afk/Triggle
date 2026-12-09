@@ -54,15 +54,17 @@ def verify():
     for key,(xmin,xmax,ymin,ymax),curve,count in sketches:
         asset=rows[key]['figure']['src']
         root=ElementTree.parse(HERE/'web'/asset).getroot()
-        group=next(g for g in root.findall('{*}g') if g.get('clip-path')=='url(#plot)')
+        plot=root.find('.//{*}clipPath[@id="plot"]/{*}rect')
+        left,top,width,height=[float(plot.attrib[name]) for name in ('x','y','width','height')]
+        group=next(g for g in root.findall('.//{*}g') if g.get('clip-path')=='url(#plot)')
         paths=group.findall('{*}path')
         assert len(paths)==count
         for path in paths:
             pixels=[tuple(map(float,point.lstrip('ML').split(','))) for point in path.get('d').split()]
             assert len(pixels)==161
             for px,py in pixels:
-                coordinate=xmin+(px-35)*(xmax-xmin)/306
-                projected=ymax-(py-19)*(ymax-ymin)/165
+                coordinate=xmin+(px-left)*(xmax-xmin)/width
+                projected=ymax-(py-top)*(ymax-ymin)/height
                 if key=='2-iii' and abs(abs(coordinate)-2)<.10:
                     continue  # subpixel rounding is amplified near a pole
                 assert abs(projected-curve(coordinate))<.014, (key,coordinate,projected)

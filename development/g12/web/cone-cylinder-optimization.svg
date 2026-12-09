@@ -1,11 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 215" role="img" aria-labelledby="title">
-  <title id="title">Axial section of a cone and an upright inscribed cylinder</title>
-  <rect width="360" height="215" rx="10" fill="#fff"/>
-  <path d="M60 172L180 22l120 150Z" fill="none" stroke="#156da2" stroke-width="2.5"/>
-  <path d="M180 22v150" stroke="#9baec4" stroke-width="1.5" stroke-dasharray="5 4"/>
-  <path d="M100 172v-50h160v50Z" fill="#156da21a" stroke="#1f586e" stroke-width="2"/>
-  <path d="M50 122h10m-5 0v50m-5 0h10M311 22h10m-5 0v150m-5 0h10M180 183v13m120-13v13M180 190h120" fill="none" stroke="#617387" stroke-width="1.4"/>
-  <g fill="#1f3551" font-family="system-ui,sans-serif" font-size="15" text-anchor="middle">
-    <text x="42" y="151">h</text><text x="330" y="99">b</text><text x="240" y="210">a</text><text x="218" y="114">r</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" role="img" aria-labelledby="title">
+  <title id="title">Axial section showing the upright cylinder’s height and radius inside the cone.</title>
+  <rect width="400" height="264" rx="12" fill="#fcfefd"/>
+  <g font-family="system-ui,sans-serif" font-size="16" font-weight="600" fill="#20354a">
+    <path d="M64 210L200 34L336 210Z" fill="none" stroke="#20354a" stroke-width="3"/><path d="M109.33 210v-58.67h181.34V210Z" fill="#14837524" stroke="#148375" stroke-width="3"/><line x1="200.00" y1="34.00" x2="200.00" y2="210.00" stroke="#20354a" stroke-width="1" stroke-dasharray="5 5"/><line x1="200.00" y1="151.33" x2="290.67" y2="151.33" stroke="#8d3654" stroke-width="2.6"/><line x1="80.00" y1="151.33" x2="80.00" y2="210.00" stroke="#8d3654" stroke-width="2"/><line x1="353.00" y1="34.00" x2="353.00" y2="210.00" stroke="#9a6117" stroke-width="2"/><text x="65.0" y="185.0" text-anchor="middle" fill="#8d3654">h</text><text x="370.0" y="129.0" text-anchor="middle" fill="#9a6117">b</text><text x="267.0" y="235.0" text-anchor="middle" fill="#9a6117">a</text><text x="241.0" y="141.0" text-anchor="middle" fill="#8d3654">r</text>
   </g>
 </svg>

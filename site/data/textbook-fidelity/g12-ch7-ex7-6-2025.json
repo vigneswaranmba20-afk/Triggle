@@ -22,7 +22,19 @@
             "x\\in[1,7]"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-6-q1-i-graph.svg",
+        "alt": {
+          "en": "The curve on the stated interval, with its candidate points marked.",
+          "ta": "கொடுத்த இடைவெளியில் வளைவரையும் குறித்த நிலை உள்ளீடுகளும்."
+        },
+        "caption": {
+          "en": "The curve on the stated interval, with its candidate points marked.",
+          "ta": "கொடுத்த இடைவெளியில் வளைவரையும் குறித்த நிலை உள்ளீடுகளும்.",
+          "math": []
+        }
+      }
     },
     "1-ii": {
       "enPage": 40,
@@ -36,7 +48,19 @@
             "x\\in[-1,2]"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-6-q1-ii-graph.svg",
+        "alt": {
+          "en": "The curve on the stated interval, with its candidate points marked.",
+          "ta": "கொடுத்த இடைவெளியில் வளைவரையும் குறித்த நிலை உள்ளீடுகளும்."
+        },
+        "caption": {
+          "en": "The curve on the stated interval, with its candidate points marked.",
+          "ta": "கொடுத்த இடைவெளியில் வளைவரையும் குறித்த நிலை உள்ளீடுகளும்.",
+          "math": []
+        }
+      }
     },
     "1-iii": {
       "enPage": 40,
@@ -50,7 +74,19 @@
             "x\\in[-1,1]"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-6-q1-iii-graph.svg",
+        "alt": {
+          "en": "The curve on the stated interval, with its candidate points marked.",
+          "ta": "கொடுத்த இடைவெளியில் வளைவரையும் குறித்த நிலை உள்ளீடுகளும்."
+        },
+        "caption": {
+          "en": "The curve on the stated interval, with its candidate points marked.",
+          "ta": "கொடுத்த இடைவெளியில் வளைவரையும் குறித்த நிலை உள்ளீடுகளும்.",
+          "math": []
+        }
+      }
     },
     "1-iv": {
       "enPage": 40,
@@ -64,7 +100,19 @@
             "x\\in[0,\\pi/2]"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-6-q1-iv-graph.svg",
+        "alt": {
+          "en": "The curve on the stated interval, with its candidate points marked.",
+          "ta": "கொடுத்த இடைவெளியில் வளைவரையும் குறித்த நிலை உள்ளீடுகளும்."
+        },
+        "caption": {
+          "en": "The curve on the stated interval, with its candidate points marked.",
+          "ta": "கொடுத்த இடைவெளியில் வளைவரையும் குறித்த நிலை உள்ளீடுகளும்.",
+          "math": []
+        }
+      }
     },
     "2-i": {
       "enPage": 40,
@@ -77,7 +125,19 @@
             "f(x)=2x^3+3x^2-12x"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-6-q2-i-graph.svg",
+        "alt": {
+          "en": "The curve with the local turning points marked.",
+          "ta": "இடஞ்சார்ந்த திருப்பப் புள்ளிகள் குறித்த வளைவரை."
+        },
+        "caption": {
+          "en": "The curve with the local turning points marked.",
+          "ta": "இடஞ்சார்ந்த திருப்பப் புள்ளிகள் குறித்த வளைவரை.",
+          "math": []
+        }
+      }
     },
     "2-ii": {
       "enPage": 40,
@@ -90,7 +150,19 @@
             "f(x)=\\dfrac{x}{x-5}"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-6-q2-ii-graph.svg",
+        "alt": {
+          "en": "Separate decreasing branches on each side of the excluded input five.",
+          "ta": "விலக்கப்பட்ட ஐந்தின் இருபுறமும் தனித்தனி இறங்கும் கிளைகள்."
+        },
+        "caption": {
+          "en": "Separate decreasing branches on each side of the excluded input five.",
+          "ta": "விலக்கப்பட்ட ஐந்தின் இருபுறமும் தனித்தனி இறங்கும் கிளைகள்.",
+          "math": []
+        }
+      }
     },
     "2-iii": {
       "enPage": 40,
@@ -103,7 +175,19 @@
             "f(x)=\\dfrac{e^x}{1-e^x}"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-6-q2-iii-graph.svg",
+        "alt": {
+          "en": "Two increasing branches separated by the excluded input zero.",
+          "ta": "விலக்கப்பட்ட பூச்சியத்தால் பிரிந்த இரண்டு ஏறும் கிளைகள்."
+        },
+        "caption": {
+          "en": "Two increasing branches separated by the excluded input zero.",
+          "ta": "விலக்கப்பட்ட பூச்சியத்தால் பிரிந்த இரண்டு ஏறும் கிளைகள்.",
+          "math": []
+        }
+      }
     },
     "2-iv": {
       "enPage": 40,
@@ -116,7 +200,19 @@
             "f(x)=\\dfrac{x^3}{3}-\\log x"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-6-q2-iv-graph.svg",
+        "alt": {
+          "en": "The curve with the local turning points marked.",
+          "ta": "இடஞ்சார்ந்த திருப்பப் புள்ளிகள் குறித்த வளைவரை."
+        },
+        "caption": {
+          "en": "The curve with the local turning points marked.",
+          "ta": "இடஞ்சார்ந்த திருப்பப் புள்ளிகள் குறித்த வளைவரை.",
+          "math": []
+        }
+      }
     },
     "2-v": {
       "enPage": 40,
@@ -130,7 +226,19 @@
             "x\\in(0,2\\pi)"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-6-q2-v-graph.svg",
+        "alt": {
+          "en": "The curve with the local turning points marked.",
+          "ta": "இடஞ்சார்ந்த திருப்பப் புள்ளிகள் குறித்த வளைவரை."
+        },
+        "caption": {
+          "en": "The curve with the local turning points marked.",
+          "ta": "இடஞ்சார்ந்த திருப்பப் புள்ளிகள் குறித்த வளைவரை.",
+          "math": []
+        }
+      }
     }
   }
 }
