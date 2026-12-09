@@ -7921,5 +7921,478 @@ window.SocratesGrade12 = {
         ]
       }
     ]
+  },
+  "g12-ch7-example-7.57": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "The second derivative tells which way the curve bends. Factor it to locate possible inflection numbers, test the sign in each interval, then substitute into the original function to obtain the actual points.",
+    "planTa": "இரண்டாம் வகைக்கெழு வளைவரையின் குழிவுத் திசையைத் தருகிறது. காரணிப்படுத்தி வளைவு மாற்றத்திற்கான எண்களைக் கண்டு, இடைவெளிகளில் குறியைச் சோதித்து, மூலச் சார்பில் பிரதியிட்டுப் புள்ளிகளைக் காண்க.",
+    "checkEn": "The figure represents the second derivative, not the original quartic. Its roots are 1 and 3. The original curve changes concavity at both numbers.",
+    "checkTa": "படம் மூல நான்காம்படிச் சார்பை அல்ல, இரண்டாம் வகைக்கெழுவைக் குறிக்கிறது. அதன் மூலங்கள் 1, 3. மூல வளைவரை இரண்டிலும் குழிவை மாற்றுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate by the product rule and factor the first derivative.",
+        "ta": "பெருக்கல் விதியால் வகையிட்டு முதல் வகைக்கெழுவைக் காரணிப்படுத்துக.",
+        "math": [
+          "f'(x)=3(x-1)^2(x-5)+(x-1)^3",
+          "=4(x-1)^2(x-4)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate again and simplify.",
+        "ta": "மீண்டும் வகையிட்டுச் சுருக்குக.",
+        "math": [
+          "f''(x)=8(x-1)(x-4)+4(x-1)^2",
+          "=12(x-1)(x-3)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set the second derivative to zero.",
+        "ta": "இரண்டாம் வகைக்கெழுவைப் பூச்சியமாக்குக.",
+        "math": [
+          "f''(x)=0\\implies x=1,3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check signs: positive means concave up, negative means concave down.",
+        "ta": "குறிகளைச் சோதிக்க: மிகை மேல்நோக்கிக் குழிவு, குறை கீழ்நோக்கிக் குழிவு.",
+        "math": [
+          "x<1\\ \\text{or}\\ x>3:\\ f''(x)>0",
+          "1<x<3:\\ f''(x)<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The concavity changes at both roots; evaluate the original function.",
+        "ta": "இரு மூலங்களிலும் குழிவு மாறுகிறது; மூலச் சார்பின் மதிப்புகளைக் காண்க.",
+        "math": [
+          "f(1)=0,\\quad f(3)=2^3(-2)=-16",
+          "(1,0),\\ (3,-16)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.58": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Differentiate twice. The sign of sine is constant between successive multiples of pi. Use the period 2 pi to describe all such intervals, including negative x.",
+    "planTa": "இருமுறை வகையிடுக. பை மடங்குகளுக்கு இடையில் சைனின் குறி மாறாது. 2 பை காலஅளவைக் கொண்டு குறை x உட்பட அனைத்து இடைவெளிகளையும் எழுதுக.",
+    "checkEn": "The second derivative changes sign at every integer multiple of pi. The original curve passes through height 3 at each of these points.",
+    "checkTa": "பையின் ஒவ்வொரு முழு எண் மடங்கிலும் இரண்டாம் வகைக்கெழுக் குறி மாறுகிறது. மூல வளைவரையின் உயரம் இப்புள்ளிகளில் 3.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the first and second derivatives.",
+        "ta": "முதல் மற்றும் இரண்டாம் வகைக்கெழுக்களைக் காண்க.",
+        "math": [
+          "y'=\\cos x,\\quad y''=-\\sin x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Locate the possible concavity changes.",
+        "ta": "குழிவு மாறக்கூடிய இடங்களைக் காண்க.",
+        "math": [
+          "y''=0\\implies x=n\\pi,\\ n\\in\\mathbb Z"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Identify every downward-concave interval.",
+        "ta": "கீழ்நோக்கிக் குழிவுள்ள அனைத்து இடைவெளிகளையும் காண்க.",
+        "math": [
+          "2n\\pi<x<(2n+1)\\pi",
+          "\\sin x>0\\implies y''<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Identify every upward-concave interval.",
+        "ta": "மேல்நோக்கிக் குழிவுள்ள அனைத்து இடைவெளிகளையும் காண்க.",
+        "math": [
+          "(2n+1)\\pi<x<(2n+2)\\pi",
+          "\\sin x<0\\implies y''>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the inflection points using the original curve.",
+        "ta": "மூல வளைவரையிலிருந்து வளைவு மாற்றுப் புள்ளிகளைக் காண்க.",
+        "math": [
+          "y(n\\pi)=3,\\quad (n\\pi,3),\\ n\\in\\mathbb Z"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.59": {
+    "diagram": null,
+    "planEn": "Find the only stationary number by setting the first derivative to zero. Use the second derivative there to decide whether it is a minimum or maximum.",
+    "planTa": "முதல் வகைக்கெழுவைப் பூச்சியமாக்கி ஒரே நிலை எண்ணைக் காண்க. அந்த இடத்தில் இரண்டாம் வகைக்கெழுவால் சிறுமமா பெருமமா எனத் தீர்மானிக்க.",
+    "checkEn": "The first derivative is negative before −2 and positive afterwards, independently confirming a minimum. There is no other stationary number.",
+    "checkTa": "−2-க்கு முன் முதல் வகைக்கெழு குறை; பின்னர் மிகை. இது சிறுமத்தை உறுதி செய்கிறது. வேறு நிலை எண் இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate and solve for the stationary number.",
+        "ta": "வகையிட்டு நிலை எண்ணைத் தீர்க்க.",
+        "math": [
+          "f'(x)=4x^3+32",
+          "f'(x)=0\\implies x^3=-8\\implies x=-2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the second derivative test.",
+        "ta": "இரண்டாம் வகைக்கெழுச் சோதனையைப் பயன்படுத்துக.",
+        "math": [
+          "f''(x)=12x^2",
+          "f''(-2)=48>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the local minimum using the original function.",
+        "ta": "மூலச் சார்பில் இடஞ்சார்ந்த சிறுமத்தை மதிப்பிடுக.",
+        "math": [
+          "f(-2)=16-64=-48"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.60": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "The second derivative test classifies the stationary points at −1 and 1, but a zero second derivative at 0 is inconclusive. At that point use the sign change of the first derivative instead.",
+    "planTa": "−1, 1 ஆகிய நிலைப்புள்ளிகளை இரண்டாம் வகைக்கெழுச் சோதனை வகைப்படுத்தும். 0-இல் இரண்டாம் வகைக்கெழு பூச்சியம் என்பதால் முடிவு பெற முடியாது; அங்கு முதல் வகைக்கெழுக் குறி மாற்றத்தைப் பயன்படுத்துக.",
+    "checkEn": "The polynomial is even. It has equal minima at opposite points and a local maximum at zero. Zero second derivative alone does not establish an inflection point or an extremum.",
+    "checkTa": "பல்லுறுப்புக் கோவை இரட்டைச் சார்பு. எதிரெதிர் புள்ளிகளில் சம சிறுமங்களும் பூச்சியத்தில் இடஞ்சார்ந்த பெருமமும் உள்ளன. இரண்டாம் வகைக்கெழு பூச்சியம் என்பது மட்டும் அறுதியையோ வளைவு மாற்றத்தையோ நிறுவாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate and factor to find all stationary numbers.",
+        "ta": "வகையிட்டுக் காரணிப்படுத்தி அனைத்து நிலை எண்களையும் காண்க.",
+        "math": [
+          "f'(x)=24x^5-24x^3",
+          "=24x^3(x-1)(x+1)",
+          "x=-1,0,1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the second derivative and evaluate it at the outer stationary points.",
+        "ta": "இரண்டாம் வகைக்கெழுவைக் கண்டு வெளிப்புற நிலைப்புள்ளிகளில் மதிப்பிடுக.",
+        "math": [
+          "f''(x)=120x^4-72x^2",
+          "f''(\\pm1)=48>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The two outer points are minima; evaluate their values.",
+        "ta": "இரு வெளிப்புறப் புள்ளிகளும் சிறுமங்கள்; மதிப்புகளைக் காண்க.",
+        "math": [
+          "f(-1)=f(1)=4-6=-2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At zero the second derivative is zero; check the first derivative signs.",
+        "ta": "பூச்சியத்தில் இரண்டாம் வகைக்கெழு பூச்சியம்; முதல் வகைக்கெழுக் குறிகளைச் சோதிக்க.",
+        "math": [
+          "f''(0)=0",
+          "-1<x<0:\\ f'(x)>0",
+          "0<x<1:\\ f'(x)<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The change from positive to negative gives the local maximum.",
+        "ta": "மிகையிலிருந்து குறைக்கு மாறுவதால் இடஞ்சார்ந்த பெருமம்.",
+        "math": [
+          "f(0)=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.61": {
+    "diagram": null,
+    "planEn": "The linear constraint allows the two-variable expression to be written in terms of x alone. Differentiate the resulting polynomial and recover y from the constraint after classifying the extrema.",
+    "planTa": "நேரியல் கட்டுப்பாட்டால் இருமாறிக் கோவையை x மட்டும் கொண்ட சார்பாக மாற்றலாம். பல்லுறுப்பை வகையிட்டு அறுதிகளை வகைப்படுத்தியபின் கட்டுப்பாட்டிலிருந்து y-ஐக் காண்க.",
+    "checkEn": "The product squared is always nonnegative, so the two zero values are absolute minima. The value 625 is local, not an absolute maximum over the unrestricted line.",
+    "checkTa": "பெருக்கலின் வர்க்கம் குறையற்றது; இரண்டு பூச்சிய மதிப்புகளும் மீச்சிறு சிறுமங்கள். கட்டுப்பாடற்ற முழுக் கோட்டில் 625 இடஞ்சார்ந்த பெருமம் மட்டுமே.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the constraint to express the function in one variable.",
+        "ta": "கட்டுப்பாட்டால் சார்பை ஒரு மாறியில் எழுதுக.",
+        "math": [
+          "y=10-x",
+          "F(x)=x^2(10-x)^2",
+          "=x^4-20x^3+100x^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find and factor the derivative.",
+        "ta": "வகைக்கெழுவைக் கண்டு காரணிப்படுத்துக.",
+        "math": [
+          "F'(x)=4x^3-60x^2+200x",
+          "=4x(x-5)(x-10)",
+          "x=0,5,10"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the second derivative test at all three points.",
+        "ta": "மூன்று புள்ளிகளிலும் இரண்டாம் வகைக்கெழுச் சோதனையைப் பயன்படுத்துக.",
+        "math": [
+          "F''(x)=12x^2-120x+200",
+          "F''(0)=F''(10)=200>0",
+          "F''(5)=-100<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Recover the two minimum points and their values.",
+        "ta": "இரு சிறுமப் புள்ளிகளையும் மதிப்புகளையும் காண்க.",
+        "math": [
+          "(0,10),\\ (10,0):\\ F=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Recover the local maximum point and value.",
+        "ta": "இடஞ்சார்ந்த பெருமப் புள்ளியையும் மதிப்பையும் காண்க.",
+        "math": [
+          "x=5,\\ y=5",
+          "F(5)=5^2\\cdot5^2=625"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.62": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Cutting a square of side x at every corner reduces each base dimension by 2x and creates height x. A real box requires x strictly between 0 and 6. Maximize volume on that feasible interval.",
+    "planTa": "ஒவ்வொரு மூலையிலும் x பக்கமுள்ள சதுரத்தை வெட்டினால் அடிப்பகுதியின் ஒவ்வொரு பக்கமும் 2x குறைகிறது; உயரம் x ஆகிறது. உண்மையான பெட்டிக்கு 0<x<6 தேவை. இவ்விடைவெளியில் கன அளவைப் பெருமமாக்குக.",
+    "checkEn": "At the endpoints x=0 and x=6 the volume would be zero, so neither is a usable box. At x=2 the dimensions are 8 by 8 by 2.",
+    "checkTa": "x=0, x=6 ஆகிய முனைகளில் கன அளவு பூச்சியம்; பெட்டி உருவாகாது. x=2-இல் அளவுகள் 8, 8, 2.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Define the cut size and the resulting dimensions.",
+        "ta": "வெட்டின் அளவையும் கிடைக்கும் பரிமாணங்களையும் வரையறுக்க.",
+        "math": [
+          "0<x<6",
+          "l=w=12-2x,\\quad h=x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the volume as a function of the cut size.",
+        "ta": "வெட்டு அளவின் சார்பாக கன அளவை எழுதுக.",
+        "math": [
+          "V(x)=x(12-2x)^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate and factor the result.",
+        "ta": "வகையிட்டு முடிவைக் காரணிப்படுத்துக.",
+        "math": [
+          "V'(x)=(12-2x)^2-4x(12-2x)",
+          "=(12-2x)(12-6x)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the feasible critical point and verify the sign change.",
+        "ta": "பொருந்தும் நிலைப்புள்ளியைக் கண்டு குறி மாற்றத்தை உறுதிசெய்க.",
+        "math": [
+          "V'(x)=0\\implies x=2,6",
+          "0<x<2:\\ V'>0",
+          "2<x<6:\\ V'<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the maximum volume and give the cut size.",
+        "ta": "பெரும கன அளவையும் வெட்டின் அளவையும் காண்க.",
+        "math": [
+          "V(2)=2(12-4)^2=128\\ \\text{units}^3",
+          "x=2\\ \\text{units}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.63": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Parameterize every point of the unit circle by cosine and sine. Minimize and maximize squared distance instead of distance itself; this includes the whole circle without dividing by a coordinate that might be zero.",
+    "planTa": "அலகு வட்டத்தின் ஒவ்வொரு புள்ளியையும் கொசைன், சைன் மூலம் துணையலகு வடிவில் எழுதுக. தொலைவின் வர்க்கத்தைச் சிறுமமாகவும் பெருமமாகவும் காண்க; பூச்சிய ஆயத்தால் வகுக்காமல் முழு வட்டத்தையும் இது உள்ளடக்குகிறது.",
+    "checkEn": "The point (1,1) lies at distance sqrt(2) from the origin, and the radius is 1. The nearest and farthest distances are therefore sqrt(2)−1 and sqrt(2)+1 along the same line.",
+    "checkTa": "(1,1) ஆதியிலிருந்து வர்க்கமூலம் 2 தொலைவில் உள்ளது; ஆரம் 1. எனவே ஒரே கோட்டில் அருகிய மற்றும் தொலைவான தூரங்கள் வர்க்கமூலம் 2−1, வர்க்கமூலம் 2+1.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Represent the point on the circle and define squared distance.",
+        "ta": "வட்டப் புள்ளியைத் துணையலகால் எழுதி தொலைவின் வர்க்கத்தை வரையறுக்க.",
+        "math": [
+          "(x,y)=(\\cos t,\\sin t)",
+          "D=(x-1)^2+(y-1)^2",
+          "=3-2(\\cos t+\\sin t)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate with respect to the parameter.",
+        "ta": "துணையலகைப் பொறுத்து வகையிடுக.",
+        "math": [
+          "D'(t)=2(\\sin t-\\cos t)",
+          "D'(t)=0\\implies t=\\dfrac\\pi4,\\dfrac{5\\pi}4",
+          "0\\le t<2\\pi"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Classify the two candidates by the second derivative.",
+        "ta": "இரண்டாம் வகைக்கெழுவால் இரு புள்ளிகளையும் வகைப்படுத்துக.",
+        "math": [
+          "D''(t)=2(\\cos t+\\sin t)",
+          "D''(\\pi/4)=2\\sqrt2>0",
+          "D''(5\\pi/4)=-2\\sqrt2<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the nearest point and its distance.",
+        "ta": "மிக அருகிலுள்ள புள்ளியையும் தொலைவையும் காண்க.",
+        "math": [
+          "P=\\left(\\dfrac1{\\sqrt2},\\dfrac1{\\sqrt2}\\right)",
+          "d_{\\min}=\\sqrt{3-2\\sqrt2}=\\sqrt2-1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the farthest point and its distance.",
+        "ta": "மிகத் தொலைவிலுள்ள புள்ளியையும் தொலைவையும் காண்க.",
+        "math": [
+          "Q=\\left(-\\dfrac1{\\sqrt2},-\\dfrac1{\\sqrt2}\\right)",
+          "d_{\\max}=\\sqrt{3+2\\sqrt2}=\\sqrt2+1"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.64": {
+    "diagram": null,
+    "planEn": "Let p be the low-grade price per tonne and 2p the high-grade price, with p positive. On the intended bounded production branch both quantities are nonnegative and x<10. The printed problem does not explicitly rule out the separate feasible branch x>10, which must be checked before claiming a global maximum.",
+    "planTa": "குறைந்த தர எஃகின் டன் விலை p, உயர்தரத்தின் விலை 2p என்க; p மிகை. நூல் கருதும் வரம்புள்ள கிளையில் இரு உற்பத்திகளும் குறையற்றவை, x<10. x>10 என்ற தனிக் கிளையை வினா வெளிப்படையாக விலக்கவில்லை; மீப்பெரு மதிப்பைக் கூறும் முன் அதையும் சோதிக்க வேண்டும்.",
+    "checkEn": "On the bounded branch the second derivative is negative throughout, so the critical point is its unique maximum. On the other nonnegative-production branch, high-grade output diverges as x approaches 10 from above; without an extra capacity restriction there is no global maximum.",
+    "checkTa": "வரம்புள்ள கிளை முழுவதும் இரண்டாம் வகைக்கெழு குறை; நிலைப்புள்ளி அக்கிளையின் தனித்த பெருமம். மற்ற குறையற்ற உற்பத்திக் கிளையில் x வலப்புறமிருந்து 10-ஐ நெருங்க உயர்தர உற்பத்தி வரம்பின்றி வளரும்; கூடுதல் உற்பத்திக் கட்டுப்பாடு இல்லையெனில் மீப்பெரு மதிப்பு இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Express receipts and simplify using the production relation.",
+        "ta": "உற்பத்தித் தொடர்பால் வருவாயை எழுதிச் சுருக்குக.",
+        "math": [
+          "R=px+2py",
+          "=p\\left(x+2\\dfrac{40-5x}{10-x}\\right)",
+          "=p\\dfrac{80-x^2}{10-x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate and solve the stationary equation.",
+        "ta": "வகையிட்டு நிலைப்புள்ளிச் சமன்பாட்டைத் தீர்க்க.",
+        "math": [
+          "R'(x)=p\\dfrac{x^2-20x+80}{(10-x)^2}",
+          "R'(x)=0\\implies x=10\\pm2\\sqrt5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Select the critical point on the bounded nonnegative-production branch and test it.",
+        "ta": "வரம்புள்ள குறையற்ற உற்பத்திக் கிளையில் நிலைப்புள்ளியைத் தேர்ந்தெடுத்துச் சோதிக்க.",
+        "math": [
+          "0\\le x\\le8",
+          "x_*=10-2\\sqrt5",
+          "R''(x)=-\\dfrac{40p}{(10-x)^3}<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the corresponding high-grade production on that branch.",
+        "ta": "அக்கிளையில் அதற்குரிய உயர்தர உற்பத்தியைப் பெறுக.",
+        "math": [
+          "y_*=\\dfrac{40-5(10-2\\sqrt5)}{2\\sqrt5}",
+          "=5-\\sqrt5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check the other feasible branch. State the textbook optimum conditionally; without excluding x>10 receipts are unbounded.",
+        "ta": "மற்ற பொருந்தும் கிளையைச் சோதிக்க. நூலின் உகந்த மதிப்பை நிபந்தனையுடன் கூறுக; x>10 விலக்கப்படாவிட்டால் வருவாய் வரம்பற்றது.",
+        "math": [
+          "x>10:\\ y=5+\\dfrac{10}{x-10}",
+          "\\lim_{x\\to10^+}R(x)=+\\infty"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.65": {
+    "diagram": null,
+    "planEn": "For a fixed positive area k, the side lengths are positive and one side equals k divided by the other. Express perimeter using one side, differentiate, and prove that the stationary value is a global minimum.",
+    "planTa": "நிலையான மிகை பரப்பு k-க்கு பக்க நீளங்கள் மிகை; ஒரு பக்கம் மற்ற பக்கத்தால் k-ஐ வகுத்த மதிப்பு. சுற்றளவை ஒரு மாறியில் எழுதி வகையிட்டு நிலை மதிப்பு மீச்சிறு சிறுமம் என நிறுவுக.",
+    "checkEn": "The perimeter tends to infinity when x tends to zero or infinity. Strict positivity of the second derivative shows the only stationary number is the global minimizer.",
+    "checkTa": "x பூச்சியத்தையோ முடிவிலியையோ நெருங்க சுற்றளவு முடிவிலியை நெருங்குகிறது. இரண்டாம் வகைக்கெழு எங்கும் மிகை; ஒரே நிலை எண் மீச்சிறு சிறுமத்தைத் தருகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let the side lengths be positive and use the fixed area.",
+        "ta": "பக்க நீளங்கள் மிகை எனக் கொண்டு நிலையான பரப்பைப் பயன்படுத்துக.",
+        "math": [
+          "xy=k>0,\\quad y=\\dfrac{k}{x}",
+          "x>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Express and differentiate the perimeter.",
+        "ta": "சுற்றளவை எழுதி வகையிடுக.",
+        "math": [
+          "P(x)=2\\left(x+\\dfrac{k}{x}\\right)",
+          "P'(x)=2\\left(1-\\dfrac{k}{x^2}\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve the stationary equation and keep the positive root.",
+        "ta": "நிலைச் சமன்பாட்டைத் தீர்த்து மிகை மூலத்தைத் தேர்க.",
+        "math": [
+          "x^2=k\\implies x=\\sqrt k"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Verify strict convexity, establishing the global minimum.",
+        "ta": "கண்டிப்பான மேல்நோக்கிக் குழிவைச் சோதித்து மீச்சிறு சிறுமத்தை நிறுவுக.",
+        "math": [
+          "P''(x)=\\dfrac{4k}{x^3}>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Recover the equal second side and the least perimeter.",
+        "ta": "சமமான இரண்டாம் பக்கத்தையும் குறைந்த சுற்றளவையும் காண்க.",
+        "math": [
+          "y=\\dfrac{k}{\\sqrt k}=\\sqrt k=x",
+          "P_{\\min}=4\\sqrt k"
+        ]
+      }
+    ]
   }
 };
