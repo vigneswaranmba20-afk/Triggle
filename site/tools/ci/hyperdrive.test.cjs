@@ -322,3 +322,103 @@ test('SOCRATES universal route registry and fail-closed data-only eligibility', 
   assert.equal(createPlan({...ctx,event:'workflow_dispatch'},trusted,'web',opts).strategy,'shadow');
   assert.equal(createPlan({...ctx,event:'push'},trusted,'web',opts).strategy,'grade-12-socrates');
 });
+
+
+test('HYPERDRIVE V2 textbook proof recognizes isolated math layout and rejects semantic or structural changes', () => {
+  const {textbookEdits} = require('./textbook-scope.cjs');
+  const {dataPath, dataDocument} = require('./socrates-scope.cjs');
+  const fs = require('node:fs');
+  const path = require('node:path');
+  const {root} = require('./registry.cjs');
+  const base = '2'.repeat(40);
+  const trusted = {baseline: {sha: base}, history: []};
+  const sourcePath = 'development/g12/edition2025/ch6_examples.py';
+  const actual = [edit(sourcePath)];
+  const source = 'from content import block as b, pair as p\n' +
+    'INV={1:(225,245),2:(225,245)}\n' +
+    'def records():\n    return [\n' +
+    '        ex(1,[b("Question","வினா")],[b("Step","படி",r"x=\\frac{2}{3}")],[b("Check","சரி")],b("Answer","விடை",r"x=\\frac{2}{3}"),figure=fig("a.svg")),\n' +
+    '        ex(2,[b("Question 2","வினா 2")],[b("Step","படி",r"\\vec{r}=2\\hat{i},\\qquad x=2")],[b("Check","சரி")],b("Answer","விடை",r"x=2")),\n    ]\n';
+  const id1 = 'g12-ch6-example-6.1', id2 = 'g12-ch6-example-6.2';
+  const formatted = source
+    .replace('r"x=\\frac{2}{3}"', 'r"x = \\dfrac23"')
+    .replace('r"\\vec{r}=2\\hat{i},\\qquad x=2"', 'r"\\vec r = 2\\hat i", r"x = 2"');
+  const readTextbook = (revision, file) => {
+    assert.equal(file, sourcePath);
+    return revision === base ? source : formatted;
+  };
+  const opts = {diffChanges: () => actual, readTextbook};
+  const pilot = createPlan(ctx, trusted, 'web', opts);
+  assert.equal(pilot.strategy, 'grade-12-textbook');
+  assert.equal(pilot.projection.tier, 'Precision');
+  assert.deepEqual(pilot.textbookProof, {sourceIds: [id1, id2], dataIds: []});
+  assert.deepEqual(verifyPlan(pilot, ctx), pilot);
+  verifyTargetedDiff(pilot, opts.diffChanges, undefined, () => true, undefined, readTextbook);
+  assert.throws(() => verifyTargetedDiff(pilot, opts.diffChanges, undefined, () => false, undefined, readTextbook));
+  assert.throws(() => verifyTargetedDiff({...pilot, textbookProof: {sourceIds:[id1],dataIds:[]}},
+    opts.diffChanges, undefined, () => true, undefined, readTextbook));
+  assert.throws(() => verifyPlan(pilot, ctx, {forceFull:true}));
+  const executed = pilot.lanes.flatMap(l => l.tests);
+  for (const task of tasks.filter(t => t.group === 'g12-preview' || t.group === 'security' || t.id === 'pages-staged' || t.domains.includes('shared'))) {
+    assert(executed.includes(task.id), 'Required textbook dependency '+task.id);
+  }
+  assert(executed.length < plan.lanes.flatMap(l => l.tests).length);
+  assert.deepEqual(expectedJobs(pilot), expectedJobs(plan));
+  const broken = structuredClone(pilot);
+  const g12 = broken.lanes.find(l => l.id === 'g12-preview');
+  g12.tests = g12.tests.filter(id => id !== 'socrates-preflight');
+  assert.throws(() => verifyPlan(broken,ctx));
+
+  const negative = [
+    source,
+    source.replace('r"x=\\frac{2}{3}"','r"x=\\frac{2}{4}"'),
+    source.replace('r"x=\\frac{2}{3}"','r"x=-\\frac{2}{3}"'),
+    source.replace('Question','Changed prompt'),
+    source.replace('Step','Changed explanation'),
+    source.replace('விடை','Changed Tamil answer'),
+    source.replace('a.svg','other.svg'),
+    source.replace('225,245','226,245'),
+    source.replace('ex(2,','ex(3,'),
+    source.replace('return [','return sorted([').replace('    ]\n','    ])\n'),
+    source+'print("unexpected execution")\n',
+    source.replace('r"x=\\frac{2}{3}"','r"x=\\text{2/3}"'),
+    source.replace('r"\\vec{r}=2\\hat{i},\\qquad x=2"','r"\\vec{r}=2\\hat{i}", r"x=3"'),
+    source.replace('r"x=\\frac{2}{3}"','r"x=\\frac{2}{3}",r"y=5"'),
+  ];
+  for (const after of negative) {
+    const read = revision => revision === base ? source : after;
+    assert.equal(textbookEdits(base,sha,actual,read),null,after);
+    const rejected=createPlan(ctx,trusted,'web',{...opts,readTextbook:read});
+    assert.equal(rejected.strategy,'shadow',after);
+    assert.equal(rejected.projection.tier,'Fortress',after);
+  }
+  const ambiguous = source.replace('r"\\vec{r}=2\\hat{i},\\qquad x=2"','r"(x=1,\\qquad y=2)"');
+  const invalidSplit = ambiguous.replace('r"(x=1,\\qquad y=2)"','r"(x=1",r"y=2)"');
+  assert.equal(textbookEdits(base,sha,actual,rev=>rev===base?ambiguous:invalidSplit),null);
+  for (const changes of [[edit(sourcePath,{binary:true})], [edit(sourcePath,{status:'A',fromMode:'000000'})],
+    [edit(sourcePath,{toMode:'100755'})], [...actual,edit('development/g12/web/reader.js')],
+    [...actual,edit('.github/workflows/smart-ci.yml')], [...actual,edit('development/g12/edition2025/ch7_examples.py')]]) {
+    assert.equal(createPlan(ctx,trusted,'web',{...opts,diffChanges:()=>changes}).strategy,'shadow');
+  }
+  assert.equal(createPlan(ctx,trusted,'web',{...opts,forceFull:true}).strategy,'shadow');
+  assert.equal(createPlan(ctx,{baseline:null,history:[]},'web',opts).strategy,'shadow');
+  assert.equal(createPlan({...ctx,event:'workflow_dispatch'},trusted,'web',opts).strategy,'shadow');
+  assert.equal(createPlan({...ctx,event:'push'},trusted,'web',opts).strategy,'grade-12-textbook');
+
+  // Hybrid data + textbook layout changes require both independent proofs.
+  const original = fs.readFileSync(path.join(root,dataPath),'utf8');
+  const data = dataDocument(original);
+  const row = 'g12-ch6-ex6.1-q1';
+  const revised = structuredClone(data);
+  revised[row].planEn += ' Test fixture.';
+  const encode = value => 'window.SocratesGrade12 = '+JSON.stringify(value,null,2)+';\n';
+  const readSocrates = revision => revision === base ? original : encode(revised);
+  const hybrid = [...actual,edit(dataPath)];
+  const hybridOpts = {...opts,diffChanges:()=>hybrid,readSocrates};
+  const hybridPlan=createPlan(ctx,trusted,'web',hybridOpts);
+  assert.equal(hybridPlan.strategy,'grade-12-textbook');
+  assert.deepEqual(hybridPlan.textbookProof,{sourceIds:[id1,id2],dataIds:[row]});
+  verifyTargetedDiff(hybridPlan,hybridOpts.diffChanges,undefined,()=>true,readSocrates,readTextbook);
+  assert.equal(createPlan(ctx,trusted,'web',{...hybridOpts,readSocrates:rev=>rev===base?original:encode(revised)+'alert(1);'}).strategy,'shadow');
+  assert.equal(createPlan(ctx,trusted,'web',{...hybridOpts,readSocrates:()=>original}).strategy,'shadow');
+});
