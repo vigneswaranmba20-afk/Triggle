@@ -5807,5 +5807,351 @@ window.SocratesGrade12 = {
         ]
       }
     ]
+  },
+  "g12-ch7-example-7.3": {
+    "diagram": null,
+    "planEn": "The number remembered decreases with time. Differentiate the square using the chain rule; the positive rate of forgetting is the magnitude of the negative derivative.",
+    "planTa": "நினைவில் உள்ள சொற்களின் எண்ணிக்கை நேரத்துடன் குறைகிறது. வர்க்கத்தைச் சங்கிலி விதியால் வகையிடுக. எதிர்ம வகைக்கெழுவின் தனிமதிப்பு மறக்கும் வீதம்.",
+    "checkEn": "The negative derivative describes the decrease in the remembered count, not a negative number of forgotten words.",
+    "checkTa": "எதிர்ம வகைக்கெழு நினைவில் உள்ள சொற்களின் எண்ணிக்கை குறைவதைக் குறிக்கிறது; மறந்த சொற்களின் எண்ணிக்கை எதிர்மமல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the chain rule to the given squared expression.",
+        "ta": "கொடுக்கப்பட்ட வர்க்கக் கோவைக்குச் சங்கிலி விதியைப் பயன்படுத்துக.",
+        "math": [
+          "W(t)=100(1-0.1t)^2",
+          "W'(t)=200(1-0.1t)(-0.1)",
+          "W'(t)=-20(1-0.1t)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate at two days and report the rate of forgetting.",
+        "ta": "இரண்டாம் நாளில் மதிப்பிட்டு மறக்கும் வீதத்தைக் காண்க.",
+        "math": [
+          "W'(2)=-20(1-0.2)=-16",
+          "-W'(2)=16\\ \\text{words/day}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.4": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2024",
+      "question": "33",
+      "marks": 3
+    },
+    "planEn": "Velocity is the first time derivative of position; acceleration is the derivative of velocity. Solve their zero equations separately.",
+    "planTa": "திசைவேகம் இடச்சார்பின் முதல் வகைக்கெழு; முடுக்கம் திசைவேகத்தின் வகைக்கெழு. இரண்டின் பூச்சியச் சமன்பாடுகளையும் தனித்தனியாகத் தீர்க்க.",
+    "checkEn": "Substituting 0 and 2 into velocity gives zero; substituting 1 into acceleration gives zero. There is no time at which both vanish simultaneously.",
+    "checkTa": "திசைவேகத்தில் 0, 2 ஆகியவற்றைப் பிரதியிடப் பூச்சியம் கிடைக்கிறது; முடுக்கத்தில் 1-ஐப் பிரதியிடப் பூச்சியம் கிடைக்கிறது. இரண்டும் ஒரே நேரத்தில் பூச்சியமாகாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the position function once and then again.",
+        "ta": "இடச்சார்பை ஒருமுறையும் பின்னர் மறுமுறையும் வகையிடுக.",
+        "math": [
+          "v(t)=\\dfrac{ds}{dt}=t^2-2t",
+          "a(t)=\\dfrac{dv}{dt}=2t-2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set velocity to zero and factor.",
+        "ta": "திசைவேகத்தைப் பூச்சியத்திற்குச் சமப்படுத்திக் காரணிப்படுத்துக.",
+        "math": [
+          "t^2-2t=t(t-2)=0",
+          "t=0,\\ 2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set acceleration to zero and solve.",
+        "ta": "முடுக்கத்தைப் பூச்சியத்திற்குச் சமப்படுத்தித் தீர்க்க.",
+        "math": [
+          "2t-2=0\\implies t=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.5": {
+    "diagram": null,
+    "planEn": "At the top of the trajectory the vertical velocity is zero. To find the impact velocity, first find the positive time when height returns to zero. The initial height is also zero, so do not confuse launch with impact.",
+    "planTa": "உச்சியில் செங்குத்துத் திசைவேகம் பூச்சியம். தரையை மீண்டும் தொடும் மிகை நேரத்தைக் கண்ட பின் அந்நேரத் திசைவேகத்தைக் காண்க. தொடக்க நேரமும் உயரம் பூச்சியமாக இருப்பதை நினைவில் கொள்க.",
+    "checkEn": "Acceleration is constant and negative, so the stationary point is a maximum. The impact velocity is negative, showing downward motion; its magnitude equals the launch speed.",
+    "checkTa": "முடுக்கம் மாறாத எதிர்ம மதிப்பு; எனவே நிலைப்புள்ளி பெருமப் புள்ளி. தரையைத் தொடும் திசைவேகம் எதிர்மம்; அது கீழ்நோக்கிய இயக்கத்தைக் குறிக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the vertical velocity from height.",
+        "ta": "உயரச் சார்பிலிருந்து செங்குத்துத் திசைவேகத்தைக் காண்க.",
+        "math": [
+          "v(t)=s'(t)=128-32t"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve for the time at the highest point and check acceleration.",
+        "ta": "உச்சியை அடையும் நேரத்தையும் முடுக்கத்தையும் காண்க.",
+        "math": [
+          "128-32t=0\\implies t=4",
+          "s''(t)=-32<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the height at this time.",
+        "ta": "இந்நேரத்தில் உயரத்தைக் கணக்கிடுக.",
+        "math": [
+          "s(4)=128(4)-16(4)^2",
+          "=512-256=256\\ \\text{ft}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the positive time at which the particle returns to the ground.",
+        "ta": "துகள் மீண்டும் தரையைத் தொடும் மிகை நேரத்தைக் காண்க.",
+        "math": [
+          "s(t)=16t(8-t)=0",
+          "t=0,\\ 8\\implies t_{\\mathrm{impact}}=8"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the velocity at impact.",
+        "ta": "தரையைத் தொடும் நேரத் திசைவேகத்தைக் காண்க.",
+        "math": [
+          "v(8)=128-32(8)",
+          "=-128\\ \\text{ft/s}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.6": {
+    "diagram": null,
+    "planEn": "At rest means zero velocity, while changing direction requires a sign change in velocity. For total distance, split the time interval at every direction change within it and add the magnitudes of the displacements.",
+    "planTa": "ஓய்வு நிலை என்றால் திசைவேகம் பூச்சியம். திசை மாற திசைவேகத்தின் குறி மாற வேண்டும். மொத்தத் தொலைவைக் காண இடைவெளிக்குள் திசை மாறும் நேரங்களில் பிரித்து இடப்பெயர்ச்சிகளின் தனிமதிப்புகளைக் கூட்டுக.",
+    "checkEn": "On the first two seconds the particle travels from position 1 to 5 and back to 3. The total distance is 6 m, whereas the net displacement is only 2 m.",
+    "checkTa": "முதல் இரு வினாடிகளில் துகள் 1-லிருந்து 5-க்கும் பின்னர் 3-க்கும் செல்கிறது. மொத்தத் தொலைவு 6 மீ; நிகர இடப்பெயர்ச்சி 2 மீ மட்டுமே.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate and factor the velocity.",
+        "ta": "வகையிட்டு திசைவேகத்தைக் காரணிப்படுத்துக.",
+        "math": [
+          "v(t)=3t^2-12t+9",
+          "=3(t-1)(t-3)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the rest times.",
+        "ta": "ஓய்வு நிலை நேரங்களைக் காண்க.",
+        "math": [
+          "v(t)=0\\implies t=1,\\ 3\\ \\text{s}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Test the sign in the three intervals. Both roots are direction changes.",
+        "ta": "மூன்று இடைவெளிகளிலும் குறியைச் சோதிக்க. இரு மூலங்களிலும் திசை மாறுகிறது.",
+        "math": [
+          "\\begin{aligned}0\\le t<1 &: v(t)>0\\\\1<t<3 &: v(t)<0\\\\t>3 &: v(t)>0\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "In the first two seconds only t=1 splits the path. Compute all three positions.",
+        "ta": "முதல் இரு வினாடிகளில் t=1 மட்டும் பாதையைப் பிரிக்கிறது. மூன்று இட மதிப்புகளையும் காண்க.",
+        "math": [
+          "s(0)=1,\\quad s(1)=5",
+          "s(2)=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add absolute displacements, not signed displacements.",
+        "ta": "இடப்பெயர்ச்சிகளின் தனிமதிப்புகளைக் கூட்டுக.",
+        "math": [
+          "D=|5-1|+|3-5|",
+          "=4+2=6\\ \\text{m}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.7": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "The balloon is a sphere. Volume and surface area both depend on the changing radius. Differentiate with respect to time before substituting the radius, so the radius is not mistakenly treated as constant.",
+    "planTa": "ஊதுபை ஒரு கோளம். கன அளவும் மேற்பரப்பும் மாறும் ஆரத்தைப் பொறுத்தவை. ஆர மதிப்பைப் பிரதியிடுவதற்கு முன் நேரத்தைப் பொறுத்து வகையிடுக.",
+    "checkEn": "Both rates must be positive because air enters the balloon. Dividing the two derivative equations gives «\\dfrac{dS}{dt}=\\dfrac{2}{r}\\dfrac{dV}{dt}», reproducing the surface-area rate.",
+    "checkTa": "காற்று ஊதப்படுவதால் இரு வீதங்களும் மிகை மதிப்புகளாக இருக்க வேண்டும். இரு வகைக்கெழுச் சமன்பாடுகளிலிருந்து «\\dfrac{dS}{dt}=\\dfrac{2}{r}\\dfrac{dV}{dt}» கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the volume and differentiate in time using the chain rule.",
+        "ta": "கன அளவை எழுதி சங்கிலி விதியால் நேரத்தைப் பொறுத்து வகையிடுக.",
+        "math": [
+          "V=\\dfrac43\\pi r^3",
+          "\\dfrac{dV}{dt}=4\\pi r^2\\dfrac{dr}{dt}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the given volume rate and radius.",
+        "ta": "கொடுக்கப்பட்ட கன அளவு வீதத்தையும் ஆரத்தையும் பிரதியிடுக.",
+        "math": [
+          "1000=4\\pi(7)^2\\dfrac{dr}{dt}",
+          "\\dfrac{dr}{dt}=\\dfrac{250}{49\\pi}\\ \\text{cm/s}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the surface area and differentiate with respect to time.",
+        "ta": "மேற்பரப்பை எழுதி நேரத்தைப் பொறுத்து வகையிடுக.",
+        "math": [
+          "S=4\\pi r^2",
+          "\\dfrac{dS}{dt}=8\\pi r\\dfrac{dr}{dt}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Use the radius rate from the previous calculation and simplify.",
+        "ta": "முன்னர் கண்ட ஆர மாறுபாட்டு வீதத்தைப் பிரதியிட்டுச் சுருக்குக.",
+        "math": [
+          "\\dfrac{dS}{dt}=8\\pi(7)\\dfrac{250}{49\\pi}",
+          "=\\dfrac{2000}{7}\\ \\text{cm}^2/\\text{s}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.8": {
+    "diagram": null,
+    "planEn": "Price and supply change with time. Isolate price as a function of supply, then use the quotient rule followed by the chain rule. The supply rate is given, so this yields the price rate directly.",
+    "planTa": "விலையும் இருப்பும் நேரத்துடன் மாறுகின்றன. விலையை இருப்பின் சார்பாக எழுதி வகுத்தல் விதியையும் சங்கிலி விதியையும் பயன்படுத்துக. கொடுக்கப்பட்ட இருப்பு வீதத்தால் விலை வீதம் கிடைக்கும்.",
+    "checkEn": "At x=90 the price is 18 rupees. Increasing the supply reduces price since the derivative is negative. The exact rate is approximately minus 0.32 rupees per week.",
+    "checkTa": "x=90 எனும்போது விலை 18 ரூபாய். வகைக்கெழு எதிர்மம் என்பதால் இருப்பு அதிகரிக்க விலை குறைகிறது. வீதம் தோராயமாக வாரத்திற்கு −0.32 ரூபாய்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Collect terms containing P and isolate price.",
+        "ta": "P உள்ள உறுப்புகளைச் சேர்த்து விலையைத் தனிமைப்படுத்துக.",
+        "math": [
+          "P(x+3)=234+16x",
+          "P=\\dfrac{234+16x}{x+3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate price with respect to supply.",
+        "ta": "இருப்பைப் பொறுத்து விலையை வகையிடுக.",
+        "math": [
+          "\\dfrac{dP}{dx}=\\dfrac{16(x+3)-(234+16x)}{(x+3)^2}",
+          "=-\\dfrac{186}{(x+3)^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the chain rule and substitute the given values.",
+        "ta": "சங்கிலி விதியைப் பயன்படுத்திக் கொடுக்கப்பட்ட மதிப்புகளைப் பிரதியிடுக.",
+        "math": [
+          "\\dfrac{dP}{dt}=\\dfrac{dP}{dx}\\dfrac{dx}{dt}",
+          "=-\\dfrac{186}{93^2}(15)",
+          "=-\\dfrac{10}{31}\\ \\text{rupees/week}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.9": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "A cone has radius and height related by the condition that the diameter equals the height. Eliminate radius before differentiating volume, leaving one unknown rate.",
+    "planTa": "கூம்பின் அடிவிட்டமும் உயரமும் சமம். கன அளவை வகையிடுவதற்கு முன் ஆரத்தை நீக்கினால் உயரத்தின் ஒரே அறியப்படாத வீதம் கிடைக்கும்.",
+    "checkEn": "At height 10 m, the base radius is 5 m. The positive height rate is consistent with salt being added.",
+    "checkTa": "உயரம் 10 மீ எனில் அடிப்பகுதியின் ஆரம் 5 மீ. உப்பு சேர்வதால் உயரத்தின் வீதம் மிகையாக உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the geometric relation and express the volume in terms of height.",
+        "ta": "வடிவியல் தொடர்பைப் பயன்படுத்தி கன அளவை உயரத்தின் சார்பாக எழுதுக.",
+        "math": [
+          "2r=h\\implies r=\\dfrac h2",
+          "V=\\dfrac13\\pi r^2h",
+          "=\\dfrac{\\pi}{12}h^3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate with respect to time.",
+        "ta": "நேரத்தைப் பொறுத்து வகையிடுக.",
+        "math": [
+          "\\dfrac{dV}{dt}=\\dfrac{\\pi}{4}h^2\\dfrac{dh}{dt}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the rate of salt addition and the current height.",
+        "ta": "உப்பு கொட்டப்படும் வீதத்தையும் தற்போதைய உயரத்தையும் பிரதியிடுக.",
+        "math": [
+          "30=25\\pi\\dfrac{dh}{dt}",
+          "\\dfrac{dh}{dt}=\\dfrac6{5\\pi}\\ \\text{m/min}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.10": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "The two roads are perpendicular, forming a right triangle. Its two legs are the distances from P and its hypotenuse is the separation of the cars. Differentiate the Pythagorean relation in time.",
+    "planTa": "இரு சாலைகளும் செங்குத்தாகச் சந்திப்பதால் செங்கோண முக்கோணம் உருவாகிறது. P-லிருந்து இரு மகிழுந்துகளின் தொலைவுகள் அதன் பக்கங்கள்; அவற்றுக்கிடையிலான தொலைவு கர்ணம். பிதாகரஸ் தொடர்பை நேரத்தைப் பொறுத்து வகையிடுக.",
+    "checkEn": "Both cars are moving away from P, so both leg rates are positive. The separation increases at approximately 127.6 km/h.",
+    "checkTa": "இரு மகிழுந்துகளும் P-லிருந்து விலகிச் செல்வதால் இரு பக்க வீதங்களும் மிகை. இடைத்தொலைவு தோராயமாக மணிக்கு 127.6 கி.மீ வீதத்தில் அதிகரிக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let a and b be north and east distances and c their separation.",
+        "ta": "a, b ஆகியவை வடக்கு மற்றும் கிழக்குத் தொலைவுகள்; c அவற்றின் இடைத்தொலைவு என்க.",
+        "math": [
+          "c^2=a^2+b^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate all distances with respect to time.",
+        "ta": "அனைத்துத் தொலைவுகளையும் நேரத்தைப் பொறுத்து வகையிடுக.",
+        "math": [
+          "2c\\dfrac{dc}{dt}=2a\\dfrac{da}{dt}+2b\\dfrac{db}{dt}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At the specified instant find the separation c.",
+        "ta": "குறிப்பிட்ட தருணத்தில் இடைத்தொலைவு c-ஐக் காண்க.",
+        "math": [
+          "c=\\sqrt{10^2+15^2}",
+          "=5\\sqrt{13}\\ \\text{km}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute distances and their positive rates.",
+        "ta": "தொலைவுகளையும் அவற்றின் மிகை வீதங்களையும் பிரதியிடுக.",
+        "math": [
+          "\\dfrac{dc}{dt}=\\dfrac{a\\,a'+b\\,b'}{c}",
+          "=\\dfrac{10(80)+15(100)}{5\\sqrt{13}}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Simplify and report the increasing separation with units.",
+        "ta": "சுருக்கி அதிகரிக்கும் இடைத்தொலைவு வீதத்தை அலகுடன் எழுதுக.",
+        "math": [
+          "\\dfrac{dc}{dt}=\\dfrac{460}{\\sqrt{13}}",
+          "\\approx127.6\\ \\text{km/h}"
+        ]
+      }
+    ]
   }
 };
