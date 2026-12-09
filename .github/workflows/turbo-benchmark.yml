@@ -1,0 +1,53 @@
+name: TURBO isolated technology benchmark
+on:
+  pull_request:
+    branches: [hyperdrive/v2-1-turbo]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: turbo-technology-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  benchmark:
+    name: Same-runner Chromium serial vs adaptive notation
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: node --test site/tools/ci/turbo-technology.test.cjs
+      - name: Verify optimized provisioning
+        run: bash site/tools/ci/turbo-provision.sh shell
+      - name: Compare the same complete original notation inventory
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo "CPU: $(nproc)"
+          free -h
+          for mode in 1 2; do
+            start=$(date +%s%3N)
+            HYPERDRIVE_TURBO_WORKERS="$mode" node site/tools/test_g9_clear_math_browser.cjs
+            echo "TURBO mode $mode elapsed: $(($(date +%s%3N)-start)) ms" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
+          echo "Single-run AB comparison; warm-run bias and host variance still require full CI benchmarking." >> "$GITHUB_STEP_SUMMARY"
+  webkit-probe:
+    name: WebKit provisioning and actual browser render probe
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: bash site/tools/ci/turbo-provision.sh webkit

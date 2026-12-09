@@ -14,3 +14,10 @@ Latest successful PR: slowest browser job 1729 seconds; Grade 12 job 1427 second
 
 ## Baseline
 `site/tools/ci/turbo-baseline.json` contains scheduling estimates only. Every test remains independently required; timings never substitute for pass evidence.
+
+## Phase 2 — isolated technology benchmark (candidate)
+
+- Safely simulate the exact pinned Playwright apt package list. Omit redundant OS installs only after positive validation; a real browser launch, SVG, text and screenshot probe is mandatory. Fall back to the original complete installer if uncertain. Preserve full Chromium and Python/Node revision verification.
+- Divide the original complete 390px notation fixture inventory between at most two isolated browser contexts on capable runners. Preserve original English/Tamil assertions, sampled widths, screenshot, navigation, saved progress, figure and offline checks. Fail on duplicates, missing fixtures or any worker error. Serial remains available.
+- Dedicated non-publishing PR benchmark compares serial and adaptive execution on the same runner and checks WebKit provisioning. Phase 1 remains untouched. No test evidence reuse or assertion removal.
+- Benchmark actual gains before adopting. Browser binary cache transfer can cost as much as download; consider caching only if measured faster. If concurrency regresses, retain serial execution.
