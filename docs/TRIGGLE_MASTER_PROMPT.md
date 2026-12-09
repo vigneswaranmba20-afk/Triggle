@@ -32,6 +32,8 @@ Use the application's **figure icon** whenever a useful, mathematically accurate
 
 The figure icon must actually open the correct question-specific visual, with accessible text/alt description, a caption, responsive phone sizing, legible labels and closable presentation using established UI controls. Provide a textual equivalent for the visually impaired and a noninteractive fallback where needed. Do not show an icon if no useful figure exists.
 
+For an existing SOCRATES route or a future SOCRATES batch, register each source-backed figure on the canonical question and follow the [SOCRATES diagram contract](curriculum/SCHEMA.md#socrates-diagrams). Confirm the first relevant scored step and the Detailed Mode context in both languages, using placement metadata when the defaults would put the figure in the wrong stage. Run the SOCRATES preflight for each affected route and retain the source audit.
+
 ### BUILD IN SMALL, TESTED BATCHES
 Work in small coherent batches (about 5–10 problems, or fewer for mathematically difficult questions). For **every productive development run/batch**:
 - Inventory source questions and source-page coverage first.

@@ -25,7 +25,7 @@ L 288 190.8
 L 288 0
 L 0 0
 z
-" style="fill: #ffffff"/>
+" style="fill: #f8f7f2"/>
   </g>
   <g id="axes_1">
    <g id="line2d_1">
@@ -40,40 +40,40 @@ C -1.789267 -1.03916 -2 -0.530406 -2 0
 C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214
 C -1.03916 1.789267 -0.530406 2 0 2
 z
-" style="stroke: #9f3e55"/>
+" style="stroke: #792d40"/>
     </defs>
     <g clip-path="url(#p3998f383dc)">
-     <use xlink:href="#m0373938ace" x="115.2" y="49.131" style="fill: #9f3e55; stroke: #9f3e55"/>
+     <use xlink:href="#m0373938ace" x="115.2" y="49.131" style="fill: #792d40; stroke: #792d40"/>
     </g>
    </g>
    <g id="line2d_2">
     <g clip-path="url(#p3998f383dc)">
-     <use xlink:href="#m0373938ace" x="77.76" y="108.756" style="fill: #9f3e55; stroke: #9f3e55"/>
+     <use xlink:href="#m0373938ace" x="77.76" y="108.756" style="fill: #792d40; stroke: #792d40"/>
     </g>
    </g>
    <g id="patch_2">
     <path d="M 114.137402 50.823238
 Q 96.480463 78.942762 79.715344 105.642021
-" style="fill: none; stroke: #9f3e55; stroke-width: 1.5; stroke-linecap: round"/>
+" style="fill: none; stroke: #792d40; stroke-width: 1.5; stroke-linecap: round"/>
     <path d="M 83.918314 103.085647
 L 79.715344 105.642021
 L 80.192027 100.745821
-" style="fill: none; stroke: #9f3e55; stroke-width: 1.5; stroke-linecap: round"/>
+" style="fill: none; stroke: #792d40; stroke-width: 1.5; stroke-linecap: round"/>
    </g>
    <g id="patch_3">
     <path d="M 79.757227 108.756
 Q 152.63979 108.756 223.845302 108.756
-" style="fill: none; stroke: #9f3e55; stroke-width: 1.5; stroke-linecap: round"/>
+" style="fill: none; stroke: #792d40; stroke-width: 1.5; stroke-linecap: round"/>
     <path d="M 219.445302 106.556
 L 223.845302 108.756
 L 219.445302 110.956
-" style="fill: none; stroke: #9f3e55; stroke-width: 1.5; stroke-linecap: round"/>
+" style="fill: none; stroke: #792d40; stroke-width: 1.5; stroke-linecap: round"/>
    </g>
    <g id="text_1">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #303c49" x="119.2" y="43.131" transform="rotate(-0 119.2 43.131)">A (2, 0, −1)</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #3d4546" x="119.2" y="43.131" transform="rotate(-0 119.2 43.131)">A (2, 0, −1)</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #303c49" x="76.76" y="124.756" transform="rotate(-0 76.76 124.756)">O</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #3d4546" x="76.76" y="124.756" transform="rotate(-0 76.76 124.756)">O</text>
    </g>
    <g id="text_3">
     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="190.08" y="102.7935" transform="rotate(-0 190.08 102.7935)">F</text>

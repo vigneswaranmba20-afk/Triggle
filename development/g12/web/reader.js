@@ -695,16 +695,36 @@ function answerOptions(q){
   return [group,status];
 }
 
+function appendEnlargeableFigure(figure,visual,caption,route){
+  if(typeof HTMLDialogElement==='undefined'||!HTMLDialogElement.prototype.showModal){
+    figure.append(visual,caption);
+    return;
+  }
+  const button=el('button','','example-figure-open');
+  button.type='button';
+  button.setAttribute('aria-label',T('Enlarge figure','படத்தைப் பெரிதாக்கு'));
+  button.setAttribute('aria-haspopup','dialog');
+  caption.id=`figure-caption-${route}`;
+  button.setAttribute('aria-describedby',caption.id);
+  button.append(visual);
+  button.onclick=()=>openExampleFigure(button);
+  figure.append(button,caption);
+  if(history.state?.exampleFigure===route)queueMicrotask(()=>{
+    if(button.isConnected)openExampleFigure(button,false);
+  });
+}
+
 function openExampleFigure(button, navigate = true){
   if(document.querySelector('.example-figure-dialog'))return;
   const dialog = el('dialog', '', 'example-figure-dialog');
   dialog.setAttribute('aria-label', T('Figure', 'படம்'));
   const close = el('button', T('Close', 'மூடு'));
   close.type = 'button';
-  const image = button.querySelector('img').cloneNode();
+  const visual = button.firstElementChild.cloneNode(true);
   const caption = button.parentElement.querySelector('figcaption').cloneNode(true);
-  const figure = el('figure');
-  figure.append(image, caption);
+  caption.removeAttribute('id');
+  const figure = el('figure', '', button.parentElement.classList.contains('socrates-figure')?'vp-figure':'');
+  figure.append(visual, caption);
   dialog.append(close, figure);
   root.append(dialog);
   if(navigate)history.pushState({...history.state, exampleFigure: root.dataset.route}, '');
@@ -712,6 +732,7 @@ function openExampleFigure(button, navigate = true){
   dialog.oncancel = event => {event.preventDefault();history.back();};
   dialog.onclose = () => {dialog.remove();if(button.isConnected)button.focus({preventScroll:true});};
   dialog.showModal();
+  queueFormulaLayout();
 }
 
 window.addEventListener('popstate', () => {
@@ -858,18 +879,8 @@ function question(q,keepOpen=false){
     const figure=el('figure','','question-figure');
     const image=el('img');image.src=releaseAsset(q.figure.src);image.alt=q.figure.alt[lang];
     const caption=el('figcaption');caption.append(paragraph(q.figure.caption));
-    if(isEx && typeof HTMLDialogElement !== 'undefined' && HTMLDialogElement.prototype.showModal){
-      const open = el('button', '', 'example-figure-open');
-      open.type = 'button';
-      open.setAttribute('aria-label', T('Enlarge figure', 'படத்தைப் பெரிதாக்கு'));
-      open.setAttribute('aria-haspopup', 'dialog');
-      open.append(image);
-      open.onclick = () => openExampleFigure(open);
-      figure.append(open, caption);
-      if(history.state?.exampleFigure === q.id)queueMicrotask(() => {if(open.isConnected)openExampleFigure(open, false);});
-    }else{
-      figure.append(image,caption);
-    }
+    if(isEx)appendEnlargeableFigure(figure,image,caption,q.id);
+    else figure.append(image,caption);
     if(q.figure.placement==='quick'){
       const disclosure=el('details','','solution-figure');
       disclosure.append(el('summary',T('Figure','படம்')),figure);

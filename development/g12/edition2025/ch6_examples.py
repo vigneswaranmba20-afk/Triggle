@@ -289,7 +289,7 @@ def records():
                  "ஆயப் புள்ளி «A»-லிருந்து விசைச் செயல் கோட்டின் புள்ளி «O»-க்குச் செல்லும் வெக்டர் «\\vec{r} = \\overrightarrow{AO}» ஆகும்.")
            ],
            b("Magnitude and direction cosines of the torque:", "திருப்புத்திறனின் எண்மதிப்பும் திசைக் கொசைன்களும்:",
-             r"|\vec{t}| = \sqrt{5},\qquad \text{Direction cosines: } -\dfrac{1}{\sqrt{5}},\; 0,\; -\dfrac{2}{\sqrt{5}}"),
+              r"|\vec{t}| = \sqrt{5}", r"\text{Direction cosines: } -\dfrac{1}{\sqrt{5}},\; 0,\; -\dfrac{2}{\sqrt{5}}"),
            figure=fig("ex6-11-textbook.svg",
                       "The position vector runs from A to the origin, where the force acts.", "விசை செயல்படும் ஆதிப்புள்ளிக்கு A-லிருந்து செல்லும் திசையன் நிலைத் திசையனாகும்.",
                       "Fig. 6.16. The position vector runs from A to the origin, where the force acts.", "படம் 6.16. விசை செயல்படும் ஆதிப்புள்ளிக்கு A-லிருந்து செல்லும் திசையன் நிலைத் திசையனாகும்.")),

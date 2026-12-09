@@ -324,6 +324,34 @@ test('SOCRATES universal route registry and fail-closed data-only eligibility', 
 });
 
 
+test('SOCRATES diagram schema shares placement defaults and rejects conflicting figure declarations', () => {
+  const fs = require('node:fs');
+  const {root} = require('./registry.cjs');
+  const {dataPath, dataDocument, records} = require('./socrates-scope.cjs');
+  const {socratesFigurePlacement} = require('../../../development/g12/web/socrates-ch6.js');
+  const document = dataDocument(fs.readFileSync(require('node:path').join(root, dataPath), 'utf8'));
+  const id = 'g12-ch6-example-6.1';
+  const row = document[id];
+  const question = records[id];
+  assert.deepEqual(socratesFigurePlacement(question, row), {exam: 1, detailed: 'plan'});
+  const prompt = {...question, figure: {...question.figure, placement: 'prompt'}};
+  assert.deepEqual(socratesFigurePlacement(prompt, row), {prompt: true});
+  assert.deepEqual(socratesFigurePlacement(question, {...row, diagramPlacement: {prompt: true}}), {prompt: true});
+  assert.deepEqual(socratesFigurePlacement(question, {...row, diagramPlacement: {examStep: 2, detailedStep: 3}}),
+    {exam: 2, detailed: 3});
+  assert.throws(() => socratesFigurePlacement(prompt, {...row, diagramPlacement: {examStep: 1}}), /Invalid diagramPlacement/);
+  assert.throws(() => socratesFigurePlacement({...question, figure: undefined}, row), /Missing required textbook figure/);
+  assert.throws(() => socratesFigurePlacement({id}, {...row, figureRequired: true}), /Missing required textbook figure/);
+  assert.throws(() => socratesFigurePlacement({id}, {...row, diagramPlacement: {prompt: true}}), /Placement requires a figure/);
+  const bad = [{diagram: 'rhombus'}, {figureRequired: false}, ...[
+    null, [], {}, {prompt: true, examStep: 1}, {examStep: '1'}, {examStep: 0}, {detailedStep: 6}, {slot: 'below'},
+  ].map(diagramPlacement => ({diagramPlacement}))];
+  for (const changes of bad) {
+    const candidate = {...document, [id]: {...row, ...changes}};
+    assert.throws(() => dataDocument('window.SocratesGrade12 = ' + JSON.stringify(candidate, null, 2) + ';\n'));
+  }
+});
+
 test('HYPERDRIVE V2 textbook proof recognizes isolated math layout and rejects semantic or structural changes', () => {
   const {textbookEdits} = require('./textbook-scope.cjs');
   const {dataPath, dataDocument} = require('./socrates-scope.cjs');

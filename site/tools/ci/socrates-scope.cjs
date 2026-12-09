@@ -5,6 +5,7 @@
 const assert = require('node:assert/strict');
 const path = require('node:path');
 const {execFileSync} = require('node:child_process');
+const {socratesFigurePlacement} = require('../../../development/g12/web/socrates-ch6.js');
 const root = path.resolve(__dirname,'../../..');
 const dataPath = 'development/g12/web/socrates-ch6-data.js';
 const prefix = 'window.SocratesGrade12 = ';
@@ -21,7 +22,6 @@ for (const id of validKeys) {
   const group=r.example?'examples-'+r.chapter:r.exercise;
   (groups[group] ||= []).push(id);
 }
-const diagramKinds = new Set([null,'chord','isosceles','semicircle','rhombus','quadrilateral','parallel','centroid','sinesum','solid','normal','normals']);
 const knownKeyId = 'g12-ch6-ex6.3-q3';
 const knownKey = {session:'March 2024',question:'33',page:4,url:'https://padasalai.info/wp-content/uploads/2024/04/12th-Maths-Public-Exam-March-2024-Official-Answer-key-English-Medium-PDF-Download.pdf#page=4'};
 const same = (a,b) => JSON.stringify(a) === JSON.stringify(b);
@@ -34,8 +34,7 @@ function dataDocument(text) {
   for (const [id,row] of Object.entries(data)) {
     assert(validKeys.has(id) && obj(row), 'Unknown or dedicated-pilot route: '+id);
     const evidence=records[id];
-    assert(Object.keys(row).every(k=>['diagram','planEn','planTa','checkEn','checkTa','steps','historical','key'].includes(k)));
-    assert(diagramKinds.has(row.diagram));
+    assert(Object.keys(row).every(k=>['diagram','diagramPlacement','figureRequired','planEn','planTa','checkEn','checkTa','steps','historical','key'].includes(k)));
     for (const field of ['planEn','planTa','checkEn','checkTa']) assert(str(row[field]));
     assert(Array.isArray(row.steps) && row.steps.length >= 1 && row.steps.length <= 5);
     let total=0;
@@ -46,6 +45,7 @@ function dataDocument(text) {
       total+=step.m;
     }
     assert([1,2,3,5].includes(total));
+    socratesFigurePlacement(evidence,row);
     if (evidence.mcq) assert(total===1, 'MCQ practice mark must be one: '+id);
     if (id===knownKeyId) {
       assert(same(row.key,knownKey) && same(row.steps.map(s=>s.m),[2,1]) && !Object.hasOwn(row,'historical'));
