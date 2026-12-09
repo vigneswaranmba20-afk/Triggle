@@ -5,21 +5,25 @@ from concurrent.futures import ThreadPoolExecutor
 import functools
 from http.server import ThreadingHTTPServer
 import json
+import math
 import os
 from pathlib import Path
+import re
 import subprocess
 import sys
 import tempfile
 import threading
 import time
 import tokenize
+from xml.etree import ElementTree
 
 from socrates_inventory import inventory, load_data
-from build import content
+from build import REPO
 
 HERE = Path(__file__).resolve().parent
 WIDTHS = (320, 390, 412)
 ASSET = "socrates-ch6-data.js"  # Stable asset name; records are Grade-wide.
+SCREENSHOT_EXAMPLES = {320: {1}, 390: {11, 37}, 412: {55}}
 
 
 def timed(name, fn):
@@ -68,7 +72,93 @@ def math_checks(ids, registry):
         command(sys.executable, str(HERE / name))
 
 
-def check_route(page, row, item, language, width):
+def validate_figure_asset(directory, row):
+    figure = row["figure"]
+    src = figure.get("src", "")
+    assert isinstance(src, str) and re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_.-]*\.svg", src), (row["id"], src)
+    for field in ("alt", "caption"):
+        assert isinstance(figure.get(field), dict), (row["id"], field)
+        for lang in ("en", "ta"):
+            value = figure[field].get(lang)
+            assert isinstance(value, str) and value.strip(), (row["id"], field, lang)
+    try:
+        svg = ElementTree.parse(directory / src).getroot()
+        view_box = [float(n) for n in svg.get("viewBox", "").replace(",", " ").split()]
+    except (OSError, ElementTree.ParseError, ValueError) as exc:
+        raise AssertionError(f"{row['id']}: broken textbook figure {src}") from exc
+    assert svg.tag == "{http://www.w3.org/2000/svg}svg" and len(svg), (row["id"], src)
+    assert len(view_box) == 4 and all(map(math.isfinite, view_box)) and min(view_box[2:]) > 0, (row["id"], src)
+
+
+def check_figure(page, row, item, mode, language):
+    from playwright.sync_api import expect
+
+    figures = page.locator(".prompt figure, .vp-panel figure")
+    source = row.get("figure")
+    expect(page.locator(".solution-figure")).to_have_count(0)
+    if not source and not item["diagram"]:
+        expect(figures).to_have_count(0)
+        return None
+
+    placement = item.get("diagramPlacement", {})
+    if placement.get("prompt") or (source or {}).get("placement") == "prompt":
+        slot = page.locator(".prompt")
+    elif mode == "detailed" and "detailedStep" not in placement:
+        slot = page.locator('[data-solution-stage="plan"]')
+    else:
+        step = placement.get("examStep" if mode == "exam" else "detailedStep", 1)
+        slot = page.locator(f'[data-solution-step="{step}"]')
+    expect(figures).to_have_count(1)
+    figure = slot.locator(":scope > .socrates-figure")
+    expect(figure).to_be_visible()
+    expect(figure).to_have_attribute("data-figure-source", "textbook" if source else "authored")
+    if slot.get_attribute("data-solution-step"):
+        assert figure.evaluate("""f => f.previousElementSibling.matches('.vp-stage-heading') &&
+            [...f.parentElement.children].filter(e => e.matches('.formula')).every(
+              e => !!(f.compareDocumentPosition(e) & Node.DOCUMENT_POSITION_FOLLOWING))"""), row["id"]
+
+    visual = figure.locator(":scope > button > img" if source else ":scope > button > svg")
+    expect(visual).to_be_visible()
+    caption = figure.locator("figcaption")
+    expect(caption).to_be_visible()
+    if source:
+        expect(visual).to_have_attribute("alt", source["alt"][language])
+        assert visual.get_attribute("src").split("?")[0] == source["src"], row["id"]
+        assert visual.evaluate("img => img.decode().then(() => img.naturalWidth > 0)"), row["id"]
+        assert caption.text_content() == page.evaluate("b => paragraph(b).textContent", source["caption"]), row["id"]
+    else:
+        assert caption.text_content().strip() == visual.get_attribute("aria-label"), row["id"]
+        assert visual.locator("text").count(), row["id"]
+    assert figure.evaluate("""f => [f, ...f.querySelectorAll(':scope > button > :is(img, svg), figcaption')].every(e => {
+        const box = e.getBoundingClientRect();
+        return box.left >= -1 && box.right <= innerWidth + 1 && e.scrollWidth <= e.clientWidth + 1;
+    })"""), (row["id"], mode, language)
+    return figure
+
+
+def check_fullscreen(page, figure, screenshot=None, history_check=False):
+    from playwright.sync_api import expect
+
+    trigger = figure.locator("button")
+    trigger.tap()
+    dialog = page.locator(".example-figure-dialog[open]")
+    expect(dialog.locator("figure > :is(img, svg)")).to_be_visible()
+    expect(dialog.locator("figcaption")).to_have_text(figure.locator("figcaption").text_content())
+    assert dialog.evaluate("d => d.scrollWidth <= d.clientWidth + 1")
+    if screenshot:
+        dialog.screenshot(path=screenshot, animations="disabled")
+    page.keyboard.press("Escape")
+    expect(page.locator("dialog")).to_have_count(0)
+    expect(trigger).to_be_focused()
+    if history_check:
+        page.go_forward()
+        expect(dialog).to_be_visible()
+        page.go_back()
+        expect(dialog).to_have_count(0)
+        expect(trigger).to_be_focused()
+
+
+def check_route(page, row, item, language, width, screenshots=None, *, offline=False):
     from playwright.sync_api import expect
     from test_ch3_browser import assert_socrates_paragraph
 
@@ -116,6 +206,9 @@ def check_route(page, row, item, language, width):
         expect(panel.locator(".vp-key-note")).to_contain_text("suggested study guide" if language == "en" else "கற்றல் வழிகாட்டி")
     else:
         expect(panel.locator(".vp-total")).to_contain_text("Suggested:" if language == "en" else "பரிந்துரை:")
+    capture = screenshots and (
+        rid in {f"g12-ch6-example-6.{n}" for n in SCREENSHOT_EXAMPLES[width]} or
+        (width == 390 and rid == "g12-ch6-ex6.1-q4"))
     for mode in ("exam", "detailed"):
         if mode == "detailed":
             toggle.locator('[data-mode="detailed"]').tap()
@@ -123,22 +216,20 @@ def check_route(page, row, item, language, width):
             expect(panel.locator(".vp-mark")).to_have_count(0)
             assert_socrates_paragraph(page, panel.locator(".vp-stage").first, item["planEn" if language == "en" else "planTa"])
             assert_socrates_paragraph(page, panel.locator(".vp-stage").last, item["checkEn" if language == "en" else "checkTa"])
-            if row.get("figure"):
-                disclosure = page.locator(".solution-figure")
-                if disclosure.count():
-                    disclosure.evaluate("d=>d.open=true")
-                image = page.locator(".question-figure img")
-                expect(image).to_be_visible()
-                page.wait_for_function("document.querySelector('.question-figure img')?.naturalWidth > 0")
-                if row.get("kind") == "textbook-example":
-                    trigger = page.locator(".example-figure-open")
-                    trigger.tap()
-                    expect(page.locator("dialog[open] img")).to_be_visible()
-                    page.keyboard.press("Escape")
-                    expect(page.locator("dialog")).to_have_count(0)
         expect(page.locator(".katex-error")).to_have_count(0)
         page.evaluate("document.fonts.ready")
         page.evaluate("new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))")
+        figure = check_figure(page, row, item, mode, language)
+        if figure:
+            name = f"{rid}-{language}-{width}-{mode}"
+            if capture:
+                figure.locator("..").screenshot(path=screenshots / f"{name}.png", animations="disabled")
+            if offline or (mode == "detailed" and row.get("figure")) or rid in {
+                "g12-ch6-ex6.1-q4", "g12-ch6-example-6.11",
+            }:
+                modal_shot = capture and rid == "g12-ch6-example-6.11" and mode == "detailed"
+                check_fullscreen(page, figure, screenshots / f"{name}-fullscreen.png" if modal_shot else None,
+                                 history_check=rid == "g12-ch6-example-6.11" and mode == "exam")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (rid, language, width, mode)
         overflow = page.locator(".formula:visible").evaluate_all(
             "nodes=>nodes.filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.textContent)")
@@ -151,7 +242,24 @@ def check_route(page, row, item, language, width):
     toggle.locator('[data-mode="exam"]').tap()
 
 
-def browser_at_width(url, rows, data, ids, width):
+def check_placement_overrides(page, rows, data, ids, width):
+    from playwright.sync_api import expect
+
+    rid = "g12-ch6-example-6.1"
+    if width != 390 or rid not in ids:
+        return
+    original = data[rid]
+    for placement in ({"prompt": True}, {"examStep": 2, "detailedStep": 3}):
+        page.evaluate("location.hash = 'examples-6'")
+        expect(page.locator("main")).to_have_attribute("data-route", "examples-6")
+        item = {**original, "diagramPlacement": placement}
+        page.evaluate("([id, item]) => window.SocratesGrade12[id] = item", [rid, item])
+        for language in ("en", "ta"):
+            check_route(page, rows[rid], item, language, width)
+    page.evaluate("([id, item]) => window.SocratesGrade12[id] = item", [rid, original])
+
+
+def browser_at_width(url, rows, data, ids, width, screenshots):
     from playwright.sync_api import expect, sync_playwright
 
     errors = []
@@ -165,14 +273,21 @@ def browser_at_width(url, rows, data, ids, width):
             page.locator(".chapter-hub-card").first.wait_for()
             for language in ("en", "ta"):
                 for rid in ids:
-                    check_route(page, rows[rid], data[rid], language, width)
+                    check_route(page, rows[rid], data[rid], language, width, screenshots)
+            check_placement_overrides(page, rows, data, ids, width)
             page.wait_for_function("navigator.serviceWorker.controller !== null", timeout=20000)
+            page.evaluate("id => location.hash = id", ids[-1])
+            expect(page.locator("main")).to_have_attribute("data-route", ids[-1])
             context.set_offline(True)
             try:
                 page.reload(wait_until="domcontentloaded")
                 expect(page.locator("main")).to_have_attribute("data-route", ids[-1])
                 expect(page.locator(".vp-toggle")).to_be_visible()
                 expect(page.locator(".answer")).to_be_visible()
+                figure_id = next((rid for rid in ids if rows[rid].get("figure")), None)
+                if figure_id:
+                    for language in ("en", "ta"):
+                        check_route(page, rows[figure_id], data[figure_id], language, width, offline=True)
             finally:
                 context.set_offline(False)
             context.close()
@@ -181,18 +296,21 @@ def browser_at_width(url, rows, data, ids, width):
     assert not errors, (width, errors)
 
 
-def browser_checks(build, ids, workers):
+def browser_checks(build, ids, workers, screenshots):
     from test_browser import Silent
     rows = {r["id"]:r for r in json.loads((build/"questions.json").read_text(encoding="utf-8"))}
     data = load_data(build/ASSET)
     assert all(rid in data and rid in rows for rid in ids)
+    for rid in ids:
+        if rows[rid].get("figure"):
+            validate_figure_asset(build, rows[rid])
     server = ThreadingHTTPServer(("127.0.0.1",0), functools.partial(Silent,directory=build))
     threading.Thread(target=server.serve_forever,daemon=True).start()
     try:
         url = f"http://127.0.0.1:{server.server_port}/"
         with ThreadPoolExecutor(max_workers=workers) as executor:
             futures = [executor.submit(timed,f"EN/TA mobile {width}px",
-                       functools.partial(browser_at_width,url,rows,data,ids,width)) for width in WIDTHS]
+                        functools.partial(browser_at_width,url,rows,data,ids,width,screenshots)) for width in WIDTHS]
             for future in futures:
                 future.result()
     finally:
@@ -208,6 +326,9 @@ def main():
     parser.add_argument("--syntax-only", action="store_true")
     parser.add_argument("--from-plan", action="store_true")
     parser.add_argument("--build", type=Path)
+    capture_root = os.environ.get("G12_SCREENSHOTS")
+    parser.add_argument("--screenshots", type=Path,
+                        default=Path(capture_root)/"socrates-diagrams" if capture_root else None)
     args = parser.parse_args()
     start = time.monotonic()
     timed("syntax preflight",syntax)
@@ -215,6 +336,8 @@ def main():
         return
     registry = inventory()
     data = load_data(HERE/"web"/ASSET)
+    command("node", "-e", "const fs=require('node:fs'); const scope=require('../../site/tools/ci/socrates-scope.cjs');"
+            "scope.dataDocument(fs.readFileSync('web/socrates-ch6-data.js','utf8'));")
     if args.from_plan:
         assert not args.exercise and not args.id, "Do not override mandatory plan scope"
         planned = json.loads(os.environ.get("HYPERDRIVE_SOCRATES_IDS", "[]"))
@@ -232,7 +355,7 @@ def main():
     timed("independent chapter mathematics", lambda:math_checks(ids,registry))
     def verify(build):
         assert (build/ASSET).read_bytes()==(HERE/"web"/ASSET).read_bytes(), "Staged solution data differs from source"
-        timed("parallel scoped browser checks",lambda:browser_checks(build,ids,args.workers))
+        timed("parallel scoped browser checks",lambda:browser_checks(build,ids,args.workers,args.screenshots))
     if args.build:
         verify(args.build.resolve())
     else:
