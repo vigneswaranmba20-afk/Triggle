@@ -115,6 +115,8 @@ jobs:
           name: hyperdrive-plan-${{ github.run_attempt }}
           path: ${{ runner.temp }}
       - run: npm ci
+      - name: Verify TURBO provisioning and worker contracts
+        run: node --test site/tools/ci/turbo-technology.test.cjs
       - name: Install only required headless browsers
         if: ${{ !matrix.pagesOnly }}
         env:
@@ -122,23 +124,17 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if [[ "$ENGINE" == webkit ]]; then
-            # Regional package mirrors previously exhausted the WebKit budget.
-            for source in /etc/apt/sources.list /etc/apt/sources.list.d/ubuntu.sources /etc/apt/apt-mirrors.txt; do
-              [ -f "$source" ] || continue
-              sudo sed -E -i 's#https?://([a-z0-9-]+\.ec2\.|azure\.)archive\.ubuntu\.com/ubuntu#https://archive.ubuntu.com/ubuntu#g' "$source"
-            done
-            npx playwright install --with-deps --only-shell chromium webkit
-          elif [[ "$ENGINE" == chromium ]]; then
-            npx playwright install --with-deps --only-shell chromium
-          else
-            exit 1
-          fi
+          case "$ENGINE" in
+            webkit) bash site/tools/ci/turbo-provision.sh webkit ;;
+            chromium) bash site/tools/ci/turbo-provision.sh shell ;;
+            *) exit 1 ;;
+          esac
       - name: Run assigned browser tests and validate staged Pages artifact
         env:
           EXPECTED_PLAN_HASH: ${{ needs.plan.outputs.plan_hash }}
           LANE: ${{ matrix.id }}
           CHROMIUM_PATH: ''
+          HYPERDRIVE_TURBO_WORKERS: '2'
         run: node site/tools/ci/hyperdrive.cjs run "$RUNNER_TEMP/plan.json" "$LANE" "$RUNNER_TEMP/evidence.json"
       - uses: actions/upload-artifact@v4
         if: success() || failure()
@@ -234,8 +230,8 @@ jobs:
       - name: Install pinned verification tools
         run: |
           python -m pip install sympy==1.14.0 playwright==1.56.0
-          python -m playwright install --with-deps chromium
           npm ci
+          bash site/tools/ci/turbo-provision.sh full
           node site/tools/ci/check-playwright.cjs
       - name: Run Grade 12 mathematics, reader, exam, auth, offline and INFINITY domains
         env:
