@@ -5727,5 +5727,85 @@ window.SocratesGrade12 = {
         ]
       }
     ]
+  },
+  "g12-ch7-example-7.1": {
+    "diagram": null,
+    "planEn": "The average rate measures change across an interval, so divide the change in output by the interval length. The instantaneous rate measures change at one point, so differentiate first. Here the average rate simplifies before any numerical substitution.",
+    "planTa": "சராசரி மாறுபாட்டு வீதம் ஓர் இடைவெளியின் இரு முனைகளுக்கிடையே ஏற்படும் மாற்றத்தைக் குறிக்கும். கணப்பொழுது மாறுபாட்டு வீதம் ஒரு புள்ளியில் ஏற்படும் மாற்றத்தைக் குறிக்கும். முதலில் பொதுச் சூத்திரத்தை எளிமைப்படுத்தி, பின்னர் எண்களைப் பிரதியிடுக.",
+    "checkEn": "Each average rate equals the instantaneous rate at that interval’s midpoint. The instantaneous rates at the right endpoints are larger by 0.5, consistent with the increasing slope of the parabola.",
+    "checkTa": "ஒவ்வொரு சராசரி வீதமும் அந்த இடைவெளியின் நடுப்புள்ளியில் உள்ள கணப்பொழுது வீதத்திற்குச் சமம். வலது முனையில் கணப்பொழுது வீதம் 0.5 அதிகம்; பரவளையத்தின் சாய்வு அதிகரிப்பதுடன் இது பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the average-rate formula for an interval with endpoints a and b.",
+        "ta": "a, b முனைகளைக் கொண்ட இடைவெளிக்கான சராசரி மாறுபாட்டு வீதச் சூத்திரத்தை எழுதுக.",
+        "math": [
+          "\\dfrac{f(b)-f(a)}{b-a}=\\dfrac{b^2-a^2}{b-a}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Factor the difference of squares and cancel the nonzero interval length.",
+        "ta": "வர்க்கங்களின் வித்தியாசத்தைக் காரணிப்படுத்தி, பூச்சியமற்ற இடைவெளி நீக்குக.",
+        "math": [
+          "\\dfrac{(b-a)(b+a)}{b-a}=a+b"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply this result to the four given intervals.",
+        "ta": "இந்த முடிவை நான்கு இடைவெளிகளிலும் பயன்படுத்துக.",
+        "math": [
+          "0+0.5=0.5",
+          "0.5+1=1.5",
+          "1+1.5=2.5",
+          "1.5+2=3.5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the function to find the instantaneous rate.",
+        "ta": "கணப்பொழுது வீதத்தைக் காண சார்பை வகையிடுக.",
+        "math": [
+          "f'(x)=\\dfrac{d}{dx}(x^2)=2x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute each of the four specified points.",
+        "ta": "கொடுக்கப்பட்ட நான்கு புள்ளிகளின் மதிப்புகளையும் பிரதியிடுக.",
+        "math": [
+          "f'(0.5)=1,\\quad f'(1)=2",
+          "f'(1.5)=3,\\quad f'(2)=4"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.2": {
+    "diagram": null,
+    "planEn": "Temperature is a function of position, not time. Find its derivative with respect to the distance from one end, then evaluate it halfway along the 10-metre rod.",
+    "planTa": "வெப்பநிலை இங்கு நேரத்தை அல்ல, கம்பியில் உள்ள இடத்தைப் பொறுத்தது. ஒரு முனையிலிருந்து உள்ள தொலைவைப் பொறுத்து வகையிட்டு, 10 மீட்டர் நீளக் கம்பியின் நடுப்புள்ளியில் மதிப்பிடுக.",
+    "checkEn": "The temperature curve is symmetric about «x=5». Its second derivative is «-2», so the midpoint is a maximum with a horizontal tangent; the rate is zero there.",
+    "checkTa": "வெப்பநிலை வளைவு «x=5»-ஐப் பொறுத்துச் சமச்சீரானது. இரண்டாம் வகைக்கெழு «-2» என்பதால் நடுப்புள்ளி பெருமப் புள்ளி; அங்கு தொடுகோடு கிடைமட்டமானது, மாறுபாட்டு வீதம் பூச்சியம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Expand the product and differentiate with respect to position x.",
+        "ta": "பெருக்கலை விரித்து இடம் x-ஐப் பொறுத்து வகையிடுக.",
+        "math": [
+          "T=x(10-x)=10x-x^2",
+          "\\dfrac{dT}{dx}=10-2x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the midpoint and substitute it into the derivative.",
+        "ta": "நடுப்புள்ளியைக் கண்டு வகைக்கெழுவில் பிரதியிடுக.",
+        "math": [
+          "x=\\dfrac{10}{2}=5\\ \\text{m}",
+          "\\left.\\dfrac{dT}{dx}\\right|_{x=5}=10-2(5)=0"
+        ]
+      }
+    ]
   }
 };
