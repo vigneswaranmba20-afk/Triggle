@@ -3,6 +3,7 @@
 const {execFileSync} = require('node:child_process');
 const {root, tasks} = require('./registry.cjs');
 const {dataPath} = require('./socrates-scope.cjs');
+const {sourceChapter, validTextbookProof} = require('./textbook-scope.cjs');
 
 const validSha = sha => typeof sha === 'string' && /^[a-f0-9]{40}$/.test(sha) && !/^0+$/.test(sha);
 const utf8 = new TextDecoder('utf-8', {fatal: true});
@@ -120,7 +121,8 @@ function cacheRevisionOnly(file, base, candidate) {
   }
 }
 
-function classify(changes, base, candidate) {
+function classify(changes, base, candidate, textbookProof = null) {
+  const provenTextbook = validTextbookProof(textbookProof, changes);
   const domains = new Set(['smoke']);
   const reasons = new Set();
   const unresolved = new Set();
@@ -138,6 +140,10 @@ function classify(changes, base, candidate) {
     } else if (file === dataPath && !change.binary) {
       reasons.add('Isolated SOCRATES data; targeted execution requires canonical data and verified baseline proof.');
       domains.add('g12-socrates');
+    } else if (provenTextbook && sourceChapter(file)) {
+      reasons.add('Static question-level formatting proof; preserve all Grade 12 and shared dependencies.');
+      domains.add('g12');
+      tier = 'Precision';
     } else if (file === 'development/g12/web/reader.css' && !change.binary) {
       reasons.add('Class 12 reader styles affect bilingual mobile reader, workshop, exam and INFINITY routes.');
       domains.add('g12');
