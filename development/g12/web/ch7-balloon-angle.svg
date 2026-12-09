@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" role="img" aria-labelledby="title">
+  <title id="title">The observer is 40 m from the launch point. The changing balloon height is opposite the angle of elevation.</title>
+  <rect width="400" height="264" rx="12" fill="#fcfefd"/>
+  <g font-family="system-ui,sans-serif" font-size="16" font-weight="600" fill="#20354a">
+    <line x1="74.00" y1="199.00" x2="274.00" y2="199.00" stroke="#20354a" stroke-width="2"/><line x1="274.00" y1="49.00" x2="274.00" y2="199.00" stroke="#20354a" stroke-width="2" stroke-dasharray="6 5"/><line x1="74.00" y1="199.00" x2="274.00" y2="49.00" stroke="#148375" stroke-width="3"/><path d="M259 199v-15h15 M113 199a39 39 0 0 0-7.8-23.4" fill="none" stroke="#8d3654" stroke-width="2"/><circle cx="74.00" cy="199.00" r="4.6" fill="#8d3654" stroke="#8d3654" stroke-width="2"/><circle cx="274.00" cy="49.00" r="4.6" fill="#8d3654" stroke="#8d3654" stroke-width="2"/><text x="174.0" y="225.0" text-anchor="middle" fill="#20354a">40 m</text><text x="297.0" y="127.0" text-anchor="middle" fill="#20354a">h</text><text x="129.0" y="183.0" text-anchor="middle" fill="#8d3654">θ</text>
+  </g>
+</svg>

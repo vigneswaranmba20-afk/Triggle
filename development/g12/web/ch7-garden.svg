@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" role="img" aria-labelledby="title">
+  <title id="title">All four sides of the rectangular garden use fencing.</title>
+  <rect width="400" height="264" rx="12" fill="#fcfefd"/>
+  <g font-family="system-ui,sans-serif" font-size="16" font-weight="600" fill="#20354a">
+    <rect x="88" y="50" width="224" height="145" fill="#14837514" stroke="#148375" stroke-width="3"/><text x="200.0" y="225.0" text-anchor="middle" fill="#20354a">x</text><text x="66.0" y="130.0" text-anchor="middle" fill="#20354a">y</text>
+  </g>
+</svg>

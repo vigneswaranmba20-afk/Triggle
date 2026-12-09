@@ -21,7 +21,19 @@
             "f(x)=\\left|\\dfrac1x\\right|,\\quad x\\in[-1,1]"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-3-q1-i-graph.svg",
+        "alt": {
+          "en": "A vertical break inside the interval violates continuity.",
+          "ta": "இடைவெளிக்குள் உள்ள நிலைக்குத்து இடைவெளியால் தொடர்ச்சி இல்லை."
+        },
+        "caption": {
+          "en": "A vertical break inside the interval violates continuity.",
+          "ta": "இடைவெளிக்குள் உள்ள நிலைக்குத்து இடைவெளியால் தொடர்ச்சி இல்லை.",
+          "math": []
+        }
+      }
     },
     "1-ii": {
       "enPage": 21,
@@ -34,7 +46,19 @@
             "f(x)=\\tan x,\\quad x\\in[0,\\pi]"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-3-q1-ii-graph.svg",
+        "alt": {
+          "en": "A vertical break inside the interval violates continuity.",
+          "ta": "இடைவெளிக்குள் உள்ள நிலைக்குத்து இடைவெளியால் தொடர்ச்சி இல்லை."
+        },
+        "caption": {
+          "en": "A vertical break inside the interval violates continuity.",
+          "ta": "இடைவெளிக்குள் உள்ள நிலைக்குத்து இடைவெளியால் தொடர்ச்சி இல்லை.",
+          "math": []
+        }
+      }
     },
     "1-iii": {
       "enPage": 21,
@@ -60,7 +84,19 @@
             "f(x)=x^2-x,\\quad x\\in[0,1]"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-3-q2-i-graph.svg",
+        "alt": {
+          "en": "The wine tangent lines have the same slope as the gold endpoint secant.",
+          "ta": "ஊதாச் சிவப்புத் தொடுகோடும் பொன்னிற முனை வெட்டுக்கோடும் சம சாய்வு கொண்டவை."
+        },
+        "caption": {
+          "en": "The wine tangent lines have the same slope as the gold endpoint secant.",
+          "ta": "ஊதாச் சிவப்புத் தொடுகோடும் பொன்னிற முனை வெட்டுக்கோடும் சம சாய்வு கொண்டவை.",
+          "math": []
+        }
+      }
     },
     "2-ii": {
       "enPage": 21,
@@ -73,7 +109,19 @@
             "f(x)=\\dfrac{x^2-2x}{x+2},\\quad x\\in[-1,6]"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-3-q2-ii-graph.svg",
+        "alt": {
+          "en": "The wine tangent lines have the same slope as the gold endpoint secant.",
+          "ta": "ஊதாச் சிவப்புத் தொடுகோடும் பொன்னிற முனை வெட்டுக்கோடும் சம சாய்வு கொண்டவை."
+        },
+        "caption": {
+          "en": "The wine tangent lines have the same slope as the gold endpoint secant.",
+          "ta": "ஊதாச் சிவப்புத் தொடுகோடும் பொன்னிற முனை வெட்டுக்கோடும் சம சாய்வு கொண்டவை.",
+          "math": []
+        }
+      }
     },
     "2-iii": {
       "enPage": 21,
@@ -86,7 +134,19 @@
             "f(x)=\\sqrt x-\\dfrac x3,\\quad x\\in[0,9]"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-3-q2-iii-graph.svg",
+        "alt": {
+          "en": "The wine tangent lines have the same slope as the gold endpoint secant.",
+          "ta": "ஊதாச் சிவப்புத் தொடுகோடும் பொன்னிற முனை வெட்டுக்கோடும் சம சாய்வு கொண்டவை."
+        },
+        "caption": {
+          "en": "The wine tangent lines have the same slope as the gold endpoint secant.",
+          "ta": "ஊதாச் சிவப்புத் தொடுகோடும் பொன்னிற முனை வெட்டுக்கோடும் சம சாய்வு கொண்டவை.",
+          "math": []
+        }
+      }
     },
     "3-i": {
       "enPage": 21,
@@ -99,7 +159,19 @@
             "f(x)=\\dfrac{x+1}{x},\\quad x\\in[-1,2]"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-3-q3-i-graph.svg",
+        "alt": {
+          "en": "A vertical break inside the interval violates continuity.",
+          "ta": "இடைவெளிக்குள் உள்ள நிலைக்குத்து இடைவெளியால் தொடர்ச்சி இல்லை."
+        },
+        "caption": {
+          "en": "A vertical break inside the interval violates continuity.",
+          "ta": "இடைவெளிக்குள் உள்ள நிலைக்குத்து இடைவெளியால் தொடர்ச்சி இல்லை.",
+          "math": []
+        }
+      }
     },
     "3-ii": {
       "enPage": 21,
@@ -112,7 +184,19 @@
             "f(x)=|3x+1|,\\quad x\\in[-1,3]"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-3-q3-ii-graph.svg",
+        "alt": {
+          "en": "The curve is continuous but has a corner inside the interval.",
+          "ta": "வளைவரை தொடர்ச்சியானது; இடைவெளிக்குள் மூலைப்புள்ளி உள்ளது."
+        },
+        "caption": {
+          "en": "The curve is continuous but has a corner inside the interval.",
+          "ta": "வளைவரை தொடர்ச்சியானது; இடைவெளிக்குள் மூலைப்புள்ளி உள்ளது.",
+          "math": []
+        }
+      }
     },
     "4-i": {
       "enPage": 21,
@@ -125,7 +209,19 @@
             "f(x)=x^3-3x+2,\\quad x\\in[-2,2]"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-3-q4-i-graph.svg",
+        "alt": {
+          "en": "The wine tangent lines have the same slope as the gold endpoint secant.",
+          "ta": "ஊதாச் சிவப்புத் தொடுகோடும் பொன்னிற முனை வெட்டுக்கோடும் சம சாய்வு கொண்டவை."
+        },
+        "caption": {
+          "en": "The wine tangent lines have the same slope as the gold endpoint secant.",
+          "ta": "ஊதாச் சிவப்புத் தொடுகோடும் பொன்னிற முனை வெட்டுக்கோடும் சம சாய்வு கொண்டவை.",
+          "math": []
+        }
+      }
     },
     "4-ii": {
       "enPage": 21,
@@ -139,7 +235,19 @@
             "x\\in[3,11]"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-3-q4-ii-graph.svg",
+        "alt": {
+          "en": "The wine tangent lines have the same slope as the gold endpoint secant.",
+          "ta": "ஊதாச் சிவப்புத் தொடுகோடும் பொன்னிற முனை வெட்டுக்கோடும் சம சாய்வு கொண்டவை."
+        },
+        "caption": {
+          "en": "The wine tangent lines have the same slope as the gold endpoint secant.",
+          "ta": "ஊதாச் சிவப்புத் தொடுகோடும் பொன்னிற முனை வெட்டுக்கோடும் சம சாய்வு கொண்டவை.",
+          "math": []
+        }
+      }
     },
     "5-i": {
       "enPage": 21,
@@ -210,7 +318,19 @@
             "-3\\leq x\\leq0"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-3-q9-graph.svg",
+        "alt": {
+          "en": "The wine tangent lines have the same slope as the gold endpoint secant.",
+          "ta": "ஊதாச் சிவப்புத் தொடுகோடும் பொன்னிற முனை வெட்டுக்கோடும் சம சாய்வு கொண்டவை."
+        },
+        "caption": {
+          "en": "The wine tangent lines have the same slope as the gold endpoint secant.",
+          "ta": "ஊதாச் சிவப்புத் தொடுகோடும் பொன்னிற முனை வெட்டுக்கோடும் சம சாய்வு கொண்டவை.",
+          "math": []
+        }
+      }
     },
     "10": {
       "enPage": 22,

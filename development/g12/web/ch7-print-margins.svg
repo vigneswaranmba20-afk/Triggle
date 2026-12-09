@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" role="img" aria-labelledby="title">
+  <title id="title">The shaded printed area is inside the rectangular sheet and its margins.</title>
+  <rect width="400" height="264" rx="12" fill="#fcfefd"/>
+  <g font-family="system-ui,sans-serif" font-size="16" font-weight="600" fill="#20354a">
+    <rect x="108" y="27" width="184" height="199" fill="none" stroke="#20354a" stroke-width="2.4"/><rect x="141" y="65" width="118" height="123" fill="#14837524" stroke="#148375" stroke-width="2.8"/><text x="200.0" y="53.0" text-anchor="middle" fill="#20354a">1.5 cm</text><text x="200.0" y="214.0" text-anchor="middle" fill="#20354a">1.5 cm</text><text x="74.0" y="133.0" text-anchor="middle" fill="#20354a">1 cm</text><text x="327.0" y="133.0" text-anchor="middle" fill="#20354a">1 cm</text><text x="200.0" y="133.0" text-anchor="middle" fill="#148375">24 cm²</text>
+  </g>
+</svg>

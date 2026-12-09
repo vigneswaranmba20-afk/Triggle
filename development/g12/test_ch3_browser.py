@@ -177,7 +177,7 @@ def check_source(page, source, lang, width, overflows):
             assert total in (1, 2, 3, 5) and marks == [s['m'] for s in item['steps']] and sum(marks) == total, (qid,total,marks)
             for number, (stage, step) in enumerate(zip(panel.locator('.vp-stage').all(), item['steps'], strict=True), 1):
                 expect(stage.locator('h3')).to_have_text(f"{number}. {step[lang]}")
-                expect(stage.locator('.formula')).to_have_count(len(step['math']))
+                expect(stage.locator(':scope > .formula')).to_have_count(len(step['math']))
             if qid == 'g12-ch6-ex6.3-q3':
                 assert [int(m.get_attribute('data-marks')) for m in panel.locator('.vp-mark').all()] == [2,1]
                 assert panel.locator('.vp-key-note a').get_attribute('href').endswith('#page=4')

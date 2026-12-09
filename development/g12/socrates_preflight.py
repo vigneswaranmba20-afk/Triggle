@@ -158,7 +158,7 @@ def check_fullscreen(page, figure, screenshot=None, history_check=False):
         expect(trigger).to_be_focused()
 
 
-def check_route(page, row, item, language, width, screenshots=None, *, offline=False):
+def check_route(page, row, item, language, width, screenshots=None, *, representative=False, offline=False):
     from playwright.sync_api import expect
     from test_ch3_browser import assert_socrates_paragraph
 
@@ -199,14 +199,16 @@ def check_route(page, row, item, language, width, screenshots=None, *, offline=F
     for number, (stage, step) in enumerate(zip(panel.locator(".vp-stage").all(), item["steps"], strict=True), 1):
         expect(stage.locator("h3")).to_have_text(f"{number}. {step[language]}")
         expected_tex = page.evaluate("(forms)=>forms.map(localizeTex)", step["math"])
-        assert stage.locator(".formula annotation[encoding='application/x-tex']").all_text_contents() == expected_tex, (rid, number)
+        assert stage.locator(":scope > .formula annotation[encoding='application/x-tex']").all_text_contents() == expected_tex, (rid, number)
     if item.get("key"):
         assert panel.locator(".vp-key-note a").get_attribute("href") == item["key"]["url"]
     elif item.get("historical"):
         expect(panel.locator(".vp-key-note")).to_contain_text("suggested study guide" if language == "en" else "கற்றல் வழிகாட்டி")
     else:
         expect(panel.locator(".vp-total")).to_contain_text("Suggested:" if language == "en" else "பரிந்துரை:")
+    chapter_seven_exercise = row.get("chapter") == 7 and row.get("kind") != "textbook-example"
     capture = screenshots and (
+        representative or (chapter_seven_exercise and width == 390 and row.get("figure")) or
         rid in {f"g12-ch6-example-6.{n}" for n in SCREENSHOT_EXAMPLES[width]} or
         (width == 390 and rid == "g12-ch6-ex6.1-q4"))
     for mode in ("exam", "detailed"):
@@ -220,14 +222,15 @@ def check_route(page, row, item, language, width, screenshots=None, *, offline=F
         page.evaluate("document.fonts.ready")
         page.evaluate("new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))")
         figure = check_figure(page, row, item, mode, language)
+        name = f"{rid}-{language}-{width}-{mode}"
+        if capture:
+            subject = figure.locator("..") if figure else panel
+            subject.screenshot(path=screenshots / f"{name}.png", animations="disabled")
         if figure:
-            name = f"{rid}-{language}-{width}-{mode}"
-            if capture:
-                figure.locator("..").screenshot(path=screenshots / f"{name}.png", animations="disabled")
             if offline or (mode == "detailed" and row.get("figure")) or rid in {
                 "g12-ch6-ex6.1-q4", "g12-ch6-example-6.11",
             }:
-                modal_shot = capture and rid == "g12-ch6-example-6.11" and mode == "detailed"
+                modal_shot = capture and (chapter_seven_exercise or rid == "g12-ch6-example-6.11") and mode == "detailed"
                 check_fullscreen(page, figure, screenshots / f"{name}-fullscreen.png" if modal_shot else None,
                                  history_check=rid == "g12-ch6-example-6.11" and mode == "exam")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (rid, language, width, mode)
@@ -263,6 +266,11 @@ def browser_at_width(url, rows, data, ids, width, screenshots):
     from playwright.sync_api import expect, sync_playwright
 
     errors = []
+    exercise_samples = {}
+    for rid in ids:
+        if rows[rid].get("chapter") == 7 and rows[rid].get("kind") != "textbook-example":
+            exercise_samples.setdefault(rows[rid]["exercise"], rid)
+    representatives = set(exercise_samples.values())
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=os.environ.get("CHROMIUM_PATH") or None, args=["--no-sandbox"])
         try:
@@ -273,7 +281,8 @@ def browser_at_width(url, rows, data, ids, width, screenshots):
             page.locator(".chapter-hub-card").first.wait_for()
             for language in ("en", "ta"):
                 for rid in ids:
-                    check_route(page, rows[rid], data[rid], language, width, screenshots)
+                    check_route(page, rows[rid], data[rid], language, width, screenshots,
+                                representative=rid in representatives)
             check_placement_overrides(page, rows, data, ids, width)
             page.wait_for_function("navigator.serviceWorker.controller !== null", timeout=20000)
             page.evaluate("id => location.hash = id", ids[-1])

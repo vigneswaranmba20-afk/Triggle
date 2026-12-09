@@ -21,7 +21,21 @@
             "f(x)=\\dfrac{x^2}{x^2-1}"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-9-q1-i-graph.svg",
+        "alt": {
+          "en": "The jade curve approaches the dashed gold asymptotes.",
+          "ta": "பச்சை வளைவரை பொன்னிறத் துண்டுக்கோட்டுத் தொலைத்தொடுகோடுகளை அணுகுகிறது."
+        },
+        "caption": {
+          "en": "The jade curve approaches the dashed gold asymptotes.",
+          "ta": "பச்சை வளைவரை பொன்னிறத் துண்டுக்கோட்டுத் தொலைத்தொடுகோடுகளை அணுகுகிறது.",
+          "math": [
+            "x=-1,\\quad x=1,\\quad y=1"
+          ]
+        }
+      }
     },
     "1-ii": {
       "enPage": 53,
@@ -34,7 +48,21 @@
             "f(x)=\\dfrac{x^2}{x+1}"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-9-q1-ii-graph.svg",
+        "alt": {
+          "en": "The jade curve approaches the dashed gold asymptotes.",
+          "ta": "பச்சை வளைவரை பொன்னிறத் துண்டுக்கோட்டுத் தொலைத்தொடுகோடுகளை அணுகுகிறது."
+        },
+        "caption": {
+          "en": "The jade curve approaches the dashed gold asymptotes.",
+          "ta": "பச்சை வளைவரை பொன்னிறத் துண்டுக்கோட்டுத் தொலைத்தொடுகோடுகளை அணுகுகிறது.",
+          "math": [
+            "x=-1,\\quad y=x-1"
+          ]
+        }
+      }
     },
     "1-iii": {
       "enPage": 53,
@@ -47,7 +75,22 @@
             "f(x)=\\dfrac{3x}{\\sqrt{x^2+2}}"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-9-q1-iii-graph.svg",
+        "alt": {
+          "en": "The jade curve approaches the dashed gold asymptotes.",
+          "ta": "பச்சை வளைவரை பொன்னிறத் துண்டுக்கோட்டுத் தொலைத்தொடுகோடுகளை அணுகுகிறது."
+        },
+        "caption": {
+          "en": "The jade curve approaches the dashed gold asymptotes.",
+          "ta": "பச்சை வளைவரை பொன்னிறத் துண்டுக்கோட்டுத் தொலைத்தொடுகோடுகளை அணுகுகிறது.",
+          "math": [
+            "y=-3\\quad(x\\to-\\infty)",
+            "y=3\\quad(x\\to+\\infty)"
+          ]
+        }
+      }
     },
     "1-iv": {
       "enPage": 53,
@@ -60,7 +103,21 @@
             "f(x)=\\dfrac{x^2-6x-1}{x+3}"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-9-q1-iv-graph.svg",
+        "alt": {
+          "en": "The jade curve approaches the dashed gold asymptotes.",
+          "ta": "பச்சை வளைவரை பொன்னிறத் துண்டுக்கோட்டுத் தொலைத்தொடுகோடுகளை அணுகுகிறது."
+        },
+        "caption": {
+          "en": "The jade curve approaches the dashed gold asymptotes.",
+          "ta": "பச்சை வளைவரை பொன்னிறத் துண்டுக்கோட்டுத் தொலைத்தொடுகோடுகளை அணுகுகிறது.",
+          "math": [
+            "x=-3,\\quad y=x-9"
+          ]
+        }
+      }
     },
     "1-v": {
       "enPage": 53,
@@ -73,7 +130,21 @@
             "f(x)=\\dfrac{x^2+6x-4}{3x-6}"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-9-q1-v-graph.svg",
+        "alt": {
+          "en": "The jade curve approaches the dashed gold asymptotes.",
+          "ta": "பச்சை வளைவரை பொன்னிறத் துண்டுக்கோட்டுத் தொலைத்தொடுகோடுகளை அணுகுகிறது."
+        },
+        "caption": {
+          "en": "The jade curve approaches the dashed gold asymptotes.",
+          "ta": "பச்சை வளைவரை பொன்னிறத் துண்டுக்கோட்டுத் தொலைத்தொடுகோடுகளை அணுகுகிறது.",
+          "math": [
+            "x=2,\\quad y=\\dfrac{x+8}{3}"
+          ]
+        }
+      }
     },
     "2-i": {
       "enPage": 53,

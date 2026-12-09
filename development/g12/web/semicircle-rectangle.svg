@@ -1,11 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 194" role="img" aria-labelledby="title">
-  <title id="title">Rectangle with its lower edge on the diameter of a semicircle</title>
-  <rect width="340" height="194" rx="10" fill="#fff"/>
-  <path d="M45 150a125 125 0 0 1 250 0H45" fill="none" stroke="#156da2" stroke-width="2.5"/>
-  <path d="M95 150V50h150v100Z" fill="#156da21a" stroke="#1f586e" stroke-width="2"/>
-  <path d="M170 150L245 50" fill="none" stroke="#617387" stroke-width="1.5" stroke-dasharray="4 3"/>
-  <circle cx="170" cy="150" r="3" fill="#1f3551"/>
-  <g fill="#1f3551" font-family="system-ui,sans-serif" font-size="15" text-anchor="middle">
-    <text x="210" y="170">x</text><text x="258" y="105">y</text><text x="192" y="100">r</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" role="img" aria-labelledby="title">
+  <title id="title">The rectangle stands on the diameter. The height and half-width are legs of the radius triangle.</title>
+  <rect width="400" height="264" rx="12" fill="#fcfefd"/>
+  <g font-family="system-ui,sans-serif" font-size="16" font-weight="600" fill="#20354a">
+    <path d="M66 214a134 134 0 0 1 268 0Z" fill="none" stroke="#20354a" stroke-width="2.8"/><path d="M120 214v-107.5h160V214Z" fill="#14837522" stroke="#148375" stroke-width="3"/><line x1="200.00" y1="214.00" x2="280.00" y2="106.50" stroke="#8d3654" stroke-width="2"/><line x1="200.00" y1="214.00" x2="200.00" y2="106.50" stroke="#20354a" stroke-width="1" stroke-dasharray="5 5"/><text x="241.0" y="236.0" text-anchor="middle" fill="#20354a">x</text><text x="296.0" y="163.0" text-anchor="middle" fill="#20354a">y</text><text x="230.0" y="154.0" text-anchor="middle" fill="#8d3654">r</text>
   </g>
 </svg>

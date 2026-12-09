@@ -1,12 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 345 170" role="img" aria-labelledby="title">
-  <title id="title">Beacon and the line of the shore</title>
-  <rect width="345" height="170" fill="#fff" rx="10"/>
-  <path d="M23 131h299" stroke="#26384e" stroke-width="2"/>
-  <path d="M84 31v100" stroke="#8293ab" stroke-width="2" stroke-dasharray="5 4"/>
-  <path d="M84 31l100 100" stroke="#156da2" stroke-width="3"/>
-  <path d="M84 120h11v11M84 61a30 30 0 0 0 21.21-8.79" stroke="#596d83" stroke-width="1.5" fill="none"/>
-  <g fill="#1f3551"><circle cx="84" cy="31" r="4"/><circle cx="184" cy="131" r="4"/></g>
-  <g fill="#1f3551" font-family="system-ui,sans-serif" font-size="15" text-anchor="middle">
-    <text x="66" y="85">5</text><text x="110" y="79">θ</text><text x="133" y="152">x</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" role="img" aria-labelledby="title">
+  <title id="title">A right triangle has perpendicular leg 5 km, shoreline leg x and angle theta at the beacon.</title>
+  <rect width="400" height="264" rx="12" fill="#fcfefd"/>
+  <g font-family="system-ui,sans-serif" font-size="16" font-weight="600" fill="#20354a">
+    <line x1="38.00" y1="201.00" x2="360.00" y2="201.00" stroke="#20354a" stroke-width="2"/><line x1="105.00" y1="56.00" x2="105.00" y2="201.00" stroke="#20354a" stroke-width="2" stroke-dasharray="6 5"/><line x1="105.00" y1="56.00" x2="250.00" y2="201.00" stroke="#148375" stroke-width="3"/><path d="M105 185h16v16 M105 101a45 45 0 0 0 32-13" fill="none" stroke="#8d3654" stroke-width="2"/><circle cx="105.00" cy="56.00" r="4.6" fill="#8d3654" stroke="#8d3654" stroke-width="2"/><circle cx="250.00" cy="201.00" r="4.6" fill="#8d3654" stroke="#8d3654" stroke-width="2"/><text x="77.0" y="132.0" text-anchor="middle" fill="#20354a">5 km</text><text x="135.0" y="122.0" text-anchor="middle" fill="#8d3654">θ</text><text x="177.0" y="229.0" text-anchor="middle" fill="#20354a">x</text>
   </g>
 </svg>

@@ -104,7 +104,19 @@
           "ta": "(i) எந்நேரங்களில் துகளின் திசை மாறுகின்றது?",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-1-q3-i-graph.svg",
+        "alt": {
+          "en": "Position versus time, with turning instants at one and two seconds.",
+          "ta": "நேரத்தைப் பொறுத்த நிலை. ஒன்று, இரண்டு வினாடிகளில் திசை மாறும்."
+        },
+        "caption": {
+          "en": "Position versus time, with turning instants at one and two seconds.",
+          "ta": "நேரத்தைப் பொறுத்த நிலை. ஒன்று, இரண்டு வினாடிகளில் திசை மாறும்.",
+          "math": []
+        }
+      }
     },
     "3-ii": {
       "enPage": 8,
@@ -120,7 +132,22 @@
           "ta": "(ii) முதல் 4 வினாடிகளில் துகள் பயணித்த தூரம் என்ன?",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-1-q3-i-graph.svg",
+        "alt": {
+          "en": "Split the position curve into three parts at the two turns.",
+          "ta": "இரு திருப்பப் புள்ளிகளில் நிலை வளைவரையை மூன்று பகுதிகளாகப் பிரிக்கவும்."
+        },
+        "caption": {
+          "en": "Split the position curve into three parts at the two turns.",
+          "ta": "இரு திருப்பப் புள்ளிகளில் நிலை வளைவரையை மூன்று பகுதிகளாகப் பிரிக்கவும்.",
+          "math": [
+            "s(0)=-4,\\quad s(1)=1",
+            "s(2)=0,\\quad s(4)=28"
+          ]
+        }
+      }
     },
     "3-iii": {
       "enPage": 8,
@@ -191,7 +218,21 @@
           "ta": "தலைகீழாக வைக்கப்பட்ட நேர்வட்டக் கூம்பு வடிவ நீர்த்தொட்டியின் ஆழம் 12 மீட்டர்; மேல் வட்டத்தின் ஆரம் 5 மீட்டர். நிமிடத்திற்கு 10 கன மீட்டர் வீதம் நீர் பாய்ச்சப்படுகிறது. நீர் 8 மீட்டர் ஆழத்தில் இருக்கும்போது ஆழம் அதிகரிக்கும் வீதம் என்ன?",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-conical-water.svg",
+        "alt": {
+          "en": "Axial section of the tank showing the similar water triangle and full cone.",
+          "ta": "தொட்டியின் அச்சு வெட்டில் நீர் முக்கோணமும் முழுக் கூம்பும் வடிவொத்துள்ளன."
+        },
+        "caption": {
+          "en": "Axial section of the tank showing the similar water triangle and full cone.",
+          "ta": "தொட்டியின் அச்சு வெட்டில் நீர் முக்கோணமும் முழுக் கூம்பும் வடிவொத்துள்ளன.",
+          "math": [
+            "\\dfrac{r}{h}=\\dfrac{5}{12}"
+          ]
+        }
+      }
     },
     "9-i": {
       "enPage": 8,
@@ -207,7 +248,21 @@
           "ta": "(i) ஏணியின் உச்சி என்ன வீதத்தில் கீழ்நோக்கி இறங்கும் என்பதைக் காண்க.",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ladder.svg",
+        "alt": {
+          "en": "The 17 m ladder is the hypotenuse of a right triangle with base x and height y.",
+          "ta": "17 மீட்டர் ஏணி, அடிப்பக்கம் x உயரம் y கொண்ட செங்கோண முக்கோணத்தின் கர்ணம்."
+        },
+        "caption": {
+          "en": "The 17 m ladder is the hypotenuse of a right triangle with base x and height y.",
+          "ta": "17 மீட்டர் ஏணி, அடிப்பக்கம் x உயரம் y கொண்ட செங்கோண முக்கோணத்தின் கர்ணம்.",
+          "math": [
+            "x^2+y^2=289"
+          ]
+        }
+      }
     },
     "9-ii": {
       "enPage": 8,
@@ -223,7 +278,21 @@
           "ta": "(ii) ஏணி, சுவர், தரை ஆகியவற்றால் உருவாகும் முக்கோணத்தின் பரப்பளவு எந்த வீதத்தில் மாறுகிறது?",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ladder.svg",
+        "alt": {
+          "en": "The 17 m ladder is the hypotenuse of a right triangle with base x and height y.",
+          "ta": "17 மீட்டர் ஏணி, அடிப்பக்கம் x உயரம் y கொண்ட செங்கோண முக்கோணத்தின் கர்ணம்."
+        },
+        "caption": {
+          "en": "The 17 m ladder is the hypotenuse of a right triangle with base x and height y.",
+          "ta": "17 மீட்டர் ஏணி, அடிப்பக்கம் x உயரம் y கொண்ட செங்கோண முக்கோணத்தின் கர்ணம்.",
+          "math": [
+            "A=\\dfrac12xy"
+          ]
+        }
+      }
     },
     "10": {
       "enPage": 9,
@@ -234,7 +303,21 @@
           "ta": "வடக்கிலிருந்து ஒரு செங்கோணச் சந்திப்பை அணுகும் காவல்துறை வாகனம், திரும்பிக் கிழக்கு நோக்கிச் செல்லும் மகிழுந்தைத் துரத்துகிறது. சந்திப்பிற்கு வடக்கே 0.6 கி.மீ. தொலைவில் காவல் வாகனமும், கிழக்கே 0.8 கி.மீ. தொலைவில் மகிழுந்தும் உள்ள கணத்தில், மின்காந்த அலைக் கருவியால் அவற்றுக்கிடையிலான தூரம் மணிக்கு 20 கி.மீ. வீதத்தில் அதிகரிப்பதாக அளக்கப்படுகிறது. காவல் வாகனம் மணிக்கு 60 கி.மீ. வேகத்தில் நகர்ந்தால் மகிழுந்தின் வேகம் என்ன?",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-intersection-rates.svg",
+        "alt": {
+          "en": "The paths meet at a right angle. The jeep approaches from the north and the car moves east.",
+          "ta": "சாலைகள் செங்குத்தாகச் சந்திக்கின்றன. காவல் வாகனம் வடக்கிலிருந்து அணுகுகிறது; மகிழுந்து கிழக்கு நோக்கி நகர்கிறது."
+        },
+        "caption": {
+          "en": "The paths meet at a right angle. The jeep approaches from the north and the car moves east.",
+          "ta": "சாலைகள் செங்குத்தாகச் சந்திக்கின்றன. காவல் வாகனம் வடக்கிலிருந்து அணுகுகிறது; மகிழுந்து கிழக்கு நோக்கி நகர்கிறது.",
+          "math": [
+            "s^2=x^2+y^2"
+          ]
+        }
+      }
     }
   }
 }

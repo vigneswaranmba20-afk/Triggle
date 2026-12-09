@@ -19,7 +19,19 @@
           "ta": "«y=x^4+2x^2-x» என்ற வளைவரைக்கு «x=1»-இல் தொடுகோட்டுச் சாய்வைக் காண்க.",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-2-q1-i-graph.svg",
+        "alt": {
+          "en": "The jade curve and the wine tangent meet at the marked point.",
+          "ta": "பச்சை வளைவரையும் ஊதாச் சிவப்புத் தொடுகோடும் குறித்த புள்ளியில் சந்திக்கின்றன."
+        },
+        "caption": {
+          "en": "The jade curve and the wine tangent meet at the marked point.",
+          "ta": "பச்சை வளைவரையும் ஊதாச் சிவப்புத் தொடுகோடும் குறித்த புள்ளியில் சந்திக்கின்றன.",
+          "math": []
+        }
+      }
     },
     "1-ii": {
       "enPage": 14,
@@ -33,7 +45,19 @@
           ]
         }
       ],
-      "sourceDiscrepancy": "The direct derivative quotient at the given parameter is 0/0. The limiting tangent direction must be checked."
+      "sourceDiscrepancy": "The direct derivative quotient at the given parameter is 0/0. The limiting tangent direction must be checked.",
+      "figure": {
+        "src": "ch7-ex7-2-q1-ii-graph.svg",
+        "alt": {
+          "en": "The case a=b=1 illustrates the cusp at the upper contact point and its vertical tangent.",
+          "ta": "a, b இரண்டும் ஒன்றாகும் எடுத்துக்காட்டில் மேல் புள்ளியின் கூர்முனையும் நிலைக்குத்துத் தொடுகோடும் தெரிகின்றன."
+        },
+        "caption": {
+          "en": "The case a=b=1 illustrates the cusp at the upper contact point and its vertical tangent.",
+          "ta": "a, b இரண்டும் ஒன்றாகும் எடுத்துக்காட்டில் மேல் புள்ளியின் கூர்முனையும் நிலைக்குத்துத் தொடுகோடும் தெரிகின்றன.",
+          "math": []
+        }
+      }
     },
     "2": {
       "enPage": 14,
@@ -44,7 +68,19 @@
           "ta": "«y=x^2-5x+4» என்ற வளைவரைக்கு எப்புள்ளியில் தொடுகோடு «3x+y=7» என்ற கோட்டிற்கு இணையாக இருக்கும்?",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-2-q2-graph.svg",
+        "alt": {
+          "en": "The jade curve and the wine tangent meet at the marked point.",
+          "ta": "பச்சை வளைவரையும் ஊதாச் சிவப்புத் தொடுகோடும் குறித்த புள்ளியில் சந்திக்கின்றன."
+        },
+        "caption": {
+          "en": "The jade curve and the wine tangent meet at the marked point.",
+          "ta": "பச்சை வளைவரையும் ஊதாச் சிவப்புத் தொடுகோடும் குறித்த புள்ளியில் சந்திக்கின்றன.",
+          "math": []
+        }
+      }
     },
     "3": {
       "enPage": 14,
@@ -56,7 +92,21 @@
           "math": []
         }
       ],
-      "sourceDiscrepancy": "English asks for a parallel normal. Tamil asks for a perpendicular tangent. These are equivalent at the same points."
+      "sourceDiscrepancy": "English asks for a parallel normal. Tamil asks for a perpendicular tangent. These are equivalent at the same points.",
+      "figure": {
+        "src": "ch7-ex7-2-q3-graph.svg",
+        "alt": {
+          "en": "The two parallel wine lines are normals to the cubic at the marked points.",
+          "ta": "இணையான இரு ஊதாச் சிவப்புக் கோடுகளும் குறித்த புள்ளிகளில் முப்படிச் சார்பின் செங்கோடுகள்."
+        },
+        "caption": {
+          "en": "The two parallel wine lines are normals to the cubic at the marked points.",
+          "ta": "இணையான இரு ஊதாச் சிவப்புக் கோடுகளும் குறித்த புள்ளிகளில் முப்படிச் சார்பின் செங்கோடுகள்.",
+          "math": [
+            "P=(0,3),\\quad Q=(4,-25)"
+          ]
+        }
+      }
     },
     "4": {
       "enPage": 14,
@@ -67,7 +117,21 @@
           "ta": "«y^2-4xy=x^2+5» என்ற வளைவரைக்கு எப்புள்ளிகளில் தொடுகோடு கிடைமட்டமாக இருக்கும்?",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-2-q4-graph.svg",
+        "alt": {
+          "en": "The implicit curve has two branches and a horizontal tangent on each.",
+          "ta": "மறைமுக வளைவரைக்கு இரு கிளைகள். ஒவ்வொரு கிளையிலும் ஒரு கிடைமட்டத் தொடுகோடு."
+        },
+        "caption": {
+          "en": "The implicit curve has two branches and a horizontal tangent on each.",
+          "ta": "மறைமுக வளைவரைக்கு இரு கிளைகள். ஒவ்வொரு கிளையிலும் ஒரு கிடைமட்டத் தொடுகோடு.",
+          "math": [
+            "P=(-2,1),\\quad Q=(2,-1)"
+          ]
+        }
+      }
     },
     "5-i": {
       "enPage": 15,
@@ -78,7 +142,19 @@
           "ta": "«y=x^2-x^4» என்ற வளைவரைக்கு «(1,0)»-இல் தொடுகோடு, செங்கோடு சமன்பாடுகளைக் காண்க.",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-2-q5-i-graph.svg",
+        "alt": {
+          "en": "The jade curve and the wine tangent meet at the marked point. The gold line is the normal.",
+          "ta": "பச்சை வளைவரையும் ஊதாச் சிவப்புத் தொடுகோடும் குறித்த புள்ளியில் சந்திக்கின்றன. பொன்னிறக் கோடு செங்கோடு."
+        },
+        "caption": {
+          "en": "The jade curve and the wine tangent meet at the marked point. The gold line is the normal.",
+          "ta": "பச்சை வளைவரையும் ஊதாச் சிவப்புத் தொடுகோடும் குறித்த புள்ளியில் சந்திக்கின்றன. பொன்னிறக் கோடு செங்கோடு.",
+          "math": []
+        }
+      }
     },
     "5-ii": {
       "enPage": 15,
@@ -89,7 +165,19 @@
           "ta": "«y=x^4+2e^x» என்ற வளைவரைக்கு «(0,2)»-இல் தொடுகோடு, செங்கோடு சமன்பாடுகளைக் காண்க.",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-2-q5-ii-graph.svg",
+        "alt": {
+          "en": "The jade curve and the wine tangent meet at the marked point. The gold line is the normal.",
+          "ta": "பச்சை வளைவரையும் ஊதாச் சிவப்புத் தொடுகோடும் குறித்த புள்ளியில் சந்திக்கின்றன. பொன்னிறக் கோடு செங்கோடு."
+        },
+        "caption": {
+          "en": "The jade curve and the wine tangent meet at the marked point. The gold line is the normal.",
+          "ta": "பச்சை வளைவரையும் ஊதாச் சிவப்புத் தொடுகோடும் குறித்த புள்ளியில் சந்திக்கின்றன. பொன்னிறக் கோடு செங்கோடு.",
+          "math": []
+        }
+      }
     },
     "5-iii": {
       "enPage": 15,
@@ -100,7 +188,19 @@
           "ta": "«y=x\\sin x» என்ற வளைவரைக்கு «(\\pi/2,\\pi/2)»-இல் தொடுகோடு, செங்கோடு சமன்பாடுகளைக் காண்க.",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-2-q5-iii-graph.svg",
+        "alt": {
+          "en": "The jade curve and the wine tangent meet at the marked point. The gold line is the normal.",
+          "ta": "பச்சை வளைவரையும் ஊதாச் சிவப்புத் தொடுகோடும் குறித்த புள்ளியில் சந்திக்கின்றன. பொன்னிறக் கோடு செங்கோடு."
+        },
+        "caption": {
+          "en": "The jade curve and the wine tangent meet at the marked point. The gold line is the normal.",
+          "ta": "பச்சை வளைவரையும் ஊதாச் சிவப்புத் தொடுகோடும் குறித்த புள்ளியில் சந்திக்கின்றன. பொன்னிறக் கோடு செங்கோடு.",
+          "math": []
+        }
+      }
     },
     "5-iv": {
       "enPage": 15,
@@ -113,7 +213,19 @@
             "x=\\cos t,\\quad y=2\\sin^2 t"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-2-q5-iv-graph.svg",
+        "alt": {
+          "en": "The jade curve and the wine tangent meet at the marked point. The gold line is the normal.",
+          "ta": "பச்சை வளைவரையும் ஊதாச் சிவப்புத் தொடுகோடும் குறித்த புள்ளியில் சந்திக்கின்றன. பொன்னிறக் கோடு செங்கோடு."
+        },
+        "caption": {
+          "en": "The jade curve and the wine tangent meet at the marked point. The gold line is the normal.",
+          "ta": "பச்சை வளைவரையும் ஊதாச் சிவப்புத் தொடுகோடும் குறித்த புள்ளியில் சந்திக்கின்றன. பொன்னிறக் கோடு செங்கோடு.",
+          "math": []
+        }
+      }
     },
     "6": {
       "enPage": 15,
@@ -124,7 +236,19 @@
           "ta": "«y=1+x^3» என்ற வளைவரைக்கு «x+12y=12» என்ற கோட்டிற்குச் செங்குத்தாக உள்ள தொடுகோடுகளின் சமன்பாடுகளைக் காண்க.",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-2-q6-graph.svg",
+        "alt": {
+          "en": "Both wine tangents have the required slope at different contact points.",
+          "ta": "இரு வெவ்வேறு தொடுபுள்ளிகளில் ஊதாச் சிவப்புத் தொடுகோடுகளுக்குத் தேவையான சாய்வு உள்ளது."
+        },
+        "caption": {
+          "en": "Both wine tangents have the required slope at different contact points.",
+          "ta": "இரு வெவ்வேறு தொடுபுள்ளிகளில் ஊதாச் சிவப்புத் தொடுகோடுகளுக்குத் தேவையான சாய்வு உள்ளது.",
+          "math": []
+        }
+      }
     },
     "7": {
       "enPage": 15,
@@ -135,7 +259,19 @@
           "ta": "«y=\\dfrac{x+1}{x-1}» என்ற வளைவரைக்கு «x+2y=6» என்ற கோட்டிற்கு இணையாக உள்ள தொடுகோடுகளின் சமன்பாடுகளைக் காண்க.",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-2-q7-graph.svg",
+        "alt": {
+          "en": "Both wine tangents have the required slope at different contact points.",
+          "ta": "இரு வெவ்வேறு தொடுபுள்ளிகளில் ஊதாச் சிவப்புத் தொடுகோடுகளுக்குத் தேவையான சாய்வு உள்ளது."
+        },
+        "caption": {
+          "en": "Both wine tangents have the required slope at different contact points.",
+          "ta": "இரு வெவ்வேறு தொடுபுள்ளிகளில் ஊதாச் சிவப்புத் தொடுகோடுகளுக்குத் தேவையான சாய்வு உள்ளது.",
+          "math": []
+        }
+      }
     },
     "8": {
       "enPage": 15,
@@ -146,7 +282,21 @@
           "ta": "«x=7\\cos t», «y=2\\sin t», «t\\in\\mathbb R» என்ற வளைவரைக்கு ஏதேனும் ஒரு புள்ளியில் தொடுகோடு, செங்கோடு சமன்பாடுகளைக் காண்க.",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-2-q8-graph.svg",
+        "alt": {
+          "en": "Tangent and normal on the ellipse at an illustrative parameter value.",
+          "ta": "எடுத்துக்காட்டுத் துணையலகில் நீள்வட்டத்தின் தொடுகோடும் செங்கோடும்."
+        },
+        "caption": {
+          "en": "Tangent and normal on the ellipse at an illustrative parameter value.",
+          "ta": "எடுத்துக்காட்டுத் துணையலகில் நீள்வட்டத்தின் தொடுகோடும் செங்கோடும்.",
+          "math": [
+            "t_0=\\dfrac{\\pi}{3}"
+          ]
+        }
+      }
     },
     "9": {
       "enPage": 15,
@@ -157,7 +307,21 @@
           "ta": "«xy=2» என்ற செவ்வக அதிபரவளையத்திற்கும் «x^2+4y=0» என்ற பரவளையத்திற்கும் இடைப்பட்ட கோணத்தைக் காண்க.",
           "math": []
         }
-      ]
+      ],
+      "figure": {
+        "src": "ch7-ex7-2-q9-graph.svg",
+        "alt": {
+          "en": "Two curves and their tangent directions at the marked intersection.",
+          "ta": "குறித்த வெட்டுப்புள்ளியில் இரு வளைவரைகளும் அவற்றின் தொடுகோட்டுத் திசைகளும்."
+        },
+        "caption": {
+          "en": "Two curves and their tangent directions at the marked intersection.",
+          "ta": "குறித்த வெட்டுப்புள்ளியில் இரு வளைவரைகளும் அவற்றின் தொடுகோட்டுத் திசைகளும்.",
+          "math": [
+            "P=(-2,-1)"
+          ]
+        }
+      }
     },
     "10": {
       "enPage": 15,
@@ -169,7 +333,21 @@
           "math": []
         }
       ],
-      "sourceDiscrepancy": "When both constants are zero the sole common point is singular and has no unique tangent to either curve."
+      "sourceDiscrepancy": "When both constants are zero the sole common point is singular and has no unique tangent to either curve.",
+      "figure": {
+        "src": "ch7-ex7-2-q10-graph.svg",
+        "alt": {
+          "en": "For equal unit parameters, the tangent lines at the marked regular intersection are perpendicular.",
+          "ta": "துணையளவுகள் ஒன்றாகும் எடுத்துக்காட்டில் குறித்த சீரான வெட்டுப்புள்ளியில் தொடுகோடுகள் செங்குத்தாக உள்ளன."
+        },
+        "caption": {
+          "en": "For equal unit parameters, the tangent lines at the marked regular intersection are perpendicular.",
+          "ta": "துணையளவுகள் ஒன்றாகும் எடுத்துக்காட்டில் குறித்த சீரான வெட்டுப்புள்ளியில் தொடுகோடுகள் செங்குத்தாக உள்ளன.",
+          "math": [
+            "r=c=1"
+          ]
+        }
+      }
     }
   }
 }
