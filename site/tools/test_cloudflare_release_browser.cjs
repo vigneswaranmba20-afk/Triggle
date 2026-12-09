@@ -9,6 +9,7 @@ const {launchOptions} = require('./dashboard_test_support.cjs');
 
 const expected = new URL('https://samacheermaths.in/site/');
 const timeout = 30000;
+const migrationTimeout = 90000;
 const mobile = {...devices['Pixel 7'], reducedMotion:'reduce'};
 const brand = 'Samacheer Maths';
 const shareTitle = brand;
@@ -71,6 +72,7 @@ async function servePages(root) {
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   return {
     base:new URL('http://127.0.0.1:' + server.address().port + '/site/'),
+    version:config.version,
     upgrade() { currentWorker = worker; },
     close:() => new Promise(resolve => server.close(resolve)),
   };
@@ -106,7 +108,13 @@ async function checkMigration(browser, local) {
     const page = await context.newPage();
     const {base} = local;
     await page.goto(route(base, {class:10}).href);
-    await controlled(page);
+    await ready(page);
+    await page.waitForFunction(async () => {
+      const reg = await navigator.serviceWorker.getRegistration();
+      return reg?.active?.state === 'activated' &&
+        navigator.serviceWorker.controller === reg.active &&
+        !reg.installing && !reg.waiting;
+    });
     assert(await page.evaluate(async () =>
       (await (await caches.open('triggle-lightspeed-previous')).match('./index.html')).redirected));
     await page.evaluate(async () => {
@@ -118,22 +126,111 @@ async function checkMigration(browser, local) {
     await assert.rejects(failed.goto(route(base, {class:10, chapter:'g10-ch6'}).href), /net::ERR_FAILED/);
     await failed.close();
     // Keep the old worker's client open while the recovery worker takes over.
+    // A document commit, not the global load event (which also waits for
+    // unrelated subresources), is the signal for an actual navigation.
+    const previousTimeOrigin = await page.evaluate(() => performance.timeOrigin);
+    const previousUrl = page.url();
+    const expectedCache = 'triggle-lightspeed-' + local.version;
+    const migrationTrace = [];
+    const trace = message => {
+      if (message.text().startsWith('[migration]')) {
+        migrationTrace.push(message.text());
+        console.log(message.text());
+      }
+    };
     let reloads = 0;
-    page.on('load', () => { reloads++; });
-    local.upgrade();
-    await Promise.all([
-      page.waitForEvent('load'),
-      page.evaluate(async () => {
-        await (await navigator.serviceWorker.ready).update();
-      }),
-    ]);
-    await page.waitForFunction(async () => {
-      const keys = await caches.keys();
-      return keys.length === 1 && keys[0] !== 'triggle-lightspeed-previous' &&
-        navigator.serviceWorker.controller?.state === 'activated';
-    });
-    await ready(page);
-    assert.equal(reloads, 1, 'Expected exactly one reload during worker migration, got ' + reloads);
+    const countReload = frame => {
+      if (frame === page.mainFrame()) reloads++;
+    };
+    const failedRequest = request => {
+      if (new URL(request.url()).origin === base.origin && migrationTrace.length < 30) {
+        migrationTrace.push('request failed: ' + request.url() + ' ' + request.failure()?.errorText);
+      }
+    };
+    page.on('framenavigated', countReload);
+    page.on('console', trace);
+    page.on('requestfailed', failedRequest);
+    const migrationStarted = Date.now();
+    try {
+      // Attach the state observers before serving the new worker. Do not
+      // manually reload, skip waiting, or replace the production worker.
+      await page.evaluate(() => {
+        navigator.serviceWorker.addEventListener('controllerchange', () =>
+          console.info('[migration] controllerchange: ' + navigator.serviceWorker.controller?.state));
+      });
+      local.upgrade();
+      await Promise.all([
+        page.waitForEvent('framenavigated', {
+          predicate: frame => frame === page.mainFrame(),
+          timeout: migrationTimeout,
+        }),
+        page.evaluate(async () => {
+          const reg = await navigator.serviceWorker.getRegistration();
+          if (!reg?.active) throw Error('Missing active previous worker');
+          reg.addEventListener('updatefound', () => {
+            const installing = reg.installing;
+            if (!installing) return;
+            console.info('[migration] updatefound: ' + installing.state);
+            installing.addEventListener('statechange', () =>
+              console.info('[migration] worker: ' + installing.state));
+          });
+          // The old document may be destroyed during update(). Observe the
+          // resulting document and worker state rather than depending on the
+          // update promise surviving the very reload under test.
+          void reg.update().catch(error =>
+            console.error('[migration] update rejected: ' + error.message));
+        }),
+      ]);
+      await page.waitForLoadState('domcontentloaded', {timeout:migrationTimeout});
+      await page.waitForFunction(async ({previousTimeOrigin, expectedCache, version}) => {
+        const navigation = performance.getEntriesByType('navigation')[0];
+        const reg = await navigator.serviceWorker.getRegistration();
+        const keys = await caches.keys();
+        return performance.timeOrigin !== previousTimeOrigin &&
+          navigation?.type === 'reload' &&
+          document.documentElement.dataset.studentRelease === version &&
+          keys.length === 1 && keys[0] === expectedCache &&
+          reg?.active?.state === 'activated' &&
+          navigator.serviceWorker.controller === reg.active &&
+          !reg.installing && !reg.waiting;
+      }, {previousTimeOrigin, expectedCache, version:local.version}, {timeout:migrationTimeout});
+      await ready(page);
+      assert.equal(page.url(), previousUrl, 'Migration must preserve the open page URL');
+      assert.equal(reloads, 1, 'Expected exactly one reload during worker migration, got ' + reloads);
+      assert(!migrationTrace.some(entry => entry.startsWith('[migration] update rejected:')),
+        'Worker update rejected: ' + migrationTrace.join('; '));
+      console.log('PASS migration document commit and exact active cache in ' + (Date.now() - migrationStarted) + 'ms');
+    } catch (error) {
+      // Keep the release fail-closed, but record whether installation,
+      // activation, navigation, or cache replacement actually stalled.
+      let timer;
+      try {
+        const state = await Promise.race([
+          page.evaluate(async () => {
+            const reg = await navigator.serviceWorker.getRegistration();
+            return {
+              url:location.href, readyState:document.readyState,
+              version:document.documentElement.dataset.studentRelease,
+              navigationType:performance.getEntriesByType('navigation')[0]?.type,
+              controller:navigator.serviceWorker.controller?.state,
+              installing:reg?.installing?.state, waiting:reg?.waiting?.state,
+              active:reg?.active?.state, caches:await caches.keys(),
+            };
+          }),
+          new Promise(resolve => { timer = setTimeout(() => resolve('state capture timed out'), 2500); }),
+        ]);
+        console.error('Migration diagnostics:', JSON.stringify({reloads, expectedCache, state, migrationTrace}));
+      } catch (diagnosticError) {
+        console.error('Migration diagnostics unavailable:', diagnosticError.message, migrationTrace);
+      } finally {
+        clearTimeout(timer);
+      }
+      throw error;
+    } finally {
+      page.off('framenavigated', countReload);
+      page.off('console', trace);
+      page.off('requestfailed', failedRequest);
+    }
     const keys = await page.evaluate(() => caches.keys());
     assert.equal(keys.length, 1, JSON.stringify(keys));
     assert.notEqual(keys[0], 'triggle-lightspeed-previous');
