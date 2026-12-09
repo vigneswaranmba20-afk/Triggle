@@ -5727,5 +5727,3025 @@ window.SocratesGrade12 = {
         ]
       }
     ]
+  },
+  "g12-ch7-example-7.1": {
+    "diagram": null,
+    "planEn": "The average rate measures change across an interval, so divide the change in output by the interval length. The instantaneous rate measures change at one point, so differentiate first. Here the average rate simplifies before any numerical substitution.",
+    "planTa": "சராசரி மாறுபாட்டு வீதம் ஓர் இடைவெளியின் இரு முனைகளுக்கிடையே ஏற்படும் மாற்றத்தைக் குறிக்கும். கணப்பொழுது மாறுபாட்டு வீதம் ஒரு புள்ளியில் ஏற்படும் மாற்றத்தைக் குறிக்கும். முதலில் பொதுச் சூத்திரத்தை எளிமைப்படுத்தி, பின்னர் எண்களைப் பிரதியிடுக.",
+    "checkEn": "Each average rate equals the instantaneous rate at that interval’s midpoint. The instantaneous rates at the right endpoints are larger by 0.5, consistent with the increasing slope of the parabola.",
+    "checkTa": "ஒவ்வொரு சராசரி வீதமும் அந்த இடைவெளியின் நடுப்புள்ளியில் உள்ள கணப்பொழுது வீதத்திற்குச் சமம். வலது முனையில் கணப்பொழுது வீதம் 0.5 அதிகம்; பரவளையத்தின் சாய்வு அதிகரிப்பதுடன் இது பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the average-rate formula for an interval with endpoints a and b.",
+        "ta": "a, b முனைகளைக் கொண்ட இடைவெளிக்கான சராசரி மாறுபாட்டு வீதச் சூத்திரத்தை எழுதுக.",
+        "math": [
+          "\\dfrac{f(b)-f(a)}{b-a}=\\dfrac{b^2-a^2}{b-a}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Factor the difference of squares and cancel the nonzero interval length.",
+        "ta": "வர்க்கங்களின் வித்தியாசத்தைக் காரணிப்படுத்தி, பூச்சியமற்ற இடைவெளி நீக்குக.",
+        "math": [
+          "\\dfrac{(b-a)(b+a)}{b-a}=a+b"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply this result to the four given intervals.",
+        "ta": "இந்த முடிவை நான்கு இடைவெளிகளிலும் பயன்படுத்துக.",
+        "math": [
+          "0+0.5=0.5",
+          "0.5+1=1.5",
+          "1+1.5=2.5",
+          "1.5+2=3.5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the function to find the instantaneous rate.",
+        "ta": "கணப்பொழுது வீதத்தைக் காண சார்பை வகையிடுக.",
+        "math": [
+          "f'(x)=\\dfrac{d}{dx}(x^2)=2x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute each of the four specified points.",
+        "ta": "கொடுக்கப்பட்ட நான்கு புள்ளிகளின் மதிப்புகளையும் பிரதியிடுக.",
+        "math": [
+          "f'(0.5)=1,\\quad f'(1)=2",
+          "f'(1.5)=3,\\quad f'(2)=4"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.2": {
+    "diagram": null,
+    "planEn": "Temperature is a function of position, not time. Find its derivative with respect to the distance from one end, then evaluate it halfway along the 10-metre rod.",
+    "planTa": "வெப்பநிலை இங்கு நேரத்தை அல்ல, கம்பியில் உள்ள இடத்தைப் பொறுத்தது. ஒரு முனையிலிருந்து உள்ள தொலைவைப் பொறுத்து வகையிட்டு, 10 மீட்டர் நீளக் கம்பியின் நடுப்புள்ளியில் மதிப்பிடுக.",
+    "checkEn": "The temperature curve is symmetric about «x=5». Its second derivative is «-2», so the midpoint is a maximum with a horizontal tangent; the rate is zero there.",
+    "checkTa": "வெப்பநிலை வளைவு «x=5»-ஐப் பொறுத்துச் சமச்சீரானது. இரண்டாம் வகைக்கெழு «-2» என்பதால் நடுப்புள்ளி பெருமப் புள்ளி; அங்கு தொடுகோடு கிடைமட்டமானது, மாறுபாட்டு வீதம் பூச்சியம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Expand the product and differentiate with respect to position x.",
+        "ta": "பெருக்கலை விரித்து இடம் x-ஐப் பொறுத்து வகையிடுக.",
+        "math": [
+          "T=x(10-x)=10x-x^2",
+          "\\dfrac{dT}{dx}=10-2x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the midpoint and substitute it into the derivative.",
+        "ta": "நடுப்புள்ளியைக் கண்டு வகைக்கெழுவில் பிரதியிடுக.",
+        "math": [
+          "x=\\dfrac{10}{2}=5\\ \\text{m}",
+          "\\left.\\dfrac{dT}{dx}\\right|_{x=5}=10-2(5)=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.3": {
+    "diagram": null,
+    "planEn": "The number remembered decreases with time. Differentiate the square using the chain rule; the positive rate of forgetting is the magnitude of the negative derivative.",
+    "planTa": "நினைவில் உள்ள சொற்களின் எண்ணிக்கை நேரத்துடன் குறைகிறது. வர்க்கத்தைச் சங்கிலி விதியால் வகையிடுக. எதிர்ம வகைக்கெழுவின் தனிமதிப்பு மறக்கும் வீதம்.",
+    "checkEn": "The negative derivative describes the decrease in the remembered count, not a negative number of forgotten words.",
+    "checkTa": "எதிர்ம வகைக்கெழு நினைவில் உள்ள சொற்களின் எண்ணிக்கை குறைவதைக் குறிக்கிறது; மறந்த சொற்களின் எண்ணிக்கை எதிர்மமல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the chain rule to the given squared expression.",
+        "ta": "கொடுக்கப்பட்ட வர்க்கக் கோவைக்குச் சங்கிலி விதியைப் பயன்படுத்துக.",
+        "math": [
+          "W(t)=100(1-0.1t)^2",
+          "W'(t)=200(1-0.1t)(-0.1)",
+          "W'(t)=-20(1-0.1t)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate at two days and report the rate of forgetting.",
+        "ta": "இரண்டாம் நாளில் மதிப்பிட்டு மறக்கும் வீதத்தைக் காண்க.",
+        "math": [
+          "W'(2)=-20(1-0.2)=-16",
+          "-W'(2)=16\\ \\text{words/day}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.4": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2024",
+      "question": "33",
+      "marks": 3
+    },
+    "planEn": "Velocity is the first time derivative of position; acceleration is the derivative of velocity. Solve their zero equations separately.",
+    "planTa": "திசைவேகம் இடச்சார்பின் முதல் வகைக்கெழு; முடுக்கம் திசைவேகத்தின் வகைக்கெழு. இரண்டின் பூச்சியச் சமன்பாடுகளையும் தனித்தனியாகத் தீர்க்க.",
+    "checkEn": "Substituting 0 and 2 into velocity gives zero; substituting 1 into acceleration gives zero. There is no time at which both vanish simultaneously.",
+    "checkTa": "திசைவேகத்தில் 0, 2 ஆகியவற்றைப் பிரதியிடப் பூச்சியம் கிடைக்கிறது; முடுக்கத்தில் 1-ஐப் பிரதியிடப் பூச்சியம் கிடைக்கிறது. இரண்டும் ஒரே நேரத்தில் பூச்சியமாகாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the position function once and then again.",
+        "ta": "இடச்சார்பை ஒருமுறையும் பின்னர் மறுமுறையும் வகையிடுக.",
+        "math": [
+          "v(t)=\\dfrac{ds}{dt}=t^2-2t",
+          "a(t)=\\dfrac{dv}{dt}=2t-2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set velocity to zero and factor.",
+        "ta": "திசைவேகத்தைப் பூச்சியத்திற்குச் சமப்படுத்திக் காரணிப்படுத்துக.",
+        "math": [
+          "t^2-2t=t(t-2)=0",
+          "t=0,\\ 2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set acceleration to zero and solve.",
+        "ta": "முடுக்கத்தைப் பூச்சியத்திற்குச் சமப்படுத்தித் தீர்க்க.",
+        "math": [
+          "2t-2=0\\implies t=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.5": {
+    "diagram": null,
+    "planEn": "At the top of the trajectory the vertical velocity is zero. To find the impact velocity, first find the positive time when height returns to zero. The initial height is also zero, so do not confuse launch with impact.",
+    "planTa": "உச்சியில் செங்குத்துத் திசைவேகம் பூச்சியம். தரையை மீண்டும் தொடும் மிகை நேரத்தைக் கண்ட பின் அந்நேரத் திசைவேகத்தைக் காண்க. தொடக்க நேரமும் உயரம் பூச்சியமாக இருப்பதை நினைவில் கொள்க.",
+    "checkEn": "Acceleration is constant and negative, so the stationary point is a maximum. The impact velocity is negative, showing downward motion; its magnitude equals the launch speed.",
+    "checkTa": "முடுக்கம் மாறாத எதிர்ம மதிப்பு; எனவே நிலைப்புள்ளி பெருமப் புள்ளி. தரையைத் தொடும் திசைவேகம் எதிர்மம்; அது கீழ்நோக்கிய இயக்கத்தைக் குறிக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the vertical velocity from height.",
+        "ta": "உயரச் சார்பிலிருந்து செங்குத்துத் திசைவேகத்தைக் காண்க.",
+        "math": [
+          "v(t)=s'(t)=128-32t"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve for the time at the highest point and check acceleration.",
+        "ta": "உச்சியை அடையும் நேரத்தையும் முடுக்கத்தையும் காண்க.",
+        "math": [
+          "128-32t=0\\implies t=4",
+          "s''(t)=-32<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the height at this time.",
+        "ta": "இந்நேரத்தில் உயரத்தைக் கணக்கிடுக.",
+        "math": [
+          "s(4)=128(4)-16(4)^2",
+          "=512-256=256\\ \\text{ft}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the positive time at which the particle returns to the ground.",
+        "ta": "துகள் மீண்டும் தரையைத் தொடும் மிகை நேரத்தைக் காண்க.",
+        "math": [
+          "s(t)=16t(8-t)=0",
+          "t=0,\\ 8\\implies t_{\\mathrm{impact}}=8"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the velocity at impact.",
+        "ta": "தரையைத் தொடும் நேரத் திசைவேகத்தைக் காண்க.",
+        "math": [
+          "v(8)=128-32(8)",
+          "=-128\\ \\text{ft/s}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.6": {
+    "diagram": null,
+    "planEn": "At rest means zero velocity, while changing direction requires a sign change in velocity. For total distance, split the time interval at every direction change within it and add the magnitudes of the displacements.",
+    "planTa": "ஓய்வு நிலை என்றால் திசைவேகம் பூச்சியம். திசை மாற திசைவேகத்தின் குறி மாற வேண்டும். மொத்தத் தொலைவைக் காண இடைவெளிக்குள் திசை மாறும் நேரங்களில் பிரித்து இடப்பெயர்ச்சிகளின் தனிமதிப்புகளைக் கூட்டுக.",
+    "checkEn": "On the first two seconds the particle travels from position 1 to 5 and back to 3. The total distance is 6 m, whereas the net displacement is only 2 m.",
+    "checkTa": "முதல் இரு வினாடிகளில் துகள் 1-லிருந்து 5-க்கும் பின்னர் 3-க்கும் செல்கிறது. மொத்தத் தொலைவு 6 மீ; நிகர இடப்பெயர்ச்சி 2 மீ மட்டுமே.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate and factor the velocity.",
+        "ta": "வகையிட்டு திசைவேகத்தைக் காரணிப்படுத்துக.",
+        "math": [
+          "v(t)=3t^2-12t+9",
+          "=3(t-1)(t-3)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the rest times.",
+        "ta": "ஓய்வு நிலை நேரங்களைக் காண்க.",
+        "math": [
+          "v(t)=0\\implies t=1,\\ 3\\ \\text{s}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Test the sign in the three intervals. Both roots are direction changes.",
+        "ta": "மூன்று இடைவெளிகளிலும் குறியைச் சோதிக்க. இரு மூலங்களிலும் திசை மாறுகிறது.",
+        "math": [
+          "\\begin{aligned}0\\le t<1 &: v(t)>0\\\\1<t<3 &: v(t)<0\\\\t>3 &: v(t)>0\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "In the first two seconds only t=1 splits the path. Compute all three positions.",
+        "ta": "முதல் இரு வினாடிகளில் t=1 மட்டும் பாதையைப் பிரிக்கிறது. மூன்று இட மதிப்புகளையும் காண்க.",
+        "math": [
+          "s(0)=1,\\quad s(1)=5",
+          "s(2)=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add absolute displacements, not signed displacements.",
+        "ta": "இடப்பெயர்ச்சிகளின் தனிமதிப்புகளைக் கூட்டுக.",
+        "math": [
+          "D=|5-1|+|3-5|",
+          "=4+2=6\\ \\text{m}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.7": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "The balloon is a sphere. Volume and surface area both depend on the changing radius. Differentiate with respect to time before substituting the radius, so the radius is not mistakenly treated as constant.",
+    "planTa": "ஊதுபை ஒரு கோளம். கன அளவும் மேற்பரப்பும் மாறும் ஆரத்தைப் பொறுத்தவை. ஆர மதிப்பைப் பிரதியிடுவதற்கு முன் நேரத்தைப் பொறுத்து வகையிடுக.",
+    "checkEn": "Both rates must be positive because air enters the balloon. Dividing the two derivative equations gives «\\dfrac{dS}{dt}=\\dfrac{2}{r}\\dfrac{dV}{dt}», reproducing the surface-area rate.",
+    "checkTa": "காற்று ஊதப்படுவதால் இரு வீதங்களும் மிகை மதிப்புகளாக இருக்க வேண்டும். இரு வகைக்கெழுச் சமன்பாடுகளிலிருந்து «\\dfrac{dS}{dt}=\\dfrac{2}{r}\\dfrac{dV}{dt}» கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the volume and differentiate in time using the chain rule.",
+        "ta": "கன அளவை எழுதி சங்கிலி விதியால் நேரத்தைப் பொறுத்து வகையிடுக.",
+        "math": [
+          "V=\\dfrac43\\pi r^3",
+          "\\dfrac{dV}{dt}=4\\pi r^2\\dfrac{dr}{dt}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the given volume rate and radius.",
+        "ta": "கொடுக்கப்பட்ட கன அளவு வீதத்தையும் ஆரத்தையும் பிரதியிடுக.",
+        "math": [
+          "1000=4\\pi(7)^2\\dfrac{dr}{dt}",
+          "\\dfrac{dr}{dt}=\\dfrac{250}{49\\pi}\\ \\text{cm/s}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the surface area and differentiate with respect to time.",
+        "ta": "மேற்பரப்பை எழுதி நேரத்தைப் பொறுத்து வகையிடுக.",
+        "math": [
+          "S=4\\pi r^2",
+          "\\dfrac{dS}{dt}=8\\pi r\\dfrac{dr}{dt}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Use the radius rate from the previous calculation and simplify.",
+        "ta": "முன்னர் கண்ட ஆர மாறுபாட்டு வீதத்தைப் பிரதியிட்டுச் சுருக்குக.",
+        "math": [
+          "\\dfrac{dS}{dt}=8\\pi(7)\\dfrac{250}{49\\pi}",
+          "=\\dfrac{2000}{7}\\ \\text{cm}^2/\\text{s}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.8": {
+    "diagram": null,
+    "planEn": "Price and supply change with time. Isolate price as a function of supply, then use the quotient rule followed by the chain rule. The supply rate is given, so this yields the price rate directly.",
+    "planTa": "விலையும் இருப்பும் நேரத்துடன் மாறுகின்றன. விலையை இருப்பின் சார்பாக எழுதி வகுத்தல் விதியையும் சங்கிலி விதியையும் பயன்படுத்துக. கொடுக்கப்பட்ட இருப்பு வீதத்தால் விலை வீதம் கிடைக்கும்.",
+    "checkEn": "At «x=90» the price is 18 rupees. Increasing the supply reduces price since the derivative is negative. The exact rate is approximately minus 0.32 rupees per week.",
+    "checkTa": "«x=90» எனும்போது விலை 18 ரூபாய். வகைக்கெழு எதிர்மம் என்பதால் இருப்பு அதிகரிக்க விலை குறைகிறது. வீதம் தோராயமாக வாரத்திற்கு «-0.32» ரூபாய்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Collect terms containing P and isolate price.",
+        "ta": "P உள்ள உறுப்புகளைச் சேர்த்து விலையைத் தனிமைப்படுத்துக.",
+        "math": [
+          "P(x+3)=234+16x",
+          "P=\\dfrac{234+16x}{x+3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate price with respect to supply.",
+        "ta": "இருப்பைப் பொறுத்து விலையை வகையிடுக.",
+        "math": [
+          "\\dfrac{dP}{dx}=\\dfrac{16(x+3)-(234+16x)}{(x+3)^2}",
+          "=-\\dfrac{186}{(x+3)^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the chain rule and substitute the given values.",
+        "ta": "சங்கிலி விதியைப் பயன்படுத்திக் கொடுக்கப்பட்ட மதிப்புகளைப் பிரதியிடுக.",
+        "math": [
+          "\\dfrac{dP}{dt}=\\dfrac{dP}{dx}\\dfrac{dx}{dt}",
+          "=-\\dfrac{186}{93^2}(15)",
+          "=-\\dfrac{10}{31}\\ \\text{rupees/week}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.9": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "A cone has radius and height related by the condition that the diameter equals the height. Eliminate radius before differentiating volume, leaving one unknown rate.",
+    "planTa": "கூம்பின் அடிவிட்டமும் உயரமும் சமம். கன அளவை வகையிடுவதற்கு முன் ஆரத்தை நீக்கினால் உயரத்தின் ஒரே அறியப்படாத வீதம் கிடைக்கும்.",
+    "checkEn": "At height 10 m, the base radius is 5 m. The positive height rate is consistent with salt being added.",
+    "checkTa": "உயரம் 10 மீ எனில் அடிப்பகுதியின் ஆரம் 5 மீ. உப்பு சேர்வதால் உயரத்தின் வீதம் மிகையாக உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the geometric relation and express the volume in terms of height.",
+        "ta": "வடிவியல் தொடர்பைப் பயன்படுத்தி கன அளவை உயரத்தின் சார்பாக எழுதுக.",
+        "math": [
+          "2r=h\\implies r=\\dfrac h2",
+          "V=\\dfrac13\\pi r^2h",
+          "=\\dfrac{\\pi}{12}h^3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate with respect to time.",
+        "ta": "நேரத்தைப் பொறுத்து வகையிடுக.",
+        "math": [
+          "\\dfrac{dV}{dt}=\\dfrac{\\pi}{4}h^2\\dfrac{dh}{dt}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the rate of salt addition and the current height.",
+        "ta": "உப்பு கொட்டப்படும் வீதத்தையும் தற்போதைய உயரத்தையும் பிரதியிடுக.",
+        "math": [
+          "30=25\\pi\\dfrac{dh}{dt}",
+          "\\dfrac{dh}{dt}=\\dfrac6{5\\pi}\\ \\text{m/min}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.10": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "The two roads are perpendicular, forming a right triangle. Its two legs are the distances from P and its hypotenuse is the separation of the cars. Differentiate the Pythagorean relation in time.",
+    "planTa": "இரு சாலைகளும் செங்குத்தாகச் சந்திப்பதால் செங்கோண முக்கோணம் உருவாகிறது. P-லிருந்து இரு மகிழுந்துகளின் தொலைவுகள் அதன் பக்கங்கள்; அவற்றுக்கிடையிலான தொலைவு கர்ணம். பிதாகரஸ் தொடர்பை நேரத்தைப் பொறுத்து வகையிடுக.",
+    "checkEn": "Both cars are moving away from P, so both leg rates are positive. The separation increases at approximately «127.6\\ \\text{km/h}».",
+    "checkTa": "இரு மகிழுந்துகளும் P-லிருந்து விலகிச் செல்வதால் இரு பக்க வீதங்களும் மிகை. இடைத்தொலைவு தோராயமாக மணிக்கு 127.6 கி.மீ வீதத்தில் அதிகரிக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let a and b be north and east distances and c their separation.",
+        "ta": "a, b ஆகியவை வடக்கு மற்றும் கிழக்குத் தொலைவுகள்; c அவற்றின் இடைத்தொலைவு என்க.",
+        "math": [
+          "c^2=a^2+b^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate all distances with respect to time.",
+        "ta": "அனைத்துத் தொலைவுகளையும் நேரத்தைப் பொறுத்து வகையிடுக.",
+        "math": [
+          "2c\\dfrac{dc}{dt}=2a\\dfrac{da}{dt}+2b\\dfrac{db}{dt}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At the specified instant find the separation c.",
+        "ta": "குறிப்பிட்ட தருணத்தில் இடைத்தொலைவு c-ஐக் காண்க.",
+        "math": [
+          "c=\\sqrt{10^2+15^2}",
+          "=5\\sqrt{13}\\ \\text{km}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute distances and their positive rates.",
+        "ta": "தொலைவுகளையும் அவற்றின் மிகை வீதங்களையும் பிரதியிடுக.",
+        "math": [
+          "\\dfrac{dc}{dt}=\\dfrac{a\\,a'+b\\,b'}{c}",
+          "=\\dfrac{10(80)+15(100)}{5\\sqrt{13}}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Simplify and report the increasing separation with units.",
+        "ta": "சுருக்கி அதிகரிக்கும் இடைத்தொலைவு வீதத்தை அலகுடன் எழுதுக.",
+        "math": [
+          "\\dfrac{dc}{dt}=\\dfrac{460}{\\sqrt{13}}",
+          "\\approx127.6\\ \\text{km/h}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.11": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "The derivative gives the tangent slope at the given point. The normal is perpendicular to the tangent, so its slope is the negative reciprocal. Use the same point in both line equations.",
+    "planTa": "கொடுக்கப்பட்ட புள்ளியில் வகைக்கெழு தொடுகோட்டின் சாய்வைக் கொடுக்கும். செங்கோடு தொடுகோட்டுக்குச் செங்குத்து; அதன் சாய்வு எதிர்மத் தலைகீழி. இரு கோட்டுச் சமன்பாடுகளிலும் ஒரே புள்ளியைப் பயன்படுத்துக.",
+    "checkEn": "The given point lies on the curve because «1^2+3(1)-2=2». It satisfies both final equations; the product of slopes is «-1».",
+    "checkTa": "«1^2+3(1)-2=2» என்பதால் புள்ளி வளைவரையில் உள்ளது. இரு கோட்டுச் சமன்பாடுகளையும் நிறைவு செய்கிறது; சாய்வுகளின் பெருக்கல் பலன் «-1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the curve and substitute x=1.",
+        "ta": "வளைவரையை வகையிட்டு x=1 எனப் பிரதியிடுக.",
+        "math": [
+          "\\dfrac{dy}{dx}=2x+3",
+          "m_T=2(1)+3=5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the tangent through the given point.",
+        "ta": "கொடுக்கப்பட்ட புள்ளி வழியாகச் செல்லும் தொடுகோட்டை எழுதுக.",
+        "math": [
+          "y-2=5(x-1)",
+          "5x-y-3=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the slope of the perpendicular normal and its equation.",
+        "ta": "செங்கோட்டின் சாய்வையும் அதன் சமன்பாட்டையும் காண்க.",
+        "math": [
+          "m_N=-\\dfrac15",
+          "y-2=-\\dfrac15(x-1)",
+          "x+5y-11=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.12": {
+    "diagram": null,
+    "planEn": "A tangent parallel to the given line has the same slope, 1. Find the x-coordinates where the curve's derivative equals 1, then evaluate the curve to obtain the full points.",
+    "planTa": "கொடுக்கப்பட்ட கோட்டிற்கு இணையான தொடுகோட்டின் சாய்வு 1. வகைக்கெழு 1 ஆகும் x மதிப்புகளைக் கண்டு, வளைவரையில் பிரதியிட்டுப் புள்ளிகளைக் காண்க.",
+    "checkEn": "The derivative is 1 at both «x=0» and «x=2». Each corresponding y-coordinate is calculated from the original curve, not from the parallel line.",
+    "checkTa": "«x=0» மற்றும் «x=2» ஆகிய இரண்டிலும் வகைக்கெழு 1. ஒவ்வொரு y ஆயமும் மூல வளைவரையிலிருந்து பெறப்படுகிறது; இணைகோட்டிலிருந்து அல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate and equate the slope to that of y=x.",
+        "ta": "வகையிட்டு y=x கோட்டின் சாய்விற்குச் சமப்படுத்துக.",
+        "math": [
+          "\\dfrac{dy}{dx}=3x^2-6x+1",
+          "3x^2-6x+1=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Factor the equation and solve for x.",
+        "ta": "சமன்பாட்டைக் காரணிப்படுத்தி x மதிப்புகளைக் காண்க.",
+        "math": [
+          "3x(x-2)=0\\implies x=0,\\ 2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the original curve to recover the two points.",
+        "ta": "மூல வளைவரையில் பிரதியிட்டு இரு புள்ளிகளைக் காண்க.",
+        "math": [
+          "f(0)=-2",
+          "f(2)=8-12+2-2=-4",
+          "(0,-2),\\quad(2,-4)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.13": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "The curve is given by a parameter, so find its direction vector from the two time derivatives. Use equations of lines through the parameter point. A vector form avoids dividing by zero at vertical or horizontal tangents.",
+    "planTa": "வளைவரை துணையலகு வடிவில் உள்ளது. இரு வகைக்கெழுக்களிலிருந்து திசை வெக்டரைக் காண்க. துணையலகுப் புள்ளி வழிச் செல்லும் கோடுகளின் சமன்பாடுகளை எழுதுக. வெக்டர் வடிவம் செங்குத்து அல்லது கிடைமட்டத் தொடுகோடுகளில் பூச்சியத்தால் வகுப்பதைத் தவிர்க்கிறது.",
+    "checkEn": "The direction and its perpendicular are never simultaneously zero: «\\sin3t=0» implies «t=k\\pi/3», where «\\cos2t\\ne0». The two line equations therefore also cover vertical and horizontal special cases.",
+    "checkTa": "«\\sin3t=0» எனில் «t=k\\pi/3»; அப்போது «\\cos2t\\ne0». ஆகவே திசை வெக்டர் பூச்சியமல்ல. இரு சமன்பாடுகளும் செங்குத்து மற்றும் கிடைமட்டச் சிறப்பு நிலைகளுக்கும் பொருந்தும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate both coordinates with respect to the parameter.",
+        "ta": "இரு ஆயங்களையும் துணையலகைப் பொறுத்து வகையிடுக.",
+        "math": [
+          "x'=-6\\sin3t,\\quad y'=6\\cos2t"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Identify the point and a tangent direction; write its slope when defined.",
+        "ta": "புள்ளியையும் தொடுகோட்டுத் திசையையும் கண்டறிந்து சாய்வை எழுதுக.",
+        "math": [
+          "P=(2\\cos3t,3\\sin2t)",
+          "\\mathbf v=(-\\sin3t,\\cos2t)",
+          "m_T=-\\dfrac{\\cos2t}{\\sin3t}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the tangent using the perpendicular vector as a normal to the line.",
+        "ta": "தொடுகோட்டிற்குச் செங்குத்தான வெக்டரைப் பயன்படுத்தி அதன் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "(x-2\\cos3t)\\cos2t",
+          "+(y-3\\sin2t)\\sin3t=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Rearrange the tangent equation into the requested form.",
+        "ta": "தொடுகோட்டுச் சமன்பாட்டைச் சுருக்குக.",
+        "math": [
+          "\\begin{aligned}x\\cos2t+y\\sin3t&=2\\cos3t\\cos2t\\\\&\\quad+3\\sin2t\\sin3t\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the normal line, then use the double-angle identities.",
+        "ta": "செங்கோட்டை எழுதி இருமடங்குக் கோணச் சூத்திரங்களைப் பயன்படுத்துக.",
+        "math": [
+          "(x-2\\cos3t)\\sin3t",
+          "-(y-3\\sin2t)\\cos2t=0",
+          "\\begin{aligned}x\\sin3t-y\\cos2t&=\\sin6t\\\\&\\quad-\\dfrac32\\sin4t\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.14": {
+    "diagram": null,
+    "figureRequired": true,
+    "historical": {
+      "session": "March 2024",
+      "question": "41A",
+      "marks": 5
+    },
+    "planEn": "The angle between two curves is the acute angle between their tangents at an intersection. First find their common point, then find the two slopes there and apply the tangent-angle formula.",
+    "planTa": "இரு வளைவரைகளின் வெட்டுப்புள்ளியில் அவற்றின் தொடுகோடுகளுக்கிடையிலான குறுங்கோணமே வளைவரைகளுக்கிடையிலான கோணம். முதலில் வெட்டுப்புள்ளி, பின்னர் சாய்வுகள், இறுதியில் கோணச் சூத்திரம்.",
+    "checkEn": "The slopes have opposite signs and product «-9». They are not perpendicular because the product is not «-1»; the acute angle has positive tangent «\\dfrac34».",
+    "checkTa": "சாய்வுகள் எதிரெதிர்க் குறியுடையவை; பெருக்கல் பலன் «-9». இது «-1» அல்ல என்பதால் செங்குத்தல்ல. குறுங்கோணத்தின் டேன்ஜென்ட் «\\dfrac34».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Equate the curves and solve for the common x-coordinate.",
+        "ta": "வளைவரைகளின் சமன்பாடுகளைச் சமப்படுத்தி பொது x ஆயத்தைக் காண்க.",
+        "math": [
+          "x^2=(x-3)^2",
+          "6x=9\\implies x=\\dfrac32"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Recover y and identify the intersection.",
+        "ta": "y ஆயத்தைக் கண்டு வெட்டுப்புள்ளியை எழுதுக.",
+        "math": [
+          "y=\\left(\\dfrac32\\right)^2=\\dfrac94",
+          "P=\\left(\\dfrac32,\\dfrac94\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the first curve and evaluate its slope.",
+        "ta": "முதல் வளைவரையை வகையிட்டு சாய்வைக் காண்க.",
+        "math": [
+          "m_1=2x\\big|_{x=3/2}=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the second curve and evaluate its slope.",
+        "ta": "இரண்டாம் வளைவரையை வகையிட்டு சாய்வைக் காண்க.",
+        "math": [
+          "m_2=2(x-3)\\big|_{x=3/2}=-3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the acute-angle formula and simplify.",
+        "ta": "குறுங்கோணச் சூத்திரத்தைப் பயன்படுத்திச் சுருக்குக.",
+        "math": [
+          "\\tan\\theta=\\left|\\dfrac{m_1-m_2}{1+m_1m_2}\\right|",
+          "=\\left|\\dfrac6{-8}\\right|=\\dfrac34",
+          "\\theta=\\tan^{-1}\\left(\\dfrac34\\right)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.15": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Find tangent directions at each of the two given points. At the origin one tangent is vertical, so use its geometric direction rather than attempting to substitute an undefined slope into the ordinary angle formula.",
+    "planTa": "கொடுக்கப்பட்ட இரு புள்ளிகளிலும் தொடுகோட்டுத் திசைகளைக் காண்க. ஆதிப்புள்ளியில் ஒரு தொடுகோடு செங்குத்தானது; வரையறுக்கப்படாத சாய்வைக் கோணச் சூத்திரத்தில் பிரதியிடாமல் வடிவியல் திசையைப் பயன்படுத்துக.",
+    "checkEn": "At the origin the axes are perpendicular. At «(1,1)» the two finite positive slopes are 2 and «\\dfrac12»; their product is 1, not «-1», so the second intersection is not orthogonal.",
+    "checkTa": "ஆதிப்புள்ளியில் அச்சுகள் செங்குத்தானவை. «(1,1)»-இல் இரு முடிவுற்ற மிகைச் சாய்வுகள் 2 மற்றும் «\\dfrac12»; பெருக்கல் பலன் 1 என்பதால் இரண்டாம் வெட்டு செங்குத்தல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the two relations, using y as parameter for the second when needed.",
+        "ta": "இரு தொடர்புகளையும் வகையிடுக; தேவையெனில் இரண்டாவதற்கு y-ஐத் துணையலகாகக் கொள்ளுக.",
+        "math": [
+          "y=x^2\\implies\\dfrac{dy}{dx}=2x",
+          "x=y^2\\implies\\dfrac{dx}{dy}=2y"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At the origin the first tangent is horizontal and the second vertical.",
+        "ta": "ஆதிப்புள்ளியில் முதல் தொடுகோடு கிடைமட்டம்; இரண்டாவது செங்குத்து.",
+        "math": [
+          "y=0,\\qquad x=0",
+          "\\theta_1=\\dfrac{\\pi}{2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At (1,1), evaluate both finite slopes.",
+        "ta": "(1,1)-இல் இரு முடிவுற்ற சாய்வுகளையும் காண்க.",
+        "math": [
+          "m_1=2(1)=2",
+          "m_2=\\dfrac{1}{2(1)}=\\dfrac12"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the angle formula at the second point.",
+        "ta": "இரண்டாம் புள்ளியில் கோணச் சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\tan\\theta_2=\\left|\\dfrac{2-1/2}{1+2(1/2)}\\right|",
+          "=\\dfrac34"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the two angles with their respective points.",
+        "ta": "இரு புள்ளிகளுக்குரிய கோணங்களை எழுதுக.",
+        "math": [
+          "\\theta_{(0,0)}=\\dfrac{\\pi}{2}",
+          "\\theta_{(1,1)}=\\tan^{-1}\\left(\\dfrac34\\right)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.16": {
+    "diagram": null,
+    "planEn": "The intersections with the positive x-axis occur where sine is zero and x is positive. Differentiate sine to find the tangent slope at each crossing; the axis itself has slope zero.",
+    "planTa": "சைன் மதிப்பு பூச்சியமாகவும் x மிகையாகவும் உள்ள இடங்களில் மிகை x அச்சை வெட்டுகிறது. ஒவ்வொரு வெட்டிலும் தொடுகோட்டுச் சாய்வைக் காண சைனை வகையிடுக; அச்சின் சாய்வு பூச்சியம்.",
+    "checkEn": "The tangent slopes alternate between «+1» and «-1» at successive crossings, so the acute angle is the same at each one.",
+    "checkTa": "அடுத்தடுத்த வெட்டுகளில் தொடுகோட்டுச் சாய்வு «+1», «-1» என மாறுகிறது; ஒவ்வொரு வெட்டிலும் குறுங்கோணம் ஒன்றே.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the intersections with the positive x-axis and their tangent slopes.",
+        "ta": "மிகை x அச்சுடன் வெட்டும் புள்ளிகளையும் சாய்வுகளையும் காண்க.",
+        "math": [
+          "\\sin x=0\\implies x=n\\pi,\\ n=1,2,\\ldots",
+          "m_1=\\cos(n\\pi)=(-1)^n"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the slope of the x-axis to calculate the acute angle.",
+        "ta": "x அச்சின் சாய்வைப் பயன்படுத்திக் குறுங்கோணத்தைக் காண்க.",
+        "math": [
+          "m_2=0",
+          "\\tan\\theta=|(-1)^n|=1",
+          "\\theta=\\dfrac{\\pi}{4}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.17": {
+    "diagram": null,
+    "planEn": "Assume the curves meet at a common point and the four coefficients are nonzero, as required by the target reciprocals. Subtract the equations and use the perpendicularity of their normals. This avoids dividing by a possibly zero coordinate.",
+    "planTa": "இரு வளைவரைகளும் ஒரு பொதுப் புள்ளியில் சந்திப்பதாகவும், தலைகீழி உறுப்புகளுக்காக நான்கு கெழுக்களும் பூச்சியமற்றவை என்றும் கொள்க. சமன்பாடுகளைக் கழித்து செங்குத்து வெக்டர்களின் செங்குத்துத் தன்மையைப் பயன்படுத்துக. இதனால் பூச்சியமாக இருக்கக்கூடிய ஆயத்தால் வகுப்பது தவிர்க்கப்படுகிறது.",
+    "checkEn": "The common point cannot be the origin. Thus its squared coordinates form a nonzero solution of two homogeneous equations, and the determinant condition follows without assuming either slope is finite.",
+    "checkTa": "பொதுப் புள்ளி ஆதிப்புள்ளியாக முடியாது. ஆகவே அதன் வர்க்க ஆயங்கள் இரு ஒருபடித்தான சமன்பாடுகளின் பூச்சியமற்ற தீர்வாகும்; சாய்வுகள் முடிவுற்றவை என்று கருதாமலே அணிக்கோவை நிபந்தனை கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write both equations at their common point and subtract them.",
+        "ta": "பொதுப் புள்ளியில் இரு சமன்பாடுகளையும் எழுதிக் கழிக்க.",
+        "math": [
+          "ax_0^2+by_0^2=1",
+          "cx_0^2+dy_0^2=1",
+          "(a-c)x_0^2+(b-d)y_0^2=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find normals to the two implicit curves.",
+        "ta": "இரு உட்படு வளைவரைகளின் செங்குத்து வெக்டர்களைக் காண்க.",
+        "math": [
+          "\\mathbf n_1=(2ax_0,2by_0)",
+          "\\mathbf n_2=(2cx_0,2dy_0)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Orthogonal tangents imply orthogonal normals; take their dot product.",
+        "ta": "செங்குத்துத் தொடுகோடுகளின் செங்குத்து வெக்டர்களும் செங்குத்தானவை; திசையிலிப் பெருக்கலைக் காண்க.",
+        "math": [
+          "\\mathbf n_1\\cdot\\mathbf n_2=0",
+          "acx_0^2+bdy_0^2=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Since the squared coordinates are not both zero, the determinant vanishes.",
+        "ta": "வர்க்க ஆயங்கள் இரண்டும் பூச்சியமல்ல என்பதால் அணிக்கோவை பூச்சியம்.",
+        "math": [
+          "\\begin{vmatrix}a-c&b-d\\\\ac&bd\\end{vmatrix}=0",
+          "(a-c)bd=(b-d)ac"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide by the nonzero product abcd and rearrange.",
+        "ta": "பூச்சியமற்ற abcd-ஆல் வகுத்து மாற்றியமைக்க.",
+        "math": [
+          "\\dfrac1c-\\dfrac1a=\\dfrac1d-\\dfrac1b",
+          "\\boxed{\\dfrac1a-\\dfrac1b=\\dfrac1c-\\dfrac1d}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.18": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2023",
+      "question": "44B",
+      "marks": 5
+    },
+    "planEn": "Orthogonality requires the tangents to meet at «90^\\circ». Solve for the squared coordinates at any common point, differentiate both curves implicitly, and show that the product of the two slopes is «-1».",
+    "planTa": "செங்குத்து வெட்டில் தொடுகோடுகளுக்கிடையிலான கோணம் «90^\\circ». பொதுப் புள்ளியின் வர்க்க ஆயங்களைத் தீர்த்து, இரு வளைவரைகளையும் உட்படு முறையில் வகையிட்டு சாய்வுகளின் பெருக்கல் பலன் «-1» எனக் காட்டுக.",
+    "checkEn": "All four intersections have the same squared coordinates; neither y-coordinate is zero. Hence the slope product is defined and is «-1» at every intersection.",
+    "checkTa": "நான்கு வெட்டுப்புள்ளிகளிலும் வர்க்க ஆயங்கள் ஒன்றே; y ஆயம் பூச்சியமல்ல. ஆகவே சாய்வுகளின் பெருக்கல் பலன் எல்லா வெட்டுகளிலும் «-1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Subtract the equations at an arbitrary common point.",
+        "ta": "ஏதேனும் ஒரு பொதுப் புள்ளியில் சமன்பாடுகளைக் கழிக்க.",
+        "math": [
+          "x_0^2+4y_0^2=8",
+          "x_0^2-2y_0^2=4",
+          "6y_0^2=4\\implies y_0^2=\\dfrac23"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute back to obtain the squared x-coordinate.",
+        "ta": "மீண்டும் பிரதியிட்டு x ஆயத்தின் வர்க்கத்தைக் காண்க.",
+        "math": [
+          "x_0^2=4+2\\left(\\dfrac23\\right)=\\dfrac{16}{3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the ellipse and evaluate its slope at the intersection.",
+        "ta": "நீள்வட்டத்தை வகையிட்டு வெட்டில் சாய்வைக் காண்க.",
+        "math": [
+          "2x+8y\\dfrac{dy}{dx}=0",
+          "m_1=-\\dfrac{x_0}{4y_0}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the hyperbola and evaluate its slope.",
+        "ta": "அதிபரவளையத்தை வகையிட்டு சாய்வைக் காண்க.",
+        "math": [
+          "2x-4y\\dfrac{dy}{dx}=0",
+          "m_2=\\dfrac{x_0}{2y_0}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply and substitute the squared coordinates; conclude orthogonality.",
+        "ta": "சாய்வுகளைப் பெருக்கி வர்க்க ஆயங்களைப் பிரதியிட்டுச் செங்குத்துத் தன்மையை நிறுவுக.",
+        "math": [
+          "m_1m_2=-\\dfrac{x_0^2}{8y_0^2}",
+          "=-\\dfrac{16/3}{8(2/3)}=-1"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.19": {
+    "diagram": null,
+    "planEn": "Rolle's theorem guarantees a horizontal tangent inside the interval when continuity, differentiability and equal endpoint values hold. Differentiate the product and reject roots at the endpoints.",
+    "planTa": "தொடர்ச்சி, வகையிடத்தக்க தன்மை, முனை மதிப்புகள் சமம் ஆகியவை நிறைவேறினால் உள் இடைவெளியில் கிடைமட்டத் தொடுகோடு இருப்பதை ரோலின் தேற்றம் உறுதி செய்கிறது. பெருக்கலை வகையிட்டு முனைத் தீர்வுகளை நீக்குக.",
+    "checkEn": "The derivative is zero at 0, «\\dfrac12» and 1. Only «\\dfrac12» lies strictly between 0 and 1.",
+    "checkTa": "வகைக்கெழு 0, «\\dfrac12», 1 ஆகியவற்றில் பூச்சியம். இவற்றில் «\\dfrac12» மட்டுமே 0, 1 இடையே உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The polynomial is continuous on the closed interval and differentiable on the open interval. Check its equal endpoint values.",
+        "ta": "பல்லுறுப்புக் கோவை மூடிய இடைவெளியில் தொடர்ச்சியானது; திறந்த இடைவெளியில் வகையிடத்தக்கது. முனை மதிப்புகள் சமம் எனச் சரிபார்க்க.",
+        "math": [
+          "f(0)=0=f(1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate using the product rule and factor.",
+        "ta": "பெருக்கல் விதியால் வகையிட்டுக் காரணிப்படுத்துக.",
+        "math": [
+          "f'(x)=2x(1-x)^2-2x^2(1-x)",
+          "=2x(1-x)(1-2x)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve the zero-derivative equation and select the interior root.",
+        "ta": "வகைக்கெழு பூச்சியம் என்ற சமன்பாட்டைத் தீர்த்து உள் மூலத்தைத் தேர்க.",
+        "math": [
+          "f'(c)=0\\implies c=0,\\dfrac12,1",
+          "c=\\dfrac12\\in(0,1)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.20": {
+    "diagram": null,
+    "planEn": "The only singularity of this rational function is at zero, outside the given interval. Verify equal endpoint values before applying Rolle's theorem.",
+    "planTa": "இவ்விகிதமுறு சார்பு பூச்சியத்தில் மட்டும் வரையறுக்கப்படவில்லை; அது கொடுக்கப்பட்ட இடைவெளிக்கு வெளியே உள்ளது. ரோலின் தேற்றத்திற்கு முன் முனை மதிப்புகளைச் சரிபார்க்க.",
+    "checkEn": "Both «+1» and «-1» solve the derivative equation, but «-1» is outside the specified interval.",
+    "checkTa": "«+1», «-1» இரண்டும் வகைக்கெழுச் சமன்பாட்டின் தீர்வுகள்; ஆனால் «-1» கொடுக்கப்பட்ட இடைவெளிக்கு வெளியே உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The function is continuous and differentiable on the required intervals because x is positive. Check the endpoints.",
+        "ta": "x மிகை என்பதால் தேவையான இடைவெளிகளில் சார்பு தொடர்ச்சியும் வகையிடத்தக்க தன்மையும் கொண்டது. முனைகளைச் சரிபார்க்க.",
+        "math": [
+          "f\\left(\\dfrac12\\right)=\\dfrac12+2=\\dfrac52",
+          "f(2)=2+\\dfrac12=\\dfrac52"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use Rolle's theorem and differentiate.",
+        "ta": "ரோலின் தேற்றத்தைப் பயன்படுத்தி வகையிடுக.",
+        "math": [
+          "f'(c)=1-\\dfrac1{c^2}=0",
+          "c^2=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Choose the solution strictly within the open interval.",
+        "ta": "திறந்த இடைவெளிக்குள் உள்ள தீர்வைத் தேர்ந்தெடுக்க.",
+        "math": [
+          "c=\\pm1",
+          "c=1\\in\\left(\\dfrac12,2\\right)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.21": {
+    "diagram": null,
+    "planEn": "The logarithm is defined throughout the positive interval, so the smoothness conditions hold. Use logarithm properties to differentiate and then choose the root in the open interval.",
+    "planTa": "மிகை இடைவெளி முழுவதும் மடக்கை வரையறுக்கப்படுகிறது; எனவே தொடர்ச்சியும் வகையிடத்தக்க தன்மையும் உள்ளன. மடக்கைப் பண்புகளால் வகையிட்டு திறந்த இடைவெளிக்குரிய மூலத்தைத் தேர்க.",
+    "checkEn": "The positive square root lies strictly between 2 and 3, because «4<6<9». The negative square root is outside.",
+    "checkTa": "«4<6<9» என்பதால் மிகை வர்க்கமூலம் 2, 3 இடையே உள்ளது. குறை வர்க்கமூலம் வெளியே உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Verify the endpoint values and the theorem conditions.",
+        "ta": "முனை மதிப்புகளையும் தேற்ற நிபந்தனைகளையும் சரிபார்க்க.",
+        "math": [
+          "f(2)=\\log\\dfrac{10}{10}=0",
+          "f(3)=\\log\\dfrac{15}{15}=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Separate the logarithm and differentiate.",
+        "ta": "மடக்கையைப் பிரித்து வகையிடுக.",
+        "math": [
+          "f(x)=\\log(x^2+6)-\\log(5x)",
+          "f'(x)=\\dfrac{2x}{x^2+6}-\\dfrac1x",
+          "=\\dfrac{x^2-6}{x(x^2+6)}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve the numerator equation for an interior point.",
+        "ta": "தொகுதியைப் பூச்சியமாக்கி உள் புள்ளியைத் தீர்க்க.",
+        "math": [
+          "c^2-6=0\\implies c=\\pm\\sqrt6",
+          "c=\\sqrt6\\in(2,3)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.22": {
+    "diagram": null,
+    "planEn": "Prove two separate claims: existence from the intermediate value theorem and uniqueness from Rolle's theorem. Do not attempt to solve the quartic explicitly.",
+    "planTa": "இரு கூற்றுகளை நிறுவுக: இடைமதிப்புத் தேற்றத்தால் மூலம் இருப்பதையும் ரோலின் தேற்றத்தால் அது தனித்தது என்பதையும். நான்காம் படிச் சமன்பாட்டை நேரடியாகத் தீர்க்க வேண்டாம்.",
+    "checkEn": "A continuous function with opposite endpoint signs has at least one zero. A strictly positive derivative on the open interval prevents two distinct zeros.",
+    "checkTa": "முனைகளில் எதிரெதிர்க் குறியுடைய தொடர்ச்சிச் சார்பிற்கு குறைந்தது ஒரு பூச்சியம் உண்டு. திறந்த இடைவெளியில் மிகை வகைக்கெழு இரு வேறு பூச்சியங்கள் இருப்பதைத் தடுக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Define the polynomial; it is continuous on [0,1] and differentiable on (0,1).",
+        "ta": "பல்லுறுப்புக் கோவையை வரையறுக்க; அது [0,1]-இல் தொடர்ச்சியும் (0,1)-இல் வகையிடத்தக்க தன்மையும் கொண்டது.",
+        "math": [
+          "f(x)=x^4+2x^3-2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the endpoints and use the intermediate value theorem for existence.",
+        "ta": "முனை மதிப்புகளைக் கண்டு மூலம் இருப்பதற்கு இடைமதிப்புத் தேற்றத்தைப் பயன்படுத்துக.",
+        "math": [
+          "f(0)=-2<0,\\quad f(1)=1>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate and note the sign throughout the open interval.",
+        "ta": "வகையிட்டு திறந்த இடைவெளி முழுவதும் குறியைக் கவனிக்க.",
+        "math": [
+          "f'(x)=4x^3+6x^2",
+          "=2x^2(2x+3)>0,\\quad 0<x<1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "If two distinct roots existed, Rolle's theorem would produce a zero derivative between them.",
+        "ta": "இரு வேறு மூலங்கள் இருந்தால் அவற்றுக்கிடையே வகைக்கெழு பூச்சியம் என ரோலின் தேற்றம் கூறும்.",
+        "math": [
+          "f(a)=f(b)=0,\\quad 0<a<b<1",
+          "\\exists c\\in(a,b):f'(c)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "This contradicts the positive derivative. Therefore exactly one real root exists in the interval.",
+        "ta": "இது மிகை வகைக்கெழுக்கு முரண்படும். ஆகவே இடைவெளியில் ஒரே ஒரு மெய் மூலம் உள்ளது.",
+        "math": []
+      }
+    ]
+  },
+  "g12-ch7-example-7.23": {
+    "diagram": null,
+    "planEn": "Recognize the second polynomial as the derivative of the first. Apply Rolle's theorem to the interval bounded by any two distinct real zeros of the first polynomial.",
+    "planTa": "இரண்டாம் பல்லுறுப்புக் கோவை முதலாவதன் வகைக்கெழு என்பதை அறிக. முதல் கோவையின் இரு வேறு மெய் பூச்சியங்களை முனைகளாகக் கொண்டு ரோலின் தேற்றத்தைப் பயன்படுத்துக.",
+    "checkEn": "The existence conclusion is for at least one derivative zero strictly between the two original zeros; it need not be their midpoint.",
+    "checkTa": "இரு மூலப் பூச்சியங்களுக்கு இடையே குறைந்தது ஒரு வகைக்கெழுப் பூச்சியம் உண்டு. அது அவற்றின் நடுப்புள்ளியாக இருக்க வேண்டியதில்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let P be the first polynomial, and choose any two distinct real zeros.",
+        "ta": "முதல் பல்லுறுப்புக் கோவை P என்க; ஏதேனும் இரு வேறு மெய் பூச்சியங்களைத் தேர்ந்தெடுக்க.",
+        "math": [
+          "P(x)=a_nx^n+\\cdots+a_1x+a_0",
+          "\\alpha<\\beta,\\quad P(\\alpha)=P(\\beta)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "As a polynomial, P satisfies the continuity and differentiability hypotheses. Apply Rolle's theorem.",
+        "ta": "பல்லுறுப்புக் கோவை என்பதால் P தொடர்ச்சி மற்றும் வகையிடத்தக்க நிபந்தனைகளை நிறைவேற்றுகிறது. ரோலின் தேற்றத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\exists c\\in(\\alpha,\\beta):P'(c)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the polynomial to identify the required zero.",
+        "ta": "பல்லுறுப்புக் கோவையை வகையிட்டு தேவையான பூச்சியமாக்கியை அடையாளம் காண்க.",
+        "math": [
+          "\\begin{aligned}P'(x)&=na_nx^{n-1}\\\\&\\quad+(n-1)a_{n-1}x^{n-2}\\\\&\\quad+\\cdots+a_1\\end{aligned}",
+          "P'(c)=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.24": {
+    "diagram": null,
+    "planEn": "The given cubic equals one-half of the derivative of the quartic. Because the quartic has equal zero endpoint values, Rolle's theorem supplies a zero of its derivative between 2 and 7.",
+    "planTa": "கொடுக்கப்பட்ட முப்படிக் கோவை நான்காம் படிக் கோவையின் வகைக்கெழுவின் பாதி. முனை மதிப்புகள் பூச்சியமாக சமம் என்பதால் 2, 7 இடையே வகைக்கெழுப் பூச்சியம் இருப்பதை ரோலின் தேற்றம் உறுதிப்படுத்துகிறது.",
+    "checkEn": "As an independent existence check, the cubic has values «-30» and 180 at 2 and 7. Its continuity also guarantees a zero between them.",
+    "checkTa": "தனி சரிபார்ப்பு: முப்படிக் கோவையின் மதிப்புகள் 2-இல் «-30», 7-இல் 180. அதன் தொடர்ச்சியாலும் இடையில் ஒரு பூச்சியம் உறுதி செய்யப்படுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Define P and note its given endpoint zeros. Polynomial smoothness satisfies Rolle's conditions.",
+        "ta": "P-ஐ வரையறுத்துக் கொடுக்கப்பட்ட முனைப் பூச்சியங்களைக் கவனிக்க. பல்லுறுப்புக் கோவை ரோலின் நிபந்தனைகளை நிறைவேற்றுகிறது.",
+        "math": [
+          "P(x)=x^4-6x^3-11x^2+24x+28",
+          "P(2)=P(7)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate and factor out 2.",
+        "ta": "வகையிட்டு 2-ஐப் பொதுக்காரணியாக வெளியே எடுக்க.",
+        "math": [
+          "P'(x)=4x^3-18x^2-22x+24",
+          "=2(2x^3-9x^2-11x+12)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply Rolle's theorem and divide by 2 to obtain the required cubic zero.",
+        "ta": "ரோலின் தேற்றத்தைப் பயன்படுத்தி 2-ஆல் வகுத்து தேவையான முப்படிப் பூச்சியத்தைப் பெறுக.",
+        "math": [
+          "\\exists c\\in(2,7):P'(c)=0",
+          "2c^3-9c^2-11c+12=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.25": {
+    "diagram": null,
+    "planEn": "The mean value theorem makes the tangent slope equal the average slope between the endpoints. Since the function is a polynomial, continuity and differentiability are automatic.",
+    "planTa": "சராசரி மதிப்புத் தேற்றப்படி தொடுகோட்டின் சாய்வு இரு முனைகளுக்கிடையிலான சராசரி சாய்விற்குச் சமம். பல்லுறுப்புக் கோவை என்பதால் தொடர்ச்சியும் வகையிடத்தக்க தன்மையும் உள்ளன.",
+    "checkEn": "Substitution gives «f'\\!\\left(\\dfrac32\\right)=-2», the same as the secant slope. The selected point is strictly inside «(1,2)».",
+    "checkTa": "பிரதியிட «f'\\!\\left(\\dfrac32\\right)=-2» கிடைக்கிறது; இது வெட்டுக்கோட்டின் சாய்விற்குச் சமம். புள்ளி «(1,2)» உள்ளே உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Verify the conditions and evaluate the endpoints.",
+        "ta": "நிபந்தனைகளைச் சரிபார்த்து முனை மதிப்புகளைக் காண்க.",
+        "math": [
+          "f(1)=1-1=0",
+          "f(2)=2-4=-2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the mean slope and differentiate the function.",
+        "ta": "சராசரி சாய்வைக் கணக்கிட்டுச் சார்பை வகையிடுக.",
+        "math": [
+          "\\dfrac{f(2)-f(1)}{2-1}=-2",
+          "f'(x)=1-2x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Equate the derivative to the mean slope and solve.",
+        "ta": "வகைக்கெழுவை சராசரி சாய்விற்குச் சமப்படுத்தித் தீர்க்க.",
+        "math": [
+          "1-2c=-2",
+          "c=\\dfrac32\\in(1,2)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.26": {
+    "diagram": null,
+    "planEn": "Model the distance travelled as a continuous function of time, differentiable during the journey. The mean value theorem guarantees an instant at which the instantaneous speed equals the average speed.",
+    "planTa": "பயணத் தொலைவு நேரத்தின் தொடர்ச்சிச் சார்பாகவும் பயணத்தின் உள் நேரங்களில் வகையிடத்தக்கதாகவும் கொள்க. சராசரி மதிப்புத் தேற்றப்படி கணப்பொழுது வேகம் சராசரி வேகத்திற்குச் சமமாகும் ஒரு கணம் உண்டு.",
+    "checkEn": "Even without knowing the truck's entire speed history, a differentiable journey with this total distance and time must include a speed above «80\\ \\text{km/h}».",
+    "checkTa": "முழு வேக வரலாறு தெரியாவிட்டாலும், இத்தொலைவு மற்றும் நேரத்தைக் கொண்ட வகையிடத்தக்க பயணத்தில் மணிக்கு 80 கி.மீ.க்கு மேல் ஒரு வேகம் கட்டாயம் உண்டு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let s(t) be distance in kilometres after t hours; specify its endpoint values.",
+        "ta": "t மணி நேரத்தில் கடந்த தொலைவு s(t) கி.மீ. என்க; முனை மதிப்புகளை எழுதுக.",
+        "math": [
+          "s(0)=0,\\quad s(2)=164"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the mean value theorem to find an instantaneous speed.",
+        "ta": "கணப்பொழுது வேகத்தைக் காண சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\exists c\\in(0,2):s'(c)=\\dfrac{s(2)-s(0)}{2-0}",
+          "s'(c)=82\\ \\text{km/h}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compare the result with the stated limit and justify the notice.",
+        "ta": "முடிவைக் கொடுக்கப்பட்ட வேக வரம்புடன் ஒப்பிட்டு அறிவிப்பை நியாயப்படுத்துக.",
+        "math": [
+          "82>80"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.27": {
+    "diagram": null,
+    "planEn": "The upper bound on the derivative limits the growth of the function between 2 and 7. Apply the mean value theorem to obtain an upper bound and then show that some function actually attains it.",
+    "planTa": "வகைக்கெழுவின் மேல்வரம்பு 2 முதல் 7 வரை சார்பின் வளர்ச்சியைக் கட்டுப்படுத்துகிறது. சராசரி மதிப்புத் தேற்றத்தால் மேல்வரம்பைப் பெற்று, ஒரு சார்பு அதை அடைவதை நிறுவுக.",
+    "checkEn": "The linear function «f(x)=29x-41» obeys «f(2)=17» and «f'(x)=29» everywhere, and achieves the bound at 7.",
+    "checkTa": "«f(x)=29x-41» என்ற நேரியல் சார்பு «f(2)=17», «f'(x)=29» ஆகியவற்றை நிறைவு செய்து 7-இல் மேல்வரம்பை அடைகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the mean value theorem on [2,7]. Differentiability gives the required continuity.",
+        "ta": "[2,7]-இல் சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்துக; வகையிடத்தக்க தன்மையால் தொடர்ச்சியும் உள்ளது.",
+        "math": [
+          "\\exists c\\in(2,7):\\dfrac{f(7)-f(2)}5=f'(c)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the derivative bound and the known value at 2.",
+        "ta": "வகைக்கெழு மேல்வரம்பையும் 2-இல் தெரிந்த மதிப்பையும் பயன்படுத்துக.",
+        "math": [
+          "\\dfrac{f(7)-17}{5}\\le29",
+          "f(7)\\le17+145=162"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Demonstrate that equality is possible, establishing the maximum.",
+        "ta": "சமன் நிலை சாத்தியம் எனக் காட்டி பெரும மதிப்பை நிறுவுக.",
+        "math": [
+          "f(x)=29x-41",
+          "f(7)=203-41=162"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.28": {
+    "diagram": null,
+    "planEn": "If the two arguments are equal the result is immediate. Otherwise order them and apply the mean value theorem to sine on the interval between them. The absolute value of cosine is at most one.",
+    "planTa": "இரு கோணங்களும் சமமெனில் முடிவு உடனே கிடைக்கும். இல்லாவிட்டால் அவற்றை வரிசைப்படுத்தி இடைப்பட்ட இடைவெளியில் சைன் சார்பிற்கு சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்துக. கொசைனின் தனிமதிப்பு அதிகபட்சம் ஒன்று.",
+    "checkEn": "The final inequality is symmetric in the two arguments, so reversing their order does not affect it. Equality is automatic when the arguments coincide.",
+    "checkTa": "இறுதிச் சமனிலி இரு கோணங்களிலும் சமச்சீரானது. அவற்றின் வரிசையை மாற்றினாலும் முடிவு மாறாது. அவை சமமெனில் சமன் நிலை உடனே கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "If the arguments are equal, both sides are zero; otherwise assume the first is smaller.",
+        "ta": "கோணங்கள் சமமெனில் இரு பக்கங்களும் பூச்சியம்; இல்லாவிட்டால் முதல் கோணம் சிறியது என்க.",
+        "math": [
+          "\\alpha=\\beta\\implies 0\\le0",
+          "\\alpha<\\beta"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Sine is continuous and differentiable. Apply the mean value theorem.",
+        "ta": "சைன் தொடர்ச்சியும் வகையிடத்தக்க தன்மையும் கொண்டது. சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\exists c\\in(\\alpha,\\beta):",
+          "\\dfrac{\\sin\\beta-\\sin\\alpha}{\\beta-\\alpha}=\\cos c"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Take absolute values and use the cosine bound.",
+        "ta": "தனிமதிப்புகளை எடுத்து கொசைனின் வரம்பைப் பயன்படுத்துக.",
+        "math": [
+          "|\\sin\\beta-\\sin\\alpha|",
+          "=|\\cos c|\\,|\\beta-\\alpha|",
+          "\\le|\\beta-\\alpha|"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.29": {
+    "diagram": null,
+    "planEn": "Treat the measured temperature as continuous throughout the 22 seconds and differentiable between the endpoints. By the mean value theorem, some instantaneous heating rate equals the average heating rate.",
+    "planTa": "22 வினாடிகளிலும் அளவிடப்பட்ட வெப்பநிலை தொடர்ச்சியாகவும் உள் இடைவெளியில் வகையிடத்தக்கதாகவும் கொள்க. சராசரி மதிப்புத் தேற்றத்தால் ஒரு கணத்தின் வெப்ப உயர்வு வீதம் சராசரி வீதத்திற்குச் சமம்.",
+    "checkEn": "The total increase is 110 degrees over 22 seconds, yielding 5 degrees per second. The theorem guarantees existence of a time, not its exact value.",
+    "checkTa": "22 வினாடிகளில் மொத்த உயர்வு 110 பாகை; எனவே வினாடிக்கு 5 பாகை. தேற்றம் ஒரு நேரம் இருப்பதை உறுதி செய்கிறது; அதன் துல்லிய மதிப்பை அல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let T(t) be the temperature and write the initial and final values.",
+        "ta": "வெப்பநிலை T(t) என்க; தொடக்க மற்றும் இறுதி மதிப்புகளை எழுதுக.",
+        "math": [
+          "T(0)=-10^\\circ\\text{C}",
+          "T(22)=100^\\circ\\text{C}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the mean value theorem on the time interval.",
+        "ta": "நேர இடைவெளியில் சராசரி மதிப்புத் தேற்றத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\exists c\\in(0,22):",
+          "T'(c)=\\dfrac{T(22)-T(0)}{22}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate and conclude the required instantaneous rate occurs.",
+        "ta": "மதிப்பிட்டு தேவையான கணப்பொழுது வீதம் நிகழ்வதை நிறுவுக.",
+        "math": [
+          "T'(c)=\\dfrac{100-(-10)}{22}",
+          "=5^\\circ\\text{C/s}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.30": {
+    "diagram": null,
+    "planEn": "Maclaurin coefficients are the derivatives at zero divided by their corresponding factorials. The constant term vanishes, so calculate through the fourth derivative.",
+    "planTa": "மெக்லாரின் தொடரின் கெழுக்கள் பூச்சியத்திலுள்ள வகைக்கெழுக்களை உரிய காரணியல்களால் வகுத்துக் கிடைப்பவை. மாறிலி உறுப்பு பூச்சியம்; ஆகவே நான்காம் வகைக்கெழு வரை காண்க.",
+    "checkEn": "The coefficients alternate in sign. The series converges for «-1<x\\le1», including the alternating harmonic series at «x=1»; the left endpoint is excluded.",
+    "checkTa": "கெழுக்களின் குறிகள் மாறிமாறி வருகின்றன. தொடர் «-1<x\\le1»-இல் ஒருங்குகிறது; «x=1»-இல் மாறுகுறித் தொடர் கிடைக்கும். இடது முனை சேர்க்கப்படவில்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the Maclaurin formula.",
+        "ta": "மெக்லாரின் தொடர் சூத்திரத்தை எழுதுக.",
+        "math": [
+          "f(x)=\\sum_{n=0}^{\\infty}\\dfrac{f^{(n)}(0)}{n!}x^n"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the function and its first two derivatives at zero.",
+        "ta": "சார்பையும் முதல் இரு வகைக்கெழுக்களையும் பூச்சியத்தில் மதிப்பிடுக.",
+        "math": [
+          "f(0)=0",
+          "f'(x)=\\dfrac1{1+x}\\implies f'(0)=1",
+          "f''(x)=-\\dfrac1{(1+x)^2}",
+          "f''(0)=-1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the third and fourth derivatives and their values.",
+        "ta": "மூன்றாம், நான்காம் வகைக்கெழுக்களையும் அவற்றின் மதிப்புகளையும் காண்க.",
+        "math": [
+          "f'''(x)=\\dfrac2{(1+x)^3}",
+          "f^{(4)}(x)=-\\dfrac6{(1+x)^4}",
+          "f'''(0)=2,\\quad f^{(4)}(0)=-6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute into the series and simplify the factorial coefficients.",
+        "ta": "தொடரில் பிரதியிட்டுக் காரணியல் கெழுக்களைச் சுருக்குக.",
+        "math": [
+          "x-\\dfrac{x^2}{2!}+\\dfrac{2x^3}{3!}-\\dfrac{6x^4}{4!}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the four nonzero terms and the valid interval.",
+        "ta": "நான்கு பூச்சியமற்ற உறுப்புகளையும் பொருந்தும் இடைவெளியையும் எழுதுக.",
+        "math": [
+          "\\begin{gathered}\\log(1+x)=x-\\dfrac{x^2}{2}\\\\+\\dfrac{x^3}{3}-\\dfrac{x^4}{4}+\\cdots\\end{gathered}",
+          "-1<x\\le1"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.31": {
+    "diagram": null,
+    "planEn": "Tangent is an odd function, so only odd powers appear. Use its derivative identity to determine the coefficients of x, x cubed and x to the fifth power without a long chain of derivatives.",
+    "planTa": "டேன் சார்பு ஒற்றைச் சார்பு; ஒற்றை அடுக்குகள் மட்டுமே வரும். அதன் வகைக்கெழு முற்றொருமையைப் பயன்படுத்தி முதல், மூன்றாம், ஐந்தாம் அடுக்குக் கெழுக்களைக் காண்க.",
+    "checkEn": "The coefficients imply «f'(0)=1», «f'''(0)=2» and «f^{(5)}(0)=16», agreeing with the textbook derivative method. The nearest poles bound the interval of convergence.",
+    "checkTa": "கெழுக்களிலிருந்து முதல் வகைக்கெழு 1, மூன்றாவது 2, ஐந்தாவது 16 எனக் கிடைக்கிறது; நூலின் வகையிடல் முறையுடன் பொருந்துகிறது. அருகிலுள்ள வரையறுக்கப்படாத புள்ளிகள் ஒருங்கும் இடைவெளியை நிர்ணயிக்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let T be tangent and use oddness and the derivative at zero.",
+        "ta": "T என்பது டேன் என்க; ஒற்றைச் சார்புத் தன்மையையும் பூச்சியத்திலுள்ள வகைக்கெழுவையும் பயன்படுத்துக.",
+        "math": [
+          "T=\\tan x,\\quad T'(0)=1",
+          "T=x+Ax^3+Bx^5+\\cdots"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the proposed series.",
+        "ta": "தொடரை வகையிடுக.",
+        "math": [
+          "T'=1+3Ax^2+5Bx^4+\\cdots"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the identity for the derivative and square the series through x to the fourth power.",
+        "ta": "வகைக்கெழு முற்றொருமையையும் நான்காம் அடுக்கு வரையிலான வர்க்கத்தையும் பயன்படுத்துக.",
+        "math": [
+          "T'=1+T^2",
+          "1+T^2=1+x^2+2Ax^4+\\cdots"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compare coefficients of equal powers to solve for A and B.",
+        "ta": "ஒரே அடுக்குகளின் கெழுக்களை ஒப்பிட்டு A, B காண்க.",
+        "math": [
+          "3A=1\\implies A=\\dfrac13",
+          "5B=2A\\implies B=\\dfrac2{15}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the Maclaurin expansion to fifth order.",
+        "ta": "ஐந்தாம் அடுக்கு வரையிலான மெக்லாரின் விரிவை எழுதுக.",
+        "math": [
+          "\\tan x=x+\\dfrac{x^3}{3}+\\dfrac{2x^5}{15}+\\cdots",
+          "-\\dfrac\\pi2<x<\\dfrac\\pi2"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.32": {
+    "diagram": null,
+    "planEn": "Taylor series about «x=2» uses powers of «x-2», rather than powers of x. The first three terms are the function, first derivative and half the second derivative at 2.",
+    "planTa": "«x=2»-ஐ மையமாகக் கொண்ட டெய்லர் தொடரில் x-ன் அடுக்குகளுக்கு பதில் «x-2»-ன் அடுக்குகள் வரும். முதல் மூன்று உறுப்புகள் சார்பு மதிப்பு, முதல் வகைக்கெழு, இரண்டாம் வகைக்கெழுவின் பாதி.",
+    "checkEn": "The result agrees with the geometric series of «\\frac12(1+(x-2)/2)^{-1}» and converges for «|x-2|<2».",
+    "checkTa": "«\\frac12(1+(x-2)/2)^{-1}» என்ற பெருக்குத் தொடருடன் விடை பொருந்துகிறது. «|x-2|<2»-இல் ஒருங்குகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the Taylor formula centred at 2.",
+        "ta": "2-ஐ மையமாகக் கொண்ட டெய்லர் தொடர் சூத்திரத்தை எழுதுக.",
+        "math": [
+          "\\begin{gathered}f(2)+f'(2)(x-2)\\\\+\\dfrac{f''(2)}{2!}(x-2)^2+\\cdots\\end{gathered}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate and evaluate the first three coefficients.",
+        "ta": "வகையிட்டு முதல் மூன்று கெழுக்களை மதிப்பிடுக.",
+        "math": [
+          "f(2)=\\dfrac12",
+          "f'(x)=-x^{-2}\\implies f'(2)=-\\dfrac14",
+          "f''(x)=2x^{-3}\\implies f''(2)=\\dfrac14"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute and simplify the first three terms.",
+        "ta": "பிரதியிட்டு முதல் மூன்று உறுப்புகளைச் சுருக்குக.",
+        "math": [
+          "\\dfrac1x=\\dfrac12-\\dfrac{x-2}{4}+\\dfrac{(x-2)^2}{8}-\\cdots"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.33": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2024",
+      "question": "29",
+      "marks": 2
+    },
+    "planEn": "Substitution at 1 gives zero divided by zero, so L’Hôpital’s rule is applicable to these differentiable polynomials. Differentiate numerator and denominator separately, not as a quotient.",
+    "planTa": "1-ஐப் பிரதியிட பூச்சியம் வகு பூச்சியம் கிடைக்கிறது; வகையிடத்தக்க பல்லுறுப்புகளுக்கு லோபிதாலின் விதி பொருந்தும். தொகுதி, பகுதியைத் தனித்தனியாக வகையிடுக.",
+    "checkEn": "Factoring cancels the common factor «x-1» for «x\\ne1», leaving «\\dfrac{x-2}{x-3}», whose limit is also «\\dfrac12».",
+    "checkTa": "«x\\ne1» எனில் பொதுக்காரணி «x-1»-ஐ நீக்க «\\dfrac{x-2}{x-3}» கிடைக்கிறது. இதன் எல்லையும் «\\dfrac12».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Check the indeterminate form and differentiate the two polynomials.",
+        "ta": "தேறப்பெறா வடிவத்தைச் சரிபார்த்து இரு பல்லுறுப்புகளையும் வகையிடுக.",
+        "math": [
+          "\\dfrac{1-3+2}{1-4+3}\\leadsto\\dfrac00",
+          "L=\\lim_{x\\to1}\\dfrac{2x-3}{2x-4}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The new denominator is nonzero at 1; substitute.",
+        "ta": "புதிய பகுதி 1-இல் பூச்சியமல்ல; பிரதியிடுக.",
+        "math": [
+          "L=\\dfrac{-1}{-2}=\\dfrac12"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.34": {
+    "diagram": null,
+    "planEn": "The expression is the difference quotient of the power function at a. Treat a and n as constants. The textbook polynomial interpretation assumes a positive integer exponent; the same result applies whenever the power is differentiable near a.",
+    "planTa": "இது அடுக்குச் சார்பின் a-இலுள்ள மாற்ற விகிதம். a, n மாறிலிகள். நூலின் பல்லுறுப்பு விளக்கத்தில் n மிகை முழு எண்; a அருகே அடுக்குச் சார்பு வகையிடத்தக்கபோதும் முடிவு பொருந்தும்.",
+    "checkEn": "For example «n=2» gives «x+a» after factoring and hence 2a, agreeing with the formula. For «n=1» the limit is 1, including «a=0».",
+    "checkTa": "«n=2» எனில் காரணிப்படுத்த «x+a» கிடைக்கிறது; எல்லை 2a. «n=1» எனில் «a=0» உட்பட எல்லை 1.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "As x approaches a the numerator and denominator both approach zero.",
+        "ta": "x, a-ஐ நெருங்கும்போது தொகுதியும் பகுதியும் பூச்சியத்தை நெருங்குகின்றன.",
+        "math": [
+          "\\lim_{x\\to a}(x^n-a^n)=0",
+          "\\lim_{x\\to a}(x-a)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply L’Hôpital’s rule with respect to x and evaluate.",
+        "ta": "x-ஐப் பொறுத்து லோபிதாலின் விதியைப் பயன்படுத்தி மதிப்பிடுக.",
+        "math": [
+          "\\lim_{x\\to a}\\dfrac{x^n-a^n}{x-a}",
+          "=\\lim_{x\\to a}nx^{n-1}=na^{n-1}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.35": {
+    "diagram": null,
+    "planEn": "The sine numerator and x denominator both tend to zero. The chain rule contributes the constant m when differentiating sine of mx.",
+    "planTa": "சைன் தொகுதியும் x பகுதியும் பூச்சியத்தை நெருங்குகின்றன. mx-ன் சைனை வகையிடச் சங்கிலி விதியால் m மாறிலி கிடைக்கும்.",
+    "checkEn": "The result also follows from the standard sine limit in radians. It includes «m=0», for which the expression is zero away from the origin.",
+    "checkTa": "ரேடியன் அளவில் சைனின் அடிப்படை எல்லையாலும் முடிவு கிடைக்கிறது. «m=0» எனிலும் ஆதிப்புள்ளியைத் தவிர விகிதம் பூச்சியம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Recognize the zero-over-zero form and apply L’Hôpital’s rule.",
+        "ta": "பூச்சியம் வகு பூச்சியம் வடிவத்தைக் கண்டு லோபிதாலின் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "L=\\lim_{x\\to0}\\dfrac{\\sin(mx)}{x}",
+          "=\\lim_{x\\to0}m\\cos(mx)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the value of cosine at zero.",
+        "ta": "பூச்சியத்திலுள்ள கொசைன் மதிப்பைப் பயன்படுத்துக.",
+        "math": [
+          "L=m\\cos0=m"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.36": {
+    "diagram": null,
+    "planEn": "After one application of L’Hôpital’s rule, the new numerator tends to 1 and the denominator tends to zero. Evaluate the two one-sided limits separately; the rule cannot be applied again.",
+    "planTa": "லோபிதாலின் விதியை ஒருமுறை பயன்படுத்தியபின் புதிய தொகுதி 1-ஐயும் பகுதி பூச்சியத்தையும் நெருங்கும். இரு ஒருபக்க எல்லைகளையும் தனித்தனியாகக் காண்க; விதியை மீண்டும் பயன்படுத்த முடியாது.",
+    "checkEn": "The original expression has the sign of «\\sin x» near zero, since «x^2» is positive. The opposite infinities confirm that the two-sided limit does not exist.",
+    "checkTa": "பூச்சியத்திற்கு அருகில் «x^2» மிகை என்பதால் விகிதத்தின் குறி «\\sin x»-ன் குறியே. எதிரெதிர் முடிவிலிகள் இருபக்க எல்லை இல்லை என்பதை உறுதி செய்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the rule once on each side where x is nonzero.",
+        "ta": "x பூச்சியமற்ற ஒவ்வொரு பக்கத்திலும் விதியை ஒருமுறை பயன்படுத்துக.",
+        "math": [
+          "\\dfrac{(\\sin x)'}{(x^2)'}=\\dfrac{\\cos x}{2x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the right-hand limit.",
+        "ta": "வலப்பக்க எல்லையைக் காண்க.",
+        "math": [
+          "\\lim_{x\\to0^+}\\dfrac{\\sin x}{x^2}",
+          "=\\lim_{x\\to0^+}\\dfrac{\\cos x}{2x}=+\\infty"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the left-hand limit and compare.",
+        "ta": "இடப்பக்க எல்லையைக் கண்டு ஒப்பிடுக.",
+        "math": [
+          "\\lim_{x\\to0^-}\\dfrac{\\sin x}{x^2}",
+          "=\\lim_{x\\to0^-}\\dfrac{\\cos x}{2x}=-\\infty"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.37": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2026",
+      "question": "35",
+      "marks": 3
+    },
+    "planEn": "The given limit equals 1. The denominator must be defined near zero, so n is nonzero. Apply the rule twice to the successive zero-over-zero forms and solve the resulting algebraic equation.",
+    "planTa": "கொடுக்கப்பட்ட எல்லை 1. பகுதி பூச்சியத்திற்கு அருகில் வரையறுக்கப்பட n பூச்சியமற்றது. அடுத்தடுத்த பூச்சியம் வகு பூச்சியம் வடிவங்களுக்கு விதியை இருமுறை பயன்படுத்தி சமன்பாட்டைத் தீர்க்க.",
+    "checkEn": "When «m=n» or «m=-n», cosine is even, so numerator and denominator are identical wherever defined.",
+    "checkTa": "«m=n» அல்லது «m=-n» எனில் கொசைன் இரட்டைச் சார்பு என்பதால் வரையறுக்கப்பட்ட இடங்களில் தொகுதியும் பகுதியும் சமம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply L’Hôpital’s rule to the original indeterminate form.",
+        "ta": "முதல் தேறப்பெறா வடிவத்திற்கு லோபிதாலின் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "L=\\lim_{\\theta\\to0}\\dfrac{m\\sin(m\\theta)}{n\\sin(n\\theta)}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The new quotient again has zero-over-zero form; differentiate separately once more.",
+        "ta": "புதிய விகிதமும் பூச்சியம் வகு பூச்சியம் வடிவம்; மீண்டும் தனித்தனியாக வகையிடுக.",
+        "math": [
+          "L=\\lim_{\\theta\\to0}\\dfrac{m^2\\cos(m\\theta)}{n^2\\cos(n\\theta)}",
+          "=\\dfrac{m^2}{n^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the given limit and solve, since n is nonzero.",
+        "ta": "கொடுக்கப்பட்ட எல்லையையும் n பூச்சியமற்றதையும் பயன்படுத்தித் தீர்க்க.",
+        "math": [
+          "\\dfrac{m^2}{n^2}=1",
+          "m^2=n^2\\implies m=\\pm n"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.38": {
+    "diagram": null,
+    "planEn": "Approach 1 from below so the logarithm is defined. Both logarithm and cotangent tend to negative infinity. After differentiating, simplify the cosecant before checking the next indeterminate form.",
+    "planTa": "மடக்கை வரையறுக்கப்பட 1-ஐ இடப்புறத்திலிருந்து நெருங்குக. மடக்கையும் கோடேன்ஜென்டும் எதிர்ம முடிவிலியை நெருங்குகின்றன. வகையிட்டபின் கோசீகன்டைச் சுருக்கி அடுத்த தேறப்பெறா வடிவத்தைச் சோதிக்க.",
+    "checkEn": "The simplified expression is nonnegative near 1 from the left and tends to zero. Cotangent's magnitude increases more quickly than the logarithm's.",
+    "checkTa": "இடப்புறத்திலிருந்து 1 அருகில் சுருக்கிய கோவை குறையற்றது; பூச்சியத்தை நெருங்கும். கோடேன்ஜென்டின் தனிமதிப்பு மடக்கையைவிட வேகமாக அதிகரிக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Identify the infinity-over-infinity form and differentiate both functions.",
+        "ta": "முடிவிலி வகு முடிவிலி வடிவத்தைக் கண்டு இரு சார்புகளையும் வகையிடுக.",
+        "math": [
+          "L=\\lim_{x\\to1^-}\\dfrac{-1/(1-x)}{-\\pi\\csc^2(\\pi x)}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Simplify and check that the new quotient tends to zero over zero.",
+        "ta": "சுருக்கிப் புதிய விகிதம் பூச்சியம் வகு பூச்சியம் வடிவம் எனச் சோதிக்க.",
+        "math": [
+          "L=\\lim_{x\\to1^-}\\dfrac{\\sin^2(\\pi x)}{\\pi(1-x)}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate once again and substitute the limiting angle.",
+        "ta": "மீண்டும் வகையிட்டு எல்லைக் கோணத்தைப் பிரதியிடுக.",
+        "math": [
+          "L=\\lim_{x\\to1^-}-2\\sin(\\pi x)\\cos(\\pi x)",
+          "=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.39": {
+    "diagram": null,
+    "planEn": "Two divergent terms are being subtracted; their difference is indeterminate. Combine them into a single fraction first, then apply L’Hôpital’s rule as long as its hypotheses hold.",
+    "planTa": "இரு முடிவிலி உறுப்புகள் கழிக்கப்படுகின்றன; அவற்றின் வித்தியாசம் தேறப்பெறாதது. முதலில் ஒரே பின்னமாக மாற்றி நிபந்தனைகள் நிறைவேறும் வரை லோபிதாலின் விதியைப் பயன்படுத்துக.",
+    "checkEn": "The exponential expansion gives numerator approximately «\\dfrac{x^2}{2}» and denominator approximately «x^2»; their ratio approaches «\\dfrac12».",
+    "checkTa": "அடுக்குக்குறி விரிவின்படி தொகுதி சுமார் «\\dfrac{x^2}{2}», பகுதி சுமார் «x^2». விகிதம் «\\dfrac12»-ஐ நெருங்குகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Combine the two terms using a common denominator.",
+        "ta": "பொதுப் பகுதியைப் பயன்படுத்தி இரு உறுப்புகளையும் ஒன்றாக்குக.",
+        "math": [
+          "L=\\lim_{x\\to0^+}\\dfrac{e^x-1-x}{x(e^x-1)}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The quotient has zero-over-zero form. Differentiate both parts using the product rule below.",
+        "ta": "விகிதம் பூச்சியம் வகு பூச்சியம் வடிவம். பகுதியைப் பெருக்கல் விதியால் வகையிடுக.",
+        "math": [
+          "L=\\lim_{x\\to0^+}\\dfrac{e^x-1}{e^x-1+xe^x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The form is still zero over zero; apply the rule again and evaluate.",
+        "ta": "இன்னும் பூச்சியம் வகு பூச்சியம் வடிவம்; மீண்டும் விதியைப் பயன்படுத்தி மதிப்பிடுக.",
+        "math": [
+          "L=\\lim_{x\\to0^+}\\dfrac{e^x}{2e^x+xe^x}",
+          "=\\dfrac12"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.40": {
+    "diagram": null,
+    "planEn": "The product has indeterminate form zero times negative infinity. Rewrite it as a quotient with denominator «\\dfrac1x», so L’Hôpital’s rule can be used.",
+    "planTa": "பெருக்கல் பூச்சியம் பெருக்கு எதிர்ம முடிவிலி வடிவம். பகுதி «\\dfrac1x» ஆக விகிதமாக மாற்றினால் லோபிதாலின் விதியைப் பயன்படுத்தலாம்.",
+    "checkEn": "For small positive x below 1, log x is negative. The product approaches zero from below, consistent with the result.",
+    "checkTa": "1-ஐவிடச் சிறிய மிகை x-க்கு log x எதிர்மம். பெருக்கல் குறைப்புறத்திலிருந்து பூச்சியத்தை நெருங்குகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Rewrite the product and identify the infinity-over-infinity form.",
+        "ta": "பெருக்கலை விகிதமாக மாற்றி முடிவிலி வகு முடிவிலி வடிவத்தைக் காண்க.",
+        "math": [
+          "L=\\lim_{x\\to0^+}\\dfrac{\\log x}{1/x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate numerator and denominator, simplify and take the limit.",
+        "ta": "தொகுதியையும் பகுதியையும் வகையிட்டுச் சுருக்கி எல்லையைக் காண்க.",
+        "math": [
+          "L=\\lim_{x\\to0^+}\\dfrac{1/x}{-1/x^2}",
+          "=\\lim_{x\\to0^+}(-x)=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.41": {
+    "diagram": null,
+    "historical": {
+      "session": "June 2025",
+      "question": "26",
+      "marks": 2
+    },
+    "planEn": "Both polynomials grow without bound as x increases. Two applications of L’Hôpital’s rule reduce the quotient to a constant divided by an unbounded quadratic.",
+    "planTa": "x அதிகரிக்க இரு பல்லுறுப்புகளும் முடிவிலியை நெருங்குகின்றன. லோபிதாலின் விதியை இருமுறை பயன்படுத்த மாறிலியை வரம்பின்றி வளரும் இருபடிக் கோவையால் வகுக்கும் விகிதம் கிடைக்கும்.",
+    "checkEn": "Dividing every numerator term by «x^4» gives «\\dfrac{1}{x^2}+\\dfrac{17}{x^3}+\\dfrac{29}{x^4}», each of which tends to zero.",
+    "checkTa": "தொகுதியின் ஒவ்வொரு உறுப்பையும் «x^4»-ஆல் வகுத்தால் «\\dfrac{1}{x^2}+\\dfrac{17}{x^3}+\\dfrac{29}{x^4}» கிடைக்கிறது; அனைத்தும் பூச்சியத்தை நெருங்குகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply L’Hôpital’s rule to the infinity-over-infinity form.",
+        "ta": "முடிவிலி வகு முடிவிலி வடிவத்திற்கு லோபிதாலின் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "L=\\lim_{x\\to\\infty}\\dfrac{2x+17}{4x^3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The form remains indeterminate; differentiate again and evaluate.",
+        "ta": "இன்னும் தேறப்பெறா வடிவம்; மீண்டும் வகையிட்டு மதிப்பிடுக.",
+        "math": [
+          "L=\\lim_{x\\to\\infty}\\dfrac{2}{12x^2}=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.42": {
+    "diagram": null,
+    "planEn": "For a fixed positive integer m, every derivative of e to the x is unchanged. Differentiating the denominator m times reduces the power to the constant m factorial.",
+    "planTa": "நிலையான மிகை முழு எண் m-க்கு e-ன் x அடுக்கின் ஒவ்வொரு வகைக்கெழுவும் அதே சார்பு. பகுதியை m முறை வகையிட m காரணியல் என்ற மாறிலி கிடைக்கும்.",
+    "checkEn": "For positive x the exponential series includes the term «\\dfrac{x^{m+1}}{(m+1)!}», so «\\dfrac{e^x}{x^m}» is at least «\\dfrac{x}{(m+1)!}» and also grows without bound.",
+    "checkTa": "மிகை x-க்கு அடுக்குக்குறித் தொடரில் «\\dfrac{x^{m+1}}{(m+1)!}» உறுப்பு உண்டு. எனவே «\\dfrac{e^x}{x^m}» குறைந்தது «\\dfrac{x}{(m+1)!}»; இது முடிவிலியை நெருங்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "For m≥1 the initial form is infinity over infinity. Apply the rule once.",
+        "ta": "m≥1 எனில் முதல் வடிவம் முடிவிலி வகு முடிவிலி. விதியை ஒருமுறை பயன்படுத்துக.",
+        "math": [
+          "L=\\lim_{x\\to\\infty}\\dfrac{e^x}{mx^{m-1}}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Continue while the denominator has positive degree. After m differentiations its value is m factorial.",
+        "ta": "பகுதியின் படி மிகையாக இருக்கும் வரை தொடர்க. m முறை வகையிட்டபின் m காரணியல் கிடைக்கும்.",
+        "math": [
+          "\\dfrac{d^m}{dx^m}x^m=m!",
+          "L=\\lim_{x\\to\\infty}\\dfrac{e^x}{m!}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The denominator is a positive constant and the numerator is unbounded.",
+        "ta": "பகுதி மிகை மாறிலி; தொகுதி வரம்பின்றி வளர்கிறது.",
+        "math": [
+          "L=+\\infty"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.43": {
+    "diagram": null,
+    "planEn": "The base tends to one while the exponent grows without bound. Instead of assuming the power's limit exists, take the logarithm first, find its limit, and then use continuity of the exponential.",
+    "planTa": "அடிமானம் ஒன்றையும் அடுக்கு முடிவிலியையும் நெருங்குகின்றன. அடுக்கின் எல்லை இருப்பதாகக் கருதாமல் முதலில் மடக்கையின் எல்லையைக் கண்டு, பின்னர் அடுக்குக்குறிச் சார்பின் தொடர்ச்சியைப் பயன்படுத்துக.",
+    "checkEn": "The logarithmic limit equals 1. Exponentiating yields e; it does not yield 1 just because the base approaches 1.",
+    "checkTa": "மடக்கையின் எல்லை 1. அடுக்குக்குறி எடுத்தால் e கிடைக்கும்; அடிமானம் 1-ஐ நெருங்குவதால் மட்டும் விடை 1 அல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Define the positive function and take its logarithm.",
+        "ta": "மிகைச் சார்பை வரையறுத்து மடக்கை எடுக்க.",
+        "math": [
+          "g(x)=(1+x)^{1/x}",
+          "\\log g(x)=\\dfrac{\\log(1+x)}x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply L’Hôpital’s rule to the logarithmic quotient.",
+        "ta": "மடக்கை விகிதத்திற்கு லோபிதாலின் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "\\lim_{x\\to0^+}\\log g(x)",
+          "=\\lim_{x\\to0^+}\\dfrac{1}{1+x}=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the continuity of the exponential function.",
+        "ta": "அடுக்குக்குறிச் சார்பின் தொடர்ச்சியைப் பயன்படுத்துக.",
+        "math": [
+          "\\lim_{x\\to0^+}g(x)=e^1=e"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.44": {
+    "diagram": null,
+    "planEn": "An unbounded base raised to an exponent approaching zero is indeterminate. Take natural logarithms and use the infinity-over-infinity version of L’Hôpital’s rule.",
+    "planTa": "முடிவிலியை நெருங்கும் அடிமானம் பூச்சியத்தை நெருங்கும் அடுக்குடன் தேறப்பெறா வடிவம். இயல் மடக்கை எடுத்து முடிவிலி வகு முடிவிலிக்குரிய லோபிதாலின் விதியைப் பயன்படுத்துக.",
+    "checkEn": "Dividing «\\dfrac{x}{1+2x}» by x gives «\\dfrac{1}{\\frac1x+2}», confirming the logarithmic limit «\\dfrac12».",
+    "checkTa": "«\\dfrac{x}{1+2x}»-இன் தொகுதியையும் பகுதியையும் x-ஆல் வகுத்தால் «\\dfrac{1}{\\frac1x+2}» கிடைக்கும். மடக்கை எல்லை «\\dfrac12».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Define the positive power and take its logarithm.",
+        "ta": "மிகை அடுக்குச் சார்பை வரையறுத்து மடக்கை எடுக்க.",
+        "math": [
+          "g(x)=(1+2x)^{1/(2\\log x)}",
+          "\\log g(x)=\\dfrac{\\log(1+2x)}{2\\log x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate numerator and denominator and evaluate the simplified ratio.",
+        "ta": "தொகுதி, பகுதியை வகையிட்டுச் சுருக்கிய விகிதத்தை மதிப்பிடுக.",
+        "math": [
+          "\\lim_{x\\to\\infty}\\log g(x)",
+          "=\\lim_{x\\to\\infty}\\dfrac{2/(1+2x)}{2/x}",
+          "=\\lim_{x\\to\\infty}\\dfrac{x}{1+2x}=\\dfrac12"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Exponentiate the limit using continuity.",
+        "ta": "தொடர்ச்சியைப் பயன்படுத்தி அடுக்குக்குறி எடுக்க.",
+        "math": [
+          "\\lim_{x\\to\\infty}g(x)=e^{1/2}=\\sqrt e"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.45": {
+    "diagram": null,
+    "planEn": "Near 1 the base x is positive, so natural logarithms are valid on either side. Taking logs changes the indeterminate power into a zero-over-zero quotient.",
+    "planTa": "1 அருகில் x மிகை; எனவே இருபுறமும் இயல் மடக்கை எடுக்கலாம். மடக்கை எடுத்தால் தேறப்பெறா அடுக்கு பூச்சியம் வகு பூச்சியம் விகிதமாக மாறுகிறது.",
+    "checkEn": "The minus sign in the exponent denominator «1-x» is essential: replacing it by «x-1» would change the limit to e.",
+    "checkTa": "அடுக்கின் பகுதியான «1-x»-இன் எதிர்க்குறி முக்கியம். அதை «x-1» என மாற்றினால் எல்லை e ஆக மாறும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Define the function and take its logarithm.",
+        "ta": "சார்பை வரையறுத்து மடக்கை எடுக்க.",
+        "math": [
+          "g(x)=x^{1/(1-x)}",
+          "\\log g(x)=\\dfrac{\\log x}{1-x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply L’Hôpital’s rule and evaluate the logarithmic limit.",
+        "ta": "லோபிதாலின் விதியைப் பயன்படுத்தி மடக்கை எல்லையை மதிப்பிடுக.",
+        "math": [
+          "\\lim_{x\\to1}\\log g(x)=\\lim_{x\\to1}\\dfrac{1/x}{-1}",
+          "=-1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Exponentiate the result.",
+        "ta": "முடிவிற்கு அடுக்குக்குறி எடுக்க.",
+        "math": [
+          "\\lim_{x\\to1}g(x)=e^{-1}=\\dfrac1e"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.46": {
+    "diagram": null,
+    "planEn": "The sign of the first derivative determines whether the function increases or decreases on an interval. Here the derivative is linear, and its sign follows the sign of x.",
+    "planTa": "முதல் வகைக்கெழுவின் குறி சார்பு ஓர் இடைவெளியில் ஏறுகிறதா இறங்குகிறதா என்பதைத் தீர்மானிக்கிறது. இங்கு வகைக்கெழுவின் குறி x-ன் குறியைப் பொறுத்தது.",
+    "checkEn": "The derivative vanishes at «x=0», but zero is not in either specified open interval. The sign is strict on both intervals.",
+    "checkTa": "«x=0»-இல் வகைக்கெழு பூச்சியம்; ஆனால் அது கொடுக்கப்பட்ட இரு திறந்த இடைவெளிகளிலும் இல்லை. இரண்டிலும் குறி கண்டிப்பானது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the function.",
+        "ta": "சார்பை வகையிடுக.",
+        "math": [
+          "f'(x)=2x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check the positive derivative in the first interval; conclude strictly increasing.",
+        "ta": "முதல் இடைவெளியில் வகைக்கெழு மிகை; எனவே திட்டமாக ஏறும்.",
+        "math": [
+          "2<x<7\\implies f'(x)=2x>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check the negative derivative in the second interval; conclude strictly decreasing.",
+        "ta": "இரண்டாம் இடைவெளியில் வகைக்கெழு குறை; எனவே திட்டமாக இறங்கும்.",
+        "math": [
+          "-2<x<0\\implies f'(x)=2x<0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.47": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2026",
+      "question": "26",
+      "marks": 2
+    },
+    "planEn": "Differentiate the polynomial. To prove strict increase on the specified interval, show the derivative is positive at every point of that interval.",
+    "planTa": "பல்லுறுப்புக் கோவையை வகையிடுக. கொடுக்கப்பட்ட இடைவெளியில் திட்டமாக ஏறுவதை நிறுவ ஒவ்வொரு புள்ளியிலும் வகைக்கெழு மிகை எனக் காட்டுக.",
+    "checkEn": "In fact the function increases strictly for every «x>1»; the requested interval is contained in that larger interval.",
+    "checkTa": "உண்மையில் «x>1» முழுவதும் சார்பு திட்டமாக ஏறுகிறது. கேட்கப்பட்ட இடைவெளி அதில் அடங்குகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the first derivative.",
+        "ta": "முதல் வகைக்கெழுவைக் காண்க.",
+        "math": [
+          "f'(x)=2x-2=2(x-1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For x>2 the factor x−1 is positive, so apply the increasing-function criterion.",
+        "ta": "x>2 எனில் x−1 மிகை; ஏறும் சார்பின் நிபந்தனையைப் பயன்படுத்துக.",
+        "math": [
+          "x>2\\implies 2(x-1)>0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.48": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2026",
+      "question": "36",
+      "marks": 3
+    },
+    "planEn": "A continuous polynomial on a closed interval attains absolute extrema. Check every interior critical number and both endpoints, then compare the function values.",
+    "planTa": "மூடிய இடைவெளியில் தொடர்ச்சியான பல்லுறுப்புக் கோவை மீப்பெரு மற்றும் மீச்சிறு மதிப்புகளை அடையும். உள் நிலை எண்கள் மற்றும் இரு முனைகளிலும் சார்பு மதிப்புகளைக் கணக்கிட்டு ஒப்பிடுக.",
+    "checkEn": "The candidate values are 9, 20, «-7» and 4. The largest and smallest are achieved inside the interval, not at the endpoints.",
+    "checkTa": "மதிப்புகள் 9, 20, «-7», 4. மிகப்பெரிய மற்றும் மிகச்சிறிய மதிப்புகள் இடைவெளியின் உட்புறத்தில் கிடைக்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate and find all interior critical numbers.",
+        "ta": "வகையிட்டு அனைத்து உள் நிலை எண்களையும் காண்க.",
+        "math": [
+          "f'(x)=6x^2+6x-12",
+          "=6(x+2)(x-1)",
+          "f'(x)=0\\implies x=-2,1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the function at both endpoints and both critical numbers.",
+        "ta": "இரு முனைகளிலும் இரு நிலை எண்களிலும் சார்பை மதிப்பிடுக.",
+        "math": [
+          "f(-3)=-54+27+36=9",
+          "f(-2)=-16+12+24=20",
+          "f(1)=2+3-12=-7",
+          "f(2)=16+12-24=4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compare the four values to identify absolute extrema.",
+        "ta": "நான்கு மதிப்புகளையும் ஒப்பிட்டு மீப்பெரு, மீச்சிறு அறுதிகளைக் காண்க.",
+        "math": [
+          "\\max f=20\\quad(x=-2)",
+          "\\min f=-7\\quad(x=1)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.49": {
+    "diagram": null,
+    "planEn": "Use the closed-interval method: find interior critical numbers and compare their function values with those at both endpoints.",
+    "planTa": "மூடிய இடைவெளி முறையைப் பயன்படுத்துக: உள் நிலை எண்களைக் கண்டு அவற்றின் சார்பு மதிப்புகளை இரு முனை மதிப்புகளுடன் ஒப்பிடுக.",
+    "checkEn": "Cosine is bounded between «-1» and 1, so multiplying by 3 confirms that neither «-3» nor 3 can be exceeded.",
+    "checkTa": "கொசைன் «-1», 1 இடையே உள்ளது; 3-ஆல் பெருக்கினால் «-3», 3 ஆகிய வரம்புகளைத் தாண்ட முடியாது என்பது உறுதியாகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate and find the interior critical number.",
+        "ta": "வகையிட்டு உள் நிலை எண்ணைக் காண்க.",
+        "math": [
+          "f'(x)=-3\\sin x",
+          "f'(x)=0\\implies x=\\pi\\in(0,2\\pi)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate at the interior point and both endpoints.",
+        "ta": "உள் புள்ளியிலும் இரு முனைகளிலும் மதிப்பிடுக.",
+        "math": [
+          "f(0)=3,\\quad f(\\pi)=-3",
+          "f(2\\pi)=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compare the values; give every point where the extrema occur.",
+        "ta": "மதிப்புகளை ஒப்பிட்டு அறுதிகள் கிடைக்கும் அனைத்துப் புள்ளிகளையும் எழுதுக.",
+        "math": [
+          "\\max f=3\\quad(x=0,2\\pi)",
+          "\\min f=-3\\quad(x=\\pi)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.50": {
+    "diagram": null,
+    "planEn": "Factor the derivative to locate the stationary number. Use the derivative sign on either side to determine monotonicity and the type of local extremum.",
+    "planTa": "நிலையான எண்ணைக் காண வகைக்கெழுவைக் காரணிப்படுத்துக. இருபுற வகைக்கெழுக் குறிகளால் ஓரியல்பையும் இடஞ்சார்ந்த அறுதி வகையையும் தீர்மானிக்க.",
+    "checkEn": "Completing the square gives «f(x)=(x-2)^2\\ge0», confirming that the local minimum is also an absolute minimum. There is no local maximum.",
+    "checkTa": "முழு வர்க்கமாக மாற்ற «f(x)=(x-2)^2\\ge0». ஆகவே இடஞ்சார்ந்த சிறுமம் மீச்சிறு சிறுமமும் ஆகும். இடஞ்சார்ந்த பெருமம் இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate and solve the stationary equation.",
+        "ta": "வகையிட்டு நிலையான எண்ணைக் காண்க.",
+        "math": [
+          "f'(x)=2x-4=2(x-2)",
+          "f'(x)=0\\implies x=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Determine the sign and monotonicity on both intervals.",
+        "ta": "இரு இடைவெளிகளின் குறியையும் ஓரியல்பையும் காண்க.",
+        "math": [
+          "x<2\\implies f'(x)<0",
+          "x>2\\implies f'(x)>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The sign changes from negative to positive; evaluate the local minimum.",
+        "ta": "குறை குறியிலிருந்து மிகை குறிக்கு மாறுவதால் இடஞ்சார்ந்த சிறுமத்தை மதிப்பிடுக.",
+        "math": [
+          "f(2)=4-8+4=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.51": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "A critical number need not have zero derivative. The real cube root exists for negative and positive x, and f is defined at zero even though its derivative is not. Test the signs on both sides of zero.",
+    "planTa": "ஒரு நிலை எண்ணில் வகைக்கெழு பூச்சியமாக இருக்க வேண்டியதில்லை. மெய் கனமூலம் குறை, மிகை x-க்கும் உண்டு; பூச்சியத்தில் சார்பு வரையறுக்கப்பட்டாலும் வகைக்கெழு இல்லை. இருபுறக் குறிகளைச் சோதிக்க.",
+    "checkEn": "Since «x^{2/3}» is the square of the real cube root, it is nonnegative and vanishes at zero. The cusp is a genuine minimum, not a stationary point.",
+    "checkTa": "«x^{2/3}» என்பது மெய் கனமூலத்தின் வர்க்கம்; குறையற்றது, பூச்சியத்தில் பூச்சியம். கூர்முனை உண்மையான சிறுமம்; நிலையான புள்ளி அல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the derivative where x is nonzero and identify the critical number.",
+        "ta": "x பூச்சியமற்றபோது வகைக்கெழுவைக் கண்டு நிலை எண்ணை அடையாளம் காண்க.",
+        "math": [
+          "f'(x)=\\dfrac{2}{3\\sqrt[3]x}\\quad(x\\ne0)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The derivative is negative on the left and positive on the right; infer the monotonic intervals.",
+        "ta": "இடப்புறத்தில் வகைக்கெழு குறை; வலப்புறத்தில் மிகை. ஓரியல்பு இடைவெளிகளைத் தீர்மானிக்க.",
+        "math": [
+          "x<0\\implies f'(x)<0",
+          "x>0\\implies f'(x)>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The continuous function has a local minimum at the cusp, and no local maximum.",
+        "ta": "தொடர்ச்சிச் சார்பு கூர்முனையில் இடஞ்சார்ந்த சிறுமம் அடையும்; இடஞ்சார்ந்த பெருமம் இல்லை.",
+        "math": [
+          "f(0)=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.52": {
+    "diagram": null,
+    "planEn": "Differentiate the function and use the range of cosine to establish monotonicity. Check the derivative on both sides of each stationary point rather than assuming that a zero derivative implies an extremum.",
+    "planTa": "சார்பை வகையிட்டு கொசைனின் மதிப்பு வரம்பால் ஓரியல்பை நிறுவுக. வகைக்கெழு பூச்சியம் எனில் அறுதி எனக் கருதாமல் ஒவ்வொரு நிலையான புள்ளியின் இருபுறக் குறிகளையும் காண்க.",
+    "checkEn": "The derivative is nonnegative and is positive except at isolated points. Every nontrivial interval contains a subinterval of positive derivative, so the function is even strictly increasing and has no local extrema.",
+    "checkTa": "வகைக்கெழு குறையற்றது; தனித்த புள்ளிகளைத் தவிர மிகை. நீளமுள்ள ஒவ்வொரு இடைவெளியிலும் மிகை வகைக்கெழு கொண்ட துணை இடைவெளி உண்டு; ஆகவே சார்பு திட்டமாக ஏறும், இடஞ்சார்ந்த அறுதி இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the derivative and use the upper bound of cosine.",
+        "ta": "வகைக்கெழுவைக் கண்டு கொசைனின் மேல்வரம்பைப் பயன்படுத்துக.",
+        "math": [
+          "f'(x)=1-\\cos x\\ge0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Identify where the derivative is zero.",
+        "ta": "வகைக்கெழு பூச்சியமாகும் புள்ளிகளைக் காண்க.",
+        "math": [
+          "f'(x)=0\\iff x=2n\\pi,\\quad n\\in\\mathbb Z"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The derivative is positive on both sides of each such point. Conclude increasing on the real line with no local extrema.",
+        "ta": "ஒவ்வொரு புள்ளியின் இருபுறமும் வகைக்கெழு மிகை. மெய்யெண் கோட்டில் ஏறுகிறது; இடஞ்சார்ந்த அறுதி இல்லை.",
+        "math": []
+      }
+    ]
+  },
+  "g12-ch7-example-7.53": {
+    "diagram": null,
+    "planEn": "The logarithm restricts the domain to «x>-1». Differentiate the logarithm and the rational term; the squared denominator is positive, so only the numerator controls the sign.",
+    "planTa": "மடக்கையால் சார்பகம் «x>-1». மடக்கையையும் விகிதமுறு உறுப்பையும் வகையிடுக; வர்க்கப் பகுதி மிகை என்பதால் தொகுதி மட்டுமே குறியைத் தீர்மானிக்கிறது.",
+    "checkEn": "The sign switches from negative to positive at zero; the minimum is zero and no local maximum occurs.",
+    "checkTa": "பூச்சியத்தில் குறை குறியிலிருந்து மிகை குறிக்கு மாறுகிறது; சிறுமம் பூச்சியம். இடஞ்சார்ந்த பெருமம் இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the quotient rule and simplify the derivative.",
+        "ta": "வகுத்தல் விதியைப் பயன்படுத்தி வகைக்கெழுவைச் சுருக்குக.",
+        "math": [
+          "f'(x)=\\dfrac1{1+x}-\\dfrac{1+x-x}{(1+x)^2}",
+          "=\\dfrac{x}{(1+x)^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Identify the stationary point and derivative signs in the valid domain.",
+        "ta": "சார்பகத்தில் நிலையான புள்ளியையும் வகைக்கெழுக் குறிகளையும் காண்க.",
+        "math": [
+          "-1<x<0\\implies f'(x)<0",
+          "f'(0)=0",
+          "x>0\\implies f'(x)>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Conclude decreasing on (−1,0), increasing on (0,∞), and find the local minimum.",
+        "ta": "(−1,0)-இல் இறங்கும், (0,∞)-இல் ஏறும்; இடஞ்சார்ந்த சிறுமத்தைக் காண்க.",
+        "math": [
+          "f(0)=\\log1-0=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.54": {
+    "diagram": null,
+    "planEn": "Work only with «x>0» because of «\\log x». Use the product rule and solve the logarithmic stationary equation; its sign follows the monotonicity of the logarithm.",
+    "planTa": "«\\log x» காரணமாக «x>0» மட்டும் கொள்ளுக. பெருக்கல் விதியால் வகையிட்டு மடக்கைச் சமன்பாட்டைத் தீர்க்க; குறி மடக்கையின் ஏறும் தன்மையால் கிடைக்கும்.",
+    "checkEn": "The second derivative is «\\dfrac1x>0» throughout the domain, independently confirming the minimum at «e^{-4}».",
+    "checkTa": "சார்பகம் முழுவதும் இரண்டாம் வகைக்கெழு «\\dfrac1x>0»; இது «e^{-4}»-இல் சிறுமத்தைத் தனியாக உறுதி செய்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the product and linear term.",
+        "ta": "பெருக்கல் உறுப்பையும் நேரியல் உறுப்பையும் வகையிடுக.",
+        "math": [
+          "f'(x)=\\log x+1+3=\\log x+4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set the derivative to zero and find the valid stationary number.",
+        "ta": "வகைக்கெழுவைப் பூச்சியமாக்கி சார்பகத்திலுள்ள நிலை எண்ணைக் காண்க.",
+        "math": [
+          "\\log x=-4\\implies x=e^{-4}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the signs on either side to determine monotonicity.",
+        "ta": "இருபுறக் குறிகளால் ஓரியல்பைத் தீர்மானிக்க.",
+        "math": [
+          "0<x<e^{-4}\\implies f'(x)<0",
+          "x>e^{-4}\\implies f'(x)>0"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "The first derivative changes from negative to positive. Evaluate the minimum value.",
+        "ta": "முதல் வகைக்கெழு குறையிலிருந்து மிகைக்கு மாறுகிறது. சிறும மதிப்பைக் காண்க.",
+        "math": [
+          "f(e^{-4})=-4e^{-4}+3e^{-4}",
+          "=-e^{-4}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.55": {
+    "diagram": null,
+    "planEn": "The denominator is positive for all real x. Differentiation gives a numerator whose sign is opposite to the sign of x. Use this to identify both monotonic intervals and the extremum.",
+    "planTa": "மெய் x அனைத்திற்கும் பகுதி மிகை. வகையிடும்போது தொகுதியின் குறி x-ன் குறிக்கு எதிரானது. இதனால் ஓரியல்பு இடைவெளிகளையும் அறுதியையும் காண்க.",
+    "checkEn": "The original function is positive and at most 1 because «1+x^2\\ge1»; this independently confirms the maximum at zero.",
+    "checkTa": "«1+x^2\\ge1» என்பதால் மூலச் சார்பு மிகை; அதிகபட்சம் 1. இது பூச்சியத்திலுள்ள பெருமத்தை உறுதிசெய்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate and solve the zero-derivative equation.",
+        "ta": "வகையிட்டு பூச்சிய வகைக்கெழுச் சமன்பாட்டைத் தீர்க்க.",
+        "math": [
+          "f'(x)=-\\dfrac{2x}{(1+x^2)^2}",
+          "f'(x)=0\\implies x=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check the signs; the function increases on the left and decreases on the right.",
+        "ta": "குறிகளைச் சோதிக்க; இடப்புறம் ஏறுகிறது, வலப்புறம் இறங்குகிறது.",
+        "math": [
+          "x<0\\implies f'(x)>0",
+          "x>0\\implies f'(x)<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the local maximum at the stationary point.",
+        "ta": "நிலையான புள்ளியில் இடஞ்சார்ந்த பெருமத்தை மதிப்பிடுக.",
+        "math": [
+          "f(0)=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.56": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "The quotient rule produces a squared positive denominator and numerator «1-x^2». Its zeros divide the real line into three sign intervals. Use sign changes to classify both extrema.",
+    "planTa": "வகுத்தல் விதியால் மிகை வர்க்கப் பகுதியும் «1-x^2» என்ற தொகுதியும் கிடைக்கும். அதன் பூச்சியங்கள் மெய் எண் கோட்டை மூன்று குறி இடைவெளிகளாகப் பிரிக்கின்றன. குறி மாற்றங்களால் இரு அறுதிகளையும் வகைப்படுத்துக.",
+    "checkEn": "The function is odd, so its extremum values at «-1» and 1 have equal magnitudes and opposite signs. The graph confirms both turning points.",
+    "checkTa": "சார்பு ஒற்றைச் சார்பு; «-1», 1-இல் அறுதி மதிப்புகளின் தனிமதிப்புகள் சமம், குறிகள் எதிரானவை. வரைபடம் இரு திருப்புப் புள்ளிகளையும் உறுதி செய்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate using the quotient rule.",
+        "ta": "வகுத்தல் விதியால் வகையிடுக.",
+        "math": [
+          "f'(x)=\\dfrac{1+x^2-2x^2}{(1+x^2)^2}",
+          "=\\dfrac{1-x^2}{(1+x^2)^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve the stationary equation.",
+        "ta": "நிலையான எண்களுக்கான சமன்பாட்டைத் தீர்க்க.",
+        "math": [
+          "1-x^2=0\\implies x=\\pm1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check the signs in all three open intervals.",
+        "ta": "மூன்று திறந்த இடைவெளிகளிலும் குறிகளைச் சோதிக்க.",
+        "math": [
+          "x<-1\\implies f'(x)<0",
+          "-1<x<1\\implies f'(x)>0",
+          "x>1\\implies f'(x)<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At x=−1 the sign changes from negative to positive; find the local minimum.",
+        "ta": "x=−1-இல் குறையிலிருந்து மிகைக்கு மாறுகிறது; இடஞ்சார்ந்த சிறுமத்தைக் காண்க.",
+        "math": [
+          "f(-1)=-\\dfrac12"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At x=1 the sign changes from positive to negative; find the local maximum.",
+        "ta": "x=1-இல் மிகையிலிருந்து குறைக்கு மாறுகிறது; இடஞ்சார்ந்த பெருமத்தைக் காண்க.",
+        "math": [
+          "f(1)=\\dfrac12"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.57": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "The second derivative tells which way the curve bends. Factor it to locate possible inflection numbers, test the sign in each interval, then substitute into the original function to obtain the actual points.",
+    "planTa": "இரண்டாம் வகைக்கெழு வளைவரையின் குழிவுத் திசையைத் தருகிறது. காரணிப்படுத்தி வளைவு மாற்றத்திற்கான எண்களைக் கண்டு, இடைவெளிகளில் குறியைச் சோதித்து, மூலச் சார்பில் பிரதியிட்டுப் புள்ளிகளைக் காண்க.",
+    "checkEn": "The figure represents the second derivative, not the original quartic. Its roots are 1 and 3. The original curve changes concavity at both numbers.",
+    "checkTa": "படம் மூல நான்காம்படிச் சார்பை அல்ல, இரண்டாம் வகைக்கெழுவைக் குறிக்கிறது. அதன் மூலங்கள் 1, 3. மூல வளைவரை இரண்டிலும் குழிவை மாற்றுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate by the product rule and factor the first derivative.",
+        "ta": "பெருக்கல் விதியால் வகையிட்டு முதல் வகைக்கெழுவைக் காரணிப்படுத்துக.",
+        "math": [
+          "f'(x)=3(x-1)^2(x-5)+(x-1)^3",
+          "=4(x-1)^2(x-4)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate again and simplify.",
+        "ta": "மீண்டும் வகையிட்டுச் சுருக்குக.",
+        "math": [
+          "f''(x)=8(x-1)(x-4)+4(x-1)^2",
+          "=12(x-1)(x-3)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set the second derivative to zero.",
+        "ta": "இரண்டாம் வகைக்கெழுவைப் பூச்சியமாக்குக.",
+        "math": [
+          "f''(x)=0\\implies x=1,3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check signs: positive means concave up, negative means concave down.",
+        "ta": "குறிகளைச் சோதிக்க: மிகை மேல்நோக்கிக் குழிவு, குறை கீழ்நோக்கிக் குழிவு.",
+        "math": [
+          "x<1\\ \\text{or}\\ x>3:\\ f''(x)>0",
+          "1<x<3:\\ f''(x)<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The concavity changes at both roots; evaluate the original function.",
+        "ta": "இரு மூலங்களிலும் குழிவு மாறுகிறது; மூலச் சார்பின் மதிப்புகளைக் காண்க.",
+        "math": [
+          "f(1)=0,\\quad f(3)=2^3(-2)=-16",
+          "(1,0),\\ (3,-16)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.58": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Differentiate twice. The sign of sine is constant between successive multiples of pi. Use the period 2 pi to describe all such intervals, including negative x.",
+    "planTa": "இருமுறை வகையிடுக. பை மடங்குகளுக்கு இடையில் சைனின் குறி மாறாது. 2 பை காலஅளவைக் கொண்டு குறை x உட்பட அனைத்து இடைவெளிகளையும் எழுதுக.",
+    "checkEn": "The second derivative changes sign at every integer multiple of pi. The original curve passes through height 3 at each of these points.",
+    "checkTa": "பையின் ஒவ்வொரு முழு எண் மடங்கிலும் இரண்டாம் வகைக்கெழுக் குறி மாறுகிறது. மூல வளைவரையின் உயரம் இப்புள்ளிகளில் 3.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the first and second derivatives.",
+        "ta": "முதல் மற்றும் இரண்டாம் வகைக்கெழுக்களைக் காண்க.",
+        "math": [
+          "y'=\\cos x,\\quad y''=-\\sin x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Locate the possible concavity changes.",
+        "ta": "குழிவு மாறக்கூடிய இடங்களைக் காண்க.",
+        "math": [
+          "y''=0\\implies x=n\\pi,\\ n\\in\\mathbb Z"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Identify every downward-concave interval.",
+        "ta": "கீழ்நோக்கிக் குழிவுள்ள அனைத்து இடைவெளிகளையும் காண்க.",
+        "math": [
+          "2n\\pi<x<(2n+1)\\pi",
+          "\\sin x>0\\implies y''<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Identify every upward-concave interval.",
+        "ta": "மேல்நோக்கிக் குழிவுள்ள அனைத்து இடைவெளிகளையும் காண்க.",
+        "math": [
+          "(2n+1)\\pi<x<(2n+2)\\pi",
+          "\\sin x<0\\implies y''>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the inflection points using the original curve.",
+        "ta": "மூல வளைவரையிலிருந்து வளைவு மாற்றுப் புள்ளிகளைக் காண்க.",
+        "math": [
+          "y(n\\pi)=3,\\quad (n\\pi,3),\\ n\\in\\mathbb Z"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.59": {
+    "diagram": null,
+    "planEn": "Find the only stationary number by setting the first derivative to zero. Use the second derivative there to decide whether it is a minimum or maximum.",
+    "planTa": "முதல் வகைக்கெழுவைப் பூச்சியமாக்கி ஒரே நிலை எண்ணைக் காண்க. அந்த இடத்தில் இரண்டாம் வகைக்கெழுவால் சிறுமமா பெருமமா எனத் தீர்மானிக்க.",
+    "checkEn": "The first derivative is negative before «-2» and positive afterwards, independently confirming a minimum. There is no other stationary number.",
+    "checkTa": "«-2»-க்கு முன் முதல் வகைக்கெழு குறை; பின்னர் மிகை. இது சிறுமத்தை உறுதி செய்கிறது. வேறு நிலை எண் இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate and solve for the stationary number.",
+        "ta": "வகையிட்டு நிலை எண்ணைத் தீர்க்க.",
+        "math": [
+          "f'(x)=4x^3+32",
+          "f'(x)=0\\implies x^3=-8\\implies x=-2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the second derivative test.",
+        "ta": "இரண்டாம் வகைக்கெழுச் சோதனையைப் பயன்படுத்துக.",
+        "math": [
+          "f''(x)=12x^2",
+          "f''(-2)=48>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the local minimum using the original function.",
+        "ta": "மூலச் சார்பில் இடஞ்சார்ந்த சிறுமத்தை மதிப்பிடுக.",
+        "math": [
+          "f(-2)=16-64=-48"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.60": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "The second derivative test classifies the stationary points at «-1» and 1, but a zero second derivative at 0 is inconclusive. At that point use the sign change of the first derivative instead.",
+    "planTa": "«-1», 1 ஆகிய நிலைப்புள்ளிகளை இரண்டாம் வகைக்கெழுச் சோதனை வகைப்படுத்தும். 0-இல் இரண்டாம் வகைக்கெழு பூச்சியம் என்பதால் முடிவு பெற முடியாது; அங்கு முதல் வகைக்கெழுக் குறி மாற்றத்தைப் பயன்படுத்துக.",
+    "checkEn": "The polynomial is even. It has equal minima at opposite points and a local maximum at zero. Zero second derivative alone does not establish an inflection point or an extremum.",
+    "checkTa": "பல்லுறுப்புக் கோவை இரட்டைச் சார்பு. எதிரெதிர் புள்ளிகளில் சம சிறுமங்களும் பூச்சியத்தில் இடஞ்சார்ந்த பெருமமும் உள்ளன. இரண்டாம் வகைக்கெழு பூச்சியம் என்பது மட்டும் அறுதியையோ வளைவு மாற்றத்தையோ நிறுவாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate and factor to find all stationary numbers.",
+        "ta": "வகையிட்டுக் காரணிப்படுத்தி அனைத்து நிலை எண்களையும் காண்க.",
+        "math": [
+          "f'(x)=24x^5-24x^3",
+          "=24x^3(x-1)(x+1)",
+          "x=-1,0,1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the second derivative and evaluate it at the outer stationary points.",
+        "ta": "இரண்டாம் வகைக்கெழுவைக் கண்டு வெளிப்புற நிலைப்புள்ளிகளில் மதிப்பிடுக.",
+        "math": [
+          "f''(x)=120x^4-72x^2",
+          "f''(\\pm1)=48>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The two outer points are minima; evaluate their values.",
+        "ta": "இரு வெளிப்புறப் புள்ளிகளும் சிறுமங்கள்; மதிப்புகளைக் காண்க.",
+        "math": [
+          "f(-1)=f(1)=4-6=-2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At zero the second derivative is zero; check the first derivative signs.",
+        "ta": "பூச்சியத்தில் இரண்டாம் வகைக்கெழு பூச்சியம்; முதல் வகைக்கெழுக் குறிகளைச் சோதிக்க.",
+        "math": [
+          "f''(0)=0",
+          "-1<x<0:\\ f'(x)>0",
+          "0<x<1:\\ f'(x)<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The change from positive to negative gives the local maximum.",
+        "ta": "மிகையிலிருந்து குறைக்கு மாறுவதால் இடஞ்சார்ந்த பெருமம்.",
+        "math": [
+          "f(0)=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.61": {
+    "diagram": null,
+    "planEn": "The linear constraint allows the two-variable expression to be written in terms of x alone. Differentiate the resulting polynomial and recover y from the constraint after classifying the extrema.",
+    "planTa": "நேரியல் கட்டுப்பாட்டால் இருமாறிக் கோவையை x மட்டும் கொண்ட சார்பாக மாற்றலாம். பல்லுறுப்பை வகையிட்டு அறுதிகளை வகைப்படுத்தியபின் கட்டுப்பாட்டிலிருந்து y-ஐக் காண்க.",
+    "checkEn": "The product squared is always nonnegative, so the two zero values are absolute minima. The value 625 is local, not an absolute maximum over the unrestricted line.",
+    "checkTa": "பெருக்கலின் வர்க்கம் குறையற்றது; இரண்டு பூச்சிய மதிப்புகளும் மீச்சிறு சிறுமங்கள். கட்டுப்பாடற்ற முழுக் கோட்டில் 625 இடஞ்சார்ந்த பெருமம் மட்டுமே.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the constraint to express the function in one variable.",
+        "ta": "கட்டுப்பாட்டால் சார்பை ஒரு மாறியில் எழுதுக.",
+        "math": [
+          "y=10-x",
+          "F(x)=x^2(10-x)^2",
+          "=x^4-20x^3+100x^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find and factor the derivative.",
+        "ta": "வகைக்கெழுவைக் கண்டு காரணிப்படுத்துக.",
+        "math": [
+          "F'(x)=4x^3-60x^2+200x",
+          "=4x(x-5)(x-10)",
+          "x=0,5,10"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the second derivative test at all three points.",
+        "ta": "மூன்று புள்ளிகளிலும் இரண்டாம் வகைக்கெழுச் சோதனையைப் பயன்படுத்துக.",
+        "math": [
+          "F''(x)=12x^2-120x+200",
+          "F''(0)=F''(10)=200>0",
+          "F''(5)=-100<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Recover the two minimum points and their values.",
+        "ta": "இரு சிறுமப் புள்ளிகளையும் மதிப்புகளையும் காண்க.",
+        "math": [
+          "(0,10),\\ (10,0):\\ F=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Recover the local maximum point and value.",
+        "ta": "இடஞ்சார்ந்த பெருமப் புள்ளியையும் மதிப்பையும் காண்க.",
+        "math": [
+          "x=5,\\ y=5",
+          "F(5)=5^2\\cdot5^2=625"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.62": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Cutting a square of side x at every corner reduces each base dimension by 2x and creates height x. A real box requires x strictly between 0 and 6. Maximize volume on that feasible interval.",
+    "planTa": "ஒவ்வொரு மூலையிலும் x பக்கமுள்ள சதுரத்தை வெட்டினால் அடிப்பகுதியின் ஒவ்வொரு பக்கமும் 2x குறைகிறது; உயரம் x ஆகிறது. உண்மையான பெட்டிக்கு «0<x<6» தேவை. இவ்விடைவெளியில் கன அளவைப் பெருமமாக்குக.",
+    "checkEn": "At the endpoints «x=0» and «x=6» the volume would be zero, so neither is a usable box. At «x=2» the dimensions are 8 by 8 by 2.",
+    "checkTa": "«x=0», «x=6» ஆகிய முனைகளில் கன அளவு பூச்சியம்; பெட்டி உருவாகாது. «x=2»-இல் அளவுகள் 8, 8, 2.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Define the cut size and the resulting dimensions.",
+        "ta": "வெட்டின் அளவையும் கிடைக்கும் பரிமாணங்களையும் வரையறுக்க.",
+        "math": [
+          "0<x<6",
+          "l=w=12-2x,\\quad h=x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the volume as a function of the cut size.",
+        "ta": "வெட்டு அளவின் சார்பாக கன அளவை எழுதுக.",
+        "math": [
+          "V(x)=x(12-2x)^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate and factor the result.",
+        "ta": "வகையிட்டு முடிவைக் காரணிப்படுத்துக.",
+        "math": [
+          "V'(x)=(12-2x)^2-4x(12-2x)",
+          "=(12-2x)(12-6x)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the feasible critical point and verify the sign change.",
+        "ta": "பொருந்தும் நிலைப்புள்ளியைக் கண்டு குறி மாற்றத்தை உறுதிசெய்க.",
+        "math": [
+          "V'(x)=0\\implies x=2,6",
+          "0<x<2:\\ V'>0",
+          "2<x<6:\\ V'<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the maximum volume and give the cut size.",
+        "ta": "பெரும கன அளவையும் வெட்டின் அளவையும் காண்க.",
+        "math": [
+          "V(2)=2(12-4)^2=128\\ \\text{units}^3",
+          "x=2\\ \\text{units}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.63": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Parameterize every point of the unit circle by cosine and sine. Minimize and maximize squared distance instead of distance itself; this includes the whole circle without dividing by a coordinate that might be zero.",
+    "planTa": "அலகு வட்டத்தின் ஒவ்வொரு புள்ளியையும் கொசைன், சைன் மூலம் துணையலகு வடிவில் எழுதுக. தொலைவின் வர்க்கத்தைச் சிறுமமாகவும் பெருமமாகவும் காண்க; பூச்சிய ஆயத்தால் வகுக்காமல் முழு வட்டத்தையும் இது உள்ளடக்குகிறது.",
+    "checkEn": "The point «(1,1)» lies at distance «\\sqrt2» from the origin, and the radius is 1. The nearest and farthest distances are therefore «\\sqrt2-1» and «\\sqrt2+1» along the same line.",
+    "checkTa": "«(1,1)» ஆதியிலிருந்து «\\sqrt2» தொலைவில் உள்ளது; ஆரம் 1. எனவே ஒரே கோட்டில் அருகிய மற்றும் தொலைவான தூரங்கள் «\\sqrt2-1», «\\sqrt2+1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Represent the point on the circle and define squared distance.",
+        "ta": "வட்டப் புள்ளியைத் துணையலகால் எழுதி தொலைவின் வர்க்கத்தை வரையறுக்க.",
+        "math": [
+          "(x,y)=(\\cos t,\\sin t)",
+          "D=(x-1)^2+(y-1)^2",
+          "=3-2(\\cos t+\\sin t)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate with respect to the parameter.",
+        "ta": "துணையலகைப் பொறுத்து வகையிடுக.",
+        "math": [
+          "D'(t)=2(\\sin t-\\cos t)",
+          "D'(t)=0\\implies t=\\dfrac\\pi4,\\dfrac{5\\pi}4",
+          "0\\le t<2\\pi"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Classify the two candidates by the second derivative.",
+        "ta": "இரண்டாம் வகைக்கெழுவால் இரு புள்ளிகளையும் வகைப்படுத்துக.",
+        "math": [
+          "D''(t)=2(\\cos t+\\sin t)",
+          "D''(\\pi/4)=2\\sqrt2>0",
+          "D''(5\\pi/4)=-2\\sqrt2<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the nearest point and its distance.",
+        "ta": "மிக அருகிலுள்ள புள்ளியையும் தொலைவையும் காண்க.",
+        "math": [
+          "P=\\left(\\dfrac1{\\sqrt2},\\dfrac1{\\sqrt2}\\right)",
+          "d_{\\min}=\\sqrt{3-2\\sqrt2}=\\sqrt2-1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the farthest point and its distance.",
+        "ta": "மிகத் தொலைவிலுள்ள புள்ளியையும் தொலைவையும் காண்க.",
+        "math": [
+          "Q=\\left(-\\dfrac1{\\sqrt2},-\\dfrac1{\\sqrt2}\\right)",
+          "d_{\\max}=\\sqrt{3+2\\sqrt2}=\\sqrt2+1"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.64": {
+    "diagram": null,
+    "planEn": "Let p be the low-grade price per tonne and 2p the high-grade price, with p positive. On the intended bounded production branch both quantities are nonnegative and «x<10». The printed problem does not explicitly rule out the separate feasible branch «x>10», which must be checked before claiming a global maximum.",
+    "planTa": "குறைந்த தர எஃகின் டன் விலை p, உயர்தரத்தின் விலை 2p என்க; p மிகை. நூல் கருதும் வரம்புள்ள கிளையில் இரு உற்பத்திகளும் குறையற்றவை, «x<10». «x>10» என்ற தனிக் கிளையை வினா வெளிப்படையாக விலக்கவில்லை; மீப்பெரு மதிப்பைக் கூறும் முன் அதையும் சோதிக்க வேண்டும்.",
+    "checkEn": "On the bounded branch the second derivative is negative throughout, so the critical point is its unique maximum. On the other nonnegative-production branch, high-grade output diverges as x approaches 10 from above; without an extra capacity restriction there is no global maximum.",
+    "checkTa": "வரம்புள்ள கிளை முழுவதும் இரண்டாம் வகைக்கெழு குறை; நிலைப்புள்ளி அக்கிளையின் தனித்த பெருமம். மற்ற குறையற்ற உற்பத்திக் கிளையில் x வலப்புறமிருந்து 10-ஐ நெருங்க உயர்தர உற்பத்தி வரம்பின்றி வளரும்; கூடுதல் உற்பத்திக் கட்டுப்பாடு இல்லையெனில் மீப்பெரு மதிப்பு இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Express receipts and simplify using the production relation.",
+        "ta": "உற்பத்தித் தொடர்பால் வருவாயை எழுதிச் சுருக்குக.",
+        "math": [
+          "R=px+2py",
+          "=p\\left(x+2\\dfrac{40-5x}{10-x}\\right)",
+          "=p\\dfrac{80-x^2}{10-x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate and solve the stationary equation.",
+        "ta": "வகையிட்டு நிலைப்புள்ளிச் சமன்பாட்டைத் தீர்க்க.",
+        "math": [
+          "R'(x)=p\\dfrac{x^2-20x+80}{(10-x)^2}",
+          "R'(x)=0\\implies x=10\\pm2\\sqrt5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Select the critical point on the bounded nonnegative-production branch and test it.",
+        "ta": "வரம்புள்ள குறையற்ற உற்பத்திக் கிளையில் நிலைப்புள்ளியைத் தேர்ந்தெடுத்துச் சோதிக்க.",
+        "math": [
+          "0\\le x\\le8",
+          "x_*=10-2\\sqrt5",
+          "R''(x)=-\\dfrac{40p}{(10-x)^3}<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the corresponding high-grade production on that branch.",
+        "ta": "அக்கிளையில் அதற்குரிய உயர்தர உற்பத்தியைப் பெறுக.",
+        "math": [
+          "y_*=\\dfrac{40-5(10-2\\sqrt5)}{2\\sqrt5}",
+          "=5-\\sqrt5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check the other feasible branch. State the textbook optimum conditionally; without excluding x>10 receipts are unbounded.",
+        "ta": "மற்ற பொருந்தும் கிளையைச் சோதிக்க. நூலின் உகந்த மதிப்பை நிபந்தனையுடன் கூறுக; x>10 விலக்கப்படாவிட்டால் வருவாய் வரம்பற்றது.",
+        "math": [
+          "x>10:\\ y=5+\\dfrac{10}{x-10}",
+          "\\lim_{x\\to10^+}R(x)=+\\infty"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.65": {
+    "diagram": null,
+    "planEn": "For a fixed positive area k, the side lengths are positive and one side equals k divided by the other. Express perimeter using one side, differentiate, and prove that the stationary value is a global minimum.",
+    "planTa": "நிலையான மிகை பரப்பு k-க்கு பக்க நீளங்கள் மிகை; ஒரு பக்கம் மற்ற பக்கத்தால் k-ஐ வகுத்த மதிப்பு. சுற்றளவை ஒரு மாறியில் எழுதி வகையிட்டு நிலை மதிப்பு மீச்சிறு சிறுமம் என நிறுவுக.",
+    "checkEn": "The perimeter tends to infinity when x tends to zero or infinity. Strict positivity of the second derivative shows the only stationary number is the global minimizer.",
+    "checkTa": "x பூச்சியத்தையோ முடிவிலியையோ நெருங்க சுற்றளவு முடிவிலியை நெருங்குகிறது. இரண்டாம் வகைக்கெழு எங்கும் மிகை; ஒரே நிலை எண் மீச்சிறு சிறுமத்தைத் தருகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let the side lengths be positive and use the fixed area.",
+        "ta": "பக்க நீளங்கள் மிகை எனக் கொண்டு நிலையான பரப்பைப் பயன்படுத்துக.",
+        "math": [
+          "xy=k>0,\\quad y=\\dfrac{k}{x}",
+          "x>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Express and differentiate the perimeter.",
+        "ta": "சுற்றளவை எழுதி வகையிடுக.",
+        "math": [
+          "P(x)=2\\left(x+\\dfrac{k}{x}\\right)",
+          "P'(x)=2\\left(1-\\dfrac{k}{x^2}\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve the stationary equation and keep the positive root.",
+        "ta": "நிலைச் சமன்பாட்டைத் தீர்த்து மிகை மூலத்தைத் தேர்க.",
+        "math": [
+          "x^2=k\\implies x=\\sqrt k"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Verify strict convexity, establishing the global minimum.",
+        "ta": "கண்டிப்பான மேல்நோக்கிக் குழிவைச் சோதித்து மீச்சிறு சிறுமத்தை நிறுவுக.",
+        "math": [
+          "P''(x)=\\dfrac{4k}{x^3}>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Recover the equal second side and the least perimeter.",
+        "ta": "சமமான இரண்டாம் பக்கத்தையும் குறைந்த சுற்றளவையும் காண்க.",
+        "math": [
+          "y=\\dfrac{k}{\\sqrt k}=\\sqrt k=x",
+          "P_{\\min}=4\\sqrt k"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.66": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "A vertical asymptote is a line approached when the function grows without bound near a finite input. A horizontal asymptote is found from limits at positive and negative infinity. Check both sides of the excluded input.",
+    "planTa": "ஒரு முடிவுற்ற உள்ளீட்டிற்கு அருகில் சார்பின் மதிப்பு வரம்பின்றி வளரும்போது செங்குத்துத் தொலைத்தொடுகோடு கிடைக்கும். மிகை, குறை முடிவிலிகளிலுள்ள எல்லைகள் கிடைமட்டத் தொலைத்தொடுகோட்டைத் தரும். விலக்கப்பட்ட உள்ளீட்டின் இருபுறமும் சோதிக்க.",
+    "checkEn": "Neither axis is crossed by this reciprocal function. Its two branches lie in the first and third quadrants; the graph approaches both axes.",
+    "checkTa": "தலைகீழிச் சார்பு எந்த அச்சையும் வெட்டாது. அதன் இரு கிளைகள் முதல், மூன்றாம் காற்பகுதிகளில் உள்ளன; இரு அச்சுகளையும் நெருங்குகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The domain excludes zero. Evaluate the two one-sided limits at zero.",
+        "ta": "சார்பகத்தில் பூச்சியம் இல்லை. பூச்சியத்தில் இரு ஒருபக்க எல்லைகளைக் காண்க.",
+        "math": [
+          "\\lim_{x\\to0^+}\\dfrac1x=+\\infty",
+          "\\lim_{x\\to0^-}\\dfrac1x=-\\infty",
+          "x=0\\quad\\text{(vertical)}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the limits at infinity and identify the horizontal asymptote.",
+        "ta": "முடிவிலிகளில் எல்லைகளைக் கண்டு கிடைமட்டத் தொலைத்தொடுகோட்டை எழுதுக.",
+        "math": [
+          "\\lim_{x\\to+\\infty}\\dfrac1x=0",
+          "\\lim_{x\\to-\\infty}\\dfrac1x=0",
+          "y=0\\quad\\text{(horizontal)}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.67": {
+    "diagram": null,
+    "figureRequired": true,
+    "historical": {
+      "session": "March 2025",
+      "question": "25",
+      "marks": 2
+    },
+    "planEn": "The numerator has degree two and the denominator degree one, so divide to express the function as a linear polynomial plus a remainder. If the remainder tends to zero at both infinities, the line is the slant asymptote.",
+    "planTa": "தொகுதியின் படி இரண்டு, பகுதியின் படி ஒன்று. வகுத்து சார்பை நேரியல் கோவையும் மீதியும் கொண்ட வடிவில் எழுதுக. இரு முடிவிலிகளிலும் மீதி பூச்சியத்தை நெருங்கினால் அக்கோடு சாய்ந்த தொலைத்தொடுகோடு.",
+    "checkEn": "Multiplication verifies that «(x+5)(x-11)+62» equals the original numerator. The difference from the line tends to zero on both ends; the graph also has a vertical asymptote «x=-5».",
+    "checkTa": "«(x+5)(x-11)+62» மூலத் தொகுதிக்குச் சமம் எனப் பெருக்கிச் சரிபார்க்கலாம். கோட்டிற்கும் வளைவரைக்கும் இடையேயான வேறுபாடு இரு முடிவுகளிலும் பூச்சியத்தை நெருங்குகிறது. «x=-5» செங்குத்துத் தொலைத்தொடுகோடும் ஆகும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Divide the numerator by x+5 and retain the remainder.",
+        "ta": "தொகுதியை x+5-ஆல் வகுத்து மீதியையும் எழுதுக.",
+        "math": [
+          "x^2-6x+7=(x+5)(x-11)+62",
+          "f(x)=x-11+\\dfrac{62}{x+5}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Show that the difference between the curve and the linear quotient tends to zero. State the slant asymptote.",
+        "ta": "வளைவரைக்கும் நேரியல் ஈவிற்கும் இடையேயான வேறுபாடு பூச்சியத்தை நெருங்குவதை நிறுவி சாய்ந்த தொலைத்தொடுகோட்டை எழுதுக.",
+        "math": [
+          "\\lim_{x\\to\\pm\\infty}\\bigl(f(x)-(x-11)\\bigr)",
+          "=\\lim_{x\\to\\pm\\infty}\\dfrac{62}{x+5}=0",
+          "\\boxed{y=x-11}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.68": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Factor the denominator to locate possible vertical asymptotes. Confirm that the numerator is not zero there. Compare the highest powers of x to find the horizontal asymptote at both infinities.",
+    "planTa": "பகுதியைக் காரணிப்படுத்தி செங்குத்துத் தொலைத்தொடுகோடுகள் அமையக்கூடிய இடங்களைக் காண்க. அங்கு தொகுதி பூச்சியமல்ல எனச் சரிபார்க்க. இரு முடிவிலிகளிலும் கிடைமட்டத் தொலைத்தொடுகோட்டைக் காண அதிகபட்ச அடுக்குகளை ஒப்பிடுக.",
+    "checkEn": "The function is even. It can also be written as «2+\\dfrac{24}{x^2-16}», which directly confirms the horizontal line and the two poles.",
+    "checkTa": "சார்பு இரட்டைச் சார்பு. இதை «2+\\dfrac{24}{x^2-16}» என எழுதினால் கிடைமட்டக் கோடும் இரு செங்குத்துத் தொலைத்தொடுகோடுகளும் தெளிவாகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Factor the denominator and evaluate the numerator at the two excluded inputs.",
+        "ta": "பகுதியைக் காரணிப்படுத்தி விலக்கப்பட்ட இரு உள்ளீடுகளில் தொகுதியை மதிப்பிடுக.",
+        "math": [
+          "x^2-16=(x-4)(x+4)",
+          "2(\\pm4)^2-8=24\\ne0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check the one-sided behavior; the quotient diverges at each pole.",
+        "ta": "ஒருபக்க எல்லைகளைச் சரிபார்க்க; இரு புள்ளிகளிலும் விகிதம் முடிவிலியை அடைகிறது.",
+        "math": [
+          "\\lim_{x\\to-4^-}f(x)=+\\infty",
+          "\\lim_{x\\to-4^+}f(x)=-\\infty",
+          "\\lim_{x\\to4^-}f(x)=-\\infty",
+          "\\lim_{x\\to4^+}f(x)=+\\infty"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide numerator and denominator by x squared and evaluate both limits.",
+        "ta": "தொகுதி, பகுதியை x-ன் வர்க்கத்தால் வகுத்து இரு எல்லைகளையும் மதிப்பிடுக.",
+        "math": [
+          "\\lim_{x\\to\\pm\\infty}\\dfrac{2-8/x^2}{1-16/x^2}=2",
+          "\\boxed{x=-4,\\quad x=4,\\quad y=2}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.69": {
+    "diagram": null,
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 5
+    },
+    "planEn": "A quadratic curve can be sketched from intercepts, domain, stationary point, second derivative, and end behavior. Find the vertex first and use it to determine the range and axis of symmetry.",
+    "planTa": "இருபடி வளைவரையை வெட்டுப்புள்ளிகள், சார்பகம், நிலைப்புள்ளி, இரண்டாம் வகைக்கெழு, இறுதி நடத்தை மூலம் வரையலாம். முனைப்புள்ளியைக் கண்டு வீச்சகத்தையும் சமச்சீர் அச்சையும் தீர்மானிக்க.",
+    "checkEn": "Completing the square gives «f(x)=(x-\\frac12)^2-\\frac{25}{4}». This independently confirms the minimum and symmetry about «x=\\dfrac12». There is no inflection point or asymptote.",
+    "checkTa": "வர்க்கத்தை நிறைவு செய்ய «f(x)=(x-\\frac12)^2-\\frac{25}{4}» கிடைக்கிறது. இது சிறுமத்தையும் «x=\\dfrac12» சமச்சீர் அச்சையும் உறுதி செய்கிறது. வளைவு மாற்றப்புள்ளியோ தொலைத்தொடுகோடோ இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The polynomial has domain all real numbers. Factor to find the intercepts.",
+        "ta": "பல்லுறுப்புக் கோவையின் சார்பகம் அனைத்து மெய்யெண்கள். காரணிப்படுத்தி வெட்டுப்புள்ளிகளைக் காண்க.",
+        "math": [
+          "f(x)=(x-3)(x+2)",
+          "(-2,0),\\quad(3,0),\\quad(0,-6)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate and locate the stationary point.",
+        "ta": "வகையிட்டு நிலைப்புள்ளியைக் காண்க.",
+        "math": [
+          "f'(x)=2x-1",
+          "f'(x)=0\\implies x=\\dfrac12"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the second derivative and evaluate the minimum value.",
+        "ta": "இரண்டாம் வகைக்கெழுவைப் பயன்படுத்திச் சிறும மதிப்பைக் காண்க.",
+        "math": [
+          "f''(x)=2>0",
+          "f\\left(\\dfrac12\\right)=-\\dfrac{25}{4}",
+          "V=\\left(\\dfrac12,-\\dfrac{25}{4}\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Determine decreasing and increasing intervals and the range.",
+        "ta": "இறங்கும், ஏறும் இடைவெளிகளையும் வீச்சகத்தையும் காண்க.",
+        "math": [
+          "f'(x)<0:\\ x<\\dfrac12",
+          "f'(x)>0:\\ x>\\dfrac12",
+          "\\text{Range}=\\left[-\\dfrac{25}{4},\\infty\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The parabola opens upwards everywhere. Sketch it using its axis and marked points; there are no asymptotes or inflection points.",
+        "ta": "பரவளையம் எங்கும் மேல்நோக்கித் திறக்கிறது. சமச்சீர் அச்சையும் குறித்த புள்ளிகளையும் கொண்டு வரைக; தொலைத்தொடுகோடுகளும் வளைவு மாற்றப்புள்ளிகளும் இல்லை.",
+        "math": [
+          "x=\\dfrac12",
+          "f(x)\\to+\\infty\\quad(x\\to\\pm\\infty)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.70": {
+    "diagram": null,
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 5
+    },
+    "planEn": "For the cubic, factor for intercepts and use the first derivative to locate both stationary points. Use the second derivative to classify them and locate the change of concavity. Then use the cubic end behavior to draw the graph.",
+    "planTa": "முப்படிக் கோவைக்கு காரணிப்படுத்தி வெட்டுப்புள்ளிகளைக் காண்க. முதல் வகைக்கெழுவால் இரு நிலைப்புள்ளிகளையும் கண்டறிக. இரண்டாம் வகைக்கெழுவால் அவற்றை வகைப்படுத்தி குழிவு மாறும் புள்ளியைக் காண்க. இறுதி நடத்தையுடன் வரைபடத்தை வரைக.",
+    "checkEn": "The discriminant of the quadratic factor is «-3», so 3 is the only real zero. The local maximum is still negative; the graph cannot cross the x-axis there.",
+    "checkTa": "இருபடிக் காரணியின் வேறுபாட்டுக் காட்டி «-3». ஆகவே 3 மட்டுமே மெய் மூலம். இடஞ்சார்ந்த பெருமமும் எதிர்மம்; அங்கு வளைவரை x அச்சை வெட்டாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Factor the polynomial and find intercepts; domain and range are both real numbers.",
+        "ta": "காரணிப்படுத்தி வெட்டுப்புள்ளிகளைக் காண்க; சார்பகமும் வீச்சகமும் மெய்யெண்கள்.",
+        "math": [
+          "f(x)=(x-3)(x^2+3x+3)",
+          "\\Delta=9-12=-3",
+          "(3,0),\\quad(0,-9)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the stationary inputs and second derivative.",
+        "ta": "நிலை உள்ளீடுகளையும் இரண்டாம் வகைக்கெழுவையும் காண்க.",
+        "math": [
+          "f'(x)=3(x^2-2)=0",
+          "x=\\pm\\sqrt2",
+          "f''(x)=6x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Classify the two stationary points and evaluate their heights.",
+        "ta": "இரு நிலைப்புள்ளிகளையும் வகைப்படுத்தி உயர மதிப்புகளைக் காண்க.",
+        "math": [
+          "f''(-\\sqrt2)<0,\\quad f''(\\sqrt2)>0",
+          "\\text{Max: }(-\\sqrt2,4\\sqrt2-9)",
+          "\\text{Min: }(\\sqrt2,-4\\sqrt2-9)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Determine the intervals of monotonicity and concavity. The second derivative changes sign at zero.",
+        "ta": "ஏறும், இறங்கும் மற்றும் குழிவு இடைவெளிகளைக் காண்க. இரண்டாம் வகைக்கெழு பூச்சியத்தில் குறி மாறுகிறது.",
+        "math": [
+          "f'>0:\\ x<-\\sqrt2,\\ x>\\sqrt2",
+          "f'<0:\\ -\\sqrt2<x<\\sqrt2",
+          "f''<0:\\ x<0",
+          "f''>0:\\ x>0",
+          "I=(0,-9)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Sketch using the intercepts, two extrema, inflection point and end behavior. There are no asymptotes.",
+        "ta": "வெட்டுப்புள்ளிகள், அறுதி மதிப்புகள், வளைவு மாற்றப்புள்ளி, இறுதி நடத்தை கொண்டு வரைக. தொலைத்தொடுகோடுகள் இல்லை.",
+        "math": [
+          "\\lim_{x\\to-\\infty}f(x)=-\\infty",
+          "\\lim_{x\\to+\\infty}f(x)=+\\infty"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.71": {
+    "diagram": null,
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 5
+    },
+    "planEn": "Exclude the zero of the denominator first. Polynomial division exposes the slant asymptote, and the derivative shows the behavior on each connected part of the domain. A discontinuity is not an extremum or inflection point.",
+    "planTa": "முதலில் பகுதியின் பூச்சியத்தைச் சார்பகத்திலிருந்து நீக்குக. பல்லுறுப்பு வகுத்தல் சாய்ந்த தொலைத்தொடுகோட்டைக் காட்டும்; வகைக்கெழு சார்பகத்தின் ஒவ்வொரு இடைவெளியிலும் நடத்தையைத் தரும். தொடர்ச்சியற்ற புள்ளி அறுதி மதிப்போ வளைவு மாற்றப்புள்ளியோ அல்ல.",
+    "checkEn": "The numerator of the first derivative equals «(x-1)^2+2», which is positive. Both branches increase, and the graph tends toward the slant line far from the pole. The left branch alone covers all real y values.",
+    "checkTa": "முதல் வகைக்கெழுவின் தொகுதி «(x-1)^2+2»; அது மிகை. இரு கிளைகளும் ஏறுகின்றன; தொலைவில் சாய்ந்த கோட்டை நெருங்குகின்றன. இடது கிளை மட்டுமே அனைத்து மெய் y மதிப்புகளையும் அடைகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the domain and intercepts by factoring the numerator.",
+        "ta": "தொகுதியைக் காரணிப்படுத்தி சார்பகத்தையும் வெட்டுப்புள்ளிகளையும் காண்க.",
+        "math": [
+          "D=\\mathbb R\\setminus\\{1\\}",
+          "f(x)=\\dfrac{x(x-3)}{x-1}",
+          "(0,0),\\quad(3,0)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide the polynomials to identify the slant line and pole.",
+        "ta": "பல்லுறுப்புகளை வகுத்துச் சாய்ந்த கோட்டையும் செங்குத்துத் தொலைத்தொடுகோட்டையும் காண்க.",
+        "math": [
+          "f(x)=x-2-\\dfrac2{x-1}",
+          "x=1,\\quad y=x-2",
+          "\\lim_{x\\to1^-}f(x)=+\\infty",
+          "\\lim_{x\\to1^+}f(x)=-\\infty"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate and check monotonicity. There are no stationary points in the domain.",
+        "ta": "வகையிட்டு ஒருதிசைத் தன்மையைச் சோதிக்க. சார்பகத்தில் நிலைப்புள்ளிகள் இல்லை.",
+        "math": [
+          "f'(x)=1+\\dfrac2{(x-1)^2}>0",
+          "(-\\infty,1),\\quad(1,\\infty)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the second derivative to establish concavity and the absence of an inflection point.",
+        "ta": "இரண்டாம் வகைக்கெழுவைப் பயன்படுத்திக் குழிவையும் வளைவு மாற்றப்புள்ளி இல்லாததையும் நிறுவுக.",
+        "math": [
+          "f''(x)=-\\dfrac4{(x-1)^3}",
+          "f''>0:\\ x<1",
+          "f''<0:\\ x>1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Sketch two increasing branches with the given intercepts and asymptotes. The left branch spans every real height, so the range is all real numbers.",
+        "ta": "வெட்டுப்புள்ளிகள், தொலைத்தொடுகோடுகளுடன் இரு ஏறும் கிளைகளை வரைக. இடது கிளை அனைத்து மெய் உயரங்களையும் அடைவதால் வீச்சகம் அனைத்து மெய்யெண்கள்.",
+        "math": [
+          "\\lim_{x\\to-\\infty}f(x)=-\\infty",
+          "\\lim_{x\\to1^-}f(x)=+\\infty"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.72": {
+    "diagram": null,
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 5
+    },
+    "planEn": "The rational function has two excluded inputs, creating three branches. Check odd symmetry, intercept, derivative signs, second derivative signs and the limits at the poles and at infinity. Only a point in the domain can be an inflection point.",
+    "planTa": "விகிதமுறு சார்பில் இரு விலக்கப்பட்ட உள்ளீடுகள் உள்ளதால் மூன்று கிளைகள் உருவாகின்றன. ஒற்றைச் சமச்சீர் தன்மை, வெட்டுப்புள்ளி, வகைக்கெழுக்களின் குறிகள், தொலைத்தொடுகோட்டு எல்லைகள் ஆகியவற்றைச் சோதிக்க. சார்பகத்திலுள்ள புள்ளி மட்டுமே வளைவு மாற்றப்புள்ளியாகும்.",
+    "checkEn": "The middle branch decreases continuously from positive infinity to negative infinity, so the range is all real numbers. The curve is symmetric about the origin, and the only inflection point is the origin, not either pole.",
+    "checkTa": "நடுக் கிளை மிகை முடிவிலியிலிருந்து குறை முடிவிலி வரை தொடர்ச்சியாக இறங்குவதால் வீச்சகம் அனைத்து மெய்யெண்கள். வளைவரை ஆதியைப் பொறுத்துச் சமச்சீரானது; வளைவு மாற்றப்புள்ளி ஆதி மட்டுமே, விலக்கப்பட்ட முனைகள் அல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the domain, intercept and symmetry.",
+        "ta": "சார்பகம், வெட்டுப்புள்ளி, சமச்சீர்த் தன்மையைக் காண்க.",
+        "math": [
+          "D=\\mathbb R\\setminus\\{-1,1\\}",
+          "f(0)=0,\\quad f(-x)=-f(x)",
+          "O=(0,0)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate and check all three monotonic intervals; no stationary points occur.",
+        "ta": "வகையிட்டு மூன்று ஒருதிசை இடைவெளிகளையும் சோதிக்க; நிலைப்புள்ளிகள் இல்லை.",
+        "math": [
+          "f'(x)=-\\dfrac{3(x^2+1)}{(x^2-1)^2}<0",
+          "(-\\infty,-1),\\ (-1,1),\\ (1,\\infty)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the second derivative and the intervals of concavity. Its sign changes at the origin.",
+        "ta": "இரண்டாம் வகைக்கெழுவையும் குழிவு இடைவெளிகளையும் காண்க; ஆதியில் அதன் குறி மாறுகிறது.",
+        "math": [
+          "f''(x)=\\dfrac{6x(x^2+3)}{(x^2-1)^3}",
+          "f''<0:\\ (-\\infty,-1),\\ (0,1)",
+          "f''>0:\\ (-1,0),\\ (1,\\infty)",
+          "I=(0,0)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the horizontal asymptote and one-sided limits at both poles.",
+        "ta": "கிடைமட்டத் தொலைத்தொடுகோட்டையும் இரு விலக்கப்பட்ட புள்ளிகளின் ஒருபக்க எல்லைகளையும் காண்க.",
+        "math": [
+          "\\lim_{x\\to\\pm\\infty}f(x)=0",
+          "\\lim_{x\\to-1^-}f(x)=-\\infty",
+          "\\lim_{x\\to-1^+}f(x)=+\\infty",
+          "\\lim_{x\\to1^-}f(x)=-\\infty",
+          "\\lim_{x\\to1^+}f(x)=+\\infty"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Sketch three decreasing branches with the asymptotes and the inflection point. The middle branch covers every real height.",
+        "ta": "தொலைத்தொடுகோடுகளையும் வளைவு மாற்றப்புள்ளியையும் கொண்டு மூன்று இறங்கும் கிளைகளை வரைக. நடுக் கிளை அனைத்து மெய் உயரங்களையும் அடையும்.",
+        "math": [
+          "\\boxed{x=-1,\\quad x=1,\\quad y=0}",
+          "\\text{Range}=\\mathbb R"
+        ]
+      }
+    ]
   }
 };
