@@ -102,6 +102,24 @@ async function question(page, base, chapter, lang, id) {
   assert.equal(canonical.searchParams.get('lang'), lang === 'ta' ? 'ta' : null);
 }
 
+// A Promise returned by a browser-side waitForFunction predicate can be
+// considered truthy before its resolved boolean is checked. Poll the
+// evaluated result explicitly, including across the expected navigation.
+async function waitForMigrationState(page, label, predicate, argument) {
+  const deadline = Date.now() + migrationTimeout;
+  while (Date.now() < deadline) {
+    try {
+      const result = await page.evaluate(predicate, argument);
+      if (result === true) return;
+      assert.equal(result, false, label + ': expected a boolean state');
+    } catch (error) {
+      if (!/Execution context was destroyed|Cannot find context with specified id|Execution context is not available/i.test(error.message)) throw error;
+    }
+    await new Promise(resolve => setTimeout(resolve, 100));
+  }
+  throw Error('Timed out waiting for ' + label + ' after ' + migrationTimeout + 'ms');
+}
+
 async function checkMigration(browser, local) {
   const context = await browser.newContext(mobile);
   try {
@@ -109,11 +127,13 @@ async function checkMigration(browser, local) {
     const {base} = local;
     await page.goto(route(base, {class:10}).href);
     await ready(page);
-    await page.waitForFunction(async () => {
+    await waitForMigrationState(page, 'previous worker activation', async () => {
       const reg = await navigator.serviceWorker.getRegistration();
+      const keys = await caches.keys();
       return reg?.active?.state === 'activated' &&
         navigator.serviceWorker.controller === reg.active &&
-        !reg.installing && !reg.waiting;
+        !reg.installing && !reg.waiting &&
+        keys.includes('triggle-lightspeed-previous');
     });
     assert(await page.evaluate(async () =>
       (await (await caches.open('triggle-lightspeed-previous')).match('./index.html')).redirected));
@@ -197,7 +217,7 @@ async function checkMigration(browser, local) {
       // The condition proves that a new document was reached via reload,
       // and that the expected worker and cache are fully activated. It
       // cannot be satisfied by a history-only navigation.
-      await page.waitForFunction(async ({previousTimeOrigin, expectedCache, version}) => {
+      await waitForMigrationState(page, 'automatic document reload and exact worker/cache takeover', async ({previousTimeOrigin, expectedCache, version}) => {
         const navigation = performance.getEntriesByType('navigation')[0];
         const reg = await navigator.serviceWorker.getRegistration();
         const keys = await caches.keys();
@@ -208,8 +228,10 @@ async function checkMigration(browser, local) {
           reg?.active?.state === 'activated' &&
           navigator.serviceWorker.controller === reg.active &&
           !reg.installing && !reg.waiting;
-      }, {previousTimeOrigin, expectedCache, version:local.version}, {timeout:migrationTimeout});
+      }, {previousTimeOrigin, expectedCache, version:local.version});
       await ready(page);
+      const {frameTree: migratedTree} = await cdp.send('Page.getFrameTree');
+      assert(newLoaders.has(migratedTree.frame.loaderId), 'Missing migrated document loader evidence');
       assert.equal(page.url(), previousUrl, 'Migration must preserve the open page URL');
       assertSingleReload();
       assert(!migrationTrace.some(entry => entry.startsWith('[migration] update rejected:')),
