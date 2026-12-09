@@ -21,3 +21,10 @@ Latest successful PR: slowest browser job 1729 seconds; Grade 12 job 1427 second
 - Divide the original complete 390px notation fixture inventory between at most two isolated browser contexts on capable runners. Preserve original English/Tamil assertions, sampled widths, screenshot, navigation, saved progress, figure and offline checks. Fail on duplicates, missing fixtures or any worker error. Serial remains available.
 - Dedicated non-publishing PR benchmark compares serial and adaptive execution on the same runner and checks WebKit provisioning. Phase 1 remains untouched. No test evidence reuse or assertion removal.
 - Benchmark actual gains before adopting. Browser binary cache transfer can cost as much as download; consider caching only if measured faster. If concurrency regresses, retain serial execution.
+
+## Recorded benchmark outcomes — 2026-12-09
+
+- Phase 1 full PR quality run 48274341829: all eleven prerequisite jobs and the final gate passed. Slowest browser lane: 1121 seconds; slower Grade 12 lane: 997 seconds. Compared with the earlier successful PR's 1729 and 1427 seconds, these are observed duration reductions of 35.2% and 30.1%; runner variation and different lane assignments limit causal attribution.
+- Phase 1 merged through PR 625 (924bb0567aa385dbeef5b5dde6d399dae27bf3de). Production validation is run 48283766945.
+- Phase 2 isolated benchmark 48277724088 passed: same-runner serial 243.632 seconds, adaptive 175.886 seconds (27.8% reduction). Both checked 347 fixtures at 390px and the original sampled widths. Chromium and WebKit probes passed with the full installer fallback. Native-dependency fast-path savings remain unproven.
+- PR 626 has been retargeted to main. Require a fresh full combined regression on its exact candidate, successful quality gate, and verified production publication. An isolated benchmark is not production approval. This documentation records measured results; no test or deployment logic changes.
