@@ -1,9 +1,12 @@
 'use strict';
 
 const {byId, digest} = require('./registry.cjs');
+const calibrated = require('./turbo-baseline.json');
 
 const runner = 'ubuntu-24.04';
-const maxLanes = 4;
+// Full audits may use six runners, but scoped audits retain the two-lane cap.
+// The existing elapsed-time/runner-seconds tradeoff must still justify each lane.
+const maxLanes = 6;
 const defaultSetup = {chromium: 65, webkit: 250};
 
 function validDuration(ms, max = 3300000) {
@@ -26,9 +29,9 @@ function browserSamples(history) {
   for (const {metrics, sha, runId, attempt} of history.slice(0, 3)) {
     if (!metrics || metrics.version !== 1 || metrics.digest !== digest ||
         metrics.sha !== sha || metrics.runId !== runId || metrics.attempt !== attempt ||
-        !Array.isArray(metrics.lanes) || metrics.lanes.length > maxLanes + 3) continue;
+        !Array.isArray(metrics.lanes) || metrics.lanes.length > maxLanes + 4) continue;
     const seen = new Set();
-    const browser = metrics.lanes.filter(lane => lane && /^browser-[0-3]$/.test(lane.id));
+    const browser = metrics.lanes.filter(lane => lane && /^browser-[0-5]$/.test(lane.id));
     if (!browser.length || new Set(browser.map(lane => lane.id)).size !== browser.length) continue;
     const valid = browser.every(lane => lane.runner === runner && validDuration(lane.setupMs, 1800000) &&
       ['chromium', 'webkit'].includes(lane.setupClass) && Array.isArray(lane.results) &&
@@ -58,7 +61,9 @@ function schedule(browser, history = [], limit = maxLanes) {
   const setupEstimate = Object.fromEntries(Object.entries(defaultSetup).map(([engine, fallback]) =>
     [engine, estimate(setup[engine], fallback)]));
   const weighted = browser.map(task => ({
-    task, seconds: estimate(runtime.get(task.id) || [], task.seconds),
+    task, seconds: estimate(runtime.get(task.id) || [],
+      calibrated.runner === runner && validDuration(calibrated.seconds[task.id], 3300) && calibrated.seconds[task.id] > 0
+        ? calibrated.seconds[task.id] : task.seconds),
   })).sort((a, b) => b.seconds - a.seconds || (a.task.id < b.task.id ? -1 : 1));
   const webkitTasks = weighted.filter(({task}) => task.engines.includes('webkit')).length;
   let best;

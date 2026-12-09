@@ -11,6 +11,20 @@ const {discover, jobTimes} = require('./github-history.cjs');
 const {schedule, runner, maxLanes, validDuration} = require('./schedule.cjs');
 
 const fixed = ['core', 'security', 'g12-preview'];
+const studentLane = 'g12-preview-student';
+const studentIds = new Set(require('./g12-inventory.cjs').student.map(command =>
+  command.replaceAll('/tmp/samacheer-release', '"$G12_STAGE"').replaceAll('/tmp/g12-screenshots', '"$G12_SCREENSHOTS"')));
+function fixedLanes(strategy) {
+  return strategy === 'shadow' ? [...fixed, studentLane] : fixed;
+}
+function fixedTasks(selected, strategy, id) {
+  if (strategy === 'shadow' && (id === 'g12-preview' || id === studentLane)) {
+    return selected.filter(task => task.group === 'g12-preview' &&
+      (studentIds.has(task.id) === (id === studentLane)));
+  }
+  return selected.filter(task => task.group === id);
+}
+const setupClassFor = id => id === 'g12-preview' || id === studentLane ? 'chromium-python' : 'tooling';
 const render = 'bash site/tools/ci/tasks.sh trace-render';
 const traceInput = /^(\.github\/workflows\/trace-video-|site\/tools\/trace_video_|site\/video-factory\/)/;
 const targeted = 'grade-12-difficulty';
@@ -143,9 +157,9 @@ function createPlan(ctx, provenance, mode = 'web', options = {}) {
   const strategy = changedDifficultyIds.length ? targeted : changedSocratesIds.length ? socrates : textbookProof ? textbook : 'shadow';
   const shouldRender = needsRender(changes, fallback, ctx.event);
   const selected = selectedTasks(projection, strategy, shouldRender);
-  const lanes = fixed.map(id => ({
-    id, setupClass: id === 'g12-preview' ? 'chromium-python' : 'tooling', seconds: null,
-    tests: selected.filter(task => task.group === id).map(task => task.id),
+  const lanes = fixedLanes(strategy).map(id => ({
+    id, setupClass: setupClassFor(id), seconds: null,
+    tests: fixedTasks(selected, strategy, id).map(task => task.id),
   }));
   // Two browser lanes fit under the measured Grade 12 preview critical path
   // for this scope, so another copy of browser setup does not buy gate time.
@@ -173,7 +187,8 @@ function verifyPlan(plan, ctx, {forceFull = false} = {}) {
   assert(plan.mode !== 'android' || ctx.event === 'workflow_dispatch');
   for (const [key, value] of Object.entries(ctx)) assert.equal(plan[key], value, 'Plan ' + key + ' mismatch');
   assert(Array.isArray(plan.changes) && Array.isArray(plan.lanes));
-  assert(plan.lanes.length > fixed.length && plan.lanes.length <= fixed.length + maxLanes);
+  const requiredFixed = fixedLanes(plan.strategy);
+  assert(plan.lanes.length > requiredFixed.length && plan.lanes.length <= requiredFixed.length + maxLanes);
   assert.equal(plan.render, needsRender(plan.changes, plan.fallback, plan.event));
   assert(plan.base ? validSha(plan.base.sha) && !plan.fallback : typeof plan.fallback === 'string',
     'Missing trusted base or fallback');
@@ -210,8 +225,8 @@ function verifyPlan(plan, ctx, {forceFull = false} = {}) {
   const expected = selected.map(task => task.id);
   const actual = [];
   for (const [index, lane] of plan.lanes.entries()) {
-    const isBrowser = index >= fixed.length;
-    assert.equal(lane.id, isBrowser ? 'browser-' + (index - fixed.length) : fixed[index]);
+    const isBrowser = index >= requiredFixed.length;
+    assert.equal(lane.id, isBrowser ? 'browser-' + (index - requiredFixed.length) : requiredFixed[index]);
     assert(Array.isArray(lane.tests) && lane.tests.length > 0);
     assert(lane.tests.every(id => byId.has(id)), 'Unknown test ID');
     if (isBrowser) {
@@ -219,8 +234,8 @@ function verifyPlan(plan, ctx, {forceFull = false} = {}) {
       assert.equal(lane.setupClass, lane.tests.some(id => byId.get(id).engines.includes('webkit')) ? 'webkit' : 'chromium');
       assert(lane.tests.every(id => byId.get(id).group === 'browser'));
     } else {
-      assert.equal(lane.setupClass, lane.id === 'g12-preview' ? 'chromium-python' : 'tooling');
-      assert.deepEqual(lane.tests, expected.filter(id => byId.get(id).group === lane.id));
+      assert.equal(lane.setupClass, setupClassFor(lane.id));
+      assert.deepEqual(lane.tests, fixedTasks(selected, plan.strategy, lane.id).map(task => task.id));
     }
     actual.push(...lane.tests);
   }
@@ -257,6 +272,12 @@ function verifyEvidence(plan, planHash, evidence, results) {
     assert.equal(record.runner, runner);
     assert.equal(record.setupClass, lane.setupClass);
     assert(validDuration(record.setupMs) && validDuration(record.testMs));
+    if (lane.id === studentLane) {
+      assert.equal(record.preparation?.id, 'g12-staged', 'Missing independent student-stage evidence');
+      assert.equal(record.preparation.outcome, 'passed');
+      assert(validDuration(record.preparation.ms));
+      assert(record.testMs >= record.preparation.ms);
+    } else assert.equal(record.preparation, undefined, 'Unexpected extra stage preparation');
     assert(Array.isArray(record.results) && record.results.every(result =>
       result.outcome === 'passed' && validDuration(result.ms)), 'Invalid task result');
     assert.deepEqual(record.results.map(result => result.id), lane.tests, 'Incomplete or duplicated lane: ' + lane.id);
@@ -294,6 +315,21 @@ function runLane(plan, checksum, laneId, target) {
     planHash: checksum, runner, setupClass: lane.setupClass,
     setupMs: start - setupStart, testMs: 0, results: [],
   };
+  if (lane.id === studentLane) {
+    // This runner builds its own isolated tree from the identical checked-out
+    // candidate. Stage construction is setup, not a duplicated registry test.
+    const stage = byId.get('g12-staged');
+    const stageStarted = Date.now();
+    console.log('=== TURBO independent Grade 12 student-stage preparation ===');
+    const result = spawnSync('bash', ['-euo', 'pipefail', '-c', stage.command],
+      {cwd: root, env, stdio: 'inherit'});
+    record.preparation = {id: stage.id,
+      outcome: result.status === 0 && !result.error && !result.signal ? 'passed' : 'failed',
+      ms: Date.now() - stageStarted};
+    record.testMs = Date.now() - start;
+    write(target, record);
+    if (record.preparation.outcome !== 'passed') throw Error('Independent Grade 12 staging failed');
+  }
   for (const id of lane.tests) {
     const task = byId.get(id);
     console.log('\n=== ' + id + ' ===');
@@ -337,7 +373,8 @@ function verifyAll(plan, checksum, evidenceDir, results, output) {
     console.log('Actions job timing API unavailable; test and setup timings are recorded.');
   }
   const names = {core: 'Required tests for selected risk', security: 'Firestore security on major changes',
-    'g12-preview': 'Grade 12 published preview integrity'};
+    'g12-preview': 'Grade 12 published preview integrity - g12-preview',
+    [studentLane]: 'Grade 12 published preview integrity - ' + studentLane};
   const rows = evidence.map(record => {
     const name = names[record.id] || 'Full Chromium/WebKit regression - ' + record.id;
     const started = times?.started[name];
@@ -374,11 +411,14 @@ function main([action, file, argument, output]) {
     write(file, plan);
     const matrix = plan.lanes.filter(lane => lane.id.startsWith('browser-')).map(lane =>
       ({id: lane.id, engine: lane.setupClass, pages: lane.tests.includes('pages-staged'), pagesOnly: plan.strategy === socrates}));
+    const g12matrix = plan.lanes.filter(lane => lane.id === 'g12-preview' || lane.id === studentLane)
+      .map(lane => ({id: lane.id}));
     const execution = plan.lanes.reduce((count, lane) => count + lane.tests.length, 0);
     console.log(plan.strategy + ' ' + plan.projection.tier + ': ' + plan.projection.ids.length + '/' + tasks.length +
       ' projected, ' + execution + ' executed. ' + plan.projection.reasons.join(' '));
     if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT,
-      'matrix=' + JSON.stringify({include: matrix}) + '\nplan_hash=' + hash(fs.readFileSync(file)) +
+      'matrix=' + JSON.stringify({include: matrix}) + '\ng12matrix=' + JSON.stringify({include: g12matrix}) +
+      '\nplan_hash=' + hash(fs.readFileSync(file)) +
       '\nrelease=' + (plan.mode === 'android') + '\ntargeted=' + isTargeted(plan.strategy) + '\nsocrates=' + (plan.strategy === socrates) + '\n');
     const safe = value => String(value).replace(/[^\w .,/=-]/g, '?');
     summary(['### Hyperdrive execution plan', '', '- Candidate: `' + ctx.sha + '`',

@@ -32,6 +32,7 @@ jobs:
       actions: read
     outputs:
       matrix: ${{ steps.plan.outputs.matrix }}
+      g12matrix: ${{ steps.plan.outputs.g12matrix }}
       plan_hash: ${{ steps.plan.outputs.plan_hash }}
       release: ${{ steps.plan.outputs.release }}
       targeted: ${{ steps.plan.outputs.targeted }}
@@ -97,7 +98,7 @@ jobs:
     timeout-minutes: 55
     strategy:
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 6
       matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
     steps:
       - run: echo "LANE_STARTED_MS=$(date +%s%3N)" >> "$GITHUB_ENV"
@@ -206,10 +207,14 @@ jobs:
           retention-days: 14
 
   g12-preview:
-    name: Grade 12 published preview integrity
+    name: Grade 12 published preview integrity - ${{ matrix.id }}
     needs: plan
     runs-on: ubuntu-24.04
     timeout-minutes: 28
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix: ${{ fromJSON(needs.plan.outputs.g12matrix) }}
     steps:
       - run: echo "LANE_STARTED_MS=$(date +%s%3N)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
@@ -236,21 +241,22 @@ jobs:
         env:
           EXPECTED_PLAN_HASH: ${{ needs.plan.outputs.plan_hash }}
           CHROMIUM_PATH: ''
-        run: node site/tools/ci/hyperdrive.cjs run "$RUNNER_TEMP/plan.json" g12-preview "$RUNNER_TEMP/evidence.json"
+          LANE: ${{ matrix.id }}
+        run: node site/tools/ci/hyperdrive.cjs run "$RUNNER_TEMP/plan.json" "$LANE" "$RUNNER_TEMP/evidence.json"
       - uses: actions/upload-artifact@v4
         if: success() || failure()
         with:
-          name: hyperdrive-evidence-${{ github.run_attempt }}-g12-preview
+          name: hyperdrive-evidence-${{ github.run_attempt }}-${{ matrix.id }}
           path: ${{ runner.temp }}/evidence.json
           if-no-files-found: error
           retention-days: 14
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
-          name: g12-preview-failure
+          name: ${{ matrix.id }}-failure
           path: |
-            ${{ runner.temp }}/g12-preview/g12-screenshots
-            ${{ runner.temp }}/g12-preview/*.log
+            ${{ runner.temp }}/${{ matrix.id }}/g12-screenshots
+            ${{ runner.temp }}/${{ matrix.id }}/*.log
             screenshots/
           if-no-files-found: ignore
 
