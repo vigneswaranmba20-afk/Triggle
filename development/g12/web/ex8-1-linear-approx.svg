@@ -1,27 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
-  <rect width="360" height="220" fill="#ffffff" rx="8"/>
-  <!-- Axes -->
-  <line x1="40" y1="185" x2="335" y2="185" stroke="#475569" stroke-width="1.5"/>
-  <line x1="80" y1="205" x2="80" y2="20" stroke="#475569" stroke-width="1.5"/>
-  <text x="340" y="189" font-family="serif" font-size="13" fill="#334155" font-style="italic">x</text>
-  <text x="74" y="15" font-family="serif" font-size="13" fill="#334155" font-style="italic">y</text>
-  <text x="66" y="198" font-family="serif" font-size="12" fill="#334155">O</text>
-  <!-- Curve y = sqrt(1+x): x in [-1, 4.5], scale: x -> 80 + 48*x, y -> 185 - 55*y -->
-  <!-- (-1,0)->(32,185), (0,1)->(80,130), (1,1.414)->(128,107.2), (2,1.732)->(176,89.7), (3,2)->(224,75), (3.5,2.121)->(248,68.3), (4.5,2.345)->(296,56.0) -->
-  <path d="M 32 185 Q 52 145, 80 130 T 176 89.7 T 224 75 T 296 56" fill="none" stroke="#2563eb" stroke-width="2.2"/>
-  <text x="298" y="53" font-family="serif" font-size="12" fill="#2563eb" font-style="italic">y = √(1+x)</text>
-  <!-- Tangent line L(x) = (x+5)/4: at x=0, y=1.25 -> (80, 116.25); at x=3, y=2 -> (224,75); at x=4.5, y=2.375 -> (296, 54.4) -->
-  <line x1="80" y1="116.25" x2="296" y2="54.4" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5,3"/>
-  <text x="112" y="92" font-family="serif" font-size="11.5" fill="#dc2626">L(x) = (x + 5)/4</text>
-  <!-- Guides for x0=3 and x=3.2 (exaggerated slightly for legibility at x=3.5 -> 248) -->
-  <line x1="224" y1="75" x2="224" y2="185" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
-  <line x1="80" y1="75" x2="224" y2="75" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
-  <circle cx="224" cy="75" r="4" fill="#1d4ed8"/>
-  <text x="220" y="199" font-family="serif" font-size="12" fill="#334155">3</text>
-  <text x="64" y="79" font-family="serif" font-size="12" fill="#334155">2</text>
-  <text x="206" y="64" font-family="serif" font-size="11.5" fill="#1e293b">(3, 2)</text>
-  <!-- Point at x=3.2 (drawn at x=255 for clear separation) -->
-  <line x1="255" y1="66.1" x2="255" y2="185" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
-  <circle cx="255" cy="66.1" r="3.2" fill="#dc2626"/>
-  <text x="247" y="199" font-family="serif" font-size="11.5" fill="#dc2626">3.2</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260" role="img" aria-label="Square root curve and exact tangent at x equals 3">
+<rect width="360" height="260" rx="8" fill="#fff"/>
+<line x1="18" y1="200" x2="342" y2="200" stroke="#3D4546" stroke-width="1.6" />
+<line x1="94" y1="216" x2="94" y2="27" stroke="#3D4546" stroke-width="1.6" />
+<text x="345" y="215" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="600" fill="#3D4546" >x</text>
+<text x="84" y="27" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="600" fill="#3D4546" >y</text>
+<line x1="43" y1="197" x2="43" y2="204" stroke="#3D4546" stroke-width="1.6" />
+<text x="43" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#3D4546" >-1</text>
+<line x1="94" y1="197" x2="94" y2="204" stroke="#3D4546" stroke-width="1.6" />
+<text x="94" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#3D4546" >0</text>
+<line x1="145" y1="197" x2="145" y2="204" stroke="#3D4546" stroke-width="1.6" />
+<text x="145" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#3D4546" >1</text>
+<line x1="196" y1="197" x2="196" y2="204" stroke="#3D4546" stroke-width="1.6" />
+<text x="196" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#3D4546" >2</text>
+<line x1="247" y1="197" x2="247" y2="204" stroke="#3D4546" stroke-width="1.6" />
+<text x="247" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#3D4546" >3</text>
+<line x1="298" y1="197" x2="298" y2="204" stroke="#3D4546" stroke-width="1.6" />
+<text x="298" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#3D4546" >4</text>
+<line x1="90" y1="135" x2="98" y2="135" stroke="#3D4546" stroke-width="1.6" />
+<text x="84" y="140" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#3D4546" >1</text>
+<line x1="90" y1="70" x2="98" y2="70" stroke="#3D4546" stroke-width="1.6" />
+<text x="84" y="75" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#3D4546" >2</text>
+<path d="M 43.00 200.00 L 45.00 187.12 L 47.01 181.78 L 49.01 177.69 L 51.01 174.23 L 53.02 171.19 L 55.02 168.44 L 57.02 165.91 L 59.03 163.56 L 61.03 161.35 L 63.04 159.26 L 65.04 157.27 L 67.04 155.37 L 69.05 153.55 L 71.05 151.79 L 73.05 150.10 L 75.06 148.47 L 77.06 146.88 L 79.06 145.34 L 81.07 143.84 L 83.07 142.38 L 85.07 140.96 L 87.08 139.57 L 89.08 138.21 L 91.09 136.88 L 93.09 135.58 L 95.09 134.31 L 97.10 133.06 L 99.10 131.83 L 101.10 130.62 L 103.11 129.43 L 105.11 128.27 L 107.11 127.12 L 109.12 125.99 L 111.12 124.88 L 113.13 123.78 L 115.13 122.70 L 117.13 121.63 L 119.14 120.58 L 121.14 119.54 L 123.14 118.52 L 125.15 117.51 L 127.15 116.51 L 129.15 115.52 L 131.16 114.54 L 133.16 113.58 L 135.16 112.62 L 137.17 111.68 L 139.17 110.74 L 141.18 109.82 L 143.18 108.90 L 145.18 107.99 L 147.19 107.10 L 149.19 106.21 L 151.19 105.33 L 153.20 104.45 L 155.20 103.59 L 157.20 102.73 L 159.21 101.88 L 161.21 101.04 L 163.21 100.21 L 165.22 99.38 L 167.22 98.56 L 169.23 97.74 L 171.23 96.93 L 173.23 96.13 L 175.24 95.33 L 177.24 94.54 L 179.24 93.76 L 181.25 92.98 L 183.25 92.21 L 185.25 91.44 L 187.26 90.68 L 189.26 89.92 L 191.26 89.17 L 193.27 88.43 L 195.27 87.69 L 197.28 86.95 L 199.28 86.22 L 201.28 85.49 L 203.29 84.77 L 205.29 84.05 L 207.29 83.34 L 209.30 82.63 L 211.30 81.92 L 213.30 81.22 L 215.31 80.52 L 217.31 79.83 L 219.31 79.14 L 221.32 78.46 L 223.32 77.78 L 225.33 77.10 L 227.33 76.43 L 229.33 75.76 L 231.34 75.09 L 233.34 74.43 L 235.34 73.77 L 237.35 73.11 L 239.35 72.46 L 241.35 71.81 L 243.36 71.17 L 245.36 70.52 L 247.36 69.88 L 249.37 69.25 L 251.37 68.61 L 253.38 67.98 L 255.38 67.36 L 257.38 66.73 L 259.39 66.11 L 261.39 65.49 L 263.39 64.88 L 265.40 64.26 L 267.40 63.65 L 269.40 63.05 L 271.41 62.44 L 273.41 61.84 L 275.41 61.24 L 277.42 60.64 L 279.42 60.05 L 281.42 59.46 L 283.43 58.87 L 285.43 58.28 L 287.44 57.70 L 289.44 57.12 L 291.44 56.54 L 293.45 55.96 L 295.45 55.38 L 297.45 54.81 L 299.46 54.24 L 301.46 53.67 L 303.46 53.11 L 305.47 52.54 L 307.47 51.98 L 309.47 51.42 L 311.48 50.86 L 313.48 50.31 L 315.49 49.75 L 317.49 49.20 L 319.49 48.65 L 321.50 48.11 L 323.50 47.56" fill="none" stroke="#166353" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="43" y1="135" x2="323.5" y2="45.625" stroke="#792D40" stroke-width="1.6" stroke-dasharray="6 4"/>
+<line x1="247" y1="70" x2="247" y2="200" stroke="#3D4546" stroke-width="1.6" stroke-dasharray="3 4" opacity=".65"/>
+<line x1="257.20000000000005" y1="66.75" x2="257.20000000000005" y2="200" stroke="#936324" stroke-width="1.6" stroke-dasharray="3 4"/>
+<circle cx="247" cy="70" r="3.8" fill="#166353"/>
+<circle cx="257.20000000000005" cy="66.75" r="3.3" fill="#792D40"/>
+<path d="M 245 66 L 222 44 L 192 44" fill="none" stroke="#166353" stroke-width="1.3"/>
+<text x="188" y="48" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#166353" >(3, 2)</text>
+<path d="M 259.20000000000005 70.75 L 284 111 L 326 111" fill="none" stroke="#792D40" stroke-width="1.3"/>
+<text x="330" y="127" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#792D40" >3.2</text>
+<text x="330" y="145" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#792D40" >L = 2.05</text>
+<line x1="26" y1="243" x2="47" y2="243" stroke="#166353" stroke-width="1.6" stroke-linecap="round"/>
+<text x="54" y="248" text-anchor="start" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#166353" >y = √(1 + x)</text>
+<line x1="179" y1="243" x2="202" y2="243" stroke="#792D40" stroke-width="1.6" stroke-dasharray="5 3"/>
+<text x="209" y="248" text-anchor="start" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#792D40" >L(x) = (x + 5)/4</text>
 </svg>
