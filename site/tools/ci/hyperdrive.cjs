@@ -15,9 +15,12 @@ const render = 'bash site/tools/ci/tasks.sh trace-render';
 const traceInput = /^(\.github\/workflows\/trace-video-|site\/tools\/trace_video_|site\/video-factory\/)/;
 const targeted = 'grade-12-difficulty';
 const socrates = 'grade-12-socrates';
+const textbook = 'grade-12-textbook';
+const {textbookPaths, textbookEdits, validTextbookProof} = require('./textbook-scope.cjs');
 const {dataPath, validKeys, isSocratesEdit, socratesEdits, exercisesFor, MAX_CHANGED} = require('./socrates-scope.cjs');
 const readSocratesBlob = sha => git(['show', sha + ':' + dataPath]).toString('utf8');
-const isTargeted = strategy => strategy === targeted || strategy === socrates;
+const readTextbookBlob = (sha, file) => new TextDecoder('utf-8', {fatal: true}).decode(git(['show', sha + ':' + file]));
+const isTargeted = strategy => strategy === targeted || strategy === socrates || strategy === textbook;
 const hash = input => createHash('sha256').update(input).digest('hex');
 const json = file => JSON.parse(fs.readFileSync(file, 'utf8'));
 const write = (file, value) => fs.writeFileSync(file, JSON.stringify(value, null, 2) + '\n');
@@ -75,6 +78,11 @@ function canSocrates(ctx, mode, base, fallback, changes, forceFull) {
   return !forceFull && mode === 'web' && ['pull_request', 'push'].includes(ctx.event) && Boolean(base) && !fallback && isSocratesEdit(changes);
 }
 
+function canTextbook(ctx, mode, base, fallback, changes, forceFull) {
+  return !forceFull && mode === 'web' && ['pull_request', 'push'].includes(ctx.event) &&
+    Boolean(base) && !fallback && Boolean(textbookPaths(changes));
+}
+
 function selectedTasks(projection, strategy, shouldRender) {
   if (strategy === socrates) {
     // Keep security and exact Pages release artifacts. The canonical data file is
@@ -87,7 +95,7 @@ function selectedTasks(projection, strategy, shouldRender) {
   }
   const projected = new Set(projection.ids);
   return tasks.filter(task =>
-    (strategy !== targeted || projected.has(task.id) || task.group === 'security') &&
+    (!isTargeted(strategy) || projected.has(task.id) || task.group === 'security') &&
     (task.id !== render || shouldRender));
 }
 
@@ -101,12 +109,13 @@ function exclusionsFor(selected, projection, strategy, shouldRender) {
     id: task.id,
     reason: task.id === render && !shouldRender ? 'No TRACE factory input changed' :
       strategy === targeted ? 'Outside the audited Grade 12 difficulty scope' :
+      strategy === textbook ? 'Outside the proved Grade 12 textbook formatting and shared dependency scope' :
       strategy === socrates ? 'Outside the audited SOCRATES data scope; unchanged from verified publication' : 'Outside projected domains only',
   }));
 }
 
 function createPlan(ctx, provenance, mode = 'web', options = {}) {
-  const {diffChanges = diff, readDifficulty, readSocrates = readSocratesBlob, forceFull = false} = options;
+  const {diffChanges = diff, readDifficulty, readSocrates = readSocratesBlob, readTextbook = readTextbookBlob, forceFull = false} = options;
   assert(['web', 'android'].includes(mode), 'Unknown audit type');
   assert(mode !== 'android' || ctx.event === 'workflow_dispatch', 'Android audit requires a manual dispatch');
   let base = provenance.baseline;
@@ -121,7 +130,9 @@ function createPlan(ctx, provenance, mode = 'web', options = {}) {
     }
   }
   if (!base) fallback ||= 'Missing trusted base';
-  const projection = classify(changes, base?.sha, ctx.sha);
+  const textbookProof = canTextbook(ctx, mode, base, fallback, changes, forceFull) ?
+    textbookEdits(base.sha, ctx.sha, changes, readTextbook, readSocrates) : null;
+  const projection = classify(changes, base?.sha, ctx.sha, textbookProof);
   if (fallback) projection.reasons.unshift(fallback);
   if (mode === 'android') projection.tier = 'Release';
 
@@ -129,7 +140,7 @@ function createPlan(ctx, provenance, mode = 'web', options = {}) {
     difficultyEdits(base.sha, ctx.sha, changes, readDifficulty) : [];
   const changedSocratesIds = canSocrates(ctx, mode, base, fallback, changes, forceFull) ?
     socratesEdits(base.sha, ctx.sha, changes, readSocrates) : [];
-  const strategy = changedDifficultyIds.length ? targeted : changedSocratesIds.length ? socrates : 'shadow';
+  const strategy = changedDifficultyIds.length ? targeted : changedSocratesIds.length ? socrates : textbookProof ? textbook : 'shadow';
   const shouldRender = needsRender(changes, fallback, ctx.event);
   const selected = selectedTasks(projection, strategy, shouldRender);
   const lanes = fixed.map(id => ({
@@ -143,7 +154,7 @@ function createPlan(ctx, provenance, mode = 'web', options = {}) {
   lanes.push(...assigned.lanes);
   return {
     version: 1, ...ctx, mode, digest,
-    strategy, base, fallback, changes, projection, changedDifficultyIds, changedSocratesIds,
+    strategy, base, fallback, changes, projection, changedDifficultyIds, changedSocratesIds, textbookProof,
     lanes, render: shouldRender,
     exclusions: exclusionsFor(selected, projection, strategy, shouldRender),
   };
@@ -157,7 +168,7 @@ function expectedJobs(plan) {
 function verifyPlan(plan, ctx, {forceFull = false} = {}) {
   assert.equal(plan.version, 1);
   assert.equal(plan.digest, digest);
-  assert(['shadow', targeted, socrates].includes(plan.strategy), 'Unknown execution strategy');
+  assert(['shadow', targeted, socrates, textbook].includes(plan.strategy), 'Unknown execution strategy');
   assert(['web', 'android'].includes(plan.mode));
   assert(plan.mode !== 'android' || ctx.event === 'workflow_dispatch');
   for (const [key, value] of Object.entries(ctx)) assert.equal(plan[key], value, 'Plan ' + key + ' mismatch');
@@ -166,7 +177,13 @@ function verifyPlan(plan, ctx, {forceFull = false} = {}) {
   assert.equal(plan.render, needsRender(plan.changes, plan.fallback, plan.event));
   assert(plan.base ? validSha(plan.base.sha) && !plan.fallback : typeof plan.fallback === 'string',
     'Missing trusted base or fallback');
-  const projection = classify(plan.changes, plan.base?.sha, plan.sha);
+  if (plan.strategy === textbook) {
+    assert(canTextbook(ctx, plan.mode, plan.base, plan.fallback, plan.changes, forceFull), 'Textbook execution is ineligible');
+    assert(validTextbookProof(plan.textbookProof, plan.changes), 'Missing or invalid textbook proof');
+    assert(plan.lanes.length <= fixed.length + 2, 'Too many textbook browser lanes');
+  } else assert.equal(plan.textbookProof, null);
+  const projection = classify(plan.changes, plan.base?.sha, plan.sha, plan.textbookProof);
+  if (plan.strategy === textbook) assert.equal(projection.tier, 'Precision');
   if (plan.mode === 'android') projection.tier = 'Release';
   if (plan.fallback) projection.reasons.unshift(plan.fallback);
   assert.deepEqual(plan.projection, projection, 'Inconsistent shadow projection');
@@ -211,15 +228,20 @@ function verifyPlan(plan, ctx, {forceFull = false} = {}) {
   return plan;
 }
 
-function verifyTargetedDiff(plan, readDiff = diff, readDifficulty, isAncestor = ancestor, readSocrates = readSocratesBlob) {
+function verifyTargetedDiff(plan, readDiff = diff, readDifficulty, isAncestor = ancestor, readSocrates = readSocratesBlob, readTextbook = readTextbookBlob) {
   if (!isTargeted(plan.strategy)) return;
   assert(isAncestor(plan.base.sha, plan.sha), 'Targeted base is not an ancestor of the candidate');
   const actual = readDiff(plan.base.sha, plan.sha);
   assert.deepEqual(actual, plan.changes, 'Targeted plan differs from the candidate tree');
   if (plan.strategy === targeted) assert.deepEqual(difficultyEdits(plan.base.sha, plan.sha, actual, readDifficulty), plan.changedDifficultyIds,
     'Difficulty proof differs from the candidate tree');
-  else assert.deepEqual(socratesEdits(plan.base.sha, plan.sha, actual, readSocrates), plan.changedSocratesIds,
+  else if (plan.strategy === socrates) assert.deepEqual(socratesEdits(plan.base.sha, plan.sha, actual, readSocrates), plan.changedSocratesIds,
     'SOCRATES proof differs from the candidate tree');
+  else {
+    const proof = textbookEdits(plan.base.sha, plan.sha, actual, readTextbook, readSocrates);
+    assert(proof, 'Textbook proof is no longer valid');
+    assert.deepEqual(proof, plan.textbookProof, 'Textbook proof differs from the candidate tree');
+  }
 }
 
 function verifyEvidence(plan, planHash, evidence, results) {
@@ -369,6 +391,9 @@ function main([action, file, argument, output]) {
       ...(plan.strategy === targeted ? [
         '- Targeted execution covers ' + plan.changedDifficultyIds.length + ' changed Grade 12 labels.',
         '- All Grade 12, shared browser, security and Pages release checks are required.',
+      ] : plan.strategy === textbook ? [
+        '- Static textbook proof: ' + plan.textbookProof.sourceIds.length + ' formatting-only routes; ' + plan.textbookProof.dataIds.length + ' verified SOCRATES overlay changes.',
+        '- All Grade 12 mathematics, bilingual reader, exam, offline, security, shared dependencies and Pages staging remain mandatory.',
       ] : plan.strategy === socrates ? [
         '- Verified data-only SOCRATES scope: ' + exercisesFor(plan.changedSocratesIds).join(', ') + ' (' + plan.changedSocratesIds.length + ' routes)',
         '- Scope includes all affected exercise routes, both languages, three widths, offline reload, security and exact Pages staging.',
