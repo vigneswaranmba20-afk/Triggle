@@ -6944,5 +6944,571 @@ window.SocratesGrade12 = {
         ]
       }
     ]
+  },
+  "g12-ch7-example-7.30": {
+    "diagram": null,
+    "planEn": "Maclaurin coefficients are the derivatives at zero divided by their corresponding factorials. The constant term vanishes, so calculate through the fourth derivative.",
+    "planTa": "மெக்லாரின் தொடரின் கெழுக்கள் பூச்சியத்திலுள்ள வகைக்கெழுக்களை உரிய காரணியல்களால் வகுத்துக் கிடைப்பவை. மாறிலி உறுப்பு பூச்சியம்; ஆகவே நான்காம் வகைக்கெழு வரை காண்க.",
+    "checkEn": "The coefficients alternate in sign. The series converges for −1<x≤1, including the alternating harmonic series at x=1; the left endpoint is excluded.",
+    "checkTa": "கெழுக்களின் குறிகள் மாறிமாறி வருகின்றன. தொடர் −1<x≤1-இல் ஒருங்குகிறது; x=1-இல் மாறுகுறித் தொடர் கிடைக்கும். இடது முனை சேர்க்கப்படவில்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the Maclaurin formula.",
+        "ta": "மெக்லாரின் தொடர் சூத்திரத்தை எழுதுக.",
+        "math": [
+          "f(x)=\\sum_{n=0}^{\\infty}\\dfrac{f^{(n)}(0)}{n!}x^n"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the function and its first two derivatives at zero.",
+        "ta": "சார்பையும் முதல் இரு வகைக்கெழுக்களையும் பூச்சியத்தில் மதிப்பிடுக.",
+        "math": [
+          "f(0)=0",
+          "f'(x)=\\dfrac1{1+x}\\implies f'(0)=1",
+          "f''(x)=-\\dfrac1{(1+x)^2}",
+          "f''(0)=-1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the third and fourth derivatives and their values.",
+        "ta": "மூன்றாம், நான்காம் வகைக்கெழுக்களையும் அவற்றின் மதிப்புகளையும் காண்க.",
+        "math": [
+          "f'''(x)=\\dfrac2{(1+x)^3}",
+          "f^{(4)}(x)=-\\dfrac6{(1+x)^4}",
+          "f'''(0)=2,\\quad f^{(4)}(0)=-6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute into the series and simplify the factorial coefficients.",
+        "ta": "தொடரில் பிரதியிட்டுக் காரணியல் கெழுக்களைச் சுருக்குக.",
+        "math": [
+          "x-\\dfrac{x^2}{2!}+\\dfrac{2x^3}{3!}-\\dfrac{6x^4}{4!}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the four nonzero terms and the valid interval.",
+        "ta": "நான்கு பூச்சியமற்ற உறுப்புகளையும் பொருந்தும் இடைவெளியையும் எழுதுக.",
+        "math": [
+          "\\log(1+x)=x-\\dfrac{x^2}{2}+\\dfrac{x^3}{3}-\\dfrac{x^4}{4}+\\cdots",
+          "-1<x\\le1"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.31": {
+    "diagram": null,
+    "planEn": "Tangent is an odd function, so only odd powers appear. Use its derivative identity to determine the coefficients of x, x cubed and x to the fifth power without a long chain of derivatives.",
+    "planTa": "டேன் சார்பு ஒற்றைச் சார்பு; ஒற்றை அடுக்குகள் மட்டுமே வரும். அதன் வகைக்கெழு முற்றொருமையைப் பயன்படுத்தி முதல், மூன்றாம், ஐந்தாம் அடுக்குக் கெழுக்களைக் காண்க.",
+    "checkEn": "The coefficients imply f'(0)=1, f'''(0)=2 and f⁽⁵⁾(0)=16, agreeing with the textbook derivative method. The nearest poles bound the interval of convergence.",
+    "checkTa": "கெழுக்களிலிருந்து முதல் வகைக்கெழு 1, மூன்றாவது 2, ஐந்தாவது 16 எனக் கிடைக்கிறது; நூலின் வகையிடல் முறையுடன் பொருந்துகிறது. அருகிலுள்ள வரையறுக்கப்படாத புள்ளிகள் ஒருங்கும் இடைவெளியை நிர்ணயிக்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let T be tangent and use oddness and the derivative at zero.",
+        "ta": "T என்பது டேன் என்க; ஒற்றைச் சார்புத் தன்மையையும் பூச்சியத்திலுள்ள வகைக்கெழுவையும் பயன்படுத்துக.",
+        "math": [
+          "T=\\tan x,\\quad T'(0)=1",
+          "T=x+Ax^3+Bx^5+\\cdots"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the proposed series.",
+        "ta": "தொடரை வகையிடுக.",
+        "math": [
+          "T'=1+3Ax^2+5Bx^4+\\cdots"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the identity for the derivative and square the series through x to the fourth power.",
+        "ta": "வகைக்கெழு முற்றொருமையையும் நான்காம் அடுக்கு வரையிலான வர்க்கத்தையும் பயன்படுத்துக.",
+        "math": [
+          "T'=1+T^2",
+          "1+T^2=1+x^2+2Ax^4+\\cdots"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compare coefficients of equal powers to solve for A and B.",
+        "ta": "ஒரே அடுக்குகளின் கெழுக்களை ஒப்பிட்டு A, B காண்க.",
+        "math": [
+          "3A=1\\implies A=\\dfrac13",
+          "5B=2A\\implies B=\\dfrac2{15}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the Maclaurin expansion to fifth order.",
+        "ta": "ஐந்தாம் அடுக்கு வரையிலான மெக்லாரின் விரிவை எழுதுக.",
+        "math": [
+          "\\tan x=x+\\dfrac{x^3}{3}+\\dfrac{2x^5}{15}+\\cdots",
+          "-\\dfrac\\pi2<x<\\dfrac\\pi2"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.32": {
+    "diagram": null,
+    "planEn": "Taylor series about x=2 uses powers of x−2, rather than powers of x. The first three terms are the function, first derivative and half the second derivative at 2.",
+    "planTa": "x=2-ஐ மையமாகக் கொண்ட டெய்லர் தொடரில் x-ன் அடுக்குகளுக்கு பதில் x−2-ன் அடுக்குகள் வரும். முதல் மூன்று உறுப்புகள் சார்பு மதிப்பு, முதல் வகைக்கெழு, இரண்டாம் வகைக்கெழுவின் பாதி.",
+    "checkEn": "The result agrees with the geometric series of «\\frac12(1+(x-2)/2)^{-1}» and converges for |x−2|<2.",
+    "checkTa": "«\\frac12(1+(x-2)/2)^{-1}» என்ற பெருக்குத் தொடருடன் விடை பொருந்துகிறது. |x−2|<2-இல் ஒருங்குகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the Taylor formula centred at 2.",
+        "ta": "2-ஐ மையமாகக் கொண்ட டெய்லர் தொடர் சூத்திரத்தை எழுதுக.",
+        "math": [
+          "f(2)+f'(2)(x-2)+\\dfrac{f''(2)}{2!}(x-2)^2+\\cdots"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate and evaluate the first three coefficients.",
+        "ta": "வகையிட்டு முதல் மூன்று கெழுக்களை மதிப்பிடுக.",
+        "math": [
+          "f(2)=\\dfrac12",
+          "f'(x)=-x^{-2}\\implies f'(2)=-\\dfrac14",
+          "f''(x)=2x^{-3}\\implies f''(2)=\\dfrac14"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute and simplify the first three terms.",
+        "ta": "பிரதியிட்டு முதல் மூன்று உறுப்புகளைச் சுருக்குக.",
+        "math": [
+          "\\dfrac1x=\\dfrac12-\\dfrac{x-2}{4}+\\dfrac{(x-2)^2}{8}-\\cdots"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.33": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2024",
+      "question": "29",
+      "marks": 2
+    },
+    "planEn": "Substitution at 1 gives zero divided by zero, so L’Hôpital’s rule is applicable to these differentiable polynomials. Differentiate numerator and denominator separately, not as a quotient.",
+    "planTa": "1-ஐப் பிரதியிட பூச்சியம் வகு பூச்சியம் கிடைக்கிறது; வகையிடத்தக்க பல்லுறுப்புகளுக்கு லோபிதாலின் விதி பொருந்தும். தொகுதி, பகுதியைத் தனித்தனியாக வகையிடுக.",
+    "checkEn": "Factoring cancels the common factor x−1 for x≠1, leaving (x−2)/(x−3), whose limit is also 1/2.",
+    "checkTa": "x≠1 எனில் பொதுக்காரணி x−1-ஐ நீக்க (x−2)/(x−3) கிடைக்கிறது. இதன் எல்லையும் 1/2.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Check the indeterminate form and differentiate the two polynomials.",
+        "ta": "தேறப்பெறா வடிவத்தைச் சரிபார்த்து இரு பல்லுறுப்புகளையும் வகையிடுக.",
+        "math": [
+          "\\dfrac{1-3+2}{1-4+3}\\leadsto\\dfrac00",
+          "L=\\lim_{x\\to1}\\dfrac{2x-3}{2x-4}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The new denominator is nonzero at 1; substitute.",
+        "ta": "புதிய பகுதி 1-இல் பூச்சியமல்ல; பிரதியிடுக.",
+        "math": [
+          "L=\\dfrac{-1}{-2}=\\dfrac12"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.34": {
+    "diagram": null,
+    "planEn": "The expression is the difference quotient of the power function at a. Treat a and n as constants. The textbook polynomial interpretation assumes a positive integer exponent; the same result applies whenever the power is differentiable near a.",
+    "planTa": "இது அடுக்குச் சார்பின் a-இலுள்ள மாற்ற விகிதம். a, n மாறிலிகள். நூலின் பல்லுறுப்பு விளக்கத்தில் n மிகை முழு எண்; a அருகே அடுக்குச் சார்பு வகையிடத்தக்கபோதும் முடிவு பொருந்தும்.",
+    "checkEn": "For example n=2 gives x+a after factoring and hence 2a, agreeing with the formula. For n=1 the limit is 1, including a=0.",
+    "checkTa": "n=2 எனில் காரணிப்படுத்த x+a கிடைக்கிறது; எல்லை 2a. n=1 எனில் a=0 உட்பட எல்லை 1.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "As x approaches a the numerator and denominator both approach zero.",
+        "ta": "x, a-ஐ நெருங்கும்போது தொகுதியும் பகுதியும் பூச்சியத்தை நெருங்குகின்றன.",
+        "math": [
+          "\\lim_{x\\to a}(x^n-a^n)=0",
+          "\\lim_{x\\to a}(x-a)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply L’Hôpital’s rule with respect to x and evaluate.",
+        "ta": "x-ஐப் பொறுத்து லோபிதாலின் விதியைப் பயன்படுத்தி மதிப்பிடுக.",
+        "math": [
+          "\\lim_{x\\to a}\\dfrac{x^n-a^n}{x-a}",
+          "=\\lim_{x\\to a}nx^{n-1}=na^{n-1}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.35": {
+    "diagram": null,
+    "planEn": "The sine numerator and x denominator both tend to zero. The chain rule contributes the constant m when differentiating sine of mx.",
+    "planTa": "சைன் தொகுதியும் x பகுதியும் பூச்சியத்தை நெருங்குகின்றன. mx-ன் சைனை வகையிடச் சங்கிலி விதியால் m மாறிலி கிடைக்கும்.",
+    "checkEn": "The result also follows from the standard sine limit in radians. It includes m=0, for which the expression is zero away from the origin.",
+    "checkTa": "ரேடியன் அளவில் சைனின் அடிப்படை எல்லையாலும் முடிவு கிடைக்கிறது. m=0 எனிலும் ஆதிப்புள்ளியைத் தவிர விகிதம் பூச்சியம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Recognize the zero-over-zero form and apply L’Hôpital’s rule.",
+        "ta": "பூச்சியம் வகு பூச்சியம் வடிவத்தைக் கண்டு லோபிதாலின் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "L=\\lim_{x\\to0}\\dfrac{\\sin(mx)}{x}",
+          "=\\lim_{x\\to0}m\\cos(mx)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the value of cosine at zero.",
+        "ta": "பூச்சியத்திலுள்ள கொசைன் மதிப்பைப் பயன்படுத்துக.",
+        "math": [
+          "L=m\\cos0=m"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.36": {
+    "diagram": null,
+    "planEn": "After one application of L’Hôpital’s rule, the new numerator tends to 1 and the denominator tends to zero. Evaluate the two one-sided limits separately; the rule cannot be applied again.",
+    "planTa": "லோபிதாலின் விதியை ஒருமுறை பயன்படுத்தியபின் புதிய தொகுதி 1-ஐயும் பகுதி பூச்சியத்தையும் நெருங்கும். இரு ஒருபக்க எல்லைகளையும் தனித்தனியாகக் காண்க; விதியை மீண்டும் பயன்படுத்த முடியாது.",
+    "checkEn": "The original expression has the sign of sin x near zero, since x² is positive. The opposite infinities confirm that the two-sided limit does not exist.",
+    "checkTa": "பூச்சியத்திற்கு அருகில் x² மிகை என்பதால் விகிதத்தின் குறி sin x-ன் குறியே. எதிரெதிர் முடிவிலிகள் இருபக்க எல்லை இல்லை என்பதை உறுதி செய்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the rule once on each side where x is nonzero.",
+        "ta": "x பூச்சியமற்ற ஒவ்வொரு பக்கத்திலும் விதியை ஒருமுறை பயன்படுத்துக.",
+        "math": [
+          "\\dfrac{(\\sin x)'}{(x^2)'}=\\dfrac{\\cos x}{2x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the right-hand limit.",
+        "ta": "வலப்பக்க எல்லையைக் காண்க.",
+        "math": [
+          "\\lim_{x\\to0^+}\\dfrac{\\sin x}{x^2}",
+          "=\\lim_{x\\to0^+}\\dfrac{\\cos x}{2x}=+\\infty"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the left-hand limit and compare.",
+        "ta": "இடப்பக்க எல்லையைக் கண்டு ஒப்பிடுக.",
+        "math": [
+          "\\lim_{x\\to0^-}\\dfrac{\\sin x}{x^2}",
+          "=\\lim_{x\\to0^-}\\dfrac{\\cos x}{2x}=-\\infty"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.37": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2026",
+      "question": "35",
+      "marks": 3
+    },
+    "planEn": "The given limit equals 1. The denominator must be defined near zero, so n is nonzero. Apply the rule twice to the successive zero-over-zero forms and solve the resulting algebraic equation.",
+    "planTa": "கொடுக்கப்பட்ட எல்லை 1. பகுதி பூச்சியத்திற்கு அருகில் வரையறுக்கப்பட n பூச்சியமற்றது. அடுத்தடுத்த பூச்சியம் வகு பூச்சியம் வடிவங்களுக்கு விதியை இருமுறை பயன்படுத்தி சமன்பாட்டைத் தீர்க்க.",
+    "checkEn": "When m=n or m=−n, cosine is even, so numerator and denominator are identical wherever defined.",
+    "checkTa": "m=n அல்லது m=−n எனில் கொசைன் இரட்டைச் சார்பு என்பதால் வரையறுக்கப்பட்ட இடங்களில் தொகுதியும் பகுதியும் சமம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply L’Hôpital’s rule to the original indeterminate form.",
+        "ta": "முதல் தேறப்பெறா வடிவத்திற்கு லோபிதாலின் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "L=\\lim_{\\theta\\to0}\\dfrac{m\\sin(m\\theta)}{n\\sin(n\\theta)}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The new quotient again has zero-over-zero form; differentiate separately once more.",
+        "ta": "புதிய விகிதமும் பூச்சியம் வகு பூச்சியம் வடிவம்; மீண்டும் தனித்தனியாக வகையிடுக.",
+        "math": [
+          "L=\\lim_{\\theta\\to0}\\dfrac{m^2\\cos(m\\theta)}{n^2\\cos(n\\theta)}",
+          "=\\dfrac{m^2}{n^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the given limit and solve, since n is nonzero.",
+        "ta": "கொடுக்கப்பட்ட எல்லையையும் n பூச்சியமற்றதையும் பயன்படுத்தித் தீர்க்க.",
+        "math": [
+          "\\dfrac{m^2}{n^2}=1",
+          "m^2=n^2\\implies m=\\pm n"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.38": {
+    "diagram": null,
+    "planEn": "Approach 1 from below so the logarithm is defined. Both logarithm and cotangent tend to negative infinity. After differentiating, simplify the cosecant before checking the next indeterminate form.",
+    "planTa": "மடக்கை வரையறுக்கப்பட 1-ஐ இடப்புறத்திலிருந்து நெருங்குக. மடக்கையும் கோடேன்ஜென்டும் எதிர்ம முடிவிலியை நெருங்குகின்றன. வகையிட்டபின் கோசீகன்டைச் சுருக்கி அடுத்த தேறப்பெறா வடிவத்தைச் சோதிக்க.",
+    "checkEn": "The simplified expression is nonnegative near 1 from the left and tends to zero. Cotangent's magnitude increases more quickly than the logarithm's.",
+    "checkTa": "இடப்புறத்திலிருந்து 1 அருகில் சுருக்கிய கோவை குறையற்றது; பூச்சியத்தை நெருங்கும். கோடேன்ஜென்டின் தனிமதிப்பு மடக்கையைவிட வேகமாக அதிகரிக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Identify the infinity-over-infinity form and differentiate both functions.",
+        "ta": "முடிவிலி வகு முடிவிலி வடிவத்தைக் கண்டு இரு சார்புகளையும் வகையிடுக.",
+        "math": [
+          "L=\\lim_{x\\to1^-}\\dfrac{-1/(1-x)}{-\\pi\\csc^2(\\pi x)}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Simplify and check that the new quotient tends to zero over zero.",
+        "ta": "சுருக்கிப் புதிய விகிதம் பூச்சியம் வகு பூச்சியம் வடிவம் எனச் சோதிக்க.",
+        "math": [
+          "L=\\lim_{x\\to1^-}\\dfrac{\\sin^2(\\pi x)}{\\pi(1-x)}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate once again and substitute the limiting angle.",
+        "ta": "மீண்டும் வகையிட்டு எல்லைக் கோணத்தைப் பிரதியிடுக.",
+        "math": [
+          "L=\\lim_{x\\to1^-}-2\\sin(\\pi x)\\cos(\\pi x)",
+          "=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.39": {
+    "diagram": null,
+    "planEn": "Two divergent terms are being subtracted; their difference is indeterminate. Combine them into a single fraction first, then apply L’Hôpital’s rule as long as its hypotheses hold.",
+    "planTa": "இரு முடிவிலி உறுப்புகள் கழிக்கப்படுகின்றன; அவற்றின் வித்தியாசம் தேறப்பெறாதது. முதலில் ஒரே பின்னமாக மாற்றி நிபந்தனைகள் நிறைவேறும் வரை லோபிதாலின் விதியைப் பயன்படுத்துக.",
+    "checkEn": "The exponential expansion gives numerator approximately x²/2 and denominator approximately x²; their ratio approaches 1/2.",
+    "checkTa": "அடுக்குக்குறி விரிவின்படி தொகுதி சுமார் x²/2, பகுதி சுமார் x². விகிதம் 1/2-ஐ நெருங்குகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Combine the two terms using a common denominator.",
+        "ta": "பொதுப் பகுதியைப் பயன்படுத்தி இரு உறுப்புகளையும் ஒன்றாக்குக.",
+        "math": [
+          "L=\\lim_{x\\to0^+}\\dfrac{e^x-1-x}{x(e^x-1)}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The quotient has zero-over-zero form. Differentiate both parts using the product rule below.",
+        "ta": "விகிதம் பூச்சியம் வகு பூச்சியம் வடிவம். பகுதியைப் பெருக்கல் விதியால் வகையிடுக.",
+        "math": [
+          "L=\\lim_{x\\to0^+}\\dfrac{e^x-1}{e^x-1+xe^x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The form is still zero over zero; apply the rule again and evaluate.",
+        "ta": "இன்னும் பூச்சியம் வகு பூச்சியம் வடிவம்; மீண்டும் விதியைப் பயன்படுத்தி மதிப்பிடுக.",
+        "math": [
+          "L=\\lim_{x\\to0^+}\\dfrac{e^x}{2e^x+xe^x}",
+          "=\\dfrac12"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.40": {
+    "diagram": null,
+    "planEn": "The product has indeterminate form zero times negative infinity. Rewrite it as a quotient with denominator 1/x, so L’Hôpital’s rule can be used.",
+    "planTa": "பெருக்கல் பூச்சியம் பெருக்கு எதிர்ம முடிவிலி வடிவம். பகுதி 1/x ஆக விகிதமாக மாற்றினால் லோபிதாலின் விதியைப் பயன்படுத்தலாம்.",
+    "checkEn": "For small positive x below 1, log x is negative. The product approaches zero from below, consistent with the result.",
+    "checkTa": "1-ஐவிடச் சிறிய மிகை x-க்கு log x எதிர்மம். பெருக்கல் குறைப்புறத்திலிருந்து பூச்சியத்தை நெருங்குகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Rewrite the product and identify the infinity-over-infinity form.",
+        "ta": "பெருக்கலை விகிதமாக மாற்றி முடிவிலி வகு முடிவிலி வடிவத்தைக் காண்க.",
+        "math": [
+          "L=\\lim_{x\\to0^+}\\dfrac{\\log x}{1/x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate numerator and denominator, simplify and take the limit.",
+        "ta": "தொகுதியையும் பகுதியையும் வகையிட்டுச் சுருக்கி எல்லையைக் காண்க.",
+        "math": [
+          "L=\\lim_{x\\to0^+}\\dfrac{1/x}{-1/x^2}",
+          "=\\lim_{x\\to0^+}(-x)=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.41": {
+    "diagram": null,
+    "historical": {
+      "session": "June 2025",
+      "question": "26",
+      "marks": 2
+    },
+    "planEn": "Both polynomials grow without bound as x increases. Two applications of L’Hôpital’s rule reduce the quotient to a constant divided by an unbounded quadratic.",
+    "planTa": "x அதிகரிக்க இரு பல்லுறுப்புகளும் முடிவிலியை நெருங்குகின்றன. லோபிதாலின் விதியை இருமுறை பயன்படுத்த மாறிலியை வரம்பின்றி வளரும் இருபடிக் கோவையால் வகுக்கும் விகிதம் கிடைக்கும்.",
+    "checkEn": "Dividing every numerator term by x⁴ gives 1/x²+17/x³+29/x⁴, each of which tends to zero.",
+    "checkTa": "தொகுதியின் ஒவ்வொரு உறுப்பையும் x⁴-ஆல் வகுத்தால் 1/x²+17/x³+29/x⁴ கிடைக்கிறது; அனைத்தும் பூச்சியத்தை நெருங்குகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply L’Hôpital’s rule to the infinity-over-infinity form.",
+        "ta": "முடிவிலி வகு முடிவிலி வடிவத்திற்கு லோபிதாலின் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "L=\\lim_{x\\to\\infty}\\dfrac{2x+17}{4x^3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The form remains indeterminate; differentiate again and evaluate.",
+        "ta": "இன்னும் தேறப்பெறா வடிவம்; மீண்டும் வகையிட்டு மதிப்பிடுக.",
+        "math": [
+          "L=\\lim_{x\\to\\infty}\\dfrac{2}{12x^2}=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.42": {
+    "diagram": null,
+    "planEn": "For a fixed positive integer m, every derivative of e to the x is unchanged. Differentiating the denominator m times reduces the power to the constant m factorial.",
+    "planTa": "நிலையான மிகை முழு எண் m-க்கு e-ன் x அடுக்கின் ஒவ்வொரு வகைக்கெழுவும் அதே சார்பு. பகுதியை m முறை வகையிட m காரணியல் என்ற மாறிலி கிடைக்கும்.",
+    "checkEn": "For positive x the exponential series includes the term x^(m+1)/(m+1)!, so e^x/x^m is at least x/(m+1)! and also grows without bound.",
+    "checkTa": "மிகை x-க்கு அடுக்குக்குறித் தொடரில் x^(m+1)/(m+1)! உறுப்பு உண்டு. எனவே e^x/x^m குறைந்தது x/(m+1)!; இது முடிவிலியை நெருங்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "For m≥1 the initial form is infinity over infinity. Apply the rule once.",
+        "ta": "m≥1 எனில் முதல் வடிவம் முடிவிலி வகு முடிவிலி. விதியை ஒருமுறை பயன்படுத்துக.",
+        "math": [
+          "L=\\lim_{x\\to\\infty}\\dfrac{e^x}{mx^{m-1}}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Continue while the denominator has positive degree. After m differentiations its value is m factorial.",
+        "ta": "பகுதியின் படி மிகையாக இருக்கும் வரை தொடர்க. m முறை வகையிட்டபின் m காரணியல் கிடைக்கும்.",
+        "math": [
+          "\\dfrac{d^m}{dx^m}x^m=m!",
+          "L=\\lim_{x\\to\\infty}\\dfrac{e^x}{m!}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The denominator is a positive constant and the numerator is unbounded.",
+        "ta": "பகுதி மிகை மாறிலி; தொகுதி வரம்பின்றி வளர்கிறது.",
+        "math": [
+          "L=+\\infty"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.43": {
+    "diagram": null,
+    "planEn": "The base tends to one while the exponent grows without bound. Instead of assuming the power's limit exists, take the logarithm first, find its limit, and then use continuity of the exponential.",
+    "planTa": "அடிமானம் ஒன்றையும் அடுக்கு முடிவிலியையும் நெருங்குகின்றன. அடுக்கின் எல்லை இருப்பதாகக் கருதாமல் முதலில் மடக்கையின் எல்லையைக் கண்டு, பின்னர் அடுக்குக்குறிச் சார்பின் தொடர்ச்சியைப் பயன்படுத்துக.",
+    "checkEn": "The logarithmic limit equals 1. Exponentiating yields e; it does not yield 1 just because the base approaches 1.",
+    "checkTa": "மடக்கையின் எல்லை 1. அடுக்குக்குறி எடுத்தால் e கிடைக்கும்; அடிமானம் 1-ஐ நெருங்குவதால் மட்டும் விடை 1 அல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Define the positive function and take its logarithm.",
+        "ta": "மிகைச் சார்பை வரையறுத்து மடக்கை எடுக்க.",
+        "math": [
+          "g(x)=(1+x)^{1/x}",
+          "\\log g(x)=\\dfrac{\\log(1+x)}x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply L’Hôpital’s rule to the logarithmic quotient.",
+        "ta": "மடக்கை விகிதத்திற்கு லோபிதாலின் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "\\lim_{x\\to0^+}\\log g(x)",
+          "=\\lim_{x\\to0^+}\\dfrac{1}{1+x}=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the continuity of the exponential function.",
+        "ta": "அடுக்குக்குறிச் சார்பின் தொடர்ச்சியைப் பயன்படுத்துக.",
+        "math": [
+          "\\lim_{x\\to0^+}g(x)=e^1=e"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.44": {
+    "diagram": null,
+    "planEn": "An unbounded base raised to an exponent approaching zero is indeterminate. Take natural logarithms and use the infinity-over-infinity version of L’Hôpital’s rule.",
+    "planTa": "முடிவிலியை நெருங்கும் அடிமானம் பூச்சியத்தை நெருங்கும் அடுக்குடன் தேறப்பெறா வடிவம். இயல் மடக்கை எடுத்து முடிவிலி வகு முடிவிலிக்குரிய லோபிதாலின் விதியைப் பயன்படுத்துக.",
+    "checkEn": "Dividing x/(1+2x) by x gives 1/(1/x+2), confirming the logarithmic limit 1/2.",
+    "checkTa": "x/(1+2x)-இன் தொகுதியையும் பகுதியையும் x-ஆல் வகுத்தால் 1/(1/x+2) கிடைக்கும். மடக்கை எல்லை 1/2.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Define the positive power and take its logarithm.",
+        "ta": "மிகை அடுக்குச் சார்பை வரையறுத்து மடக்கை எடுக்க.",
+        "math": [
+          "g(x)=(1+2x)^{1/(2\\log x)}",
+          "\\log g(x)=\\dfrac{\\log(1+2x)}{2\\log x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate numerator and denominator and evaluate the simplified ratio.",
+        "ta": "தொகுதி, பகுதியை வகையிட்டுச் சுருக்கிய விகிதத்தை மதிப்பிடுக.",
+        "math": [
+          "\\lim_{x\\to\\infty}\\log g(x)",
+          "=\\lim_{x\\to\\infty}\\dfrac{2/(1+2x)}{2/x}",
+          "=\\lim_{x\\to\\infty}\\dfrac{x}{1+2x}=\\dfrac12"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Exponentiate the limit using continuity.",
+        "ta": "தொடர்ச்சியைப் பயன்படுத்தி அடுக்குக்குறி எடுக்க.",
+        "math": [
+          "\\lim_{x\\to\\infty}g(x)=e^{1/2}=\\sqrt e"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.45": {
+    "diagram": null,
+    "planEn": "Near 1 the base x is positive, so natural logarithms are valid on either side. Taking logs changes the indeterminate power into a zero-over-zero quotient.",
+    "planTa": "1 அருகில் x மிகை; எனவே இருபுறமும் இயல் மடக்கை எடுக்கலாம். மடக்கை எடுத்தால் தேறப்பெறா அடுக்கு பூச்சியம் வகு பூச்சியம் விகிதமாக மாறுகிறது.",
+    "checkEn": "The minus sign in the exponent denominator 1−x is essential: replacing it by x−1 would change the limit to e.",
+    "checkTa": "அடுக்கின் பகுதியான 1−x-இன் எதிர்க்குறி முக்கியம். அதை x−1 என மாற்றினால் எல்லை e ஆக மாறும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Define the function and take its logarithm.",
+        "ta": "சார்பை வரையறுத்து மடக்கை எடுக்க.",
+        "math": [
+          "g(x)=x^{1/(1-x)}",
+          "\\log g(x)=\\dfrac{\\log x}{1-x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply L’Hôpital’s rule and evaluate the logarithmic limit.",
+        "ta": "லோபிதாலின் விதியைப் பயன்படுத்தி மடக்கை எல்லையை மதிப்பிடுக.",
+        "math": [
+          "\\lim_{x\\to1}\\log g(x)=\\lim_{x\\to1}\\dfrac{1/x}{-1}",
+          "=-1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Exponentiate the result.",
+        "ta": "முடிவிற்கு அடுக்குக்குறி எடுக்க.",
+        "math": [
+          "\\lim_{x\\to1}g(x)=e^{-1}=\\dfrac1e"
+        ]
+      }
+    ]
   }
 };
