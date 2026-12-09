@@ -6153,5 +6153,390 @@ window.SocratesGrade12 = {
         ]
       }
     ]
+  },
+  "g12-ch7-example-7.11": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "The derivative gives the tangent slope at the given point. The normal is perpendicular to the tangent, so its slope is the negative reciprocal. Use the same point in both line equations.",
+    "planTa": "கொடுக்கப்பட்ட புள்ளியில் வகைக்கெழு தொடுகோட்டின் சாய்வைக் கொடுக்கும். செங்கோடு தொடுகோட்டுக்குச் செங்குத்து; அதன் சாய்வு எதிர்மத் தலைகீழி. இரு கோட்டுச் சமன்பாடுகளிலும் ஒரே புள்ளியைப் பயன்படுத்துக.",
+    "checkEn": "The given point lies on the curve because «1^2+3(1)-2=2». It satisfies both final equations; the product of slopes is −1.",
+    "checkTa": "«1^2+3(1)-2=2» என்பதால் புள்ளி வளைவரையில் உள்ளது. இரு கோட்டுச் சமன்பாடுகளையும் நிறைவு செய்கிறது; சாய்வுகளின் பெருக்கல் பலன் −1.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the curve and substitute x=1.",
+        "ta": "வளைவரையை வகையிட்டு x=1 எனப் பிரதியிடுக.",
+        "math": [
+          "\\dfrac{dy}{dx}=2x+3",
+          "m_T=2(1)+3=5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the tangent through the given point.",
+        "ta": "கொடுக்கப்பட்ட புள்ளி வழியாகச் செல்லும் தொடுகோட்டை எழுதுக.",
+        "math": [
+          "y-2=5(x-1)",
+          "5x-y-3=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the slope of the perpendicular normal and its equation.",
+        "ta": "செங்கோட்டின் சாய்வையும் அதன் சமன்பாட்டையும் காண்க.",
+        "math": [
+          "m_N=-\\dfrac15",
+          "y-2=-\\dfrac15(x-1)",
+          "x+5y-11=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.12": {
+    "diagram": null,
+    "planEn": "A tangent parallel to the given line has the same slope, 1. Find the x-coordinates where the curve's derivative equals 1, then evaluate the curve to obtain the full points.",
+    "planTa": "கொடுக்கப்பட்ட கோட்டிற்கு இணையான தொடுகோட்டின் சாய்வு 1. வகைக்கெழு 1 ஆகும் x மதிப்புகளைக் கண்டு, வளைவரையில் பிரதியிட்டுப் புள்ளிகளைக் காண்க.",
+    "checkEn": "The derivative is 1 at both x=0 and x=2. Each corresponding y-coordinate is calculated from the original curve, not from the parallel line.",
+    "checkTa": "x=0 மற்றும் x=2 ஆகிய இரண்டிலும் வகைக்கெழு 1. ஒவ்வொரு y ஆயமும் மூல வளைவரையிலிருந்து பெறப்படுகிறது; இணைகோட்டிலிருந்து அல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate and equate the slope to that of y=x.",
+        "ta": "வகையிட்டு y=x கோட்டின் சாய்விற்குச் சமப்படுத்துக.",
+        "math": [
+          "\\dfrac{dy}{dx}=3x^2-6x+1",
+          "3x^2-6x+1=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Factor the equation and solve for x.",
+        "ta": "சமன்பாட்டைக் காரணிப்படுத்தி x மதிப்புகளைக் காண்க.",
+        "math": [
+          "3x(x-2)=0\\implies x=0,\\ 2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the original curve to recover the two points.",
+        "ta": "மூல வளைவரையில் பிரதியிட்டு இரு புள்ளிகளைக் காண்க.",
+        "math": [
+          "f(0)=-2",
+          "f(2)=8-12+2-2=-4",
+          "(0,-2),\\quad(2,-4)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.13": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "The curve is given by a parameter, so find its direction vector from the two time derivatives. Use equations of lines through the parameter point. A vector form avoids dividing by zero at vertical or horizontal tangents.",
+    "planTa": "வளைவரை துணையலகு வடிவில் உள்ளது. இரு வகைக்கெழுக்களிலிருந்து திசை வெக்டரைக் காண்க. துணையலகுப் புள்ளி வழிச் செல்லும் கோடுகளின் சமன்பாடுகளை எழுதுக. வெக்டர் வடிவம் செங்குத்து அல்லது கிடைமட்டத் தொடுகோடுகளில் பூச்சியத்தால் வகுப்பதைத் தவிர்க்கிறது.",
+    "checkEn": "The direction and its perpendicular are never simultaneously zero: «\\sin3t=0» implies «t=k\\pi/3», where «\\cos2t\\ne0». The two line equations therefore also cover vertical and horizontal special cases.",
+    "checkTa": "«\\sin3t=0» எனில் «t=k\\pi/3»; அப்போது «\\cos2t\\ne0». ஆகவே திசை வெக்டர் பூச்சியமல்ல. இரு சமன்பாடுகளும் செங்குத்து மற்றும் கிடைமட்டச் சிறப்பு நிலைகளுக்கும் பொருந்தும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate both coordinates with respect to the parameter.",
+        "ta": "இரு ஆயங்களையும் துணையலகைப் பொறுத்து வகையிடுக.",
+        "math": [
+          "x'=-6\\sin3t,\\quad y'=6\\cos2t"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Identify the point and a tangent direction; write its slope when defined.",
+        "ta": "புள்ளியையும் தொடுகோட்டுத் திசையையும் கண்டறிந்து சாய்வை எழுதுக.",
+        "math": [
+          "P=(2\\cos3t,3\\sin2t)",
+          "\\mathbf v=(-\\sin3t,\\cos2t)",
+          "m_T=-\\dfrac{\\cos2t}{\\sin3t}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the tangent using the perpendicular vector as a normal to the line.",
+        "ta": "தொடுகோட்டிற்குச் செங்குத்தான வெக்டரைப் பயன்படுத்தி அதன் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "(x-2\\cos3t)\\cos2t",
+          "+(y-3\\sin2t)\\sin3t=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Rearrange the tangent equation into the requested form.",
+        "ta": "தொடுகோட்டுச் சமன்பாட்டைச் சுருக்குக.",
+        "math": [
+          "\\begin{aligned}x\\cos2t+y\\sin3t&=2\\cos3t\\cos2t\\\\&\\quad+3\\sin2t\\sin3t\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the normal line, then use the double-angle identities.",
+        "ta": "செங்கோட்டை எழுதி இருமடங்குக் கோணச் சூத்திரங்களைப் பயன்படுத்துக.",
+        "math": [
+          "(x-2\\cos3t)\\sin3t",
+          "-(y-3\\sin2t)\\cos2t=0",
+          "\\begin{aligned}x\\sin3t-y\\cos2t&=\\sin6t\\\\&\\quad-\\dfrac32\\sin4t\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.14": {
+    "diagram": null,
+    "figureRequired": true,
+    "historical": {
+      "session": "March 2024",
+      "question": "41A",
+      "marks": 5
+    },
+    "planEn": "The angle between two curves is the acute angle between their tangents at an intersection. First find their common point, then find the two slopes there and apply the tangent-angle formula.",
+    "planTa": "இரு வளைவரைகளின் வெட்டுப்புள்ளியில் அவற்றின் தொடுகோடுகளுக்கிடையிலான குறுங்கோணமே வளைவரைகளுக்கிடையிலான கோணம். முதலில் வெட்டுப்புள்ளி, பின்னர் சாய்வுகள், இறுதியில் கோணச் சூத்திரம்.",
+    "checkEn": "The slopes have opposite signs and product −9. They are not perpendicular because the product is not −1; the acute angle has positive tangent 3/4.",
+    "checkTa": "சாய்வுகள் எதிரெதிர்க் குறியுடையவை; பெருக்கல் பலன் −9. இது −1 அல்ல என்பதால் செங்குத்தல்ல. குறுங்கோணத்தின் டேன்ஜென்ட் 3/4.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Equate the curves and solve for the common x-coordinate.",
+        "ta": "வளைவரைகளின் சமன்பாடுகளைச் சமப்படுத்தி பொது x ஆயத்தைக் காண்க.",
+        "math": [
+          "x^2=(x-3)^2",
+          "6x=9\\implies x=\\dfrac32"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Recover y and identify the intersection.",
+        "ta": "y ஆயத்தைக் கண்டு வெட்டுப்புள்ளியை எழுதுக.",
+        "math": [
+          "y=\\left(\\dfrac32\\right)^2=\\dfrac94",
+          "P=\\left(\\dfrac32,\\dfrac94\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the first curve and evaluate its slope.",
+        "ta": "முதல் வளைவரையை வகையிட்டு சாய்வைக் காண்க.",
+        "math": [
+          "m_1=2x\\big|_{x=3/2}=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the second curve and evaluate its slope.",
+        "ta": "இரண்டாம் வளைவரையை வகையிட்டு சாய்வைக் காண்க.",
+        "math": [
+          "m_2=2(x-3)\\big|_{x=3/2}=-3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the acute-angle formula and simplify.",
+        "ta": "குறுங்கோணச் சூத்திரத்தைப் பயன்படுத்திச் சுருக்குக.",
+        "math": [
+          "\\tan\\theta=\\left|\\dfrac{m_1-m_2}{1+m_1m_2}\\right|",
+          "=\\left|\\dfrac6{-8}\\right|=\\dfrac34",
+          "\\theta=\\tan^{-1}\\left(\\dfrac34\\right)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.15": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Find tangent directions at each of the two given points. At the origin one tangent is vertical, so use its geometric direction rather than attempting to substitute an undefined slope into the ordinary angle formula.",
+    "planTa": "கொடுக்கப்பட்ட இரு புள்ளிகளிலும் தொடுகோட்டுத் திசைகளைக் காண்க. ஆதிப்புள்ளியில் ஒரு தொடுகோடு செங்குத்தானது; வரையறுக்கப்படாத சாய்வைக் கோணச் சூத்திரத்தில் பிரதியிடாமல் வடிவியல் திசையைப் பயன்படுத்துக.",
+    "checkEn": "At the origin the axes are perpendicular. At (1,1) the two finite positive slopes are 2 and 1/2; their product is 1, not −1, so the second intersection is not orthogonal.",
+    "checkTa": "ஆதிப்புள்ளியில் அச்சுகள் செங்குத்தானவை. (1,1)-இல் இரு முடிவுற்ற மிகைச் சாய்வுகள் 2 மற்றும் 1/2; பெருக்கல் பலன் 1 என்பதால் இரண்டாம் வெட்டு செங்குத்தல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the two relations, using y as parameter for the second when needed.",
+        "ta": "இரு தொடர்புகளையும் வகையிடுக; தேவையெனில் இரண்டாவதற்கு y-ஐத் துணையலகாகக் கொள்ளுக.",
+        "math": [
+          "y=x^2\\implies\\dfrac{dy}{dx}=2x",
+          "x=y^2\\implies\\dfrac{dx}{dy}=2y"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At the origin the first tangent is horizontal and the second vertical.",
+        "ta": "ஆதிப்புள்ளியில் முதல் தொடுகோடு கிடைமட்டம்; இரண்டாவது செங்குத்து.",
+        "math": [
+          "y=0,\\qquad x=0",
+          "\\theta_1=\\dfrac{\\pi}{2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At (1,1), evaluate both finite slopes.",
+        "ta": "(1,1)-இல் இரு முடிவுற்ற சாய்வுகளையும் காண்க.",
+        "math": [
+          "m_1=2(1)=2",
+          "m_2=\\dfrac{1}{2(1)}=\\dfrac12"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the angle formula at the second point.",
+        "ta": "இரண்டாம் புள்ளியில் கோணச் சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\tan\\theta_2=\\left|\\dfrac{2-1/2}{1+2(1/2)}\\right|",
+          "=\\dfrac34"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the two angles with their respective points.",
+        "ta": "இரு புள்ளிகளுக்குரிய கோணங்களை எழுதுக.",
+        "math": [
+          "\\theta_{(0,0)}=\\dfrac{\\pi}{2}",
+          "\\theta_{(1,1)}=\\tan^{-1}\\left(\\dfrac34\\right)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.16": {
+    "diagram": null,
+    "planEn": "The intersections with the positive x-axis occur where sine is zero and x is positive. Differentiate sine to find the tangent slope at each crossing; the axis itself has slope zero.",
+    "planTa": "சைன் மதிப்பு பூச்சியமாகவும் x மிகையாகவும் உள்ள இடங்களில் மிகை x அச்சை வெட்டுகிறது. ஒவ்வொரு வெட்டிலும் தொடுகோட்டுச் சாய்வைக் காண சைனை வகையிடுக; அச்சின் சாய்வு பூச்சியம்.",
+    "checkEn": "The tangent slopes alternate between +1 and −1 at successive crossings, so the acute angle is the same at each one.",
+    "checkTa": "அடுத்தடுத்த வெட்டுகளில் தொடுகோட்டுச் சாய்வு +1, −1 என மாறுகிறது; ஒவ்வொரு வெட்டிலும் குறுங்கோணம் ஒன்றே.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the intersections with the positive x-axis and their tangent slopes.",
+        "ta": "மிகை x அச்சுடன் வெட்டும் புள்ளிகளையும் சாய்வுகளையும் காண்க.",
+        "math": [
+          "\\sin x=0\\implies x=n\\pi,\\ n=1,2,\\ldots",
+          "m_1=\\cos(n\\pi)=(-1)^n"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the slope of the x-axis to calculate the acute angle.",
+        "ta": "x அச்சின் சாய்வைப் பயன்படுத்திக் குறுங்கோணத்தைக் காண்க.",
+        "math": [
+          "m_2=0",
+          "\\tan\\theta=|(-1)^n|=1",
+          "\\theta=\\dfrac{\\pi}{4}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.17": {
+    "diagram": null,
+    "planEn": "Assume the curves meet at a common point and the four coefficients are nonzero, as required by the target reciprocals. Subtract the equations and use the perpendicularity of their normals. This avoids dividing by a possibly zero coordinate.",
+    "planTa": "இரு வளைவரைகளும் ஒரு பொதுப் புள்ளியில் சந்திப்பதாகவும், தலைகீழி உறுப்புகளுக்காக நான்கு கெழுக்களும் பூச்சியமற்றவை என்றும் கொள்க. சமன்பாடுகளைக் கழித்து செங்குத்து வெக்டர்களின் செங்குத்துத் தன்மையைப் பயன்படுத்துக. இதனால் பூச்சியமாக இருக்கக்கூடிய ஆயத்தால் வகுப்பது தவிர்க்கப்படுகிறது.",
+    "checkEn": "The common point cannot be the origin. Thus its squared coordinates form a nonzero solution of two homogeneous equations, and the determinant condition follows without assuming either slope is finite.",
+    "checkTa": "பொதுப் புள்ளி ஆதிப்புள்ளியாக முடியாது. ஆகவே அதன் வர்க்க ஆயங்கள் இரு ஒருபடித்தான சமன்பாடுகளின் பூச்சியமற்ற தீர்வாகும்; சாய்வுகள் முடிவுற்றவை என்று கருதாமலே அணிக்கோவை நிபந்தனை கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write both equations at their common point and subtract them.",
+        "ta": "பொதுப் புள்ளியில் இரு சமன்பாடுகளையும் எழுதிக் கழிக்க.",
+        "math": [
+          "ax_0^2+by_0^2=1",
+          "cx_0^2+dy_0^2=1",
+          "(a-c)x_0^2+(b-d)y_0^2=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find normals to the two implicit curves.",
+        "ta": "இரு உட்படு வளைவரைகளின் செங்குத்து வெக்டர்களைக் காண்க.",
+        "math": [
+          "\\mathbf n_1=(2ax_0,2by_0)",
+          "\\mathbf n_2=(2cx_0,2dy_0)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Orthogonal tangents imply orthogonal normals; take their dot product.",
+        "ta": "செங்குத்துத் தொடுகோடுகளின் செங்குத்து வெக்டர்களும் செங்குத்தானவை; திசையிலிப் பெருக்கலைக் காண்க.",
+        "math": [
+          "\\mathbf n_1\\cdot\\mathbf n_2=0",
+          "acx_0^2+bdy_0^2=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Since the squared coordinates are not both zero, the determinant vanishes.",
+        "ta": "வர்க்க ஆயங்கள் இரண்டும் பூச்சியமல்ல என்பதால் அணிக்கோவை பூச்சியம்.",
+        "math": [
+          "\\begin{vmatrix}a-c&b-d\\\\ac&bd\\end{vmatrix}=0",
+          "(a-c)bd=(b-d)ac"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide by the nonzero product abcd and rearrange.",
+        "ta": "பூச்சியமற்ற abcd-ஆல் வகுத்து மாற்றியமைக்க.",
+        "math": [
+          "\\dfrac1c-\\dfrac1a=\\dfrac1d-\\dfrac1b",
+          "\\boxed{\\dfrac1a-\\dfrac1b=\\dfrac1c-\\dfrac1d}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.18": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2023",
+      "question": "44B",
+      "marks": 5
+    },
+    "planEn": "Orthogonality requires the tangents to meet at 90°. Solve for the squared coordinates at any common point, differentiate both curves implicitly, and show that the product of the two slopes is −1.",
+    "planTa": "செங்குத்து வெட்டில் தொடுகோடுகளுக்கிடையிலான கோணம் 90°. பொதுப் புள்ளியின் வர்க்க ஆயங்களைத் தீர்த்து, இரு வளைவரைகளையும் உட்படு முறையில் வகையிட்டு சாய்வுகளின் பெருக்கல் பலன் −1 எனக் காட்டுக.",
+    "checkEn": "All four intersections have the same squared coordinates; neither y-coordinate is zero. Hence the slope product is defined and is −1 at every intersection.",
+    "checkTa": "நான்கு வெட்டுப்புள்ளிகளிலும் வர்க்க ஆயங்கள் ஒன்றே; y ஆயம் பூச்சியமல்ல. ஆகவே சாய்வுகளின் பெருக்கல் பலன் எல்லா வெட்டுகளிலும் −1.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Subtract the equations at an arbitrary common point.",
+        "ta": "ஏதேனும் ஒரு பொதுப் புள்ளியில் சமன்பாடுகளைக் கழிக்க.",
+        "math": [
+          "x_0^2+4y_0^2=8",
+          "x_0^2-2y_0^2=4",
+          "6y_0^2=4\\implies y_0^2=\\dfrac23"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute back to obtain the squared x-coordinate.",
+        "ta": "மீண்டும் பிரதியிட்டு x ஆயத்தின் வர்க்கத்தைக் காண்க.",
+        "math": [
+          "x_0^2=4+2\\left(\\dfrac23\\right)=\\dfrac{16}{3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the ellipse and evaluate its slope at the intersection.",
+        "ta": "நீள்வட்டத்தை வகையிட்டு வெட்டில் சாய்வைக் காண்க.",
+        "math": [
+          "2x+8y\\dfrac{dy}{dx}=0",
+          "m_1=-\\dfrac{x_0}{4y_0}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the hyperbola and evaluate its slope.",
+        "ta": "அதிபரவளையத்தை வகையிட்டு சாய்வைக் காண்க.",
+        "math": [
+          "2x-4y\\dfrac{dy}{dx}=0",
+          "m_2=\\dfrac{x_0}{2y_0}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply and substitute the squared coordinates; conclude orthogonality.",
+        "ta": "சாய்வுகளைப் பெருக்கி வர்க்க ஆயங்களைப் பிரதியிட்டுச் செங்குத்துத் தன்மையை நிறுவுக.",
+        "math": [
+          "m_1m_2=-\\dfrac{x_0^2}{8y_0^2}",
+          "=-\\dfrac{16/3}{8(2/3)}=-1"
+        ]
+      }
+    ]
   }
 };
