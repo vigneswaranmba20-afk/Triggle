@@ -7510,5 +7510,416 @@ window.SocratesGrade12 = {
         ]
       }
     ]
+  },
+  "g12-ch7-example-7.46": {
+    "diagram": null,
+    "planEn": "The sign of the first derivative determines whether the function increases or decreases on an interval. Here the derivative is linear, and its sign follows the sign of x.",
+    "planTa": "முதல் வகைக்கெழுவின் குறி சார்பு ஓர் இடைவெளியில் ஏறுகிறதா இறங்குகிறதா என்பதைத் தீர்மானிக்கிறது. இங்கு வகைக்கெழுவின் குறி x-ன் குறியைப் பொறுத்தது.",
+    "checkEn": "The derivative vanishes at x=0, but zero is not in either specified open interval. The sign is strict on both intervals.",
+    "checkTa": "x=0-இல் வகைக்கெழு பூச்சியம்; ஆனால் அது கொடுக்கப்பட்ட இரு திறந்த இடைவெளிகளிலும் இல்லை. இரண்டிலும் குறி கண்டிப்பானது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the function.",
+        "ta": "சார்பை வகையிடுக.",
+        "math": [
+          "f'(x)=2x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check the positive derivative in the first interval; conclude strictly increasing.",
+        "ta": "முதல் இடைவெளியில் வகைக்கெழு மிகை; எனவே திட்டமாக ஏறும்.",
+        "math": [
+          "2<x<7\\implies f'(x)=2x>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check the negative derivative in the second interval; conclude strictly decreasing.",
+        "ta": "இரண்டாம் இடைவெளியில் வகைக்கெழு குறை; எனவே திட்டமாக இறங்கும்.",
+        "math": [
+          "-2<x<0\\implies f'(x)=2x<0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.47": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2026",
+      "question": "26",
+      "marks": 2
+    },
+    "planEn": "Differentiate the polynomial. To prove strict increase on the specified interval, show the derivative is positive at every point of that interval.",
+    "planTa": "பல்லுறுப்புக் கோவையை வகையிடுக. கொடுக்கப்பட்ட இடைவெளியில் திட்டமாக ஏறுவதை நிறுவ ஒவ்வொரு புள்ளியிலும் வகைக்கெழு மிகை எனக் காட்டுக.",
+    "checkEn": "In fact the function increases strictly for every x>1; the requested interval is contained in that larger interval.",
+    "checkTa": "உண்மையில் x>1 முழுவதும் சார்பு திட்டமாக ஏறுகிறது. கேட்கப்பட்ட இடைவெளி அதில் அடங்குகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the first derivative.",
+        "ta": "முதல் வகைக்கெழுவைக் காண்க.",
+        "math": [
+          "f'(x)=2x-2=2(x-1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For x>2 the factor x−1 is positive, so apply the increasing-function criterion.",
+        "ta": "x>2 எனில் x−1 மிகை; ஏறும் சார்பின் நிபந்தனையைப் பயன்படுத்துக.",
+        "math": [
+          "x>2\\implies 2(x-1)>0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.48": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2026",
+      "question": "36",
+      "marks": 3
+    },
+    "planEn": "A continuous polynomial on a closed interval attains absolute extrema. Check every interior critical number and both endpoints, then compare the function values.",
+    "planTa": "மூடிய இடைவெளியில் தொடர்ச்சியான பல்லுறுப்புக் கோவை மீப்பெரு மற்றும் மீச்சிறு மதிப்புகளை அடையும். உள் நிலை எண்கள் மற்றும் இரு முனைகளிலும் சார்பு மதிப்புகளைக் கணக்கிட்டு ஒப்பிடுக.",
+    "checkEn": "The candidate values are 9, 20, −7 and 4. The largest and smallest are achieved inside the interval, not at the endpoints.",
+    "checkTa": "மதிப்புகள் 9, 20, −7, 4. மிகப்பெரிய மற்றும் மிகச்சிறிய மதிப்புகள் இடைவெளியின் உட்புறத்தில் கிடைக்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate and find all interior critical numbers.",
+        "ta": "வகையிட்டு அனைத்து உள் நிலை எண்களையும் காண்க.",
+        "math": [
+          "f'(x)=6x^2+6x-12",
+          "=6(x+2)(x-1)",
+          "f'(x)=0\\implies x=-2,1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the function at both endpoints and both critical numbers.",
+        "ta": "இரு முனைகளிலும் இரு நிலை எண்களிலும் சார்பை மதிப்பிடுக.",
+        "math": [
+          "f(-3)=-54+27+36=9",
+          "f(-2)=-16+12+24=20",
+          "f(1)=2+3-12=-7",
+          "f(2)=16+12-24=4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compare the four values to identify absolute extrema.",
+        "ta": "நான்கு மதிப்புகளையும் ஒப்பிட்டு மீப்பெரு, மீச்சிறு அறுதிகளைக் காண்க.",
+        "math": [
+          "\\max f=20\\quad(x=-2)",
+          "\\min f=-7\\quad(x=1)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.49": {
+    "diagram": null,
+    "planEn": "Use the closed-interval method: find interior critical numbers and compare their function values with those at both endpoints.",
+    "planTa": "மூடிய இடைவெளி முறையைப் பயன்படுத்துக: உள் நிலை எண்களைக் கண்டு அவற்றின் சார்பு மதிப்புகளை இரு முனை மதிப்புகளுடன் ஒப்பிடுக.",
+    "checkEn": "Cosine is bounded between −1 and 1, so multiplying by 3 confirms that neither −3 nor 3 can be exceeded.",
+    "checkTa": "கொசைன் −1, 1 இடையே உள்ளது; 3-ஆல் பெருக்கினால் −3, 3 ஆகிய வரம்புகளைத் தாண்ட முடியாது என்பது உறுதியாகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate and find the interior critical number.",
+        "ta": "வகையிட்டு உள் நிலை எண்ணைக் காண்க.",
+        "math": [
+          "f'(x)=-3\\sin x",
+          "f'(x)=0\\implies x=\\pi\\in(0,2\\pi)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate at the interior point and both endpoints.",
+        "ta": "உள் புள்ளியிலும் இரு முனைகளிலும் மதிப்பிடுக.",
+        "math": [
+          "f(0)=3,\\quad f(\\pi)=-3",
+          "f(2\\pi)=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compare the values; give every point where the extrema occur.",
+        "ta": "மதிப்புகளை ஒப்பிட்டு அறுதிகள் கிடைக்கும் அனைத்துப் புள்ளிகளையும் எழுதுக.",
+        "math": [
+          "\\max f=3\\quad(x=0,2\\pi)",
+          "\\min f=-3\\quad(x=\\pi)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.50": {
+    "diagram": null,
+    "planEn": "Factor the derivative to locate the stationary number. Use the derivative sign on either side to determine monotonicity and the type of local extremum.",
+    "planTa": "நிலையான எண்ணைக் காண வகைக்கெழுவைக் காரணிப்படுத்துக. இருபுற வகைக்கெழுக் குறிகளால் ஓரியல்பையும் இடஞ்சார்ந்த அறுதி வகையையும் தீர்மானிக்க.",
+    "checkEn": "Completing the square gives f(x)=(x−2)²≥0, confirming that the local minimum is also an absolute minimum. There is no local maximum.",
+    "checkTa": "முழு வர்க்கமாக மாற்ற f(x)=(x−2)²≥0. ஆகவே இடஞ்சார்ந்த சிறுமம் மீச்சிறு சிறுமமும் ஆகும். இடஞ்சார்ந்த பெருமம் இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate and solve the stationary equation.",
+        "ta": "வகையிட்டு நிலையான எண்ணைக் காண்க.",
+        "math": [
+          "f'(x)=2x-4=2(x-2)",
+          "f'(x)=0\\implies x=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Determine the sign and monotonicity on both intervals.",
+        "ta": "இரு இடைவெளிகளின் குறியையும் ஓரியல்பையும் காண்க.",
+        "math": [
+          "x<2\\implies f'(x)<0",
+          "x>2\\implies f'(x)>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The sign changes from negative to positive; evaluate the local minimum.",
+        "ta": "குறை குறியிலிருந்து மிகை குறிக்கு மாறுவதால் இடஞ்சார்ந்த சிறுமத்தை மதிப்பிடுக.",
+        "math": [
+          "f(2)=4-8+4=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.51": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "A critical number need not have zero derivative. The real cube root exists for negative and positive x, and f is defined at zero even though its derivative is not. Test the signs on both sides of zero.",
+    "planTa": "ஒரு நிலை எண்ணில் வகைக்கெழு பூச்சியமாக இருக்க வேண்டியதில்லை. மெய் கனமூலம் குறை, மிகை x-க்கும் உண்டு; பூச்சியத்தில் சார்பு வரையறுக்கப்பட்டாலும் வகைக்கெழு இல்லை. இருபுறக் குறிகளைச் சோதிக்க.",
+    "checkEn": "Since x^(2/3) is the square of the real cube root, it is nonnegative and vanishes at zero. The cusp is a genuine minimum, not a stationary point.",
+    "checkTa": "x^(2/3) என்பது மெய் கனமூலத்தின் வர்க்கம்; குறையற்றது, பூச்சியத்தில் பூச்சியம். கூர்முனை உண்மையான சிறுமம்; நிலையான புள்ளி அல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the derivative where x is nonzero and identify the critical number.",
+        "ta": "x பூச்சியமற்றபோது வகைக்கெழுவைக் கண்டு நிலை எண்ணை அடையாளம் காண்க.",
+        "math": [
+          "f'(x)=\\dfrac{2}{3\\sqrt[3]x}\\quad(x\\ne0)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The derivative is negative on the left and positive on the right; infer the monotonic intervals.",
+        "ta": "இடப்புறத்தில் வகைக்கெழு குறை; வலப்புறத்தில் மிகை. ஓரியல்பு இடைவெளிகளைத் தீர்மானிக்க.",
+        "math": [
+          "x<0\\implies f'(x)<0",
+          "x>0\\implies f'(x)>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The continuous function has a local minimum at the cusp, and no local maximum.",
+        "ta": "தொடர்ச்சிச் சார்பு கூர்முனையில் இடஞ்சார்ந்த சிறுமம் அடையும்; இடஞ்சார்ந்த பெருமம் இல்லை.",
+        "math": [
+          "f(0)=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.52": {
+    "diagram": null,
+    "planEn": "Differentiate the function and use the range of cosine to establish monotonicity. Check the derivative on both sides of each stationary point rather than assuming that a zero derivative implies an extremum.",
+    "planTa": "சார்பை வகையிட்டு கொசைனின் மதிப்பு வரம்பால் ஓரியல்பை நிறுவுக. வகைக்கெழு பூச்சியம் எனில் அறுதி எனக் கருதாமல் ஒவ்வொரு நிலையான புள்ளியின் இருபுறக் குறிகளையும் காண்க.",
+    "checkEn": "The derivative is nonnegative and is positive except at isolated points. Every nontrivial interval contains a subinterval of positive derivative, so the function is even strictly increasing and has no local extrema.",
+    "checkTa": "வகைக்கெழு குறையற்றது; தனித்த புள்ளிகளைத் தவிர மிகை. நீளமுள்ள ஒவ்வொரு இடைவெளியிலும் மிகை வகைக்கெழு கொண்ட துணை இடைவெளி உண்டு; ஆகவே சார்பு திட்டமாக ஏறும், இடஞ்சார்ந்த அறுதி இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the derivative and use the upper bound of cosine.",
+        "ta": "வகைக்கெழுவைக் கண்டு கொசைனின் மேல்வரம்பைப் பயன்படுத்துக.",
+        "math": [
+          "f'(x)=1-\\cos x\\ge0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Identify where the derivative is zero.",
+        "ta": "வகைக்கெழு பூச்சியமாகும் புள்ளிகளைக் காண்க.",
+        "math": [
+          "f'(x)=0\\iff x=2n\\pi,\\quad n\\in\\mathbb Z"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The derivative is positive on both sides of each such point. Conclude increasing on the real line with no local extrema.",
+        "ta": "ஒவ்வொரு புள்ளியின் இருபுறமும் வகைக்கெழு மிகை. மெய்யெண் கோட்டில் ஏறுகிறது; இடஞ்சார்ந்த அறுதி இல்லை.",
+        "math": []
+      }
+    ]
+  },
+  "g12-ch7-example-7.53": {
+    "diagram": null,
+    "planEn": "The logarithm restricts the domain to x>−1. Differentiate the logarithm and the rational term; the squared denominator is positive, so only the numerator controls the sign.",
+    "planTa": "மடக்கையால் சார்பகம் x>−1. மடக்கையையும் விகிதமுறு உறுப்பையும் வகையிடுக; வர்க்கப் பகுதி மிகை என்பதால் தொகுதி மட்டுமே குறியைத் தீர்மானிக்கிறது.",
+    "checkEn": "The sign switches from negative to positive at zero; the minimum is zero and no local maximum occurs.",
+    "checkTa": "பூச்சியத்தில் குறை குறியிலிருந்து மிகை குறிக்கு மாறுகிறது; சிறுமம் பூச்சியம். இடஞ்சார்ந்த பெருமம் இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the quotient rule and simplify the derivative.",
+        "ta": "வகுத்தல் விதியைப் பயன்படுத்தி வகைக்கெழுவைச் சுருக்குக.",
+        "math": [
+          "f'(x)=\\dfrac1{1+x}-\\dfrac{1+x-x}{(1+x)^2}",
+          "=\\dfrac{x}{(1+x)^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Identify the stationary point and derivative signs in the valid domain.",
+        "ta": "சார்பகத்தில் நிலையான புள்ளியையும் வகைக்கெழுக் குறிகளையும் காண்க.",
+        "math": [
+          "-1<x<0\\implies f'(x)<0",
+          "f'(0)=0",
+          "x>0\\implies f'(x)>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Conclude decreasing on (−1,0), increasing on (0,∞), and find the local minimum.",
+        "ta": "(−1,0)-இல் இறங்கும், (0,∞)-இல் ஏறும்; இடஞ்சார்ந்த சிறுமத்தைக் காண்க.",
+        "math": [
+          "f(0)=\\log1-0=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.54": {
+    "diagram": null,
+    "planEn": "Work only with x>0 because of log x. Use the product rule and solve the logarithmic stationary equation; its sign follows the monotonicity of the logarithm.",
+    "planTa": "log x காரணமாக x>0 மட்டும் கொள்ளுக. பெருக்கல் விதியால் வகையிட்டு மடக்கைச் சமன்பாட்டைத் தீர்க்க; குறி மடக்கையின் ஏறும் தன்மையால் கிடைக்கும்.",
+    "checkEn": "The second derivative is 1/x>0 throughout the domain, independently confirming the minimum at e⁻⁴.",
+    "checkTa": "சார்பகம் முழுவதும் இரண்டாம் வகைக்கெழு 1/x>0; இது e⁻⁴-இல் சிறுமத்தைத் தனியாக உறுதி செய்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the product and linear term.",
+        "ta": "பெருக்கல் உறுப்பையும் நேரியல் உறுப்பையும் வகையிடுக.",
+        "math": [
+          "f'(x)=\\log x+1+3=\\log x+4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set the derivative to zero and find the valid stationary number.",
+        "ta": "வகைக்கெழுவைப் பூச்சியமாக்கி சார்பகத்திலுள்ள நிலை எண்ணைக் காண்க.",
+        "math": [
+          "\\log x=-4\\implies x=e^{-4}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the signs on either side to determine monotonicity.",
+        "ta": "இருபுறக் குறிகளால் ஓரியல்பைத் தீர்மானிக்க.",
+        "math": [
+          "0<x<e^{-4}\\implies f'(x)<0",
+          "x>e^{-4}\\implies f'(x)>0"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "The first derivative changes from negative to positive. Evaluate the minimum value.",
+        "ta": "முதல் வகைக்கெழு குறையிலிருந்து மிகைக்கு மாறுகிறது. சிறும மதிப்பைக் காண்க.",
+        "math": [
+          "f(e^{-4})=-4e^{-4}+3e^{-4}",
+          "=-e^{-4}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.55": {
+    "diagram": null,
+    "planEn": "The denominator is positive for all real x. Differentiation gives a numerator whose sign is opposite to the sign of x. Use this to identify both monotonic intervals and the extremum.",
+    "planTa": "மெய் x அனைத்திற்கும் பகுதி மிகை. வகையிடும்போது தொகுதியின் குறி x-ன் குறிக்கு எதிரானது. இதனால் ஓரியல்பு இடைவெளிகளையும் அறுதியையும் காண்க.",
+    "checkEn": "The original function is positive and at most 1 because 1+x²≥1; this independently confirms the maximum at zero.",
+    "checkTa": "1+x²≥1 என்பதால் மூலச் சார்பு மிகை; அதிகபட்சம் 1. இது பூச்சியத்திலுள்ள பெருமத்தை உறுதிசெய்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate and solve the zero-derivative equation.",
+        "ta": "வகையிட்டு பூச்சிய வகைக்கெழுச் சமன்பாட்டைத் தீர்க்க.",
+        "math": [
+          "f'(x)=-\\dfrac{2x}{(1+x^2)^2}",
+          "f'(x)=0\\implies x=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check the signs; the function increases on the left and decreases on the right.",
+        "ta": "குறிகளைச் சோதிக்க; இடப்புறம் ஏறுகிறது, வலப்புறம் இறங்குகிறது.",
+        "math": [
+          "x<0\\implies f'(x)>0",
+          "x>0\\implies f'(x)<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the local maximum at the stationary point.",
+        "ta": "நிலையான புள்ளியில் இடஞ்சார்ந்த பெருமத்தை மதிப்பிடுக.",
+        "math": [
+          "f(0)=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.56": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "The quotient rule produces a squared positive denominator and numerator 1−x². Its zeros divide the real line into three sign intervals. Use sign changes to classify both extrema.",
+    "planTa": "வகுத்தல் விதியால் மிகை வர்க்கப் பகுதியும் 1−x² என்ற தொகுதியும் கிடைக்கும். அதன் பூச்சியங்கள் மெய் எண் கோட்டை மூன்று குறி இடைவெளிகளாகப் பிரிக்கின்றன. குறி மாற்றங்களால் இரு அறுதிகளையும் வகைப்படுத்துக.",
+    "checkEn": "The function is odd, so its extremum values at −1 and 1 have equal magnitudes and opposite signs. The graph confirms both turning points.",
+    "checkTa": "சார்பு ஒற்றைச் சார்பு; −1, 1-இல் அறுதி மதிப்புகளின் தனிமதிப்புகள் சமம், குறிகள் எதிரானவை. வரைபடம் இரு திருப்புப் புள்ளிகளையும் உறுதி செய்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate using the quotient rule.",
+        "ta": "வகுத்தல் விதியால் வகையிடுக.",
+        "math": [
+          "f'(x)=\\dfrac{1+x^2-2x^2}{(1+x^2)^2}",
+          "=\\dfrac{1-x^2}{(1+x^2)^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve the stationary equation.",
+        "ta": "நிலையான எண்களுக்கான சமன்பாட்டைத் தீர்க்க.",
+        "math": [
+          "1-x^2=0\\implies x=\\pm1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check the signs in all three open intervals.",
+        "ta": "மூன்று திறந்த இடைவெளிகளிலும் குறிகளைச் சோதிக்க.",
+        "math": [
+          "x<-1\\implies f'(x)<0",
+          "-1<x<1\\implies f'(x)>0",
+          "x>1\\implies f'(x)<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At x=−1 the sign changes from negative to positive; find the local minimum.",
+        "ta": "x=−1-இல் குறையிலிருந்து மிகைக்கு மாறுகிறது; இடஞ்சார்ந்த சிறுமத்தைக் காண்க.",
+        "math": [
+          "f(-1)=-\\dfrac12"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At x=1 the sign changes from positive to negative; find the local maximum.",
+        "ta": "x=1-இல் மிகையிலிருந்து குறைக்கு மாறுகிறது; இடஞ்சார்ந்த பெருமத்தைக் காண்க.",
+        "math": [
+          "f(1)=\\dfrac12"
+        ]
+      }
+    ]
   }
 };
