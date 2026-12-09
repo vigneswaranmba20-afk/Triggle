@@ -5,7 +5,7 @@ const {test} = require('node:test');
 const {tasks, digest, scriptCommands} = require('./registry.cjs');
 const {classify, diff, git, parseDiff} = require('./change-plan.cjs');
 const {createPlan, expectedJobs, selectBase, verifyEvidence, verifyPlan, verifyTargetedDiff} = require('./hyperdrive.cjs');
-const {schedule, runner} = require('./schedule.cjs');
+const {schedule, runner, maxLanes} = require('./schedule.cjs');
 
 const original = 'fbfd5ef162ddb82ae6a53ba9d4c821675ea19ba5';
 const sha = '1'.repeat(40);
@@ -177,7 +177,7 @@ test('uncorroborated artifacts cannot alter inventory or omit setup', () => {
     ]}]}};
   assert.deepEqual(initial, schedule(browser, [forged]));
   assert.deepEqual(initial, schedule(browser));
-  assert(initial.lanes.length <= 4);
+  assert(initial.lanes.length <= maxLanes);
   assert.equal(initial.lanes.flatMap(lane => lane.tests).length, browser.length);
   const valid = structuredClone(forged);
   valid.metrics.lanes = initial.lanes.map(lane => ({id: lane.id, setupClass: lane.setupClass, runner,
@@ -190,6 +190,7 @@ test('gate rejects skipped, failed, cancelled, incomplete, duplicate and stale e
   const records = plan.lanes.map(lane => ({
     version: 1, id: lane.id, sha, digest, runId: '42', attempt: 1,
     planHash: 'hash', runner, setupClass: lane.setupClass, setupMs: 1, testMs: 2,
+    ...(lane.id === 'g12-preview-student' ? {preparation:{id:'g12-staged',outcome:'passed',ms:1}} : {}),
     results: lane.tests.map(id => ({id, outcome: 'passed', ms: 1})),
   }));
   verifyEvidence(plan, 'hash', records, results);
@@ -449,4 +450,47 @@ test('HYPERDRIVE V2 textbook proof recognizes isolated math layout and rejects s
   verifyTargetedDiff(hybridPlan,hybridOpts.diffChanges,undefined,()=>true,readSocrates,readTextbook);
   assert.equal(createPlan(ctx,trusted,'web',{...hybridOpts,readSocrates:rev=>rev===base?original:encode(revised)+'alert(1);'}).strategy,'shadow');
   assert.equal(createPlan(ctx,trusted,'web',{...hybridOpts,readSocrates:()=>original}).strategy,'shadow');
+});
+
+test('TURBO browser capacity preserves exact test inventory and engine requirements', () => {
+  const browser = tasks.filter(task => task.group === 'browser');
+  assert.equal(maxLanes, 6);
+  for (const capacity of [1, 2, 4, 6]) {
+    const result = schedule(browser, [], capacity);
+    assert(result.lanes.length <= capacity);
+    assert.deepEqual(result.lanes.flatMap(lane => lane.tests).sort(), browser.map(task => task.id).sort());
+    for (const lane of result.lanes) {
+      assert.equal(lane.setupClass, lane.tests.some(id =>
+        browser.find(task => task.id === id).engines.includes('webkit')) ? 'webkit' : 'chromium');
+    }
+  }
+});
+
+test('TURBO full Grade 12 lanes require independent staging and exact student inventory', () => {
+  const primary = plan.lanes.find(lane => lane.id === 'g12-preview');
+  const student = plan.lanes.find(lane => lane.id === 'g12-preview-student');
+  assert(primary && student);
+  assert(primary.tests.includes('g12-staged'));
+  assert(primary.tests.includes('socrates-preflight'));
+  const ids = require('./g12-inventory.cjs').student.map(command =>
+    command.replaceAll('/tmp/samacheer-release', '"$G12_STAGE"').replaceAll('/tmp/g12-screenshots', '"$G12_SCREENSHOTS"'));
+  assert.deepEqual(student.tests, ids);
+  assert.deepEqual([...primary.tests, ...student.tests].sort(),
+    tasks.filter(task => task.group === 'g12-preview').map(task => task.id).sort());
+  const swapped = structuredClone(plan);
+  swapped.lanes.find(lane => lane.id === student.id).tests.push(
+    swapped.lanes.find(lane => lane.id === primary.id).tests.pop());
+  assert.throws(() => verifyPlan(swapped, ctx));
+  const evidence = plan.lanes.map(lane => ({
+    version:1, id:lane.id, sha, digest, runId:'42', attempt:1, planHash:'hash',
+    runner, setupClass:lane.setupClass, setupMs:1, testMs:2,
+    ...(lane.id === student.id ? {preparation:{id:'g12-staged',outcome:'passed',ms:1}} : {}),
+    results:lane.tests.map(id => ({id,outcome:'passed',ms:1})),
+  }));
+  verifyEvidence(plan, 'hash', evidence, expectedJobs(plan));
+  for (const invalid of [undefined, {id:'g12-staged',outcome:'failed',ms:1}, {id:'wrong',outcome:'passed',ms:1}]) {
+    const broken = structuredClone(evidence);
+    broken.find(record => record.id === student.id).preparation = invalid;
+    assert.throws(() => verifyEvidence(plan, 'hash', broken, expectedJobs(plan)));
+  }
 });
