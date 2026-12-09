@@ -6031,8 +6031,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "Price and supply change with time. Isolate price as a function of supply, then use the quotient rule followed by the chain rule. The supply rate is given, so this yields the price rate directly.",
     "planTa": "விலையும் இருப்பும் நேரத்துடன் மாறுகின்றன. விலையை இருப்பின் சார்பாக எழுதி வகுத்தல் விதியையும் சங்கிலி விதியையும் பயன்படுத்துக. கொடுக்கப்பட்ட இருப்பு வீதத்தால் விலை வீதம் கிடைக்கும்.",
-    "checkEn": "At x=90 the price is 18 rupees. Increasing the supply reduces price since the derivative is negative. The exact rate is approximately minus 0.32 rupees per week.",
-    "checkTa": "x=90 எனும்போது விலை 18 ரூபாய். வகைக்கெழு எதிர்மம் என்பதால் இருப்பு அதிகரிக்க விலை குறைகிறது. வீதம் தோராயமாக வாரத்திற்கு −0.32 ரூபாய்.",
+    "checkEn": "At «x=90» the price is 18 rupees. Increasing the supply reduces price since the derivative is negative. The exact rate is approximately minus 0.32 rupees per week.",
+    "checkTa": "«x=90» எனும்போது விலை 18 ரூபாய். வகைக்கெழு எதிர்மம் என்பதால் இருப்பு அதிகரிக்க விலை குறைகிறது. வீதம் தோராயமாக வாரத்திற்கு «-0.32» ரூபாய்.",
     "steps": [
       {
         "m": 1,
@@ -6106,7 +6106,7 @@ window.SocratesGrade12 = {
     "figureRequired": true,
     "planEn": "The two roads are perpendicular, forming a right triangle. Its two legs are the distances from P and its hypotenuse is the separation of the cars. Differentiate the Pythagorean relation in time.",
     "planTa": "இரு சாலைகளும் செங்குத்தாகச் சந்திப்பதால் செங்கோண முக்கோணம் உருவாகிறது. P-லிருந்து இரு மகிழுந்துகளின் தொலைவுகள் அதன் பக்கங்கள்; அவற்றுக்கிடையிலான தொலைவு கர்ணம். பிதாகரஸ் தொடர்பை நேரத்தைப் பொறுத்து வகையிடுக.",
-    "checkEn": "Both cars are moving away from P, so both leg rates are positive. The separation increases at approximately 127.6 km/h.",
+    "checkEn": "Both cars are moving away from P, so both leg rates are positive. The separation increases at approximately «127.6\\ \\text{km/h}».",
     "checkTa": "இரு மகிழுந்துகளும் P-லிருந்து விலகிச் செல்வதால் இரு பக்க வீதங்களும் மிகை. இடைத்தொலைவு தோராயமாக மணிக்கு 127.6 கி.மீ வீதத்தில் அதிகரிக்கிறது.",
     "steps": [
       {
@@ -6159,8 +6159,8 @@ window.SocratesGrade12 = {
     "figureRequired": true,
     "planEn": "The derivative gives the tangent slope at the given point. The normal is perpendicular to the tangent, so its slope is the negative reciprocal. Use the same point in both line equations.",
     "planTa": "கொடுக்கப்பட்ட புள்ளியில் வகைக்கெழு தொடுகோட்டின் சாய்வைக் கொடுக்கும். செங்கோடு தொடுகோட்டுக்குச் செங்குத்து; அதன் சாய்வு எதிர்மத் தலைகீழி. இரு கோட்டுச் சமன்பாடுகளிலும் ஒரே புள்ளியைப் பயன்படுத்துக.",
-    "checkEn": "The given point lies on the curve because «1^2+3(1)-2=2». It satisfies both final equations; the product of slopes is −1.",
-    "checkTa": "«1^2+3(1)-2=2» என்பதால் புள்ளி வளைவரையில் உள்ளது. இரு கோட்டுச் சமன்பாடுகளையும் நிறைவு செய்கிறது; சாய்வுகளின் பெருக்கல் பலன் −1.",
+    "checkEn": "The given point lies on the curve because «1^2+3(1)-2=2». It satisfies both final equations; the product of slopes is «-1».",
+    "checkTa": "«1^2+3(1)-2=2» என்பதால் புள்ளி வளைவரையில் உள்ளது. இரு கோட்டுச் சமன்பாடுகளையும் நிறைவு செய்கிறது; சாய்வுகளின் பெருக்கல் பலன் «-1».",
     "steps": [
       {
         "m": 1,
@@ -6196,8 +6196,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "A tangent parallel to the given line has the same slope, 1. Find the x-coordinates where the curve's derivative equals 1, then evaluate the curve to obtain the full points.",
     "planTa": "கொடுக்கப்பட்ட கோட்டிற்கு இணையான தொடுகோட்டின் சாய்வு 1. வகைக்கெழு 1 ஆகும் x மதிப்புகளைக் கண்டு, வளைவரையில் பிரதியிட்டுப் புள்ளிகளைக் காண்க.",
-    "checkEn": "The derivative is 1 at both x=0 and x=2. Each corresponding y-coordinate is calculated from the original curve, not from the parallel line.",
-    "checkTa": "x=0 மற்றும் x=2 ஆகிய இரண்டிலும் வகைக்கெழு 1. ஒவ்வொரு y ஆயமும் மூல வளைவரையிலிருந்து பெறப்படுகிறது; இணைகோட்டிலிருந்து அல்ல.",
+    "checkEn": "The derivative is 1 at both «x=0» and «x=2». Each corresponding y-coordinate is calculated from the original curve, not from the parallel line.",
+    "checkTa": "«x=0» மற்றும் «x=2» ஆகிய இரண்டிலும் வகைக்கெழு 1. ஒவ்வொரு y ஆயமும் மூல வளைவரையிலிருந்து பெறப்படுகிறது; இணைகோட்டிலிருந்து அல்ல.",
     "steps": [
       {
         "m": 1,
@@ -6293,8 +6293,8 @@ window.SocratesGrade12 = {
     },
     "planEn": "The angle between two curves is the acute angle between their tangents at an intersection. First find their common point, then find the two slopes there and apply the tangent-angle formula.",
     "planTa": "இரு வளைவரைகளின் வெட்டுப்புள்ளியில் அவற்றின் தொடுகோடுகளுக்கிடையிலான குறுங்கோணமே வளைவரைகளுக்கிடையிலான கோணம். முதலில் வெட்டுப்புள்ளி, பின்னர் சாய்வுகள், இறுதியில் கோணச் சூத்திரம்.",
-    "checkEn": "The slopes have opposite signs and product −9. They are not perpendicular because the product is not −1; the acute angle has positive tangent 3/4.",
-    "checkTa": "சாய்வுகள் எதிரெதிர்க் குறியுடையவை; பெருக்கல் பலன் −9. இது −1 அல்ல என்பதால் செங்குத்தல்ல. குறுங்கோணத்தின் டேன்ஜென்ட் 3/4.",
+    "checkEn": "The slopes have opposite signs and product «-9». They are not perpendicular because the product is not «-1»; the acute angle has positive tangent «\\dfrac34».",
+    "checkTa": "சாய்வுகள் எதிரெதிர்க் குறியுடையவை; பெருக்கல் பலன் «-9». இது «-1» அல்ல என்பதால் செங்குத்தல்ல. குறுங்கோணத்தின் டேன்ஜென்ட் «\\dfrac34».",
     "steps": [
       {
         "m": 1,
@@ -6347,8 +6347,8 @@ window.SocratesGrade12 = {
     "figureRequired": true,
     "planEn": "Find tangent directions at each of the two given points. At the origin one tangent is vertical, so use its geometric direction rather than attempting to substitute an undefined slope into the ordinary angle formula.",
     "planTa": "கொடுக்கப்பட்ட இரு புள்ளிகளிலும் தொடுகோட்டுத் திசைகளைக் காண்க. ஆதிப்புள்ளியில் ஒரு தொடுகோடு செங்குத்தானது; வரையறுக்கப்படாத சாய்வைக் கோணச் சூத்திரத்தில் பிரதியிடாமல் வடிவியல் திசையைப் பயன்படுத்துக.",
-    "checkEn": "At the origin the axes are perpendicular. At (1,1) the two finite positive slopes are 2 and 1/2; their product is 1, not −1, so the second intersection is not orthogonal.",
-    "checkTa": "ஆதிப்புள்ளியில் அச்சுகள் செங்குத்தானவை. (1,1)-இல் இரு முடிவுற்ற மிகைச் சாய்வுகள் 2 மற்றும் 1/2; பெருக்கல் பலன் 1 என்பதால் இரண்டாம் வெட்டு செங்குத்தல்ல.",
+    "checkEn": "At the origin the axes are perpendicular. At «(1,1)» the two finite positive slopes are 2 and «\\dfrac12»; their product is 1, not «-1», so the second intersection is not orthogonal.",
+    "checkTa": "ஆதிப்புள்ளியில் அச்சுகள் செங்குத்தானவை. «(1,1)»-இல் இரு முடிவுற்ற மிகைச் சாய்வுகள் 2 மற்றும் «\\dfrac12»; பெருக்கல் பலன் 1 என்பதால் இரண்டாம் வெட்டு செங்குத்தல்ல.",
     "steps": [
       {
         "m": 1,
@@ -6401,8 +6401,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "The intersections with the positive x-axis occur where sine is zero and x is positive. Differentiate sine to find the tangent slope at each crossing; the axis itself has slope zero.",
     "planTa": "சைன் மதிப்பு பூச்சியமாகவும் x மிகையாகவும் உள்ள இடங்களில் மிகை x அச்சை வெட்டுகிறது. ஒவ்வொரு வெட்டிலும் தொடுகோட்டுச் சாய்வைக் காண சைனை வகையிடுக; அச்சின் சாய்வு பூச்சியம்.",
-    "checkEn": "The tangent slopes alternate between +1 and −1 at successive crossings, so the acute angle is the same at each one.",
-    "checkTa": "அடுத்தடுத்த வெட்டுகளில் தொடுகோட்டுச் சாய்வு +1, −1 என மாறுகிறது; ஒவ்வொரு வெட்டிலும் குறுங்கோணம் ஒன்றே.",
+    "checkEn": "The tangent slopes alternate between «+1» and «-1» at successive crossings, so the acute angle is the same at each one.",
+    "checkTa": "அடுத்தடுத்த வெட்டுகளில் தொடுகோட்டுச் சாய்வு «+1», «-1» என மாறுகிறது; ஒவ்வொரு வெட்டிலும் குறுங்கோணம் ஒன்றே.",
     "steps": [
       {
         "m": 1,
@@ -6487,10 +6487,10 @@ window.SocratesGrade12 = {
       "question": "44B",
       "marks": 5
     },
-    "planEn": "Orthogonality requires the tangents to meet at 90°. Solve for the squared coordinates at any common point, differentiate both curves implicitly, and show that the product of the two slopes is −1.",
-    "planTa": "செங்குத்து வெட்டில் தொடுகோடுகளுக்கிடையிலான கோணம் 90°. பொதுப் புள்ளியின் வர்க்க ஆயங்களைத் தீர்த்து, இரு வளைவரைகளையும் உட்படு முறையில் வகையிட்டு சாய்வுகளின் பெருக்கல் பலன் −1 எனக் காட்டுக.",
-    "checkEn": "All four intersections have the same squared coordinates; neither y-coordinate is zero. Hence the slope product is defined and is −1 at every intersection.",
-    "checkTa": "நான்கு வெட்டுப்புள்ளிகளிலும் வர்க்க ஆயங்கள் ஒன்றே; y ஆயம் பூச்சியமல்ல. ஆகவே சாய்வுகளின் பெருக்கல் பலன் எல்லா வெட்டுகளிலும் −1.",
+    "planEn": "Orthogonality requires the tangents to meet at «90^\\circ». Solve for the squared coordinates at any common point, differentiate both curves implicitly, and show that the product of the two slopes is «-1».",
+    "planTa": "செங்குத்து வெட்டில் தொடுகோடுகளுக்கிடையிலான கோணம் «90^\\circ». பொதுப் புள்ளியின் வர்க்க ஆயங்களைத் தீர்த்து, இரு வளைவரைகளையும் உட்படு முறையில் வகையிட்டு சாய்வுகளின் பெருக்கல் பலன் «-1» எனக் காட்டுக.",
+    "checkEn": "All four intersections have the same squared coordinates; neither y-coordinate is zero. Hence the slope product is defined and is «-1» at every intersection.",
+    "checkTa": "நான்கு வெட்டுப்புள்ளிகளிலும் வர்க்க ஆயங்கள் ஒன்றே; y ஆயம் பூச்சியமல்ல. ஆகவே சாய்வுகளின் பெருக்கல் பலன் எல்லா வெட்டுகளிலும் «-1».",
     "steps": [
       {
         "m": 1,
@@ -6543,8 +6543,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "Rolle's theorem guarantees a horizontal tangent inside the interval when continuity, differentiability and equal endpoint values hold. Differentiate the product and reject roots at the endpoints.",
     "planTa": "தொடர்ச்சி, வகையிடத்தக்க தன்மை, முனை மதிப்புகள் சமம் ஆகியவை நிறைவேறினால் உள் இடைவெளியில் கிடைமட்டத் தொடுகோடு இருப்பதை ரோலின் தேற்றம் உறுதி செய்கிறது. பெருக்கலை வகையிட்டு முனைத் தீர்வுகளை நீக்குக.",
-    "checkEn": "The derivative is zero at 0, 1/2 and 1. Only 1/2 lies strictly between 0 and 1.",
-    "checkTa": "வகைக்கெழு 0, 1/2, 1 ஆகியவற்றில் பூச்சியம். இவற்றில் 1/2 மட்டுமே 0, 1 இடையே உள்ளது.",
+    "checkEn": "The derivative is zero at 0, «\\dfrac12» and 1. Only «\\dfrac12» lies strictly between 0 and 1.",
+    "checkTa": "வகைக்கெழு 0, «\\dfrac12», 1 ஆகியவற்றில் பூச்சியம். இவற்றில் «\\dfrac12» மட்டுமே 0, 1 இடையே உள்ளது.",
     "steps": [
       {
         "m": 1,
@@ -6578,8 +6578,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "The only singularity of this rational function is at zero, outside the given interval. Verify equal endpoint values before applying Rolle's theorem.",
     "planTa": "இவ்விகிதமுறு சார்பு பூச்சியத்தில் மட்டும் வரையறுக்கப்படவில்லை; அது கொடுக்கப்பட்ட இடைவெளிக்கு வெளியே உள்ளது. ரோலின் தேற்றத்திற்கு முன் முனை மதிப்புகளைச் சரிபார்க்க.",
-    "checkEn": "Both +1 and −1 solve the derivative equation, but −1 is outside the specified interval.",
-    "checkTa": "+1, −1 இரண்டும் வகைக்கெழுச் சமன்பாட்டின் தீர்வுகள்; ஆனால் −1 கொடுக்கப்பட்ட இடைவெளிக்கு வெளியே உள்ளது.",
+    "checkEn": "Both «+1» and «-1» solve the derivative equation, but «-1» is outside the specified interval.",
+    "checkTa": "«+1», «-1» இரண்டும் வகைக்கெழுச் சமன்பாட்டின் தீர்வுகள்; ஆனால் «-1» கொடுக்கப்பட்ட இடைவெளிக்கு வெளியே உள்ளது.",
     "steps": [
       {
         "m": 1,
@@ -6614,8 +6614,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "The logarithm is defined throughout the positive interval, so the smoothness conditions hold. Use logarithm properties to differentiate and then choose the root in the open interval.",
     "planTa": "மிகை இடைவெளி முழுவதும் மடக்கை வரையறுக்கப்படுகிறது; எனவே தொடர்ச்சியும் வகையிடத்தக்க தன்மையும் உள்ளன. மடக்கைப் பண்புகளால் வகையிட்டு திறந்த இடைவெளிக்குரிய மூலத்தைத் தேர்க.",
-    "checkEn": "The positive square root lies strictly between 2 and 3, because 4<6<9. The negative square root is outside.",
-    "checkTa": "4<6<9 என்பதால் மிகை வர்க்கமூலம் 2, 3 இடையே உள்ளது. குறை வர்க்கமூலம் வெளியே உள்ளது.",
+    "checkEn": "The positive square root lies strictly between 2 and 3, because «4<6<9». The negative square root is outside.",
+    "checkTa": "«4<6<9» என்பதால் மிகை வர்க்கமூலம் 2, 3 இடையே உள்ளது. குறை வர்க்கமூலம் வெளியே உள்ளது.",
     "steps": [
       {
         "m": 1,
@@ -6735,8 +6735,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "The given cubic equals one-half of the derivative of the quartic. Because the quartic has equal zero endpoint values, Rolle's theorem supplies a zero of its derivative between 2 and 7.",
     "planTa": "கொடுக்கப்பட்ட முப்படிக் கோவை நான்காம் படிக் கோவையின் வகைக்கெழுவின் பாதி. முனை மதிப்புகள் பூச்சியமாக சமம் என்பதால் 2, 7 இடையே வகைக்கெழுப் பூச்சியம் இருப்பதை ரோலின் தேற்றம் உறுதிப்படுத்துகிறது.",
-    "checkEn": "As an independent existence check, the cubic has values −30 and 180 at 2 and 7. Its continuity also guarantees a zero between them.",
-    "checkTa": "தனி சரிபார்ப்பு: முப்படிக் கோவையின் மதிப்புகள் 2-இல் −30, 7-இல் 180. அதன் தொடர்ச்சியாலும் இடையில் ஒரு பூச்சியம் உறுதி செய்யப்படுகிறது.",
+    "checkEn": "As an independent existence check, the cubic has values «-30» and 180 at 2 and 7. Its continuity also guarantees a zero between them.",
+    "checkTa": "தனி சரிபார்ப்பு: முப்படிக் கோவையின் மதிப்புகள் 2-இல் «-30», 7-இல் 180. அதன் தொடர்ச்சியாலும் இடையில் ஒரு பூச்சியம் உறுதி செய்யப்படுகிறது.",
     "steps": [
       {
         "m": 1,
@@ -6771,8 +6771,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "The mean value theorem makes the tangent slope equal the average slope between the endpoints. Since the function is a polynomial, continuity and differentiability are automatic.",
     "planTa": "சராசரி மதிப்புத் தேற்றப்படி தொடுகோட்டின் சாய்வு இரு முனைகளுக்கிடையிலான சராசரி சாய்விற்குச் சமம். பல்லுறுப்புக் கோவை என்பதால் தொடர்ச்சியும் வகையிடத்தக்க தன்மையும் உள்ளன.",
-    "checkEn": "Substitution gives f'(3/2)=−2, the same as the secant slope. The selected point is strictly inside (1,2).",
-    "checkTa": "பிரதியிட f'(3/2)=−2 கிடைக்கிறது; இது வெட்டுக்கோட்டின் சாய்விற்குச் சமம். புள்ளி (1,2) உள்ளே உள்ளது.",
+    "checkEn": "Substitution gives «f'\\!\\left(\\dfrac32\\right)=-2», the same as the secant slope. The selected point is strictly inside «(1,2)».",
+    "checkTa": "பிரதியிட «f'\\!\\left(\\dfrac32\\right)=-2» கிடைக்கிறது; இது வெட்டுக்கோட்டின் சாய்விற்குச் சமம். புள்ளி «(1,2)» உள்ளே உள்ளது.",
     "steps": [
       {
         "m": 1,
@@ -6807,7 +6807,7 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "Model the distance travelled as a continuous function of time, differentiable during the journey. The mean value theorem guarantees an instant at which the instantaneous speed equals the average speed.",
     "planTa": "பயணத் தொலைவு நேரத்தின் தொடர்ச்சிச் சார்பாகவும் பயணத்தின் உள் நேரங்களில் வகையிடத்தக்கதாகவும் கொள்க. சராசரி மதிப்புத் தேற்றப்படி கணப்பொழுது வேகம் சராசரி வேகத்திற்குச் சமமாகும் ஒரு கணம் உண்டு.",
-    "checkEn": "Even without knowing the truck's entire speed history, a differentiable journey with this total distance and time must include a speed above 80 km/h.",
+    "checkEn": "Even without knowing the truck's entire speed history, a differentiable journey with this total distance and time must include a speed above «80\\ \\text{km/h}».",
     "checkTa": "முழு வேக வரலாறு தெரியாவிட்டாலும், இத்தொலைவு மற்றும் நேரத்தைக் கொண்ட வகையிடத்தக்க பயணத்தில் மணிக்கு 80 கி.மீ.க்கு மேல் ஒரு வேகம் கட்டாயம் உண்டு.",
     "steps": [
       {
@@ -6841,8 +6841,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "The upper bound on the derivative limits the growth of the function between 2 and 7. Apply the mean value theorem to obtain an upper bound and then show that some function actually attains it.",
     "planTa": "வகைக்கெழுவின் மேல்வரம்பு 2 முதல் 7 வரை சார்பின் வளர்ச்சியைக் கட்டுப்படுத்துகிறது. சராசரி மதிப்புத் தேற்றத்தால் மேல்வரம்பைப் பெற்று, ஒரு சார்பு அதை அடைவதை நிறுவுக.",
-    "checkEn": "The linear function «f(x)=29x-41» obeys f(2)=17 and f'(x)=29 everywhere, and achieves the bound at 7.",
-    "checkTa": "«f(x)=29x-41» என்ற நேரியல் சார்பு f(2)=17, f'(x)=29 ஆகியவற்றை நிறைவு செய்து 7-இல் மேல்வரம்பை அடைகிறது.",
+    "checkEn": "The linear function «f(x)=29x-41» obeys «f(2)=17» and «f'(x)=29» everywhere, and achieves the bound at 7.",
+    "checkTa": "«f(x)=29x-41» என்ற நேரியல் சார்பு «f(2)=17», «f'(x)=29» ஆகியவற்றை நிறைவு செய்து 7-இல் மேல்வரம்பை அடைகிறது.",
     "steps": [
       {
         "m": 1,
@@ -6949,8 +6949,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "Maclaurin coefficients are the derivatives at zero divided by their corresponding factorials. The constant term vanishes, so calculate through the fourth derivative.",
     "planTa": "மெக்லாரின் தொடரின் கெழுக்கள் பூச்சியத்திலுள்ள வகைக்கெழுக்களை உரிய காரணியல்களால் வகுத்துக் கிடைப்பவை. மாறிலி உறுப்பு பூச்சியம்; ஆகவே நான்காம் வகைக்கெழு வரை காண்க.",
-    "checkEn": "The coefficients alternate in sign. The series converges for −1<x≤1, including the alternating harmonic series at x=1; the left endpoint is excluded.",
-    "checkTa": "கெழுக்களின் குறிகள் மாறிமாறி வருகின்றன. தொடர் −1<x≤1-இல் ஒருங்குகிறது; x=1-இல் மாறுகுறித் தொடர் கிடைக்கும். இடது முனை சேர்க்கப்படவில்லை.",
+    "checkEn": "The coefficients alternate in sign. The series converges for «-1<x\\le1», including the alternating harmonic series at «x=1»; the left endpoint is excluded.",
+    "checkTa": "கெழுக்களின் குறிகள் மாறிமாறி வருகின்றன. தொடர் «-1<x\\le1»-இல் ஒருங்குகிறது; «x=1»-இல் மாறுகுறித் தொடர் கிடைக்கும். இடது முனை சேர்க்கப்படவில்லை.",
     "steps": [
       {
         "m": 1,
@@ -7004,7 +7004,7 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "Tangent is an odd function, so only odd powers appear. Use its derivative identity to determine the coefficients of x, x cubed and x to the fifth power without a long chain of derivatives.",
     "planTa": "டேன் சார்பு ஒற்றைச் சார்பு; ஒற்றை அடுக்குகள் மட்டுமே வரும். அதன் வகைக்கெழு முற்றொருமையைப் பயன்படுத்தி முதல், மூன்றாம், ஐந்தாம் அடுக்குக் கெழுக்களைக் காண்க.",
-    "checkEn": "The coefficients imply f'(0)=1, f'''(0)=2 and f⁽⁵⁾(0)=16, agreeing with the textbook derivative method. The nearest poles bound the interval of convergence.",
+    "checkEn": "The coefficients imply «f'(0)=1», «f'''(0)=2» and «f^{(5)}(0)=16», agreeing with the textbook derivative method. The nearest poles bound the interval of convergence.",
     "checkTa": "கெழுக்களிலிருந்து முதல் வகைக்கெழு 1, மூன்றாவது 2, ஐந்தாவது 16 எனக் கிடைக்கிறது; நூலின் வகையிடல் முறையுடன் பொருந்துகிறது. அருகிலுள்ள வரையறுக்கப்படாத புள்ளிகள் ஒருங்கும் இடைவெளியை நிர்ணயிக்கின்றன.",
     "steps": [
       {
@@ -7055,10 +7055,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch7-example-7.32": {
     "diagram": null,
-    "planEn": "Taylor series about x=2 uses powers of x−2, rather than powers of x. The first three terms are the function, first derivative and half the second derivative at 2.",
-    "planTa": "x=2-ஐ மையமாகக் கொண்ட டெய்லர் தொடரில் x-ன் அடுக்குகளுக்கு பதில் x−2-ன் அடுக்குகள் வரும். முதல் மூன்று உறுப்புகள் சார்பு மதிப்பு, முதல் வகைக்கெழு, இரண்டாம் வகைக்கெழுவின் பாதி.",
-    "checkEn": "The result agrees with the geometric series of «\\frac12(1+(x-2)/2)^{-1}» and converges for |x−2|<2.",
-    "checkTa": "«\\frac12(1+(x-2)/2)^{-1}» என்ற பெருக்குத் தொடருடன் விடை பொருந்துகிறது. |x−2|<2-இல் ஒருங்குகிறது.",
+    "planEn": "Taylor series about «x=2» uses powers of «x-2», rather than powers of x. The first three terms are the function, first derivative and half the second derivative at 2.",
+    "planTa": "«x=2»-ஐ மையமாகக் கொண்ட டெய்லர் தொடரில் x-ன் அடுக்குகளுக்கு பதில் «x-2»-ன் அடுக்குகள் வரும். முதல் மூன்று உறுப்புகள் சார்பு மதிப்பு, முதல் வகைக்கெழு, இரண்டாம் வகைக்கெழுவின் பாதி.",
+    "checkEn": "The result agrees with the geometric series of «\\frac12(1+(x-2)/2)^{-1}» and converges for «|x-2|<2».",
+    "checkTa": "«\\frac12(1+(x-2)/2)^{-1}» என்ற பெருக்குத் தொடருடன் விடை பொருந்துகிறது. «|x-2|<2»-இல் ஒருங்குகிறது.",
     "steps": [
       {
         "m": 1,
@@ -7097,8 +7097,8 @@ window.SocratesGrade12 = {
     },
     "planEn": "Substitution at 1 gives zero divided by zero, so L’Hôpital’s rule is applicable to these differentiable polynomials. Differentiate numerator and denominator separately, not as a quotient.",
     "planTa": "1-ஐப் பிரதியிட பூச்சியம் வகு பூச்சியம் கிடைக்கிறது; வகையிடத்தக்க பல்லுறுப்புகளுக்கு லோபிதாலின் விதி பொருந்தும். தொகுதி, பகுதியைத் தனித்தனியாக வகையிடுக.",
-    "checkEn": "Factoring cancels the common factor x−1 for x≠1, leaving (x−2)/(x−3), whose limit is also 1/2.",
-    "checkTa": "x≠1 எனில் பொதுக்காரணி x−1-ஐ நீக்க (x−2)/(x−3) கிடைக்கிறது. இதன் எல்லையும் 1/2.",
+    "checkEn": "Factoring cancels the common factor «x-1» for «x\\ne1», leaving «\\dfrac{x-2}{x-3}», whose limit is also «\\dfrac12».",
+    "checkTa": "«x\\ne1» எனில் பொதுக்காரணி «x-1»-ஐ நீக்க «\\dfrac{x-2}{x-3}» கிடைக்கிறது. இதன் எல்லையும் «\\dfrac12».",
     "steps": [
       {
         "m": 1,
@@ -7123,8 +7123,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "The expression is the difference quotient of the power function at a. Treat a and n as constants. The textbook polynomial interpretation assumes a positive integer exponent; the same result applies whenever the power is differentiable near a.",
     "planTa": "இது அடுக்குச் சார்பின் a-இலுள்ள மாற்ற விகிதம். a, n மாறிலிகள். நூலின் பல்லுறுப்பு விளக்கத்தில் n மிகை முழு எண்; a அருகே அடுக்குச் சார்பு வகையிடத்தக்கபோதும் முடிவு பொருந்தும்.",
-    "checkEn": "For example n=2 gives x+a after factoring and hence 2a, agreeing with the formula. For n=1 the limit is 1, including a=0.",
-    "checkTa": "n=2 எனில் காரணிப்படுத்த x+a கிடைக்கிறது; எல்லை 2a. n=1 எனில் a=0 உட்பட எல்லை 1.",
+    "checkEn": "For example «n=2» gives «x+a» after factoring and hence 2a, agreeing with the formula. For «n=1» the limit is 1, including «a=0».",
+    "checkTa": "«n=2» எனில் காரணிப்படுத்த «x+a» கிடைக்கிறது; எல்லை 2a. «n=1» எனில் «a=0» உட்பட எல்லை 1.",
     "steps": [
       {
         "m": 1,
@@ -7150,8 +7150,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "The sine numerator and x denominator both tend to zero. The chain rule contributes the constant m when differentiating sine of mx.",
     "planTa": "சைன் தொகுதியும் x பகுதியும் பூச்சியத்தை நெருங்குகின்றன. mx-ன் சைனை வகையிடச் சங்கிலி விதியால் m மாறிலி கிடைக்கும்.",
-    "checkEn": "The result also follows from the standard sine limit in radians. It includes m=0, for which the expression is zero away from the origin.",
-    "checkTa": "ரேடியன் அளவில் சைனின் அடிப்படை எல்லையாலும் முடிவு கிடைக்கிறது. m=0 எனிலும் ஆதிப்புள்ளியைத் தவிர விகிதம் பூச்சியம்.",
+    "checkEn": "The result also follows from the standard sine limit in radians. It includes «m=0», for which the expression is zero away from the origin.",
+    "checkTa": "ரேடியன் அளவில் சைனின் அடிப்படை எல்லையாலும் முடிவு கிடைக்கிறது. «m=0» எனிலும் ஆதிப்புள்ளியைத் தவிர விகிதம் பூச்சியம்.",
     "steps": [
       {
         "m": 1,
@@ -7176,8 +7176,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "After one application of L’Hôpital’s rule, the new numerator tends to 1 and the denominator tends to zero. Evaluate the two one-sided limits separately; the rule cannot be applied again.",
     "planTa": "லோபிதாலின் விதியை ஒருமுறை பயன்படுத்தியபின் புதிய தொகுதி 1-ஐயும் பகுதி பூச்சியத்தையும் நெருங்கும். இரு ஒருபக்க எல்லைகளையும் தனித்தனியாகக் காண்க; விதியை மீண்டும் பயன்படுத்த முடியாது.",
-    "checkEn": "The original expression has the sign of sin x near zero, since x² is positive. The opposite infinities confirm that the two-sided limit does not exist.",
-    "checkTa": "பூச்சியத்திற்கு அருகில் x² மிகை என்பதால் விகிதத்தின் குறி sin x-ன் குறியே. எதிரெதிர் முடிவிலிகள் இருபக்க எல்லை இல்லை என்பதை உறுதி செய்கின்றன.",
+    "checkEn": "The original expression has the sign of «\\sin x» near zero, since «x^2» is positive. The opposite infinities confirm that the two-sided limit does not exist.",
+    "checkTa": "பூச்சியத்திற்கு அருகில் «x^2» மிகை என்பதால் விகிதத்தின் குறி «\\sin x»-ன் குறியே. எதிரெதிர் முடிவிலிகள் இருபக்க எல்லை இல்லை என்பதை உறுதி செய்கின்றன.",
     "steps": [
       {
         "m": 1,
@@ -7216,8 +7216,8 @@ window.SocratesGrade12 = {
     },
     "planEn": "The given limit equals 1. The denominator must be defined near zero, so n is nonzero. Apply the rule twice to the successive zero-over-zero forms and solve the resulting algebraic equation.",
     "planTa": "கொடுக்கப்பட்ட எல்லை 1. பகுதி பூச்சியத்திற்கு அருகில் வரையறுக்கப்பட n பூச்சியமற்றது. அடுத்தடுத்த பூச்சியம் வகு பூச்சியம் வடிவங்களுக்கு விதியை இருமுறை பயன்படுத்தி சமன்பாட்டைத் தீர்க்க.",
-    "checkEn": "When m=n or m=−n, cosine is even, so numerator and denominator are identical wherever defined.",
-    "checkTa": "m=n அல்லது m=−n எனில் கொசைன் இரட்டைச் சார்பு என்பதால் வரையறுக்கப்பட்ட இடங்களில் தொகுதியும் பகுதியும் சமம்.",
+    "checkEn": "When «m=n» or «m=-n», cosine is even, so numerator and denominator are identical wherever defined.",
+    "checkTa": "«m=n» அல்லது «m=-n» எனில் கொசைன் இரட்டைச் சார்பு என்பதால் வரையறுக்கப்பட்ட இடங்களில் தொகுதியும் பகுதியும் சமம்.",
     "steps": [
       {
         "m": 1,
@@ -7285,8 +7285,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "Two divergent terms are being subtracted; their difference is indeterminate. Combine them into a single fraction first, then apply L’Hôpital’s rule as long as its hypotheses hold.",
     "planTa": "இரு முடிவிலி உறுப்புகள் கழிக்கப்படுகின்றன; அவற்றின் வித்தியாசம் தேறப்பெறாதது. முதலில் ஒரே பின்னமாக மாற்றி நிபந்தனைகள் நிறைவேறும் வரை லோபிதாலின் விதியைப் பயன்படுத்துக.",
-    "checkEn": "The exponential expansion gives numerator approximately x²/2 and denominator approximately x²; their ratio approaches 1/2.",
-    "checkTa": "அடுக்குக்குறி விரிவின்படி தொகுதி சுமார் x²/2, பகுதி சுமார் x². விகிதம் 1/2-ஐ நெருங்குகிறது.",
+    "checkEn": "The exponential expansion gives numerator approximately «\\dfrac{x^2}{2}» and denominator approximately «x^2»; their ratio approaches «\\dfrac12».",
+    "checkTa": "அடுக்குக்குறி விரிவின்படி தொகுதி சுமார் «\\dfrac{x^2}{2}», பகுதி சுமார் «x^2». விகிதம் «\\dfrac12»-ஐ நெருங்குகிறது.",
     "steps": [
       {
         "m": 1,
@@ -7317,8 +7317,8 @@ window.SocratesGrade12 = {
   },
   "g12-ch7-example-7.40": {
     "diagram": null,
-    "planEn": "The product has indeterminate form zero times negative infinity. Rewrite it as a quotient with denominator 1/x, so L’Hôpital’s rule can be used.",
-    "planTa": "பெருக்கல் பூச்சியம் பெருக்கு எதிர்ம முடிவிலி வடிவம். பகுதி 1/x ஆக விகிதமாக மாற்றினால் லோபிதாலின் விதியைப் பயன்படுத்தலாம்.",
+    "planEn": "The product has indeterminate form zero times negative infinity. Rewrite it as a quotient with denominator «\\dfrac1x», so L’Hôpital’s rule can be used.",
+    "planTa": "பெருக்கல் பூச்சியம் பெருக்கு எதிர்ம முடிவிலி வடிவம். பகுதி «\\dfrac1x» ஆக விகிதமாக மாற்றினால் லோபிதாலின் விதியைப் பயன்படுத்தலாம்.",
     "checkEn": "For small positive x below 1, log x is negative. The product approaches zero from below, consistent with the result.",
     "checkTa": "1-ஐவிடச் சிறிய மிகை x-க்கு log x எதிர்மம். பெருக்கல் குறைப்புறத்திலிருந்து பூச்சியத்தை நெருங்குகிறது.",
     "steps": [
@@ -7350,8 +7350,8 @@ window.SocratesGrade12 = {
     },
     "planEn": "Both polynomials grow without bound as x increases. Two applications of L’Hôpital’s rule reduce the quotient to a constant divided by an unbounded quadratic.",
     "planTa": "x அதிகரிக்க இரு பல்லுறுப்புகளும் முடிவிலியை நெருங்குகின்றன. லோபிதாலின் விதியை இருமுறை பயன்படுத்த மாறிலியை வரம்பின்றி வளரும் இருபடிக் கோவையால் வகுக்கும் விகிதம் கிடைக்கும்.",
-    "checkEn": "Dividing every numerator term by x⁴ gives 1/x²+17/x³+29/x⁴, each of which tends to zero.",
-    "checkTa": "தொகுதியின் ஒவ்வொரு உறுப்பையும் x⁴-ஆல் வகுத்தால் 1/x²+17/x³+29/x⁴ கிடைக்கிறது; அனைத்தும் பூச்சியத்தை நெருங்குகின்றன.",
+    "checkEn": "Dividing every numerator term by «x^4» gives «\\dfrac{1}{x^2}+\\dfrac{17}{x^3}+\\dfrac{29}{x^4}», each of which tends to zero.",
+    "checkTa": "தொகுதியின் ஒவ்வொரு உறுப்பையும் «x^4»-ஆல் வகுத்தால் «\\dfrac{1}{x^2}+\\dfrac{17}{x^3}+\\dfrac{29}{x^4}» கிடைக்கிறது; அனைத்தும் பூச்சியத்தை நெருங்குகின்றன.",
     "steps": [
       {
         "m": 1,
@@ -7375,8 +7375,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "For a fixed positive integer m, every derivative of e to the x is unchanged. Differentiating the denominator m times reduces the power to the constant m factorial.",
     "planTa": "நிலையான மிகை முழு எண் m-க்கு e-ன் x அடுக்கின் ஒவ்வொரு வகைக்கெழுவும் அதே சார்பு. பகுதியை m முறை வகையிட m காரணியல் என்ற மாறிலி கிடைக்கும்.",
-    "checkEn": "For positive x the exponential series includes the term x^(m+1)/(m+1)!, so e^x/x^m is at least x/(m+1)! and also grows without bound.",
-    "checkTa": "மிகை x-க்கு அடுக்குக்குறித் தொடரில் x^(m+1)/(m+1)! உறுப்பு உண்டு. எனவே e^x/x^m குறைந்தது x/(m+1)!; இது முடிவிலியை நெருங்கும்.",
+    "checkEn": "For positive x the exponential series includes the term «\\dfrac{x^{m+1}}{(m+1)!}», so «\\dfrac{e^x}{x^m}» is at least «\\dfrac{x}{(m+1)!}» and also grows without bound.",
+    "checkTa": "மிகை x-க்கு அடுக்குக்குறித் தொடரில் «\\dfrac{x^{m+1}}{(m+1)!}» உறுப்பு உண்டு. எனவே «\\dfrac{e^x}{x^m}» குறைந்தது «\\dfrac{x}{(m+1)!}»; இது முடிவிலியை நெருங்கும்.",
     "steps": [
       {
         "m": 1,
@@ -7444,8 +7444,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "An unbounded base raised to an exponent approaching zero is indeterminate. Take natural logarithms and use the infinity-over-infinity version of L’Hôpital’s rule.",
     "planTa": "முடிவிலியை நெருங்கும் அடிமானம் பூச்சியத்தை நெருங்கும் அடுக்குடன் தேறப்பெறா வடிவம். இயல் மடக்கை எடுத்து முடிவிலி வகு முடிவிலிக்குரிய லோபிதாலின் விதியைப் பயன்படுத்துக.",
-    "checkEn": "Dividing x/(1+2x) by x gives 1/(1/x+2), confirming the logarithmic limit 1/2.",
-    "checkTa": "x/(1+2x)-இன் தொகுதியையும் பகுதியையும் x-ஆல் வகுத்தால் 1/(1/x+2) கிடைக்கும். மடக்கை எல்லை 1/2.",
+    "checkEn": "Dividing «\\dfrac{x}{1+2x}» by x gives «\\dfrac{1}{\\frac1x+2}», confirming the logarithmic limit «\\dfrac12».",
+    "checkTa": "«\\dfrac{x}{1+2x}»-இன் தொகுதியையும் பகுதியையும் x-ஆல் வகுத்தால் «\\dfrac{1}{\\frac1x+2}» கிடைக்கும். மடக்கை எல்லை «\\dfrac12».",
     "steps": [
       {
         "m": 1,
@@ -7480,8 +7480,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "Near 1 the base x is positive, so natural logarithms are valid on either side. Taking logs changes the indeterminate power into a zero-over-zero quotient.",
     "planTa": "1 அருகில் x மிகை; எனவே இருபுறமும் இயல் மடக்கை எடுக்கலாம். மடக்கை எடுத்தால் தேறப்பெறா அடுக்கு பூச்சியம் வகு பூச்சியம் விகிதமாக மாறுகிறது.",
-    "checkEn": "The minus sign in the exponent denominator 1−x is essential: replacing it by x−1 would change the limit to e.",
-    "checkTa": "அடுக்கின் பகுதியான 1−x-இன் எதிர்க்குறி முக்கியம். அதை x−1 என மாற்றினால் எல்லை e ஆக மாறும்.",
+    "checkEn": "The minus sign in the exponent denominator «1-x» is essential: replacing it by «x-1» would change the limit to e.",
+    "checkTa": "அடுக்கின் பகுதியான «1-x»-இன் எதிர்க்குறி முக்கியம். அதை «x-1» என மாற்றினால் எல்லை e ஆக மாறும்.",
     "steps": [
       {
         "m": 1,
@@ -7515,8 +7515,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "The sign of the first derivative determines whether the function increases or decreases on an interval. Here the derivative is linear, and its sign follows the sign of x.",
     "planTa": "முதல் வகைக்கெழுவின் குறி சார்பு ஓர் இடைவெளியில் ஏறுகிறதா இறங்குகிறதா என்பதைத் தீர்மானிக்கிறது. இங்கு வகைக்கெழுவின் குறி x-ன் குறியைப் பொறுத்தது.",
-    "checkEn": "The derivative vanishes at x=0, but zero is not in either specified open interval. The sign is strict on both intervals.",
-    "checkTa": "x=0-இல் வகைக்கெழு பூச்சியம்; ஆனால் அது கொடுக்கப்பட்ட இரு திறந்த இடைவெளிகளிலும் இல்லை. இரண்டிலும் குறி கண்டிப்பானது.",
+    "checkEn": "The derivative vanishes at «x=0», but zero is not in either specified open interval. The sign is strict on both intervals.",
+    "checkTa": "«x=0»-இல் வகைக்கெழு பூச்சியம்; ஆனால் அது கொடுக்கப்பட்ட இரு திறந்த இடைவெளிகளிலும் இல்லை. இரண்டிலும் குறி கண்டிப்பானது.",
     "steps": [
       {
         "m": 1,
@@ -7553,8 +7553,8 @@ window.SocratesGrade12 = {
     },
     "planEn": "Differentiate the polynomial. To prove strict increase on the specified interval, show the derivative is positive at every point of that interval.",
     "planTa": "பல்லுறுப்புக் கோவையை வகையிடுக. கொடுக்கப்பட்ட இடைவெளியில் திட்டமாக ஏறுவதை நிறுவ ஒவ்வொரு புள்ளியிலும் வகைக்கெழு மிகை எனக் காட்டுக.",
-    "checkEn": "In fact the function increases strictly for every x>1; the requested interval is contained in that larger interval.",
-    "checkTa": "உண்மையில் x>1 முழுவதும் சார்பு திட்டமாக ஏறுகிறது. கேட்கப்பட்ட இடைவெளி அதில் அடங்குகிறது.",
+    "checkEn": "In fact the function increases strictly for every «x>1»; the requested interval is contained in that larger interval.",
+    "checkTa": "உண்மையில் «x>1» முழுவதும் சார்பு திட்டமாக ஏறுகிறது. கேட்கப்பட்ட இடைவெளி அதில் அடங்குகிறது.",
     "steps": [
       {
         "m": 1,
@@ -7583,8 +7583,8 @@ window.SocratesGrade12 = {
     },
     "planEn": "A continuous polynomial on a closed interval attains absolute extrema. Check every interior critical number and both endpoints, then compare the function values.",
     "planTa": "மூடிய இடைவெளியில் தொடர்ச்சியான பல்லுறுப்புக் கோவை மீப்பெரு மற்றும் மீச்சிறு மதிப்புகளை அடையும். உள் நிலை எண்கள் மற்றும் இரு முனைகளிலும் சார்பு மதிப்புகளைக் கணக்கிட்டு ஒப்பிடுக.",
-    "checkEn": "The candidate values are 9, 20, −7 and 4. The largest and smallest are achieved inside the interval, not at the endpoints.",
-    "checkTa": "மதிப்புகள் 9, 20, −7, 4. மிகப்பெரிய மற்றும் மிகச்சிறிய மதிப்புகள் இடைவெளியின் உட்புறத்தில் கிடைக்கின்றன.",
+    "checkEn": "The candidate values are 9, 20, «-7» and 4. The largest and smallest are achieved inside the interval, not at the endpoints.",
+    "checkTa": "மதிப்புகள் 9, 20, «-7», 4. மிகப்பெரிய மற்றும் மிகச்சிறிய மதிப்புகள் இடைவெளியின் உட்புறத்தில் கிடைக்கின்றன.",
     "steps": [
       {
         "m": 1,
@@ -7622,8 +7622,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "Use the closed-interval method: find interior critical numbers and compare their function values with those at both endpoints.",
     "planTa": "மூடிய இடைவெளி முறையைப் பயன்படுத்துக: உள் நிலை எண்களைக் கண்டு அவற்றின் சார்பு மதிப்புகளை இரு முனை மதிப்புகளுடன் ஒப்பிடுக.",
-    "checkEn": "Cosine is bounded between −1 and 1, so multiplying by 3 confirms that neither −3 nor 3 can be exceeded.",
-    "checkTa": "கொசைன் −1, 1 இடையே உள்ளது; 3-ஆல் பெருக்கினால் −3, 3 ஆகிய வரம்புகளைத் தாண்ட முடியாது என்பது உறுதியாகிறது.",
+    "checkEn": "Cosine is bounded between «-1» and 1, so multiplying by 3 confirms that neither «-3» nor 3 can be exceeded.",
+    "checkTa": "கொசைன் «-1», 1 இடையே உள்ளது; 3-ஆல் பெருக்கினால் «-3», 3 ஆகிய வரம்புகளைத் தாண்ட முடியாது என்பது உறுதியாகிறது.",
     "steps": [
       {
         "m": 1,
@@ -7658,8 +7658,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "Factor the derivative to locate the stationary number. Use the derivative sign on either side to determine monotonicity and the type of local extremum.",
     "planTa": "நிலையான எண்ணைக் காண வகைக்கெழுவைக் காரணிப்படுத்துக. இருபுற வகைக்கெழுக் குறிகளால் ஓரியல்பையும் இடஞ்சார்ந்த அறுதி வகையையும் தீர்மானிக்க.",
-    "checkEn": "Completing the square gives f(x)=(x−2)²≥0, confirming that the local minimum is also an absolute minimum. There is no local maximum.",
-    "checkTa": "முழு வர்க்கமாக மாற்ற f(x)=(x−2)²≥0. ஆகவே இடஞ்சார்ந்த சிறுமம் மீச்சிறு சிறுமமும் ஆகும். இடஞ்சார்ந்த பெருமம் இல்லை.",
+    "checkEn": "Completing the square gives «f(x)=(x-2)^2\\ge0», confirming that the local minimum is also an absolute minimum. There is no local maximum.",
+    "checkTa": "முழு வர்க்கமாக மாற்ற «f(x)=(x-2)^2\\ge0». ஆகவே இடஞ்சார்ந்த சிறுமம் மீச்சிறு சிறுமமும் ஆகும். இடஞ்சார்ந்த பெருமம் இல்லை.",
     "steps": [
       {
         "m": 1,
@@ -7694,8 +7694,8 @@ window.SocratesGrade12 = {
     "figureRequired": true,
     "planEn": "A critical number need not have zero derivative. The real cube root exists for negative and positive x, and f is defined at zero even though its derivative is not. Test the signs on both sides of zero.",
     "planTa": "ஒரு நிலை எண்ணில் வகைக்கெழு பூச்சியமாக இருக்க வேண்டியதில்லை. மெய் கனமூலம் குறை, மிகை x-க்கும் உண்டு; பூச்சியத்தில் சார்பு வரையறுக்கப்பட்டாலும் வகைக்கெழு இல்லை. இருபுறக் குறிகளைச் சோதிக்க.",
-    "checkEn": "Since x^(2/3) is the square of the real cube root, it is nonnegative and vanishes at zero. The cusp is a genuine minimum, not a stationary point.",
-    "checkTa": "x^(2/3) என்பது மெய் கனமூலத்தின் வர்க்கம்; குறையற்றது, பூச்சியத்தில் பூச்சியம். கூர்முனை உண்மையான சிறுமம்; நிலையான புள்ளி அல்ல.",
+    "checkEn": "Since «x^{2/3}» is the square of the real cube root, it is nonnegative and vanishes at zero. The cusp is a genuine minimum, not a stationary point.",
+    "checkTa": "«x^{2/3}» என்பது மெய் கனமூலத்தின் வர்க்கம்; குறையற்றது, பூச்சியத்தில் பூச்சியம். கூர்முனை உண்மையான சிறுமம்; நிலையான புள்ளி அல்ல.",
     "steps": [
       {
         "m": 1,
@@ -7757,8 +7757,8 @@ window.SocratesGrade12 = {
   },
   "g12-ch7-example-7.53": {
     "diagram": null,
-    "planEn": "The logarithm restricts the domain to x>−1. Differentiate the logarithm and the rational term; the squared denominator is positive, so only the numerator controls the sign.",
-    "planTa": "மடக்கையால் சார்பகம் x>−1. மடக்கையையும் விகிதமுறு உறுப்பையும் வகையிடுக; வர்க்கப் பகுதி மிகை என்பதால் தொகுதி மட்டுமே குறியைத் தீர்மானிக்கிறது.",
+    "planEn": "The logarithm restricts the domain to «x>-1». Differentiate the logarithm and the rational term; the squared denominator is positive, so only the numerator controls the sign.",
+    "planTa": "மடக்கையால் சார்பகம் «x>-1». மடக்கையையும் விகிதமுறு உறுப்பையும் வகையிடுக; வர்க்கப் பகுதி மிகை என்பதால் தொகுதி மட்டுமே குறியைத் தீர்மானிக்கிறது.",
     "checkEn": "The sign switches from negative to positive at zero; the minimum is zero and no local maximum occurs.",
     "checkTa": "பூச்சியத்தில் குறை குறியிலிருந்து மிகை குறிக்கு மாறுகிறது; சிறுமம் பூச்சியம். இடஞ்சார்ந்த பெருமம் இல்லை.",
     "steps": [
@@ -7793,10 +7793,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch7-example-7.54": {
     "diagram": null,
-    "planEn": "Work only with x>0 because of log x. Use the product rule and solve the logarithmic stationary equation; its sign follows the monotonicity of the logarithm.",
-    "planTa": "log x காரணமாக x>0 மட்டும் கொள்ளுக. பெருக்கல் விதியால் வகையிட்டு மடக்கைச் சமன்பாட்டைத் தீர்க்க; குறி மடக்கையின் ஏறும் தன்மையால் கிடைக்கும்.",
-    "checkEn": "The second derivative is 1/x>0 throughout the domain, independently confirming the minimum at e⁻⁴.",
-    "checkTa": "சார்பகம் முழுவதும் இரண்டாம் வகைக்கெழு 1/x>0; இது e⁻⁴-இல் சிறுமத்தைத் தனியாக உறுதி செய்கிறது.",
+    "planEn": "Work only with «x>0» because of «\\log x». Use the product rule and solve the logarithmic stationary equation; its sign follows the monotonicity of the logarithm.",
+    "planTa": "«\\log x» காரணமாக «x>0» மட்டும் கொள்ளுக. பெருக்கல் விதியால் வகையிட்டு மடக்கைச் சமன்பாட்டைத் தீர்க்க; குறி மடக்கையின் ஏறும் தன்மையால் கிடைக்கும்.",
+    "checkEn": "The second derivative is «\\dfrac1x>0» throughout the domain, independently confirming the minimum at «e^{-4}».",
+    "checkTa": "சார்பகம் முழுவதும் இரண்டாம் வகைக்கெழு «\\dfrac1x>0»; இது «e^{-4}»-இல் சிறுமத்தைத் தனியாக உறுதி செய்கிறது.",
     "steps": [
       {
         "m": 1,
@@ -7838,8 +7838,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "The denominator is positive for all real x. Differentiation gives a numerator whose sign is opposite to the sign of x. Use this to identify both monotonic intervals and the extremum.",
     "planTa": "மெய் x அனைத்திற்கும் பகுதி மிகை. வகையிடும்போது தொகுதியின் குறி x-ன் குறிக்கு எதிரானது. இதனால் ஓரியல்பு இடைவெளிகளையும் அறுதியையும் காண்க.",
-    "checkEn": "The original function is positive and at most 1 because 1+x²≥1; this independently confirms the maximum at zero.",
-    "checkTa": "1+x²≥1 என்பதால் மூலச் சார்பு மிகை; அதிகபட்சம் 1. இது பூச்சியத்திலுள்ள பெருமத்தை உறுதிசெய்கிறது.",
+    "checkEn": "The original function is positive and at most 1 because «1+x^2\\ge1»; this independently confirms the maximum at zero.",
+    "checkTa": "«1+x^2\\ge1» என்பதால் மூலச் சார்பு மிகை; அதிகபட்சம் 1. இது பூச்சியத்திலுள்ள பெருமத்தை உறுதிசெய்கிறது.",
     "steps": [
       {
         "m": 1,
@@ -7872,10 +7872,10 @@ window.SocratesGrade12 = {
   "g12-ch7-example-7.56": {
     "diagram": null,
     "figureRequired": true,
-    "planEn": "The quotient rule produces a squared positive denominator and numerator 1−x². Its zeros divide the real line into three sign intervals. Use sign changes to classify both extrema.",
-    "planTa": "வகுத்தல் விதியால் மிகை வர்க்கப் பகுதியும் 1−x² என்ற தொகுதியும் கிடைக்கும். அதன் பூச்சியங்கள் மெய் எண் கோட்டை மூன்று குறி இடைவெளிகளாகப் பிரிக்கின்றன. குறி மாற்றங்களால் இரு அறுதிகளையும் வகைப்படுத்துக.",
-    "checkEn": "The function is odd, so its extremum values at −1 and 1 have equal magnitudes and opposite signs. The graph confirms both turning points.",
-    "checkTa": "சார்பு ஒற்றைச் சார்பு; −1, 1-இல் அறுதி மதிப்புகளின் தனிமதிப்புகள் சமம், குறிகள் எதிரானவை. வரைபடம் இரு திருப்புப் புள்ளிகளையும் உறுதி செய்கிறது.",
+    "planEn": "The quotient rule produces a squared positive denominator and numerator «1-x^2». Its zeros divide the real line into three sign intervals. Use sign changes to classify both extrema.",
+    "planTa": "வகுத்தல் விதியால் மிகை வர்க்கப் பகுதியும் «1-x^2» என்ற தொகுதியும் கிடைக்கும். அதன் பூச்சியங்கள் மெய் எண் கோட்டை மூன்று குறி இடைவெளிகளாகப் பிரிக்கின்றன. குறி மாற்றங்களால் இரு அறுதிகளையும் வகைப்படுத்துக.",
+    "checkEn": "The function is odd, so its extremum values at «-1» and 1 have equal magnitudes and opposite signs. The graph confirms both turning points.",
+    "checkTa": "சார்பு ஒற்றைச் சார்பு; «-1», 1-இல் அறுதி மதிப்புகளின் தனிமதிப்புகள் சமம், குறிகள் எதிரானவை. வரைபடம் இரு திருப்புப் புள்ளிகளையும் உறுதி செய்கிறது.",
     "steps": [
       {
         "m": 1,
@@ -8032,8 +8032,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "Find the only stationary number by setting the first derivative to zero. Use the second derivative there to decide whether it is a minimum or maximum.",
     "planTa": "முதல் வகைக்கெழுவைப் பூச்சியமாக்கி ஒரே நிலை எண்ணைக் காண்க. அந்த இடத்தில் இரண்டாம் வகைக்கெழுவால் சிறுமமா பெருமமா எனத் தீர்மானிக்க.",
-    "checkEn": "The first derivative is negative before −2 and positive afterwards, independently confirming a minimum. There is no other stationary number.",
-    "checkTa": "−2-க்கு முன் முதல் வகைக்கெழு குறை; பின்னர் மிகை. இது சிறுமத்தை உறுதி செய்கிறது. வேறு நிலை எண் இல்லை.",
+    "checkEn": "The first derivative is negative before «-2» and positive afterwards, independently confirming a minimum. There is no other stationary number.",
+    "checkTa": "«-2»-க்கு முன் முதல் வகைக்கெழு குறை; பின்னர் மிகை. இது சிறுமத்தை உறுதி செய்கிறது. வேறு நிலை எண் இல்லை.",
     "steps": [
       {
         "m": 1,
@@ -8066,8 +8066,8 @@ window.SocratesGrade12 = {
   "g12-ch7-example-7.60": {
     "diagram": null,
     "figureRequired": true,
-    "planEn": "The second derivative test classifies the stationary points at −1 and 1, but a zero second derivative at 0 is inconclusive. At that point use the sign change of the first derivative instead.",
-    "planTa": "−1, 1 ஆகிய நிலைப்புள்ளிகளை இரண்டாம் வகைக்கெழுச் சோதனை வகைப்படுத்தும். 0-இல் இரண்டாம் வகைக்கெழு பூச்சியம் என்பதால் முடிவு பெற முடியாது; அங்கு முதல் வகைக்கெழுக் குறி மாற்றத்தைப் பயன்படுத்துக.",
+    "planEn": "The second derivative test classifies the stationary points at «-1» and 1, but a zero second derivative at 0 is inconclusive. At that point use the sign change of the first derivative instead.",
+    "planTa": "«-1», 1 ஆகிய நிலைப்புள்ளிகளை இரண்டாம் வகைக்கெழுச் சோதனை வகைப்படுத்தும். 0-இல் இரண்டாம் வகைக்கெழு பூச்சியம் என்பதால் முடிவு பெற முடியாது; அங்கு முதல் வகைக்கெழுக் குறி மாற்றத்தைப் பயன்படுத்துக.",
     "checkEn": "The polynomial is even. It has equal minima at opposite points and a local maximum at zero. Zero second derivative alone does not establish an inflection point or an extremum.",
     "checkTa": "பல்லுறுப்புக் கோவை இரட்டைச் சார்பு. எதிரெதிர் புள்ளிகளில் சம சிறுமங்களும் பூச்சியத்தில் இடஞ்சார்ந்த பெருமமும் உள்ளன. இரண்டாம் வகைக்கெழு பூச்சியம் என்பது மட்டும் அறுதியையோ வளைவு மாற்றத்தையோ நிறுவாது.",
     "steps": [
@@ -8178,9 +8178,9 @@ window.SocratesGrade12 = {
     "diagram": null,
     "figureRequired": true,
     "planEn": "Cutting a square of side x at every corner reduces each base dimension by 2x and creates height x. A real box requires x strictly between 0 and 6. Maximize volume on that feasible interval.",
-    "planTa": "ஒவ்வொரு மூலையிலும் x பக்கமுள்ள சதுரத்தை வெட்டினால் அடிப்பகுதியின் ஒவ்வொரு பக்கமும் 2x குறைகிறது; உயரம் x ஆகிறது. உண்மையான பெட்டிக்கு 0<x<6 தேவை. இவ்விடைவெளியில் கன அளவைப் பெருமமாக்குக.",
-    "checkEn": "At the endpoints x=0 and x=6 the volume would be zero, so neither is a usable box. At x=2 the dimensions are 8 by 8 by 2.",
-    "checkTa": "x=0, x=6 ஆகிய முனைகளில் கன அளவு பூச்சியம்; பெட்டி உருவாகாது. x=2-இல் அளவுகள் 8, 8, 2.",
+    "planTa": "ஒவ்வொரு மூலையிலும் x பக்கமுள்ள சதுரத்தை வெட்டினால் அடிப்பகுதியின் ஒவ்வொரு பக்கமும் 2x குறைகிறது; உயரம் x ஆகிறது. உண்மையான பெட்டிக்கு «0<x<6» தேவை. இவ்விடைவெளியில் கன அளவைப் பெருமமாக்குக.",
+    "checkEn": "At the endpoints «x=0» and «x=6» the volume would be zero, so neither is a usable box. At «x=2» the dimensions are 8 by 8 by 2.",
+    "checkTa": "«x=0», «x=6» ஆகிய முனைகளில் கன அளவு பூச்சியம்; பெட்டி உருவாகாது. «x=2»-இல் அளவுகள் 8, 8, 2.",
     "steps": [
       {
         "m": 1,
@@ -8234,8 +8234,8 @@ window.SocratesGrade12 = {
     "figureRequired": true,
     "planEn": "Parameterize every point of the unit circle by cosine and sine. Minimize and maximize squared distance instead of distance itself; this includes the whole circle without dividing by a coordinate that might be zero.",
     "planTa": "அலகு வட்டத்தின் ஒவ்வொரு புள்ளியையும் கொசைன், சைன் மூலம் துணையலகு வடிவில் எழுதுக. தொலைவின் வர்க்கத்தைச் சிறுமமாகவும் பெருமமாகவும் காண்க; பூச்சிய ஆயத்தால் வகுக்காமல் முழு வட்டத்தையும் இது உள்ளடக்குகிறது.",
-    "checkEn": "The point (1,1) lies at distance sqrt(2) from the origin, and the radius is 1. The nearest and farthest distances are therefore sqrt(2)−1 and sqrt(2)+1 along the same line.",
-    "checkTa": "(1,1) ஆதியிலிருந்து வர்க்கமூலம் 2 தொலைவில் உள்ளது; ஆரம் 1. எனவே ஒரே கோட்டில் அருகிய மற்றும் தொலைவான தூரங்கள் வர்க்கமூலம் 2−1, வர்க்கமூலம் 2+1.",
+    "checkEn": "The point «(1,1)» lies at distance «\\sqrt2» from the origin, and the radius is 1. The nearest and farthest distances are therefore «\\sqrt2-1» and «\\sqrt2+1» along the same line.",
+    "checkTa": "«(1,1)» ஆதியிலிருந்து «\\sqrt2» தொலைவில் உள்ளது; ஆரம் 1. எனவே ஒரே கோட்டில் அருகிய மற்றும் தொலைவான தூரங்கள் «\\sqrt2-1», «\\sqrt2+1».",
     "steps": [
       {
         "m": 1,
@@ -8289,8 +8289,8 @@ window.SocratesGrade12 = {
   },
   "g12-ch7-example-7.64": {
     "diagram": null,
-    "planEn": "Let p be the low-grade price per tonne and 2p the high-grade price, with p positive. On the intended bounded production branch both quantities are nonnegative and x<10. The printed problem does not explicitly rule out the separate feasible branch x>10, which must be checked before claiming a global maximum.",
-    "planTa": "குறைந்த தர எஃகின் டன் விலை p, உயர்தரத்தின் விலை 2p என்க; p மிகை. நூல் கருதும் வரம்புள்ள கிளையில் இரு உற்பத்திகளும் குறையற்றவை, x<10. x>10 என்ற தனிக் கிளையை வினா வெளிப்படையாக விலக்கவில்லை; மீப்பெரு மதிப்பைக் கூறும் முன் அதையும் சோதிக்க வேண்டும்.",
+    "planEn": "Let p be the low-grade price per tonne and 2p the high-grade price, with p positive. On the intended bounded production branch both quantities are nonnegative and «x<10». The printed problem does not explicitly rule out the separate feasible branch «x>10», which must be checked before claiming a global maximum.",
+    "planTa": "குறைந்த தர எஃகின் டன் விலை p, உயர்தரத்தின் விலை 2p என்க; p மிகை. நூல் கருதும் வரம்புள்ள கிளையில் இரு உற்பத்திகளும் குறையற்றவை, «x<10». «x>10» என்ற தனிக் கிளையை வினா வெளிப்படையாக விலக்கவில்லை; மீப்பெரு மதிப்பைக் கூறும் முன் அதையும் சோதிக்க வேண்டும்.",
     "checkEn": "On the bounded branch the second derivative is negative throughout, so the critical point is its unique maximum. On the other nonnegative-production branch, high-grade output diverges as x approaches 10 from above; without an extra capacity restriction there is no global maximum.",
     "checkTa": "வரம்புள்ள கிளை முழுவதும் இரண்டாம் வகைக்கெழு குறை; நிலைப்புள்ளி அக்கிளையின் தனித்த பெருமம். மற்ற குறையற்ற உற்பத்திக் கிளையில் x வலப்புறமிருந்து 10-ஐ நெருங்க உயர்தர உற்பத்தி வரம்பின்றி வளரும்; கூடுதல் உற்பத்திக் கட்டுப்பாடு இல்லையெனில் மீப்பெரு மதிப்பு இல்லை.",
     "steps": [
@@ -8435,8 +8435,8 @@ window.SocratesGrade12 = {
     },
     "planEn": "The numerator has degree two and the denominator degree one, so divide to express the function as a linear polynomial plus a remainder. If the remainder tends to zero at both infinities, the line is the slant asymptote.",
     "planTa": "தொகுதியின் படி இரண்டு, பகுதியின் படி ஒன்று. வகுத்து சார்பை நேரியல் கோவையும் மீதியும் கொண்ட வடிவில் எழுதுக. இரு முடிவிலிகளிலும் மீதி பூச்சியத்தை நெருங்கினால் அக்கோடு சாய்ந்த தொலைத்தொடுகோடு.",
-    "checkEn": "Multiplication verifies that (x+5)(x−11)+62 equals the original numerator. The difference from the line tends to zero on both ends; the graph also has a vertical asymptote x=−5.",
-    "checkTa": "(x+5)(x−11)+62 மூலத் தொகுதிக்குச் சமம் எனப் பெருக்கிச் சரிபார்க்கலாம். கோட்டிற்கும் வளைவரைக்கும் இடையேயான வேறுபாடு இரு முடிவுகளிலும் பூச்சியத்தை நெருங்குகிறது. x=−5 செங்குத்துத் தொலைத்தொடுகோடும் ஆகும்.",
+    "checkEn": "Multiplication verifies that «(x+5)(x-11)+62» equals the original numerator. The difference from the line tends to zero on both ends; the graph also has a vertical asymptote «x=-5».",
+    "checkTa": "«(x+5)(x-11)+62» மூலத் தொகுதிக்குச் சமம் எனப் பெருக்கிச் சரிபார்க்கலாம். கோட்டிற்கும் வளைவரைக்கும் இடையேயான வேறுபாடு இரு முடிவுகளிலும் பூச்சியத்தை நெருங்குகிறது. «x=-5» செங்குத்துத் தொலைத்தொடுகோடும் ஆகும்.",
     "steps": [
       {
         "m": 1,
@@ -8464,8 +8464,8 @@ window.SocratesGrade12 = {
     "figureRequired": true,
     "planEn": "Factor the denominator to locate possible vertical asymptotes. Confirm that the numerator is not zero there. Compare the highest powers of x to find the horizontal asymptote at both infinities.",
     "planTa": "பகுதியைக் காரணிப்படுத்தி செங்குத்துத் தொலைத்தொடுகோடுகள் அமையக்கூடிய இடங்களைக் காண்க. அங்கு தொகுதி பூச்சியமல்ல எனச் சரிபார்க்க. இரு முடிவிலிகளிலும் கிடைமட்டத் தொலைத்தொடுகோட்டைக் காண அதிகபட்ச அடுக்குகளை ஒப்பிடுக.",
-    "checkEn": "The function is even. It can also be written as 2+24/(x²−16), which directly confirms the horizontal line and the two poles.",
-    "checkTa": "சார்பு இரட்டைச் சார்பு. இதை 2+24/(x²−16) என எழுதினால் கிடைமட்டக் கோடும் இரு செங்குத்துத் தொலைத்தொடுகோடுகளும் தெளிவாகின்றன.",
+    "checkEn": "The function is even. It can also be written as «2+\\dfrac{24}{x^2-16}», which directly confirms the horizontal line and the two poles.",
+    "checkTa": "சார்பு இரட்டைச் சார்பு. இதை «2+\\dfrac{24}{x^2-16}» என எழுதினால் கிடைமட்டக் கோடும் இரு செங்குத்துத் தொலைத்தொடுகோடுகளும் தெளிவாகின்றன.",
     "steps": [
       {
         "m": 1,
@@ -8506,8 +8506,8 @@ window.SocratesGrade12 = {
     },
     "planEn": "A quadratic curve can be sketched from intercepts, domain, stationary point, second derivative, and end behavior. Find the vertex first and use it to determine the range and axis of symmetry.",
     "planTa": "இருபடி வளைவரையை வெட்டுப்புள்ளிகள், சார்பகம், நிலைப்புள்ளி, இரண்டாம் வகைக்கெழு, இறுதி நடத்தை மூலம் வரையலாம். முனைப்புள்ளியைக் கண்டு வீச்சகத்தையும் சமச்சீர் அச்சையும் தீர்மானிக்க.",
-    "checkEn": "Completing the square gives «f(x)=(x-\\frac12)^2-\\frac{25}{4}». This independently confirms the minimum and symmetry about x=1/2. There is no inflection point or asymptote.",
-    "checkTa": "வர்க்கத்தை நிறைவு செய்ய «f(x)=(x-\\frac12)^2-\\frac{25}{4}» கிடைக்கிறது. இது சிறுமத்தையும் x=1/2 சமச்சீர் அச்சையும் உறுதி செய்கிறது. வளைவு மாற்றப்புள்ளியோ தொலைத்தொடுகோடோ இல்லை.",
+    "checkEn": "Completing the square gives «f(x)=(x-\\frac12)^2-\\frac{25}{4}». This independently confirms the minimum and symmetry about «x=\\dfrac12». There is no inflection point or asymptote.",
+    "checkTa": "வர்க்கத்தை நிறைவு செய்ய «f(x)=(x-\\frac12)^2-\\frac{25}{4}» கிடைக்கிறது. இது சிறுமத்தையும் «x=\\dfrac12» சமச்சீர் அச்சையும் உறுதி செய்கிறது. வளைவு மாற்றப்புள்ளியோ தொலைத்தொடுகோடோ இல்லை.",
     "steps": [
       {
         "m": 1,
@@ -8566,8 +8566,8 @@ window.SocratesGrade12 = {
     },
     "planEn": "For the cubic, factor for intercepts and use the first derivative to locate both stationary points. Use the second derivative to classify them and locate the change of concavity. Then use the cubic end behavior to draw the graph.",
     "planTa": "முப்படிக் கோவைக்கு காரணிப்படுத்தி வெட்டுப்புள்ளிகளைக் காண்க. முதல் வகைக்கெழுவால் இரு நிலைப்புள்ளிகளையும் கண்டறிக. இரண்டாம் வகைக்கெழுவால் அவற்றை வகைப்படுத்தி குழிவு மாறும் புள்ளியைக் காண்க. இறுதி நடத்தையுடன் வரைபடத்தை வரைக.",
-    "checkEn": "The discriminant of the quadratic factor is −3, so 3 is the only real zero. The local maximum is still negative; the graph cannot cross the x-axis there.",
-    "checkTa": "இருபடிக் காரணியின் வேறுபாட்டுக் காட்டி −3. ஆகவே 3 மட்டுமே மெய் மூலம். இடஞ்சார்ந்த பெருமமும் எதிர்மம்; அங்கு வளைவரை x அச்சை வெட்டாது.",
+    "checkEn": "The discriminant of the quadratic factor is «-3», so 3 is the only real zero. The local maximum is still negative; the graph cannot cross the x-axis there.",
+    "checkTa": "இருபடிக் காரணியின் வேறுபாட்டுக் காட்டி «-3». ஆகவே 3 மட்டுமே மெய் மூலம். இடஞ்சார்ந்த பெருமமும் எதிர்மம்; அங்கு வளைவரை x அச்சை வெட்டாது.",
     "steps": [
       {
         "m": 1,
@@ -8630,8 +8630,8 @@ window.SocratesGrade12 = {
     },
     "planEn": "Exclude the zero of the denominator first. Polynomial division exposes the slant asymptote, and the derivative shows the behavior on each connected part of the domain. A discontinuity is not an extremum or inflection point.",
     "planTa": "முதலில் பகுதியின் பூச்சியத்தைச் சார்பகத்திலிருந்து நீக்குக. பல்லுறுப்பு வகுத்தல் சாய்ந்த தொலைத்தொடுகோட்டைக் காட்டும்; வகைக்கெழு சார்பகத்தின் ஒவ்வொரு இடைவெளியிலும் நடத்தையைத் தரும். தொடர்ச்சியற்ற புள்ளி அறுதி மதிப்போ வளைவு மாற்றப்புள்ளியோ அல்ல.",
-    "checkEn": "The numerator of the first derivative equals (x−1)²+2, which is positive. Both branches increase, and the graph tends toward the slant line far from the pole. The left branch alone covers all real y values.",
-    "checkTa": "முதல் வகைக்கெழுவின் தொகுதி (x−1)²+2; அது மிகை. இரு கிளைகளும் ஏறுகின்றன; தொலைவில் சாய்ந்த கோட்டை நெருங்குகின்றன. இடது கிளை மட்டுமே அனைத்து மெய் y மதிப்புகளையும் அடைகிறது.",
+    "checkEn": "The numerator of the first derivative equals «(x-1)^2+2», which is positive. Both branches increase, and the graph tends toward the slant line far from the pole. The left branch alone covers all real y values.",
+    "checkTa": "முதல் வகைக்கெழுவின் தொகுதி «(x-1)^2+2»; அது மிகை. இரு கிளைகளும் ஏறுகின்றன; தொலைவில் சாய்ந்த கோட்டை நெருங்குகின்றன. இடது கிளை மட்டுமே அனைத்து மெய் y மதிப்புகளையும் அடைகிறது.",
     "steps": [
       {
         "m": 1,
