@@ -6994,7 +6994,7 @@ window.SocratesGrade12 = {
         "en": "State the four nonzero terms and the valid interval.",
         "ta": "நான்கு பூச்சியமற்ற உறுப்புகளையும் பொருந்தும் இடைவெளியையும் எழுதுக.",
         "math": [
-          "\\log(1+x)=x-\\dfrac{x^2}{2}+\\dfrac{x^3}{3}-\\dfrac{x^4}{4}+\\cdots",
+          "\\begin{gathered}\\log(1+x)=x-\\dfrac{x^2}{2}\\\\+\\dfrac{x^3}{3}-\\dfrac{x^4}{4}+\\cdots\\end{gathered}",
           "-1<x\\le1"
         ]
       }
@@ -7065,7 +7065,7 @@ window.SocratesGrade12 = {
         "en": "Write the Taylor formula centred at 2.",
         "ta": "2-ஐ மையமாகக் கொண்ட டெய்லர் தொடர் சூத்திரத்தை எழுதுக.",
         "math": [
-          "f(2)+f'(2)(x-2)+\\dfrac{f''(2)}{2!}(x-2)^2+\\cdots"
+          "\\begin{gathered}f(2)+f'(2)(x-2)\\\\+\\dfrac{f''(2)}{2!}(x-2)^2+\\cdots\\end{gathered}"
         ]
       },
       {

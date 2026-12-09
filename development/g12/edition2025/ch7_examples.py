@@ -168,7 +168,8 @@ def records():
                  "«dS/dt = \\dfrac{2}{r}\\dfrac{dV}{dt}» என்பதால் «\\pi» நீங்குகிறது.")
            ],
            b("Radius rate and surface area rate:", "ஆர மற்றும் புறப்பரப்பு மாறுபாட்டு வீதங்கள்:",
-             r"\dfrac{dr}{dt} = \dfrac{250}{49\pi}\text{ cm/s},\qquad \dfrac{dS}{dt} = \dfrac{2000}{7}\text{ cm}^2/\text{s}"),
+             r"\dfrac{dr}{dt} = \dfrac{250}{49\pi}\text{ cm/s}",
+             r"\dfrac{dS}{dt} = \dfrac{2000}{7}\text{ cm}^2/\text{s}"),
            figure=fig("ex7-7-textbook.svg",
                       "Radius of the expanding spherical balloon.", "விரிவடையும் கோள வடிவப் பலூனின் ஆரம்.",
                       "Fig. 7.4. Radius of the expanding spherical balloon.", "படம் 7.4. விரிவடையும் கோள வடிவப் பலூனின் ஆரம்.")),
@@ -253,7 +254,8 @@ def records():
                  "சரிபார்ப்பு: «(1, 2)» புள்ளி வளைவரையின் மீது உள்ளது.")
            ],
            b("Tangent and normal equations:", "தொடுகோடு மற்றும் செங்கோட்டுச் சமன்பாடுகள்:",
-             r"\text{Tangent: } 5x - y - 3 = 0,\qquad \text{Normal: } x + 5y - 11 = 0"),
+             r"\text{Tangent: } 5x - y - 3 = 0",
+             r"\text{Normal: } x + 5y - 11 = 0"),
            figure=fig("ex7-11-textbook.svg",
                       "Tangent and normal at (1, 2).", "(1, 2)-இல் தொடுகோடும் செங்கோடும்.",
                       "Fig. 7.8. Tangent and normal at (1, 2).", "படம் 7.8. (1, 2)-இல் தொடுகோடும் செங்கோடும்.")),
@@ -293,7 +295,8 @@ def records():
                  "«\\sin 3t = 0» எனில் தொடுகோடு செங்குத்தாகவும் செங்கோடு கிடைமட்டமாகவும் இருக்கும்.")
            ],
            b("Tangent and normal equations at parameter «t»:", "துணையலகு «t»-இல் தொடுகோடு மற்றும் செங்கோடு:",
-             r"\text{Tangent: } x\cos 2t + y\sin 3t = 2\cos 3t\cos 2t + 3\sin 2t\sin 3t,\qquad \text{Normal: } x\sin 3t - y\cos 2t = \sin 6t - \dfrac{3}{2}\sin 4t"),
+             r"\begin{gathered}\text{Tangent: }\\x\cos 2t + y\sin 3t\\=2\cos 3t\cos 2t\\+3\sin 2t\sin 3t\end{gathered}",
+             r"\begin{gathered}\text{Normal: }\\x\sin 3t-y\cos 2t\\=\sin 6t-\dfrac{3}{2}\sin 4t\end{gathered}"),
            figure=fig("ex7-13-textbook.svg",
                       "The parametrized Lissajous curve.", "துணையலகு வடிவிலான லிசாஜூ வளைவரை.",
                       "Fig. 7.9. The parametrized Lissajous curve.", "படம் 7.9. துணையலகு வடிவிலான லிசாஜூ வளைவரை.")),
@@ -340,7 +343,8 @@ def records():
                  "«(0, 0)»-இல் «x = y^2»-ன் தொடுகோடு செங்குத்தாக உள்ளதால் இரு அச்சுகளுக்கு இடைப்பட்ட கோணம் «\\frac{\\pi}{2}» என நேரடியாகப் பெறலாம்.")
            ],
            b("Angles at «(0, 0)» and «(1, 1)»:", "«(0, 0)» மற்றும் «(1, 1)»-இல் கோணங்கள்:",
-             r"\theta_1 = \dfrac{\pi}{2}\;\text{ at }(0,0),\qquad \theta_2 = \tan^{-1}\!\left(\dfrac{3}{4}\right)\;\text{ at }(1,1)"),
+             r"\theta_1 = \dfrac{\pi}{2}\;\text{ at }(0,0)",
+             r"\theta_2 = \tan^{-1}\!\left(\dfrac{3}{4}\right)\;\text{ at }(1,1)"),
            figure=fig(
                "ex7-15-curves.svg",
                "Curves y = x^2 and x = y^2 intersecting orthogonally at (0,0) and at acute angle at (1,1).",
@@ -603,7 +607,7 @@ def records():
                  "«|x|<1» எனில் «1/(1+x)»-ன் பெருக்குத் தொடரைத் தொகையிட «x^n»-ன் கெழு «(-1)^{n-1}/n». «x=1»-இல் முதல் «N» உறுப்புகளுக்குப் பின் மீதியின் தனிமதிப்பு «\\int_0^1 t^N\\,dt=1/(N+1)»-ஐ மிகாது. எனவே அங்கும் தொடரின் கூடுதல் «\\log 2».")
            ],
            b("Maclaurin series:", "மெக்லாரின் தொடர்:",
-             r"\log(1 + x) = x - \dfrac{x^2}{2} + \dfrac{x^3}{3} - \dfrac{x^4}{4} + \cdots")),
+             r"\begin{gathered}\log(1+x)=x-\dfrac{x^2}{2}\\+\dfrac{x^3}{3}-\dfrac{x^4}{4}+\cdots\end{gathered}")),
 
         # Example 7.31
         ex(31,
@@ -622,7 +626,7 @@ def records():
                  "ஐந்தாம் அடுக்கின் கெழுவைச் சரிபார்க்க «T=x+Ax^3+Bx^5+\\cdots» என்க. «T=\\tan x» என்பதால் «T^\\prime=1+T^2». கெழுக்களை ஒப்பிட «3A=1», «5B=2A». எனவே «B=2/15».")
            ],
            b("Maclaurin expansion:", "மெக்லாரின் விரிவு:",
-             r"\tan x = x + \dfrac{x^3}{3} + \dfrac{2}{15}x^5 + \cdots")),
+             r"\begin{gathered}\tan x=x+\dfrac{x^3}{3}\\+\dfrac{2}{15}x^5+\cdots\end{gathered}")),
 
         # Example 7.32
         ex(32,
@@ -641,7 +645,7 @@ def records():
                  "இது «0 < x < 4» இடைவெளியில் ஒருங்கும் பெருக்குத் தொடராகும்.")
            ],
            b("Taylor series about «x = 2»:", "«x = 2»-ஐப் பொறுத்த டெய்லர் தொடர்:",
-             r"\dfrac{1}{x} = \dfrac{1}{2} - \dfrac{x - 2}{4} + \dfrac{(x - 2)^2}{8} - \cdots")),
+             r"\begin{gathered}\dfrac{1}{x}=\dfrac{1}{2}-\dfrac{x-2}{4}\\+\dfrac{(x-2)^2}{8}-\cdots\end{gathered}")),
 
         # Example 7.33
         ex(33,
@@ -1193,7 +1197,8 @@ def records():
                  "வட்டம் முழுவதும் «D=3-2(x+y)». «(x+y)^2\\le2(x^2+y^2)=2» என்பதால் «x+y»-ன் அறுதி மதிப்புகள் «\\pm\\sqrt2»; இவை «x=y»-இல் கிடைக்கும். இம்முறை வகையிடலில் விடுபட்ட «y=0» புள்ளிகளையும் உள்ளடக்குகிறது.")
            ],
            b("Nearest and farthest points:", "மிக அருகிலுள்ள மற்றும் மிகத் தொலைவிலுள்ள புள்ளிகள்:",
-             r"\text{Nearest: }\left(\dfrac{1}{\sqrt{2}}, \dfrac{1}{\sqrt{2}}\right),\qquad \text{Farthest: }\left(-\dfrac{1}{\sqrt{2}}, -\dfrac{1}{\sqrt{2}}\right)"),
+             r"\begin{gathered}\text{Nearest: }\\\left(\dfrac{1}{\sqrt{2}},\dfrac{1}{\sqrt{2}}\right)\end{gathered}",
+             r"\begin{gathered}\text{Farthest: }\\\left(-\dfrac{1}{\sqrt{2}},-\dfrac{1}{\sqrt{2}}\right)\end{gathered}"),
            figure=fig(
                "ex7-63-circle-dist.svg",
                "Unit circle x^2+y^2=1 with nearest point (1/sqrt(2), 1/sqrt(2)) and farthest point (-1/sqrt(2), -1/sqrt(2)) from (1,1).",
@@ -1223,7 +1228,8 @@ def records():
            ],
            b(r"As stated there is no global maximum. On the textbook’s bounded production branch «0\le x\le8», the maximizing daily quantities in tonnes are",
              r"கொடுக்கப்பட்ட நிபந்தனைகளில் மீப்பெரு வருவாய் இல்லை. «0\le x\le8» என்ற வரம்பில் மட்டும் அதிக வருவாய் தரும் தினசரி உற்பத்தி அளவுகள் (டன்னில்)",
-             r"x=10-2\sqrt5,\qquad y=5-\sqrt5")),
+             r"x=10-2\sqrt5",
+             r"y=5-\sqrt5")),
 
         # Example 7.65
         ex(65,
