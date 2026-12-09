@@ -126,8 +126,9 @@ async function checkMigration(browser, local) {
     await assert.rejects(failed.goto(route(base, {class:10, chapter:'g10-ch6'}).href), /net::ERR_FAILED/);
     await failed.close();
     // Keep the old worker's client open while the recovery worker takes over.
-    // A document commit, not the global load event (which also waits for
-    // unrelated subresources), is the signal for an actual navigation.
+    // A Chromium document loader, not the generic Playwright frame event,
+    // identifies a real document navigation. History API changes (including
+    // the app's route normalization) are same-document navigations.
     const previousTimeOrigin = await page.evaluate(() => performance.timeOrigin);
     const previousUrl = page.url();
     const expectedCache = 'triggle-lightspeed-' + local.version;
@@ -138,16 +139,34 @@ async function checkMigration(browser, local) {
         console.log(message.text());
       }
     };
-    let reloads = 0;
-    const countReload = frame => {
-      if (frame === page.mainFrame()) reloads++;
+    const cdp = await context.newCDPSession(page);
+    await cdp.send('Page.enable');
+    const {frameTree} = await cdp.send('Page.getFrameTree');
+    const mainFrameId = frameTree.frame.id;
+    const previousLoader = frameTree.frame.loaderId;
+    assert(previousLoader, 'Missing initial main-frame loader');
+    const newLoaders = new Map();
+    const sameDocumentNavigations = [];
+    const countReload = ({frame}) => {
+      if (frame.id !== mainFrameId || !frame.loaderId || frame.loaderId === previousLoader) return;
+      newLoaders.set(frame.loaderId, frame.url);
+      console.log('[migration] document loader: ' + frame.loaderId + ' ' + frame.url);
     };
+    const countSameDocument = ({frameId, url, navigationType}) => {
+      if (frameId !== mainFrameId) return;
+      sameDocumentNavigations.push({url, navigationType});
+      console.log('[migration] same-document navigation: ' + navigationType + ' ' + url);
+    };
+    const assertSingleReload = () => assert.equal(newLoaders.size, 1,
+      'Expected exactly one new main-frame document loader during migration: ' +
+      JSON.stringify([...newLoaders]));
     const failedRequest = request => {
       if (new URL(request.url()).origin === base.origin && migrationTrace.length < 30) {
         migrationTrace.push('request failed: ' + request.url() + ' ' + request.failure()?.errorText);
       }
     };
-    page.on('framenavigated', countReload);
+    cdp.on('Page.frameNavigated', countReload);
+    cdp.on('Page.navigatedWithinDocument', countSameDocument);
     page.on('console', trace);
     page.on('requestfailed', failedRequest);
     const migrationStarted = Date.now();
@@ -159,12 +178,7 @@ async function checkMigration(browser, local) {
           console.info('[migration] controllerchange: ' + navigator.serviceWorker.controller?.state));
       });
       local.upgrade();
-      await Promise.all([
-        page.waitForEvent('framenavigated', {
-          predicate: frame => frame === page.mainFrame(),
-          timeout: migrationTimeout,
-        }),
-        page.evaluate(async () => {
+      await page.evaluate(async () => {
           const reg = await navigator.serviceWorker.getRegistration();
           if (!reg?.active) throw Error('Missing active previous worker');
           reg.addEventListener('updatefound', () => {
@@ -179,9 +193,10 @@ async function checkMigration(browser, local) {
           // update promise surviving the very reload under test.
           void reg.update().catch(error =>
             console.error('[migration] update rejected: ' + error.message));
-        }),
-      ]);
-      await page.waitForLoadState('domcontentloaded', {timeout:migrationTimeout});
+      });
+      // The condition proves that a new document was reached via reload,
+      // and that the expected worker and cache are fully activated. It
+      // cannot be satisfied by a history-only navigation.
       await page.waitForFunction(async ({previousTimeOrigin, expectedCache, version}) => {
         const navigation = performance.getEntriesByType('navigation')[0];
         const reg = await navigator.serviceWorker.getRegistration();
@@ -196,7 +211,7 @@ async function checkMigration(browser, local) {
       }, {previousTimeOrigin, expectedCache, version:local.version}, {timeout:migrationTimeout});
       await ready(page);
       assert.equal(page.url(), previousUrl, 'Migration must preserve the open page URL');
-      assert.equal(reloads, 1, 'Expected exactly one reload during worker migration, got ' + reloads);
+      assertSingleReload();
       assert(!migrationTrace.some(entry => entry.startsWith('[migration] update rejected:')),
         'Worker update rejected: ' + migrationTrace.join('; '));
       console.log('PASS migration document commit and exact active cache in ' + (Date.now() - migrationStarted) + 'ms');
@@ -219,7 +234,10 @@ async function checkMigration(browser, local) {
           }),
           new Promise(resolve => { timer = setTimeout(() => resolve('state capture timed out'), 2500); }),
         ]);
-        console.error('Migration diagnostics:', JSON.stringify({reloads, expectedCache, state, migrationTrace}));
+        console.error('Migration diagnostics:', JSON.stringify({
+          reloads:newLoaders.size, loaders:[...newLoaders], sameDocumentNavigations,
+          expectedCache, state, migrationTrace,
+        }));
       } catch (diagnosticError) {
         console.error('Migration diagnostics unavailable:', diagnosticError.message, migrationTrace);
       } finally {
@@ -227,7 +245,9 @@ async function checkMigration(browser, local) {
       }
       throw error;
     } finally {
-      page.off('framenavigated', countReload);
+      cdp.off('Page.frameNavigated', countReload);
+      cdp.off('Page.navigatedWithinDocument', countSameDocument);
+      await cdp.detach().catch(() => {});
       page.off('console', trace);
       page.off('requestfailed', failedRequest);
     }
