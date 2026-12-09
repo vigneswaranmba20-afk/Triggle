@@ -587,7 +587,9 @@ def records():
                  "சரிபார்ப்பு: «\\cos^2\\alpha + \\cos^2\\beta + \\cos^2\\gamma = 1».")
            ],
            b("The angles are", "கோணங்கள்",
-             r"\cos^{-1}\!\left(\dfrac{2}{3}\right),\quad \cos^{-1}\!\left(\dfrac{2}{3}\right),\quad \cos^{-1}\!\left(-\dfrac{1}{3}\right)")),
+             r"\alpha=\cos^{-1}\left(\dfrac23\right)",
+             r"\beta=\cos^{-1}\left(\dfrac23\right)",
+             r"\gamma=\cos^{-1}\left(-\dfrac13\right)")),
 
         # Example 6.29
         ex(29,
@@ -687,14 +689,14 @@ def records():
                  r"\vec{b}\times\vec{d} = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 2 & 3 & 2 \\ 1 & 2 & 4 \end{vmatrix} = 8\hat{i} - 6\hat{j} + \hat{k}"),
                b("Write the line through «(3, 6, 1)» along «8\\hat{i} - 6\\hat{j} + \\hat{k}».",
                  "«(3, 6, 1)» வழியே «8\\hat{i} - 6\\hat{j} + \\hat{k}» திசையில் உள்ள கோட்டின் சமன்பாட்டை எழுதுக.",
-                 r"\vec{r} = (3\hat{i} + 6\hat{j} + \hat{k}) + m(8\hat{i} - 6\hat{j} + \hat{k}),\quad m \in \mathbb{R}")
+                 r"\begin{aligned}\vec r&=(3\hat i+6\hat j+\hat k)\\&\quad+m(8\hat i-6\hat j+\hat k)\end{aligned}", r"m\in\mathbb R")
            ],
            [
                b("Check: «s=1, t=1» also satisfies the «z»-equation «2(1)-1 = 1 = 4(1)-3», confirming intersection at «(3, 6, 1)».",
                  "சரிபார்ப்பு: «s=1, t=1» மூன்றாவது சமன்பாட்டையும் நிறைவு செய்கிறது.")
            ],
            b("The parametric vector equation is", "துணையலகு வெக்டர் சமன்பாடு",
-             r"\vec{r} = (3\hat{i} + 6\hat{j} + \hat{k}) + m(8\hat{i} - 6\hat{j} + \hat{k}),\quad m \in \mathbb{R}")),
+             r"\begin{aligned}\vec r&=(3\hat i+6\hat j+\hat k)\\&\quad+m(8\hat i-6\hat j+\hat k)\end{aligned}", r"m\in\mathbb R")),
 
         # Example 6.35
         ex(35,
@@ -750,7 +752,7 @@ def records():
                  "சரிபார்ப்பு: «(2, 3, 1)\\cdot(4, -3, 1) = 0».")
            ],
            b("Foot of the perpendicular and shortest distance:", "செங்குத்தின் அடியும் மீச்சிறு தொலைவும்:",
-             r"F = (3, -1, 4),\qquad \text{Shortest distance} = \sqrt{26}\text{ units}"),
+             r"F=(3,-1,4)", r"DF=\sqrt{26}\text{ units}"),
            figure=fig(
                "ex6-37-foot-perp.svg",
                "Perpendicular from point D(-1,2,3) to line L meeting at foot F.",
@@ -774,7 +776,7 @@ def records():
                  r"\dfrac{|6x+2y-3z|}{7}=12")
            ],
            b("Vector and Cartesian equations:", "வெக்டர் மற்றும் கார்ட்டீசியன் சமன்பாடுகள்:",
-             r"\vec{r}\cdot\dfrac{1}{7}(6\hat{i}+2\hat{j}-3\hat{k}) = \pm12,\qquad 6x + 2y - 3z = \pm84")),
+             r"\vec r\cdot\dfrac{6\hat i+2\hat j-3\hat k}{7}=\pm12", r"6x+2y-3z=\pm84")),
 
         # Example 6.39
         ex(39,
@@ -806,7 +808,7 @@ def records():
                  "«\\vec{r}\\cdot\\hat{d} = p» («p \\ge 0») வடிவத்தில் «\\hat{d}»-ன் கூறுகள் திசைக் கொசைன்கள் மற்றும் «p» செங்குத்துத் தொலைவு ஆகும்.")
            ],
            b("Direction cosines and perpendicular distance:", "திசைக் கொசைன்கள் மற்றும் செங்குத்துத் தொலைவு:",
-             r"\text{Direction cosines: } \dfrac{3}{13},\; \dfrac{-4}{13},\; \dfrac{12}{13};\qquad \text{Distance} = \dfrac{5}{13}")),
+             r"(l,m,n)=\left(\dfrac3{13},-\dfrac4{13},\dfrac{12}{13}\right)", r"d=\dfrac5{13}")),
 
         # Example 6.41
         ex(41,
@@ -822,7 +824,7 @@ def records():
                  "சரிபார்ப்பு: «(4, 2, -3)» என்ற புள்ளி «2x - y + z = 3» சமன்பாட்டை நிறைவு செய்கிறது.")
            ],
            b("Vector and Cartesian equations:", "வெக்டர் மற்றும் கார்ட்டீசியன் சமன்பாடுகள்:",
-             r"\vec{r}\cdot(2\hat{i}-\hat{j}+\hat{k}) = 3,\qquad 2x - y + z = 3")),
+             r"\vec r\cdot(2\hat i-\hat j+\hat k)=3", r"2x-y+z=3")),
 
         # Example 6.42
         ex(42,
@@ -838,10 +840,10 @@ def records():
                  "«\\left(\\dfrac{1}{k}, \\dfrac{1}{k}, \\dfrac{1}{k}\\right)» என்ற நிலையான புள்ளி எப்போதும் தளச் சமன்பாட்டை நிறைவு செய்கிறது."),
                b(r"If the constant is zero, a common point need not exist. For example, the following parallel planes both have reciprocal intercept sum zero.",
                  r"மாறிலி பூச்சியம் எனில் எல்லாத் தளங்களும் ஒரு நிலையான புள்ளி வழியே செல்ல வேண்டியதில்லை. கீழுள்ள இணைத்தளங்கள் இரண்டிலும் தலைகீழிகளின் கூடுதல் பூச்சியம்.",
-                 r"x+y-2z=1,\qquad 2x+2y-4z=1")
+                 r"x+y-2z=1", r"2x+2y-4z=1")
            ],
-           b(r"For «k\ne0» the fixed point is «(1/k,1/k,1/k)». For «k=0» the conclusion does not follow.",
-             r"«k\ne0» எனில் நிலையான புள்ளி «(1/k,1/k,1/k)». «k=0» எனில் இம்முடிவு பொதுவாகப் பொருந்தாது.")),
+           b(r"For «k\ne0» the fixed point is «\left(\dfrac1k,\dfrac1k,\dfrac1k\right)». For «k=0» the conclusion does not follow.",
+             r"«k\ne0» எனில் நிலையான புள்ளி «\left(\dfrac1k,\dfrac1k,\dfrac1k\right)». «k=0» எனில் இம்முடிவு பொதுவாகப் பொருந்தாது.")),
 
         # Example 6.43
         ex(43,
@@ -860,7 +862,7 @@ def records():
                  "சரிபார்ப்பு: «(0, 1, -5)» புள்ளி «9x - 8y + z + 13 = 0»-ஐ நிறைவு செய்கிறது.")
            ],
            b("Non-parametric vector and Cartesian equations:", "துணையலகு அல்லாத வெக்டர் மற்றும் கார்ட்டீசியன் சமன்பாடுகள்:",
-             r"\vec{r}\cdot(-9\hat{i}+8\hat{j}-\hat{k}) = 13,\qquad 9x - 8y + z + 13 = 0")),
+             r"\vec r\cdot(-9\hat i+8\hat j-\hat k)=13", r"9x-8y+z+13=0")),
 
         # Example 6.44
         ex(44,
@@ -879,7 +881,8 @@ def records():
                  "«2y + 1»-ல் «y»-ன் கெழு 1 ஆக்க «2»-ஆல் வகுக்க திசை விகிதம் «1» எனக் கிடைக்கும்.")
            ],
            b("Parametric, non-parametric, and Cartesian equations:", "துணையலகு, துணையலகு அல்லாத மற்றும் கார்ட்டீசியன் சமன்பாடுகள்:",
-             r"\vec{r}=(-\hat{i}+2\hat{j})+s(3\hat{i}-\hat{k})+t(\hat{i}+\hat{j}-\hat{k}),\quad \vec{r}\cdot(\hat{i}+2\hat{j}+3\hat{k})=3,\quad x+2y+3z=3")),
+             r"\begin{aligned}\vec r&=(-\hat i+2\hat j)\\&\quad+s(3\hat i-\hat k)\\&\quad+t(\hat i+\hat j-\hat k)\end{aligned}",
+             r"\vec r\cdot(\hat i+2\hat j+3\hat k)=3", r"x+2y+3z=3")),
 
         # Example 6.45
         ex(45,
@@ -1032,7 +1035,7 @@ def records():
                  "சரிபார்ப்பு: «(-1, 2, 1)» புள்ளி சமன்பாட்டை நிறைவு செய்கிறது.")
            ],
            b("The equation of the plane is", "தளத்தின் சமன்பாடு",
-             r"\vec{r}\cdot(11\hat{i} - 4\hat{j} + 20\hat{k}) = 1 \quad (11x - 4y + 20z - 1 = 0)")),
+             r"\vec r\cdot(11\hat i-4\hat j+20\hat k)=1", r"11x-4y+20z-1=0")),
 
         # Example 6.54
         ex(54,

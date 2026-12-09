@@ -9,6 +9,62 @@ import threading
 
 from playwright.sync_api import expect, sync_playwright
 from test_browser import Silent
+from test_ch3_browser import SOCRATES_DATA, assert_socrates_paragraph
+
+
+def open_detailed(page, qid, language, *, touch=True):
+    """Exercise the reader expected by the authored route registry, not a DOM fallback."""
+    if qid not in SOCRATES_DATA:
+        expect(page.locator(".vp-toggle")).to_have_count(0)
+        deep = page.locator("#deep")
+        expect(deep).to_have_count(1)
+        if deep.get_attribute("open") is None:
+            if touch:
+                deep.locator("summary").tap()
+            else:
+                deep.evaluate("d => d.open = true")
+        expect(deep).to_have_attribute("open", "")
+        return
+
+    item = SOCRATES_DATA[qid]
+    toggle = page.locator(".vp-toggle")
+    panel = page.locator(".vp-panel")
+    exam = toggle.locator('[data-mode="exam"]')
+    detailed = toggle.locator('[data-mode="detailed"]')
+    expect(page.locator("#deep")).to_have_count(0)
+    expect(toggle).to_be_visible()
+    expect(panel).to_be_visible()
+    expect(exam).to_be_visible()
+    expect(detailed).to_be_visible()
+
+    # Mode is shared across SOCRATES routes; explicitly verify both states.
+    if panel.get_attribute("data-mode") != "exam":
+        exam.tap()
+    expect(panel).to_have_attribute("data-mode", "exam")
+    expect(exam).to_have_attribute("aria-pressed", "true")
+    expect(detailed).to_have_attribute("aria-pressed", "false")
+    marks = [step["m"] for step in item["steps"]]
+    expect(panel).to_have_attribute("data-total", str(sum(marks)))
+    expect(panel.locator(".vp-stage")).to_have_count(len(marks))
+    assert [int(m.get_attribute("data-marks")) for m in panel.locator(".vp-mark").all()] == marks, qid
+    expect(page.locator(".katex-error")).to_have_count(0)
+    expect(page.locator(".answer")).to_be_visible()
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (qid, language, "exam")
+
+    detailed.tap()
+    expect(panel).to_have_attribute("data-mode", "detailed")
+    expect(detailed).to_have_attribute("aria-pressed", "true")
+    expect(exam).to_have_attribute("aria-pressed", "false")
+    expect(panel.locator(".vp-mark")).to_have_count(0)
+    expect(panel.locator(".vp-stage")).to_have_count(len(marks) + 3)
+    expect(panel.locator(".vp-stage").first).to_be_visible()
+    suffix = "En" if language == "en" else "Ta"
+    assert_socrates_paragraph(page, panel.locator(".vp-stage").first, item["plan" + suffix])
+    assert_socrates_paragraph(page, panel.locator(".vp-stage").last, item["check" + suffix])
+    expect(page.locator(".katex-error")).to_have_count(0)
+    expect(page.locator(".answer")).to_be_visible()
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (qid, language, "detailed")
+
 
 def run(build: Path):
     server = ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Silent, directory=str(build)))
@@ -44,11 +100,17 @@ def run(build: Path):
                     page.locator(".exercise-grid a").first.tap()
                     expect(page.locator("main")).to_have_attribute("data-route", f"g12-ch{ch}-example-{ch}.1")
                     expect(page.locator("h1")).to_contain_text(f"Example {ch}.1")
-                    page.locator("#deep summary").tap()
-                    expect(page.locator("#deep")).to_have_attribute("open", "")
+                    qid = f"g12-ch{ch}-example-{ch}.1"
+                    open_detailed(page, qid, "en")
                     page.locator("#language").tap()
                     expect(page.locator("html")).to_have_attribute("lang", "ta")
                     expect(page.locator("h1")).to_contain_text(f"எடுத்துக்காட்டு {ch}.1")
+                    if qid in SOCRATES_DATA:
+                        expect(page.locator(".vp-panel")).to_have_attribute("data-mode", "detailed")
+                        expect(page.locator('.vp-toggle [data-mode="detailed"]')).to_have_attribute("aria-pressed", "true")
+                        assert_socrates_paragraph(
+                            page, page.locator(".vp-panel .vp-stage").first, SOCRATES_DATA[qid]["planTa"]
+                        )
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), f"TA overflow at ch{ch} ex1 ({width}px)"
                     page.locator(".nav-top a.next").tap()
                     expect(page.locator("main")).to_have_attribute("data-route", f"g12-ch{ch}-example-{ch}.2")
@@ -67,7 +129,7 @@ def run(build: Path):
                 for q in examples:
                     page.evaluate("(id) => location.hash = id", q["id"])
                     page.wait_for_function('(id) => document.querySelector("main").dataset.route === id', arg=q["id"])
-                    page.locator("#deep").evaluate("d => d.open = true")
+                    open_detailed(page, q["id"], lang, touch=False)
                     assert page.locator(".katex-error").count() == 0, f"KaTeX error on {q['id']} ({lang})"
                     assert page.locator(".answer").inner_text().strip(), f"Empty answer on {q['id']} ({lang})"
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), f"Overflow on {q['id']} ({lang})"
@@ -85,7 +147,7 @@ def run(build: Path):
 
     assert not errors, f"Page errors: {errors}"
     assert not missing, f"404 assets: {missing}"
-    print("PASS 191/191 Grade 12 worked examples browser check (Ch 5-8, EN & TA, 320px/390px, KaTeX, SVGs, navigation).")
+    print("PASS 191/191 Grade 12 worked examples browser check (Ch 5-8, EN & TA, 320px/390px, KaTeX, SVGs, navigation, legacy/SOCRATES readers).")
 
 
 if __name__ == "__main__":
