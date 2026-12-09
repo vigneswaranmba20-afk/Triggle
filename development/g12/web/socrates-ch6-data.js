@@ -8766,10 +8766,10 @@ window.SocratesGrade12 = {
       },
       {
         "m": 1,
-        "en": "Evaluate the requested quantity at the stated conditions.",
-        "ta": "கொடுத்த நிபந்தனைகளில் கேட்ட அளவை மதிப்பிடுக.",
+        "en": "Divide the change in position by the elapsed time.",
+        "ta": "நிலை மாற்றத்தைக் கடந்த நேரத்தால் வகுக்கவும்.",
         "math": [
-          "v_{\\mathrm{avg}}=21\\ \\mathrm{m\\,s^{-1}}"
+          "v_{\\mathrm{avg}}=\\dfrac{90-27}{6-3}=21\\ \\mathrm{m\\,s^{-1}}"
         ]
       }
     ]
@@ -8844,10 +8844,10 @@ window.SocratesGrade12 = {
       },
       {
         "m": 1,
-        "en": "Evaluate the requested quantity at the stated conditions.",
-        "ta": "கொடுத்த நிபந்தனைகளில் கேட்ட அளவை மதிப்பிடுக.",
+        "en": "Divide the downward displacement by the length of the final interval.",
+        "ta": "கீழ்நோக்கிய இடப்பெயர்ச்சியை இறுதி இடைவெளியின் கால அளவால் வகுக்கவும்.",
         "math": [
-          "v_{\\mathrm{avg}}=128\\ \\mathrm{ft\\,s^{-1}}"
+          "v_{\\mathrm{avg}}=\\dfrac{256}{5-3}=128\\ \\mathrm{ft\\,s^{-1}}"
         ]
       }
     ]
