@@ -105,6 +105,9 @@ def split_display(text):
     # Parentheses, brackets, braces, and \left/\right are tracked. Never split
     # a tuple, matrix, conditional, text-mode command, or ambiguous expression.
     ts = normalize(text)
+    require(not any(t in {"|", r"\vert", r"\mid", r"\lvert", r"\rvert",
+                         r"\langle", r"\rangle", r"\{", r"\}"} for t in ts),
+            "ambiguous display delimiters")
     stack = []
     scalable = 0
     start = 0
@@ -143,9 +146,10 @@ def same_math(old, new):
     try:
         # A changed display count must correspond exactly to explicit equation
         # separators. No merging or rearranging unrelated math expressions.
+        if len(new) <= len(old):
+            return False
         old_parts = [p for t in old for p in split_display(t)]
-        new_parts = [p for t in new for p in split_display(t)]
-        return old_parts == new_parts and len(old) != len(new)
+        return old_parts == [normalize(t) for t in new]
     except ValueError:
         return False
 
