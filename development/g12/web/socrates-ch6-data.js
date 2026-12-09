@@ -8394,5 +8394,358 @@ window.SocratesGrade12 = {
         ]
       }
     ]
+  },
+  "g12-ch7-example-7.66": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "A vertical asymptote is a line approached when the function grows without bound near a finite input. A horizontal asymptote is found from limits at positive and negative infinity. Check both sides of the excluded input.",
+    "planTa": "ஒரு முடிவுற்ற உள்ளீட்டிற்கு அருகில் சார்பின் மதிப்பு வரம்பின்றி வளரும்போது செங்குத்துத் தொலைத்தொடுகோடு கிடைக்கும். மிகை, குறை முடிவிலிகளிலுள்ள எல்லைகள் கிடைமட்டத் தொலைத்தொடுகோட்டைத் தரும். விலக்கப்பட்ட உள்ளீட்டின் இருபுறமும் சோதிக்க.",
+    "checkEn": "Neither axis is crossed by this reciprocal function. Its two branches lie in the first and third quadrants; the graph approaches both axes.",
+    "checkTa": "தலைகீழிச் சார்பு எந்த அச்சையும் வெட்டாது. அதன் இரு கிளைகள் முதல், மூன்றாம் காற்பகுதிகளில் உள்ளன; இரு அச்சுகளையும் நெருங்குகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The domain excludes zero. Evaluate the two one-sided limits at zero.",
+        "ta": "சார்பகத்தில் பூச்சியம் இல்லை. பூச்சியத்தில் இரு ஒருபக்க எல்லைகளைக் காண்க.",
+        "math": [
+          "\\lim_{x\\to0^+}\\dfrac1x=+\\infty",
+          "\\lim_{x\\to0^-}\\dfrac1x=-\\infty",
+          "x=0\\quad\\text{(vertical)}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the limits at infinity and identify the horizontal asymptote.",
+        "ta": "முடிவிலிகளில் எல்லைகளைக் கண்டு கிடைமட்டத் தொலைத்தொடுகோட்டை எழுதுக.",
+        "math": [
+          "\\lim_{x\\to+\\infty}\\dfrac1x=0",
+          "\\lim_{x\\to-\\infty}\\dfrac1x=0",
+          "y=0\\quad\\text{(horizontal)}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.67": {
+    "diagram": null,
+    "figureRequired": true,
+    "historical": {
+      "session": "March 2025",
+      "question": "25",
+      "marks": 2
+    },
+    "planEn": "The numerator has degree two and the denominator degree one, so divide to express the function as a linear polynomial plus a remainder. If the remainder tends to zero at both infinities, the line is the slant asymptote.",
+    "planTa": "தொகுதியின் படி இரண்டு, பகுதியின் படி ஒன்று. வகுத்து சார்பை நேரியல் கோவையும் மீதியும் கொண்ட வடிவில் எழுதுக. இரு முடிவிலிகளிலும் மீதி பூச்சியத்தை நெருங்கினால் அக்கோடு சாய்ந்த தொலைத்தொடுகோடு.",
+    "checkEn": "Multiplication verifies that (x+5)(x−11)+62 equals the original numerator. The difference from the line tends to zero on both ends; the graph also has a vertical asymptote x=−5.",
+    "checkTa": "(x+5)(x−11)+62 மூலத் தொகுதிக்குச் சமம் எனப் பெருக்கிச் சரிபார்க்கலாம். கோட்டிற்கும் வளைவரைக்கும் இடையேயான வேறுபாடு இரு முடிவுகளிலும் பூச்சியத்தை நெருங்குகிறது. x=−5 செங்குத்துத் தொலைத்தொடுகோடும் ஆகும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Divide the numerator by x+5 and retain the remainder.",
+        "ta": "தொகுதியை x+5-ஆல் வகுத்து மீதியையும் எழுதுக.",
+        "math": [
+          "x^2-6x+7=(x+5)(x-11)+62",
+          "f(x)=x-11+\\dfrac{62}{x+5}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Show that the difference between the curve and the linear quotient tends to zero. State the slant asymptote.",
+        "ta": "வளைவரைக்கும் நேரியல் ஈவிற்கும் இடையேயான வேறுபாடு பூச்சியத்தை நெருங்குவதை நிறுவி சாய்ந்த தொலைத்தொடுகோட்டை எழுதுக.",
+        "math": [
+          "\\lim_{x\\to\\pm\\infty}\\bigl(f(x)-(x-11)\\bigr)",
+          "=\\lim_{x\\to\\pm\\infty}\\dfrac{62}{x+5}=0",
+          "\\boxed{y=x-11}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.68": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Factor the denominator to locate possible vertical asymptotes. Confirm that the numerator is not zero there. Compare the highest powers of x to find the horizontal asymptote at both infinities.",
+    "planTa": "பகுதியைக் காரணிப்படுத்தி செங்குத்துத் தொலைத்தொடுகோடுகள் அமையக்கூடிய இடங்களைக் காண்க. அங்கு தொகுதி பூச்சியமல்ல எனச் சரிபார்க்க. இரு முடிவிலிகளிலும் கிடைமட்டத் தொலைத்தொடுகோட்டைக் காண அதிகபட்ச அடுக்குகளை ஒப்பிடுக.",
+    "checkEn": "The function is even. It can also be written as 2+24/(x²−16), which directly confirms the horizontal line and the two poles.",
+    "checkTa": "சார்பு இரட்டைச் சார்பு. இதை 2+24/(x²−16) என எழுதினால் கிடைமட்டக் கோடும் இரு செங்குத்துத் தொலைத்தொடுகோடுகளும் தெளிவாகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Factor the denominator and evaluate the numerator at the two excluded inputs.",
+        "ta": "பகுதியைக் காரணிப்படுத்தி விலக்கப்பட்ட இரு உள்ளீடுகளில் தொகுதியை மதிப்பிடுக.",
+        "math": [
+          "x^2-16=(x-4)(x+4)",
+          "2(\\pm4)^2-8=24\\ne0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check the one-sided behavior; the quotient diverges at each pole.",
+        "ta": "ஒருபக்க எல்லைகளைச் சரிபார்க்க; இரு புள்ளிகளிலும் விகிதம் முடிவிலியை அடைகிறது.",
+        "math": [
+          "\\lim_{x\\to-4^-}f(x)=+\\infty",
+          "\\lim_{x\\to-4^+}f(x)=-\\infty",
+          "\\lim_{x\\to4^-}f(x)=-\\infty",
+          "\\lim_{x\\to4^+}f(x)=+\\infty"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide numerator and denominator by x squared and evaluate both limits.",
+        "ta": "தொகுதி, பகுதியை x-ன் வர்க்கத்தால் வகுத்து இரு எல்லைகளையும் மதிப்பிடுக.",
+        "math": [
+          "\\lim_{x\\to\\pm\\infty}\\dfrac{2-8/x^2}{1-16/x^2}=2",
+          "\\boxed{x=-4,\\quad x=4,\\quad y=2}"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.69": {
+    "diagram": null,
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 5
+    },
+    "planEn": "A quadratic curve can be sketched from intercepts, domain, stationary point, second derivative, and end behavior. Find the vertex first and use it to determine the range and axis of symmetry.",
+    "planTa": "இருபடி வளைவரையை வெட்டுப்புள்ளிகள், சார்பகம், நிலைப்புள்ளி, இரண்டாம் வகைக்கெழு, இறுதி நடத்தை மூலம் வரையலாம். முனைப்புள்ளியைக் கண்டு வீச்சகத்தையும் சமச்சீர் அச்சையும் தீர்மானிக்க.",
+    "checkEn": "Completing the square gives «f(x)=(x-\\frac12)^2-\\frac{25}{4}». This independently confirms the minimum and symmetry about x=1/2. There is no inflection point or asymptote.",
+    "checkTa": "வர்க்கத்தை நிறைவு செய்ய «f(x)=(x-\\frac12)^2-\\frac{25}{4}» கிடைக்கிறது. இது சிறுமத்தையும் x=1/2 சமச்சீர் அச்சையும் உறுதி செய்கிறது. வளைவு மாற்றப்புள்ளியோ தொலைத்தொடுகோடோ இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The polynomial has domain all real numbers. Factor to find the intercepts.",
+        "ta": "பல்லுறுப்புக் கோவையின் சார்பகம் அனைத்து மெய்யெண்கள். காரணிப்படுத்தி வெட்டுப்புள்ளிகளைக் காண்க.",
+        "math": [
+          "f(x)=(x-3)(x+2)",
+          "(-2,0),\\quad(3,0),\\quad(0,-6)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate and locate the stationary point.",
+        "ta": "வகையிட்டு நிலைப்புள்ளியைக் காண்க.",
+        "math": [
+          "f'(x)=2x-1",
+          "f'(x)=0\\implies x=\\dfrac12"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the second derivative and evaluate the minimum value.",
+        "ta": "இரண்டாம் வகைக்கெழுவைப் பயன்படுத்திச் சிறும மதிப்பைக் காண்க.",
+        "math": [
+          "f''(x)=2>0",
+          "f\\left(\\dfrac12\\right)=-\\dfrac{25}{4}",
+          "V=\\left(\\dfrac12,-\\dfrac{25}{4}\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Determine decreasing and increasing intervals and the range.",
+        "ta": "இறங்கும், ஏறும் இடைவெளிகளையும் வீச்சகத்தையும் காண்க.",
+        "math": [
+          "f'(x)<0:\\ x<\\dfrac12",
+          "f'(x)>0:\\ x>\\dfrac12",
+          "\\text{Range}=\\left[-\\dfrac{25}{4},\\infty\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The parabola opens upwards everywhere. Sketch it using its axis and marked points; there are no asymptotes or inflection points.",
+        "ta": "பரவளையம் எங்கும் மேல்நோக்கித் திறக்கிறது. சமச்சீர் அச்சையும் குறித்த புள்ளிகளையும் கொண்டு வரைக; தொலைத்தொடுகோடுகளும் வளைவு மாற்றப்புள்ளிகளும் இல்லை.",
+        "math": [
+          "x=\\dfrac12",
+          "f(x)\\to+\\infty\\quad(x\\to\\pm\\infty)"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.70": {
+    "diagram": null,
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 5
+    },
+    "planEn": "For the cubic, factor for intercepts and use the first derivative to locate both stationary points. Use the second derivative to classify them and locate the change of concavity. Then use the cubic end behavior to draw the graph.",
+    "planTa": "முப்படிக் கோவைக்கு காரணிப்படுத்தி வெட்டுப்புள்ளிகளைக் காண்க. முதல் வகைக்கெழுவால் இரு நிலைப்புள்ளிகளையும் கண்டறிக. இரண்டாம் வகைக்கெழுவால் அவற்றை வகைப்படுத்தி குழிவு மாறும் புள்ளியைக் காண்க. இறுதி நடத்தையுடன் வரைபடத்தை வரைக.",
+    "checkEn": "The discriminant of the quadratic factor is −3, so 3 is the only real zero. The local maximum is still negative; the graph cannot cross the x-axis there.",
+    "checkTa": "இருபடிக் காரணியின் வேறுபாட்டுக் காட்டி −3. ஆகவே 3 மட்டுமே மெய் மூலம். இடஞ்சார்ந்த பெருமமும் எதிர்மம்; அங்கு வளைவரை x அச்சை வெட்டாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Factor the polynomial and find intercepts; domain and range are both real numbers.",
+        "ta": "காரணிப்படுத்தி வெட்டுப்புள்ளிகளைக் காண்க; சார்பகமும் வீச்சகமும் மெய்யெண்கள்.",
+        "math": [
+          "f(x)=(x-3)(x^2+3x+3)",
+          "\\Delta=9-12=-3",
+          "(3,0),\\quad(0,-9)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the stationary inputs and second derivative.",
+        "ta": "நிலை உள்ளீடுகளையும் இரண்டாம் வகைக்கெழுவையும் காண்க.",
+        "math": [
+          "f'(x)=3(x^2-2)=0",
+          "x=\\pm\\sqrt2",
+          "f''(x)=6x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Classify the two stationary points and evaluate their heights.",
+        "ta": "இரு நிலைப்புள்ளிகளையும் வகைப்படுத்தி உயர மதிப்புகளைக் காண்க.",
+        "math": [
+          "f''(-\\sqrt2)<0,\\quad f''(\\sqrt2)>0",
+          "\\text{Max: }(-\\sqrt2,4\\sqrt2-9)",
+          "\\text{Min: }(\\sqrt2,-4\\sqrt2-9)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Determine the intervals of monotonicity and concavity. The second derivative changes sign at zero.",
+        "ta": "ஏறும், இறங்கும் மற்றும் குழிவு இடைவெளிகளைக் காண்க. இரண்டாம் வகைக்கெழு பூச்சியத்தில் குறி மாறுகிறது.",
+        "math": [
+          "f'>0:\\ x<-\\sqrt2,\\ x>\\sqrt2",
+          "f'<0:\\ -\\sqrt2<x<\\sqrt2",
+          "f''<0:\\ x<0",
+          "f''>0:\\ x>0",
+          "I=(0,-9)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Sketch using the intercepts, two extrema, inflection point and end behavior. There are no asymptotes.",
+        "ta": "வெட்டுப்புள்ளிகள், அறுதி மதிப்புகள், வளைவு மாற்றப்புள்ளி, இறுதி நடத்தை கொண்டு வரைக. தொலைத்தொடுகோடுகள் இல்லை.",
+        "math": [
+          "\\lim_{x\\to-\\infty}f(x)=-\\infty",
+          "\\lim_{x\\to+\\infty}f(x)=+\\infty"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.71": {
+    "diagram": null,
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 5
+    },
+    "planEn": "Exclude the zero of the denominator first. Polynomial division exposes the slant asymptote, and the derivative shows the behavior on each connected part of the domain. A discontinuity is not an extremum or inflection point.",
+    "planTa": "முதலில் பகுதியின் பூச்சியத்தைச் சார்பகத்திலிருந்து நீக்குக. பல்லுறுப்பு வகுத்தல் சாய்ந்த தொலைத்தொடுகோட்டைக் காட்டும்; வகைக்கெழு சார்பகத்தின் ஒவ்வொரு இடைவெளியிலும் நடத்தையைத் தரும். தொடர்ச்சியற்ற புள்ளி அறுதி மதிப்போ வளைவு மாற்றப்புள்ளியோ அல்ல.",
+    "checkEn": "The numerator of the first derivative equals (x−1)²+2, which is positive. Both branches increase, and the graph tends toward the slant line far from the pole. The left branch alone covers all real y values.",
+    "checkTa": "முதல் வகைக்கெழுவின் தொகுதி (x−1)²+2; அது மிகை. இரு கிளைகளும் ஏறுகின்றன; தொலைவில் சாய்ந்த கோட்டை நெருங்குகின்றன. இடது கிளை மட்டுமே அனைத்து மெய் y மதிப்புகளையும் அடைகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the domain and intercepts by factoring the numerator.",
+        "ta": "தொகுதியைக் காரணிப்படுத்தி சார்பகத்தையும் வெட்டுப்புள்ளிகளையும் காண்க.",
+        "math": [
+          "D=\\mathbb R\\setminus\\{1\\}",
+          "f(x)=\\dfrac{x(x-3)}{x-1}",
+          "(0,0),\\quad(3,0)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide the polynomials to identify the slant line and pole.",
+        "ta": "பல்லுறுப்புகளை வகுத்துச் சாய்ந்த கோட்டையும் செங்குத்துத் தொலைத்தொடுகோட்டையும் காண்க.",
+        "math": [
+          "f(x)=x-2-\\dfrac2{x-1}",
+          "x=1,\\quad y=x-2",
+          "\\lim_{x\\to1^-}f(x)=+\\infty",
+          "\\lim_{x\\to1^+}f(x)=-\\infty"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate and check monotonicity. There are no stationary points in the domain.",
+        "ta": "வகையிட்டு ஒருதிசைத் தன்மையைச் சோதிக்க. சார்பகத்தில் நிலைப்புள்ளிகள் இல்லை.",
+        "math": [
+          "f'(x)=1+\\dfrac2{(x-1)^2}>0",
+          "(-\\infty,1),\\quad(1,\\infty)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the second derivative to establish concavity and the absence of an inflection point.",
+        "ta": "இரண்டாம் வகைக்கெழுவைப் பயன்படுத்திக் குழிவையும் வளைவு மாற்றப்புள்ளி இல்லாததையும் நிறுவுக.",
+        "math": [
+          "f''(x)=-\\dfrac4{(x-1)^3}",
+          "f''>0:\\ x<1",
+          "f''<0:\\ x>1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Sketch two increasing branches with the given intercepts and asymptotes. The left branch spans every real height, so the range is all real numbers.",
+        "ta": "வெட்டுப்புள்ளிகள், தொலைத்தொடுகோடுகளுடன் இரு ஏறும் கிளைகளை வரைக. இடது கிளை அனைத்து மெய் உயரங்களையும் அடைவதால் வீச்சகம் அனைத்து மெய்யெண்கள்.",
+        "math": [
+          "\\lim_{x\\to-\\infty}f(x)=-\\infty",
+          "\\lim_{x\\to1^-}f(x)=+\\infty"
+        ]
+      }
+    ]
+  },
+  "g12-ch7-example-7.72": {
+    "diagram": null,
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 5
+    },
+    "planEn": "The rational function has two excluded inputs, creating three branches. Check odd symmetry, intercept, derivative signs, second derivative signs and the limits at the poles and at infinity. Only a point in the domain can be an inflection point.",
+    "planTa": "விகிதமுறு சார்பில் இரு விலக்கப்பட்ட உள்ளீடுகள் உள்ளதால் மூன்று கிளைகள் உருவாகின்றன. ஒற்றைச் சமச்சீர் தன்மை, வெட்டுப்புள்ளி, வகைக்கெழுக்களின் குறிகள், தொலைத்தொடுகோட்டு எல்லைகள் ஆகியவற்றைச் சோதிக்க. சார்பகத்திலுள்ள புள்ளி மட்டுமே வளைவு மாற்றப்புள்ளியாகும்.",
+    "checkEn": "The middle branch decreases continuously from positive infinity to negative infinity, so the range is all real numbers. The curve is symmetric about the origin, and the only inflection point is the origin, not either pole.",
+    "checkTa": "நடுக் கிளை மிகை முடிவிலியிலிருந்து குறை முடிவிலி வரை தொடர்ச்சியாக இறங்குவதால் வீச்சகம் அனைத்து மெய்யெண்கள். வளைவரை ஆதியைப் பொறுத்துச் சமச்சீரானது; வளைவு மாற்றப்புள்ளி ஆதி மட்டுமே, விலக்கப்பட்ட முனைகள் அல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the domain, intercept and symmetry.",
+        "ta": "சார்பகம், வெட்டுப்புள்ளி, சமச்சீர்த் தன்மையைக் காண்க.",
+        "math": [
+          "D=\\mathbb R\\setminus\\{-1,1\\}",
+          "f(0)=0,\\quad f(-x)=-f(x)",
+          "O=(0,0)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate and check all three monotonic intervals; no stationary points occur.",
+        "ta": "வகையிட்டு மூன்று ஒருதிசை இடைவெளிகளையும் சோதிக்க; நிலைப்புள்ளிகள் இல்லை.",
+        "math": [
+          "f'(x)=-\\dfrac{3(x^2+1)}{(x^2-1)^2}<0",
+          "(-\\infty,-1),\\ (-1,1),\\ (1,\\infty)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the second derivative and the intervals of concavity. Its sign changes at the origin.",
+        "ta": "இரண்டாம் வகைக்கெழுவையும் குழிவு இடைவெளிகளையும் காண்க; ஆதியில் அதன் குறி மாறுகிறது.",
+        "math": [
+          "f''(x)=\\dfrac{6x(x^2+3)}{(x^2-1)^3}",
+          "f''<0:\\ (-\\infty,-1),\\ (0,1)",
+          "f''>0:\\ (-1,0),\\ (1,\\infty)",
+          "I=(0,0)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the horizontal asymptote and one-sided limits at both poles.",
+        "ta": "கிடைமட்டத் தொலைத்தொடுகோட்டையும் இரு விலக்கப்பட்ட புள்ளிகளின் ஒருபக்க எல்லைகளையும் காண்க.",
+        "math": [
+          "\\lim_{x\\to\\pm\\infty}f(x)=0",
+          "\\lim_{x\\to-1^-}f(x)=-\\infty",
+          "\\lim_{x\\to-1^+}f(x)=+\\infty",
+          "\\lim_{x\\to1^-}f(x)=-\\infty",
+          "\\lim_{x\\to1^+}f(x)=+\\infty"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Sketch three decreasing branches with the asymptotes and the inflection point. The middle branch covers every real height.",
+        "ta": "தொலைத்தொடுகோடுகளையும் வளைவு மாற்றப்புள்ளியையும் கொண்டு மூன்று இறங்கும் கிளைகளை வரைக. நடுக் கிளை அனைத்து மெய் உயரங்களையும் அடையும்.",
+        "math": [
+          "\\boxed{x=-1,\\quad x=1,\\quad y=0}",
+          "\\text{Range}=\\mathbb R"
+        ]
+      }
+    ]
   }
 };
