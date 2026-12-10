@@ -44,7 +44,7 @@
         ta: 'உறுப்புக் குறியீடுகள் ∈ மற்றும் ∉'
       },
       q: {
-        en: 'Consider the set A = {Ashwin, Murali Vijay, Vijay Shankar, Badrinath}. Fill in the blanks with the appropriate symbol ∈ or ∉. (i) Murali Vijay ______ A. (ii) Ashwin ______ A. (iii) Badrinath ______ A. (iv) Ganguly ______ A. (v) Tendulkar ______ A.',
+        en: 'Consider the set A = {Ashwin, Murali Vijay, Vijay Shankar, Badrinath}. Fill in the blanks with the appropriate symbol ∈ or ∉. (i) Murali Vijay ______ A. (ii) Ashwin ______ A. (iii) Badrinath ______ A. (iv) Ganguly ______ A. (v) Tendulkar ______ A',
         ta: 'A = {அஸ்வின், முரளிவிஜய், விஜய்சங்கர், பத்ரிநாத்}. கோடிட்ட இடங்களை ∈ அல்லது ∉ என்ற பொருத்தமான குறியிட்டு நிரப்புக. (i) முரளிவிஜய் ______ A. (ii) அஸ்வின் ______ A. (iii) பத்ரிநாத் ______ A. (iv) கங்குலி ______ A. (v) டெண்டுல்கர் ______ A.'
       },
       difficulty: {
@@ -57,7 +57,7 @@
           'விரைவுத் தீர்வு: கொடுக்கப்பட்டுள்ள நான்கு உறுப்புகள் கொண்ட கணம் A-இல் ஒவ்வொரு வீரரின் பெயரும் உள்ளதா எனச் சரிபார்க்க வேண்டும். கண அடைப்பு { }-க்குள் அந்தப் பெயர் இருந்தால் ∈ ("உறுப்பு ஆகும்") எனவும், இல்லையெனில் ∉ ("உறுப்பு அல்ல") எனவும் எழுதுவோம்.',
           'A = {Ashwin, Murali Vijay, Vijay Shankar, Badrinath}',
           '\\begin{aligned} A = \\{ &\\text{Ashwin},\\ \\text{Murali Vijay}, \\\\ &\\text{Vijay Shankar},\\ \\text{Badrinath}\\} \\end{aligned}',
-          '\\begin{aligned} A = \\{ &\\text{அஸ்வின்},\\ \\text{முரளிவிஜய்}, \\\\ &\\text{விஜய்சங்கர்},\\ \\text{பத்ரிநாத்}\\} \\end{aligned}',
+          '\\begin{gathered} A = \\{ \\text{அஸ்வின்}, \\\\ \\text{முரளிவிஜய்}, \\\\ \\text{விஜய்சங்கர்},\\ \\text{பத்ரிநாத்}\\} \\end{gathered}',
           'A = {அஸ்வின், முரளிவிஜய், விஜய்சங்கர், பத்ரிநாத்}'
         ),
         step(
@@ -81,7 +81,7 @@
           'ஆழமாகப் புரிந்துகொள்ளுங்கள் — கருத்தும் வழிமுறையும்: கணம் என்பது நன்கு வரையறுக்கப்பட்ட தொகுப்பு; எனவே எந்தவொரு பொருளும் அதில் உள்ளதா இல்லையா என்பதைத் தெளிவாகக் கூற முடியும். ∈ என்ற குறியீடு இடப்பக்கம் உள்ள ஓர் உறுப்பை வலப்பக்கம் உள்ள கணத்துடன் இணைக்கிறது.',
           'x ∈ A (belongs to A), x ∉ A (does not belong to A)',
           '\\begin{aligned} x &\\in A \\quad (\\text{belongs to } A) \\\\ x &\\notin A \\quad (\\text{does not belong to } A) \\end{aligned}',
-          '\\begin{aligned} x &\\in A \\quad (A\\text{-இன் உறுப்பு}) \\\\ x &\\notin A \\quad (A\\text{-இன் உறுப்பு அல்ல}) \\end{aligned}',
+          '\\begin{gathered} x \\in A \\\\ (A\\text{-இன் உறுப்பு}) \\\\ x \\notin A \\\\ (A\\text{-இல் இல்லை}) \\end{gathered}',
           'x ∈ A (A-இன் உறுப்பு), x ∉ A (A-இன் உறுப்பு அல்ல)'
         ),
         step(
@@ -89,7 +89,7 @@
           'ஆழமாகப் புரிந்துகொள்ளுங்கள் — தனிப்பட்ட சரிபார்ப்பும் கவனமும்: A-இல் 4 வீரர்கள் உள்ளனர்; 3 "∈" விடைகள் அவற்றுள் மூவரைக் குறிக்கின்றன (விஜய்சங்கர் கேட்கப்படவில்லை), 2 "∉" பெயர்கள் A-இல் இல்லை. கவனம்: கங்குலி, டெண்டுல்கர் ஆகியோர் புகழ்பெற்ற வீரர்களாக இருந்தாலும், கொடுக்கப்பட்ட கணம் A-இல் உள்ளார்களா என்பதே முக்கியம்.',
           'n(A) = 4: 3 tested in A, 1 untested in A, 2 outside A',
           'n(A) = 4, \\qquad \\text{3 in } A,\\ \\text{2 not in } A',
-          'n(A) = 4, \\qquad 3 \\text{ உள்ளே},\\ 2 \\text{ வெளியே}',
+          '\\begin{gathered} n(A) = 4, \\\\ 3 \\text{ உள்ளே},\\ 2 \\text{ வெளியே} \\end{gathered}',
           'n(A) = 4: 3 உள்ளே, 2 வெளியே'
         )
       ],
@@ -107,8 +107,8 @@
         ta: 'சொல்லின் எழுத்துகளைப் பட்டியல் முறையில் எழுதுதல்'
       },
       q: {
-        en: 'Write the set of letters of the following words in Roster form: (i) ASSESSMENT (ii) PRINCIPAL.',
-        ta: 'பின்வரும் சொற்களிலுள்ள எழுத்துக்களின் கணத்தைப் பட்டியல் முறையில் எழுதுக: (i) ASSESSMENT (ii) PRINCIPAL.'
+        en: 'Write the set of letters of the following words in Roster form (i) ASSESSMENT (ii) PRINCIPAL',
+        ta: 'பின்வரும் சொற்களிலுள்ள எழுத்துக்களின் கணத்தைப் பட்டியல் முறையில் எழுதுக (i) ASSESSMENT (ii) PRINCIPAL'
       },
       difficulty: {
         level: 'easy',
@@ -120,7 +120,7 @@
           'விரைவுத் தீர்வு: பட்டியல் முறை என்பது கணத்தின் வெவ்வேறு உறுப்புகளைக் காற்புள்ளியிட்டு கண அடைப்பு { }-க்குள் எழுதுவதாகும். ஒவ்வொரு சொல்லையும் இடமிருந்து வலமாகப் பார்த்து, ஏற்கெனவே எழுதிய எழுத்துகளைத் தவிர்த்து ஒவ்வொரு தனித்த எழுத்தையும் ஒருமுறை மட்டும் எழுதுவோம்.',
           'Roster form: list distinct elements once inside { }',
           '\\begin{aligned} &\\text{Roster form:} \\\\ &\\text{distinct elements once inside } \\{\\ \\} \\end{aligned}',
-          '\\begin{aligned} &\\text{பட்டியல் முறை:} \\\\ &\\text{தனித்த உறுப்புகள் ஒருமுறை மட்டும் } \\{\\ \\} \\end{aligned}',
+          '\\begin{gathered} \\text{பட்டியல் முறை:} \\\\ \\text{தனித்த உறுப்புகள்} \\\\ \\text{ஒருமுறை மட்டும்} \\{\\ \\} \\end{gathered}',
           'பட்டியல் முறை: தனித்த உறுப்புகள் ஒருமுறை மட்டும் { }'
         ),
         step(
@@ -165,7 +165,7 @@
       },
       q: {
         en: 'If A = {1, 2, 3, 4, 5, 7, 9, 11}, find n(A).',
-        ta: 'A = {1, 2, 3, 4, 5, 7, 9, 11} எனில், n(A) காண்க.'
+        ta: 'A = {1, 2, 3, 4, 5, 7, 9, 11} எனில் n(A) காண்க.'
       },
       difficulty: {
         level: 'easy',
@@ -270,8 +270,8 @@
       ],
       answer: 'Yes, P and Q are equivalent sets (n(P) = n(Q) = 4).',
       answerTa: 'ஆம், P மற்றும் Q ஆகியவை சமான கணங்கள் ஆகும் (n(P) = n(Q) = 4).',
-      answerLatex: '\\text{Yes, } P \\approx Q \\quad (n(P) = n(Q) = 4)',
-      answerLatexTa: '\\text{ஆம், } P \\approx Q \\quad (n(P) = n(Q) = 4)'
+      answerLatex: '\\begin{gathered} \\text{Yes, } P \\approx Q \\\\ n(P) = n(Q) = 4 \\end{gathered}',
+      answerLatexTa: '\\begin{gathered} \\text{ஆம், } P \\approx Q \\\\ n(P) = n(Q) = 4 \\end{gathered}'
     },
 
     // Example 1.5
@@ -350,8 +350,8 @@
         ta: 'உட்கணக் குறியீடுகள் ⊆ மற்றும் ⊈'
       },
       q: {
-        en: 'Insert the appropriate symbol ⊆ or ⊈ in each blank to make a true statement. (i) {10, 20, 30} ______ {10, 20, 30, 40} (ii) {p, q, r} ______ {w, x, y, z}.',
-        ta: 'கோடிட்ட இடங்களில் ⊆ அல்லது ⊈ எனத் தகுந்த குறியிட்டு நிரப்புக. (i) {10, 20, 30} ______ {10, 20, 30, 40} (ii) {p, q, r} ______ {w, x, y, z}.'
+        en: 'Insert the appropriate symbol ⊆ or ⊈ in each blank to make a true statement. (i) {10, 20, 30} ______ {10, 20, 30, 40} (ii) {p, q, r} ______ {w, x, y, z}',
+        ta: 'கோடிட்ட இடங்களில் ⊆ அல்லது ⊈ எனத் தகுந்த குறியிட்டு நிரப்புக. (i) {10, 20, 30} ______ {10, 20, 30, 40} (ii) {p, q, r} ______ {w, x, y, z}'
       },
       diagram: { kind: 'venn', example: '1.6' },
       difficulty: {
@@ -364,7 +364,7 @@
           'விரைவுத் தீர்வு: கணம் X-இல் உள்ள ஒவ்வொரு உறுப்பும் கணம் Y-இலும் இருந்தால் X என்பது Y-இன் உட்கணம் (X ⊆ Y) ஆகும். X-இல் உள்ள ஒரே ஒரு உறுப்பு Y-இல் இல்லையென்றாலும் X ⊈ Y என எழுதுவோம். இடப்பக்கக் கணத்தின் உறுப்புகளை வலப்பக்கக் கணத்துடன் சரிபார்ப்போம்.',
           'X ⊆ Y iff every x ∈ X satisfies x ∈ Y',
           '\\begin{gathered} X \\subseteq Y \\iff \\\\ (\\text{every } x \\in X \\text{ is in } Y) \\end{gathered}',
-          '\\begin{gathered} X \\subseteq Y \\iff \\\\ (\\text{ஒவ்வொரு } x \\in X\\text{-ம் } Y\\text{-இல் உள்ளது}) \\end{gathered}',
+          '\\begin{gathered} X \\subseteq Y \\\\ \\iff \\text{ஒவ்வொரு } x \\in X \\\\ \\text{உம் } Y\\text{-இல் உள்ளது} \\end{gathered}',
           'X ⊆ Y ⇔ (X-இன் ஒவ்வொரு உறுப்பும் Y-இல் உள்ளது)'
         ),
         step(
@@ -383,7 +383,7 @@
           'Understand Deeply — Concept & Independent Verification: In the Venn diagram, (i) draws {10, 20, 30} completely inside {10, 20, 30, 40} (with 40 in the outer ring), confirming n({10, 20, 30}) = 3 ≤ 4 and full containment. In (ii), the two circles are completely separate—none of p, q, or r lies inside {w, x, y, z}.',
           'ஆழமாகப் புரிந்துகொள்ளுங்கள் — கருத்தும் சரிபார்ப்பும்: வென்படத்தில் (i)-இல் {10, 20, 30} வட்டம் முழுவதும் {10, 20, 30, 40} வட்டத்திற்குள் அடங்குகிறது. ஆனால் (ii)-இல் p, q, r எதுவுமே {w, x, y, z} வட்டத்திற்குள் இல்லை.',
           '10, 20, 30 ∈ {10, 20, 30, 40}; p, q, r ∉ {w, x, y, z}',
-          '\\begin{aligned} 10, 20, 30 &\\in \\{10, 20, 30, 40\\} \\implies \\subseteq \\\\ p &\\notin \\{w, x, y, z\\} \\implies \\nsubseteq \\end{aligned}'
+          '\\begin{gathered} 10, 20, 30 \\in \\{10, 20, 30, 40\\} \\\\ p \\notin \\{w, x, y, z\\} \\end{gathered}'
         ),
         step(
           'Understand Deeply — Common Misconception: Do not confuse ∈ (element-to-set) with ⊆ (set-to-set). We write 10 ∈ {10, 20, 30, 40} for a single element, but {10, 20, 30} ⊆ {10, 20, 30, 40} when comparing two sets. Also note that ⊆ allows equality, whereas ⊂ denotes a proper subset.',
@@ -394,7 +394,7 @@
       ],
       answer: '(i) ⊆; (ii) ⊈.',
       answerTa: '(i) ⊆; (ii) ⊈.',
-      answerLatex: '\\begin{aligned} \\text{(i) } &\\{10, 20, 30\\} \\subseteq \\{10, 20, 30, 40\\} \\\\ \\text{(ii) } &\\{p, q, r\\} \\nsubseteq \\{w, x, y, z\\} \\end{aligned}'
+      answerLatex: '\\begin{gathered} \\text{(i) } \\{10, 20, 30\\} \\\\ \\subseteq \\{10, 20, 30, 40\\} \\\\ \\text{(ii) } \\{p, q, r\\} \\\\ \\nsubseteq \\{w, x, y, z\\} \\end{gathered}'
     },
 
     // Example 1.7
@@ -456,7 +456,7 @@
       },
       q: {
         en: 'Verify whether A = {20, 22, 23, 24} and B = {25, 30, 40, 45} are disjoint sets.',
-        ta: 'A = {20, 22, 23, 24}, B = {25, 30, 40, 45} என்பவை வெட்டாக்கணங்களா என ஆராய்க.'
+        ta: 'A = {20, 22, 23, 24} B = {25, 30, 40, 45} என்பவை வெட்டாக்கணங்களா என ஆராய்க.'
       },
       diagram: { kind: 'venn', example: '1.8' },
       difficulty: {
@@ -469,14 +469,14 @@
           'விரைவுத் தீர்வு: இரு கணங்களுக்குப் பொதுவான உறுப்புகள் எதுவுமே இல்லையெனில்—அதாவது அவற்றின் வெட்டு A ∩ B = ∅ எனில்—அவை வெட்டாக் கணங்கள் எனப்படும். A ∩ B கண்டு பொது உறுப்புகள் உள்ளனவா எனச் சோதிப்போம்.',
           'A and B are disjoint iff A ∩ B = ∅',
           'A \\text{ and } B \\text{ disjoint} \\iff A \\cap B = \\emptyset',
-          'A, B \\text{ வெட்டாக் கணங்கள்} \\iff A \\cap B = \\emptyset',
+          '\\begin{gathered} A, B \\text{ வெட்டாக் கணங்கள்} \\\\ \\iff A \\cap B = \\emptyset \\end{gathered}',
           'A, B வெட்டாக் கணங்கள் ⇔ A ∩ B = ∅'
         ),
         step(
           'Compare every element of A = {20, 22, 23, 24} with B = {25, 30, 40, 45}: none of 20, 22, 23, or 24 appears in B, so the intersection has no elements.',
           'A = {20, 22, 23, 24} மற்றும் B = {25, 30, 40, 45} ஆகியவற்றை ஒப்பிடுக: 20, 22, 23, 24 ஆகிய எவையும் B-இல் இல்லை; எனவே வெட்டுக் கணம் வெற்றுக் கணமாகும்.',
           'A ∩ B = {20, 22, 23, 24} ∩ {25, 30, 40, 45} = { } = ∅',
-          '\\begin{aligned} A \\cap B &= \\{20, 22, 23, 24\\} \\cap \\{25, 30, 40, 45\\} \\\\ &= \\{\\ \\} = \\emptyset \\end{aligned}'
+          '\\begin{gathered} A \\cap B = \\{20, 22, 23, 24\\} \\\\ \\cap \\{25, 30, 40, 45\\} \\\\ = \\{\\ \\} = \\emptyset \\end{gathered}'
         ),
         step(
           'Since A ∩ B = ∅, conclude that A and B are disjoint sets.',
@@ -501,8 +501,8 @@
       ],
       answer: 'Yes, A and B are disjoint sets because A ∩ B = ∅.',
       answerTa: 'ஆம், A ∩ B = ∅ என்பதால் A மற்றும் B ஆகியவை வெட்டாக் கணங்கள் ஆகும்.',
-      answerLatex: 'A \\cap B = \\emptyset \\implies \\text{Yes, disjoint sets}',
-      answerLatexTa: '\\begin{gathered} A \\cap B = \\emptyset \\\\ \\implies \\text{ஆம், வெட்டாக் கணங்கள்} \\end{gathered}'
+      answerLatex: '\\begin{gathered} A \\cap B = \\emptyset \\\\ \\implies \\text{Yes, disjoint sets} \\end{gathered}',
+      answerLatexTa: '\\begin{gathered} A \\cap B = \\emptyset \\\\ \\text{ஆம், வெட்டாக் கணங்கள்} \\end{gathered}'
     },
 
     // Example 1.9
@@ -526,8 +526,8 @@
           'Quick Solution Plan: We need two counts for X = {a, b, c, x, y, z}: (1) total subsets, which equals the cardinality of the power set n[P(X)] = 2ᵐ where m = n(X), and (2) proper subsets, which exclude only the set X itself: 2ᵐ − 1.',
           'விரைவுத் தீர்வு: X = {a, b, c, x, y, z} என்ற கணத்திற்கு இரு எண்ணிக்கைகளைக் காண வேண்டும்: (1) மொத்த உட்கணங்கள் = அடுக்குக் கணத்தின் ஆதி எண் n[P(X)] = 2ᵐ (இங்கு m = n(X)), (2) தகு உட்கணங்கள் = அதே கணம் X-ஐ மட்டும் நீக்கினால் 2ᵐ − 1.',
           'm = n(X) = 6; n[P(X)] = 2ᵐ, proper subsets = 2ᵐ − 1',
-          '\\begin{aligned} n(X) &= 6, \\quad n[P(X)] = 2^m \\\\ \\text{proper subsets} &= 2^m - 1 \\end{aligned}',
-          '\\begin{aligned} n(X) &= 6, \\quad n[P(X)] = 2^m \\\\ \\text{தகு உட்கணங்கள்} &= 2^m - 1 \\end{aligned}',
+          '\\begin{gathered} n(X) = 6 \\\\ n[P(X)] = 2^m \\\\ \\text{proper subsets} = 2^m - 1 \\end{gathered}',
+          '\\begin{gathered} n(X) = 6 \\\\ n[P(X)] = 2^m \\\\ \\text{தகு உட்கணங்கள்} \\\\ = 2^m - 1 \\end{gathered}',
           'n(X) = 6; n[P(X)] = 2ᵐ, தகு உட்கணங்கள் = 2ᵐ − 1'
         ),
         step(
@@ -541,7 +541,7 @@
           'தகு உட்கணங்களின் எண்ணிக்கையைக் காண்க: X என்ற அதே கணம் தவிர மற்ற அனைத்து உட்கணங்களும் தகு உட்கணங்கள் ஆகும்; எனவே 64-இலிருந்து 1-ஐக் கழிக்கவும்.',
           'Number of proper subsets = n[P(X)] − 1 = 2⁶ − 1 = 64 − 1 = 63',
           '\\begin{aligned} \\text{Proper subsets} &= 2^6 - 1 \\\\ &= 64 - 1 = 63 \\end{aligned}',
-          '\\begin{aligned} \\text{தகு உட்கணங்கள்} &= 2^6 - 1 \\\\ &= 64 - 1 = 63 \\end{aligned}',
+          '\\begin{gathered} \\text{தகு உட்கணங்கள்} \\\\ = 2^6 - 1 \\\\ = 64 - 1 = 63 \\end{gathered}',
           'தகு உட்கணங்கள் = 2⁶ − 1 = 64 − 1 = 63'
         ),
         step(
@@ -555,14 +555,14 @@
           'ஆழமாகப் புரிந்துகொள்ளுங்கள் — தவிர்க்க வேண்டிய தவறு: 2⁶ என்பது 2 × 6 = 12 அல்ல, 64 ஆகும். மேலும் தகு உட்கணங்களுக்கு 2-ஐக் கழிக்கக் கூடாது—வெற்றுக் கணம் ∅ ஒரு தகு உட்கணமே; முழுக் கணம் X மட்டுமே ஒரே தகா உட்கணம்.',
           '∅ ⊂ X (proper), X ⊄ X (improper) ⇒ 64 − 1 = 63',
           '\\begin{aligned} \\emptyset &\\subset X \\quad (\\text{proper subset}) \\\\ X &\\text{ is the only improper subset} \\end{aligned}',
-          '\\begin{aligned} \\emptyset &\\subset X \\quad (\\text{தகு உட்கணம்}) \\\\ X &\\text{ மட்டுமே ஒரே தகா உட்கணம்} \\end{aligned}',
+          '\\begin{gathered} \\emptyset \\subset X \\quad (\\text{தகு உட்கணம்}) \\\\ X \\text{ மட்டுமே தகா உட்கணம்} \\end{gathered}',
           '∅ ⊂ X (தகு உட்கணம்); X மட்டுமே ஒரே தகா உட்கணம்'
         )
       ],
       answer: 'Number of subsets = 64; Number of proper subsets = 63.',
       answerTa: 'உட்கணங்களின் எண்ணிக்கை = 64; தகு உட்கணங்களின் எண்ணிக்கை = 63.',
       answerLatex: '\\begin{aligned} \\text{Number of subsets} &= 64 \\\\ \\text{Number of proper subsets} &= 63 \\end{aligned}',
-      answerLatexTa: '\\begin{aligned} \\text{உட்கணங்களின் எண்ணிக்கை} &= 64 \\\\ \\text{தகு உட்கணங்களின் எண்ணிக்கை} &= 63 \\end{aligned}'
+      answerLatexTa: '\\begin{gathered} \\text{உட்கணங்களின்} \\\\ \\text{எண்ணிக்கை} = 64 \\\\ \\text{தகு உட்கணங்களின்} \\\\ \\text{எண்ணிக்கை} = 63 \\end{gathered}'
     },
 
     // Example 1.10
@@ -593,13 +593,13 @@
           'Remove the elements of A = {c, d, g, j} from U = {c, d, e, f, g, h, i, j}. The remaining elements are e, f, h, and i.',
           'U = {c, d, e, f, g, h, i, j}-இலிருந்து A = {c, d, g, j} உறுப்புகளை நீக்கவும். மீதமுள்ள உறுப்புகள் e, f, h, i ஆகும்.',
           'A′ = {c, d, e, f, g, h, i, j} − {c, d, g, j} = {e, f, h, i}',
-          '\\begin{aligned} A\' &= \\{c, d, e, f, g, h, i, j\\} - \\{c, d, g, j\\} \\\\ &= \\{e, f, h, i\\} \\end{aligned}'
+          '\\begin{gathered} A\' = \\{c, d, e, f, g, h, i, j\\} \\\\ - \\{c, d, g, j\\} \\\\ = \\{e, f, h, i\\} \\end{gathered}'
         ),
         step(
           'Understand Deeply — Concept & Independent Verification: Together, A and A′ partition the entire universal set U with zero overlap: A ∪ A′ = {c, d, g, j} ∪ {e, f, h, i} = U, A ∩ A′ = ∅, and n(A) + n(A′) = 4 + 4 = 8 = n(U). The Venn diagram shows A inside the circle and A′ shaded outside.',
           'ஆழமாகப் புரிந்துகொள்ளுங்கள் — கருத்தும் தனிப்பட்ட சரிபார்ப்பும்: A மற்றும் A′ ஆகியவை பொது உறுப்பு இன்றி அனைத்துக் கணம் U-ஐ முழுமையாக்குகின்றன: A ∪ A′ = U, A ∩ A′ = ∅, மற்றும் n(A) + n(A′) = 4 + 4 = 8 = n(U). வென்படத்தில் வட்டத்திற்கு வெளியே நிழலிட்ட பகுதி A′ ஆகும்.',
           'A ∪ A′ = U, A ∩ A′ = ∅, n(A) + n(A′) = 4 + 4 = 8 = n(U)',
-          '\\begin{aligned} A \\cup A\' &= U, \\qquad A \\cap A\' = \\emptyset \\\\ n(A) + n(A\') &= 4 + 4 = 8 = n(U) \\end{aligned}'
+          '\\begin{gathered} A \\cup A\' = U \\\\ A \\cap A\' = \\emptyset \\\\ n(A) + n(A\') = 4 + 4 \\\\ = 8 = n(U) \\end{gathered}'
         ),
         step(
           'Understand Deeply — Common Misconception: A complement depends completely on the universal set U. Do not include letters like a or b in A′ just because they are in the alphabet—only elements that actually belong to the given U = {c, d, e, f, g, h, i, j} can belong to A′.',
@@ -671,7 +671,7 @@
       },
       q: {
         en: 'Let A = {x : x is an even natural number and 1 < x ≤ 12} and B = {x : x is a multiple of 3, x ∈ ℕ and x ≤ 12} be two sets. Find A ∩ B.',
-        ta: 'A = {x : x ஓர் இரட்டை இயல் எண் மற்றும் 1 < x ≤ 12}, B = {x : x ஆனது 3 இன் மடங்கு, x ∈ ℕ மற்றும் x ≤ 12} எனில், A ∩ B காண்க.'
+        ta: 'A = {x : x ஓர் இரட்டை இயல் எண் மற்றும் 1 < x ≤ 12}, B = {x : x ஆனது 3 இன் மடங்கு, x ∈ ℕ மற்றும் x ≤ 12} A ∩ B காண்க.'
       },
       questionMath: {
         en: [
@@ -699,7 +699,7 @@
           im('x \\in \\mathbb{N}', 'x ∈ ℕ'),
           ' மற்றும் ',
           im('x \\le 12\\}', 'x ≤ 12}'),
-          ' எனில், ',
+          ' ',
           im('A \\cap B', 'A ∩ B'),
           ' காண்க.'
         ]
@@ -799,7 +799,7 @@
       },
       q: {
         en: 'If A = {−3, −2, 1, 4} and B = {0, 1, 2, 4}, find (i) A − B (ii) B − A.',
-        ta: 'A = {−3, −2, 1, 4} மற்றும் B = {0, 1, 2, 4} எனில், (i) A − B (ii) B − A-ஐக் காண்க.'
+        ta: 'A = {−3, −2, 1, 4} மற்றும் B = {0, 1, 2, 4} எனில், (i) A − B (ii) B − A ஐக் காண்க.'
       },
       diagram: { kind: 'venn', example: '1.14' },
       difficulty: {
@@ -811,19 +811,19 @@
           'Quick Solution Plan: Set difference A − B ("A minus B" or "A only") keeps elements of A that are NOT in B; similarly, B − A keeps elements of B that are NOT in A. First spot the shared elements A ∩ B = {1, 4}, then remove them from A for (i) and from B for (ii).',
           'விரைவுத் தீர்வு: கண வித்தியாசம் A − B என்பது A-இல் இருந்து B-இல் இல்லாத உறுப்புகளைக் கொண்டது; B − A என்பது B-இல் இருந்து A-இல் இல்லாத உறுப்புகளைக் கொண்டது. முதலில் பொது உறுப்புகளான {1, 4}-ஐ அடையாளம் கண்டு, (i)-க்கு A-இலிருந்தும் (ii)-க்கு B-இலிருந்தும் அவற்றை நீக்குவோம்.',
           'A = {−3, −2, 1, 4}, B = {0, 1, 2, 4}; A ∩ B = {1, 4}',
-          '\\begin{aligned} A &= \\{-3, -2, 1, 4\\}, \\quad B = \\{0, 1, 2, 4\\} \\\\ A \\cap B &= \\{1, 4\\} \\end{aligned}'
+          '\\begin{gathered} A = \\{-3, -2, 1, 4\\} \\\\ B = \\{0, 1, 2, 4\\} \\\\ A \\cap B = \\{1, 4\\} \\end{gathered}'
         ),
         step(
           '(i) Find A − B: Start with A = {−3, −2, 1, 4} and drop any element that also lies in B (namely 1 and 4). The leftover elements of A are −3 and −2.',
           '(i) A − B காண்க: A = {−3, −2, 1, 4}-இல் இருந்து B-இல் உள்ள 1, 4 ஆகியவற்றை நீக்கினால் மீதமுள்ளவை −3, −2 ஆகும்.',
           'A − B = {−3, −2, 1, 4} − {0, 1, 2, 4} = {−3, −2}',
-          '\\begin{aligned} A - B &= \\{-3, -2, 1, 4\\} - \\{0, 1, 2, 4\\} \\\\ &= \\{-3, -2\\} \\end{aligned}'
+          '\\begin{gathered} A - B = \\{-3, -2, 1, 4\\} \\\\ - \\{0, 1, 2, 4\\} \\\\ = \\{-3, -2\\} \\end{gathered}'
         ),
         step(
           '(ii) Find B − A: Start with B = {0, 1, 2, 4} and drop the elements that also lie in A (1 and 4). The leftover elements of B are 0 and 2.',
           '(ii) B − A காண்க: B = {0, 1, 2, 4}-இல் இருந்து A-இல் உள்ள 1, 4 ஆகியவற்றை நீக்கினால் மீதமுள்ளவை 0, 2 ஆகும்.',
           'B − A = {0, 1, 2, 4} − {−3, −2, 1, 4} = {0, 2}',
-          '\\begin{aligned} B - A &= \\{0, 1, 2, 4\\} - \\{-3, -2, 1, 4\\} \\\\ &= \\{0, 2\\} \\end{aligned}'
+          '\\begin{gathered} B - A = \\{0, 1, 2, 4\\} \\\\ - \\{-3, -2, 1, 4\\} \\\\ = \\{0, 2\\} \\end{gathered}'
         ),
         step(
           'Understand Deeply — Concept & Independent Verification: Notice how A ∪ B partitions cleanly into three disjoint pieces: (A − B) = {−3, −2}, (A ∩ B) = {1, 4}, and (B − A) = {0, 2}. Checking sizes: n(A − B) + n(A ∩ B) = 2 + 2 = 4 = n(A), and n(B − A) + n(A ∩ B) = 2 + 2 = 4 = n(B).',
@@ -907,7 +907,7 @@
       },
       q: {
         en: 'Represent A Δ B through Venn diagram.',
-        ta: 'A Δ B-ஐ வென்படம் மூலம் வரைக.'
+        ta: 'A Δ B ஐ வென்படம் மூலம் வரைக.'
       },
       diagram: { kind: 'venn', example: '1.16' },
       difficulty: {
@@ -963,8 +963,8 @@
         ta: 'வென்படத்திலிருந்து கணச் செயல்களின் உறுப்புகளை எழுதுதல்'
       },
       q: {
-        en: 'From the given Venn diagram, write the elements of (i) A (ii) B (iii) A − B (iv) B − A (v) A′ (vi) B′ (vii) U.',
-        ta: 'அருகில் உள்ள படத்தில் இருந்து பின்வருவனவற்றைக் காண்க: (i) A (ii) B (iii) A − B (iv) B − A (v) A′ (vi) B′ (vii) U.'
+        en: 'From the given Venn diagram, write the elements of (i) A (ii) B (iii) A − B (iv) B − A (v) A′ (vi) B′ (vii) U',
+        ta: 'அருகில் உள்ள படத்தில் இருந்து பின்வருவனவற்றைக் காண்க (i) A (ii) B (iii) A − B (iv) B − A (v) A′ (vi) B′ (vii) U'
       },
       diagram: { kind: 'venn', example: '1.17' },
       difficulty: {
@@ -976,7 +976,7 @@
           'Quick Solution Plan: First read the four non-overlapping regions of the Venn diagram carefully: A-only = {a, i, u}, shared lens A ∩ B = {e, o}, B-only = {b, c}, and outside both circles = {d, g}. Every one of the seven requested sets (i)–(vii) is built directly by combining the right regions.',
           'விரைவுத் தீர்வு: முதலில் வென்படத்தின் நான்கு வெட்டாப் பகுதிகளைத் தெளிவாகப் பிரித்துப் படிப்போம்: A மட்டும் {a, i, u}, பொதுப்பகுதி A ∩ B = {e, o}, B மட்டும் {b, c}, வெளியே {d, g}. கேட்கப்பட்ட ஏழு கணங்களும் இப்பகுதிகளின் சேர்க்கையே.',
           'A − B = {a, i, u}; A ∩ B = {e, o}; B − A = {b, c}; outside = {d, g}',
-          '\\begin{aligned} A - B &= \\{a, i, u\\}, & A \\cap B &= \\{e, o\\} \\\\ B - A &= \\{b, c\\}, & (A \\cup B)\' &= \\{d, g\\} \\end{aligned}'
+          '\\begin{gathered} A - B = \\{a, i, u\\} \\\\ A \\cap B = \\{e, o\\} \\\\ B - A = \\{b, c\\} \\\\ (A \\cup B)\' = \\{d, g\\} \\end{gathered}'
         ),
         step(
           'Read (i) A (entire circle A = A-only ∪ overlap), (ii) B (entire circle B = B-only ∪ overlap), (iii) A − B (left crescent only), and (iv) B − A (right crescent only).',
@@ -994,7 +994,7 @@
           'Understand Deeply — Independent Verification: Verify every complement pair against U (9 elements total): n(A) + n(A′) = 5 + 4 = 9 = n(U) with A ∩ A′ = ∅, and n(B) + n(B′) = 4 + 5 = 9 = n(U) with B ∩ B′ = ∅. Also the four disjoint regions sum to 3 + 2 + 2 + 2 = 9.',
           'ஆழமாகப் புரிந்துகொள்ளுங்கள் — தனிப்பட்ட சரிபார்ப்பு: நிரப்பி இணைகளை U (9 உறுப்புகள்) கொண்டு சரிபார்ப்போம்: n(A) + n(A′) = 5 + 4 = 9 = n(U), மேலும் n(B) + n(B′) = 4 + 5 = 9 = n(U). நான்கு வெட்டாப் பகுதிகளின் கூடுதல் 3 + 2 + 2 + 2 = 9.',
           '3 + 2 + 2 + 2 = 9 = n(U); n(A) + n(A′) = 5 + 4 = 9',
-          '\\begin{aligned} n(U) &= 3 + 2 + 2 + 2 = 9 \\\\ n(A) + n(A\') &= 5 + 4 = 9 \\\\ n(B) + n(B\') &= 4 + 5 = 9 \\end{aligned}'
+          '\\begin{gathered} n(U) = 3 + 2 + 2 + 2 = 9 \\\\ n(A) + n(A\') = 5 + 4 = 9 \\\\ n(B) + n(B\') = 4 + 5 = 9 \\end{gathered}'
         ),
         step(
           'Understand Deeply — Common Misconception: Two classic traps occur here: (1) forgetting the overlap {e, o} when listing A or B (giving A − B instead of A), and (2) forgetting the outer elements {d, g} when writing A′, B′, or U.',
@@ -1005,7 +1005,7 @@
       ],
       answer: '(i) A = {a, e, i, o, u}; (ii) B = {b, c, e, o}; (iii) A − B = {a, i, u}; (iv) B − A = {b, c}; (v) A′ = {b, c, d, g}; (vi) B′ = {a, d, g, i, u}; (vii) U = {a, b, c, d, e, g, i, o, u}.',
       answerTa: '(i) A = {a, e, i, o, u}; (ii) B = {b, c, e, o}; (iii) A − B = {a, i, u}; (iv) B − A = {b, c}; (v) A′ = {b, c, d, g}; (vi) B′ = {a, d, g, i, u}; (vii) U = {a, b, c, d, e, g, i, o, u}.',
-      answerLatex: '\\begin{aligned} \\text{(i) } A &= \\{a, e, i, o, u\\} \\\\ \\text{(ii) } B &= \\{b, c, e, o\\} \\\\ \\text{(iii) } A - B &= \\{a, i, u\\} \\\\ \\text{(iv) } B - A &= \\{b, c\\} \\\\ \\text{(v) } A\' &= \\{b, c, d, g\\} \\\\ \\text{(vi) } B\' &= \\{a, d, g, i, u\\} \\\\ \\text{(vii) } U &= \\{a, b, c, d, e, g, i, o, u\\} \\end{aligned}'
+      answerLatex: '\\begin{gathered} \\text{(i) } A = \\{a, e, i, o, u\\} \\\\ \\text{(ii) } B = \\{b, c, e, o\\} \\\\ \\text{(iii) } A - B = \\{a, i, u\\} \\\\ \\text{(iv) } B - A = \\{b, c\\} \\\\ \\text{(v) } A\' = \\{b, c, d, g\\} \\\\ \\text{(vi) } B\' = \\{a, d, g, i, u\\} \\\\ \\text{(vii) } U \\\\ = \\{a, b, c, d, e, g, i, o, u\\} \\end{gathered}'
     },
 
     // Example 1.18
@@ -1017,8 +1017,8 @@
         ta: 'வென்படங்களில் நிரப்பிக் கணங்களை நிழலிடுதல்'
       },
       q: {
-        en: 'Draw Venn diagram and shade the region representing the following sets: (i) A′ (ii) (A − B)′ (iii) (A ∪ B)′.',
-        ta: 'வென்படம் வரைந்து, பின்வரும் கணச் செயல்களை வென்படத்தில் குறிக்கவும்: (i) A′ (ii) (A − B)′ (iii) (A ∪ B)′.'
+        en: 'Draw Venn diagram and shade the region representing the following sets (i) A′ (ii) (A − B)′ (iii) (A ∪ B)′',
+        ta: 'வென்படம் வரைந்து, பின்வரும் கணச் செயல்களை வென்படத்தில் குறிக்கவும். (i) A′ (ii) (A − B)′ (iii) (A ∪ B)′'
       },
       diagram: { kind: 'venn', example: '1.18' },
       difficulty: {
@@ -1059,8 +1059,8 @@
         step(
           'Understand Deeply — Common Misconception: For (ii) (A − B)′, many students accidentally leave the overlap A ∩ B unshaded! Remember: elements in A ∩ B are NOT in A − B, so they MUST be shaded in (A − B)′.',
           'ஆழமாகப் புரிந்துகொள்ளுங்கள் — தவிர்க்க வேண்டிய தவறு: (ii) (A − B)′ நிழலிடும்போது பலர் நடுப்பகுதி A ∩ B-ஐ நிழலிட மறந்துவிடுகின்றனர். A ∩ B என்பது A − B-இல் இல்லாததால், அது கட்டாயம் (A − B)′-இல் நிழலிடப்பட வேண்டும்.',
-          'A ∩ B ⊈ A − B ⇒ A ∩ B ⊆ (A − B)′',
-          'A \\cap B \\subseteq (A - B)\''
+          '(A ∩ B) ∩ (A − B) = ∅ ⇒ A ∩ B ⊆ (A − B)′',
+          '\\begin{gathered} (A \\cap B) \\cap (A - B) = \\varnothing \\\\ A \\cap B \\subseteq (A - B)\' \\end{gathered}'
         )
       ],
       answer: '(i) A′ shades all of U outside A; (ii) (A − B)′ shades all of U outside A − B; (iii) (A ∪ B)′ shades all of U outside A ∪ B.',
@@ -1107,12 +1107,12 @@
           'Understand Deeply — Concept, Verification & Watch Out: Union corresponds to logical "or" and intersection to logical "and"—both are symmetric, so swapping A and B never changes membership. Independent cardinality check: n(A) + n(B) − n(A ∩ B) = 4 + 4 − 2 = 6 = n(A ∪ B). Watch out: set difference is NOT commutative (here A − B = {b, f} ≠ {c, h} = B − A).',
           'ஆழமாகப் புரிந்துகொள்ளுங்கள் — கருத்தும் சரிபார்ப்பும் கவனமும்: சேர்ப்பு ("அல்லது") மற்றும் வெட்டு ("மற்றும்") ஆகியவை சமச்சீரானவை. ஆதி எண் சரிபார்ப்பு: 4 + 4 − 2 = 6 = n(A ∪ B). கவனம்: கண வித்தியாசம் பரிமாற்றுப் பண்பை நிறைவு செய்யாது (A − B = {b, f} ≠ {c, h} = B − A).',
           'n(A ∪ B) = 4 + 4 − 2 = 6; note A − B ≠ B − A',
-          '\\begin{aligned} n(A \\cup B) &= 4 + 4 - 2 = 6 \\\\ A - B &= \\{b, f\\} \\neq \\{c, h\\} = B - A \\end{aligned}'
+          '\\begin{gathered} n(A \\cup B) = 4 + 4 - 2 \\\\ = 6 \\\\ A - B = \\{b, f\\} \\neq \\{c, h\\} \\\\ = B - A \\end{gathered}'
         )
       ],
       answer: 'Verified: (i) A ∪ B = B ∪ A = {b, c, e, f, g, h}; (ii) A ∩ B = B ∩ A = {e, g}.',
       answerTa: 'சரிபார்க்கப்பட்டது: (i) A ∪ B = B ∪ A = {b, c, e, f, g, h}; (ii) A ∩ B = B ∩ A = {e, g}.',
-      answerLatex: '\\begin{aligned} \\text{(i) } A \\cup B &= B \\cup A = \\{b, c, e, f, g, h\\} \\\\ \\text{(ii) } A \\cap B &= B \\cap A = \\{e, g\\} \\end{aligned}'
+      answerLatex: '\\begin{gathered} \\text{(i) } A \\cup B = B \\cup A \\\\ = \\{b, c, e, f, g, h\\} \\\\ \\text{(ii) } A \\cap B = B \\cap A \\\\ = \\{e, g\\} \\end{gathered}'
     },
 
     // Example 1.20
@@ -1179,7 +1179,7 @@
           'Compare (1) and (2): Both groupings produce the exact same set {1/4, 2}, verifying the associative property of intersection.',
           '(1) மற்றும் (2)-ஐ ஒப்பிடுக: இரு பக்கங்களும் {1/4, 2} எனச் சமமாக உள்ளதால், வெட்டின் சேர்ப்புப் பண்பு சரிபார்க்கப்பட்டது.',
           'From (1) and (2), A ∩ (B ∩ C) = (A ∩ B) ∩ C = {1/4, 2}',
-          'A \\cap (B \\cap C) = (A \\cap B) \\cap C = \\left\\{\\dfrac{1}{4},\\ 2\\right\\}'
+          '\\begin{gathered} A \\cap (B \\cap C) \\\\ = (A \\cap B) \\cap C = \\left\\{\\dfrac{1}{4},\\ 2\\right\\} \\end{gathered}'
         ),
         step(
           'Understand Deeply — Independent Element-by-Element Check: Check each element of A directly against all three sets: −1/2 (not in B), 0 (not in C), 1/4 (in A, B, C ✓), 3/4 (not in C), 2 (in A, B, C ✓). Regardless of grouping order, only elements present in ALL three sets survive.',
@@ -1196,7 +1196,7 @@
       ],
       answer: 'Verified: A ∩ (B ∩ C) = (A ∩ B) ∩ C = {1/4, 2}.',
       answerTa: 'சரிபார்க்கப்பட்டது: A ∩ (B ∩ C) = (A ∩ B) ∩ C = {1/4, 2}.',
-      answerLatex: 'A \\cap (B \\cap C) = (A \\cap B) \\cap C = \\left\\{\\dfrac{1}{4},\\ 2\\right\\}'
+      answerLatex: '\\begin{gathered} A \\cap (B \\cap C) \\\\ = (A \\cap B) \\cap C = \\left\\{\\dfrac{1}{4},\\ 2\\right\\} \\end{gathered}'
     },
 
     // Example 1.21
@@ -1208,7 +1208,7 @@
         ta: 'வெட்டின் மீதான சேர்ப்பின் பங்கீட்டுப் பண்பு'
       },
       q: {
-        en: 'If A = {0, 2, 4, 6, 8}, B = {x : x is a prime number and x < 11} and C = {x : x ∈ ℕ and 5 ≤ x < 9}, then verify A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C).',
+        en: 'If A = {0, 2, 4, 6, 8}, B = {x : x is a prime number and x < 11} and C = {x : x ∈ ℕ and 5 ≤ x < 9} then verify A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C).',
         ta: 'A = {0, 2, 4, 6, 8}, B = {x : x ஒரு பகா எண் மற்றும் x < 11} மற்றும் C = {x : x ∈ ℕ மற்றும் 5 ≤ x < 9} எனில், A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C) என்பதைச் சரிபார்க்க.'
       },
       questionMath: {
@@ -1223,7 +1223,7 @@
           im('C = \\{x : x \\in \\mathbb{N}', 'C = {x : x ∈ ℕ'),
           ' and ',
           im('5 \\le x < 9\\}', '5 ≤ x < 9}'),
-          ', then verify ',
+          ' then verify ',
           im('A \\cup (B \\cap C) = (A \\cup B) \\cap (A \\cup C)', 'A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C)'),
           '.'
         ],
@@ -1252,20 +1252,20 @@
           'விரைவுத் தீர்வு: முதலில் B மற்றும் C கணங்களை எல்லைக் குறியீடுகளை (< மற்றும் ≤) கவனமாகப் பார்த்து பட்டியல் முறையில் எழுதுவோம். பின்னர் இடப்பக்கம் A ∪ (B ∩ C) மற்றும் வலப்பக்கம் (A ∪ B) ∩ (A ∪ C) ஆகியவற்றைத் தனித்தனியே கணக்கிட்டு ஒப்பிடுவோம்.',
           'A = {0, 2, 4, 6, 8}; B = {2, 3, 5, 7}; C = {5, 6, 7, 8}',
           '\\begin{aligned} A &= \\{0, 2, 4, 6, 8\\} \\\\ B &= \\{2, 3, 5, 7\\} \\quad (\\text{primes} < 11) \\\\ C &= \\{5, 6, 7, 8\\} \\quad (5 \\le x < 9) \\end{aligned}',
-          '\\begin{aligned} A &= \\{0, 2, 4, 6, 8\\} \\\\ B &= \\{2, 3, 5, 7\\} \\quad (\\text{பகா எண்கள் } < 11) \\\\ C &= \\{5, 6, 7, 8\\} \\quad (5 \\le x < 9) \\end{aligned}',
+          '\\begin{gathered} A = \\{0, 2, 4, 6, 8\\} \\\\ B = \\{2, 3, 5, 7\\} \\\\ (\\text{பகா எண்கள் } < 11) \\\\ C = \\{5, 6, 7, 8\\} \\\\ (5 \\le x < 9) \\end{gathered}',
           'A = {0, 2, 4, 6, 8}; B = {2, 3, 5, 7}; C = {5, 6, 7, 8}'
         ),
         step(
           'Evaluate LHS = A ∪ (B ∩ C): First find the common elements of B and C, which are 5 and 7. Then take the union of A = {0, 2, 4, 6, 8} with {5, 7}.',
           'இடப்பக்கம் A ∪ (B ∩ C): முதலில் B மற்றும் C-இன் வெட்டு B ∩ C = {5, 7}. இதனை A = {0, 2, 4, 6, 8}-உடன் சேர்க்கவும்.',
           'B ∩ C = {5, 7}; A ∪ (B ∩ C) = {0, 2, 4, 5, 6, 7, 8} ... (1)',
-          '\\begin{aligned} B \\cap C &= \\{5, 7\\} \\\\ A \\cup (B \\cap C) &= \\{0, 2, 4, 5, 6, 7, 8\\} \\quad \\text{--- (1)} \\end{aligned}'
+          '\\begin{gathered} B \\cap C = \\{5, 7\\} \\\\ A \\cup (B \\cap C) \\\\ = \\{0, 2, 4, 5, 6, 7, 8\\} \\\\ \\text{(1)} \\end{gathered}'
         ),
         step(
           'Evaluate RHS = (A ∪ B) ∩ (A ∪ C): First compute A ∪ B = {0, 2, 3, 4, 5, 6, 7, 8} and A ∪ C = {0, 2, 4, 5, 6, 7, 8}. Now take their intersection—3 is only in A ∪ B, while all other seven elements appear in both.',
           'வலப்பக்கம் (A ∪ B) ∩ (A ∪ C): முதலில் A ∪ B = {0, 2, 3, 4, 5, 6, 7, 8} மற்றும் A ∪ C = {0, 2, 4, 5, 6, 7, 8} காண்க. இவற்றின் பொது உறுப்புகள் {0, 2, 4, 5, 6, 7, 8} (3 மட்டும் A ∪ C-இல் இல்லை).',
           'A ∪ B = {0, 2, 3, 4, 5, 6, 7, 8}; A ∪ C = {0, 2, 4, 5, 6, 7, 8}; (A ∪ B) ∩ (A ∪ C) = {0, 2, 4, 5, 6, 7, 8} ... (2)',
-          '\\begin{aligned} A \\cup B &= \\{0, 2, 3, 4, 5, 6, 7, 8\\} \\\\ A \\cup C &= \\{0, 2, 4, 5, 6, 7, 8\\} \\\\ (A \\cup B) \\cap (A \\cup C) &= \\{0, 2, 4, 5, 6, 7, 8\\} \\\\ &\\quad \\text{--- (2)} \\end{aligned}'
+          '\\begin{gathered} A \\cup B \\\\ = \\{0, 2, 3, 4, 5, 6, 7, 8\\} \\\\ A \\cup C \\\\ = \\{0, 2, 4, 5, 6, 7, 8\\} \\\\ (A \\cup B) \\cap (A \\cup C) \\\\ = \\{0, 2, 4, 5, 6, 7, 8\\} \\\\ \\text{--- (2)} \\end{gathered}'
         ),
         step(
           'Compare (1) and (2): Both sides equal {0, 2, 4, 5, 6, 7, 8}, verifying the distributive property of union over intersection.',
@@ -1278,7 +1278,7 @@
           'ஆழமாகப் புரிந்துகொள்ளுங்கள் — கருத்தும் வழிமுறையும்: (A ∪ B) மற்றும் (A ∪ C) இரண்டிலும் இருக்க, ஓர் உறுப்பு A-இல் இருக்க வேண்டும், அல்லது B மற்றும் C இரண்டிலும் இருக்க வேண்டும். எண்கணிதத்தில் கூட்டல் பெருக்கலின் மீது பங்கிடப்படாது; ஆனால் கண இயற்கணிதத்தில் சேர்ப்பு வெட்டின் மீது பங்கிடப்படுகிறது.',
           '3 ∈ B only (not in A or C) ⇒ 3 ∉ LHS and 3 ∉ RHS',
           '3 \\notin A \\text{ and } 3 \\notin C \\implies 3 \\notin \\text{LHS},\\ 3 \\notin \\text{RHS}',
-          '3 \\notin A,\\ 3 \\notin C \\implies 3 \\text{ இரு பக்கங்களிலும் இல்லை}',
+          '\\begin{gathered} 3 \\notin A,\\ 3 \\notin C \\\\ \\text{இரு பக்கங்களிலும்} \\\\ 3 \\text{ இல்லை} \\end{gathered}',
           '3 ∉ A, 3 ∉ C ⇒ 3 இரு பக்கங்களிலும் இல்லை'
         ),
         step(
@@ -1290,7 +1290,7 @@
       ],
       answer: 'Verified: A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C) = {0, 2, 4, 5, 6, 7, 8}.',
       answerTa: 'சரிபார்க்கப்பட்டது: A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C) = {0, 2, 4, 5, 6, 7, 8}.',
-      answerLatex: '\\begin{aligned} A \\cup (B \\cap C) &= (A \\cup B) \\cap (A \\cup C) \\\\ &= \\{0, 2, 4, 5, 6, 7, 8\\} \\end{aligned}'
+      answerLatex: '\\begin{gathered} A \\cup (B \\cap C) \\\\ = (A \\cup B) \\cap (A \\cup C) \\\\ = \\{0, 2, 4, 5, 6, 7, 8\\} \\end{gathered}'
     },
 
     // Example 1.22
@@ -1316,7 +1316,7 @@
           'விரைவுத் தீர்வு: வென்படம் மூலம் கண விதியைச் சரிபார்க்க, ஒரே மூன்று-வட்ட வடிவத்தில் இடப்பக்கத்தையும் வலப்பக்கத்தையும் தனித்தனி வரிசைகளாக வரைவோம். மேல் வரிசை (1): B ∪ C → A ∩ (B ∪ C). கீழ் வரிசை (2): A ∩ B, A ∩ C → (A ∩ B) ∪ (A ∩ C). பின்னர் (1) மற்றும் (2)-ஐ ஒப்பிடுவோம்.',
           'LHS = A ∩ (B ∪ C); RHS = (A ∩ B) ∪ (A ∩ C)',
           '\\begin{aligned} \\text{LHS} &= A \\cap (B \\cup C) \\\\ \\text{RHS} &= (A \\cap B) \\cup (A \\cap C) \\end{aligned}',
-          '\\begin{aligned} \\text{இடப்பக்கம்} &= A \\cap (B \\cup C) \\\\ \\text{வலப்பக்கம்} &= (A \\cap B) \\cup (A \\cap C) \\end{aligned}',
+          '\\begin{gathered} \\text{இடப்பக்கம்} \\\\ = A \\cap (B \\cup C) \\\\ \\text{வலப்பக்கம்} \\\\ = (A \\cap B) \\cup (A \\cap C) \\end{gathered}',
           'இடப்பக்கம் = A ∩ (B ∪ C); வலப்பக்கம் = (A ∩ B) ∪ (A ∩ C)'
         ),
         step(
@@ -1324,14 +1324,14 @@
           'இடப்பக்கம் (மேல் வரிசை): முதல் படத்தில் B மற்றும் C முழுவதும் (B ∪ C) நிழலிடப்படுகிறது. இரண்டாவது படத்தில் அதனுள் வட்டம் A-க்குள் அடங்கும் பகுதியை மட்டும் எடுத்தால் A ∩ (B ∪ C) கிடைக்கும் — (1).',
           'LHS: B ∪ C → A ∩ (B ∪ C) ... (1)',
           '\\begin{aligned} \\text{LHS: } &B \\cup C \\\\ &\\longrightarrow A \\cap (B \\cup C) \\quad \\text{--- (1)} \\end{aligned}',
-          '\\begin{aligned} \\text{இடப்பக்கம்: } &B \\cup C \\\\ &\\longrightarrow A \\cap (B \\cup C) \\quad \\text{--- (1)} \\end{aligned}',
+          '\\begin{gathered} \\text{இடப்பக்கம்: } B \\cup C \\\\ \\longrightarrow A \\cap (B \\cup C) \\quad \\text{--- (1)} \\end{gathered}',
           'இடப்பக்கம்: B ∪ C → A ∩ (B ∪ C) ... (1)'
         ),
         step(
           'Build RHS (bottom row): Panel 3 shades the lens A ∩ B; Panel 4 shades the lens A ∩ C. Panel 5 combines both shaded lenses into their union (A ∩ B) ∪ (A ∩ C) — marked (2).',
           'வலப்பக்கம் (கீழ் வரிசை): மூன்றாவது படத்தில் A ∩ B, நான்காவது படத்தில் A ∩ C தனித்தனியாக நிழலிடப்படுகின்றன. ஐந்தாவது படத்தில் இரண்டையும் சேர்க்க (A ∩ B) ∪ (A ∩ C) கிடைக்கும் — (2).',
           'RHS: A ∩ B, A ∩ C → (A ∩ B) ∪ (A ∩ C) ... (2)',
-          '\\begin{aligned} \\text{RHS: } &(A \\cap B),\\ (A \\cap C) \\\\ &\\longrightarrow (A \\cap B) \\cup (A \\cap C) \\quad \\text{--- (2)} \\end{aligned}',
+          '\\begin{gathered} \\text{RHS: } (A \\cap B),\\ (A \\cap C) \\\\ \\longrightarrow (A \\cap B) \\cup (A \\cap C) \\\\ \\text{--- (2)} \\end{gathered}',
           '\\begin{aligned} &\\text{வலப்பக்கம்: } (A \\cap B),\\ (A \\cap C) \\\\ &\\longrightarrow (A \\cap B) \\cup (A \\cap C) \\quad \\text{--- (2)} \\end{aligned}',
           'வலப்பக்கம்: (A ∩ B), (A ∩ C) → (A ∩ B) ∪ (A ∩ C) ... (2)'
         ),
@@ -1339,26 +1339,26 @@
           'Compare final diagrams (1) and (2): Both uniformly shade the exact same three inner subregions of A (A ∩ B only, A ∩ C only, and A ∩ B ∩ C). Hence A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C).',
           'இறுதிப் படங்கள் (1) மற்றும் (2)-ஐ ஒப்பிடுக: இரண்டும் A-இன் உள்ளே B அல்லது C-உடன் வெட்டும் அதே பகுதியை முற்றிலும் சீராக நிழலிடுகின்றன. எனவே A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C) சரிபார்க்கப்பட்டது.',
           'From (1) and (2), A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C)',
-          'A \\cap (B \\cup C) = (A \\cap B) \\cup (A \\cap C)'
+          '\\begin{gathered} A \\cap (B \\cup C) \\\\ = (A \\cap B) \\cup (A \\cap C) \\end{gathered}'
         ),
         step(
           'Understand Deeply — Independent Verification (Test-Set Check): Test with A = {1, 2, 3, 4}, B = {2, 4, 5}, C = {3, 4, 6}. LHS: B ∪ C = {2, 3, 4, 5, 6}, so A ∩ (B ∪ C) = {2, 3, 4}. RHS: A ∩ B = {2, 4}, A ∩ C = {3, 4}, so (A ∩ B) ∪ (A ∩ C) = {2, 3, 4}. Both sides match completely!',
           'ஆழமாகப் புரிந்துகொள்ளுங்கள் — தனிப்பட்ட சரிபார்ப்பு (எடுத்துக்காட்டுச் சோதனை): A = {1, 2, 3, 4}, B = {2, 4, 5}, C = {3, 4, 6} எனச் சோதிப்போம். இடப்பக்கம்: A ∩ {2, 3, 4, 5, 6} = {2, 3, 4}. வலப்பக்கம்: {2, 4} ∪ {3, 4} = {2, 3, 4}. இரு பக்கங்களும் முற்றிலும் சமம்!',
           'Test: A = {1,2,3,4}, B = {2,4,5}, C = {3,4,6} ⇒ LHS = RHS = {2, 3, 4}',
-          '\\begin{aligned} A \\cap (B \\cup C) &= \\{2, 3, 4\\} \\\\ (A \\cap B) \\cup (A \\cap C) &= \\{2, 4\\} \\cup \\{3, 4\\} \\\\ &= \\{2, 3, 4\\} \\end{aligned}'
+          '\\begin{gathered} A \\cap (B \\cup C) = \\{2, 3, 4\\} \\\\ (A \\cap B) \\cup (A \\cap C) \\\\ = \\{2, 4\\} \\cup \\{3, 4\\} \\\\ = \\{2, 3, 4\\} \\end{gathered}'
         ),
         step(
           'Understand Deeply — Common Misconception: Do not draw only the final shaded result—in a Venn diagram proof, you MUST show the intermediate diagrams (B ∪ C, A ∩ B, A ∩ C) so the reader sees how LHS and RHS arrive at the same region independently.',
           'ஆழமாகப் புரிந்துகொள்ளுங்கள் — தவிர்க்க வேண்டிய தவறு: வென்பட நிரூபணத்தில் இறுதிப் படத்தை மட்டும் வரையக் கூடாது; B ∪ C, A ∩ B, A ∩ C ஆகிய இடைநிலைப் படங்களையும் வரைந்தால்தான் இரு பக்கங்களும் சமம் என்பது நிரூபிக்கப்படும்.',
           'Show all 5 panels: 2 for LHS (1) and 3 for RHS (2)',
-          '\\begin{aligned} \\text{LHS (2 panels)} &= (1) \\\\ \\text{RHS (3 panels)} &= (2), \\quad (1) = (2) \\end{aligned}',
-          '\\begin{aligned} \\text{இடப்பக்கம் (2 படங்கள்)} &= (1) \\\\ \\text{வலப்பக்கம் (3 படங்கள்)} &= (2) \\\\ (1) &= (2) \\end{aligned}',
+          '\\begin{gathered} \\text{LHS (2 panels)} = (1) \\\\ \\text{RHS (3 panels)} = (2), \\\\ (1) = (2) \\end{gathered}',
+          '\\begin{gathered} \\text{இடப்பக்கம் } (1) \\\\ \\text{வலப்பக்கம் } (2) \\\\ (1) = (2) \\end{gathered}',
           'இடப்பக்கம் (2 படங்கள்) = (1); வலப்பக்கம் (3 படங்கள்) = (2); (1) = (2)'
         )
       ],
       answer: 'Verified by Venn diagrams: A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C).',
       answerTa: 'வென்படங்கள் மூலம் சரிபார்க்கப்பட்டது: A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C).',
-      answerLatex: 'A \\cap (B \\cup C) = (A \\cap B) \\cup (A \\cap C)'
+      answerLatex: '\\begin{gathered} A \\cap (B \\cup C) \\\\ = (A \\cap B) \\cup (A \\cap C) \\end{gathered}'
     },
 
     // Example 1.23
@@ -1384,7 +1384,7 @@
           'விரைவுத் தீர்வு: கண வித்தியாசத்திற்கான டி மார்கனின் முதல் விதியை இரு வரிசை வென்படங்களால் சரிபார்ப்போம். மேல் வரிசை (1): B ∪ C நிழலிட்டு A-இலிருந்து நீக்க A − (B ∪ C). கீழ் வரிசை (2): A − B மற்றும் A − C நிழலிட்டு அவற்றின் வெட்டு (A − B) ∩ (A − C) காண்போம்.',
           'LHS = A − (B ∪ C); RHS = (A − B) ∩ (A − C)',
           '\\begin{aligned} \\text{LHS} &= A - (B \\cup C) \\\\ \\text{RHS} &= (A - B) \\cap (A - C) \\end{aligned}',
-          '\\begin{aligned} \\text{இடப்பக்கம்} &= A - (B \\cup C) \\\\ \\text{வலப்பக்கம்} &= (A - B) \\cap (A - C) \\end{aligned}',
+          '\\begin{gathered} \\text{இடப்பக்கம்} \\\\ = A - (B \\cup C) \\\\ \\text{வலப்பக்கம்} \\\\ = (A - B) \\cap (A - C) \\end{gathered}',
           'இடப்பக்கம் = A − (B ∪ C); வலப்பக்கம் = (A − B) ∩ (A − C)'
         ),
         step(
@@ -1392,14 +1392,14 @@
           'இடப்பக்கம் (மேல் வரிசை): முதல் படத்தில் B ∪ C நிழலிடப்படுகிறது. இரண்டாவது படத்தில் வட்டம் A-இல் B ∪ C-ஐ நீக்கினால், B மற்றும் C இரண்டிற்கும் வெளியே உள்ள A-இன் பகுதி மட்டுமே மிஞ்சும் — (1).',
           'LHS: B ∪ C → A − (B ∪ C) ... (1)',
           '\\begin{aligned} \\text{LHS: } &B \\cup C \\\\ &\\longrightarrow A - (B \\cup C) \\quad \\text{--- (1)} \\end{aligned}',
-          '\\begin{aligned} \\text{இடப்பக்கம்: } &B \\cup C \\\\ &\\longrightarrow A - (B \\cup C) \\quad \\text{--- (1)} \\end{aligned}',
+          '\\begin{gathered} \\text{இடப்பக்கம்: } B \\cup C \\\\ \\longrightarrow A - (B \\cup C) \\\\ \\text{--- (1)} \\end{gathered}',
           'இடப்பக்கம்: B ∪ C → A − (B ∪ C) ... (1)'
         ),
         step(
           'Build RHS (bottom row): Panel 3 shades A − B (part of A outside B); Panel 4 shades A − C (part of A outside C). Panel 5 keeps only what is shaded in BOTH Panel 3 and Panel 4, which is the part of A outside both B and C — marked (2).',
           'வலப்பக்கம் (கீழ் வரிசை): மூன்றாவது படத்தில் A − B (B-க்கு வெளியே உள்ள A), நான்காவது படத்தில் A − C (C-க்கு வெளியே உள்ள A). ஐந்தாவது படத்தில் இவ்விரண்டின் பொதுப்பகுதி (A − B) ∩ (A − C) என்பது B, C இரண்டிற்கும் வெளியே உள்ள A பகுதியே — (2).',
           'RHS: A − B, A − C → (A − B) ∩ (A − C) ... (2)',
-          '\\begin{aligned} \\text{RHS: } &(A - B),\\ (A - C) \\\\ &\\longrightarrow (A - B) \\cap (A - C) \\quad \\text{--- (2)} \\end{aligned}',
+          '\\begin{gathered} \\text{RHS: } (A - B),\\ (A - C) \\\\ \\longrightarrow (A - B) \\cap (A - C) \\\\ \\text{--- (2)} \\end{gathered}',
           '\\begin{aligned} &\\text{வலப்பக்கம்: } (A - B),\\ (A - C) \\\\ &\\longrightarrow (A - B) \\cap (A - C) \\quad \\text{--- (2)} \\end{aligned}',
           'வலப்பக்கம்: (A − B), (A − C) → (A − B) ∩ (A − C) ... (2)'
         ),
@@ -1407,7 +1407,7 @@
           'Compare (1) and (2): Both final diagrams shade the exact same "A only" region, verifying A − (B ∪ C) = (A − B) ∩ (A − C).',
           '(1) மற்றும் (2)-ஐ ஒப்பிடுக: இரு இறுதிப் படங்களும் "A மட்டும்" என்ற ஒரே பகுதியை நிழலிடுகின்றன; ஆகவே A − (B ∪ C) = (A − B) ∩ (A − C) சரிபார்க்கப்பட்டது.',
           'From (1) and (2), A − (B ∪ C) = (A − B) ∩ (A − C)',
-          'A - (B \\cup C) = (A - B) \\cap (A - C)'
+          '\\begin{gathered} A - (B \\cup C) \\\\ = (A - B) \\cap (A - C) \\end{gathered}'
         ),
         step(
           'Understand Deeply — Why Union Flips to Intersection & Independent Check: Saying an element is in A and NOT in (B or C) means it is in A, NOT in B, AND NOT in C—so ∪ inside subtraction turns into ∩ outside! Test with A = {1, 2, 3, 4}, B = {2, 4}, C = {3, 4}: LHS = A − {2, 3, 4} = {1}; RHS = {1, 3} ∩ {1, 2} = {1}.',
@@ -1418,13 +1418,13 @@
         step(
           'Understand Deeply — Common Misconception: Never distribute subtraction naively as A − (B ∪ C) = (A − B) ∪ (A − C)! On our test sets, (A − B) ∪ (A − C) = {1, 2, 3} ≠ {1}. De Morgan’s rule ALWAYS flips ∪ ↔ ∩.',
           'ஆழமாகப் புரிந்துகொள்ளுங்கள் — தவிர்க்க வேண்டிய தவறு: A − (B ∪ C) = (A − B) ∪ (A − C) எனத் தவறாக எழுதக் கூடாது! நம் சோதனைக் கணங்களில் (A − B) ∪ (A − C) = {1, 2, 3} ≠ {1}. டி மார்கன் விதியில் ∪ எப்போதும் ∩ ஆக மாறும்.',
-          'A − (B ∪ C) ≠ (A − B) ∪ (A − C)',
-          'A - (B \\cup C) \\neq (A - B) \\cup (A - C)'
+          'A − (B ∪ C) = {1} ≠ {1, 2, 3} = (A − B) ∪ (A − C)',
+          '\\begin{gathered} A - (B \\cup C) = \\{1\\} \\\\ \\{1\\} \\ne \\{1, 2, 3\\} \\\\ = (A - B) \\cup (A - C) \\end{gathered}'
         )
       ],
       answer: 'Verified by Venn diagrams: A − (B ∪ C) = (A − B) ∩ (A − C).',
       answerTa: 'வென்படங்கள் மூலம் சரிபார்க்கப்பட்டது: A − (B ∪ C) = (A − B) ∩ (A − C).',
-      answerLatex: 'A - (B \\cup C) = (A - B) \\cap (A - C)'
+      answerLatex: '\\begin{gathered} A - (B \\cup C) \\\\ = (A - B) \\cap (A - C) \\end{gathered}'
     },
 
     // Example 1.24
@@ -1436,7 +1436,7 @@
         ta: 'P − (Q ∩ R) = (P − Q) ∪ (P − R) சரிபார்த்தல்'
       },
       q: {
-        en: 'If P = {x : x ∈ 𝕎 and 0 < x < 10}, Q = {x : x = 2n + 1, n ∈ 𝕎 and n < 5} and R = {2, 3, 5, 7, 11, 13}, then verify P − (Q ∩ R) = (P − Q) ∪ (P − R).',
+        en: 'If P = {x : x ∈ 𝕎 and 0 < x < 10}, Q = {x : x = 2n + 1, n ∈ 𝕎 and n < 5} and R = {2, 3, 5, 7, 11, 13}, then verify P − (Q ∩ R) = (P − Q) ∪ (P − R)',
         ta: 'P = {x : x ∈ 𝕎 மற்றும் 0 < x < 10}, Q = {x : x = 2n + 1, n ∈ 𝕎 மற்றும் n < 5} மற்றும் R = {2, 3, 5, 7, 11, 13} எனில், P − (Q ∩ R) = (P − Q) ∪ (P − R) என்பதைச் சரிபார்க்க.'
       },
       questionMath: {
@@ -1452,8 +1452,7 @@
           ' and ',
           im('R = \\{2, 3, 5, 7, 11, 13\\}', 'R = {2, 3, 5, 7, 11, 13}'),
           ', then verify ',
-          im('P - (Q \\cap R) = (P - Q) \\cup (P - R)', 'P − (Q ∩ R) = (P − Q) ∪ (P − R)'),
-          '.'
+          im('P - (Q \\cap R) = (P - Q) \\cup (P - R)', 'P − (Q ∩ R) = (P − Q) ∪ (P − R)')
         ],
         ta: [
           im('P = \\{x : x \\in \\mathbb{W}', 'P = {x : x ∈ 𝕎'),
@@ -1491,13 +1490,13 @@
           'Evaluate LHS = P − (Q ∩ R): First find Q ∩ R = {3, 5, 7} (odd primes in both Q and R). Removing {3, 5, 7} from P = {1, 2, 3, 4, 5, 6, 7, 8, 9} leaves {1, 2, 4, 6, 8, 9}.',
           'இடப்பக்கம் P − (Q ∩ R): முதலில் Q ∩ R = {3, 5, 7}. இதனை P = {1, 2, 3, 4, 5, 6, 7, 8, 9}-இலிருந்து நீக்கினால் {1, 2, 4, 6, 8, 9} கிடைக்கும்.',
           'Q ∩ R = {3, 5, 7}; P − (Q ∩ R) = {1, 2, 4, 6, 8, 9} ... (1)',
-          '\\begin{aligned} Q \\cap R &= \\{3, 5, 7\\} \\\\ P - (Q \\cap R) &= \\{1, 2, 4, 6, 8, 9\\} \\quad \\text{--- (1)} \\end{aligned}'
+          '\\begin{gathered} Q \\cap R = \\{3, 5, 7\\} \\\\ P - (Q \\cap R) \\\\ = \\{1, 2, 4, 6, 8, 9\\} \\\\ \\text{--- (1)} \\end{gathered}'
         ),
         step(
           'Evaluate RHS = (P − Q) ∪ (P − R): Remove Q = {1, 3, 5, 7, 9} from P to get P − Q = {2, 4, 6, 8}; remove R’s elements inside P ({2, 3, 5, 7}) from P to get P − R = {1, 4, 6, 8, 9}. Their union is {1, 2, 4, 6, 8, 9}.',
           'வலப்பக்கம் (P − Q) ∪ (P − R): P − Q = {2, 4, 6, 8} மற்றும் P − R = {1, 4, 6, 8, 9} (11, 13 ஆகியவை P-இல் இல்லை). இவற்றின் சேர்ப்பு {1, 2, 4, 6, 8, 9}.',
           'P − Q = {2, 4, 6, 8}; P − R = {1, 4, 6, 8, 9}; (P − Q) ∪ (P − R) = {1, 2, 4, 6, 8, 9} ... (2)',
-          '\\begin{aligned} P - Q &= \\{2, 4, 6, 8\\} \\\\ P - R &= \\{1, 4, 6, 8, 9\\} \\\\ (P - Q) \\cup (P - R) &= \\{1, 2, 4, 6, 8, 9\\} \\\\ &\\quad \\text{--- (2)} \\end{aligned}'
+          '\\begin{gathered} P - Q = \\{2, 4, 6, 8\\} \\\\ P - R = \\{1, 4, 6, 8, 9\\} \\\\ (P - Q) \\cup (P - R) \\\\ = \\{1, 2, 4, 6, 8, 9\\} \\\\ \\text{--- (2)} \\end{gathered}'
         ),
         step(
           'Compare (1) and (2): Both sides equal {1, 2, 4, 6, 8, 9}, verifying De Morgan’s second law for set difference.',
@@ -1520,7 +1519,7 @@
       ],
       answer: 'Verified: P − (Q ∩ R) = (P − Q) ∪ (P − R) = {1, 2, 4, 6, 8, 9}.',
       answerTa: 'சரிபார்க்கப்பட்டது: P − (Q ∩ R) = (P − Q) ∪ (P − R) = {1, 2, 4, 6, 8, 9}.',
-      answerLatex: '\\begin{aligned} P - (Q \\cap R) &= (P - Q) \\cup (P - R) \\\\ &= \\{1, 2, 4, 6, 8, 9\\} \\end{aligned}'
+      answerLatex: '\\begin{gathered} P - (Q \\cap R) \\\\ = (P - Q) \\cup (P - R) \\\\ = \\{1, 2, 4, 6, 8, 9\\} \\end{gathered}'
     },
 
     // Example 1.25
@@ -1533,7 +1532,7 @@
       },
       q: {
         en: 'Verify (A ∪ B)′ = A′ ∩ B′ using Venn diagrams.',
-        ta: 'வென்படங்களைப் பயன்படுத்திச் சரிபார் : (A ∪ B)′ = A′ ∩ B′.'
+        ta: 'வென்படங்களைப் பயன்படுத்திச் சரிபார் : (A ∪ B)′ = A′ ∩ B′'
       },
       diagram: { kind: 'venn', example: '1.25' },
       difficulty: {
@@ -1554,7 +1553,7 @@
           'இடப்பக்கம் (மேல் வரிசை): முதல் படத்தில் A ∪ B (இரு வட்டங்களும்) நிழலிடப்படுகிறது. இரண்டாவது படத்தில் அதன் நிரப்பி (A ∪ B)′ என்பது இரு வட்டங்களுக்கும் வெளியே உள்ள வெளிப்பகுதி மட்டுமே — (1).',
           'LHS: A ∪ B → (A ∪ B)′ ... (1)',
           '\\begin{aligned} \\text{LHS: } &A \\cup B \\\\ &\\longrightarrow (A \\cup B)\' \\quad \\text{--- (1)} \\end{aligned}',
-          '\\begin{aligned} \\text{இடப்பக்கம்: } &A \\cup B \\\\ &\\longrightarrow (A \\cup B)\' \\quad \\text{--- (1)} \\end{aligned}',
+          '\\begin{gathered} \\text{இடப்பக்கம்: } A \\cup B \\\\ \\longrightarrow (A \\cup B)\' \\quad \\text{--- (1)} \\end{gathered}',
           'இடப்பக்கம்: A ∪ B → (A ∪ B)′ ... (1)'
         ),
         step(
@@ -1562,7 +1561,7 @@
           'வலப்பக்கம் (கீழ் வரிசை): மூன்றாவது படத்தில் A′ (A-க்கு வெளியே), நான்காவது படத்தில் B′ (B-க்கு வெளியே). ஐந்தாவது படத்தில் அவற்றின் வெட்டு A′ ∩ B′ என்பது A, B இரண்டிற்கும் வெளியே உள்ள பகுதியே — (2).',
           'RHS: A′, B′ → A′ ∩ B′ ... (2)',
           '\\begin{aligned} \\text{RHS: } &A\',\\ B\' \\\\ &\\longrightarrow A\' \\cap B\' \\quad \\text{--- (2)} \\end{aligned}',
-          '\\begin{aligned} \\text{வலப்பக்கம்: } &A\',\\ B\' \\\\ &\\longrightarrow A\' \\cap B\' \\quad \\text{--- (2)} \\end{aligned}',
+          '\\begin{gathered} \\text{வலப்பக்கம்: } A\',\\ B\' \\\\ \\longrightarrow A\' \\cap B\' \\quad \\text{--- (2)} \\end{gathered}',
           'வலப்பக்கம்: A′, B′ → A′ ∩ B′ ... (2)'
         ),
         step(
@@ -1659,13 +1658,13 @@
           'Verify Law (i): (A ∪ B)′ = A′ ∩ B′. First compute A ∪ B = {−2, −1, 1, 3, 4, 5, 7, 9, 10}, so its complement in U is {0, 2, 6, 8} — (1). Next intersect A′ and B′: their common elements are {0, 2, 6, 8} — (2). Since (1) = (2), Law (i) holds.',
           'விதி (i): (A ∪ B)′ = A′ ∩ B′ சரிபார்ப்பு. A ∪ B = {−2, −1, 1, 3, 4, 5, 7, 9, 10} என்பதால் (A ∪ B)′ = {0, 2, 6, 8} — (1). மேலும் A′ ∩ B′ = {0, 2, 6, 8} — (2). (1) = (2) என்பதால் விதி (i) சரிபார்க்கப்பட்டது.',
           'A ∪ B = {−2, −1, 1, 3, 4, 5, 7, 9, 10}; (A ∪ B)′ = {0, 2, 6, 8} (1); A′ ∩ B′ = {0, 2, 6, 8} (2)',
-          '\\begin{aligned} A \\cup B &= \\{-2, -1, 1, 3, 4, 5, 7, 9, 10\\} \\\\ (A \\cup B)\' &= \\{0, 2, 6, 8\\} \\quad \\text{--- (1)} \\\\ A\' \\cap B\' &= \\{0, 2, 6, 8\\} \\quad \\text{--- (2)} \\\\ \\therefore (A \\cup B)\' &= A\' \\cap B\' \\end{aligned}'
+          '\\begin{gathered} A \\cup B = \\{-2, -1, 1, 3, 4, \\\\ 5, 7, 9, 10\\} \\\\ (A \\cup B)\' = \\{0, 2, 6, 8\\} \\\\ \\text{--- (1)} \\\\ A\' \\cap B\' = \\{0, 2, 6, 8\\} \\\\ \\text{--- (2)} \\\\ \\therefore (A \\cup B)\' = A\' \\cap B\' \\end{gathered}'
         ),
         step(
           'Verify Law (ii): (A ∩ B)′ = A′ ∪ B′. First compute A ∩ B = {1, 7}, so its complement in U drops only 1 and 7 — (3). Next take the union A′ ∪ B′ — it contains every element of U except 1 and 7 — (4). Since (3) = (4), Law (ii) holds.',
           'விதி (ii): (A ∩ B)′ = A′ ∪ B′ சரிபார்ப்பு. A ∩ B = {1, 7} என்பதால் (A ∩ B)′ என்பது 1, 7 தவிர U-இன் மற்ற 11 உறுப்புகள் — (3). A′ ∪ B′-இலும் அதே 11 உறுப்புகள் உள்ளன — (4). எனவே விதி (ii) சரிபார்க்கப்பட்டது.',
           'A ∩ B = {1, 7}; (A ∩ B)′ = {−2, −1, 0, 2, 3, 4, 5, 6, 8, 9, 10} = A′ ∪ B′',
-          '\\begin{aligned} A \\cap B &= \\{1, 7\\} \\\\ (A \\cap B)\' &= \\{-2, -1, 0, 2, 3, \\\\ &\\quad 4, 5, 6, 8, 9, 10\\} \\quad \\text{--- (3)} \\\\ A\' \\cup B\' &= \\{-2, -1, 0, 2, 3, \\\\ &\\quad 4, 5, 6, 8, 9, 10\\} \\quad \\text{--- (4)} \\\\ \\therefore (A \\cap B)\' &= A\' \\cup B\' \\end{aligned}'
+          '\\begin{gathered} A \\cap B = \\{1, 7\\} \\\\ (A \\cap B)\' = \\{-2, -1, 0, 2, 3, \\\\ 4, 5, 6, 8, 9, 10\\} \\\\ \\text{(3)} \\\\ A\' \\cup B\' = \\{-2, -1, 0, 2, 3, \\\\ 4, 5, 6, 8, 9, 10\\} \\\\ \\text{(4)} \\\\ \\therefore (A \\cap B)\' = A\' \\cup B\' \\end{gathered}'
         ),
         step(
           'Understand Deeply — Independent Cardinality Verification: Check every complement sum against n(U) = 13: n(A) + n(A′) = 6 + 7 = 13, n(B) + n(B′) = 5 + 8 = 13, n(A ∪ B) + n((A ∪ B)′) = 9 + 4 = 13, and n(A ∩ B) + n((A ∩ B)′) = 2 + 11 = 13. Every single set is accounted for with zero missing or extra integers!',
@@ -1682,7 +1681,7 @@
       ],
       answer: 'Verified both laws: (i) (A ∪ B)′ = A′ ∩ B′ = {0, 2, 6, 8}; (ii) (A ∩ B)′ = A′ ∪ B′ = {−2, −1, 0, 2, 3, 4, 5, 6, 8, 9, 10}.',
       answerTa: 'இரு விதிகளும் சரிபார்க்கப்பட்டன: (i) (A ∪ B)′ = A′ ∩ B′ = {0, 2, 6, 8}; (ii) (A ∩ B)′ = A′ ∪ B′ = {−2, −1, 0, 2, 3, 4, 5, 6, 8, 9, 10}.',
-      answerLatex: '\\begin{aligned} \\text{(i) } (A \\cup B)\' &= A\' \\cap B\' = \\{0, 2, 6, 8\\} \\\\ \\text{(ii) } (A \\cap B)\' &= A\' \\cup B\' \\\\ &= \\{-2, -1, 0, 2, 3, \\\\ &\\quad 4, 5, 6, 8, 9, 10\\} \\end{aligned}'
+      answerLatex: '\\begin{gathered} \\text{(i) } (A \\cup B)\' = A\' \\cap B\' \\\\ = \\{0, 2, 6, 8\\} \\\\ \\text{(ii) } (A \\cap B)\' = A\' \\cup B\' \\\\ = \\{-2, -1, 0, 2, 3, \\\\ 4, 5, 6, 8, 9, 10\\} \\end{gathered}'
     },
 
     // Example 1.27
@@ -1694,8 +1693,8 @@
         ta: 'வென்படத்திலிருந்து n(A ∪ B) = n(A) + n(B) − n(A ∩ B) சரிபார்த்தல்'
       },
       q: {
-        en: 'From the Venn diagram, verify that n(A ∪ B) = n(A) + n(B) − n(A ∩ B).',
-        ta: 'கொடுக்கப்பட்டுள்ள வென்படத்தில் இருந்து n(A ∪ B) = n(A) + n(B) − n(A ∩ B) என்பதைச் சரிபார்க்க.'
+        en: 'From the Venn diagram, verify that n(A ∪ B) = n(A) + n(B) − n(A ∩ B)',
+        ta: 'கொடுக்கப்பட்டுள்ள வென்படத்தில் இருந்து n(A ∪ B) = n(A) + n(B) − n(A ∩ B) என்பதை சரிபார்க்க'
       },
       diagram: { kind: 'venn', example: '1.27' },
       difficulty: {
@@ -1713,19 +1712,19 @@
           'Write A ∪ B (all elements in either circle) and A ∩ B (the highlighted overlap), and count all four cardinal numbers.',
           'A ∪ B (இரு வட்டங்களிலும் உள்ள அனைத்து உறுப்புகள்) மற்றும் A ∩ B (பொது உறுப்புகள்) ஆகியவற்றை எழுதி, நான்கு ஆதி எண்களையும் காண்க.',
           'A ∪ B = {5, 10, 15, 20, 30, 40, 50} ⇒ n(A ∪ B) = 7; A ∩ B = {10, 20} ⇒ n(A ∩ B) = 2; n(A) = 4, n(B) = 5',
-          '\\begin{aligned} A \\cup B &= \\{5, 10, 15, 20, 30, 40, 50\\} \\\\ A \\cap B &= \\{10, 20\\} \\\\ n(A) &= 4, \\quad n(B) = 5 \\\\ n(A \\cup B) &= 7, \\quad n(A \\cap B) = 2 \\end{aligned}'
+          '\\begin{gathered} A \\cup B = \\{5, 10, 15, 20, \\\\ 30, 40, 50\\} \\\\ A \\cap B = \\{10, 20\\} \\\\ n(A) = 4, \\quad n(B) = 5 \\\\ n(A \\cup B) = 7, \\\\ n(A \\cap B) = 2 \\end{gathered}'
         ),
         step(
           'Compare LHS and RHS: LHS = n(A ∪ B) = 7 — (1). RHS = n(A) + n(B) − n(A ∩ B) = 4 + 5 − 2 = 7 — (2). Since (1) = (2), the identity is verified.',
           'இரு பக்கங்களையும் ஒப்பிடுக: இடப்பக்கம் n(A ∪ B) = 7 — (1); வலப்பக்கம் n(A) + n(B) − n(A ∩ B) = 4 + 5 − 2 = 7 — (2). (1) = (2) என்பதால் சூத்திரம் சரிபார்க்கப்பட்டது.',
           'LHS = 7 (1); RHS = 4 + 5 − 2 = 7 (2) ⇒ verified',
-          '\\begin{aligned} n(A \\cup B) &= 7 \\quad \\text{--- (1)} \\\\ n(A) + n(B) - n(A \\cap B) &= 4 + 5 - 2 \\\\ &= 7 \\quad \\text{--- (2)} \\\\ \\therefore n(A \\cup B) &= n(A) + n(B) \\\\ &\\quad - n(A \\cap B) \\end{aligned}'
+          '\\begin{gathered} n(A \\cup B) = 7 \\quad \\text{--- (1)} \\\\ n(A) + n(B) - n(A \\cap B) \\\\ = 4 + 5 - 2 \\\\ = 7 \\quad \\text{--- (2)} \\\\ \\therefore n(A \\cup B) \\\\ = n(A) + n(B) \\\\ - n(A \\cap B) \\end{gathered}'
         ),
         step(
           'Understand Deeply — Why Subtract n(A ∩ B) & Independent Check: When we add n(A) + n(B) = 4 + 5 = 9, the overlap elements 10 and 20 get counted TWICE (once inside A, once inside B). Subtracting n(A ∩ B) = 2 once removes the duplicate count. Independent check by adding the three disjoint regions directly: 2 + 2 + 3 = 7.',
           'ஆழமாகப் புரிந்துகொள்ளுங்கள் — ஏன் n(A ∩ B)-ஐக் கழிக்கிறோம் & சரிபார்ப்பு: n(A) + n(B) = 4 + 5 = 9 எனக் கூட்டும்போது 10, 20 இருமுறை எண்ணப்படுகின்றன; எனவே n(A ∩ B) = 2-ஐ ஒருமுறை கழிக்கிறோம். மூன்று வெட்டாப் பகுதிகளின் நேரடிக் கூடுதல்: 2 + 2 + 3 = 7.',
           'Disjoint region sum: n(A − B) + n(A ∩ B) + n(B − A) = 2 + 2 + 3 = 7',
-          '\\begin{aligned} &n(A - B) + n(A \\cap B) + n(B - A) \\\\ &= 2 + 2 + 3 = 7 \\end{aligned}'
+          '\\begin{gathered} n(A - B) + n(A \\cap B) \\\\ + n(B - A) \\\\ = 2 + 2 + 3 = 7 \\end{gathered}'
         ),
         step(
           'Understand Deeply — Common Misconception: Do not read A as only {5, 15}! The elements 10 and 20 inside the middle lens belong to circle A AND circle B, so n(A) = 4 (not 2) and n(B) = 5 (not 3).',
@@ -1736,7 +1735,7 @@
       ],
       answer: 'Verified: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 7.',
       answerTa: 'சரிபார்க்கப்பட்டது: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 7.',
-      answerLatex: '\\begin{aligned} n(A \\cup B) &= n(A) + n(B) - n(A \\cap B) \\\\ &= 7 \\end{aligned}'
+      answerLatex: '\\begin{gathered} n(A \\cup B) \\\\ = n(A) + n(B) \\\\ - n(A \\cap B) \\\\ = 7 \\end{gathered}'
     },
 
     // Example 1.28
@@ -1748,8 +1747,8 @@
         ta: 'ஆதி எண்களிலிருந்து n(U) மற்றும் n(A ∩ B) காணுதல்'
       },
       q: {
-        en: 'If n(A) = 36, n(B) = 10, n(A ∪ B) = 40, and n(A′) = 27, find n(U) and n(A ∩ B).',
-        ta: 'n(A) = 36, n(B) = 10, n(A ∪ B) = 40 மற்றும் n(A′) = 27 எனில், n(U) மற்றும் n(A ∩ B) காண்க.'
+        en: 'If n(A) = 36, n(B) = 10, n(A ∪ B) = 40, and n(A′) = 27 find n(U) and n(A ∩ B).',
+        ta: 'n(A) = 36, n(B) = 10, n(A ∪ B) = 40, மற்றும் n(A′) = 27 எனில், n(U) மற்றும் n(A ∩ B) காண்க.'
       },
       diagram: { kind: 'venn', example: '1.28' },
       difficulty: {
@@ -1773,13 +1772,13 @@
           '(ii) Find n(A ∩ B): Substitute n(A) = 36, n(B) = 10, and n(A ∪ B) = 40 into n(A ∩ B) = n(A) + n(B) − n(A ∪ B).',
           '(ii) n(A ∩ B) காண்க: n(A ∩ B) = n(A) + n(B) − n(A ∪ B) என்ற சூத்திரத்தில் கொடுக்கப்பட்ட மதிப்புகளைப் பிரதியிடுக.',
           'n(A ∩ B) = 36 + 10 − 40 = 46 − 40 = 6',
-          '\\begin{aligned} n(A \\cap B) &= n(A) + n(B) - n(A \\cup B) \\\\ &= 36 + 10 - 40 = 46 - 40 = 6 \\end{aligned}'
+          '\\begin{gathered} n(A \\cap B) \\\\ = n(A) + n(B) \\\\ - n(A \\cup B) \\\\ = 36 + 10 - 40 \\\\ = 46 - 40 = 6 \\end{gathered}'
         ),
         step(
           'Understand Deeply — Independent Venn-Region Verification: Fill all four regions of U using our answers: A-only = 36 − 6 = 30, overlap = 6, B-only = 10 − 6 = 4, and outside both = 63 − 40 = 23. Now check every given fact: n(A) = 30 + 6 = 36 ✓, n(B) = 6 + 4 = 10 ✓, n(A ∪ B) = 30 + 6 + 4 = 40 ✓, n(A′) = 4 + 23 = 27 ✓, and total = 30 + 6 + 4 + 23 = 63 ✓.',
           'ஆழமாகப் புரிந்துகொள்ளுங்கள் — தனிப்பட்ட வென்படச் சரிபார்ப்பு: நான்கு பகுதிகளையும் நிரப்புவோம்: A மட்டும் = 30, இரண்டும் = 6, B மட்டும் = 4, வெளியே = 63 − 40 = 23. அனைத்து நிபந்தனைகளும் பொருந்துகின்றன: n(A) = 30+6 = 36 ✓, n(B) = 6+4 = 10 ✓, n(A′) = 4+23 = 27 ✓, மொத்தம் = 63 ✓.',
           '30 + 6 + 4 + 23 = 63; n(A′) = 4 + 23 = 27',
-          '\\begin{aligned} n(A - B) &= 30, \\quad n(B - A) = 4 \\\\ n((A \\cup B)\') &= 23 \\\\ 30 + 6 + 4 + 23 &= 63 = n(U) \\end{aligned}'
+          '\\begin{gathered} n(A - B) = 30, \\\\ n(B - A) = 4 \\\\ n((A \\cup B)\') = 23 \\\\ 30 + 6 + 4 + 23 = 63 \\\\ = n(U) \\end{gathered}'
         ),
         step(
           'Understand Deeply — Common Misconception: Do not assume n(U) = n(A ∪ B) = 40! Here 23 elements lie outside both A and B inside U. Also do not subtract n(A) − n(A′) instead of adding them.',
@@ -1827,13 +1826,13 @@
           'Evaluate RHS = n(A) − n(A ∩ B): The common elements of A and B are A ∩ B = {e, h}, so n(A ∩ B) = 2, while n(A) = 5. Subtracting gives 5 − 2 = 3 — (2).',
           'வலப்பக்கம் n(A) − n(A ∩ B): பொது உறுப்புகள் A ∩ B = {e, h} என்பதால் n(A ∩ B) = 2, மேலும் n(A) = 5. கழித்தால் 5 − 2 = 3 — (2).',
           'A ∩ B = {e, h} ⇒ n(A ∩ B) = 2, n(A) = 5; n(A) − n(A ∩ B) = 5 − 2 = 3 ... (2)',
-          '\\begin{aligned} A \\cap B &= \\{e, h\\} \\\\ n(A \\cap B) &= 2, \\quad n(A) = 5 \\\\ n(A) - n(A \\cap B) &= 5 - 2 = 3 \\quad \\text{--- (2)} \\end{aligned}'
+          '\\begin{gathered} A \\cap B = \\{e, h\\} \\\\ n(A \\cap B) = 2,\\quad n(A) = 5 \\\\ n(A) - n(A \\cap B) \\\\ = 5 - 2 = 3 \\quad \\text{--- (2)} \\end{gathered}'
         ),
         step(
           'Compare (1) and (2): Both sides equal 3, verifying n(A − B) = n(A) − n(A ∩ B).',
           '(1) மற்றும் (2)-இலிருந்து இரு பக்கங்களும் 3 எனச் சமம்; ஆகவே n(A − B) = n(A) − n(A ∩ B) சரிபார்க்கப்பட்டது.',
           'From (1) and (2), n(A − B) = n(A) − n(A ∩ B) = 3',
-          'n(A - B) = n(A) - n(A \\cap B) = 3'
+          '\\begin{gathered} n(A - B) \\\\ = n(A) - n(A \\cap B) = 3 \\end{gathered}'
         ),
         step(
           'Understand Deeply — Concept, Verification & Watch Out: In the Venn diagram, circle A splits cleanly into two non-overlapping pieces: A − B (3 elements) and A ∩ B (2 elements), so n(A) = n(A − B) + n(A ∩ B) ⇒ 5 = 3 + 2. Watch out: NEVER write n(A − B) = n(A) − n(B)! Here n(A) − n(B) = 5 − 4 = 1 ≠ 3, because elements a and c of B were never in A to begin with.',
@@ -1844,7 +1843,7 @@
       ],
       answer: 'Verified: n(A − B) = n(A) − n(A ∩ B) = 3.',
       answerTa: 'சரிபார்க்கப்பட்டது: n(A − B) = n(A) − n(A ∩ B) = 3.',
-      answerLatex: 'n(A - B) = n(A) - n(A \\cap B) = 3'
+      answerLatex: '\\begin{gathered} n(A - B) \\\\ = n(A) - n(A \\cap B) = 3 \\end{gathered}'
     },
 
     // Example 1.30
@@ -1856,7 +1855,7 @@
         ta: 'இரு கணப் பயன்பாட்டுக் கணக்கு: வளைகோல்பந்தாட்டம் மற்றும் மட்டைப்பந்து'
       },
       q: {
-        en: 'In a school, all students play either Hockey or Cricket or both. 300 play Hockey, 250 play Cricket and 110 play both games. Find (i) the number of students who play only Hockey. (ii) the number of students who play only Cricket. (iii) the total number of students in the school.',
+        en: 'In a school, all students play either Hockey or Cricket or both. 300 play Hockey, 250 play Cricket and 110 play both games. Find (i) the number of students who play only Hockey. (ii) the number of students who play only Cricket. (iii) the total number of students in the School.',
         ta: 'ஒரு பள்ளியில் எல்லா மாணவர்களும் வளைகோல்பந்தாட்டம் அல்லது மட்டைப் பந்து அல்லது இரண்டும் விளையாடுகிறார்கள். 300 மாணவர்கள் வளைகோல்பந்தாட்டத்தையும் 250 மாணவர்கள் மட்டைப் பந்து விளையாட்டையும், 110 மாணவர்கள் இரண்டையும் விளையாடுகிறார்கள் எனில் (i) எத்தனை மாணவர்கள் வளைகோல்பந்தாட்டம் மட்டும் விளையாடுகிறார்கள். (ii) எத்தனை மாணவர்கள் மட்டைப் பந்து மட்டும் விளையாடுகிறார்கள். (iii) பள்ளியில் உள்ள மொத்த மாணவர்களின் எண்ணிக்கையைக் காண்க.'
       },
       diagram: { kind: 'venn', example: '1.30' },
@@ -1905,7 +1904,7 @@
       answer: '(i) Only Hockey = 190; (ii) Only Cricket = 140; (iii) Total students = 440.',
       answerTa: '(i) வளைகோல்பந்தாட்டம் மட்டும் = 190; (ii) மட்டைப்பந்து மட்டும் = 140; (iii) மொத்த மாணவர்கள் = 440.',
       answerLatex: '\\begin{aligned} \\text{(i) Only Hockey} &= 190 \\\\ \\text{(ii) Only Cricket} &= 140 \\\\ \\text{(iii) Total students} &= 440 \\end{aligned}',
-      answerLatexTa: '\\begin{aligned} \\text{(i) வளைகோல்பந்தாட்டம் மட்டும்} &= 190 \\\\ \\text{(ii) மட்டைப்பந்து மட்டும்} &= 140 \\\\ \\text{(iii) மொத்த மாணவர்கள்} &= 440 \\end{aligned}'
+      answerLatexTa: '\\begin{gathered} \\text{(i) } n(H - C) = 190 \\\\ \\text{(ii) } n(C - H) = 140 \\\\ \\text{(iii) } n(H \\cup C) = 440 \\end{gathered}'
     },
 
     // Example 1.31
@@ -1917,8 +1916,8 @@
         ta: 'இரு கணப் பயன்பாட்டுக் கணக்கு: பனிக்கூழ் வகைகள்'
       },
       q: {
-        en: 'In a party of 60 people, 35 had Vanilla ice cream, 30 had Chocolate ice cream. All the people had at least one ice cream. Then how many of them had (i) both Vanilla and Chocolate ice cream. (ii) only Vanilla ice cream. (iii) only Chocolate ice cream.',
-        ta: 'ஒரு விருந்தில் 60 பேர் கலந்து கொண்டனர். அதில் 35 பேர் வெண்ணிலா பனிக்கூழ் (vanilla ice cream) மற்றும் 30 பேர் சாக்லேட் பனிக்கூழ் (chocolate ice cream) எடுத்துக்கொண்டனர். பங்கேற்றவர்களில் அனைவரும் குறைந்தபட்சம் ஒரு வகைப் பனிக்கூழையாவது எடுத்துக் கொண்டால், (i) வெண்ணிலா மற்றும் சாக்லேட் என இரண்டு வகைப் பனிக்கூழையும் எடுத்துக்கொண்டவர்கள், (ii) வெண்ணிலா பனிக்கூழ் மட்டும் எடுத்துக்கொண்டவர்கள் மற்றும் (iii) சாக்லேட் பனிக்கூழ் மட்டும் எடுத்துக்கொண்டவர்கள் எண்ணிக்கையைக் காண்க.'
+        en: 'In a party of 60 people, 35 had Vanilla ice cream, 30 had Chocolate ice cream. All the people had at least one ice cream. Then how many of them had, (i) both Vanilla and Chocolate ice cream. (ii) only Vanilla ice cream. (iii) only Chocolate ice cream.',
+        ta: 'ஒரு விருந்தில் 60 பேர் கலந்து கொண்டனர். அதில் 35 பேர் வெண்ணிலா பனிக்கூழ் (vennila ice cream) மற்றும் 30 பேர் சாக்லேட் பனிக்கூழ் (chocolate ice cream) எடுத்துக்கொண்டனர். பங்கேற்றவர்களில் அனைவரும் குறைந்தபட்சம் ஒரு வகைப் பனிக்கூழையாவது எடுத்துக் கொண்டால், (i) வெண்ணிலா மற்றும் சாக்லேட் என இரண்டு வகைப் பனிக் கூழையும் எடுத்துக்கொண்டவர்கள், (ii) வெண்ணிலா பனிக்கூழ் மட்டும் எடுத்துக்கொண்டவர்கள் மற்றும் (iii) சாக்லேட் பனிக்கூழ் மட்டும் எடுத்துக்கொண்டவர்கள் எண்ணிக்கையைக் காண்க.'
       },
       diagram: { kind: 'venn', example: '1.31' },
       difficulty: {
@@ -1936,7 +1935,7 @@
           '(i) Solve for x (people who had both flavours): Sum the three disjoint Venn regions and set equal to 60.',
           '(i) இருவகைப் பனிக்கூழையும் எடுத்துக்கொண்டவர்கள் (x): மூன்று வெட்டாப் பகுதிகளின் கூடுதலை 60-க்குச் சமப்படுத்தி x-ஐத் தீர்க்கவும்.',
           '(35 − x) + x + (30 − x) = 60 ⇒ 65 − x = 60 ⇒ x = 5',
-          '\\begin{aligned} (35 - x) + x + (30 - x) &= 60 \\\\ 65 - x &= 60 \\\\ x &= 65 - 60 = 5 \\end{aligned}'
+          '\\begin{gathered} (35 - x) + x + (30 - x) \\\\ = 60 \\\\ 65 - x = 60 \\\\ x = 65 - 60 = 5 \\end{gathered}'
         ),
         step(
           '(ii) Only Vanilla = 35 − x: Substitute x = 5 to find people who had only Vanilla.',
@@ -1970,7 +1969,7 @@
       answer: '(i) Both = 5; (ii) Only Vanilla = 30; (iii) Only Chocolate = 25.',
       answerTa: '(i) இரண்டும் = 5; (ii) வெண்ணிலா மட்டும் = 30; (iii) சாக்லேட் மட்டும் = 25.',
       answerLatex: '\\begin{aligned} \\text{(i) Both} &= 5 \\\\ \\text{(ii) Only Vanilla} &= 30 \\\\ \\text{(iii) Only Chocolate} &= 25 \\end{aligned}',
-      answerLatexTa: '\\begin{aligned} \\text{(i) இரண்டும்} &= 5 \\\\ \\text{(ii) வெண்ணிலா மட்டும்} &= 30 \\\\ \\text{(iii) சாக்லேட் மட்டும்} &= 25 \\end{aligned}'
+      answerLatexTa: '\\begin{gathered} \\text{(i) } n(V \\cap C) = 5 \\\\ \\text{(ii) } n(V - C) = 30 \\\\ \\text{(iii) } n(C - V) = 25 \\end{gathered}'
     },
 
     // Example 1.32
@@ -1982,8 +1981,8 @@
         ta: 'மூன்று கண வென்படம்: கல்லூரி விளையாட்டுகள்'
       },
       q: {
-        en: 'In a college, 240 students play cricket, 180 students play football, 164 students play hockey, 42 play both cricket and football, 38 play both football and hockey, 40 play both cricket and hockey and 16 play all the three games. If each student participates in at least one game, then find (i) the number of students in the college (ii) the number of students who play only one game.',
-        ta: 'ஒரு கல்லூரியில் உள்ள மாணவர்களில், 240 மாணவர்கள் மட்டைப்பந்தும் (cricket), 180 மாணவர்கள் கால்பந்தும் (football), 164 மாணவர்கள் வளைகோல் பந்தும் (hockey), 42 பேர் மட்டைப்பந்து மற்றும் கால்பந்தும், 38 பேர் கால்பந்து மற்றும் வளைகோல் பந்தும், 40 பேர் மட்டைப் பந்து மற்றும் வளைகோல் பந்தும், 16 பேர் மூன்று விளையாட்டுகளும் விளையாடுகிறார்கள். ஒவ்வொரு மாணவரும் குறைந்தது ஒரு விளையாட்டிலாவது பங்கேற்கிறார் எனில், (i) கல்லூரியில் உள்ள மொத்த மாணவர்களின் எண்ணிக்கை (ii) ஒரே ஒரு விளையாட்டு மட்டும் விளையாடும் மாணவர்களின் எண்ணிக்கை ஆகியவற்றைக் காண்க.'
+        en: 'In a college, 240 students play cricket, 180 students play football, 164 students play hockey, 42 play both cricket and football, 38 play both football and hockey, 40 play both cricket and hockey and 16 play all the three games. If each student participate in atleast one game, then find (i) the number of students in the college (ii) the number of students who play only one game.',
+        ta: 'ஒரு கல்லூரியில் உள்ள மாணவர்களில், 240 மாணவர்கள் மட்டைப்பந்தும் (cricket), 180 மாணவர்கள் கால்பந்தும் (football), 164 மாணவர்கள் வளைகோல் பந்தும் (hockey), 42 பேர் மட்டைப்பந்து மற்றும் கால்பந்தும், 38 பேர் கால்பந்து மற்றும் வளைகோல் பந்தும், 40 பேர் மட்டைப் பந்து மற்றும் வளைகோல் பந்தும், 16 பேர் மூன்று விளையாட்டுகளும் விளையாடுகிறார்கள். ஒவ்வொரு மாணவரும் குறைந்தது ஒரு விளையாட்டிலாவது பங்கேற்கிறார் எனில், (i) கல்லூரியில் உள்ள மொத்த மாணவர்களின் எண்ணிக்கை. (ii) ஒரே ஒரு விளையாட்டு மட்டும் விளையாடும் மாணவர்களின் எண்ணிக்கை ஆகியவற்றைக் காண்க.'
       },
       diagram: { kind: 'venn', example: '1.32' },
       difficulty: {
@@ -1995,7 +1994,7 @@
           'Quick Solution Plan: Let C (Cricket), F (Football), and H (Hockey) be the three sets. Always populate a 3-set Venn diagram from the INSIDE OUT: (1) start with the center triple overlap 16, (2) subtract 16 from each pairwise intersection to get the three "exactly two" petals, (3) subtract all three inner parts of each circle to get the three "only one" regions.',
           'விரைவுத் தீர்வு: C (மட்டைப்பந்து), F (கால்பந்து), H (வளைகோல் பந்து) என்க. மூன்று கண வென்படத்தை எப்போதும் மையத்திலிருந்து வெளிநோக்கி நிரப்ப வேண்டும்: (1) மையம் (மூன்றும் = 16), (2) இரு விளையாட்டுகள் மட்டும் (ஒவ்வொரு ஜோடியிலிருந்தும் 16-ஐக் கழித்து), (3) ஒரு விளையாட்டு மட்டும்.',
           'n(C)=240, n(F)=180, n(H)=164; n(C∩F)=42, n(F∩H)=38, n(C∩H)=40; n(C∩F∩H)=16',
-          '\\begin{aligned} n(C) &= 240, \\quad n(F) = 180 \\\\ n(H) &= 164, \\quad n(C \\cap F \\cap H) = 16 \\\\ n(C \\cap F) &= 42, \\quad n(F \\cap H) = 38 \\\\ n(C \\cap H) &= 40 \\end{aligned}'
+          '\\begin{gathered} n(C) = 240,\\quad n(F) = 180 \\\\ n(H) = 164 \\\\ n(C \\cap F \\cap H) = 16 \\\\ n(C \\cap F) = 42, \\\\ n(F \\cap H) = 38 \\\\ n(C \\cap H) = 40 \\end{gathered}'
         ),
         step(
           'Step 1 — Fill the three "exactly two games" regions: Because each pairwise figure (42, 38, 40) includes the 16 students who play all three games, subtract 16 from each.',
@@ -2009,23 +2008,23 @@
           'Step 2 — Fill the three "only one game" regions: From each circle total, subtract the three inner regions belonging to that circle.',
           'படி 2 — ஒரே ஒரு விளையாட்டு மட்டும் விளையாடுவோர்: ஒவ்வொரு வட்டத்தின் மொத்தத்திலிருந்தும் அதனுள் உள்ள மூன்று உள் பகுதிகளைக் கழிக்கவும்.',
           'Only C = 240 − (26 + 16 + 24) = 174; Only F = 180 − (26 + 16 + 22) = 116; Only H = 164 − (24 + 16 + 22) = 102',
-          '\\begin{aligned} \\text{Only } C &= 240 - (26 + 16 + 24) = 174 \\\\ \\text{Only } F &= 180 - (26 + 16 + 22) = 116 \\\\ \\text{Only } H &= 164 - (24 + 16 + 22) = 102 \\end{aligned}',
-          '\\begin{aligned} C \\text{ மட்டும்} &= 240 - (26 + 16 + 24) = 174 \\\\ F \\text{ மட்டும்} &= 180 - (26 + 16 + 22) = 116 \\\\ H \\text{ மட்டும்} &= 164 - (24 + 16 + 22) = 102 \\end{aligned}',
+          '\\begin{gathered} \\text{Only } C \\\\ = 240 - (26 + 16 + 24) \\\\ = 174 \\\\ \\text{Only } F \\\\ = 180 - (26 + 16 + 22) \\\\ = 116 \\\\ \\text{Only } H \\\\ = 164 - (24 + 16 + 22) \\\\ = 102 \\end{gathered}',
+          '\\begin{gathered} C \\text{ மட்டும்} \\\\ = 240 - (26 + 16 + 24) \\\\ = 174 \\\\ F \\text{ மட்டும்} \\\\ = 180 - (26 + 16 + 22) \\\\ = 116 \\\\ H \\text{ மட்டும்} \\\\ = 164 - (24 + 16 + 22) \\\\ = 102 \\end{gathered}',
           'C மட்டும் = 174; F மட்டும் = 116; H மட்டும் = 102'
         ),
         step(
           'Step 3 — Answer (i) and (ii): Since every student plays at least one game, (i) total students is the sum of all 7 disjoint Venn regions; (ii) students playing only one game is the sum of the 3 outer regions.',
           'படி 3 — (i) மற்றும் (ii) விடைகள்: எல்லா மாணவர்களும் குறைந்தது ஒரு விளையாட்டிலாவது பங்கேற்பதால் (i) மொத்த மாணவர்கள் = 7 பகுதிகளின் கூடுதல்; (ii) ஒரு விளையாட்டு மட்டும் = 3 வெளிப் பகுதிகளின் கூடுதல்.',
           '(i) Total = 174 + 26 + 116 + 22 + 102 + 24 + 16 = 480; (ii) Only one game = 174 + 116 + 102 = 392',
-          '\\begin{aligned} \\text{(i) Total} &= 174 + 26 + 116 + 22 \\\\ &\\quad + 102 + 24 + 16 = 480 \\\\ \\text{(ii) Only one} &= 174 + 116 + 102 = 392 \\end{aligned}',
-          '\\begin{aligned} \\text{(i) மொத்தம்} &= 174 + 26 + 116 + 22 \\\\ &\\quad + 102 + 24 + 16 = 480 \\\\ \\text{(ii) ஒன்று மட்டும்} &= 174 + 116 + 102 \\\\ &= 392 \\end{aligned}',
+          '\\begin{gathered} \\text{(i) Total} \\\\ = 174 + 26 + 116 + 22 \\\\ + 102 + 24 + 16 = 480 \\\\ \\text{(ii) Only one} \\\\ = 174 + 116 + 102 \\\\ = 392 \\end{gathered}',
+          '\\begin{gathered} \\text{(i) மொத்தம்} \\\\ = 174 + 26 + 116 + 22 \\\\ + 102 + 24 + 16 = 480 \\\\ \\text{(ii) ஒன்று மட்டும்} \\\\ = 174 + 116 + 102 \\\\ = 392 \\end{gathered}',
           '(i) மொத்தம் = 480; (ii) ஒன்று மட்டும் = 392'
         ),
         step(
           'Understand Deeply — Independent Verification (3-Set Formula): Verify (i) using n(C ∪ F ∪ H) = n(C) + n(F) + n(H) − n(C ∩ F) − n(F ∩ H) − n(C ∩ H) + n(C ∩ F ∩ H) = (240 + 180 + 164) − (42 + 38 + 40) + 16 = 584 − 120 + 16 = 480 ✓. Also verify category breakdown: only one (392) + exactly two (26 + 22 + 24 = 72) + all three (16) = 392 + 72 + 16 = 480 ✓.',
           'ஆழமாகப் புரிந்துகொள்ளுங்கள் — தனிப்பட்ட சரிபார்ப்பு (3-கணச் சூத்திரம்): 240 + 180 + 164 − 42 − 38 − 40 + 16 = 584 − 120 + 16 = 480 ✓. வகைப் பிரிப்புச் சரிபார்ப்பு: ஒன்று மட்டும் (392) + சரியாக இரண்டு (72) + மூன்றும் (16) = 480 ✓.',
           '584 − 120 + 16 = 480; 392 + 72 + 16 = 480',
-          '\\begin{aligned} n(C \\cup F \\cup H) &= 584 - 120 + 16 = 480 \\\\ 392 + 72 + 16 &= 480 \\end{aligned}'
+          '\\begin{gathered} n(C \\cup F \\cup H) \\\\ = 584 - 120 + 16 = 480 \\\\ 392 + 72 + 16 = 480 \\end{gathered}'
         ),
         step(
           'Understand Deeply — Common Misconception: Never put the raw pairwise numbers 42, 38, 40 directly into the Venn petals! Because "42 play both cricket and football" includes the 16 who also play hockey, failing to subtract 16 makes every circle sum too large.',
@@ -2049,12 +2048,12 @@
         ta: 'பின்னங்களுடன் கூடிய மூன்று கண வென்படக் கணக்கு'
       },
       q: {
-        en: 'In a residential area with 600 families, 3/5 owned scooter, 1/3 owned car, 1/4 owned bicycle, 120 families owned scooter and car, 86 owned car and bicycle while 90 families owned scooter and bicycle. If 2/15 of families owned all the three types of vehicles, then find (i) the number of families owned at least two types of vehicle. (ii) the number of families owned no vehicle.',
-        ta: '600 குடும்பங்கள் உள்ள ஒரு குடியிருப்பில் 3/5 பங்கு துள்ளுந்து (scooter), 1/3 பங்கு மகிழுந்து (car), 1/4 பங்கு மிதிவண்டி (bicycle) வைத்துள்ளனர். 120 குடும்பங்கள் துள்ளுந்து மற்றும் மகிழுந்தும், 86 குடும்பங்கள் மகிழுந்து மற்றும் மிதிவண்டியும், 90 குடும்பங்கள் துள்ளுந்து மற்றும் மிதிவண்டியும், 2/15 பங்கு குடும்பங்கள் மூன்று வகை வாகனங்களையும் வைத்திருக்கிறார்கள் எனில், (i) குறைந்தது இரண்டு வகை வாகனங்களை வைத்திருக்கும் குடும்பங்களின் எண்ணிக்கை, (ii) எந்த ஒரு வாகனமும் வைத்திருக்காத குடும்பங்களின் எண்ணிக்கை ஆகியவற்றைக் காண்க.'
+        en: 'In a residential area with 600 families 3/5 owned scooter, 1/3 owned car, 1/4 owned bicycle, 120 families owned scooter and car, 86 owned car and bicycle while 90 families owned scooter and bicycle. If 2/15 of families owned all the three types of vehicles, then find (i) the number of families owned atleast two types of vehicle. (ii) the number of families owned no vehicle.',
+        ta: '600 குடும்பங்கள் உள்ள ஒரு குடியிருப்பில் 3/5 பங்கு துள்ளுந்து (scooter), 1/3 பங்கு மகிழுந்து (car), 1/4 பங்கு மிதிவண்டி (bicycle) வைத்துள்ளனர். 120 குடும்பங்கள் துள்ளுந்து மற்றும் மகிழுந்தும், 86 குடும்பங்கள் மகிழுந்து மற்றும் மிதிவண்டியும், 90 குடும்பங்கள் துள்ளுந்து மற்றும் மிதிவண்டியும் 2/15 பங்கு குடும்பங்கள் மூன்று வகை வாகனங்களையும் வைத்திருக்கிறார்கள் எனில், (i) குறைந்தது இரண்டு வகை வாகனங்களை வைத்திருக்கும் குடும்பங்களின் எண்ணிக்கை, (ii) எந்த ஒரு வாகனமும் வைத்திருக்காத குடும்பங்களின் எண்ணிக்கை ஆகியவற்றைக் காண்க.'
       },
       questionMath: {
         en: [
-          'In a residential area with 600 families, ',
+          'In a residential area with 600 families ',
           im('\\dfrac{3}{5}', '3/5'),
           ' owned scooter, ',
           im('\\dfrac{1}{3}', '1/3'),
@@ -2062,7 +2061,7 @@
           im('\\dfrac{1}{4}', '1/4'),
           ' owned bicycle, 120 families owned scooter and car, 86 owned car and bicycle while 90 families owned scooter and bicycle. If ',
           im('\\dfrac{2}{15}', '2/15'),
-          ' of families owned all the three types of vehicles, then find (i) the number of families owned at least two types of vehicle. (ii) the number of families owned no vehicle.'
+          ' of families owned all the three types of vehicles, then find (i) the number of families owned atleast two types of vehicle. (ii) the number of families owned no vehicle.'
         ],
         ta: [
           '600 குடும்பங்கள் உள்ள ஒரு குடியிருப்பில் ',
@@ -2071,7 +2070,7 @@
           im('\\dfrac{1}{3}', '1/3'),
           ' பங்கு மகிழுந்து (car), ',
           im('\\dfrac{1}{4}', '1/4'),
-          ' பங்கு மிதிவண்டி (bicycle) வைத்துள்ளனர். 120 குடும்பங்கள் துள்ளுந்து மற்றும் மகிழுந்தும், 86 குடும்பங்கள் மகிழுந்து மற்றும் மிதிவண்டியும், 90 குடும்பங்கள் துள்ளுந்து மற்றும் மிதிவண்டியும், ',
+          ' பங்கு மிதிவண்டி (bicycle) வைத்துள்ளனர். 120 குடும்பங்கள் துள்ளுந்து மற்றும் மகிழுந்தும், 86 குடும்பங்கள் மகிழுந்து மற்றும் மிதிவண்டியும், 90 குடும்பங்கள் துள்ளுந்து மற்றும் மிதிவண்டியும் ',
           im('\\dfrac{2}{15}', '2/15'),
           ' பங்கு குடும்பங்கள் மூன்று வகை வாகனங்களையும் வைத்திருக்கிறார்கள் எனில், (i) குறைந்தது இரண்டு வகை வாகனங்களை வைத்திருக்கும் குடும்பங்களின் எண்ணிக்கை, (ii) எந்த ஒரு வாகனமும் வைத்திருக்காத குடும்பங்களின் எண்ணிக்கை ஆகியவற்றைக் காண்க.'
         ]
@@ -2092,7 +2091,7 @@
           'Fill the three "exactly two" regions by subtracting 80 from each pairwise count (120, 86, 90), then fill the three "only one" regions by subtracting each circle’s three inner regions.',
           'ஒவ்வொரு ஜோடி எண்ணிக்கையிலிருந்தும் 80-ஐக் கழித்து சரியாக இரண்டு வகை வாகனங்கள் மட்டும் உள்ள பகுதிகளையும், பின்னர் ஒரு வகை வாகனம் மட்டும் உள்ள பகுதிகளையும் காண்க.',
           'S&C only = 40, C&B only = 6, S&B only = 10; Only S = 230, Only C = 74, Only B = 54',
-          '\\begin{aligned} S \\cap C \\text{ only} &= 120 - 80 = 40 \\\\ C \\cap B \\text{ only} &= 86 - 80 = 6 \\\\ S \\cap B \\text{ only} &= 90 - 80 = 10 \\\\ \\text{Only } S &= 360 - (40 + 80 + 10) = 230 \\\\ \\text{Only } C &= 200 - (40 + 80 + 6) = 74 \\\\ \\text{Only } B &= 150 - (10 + 80 + 6) = 54 \\end{aligned}',
+          '\\begin{gathered} S \\cap C \\text{ only} = 120 - 80 \\\\ = 40 \\\\ C \\cap B \\text{ only} = 86 - 80 \\\\ = 6 \\\\ S \\cap B \\text{ only} = 90 - 80 \\\\ = 10 \\\\ \\text{Only } S \\\\ = 360 - (40 + 80 + 10) \\\\ = 230 \\\\ \\text{Only } C \\\\ = 200 - (40 + 80 + 6) \\\\ = 74 \\\\ \\text{Only } B \\\\ = 150 - (10 + 80 + 6) \\\\ = 54 \\end{gathered}',
           '\\begin{aligned} S, C \\text{ மட்டும்} &= 120 - 80 = 40 \\\\ C, B \\text{ மட்டும்} &= 86 - 80 = 6 \\\\ S, B \\text{ மட்டும்} &= 90 - 80 = 10 \\\\ S \\text{ மட்டும்} &= 360 - 130 = 230 \\\\ C \\text{ மட்டும்} &= 200 - 126 = 74 \\\\ B \\text{ மட்டும்} &= 150 - 96 = 54 \\end{aligned}',
           'S, C மட்டும் = 40, C, B மட்டும் = 6, S, B மட்டும் = 10; S மட்டும் = 230, C மட்டும் = 74, B மட்டும் = 54'
         ),
@@ -2108,8 +2107,8 @@
           '(ii) Families owning no vehicle = n(U) − n(S ∪ C ∪ B): First sum all 7 regions inside the three circles (494 families own at least one vehicle), then subtract from 600.',
           '(ii) எந்த ஒரு வாகனமும் வைத்திருக்காத குடும்பங்கள் = n(U) − n(S ∪ C ∪ B): மூன்று வட்டங்களின் 7 பகுதிகளின் கூடுதல் 494; இதனை 600-இலிருந்து கழிக்கவும்.',
           'n(S ∪ C ∪ B) = 230 + 40 + 74 + 6 + 54 + 10 + 80 = 494; No vehicle = 600 − 494 = 106',
-          '\\begin{aligned} n(S \\cup C \\cup B) &= 230 + 40 + 74 + 6 \\\\ &\\quad + 54 + 10 + 80 = 494 \\\\ \\text{(ii) No vehicle} &= 600 - 494 = 106 \\end{aligned}',
-          '\\begin{aligned} n(S \\cup C \\cup B) &= 230 + 40 + 74 + 6 \\\\ &\\quad + 54 + 10 + 80 = 494 \\\\ \\text{(ii) வாகனமில்லை} &= 600 - 494 = 106 \\end{aligned}',
+          '\\begin{gathered} n(S \\cup C \\cup B) \\\\ = 230 + 40 + 74 + 6 \\\\ + 54 + 10 + 80 = 494 \\\\ \\text{(ii) No vehicle} \\\\ = 600 - 494 = 106 \\end{gathered}',
+          '\\begin{gathered} n(S \\cup C \\cup B) \\\\ = 230 + 40 + 74 + 6 \\\\ + 54 + 10 + 80 = 494 \\\\ \\text{(ii) வாகனமில்லை} \\\\ 600 - 494 = 106 \\end{gathered}',
           'n(S ∪ C ∪ B) = 494; (ii) வாகனமில்லை = 600 − 494 = 106'
         ),
         step(
@@ -2142,7 +2141,7 @@
         ta: 'மூன்று கண சூத்திரம் மூலம் மூன்று பொது உறுப்புகளின் எண்ணிக்கை காணுதல்'
       },
       q: {
-        en: 'In a group of 100 students, 85 students speak Tamil, 40 students speak English, 20 students speak French, 32 speak Tamil and English, 13 speak English and French and 10 speak Tamil and French. If each student knows at least any one of these languages, then find the number of students who speak all these three languages.',
+        en: 'In a group of 100 students, 85 students speak Tamil, 40 students speak English, 20 students speak French, 32 speak Tamil and English, 13 speak English and French and 10 speak Tamil and French. If each student knows atleast any one of these languages, then find the number of students who speak all these three languages.',
         ta: '100 மாணவர்கள் உள்ள ஒரு குழுவில், 85 மாணவர்கள் தமிழ் பேசுபவர்கள், 40 மாணவர்கள் ஆங்கிலம் பேசுபவர்கள், 20 மாணவர்கள் பிரெஞ்சு பேசுபவர்கள், 32 பேர் தமிழ் மற்றும் ஆங்கிலமும், 13 பேர் ஆங்கிலம் மற்றும் பிரெஞ்சும், 10 பேர் தமிழ் மற்றும் பிரெஞ்சும் பேசுபவர்கள். ஒவ்வொரு மாணவரும் குறைந்தது ஒரு மொழியாவது பேசுகிறார் எனில், மூன்று மொழிகளும் பேசும் மாணவர்களின் எண்ணிக்கையைக் காண்க.'
       },
       diagram: { kind: 'venn', example: '1.34' },
@@ -2155,19 +2154,19 @@
           'Quick Solution Plan: Let A (Tamil), B (English), and C (French) be the three sets of speakers. Because every student speaks at least one language, n(A ∪ B ∪ C) = 100. We know every term in the 3-set inclusion-exclusion formula EXCEPT n(A ∩ B ∩ C), so direct substitution solves for it in one clean equation.',
           'விரைவுத் தீர்வு: A (தமிழ்), B (ஆங்கிலம்), C (பிரெஞ்சு) என்க. ஒவ்வொரு மாணவரும் குறைந்தது ஒரு மொழியாவது பேசுவதால் n(A ∪ B ∪ C) = 100. மூன்று கணச் சூத்திரத்தில் n(A ∩ B ∩ C) தவிர மற்ற அனைத்து மதிப்புகளும் தெரிந்துள்ளதால், நேராகப் பிரதியிட்டுக் காண்போம்.',
           'n(A∪B∪C) = 100; n(A) = 85, n(B) = 40, n(C) = 20; n(A∩B) = 32, n(B∩C) = 13, n(A∩C) = 10',
-          '\\begin{aligned} n(A \\cup B \\cup C) &= 100 \\\\ n(A) = 85, &\\quad n(B) = 40, \\quad n(C) = 20 \\\\ n(A \\cap B) &= 32, \\quad n(B \\cap C) = 13 \\\\ n(A \\cap C) &= 10 \\end{aligned}'
+          '\\begin{gathered} n(A \\cup B \\cup C) = 100 \\\\ n(A) = 85,\\quad n(B) = 40 \\\\ n(C) = 20 \\\\ n(A \\cap B) = 32, \\\\ n(B \\cap C) = 13 \\\\ n(A \\cap C) = 10 \\end{gathered}'
         ),
         step(
           'Write the 3-set inclusion-exclusion identity and substitute all seven known numbers.',
           'மூன்று கணங்களுக்கான சேர்ப்பு-நீக்கல் சூத்திரத்தை எழுதி கொடுக்கப்பட்ட மதிப்புகளைப் பிரதியிடுக.',
           'n(A∪B∪C) = n(A)+n(B)+n(C) − n(A∩B) − n(B∩C) − n(A∩C) + n(A∩B∩C); 100 = 85 + 40 + 20 − 32 − 13 − 10 + n(A∩B∩C)',
-          '\\begin{aligned} &n(A \\cup B \\cup C) = n(A) + n(B) + n(C) \\\\ &\\quad - n(A \\cap B) - n(B \\cap C) - n(A \\cap C) \\\\ &\\quad + n(A \\cap B \\cap C) \\\\ &100 = 85 + 40 + 20 - 32 - 13 - 10 \\\\ &\\qquad + n(A \\cap B \\cap C) \\end{aligned}'
+          '\\begin{gathered} n(A \\cup B \\cup C) \\\\ = n(A) + n(B) + n(C) \\\\ - n(A \\cap B) - n(B \\cap C) \\\\ - n(A \\cap C) \\\\ + n(A \\cap B \\cap C) \\\\ 100 = 85 + 40 + 20 - 32 \\\\ - 13 - 10 \\\\ + n(A \\cap B \\cap C) \\end{gathered}'
         ),
         step(
           'Combine the positive terms (85 + 40 + 20 = 145) and the subtracted terms (32 + 13 + 10 = 55), simplify 145 − 55 = 90, and solve for n(A ∩ B ∩ C).',
           'கூட்டல் உறுப்புகளை (85 + 40 + 20 = 145) மற்றும் கழித்தல் உறுப்புகளை (32 + 13 + 10 = 55) சுருக்கி, 145 − 55 = 90 எனப் பெற்று n(A ∩ B ∩ C)-ஐக் காண்க.',
           '100 = 145 − 55 + n(A ∩ B ∩ C) = 90 + n(A ∩ B ∩ C) ⇒ n(A ∩ B ∩ C) = 10',
-          '\\begin{aligned} 100 &= 145 - 55 + n(A \\cap B \\cap C) \\\\ 100 &= 90 + n(A \\cap B \\cap C) \\\\ n(A \\cap B \\cap C) &= 100 - 90 = 10 \\end{aligned}'
+          '\\begin{gathered} 100 = 145 - 55 \\\\ + n(A \\cap B \\cap C) \\\\ 100 = 90 \\\\ + n(A \\cap B \\cap C) \\\\ n(A \\cap B \\cap C) \\\\ = 100 - 90 = 10 \\end{gathered}'
         ),
         step(
           'Understand Deeply — Independent Venn-Region Verification: Populate all 7 regions of the Venn diagram using n(A ∩ B ∩ C) = 10: A&B only = 32 − 10 = 22, B&C only = 13 − 10 = 3, A&C only = 10 − 10 = 0; Only A = 85 − 32 = 53, Only B = 40 − 35 = 5, Only C = 20 − 13 = 7. Every single region is ≥ 0, and their total is 53 + 5 + 7 + 22 + 3 + 0 + 10 = 100 ✓!',
@@ -2184,7 +2183,7 @@
       ],
       answer: '10 students speak all three languages.',
       answerTa: '10 மாணவர்கள் மூன்று மொழிகளையும் பேசுகிறார்கள்.',
-      answerLatex: '\\begin{gathered} n(A \\cap B \\cap C) = 10 \\\\ \\text{(students speaking all three languages)} \\end{gathered}',
+      answerLatex: '\\begin{gathered} n(A \\cap B \\cap C) = 10 \\\\ \\text{(students speaking all} \\\\ \\text{three languages)} \\end{gathered}',
       answerLatexTa: '\\begin{gathered} n(A \\cap B \\cap C) = 10 \\\\ \\text{(மூன்று மொழிகளும்} \\\\ \\text{பேசும் மாணவர்கள்)} \\end{gathered}'
     },
 
@@ -2197,7 +2196,7 @@
         ta: 'தெரியாத பகுதிகளைக் கொண்டு மூன்று கண இதழ் கணக்கெடுப்பு'
       },
       q: {
-        en: 'A survey was conducted among 200 magazine subscribers of three different magazines A, B and C. It was found that 75 members do not subscribe magazine A, 100 members do not subscribe magazine B, 50 members do not subscribe magazine C and 125 subscribe at least two of the three magazines. Find (i) Number of members who subscribe exactly two magazines. (ii) Number of members who subscribe only one magazine.',
+        en: 'A survey was conducted among 200 magazine subscribers of three different magazines A, B and C. It was found that 75 members do not subscribe magazine A, 100 members do not subscribe magazine B, 50 members do not subscribe magazine C and 125 subscribe atleast two of the three magazines. Find (i) Number of members who subscribe exactly two magazines. (ii) Number of members who subscribe only one magazine.',
         ta: 'A, B மற்றும் C என்ற மூன்று வெவ்வேறு வகையான இதழ்கள் வாங்கும் 200 சந்தாதாரர்களிடம் நடத்தப்பட்ட ஆய்வில், 75 நபர்கள் A என்ற இதழை வாங்குவதில்லை எனவும், 100 நபர்கள் B என்ற இதழை வாங்குவதில்லை எனவும், 50 நபர்கள் C என்ற இதழை வாங்குவதில்லை எனவும், 125 நபர்கள் குறைந்தது இரண்டு இதழ்களாவது வாங்குவதாகவும் கண்டறியப்பட்டது. அதில், (i) சரியாக இரண்டு இதழ்களை வாங்கும் சந்தாதாரர்களின் எண்ணிக்கை, (ii) ஒரே ஓர் இதழை மட்டும் வாங்கும் சந்தாதாரர்களின் எண்ணிக்கை ஆகியவற்றைக் காண்க.'
       },
       diagram: { kind: 'venn', example: '1.35' },
@@ -2237,7 +2236,7 @@
           '(ii) Subscribers of only one magazine = a + b + c: All 200 magazine subscribers belong to either "only one" (a + b + c) or "at least two" (x + y + z + r = 125). Subtract 125 from 200.',
           '(ii) ஒரே ஓர் இதழை மட்டும் வாங்கும் சந்தாதாரர்கள் = a + b + c: மொத்த 200 சந்தாதாரர்களும் "ஒன்று மட்டும்" (a + b + c) அல்லது "குறைந்தது இரண்டு" (125) ஆகியவற்றில் அடங்குவர்.',
           '(a + b + c) + (x + y + z + r) = 200 ⇒ a + b + c = 200 − 125 = 75',
-          '\\begin{aligned} (a + b + c) + (x + y + z + r) &= 200 \\\\ a + b + c + 125 &= 200 \\\\ a + b + c &= 75 \\end{aligned}'
+          '\\begin{gathered} (a + b + c) \\\\ + (x + y + z + r) = 200 \\\\ a + b + c + 125 = 200 \\\\ a + b + c = 75 \\end{gathered}'
         ),
         step(
           'Understand Deeply — Independent Verification (Total Subscriptions Balance!): Count total magazine subscriptions in two independent ways! Way 1 (by magazine): n(A) + n(B) + n(C) = 125 + 100 + 150 = 375 subscriptions. Way 2 (by subscriber type): 1 × (only one) + 2 × (exactly two) + 3 × (all three) = 1(75) + 2(75) + 3(50) = 75 + 150 + 150 = 375 ✓! And total subscribers = 75 + 75 + 50 = 200 ✓!',
@@ -2254,8 +2253,8 @@
       ],
       answer: '(i) Exactly two magazines = 75; (ii) Only one magazine = 75.',
       answerTa: '(i) சரியாக இரண்டு இதழ்கள் = 75; (ii) ஒரே ஓர் இதழ் மட்டும் = 75.',
-      answerLatex: '\\begin{aligned} \\text{(i) Exactly two magazines} &= 75 \\\\ \\text{(ii) Only one magazine} &= 75 \\end{aligned}',
-      answerLatexTa: '\\begin{aligned} \\text{(i) சரியாக இரண்டு இதழ்கள்} &= 75 \\\\ \\text{(ii) ஒரே ஓர் இதழ் மட்டும்} &= 75 \\end{aligned}'
+      answerLatex: '\\begin{gathered} \\text{(i) Exactly two} = 75 \\\\ \\text{(ii) Exactly one} = 75 \\end{gathered}',
+      answerLatexTa: '\\begin{gathered} \\text{(i) சரியாக இரண்டு} = 75 \\\\ \\text{(ii) ஒன்று மட்டும்} = 75 \\end{gathered}'
     }
   ];
 

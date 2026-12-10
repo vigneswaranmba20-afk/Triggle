@@ -8,6 +8,8 @@ const vm = require('node:vm');
 
 const ROOT = path.resolve(__dirname, '../..');
 const SITE = path.join(ROOT, 'site');
+const sourceEvidence = require('../data/textbook-fidelity/g9-ch1-worked-examples-2025.json');
+const textbookLibrary = require('../../docs/reference-library/2025-user-textbook-manifest.json');
 
 function loadKaTeX() {
   const ctx = { window: {}, globalThis: {} };
@@ -50,6 +52,14 @@ const ch1Examples = allG9.filter((it) => it.chapter === 1 && it.kind === 'textbo
 
 // 1. Canonical Inventory & Textbook Fidelity
 assert.equal(ch1Examples.length, 35, 'Expected exactly 35 canonical 2025 worked examples in Grade 9 Chapter 1');
+assert.equal(sourceEvidence.edition, '2025 revised');
+assert.equal(sourceEvidence.tamilEditorial, 'pending');
+assert.equal(sourceEvidence.items.length, ch1Examples.length);
+for (const lang of ['en', 'ta']) {
+  const book = textbookLibrary.books.find(({ grade, medium }) => grade === 9 && medium === lang);
+  assert.match(sourceEvidence.source[lang].driveId, /^[\w-]{20,}$/);
+  assert.equal(sourceEvidence.source[lang].sha256, book.sha256);
+}
 
 const EXPLICIT_ROMAN_SUBPARTS = {
   1: 5, 2: 2, 6: 2, 14: 2, 17: 7, 18: 3, 19: 2, 30: 3, 31: 3, 32: 2, 33: 2, 35: 2,
@@ -88,6 +98,18 @@ ch1Examples.forEach((item, idx) => {
     `${item.id} Drive sourceUrl`
   );
   assert.ok(['easy', 'medium', 'difficult'].includes(item.difficulty?.level), `${item.id} valid difficulty`);
+  const evidence = sourceEvidence.items[idx];
+  assert.equal(evidence.id, item.id);
+  assert.equal(evidence.exampleNumber, `1.${n}`);
+  for (const lang of ['en', 'ta']) {
+    assert.equal(item.q[lang], evidence.textbookPrompt[lang], `${item.id} ${lang} textbook prompt`);
+    const { printed, pdf } = evidence.sourcePages[lang];
+    assert.equal(printed + 6, pdf);
+    const medium = lang === 'en' ? 'English' : 'Tamil';
+    assert.ok(item.reference.includes(`${medium} printed p. ${printed} / PDF p. ${pdf}`));
+    const parts = [...item.q[lang].matchAll(/\((i|ii|iii|iv|v|vi|vii)\)/g)].map(match => match[1]);
+    assert.deepEqual(parts, evidence.subparts, `${item.id} ${lang} textbook subparts`);
+  }
 
   // Explicit subpart accounting
   const expectedRom = EXPLICIT_ROMAN_SUBPARTS[n] || 0;
@@ -121,6 +143,8 @@ ch1Examples.forEach((item, idx) => {
   if (item.questionMath) {
     for (const lang of ['en', 'ta']) {
       assert.ok(Array.isArray(item.questionMath[lang]), `${item.id} questionMath.${lang} must be array`);
+      const renderedPrompt = item.questionMath[lang].map(segment => segment.fallback ?? segment).join('');
+      assert.equal(renderedPrompt, evidence.textbookPrompt[lang], `${item.id} ${lang} formatted prompt`);
       item.questionMath[lang].forEach((seg, si) => {
         if (typeof seg === 'object') {
           checkLatex(seg.latex, Boolean(seg.display), `${item.id} questionMath.${lang}[${si}]`);

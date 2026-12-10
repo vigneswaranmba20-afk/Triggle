@@ -118,3 +118,11 @@ Stored under `docs/curriculum/grade-9/socrates/screenshots/ch1-examples/`:
 | **Example 1.25** (EN, 320px) | `c9-1-example-1-25-en-320-before.png` | `c9-1-example-1-25-en-320-after.png` | Single panel → 5-panel De Morgan complementation proof at 320px with zero overflow |
 | **Example 1.33** (EN, 412px) | `c9-1-example-1-33-en-412-before.png` | `c9-1-example-1-33-en-412-after.png` | Slash fractions → stacked `\dfrac` KaTeX prompt + SOCRATES 3-set Venn + independent 3-set formula verification |
 | **Example 1.35** (TA, 390px) | `c9-1-example-1-35-ta-390-before.png` | `c9-1-example-1-35-ta-390-after.png` | Colliding `r = 50` & raw English `75 members` in Tamil answer → clean center lens `r`, Tamil KaTeX answer, subscription-balance proof |
+
+## Independent release review
+
+Both 2025 PDF files matched the reference library SHA-256 checksums. The question comparison used the rendered source pages for all 35 examples and 58 question tasks. The verified bilingual prompts, subpart lists and page locators are recorded in [the source evidence file](../../../../site/data/textbook-fidelity/g9-ch1-worked-examples-2025.json). The browser test compares the rendered prompt with this evidence in both languages.
+
+The review corrected prompt transcription differences, the disjointness justification in Example 1.18, and the counterexample notation in Example 1.23. Long equations were split across lines for mobile reading. The browser sweep covers both languages at 320, 360, 390 and 412 px, for 280 example views and 176 SVG geometry checks. Diagram changes clarify the Tamil cardinality caption and place region labels clear of circle and frame outlines.
+
+The existing difficulty records and examination metadata were preserved. Formal Tamil teacher review remains pending.

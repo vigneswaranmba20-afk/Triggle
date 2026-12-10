@@ -6,13 +6,16 @@ const fs = require('node:fs');
 const http = require('node:http');
 const path = require('node:path');
 const { chromium } = require('playwright');
+const sourceEvidence = require('../data/textbook-fidelity/g9-ch1-worked-examples-2025.json');
 
 const SITE_DIR = path.resolve(__dirname, '..');
 const VIEWPORTS = [
   { width: 320, height: 740 },
+  { width: 360, height: 800 },
   { width: 390, height: 844 },
   { width: 412, height: 915 },
 ];
+const MODAL_VIEWPORT = VIEWPORTS.find(({ width }) => width === 390);
 const DIAGRAM_NUMS = new Set([6, 8, 10, 11, 12, 14, 15, 16, 17, 18, 22, 23, 25, 27, 28, 29, 30, 31, 32, 33, 34, 35]);
 
 const MIME = {
@@ -57,7 +60,13 @@ async function auditCurrentView(page, expectDiagram) {
     const mathFallbacks = document.querySelectorAll('.math-fallback').length;
     const pageOverflow = document.documentElement.scrollWidth - window.innerWidth;
     const qEl = document.getElementById('questionText');
-    const qText = (qEl && qEl.textContent || '').trim();
+    const prompt = qEl.cloneNode(true);
+    // The worked example can display a separate teaching table after the stem.
+    prompt.querySelector('.triggle-table-wrap')?.remove();
+    for (const el of prompt.querySelectorAll('[data-math-fallback]')) {
+      el.replaceWith(el.dataset.mathFallback);
+    }
+    const qText = prompt.textContent.trim();
     const qRightOverflow = qEl ? (qEl.getBoundingClientRect().right - window.innerWidth) : 0;
 
     // Check scrollable formulas for keyboard focusability
@@ -66,7 +75,7 @@ async function auditCurrentView(page, expectDiagram) {
     for (const el of document.querySelectorAll('.triggle-tex')) {
       const dx = el.scrollWidth - el.clientWidth;
       if (dx > 2) {
-        scrollingTex.push(Math.round(dx));
+        scrollingTex.push({ text: el.dataset.mathFallback, dx: Math.round(dx) });
         if (el.tabIndex !== 0) {
           unfocusableScroll.push({ text: (el.textContent || '').slice(0, 40), dx: Math.round(dx), tabIndex: el.tabIndex });
         }
@@ -136,10 +145,10 @@ async function auditCurrentView(page, expectDiagram) {
       katexErrors,
       mathFallbacks,
       pageOverflow,
-      qLen: qText.length,
+      qText,
       qRightOverflow: Math.round(qRightOverflow),
       unfocusableScroll,
-      scrollingTexCount: scrollingTex.length,
+      scrollingTex,
       deepOpen,
       deepSteps,
       svgInfo,
@@ -151,7 +160,8 @@ async function auditCurrentView(page, expectDiagram) {
   const { server, baseUrl } = await startServer();
   const defaultExe = chromium.executablePath();
   const fallbackExe = '/opt/ms-playwright/chromium-1255/chrome-linux64/chrome';
-  const executablePath = fs.existsSync(defaultExe) ? defaultExe : (fs.existsSync(fallbackExe) ? fallbackExe : undefined);
+  const executablePath = process.env.CHROMIUM_PATH ||
+    (fs.existsSync(defaultExe) ? defaultExe : (fs.existsSync(fallbackExe) ? fallbackExe : undefined));
   const browser = await chromium.launch({ headless: true, executablePath });
   const errors = [];
   const findings = [];
@@ -166,7 +176,7 @@ async function auditCurrentView(page, expectDiagram) {
       if (msg.type() === 'error') errors.push(`console.error: ${msg.text()}`);
     });
 
-    // 1. Exhaustive audit of ALL 35 worked examples across 320px, 390px, 412px in EN and TA
+    // 1. Exhaustive audit of all 35 worked examples at each mobile width in EN and TA
     for (let n = 1; n <= 35; n++) {
       const id = `c9-1-example-1-${n}`;
       const expectDiagram = DIAGRAM_NUMS.has(n);
@@ -184,6 +194,7 @@ async function auditCurrentView(page, expectDiagram) {
 
       for (const lang of ['en', 'ta']) {
         await page.locator(lang === 'en' ? '#langEn' : '#langTa').click();
+        await page.evaluate(() => document.fonts.ready);
         // Ensure Understand Deeply stays expanded after language toggle
         if ((await page.locator('#workedExampleDeep').getAttribute('open')) === null) {
           await page.locator('#workedExampleDeepLabel').click();
@@ -199,12 +210,10 @@ async function auditCurrentView(page, expectDiagram) {
           assert.equal(res.katexErrors, 0, `${id} [${lang} ${vp.width}px] katex errors`);
           assert.equal(res.mathFallbacks, 0, `${id} [${lang} ${vp.width}px] math fallback rendered`);
           assert.ok(res.pageOverflow <= 1, `${id} [${lang} ${vp.width}px] horizontal page overflow: +${res.pageOverflow}px`);
-          assert.ok(res.qLen > 12, `${id} [${lang} ${vp.width}px] question text too short (${res.qLen})`);
+          assert.equal(res.qText, sourceEvidence.items[n - 1].textbookPrompt[lang], `${id} [${lang}] textbook prompt`);
           assert.ok(res.qRightOverflow <= 2, `${id} [${lang} ${vp.width}px] #questionText overflow: +${res.qRightOverflow}px`);
           assert.equal(res.unfocusableScroll.length, 0, `${id} [${lang} ${vp.width}px] unfocusable scrollable formulas: ${JSON.stringify(res.unfocusableScroll)}`);
-          if (vp.width >= 390) {
-            assert.equal(res.scrollingTexCount, 0, `${id} [${lang} ${vp.width}px] expected 0 horizontally scrolling formulas at ${vp.width}px`);
-          }
+          assert.deepEqual(res.scrollingTex, [], `${id} [${lang} ${vp.width}px] horizontally scrolling formulas`);
           assert.ok(res.deepOpen && res.deepSteps >= 1, `${id} [${lang} ${vp.width}px] Understand Deeply missing/collapsed`);
 
           if (expectDiagram) {
@@ -230,7 +239,7 @@ async function auditCurrentView(page, expectDiagram) {
     );
 
     // 2. Fullscreen diagram dialog (#figureDialog) check on representative complex SVGs
-    await page.setViewportSize(VIEWPORTS[1]);
+    await page.setViewportSize(MODAL_VIEWPORT);
     for (const n of [16, 18, 22, 23, 25, 35]) {
       const id = `c9-1-example-1-${n}`;
       await page.goto(`${baseUrl}/index.html?class=9&question=${id}`, { waitUntil: 'domcontentloaded' });
@@ -290,7 +299,7 @@ async function auditCurrentView(page, expectDiagram) {
     await context.close();
 
     // 4. Offline compatibility via Service Worker in a dedicated context
-    const swContext = await browser.newContext({ viewport: VIEWPORTS[1] });
+    const swContext = await browser.newContext({ viewport: MODAL_VIEWPORT });
     const swPage = await swContext.newPage();
     swPage.on('pageerror', (err) => errors.push(`offline-pageerror: ${err.message}`));
     await swPage.goto(`${baseUrl}/index.html?class=9&question=c9-1-example-1-22`, { waitUntil: 'domcontentloaded' });
@@ -313,7 +322,7 @@ async function auditCurrentView(page, expectDiagram) {
 
     assert.deepEqual(errors, [], `Runtime console/page errors: ${errors.join('; ')}`);
     console.log(
-      `PASS Grade 9 Ch 1 SOCRATES browser suite: 35/35 examples × 3 viewports (320/390/412px) × 2 languages = ${viewportChecks} viewport checks, ${diagramGeometryChecks} SVG bounding/collision checks (0 overlaps, 0 clips), 6 fullscreen modal checks, navigation/progress persistence & offline SW verified.`
+      `PASS Grade 9 Ch 1 SOCRATES browser suite: 35/35 examples × 4 viewports (320/360/390/412px) × 2 languages = ${viewportChecks} viewport checks, ${diagramGeometryChecks} SVG bounding/collision checks (0 overlaps, 0 clips), 6 fullscreen modal checks, navigation/progress persistence & offline SW verified.`
     );
   } finally {
     await browser.close();

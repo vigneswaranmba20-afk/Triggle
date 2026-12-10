@@ -137,7 +137,7 @@
       body += sText(cxB, 42, rightLabel, 'venn-label', SOC.wine);
       body += sLines(cxA, cy, leftLines, 20);
       body += sLines(cxB, cy, rightLines, 20);
-      if (disjointNote) body += sText(190, cy, disjointNote, 'venn-sm', SOC.gold);
+      if (disjointNote) body += sText(190, 184, disjointNote, 'venn-sm', SOC.gold);
     } else {
       const cxA = 148, cxB = 232, r = 64;
       const defs = shadeMode !== 'none' ? `<defs>${twoSetMask(uid, fx, fy, fw, fh, cxA, cxB, cy, r, shadeMode)}</defs>` : '';
@@ -149,7 +149,7 @@
       }
       body += `<circle cx="${cxA}" cy="${cy}" r="${r}" fill="none" stroke="${SOC.jade}" stroke-width="2.4"/>`;
       body += `<circle cx="${cxB}" cy="${cy}" r="${r}" fill="none" stroke="${SOC.wine}" stroke-width="2.4"/>`;
-      if (showU) body += sText(348, 30, uLabel, 'venn-u');
+      if (showU) body += sText(uLabel === 'U' ? 348 : 330, 30, uLabel, 'venn-u');
       body += sText(82, 42, leftLabel, 'venn-label', SOC.jade);
       body += sText(298, 42, rightLabel, 'venn-label', SOC.wine);
       body += sLines(120, cy, leftLines, 20);
@@ -674,7 +674,7 @@
       };
     }
     if (id === 'c9-1-example-1-28') {
-      const title = ta ? 'ஆதி எண்கள் வென்படம்: n(U) = 63, n(A ∩ B) = 6' : 'Cardinality Venn diagram: n(U) = 63, n(A ∩ B) = 6';
+      const title = ta ? 'கணங்களின் ஆதி எண்களைக் காட்டும் வென்படம்: n(U) = 63, n(A ∩ B) = 6' : 'Cardinality Venn diagram: n(U) = 63, n(A ∩ B) = 6';
       const desc = ta
         ? 'U(63)-இல் A மட்டும் 30, A ∩ B = 6, B மட்டும் 4, இரு வட்டங்களுக்கும் வெளியே 23 (மொத்தம் 30 + 6 + 4 + 23 = 63).'
         : 'Inside U(63): A only = 30, highlighted overlap A ∩ B = 6, B only = 4, and outside both = 23 (sum = 63).';
@@ -711,7 +711,7 @@
       return {
         html: socratesTwoSetVenn(title, desc, {
           showU: false, leftLabel: 'H (300)', rightLabel: 'C (250)',
-          leftLines: ['300 − 110', '= 190'], midLines: ['110'], rightLines: ['250 − 110', '= 140'],
+          leftLines: ['190'], midLines: ['110'], rightLines: ['140'],
           shadeMode: 'inter', shadeFill: SOC.goldFill,
           footer: 'n(H ∪ C) = 190 + 110 + 140 = 440'
         }),
