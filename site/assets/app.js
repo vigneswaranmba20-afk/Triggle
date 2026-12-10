@@ -664,8 +664,9 @@
   if(socratesRecord){
    socrates.mount({record:socratesRecord,region:$('stepsRegion'),list:$('stepsList'),lang,steps:all,
     buildStep,appendAnswer:rows=>appendFinalStep(rows,socratesRecord.answerMath?answerMath?.fallback||localizedAnswer:localizedAnswer),onModeChange:()=>{
-     prepareLessonMath();
      window.dispatchEvent(new CustomEvent('triggle:solutionchange',{detail:{item:current,lang,grade}}));
+     lessonMathObserver?.disconnect();
+     observeLessonMath();
     }});
    return;
   }
