@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="360" height="250" role="img" aria-label="Two paths from time through x and y">
+<rect width="360" height="250" rx="8" fill="#fff"/>
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#3D4546"/></marker></defs>
+<rect x="118" y="9" width="124" height="36" rx="7" fill="#EDF5F1" stroke="#166353" stroke-width="1.8"/>
+<text x="180" y="33" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="17" fill="#166353">u(x, y)</text>
+<line x1="144" y1="45" x2="90" y2="86" stroke="#3D4546" stroke-width="1.6" marker-end="url(#arr)"/>
+<line x1="216" y1="45" x2="270" y2="86" stroke="#3D4546" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="75" y="59" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="15" fill="#792D40">∂u/∂x</text>
+<text x="285" y="59" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="15" fill="#792D40">∂u/∂y</text>
+<circle cx="83" cy="103" r="18" stroke="#166353" stroke-width="1.8" fill="#EDF5F1"/>
+<text x="83" y="109" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="17" fill="#166353">x</text>
+<circle cx="277" cy="103" r="18" stroke="#166353" stroke-width="1.8" fill="#EDF5F1"/>
+<text x="277" y="109" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="17" fill="#166353">y</text>
+<line x1="95" y1="117" x2="168" y2="183" stroke="#3D4546" stroke-width="1.6" marker-end="url(#arr)"/>
+<line x1="265" y1="117" x2="192" y2="183" stroke="#3D4546" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="92" y="151" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="15" fill="#936324">dx/dt</text>
+<text x="270" y="151" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="15" fill="#936324">dy/dt</text>
+<circle cx="180" cy="200" r="18" stroke="#936324" stroke-width="1.8" fill="#F8F4EA"/>
+<text x="180" y="206" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="17" fill="#936324">t</text>
+<text x="180" y="238" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="14" fill="#3D4546">Add both paths</text>
+</svg>
