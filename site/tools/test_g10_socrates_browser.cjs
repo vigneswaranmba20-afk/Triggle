@@ -11,7 +11,7 @@ const pilot = [
 ];
 const mobileWidths = [320, 360, 390, 412];
 const figureRoutes = new Set([
-  'c10-1-example-1-10', 'c10-8-ex8-4-q6',
+  'c10-1-example-1-10', 'c10-7-ex7-1-q10', 'c10-8-ex8-4-q6',
   'c10-8-example-8-17', 'c10-8-example-8-22', 'c10-8-example-8-24'
 ]);
 

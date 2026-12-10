@@ -112,3 +112,14 @@ Example 1.5's canonical prompt spells out the sets and arrows that the printed p
 The original arrow diagrams for Examples 1.5, 1.6, 1.8 and 1.13 and horizontal-test schematic for Example 1.12 are preserved. The deterministic check independently reads the arrows from the existing SVG and checks the count or monotonic direction of the relevant curve intersections. The 19-example review checked 144 localized KaTeX displays. Exact ECHO totals apply to Examples 1.15, 1.19, 1.21 and 1.22. The tag on Example 1.8 matches only the printed part (i). The full grouped route continues to use suggested marks.
 
 Chapter 1 now has bilingual overlays for all 98 existing routes, covering 24 worked examples and 74 exercise routes. Those exercise routes cover the 122 printed Chapter 1 tasks. Full browser checks of the expanded cohort, pending literal prompt differences, and independent human Tamil editorial review remain open.
+
+## Tamil worked-math and browser follow-up
+
+The 320 px Chromium sweep opened every Chapter 1 route in English and Tamil and exercised both modes. It found no page-width, mark-total, final-answer-presence or diagram-dialog errors. The Tamil language check exposed 14 final-answer regions flagged as English because the legacy language heuristic interpreted Roman subpart labels and unit abbreviations as English prose. The initial sweep also found Exercise 1.4 Q1 depended entirely on verbal graph classifications in Tamil.
+
+- Localized the structured Tamil left- and right-hand-side labels and conclusion text on six Exercise 1.1 routes. Independently reversed the label substitutions and compared the resulting LaTeX to the existing displayed mathematics. The expressions and operands match.
+- Added explicitly localized Tamil final-answer fallbacks for fourteen routes. Preserved the numerical results, subpart ordering and units. The reader uses the displayed SOCRATES fallback to determine the answer's language.
+- Added meaningful symbolic criteria to the four Ex. 1.4 Q1 graph-classification stages. The statements express repeat heights at one input, uniqueness at each input, and the nonvertical straight-line case. The prompt and figure are preserved.
+- Reran all five Exercise 1.2–Unit 1 checks and the 19-example extension check against the localized snapshot. Strict KaTeX passed for all changed displays.
+- Removed 19 verbatim duplicate example definitions. The module contains exactly 98 literal record keys and resolves to the same 98 route IDs. The intended improvements now take effect on all 21 targeted routes.
+- Reran all 21 targeted routes with the immutable final module in Chromium at 320 px. Both languages and modes passed the answer-presence, mode, marks, language metadata, localized formula text, page overflow and vertical formula scrollbar checks.

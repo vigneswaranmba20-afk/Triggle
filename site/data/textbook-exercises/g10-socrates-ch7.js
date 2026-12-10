@@ -438,5 +438,190 @@ window.TriggleG10SocratesChapter7 = {
     },
     historicalMarks: 1,
     stages: [{ indexes: [0, 1, 2], marks: 1, title: { en: "Find the volume ratio in the given order", ta: "கொடுக்கப்பட்ட வரிசையில் கனஅளவு விகிதத்தைக் காணுதல்" } }]
+  },
+  'c10-7-ex7-1-q1': {
+    understand: { en: "The ratio compares radius with height. Both dimensions have the same unknown positive scale.", ta: "விகிதம் ஆரத்தையும் உயரத்தையும் ஒப்பிடுகிறது. இரு அளவுகளுக்கும் ஒரே நேர்ம அளவுக்காரணி உள்ளது." },
+    plan: { en: "Write the dimensions as five and seven times a common factor. Use the cylinder wall area to obtain the square of that factor and choose the positive root.", ta: "அளவுகளை ஒரே காரணியின் ஐந்து மற்றும் ஏழு மடங்காக எழுதுக. உருளையின் வளைபரப்பைப் பயன்படுத்திக் காரணியின் வர்க்கத்தைக் கண்டு நேர்ம வர்க்கமூலத்தை எடுக்கவும்." },
+    verify: { en: "The ratio 25:35 reduces to 5:7. Using π as 22/7, the circumference is 1100/7 cm, and multiplying by 35 gives 5500 square centimetres.", ta: "25:35 என்ற விகிதம் 5:7 ஆகச் சுருங்குகிறது. π-க்கு 22/7 எடுத்தால் சுற்றளவு 1100/7 செ.மீ. அதை 35-ஆல் பெருக்கினால் 5500 சதுர செ.மீ கிடைக்கும்." },
+    historicalMarks: 5,
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Represent the dimensions with a common factor.", "ta": "பொதுக் காரணியால் அளவுகளைக் குறிக்கவும்."}}, {"indexes": [1, 2], "marks": 2}, {"indexes": [3], "marks": 2}]
+  },
+  'c10-7-ex7-1-q2': {
+    understand: { en: "The total area includes the curved wall and two identical circular ends. Only the wall is five sixths of the total.", ta: "மொத்தப் பரப்பில் வளைந்த பக்கமும் சமமான இரு வட்ட முனைகளும் உள்ளன. வளைந்த பக்கம் மட்டும் மொத்தத்தில் ஆறில் ஐந்து பங்கு." },
+    plan: { en: "Subtract the wall area from the total and divide the remainder equally between the ends. Find the radius from one end, then use the wall area to find the height.", ta: "மொத்தத்திலிருந்து வளைபரப்பைக் கழித்து மீதியை இரு முனைகளுக்கும் சமமாகப் பிரிக்கவும். ஒரு முனைப் பரப்பிலிருந்து ஆரத்தையும் வளைபரப்பிலிருந்து உயரத்தையும் காண்க." },
+    verify: { en: "The radius gives a circumference of 44 cm. Unrolling the wall makes a 44 by 35 rectangle of area 1540. The two 154-square-centimetre ends restore the total 1848.", ta: "ஆரம் 44 செ.மீ சுற்றளவைத் தருகிறது. வளைந்த பக்கத்தை விரித்தால் 44 × 35 செவ்வகமாகி பரப்பு 1540. தலா 154 சதுர செ.மீ கொண்ட இரு முனைகளையும் சேர்த்தால் மொத்தம் 1848." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Calculate the area of the curved wall.", "ta": "வளைந்த பக்கத்தின் பரப்பைக் கணக்கிடவும்."}}, {"indexes": [1, 2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-7-ex7-1-q3': {
+    understand: { en: "The thickness is radial, so subtract it from the outside radius. The exposed surfaces include two curved walls and two ring-shaped ends.", ta: "தடிமன் ஆரத் திசையில் உள்ளதால் அதை வெளி ஆரத்திலிருந்து கழிக்கவும். வெளிப்பட்ட பரப்புகளில் இரு வளைந்த பக்கங்களும் இரு வளைய முனைகளும் அடங்கும்." },
+    plan: { en: "Add the outer and inner curved areas and the two annuli. Factor the sum before using 22/7 for π.", ta: "வெளி, உள் வளைபரப்புகளையும் இரு வட்ட வளையங்களையும் கூட்டுக. π-க்கு 22/7 பிரதியிடுவதற்கு முன் கூடுதலைக் காரணிப்படுத்துக." },
+    verify: { en: "The outer and inner walls contribute 416π and 312π. The two end rings together add 224π, giving 952π square centimetres.", ta: "வெளி மற்றும் உள் வளைந்த பக்கங்களின் பரப்புகள் 416π, 312π. இரு முனை வளையங்களின் மொத்தம் 224π. ஆகவே 952π சதுர செ.மீ கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Recover the inner radius from the wall thickness.", "ta": "சுவர்த் தடிமனிலிருந்து உள் ஆரத்தைக் காண்க."}}, {"indexes": [1, 2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-7-ex7-1-q4': {
+    understand: { en: "Each axis of rotation becomes a cone height. The other perpendicular leg becomes its radius, and the hypotenuse is the common slant height.", ta: "ஒவ்வொரு சுழற்சி அச்சும் கூம்பின் உயரமாகும். மற்ற செங்குத்துப் பக்கம் அதன் ஆரம். கர்ணம் இரு கூம்புகளுக்கும் பொது சாயுயரம்." },
+    plan: { en: "Use Pythagoras to obtain PQ. Then calculate the lateral areas for rotations about QR and PQ in that order.", ta: "பிதாகரஸ் தேற்றத்தால் PQ-ஐக் காண்க. பின்னர் QR, PQ ஆகியவற்றைச் சுற்றிச் சுழலும்போது கிடைக்கும் கூம்புகளின் வளைபரப்புகளை அதே வரிசையில் கணக்கிடுக." },
+    verify: { en: "The factor π times 20 is common to the two areas, so their ratio is the ratio 12:16 of their radii.", ta: "π மற்றும் 20 ஆகியவற்றின் பெருக்கல் இரு பரப்புகளுக்கும் பொதுக்காரணி. எனவே அவற்றின் விகிதம் ஆரங்களின் 12:16 என்ற விகிதமே." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Find the missing perpendicular side of the triangle.", "ta": "முக்கோணத்தின் தெரியாத செங்குத்துப் பக்கத்தைக் காண்க."}}, {"indexes": [1, 2], "marks": 1}, {"indexes": [3, 4], "marks": 2}]
+  },
+  'c10-7-ex7-1-q5': {
+    understand: { en: "The floor area belongs to the circular base. The given 19 m is the slanted side from the rim to the apex.", ta: "தரைப் பரப்பு வட்ட அடிக்கு உரியது. கொடுக்கப்பட்ட 19 மீ என்பது விளிம்பிலிருந்து உச்சிவரையிலான சாயுயரம்." },
+    plan: { en: "Multiply the allowance per person by four, then find the squared radius. Use the right triangle through the axis to find perpendicular height.", ta: "ஒருவருக்கான பரப்பை நான்கால் பெருக்கி ஆரத்தின் வர்க்கத்தைக் காண்க. அச்சு வழியாக உள்ள செங்கோண முக்கோணத்தால் செங்குத்து உயரத்தைக் காண்க." },
+    verify: { en: "Adding the derived squared height 333 to the squared radius 28 gives 361, the square of the stated slant height 19.", ta: "பெற்ற உயரத்தின் வர்க்கம் 333 உடன் ஆரத்தின் வர்க்கம் 28-ஐக் கூட்டினால் கொடுக்கப்பட்ட சாயுயரம் 19-இன் வர்க்கம் 361 கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Find the combined floor area for four people.", "ta": "நான்கு நபர்களுக்குத் தேவையான மொத்தத் தரைப்பரப்பைக் காண்க."}}, {"indexes": [1], "marks": 1}, {"indexes": [2, 3], "marks": 2}]
+  },
+  'c10-7-ex7-1-q6': {
+    understand: { en: "The caps use paper for the curved side of each cone. The supplied dimensions are the radius and perpendicular height.", ta: "ஒவ்வொரு தொப்பிக்கும் கூம்பின் வளைந்த பக்கத்திற்குக் காகிதம் தேவை. கொடுக்கப்பட்டவை ஆரமும் செங்குத்து உயரமும் ஆகும்." },
+    plan: { en: "Find the slant height using Pythagoras. Calculate one cap's curved area and divide the total sheet area by it, using the textbook area model.", ta: "பிதாகரஸ் தேற்றத்தால் சாயுயரத்தைக் காண்க. ஒரு தொப்பியின் வளைபரப்பைக் கணக்கிட்டுப் பாடநூலின் பரப்பு மாதிரியின்படி மொத்தத் தாள் பரப்பை அதனால் வகுக்கவும்." },
+    verify: { en: "At π = 22/7, multiplying the lateral area 65π by 28 gives exactly 5720 square centimetres in the idealized model.", ta: "π = 22/7 எனில் 65π என்ற வளைபரப்பை 28-ஆல் பெருக்கும்போது பரப்பு மாதிரியில் சரியாக 5720 சதுர செ.மீ கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Find the slant height of one cap.", "ta": "ஒரு தொப்பியின் சாயுயரத்தைக் காண்க."}}, {"indexes": [1], "marks": 1}, {"indexes": [2, 3], "marks": 2}]
+  },
+  'c10-7-ex7-1-q7': {
+    understand: { en: "The radii are in the ratio 1:3. The common height is three times the smaller radius, which equals the larger radius.", ta: "ஆரங்கள் 1:3 என்ற விகிதத்தில் உள்ளன. பொதுவான உயரம் சிறிய ஆரத்தின் மும்மடங்கு, அதாவது பெரிய ஆரத்திற்குச் சமம்." },
+    plan: { en: "Use a single positive parameter for both radii. Compute the slant heights separately and compare the products of radius and slant height.", ta: "இரு ஆரங்களுக்கும் ஒரே நேர்ம மாறியைப் பயன்படுத்துக. சாயுயரங்களைத் தனித்தனியாகக் கணக்கிட்டு ஆரம், சாயுயரம் ஆகியவற்றின் பெருக்கல்களை ஒப்பிடுக." },
+    verify: { en: "Take the smaller radius to be one unit. The heights are both three, so the radius–slant products are √10 and 9√2. Their ratio reduces to √5:9.", ta: "சிறிய ஆரத்தை ஓர் அலகாகக் கொள்க. உயரங்கள் இரண்டும் மூன்று. அதனால் ஆரம், சாயுயரம் ஆகியவற்றின் பெருக்கல்கள் √10, 9√2. அவற்றின் விகிதம் √5:9 ஆகச் சுருங்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Express both radii and the common height with one parameter.", "ta": "இரு ஆரங்களையும் பொது உயரத்தையும் ஒரே மாறியால் எழுதுக."}}, {"indexes": [1, 2], "marks": 2}, {"indexes": [3, 4], "marks": 1}]
+  },
+  'c10-7-ex7-1-q8': {
+    understand: { en: "A 25 percent radius increase multiplies the radius by five fourths. The surface area depends on its square.", ta: "ஆரம் 25 சதவீதம் அதிகரித்தால் ஆரம் நான்கில் ஐந்து மடங்காகும். பரப்பளவு ஆரத்தின் வர்க்கத்தைப் பொறுத்தது." },
+    plan: { en: "Square the radius factor to find the ratio of new to original area. Remove the original whole and convert the extra fraction to a percentage.", ta: "ஆரக் காரணியை வர்க்கப்படுத்திப் புதிய மற்றும் தொடக்கப் பரப்புகளின் விகிதத்தைப் பெறுக. தொடக்க முழுமையைக் கழித்து கூடுதல் பின்னத்தைச் சதவீதமாக மாற்றுக." },
+    verify: { en: "Testing radii 4 and 5 makes their areas proportional to 16 and 25. The extra 9 relative to the original 16 is 56.25 percent.", ta: "ஆரங்கள் 4, 5 எனச் சோதித்தால் பரப்புகள் 16, 25-க்கு நேர்விகிதத்தில் அமையும். தொடக்க 16-க்கு ஒப்பான கூடுதல் 9 என்பது 56.25 சதவீதம்." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Record the area formula and the new radius factor.", "ta": "பரப்பளவுச் சூத்திரத்தையும் புதிய ஆரக் காரணியையும் எழுதுக."}}, {"indexes": [2], "marks": 1}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-7-ex7-1-q9': {
+    understand: { en: "Halve each diameter to obtain the corresponding radius. Painting all over includes the inner and outer bowls and the flat ring at the rim.", ta: "ஒவ்வொரு விட்டத்தையும் பாதியாக்கி அதற்குரிய ஆரத்தைப் பெறுக. முழுமையாகப் பூசுவதில் உள், வெளி வளைபரப்புகளும் விளிம்பிலுள்ள தட்டையான வளையமும் அடங்கும்." },
+    plan: { en: "Calculate both curved hemisphere areas and the annular rim area. Add them before applying the rate per square centimetre.", ta: "இரு அரைக்கோளங்களின் வளைபரப்புகளையும் விளிம்பு வளையப் பரப்பையும் கணக்கிடுக. அவற்றைக் கூட்டிய பின் சதுர செ.மீ ஒன்றுக்கான விலையால் பெருக்கவும்." },
+    verify: { en: "The surface terms are 392π, 200π and 96π. Their sum times ₹0.14 gives ₹302.72 using π as 22/7.", ta: "பரப்பு உறுப்புகள் 392π, 200π, 96π. அவற்றின் கூடுதலை ₹0.14-ஆல் பெருக்கினால் π-க்கு 22/7 எடுத்தபோது ₹302.72 கிடைக்கும்." },
+    historicalMarks: 5,
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Convert the two diameters into radii.", "ta": "இரு விட்டங்களையும் ஆரங்களாக மாற்றுக."}}, {"indexes": [1, 2], "marks": 2}, {"indexes": [3], "marks": 2}]
+  },
+  'c10-7-ex7-1-q10': {
+    understand: { en: "The figure gives top radius 6 cm, bottom radius 12 cm and perpendicular height 8 cm. The paint covers the slope and the top disk.", ta: "படத்தில் மேல் ஆரம் 6 செ.மீ, கீழ் ஆரம் 12 செ.மீ, செங்குத்து உயரம் 8 செ.மீ. சாய்வுப் பரப்பும் மேல் வட்டமும் பூசப்படுகின்றன." },
+    plan: { en: "Use the radius difference and the vertical height to find the slant height. Add the curved frustum area and the top disk, then apply the rate.", ta: "ஆர வேறுபாட்டையும் செங்குத்து உயரத்தையும் பயன்படுத்திச் சாயுயரத்தைக் காண்க. இடைக்கண்ட வளைபரப்புடன் மேல் வட்டப் பரப்பைக் கூட்டி விலையால் பெருக்குக." },
+    verify: { en: "Extending the cross-section to a full cone gives slant lengths 20 and 10. Subtracting the two cone walls gives 180π and the top adds 36π. The rate doubles their sum.", ta: "அச்சு வெட்டைப் பெரிய கூம்பாக நீட்டினால் சாயுயரங்கள் 20, 10 கிடைக்கும். இரு கூம்பு வளைபரப்புகளின் வேறுபாடு 180π. மேல் வட்டம் 36π சேர்க்கிறது. விலை வீதம் அவற்றின் கூடுதலை இரட்டிப்பாக்குகிறது." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Read the labelled lengths and find the slant height.", "ta": "படத்தில் குறித்த நீளங்களை வாசித்துச் சாயுயரத்தைக் காண்க."}}, {"indexes": [2, 3], "marks": 2}, {"indexes": [4, 5], "marks": 1}]
+  },
+  'c10-7-unit-q1': {
+    understand: { en: "Compare the bottle volume to one full cylindrical barrel. Use cubic centimetres for both, since the diameter is given in millimetres and the bottle in litres.", ta: "பாட்டிலின் கனஅளவை ஒரு முழு உருளை மைக்குழாயின் கனஅளவுடன் ஒப்பிடுக. விட்டம் மி.மீ-யிலும் பாட்டில் லிட்டரிலும் இருப்பதால் இரண்டையும் கன செ.மீ அலகுக்கு மாற்றுக." },
+    plan: { en: "Convert both units and halve the diameter. Divide the bottle volume by one barrel volume, then multiply by the average word count per barrel.", ta: "இரு அலகுகளையும் மாற்றி விட்டத்தைப் பாதியாக்குக. பாட்டிலின் கனஅளவை ஒரு குழாயின் கனஅளவால் வகுத்து, ஒரு குழாயால் எழுதக்கூடிய சராசரி சொல் எண்ணிக்கையால் பெருக்குக." },
+    verify: { en: "The barrel holds 11/8 cubic centimetres in the textbook approximation. This gives 240 words per cubic centimetre. The bottle holds 200 cubic centimetres, hence 48,000 words.", ta: "பாடநூல் தோராயத்தில் குழாயில் 11/8 கன செ.மீ மை உள்ளது. அதன்படி ஒரு கன செ.மீ-க்கு 240 சொற்கள். 200 கன செ.மீ பாட்டிலில் 48,000 சொற்கள் எழுதலாம்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Convert the diameter and bottle capacity to matching units.", "ta": "விட்டத்தையும் பாட்டிலின் கொள்ளளவையும் பொருந்தும் அலகுகளுக்கு மாற்றுக."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-7-unit-q2': {
+    understand: { en: "The full tank holds a hemisphere of water. The pipe rate is constant and expressed in litres per second.", ta: "முழுத் தொட்டியிலும் ஓர் அரைக்கோளக் கனஅளவு நீர் உள்ளது. குழாயின் மாறாத வீதம் வினாடிக்கு லிட்டரில் தரப்பட்டுள்ளது." },
+    plan: { en: "Find the hemispherical capacity in cubic metres and convert it to litres. Divide by the rate, then divide seconds by 60.", ta: "அரைக்கோளக் கொள்ளளவைக் கன மீட்டரில் கண்டு லிட்டராக மாற்றுக. அதை வீதத்தால் வகுத்து, வினாடிகளை 60-ஆல் வகுக்கவும்." },
+    verify: { en: "Each minute drains 420 litres. At 26 minutes the pipe removes 10,920 litres, and at 27 minutes it would remove 11,340 litres. The capacity is between them.", ta: "ஒவ்வொரு நிமிடமும் 420 லிட்டர் வெளியேறும். 26 நிமிடங்களில் 10,920 லிட்டரும் 27 நிமிடங்களில் 11,340 லிட்டரும் வெளியேற்ற முடியும். கொள்ளளவு இவற்றுக்கு இடையில் உள்ளது." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Find the capacity from the radius.", "ta": "ஆரத்திலிருந்து கொள்ளளவைக் காண்க."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-7-unit-q3': {
+    understand: { en: "Use the textbook axial construction: the right circular cone stands on the flat circular face of the hemisphere and has its apex on the axis.", ta: "பாடநூலின் அச்சுவழி அமைப்பைப் பயன்படுத்துக. நேர் வட்டக் கூம்பின் அடி அரைக்கோளத்தின் தட்டை வட்ட முகத்தில் உள்ளது; உச்சி அச்சில் உள்ளது." },
+    plan: { en: "Use the full circular face for the largest base and put the apex at the pole to obtain height r. Substitute these dimensions in the cone volume formula.", ta: "பெரிய அடிக்கு முழு வட்ட முகத்தையும் பயன்படுத்தி உச்சியைத் துருவத்தில் வைக்கவும். உயரம் r. இவ்வளவுகளைக் கூம்புக் கனஅளவுச் சூத்திரத்தில் பிரதியிடுக." },
+    verify: { en: "In this construction the hemisphere's axial section contains the straight sides of the cone. The base radius and height each reach r, and the volume is half the hemisphere's volume.", ta: "இந்த அமைப்பில் அரைக்கோளத்தின் அச்சுவழி வெட்டுக்குள் கூம்பின் நேர்ப் பக்கங்கள் அடங்குகின்றன. அடி ஆரமும் உயரமும் தலா r. கூம்பு, அரைக்கோளக் கனஅளவில் பாதியைக் கொண்டது." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Read the largest base and height from the axial construction.", "ta": "அச்சுவழி அமைப்பிலிருந்து பெரிய அடியையும் உயரத்தையும் காண்க."}}, {"indexes": [1], "marks": 1}]
+  },
+  'c10-7-unit-q4': {
+    understand: { en: "Tin forms the curved frustum wall and the curved cylindrical tube. Their shared circular seam contributes no separate area.", ta: "தகரம் இடைக்கண்ட வளைந்த பக்கத்தையும் உருளைக் குழாயின் வளைந்த பக்கத்தையும் உருவாக்குகிறது. இணையும் வட்ட விளிம்புக்கு தனிப் பரப்பு இல்லை." },
+    plan: { en: "Subtract cylinder length from total height. Compute the slant height from the difference of radii, then add both curved areas.", ta: "மொத்த உயரத்திலிருந்து உருளை நீளத்தைக் கழிக்கவும். ஆர வேறுபாட்டிலிருந்து சாயுயரத்தைக் கணக்கிட்டு இரு வளைபரப்புகளையும் கூட்டுக." },
+    verify: { en: "The frustum wall area is 169π and the unrolled tube area is 80π. Their sum is 249π square centimetres.", ta: "இடைக்கண்ட வளைபரப்பு 169π. விரிக்கப்பட்ட குழாயின் பரப்பு 80π. அவற்றின் கூடுதல் 249π சதுர செ.மீ." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Find both radii and the perpendicular frustum height.", "ta": "இரு ஆரங்களையும் இடைக்கண்டத்தின் செங்குத்து உயரத்தையும் காண்க."}}, {"indexes": [1], "marks": 1}, {"indexes": [2, 3], "marks": 2}]
+  },
+  'c10-7-unit-q5': {
+    understand: { en: "Treat a coin as a short cylinder. Melting keeps the total volume of metal and converts the 2 mm thickness to the cylinder's centimetre units.", ta: "ஒரு நாணயத்தைக் குறைந்த உயரமுள்ள உருளையாகக் கருதுக. உருக்கும்போது உலோகக் கனஅளவு மாறாது. 2 மி.மீ தடிமனை உருளை அளவுகளுக்குரிய செ.மீ-க்கு மாற்றுக." },
+    plan: { en: "Halve both diameters and write volume conservation. Divide the final cylinder volume by one coin's volume.", ta: "இரு விட்டங்களையும் பாதியாக்கிக் கனஅளவு மாறாமையை எழுதுக. இறுதி உருளைக் கனஅளவை ஒரு நாணயக் கனஅளவால் வகுக்கவும்." },
+    verify: { en: "The final radius is three times a coin's radius, giving nine times its base area. The final height is 50 times its thickness. Their product gives 450 coins.", ta: "இறுதி ஆரம் நாணய ஆரத்தின் மூன்று மடங்கு என்பதால் அடிப்பரப்பு ஒன்பது மடங்கு. இறுதி உயரம் அதன் தடிமனின் 50 மடங்கு. பெருக்கினால் 450 நாணயங்கள் கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Write both radii and heights in centimetres.", "ta": "இரு ஆரங்களையும் உயரங்களையும் சென்டிமீட்டரில் எழுதுக."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-7-unit-q6': {
+    understand: { en: "The original metal is an annular cylinder. The final rod is solid and its diameter is twice the radius found from equal volumes.", ta: "தொடக்க உலோகம் வளைய அடி கொண்ட உருளை. இறுதித் தண்டு திட உருளை. சம கனஅளவுகளால் பெறும் ஆரத்தின் இருமடங்கு அதன் விட்டம்." },
+    plan: { en: "Subtract the squared inner radius from the squared outer radius. Multiply by the old length, match the new cylinder volume, then double the positive radius.", ta: "வெளி ஆரத்தின் வர்க்கத்திலிருந்து உள் ஆரத்தின் வர்க்கத்தைக் கழிக்கவும். பழைய நீளத்தால் பெருக்கிப் புதிய உருளைக் கனஅளவுடன் சமப்படுத்துக. கிடைக்கும் நேர்ம ஆரத்தை இரட்டிப்பாக்குக." },
+    verify: { en: "A 4.8 cm diameter gives radius 2.4 cm. Its square times the 12 cm length is 69.12, matching the original shell volume after cancelling π.", ta: "4.8 செ.மீ விட்டம் 2.4 செ.மீ ஆரத்தைத் தருகிறது. அதன் வர்க்கத்தை 12 செ.மீ நீளத்தால் பெருக்கினால் 69.12. π-ஐ நீக்கிய தொடக்க உலோகக் கனஅளவுடன் அது பொருந்துகிறது." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Find the volume of the original metal shell.", "ta": "தொடக்க உலோக உருளையின் கனஅளவைக் காண்க."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-7-unit-q7': {
+    understand: { en: "The two given perimeters are circumferences of the ends. Slant height is the distance across the curved surface between them.", ta: "கொடுக்கப்பட்ட இரு சுற்றளவுகளும் முனை வட்டங்களின் சுற்றளவுகள். அவற்றுக்கிடையே வளைபரப்பில் உள்ள தொலைவு சாயுயரம்." },
+    plan: { en: "Use the mean of the circumferences and multiply it by the slant height. Apply ₹100 per square metre to that area.", ta: "இரு சுற்றளவுகளின் சராசரியைச் சாயுயரத்தால் பெருக்குக. அப்பரப்புக்கு சதுர மீட்டருக்கு ₹100 என்ற வீதத்தைப் பயன்படுத்துக." },
+    verify: { en: "The average circumference is 17 m, so the area is 68 square metres. Four lots of 17 square metres at ₹100 each also cost ₹6,800.", ta: "சராசரி சுற்றளவு 17 மீ என்பதால் பரப்பு 68 சதுர மீ. 17 சதுர மீ வீதம் நான்கு பகுதிகளுக்கு தலா ₹100 வீதத்தில் ₹6,800 ஆகும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Combine the circumferences to identify the mean.", "ta": "சுற்றளவுகளின் சராசரியைக் காண்க."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-7-unit-q8': {
+    understand: { en: "The outer measurement 14 cm is a diameter. The material is the difference of the outer and inner hemisphere volumes.", ta: "14 செ.மீ என்ற வெளி அளவு விட்டம். பொருளின் கனஅளவு வெளி மற்றும் உள் அரைக்கோளங்களின் கனஅளவு வேறுபாடு." },
+    plan: { en: "Convert the outer diameter to radius and equate that volume difference to the given quantity. Take the positive cube root for the inner radius and subtract the radii.", ta: "வெளி விட்டத்தை ஆரமாக மாற்றி கனஅளவு வேறுபாட்டைக் கொடுக்கப்பட்ட அளவுக்குச் சமப்படுத்துக. உள் ஆரத்துக்கு நேர்ம கனமூலத்தை எடுத்து ஆரங்களின் வேறுபாட்டைக் காண்க." },
+    verify: { en: "The difference of cubes for radii 7 and 5 is 218. Multiplying it by two thirds of π returns 436π/3 cubic centimetres.", ta: "7, 5 ஆரங்களின் கனங்களின் வேறுபாடு 218. அதை π-இன் மூன்றில் இரு பங்கால் பெருக்கினால் 436π/3 கன செ.மீ திரும்பக் கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Convert the outer diameter to its radius.", "ta": "வெளி விட்டத்தை அதன் ஆரமாக மாற்றுக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-7-unit-q9': {
+    understand: { en: "The volume and the circular base area are known. The slant height belongs to the right triangle with the perpendicular height and the radius.", ta: "கனஅளவும் வட்ட அடிப்பரப்பும் தெரியும். செங்குத்து உயரமும் ஆரமும் உள்ள செங்கோண முக்கோணத்தில் சாயுயரம் அமைந்துள்ளது." },
+    plan: { en: "Divide three times the volume by the base area to obtain height. Use the base area for the radius, then apply Pythagoras.", ta: "கனஅளவின் மும்மடங்கை அடிப்பரப்பால் வகுத்து உயரத்தைப் பெறுக. அடிப்பரப்பிலிருந்து ஆரத்தைக் கண்டு பிதாகரஸ் தேற்றத்தைப் பயன்படுத்துக." },
+    verify: { en: "Dividing the volume by the base area gives 5 cm, one third of the perpendicular height. The squared legs 225 and 64 add to 289, the square of 17.", ta: "கனஅளவை அடிப்பரப்பால் வகுத்தால் 5 செ.மீ. அதன் மும்மடங்கு உயரம் 15 செ.மீ. நேரடியாகப் பக்க வர்க்கங்கள் 225, 64 ஆகியவற்றின் கூடுதல் 289 என்பது 17-இன் வர்க்கம்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Convert the mixed numbers to fractions.", "ta": "கலப்பெண்களைப் பின்னங்களாக மாற்றுக."}}, {"indexes": [1, 2], "marks": 1}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-7-unit-q10': {
+    understand: { en: "After joining the two radii, the old radius becomes the cone's slant height and the sector's arc becomes the circular base boundary.", ta: "இரு ஆரங்களையும் இணைத்தபின் பழைய ஆரம் கூம்பின் சாயுயரமாகவும் வட்டக்கோணப் பகுதியின் வில் அடிவட்டச் சுற்றளவாகவும் மாறும்." },
+    plan: { en: "Use the arc fraction 216 out of 360 to find the base radius. Then find the perpendicular height with Pythagoras and substitute both into the volume formula.", ta: "360-இல் 216 என்ற வில் பின்னத்தால் அடி ஆரத்தைக் காண்க. பிதாகரஸ் தேற்றத்தால் செங்குத்து உயரத்தைப் பெற்று, இரண்டையும் கனஅளவுச் சூத்திரத்தில் பிரதியிடுக." },
+    verify: { en: "The axial triangle has sides 12.6, 16.8 and 21 in the ratio 3:4:5. Its radius also gives a circumference equal to 60 percent of the original 21 cm circle's circumference.", ta: "அச்சுவழி முக்கோணத்தின் பக்கங்கள் 12.6, 16.8, 21 ஆகியவை 3:4:5 விகிதத்தில் உள்ளன. அதன் ஆரம் தரும் சுற்றளவு தொடக்க 21 செ.மீ ஆர வட்டத்தின் சுற்றளவில் 60 சதவீதம்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Identify the sector radius with the cone's slant height.", "ta": "வட்டக்கோணப் பகுதியின் ஆரத்தைக் கூம்பின் சாயுயரமாகக் குறிக்கவும்."}}, {"indexes": [1], "marks": 1}, {"indexes": [2, 3], "marks": 2}]
+  },
+  'c10-7-ex7-2-q1': {
+    understand: { en: "The dug earth fills a circular ring around the well. Its outer radius is the well radius plus the width of the ring.", ta: "தோண்டிய மண் கிணற்றைச் சுற்றிய வட்ட வளையத்தை நிரப்புகிறது. வளையத்தின் வெளி ஆரம் கிணற்றின் ஆரத்துடன் வளைய அகலத்தைக் கூட்டியதாகும்." },
+    plan: { en: "Find the well volume and the ring's base area. Equate the two volumes to solve for the embankment height.", ta: "கிணற்றின் கனஅளவையும் வளையத்தின் அடிப்பரப்பையும் காண்க. இரு கனஅளவுகளையும் சமப்படுத்தி மேட்டின் உயரத்தைக் காண்க." },
+    verify: { en: "The annular base area is three times the well's base area. With equal volumes, the embankment height is one third of the well depth.", ta: "வளைய அடிப்பரப்பு கிணற்றின் அடிப்பரப்பின் மும்மடங்கு. கனஅளவுகள் சமம் என்பதால் மேட்டின் உயரம் கிணற்று ஆழத்தில் மூன்றில் ஒரு பங்கு." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Find the volume of earth removed from the well.", "ta": "கிணற்றிலிருந்து எடுத்த மண்ணின் கனஅளவைக் காண்க."}}, {"indexes": [2], "marks": 1}, {"indexes": [3], "marks": 2}]
+  },
+  'c10-7-ex7-2-q2': {
+    understand: { en: "The stated depth is the initial water level. The question asks for its rise after complete submersion.", ta: "கொடுக்கப்பட்ட ஆழம் தொடக்க நீர்மட்டம். திண்மம் முழுவதும் மூழ்கிய பின் நீர்மட்டத்தின் அதிகரிப்பைக் கேட்கிறது." },
+    plan: { en: "Calculate the displaced volume from the metal cylinder. Divide it by the base area of the glass.", ta: "உலோக உருளையிலிருந்து இடம்பெயரும் நீரின் கனஅளவைக் கணக்கிடுக. அதைக் கண்ணாடிக் குவளையின் அடிப்பரப்பால் வகுக்கவும்." },
+    verify: { en: "The glass radius is double the metal radius, so its area is four times as large. The same volume fills a layer one quarter of the 4 cm metal height.", ta: "குவளையின் ஆரம் உலோக ஆரத்தின் இருமடங்கு. எனவே அதன் அடிப்பரப்பு நான்கு மடங்கு. அதே கனஅளவு, உலோகத்தின் 4 செ.மீ உயரத்தில் கால் பங்கு தடிமனுள்ள அடுக்கை நிரப்பும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Convert the glass diameter to radius.", "ta": "குவளையின் விட்டத்தை ஆரமாக மாற்றுக."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-7-ex7-2-q3': {
+    understand: { en: "The circumference is measured around the circular base. The given height is perpendicular to that base.", ta: "சுற்றளவு வட்ட அடியைச் சுற்றி அளக்கப்படுகிறது. கொடுத்த உயரம் அந்த அடிக்குச் செங்குத்தானது." },
+    plan: { en: "Use circumference to find radius with π = 22/7, then multiply the base area by one third of the height.", ta: "π = 22/7 கொண்டு சுற்றளவிலிருந்து ஆரத்தைக் காண்க. அடிப்பரப்பை உயரத்தின் மூன்றில் ஒரு பங்கால் பெருக்குக." },
+    verify: { en: "The base area is half of 484 times 77, which is 18,634 square centimetres. Multiplying this by 35 returns 652,190 cubic centimetres.", ta: "484-க்கும் 77-க்கும் உள்ள பெருக்கலின் பாதி 18,634 சதுர செ.மீ என்பது அடிப்பரப்பு. அதை 35-ஆல் பெருக்கினால் 652,190 கன செ.மீ கிடைக்கும்." },
+    historicalMarks: 5,
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Use the circular circumference to find the radius.", "ta": "வட்டச் சுற்றளவைப் பயன்படுத்தி ஆரத்தைக் காண்க."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-7-ex7-2-q4': {
+    understand: { en: "The full container has the cone's volume. The discharge rate is 25 cubic metres per minute and the final time is rounded to a whole minute.", ta: "முழுக் கொள்கலன் கூம்பின் கனஅளவைக் கொண்டது. வெளியேற்ற வீதம் நிமிடத்திற்கு 25 கன மீ. இறுதி நேரம் முழு நிமிடத்திற்கு வட்டமிடப்படும்." },
+    plan: { en: "Find the cone's volume and divide it by 25. Round only after calculating the time.", ta: "கூம்பின் கனஅளவைக் கண்டு 25-ஆல் வகுக்கவும். நேரத்தைக் கணக்கிட்ட பின்னரே வட்டமிடுக." },
+    verify: { en: "The 62-minute mark corresponds to 1550 cubic metres. The 63-minute mark corresponds to 1575, which is closer to the cone capacity.", ta: "62 நிமிடத்தில் 1550 கன மீ வெளியேறும். 63 நிமிடத்தில் 1575 கன மீ வெளியேறும். அது கூம்பின் கொள்ளளவுக்கு அருகில் உள்ளது." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Find the volume of petrol in the full cone.", "ta": "முழுக் கூம்பிலுள்ள பெட்ரோலின் கனஅளவைக் காண்க."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-7-ex7-2-q5': {
+    understand: { en: "The 6 cm and 8 cm legs exchange the roles of radius and height as the axis of rotation changes.", ta: "சுழற்சி அச்சு மாறும்போது 6 செ.மீ, 8 செ.மீ செங்குத்துப் பக்கங்கள் ஆரம், உயரம் ஆகிய பங்குகளைப் பரிமாறுகின்றன." },
+    plan: { en: "Write both cone volumes with their assigned radii and heights. Subtract the smaller result from the larger.", ta: "அவற்றுக்குரிய ஆரங்களையும் உயரங்களையும் கொண்டு இரு கூம்புக் கனஅளவுகளை எழுதுக. பெரிய மதிப்பிலிருந்து சிறியதைக் கழிக்கவும்." },
+    verify: { en: "Both volumes contain the common factor π times 6 times 8 divided by 3. The remaining factors differ by two, giving 32π.", ta: "இரு கனஅளவுகளிலும் π × 6 × 8-ஐ 3-ஆல் வகுத்த பொதுக்காரணி உள்ளது. மீதிக் காரணிகளின் வேறுபாடு இரண்டு என்பதால் 32π கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Identify the two perpendicular sides used as axes.", "ta": "அச்சுகளாகப் பயன்படும் இரு செங்குத்துப் பக்கங்களை அடையாளம் காண்க."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 1}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-7-ex7-2-q6': {
+    understand: { en: "The cones have equal base radii, hence the same base area. Their volumes are in the order 3600, then 5040.", ta: "கூம்புகளுக்கு சம அடி ஆரங்கள் உள்ளதால் ஒரே அடிப்பரப்பு. அவற்றின் கனஅளவுகள் வரிசையில் 3600, 5040." },
+    plan: { en: "Take the ratio of the volume formulas and cancel the common base factor. Reduce the given volume ratio.", ta: "கனஅளவுச் சூத்திரங்களின் விகிதத்தை எடுத்து பொதுவான அடிக் காரணியை நீக்குக. கொடுக்கப்பட்ட கனஅளவு விகிதத்தைச் சுருக்குக." },
+    verify: { en: "A common base factor of 720 would give volumes 720 × 5 and 720 × 7, exactly 3600 and 5040.", ta: "பொது அடிக் காரணி 720 எனில் கனஅளவுகள் 720 × 5, 720 × 7. இவை சரியாக 3600, 5040." },
+    historicalMarks: 2,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Write the two volume expressions with their common base factor.", "ta": "பொது அடிக் காரணியுடன் இரு கனஅளவு கோவைகளையும் எழுதுக."}}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-7-ex7-2-q7': {
+    understand: { en: "The radius ratio refers to the first sphere compared with the second. Volume scales with the cube of radius.", ta: "ஆர விகிதம் முதல் கோளத்தை இரண்டாம் கோளத்துடன் ஒப்பிடுகிறது. கனஅளவு ஆரத்தின் கனத்திற்கு ஏற்ப மாறுகிறது." },
+    plan: { en: "Write the volume ratio, cancel the common constant and cube each part of the radius ratio.", ta: "கனஅளவு விகிதத்தை எழுதி பொதுமாறிலியை நீக்குக. ஆர விகிதத்தின் ஒவ்வொரு பகுதியையும் கனப்படுத்துக." },
+    verify: { en: "Radii 4 and 7 produce volumes with common factor 4π/3 and cube factors 64 and 343, so their ratio is unchanged when both radii are scaled together.", ta: "4, 7 ஆரங்கள் 4π/3 பொதுக்காரணியையும் 64, 343 கனக்காரணிகளையும் தருகின்றன. இரு ஆரங்களையும் ஒரே அளவில் மாற்றினாலும் விகிதம் மாறாது." },
+    historicalMarks: 2,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Use the ratio of the radii in the volume formulas.", "ta": "கனஅளவுச் சூத்திரங்களில் ஆர விகிதத்தைப் பயன்படுத்துக."}}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-7-ex7-2-q8': {
+    understand: { en: "The hemisphere's total area includes its flat circular face. Compare the sphere volume first and the hemisphere volume second.", ta: "அரைக்கோளத்தின் மொத்தப் பரப்பில் தட்டை வட்ட முகமும் அடங்குகிறது. முதலில் கோளம், பின்னர் அரைக்கோளம் என்ற வரிசையில் கனஅளவுகளை ஒப்பிடுக." },
+    plan: { en: "Equate the two total areas to obtain the radius ratio. The volume ratio is twice the cube of that radius ratio.", ta: "இரு மொத்தப் பரப்புகளையும் சமப்படுத்தி ஆர விகிதத்தைப் பெறுக. கனஅளவு விகிதம் அந்த ஆர விகிதத்தின் கனத்தின் இருமடங்கு." },
+    verify: { en: "Choosing hemisphere radius 2 and sphere radius √3 gives total area 12π for both. The volumes are 4√3π and 16π/3, in the stated ratio.", ta: "அரைக்கோள ஆரம் 2, கோள ஆரம் √3 எனில் இரண்டின் மொத்தப் பரப்பும் 12π. கனஅளவுகள் 4√3π, 16π/3. அவை கேட்ட விகிதத்தில் உள்ளன." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Write the formula for each total surface area.", "ta": "ஒவ்வொரு மொத்தப் புறப்பரப்பிற்கும் சூத்திரத்தை எழுதுக."}}, {"indexes": [1], "marks": 1}, {"indexes": [2, 3], "marks": 2}]
+  },
+  'c10-7-ex7-2-q9': {
+    understand: { en: "The given areas are the outer and inner spherical surfaces. The required volume is the copper between them.", ta: "கொடுக்கப்பட்ட பரப்புகள் வெளி மற்றும் உள் கோளப் பரப்புகள். அவற்றுக்கிடையே உள்ள தாமிரத்தின் கனஅளவு தேவை." },
+    plan: { en: "Recover each radius by dividing its area by 4π and taking a square root. Subtract the inner volume from the outer volume.", ta: "ஒவ்வொரு பரப்பை 4π-ஆல் வகுத்து வர்க்கமூலம் எடுத்து ஆரத்தைப் பெறுக. வெளிக் கனஅளவிலிருந்து உள் கனஅளவைக் கழிக்கவும்." },
+    verify: { en: "The difference of radius cubes is 3 times the sum 144 + 108 + 81. This gives 999, so the material volume is 1332π cubic centimetres.", ta: "ஆரக் கனங்களின் வேறுபாடு 144 + 108 + 81 என்ற கூடுதலின் மும்மடங்கு. இதனால் 999 கிடைக்கிறது. பொருளின் கனஅளவு 1332π கன செ.மீ." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Find the inner and outer radii from their separate areas.", "ta": "தனித்தனி பரப்புகளிலிருந்து உள், வெளி ஆரங்களைக் காண்க."}}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-7-ex7-2-q10': {
+    understand: { en: "The frustum gives a capacity in cubic centimetres. Milk is priced in litres, so convert the capacity before using the price.", ta: "இடைக்கண்டம் கன செ.மீ-யில் கொள்ளளவைத் தருகிறது. பாலின் விலை லிட்டரில் தரப்படுவதால் விலையைப் பயன்படுத்தும் முன் கொள்ளளவை மாற்றுக." },
+    plan: { en: "Calculate the full frustum volume, divide by 1000 to obtain litres, then multiply by ₹40.", ta: "முழு இடைக்கண்டக் கனஅளவைக் கணக்கிட்டு 1000-ஆல் வகுத்து லிட்டராக மாற்றுக. பின்னர் ₹40-ஆல் பெருக்குக." },
+    verify: { en: "Extending the sides to meet yields similar cones of heights 80/3 and 32/3. Subtracting their volumes also gives 3328π cubic centimetres.", ta: "பக்கங்களை நீட்டித்துச் சந்திக்கச் செய்தால் 80/3, 32/3 உயரங்கள் கொண்ட வடிவொத்த கூம்புகள் கிடைக்கும். அவற்றின் கனஅளவு வேறுபாடும் 3328π கன செ.மீ." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Read the frustum height and circular end radii.", "ta": "இடைக்கண்ட உயரத்தையும் வட்ட முனைகளின் ஆரங்களையும் வாசிக்கவும்."}}, {"indexes": [1, 2], "marks": 2}, {"indexes": [3], "marks": 1}]
   }
 };

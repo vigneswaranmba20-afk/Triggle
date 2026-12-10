@@ -115,3 +115,25 @@ Examples 2.52–2.53 start on English printed p. 75 / PDF p. 81, with Example 2.
 | Example 2.53 | Direct exact addition of 4000, 2000, 1000, 500, 250 and 125 yields 7875. |
 
 ECHO documents exact whole-route five-mark matches for Q6(ii) in March 2026 Q32 and July 2024 supplementary Q31, plus five marks for Q7 in July 2026 supplementary Q32. The Q4(i) March 2026 Q18 entry stays on that evidenced subpart and is not used as a whole-route mark total for grouped Q4. Strict KaTeX validated 41 scored or localized displays. The existing Exercise 2.8 release validation passed. Human Tamil editorial review remains pending.
+## Exercise 2.9 and Examples 2.57–2.58 checkpoint
+
+English 2025 Exercise 2.9 appears on printed p. 81 / PDF p. 87. The Tamil exercise appears on printed p. 82 / PDF p. 88. TRACE lists Tamil PDF p. 87, which contains the examples and the preceding Progress Check but not Exercise 2.9. Worked Examples 2.57 and 2.58 appear on printed p. 81 / PDF p. 87 in both editions. The relevant page images were inspected. The exercise has 14 student routes and 14 printed tasks. None of the included questions or examples requires a textbook diagram.
+
+| Record | Independent review |
+| --- | --- |
+| Q1(i–vii) | Direct integer sums reproduce 1830, 1584, 3003, 1240, 3256, 42,075 and 1296. |
+| Q2–Q5 | Directly recomputed ordinary and cube sums over the inferred integer counts. The results agree with the square-of-triangular-number identity and the displayed positive-count restrictions. |
+| Q6 | Squared every side length from 10 to 24 cm and added by blocks. These disjoint groups give 730, 1455 and 2430 square centimetres, for 4615 square centimetres. |
+| Q7(i–ii) | The exact difference of cubes expands to the displayed quadratic in its index. Its summed polynomial agrees with direct addition through indices 1–40. At index 8 direct addition gives 2240. |
+| Examples 2.57–2.58 | Exact direct sums give 18,496 and 52,065 for the two cube ranges. The sum from 1 through 36 is 666, and positive consecutive summands make this count unique. |
+
+ECHO exact whole-route Q1(v) match is March 2025 Q32 (5 marks). Q6 matches July 2025 supplementary Q32 and July 2024 supplementary Q33 (both 5 marks). Exercise Q1(vii)'s existing variant tag is not treated as official marks. Example 2.57's exact match covers part (ii) only, so the whole example uses practice marks. Strict KaTeX validated 47 scored or localized displays. The existing Exercise 2.9 release check passed. Human Tamil editorial review remains pending.
+## Exercise 2.10 checkpoint
+
+All 15 MCQ student routes were compared with the 2025 English and Tamil page images. English Q1–Q12 are on printed p. 82 / PDF p. 88 and Q13–Q15 on printed p. 83 / PDF p. 89. Tamil Q1–Q8 are on printed p. 82 / PDF p. 88 and Q9–Q15 on printed p. 83 / PDF p. 89. The established choice order and keyed options are preserved in both languages. The canonical Chapter 2 question data lists the choices in the prompt. These entries do not currently use the app’s interactive choice fields. The overlay provides the source-backed answer explanation within the existing route, and no interactive self-marking is claimed.
+
+Q1's Tamil source calls the quotient and remainder positive, whereas the English stem says they are integers. The keyed choice permits zero, as Euclid’s division lemma requires. The Tamil teaching explains the discrepancy. For Q14, the arithmetic classification is always valid. The constant classification is applicable only in the special zero-difference case.
+
+Independent checks verified all 15 options, rather than relying on the appendix key. Arithmetic checks used exact residues, divisors, prime products, recurrences, paired arithmetic terms, and a BigInt comparison of the geometric sums through the sixty-fourth power of 2. For Q2, the overlay now proves that the three residue cases apply generally before calculating the cubes. Display checks validated strict KaTeX for 34 scored or localized formula instances. The existing combined Exercise 2.10, Unit Exercise 2 and Exercise 3.1 release validation passed.
+
+Each route has one mark. ECHO exact marks provide the one-mark totals for Q3, Q5–Q7, Q9–Q10 and Q14–Q15. The other totals are suggested practice. No route requires a textbook figure. Human Tamil editorial review remains pending.

@@ -93,6 +93,8 @@ function readSocrates() {
     const entries = Object.entries(JSON.parse(JSON.stringify(scope['TriggleG10SocratesChapter' + chapter] || {})));
     const module = `./data/textbook-exercises/g10-socrates-ch${chapter}.js`;
     if (entries.length) {
+      const declaredIds = [...read(`site/${module.slice(2)}`).matchAll(/^\s*['"](c10-[^'"]+)['"]\s*:/gm)].map(match => match[1]);
+      assert.equal(new Set(declaredIds).size, declaredIds.length, `Duplicate route declaration in ${module}`);
       assert(html.includes(`src="${module}?`), `${module} must load in the reader`);
       assert(worker.includes(`'${module}'`), `${module} must load offline`);
     }

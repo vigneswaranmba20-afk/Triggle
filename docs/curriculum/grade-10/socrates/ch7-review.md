@@ -35,3 +35,19 @@ All 15 questions and four choices per question were checked against the English 
 | Q15 | At common height 2r, the cone and sphere volumes are one third and two thirds of the cylinder volume, respectively. |
 
 Historical totals of one mark are retained for Q1, Q3, Q5, Q9, Q12, Q13 and Q15. The other eight routes have one suggested practice mark. Q2 and Q11 have concise working on the current canonical cards even though the older TRACE snapshot marked them partial. Q11 is a shape-identification explanation and has no numerical equation.
+
+## Exercise 7.1
+
+All ten prompts were compared against English printed p. 282 (PDF p. 288) and Tamil printed p. 290 (PDF p. 296). The Tamil TRACE locator p. 298 is stale. The existing lamp schematic is preserved for Q10, with radial dimensions 6 and 12 cm and axial height 8 cm.
+
+Independent checks used circumference times height for Q1–Q2, separate curved surfaces and annular ends for Q3, a common slant-length factor for Q4, the squared height plus squared radius for Q5, and multiplication of one cap's area by 28 for Q6. A unit-scale case verifies Q7 and the radius pair 4 and 5 verifies Q8. For Q9 the separate surface terms sum to 688π and give ₹302.72. For Q10 subtracting the similar cone walls gives 180π. The disk adds 36π, giving 432π rupees at the stated rate. Q1 and Q9 have exact complete ECHO totals of 5 each.
+
+## Unit Exercise 7
+
+All ten prompts were checked on English printed pp. 298–299 (PDF pp. 304–305) and Tamil printed pp. 306–307 (PDF pp. 312–313). Use the revised Tamil locators in place of the older TRACE pp. 315–316.
+
+Independent checks included reverse rate and unit conversions (Q1–Q2), the textbook axial cone as half the hemisphere volume (Q3), separate lateral areas 169π and 80π (Q4), the 9 × 50 volume multiplier (Q5), the recast cylinder volume 69.12π (Q6), average circumference times slant height (Q7), the difference of radius cubes 218 (Q8), and side lengths of 8, 15 and 17 (Q9). For Q10 the arc is three fifths of the original circle circumference. The axial triangle is a scaled 3:4:5 triangle, and direct substitution gives 2794.176 cubic centimetres at π = 22/7.
+
+## Exercise 7.2
+
+Both question pages were inspected, English printed p. 290 (PDF p. 296) and Tamil printed p. 298 (PDF p. 304). The older TRACE Tamil p. 306 locator points to a later topic. Independent checks include base-area and height scaling (Q1–Q2), circumference times radius over two (Q3), an integral-minute comparison (Q4), factorization and ratio checks (Q5–Q7), a substitution pair yielding equal surface areas (Q8), the algebraic difference of cubes (Q9), and subtraction of similar-cone volumes with litre conversion (Q10). Complete ECHO totals are 5 for Q3 and 2 each for Q6 and Q7.

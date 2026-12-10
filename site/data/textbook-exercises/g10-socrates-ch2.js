@@ -1500,6 +1500,260 @@
       [stage([0, 1], 2, 'Model the six yearly savings', 'ஆறு ஆண்டுகளின் சேமிப்பு மாதிரியை அமைக்கவும்'), stage([2], 1, 'Solve for the first-year amount', 'முதல் ஆண்டு சேமிப்புத் தொகையைக் காண்க')],
       {0: {en: 'Let the first-year saving be a. The ratio is one-half and the six-year sum is 7875 rupees.', ta: 'முதல் ஆண்டு சேமிப்பை a என்க. விகிதம் அரை. ஆறு ஆண்டுகளின் கூடுதல் 7875 ரூபாய்.'}}
     ),
+    'c10-2-ex2-9-q1-i': progression(
+      ['All natural numbers from 1 through 60 are included. The number of terms equals the last term because the count starts at 1 and continues without gaps.', '1 முதல் 60 வரை உள்ள எல்லா இயல் எண்களும் அடங்கும். எண்ணுதல் 1-இல் தொடங்கி இடைவெளியின்றித் தொடர்வதால் உறுப்புகளின் எண்ணிக்கையும் கடைசி உறுப்பும் சமம்.'],
+      ['Use the sum of the first n natural numbers. Equivalently, pair the smallest and largest terms, which gives half as many pairs as terms, each of the same total.', 'முதல் n இயல் எண்களின் கூடுதல் சூத்திரத்தைப் பயன்படுத்துக. அதற்குச் சமமாக, சிறிய உறுப்பையும் பெரிய உறுப்பையும் சோடியாக்கலாம். உறுப்பெண்ணிக்கையின் பாதி எண்ணிக்கையில் சம கூடுதலுள்ள சோடிகள் கிடைக்கும்.'],
+      ['The first pair totals 61 and so does the final middle pair 30 and 31. There are 30 such pairs, giving 1830.', 'முதல் சோடியின் கூடுதல் 61. நடுவிலுள்ள கடைசிச் சோடியான 30, 31-இன் கூடுதலும் 61. அத்தகைய 30 சோடிகளின் கூடுதல் 1830.'],
+      [stage([0], 1, 'Choose the natural-number sum', 'இயல் எண்களின் கூடுதல் சூத்திரத்தைத் தேர்ந்தெடுக்கவும்'), stage([1, 2], 1, 'Apply it through 60', '60 வரையிலான உறுப்புகளுக்குப் பயன்படுத்துக')]
+    ),
+    'c10-2-ex2-9-q1-ii': progression(
+      ['Every included term is a multiple of 3. Dividing all terms by 3 converts them into a consecutive natural-number list starting at 1.', 'ஒவ்வோர் உறுப்பும் 3-இன் மடங்கு. எல்லா உறுப்புகளையும் 3 ஆல் வகுத்தால் 1-இல் தொடங்கும் அடுத்தடுத்த இயல் எண்களின் பட்டியல் கிடைக்கும்.'],
+      ['Factor out 3 and find the last reduced term from 96 divided by 3. Add that shorter natural-number list using its sum formula, then multiply by 3.', '3-ஐப் பொதுக் காரணியாக எடுத்து, 96-ஐ 3 ஆல் வகுத்துக் குறைத்த பட்டியலின் கடைசி உறுப்பைக் காண்க. இயல் எண்களின் கூடுதல் சூத்திரத்தைக் கொண்டு அப்பட்டியலைக் கூட்டிப் பின் 3 ஆல் பெருக்குக.'],
+      ['Pair terms in the original series: 3 plus 96 and 6 plus 93 both total 99. The 32 terms give 16 pairs of 99, or 1584.', 'அசல் தொடரின் உறுப்புகளைச் சோடியாக்கவும். 3, 96 கூடுதலும் 6, 93 கூடுதலும் 99. 32 உறுப்புகள் 99 கூடுதலுள்ள 16 சோடிகளைத் தருகின்றன. மொத்தம் 1584.'],
+      [stage([0], 1, 'Factor out 3 and find the endpoint', '3-ஐப் பொதுவாக எடுத்துக் கடைசி உறுப்பைக் காண்க'), stage([1, 2], 1, 'Compute and rescale the natural-number sum', 'இயல் எண்களைக் கூட்டி மீண்டும் பெருக்குக')]
+    ),
+    'c10-2-ex2-9-q1-iii': progression(
+      ['The required range starts at 51. The usual natural-number sum starts at 1, so a prefix must be excluded.', 'தேவையான வரம்பு 51-இல் தொடங்குகிறது. வழக்கமான இயல் எண் கூடுதல் 1-இல் தொடங்கும். எனவே தொடக்கப் பகுதியை விலக்க வேண்டும்.'],
+      ['Take the sum from 1 through 92 and subtract the sum from 1 through 50. This removes exactly the terms below 51.', '1 முதல் 92 வரை கூட்டி, 1 முதல் 50 வரையிலான கூடுதலைக் கழிக்கவும். இதனால் 51-க்குக் கீழுள்ள உறுப்புகள் மட்டும் நீங்குகின்றன.'],
+      ['There are 42 consecutive integers, making 21 endpoint pairs. Each totals 143 because 51 plus 92 equals 143. The resulting total is 3003.', 'அடுத்தடுத்த 42 முழு எண்கள் உள்ளன. எனவே 21 முனைச் சோடிகள் கிடைக்கும். 51 உடன் 92-ஐக் கூட்டினால் 143 என்பதால் ஒவ்வொரு சோடியின் கூடுதலும் 143. மொத்தம் 3003.'],
+      [stage([0], 1, 'Split into two prefix sums', 'இரு தொடக்கக் கூடுதல்களாகப் பிரிக்கவும்'), stage([1, 2], 1, 'Evaluate and subtract the prefixes', 'தொடக்கக் கூடுதல்களைக் கண்டுக் கழிக்கவும்')]
+    ),
+    'c10-2-ex2-9-q1-iv': progression(
+      ['The terms are successive squares, and 225 is the square of 15. The index for the square-sum formula is therefore 15.', 'உறுப்புகள் அடுத்தடுத்த வர்க்கங்கள். 225 என்பது 15-இன் வர்க்கம். எனவே வர்க்கக் கூடுதல் சூத்திரத்திற்கான இட எண் 15.'],
+      ['Write the sum as squares from index 1 through index 15. Substitute that index in the square-sum formula and cancel the factors in the denominator before multiplying.', '1 முதல் 15 வரையிலான வர்க்கங்களின் கூடுதலாக எழுதுக. வர்க்கக் கூடுதல் சூத்திரத்தில் 15-ஐப் பிரதியிட்டு, பெருக்குவதற்கு முன் பகுதியில் உள்ள காரணிகளைச் சுருக்குக.'],
+      ['As a direct check, the first ten squares add to 385. The last five squares add to 855. Their total is 1240.', 'நேரடிச் சரிபார்ப்பாக முதல் பத்து வர்க்கங்களின் கூடுதல் 385. கடைசி ஐந்து வர்க்கங்களின் கூடுதல் 855. மொத்தம் 1240.'],
+      [stage([0], 1, 'Interpret the last square as an index', 'கடைசி வர்க்கத்தின் இட எண்ணைக் காண்க'), stage([1, 2], 1, 'Evaluate the square-sum formula', 'வர்க்கக் கூடுதல் சூத்திரத்தைக் கணக்கிடுக')]
+    ),
+    'c10-2-ex2-9-q1-v': {
+      ...progression(
+        ['The sum starts at the square of 6 and ends at the square of 21. All intervening indices are included, so only the first five squares must be removed from a prefix sum.', 'கூடுதல் 6-இன் வர்க்கத்தில் தொடங்கி 21-இன் வர்க்கத்தில் முடிகிறது. இடையிலுள்ள எல்லா இட எண்களும் அடங்கும். எனவே தொடக்கக் கூடுதலிலிருந்து முதல் ஐந்து வர்க்கங்களை மட்டும் நீக்க வேண்டும்.'],
+        ['Use the square-sum formula twice, once through 21 and once through 5. Subtract the shorter total from the longer one.', 'வர்க்கக் கூடுதல் சூத்திரத்தை இருமுறை பயன்படுத்துக. ஒருமுறை 21 வரையும் மற்றொரு முறை 5 வரையும் காண்க. பெரிய கூடுதலிலிருந்து சிறிய கூடுதலைக் கழிக்கவும்.'],
+        ['Split the requested indices into 6–10, 11–15 and 16–21. Direct square addition gives 330, 855 and 2071 for these groups, totaling 3256.', 'தேவையான இட எண்களை 6–10, 11–15, 16–21 எனப் பிரிக்கவும். வர்க்கங்களை நேரடியாகக் கூட்டினால் இக்குழுக்களுக்கு 330, 855, 2071 கிடைக்கும். மொத்தம் 3256.'],
+        [stage([0], 1, 'Identify the excluded prefix', 'விலக்க வேண்டிய தொடக்கப் பகுதியைக் காண்க'), stage([1], 2, 'Evaluate the two square sums', 'இரு வர்க்கக் கூடுதல்களையும் காண்க'), stage([2], 2, 'Subtract to find the requested sum', 'கழித்து வேண்டிய கூடுதலைக் காண்க')]
+      ),
+      historicalMarks: 5
+    },
+    'c10-2-ex2-9-q1-vi': progression(
+      ['The cubes begin at 10 cubed, not at 1 cubed. The cube-sum identity applies to a prefix starting at 1, so use a difference of prefixes.', 'கனங்கள் 1-இன் கனத்தில் அல்ல, 10-இன் கனத்தில் தொடங்குகின்றன. கனக் கூடுதல் முற்றொருமை 1-இல் தொடங்கும் பகுதிக்குப் பொருந்தும். எனவே இரு தொடக்கக் கூடுதல்களின் வித்தியாசத்தைப் பயன்படுத்துக.'],
+      ['Find the triangular numbers through 20 and through 9. Square each to get its cube sum, then subtract to remove the part before 10 cubed.', '20 வரையும் 9 வரையும் உள்ள முக்கோண எண்களைக் காண்க. கனக் கூடுதலுக்காக இரண்டையும் தனித்தனியே வர்க்கப்படுத்தவும். பிறகு 10-இன் கனத்திற்கு முந்தைய பகுதியைக் கழிக்கவும்.'],
+      ['The difference of 210 squared and 45 squared can be checked as 165 times 255. That product is also 42,075.', '210-இன் வர்க்கம், 45-இன் வர்க்கம் ஆகியவற்றின் வித்தியாசத்தை 165, 255 ஆகியவற்றின் பெருக்கலாகச் சரிபார்க்கலாம். அந்தப் பெருக்கற்பலனும் 42,075.'],
+      [stage([0], 1, 'Separate the two cube-sum prefixes', 'இரு தொடக்கக் கனக் கூடுதல்களைப் பிரிக்கவும்'), stage([1, 2], 2, 'Apply the cube-sum identity and subtract', 'கனக் கூடுதல் முற்றொருமையைப் பயன்படுத்திக் கழிக்கவும்')]
+    ),
+    'c10-2-ex2-9-q1-vii': progression(
+      ['This is the sequence of odd natural numbers starting at 1. The last value, 71, is not the term count.', 'இது 1-இல் தொடங்கும் ஒற்றை இயல் எண்களின் தொடர்வரிசை. கடைசி மதிப்பு 71 என்பது உறுப்புகளின் எண்ணிக்கை அல்ல.'],
+      ['Use the nth odd number rule to find the position of 71. The sum of that many initial odd terms is the square of their count.', '71-இன் இடத்தைக் காண n-ஆம் ஒற்றை எண் விதியைப் பயன்படுத்துக. அந்த எண்ணிக்கையிலான தொடக்க ஒற்றை உறுப்புகளின் கூடுதல் அவற்றின் எண்ணிக்கையின் வர்க்கம்.'],
+      ['The 36 odd numbers have endpoint mean 36 because 1 plus 71 is 72. Multiplying the mean by the count yields 1296.', '1, 71 ஆகியவற்றின் கூடுதல் 72. எனவே 36 ஒற்றை எண்களின் முனைச் சராசரி 36. சராசரியையும் உறுப்பெண்ணிக்கையையும் பெருக்கினால் 1296.'],
+      [stage([0], 1, 'Find the number of odd terms', 'ஒற்றை உறுப்புகளின் எண்ணிக்கையைக் காண்க'), stage([1, 2], 1, 'Square the term count', 'உறுப்பெண்ணிக்கையை வர்க்கப்படுத்துக')]
+    ),
+    'c10-2-ex2-9-q2': progression(
+      ['The ordinary sum through k is given. We need the sum of the cubes through the same last index, not the cube of the given sum.', 'k வரையிலான இயல் எண்களின் கூடுதல் கொடுக்கப்பட்டுள்ளது. அதே கடைசி இடம் வரையிலான கனங்களின் கூடுதலைக் காண வேண்டும். கொடுக்கப்பட்ட கூடுதலின் கனத்தைக் காண வேண்டியதில்லை.'],
+      ['Use the sum-of-cubes identity: the cube sum equals the square of the natural-number sum. Because that sum is already known, no equation for k is needed.', 'கனங்களின் கூடுதல் இயல் எண்களின் கூடுதலின் வர்க்கத்திற்குச் சமம் என்ற முற்றொருமையைப் பயன்படுத்துக. அந்தக் கூடுதல் ஏற்கெனவே தெரியும் என்பதால் k-க்கான சமன்பாடு தேவையில்லை.'],
+      ['The given natural-number sum is also the sum from 1 through 25. Direct summation of those 25 cubes gives the same 105,625.', 'கொடுக்கப்பட்ட இயல் எண் கூடுதல் 1 முதல் 25 வரையிலான கூடுதலும் ஆகும். அந்த 25 கனங்களையும் நேரடியாகக் கூட்டினால் அதே 105,625 கிடைக்கும்.'],
+      [stage([0], 1, 'Connect the two sums', 'இரு கூடுதல்களையும் தொடர்புபடுத்துக'), stage([1], 1, 'Square the given sum', 'கொடுக்கப்பட்ட கூடுதலை வர்க்கப்படுத்துக')]
+    ),
+    'c10-2-ex2-9-q3': progression(
+      ['The sum of cubes is given. The sum of the original natural numbers is positive, so it corresponds to a positive square root.', 'கனங்களின் கூடுதல் கொடுக்கப்பட்டுள்ளது. அசல் இயல் எண்களின் கூடுதல் மிகை. எனவே அது மிகை வர்க்கமூலத்திற்குப் பொருந்தும்.'],
+      ['Use the cube-sum identity in reverse. Take the positive square root of 44,100 to recover the natural-number sum.', 'கனக் கூடுதல் முற்றொருமையைப் பின்னோக்கிப் பயன்படுத்துக. இயல் எண் கூடுதலைப் பெற 44,100-இன் மிகை வர்க்கமூலத்தைக் காண்க.'],
+      ['Since 21 squared is 441, multiplying 21 by 10 makes its square one hundred times as large, or 44,100. This confirms the root 210.', '21-இன் வர்க்கம் 441. 21-ஐ 10 ஆல் பெருக்கினால் அதன் வர்க்கம் 100 மடங்காகி 44,100 ஆகும். எனவே வர்க்கமூலம் 210 என உறுதியாகிறது.'],
+      [stage([0], 1, 'Relate the cube sum to a square', 'கனக் கூடுதலை ஒரு வர்க்கத்துடன் தொடர்புபடுத்துக'), stage([1], 1, 'Take the positive square root', 'மிகை வர்க்கமூலத்தைக் காண்க')],
+      {0: {math: display(String.raw`\left(1+2+\dots+k\right)^2=44100`, '(1 + 2 + … + k)² = 44100.')}}
+    ),
+    'c10-2-ex2-9-q4': progression(
+      ['The requested count tells how far the cube sum extends. The total is a square, so start by recovering the corresponding triangular number.', 'தேவையான உறுப்பெண்ணிக்கை கனக் கூடுதல் எங்கு முடிகிறது என்பதைக் குறிக்கிறது. மொத்தம் ஒரு வர்க்கம் என்பதால் அதற்குரிய முக்கோண எண்ணை முதலில் காண்க.'],
+      ['Take the positive square root of 14,400. Set the sum of the first n natural numbers equal to that root. Solve the resulting quadratic and reject a negative count.', '14,400-இன் மிகை வர்க்கமூலத்தைக் காண்க. முதல் n இயல் எண்களின் கூடுதலை அந்த மூலத்திற்குச் சமமாக்குக. கிடைத்த இருபடிச் சமன்பாட்டைத் தீர்த்து எதிர்ம உறுப்பெண்ணிக்கையை விலக்குக.'],
+      ['For 15 terms, the underlying natural-number sum is 120. Squaring gives 14,400. Adding or removing any of these positive cube terms changes the total strictly.', '15 உறுப்புகளுக்கு அடிப்படையான இயல் எண் கூடுதல் 120. அதன் வர்க்கம் 14,400. மிகையான கன உறுப்புகளில் ஒன்றைச் சேர்த்தாலோ நீக்கினாலோ கூடுதல் கண்டிப்பாக மாறும்.'],
+      [stage([0], 1, 'Recover the triangular sum', 'முக்கோண எண் கூடுதலைப் பெறுக'), stage([1], 2, 'Solve and retain the positive count', 'தீர்த்து மிகை உறுப்பெண்ணிக்கையைத் தேர்ந்தெடுக்கவும்')]
+    ),
+    'c10-2-ex2-9-q5': progression(
+      ['The cube sum of the first n natural numbers is 2025. The variable n counts terms, so it is positive and integral.', 'முதல் n இயல் எண்களின் கனக் கூடுதல் 2025. n உறுப்புகளை எண்ணுவதால் அது மிகை முழு எண்.'],
+      ['Take the positive square root and multiply the resulting triangular-number equation by two. Find consecutive integers having that product.', 'மிகை வர்க்கமூலத்தைக் கண்டு, கிடைத்த முக்கோண எண் சமன்பாட்டை இருமடங்காக்குக. அந்தப் பெருக்கற்பலனைத் தரும் அடுத்தடுத்த முழுக்களைக் காண்க.'],
+      ['The sum from 1 through 9 is 45. Its square equals 2025, while the preceding triangular number is 36 and produces only 1296.', '1 முதல் 9 வரையிலான கூடுதல் 45. அதன் வர்க்கம் 2025. அதற்கு முந்தைய முக்கோண எண் 36, அதன் வர்க்கம் 1296 மட்டுமே.'],
+      [stage([0], 1, 'Find the natural-number sum', 'இயல் எண் கூடுதலைக் காண்க'), stage([1], 1, 'Find the integer term count', 'முழு உறுப்பெண்ணிக்கையைக் காண்க')]
+    ),
+    'c10-2-ex2-9-q6': {
+      ...progression(
+        ['The measurements are side lengths of separate square sheets. The required area is the sum of their individual areas, and every side length from 10 cm through 24 cm occurs once.', 'கொடுக்கப்பட்ட அளவுகள் தனித்தனி சதுரத் தாள்களின் பக்க நீளங்கள். வேண்டியது ஒவ்வொரு தாளின் பரப்புகளின் கூடுதல். 10 செ.மீ முதல் 24 செ.மீ வரையிலான ஒவ்வொரு பக்க நீளமும் ஒருமுறை வருகிறது.'],
+        ['Square each side length to get its area. Use the square-sum formula through 24, then subtract the squares through 9 because no such smaller sheet is included.', 'ஒவ்வொரு பக்க நீளத்தையும் வர்க்கப்படுத்திப் பரப்பைக் காண்க. 24 வரையிலான வர்க்கக் கூடுதலைக் கண்டு, 9 வரையிலான வர்க்கங்களை நீக்குக. அந்தச் சிறிய அளவுகளில் தாள்கள் இல்லை.'],
+        ['Group the areas by side lengths 10–14, 15–19 and 20–24. Their totals are 730, 1455 and 2430 square centimetres, directly confirming 4615 square centimetres.', 'பக்க நீளங்கள் 10–14, 15–19, 20–24 எனப் பரப்புகளைக் குழுவாக்குக. அவற்றின் கூடுதல்கள் முறையே 730, 1455, 2430 சதுர சென்டிமீட்டர். மொத்தம் 4615 சதுர சென்டிமீட்டர் என நேரடியாக உறுதியாகிறது.'],
+        [stage([0], 2, 'Model the total as a difference of square sums', 'மொத்தத்தை வர்க்கக் கூடுதல்களின் வித்தியாசமாக எழுதுக'), stage([1], 3, 'Find the area in square centimetres', 'பரப்பைச் சதுர சென்டிமீட்டரில் காண்க')],
+        {0: {math: display(String.raw`10^2+11^2+\dots+24^2=\sum_{k=1}^{24}k^2-\sum_{k=1}^{9}k^2`, '10² + 11² + … + 24² = (1² + … + 24²) − (1² + … + 9²).')}}
+      ),
+      historicalMarks: 5,
+      answerMath: {
+        en: display(String.raw`4615\,\mathrm{cm}^2`, '4615 cm²'),
+        ta: display(String.raw`4615\,\text{செ.மீ}^2`, '4615 செ.மீ²')
+      }
+    },
+    'c10-2-ex2-9-q7-i': progression(
+      ['Each term is a difference of two cubes, one for an even integer and one for the preceding odd integer. The kth term uses the even integer twice k.', 'ஒவ்வோர் உறுப்பும் ஓர் இரட்டை முழுவின் கனத்திற்கும் அதற்கு முந்தைய ஒற்றை முழுவின் கனத்திற்கும் உள்ள வித்தியாசம். k-ஆம் உறுப்பில் இரட்டை முழு k-இன் இருமடங்கு.'],
+      ['Expand the difference in terms of k. The cubic terms cancel, leaving square, linear and constant contributions. Sum each contribution from k equal to 1 through n.', 'வித்தியாசத்தை k மூலம் விரிக்கவும். கன உறுப்புகள் நீங்கி வர்க்க, நேரியல், மாறிலிப் பகுதிகள் எஞ்சும். ஒவ்வொரு பகுதியையும் k என்பது 1 முதல் n வரை கூட்டுக.'],
+      ['For n equal to 1 the formula gives 7, which is 8 minus 1. For any later position, subtracting the previous formula value yields the same expanded quadratic as the corresponding cube difference.', 'n என்பது 1 எனில் சூத்திரம் 7-ஐத் தருகிறது. அது 8-இலிருந்து 1-ஐக் கழித்தது. எந்தப் பிந்தைய இடத்திற்கும் முந்தைய சூத்திர மதிப்பைக் கழித்தால் உரிய கன வித்தியாசத்திற்கு இணையான அதே இருபடிக் கோவை கிடைக்கிறது.'],
+      [stage([0], 1, 'Express the kth cube difference', 'k-ஆம் கன வித்தியாசத்தை எழுதுக'), stage([1], 2, 'Apply the square and natural-number sums', 'வர்க்க, இயல் எண் கூடுதல்களைப் பயன்படுத்துக'), stage([2], 1, 'Collect the polynomial terms', 'பல்லுறுப்புக் கோவை உறுப்புகளைச் சேர்க்கவும்')]
+    ),
+    'c10-2-ex2-9-q7-ii': progression(
+      ['Only eight differences are required. The general sum for n terms found in the preceding part applies with n equal to 8.', 'எட்டு வித்தியாசங்கள் மட்டுமே தேவை. முந்தைய பகுதியில் கண்ட n உறுப்புகளின் பொதுக் கூடுதல் சூத்திரத்தில் n-க்கு 8 எனப் பிரதியிடலாம்.'],
+      ['Substitute the count into both powers in the general expression. Evaluate the cube and the square separately and add their weighted results.', 'பொதுக் கோவையின் இரு அடுக்குகளிலும் உறுப்பெண்ணிக்கையைப் பிரதியிடுக. கனத்தையும் வர்க்கத்தையும் தனித்தனியாகக் கண்டு, அவற்றின் உரிய மடங்குகளைக் கூட்டுக.'],
+      ['The eight terms can also be added directly: 7, 37, 91, 169, 271, 397, 547 and 721. The first four add to 304 and the last four add to 1936, giving 2240.', 'எட்டு உறுப்புகளையும் நேரடியாகக் கூட்டலாம்: 7, 37, 91, 169, 271, 397, 547, 721. முதல் நான்கின் கூடுதல் 304. கடைசி நான்கின் கூடுதல் 1936. மொத்தம் 2240.'],
+      [stage([0, 1], 1, 'Substitute eight into the general formula', 'பொதுச் சூத்திரத்தில் எட்டைப் பிரதியிடுக'), stage([2], 1, 'Add the weighted cube and square', 'கனத்தின் மடங்கையும் வர்க்கத்தின் மடங்கையும் கூட்டுக')]
+    ),
+    'c10-2-example-2-57': progression(
+      ['Both parts add cubes. Part (i) starts from the first natural number. Part (ii) starts later, so the lower cubes must be excluded from the total.', 'இரு பகுதிகளும் கனங்களைக் கூட்டுகின்றன. முதல் பகுதி முதல் இயல் எண்ணில் தொடங்குகிறது. இரண்டாம் பகுதி பின்னர் தொடங்குவதால் முந்தைய கனங்களை மொத்தத்திலிருந்து நீக்க வேண்டும்.'],
+      ['For the first part, square the triangular number at index 16. For the second, square the triangular numbers at indices 21 and 8 separately, then subtract.', 'முதல் பகுதிக்கு 16-ஆம் முக்கோண எண்ணை வர்க்கப்படுத்துக. இரண்டாம் பகுதிக்கு 21, 8 ஆகிய இடங்களின் முக்கோண எண்களைத் தனித்தனியே வர்க்கப்படுத்திப் பின் கழிக்கவும்.'],
+      ['The first sum is 136 squared, equal to 18,496. The second is 231 squared minus 36 squared, which factors into 195 times 267 and gives 52,065.', 'முதல் கூடுதல் 136-இன் வர்க்கமான 18,496. இரண்டாவது 231-இன் வர்க்கத்திலிருந்து 36-இன் வர்க்கத்தைக் கழித்தது. காரணிப்படுத்தினால் 195 × 267, அதாவது 52,065.'],
+      [stage([0, 1], 2, '(i) Sum cubes from the first natural number', '(i) முதல் இயல் எண்ணிலிருந்து கனங்களைக் கூட்டுக'), stage([2], 2, '(ii) Sum cubes over the later range', '(ii) பிந்தைய வரம்பிலுள்ள கனங்களைக் கூட்டுக')],
+      {0: {en: 'Use the identity that the sum of cubes is the square of the ordinary sum.', ta: 'கனங்களின் கூடுதல் இயல் எண் கூடுதலின் வர்க்கத்திற்குச் சமம் என்ற முற்றொருமையைப் பயன்படுத்துக.'}}
+    ),
+    'c10-2-example-2-58': progression(
+      ['The series starts at 1 and increases by 1. The index n is both the last number and the count, so only a positive integer can answer the question.', 'தொடர் 1-இல் தொடங்கி 1 வீதம் அதிகரிக்கிறது. n என்பது கடைசி எண்ணும் உறுப்பெண்ணிக்கையும் ஆகும். எனவே மிகை முழு எண் மட்டுமே விடையாகும்.'],
+      ['Set the triangular-number formula equal to 666. Multiplying by two gives a product of consecutive integers. Factor the equivalent quadratic, then use the term-count constraint to choose the root.', 'முக்கோண எண் சூத்திரத்தை 666-க்குச் சமமாக்குக. இரண்டால் பெருக்கினால் அடுத்தடுத்த முழுக்களின் பெருக்கல் கிடைக்கும். அதற்கு இணையான இருபடிச் சமன்பாட்டைக் காரணிப்படுத்தி, உறுப்பெண்ணிக்கையின் நிபந்தனைக்கு ஏற்ற மூலத்தைத் தேர்ந்தெடுக்கவும்.'],
+      ['Pair the 36 terms from opposite ends. First plus last is 37 and the same holds for each of the 18 pairs. Their total is 666. With one fewer term the sum would be strictly smaller.', '36 உறுப்புகளை எதிரெதிர் முனைகளிலிருந்து சோடியாக்குக. முதல், கடைசி உறுப்புகளின் கூடுதல் 37. 18 சோடிகளுக்கும் அதே கூடுதல். மொத்தம் 666. ஓர் உறுப்பைக் குறைத்தால் கூடுதல் கண்டிப்பாகச் சிறியதாகும்.'],
+      [stage([0], 1, 'Set up the triangular-number equation', 'முக்கோண எண் சமன்பாட்டை அமைக்கவும்'), stage([1, 2], 1, 'Factor and choose the natural-number root', 'காரணிப்படுத்தி இயல் எண் மூலத்தைத் தேர்ந்தெடுக்கவும்')],
+      {
+        0: {en: 'Write the given sum with the natural-number formula and rearrange.', ta: 'கொடுக்கப்பட்ட கூடுதலை இயல் எண் சூத்திரத்தில் எழுதி மாற்றியமைக்கவும்.'},
+        1: {mathTa: display(String.raw`\begin{aligned}(n+37)(n-36)&=0\\n&=-37\quad\text{அல்லது}\quad n=36\end{aligned}`, '(n + 37)(n − 36) = 0. n = −37 அல்லது n = 36.')},
+        2: {mathTa: display(String.raw`n\in\mathbb{N}\quad\implies\quad n=36`, 'n ∈ ℕ என்பதால் n = 36.')}
+      }
+    ),
+    'c10-2-ex2-10-q1': progression(
+      ['The remainder is what remains after taking the largest possible whole number of groups of size b. It can be zero when a is a multiple of b, despite the Tamil stem’s reference to a positive remainder.', 'b அளவுள்ள முடிந்த அளவு முழுக் குழுக்களை எடுத்த பின் எஞ்சுவது மீதி. தமிழ் வினாவில் மீதி மிகை எனக் குறிப்பிடப்பட்டாலும், a என்பது b-இன் மடங்காக இருந்தால் மீதி பூச்சியமாகலாம்.'],
+      ['The remainder cannot be negative. It must be less than b because a remainder of b or more would permit another full group. Find the choice that includes zero and excludes b.', 'மீதி எதிர்மமாக இருக்க முடியாது. அது b-ஐ விடச் சிறியது. b அல்லது அதைவிடப் பெரிய மீதி இருந்தால் மேலும் ஒரு முழுக் குழுவை எடுக்கலாம். பூச்சியத்தைச் சேர்த்து b-ஐ விலக்கும் தேர்வைக் காண்க.'],
+      ['Dividing 12 by 3 gives remainder 0. Taking quotient 3 and remainder 3 would still add to 12 but would be an invalid division because the remainder would equal the divisor.', '12-ஐ 3 ஆல் வகுத்தால் மீதி 0. ஈவு 3, மீதி 3 என வைத்தாலும் 12 கிடைக்கும். ஆனால் மீதி வகுத்திக்குச் சமம் என்பதால் அது செல்லத்தக்க வகுத்தல் அல்ல.'],
+      [stage([0, 1], 1, 'Apply the two bounds on the remainder', 'மீதியின் இரு எல்லைகளையும் பயன்படுத்துக')]
+    ),
+    'c10-2-ex2-10-q2': progression(
+      ['We need all possible remainders of a positive integer’s cube on division by 9. Classifying the original integer modulo 3 gives three exhaustive cases.', 'மிகை முழுவின் கனத்தை 9 ஆல் வகுக்கும்போது கிடைக்கக்கூடிய அனைத்து மீதிகளையும் காண வேண்டும். அசல் முழுவை மட்டு 3-இல் பிரித்தால் மூன்று முழுமையான நிலைகள் கிடைக்கின்றன.'],
+      ['Write the integer as three times an integer plus residue 0, 1 or 2. In its cubed expansion, all terms except the cube of that residue contain a factor of 9.', 'முழுவை ஓர் முழுவின் மும்மடங்குடன் மீதி 0, 1 அல்லது 2 கூட்டிய வடிவில் எழுதுக. அதன் கன விரிவில் மீதியின் கனத்தைத் தவிர மற்ற உறுப்புகள் அனைத்திலும் 9 காரணி உள்ளது.'],
+      ['The positive inputs 3, 1 and 2 realize remainders 0, 1 and 8 respectively. No extra remainder can occur because the classification covers every integer.', 'மிகை உள்ளீடுகள் 3, 1, 2 முறையே 0, 1, 8 மீதிகளைத் தருகின்றன. இவ்வகைப்பாட்டில் எல்லா முழுக்களும் அடங்குவதால் கூடுதல் மீதி ஏற்படாது.'],
+      [stage([0, 1], 1, 'Classify the cubes by the input modulo 3', 'உள்ளீட்டின் மட்டு 3 மதிப்பின்படி கனங்களை வகைப்படுத்துக')],
+      {
+        0: {
+          en: 'Write the integer as 3k plus r. All additional terms in the cubed expansion are divisible by 9, so check only r equal to 0, 1 or 2.',
+          ta: 'முழுவை 3k உடன் r கூட்டிய வடிவில் எழுதுக. கன விரிவில் r-இன் கனத்தைத் தவிர மற்றவை 9 ஆல் வகுபடும். எனவே r-க்கு 0, 1, 2 ஆகியவற்றை மட்டும் சோதிக்கவும்.',
+          math: display(String.raw`\begin{aligned}(3k+r)^3&=27k^3+27k^2r+9kr^2+r^3\\(3k+r)^3&\equiv r^3\pmod9\\0^3&=0,\quad1^3=1,\quad2^3=8\end{aligned}`, '(3k + r)³ ≡ r³ (mod 9). 0³ = 0. 1³ = 1. 2³ = 8.')
+        }
+      }
+    ),
+    'c10-2-ex2-10-q3': {
+      ...progression(
+        ['The highest common factor of 65 and 117 must equal the expression involving m. Find the common factor before solving for m.', '65, 117 ஆகியவற்றின் மீப்பெரு பொது வகுத்தி m உள்ள கோவைக்குச் சமமாக வேண்டும். m-ஐத் தீர்க்கும் முன் பொது வகுத்தியைக் காண்க.'],
+        ['Factor 65 and 117 by their shared factor 13. The remaining factors 5 and 9 are coprime, so the common factor is exactly 13. Substitute it and solve.', '65, 117 இரண்டிலும் பொதுக் காரணி 13-ஐப் பிரிக்கவும். எஞ்சிய 5, 9 சார்பகா எண்கள் என்பதால் மீப்பெரு பொது வகுத்தி சரியாக 13. அதைச் சமன்பாட்டில் பிரதியிட்டுத் தீர்க்கவும்.'],
+        ['Twice 65 is 130. Subtract 117 to get 13, which divides both given numbers with coprime quotients.', '65-இன் இருமடங்கு 130. அதிலிருந்து 117-ஐக் கழித்தால் 13 கிடைக்கிறது. அது கொடுக்கப்பட்ட இரு எண்களையும் வகுத்துச் சார்பகா ஈவுகளைத் தருகிறது.'],
+        [stage([0, 1], 1, 'Find the HCF and solve for m', 'மீ.பொ.வ. கண்டு m-ஐத் தீர்க்கவும்')]
+      ),
+      historicalMarks: 1
+    },
+    'c10-2-ex2-10-q4': progression(
+      ['The options concern the sum of exponents in the prime factorization. An unwritten exponent on a prime factor is 1.', 'தேர்வுகள் பகாக் காரணிப்படுத்தலில் உள்ள அடுக்குக்குறிகளின் கூடுதலைக் குறிக்கின்றன. பகாக் காரணியின் அடுக்குக்குறி எழுதப்படாவிட்டால் அது 1.'],
+      ['Divide 1729 by 7 to obtain 247. Factor 247 into 13 and 19. Each prime appears once, so add three copies of 1.', '1729-ஐ 7 ஆல் வகுக்க 247 கிடைக்கும். 247-ஐ 13, 19 எனக் காரணிப்படுத்துக. ஒவ்வொரு பகா எண்ணும் ஒருமுறை வருவதால் மூன்று ஒன்றுகளைக் கூட்டுக.'],
+      ['The three primes multiply back to 1729. The product has no repeated prime factor, so summing their unit exponents gives 3.', 'மூன்று பகா எண்களையும் பெருக்கும்போது மீண்டும் 1729 கிடைக்கும். எந்தப் பகாக் காரணியும் மீண்டும் வரவில்லை. ஆகவே அவற்றின் 1 அடுக்குக்குறிகளின் கூடுதல் 3.'],
+      [stage([0, 1], 1, 'Factor 1729 and add the exponents', '1729-ஐக் காரணிப்படுத்தி அடுக்குக்குறிகளைக் கூட்டுக')],
+      {1: {math: display('1+1+1=3', '1 + 1 + 1 = 3.')}}
+    ),
+    'c10-2-ex2-10-q5': {
+      ...progression(
+        ['The smallest positive multiple common to 1 through 10 must include all prime powers needed by those numbers.', '1 முதல் 10 வரையிலான எண்களின் மிகச்சிறிய மிகைப் பொது மடங்கில், அந்த எண்களுக்குத் தேவையான எல்லாப் பகா அடுக்குகளும் இருக்க வேண்டும்.'],
+        ['Use 8 for the largest required power of 2 and 9 for the largest required power of 3. Include the primes 5 and 7, then multiply.', 'தேவையான 2-இன் மிகப்பெரிய அடுக்கிற்கு 8-ஐயும் 3-இன் மிகப்பெரிய அடுக்கிற்கு 9-ஐயும் எடுத்துக்கொள்ளவும். பகா எண்களான 5, 7 ஆகியவற்றைச் சேர்த்துப் பெருக்கவும்.'],
+        ['The product 2520 is divisible by every given number. It must contain 8, 9, 5 and 7 as factors, so reducing any of their prime powers would make at least one required division fail.', '2520 என்ற பெருக்கற்பலன் கொடுக்கப்பட்ட ஒவ்வொரு எண்ணாலும் வகுபடுகிறது. 8, 9, 5, 7 ஆகிய அனைத்தும் காரணிகளாகத் தேவை. எனவே அவற்றின் பகா அடுக்குகளில் ஒன்றைக் குறைத்தாலும் தேவையான வகுத்தல்களில் ஒன்று பொருந்தாது.'],
+        [stage([0, 1], 1, 'Build the least common multiple', 'மீச்சிறு பொது மடங்கை அமைக்கவும்')],
+        {0: {math: display(String.raw`2^3=8,\quad3^2=9,\quad5,\quad7`, '2³ = 8. 3² = 9. 5, 7.')}}
+      ),
+      historicalMarks: 1
+    },
+    'c10-2-ex2-10-q6': {
+      ...progression(
+        ['The exponent is a multiple of 4. Find the residue of one fourth power first to see what each repeated block contributes modulo 100.', 'அடுக்குக்குறி 4-இன் மடங்கு. ஒவ்வொரு மீளும் தொகுதியும் மட்டு 100-இல் எவ்வாறு செயல்படுகிறது என்று காண முதலில் நான்காம் அடுக்கின் மீதியைக் காண்க.'],
+        ['Calculate the fourth power and reduce it modulo 100. Rewrite the original power as k copies of that fourth power. Multiplying any number of residue-one factors preserves residue one.', 'நான்காம் அடுக்கைக் கணக்கிட்டு மட்டு 100-இல் சுருக்குக. அசல் அடுக்கை அந்த நான்காம் அடுக்கின் k காரணிகளாக எழுதுக. மீதி ஒன்று கொண்ட எத்தனை காரணிகளைப் பெருக்கினாலும் மீதி ஒன்று மாறாது.'],
+        ['The fourth power is 2401. Since it ends in 01, its remainder on division by 100 is 1. Multiplying two integers with those same last two digits yields last digits 01 again.', 'நான்காம் அடுக்கு 2401. அது 01-இல் முடிவதால் 100 ஆல் வகுத்த மீதி 1. அதே இரண்டு இறுதி இலக்கங்கள் உள்ள இரு முழுக்களைப் பெருக்கினாலும் இறுதி இலக்கங்கள் 01-லேயே முடியும்.'],
+        [stage([0, 1, 2], 1, 'Find the residue of each fourth-power block', 'நான்காம் அடுக்குத் தொகுதியின் மீதியைக் காண்க')]
+      ),
+      historicalMarks: 1
+    },
+    'c10-2-ex2-10-q7': {
+      ...progression(
+        ['Each term after the first two is the sum of the immediately previous two. The starting values are 1 and 3, which differ from a Fibonacci list that starts with two ones.', 'முதல் இரு உறுப்புகளுக்குப் பிறகு ஒவ்வோர் உறுப்பும் உடனடியாக முந்தைய இரு உறுப்புகளின் கூடுதல். தொடக்க மதிப்புகள் 1, 3. இவை இரு ஒன்றுகளுடன் தொடங்கும் ஃபிபொனாச்சி பட்டியலைவிட வேறுபடுகின்றன.'],
+        ['Find the third term first. Then use the second and third for the fourth, and the third and fourth for the fifth.', 'மூன்றாம் உறுப்பை முதலில் காண்க. இரண்டாம், மூன்றாம் உறுப்புகளால் நான்காம் உறுப்பையும், மூன்றாம், நான்காம் உறுப்புகளால் ஐந்தாம் உறுப்பையும் காண்க.'],
+        ['Subtracting the fourth term 7 from the proposed fifth term 11 recovers 4, the third term. This reverses the final recurrence step.', 'கிடைத்த ஐந்தாம் உறுப்பு 11-இலிருந்து நான்காம் உறுப்பு 7-ஐக் கழித்தால் மூன்றாம் உறுப்பு 4 கிடைக்கிறது. இது கடைசி மீளுறவுப் படியைப் பின்னோக்கிச் செய்கிறது.'],
+        [stage([0, 1], 1, 'Continue the recurrence through the fifth term', 'ஐந்தாம் உறுப்பு வரை மீளுறவைத் தொடர்க')],
+        {0: {math: display(String.raw`F_3=1+3=4,\quad F_4=3+4=7`, 'F₃ = 1 + 3 = 4. F₄ = 3 + 4 = 7.')}}
+      ),
+      historicalMarks: 1
+    },
+    'c10-2-ex2-10-q8': progression(
+      ['Starting at 1 and repeatedly adding 4 keeps the same remainder on division by 4. A valid listed term must meet that condition.', '1-இல் தொடங்கி மீண்டும் மீண்டும் 4-ஐக் கூட்டினால் 4 ஆல் வகுத்த மீதி மாறாது. பட்டியலிலுள்ள சரியான உறுப்பு அந்த நிபந்தனையை நிறைவு செய்ய வேண்டும்.'],
+      ['Subtract 1 from each option or inspect its last two digits modulo 4. Only a number leaving remainder 1 belongs to the given progression.', 'ஒவ்வொரு தேர்விலிருந்தும் 1-ஐக் கழித்துச் சோதிக்கவும் அல்லது அதன் கடைசி இரு இலக்கங்களின் மட்டு 4 மதிப்பைப் பார்க்கவும். மீதி 1 தரும் எண் மட்டுமே கொடுக்கப்பட்ட தொடர்வரிசையில் இருக்கும்.'],
+      ['For 7881 the matching index is 1971, a positive integer. The other candidates all leave remainder 3 when divided by 4.', '7881-க்கு பொருந்தும் இட எண் 1971. அது ஒரு மிகை முழு. மற்ற எல்லாத் தேர்வுகளையும் 4 ஆல் வகுத்தால் மீதி 3.'],
+      [stage([0, 1], 1, 'Find the option with remainder one', 'மீதி ஒன்று தரும் தேர்வைக் காண்க')],
+      {1: {math: display(String.raw`7881=4\times1970+1\implies n=1971`, '7881 = 4 × 1970 + 1. n = 1971.')}}
+    ),
+    'c10-2-ex2-10-q9': {
+      ...progression(
+        ['The sixth and seventh terms are weighted differently. Both come from the same first term and common difference.', 'ஆறாம், ஏழாம் உறுப்புகள் வெவ்வேறு எண்களால் பெருக்கப்படுகின்றன. இரண்டும் ஒரே முதல் உறுப்பு மற்றும் பொது வித்தியாசத்திலிருந்து வருகின்றன.'],
+        ['Write the weighted equality in terms of the starting value and step. Expand and isolate the first term as a multiple of the step, then substitute into term thirteen.', 'பெருக்கப்பட்ட உறுப்புகளின் சமன்பாட்டை முதல் உறுப்பு, படி அளவு ஆகியவற்றால் எழுதுக. விரித்து முதல் உறுப்பைப் படியின் மடங்காகத் தனியாக்கிப் பின் பதின்மூன்றாம் உறுப்பில் பிரதியிடுக.'],
+        ['Take any common difference. The implied sixth term is minus seven times that difference and the seventh is minus six times it. Their required products agree, and twelve steps from the first term lead to zero.', 'எந்தப் பொது வித்தியாசத்தையும் எடுத்துக்கொள்ளவும். அதன்படி ஆறாம் உறுப்பு அந்த வித்தியாசத்தின் எதிர்ம ஏழு மடங்கு. ஏழாம் உறுப்பு அதன் எதிர்ம ஆறு மடங்கு. வேண்டிய பெருக்கற்பலன்கள் சமம். முதல் உறுப்பிலிருந்து பன்னிரண்டு படிகள் சென்றால் பூச்சியம்.'],
+        [stage([0, 1], 1, 'Use the weighted equality to find term thirteen', 'பெருக்கப்பட்ட சமன்பாட்டால் பதின்மூன்றாம் உறுப்பைக் காண்க')],
+        {0: {math: display('6(a+5d)=7(a+6d)', '6(a + 5d) = 7(a + 6d).')}}
+      ),
+      historicalMarks: 1
+    },
+    'c10-2-ex2-10-q10': {
+      ...progression(
+        ['There are 31 terms, so the sixteenth term is in the middle with 15 terms on each side. In an arithmetic progression that middle term equals the mean.', '31 உறுப்புகள் உள்ளன. எனவே பதினாறாம் உறுப்பு நடுவில் உள்ளது. அதன் இருபுறமும் 15 உறுப்புகள். கூட்டுத் தொடர்வரிசையில் நடு உறுப்பு சராசரிக்குச் சமம்.'],
+        ['Pair terms that are the same number of positions away from the center. Their offsets cancel and each pair sums to twice the middle value. Add the unpaired center afterward.', 'நடு உறுப்பிலிருந்து சம இடத் தொலைவில் உள்ள உறுப்புகளைச் சோடியாக இணைக்கவும். அவற்றின் மாற்றங்கள் நீங்கி ஒவ்வொரு சோடியும் நடு மதிப்பின் இருமடங்கைத் தரும். சோடியற்ற நடு உறுப்பைப் பிறகு சேர்க்கவும்.'],
+        ['Fifteen pairs contribute thirty copies of m. The remaining center contributes one more copy, giving 31m.', 'பதினைந்து சோடிகள் m-இன் முப்பது மடங்கைத் தருகின்றன. எஞ்சிய நடு உறுப்பு மேலும் ஒரு m-ஐத் தருகிறது. மொத்தம் 31m.'],
+        [stage([0, 1], 1, 'Multiply the middle value by the term count', 'நடு மதிப்பை உறுப்பெண்ணிக்கையால் பெருக்குக')],
+        {
+          0: {
+            math: display(String.raw`\dfrac{t_1+t_{31}}2=t_{16}=m`, '(t₁ + t₃₁)/2 = t₁₆ = m.'),
+            mathTa: display(String.raw`\dfrac{t_1+t_{31}}2=t_{16}=m`, '(t₁ + t₃₁)/2 = t₁₆ = m.')
+          }
+        }
+      ),
+      historicalMarks: 1
+    },
+    'c10-2-ex2-10-q11': progression(
+      ['The unknown is how many terms have cumulative sum 120. The progression starts at 1 and then increases by 4 each time.', 'கூடுதல் 120 ஆக எத்தனை உறுப்புகள் தேவை என்பது தெரியாது. தொடர்வரிசை 1-இல் தொடங்கி ஒவ்வொரு முறையும் 4 அதிகரிக்கிறது.'],
+      ['Substitute the first term and step into the arithmetic sum formula. Solve for a positive integer, or evaluate that simplified sum at the listed choices.', 'முதல் உறுப்பு, படி அளவு ஆகியவற்றைக் கூட்டுத் தொடரின் கூடுதல் சூத்திரத்தில் பிரதியிடுக. மிகை முழுத் தீர்வைக் காண்க அல்லது சுருக்கிய கூடுதல் சூத்திரத்தைத் தேர்வுகளில் பயன்படுத்துக.'],
+      ['At eight terms the last is 29. The average of the first and last is 15, giving total 120. Every term is positive, so no other count can give the same total.', 'எட்டு உறுப்புகளுக்குக் கடைசி உறுப்பு 29. முதல், கடைசி உறுப்புகளின் சராசரி 15. மொத்தம் 120. ஒவ்வோர் உறுப்பும் மிகை என்பதால் வேறு எண்ணிக்கை இதே கூடுதலைத் தர முடியாது.'],
+      [stage([0, 1], 1, 'Find the term count from the target sum', 'தேவையான கூடுதலிலிருந்து உறுப்பெண்ணிக்கையைக் காண்க')],
+      {1: {math: display(String.raw`2n^2-n-120=0\implies (n-8)(2n+15)=0\implies n=8\quad(n>0)`, '2n² − n − 120 = 0. (n − 8)(2n + 15) = 0. As n > 0, n = 8.')}}
+    ),
+    'c10-2-ex2-10-q12': progression(
+      ['A is one power of 2. B adds every smaller nonnegative power of 2 down through the zeroth power. There are 65 terms in B.', 'A என்பது 2-இன் ஓர் அடுக்கு. B என்பது அதைவிடச் சிறிய அடுக்குக்குறிகள் கொண்ட 2-இன் அடுக்குகளைப் பூச்சிய அடுக்கு வரை கூட்டுகிறது. B-இல் 65 உறுப்புகள் உள்ளன.'],
+      ['Reorder B from smallest to largest and apply the finite geometric sum with initial term 1 and ratio 2. Compare it to A by subtraction.', 'B-ஐச் சிறியதிலிருந்து பெரியது வரை வரிசைப்படுத்தி முதல் உறுப்பு 1, விகிதம் 2 உள்ள முடிவுறு பெருக்குத் தொடரின் கூடுதல் சூத்திரத்தைப் பயன்படுத்துக. கழித்தல் மூலம் அதை A உடன் ஒப்பிடுக.'],
+      ['Subtract B from twice B. Every interior power cancels, leaving two to the sixty-fifth power minus one. Therefore B is one below A.', 'B-இன் இருமடங்கிலிருந்து B-ஐக் கழிக்கவும். இடையிலுள்ள எல்லா அடுக்குகளும் நீங்கும். 2-இன் அறுபத்தைந்தாம் அடுக்கிலிருந்து ஒன்று கழித்த மதிப்பு எஞ்சும். எனவே B, A-வைவிட ஒன்று குறைவு.'],
+      [stage([0, 1, 2], 1, 'Sum the powers of 2 and compare', '2-இன் அடுக்குகளைக் கூட்டி ஒப்பிடுக')],
+      {
+        0: {math: display(String.raw`B=1+2+2^2+\dots+2^{64}`, 'B = 1 + 2 + 2² + … + 2⁶⁴.')},
+        1: {math: display(String.raw`B=\dfrac{2^{65}-1}{2-1}=2^{65}-1`, 'B = (2⁶⁵ − 1)/(2 − 1) = 2⁶⁵ − 1.')},
+        2: {math: display('A-B=2^{65}-(2^{65}-1)=1', 'A − B = 2⁶⁵ − (2⁶⁵ − 1) = 1.')}
+      }
+    ),
+    'c10-2-ex2-10-q13': progression(
+      ['The listed fractions decrease. Test a common multiplier by dividing neighboring terms, then apply it once to the last displayed fraction.', 'கொடுக்கப்பட்ட பின்னங்கள் குறைகின்றன. அடுத்தடுத்த உறுப்புகளை வகுத்துப் பொதுப் பெருக்கியைச் சோதிக்கவும். பின்னர் அதைக் கடைசியாகக் காட்டிய பின்னத்திற்கு ஒருமுறை பயன்படுத்தவும்.'],
+      ['Divide the second fraction by the first using a reciprocal. Verify that the ratio also carries the second to the third and the third to the fourth.', 'தலைகீழியைப் பயன்படுத்தி இரண்டாம் பின்னத்தை முதலாவதால் வகுக்கவும். அதே விகிதம் இரண்டாமதிலிருந்து மூன்றாவதையும் மூன்றாவதிலிருந்து நான்காவதையும் தருகிறதா எனச் சரிபார்க்கவும்.'],
+      ['Multiplying one twenty-seventh by three-halves in reverse gives one eighteenth, the previous term. The choice two-thirds is the multiplier itself, which is not the next term.', 'இருபத்தேழில் ஒரு பங்கை இரண்டில் மூன்று பங்கால் பின்னோக்கிப் பெருக்கினால் முந்தைய உறுப்பு பதினெட்டில் ஒன்று கிடைக்கும். மூன்றில் இரண்டு பங்கு பெருக்கி மட்டுமே. அது அடுத்த உறுப்பு அல்ல.'],
+      [stage([0, 1, 2], 1, 'Find and apply the common ratio', 'பொது விகிதத்தைக் கண்டுப் பயன்படுத்துக')],
+      {0: {math: display(String.raw`r=\dfrac{\frac18}{\frac{3}{16}}=\dfrac18\times\dfrac{16}{3}=\dfrac23`, 'r = (1/8) ÷ (3/16) = 2/3.')}}
+    ),
+    'c10-2-ex2-10-q14': {
+      ...progression(
+        ['The new sequence selects every sixth term of an arithmetic progression. The question asks for a classification that works for any original common difference.', 'புதிய தொடர்வரிசை ஒரு கூட்டுத் தொடர்வரிசையின் ஒவ்வொரு ஆறாவது உறுப்பையும் தேர்வு செய்கிறது. அசல் பொது வித்தியாசம் எதுவாக இருந்தாலும் பொருந்தும் வகையைக் கேட்கிறது.'],
+        ['A six-position jump adds the original common difference six times. Every consecutive pair in the new sequence is separated by the same jump, so its new difference stays constant.', 'ஆறு இடத் தாவலில் அசல் பொது வித்தியாசம் ஆறு முறை கூட்டப்படுகிறது. புதிய தொடர்வரிசையின் அடுத்தடுத்த சோடிகள் அனைத்தும் அதே தாவல் கொண்டவை. ஆகவே புதிய வித்தியாசம் மாறாது.'],
+        ['Taking original difference 2 gives a selected difference of 12. Taking original difference zero gives a constant sequence, which is still an arithmetic progression. Across all choices of the original difference, the arithmetic classification always holds.', 'அசல் வித்தியாசம் 2 எனில் தேர்ந்தெடுத்த உறுப்புகளின் வித்தியாசம் 12. அசல் வித்தியாசம் பூச்சியம் எனில் மாறிலித் தொடர்வரிசை கிடைக்கும். அதுவும் கூட்டுத் தொடர்வரிசையே. அசல் வித்தியாசத்தின் எல்லா மதிப்புகளுக்கும் கூட்டுத் தொடர் வகை பொருந்துகிறது.'],
+        [stage([0, 1], 1, 'Find the fixed step between selected terms', 'தேர்ந்தெடுத்த உறுப்புகளுக்கிடையிலான மாறாத படியைக் காண்க')],
+        {0: {math: display(String.raw`t_n=a+(n-1)d\implies t_6=a+5d,\quad t_{12}=a+11d`, 'tₙ = a + (n − 1)d. t₆ = a + 5d. t₁₂ = a + 11d.')}}
+      ),
+      historicalMarks: 1
+    },
+    'c10-2-ex2-10-q15': {
+      ...progression(
+        ['The expression compares the sum of the first fifteen cubes with the ordinary sum of the first fifteen natural numbers. The cube sum is the square of that ordinary sum.', 'கோவை முதல் பதினைந்து கனங்களின் கூடுதலையும் முதல் பதினைந்து இயல் எண்களின் கூடுதலையும் ஒப்பிடுகிறது. கனக் கூடுதல் இயல் எண் கூடுதலின் வர்க்கம்.'],
+        ['Find the ordinary sum using the triangular-number formula. Square that sum to obtain the cube sum, then subtract the ordinary sum once.', 'முக்கோண எண் சூத்திரத்தில் இயல் எண் கூடுதலைக் காண்க. கனக் கூடுதலைப் பெற அதை வர்க்கப்படுத்திப் பின் இயல் எண் கூடுதலை ஒருமுறை கழிக்கவும்.'],
+        ['Factoring the difference gives the original sum times one less than itself. Multiplying 120 by 119 gives 14,280, confirming the chosen option.', 'வித்தியாசத்தைக் காரணிப்படுத்தினால் அசல் கூடுதலையும் அதைவிட ஒன்று குறைவான எண்ணையும் பெருக்க வேண்டும். 120-ஐ 119 ஆல் பெருக்கினால் 14,280. தேர்ந்தெடுத்த விடை உறுதியாகிறது.'],
+        [stage([0, 1, 2], 1, 'Relate both sums and subtract', 'இரு கூடுதல்களையும் தொடர்புபடுத்திக் கழிக்கவும்')]
+      ),
+      historicalMarks: 1
+    },
     'c10-2-example-2-6': {
       historicalMarks: 5,
       working: {
